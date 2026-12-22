@@ -8,6 +8,8 @@ sector:
 system:
   - "[[Frong system]]"
 grid_square: "N-7"
+terrain:
+  - "Forest"
 native_species:
   - "Frong"
 affiliation:
@@ -34,6 +36,9 @@ tags:
 > **Region:** [[Outer Rim Territories]]  
 > **Sector:** [[Ojoster sector]]  
 > **System:** [[Frong system]]  
+
+> [!note] World
+> **Terrain:** Forest  
 
 > [!info] People & power
 > **Native species:** Frong  

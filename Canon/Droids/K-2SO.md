@@ -9,8 +9,8 @@ aliases:
   - "Kay-Tuesso"
   - "Kaytoo Esso"
 source: "https://starwars.fandom.com/wiki/K-2SO"
-revision: 15832434
-archived: 2026-12-02
+revision: 15899977
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Intelligence members]]"
   - "[[Category - Canon articles]]"
@@ -332,6 +332,9 @@ Gilroy later admitted that he was aware of the story told in the *Cassian & K-2S
 
    *[[LEGO Star Wars - All-Stars|LEGO Star Wars: All-Stars]]* — "[[From Trenches to Wrenches - The Roger Story (episode)|From Trenches to Wrenches: The Roger Story]]" (In flashback(s))
 - *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]* ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Trust Exercise!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 
@@ -349,7 +352,7 @@ Gilroy later admitted that he was aware of the story told in the *Cassian & K-2S
 ## Notes and references
 
 [^Visual-Guide-1]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
-[^Birth-date-2]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]* establishes that K-2SO was twenty [[Standard year|years]] old during the events of *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[1 BBY]]. Therefore, he must have been built around [[13 BBY]].
+[^Birth-date-2]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]* establishes that K-2SO was twelve [[Standard year|years]] old during the events of *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[1 BBY]]. Therefore, he must have been built around [[13 BBY]].
 [^Death-Date-3]: [Behind the Seams: The Costumes of Andor Season 2 - Updated](https://www.starwars.com/news/andor-season-2-costume-design) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250515212131/https://www.starwars.com/news/andor-season-2-costume-design)) dates "[[Who Are You_|Who Are You?]]," including the [[Death|destruction]] of K-2SO on [[Ghorman]], to [[2 BBY]].
 [^Welcome-Rebellion-4]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Welcome to the Rebellion]]"
 [^Timelines-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]*

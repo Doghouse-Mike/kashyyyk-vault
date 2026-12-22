@@ -1,15 +1,30 @@
 ---
 title: "Category:Cities"
+aliases:
+  - "Category:Cities"
+source: "https://starwars.fandom.com/wiki/Category:Cities"
+revision: 13852108
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by type]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for cities, villages, and other population centers.
 
-# Cities
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:M%C4%9Bsta)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:St%C3%A4dte)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Ciudades)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Villes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A5%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C5%9Eehirler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,271)
+## Pages in this category (1,279)
 
 - [[A'Lenba]]
 - [[A'ranni]]
@@ -139,6 +154,12 @@ tags:
 - [[Capra]]
 - [[Carbor]]
 - [[Cartherston]]
+- [[Category - Bespin mining colonies|Category:Bespin mining colonies]]
+- [[Category - Cities by affiliation|Category:Cities by affiliation]]
+- [[Category - Cities by type|Category:Cities by type]]
+- [[Category - Cities on Qiilura|Category:Cities on Qiilura]]
+- [[Category - Duro city-ships|Category:Duro city-ships]]
+- [[Category - Types of cities|Category:Types of cities]]
 - [[Celadon City]]
 - [[Central City (Lothal)]]
 - [[Chaako City]]
@@ -465,6 +486,7 @@ tags:
 - [[Jirree Town]]
 - [[Jisasu]]
 - [[Jodzia]]
+- [[Jordir]]
 - [[Joreikna]]
 - [[Jour-un]]
 - [[Joventusek]]
@@ -536,6 +558,7 @@ tags:
 - [[Koliverin]]
 - [[Kolme'starn]]
 - [[Kolrak]]
+- [[Konanat]]
 - [[Kor Vella]]
 - [[Kor Vella - Legends|Kor Vella/Legends]]
 - [[Korpil]]
@@ -1003,13 +1026,5 @@ tags:
 - [[Storrd Township]]
 - [[Strutters' Village]]
 - [[Sunfire Outpost]]
-- [[Surma]]
-- [[Svitalos]]
-- [[Syalann]]
-- [[Tacto]]
-- [[Tadarc]]
-- [[Taggon]]
-- [[Tahv]]
-- [[Takari]]
 
-*…and 271 more — see this note's backlinks.*
+*…and 279 more — see this note's backlinks.*

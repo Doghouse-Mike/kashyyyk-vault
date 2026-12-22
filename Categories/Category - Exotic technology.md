@@ -1,15 +1,25 @@
 ---
 title: "Category:Exotic technology"
+aliases:
+  - "Category:Exotic technology"
+source: "https://starwars.fandom.com/wiki/Category:Exotic_technology"
+revision: 12340308
+archived: 2026-12-21
+categories:
+  - "[[Category - Technology by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for exotic technology.
 
-# Exotic technology
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Egzotik_teknolojiler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (38)
 
 - [[Acceleration facility]]
 - [[Ancient control device]]
@@ -17,6 +27,11 @@ tags:
 - [[Assembly Chamber]]
 - [[Binding paste]]
 - [[Brood Totem]]
+- [[Category - DarkStryder technology|Category:DarkStryder technology]]
+- [[Category - Gree technology|Category:Gree technology]]
+- [[Category - Infinite Empire technology|Category:Infinite Empire technology]]
+- [[Category - Iokath technology|Category:Iokath technology]]
+- [[Category - Ssi-ruuvi technology|Category:Ssi-ruuvi technology]]
 - [[Coral scepter]]
 - [[EM Whip]]
 - [[Essence Stealer]]

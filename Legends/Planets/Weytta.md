@@ -1,8 +1,8 @@
 ---
 title: "Weytta"
 source: "https://starwars.fandom.com/wiki/Weytta"
-revision: 15131723
-archived: 2026-12-02
+revision: 15906016
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Legends articles]]"
@@ -35,7 +35,7 @@ tags:
 > | **Societal information** | |
 > | Other species | [[Human - Legends\|Human]] |
 
-**Weytta** was a [[Planet - Legends|planet]] located within the [[Weytta system - Legends|Weytta system]] of the [[Outer Rim Territories - Legends|Outer Rim Territories]], near [[Murkhana - Legends|Murkhana]]. It was the [[Homeworld - Legends|homeworld]] of the [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne]] and his parents, [[Jula Shryne|Jula]] and [[Jen Shryne|Jen]].
+**Weytta** was a [[Planet - Legends|planet]] located within the [[Weytta system - Legends|Weytta system]] of the [[Outer Rim Territories - Legends|Outer Rim Territories]], near [[Murkhana - Legends|Murkhana]]. It was the [[Homeworld - Legends|homeworld]] of the [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne - Legends|Roan Shryne]] and his parents, [[Jula Shryne|Jula]] and [[Jen Shryne|Jen]].
 
 ## Appearances
 

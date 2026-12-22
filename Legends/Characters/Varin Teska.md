@@ -1,8 +1,8 @@
 ---
 title: "Varin Teska"
 source: "https://starwars.fandom.com/wiki/Varin_Teska"
-revision: 13373970
-archived: 2026-12-03
+revision: 15899605
+archived: 2026-12-21
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Individuals of unspecified species]]"

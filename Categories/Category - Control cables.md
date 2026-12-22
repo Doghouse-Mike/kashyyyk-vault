@@ -1,11 +1,16 @@
 ---
 title: "Category:Control cables"
+aliases:
+  - "Category:Control cables"
+source: "https://starwars.fandom.com/wiki/Category:Control_cables"
+revision: 15629436
+archived: 2026-12-21
+categories:
+  - "[[Category - Podracer components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Control cables
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

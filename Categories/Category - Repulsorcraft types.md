@@ -1,15 +1,24 @@
 ---
 title: "Category:Repulsorcraft types"
+aliases:
+  - "Category:Repulsorcraft types"
+source: "https://starwars.fandom.com/wiki/Category:Repulsorcraft_types"
+revision: 14409668
+archived: 2026-12-22
+categories:
+  - "[[Category - Vehicle types]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Generalized types of [[Repulsorcraft|repulsorcraft]]; for specific models and classes, see [[Category - Repulsorcraft models|Category:Repulsorcraft models]]
 
-# Repulsorcraft types
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%9E%E1%83%A3%E1%83%9A%E1%83%A1%E1%83%9D%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%98%E1%83%9E%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (71)
+## Pages in this category (72)
 
 - [[Airhook - Legends|Airhook/Legends]]
 - [[Ambulance]]
@@ -18,6 +27,7 @@ tags:
 - [[Cargo crane]]
 - [[Cargo tug]]
 - [[Cargo tug - Legends|Cargo tug/Legends]]
+- [[Category - Speeder types|Category:Speeder types]]
 - [[Flier]]
 - [[Float-coach]]
 - [[Floater plat]]

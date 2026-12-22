@@ -1,8 +1,8 @@
 ---
 title: "Supreme Leader"
 source: "https://starwars.fandom.com/wiki/Supreme_Leader"
-revision: 15880950
-archived: 2026-12-03
+revision: 15886531
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - First Order titles]]"
@@ -158,7 +158,7 @@ Under the new Supreme Leader, the First Order devoted its resources to hunting d
 > ―Kylo Ren
 >
 
-![The galaxy was under strict warning to avoid the Resistance, under pain of death, by order of Supreme Leader Kylo Ren.|300](https://static.wikia.nocookie.net/starwars/images/f/f1/Kylo-stands-tall.png/revision/latest/scale-to-width-down/800)
+![The galaxy was under strict warning to avoid the Resistance, under pain of death, by order of Supreme Leader Kylo Ren.|300](https://static.wikia.nocookie.net/starwars/images/6/6c/KyloStandsTall-FollowAndLead.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > The galaxy was under strict warning to avoid the Resistance, under pain of death, by order of Supreme Leader Kylo Ren.
@@ -426,4 +426,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%92%D0%B5%D1%80%D1%85%D0%BE%D0%B2%D0%BD%D0%B8%D0%B9_%D0%BB%D1%96%D0%B4%D0%B5%D1%80)
 
 - Related categories:
-- Supreme Leaders of the First Order
+- [[Category - Supreme Leaders of the First Order|Supreme Leaders of the First Order]]

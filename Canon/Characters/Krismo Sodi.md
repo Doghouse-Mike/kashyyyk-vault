@@ -1,8 +1,8 @@
 ---
 title: "Krismo Sodi"
 source: "https://starwars.fandom.com/wiki/Krismo_Sodi"
-revision: 15880745
-archived: 2026-12-02
+revision: 15900966
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -49,7 +49,7 @@ tags:
 > ―Krismo Sodi reunites with his sister, Pluma
 >
 
-**Krismo Sodi** was the leader of the [[Kage Warriors]], a band of [[Kage]] combatants from the [[Planet|planet]] [[Quarzite]] who opposed the rule of the [[Belugan]] [[Politics#Dictatorship|dictator]] [[Lord]] [[Otua Blank]]. During the [[Standard year|year]] [[20 BBY]], Lord Blank had Sodi's younger sister, [[Pluma Sodi|Pluma]], kidnapped with the intention of making her his [[Marriage|bride]]. In response, Sodi led a number of Kage Warriors on a [[Safe cargo objective|rescue mission]] to prevent Pluma from falling into Blank's [[Limb|hands]]. The Kage assaulted Blank's [[Subtram|subtram]], which was carrying Pluma, and defeated the majority of hired [[Bounty hunter|bounty hunters]] and Belugan [[Security guard (2)|guards]] who were protecting the Belugan operation. The Kage suffered heavy losses, however, Sodi and Pluma was eventually left as the sole survivors.
+**Krismo Sodi** was the leader of the [[Kage Warriors]], a band of [[Kage]] combatants from the [[Planet|planet]] [[Quarzite]] who opposed the rule of the [[Belugan]] [[Politics#Dictatorship|dictator]] [[Lord]] [[Otua Blank]]. During the [[Standard year|year]] [[20 BBY]], Lord Blank had Sodi's younger sister, [[Pluma Sodi|Pluma]], kidnapped with the intention of making her his [[Marriage|bride]]. In response, Sodi led a number of Kage Warriors on a [[Job on Quarzite|rescue mission]] to prevent Pluma from falling into Blank's [[Limb|hands]]. The Kage assaulted Blank's [[Subtram|subtram]], which was carrying Pluma, and defeated the majority of hired [[Bounty hunter|bounty hunters]] and Belugan [[Security guard (2)|guards]] who were protecting the Belugan operation. The Kage suffered heavy losses, however, Sodi and Pluma was eventually left as the sole survivors.
 
 Despite this, Sodi [[Death|killed]] Blank's military [[Officer|officer]] [[Major]] [[Rigosso]] and bested the bounty hunter leader [[Boba Fett]]. Before he could secure Pluma, Sodi was attacked and subdued by the last remaining bounty hunter, [[Asajj Ventress]]. Although Ventress initially planned to deliver Pluma as planned, she changed her mind at Pluma's urging. After paying out a [[Ransom|ransom]] to Ventress, Sodi and his sister were released.
 
@@ -75,7 +75,7 @@ During the year, the Kage were engaged in a [[War on Quarzite|civil war]] with t
 > ―Pluma Sodi on her kidnapping
 >
 
-At some point, Lord Blank took a carnal interest in Pluma Sodi and formed a [[Safe cargo objective|mission]] to kidnap the Kage girl and force her into a [[Marriage|marriage]] with him. As such, Pluma was kidnapped by Blank's [[Soldier|soldiers]].[^Databank-Pluma-5] In response, Sodi devised a rescue mission with the other Kage Warriors and learned that Pluma was to be transported to [[Otua Blank's stronghold]] via subtram. The Kage located the subtram station and then laid in ambush. However, the Belugans were wary of Sodi's intervention, leading to Major Rigosso, who operated as the leader of the Belugan mission, to hire a [[Krayt's Claw|contingent]] of [[Bounty hunter|bounty hunters]] to defend the subtram.[^Bounty-3]
+At some point, Lord Blank took a carnal interest in Pluma Sodi and formed a [[Job on Quarzite|mission]] to kidnap the Kage girl and force her into a [[Marriage|marriage]] with him. As such, Pluma was kidnapped by Blank's [[Soldier|soldiers]].[^Databank-Pluma-5] In response, Sodi devised a rescue mission with the other Kage Warriors and learned that Pluma was to be transported to [[Otua Blank's stronghold]] via subtram. The Kage located the subtram station and then laid in ambush. However, the Belugans were wary of Sodi's intervention, leading to Major Rigosso, who operated as the leader of the Belugan mission, to hire a [[Krayt's Claw|contingent]] of [[Bounty hunter|bounty hunters]] to defend the subtram.[^Bounty-3]
 
 ![Krismo Sodi faces off with Latts Razzi|265](https://static.wikia.nocookie.net/starwars/images/d/d2/RazziVsSodi-Bounty.jpg/revision/latest/scale-to-width-down/800)
 
@@ -161,12 +161,9 @@ In the Clone Wars episode "Bounty," [[Asajj Ventress's lightsabers]], easily cut
 ## Sources
 
 - ["Bounty" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211921/https://www.starwars.com/series/clone-wars/bounty-episode-guide))
-
-   [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-
-   [Krismo Sodi](https://web.archive.org/web/20131107231552/http://starwars.com/explore/encyclopedia/characters/krismosodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/krismosodi) is defunct)
-
-   [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
+- [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
+- [Krismo Sodi](https://web.archive.org/web/20131107231552/http://starwars.com/explore/encyclopedia/characters/krismosodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/krismosodi) is defunct)
+- [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 - [Find the Origins of the Force in Japan](https://www.starwars.com/news/star-wars-inspiration-locations-japan) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240903212339/https://www.starwars.com/news/star-wars-inspiration-locations-japan))
@@ -179,7 +176,7 @@ In the Clone Wars episode "Bounty," [[Asajj Ventress's lightsabers]], easily cut
 
 ## Notes and references
 
-[^SWE-1]:  [Krismo Sodi](https://web.archive.org/web/20131107231552/http://starwars.com/explore/encyclopedia/characters/krismosodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/krismosodi) is defunct)
+[^SWE-1]: [Krismo Sodi](https://web.archive.org/web/20131107231552/http://starwars.com/explore/encyclopedia/characters/krismosodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/krismosodi) is defunct)
 [^Databank-2]: [Krismo Sodi](https://www.starwars.com/databank/krismo-sodi) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910171127/https://www.starwars.com/databank/krismo-sodi))
 [^Bounty-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty (episode)|Bounty]]"
 [^TCWE-4]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*

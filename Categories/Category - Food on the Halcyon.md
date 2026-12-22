@@ -1,11 +1,25 @@
 ---
 title: "Category:Food on the Halcyon"
+aliases:
+  - "Category:Food on the Halcyon"
+source: "https://starwars.fandom.com/wiki/Category:Food_on_the_Halcyon"
+revision: 14556346
+archived: 2026-12-21
+categories:
+  - "[[Category - Food]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Foodstuff|Food]] served during cruises on the *[[Halcyon]]*.
 
-# Food on the Halcyon
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%99%E1%83%95%E1%83%94%E1%83%91%E1%83%98_%E1%83%A3%E1%83%A8%E1%83%95%E1%83%9D%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%96%E1%83%94)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Halcyon_yemekleri)
+
+- Related categories:
+- [[Category - Beverages on the Halcyon|Beverages on the Halcyon]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

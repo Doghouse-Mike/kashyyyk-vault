@@ -1,8 +1,8 @@
 ---
 title: "Unidentified diminutive green-eyed species"
 source: "https://starwars.fandom.com/wiki/Unidentified_diminutive_green-eyed_species"
-revision: 15687234
-archived: 2026-12-03
+revision: 15895457
+archived: 2026-12-21
 categories:
   - "[[Category - Non-canon articles]]"
   - "[[Category - Sentient species]]"

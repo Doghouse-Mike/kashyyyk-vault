@@ -1,11 +1,21 @@
 ---
 title: "Category:Battles of the Core Campaign"
+aliases:
+  - "Category:Battles of the Core Campaign"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Core_Campaign"
+revision: 13584496
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[Core Campaign]].
 
-# Battles of the Core Campaign
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Batallas_de_la_campa%C3%B1a_de_Coruscant)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

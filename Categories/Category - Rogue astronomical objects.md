@@ -1,11 +1,17 @@
 ---
 title: "Category:Rogue astronomical objects"
+aliases:
+  - "Category:Rogue astronomical objects"
+source: "https://starwars.fandom.com/wiki/Category:Rogue_astronomical_objects"
+revision: 14719329
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects by designation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rogue astronomical objects
+This category is for rogue astronomical objects.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

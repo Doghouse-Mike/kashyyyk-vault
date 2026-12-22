@@ -4,8 +4,8 @@ aliases:
   - "Ludo Kressh's Pedicure"
   - "Ludo Kressh's pedicure"
 source: "https://starwars.fandom.com/wiki/Ludo_Kressh's_pedicure_set"
-revision: 14402836
-archived: 2026-12-02
+revision: 15893663
+archived: 2026-12-21
 categories:
   - "[[Category - Archaeological artifacts of the Sith Empire]]"
   - "[[Category - Grooming tools]]"
@@ -80,5 +80,5 @@ The pedicure set made its first and only appearance in the [[Star Wars comic boo
 
 [^LTSP-1]: *[[Lost Tribe of the Sith - Paragon|Lost Tribe of the Sith: Paragon]]*
 [^KOR-E1-2]: [[Knights of the Old Republic 29|*Knights of the Old Republic* 29]]
-[^JAQ1-3]: [KOTOR Countdown #5: Just-Asked Questions, Part Three](https://www.farawaypress.com/blog/2010/02/15/kotor-countdown-5-just-asked-questions) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200829085240/https://www.farawaypress.com/blog/2010/02/15/kotor-countdown-5-just-asked-questions))
-[^name-4]: [*Star Wars: Knights of the Old Republic #29*](https://www.farawaypress.com/comics/swknights/swkotor29.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922104427/https://www.farawaypress.com/comics/swknights/swkotor29.html))
+[^JAQ1-3]: [KOTOR Countdown #5: Just-Asked Questions, Part Three](https://www.farawaypress.com/blog/2010/02/15/kotor-countdown-5-just-asked-questions) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200829085240/https://www.farawaypress.com/blog/2010/02/15/kotor-countdown-5-just-asked-questions))
+[^name-4]: [*Star Wars: Knights of the Old Republic #29*](https://www.farawaypress.com/comics/swknights/swkotor29.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922104427/https://www.farawaypress.com/comics/swknights/swkotor29.html))

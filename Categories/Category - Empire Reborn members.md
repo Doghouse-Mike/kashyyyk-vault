@@ -1,11 +1,20 @@
 ---
 title: "Category:Empire Reborn members"
+aliases:
+  - "Category:Empire Reborn members"
+source: "https://starwars.fandom.com/wiki/Category:Empire_Reborn_members"
+revision: 11960010
+archived: 2026-12-21
+categories:
+  - "[[Category - Imperial warlord personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the **[[Empire Reborn]]**, and its derivative, the [[Disciples of Ragnos]].
 
-# Empire Reborn members
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie%3DPersonen_des_Neugeborenen_Imperiums)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

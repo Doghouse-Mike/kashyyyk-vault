@@ -1,11 +1,16 @@
 ---
 title: "Category:Bartyn's Landing locations"
+aliases:
+  - "Category:Bartyn's Landing locations"
+source: "https://starwars.fandom.com/wiki/Category:Bartyn's_Landing_locations"
+revision: 2950778
+archived: 2026-12-21
+categories:
+  - "[[Category - Lamaredd locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bartyn's Landing locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

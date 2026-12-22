@@ -1,15 +1,30 @@
 ---
 title: "Category:Duros"
+aliases:
+  - "Category:Duros"
+source: "https://starwars.fandom.com/wiki/Category:Duros"
+revision: 13849974
+archived: 2026-12-21
+categories:
+  - "[[Category - Duros culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the **[[Duros]]** [[Species|species]].
 
-# Duros
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Durosov%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Duros)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Duros)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%A3%E1%83%A0%E1%83%9D%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Duros)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (314)
+## Pages in this category (315)
 
 - [[Aavin Bellor]]
 - [[Akar Duel]]
@@ -224,7 +239,7 @@ tags:
 - [[Rinn (Duros)]]
 - [[Riv Garbi]]
 - [[Rkk Hkk Skn]]
-- [[Rrabel Dage]]
+- [[Rrabel Drage]]
 - [[Ruki]]
 - [[Rununja]]
 - [[Saliah]]
@@ -280,6 +295,7 @@ tags:
 - [[Unidentified Duros Jedi Initiate]]
 - [[Unidentified Duros lieutenant]]
 - [[Unidentified Duros loadmaster]]
+- [[Unidentified Duros man]]
 - [[Unidentified Duros mercenary]]
 - [[Unidentified Duros official]]
 - [[Unidentified Duros outpost commander]]

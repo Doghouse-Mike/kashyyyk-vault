@@ -2,9 +2,10 @@
 title: "Stenness Hyperspace Terminal"
 aliases:
   - "Stenness Spaceport"
+  - "Stenness System Spaceport"
 source: "https://starwars.fandom.com/wiki/Stenness_Hyperspace_Terminal"
-revision: 15452440
-archived: 2026-12-03
+revision: 15897385
+archived: 2026-12-21
 categories:
   - "[[Category - Airon sector locations]]"
   - "[[Category - Legends articles]]"
@@ -156,7 +157,7 @@ The Stenness Hyperspace Terminal first appeared, albeit unidentified, in the [[T
 
    "[[The University of Sanbra Guide to Intelligent Life - The Marvel Series|The University of Sanbra Guide to Intelligent Life: The Marvel Series]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]] (Indirect mention only)
 - [[The Official Star Wars Fact File 67|*The Official Star Wars Fact File* 67]] SUN 1-2: Nomi Sunrider
-- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]* (First identified as Stenness System Spaceport)
 - *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

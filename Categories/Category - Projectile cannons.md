@@ -1,11 +1,17 @@
 ---
 title: "Category:Projectile cannons"
+aliases:
+  - "Category:Projectile cannons"
+source: "https://starwars.fandom.com/wiki/Category:Projectile_cannons"
+revision: 4704994
+archived: 2026-12-22
+categories:
+  - "[[Category - Cannons]]"
+  - "[[Category - Projectile weaponry by type]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Projectile cannons
+Cannons that utilize physical projectiles as ammunition.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

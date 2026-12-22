@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 107"
 aliases:
   - "Star Wars - The Official Magazine 107"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_107"
-revision: 15458204
-archived: 2026-12-03
+revision: 15890641
+archived: 2026-12-21
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -126,3 +126,7 @@ Miscellanea
    [Star Wars - Das offizielle Magazin 107](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-107-ydoswm00322) on [[Panini]]'s [official German website](https://paninishop.de) ([[2022]]) ([backup link](https://web.archive.org/web/20221204173239/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-107-ydoswm00322))
 
 - [Das Offizielle Star Wars Magazin 107](https://www.journal-of-the-whills.de/das-offizielle-star-wars-magazin-107) on [www.journal-of-the-whills.de](https://www.journal-of-the-whills.de) ([[2022]]) ([backup link](https://web.archive.org/web/20221204175407/https://www.journal-of-the-whills.de/das-offizielle-star-wars-magazin-107))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_107)

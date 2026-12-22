@@ -1,8 +1,8 @@
 ---
 title: "Harry Cornell"
 source: "https://starwars.fandom.com/wiki/Harry_Cornell"
-revision: 15867676
-archived: 2026-12-02
+revision: 15904027
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Andor actors]]"
 kind: "People"
@@ -17,7 +17,7 @@ tags:
 > | **Career** | |
 > | Occupation | [Actor](https://en.wikipedia.org/wiki/Actor)[^One-Year-Later-1] |
 
-‡ **Harry Delano** is an [actor](https://en.wikipedia.org/wiki/Actor) who portrayed a [[Unidentified naval son|son]] in the [[Andor Season 2|second season]] of live-action [[Disney+]] series *[[Star Wars - Andor|Star Wars: Andor]]*.[^One-Year-Later-1]
+**Harry Cornell** is an [actor](https://en.wikipedia.org/wiki/Actor) who portrayed a [[Unidentified naval son|son]] in the [[Andor Season 2|second season]] of live-action [[Disney+]] series *[[Star Wars - Andor|Star Wars: Andor]]*.[^One-Year-Later-1]
 
 ## Works
 

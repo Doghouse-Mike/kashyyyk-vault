@@ -5,8 +5,8 @@ aliases:
   - "Opee"
   - "Opee Sea Killer"
 source: "https://starwars.fandom.com/wiki/Opee_sea_killer/Legends"
-revision: 15824680
-archived: 2026-12-02
+revision: 15901207
+archived: 2026-12-21
 categories:
   - "[[Category - Aquatic creatures]]"
   - "[[Category - Carnivorous creatures]]"
@@ -125,6 +125,7 @@ In the first draft of the [[Star Wars - Episode I The Phantom Menace|*Star Wars*
 
    "[[Creatures of Episode I]]" — [[Star Wars Insider 47|*Star Wars Insider* 47]]
 - *[[Secrets of Naboo]]*
+- [[The Sea Killer|The *Sea Killer*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090602013016/http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) is defunct)
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections III]]*
 
@@ -146,8 +147,7 @@ In the first draft of the [[Star Wars - Episode I The Phantom Menace|*Star Wars*
 - [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 1]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140714085853/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1) is obsolete)
 - *[[Enter the Unknown]]*
 - *[[Star Wars - What Makes a Monster_|Star Wars: What Makes a Monster?]]*
-
-   [opee sea killer](https://web.archive.org/web/20140115091750/http://starwars.com/explore/encyclopedia/characters/opeeseakiller) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/opeeseakiller) is defunct)
+- [opee sea killer](https://web.archive.org/web/20140115091750/http://starwars.com/explore/encyclopedia/characters/opeeseakiller) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/opeeseakiller) is defunct)
 
 ## Notes and references
 
@@ -168,5 +168,5 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Opee-Killerfisch)
 - [español](https://starwars.fandom.com/es/wiki/Pez_asesino_opee/Leyendas)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Opee_Sea_Killer)
-- [polski](https://www.ossus.pl/biblioteka/Opee)
+- [polski](https://www.ossus.pl/biblioteka/Morski_zab%C3%B3jca_opee/Legendy)
 - [suomi](https://www.jedipedia.fi/wiki/Opee)

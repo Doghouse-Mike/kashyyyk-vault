@@ -1,15 +1,33 @@
 ---
 title: "Category:Force-sensitives"
+aliases:
+  - "Category:Force-sensitives"
+source: "https://starwars.fandom.com/wiki/Category:Force-sensitives"
+revision: 11959427
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals]]"
+  - "[[Category - The Force]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for all [[Force-sensitive - Legends|Force-sensitive]] individuals.
 
-# Force-sensitives
+Individuals should be placed in all applicable subcategories. If an individual never became affiliated with a Force-based organization they should be placed at the top level of this category.
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Machtsensitive)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Sensible_%C3%A0_la_Force)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AB%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1%E1%83%90%E1%83%93%E1%83%9B%E1%83%98_%E1%83%9B%E1%83%92%E1%83%A0%E1%83%AB%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98%E1%83%90%E1%83%A0%E1%83%94%E1%83%9C%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Sensitivos_%C3%A0_For%C3%A7a)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:G%C3%BC%C3%A7%27e_hassaslar)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A7%D1%83%D1%82%D0%BB%D0%B8%D0%B2%D1%96_%D0%B4%D0%BE_%D0%A1%D0%B8%D0%BB%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (488)
+## Pages in this category (527)
 
 - [[Aau]]
 - [[Adana Vermor]]
@@ -64,6 +82,42 @@ tags:
 - [[Calm Mind]]
 - [[Capo (Rodian)]]
 - [[Cassa Veila]]
+- [[Category - Brothers of the Ninth Door|Category:Brothers of the Ninth Door]]
+- [[Category - Children of the Storm members|Category:Children of the Storm members]]
+- [[Category - Dank Graks|Category:Dank Graks]]
+- [[Category - Darksiders|Category:Darksiders]]
+- [[Category - Esh-kha savants|Category:Esh-kha savants]]
+- [[Category - Fallanassi|Category:Fallanassi]]
+- [[Category - Ferren Barr's disciples|Category:Ferren Barr's disciples]]
+- [[Category - Findsmen|Category:Findsmen]]
+- [[Category - Followers of Palawa|Category:Followers of Palawa]]
+- [[Category - Force Adepts|Category:Force Adepts]]
+- [[Category - Force entities|Category:Force entities]]
+- [[Category - Force ghosts|Category:Force ghosts]]
+- [[Category - Force Hounds|Category:Force Hounds]]
+- [[Category - Force wielders|Category:Force wielders]]
+- [[Category - Force-sensitive bloodlines|Category:Force-sensitive bloodlines]]
+- [[Category - Force-sensitive clones|Category:Force-sensitive clones]]
+- [[Category - Force-sensitive navigators|Category:Force-sensitive navigators]]
+- [[Category - Force-Sensitive Outcasts|Category:Force-Sensitive Outcasts]]
+- [[Category - Force-sensitive plants|Category:Force-sensitive plants]]
+- [[Category - Force-sensitive sentient species|Category:Force-sensitive sentient species]]
+- [[Category - Hidden Ones|Category:Hidden Ones]]
+- [[Category - Imperial Knights|Category:Imperial Knights]]
+- [[Category - Je'daii individuals|Category:Je'daii individuals]]
+- [[Category - Jedi individuals|Category:Jedi individuals]]
+- [[Category - Kiffar|Category:Kiffar]]
+- [[Category - Knights of Zakuul|Category:Knights of Zakuul]]
+- [[Category - Korunnai|Category:Korunnai]]
+- [[Category - Matukai individuals|Category:Matukai individuals]]
+- [[Category - Members of Brendok coven|Category:Members of Brendok coven]]
+- [[Category - Members of the Inquisitorius|Category:Members of the Inquisitorius]]
+- [[Category - Mind-witches|Category:Mind-witches]]
+- [[Category - Miraluka|Category:Miraluka]]
+- [[Category - Mist-Weavers|Category:Mist-Weavers]]
+- [[Category - Sorcerers of Rhand|Category:Sorcerers of Rhand]]
+- [[Category - Sorcerers of Tund|Category:Sorcerers of Tund]]
+- [[Category - Ysanna|Category:Ysanna]]
 - [[Celot Ratua Dil]]
 - [[Chantique]]
 - [[Chara]]
@@ -246,7 +300,8 @@ tags:
 - [[Lelek]]
 - [[Li'Iri]]
 - [[Li-Suun Niik]]
-- [[Lisali Mitillan]]
+- [[Lisali Mitillan (2)|Lisali Mitillan]]
+- [[Lisali Mitillan - Legends|Lisali Mitillan/Legends]]
 - [[Livy]]
 - [[Lo]]
 - [[Logray - Legends|Logray/Legends]]
@@ -379,11 +434,13 @@ tags:
 - [[T'laerean Larn]]
 - [[Tabor (Aleena)]]
 - [[Taelo]]
-- [[Tal Feint]]
+- [[Tal Feint (2)|Tal Feint]]
+- [[Tal Feint - Legends|Tal Feint/Legends]]
 - [[Talia Reede]]
 - [[Tam Posla]]
 - [[Tanda Pryl]]
 - [[Tanith Seyze]]
+- [[Taracar'ya]]
 - [[Tarast Voon]]
 - [[Teebo - Legends|Teebo/Legends]]
 - [[Temiri Blagg]]

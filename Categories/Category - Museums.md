@@ -1,11 +1,22 @@
 ---
 title: "Category:Museums"
+aliases:
+  - "Category:Museums"
+source: "https://starwars.fandom.com/wiki/Category:Museums"
+revision: 13235108
+archived: 2026-12-22
+categories:
+  - "[[Category - Places of learning]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for museums.
 
-# Museums
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Museen)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%A3%E1%83%96%E1%83%94%E1%83%A3%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Museus)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

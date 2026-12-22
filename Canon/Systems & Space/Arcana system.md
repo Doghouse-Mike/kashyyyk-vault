@@ -1,8 +1,8 @@
 ---
 title: "Arcana system"
 source: "https://starwars.fandom.com/wiki/Arcana_system"
-revision: 15492987
-archived: 2026-12-02
+revision: 15901625
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lahara sector locations]]"
@@ -70,4 +70,5 @@ The Arcana system was first identified in "[[Star Systems of the Galaxy]]," an a
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Syst%C3%A8me_Arcana)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%8A%E6%98%9F%E7%B3%BB)

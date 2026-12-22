@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations along the Tertiary Etti Route"
+aliases:
+  - "Category:Locations along the Tertiary Etti Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Tertiary_Etti_Route"
+revision: 15088454
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Tertiary Etti Route
+This category is for locations on the [[Tertiary Etti Route]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

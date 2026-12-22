@@ -3,8 +3,8 @@ title: "Star Wars Comic 4.22"
 aliases:
   - "Star Wars Comic UK 4.22"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Comic_4.22"
-revision: 15016699
-archived: 2026-12-03
+revision: 15901352
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 miscellaneous releases]]"
   - "[[Category - Star Wars Comic issues]]"
@@ -13,6 +13,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|media] Star Wars Comic 4.22
+> ![SWComic 422|250](https://static.wikia.nocookie.net/starwars/images/5/50/SWComic_422.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Publication information** | |

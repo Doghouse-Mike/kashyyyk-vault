@@ -1,11 +1,17 @@
 ---
 title: "Category:Karran"
+aliases:
+  - "Category:Karran"
+source: "https://starwars.fandom.com/wiki/Category:Karran"
+revision: 7690008
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Karran
+This category is for [[Karran]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

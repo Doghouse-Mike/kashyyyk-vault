@@ -1,17 +1,25 @@
 ---
 title: "Category:Kwenn locations"
+aliases:
+  - "Category:Kwenn locations"
+source: "https://starwars.fandom.com/wiki/Category:Kwenn_locations"
+revision: 15139852
+archived: 2026-12-22
+categories:
+  - "[[Category - Kwenn system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kwenn locations
+This category is for locations on [[Kwenn]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (20)
+## Pages in this category (21)
 
 - [[Bivall Colony]]
+- [[Category - Gem Cities of Kwenn|Category:Gem Cities of Kwenn]]
 - [[Education Ministry (Kwenn)]]
 - [[Gala Key Arena]]
 - [[Gutson's Pub]]

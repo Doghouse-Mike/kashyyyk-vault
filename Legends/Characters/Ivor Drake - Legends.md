@@ -3,8 +3,8 @@ title: "Ivor Drake/Legends"
 aliases:
   - "Ivor Drake/Legends"
 source: "https://starwars.fandom.com/wiki/Ivor_Drake/Legends"
-revision: 15880897
-archived: 2026-12-02
+revision: 15900391
+archived: 2026-12-21
 categories:
   - "[[Category - Delegation of 2000]]"
   - "[[Category - Females]]"
@@ -25,7 +25,7 @@ tags:
 **Other version:** [[Ivor Drake|Canon]]
 
 > [!infobox|character] Ivor Drake
-> ![IvorDrake|250](https://static.wikia.nocookie.net/starwars/images/8/87/IvorDrake.jpg/revision/latest/scale-to-width-down/800)
+> ![IvorDrake|250](https://static.wikia.nocookie.net/starwars/images/d/da/IvorDrake.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -41,11 +41,11 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Republic - Legends\|Galactic Republic]][^DB-1]<br>• [[Delegation of 2000]][^Insider-84-2]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^Insider-84-2]<br>• [[Imperial Senate - Legends\|Imperial Senate]][^Insider-84-2] |
 
-**Ivor Drake** was a [[Human - Legends|Human]] [[Gender - Legends|female]] from the [[Planet - Legends|planet]] [[Kestos Minor - Legends|Kestos Minor]] who represented her [[Homeworld - Legends|homeworld]] in the [[Galactic Senate - Legends|Galactic Senate]] of the [[Galactic Republic - Legends|Republic]] during its final [[Standard day - Legends|days]]. A member of the [[Delegation of 2000]], Drake was among the [[Senator - Legends|senators]] who opposed [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine's]] consolidation of power and co-signed the [[Petition of 2000]] during the last days of the Republic. Shortly after attending the funeral of Senator [[Padmé Amidala - Legends|Padmé Amidala]] on [[Naboo - Legends|Naboo]], she was [[Senatorial arrests - Legends|arrested]] by [[Imperial Intelligence - Legends|Imperial Intelligence]] on charges of [[Treason - Legends|treason]].
+**Ivor Drake** was a [[Human - Legends|Human]] [[Gender - Legends|female]] from the [[Planet - Legends|planet]] [[Kestos Minor - Legends|Kestos Minor]] who represented her [[Homeworld - Legends|homeworld]] in the [[Galactic Senate - Legends|Galactic Senate]] of the [[Galactic Republic - Legends|Republic]] during its final [[Standard day - Legends|days]]. A member of the [[Delegation of 2000]], Drake was among the [[Senator - Legends|senators]] who opposed [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine's]] consolidation of power and co-signed the [[Petition of 2000]] during the last days of the Republic. Shortly after attending the [[Padmé Amidala's funeral - Legends|funeral]] of Senator [[Padmé Amidala - Legends|Padmé Amidala]] on the planet [[Naboo - Legends|Naboo]], she was [[Senatorial arrests - Legends|arrested]] by [[Imperial Intelligence - Legends|Imperial Intelligence]] on charges of [[Treason - Legends|treason]].
 
 ## Biography
 
-Hailing from the [[Planet - Legends|planet]] [[Kestos Minor - Legends|Kestos Minor]],[^Insider-85-3] by [[19 BBY - Legends|19 BBY]][^ROTS-date-4] Ivor Drake represented her [[Homeworld - Legends|homeworld]] in the [[Galactic Republic - Legends|Galactic Republic's]] [[Galactic Senate - Legends|Galactic Senate]] as its [[Senator - Legends|senator]]. Protesting the excesses of [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]],[^CSWE-5] particularly the new system of regional [[Governor - Legends|governorship]] of the [[Sector Governance Decree - Legends|Sector Governance Decree]], Drake signed the [[Petition of 2000]] and became a senator in the like-minded [[Delegation of 2000]].[^Insider-84-2]
+Hailing from the [[Planet - Legends|planet]] [[Kestos Minor - Legends|Kestos Minor]],[^Insider-85-3] by [[19 BBY - Legends|19 BBY]][^ROTS-date-4] Ivor Drake represented her [[Homeworld - Legends|homeworld]] in the [[Galactic Republic - Legends|Galactic Republic's]] [[Galactic Senate - Legends|Senate]] as its [[Senator - Legends|senator]]. Protesting the excesses of [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]],[^CSWE-5] particularly the new system of regional [[Governor - Legends|governorship]] of the [[Sector Governance Decree - Legends|Sector Governance Decree]], Drake signed the [[Petition of 2000]] and became a member of the like-minded [[Delegation of 2000]].[^Insider-84-2]
 
 ![Ivor Drake walked in Senator Amidala's funeral procession on Naboo.|250](https://static.wikia.nocookie.net/starwars/images/9/9f/PadmeFuneralProcession-ROTS.png/revision/latest/scale-to-width-down/800)
 
@@ -54,11 +54,11 @@ Hailing from the [[Planet - Legends|planet]] [[Kestos Minor - Legends|Kestos Min
 
 Ivor Drake walked in Senator Amidala's funeral procession on Naboo.
 
-That [[Standard year - Legends|year]],[^ROTS-date-4] Drake walked among other senators in the procession at the [[Padmé Amidala's funeral - Legends|funeral]] of her colleague Senator [[Padmé Amidala - Legends|Padmé Amidala]],[^ROTS-6] a fellow member of the Delegation,[^Insider-84-2] as it passed through[^ROTS-6] the planet[^Year-by-Year-7] [[Naboo - Legends|Naboo's]][^ROTS-6] [[Capital - Legends|capital]] [[City - Legends|city]],[^CSWE-Theed-8] [[Theed - Legends|Theed]].[^ROTS-6] Only [[Standard day - Legends|days]] later,[^NEGTC-9] following Palpatine's [[Declaration of a New Order]] which formed the [[Galactic Empire - Legends|Galactic Empire]],[^Insider-84-2] Drake was part of the second group of senators in the new [[Imperial Senate - Legends|Imperial Senate]] to be [[Senatorial arrests - Legends|arrested]] at the directive of [[Director of Imperial Intelligence|Director]] [[Armand Isard - Legends|Armand Isard]][^Insider-85-3] of [[Imperial Intelligence - Legends|Imperial Intelligence]]. Drake and sixty-two other members of the Delegation of 2000 were charged with conspiracy and [[Treason - Legends|treason]] in connection[^Insider-84-2] with the so-called "[[Showdown on Coruscant|Jedi Rebellion]]."[^CSWE-5]
+In the same [[Standard year - Legends|year]],[^ROTS-date-4] Drake walked among other senators in the procession at the [[Padmé Amidala's funeral - Legends|funeral]] of her late colleague, Senator [[Padmé Amidala - Legends|Padmé Amidala]],[^ROTS-6] a fellow member of the Delegation,[^Insider-84-2] as it passed through[^ROTS-6] the planet[^Year-by-Year-7] [[Naboo - Legends|Naboo's]][^ROTS-6] [[Capital - Legends|capital]] [[City - Legends|city]],[^CSWE-Theed-8] [[Theed - Legends|Theed]].[^ROTS-6] Only [[Standard day - Legends|days]] later,[^NEGTC-9] following Palpatine's [[Declaration of a New Order]], which formed the [[Galactic Empire - Legends|Galactic Empire]],[^Insider-84-2] Drake was part of the second group of senators in the new [[Imperial Senate - Legends|Imperial Senate]] to be [[Senatorial arrests - Legends|arrested]] at the directive of [[Director of Imperial Intelligence|Director]] [[Armand Isard - Legends|Armand Isard]][^Insider-85-3] of [[Imperial Intelligence - Legends|Imperial Intelligence]]. Drake and sixty-two other members of the Delegation of 2000 were charged with conspiracy and [[Treason - Legends|treason]] in connection[^Insider-84-2] with the so-called "[[Showdown on Coruscant|Jedi Rebellion]]."[^CSWE-5]
 
 ## Personality and traits
 
-Drake was a [[Gender - Legends|female]] [[Human - Legends|Human]] with [[Color - Legends|blonde]] [[Hair - Legends|hair]], brown [[Eye - Legends|eyes]], and light skin.[^DB-1]
+Drake was a [[Gender - Legends|female]] [[Human - Legends|Human]] with [[Color - Legends|blonde]] [[Hair - Legends|hair]], brown [[Eye - Legends|eyes]], and light skin.[^DB-1] She protested the excesses of [[Chancellor - Legends|Chancellor]] Palpatine by joining the Delegation of 2000.[^CSWE-5]
 
 ## Equipment
 
@@ -66,7 +66,7 @@ At Senator Amidala's [[Funeral - Legends|funeral]], Drake wore a yellow and brow
 
 ## Behind the scenes
 
-Ivor Drake appeared in the final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROTS-6] which released on [[May 19]], [[2005]].[^Year-by-Year-7] The funeral scene that featured the character was filmed at [[Fox Studios, Sydney]] on [[September 16]], [[2003]].[^MakingOf-11] The name "Ivor Drake" was then used in the article "[[Republic HoloNet News Special Inaugural Edition 16 - 5 - 241|Republic HoloNet News Special Inaugural Edition 16:5:241]]," written by [[Pablo Hidalgo]] and [[Daniel Wallace]] and published in the [[Star Wars Insider 84|84th edition]] of *[[Star Wars Insider]]*[^Insider-84-2] on [[September 26]], 2005.[^SW-12] The connection between the film character and the name was made by Japanese special edition of *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*, written by Hidalgo and [[Stephen J. Sansweet]][^SWCTP-10] and released on [[October 27]], 2005.[^SWCTP-date-13]
+Ivor Drake first appeared in the final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROTS-6] which released on [[May 19]], [[2005]].[^Year-by-Year-7] The funeral scene that featured the character was filmed at [[Fox Studios, Sydney]] on [[September 16]], [[2003]].[^MakingOf-11] The name "Ivor Drake" was then used in the article "[[Republic HoloNet News Special Inaugural Edition 16 - 5 - 241|Republic HoloNet News Special Inaugural Edition 16:5:241]]," written by [[Pablo Hidalgo]] and [[Daniel Wallace]] and published in the [[Star Wars Insider 84|eighty-fourth edition]] of *[[Star Wars Insider]]*[^Insider-84-2] on [[September 26]], 2005.[^SW-12] The connection between the film character and the name was made by Japanese special edition of *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*, written by Hidalgo and [[Stephen J. Sansweet]][^SWCTP-10] and released on [[October 27]], 2005.[^SWCTP-date-13]
 
 ## Appearances
 

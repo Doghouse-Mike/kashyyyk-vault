@@ -6,8 +6,8 @@ aliases:
   - "Electronic detonator"
   - "Primer"
 source: "https://starwars.fandom.com/wiki/Detonator/Legends"
-revision: 15799060
-archived: 2026-12-02
+revision: 15894073
+archived: 2026-12-21
 categories:
   - "[[Category - Demolition technology]]"
   - "[[Category - Legends articles]]"
@@ -33,6 +33,7 @@ A **detonator** was a device capable of triggering [[Bomb - Legends|demolitions]
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Episode I Adventures 11 - Pirates from Beyond the Sea|Episode I Adventures 11: Pirates from Beyond the Sea]]*
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
 - *[[Death in the Undercity]]* (reprinted in *[[Classic Adventures - Volume Three|Classic Adventures: Volume Three]]*)

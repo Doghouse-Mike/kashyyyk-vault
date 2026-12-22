@@ -1,15 +1,29 @@
 ---
 title: "Category:Religious workers"
+aliases:
+  - "Category:Religious workers"
+source: "https://starwars.fandom.com/wiki/Category:Religious_workers"
+revision: 15636811
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+  - "[[Category - Religions]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for priests, prophets, and other individuals involved with religion.
 
-# Religious workers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Trabajadores_religiosos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Religieux)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98%E1%83%92%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9B%E1%83%9D%E1%83%A6%E1%83%95%E1%83%90%E1%83%AC%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dini_g%C3%B6revliler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (128)
+## Pages in this category (151)
 
 - [[Arglos]]
 - [[Aved Luun]]
@@ -17,6 +31,28 @@ tags:
 - [[Ber'asco]]
 - [[Brixbrax Ux-rox]]
 - [[Cardo (Sedrian)]]
+- [[Category - B'omarr Monks|Category:B'omarr Monks]]
+- [[Category - Brotherhood of the Beatific Countenance members|Category:Brotherhood of the Beatific Countenance members]]
+- [[Category - Convocation of the Force representatives|Category:Convocation of the Force representatives]]
+- [[Category - Elders of the Path members|Category:Elders of the Path members]]
+- [[Category - Fallanassi|Category:Fallanassi]]
+- [[Category - Final Occultation members|Category:Final Occultation members]]
+- [[Category - Guardians of the Whills|Category:Guardians of the Whills]]
+- [[Category - High Priestesses|Category:High Priestesses]]
+- [[Category - Jedi Council members|Category:Jedi Council members]]
+- [[Category - Members of Brendok coven|Category:Members of Brendok coven]]
+- [[Category - Members of the Infinite Coil|Category:Members of the Infinite Coil]]
+- [[Category - Order of the Sacred Circle|Category:Order of the Sacred Circle]]
+- [[Category - Path of the Open Hand members|Category:Path of the Open Hand members]]
+- [[Category - Priest-Princes|Category:Priest-Princes]]
+- [[Category - Prophets of the Dark Side|Category:Prophets of the Dark Side]]
+- [[Category - Sacredots|Category:Sacredots]]
+- [[Category - Shamans|Category:Shamans]]
+- [[Category - Sorcerers of Rhand|Category:Sorcerers of Rhand]]
+- [[Category - Sorcerers of Tund|Category:Sorcerers of Tund]]
+- [[Category - Supreme Overlords|Category:Supreme Overlords]]
+- [[Category - Yacombe|Category:Yacombe]]
+- [[Category - Yuuzhan Vong priest caste|Category:Yuuzhan Vong priest caste]]
 - [[Chava]]
 - [[Chodo Habat]]
 - [[Clongor]]
@@ -114,6 +150,7 @@ tags:
 - [[Unidentified Equilibrate monk]]
 - [[Unidentified follower of the Black Eye]]
 - [[Unidentified Gotal priest]]
+- [[Unidentified Grand Guzerre]]
 - [[Unidentified Gungan priest]]
 - [[Unidentified High Hermit]]
 - [[Unidentified Holy Advisor]]

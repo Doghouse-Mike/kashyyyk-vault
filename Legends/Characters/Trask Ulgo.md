@@ -1,8 +1,8 @@
 ---
 title: "Trask Ulgo"
 source: "https://starwars.fandom.com/wiki/Trask_Ulgo"
-revision: 15830475
-archived: 2026-12-03
+revision: 15905030
+archived: 2026-12-21
 categories:
   - "[[Category - House Ulgo]]"
   - "[[Category - Humans]]"
@@ -166,7 +166,7 @@ When the player confronts Darth Bandon later in the game, the player may choose 
 ## Notes and references
 
 [^PaymentDue-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Smuggler Mission: "Payment Due" on Alderaan
-[^KotORDate-2]: *[[Knights of the Old Republic Campaign Guide]]* dates the events of *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*, which included Trask Ulgo's [[Death - Legends|death]] onboard the *[[Endar Spire]]* whil in [[Orbit - Legends|orbit]] of [[Taris - Legends|Taris]], to [[3956 BBY]].
+[^KotORDate-2]: *[[Knights of the Old Republic Campaign Guide]]* dates the events of *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*, which included Trask Ulgo's [[Death - Legends|death]] onboard the *[[Endar Spire]]* while in [[Orbit - Legends|orbit]] of [[Taris - Legends|Taris]], to [[3956 BBY]].
 [^KotOR-3]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 [^TCSWE-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 278 ("Ulgo, Trask")
 [^Star-Wars-The-Old-Republic-5]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*

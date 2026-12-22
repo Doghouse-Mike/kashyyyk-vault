@@ -1,11 +1,17 @@
 ---
 title: "Category:Palmo Plaza locations"
+aliases:
+  - "Category:Palmo Plaza locations"
+source: "https://starwars.fandom.com/wiki/Category:Palmo_Plaza_locations"
+revision: 15555082
+archived: 2026-12-22
+categories:
+  - "[[Category - Palmo locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Palmo Plaza locations
+This category is for locations ar [[Palmo Plaza]], the central square of [[Palmo]], the [[Capital|capital]] [[City|city]] of [[Ghorman]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

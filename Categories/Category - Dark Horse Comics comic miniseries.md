@@ -1,11 +1,22 @@
 ---
 title: "Category:Dark Horse Comics comic miniseries"
+aliases:
+  - "Category:Dark Horse Comics comic miniseries"
+source: "https://starwars.fandom.com/wiki/Category:Dark_Horse_Comics_comic_miniseries"
+revision: 14225946
+archived: 2026-12-21
+categories:
+  - "[[Category - Comic miniseries by publisher]]"
+  - "[[Category - Dark Horse Comics products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Comic book miniseries published by [[Dark Horse Comics]].
 
-# Dark Horse Comics comic miniseries
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Dark_Horse_Comics-%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

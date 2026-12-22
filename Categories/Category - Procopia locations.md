@@ -1,11 +1,18 @@
 ---
 title: "Category:Procopia locations"
+aliases:
+  - "Category:Procopia locations"
+source: "https://starwars.fandom.com/wiki/Category:Procopia_locations"
+revision: 14928181
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Tapani sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Procopia locations
+Locations on [[Procopia - Legends|Procopia]], the capital of the [[Tapani sector - Legends|Tapani sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

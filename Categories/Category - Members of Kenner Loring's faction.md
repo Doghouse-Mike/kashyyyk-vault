@@ -1,11 +1,16 @@
 ---
 title: "Category:Members of Kenner Loring's faction"
+aliases:
+  - "Category:Members of Kenner Loring's faction"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_Kenner_Loring's_faction"
+revision: 15653526
+archived: 2026-12-22
+categories:
+  - "[[Category - Personnel of the Imperial holdouts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of Kenner Loring's faction
+This category page is for members of [[Kenner Loring's faction]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

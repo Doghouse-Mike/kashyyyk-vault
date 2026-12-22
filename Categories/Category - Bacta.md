@@ -1,15 +1,23 @@
 ---
 title: "Category:Bacta"
+aliases:
+  - "Category:Bacta"
+source: "https://starwars.fandom.com/wiki/Category:Bacta"
+revision: 15632405
+archived: 2026-12-21
+categories:
+  - "[[Category - Drugs and medicine]]"
+kind: "Medicine"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Bacta
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%90%E1%83%A5%E1%83%A2%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (50)
+## Pages in this category (51)
 
 - [[Alazhi]]
 - [[Alazhi - Legends|Alazhi/Legends]]
@@ -46,6 +54,7 @@ tags:
 - [[Bio-Bacta]]
 - [[Booster of wampa strength]]
 - [[Burst injector]]
+- [[Category - Bacta tanks|Category:Bacta tanks]]
 - [[E-Bacta Shot]]
 - [[Flexpoly bacta suit]]
 - [[Kavam]]

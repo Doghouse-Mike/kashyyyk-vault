@@ -1,11 +1,19 @@
 ---
 title: "Category:Carrack-class light cruisers"
+aliases:
+  - "Category:Carrack-class light cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Carrack-class_light_cruisers"
+revision: 12000420
+archived: 2026-12-21
+categories:
+  - "[[Category - Damorian Manufacturing Corporation products]]"
+  - "[[Category - Light cruisers]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Carrack-class light cruisers
+This category is for [[Carrack-class light cruiser - Legends|*Carrack*-class light cruisers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

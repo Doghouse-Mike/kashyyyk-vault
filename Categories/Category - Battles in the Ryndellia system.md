@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Ryndellia system"
+aliases:
+  - "Category:Battles in the Ryndellia system"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Ryndellia_system"
+revision: 12394468
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by system]]"
+  - "[[Category - Battles in the Ryndellian sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Ryndellia system
+Battles, missions, conflicts, etc. in the [[Ryndellia system - Legends|Ryndellia system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

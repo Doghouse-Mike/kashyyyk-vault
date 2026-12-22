@@ -1,11 +1,17 @@
 ---
 title: "Category:Dealer droid models"
+aliases:
+  - "Category:Dealer droid models"
+source: "https://starwars.fandom.com/wiki/Category:Dealer_droid_models"
+revision: 14125649
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid models by purpose]]"
+  - "[[Category - Service droid models]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dealer droid models
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,9 +3,10 @@ title: "SE-Vigilant automated sensor beacon"
 aliases:
   - "SE-Vigilant Automated Sensor Beacon"
 source: "https://starwars.fandom.com/wiki/SE-Vigilant_automated_sensor_beacon"
-revision: 14989121
-archived: 2026-12-03
+revision: 15895987
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Emplacement sensors]]"
   - "[[Category - Fabritech products]]"
   - "[[Category - General purpose sensors]]"

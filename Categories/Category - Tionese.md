@@ -1,11 +1,19 @@
 ---
 title: "Category:Tionese"
+aliases:
+  - "Category:Tionese"
+source: "https://starwars.fandom.com/wiki/Category:Tionese"
+revision: 15551315
+archived: 2026-12-22
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Individuals by planet]]"
+  - "[[Category - Tionese culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tionese
+This category is for [[Tionese (group) - Legends|Tionese]] and other individuals from the [[Tion Hegemony - Legends|Tion Hegemony]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

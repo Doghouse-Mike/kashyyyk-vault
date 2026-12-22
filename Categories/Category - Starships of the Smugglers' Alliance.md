@@ -1,11 +1,19 @@
 ---
 title: "Category:Starships of the Smugglers' Alliance"
+aliases:
+  - "Category:Starships of the Smugglers' Alliance"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Smugglers'_Alliance"
+revision: 15558360
+archived: 2026-12-22
+categories:
+  - "[[Category - Personal starships]]"
+  - "[[Category - Smuggler starships]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of the Smugglers' Alliance
+This category is for starships operated by the [[Smugglers' Alliance]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

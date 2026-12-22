@@ -1,15 +1,30 @@
 ---
 title: "Category:Birds"
+aliases:
+  - "Category:Birds"
+source: "https://starwars.fandom.com/wiki/Category:Birds"
+revision: 15313978
+archived: 2026-12-21
+categories:
+  - "[[Category - Reptiles]]"
+  - "[[Category - Vertebrates]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Bird|Birds]] and avians. As with all creature categories, it includes only **species**, not individual creatures.
 
-# Birds
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:V%C3%B6gel)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Aves)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Oiseaux)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%A0%E1%83%98%E1%83%9C%E1%83%95%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ku%C5%9Flar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (347)
+## Pages in this category (357)
 
 - [[Agr]]
 - [[Ak]]
@@ -57,6 +72,16 @@ tags:
 - [[Carrion bird (Saleucami)]]
 - [[Carrion bird - Legends|Carrion bird/Legends]]
 - [[Carrion deathbird]]
+- [[Category - Avian and airborne sentient species|Category:Avian and airborne sentient species]]
+- [[Category - Cranes|Category:Cranes]]
+- [[Category - Crows|Category:Crows]]
+- [[Category - Flightless birds|Category:Flightless birds]]
+- [[Category - Hawks|Category:Hawks]]
+- [[Category - Hens|Category:Hens]]
+- [[Category - Ibbot species|Category:Ibbot species]]
+- [[Category - Porgs|Category:Porgs]]
+- [[Category - Sparrows|Category:Sparrows]]
+- [[Category - Wind-trusters|Category:Wind-trusters]]
 - [[Cerulean skycatcher]]
 - [[Churi]]
 - [[Churi - Legends|Churi/Legends]]

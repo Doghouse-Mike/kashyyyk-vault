@@ -1,8 +1,8 @@
 ---
 title: "Yavinian doodar"
 source: "https://starwars.fandom.com/wiki/Yavinian_doodar"
-revision: 15725283
-archived: 2026-12-03
+revision: 15899979
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Carnivorous creatures]]"
@@ -61,6 +61,12 @@ The Yavinian doodar first appeared in "[[Sagrona Teema]]," the second episode of
 - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Sagrona Teema]]" (First appearance) (First identified as Reptilian doodar)
+
+### Non-canon appearances
+
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Trust Exercise!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 

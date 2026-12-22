@@ -3,8 +3,8 @@ title: "Darth Vader's diary"
 aliases:
   - "Vader's diary"
 source: "https://starwars.fandom.com/wiki/Darth_Vader's_diary"
-revision: 15884301
-archived: 2026-12-02
+revision: 15895958
+archived: 2026-12-21
 categories:
   - "[[Category - Journals and memoirs]]"
   - "[[Category - Non-canon Legends articles]]"
@@ -92,19 +92,19 @@ The stormtroopers found Vader's illustrations next and considered them to be of 
 
 > "*This day is not going in my diary.*"
 >
-> ―Darth Vader, after the embarassing events of "Escape from the Jedi Temple"
+> ―Darth Vader, after the embarrassing events of "Escape from the Jedi Temple"
 >
 
-!["Lunch Break," the story which introduced the diary, was published in Star Wars Tales 16 (cover depicted).|250](https://static.wikia.nocookie.net/starwars/images/4/49/Starwarstales16.jpg/revision/latest/scale-to-width-down/800)
+!["Lunch Break," the story that introduced the diary, was published in Star Wars Tales 16 (cover depicted).|250](https://static.wikia.nocookie.net/starwars/images/4/49/Starwarstales16.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> "Lunch Break," the story which introduced the diary, was published in Star Wars Tales 16 (cover depicted).
+> "Lunch Break," the story that introduced the diary, was published in Star Wars Tales 16 (cover depicted).
 
-"Lunch Break," the story which introduced the diary, was published in *Star Wars Tales* 16 (cover depicted).
+"Lunch Break," the story that introduced the diary, was published in *Star Wars Tales* 16 (cover depicted).
 
-Darth Vader's diary first appeared in "[[Lunch Break]]," a [[Canon|non-canon]] [[Star Wars comic books|comic]] written and illustrated by [[Jon Adams|Jonathan Adams]] and released in *[[Star Wars Tales]]*' [[Star Wars Tales 16|sixteenth issue]],[^Lunch-1] published on [[June 25]], [[2003]] by [[Dark Horse Comics]].[^Marvel-5] Its title was given only as "Vader's diary" in the comic,[^Lunch-1] and was fully given as "Darth Vader's diary" in the [[Comics Link]] department of the [[Star Wars Insider 72|seventy-second issue]] of *[[Star Wars Insider]]*,[^Insider-6] published on [[December 2]], 2003.[^Insider-date-7]
+Darth Vader's diary first appeared in "[[Lunch Break]]," a [[Canon|non-canon]] [[Star Wars comic books|comic]] written and illustrated by [[Jon Adams|Jonathan Adams]] and released in *[[Star Wars Tales]]*' [[Star Wars Tales 16|sixteenth issue]],[^Lunch-1] published on [[June 25]], [[2003]], by [[Dark Horse Comics]].[^Marvel-5] Its title was given only as "Vader's diary" in the comic,[^Lunch-1] and was fully given as "Darth Vader's diary" in the [[Comics Link]] department of the [[Star Wars Insider 72|seventy-second issue]] of *[[Star Wars Insider]]*,[^Insider-6] published on [[December 2]], 2003.[^Insider-date-7]
 
-The diary was additionally mentioned in "[[Escape from the Jedi Temple]]," the fourth episode of the [[LEGO Star Wars|LEGO]] animated series *[[LEGO Star Wars - The Yoda Chronicles|LEGO Star Wars: The Yoda Chronicles]]*,[^Escape-4] which aired on [[Disney XD]] on [[May 4]], [[2014]].[^AirDate-8] In the episode, set in [[0 ABY - Legends|0 ABY]],[^Date-0ABY-9] Vader crash lands his [[Darth Vader's TIE Advanced - Legends|TIE fighter]] on[^Escape-4] the [[Planet - Legends|planet]][^NEC-2] [[Naboo - Legends|Naboo]] after failing to capture the [[YT-1300 light freighter - Legends|YT-1300 light freighter]] [[Millennium Falcon - Legends|*Millennium Falcon*]] and being frightened by the [[Force ghost - Legends|Force ghost]] of [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]],[^Escape-4] his former [[Jedi Master - Legends|Jedi Master]].[^NEC-2] There, Vader encounters the [[Gungan - Legends|Gungan]] [[Jar Jar Binks - Legends|Jar Jar Binks]], who recognizes Vader as Anakin Skywalker and introduces him as "Uncle Ani" to his [[Youngling - Legends|children]]: [[Jay Jay]], [[Jee Jee]], and [[Jo Jo]]. The children pile on top of Vader, drawing [[Flower - Legends|flowers]] in crayon on his [[Armor - Legends|armor]] and hitting him playfully. After managing to stand up, Vader angrily comments that the day's events will not be recorded in his diary before being pulled back down to the ground.[^Escape-4]
+The diary was additionally mentioned in "[[Escape from the Jedi Temple]]," the fourth episode of the [[LEGO Star Wars|LEGO]] animated series *[[LEGO Star Wars - The Yoda Chronicles|LEGO Star Wars: The Yoda Chronicles]]*,[^Escape-4] which aired on [[Disney XD]] on [[May 4]], [[2014]].[^AirDate-8] In the episode, set in 0 [['ABY-BBY' dating system - Legends|ABY]],[^Date-0ABY-9] Vader crash lands his [[Darth Vader's TIE Advanced - Legends|TIE fighter]] on[^Escape-4] the [[Planet - Legends|planet]][^NEC-2] [[Naboo - Legends|Naboo]] after failing to capture the [[YT-1300 light freighter - Legends|YT-1300 light freighter]] [[Millennium Falcon - Legends|*Millennium Falcon*]] and being frightened by the [[Force ghost - Legends|Force ghost]] of [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]],[^Escape-4] his former [[Jedi Master - Legends|Jedi Master]].[^NEC-2] There, Vader encounters the [[Gungan - Legends|Gungan]] [[Jar Jar Binks - Legends|Jar Jar Binks]], who recognizes Vader as Anakin Skywalker and introduces him as "Uncle Ani" to his [[Youngling - Legends|children]]: [[Jay Jay]], [[Jee Jee]], and [[Jo Jo]]. The children pile on top of Vader, drawing [[Flower - Legends|flowers]] in crayon on his [[Armor - Legends|armor]] and hitting him playfully. After managing to stand up, Vader angrily comments that the day's events will not be recorded in his diary before being pulled back down to the ground.[^Escape-4]
 
 ## Appearances
 
@@ -125,10 +125,10 @@ The diary was additionally mentioned in "[[Escape from the Jedi Temple]]," the f
 
 [^Lunch-1]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Lunch Break]]" — [[Star Wars Tales 16|*Star Wars Tales* 16]]
 [^NEC-2]: *[[The New Essential Chronology]]*
-[^Lunch-date-3]: "[[Lunch Break]]" takes place in between when [[Anakin Skywalker - Legends|Darth Vader]] learns of the existence of [[Luke Skywalker - Legends|Luke Skywalker]] and his [[Duel on Cloud City - Legends|duel]] with him on [[Cloud City - Legends|Cloud City]]. The former event occurs in [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which *[[The New Essential Chronology]]* dates to [[0 BBY - Legends|0 BBY]], and the latter event is dated to [[3 ABY - Legends|3 ABY]], also by *The New Essential Chronology*. Therefore, [[Bob (stormtrooper)|Bob's]] theft of Vader's diary must have occurred between 0 [[Galactic Standard Calendar|ABY]] and 3 ABY.
+[^Lunch-date-3]: "[[Lunch Break]]" takes place in between when [[Anakin Skywalker - Legends|Darth Vader]] learns of the existence of [[Luke Skywalker - Legends|Luke Skywalker]] and his [[Duel on Cloud City - Legends|duel]] with him on [[Cloud City - Legends|Cloud City]]. The former event occurs in [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which *[[The New Essential Chronology]]* dates to [[0 BBY - Legends|0 BBY]], and the latter event is dated to [[3 ABY - Legends|3 ABY]], also by *The New Essential Chronology*. Therefore, [[Bob (stormtrooper)|Bob's]] theft of Vader's diary must have occurred between 0 [['ABY-BBY' dating system - Legends|ABY]] and 3 ABY.
 [^Escape-4]: ![Yoda Chronicles mini logo|148](https://static.wikia.nocookie.net/starwars/images/9/95/Yoda_Chronicles_mini_logo.png/revision/latest/scale-to-width-down/800) *[[LEGO Star Wars - The Yoda Chronicles|LEGO Star Wars: The Yoda Chronicles]]* — "[[Escape from the Jedi Temple]]"
 [^Marvel-5]: [Star Wars Tales (1999) #16](https://www.marvel.com/comics/issue/53994/star_wars_tales_1999_16) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20210714031532/https://www.marvel.com/comics/issue/53994/star_wars_tales_1999_16))
 [^Insider-6]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Comics Link]]" — [[Star Wars Insider 72|*Star Wars Insider* 72]]
 [^Insider-date-7]: [Obi-Wan Exposed in *Insider* #72](https://web.archive.org/web/20050402023121/https://www.starwars.com/community/news/2003/11/news20031105.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2003/11/news20031105.html) is defunct)
-[^AirDate-8]: [[Michael Price]] ([@mikepriceinla](https://twitter.com/mikepriceinla)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/mikepriceinla/status/459467857357582336)): "LEGO Star Wars fans: THE NEW YODA CHRONICLES (written by me) premieres on #DisneyXD May 4 at 7PM! More info soon. pic.twitter.com/InYku1UPle" ([backup link](https://web.archive.org/web/20200814122542/https://twitter.com/mikepriceinla/status/459467857357582336))
-[^Date-0ABY-9]: The main storyline of *[[LEGO Star Wars - The Yoda Chronicles|LEGO Star Wars: The Yoda Chronicles]]* takes place immediately after the [[Battle of Yavin]], which *[[The New Essential Chronology]]* dates to [[0 ABY - Legends|0 ABY]].
+[^AirDate-8]: [[Michael Price]] ([@mikepriceinla](https://twitter.com/mikepriceinla)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/mikepriceinla/status/459467857357582336) on [[April 24]], [[2014]]): "LEGO Star Wars fans: THE NEW YODA CHRONICLES (written by me) premieres on #DisneyXD May 4 at 7PM! More info soon. pic.twitter.com/InYku1UPle" ([backup link](https://web.archive.org/web/20200814122542/https://twitter.com/mikepriceinla/status/459467857357582336))
+[^Date-0ABY-9]: The main storyline of *[[LEGO Star Wars - The Yoda Chronicles|LEGO Star Wars: The Yoda Chronicles]]* takes place immediately after the [[Battle of Yavin - Legends|Battle of Yavin]], which *[[The New Essential Chronology]]* dates to [[0 ABY - Legends|0 ABY]].

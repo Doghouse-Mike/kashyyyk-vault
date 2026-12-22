@@ -1,15 +1,28 @@
 ---
 title: "Category:Farmers"
+aliases:
+  - "Category:Farmers"
+source: "https://starwars.fandom.com/wiki/Category:Farmers"
+revision: 15628353
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Farmer|Farmers]], ranchers, and herders.
 
-# Farmers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Granjeros)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Fermiers)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%94%E1%83%A0%E1%83%9B%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%87ift%C3%A7iler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (269)
+## Pages in this category (270)
 
 - [[Abano]]
 - [[Ahlan Matale]]
@@ -33,6 +46,7 @@ tags:
 - [[Casiss Midagatis]]
 - [[Casiss - Legends|Casiss/Legends]]
 - [[Cassa Veila]]
+- [[Category - Moisture farmers|Category:Moisture farmers]]
 - [[Cavvie]]
 - [[Chates' father]]
 - [[Claine]]

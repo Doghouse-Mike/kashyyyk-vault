@@ -3,8 +3,8 @@ title: "List of Legends audio productions"
 aliases:
   - "List of Star Wars Audio Books"
 source: "https://starwars.fandom.com/wiki/List_of_Legends_audio_productions"
-revision: 15877426
-archived: 2026-12-02
+revision: 15893873
+archived: 2026-12-21
 categories:
   - "[[Category - Media timelines]]"
 kind: "Media"
@@ -272,7 +272,7 @@ This **list of audio productions** from the [[Star Wars Legends|*Star Wars* Lege
 | [^Text-1]: Date established in narrative text.
 [^TEC-2]: [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 [^ERC-3]: *[[The Essential Reader's Companion]]*
-[^RoT-Date-4]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Rule of Two FAQ - warning, very mild spoilers](https://web.archive.org/web/20090309062525/https://blogs.starwars.com/DrewK/9) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DrewK/9) is defunct)
+[^RoT-Date-4]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Rule of Two FAQ - warning, very mild spoilers](https://web.archive.org/web/20090309062525/https://blogs.starwars.com/drewk/9) — [[Drew Karpyshyn]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/drewk/9) is defunct)
 [^DoEDate-5]: The events of *[[Darth Bane - Dynasty of Evil|Darth Bane: Dynasty of Evil]]* take place twenty [[Standard year - Legends|years]] after the [[Seventh Battle of Ruusan]], which *[[The New Essential Chronology]]* dates to [[1000 BBY - Legends|1000 BBY]], twenty years before [[980 BBY]].
 [^LockdownDate-6]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 146|*Star Wars Insider* 146]]
 [^TPMDate-7]: Adaptation of [[Star Wars - Episode I The Phantom Menace|*Star Wars* Episode I *The Phantom Menace*]] which the *[[The Essential Reader's Companion]]* dates to [[32 BBY - Legends|32 BBY]]

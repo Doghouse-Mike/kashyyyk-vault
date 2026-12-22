@@ -1,15 +1,28 @@
 ---
 title: "Category:Galactic Empire space stations"
+aliases:
+  - "Category:Galactic Empire space stations"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Empire_space_stations"
+revision: 14119966
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Empire locations]]"
+  - "[[Category - Space stations by affiliation]]"
+  - "[[Category - Underpopulated categories]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Space station - Legends|space stations]] affiliated with the [[Galactic Empire - Legends|Galactic Empire]].
 
-# Galactic Empire space stations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%A1%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk_uzay_istasyonlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (134)
+## Pages in this category (136)
 
 - [[Achtnak Turbine Station]]
 - [[AL-82673]]
@@ -23,6 +36,8 @@ tags:
 - [[Bakura Imperial Repair Station]]
 - [[Bannistar Station]]
 - [[Calderos Station]]
+- [[Category - Galactic Empire shipyards|Category:Galactic Empire shipyards]]
+- [[Category - Imperial dockyards|Category:Imperial dockyards]]
 - [[Colossus]]
 - [[Comm Center]]
 - [[Communications Research Station]]

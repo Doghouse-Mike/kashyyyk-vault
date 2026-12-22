@@ -1,11 +1,17 @@
 ---
 title: "Category:Medical injectors"
+aliases:
+  - "Category:Medical injectors"
+source: "https://starwars.fandom.com/wiki/Category:Medical_injectors"
+revision: 5347476
+archived: 2026-12-22
+categories:
+  - "[[Category - Medical tools]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Medical injectors
+This category is for medical injectors.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

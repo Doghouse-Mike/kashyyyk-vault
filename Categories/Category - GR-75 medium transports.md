@@ -1,11 +1,25 @@
 ---
 title: "Category:GR-75 medium transports"
+aliases:
+  - "Category:GR-75 medium transports"
+source: "https://starwars.fandom.com/wiki/Category:GR-75_medium_transports"
+revision: 15650998
+archived: 2026-12-21
+categories:
+  - "[[Category - Gallofree Yards, Inc. products]]"
+  - "[[Category - Transports]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[GR-75 medium transport - Legends|GR-75 medium transports]].
 
-# GR-75 medium transports
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:GR-75_Transporter)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Transportes_medianos_GR-75)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:GR-75_%E1%83%A1%E1%83%90%E1%83%A8%E1%83%A3%E1%83%90%E1%83%9A%E1%83%9D_%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%9B%E1%83%A7%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

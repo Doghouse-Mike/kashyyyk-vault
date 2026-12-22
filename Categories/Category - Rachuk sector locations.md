@@ -1,11 +1,17 @@
 ---
 title: "Category:Rachuk sector locations"
+aliases:
+  - "Category:Rachuk sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Rachuk_sector_locations"
+revision: 14887485
+archived: 2026-12-22
+categories:
+  - "[[Category - Colonies locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rachuk sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

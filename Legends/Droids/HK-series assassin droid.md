@@ -5,8 +5,8 @@ aliases:
   - "HK protocol droid"
   - "HK-series"
 source: "https://starwars.fandom.com/wiki/HK-series_assassin_droid"
-revision: 15408978
-archived: 2026-12-02
+revision: 15894487
+archived: 2026-12-21
 categories:
   - "[[Category - Assassin droid models]]"
   - "[[Category - Droid lines]]"
@@ -118,6 +118,7 @@ In cut content of Knights of the Old Republic II, HK-50s were to be destroyed by
 - [[Knights of the Old Republic 20|*Knights of the Old Republic* 20]]
 - [[Knights of the Old Republic 21|*Knights of the Old Republic* 21]]
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[The Old Republic - Revan|The Old Republic: Revan]]* (and [[The Old Republic - Revan (audiobook)|audiobook]]) (Mentioned only)
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - [[Red Harvest (novel)|*Red Harvest*]] (and [[Red Harvest (audiobook)|audiobook]])
@@ -143,7 +144,7 @@ In cut content of Knights of the Old Republic II, HK-50s were to be destroyed by
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [HK-47](https://web.archive.org/web/20110208074238/http://starwars.com/databank/droid/hk47/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/droid/hk47/index.html) is defunct)
-- [HK-51](https://www.swtor.com/holonet/companions/hk-51) on [[The Holonet|*The Old Republic* Holonet]] ([backup link](https://web.archive.org/web/20190629114951/https://www.swtor.com/holonet/companions/hk-51))
+- [HK-51](https://web.archive.org/web/20190629114951/https://www.swtor.com/holonet/companions/hk-51) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](https://www.swtor.com/holonet/companions/hk-51) is defunct)
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]] (Picture only)
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Edge of Darkness]]* Card: [Assassin Droid](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/edge-of-darkness/assassin-droid-edge-of-darkness-83-2)  ([backup link](https://web.archive.org/web/20221001051959/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/edge-of-darkness/assassin-droid-edge-of-darkness-83-2)) (Picture only)
 - [The Killing Cold](https://web.archive.org/web/20190608001506/https://www.fantasyflightgames.com/en/news/2015/11/2/the-killing-cold) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com)  ([original link](https://www.fantasyflightgames.com/en/news/2015/11/2/the-killing-cold) is obsolete)
@@ -179,5 +180,5 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/HK-Series_Assassin_Droid)
 
 - Related categories:
-- HK-series assassin droid models
-- HK-series assassin droids
+- [[Category - HK-series assassin droid models|HK-series assassin droid models]]
+- [[Category - HK-series assassin droids|HK-series assassin droids]]

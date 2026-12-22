@@ -5,8 +5,8 @@ aliases:
   - "The Clone Wars: Who Are the Jedi?"
   - "Who Are the Jedi?"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Who_Are_the_Jedi?"
-revision: 15552612
-archived: 2026-12-03
+revision: 15888722
+archived: 2026-12-21
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - Legends media]]"
@@ -107,7 +107,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Asteroid - Legends\|Asteroid]] - [[Bridge (starship) - Legends\|Bridge]] - [[Chosen One - Legends\|Chosen One]] - [[Cybernetics - Legends\|Cybernetics]] - [[Eye - Legends\|Eye]] - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Force barrier - Legends\|Force barrier]]   - [[Force jump - Legends\|Force jump]]   - [[Force lightning - Legends\|Force lightning]]     - [[Electric Judgment]]   - [[Force ghost - Legends\|Force ghost]]   - [[Force vision - Legends\|Force vision]]   - [[Mind trick - Legends\|Mind trick]]   - [[Psychometry - Legends\|Psychometry]]   - [[Telekinesis - Legends\|Telekinesis]]   - [[Telepathy - Legends\|Telepathy]] - [[HoloNet - Legends\|HoloNet]] - [[Hyperspace - Legends\|Hyperspace]] - [[I have a bad feeling about this]] - [[Jedi Code - Legends\|Jedi Code]] - [[Limb - Legends\|Limb]] - [[Lightsaber combat - Legends\|Lightsaber combat]]   - [[Jar'Kai - Legends\|Jar'Kai]]   - [[Rising Whirlwind]]   - [[Form IV - Legends\|Form IV: Ataru]]   - [[Form V - Legends\|Form V: Shien / Djem So]]   - [[Form VII - Legends\|Form VII: Juyo / Vaapad]] - [[Marriage - Legends\|Marriage]] - [[Slavery - Legends\|Slavery]] - [[Tattoo - Legends\|Tattoo]] - [[Time - Legends\|Time]] - [[Water - Legends\|Water]] - [[Zombie - Legends\|Zombie]] |
+| - [[Asteroid - Legends\|Asteroid]] - [[Bridge (starship) - Legends\|Bridge]] - [[Chosen One - Legends\|Chosen One]] - [[Cybernetics - Legends\|Cybernetics]] - [[Eye - Legends\|Eye]] - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Force barrier - Legends\|Force barrier]]   - [[Force jump - Legends\|Force jump]]   - [[Force lightning - Legends\|Force lightning]]   - [[Force ghost - Legends\|Force ghost]]   - [[Force vision - Legends\|Force vision]]   - [[Mind trick - Legends\|Mind trick]]   - [[Psychometry - Legends\|Psychometry]]   - [[Telekinesis - Legends\|Telekinesis]]   - [[Telepathy - Legends\|Telepathy]] - [[HoloNet - Legends\|HoloNet]] - [[Hyperspace - Legends\|Hyperspace]] - [[I have a bad feeling about this]] - [[Jedi Code - Legends\|Jedi Code]] - [[Limb - Legends\|Limb]] - [[Lightsaber combat - Legends\|Lightsaber combat]]   - [[Jar'Kai - Legends\|Jar'Kai]]   - [[Rising Whirlwind]]   - [[Form IV - Legends\|Form IV: Ataru]]   - [[Form V - Legends\|Form V: Shien / Djem So]]   - [[Form VII - Legends\|Form VII: Juyo / Vaapad]] - [[Marriage - Legends\|Marriage]] - [[Slavery - Legends\|Slavery]] - [[Tattoo - Legends\|Tattoo]] - [[Time - Legends\|Time]] - [[Water - Legends\|Water]] - [[Zombie - Legends\|Zombie]] |
 | --- |
 
 ## Notes and references

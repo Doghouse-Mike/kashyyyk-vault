@@ -1,11 +1,17 @@
 ---
 title: "Category:Imperial Security Bureau specializations"
+aliases:
+  - "Category:Imperial Security Bureau specializations"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Security_Bureau_specializations"
+revision: 15674140
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Security Bureau positions]]"
+  - "[[Category - Imperial military specializations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Security Bureau specializations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

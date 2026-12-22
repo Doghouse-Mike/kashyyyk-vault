@@ -3,8 +3,8 @@ title: "Flametrooper"
 aliases:
   - "Flametrooper (Galactic Empire)"
 source: "https://starwars.fandom.com/wiki/Flametrooper"
-revision: 15499122
-archived: 2026-12-02
+revision: 15902307
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire stormtrooper variants]]"

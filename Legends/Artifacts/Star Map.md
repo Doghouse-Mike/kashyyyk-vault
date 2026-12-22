@@ -4,8 +4,8 @@ aliases:
   - "Star Maps"
   - "Star map sphere"
 source: "https://starwars.fandom.com/wiki/Star_Map"
-revision: 15788433
-archived: 2026-12-03
+revision: 15894101
+archived: 2026-12-21
 categories:
   - "[[Category - Dark side artifacts]]"
   - "[[Category - Force-sensitive objects]]"
@@ -177,6 +177,7 @@ When the player finds the fifth and final Star Map, its animation will be differ
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Mentioned only)
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 

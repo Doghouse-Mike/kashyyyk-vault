@@ -4,8 +4,8 @@ aliases:
   - "Pathfinders 2"
   - "The High Republic Adventures: Pathfinders 2"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_2"
-revision: 15790987
-archived: 2026-12-03
+revision: 15886396
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -129,7 +129,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Braid]]   - [[Padawan braid]] - [[Clothing]]   - [[Goggles]]   - [[Robe]]     - [[Jedi apparel]]   - [[Sash]]     - [[Padawan sash]] - [[Dark matter]] (Mentioned only) - [[Death]] - [[Distress signal]] - [[Fishing]] (Mentioned only) - [[Foodstuff]] - [[The Force]]   - [[Force power]]     - [[Force sense]]     - [[Telekinesis]]       - [[Force push]]   - [[Force-sensitive]] - [[Galaxy]] - [[Gravity]] - [[High Republic crest]] - [[Hull]] - [[Hyperspace]]   - [[Hyperspace anomaly]] - [[Hyperspace route]]   - Unidentified hyperspace route (First appearance) - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]]     - "[[May the Force be with you]]" - [[Laser]] - [[Lekku]] - [[Lightsaber combat]] - [[Map]] (Mentioned only) - [[Near-human (2)\|Near-human]] - [[Realspace]] - [[Red sigil]] - [[Sector]] - [[Star]] - [[Star system]] |
+| - [[Braid]]   - [[Padawan braid]] - [[Clothing]]   - [[Goggles]]   - [[Robe]]     - [[Jedi apparel]]   - [[Sash]]     - [[Padawan sash]] - [[Dark matter]] (Mentioned only) - [[Death]] - [[Distress signal]] - [[Fishing]] (Mentioned only) - [[Foodstuff]] - [[The Force]]   - [[Force power]]     - [[Force sense]]     - [[Telekinesis]]       - [[Force push]]   - [[Force-sensitive]] - [[Galaxy]] - [[Gravity]] - [[High Republic crest]] - [[Hull]] - [[Hyperspace]]   - [[Hyperspace anomaly]] - [[Hyperspace route]]   - Unidentified hyperspace route (First appearance) - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]]     - "[[May the Force be with you]]"     - "[[Thank the Force]]" - [[Laser]] - [[Lekku]] - [[Lightsaber combat]] - [[Map]] (Mentioned only) - [[Near-human (2)\|Near-human]] - [[Realspace]] - [[Red sigil]] - [[Sector]] - [[Star]] - [[Star system]] |
 | --- |
 
 ## Sources

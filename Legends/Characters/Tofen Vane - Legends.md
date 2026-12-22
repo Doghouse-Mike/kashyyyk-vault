@@ -3,8 +3,8 @@ title: "Tofen Vane/Legends"
 aliases:
   - "Tofen Vane/Legends"
 source: "https://starwars.fandom.com/wiki/Tofen_Vane/Legends"
-revision: 15595200
-archived: 2026-12-03
+revision: 15905210
+archived: 2026-12-21
 categories:
   - "[[Category - Aces]]"
   - "[[Category - Confederacy of Independent Systems naval personnel]]"
@@ -59,7 +59,7 @@ tags:
 
 ## Biography
 
-The son of Harko and Elodore Vane, Tofen grew up being [[Force-sensitive - Legends|Force-sensitve]], but his mother along with [[Dooku - Legends|Dooku]] hid his Force-sensitivity from the Jedi. This allowed Tofen to grow up on Valahari where he became a skilled [[Technician - Legends|mechanic]] and considered Dooku a close family friend. He married a woman named Omi. Like his father, Tofen grew to resent the Republic, due to it raising in taxes and decided to remain neutral in the [[Clone Wars - Legends|Clone Wars]].
+The son of Harko and Elodore Vane, Tofen grew up being [[Force-sensitive - Legends|Force-sensitive]], but his mother along with [[Dooku - Legends|Dooku]] hid his Force-sensitivity from the Jedi. This allowed Tofen to grow up on Valahari where he became a skilled [[Technician - Legends|mechanic]] and considered Dooku a close family friend. He married a woman named Omi. Like his father, Tofen grew to resent the Republic, due to it raising in taxes and decided to remain neutral in the [[Clone Wars - Legends|Clone Wars]].
 
 He once [[Podracing - Legends|podraced]] against [[Galactic Republic - Legends|Republic]] hero [[Anakin Skywalker - Legends|Anakin Skywalker]], but later joined the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] after his father, [[Harko Vane]], [[Death - Legends|died]] in what looked as a Republic attack—which was secretly orchestrated by [[Count - Legends|Count]] [[Dooku - Legends|Dooku]] as part of winning Valahari and the House of Vane, of which Dooku was an old friend, over to the side of the Separatists—and become a hero of the war himself.
 

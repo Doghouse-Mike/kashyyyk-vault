@@ -1,15 +1,27 @@
 ---
 title: "Category:Coruscant residential buildings"
+aliases:
+  - "Category:Coruscant residential buildings"
+source: "https://starwars.fandom.com/wiki/Category:Coruscant_residential_buildings"
+revision: 12236735
+archived: 2026-12-21
+categories:
+  - "[[Category - Coruscant buildings]]"
+  - "[[Category - Residential buildings]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Residential buildings on [[Coruscant - Legends|Coruscant]].
 
-# Coruscant residential buildings
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Edificios_residenciales_de_Coruscant)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%A3%E1%83%A1%E1%83%90%E1%83%9C%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%AA%E1%83%AE%E1%83%9D%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%A8%E1%83%94%E1%83%9C%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (45)
+## Pages in this category (46)
 
 - [[17 Gallifrey Lane]]
 - [[500 Republica]]
@@ -19,6 +31,7 @@ tags:
 - [[Ambassadorial habitation pyramid]]
 - [[Bezz Drexx's tower]]
 - [[Cantham House - Legends|Cantham House/Legends]]
+- [[Category - Coruscant apartments|Category:Coruscant apartments]]
 - [[CF VetCenter]]
 - [[Cloud Paradise]]
 - [[Coruscant Arms]]

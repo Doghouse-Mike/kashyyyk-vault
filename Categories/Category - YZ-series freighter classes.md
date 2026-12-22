@@ -1,11 +1,18 @@
 ---
 title: "Category:YZ-series freighter classes"
+aliases:
+  - "Category:YZ-series freighter classes"
+source: "https://starwars.fandom.com/wiki/Category:YZ-series_freighter_classes"
+revision: 15651414
+archived: 2026-12-22
+categories:
+  - "[[Category - Corellian Engineering Corporation products]]"
+  - "[[Category - Freighter classes]]"
+  - "[[Category - Starship class variants and subclasses]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# YZ-series freighter classes
+This category is for the [[YZ series]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

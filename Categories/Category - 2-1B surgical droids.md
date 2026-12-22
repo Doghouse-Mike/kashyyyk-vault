@@ -1,11 +1,25 @@
 ---
 title: "Category:2-1B surgical droids"
+aliases:
+  - "Category:2-1B surgical droids"
+source: "https://starwars.fandom.com/wiki/Category:2-1B_surgical_droids"
+revision: 14120827
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - Droids with masculine programming]]"
+  - "[[Category - Industrial Automaton products]]"
+  - "[[Category - Medical droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[2-1B surgical droid - Legends|2-1B surgical droids]]
 
-# 2-1B surgical droids
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:2-1B_%E1%83%A5%E1%83%98%E1%83%A0%E1%83%A3%E1%83%A0%E1%83%92%E1%83%98_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:2-1B_cerrahi_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

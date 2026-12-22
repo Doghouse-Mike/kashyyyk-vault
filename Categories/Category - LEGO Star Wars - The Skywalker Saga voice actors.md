@@ -1,11 +1,21 @@
 ---
 title: "Category:LEGO Star Wars: The Skywalker Saga voice actors"
+aliases:
+  - "Category:LEGO Star Wars: The Skywalker Saga voice actors"
+source: "https://starwars.fandom.com/wiki/Category:LEGO_Star_Wars:_The_Skywalker_Saga_voice_actors"
+revision: 13243701
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars video game voice actors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For voice actors who contributed to *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]*.
 
-# LEGO Star Wars: The Skywalker Saga voice actors
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:LEGO_Star_Wars:_The_Skywalker_Saga_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

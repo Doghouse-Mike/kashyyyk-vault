@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: The Clone Wars Comic 6.46"
   - "Star Wars: The Clone Wars Comic UK 6.46"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_Comic_6.46"
-revision: 15634571
-archived: 2026-12-03
+revision: 15901359
+archived: 2026-12-21
 categories:
   - "[[Category - 2013 miscellaneous releases]]"
   - "[[Category - Star Wars Comic issues]]"
@@ -14,6 +14,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|media] Star Wars: The Clone Wars Comic 6.46
+> ![SWtCW Comic 46|250](https://static.wikia.nocookie.net/starwars/images/9/93/SWtCW_Comic_46.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Publication information** | |

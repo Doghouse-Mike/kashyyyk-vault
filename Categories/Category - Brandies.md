@@ -1,11 +1,20 @@
 ---
 title: "Category:Brandies"
+aliases:
+  - "Category:Brandies"
+source: "https://starwars.fandom.com/wiki/Category:Brandies"
+revision: 15627133
+archived: 2026-12-21
+categories:
+  - "[[Category - Liquors]]"
+  - "[[Category - Wines]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Brandies
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Branntweine)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

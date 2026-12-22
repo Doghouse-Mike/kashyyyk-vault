@@ -1,8 +1,8 @@
 ---
 title: "Wasaka-berry pudding"
 source: "https://starwars.fandom.com/wiki/Wasaka-berry_pudding"
-revision: 15883550
-archived: 2026-12-03
+revision: 15891469
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Puddings]]"
@@ -29,9 +29,9 @@ tags:
 > | Plant-based ingredients | [[Wasaka berry - Legends\|Wasaka berry]][^Wookiee-Storybook-1] |
 > | Edible by | [[Wookiee - Legends\|Wookiee]][^Wookiee-Storybook-1] |
 
-**Wasaka-berry pudding** was a [[Color - Legends|brown]] [[Foodstuff - Legends|dessert]] with red specks made from [[Wasaka berry - Legends|wasaka berries]]. The [[Foodstuff - Legends|dish]] was the favorite desert of the [[Wookiee - Legends|Wookiee]] [[Chewbacca - Legends|Chewbacca]].[^Wookiee-Storybook-1] Around [[0 BBY - Legends|0 BBY]],[^Storybook-Date-2] Chewbacca's [[Marriage - Legends|wife]][^Holiday-Special-3] [[Mallatobuck - Legends|Malla]] was planning a surprise party for her husbabd on the Wookiee [[Homeworld - Legends|homeworld]] of [[Kashyyyk]] to celebrate his 200th [[Reproduction - Legends|birthday]]. [[Lumpawaroo - Legends|Lumpy]], Malla and Chewbacca's [[Gender - Legends|son]], volunteered to gather wasaka berries from Kashyyyk's dangerous [[Shadowlands - Legends|lower jungles]] so that Malla could prepare wasaka-berry pudding for the party, however Malla forbade him, citing its danger.[^Wookiee-Storybook-1]
+**Wasaka-berry pudding** was a [[Color - Legends|brown]] [[Foodstuff - Legends|dessert]] with red specks made from [[Wasaka berry - Legends|wasaka berries]]. The [[Foodstuff - Legends|dish]] was the favorite desert of the [[Wookiee - Legends|Wookiee]] [[Chewbacca - Legends|Chewbacca]].[^Wookiee-Storybook-1] Around [[0 BBY - Legends|0 BBY]],[^Storybook-Date-2] Chewbacca's [[Marriage - Legends|wife]][^Holiday-Special-3] [[Mallatobuck - Legends|Malla]] was planning a surprise party for her [[Chewbacca's family - Legends|husband]] on the Wookiee [[Homeworld - Legends|homeworld]] [[Kashyyyk - Legends|Kashyyyk]] to celebrate his 200th [[Reproduction - Legends|birthday]]. [[Lumpawaroo - Legends|Lumpy]], Malla and Chewbacca's [[Gender - Legends|son]], volunteered to gather wasaka berries from Kashyyyk's dangerous [[Shadowlands - Legends|lower jungles]] so that Malla could prepare wasaka-berry pudding for the party, however Malla forbade him, citing its danger.[^Wookiee-Storybook-1]
 
-Lumpy later ignored his mother's instructions and snuck out of their [[Chewbacca's home|home]] to search for the berries alone and eventually ended up lost in Kashyyyk's [[Swamp - Legends|swamps]]. After realizing Lumpy was missing, Malla contacted Chewbacca, who flew to Lumpy's rescue in an [[Explorer craft|explorer craft]] and the pair returned home to enjoyed the party, despite its lack of wasaka-berry pudding.[^Wookiee-Storybook-1]
+Lumpy later ignored his [[Parent - Legends|mother's]] instructions and snuck out of their [[Chewbacca's home|home]] to search for the [[Berry - Legends|berries]] alone and eventually ended up lost in Kashyyyk's [[Swamp - Legends|swamps]]. After realizing Lumpy was missing, Malla contacted Chewbacca, who flew to Lumpy's rescue in an [[Explorer craft|explorer craft]] and the pair returned home to enjoyed the party, despite its lack of wasaka-berry pudding.[^Wookiee-Storybook-1]
 
 ## Behind the scenes
 

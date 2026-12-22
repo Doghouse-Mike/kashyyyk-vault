@@ -3,8 +3,8 @@ title: "Sienn'rha"
 aliases:
   - "Sienn"
 source: "https://starwars.fandom.com/wiki/Sienn'rha"
-revision: 15786454
-archived: 2026-12-03
+revision: 15890028
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Dancers]]"
@@ -66,7 +66,7 @@ Sienn's entry in *[[The Complete Star Wars Encyclopedia]]* inaccurately states t
 - [[The Official Star Wars Fact File 77|*The Official Star Wars Fact File* 77]] TWI 7-10: Twi'leks
 - *[[Galactic Campaign Guide]]*
 - [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] TWI 19-22: Twi'leks
-- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]]
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[Droids, Aliens & Creatures|Droids, Aliens & Creatures: Bib Fortuna]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

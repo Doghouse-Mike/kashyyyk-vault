@@ -1,15 +1,29 @@
 ---
 title: "Category:Artifacts"
+aliases:
+  - "Category:Artifacts"
+source: "https://starwars.fandom.com/wiki/Category:Artifacts"
+revision: 14585434
+archived: 2026-12-21
+categories:
+  - "[[Category - Archaeology]]"
+  - "[[Category - Products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for notable individual **artifacts** left behind from ancient galactic civilizations or objects of historical significance.
 
-# Artifacts
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Artefactos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Artefacts)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%A0%E1%83%A2%E1%83%94%E1%83%A4%E1%83%90%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Category:Artefacten)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Eserler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (147)
+## Pages in this category (149)
 
 - [[Aeon Engine]]
 - [[Alsakan Tessent]]
@@ -26,6 +40,8 @@ tags:
 - [[Breeze Globe]]
 - [[Brotherhood of the Ninth Door scroll]]
 - [[Cantonarive crown coin]]
+- [[Category - Archaeological artifacts by culture|Category:Archaeological artifacts by culture]]
+- [[Category - Archaeological artifacts by type|Category:Archaeological artifacts by type]]
 - [[Ch'hosk Cave Drawings]]
 - [[Chandi Merle]]
 - [[Chieftain's skull]]

@@ -1,15 +1,28 @@
 ---
 title: "Category:Games"
+aliases:
+  - "Category:Games"
+source: "https://starwars.fandom.com/wiki/Category:Games"
+revision: 14585072
+archived: 2026-12-21
+categories:
+  - "[[Category - Gaming]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In-universe games.
 
-# Games
+> *See also: [[Category - Real-world games|Category:Real-world games]]*
+>
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Oyunlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (207)
+## Pages in this category (218)
 
 - [['Feng'aa chicken'|"Feng'aa chicken"]]
 - [[Alderaan's Arch]]
@@ -40,6 +53,17 @@ tags:
 - [[Bounce]]
 - [[By Bosigg's Decree|By Bosigg's Decree...]]
 - [[Carom]]
+- [[Category - Arcade games|Category:Arcade games]]
+- [[Category - Board games|Category:Board games]]
+- [[Category - Card games|Category:Card games]]
+- [[Category - Dice games|Category:Dice games]]
+- [[Category - Firepath|Category:Firepath]]
+- [[Category - Hologames|Category:Hologames]]
+- [[Category - Lotteries|Category:Lotteries]]
+- [[Category - Machine games|Category:Machine games]]
+- [[Category - Puzzles|Category:Puzzles]]
+- [[Category - Sports|Category:Sports]]
+- [[Category - Wheel games|Category:Wheel games]]
 - [[Chandrilan gambit]]
 - [[Claqball]]
 - [[Cockpit Daredevils]]

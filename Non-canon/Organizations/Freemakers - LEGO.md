@@ -3,8 +3,8 @@ title: "Freemakers/LEGO"
 aliases:
   - "Freemakers/LEGO"
 source: "https://starwars.fandom.com/wiki/Freemakers/LEGO"
-revision: 15689579
-archived: 2026-12-02
+revision: 15899020
+archived: 2026-12-21
 categories:
   - "[[Category - LEGO content]]"
   - "[[Category - Non-canon articles]]"
@@ -215,7 +215,7 @@ Following the Battle of Jakku, Zander fathered a daughter named [[Moxie Freemake
 |  | |  | |  | | [[Moxie Freemaker - LEGO\|Moxie Freemaker]][^Power-38] ♀ | | | | | |  | |  | |  | |  | |  | |  | |
 |
 
-==Behind the scenes==
+## Behind the scenes
 
 > *See also: [[Freemakers]]*
 >
@@ -283,4 +283,4 @@ The Freemakers are the main cast of the non-[[Canon|canon]] *[[LEGO Star Wars - 
 - [Freemakers](https://legostarwars.fandom.com/wiki/Freemakers) on the [Lego *Star Wars* Wiki](https://legostarwars.fandom.com/wiki/)
 
 - Related categories:
-- Freemaker family
+- [[Category - Freemaker family|Freemaker family]]

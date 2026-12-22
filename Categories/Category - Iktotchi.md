@@ -1,11 +1,24 @@
 ---
 title: "Category:Iktotchi"
+aliases:
+  - "Category:Iktotchi"
+source: "https://starwars.fandom.com/wiki/Category:Iktotchi"
+revision: 14488786
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category for [[Iktotchi]].
 
-# Iktotchi
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category%3DCategory%3DIktotchi,nl%3DCategorie%3DIktotchi)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Iktotchi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%99%E1%83%A2%E1%83%9D%E1%83%A9%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Iktotchi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

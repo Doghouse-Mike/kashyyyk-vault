@@ -1,11 +1,18 @@
 ---
 title: "Category:Hynestia Prime locations"
+aliases:
+  - "Category:Hynestia Prime locations"
+source: "https://starwars.fandom.com/wiki/Category:Hynestia_Prime_locations"
+revision: 14927903
+archived: 2026-12-21
+categories:
+  - "[[Category - Hynestian sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hynestia Prime locations
+This category is for locations on [[Hynestia Prime]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Indentured servitude"
 source: "https://starwars.fandom.com/wiki/Indentured_servitude"
-revision: 15813522
-archived: 2026-12-02
+revision: 15901051
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Society and culture]]"
@@ -20,7 +20,7 @@ tags:
 
 **Indentured servitude** was a form of contract in which an individual agreed to work without salary for a lender, selling their labor and freedom of movement for a set period of [[Time|time]]—usually no fewer than seven [[Standard year|years]] but sometimes up to three [[Standard decade|decades]]. These Indentures often came about when people desperate for employment met employers who were willing to capitalize on their desperation. Criminal organizations such as the members of the [[Hutt]] [[Species|species]] built entire industries off of such practices but also shipping guilds such as the [[Byne Guild]] were no stranger to indentures as it increased profit for the guilds.
 
-During the [[High Republic Era]], indentures were authorized within companies that wanted to do work with the [[Galactic Republic]], with only a few legal limits. For example, indentured servants could not be required to risk their own lives in the service of their lender. Although not as bad as [[Slavery|slavery]], that system still left people trapped for years in a life of unceasing and unrewarded labor. [[Affie Hollow]] reported the abuse of indentured workers within the [[Byne Guild]] to the Republic,[^Into-the-Dark-2] which led to the guild's dissolvement.[^Out-of-the-Shadows-3]
+During the [[High Republic Era]], indentures were authorized within companies that wanted to do work with the [[Galactic Republic]], with only a few legal limits. For example, indentured servants could not be required to risk their own lives in the service of their lender. Although not as bad as [[Slavery|slavery]], the system still left people trapped for years in a life of unceasing and unrewarded labor. [[Affie Hollow]] reported the abuse of indentured workers within the [[Byne Guild]] to the Republic,[^Into-the-Dark-2] which led to the guild's dissolvement.[^Out-of-the-Shadows-3]
 
 ## Appearances
 

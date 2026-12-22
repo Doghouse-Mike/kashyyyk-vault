@@ -1,11 +1,17 @@
 ---
 title: "Category:Quarren names"
+aliases:
+  - "Category:Quarren names"
+source: "https://starwars.fandom.com/wiki/Category:Quarren_names"
+revision: 3981890
+archived: 2026-12-22
+categories:
+  - "[[Category - Names]]"
+  - "[[Category - Quarren culture]]"
+kind: "Languages"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Quarren names
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

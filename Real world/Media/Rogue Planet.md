@@ -4,8 +4,8 @@ aliases:
   - "Rouge Planet"
   - "Star Wars: Rogue Planet"
 source: "https://starwars.fandom.com/wiki/Rogue_Planet"
-revision: 15848170
-archived: 2026-12-03
+revision: 15890163
+archived: 2026-12-21
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends media]]"
@@ -178,7 +178,7 @@ Organisms
 
 Droid models
 
-| - [[Assassin droid - Legends\|Assassin droid]]   - [[Ugly assassin droid]] - [[Astromech droid - Legends\|Astromech droid]] - [[Battle droid - Legends\|Battle droid]]   - [[B-series battle droid - Legends\|B-series battle droid]]     - [[B1-series battle droid - Legends\|B1-series battle droid]]   - [[E-5 battle droid]]   - [[Kol Huro combat droid]] - [[Cam droid - Legends\|Cam droid]] - [[Espionage droid]] (as spy droid) - [[Holocamera - Legends\|Holocamera]] (Mentioned only) - [[Labor droid - Legends\|Labor droid]] (as assembly droid) - [[Maintenance droid - Legends\|Maintenance droid]] - [[Observation droid]] - [[Protocol droid - Legends\|Protocol droid]] - [[Service droid - Legends\|Service droid]] - [[Vulture-class starfighter - Legends\|Vulture-class starfighter]] |
+| - [[Assassin droid - Legends\|Assassin droid]]   - [[Ugly assassin droid]] - [[Astromech droid - Legends\|Astromech droid]] - [[Battle droid - Legends\|Battle droid]]   - [[B-series battle droid - Legends\|B-series battle droid]]     - [[B1-series battle droid - Legends\|B1-series battle droid]]   - [[E-5 battle droid]]   - [[Kol Huro combat droid]] - [[Cam droid - Legends\|Cam droid]] - [[Espionage droid - Legends\|Espionage droid]] (as spy droid) - [[Holocamera - Legends\|Holocamera]] (Mentioned only) - [[Labor droid - Legends\|Labor droid]] (as assembly droid) - [[Maintenance droid - Legends\|Maintenance droid]] - [[Observation droid]] - [[Protocol droid - Legends\|Protocol droid]] - [[Service droid - Legends\|Service droid]] - [[Vulture-class starfighter - Legends\|Vulture-class starfighter]] |
 | --- |
 
 Events

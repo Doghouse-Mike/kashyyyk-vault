@@ -1,11 +1,17 @@
 ---
 title: "Category:Roses"
+aliases:
+  - "Category:Roses"
+source: "https://starwars.fandom.com/wiki/Category:Roses"
+revision: 15369550
+archived: 2026-12-22
+categories:
+  - "[[Category - Flowers]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Roses
+This category is for [[Rose (flower) - Legends|roses]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

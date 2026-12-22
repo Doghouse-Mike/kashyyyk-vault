@@ -5,8 +5,8 @@ aliases:
   - "ZeeZee"
   - "Zeezee"
 source: "https://starwars.fandom.com/wiki/ZZ-4Z"
-revision: 15781952
-archived: 2026-12-03
+revision: 15893943
+archived: 2026-12-21
 categories:
   - "[[Category - Droids with masculine programming]]"
   - "[[Category - JV-Z1 - D butler droids]]"
@@ -86,6 +86,7 @@ Like all JV-Z1 droids, ZZ-4Z was well equipped with all the necessary hardware t
 - *[[The Essential Guide to Droids]]*
 - *[[Aurra Sing - Dawn of the Bounty Hunters|Aurra Sing: Dawn of the Bounty Hunters]]* (Picture only)
 - [[The Official Star Wars Fact File 36|*The Official Star Wars Fact File* 36]] HOU 3-4: Household Service Droids
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

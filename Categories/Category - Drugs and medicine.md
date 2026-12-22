@@ -1,15 +1,30 @@
 ---
 title: "Category:Drugs and medicine"
+aliases:
+  - "Category:Drugs and medicine"
+source: "https://starwars.fandom.com/wiki/Category:Drugs_and_medicine"
+revision: 15427093
+archived: 2026-12-21
+categories:
+  - "[[Category - Compounds]]"
+  - "[[Category - Consumables]]"
+  - "[[Category - Medical technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for medicine and drugs, both illegal and legal.
 
-# Drugs and medicine
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Medizin)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Drogas_y_medicamentos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AC%E1%83%90%E1%83%9B%E1%83%9A%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%99%E1%83%90%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Uyu%C5%9Fturucu_ve_ila%C3%A7lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (190)
+## Pages in this category (207)
 
 - [[3L41UH7 serum]]
 - [[Adrenaline booster]]
@@ -49,6 +64,23 @@ tags:
 - [[Cardinex - Legends|Cardinex/Legends]]
 - [[Carpo spice]]
 - [[Carsunum]]
+- [[Category - Alcoholic beverages|Category:Alcoholic beverages]]
+- [[Category - Anesthetics|Category:Anesthetics]]
+- [[Category - Antidotes|Category:Antidotes]]
+- [[Category - Bacta|Category:Bacta]]
+- [[Category - Euphoriants|Category:Euphoriants]]
+- [[Category - Hallucinogens|Category:Hallucinogens]]
+- [[Category - Incense|Category:Incense]]
+- [[Category - Nutritional supplements|Category:Nutritional supplements]]
+- [[Category - Pharmaceutical plants|Category:Pharmaceutical plants]]
+- [[Category - Poisons|Category:Poisons]]
+- [[Category - Salves|Category:Salves]]
+- [[Category - Sedatives|Category:Sedatives]]
+- [[Category - Smoking|Category:Smoking]]
+- [[Category - Spice variants|Category:Spice variants]]
+- [[Category - Stimulants|Category:Stimulants]]
+- [[Category - Torture drugs|Category:Torture drugs]]
+- [[Category - Vaccines and cures|Category:Vaccines and cures]]
 - [[Charal's divinatory poultice]]
 - [[Chromostring]]
 - [[Chugger's Chaw]]

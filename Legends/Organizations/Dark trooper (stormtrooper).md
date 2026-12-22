@@ -5,8 +5,8 @@ aliases:
   - "Darktrooper Team"
   - "Darktroopers"
 source: "https://starwars.fandom.com/wiki/Dark_trooper_(stormtrooper)"
-revision: 15878582
-archived: 2026-12-02
+revision: 15887712
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire stormtrooper variants]]"
   - "[[Category - Legends articles]]"

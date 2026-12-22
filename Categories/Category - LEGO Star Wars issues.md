@@ -1,16 +1,24 @@
 ---
 title: "Category:LEGO Star Wars issues"
+aliases:
+  - "Category:LEGO Star Wars issues"
+source: "https://starwars.fandom.com/wiki/Category:LEGO_Star_Wars_issues"
+revision: 14706994
+archived: 2026-12-22
+categories:
+  - "[[Category - Fan magazine issues]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# LEGO Star Wars issues
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:LEGO_Star_Wars-%E1%83%98%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (142)
+## Pages in this category (145)
 
+- [[Category - LEGO Star Wars Comic issues|Category:LEGO Star Wars Comic issues]]
 - [[LEGO Star Wars 1]]
 - [[LEGO Star Wars 10]]
 - [[LEGO Star Wars 100]]
@@ -60,6 +68,8 @@ tags:
 - [[LEGO Star Wars 140]]
 - [[LEGO Star Wars 141]]
 - [[LEGO Star Wars 142]]
+- [[LEGO Star Wars 143]]
+- [[LEGO Star Wars 144]]
 - [[LEGO Star Wars 15]]
 - [[LEGO Star Wars 16]]
 - [[LEGO Star Wars 17]]

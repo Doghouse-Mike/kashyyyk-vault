@@ -1,11 +1,17 @@
 ---
 title: "Category:Sacred Ewok items"
+aliases:
+  - "Category:Sacred Ewok items"
+source: "https://starwars.fandom.com/wiki/Category:Sacred_Ewok_items"
+revision: 6076269
+archived: 2026-12-22
+categories:
+  - "[[Category - Ewok culture]]"
+  - "[[Category - Sacred items]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sacred Ewok items
+This category is for sacred [[Ewok - Legends|Ewok]] items.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

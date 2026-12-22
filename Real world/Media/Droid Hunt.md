@@ -1,8 +1,8 @@
 ---
 title: "Droid Hunt"
 source: "https://starwars.fandom.com/wiki/Droid_Hunt"
-revision: 15023899
-archived: 2026-12-02
+revision: 15898828
+archived: 2026-12-21
 categories:
   - "[[Category - 1992 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -89,3 +89,7 @@ Miscellanea
 [^GS-18-2]: *[[Star Wars Gamemaster Screen]]*, p. 18.
 [^Star-Wars-Gamemaster-Screen-3]: *[[Star Wars Gamemaster Screen]]*, pp. 18–19.
 [^GS-19-4]: *[[Star Wars Gamemaster Screen]]*, p. 19.
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Droid_Hunt)

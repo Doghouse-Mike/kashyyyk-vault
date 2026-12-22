@@ -8,8 +8,8 @@ aliases:
   - "Antigravity"
   - "Antigravity field"
 source: "https://starwars.fandom.com/wiki/Antigrav/Legends"
-revision: 15828467
-archived: 2026-12-02
+revision: 15886133
+archived: 2026-12-21
 categories:
   - "[[Category - Gravitational technology]]"
   - "[[Category - Legends articles]]"
@@ -56,6 +56,9 @@ tags:
 - *[[The Essential Guide to Droids]]* (as antigravity field)
 - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 - *[[Secrets of Naboo]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
@@ -65,4 +68,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Yer_%C3%A7ekimi_kar%C5%9F%C4%B1t%C4%B1/Legends)
 
 - Related categories:
-- Antigrav technology
+- [[Category - Antigrav technology|Antigrav technology]]

@@ -5,8 +5,8 @@ aliases:
   - "Palpatine's Theme"
   - "The Emperor's Throne Room"
 source: "https://starwars.fandom.com/wiki/The_Emperor's_Theme"
-revision: 15557566
-archived: 2026-12-03
+revision: 15890141
+archived: 2026-12-21
 categories:
   - "[[Category - Themes and leitmotifs]]"
 kind: "Music"
@@ -33,7 +33,7 @@ tags:
 > | **Samples** | |
 > | Versions | [The Emperor's Theme](https://static.wikia.nocookie.net/starwars/images/0/0e/TheEmperorsTheme-SWTrilogy-TheOriginalSoundtrackAnthology.flac/revision/latest?cb=20250411214600) ([help](https://en.wikipedia.org/wiki/Wikipedia:Media_help)·info) |
 
-"**The Emperor's Theme**" is a recurring musical theme of the *[[Star Wars]]* movies. It was composed by [[John Williams]] and first appeared in the film [[Star Wars - Episode VI Return of the Jedi|*Return of the Jedi*]].
+"**The Emperor's Theme**" is a recurring musical theme of the *[[Star Wars]]* movies. It was composed by [[John Williams]] and first appeared in the film [[Star Wars - Episode VI Return of the Jedi|*Return of the Jedi*]]. Ironically [[Rey's Theme]] has a similar intro and rhythm except her theme ascends upward while the Emperor's theme descends downward.
 
 It is first heard in the scene when [[Darth Sidious]] arrives on the [[DS-2 Death Star II Mobile Battle Station|second Death Star]], and later is heard in several scenes taking place in the [[Emperor's throne room (2)#Death Star II|Emperor's throne room]]. It is a dark vocal piece performed by a foreboding male choir, thematically representing the pure evil that is Sidious. Portions of it also played when he was torturing Luke Skywalker before meeting his demise at the hands of the redeemed [[Anakin Skywalker]].
 

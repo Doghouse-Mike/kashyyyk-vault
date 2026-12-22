@@ -3,8 +3,8 @@ title: "University of Sanbra"
 aliases:
   - "University of Sambra"
 source: "https://starwars.fandom.com/wiki/University_of_Sanbra"
-revision: 15808880
-archived: 2026-12-03
+revision: 15886079
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Universities]]"
@@ -63,6 +63,9 @@ The University had a branch research campus on the [[Jedi - Legends|Jedi]] stars
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The University of Sanbra Guide to Intelligent Life - The Marvel Series|The University of Sanbra Guide to Intelligent Life: The Marvel Series]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The University of Sanbra Guide to Intelligent Life - The Nosaurians|The University of Sanbra Guide to Intelligent Life: The Nosaurians]]" — [[Star Wars Gamer 9|*Star Wars Gamer* 9]]

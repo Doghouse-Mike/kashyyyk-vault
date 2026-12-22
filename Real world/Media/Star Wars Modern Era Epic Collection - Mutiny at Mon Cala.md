@@ -3,8 +3,8 @@ title: "Star Wars Modern Era Epic Collection: Mutiny at Mon Cala"
 aliases:
   - "Star Wars Modern Era Epic Collection: Mutiny at Mon Cala"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Modern_Era_Epic_Collection:_Mutiny_at_Mon_Cala"
-revision: 15762020
-archived: 2026-12-03
+revision: 15900602
+archived: 2026-12-21
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon media]]"
@@ -32,6 +32,7 @@ tags:
 > | **General information** | |
 > | Series | *[[Epic Collection]]* |
 > | Preceded by | [[Star Wars Modern Era Epic Collection - The Screaming Citadel\|*The Screaming Citadel*]] |
+> | Followed by | [[Star Wars Modern Era Epic Collection - Rebels and Rogues\|*Rebels and Rogues*]] |
 
 ***Star Wars Modern Era Epic Collection: Mutiny at Mon Cala*** is an upcoming [[Epic Collection]] [[Star Wars comic books|trade paperback]] collecting [[Canon]] titles published by [[Marvel Comics]]. It will be published on [[February 16]], [[2027]].[^Penguin-1]
 

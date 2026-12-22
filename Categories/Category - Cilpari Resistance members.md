@@ -1,11 +1,17 @@
 ---
 title: "Category:Cilpari Resistance members"
+aliases:
+  - "Category:Cilpari Resistance members"
+source: "https://starwars.fandom.com/wiki/Category:Cilpari_Resistance_members"
+revision: 2084643
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cilpari Resistance members
+This category is for individuals associated with the [[Cilpari Resistance]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

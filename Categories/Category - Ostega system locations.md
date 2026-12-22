@@ -1,11 +1,17 @@
 ---
 title: "Category:Ostega system locations"
+aliases:
+  - "Category:Ostega system locations"
+source: "https://starwars.fandom.com/wiki/Category:Ostega_system_locations"
+revision: 15119610
+archived: 2026-12-22
+categories:
+  - "[[Category - Grohl sector locations]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ostega system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

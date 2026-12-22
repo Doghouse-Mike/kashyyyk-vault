@@ -1,11 +1,16 @@
 ---
 title: "Category:Measurement scales"
+aliases:
+  - "Category:Measurement scales"
+source: "https://starwars.fandom.com/wiki/Category:Measurement_scales"
+revision: 5191203
+archived: 2026-12-22
+categories:
+  - "[[Category - Science]]"
+kind: "Science & Nature"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Measurement scales
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

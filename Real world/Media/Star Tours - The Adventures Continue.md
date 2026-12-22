@@ -6,8 +6,8 @@ aliases:
   - "Star Tours II"
   - "Star Tours – The Adventures Continue"
 source: "https://starwars.fandom.com/wiki/Star_Tours:_The_Adventures_Continue"
-revision: 15869875
-archived: 2026-12-03
+revision: 15888384
+archived: 2026-12-21
 categories:
   - "[[Category - 2011 releases]]"
   - "[[Category - 2013 releases]]"
@@ -239,7 +239,7 @@ Uncredited cast
 
 Crew
 
-| - Produced by — Tom Fitzgerald - Written by — [[Steven Spiegel]] - Music by — Michael Giacchino - Visual effects supervisor — [[Bill George]] - Animation supervisor — [[Glen McIntosh]] - Compositing supervisor — [[Jon Alexander]] - Sound designer — Tom Meyers - Matte painter — [[Darin Hilton]] |
+| - Produced by — Tom Fitzgerald - Written by — [[Steven Spiegel]] - Music by — Michael Giacchino - Visual effects supervisor — [[Bill George]] - Animation supervisor — [[Glen McIntosh]] - Compositing supervisor — [[Jon Alexander]] - Sound designer — Tom Meyers - Matte painter — [[Darin Hilton]] - Visual effects artist — [[Tim Landry]][^Shoveling-Pixie-Dust-54] |
 | --- |
 
 ## Appearances
@@ -262,7 +262,7 @@ Organisms
 
 Droid models
 
-| - [[Architect droid]] (2024 addition) (Non-[[Canon\|canonical]] appearance) - [[Astromech droid - Legends\|Astromech droid]]   - [[C1-series astromech droid]] (2024 addition) (Non-[[Canon\|canonical]] appearance)   - [[BB-series astromech droid]] (Non-[[Canon\|canonical]] appearance)   - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[R4 astromech droid - Legends\|R4 astromech droid]]   - [[R5-series astromech droid]] - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[B1-series battle droid - Legends\|B1-series battle droid]] - [[Droid tri-fighter - Legends\|Droid tri-fighter]] - [[IC-360 camera droid]] (First appearance) - [[Pilot droid - Legends\|Pilot droid]]   - [[AC series pilot droid]] (First appearance)   - [[RX-series pilot droid - Legends\|RX-Series pilot droid]] - [[Pistoeka sabotage droid - Legends\|Pistoeka sabotage droid]] - [[Prowler 1000 seeker droid - Legends\|Prowler 1000 seeker droid]] - [[Maintenance droid - Legends\|Maintenance droid]]   - [[DUM-series pit droid - Legends\|DUM-series pit droid]]   - [[F series repair droid]] (Tokyo only)   - [[G2 repair droid - Legends\|G2 repair droid]]   - [[MSE-6 series repair droid - Legends\|MSE-6 series repair droid]]   - [[Unidentified MSE droid series]] - [[Signal droid]] - [[Vulture-class starfighter - Legends\|Variable Geometry Self-Propelled Battle Droid, Mark I]] - [[WA-7 waitress droid - Legends\|WA-7 waitress droid]] |
+| - [[Architect droid]] (2024 addition) (Non-[[Canon\|canonical]] appearance) - [[Astromech droid - Legends\|Astromech droid]]   - [[C1-series astromech droid]] (2024 addition) (Non-[[Canon\|canonical]] appearance)   - [[BB-series astromech droid]] (Non-[[Canon\|canonical]] appearance)   - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[R4-series astromech droid - Legends\|R4 astromech droid]]   - [[R5-series astromech droid]] - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[B1-series battle droid - Legends\|B1-series battle droid]] - [[Droid tri-fighter - Legends\|Droid tri-fighter]] - [[IC-360 camera droid]] (First appearance) - [[Pilot droid - Legends\|Pilot droid]]   - [[AC series pilot droid]] (First appearance)   - [[RX-series pilot droid - Legends\|RX-Series pilot droid]] - [[Pistoeka sabotage droid - Legends\|Pistoeka sabotage droid]] - [[Prowler 1000 seeker droid - Legends\|Prowler 1000 seeker droid]] - [[Maintenance droid - Legends\|Maintenance droid]]   - [[DUM-series pit droid - Legends\|DUM-series pit droid]]   - [[F series repair droid]] (Tokyo only)   - [[G2 repair droid - Legends\|G2 repair droid]]   - [[MSE-6 series repair droid - Legends\|MSE-6 series repair droid]]   - [[Unidentified MSE droid series]] - [[Signal droid]] - [[Vulture-class starfighter - Legends\|Variable Geometry Self-Propelled Battle Droid, Mark I]] - [[WA-7 waitress droid - Legends\|WA-7 waitress droid]] |
 | --- |
 
 Events
@@ -359,7 +359,8 @@ Miscellanea
 [^TST-50]: [Disneyland: The Star Trader](https://disneyland.disney.go.com/shops/disneyland/star-trader) on [[The Walt Disney Company|Disney]]'s [official website](https://disneyland.disney.go.com) ([backup link](https://web.archive.org/web/20200924072712/https://disneyland.disney.go.com/shops/disneyland/star-trader))
 [^TT-51]: [Disney's Hollywood Studios: Tatooine Traders](https://disneyworld.disney.go.com/shops/hollywood-studios/tatooine-traders) on [[The Walt Disney Company|Disney]]'s [official website](https://disneyworld.disney.go.com) ([backup link](https://web.archive.org/web/20181117023909/https://disneyworld.disney.go.com/shops/hollywood-studios/tatooine-traders))
 [^Toys-52]: [[Star Wars - Star Tours (toy line)|*Star Wars: Star Tours* toy line]]
-[^Boba-53]: [2012 TEA Thea Awards Program](https://issuu.com/themedentertainmentassociation/docs/2012_thea_awards_program) on [Issuu](https://en.wikipedia.org/wiki/Issuu) ([backup link](https://web.archive.org/web/20230228010347/https://issuu.com/themedentertainmentassociation/docs/2012_thea_awards_program)) |
+[^Boba-53]: [2012 TEA Thea Awards Program](https://issuu.com/themedentertainmentassociation/docs/2012_thea_awards_program) on [Issuu](https://en.wikipedia.org/wiki/Issuu) ([backup link](https://web.archive.org/web/20230228010347/https://issuu.com/themedentertainmentassociation/docs/2012_thea_awards_program))
+[^Shoveling-Pixie-Dust-54]: [Tim Landry's "Shoveling Pixie Dust: a Memoir" - YouTube](https://www.youtube.com/watch?v=bNunUI3jzY4) on the [Phantim Manor](https://www.youtube.com/phantimmanor5156) [YouTube channel](https://www.youtube.com/phantimmanor5156) ([backup link](https://web.archive.org/web/20220315123819/https://www.youtube.com/watch?v=bNunUI3jzY4)) |
 | --- |
 
 ## External links

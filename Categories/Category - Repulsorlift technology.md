@@ -1,15 +1,26 @@
 ---
 title: "Category:Repulsorlift technology"
+aliases:
+  - "Category:Repulsorlift technology"
+source: "https://starwars.fandom.com/wiki/Category:Repulsorlift_technology"
+revision: 11979962
+archived: 2026-12-22
+categories:
+  - "[[Category - Antigrav technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for technology related to [[Repulsorlift - Legends|repulsorlifts]].
 
-# Repulsorlift technology
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%9E%E1%83%A3%E1%83%9A%E1%83%A1%E1%83%9D%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Tepmeli_itici_teknolojisi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (113)
+## Pages in this category (119)
 
 - [['Impact' repulsor cannon|"Impact" repulsor cannon]]
 - [[AE-35]]
@@ -19,6 +30,12 @@ tags:
 - [[Balance turbine]]
 - [[Cargo shunt]]
 - [[Cargo suspensor array]]
+- [[Category - Repulsor packs|Category:Repulsor packs]]
+- [[Category - Repulsorcraft|Category:Repulsorcraft]]
+- [[Category - Repulsorlift engines|Category:Repulsorlift engines]]
+- [[Category - Repulsorlift furniture|Category:Repulsorlift furniture]]
+- [[Category - Repulsorlift generators|Category:Repulsorlift generators]]
+- [[Category - Repulsorlift harvesters|Category:Repulsorlift harvesters]]
 - [[City platform]]
 - [[Clingwire]]
 - [[D-29 repulsor rifle]]

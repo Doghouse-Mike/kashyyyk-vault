@@ -1,11 +1,17 @@
 ---
 title: "Category:Lanteebans"
+aliases:
+  - "Category:Lanteebans"
+source: "https://starwars.fandom.com/wiki/Category:Lanteebans"
+revision: 6120595
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lanteebans
+People native to or living on [[Lanteeb - Legends|Lanteeb]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Legacy of Vader 1"
 aliases:
   - "The Legacy of Vader 1"
 source: "https://starwars.fandom.com/wiki/Legacy_of_Vader_1"
-revision: 15810224
-archived: 2026-12-02
+revision: 15893250
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -187,7 +187,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[Darth Vader's armor]] (Wreckage only)   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's helmet]] (Cover only) - [[Arrow]] - [[Blaster]]   - [[Blaster rifle]]     - [[F-11D blaster rifle]] - [[Bow]] - [[Cybernetics]] (Appears in hologram)   - [[Mechno-arm]] (Appears in hologram) - [[Hologram]] - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]]   - [[Luke Skywalker's green lightsaber]] (In flashback(s))   - [[Skywalker lightsaber]] (In flashback(s)) - [[Melee weapon]]   - [[Axe]]   - [[Spear]] |
+| - [[Armor]]   - [[Darth Vader's armor]] (Wreckage only)   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's helmet]] (Cover only) - [[Arrow]] - [[Blaster]]   - [[Blaster rifle]]     - [[F-11D blaster rifle]] - [[Bow]] - [[Cybernetics]] (Appears in hologram)   - [[Mechno-arm]] (Appears in hologram) - [[Hologram]] - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]]   - [[Luke Skywalker's green lightsaber]] (In flashback(s))   - [[Skywalker lightsaber]] (In flashback(s)) - [[Melee weapon]]   - [[Atha Prime's staff]] (Variant cover only)   - [[Axe]]   - [[Spear]] |
 | --- |
 
 Miscellanea

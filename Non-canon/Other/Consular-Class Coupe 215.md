@@ -1,16 +1,16 @@
 ---
 title: "Consular-Class Coupe 215"
 source: "https://starwars.fandom.com/wiki/Consular-Class_Coupe_215"
-revision: 14925297
-archived: 2026-12-02
+revision: 15906251
+archived: 2026-12-21
 categories:
   - "[[Category - Light cruiser classes]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
 continuity: "Non-canon"
 tags:
   - fandom/starwars
 ---
-The ***Consular*-Class Coupe 215** was a type of [[Consular-class light cruiser|*Consular*-class light cruiser]].[^AtLastJedi-1]
+The ***Consular*-Class Coupe 215** was a type of [[Consular-class light cruiser - Legends|*Consular*-class light cruiser]].[^AtLastJedi-1]
 
 ## Appearances
 

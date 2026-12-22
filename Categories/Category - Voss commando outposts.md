@@ -1,11 +1,18 @@
 ---
 title: "Category:Voss commando outposts"
+aliases:
+  - "Category:Voss commando outposts"
+source: "https://starwars.fandom.com/wiki/Category:Voss_commando_outposts"
+revision: 13627196
+archived: 2026-12-22
+categories:
+  - "[[Category - Military bases by affiliation]]"
+  - "[[Category - Voss locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Voss commando outposts
+Outposts set up by the [[Voss commandos]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

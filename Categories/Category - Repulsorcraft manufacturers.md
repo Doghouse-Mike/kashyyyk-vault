@@ -1,15 +1,25 @@
 ---
 title: "Category:Repulsorcraft manufacturers"
+aliases:
+  - "Category:Repulsorcraft manufacturers"
+source: "https://starwars.fandom.com/wiki/Category:Repulsorcraft_manufacturers"
+revision: 11963908
+archived: 2026-12-22
+categories:
+  - "[[Category - Vehicle manufacturing companies]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for companies that manufacture [[Repulsorcraft - Legends|repulsorcraft]] such as [[Airspeeder - Legends|airspeeders]] and [[Landspeeder - Legends|landspeeders]].
 
-# Repulsorcraft manufacturers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Compa%C3%B1%C3%ADas_fabricantes_de_veh%C3%ADculos_repulsores)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (59)
+## Pages in this category (60)
 
 - [[Adno]]
 - [[Amzab]]
@@ -18,7 +28,8 @@ tags:
 - [[Bakur RepulsorCorp]]
 - [[Bespin Motors]]
 - [[Bespin Motors - Legends|Bespin Motors/Legends]]
-- [[Caelli-Merced]]
+- [[Caelli-Merced Repulsorcraft]]
+- [[Category - Podracer manufacturers|Category:Podracer manufacturers]]
 - [[Cryospac Repulsorlift Corporation]]
 - [[Dasta]]
 - [[Desler Gizh Outworld Mobility Corporation]]

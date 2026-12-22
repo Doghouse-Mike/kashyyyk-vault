@@ -1,8 +1,8 @@
 ---
 title: "Roth-Del Masona"
 source: "https://starwars.fandom.com/wiki/Roth-Del_Masona"
-revision: 15791246
-archived: 2026-12-03
+revision: 15890072
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Jedi Generals]]"
@@ -68,12 +68,15 @@ While unnamed in *[[Labyrinth of Evil]]*, the Jedi defending the Supreme Chancel
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Unknown Soldier - The Story of General Grievous|Unknown Soldier: The Story of General Grievous]]" — [[Star Wars Insider 86|*Star Wars Insider* 86]]
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 112|*Star Wars Insider* 112]]
 - [[Star Wars - The Legacy Collection|*Star Wars: Legacy Collection*]] (Geonosis Arena Showdown Pack: [#5: Roth-Del Masona & Super Battle Droid](https://www.rebelscum.com/TLCArena5-Roth_SBD.asp))  ([backup link](https://web.archive.org/web/20190926185521/https://www.rebelscum.com/TLCArena5-Roth_SBD.asp))
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
+   "[[5 Evil Deeds!]]" — [[Star Wars Insider 113|*Star Wars Insider* 113]] (Picture only)
+- [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "Docking bay 33"
 source: "https://starwars.fandom.com/wiki/Docking_bay_33"
-revision: 15464427
-archived: 2026-12-02
+revision: 15898012
+archived: 2026-12-21
 categories:
   - "[[Category - Docking bays]]"
   - "[[Category - Keren locations]]"
@@ -22,4 +22,5 @@ tags:
 
 ## Appearances
 
-- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct)
+- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct) (First mentioned)
+- [[Operation - Clodhopper|Operation: Clodhopper Part II: Docking Fees]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151415/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2) is defunct) (First appearance)

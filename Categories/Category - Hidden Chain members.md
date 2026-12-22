@@ -1,11 +1,17 @@
 ---
 title: "Category:Hidden Chain members"
+aliases:
+  - "Category:Hidden Chain members"
+source: "https://starwars.fandom.com/wiki/Category:Hidden_Chain_members"
+revision: 11572092
+archived: 2026-12-21
+categories:
+  - "[[Category - Hidden Chain]]"
+  - "[[Category - Mandalorians]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hidden Chain members
+Members of the [[Mandalorian]] [[Hidden Chain]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

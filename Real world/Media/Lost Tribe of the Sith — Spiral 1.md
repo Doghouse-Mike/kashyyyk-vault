@@ -5,8 +5,8 @@ aliases:
   - "Lost Tribe of the Sith—Spiral 1"
   - "Star Wars: Lost Tribe of the Sith 1: Spiral, Part 1"
 source: "https://starwars.fandom.com/wiki/Lost_Tribe_of_the_Sith_—_Spiral_1"
-revision: 15253712
-archived: 2026-12-02
+revision: 15893692
+archived: 2026-12-21
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - Legends media]]"
@@ -128,7 +128,7 @@ Miscellanea
 ## Notes and references
 
 [^Marvel-1]: [Star Wars: Lost Tribe of the Sith - Spiral (2012) #1](https://www.marvel.com/comics/issue/54447/star_wars_lost_tribe_of_the_sith_-_spiral_2012_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220908021733/https://www.marvel.com/comics/issue/54447/star_wars_lost_tribe_of_the_sith_-_spiral_2012_1))
-[^Date-2]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
+[^Date-2]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
 
 ## External links
 

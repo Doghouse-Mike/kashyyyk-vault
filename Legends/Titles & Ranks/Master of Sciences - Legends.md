@@ -2,11 +2,12 @@
 title: "Master of Sciences/Legends"
 aliases:
   - "Master of Sciences/Legends"
+  - "Chief science advisor"
   - "Master of Science"
   - "Office of the Master of Science of Naboo"
 source: "https://starwars.fandom.com/wiki/Master_of_Sciences/Legends"
-revision: 15826713
-archived: 2026-12-02
+revision: 15901119
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Naboo titles]]"
@@ -46,7 +47,8 @@ In [[1 ABY - Legends|1 ABY]],[^SWG-timeline-5] a group of researchers from the [
 
 - *[[Star Wars - Episode I - The Visual Dictionary|Star Wars: Episode I: The Visual Dictionary]]* (First mentioned)
 - *[[Secrets of Naboo]]*
-- [The ER-1 Probe Droid: More Secrets of Naboo](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct) (as chief science advisor)
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
 - [[The Official Star Wars Fact File 12|*The Official Star Wars Fact File* 12]] NAB 9-14: Naboo – Theed Royal Palace
 - *[[Star Wars - Attack of the Clones - The Illustrated Companion|Star Wars: Attack of the Clones: The Illustrated Companion]]*
 - *[[Obsessed With Star Wars]]*

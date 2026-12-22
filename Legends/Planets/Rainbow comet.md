@@ -5,8 +5,8 @@ aliases:
   - "Roon Comet"
   - "Roon comet"
 source: "https://starwars.fandom.com/wiki/Rainbow_comet"
-revision: 15789132
-archived: 2026-12-02
+revision: 15901320
+archived: 2026-12-21
 categories:
   - "[[Category - Astronomical objects in the Outer Rim Territories]]"
   - "[[Category - Astronomical objects in the Slice]]"
@@ -56,7 +56,6 @@ Explorer [[Mungo Baobab]] gained much notoriety from following the comet as a me
 
 ## Appearances
 
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - *[[MedStar I - Battle Surgeons|MedStar I: Battle Surgeons]]* (Mentioned only)
 - ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
 

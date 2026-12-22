@@ -3,8 +3,8 @@ title: "Alderaan Expatriate Network"
 aliases:
   - "AEN"
 source: "https://starwars.fandom.com/wiki/Alderaan_Expatriate_Network"
-revision: 14959338
-archived: 2026-12-02
+revision: 15887832
+archived: 2026-12-21
 categories:
   - "[[Category - Culture of Alderaan]]"
   - "[[Category - Legends articles]]"
@@ -26,7 +26,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^J3-1] |
 
-The **Alderaan Expatriate Network (AEN)** was a news network set up by [[Alderaanian - Legends|Alderaanian]] expatriates in the wake of the [[Destruction of Alderaan - Legends|destruction]] of their [[Alderaan - Legends|homeworld]]. Many of the staff working for AEN were members of the Alderaanian media who were stationed off-world at the time of the planet's destruction.[^J3-1] The purpose of the network was to spread the truth about the [[Galactic Empire - Legends|Galactic Empire's]] attack on their the planet. The network was openly sympathetic to the [[Alliance to Restore the Republic - Legends|Rebellion]] and forwarded any material they could get hold on—including [[Hologram disc - Legends|holotapes]] of the destruction of Alderaan, recorded by a satellite orbiting [[Delaya - Legends|Delaya]] to other Rebel-affiliated news networks.
+The **Alderaan Expatriate Network (AEN)** was a news network set up by [[Alderaanian - Legends|Alderaanian]] expatriates in the wake of the [[Destruction of Alderaan - Legends|destruction]] of their [[Alderaan - Legends|homeworld]]. Many of the staff working for AEN were members of the Alderaanian media who were stationed off-world at the time of the planet's destruction.[^J3-1] The purpose of the network was to spread the truth about the [[Galactic Empire - Legends|Galactic Empire's]] attack on their the planet. The network was openly sympathetic to the [[Alliance to Restore the Republic - Legends|Rebellion]] and forwarded any material they could get hold on—including [[Hologram disc - Legends|holotapes]] of the destruction of Alderaan, recorded by a satellite orbiting [[Delaya - Legends|Delaya]] to other Rebel-affiliated news networks.[^J4-2]
 
 ## Appearances
 
@@ -55,3 +55,4 @@ The **Alderaan Expatriate Network (AEN)** was a news network set up by [[Alderaa
 ## Notes and references
 
 [^J3-1]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 3|*Star Wars Adventure Journal* 3]]
+[^J4-2]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 4|*Star Wars Adventure Journal* 4]]

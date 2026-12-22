@@ -1,15 +1,20 @@
 ---
 title: "Category:Seafood"
+aliases:
+  - "Category:Seafood"
+source: "https://starwars.fandom.com/wiki/Category:Seafood"
+revision: 12003324
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by ingredient]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Seafood
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (56)
+## Pages in this category (57)
 
 - [[Alderaanian Seafood Extravaganza]]
 - [[Batuu Sea Harvest with Crait Salt Sprinkle]]
@@ -20,6 +25,7 @@ tags:
 - [[Broiled Hammerfish]]
 - [[Burra Fish Caviar]]
 - [[Calamaria Surprise]]
+- [[Category - Sardine fritters|Category:Sardine fritters]]
 - [[Crab-stuffed creampuff]]
 - [[Dac anchovy]]
 - [[Deep-fried coin-crabs]]

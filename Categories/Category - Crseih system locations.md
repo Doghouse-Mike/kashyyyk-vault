@@ -1,11 +1,17 @@
 ---
 title: "Category:Crseih system locations"
+aliases:
+  - "Category:Crseih system locations"
+source: "https://starwars.fandom.com/wiki/Category:Crseih_system_locations"
+revision: 15123250
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Pakuuni sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Crseih system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

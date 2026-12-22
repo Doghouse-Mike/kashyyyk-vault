@@ -1,8 +1,8 @@
 ---
 title: "Campaign to rebuild the Shadow Collective"
 source: "https://starwars.fandom.com/wiki/Campaign_to_rebuild_the_Shadow_Collective"
-revision: 15705033
-archived: 2026-12-02
+revision: 15889371
+archived: 2026-12-21
 categories:
   - "[[Category - Campaigns during the Imperial Era]]"
   - "[[Category - Campaigns in the Mid Rim]]"
@@ -22,7 +22,7 @@ tags:
 > | Concurrent | • [[Early rebellion against the Galactic Empire]]<br>• [[Hunt for Maul]][^MSL2-5]<br>• [[Operations on Janix]][^MSL5-6]<br>• [[Great Jedi Purge]][^MSL5-6] |
 > | Next | Eventually the [[Heist on Vandor\|heist on Vandor]][^Solo-7] |
 > | Begin | Between [[17 BBY]] and c. [[13 BBY]][^ShadowLordDate-8] |
-> | Place | • [[The galaxy]][^MSL2-5]<br>• [[Janix's star system]][^MSL2-5]<br>• [[Oba Diah]][^MSL4-9] |
+> | Place | • [[The galaxy]][^MSL2-5]<br>• [[Janix star system]][^MSL2-5]<br>• [[Oba Diah]][^MSL4-9] |
 > | Battles | • [[Raid on a bank tower]][^MSL1-1]<br>• [[Skirmish in neutral territory]][^MSL1-1]<br>• [[Raid on the Janix Civil Defense HQ]][^MSL1-1]<br>• [[Ambush on Janix's moon]][^MSL2-5]<br>• Attack on a Pyke Syndicate shipment[^MSL3-10]<br>• [[Assassination of Marg Krim]][^MSL4-9]<br>• Operations on Janix (late)[^MSL8-2] |
 
 > "*There are many who have prospered from my misfortune. The Pykes, Crimson Dawn, Vario. Soon, they will all pay.*"
@@ -87,4 +87,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A9%E1%83%A0%E1%83%93%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A2%E1%83%98%E1%83%95%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A6%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%99%E1%83%90%E1%83%9B%E1%83%9E%E1%83%90%E1%83%9C%E1%83%98%E1%83%90)
 
 - Related categories:
-- Battles of the campaign to rebuild the Shadow Collective
+- [[Category - Battles of the campaign to rebuild the Shadow Collective|Battles of the campaign to rebuild the Shadow Collective]]

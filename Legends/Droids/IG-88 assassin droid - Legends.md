@@ -9,8 +9,8 @@ aliases:
   - "IG88"
   - "Ig 88"
 source: "https://starwars.fandom.com/wiki/IG-88_assassin_droid/Legends"
-revision: 15801724
-archived: 2026-12-02
+revision: 15887704
+archived: 2026-12-21
 categories:
   - "[[Category - Assassin droid models]]"
   - "[[Category - IG-series droid models]]"
@@ -321,4 +321,4 @@ In other languages
 - [svenska](https://starwars.fandom.com/sv/wiki/IG-88)
 
 - Related categories:
-- IG-88 assassin droids
+- [[Category - IG-88 assassin droids|IG-88 assassin droids]]

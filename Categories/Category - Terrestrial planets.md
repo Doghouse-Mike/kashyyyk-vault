@@ -1,15 +1,28 @@
 ---
 title: "Category:Terrestrial planets"
+aliases:
+  - "Category:Terrestrial planets"
+source: "https://starwars.fandom.com/wiki/Category:Terrestrial_planets"
+revision: 15561215
+archived: 2026-12-22
+categories:
+  - "[[Category - Planets by surface feature]]"
+  - "[[Category - Terrestrial astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for terrestrial [[Planet|planets]].
 
-# Terrestrial planets
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_terrestres)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%98%E1%83%AC%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%98%E1%83%9E%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Karasal_gezegenler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,576)
+## Pages in this category (1,588)
 
 - [[Aaghra]]
 - [[Aaloth]]
@@ -267,6 +280,15 @@ tags:
 - [[Castell - Legends|Castell/Legends]]
 - [[Cataalda]]
 - [[Catadra]]
+- [[Category - Arboreal planets|Category:Arboreal planets]]
+- [[Category - Crystalline planets|Category:Crystalline planets]]
+- [[Category - Desert planets|Category:Desert planets]]
+- [[Category - Ice planets|Category:Ice planets]]
+- [[Category - Junk planets|Category:Junk planets]]
+- [[Category - Rocky planets|Category:Rocky planets]]
+- [[Category - Swamp planets|Category:Swamp planets]]
+- [[Category - Volcanic planets|Category:Volcanic planets]]
+- [[Category - Waterworlds|Category:Waterworlds]]
 - [[Cathar (location) - Legends|Cathar (location)/Legends]]
 - [[Cato Neimoidia - Legends|Cato Neimoidia/Legends]]
 - [[Cayco]]
@@ -472,6 +494,7 @@ tags:
 - [[Fenel]]
 - [[Fengrine]]
 - [[Fengrine - Legends|Fengrine/Legends]]
+- [[Fennom]]
 - [[Fermic]]
 - [[Ferros VI]]
 - [[Fether]]
@@ -1001,15 +1024,5 @@ tags:
 - [[Orleon]]
 - [[Orn Kios - Legends|Orn Kios/Legends]]
 - [[Ornfra]]
-- [[Orocco]]
-- [[Orondia]]
-- [[Orondia - Legends|Orondia/Legends]]
-- [[Orra]]
-- [[Orron III]]
-- [[Orryxia]]
-- [[Orsis]]
-- [[Orvax IV]]
-- [[Osarian]]
-- [[Osirrag]]
 
-*…and 576 more — see this note's backlinks.*
+*…and 588 more — see this note's backlinks.*

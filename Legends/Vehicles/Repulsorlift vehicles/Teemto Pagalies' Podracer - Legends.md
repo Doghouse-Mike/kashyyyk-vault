@@ -3,8 +3,8 @@ title: "Teemto Pagalies' Podracer/Legends"
 aliases:
   - "Teemto Pagalies' Podracer/Legends"
 source: "https://starwars.fandom.com/wiki/Teemto_Pagalies'_Podracer/Legends"
-revision: 15806838
-archived: 2026-12-03
+revision: 15887653
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Personal podracers]]"
@@ -83,6 +83,7 @@ Early in the [[Galactic Civil War - Legends|Galactic Civil War]] period, a [[Spa
 
 - [[Star Wars - Episode I Insider's Guide|*Star Wars*: Episode I *Insider's Guide*]]
 - *[[Star Wars - Episode I Podracer Punch-Outs|Star Wars: Episode I Podracer Punch-Outs]]*
+- [[Episode I Snapshot]]: [Dashed Apart](https://web.archive.org/web/20011210141926/https://www.starwars.com/episode-i/snapshot/2001/01/snapshot20010101.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-i/snapshot/2001/01/snapshot20010101.html) is defunct) (Picture only)
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Tatooine Limited]]* Card: [Teemto Pagalies' Podracer](https://res.starwarsccg.org/cardlists/images/starwars/Tatooine-Dark/large/teemtopagaliespodracer.gif) ([backup link](https://web.archive.org/web/20220801104827/https://res.starwarsccg.org/cardlists/images/starwars/Tatooine-Dark/large/teemtopagaliespodracer.gif))
 - [[The Official Star Wars Fact File 62|*The Official Star Wars Fact File* 62]] POD 11-12: Teemto Pagalies' Podracer
 - *[[The New Essential Guide to Vehicles and Vessels]]*

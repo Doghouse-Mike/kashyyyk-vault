@@ -1,11 +1,16 @@
 ---
 title: "Category:Alpha Flight Group personnel"
+aliases:
+  - "Category:Alpha Flight Group personnel"
+source: "https://starwars.fandom.com/wiki/Category:Alpha_Flight_Group_personnel"
+revision: 10070172
+archived: 2026-12-21
+categories:
+  - "[[Category - Imperial flight groups]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Alpha Flight Group personnel
+This category is for members of [[Alpha Flight Group]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

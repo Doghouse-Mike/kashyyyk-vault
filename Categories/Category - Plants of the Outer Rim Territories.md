@@ -1,15 +1,26 @@
 ---
 title: "Category:Plants of the Outer Rim Territories"
+aliases:
+  - "Category:Plants of the Outer Rim Territories"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_the_Outer_Rim_Territories"
+revision: 15538561
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by region]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Plant|plants]] of the [[Outer Rim Territories]].
 
-# Plants of the Outer Rim Territories
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%AA%E1%83%94%E1%83%9C%E1%83%90%E1%83%A0%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C4%B1%C5%9F_Halka_B%C3%B6lgeleri_bitkileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (75)
+## Pages in this category (143)
 
 - [[Aleudrupe berry]]
 - [[Ancathian funge-flower]]
@@ -19,6 +30,74 @@ tags:
 - [[Batiki tree]]
 - [[Bluebell squish]]
 - [[Burrfruit]]
+- [[Category - Plants of Abeloth's planet|Category:Plants of Abeloth's planet]]
+- [[Category - Plants of Aduba-3|Category:Plants of Aduba-3]]
+- [[Category - Plants of Agamar|Category:Plants of Agamar]]
+- [[Category - Plants of Akiva|Category:Plants of Akiva]]
+- [[Category - Plants of Andraven|Category:Plants of Andraven]]
+- [[Category - Plants of Aricho|Category:Plants of Aricho]]
+- [[Category - Plants of Batuu|Category:Plants of Batuu]]
+- [[Category - Plants of Belsavis|Category:Plants of Belsavis]]
+- [[Category - Plants of Bespin|Category:Plants of Bespin]]
+- [[Category - Plants of Biitu|Category:Plants of Biitu]]
+- [[Category - Plants of Bogano|Category:Plants of Bogano]]
+- [[Category - Plants of Cantonica|Category:Plants of Cantonica]]
+- [[Category - Plants of Dac|Category:Plants of Dac]]
+- [[Category - Plants of Dagobah|Category:Plants of Dagobah]]
+- [[Category - Plants of Dalna|Category:Plants of Dalna]]
+- [[Category - Plants of Dantooine|Category:Plants of Dantooine]]
+- [[Category - Plants of Dathomir|Category:Plants of Dathomir]]
+- [[Category - Plants of Dekien|Category:Plants of Dekien]]
+- [[Category - Plants of Despayre|Category:Plants of Despayre]]
+- [[Category - Plants of Dromund Kaas|Category:Plants of Dromund Kaas]]
+- [[Category - Plants of Drongar|Category:Plants of Drongar]]
+- [[Category - Plants of E'ronoh|Category:Plants of E'ronoh]]
+- [[Category - Plants of Eiram|Category:Plants of Eiram]]
+- [[Category - Plants of Endor|Category:Plants of Endor]]
+- [[Category - Plants of Eriadu|Category:Plants of Eriadu]]
+- [[Category - Plants of F'tral|Category:Plants of F'tral]]
+- [[Category - Plants of Felucia|Category:Plants of Felucia]]
+- [[Category - Plants of Gala|Category:Plants of Gala]]
+- [[Category - Plants of Gamorr|Category:Plants of Gamorr]]
+- [[Category - Plants of Garqi|Category:Plants of Garqi]]
+- [[Category - Plants of Gelgelar|Category:Plants of Gelgelar]]
+- [[Category - Plants of Genbara|Category:Plants of Genbara]]
+- [[Category - Plants of Gibbela|Category:Plants of Gibbela]]
+- [[Category - Plants of Hetzal Prime|Category:Plants of Hetzal Prime]]
+- [[Category - Plants of Hoth|Category:Plants of Hoth]]
+- [[Category - Plants of Innton II|Category:Plants of Innton II]]
+- [[Category - Plants of Kabal|Category:Plants of Kabal]]
+- [[Category - Plants of Kegan|Category:Plants of Kegan]]
+- [[Category - Plants of Khofar|Category:Plants of Khofar]]
+- [[Category - Plants of Kirdo III|Category:Plants of Kirdo III]]
+- [[Category - Plants of Lok|Category:Plants of Lok]]
+- [[Category - Plants of Lothal|Category:Plants of Lothal]]
+- [[Category - Plants of Mandalore|Category:Plants of Mandalore]]
+- [[Category - Plants of Nam Chorios|Category:Plants of Nam Chorios]]
+- [[Category - Plants of Omaka|Category:Plants of Omaka]]
+- [[Category - Plants of Ord Ryla|Category:Plants of Ord Ryla]]
+- [[Category - Plants of Ossus|Category:Plants of Ossus]]
+- [[Category - Plants of Parein II 4|Category:Plants of Parein II 4]]
+- [[Category - Plants of Praesitlyn|Category:Plants of Praesitlyn]]
+- [[Category - Plants of Relkass|Category:Plants of Relkass]]
+- [[Category - Plants of Rodia|Category:Plants of Rodia]]
+- [[Category - Plants of Ryloth|Category:Plants of Ryloth]]
+- [[Category - Plants of Saleucami|Category:Plants of Saleucami]]
+- [[Category - Plants of Sapella|Category:Plants of Sapella]]
+- [[Category - Plants of Sorgan|Category:Plants of Sorgan]]
+- [[Category - Plants of Sulon|Category:Plants of Sulon]]
+- [[Category - Plants of Syned|Category:Plants of Syned]]
+- [[Category - Plants of Tatooine|Category:Plants of Tatooine]]
+- [[Category - Plants of Tenoo|Category:Plants of Tenoo]]
+- [[Category - Plants of Toshara|Category:Plants of Toshara]]
+- [[Category - Plants of Toydaria|Category:Plants of Toydaria]]
+- [[Category - Plants of Ueda|Category:Plants of Ueda]]
+- [[Category - Plants of Valo|Category:Plants of Valo]]
+- [[Category - Plants of Varonat|Category:Plants of Varonat]]
+- [[Category - Plants of Wayland|Category:Plants of Wayland]]
+- [[Category - Plants of Yavin 13|Category:Plants of Yavin 13]]
+- [[Category - Plants of Yavin 4|Category:Plants of Yavin 4]]
+- [[Category - Plants of Zeffo|Category:Plants of Zeffo]]
 - [[Cezith water-lily]]
 - [[Chatterplant]]
 - [[City-tree]]

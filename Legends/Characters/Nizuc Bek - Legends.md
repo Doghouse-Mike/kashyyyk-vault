@@ -5,8 +5,8 @@ aliases:
   - "Niczuk Bek"
   - "Nizuc Beck"
 source: "https://starwars.fandom.com/wiki/Nizuc_Bek/Legends"
-revision: 15782630
-archived: 2026-12-02
+revision: 15890045
+archived: 2026-12-21
 categories:
   - "[[Category - Bartenders]]"
   - "[[Category - Corulag residents]]"
@@ -81,6 +81,12 @@ In [[James Kahn]]'s [[Star Wars - Return of the Jedi (novelization)|novelization
 - *[[Rebellion Era Sourcebook]]* (Picture only)
 - *[[Inside the Worlds of Star Wars Trilogy]]*
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
+
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]]
+
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[Legendary Craft|Legendary Craft: Jabba's Sail Barge]] (Picture only)
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Tatooine – Jabba the Hutt's Palace]] (Picture only)
+
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Nizuc Bek](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE_Cards) (★★))
 

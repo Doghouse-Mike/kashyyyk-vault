@@ -1,11 +1,21 @@
 ---
 title: "Category:Corulag residents"
+aliases:
+  - "Category:Corulag residents"
+source: "https://starwars.fandom.com/wiki/Category:Corulag_residents"
+revision: 15568256
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Residents or natives of the planet [[Corulag]].
 
-# Corulag residents
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%B3%E3%83%AB%E3%83%A9%E3%82%B0%E3%81%AE%E4%BD%8F%E6%B0%91)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

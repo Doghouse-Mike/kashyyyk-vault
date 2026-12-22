@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 61: Dead Ends"
   - "Star Wars: Republic 61: Dead Ends"
 source: "https://starwars.fandom.com/wiki/Republic_61"
-revision: 15880297
-archived: 2026-12-03
+revision: 15887997
+archived: 2026-12-21
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -84,7 +84,7 @@ Full cover art
 
 Characters
 
-| - [[Ask Aak - Legends\|Ask Aak]] - [[Mas Amedda - Legends\|Mas Amedda]] - [[Padmé Amidala - Legends\|Padmé Amidala]] (Mentioned only) - [[Depa Billaba - Legends\|Depa Billaba]] - [[Roblio Darté]] (First appearance) - [[Dooku - Legends\|Dooku]] (Mentioned only) - [[Adi Gallia - Legends\|Adi Gallia]] - [[Grebleips - Legends\|Grebleips]] - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] (Mentioned only) - [[Agen Kolar - Legends\|Agen Kolar]] - [[Plo Koon - Legends\|Plo Koon]] - [[Sly Moore - Legends\|Sly Moore]] - [[Mon Mothma - Legends\|Mon Mothma]] - [[Ki-Adi-Mundi - Legends\|Ki-Adi-Mundi]] - [[Isaru Omin]] - [[Bail Prestor Organa - Legends\|Bail Prestor Organa]] - [[Breha Organa - Legends\|Breha Antilles Organa]] (Mentioned only) - [[Palpatine - Legends\|Palpatine]] - [[Oppo Rancisis - Legends\|Oppo Rancisis]] - [[Anakin Skywalker - Legends\|Anakin Skywalker]] - [[Orn Free Taa - Legends\|Orn Free Taa]] - [[Coleman Trebor - Legends\|Coleman Trebor]] (Non-[[Canon\|canonical]] appearance) - [[Finis Valorum - Legends\|Finis Valorum]] - [[Ars Veruna - Legends\|Ars Veruna]] (Mentioned only) - [[Mace Windu - Legends\|Mace Windu]] - [[Yarua - Legends\|Yarua]] - [[Yoda - Legends\|Yoda]] |
+| - [[Ask Aak - Legends\|Ask Aak]] - [[Mas Amedda - Legends\|Mas Amedda]] - [[Padmé Amidala - Legends\|Padmé Amidala]] (Mentioned only) - [[Depa Billaba - Legends\|Depa Billaba]] - [[Roblio Darté]] (First appearance) - [[Dooku - Legends\|Dooku]] (Mentioned only) - [[Adi Gallia - Legends\|Adi Gallia]] - [[Grebleips - Legends\|Grebleips]] - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] (Mentioned only) - [[Agen Kolar - Legends\|Agen Kolar]] - [[Plo Koon - Legends\|Plo Koon]] - [[Sly Moore - Legends\|Sly Moore]] - [[Mon Mothma - Legends\|Mon Mothma]] - [[Ki-Adi-Mundi - Legends\|Ki-Adi-Mundi]] - [[Isaru Omin]] - [[Bail Prestor Organa - Legends\|Bail Prestor Organa]] - [[Breha Organa - Legends\|Breha Antilles Organa]] (Mentioned only) - [[Palpatine - Legends\|Palpatine]] - [[Oppo Rancisis - Legends\|Oppo Rancisis]] - [[Anakin Skywalker - Legends\|Anakin Skywalker]] - [[Orn Free Taa - Legends\|Orn Free Taa]] - [[Finis Valorum - Legends\|Finis Valorum]] - [[Ars Veruna - Legends\|Ars Veruna]] (Mentioned only) - [[Mace Windu - Legends\|Mace Windu]] - [[Yarua - Legends\|Yarua]] - [[Yoda - Legends\|Yoda]] |
 | --- |
 
 Organisms
@@ -104,7 +104,7 @@ Events
 
 Locations
 
-| - [[Aargonar - Legends\|Aargonar]] (Mentioned only) - [[Coruscant - Legends\|Coruscant]]   - [[500 Republica - Legends\|*500 Republica*]]   - [[Jedi Temple - Legends\|Jedi Temple]]     - [[Jedi Council Chamber - Legends\|Jedi Council Chamber]]   - [[Republic Executive Building - Legends\|Republic Executive Building]]     - [[Chancellor's Suite - Legends\|Chancellor's Suite]]   - [[Senate Building - Legends\|Senate Building]]     - [[Grand Convocation Chamber]] - [[Jabiim - Legends\|Jabiim]] (Mentioned only) - [[Naboo - Legends\|Naboo]] (Mentioned only) - [[Parcelus Minor - Legends\|Parcelus Minor]] (In flashback(s)) |
+| - [[Aargonar - Legends\|Aargonar]] (Mentioned only) - [[Coruscant - Legends\|Coruscant]]   - [[500 Republica - Legends\|*500 Republica*]]   - [[Jedi Temple - Legends\|Jedi Temple]]     - [[Jedi Council Chamber - Legends\|Jedi Council Chamber]]   - [[Republic Executive Building - Legends\|Republic Executive Building]]     - [[Chancellor's Suite - Legends\|Chancellor's Suite]]   - [[Senate Building - Legends\|Senate Building]]     - [[Grand Convocation Chamber]] - [[Jabiim - Legends\|Jabiim]] (Mentioned only) - [[Naboo - Legends\|Naboo]] (Mentioned only) - [[Parcelus Minor - Legends\|Parcelus Minor]] (First appearance) (In flashback(s)) |
 | --- |
 
 Organizations and titles
@@ -114,7 +114,7 @@ Organizations and titles
 
 Sentient species
 
-| - [[Aleena - Legends\|Aleena]] - [[Aqualish - Legends\|Aqualish]] - [[Anx - Legends\|Anx]] - [[Asogian - Legends\|Asogian]] - [[Cerean - Legends\|Cerean]] - [[Chagrian - Legends\|Chagrian]] - [[Chalactan - Legends\|Chalactan]] (Non-[[Canon\|canonical]] appearance) - [[Dug - Legends\|Dug]] - [[Gran - Legends\|Gran]] - [[Human - Legends\|Human]]   - [[Alderaanian - Legends\|Alderaanian]]   - [[Naboo (people) - Legends\|Naboo]] - [[Ithorian - Legends\|Ithorian]] - [[Kel Dor - Legends\|Kel Dor]] - [[Quermian - Legends\|Quermian]] (Non-[[Canon\|canonical]] appearance) - [[Thisspiasian - Legends\|Thisspiasian]] - [[Togruta - Legends\|Togruta]] - [[Twi'lek - Legends\|Twi'lek]] - [[Umbaran - Legends\|Umbaran]] - [[Vurk - Legends\|Vurk]] (Non-[[Canon\|canonical]] appearance) - [[Wookiee - Legends\|Wookiee]] - [[Yoda's species - Legends\|Yoda's species]] - [[Zabrak - Legends\|Zabrak]] |
+| - [[Aleena - Legends\|Aleena]] - [[Aqualish - Legends\|Aqualish]] - [[Anx - Legends\|Anx]] - [[Asogian - Legends\|Asogian]] - [[Cerean - Legends\|Cerean]] - [[Chagrian - Legends\|Chagrian]] - [[Chalactan - Legends\|Chalactan]] - [[Dug - Legends\|Dug]] - [[Gran - Legends\|Gran]] - [[Human - Legends\|Human]]   - [[Alderaanian - Legends\|Alderaanian]]   - [[Naboo (people) - Legends\|Naboo]] - [[Ithorian - Legends\|Ithorian]] - [[Kel Dor - Legends\|Kel Dor]] - [[Thisspiasian - Legends\|Thisspiasian]] - [[Togruta - Legends\|Togruta]] - [[Twi'lek - Legends\|Twi'lek]] - [[Umbaran - Legends\|Umbaran]] - [[Unidentified Parcelus Minor natives]] (First mentioned) - [[Wookiee - Legends\|Wookiee]] - [[Yoda's species - Legends\|Yoda's species]] - [[Zabrak - Legends\|Zabrak]] |
 | --- |
 
 Vehicles and vessels
@@ -124,12 +124,12 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Blaster - Legends\|Blaster]]   - [[Blaster rifle - Legends\|Blaster rifle]]     - [[DC-15A blaster rifle - Legends\|DC-15A blaster rifle]] (In flashback(s))     - [[Mk II Paladin blaster rifle - Legends\|Mk II Paladin blaster rifle]] - [[Headset comlink - Legends\|Headset comlink]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Crossguard lightsaber - Legends\|Crossguard lightsaber]] (In flashback(s)) - [[Syliure-31 hyperspace docking ring - Legends\|Syluire-31 hyperspace docking ring]] |
+| - [[Blaster - Legends\|Blaster]]   - [[Blaster rifle - Legends\|Blaster rifle]]     - [[DC-15A blaster rifle - Legends\|DC-15A blaster rifle]] (In flashback(s))     - [[Mk II Paladin blaster rifle - Legends\|Mk II Paladin blaster rifle]] - [[Headset comlink - Legends\|Headset comlink]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Roblio Darté's lightsaber]] (First appearance) (In flashback(s)) - [[Syliure-31 hyperspace docking ring - Legends\|Syluire-31 hyperspace docking ring]] |
 | --- |
 
 Miscellanea
 
-| - [[Archive File 395873X555]] (First appearance) - [[Enhanced Security and Enforcement Act]] (First appearance) - [[Tzeotine]] (In flashback(s)) - *[[Holding Back the Tide]]* (Mentioned only) |
+| - [[Archive File 395873X555]] (First appearance) - [[Enhanced Security and Enforcement Act]] (First appearance) - [[Tzeotine]] (First mentioned) - *[[Holding Back the Tide]]* (Mentioned only) |
 | --- |
 
 ## Notes and references

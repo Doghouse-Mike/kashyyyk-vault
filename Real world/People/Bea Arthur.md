@@ -3,8 +3,8 @@ title: "Bea Arthur"
 aliases:
   - "Beatrice Arthur"
 source: "https://starwars.fandom.com/wiki/Bea_Arthur"
-revision: 15833981
-archived: 2026-12-02
+revision: 15887137
+archived: 2026-12-21
 categories:
   - "[[Category - Deceased actors]]"
   - "[[Category - The Star Wars Holiday Special actors]]"
@@ -89,7 +89,7 @@ After becoming ill from [cancer](https://en.wikipedia.org/wiki/Cancer), she pass
 
 ## Notes and references
 
-| [^NY-Times-1]: [Bea Arthur, Star of Two TV Comedies, Dies at 86](https://www.nytimes.com/2009/04/26/arts/television/26arthur.html) by Bruce Weber on [*The New York Times*](https://en.wikipedia.org/wiki/The_New_York_Times) ([[April 25]], [[2017]]) ([backup link](https://web.archive.org/web/20200409233233/https://www.nytimes.com/2009/04/26/arts/television/26arthur.html))
+[^NY-Times-1]: [Bea Arthur, Star of Two TV Comedies, Dies at 86](https://www.nytimes.com/2009/04/26/arts/television/26arthur.html) by Bruce Weber on [*The New York Times*](https://en.wikipedia.org/wiki/The_New_York_Times) ([[April 25]], [[2017]]) ([backup link](https://web.archive.org/web/20200409233233/https://www.nytimes.com/2009/04/26/arts/television/26arthur.html))
 [^lifetime-2]: [Bea Arthur Pt I/5](https://www.youtube.com/watch?v=zvIuZblRgkI) on the [dingdong131](https://www.youtube.com/@dingdong131) [YouTube channel](https://www.youtube.com/@dingdong131) ([backup link](https://web.archive.org/web/20110331000641/https://www.youtube.com/watch?v=zvIuZblRgkI))
 [^mercury-3]: [The Bea Arthur Interview](https://www.portlandmercury.com/film/the-bea-arthur-interview/Content?oid=35024) by Will Gardner on [Portland Mercury](https://en.wikipedia.org/wiki/Portland_Mercury) ([[October 13]], [[2005]]) ([backup link](https://web.archive.org/web/20200409235503/https://www.portlandmercury.com/film/the-bea-arthur-interview/Content?oid=35024))
 [^lifetime4-4]: [Bea Arthur Pt 4/5](https://www.youtube.com/watch?v=2DF1U8g034g) on the [dingdong131](https://www.youtube.com/@dingdong131) [YouTube channel](https://www.youtube.com/@dingdong131) (backup link not available)
@@ -97,7 +97,7 @@ After becoming ill from [cancer](https://en.wikipedia.org/wiki/Cancer), she pass
 [^eod-6]: *[[Empire of Dreams - The Story of the Star Wars Trilogy|Empire of Dreams: The Story of the Star Wars Trilogy]]*
 [^filmfax-7]: [Holiday Special: Script and Directors](https://web.archive.org/web/20090115202537/https://www.starwars.com/movies/saga/20081117.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/movies/saga/20081117.html) is defunct) (*Filmfax* magazine #69/70)
 [^holiday-special-8]: *[[The Star Wars Holiday Special]]*
-[^Starlog-9]: Millar, Natalie. [[Starlog (magazine)|*Starlog*]] Number 19, [[February]] [[1979]]: "'Star Wars' Invades TV"
+[^Starlog-9]: Natalie Millar. *"'Star Wars' Invades TV"*, 19, [[Starlog (magazine)|*Starlog*]], [[February]] [[1979]].
 [^10]: ['The Star Wars Holiday Special': THR's 1978 Review](https://www.hollywoodreporter.com/news/star-wars-holiday-special-review-1978-tv-show-749584) on [*The Hollywood Reporter*](https://en.wikipedia.org/wiki/The_Hollywood_Reporter) ([[November 17]], [[2014]]) ([backup link](https://web.archive.org/web/20190507122507/https://www.hollywoodreporter.com/news/star-wars-holiday-special-review-1978-tv-show-749584))
 [^multimedia-11]: [Holiday Special Multimedia](http://starwarsholidayspecial.com/multimedia.htm) on [StarWarsHolidaySpecial.com](https://www.starwarsholidayspecial.com) ([backup link](https://web.archive.org/web/20180827065634/http://starwarsholidayspecial.com/multimedia.htm))
 [^panned-12]: [[Making Episode II Webdocs]]: [Part 9: Bucket Head](https://www.starwars.com/video/bucket-head) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190910040802/https://www.starwars.com/video/bucket-head))
@@ -107,14 +107,13 @@ After becoming ill from [cancer](https://en.wikipedia.org/wiki/Cancer), she pass
 [^obituary2-16]: [Two-time Emmy Award winner Bea Arthur dead at 86](https://edition.cnn.com/2009/SHOWBIZ/TV/04/25/bea.arthur.obit/index.html) on [CNN](https://en.wikipedia.org/wiki/CNN) ([[April 27]], [[2009]]) ([backup link](https://web.archive.org/web/20191123001142/https://edition.cnn.com/2009/SHOWBIZ/TV/04/25/bea.arthur.obit/index.html))
 [^murdershewrote-17]: [Angela Lansbury 'Deeply Saddened' By Bea Arthur's Passing](http://www.etonline.com/news/2009/04/73215) on [ETonline](https://en.wikipedia.org/wiki/Entertainment_Tonight) ([[April 25]], [[2009]]) ([backup link](https://web.archive.org/web/20100818083854/http://www.etonline.com/news/2009/04/73215))
 [^tribute-18]: [Friends and Colleagues Remember Beatrice Arthur](https://www.tvguide.com/news/beatrice-arthur-tribute-1005473) by Joyce Eng on [TV Guide](https://en.wikipedia.org/wiki/TV_Guide) ([[April 27]], [[2009]]) ([backup link](https://web.archive.org/web/20190929072227/https://www.tvguide.com/news/beatrice-arthur-tribute-1005473))
-[^tribute2-19]: [Broadway Plans Tribute To Bea Arthur](http://www.etonline.com/news/2009/04/73316) on [ETonline](https://en.wikipedia.org/wiki/Entertainment_Tonight) ([[April 28]], [[2009]]) ([backup link](https://web.archive.org/web/20100820073750/http://www.etonline.com/news/2009/04/73316)) |
-| --- |
+[^tribute2-19]: [Broadway Plans Tribute To Bea Arthur](http://www.etonline.com/news/2009/04/73316) on [ETonline](https://en.wikipedia.org/wiki/Entertainment_Tonight) ([[April 28]], [[2009]]) ([backup link](https://web.archive.org/web/20100820073750/http://www.etonline.com/news/2009/04/73316))
 
 ## External links
 
 - [Beatrice Arthur](https://en.wikipedia.org/wiki/Beatrice_Arthur) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Bea Arthur](https://www.imdb.com/name/nm0037735) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
-- [Bea Arthur in the Lime Light Archives](https://www.beatricearthur.com) on [www.beatricearthur.com](https://www.beatricearthur.com) ([backup link](https://web.archive.org/web/20200409231424/https://www.beatricearthur.com))
+- [Bea Arthur in the Lime Light Fan Site Archives](https://www.beatricearthur.com) on [beatricearthur.com](https://beatricearthur.com) ([backup link](https://web.archive.org/web/20200409231424/https://www.beatricearthur.com))
 
 In other languages
 

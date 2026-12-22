@@ -1,8 +1,8 @@
 ---
 title: "Phostera"
 source: "https://starwars.fandom.com/wiki/Phostera"
-revision: 15873498
-archived: 2026-12-02
+revision: 15890507
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Ice planets]]"
@@ -45,7 +45,7 @@ tags:
 > | Other species | • [[Human\|Humans]][^TMAG-2]<br>• A [[Nobah's species\|species]][^TMAG-2] |
 > | Affiliation | • [[Imperial Remnant]][^TMAG-2]<br>• [[Barro's Imperial remnant]][^TMAG-2] |
 
-**Phostera**[^Twitter-3] was a [[Water|snowy]] and [[Mountain|mountainous]] [[Temperature|frigid]][^TMAG-2] [[Planet|planet]] in the [[Outer Rim Territories]].[^VG-1] Following the [[Battle of Jakku]], [[Commander]] [[Barro]]'s [[Barro's Imperial remnant|faction]] of the [[Imperial Remnant]] took refuge at a [[Phostera Imperial base|base]] on Phostera. There, Barro controlled local populations as his own fiefdom and extracted protection money from its leaders.[^TMAG-2] Around [[14 ABY]],[^Date-4] [[Bounty hunter|bounty hunter]] for the [[New Republic]] [[Din Djarin]] traveled to Phostera and subsequently [[Death|killed]] Barro during a raid on the [[Warlord|warlord]]'s faction.[^TMAG-2]
+**Phostera**[^Twitter-3][^Phostera-4] was a [[Water|snowy]] and [[Mountain|mountainous]] [[Temperature|frigid]][^TMAG-2] [[Planet|planet]] in the [[Outer Rim Territories]].[^VG-1] Following the [[Battle of Jakku]], [[Commander]] [[Barro]]'s [[Barro's Imperial remnant|faction]] of the [[Imperial Remnant]] took refuge at a [[Phostera Imperial base|base]] on Phostera. There, Barro controlled local populations as his own fiefdom and extracted protection money from its leaders.[^TMAG-2] Around [[14 ABY]],[^Date-5] [[Bounty hunter|bounty hunter]] for the [[New Republic]] [[Din Djarin]] traveled to Phostera and subsequently [[Death|killed]] Barro during a raid on the [[Warlord|warlord]]'s faction.[^TMAG-2]
 
 ## Behind the scenes
 
@@ -76,7 +76,8 @@ Phostera was created for the [[2026]] film *[[Star Wars - The Mandalorian and Gr
 [^VG-1]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
 [^TMAG-2]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
 [^Twitter-3]: [[Star Wars]] Holocron ([@sw\_holocron](https://twitter.com/sw_holocron)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/sw_holocron/status/2088331696391479642)) ([backup link](https://web.archive.org/web/20260814182730/https://twitter.com/sw_holocron/status/2088331696391479642)) (screenshot)
-[^Date-4]: "[[Growing Up]]" — *[[Star Wars - The Mandalorian and Grogu Official Podcast|Star Wars: The Mandalorian and Grogu Official Podcast]]* established that the events of *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]* take place about ten [[Standard year|years]] into the thirty-year period between [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]] and [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. Since *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Return of the Jedi* to [[4 ABY]], *The Mandalorian and Grogu* must take place around [[14 ABY]].
+[^Phostera-4]: [Behind the Scenes of *Star Wars: The Mandalorian and Grogu* with Jon Favreau's Director's Commentary](https://www.starwars.com/news/the-mandalorian-and-grogu-jon-favreau-commentary) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261015135312/https://www.starwars.com/news/the-mandalorian-and-grogu-jon-favreau-commentary))
+[^Date-5]: "[[Growing Up]]" — *[[Star Wars - The Mandalorian and Grogu Official Podcast|Star Wars: The Mandalorian and Grogu Official Podcast]]* established that the events of *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]* take place about ten [[Standard year|years]] into the thirty-year period between [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]] and [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. Since *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Return of the Jedi* to [[4 ABY]], *The Mandalorian and Grogu* must take place around [[14 ABY]].
 
 In other languages
 

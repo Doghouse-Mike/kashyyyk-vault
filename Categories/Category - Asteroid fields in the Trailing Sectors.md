@@ -1,11 +1,18 @@
 ---
 title: "Category:Asteroid fields in the Trailing Sectors"
+aliases:
+  - "Category:Asteroid fields in the Trailing Sectors"
+source: "https://starwars.fandom.com/wiki/Category:Asteroid_fields_in_the_Trailing_Sectors"
+revision: 14925599
+archived: 2026-12-21
+categories:
+  - "[[Category - Asteroid fields by region]]"
+  - "[[Category - Astronomical objects in the Trailing Sectors]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Asteroid fields in the Trailing Sectors
+This category is for [[Asteroid field|asteroid fields]] located in the [[Trailing Sectors]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

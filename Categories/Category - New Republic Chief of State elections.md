@@ -1,11 +1,17 @@
 ---
 title: "Category:New Republic Chief of State elections"
+aliases:
+  - "Category:New Republic Chief of State elections"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_Chief_of_State_elections"
+revision: 15469933
+archived: 2026-12-22
+categories:
+  - "[[Category - Changes of government]]"
+  - "[[Category - New Republic]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# New Republic Chief of State elections
+This category is for [[New Republic - Legends|New Republic]] [[Chief of State (New Republic) - Legends|Chief of State]] elections.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

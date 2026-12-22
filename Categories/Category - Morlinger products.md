@@ -1,11 +1,16 @@
 ---
 title: "Category:Morlinger products"
+aliases:
+  - "Category:Morlinger products"
+source: "https://starwars.fandom.com/wiki/Category:Morlinger_products"
+revision: 5128739
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Morlinger products
+Products produced by [[Morlinger]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

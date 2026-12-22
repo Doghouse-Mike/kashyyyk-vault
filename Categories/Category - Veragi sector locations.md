@@ -1,17 +1,27 @@
 ---
 title: "Category:Veragi sector locations"
+aliases:
+  - "Category:Veragi sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Veragi_sector_locations"
+revision: 14889245
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Veragi sector locations
+Locations in the [[Veragi sector - Legends|Veragi sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (36)
+## Pages in this category (39)
 
 - [[Agoliba-Tu system]]
+- [[Category - Agoliba-Tu system locations|Category:Agoliba-Tu system locations]]
+- [[Category - Gree Enclave locations|Category:Gree Enclave locations]]
+- [[Category - Revyia locations|Category:Revyia locations]]
 - [[Cilare]]
 - [[Cilare system]]
 - [[Cilare system - Legends|Cilare system/Legends]]

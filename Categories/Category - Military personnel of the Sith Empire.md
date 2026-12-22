@@ -1,15 +1,27 @@
 ---
 title: "Category:Military personnel of the Sith Empire"
+aliases:
+  - "Category:Military personnel of the Sith Empire"
+source: "https://starwars.fandom.com/wiki/Category:Military_personnel_of_the_Sith_Empire"
+revision: 14466777
+archived: 2026-12-22
+categories:
+  - "[[Category - Military of the Sith Empire (Post-Great Hyperspace War)]]"
+  - "[[Category - Sith Empire individuals]]"
+  - "[[Category - Sith military personnel]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **personnel** of the [[Imperial Military (Sith Empire)|Imperial Military]] of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
-# Military personnel of the Sith Empire
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Personnel_militaire_de_l%27Empire_Sith_Ressuscit%C3%A9)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (80)
+## Pages in this category (85)
 
 - [[Agaton]]
 - [[Andrik]]
@@ -19,6 +31,11 @@ tags:
 - [[Brejjan]]
 - [[Bruan]]
 - [[Cason]]
+- [[Category - Imperial Army personnel of the Sith Empire|Category:Imperial Army personnel of the Sith Empire]]
+- [[Category - Imperial Medical Corps personnel|Category:Imperial Medical Corps personnel]]
+- [[Category - Imperial Navy personnel of the Sith Empire|Category:Imperial Navy personnel of the Sith Empire]]
+- [[Category - Members of the Shadow Fist|Category:Members of the Shadow Fist]]
+- [[Category - Military officers of the Sith Empire|Category:Military officers of the Sith Empire]]
 - [[Dellocon]]
 - [[Elios Maliss]]
 - [[Falner Oeth's son]]

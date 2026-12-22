@@ -1,11 +1,16 @@
 ---
 title: "Category:Personnel of Eriadu Authority"
+aliases:
+  - "Category:Personnel of Eriadu Authority"
+source: "https://starwars.fandom.com/wiki/Category:Personnel_of_Eriadu_Authority"
+revision: 13068581
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial warlord personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Personnel of Eriadu Authority
+Members of [[Eriadu Authority]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

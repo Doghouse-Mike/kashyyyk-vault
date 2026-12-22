@@ -1,11 +1,16 @@
 ---
 title: "Category:Rubies"
+aliases:
+  - "Category:Rubies"
+source: "https://starwars.fandom.com/wiki/Category:Rubies"
+revision: 15632359
+archived: 2026-12-22
+categories:
+  - "[[Category - Gemstones]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rubies
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

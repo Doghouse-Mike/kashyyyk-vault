@@ -5,8 +5,8 @@ aliases:
   - "No Disintegreations Please"
   - "No Disintegreations, Please"
 source: "https://starwars.fandom.com/wiki/No_Disintegrations,_Please"
-revision: 15738547
-archived: 2026-12-02
+revision: 15890291
+archived: 2026-12-21
 categories:
   - "[[Category - 1997 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -90,7 +90,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Atmosphere - Legends\|Atmosphere]] (In flashback(s)) - [[Bounty - Legends\|Bounty]] (In flashback(s)) - [[Cantina - Legends\|Cantina]] - [[City - Legends\|City]] - [[Chemtrox]] (In flashback(s)) - [[Chronometer - Legends\|Chronometer]] (In flashback(s)) - [[Clothing - Legends\|Clothing]] (In flashback(s))   - [[Body glove - Legends\|Body glove]] (as bodysuit) (In flashback(s))   - [[Boot - Legends\|Boot]] (In flashback(s))   - [[Glove - Legends\|Glove]] (In flashback(s)) - [[Coilwood]] (In flashback(s)) - [[Credit chit - Legends\|Credit chit]] (In flashback(s)) - [[Duracable]] (In flashback(s)) - [[Durasteel - Legends\|Durasteel]] (In flashback(s)) - [[Ferrocrete - Legends\|Ferrocrete]] (In flashback(s)) - [[Galactic Credit Standard - Legends\|Galactic Credit Standard]] (In flashback(s)) - [[Gambling - Legends\|Gambling]] (In flashback(s)) - [[Gas - Legends\|Gas]] (In flashback(s)) - [[IM-455 modular garrison]] (In flashback(s)) - [[Meter - Legends\|Imperial standard meter]] (In flashback(s)) - [[Lum - Legends\|Lum]] - [[Microsecond - Legends\|Microsecond]] (In flashback(s)) - [[Moon - Legends\|Moon]] (In flashback(s)) - [[Oxygen - Legends\|Oxygen]] ("Boba Fett" capsule) - [[Planet - Legends\|Planet]] - [[Poison - Legends\|Poison]] (In flashback(s)) - [[Refresher - Legends\|Refresher]] (In flashback(s)) - [[Replihide]] (In flashback(s)) - [[Repliwood]] (In flashback(s)) - [[Segnor's Loop]] (In flashback(s)) - [[Sithspawn - Legends\|Sithspawn]] (In flashback(s)) - [[Standard hour - Legends\|Standard hour]] - [[Standard minute - Legends\|Standard minute]] - [[Standard month - Legends\|Standard month]] - [[Standard second]] - [[Transparisteel - Legends\|Transparisteel]] (In flashback(s)) |
+| - [[Atmosphere - Legends\|Atmosphere]] (In flashback(s)) - [[Bounty - Legends\|Bounty]] (In flashback(s)) - [[Cantina - Legends\|Cantina]] - [[City - Legends\|City]] - [[Chemtrox]] (In flashback(s)) - [[Chronometer - Legends\|Chronometer]] (In flashback(s)) - [[Clothing - Legends\|Clothing]] (In flashback(s))   - [[Body glove - Legends\|Body glove]] (as bodysuit) (In flashback(s))   - [[Boot - Legends\|Boot]] (In flashback(s))   - [[Glove - Legends\|Glove]] (In flashback(s)) - [[Coilwood]] (In flashback(s)) - [[Credit chit - Legends\|Credit chit]] (In flashback(s)) - [[Duracable]] (In flashback(s)) - [[Durasteel - Legends\|Durasteel]] (In flashback(s)) - [[Ferrocrete - Legends\|Ferrocrete]] (In flashback(s)) - [[Galactic Credit Standard - Legends\|Galactic Credit Standard]] (In flashback(s)) - [[Gambling - Legends\|Gambling]] (In flashback(s)) - [[Gas - Legends\|Gas]] (In flashback(s)) - [[IM-455 modular garrison]] (In flashback(s)) - [[Meter - Legends\|Imperial standard meter]] (In flashback(s)) - [[Lum - Legends\|Lum]] - [[Microsecond - Legends\|Microsecond]] (In flashback(s)) - [[Moon - Legends\|Moon]] (In flashback(s)) - [[Oxygen - Legends\|Oxygen]] ("Boba Fett" capsule) - [[Planet - Legends\|Planet]] - [[Poison - Legends\|Poison]] (In flashback(s)) - [[Refresher - Legends\|Refresher]] (In flashback(s)) - [[Replihide]] (In flashback(s)) - [[Repliwood]] (In flashback(s)) - [[Segnor's Loop - Legends\|Segnor's Loop]] (In flashback(s)) - [[Sithspawn - Legends\|Sithspawn]] (In flashback(s)) - [[Standard hour - Legends\|Standard hour]] - [[Standard minute - Legends\|Standard minute]] - [[Standard month - Legends\|Standard month]] - [[Standard second]] - [[Transparisteel - Legends\|Transparisteel]] (In flashback(s)) |
 | --- |
 
 ## Notes and references

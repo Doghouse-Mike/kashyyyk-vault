@@ -1,11 +1,18 @@
 ---
 title: "Category:Farana region locations"
+aliases:
+  - "Category:Farana region locations"
+source: "https://starwars.fandom.com/wiki/Category:Farana_region_locations"
+revision: 15155163
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Wild Space locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Farana region locations
+Locations in the [[Farana (region) - Legends|Farana region]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

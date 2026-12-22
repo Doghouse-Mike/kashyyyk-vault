@@ -1,11 +1,22 @@
 ---
 title: "Category:Opposition members"
+aliases:
+  - "Category:Opposition members"
+source: "https://starwars.fandom.com/wiki/Category:Opposition_members"
+revision: 12272244
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - Performing arts organizations]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Opposition]] led by [[Halin Azucca]].
 
-# Opposition members
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Muhalefet_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

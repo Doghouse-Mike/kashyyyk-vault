@@ -1,8 +1,8 @@
 ---
 title: "Crystal Cave (Dantooine)"
 source: "https://starwars.fandom.com/wiki/Crystal_Cave_(Dantooine)"
-revision: 15658105
-archived: 2026-12-02
+revision: 15899529
+archived: 2026-12-21
 categories:
   - "[[Category - Caves]]"
   - "[[Category - Dantooine locations]]"
@@ -29,7 +29,7 @@ The **Crystal Cave** was located on the southeast end of the [[Khoonda plains]] 
 
 ## Description
 
-The Crystal Cave on the [[Planet - Legends|planet]] of [[Dantooine - Legends|Dantooine]] had been burrowed by its [[Sentience - Legends|non-sentient]] inhabitants, the [[Kinrath - Legends|kinrath]], a [[Species - Legends|species]] of [[Poison - Legends|poisonous]] [[Spider - Legends|arachnoids]]. The original entrance to the cave was located at the East end of a territory called "the Sandral Grounds," which was named after the [[Sandral family|family]] of [[Human - Legends|Human]] colonists that had established their [[Sandral estate|estate]] in the area.[^KOTOR-1] At some point after [[3956 BBY]],[^NEC-2] the entrance was sealed, but the kinrath slowly dug a new tunnel that led to the [[Khoonda plains]],[^KOTORII-3] an area that had once hosted the [[Matale estate|compound]] of the [[Matale family]]. In its first incarnation, the Crystal Cave consisted of a large tunnel ending on a single chamber.[^KOTOR-1] Following the carving of a new, bigger cave by the kinrath, it contained two chambers and more complex network of tunnels.[^KOTORII-3]
+The Crystal Cave on the [[Planet - Legends|planet]] of [[Dantooine - Legends|Dantooine]] had been burrowed by its [[Sentience - Legends|non-sentient]] inhabitants, the [[Kinrath - Legends|kinrath]], a [[Species - Legends|species]] of [[Poison - Legends|poisonous]] [[Spider - Legends|arachnoids]]. The original entrance to the cave was located at the East end of a territory called "the Sandral Grounds," which was named after the [[Sandral family|family]] of [[Human - Legends|Human]] colonists that had established their [[Sandral estate|estate]] in the area.[^KOTOR-1] At some point after [[3956 BBY]],[^NEC-2] the entrance was sealed, but the kinrath slowly dug a new tunnel that led to the [[Khoonda plains]],[^KOTORII-3] an area that had once hosted the [[Khoonda plains settlement|compound]] of the [[Matale family]]. In its first incarnation, the Crystal Cave consisted of a large tunnel ending on a single chamber.[^KOTOR-1] Following the carving of a new, bigger cave by the kinrath, it contained two chambers and more complex network of tunnels.[^KOTORII-3]
 
 Among the naturally occurring crystal structures were [[Adegan crystal - Legends|Adegan crystals]],[^KOTORII-3] once believed to only grow on [[Adega]],[^TEA-4] which produced [[Color - Legends|blue]], green and yellow variations. A mystery for the Jedi, red crystals would sometimes form in unhatched kinrath eggs; [[Rubat|rubat]] and [[Bondar|bondar]] crystals were also occasionally seen with the cave system.[^KOTOR-1] In [[3951 BBY]],[^NEC2-5] at least one [[Ultima-Pearl]], a type of gem normally only found on the oceanic floor of the planet [[Dac - Legends|Dac]], was present in the cave.[^KOTORII-3]
 

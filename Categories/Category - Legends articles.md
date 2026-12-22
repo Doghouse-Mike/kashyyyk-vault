@@ -1,15 +1,38 @@
 ---
 title: "Category:Legends articles"
+aliases:
+  - "Category:Legends articles"
+source: "https://starwars.fandom.com/wiki/Category:Legends_articles"
+revision: 15260659
+archived: 2026-12-22
+categories:
+  - "[[Category - C4-DE traversal]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Articles detailing subjects in the [[Star Wars Legends|Legends]] continuity.
 
-# Legends articles
+See also: [[Category - Canon articles|Category:Canon articles]].
+
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:%C4%8Cl%C3%A1nky_z_Legend)
+- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%9A%CE%B1%CF%84%CE%B7%CE%B3%CE%BF%CF%81%CE%AF%CE%B1:%CE%86%CF%81%CE%B8%CF%81%CE%B1_Legends)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Art%C3%ADculos_de_las_Leyendas)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Articles_L%C3%A9gendes)
+- [한국어](https://starwars.fandom.com/ko/wiki/%EB%B6%84%EB%A5%98:%EB%A0%88%EC%A0%84%EB%93%9C_%EB%AC%B8%EC%84%9C)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Articoli_Legends)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%94%E1%83%91%E1%83%98_%E1%83%9A%E1%83%94%E1%83%92%E1%83%94%E1%83%9C%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%99%E1%83%98%E1%83%97%E1%83%AE%E1%83%94%E1%83%91%E1%83%96%E1%83%94)
+- [magyar](https://starwars.fandom.com/hu/wiki/Kateg%C3%B3ria:Expanded_Universe)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%AC%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%BA%E3%81%AE%E8%A8%98%E4%BA%8B)
+- [norsk](https://starwars.fandom.com/no/wiki/Kategori:Legendariske_artikler)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Legends-artikkelit)
+- [Türkçe](https://starwarsturkiye.com/wiki/Category:Legends_makaleler)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%96_%D1%81%D1%82%D0%B0%D1%82%D1%82%D1%96)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (117,230)
+## Pages in this category (117,340)
 
 - [['24-karat' beaches|"24-karat" beaches]]
 - [['A' Squad|"A" Squad]]
@@ -49,6 +72,8 @@ tags:
 - [['Firestorm' under-barrel flame projector|"Firestorm" under-barrel flame projector]]
 - [['Flash' 4|"Flash" 4]]
 - [['Fugitive' Fod|"Fugitive" Fod]]
+- [['Getaway' Mini-Concussion Missile|"Getaway" Mini-Concussion Missile]]
+- [['Getaway' missile launcher|"Getaway" missile launcher]]
 - [['Ghost' optical camouflage system|"Ghost" optical camouflage system]]
 - [['Gladius' vibro-shortsword|"Gladius" vibro-shortsword]]
 - [['Hard Wear' work clothes|"Hard Wear" work clothes]]
@@ -795,6 +820,7 @@ tags:
 - [[36 BBY - Legends|36 BBY/Legends]]
 - [[36,019 BBY]]
 - [[36,453 BBY]]
+- [[3621 BBY]]
 - [[3622 BBY]]
 - [[3623 BBY]]
 - [[3624 BBY]]
@@ -1008,8 +1034,5 @@ tags:
 - [[40 BBY - Legends|40 BBY/Legends]]
 - [[40,005 Milton]]
 - [[400 BBY - Legends|400 BBY/Legends]]
-- [[400,324 Henryson]]
-- [[4000 BBY - Legends|4000 BBY/Legends]]
-- [[4001 BBY]]
 
-*…and 116,230 more — see this note's backlinks.*
+*…and 116,340 more — see this note's backlinks.*

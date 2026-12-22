@@ -1,11 +1,20 @@
 ---
 title: "Category:Lemo and Sanda's gang members"
+aliases:
+  - "Category:Lemo and Sanda's gang members"
+source: "https://starwars.fandom.com/wiki/Category:Lemo_and_Sanda's_gang_members"
+revision: 12275756
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals by faction]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals associated with [[Lemo and Sanda's gang]].
 
-# Lemo and Sanda's gang members
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Lemo_ve_Sanda%27n%C4%B1n_%C3%A7etesi_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "720 light freighter/Legends"
   - "Class 720 freighter"
 source: "https://starwars.fandom.com/wiki/720_light_freighter/Legends"
-revision: 15742058
-archived: 2026-12-02
+revision: 15902673
+archived: 2026-12-21
 categories:
   - "[[Category - Freighter classes]]"
   - "[[Category - Ghtroc Industries products]]"
@@ -72,7 +72,7 @@ The **720 light freighter**, also known as the **Ghtroc 720** or **Class 720 fre
 
 ![Ghtroc 720|200](https://static.wikia.nocookie.net/starwars/images/0/07/Ghtroc720_layout.jpg/revision/latest/scale-to-width-down/800)
 
-Ghtroc 720 schematics
+Ghtroc 720 [[Category - Technical drawing images|schematics]]
 
 The Ghtroc 720 was 38 [[Meter - Legends|meters]] long and could carry 135 [[Metric ton - Legends|metric tons]] of cargo in its two 55 cubic meter main holds. In stock configuration, a fixed double [[Laser cannon - Legends|laser cannon]] was mounted above the slightly raised cockpit. A popular modification was to mount ventral and dorsal turrets to improve defenses.[^PSG-2] A pair of docking tubes were located on the ship's rear, and each could contain an [[Escape pod - Legends|escape pod]]. The [[Sublight engine - Legends|sublight]] engines were located between the docking tube. Like many light freighters, the Ghtroc 720 was often extensively modified for [[Smuggler - Legends|smuggling]] purposes.
 
@@ -160,4 +160,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Ghtroc_720)
 
 - Related categories:
-- 720 light freighters
+- [[Category - 720 light freighters|720 light freighters]]

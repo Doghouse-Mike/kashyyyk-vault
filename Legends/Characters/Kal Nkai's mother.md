@@ -1,8 +1,8 @@
 ---
 title: "Kal Nkai's mother"
 source: "https://starwars.fandom.com/wiki/Kal_Nkai's_mother"
-revision: 14398877
-archived: 2026-12-02
+revision: 15888780
+archived: 2026-12-21
 categories:
   - "[[Category - Arcona]]"
   - "[[Category - Females]]"
@@ -31,7 +31,7 @@ tags:
 > | Partner(s) | [[Kal Mpon]][^Screen-Entertainment-1] |
 > | Children | [[Hem Dazon - Legends\|Kal Nkai]][^Screen-Entertainment-1] |
 
-An unidentified female [[Arcona - Legends|Arcona]] was the [[Marriage - Legends|wife]] of [[Kal Mpon]] and the **mother** of [[Hem Dazon - Legends|Kal Nkai]], later known as Hem Dazon. She lived on a homestead located near their family nest. This nest was situated within twenty [[Kilometer - Legends|kilometers]] of a [[Grand Nest]]. When their Grand Nest went to [[Water war (Cona)|war]] with an adjacent one over scarce [[Water - Legends|water]] resources, her husband Kal Mpon made the decision to relocate their family to safer lands. To do so, they had to pass through an unfamiliar stretch of [[Jungle - Legends|jungle]] wilderness. Since Kal was the most experienced water hunter in the group, he accepted the sole responsibility of bypassing [[Plant - Legends|plant]] defense mechanisms to find them water.[^Screen-Entertainment-1]
+A female [[Arcona - Legends|Arcona]] was the [[Marriage - Legends|wife]] of [[Kal Mpon]] and the **mother** of [[Hem Dazon - Legends|Kal Nkai]], later known as Hem Dazon. She lived on a homestead located near their family nest. This nest was situated within twenty [[Kilometer - Legends|kilometers]] of a [[Grand Nest]]. When their Grand Nest went to [[Water war (Cona)|war]] with an adjacent one over scarce [[Water - Legends|water]] resources, her husband Kal Mpon made the decision to relocate their family to safer lands. To do so, they had to pass through an unfamiliar stretch of [[Jungle - Legends|jungle]] wilderness. Since Kal was the most experienced water hunter in the group, he accepted the sole responsibility of bypassing [[Plant - Legends|plant]] defense mechanisms to find them water.[^Screen-Entertainment-1]
 
 Kal was wholly unprepared for the hostile wildlife that inhabited the jungle and was killed by a plant with a [[Neurotoxin - Legends|neurotoxin]] defense mechanism. With no stored water and no means to extract it from the hostile plants of the jungle, Kal Nkai and his mother grew desperate. With no other options, they decided to offer their labor to off-worlder [[Prospector - Legends|prospectors]] in exchange for water. Kal Nkai supported his mother by working as a package runner. When Kal discovered that the packages contained [[Salt - Legends|salt]], an illegal narcotic on Cona, he decided to play ignorant because he felt he had a responsibility to take care of his mother.[^Screen-Entertainment-1]
 

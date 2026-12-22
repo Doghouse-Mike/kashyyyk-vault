@@ -3,8 +3,8 @@ title: "Neimoidia system/Legends"
 aliases:
   - "Neimoidia system/Legends"
 source: "https://starwars.fandom.com/wiki/Neimoidia_system/Legends"
-revision: 15824847
-archived: 2026-12-02
+revision: 15893809
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems star systems]]"
   - "[[Category - Galactic Republic star systems]]"
@@ -76,4 +76,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Sistema_Neimoidia/Leyendas)
 
 - Related categories:
-- Neimoidia system locations
+- [[Category - Neimoidia system locations|Neimoidia system locations]]

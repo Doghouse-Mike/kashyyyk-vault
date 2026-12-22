@@ -1,15 +1,26 @@
 ---
 title: "Category:Hutt Clan individuals"
+aliases:
+  - "Category:Hutt Clan individuals"
+source: "https://starwars.fandom.com/wiki/Category:Hutt_Clan_individuals"
+revision: 15353987
+archived: 2026-12-21
+categories:
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Hutt Clan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Hutt Clan]], known in [[Star Wars Legends|*Star Wars* Legends]] as the [[Hutt Cartel - Legends|Hutt Cartel]].
 
-# Hutt Clan individuals
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%90%E1%83%A2%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hutt_Klan%C4%B1_bireyleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (193)
+## Pages in this category (205)
 
 - [[0U-1FY]]
 - [[Amdra]]
@@ -43,6 +54,18 @@ tags:
 - [[Cartel Associate N4-T3]]
 - [[Cartel Associate S3-JH]]
 - [[Cartel Associate S3-ML]]
+- [[Category - Anjiliac servants|Category:Anjiliac servants]]
+- [[Category - Besadii servants|Category:Besadii servants]]
+- [[Category - Cad Bane's group|Category:Cad Bane's group]]
+- [[Category - Desilijic kajidic|Category:Desilijic kajidic]]
+- [[Category - Droids of the Hutt Clan|Category:Droids of the Hutt Clan]]
+- [[Category - Fa'athra gang members|Category:Fa'athra gang members]]
+- [[Category - Hutt Council|Category:Hutt Council]]
+- [[Category - Hutt enforcers|Category:Hutt enforcers]]
+- [[Category - Jabba's criminal empire members|Category:Jabba's criminal empire members]]
+- [[Category - Jiramma servants|Category:Jiramma servants]]
+- [[Category - Members of the Specialists|Category:Members of the Specialists]]
+- [[Category - Supreme Moguls|Category:Supreme Moguls]]
 - [[Cedraa]]
 - [[Churo]]
 - [[Cy Krolo]]

@@ -1,8 +1,8 @@
 ---
 title: "Hydraulic jack"
 source: "https://starwars.fandom.com/wiki/Hydraulic_jack"
-revision: 15878715
-archived: 2026-12-02
+revision: 15887217
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mining tools]]"
@@ -35,7 +35,7 @@ tags:
 > ―Dessel, to Gerd
 >
 
-**Hydraulic jacks** were a type of tool used for [[Mining - Legends|mining]] [[Cortosis - Legends|cortosis]] at the [[Outer Rim Oreworks Company]] on the [[Planet - Legends|planet]] [[Apatros - Legends|Apatros]] during the [[Time - Legends|time]] of the [[New Sith Wars]]. [[Darth Bane - Legends|Dessel]], a miner on the colony who later joined the [[Brotherhood of Darkness - Legends|Brotherhood of Darkness]] and eventually became [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Darth - Legends|Darth]] Bane, used hydraulic jacks.[^PoD-1]
+**Hydraulic jacks** were a type of tool used for [[Mining - Legends|mining]] [[Cortosis - Legends|cortosis]] at the [[Outer Rim Oreworks Company]] on the [[Planet - Legends|planet]] [[Apatros - Legends|Apatros]] during the [[Time - Legends|time]] of the [[New Sith Wars]]. [[Darth Bane - Legends|Dessel]], a miner on the colony who later joined the [[Brotherhood of Darkness - Legends|Brotherhood of Darkness]] and eventually became [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Darth - Legends|Darth]] Bane, used hydraulic jacks. During his time in the [[Sith Academy (Korriban)|Korriban Sith Academy]], Dessel compared the experience of [[Lightsaber combat - Legends|lightsaber training]] with the [[Sith Blademaster]] [[Kas'im]] to his time mining cortosis with a hydraulic jack, noting the training was less physically demanding, though it required more concentration.[^PoD-1]
 
 ## Appearances
 

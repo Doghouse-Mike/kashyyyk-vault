@@ -1,11 +1,16 @@
 ---
 title: "Category:Submarines"
+aliases:
+  - "Category:Submarines"
+source: "https://starwars.fandom.com/wiki/Category:Submarines"
+revision: 14109638
+archived: 2026-12-22
+categories:
+  - "[[Category - Aquatic vehicles]]"
+kind: "Vehicles"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Submarines
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

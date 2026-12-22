@@ -1,11 +1,25 @@
 ---
 title: "Category:Valleys"
+aliases:
+  - "Category:Valleys"
+source: "https://starwars.fandom.com/wiki/Category:Valleys"
+revision: 15387266
+archived: 2026-12-22
+categories:
+  - "[[Category - Natural formations]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for valleys.
 
-# Valleys
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:T%C3%A4ler)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Valles)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Vall%C3%A9es)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%94%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Doliny)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Vales)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

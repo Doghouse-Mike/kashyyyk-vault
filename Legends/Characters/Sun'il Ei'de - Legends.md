@@ -3,8 +3,8 @@ title: "Sun'il Ei'de/Legends"
 aliases:
   - "Sun'il Ei'de/Legends"
 source: "https://starwars.fandom.com/wiki/Sun'il_Ei'de/Legends"
-revision: 15789188
-archived: 2026-12-03
+revision: 15889597
+archived: 2026-12-21
 categories:
   - "[[Category - Bith]]"
   - "[[Category - Figrin D'an and the Modal Nodes members]]"
@@ -48,13 +48,13 @@ Sun'il Ei'de is the seventh Bith musician visible on stage in the Mos Eisley can
 ## Sources
 
 - *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]* (Picture only)
+- [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Tatooine – Mos Eisley Cantina]] (Picture only)
 - *[[Star Wars Character Encyclopedia]]* (First identified as Sun'il Ei'de)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: You're Barred!]]" — [[Star Wars Insider 144|*Star Wars Insider* 144]]
 - [[The Star Wars Holiday Special Cantina - Who's Who|*The Star Wars Holiday Special* Cantina: Who's Who]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170707044749/https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend)) ([original link](https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend) is obsolete)
-
-   [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
+- [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 
 ## Notes and references
 
@@ -62,7 +62,7 @@ Sun'il Ei'de is the seventh Bith musician visible on stage in the Mos Eisley can
 [^SWCE-2]: *[[Star Wars Character Encyclopedia]]*
 [^Star-Wars-Blog-3]: [[The Star Wars Holiday Special Cantina - Who's Who|*The Star Wars Holiday Special* Cantina: Who's Who]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170707044749/https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend)) ([original link](https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend) is obsolete)
 [^Holiday-Special-4]: *[[The Star Wars Holiday Special]]*
-[^SW-comEncyc-5]:  [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
+[^SW-comEncyc-5]: [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 
 In other languages
 

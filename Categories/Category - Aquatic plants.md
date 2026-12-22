@@ -1,11 +1,17 @@
 ---
 title: "Category:Aquatic plants"
+aliases:
+  - "Category:Aquatic plants"
+source: "https://starwars.fandom.com/wiki/Category:Aquatic_plants"
+revision: 14984426
+archived: 2026-12-21
+categories:
+  - "[[Category - Plants by designation]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Aquatic plants
+This category is for [[Water|aquatic]] [[Plant|plants]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

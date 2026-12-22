@@ -1,8 +1,8 @@
 ---
 title: "Utapau Surrenders"
 source: "https://starwars.fandom.com/wiki/Utapau_Surrenders"
-revision: 15640998
-archived: 2026-12-03
+revision: 15896622
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Paintings and posters]]"
@@ -21,7 +21,7 @@ tags:
 > | Release date | After [[104 ABY]][^Date-1] |
 > | Type | [[Painting - Legends\|Painting]][^CGP-2] |
 
-***Utapau Surrenders*** was a [[Painting - Legends|painting]][^CGP-2] created after [[104 ABY]][^Date-1] that depicted the capitulation[^CGP-2] of the [[Outer Rim Territories - Legends|Outer Rim Territories]] [[Planet - Legends|planet]] [[Utapau - Legends|Utapau]] to [[General - Legends|General]] [[Grievous - Legends|Grievous]]—[[Supreme Commander of the Droid Armies - Legends|Supreme Commander]] of the [[Separatist Droid Army - Legends|Droid Army]] of the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]—during the [[Clone Wars - Legends|Clone Wars]] between the Confederacy and the [[Galactic Republic - Legends|Galactic Republic]].[^CVD-3] The painting was set inside one of Utapau's [[Sinkhole - Legends|sinkholes]], and its foreground depicted a [[Color - Legends|red]]-[[Clothing - Legends|robed]] [[Pau'an - Legends|Pau'an]] individual kneeling before Grievous and presenting him with a [[Staff - Legends|staff]], with three additional similarly dressed figures standing a short distance behind. Also occupying the foreground was a [[Humanoid - Legends|humanoid]] individual ensnared in a leash held by one of Grievous's four [[Limb - Legends|arms]]. In the background stood hundreds more robed figures below a group of [[Vulture-class starfighter - Legends|vulture droids]] flying out from the lowest of three [[Core ship - Legends|core ships]] descending into the sinkhole.[^CGP-2]
+***Utapau Surrenders*** was a [[Painting - Legends|painting]][^CGP-2] created after [[104 ABY]][^Date-1] that depicted the [[Invasion of Utapau - Legends|capitulation]][^CGP-2] of the [[Outer Rim Territories - Legends|Outer Rim Territories]] [[Planet - Legends|planet]] [[Utapau - Legends|Utapau]] to [[General - Legends|General]] [[Grievous - Legends|Grievous]]—[[Supreme Commander of the Droid Armies - Legends|Supreme Commander]] of the [[Separatist Droid Army - Legends|Droid Army]] of the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]—during the [[Clone Wars - Legends|Clone Wars]] between the Confederacy and the [[Galactic Republic - Legends|Galactic Republic]].[^CVD-3] The painting was set inside one of Utapau's [[Sinkhole - Legends|sinkholes]], and its foreground depicted a [[Color - Legends|red]]-[[Clothing - Legends|robed]] [[Pau'an - Legends|Pau'an]] individual kneeling before Grievous and presenting him with a [[Staff - Legends|staff]], with three additional similarly dressed figures standing a short distance behind. Also occupying the foreground was a [[Humanoid - Legends|humanoid]] individual ensnared in a leash held by one of Grievous's four [[Limb - Legends|arms]]. In the background stood hundreds more robed figures below a group of [[Vulture-class starfighter - Legends|vulture droids]] flying out from the lowest of three [[Core ship - Legends|core ships]] descending into the sinkhole.[^CGP-2]
 
 ## Behind the scenes
 

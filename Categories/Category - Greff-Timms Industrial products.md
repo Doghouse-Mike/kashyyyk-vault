@@ -1,11 +1,16 @@
 ---
 title: "Category:Greff-Timms Industrial products"
+aliases:
+  - "Category:Greff-Timms Industrial products"
+source: "https://starwars.fandom.com/wiki/Category:Greff-Timms_Industrial_products"
+revision: 9350456
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Greff-Timms Industrial products
+This category is for products from [[Greff-Timms Industrial - Legends|Greff-Timms Industrial]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

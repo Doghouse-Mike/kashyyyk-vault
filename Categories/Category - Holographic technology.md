@@ -1,20 +1,44 @@
 ---
 title: "Category:Holographic technology"
+aliases:
+  - "Category:Holographic technology"
+source: "https://starwars.fandom.com/wiki/Category:Holographic_technology"
+revision: 12211515
+archived: 2026-12-21
+categories:
+  - "[[Category - Technology by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for technology that use [[Hologram - Legends|holograms]].
 
-# Holographic technology
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%A0%E1%83%90%E1%83%A4%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Holografik_teknoloji)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (209)
+## Pages in this category (222)
 
 - [[Ad-cube]]
 - [[Adumari lightboard]]
 - [[Battlefield Holographic Control Interface]]
 - [[Blaylock effect]]
+- [[Category - Holocrons|Category:Holocrons]]
+- [[Category - Holodroid models|Category:Holodroid models]]
+- [[Category - Holodroids|Category:Holodroids]]
+- [[Category - Hologames|Category:Hologames]]
+- [[Category - Holographic communications|Category:Holographic communications]]
+- [[Category - Holographic image disguisers|Category:Holographic image disguisers]]
+- [[Category - Holographic media|Category:Holographic media]]
+- [[Category - Holoprojectors|Category:Holoprojectors]]
+- [[Category - Holorecorders|Category:Holorecorders]]
+- [[Category - Holoscanners|Category:Holoscanners]]
+- [[Category - Holoshows|Category:Holoshows]]
+- [[Category - Holovids|Category:Holovids]]
+- [[Category - Multispectrum disguise suites|Category:Multispectrum disguise suites]]
 - [[CS-Mark 10]]
 - [[CX-2000 holographic ghillie suit - Legends|CX-2000 holographic ghillie suit/Legends]]
 - [[Data center (2)|Data center]]

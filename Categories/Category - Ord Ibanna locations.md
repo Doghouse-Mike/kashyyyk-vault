@@ -1,11 +1,18 @@
 ---
 title: "Category:Ord Ibanna locations"
+aliases:
+  - "Category:Ord Ibanna locations"
+source: "https://starwars.fandom.com/wiki/Category:Ord_Ibanna_locations"
+revision: 15153122
+archived: 2026-12-22
+categories:
+  - "[[Category - Brema sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ord Ibanna locations
+Locations on [[Ord Ibanna]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

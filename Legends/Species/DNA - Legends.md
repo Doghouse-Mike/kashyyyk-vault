@@ -3,8 +3,8 @@ title: "DNA/Legends"
 aliases:
   - "DNA/Legends"
 source: "https://starwars.fandom.com/wiki/DNA/Legends"
-revision: 15765059
-archived: 2026-12-02
+revision: 15905861
+archived: 2026-12-21
 categories:
   - "[[Category - Biology]]"
   - "[[Category - Legends articles]]"
@@ -49,7 +49,7 @@ In the development of the [[Grand Army of the Republic - Legends|Grand Army of t
 
 One particular cloning study, initiated by [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]], attempted to splice Jedi and Sith DNA into the clones of various Jedi and Sith in order to create super powerful Force-sensitives; this resulted in the clones going insane and homicidal, having murdered those who ran the study and plotted their escape from the research facility.
 
-**Unmodified clones** were direct genetic copies of their donors. Depending on the method used and the approach taken, clones could be created within as little as twenty days or over a period of several years. Some clones created in this fashion had a greater chance to suffer from [[Clone madness|clone madness]], especially if they were created using [[Spaarti cloning cylinder|Spaarti cloning cylinders]]. Example of unmodified clones include [[Boba Fett - Legends|Boba Fett]]; most of the residents of [[Khomm - Legends|Khomm]]; [[Joruus C'baoth]]; [[Luuke Skywalker]]; all of [[Palpatine - Legends|Palpatine's]] clones; [[Mitth'raw'nuruodo (clone)|Thrawn's clone]]; [[Soontir Fel - Legends|Soontir Fel's]] clones; [[Cinzia Xandret]], the clone of [[Eldon Ax]]; and the [[Dark Apprentice]].
+**Unmodified clones** were direct genetic copies of their donors. Depending on the method used and the approach taken, clones could be created within as little as twenty days or over a period of several years. Some clones created in this fashion had a greater chance to suffer from [[Clone madness - Legends|clone madness]], especially if they were created using [[Spaarti cloning cylinder|Spaarti cloning cylinders]]. Example of unmodified clones include [[Boba Fett - Legends|Boba Fett]]; most of the residents of [[Khomm - Legends|Khomm]]; [[Joruus C'baoth]]; [[Luuke Skywalker]]; all of [[Palpatine - Legends|Palpatine's]] clones; [[Mitth'raw'nuruodo (clone)|Thrawn's clone]]; [[Soontir Fel - Legends|Soontir Fel's]] clones; [[Cinzia Xandret]], the clone of [[Eldon Ax]]; and the [[Dark Apprentice]].
 
 ### Gene Therapy
 

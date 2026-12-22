@@ -1,8 +1,8 @@
 ---
 title: "Phil Brown"
 source: "https://starwars.fandom.com/wiki/Phil_Brown"
-revision: 15861175
-archived: 2026-12-02
+revision: 15904055
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Owen Lars]]"
   - "[[Category - Deceased actors]]"
@@ -29,7 +29,7 @@ tags:
 > ―Phil Brown
 >
 
-‡ **Philip Mortimer Brown** ([[April 30]], [[1910s|1916]] – [[February 9]], [[2006]]) was an American actor who played [[Luke Skywalker]]'s Uncle [[Owen Lars]] in [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].
+**Phil Brown** ([[April 30]], [[1910s|1916]] – [[February 9]], [[2006]]) was an American actor who played [[Luke Skywalker]]'s Uncle [[Owen Lars]] in [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].
 
 Brown's acting career extended back to the [[1930s]], including stage and film roles. In the [[1950s]], he was blacklisted during the McCarthy era, despite the fact that he was never a member of the Communist Party. Unable to find work in Hollywood due to the unfounded accusations, he relocated his family to England, where he built a successful acting and directing career over the next forty years.
 

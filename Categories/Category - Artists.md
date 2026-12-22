@@ -1,15 +1,54 @@
 ---
 title: "Category:Artists"
+aliases:
+  - "Category:Artists"
+source: "https://starwars.fandom.com/wiki/Category:Artists"
+revision: 15865786
+archived: 2026-12-21
+categories:
+  - "[[Category - Art]]"
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Artist - Legends|Artists]] and architects of the [[The galaxy - Legends|galaxy]].
 
-# Artists
+Real-world people listed incorrectly:
+
+- [[Adam Schuman]]
+- [[Brian Ashmore]]
+- [[Cathleen Thole]]
+- [[Courtney Skinner]]
+- [[Danny Mak]]
+- [[Gary Gianni]]
+- [[Hector Gomez]]
+- [[Jack Davis]]
+- [[John Eaves]]
+- [[John Pound]]
+- [[Les Dorscheid]]
+- [[Maria Sandoval]]
+- [[Michaela Ollesch]]
+- [[Mike Avon Deming]]
+- [[Mike Smithson]]
+- [[Mitch O'Connell]]
+- [[Rachel Gutek]]
+
+### See also
+
+- [[Category - Star Wars artists|Category:Star Wars artists]] (real-world)
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:K%C3%BCnstler)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Artistas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Arty%C5%9Bci)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sanat%C3%A7%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (149)
+## Pages in this category (154)
 
 - [[Adam Schuman]]
 - [[Adnah Tiblarett]]
@@ -27,6 +66,11 @@ tags:
 - [[Blysto Noxton]]
 - [[Boulo Siesi]]
 - [[Brian Ashmore]]
+- [[Category - Architects|Category:Architects]]
+- [[Category - Painters|Category:Painters]]
+- [[Category - Performing artists|Category:Performing artists]]
+- [[Category - Sculptors|Category:Sculptors]]
+- [[Category - Torada Collective members|Category:Torada Collective members]]
 - [[Cathleen Thole]]
 - [[Cepa Bonshu]]
 - [[Chrigeld Tinnine]]

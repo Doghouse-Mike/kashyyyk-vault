@@ -7,8 +7,8 @@ aliases:
   - "Patterns of Force"
   - "Patterns of force"
 source: "https://starwars.fandom.com/wiki/Coruscant_Nights_III:_Patterns_of_Force"
-revision: 15879839
-archived: 2026-12-02
+revision: 15892985
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Legends media]]"
@@ -109,6 +109,10 @@ In Chapter 18, Sullustan is misspelled as "Sullistan." In the final paragraph of
 ![Paperback|185](https://static.wikia.nocookie.net/starwars/images/8/89/Patterns_of_Force.jpg/revision/latest/scale-to-width-down/800)
 
 Paperback
+
+![Textless|185](https://static.wikia.nocookie.net/starwars/images/f/f3/Patterns_Of_Force_Textless.jpg/revision/latest/scale-to-width-down/800)
+
+Textless
 
 ![German edition with Legends banner|185](https://static.wikia.nocookie.net/starwars/images/b/b5/Patterns_of_ForceDELegends.jpg/revision/latest/scale-to-width-down/800)
 

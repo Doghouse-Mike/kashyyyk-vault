@@ -1,15 +1,32 @@
 ---
 title: "Category:Starship classes of the Confederacy of Independent Systems"
+aliases:
+  - "Category:Starship classes of the Confederacy of Independent Systems"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes_of_the_Confederacy_of_Independent_Systems"
+revision: 15236830
+archived: 2026-12-22
+categories:
+  - "[[Category - Confederacy of Independent Systems]]"
+  - "[[Category - Starship classes by affiliation]]"
+  - "[[Category - Vehicle classes of the Confederacy of Independent Systems]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starships commissioned for and/or used in an official capacity by the [[Confederacy of Independent Systems]], **not** just for any starship used by any Separatist-affiliated parties.
 
-# Starship classes of the Confederacy of Independent Systems
+For starships originally commissioned by one of the founding companies, see the appropriate category below.
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_naves_estelares_de_la_Confederaci%C3%B3n_de_Sistemas_Independientes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A3%E1%83%99%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A4%E1%83%94%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A2%D0%B8%D0%BF%D0%B8_%D0%B7%D0%BE%D1%80%D0%B5%D0%BB%D1%8C%D0%BE%D1%82%D1%96%D0%B2_%D0%9A%D0%9D%D0%A1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (90)
+## Pages in this category (93)
 
 - [[Amphibious fighter]]
 - [[Belbullab-22 heavy starfighter]]
@@ -20,6 +37,9 @@ tags:
 - [[Bulwark-class battle cruiser]]
 - [[C-73 Tracker starfighter]]
 - [[C-ROC Gozanti-class light cruiser]]
+- [[Category - Starship classes of the Commerce Guild|Category:Starship classes of the Commerce Guild]]
+- [[Category - Starship classes of the InterGalactic Banking Clan|Category:Starship classes of the InterGalactic Banking Clan]]
+- [[Category - Starship classes of the Trade Federation|Category:Starship classes of the Trade Federation]]
 - [[Class type B - Legends|Class type B/Legends]]
 - [[Confederacy Cruiser]]
 - [[Core ship]]

@@ -1,8 +1,8 @@
 ---
 title: "Great Mothers"
 source: "https://starwars.fandom.com/wiki/Great_Mothers"
-revision: 15873500
-archived: 2026-12-02
+revision: 15896904
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Culture of Dathomir]]"

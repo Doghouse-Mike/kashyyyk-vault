@@ -1,11 +1,19 @@
 ---
 title: "Category:Lannik Space locations"
+aliases:
+  - "Category:Lannik Space locations"
+source: "https://starwars.fandom.com/wiki/Category:Lannik_Space_locations"
+revision: 15022285
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lannik Space locations
+Locations in [[Lannik Space - Legends|Lannik Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

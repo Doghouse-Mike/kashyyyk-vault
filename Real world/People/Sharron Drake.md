@@ -1,8 +1,8 @@
 ---
 title: "Sharron Drake"
 source: "https://starwars.fandom.com/wiki/Sharron_Drake"
-revision: 15838771
-archived: 2026-12-03
+revision: 15900002
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Ahsoka production staff]]"
   - "[[Category - Star Wars - Andor production staff]]"

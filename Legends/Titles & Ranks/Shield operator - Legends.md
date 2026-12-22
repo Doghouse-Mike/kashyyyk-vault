@@ -4,8 +4,8 @@ aliases:
   - "Shield operator/Legends"
   - "Shield technician"
 source: "https://starwars.fandom.com/wiki/Shield_operator/Legends"
-revision: 15826760
-archived: 2026-12-03
+revision: 15894895
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Military specializations]]"
@@ -33,6 +33,7 @@ A **shield operator** was a crew specialization aboard a [[Starship - Legends|st
 - *[[The Essential Guide to Weapons and Technology]]*
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Endor Limited]]* Card: [Navy Trooper Shield Technician](https://res.starwarsccg.org/cardlists/images/starwars/Endor-Dark/large/navytroopershieldtechnician.gif) ([backup link](https://web.archive.org/web/20220731225555/https://res.starwarsccg.org/cardlists/images/starwars/Endor-Dark/large/navytroopershieldtechnician.gif))
 - *[[Secrets of Naboo]]*
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
 
 ## Notes and references
 

@@ -5,8 +5,8 @@ aliases:
   - "T-65B X-wing"
   - "X-wing Space Superiority Fighter"
 source: "https://starwars.fandom.com/wiki/T-65B_X-wing_starfighter/Legends"
-revision: 15771083
-archived: 2026-12-03
+revision: 15896089
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starship classes of the Alliance to Restore the Republic]]"
@@ -19,7 +19,7 @@ affiliation:
 type: "Starfighter"
 manufacturer:
   - "[[Incom Corporation - Legends]]"
-cost: "150,000 credits (new); 65,000 credits (used)"
+cost: "150,000 credits (new); 120,000 credits; 65,000 credits (used)"
 length: "12.5 meters"
 mglt: "80 MGLT"
 atmo_speed: "1,050 km/h"
@@ -54,33 +54,33 @@ tags:
 > | Line | [[X-wing starfighter - Legends\|X-wing]][^sotg-se--1] |
 > | Model | T-65B[^sotg-se--1] |
 > | Type | [[Starfighter - Legends\|Starfighter]][^sotg-se--1] |
-> | Cost | • 150,000 [[Galactic Credit Standard - Legends\|credits]] (new)[^sotg-se--1]<br>• 65,000 credits (used)[^sotg-se--1] |
+> | Cost | • 150,000 [[Galactic Credit Standard - Legends\|credits]] (new)[^sotg-se--1]<br>• 120,000 credits[^FDCR-2]<br>• 65,000 credits (used)[^sotg-se--1] |
 > | **Technical specifications** | |
-> | Length | 12.5 [[Meter - Legends\|meters]][^sw-btm-2] |
-> | Megalight per hour | 80 [[Megalight per hour - Legends\|MGLT]][^SWSB-3][^sw-btm-2] |
+> | Length | 12.5 [[Meter - Legends\|meters]][^sw-btm-3] |
+> | Megalight per hour | 80 [[Megalight per hour - Legends\|MGLT]][^SWSB-4][^sw-btm-3] |
 > | Maximum atmospheric speed | 1,050 [[Kilometer - Legends\|km]]/[[Standard hour - Legends\|h]][^sotg-se--1] |
 > | Hyperdrive rating | Class 1[^sotg-se--1] |
-> | Hyperdrive system | [[Koensayr Manufacturing - Legends\|Koensayr]] [[R300-H hyperdrive motivator - Legends\|R300-H hyperdrive motivator]][^sw-btm-2] |
-> | Shielding | [[Chempat Engineered Defenses\|Chempat]] [['Defender' deflector shield generator\|"Defender" deflector shield generator]][^sw-btm-2] |
-> | Hull | Titanium [[Hull - Legends\|hull]][^sw-btm-2] |
+> | Hyperdrive system | [[Koensayr Manufacturing - Legends\|Koensayr]] [[R300-H hyperdrive motivator - Legends\|R300-H hyperdrive motivator]][^sw-btm-3] |
+> | Shielding | [[Chempat Engineered Defenses\|Chempat]] [['Defender' deflector shield generator\|"Defender" deflector shield generator]][^sw-btm-3] |
+> | Hull | Titanium [[Hull - Legends\|hull]][^sw-btm-3] |
 > | Navigation system | [[Astromech droid - Legends\|Astromech droid]] (1)[^sotg-se--1] |
-> | Armament | • [[Taim & Bak - Legends\|Taim & Bak]] [[KX9 laser cannon - Legends\|KX9 laser cannons]] (4)[^sw-btm-2]<br>• [[Krupx Munitions - Legends\|Krupx]] [[MG7 proton torpedo launcher - Legends\|MG7 proton torpedo launcher]] (2)[^sw-btm-2]<br>• [[Proton torpedo - Legends\|Proton torpedoes]] (6)[^sotg-se--1] |
+> | Armament | • [[Taim & Bak - Legends\|Taim & Bak]] [[KX9 laser cannon - Legends\|KX9 laser cannons]] (4)[^sw-btm-3]<br>• [[Krupx Munitions - Legends\|Krupx]] [[MG7 proton torpedo launcher - Legends\|MG7 proton torpedo launcher]] (2)[^sw-btm-3]<br>• [[Proton torpedo - Legends\|Proton torpedoes]] (6)[^sotg-se--1] |
 > | Crew | [[Pilot - Legends\|Pilot]] (1)[^sotg-se--1] |
 > | Passengers | None[^sotg-se--1] |
 > | Cargo capacity | 110 [[Kilogram - Legends\|kg]][^sotg-se--1] |
 > | Consumables | 1 [[Standard week - Legends\|week]][^sotg-se--1] |
 > | **Usage** | |
 > | Availability | Military[^sotg-se--1] |
-> | Role(s) | Space superiority starfigther[^RS-II-guide-4] |
-> | Affiliation | • [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^RS-I-5]<br>• [[New Republic - Legends\|New Republic]][^LSSM-6] |
+> | Role(s) | Space superiority starfigther[^RS-II-guide-5] |
+> | Affiliation | • [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^RS-I-6]<br>• [[New Republic - Legends\|New Republic]][^LSSM-7] |
 
 The **T-65B X-wing starfighter** was a modified version of the standard [[T-65 X-wing starfighter - Legends|X-wing]] [[Starfighter - Legends|starfighter]] produced by [[Incom Corporation - Legends|Incom Corporation]]. They were faster, more updated fighters compared to their predecessors.
 
 ## Characteristics
 
-The T-65B was considered an excellent all-round starfighter requiring very little adjustment for most mission profiles. The craft supported many advanced technologies including modest shields, heavy weaponry, and a hyperdrive unit. In spite of this, the X-wing was still very easy to fly.[^sotg-7] The controls were designed to mimic [[T-16 skyhopper - Legends|civilian ships]] already on the market. This made the switch for new pilots much easier.[^resb-8] Flown by one [[Pilot - Legends|pilot]], the T-65B carried four [[KX9 laser cannon - Legends|KX9 laser cannons]] and two [[MG7 proton torpedo launcher - Legends|proton torpedo launchers]]. The engines were four Incom [[4L4 fusial thrust engine - Legends|4L4 fusial thrust engines]]. A craft with this sturdy a design and ease of use was essential to the survival of Rebel Alliance pilots.[^sotg-7] The starfighter had a [[Transparisteel - Legends|transparisteel]] canopy, [[Titanium - Legends|titanium]] [[Armor - Legends|armor]], and a [[Chempat Shield Generator]]. The craft was also equipped with [[Sensor - Legends|sensors]] in the nose cone.[^RS-I-guide-9] The X-wing was still slower than and not as heavily armed as the [[Galactic Empire - Legends|Imperial]] [[TIE - d 'Defender' Multi-Role Starfighter - Legends|TIE Defender]].[^LSSM-6]
+The T-65B was considered an excellent all-round starfighter requiring very little adjustment for most mission profiles. The craft supported many advanced technologies including modest shields, heavy weaponry, and a hyperdrive unit. In spite of this, the X-wing was still very easy to fly.[^sotg-8] The controls were designed to mimic [[T-16 skyhopper - Legends|civilian ships]] already on the market. This made the switch for new pilots much easier.[^resb-9] Flown by one [[Pilot - Legends|pilot]], the T-65B carried four [[KX9 laser cannon - Legends|KX9 laser cannons]] and two [[MG7 proton torpedo launcher - Legends|proton torpedo launchers]]. The engines were four Incom [[4L4 fusial thrust engine - Legends|4L4 fusial thrust engines]]. A craft with this sturdy a design and ease of use was essential to the survival of Rebel Alliance pilots.[^sotg-8] Its versatility suited it to roles ranging from scouting to [[Starfighter combat - Legends|dogfighting]], and its [[Torpedo - Legends|torpedoes]] and [[Cannon - Legends|cannons]] allowed it to threaten [[Gunship - Legends|gunships]] and even larger craft. In [[Fleet - Legends|fleet]] engagements it often served as an escort, shielding slower [[Bomber - Legends|bombers]], attack craft and Alliance [[Capital ship - Legends|capital ships]] from enemy fighters.[^FDCR-2] The starfighter had a [[Transparisteel - Legends|transparisteel]] canopy, [[Titanium - Legends|titanium]] [[Armor - Legends|armor]], and a [[Chempat Shield Generator]]. The craft was also equipped with [[Sensor - Legends|sensors]] in the nose cone.[^RS-I-guide-10] The X-wing was still slower than and not as heavily armed as the [[Galactic Empire - Legends|Imperial]] [[TIE - d 'Defender' Multi-Role Starfighter - Legends|TIE Defender]].[^LSSM-7]
 
-Each T-65B was equipped with an astromech droid. The droid was used in place of a [[Navigation computer - Legends|navicomputer]] for calculating [[Hyperspace - Legends|hyperspace]] jumps. In addition to its primary function, the droid could also be used for inflight repairs, enhancing the durability of an already rugged design.[^sotg-7] The X-wing carried four [[S-foils - Legends|S-foils]] which deployed into an "X"-shape, giving the craft its name. The laser cannons were mounted on the tips of the wings. The proton torpedo launchers could be replaced by [[Ion cannon - Legends|ion cannons]].[^RS-I-guide-9]
+Each T-65B was equipped with an astromech droid. The droid was used in place of a [[Navigation computer - Legends|navicomputer]] for calculating [[Hyperspace - Legends|hyperspace]] jumps. In addition to its primary function, the droid could also be used for inflight repairs, enhancing the durability of an already rugged design.[^sotg-8] The X-wing carried four [[S-foils - Legends|S-foils]] which deployed into an "X"-shape, giving the craft its name. The laser cannons were mounted on the tips of the wings. The proton torpedo launchers could be replaced by [[Ion cannon - Legends|ion cannons]].[^RS-I-guide-10]
 
 ## History
 
@@ -88,11 +88,13 @@ Each T-65B was equipped with an astromech droid. The droid was used in place of 
 
 Skywalker flying his X-wing over [[Mos Eisley - Legends|Mos Eisley]].
 
-The T-65B was the primary [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighter]] of the [[Alliance Fleet - Legends|Alliance Fleet]].[^SWDB-10][^SWSB-3][^RASB-11] Its development began in secret when the [[Incom Corporation - Legends|Incom Corporation]] first started sympathizing with the [[Alliance to Restore the Republic - Legends|Rebellion's]] cause.[^rgsa-12] It was present early in the rebellion and later became a symbol for Alliance [[Space denial|tactics]]. "Hit fast and hard, and take advantage of all opportunities presented to you." The Alliance later developed the [[T-65C-A2 X-wing starfighter - Legends|T-65C-A2]], but these ships were rare. Most Rebel X-wing pilots flew the B model.[^SWSB-3][^RASB-11] The Rebels liberated Incom storehouses to acquire the starfighters, then shared the plans with other shipbuilders. As a result of the low numbers, the Alliance limited the craft's use. 70% of sorties were on reconnaissance missions, although the X-wings earned its reputation on strikes against [[Galactic Empire - Legends|Imperial]] projects.[^EGW-13] [[Luke Skywalker - Legends|Luke Skywalker]] flew the T-65B at the [[Battle of Yavin - Legends|Battle of Yavin]].[^KSWT-14] [[Rogue Squadron - Legends|Rogue Squadron]] flew the T-65B in their strikes against the Empire.[^RS-I-guide-9]
+The T-65B was the primary [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighter]] of the [[Alliance Fleet - Legends|Alliance Fleet]].[^SWDB-11][^SWSB-4][^RASB-12] The Alliance introduced the fighter to supersede its obsolescent [[Koensayr Manufacturing - Legends|Koensayr Manufacturing]] [[BTL-B Y-wing starfighter - Legends|Y-wings]] and to offer fleet [[Commander - Legends|commanders]] a more flexible tool.[^FDCR-2] Its development began in secret when the [[Incom Corporation - Legends|Incom Corporation]] first started sympathizing with the [[Alliance to Restore the Republic - Legends|Rebellion's]] cause.[^rgsa-13] It was present early in the rebellion and later became a symbol for Alliance [[Space denial|tactics]]. "Hit fast and hard, and take advantage of all opportunities presented to you." The Alliance later developed the [[T-65C-A2 X-wing starfighter - Legends|T-65C-A2]], but these ships were rare. Most Rebel X-wing pilots flew the B model.[^SWSB-4][^RASB-12]
 
-Turncoat [[Technician - Legends|technician]] [[Ral Shawgrim]] attempted to deliver a near-complete set of plans for the starfighter to [[Sienar Fleet Systems - Legends|Sienar Fleet Systems]] some time after the [[Battle of Hoth - Legends|Battle of Hoth]]. However, despite his escape, the plans were retrieved.[^Cracken-15]
+The Rebels liberated Incom storehouses to acquire the starfighters, then shared the plans with other shipbuilders. As a result of the low numbers, the Alliance limited the craft's use. 70% of sorties were on reconnaissance missions, although the X-wings earned its reputation on strikes against [[Galactic Empire - Legends|Imperial]] projects.[^EGW-14] [[Luke Skywalker - Legends|Luke Skywalker]] flew the T-65B at the [[Battle of Yavin - Legends|Battle of Yavin]].[^KSWT-15] [[Rogue Squadron - Legends|Rogue Squadron]] flew the T-65B in their strikes against the Empire.[^RS-I-guide-10] Some Rebel strategists came to regard the X-wing as the decisive weapon the Alliance needed against the Empire. Although it symbolized the Rebellion, other groups also operated it, so examples existed beyond the Alliance fleet.[^FDCR-2]
 
-At least some members of Rogue Squadron were piloting the starfighter during the [[Battle of Mindor|campaign]] against [[Lord - Legends|Lord]] [[Cronal|Shadowspawn]]. Rogue Squadron's T-65B fighters were used to deploy [[Flechette torpedo|flechette torpedoes]] at the [[Battle of the Corellian Queen|Battle of the *Corellian Queen*]].[^LSSM-6]
+Turncoat [[Technician - Legends|technician]] [[Ral Shawgrim]] attempted to deliver a near-complete set of plans for the starfighter to [[Sienar Fleet Systems - Legends|Sienar Fleet Systems]] some time after the [[Battle of Hoth - Legends|Battle of Hoth]]. However, despite his escape, the plans were retrieved.[^Cracken-16]
+
+At least some members of Rogue Squadron were piloting the starfighter during the [[Battle of Mindor|campaign]] against [[Lord - Legends|Lord]] [[Cronal|Shadowspawn]]. Rogue Squadron's T-65B fighters were used to deploy [[Flechette torpedo|flechette torpedoes]] at the [[Battle of the Corellian Queen|Battle of the *Corellian Queen*]].[^LSSM-7]
 
 ## Appearances
 
@@ -128,20 +130,21 @@ At least some members of Rogue Squadron were piloting the starfighter during the
 ## Notes and references
 
 [^sotg-se--1]: [[Starships of the Galaxy (Saga Edition)|*Starships of the Galaxy*, Saga Edition]]
-[^sw-btm-2]: *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
-[^SWSB-3]: *[[Star Wars Trilogy Sourcebook, Special Edition]]*
-[^RS-II-guide-4]: *[[Star Wars - Rogue Squadron II - Rogue Leader - The Official Nintendo Player's Guide|Star Wars: Rogue Squadron II: Rogue Leader: The Official Nintendo Player's Guide]]*
-[^RS-I-5]: [[Star Wars - Rogue Squadron (video game)|*Star Wars: Rogue Squadron*]]
-[^LSSM-6]: *[[Luke Skywalker and the Shadows of Mindor]]*
-[^sotg-7]: [[Starships of the Galaxy (Saga Edition)|*Starships of the Galaxy*, Saga Edition]]
-[^resb-8]: *[[Rebellion Era Sourcebook]]*
-[^RS-I-guide-9]: *[[Star Wars - Rogue Squadron - The Official Nintendo Player's Guide|Star Wars: Rogue Squadron: The Official Nintendo Player's Guide]]*
-[^SWDB-10]: *[[StarWars.com]] Databank: X-Wing* Entry
-[^RASB-11]: [[The Rebel Alliance Sourcebook (Second Edition)|*The Rebel Alliance Sourcebook*, Second Edition]]
-[^rgsa-12]: *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]*
-[^EGW-13]: *[[The Essential Guide to Warfare]]*
-[^KSWT-14]: *[[Kenner Products|Kenner]] Character Bio: Luke Skywalker in X-Wing Pilot Gear (1995, POTF)*
-[^Cracken-15]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Wanted by Cracken (Star Wars Adventure Journal)|Wanted by Cracken]]" — [[Star Wars Adventure Journal 1|*Star Wars Adventure Journal* 1]]
+[^FDCR-2]: [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
+[^sw-btm-3]: *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
+[^SWSB-4]: *[[Star Wars Trilogy Sourcebook, Special Edition]]*
+[^RS-II-guide-5]: *[[Star Wars - Rogue Squadron II - Rogue Leader - The Official Nintendo Player's Guide|Star Wars: Rogue Squadron II: Rogue Leader: The Official Nintendo Player's Guide]]*
+[^RS-I-6]: [[Star Wars - Rogue Squadron (video game)|*Star Wars: Rogue Squadron*]]
+[^LSSM-7]: *[[Luke Skywalker and the Shadows of Mindor]]*
+[^sotg-8]: [[Starships of the Galaxy (Saga Edition)|*Starships of the Galaxy*, Saga Edition]]
+[^resb-9]: *[[Rebellion Era Sourcebook]]*
+[^RS-I-guide-10]: *[[Star Wars - Rogue Squadron - The Official Nintendo Player's Guide|Star Wars: Rogue Squadron: The Official Nintendo Player's Guide]]*
+[^SWDB-11]: *[[StarWars.com]] Databank: X-Wing* Entry
+[^RASB-12]: [[The Rebel Alliance Sourcebook (Second Edition)|*The Rebel Alliance Sourcebook*, Second Edition]]
+[^rgsa-13]: *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]*
+[^EGW-14]: *[[The Essential Guide to Warfare]]*
+[^KSWT-15]: *[[Kenner Products|Kenner]] Character Bio: Luke Skywalker in X-Wing Pilot Gear (1995, POTF)*
+[^Cracken-16]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Wanted by Cracken (Star Wars Adventure Journal)|Wanted by Cracken]]" — [[Star Wars Adventure Journal 1|*Star Wars Adventure Journal* 1]]
 
 In other languages
 
@@ -158,4 +161,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/X-wing_y%C4%B1ld%C4%B1z_sava%C5%9F%C3%A7%C4%B1s%C4%B1/Legends)
 
 - Related categories:
-- T-65B X-wing starfighters
+- [[Category - T-65B X-wing starfighters|T-65B X-wing starfighters]]

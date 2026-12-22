@@ -1,8 +1,8 @@
 ---
 title: "Shadow of Maul 3"
 source: "https://starwars.fandom.com/wiki/Shadow_of_Maul_3"
-revision: 15872789
-archived: 2026-12-03
+revision: 15889851
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -128,7 +128,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix's star system]]       - [[Janix]]         - [[Janix city]]           - [[Lawson's apartment home]] (First identified as Lawson residence)           - [[Mayak Market]] (First appearance)           - [[Nico Deemis' bank tower]] (Mentioned only)         - [[Metal yards]] (First identified as Janix scrapyards) |
+| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix star system]]       - [[Janix]]         - [[Janix city]]           - [[Lawson's apartment home]] (First identified as Lawson residence)           - [[Mayak Market]] (First appearance)           - [[Nico Deemis' bank tower]] (Mentioned only)         - [[Metal yards]] (First identified as Janix scrapyards) |
 | --- |
 
 Organizations and titles

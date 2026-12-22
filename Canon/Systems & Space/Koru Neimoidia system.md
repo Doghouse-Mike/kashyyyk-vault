@@ -1,8 +1,8 @@
 ---
 title: "Koru Neimoidia system"
 source: "https://starwars.fandom.com/wiki/Koru_Neimoidia_system"
-revision: 15481480
-archived: 2026-12-02
+revision: 15893822
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square N-11]]"

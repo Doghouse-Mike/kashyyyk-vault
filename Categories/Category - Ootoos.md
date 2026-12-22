@@ -1,11 +1,17 @@
 ---
 title: "Category:Ootoos"
+aliases:
+  - "Category:Ootoos"
+source: "https://starwars.fandom.com/wiki/Category:Ootoos"
+revision: 13090775
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ootoos
+This category is for [[Ootoo|Ootoos]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

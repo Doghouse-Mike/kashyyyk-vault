@@ -1,8 +1,8 @@
 ---
 title: "Unidentified purple flying Kashyyyk lizard"
 source: "https://starwars.fandom.com/wiki/Unidentified_purple_flying_Kashyyyk_lizard"
-revision: 15346669
-archived: 2026-12-03
+revision: 15895333
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Kashyyyk]]"
   - "[[Category - Creatures of unspecified diet]]"

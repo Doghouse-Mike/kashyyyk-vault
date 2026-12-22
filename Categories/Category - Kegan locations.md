@@ -1,11 +1,22 @@
 ---
 title: "Category:Kegan locations"
+aliases:
+  - "Category:Kegan locations"
+source: "https://starwars.fandom.com/wiki/Category:Kegan_locations"
+revision: 14927960
+archived: 2026-12-22
+categories:
+  - "[[Category - Calaron sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Kegan - Legends|Kegan]].
 
-# Kegan locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Kegan)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

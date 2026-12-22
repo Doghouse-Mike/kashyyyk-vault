@@ -3,8 +3,8 @@ title: "ER-1C"
 aliases:
   - "ER-1C probe droid"
 source: "https://starwars.fandom.com/wiki/ER-1C"
-revision: 15464604
-archived: 2026-12-02
+revision: 15901094
+archived: 2026-12-21
 categories:
   - "[[Category - ER-1 probe droids]]"
   - "[[Category - Legends articles]]"
@@ -12,6 +12,8 @@ class:
   - "Probe droid"
 affiliation:
   - "[[Naboo (people) - Legends]]"
+model:
+  - "[[ER-1 probe droid]]"
 armament:
   - "Stun blaster"
 homeworld:
@@ -36,8 +38,8 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Homeworld | [[Naboo - Legends\|Naboo]] |
-> | Model | ER-1 probe droid |
-> | Class | [[Probe droid - Legends\|Probe droid]] |
+> | Model | [[ER-1 probe droid]][^ER-1-1] |
+> | Class | [[Probe droid - Legends\|Probe droid]][^ER-1-1] |
 > | **Technical specifications** | |
 > | Gender | [[Gender - Legends\|Masculine programming]] |
 > | Armament | [[Stun blaster - Legends\|Stun blaster]] |
@@ -45,7 +47,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Naboo (people) - Legends\|Naboo]] |
 
-**ER-1C** was an [[ER-1 probe droid]] built by [[Graf Zapalo - Legends|Graf Zapalo]] and a team of [[Naboo - Legends|Naboo]] engineers. ER-1C was put to work on [[Ohma-D'un - Legends|Ohma-D'un]], aiding in the [[Gungan - Legends|Gungan]] colonization of the moon.
+**ER-1C** was an [[ER-1 probe droid]] built by [[Graf Zapalo - Legends|Graf Zapalo]] and a team of [[Naboo - Legends|Naboo]] [[Engineer - Legends|engineers]]. ER-1C was put to work on [[Ohma-D'un - Legends|Ohma-D'un]], aiding in the [[Gungan - Legends|Gungan]] [[Colonization of Ohma-D'un - Legends|colonization]] of the [[Moon - Legends|moon]].[^ER-1-1]
 
 ## Appearances
 
@@ -54,8 +56,12 @@ tags:
 ## Sources
 
 - [[Star Wars - Episode I Insider's Guide|*Star Wars*: Episode I *Insider's Guide*]]
-- [The ER-1 Probe Droid: More Secrets of Naboo](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
 - *[[The New Essential Guide to Droids]]*
+
+## Notes and references
+
+[^ER-1-1]: [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
 
 In other languages
 

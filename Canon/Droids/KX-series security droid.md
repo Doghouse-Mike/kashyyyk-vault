@@ -6,8 +6,8 @@ aliases:
   - "KX-series"
   - "KX-series Security Droid"
 source: "https://starwars.fandom.com/wiki/KX-series_security_droid"
-revision: 15819055
-archived: 2026-12-02
+revision: 15899984
+archived: 2026-12-21
 categories:
   - "[[Category - Arakyd Industries products]]"
   - "[[Category - Canon articles]]"
@@ -223,6 +223,9 @@ At some point between [[1 ABY]] and [[5 ABY]], a KX droid accompanied an [[Imper
 
    *[[Star Wars - Visions|Star Wars: Visions]]* — "[[The Spy Dancer]]"
 - *[[LEGO STAR WARS - Celebrate the Season|LEGO STAR WARS: Celebrate the Season]]* — "[[Vader's Vacation]]"
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Trust Exercise!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 
@@ -312,4 +315,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/KX-sarjan_turvadroidi)
 
 - Related categories:
-- KX-series security droids
+- [[Category - KX-series security droids|KX-series security droids]]

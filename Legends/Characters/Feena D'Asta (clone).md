@@ -1,8 +1,8 @@
 ---
 title: "Feena D'Asta (clone)"
 source: "https://starwars.fandom.com/wiki/Feena_D'Asta_(clone)"
-revision: 15766616
-archived: 2026-12-02
+revision: 15893929
+archived: 2026-12-21
 categories:
   - "[[Category - Black Sun members]]"
   - "[[Category - D'Asta family]]"
@@ -59,7 +59,9 @@ The clone was inserted into the Council, where she participated in the plotting 
 
 - [[Star Wars Handbook 2 - Crimson Empire|*Star Wars Handbook* 2: *Crimson Empire*]]
 - [[The Official Star Wars Fact File 132|*The Official Star Wars Fact File* 132]] HUT 11-12: Grappa the Hutt
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

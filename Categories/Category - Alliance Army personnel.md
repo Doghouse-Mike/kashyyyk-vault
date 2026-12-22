@@ -1,15 +1,26 @@
 ---
 title: "Category:Alliance Army personnel"
+aliases:
+  - "Category:Alliance Army personnel"
+source: "https://starwars.fandom.com/wiki/Category:Alliance_Army_personnel"
+revision: 14096527
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance Military members]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Alliance Army - Legends|Alliance Army]].
 
-# Alliance Army personnel
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Birlik_Ordusu_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (75)
+## Pages in this category (78)
 
 - [[4-LOM - Legends|4-LOM/Legends]]
 - [[Akul Witig]]
@@ -23,6 +34,9 @@ tags:
 - [[Cal Alder - Legends|Cal Alder/Legends]]
 - [[Cally Pon]]
 - [[Cancl Rosan]]
+- [[Category - 61st Mobile Infantry personnel|Category:61st Mobile Infantry personnel]]
+- [[Category - Alliance Army enlisted personnel|Category:Alliance Army enlisted personnel]]
+- [[Category - Alliance Army officers|Category:Alliance Army officers]]
 - [[Cee Norley]]
 - [[Corwin Shelvay - Legends|Corwin Shelvay/Legends]]
 - [[Crowley (Human)]]

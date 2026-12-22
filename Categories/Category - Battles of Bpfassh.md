@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Bpfassh"
+aliases:
+  - "Category:Battles of Bpfassh"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Bpfassh"
+revision: 15795276
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Sluis sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Bpfassh
+Battles, missions, conflicts, etc. on or around [[Bpfassh - Legends|Bpfassh]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

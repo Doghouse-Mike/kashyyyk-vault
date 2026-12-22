@@ -1,11 +1,15 @@
 ---
 title: "Category:Electrobinoculars"
+aliases:
+  - "Category:Electrobinoculars"
+source: "https://starwars.fandom.com/wiki/Category:Electrobinoculars"
+revision: 15629397
+archived: 2026-12-21
+categories:
+  - "[[Category - Binoculars]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Electrobinoculars
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

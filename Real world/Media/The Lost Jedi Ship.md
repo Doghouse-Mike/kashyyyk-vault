@@ -1,8 +1,8 @@
 ---
 title: "The Lost Jedi Ship"
 source: "https://starwars.fandom.com/wiki/The_Lost_Jedi_Ship"
-revision: 15316323
-archived: 2026-12-03
+revision: 15886400
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -100,7 +100,7 @@ Droid models
 
 Events
 
-| - [[Old Republic-era]] (Mentioned only) - [[Republic Era]]   - [[High Republic Era]]     - [[Search for the Star Seeker\|Search for the *Star Seeker*]] (First appearance) |
+| - [[Age of the Old Republic\|Old Republic-era]] (Mentioned only) - [[Republic Era]]   - [[High Republic Era]]     - [[Search for the Star Seeker\|Search for the *Star Seeker*]] (First appearance) |
 | --- |
 
 Locations
@@ -130,7 +130,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Clothing]]   - [[Robe]]     - [[Jedi apparel\|Jedi robes]] - [[The Force]]   - [[Force power]]     - [[Telekinesis]] - [[Galaxy]] - [[Hair]] - [[Hologram]]   - [[Holomap\|Holo-map]] - [[Hyperspace]] - [[Kyber crystal]] (Picture only) - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]]     - "[[May the Force be with you]]"   - [[Poobian]] - [[Music]]   - Jedi-friend-adventure song (First appearance) - [[Plant]]   - [[Flower]] (Appears in hologram)   - [[Tree]]     - [[Tenoo tree]] - [[Stone\|Rock]] - [[Star map (2)\|Star map]] - [[Tooth]] |
+| - [[Clothing]]   - [[Robe]]     - [[Jedi apparel\|Jedi robes]] - [[The Force]]   - [[Force power]]     - [[Telekinesis]] - [[Galaxy]] - [[Hair]] - [[Hologram]]   - [[Holomap\|Holo-map]] - [[Hyperspace]] - [[Kyber crystal]] (Picture only) - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]]     - "[[May the Force be with you]]"     - "[[Thank the Force]]"   - [[Poobian]] - [[Music]]   - Jedi-friend-adventure song (First appearance) - [[Plant]]   - [[Flower]] (Appears in hologram)   - [[Tree]]     - [[Tenoo tree]] - [[Stone\|Rock]] - [[Star map (2)\|Star map]] - [[Tooth]] |
 | --- |
 
 ## Sources

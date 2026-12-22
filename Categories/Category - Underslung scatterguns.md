@@ -1,11 +1,16 @@
 ---
 title: "Category:Underslung scatterguns"
+aliases:
+  - "Category:Underslung scatterguns"
+source: "https://starwars.fandom.com/wiki/Category:Underslung_scatterguns"
+revision: 13492165
+archived: 2026-12-22
+categories:
+  - "[[Category - Weapon attachments]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Underslung scatterguns
+This category is for [[Underslung scattergun|underslung scatterguns]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

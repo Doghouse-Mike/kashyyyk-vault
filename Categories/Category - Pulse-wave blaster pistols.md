@@ -1,11 +1,17 @@
 ---
 title: "Category:Pulse-wave blaster pistols"
+aliases:
+  - "Category:Pulse-wave blaster pistols"
+source: "https://starwars.fandom.com/wiki/Category:Pulse-wave_blaster_pistols"
+revision: 15602555
+archived: 2026-12-22
+categories:
+  - "[[Category - Blaster pistols]]"
+  - "[[Category - Pulse-wave weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pulse-wave blaster pistols
+[[Pulse-wave blaster|Pulse-wave blaster pistols]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

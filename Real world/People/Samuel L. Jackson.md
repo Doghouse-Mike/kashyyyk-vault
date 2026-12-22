@@ -4,8 +4,8 @@ aliases:
   - "Sam Jackson"
   - "Samuel Jackson"
 source: "https://starwars.fandom.com/wiki/Samuel_L._Jackson"
-revision: 15542180
-archived: 2026-12-03
+revision: 15900892
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Mace Windu]]"
   - "[[Category - Star Wars prequel trilogy actors]]"
@@ -20,6 +20,8 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[December 21]], [[1940s#1948\|1948]]\<br>[Washington, D.C.](https://en.wikipedia.org/wiki/Washington,_D.C.)[^Brittanica-1] |
 > | **Career** | |
 > | Occupation | Actor |
 > | Official website | [samuelljackson.com](http://www.samuelljackson.com) |
@@ -29,15 +31,15 @@ tags:
 > ―Samuel L. Jackson
 >
 
-**Samuel L. Jackson** is an actor who portrayed [[Jedi Master]] [[Mace Windu]] in the [[Prequel trilogy|prequel trilogy]]. He later voiced his character in [[Star Wars - The Clone Wars (film)|*The Clone Wars*]] film, the [[Star Wars video games|video game]] *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III: The Clone Wars]]*, and [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]].
+**Samuel Leroy Jackson** (born [[December 21]], [[1940s#1948|1948]] in [Washington, D.C.](https://en.wikipedia.org/wiki/Washington,_D.C.))[^Brittanica-1] is an actor who portrayed [[Jedi Master]] [[Mace Windu]] in the [[Prequel trilogy|prequel trilogy]]. He later voiced his character in [[Star Wars - The Clone Wars (film)|*The Clone Wars*]] film, the [[Star Wars video games|video game]] *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III: The Clone Wars]]*, and [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]].
 
 ## Biography
 
-Jackson was offered the role of Windu after he announced on a radio program that he was a fan of the films.[^Star-Wars-Trivial-Pursuit-2] Prior to the release of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], Jackson stated in an interview that his death scene would not have him "going out like a punk."[^MTV-3]
+Jackson was offered the role of Windu after he announced on a radio program that he was a fan of the films.[^Star-Wars-Trivial-Pursuit-3] Prior to the release of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], Jackson stated in an interview that his death scene would not have him "going out like a punk."[^MTV-4]
 
-Before the filming of the [[First Battle of Geonosis]] began, Jackson asked director [[George Lucas]] what [[Color|colors]] there were for [[Lightsaber|lightsabers]]. Lucas told him "good guys are green and blue, bad guys are red." When Jackson inquired as to whether purple was a possibility, Lucas only answered: "You might get purple." Mace Windu became the first [[Jedi]] depicted in a *[[Star Wars]]* movie to have a [[Mace Windu's lightsaber|lightsaber]] that was not red, blue, or green.[^SW-com-4]
+Before the filming of the [[First Battle of Geonosis]] began, Jackson asked director [[George Lucas]] what [[Color|colors]] there were for [[Lightsaber|lightsabers]]. Lucas told him "good guys are green and blue, bad guys are red." When Jackson inquired as to whether purple was a possibility, Lucas only answered: "You might get purple." Mace Windu became the first [[Jedi]] depicted in a *[[Star Wars]]* movie to have a [[Mace Windu's lightsaber|lightsaber]] that was not red, blue, or green.[^SW-com-5]
 
-When asked about appearing in [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]], Jackson commented that he had not been contacted, and that he was busy with a number of other roles. He stated, however, that "it would have been interesting," and that he had high hopes for the new movies.[^DigitalSpy-5]
+When asked about appearing in [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]], Jackson commented that he had not been contacted, and that he was busy with a number of other roles. He stated, however, that "it would have been interesting," and that he had high hopes for the new movies.[^DigitalSpy-6]
 
 ## Works
 
@@ -61,11 +63,12 @@ When asked about appearing in [[Star Wars - Episode VII The Force Awakens|*Star 
 
 ## Notes and references
 
-[^Insider-46-1]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Jedi Trio]]" — [[Star Wars Insider 46|*Star Wars Insider* 46]]
-[^Star-Wars-Trivial-Pursuit-2]: [[Star Wars Trivial Pursuit]]
-[^MTV-3]: [Jedi Samuel L. Jackson Drops 'Episode III' Hint](http://www.mtv.com/news/1459758/jedi-samuel-l-jackson-drops-episode-iii-hint) on [MTV](https://en.wikipedia.org/wiki/MTV) ([[January 29]], [[2003]]) ([backup link](https://web.archive.org/web/20141216160403/http://www.mtv.com/news/1459758/jedi-samuel-l-jackson-drops-episode-iii-hint))
-[^SW-com-4]: [Making Episode II: Part 10: Good To G.O.](https://web.archive.org/web/20020305221722/https://www.starwars.com/episode-ii/video/making/making10.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/video/making/making10.html) is defunct)
-[^DigitalSpy-5]: [Samuel L Jackson: 'Star Wars return would have been interesting'](https://www.digitalspy.com/movies/a578243/samuel-l-jackson-star-wars-return-would-have-been-interesting) on [www.digitalspy.com](https://www.digitalspy.com) ([[June 17]], [[2014]]) ([backup link](https://web.archive.org/web/20200513142737/https://www.digitalspy.com/movies/a578243/samuel-l-jackson-star-wars-return-would-have-been-interesting))
+[^Brittanica-1]: [Samuel L. Jackson](https://www.britannica.com/biography/Samuel-L-Jackson) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260107225257/https://www.britannica.com/biography/Samuel-L-Jackson))
+[^Insider-46-2]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Jedi Trio]]" — [[Star Wars Insider 46|*Star Wars Insider* 46]]
+[^Star-Wars-Trivial-Pursuit-3]: [[Star Wars Trivial Pursuit]]
+[^MTV-4]: [Jedi Samuel L. Jackson Drops 'Episode III' Hint](http://www.mtv.com/news/1459758/jedi-samuel-l-jackson-drops-episode-iii-hint) on [MTV](https://en.wikipedia.org/wiki/MTV) ([[January 29]], [[2003]]) ([backup link](https://web.archive.org/web/20141216160403/http://www.mtv.com/news/1459758/jedi-samuel-l-jackson-drops-episode-iii-hint))
+[^SW-com-5]: [Making Episode II: Part 10: Good To G.O.](https://web.archive.org/web/20020305221722/https://www.starwars.com/episode-ii/video/making/making10.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/video/making/making10.html) is defunct)
+[^DigitalSpy-6]: [Samuel L Jackson: 'Star Wars return would have been interesting'](https://www.digitalspy.com/movies/a578243/samuel-l-jackson-star-wars-return-would-have-been-interesting) on [www.digitalspy.com](https://www.digitalspy.com) ([[June 17]], [[2014]]) ([backup link](https://web.archive.org/web/20200513142737/https://www.digitalspy.com/movies/a578243/samuel-l-jackson-star-wars-return-would-have-been-interesting))
 
 ## External links
 

@@ -1,8 +1,8 @@
 ---
 title: "Snitchly Gritch"
 source: "https://starwars.fandom.com/wiki/Snitchly_Gritch"
-revision: 14993267
-archived: 2026-12-03
+revision: 15901329
+archived: 2026-12-21
 categories:
   - "[[Category - Aliases, nicknames, and pseudonyms]]"
   - "[[Category - Criminals]]"
@@ -19,7 +19,6 @@ tags:
 ## Appearances
 
 - [[High Alert!]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20091016073909/http://www.wizards.com/default.asp?x=starwars/article/sw20030123highalert)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030123highalert) is defunct)
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - [[Mission to Myrkr (web enhancement)|Mission to Myrkr]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20091016062404/http://www.wizards.com/default.asp?x=starwars/article/sw20020207myrkr)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20020207myrkr) is defunct)
 
 ## Sources

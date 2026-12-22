@@ -1,8 +1,8 @@
 ---
 title: "Docking Bay 32"
 source: "https://starwars.fandom.com/wiki/Docking_Bay_32"
-revision: 12855049
-archived: 2026-12-02
+revision: 15894127
+archived: 2026-12-21
 categories:
   - "[[Category - Anchorhead locations]]"
   - "[[Category - Docking bays]]"
@@ -34,6 +34,7 @@ tags:
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 
 ## Notes and references
 

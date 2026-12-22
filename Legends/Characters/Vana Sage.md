@@ -1,8 +1,8 @@
 ---
 title: "Vana Sage"
 source: "https://starwars.fandom.com/wiki/Vana_Sage"
-revision: 15778238
-archived: 2026-12-03
+revision: 15887849
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaanians]]"
   - "[[Category - Females]]"
@@ -137,6 +137,9 @@ Vana Sage appeared as a [non-player character](https://en.wikipedia.org/wiki/Non
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Gamescape]]" — [[Star Wars Insider 50|*Star Wars Insider* 50]]
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - [[Star Wars - Starfighter - Prima's Official Strategy Guide|*Star Wars: Starfighter*: Prima's Official Strategy Guide]]
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 

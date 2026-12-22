@@ -1,8 +1,8 @@
 ---
 title: "Hyperspace cannon"
 source: "https://starwars.fandom.com/wiki/Hyperspace_cannon"
-revision: 15352758
-archived: 2026-12-02
+revision: 15890936
+archived: 2026-12-21
 categories:
   - "[[Category - Hyperspace technology]]"
   - "[[Category - Legends articles]]"
@@ -30,9 +30,12 @@ Over the course of many centuries, a network of hyperspace cannons were develope
 
 - *[[The New Essential Chronology]]* (First mentioned)
 - *[[The Essential Atlas]]*
+- [[Star Wars - The Clone Wars Magazine 1|*Star Wars: The Clone Wars Magazine* 1]]
+- *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
 - [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut — The Celestials]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-the-celestials)) ([backup link](https://web.archive.org/web/20191026022144/https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-the-celestials))
 - *[[Suns of Fortune]]*
 - *[[Fly Casual]]*
+- [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
 
 In other languages
 

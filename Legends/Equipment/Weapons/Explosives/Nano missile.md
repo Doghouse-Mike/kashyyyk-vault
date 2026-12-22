@@ -4,8 +4,8 @@ aliases:
   - "Nano missiles"
   - "Nano-missile"
 source: "https://starwars.fandom.com/wiki/Nano_missile"
-revision: 14616519
-archived: 2026-12-02
+revision: 15886912
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Missiles]]"
@@ -25,6 +25,9 @@ tags:
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

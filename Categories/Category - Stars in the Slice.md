@@ -1,15 +1,26 @@
 ---
 title: "Category:Stars in the Slice"
+aliases:
+  - "Category:Stars in the Slice"
+source: "https://starwars.fandom.com/wiki/Category:Stars_in_the_Slice"
+revision: 15106751
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Slice]]"
+  - "[[Category - Stars by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star|stars]] located in [[The Slice|the Slice]].
 
-# Stars in the Slice
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%AD%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (141)
+## Pages in this category (143)
 
 - [[Abrion Major's sun]]
 - [[Abyss - Legends|Abyss/Legends]]
@@ -38,6 +49,8 @@ tags:
 - [[Byss (star)]]
 - [[Cama Coll]]
 - [[Caridan (star)]]
+- [[Category - Stars in Hutt Space|Category:Stars in Hutt Space]]
+- [[Category - Stars in the Arrowhead|Category:Stars in the Arrowhead]]
 - [[Centares (star)]]
 - [[Chad (star)]]
 - [[Chazwa (star)]]

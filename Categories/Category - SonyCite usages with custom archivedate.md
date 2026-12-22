@@ -1,0 +1,18 @@
+---
+title: "Category:SonyCite usages with custom archivedate"
+aliases:
+  - "Category:SonyCite usages with custom archivedate"
+source: "https://starwars.fandom.com/wiki/Category:SonyCite_usages_with_custom_archivedate"
+revision: 14549277
+archived: 2026-12-22
+categories:
+  - "[[Category - ArchiveAccess tracking categories - Empty]]"
+  - "[[Category - Custom archivedate usages - Empty]]"
+  - "[[Category - Hidden categories]]"
+  - "[[Category - SonyCite archive usages]]"
+tags:
+  - fandom/starwars
+---
+\
+
+Used to track custom archivedates of {{SonyCite}} that don't use the centralized Module:ArchiveAccess/SonyCite dates.

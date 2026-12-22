@@ -5,8 +5,8 @@ aliases:
   - "Mustafar Panning Droid"
   - "Panning droid"
 source: "https://starwars.fandom.com/wiki/Mustafar_panning_droid"
-revision: 15013239
-archived: 2026-12-02
+revision: 15895581
+archived: 2026-12-21
 categories:
   - "[[Category - Kalibac Industries products]]"
   - "[[Category - Legends articles]]"
@@ -103,6 +103,7 @@ After the [[Battle of Yavin - Legends|Battle of Yavin]], one droid lava collecto
 
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+- [*Sith* Snapshots: Multi-Purpose](https://web.archive.org/web/20080409103808/https://www.starwars.com/episode-iii/explore/sithsnap/2005/11/sithsnap20051116.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/11/sithsnap20051116.html) is defunct)
 - *[[The New Essential Guide to Droids]]*
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[The Complete Star Wars Encyclopedia]]*

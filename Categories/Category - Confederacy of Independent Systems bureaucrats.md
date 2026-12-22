@@ -1,21 +1,31 @@
 ---
 title: "Category:Confederacy of Independent Systems bureaucrats"
+aliases:
+  - "Category:Confederacy of Independent Systems bureaucrats"
+source: "https://starwars.fandom.com/wiki/Category:Confederacy_of_Independent_Systems_bureaucrats"
+revision: 13635513
+archived: 2026-12-21
+categories:
+  - "[[Category - Bureaucrats]]"
+  - "[[Category - Confederacy of Independent Systems individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Confederacy of Independent Systems bureaucrats
+[[Bureaucrat|Bureaucrats]], ministers, aides, and advisors of the [[Confederacy of Independent Systems]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (36)
 
 - [[Aruteous Gunnay]]
 - [[Beolars Bribbs]]
 - [[Beolars Bribbs - Legends|Beolars Bribbs/Legends]]
 - [[Cat Miin]]
 - [[Cat Miin - Legends|Cat Miin/Legends]]
+- [[Category - Confederacy of Independent Systems planetary leaders|Category:Confederacy of Independent Systems planetary leaders]]
+- [[Category - Confederacy of Independent Systems senators|Category:Confederacy of Independent Systems senators]]
+- [[Category - Separatist Council members|Category:Separatist Council members]]
 - [[Denaria Kee]]
 - [[Denaria Kee - Legends|Denaria Kee/Legends]]
 - [[Gama Bankor]]

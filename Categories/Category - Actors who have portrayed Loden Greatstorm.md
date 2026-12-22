@@ -1,11 +1,17 @@
 ---
 title: "Category:Actors who have portrayed Loden Greatstorm"
+aliases:
+  - "Category:Actors who have portrayed Loden Greatstorm"
+source: "https://starwars.fandom.com/wiki/Category:Actors_who_have_portrayed_Loden_Greatstorm"
+revision: 14829551
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars actors by role]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Actors who have portrayed Loden Greatstorm
+This category is for the performers in any film, video game, television series, or audio production who can be seen or heard in the role of [[Loden Greatstorm]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

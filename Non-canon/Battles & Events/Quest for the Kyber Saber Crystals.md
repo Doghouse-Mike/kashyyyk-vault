@@ -3,8 +3,8 @@ title: "Quest for the Kyber Saber Crystals"
 aliases:
   - "Search for the Kyber Saber"
 source: "https://starwars.fandom.com/wiki/Quest_for_the_Kyber_Saber_Crystals"
-revision: 15689568
-archived: 2026-12-02
+revision: 15900846
+archived: 2026-12-21
 categories:
   - "[[Category - Campaigns during the Imperial Era]]"
   - "[[Category - Campaigns in the Core Worlds]]"
@@ -27,12 +27,12 @@ tags:
 > | Concurrent | • [[Galactic Civil War]][^Zander-s-Joyride-3]<br>• [[Mission to Cloud City (Kyber Saber)\|Mission to Cloud City]][^Lost-Treasure-4]<br>• [[Manhunt on the Wheel]][^Crossing-Paths-5]<br>• [[Mission to Tatooine (Kyber Saber)\|Mission to Tatooine]][^ROT-6] |
 > | Next | [[Mission to obtain a Type A vector coil]][^A-New-Home-7] |
 > | Begin | [[3 ABY]],[^Press-release-8] [[Mission to Nal Kapok]][^AHD-2] |
-> | End | [[4 ABY]],[^Date-9] [[Skirmish on Coruscant (Kyber Saber)\|Skirmish on Coruscant]][^ROTKS-10] |
+> | End | [[4 ABY]],[^Date-9] [[Clash on Coruscant - LEGO\|Clash on Coruscant]][^ROTKS-10] |
 > | Place | [[The galaxy]][^AHD-2] |
 > | Outcome | • [[Freemakers - LEGO\|Freemakers]] victory[^ROTKS-10]<br>• The [[Kyber Saber]] is found and later destroyed on [[Sullust]].[^ROTKS-10]<br>• [[Naare]] is imprisoned in [[Carbonite]] by [[Graballa - LEGO\|Graballa]] the [[Hutt]].[^ROTKS-10]<br>• The Freemakers join the [[Alliance to Restore the Republic\|Rebel Alliance]][^ROTKS-10] |
-> | Battles | • Mission to Nal Kapok[^AHD-2]<br>• [[Skirmish on the Rancor's Fist\|Skirmish on the *Rancor's fist*]][^TMOG-1]<br>• [[Skirmish on Kashyyyk (Kyber Saber)\|Skirmish on Kashyyyk]][^POK-11]<br>• [[Mission to the Third moon of Takodana]][^The-Test-12]<br>• [[Race to Ningoth - LEGO\|Race to Ningoth]][^TKSCC-13]<br>• [[Mission to Naboo (Kyber Saber)\|Mission to Naboo]][^TKSCC-13]<br>• [[Mission to Hoth (Kyber Saber)\|Mission to Hoth]][^Showdown-on-Hoth-14]<br>• [[Duel on the Wheel]][^DOD-15]<br>• Skirmish on Coruscant[^ROTKS-10] |
+> | Battles | • Mission to Nal Kapok[^AHD-2]<br>• [[Skirmish on the Rancor's Fist\|Skirmish on the *Rancor's fist*]][^TMOG-1]<br>• [[Skirmish on Kashyyyk (Kyber Saber)\|Skirmish on Kashyyyk]][^POK-11]<br>• [[Mission to the Third moon of Takodana]][^The-Test-12]<br>• [[Race to Ningoth - LEGO\|Race to Ningoth]][^TKSCC-13]<br>• [[Mission to Naboo (Kyber Saber)\|Mission to Naboo]][^TKSCC-13]<br>• [[Mission to Hoth (Kyber Saber)\|Mission to Hoth]][^Showdown-on-Hoth-14]<br>• [[Duel on the Wheel]][^DOD-15]<br>• Clash on Coruscant[^ROTKS-10] |
 
-The **Quest for the Kyber Saber Crystals** was a quest undertaken in [[3 ABY]] by the [[Freemakers - LEGO|Freemakers]], a family of [[Scavenger|scavengers]] to find the legendary [[Kyber Saber]], a [[Lightsaber|lightsaber]] forged completely from [[Kyber crystal|Kyber crystals]]. The Freemakers were egged on and assisted by [[Naare]], a secret [[Sith]] agent of [[Galactic Emperor|Emperor]] [[Darth Sidious|Palpatine]], who wanted to exploit the powers of the Kyber Saber for himself. After the Freemakers learnt of Naare's true identity, the Freemakers at the urging of the youngest member [[Rowan Freemaker - LEGO|Rowan Freemaker]] took part in a race against Naare and the [[Hutt]] [[Crime lord|crime lord]] [[Graballa - LEGO|Graballa]] to find the pieces of the [[Kyber Saber]]. Though Naare managed to reforge the Kyber Saber, the Freemakers managed to steal it from her following a [[Skirmish on Coruscant (Kyber Saber)|skirmish]] on [[Coruscant]]. After Rowan destroyed the Kyber Saber, the Freemakers joined the [[Alliance to Restore the Republic|Rebel Alliance]].
+The **Quest for the Kyber Saber Crystals** was a quest undertaken in [[3 ABY]] by the [[Freemakers - LEGO|Freemakers]], a family of [[Scavenger|scavengers]] to find the legendary [[Kyber Saber]], a [[Lightsaber|lightsaber]] forged completely from [[Kyber crystal|Kyber crystals]]. The Freemakers were egged on and assisted by [[Naare]], a secret [[Sith]] agent of [[Galactic Emperor|Emperor]] [[Darth Sidious|Palpatine]], who wanted to exploit the powers of the Kyber Saber for himself. After the Freemakers learnt of Naare's true identity, the Freemakers at the urging of the youngest member [[Rowan Freemaker - LEGO|Rowan Freemaker]] took part in a race against Naare and the [[Hutt]] [[Crime lord|crime lord]] [[Graballa - LEGO|Graballa]] to find the pieces of the [[Kyber Saber]]. Though Naare managed to reforge the Kyber Saber, the Freemakers managed to steal it from her following a [[Clash on Coruscant - LEGO|clash]] on [[Coruscant]]. After Rowan destroyed the Kyber Saber, the Freemakers joined the [[Alliance to Restore the Republic|Rebel Alliance]].
 
 ## Prelude
 
@@ -94,13 +94,13 @@ Through the Force, Rowan sensed that his siblings were in pain. He and Roger ret
 
 Naare then traveled to the uncharted world and recovered the seventh Kyber Saber crystal. Naare then reforged the ancient lightsaber. Tired of Palpatine's repeated jibes and insults, Naare rebelled against her Sith master and told him that she was coming to destroy him. Meanwhile, Rowan used the Force to rebuild the Freemaker garage and their starship *StarScavenger*. He was determined to stop Naare and devised a plan which involved impersonating the Emperor and tricking Naare into handing the Kyber Saber to him. The Freemakers traveled to the [[Imperial Palace]] on [[Coruscant]], where the annual [[Empire Day]] celebrations were taking place.[^ROTKS-10]
 
-Naare returned to Coruscant on the *Eclipse Fighter* and use the Kyber Saber to [[Skirmish on Coruscant (Kyber Saber)|destroy]] much of the orbiting [[Imperial Navy|Imperial fleet]]. In response, the Emperor retreated from his palace to plan a counter-offensive. After traveling through the sewers, the Freemakers managed to infiltrate Rowan into the Emperor's throne room. Zander and Kordi then recovered Roger's head and saved several civilians from being killed by Naare. After storming the palace, Naare confronted the "Emperor" only to discover that she was fighting Rowan.[^ROTKS-10]
+Naare returned to Coruscant on the *Eclipse Fighter* and use the Kyber Saber to [[Clash on Coruscant - LEGO|destroy]] much of the orbiting [[Imperial Navy|Imperial fleet]]. In response, the Emperor retreated from his palace to plan a counter-offensive. After traveling through the sewers, the Freemakers managed to infiltrate Rowan into the Emperor's throne room. Zander and Kordi then recovered Roger's head and saved several civilians from being killed by Naare. After storming the palace, Naare confronted the "Emperor" only to discover that she was fighting Rowan.[^ROTKS-10]
 
 The Emperor then launch a counter-attack with AT-AT walkers but Naare easily devastated them with the Kyber Saber. Using the Force, Rowan managed to summon the Kyber Saber to him and defeated Naare. The Emperor tried to goad Rowan into killing her but Rowan heeded the [[Light side of the Force|light side of the Force]] and instead escaped with his family aboard the *StarScavenger*. The Freemakers then fled Coruscant's city landscape and escaped into hyperspace. Meanwhile, Naare was captured by Graballa who had her frozen in [[Carbonite|carbonite]] for her treachery.[^ROTKS-10]
 
 ## Aftermath
 
-Following the skirmish on Coruscant, an enraged Emperor Palpatine placed Rowan Freemaker on his 27th most wanted list. Meanwhile, Rowan took the Kyber Saber to the [[Volcano|volcanic]] world of [[Mustafar]] and destroyed the weapon by plunging it into a volcano. Unable to return home to their garage, the Freemakers decided to travel the [[Star|stars]]. They soon encountered the [[Rebel Alliance Navy|Alliance Fleet]] and accepted an invitation from [[Admiral]] [[Gial Ackbar|Ackbar]] to join the [[Alliance to Restore the Republic|Rebel Alliance]].[^ROTKS-10]
+Following the clash on Coruscant, an enraged Emperor Palpatine placed Rowan Freemaker on his 27th most wanted list. Meanwhile, Rowan took the Kyber Saber to the [[Volcano|volcanic]] world of [[Mustafar]] and destroyed the weapon by plunging it into a volcano. Unable to return home to their garage, the Freemakers decided to travel the [[Star|stars]]. They soon encountered the [[Rebel Alliance Navy|Alliance Fleet]] and accepted an invitation from [[Admiral]] [[Gial Ackbar|Ackbar]] to join the [[Alliance to Restore the Republic|Rebel Alliance]].[^ROTKS-10]
 
 ## Behind the scenes
 
@@ -161,4 +161,4 @@ The Search for the Kyber Saber serves as the main plot of the [[LEGO Star Wars -
 |  | \[Source\] |  |
 
 - Related categories:
-- Battles of the Quest for the Kyber Saber Crystals
+- [[Category - Battles of the Quest for the Kyber Saber Crystals|Battles of the Quest for the Kyber Saber Crystals]]

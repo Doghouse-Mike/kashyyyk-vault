@@ -3,8 +3,8 @@ title: "Pampy/Legends"
 aliases:
   - "Pampy/Legends"
 source: "https://starwars.fandom.com/wiki/Pampy/Legends"
-revision: 15786215
-archived: 2026-12-02
+revision: 15885909
+archived: 2026-12-21
 categories:
   - "[[Category - Clerical workers and assistants]]"
   - "[[Category - Females]]"
@@ -56,6 +56,7 @@ Pampy, a [[Rutian - Legends|Rutian]] [[Twi'lek - Legends|Twi'lek]], was working 
 
 - [Ten Years Later...](https://web.archive.org/web/20020808064141/https://www.starwars.com/databank/news/2001/11/news20011120.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/news/2001/11/news20011120.html) is defunct) (Picture only)
 - [Close Ups and The Big Picture — Jayne-Ann Tenggren](https://web.archive.org/web/20061112133919/https://www.starwars.com/episode-ii/bts/profile/f20020325/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/bts/profile/f20020325/index.html) is defunct) (Picture only)
+- [From EU to Episode II: Aayla Secura](https://web.archive.org/web/20080607090047/https://www.starwars.com/episode-ii/bts/profile/f20020618/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/bts/profile/f20020618/index.html) is defunct) (Indirect mention only)
 - [[Image Attack]]: [Loyalist Committee](https://web.archive.org/web/20080403130442/https://www.starwars.com/episode-ii/explore/attack/2002/06/imageattack20020627.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/explore/attack/2002/06/imageattack20020627.html) is defunct) (Picture only)
 - [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette (as Pampi)
 - *[[Mythmaking - Behind the Scenes of Attack of the Clones|Mythmaking: Behind the Scenes of Attack of the Clones]]* (Picture only)

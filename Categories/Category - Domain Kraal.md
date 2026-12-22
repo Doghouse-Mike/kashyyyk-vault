@@ -1,11 +1,16 @@
 ---
 title: "Category:Domain Kraal"
+aliases:
+  - "Category:Domain Kraal"
+source: "https://starwars.fandom.com/wiki/Category:Domain_Kraal"
+revision: 15046690
+archived: 2026-12-21
+categories:
+  - "[[Category - Yuuzhan Vong]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Domain Kraal
+This category is for members of [[Domain Kraal]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

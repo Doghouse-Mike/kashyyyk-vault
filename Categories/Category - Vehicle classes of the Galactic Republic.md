@@ -1,15 +1,24 @@
 ---
 title: "Category:Vehicle classes of the Galactic Republic"
+aliases:
+  - "Category:Vehicle classes of the Galactic Republic"
+source: "https://starwars.fandom.com/wiki/Category:Vehicle_classes_of_the_Galactic_Republic"
+revision: 14721995
+archived: 2026-12-22
+categories:
+  - "[[Category - Vehicle models and classes by affiliation]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Classes of vehicle commissioned for or used in an official capacity for the [[Galactic Republic]]—*not* for any class of vehicle ever used by a Republic-affiliated individual.
 
-# Vehicle classes of the Galactic Republic
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A5%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (93)
+## Pages in this category (95)
 
 - [[105-K lancer bike]]
 - [[74-Z speeder bike]]
@@ -43,6 +52,7 @@ tags:
 - [[BARC speeder (two-person)]]
 - [[BARC speeder - Legends|BARC speeder/Legends]]
 - [[Binexan-class Destroyer]]
+- [[Category - Starship classes of the Galactic Republic|Category:Starship classes of the Galactic Republic]]
 - [[CK-6 swoop bike]]
 - [[CK-6 swoop bike - Legends|CK-6 swoop bike/Legends]]
 - [[Clone Personal Walker]]
@@ -80,6 +90,7 @@ tags:
 - [[Republic Hover Boat]]
 - [[Republic police gunship - Legends|Republic police gunship/Legends]]
 - [[Republic scout speeder]]
+- [[Republic speeder bike]]
 - [[Republic Starship]]
 - [[Republic Troop Transport - Legends|Republic Troop Transport/Legends]]
 - [[RTT-04 armored troop transport]]

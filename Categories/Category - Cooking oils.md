@@ -1,11 +1,18 @@
 ---
 title: "Category:Cooking oils"
+aliases:
+  - "Category:Cooking oils"
+source: "https://starwars.fandom.com/wiki/Category:Cooking_oils"
+revision: 11945260
+archived: 2026-12-21
+categories:
+  - "[[Category - Food additives]]"
+  - "[[Category - Oils]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cooking oils
+For cooking [[Oil|oils]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

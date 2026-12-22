@@ -1,11 +1,18 @@
 ---
 title: "Category:Shesharile 5 locations"
+aliases:
+  - "Category:Shesharile 5 locations"
+source: "https://starwars.fandom.com/wiki/Category:Shesharile_5_locations"
+revision: 15148837
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Shesharile system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shesharile 5 locations
+For all locations on [[Shesharile 5]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

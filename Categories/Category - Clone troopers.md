@@ -1,15 +1,32 @@
 ---
 title: "Category:Clone troopers"
+aliases:
+  - "Category:Clone troopers"
+source: "https://starwars.fandom.com/wiki/Category:Clone_troopers"
+revision: 15619393
+archived: 2026-12-21
+categories:
+  - "[[Category - Clones of Jango Fett]]"
+  - "[[Category - Grand Army of the Republic personnel]]"
+  - "[[Category - Kamino residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Clone trooper|clone troopers]].
 
-# Clone troopers
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Klonkrieger)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Soldados_clon)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%98_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AE%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Clone_Troopers)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%B3%E3%83%BB%E3%83%88%E3%83%AB%E3%83%BC%E3%83%91%E3%83%BC)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Klon_askerler)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A1%D0%BE%D0%BB%D0%B4%D0%B0%D1%82%D0%B8-%D0%BA%D0%BB%D0%BE%D0%BD%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (366)
+## Pages in this category (381)
 
 - [[01 - 425|01/425]]
 - [[1132]]
@@ -53,6 +70,21 @@ tags:
 - [[Cameron]]
 - [[Cameron - Legends|Cameron/Legends]]
 - [[Cannon (clone trooper)]]
+- [[Category - Advanced Recon Commandos|Category:Advanced Recon Commandos]]
+- [[Category - Advanced Recon Force Scout Troopers|Category:Advanced Recon Force Scout Troopers]]
+- [[Category - Clone cadets|Category:Clone cadets]]
+- [[Category - Clone commandos|Category:Clone commandos]]
+- [[Category - Clone gunners|Category:Clone gunners]]
+- [[Category - Clone scout troopers|Category:Clone scout troopers]]
+- [[Category - Clone SCUBA troopers|Category:Clone SCUBA troopers]]
+- [[Category - Clone trooper corporals|Category:Clone trooper corporals]]
+- [[Category - Clone trooper medics|Category:Clone trooper medics]]
+- [[Category - Clone trooper officers|Category:Clone trooper officers]]
+- [[Category - Clone trooper pilots|Category:Clone trooper pilots]]
+- [[Category - Coruscant Guard troopers|Category:Coruscant Guard troopers]]
+- [[Category - Covert Ops clone troopers|Category:Covert Ops clone troopers]]
+- [[Category - Genetically defective clones|Category:Genetically defective clones]]
+- [[Category - Special ops clone troopers|Category:Special ops clone troopers]]
 - [[CC-1137]]
 - [[CC-1139]]
 - [[CC-1226]]

@@ -3,8 +3,8 @@ title: "Star Wars: Darth Vader 15 (magazine)"
 aliases:
   - "Star Wars: Darth Vader 15 (magazine)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_15_(magazine)"
-revision: 15876277
-archived: 2026-12-03
+revision: 15892548
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 miscellaneous releases]]"
   - "[[Category - Star Wars - Darth Vader (magazine) issues]]"
@@ -20,7 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Contributor(s) | [[Dan Zehr]] (author)[^Credit-1] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]][^Fanhome-2] |
+> | Publisher | [[DeAgostini\|De Agostini]][^Fanhome-2] |
 > | First released | [[April]] [[2025]][^Issue-Date-3] |
 > | **General information** | |
 > | Issue # | 15 |
@@ -28,7 +28,7 @@ tags:
 > | Previous | [[Star Wars - Darth Vader 14 (magazine)\|Issue 14]] |
 > | Next | [[Star Wars - Darth Vader 16 (magazine)\|Issue 16]] |
 
-***Star Wars: Darth Vader* 15** is an issue of the [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] partwork magazine published by [[De Agostini]] and its Altaya and Fanhome brands, first published around [[April]] [[2025]]. The French and Spanish editions included the "[[Starships and Equipment]]" and "[[Planets (department)|Planets]]" sections, as well as the "[[Galactic Villains]]" and "[[The Dark Side (department)|The Dark Side]]" sections included in all other language versions.
+***Star Wars: Darth Vader* 15** is an issue of the [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] partwork magazine published by [[DeAgostini|De Agostini]] and its Altaya and Fanhome brands, first published around [[April]] [[2025]]. The French and Spanish editions included the "[[Starships and Equipment]]" and "[[Planets (department)|Planets]]" sections, as well as the "[[Galactic Villains]]" and "[[The Dark Side (department)|The Dark Side]]" sections included in all other language versions.
 
 ## Contents
 
@@ -89,8 +89,99 @@ Miscellanea
 | - [[Crystal]]   - [[Kyber crystal]] - [[Death]] - [[Gender]] - [[Imperial Emergency Act]] - [[Planet]] - [[Time]] |
 | --- |
 
+### Starships and Equipment appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[Nute Gunray]] (Picture only) - [[Tey How]] (Picture only) - [[Mar Tuuk]] |
+| --- |
+
+Locations
+
+| - [[The galaxy]]   - [[Neimoidia]] |
+| --- |
+
+Organizations and titles
+
+| - [[Confederacy of Independent Systems]] - [[Galactic Republic]] - [[Officer]] - [[Pilot]] - [[Trade Federation]] - [[Viceroy]] |
+| --- |
+
+Sentient species
+
+| - [[Neimoidian]] |
+| --- |
+
+Vehicles and vessels
+
+| - [[Starship]]   - [[Battleship]]     - [[Lucrehulk-class battleship\|*Lucrehulk*-class battleship]] |
+| --- |
+
+Weapons and technology
+
+| - [[Comlink]] - [[Computer]] - [[Cybernetics]] - [[Data goggles]] - [[Data visor]] - [[Droid]] - [[Hologram]] - [[Power relay]] |
+| --- |
+
+Miscellanea
+
+| - [[Brain]] - [[Eye]] - [[Limb]] - [[Mouth]] - [[Planet]] - [[Realspace]] - [[Species]] |
+| --- |
+
+### Planets appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[Padmé Amidala Naberrie\|Padmé Amidala]] - [[Ayo Bons]] (Indirect mention only) - [[Vidara Jurness]] (Indirect mention only) - [[Obi-Wan Kenobi]] - [[Vect Nokru]] (Indirect mention only) - [[Bail Prestor Organa\|Bail Organa]] - [[Breha Organa]] - [[Leia Skywalker Organa Solo\|Leia Organa]] - [[Reva Sevander\|Third Sister]] |
+| --- |
+
+Organisms
+
+| - [[Alderaanian wolf-cat]] - [[Kite (creature)\|Kite]] - [[Nerf]] - [[Plant]]   - [[Flower]]     - [[Starflower]]   - [[Kriin-wood]]   - [[Starblossom]]   - [[Tree]]     - [[Chinar tree]]     - [[Conifer]]     - [[Lenall tree]] - [[Snow owl]] - [[Thranta]] |
+| --- |
+
+Events
+
+| - [[Galactic Civil War]] |
+| --- |
+
+Locations
+
+| - [[The galaxy]]   - [[Core Worlds]]     - [[Alderaan]]       - [[Aldera]]         - [[Royal Palace of Alderaan]]           - [[Royal Palace of Alderaan throne room]]       - [[Appenza Peak]]       - [[Juran Mountains]]     - [[Coruscant]]   - [[Naboo]] |
+| --- |
+
+Organizations and titles
+
+| - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Master]] - [[Mercenary]] - [[Princess]] - [[Queen]] |
+| --- |
+
+Sentient species
+
+| - [[Human]] |
+| --- |
+
+Weapons and technology
+
+| - [[Holochamber]] |
+| --- |
+
+Miscellanea
+
+| - [[Carpet]] - [[City]] - [[Color]] - [[Forest]] - [[Garden]] - [[Hair]] - [[Heart]] - [[Homeworld]] - [[Leather]] - [[Milk]] - [[Mountain]] - [[Ocean]] - [[Planet]] - [[Species]] - [[Spring]] - [[Stone]]   - [[Sandstone]] - [[Time]]   - [[Standard century]]   - [[Standard day]]   - [[Standard year]] - [[Viewport]] - [[Water]] - [[Winter]] - [[Youngling]] |
+| --- |
+
 ## Notes and references
 
 [^Credit-1]: Email from [[Dan Zehr]] on [[August 3]], [[2025]] — Used with permission
-[^Fanhome-2]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[De Agostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader))
-[^Issue-Date-3]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[De Agostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader)) indicates that [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] is shipped monthly starting in [[December]] [[2024]], and shipments include six issues, aside from the first three shipments of issues 1-2, issues 3-5, and issues 6-8.
+[^Fanhome-2]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[DeAgostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader))
+[^Issue-Date-3]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[DeAgostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader)) indicates that [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] is shipped monthly starting in [[December]] [[2024]], and shipments include six issues, aside from the first three shipments of issues 1-2, issues 3-5, and issues 6-8.

@@ -1,8 +1,8 @@
 ---
 title: "Nativum system"
 source: "https://starwars.fandom.com/wiki/Nativum_system"
-revision: 15686053
-archived: 2026-12-02
+revision: 15906149
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Halla sector locations]]"
@@ -36,7 +36,7 @@ The **Nativum system** was a [[Star system|star system]] in the [[Halla sector]]
 
 ## Behind the scenes
 
-In the current *[[Star Wars]]* [[Canon|canon]], the Nativum system was first mentioned in "[[Star Systems of the Galaxy]]," an appendix published with the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Appendix-1] on [[June 24]], 2025. Both were written by [[Jason Fry]].[^Substack-4] The [[Nativum system - Legends|system]] originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where it was first mentioned in the [[2009]] reference book *[[The Essential Atlas]]*, which was written by [[Daniel Wallace]] and Fry.[^TEA-5]
+In the current *[[Star Wars]]* [[Canon|canon]], the Nativum system was mentioned in "[[Star Systems of the Galaxy]]," an appendix published with the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Appendix-1] on [[June 24]], 2025. Both were written by [[Jason Fry]].[^Substack-4] The [[Nativum system - Legends|system]] originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where it was first mentioned in the [[2009]] reference book *[[The Essential Atlas]]*, which was written by [[Daniel Wallace]] and Fry.[^TEA-5]
 
 ## Sources
 

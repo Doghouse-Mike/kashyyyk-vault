@@ -1,8 +1,8 @@
 ---
 title: "Babu Frik"
 source: "https://starwars.fandom.com/wiki/Babu_Frik"
-revision: 15807521
-archived: 2026-12-02
+revision: 15897526
+archived: 2026-12-21
 categories:
   - "[[Category - Anzellans]]"
   - "[[Category - Canon articles]]"

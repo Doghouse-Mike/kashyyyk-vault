@@ -1,11 +1,27 @@
 ---
 title: "Category:Treaties"
+aliases:
+  - "Category:Treaties"
+source: "https://starwars.fandom.com/wiki/Category:Treaties"
+revision: 14413139
+archived: 2026-12-22
+categories:
+  - "[[Category - Diplomatic events]]"
+  - "[[Category - Legal documents]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for treaties.
 
-# Treaties
+> *See also: [[Category - Peace talks|Category:Peace talks]]*
+>
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Tratados)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%94%E1%83%97%E1%83%90%E1%83%9C%E1%83%AE%E1%83%9B%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Antla%C5%9Fmalar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

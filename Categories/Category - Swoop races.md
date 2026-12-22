@@ -1,11 +1,18 @@
 ---
 title: "Category:Swoop races"
+aliases:
+  - "Category:Swoop races"
+source: "https://starwars.fandom.com/wiki/Category:Swoop_races"
+revision: 15632456
+archived: 2026-12-22
+categories:
+  - "[[Category - Sporting events]]"
+  - "[[Category - Swoop racing]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Swoop races
+This category is for [[Swoop|swoop]] [[Swoop racing - Legends|races]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

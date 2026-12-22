@@ -1,8 +1,8 @@
 ---
 title: "CZ-D16"
 source: "https://starwars.fandom.com/wiki/CZ-D16"
-revision: 15685351
-archived: 2026-12-02
+revision: 15894659
+archived: 2026-12-21
 categories:
   - "[[Category - CZ-series secretary droids]]"
   - "[[Category - Droids with unspecified gender programming]]"
@@ -16,7 +16,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] CZ-D16
-> ![CZD16|250](https://static.wikia.nocookie.net/starwars/images/5/5a/CZD16.png/revision/latest/scale-to-width-down/800)
+> ![CZD16-TheDuel-Payback|250](https://static.wikia.nocookie.net/starwars/images/7/78/CZD16-TheDuel-Payback.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

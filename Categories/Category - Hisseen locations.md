@@ -1,11 +1,18 @@
 ---
 title: "Category:Hisseen locations"
+aliases:
+  - "Category:Hisseen locations"
+source: "https://starwars.fandom.com/wiki/Category:Hisseen_locations"
+revision: 15135929
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Yucrales sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hisseen locations
+This category is for locations on the [[Planet|planet]] of [[Hisseen]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

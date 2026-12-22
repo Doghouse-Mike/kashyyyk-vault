@@ -1,11 +1,20 @@
 ---
 title: "Category:Gaze Electric locations"
+aliases:
+  - "Category:Gaze Electric locations"
+source: "https://starwars.fandom.com/wiki/Category:Gaze_Electric_locations"
+revision: 14812555
+archived: 2026-12-21
+categories:
+  - "[[Category - Destroyed locations]]"
+  - "[[Category - Nihil locations]]"
+  - "[[Category - Path of the Open Hand locations]]"
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gaze Electric locations
+This category is for locations on the *[[Gaze Electric]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

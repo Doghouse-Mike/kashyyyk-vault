@@ -1,8 +1,8 @@
 ---
 title: "Heavy Guardian"
 source: "https://starwars.fandom.com/wiki/Heavy_Guardian"
-revision: 14996217
-archived: 2026-12-02
+revision: 15890195
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Security droid models]]"
@@ -22,7 +22,7 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Class | • [[Espionage droid]]<br>• [[Security droid - Legends\|Security droid]] |
+> | Class | • [[Espionage droid - Legends\|Espionage droid]]<br>• [[Security droid - Legends\|Security droid]] |
 > | **Chronological and political information** | |
 > | Affiliation | [[G0-T0]] |
 

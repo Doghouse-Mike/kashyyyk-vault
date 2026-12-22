@@ -1,15 +1,25 @@
 ---
 title: "Category:Rescue missions"
+aliases:
+  - "Category:Rescue missions"
+source: "https://starwars.fandom.com/wiki/Category:Rescue_missions"
+revision: 12178879
+archived: 2026-12-22
+categories:
+  - "[[Category - Missions]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for rescue missions.
 
-# Rescue missions
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%A0%E1%83%A9%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%98%E1%83%A1%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (330)
+## Pages in this category (331)
 
 - [[A-77 operation]]
 - [[Action at Mustafar]]
@@ -287,6 +297,7 @@ tags:
 - [[Rescue of Rahm Kota]]
 - [[Rescue of Rowan Freemaker]]
 - [[Rescue of Ruug Quarnom]]
+- [[Rescue of Sawtooth]]
 - [[Rescue of Sian Tevv]]
 - [[Rescue of Stevan Makintay]]
 - [[Rescue of Sullustan Tech Staff]]

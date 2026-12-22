@@ -1,8 +1,8 @@
 ---
 title: "FIV footman droid"
 source: "https://starwars.fandom.com/wiki/FIV_footman_droid"
-revision: 15584910
-archived: 2026-12-02
+revision: 15885682
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Service droid models]]"
@@ -31,7 +31,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | • [[House Kryze]][^Chapter-18-3]<br>• [[Clan Kryze]][^Chapter-18-3] |
 
-The **FIV footman droid** was a droid model manufactured by [[Tac-Spec]]. It had [[Humanoid|humanoid]] proportions with a reinforced chassis at the chest, a pelvic [[Servomotor|servomotor]] and precision-articulated limbs. It had blue plating and white [[Sensor|sensors]].[^MandoVG-1] A [[Bo-Katan Kryze's footman droid|footman droid]] served [[Bo-Katan Kryze]] at [[Kryze Fortress|Kryze Castle]] on the [[Planet|planet]] [[Kalevala]].[^Chapter-17-4]
+The **FIV footman droid** was a droid model manufactured by [[Tac-Spec]]. It had [[Humanoid|humanoid]] proportions with a reinforced chassis at the chest, a pelvic [[Servomotor|servomotor]] and precision-articulated limbs. It had muted slate blue plating and white [[Sensor|sensors]].[^MandoVG-1] A [[Bo-Katan Kryze's footman droid|footman droid]] served [[Bo-Katan Kryze]] at [[Kryze Fortress|Kryze Castle]] on the [[Planet|planet]] [[Kalevala]].[^Chapter-17-4]
 
 ## Appearances
 

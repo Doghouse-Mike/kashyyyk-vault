@@ -1,8 +1,8 @@
 ---
 title: "Destruction of Kijimi"
 source: "https://starwars.fandom.com/wiki/Destruction_of_Kijimi"
-revision: 15632085
-archived: 2026-12-02
+revision: 15898711
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of the Occupation of Kijimi]]"
   - "[[Category - Canon articles]]"
@@ -44,12 +44,12 @@ The **destruction of Kijimi** took place in [[35 ABY]], after the escape of the 
 > ―Darth Sidious and Allegiant General Enric Pryde
 >
 
-![After Ren left the First Order, Allegiant General Pryde pledged allegiance to the Emperor once more.|250](https://static.wikia.nocookie.net/starwars/images/9/97/SidiousOrdersPryde-TROS.jpg/revision/latest/scale-to-width-down/800)
+![After Kylo Ren betrayed Darth Sidious, Allegiant General Pryde pledged allegiance to the Emperor once more.|250](https://static.wikia.nocookie.net/starwars/images/9/97/SidiousOrdersPryde-TROS.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> After Ren left the First Order, Allegiant General Pryde pledged allegiance to the Emperor once more.
+> After Kylo Ren betrayed Darth Sidious, Allegiant General Pryde pledged allegiance to the Emperor once more.
 
-After Ren left the First Order, Allegiant General Pryde pledged allegiance to the Emperor once more.
+After Kylo Ren betrayed Darth Sidious, Allegiant General Pryde pledged allegiance to the Emperor once more.
 
 Shortly after the [[Mission to Kef Bir|duel on]] [[Kef Bir]], a crew of [[Resistance]] members, except for [[Jedi]] [[Padawan|apprentice]] [[Rey Skywalker|Rey]], returned to the [[Ajan Kloss]] [[Resistance base (Ajan Kloss)|base]] in defeat. Soon after, they learned of [[Leia Skywalker Organa Solo|Leia Organa's]] death, herself the [[Princess|princess]] of a [[Alderaan|world]] [[Destruction of Alderaan|destroyed]] by the [[Galactic Empire|Empire's]] wrath.[^Episode-IX-1]
 

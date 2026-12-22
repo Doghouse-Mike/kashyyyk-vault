@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Dromund Kaas"
+aliases:
+  - "Category:Creatures of Dromund Kaas"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Dromund_Kaas"
+revision: 12006628
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Sith Worlds]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Dromund Kaas
+Creatures native to [[Dromund Kaas]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,21 +1,30 @@
 ---
 title: "Category:Dreadnaught-class heavy cruisers"
+aliases:
+  - "Category:Dreadnaught-class heavy cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Dreadnaught-class_heavy_cruisers"
+revision: 14188252
+archived: 2026-12-21
+categories:
+  - "[[Category - Heavy cruisers]]"
+  - "[[Category - Rendili StarDrive products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dreadnaught-class heavy cruisers
+This category is for [[Dreadnaught-class heavy cruiser - Legends|*Dreadnaught*-class heavy cruisers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (46)
+## Pages in this category (47)
 
 - [[Abrogator]]
 - [[Ack]]
 - [[Agrelcu Haalta]]
 - [[Anat]]
 - [[Atrisian Iron]]
+- [[Category - Katana fleet|Category:Katana fleet]]
 - [[Dargon]]
 - [[Disorver]]
 - [[Doomer]]

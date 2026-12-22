@@ -1,11 +1,17 @@
 ---
 title: "Category:Seasons of Guiteica"
+aliases:
+  - "Category:Seasons of Guiteica"
+source: "https://starwars.fandom.com/wiki/Category:Seasons_of_Guiteica"
+revision: 15426641
+archived: 2026-12-22
+categories:
+  - "[[Category - Bitthævrian culture]]"
+  - "[[Category - Seasons]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Seasons of Guiteica
+This category is for seasons of [[Guiteica - Legends|Guiteica]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Holozine"
 aliases:
   - "Zine"
 source: "https://starwars.fandom.com/wiki/Holozine"
-revision: 15805394
-archived: 2026-12-02
+revision: 15891149
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Media types]]"
@@ -14,6 +14,11 @@ kind: "Media"
 tags:
   - fandom/starwars
 ---
+> "*Even a Senator is entitled to a girl's night in with a beauty mask and a holozine.*"
+>
+> ―Padme Amidala
+>
+
 A **holozine** or **zine** was a periodical publication that contained stories about current events. Holozines included pictures and videos of events as well as news reports. An earpiece could be hooked up to a holozine to prevent the sound from disrupting others. The display system could be linked to a subscription providing changing content weekly, monthly, or yearly.
 
 ## Appearances
@@ -36,3 +41,7 @@ A **holozine** or **zine** was a periodical publication that contained stories a
 
 - *[[Cracken's Rebel Operatives]]*
 - *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^NP-1]: *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]*

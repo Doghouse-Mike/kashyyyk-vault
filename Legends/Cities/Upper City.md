@@ -1,8 +1,8 @@
 ---
 title: "Upper City"
 source: "https://starwars.fandom.com/wiki/Upper_City"
-revision: 15382683
-archived: 2026-12-03
+revision: 15894086
+archived: 2026-12-21
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Legends articles]]"
@@ -110,6 +110,7 @@ The citizens of the [[Lower City]] called Upper City residents "uptowns."
 - [[Knights of the Old Republic 23|*Knights of the Old Republic* 23]]
 - [[Knights of the Old Republic 24|*Knights of the Old Republic* 24]]
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 - *[[Legacy of the Force - Bloodlines|Legacy of the Force: Bloodlines]]*
 - *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]*

@@ -1,11 +1,22 @@
 ---
 title: "Category:Star Wars Insider departments"
+aliases:
+  - "Category:Star Wars Insider departments"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_departments"
+revision: 12516909
+archived: 2026-12-22
+categories:
+  - "[[Category - Magazine departments]]"
+  - "[[Category - Star Wars Insider]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for recurring departments that appear in *[[Star Wars Insider]]* magazine.
 
-# Star Wars Insider departments
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Insider-%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%A3%E1%83%91%E1%83%A0%E1%83%98%E1%83%99%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

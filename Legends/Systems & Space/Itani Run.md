@@ -1,8 +1,8 @@
 ---
 title: "Itani Run"
 source: "https://starwars.fandom.com/wiki/Itani_Run"
-revision: 15121566
-archived: 2026-12-02
+revision: 15897413
+archived: 2026-12-21
 categories:
   - "[[Category - Inner Rim hyperlanes]]"
   - "[[Category - Legends articles]]"
@@ -37,7 +37,7 @@ This Itani Run was blazed by [[Freia Kallea - Legends|Freia Kallea]] in [[3703 B
 
 ## Sources
 
-- *[[Platt's Starport Guide]]*
+- *[[Platt's Starport Guide]]* (First mentioned)
 - *[[The Essential Atlas]]*
 
 ## Notes and references
@@ -49,4 +49,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Itani_Run)
 
 - Related categories:
-- Locations along the Itani Run
+- [[Category - Locations along the Itani Run|Locations along the Itani Run]]

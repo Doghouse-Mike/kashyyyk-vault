@@ -1,8 +1,8 @@
 ---
 title: "Whaladon"
 source: "https://starwars.fandom.com/wiki/Whaladon"
-revision: 15822253
-archived: 2026-12-03
+revision: 15899449
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Dac]]"
@@ -25,7 +25,7 @@ Assumption ends here.
 
 ## Behind the scenes
 
-In the new *[[Star Wars]]* [[Canon|canon]], a whaladon appeared on an encounter card in the [[2019]] [[Fantasy Flight Games]] board game *[[Star Wars - Outer Rim|Star Wars: Outer Rim]]*.[^OuterRim-3] They originated as a [[Whaladon - Legends|sentient species]] in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where they first mentioned in the [[1994]] reference book *[[A Guide to the Star Wars Universe, Second Edition, Revised and Expanded]]*, which was written by [[Bill Slavicsek]].[^Guide-4]
+In *[[Star Wars]]* [[Canon|canon]], whaladons first appeared on an encounter card in the [[2019]] [[Fantasy Flight Games]] board game *[[Star Wars - Outer Rim|Star Wars: Outer Rim]]*.[^OuterRim-3] They originated as a [[Whaladon - Legends|sentient species]] in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where they first appeared in the junior novel *[[The Glove of Darth Vader]]*, which was written by [[Paul Davids]] and [[Hollace Davids]] and was published by [[Bantam Spectra|Bantam Skylark]][^Glove-4] in [[July]] [[1992]].[^ERC-5]
 
 ## Appearances
 
@@ -40,7 +40,8 @@ In the new *[[Star Wars]]* [[Canon|canon]], a whaladon appeared on an encounter 
 [^Beware-the-Nameless-1]: *[[The High Republic - Beware the Nameless|The High Republic: Beware the Nameless]]*
 [^Convergence-2]: *[[The High Republic - Convergence|The High Republic: Convergence]]*
 [^OuterRim-3]: [[Star Wars - Outer Rim|*Star Wars*: Outer Rim]]
-[^Guide-4]: *[[A Guide to the Star Wars Universe, Second Edition, Revised and Expanded]]*
+[^Glove-4]: *[[The Glove of Darth Vader]]*
+[^ERC-5]: *[[The Essential Reader's Companion]]*
 
 - Related categories:
-- Whaladons
+- [[Category - Whaladons|Whaladons]]

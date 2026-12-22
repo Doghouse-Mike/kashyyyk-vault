@@ -1,11 +1,17 @@
 ---
 title: "Category:Songs by Deeply Religious"
+aliases:
+  - "Category:Songs by Deeply Religious"
+source: "https://starwars.fandom.com/wiki/Category:Songs_by_Deeply_Religious"
+revision: 2073414
+archived: 2026-12-22
+categories:
+  - "[[Category - Songs by artist]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Songs by Deeply Religious
+Category of songs by the band [[Deeply Religious]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

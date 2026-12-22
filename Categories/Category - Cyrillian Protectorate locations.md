@@ -1,11 +1,18 @@
 ---
 title: "Category:Cyrillian Protectorate locations"
+aliases:
+  - "Category:Cyrillian Protectorate locations"
+source: "https://starwars.fandom.com/wiki/Category:Cyrillian_Protectorate_locations"
+revision: 14902149
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cyrillian Protectorate locations
+Locations in the [[Cyrillian Protectorate - Legends|Cyrillian Protectorate]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

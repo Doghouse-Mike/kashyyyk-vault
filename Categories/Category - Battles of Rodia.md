@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Rodia"
+aliases:
+  - "Category:Battles of Rodia"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Rodia"
+revision: 8778173
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Savareen sector]]"
+  - "[[Category - Rodian culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Rodia
+Battles, missions, conflicts, etc. on or around [[Rodia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

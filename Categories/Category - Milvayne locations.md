@@ -1,11 +1,18 @@
 ---
 title: "Category:Milvayne locations"
+aliases:
+  - "Category:Milvayne locations"
+source: "https://starwars.fandom.com/wiki/Category:Milvayne_locations"
+revision: 15148201
+archived: 2026-12-22
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Milvayne locations
+This category is for locations on [[Milvayne]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

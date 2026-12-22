@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Siskeen theater"
+aliases:
+  - "Category:Battles of the Siskeen theater"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Siskeen_theater"
+revision: 8506541
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Outer Rim Sieges]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Siskeen theater
+This category is for battles of the [[Siskeen theater]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

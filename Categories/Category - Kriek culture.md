@@ -1,11 +1,16 @@
 ---
 title: "Category:Kriek culture"
+aliases:
+  - "Category:Kriek culture"
+source: "https://starwars.fandom.com/wiki/Category:Kriek_culture"
+revision: 9355459
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kriek culture
+For all articles relating to [[Kriek]] culture.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

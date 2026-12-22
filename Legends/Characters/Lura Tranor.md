@@ -1,8 +1,8 @@
 ---
 title: "Lura Tranor"
 source: "https://starwars.fandom.com/wiki/Lura_Tranor"
-revision: 15777104
-archived: 2026-12-02
+revision: 15890121
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -48,6 +48,7 @@ At the height of the Separatist Crisis, the tensions between the Republic and th
 
 ## Sources
 
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - [[2013 Topps Star Wars Galactic Files Series 2|2013 Topps *Star Wars* Galactic Files Series 2]] – Honor the Fallen Card: [Battle of Geonosis](https://www.tcdb.com/ViewCard.cfm/sid/93289/cid/6569911/2013-Topps-Star-Wars-Galactic-Files-Series-2-Honor-the-Fallen-HF-2-Battle-of-Geonosis)  ([backup link](https://web.archive.org/web/20261018233251/https://www.tcdb.com/ViewCard.cfm/sid/93289/cid/6569911/2013-Topps-Star-Wars-Galactic-Files-Series-2-Honor-the-Fallen-HF-2-Battle-of-Geonosis))
 
 ## Notes and references

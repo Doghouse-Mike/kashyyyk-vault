@@ -3,8 +3,8 @@ title: "Jovan system/Legends"
 aliases:
   - "Jovan system/Legends"
 source: "https://starwars.fandom.com/wiki/Jovan_system/Legends"
-revision: 15124994
-archived: 2026-12-02
+revision: 15899705
+archived: 2026-12-21
 categories:
   - "[[Category - Gordian Reach locations]]"
   - "[[Category - Hyperlane nexuses]]"
@@ -62,10 +62,11 @@ After the [[Battle of Yavin - Legends|Battle of Yavin]], the [[Galactic Empire -
 ## Appearances
 
 - "[[Darth Vader Strikes]]" (colorized in [[Classic Star Wars 2|*Classic Star Wars* 2]]–[[Classic Star Wars 4|4]]) (First appearance)
+- "[[Race for Survival]]" (colorized in [[Classic Star Wars 15|*Classic Star Wars* 15]]–[[Classic Star Wars 17|17]])
 
 ## Sources
 
-- *[[Geonosis and the Outer Rim Worlds]]*
+- *[[Geonosis and the Outer Rim Worlds]]* (First identified as Jovan system)
 - *[[The Essential Atlas]]*
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 

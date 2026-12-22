@@ -5,8 +5,8 @@ aliases:
   - "Bomb trooper"
   - "Clone ordnance trooper"
 source: "https://starwars.fandom.com/wiki/Clone_ordnance_specialist"
-revision: 15333464
-archived: 2026-12-02
+revision: 15894228
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone trooper variants]]"
@@ -41,6 +41,13 @@ tags:
 Clone ordnance specialists' uniform consisted of the standard [[Phase I clone trooper armor]] with bright [[Color|orange]] markings on the upper legs, the lower arms; and on the skull, the back of the head, and cheeks of the helmet. In addition to having special tools for bomb disarming, ordnance specialists could be armed with standard weapons of the [[Grand Army of the Republic|Republic Army]] such as the [[DC-15A blaster carbine]].[^TCWVirus-1] Clones chosen for the perilous work as a bomb squad trooper needed to have steady nerves, a gentle touch and be able to focus amid the chaos of war. Bomb squad troopers were also skilled in armed and unarmed combat, military tactics, infiltration and security.[^Join-the-Battle-4]
 
 ## History
+
+![Four Bomb Squad Troopers inside Nuvo Vindi's lab in 21 BBY|200](https://static.wikia.nocookie.net/starwars/images/5/51/VirusBombRoom-BSV.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Four Bomb Squad Troopers inside Nuvo Vindi's lab in 21 BBY
+
+Four Bomb Squad Troopers inside Nuvo Vindi's lab in 21 BBY
 
 During the year [[21 BBY]], these troopers were called in to protect the [[Planet|planet]] [[Naboo]] from biological warfare after [[Doctor]] [[Nuvo Vindi]] re-created the [[Blue Shadow Virus]]. They followed [[Jedi General|Jedi Generals]] [[Obi-Wan Kenobi]] and [[Anakin Skywalker]] and their troops into [[Trade Federation laboratory|Vindi's secret lab]] to disarm [[Viral bomb|viral bombs]] containing the deadly virus. Although they successfully disarmed almost all of the bombs, the [[LEP-series service droid]] [[LEP-86C8]] succeeded in activating a bomb, releasing the virus and causing Republic forces to lock themselves in the lab to prevent it from spreading.[^TCWVirus-1]
 

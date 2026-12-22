@@ -1,11 +1,16 @@
 ---
 title: "Category:Pallas products"
+aliases:
+  - "Category:Pallas products"
+source: "https://starwars.fandom.com/wiki/Category:Pallas_products"
+revision: 9363132
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pallas products
+This category is for products from [[Pallas]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

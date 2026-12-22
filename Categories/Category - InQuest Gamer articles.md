@@ -1,11 +1,17 @@
 ---
 title: "Category:InQuest Gamer articles"
+aliases:
+  - "Category:InQuest Gamer articles"
+source: "https://starwars.fandom.com/wiki/Category:InQuest_Gamer_articles"
+revision: 13970629
+archived: 2026-12-22
+categories:
+  - "[[Category - InQuest Gamer]]"
+  - "[[Category - Unlicensed roleplaying magazine articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# InQuest Gamer articles
+This category is for articles published in *[[InQuest Gamer]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

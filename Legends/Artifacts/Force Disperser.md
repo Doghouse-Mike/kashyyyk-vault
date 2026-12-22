@@ -1,8 +1,8 @@
 ---
 title: "Force Disperser"
 source: "https://starwars.fandom.com/wiki/Force_Disperser"
-revision: 15881792
-archived: 2026-12-02
+revision: 15905389
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith artifacts]]"

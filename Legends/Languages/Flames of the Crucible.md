@@ -1,8 +1,8 @@
 ---
 title: "Flames of the Crucible"
 source: "https://starwars.fandom.com/wiki/Flames_of_the_Crucible"
-revision: 15766940
-archived: 2026-12-02
+revision: 15893635
+archived: 2026-12-21
 categories:
   - "[[Category - Languages]]"
   - "[[Category - Legends articles]]"
@@ -33,7 +33,7 @@ The Flames were specific to the minders and internal security forces who had, th
 ## Notes and references
 
 [^k45-1]: [[Knights of the Old Republic 46|*Knights of the Old Republic* 46]]
-[^Faraway--Star-Wars-Knights-of-the-Old-Republic-44--2]: [*Star Wars: Knights of the Old Republic #44*](https://www.farawaypress.com/comics/swknights/swkotor44.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922103012/https://www.farawaypress.com/comics/swknights/swkotor44.html))
+[^Faraway--Star-Wars-Knights-of-the-Old-Republic-44--2]: [*Star Wars: Knights of the Old Republic #44*](https://www.farawaypress.com/comics/swknights/swkotor44.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922103012/https://www.farawaypress.com/comics/swknights/swkotor44.html))
 [^DHBoards-3]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [Unknown thread](http://www.darkhorse.com/Help/Boards/viewtopic.php?t=16207) on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) (content obsolete and backup link not available)
 [^JCF-4]: [Knights of the Old Republic #45: Destroyer, part 1 (of 2)](http://boards.theforce.net/posts/30436899) (post by [[John Jackson Miller|JohnJacksonMiller]]) on the [[Jedi Council Forums]]' Literature board ([[September 18]], [[2009]]) ([backup link](https://web.archive.org/web/20200802105012/https://boards.theforce.net/threads/knights-of-the-old-republic-45-destroyer-part-1-of-2.30122837/page-3))
 [^DHBoards-2-5]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [Unknown thread](http://www.darkhorse.com/Help/Boards/viewtopic.php?t=16207&start=30) on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) (content obsolete and backup link not available)

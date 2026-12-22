@@ -1,11 +1,21 @@
 ---
 title: "Category:Old Galactic Market locations"
+aliases:
+  - "Category:Old Galactic Market locations"
+source: "https://starwars.fandom.com/wiki/Category:Old_Galactic_Market_locations"
+revision: 15689348
+archived: 2026-12-22
+categories:
+  - "[[Category - Coruscant locations by region]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Old Galactic Market]] locations on [[Coruscant - Legends|Coruscant]]
 
-# Old Galactic Market locations
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_de_l%27Ancien_March%C3%A9_Galactique)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

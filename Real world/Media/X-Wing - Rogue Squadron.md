@@ -4,8 +4,8 @@ aliases:
   - "X-Wing: Rogue Squadron"
   - "X-wing: Rogue Squadron"
 source: "https://starwars.fandom.com/wiki/X-Wing:_Rogue_Squadron"
-revision: 15831875
-archived: 2026-12-03
+revision: 15905233
+archived: 2026-12-21
 categories:
   - "[[Category - 1996 releases]]"
   - "[[Category - Legends media]]"
@@ -58,7 +58,7 @@ The Alliance command then plans a large-scale attack on [[Borleias - Legends|Bor
 
 The simulated battle at the beginning of the book is based on a mission from the PC game [[Star Wars - X-Wing (video game)|*Star Wars: X-Wing*]].
 
-[[Jek Tono Porkins|Jek Porkins]] is said to have crashed into the [[Death Star II - Legends|Death Star]] due to being unable to pull out of a dive. According to other sources, he was shot down by the station's [[Turbolaser - Legends|turbolaser]] turrets.
+[[Jek Tono Porkins|Jek Porkins]] is said to have crashed into the [[Death Star II - Legends|Death Star]] due to being unable to pull out of a dive. In the film the *[[Star Wars - Episode IV A New Hope|Star Wars Episode IV: A New Hope]]*, he is shot down by the station's [[Turbolaser - Legends|turbolaser]] turrets.
 
 The age of [[Biggs Darklighter - Legends|Biggs Darklighter]] given in this novel is also contradicted by other sources. Sixteen-year-old [[Gavin Darklighter]] mentions that his cousin was eight [[Standard year - Legends|years]] older than him, suggesting that Biggs was approximately eighteen years old at the time of his [[Death - Legends|death]]. However, the [[1995]] reference book *[[The Essential Guide to Characters]]* states that he graduated from the [[Imperial Naval Academy - Legends|Imperial Naval Academy]] when he was twenty-four.[^Essential-Guide-to-Characters-4]
 

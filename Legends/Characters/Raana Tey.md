@@ -4,8 +4,8 @@ aliases:
   - "Master Raana"
   - "Raana"
 source: "https://starwars.fandom.com/wiki/Raana_Tey"
-revision: 15355976
-archived: 2026-12-02
+revision: 15893702
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -278,7 +278,7 @@ Artist Brian Ching described Raana Tey as being the [Wolverine](https://en.wikip
 [^k4-12]: [[Knights of the Old Republic 4|*Knights of the Old Republic* 4]]
 [^k12-13]: [[Knights of the Old Republic 12|*Knights of the Old Republic* 12]]
 [^k22-14]: [[Knights of the Old Republic 22|*Knights of the Old Republic* 22]]
-[^JJMFA23-15]: [John Jackson Miller notes on KOTOR 23](https://www.farawaypress.com/ComicsbyJJM/StarWarsKnightsoftheOldRepublic/2007issues/KnightsoftheOldRepublic23/tabid/128/Default.aspx) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20080803203610/https://www.farawaypress.com/ComicsbyJJM/StarWarsKnightsoftheOldRepublic/2007issues/KnightsoftheOldRepublic23/tabid/128/Default.aspx))
+[^JJMFA23-15]: [John Jackson Miller notes on KOTOR 23](https://www.farawaypress.com/ComicsbyJJM/StarWarsKnightsoftheOldRepublic/2007issues/KnightsoftheOldRepublic23/tabid/128/Default.aspx) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20080803203610/https://www.farawaypress.com/ComicsbyJJM/StarWarsKnightsoftheOldRepublic/2007issues/KnightsoftheOldRepublic23/tabid/128/Default.aspx))
 [^k18-16]: [[Knights of the Old Republic 18|*Knights of the Old Republic* 18]]
 [^k25-17]: [[Knights of the Old Republic 25|*Knights of the Old Republic* 25]]
 [^k28-18]: [[Knights of the Old Republic 28|*Knights of the Old Republic* 28]]

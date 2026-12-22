@@ -1,8 +1,8 @@
 ---
 title: "Kenobi family"
 source: "https://starwars.fandom.com/wiki/Kenobi_family"
-revision: 15814878
-archived: 2026-12-02
+revision: 15898408
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Force-sensitive bloodlines]]"
@@ -70,7 +70,7 @@ Obi-Wan only retained vague memories of his [[DNA|biological]] family. Although 
 > ―Qui-Gon Jinn, to Obi-Wan Kenobi
 >
 
-![Obi-Wan ascended the Jedi ranks, gaining the status of Jedi Master while fighting in the Clone Wars.|250](https://static.wikia.nocookie.net/starwars/images/7/76/ObiWanKenobi-TCWForceWarriors.png/revision/latest/scale-to-width-down/800)
+![Obi-Wan ascended the Jedi ranks, gaining the status of Jedi Master while fighting in the Clone Wars.|350](https://static.wikia.nocookie.net/starwars/images/4/41/Obi-WanKenobiatwar-BattlefrontIIGeonosis.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Obi-Wan ascended the Jedi ranks, gaining the status of Jedi Master while fighting in the Clone Wars.
@@ -159,4 +159,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%99%E1%83%94%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%AF%E1%83%90%E1%83%AE%E1%83%98)
 
 - Related categories:
-- Kenobi family
+- [[Category - Kenobi family|Kenobi family]]

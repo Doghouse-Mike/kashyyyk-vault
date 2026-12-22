@@ -1,18 +1,27 @@
 ---
 title: "Category:Axes"
+aliases:
+  - "Category:Axes"
+source: "https://starwars.fandom.com/wiki/Category:Axes"
+revision: 15629333
+archived: 2026-12-21
+categories:
+  - "[[Category - Edged weaponry]]"
+  - "[[Category - Polearm weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Axes
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AA%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (25)
 
 - [[Battle-ax]]
 - [[BL-155 Laser ax]]
+- [[Category - Vibro-axes|Category:Vibro-axes]]
 - [[Contained energy axe]]
 - [[Energy axe]]
 - [[Executioner's hack]]

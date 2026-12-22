@@ -7,8 +7,8 @@ aliases:
   - "Wookiee Catamaran"
   - "Wookiee flying catamaran"
 source: "https://starwars.fandom.com/wiki/Oevvaor_jet_catamaran"
-revision: 15817181
-archived: 2026-12-02
+revision: 15896091
+archived: 2026-12-21
 categories:
   - "[[Category - Appazanna Engineering Works products]]"
   - "[[Category - Aquatic repulsorcraft models]]"
@@ -143,6 +143,7 @@ Oevvaor Catamarans were normally used as fishing vessels or sports craft. Howeve
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Oevvaor-Katamaran)
+- [español](https://starwars.fandom.com/es/wiki/Catamar%C3%A1n_a_reacci%C3%B3n_Oevvaor)
 - [français](https://starwars.fandom.com/fr/wiki/Catamaran_%C3%A0_r%C3%A9action_Oevvaor)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AA%E3%83%BC%E3%83%B4%E3%82%A7%E3%82%A4%E3%82%A2%E3%83%BC%E3%83%BB%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E3%83%BB%E3%82%AB%E3%82%BF%E3%83%9E%E3%83%A9%E3%83%B3)
 - [polski](https://www.ossus.pl/biblioteka/Odrzutowy_katamaran_Oevvaor)

@@ -1,12 +1,11 @@
 ---
 title: "Dark Force Temple"
 source: "https://starwars.fandom.com/wiki/Dark_Force_Temple"
-revision: 15861272
-archived: 2026-12-02
+revision: 15895509
+archived: 2026-12-21
 categories:
-  - "[[Category - Dromund Kaas locations]]"
+  - "[[Category - Dark Force Temple locations]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Sith temples]]"
   - "[[Category - Vergences]]"
 affiliation:
   - "[[Sith - Legends]]"
@@ -29,6 +28,7 @@ tags:
 > | Constructed | By [[5000 BBY - Legends\|5000 BBY]][^TEA-1] |
 > | Type | [[Sith temple - Legends\|Sith temple]][^MOTS-2] |
 > | Location | [[Dromund Kaas - Legends\|Dromund Kaas]][^MOTS-2] |
+> | Point(s) of interest | • [[Catacombs (Dromund Kaas)\|Catacombs]][^MOTS-2]<br>• [[Dark Tree]][^MOTS-2] |
 > | Rebuilt | After [[1000 BBY - Legends\|1000 BBY]][^Millennial-3] |
 > | Builder(s) | • [[Sith Empire - Legends\|Sith Empire]][^JvS-4]<br>• [[Prophets of the Dark Side]] (Rebuilders)[^Ascension-5] |
 > | **Chronological and political information** | |
@@ -52,15 +52,17 @@ The **Dark Force Temple** was a [[Sith - Legends|Sith]] [[Sith temple - Legends|
 
 A Sith statue, guarding the Temple
 
-Built on the rare layer of solid ground surrounded by [[Swamp - Legends|swamps]],[^DF5-6] the Dark Force Temple consisted of [[Stone - Legends|stone]] buildings protected by a large wall. Inside its gates guarded by [[Color - Legends|gold]] and grey [[Sith Jedi Statue|lightsaber-wielding statues]], a grass-covered courtyard provided entrance to multiple spaces.[^MOTS-2] Tall spires reached up, and in those towers, leadership of the Dark Force plotted and studied their [[Sith alchemy - Legends|Sith alchemy]].[^DF5-6]
+Built on the rare layer of solid ground surrounded by [[Swamp - Legends|swamps]],[^DF5-6] the Dark Force Temple consisted of [[Stone - Legends|stone]] buildings protected by a large wall. The [[Dark Tree]], an outpost made from a giant [[Tree - Legends|tree]], provided a direct entrance to the [[Sith temple - Legends|Sith temple's]] gates,[^MOTS-2] though it could be approached by trudging through the marsh. Inside its gates guarded by [[Unidentified Sith statues|Sith statues]], a grass-covered courtyard provided entrance to the temple,[^Ascension-5] protected by [[Color - Legends|gold]] and grey [[Sith Jedi Statue|lightsaber-wielding statues]] against intruders.[^MOTS-2] Tall spires reached up, and in those towers, leadership of the Dark Force plotted and studied their [[Sith alchemy - Legends|Sith alchemy]].[^DF5-6] To the temple's east lay the ruins of [[Kaas City]],[^Ascension-5] a former Sith metropolis.[^DarkTemple-7]
 
-The [[Sith temple - Legends|Sith temple]] featured numerous pathways and long corridors that connected large spaces filled with dark energy. Deep wells and chasms fell into the planet, and walkways could be accessed to cross them if one knew the precise switch pattern. Sinister faces adorned the walls and doors of the ancient ruins, and deep below, Sith undead lie waiting for a command in catacombs. To restrict areas of the Temple, [[Unidentified Sith statues|Sith statues]] watched over entrances and rooms.[^MOTS-2]
+![The Catacombs' cathedral|200](https://static.wikia.nocookie.net/starwars/images/7/73/SithCatacombs.png/revision/latest/scale-to-width-down/800)
 
-At the Temple's core was a large cathedral that featured a wide open space with view into the stars, mirrored by a deep chasm below the decorated ceiling. On all four sides of the chasm, doors with various Sith depicted in a lightsaber duel lead further into the catacombs. In the dark pit, a single dais levitates as the only method to reach the heart of the Temple where a dark throne sits.[^MOTS-2]
+The Catacombs' cathedral
+
+The temple featured numerous pathways and long corridors that connected large spaces filled with dark energy. Deep wells and chasms fell into the planet, and walkways could be accessed to cross them if one knew the precise switch pattern. Sinister faces adorned the walls and doors of the ancient ruins, and deep below, [[Sith undead]] lie asleep within their tombs in the [[Catacombs (Dromund Kaas)|Catacombs]]. To restrict areas of the Temple, Sith statues watched over entrances and rooms.[^MOTS-2] Within the catacombs was a large cathedral that featured a wide open dome with a view into the stars, mirrored by a deep chasm below the decorated ceiling. On all four sides of the chasm, doors with various Sith depicted in a lightsaber duel lead further into the catacombs. In the dark pit, a single dais levitated as the only method to reach the heart of the Temple. The center of the Dark Force Temple's [[Vergence - Legends|power]] was its heart, and within, a throne sat opposite art of a surrendered Jedi.[^MOTS-2] The temple's influence reached far beyond its walls, increasing in intensity within two [[Kilometer - Legends|kilometers]].[^Ascension-5]
 
 ## History
 
-### Across the rises and falls of Sith Empires
+### Across Sith Empires
 
 > "*The temple's foundation dates back to the original Sith Empire, but seems to have been abandoned after the Great Hyperspace War.*"
 >
@@ -71,7 +73,7 @@ At the Temple's core was a large cathedral that featured a wide open space with 
 
 The Dark Force Temple at night.
 
-By [[5000 BBY - Legends|5000 BBY]],[^TEA-1] colonists of the [[Sith Empire - Legends|Sith Empire]] founded the Dark Force Temple on a rare piece of solid ground on the [[Planet - Legends|planet]] [[Dromund Kaas - Legends|Dromund Kaas's]] many marshes. Following the [[Great Hyperspace War - Legends|Great Hyperspace War]],[^JvS-4] the [[Sith Empire (Post–Great Hyperspace War)|Resurgent Sith Empire]] made Dromund Kaas its [[Capital - Legends|capital]], and there they constructed other Sith temples like the [[Dark Temple]].[^DarkTemple-7] After the Empire's fall, the Temple was abandoned.[^JvS-4] Thousands of [[Standard year - Legends|years]] later, after the start of the [[New Sith Wars]] in [[2000 BBY - Legends|2000 BBY]],[^NEC-8] the [[Brotherhood of Darkness - Legends|Sith Empire]] and the [[Galactic Republic - Legends|Galactic Republic]] fought in the marsh surrounding the structure.[^DF5-6]
+By [[5000 BBY - Legends|5000 BBY]],[^TEA-1] colonists of the [[Sith Empire - Legends|Sith Empire]] founded the Dark Force Temple on a rare piece of solid ground on the [[Planet - Legends|planet]] [[Dromund Kaas - Legends|Dromund Kaas's]] many marshes. Following the [[Great Hyperspace War - Legends|Great Hyperspace War]],[^JvS-4] the [[Sith Empire (Post–Great Hyperspace War)|Resurgent Sith Empire]] made Dromund Kaas its [[Capital - Legends|capital]], and there they constructed other Sith temples like the [[Dark Temple]], situated between the Dark Force Temple and Kaas City.[^DarkTemple-7] After the Empire's fall, the Temple was abandoned.[^JvS-4] Thousands of [[Standard year - Legends|years]] later, after the start of the [[New Sith Wars]] in [[2000 BBY - Legends|2000 BBY]],[^NEC-8] the [[Brotherhood of Darkness - Legends|Sith Empire]] and the [[Galactic Republic - Legends|Galactic Republic]] fought in the marsh surrounding the structure.[^DF5-6]
 
 ### Prophets of the Dark Force
 
@@ -110,7 +112,7 @@ Prophets such as Lord [[Cronal]] created horrific [[Sithspawn - Legends|Sithspaw
 > "*Because, when I found the Temple, I found a part of me which I couldn't deny. I found a greater source of power than I had ever known.*"\
 > "*Here, in these ruins?*"\
 > "*Don't judge with your eyes, Mara. Reach out with the Force. Sense the power of the Sith around you. Accept it.*"\
-> "*No! I sense only evil and deat! Kyle, we have to get you away from here.*"\
+> "*No! I sense only evil and death! Kyle, we have to get you away from here.*"\
 > "*I have chosen my destiny, and it lies here.*"
 >
 > ―Mara Jade and Kyle Katarn
@@ -123,7 +125,7 @@ Prophets such as Lord [[Cronal]] created horrific [[Sithspawn - Legends|Sithspaw
 
 Jade and Katarn battle their darksides in the heart of the Temple.
 
-Until [[10 ABY - Legends|10 ABY]],[^TNEC-12] the Temple remained a place of the Sith through the Empire's fall when the Jedi [[Kyle Katarn]] discovered runes on the planet [[Altyr V]] that led him to Dromund Kaas. It was within its ruined walls that fell Katarn to the dark side.[^DromundKaas-13] [[Mara Jade Skywalker|Mara Jade]], his [[Reciprocal apprenticeship|co-Jedi learner]] and former Emperor's Hand,[^DF1-14] [[Mission to Dromund Kaas (New Republic)|fought]] her way past Sithspawn Noghri, [[Vornskr|Vornskrs]], [[Sith undead]], and [[Lightsaber - Legends|lightsaber-wielding]] Sith Jedi statues to redeem her friend, barely escaping the world alive.[^MOTS-2] After the two discussed the Temple and its Sith history with Jedi [[Luke Skywalker - Legends|Luke Skywalker]], they decided to keep the dark world a secret.[^DromundKaas-13]
+Until [[10 ABY - Legends|10 ABY]],[^TNEC-12] the Temple remained a place of the Sith through the Empire's fall when the Jedi [[Kyle Katarn]] discovered runes on the planet [[Altyr V]] that led him to Dromund Kaas. It was within its ruined walls that fell Katarn to the dark side.[^DromundKaas-13] [[Mara Jade Skywalker|Mara Jade]], his [[Reciprocal apprenticeship|co-Jedi learner]] and former Emperor's Hand,[^DF1-14] [[Mission to Dromund Kaas (New Republic)|fought]] her way past Sithspawn Noghri, [[Vornskr|Vornskrs]], Sith undead, and [[Lightsaber - Legends|lightsaber-wielding]] Sith Jedi statues to redeem her friend, barely escaping the world alive.[^MOTS-2] After the two discussed the Temple and its Sith history with Jedi [[Luke Skywalker - Legends|Luke Skywalker]], they decided to keep the dark world a secret.[^DromundKaas-13]
 
 In [[44 ABY]],[^Companion-15] the Temple would once again be [[Duel on Dromund Kaas|visited]] by Jedi. [[Grand Master - Legends|Grand Master]] Luke Skywalker, [[Jedi Knight - Legends|Jedi Knights]] [[Jaina Solo Fel|Jaina Solo]] and [[Ben Skywalker]], and Sith apprentice [[Vestara Khai]] sought out the hiding place of the Force entity [[Abeloth]] and her members of the [[Lost Tribe of Sith]]. The group faced two of the Temple's Sith statues and were forced to overcome the influence of the Temple's dark nexus. There, the ten [[Sith Saber|Sith Sabers]] led by [[Gavar Khai]], Vestara's father, ambushed the four travelers, but the Jedi and their ally easily overpowered and slayed them with Khai defeating her father.[^Ascension-5]
 

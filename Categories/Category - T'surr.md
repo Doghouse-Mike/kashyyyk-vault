@@ -1,11 +1,17 @@
 ---
 title: "Category:T'surr"
+aliases:
+  - "Category:T'surr"
+source: "https://starwars.fandom.com/wiki/Category:T'surr"
+revision: 12001216
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# T'surr
+The following individuals belong to the T'surr species
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

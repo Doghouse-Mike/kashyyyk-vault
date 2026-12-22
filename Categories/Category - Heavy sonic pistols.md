@@ -1,11 +1,17 @@
 ---
 title: "Category:Heavy sonic pistols"
+aliases:
+  - "Category:Heavy sonic pistols"
+source: "https://starwars.fandom.com/wiki/Category:Heavy_sonic_pistols"
+revision: 6936381
+archived: 2026-12-21
+categories:
+  - "[[Category - Heavy pistols]]"
+  - "[[Category - Sonic pistols]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Heavy sonic pistols
+[[Heavy sonic blaster|Heavy sonic pistols]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

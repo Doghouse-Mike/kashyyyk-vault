@@ -3,8 +3,8 @@ title: "Dragonsnake Bog"
 aliases:
   - "Dragon snake bog"
 source: "https://starwars.fandom.com/wiki/Dragonsnake_Bog"
-revision: 15811838
-archived: 2026-12-02
+revision: 15891954
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dagobah locations]]"
@@ -24,9 +24,20 @@ tags:
 > | **General information** | |
 > | Location | [[Dagobah]][^JTS-1] |
 
-**Dragonsnake Bog** was a murky lagoon located on the [[Swamp|swamp]] [[Planet|planet]] of [[Dagobah]]. It was named after its most dangerous occupant, a giant [[Snake|snake]]-like beast called the [[Dragonsnake|dragonsnake]]. When the the [[Jedi Master]] [[Yoda]] decided to go on a self-imposed exile on Dagobah after the [[Proclamation of the New Order|establishment]] of the [[Galactic Empire]], he settled his [[Yoda's Hut|mud hut]] not far from Dragonsnake Bog.[^JTS-1]
+**Dragonsnake Bog** was a murky lagoon located on the [[Swamp|swamp]] [[Planet|planet]] of [[Dagobah]]. It was named after its most dangerous occupant, a giant [[Snake|snake]]-like beast called the [[Dragonsnake|dragonsnake]].[^JTS-1]
 
-[[Standard year|Years]] later, following the [[Battle of Hoth]], [[Luke Skywalker]] accidentally landed [[Red Five (T-65B X-wing starfighter)|his]] [[T-65B X-wing starfighter|X-wing]] [[Starfighter|starfighter]] in Dragonsnake Bog. Skywalker's [[Astromech droid|astromech droid]] [[R2-D2]] plunged into the [[Water|water]], and ran afoul of a [[Unidentified dragonsnake|hungry dragonsnake]] that resided in the lagoon. Finding R2-D2 inedible, the creature spat him out onto the muddy floor.[^ESB-2]
+## History
+
+![Luke Skywalker and R2-D2 after landing in the Dragonsnake Bog|250](https://static.wikia.nocookie.net/starwars/images/d/d9/Acme-WhatLiesBeneath.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Luke Skywalker and R2-D2 after landing in the Dragonsnake Bog
+
+Luke Skywalker and R2-D2 after landing in the Dragonsnake Bog
+
+When the the [[Jedi Master]] [[Yoda]] decided to go on a self-imposed [[Exile (punishment)|exile]] on [[Dagobah]] after the [[Proclamation of the New Order|establishment]] of the [[Galactic Empire]][^JTS-1] in [[19 BBY]],[^Timelines-2] he settled[^JTS-1] one of his [[Yoda's Hut|huts]][^FACPOV-3] not far from Dragonsnake Bog.[^JTS-1]
+
+[[Standard year|Years]] later, following the [[Battle of Hoth]] in [[3 ABY]],[^Timelines-2] the aspiring young [[Jedi]] [[Luke Skywalker]], who had been led to Dagobah by the [[Force spirit]] of Jedi Master [[Obi-Wan Kenobi]], accidentally landed [[Red Five (T-65B X-wing starfighter)|his]] [[T-65B X-wing starfighter|X-wing]] [[Starfighter|starfighter]] in Dragonsnake Bog. Skywalker's [[Astromech droid|astromech droid]] [[R2-D2]] plunged into the [[Water|water]], and ran afoul of a [[Unidentified dragonsnake|hungry dragonsnake]] that resided in the lagoon. Finding R2-D2 inedible, the creature spat him out onto the muddy floor. When the X-wing began to sink into the waters, it was lifted out by Yoda with [[Telekinesis|telekinesis]], a display of [[Force power]] Skywalker was unable to believe.[^ESB-4]
 
 ## Appearances
 
@@ -61,7 +72,13 @@ tags:
 ## Notes and references
 
 [^JTS-1]: [[Star Wars - Journey Through Space (2015)|*Star Wars: Journey Through Space*]]
-[^ESB-2]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
+[^Timelines-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^FACPOV-3]: "[[There is Another]]" — *[[From a Certain Point of View]]*
+[^ESB-4]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
+
+## External links
+
+- [What Lies Beneath](https://www.acmearchivesdirect.com/products/what-lies-beneath-peter-ferk) on [[Acme Archives Direct]]'s [official website](https://www.acmearchivesdirect.com) (**[backup link](https://web.archive.org/web/20261209045749/https://www.acmearchivesdirect.com/products/what-lies-beneath-peter-ferk)**)
 
 In other languages
 

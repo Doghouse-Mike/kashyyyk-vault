@@ -3,8 +3,8 @@ title: "HWK-290 light freighter/Legends"
 aliases:
   - "HWK-290 light freighter/Legends"
 source: "https://starwars.fandom.com/wiki/HWK-290_light_freighter/Legends"
-revision: 15770517
-archived: 2026-12-02
+revision: 15897106
+archived: 2026-12-21
 categories:
   - "[[Category - Hawk series freighter classes]]"
   - "[[Category - Legends articles]]"
@@ -17,7 +17,7 @@ model:
   - "[[Light freighter - Legends]]"
 manufacturer:
   - "[[Corellian Engineering Corporation - Legends]]"
-cost: "135,000 credits new, 55,000 credits used"
+cost: "135,000 credits new; 70,000 credits; 55,000 credits used"
 length: "29 meters"
 shielding:
   - "Equipped"
@@ -26,7 +26,7 @@ armament:
 crew: "1 pilot & 1 copilot"
 passengers: "6"
 cargo: "75 metric tons"
-consumables: "6 months"
+consumables: "3-6 months"
 roles:
   - "Freighter"
 continuity: "Legends"
@@ -47,26 +47,26 @@ tags:
 > | Line | [[Hawk series]][^DFS-2-1] |
 > | Model | [[Light freighter - Legends\|Light freighter]][^DFS-2-1] |
 > | Type | [[Transport - Legends\|Transport]][^DFS-2-1] |
-> | Cost | 135,000 [[Galactic Credit Standard - Legends\|credits]] new, 55,000 credits used[^TFUCG-2] |
+> | Cost | • 135,000 [[Galactic Credit Standard - Legends\|credits]] new<br>• 70,000 credits[^FDCR-2]<br>• 55,000 credits used[^TFUCG-3] |
 > | **Technical specifications** | |
 > | Length | 29 [[Meter - Legends\|meters]][^DFS-2-1] |
-> | Maneuverability rating | High[^TFUCG-2] |
+> | Maneuverability rating | High[^TFUCG-3] |
 > | Hyperdrive system | Class 2.0[^DFS-2-1] |
 > | Shielding | Equipped[^DFS-2-1] |
-> | Navigation system | Equipped[^TFUCG-2] |
-> | Armament | None (Stock)[^TFUCG-2] |
+> | Navigation system | Equipped[^TFUCG-3] |
+> | Armament | None (Stock)[^TFUCG-3] |
 > | Crew | 1 [[Pilot - Legends\|pilot]] & 1 copilot[^DFS-2-1] |
 > | Minimum crew | 1[^DFS-2-1] |
 > | Passengers | 6[^DFS-2-1] |
-> | Cargo capacity | 75 [[Metric ton - Legends\|metric tons]][^Wizards-TFU-Errata-3] |
-> | Consumables | 6 [[Standard month - Legends\|months]][^TFUCG-2] |
+> | Cargo capacity | 75 [[Metric ton - Legends\|metric tons]][^Wizards-TFU-Errata-4] |
+> | Consumables | 3[^FDCR-2]-6 [[Standard month - Legends\|months]][^TFUCG-3] |
 > | **Usage** | |
-> | Availability | Licensed[^TFUCG-2] |
+> | Availability | Licensed[^TFUCG-3] |
 > | Role(s) | [[Freighter - Legends\|Freighter]][^DFS-2-1] |
 > | Year introduced | c, [[9 BBY - Legends\|9 BBY]][^DFS-2-1] |
-> | Affiliation | • [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^DFSftE-4]<br>• [[Smuggler - Legends\|Smugglers]][^FFGXW-5] |
+> | Affiliation | • [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^DFSftE-5]<br>• [[Smuggler - Legends\|Smugglers]][^FFGXW-6] |
 
-The **HWK-290** was a light freighter manufactured by the [[Corellian Engineering Corporation - Legends|Corellian Engineering Corporation]] in an effort to break into a new market for fast, small cargo ships. The production lasted from the decades leading up to the [[Battle of Naboo - Legends|Battle of Naboo]] until being discontinued during the [[Clone Wars - Legends|Clone Wars]].
+The **HWK-290** was a [[Light freighter - Legends|light freighter]] manufactured by the [[Corellian Engineering Corporation - Legends|Corellian Engineering Corporation]] as its first venture into the "executive light freighter" market, aimed at wealthy clients rather than ordinary traders. The production lasted from the decades leading up to the [[Battle of Naboo - Legends|Battle of Naboo]] until being discontinued during the [[Clone Wars - Legends|Clone Wars]].
 
 ## Characteristics
 
@@ -74,11 +74,13 @@ The **HWK-290** was a light freighter manufactured by the [[Corellian Engineerin
 
 The *Moldy Crow*
 
-Measuring twenty-nine [[Meter - Legends|meters]] in length, the HWK-290 resembled the head of a large raptor, and required a pilot and co-pilot to operate. The [[Freighter - Legends|freighter]] could accommodate up to six passengers and 150 tons of cargo. The ships were produced without armament; they used speed and maneuverability to escape most situations.
+Measuring twenty-nine [[Meter - Legends|meters]] in length, the HWK-290 resembled the head of a large raptor, and required a [[Pilot - Legends|pilot]] and co-pilot to operate. The [[Freighter - Legends|freighter]] could accommodate up to six passengers and 150 tons of cargo. The ships were produced without armament; they used speed and maneuverability to escape most situations. Its viewports were deeply tinted, and it carried only light [[Armor - Legends|armor]].[^FDCR-2]
 
 ## History
 
-It was mainly used for delivering small but critical shipment between [[Asteroid - Legends|asteroid]] [[Mining - Legends|mines]] and orbital [[Space station - Legends|stations]].[^JK-6]
+It was mainly used for delivering small but critical shipment between [[Asteroid - Legends|asteroid]] [[Mining - Legends|mines]] and orbital [[Space station - Legends|stations]].[^JK-7]
+
+Marketed to corporations, shipping conglomerates and planetary governments, the HWK-290 was well regarded for its performance and simple handling. It sold modestly, however, and never rivaled the more popular [[YT-series - Legends|YT-series]]. Like most CEC designs it was highly modular, so many surviving Hawks were heavily customized. The line was withdrawn during the Clone Wars, when CEC reassigned its factories to military production.[^FDCR-2]
 
 The most famous of the series was the *[[Moldy Crow - Legends|Moldy Crow]]*, a heavily modified HWK-290 freighter used by [[Jan Ors]] and [[Kyle Katarn]], the specific unit of which was manufactured in [[9 BBY - Legends|9 BBY]].[^DFS-2-1]
 
@@ -153,11 +155,12 @@ The most famous of the series was the *[[Moldy Crow - Legends|Moldy Crow]]*, a h
 ## Notes and references
 
 [^DFS-2-1]: [[The Dark Forces Saga]]: [Part 2: Unsung Heroes of the Light](https://web.archive.org/web/20100130004449/http://www.wizards.com/default.asp?x=starwars/article/sw20050407b) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050407b) is defunct)
-[^TFUCG-2]: *[[The Force Unleashed Campaign Guide]]*
-[^Wizards-TFU-Errata-3]: [Star Wars Roleplaying Game: The Force Unleashed – Errata and Official Clarifications](https://web.archive.org/web/20090219182826/http://www.wizards.com/default.asp?x=starwars/article/TFUerrata) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/TFUerrata) is defunct)
-[^DFSftE-4]: *[[Dark Forces - Soldier for the Empire|Dark Forces: Soldier for the Empire]]*
-[^FFGXW-5]: *[[Star Wars - X-Wing Miniatures Game|Star Wars: X-Wing Miniatures Game]]* — [[Most Wanted Expansion Pack]] Card: [Spice Runner — HWK-290](https://xwing-miniatures.fandom.com/wiki/Spice_Runner)
-[^JK-6]: *[[Dark Forces - Jedi Knight (2)|Dark Forces: Jedi Knight]]*
+[^FDCR-2]: [[Star Wars - Force and Destiny Core Rulebook|Star Wars: Force and Destiny Core Rulebook]]
+[^TFUCG-3]: *[[The Force Unleashed Campaign Guide]]*
+[^Wizards-TFU-Errata-4]: [Star Wars Roleplaying Game: The Force Unleashed – Errata and Official Clarifications](https://web.archive.org/web/20090219182826/http://www.wizards.com/default.asp?x=starwars/article/TFUerrata) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/TFUerrata) is defunct)
+[^DFSftE-5]: *[[Dark Forces - Soldier for the Empire|Dark Forces: Soldier for the Empire]]*
+[^FFGXW-6]: *[[Star Wars - X-Wing Miniatures Game|Star Wars: X-Wing Miniatures Game]]* — [[Most Wanted Expansion Pack]] Card: [Spice Runner — HWK-290](https://xwing-miniatures.fandom.com/wiki/Spice_Runner)
+[^JK-7]: *[[Dark Forces - Jedi Knight (2)|Dark Forces: Jedi Knight]]*
 
 In other languages
 
@@ -166,4 +169,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/HWK-290)
 
 - Related categories:
-- HWK-290 light freighters
+- [[Category - HWK-290 light freighters|HWK-290 light freighters]]

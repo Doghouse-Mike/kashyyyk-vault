@@ -1,11 +1,20 @@
 ---
 title: "Category:J-3DI's lightsaber hilts"
+aliases:
+  - "Category:J-3DI's lightsaber hilts"
+source: "https://starwars.fandom.com/wiki/Category:J-3DI's_lightsaber_hilts"
+revision: 15439668
+archived: 2026-12-22
+categories:
+  - "[[Category - Blue lightsabers]]"
+  - "[[Category - Hunters of the Outer Rim weapons]]"
+  - "[[Category - Lightsaber hilts]]"
+kind: "Weapons"
+weapon_class: "Lightsabers"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# J-3DI's lightsaber hilts
+This category is for [[Lightsaber|lightsaber]] [[Lightsaber hilt|hilts]] owned by the custom [[Droid|droid]] [[Hunter (Grand Arena)|Hunter]] [[J-3DI]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

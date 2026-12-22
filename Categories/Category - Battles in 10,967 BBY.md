@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 10,967 BBY"
+aliases:
+  - "Category:Battles in 10,967 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_10,967_BBY"
+revision: 15363087
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 10,967 BBY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 10,967 BBY
+Battles in 10,967 BBY‏‎
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 44 ABY"
+aliases:
+  - "Category:Battles in 44 ABY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_44_ABY"
+revision: 13925354
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 44 ABY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 44 ABY
+Battles in 44 ABY‏‎
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

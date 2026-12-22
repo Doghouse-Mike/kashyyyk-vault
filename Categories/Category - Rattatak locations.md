@@ -1,11 +1,22 @@
 ---
 title: "Category:Rattatak locations"
+aliases:
+  - "Category:Rattatak locations"
+source: "https://starwars.fandom.com/wiki/Category:Rattatak_locations"
+revision: 14928195
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Trilon sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Rattatak - Legends|Rattatak]].
 
-# Rattatak locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Rattatak)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

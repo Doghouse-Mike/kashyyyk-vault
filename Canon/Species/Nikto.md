@@ -3,8 +3,8 @@ title: "Nikto"
 aliases:
   - "Niktos"
 source: "https://starwars.fandom.com/wiki/Nikto"
-revision: 15742787
-archived: 2026-12-02
+revision: 15897091
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hutt Space sentient species]]"
@@ -120,6 +120,9 @@ During the cat-and-mouse chase of the next months, the Colossus happened upon an
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[The Coruscant Rescue]]" — [[LEGO Star Wars 119|*LEGO Star Wars* 119]]
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Bounty on Boba]]" — [[LEGO Star Wars 142|*LEGO Star Wars* 142]]
 
 ## Sources
 
@@ -160,5 +163,5 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Nikto)
 
 - Related categories:
-- Nikto
-- Nikto subspecies
+- [[Category - Nikto|Nikto]]
+- [[Category - Nikto subspecies|Nikto subspecies]]

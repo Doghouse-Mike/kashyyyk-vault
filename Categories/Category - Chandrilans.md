@@ -1,11 +1,26 @@
 ---
 title: "Category:Chandrilans"
+aliases:
+  - "Category:Chandrilans"
+source: "https://starwars.fandom.com/wiki/Category:Chandrilans"
+revision: 15568263
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture of Chandrila]]"
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+People from, or who lived on, [[Chandrila - Legends|Chandrila]].
 
-# Chandrilans
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Chandrilaner)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Chandrilanos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A9%E1%83%90%E1%83%9C%E1%83%93%E1%83%A0%E1%83%98%E1%83%9A%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%89%E3%83%AA%E3%83%A9%E3%83%B3)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Chandrilanos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

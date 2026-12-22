@@ -3,8 +3,8 @@ title: "WESTAR-27"
 aliases:
   - "WESTAR-28"
 source: "https://starwars.fandom.com/wiki/WESTAR-27"
-revision: 15739194
-archived: 2026-12-03
+revision: 15890710
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster weaponry]]"
   - "[[Category - Canon articles]]"
@@ -26,7 +26,7 @@ tags:
 > | Model | WESTAR-27 |
 > | Type | [[Blaster]][^TrialsOfTheJedi-2] |
 
-The **WESTAR-27** was a [[Blaster|blaster]][^TrialsOfTheJedi-2] produced by [[Concordian Crescent Technologies]][^USW-1] that was in use during the [[High Republic Era]]. One WESTAR-27 was owned by [[Republic Defense Coalition]] [[Soldier|soldier]] [[Joss Adren]], who meticulously maintained it. It was the only blaster Adren owned, and he used it during the [[Battle of Eriadu]][^TrialsOfTheJedi-2] in [[228 BBY]].[^TrialsDate-3] When Adren's apartment was destroyed during the battle, he resolved to use his WESTAR-27 to fire at whatever [[Starship|starship]] had been responsible for—as far as he was aware—[[Death|killing]] his family. However, he had been aiming it at his own ship—the *[[Aurora III]]*—which was being piloted by his [[Marriage|wife]] [[Pikka Adren]], who had survived.[^TrialsOfTheJedi-2]
+The **WESTAR-27** was a [[Blaster pistol|blaster pistol]][^TrialsOfTheJedi-2] produced by [[Concordian Crescent Technologies]][^USW-1] that was in use during the [[High Republic Era]]. One WESTAR-27 was owned by [[Republic Defense Coalition]] [[Soldier|soldier]] [[Joss Adren]], who meticulously maintained it. It was the only blaster Adren owned, and he used it during the [[Battle of Eriadu]][^TrialsOfTheJedi-2] in [[228 BBY]].[^TrialsDate-3] When Adren's apartment was destroyed during the battle, he resolved to use his WESTAR-27 to fire at whatever [[Starship|starship]] had been responsible for—as far as he was aware—[[Death|killing]] his family. However, he had been aiming it at his own ship—the *[[Aurora III]]*—which was being piloted by his [[Marriage|wife]] [[Pikka Adren]], who had survived.[^TrialsOfTheJedi-2]
 
 ## Behind the scenes
 

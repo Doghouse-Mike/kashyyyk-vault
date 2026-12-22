@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Thrawn campaign"
+aliases:
+  - "Category:Battles of the Thrawn campaign"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Thrawn_campaign"
+revision: 12001076
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Thrawn campaign
+This category is for battles of the [[Thrawn campaign]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

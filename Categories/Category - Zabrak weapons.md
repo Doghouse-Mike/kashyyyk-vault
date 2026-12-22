@@ -1,11 +1,19 @@
 ---
 title: "Category:Zabrak weapons"
+aliases:
+  - "Category:Zabrak weapons"
+source: "https://starwars.fandom.com/wiki/Category:Zabrak_weapons"
+revision: 12213106
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture-specific weapons]]"
+  - "[[Category - Zabrak culture]]"
+kind: "Weapons"
+weapon_class: "Other"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zabrak weapons
+This category is for weapons used almost exclusively by [[Zabrak - Legends|Zabraks]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

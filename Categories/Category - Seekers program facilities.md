@@ -1,11 +1,17 @@
 ---
 title: "Category:Seekers program facilities"
+aliases:
+  - "Category:Seekers program facilities"
+source: "https://starwars.fandom.com/wiki/Category:Seekers_program_facilities"
+revision: 11722732
+archived: 2026-12-22
+categories:
+  - "[[Category - Chiss Ascendancy locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Seekers program facilities
+This category is for [[Seekers program]] facilities.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

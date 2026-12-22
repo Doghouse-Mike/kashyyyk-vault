@@ -1,11 +1,19 @@
 ---
 title: "Category:Acids"
+aliases:
+  - "Category:Acids"
+source: "https://starwars.fandom.com/wiki/Category:Acids"
+revision: 15632364
+archived: 2026-12-21
+categories:
+  - "[[Category - Substances]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Acids
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9F%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Tatoo system quadrants"
+aliases:
+  - "Category:Tatoo system quadrants"
+source: "https://starwars.fandom.com/wiki/Category:Tatoo_system_quadrants"
+revision: 14852094
+archived: 2026-12-22
+categories:
+  - "[[Category - Outer Rim Territories quadrants]]"
+  - "[[Category - Tatoo system locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tatoo system quadrants
+This category is for quadrants of [[Realspace - Legends|space]] in the [[Tatoo system - Legends|Tatoo system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

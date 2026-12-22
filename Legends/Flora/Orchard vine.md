@@ -1,8 +1,8 @@
 ---
 title: "Orchard vine"
 source: "https://starwars.fandom.com/wiki/Orchard_vine"
-revision: 15784834
-archived: 2026-12-02
+revision: 15899354
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Plants of the Outer Rim Territories]]"
@@ -39,12 +39,20 @@ During the reign of the [[Galactic Empire - Legends|Galactic Empire]] these plan
 
 ## Behind the scenes
 
-Orchard vine was featured in [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]], a [[Star Wars comic books|comic book]] written by [[John Ostrander]] and illustrated by [[Stéphane Roux]]. The name of this plant sounds very similar to the [[D'ian orchid vine|orchid vine]] mentioned in earlier book sources. However, despite the possibility of a typo in the comic, the two plants have completely different appearances and share nothing in common — except perhaps their similar-sounding names.
+Orchard vine was featured in [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]], a [[Star Wars comic books|comic book]] written by [[John Ostrander]] and illustrated by [[Stéphane Roux]].[^AotE-1] The name of this plant sounds very similar to the [[D'ian orchid vine|orchid vine]] mentioned in earlier book sources.[^SR-2][^GSWU-3] However, despite the possibility of a typo in the comic, the two plants have completely different appearances and share nothing in common — except perhaps their similar-sounding names.
 
 ## Appearances
 
 - [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]] (First appearance)
 
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]] (Picture only)
+
 ## Notes and references
 
 [^AotE-1]: [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]]
+[^SR-2]: *[[Han Solo's Revenge]]*
+[^GSWU-3]: *[[A Guide to the Star Wars Universe]]*

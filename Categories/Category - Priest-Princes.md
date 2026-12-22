@@ -1,11 +1,22 @@
 ---
 title: "Category:Priest-Princes"
+aliases:
+  - "Category:Priest-Princes"
+source: "https://starwars.fandom.com/wiki/Category:Priest-Princes"
+revision: 12277234
+archived: 2026-12-22
+categories:
+  - "[[Category - Planetary leaders]]"
+  - "[[Category - Religious workers]]"
+  - "[[Category - Royalty]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the [[Priest-Prince|Priest-Princes]] of [[Monor II]].
 
-# Priest-Princes
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Rahip-Prensler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

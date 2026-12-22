@@ -1,11 +1,17 @@
 ---
 title: "Category:Droids of the Galactic Republic"
+aliases:
+  - "Category:Droids of the Galactic Republic"
+source: "https://starwars.fandom.com/wiki/Category:Droids_of_the_Galactic_Republic"
+revision: 14124470
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by affiliation]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droids of the Galactic Republic
+Droids used in an official capacity by the [[Galactic Republic]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

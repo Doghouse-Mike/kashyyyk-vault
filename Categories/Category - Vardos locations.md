@@ -1,11 +1,22 @@
 ---
 title: "Category:Vardos locations"
+aliases:
+  - "Category:Vardos locations"
+source: "https://starwars.fandom.com/wiki/Category:Vardos_locations"
+revision: 14928386
+archived: 2026-12-22
+categories:
+  - "[[Category - Jinata system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Planet|planet]] [[Vardos]].
 
-# Vardos locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Vardos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

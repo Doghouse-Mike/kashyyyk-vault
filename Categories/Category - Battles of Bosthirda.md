@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Bosthirda"
+aliases:
+  - "Category:Battles of Bosthirda"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Bosthirda"
+revision: 11607746
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Sith Worlds]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Bosthirda
+Battles, missions, conflicts, etc. on or around [[Bosthirda - Legends|Bosthirda]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "YT-1000 light freighter"
 aliases:
   - "YT-1000 freighter"
 source: "https://starwars.fandom.com/wiki/YT-1000_light_freighter"
-revision: 15725392
-archived: 2026-12-03
+revision: 15905053
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - YT-series freighter classes]]"
@@ -131,9 +131,9 @@ The YT-1000 freighter was first introduced in the [[Canon|canon]] continuity in 
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Cargo_YT-1000)
-- [日本語](https://starwars.fandom.com/ja/wiki/YT-1000%E8%BC%B8%E9%80%81%E8%88%B9)
+- [日本語](https://starwars.fandom.com/ja/wiki/YT-1000%E8%BB%BD%E8%B2%A8%E7%89%A9%E8%88%B9)
 - [polski](https://www.ossus.pl/biblioteka/Frachtowiec_YT-1000)
 - [português](https://starwars.fandom.com/pt/wiki/Cargueiro_YT-1000)
 
 - Related categories:
-- YT-1000 light freighters
+- [[Category - YT-1000 light freighters|YT-1000 light freighters]]

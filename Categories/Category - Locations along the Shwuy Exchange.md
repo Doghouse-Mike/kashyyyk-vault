@@ -1,18 +1,29 @@
 ---
 title: "Category:Locations along the Shwuy Exchange"
+aliases:
+  - "Category:Locations along the Shwuy Exchange"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Shwuy_Exchange"
+revision: 15109749
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Shwuy Exchange]].
 
-# Locations along the Shwuy Exchange
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%95%E1%83%A3%E1%83%98%E1%83%A1_%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%9C%E1%83%90%E1%83%AA%E1%83%95%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (23)
+## Pages in this category (24)
 
 - [[Caraad]]
 - [[Caraad system]]
+- [[Category - Thrinittik system locations|Category:Thrinittik system locations]]
 - [[Dankayo system - Legends|Dankayo system/Legends]]
 - [[Dankayo - Legends|Dankayo/Legends]]
 - [[Mefti]]

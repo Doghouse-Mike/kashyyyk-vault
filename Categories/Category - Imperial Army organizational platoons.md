@@ -1,11 +1,18 @@
 ---
 title: "Category:Imperial Army organizational platoons"
+aliases:
+  - "Category:Imperial Army organizational platoons"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Army_organizational_platoons"
+revision: 11595500
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Army platoons]]"
+  - "[[Category - Organizational military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Army organizational platoons
+This category is for the types of [[Platoon|platoons]] within the [[Galactic Empire]]'s [[Imperial Army]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "TIE Punisher Expansion Pack"
 source: "https://starwars.fandom.com/wiki/TIE_Punisher_Expansion_Pack"
-revision: 14748299
-archived: 2026-12-03
+revision: 15888685
+archived: 2026-12-21
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Legends media]]"
@@ -94,4 +94,5 @@ Froz served as the background of the expansion packaging.
 
 In other languages
 
+- [Deutsch](https://www.jedipedia.net/wiki/TIE-Vergelter_Erweiterung-Pack)
 - [polski](https://www.ossus.pl/biblioteka/X-Wing:_TIE_Punisher)

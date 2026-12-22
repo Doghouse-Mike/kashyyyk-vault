@@ -1,15 +1,24 @@
 ---
 title: "Category:Publications and journals"
+aliases:
+  - "Category:Publications and journals"
+source: "https://starwars.fandom.com/wiki/Category:Publications_and_journals"
+revision: 11975992
+archived: 2026-12-22
+categories:
+  - "[[Category - Documents]]"
+  - "[[Category - Media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Publications and journals
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%9F%E1%83%A3%E1%83%A0%E1%83%9C%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (88)
+## Pages in this category (91)
 
 - [[Antares Monthly Herald]]
 - [[Assassins of the Republic - Who Were They_|Assassins of the Republic: Who Were They?]]
@@ -21,6 +30,9 @@ tags:
 - [[Battlefield Beasts - The Largest Machines of War|Battlefield Beasts: The Largest Machines of War]]
 - [[Beings Holozine]]
 - [[Byblos Journal of Historical Science]]
+- [[Category - Financial publications|Category:Financial publications]]
+- [[Category - News publications|Category:News publications]]
+- [[Category - Scientific and medical publications|Category:Scientific and medical publications]]
 - [[Classic Podracer]]
 - [[Contemporary Galactic Architecture]]
 - [[Corellian Heroes]]

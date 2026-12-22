@@ -1,11 +1,21 @@
 ---
 title: "Category:Moldwarps"
+aliases:
+  - "Category:Moldwarps"
+source: "https://starwars.fandom.com/wiki/Category:Moldwarps"
+revision: 13561463
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Moldwarp]] [[Species|species]].
 
-# Moldwarps
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Moldwarps)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

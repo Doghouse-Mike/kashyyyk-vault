@@ -5,8 +5,8 @@ aliases:
   - "Prince Xizor"
   - "Xizor Sizhran"
 source: "https://starwars.fandom.com/wiki/Xizor/Legends"
-revision: 15885113
-archived: 2026-12-03
+revision: 15905659
+archived: 2026-12-21
 categories:
   - "[[Category - Black Sun members]]"
   - "[[Category - Business owners and executives]]"
@@ -59,7 +59,7 @@ tags:
 > ―Xizor
 >
 
-**Xizor** (pronounced /[shē'zōr](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Falleen - Legends|Falleen]] [[Dark Prince|Prince]] of [[House Sizhran]] and the [[Underlord]] of the powerful criminal syndicate [[Black Sun - Legends|Black Sun]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. He was a ruthless competitor and charismatic public figure in high society with his headquarters in the city planet [[Coruscant - Legends|Coruscant]]. Close to the [[Imperial Palace - Legends|Imperial Palace]], but less splendid, was [[Xizor's Palace]], his home outside [[Falleen (planet) - Legends|Falleen]] and a testimony of his status.
+**Xizor** was a [[Falleen - Legends|Falleen]] [[Dark Prince|Prince]] of [[House Sizhran]] and the [[Underlord]] of the powerful criminal syndicate [[Black Sun - Legends|Black Sun]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. He was a ruthless competitor and charismatic public figure in high society with his headquarters in the city planet [[Coruscant - Legends|Coruscant]]. Close to the [[Imperial Palace - Legends|Imperial Palace]], but less splendid, was [[Xizor's Palace]], his home outside [[Falleen (planet) - Legends|Falleen]] and a testimony of his status.
 
 In the aftermath of the [[Battle of Hoth - Legends|Battle of Hoth]], Prince Xizor was considered one of the most influential beings in [[The galaxy - Legends|the galaxy]] due to his exceptional wealth and influence through his criminal activities. Xizor maintained an amenable business relationship with the [[Galactic Empire - Legends|Galactic Empire]], as well as other notable syndicates such as the [[Hutt Cartel - Legends|Hutt Cartel]] led by the notorious [[Jabba Desilijic Tiure - Legends|Jabba the Hutt]]. During this time Xizor also developed a bitter rivalry with [[Anakin Skywalker - Legends|Darth Vader]] within the shadows of the Empire, seeking to win [[Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] favor over his [[Sith apprentice - Legends|apprentice]] by murdering [[Luke Skywalker - Legends|Luke Skywalker]]. His fixation on undermining Vader would be his undoing however, as an [[Destruction of Xizor's Palace|infiltration]] of Xizor's palace on Imperial Center by [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia Organa]] and subsequent [[Battle over Coruscant|battle]] by his [[Falleen's Fist|private skyhook]] in orbit led to the Dark Prince's demise at the command of Vader.
 
@@ -77,12 +77,12 @@ Xizor was born the scion of [[House Sizhran]][^Evasive-Action-Prey-6] on [[Falle
 
 As head of Xizor Transport Systems, Xizor led the manufacturing of a number of [[Starship - Legends|starships]] created for large-scale transport and trading operations which were most famously used during the [[Galactic Civil War - Legends|Galactic Civil War]]. It was this shipping organization that built on top of his vast personal wealth, most of which had originated from House Sizhran. Already a trillionaire during the last years of the [[Galactic Republic - Legends|Galactic Republic]], Prince Xizor's extravagant tastes were evident from an early age. Despite his opulent lifestyle, Xizor remained a shrewd businessman, expanding his influence through ruthless maneuver. He made his presence known on [[Coruscant - Legends|Coruscant]] by erecting an enormous [[Xizor's Palace|palace]] in the heart of the cityscape, east of the [[Imperial Palace - Legends|Presidential Palace]]. The massive undertaking required the former [[Farfalla skyscraper]] be razed to its sub foundations.
 
-![Xizor formd a close friendship with Palpatine when the Empire started.|250](https://static.wikia.nocookie.net/starwars/images/d/d8/Emperor_Sidious.png/revision/latest/scale-to-width-down/800)
+![Xizor formed a close friendship with Palpatine when the Empire started.|250](https://static.wikia.nocookie.net/starwars/images/d/d8/Emperor_Sidious.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Xizor formd a close friendship with Palpatine when the Empire started.
+> Xizor formed a close friendship with Palpatine when the Empire started.
 
-Xizor formd a close friendship with Palpatine when the Empire started.
+Xizor formed a close friendship with Palpatine when the Empire started.
 
 During the advancement of his main enterprise, Prince Xizor very deliberately encountered the [[Black Sun - Legends|Black Sun]] criminal syndicate. The Falleen had already climbed up the ranks of the organization by the time of the [[Clone Wars - Legends|Clone Wars]], leveraging his cunning and powerful connections to navigate the turbulent landscape criminal underworld of the galaxy. During the war, the syndicate neared the brink of collapse due to a [[Bota - Legends|bota]] regulation deal with the [[Hutt - Legends|Hutts]] falling apart.[^MF-8] He patiently waited out the galactic conflict, biding his time for the opportune moment to assert his power. When the war concluded in [[19 BBY - Legends|19 BBY]], Prince Xizor quickly began to develop a close relationship with the newly proclaimed [[Galactic Emperor - Legends|Galactic Emperor]], [[Palpatine - Legends|Palpatine]].
 

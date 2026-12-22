@@ -1,8 +1,8 @@
 ---
 title: "Richard Devon"
 source: "https://starwars.fandom.com/wiki/Richard_Devon"
-revision: 15877747
-archived: 2026-12-03
+revision: 15903920
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Ewoks voice actors]]"
 kind: "People"
@@ -27,7 +27,7 @@ tags:
 
 ## Notes and references
 
-[^TVCS-307-1]: Erickson, Hal. *Television Cartoon Shows: An Illustrated Encyclopedia, 1949–2003*. 2nd ed. Vol. I: The Shows A–L. 2 vols. Jefferson, North Carolina: McFarland & Co., Inc., Publishers, 2005, p. 307
+[^TVCS-307-1]: Erickson, Hal. *Television Cartoon Shows: An Illustrated Encyclopedia, 1949–2003*, 2nd ed., Vol. I: The Shows A–L, McFarland & Co., Inc., Publishers, 2005, p. 307.
 
 ## External links
 

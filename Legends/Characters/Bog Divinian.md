@@ -1,8 +1,8 @@
 ---
 title: "Bog Divinian"
 source: "https://starwars.fandom.com/wiki/Bog_Divinian"
-revision: 15759301
-archived: 2026-12-02
+revision: 15890408
+archived: 2026-12-21
 categories:
   - "[[Category - Bureaucrats of the Galactic Empire]]"
   - "[[Category - Commerce Guild members]]"
@@ -48,7 +48,7 @@ While it was noted that Bog disapproved of [[Podracing - Legends|podracing]], th
 
 ### Anti-Jedi Senator
 
-Divinian, caught now in the web of prejudice and political corruption, later joined [[Sano Sauro]]'s [[Anti-Jedi sentiment - Legends|anti-Jedi]] faction in denouncing the Jedi, debating heatedly with [[Bail Prestor Organa - Legends|Bail Organa]] over Senate support of the Jedi in the [[Senate Hearing Chamber]]. However, his proposals lost all support when the Jedi stopped [[Granta Omega]]'s vicious [[Attack on the Senate Building|attempt]] to murder [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] and *thousands* of Senators with their top advisors in the [[Grand Convocation Chamber|Senate Rotunda]] itself.[^Jedi-Quest-The-False-Peace-3]
+Divinian, caught now in the web of prejudice and political corruption, later joined [[Sano Sauro]]'s [[Anti-Jedi sentiment - Legends|anti-Jedi]] faction in denouncing the Jedi, debating heatedly with [[Bail Prestor Organa - Legends|Bail Organa]] over Senate support of the Jedi in the [[Senate Hearing Chamber]]. However, his proposals lost all support when the Jedi stopped [[Granta Omega]]'s vicious [[Attack on the Senate Building|attempt]] to murder [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] and thousands of Senators with their top advisors in the [[Grand Convocation Chamber|Senate Rotunda]] itself.[^Jedi-Quest-The-False-Peace-3]
 
 At some point in the [[Clone Wars - Legends|Clone Wars]], Divinian had sided with the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]].[^Guide-to-Characters-5] What his position of power was during that time is unknown.
 

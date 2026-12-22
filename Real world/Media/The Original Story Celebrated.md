@@ -1,8 +1,8 @@
 ---
 title: "The Original Story Celebrated"
 source: "https://starwars.fandom.com/wiki/The_Original_Story_Celebrated"
-revision: 15881968
-archived: 2026-12-03
+revision: 15890151
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - YouTube series]]"
@@ -58,6 +58,7 @@ tags:
 | ![Cuddly Crochet Ewoks|200](https://static.wikia.nocookie.net/starwars/images/f/ff/Cuddly_Crochet_Ewoks.jpg/revision/latest/scale-to-width-down/800) | 25 | Cuddly Crochet Ewoks Are Too Cute[^Cuddly-Crotchet-Ewoks-Are-Too-Cute-28] | [[October 8]], 2026 |
 | ![BOBF Toy Ride|200](https://static.wikia.nocookie.net/starwars/images/1/1b/BOBF_Toy_Ride.jpg/revision/latest/scale-to-width-down/800) | 26 | "The Book of Boba Fett: Toy Ride"[^Toy-Ride-29] | [[October 29]], 2026 |
 | ![Mando Roadtrip|200](https://static.wikia.nocookie.net/starwars/images/a/a3/Mando_Roadtrip.jpg/revision/latest/scale-to-width-down/800) | 27 | "The Mandalorian: Mando Roadtrip"[^Mando-Roadtrip-30] | [[November 27]], 2026 |
+| ![Gingerbread Trench Run 360|200](https://static.wikia.nocookie.net/starwars/images/6/6a/Gingerbread_Trench_Run_360.jpg/revision/latest/scale-to-width-down/800) | 28 | "Star Wars: Gingerbread Trench Run 360"[^Gingerbread-Trench-Run-360-31] | [[December 3]], 2026 |
 
 ## Behind the scenes videos
 
@@ -66,9 +67,9 @@ tags:
 | ![BTS Knot a Toy|200](https://static.wikia.nocookie.net/starwars/images/a/ab/BTS_Knot_a_Toy.jpg/revision/latest/scale-to-width-down/800) | 1 | "Behind-The-Scenes Celebration of The Mandalorian: Knot a Toy"[^BTS-Knot-a-Toy-2] | [[January 29]], 2026 |
 | ![BTS Knot That One|200](https://static.wikia.nocookie.net/starwars/images/a/a7/BTS_Knot_That_One.jpg/revision/latest/scale-to-width-down/800) | 2 | "Behind-The-Scenes Celebration of The Mandalorian: Knot That One"[^BTS-Knot-That-One-3] | [[February 5]], 2026 |
 | ![BTS Celebration of Star Wars Minis|200](https://static.wikia.nocookie.net/starwars/images/a/a0/BTS_Celebration_of_Star_Wars_Minis.jpg/revision/latest/scale-to-width-down/800) | 3 | "Behind-The-Scenes Celebration of Star Wars Minis"[^BTS-Apr-14-2026-4] | [[April 14]], 2026 |
-| ![BTS Celebration of Designing a Crochet Star Wars Galaxy|200](https://static.wikia.nocookie.net/starwars/images/1/1d/BTS_Celebration_of_Designing_a_Crochet_Star_Wars_Galaxy.jpg/revision/latest/scale-to-width-down/800) | 4 | "Behind-The-Scenes Celebration of Designing a Crochet Star Wars Galaxy"[^BTS-Aug-13-2026-31] | [[August 13]], 2026 |
-| ![Disney Gallery The Mandalorian BTS|200](https://static.wikia.nocookie.net/starwars/images/9/97/Disney_Gallery_The_Mandalorian_BTS.jpg/revision/latest/scale-to-width-down/800) | 5 | "Disney Gallery: Star Wars: The Mandalorian - Behind the Seams"[^Mandalorian-BTS-32] | [[September 25]], 2026 |
-| ![BTS Sights and Sounds of Crochet Galaxy|200](https://static.wikia.nocookie.net/starwars/images/5/51/BTS_Sights_and_Sounds_of_Crochet_Galaxy.jpg/revision/latest/scale-to-width-down/800) | 6 | "Behind-the-Scenes Celebration of the Sights and Sounds of a Crochet Galaxy"[^Sights-and-Sounds-BTS-33] | [[October 16]], 2026 |
+| ![BTS Celebration of Designing a Crochet Star Wars Galaxy|200](https://static.wikia.nocookie.net/starwars/images/1/1d/BTS_Celebration_of_Designing_a_Crochet_Star_Wars_Galaxy.jpg/revision/latest/scale-to-width-down/800) | 4 | "Behind-The-Scenes Celebration of Designing a Crochet Star Wars Galaxy"[^BTS-Aug-13-2026-32] | [[August 13]], 2026 |
+| ![Disney Gallery The Mandalorian BTS|200](https://static.wikia.nocookie.net/starwars/images/9/97/Disney_Gallery_The_Mandalorian_BTS.jpg/revision/latest/scale-to-width-down/800) | 5 | "Disney Gallery: Star Wars: The Mandalorian - Behind the Seams"[^Mandalorian-BTS-33] | [[September 25]], 2026 |
+| ![BTS Sights and Sounds of Crochet Galaxy|200](https://static.wikia.nocookie.net/starwars/images/5/51/BTS_Sights_and_Sounds_of_Crochet_Galaxy.jpg/revision/latest/scale-to-width-down/800) | 6 | "Behind-the-Scenes Celebration of the Sights and Sounds of a Crochet Galaxy"[^Sights-and-Sounds-BTS-34] | [[October 16]], 2026 |
 
 ## Notes and references
 
@@ -102,9 +103,10 @@ tags:
 [^Cuddly-Crotchet-Ewoks-Are-Too-Cute-28]: [Cuddly Crochet Ewoks Are Too Cute | ‪@StarWarsKids‬](https://www.youtube.com/watch?v=Juj_VTzGgWc) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids) ([backup link](https://web.archive.org/web/20261007131008/https://www.youtube.com/watch?v=Juj_VTzGgWc))
 [^Toy-Ride-29]: [The Original Story Celebrated | The Book of Boba Fett: Toy Ride](https://www.youtube.com/watch?v=xddFXo7so74) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20261028130913/https://www.youtube.com/watch?v=xddFXo7so74))
 [^Mando-Roadtrip-30]: [The Original Story Celebrated | The Mandalorian: Mando Roadtrip](https://www.youtube.com/watch?v=hj7MnVfZb1E) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20261126141129/https://www.youtube.com/watch?v=hj7MnVfZb1E))
-[^BTS-Aug-13-2026-31]: [Behind-The-Scenes Celebration of Designing a Crochet Star Wars Galaxy](https://www.youtube.com/watch?v=9gfh7FCBulo) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260812131705/https://www.youtube.com/watch?v=9gfh7FCBulo))
-[^Mandalorian-BTS-32]: [The Original Story Celebrated | Disney Gallery: Star Wars: The Mandalorian - Behind the Seams](https://www.youtube.com/watch?v=lCR-ZIBEf98) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260925202318/https://www.youtube.com/watch?v=lCR-ZIBEf98))
-[^Sights-and-Sounds-BTS-33]: [The Original Story Celebrated | Behind-the-Scenes Celebration of the Sights and Sounds of a Crochet Galaxy](https://www.youtube.com/watch?v=PnXolgeCQ8U) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20261015155239/https://www.youtube.com/watch?v=PnXolgeCQ8U))
+[^Gingerbread-Trench-Run-360-31]: [The Original Story Celebrated | Star Wars: Gingerbread Trench Run 360](https://www.youtube.com/watch?v=cF15MVMmNoI) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20261203141036/https://www.youtube.com/watch?v=cF15MVMmNoI))
+[^BTS-Aug-13-2026-32]: [Behind-The-Scenes Celebration of Designing a Crochet Star Wars Galaxy](https://www.youtube.com/watch?v=9gfh7FCBulo) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260812131705/https://www.youtube.com/watch?v=9gfh7FCBulo))
+[^Mandalorian-BTS-33]: [The Original Story Celebrated | Disney Gallery: Star Wars: The Mandalorian - Behind the Seams](https://www.youtube.com/watch?v=lCR-ZIBEf98) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260925202318/https://www.youtube.com/watch?v=lCR-ZIBEf98))
+[^Sights-and-Sounds-BTS-34]: [The Original Story Celebrated | Behind-the-Scenes Celebration of the Sights and Sounds of a Crochet Galaxy](https://www.youtube.com/watch?v=PnXolgeCQ8U) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20261015155239/https://www.youtube.com/watch?v=PnXolgeCQ8U))
 
 In other languages
 

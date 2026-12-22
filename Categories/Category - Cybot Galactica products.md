@@ -1,15 +1,25 @@
 ---
 title: "Category:Cybot Galactica products"
+aliases:
+  - "Category:Cybot Galactica products"
+source: "https://starwars.fandom.com/wiki/Category:Cybot_Galactica_products"
+revision: 12314150
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Cybot Galactica - Legends|Cybot Galactica]].
 
-# Cybot Galactica products
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%98%E1%83%91%E1%83%9D%E1%83%A2_%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sibot_Galaktika_%C3%BCr%C3%BCnleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (111)
+## Pages in this category (132)
 
 - [['Lifeline' Astrogation Buffer|"Lifeline" Astrogation Buffer]]
 - [[2PO-series protocol droid]]
@@ -41,6 +51,27 @@ tags:
 - [[C-Family Protocol Head]]
 - [[C-Family Protocol torso]]
 - [[C-series protocol droid]]
+- [[Category - 434-FPC Personal Chef Droids|Category:434-FPC Personal Chef Droids]]
+- [[Category - 5DS Ebranite Relations Droids|Category:5DS Ebranite Relations Droids]]
+- [[Category - AZ-series surgical assistant droids|Category:AZ-series surgical assistant droids]]
+- [[Category - B2 groundmechs|Category:B2 groundmechs]]
+- [[Category - C-series protocol droid models|Category:C-series protocol droid models]]
+- [[Category - CLL-8 binary load lifters|Category:CLL-8 binary load lifters]]
+- [[Category - CLL-M2 binary loadlifters|Category:CLL-M2 binary loadlifters]]
+- [[Category - Cybot Galactica model protocol droids|Category:Cybot Galactica model protocol droids]]
+- [[Category - F7V Valet - Translator Droids|Category:F7V Valet/Translator Droids]]
+- [[Category - FEG-series pilot droids|Category:FEG-series pilot droids]]
+- [[Category - GU-series police droids|Category:GU-series police droids]]
+- [[Category - JN-66 analysis droids|Category:JN-66 analysis droids]]
+- [[Category - K-9 series hunting-and-tracking droids|Category:K-9 series hunting-and-tracking droids]]
+- [[Category - LE-series repair droids|Category:LE-series repair droids]]
+- [[Category - LIN demolitionmech autonomous minelayers|Category:LIN demolitionmech autonomous minelayers]]
+- [[Category - M-3PO military protocol droids|Category:M-3PO military protocol droids]]
+- [[Category - PD-series protocol droids|Category:PD-series protocol droids]]
+- [[Category - PK-series worker droids|Category:PK-series worker droids]]
+- [[Category - SP-4 analysis droids|Category:SP-4 analysis droids]]
+- [[Category - WED Treadwell models|Category:WED Treadwell models]]
+- [[Category - WED Treadwell repair droids|Category:WED Treadwell repair droids]]
 - [[CLL-6 binary load lifter droid]]
 - [[CLL-8 binary load lifter]]
 - [[CLL-M2 binary loadlifter]]

@@ -1,11 +1,21 @@
 ---
 title: "Category:Star Wars: Build Your Own X-Wing issues"
+aliases:
+  - "Category:Star Wars: Build Your Own X-Wing issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Build_Your_Own_X-Wing_issues"
+revision: 14291633
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon reference magazine issues]]"
+  - "[[Category - De Agostini products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category contains issues of *[[Star Wars - Build Your Own X-Wing|Star Wars: Build Your Own X-Wing]]*.
 
-# Star Wars: Build Your Own X-Wing issues
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Star_Wars_:_X-Wing_(Altaya%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,27 @@
 ---
 title: "Category:Conflicts of the Outer Rim Territories"
+aliases:
+  - "Category:Conflicts of the Outer Rim Territories"
+source: "https://starwars.fandom.com/wiki/Category:Conflicts_of_the_Outer_Rim_Territories"
+revision: 15538549
+archived: 2026-12-21
+categories:
+  - "[[Category - Conflicts by location]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for conflicts that took place in the [[Outer Rim Territories]].
 
-# Conflicts of the Outer Rim Territories
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Conflictos_de_los_Territorios_del_Borde_Exterior)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A4%E1%83%9A%E1%83%98%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C4%B1%C5%9F_Halka_B%C3%B6lgeleri_%C3%A7at%C4%B1%C5%9Fmalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (124)
+## Pages in this category (126)
 
 - [[Aaris civil war]]
 - [[Ab'Bshingh civil war]]
@@ -21,6 +33,8 @@ tags:
 - [[Beheboth civil war]]
 - [[Bek–Vulkar gang war]]
 - [[Bpfassh Uprising]]
+- [[Category - Battles in the Outer Rim|Category:Battles in the Outer Rim]]
+- [[Category - Campaigns in the Outer Rim Territories|Category:Campaigns in the Outer Rim Territories]]
 - [[Charge Matrica]]
 - [[Civil war on Ostega]]
 - [[Cold war (2)|Cold war]]

@@ -1,8 +1,8 @@
 ---
 title: "Hidden Empire 1"
 source: "https://starwars.fandom.com/wiki/Hidden_Empire_1"
-revision: 15810192
-archived: 2026-12-02
+revision: 15885544
+archived: 2026-12-21
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -174,12 +174,12 @@ Droid models
 
 Events
 
-| - [[Imperial Era]]   - [[Duel on the Vermillion\|Duel on the *Vermillion*]] (Indirect mention only)   - [[Great Jedi Purge]] (Indirect mention only)   - [[Proclamation of the New Order]] (Indirect mention only)   - [[War against the Sith]]     - [[Battle against Crimson Dawn]] (First appearance)     - [[Heist on Vader's Castle]] (Indirect mention only)     - [[Mission to a dark side hellscape]] (In flashback(s))     - [[Mission to reveal the Death Star II]] (In flashback(s))     - [[Syndicate War]] (Indirect mention only) |
+| - [[Imperial Era]]   - [[Duel on the Vermillion\|Duel on the *Vermillion*]] (Indirect mention only)   - [[Great Jedi Purge]] (Indirect mention only)   - [[Proclamation of the New Order]] (Indirect mention only)   - [[War against the Sith]]     - [[Battle against Crimson Dawn]] (First appearance)     - [[Heist on Vader's Castle]] (Indirect mention only)     - [[Mission to reveal the Death Star II]] (In flashback(s))     - [[Mission to the Pit of Kerang]] (In flashback(s))     - [[Syndicate War]] (Indirect mention only) |
 | --- |
 
 Locations
 
-| - [[The galaxy]]   - [[Core Worlds]]     - [[Corusca sector]]       - [[Coruscant subsector]]         - [[Coruscant system]]           - [[Coruscant]]             - [[Imperial City]]               - [[Federal District]]                 - [[Imperial Palace]]                   - [[Palace spire]]                     - [[Emperor's throne room (Imperial Palace)\|Emperor's throne room]]   - [[Pit of Kerang\|Dark side hellscape]] (In flashback(s))   - [[Outer Rim Territories]]     - [[Atravis sector]]       - [[Mustafar system]]         - [[Mustafar]]           - [[Gahenn Plains]]             - [[Fortress Vader]]     - [[Moddell sector]] (In flashback(s))       - [[Endor system]] (In flashback(s)) |
+| - [[The galaxy]]   - [[Core Worlds]]     - [[Corusca sector]]       - [[Coruscant subsector]]         - [[Coruscant system]]           - [[Coruscant]]             - [[Imperial City]]               - [[Federal District]]                 - [[Imperial Palace]]                   - [[Palace spire]]                     - [[Emperor's throne room (Imperial Palace)\|Emperor's throne room]]   - [[Outer Rim Territories]]     - [[Atravis sector]]       - [[Mustafar system]]         - [[Mustafar]]           - [[Gahenn Plains]]             - [[Fortress Vader]]     - [[Moddell sector]] (In flashback(s))       - [[Endor system]] (In flashback(s))   - [[Pit of Kerang]] (In flashback(s)) |
 | --- |
 
 Organizations and titles

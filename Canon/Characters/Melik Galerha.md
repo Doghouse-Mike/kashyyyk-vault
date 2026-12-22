@@ -1,8 +1,8 @@
 ---
 title: "Melik Galerha"
 source: "https://starwars.fandom.com/wiki/Melik_Galerha"
-revision: 15305776
-archived: 2026-12-02
+revision: 15892310
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -34,7 +34,7 @@ tags:
 
 **Melik Galerha** was a [[Force-sensitive]] [[Human|human]] who served as a [[Jedi Knight]][^Visual-Encyclopedia-2] of the [[Jedi Order]] during the [[Clone Wars]] between the [[Galactic Republic]] and the [[Confederacy of Independent Systems]].[^ROTS-1] In [[19 BBY]],[^Galactic-Atlas-3] Galerha attended a briefing on the Republic's [[Outer Rim Sieges]] given by [[Jedi Master]] [[Obi-Wan Kenobi]] in one of the [[Jedi Temple communication center|conference rooms]] of the [[Imperial Palace|Jedi Temple]] on the [[Planet|planet]] [[Coruscant]].[^ROTS-1]
 
-After the briefing, Galerha left the room while conversing with[^ROTS-1] Jedi Master [[J'oopi Shé]],[^Visual-Encyclopedia-2] passing Kenobi's former [[Padawan]], [[Anakin Skywalker]], as he entered the briefing room.[^ROTS-1] Galerha had dark skin, [[Color|brown]] [[Eye|eyes]], and black [[Hair|hair]].[^Visual-Encyclopedia-2] The Knight wore brown [[Jedi apparel|Jedi robes]] and brown [[Boot|boots]] while on Coruscant and carried a [[Lightsaber|lightsaber]].[^ROTS-1]
+After the briefing, Galerha left the room while conversing with[^ROTS-1] Jedi Master [[J'oopi Shé]],[^Visual-Encyclopedia-2] passing Kenobi's former [[Padawan]], [[Anakin Skywalker]], as he entered the briefing room.[^ROTS-1] Galerha had brown skin, [[Color|brown]] [[Eye|eyes]], and black [[Hair|hair]].[^Visual-Encyclopedia-2] The Knight wore brown [[Jedi apparel|Jedi robes]] and brown [[Boot|boots]] while on Coruscant and carried a [[Lightsaber|lightsaber]].[^ROTS-1]
 
 ## Behind the scenes
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Pyloon's Saloon staff"
+aliases:
+  - "Category:Pyloon's Saloon staff"
+source: "https://starwars.fandom.com/wiki/Category:Pyloon's_Saloon_staff"
+revision: 12394116
+archived: 2026-12-22
+categories:
+  - "[[Category - Koboh residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pyloon's Saloon staff
+This category is for individuals affiliated with [[Pyloon's Saloon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

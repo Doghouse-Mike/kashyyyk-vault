@@ -1,11 +1,22 @@
 ---
 title: "Category:Plants of Drongar"
+aliases:
+  - "Category:Plants of Drongar"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Drongar"
+revision: 14955006
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Outer Rim Territories]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Plant|plants]] of [[Drongar]].
 
-# Plants of Drongar
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Pflanzen_von_Drongar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

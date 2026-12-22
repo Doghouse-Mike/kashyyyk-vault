@@ -1,11 +1,17 @@
 ---
 title: "Category:Huraloks"
+aliases:
+  - "Category:Huraloks"
+source: "https://starwars.fandom.com/wiki/Category:Huraloks"
+revision: 7683773
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Huraloks
+This category is for [[Huralok]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

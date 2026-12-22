@@ -3,8 +3,8 @@ title: "Magnet/Legends"
 aliases:
   - "Magnet/Legends"
 source: "https://starwars.fandom.com/wiki/Magnet/Legends"
-revision: 15875308
-archived: 2026-12-02
+revision: 15886909
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Magnetic technology]]"
@@ -63,6 +63,9 @@ An [[Electromagnet - Legends|electromagnet]] was a type of magnet in which the m
    [[Star Wars - Shadows of the Empire (toy line)|*Star Wars: Shadows of the Empire* toy line]] (Pack: [Boba Fett's *Slave I*](https://www.rebelscum.com/soteKslave1.asp))  ([backup link](https://web.archive.org/web/20180214143720/https://www.rebelscum.com/soteKslave1.asp))
 - *[[Gundark's Fantastic Technology - Personal Gear|Gundark's Fantastic Technology: Personal Gear]]*
 - *[[The Essential Guide to Droids]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [Boba Fett (NJO Era)](https://web.archive.org/web/20100308102007/http://www.wizards.com/default.asp?x=starwars/article/sw20040108fett) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20040108fett) is defunct)
 - [We Don't Need That Scum](https://web.archive.org/web/20090603071210/http://www.wizards.com/default.asp?x=starwars/article/sw20050120a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050120a) is defunct)
 - *[[Suns of Fortune]]*
@@ -83,4 +86,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Im%C3%A1n)
 
 - Related categories:
-- Electromagnetism
+- [[Category - Electromagnetism|Electromagnetism]]

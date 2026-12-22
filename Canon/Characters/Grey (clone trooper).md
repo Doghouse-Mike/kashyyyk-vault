@@ -5,8 +5,8 @@ aliases:
   - "Captain Grey"
   - "Commander Grey"
 source: "https://starwars.fandom.com/wiki/Grey_(clone_trooper)"
-revision: 15878197
-archived: 2026-12-02
+revision: 15895443
+archived: 2026-12-21
 categories:
   - "[[Category - 41st Elite Corps personnel]]"
   - "[[Category - Canon articles]]"

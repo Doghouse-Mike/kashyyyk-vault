@@ -1,8 +1,8 @@
 ---
 title: "Roberta Sparta"
 source: "https://starwars.fandom.com/wiki/Roberta_Sparta"
-revision: 15859299
-archived: 2026-12-03
+revision: 15900734
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Obi-Wan Kenobi actors]]"
 kind: "People"

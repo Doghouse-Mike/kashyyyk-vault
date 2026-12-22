@@ -1,11 +1,17 @@
 ---
 title: "Category:Shift Tokens"
+aliases:
+  - "Category:Shift Tokens"
+source: "https://starwars.fandom.com/wiki/Category:Shift_Tokens"
+revision: 13745720
+archived: 2026-12-22
+categories:
+  - "[[Category - Sabacc]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shift Tokens
+This category is a listing for articles dealing with [[Shift Token|Shift Tokens]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,8 +5,8 @@ aliases:
   - "The Broken Blade"
   - "The High Republic: The Broken Blade"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic:_The_Broken_Blade"
-revision: 15711237
-archived: 2026-12-03
+revision: 15886226
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Future comics]]"
@@ -33,7 +33,7 @@ tags:
 
 ***Star Wars: The High Republic: The Broken Blade*** is an upcoming [[Star Wars comic books|comic]] series featuring [[Jedi]] [[Porter Engle]] that will be published as part of the *[[Star Wars - The High Republic|Star Wars: The High Republic]]* multimedia project. The series was revealed in the [[The High Republic — The Blade 4|fourth issue]] of [[Charles Soule]]'s miniseries *[[Star Wars - The High Republic — The Blade|Star Wars: The High Republic — The Blade]]*.
 
-In [[2023]], Soule confirmed *The Broken Blade* was still in development and that he had had a discussion about the project on [[August 15]] of that year.[^Broken-Blade-2023-4] However, on [[December 20]] of that year, Soule stated that *The Broken Blade* would not release for sometime. Instead, Soule was putting his *High Republic* focus on his book *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]*.[^Broken-Blade-ways-out-1] On [[April 27]], [[2024]], Soule confirmed *The Broken Blade* was still "a long time" away, noting that his *High Republic* focus was affixed upon *Trials of the Jedi*.[^Trials-Priority-5] He further stated that he did not even know if Engle would wield two [[Lightsaber|lightsabers]][^Two-Blades-6] as he had in *The Blade*[^The-Blade-4-2] in *The Broken Blade*.[^Two-Blades-6] On [[March 13]], [[2025]], Soule responded to a question from a fan, stating that since *Trials of the Jedi* was in to [[Lucasfilm]] *The Broken Blade* was "more likely than it's been." Further, Soule stated that he is still deciding how to tell the story, which will factor into when it gets told.[^Broken-Blade-2025-7] In an interview with [[Star Wars Explained]], released on [[June 25]], Soule affirmed that *The Broken Blade* was "floating out there somewhere,"[^Interview-8] *[[The Art of Star Wars - The High Republic - Volume II|The Art of Star Wars: The High Republic: Volume II]]* also confirmed that it was still an upcoming project,[^Art-of-THR-9] as did Soule at [New York Comic Con](https://en.wikipedia.org/wiki/New_York_Comic_Con) on [[October 11]].[^NYCC-10]
+In [[2023]], Soule confirmed *The Broken Blade* was still in development and that he had had a discussion about the project on [[August 15]] of that year.[^Broken-Blade-2023-4] However, on [[December 20]] of that year, Soule stated that *The Broken Blade* would not release for sometime. Instead, Soule was putting his *High Republic* focus on his book *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]*.[^Broken-Blade-ways-out-1] On [[April 27]], [[2024]], Soule confirmed *The Broken Blade* was still "a long time" away, noting that his *High Republic* focus was affixed upon *Trials of the Jedi*.[^Trials-Priority-5] He further stated that he did not even know if Engle would wield two [[Lightsaber|lightsabers]][^Two-Blades-6] as he had in *The Blade*[^The-Blade-4-2] in *The Broken Blade*.[^Two-Blades-6] On [[March 13]], [[2025]], Soule responded to a question from a fan, stating that since *Trials of the Jedi* was in to [[Lucasfilm]] *The Broken Blade* was "more likely than it's been." Further, Soule stated that he is still deciding how to tell the story, which will factor into when it gets told.[^Broken-Blade-2025-7] In an interview with [[Star Wars Explained]], released on [[June 25]], Soule affirmed that *The Broken Blade* was "floating out there somewhere,"[^Interview-8] *[[The Art of Star Wars - The High Republic - Volume II|The Art of Star Wars: The High Republic: Volume II]]* also confirmed that it was still an upcoming project,[^Art-of-THR-9] as did Soule at [New York Comic Con](https://en.wikipedia.org/wiki/New_York_Comic_Con) on [[October 11]].[^NYCC-10] On [[December 3]], [[2026]], Soule said the series was still in development and planned to have a conversation about it that day.[^Broken-Blade-Conversation-11]
 
 ## Appearances
 
@@ -86,6 +86,7 @@ Miscellanea
 [^Interview-8]: [Charles Soule Talks Trials of the Jedi SPOILERS](https://www.youtube.com/watch?v=udDKGgNu6Wk) on the [[Star Wars Explained]] [YouTube channel](https://www.youtube.com/@StarWarsExplained) ([backup link](https://web.archive.org/web/20250630013557/https://www.youtube.com/watch?v=udDKGgNu6Wk))
 [^Art-of-THR-9]: *[[The Art of Star Wars - The High Republic - Volume II|The Art of Star Wars: The High Republic: Volume II]]*
 [^NYCC-10]: Briαη Fεηηεssy 🔜 NYCC ([@bmfenn](https://twitter.com/bmfenn)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/bmfenn/status/1977046732551995480)): "Charles Soule: \*thinking about\* a Porter Engle book called "The Broken Blade"" ([backup link](https://web.archive.org/web/20251011162047/https://twitter.com/bmfenn/status/1977046732551995480))
+[^Broken-Blade-Conversation-11]: [[Charles Soule]] ([@CharlesSoule](https://twitter.com/CharlesSoule)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/CharlesSoule/status/2128503490162880944)): "I have a conversation that will touch on THE BROKEN BLADE at 4 PM eastern this very day." (*[backup link](https://ghostarchive.org/archive/761mE)*)
 
 In other languages
 

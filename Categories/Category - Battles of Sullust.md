@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Sullust"
+aliases:
+  - "Category:Battles of Sullust"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Sullust"
+revision: 15450340
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Sullust system]]"
+  - "[[Category - Sullustan culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Sullust
+Battles, missions, conflicts, etc. on or around [[Sullust]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

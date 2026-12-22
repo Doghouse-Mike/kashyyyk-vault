@@ -1,11 +1,16 @@
 ---
 title: "Category:Members of the Rokana Raiders"
+aliases:
+  - "Category:Members of the Rokana Raiders"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_the_Rokana_Raiders"
+revision: 14792590
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Pirates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of the Rokana Raiders
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

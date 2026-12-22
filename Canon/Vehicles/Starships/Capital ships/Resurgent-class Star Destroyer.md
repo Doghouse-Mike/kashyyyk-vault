@@ -6,8 +6,8 @@ aliases:
   - "Resurgent-class Battlecruiser"
   - "Resurgent-class Destroyer"
 source: "https://starwars.fandom.com/wiki/Resurgent-class_Star_Destroyer"
-revision: 15880993
-archived: 2026-12-03
+revision: 15897265
+archived: 2026-12-21
 categories:
   - "[[Category - Battlecruiser classes]]"
   - "[[Category - Canon articles]]"
@@ -123,6 +123,13 @@ Designed for advanced ship-to-ship combat capabilities, it served as a symbol of
 
 *Resurgent*-class vessels featured a crew recreation area on the lower part of the midsection. Upper habitation levels near the primary command bridge were reserved for senior command staff. [[First Order Special Forces]] personnel stationed on the ship utilized barracks near senior command domiciles. Domiciles for First Order pilots had four cupboards, and four beds which were split into two bunkbeds. Each cupboard was reserved for each pilot, containing their weapons, with the pilot`s serial number written in Aurebesh on the door. In the domiciles were four ladders which would aid pilots in reaching the top bunkbed. The ship's sickbay was located above the [[First Order stormtrooper|stormtrooper]] barracks in the bow section of the ship before the forward heavy turbolaser batteries.[^Cross-1] The ships also featured meeting rooms in which high ranking officials, such as the First Order Supreme Council, could meet and discuss important matters.[^Episode-IX-13]
 
+![A stormtrooper stands guard aboard a Resurgent-class Star Destroyer.|250](https://static.wikia.nocookie.net/starwars/images/d/d1/StormtrooperStandingGuard-PoeDameron14.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> A stormtrooper stands guard aboard a Resurgent-class Star Destroyer.
+
+A stormtrooper stands guard aboard a *Resurgent*-class Star Destroyer.
+
 *Resurgent*-class vessels maintained a complement of over 8,000 stormtroopers (a full [[Legion|legion]]) who had access to a training complex below their barracks. While stormtroopers followed their chain of command while aboard fleet vessels—with a captain of the guard serving as the ultimate authority over the troopers—during alerts stormtroopers were instructed to follow the orders of any officer regardless of branch of service. First Order Special Forces personnel were also stationed on the vessel. A TIE pilot training and briefing complex existed adjacent to the lateral port hangar, while engineering personnel habitation areas were located at the bottom of the ship, near the reactor core. The ship featured a detention center in its upper midsection, slightly closer to the bow of the vessel. Just like its predecessors, the *Resurgent*-class featured Rebaxan Columni [[MSE-6 series repair droid|MSE-6 series repair droids]] to serve as messenger, repair and custodial assistants.[^Cross-1][^TFA-Visual-Dictionary-12]
 
 ### Design
@@ -187,18 +194,22 @@ Additionally, sunken data pits continued to be used following the designs from C
 
 ## History
 
-Following the [[Galactic Empire]]'s defeat at the [[Battle of Jakku]] and the signing of the [[Galactic Concordance]], its successor state known as the First Order rose to power in the [[Unknown Regions]], eventually it ordered the construction of the new *Resurgent*-class Star Destroyers on recently constructed shipyards and secret facilities in the galaxy's vast frontier, though their very construction was illegal by the Concordance.[^TFA-Visual-Dictionary-12][^Cross-1] It would still be considered a new model shortly before the [[Battle of Starkiller Base]].[^Before-the-Awakening-14]
+### Creation
 
-![The forces of the First Order used the Resurgent-class Star Destroyers as they expanded.|250](https://static.wikia.nocookie.net/starwars/images/d/d1/StormtrooperStandingGuard-PoeDameron14.png/revision/latest/scale-to-width-down/800)
+Following the [[Galactic Empire]]'s defeat at the [[Battle of Jakku]] and the signing of the [[Galactic Concordance]], the Empire's successor state, the First Order, rose to power in the [[Unknown Regions]], where it ordered the construction of the new *Resurgent*-class Star Destroyers on recently constructed shipyards and secret facilities in the galaxy's vast frontier.[^TFA-Visual-Dictionary-12][^Cross-1] Existing treaties between the New Republic and First Order,[^CompleteVehicles2020-20] including the Galactic Concordance, maintained the construction of vessels akin to the *Resurgent*-class was illegal[^TFA-Visual-Dictionary-12][^Cross-1] due to their size and power.[^CompleteVehicles2020-20] It would still be considered a new model shortly before the [[Battle of Starkiller Base]].[^Before-the-Awakening-14]
+
+![The forces of the First Order used the Resurgent-class Star Destroyers as they expanded|350](https://static.wikia.nocookie.net/starwars/images/3/3d/ThreeStarDestroyers-PoeDameronAnnual2.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> The forces of the First Order used the Resurgent-class Star Destroyers as they expanded.
+> The forces of the First Order used the Resurgent-class Star Destroyers as they expanded
 
-The forces of the First Order used the *Resurgent*-class Star Destroyers as they expanded.
+The forces of the First Order used the *Resurgent*-class Star Destroyers as they expanded
 
 Taking inspiration from the *Imperial*-class Star Destroyers of the Old Empire, but lacking the resources to construct huge numbers of these capital ships, First Order designs would consciously emulate the psychological factor of the previous Imperial Era ships. The ship's bow, flight deck, side hangars, and prominent keel would share similarities to the [[Galactic Republic|Old Republic's]] [[Venator-class Star Destroyer|*Venator*-class Star Destroyers]], which reflected renewed appreciation among First Order tacticians for capital ships' role as carriers.[^Cross-1]
 
-Further improvements in a better protected bridge tower along with quicker fighter-combat reaction time, the *Resurgent*-class served as the mainstay of the First Order Navy, replacing the aging *Imperial*-class Star Destroyers in service.[^Cross-1][^Before-the-Awakening-14] Despite the size of the *Resurgent*-class, the [[Resistance]]'s intelligence branch suspected that the [[First Order]] had even larger [[Warship|warships]] in development.[^TFA-Visual-Dictionary-12]
+Further improvements in a better protected bridge tower along with quicker fighter-combat reaction time, the *Resurgent*-class served as the mainstay of the First Order Navy, replacing the aging *Imperial*-class Star Destroyers in service.[^Cross-1][^Before-the-Awakening-14] The first *Resurgent*-class Star Destroyer was the *[[Finalizer]]*, which would become the [[Flagship|flagship]] of [[General]] [[Armitage Hux]] and[^CompleteVehicles2020-20] the [[Warlord|warlord]][^Kylo-Ren-21] [[Ben Solo|Kylo Ren]],[^CompleteVehicles2020-20] the apprentice of [[Supreme Leader]] [[Snoke]].[^Episode-VII-9] Despite the size of the *Resurgent*-class, the [[Resistance]]'s intelligence branch suspected that the First Order had even larger [[Warship|warships]] in development.[^TFA-Visual-Dictionary-12] The Resistance attempted to warn the New Republic about the *Resurgent*-class, but these warnings were dismissed as fearmongering by many in the New Republic. Despite the lack of New Republic support, Resistance operatives made it a point to track reports about the *Resurgent*-class to an obsessive degree.[^CompleteVehicles2020-20]
+
+### Into the galaxy
 
 ![The Thunderer, a Resurgent-class Star Destroyer on|268](https://static.wikia.nocookie.net/starwars/images/4/4b/ResurgentClassStarDestroyer-NoEscapePart2.jpg/revision/latest/scale-to-width-down/800)
 
@@ -207,9 +218,9 @@ Further improvements in a better protected bridge tower along with quicker fight
 
 The *Thunderer*, a *Resurgent*-class Star Destroyer on [[Castilon]]
 
-[[General]] [[Armitage Hux]] and [[Ben Solo|Kylo Ren]] used the *[[Finalizer]]*, the lead ship of the *Resurgent*-class, 30 [[Standard year|years]] after the Battle of Endor[^TFA-Visual-Dictionary-12] in the search for [[Jedi Master]] [[Luke Skywalker]], and launched the [[Attack on Tuanul]] from the command ship.[^Episode-VII-9] Thirty *Resurgent*-class Star Destroyers,[^Ships-FOR-20] including the *Finalizer*, the [[Harbinger (Resurgent-class)|*Harbinger*]] and *[[Conqueror]]*, also proceeded to participate in the [[Battle of Oetchi]].[^Episode-VIII-18][^TLJ-ICS-7] The Resistance during that time knew that at least 30 *Resurgent*-class Star Destroyers were present among the First Order forces,[^TLJ-TVD-19] but 20 of them were destroyed in [[Vice Admiral]] [[Amilyn Holdo]]'s [[Ramming|ramming]] [[Holdo maneuver|attack]].[^Poe-31-21]
+Hux and Ren used the *[[Finalizer]]*, the lead ship of the *Resurgent*-class, 30 [[Standard year|years]] after the Battle of Endor[^TFA-Visual-Dictionary-12] in the search for [[Jedi Master]] [[Luke Skywalker]], and launched the [[Attack on Tuanul]] from the command ship.[^Episode-VII-9] Thirty *Resurgent*-class Star Destroyers,[^Ships-FOR-22] including the *Finalizer*, the [[Harbinger (Resurgent-class)|*Harbinger*]] and *[[Conqueror]]*, also proceeded to participate in the [[Battle of Oetchi]].[^Episode-VIII-18][^TLJ-ICS-7] The Resistance during that time knew that at least 30 *Resurgent*-class Star Destroyers were present among the First Order forces,[^TLJ-TVD-19] but 20 of them were destroyed in [[Vice Admiral]] [[Amilyn Holdo]]'s [[Ramming|ramming]] [[Holdo maneuver|attack]].[^Poe-31-23]
 
-At least 17 *Resurgent*-class Star Destroyers, including the *Finalizer*, were present at the planet [[Tah'Nuhna]] along with one [[Mandator IV-class Siege Dreadnought|*Mandator IV*-class Siege Dreadnought]] during the First Order's [[Destruction of Tah'Nuhna|destruction]] of the planet.[^Allegiance-1-10] Afterwards, the *Finalizer* was present at Batuu along with two other *Resurgent*-class Star Destroyers. They engaged Resistance forces above the planet.[^ROTR-22] A fleet of 14 *Resurgent*-class Star Destroyers arrived in the [[Aeos system]] after a [[Team Colossus|Resistance cell]] led by [[Kazuda Xiono]] was on the planet [[Aeos Prime]]. The *Resurgent*-class Star Destroyers [[Suppression of the Aeos system|bombarded]] the planet, killing many [[Aeosian|Aeosians]].[^The-Escape-23]
+At least seventeen *Resurgent*-class Star Destroyers, including the *Finalizer*, were present at the planet [[Tah'Nuhna]] along with one [[Mandator IV-class Siege Dreadnought|*Mandator IV*-class Siege Dreadnought]] during the First Order's [[Destruction of Tah'Nuhna|destruction]] of the planet.[^Allegiance-1-10] Afterwards, the *Finalizer* was present at Batuu along with two other *Resurgent*-class Star Destroyers. They engaged Resistance forces above the planet.[^ROTR-24] A fleet of 14 *Resurgent*-class Star Destroyers arrived in the [[Aeos system]] after a [[Team Colossus|Resistance cell]] led by [[Kazuda Xiono]] was on the planet [[Aeos Prime]]. The *Resurgent*-class Star Destroyers [[Suppression of the Aeos system|bombarded]] the planet, killing many [[Aeosian|Aeosians]].[^The-Escape-25]
 
 ![Several Resurgent-class Star Destroyers were destroyed across the galaxy.|250](https://static.wikia.nocookie.net/starwars/images/c/c1/Uprising_on_Cloud_City.png/revision/latest/scale-to-width-down/800)
 
@@ -218,7 +229,7 @@ At least 17 *Resurgent*-class Star Destroyers, including the *Finalizer*, were p
 
 Several *Resurgent*-class Star Destroyers were destroyed across the galaxy.
 
-The *Resurgent*-class Star Destroyer [[Steadfast (Resurgent-class)|*Steadfast*]][^TROS-VD-24] commanded the [[Sith Eternal]]'s fleet, the [[Final Order]], during the [[Battle of Exegol]]. The ship was destroyed when [[Finn]] and [[Jannah]] used one of its own turbolasers to destroy the command deck. The crippled ship then crashed into [[Exegol]]'s surface and exploded. After the [[Sith]]'s defeat, several *Resurgent*-class Star Destroyers were later attacked by the citizens of the galaxy during an [[Uprising against the First Order|uprising against the First Order]].[^Episode-IX-13]
+The *Resurgent*-class Star Destroyer [[Steadfast (Resurgent-class)|*Steadfast*]][^TROS-VD-26] commanded the [[Sith Eternal]]'s fleet, the [[Final Order]], during the [[Battle of Exegol]]. The ship was destroyed when [[Finn]] and [[Jannah]] used one of its own turbolasers to destroy the command deck. The crippled ship then crashed into [[Exegol]]'s surface and exploded. After the [[Sith]]'s defeat, several *Resurgent*-class Star Destroyers were later attacked by the citizens of the galaxy during an [[Uprising against the First Order|uprising against the First Order]].[^Episode-IX-13]
 
 ## Behind the scenes
 
@@ -228,9 +239,9 @@ The *Resurgent*-class Star Destroyer [[Steadfast (Resurgent-class)|*Steadfast*]]
 | ![Cross-sections of the Finalizer as featured in DK's Incredible Cross-Sections.|230](https://static.wikia.nocookie.net/starwars/images/b/b4/Finalizer_Cross-section_2.png/revision/latest/scale-to-width-down/800)  > [!quote] Image text > Cross-sections of the Finalizer as featured in DK's Incredible Cross-Sections.     Cross-sections of the *Finalizer* as featured in DK's Incredible Cross-Sections. |
 |  | |
 
-The *Resurgent*-class[^TFA-Visual-Dictionary-12] Battlecruiser[^TFA-Secret-Inside-3] first appeared in the second teaser trailer for the film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]] on [[April 16]], [[2015]].[^TFA-second-teaser-25] The ship's full name, the "*Resurgent*-class Star Destroyer," was revealed in *[[Star Wars - The Force Awakens - Incredible Cross-Sections|Star Wars: The Force Awakens: Incredible Cross-Sections]]*, released on [[December 18]] along with the film.[^Cross-1] However, the book's author [[Jason Fry]] later announced that the information on the *Finalizer* from the book had been revised, changing up the complement and reclassifying it as the "*Resurgent*-class Battlecruiser"—changes that would be reflected in future printings of the reference book.[^TFA-Secret-Inside-3]
+The *Resurgent*-class[^TFA-Visual-Dictionary-12] Battlecruiser[^TFA-Secret-Inside-3] first appeared in the second teaser trailer for the film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]] on [[April 16]], [[2015]].[^TFA-second-teaser-27] The ship's full name, the "*Resurgent*-class Star Destroyer," was revealed in *[[Star Wars - The Force Awakens - Incredible Cross-Sections|Star Wars: The Force Awakens: Incredible Cross-Sections]]*, released on [[December 18]] along with the film.[^Cross-1] However, the book's author [[Jason Fry]] later announced that the information on the *Finalizer* from the book had been revised, changing up the complement and reclassifying it as the "*Resurgent*-class Battlecruiser"—changes that would be reflected in future printings of the reference book.[^TFA-Secret-Inside-3]
 
-For the next generation[^The-Art-26] of battlecruisers,[^TFA-Secret-Inside-3] many design concepts were considered, including one with a negative space in the bow, similar to the [USS *Vengeance*](https://memory-alpha.fandom.com/wiki/USS_Vengeance) in [[J.J. Abrams]]' [[2013]] film [*Star Trek into Darkness*](https://en.wikipedia.org/wiki/Star_Trek_Into_Darkness).[^The-Art-26]
+For the next generation[^The-Art-28] of battlecruisers,[^TFA-Secret-Inside-3] many design concepts were considered, including one with a negative space in the bow, similar to the [USS *Vengeance*](https://memory-alpha.fandom.com/wiki/USS_Vengeance) in [[J.J. Abrams]]' [[2013]] film [*Star Trek into Darkness*](https://en.wikipedia.org/wiki/Star_Trek_Into_Darkness).[^The-Art-28] Even though *Resurgent*-class Star Destroyers are supposed to be a relatively new design at the time of the [[Sequel trilogy|sequel trilogy]],[^Before-the-Awakening-14] they are erroneously depicted as being at the disposal of the [[Queluhan Nebula Imperial remnant]] in the [[Lost Stars (webcomic)|*Lost Stars* webcomic]].[^LostStarsWeb-29]
 
 ## Appearances
 
@@ -292,13 +303,16 @@ For the next generation[^The-Art-26] of battlecruisers,[^TFA-Secret-Inside-3] ma
 [^CVNE-17]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
 [^Episode-VIII-18]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
 [^TLJ-TVD-19]: *[[Star Wars - The Last Jedi - The Visual Dictionary|Star Wars: The Last Jedi: The Visual Dictionary]]*
-[^Ships-FOR-20]: "[[Starships of the First Order and the Resistance]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
-[^Poe-31-21]: [[Poe Dameron 31|*Poe Dameron* 31]]
-[^ROTR-22]: ![GalaxysEdgeLogo icon|52](https://static.wikia.nocookie.net/starwars/images/b/b3/GalaxysEdgeLogo_icon.png/revision/latest/scale-to-width-down/800) [[Star Wars - Rise of the Resistance|*Star Wars: Rise of the Resistance*]] at [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]]
-[^The-Escape-23]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[The Escape (episode)|The Escape]]"
-[^TROS-VD-24]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
-[^TFA-second-teaser-25]: [Star Wars: The Force Awakens Official Teaser #2](https://www.youtube.com/watch?v=ngElkyQ6Rhs) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20190321151746/https://www.youtube.com/watch?v=ngElkyQ6Rhs)) ([Posted on StarWars.com](https://web.archive.org/web/20200221140852/https://www.starwars.com/video/star-wars-the-force-awakens-official-teaser-2))
-[^The-Art-26]: *[[The Art of Star Wars - The Force Awakens|The Art of Star Wars: The Force Awakens]]* |
+[^CompleteVehicles2020-20]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
+[^Kylo-Ren-21]: [Supreme Leader Kylo Ren](https://www.starwars.com/databank/kylo-ren) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210410082336/https://www.starwars.com/databank/kylo-ren))
+[^Ships-FOR-22]: "[[Starships of the First Order and the Resistance]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+[^Poe-31-23]: [[Poe Dameron 31|*Poe Dameron* 31]]
+[^ROTR-24]: ![GalaxysEdgeLogo icon|52](https://static.wikia.nocookie.net/starwars/images/b/b3/GalaxysEdgeLogo_icon.png/revision/latest/scale-to-width-down/800) [[Star Wars - Rise of the Resistance|*Star Wars: Rise of the Resistance*]] at [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]]
+[^The-Escape-25]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[The Escape (episode)|The Escape]]"
+[^TROS-VD-26]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
+[^TFA-second-teaser-27]: [Star Wars: The Force Awakens Official Teaser #2](https://www.youtube.com/watch?v=ngElkyQ6Rhs) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20190321151746/https://www.youtube.com/watch?v=ngElkyQ6Rhs)) ([Posted on StarWars.com](https://web.archive.org/web/20200221140852/https://www.starwars.com/video/star-wars-the-force-awakens-official-teaser-2))
+[^The-Art-28]: *[[The Art of Star Wars - The Force Awakens|The Art of Star Wars: The Force Awakens]]*
+[^LostStarsWeb-29]: [[Lost Stars (webcomic)|*Lost Stars* webcomic]] |
 | --- |
 
 In other languages
@@ -319,4 +333,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%97%D0%BE%D1%80%D1%8F%D0%BD%D0%B8%D0%B9_%D1%80%D1%83%D0%B9%D0%BD%D1%96%D0%B2%D0%BD%D0%B8%D0%BA_%D1%82%D0%B8%D0%BF%D1%83_%C2%AB%D0%92%D1%96%D0%B4%D1%80%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9%C2%BB)
 
 - Related categories:
-- Resurgent-class Star Destroyers
+- [[Category - Resurgent-class Star Destroyers|Resurgent-class Star Destroyers]]

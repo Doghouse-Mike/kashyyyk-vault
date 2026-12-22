@@ -9,8 +9,8 @@ aliases:
   - "X-wing computer game series"
   - "X-wing trilogy"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_X-Wing_(game_series)"
-revision: 15757981
-archived: 2026-12-03
+revision: 15892223
+archived: 2026-12-21
 categories:
   - "[[Category - Computer and video game series]]"
 kind: "Media"
@@ -29,7 +29,9 @@ tags:
 > | Last game published | [[1999]][^LEC-history-1] |
 > | Genre | [[Starfighter combat - Legends\|Starfighter combat]] [simulation](https://en.wikipedia.org/wiki/Space_simulator) |
 
-The ***Star Wars: X-Wing*** series of video games were released between 1993 and 1999 for DOS environment play on personal computers. Set in the *[[Star Wars]]* [[Universe - Legends|universe]], their release coincided with the publication of [[Timothy Zahn]]'s [[Star Wars - The Thrawn Trilogy|*The Thrawn Trilogy*]] and helped generate the renewed interest in *Star Wars*. Lucasarts was also building on the popularity and success of their World War II air combat simulators created by project leader Lawrence Holland. The series attempted to "realistically" simulate the experience of combat in the starfighters of both the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] and the [[Galactic Empire - Legends|Galactic Empire]]. Throughout the games, players must complete missions ranging from simple [[Starfighter combat - Legends|dogfights]] with opposition starfighters, through escort duty for [[Freighter - Legends|freighters]] or [[Capital ship - Legends|capital ships]] to attacks on larger opposition ships. As well as dogfighting designed to resemble the carrier battles of [World War II](https://en.wikipedia.org/wiki/Aircraft_carrier_operations_during_World_War_II), the games offered the challenge of managing power resources and [[Wingmate - Legends|wingmen]], and using weapons effectively.
+The ***Star Wars: X-Wing*** series of video games were released between 1993 and 1999 for DOS environment play on personal computers. Set in the *[[Star Wars]]* [[Universe - Legends|universe]], their release coincided with the publication of [[Timothy Zahn]]'s [[Star Wars - The Thrawn Trilogy|*The Thrawn Trilogy*]] and helped generate the renewed interest in *Star Wars*. Lucasarts was also building on the popularity and success of their World War II air combat simulators created by project leader Lawrence Holland. The series attempted to "realistically" simulate the experience of combat in the starfighters of both the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] and the [[Galactic Empire - Legends|Galactic Empire]].
+
+Throughout the games, players must complete missions ranging from simple [[Starfighter combat - Legends|dogfights]] with opposition starfighters, through escort duty for [[Freighter - Legends|freighters]] or [[Capital ship - Legends|capital ships]] to attacks on larger opposition ships. As well as dogfighting designed to resemble the carrier battles of [World War II](https://en.wikipedia.org/wiki/Aircraft_carrier_operations_during_World_War_II), the games offered the challenge of managing power resources and [[Wingmate - Legends|wingmen]], and using weapons effectively.
 
 ## Gameplay
 
@@ -38,6 +40,15 @@ The first game in the series, [[Star Wars - X-Wing (video game)|*Star Wars: X-Wi
 *[[Star Wars - X-Wing vs. TIE Fighter|Star Wars: X-Wing vs. TIE Fighter]]* is slightly different from the other games in the series. It was conceived as a multiplayer-focused version of the first two games, and includes no real storyline; its single-player element is simply a set of unconnected missions, and there are no cutscenes. Since the story element of the first two games was what many fans found the most compelling aspect, [[LucasArts]] recognized this as a mistake, and introduced the [[Star Wars - X-Wing vs. TIE Fighter - Balance of Power|*Balance of Power*]] expansion pack for *X-Wing vs. TIE Fighter*, which includes a series of missions with a proper storyline and cutscenes in the style of the first two games. They also returned to the story-driven format for the final game in the series, *X-Wing Alliance*.
 
 Most of the games featured hand-drawn—and voiced, which was quite unusual in the days of the first two games, *X-Wing* and *TIE Fighter*—cutscenes at crucial points in the storyline, although these were not as extensive as those in the [*Wing Commander*](https://en.wikipedia.org/wiki/Wing_Commander) computer game series. They also featured music from the original films, which—in some games—responded to the player's actions by using the [[IMUSE|iMUSE]] system.
+
+## Re-releases
+
+*X-Wing* and *TIE Fighter* were each re-released as *Collector's CD-ROMs*, with the expansion packs included. These releases also tweaked various areas of the games by including bug fixes, improved graphics, rehashed cutscenes, bonus missions, and the addition of voice-overs for the mission briefings and in-game radio messages.
+
+Apart from this, two collections were released, with major retouches of the original games:
+
+- ***X-Wing Collector Series*** contained the Collector's CD-ROM versions of the first two games, but with redrawn cutscenes and concourse. The mission engine was retrofitted with the *X-Wing vs. TIE Fighter* graphics engine, which uses texture mapping instead of Gouraud shading. A cut-down version of *X-Wing vs. TIE Fighter* was re-released as part of this collection.
+- ***Star Wars: X-Wing Trilogy*** contained the aforementioned versions of *X-Wing* and *TIE Fighter* with the updated graphics engine, *X-Wing Alliance*, and a demo version of *X-Wing vs. TIE Fighter*.
 
 ## Media
 
@@ -51,20 +62,10 @@ Most of the games featured hand-drawn—and voiced, which was quite unusual in t
   - *[[Star Wars - TIE Fighter - Defender of the Empire|Star Wars: TIE Fighter: Defender of the Empire]]* (expansion) ([[1994]])
   - [[Star Wars - TIE Fighter Collector's CD-ROM|*Star Wars: TIE Fighter* Collector's CD-ROM]] (remake and expansion) ([[1995]])
 - *[[Star Wars - X-Wing vs. TIE Fighter|Star Wars: X-Wing vs. TIE Fighter]]* ([[1997]])
-  - *[[Star Wars - X-Wing vs. TIE Fighter - Balance of Power|Star Wars: X-Wing vs. TIE Fighter: Balance of Power Campaigns]]* (expansion) ([[1997]])
-- [[Star Wars - X-Wing Collector Series|*Star Wars: X-Wing Collector Series*]] ([[1998]]) (compilation)
+  - *[[Star Wars - X-Wing vs. TIE Fighter - Balance of Power|Star Wars: X-Wing vs. TIE Fighter: Balance of Power]]* (expansion) ([[1997]])
+- *[[Star Wars - X-Wing Collector Series|Star Wars: X-Wing Collector Series]]* ([[1998]]) (compilation)
 - *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]* ([[1999]])
 - *[[Star Wars - X-Wing Trilogy|Star Wars: X-Wing Trilogy]]* ([[2000]]) (compilation)
-
-*X-Wing* and *TIE Fighter* were each re-released as *Collector's CD-ROMs*, with the expansion packs included. These releases also tweaked various areas of the games by including bug fixes, improved graphics, rehashed cutscenes, bonus missions, and the addition of voice-overs for the mission briefings and in-game radio messages.
-
-Apart from this, two collections were released, with major retouches of the original games:
-
-- ***X-Wing Collector Series*** contained the Collector's CD-ROM versions of the first two games, but with redrawn cutscenes and concourse. The mission engine was retrofitted with the *X-Wing vs. TIE Fighter* graphics engine, which uses texture mapping instead of Gouraud shading. A cut-down version of *X-Wing vs. TIE Fighter* was re-released as part of this collection.
-
-- ***Star Wars: X-Wing Trilogy*** contained the aforementioned versions of *X-Wing* and *TIE Fighter* with the updated graphics engine, *X-Wing Alliance*, and a demo version of *X-Wing vs. TIE Fighter*.
-
-The two abovementioned collection remakes were not very famous, since their remade look and feel, although technically superior, was considered "cold" and dark compared to the original versions. Most of the cutscenes were identical, with a slight blur effect to match the high resolution. The absence of the original iMUSE music that responded to the action, replaced by CD audio, contributed to the loss of the original feeling.
 
 ## Notes and references
 
@@ -90,4 +91,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars:_X-Wing)
 
 - Related categories:
-- X-Wing computer games
+- [[Category - X-Wing computer games|X-Wing computer games]]

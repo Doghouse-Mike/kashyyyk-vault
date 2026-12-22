@@ -1,11 +1,21 @@
 ---
 title: "Category:Aing-Tii"
+aliases:
+  - "Category:Aing-Tii"
+source: "https://starwars.fandom.com/wiki/Category:Aing-Tii"
+revision: 11971353
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Aing-Tii - Legends|Aing-Tii]] [[Species - Legends|species]].
 
-# Aing-Tii
+In other languages
+
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Aing-Tii)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

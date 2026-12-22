@@ -8,8 +8,8 @@ aliases:
   - "Quadanium plating"
   - "Quadanium shell"
 source: "https://starwars.fandom.com/wiki/Quadanium_steel/Legends"
-revision: 15788484
-archived: 2026-12-02
+revision: 15887450
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Steels]]"
@@ -36,6 +36,7 @@ Quadanium was a registered trademark within the [[Galactic Empire - Legends|Empi
 - [[Star Wars - TIE Fighter (video game)|*Star Wars: TIE Fighter*]]
 - "[[The Stele Chronicles]]" — *[[Star Wars - TIE Fighter (video game)|Star Wars: TIE Fighter]]*
 - [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+- *[[The Rise and Fall of Darth Vader]]*
 - *[[X-Wing - Rogue Squadron|X-Wing: Rogue Squadron]]* (and [[X-Wing - Rogue Squadron (unabridged audiobook)|unabridged audiobook]])
 - *[[X-Wing - Wedge's Gamble|X-Wing: Wedge's Gamble]]* (and [[X-Wing - Wedge's Gamble (unabridged audiobook)|unabridged audiobook]])
 - *[[X-Wing - The Bacta War|X-Wing: The Bacta War]]* (and [[X-Wing - The Bacta War (unabridged audiobook)|unabridged audiobook]])

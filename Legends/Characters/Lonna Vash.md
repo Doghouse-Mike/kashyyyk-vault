@@ -5,8 +5,8 @@ aliases:
   - "Master Vash"
   - "Vash"
 source: "https://starwars.fandom.com/wiki/Lonna_Vash"
-revision: 15007500
-archived: 2026-12-02
+revision: 15898514
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -81,7 +81,7 @@ Lonna Vash's role was bigger in the original vision of the developers, [[Obsidia
 
 She was planned to be found by the player on [[M4-78]], a planet populated by droids, where she came searching for Meetra Surik with her Padawan, [[Kaah Ohtok]]. The corresponding conversation Surik has with Vash was even recorded and put in the game file, but, like the incomplete planet, was never used in the actual game. However, as Vash was a Council member shown in an important cut scene, the developers placed her dead body on the also-incomplete Korriban to explain what happened to her.
 
-Master Vash's voiceovers from M4-78 suggest the female Jedi Master in actuality had completely different views from rest of the Jedi Council not only on Surik's exile, but also on dealing with the Sith. Her will to fight pushed her to attack the colonists on the droid planet. Despite her previous statements to Surik at the trial, when player reaches Lonna in the main Behavior Core, the Jedi Master calls the Exile "Jedi", and if the player chooses a dialogue option stating that she's no Jedi, she replies that it depends on the point of view on who can be called by the term "Jedi" and that she actually considered Surik a Jedi.
+Master Vash's voiceovers from M4-78 suggest the Jedi Master in actuality had completely different views from rest of the Jedi Council not only on Surik's exile, but also on dealing with the Sith. Her will to fight pushed her to attack the colonists on the droid planet. Despite her previous statements to Surik at the trial, when player reaches Lonna in the main Behavior Core, the Jedi Master calls the Exile "Jedi", and if the player chooses a dialogue option stating that she's no Jedi, she replies that it depends on the point of view on who can be called by the term "Jedi" and that she actually considered Surik a Jedi.
 
 Although it is never stated what kind of lightsaber Lonna Vash wielded, a lightsaber (the color and type of lightsaber are random) is found in the interrogation chamber. She is shown in cut content wielding a lightsaber with either a cyan or silver blade, but as cut content is not officially canon, this has not been confirmed.
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Lowen"
+aliases:
+  - "Category:Lowen"
+source: "https://starwars.fandom.com/wiki/Category:Lowen"
+revision: 7682456
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lowen
+This category is for [[Lowen]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

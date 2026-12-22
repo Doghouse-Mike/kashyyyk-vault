@@ -1,11 +1,17 @@
 ---
 title: "Category:Tevellans"
+aliases:
+  - "Category:Tevellans"
+source: "https://starwars.fandom.com/wiki/Category:Tevellans"
+revision: 8564303
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tevellans
+This category is for members of the [[Tevellan]] [[Species|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

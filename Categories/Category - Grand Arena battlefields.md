@@ -1,11 +1,17 @@
 ---
 title: "Category:Grand Arena battlefields"
+aliases:
+  - "Category:Grand Arena battlefields"
+source: "https://starwars.fandom.com/wiki/Category:Grand_Arena_battlefields"
+revision: 12945501
+archived: 2026-12-21
+categories:
+  - "[[Category - Vespaara locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Grand Arena battlefields
+This category is for battlefields in the [[Grand Arena]] on [[Vespaara]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

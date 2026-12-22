@@ -1,11 +1,19 @@
 ---
 title: "Category:Tragan Cluster locations"
+aliases:
+  - "Category:Tragan Cluster locations"
+source: "https://starwars.fandom.com/wiki/Category:Tragan_Cluster_locations"
+revision: 15144890
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - New Territories locations]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tragan Cluster locations
+Locations in the [[Tragan Cluster - Legends|Tragan Cluster]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

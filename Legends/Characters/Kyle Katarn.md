@@ -8,8 +8,8 @@ aliases:
   - "Kyle Katarn/LEGO"
   - "Unidentified bearded individual"
 source: "https://starwars.fandom.com/wiki/Kyle_Katarn"
-revision: 15816076
-archived: 2026-12-02
+revision: 15901873
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Army personnel]]"
   - "[[Category - Authors]]"

@@ -1,11 +1,17 @@
 ---
 title: "Category:Acklays"
+aliases:
+  - "Category:Acklays"
+source: "https://starwars.fandom.com/wiki/Category:Acklays"
+revision: 6468249
+archived: 2026-12-21
+categories:
+  - "[[Category - Individual creatures by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Acklays
+This category is for [[Acklay - Legends|Acklays]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

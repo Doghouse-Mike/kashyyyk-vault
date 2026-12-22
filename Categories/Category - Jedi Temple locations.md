@@ -1,15 +1,28 @@
 ---
 title: "Category:Jedi Temple locations"
+aliases:
+  - "Category:Jedi Temple locations"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_Temple_locations"
+revision: 15089823
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi temples]]"
+  - "[[Category - Temple Precinct locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations within the [[Jedi Temple - Legends|Jedi Temple]] on [[Coruscant - Legends|Coruscant]].
 
-# Jedi Temple locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_del_Templo_Jedi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%90%E1%83%AB%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jedi_Tap%C4%B1na%C4%9F%C4%B1_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (135)
+## Pages in this category (136)
 
 - [[Alek-5]]
 - [[Analysis Rooms]]
@@ -18,6 +31,7 @@ tags:
 - [[Bay seven]]
 - [[Black Vault]]
 - [[Brightpetal conference room]]
+- [[Category - Jedi Temple living quarters|Category:Jedi Temple living quarters]]
 - [[Chamber of Conclave]]
 - [[Chamber of Conclave - Legends|Chamber of Conclave/Legends]]
 - [[Chamber of Judgment]]

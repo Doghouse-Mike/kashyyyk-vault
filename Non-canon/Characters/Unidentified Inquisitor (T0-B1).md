@@ -3,8 +3,8 @@ title: "Unidentified Inquisitor (T0-B1)"
 aliases:
   - "Unidentified Sith (T0-B1)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Inquisitor_(T0-B1)"
-revision: 15687262
-archived: 2026-12-03
+revision: 15903087
+archived: 2026-12-21
 categories:
   - "[[Category - Humanoids]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -89,6 +89,9 @@ The Inquisitor was developed for "[[T0-B1 (short film)|T0-B1]]," a short film in
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - Visions Filmmaker Focus|Star Wars: Visions Filmmaker Focus]]* — "[[Star Wars - Visions Filmmaker Focus#T0-B1|T0-B1]]"
+- [【特別番組】スター・ウォーズ：ビジョンズ 全世界配信記念 | Disney+ (ディズニープラス)](https://www.youtube.com/watch?v=7wv95d_OX4Q) on the [Japanese](https://en.wikipedia.org/wiki/Japanese_language) [[Disney+]] [YouTube channel](https://www.youtube.com/c/disneyplusjp) ([backup link](https://web.archive.org/web/20231006173619/https://www.youtube.com/watch?v=7wv95d_OX4Q))
+- ["T0-B1" Episode Guide | Star Wars: Visions](https://www.starwars.com/series/star-wars-visions/episode-guide-t0-b1) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210927170849/https://www.starwars.com/series/star-wars-visions/episode-guide-t0-b1))
+- [*Visions* Revisited: 5 Highlights from "T0-B1"](https://www.starwars.com/news/star-wars-visions-highlights-t0-b1) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20211007144102/https://www.starwars.com/news/star-wars-visions-highlights-t0-b1))
 - [*Star Wars: Visions* Posters Celebrate the Art of Anime](https://www.starwars.com/news/star-wars-visions-posters) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20211007183742/https://www.starwars.com/news/star-wars-visions-posters))
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

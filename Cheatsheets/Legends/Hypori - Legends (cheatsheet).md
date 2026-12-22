@@ -70,7 +70,7 @@ tags:
 > **Affiliation:** [[Galactic Republic - Legends]], [[Trade Federation - Legends]], [[Baktoid Armor Workshop - Legends]], [[Techno Union - Legends]], [[Order of the Sith Lords]], [[Confederacy of Independent Systems - Legends]], [[Zann Consortium - Legends]]  
 
 > [!tip] Trade & places
-> **Points of interest:** [[Hypori droid factory]]  
+> **Points of interest:** [[Hypori droid factory (2)]]  
 
 ## Through the eras
 

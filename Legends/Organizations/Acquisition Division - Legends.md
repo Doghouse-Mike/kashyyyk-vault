@@ -3,8 +3,8 @@ title: "Acquisition Division/Legends"
 aliases:
   - "Acquisition Division/Legends"
 source: "https://starwars.fandom.com/wiki/Acquisition_Division/Legends"
-revision: 15757378
-archived: 2026-12-02
+revision: 15906026
+archived: 2026-12-21
 categories:
   - "[[Category - Jedi Order organizations]]"
   - "[[Category - Legends articles]]"
@@ -35,7 +35,7 @@ The **Acquisition Division** of the [[Jedi Order - Legends|Jedi Order]] was resp
 
 Recruiters were tasked with using the information in the Kyber crystal to seek out and recruit those infants who showed potential, taking them from their families or guardians. While the Jedi did seek permission from the birth parents as to whether the child might be raised in the Order, the Jedi were given legal authority to take custody of any and all Force-sensitives. If a potential Force-user was identified in later stages of development, a positive test result might not have been definitive in judging their potential to become a Jedi. Special equipment was used in testing their perception and preternatural abilities, such as the [[Jedi testing screen - Legends|testing screen]].[^TJP-1]
 
-Recruiter [[The Dark Woman|An'ya Kuro]] was responsible for the recruitment of future [[Jedi High Council - Legends|High Council member]] [[Ki-Adi-Mundi - Legends|Ki-Adi-Mundi]] at the late age of four,[^SWR-3] while the nine-year-old [[Anakin Skywalker - Legends|Anakin Skywalker]] was discovered by non-Recruiter [[Qui-Gon Jinn - Legends|Qui-Gon Jinn]] on distant [[Tatooine - Legends|Tatooine]]. [[Roan Shryne]], discovered by a recruiter and taken to the Temple at the age of three, was later offered a post in the Acquisition Division, but turned it down.[^DL-2]
+Recruiter [[The Dark Woman|An'ya Kuro]] was responsible for the recruitment of future [[Jedi High Council - Legends|High Council member]] [[Ki-Adi-Mundi - Legends|Ki-Adi-Mundi]] at the late age of four,[^SWR-3] while the nine-year-old [[Anakin Skywalker - Legends|Anakin Skywalker]] was discovered by non-Recruiter [[Qui-Gon Jinn - Legends|Qui-Gon Jinn]] on distant [[Tatooine - Legends|Tatooine]]. [[Roan Shryne - Legends|Roan Shryne]], discovered by a recruiter and taken to the Temple at the age of three, was later offered a post in the Acquisition Division, but turned it down.[^DL-2]
 
 ## Appearances
 

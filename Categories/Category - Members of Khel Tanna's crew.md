@@ -1,11 +1,17 @@
 ---
 title: "Category:Members of Khel Tanna's crew"
+aliases:
+  - "Category:Members of Khel Tanna's crew"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_Khel_Tanna's_crew"
+revision: 15706084
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Jabba's criminal empire members]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of Khel Tanna's crew
+This category is for members of [[Khel Tanna's crew]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,15 +3,15 @@ title: "Twi'LekEntertainer"
 aliases:
   - "Nathan Hathaway Adams"
 source: "https://starwars.fandom.com/wiki/Twi'LekEntertainer"
-revision: 15875150
-archived: 2026-12-03
+revision: 15891114
+archived: 2026-12-21
 categories:
   - "[[Category - What's The Story_ authors]]"
 kind: "People"
 tags:
   - fandom/starwars
 ---
-"**Twi'LekEntertainer**",[^Blog-1] real name **Nathaniel Hathaway Adams**,[^Exploring-2] was the username of the individual who wrote the backstory of [[Silya Shessaun - Legends|Silya Shessaun]] appearing in the [[Databank (original)|Databank]], through the *[[What's The Story_|What's The Story?]]* feature of [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]]. The entry was elaborated on by [[Master Starkeiller]], [[Greg Mitchell]], and [[ShadowCultist|Evan Burger]].
+"**Twi'LekEntertainer**",[^Blog-1] real name **Nathan Hathaway Adams**,[^Exploring-2] was the username of the individual who wrote the backstory of [[Silya Shessaun - Legends|Silya Shessaun]] appearing in the [[Databank (original)|Databank]], through the *[[What's The Story_|What's The Story?]]* feature of [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]]. The entry was elaborated on by [[Master Starkeiller]], [[Greg Mitchell]], and [[ShadowCultist|Evan Burger]].
 
 ## Works
 

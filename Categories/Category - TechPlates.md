@@ -1,11 +1,17 @@
 ---
 title: "Category:TechPlates"
+aliases:
+  - "Category:TechPlates"
+source: "https://starwars.fandom.com/wiki/Category:TechPlates"
+revision: 12388612
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends reference works]]"
+  - "[[Category - Reference artworks]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# TechPlates
+[[Acme Archives Direct]] TechPlates
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:High Priestesses"
+aliases:
+  - "Category:High Priestesses"
+source: "https://starwars.fandom.com/wiki/Category:High_Priestesses"
+revision: 14786127
+archived: 2026-12-21
+categories:
+  - "[[Category - Religious workers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# High Priestesses
+Individuals with the title [[High Priestess]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

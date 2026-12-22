@@ -5,8 +5,8 @@ aliases:
   - "Lucien Dray"
   - "Master Lucien"
 source: "https://starwars.fandom.com/wiki/Lucien_Draay"
-revision: 15553723
-archived: 2026-12-02
+revision: 15893491
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Humans]]"
@@ -308,8 +308,8 @@ The character of Lucien Draay first appeared in *[[Star Wars - Knights of the Ol
 [^lost-temple-27]: *[[The Clone Wars - Defenders of the Lost Temple|The Clone Wars: Defenders of the Lost Temple]]*
 [^kotorcg-28]: *[[Knights of the Old Republic Campaign Guide]]*
 [^kotor31-29]: [[Knights of the Old Republic 31|*Knights of the Old Republic* 31]]
-[^miller9-30]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
-[^miller35-31]: [*Star Wars: Knights of the Old Republic #35*](https://www.farawaypress.com/comics/swknights/swkotor35.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922111352/https://www.farawaypress.com/comics/swknights/swkotor35.html)) |
+[^miller9-30]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
+[^miller35-31]: [*Star Wars: Knights of the Old Republic #35*](https://www.farawaypress.com/comics/swknights/swkotor35.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922111352/https://www.farawaypress.com/comics/swknights/swkotor35.html)) |
 | --- |
 
 | The [[Jedi High Council - Legends\|Jedi High Council]] ([[3963 BBY]]) |

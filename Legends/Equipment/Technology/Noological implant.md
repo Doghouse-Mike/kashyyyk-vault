@@ -3,8 +3,8 @@ title: "Noological implant"
 aliases:
   - "Noological implants"
 source: "https://starwars.fandom.com/wiki/Noological_implant"
-revision: 15598381
-archived: 2026-12-02
+revision: 15892601
+archived: 2026-12-21
 categories:
   - "[[Category - Cybernetic implants]]"
   - "[[Category - Legends articles]]"
@@ -17,7 +17,7 @@ tags:
 
 ## Appearances
 
-- *[[SkyeWalkers - A Clone Wars Story|SkyeWalkers: A Clone Wars Story]]*
+- *[[SkyeWalkers - A Clone Wars Story|SkyeWalkers: A Clone Wars Story]]* (First mentioned)
 
 ## Notes and references
 

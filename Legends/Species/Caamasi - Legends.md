@@ -4,8 +4,8 @@ aliases:
   - "Caamasi/Legends"
   - "Camaasi"
 source: "https://starwars.fandom.com/wiki/Caamasi/Legends"
-revision: 15793000
-archived: 2026-12-02
+revision: 15894398
+archived: 2026-12-21
 categories:
   - "[[Category - Core Worlds sentient species]]"
   - "[[Category - Legends articles]]"
@@ -52,7 +52,7 @@ tags:
 > ―[[Elegos A'Kla]]
 >
 
-The **Caamasi** (pronounced /[kɑɑ'mɑsi](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) were a [[Sentience - Legends|sentient]] [[Mammal - Legends|mammalian]] species of furred [[Humanoid - Legends|humanoids]] known for their compassionate and peace-loving nature; indeed, the name *Caamasi* came to mean "friend from afar" and "stranger to be trusted" in some languages across [[The galaxy - Legends|the galaxy]].
+The **Caamasi** were a [[Sentience - Legends|sentient]] [[Mammal - Legends|mammalian]] species of furred [[Humanoid - Legends|humanoids]] known for their compassionate and peace-loving nature; indeed, the name *Caamasi* came to mean "friend from afar" and "stranger to be trusted" in some languages across [[The galaxy - Legends|the galaxy]].
 
 ## Biology and appearance
 
@@ -132,4 +132,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Caamasi)
 
 - Related categories:
-- Caamasi
+- [[Category - Caamasi|Caamasi]]

@@ -14,8 +14,8 @@ aliases:
   - "Taher'ai"
   - "Tahiri"
 source: "https://starwars.fandom.com/wiki/Tahiri_Veila"
-revision: 15771201
-archived: 2026-12-03
+revision: 15889002
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Darkmeld]]"
@@ -466,7 +466,9 @@ Once she officially became Darth Caedus' apprentice, Tahiri Veila made great str
 
 ### Lightsaber skills
 
-As a [[Jedi training - Legends|trained]] Jedi Knight, Tahiri Veila was skilled in both [[Force power - Legends|Force-based techniques]] and [[Lightsaber combat - Legends|lightsaber combat]]. When necessary, Veila combined her swordsmanship with hand-to-hand combat skills, which she demonstrated in a duel with Leia Organa Solo during the Second Galactic Civil War.[^Inferno-28] Like many modern Jedi, and thus in contrast to the [[Jedi Order - Legends|original Order]], Veila carried a [[Blaster pistol - Legends|blaster pistol]] as a sidearm in addition to her lightsaber.[^Revelation-9] During her duel with Ben Skywalker, Tahiri Veila used [[Tràkata - Legends|Tràkata]] to great effect. Skywalker forced her lightsaber aside, so Tahiri switched her lightsaber off and on so fast Skywalker barely had time to react, allowing her to extend the blade to where his throat had been just moments before.[^Invincible-8]
+As a [[Jedi training - Legends|trained]] Jedi Knight, Tahiri Veila was skilled in both [[Force power - Legends|Force-based techniques]] and [[Lightsaber combat - Legends|lightsaber combat]]. When necessary, Veila combined her swordsmanship with hand-to-hand combat skills, which she demonstrated in a duel with Leia Organa Solo during the Second Galactic Civil War.[^Inferno-28] She developed an aggressive style that mixed Jedi, Yuuzhan Vong, and Sand People styles of combat into one, taking down several Yuuzhan Vong Warriors in single combat over the course of the war despite her young age. Her style emphisized acrobatics and martial arts, often using kicks in her attacks along with rapid strikes.
+
+Like many modern Jedi, and thus in contrast to the [[Jedi Order - Legends|original Order]], Veila carried a [[Blaster pistol - Legends|blaster pistol]] as a sidearm in addition to her lightsaber.[^Revelation-9] During her duel with Ben Skywalker, Tahiri Veila used [[Tràkata - Legends|Tràkata]] to great effect. Skywalker forced her lightsaber aside, so Tahiri switched her lightsaber off and on so fast Skywalker barely had time to react, allowing her to extend the blade to where his throat had been just moments before.[^Invincible-8]
 
 ### Force powers
 
@@ -474,7 +476,7 @@ As a [[Jedi training - Legends|trained]] Jedi Knight, Tahiri Veila was skilled i
 
 Tahiri's potential in the Force demonstrated at a young age, being able to find things others couldn't and sense danger, along with having a precognitive dream from a young age. While she may have initially struggled with [[Telekinesis - Legends|telekinesis]],[^The-Golden-Globe-1] she succeeded in dislodging a boulder from a cave wall at a considerable distance and, with Anakin Solo's assistance, lifted five more large stones so as to pin down a Krayt dragon's tail.[^Promises-5] She also learned the ability to [[Alter Environment|maneuver mist currents]], moving or changing them to whatever shape she liked.[^Anakin-s-Quest-13]
 
-As Tahiri grew older, her skill in the Force grew with her. By the time of the Yuuzhan Vong War, her telekinetic abilities advanced to the point of being able to condense the air around Master Shapers Mezhan Kwaad, Yal Phaath, and Adept Nen Yim, during her captivity.[^Conquest-2] She was able to sense the presence and danger to Kelbis Nu.[^Rebirth-17]
+As Tahiri grew older, her skill in the Force grew with her. By the time of the Yuuzhan Vong War, her telekinetic abilities advanced to the point of being able to condense the air around Master Shapers Mezhan Kwaad, Yal Phaath, and Adept Nen Yim, during her captivity.[^Conquest-2] She was able to sense the presence and danger to Kelbis Nu.[^Rebirth-17] She possessed a powerful will, being able to resist the influences of Lord Nyax by channeling her pain, moving when even Luke had difficulty, and was able to almost disappear in the Force allowing her to launch a surprise attack that severally injured Nyax.[^Rebel-Stand-12]
 
 #### As a Sith Lord
 

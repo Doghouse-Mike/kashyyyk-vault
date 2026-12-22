@@ -1,8 +1,8 @@
 ---
 title: "Doc (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Doc_(disambiguation)"
-revision: 15727274
-archived: 2026-12-02
+revision: 15891996
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -46,6 +46,6 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Doc)
 - [español](https://starwars.fandom.com/es/wiki/Doc)
-- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%89%E3%82%AF)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%89%E3%82%AF%EF%BC%88%E6%9B%96%E6%98%A7%E3%81%95%E5%9B%9E%E9%81%BF%EF%BC%89)
 
 \

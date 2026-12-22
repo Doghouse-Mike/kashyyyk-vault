@@ -8,8 +8,8 @@ aliases:
   - "Lord Adasca"
   - "Lord Arkoh Adasca"
 source: "https://starwars.fandom.com/wiki/Arkoh_Adasca"
-revision: 15794423
-archived: 2026-12-02
+revision: 15893552
+archived: 2026-12-21
 categories:
   - "[[Category - Businesspeople]]"
   - "[[Category - House of Adasca]]"
@@ -178,9 +178,9 @@ Arkoh Adasca first appeared in *[[Star Wars - Knights of the Old Republic - Nigh
 [^adjudicator-15]: "[[The Adjudicator Special Report - The Colonies|The Adjudicator Special Report: The Colonies]]" — [[Knights of the Old Republic 23|*Knights of the Old Republic* 23]]
 [^tor-16]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Adasca BioMechanical"
 [^kotorcg-17]: *[[Knights of the Old Republic Campaign Guide]]*
-[^jjm16-18]: [*Star Wars: Knights of the Old Republic #16*](https://www.farawaypress.com/comics/swknights/swkotor16.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211141748/https://www.farawaypress.com/comics/swknights/swkotor16.html))
-[^jjm17-19]: [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
-[^jjm18-20]: [*Star Wars: Knights of the Old Republic #18*](https://www.farawaypress.com/comics/swknights/swkotor18.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211064659/https://www.farawaypress.com/comics/swknights/swkotor18.html))
+[^jjm16-18]: [*Star Wars: Knights of the Old Republic #16*](https://www.farawaypress.com/comics/swknights/swkotor16.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141748/https://www.farawaypress.com/comics/swknights/swkotor16.html))
+[^jjm17-19]: [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
+[^jjm18-20]: [*Star Wars: Knights of the Old Republic #18*](https://www.farawaypress.com/comics/swknights/swkotor18.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211064659/https://www.farawaypress.com/comics/swknights/swkotor18.html))
 
 In other languages
 

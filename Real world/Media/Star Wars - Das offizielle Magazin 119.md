@@ -1,8 +1,8 @@
 ---
 title: "Star Wars - Das offizielle Magazin 119"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_119"
-revision: 15271705
-archived: 2026-12-03
+revision: 15890689
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -61,3 +61,7 @@ Newsstand cover
 ## Notes and references
 
 [^Jedi-Bibliothek-1]: [Cover und Vorschauseiten zum *Offiziellen Star Wars Magazin* #119](https://jedi-bibliothek.de/2025/09/cover-und-vorschau-offizielles-star-wars-magazin-jotw-119/) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250923212644/https://jedi-bibliothek.de/2025/09/cover-und-vorschau-offizielles-star-wars-magazin-jotw-119/))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_119)

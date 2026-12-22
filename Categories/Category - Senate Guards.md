@@ -1,18 +1,28 @@
 ---
 title: "Category:Senate Guards"
+aliases:
+  - "Category:Senate Guards"
+source: "https://starwars.fandom.com/wiki/Category:Senate_Guards"
+revision: 15619387
+archived: 2026-12-22
+categories:
+  - "[[Category - Senate Guard]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Senate Guard - Legends|Senate Guard]].
 
-# Senate Guards
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Senato_Muhaf%C4%B1zlar%C4%B1_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (25)
 
 - [[Anjavay Rosit]]
 - [[Bail Falcris]]
+- [[Category - Senate Commandos|Category:Senate Commandos]]
 - [[Isaru Omin]]
 - [[Jaller Obrim]]
 - [[Jesra Loture]]

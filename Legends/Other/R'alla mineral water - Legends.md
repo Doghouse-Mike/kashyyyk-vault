@@ -3,8 +3,8 @@ title: "R'alla mineral water/Legends"
 aliases:
   - "R'alla mineral water/Legends"
 source: "https://starwars.fandom.com/wiki/R'alla_mineral_water/Legends"
-revision: 14982033
-archived: 2026-12-02
+revision: 15905944
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Waters]]"
@@ -22,7 +22,7 @@ tags:
 
 **R'alla mineral water** was [[Water - Legends|water]] that came from the springs of [[R'alla]], and was in much demand.
 
-[[Han Solo - Legends|Han Solo]], [[Chewbacca - Legends|Chewbacca]] and [[Reck Desh]] once [[Rampa Rapids|transported]] it to [[Rampa III]].
+[[Han Solo - Legends|Han Solo]], [[Chewbacca - Legends|Chewbacca]] and [[Reck Desh]] once [[Rampa Rapids - Legends|transported]] it to [[Rampa III]].
 
 ## Appearances
 

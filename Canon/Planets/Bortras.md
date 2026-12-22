@@ -1,8 +1,8 @@
 ---
 title: "Bortras"
 source: "https://starwars.fandom.com/wiki/Bortras"
-revision: 15881881
-archived: 2026-12-02
+revision: 15901956
+archived: 2026-12-21
 categories:
   - "[[Category - Astronomical objects in the Outer Rim Territories]]"
   - "[[Category - Astronomical objects in the Western Reaches]]"
@@ -55,7 +55,7 @@ Bortras was an astronomical object[^Pilots-3] in the [[Bortras system]] of the [
 
 Starfighters of the New Republic (emblem pictured) engaged an Imperial convoy near Bortras.
 
-[[Standard week|Weeks]] prior to the [[Galactic Concordance|end]] of the [[Galactic Civil War]][^Pilots-3] in [[5 ABY]],[^Timelines-4] [[New Republic]] [[Starfighter|starfighters]] engaged a [[Galactic Empire]] [[Convoy|convoy]] near Bortras. During the engagement, [[New Republic pilot]] [[Trogus Hox]] was tailed by a [[TIE - IN interceptor|TIE interceptor]] that he was unable to shake and shouted at fellow pilot [[Phrate Dion]], who was heavily fatigued and struggling to keep up with them, to take a shot. Dion's shot struck the [[Interceptor|interceptor]]'s starboard wing, which caused it to crash into Hox's [[X-wing starfighter]], [[Death|killing]] him.[^Pilots-3]
+[[Standard week|Weeks]] prior to the [[Galactic Concordance|end]] of the [[Galactic Civil War]][^Pilots-3] in [[5 ABY]],[^Timelines-4] [[New Republic]] [[Starfighter|starfighters]] engaged a [[Galactic Empire]] [[Convoy|convoy]] near Bortras. During the engagement, [[New Republic pilot]] [[Trogus Hox]] was tailed by a [[TIE - IN interceptor|TIE interceptor]] that he was unable to shake and shouted at fellow [[Pilot|pilot]] [[Phrate Dion]], who was heavily fatigued and struggling to keep up with them, to take a shot. Dion's shot struck the [[Interceptor|interceptor]]'s starboard wing, which caused it to crash into Hox's [[X-wing starfighter]], [[Death|killing]] him.[^Pilots-3]
 
 After the war, Dion spoke about the engagement near Bortras in an interview with [[New Republic Senate]] [[Aide|aide]] [[Lasen Jorpal]]. The interview was planned to be part of the exhibition [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] at the [[Museum for Galactic Conflict|Museum of Galactic Conflict]] on Coruscant. However, the exhibition's funding was pulled, resulting in the interview going unpublished until after the [[Battle of Exegol]][^Pilots-3] in [[35 ABY]],[^Timelines-4] when former Alliance pilot [[Wedge Antilles]] included it in his [[Book|book]], also titled [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]], written with assistance from the [[Protocol droid|protocol droid]] [[M-3PO (Emtrey)|M-3PO]].[^Pilots-3]
 

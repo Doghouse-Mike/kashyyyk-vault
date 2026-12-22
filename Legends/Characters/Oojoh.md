@@ -1,8 +1,8 @@
 ---
 title: "Oojoh"
 source: "https://starwars.fandom.com/wiki/Oojoh"
-revision: 15355968
-archived: 2026-12-02
+revision: 15893507
+archived: 2026-12-21
 categories:
   - "[[Category - Ho'Din]]"
   - "[[Category - Jedi trainees of the Jedi Order]]"
@@ -170,7 +170,7 @@ The Padawan first appeared in the [[Star Wars comic books|comic book]] [[Knights
 [^Knights-of-the-Old-Republic-35-14]: [[Knights of the Old Republic 35|*Knights of the Old Republic* 35]]
 [^KOTOR48-15]: [[Knights of the Old Republic 48|*Knights of the Old Republic* 48]]
 [^DH-16]: [Star Wars: Knights of the Old Republic #1](https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200218120523/https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1))
-[^Miller-17]: [*Star Wars: Knights of the Old Republic/Rebellion #0*](https://www.farawaypress.com/comics/swknights/swkotor0.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200221132303/https://www.farawaypress.com/comics/swknights/swkotor0.html))
+[^Miller-17]: [*Star Wars: Knights of the Old Republic/Rebellion #0*](https://www.farawaypress.com/comics/swknights/swkotor0.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200221132303/https://www.farawaypress.com/comics/swknights/swkotor0.html))
 
 In other languages
 

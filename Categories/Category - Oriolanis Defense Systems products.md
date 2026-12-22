@@ -1,11 +1,16 @@
 ---
 title: "Category:Oriolanis Defense Systems products"
+aliases:
+  - "Category:Oriolanis Defense Systems products"
+source: "https://starwars.fandom.com/wiki/Category:Oriolanis_Defense_Systems_products"
+revision: 10061892
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Oriolanis Defense Systems products
+For all products manufactured by [[Oriolanis Defense Systems - Legends|Oriolanis Defense Systems]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

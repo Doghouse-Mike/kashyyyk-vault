@@ -1,11 +1,18 @@
 ---
 title: "Category:Quor'sav"
+aliases:
+  - "Category:Quor'sav"
+source: "https://starwars.fandom.com/wiki/Category:Quor'sav"
+revision: 4621484
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Quor'sav culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Quor'sav
+This category is for [[Quor'sav]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

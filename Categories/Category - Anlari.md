@@ -1,11 +1,17 @@
 ---
 title: "Category:Anlari"
+aliases:
+  - "Category:Anlari"
+source: "https://starwars.fandom.com/wiki/Category:Anlari"
+revision: 12009570
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Anlari
+This category is for members of the [[Anlari]] [[Species|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

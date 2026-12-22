@@ -1,8 +1,8 @@
 ---
 title: "Rishi"
 source: "https://starwars.fandom.com/wiki/Rishi"
-revision: 15834669
-archived: 2026-12-02
+revision: 15890444
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic planets]]"
@@ -99,6 +99,7 @@ Rishi first appeared in the new *[[Star Wars]]* [[Canon|canon]] in "[[Rookies (e
 - [[Where in the Galaxy Are the Worlds of Rogue One_|Where in the Galaxy Are the Worlds of *Rogue One*?]] on [[StarWars.com]] ([article](https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-rogue-one)) ([backup link](https://web.archive.org/web/20191010040646/https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-rogue-one))
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 - *[[Star Wars - Galaxy's Edge - Traveler's Guide to Batuu|Star Wars: Galaxy's Edge: Traveler's Guide to Batuu]]*
+- *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 - *[[Star Wars Droids Guide to a Galaxy Far, Far Away]]*
 - "[[Mustafar and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) (Appears as point(s) on [[The galaxy|galactic]] map(s))
@@ -131,4 +132,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Rishi)
 
 - Related categories:
-- Rishi locations
+- [[Category - Rishi locations|Rishi locations]]

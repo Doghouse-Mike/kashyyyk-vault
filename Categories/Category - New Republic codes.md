@@ -1,11 +1,22 @@
 ---
 title: "Category:New Republic codes"
+aliases:
+  - "Category:New Republic codes"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_codes"
+revision: 12361652
+archived: 2026-12-22
+categories:
+  - "[[Category - Codes]]"
+  - "[[Category - New Republic]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for codes used by the [[New Republic - Legends|New Republic]].
 
-# New Republic codes
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeni_Cumhuriyet_kodlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

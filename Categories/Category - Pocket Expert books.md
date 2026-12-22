@@ -1,11 +1,16 @@
 ---
 title: "Category:Pocket Expert books"
+aliases:
+  - "Category:Pocket Expert books"
+source: "https://starwars.fandom.com/wiki/Category:Pocket_Expert_books"
+revision: 15772347
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon Young Readers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pocket Expert books
+Books in DK's "Pocket Experts" series.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

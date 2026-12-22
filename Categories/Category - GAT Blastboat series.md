@@ -1,11 +1,22 @@
 ---
 title: "Category:GAT Blastboat series"
+aliases:
+  - "Category:GAT Blastboat series"
+source: "https://starwars.fandom.com/wiki/Category:GAT_Blastboat_series"
+revision: 15663951
+archived: 2026-12-21
+categories:
+  - "[[Category - Blastboat classes]]"
+  - "[[Category - Sienar Fleet Systems products]]"
+  - "[[Category - Starship class variants and subclasses]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for models of the [[GAT Blastboat series]].
 
-# GAT Blastboat series
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:GAT_Patlamabotu_serisi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

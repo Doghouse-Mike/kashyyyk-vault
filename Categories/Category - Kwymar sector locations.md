@@ -1,15 +1,26 @@
 ---
 title: "Category:Kwymar sector locations"
+aliases:
+  - "Category:Kwymar sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Kwymar_sector_locations"
+revision: 15608301
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Kwymar sector]].
 
-# Kwymar sector locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%A3%E1%83%90%E1%83%98%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (60)
+## Pages in this category (65)
 
 - [[Artus Five]]
 - [[Artus Prime]]
@@ -17,6 +28,11 @@ tags:
 - [[Artus system]]
 - [[Bizikia system]]
 - [[Bizikia system - Legends|Bizikia system/Legends]]
+- [[Category - Doniphon locations|Category:Doniphon locations]]
+- [[Category - Jelucan locations|Category:Jelucan locations]]
+- [[Category - Listehol system locations|Category:Listehol system locations]]
+- [[Category - Tantive system locations|Category:Tantive system locations]]
+- [[Category - Telos system locations|Category:Telos system locations]]
 - [[Doniphon]]
 - [[Doniphon system]]
 - [[Doniphon system - Legends|Doniphon system/Legends]]

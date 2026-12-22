@@ -1,11 +1,18 @@
 ---
 title: "Category:Jedi apprentices"
+aliases:
+  - "Category:Jedi apprentices"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_apprentices"
+revision: 15574266
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi of the Jedi clans]]"
+  - "[[Category - Jedi trainees]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jedi apprentices
+This category is for [[Jedi apprentice (Empire)|Jedi apprentices]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

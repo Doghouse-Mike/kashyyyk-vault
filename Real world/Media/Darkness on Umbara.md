@@ -1,8 +1,8 @@
 ---
 title: "Darkness on Umbara"
 source: "https://starwars.fandom.com/wiki/Darkness_on_Umbara"
-revision: 15565785
-archived: 2026-12-02
+revision: 15897458
+archived: 2026-12-21
 categories:
   - "[[Category - 2011 releases]]"
   - "[[Category - Canon media]]"
@@ -58,7 +58,7 @@ tags:
 > ―Clone troopers Tup and Jesse
 >
 
-Aboard their command [[Acclamator-class transgalactic military assault ship|ship]], [[Anakin Skywalker]] and [[Obi-Wan Kenobi]] discuss their attack strategy against the Umbaran capital city, which is defended by both [[Confederacy of Independent Systems|Confederate]] and local [[Umbaran|militia forces]]. Joined by [[Rex]] and [[Fives]], Anakin prepares to repel enemy reinforcements striking against Obi-Wan's joint attack with [[Jedi]] Masters [[Saesee Tiin]] and [[Pong Krell]].
+Aboard their command [[Acclamator-class transgalactic military assault ship|ship]], [[Anakin Skywalker]] and [[Obi-Wan Kenobi]] discuss their attack strategy against the [[Umbara|Umbaran]] capital city, which is defended by both [[Confederacy of Independent Systems|Confederate]] and local [[Umbaran|militia forces]]. Joined by [[Rex]] and [[Fives]], Anakin prepares to repel enemy reinforcements striking against Obi-Wan's joint attack with [[Jedi]] Masters [[Saesee Tiin]] and [[Pong Krell]].
 
 Amidst heavy flak fire, the [[Galactic Republic|Republic]] [[All Terrain Reconnaissance Transport|AT-RT]] forces take out the [[Impeding Assault Tank|Umbaran tanks]], allowing the [[Low Altitude Assault Transport - infantry|transports]] to set down their load of [[Clone trooper|clone troopers]]. But the assault is hampered by the planet's natural murkiness and foggy conditions, as well as the local wildlife, [[Vixus|one of which]] nearly claims the lives of Fives and [[Hardcase]], though Fives kills it with a [[Thermal detonator (2)|thermal detonator]]. When Anakin Skywalker and his clones take a break before preparing for their mission, the Umbarans execute a sneak attack, forcing them to retreat. An airstrike by Master [[Pong Krell|Krell]] saves them just in time, but Krell approaches Anakin with a disconcerting message: Anakin is to return to [[Coruscant]] and meet with [[Supreme Chancellor]] [[Darth Sidious|Palpatine]], for reasons unknown. Reluctant to leave his troops in the midst of battle, Anakin nevertheless relinquishes command over his troops to Master Krell and makes the journey to the Republic capital.
 
@@ -128,12 +128,12 @@ Droid models
 
 Canon droids
 
-| - [[Assassin droid]]   - [[Scutiger-100 stealth droid]] (First appearance) - [[Astromech droid]]   - [[R-series]]     - [[R2-series astromech droid]]     - [[R4 astromech droid]] |
+| - [[Assassin droid]]   - [[Scutiger-100 stealth droid]] (First appearance) - [[Astromech droid]]   - [[R-series]]     - [[R2-series astromech droid]]     - [[R4-series astromech droid\|R4 astromech droid]] |
 | --- |
 
 Legends droids
 
-| - [[Assassin droid - Legends\|Assassin droid]]   - [[Millicreep - Legends\|Millicreep]] (First appearance) - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[R4 astromech droid - Legends\|R4 astromech droid]] |
+| - [[Assassin droid - Legends\|Assassin droid]]   - [[Millicreep - Legends\|Millicreep]] (First appearance) - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[R4-series astromech droid - Legends\|R4 astromech droid]] |
 | --- |
 
 Events

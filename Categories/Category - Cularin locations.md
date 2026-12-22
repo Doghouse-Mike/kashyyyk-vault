@@ -1,11 +1,20 @@
 ---
 title: "Category:Cularin locations"
+aliases:
+  - "Category:Cularin locations"
+source: "https://starwars.fandom.com/wiki/Category:Cularin_locations"
+revision: 14927731
+archived: 2026-12-21
+categories:
+  - "[[Category - Cularin system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Cularin locations
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Cularin)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

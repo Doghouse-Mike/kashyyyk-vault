@@ -1,11 +1,22 @@
 ---
 title: "Category:Droid models of the Sith Empire"
+aliases:
+  - "Category:Droid models of the Sith Empire"
+source: "https://starwars.fandom.com/wiki/Category:Droid_models_of_the_Sith_Empire"
+revision: 15304428
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid models by affiliation]]"
+  - "[[Category - Sith Empire (reconstituted)]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Droid models officially used by the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]]
 
-# Droid models of the Sith Empire
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Dro%C3%AFdes_de_l%27Empire_Sith_Ressuscit%C3%A9)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Yoda's Republic taskforce"
 source: "https://starwars.fandom.com/wiki/Yoda's_Republic_taskforce"
-revision: 15725345
-archived: 2026-12-03
+revision: 15895396
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic task forces]]"
@@ -46,4 +46,5 @@ Yoda's Republic taskforce was mentioned in [[Star Wars - Complete Vehicles (2018
 
 In other languages
 
+- [español](https://starwars.fandom.com/es/wiki/Fuerza_operativa_de_la_Rep%C3%BAblica_de_Yoda)
 - [Türkçe](https://starwarsturkiye.com/wiki/Yoda%27n%C4%B1n_Cumhuriyet_g%C3%B6rev_g%C3%BCc%C3%BC)

@@ -7,8 +7,8 @@ aliases:
   - "TIE shuttle"
   - "TIE/sh"
 source: "https://starwars.fandom.com/wiki/TIE/sh_VIP_shuttle"
-revision: 15870900
-archived: 2026-12-03
+revision: 15895474
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Shuttle classes]]"
@@ -223,7 +223,7 @@ The TIE/sh VIP shuttle, as depicted in *Galaxy Guide 3: The Empire Strikes Back*
 
 The craft that appears in *The Empire Strikes Back* was first provided its formal classification as a "TIE/sh" in the article "[[Alliance Intelligence Report - TIE Fighters|Alliance Intelligence Report: TIE Fighters]]," written by [[Timothy S. O'Brien]] for the May [[1996]] [[Star Wars Adventure Journal 10|tenth issue]] of the *[[Star Wars Adventure Journal]]*, a supplement to the [[West End Games]] *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]*. Written from an [[In-universe|in-universe]] perspective by Rebel Alliance starfighter pilot Bakki Sourthol, the article designates the ship as a TIE shuttle and also provides its technical specifications,[^AJ10-2] which are reused for the publisher's [[Galaxy Guide 3 - The Empire Strikes Back (Second Edition)|*Galaxy Guide 3: The Empire Strikes Back*'s second edition]], released in [[July]] that year.[^GG3-5] The [[1998]] CD-ROM *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]* by [[LucasArts]] alternatively identifies the craft as a "Transport Shuttle."[^BTM-6]
 
-With the advent of [[Fantasy Flight Games]]' [[Star Wars - Age of Rebellion (roleplaying game)|*Star Wars: Age of Rebellion*]] [[Star Wars Roleplaying|roleplaying game]], the TIE/sh received a new set of technical specifications that differs from its original West End Games stats, as well as a new designation, the TIE/sh VIP shuttle. The July [[2014]] [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]] upgraded its maximum number of passengers from two to four, and specified that it was equipped with a [[Deflector shield - Legends|shield]] generator.[^Age-of-Rebellion-3][^GG3-5] The [[2011]] novel *[[Fate of the Jedi - Conviction|Fate of the Jedi: Conviction]]* by [[Aaron Allston]] had firmly established that the TIE shuttle had only two seats for the Human characters Ben Skywalker and Vestara Khai as a part of the plot,[^Conviction-7] but given that this fact does not necessarily contradict *Age of Rebellion*'s specification that the craft could hold up to four individuals, the article assumes that both sources are correct.[^Age-of-Rebellion-3]
+In [[2009]], *[[Rebellion Era Campaign Guide]]* changed the craft's atmospheric speed to 650 km/h,[^RECG-4] overwriting the original 1,050 km/h statistic from *Galaxy Guide 3: The Empire Strikes Back*'s second edition.[^GG3-5] The advent of [[Fantasy Flight Games]]' [[Star Wars - Age of Rebellion (roleplaying game)|*Star Wars: Age of Rebellion*]] [[Star Wars Roleplaying|roleplaying game]], the TIE/sh received a new set of technical specifications that differs from its original West End Games stats, as well as a new designation, the TIE/sh VIP shuttle. The July [[2014]] [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]] upgraded its maximum number of passengers from two to four, and specified that it was equipped with a [[Deflector shield - Legends|shield]] generator.[^Age-of-Rebellion-3][^GG3-5] The [[2011]] novel *[[Fate of the Jedi - Conviction|Fate of the Jedi: Conviction]]* by [[Aaron Allston]] had firmly established that the TIE shuttle had only two seats for the Human characters Ben Skywalker and Vestara Khai as a part of the plot,[^Conviction-7] but given that this fact does not necessarily contradict *Age of Rebellion*'s specification that the craft could hold up to four individuals, the article assumes that both sources are correct.[^Age-of-Rebellion-3]
 
 The [[Imperial Veterans Expansion Pack|*Imperial Veterans* Expansion Pack]] supplement to Fantasy Flight Games' *[[Star Wars - X-Wing Miniatures Game|Star Wars: X-Wing Miniatures Game]]* also restricts the passenger number to two individuals if the player upgrades their TIE bomber into a TIE shuttle.[^IVEP-23]
 
@@ -276,8 +276,7 @@ The "last resort" option that the game suggests involves a frustrated Captain Br
 
    [TIE shuttle](https://web.archive.org/web/20100414090319/http://starwars.com/databank/starship/tieshuttle/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/starship/tieshuttle/index.html) is defunct)
 - [[The Imperial Warlords - Despoilers of an Empire|The Imperial Warlords: Despoilers of an Empire]]: [Part 2](https://web.archive.org/web/20170614173909/https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-2) is obsolete)
-
-   [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Video clip only)
+- [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Video clip only)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]] (First identified as TIE/sh VIP shuttle)
 - *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]* (Indirect mention only)
 - [Rule the Skies!](https://web.archive.org/web/20170814201418/https://www.fantasyflightgames.com/en/news/2015/12/14/rule-the-skies) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com)  ([original link](https://www.fantasyflightgames.com/en/news/2015/12/14/rule-the-skies) is obsolete)
@@ -320,4 +319,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/TIE/sh_VIP-sukkula)
 
 - Related categories:
-- TIE/sh VIP shuttles
+- [[Category - TIE - sh VIP shuttles|TIE/sh VIP shuttles]]

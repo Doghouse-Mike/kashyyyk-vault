@@ -3,8 +3,8 @@ title: "Rakatan guardian droid"
 aliases:
   - "Ancient droid"
 source: "https://starwars.fandom.com/wiki/Rakatan_guardian_droid"
-revision: 15187145
-archived: 2026-12-02
+revision: 15895668
+archived: 2026-12-21
 categories:
   - "[[Category - Infinite Empire technology]]"
   - "[[Category - Legends articles]]"
@@ -46,7 +46,7 @@ tags:
 
 > "*I am the Overseer. The Builders programmed me to enforce discipline among slaves while this monument to the power of the Star Forge was constructed.*"
 >
-> ―A Rakatan guardian droid on [[Dantooine - Legends|Dantooine]] greeting [[Revan - Legends|Revan]]
+> ―The Overseer, a Rakatan guardian droid on [[Dantooine - Legends|Dantooine]], greeting [[Revan - Legends|Revan]]
 >
 
 The **Rakatan guardian droids** of [[Lehon - Legends|Lehon]] were built by the [[Rakata - Legends|Rakata]] during the height of the [[Infinite Empire - Legends|Infinite Empire]].

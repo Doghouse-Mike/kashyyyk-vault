@@ -1,8 +1,8 @@
 ---
 title: "Red (BDX droid)"
 source: "https://starwars.fandom.com/wiki/Red_(BDX_droid)"
-revision: 15871110
-archived: 2026-12-02
+revision: 15890142
+archived: 2026-12-21
 categories:
   - "[[Category - BDX droids]]"
   - "[[Category - Canon articles]]"
@@ -31,7 +31,7 @@ tags:
 > | Pronouns | He/him[^SWGE-1] |
 > | Plating color | • [[Color\|Red]][^SWGE-1]<br>• White[^SWGE-1] |
 > | **Chronological and political information** | |
-> | Affiliation | • [[Black Spire Outpost]][^SWGE-1]<br>• [[Savi & Son Salvage]]\]\][^SWGE-1] |
+> | Affiliation | • [[Black Spire Outpost]][^SWGE-1]<br>• [[Savi & Son Salvage]][^SWGE-1] |
 
 **Red** was a [[BDX droid]] who was active at [[Savi & Son Salvage]] in [[Black Spire Outpost]] on the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Batuu]][^SWGE-1] by [[34 ABY]].[^GE-date-2] The diminutive biped was a charismatic leader who enjoyed supervising his fellow BDX units and developing plans.[^SWGE-1][^WDWDebutVideo-3]
 

@@ -1,8 +1,8 @@
 ---
 title: "The Young Jedi"
 source: "https://starwars.fandom.com/wiki/The_Young_Jedi"
-revision: 15830638
-archived: 2026-12-03
+revision: 15886025
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -124,7 +124,7 @@ Organisms
 
 Droid models
 
-| - [[Caretaker droid]]   - [[Temple caretaker droid]] - [[Power droid]]   - [[GNK-series power droid]] - [[Remote]]   - [[Marksman-H training remote]] - [[RJ unit]] |
+| - [[Caretaker droid]]   - [[Temple caretaker droid]] - [[Power droid]]   - [[GNK-series power droid]] - [[Remote]]   - [[Marksman-series Remote]]     - [[Marksman-H training remote]] - [[RJ unit]] |
 | --- |
 
 Events

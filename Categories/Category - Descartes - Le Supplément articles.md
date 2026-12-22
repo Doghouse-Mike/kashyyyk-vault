@@ -1,11 +1,17 @@
 ---
 title: "Category:Descartes: Le Supplément articles"
+aliases:
+  - "Category:Descartes: Le Supplément articles"
+source: "https://starwars.fandom.com/wiki/Category:Descartes:_Le_Supplément_articles"
+revision: 14037254
+archived: 2026-12-21
+categories:
+  - "[[Category - Descartes - Le Supplément]]"
+  - "[[Category - Unlicensed roleplaying magazine articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Descartes: Le Supplément articles
+This category is for articles published in *[[Descartes - Le Supplément|Descartes: Le Supplément]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

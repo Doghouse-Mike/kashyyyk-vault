@@ -1,8 +1,8 @@
 ---
 title: "Geezum"
 source: "https://starwars.fandom.com/wiki/Geezum"
-revision: 15060945
-archived: 2026-12-02
+revision: 15898203
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Males]]"
@@ -112,3 +112,4 @@ Geezum was portrayed by [[Peter Allen]][^Blog-8] in the [[1983]] [[Original tril
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Geezum)
+- [polski](https://www.ossus.pl/biblioteka/Geezum)

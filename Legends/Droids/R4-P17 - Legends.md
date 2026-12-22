@@ -3,8 +3,8 @@ title: "R4-P17/Legends"
 aliases:
   - "R4-P17/Legends"
 source: "https://starwars.fandom.com/wiki/R4-P17/Legends"
-revision: 15824496
-archived: 2026-12-02
+revision: 15901280
+archived: 2026-12-21
 categories:
   - "[[Category - Droids of the Galactic Republic]]"
   - "[[Category - Droids with feminine programming]]"
@@ -19,7 +19,7 @@ affiliation:
   - "[[Jedi Order - Legends]]"
   - "[[Galactic Republic - Legends]]"
 model:
-  - "[[R4 astromech droid - Legends]]"
+  - "[[R4-series astromech droid - Legends]]"
   - "[[R4-P astromech droid]]"
 manufacturer:
   - "[[Industrial Automaton - Legends]]"
@@ -44,7 +44,7 @@ tags:
 > | Date destroyed | [[19 BBY - Legends\|19 BBY]], over [[Coruscant - Legends\|Coruscant]][^RotS-1] |
 > | Manufacturer | [[Industrial Automaton - Legends\|Industrial Automaton]][^CharEnc-2] |
 > | Product line | [[R-series - Legends\|R-series]] |
-> | Model | • [[R4 astromech droid - Legends\|R4-series astromech droid]]<br>• [[R4-P astromech droid\|R4-P]][^AotCNovel-3] |
+> | Model | • [[R4-series astromech droid - Legends\|R4-series astromech droid]]<br>• [[R4-P astromech droid\|R4-P]][^AotCNovel-3] |
 > | Class | [[Astromech droid - Legends\|Astromech droid]][^CharEnc-2] |
 > | **Technical specifications** | |
 > | Height | 0.96 [[Meter - Legends\|meters]] (refitted)[^DB-4][^CharEnc-2] |
@@ -68,7 +68,7 @@ tags:
 > ―Obi-Wan Kenobi warns R4 just before her destruction
 >
 
-The droid originally possessed the [[R4 astromech droid - Legends|R4-series's]] trademark conical head dome but was involved in a messy incident while trying to repair a trash compactor on [[Gyndine - Legends|Gyndine]], resulting in the [[Droid - Legends|droid]] being crushed. [[Anakin Skywalker - Legends|Anakin Skywalker]], on a visit to the shipyards to inspect the [[Jedi - Legends|Jedi]] customization to the Delta-7, found R4's wreck and rebuilt her with an [[R2-series astromech droid - Legends|R2-series]] dome.[^DB-4] From that point on the communal property of the [[Jedi Temple - Legends|Jedi Temple]], R4 became the prototype for other [[R4-P astromech droid|integrated droid navigators]] in Jedi ships. As part of the Delta-7, the astromech had a truncated body, which was, after her destruction, permanently attached to the ship.
+The droid originally possessed the [[R4-series astromech droid - Legends|R4-series's]] trademark conical head dome but was involved in a messy incident while trying to repair a trash compactor on [[Gyndine - Legends|Gyndine]], resulting in the [[Droid - Legends|droid]] being crushed. [[Anakin Skywalker - Legends|Anakin Skywalker]], on a visit to the shipyards to inspect the [[Jedi - Legends|Jedi]] customization to the Delta-7, found R4's wreck and rebuilt her with an [[R2-series astromech droid - Legends|R2-series]] dome.[^DB-4] From that point on the communal property of the [[Jedi Temple - Legends|Jedi Temple]], R4 became the prototype for other [[R4-P astromech droid|integrated droid navigators]] in Jedi ships. As part of the Delta-7, the astromech had a truncated body, which was, after her destruction, permanently attached to the ship.
 
 ![R4-P17 defends Obi-Wan Kenobi's from .|220](https://static.wikia.nocookie.net/starwars/images/3/3e/R4-P17_zaps_Jawa.png/revision/latest/scale-to-width-down/800)
 
@@ -138,6 +138,9 @@ George Lucas decided that R4-P17 was of feminine programming as she was primaril
 - *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
 - [[Star Wars - The Clone Wars - Prima's Official Strategy Guide|*Star Wars: The Clone Wars*: Prima's Official Strategy Guide]]
 - [[The Official Star Wars Fact File 62|*The Official Star Wars Fact File* 62]] ARF 1-2: R4-P17
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 77|*Star Wars Insider* 77]]
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Star Wars Q&A|Ask the Master]]" — [[Star Wars Insider 80|*Star Wars Insider* 80]]

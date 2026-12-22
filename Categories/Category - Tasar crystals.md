@@ -1,11 +1,18 @@
 ---
 title: "Category:Tasar crystals"
+aliases:
+  - "Category:Tasar crystals"
+source: "https://starwars.fandom.com/wiki/Category:Tasar_crystals"
+revision: 10702840
+archived: 2026-12-22
+categories:
+  - "[[Category - Crystals]]"
+  - "[[Category - Tasari culture]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tasar crystals
+For all [[Tasar crystal|tasar crystals]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

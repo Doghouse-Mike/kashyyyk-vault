@@ -3,8 +3,8 @@ title: "Beaumont Kin"
 aliases:
   - "Beaumont"
 source: "https://starwars.fandom.com/wiki/Beaumont_Kin"
-revision: 15879095
-archived: 2026-12-02
+revision: 15905619
+archived: 2026-12-21
 categories:
   - "[[Category - Authors]]"
   - "[[Category - Canon articles]]"
@@ -226,6 +226,7 @@ Although *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars:
 
 In other languages
 
+- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%9C%CF%80%CE%BF%CF%8D%CE%BC%CE%BF%CE%BD%CF%84_%CE%9A%CE%B9%CE%BD)
 - [español](https://starwars.fandom.com/es/wiki/Beaumont_Kin)
 - [français](https://starwars.fandom.com/fr/wiki/Beaumont_Kin)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%91%E1%83%9D%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%A2_%E1%83%99%E1%83%98%E1%83%9C%E1%83%98)

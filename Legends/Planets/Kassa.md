@@ -1,8 +1,8 @@
 ---
 title: "Kassa"
 source: "https://starwars.fandom.com/wiki/Kassa"
-revision: 15774073
-archived: 2026-12-02
+revision: 15888787
+archived: 2026-12-21
 categories:
   - "[[Category - Adega system locations]]"
   - "[[Category - Legends articles]]"
@@ -16,6 +16,7 @@ region:
 sector:
   - "[[Auril sector - Legends]]"
 system:
+  - "[[Auril systems]]"
   - "[[Adega system - Legends]]"
 grid_square: "R-6"
 suns:
@@ -37,19 +38,19 @@ tags:
 > | **Astrographical information** | |
 > | Region | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^GW-1][^EAOC-2]<br>• [[The Slice - Legends\|The Slice]][^Region-3] |
 > | Sector | [[Auril sector - Legends\|Auril sector]][^EAOC-2] |
-> | System | [[Adega system - Legends\|Adega system]][^GW-1][^EA-4] |
-> | Grid square | R-6[^EA-4] |
-> | Suns | 2: [[Adega Prime]] and [[Adega Besh]][^GW-1][^EA-4] |
-> | Orbital position | 1[^GW-1][^EA-4] |
-> | Moons | 0[^GW-1][^EA-4] |
+> | System | • [[Auril systems]][^CSWE-4]<br>• [[Adega system - Legends\|Adega system]][^GW-1][^EA-5] |
+> | Grid square | R-6[^EA-5] |
+> | Suns | 2: [[Adega Prime]] and [[Adega Besh]][^GW-1][^EA-5] |
+> | Orbital position | 1[^GW-1][^EA-5] |
+> | Moons | 0[^GW-1][^EA-5] |
 > | **Physical information** | |
-> | Class | [[Temperature - Legends\|Searing]] rock[^GW-1][^EA-4] |
+> | Class | [[Temperature - Legends\|Searing]] rock[^GW-1][^EA-5] |
 
-**Kassa** was the first [[Planet - Legends|planet]] [[Orbit - Legends|orbiting]] the [[Binary star system - Legends|binary stars]] [[Adega Prime]] and [[Adega Besh]] in the [[Adega system - Legends|Adega system]].[^GW-1][^EA-4] Located in the [[Auril sector - Legends|Auril sector]][^EAOC-2] in [[The Slice - Legends|the Slice]] portion[^Region-3] of the [[Outer Rim Territories - Legends|Outer Rim Territories]], Kassa was a [[Temperature - Legends|searing]] rock orbited by no [[Moon - Legends|moons]].[^GW-1][^EA-4]
+**Kassa** was the first [[Planet - Legends|planet]] [[Orbit - Legends|orbiting]] the [[Binary star system - Legends|binary stars]] [[Adega Prime]] and [[Adega Besh]] in the [[Adega system - Legends|Adega system]].[^GW-1][^EA-5] Located in the [[Auril sector - Legends|Auril sector]][^EAOC-2] in [[The Slice - Legends|the Slice]] portion[^Region-3] of the [[Outer Rim Territories - Legends|Outer Rim Territories]], Kassa was a [[Temperature - Legends|searing]] rock orbited by no [[Moon - Legends|moons]].[^GW-1][^EA-5]
 
 ## Behind the scenes
 
-All worlds in the [[Adega system - Legends|Adega system]], except [[Ossus - Legends|Ossus]], were first introduced in the [[2004]] sourcebook *[[Geonosis and the Outer Rim Worlds]]*.[^GW-1] Later, the [[2009]] sourcebook *[[The Essential Atlas]]*, co-authored by [[Jason Fry]] and [[Daniel Wallace]], placed the Adega star system in grid square R-6.[^EA-4]
+All worlds in the [[Adega system - Legends|Adega system]], except [[Ossus - Legends|Ossus]], were first introduced in the [[2004]] sourcebook *[[Geonosis and the Outer Rim Worlds]]*.[^GW-1] Later, the [[2009]] sourcebook *[[The Essential Atlas]]*, co-authored by [[Jason Fry]] and [[Daniel Wallace]], placed the Adega star system in grid square R-6.[^EA-5]
 
 ## Sources
 
@@ -61,7 +62,8 @@ All worlds in the [[Adega system - Legends|Adega system]], except [[Ossus - Lege
 [^GW-1]: *[[Geonosis and the Outer Rim Worlds]]*
 [^EAOC-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Region-3]: *[[The Essential Atlas]]* — Based on corresponding data for [[Adega system - Legends|Adega system]]
-[^EA-4]: *[[The Essential Atlas]]*
+[^CSWE-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 11 ("Adega system")
+[^EA-5]: *[[The Essential Atlas]]*
 
 In other languages
 

@@ -1,15 +1,23 @@
 ---
 title: "Category:Akiva locations"
+aliases:
+  - "Category:Akiva locations"
+source: "https://starwars.fandom.com/wiki/Category:Akiva_locations"
+revision: 14931725
+archived: 2026-12-21
+categories:
+  - "[[Category - Akiva system locations]]"
+  - "[[Category - Culture of Akiva]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Akiva locations
+This category is for locations on the [[Planet|planet]] [[Akiva]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (98)
+## Pages in this category (99)
 
 - [[Abandoned Hideout]]
 - [[Ahia-Ko Temple]]
@@ -20,6 +28,7 @@ tags:
 - [[Bolthead]]
 - [[Canyon of Akar]]
 - [[Catacombs of Akiva]]
+- [[Category - Myrra locations|Category:Myrra locations]]
 - [[Cauldron (Akiva)]]
 - [[Chenza Hill]]
 - [[Delma Water Tower]]

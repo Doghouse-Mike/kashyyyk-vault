@@ -3,8 +3,8 @@ title: "TIE starfighter"
 aliases:
   - "TIE Prototype"
 source: "https://starwars.fandom.com/wiki/TIE_starfighter"
-revision: 15882409
-archived: 2026-12-03
+revision: 15898827
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sienar Fleet Systems products]]"

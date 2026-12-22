@@ -6,8 +6,8 @@ aliases:
   - "Jedi Apprentice 13: The Dangerous Rescue"
   - "The Dangerous Rescue"
 source: "https://starwars.fandom.com/wiki/Jedi_Apprentice:_The_Dangerous_Rescue"
-revision: 15691564
-archived: 2026-12-02
+revision: 15892545
+archived: 2026-12-21
 categories:
   - "[[Category - 2001 releases]]"
   - "[[Category - Legends media]]"
@@ -48,6 +48,18 @@ Strength over Fear**
 *Jenna Zan Arbor will stop at nothing in her quest to discover the secrets of the Force—and use them for her own power and greed. One Jedi remains in her dangerous grasp. And a whole planet is being held hostage by her sinister plans.*
 
 *Only a single team of Jedi stands in her way….*
+
+## Plot summary
+
+Qui-Gon Jinn and his Padawan, Obi-Wan Kenobi, join forces with Jedi Master Adi Gallia and her Padawan, Siri, to rescue Qui-Gon from Jenna Zan Arbor's secret lab. They sneak in with Cholly, Weez, and Tup's droid shipment and free him, but Zan Arbor escapes by ship with her second prisoner, the elder Jedi Master Noor R'aya. Qui-Gon, still weak from his captivity, insists on continuing the hunt.
+
+Obi-Wan and Siri go to Sorrus after a false message that Astri is hurt. Ona Nobis ambushes Obi-Wan at a hospital construction site, and he retreats when outmatched, which Siri scorns. They find Astri and her three scoundrel friends bound in Ona Nobis's desert hideout, which has been sealed in a cave-in. They signal out with a metal rod, and a desert tribe digs them out. The tribe reveals Ona Nobis is heading to Belasco, home of Senator Uta S'orn.
+
+On Belasco, a bioengineered bacteria is poisoning the water supply and killing children and elders. The Jedi suspect Zan Arbor. Fligh, who faked his own death, reappears and hands over S'orn's stolen datapad. Its Senate recordings differ from the official ones. The Jedi realize S'orn altered votes to let Zan Arbor test her bacteria on another system. A toy of Noor's robe threads, held by a mechanic's son, shows he is on Belasco. S'orn admits the forgery but claims Zan Arbor held her son.
+
+The Jedi swim into the water purification plant, steal samples, and fight droids. Tahl learns the bacteria was engineered and that Zan Arbor Industries has announced a cure. Obi-Wan and Siri follow S'orn's meal trays through palace tunnels and see Ona Nobis stealing food. When the Jedi confront the Leader at a celebration, his guard droids, apparently reprogrammed, attack. Qui-Gon captures Zan Arbor and frees Noor in S'orn's quarters. On the roof, Obi-Wan and Siri fight Ona Nobis until Adi cuts her whip, and the bounty hunter falls into the night.
+
+Zan Arbor and S'orn are exiled to a prison world. At Didi's new café, Siri apologizes to Obi-Wan.
 
 ## Continuity
 

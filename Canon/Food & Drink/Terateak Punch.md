@@ -3,8 +3,8 @@ title: "Terateak Punch"
 aliases:
   - "Acid Spitter Orb Sipper"
 source: "https://starwars.fandom.com/wiki/Terateak_Punch"
-revision: 15882332
-archived: 2026-12-03
+revision: 15888107
+archived: 2026-12-21
 categories:
   - "[[Category - Beverages]]"
   - "[[Category - Beverages in Black Spire Outpost]]"
@@ -88,3 +88,7 @@ The recipe of Terateak Punch
 
 - [[ILM Immersive]] ([@ILMImmersive](https://twitter.com/ILMImmersive)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/ILMImmersive/status/1654184122787479555) on [[May 4]], [[2023]]): "You can now enjoy one of Seezelslak's signature drinks in real life! Create your very own Terateak Punch by following this recipe. #MayThe4thBeWithYou" ([backup link](https://ghostarchive.org/archive/Gbbsz)) (screenshot)
 - [This New Star Wars Souvenir is Hiding a Secret](https://mickeyblog.com/2023/05/04/this-new-star-wars-souvenir-is-hiding-a-secret) on [MickeyBlog.com](https://mickeyblog.com) ([[May 4]], [[2023]]) ([backup link](https://web.archive.org/web/20260118055833/https://mickeyblog.com/2023/05/04/this-new-star-wars-souvenir-is-hiding-a-secret))
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%86%E3%83%A9%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%91%E3%83%B3%E3%83%81)

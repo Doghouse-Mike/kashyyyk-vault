@@ -3,8 +3,8 @@ title: "February 9"
 aliases:
   - "Feb 9"
 source: "https://starwars.fandom.com/wiki/February_9"
-revision: 15690625
-archived: 2026-12-02
+revision: 15892204
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **February 9** is the 40th day of the year. There are 325 days remaining, 326 in leap years.
 
+- [[1950s#1954|1954]] – [[Mary Jo Duffy]] is born.[^Mary-Jo-Duffy-1]
 - [[1981]] – *[[The Bounty Hunter of Ord Mantell]]* serial begins at the [[Los Angeles Times Syndicate]].
 - [[1985]] – [[Return of the Jedi Weekly 86|*Return of the Jedi Weekly* 86]] published.
 - [[2005]] – [[Republic 73|*Republic* 73]] published.
@@ -22,7 +23,7 @@ tags:
 - 2012 – [[Star Wars - The Clone Wars Comic 6.30|*Star Wars: The Clone Wars* Comic 6.30]] published.
 - [[2013]] – "[[Sabotage (episode)|Sabotage]]" airs on [[Cartoon Network]].
 - [[2015]] – "[[Call to Action]]" airs on [[Disney XD]].
-- [[2016]] – [[Alethea McGrath]] dies.[^Death-1]
+- [[2016]] – [[Alethea McGrath]] dies.[^Death-2]
 - [[2021]] – [[Star Wars - The Force Awakens (Disney Die-Cut Classics)|*Star Wars: The Force Awakens Disney Die-Cut Classics* adaptation]] published.
 - 2021 – [[Star Wars - The Last Jedi (Disney Die-Cut Classics)|*Star Wars: The Last Jedi Disney Die-Cut Classics* adaptation]] published.
 - 2021 – [[Star Wars - The Rise of Skywalker (Disney Die-Cut Classics)|*Star Wars: The Rise of Skywalker Disney Die-Cut Classics* adaptation]] published.
@@ -38,7 +39,8 @@ tags:
 
 ## Notes and references
 
-[^Death-1]: "Death notice for McGRATH (Murphy), Aletha Ada". *[Herald Sun](https://en.wikipedia.org/wiki/Herald_Sun)*, 2016-02-12. ([web archive](https://ghostarchive.org/archive/EKKKA))
+[^Mary-Jo-Duffy-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^Death-2]: "Death notice for McGRATH (Murphy), Aletha Ada". *[Herald Sun](https://en.wikipedia.org/wiki/Herald_Sun)*, 2016-02-12. ([web archive](https://ghostarchive.org/archive/EKKKA))
 
 ## External links
 

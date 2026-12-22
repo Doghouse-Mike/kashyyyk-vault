@@ -3,8 +3,8 @@ title: "Bloodfin"
 aliases:
   - "Sith Speeder"
 source: "https://starwars.fandom.com/wiki/Bloodfin"
-revision: 15704489
-archived: 2026-12-02
+revision: 15906311
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Razalon products]]"
@@ -136,17 +136,16 @@ Darth Maul's speeder bike first appeared in [[Star Wars - Episode I The Phantom 
 ### Non-canon appearances
 
 - *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Legendary Lightsaber]]" — [[LEGO Star Wars 144|*LEGO Star Wars* 144]]
 
 ## Sources
 
-
-   [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
-
-   [Sith Infiltrator](https://web.archive.org/web/20131111010628/http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) is defunct)
-
-   [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct)
-
-   [Sith Speeder](https://web.archive.org/web/20131226191256/http://starwars.com/explore/encyclopedia/technology/sithspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithspeeder) is defunct) (First identified as Sith Speeder)
+- [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
+- [Sith Infiltrator](https://web.archive.org/web/20131111010628/http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) is defunct)
+- [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct)
+- [Sith Speeder](https://web.archive.org/web/20131226191256/http://starwars.com/explore/encyclopedia/technology/sithspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithspeeder) is defunct) (First identified as Sith Speeder)
 - *[[Ultimate Star Wars]]* (First identified as Bloodfin)
 - [[Star Wars Helmet Collection 48|*Star Wars Helmet Collection*: First Order TIE Pilot]] Databank A-Z: Sabe–The Separatist Council
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
@@ -168,7 +167,7 @@ Darth Maul's speeder bike first appeared in [[Star Wars - Episode I The Phantom 
 [^TPM-4]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^SOD4-5]: [[Darth Maul — Son of Dathomir 4|*Darth Maul — Son of Dathomir* 4]]
 [^TSWA-6]: *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]*
-[^SWE-7]:  [Sith Speeder](https://web.archive.org/web/20131226191256/http://starwars.com/explore/encyclopedia/technology/sithspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithspeeder) is defunct)
+[^SWE-7]: [Sith Speeder](https://web.archive.org/web/20131226191256/http://starwars.com/explore/encyclopedia/technology/sithspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithspeeder) is defunct)
 
 In other languages
 

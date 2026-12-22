@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Jedi Knights Vol. 1 – Guardians Of The Republic"
   - "Star Wars: Jedi Knights Vol. 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Jedi_Knights_Vol._1_–_Guardians_Of_The_Republic"
-revision: 15452785
-archived: 2026-12-03
+revision: 15891210
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -54,6 +54,10 @@ tags:
 
 ## Media
 
+### Editions
+
+- ISBN 9781302963200; [[November 4]], [[2025]]; [[Marvel Comics]]; US paperback[^Random-House-1]
+
 ### Cover gallery
 
 ![Final cover|185](https://static.wikia.nocookie.net/starwars/images/e/ed/Jedi-Knights-Vol-1-Final-Cover.jpg/revision/latest/scale-to-width-down/800)
@@ -67,10 +71,6 @@ Soliciation cover
 ![Textless cover|185](https://static.wikia.nocookie.net/starwars/images/b/be/Jedi-Knights-1-Textless-Cover.jpg/revision/latest/scale-to-width-down/800)
 
 Textless cover
-
-### Editions
-
-- ISBN 9781302963200; [[November 4]], [[2025]]; [[Marvel Comics]]; US paperback[^Random-House-1]
 
 ## Notes and references
 

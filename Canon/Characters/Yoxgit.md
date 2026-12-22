@@ -1,8 +1,8 @@
 ---
 title: "Yoxgit"
 source: "https://starwars.fandom.com/wiki/Yoxgit"
-revision: 15867645
-archived: 2026-12-03
+revision: 15888409
+archived: 2026-12-21
 categories:
   - "[[Category - Arms dealers]]"
   - "[[Category - Canon articles]]"
@@ -32,7 +32,7 @@ tags:
 > | Eye color | Black[^CEUE-1] |
 > | Skin color | Fair[^CEUE-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Hutt Clan]][^CEUE-1]<br>• [[Jabba's criminal empire\|Jabba Desilijic Tiure's criminal empire]][^CEUE-1] |
+> | Affiliation(s) | [[Jabba's criminal empire\|Jabba Desilijic Tiure's criminal empire]][^CEUE-1] |
 
 The [[Ugnaught]] [[Gender|male]] **Yoxgit** worked selling [[Tibanna|tibanna]] gas to [[Arms dealer|arms dealers]] in [[Cloud City]] on the [[Planet|planet]] [[Bespin]]. During the [[Galactic Civil War]], he passed the [[Alliance to Restore the Republic]] heroes [[Han Solo]], [[Chewbacca]] and [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] along with [[Baron Administrator]] [[Landonis Balthazar Calrissian|Lando Calrissian]] in the [[City|city]]'s corridors, shorlty before they were captured by the [[Sith Lord]] [[Anakin Skywalker|Darth Vader]]. The city then fell under Imperial control and Yoxgit left for the planet [[Tatooine]].
 
@@ -91,8 +91,7 @@ Until [[2004]] the name was only applied to the Ugnaught seen in Episode VI, and
 
 ## Sources
 
-
-   [Jabba the Hutt](https://web.archive.org/web/20131230142348/http://starwars.com/explore/encyclopedia/characters/jabba) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jabba) is defunct)
+- [Jabba the Hutt](https://web.archive.org/web/20131230142348/http://starwars.com/explore/encyclopedia/characters/jabba) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jabba) is defunct)
 - [[Star Wars Helmet Collection 36|*Star Wars Helmet Collection*: Boushh]] Weapons & Uniforms: Jabba's Courtiers (Picture only)
 - *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]* (First identified as Yoxgit)
 - [[Star Wars Helmet Collection 61|*Star Wars Helmet Collection*: 4-LOM]] Weapons & Uniforms: Bespin's Cloud City (Picture only)

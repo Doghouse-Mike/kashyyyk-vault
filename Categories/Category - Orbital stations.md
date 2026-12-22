@@ -1,15 +1,21 @@
 ---
 title: "Category:Orbital stations"
+aliases:
+  - "Category:Orbital stations"
+source: "https://starwars.fandom.com/wiki/Category:Orbital_stations"
+revision: 15198793
+archived: 2026-12-22
+categories:
+  - "[[Category - Space stations by type]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Orbital stations
+[[Space station|Space stations]] in [[Orbit|orbit]] around a [[Planet|planet]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (108)
+## Pages in this category (113)
 
 - [[Alpha facility]]
 - [[Ast Kikorie Station]]
@@ -18,6 +24,11 @@ tags:
 - [[Balmorra Orbital Station]]
 - [[Bastion customs station]]
 - [[Calcoraan Depot]]
+- [[Category - FireStar-class Orbital Defense Stations|Category:FireStar-class Orbital Defense Stations]]
+- [[Category - Orbital security stations|Category:Orbital security stations]]
+- [[Category - Orbital shipyards|Category:Orbital shipyards]]
+- [[Category - Skyhooks|Category:Skyhooks]]
+- [[Category - Star Fortresses|Category:Star Fortresses]]
 - [[Chandrila Orbital Station]]
 - [[Corellia Orbital Station]]
 - [[Corellia Space Station]]

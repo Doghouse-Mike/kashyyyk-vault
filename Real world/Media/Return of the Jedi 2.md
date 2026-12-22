@@ -6,8 +6,8 @@ aliases:
   - "Star Wars: Return of the Jedi 2: The Emperor Commands"
   - "The Emperor Commands"
 source: "https://starwars.fandom.com/wiki/Return_of_the_Jedi_2"
-revision: 15876036
-archived: 2026-12-03
+revision: 15905022
+archived: 2026-12-21
 categories:
   - "[[Category - 1983 releases]]"
   - "[[Category - Legends media]]"
@@ -158,7 +158,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Carbonite - Legends\|Carbonite]] (Mentioned only) |
+| - [[Carbonite - Legends\|Carbonite]] (Mentioned only) - [[Thank the Force - Legends\|Thank the Force]] |
 | --- |
 
 ## Sources

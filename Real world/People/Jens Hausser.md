@@ -1,10 +1,9 @@
 ---
 title: "Jens Hausser"
 source: "https://starwars.fandom.com/wiki/Jens_Hausser"
-revision: 15854676
-archived: 2026-12-02
+revision: 15903319
+archived: 2026-12-21
 categories:
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
   - "[[Category - Models]]"
 kind: "People"
 tags:

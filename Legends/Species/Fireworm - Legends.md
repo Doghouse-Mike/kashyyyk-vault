@@ -5,8 +5,8 @@ aliases:
   - "Lava Worm"
   - "Lava dragon"
 source: "https://starwars.fandom.com/wiki/Fireworm/Legends"
-revision: 15766868
-archived: 2026-12-02
+revision: 15886656
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Eol Sha]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -48,7 +48,8 @@ Lava dragons were able to suck lava down their armored gullets and spew it back 
 
 ## Sources
 
-- *[[The Jedi Academy Sourcebook]]* (First pictured)
+- [[1995 Topps Star Wars Galaxy Series 3|1995 Topps *Star Wars Galaxy* Series 3]] Card: #315 - Courtney Skinner (First pictured)
+- *[[The Jedi Academy Sourcebook]]*
 - *[[Diplomatic Corps Entrance Exam]]*
 - *[[Star Wars Encyclopedia]]*
 - *[[The Complete Star Wars Encyclopedia]]*

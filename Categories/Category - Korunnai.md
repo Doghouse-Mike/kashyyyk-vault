@@ -1,11 +1,25 @@
 ---
 title: "Category:Korunnai"
+aliases:
+  - "Category:Korunnai"
+source: "https://starwars.fandom.com/wiki/Category:Korunnai"
+revision: 11956370
+archived: 2026-12-22
+categories:
+  - "[[Category - Force-sensitives]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Korunnai culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Korun - Legends|Korunnai]].
 
-# Korunnai
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Korunnai)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Korunnai)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Korunnai)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

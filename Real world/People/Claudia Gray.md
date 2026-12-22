@@ -1,8 +1,8 @@
 ---
 title: "Claudia Gray"
 source: "https://starwars.fandom.com/wiki/Claudia_Gray"
-revision: 15727907
-archived: 2026-12-02
+revision: 15896414
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Novel authors]]"
@@ -48,6 +48,7 @@ She namely wrote the novels *[[Lost Stars]]*, [[Bloodline (novel)|*Bloodline*]],
 | [[2023]] | *[[The High Republic Adventures - Quest of the Jedi\|The High Republic Adventures: Quest of the Jedi]]* | Comic | Writer[^THRA-Quest-of-the-Jedi-14] |  |
 | 2023 | *[[After the Fall]]* | Short story, [[The High Republic - Tales of Light and Life (audiobook)\|audiobook]] | Author[^n] | Published in *[[The High Republic - Tales of Light and Life\|The High Republic: Tales of Light and Life]]* |
 | [[2025]] | *[[The High Republic - Into the Light\|The High Republic: Into the Light]]* | Novel | Author[^THR-Into-the-Light-16] |  |
+| [[2027]] | *[[Princess of the Rebellion]]* | Novel | Author[^17] |  |
 
 ## Sources
 
@@ -72,6 +73,7 @@ She namely wrote the novels *[[Lost Stars]]*, [[Bloodline (novel)|*Bloodline*]],
 [^THRA-Quest-of-the-Jedi-14]: *[[The High Republic Adventures - Quest of the Jedi|The High Republic Adventures: Quest of the Jedi]]*
 [^0-15]: "[[After the Fall]]" — *[[The High Republic - Tales of Light and Life|The High Republic: Tales of Light and Life]]*
 [^THR-Into-the-Light-16]: *[[The High Republic - Into the Light|The High Republic: Into the Light]]*
+[^17]: [Star Wars: Princess of the Rebellion](https://www.penguinrandomhouse.com/books/842531/star-wars-princess-of-the-rebellion-by-claudia-gray) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20261011023143/https://www.penguinrandomhouse.com/books/842531/star-wars-princess-of-the-rebellion-by-claudia-gray))
 
 ## External links
 

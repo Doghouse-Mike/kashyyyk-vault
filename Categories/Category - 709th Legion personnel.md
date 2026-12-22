@@ -1,11 +1,17 @@
 ---
 title: "Category:709th Legion personnel"
+aliases:
+  - "Category:709th Legion personnel"
+source: "https://starwars.fandom.com/wiki/Category:709th_Legion_personnel"
+revision: 8954393
+archived: 2026-12-21
+categories:
+  - "[[Category - First Order individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 709th Legion personnel
+This category is for members of the [[709th Legion]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

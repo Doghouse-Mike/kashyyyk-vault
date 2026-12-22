@@ -1,21 +1,34 @@
 ---
 title: "Category:New Republic starfighter squadrons"
+aliases:
+  - "Category:New Republic starfighter squadrons"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_starfighter_squadrons"
+revision: 14443188
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic military units]]"
+  - "[[Category - Starfighter squadrons by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Starfighter - Legends|starfighter]] [[Squadron - Legends|squadrons]] that were part of the [[New Republic Defense Force]] ([[Canon]]-[[Star Wars Legends|Legends]]).
 
-# New Republic starfighter squadrons
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Escuadrones_de_cazas_estelares_de_la_Nueva_Rep%C3%BAblica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%9C%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%94%E1%83%A1%E1%83%99%E1%83%90%E1%83%93%E1%83%A0%E1%83%98%E1%83%9A%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (115)
+## Pages in this category (118)
 
 - [[16th Fighter Squadron]]
 - [[24th Bombardment Squadron]]
 - [[77 Squadron]]
 - [[Ace Squadron (New Republic)]]
 - [[Adelphi Rangers]]
+- [[Alphabet Squadron]]
 - [[Anvil Squadron]]
 - [[Barefoot Squadron]]
 - [[Black Flight]]
@@ -30,6 +43,8 @@ tags:
 - [[Blue Squadron (X-wing)]]
 - [[Bravo Flight (New Republic)]]
 - [[C fire team]]
+- [[Category - Blackmoon Squadron|Category:Blackmoon Squadron]]
+- [[Category - Polearm Squadron|Category:Polearm Squadron]]
 - [[Cerise Squadron]]
 - [[Champion Squadron]]
 - [[Comet Squadron]]

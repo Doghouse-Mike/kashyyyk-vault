@@ -1,11 +1,20 @@
 ---
 title: "Category:Star Wars (Marvel UK) stories"
+aliases:
+  - "Category:Star Wars (Marvel UK) stories"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_(Marvel_UK)_stories"
+revision: 15309467
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends comic stories]]"
+  - "[[Category - Marvel Comics comic stories]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Star Wars (Marvel UK) stories
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_(Marvel_UK%29_(%E1%83%9B%E1%83%9D%E1%83%97%E1%83%AE%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

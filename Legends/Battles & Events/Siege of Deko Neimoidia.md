@@ -3,8 +3,8 @@ title: "Siege of Deko Neimoidia"
 aliases:
   - "Battle of Deko Neimoidia"
 source: "https://starwars.fandom.com/wiki/Siege_of_Deko_Neimoidia"
-revision: 15786346
-archived: 2026-12-03
+revision: 15906012
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles in the Colonies]]"
@@ -37,7 +37,7 @@ The **siege of Deko Neimoidia** was fought during the [[Clone Wars - Legends|Clo
 
 ## The battle
 
-Towards the end of the war, the [[Galactic Republic - Legends|Republic]] forced the [[Trade Federation - Legends|Trade Federation]] out of its [[Purse world - Legends|purse worlds]] in the [[Colonies - Legends|Colonies]], sending the [[Neimoidian - Legends|Neimoidians]] fleeing to the [[Outer Rim Territories - Legends|Outer Rim Territories]]. [[Deko Neimoidia - Legends|Deko Neimoidia]], one such purse world, was invaded by the [[Clone trooper - Legends|clone troopers]] of the [[22nd Air Combat Wing]], led by [[Jedi General - Legends|Jedi General]] [[Roan Shryne]].
+Towards the end of the war, the [[Galactic Republic - Legends|Republic]] forced the [[Trade Federation - Legends|Trade Federation]] out of its [[Purse world - Legends|purse worlds]] in the [[Colonies - Legends|Colonies]], sending the [[Neimoidian - Legends|Neimoidians]] fleeing to the [[Outer Rim Territories - Legends|Outer Rim Territories]]. [[Deko Neimoidia - Legends|Deko Neimoidia]], one such purse world, was invaded by the [[Clone trooper - Legends|clone troopers]] of the [[22nd Air Combat Wing]], led by [[Jedi General - Legends|Jedi General]] [[Roan Shryne - Legends|Roan Shryne]].
 
 [[Clone Commander - Legends|Commander]] [[Cody - Legends|Cody]] and [[Jedi General - Legends|Jedi Generals]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] were part of the assault on the Trade Federation's citadel, and they were able to use the floorplans of the fortress to the Republic's advantage in their later [[Siege of Cato Neimoidia|attempt to capture]] [[Nute Gunray - Legends|Nute Gunray]]. The [[Clone commando - Legends|clone commandos]] of [[Ion Team]] also participated in the battle, and General Shryne earned the respect of [[Captain - Legends|Captain]] [[Climber (clone)|Climber]], the team leader who later saved Shryne's life.
 

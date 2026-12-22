@@ -1,11 +1,18 @@
 ---
 title: "Category:Primtara sector locations"
+aliases:
+  - "Category:Primtara sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Primtara_sector_locations"
+revision: 14865098
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Primtara sector locations
+Locations in the [[Primtara sector - Legends|Primtara sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

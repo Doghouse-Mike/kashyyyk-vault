@@ -1,15 +1,29 @@
 ---
 title: "Category:Alliance to Restore the Republic organizations"
+aliases:
+  - "Category:Alliance to Restore the Republic organizations"
+source: "https://starwars.fandom.com/wiki/Category:Alliance_to_Restore_the_Republic_organizations"
+revision: 15739565
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance to Restore the Republic]]"
+  - "[[Category - Organizations by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for organizations of the [[Alliance to Restore the Republic]] or the [[Alliance of Free Planets]].
 
-# Alliance to Restore the Republic organizations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Organizaciones_de_la_Alianza_para_Restaurar_la_Rep%C3%BAblica)
+- [한국어](https://starwars.fandom.com/ko/wiki/%EB%B6%84%EB%A5%98:%EB%B0%98%EB%9E%80%EA%B5%B0_%EC%97%B0%ED%95%A9_%EC%A1%B0%EC%A7%81)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A6%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%90%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cumhuriyet%27i_Yeniden_Kurma_Birli%C4%9Fi_organizasyonlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (105)
+## Pages in this category (112)
 
 - [[Advisory Council (Alliance)]]
 - [[Alliance Cabinet]]
@@ -36,6 +50,13 @@ tags:
 - [[Bureau of Supply]]
 - [[Caldera's Crest]]
 - [[Callia's]]
+- [[Category - Alliance High Command personnel|Category:Alliance High Command personnel]]
+- [[Category - Alliance to Restore the Republic intelligence organizations|Category:Alliance to Restore the Republic intelligence organizations]]
+- [[Category - Alliance to Restore the Republic military units|Category:Alliance to Restore the Republic military units]]
+- [[Category - Alliance to Restore the Republic Ministries|Category:Alliance to Restore the Republic Ministries]]
+- [[Category - Alliance to Restore the Republic sector forces|Category:Alliance to Restore the Republic sector forces]]
+- [[Category - Rebel cells|Category:Rebel cells]]
+- [[Category - Rebel Four members|Category:Rebel Four members]]
 - [[Clan Markona]]
 - [[Command Group]]
 - [[Committee on Starfighter Acquisition and Maintenance]]

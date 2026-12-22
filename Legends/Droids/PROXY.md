@@ -3,8 +3,8 @@ title: "PROXY"
 aliases:
   - "Proxy"
 source: "https://starwars.fandom.com/wiki/PROXY"
-revision: 15788191
-archived: 2026-12-02
+revision: 15896036
+archived: 2026-12-21
 categories:
   - "[[Category - Droids of the Alliance to Restore the Republic]]"
   - "[[Category - Droids of the Galactic Empire]]"
@@ -393,7 +393,7 @@ In *The Force Unleashed* video game, PROXY was voiced by [[David W. Collins]], w
 
 ### Development
 
-From the beginning, the game's development team knew that the Apprentice would have to have a droid sidecick for several reasons: droids were so common in [[The galaxy - Legends|the galaxy]] that nobody would give them a second look, allowing the apprentice to keep a low profile during his travels. Another reason was that the droids don't age, so the two would have a long-standing relationship, the droid being part of the isolated Apprentice's life for long time. A droids would also have a straightforward relationship to other characters, such as Vader, as it could be programmed with loyalty towards him and the Apprentice.[^Art-and-Making-12]
+From the beginning, the game's development team knew that the Apprentice would have to have a droid sidecick for several reasons: droids were so common in [[The galaxy - Legends|the galaxy]] that nobody would give them a second look, allowing the apprentice to keep a low profile during his travels. Another reason was that the droids don't age, so the two would have a long-standing relationship, the droid being part of the isolated Apprentice's life for long time. A droid would also have a straightforward relationship to other characters, such as Vader, as it could be programmed with loyalty towards him and the Apprentice.[^Art-and-Making-12]
 
 ![Early concept art of "corpse droid," PROXY's predecessor.|250](https://static.wikia.nocookie.net/starwars/images/1/15/CorpseDroid.png/revision/latest/scale-to-width-down/800)
 

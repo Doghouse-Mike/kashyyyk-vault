@@ -1,11 +1,19 @@
 ---
 title: "Category:Gas grenades"
+aliases:
+  - "Category:Gas grenades"
+source: "https://starwars.fandom.com/wiki/Category:Gas_grenades"
+revision: 12006163
+archived: 2026-12-21
+categories:
+  - "[[Category - Gas demolitions]]"
+  - "[[Category - Grenades]]"
+kind: "Weapons"
+weapon_class: "Explosives"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gas grenades
+This category is for [[Grenade - Legends|grenades]] that release gas and/or smoke.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

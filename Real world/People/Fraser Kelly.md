@@ -3,8 +3,8 @@ title: "Fraser Kelly"
 aliases:
   - "Fraser Patrick Kelly"
 source: "https://starwars.fandom.com/wiki/Fraser_Kelly"
-revision: 15855512
-archived: 2026-12-02
+revision: 15900906
+archived: 2026-12-21
 categories:
   - "[[Category - Solo - A Star Wars Story actors]]"
 kind: "People"
@@ -27,7 +27,7 @@ tags:
 > ―Fraser Kelly
 >
 
-**Fraser Kelly** (born [[November 30]], [[2001]] [Scunthorpe](https://en.wikipedia.org/wiki/Scunthorpe), [England](https://en.wikipedia.org/wiki/England)) is an [English](https://en.wikipedia.org/wiki/English_people) [actor](https://en.wikipedia.org/wiki/Actor). In [[2018]], Kelly portrayed a [[Scrumrat|scrumrat]] in the *[[Star Wars]]* [[Star Wars Anthology Series|Anthology]] film *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*.
+**Fraser Kelly** (born [[November 30]], [[2001]] in [Scunthorpe](https://en.wikipedia.org/wiki/Scunthorpe), [England](https://en.wikipedia.org/wiki/England)) is an [English](https://en.wikipedia.org/wiki/English_people) [actor](https://en.wikipedia.org/wiki/Actor). In [[2018]], Kelly portrayed a [[Scrumrat|scrumrat]] in the *[[Star Wars]]* [[Star Wars Anthology Series|Anthology]] film *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*.
 
 ## Biography
 
@@ -40,9 +40,9 @@ tags:
 
 Kelly in *Urban & the Shed Crew*
 
-Fraser Kelly, also known as Fraser Patrick Kelly,[^Full-Name-4] was born on [[November 30]], [[2001]],[^Birthday-1] in [Scunthorpe](https://en.wikipedia.org/wiki/Scunthorpe), [England](https://en.wikipedia.org/wiki/England).[^Grim-Telegraph-2] In [[2015]], he co-starred alongside [[Richard Armitage]] in the [drama film](https://en.wikipedia.org/wiki/Drama_(film_and_television%29) *Urban & the Shed Crew*.[^Armitage-5]
+Fraser Kelly, also known as Fraser Patrick Kelly,[^Full-Name-4] was born on [[November 30]], [[2001]],[^Birthday-1] in [Scunthorpe](https://en.wikipedia.org/wiki/Scunthorpe), [England](https://en.wikipedia.org/wiki/England). In [[2017]], Kelly auditioned for a role in the *[[Star Wars]]* [[Star Wars Anthology Series|Anthology]] film *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*. At the time, the [actor](https://en.wikipedia.org/wiki/Actor) was not aware what film they were trying out for at the time. After the audition, Kelly did not think they had landed a role, but received communication a few months later that they had been cast. Kelly then researched the film, which was then under the codename "Redcup," and realized it was a part of the *Star Wars* franchise. Despite having been a *Star Wars* fan when they were younger, they had not seen any of the films released after [[The Walt Disney Company|Disney]] bought the franchise from [[George Lucas]] in [[2012]].[^Grim-Telegraph-2]
 
-In [[2017]], Kelly auditioned for a role in the *[[Star Wars]]* [[Star Wars Anthology Series|Anthology]] film *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*, but was not aware what film he was trying out for at the time. After the audition, he did not think he had landed a role, but received communication a few months later that he had been cast. Kelly then researched the film, which was then under the codename "Redcup," and realized it was a part of the *[[Star Wars]]* franchise. Despite having been a *Star Wars* fan when he was younger, he had not seen any of the films released after [[The Walt Disney Company|Disney]] bought the franchise from [[George Lucas]] in [[2012]]. Kelly opted to not watch the films he had not yet seen so that he could portray the part in his own way. He and his mother traveled to [[Pinewood Studios]] to film his speaking role,[^Grim-Telegraph-2] and in the film's credits, he is listed as "Eager [[Scrumrat]]."[^Credits-6] The film was released on [[May 25]], 2018.[^Solo-7]
+Kelly opted to not watch the films they had not yet seen so that he could portray the part in their own way. The actor and their mother traveled to [[Pinewood Studios]] in [London](https://en.wikipedia.org/wiki/London) to film the role. During filming, Kelly often brought back snacks from the cast cafeteria to other young actors who were working as extras on the film. Kelly spent a lot of time on the set of *Solo: A Star Wars Story* working on schoolwork.[^Grim-Telegraph-2] In the film's credits, Kelly is listed as "Eager [[Scrumrat]]."[^Credits-5] The film was released on [[May 25]], [[2018]].[^Solo-6]
 
 ## Works
 
@@ -50,7 +50,7 @@ In [[2017]], Kelly auditioned for a role in the *[[Star Wars]]* [[Star Wars Anth
 
 | Year | Title | Role(s) |
 | --- | --- | --- |
-| [[2018]] | *[[Solo - A Star Wars Story\|Solo: A Star Wars Story]]* | [[Scrumrat]][^Credits-6] |
+| [[2018]] | *[[Solo - A Star Wars Story\|Solo: A Star Wars Story]]* | [[Scrumrat]][^Credits-5] |
 
 ## Sources
 
@@ -58,16 +58,15 @@ In [[2017]], Kelly auditioned for a role in the *[[Star Wars]]* [[Star Wars Anth
 
 ## Notes and references
 
-[^Birthday-1]: Amanda Jane Kelly ([@amandajanekelly](https://instagram.com/amandajanekelly)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/BNc4fxsgw_h) on [[November 30]], [[2016]]): "Happy 15th birthday Fraser. Love you forever! ❤️" (screenshot) — As Fraser Kelly's 15th birthday is [[November 30]], [[2016]], it can be concluded that he was born on [[November 30]], [[2001]], which is 15 years earlier.
-[^Grim-Telegraph-2]: [Scunthorpe actor has speaking role in new Solo: A Star Wars Story blockbuster](https://www.grimsbytelegraph.co.uk/news/local-news/scunthorpe-actor-speaking-role-new-1602272) by Wilson, Charlie on [www.grimsbytelegraph.co.uk](https://www.grimsbytelegraph.co.uk) ([[May 24]], [[2018]]) ([backup link](https://web.archive.org/web/20180524111840/https://www.grimsbytelegraph.co.uk/news/local-news/scunthorpe-actor-speaking-role-new-1602272))
-[^YouTube-3]: [NIFF | Richard Armitage & Fraser Kelly Interviews | Urban and The Shed Crew Screening](https://www.youtube.com/watch?v=g_HVZ9yMMcg) on the [Mikeys Movie World](https://www.youtube.com/UCiDKfta8BP2PHk3cex3XZ6A) [YouTube channel](https://www.youtube.com/UCiDKfta8BP2PHk3cex3XZ6A) ([backup link](https://web.archive.org/web/20181230014534/https://www.youtube.com/watch?v=g_HVZ9yMMcg))
+[^Birthday-1]: Amanda Kelly ([@amanda\_mother\_kelly](https://instagram.com/amanda_mother_kelly)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/BNc4fxsgw_h) on [[November 30]], [[2016]]): "Happy 15th birthday Fraser. Love you forever! ❤️" (screenshot) (content now obsolete) — As Fraser Kelly's fifteenth birthday is [[November 30]], [[2016]], it can be concluded that the [actor](https://en.wikipedia.org/wiki/Actor) was born on [[November 30]], [[2001]], which is fifteen years earlier.
+[^Grim-Telegraph-2]: [Scunthorpe actor has speaking role in new Solo: A Star Wars Story blockbuster](https://www.grimsbytelegraph.co.uk/news/local-news/scunthorpe-actor-speaking-role-new-1602272) by [Charlie Wilson](https://www.grimsbytelegraph.co.uk/authors/charlie-wilson) on [*Grimsby Telegraph*](https://en.wikipedia.org/wiki/Grimsby_Telegraph) ([[May 24]], [[2018]]) ([backup link](https://web.archive.org/web/20180524111840/https://www.grimsbytelegraph.co.uk/news/local-news/scunthorpe-actor-speaking-role-new-1602272))
+[^YouTube-3]: [NIFF | Richard Armitage & Fraser Kelly Interviews | Urban and The Shed Crew Screening](https://web.archive.org/web/20181230014534/https://www.youtube.com/watch?v=g_HVZ9yMMcg) on the [Mikeys Movie World](https://www.youtube.com/UCiDKfta8BP2PHk3cex3XZ6A) [YouTube channel](https://www.youtube.com/UCiDKfta8BP2PHk3cex3XZ6A) ([[April 3]], [[2018]])  ([original link](https://www.youtube.com/watch?v=g_HVZ9yMMcg) is obsolete)
 [^Full-Name-4]: Fraser Kelly ([@fraserpatrickkelly](https://instagram.com/fraserpatrickkelly)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1116-2348-04/https://www.instagram.com:443/fraserpatrickkelly))
-[^Armitage-5]: [Scunthorpe schoolboy Fraser Kelly stars with Anna Friel & Richard Armitage in major new movie Urban and the Shed Crew](https://richardarmitageblog.wordpress.com/2015/10/24/scunthorpe-schoolboy-fraser-kelly-stars-with-anna-friel-richard-armitage-in-major-new-movie-urban-and-the-shed-crew) — [Richard Armitage Blog](https://richardarmitageblog.wordpress.com) on [WordPress](https://en.wikipedia.org/wiki/WordPress) ([[October 24]], [[2015]]) ([backup link](https://web.archive.org/web/20161206002906/https://richardarmitageblog.wordpress.com/2015/10/24/scunthorpe-schoolboy-fraser-kelly-stars-with-anna-friel-richard-armitage-in-major-new-movie-urban-and-the-shed-crew))
-[^Credits-6]: *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*
-[^Solo-7]: [*Solo: A Star Wars Story*](https://www.starwars.com/films/solo) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200531214340/https://www.starwars.com/films/solo))
+[^Credits-5]: *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*
+[^Solo-6]: [*Solo: A Star Wars Story*](https://www.starwars.com/films/solo) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200531214340/https://www.starwars.com/films/solo))
 
 ## External links
 
 - Fraser Kelly ([@fraserpatrickkelly](https://instagram.com/fraserpatrickkelly)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1116-2348-04/https://www.instagram.com:443/fraserpatrickkelly))
-- Fraser Kelly ([@FraserKelly14](https://twitter.com/FraserKelly14)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://ghostarchive.org/archive/TFXIe))
+- Fraser Kelly ([@FraserKelly14](https://twitter.com/FraserKelly14)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://megalodon.jp/2026-1218-2358-34/https://x.com:443/FraserKelly14))
 - [Fraser Kelly](https://www.imdb.com/name/nm6027109) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)

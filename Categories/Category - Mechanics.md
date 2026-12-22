@@ -1,11 +1,23 @@
 ---
 title: "Category:Mechanics"
+aliases:
+  - "Category:Mechanics"
+source: "https://starwars.fandom.com/wiki/Category:Mechanics"
+revision: 13527636
+archived: 2026-12-22
+categories:
+  - "[[Category - Technicians]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who were [[Technician - Legends|mechanics]].
 
-# Mechanics
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Mechaniker)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Mec%C3%A1nicos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%94%E1%83%A5%E1%83%90%E1%83%9C%E1%83%98%E1%83%99%E1%83%9D%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Mekanikler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

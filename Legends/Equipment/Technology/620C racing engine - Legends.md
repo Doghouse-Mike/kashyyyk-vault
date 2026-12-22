@@ -4,8 +4,8 @@ aliases:
   - "620C racing engine/Legends"
   - "Radon-Ulzer 620c Turbine"
 source: "https://starwars.fandom.com/wiki/620C_racing_engine/Legends"
-revision: 15792828
-archived: 2026-12-02
+revision: 15888050
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Podracer engines]]"
@@ -44,6 +44,7 @@ tags:
 - [[Star Wars (1998) 15|*Star Wars* (1998) 15]]
 - [[Star Wars (1998) 16|*Star Wars* (1998) 16]]
 - *[[Star Wars - Racer Revenge|Star Wars: Racer Revenge]]* (Non-[[Canon|canonical]] appearance)
+- *[[The Rise and Fall of Darth Vader]]* (In flashback(s))
 
 ### Non-canon appearances
 

@@ -1,8 +1,8 @@
 ---
 title: "Eol Sha"
 source: "https://starwars.fandom.com/wiki/Eol_Sha"
-revision: 15827107
-archived: 2026-12-02
+revision: 15886658
+archived: 2026-12-21
 categories:
   - "[[Category - Corva sector locations]]"
   - "[[Category - Galactic Republic planets]]"
@@ -113,22 +113,29 @@ Two years later, in [[11 ABY - Legends|11 ABY]], [[Luke Skywalker - Legends|Luke
 ## Sources
 
 - *[[The Essential Guide to Characters]]*
+- [[1995 Topps Star Wars Galaxy Series 3|1995 Topps *Star Wars Galaxy* Series 3]] Card: #315 - Courtney Skinner (First pictured)
 - *[[The Jedi Academy Sourcebook]]*
+- *[[Diplomatic Corps Entrance Exam]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The Unseen Planets of Star Wars|The Unseen Planets of *Star Wars*]]" — [[Star Wars Insider 36|*Star Wars Insider* 36]]
 - ![StarWarsKidsLogo|69](https://static.wikia.nocookie.net/starwars/images/e/ee/StarWarsKidsLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Star Wars Kids Feature Planet|Feature Planet: Dantooine]]" — [[Star Wars Kids (1997) 11|*Star Wars Kids* (1997) 11]]
+- *[[Star Wars Encyclopedia]]*
 - *[[The Essential Guide to Planets and Moons]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+- *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 - *[[The New Jedi Order Sourcebook]]*
 - *[[Ultimate Alien Anthology]]*
+- [[The Official Star Wars Fact File 126|*The Official Star Wars Fact File* 126]] FOO 1-4: Galactic Food and Drink
+- *[[The New Essential Chronology]]*
+- [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[The Complete Star Wars Encyclopedia]]*
-- *[[The Essential Atlas]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Dantooine](https://web.archive.org/web/20100203092657/http://starwars.com/databank/location/dantooine/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/dantooine/index.html) is defunct)
+- *[[The Essential Reader's Companion]]*
 
 ## Notes and references
 

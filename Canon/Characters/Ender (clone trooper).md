@@ -1,8 +1,8 @@
 ---
 title: "Ender (clone trooper)"
 source: "https://starwars.fandom.com/wiki/Ender_(clone_trooper)"
-revision: 15872169
-archived: 2026-12-02
+revision: 15897233
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone stormtroopers]]"
@@ -36,6 +36,12 @@ tags:
 > | Skin color | Tan[^Zero-2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Republic]][^Zero-2]<br>• [[Galactic Empire]][^Zero-2]<br>• Kaller security patrol[^Zero-2]<br>• [[Infinite Coil]] (Under [[Shadow Plague]] influence)[^Zero-2]<br>• [[Zero Company]][^Zero-2] |
+
+> "*Stay with me, Ender. You remember how you got here?*"\
+> "*Kaller security patrol. Awful detail, the way the people look at you. Like you're the enemy. Whole village turned on us. We opened fire, but they kept coming. Brought me here, fed me to those things -*"
+>
+> ―Tesh Hawks and Ender
+>
 
 **Ender** was a [[Clone trooper|clone]] [[Stormtrooper|stormtrooper]] who served in the [[Galactic Empire]] in its early [[Imperial Era|reign]]. During the Empire's rule, Ender was stationed on the [[Planet|planet]] [[Kaller]] and was infected by the [[Infinite Coil]]'s [[Shadow Plague]], turning him into a fanatical supporter of [[Kundri Fathom]]. Ender was used as bait to lure [[Zero Company]]'s [[Captain]] [[Tesh Keff Hawks]] into becoming infected with the plague. Once Fathom was eventually [[Death|killed]] and defeated, the Shadow Plague's hold on Ender was released, and he joined Zero Company.[^Zero-2]
 

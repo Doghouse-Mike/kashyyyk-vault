@@ -1,8 +1,8 @@
 ---
 title: "Donellan"
 source: "https://starwars.fandom.com/wiki/Donellan"
-revision: 13900923
-archived: 2026-12-02
+revision: 15893678
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Korsin family]]"
@@ -39,7 +39,7 @@ The Lost Tribe of [[Sith - Legends|Sith]] later established the celebration [[Do
 
 ## Notes and references
 
-[^Farawaypress-1]: [*Star Wars: Lost Tribe of the Sith Part 5: Purgatory*](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith5.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922182136/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith5.html))
+[^Farawaypress-1]: [*Star Wars: Lost Tribe of the Sith Part 5: Purgatory*](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith5.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922182136/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith5.html))
 
 In other languages
 

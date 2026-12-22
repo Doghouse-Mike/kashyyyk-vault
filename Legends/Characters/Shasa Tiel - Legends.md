@@ -4,8 +4,8 @@ aliases:
   - "Shasa Tiel/Legends"
   - "Tiel"
 source: "https://starwars.fandom.com/wiki/Shasa_Tiel/Legends"
-revision: 15785649
-archived: 2026-12-03
+revision: 15889660
+archived: 2026-12-21
 categories:
   - "[[Category - Accountants]]"
   - "[[Category - Females]]"
@@ -40,7 +40,7 @@ tags:
 > | Eye color | [[Color - Legends\|Orange]][^DB-1] |
 > | Skin color | Green[^DB-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[SoroSuub Corporation - Legends\|SoroSuub Corporation]][^DB-1]<br>• [[Jabba's criminal empire - Legends\|Jabba Desilijic Tiure's criminal empire]][^DB-1] |
+> | Affiliation(s) | • [[SoroSuub Corporation - Legends\|SoroSuub Corporation]][^DB-1]<br>• [[Jabba's criminal empire - Legends\|Jabba's criminal empire]][^DB-1] |
 
 **Shasa Tiel** was an [[Ishi Tib - Legends|Ishi Tib]] [[Gender - Legends|female]] [[Accountant - Legends|accountant]] [[Homeworld - Legends|from]] the [[Planet - Legends|planet]] [[Tibrin - Legends|Tibrin]] who worked for the [[SoroSuub Corporation - Legends|SoroSuub Corporation]], before later being blackmailed into working for the [[Hutt - Legends|Hutt]] [[Crime lord - Legends|crime lord]] [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]].
 
@@ -103,8 +103,10 @@ Tiel, Tessek and Ree-Yees onboard the *Khetanna*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Star Wars Q&A|*Star Wars* Q&A]]" — [[Star Wars Insider 98|*Star Wars Insider* 98]]
+- [[Star Wars - The Official Starships & Vehicles Collection 2|*Star Wars: The Official Starships & Vehicles Collection* 2]] [[Welcome On Board|Welcome On Board: Luke Skywalker]] (Picture only)
 - [[Scum and Villainy (sourcebook)|*Scum and Villainy*]] (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. III ("Wooof") (Picture only)
+- [[Star Wars - The Official Starships & Vehicles Collection 15|*Star Wars: The Official Starships & Vehicles Collection* 15]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Jabba's Palace – The Rancor Pit]] (Picture only)
 - *[[Galaxy of Intrigue]]* (Picture only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

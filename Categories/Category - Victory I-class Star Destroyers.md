@@ -1,11 +1,18 @@
 ---
 title: "Category:Victory I-class Star Destroyers"
+aliases:
+  - "Category:Victory I-class Star Destroyers"
+source: "https://starwars.fandom.com/wiki/Category:Victory_I-class_Star_Destroyers"
+revision: 11041115
+archived: 2026-12-22
+categories:
+  - "[[Category - Victory-class Star Destroyers]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Victory I-class Star Destroyers
+This category is for [[Victory I-class Star Destroyer - Legends|*Victory I*-class Star Destroyers]]. If it's not known whether a ship is *Victory I* or [[Victory II-class Star Destroyer - Legends|*Victory II*-class]], it goes in [[Category - Victory-class Star Destroyers|Category:Victory-class Star Destroyers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

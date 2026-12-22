@@ -3,8 +3,8 @@ title: "Battle of Jabiim"
 aliases:
   - "Battle of Jabiim (Clone Wars)"
 source: "https://starwars.fandom.com/wiki/Battle_of_Jabiim"
-revision: 15795392
-archived: 2026-12-02
+revision: 15891930
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Jabiim]]"
   - "[[Category - Campaigns in the Outer Rim Territories]]"
@@ -267,6 +267,7 @@ The Battle of Jabiim first appeared in the [[2003]] comic book [[Republic 55|*Re
 - [[The Official Star Wars Fact File 128|*The Official Star Wars Fact File* 128]] JAB 3-4: Battle of Jabiim
 - [[The Official Star Wars Fact File 129|*The Official Star Wars Fact File* 129]] JAB 5-6: Battle of Jabiim
 - [[The Official Star Wars Fact File 139|*The Official Star Wars Fact File* 139]] WOR 1-2: Worlds of the Clone Wars
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Guide to the Grand Army of the Republic]]" — [[Star Wars Insider 84|*Star Wars Insider* 84]]
@@ -342,4 +343,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Druga_bitwa_o_Jabiim_(21_BBY%29)
 
 - Related categories:
-- Battles of the Battle of Jabiim
+- [[Category - Battles of the Battle of Jabiim|Battles of the Battle of Jabiim]]

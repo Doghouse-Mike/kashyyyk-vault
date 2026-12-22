@@ -1,11 +1,17 @@
 ---
 title: "Category:Riverlands locations"
+aliases:
+  - "Category:Riverlands locations"
+source: "https://starwars.fandom.com/wiki/Category:Riverlands_locations"
+revision: 9539266
+archived: 2026-12-22
+categories:
+  - "[[Category - Corellia locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Riverlands locations
+For locations in the [[Riverlands]] of [[Corellia - Legends|Corellia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Isu-Sim products"
+aliases:
+  - "Category:Isu-Sim products"
+source: "https://starwars.fandom.com/wiki/Category:Isu-Sim_products"
+revision: 12002198
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Isu-Sim products
+This category is for products from [[Isu-Sim - Legends|Isu-Sim]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

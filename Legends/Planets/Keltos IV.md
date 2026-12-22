@@ -1,8 +1,8 @@
 ---
 title: "Keltos IV"
 source: "https://starwars.fandom.com/wiki/Keltos_IV"
-revision: 15774318
-archived: 2026-12-02
+revision: 15890175
+archived: 2026-12-21
 categories:
   - "[[Category - Astronomical objects in the Mid Rim]]"
   - "[[Category - Astronomical objects in the Western Reaches]]"
@@ -49,7 +49,7 @@ tags:
 > | **Societal information** | |
 > | Major imports | High-technology products[^SoR-6] |
 
-**Keltos IV** was a [[Mid Rim - Legends|Mid Rim]] astronomical object situated in the [[Irnaj sector - Legends|Irnaj sector]]. During the [[Galactic Civil War - Legends|Galactic Civil War]], it was the site of a [[Imperial Military - Legends|military]] [[Shipyard - Legends|shipyard]] of the [[Galactic Empire - Legends|Galactic Empire]]. Additionally, [[Imperial Intelligence - Legends|Imperial Intelligence]] [[Sector Plexus - Legends|Sector Plexus]] facilities were located in the celestial body's [[Orbit - Legends|orbit]]. The [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Espionage droid|spy droid]] [[R2-C3]] worked undercover on [[Computer - Legends|computer]] network security there, surreptitiously transmitting to the Alliance information he had recorded from the facilities' computers.
+**Keltos IV** was a [[Mid Rim - Legends|Mid Rim]] astronomical object situated in the [[Irnaj sector - Legends|Irnaj sector]]. During the [[Galactic Civil War - Legends|Galactic Civil War]], it was the site of a [[Imperial Military - Legends|military]] [[Shipyard - Legends|shipyard]] of the [[Galactic Empire - Legends|Galactic Empire]]. Additionally, [[Imperial Intelligence - Legends|Imperial Intelligence]] [[Sector Plexus - Legends|Sector Plexus]] facilities were located in the celestial body's [[Orbit - Legends|orbit]]. The [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Espionage droid - Legends|spy droid]] [[R2-C3]] worked undercover on [[Computer - Legends|computer]] network security there, surreptitiously transmitting to the Alliance information he had recorded from the facilities' computers.
 
 ## Description
 
@@ -64,7 +64,7 @@ Keltos IV,[^CRO-5] also known simply as Keltos,[^SoR-6] was a celestial body[^CR
 
 R2-C3 was an undercover Rebel Alliance spy who worked on computer network security aboard Imperial Intelligence Sector Plexus facilities in orbit over Keltos IV.
 
-During the [[Galactic Civil War - Legends|Galactic Civil War]], by the [[Time - Legends|time]] shortly after the [[Battle of Yavin - Legends|Battle of Yavin]], [[Imperial Intelligence - Legends|Imperial Intelligence]] of the [[Galactic Empire - Legends|Galactic Empire]] maintained [[Orbit - Legends|orbital]] [[Sector Plexus - Legends|Sector Plexus]] facilities above Keltos IV. The [[R2-series astromech droid - Legends|R2-series astromech droid]] and [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Espionage droid|spy]] [[R2-C3]] worked undercover on [[Computer - Legends|computer]] network security there. He recorded information from the facilities' computers and transmitted it to the Alliance using unused portions of the Sector Plexus's broadcast frequencies. The signals were then extracted from the transmissions by several Rebel agents who were servicing relay [[Satellite - Legends|satellite]] stations. Alliance [[General - Legends|General]] [[Airen Cracken - Legends|Airen Cracken]] eventually noted R2-C3's service over Keltos IV in an entry dedicated to the [[Astromech droid - Legends|droid]] that was part of a [[Datafile - Legends|datafile]] detailing various Rebel operatives.[^CRO-5]
+During the [[Galactic Civil War - Legends|Galactic Civil War]], by the [[Time - Legends|time]] shortly after the [[Battle of Yavin - Legends|Battle of Yavin]], [[Imperial Intelligence - Legends|Imperial Intelligence]] of the [[Galactic Empire - Legends|Galactic Empire]] maintained [[Orbit - Legends|orbital]] [[Sector Plexus - Legends|Sector Plexus]] facilities above Keltos IV. The [[R2-series astromech droid - Legends|R2-series astromech droid]] and [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Espionage droid - Legends|spy]] [[R2-C3]] worked undercover on [[Computer - Legends|computer]] network security there. He recorded information from the facilities' computers and transmitted it to the Alliance using unused portions of the Sector Plexus's broadcast frequencies. The signals were then extracted from the transmissions by several Rebel agents who were servicing relay [[Satellite - Legends|satellite]] stations. Alliance [[General - Legends|General]] [[Airen Cracken - Legends|Airen Cracken]] eventually noted R2-C3's service over Keltos IV in an entry dedicated to the [[Astromech droid - Legends|droid]] that was part of a [[Datafile - Legends|datafile]] detailing various Rebel operatives.[^CRO-5]
 
 Around that time, Keltos IV also hosted one of [[The galaxy - Legends|the galaxy's]] major [[Starship - Legends|starship]] [[Starshipwright|manufacturers]], which imported from the [[Outer Rim Territories - Legends|Outer Rim Territories]][^SoR-6] [[Planet - Legends|planet]][^TEA-8] [[Eriadu - Legends|Eriadu]] and the astronomical object [[Medth]][^SoR-6] of the Mid Rim's [[Ado sector - Legends|Ado sector]][^EAOC-Medth-9] high-technology products manufactured on the [[Factory world - Legends|industrial planet]] [[Ord Gimmel - Legends|Ord Gimmel]].[^SoR-6] Shortly before the [[Battle of Endor - Legends|Battle of Endor]] of [[4 ABY - Legends|4 ABY]], Keltos IV was the site of a Class II [[Imperial Military - Legends|Imperial military]] [[Shipyard - Legends|shipyard]]. The output of the facility was limited to [[Imperial-class Star Destroyer - Legends|*Imperial*-class Star Destroyers]].[^EGTW-4]
 

@@ -1,8 +1,8 @@
 ---
 title: "Parental collective"
 source: "https://starwars.fandom.com/wiki/Parental_collective"
-revision: 15814103
-archived: 2026-12-02
+revision: 15899206
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Society and culture]]"
@@ -26,7 +26,7 @@ The parental collective were mentioned in the [[Databank (original)|Databank]] e
 
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jSarek/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jSarek/2) is defunct)
+   [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jsarek/2) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/2) is defunct)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Adiss, Cane](https://web.archive.org/web/20110110041535/http://starwars.com/databank/character/caneadiss/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/caneadiss/index.html) is defunct) (First mentioned)
@@ -35,6 +35,6 @@ The parental collective were mentioned in the [[Databank (original)|Databank]] e
 
 [^DB-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Adiss, Cane](https://web.archive.org/web/20110110041535/http://starwars.com/databank/character/caneadiss/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/caneadiss/index.html) is defunct)
 [^EAOC-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) — Based on corresponding data for [[Yuvern system - Legends|Yuvern system]]
-[^Blog-3]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jSarek/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jSarek/2) is defunct)
+[^Blog-3]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jsarek/2) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/2) is defunct)
 [^Written-4]: [[The Written Word]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/source/writtenword/index.html?page=1)) (content obsolete and backup link not available)
 [^What-s-The-Story-5]: [What's the Story, Round 6](https://web.archive.org/web/20080608205912/https://www.starwars.com/databank/updates/news20060831.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20060831.html) is defunct)

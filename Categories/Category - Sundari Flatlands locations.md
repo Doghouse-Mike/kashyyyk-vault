@@ -1,11 +1,17 @@
 ---
 title: "Category:Sundari Flatlands locations"
+aliases:
+  - "Category:Sundari Flatlands locations"
+source: "https://starwars.fandom.com/wiki/Category:Sundari_Flatlands_locations"
+revision: 12006783
+archived: 2026-12-22
+categories:
+  - "[[Category - Balmorra locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sundari Flatlands locations
+Locations on the [[Sundari Flatlands]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

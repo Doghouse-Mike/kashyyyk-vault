@@ -1,8 +1,8 @@
 ---
 title: "Maisie Powell-Jones"
 source: "https://starwars.fandom.com/wiki/Maisie_Powell-Jones"
-revision: 15843822
-archived: 2026-12-02
+revision: 15904944
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Andor production staff]]"
   - "[[Category - Star Wars - The Acolyte production staff]]"

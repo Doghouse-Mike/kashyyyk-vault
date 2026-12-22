@@ -1,21 +1,39 @@
 ---
 title: "Category:Force-sensitive objects"
+aliases:
+  - "Category:Force-sensitive objects"
+source: "https://starwars.fandom.com/wiki/Category:Force-sensitive_objects"
+revision: 13185805
+archived: 2026-12-21
+categories:
+  - "[[Category - Archaeological artifacts by type]]"
+  - "[[Category - The Force]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **[[Force-sensitive - Legends|Force-sensitive]] objects**.
 
-# Force-sensitive objects
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Objetos_sensibles_a_la_Fuerza)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AB%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1%E1%83%90%E1%83%93%E1%83%9B%E1%83%98_%E1%83%9B%E1%83%92%E1%83%A0%E1%83%AB%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98%E1%83%90%E1%83%A0%E1%83%94_%E1%83%9D%E1%83%91%E1%83%98%E1%83%94%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:G%C3%BC%C3%A7%27e_hassas_nesneler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (78)
+## Pages in this category (83)
 
 - [[Amulet of Power]]
 - [[Astrium]]
 - [[Bardottan Sphere]]
 - [[Bardottan Sphere - Legends|Bardottan Sphere/Legends]]
 - [[Binding statues]]
+- [[Category - Dark side artifacts|Category:Dark side artifacts]]
+- [[Category - Force crystals|Category:Force crystals]]
+- [[Category - Holocrons|Category:Holocrons]]
+- [[Category - Jedi artifacts|Category:Jedi artifacts]]
+- [[Category - Mind prisons|Category:Mind prisons]]
 - [[Cloak of Hate]]
 - [[Codex]]
 - [[Crystal Cloak]]

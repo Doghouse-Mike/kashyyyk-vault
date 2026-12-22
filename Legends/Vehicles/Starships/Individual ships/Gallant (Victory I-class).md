@@ -1,8 +1,8 @@
 ---
 title: "Gallant (Victory I-class)"
 source: "https://starwars.fandom.com/wiki/Gallant_(Victory_I-class)"
-revision: 15446923
-archived: 2026-12-02
+revision: 15905993
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starships of the Galactic Empire]]"
@@ -59,7 +59,7 @@ tags:
 
 ## History
 
-The ship first saw action at the end of the [[Clone Wars - Legends|Clone Wars]] as a part of [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne]]'s attack force during the [[Battle of Murkhana (Clone Wars)|Battle of Murkhana]]. It continued to serve in the [[Imperial Navy - Legends|Imperial Navy]], and saw service during the [[Galactic Civil War - Legends|Galactic Civil War]].
+The ship first saw action at the end of the [[Clone Wars - Legends|Clone Wars]] as a part of [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne - Legends|Roan Shryne's]] attack force during the [[Battle of Murkhana (Clone Wars)|Battle of Murkhana]]. It continued to serve in the [[Imperial Navy - Legends|Imperial Navy]], and saw service during the [[Galactic Civil War - Legends|Galactic Civil War]].
 
 ## Appearances
 

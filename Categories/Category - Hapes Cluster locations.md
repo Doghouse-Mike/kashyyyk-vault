@@ -1,15 +1,21 @@
 ---
 title: "Category:Hapes Cluster locations"
+aliases:
+  - "Category:Hapes Cluster locations"
+source: "https://starwars.fandom.com/wiki/Category:Hapes_Cluster_locations"
+revision: 14887634
+archived: 2026-12-21
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hapes Cluster locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (147)
+## Pages in this category (150)
 
 - [[Algnadesh system]]
 - [[Algnadesh system - Legends|Algnadesh system/Legends]]
@@ -28,6 +34,9 @@ tags:
 - [[Calfa-5]]
 - [[Carlania system]]
 - [[Carlania system - Legends|Carlania system/Legends]]
+- [[Category - Hapes Cluster quadrants|Category:Hapes Cluster quadrants]]
+- [[Category - Hapes system locations|Category:Hapes system locations]]
+- [[Category - Maad system locations|Category:Maad system locations]]
 - [[Charubah]]
 - [[Charubah system]]
 - [[Charubah system - Legends|Charubah system/Legends]]

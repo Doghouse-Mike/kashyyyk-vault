@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars: Legion: Rebel Alliance Expansions"
+aliases:
+  - "Category:Star Wars: Legion: Rebel Alliance Expansions"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Legion:_Rebel_Alliance_Expansions"
+revision: 14607811
+archived: 2026-12-22
+categories:
+  - "[[Category - Miniatures game expansion packs]]"
+  - "[[Category - Star Wars - Legion]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Legion: Rebel Alliance Expansions
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

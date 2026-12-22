@@ -3,8 +3,8 @@ title: "Contingency"
 aliases:
   - "Palpatine's contingency plan"
 source: "https://starwars.fandom.com/wiki/Contingency"
-revision: 15884886
-archived: 2026-12-02
+revision: 15899785
+archived: 2026-12-21
 categories:
   - "[[Category - Campaigns in the Colonies]]"
   - "[[Category - Campaigns in the Core Worlds]]"
@@ -119,12 +119,12 @@ In his last dying moments, Counselor Rax told Sloane that she now served the Con
 > ―Darth Sidious
 >
 
-![With aspects of the Contingency uncompleted due to Gallius Rax's death, the First Order emerged as an offshoot of the Contingency.|250](https://static.wikia.nocookie.net/starwars/images/1/14/Starkiller_Base_parade_grounds.png/revision/latest/scale-to-width-down/800)
+![The First Order emerged as an offshoot of the Contingency that sought to reclaim the lost Imperial cause and glory.|250](https://static.wikia.nocookie.net/starwars/images/1/14/Starkiller_Base_parade_grounds.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> With aspects of the Contingency uncompleted due to Gallius Rax's death, the First Order emerged as an offshoot of the Contingency.
+> The First Order emerged as an offshoot of the Contingency that sought to reclaim the lost Imperial cause and glory.
 
-With aspects of the Contingency uncompleted due to Gallius Rax's death, the First Order emerged as an offshoot of the Contingency.
+The First Order emerged as an offshoot of the Contingency that sought to reclaim the lost Imperial cause and glory.
 
 Several Imperial remnants rejected the peace treaty signed between the Empire and the Republic and continued to hold out in the [[Standard month|months]] following the end of the [[Galactic Civil War]], although they were few in number as a result of the Emperor's Contingency. Other Imperial forces fled into the Unknown Regions using the secret hyperspace coordinates.[^Empire-s-End-3] Chafing under New Republic restrictions and war reparations, the "Old Empire" eventually withered away into a remnant of hardliners locked into a [[Cold War]] with the Republic.[^TFA-VD-29] Other Imperial sympathizers were part of the Republic itself, some of whom joined with the [[Centrists]] in the [[New Republic Senate|Galactic Senate]].[^Bloodline-26]
 

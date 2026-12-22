@@ -1,11 +1,16 @@
 ---
 title: "Category:Eirraucs"
+aliases:
+  - "Category:Eirraucs"
+source: "https://starwars.fandom.com/wiki/Category:Eirraucs"
+revision: 12004170
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Eirraucs
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Yuthura Ban"
 aliases:
   - "Yuthura"
 source: "https://starwars.fandom.com/wiki/Yuthura_Ban"
-revision: 15781303
-archived: 2026-12-03
+revision: 15897895
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Freed beings]]"
@@ -51,7 +51,7 @@ tags:
 
 In the [[3956 BBY|final year]] of the [[Jedi Civil War]]—a [[The galaxy - Legends|galactic]] conflict between the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Darth Malak]]'s [[Darth Revan's Sith Empire|Sith Empire]] and the [[Galactic Republic - Legends|Galactic Republic]]—Ban encountered the [[Jedi - Legends|Jedi]] [[Revan - Legends|Revan]] who, as the reconditioned former Dark Lord, was searching for the [[Star Forge]], a [[Rakata - Legends|Rakatan]] [[Space station - Legends|space station]] under the control of Revan's former apprentice [[Darth - Legends|Darth]] Malak. Ban was convinced by Revan to approve him for enrollment in the Sith Academy, with Uthar Wynn placing her in charge of [[Sith training|teaching]] Revan and the other students the ways of the Sith. However, Ban conspired with Revan to [[Death - Legends|murder]] Wynn at the final trial, so that she could gain his position as the Academy Headmaster.
 
-During this time, Ban also aided Revan in his quest to gain more prestige with Wynn, and Revan learned about her past as a slave and Jedi. When Revan succeeded in gaining prestige with Wynn, Ban accompanied him and Wynn to the ancient [[Sith Lord - Legends|Sith Lord]] [[Naga Sadow - Legends|Naga Sadow's]] [[Tomb of Naga Sadow|tomb]], where Revan was tasked with reaching the Rakatan [[Star Map]] and retrieving a Sith [[Lightsaber - Legends|lightsaber]]. After the Jedi completed the tests, Ban and Revan turned against Wynn after he ordered the former to kill the latter. Ban turned against Revan, who, after defeating her, spared her life and convinced her to return to the [[Light side of the Force - Legends|light side]] and the Jedi.
+During this time, Ban also aided Revan in his quest to gain more prestige with Wynn, and Revan learned about her past as a slave and Jedi. When Revan succeeded in gaining prestige with Wynn, Ban accompanied him and Wynn to the ancient [[Sith Lord - Legends|Sith Lord]] [[Naga Sadow - Legends|Naga Sadow's]] [[Tomb of Naga Sadow|tomb]], where Revan was tasked with reaching the Rakatan [[Star Map]] and retrieving a Sith [[Lightsaber - Legends|lightsaber]].
 
 ## Biography
 

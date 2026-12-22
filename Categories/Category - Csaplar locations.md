@@ -1,11 +1,17 @@
 ---
 title: "Category:Csaplar locations"
+aliases:
+  - "Category:Csaplar locations"
+source: "https://starwars.fandom.com/wiki/Category:Csaplar_locations"
+revision: 10460785
+archived: 2026-12-21
+categories:
+  - "[[Category - Csilla locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Csaplar locations
+Locations in the city of [[Csaplar]] on the [[Chiss Ascendancy]] capital planet of [[Csilla]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

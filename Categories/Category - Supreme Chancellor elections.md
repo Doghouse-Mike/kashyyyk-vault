@@ -1,11 +1,21 @@
 ---
 title: "Category:Supreme Chancellor elections"
+aliases:
+  - "Category:Supreme Chancellor elections"
+source: "https://starwars.fandom.com/wiki/Category:Supreme_Chancellor_elections"
+revision: 15469953
+archived: 2026-12-22
+categories:
+  - "[[Category - Changes of government]]"
+  - "[[Category - Galactic Republic]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Supreme Chancellor]] elections.
 
-# Supreme Chancellor elections
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C5%9Eans%C3%B6lyelik_se%C3%A7imleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

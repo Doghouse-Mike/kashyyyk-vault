@@ -1,11 +1,16 @@
 ---
 title: "Category:Alkherrodyne Propulsions products"
+aliases:
+  - "Category:Alkherrodyne Propulsions products"
+source: "https://starwars.fandom.com/wiki/Category:Alkherrodyne_Propulsions_products"
+revision: 10237013
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Alkherrodyne Propulsions products
+This category is for products from [[Alkherrodyne Propulsions]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

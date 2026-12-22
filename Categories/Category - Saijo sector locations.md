@@ -1,15 +1,22 @@
 ---
 title: "Category:Saijo sector locations"
+aliases:
+  - "Category:Saijo sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Saijo_sector_locations"
+revision: 15144306
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Saijo sector locations
+Locations in the [[Saijo sector - Legends|Saijo sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (29)
+## Pages in this category (31)
 
 - [[Anto's Star system]]
 - [[Anto's Star system - Legends|Anto's Star system/Legends]]
@@ -17,6 +24,8 @@ tags:
 - [[Cantros system]]
 - [[Cantros system - Legends|Cantros system/Legends]]
 - [[Cantrosian asteroid base]]
+- [[Category - Drup's Star system locations|Category:Drup's Star system locations]]
+- [[Category - Loreth locations|Category:Loreth locations]]
 - [[Chandar's Folly]]
 - [[Chandar's Folly system]]
 - [[Dannamore]]

@@ -1,19 +1,37 @@
 ---
 title: "Category:Ion weaponry"
+aliases:
+  - "Category:Ion weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Ion_weaponry"
+revision: 15609008
+archived: 2026-12-22
+categories:
+  - "[[Category - Energy weaponry by technology]]"
+  - "[[Category - Ion technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for any weapon that utilizes an electromagnetic pulse.
 
-# Ion weaponry
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9D%E1%83%9C%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%90)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Armamento_de_%C3%ADons)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (80)
+## Pages in this category (86)
 
 - [['Roba' M-45 repeating ion blaster|"Roba" M-45 repeating ion blaster]]
 - [[Advanced shield disruptor]]
 - [[Baragwin shield disruptor]]
+- [[Category - EMP demolitions|Category:EMP demolitions]]
+- [[Category - Ion cannons|Category:Ion cannons]]
+- [[Category - Ion grenades|Category:Ion grenades]]
+- [[Category - Ion pistols|Category:Ion pistols]]
+- [[Category - Ion rifles|Category:Ion rifles]]
+- [[Category - Ion torpedos|Category:Ion torpedos]]
 - [[Concussion rifle - Legends|Concussion rifle/Legends]]
 - [[Conner net (2)|Conner net]]
 - [[Conner web]]

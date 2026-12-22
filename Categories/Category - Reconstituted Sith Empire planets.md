@@ -1,11 +1,18 @@
 ---
 title: "Category:Reconstituted Sith Empire planets"
+aliases:
+  - "Category:Reconstituted Sith Empire planets"
+source: "https://starwars.fandom.com/wiki/Category:Reconstituted_Sith_Empire_planets"
+revision: 14759891
+archived: 2026-12-22
+categories:
+  - "[[Category - Reconstituted Sith Empire astronomical objects]]"
+  - "[[Category - Sith planets]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Reconstituted Sith Empire planets
+This category is for [[Planet - Legends|planets]] affiliated with the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

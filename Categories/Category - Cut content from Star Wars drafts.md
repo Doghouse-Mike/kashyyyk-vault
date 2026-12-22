@@ -1,11 +1,17 @@
 ---
 title: "Category:Cut content from Star Wars drafts"
+aliases:
+  - "Category:Cut content from Star Wars drafts"
+source: "https://starwars.fandom.com/wiki/Category:Cut_content_from_Star_Wars_drafts"
+revision: 15308433
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon cut content]]"
+  - "[[Category - Cut content]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cut content from Star Wars drafts
+Content that appeared in the various drafts of *Star Wars* but never in the final movie.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

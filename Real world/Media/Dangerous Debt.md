@@ -1,8 +1,8 @@
 ---
 title: "Dangerous Debt"
 source: "https://starwars.fandom.com/wiki/Dangerous_Debt"
-revision: 15608289
-archived: 2026-12-02
+revision: 15901758
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - Canon media]]"
@@ -66,7 +66,7 @@ Tano responds that the Pykes turn spice into something that would ruin people's 
 
 Rafa recounts that a couple of years ago, there was a [[Senate hostage crisis|prison break]] on the surface of [[Coruscant]] when a gangster named [[Ziro Desilijic Tiure|Ziro]] escaped. She had watched as the Jedi had pursued Ziro and his gang down the portal, leaping from speeder to speeder. A [[Cad Bane|red-eyed alien]], protecting Ziro, had blasted the engine of an ascending transport, causing the ship to spiral out of control. The Jedi tried to regain control of the ship and managed to avoid a populated platform but steered it right onto the other side of the portal, which was the home of the [[Martez family]].
 
-Trace explains that her parents managed to get her and Rafa out but were killed during the collision. Rafa recalls that the Jedi failed to capture Ziro and that the accident had allowed the [[Hutt]] [[Crime lord|crime lord]] to escape offworld. Later, a female Jedi with green skin and dark robes had visited the Martez sisters and told them that she had to make a choice but that [[The Force|the Force]] would be with them. Rafa was upset that she and her sister had been orphaned and left homeless without any assistance from the Jedi. She explains that she has devoted her energy to building a new life for herself and her sister, not dependent on anyone else including the Jedi and criminals. Rafa blames Ahsoka for all the trouble that they have gotten into.
+Trace explains that her parents managed to get her and Rafa out but were killed during the collision. Rafa recalls that the Jedi failed to capture Ziro and that the accident had allowed the [[Hutt]] [[Crime lord|crime lord]] to escape offworld. Later, a Jedi with green skin and dark robes had visited the Martez sisters and told them that she had to make a choice but that [[The Force|the Force]] would be with them. Rafa was upset that she and her sister had been orphaned and left homeless without any assistance from the Jedi. She explains that she has devoted her energy to building a new life for herself and her sister, not dependent on anyone else including the Jedi and criminals. Rafa blames Ahsoka for all the trouble that they have gotten into.
 
 ### Captives of the Pykes
 

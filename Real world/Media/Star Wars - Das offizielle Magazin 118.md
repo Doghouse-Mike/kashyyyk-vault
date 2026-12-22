@@ -1,8 +1,8 @@
 ---
 title: "Star Wars - Das offizielle Magazin 118"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_118"
-revision: 15166613
-archived: 2026-12-03
+revision: 15890682
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -59,3 +59,7 @@ Newsstand cover
 ## Notes and references
 
 [^Jedi-Bibliothek-1]: [Cover und Vorschau für das *Offiziellen Star Wars Magazin* und *JOTW* #118](https://jedi-bibliothek.de/2025/06/cover-und-vorschau-oswm-jotw-118/) by Alle Beiträge von Flo anzeigen on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250606182005/https://jedi-bibliothek.de/2025/06/cover-und-vorschau-oswm-jotw-118/))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_118)

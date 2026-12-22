@@ -1,11 +1,17 @@
 ---
 title: "Category:Neo-Bespinians"
+aliases:
+  - "Category:Neo-Bespinians"
+source: "https://starwars.fandom.com/wiki/Category:Neo-Bespinians"
+revision: 7679066
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Neo-Bespinians
+This category is for [[Neo-Bespinian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

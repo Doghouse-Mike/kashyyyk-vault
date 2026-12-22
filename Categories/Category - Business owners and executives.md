@@ -1,15 +1,27 @@
 ---
 title: "Category:Business owners and executives"
+aliases:
+  - "Category:Business owners and executives"
+source: "https://starwars.fandom.com/wiki/Category:Business_owners_and_executives"
+revision: 13599726
+archived: 2026-12-21
+categories:
+  - "[[Category - Businesspeople]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals who owned their own business or were executives of a corporation.
 
-# Business owners and executives
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Ejecutivos_y_due%C3%B1os_de_negocios)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Commer%C3%A7ants)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%98%E1%83%96%E1%83%9C%E1%83%94%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%A4%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9B%E1%83%AB%E1%83%A6%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0%C5%9Fletme_sahibi_ve_y%C3%B6neticiler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (932)
+## Pages in this category (934)
 
 - [[93D]]
 - [[Aarrba]]
@@ -134,6 +146,7 @@ tags:
 - [[Cassander Tadrin]]
 - [[Cassio Tagge]]
 - [[Castion Vogol]]
+- [[Category - Baron Administrators|Category:Baron Administrators]]
 - [[Cather Taan]]
 - [[Catherio Para]]
 - [[Cecil Vane]]
@@ -262,6 +275,7 @@ tags:
 - [[Gandin T'Noull]]
 - [[Gannory]]
 - [[Gantlo]]
+- [[Gar Jan Rue]]
 - [[Gara Petothel]]
 - [[Garnak Fey]]
 - [[Garrac]]

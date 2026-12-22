@@ -1,11 +1,17 @@
 ---
 title: "Category:First Order Light Cruisers"
+aliases:
+  - "Category:First Order Light Cruisers"
+source: "https://starwars.fandom.com/wiki/Category:First_Order_Light_Cruisers"
+revision: 14106237
+archived: 2026-12-21
+categories:
+  - "[[Category - Light cruisers]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# First Order Light Cruisers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Darth Vader: Dark Lord of the Sith 22"
   - "Darth Vader: Dark Lord of the Sith 22: Fortress Vader, Part IV"
 source: "https://starwars.fandom.com/wiki/Darth_Vader_(2017)_22"
-revision: 15791021
-archived: 2026-12-02
+revision: 15885533
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -142,7 +142,7 @@ Events
 
 Locations
 
-| - [[Pit of Kerang\|Dark side hellscape]] (First appearance) (In flashback(s)) - [[Momin's home]] (First appearance) (In flashback(s)) - [[Outer Rim Territories]]   - [[Atravis sector]]     - [[Mustafar system]]       - [[Mustafar]]         - [[Gahenn Plains]]           - [[Fortress Vader]] (First identified as Fortress Vader) (Appears in hologram)           - [[Sith cave]] - [[Unidentified city (Momin)\|Unidentified city]] (First appearance) (In flashback(s)) |
+| - [[Momin's home]] (First appearance) (In flashback(s)) - [[Outer Rim Territories]]   - [[Atravis sector]]     - [[Mustafar system]]       - [[Mustafar]]         - [[Gahenn Plains]]           - [[Fortress Vader]] (First identified as Fortress Vader) (Appears in hologram)           - [[Sith cave]] - [[Pit of Kerang]] (First appearance) (In flashback(s)) - [[Unidentified city (Momin)\|Unidentified city]] (First appearance) (In flashback(s)) |
 | --- |
 
 Organizations and titles

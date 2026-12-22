@@ -3,8 +3,8 @@ title: "Arvel Crynyd/Legends"
 aliases:
   - "Arvel Crynyd/Legends"
 source: "https://starwars.fandom.com/wiki/Arvel_Crynyd/Legends"
-revision: 15795710
-archived: 2026-12-02
+revision: 15894219
+archived: 2026-12-21
 categories:
   - "[[Category - Green Squadron personnel]]"
   - "[[Category - Humans]]"
@@ -105,8 +105,8 @@ Crynyd's name was erroneously applied to an action figure actually based on Rebe
 - *[[Star Wars - Rogue Squadron III - Rebel Strike|Star Wars: Rogue Squadron III: Rebel Strike]]*
 - *[[Star Wars Galaxies]]* (post-[[Star Wars Galaxies#New Game Enhancements|NGE]]) (Appeared in [[Comlink - Legends|comm]] message)
 - *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
-- [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]] (First appearance)
-- [[Star Wars - Return of the Jedi (novelization)|*Star Wars: Return of the Jedi* novelization]] (and [[Star Wars - Return of the Jedi (unabridged audiobook)|unabridged audiobook]])
+- [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+- [[Star Wars - Return of the Jedi (novelization)|*Star Wars: Return of the Jedi* novelization]] (and [[Star Wars - Return of the Jedi (unabridged audiobook)|unabridged audiobook]]) (First appearance)
 - [[Star Wars - Episode VI Return of the Jedi (junior novelization)|*Star Wars*: Episode VI *Return of the Jedi* junior novelization]] (A-wing only)
 - [[Star Wars - Return of the Jedi Cine-Manga|*Star Wars: Return of the Jedi* Cine-Manga]]
 - [[Return of the Jedi (radio)|*Return of the Jedi* radio drama]] — "[[Blood of a Jedi]]"

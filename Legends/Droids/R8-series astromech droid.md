@@ -4,8 +4,8 @@ aliases:
   - "R8 Unit"
   - "R8 unit"
 source: "https://starwars.fandom.com/wiki/R8-series_astromech_droid"
-revision: 15819156
-archived: 2026-12-02
+revision: 15888335
+archived: 2026-12-21
 categories:
   - "[[Category - Droid models of the New Republic]]"
   - "[[Category - Legends articles]]"

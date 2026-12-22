@@ -1,11 +1,19 @@
 ---
 title: "Category:Creatures of Akiva"
+aliases:
+  - "Category:Creatures of Akiva"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Akiva"
+revision: 14925876
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the New Territories]]"
+  - "[[Category - Creatures of the Outer Rim Territories]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Akiva
+This category is for creatures found on [[Akiva]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

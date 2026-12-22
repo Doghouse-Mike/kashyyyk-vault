@@ -1,8 +1,8 @@
 ---
 title: "Zil Topur"
 source: "https://starwars.fandom.com/wiki/Zil_Topur"
-revision: 15879233
-archived: 2026-12-03
+revision: 15898147
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic bureaucrats]]"
@@ -64,3 +64,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Zil_Topur)
 - [français](https://starwars.fandom.com/fr/wiki/Zil_Topur)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B8%E3%83%AB%E3%83%BB%E3%83%88%E3%83%91%E3%83%BC)
+- [polski](https://www.ossus.pl/biblioteka/Zil_Topur)

@@ -1,11 +1,18 @@
 ---
 title: "Category:Naboo food"
+aliases:
+  - "Category:Naboo food"
+source: "https://starwars.fandom.com/wiki/Category:Naboo_food"
+revision: 11753115
+archived: 2026-12-22
+categories:
+  - "[[Category - Food of Naboo]]"
+  - "[[Category - Naboo culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Naboo food
+Foods and beverages of the [[Naboo (people)|human culture]] on the [[Planet|planet]] [[Naboo]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

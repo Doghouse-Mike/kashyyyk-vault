@@ -1,8 +1,8 @@
 ---
 title: "Mission to Ruusan"
 source: "https://starwars.fandom.com/wiki/Mission_to_Ruusan"
-revision: 15816079
-archived: 2026-12-02
+revision: 15904091
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 5 ABY]]"
   - "[[Category - Battles of Ruusan]]"
@@ -25,7 +25,7 @@ tags:
 > | Objective | Locate the [[Valley of the Jedi]] and prevent [[Jerec (Inquisitor)\|Jerec]] from using it[^Dark-Forces-II-2] |
 > | Date | [[5 ABY - Legends\|5 ABY]][^TNEC-1] |
 > | Place | [[Ruusan - Legends\|Ruusan]][^Dark-Forces-II-2] |
-> | Outcome | • [[New Republic - Legends\|New Republic]] Victory[^Dark-Forces-II-2]<br>• Death of Jerec and the remaining [[Seven Dark Jedi]][^Dark-Forces-II-2]<br>• The [[Force ghost - Legends\|spirits]] trapped within the Valley of the Jedi are set free[^Dark-Forces-II-2]<br>• Destruction of the *[[Moldy Crow - Legends\|Moldy Crow]]*[^Dark-Forces-II-2] |
+> | Outcome | • [[New Republic - Legends\|New Republic]] Victory[^Dark-Forces-II-2]<br>• Death of Jerec and the remaining [[Seven Dark Jedi]][^Dark-Forces-II-2]<br>• The [[Force ghost - Legends\|spirits]] trapped within the Valley of the Jedi are set free[^Jedi-Knight-3]<br>• Destruction of the *[[Moldy Crow - Legends\|Moldy Crow]]*[^Dark-Forces-II-2] |
 
 > "*And a Knight shall come, a battle will be fought, and the prisoners shall go free.*"
 >
@@ -123,7 +123,7 @@ Kyle was knocked unconscious after the crash, awaking after nightfall to find hi
 
 The main lift destroyed in the cargo ship's crash, Kyle was forced to use the Valley Tower's internal cargo conveying system to ascend and reach the Valley's outer perimeter. Navigating the powerful airflows of the mining exhaust ports, Kyle gained access to the excavation site and the ancient chambers below, dispatching stormtroopers and [[Imperial commando - Legends|Imperial commandos]] all the while.[^Dark-Forces-II-2]
 
-Finally entering the heart of the Valley, Kyle located Jan Ors and had just cut her bonds when Boc the Crude, disguised as a statue, revealed himself. Kyle then dueled and defeated him, but not before slipping dangerously close to the dark side. Goaded by the spirits of long dead [[Sith Lord - Legends|Sith Lords]], trapped in the Valley of the Jedi, Katarn intuitively used an ancient dark side technique called [[Darkshear|spear of midnight black]], which consisted in materializing dark side energy into a javelin-like object and hurling it at one's opponent. The attack surprised Boc, who died almost instantly as the dark spear ran him through.[^Dark-Forces-II-2]
+Finally entering the heart of the Valley, Kyle located Jan Ors and had just cut her bonds when Boc the Crude, disguised as a statue, revealed himself. Kyle then dueled and defeated him,[^Dark-Forces-II-2] but not before slipping dangerously close to the dark side. Goaded by the spirits of long dead [[Sith Lord - Legends|Sith Lords]], trapped in the Valley of the Jedi, Katarn intuitively used an ancient dark side technique called [[Darkshear|spear of midnight black]], which consisted in materializing dark side energy into a javelin-like object and hurling it at one's opponent. The attack surprised Boc, who died almost instantly as the dark spear ran him through.[^Jedi-Knight-3]
 
 ### Facing Jerec
 
@@ -136,7 +136,7 @@ Finally entering the heart of the Valley, Kyle located Jan Ors and had just cut 
 > ―[[Qu Rahn - Legends|Qu Rahn]]
 >
 
-With Boc dead, Kyle entered the Valley's core where Jerec had been meditating. By cutting Jerec off from the Force-stream, Kyle was able to overpower him. In a last attempt to turn Kyle to the dark side, the helpless Jerec reminded Kyle that he was [[Morgan Katarn]]'s murderer. Rather than kill him in cold blood, Kyle returned Jerec's lightsaber to him. Jerec then attacked, but Kyle defended himself and struck him down, using an ancient lightsaber technique called the [[Falling Leaf]] cut. Jerec and the rest of his minions being dead and defeated, Katarn was able to free all of the Jedi and Sith spirits trapped in the [[Vergence - Legends|Force nexus]].[^Dark-Forces-II-2]
+With Boc dead, Kyle entered the Valley's core where Jerec had been meditating. By cutting Jerec off from the Force-stream, Kyle was able to overpower him. In a last attempt to turn Kyle to the dark side, the helpless Jerec reminded Kyle that he was [[Morgan Katarn]]'s murderer. Rather than kill him in cold blood, Kyle returned Jerec's lightsaber to him. Jerec then attacked, but Kyle defended himself and struck him down,[^Dark-Forces-II-2] using an ancient lightsaber technique called the [[Falling Leaf]] cut. Jerec and the rest of his minions being dead and defeated, Katarn was able to free all of the Jedi and Sith spirits trapped in the [[Vergence - Legends|Force nexus]].[^Jedi-Knight-3]
 
 ## Aftermath
 
@@ -182,8 +182,8 @@ In the game's alternate, non-canon [[Dark side of the Force - Legends|dark side]
 
 [^TNEC-1]: *[[The New Essential Chronology]]*
 [^Dark-Forces-II-2]: *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*
-[^Rebel-Agent-3]: *[[Dark Forces - Rebel Agent|Dark Forces: Rebel Agent]]*
-[^Jedi-Knight-4]: *[[Dark Forces - Jedi Knight (2)|Dark Forces: Jedi Knight]]*
+[^Jedi-Knight-3]: *[[Dark Forces - Jedi Knight (2)|Dark Forces: Jedi Knight]]*
+[^Rebel-Agent-4]: *[[Dark Forces - Rebel Agent|Dark Forces: Rebel Agent]]*
 [^Wizard-5]: [[Kyle Katarn's Tale|Light and Dark: Kyle Katarn's Tale, Mission 5]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20060513102348/http://www.wizards.com/default.asp?x=swminis/article/kylekatarnstale5)) ([original site](http://www.wizards.com/default.asp?x=swminis/article/kylekatarnstale5) is defunct)
 
 | Galactic Civil War · ( · 2 BBY · – · 19 ABY · ) · Fall of the Empire ( · 5 ABY · – · 8 ABY · ) · Trioculus affair · – · 5 ABY · Search for the Valley of the Jedi · ( · 5 ABY · ) · Dorlo · · · Third Nar Shaddaa · Fort Nowhere · · · Second Sulon · Second Milagro · · · First Ruusan · Delvardus campaign · – · 5 ABY · Related topics and articles · New Republic · · · Galactic Empire · · · Kyle Katarn · · · Jerec · · · Seven Dark Jedi · Valley of the Jedi · · · Ruusan · · · Thought bomb · · · Qu Rahn · · · Jan Ors · · · 8t88 · Sariss · · · Yun · · · Boc Aseca · · · Pic · · · Gorc · · · Maw | | |

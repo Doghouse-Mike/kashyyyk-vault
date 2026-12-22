@@ -1,8 +1,8 @@
 ---
 title: "Tree Kachirho"
 source: "https://starwars.fandom.com/wiki/Tree_Kachirho"
-revision: 15721791
-archived: 2026-12-03
+revision: 15896080
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individual trees]]"
@@ -53,6 +53,7 @@ tags:
 
 In other languages
 
+- [español](https://starwars.fandom.com/es/wiki/%C3%81rbol_Kachirho)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%84%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%AB%E3%83%81%E3%83%BC%E3%83%AD)
 - [polski](https://www.ossus.pl/biblioteka/Drzewo_Kachirho)
 - [Türkçe](https://starwarsturkiye.com/wiki/Kachirho_a%C4%9Fac%C4%B1)

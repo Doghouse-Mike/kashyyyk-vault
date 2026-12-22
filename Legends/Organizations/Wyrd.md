@@ -3,8 +3,8 @@ title: "Wyrd"
 aliases:
   - "Wyrdling"
 source: "https://starwars.fandom.com/wiki/Wyrd"
-revision: 15809334
-archived: 2026-12-03
+revision: 15890646
+archived: 2026-12-21
 categories:
   - "[[Category - Dark side organizations]]"
   - "[[Category - Legends articles]]"
@@ -237,7 +237,7 @@ The Tarasin females [[Amasi]] and [[Kua]] were also among the adepts of the Wyrd
 > ―Mother Dariana, on Liriana
 >
 
-The Wyrd generally operated from hidden locations[^Hunting-The-Wyrd-5] deep within the jungles of Cularin.[^News-of-the-Wyrd-8] The forests of Cularin had many dark places strong in the dark side of the Force at which the Wyrd would gather, and the witches favored cave networks, ruined structures and former settlements razed by natural disasters or kilassin attacks as sides for their enclaves. Some of the witches also dwelled within [[Gadrin and Hedrett]],[^Liriana-Dark-Force-Witch-1] Cularin's main population centers.[^LFCG-7] The Wyrd kept themselves highly mobile and would quickly disappear if one of their settlements was discovered.[^Hunting-The-Wyrd-5]
+The Wyrd generally operated from hidden locations[^Hunting-The-Wyrd-5] deep within the jungles of Cularin.[^News-of-the-Wyrd-8] The forests of Cularin had many dark places strong in the dark side of the Force at which the Wyrd would gather, and the witches favored cave networks, ruined structures and former settlements razed by natural disasters or kilassin attacks as sides for their enclaves. Some of the witches also dwelled within [[Gadrin]] and [[Hedrett]],[^Liriana-Dark-Force-Witch-1] Cularin's main population centers.[^LFCG-7] The Wyrd kept themselves highly mobile and would quickly disappear if one of their settlements was discovered.[^Hunting-The-Wyrd-5]
 
 Following their discovery of the Hand artifact on Cloud Mountain, the Wyrd established an enclave in the cavern that housed the relic, considering the site to be a sacred place.[^From-The-Trees-3] The Zhadorii irstat was bastion of the Wyrd situated at a remote site in the Cularin jungle. The presence of the Wyrd caused the area of forest surrounding the village to be tainted by the dark side of the Force. The jungle gained a dark and oppressive atmosphere, with the air colder and heavier than the surrounding woods and was silent, with all of the usual sounds of the forest absent. The region was protected by regular Wyrd patrols. The Zhadorii irstat itself was home to a large assemblage of Wyrd sisters and their support, housing around 50 Force-using sisters and between 250 and 300 Tarasin soldiers.[^Hunting-The-Wyrd-5]
 

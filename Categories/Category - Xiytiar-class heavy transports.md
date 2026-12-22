@@ -1,11 +1,18 @@
 ---
 title: "Category:Xiytiar-class heavy transports"
+aliases:
+  - "Category:Xiytiar-class heavy transports"
+source: "https://starwars.fandom.com/wiki/Category:Xiytiar-class_heavy_transports"
+revision: 14090023
+archived: 2026-12-22
+categories:
+  - "[[Category - TransGalMeg Industries, Incorporated products]]"
+  - "[[Category - Transports]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Xiytiar-class heavy transports
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

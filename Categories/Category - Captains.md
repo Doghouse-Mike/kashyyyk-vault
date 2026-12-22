@@ -1,17 +1,29 @@
 ---
 title: "Category:Captains"
+aliases:
+  - "Category:Captains"
+source: "https://starwars.fandom.com/wiki/Category:Captains"
+revision: 15304924
+archived: 2026-12-21
+categories:
+  - "[[Category - Military officers by rank]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals having held the rank of [[Captain - Legends|captain]].
 
-# Captains
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%9E%E1%83%98%E1%83%A2%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Y%C3%BCzba%C5%9F%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (394)
+## Pages in this category (402)
 
 - [[A'Shar Farless]]
+- [[Aemon Gremm]]
 - [[Alala Ninbiri]]
 - [[Alethios]]
 - [[Alexsandr Kallus]]
@@ -49,6 +61,12 @@ tags:
 - [[Canteval]]
 - [[Captain of the Fortitude]]
 - [[Cassian Jeron Andor]]
+- [[Category - Alliance Fleet captains|Category:Alliance Fleet captains]]
+- [[Category - Clone trooper captains|Category:Clone trooper captains]]
+- [[Category - Galactic Republic military captains|Category:Galactic Republic military captains]]
+- [[Category - Imperial Navy captains of the Galactic Empire|Category:Imperial Navy captains of the Galactic Empire]]
+- [[Category - New Republic Defense Fleet captains|Category:New Republic Defense Fleet captains]]
+- [[Category - Republic Navy captains|Category:Republic Navy captains]]
 - [[Cerasus Ehllo]]
 - [[Chazzar]]
 - [[Chegg]]
@@ -196,6 +214,7 @@ tags:
 - [[Naffer]]
 - [[Naijoh]]
 - [[Narrin]]
+- [[Nathaniel Camaran]]
 - [[Neg]]
 - [[Nel Frel]]
 - [[Ness (pirate)]]

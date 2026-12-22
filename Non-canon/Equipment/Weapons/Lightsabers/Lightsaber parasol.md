@@ -4,8 +4,8 @@ aliases:
   - "Lightsaber umbrella"
   - "Umbrella lightsaber"
 source: "https://starwars.fandom.com/wiki/Lightsaber_parasol"
-revision: 15686699
-archived: 2026-12-02
+revision: 15890051
+archived: 2026-12-21
 categories:
   - "[[Category - Lightsaber variations]]"
   - "[[Category - Non-canon articles]]"
@@ -77,7 +77,9 @@ The lightsaber parasol first appeared in "[[The Duel (short film)|The Duel]]," a
 
 As the lightsaber was destroyed in the short, Candon decided to use its relatively short appearance in the novel to explore how the design and use of the lightsaber parasol reflected Kouru's personality; it was versatile, flamboyant, and aggressive. Candon commented on how Kouru could use it to do a "terrifying lawnmower" move like [[General]] [[Grievous]] or levitate like an [[Inquisitor]]'s [[Double-bladed spinning lightsaber|double-bladed spinning lightsaber]].[^Tumblr-3]
 
-In "The Duel," the lightsaber parasol was depicted with eight blades at its top.[^The-Duel-2] However, in *[[Ronin - A Visions Novel|Ronin: A Visions Novel]]*, it is instead described as having six.[^Ronin-1]
+In "The Duel," the lightsaber parasol was depicted with eight blades at its top.[^The-Duel-2] However, in *Ronin: A Visions Novel*, it is instead described as having six.[^Ronin-1]
+
+A similar lightsaber appeared in *[[Phineas and Ferb - Star Wars|Phineas and Ferb: Star Wars]]*, a non-canon crossover special[^Phineas-and-Ferb-7] which premiered on [[July 26]], [[2014]],[^D23-8] but without the ability to detach from the main blade.[^Phineas-and-Ferb-7]
 
 ## Appearances
 
@@ -111,6 +113,8 @@ In "The Duel," the lightsaber parasol was depicted with eight blades at its top.
 [^Filmmaker-Focus-4]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions Filmmaker Focus|Star Wars: Visions Filmmaker Focus]]* — "[[Star Wars - Visions Filmmaker Focus#The Duel|The Duel]]"
 [^Visions-is-Here--5]: [*Star Wars: Visions* is Here!](https://www.starwars.com/news/star-wars-visions-is-here) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210922144032/https://www.starwars.com/news/star-wars-visions-is-here))
 [^SamuraiRoots-6]: [Return to Samurai Roots: Inside ‘Star Wars: Visions’ 3rd Volume Anime Redux](https://www.animationmagazine.net/2025/10/return-to-samurai-roots-inside-star-wars-visions-3rd-volume-anime-redux) by Kambole Campbell on [Animation Magazine](https://en.wikipedia.org/wiki/Animation_Magazine) ([[October 29]], [[2025]]) ([backup link](https://web.archive.org/web/20251109212449/https://www.animationmagazine.net/2025/10/return-to-samurai-roots-inside-star-wars-visions-3rd-volume-anime-redux))
+[^Phineas-and-Ferb-7]: *[[Phineas and Ferb - Star Wars|Phineas and Ferb: Star Wars]]*
+[^D23-8]: [Phineas and Ferb: Star Wars (television)](https://d23.com/a-to-z/phineas-ferb-star-wars-television) on [D23.com](https://d23.com) ([backup link](https://web.archive.org/web/20230320163021/https://d23.com/a-to-z/phineas-ferb-star-wars-television))
 
 In other languages
 

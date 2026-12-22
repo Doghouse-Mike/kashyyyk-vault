@@ -5,8 +5,8 @@ aliases:
   - "Hoverbus/Legends"
   - "Speederbus"
 source: "https://starwars.fandom.com/wiki/Speeder_bus/Legends"
-revision: 15855923
-archived: 2026-12-03
+revision: 15892063
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Repulsorcraft types]]"
@@ -26,6 +26,7 @@ A **speeder bus** or **hoverbus** was a vehicle that transported individuals. [[
 - [[Darth Plagueis (novel)|*Darth Plagueis*]] (and [[Darth Plagueis (audiobook)|audiobook]])
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 - *[[Jedi Trial]]* (as bus) (Mentioned only)
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - *[[Coruscant Nights I - Jedi Twilight|Coruscant Nights I: Jedi Twilight]]*
 - *[[Lando Calrissian and the Mindharp of Sharu]]*
 - *[[The Abduction]]* (reprinted in *[[Classic Adventures]]*)

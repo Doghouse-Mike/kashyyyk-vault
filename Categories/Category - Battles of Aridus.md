@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Aridus"
+aliases:
+  - "Category:Battles of Aridus"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Aridus"
+revision: 12711072
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Narvath sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Aridus
+Battles, missions, conflicts, etc. on or around [[Aridus - Legends|Aridus]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

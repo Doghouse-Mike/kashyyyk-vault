@@ -1,10 +1,11 @@
 ---
 title: "YG-4400 light freighter"
 aliases:
+  - "YG-4400"
   - "YG-4400 Light Freighter"
 source: "https://starwars.fandom.com/wiki/YG-4400_light_freighter"
-revision: 15468276
-archived: 2026-12-03
+revision: 15901234
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - YG-series freighter classes]]"
@@ -48,7 +49,7 @@ The **YG-4400 light freighter** was a [[Transport - Legends|transport]] [[Starsh
 
 ## Sources
 
-- [The *Sea Killer*](https://web.archive.org/web/20090602013016/http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) is defunct) (First mentioned)
+- [[The Sea Killer|The *Sea Killer*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090602013016/http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) is defunct) (First mentioned)
 - *[[Suns of Fortune]]*
 
 ## Notes and references

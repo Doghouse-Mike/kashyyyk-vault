@@ -1,8 +1,8 @@
 ---
 title: "Kevin Michael Richardson"
 source: "https://starwars.fandom.com/wiki/Kevin_Michael_Richardson"
-revision: 15676993
-archived: 2026-12-02
+revision: 15894680
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Jabba Desilijic Tiure]]"
   - "[[Category - Actors who have portrayed Lando Calrissian]]"
@@ -23,6 +23,7 @@ categories:
   - "[[Category - Star Wars - Galactic Battlegrounds voice actors]]"
   - "[[Category - Star Wars - Jedi Knight II - Jedi Outcast voice actors]]"
   - "[[Category - Star Wars - Jedi Starfighter voice actors]]"
+  - "[[Category - Star Wars - Knights of the Old Republic Remake voice actors]]"
   - "[[Category - Star Wars - Knights of the Old Republic voice actors]]"
   - "[[Category - Star Wars - Obi-Wan voice actors]]"
   - "[[Category - Star Wars - Rogue Squadron II - Rogue Leader voice actors]]"
@@ -65,6 +66,7 @@ tags:
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Jace Malcom)
 - *[[Disney Infinity 3.0]]* - [[Jabba Desilijic Tiure]]
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* - [[ARIES]] (and Additional Voices)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]* – Jolee Bindo
 
 ### Filmography
 

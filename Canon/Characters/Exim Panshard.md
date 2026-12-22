@@ -1,8 +1,8 @@
 ---
 title: "Exim Panshard"
 source: "https://starwars.fandom.com/wiki/Exim_Panshard"
-revision: 15882112
-archived: 2026-12-02
+revision: 15901827
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified species]]"

@@ -5,8 +5,8 @@ aliases:
   - "Knuckle plate vibro blade"
   - "Knuckle plate vibroblade"
 source: "https://starwars.fandom.com/wiki/Gauntlet_vibroblade/Legends"
-revision: 15768033
-archived: 2026-12-02
+revision: 15894808
+archived: 2026-12-21
 categories:
   - "[[Category - Glove and knuckle weaponry]]"
   - "[[Category - Legends articles]]"
@@ -33,6 +33,7 @@ In gameplay, the knife also is used for the [[Trandoshan - Legends|Trandoshan]] 
 - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The Way of the Warrior (comic story)|The Way of the Warrior]]" — [[Star Wars Tales 18|*Star Wars Tales* 18]]
+- *[[Star Wars - Battlefront II|Star Wars Battlefront 2]]*
 - *[[Star Wars - Republic Commando|Star Wars: Republic Commando]]*
 - *[[SkyeWalkers - A Clone Wars Story|SkyeWalkers: A Clone Wars Story]]*
 - *[[Jedi Trial]]*

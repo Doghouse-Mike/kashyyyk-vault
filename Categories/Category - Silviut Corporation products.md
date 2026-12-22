@@ -1,11 +1,16 @@
 ---
 title: "Category:Silviut Corporation products"
+aliases:
+  - "Category:Silviut Corporation products"
+source: "https://starwars.fandom.com/wiki/Category:Silviut_Corporation_products"
+revision: 10237078
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Silviut Corporation products
+This category is for products from [[Silviut Corporation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

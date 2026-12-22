@@ -1,18 +1,32 @@
 ---
 title: "Category:Sabacc"
+aliases:
+  - "Category:Sabacc"
+source: "https://starwars.fandom.com/wiki/Category:Sabacc"
+revision: 11961647
+archived: 2026-12-22
+categories:
+  - "[[Category - Card games]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is a listing for articles dealing with [[Sabacc|sabacc]].
 
-# Sabacc
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%91%E1%83%90%E1%83%99%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (51)
+## Pages in this category (55)
 
 - [[Automated dealer table]]
 - [[Bantha's Wild]]
+- [[Category - Sabacc cards|Category:Sabacc cards]]
+- [[Category - Sabacc parlors|Category:Sabacc parlors]]
+- [[Category - Sabacc variants|Category:Sabacc variants]]
+- [[Category - Shift Tokens|Category:Shift Tokens]]
 - [[Cheater]]
 - [[Cloud City Casino]]
 - [[Cloud City Sabacc Tournament]]

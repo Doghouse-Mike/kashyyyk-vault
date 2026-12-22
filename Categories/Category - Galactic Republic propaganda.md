@@ -1,11 +1,21 @@
 ---
 title: "Category:Galactic Republic propaganda"
+aliases:
+  - "Category:Galactic Republic propaganda"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_propaganda"
+revision: 15340685
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture of the Galactic Republic]]"
+  - "[[Category - Propaganda]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Propaganda]] created by the [[Galactic Republic]].
 
-# Galactic Republic propaganda
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Cumhuriyet_propagandas%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Creatures of Ilum"
+aliases:
+  - "Category:Creatures of Ilum"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Ilum"
+revision: 12685474
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Unknown Regions]]"
+  - "[[Category - Extinct creatures]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Ilum
+Creatures native to [[Ilum - Legends|Ilum]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Grenade clings"
+aliases:
+  - "Category:Grenade clings"
+source: "https://starwars.fandom.com/wiki/Category:Grenade_clings"
+revision: 10728952
+archived: 2026-12-21
+categories:
+  - "[[Category - Weapon attachments]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Grenade clings
+This category is for [[Grenade cling|grenade clings]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

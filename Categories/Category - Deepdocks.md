@@ -1,11 +1,17 @@
 ---
 title: "Category:Deepdocks"
+aliases:
+  - "Category:Deepdocks"
+source: "https://starwars.fandom.com/wiki/Category:Deepdocks"
+revision: 15198808
+archived: 2026-12-21
+categories:
+  - "[[Category - Shipyard space stations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Deepdocks
+This category is for [[Deepdock|deepdocks]]:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

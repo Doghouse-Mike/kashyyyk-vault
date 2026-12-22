@@ -3,8 +3,8 @@ title: "Field Secured Container Vessel/Legends"
 aliases:
   - "Field Secured Container Vessel/Legends"
 source: "https://starwars.fandom.com/wiki/Field_Secured_Container_Vessel/Legends"
-revision: 14988245
-archived: 2026-12-02
+revision: 15898789
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Loronar Corporation products]]"
@@ -70,7 +70,7 @@ Since two ships the size of heavy cruisers might be required to haul a cargo bro
 
 ## Sources
 
-- *[[The Star Wars Rules Companion]]*
+- *[[The Star Wars Rules Companion]]* (First mentioned)
 - *[[Imperial Sourcebook]]*
 - [[Imperial Sourcebook (Second Edition)|*Imperial Sourcebook*, Second Edition]]
 - *[[The Complete Star Wars Encyclopedia]]*
@@ -81,4 +81,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Nave_de_Contenedores_Asegurados_en_Campo)
 
 - Related categories:
-- Field Secured Container Vessels
+- [[Category - Field Secured Container Vessels|Field Secured Container Vessels]]

@@ -1,15 +1,22 @@
 ---
 title: "Category:Rayter sector locations"
+aliases:
+  - "Category:Rayter sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Rayter_sector_locations"
+revision: 14866628
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rayter sector locations
+Locations in the [[Rayter sector - Legends|Rayter sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (56)
+## Pages in this category (58)
 
 - [[Abrihom system]]
 - [[Abrihom system - Legends|Abrihom system/Legends]]
@@ -18,6 +25,8 @@ tags:
 - [[Bancar system]]
 - [[Bancar system - Legends|Bancar system/Legends]]
 - [[Berenge sector]]
+- [[Category - Abrihom system locations|Category:Abrihom system locations]]
+- [[Category - Narg locations|Category:Narg locations]]
 - [[Chespea]]
 - [[Chespea system]]
 - [[Dahvil]]

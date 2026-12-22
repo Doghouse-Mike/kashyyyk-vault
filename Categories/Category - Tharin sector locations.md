@@ -1,15 +1,27 @@
 ---
 title: "Category:Tharin sector locations"
+aliases:
+  - "Category:Tharin sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tharin_sector_locations"
+revision: 15087263
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Tharin sector - Legends|Tharin sector]].
 
-# Tharin sector locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%97%E1%83%90%E1%83%A0%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (115)
+## Pages in this category (124)
 
 - [[Aaron system]]
 - [[Aaron system - Legends|Aaron system/Legends]]
@@ -27,6 +39,15 @@ tags:
 - [[Carlix's Folly]]
 - [[Carlix's Folly system]]
 - [[Carlix's Folly system - Legends|Carlix's Folly system/Legends]]
+- [[Category - Divis Arm locations|Category:Divis Arm locations]]
+- [[Category - Karstaxon sector locations|Category:Karstaxon sector locations]]
+- [[Category - Oovo system locations|Category:Oovo system locations]]
+- [[Category - Periphery locations|Category:Periphery locations]]
+- [[Category - Pirik locations|Category:Pirik locations]]
+- [[Category - Qhulosk locations|Category:Qhulosk locations]]
+- [[Category - Sedri locations|Category:Sedri locations]]
+- [[Category - Taskeed locations|Category:Taskeed locations]]
+- [[Category - Vir Aphshire locations|Category:Vir Aphshire locations]]
 - [[Cog Hive Seven]]
 - [[Cog Hive Seven system]]
 - [[Cog Hive Seven system - Legends|Cog Hive Seven system/Legends]]

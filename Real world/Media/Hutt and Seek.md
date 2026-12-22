@@ -3,8 +3,8 @@ title: "Hutt and Seek"
 aliases:
   - "Hutt and seek"
 source: "https://starwars.fandom.com/wiki/Hutt_and_Seek"
-revision: 15831786
-archived: 2026-12-02
+revision: 15896671
+archived: 2026-12-21
 categories:
   - "[[Category - 1999 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -85,7 +85,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Bacta tank - Legends\|Bacta tank]] (Mentioned only) - [[Blaster - Legends\|Blaster]] - [[Comm unit - Legends\|Comm unit]] - Computer station - [[Concussion missile - Legends\|Concussion missile]] - [[Datapad - Legends\|Datapad]] - Deflector matrix - [[Deflector shield - Legends\|Deflector shield]] - [[E-Web heavy repeating blaster - Legends\|E-Web heavy repeating blaster]] - Flux rod - [[Hold-out blaster - Legends\|Hold-out blaster]] - Holo tube - [[Holovid - Legends\|Holovid]] - [[Ion cannon - Legends\|Ion cannon]] - [[Multi-tool - Legends\|Multi-tool]] - [[Relay buoy]] - [[Repulsorlift - Legends\|Repulsorlift]] - [[Deflector shield generator - Legends\|Shield generator]] - [[Turbolaser - Legends\|Turbolaser]] - [[Environment suit - Legends\|Vac suit]] (Mentioned only) - [[Vibroblade - Legends\|Vibroblade]] |
+| - [[Bacta tank - Legends\|Bacta tank]] (Mentioned only) - [[Blaster - Legends\|Blaster]] - [[Comm unit - Legends\|Comm unit]] - Computer station - [[Concussion missile - Legends\|Concussion missile]] - [[Datapad - Legends\|Datapad]] - Deflector matrix - [[Deflector shield - Legends\|Deflector shield]] - [[E-Web heavy repeating blaster - Legends\|E-Web heavy repeating blaster]] - Flux rod - [[Hold-out blaster - Legends\|Hold-out blaster]] - Holo tube - [[Holovid - Legends\|Holovid]] - [[Ion cannon - Legends\|Ion cannon]] - [[Multi-tool - Legends\|Multi-tool]] - [[Relay buoy - Legends\|Relay buoy]] (First appearance) - [[Repulsorlift - Legends\|Repulsorlift]] - [[Deflector shield generator - Legends\|Shield generator]] - [[Turbolaser - Legends\|Turbolaser]] - [[Environment suit - Legends\|Vac suit]] (Mentioned only) - [[Vibroblade - Legends\|Vibroblade]] |
 | --- |
 
 Miscellanea

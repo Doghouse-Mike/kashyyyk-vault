@@ -1,8 +1,8 @@
 ---
 title: "Battle for Endor"
 source: "https://starwars.fandom.com/wiki/Battle_for_Endor"
-revision: 15642026
-archived: 2026-12-02
+revision: 15898676
+archived: 2026-12-21
 categories:
   - "[[Category - 1989 releases]]"
   - "[[Category - Legends media]]"
@@ -20,10 +20,10 @@ tags:
 > | Author(s) | Peter Corless |
 > | **Publication information** | |
 > | Publisher | [[West End Games]] |
-> | Release date | [[1989]][^Date-1] |
+> | Release date | [[January 1]], [[1989]][^Date-1] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 087431190X |
 
-***Battle for Endor*** is a solitaire board game published by [[West End Games]] in [[1989]], designed by Peter Corless.
+***Battle for Endor*** is a solitaire board game published by [[West End Games]] on [[January 1]], [[1989]], designed by Peter Corless.
 
 The game includes:
 

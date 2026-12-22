@@ -3,8 +3,8 @@ title: "High-Altitude Entry Transport-221"
 aliases:
   - "HAET-221"
 source: "https://starwars.fandom.com/wiki/High-Altitude_Entry_Transport-221"
-revision: 15040280
-archived: 2026-12-02
+revision: 15905348
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dropship classes]]"
@@ -64,3 +64,4 @@ The **High-Altitude Entry Transport-221** (**HAET-221**), was a class of [[Drops
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/High-Altitude_Entry_Transport-221)
+- [español](https://starwars.fandom.com/es/wiki/Transporte_de_Entrada_a_Gran_Altitud-221)

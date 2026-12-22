@@ -1,11 +1,16 @@
 ---
 title: "Category:Crimson Fang"
+aliases:
+  - "Category:Crimson Fang"
+source: "https://starwars.fandom.com/wiki/Category:Crimson_Fang"
+revision: 14848083
+archived: 2026-12-21
+categories:
+  - "[[Category - Criminals by faction]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Crimson Fang
+Members of the [[Crimson Fang]] criminal gang.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

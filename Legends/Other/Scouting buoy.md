@@ -1,8 +1,8 @@
 ---
 title: "Scouting buoy"
 source: "https://starwars.fandom.com/wiki/Scouting_buoy"
-revision: 13175671
-archived: 2026-12-03
+revision: 15896551
+archived: 2026-12-21
 categories:
   - "[[Category - Buoys]]"
   - "[[Category - Legends articles]]"
@@ -14,5 +14,5 @@ A **scouting buoy** was equipment issued to the [[Scout - Legends|scouts]] assig
 
 ## Sources
 
-- *[[The Rebel Alliance Sourcebook]]*
+- *[[The Rebel Alliance Sourcebook]]* (First mentioned)
 - [[The Rebel Alliance Sourcebook (Second Edition)|*The Rebel Alliance Sourcebook*, Second Edition]]

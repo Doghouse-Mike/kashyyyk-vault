@@ -1,20 +1,30 @@
 ---
 title: "Category:Ado sector locations"
+aliases:
+  - "Category:Ado sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Ado_sector_locations"
+revision: 14894571
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ado sector locations
+Locations in the [[Ado sector - Legends|Ado sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (51)
+## Pages in this category (54)
 
 - [[Caldra Prime]]
 - [[Caldra Prime system]]
 - [[Caldra Tertius]]
 - [[Caldra Tertius system]]
+- [[Category - Eiattu 6 locations|Category:Eiattu 6 locations]]
+- [[Category - Ord Gimmel locations|Category:Ord Gimmel locations]]
+- [[Category - StarForge Station locations|Category:StarForge Station locations]]
 - [[Ec Pand]]
 - [[Ec Pand system]]
 - [[Ec Pand system - Legends|Ec Pand system/Legends]]

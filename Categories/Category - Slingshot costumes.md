@@ -1,11 +1,16 @@
 ---
 title: "Category:Slingshot costumes"
+aliases:
+  - "Category:Slingshot costumes"
+source: "https://starwars.fandom.com/wiki/Category:Slingshot_costumes"
+revision: 15418812
+archived: 2026-12-22
+categories:
+  - "[[Category - Hunters of the Outer Rim costumes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Slingshot costumes
+This category is for [[Clothing|costumes]] worn by [[Slingshot (team)|Slingshot]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

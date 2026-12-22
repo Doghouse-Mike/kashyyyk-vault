@@ -1,11 +1,17 @@
 ---
 title: "Category:Olm Asia employees"
+aliases:
+  - "Category:Olm Asia employees"
+source: "https://starwars.fandom.com/wiki/Category:Olm_Asia_employees"
+revision: 14069614
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars - Visions production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Olm Asia employees
+Employees of [[Olm Asia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

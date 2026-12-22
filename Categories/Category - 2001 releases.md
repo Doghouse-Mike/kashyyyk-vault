@@ -1,19 +1,30 @@
 ---
 title: "Category:2001 releases"
+aliases:
+  - "Category:2001 releases"
+source: "https://starwars.fandom.com/wiki/Category:2001_releases"
+revision: 12549099
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 2001 releases
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:2001_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:2001_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (122)
+## Pages in this category (124)
 
 - [[2001 Topps Star Wars Evolution]]
 - [[Alien Anthology]]
 - [[Boonta Eve Podrace (YJCCG)]]
+- [[Category - 2001 articles and stories|Category:2001 articles and stories]]
+- [[Category - 2001 miscellaneous releases|Category:2001 miscellaneous releases]]
 - [[Cloak of Deception]]
 - [[Cloak of Deception (abridged audiobook)]]
 - [[Coruscant Limited]]

@@ -1,8 +1,8 @@
 ---
 title: "Trial of Demagol"
 source: "https://starwars.fandom.com/wiki/Trial_of_Demagol"
-revision: 15004505
-archived: 2026-12-03
+revision: 15893659
+archived: 2026-12-21
 categories:
   - "[[Category - Events during the Mandalorian Wars]]"
   - "[[Category - Events in 3963 BBY]]"
@@ -58,5 +58,5 @@ When the Republic and the Jedi realized that Demagol had never been returned to 
 ## Notes and references
 
 [^KOTOR-1]: [[Knights of the Old Republic 47|*Knights of the Old Republic* 47]]
-[^Faraway--Star-Wars-Knights-of-the-Old-Republic-47--2]: [*Star Wars: Knights of the Old Republic #47*](https://www.farawaypress.com/comics/swknights/swkotor47.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921055952/https://www.farawaypress.com/comics/swknights/swkotor47.html))
+[^Faraway--Star-Wars-Knights-of-the-Old-Republic-47--2]: [*Star Wars: Knights of the Old Republic #47*](https://www.farawaypress.com/comics/swknights/swkotor47.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921055952/https://www.farawaypress.com/comics/swknights/swkotor47.html))
 [^Knights-of-the-Old-Republic-47-3]: [[Knights of the Old Republic 47|*Knights of the Old Republic* 47]], publisher's summary

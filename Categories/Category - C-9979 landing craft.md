@@ -1,11 +1,19 @@
 ---
 title: "Category:C-9979 landing craft"
+aliases:
+  - "Category:C-9979 landing craft"
+source: "https://starwars.fandom.com/wiki/Category:C-9979_landing_craft"
+revision: 14090191
+archived: 2026-12-21
+categories:
+  - "[[Category - Haor Chall Engineering products]]"
+  - "[[Category - Troop transport starships]]"
+kind: "Starships"
+ship_class: "Shuttles & small craft"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# C-9979 landing craft
+This category is for [[C-9979 landing craft - Legends|C-9979 landing craft]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

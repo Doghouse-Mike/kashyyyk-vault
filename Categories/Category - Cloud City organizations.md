@@ -1,11 +1,18 @@
 ---
 title: "Category:Cloud City organizations"
+aliases:
+  - "Category:Cloud City organizations"
+source: "https://starwars.fandom.com/wiki/Category:Cloud_City_organizations"
+revision: 8587136
+archived: 2026-12-21
+categories:
+  - "[[Category - Cloud City]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cloud City organizations
+This is a category for [[Cloud City]] organizations.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

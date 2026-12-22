@@ -1,11 +1,17 @@
 ---
 title: "Category:Watchbeasts"
+aliases:
+  - "Category:Watchbeasts"
+source: "https://starwars.fandom.com/wiki/Category:Watchbeasts"
+revision: 13179083
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual creatures by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Watchbeasts
+This category lists [[Watchbeast|Watchbeasts]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

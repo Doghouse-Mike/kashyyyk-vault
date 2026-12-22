@@ -3,8 +3,8 @@ title: "Marg Krim"
 aliases:
   - "Illustrious Imperator"
 source: "https://starwars.fandom.com/wiki/Marg_Krim"
-revision: 15816323
-archived: 2026-12-02
+revision: 15889350
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crime lords]]"
@@ -141,7 +141,7 @@ After [[Skirmish aboard the Tribunal|escaping]] [[Mandalore]], Maul approached K
 
 Vario contacts Krim.
 
-In the early years of the Empire, Marg Krim came out of hiding and took over many operations Maul had owned.[^Whispers-in-the-Unknown-9] Krim even made dealings with [[Looti Vario]], a former member of the Shadow Collective. Meeting in a warehouse on [[Janix]], [[Vario's syndicate]] helped smuggle the Pyke's spice into the [[Janix's star system|local system]].[^Chapter-2-10]
+In the early years of the Empire, Marg Krim came out of hiding and took over many operations Maul had owned.[^Whispers-in-the-Unknown-9] Krim even made dealings with [[Looti Vario]], a former member of the Shadow Collective. Meeting in a warehouse on [[Janix]], [[Vario's syndicate]] helped smuggle the Pyke's spice into the [[Janix star system|local system]].[^Chapter-2-10]
 
 However unknown to Krim, Maul resurfaced on Janix and managed to hold Vario hostage. Using Vario's information about the Pyke shipment, Maul attacked a Pyke cruiser, killing the entire crew and his [[Mandalorian]] minions stole the payment from the [[Cruiser|cruiser]], disrupting their network as Maul planned. In response, Krim sent four Pyke enforcers to find out the disturbance. In a warehouse, the enforcers killed one of Vario's [[Smuggler|smugglers]] to send a message from Krim but all the criminals were killed by [[Rook Kast]] and her forces, injuring [[Police officer|police officer]] [[Reb]] and almost destroying the [[Police droid|police droid]] [[2B0T|Two-Boots]].[^Whispers-in-the-Unknown-9]
 

@@ -1,11 +1,23 @@
 ---
 title: "Category:Besadii servants"
+aliases:
+  - "Category:Besadii servants"
+source: "https://starwars.fandom.com/wiki/Category:Besadii_servants"
+revision: 15048560
+archived: 2026-12-21
+categories:
+  - "[[Category - Black Sun members]]"
+  - "[[Category - Hutt Clan individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for employees, servants and [[Slavery - Legends|slaves]] of the [[Besadii - Legends|Besadii]] [[Kajidic - Legends|Kajidic]].
 
-# Besadii servants
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/Category:%E3%83%99%E3%82%B5%E3%83%87%E3%82%A3%E3%81%AE%E4%BD%BF%E7%94%A8%E4%BA%BA)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Besadii_hizmetkarlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

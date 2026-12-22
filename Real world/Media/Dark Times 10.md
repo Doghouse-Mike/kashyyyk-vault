@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Dark Times 10: Parallels, Part 5"
   - "Star Wars: Dark Times 10: Parallels, Part 5"
 source: "https://starwars.fandom.com/wiki/Dark_Times_10"
-revision: 15663337
-archived: 2026-12-02
+revision: 15905249
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 releases]]"
   - "[[Category - Legends media]]"
@@ -93,12 +93,12 @@ Characters
 
 Organisms
 
-| - [[Insect - Legends\|Insect]] - [[Murglak - Legends\|Murglak]] (Mentioned only) (Expletive) |
+| - [[Insect - Legends\|Insect]] - [[Murglak - Legends\|Murglak]] (Mentioned only) (Expletive) - [[Plant - Legends\|Plant]]   - [[Grass - Legends\|Grass]]   - [[Tree - Legends\|Tree]] |
 | --- |
 
 Events
 
-| - [[Clone Wars - Legends\|Clone Wars]] (Indirect mention only) - [[Skirmish on Mimban]] - [[Skirmish on unidentified jungle moon]] |
+| - [[Clone Wars - Legends\|Clone Wars]] (Indirect mention only) - [[Imperial Era - Legends\|Imperial Era]]   - [[Skirmish on Mimban]]   - [[Skirmish on unidentified jungle moon]] |
 | --- |
 
 Locations
@@ -108,12 +108,12 @@ Locations
 
 Organizations and titles
 
-| - [[Haka Hai's gang]] - [[Jedi Order - Legends\|Jedi Order]]   - [[Jedi General - Legends\|Jedi General]]   - [[Jedi Master - Legends\|Jedi Master]]   - [[Soaring Hawkbat Clan]]     - [[Youngling - Legends\|Youngling]] - [[Pirate - Legends\|Pirate]] |
+| - [[Haka Hai's gang]] - [[Jedi Order - Legends\|Jedi Order]]   - [[Jedi - Legends\|Jedi]]   - [[Jedi General - Legends\|Jedi General]]   - [[Jedi Master - Legends\|Jedi Master]]   - [[Soaring Hawkbat Clan]]     - [[Youngling - Legends\|Youngling]] - [[Pirate - Legends\|Pirate]] |
 | --- |
 
 Sentient species
 
-| - [[Blood Carver]] - [[Devaronian - Legends\|Devaronian]] - [[Duros - Legends\|Duros]] - [[Gotal - Legends\|Gotal]] - [[Human - Legends\|Human]] - [[Iktotchi - Legends\|Iktotchi]] - [[Ishi Tib - Legends\|Ishi Tib]] - [[Mon Calamari - Legends\|Mon Calamari]] - [[Nosaurian - Legends\|Nosaurian]] - [[Tintinna - Legends\|Tintinna]] - [[Togorian - Legends\|Togorian]] - [[Twi'lek - Legends\|Twi'lek]] - [[Whiphid - Legends\|Whiphid]] - [[Yarkora - Legends\|Yarkora]] - [[Zabrak - Legends\|Zabrak]] |
+| - [[Blood Carver]] - [[Devaronian - Legends\|Devaronian]] - [[Duros - Legends\|Duros]] - [[Gotal - Legends\|Gotal]] - [[Human - Legends\|Human]] - [[Iktotchi - Legends\|Iktotchi]] - [[Ishi Tib - Legends\|Ishi Tib]] - [[Mon Calamari - Legends\|Mon Calamari]] - [[Nosaurian - Legends\|Nosaurian]] - [[Tintinna - Legends\|Tintinna]] - [[Togorian - Legends\|Togorian]] - [[Twi'lek - Legends\|Twi'lek]]   - [[Rutian - Legends\|Rutian]] - [[Whiphid - Legends\|Whiphid]] - [[Yarkora - Legends\|Yarkora]] - [[Zabrak - Legends\|Zabrak]] |
 | --- |
 
 Vehicles and vessels
@@ -123,12 +123,12 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Blaster - Legends\|Blaster]]   - [[Blaster pistol - Legends\|Blaster pistol]] - [[Bow - Legends\|Bow]] - [[Grenade - Legends\|Grenade]]   - [[Thermal detonator - Legends\|Thermal detonator]] - [[Laser scalpel]] (as laser cutter) - [[Lightsaber - Legends\|Lightsaber]] |
+| - [[Blaster - Legends\|Blaster]]   - [[Blaster carbine - Legends\|Blaster carbine]]     - [[DC-15S - Legends\|DC-15S]]   - [[Blaster pistol - Legends\|Blaster pistol]] - [[Bow - Legends\|Bow]] - [[Grenade - Legends\|Grenade]]   - [[Thermal detonator - Legends\|Thermal detonator]] - [[Laser scalpel]] (as laser cutter) - [[Lightsaber - Legends\|Lightsaber]] |
 | --- |
 
 Miscellanea
 
-| - [[Clothing - Legends\|Clothing]]   - [[Belt - Legends\|Belt]] - [[The Force - Legends\|The Force]]   - [[Force power - Legends\|Force power]]     - [[Telekinesis - Legends\|Telekinesis]] - [[Jungle - Legends\|Jungle]] - [[Piercing - Legends\|Piercing]] - [[Plant - Legends\|Plant]]   - [[Grass - Legends\|Grass]]   - [[Tree - Legends\|Tree]] - [[Plasma - Legends\|Plasma]] - [[Plastoid - Legends\|Plastoid]] - [[Swamp - Legends\|Swamp]] |
+| - [[Clothing - Legends\|Clothing]]   - [[Belt - Legends\|Belt]] - [[Cones]] - [[The Force - Legends\|The Force]]   - [[Force power - Legends\|Force power]]     - [[Telekinesis - Legends\|Telekinesis]] - [[Jungle - Legends\|Jungle]] - [[Moon - Legends\|Moon]] - [[Piercing - Legends\|Piercing]] - [[Plasma - Legends\|Plasma]] - [[Plastoid - Legends\|Plastoid]] - [[Swamp - Legends\|Swamp]] - [[Torture - Legends\|Torture]] (Mentioned only) |
 | --- |
 
 ## Notes and references

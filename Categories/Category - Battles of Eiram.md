@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Eiram"
+aliases:
+  - "Category:Battles of Eiram"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Eiram"
+revision: 12786068
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Eiram system]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Eiram
+Battles, missions, conflicts, etc. on or around [[Eiram]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

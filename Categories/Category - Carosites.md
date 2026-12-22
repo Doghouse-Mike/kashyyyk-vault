@@ -1,11 +1,17 @@
 ---
 title: "Category:Carosites"
+aliases:
+  - "Category:Carosites"
+source: "https://starwars.fandom.com/wiki/Category:Carosites"
+revision: 1276070
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Carosites
+This category is for members of the **[[Carosite]]** species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

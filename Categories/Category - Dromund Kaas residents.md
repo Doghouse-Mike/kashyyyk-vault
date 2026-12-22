@@ -1,11 +1,17 @@
 ---
 title: "Category:Dromund Kaas residents"
+aliases:
+  - "Category:Dromund Kaas residents"
+source: "https://starwars.fandom.com/wiki/Category:Dromund_Kaas_residents"
+revision: 13551498
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dromund Kaas residents
+Residents of the planet [[Dromund Kaas - Legends|Dromund Kaas]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

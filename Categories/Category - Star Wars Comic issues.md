@@ -1,11 +1,24 @@
 ---
 title: "Category:Star Wars Comic issues"
+aliases:
+  - "Category:Star Wars Comic issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Comic_issues"
+revision: 14832945
+archived: 2026-12-22
+categories:
+  - "[[Category - Comic reprint magazine issues]]"
+  - "[[Category - Titan Magazines products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for issues of [[Star Wars Comic|Star Wars Comic UK]].
 
-# Star Wars Comic issues
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Star_Wars_Comic_UK)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Comic_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars_Comic_UK)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

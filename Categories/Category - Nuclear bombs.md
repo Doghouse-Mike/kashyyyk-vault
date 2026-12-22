@@ -1,11 +1,18 @@
 ---
 title: "Category:Nuclear bombs"
+aliases:
+  - "Category:Nuclear bombs"
+source: "https://starwars.fandom.com/wiki/Category:Nuclear_bombs"
+revision: 12158000
+archived: 2026-12-22
+categories:
+  - "[[Category - Bombs]]"
+  - "[[Category - Demolitions by type]]"
+  - "[[Category - Superweapons]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nuclear bombs
+Nuclear bombs and other radioactive explosives.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

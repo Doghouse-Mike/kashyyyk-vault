@@ -1,11 +1,18 @@
 ---
 title: "Category:Officers of the Empire-in-exile"
+aliases:
+  - "Category:Officers of the Empire-in-exile"
+source: "https://starwars.fandom.com/wiki/Category:Officers_of_the_Empire-in-exile"
+revision: 1939421
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial officers]]"
+  - "[[Category - Military personnel of the Empire-in-exile]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Officers of the Empire-in-exile
+Individuals holding officers' commissions in the [[Empire-in-exile]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

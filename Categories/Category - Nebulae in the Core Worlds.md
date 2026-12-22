@@ -1,11 +1,18 @@
 ---
 title: "Category:Nebulae in the Core Worlds"
+aliases:
+  - "Category:Nebulae in the Core Worlds"
+source: "https://starwars.fandom.com/wiki/Category:Nebulae_in_the_Core_Worlds"
+revision: 15106707
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Core Worlds]]"
+  - "[[Category - Nebulae by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nebulae in the Core Worlds
+This category is for [[Nebula|nebulae]] located in the [[Core Worlds]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

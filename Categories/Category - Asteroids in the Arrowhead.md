@@ -1,11 +1,18 @@
 ---
 title: "Category:Asteroids in the Arrowhead"
+aliases:
+  - "Category:Asteroids in the Arrowhead"
+source: "https://starwars.fandom.com/wiki/Category:Asteroids_in_the_Arrowhead"
+revision: 15132932
+archived: 2026-12-21
+categories:
+  - "[[Category - Asteroids by region]]"
+  - "[[Category - Astronomical objects in the Arrowhead]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Asteroids in the Arrowhead
+Asteroids in the [[Arrowhead]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

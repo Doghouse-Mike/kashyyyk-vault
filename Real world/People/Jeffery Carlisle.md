@@ -4,8 +4,8 @@ aliases:
   - "Jeff Carlisle"
   - "Jeffrey Carlisle"
 source: "https://starwars.fandom.com/wiki/Jeffery_Carlisle"
-revision: 15864062
-archived: 2026-12-02
+revision: 15904138
+archived: 2026-12-21
 categories:
   - "[[Category - Card game artists]]"
   - "[[Category - Comic book pencillers]]"
@@ -15,13 +15,11 @@ kind: "People"
 tags:
   - fandom/starwars
 ---
-‡
-
 ![Jeff Carlisle at|200](https://static.wikia.nocookie.net/starwars/images/5/59/Jeff_CarlisleCIV.jpg/revision/latest/scale-to-width-down/800)
 
 Jeff Carlisle at [[Celebration IV]]
 
-**Jeff Carlisle** is an illustrator and concept artist from the United States, working primarily in gaming.
+**Jeffery Carlisle** is an illustrator and concept artist from the United States, working primarily in gaming.
 
 ## Biography
 

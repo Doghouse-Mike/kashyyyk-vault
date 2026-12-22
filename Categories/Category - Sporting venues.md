@@ -1,15 +1,26 @@
 ---
 title: "Category:Sporting venues"
+aliases:
+  - "Category:Sporting venues"
+source: "https://starwars.fandom.com/wiki/Category:Sporting_venues"
+revision: 15127276
+archived: 2026-12-22
+categories:
+  - "[[Category - Sports]]"
+  - "[[Category - Structures]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for sporting venues located throughout the galaxy.
 
-# Sporting venues
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (53)
+## Pages in this category (55)
 
 - [[Alkenak fields]]
 - [[Arden Stadia Complex]]
@@ -20,6 +31,8 @@ tags:
 - [[Big Circle of Fun]]
 - [[BlasTech Gikosphere]]
 - [[Cabbly's Stadium]]
+- [[Category - Gladiatorial arenas|Category:Gladiatorial arenas]]
+- [[Category - Raceways|Category:Raceways]]
 - [[Combat Arena]]
 - [[Darth Howl's hunting range]]
 - [[Dool Arena]]

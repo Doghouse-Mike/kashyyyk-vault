@@ -1,11 +1,21 @@
 ---
 title: "Category:Novels"
+aliases:
+  - "Category:Novels"
+source: "https://starwars.fandom.com/wiki/Category:Novels"
+revision: 13203777
+archived: 2026-12-22
+categories:
+  - "[[Category - Books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[In-universe|in-universe]] novels.
 
-# Novels
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Romanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

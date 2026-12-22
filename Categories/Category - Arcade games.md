@@ -1,11 +1,16 @@
 ---
 title: "Category:Arcade games"
+aliases:
+  - "Category:Arcade games"
+source: "https://starwars.fandom.com/wiki/Category:Arcade_games"
+revision: 12617177
+archived: 2026-12-21
+categories:
+  - "[[Category - Games]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Arcade games
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

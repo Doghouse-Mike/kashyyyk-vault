@@ -4,8 +4,8 @@ aliases:
   - "Gran (language)/Legends"
   - "Gran language"
 source: "https://starwars.fandom.com/wiki/Gran_(language)/Legends"
-revision: 14993016
-archived: 2026-12-02
+revision: 15900207
+archived: 2026-12-21
 categories:
   - "[[Category - Dug culture]]"
   - "[[Category - Gran culture]]"
@@ -50,6 +50,7 @@ Many Grans learned to speak [[Galactic Basic Standard - Legends|Basic]]. However
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+- [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct)
 - "[[A Reckoning of Wraiths]]" – *[[Dawn of Defiance]]* [campaign](https://web.archive.org/web/20091217092716/http://wizards.com/default.asp?x=starwars/article/dodcampaign)
 - *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]* (First appearance)
 - *[[Star Wars - Jedi Knight II - Jedi Outcast|Star Wars: Jedi Knight II: Jedi Outcast]]*

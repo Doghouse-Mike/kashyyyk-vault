@@ -8,7 +8,12 @@ sector:
 system:
   - "[[Abonshee system - Legends]]"
 grid_square: "K-9"
+climate:
+  - "Temperate"
+terrain:
+  - "Forest"
 government:
+  - "Primitive feudal hierarchy:"
   - "Godking"
 native_species:
   - "Anointed People"
@@ -41,11 +46,15 @@ tags:
 
 > [!note] World
 > **Class:** Terrestrial  
+> **Atmosphere:** Type I (Breathable)  
+> **Climate:** Temperate  
+> **Terrain:** Forest  
 > **Fauna:** [[Eater]], [[Griff (creature)]], [[Likka]]  
 
 > [!info] People & power
+> **Population:** Over 20,000  
 > **Native species:** Anointed People  
-> **Government:** Godking  
+> **Government:** Primitive feudal hierarchy:, Godking  
 > **Affiliation:** [[Alliance to Restore the Republic - Legends]]  
 
 > [!tip] Trade & places

@@ -1,11 +1,19 @@
 ---
 title: "Category:Waste companies"
+aliases:
+  - "Category:Waste companies"
+source: "https://starwars.fandom.com/wiki/Category:Waste_companies"
+revision: 13278498
+archived: 2026-12-22
+categories:
+  - "[[Category - Companies by industry]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Waste companies
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:At%C4%B1k_%C5%9Firketleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

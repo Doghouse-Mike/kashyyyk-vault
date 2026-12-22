@@ -1,11 +1,25 @@
 ---
 title: "Category:Star Wars: The Official Magazine issues"
+aliases:
+  - "Category:Star Wars: The Official Magazine issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_The_Official_Magazine_issues"
+revision: 14483602
+archived: 2026-12-22
+categories:
+  - "[[Category - Fan magazine issues]]"
+  - "[[Category - Titan Magazines products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for issues of [[Star Wars - The Official Magazine|*Star Wars* Magazine]].
 
-# Star Wars: The Official Magazine issues
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars:_The_Official_Magazine_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Star_Wars_Magazine_UK)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Star_Wars_Magazine_UK)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars:_The_Official_Magazine)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

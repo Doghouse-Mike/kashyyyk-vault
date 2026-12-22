@@ -1,11 +1,17 @@
 ---
 title: "Category:Cooling technology"
+aliases:
+  - "Category:Cooling technology"
+source: "https://starwars.fandom.com/wiki/Category:Cooling_technology"
+revision: 6577590
+archived: 2026-12-21
+categories:
+  - "[[Category - Technology by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cooling technology
+This category is for cooling technology.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

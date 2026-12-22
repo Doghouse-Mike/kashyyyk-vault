@@ -3,8 +3,8 @@ title: "Dace Golliard"
 aliases:
   - "Golliard"
 source: "https://starwars.fandom.com/wiki/Dace_Golliard"
-revision: 15810768
-archived: 2026-12-02
+revision: 15893651
+archived: 2026-12-21
 categories:
   - "[[Category - Crucible members]]"
   - "[[Category - Galactic Republic defectors]]"
@@ -97,4 +97,4 @@ Dace Golliard was created by [[John Jackson Miller]], the writer of the [[Star W
 [^KotOR-49-4]: [[Knights of the Old Republic 49|*Knights of the Old Republic* 49]]
 [^KotOR-45-5]: [[Knights of the Old Republic 45|*Knights of the Old Republic* 45]]
 [^KotOR-48-6]: [[Knights of the Old Republic 48|*Knights of the Old Republic* 48]]
-[^Faraway-7]: [*Star Wars: Knights of the Old Republic #44*](https://www.farawaypress.com/comics/swknights/swkotor44.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922103012/https://www.farawaypress.com/comics/swknights/swkotor44.html))
+[^Faraway-7]: [*Star Wars: Knights of the Old Republic #44*](https://www.farawaypress.com/comics/swknights/swkotor44.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922103012/https://www.farawaypress.com/comics/swknights/swkotor44.html))

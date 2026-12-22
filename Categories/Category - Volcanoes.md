@@ -1,11 +1,17 @@
 ---
 title: "Category:Volcanoes"
+aliases:
+  - "Category:Volcanoes"
+source: "https://starwars.fandom.com/wiki/Category:Volcanoes"
+revision: 13411349
+archived: 2026-12-22
+categories:
+  - "[[Category - Mountains]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Volcanoes
+This category is for [[Volcano - Legends|volcanoes]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

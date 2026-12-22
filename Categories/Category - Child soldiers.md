@@ -1,11 +1,23 @@
 ---
 title: "Category:Child soldiers"
+aliases:
+  - "Category:Child soldiers"
+source: "https://starwars.fandom.com/wiki/Category:Child_soldiers"
+revision: 12951611
+archived: 2026-12-21
+categories:
+  - "[[Category - Soldiers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who served as soldiers in military or paramilitary forces as [[Youngling|children]], and for groups of child soldiers.
 
-# Child soldiers
+This category is not intended for [[Cadet|cadets]] unless they saw frontline action in combat, and currently not intended for [[Jedi]] [[Padawan|Padawans]] during the Clone Wars.
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%E1%83%99%E1%83%90%E1%83%AA%E1%83%98_%E1%83%91%E1%83%90%E1%83%95%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%87ocuk_askerler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

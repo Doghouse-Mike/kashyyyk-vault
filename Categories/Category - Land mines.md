@@ -1,11 +1,20 @@
 ---
 title: "Category:Land mines"
+aliases:
+  - "Category:Land mines"
+source: "https://starwars.fandom.com/wiki/Category:Land_mines"
+revision: 13426062
+archived: 2026-12-22
+categories:
+  - "[[Category - Mines]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Mines that are used on the ground.
 
-# Land mines
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%AE%E1%83%9B%E1%83%94%E1%83%9A%E1%83%94%E1%83%97%E1%83%9D_%E1%83%9C%E1%83%90%E1%83%A6%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

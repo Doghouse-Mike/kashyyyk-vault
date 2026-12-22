@@ -3,8 +3,8 @@ title: "Thane Kyrell"
 aliases:
   - "AV-547"
 source: "https://starwars.fandom.com/wiki/Thane_Kyrell"
-revision: 15820521
-archived: 2026-12-03
+revision: 15901829
+archived: 2026-12-21
 categories:
   - "[[Category - 19 BBY births]]"
   - "[[Category - Alliance Starfighter Corps officers]]"

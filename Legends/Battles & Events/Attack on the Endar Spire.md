@@ -4,8 +4,8 @@ aliases:
   - "Attack on Endar Spire"
   - "Battle of the Endar Spire"
 source: "https://starwars.fandom.com/wiki/Attack_on_the_Endar_Spire"
-revision: 15714167
-archived: 2026-12-02
+revision: 15894475
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 3956 BBY]]"
   - "[[Category - Battles of Taris]]"
@@ -99,6 +99,7 @@ Although the ship is completely destroyed during the opening act of *Knights of 
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Mentioned only)
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 - [[Knight Errant (novel)|*Knight Errant*]] (Indirect mention only)

@@ -1,11 +1,21 @@
 ---
 title: "Category:Twin Suns Transport Services personnel"
+aliases:
+  - "Category:Twin Suns Transport Services personnel"
+source: "https://starwars.fandom.com/wiki/Category:Twin_Suns_Transport_Services_personnel"
+revision: 12316289
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by company]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who worked for [[Twin Suns Transport Services - Legends|Twin Suns Transport Services]].
 
-# Twin Suns Transport Services personnel
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0kiz_G%C3%BCne%C5%9Fler_Nakliye_Hizmetleri_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

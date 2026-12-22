@@ -3,8 +3,8 @@ title: "February 19"
 aliases:
   - "Feb 19"
 source: "https://starwars.fandom.com/wiki/February_19"
-revision: 15688227
-archived: 2026-12-02
+revision: 15899650
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **February 19** is the 50th day of the year. There are 315 days remaining, 316 in leap years.
 
+- [[1960s#1967|1967]] – [[Benicio del Toro]] is born.[^Benicio-del-Toro-1]
 - [[1979]] – [[Brendan Hay]] is born.
 - [[1984]] – [[Josh Trank]] is born.
 - [[1995]] – [[Nigel D. Findley]] dies.
@@ -29,11 +30,12 @@ tags:
 - [[2020]] – [[Coruscant (reference book)|*Coruscant*]] published in French.
 - [[2025]] – [[Ahsoka 8|*Ahsoka* 8]] published.
 - 2025 – [[The High Republic – Fear of the Jedi 1|*The High Republic – Fear of the Jedi* 1]] published.
-- [[2027]] – A newly restored version of the classic [[Star Wars - Episode IV A New Hope|*Star Wars*]] is set to be released to theaters.[^Returns-to-Theaters-1]
+- [[2027]] – A newly restored version of the classic [[Star Wars - Episode IV A New Hope|*Star Wars*]] is set to be released to theaters.[^Returns-to-Theaters-2]
 
 ## Notes and references
 
-[^Returns-to-Theaters-1]: [*Star Wars: A New Hope* Returns to Theaters for 50th Anniversary - Update](https://www.starwars.com/news/star-wars-50th-anniversary-theatrical-release) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260222050123/https://www.starwars.com/news/star-wars-50th-anniversary-theatrical-release))
+[^Benicio-del-Toro-1]: [This is My Life: Benicio Del Toro – Memories of a bittersweet childhood](https://www.beniciodeltoro.ca/Biography.htm) by Gabriel de Lerma on The *[Miami Herald](https://en.wikipedia.org/wiki/Miami_Herald)* ([[October 10]], [[1997]]) ([backup link](https://web.archive.org/web/20070928075327/https://www.beniciodeltoro.ca/Biography.htm))
+[^Returns-to-Theaters-2]: [*Star Wars: A New Hope* Returns to Theaters for 50th Anniversary - Update](https://www.starwars.com/news/star-wars-50th-anniversary-theatrical-release) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260222050123/https://www.starwars.com/news/star-wars-50th-anniversary-theatrical-release))
 
 ## External links
 

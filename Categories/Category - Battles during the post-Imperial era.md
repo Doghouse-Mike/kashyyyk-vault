@@ -1,15 +1,22 @@
 ---
 title: "Category:Battles during the post-Imperial era"
+aliases:
+  - "Category:Battles during the post-Imperial era"
+source: "https://starwars.fandom.com/wiki/Category:Battles_during_the_post-Imperial_era"
+revision: 15429900
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by era]]"
+  - "[[Category - Conflicts during the post-Imperial era]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles during the post-Imperial era
+This category is for battles that took place during the [[Post-Imperial era - Legends|post-Imperial era]] ([[4 ABY - Legends|4 ABY]]—).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (84)
+## Pages in this category (108)
 
 - [[Assassination attempt on Nom Anor]]
 - [[Assault on Base Prime]]
@@ -37,6 +44,30 @@ tags:
 - [[Bombing of Fountain Palace]]
 - [[Brawl in the Black Hole]]
 - [[Carnage on the frozen moon]]
+- [[Category - Battles of Darth Wredd's insurgency|Category:Battles of Darth Wredd's insurgency]]
+- [[Category - Battles of the Almanian Uprising|Category:Battles of the Almanian Uprising]]
+- [[Category - Battles of the Black Fleet Crisis|Category:Battles of the Black Fleet Crisis]]
+- [[Category - Battles of the Corellian Crisis|Category:Battles of the Corellian Crisis]]
+- [[Category - Battles of the Dark Nest Crisis|Category:Battles of the Dark Nest Crisis]]
+- [[Category - Battles of the Diversity Alliance crisis|Category:Battles of the Diversity Alliance crisis]]
+- [[Category - Battles of the Eiattu Civil War|Category:Battles of the Eiattu Civil War]]
+- [[Category - Battles of the Galactic Civil War|Category:Battles of the Galactic Civil War]]
+- [[Category - Battles of the Imperial Civil War|Category:Battles of the Imperial Civil War]]
+- [[Category - Battles of the Lost Tribe of Sith emergence|Category:Battles of the Lost Tribe of Sith emergence]]
+- [[Category - Battles of the Mage Orloc crisis|Category:Battles of the Mage Orloc crisis]]
+- [[Category - Battles of the Osarian-Rhommamool conflict|Category:Battles of the Osarian-Rhommamool conflict]]
+- [[Category - Battles of the Second Galactic Civil War|Category:Battles of the Second Galactic Civil War]]
+- [[Category - Battles of the Second Imperial Civil War|Category:Battles of the Second Imperial Civil War]]
+- [[Category - Battles of the Second Imperium crisis|Category:Battles of the Second Imperium crisis]]
+- [[Category - Battles of the Sith-Imperial War|Category:Battles of the Sith-Imperial War]]
+- [[Category - Battles of the Solay Civil War|Category:Battles of the Solay Civil War]]
+- [[Category - Battles of the Ssi-ruuk-Chiss conflict|Category:Battles of the Ssi-ruuk-Chiss conflict]]
+- [[Category - Battles of the Stenax Massacres|Category:Battles of the Stenax Massacres]]
+- [[Category - Battles of the Swarm War|Category:Battles of the Swarm War]]
+- [[Category - Battles of the Third Jedi Purge|Category:Battles of the Third Jedi Purge]]
+- [[Category - Battles of the Third Vagaari War|Category:Battles of the Third Vagaari War]]
+- [[Category - Battles of the War on Kariek|Category:Battles of the War on Kariek]]
+- [[Category - Battles of the Yuuzhan Vong War|Category:Battles of the Yuuzhan Vong War]]
 - [[Confrontation in the Caverns of the Hidden One]]
 - [[Confrontation on Caprioril]]
 - [[Destruction of Quelev Tapper's headquarters]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Seswenna locations"
+aliases:
+  - "Category:Seswenna locations"
+source: "https://starwars.fandom.com/wiki/Category:Seswenna_locations"
+revision: 14928264
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Seswenna sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Seswenna locations
+This category is for locations on [[Seswenna]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Vader's Quest 1"
 source: "https://starwars.fandom.com/wiki/Vader's_Quest_1"
-revision: 15295471
-archived: 2026-12-03
+revision: 15891596
+archived: 2026-12-21
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -137,7 +137,7 @@ Miscellanea
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%94%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%98%E1%83%A1%E1%83%98%E1%83%90_1)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%94%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%AB%E1%83%98%E1%83%94%E1%83%91%E1%83%90_1)
 - [polski](https://www.ossus.pl/biblioteka/Misja_Lorda_Vadera_1)
 
 ## Notes and references

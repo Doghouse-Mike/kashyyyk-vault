@@ -12,8 +12,8 @@ aliases:
   - "Star Wars: Episode I — The Phantom Menace (HC)"
   - "Star Wars: Episode I — The Phantom Menace (TPB)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_—_The_Phantom_Menace_(hardcover)"
-revision: 15378262
-archived: 2026-12-03
+revision: 15898571
+archived: 2026-12-21
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Comic film adaptations]]"
@@ -126,7 +126,7 @@ Marvel Comics cover art
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Star_Wars_Episodio_I:_La_Amenaza_Fantasma_(TPB%29)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I:_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90_(%E1%83%9B%E1%83%90%E1%83%92%E1%83%90%E1%83%A0%E1%83%A7%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%99%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98,_1999%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I_%E2%80%94_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90_(%E1%83%9B%E1%83%90%E1%83%92%E1%83%90%E1%83%A0%E1%83%A7%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%99%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98,_2016%29)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA_%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%891_%E3%83%95%E3%82%A1%E3%83%B3%E3%83%88%E3%83%A0%E3%83%BB%E3%83%A1%E3%83%8A%E3%82%B9%EF%BC%88%E3%82%B3%E3%83%9F%E3%83%83%E3%82%AF%EF%BC%89)
 - [polski](https://www.ossus.pl/biblioteka/Mroczne_widmo_(wydanie_zbiorcze%29)
 - [português](https://starwars.fandom.com/pt/wiki/Star_Wars_Epis%C3%B3dio_I:_A_Amea%C3%A7a_Fantasma_(encadernado%29)

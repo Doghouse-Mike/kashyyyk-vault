@@ -3,8 +3,8 @@ title: "Mellor Yago"
 aliases:
   - "Lieutenant Yago"
 source: "https://starwars.fandom.com/wiki/Mellor_Yago"
-revision: 15803836
-archived: 2026-12-02
+revision: 15893961
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems navy officers]]"
   - "[[Category - Humans]]"
@@ -59,6 +59,10 @@ However, the prisoners were freed by [[Jedi - Legends|Jedi]] Masters [[Obi-Wan K
 - [[Republic 69|*Republic* 69]] (First appearance)
 - [[Republic 70|*Republic* 70]]
 - [[Republic 71|*Republic* 71]]
+
+## Sources
+
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]* (as Yago)
 
 ## Notes and references
 

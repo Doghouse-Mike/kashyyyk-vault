@@ -1,11 +1,19 @@
 ---
 title: "Category:MC30c frigates"
+aliases:
+  - "Category:MC30c frigates"
+source: "https://starwars.fandom.com/wiki/Category:MC30c_frigates"
+revision: 12352367
+archived: 2026-12-22
+categories:
+  - "[[Category - Frigates]]"
+  - "[[Category - Mon Calamari Shipyards products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# MC30c frigates
+This category is for [[MC30c frigate - Legends|MC30c frigates]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

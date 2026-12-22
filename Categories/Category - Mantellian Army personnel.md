@@ -1,11 +1,16 @@
 ---
 title: "Category:Mantellian Army personnel"
+aliases:
+  - "Category:Mantellian Army personnel"
+source: "https://starwars.fandom.com/wiki/Category:Mantellian_Army_personnel"
+revision: 15619385
+archived: 2026-12-22
+categories:
+  - "[[Category - Planetary Security Forces]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mantellian Army personnel
+This category is for members of the [[Mantellian Army]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

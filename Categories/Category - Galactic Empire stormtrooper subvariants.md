@@ -1,11 +1,15 @@
 ---
 title: "Category:Galactic Empire stormtrooper subvariants"
+aliases:
+  - "Category:Galactic Empire stormtrooper subvariants"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Empire_stormtrooper_subvariants"
+revision: 14971965
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Empire stormtrooper variants]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Empire stormtrooper subvariants
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

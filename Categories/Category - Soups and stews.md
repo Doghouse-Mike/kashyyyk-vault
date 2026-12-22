@@ -1,15 +1,27 @@
 ---
 title: "Category:Soups and stews"
+aliases:
+  - "Category:Soups and stews"
+source: "https://starwars.fandom.com/wiki/Category:Soups_and_stews"
+revision: 11968031
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by type]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Soup|soups]], [[Stew|stews]], and [[Broth|broths]].
 
-# Soups and stews
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Eint%C3%B6pfe)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Sopas_y_guisos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%A3%E1%83%9E%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%A3%E1%83%A8%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (147)
+## Pages in this category (148)
 
 - [[Alderaan stew]]
 - [[Apple slug stew]]
@@ -36,6 +48,7 @@ tags:
 - [[Butcherbug stew]]
 - [[Calitog root soup]]
 - [[Callosian spring vegetable soup]]
+- [[Category - Chowder|Category:Chowder]]
 - [[Cerulean yam stew]]
 - [[Cho nor hoola]]
 - [[Chowder]]

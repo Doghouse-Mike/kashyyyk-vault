@@ -1,11 +1,16 @@
 ---
 title: "Category:Sporting positions"
+aliases:
+  - "Category:Sporting positions"
+source: "https://starwars.fandom.com/wiki/Category:Sporting_positions"
+revision: 4404326
+archived: 2026-12-22
+categories:
+  - "[[Category - Sports]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sporting positions
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

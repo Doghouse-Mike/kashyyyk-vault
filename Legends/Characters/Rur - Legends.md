@@ -3,8 +3,8 @@ title: "Rur/Legends"
 aliases:
   - "Rur/Legends"
 source: "https://starwars.fandom.com/wiki/Rur/Legends"
-revision: 14987127
-archived: 2026-12-03
+revision: 15892734
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Jedi]]"
   - "[[Category - Individuals of unidentified species]]"
@@ -29,6 +29,7 @@ tags:
 > |---|---|
 > | **Biographical information** | |
 > | Homeworld | [[Garn - Legends\|Garn]][^Blind-Fury-1] |
+> | Died | by [[10,966 BBY]][^EGTW-2] |
 > | **Descriptive information** | |
 > | Species | [[Rur's species]][^Blind-Fury-1] |
 > | Gender | [[Gender - Legends\|Male]][^Blind-Fury-1] |
@@ -53,7 +54,7 @@ The [[High Shaman of the Terrible Glare]], Rur served in an exalted position in 
 
 In this form, Rur spent the eons taking his revenge, one Jedi at a time. Rur activated a false distress call from his citadel on ruined Garn, attracting many Jedi over a period of millennia, all of whom were killed by vicious beasts within the fortress and their souls forever trapped in [[Soul snare|soul snares]]. This form of Rur only perceived these endless centuries as a few months, until the era of the [[Galactic Civil War - Legends|Galactic Civil War]], long after the [[Great Jedi Purge - Legends|Great Jedi Purge]], when his beacon attracted aspiring Jedi [[Luke Skywalker - Legends|Luke Skywalker]]. Skywalker attempted to explain to Rur that the Jedi were gone and thousands of years had in fact passed—the program unable to comprehend this truth, the machine exploded and destroyed Rur's entire citadel.[^Blind-Fury-1]
 
-Rur's name still persisted elsewhere in [[The galaxy - Legends|the galaxy]] during the [[Imperial Era - Legends|Imperial Period]]: on the [[Outer Rim Territories - Legends|Outer Rim]], a cult following Rur's memory known as the [[Acolytes of Dread Rur]] stalked the [[Hyperspace route - Legends|spacelanes]], capturing [[Passenger liner|starliners]] and sending the [[Starship - Legends|ships]] and all aboard to a fiery death inside nearby [[Star - Legends|suns]]. The Acolytes saw themselves as Rur's elect, and believed that all forms of existence outside of [[Star - Legends|stars]] and [[Realspace - Legends|space]] itself were accursed obscurations of the Terrible Glare—they believed it their mandate to destroy all such abominations. The [[Corellian Security Force]] ultimately dispatched the [[Nagai - Legends|Nagai]] agent [[Bey]] to investigate the group, and he foiled a Acolyte plot to destroy a [[Camblian Order]] liner carrying hundreds of youth scholars off of [[Glova]].[^egwac-2]
+Rur's name still persisted elsewhere in [[The galaxy - Legends|the galaxy]] during the [[Imperial Era - Legends|Imperial Period]]: on the [[Outer Rim Territories - Legends|Outer Rim]], a cult following Rur's memory known as the [[Acolytes of Dread Rur]] stalked the [[Hyperspace route - Legends|spacelanes]], capturing [[Passenger liner|starliners]] and sending the [[Starship - Legends|ships]] and all aboard to a fiery death inside nearby [[Star - Legends|suns]]. The Acolytes saw themselves as Rur's elect, and believed that all forms of existence outside of [[Star - Legends|stars]] and [[Realspace - Legends|space]] itself were accursed obscurations of the Terrible Glare—they believed it their mandate to destroy all such abominations. The [[Corellian Security Force]] ultimately dispatched the [[Nagai - Legends|Nagai]] agent [[Bey]] to investigate the group, and he foiled a Acolyte plot to destroy a [[Camblian Order]] liner carrying hundreds of youth scholars off of [[Glova]].[^egwac-3]
 
 ## Personality and traits
 
@@ -79,4 +80,5 @@ Rur appeared in "[[Blind Fury!]]," a [[1982]] [[Star Wars comic books|comic]] st
 ## Notes and references
 
 [^Blind-Fury-1]: "[[Blind Fury!]]" — [[Star Wars Monthly 159|*Star Wars Monthly* 159]]
-[^egwac-2]: [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 12: Tales of the New Republic](https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-part-12-tales-of-the-new-republic) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170730010528/https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-part-12-tales-of-the-new-republic))
+[^EGTW-2]: *[[The Essential Guide to Warfare]]*
+[^egwac-3]: [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 12: Tales of the New Republic](https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-part-12-tales-of-the-new-republic) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170730010528/https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-part-12-tales-of-the-new-republic))

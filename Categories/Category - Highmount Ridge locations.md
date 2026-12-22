@@ -1,11 +1,17 @@
 ---
 title: "Category:Highmount Ridge locations"
+aliases:
+  - "Category:Highmount Ridge locations"
+source: "https://starwars.fandom.com/wiki/Category:Highmount_Ridge_locations"
+revision: 12006911
+archived: 2026-12-21
+categories:
+  - "[[Category - Hoth locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Highmount Ridge locations
+Locations in [[Highmount Ridge]] on [[Hoth - Legends|Hoth]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

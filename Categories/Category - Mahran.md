@@ -1,11 +1,17 @@
 ---
 title: "Category:Mahran"
+aliases:
+  - "Category:Mahran"
+source: "https://starwars.fandom.com/wiki/Category:Mahran"
+revision: 6107556
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mahran
+This category is for members of the [[Mahran]] [[Species|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

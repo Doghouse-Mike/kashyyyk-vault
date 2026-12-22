@@ -1,11 +1,22 @@
 ---
 title: "Category:Mortis locations"
+aliases:
+  - "Category:Mortis locations"
+source: "https://starwars.fandom.com/wiki/Category:Mortis_locations"
+revision: 15148207
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Wild Space locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Mortis - Legends|Mortis]].
 
-# Mortis locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Mortis)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

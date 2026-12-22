@@ -3,8 +3,8 @@ title: "The High Republic Adventures (2021) 6"
 aliases:
   - "The High Republic Adventures 6: Mission to Bilbousa, Part I"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2021)_6"
-revision: 15870292
-archived: 2026-12-03
+revision: 15892245
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -56,7 +56,7 @@ tags:
 
 ### A Jedi icon
 
-[[Farzala Tarabal]] remembers that when he, [[Qort]], and [[Lula Mrala-Talisola|Lula Talisola]] were [[Jedi Initiate|younglings]], they used to watch a [[Hologram|holo]] of the ancient [[Jedi]] icon [[Jedi Master|Master]] [[Tal Bota]], a hero who frequently went on solo missions facing down dozens of [[Sith]] henchmen. He could even pull [[Star Cruiser|Star Cruisers]] out of the sky by himself, and they thought he was the greatest Jedi ever. Lula and Farzala used to argue over which one of them would be the new Master Bota, even though they both knew it would be her. But as children, it was all fantasy. Farzala reminisces that they never actually thought they would have to fight anyone for real.
+[[Farzala Tarabal]] remembers that when he, [[Qort]], and [[Lula Mrala-Talisola|Lula Talisola]] were [[Jedi Initiate|younglings]], they used to watch [[Holodrama|holodramas]] of the ancient [[Jedi]] icon [[Jedi Master|Master]] [[Tal Bota]], a hero who was depicted as frequently going on solo missions facing down dozens of [[Sith]] henchmen. He could even pull [[Star Cruiser|Star Cruisers]] out of the sky by himself, and they sa him as the greatest Jedi ever. Lula and Farzala used to argue over which one of them would be the new Master Bota, even though they both knew it would be her. But as children, it was all fantasy. Farzala reminisces that they never actually thought they would have to fight anyone for real.
 
 ### Mission to Nal Hutta
 
@@ -163,7 +163,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Anti-Jedi sentiment]] - [[Binding statues]] - [[Bone]] - [[Braid]]   - [[Padawan braid]] - [[Capital]] - [[City]] - [[Clothing]]   - [[Hat]] (Mentioned only)   - [[Robe]]     - [[Jedi apparel]] - [[Cockpit]] - [[Death]] (Mentioned only) - [[Entry ramp]] - [[Fire]] - [[The Force]]   - [[Force power]]     - [[Telekinesis]]   - [[Force-sensitive]] - [[Galaxy]]   - [[The galaxy]] - Holostory (First appearance) (Appears in hologram) (In flashback(s)) - [[Homeworld]] - [[Hyperspace]] (Mentioned only) - [[Jedi training (2)\|Jedi training]] (Mentioned only; in the opening crawl) - [[Language]]   - [[Galactic Basic Standard]]   - [[Huttese]] - [[Lightsaber combat]] - "[[May the Force be with you]]" - [[Necklace]] - [[Planet]] - [[Plant]]   - [[Carnivorous plant]] - [[Season]] (Mentioned only)   - [[Winter]] (Mentioned only) - [[Sleep]] - [[Squad]] (Mentioned only) - [[Stone]] (Mentioned only) - [[Time]]   - [[Second]]   - [[Standard month]]   - [[Standard century]] - [[Twin]]   - [[Bond-twins]] - "[[Chaos\|The Void]]" (Mentioned only) - [[Viewport\|Window]] - [[Youngling]] (In flashback(s)) |
+| - [[Anti-Jedi sentiment]] - [[Binding statues]] - [[Bone]] - [[Braid]]   - [[Padawan braid]] - [[Capital]] - [[City]] - [[Clothing]]   - [[Hat]] (Mentioned only)   - [[Robe]]     - [[Jedi apparel]] - [[Cockpit]] - [[Death]] (Mentioned only) - [[Entry ramp]] - [[Fire]] - [[The Force]]   - [[Force power]]     - [[Telekinesis]]   - [[Force-sensitive]] - [[Galaxy]]   - [[The galaxy]] - [[Holodrama]] (First identified as holostory) (In flashback(s)) - [[Homeworld]] - [[Hyperspace]] (Mentioned only) - [[Jedi training (2)\|Jedi training]] (Mentioned only; in the opening crawl) - [[Language]]   - [[Galactic Basic Standard]]   - [[Huttese]] - [[Lightsaber combat]] - "[[May the Force be with you]]" - [[Necklace]] - [[Planet]] - [[Plant]]   - [[Carnivorous plant]] - [[Season]] (Mentioned only)   - [[Winter]] (Mentioned only) - [[Sleep]] - [[Squad]] (Mentioned only) - [[Stone]] (Mentioned only) - [[Time]]   - [[Second]]   - [[Standard month]]   - [[Standard century]] - [[Twin]]   - [[Bond-twins]] - "[[Chaos\|The Void]]" (Mentioned only) - [[Viewport\|Window]] - [[Youngling]] (In flashback(s)) |
 | --- |
 
 ## Sources

@@ -1,8 +1,8 @@
 ---
 title: "Attack on the Onderon power generator"
 source: "https://starwars.fandom.com/wiki/Attack_on_the_Onderon_power_generator"
-revision: 15438344
-archived: 2026-12-02
+revision: 15889379
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 20 BBY]]"
   - "[[Category - Battles of the Onderonian Civil War]]"
@@ -38,3 +38,7 @@ During the [[Onderonian Civil War]], the [[Onderon rebels]] **attacked** the [[O
 
 [^Front-Runners-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Front Runners]]"
 [^Date-note-2]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]* states that the [[Onderonian Civil War]] began the same [[Standard year|year]] the [[Clone Wars]] began, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[22 BBY]]. Therefore, the Onderonian Civil War began in 22 [['ABY-BBY' dating system|BBY]] as well. The Civil War's end, depicted in "[[Tipping Points]]," occurs in [[20 BBY]] according to *Star Wars: Timelines*.
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Ataque_al_generador_de_energ%C3%ADa_de_Onderon)

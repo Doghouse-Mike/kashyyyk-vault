@@ -1,11 +1,17 @@
 ---
 title: "Category:Tchuukthai"
+aliases:
+  - "Category:Tchuukthai"
+source: "https://starwars.fandom.com/wiki/Category:Tchuukthai"
+revision: 12003193
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tchuukthai
+This category is for members of the [[Tchuukthai]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

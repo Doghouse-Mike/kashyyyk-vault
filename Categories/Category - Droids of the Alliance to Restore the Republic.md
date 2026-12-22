@@ -1,11 +1,22 @@
 ---
 title: "Category:Droids of the Alliance to Restore the Republic"
+aliases:
+  - "Category:Droids of the Alliance to Restore the Republic"
+source: "https://starwars.fandom.com/wiki/Category:Droids_of_the_Alliance_to_Restore_the_Republic"
+revision: 15338805
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance to Restore the Republic members]]"
+  - "[[Category - Droids by affiliation]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Droids used in an official capacity by the [[Alliance to Restore the Republic]]
 
-# Droids of the Alliance to Restore the Republic
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Dro%C3%AFdes_de_l%27Alliance_Rebelle)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

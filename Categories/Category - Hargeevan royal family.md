@@ -1,11 +1,17 @@
 ---
 title: "Category:Hargeevan royal family"
+aliases:
+  - "Category:Hargeevan royal family"
+source: "https://starwars.fandom.com/wiki/Category:Hargeevan_royal_family"
+revision: 9537721
+archived: 2026-12-21
+categories:
+  - "[[Category - Hargeevans]]"
+  - "[[Category - Royalty]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hargeevan royal family
+Members of the [[Hargeevan royal family]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

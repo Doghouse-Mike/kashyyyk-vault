@@ -4,8 +4,8 @@ aliases:
   - "Lowie"
   - "Master Lowbacca"
 source: "https://starwars.fandom.com/wiki/Lowbacca"
-revision: 15776946
-archived: 2026-12-02
+revision: 15891065
+archived: 2026-12-21
 categories:
   - "[[Category - Diversity Alliance members]]"
   - "[[Category - Galactic Alliance Starfighter Corps personnel]]"
@@ -261,6 +261,8 @@ Lowbacca
 >
 
 Lowbacca was a serious fighter who loved the heat of battle. He had a slight sense of humor, but only used it when it was necessary. Of their core group of friends, Lowbacca enjoyed spending time with [[Darth Caedus|Jacen Solo]] because of Jacen's sense of humor. Their relationship came to an end after Jacen became Darth Caedus and ravaged Kashyyyk, Lowbacca's homeworld, thus forcing the Wookiee Jedi to fight his former friend until Caedus' eventual demise.
+
+He had a very close relationship with Jaina Solo the two connecting early on with shared interest in mechanics and ships, forming a connection similar to Han and Chewbacca with Lowbacca showing the same trait of loyalty his uncle had. During the Yuuzhan Vong War he participated in several missions alongside Jaina as her lieutenant, standing by her on Hapes when other Jedi pulled back as she drifted towards darkness, being less concerned about her personality change though was he was angry at the loss of his fellow Wookies in the journey to Hapes he was understanding towards her reasoning.
 
 ## Behind the scenes
 

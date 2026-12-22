@@ -4,8 +4,8 @@ aliases:
   - "Sar Labooda/Legends"
   - "Labooda"
 source: "https://starwars.fandom.com/wiki/Sar_Labooda/Legends"
-revision: 15783879
-archived: 2026-12-03
+revision: 15890116
+archived: 2026-12-21
 categories:
   - "[[Category - Chalactans]]"
   - "[[Category - Females]]"
@@ -86,6 +86,7 @@ The Jedi Master [[Coleman Trebor - Legends|Coleman Trebor]] was also originally 
    [Jedi Casualties: Battle of Geonosis](https://web.archive.org/web/20100227232547/https://blogs.starwars.com/holocron/10) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/10) is defunct)
 - [Fightsaber: Mastering the Art of Lightsaber Combat](https://web.archive.org/web/20110629022031/https://www.starwars.com/games/videogames/news20080728.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/games/videogames/news20080728.html) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Billaba, Depa")
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

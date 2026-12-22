@@ -1,15 +1,23 @@
 ---
 title: "Category:Battles in the Thanos system"
+aliases:
+  - "Category:Battles in the Thanos system"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Thanos_system"
+revision: 15450357
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by system]]"
+  - "[[Category - Battles in the Taldot sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Thanos system
+Battles, missions, conflicts, etc. in the [[Thanos system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2)
+## Pages in this category (3)
 
 - [[Battle of Thanos]]
 - [[Battle of the Thanos system]]
+- [[Category - Battles of Togoria|Category:Battles of Togoria]]

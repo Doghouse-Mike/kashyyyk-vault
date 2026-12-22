@@ -1,8 +1,8 @@
 ---
 title: "Blockade of the Roche system"
 source: "https://starwars.fandom.com/wiki/Blockade_of_the_Roche_system"
-revision: 15528050
-archived: 2026-12-02
+revision: 15893008
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of the Roche Asteroid Field]]"
   - "[[Category - Blockades]]"
@@ -22,7 +22,7 @@ tags:
 > | Previous | [[Battle of Yavin - Legends\|Battle of Yavin]][^SFS-1][^SoR-2] |
 > | Conflict | [[Galactic Civil War - Legends\|Galactic Civil War]][^SFS-1][^SoR-2] |
 > | Begin | [[0 ABY - Legends\|0 ABY]][^SFS-1][^SoR-2] |
-> | Date | c. [[4 ABY - Legends\|4 ABY]][^SoR-2] |
+> | End | c. [[4 ABY - Legends\|4 ABY]][^SoR-2] |
 > | Place | [[Roche system]][^SFS-1][^SoR-2] |
 > | Outcome | [[Verpine - Legends\|Verpines]] join the [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^SFS-1][^SoR-2] |
 > | Battles | [[Battle of Roche (Galactic Civil War)\|Battle of Roche]][^SFS-1] |

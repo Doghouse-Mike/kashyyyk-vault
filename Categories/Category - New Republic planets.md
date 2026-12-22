@@ -1,15 +1,29 @@
 ---
 title: "Category:New Republic planets"
+aliases:
+  - "Category:New Republic planets"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_planets"
+revision: 14759849
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic astronomical objects]]"
+  - "[[Category - Planets by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] affiliated with the [[New Republic]].
 
-# New Republic planets
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_de_la_Nueva_Rep%C3%BAblica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeni_Cumhuriyet_gezegenleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9F%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B8_%D0%9D%D0%BE%D0%B2%D0%BE%D1%97_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (477)
+## Pages in this category (478)
 
 - [[Aargau - Legends|Aargau/Legends]]
 - [[Abednedo (planet)]]
@@ -424,6 +438,7 @@ tags:
 - [[Sronk homeworld]]
 - [[Sullust]]
 - [[Sullust - Legends|Sullust/Legends]]
+- [[Svivren]]
 - [[Svivren - Legends|Svivren/Legends]]
 - [[Sy Myrth - Legends|Sy Myrth/Legends]]
 - [[Taanab - Legends|Taanab/Legends]]

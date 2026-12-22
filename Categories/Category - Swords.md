@@ -1,15 +1,23 @@
 ---
 title: "Category:Swords"
+aliases:
+  - "Category:Swords"
+source: "https://starwars.fandom.com/wiki/Category:Swords"
+revision: 15660400
+archived: 2026-12-22
+categories:
+  - "[[Category - Edged weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Swords
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%9B%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:K%C4%B1l%C4%B1%C3%A7lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (111)
+## Pages in this category (116)
 
 - [[Acid sword]]
 - [[Ajax Sigma's sword]]
@@ -30,6 +38,11 @@ tags:
 - [[Boline]]
 - [[Broadsword]]
 - [[Broadsword - Legends|Broadsword/Legends]]
+- [[Category - Double-bladed swords|Category:Double-bladed swords]]
+- [[Category - Foils|Category:Foils]]
+- [[Category - Sith swords|Category:Sith swords]]
+- [[Category - Vibrocutlasses|Category:Vibrocutlasses]]
+- [[Category - Vibroswords|Category:Vibroswords]]
 - [[Ceremonial Beskad Blade]]
 - [[Ceremonial saber]]
 - [[Ceremonial sword]]

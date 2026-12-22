@@ -3,8 +3,8 @@ title: "Unidentified reek/Legends"
 aliases:
   - "Unidentified reek/Legends"
 source: "https://starwars.fandom.com/wiki/Unidentified_reek/Legends"
-revision: 15777004
-archived: 2026-12-03
+revision: 15901252
+archived: 2026-12-21
 categories:
   - "[[Category - Individual creatures]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -32,9 +32,9 @@ While at the [[Petranaki arena (2)|Petranaki arena]], **this reek** was used as 
 
 ## Biography
 
-When [[Anakin Skywalker - Legends|Anakin Skywalker]], [[Padmé Amidala - Legends|Padmé Amidala]], and [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] were captured by [[Count - Legends|Count]] [[Dooku - Legends|Dooku]] on [[Geonosis - Legends|Geonosis]], this reek was selected along with an [[Unidentified acklay (Petranaki Arena) - Legends|acklay]] and a [[Unidentified nexu - Legends|nexu]] to be the animals used to execute the three. Because of it being deprived of its herbivorous diet, it was extremely aggressive. The three manage to escape from their chains and fight back against the creatures, Skywalker being able to [[Animal bond|tame]] the reek and use it to kill the Nexu and rescue both Amidala and Kenobi.[^AOTC-1]
+When [[Anakin Skywalker - Legends|Anakin Skywalker]], [[Padmé Amidala - Legends|Padmé Amidala]], and [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] were captured by [[Count - Legends|Count]] [[Dooku - Legends|Dooku]] on [[Geonosis - Legends|Geonosis]], this reek was selected along with an [[Unidentified acklay (Petranaki Arena) - Legends|acklay]] and a [[Unidentified nexu - Legends|nexu]] as the animals used to execute the three. Due to being deprived of its natural herbivorous diet, it was extremely aggressive. The three managed to escape from their chains and fight back against the creatures, with Skywalker being able to [[Animal bond|tame]] the reek and use it to kill the nexu and rescue both Amidala and Kenobi.[^AOTC-1]
 
-When the [[Jedi assault team - Legends|Geonosis strike team]] arrived and helped the three prisoners, the reek bucked its three riders off and went around the arena. During the fight, he charged at Mace Windu who cut one of his horns. When [[Jango Fett - Legends|Jango Fett]] landed in the arena to help fight, the reek ran over him, damaging his [[JT-12 jetpack - Legends|JT-12]] [[Jetpack - Legends|jetpack]]. When the reek turned around for another charge, Jango shot it with his [[WESTAR-34 blaster pistol - Legends|WESTAR-34 blaster pistol]]. The reek died seconds later.[^AOTC-1]
+When the [[Jedi assault team - Legends|Geonosis strike team]] arrived and helped the three prisoners, the reek bucked its three riders off and went running around the arena in a frenzy. During the fight, it charged at Mace Windu who cut one of its horns with his [[Mace Windu's lightsaber - Legends|lightsaber]]. When [[Jango Fett - Legends|Jango Fett]] landed in the arena to join the fight, the reek trampled him, damaging his [[JT-12 jetpack - Legends|JT-12]] [[Jetpack - Legends|jetpack]] in the process. When the reek turned around for another charge, Jango shot it in the eye with his [[WESTAR-34 blaster pistol - Legends|WESTAR-34 blaster pistol]], killing it instantly.[^AOTC-1]
 
 ## Appearances
 

@@ -7,8 +7,8 @@ aliases:
   - "Toki"
   - "Tollivar"
 source: "https://starwars.fandom.com/wiki/Toki_Tollivar"
-revision: 15621531
-archived: 2026-12-03
+revision: 15893622
+archived: 2026-12-21
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Bimms]]"
@@ -179,7 +179,7 @@ When *Faithful Execution* was released, readers were under the impression that t
 [^DHBoards-5]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KOTOR #38 -- Ghost ship!](https://archive.is/4PhcG) by [[John Jackson Miller]] on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php): "The idea was that it was to be force lightning -- a weird little echo of Vader seizing the Emperor -- but that hitting a droid would probably throw off its own energy. We figured it worked either way."  ([original site](http://boards.darkhorse.com/viewtopic.php?t=15211&start=15) is defunct)
 [^kotor48-6]: [[Knights of the Old Republic 48|*Knights of the Old Republic* 48]]
 [^aa-7]: *[[Alien Anthology]]*
-[^JJM-8]: [*Star Wars: Knights of the Old Republic #38*](https://www.farawaypress.com/comics/swknights/swkotor38.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200826073108/https://www.farawaypress.com/comics/swknights/swkotor38.html))
+[^JJM-8]: [*Star Wars: Knights of the Old Republic #38*](https://www.farawaypress.com/comics/swknights/swkotor38.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200826073108/https://www.farawaypress.com/comics/swknights/swkotor38.html))
 [^tor-9]: "[[The Adjudicator Special Report - The Outer Rim|The Adjudicator Special Report: The Outer Rim]]" — [[Knights of the Old Republic 14|*Knights of the Old Republic* 14]]
 [^kotor47-10]: [[Knights of the Old Republic 47|*Knights of the Old Republic* 47]]
 

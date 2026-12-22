@@ -1,15 +1,21 @@
 ---
 title: "Category:Localization voice actors"
+aliases:
+  - "Category:Localization voice actors"
+source: "https://starwars.fandom.com/wiki/Category:Localization_voice_actors"
+revision: 13619963
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars voice actors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Localization voice actors
+This category is for voice actors who worked on localizations of *[[Star Wars]]* media.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (553)
+## Pages in this category (554)
 
 - [[Abián de la Cruz]]
 - [[Abraham Aguilar]]
@@ -116,6 +122,7 @@ tags:
 - [[Caroline Klaus]]
 - [[Cassandre Vittu De Kerraoul]]
 - [[Cassiano Ávila]]
+- [[Category - Czech localization voice actors|Category:Czech localization voice actors]]
 - [[Catherina Martínez]]
 - [[Cathy Cerda]]
 - [[Cecilia Santiago]]

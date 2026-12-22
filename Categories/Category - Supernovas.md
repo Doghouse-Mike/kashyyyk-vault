@@ -1,11 +1,17 @@
 ---
 title: "Category:Supernovas"
+aliases:
+  - "Category:Supernovas"
+source: "https://starwars.fandom.com/wiki/Category:Supernovas"
+revision: 11404455
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical events]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Supernovas
+This category is for [[Supernova|supernovas]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

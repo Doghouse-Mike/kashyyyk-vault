@@ -1,11 +1,18 @@
 ---
 title: "Category:Musical events"
+aliases:
+  - "Category:Musical events"
+source: "https://starwars.fandom.com/wiki/Category:Musical_events"
+revision: 11527700
+archived: 2026-12-22
+categories:
+  - "[[Category - Cultural events]]"
+  - "[[Category - Music]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Musical events
+This category is for concerts, tours, festivals and other music-related events.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

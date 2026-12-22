@@ -1,11 +1,18 @@
 ---
 title: "Category:First Order protocols"
+aliases:
+  - "Category:First Order protocols"
+source: "https://starwars.fandom.com/wiki/Category:First_Order_protocols"
+revision: 14470976
+archived: 2026-12-21
+categories:
+  - "[[Category - First Order military]]"
+  - "[[Category - Tactics]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# First Order protocols
+Protocols employed by the [[First Order]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Eliad locations"
+aliases:
+  - "Category:Eliad locations"
+source: "https://starwars.fandom.com/wiki/Category:Eliad_locations"
+revision: 14927796
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Minos Cluster locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Eliad locations
+Locations on [[Eliad]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

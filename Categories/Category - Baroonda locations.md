@@ -1,11 +1,18 @@
 ---
 title: "Category:Baroonda locations"
+aliases:
+  - "Category:Baroonda locations"
+source: "https://starwars.fandom.com/wiki/Category:Baroonda_locations"
+revision: 14927636
+archived: 2026-12-21
+categories:
+  - "[[Category - Calaron sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Baroonda locations
+These are locations on the [[Planet - Legends|planet]] [[Baroonda - Legends|Baroonda]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Twenty and Out"
 source: "https://starwars.fandom.com/wiki/Twenty_and_Out"
-revision: 15741853
-archived: 2026-12-03
+revision: 15892192
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -97,14 +97,14 @@ Miscellanea
 
 ## Notes and references
 
-[^Tweet-1]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686392594060959744)): "A Death Star gunner’s last week on the job. What could go wrong? #FromaCertainPOVReturns @LRGiles" ([backup link](https://archive.ph/qhUm7)) ‡
-[^Release-date-2]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1656314638089306114)): "UPDATE: #FromACertainPointOfView: #ReturnOfTheJedi is coming out a bit earlier and will now hit shelves on August 29. Preorder your copy here: [https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/](https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/)" (**[backup link](https://web.archive.org/web/20230510152918/https://twitter.com/DelReyStarWars/status/1656314638089306114)**)
+[^Tweet-1]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686392594060959744)): "A Death Star gunner’s last week on the job. What could go wrong? #FromaCertainPOVReturns @LRGiles" ([backup link](https://megalodon.jp/2026-1129-2201-29/https://x.com:443/StarWarsByRHW/status/1686392594060959744))
+[^Release-date-2]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1656314638089306114)): "UPDATE: #FromACertainPointOfView: #ReturnOfTheJedi is coming out a bit earlier and will now hit shelves on August 29. Preorder your copy here: [https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/](https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/)" ([backup link](https://web.archive.org/web/20230510152918/https://twitter.com/DelReyStarWars/status/1656314638089306114))
 [^Date-3]: "Twenty and Out" takes place during the [[Battle of Endor]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[4 ABY]].
 [^FACPOV-4]: *[[From a Certain Point of View - Return of the Jedi|From a Certain Point of View: Return of the Jedi]]*
 
 ## External links
 
-- [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686392594060959744)): "A Death Star gunner’s last week on the job. What could go wrong? #FromaCertainPOVReturns @LRGiles" ([backup link](https://archive.ph/qhUm7)) ‡
+- [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686392594060959744)): "A Death Star gunner’s last week on the job. What could go wrong? #FromaCertainPOVReturns @LRGiles" ([backup link](https://megalodon.jp/2026-1129-2201-29/https://x.com:443/StarWarsByRHW/status/1686392594060959744))
 
 In other languages
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Campaigns in the Colonies"
+aliases:
+  - "Category:Campaigns in the Colonies"
+source: "https://starwars.fandom.com/wiki/Category:Campaigns_in_the_Colonies"
+revision: 15527988
+archived: 2026-12-21
+categories:
+  - "[[Category - Campaigns by location]]"
+  - "[[Category - Conflicts of the Colonies]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Campaigns in the Colonies
+This category is for military campaigns that took place in the [[Colonies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

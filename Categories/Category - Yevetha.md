@@ -1,11 +1,18 @@
 ---
 title: "Category:Yevetha"
+aliases:
+  - "Category:Yevetha"
+source: "https://starwars.fandom.com/wiki/Category:Yevetha"
+revision: 12000159
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Yevethan culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yevetha
+This category is for [[Yevetha]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

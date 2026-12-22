@@ -3,8 +3,8 @@ title: "DC-15x sniper rifle"
 aliases:
   - "DC-15x"
 source: "https://starwars.fandom.com/wiki/DC-15x_sniper_rifle"
-revision: 15707376
-archived: 2026-12-02
+revision: 15886431
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster sniper rifles]]"
   - "[[Category - Canon articles]]"

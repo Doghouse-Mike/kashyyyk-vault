@@ -3,8 +3,8 @@ title: "Gorga Desilijic Aarrpo/Legends"
 aliases:
   - "Gorga Desilijic Aarrpo/Legends"
 source: "https://starwars.fandom.com/wiki/Gorga_Desilijic_Aarrpo/Legends"
-revision: 15768710
-archived: 2026-12-02
+revision: 15892087
+archived: 2026-12-21
 categories:
   - "[[Category - Crime lords]]"
   - "[[Category - Desilijic kajidic]]"
@@ -169,6 +169,7 @@ Gorga was also identified in the [[Star Wars - The Clone Wars Magazine 9|9th edi
 - [Hutt! Hutt! Hutt!](https://web.archive.org/web/20091208044149/http://www.wizards.com/default.asp?x=starwars/article/sw20030911hutt) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030911hutt) is defunct)
 - [[The Official Star Wars Fact File 97|*The Official Star Wars Fact File* 97]] FET 29-32: Boba Fett
 - [[The Official Star Wars Fact File 140|*The Official Star Wars Fact File* 140]] HUT 15-18: The Hutts
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
@@ -180,14 +181,13 @@ Gorga was also identified in the [[Star Wars - The Clone Wars Magazine 9|9th edi
 
    "[[Rogues Gallery (department)|Rogues Gallery: Bad Guys United!]]" — [[Star Wars Insider 140|*Star Wars Insider* 140]]
 - [[Star Wars - The Clone Wars Magazine 21|*Star Wars: The Clone Wars Magazine* 21]]
-
-   [Gorga the Hutt](https://web.archive.org/web/20130901063542/http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) is defunct)
+- [Gorga the Hutt](https://web.archive.org/web/20130901063542/http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) is defunct)
 - *[[Lords of Nal Hutta]]*
 
 ## Notes and references
 
 [^Bar-Kooda-1]: *[[Boba Fett - Bounty on Bar-Kooda|Boba Fett: Bounty on Bar-Kooda]]*
-[^GTH-2]:  [Gorga the Hutt](https://web.archive.org/web/20130901063542/http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) is defunct)
+[^GTH-2]: [Gorga the Hutt](https://web.archive.org/web/20130901063542/http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) is defunct)
 [^Magazine-21-3]: [[Star Wars - The Clone Wars Magazine 21|*Star Wars: The Clone Wars Magazine* 21]]
 [^HFZ-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Hunt for Ziro]]"
 [^Murder-5]: *[[Boba Fett - Murder Most Foul|Boba Fett: Murder Most Foul]]*

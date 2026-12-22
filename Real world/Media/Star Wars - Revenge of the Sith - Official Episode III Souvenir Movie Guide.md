@@ -3,8 +3,8 @@ title: "Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guid
 aliases:
   - "Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Revenge_of_the_Sith:_Official_Episode_III_Souvenir_Movie_Guide"
-revision: 15775925
-archived: 2026-12-03
+revision: 15899283
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Legends media]]"
@@ -27,7 +27,7 @@ tags:
 > | Release date | [[April]] [[2005]][^IDG-1] |
 > | Pages | 100 |
 
-***Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide*** is a one-shot souvenir magazine published by [[IDG Entertainment]] in [[April]] [[2005]] for the release of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]. [[Titan Magazines]] reprinted the magazine as [[Star Wars - The Official Magazine 57|*Star Wars: The Official Magazine* 57]], an issue of the official UK fan magazine. Content from the magazine was later reprinted in the [[2019]] collection [[Star Wars - The Saga Begins|*Star Wars*: The Saga Begins]]
+***Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide*** is a one-shot souvenir magazine published by [[IDG Entertainment]] in [[April]] [[2005]] for the release of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]. [[Titan Magazines]] reprinted the magazine as [[Star Wars - The Official Magazine 57|*Star Wars: The Official Magazine* 57]], an issue of the official UK fan magazine. Content from the magazine was later reprinted in the [[2019]] collection [[Star Wars - The Saga Begins|*Star Wars*: The Saga Begins]].
 
 ## Publisher's summary
 

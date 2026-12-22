@@ -7,8 +7,8 @@ aliases:
   - "Kaan's Brotherhood"
   - "The Brotherhood of Darkness"
 source: "https://starwars.fandom.com/wiki/Brotherhood_of_Darkness/Legends"
-revision: 15796459
-archived: 2026-12-02
+revision: 15886170
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith organizations]]"
@@ -30,7 +30,7 @@ tags:
 > | **General information** | |
 > | Founder(s) | [[Skere Kaan]][^PoD-1] |
 > | Leader(s) | [[Dark Lord of the Sith - Legends\|Dark Lord of the Sith]][^PoD-1] |
-> | Sub-group(s) | • [[Sith Council (Brotherhood of Darkness)\|Sith Council]][^PoD-1]<br>• Military<br>• [[Sith trooper (New Sith Wars)\|Sith troopers]] |
+> | Sub-group(s) | • [[Sith Council (Brotherhood of Darkness)\|Sith Council]][^PoD-1]<br>• Military<br>• [[Sith trooper (New Sith Wars)\|Sith troopers]]<br>• [[Military security of the Sith army]][^PoD-1] |
 > | Headquarters | [[Korriban - Legends\|Korriban]][^PoD-1] |
 > | **Historical information** | |
 > | Formed from | [[New Sith]][^EGTW-2] |
@@ -132,4 +132,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Pimeyden_veljeskunta/Legends)
 
 - Related categories:
-- Members of the Brotherhood of Darkness
+- [[Category - Members of the Brotherhood of Darkness|Members of the Brotherhood of Darkness]]

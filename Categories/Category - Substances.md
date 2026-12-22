@@ -1,15 +1,29 @@
 ---
 title: "Category:Substances"
+aliases:
+  - "Category:Substances"
+source: "https://starwars.fandom.com/wiki/Category:Substances"
+revision: 13633373
+archived: 2026-12-22
+categories:
+  - "[[Category - Science]]"
+kind: "Science & Nature"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **substances**, **chemicals**, and **materials**, both natural and artificial.
 
-# Substances
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Sustancias)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Mati%C3%A8res)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%98%E1%83%95%E1%83%97%E1%83%98%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Maddeler)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A0%D0%B5%D1%87%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (415)
+## Pages in this category (432)
 
 - [[90A]]
 - [[Ablative foam]]
@@ -50,6 +64,22 @@ tags:
 - [[Carbo-plas - Legends|Carbo-plas/Legends]]
 - [[Carbonyl]]
 - [[Carboplast]]
+- [[Category - Acids|Category:Acids]]
+- [[Category - Alloys|Category:Alloys]]
+- [[Category - Chemicals|Category:Chemicals]]
+- [[Category - Compounds|Category:Compounds]]
+- [[Category - Crystals|Category:Crystals]]
+- [[Category - Elements|Category:Elements]]
+- [[Category - Explosive substances|Category:Explosive substances]]
+- [[Category - Gases|Category:Gases]]
+- [[Category - Gemstones|Category:Gemstones]]
+- [[Category - Liquids|Category:Liquids]]
+- [[Category - Metals|Category:Metals]]
+- [[Category - Minerals|Category:Minerals]]
+- [[Category - Powders|Category:Powders]]
+- [[Category - Rocks|Category:Rocks]]
+- [[Category - Slimes|Category:Slimes]]
+- [[Category - Substances by use|Category:Substances by use]]
 - [[Ceela]]
 - [[Cerakote]]
 - [[Ceramic - Legends|Ceramic/Legends]]
@@ -165,6 +195,7 @@ tags:
 - [[Hydron]]
 - [[Hyperdust]]
 - [[Impervium (plasteel)]]
+- [[Iridescent shell-casing]]
 - [[Isophane]]
 - [[Ivory (substance)]]
 - [[Ivory (substance) - Legends|Ivory (substance)/Legends]]

@@ -3,8 +3,8 @@ title: "Daakman Barrek's first Padawan"
 aliases:
   - "Daakman Barrek's first apprentice"
 source: "https://starwars.fandom.com/wiki/Daakman_Barrek's_first_Padawan"
-revision: 14466864
-archived: 2026-12-02
+revision: 15890125
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -33,6 +33,7 @@ Daakman Barrek's first Padawan was mentioned in the [[Databank (original)|Databa
 
 ## Sources
 
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Barrek, Daakman](https://web.archive.org/web/20100922103608/http://starwars.com/databank/character/daakmanbarrek/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/daakmanbarrek/index.html) is defunct) (First mentioned)

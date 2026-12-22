@@ -1,18 +1,24 @@
 ---
 title: "Category:Sonic pistols"
+aliases:
+  - "Category:Sonic pistols"
+source: "https://starwars.fandom.com/wiki/Category:Sonic_pistols"
+revision: 15623157
+archived: 2026-12-22
+categories:
+  - "[[Category - Energy pistols]]"
+  - "[[Category - Sonic weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sonic pistols
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (25)
+## Pages in this category (26)
 
 - [[Arkanian sonic blaster]]
 - [[Bothan shrieker]]
+- [[Category - Heavy sonic pistols|Category:Heavy sonic pistols]]
 - [[Colicoid Sonic Interceptor]]
 - [[D-60 Sonic Enforcer]]
 - [[Dashade sonic blaster]]

@@ -1,8 +1,8 @@
 ---
 title: "Tatooine Haunts"
 source: "https://starwars.fandom.com/wiki/Tatooine_Haunts"
-revision: 15600826
-archived: 2026-12-03
+revision: 15895343
+archived: 2026-12-21
 categories:
   - "[[Category - 1996 releases]]"
   - "[[Category - Legends media]]"
@@ -40,7 +40,7 @@ tags:
 
 ## Plot summary
 
-In [[Ben Kenobi's home - Legends|Ben Kenobi's hut]], with [[R2-D2 - Legends|Artoo-Detoo]] assisting, [[Luke Skywalker - Legends|Luke Skywalker]] reads instructions in an old [[Book - Legends|book]] and meticulously tries to align the [[Synthetic lightsaber crystal - Legends|crystals]] that will form the heart of [[Luke Skywalker's green lightsaber - Legends|his new lightsaber]]. He is frustrated, having failed several times to construct the weapon successfully. But remembering some of the words of [[Yoda - Legends|Master Yoda]], and realizing that he has read the instructions more than enough already, Luke closes the book and lets [[The Force - Legends|the Force]] guide him as he assembles the pieces. The saber ignites, and Luke knows that he is ready to be a [[Jedi Knight - Legends|Jedi Knight]].
+In [[Ben Kenobi's home - Legends|Ben Kenobi's hut]], with [[R2-D2 - Legends|Artoo-Detoo]] assisting, [[Luke Skywalker - Legends|Luke Skywalker]] reads instructions in an old [[Book - Legends|book]] and meticulously tries to align the [[Lightsaber crystal - Legends|crystals]] that will form the heart of [[Luke Skywalker's green lightsaber - Legends|his new lightsaber]]. He is frustrated, having failed several times to construct the weapon successfully. But remembering some of the words of [[Yoda - Legends|Master Yoda]], and realizing that he has read the instructions more than enough already, Luke closes the book and lets [[The Force - Legends|the Force]] guide him as he assembles the pieces. The saber ignites, and Luke knows that he is ready to be a [[Jedi Knight - Legends|Jedi Knight]].
 
 Far away, the [[Palpatine - Legends|Emperor Palpatine]] discusses Luke's growing strength with [[Anakin Skywalker - Legends|Darth Vader]]. Vader wants to return to his earlier mission: turning Luke so that he will join forces with them. The Emperor forbids this: he considers this task to have failed, and he now commands Vader to go to [[Endor - Legends|the Moon of Endor]] to bring the engineers there back on schedule, if necessary by "making examples".
 
@@ -144,7 +144,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Blaster - Legends\|Blaster]] - [[Book - Legends\|Book]] - [[Carbonite - Legends\|Carbonite]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Luke Skywalker's green lightsaber - Legends\|Luke Skywalker's green lightsaber]]   - [[Lightsaber crystal - Legends\|Lightsaber crystal]]     - [[Adegan crystal - Legends\|Adegan crystal]] (Mentioned only)     - [[Synthetic lightsaber crystal - Legends\|Synthetic lightsaber crystal]] - [[Photoreceptor - Legends\|Photoreceptor]] - [[Restraining bolt - Legends\|Restraining bolt]] - [[Shock collar - Legends\|Shock collar]] - [[Thermal detonator - Legends\|Thermal detonator]] |
+| - [[Blaster - Legends\|Blaster]] - [[Book - Legends\|Book]] - [[Carbonite - Legends\|Carbonite]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Lightsaber crystal - Legends\|Lightsaber crystal]]     - [[Adegan crystal - Legends\|Adegan crystal]] (Mentioned only)   - [[Luke Skywalker's green lightsaber - Legends\|Luke Skywalker's green lightsaber]] - [[Photoreceptor - Legends\|Photoreceptor]] - [[Restraining bolt - Legends\|Restraining bolt]] - [[Shock collar - Legends\|Shock collar]] - [[Thermal detonator - Legends\|Thermal detonator]] |
 | --- |
 
 Miscellanea

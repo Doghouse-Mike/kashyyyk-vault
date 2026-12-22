@@ -1,11 +1,26 @@
 ---
 title: "Category:Cyborgs with prosthetics"
+aliases:
+  - "Category:Cyborgs with prosthetics"
+source: "https://starwars.fandom.com/wiki/Category:Cyborgs_with_prosthetics"
+revision: 14325709
+archived: 2026-12-21
+categories:
+  - "[[Category - Cyborgs]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Cyborg|cyborgs]] who have [[Cybernetics|cybernetic prosthetics]]—replacements for body parts that were damaged or lost to disease, trauma, or condition of birth. The prosthesis may or may not fully replicate the capabilities of a non-modified body part. It is not inclusive of non-disabled beings who elected to modify their bodies.
 
-# Cyborgs with prosthetics
+Examples include: an [[Category - Individuals with lost limbs|individual]] with a lost [[Limb|arm]] who utilized a [[Mechno-arm|mechno-arm]], beings with [[Pulmonodes|pulmonodes]] or [[Artificial lung|artificial lungs]] to replace their damaged or diseased [[Lung|lungs]], or someone who lost an [[Eye|eye]] or became [[Category - Blind individuals|blind]] having cybernetic implants for vision.
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%98%E1%83%91%E1%83%9D%E1%83%A0%E1%83%92%E1%83%94%E1%83%91%E1%83%98_%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9D%E1%83%95%E1%83%9C%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%9D%E1%83%94%E1%83%91%E1%83%98%E1%83%97)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Protezli_siborglar)
+
+- Related categories:
+- [[Category - Individuals with disabilities|Individuals with disabilities]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

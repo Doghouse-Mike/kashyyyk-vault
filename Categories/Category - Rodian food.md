@@ -1,11 +1,17 @@
 ---
 title: "Category:Rodian food"
+aliases:
+  - "Category:Rodian food"
+source: "https://starwars.fandom.com/wiki/Category:Rodian_food"
+revision: 6167308
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by culture]]"
+  - "[[Category - Rodian culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rodian food
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

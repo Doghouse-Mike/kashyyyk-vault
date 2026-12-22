@@ -1,15 +1,28 @@
 ---
 title: "Category:Martial arts"
+aliases:
+  - "Category:Martial arts"
+source: "https://starwars.fandom.com/wiki/Category:Martial_arts"
+revision: 10663250
+archived: 2026-12-22
+categories:
+  - "[[Category - Sports]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for various forms of martial arts.
 
-# Martial arts
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Kampfk%C3%BCnste)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Artes_marciales)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%9D_%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9D%E1%83%95%E1%83%9C%E1%83%94%E1%83%91%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C3%B6v%C3%BC%C5%9F_sanatlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (82)
+## Pages in this category (84)
 
 - [['Blind Alley' techniques|"Blind Alley" techniques]]
 - [[Alderaanian martial arts]]
@@ -19,6 +32,8 @@ tags:
 - [[Bantha rush]]
 - [[Battle Circle]]
 - [[Broken Gate]]
+- [[Category - Lightsaber combat|Category:Lightsaber combat]]
+- [[Category - Teräs Käsi|Category:Teräs Käsi]]
 - [[Changa bushfighting]]
 - [[Clench fight]]
 - [[Darth Desolous's martial art]]

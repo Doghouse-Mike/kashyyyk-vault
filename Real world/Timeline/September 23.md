@@ -3,8 +3,8 @@ title: "September 23"
 aliases:
   - "Sep 23"
 source: "https://starwars.fandom.com/wiki/September_23"
-revision: 15873313
-archived: 2026-12-03
+revision: 15891238
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -15,9 +15,9 @@ tags:
 
 - [[1940s#1940|1940]] – [[Johnny Weissmuller Jr|Johnny Weissmuller Jr.]] is born.[^Johnny-Weissmuller-Jr--1]
 - [[1950s#1956|1956]] – [[Peter David]] is born.[^Peter-David-2]
-- [[1975]] – [[Christopher Miller]] is born.
+- [[1975]] – [[Christopher Miller]] is born.[^Christopher-Miller-3]
 - [[1980]] – [[Star Wars (1977) 42|*Star Wars* (1977) 42]] published.
-- [[1982]] – [[Gene Day]] dies.[^Gene-Day-3]
+- [[1982]] – [[Gene Day]] dies.[^Gene-Day-4]
 - [[1987]] – [[Joe Kennard]] is born.
 - [[1998]] – [[Tales of the Jedi – Redemption 3|*Tales of the Jedi – Redemption* 3]] published.
 - [[2004]] – [[Star Wars Insider 78|*Star Wars Insider* 78]] released for subscribers.
@@ -33,7 +33,8 @@ tags:
 
 [^Johnny-Weissmuller-Jr--1]: [Johnny Weissmuller Jr., 65; Son of 'Tarzan' Star Was an Athlete, Actor](http://articles.latimes.com/2006/aug/01/local/me-passings1.2) on [*Los Angeles Times*](https://en.wikipedia.org/wiki/Los_Angeles_Times) ([[August 1]], [[2006]]) ([backup link](https://web.archive.org/web/20101208215439/http://articles.latimes.com/2006/aug/01/local/me-passings1.2))
 [^Peter-David-2]: Salisbury, Mark. *Writers on Comics Scriptwriting*, [[Titan Books]], 1999.
-[^Gene-Day-3]: ["Jim Shooter Did Not Kill Gene Day"](https://momentofcerebus.blogspot.com/2016/09/jim-shooter-did-not-kill-gene-day.html) — [A Moment of Cerebus](https://momentofcerebus.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([[September 17]], [[2016]]) (**[backup link](https://web.archive.org/web/20260213134759/https://momentofcerebus.blogspot.com/2016/09/jim-shooter-did-not-kill-gene-day.html)**)
+[^Christopher-Miller-3]: [Christopher Miller Biography](https://www.tribute.ca/people/biography/christopher-miller/39320/) on *[Tribute](https://en.wikipedia.org/wiki/Tribute_(magazine%29)* ([backup link](https://web.archive.org/web/20261208101512/https://www.tribute.ca/people/biography/christopher-miller/39320/))
+[^Gene-Day-4]: ["Jim Shooter Did Not Kill Gene Day"](https://momentofcerebus.blogspot.com/2016/09/jim-shooter-did-not-kill-gene-day.html) — [A Moment of Cerebus](https://momentofcerebus.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([[September 17]], [[2016]]) (**[backup link](https://web.archive.org/web/20260213134759/https://momentofcerebus.blogspot.com/2016/09/jim-shooter-did-not-kill-gene-day.html)**)
 
 ## External links
 

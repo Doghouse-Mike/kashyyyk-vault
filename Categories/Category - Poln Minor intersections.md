@@ -1,11 +1,17 @@
 ---
 title: "Category:Poln Minor intersections"
+aliases:
+  - "Category:Poln Minor intersections"
+source: "https://starwars.fandom.com/wiki/Category:Poln_Minor_intersections"
+revision: 11822049
+archived: 2026-12-22
+categories:
+  - "[[Category - Poln Minor locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Poln Minor intersections
+This category is for intersections located on [[Poln Minor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

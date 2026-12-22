@@ -1,11 +1,21 @@
 ---
 title: "Category:Star Wars: Ahsoka production staff"
+aliases:
+  - "Category:Star Wars: Ahsoka production staff"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Ahsoka_production_staff"
+revision: 14797721
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For production staff on *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*.
 
-# Star Wars: Ahsoka production staff
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%90%E1%83%A1%E1%83%9D%E1%83%99%E1%83%90_(%E1%83%9B%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Ilo Jev/Legends"
 aliases:
   - "Ilo Jev/Legends"
 source: "https://starwars.fandom.com/wiki/Ilo_Jev/Legends"
-revision: 15807929
-archived: 2026-12-02
+revision: 15890217
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Intelligence members]]"
   - "[[Category - Humans]]"
@@ -58,7 +58,7 @@ As Varnier was uncovering this information one of his subordinates discovered a 
 
 A review of the incident caused Jev to commended by Imperial officials for following duty while his superior officer, [[Colonel - Legends|Colonel]] [[Markenson]], was relieved of duty due to incompetency. Jev was promoted to colonel and under his command the ExComm facility became the most efficient of all the local sectors with an error rate a quarter of the normal error rate.[^CRO-1]
 
-Despite his success, Jev was still angry about the death of his father and after the [[Destruction of Alderaan - Legends|Destruction of Alderaan]] in [[0 BBY - Legends|0 BBY]] he resolved to switch sides. He was contacted by [[Vin Northal - Legends|Vin Northal]] who arranged a meeting between Jev and [[General - Legends|General]] [[Airen Cracken - Legends|Airen Cracken]]. The result was that Jev would continue as a deep cover operative and fed the Rebel Alliance valuable intelligence from the Wyloff facility as well as supervising a Rebel [[Espionage droid|espionage droid]].[^CRO-1]
+Despite his success, Jev was still angry about the death of his father and after the [[Destruction of Alderaan - Legends|Destruction of Alderaan]] in [[0 BBY - Legends|0 BBY]] he resolved to switch sides. He was contacted by [[Vin Northal - Legends|Vin Northal]] who arranged a meeting between Jev and [[General - Legends|General]] [[Airen Cracken - Legends|Airen Cracken]]. The result was that Jev would continue as a deep cover operative and fed the Rebel Alliance valuable intelligence from the Wyloff facility as well as supervising a Rebel [[Espionage droid - Legends|espionage droid]].[^CRO-1]
 
 ## Personality and traits
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Vulptereens"
+aliases:
+  - "Category:Vulptereens"
+source: "https://starwars.fandom.com/wiki/Category:Vulptereens"
+revision: 11964349
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Vulptereens
+- [Deutsch](https://www.jedipedia.net/wiki/Category%3DVulptereen)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

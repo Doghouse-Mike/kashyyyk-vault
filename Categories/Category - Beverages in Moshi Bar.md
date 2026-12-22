@@ -1,11 +1,16 @@
 ---
 title: "Category:Beverages in Moshi Bar"
+aliases:
+  - "Category:Beverages in Moshi Bar"
+source: "https://starwars.fandom.com/wiki/Category:Beverages_in_Moshi_Bar"
+revision: 13587605
+archived: 2026-12-21
+categories:
+  - "[[Category - Beverages by location]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Beverages in Moshi Bar
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

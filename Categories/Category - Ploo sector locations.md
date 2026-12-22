@@ -1,16 +1,24 @@
 ---
 title: "Category:Ploo sector locations"
+aliases:
+  - "Category:Ploo sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Ploo_sector_locations"
+revision: 14907910
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ploo sector locations
+Locations in the [[Ploo sector - Legends|Ploo sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (14)
+## Pages in this category (15)
 
+- [[Category - Ploo system locations|Category:Ploo system locations]]
 - [[Emoh system]]
 - [[Emoh terminus]]
 - [[Greater Plooriod Cluster]]

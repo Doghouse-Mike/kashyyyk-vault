@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Turkana"
+aliases:
+  - "Category:Battles of Turkana"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Turkana"
+revision: 13081871
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Pakuuni sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Turkana
+Battles, missions, conflicts, etc. on or around [[Turkana - Legends|Turkana]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

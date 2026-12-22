@@ -3,8 +3,8 @@ title: "Skydome Botanical Gardens/Legends"
 aliases:
   - "Skydome Botanical Gardens/Legends"
 source: "https://starwars.fandom.com/wiki/Skydome_Botanical_Gardens/Legends"
-revision: 15388015
-archived: 2026-12-03
+revision: 15889131
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscant buildings]]"
   - "[[Category - Legends articles]]"
@@ -45,7 +45,7 @@ The **Skydome Botanical Gardens** was a complex on [[Coruscant - Legends|Corusca
 
 Constructed during the [[Galactic Republic - Legends|Old Republic]] by a wealthy philanthropist, founder of the [[Galactic News Service]], the gardens displayed exotic and endangered flora within a rooftop terrarium.[^ISWU-7] Jedi Knight [[Etain Tur-Mukan]] went to the gardens with [[Darman Skirata]].[^RC-TC-6]
 
-On [[2 ABY - Legends|2:11:13 ABY]], [[Coruscant Daily Newsfeed - Legends|Coruscant Daily Newsfeed]] reported that [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]] was invited to join the elite [[Order of the Canted Circle]] on Emperor Palpatine's behest and in recognition of his recent successes. The invitation surprised many due to Thrawn's alien origins and particularly Grand Admiral [[Rufaan Tigellinus]], who saw Thrawn's return as a threat to the powerful faction he had assembled within the Imperial Court. Nevertheless, he was inducted into the Order in a ceremony at the Skydome Botanical Gardens.[^GNN12-8]
+On [[2 ABY - Legends|2:11:13 ABY]], [[Coruscant Daily Newsfeed - Legends|Coruscant Daily Newsfeed]] reported that [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]] was invited to join the elite [[Order of the Canted Circle]] on [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]]'s behest and in recognition of his recent successes. The invitation surprised many due to Thrawn's alien origins and particularly Grand Admiral [[Rufaan Tigellinus]], who saw Thrawn's return as a threat to the powerful faction he had assembled within the Imperial Court. Nevertheless, he was inducted into the Order in a ceremony at the Skydome Botanical Gardens.[^GNN12-8]
 
 ## Appearances
 

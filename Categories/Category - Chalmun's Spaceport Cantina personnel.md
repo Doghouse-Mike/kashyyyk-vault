@@ -1,11 +1,17 @@
 ---
 title: "Category:Chalmun's Spaceport Cantina personnel"
+aliases:
+  - "Category:Chalmun's Spaceport Cantina personnel"
+source: "https://starwars.fandom.com/wiki/Category:Chalmun's_Spaceport_Cantina_personnel"
+revision: 13083363
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by company]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chalmun's Spaceport Cantina personnel
+Staff, bosses, and personnel of [[Chalmun's Spaceport Cantina]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

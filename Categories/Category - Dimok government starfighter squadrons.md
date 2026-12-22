@@ -1,11 +1,17 @@
 ---
 title: "Category:Dimok government starfighter squadrons"
+aliases:
+  - "Category:Dimok government starfighter squadrons"
+source: "https://starwars.fandom.com/wiki/Category:Dimok_government_starfighter_squadrons"
+revision: 14443172
+archived: 2026-12-21
+categories:
+  - "[[Category - Dimok government]]"
+  - "[[Category - Starfighter squadrons by affiliation]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dimok government starfighter squadrons
+This category is for [[Starfighter - Legends|starfighter]] [[Squadron - Legends|squadrons]] of the [[Dimok government]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Lisst'n"
+aliases:
+  - "Category:Lisst'n"
+source: "https://starwars.fandom.com/wiki/Category:Lisst'n"
+revision: 7683636
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lisst'n
+This category is for [[Lisst'n]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

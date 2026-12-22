@@ -3,8 +3,8 @@ title: "ES-PSA"
 aliases:
   - "Espasa"
 source: "https://starwars.fandom.com/wiki/ES-PSA"
-revision: 15823764
-archived: 2026-12-02
+revision: 15889904
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - RIC-series general labor droids]]"
@@ -71,6 +71,9 @@ The RIC-920 design was finalized by Marc Gabbana. Though designed to pull the re
 
 - [Designs of Ep II: RIC-920](https://web.archive.org/web/20050206020914/https://www.starwars.com/episode-ii/bts/design/f20010816/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/bts/design/f20010816/index.html) is defunct) (as RIC-920)
 - [[Homing Beacon (newsletter)|Homing Beacon]] [#42 - Artoo's Handiwork](http://www.starwars.com/episode-ii/bts/production/beacon42.html) on [[StarWars.com]] (content now obsolete; [backup link](https://web.archive.org/web/20060323041315/http://www.starwars.com/episode-ii/bts/production/beacon42.html))
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 58|*Star Wars Insider* 58]] (Picture only)
 - [Droids: Weapons & Workers](https://web.archive.org/web/20020808065453/https://www.starwars.com/databank/news/2002/03/news20020327.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/news/2002/03/news20020327.html) is defunct)
 - *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]* (Picture only)
 - *[[The Art of Star Wars Episode II - Attack of the Clones|The Art of Star Wars Episode II: Attack of the Clones]]* (Concept art only)

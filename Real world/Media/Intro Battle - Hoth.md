@@ -3,8 +3,8 @@ title: "Intro Battle: Hoth"
 aliases:
   - "Intro Battle: Hoth"
 source: "https://starwars.fandom.com/wiki/Intro_Battle:_Hoth"
-revision: 15752349
-archived: 2026-12-02
+revision: 15895721
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -27,7 +27,13 @@ tags:
 
 **Intro Battle: Hoth** (**SWHA002**) is a an expansion to the [[Star Wars - Unlimited|*Star Wars*: Unlimited]] trading card game. It was released on [[October 3]], [[2025]].[^IBH-2] It is a two-player game designed to serve as an introductory entry point for new players to the the game.[^MyFirstBattle-1]
 
-## Cover gallery
+## Media
+
+### Cover gallery
+
+![Logo|185](https://static.wikia.nocookie.net/starwars/images/4/48/IntroBattleHothLogo.png/revision/latest/scale-to-width-down/800)
+
+Logo
 
 ![Key art|185](https://static.wikia.nocookie.net/starwars/images/7/70/SWHA002-IntroBattleHoth-KeyArt.png/revision/latest/scale-to-width-down/800)
 
@@ -36,6 +42,28 @@ Key art
 ![Key art alternate layout|185](https://static.wikia.nocookie.net/starwars/images/5/5c/SWU-IntroBattleHoth-KeyArt.png/revision/latest/scale-to-width-down/800)
 
 Key art alternate layout
+
+![Banner|185](https://static.wikia.nocookie.net/starwars/images/b/bd/SWHA002-banner.png/revision/latest/scale-to-width-down/800)
+
+Banner
+
+![Poster|185](https://static.wikia.nocookie.net/starwars/images/f/fe/SWHA002-poster.png/revision/latest/scale-to-width-down/800)
+
+Poster
+
+### Content gallery
+
+![Box|185](https://static.wikia.nocookie.net/starwars/images/4/4b/SWHA002-box.png/revision/latest/scale-to-width-down/800)
+
+Box
+
+![Contents|185](https://static.wikia.nocookie.net/starwars/images/d/d9/SWHA002-contents.png/revision/latest/scale-to-width-down/800)
+
+Contents
+
+![Leader cards|185](https://static.wikia.nocookie.net/starwars/images/c/c6/SWHA002-LeaderCards.png/revision/latest/scale-to-width-down/800)
+
+Leader cards
 
 ## Appearances
 

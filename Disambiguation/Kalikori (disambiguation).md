@@ -1,8 +1,8 @@
 ---
 title: "Kalikori (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Kalikori_(disambiguation)"
-revision: 10381533
-archived: 2026-12-02
+revision: 15898688
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -17,6 +17,7 @@ tags:
 
 ## [[Star Wars Legends|Legends]]
 
+- **[[Kalikori - Legends|Kalikori]]**, [[Twi'lek - Legends|Twi'lek]] item
 - **[[Kalikori village]]** on [[Tython - Legends|Tython]]
 
 ---

@@ -1,11 +1,17 @@
 ---
 title: "Category:Japanese reference books"
+aliases:
+  - "Category:Japanese reference books"
+source: "https://starwars.fandom.com/wiki/Category:Japanese_reference_books"
+revision: 15772033
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon reference books]]"
+  - "[[Category - Japanese-language media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Japanese reference books
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

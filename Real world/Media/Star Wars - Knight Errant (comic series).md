@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Knight Errant (comic series)"
   - "Star Wars: Knight Errant"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knight_Errant_(comic_series)"
-revision: 15190245
-archived: 2026-12-03
+revision: 15893707
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Horse Comics comic miniseries]]"
   - "[[Category - Legends comic miniseries]]"
@@ -91,7 +91,7 @@ Prior to writing the second arc "Deluge," John Jackson Miller had intended the s
 [^Darkhorse-1-1]: [Star Wars: Knight Errant—Aflame #1 (Joe Quinones cover)](https://www.darkhorse.com/Comics/17-156/Star-Wars-Knight-Errant-Aflame-1-Joe-Quinones-cover) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102070413/https://www.darkhorse.com/Comics/17-156/Star-Wars-Knight-Errant-Aflame-1-Joe-Quinones-cover))
 [^SW-com-2-2]: [[The Knight Errant Gazetteer|Essential Atlas Extra: The Knight Errant Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter))
 [^DHmb-3]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [Star Wars Series Update Request](https://web.archive.org/web/20120725092830/http://boards.darkhorse.com/viewtopic.php?f=1&t=19481&p=260591#p260591) by [[Randy Stradley]] on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[June 18]], [[2012]])  ([original site](http://boards.darkhorse.com/viewtopic.php?f=1&t=19481&p=260591#p260591) is defunct)
-[^millerblog-4]: [Double duty: John Jackson Miller pens Star Wars: Knight Errant novel and comics series!](https://blog.farawaypress.com/2010/02/double-duty-john-jackson-miller-pens.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20100216120056/https://blog.farawaypress.com/2010/02/double-duty-john-jackson-miller-pens.html))
+[^millerblog-4]: [Double duty: John Jackson Miller pens Star Wars: Knight Errant novel and comics series!](https://blog.farawaypress.com/2010/02/double-duty-john-jackson-miller-pens.html) on [blog.farawaypress.com](https://blog.farawaypress.com) ([backup link](https://web.archive.org/web/20100216120056/https://blog.farawaypress.com/2010/02/double-duty-john-jackson-miller-pens.html))
 [^5]: [[John Jackson Miller]] ([@jjmfaraway](https://twitter.com/jjmfaraway)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jjmfaraway/status/1559971364781658113) on [[August 17]], [[2022]]): "Deluge was not what I originally proposed for the second Knight Errant story — 'Colossus' would have sent Kerra to help the Anx, a species of titans. We wound up going a different direction — but kept with the alphabetical order of story titles in Deluge." (**[backup link](https://web.archive.org/web/20240507044100/https://twitter.com/jjmfaraway/status/1559971364781658113)**)
 
 ## External links
@@ -109,4 +109,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Knight_Errant_(komiksy%29)
 
 - Related categories:
-- Star Wars: Knight Errant issues
+- [[Category - Star Wars - Knight Errant issues|Star Wars: Knight Errant issues]]

@@ -1,17 +1,27 @@
 ---
 title: "Category:Events during the Great Peace of the Republic"
+aliases:
+  - "Category:Events during the Great Peace of the Republic"
+source: "https://starwars.fandom.com/wiki/Category:Events_during_the_Great_Peace_of_the_Republic"
+revision: 15428500
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by era]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Events during the Great Peace of the Republic
+This category is for events that took place during the [[Great Peace of the Republic]] ([[1000 BBY - Legends|1000 BBY]]–[[22 BBY - Legends|22 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (40)
+## Pages in this category (44)
 
 - [[Alazhixazha]]
+- [[Category - Conflicts during the Great Peace of the Republic|Category:Conflicts during the Great Peace of the Republic]]
+- [[Category - Events during the Naboo Crisis|Category:Events during the Naboo Crisis]]
+- [[Category - Events during the Outbound Flight Project|Category:Events during the Outbound Flight Project]]
+- [[Category - Events during the Separatist Crisis|Category:Events during the Separatist Crisis]]
 - [[Colonization of Ohma-D'un - Legends|Colonization of Ohma-D'un/Legends]]
 - [[Corellian independence movement]]
 - [[Coronation of Queen Amidala - Legends|Coronation of Queen Amidala/Legends]]

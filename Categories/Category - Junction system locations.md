@@ -1,11 +1,19 @@
 ---
 title: "Category:Junction system locations"
+aliases:
+  - "Category:Junction system locations"
+source: "https://starwars.fandom.com/wiki/Category:Junction_system_locations"
+revision: 15114763
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations along the Hydian Way]]"
+  - "[[Category - Locations along the Junction-Tierell Loop]]"
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Thesme sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Junction system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

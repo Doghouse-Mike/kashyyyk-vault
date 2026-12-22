@@ -1,11 +1,16 @@
 ---
 title: "Category:Akin-Dower products"
+aliases:
+  - "Category:Akin-Dower products"
+source: "https://starwars.fandom.com/wiki/Category:Akin-Dower_products"
+revision: 10236876
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Akin-Dower products
+This category is for products from [[Akin-Dower]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

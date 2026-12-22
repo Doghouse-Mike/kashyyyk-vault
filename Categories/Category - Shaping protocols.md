@@ -1,11 +1,21 @@
 ---
 title: "Category:Shaping protocols"
+aliases:
+  - "Category:Shaping protocols"
+source: "https://starwars.fandom.com/wiki/Category:Shaping_protocols"
+revision: 13284811
+archived: 2026-12-22
+categories:
+  - "[[Category - Biotechnology]]"
+  - "[[Category - Yuuzhan Vong culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Yuuzhan Vong]] [[Shaping protocol|shaping protocols]]
 
-# Shaping protocols
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C5%9Eekillendirme_protokolleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Frank Miller"
 source: "https://starwars.fandom.com/wiki/Frank_Miller"
-revision: 15692729
-archived: 2026-12-02
+revision: 15901943
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book cover artists]]"
 kind: "People"
@@ -14,11 +14,14 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[January 27]], [[1950s#1957\|1957]][^John-Jackson-Miller-1] |
+> | Died | [[December 6]], [[2026]][^CNN-2] |
 > | **Career** | |
 > | Occupation | Artist |
 > | Official website | [frankmillerink.com](https://frankmillerink.com) |
 
-**Frank Miller** is a comic book creator who drew a cover of an issue in the [[Star Wars (1977)|*Marvel Star Wars*]] comic series.
+**Frank Miller** ([[January 27]], [[1950s#1957|1957]][^John-Jackson-Miller-1]—[[December 6]], [[2026]][^CNN-2]) was a comic book creator who drew several [[Star Wars comic books|comic book]] covers for *[[Star Wars]]* media throughout the years.
 
 ## Works
 
@@ -26,17 +29,19 @@ tags:
 
 | Year | Title | Format | Contribution(s) |
 | --- | --- | --- | --- |
-| [[1980]] | [[Star Wars (1977) 43\|*Star Wars* (1977) 43]] | Comic book | Interior pinup illustrator[^SW43-1] |
-| [[1981]] | [[Star Wars (1977) 47\|*Star Wars* (1977) 47]] | Comic book | Cover artist[^SW47-2] |
-| [[1982]] | [[Star Wars (1977) 66\|*Star Wars* (1977) 66]] | Comic book | Interior pinup illustrator[^SW66-3] |
-| [[2024]] | [[Darth Maul – Black, White & Red 1\|Darth Maul - Black, White, & Red 1]] | Comic book | Variant cover artist[^Maul-4] |
+| [[1980]] | [[Star Wars (1977) 43\|*Star Wars* (1977) 43]] | Comic book | Interior pinup illustrator[^SW43-3] |
+| [[1981]] | [[Star Wars (1977) 47\|*Star Wars* (1977) 47]] | Comic book | Cover artist[^SW47-4] |
+| [[1982]] | [[Star Wars (1977) 66\|*Star Wars* (1977) 66]] | Comic book | Interior pinup illustrator[^SW66-5] |
+| [[2024]] | [[Darth Maul – Black, White & Red 1\|*Darth Maul - Black, White, & Red* 1]] | Comic book | Variant cover artist[^Maul-6] |
 
 ## Notes and references
 
-[^SW43-1]: [[Star Wars (1977) 43|*Star Wars* (1977) 43]]
-[^SW47-2]: [[Star Wars (1977) 47|*Star Wars* (1977) 47]]
-[^SW66-3]: [[Star Wars (1977) 66|*Star Wars* (1977) 66]]
-[^Maul-4]: ![PenguinRandomHouseComicsRetail|64](https://static.wikia.nocookie.net/starwars/images/5/54/PenguinRandomHouseComicsRetail.png/revision/latest/scale-to-width-down/800) [STAR WARS: DARTH MAUL - BLACK, WHITE & RED #1 FRANK MILLER VIRGIN VARIANT](https://www.prhcomics.com/book/?isbn=75960620707700116) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [Comics Retail website](https://prhcomics.com) ([backup link](https://web.archive.org/web/20240315233805/https://www.prhcomics.com/book/?isbn=75960620707700116))
+[^John-Jackson-Miller-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^CNN-2]: [Frank Miller, comics visionary behind 'The Dark Knight Returns' and '300,' dies](https://edition.cnn.com/2026/12/08/entertainment/frank-miller-death-cec) by Radhika Marya on [CNN](https://en.wikipedia.org/wiki/CNN) ([[December 8]], [[2026]]) ([backup link](https://web.archive.org/web/20261209102847/https://edition.cnn.com/2026/12/08/entertainment/frank-miller-death-cec))
+[^SW43-3]: [[Star Wars (1977) 43|*Star Wars* (1977) 43]]
+[^SW47-4]: [[Star Wars (1977) 47|*Star Wars* (1977) 47]]
+[^SW66-5]: [[Star Wars (1977) 66|*Star Wars* (1977) 66]]
+[^Maul-6]: ![PenguinRandomHouseComicsRetail|64](https://static.wikia.nocookie.net/starwars/images/5/54/PenguinRandomHouseComicsRetail.png/revision/latest/scale-to-width-down/800) [STAR WARS: DARTH MAUL - BLACK, WHITE & RED #1 FRANK MILLER VIRGIN VARIANT](https://www.prhcomics.com/book/?isbn=75960620707700116) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [Comics Retail website](https://prhcomics.com) ([backup link](https://web.archive.org/web/20240315233805/https://www.prhcomics.com/book/?isbn=75960620707700116))
 
 ## External links
 

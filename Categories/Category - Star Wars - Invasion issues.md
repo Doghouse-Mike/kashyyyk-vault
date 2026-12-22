@@ -1,16 +1,29 @@
 ---
 title: "Category:Star Wars: Invasion issues"
+aliases:
+  - "Category:Star Wars: Invasion issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Invasion_issues"
+revision: 14240103
+archived: 2026-12-22
+categories:
+  - "[[Category - Dark Horse Comics comic book issues]]"
+  - "[[Category - Legends comic book issues]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+The *[[Star Wars - Invasion|Star Wars: Invasion]]* comic series.
 
-# Star Wars: Invasion issues
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%A8%E1%83%94%E1%83%AD%E1%83%A0%E1%83%90_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6)
+## Pages in this category (8)
 
+- [[Category - Star Wars - Invasion - Rescues issues|Category:Star Wars: Invasion: Rescues issues]]
+- [[Category - Star Wars - Invasion - Revelations issues|Category:Star Wars: Invasion: Revelations issues]]
 - [[Invasion 0]]
 - [[Invasion 1]]
 - [[Invasion 2]]

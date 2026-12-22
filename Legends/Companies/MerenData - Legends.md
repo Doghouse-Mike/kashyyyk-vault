@@ -4,8 +4,8 @@ aliases:
   - "MerenData/Legends"
   - "Merendata"
 source: "https://starwars.fandom.com/wiki/MerenData/Legends"
-revision: 15779213
-archived: 2026-12-02
+revision: 15890171
+archived: 2026-12-21
 categories:
   - "[[Category - Corporate Sector Authority contributing sponsors]]"
   - "[[Category - Droid manufacturers]]"
@@ -37,13 +37,13 @@ tags:
 > ―MerenData tagline
 >
 
-**MerenData** was a data security and espionage corporation. The firm was best known for its [[Espionage droid|espionage droids]] based on [[3PO-series protocol droid - Legends|3PO protocol droids]], but also for their network security and [[Slicer - Legends|slice]] investigation capabilities. It was one of the original non-voting [[Contributing sponsor|contributing sponsors]] of the [[Corporate Sector Authority - Legends|Corporate Sector Authority]].
+**MerenData** was a data security and espionage corporation. The firm was best known for its [[Espionage droid - Legends|espionage droids]] based on [[3PO-series protocol droid - Legends|3PO protocol droids]], but also for their network security and [[Slicer - Legends|slice]] investigation capabilities. It was one of the original non-voting [[Contributing sponsor|contributing sponsors]] of the [[Corporate Sector Authority - Legends|Corporate Sector Authority]].
 
 It initially supported the [[Galactic Empire - Legends|Galactic Empire]] and did not sell to the [[New Republic - Legends|New Republic]]. It eventually replaced the board members and opened ties to the New Republic and their markets.[^SGtD-3]
 
 ## History
 
-MerenData was founded some time before [[3956 BBY]], releasing the [[S6-series security - maintenance droid|S6-series security/maintenance droid]] and [[K-X12 probe droid]]. Both were extremely popular with not only the [[Darth Revan's Sith Empire|Sith Empire]], but the civilian market also. Around the same time [[Cybot Galactica - Legends|Cybot Galactica]] released its successful [[3PO-series protocol droid - Legends|3PO-series]], MerenData offered a conversion package, to turn a 3PO droid into an [[Espionage droid|espionage droid]].[^SGtD-3]
+MerenData was founded some time before [[3956 BBY]], releasing the [[S6-series security - maintenance droid|S6-series security/maintenance droid]] and [[K-X12 probe droid]]. Both were extremely popular with not only the [[Darth Revan's Sith Empire|Sith Empire]], but the civilian market also. Around the same time [[Cybot Galactica - Legends|Cybot Galactica]] released its successful [[3PO-series protocol droid - Legends|3PO-series]], MerenData offered a conversion package, to turn a 3PO droid into an [[Espionage droid - Legends|espionage droid]].[^SGtD-3]
 
 During the [[Separatist Crisis - Legends|Separatist Crisis]], MerenData undertook their own investigation of Pro-[[Confederacy of Independent Systems - Legends|Separatist]] [[Propaganda - Legends|propaganda]] appearing on the [[InterGalactic Banking Clan - Legends|IGBC's]] data server, by slicing into the system and purging it. Their findings concluded that the propaganda was inserted by well-backed slicers, disagreeing with the [[Senate Bureau of Intelligence - Legends|Senate Bureau of Intelligence]].[^Hnn-Datanet-Propaganda-the-Real-Deal--4]
 
@@ -89,4 +89,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/MerenData/Leyendas)
 
 - Related categories:
-- MerenData products
+- [[Category - MerenData products|MerenData products]]

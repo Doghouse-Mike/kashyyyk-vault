@@ -1,15 +1,26 @@
 ---
 title: "Category:Vespaara locations"
+aliases:
+  - "Category:Vespaara locations"
+source: "https://starwars.fandom.com/wiki/Category:Vespaara_locations"
+revision: 15136013
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Suolriep sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the planet [[Vespaara]].
 
-# Vespaara locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Vespaara)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (67)
+## Pages in this category (69)
 
 - [[Athlethe's spa]]
 - [[Back alley pawn shop]]
@@ -22,6 +33,8 @@ tags:
 - [[Blue Bantha (milk distributor)]]
 - [[Blue Bantha Milk Kiosk]]
 - [[Blue Bantha Refreshments]]
+- [[Category - Grand Arena battlefields|Category:Grand Arena battlefields]]
+- [[Category - Vespaara districts|Category:Vespaara districts]]
 - [[Chop shop]]
 - [[Chow room]]
 - [[Coruscant Travel Hub]]

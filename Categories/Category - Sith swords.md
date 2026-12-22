@@ -1,11 +1,18 @@
 ---
 title: "Category:Sith swords"
+aliases:
+  - "Category:Sith swords"
+source: "https://starwars.fandom.com/wiki/Category:Sith_swords"
+revision: 15644481
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith weapons]]"
+  - "[[Category - Swords]]"
+kind: "Weapons"
+weapon_class: "Melee"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith swords
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Operation Skyhook"
 source: "https://starwars.fandom.com/wiki/Operation_Skyhook"
-revision: 15805500
-archived: 2026-12-02
+revision: 15888299
+archived: 2026-12-21
 categories:
   - "[[Category - Campaigns in the Colonies]]"
   - "[[Category - Campaigns in the Core Worlds]]"
@@ -56,7 +56,7 @@ In [[2 BBY - Legends|2 BBY]], the rebel leaders [[Mon Mothma - Legends|Mon Mothm
 
 Rumors about the existence of a massive Imperial construction began with the rescue of the *[[Genue]]*; Rebel escapees from the [[Stars' End - Legends|Stars' End]] secret prison facility informed the Alliance about [[Wookiee - Legends|Wookiee]] slaves working for a secret project.[^X-wing-1] Meanwhile, [[R2-D2 - Legends|R2-D2's]] investigations of the Imperial computer networks led him to uncover evidence of an "Imperial superweapon", rumors confirmed through further inquiries among the galaxy's underworld.
 
-The Alliance [[Rescue of enslaved Wookiees|rescued]] Wookiee [[Slavery - Legends|slaves]] on their transfer on [[Toral (BFF-1 bulk freighter)|*Toral*]]. Examining the ship's documents, the Alliance learned of the existence of a convoy of weapons near [[Orron III]]. An [[Battle of Orron III|assault]] against that convoy resulted in the obtaining of Imperial [[Communications satellite|communications satellites]], which later transmitted the superweapon's schematics to the rebel outpost [[AX-235]], the rebel spies who manned it learned about the definite existence of the Death Star.[^X-wing-1]
+The Alliance [[Rescue of enslaved Wookiees|rescued]] Wookiee [[Slavery - Legends|slaves]] on their transfer on [[Toral (BFF-1 bulk freighter)|*Toral*]]. Examining the ship's documents, the Alliance learned of the existence of a convoy of weapons near [[Orron III]]. An [[Battle of Orron III|assault]] against that convoy resulted in the obtaining of Imperial [[Communications satellite|communications satellites]], which later transmitted the superweapon's schematics to the rebel outpost [[Ax-235]], the rebel spies who manned it learned about the definite existence of the Death Star.[^X-wing-1]
 
 About the same time, [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia Organa]] went on a mercy mission to deliver medical supplies and equipment to the [[Ralltiiri High Council]]. However, her real objective was supporting the Ralltiiri resistance movement with heavy weaponry and military-grade equipment to fight the Imperial occupation troops. She was permitted to land by the Imperial task force's [[Commodore - Legends|Commodore]], [[Tion (Lord) - Legends|Tion]]. There, Organa rescued a wounded rebel soldier, [[Basso]], who later revealed the existence of the [[Death Star - Legends|first Death Star]]. On Alderaan, Bail Organa told his foster daughter that Basso's story of a top secret Imperial weapons project supervised by Wilhuff Tarkin was confirmed to be truthful. Later, Tion visited [[Alderaan - Legends|Alderaan]] and met the Organas. Leia tricked him into revealing that the Death Star was a moon-sized battlestation equipped with a superlaser capable of destroying entire planets. [[Lord - Legends|Lord]] Tion gossiped that an Imperial convoy was transporting the Death Star plans from [[Governor - Legends|Governor]] Tarkin's headquarters to the Imperial vaults. After Leia accidentally revealed her knowledge about the Death Star battlestation, Tion realized that the Organas had connections to the Rebel Alliance, but he died before he was able to inform the Imperial authorities.[^SW-Radio-Drama-8]
 
@@ -173,4 +173,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Opera%C3%A7%C3%A3o_Skyhook)
 
 - Related categories:
-- Battles of Operation Skyhook
+- [[Category - Battles of Operation Skyhook|Battles of Operation Skyhook]]

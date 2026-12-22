@@ -1,11 +1,14 @@
 ---
 title: "Category:Cut content from Star Wars: Tiny Death Star"
+aliases:
+  - "Category:Cut content from Star Wars: Tiny Death Star"
+source: "https://starwars.fandom.com/wiki/Category:Cut_content_from_Star_Wars:_Tiny_Death_Star"
+revision: 14074051
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cut content from Star Wars: Tiny Death Star
+Cut content from *[[Star Wars - Tiny Death Star|Star Wars: Tiny Death Star]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

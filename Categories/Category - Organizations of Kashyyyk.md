@@ -1,20 +1,28 @@
 ---
 title: "Category:Organizations of Kashyyyk"
+aliases:
+  - "Category:Organizations of Kashyyyk"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Kashyyyk"
+revision: 14943941
+archived: 2026-12-22
+categories:
+  - "[[Category - Mid Rim organizations]]"
+  - "[[Category - Organizations by planet]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Kashyyyk
+This category is for organizations of [[Kashyyyk]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (30)
+## Pages in this category (31)
 
 - [[Appazanna Engineering Works]]
 - [[Appazanna Engineering Works - Legends|Appazanna Engineering Works/Legends]]
 - [[Army of the Wookiee Trade Guild]]
 - [[Canopy bandits]]
+- [[Category - Wookiee clans|Category:Wookiee clans]]
 - [[Civilian Protection Guild]]
 - [[Claatuvac Guild]]
 - [[Claatuvac Guild - Legends|Claatuvac Guild/Legends]]

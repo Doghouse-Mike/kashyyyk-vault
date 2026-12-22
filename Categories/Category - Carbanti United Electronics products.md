@@ -1,11 +1,16 @@
 ---
 title: "Category:Carbanti United Electronics products"
+aliases:
+  - "Category:Carbanti United Electronics products"
+source: "https://starwars.fandom.com/wiki/Category:Carbanti_United_Electronics_products"
+revision: 15397136
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Carbanti United Electronics products
+This category is for products from [[Carbanti United Electronics - Legends|Carbanti United Electronics]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

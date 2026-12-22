@@ -1,8 +1,8 @@
 ---
 title: "Jorak Uln"
 source: "https://starwars.fandom.com/wiki/Jorak_Uln"
-revision: 15773247
-archived: 2026-12-02
+revision: 15888895
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Korriban residents]]"
@@ -33,7 +33,7 @@ tags:
 > | Skin color | Pale[^KotOR-game-2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Sith - Legends\|Sith]][^KotOR-game-2]<br>• [[Brotherhood of the Sith]][^KotOR-CG-1]<br>• [[Exar Kun - Legends\|Exar Kun's]] [[Sith Empire (Exar Kun) - Legends\|Sith Empire]][^KotOR-CG-1]<br>• [[Darth - Legends\|Darth]] [[Revan - Legends\|Revan's]] and [[Darth Malak]]'s [[Darth Revan's Sith Empire\|Sith Empire]][^KotOR-CG-1] |
-> | Masters | Exar Kun ([[Sith Master - Legends\|Sith Master]])[^KotOR-CG-1] |
+> | Masters | [[Exar Kun - Legends\|Exar Kun]] ([[Sith Master - Legends\|Sith Master]])[^KotOR-CG-1] |
 > | Apprentices | [[Uthar Wynn]] ([[Sith apprentice - Legends\|Sith apprentice]])[^KotOR-game-2] |
 
 > "*You're a madman!*"\

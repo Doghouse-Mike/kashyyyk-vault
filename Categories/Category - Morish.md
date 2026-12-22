@@ -1,11 +1,17 @@
 ---
 title: "Category:Morish"
+aliases:
+  - "Category:Morish"
+source: "https://starwars.fandom.com/wiki/Category:Morish"
+revision: 7696610
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Morish
+This category is for [[Morish]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Aurora Adasca"
 source: "https://starwars.fandom.com/wiki/Aurora_Adasca"
-revision: 15634142
-archived: 2026-12-02
+revision: 15893575
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - House of Adasca]]"
@@ -61,7 +61,7 @@ In [[John Ostrander]]'s early outlines for *[[Star Wars - Vector|Star Wars: Vect
 [^TAL-3]: "[[The Admiral's List - Karath Home Safely|The Admiral's List: Karath Home Safely]]" — [[Knights of the Old Republic 22|*Knights of the Old Republic* 22]]
 [^DHCb-4]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KOTOR #48 -- The next to the next to the last](https://web.archive.org/web/20110510202215/http://www.darkhorse.com/Help/Boards/viewtopic.php?p=235827#235827) by [[John Jackson Miller]] on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[December 28]], [[2009]])  ([original site](http://www.darkhorse.com/Help/Boards/viewtopic.php?p=235827#235827) is defunct)
 [^Marvel-5]: [Star Wars: Knights of the Old Republic (2006) #19](https://www.marvel.com/comics/issue/54338/star_wars_knights_of_the_old_republic_2006_19) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20201021222336/https://www.marvel.com/comics/issue/54338/star_wars_knights_of_the_old_republic_2006_19))
-[^KOTOR-Countdown-6]: [KOTOR Countdown #4: The Lady Vanishes — or, The Mystery of Aurora](https://www.farawaypress.com/2010/02/15/kotor-countdown-4-lady-vanishes-or) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20220125013543/https://www.farawaypress.com/2010/02/15/kotor-countdown-4-lady-vanishes-or))
+[^KOTOR-Countdown-6]: [KOTOR Countdown #4: The Lady Vanishes — or, The Mystery of Aurora](https://www.farawaypress.com/2010/02/15/kotor-countdown-4-lady-vanishes-or) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20220125013543/https://www.farawaypress.com/2010/02/15/kotor-countdown-4-lady-vanishes-or))
 
 In other languages
 

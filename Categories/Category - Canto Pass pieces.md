@@ -1,11 +1,17 @@
 ---
 title: "Category:Canto Pass pieces"
+aliases:
+  - "Category:Canto Pass pieces"
+source: "https://starwars.fandom.com/wiki/Category:Canto_Pass_pieces"
+revision: 14845062
+archived: 2026-12-21
+categories:
+  - "[[Category - Board games]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Canto Pass pieces
+This category is for game pieces used in the [[Canto Pass]] game.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

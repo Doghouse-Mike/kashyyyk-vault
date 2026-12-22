@@ -1,8 +1,8 @@
 ---
 title: "Pleekwood"
 source: "https://starwars.fandom.com/wiki/Pleekwood"
-revision: 14020768
-archived: 2026-12-02
+revision: 15891087
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Tree barks and woods]]"
@@ -18,6 +18,7 @@ Pleekwood came from [[Pleek|pleek]] trees.
 
 - *[[Darth Maul - Shadow Hunter|Darth Maul: Shadow Hunter]]* (and [[Darth Maul - Shadow Hunter (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
 - [[Star Wars - The Clone Wars (novelization)|*Star Wars: The Clone Wars* novelization]] (and [[Star Wars - The Clone Wars (audiobook)|audiobook]])
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]*
 - *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*
 - *[[MedStar I - Battle Surgeons|MedStar I: Battle Surgeons]]*
 - [[Death Star (novel)|*Death Star*]]

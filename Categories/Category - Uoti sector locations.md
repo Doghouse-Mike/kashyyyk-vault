@@ -1,11 +1,18 @@
 ---
 title: "Category:Uoti sector locations"
+aliases:
+  - "Category:Uoti sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Uoti_sector_locations"
+revision: 14909872
+archived: 2026-12-22
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Uoti sector locations
+Locations in the [[Uoti sector - Legends|Uoti sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,25 @@
 ---
 title: "Category:Star Wars: Darth Vader (magazine) issues"
+aliases:
+  - "Category:Star Wars: Darth Vader (magazine) issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Darth_Vader_(magazine)_issues"
+revision: 15658577
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon reference magazine issues]]"
+  - "[[Category - De Agostini products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category contains issues of [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]].
 
-# Star Wars: Darth Vader (magazine) issues
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars:_Darth_Vader_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (116)
+## Pages in this category (120)
 
 - [[Star Wars - Darth Vader 1 (magazine)|Star Wars: Darth Vader 1 (magazine)]]
 - [[Star Wars - Darth Vader 10 (magazine)|Star Wars: Darth Vader 10 (magazine)]]
@@ -31,7 +41,11 @@ tags:
 - [[Star Wars - Darth Vader 114|Star Wars: Darth Vader 114]]
 - [[Star Wars - Darth Vader 115|Star Wars: Darth Vader 115]]
 - [[Star Wars - Darth Vader 116|Star Wars: Darth Vader 116]]
+- [[Star Wars - Darth Vader 117|Star Wars: Darth Vader 117]]
+- [[Star Wars - Darth Vader 118|Star Wars: Darth Vader 118]]
+- [[Star Wars - Darth Vader 119|Star Wars: Darth Vader 119]]
 - [[Star Wars - Darth Vader 12 (magazine)|Star Wars: Darth Vader 12 (magazine)]]
+- [[Star Wars - Darth Vader 120|Star Wars: Darth Vader 120]]
 - [[Star Wars - Darth Vader 13 (magazine)|Star Wars: Darth Vader 13 (magazine)]]
 - [[Star Wars - Darth Vader 14 (magazine)|Star Wars: Darth Vader 14 (magazine)]]
 - [[Star Wars - Darth Vader 15 (magazine)|Star Wars: Darth Vader 15 (magazine)]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:Vokoff-Strood products"
+aliases:
+  - "Category:Vokoff-Strood products"
+source: "https://starwars.fandom.com/wiki/Category:Vokoff-Strood_products"
+revision: 10595805
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vokoff-Strood products
+This category is for products from [[Vokoff-Strood - Legends|Vokoff-Strood]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Bathroom"
   - "Washroom"
 source: "https://starwars.fandom.com/wiki/Refresher"
-revision: 15818165
-archived: 2026-12-02
+revision: 15892741
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hygiene]]"
@@ -29,7 +29,7 @@ tags:
 
 [[Cassian Jeron Andor|Cassian Andor]] in the refresher on [[Niamos]].
 
-A **refresher**,[^BTA-1] also known as a **lavatory**,[^Voice-of-the-Empire-2] a **bathroom**,[^Poe-Dameron-17-3] a **restroom**,[^Dark-Disciple-4] a **privy**,[^Chapter-10-5] or, colloquially, a **fresher**,[^CL-6] was a room designed for personal hygiene. They could be found in numerous locations, such as [[Imperial Academy|Imperial academies]][^TSA-7] or [[Starship|starships]] such as the [[690 light freighter]]. Some restrooms contained [[Sonic shower|sonics]], which could be used in the absence of [[Water|water]].[^BTA-1] Certain refresher units were capable of turning the wastes into compost.[^CL-6] At the [[Resistance base]] on [[D'Qar]], there were rows of refreshers, each with a symbol of a drop of water on its door.[^Join-the-Resistance-8] According to [[Finn]], a former [[First Order]] [[First Order stormtrooper|stormtrooper]], there were 1,822 bathrooms on a First Order [[Star Destroyer]].[^Choose-Your-Destiny-9] [[Supreme Chancellor]] [[Darth Sidious|Sheev Palpatine's]] [[Emperor's office|office]] had a private refresher.[^CL-6]
+A **refresher**,[^BTA-1] also known as a **lavatory**,[^Voice-of-the-Empire-2] a **bathroom**,[^Poe-Dameron-17-3] a **restroom**,[^Dark-Disciple-4] a **privy**,[^Chapter-10-5] or, colloquially, a **fresher**,[^CL-6] was a room designed for personal hygiene. They could be found in numerous locations, such as [[Imperial Academy|Imperial academies]][^TSA-7] or [[Starship|starships]] such as the [[690 light freighter]]. Some restrooms contained [[Sonic shower|sonics]], which could be used in the absence of [[Water|water]].[^BTA-1] Certain refresher units were capable of turning the wastes into compost.[^CL-6] At the [[Resistance base]] on [[D'Qar]], there were rows of refreshers, each with a symbol of a drop of water on its door.[^Join-the-Resistance-8] According to [[Finn]], a former [[First Order]] [[First Order stormtrooper|stormtrooper]], there were 1,822 bathrooms on a First Order [[Star Destroyer]].[^Choose-Your-Destiny-9] [[Supreme Chancellor]] [[Darth Sidious|Sheev Palpatine's]] [[Emperor's office|office]] had a private refresher.[^CL-6] During night cycles, the location of the bathroom aboard the [[Galactic Republic|Republic]] [[Shuttle|shuttle]] *[[Chalice]]* could be indicated by glowing lights along the floor.[^IRRB-10]
 
 ## Appearances
 
@@ -72,6 +72,7 @@ A **refresher**,[^BTA-1] also known as a **lavatory**,[^Voice-of-the-Empire-2] a
 [^TSA-7]: *[[Servants of the Empire - The Secret Academy|Servants of the Empire: The Secret Academy]]*
 [^Join-the-Resistance-8]: *[[Join the Resistance]]*
 [^Choose-Your-Destiny-9]: *[[Choose Your Destiny - A Finn & Poe Adventure|Choose Your Destiny: A Finn & Poe Adventure]]*
+[^IRRB-10]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
 
 In other languages
 

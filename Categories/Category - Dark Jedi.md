@@ -1,15 +1,31 @@
 ---
 title: "Category:Dark Jedi"
+aliases:
+  - "Category:Dark Jedi"
+source: "https://starwars.fandom.com/wiki/Category:Dark_Jedi"
+revision: 14571805
+archived: 2026-12-21
+categories:
+  - "[[Category - Dark side adepts]]"
+  - "[[Category - Jedi culture]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jedi - Legends|Jedi]] who used the [[Dark side of the Force - Legends|dark side]] of [[The Force - Legends|the Force]].
 
-# Dark Jedi
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Dunkle_Jedi)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Jedi_Oscuros)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Jedi_Noirs)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%9C%E1%83%94%E1%83%9A%E1%83%98_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Mustat_jedit)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kara_Jedi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (111)
+## Pages in this category (113)
 
 - [[Alina Impeveri]]
 - [[Alora (Dark Jedi)]]
@@ -23,6 +39,8 @@ tags:
 - [[Broodica]]
 - [[Cahel Tse]]
 - [[Callef]]
+- [[Category - Dark Acolytes|Category:Dark Acolytes]]
+- [[Category - Seven Dark Jedi|Category:Seven Dark Jedi]]
 - [[Croym]]
 - [[Dargulli Dark Jedi]]
 - [[Dark Jedi faction (Doomed)]]

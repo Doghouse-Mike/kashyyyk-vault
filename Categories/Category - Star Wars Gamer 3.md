@@ -1,11 +1,20 @@
 ---
 title: "Category:Star Wars Gamer 3"
+aliases:
+  - "Category:Star Wars Gamer 3"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Gamer_3"
+revision: 14226999
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Gamer articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Articles and content from [[Star Wars Gamer 3|*Star Wars Gamer* 3]]
 
-# Star Wars Gamer 3
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Gamer_articles_3)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

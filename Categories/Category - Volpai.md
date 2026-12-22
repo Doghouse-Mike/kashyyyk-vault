@@ -1,11 +1,17 @@
 ---
 title: "Category:Volpai"
+aliases:
+  - "Category:Volpai"
+source: "https://starwars.fandom.com/wiki/Category:Volpai"
+revision: 12007394
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Volpai
+This category is for members of the [[Volpai - Legends|Volpai]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

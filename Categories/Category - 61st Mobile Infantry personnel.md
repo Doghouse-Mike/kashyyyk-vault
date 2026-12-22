@@ -1,11 +1,21 @@
 ---
 title: "Category:61st Mobile Infantry personnel"
+aliases:
+  - "Category:61st Mobile Infantry personnel"
+source: "https://starwars.fandom.com/wiki/Category:61st_Mobile_Infantry_personnel"
+revision: 12279604
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance Army personnel]]"
+  - "[[Category - New Republic Army personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[61st Mobile Infantry]].
 
-# 61st Mobile Infantry personnel
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:61._Mobil_Piyade_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

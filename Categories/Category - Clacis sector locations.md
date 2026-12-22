@@ -1,18 +1,27 @@
 ---
 title: "Category:Clacis sector locations"
+aliases:
+  - "Category:Clacis sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Clacis_sector_locations"
+revision: 14883127
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - New Territories locations]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Clacis sector locations
+Locations in the [[Clacis sector - Legends|Clacis sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (35)
+## Pages in this category (36)
 
 - [[Bisellia system]]
 - [[Bisellia system - Legends|Bisellia system/Legends]]
+- [[Category - Endoraan locations|Category:Endoraan locations]]
 - [[Cezith system]]
 - [[Cezith system - Legends|Cezith system/Legends]]
 - [[Dactruria system]]

@@ -4,8 +4,8 @@ aliases:
   - "Tof/Legends"
   - "Tofs"
 source: "https://starwars.fandom.com/wiki/Tof/Legends"
-revision: 15415016
-archived: 2026-12-03
+revision: 15894424
+archived: 2026-12-21
 categories:
   - "[[Category - Firefist sentient species]]"
   - "[[Category - Human and Near-Human species]]"
@@ -48,7 +48,7 @@ tags:
 > ―[[Hirog]]
 >
 
-The **Tof** (pronounced /[tɑf](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) were green-skinned [[Near-Human|near-humans]] from the [[Planet - Legends|planet]] [[Tof (planet)|Tof]], located in [[Firefist]], a dwarf [[Satellite - Legends|satellite]] [[Galaxy - Legends|galaxy]] orbiting the [[The galaxy - Legends|main galactic disc]], within the wider [[Unknown Regions - Legends|Unknown Regions]]. They were ruled by patriarchs who usually had military experience and were in control of their own interstellar empire known as the [[Tof Kingdom]].
+The **Tof** were green-skinned [[Near-Human|near-humans]] from the [[Planet - Legends|planet]] [[Tof (planet)|Tof]], located in [[Firefist]], a dwarf [[Satellite - Legends|satellite]] [[Galaxy - Legends|galaxy]] orbiting the [[The galaxy - Legends|main galactic disc]], within the wider [[Unknown Regions - Legends|Unknown Regions]]. They were ruled by patriarchs who usually had military experience and were in control of their own interstellar empire known as the [[Tof Kingdom]].
 
 ## Biology and appearance
 
@@ -143,5 +143,5 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Tofit)
 
 - Related categories:
-- Tof culture
-- Tofs
+- [[Category - Tof culture|Tof culture]]
+- [[Category - Tofs|Tofs]]

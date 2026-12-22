@@ -3,8 +3,8 @@ title: "Russo-ISC/Legends"
 aliases:
   - "Russo-ISC/Legends"
 source: "https://starwars.fandom.com/wiki/Russo-ISC/Legends"
-revision: 15806100
-archived: 2026-12-03
+revision: 15886603
+archived: 2026-12-21
 categories:
   - "[[Category - Droids of the Galactic Republic]]"
   - "[[Category - Droids of the Jedi Order]]"
@@ -48,7 +48,7 @@ tags:
 > | Plating color | Blue, silver and gold[^Sabotage-episode--3] |
 > | Equipment | Visor[^NoLive-Sabotage-Ep-Guide-4] |
 > | **Chronological and political information** | |
-> | Affiliation | • [[Jedi Order - Legends\|Jedi Order]][^Encyclopedia-1] |
+> | Affiliation | [[Jedi Order - Legends\|Jedi Order]][^Encyclopedia-1] |
 
 > "*I am Russo-ISC, crime scene analyzer for the Jedi. I will be working with you and your Padawan on this case. I was assigned by Master Windu.*"
 >
@@ -235,23 +235,21 @@ Russo-ISC first appeared in "[[Sabotage (episode)|Sabotage]],"[^Sabotage-episode
 
 - ["Sabotage" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130211004626/https://www.starwars.com/explore/the-clone-wars/ep517) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep517) is obsolete)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-
-   [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
-
-   [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
+- [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
+- [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
 - [[The Official Star Wars Fact File Part 42|*The Official Star Wars Fact File Part* 42]] 20 BBY 51-54: Jedi Temple bombing
 - [[The Official Star Wars Fact File Part 55|*The Official Star Wars Fact File Part* 55]] ANA 1-2: Jedi Temple analysis droids
 
 ## Notes and references
 
-[^Encyclopedia-1]:  [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
+[^Encyclopedia-1]: [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
 [^FF55-2]: [[The Official Star Wars Fact File Part 55|*The Official Star Wars Fact File Part* 55]] ANA 1-2: Jedi Temple analysis droids
 [^Sabotage-episode--3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sabotage (episode)|Sabotage]]"
 [^NoLive-Sabotage-Ep-Guide-4]: ["Sabotage" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130211004626/https://www.starwars.com/explore/the-clone-wars/ep517) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep517) is obsolete)
-[^Coruscant-SWE-5]:  [Coruscant](https://web.archive.org/web/20140115053134/http://starwars.com/explore/encyclopedia/locations/coruscant) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/coruscant) is defunct)
+[^Coruscant-SWE-5]: [Coruscant](https://web.archive.org/web/20140115053134/http://starwars.com/explore/encyclopedia/locations/coruscant) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/coruscant) is defunct)
 [^Fact-File-42-6]: [[The Official Star Wars Fact File Part 42|*The Official Star Wars Fact File Part* 42]] 20 BBY 51-54: Jedi Temple bombing
 [^TCW-Ep-Guide-7]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-[^DatabankCin-8]:  [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
+[^DatabankCin-8]: [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
 [^Grand-Master-9]: *[[The Essential Reader's Companion]]* dates the main plot of *[[Yoda - Dark Rendezvous|Yoda: Dark Rendezvous]]* to [[19 BBY - Legends|19 BBY]]. In a *Yoda: Dark Rendezvous* flashback, [[Yoda - Legends|Yoda]] was referred to as the [[Grand Master - Legends|Grand Master]] of the [[Jedi Order - Legends|Jedi Order]], as he spoke with a young [[Dooku - Legends|Dooku]], sixty-three [[Standard year - Legends|years]] prior to the novel's main plot, which equates to [[82 BBY - Legends|82 BBY]]. As *[[The Official Star Wars Fact File Part 42]]* dates the events of "[[Sabotage (episode)|Sabotage]]" to [[20 BBY - Legends|20 BBY]], in between those two [['ABY-BBY' dating system - Legends|years]], Yoda was therefore the Grand Master of the Jedi Order during the events of "Sabotage".
 [^The-Jedi-Who-Knew-Too-Much-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Jedi Who Knew Too Much]]"
 [^The-Wrong-Jedi-11]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Wrong Jedi]]"

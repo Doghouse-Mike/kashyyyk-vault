@@ -3,8 +3,8 @@ title: "Mission to Al'doleem"
 aliases:
   - "Mission to the river moon of Al'doleem"
 source: "https://starwars.fandom.com/wiki/Mission_to_Al'doleem"
-revision: 15816587
-archived: 2026-12-02
+revision: 15902722
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Al'doleem]]"
@@ -35,7 +35,7 @@ Vader had come to the [[Moon|moon]] in pursuit of the [[Jedi]] [[Kirak Infil'a]]
 
 As Vader [[Lightsaber duel|dueled]] Infil'a, three members of the [[Am'balaar City police]] attempted to stop them, as they were fighting on vital [[City|city]] infrastructure, but the [[Sith Lord]] attempted to [[Telekinesis|throw]] them off. While Infil'a was able to save them, Vader used [[The Force|the Force]] to destroy other infrastructure, which would flood the city. Infil'a was horrified and tried to stop the [[Water|water]], but Vader took advantage of his distraction to steal the [[Vader's lightsaber|Jedi's lightsaber]] and lift him off the ground. As the Jedi was [[Force choke|Force choked]], he was forced to watch as the flood began. Vader then [[Death|killed]] Infil'a and let the Jedi's body fall into the flood.[^Dark-Lord-4-1]
 
-After taking the crystal, [[Darth Vader's droid|Vader's droid]] brought their [[Vader's starship|starship]] to [[Mustafar]], and, once inside a [[Sith cave]], he began to bleed it. After rejecting a vision where he returned to the [[Light side of the Force|light side of the Force]], Vader corrupted the crystal, bending it to his will[^Dark-Lord-5-6]
+After taking the crystal, [[Darth Vader's droid|Vader's droid]] brought their [[Vader's starship|starship]] to [[Mustafar]], and, once inside a [[Sith cave]], he began to bleed it. After rejecting a vision where he returned to the [[Light side of the Force|light side of the Force]], Vader corrupted the crystal, bending it to his will.[^Dark-Lord-5-6]
 
 ## Behind the scenes
 
@@ -77,7 +77,7 @@ The mission to Al'doleem first appeared in [[Darth Vader (2017) 3|*Darth Vader: 
 [^Timelines-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Dark-Lord-5-6]: [[Darth Vader (2017) 5|*Darth Vader* (2017) 5]]
 
-| Great Jedi Purge · Galactic timeline · Previous: · Clone Wars · Concurrent: · Campaigns of Saw Gerrera's Partisans · · · Early rebellion against the Galactic Empire · · · Galactic Civil War · · · Ryloth Insurgency · Next: · Battles of the Great Jedi Purge · 19 BBY · Coruscant (I) · · · Mygeeto · · · Tribunal · · · Zeffo (I) · · · Albedo Brave · · · Felucia · · · Kashyyyk · · · Cato Neimoidia · · · Kaller (I) · · · Frong · · · Coruscant (II) · · · Coruscant (III) · · · Mountain fortress · · · Caleb Dume · ( · Coruscant (IV) · · · Kaller (I) · ) · Mustafar (I) · · · Coruscant (V) · · · Al'doleem · · · Coruscant (VI) · 18 BBY · Mon Cala (I) · · · Mon Cala (II) · · Caleb Dume · ( · Kaller (II) · ) · · · Raada · 14 BBY · Eeth Koth · · · Secret mission to rebuild the Jedi Order · ( · Bracca · · · Bogano (I) · · · Zeffo (II) · · · Kashyyyk · · · Zeffo (III) · · · Dathomir · · · Ilum · · · Bogano (II) · · · Nur (I) · ) · 9 BBY · Garel · · · Tatooine · · · Obi-Wan Kenobi · ( · Daiyu · · · Mapuzo · · · Nur (IIa) · · · Jabiim (a) · · · barren moon · ) · · · Hidden Path · ( · Nur (IIb) · · · Jabiim (b) · ) · · · Stinger Mantis crew's crusade against the Empire · ( · Coruscant (VII) · · · Jedha (I) · · · Koboh · · · Jedha (II) · · · Nova Garon · ) · 5 BBY · Stygeon Prime · · · Vyndal · 4 BBY · PM-1203 · · · Lothal (I) · · · Mustafar (II) · · · Lothal (II) · · · Republic medical station · 3 BBY · Takobo · · · Bilzen · · · Oosalon · · · Malachor · Unknown date · Farm village · · · Firrhana · Murkhana · · · Regis Kor · Related topics and articles · Order 66 · · · Jedi · · · Sith · · · Galactic Empire · · · Inquisitorius · · · Hidden Path | | |
+| Great Jedi Purge · Galactic timeline · Previous: · Clone Wars · Concurrent: · Campaigns of Saw Gerrera's Partisans · · · Early rebellion against the Galactic Empire · · · Galactic Civil War · · · Ryloth Insurgency · Next: · Battles of the Great Jedi Purge · 19 BBY · Coruscant (I) · · · Mygeeto · · · Tribunal · · · Zeffo (I) · · · Albedo Brave · · · Felucia · · · Kashyyyk · · · Cato Neimoidia · · · Kaller (I) · · · Frong · · · Coruscant (II) · · · Coruscant (III) · · · Mountain fortress · · · Caleb Dume · ( · Coruscant (IV) · · · Kaller (I) · ) · Mustafar (I) · · · Coruscant (V) · · · Al'doleem · · · Coruscant (VI) · 18 BBY · Mon Cala (I) · · · Mon Cala (II) · · Caleb Dume · ( · Kaller (II) · ) · · · Raada · 14 BBY · Eeth Koth · · · Secret mission to rebuild the Jedi Order · ( · Bracca · · · Bogano (I) · · · Zeffo (II) · · · Kashyyyk · · · Zeffo (III) · · · Dathomir · · · Ilum · · · Bogano (II) · · · Nur (I) · ) · 9 BBY · Garel · · · Tatooine · · · Obi-Wan Kenobi · ( · Daiyu · · · Mapuzo · · · Nur (IIa) · · · Jabiim (a) · · · barren moon · ) · · · Hidden Path · ( · Nur (IIb) · · · Jabiim (b) · ) · · · Stinger Mantis crew's crusade against the Empire · ( · Coruscant (VII) · · · Jedha (I) · · · Koboh · · · Jedha (II) · · · Nova Garon · ) · 5 BBY · Stygeon Prime · · · Vyndal · 4 BBY · PM-1203 · · · Lothal (I) · · · Mustafar (II) · · · Lothal (II) · · · Republic medical station · 3 BBY · Takobo · · · Bilzen · · · Oosalon · · · Malachor · Unknown date · Farm village · · · Firrhana · Kashyyyk (Appo) · · · Murkhana · · · Regis Kor · Related topics and articles · Order 66 · · · Jedi · · · Sith · · · Galactic Empire · · · Inquisitorius · · · Hidden Path | | |
 | --- | --- | --- |
 |  | \[Source\] |  |
 

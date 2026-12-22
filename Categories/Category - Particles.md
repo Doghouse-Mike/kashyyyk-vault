@@ -1,11 +1,16 @@
 ---
 title: "Category:Particles"
+aliases:
+  - "Category:Particles"
+source: "https://starwars.fandom.com/wiki/Category:Particles"
+revision: 11506507
+archived: 2026-12-22
+categories:
+  - "[[Category - Physics]]"
+kind: "Science & Nature"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Particles
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

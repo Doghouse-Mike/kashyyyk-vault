@@ -12,8 +12,8 @@ aliases:
   - "Star Wars Episode III: Revenge of the Sith: The Video Game"
   - "Ultimate Revenge of the Sith"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith_(video_game)"
-revision: 15815802
-archived: 2026-12-03
+revision: 15900890
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Clone Wars multimedia project]]"
@@ -155,7 +155,7 @@ Most differences are about character deaths. Because the game was released prior
 - When Darth Vader was defeated on Mustafar, Obi-Wan picked up his lightsaber and left without saying anything. The scene in which Vader is burned alive is also omitted to avoid an M rating from the [ESRB](https://en.wikipedia.org/wiki/Entertainment_Software_Rating_Board).
 - In the bonus level when Vader confronts Obi-Wan on the [[Death Star - Legends|Death Star]], Vader is able to cast [[Force lightning - Legends|Force lightning]]. That was not possible because of Vader's mechanical arms. Anakin, in the game, can also use Force lightning as soon as he turned to the dark side, but in the film, he didn't learn that power at all. There are also [[TIE - IN interceptor - Legends|TIE Interceptors]] in the background. However, that variant of [[TIE series - Legends|TIE fighter]] did not yet exist.
 
-![Anakin is nearly overpowered by an army of Droidekas on the Invisible Hand|250](https://static.wikia.nocookie.net/starwars/images/1/14/Star_Wars_Revenge_of_the_Sith_videogame_Droidekas_on_Grevious_Separatist_Ship_against_Anakin.jpg/revision/latest/scale-to-width-down/800)
+![Anakin is nearly overpowered by an army of Droidekas on the Invisible Hand|250](https://static.wikia.nocookie.net/starwars/images/f/f1/AnakinDroidekas-ROTSGame.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Anakin is nearly overpowered by an army of Droidekas on the Invisible Hand

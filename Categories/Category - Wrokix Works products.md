@@ -1,11 +1,16 @@
 ---
 title: "Category:Wrokix Works products"
+aliases:
+  - "Category:Wrokix Works products"
+source: "https://starwars.fandom.com/wiki/Category:Wrokix_Works_products"
+revision: 10237878
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wrokix Works products
+This category is for products from [[Wrokix Works]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

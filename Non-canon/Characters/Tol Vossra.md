@@ -1,8 +1,8 @@
 ---
 title: "Tol Vossra"
 source: "https://starwars.fandom.com/wiki/Tol_Vossra"
-revision: 15517856
-archived: 2026-12-03
+revision: 15886422
+archived: 2026-12-21
 categories:
   - "[[Category - Castaways]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -33,7 +33,7 @@ tags:
 > ―Tol Vossra
 >
 
-**Tol Vossra** was a [[Kel Dor]] who worked closely with [[Lanur Jad]] on [[The Island|the Island]].[^Castaway-1]
+**Tol Vossra** was a tall [[Kel Dor]] who worked closely with [[Lanur Jad]] on [[The Island|the Island]].[^Castaway-1]
 
 ## Appearances
 

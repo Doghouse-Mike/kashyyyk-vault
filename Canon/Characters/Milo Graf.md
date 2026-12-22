@@ -1,8 +1,8 @@
 ---
 title: "Milo Graf"
 source: "https://starwars.fandom.com/wiki/Milo_Graf"
-revision: 15641582
-archived: 2026-12-02
+revision: 15899326
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Graf family members]]"
@@ -128,7 +128,7 @@ Milo Graf was created for *[[Star Wars - Adventures in Wild Space|Star Wars: Adv
 
 ## Notes and references
 
-[^Date-note-1]: *[[Adventures in Wild Space - The Escape|Adventures in Wild Space: The Escape]]* is set a "[[Standard year|year]] or so" after the end of the [[Clone Wars]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates as [[19 BBY]]; thus, it can be deduced that the story takes place around [[18 BBY]]. It can also be deduced that Milo Graf was born circa [[27 BBY]], since *Adventures in Wild Space: The Escape* establishes that he was nine years old during that [[Time|time]].
+[^Date-note-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Adventures in Wild Space - The Escape|Adventures in Wild Space: The Escape]]* to [[18 BBY]]. Since *Adventures in Wild Space: The Escape* establishes that Milo Graf was nine [[Standard year|years]] old during that [[Time|time]], Milo Graf must have been [[Reproduction|born]] around [[27 BBY]].
 [^Escape-2]: *[[Adventures in Wild Space - The Escape|Adventures in Wild Space: The Escape]]*
 [^Galactic-Atlas-3]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^Insider-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 163|*Star Wars Insider* 163]]

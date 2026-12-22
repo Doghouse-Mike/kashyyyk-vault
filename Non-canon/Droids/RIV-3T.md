@@ -1,8 +1,8 @@
 ---
 title: "RIV-3T"
 source: "https://starwars.fandom.com/wiki/RIV-3T"
-revision: 15686965
-archived: 2026-12-02
+revision: 15901684
+archived: 2026-12-21
 categories:
   - "[[Category - General labor droid models]]"
   - "[[Category - Junk droids]]"
@@ -15,6 +15,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] RIV-3T
+> ![RIV-3T-DroidTycoon|250](https://static.wikia.nocookie.net/starwars/images/4/4f/RIV-3T-DroidTycoon.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |

@@ -3,8 +3,8 @@ title: "Subspace tight-beam transmission core"
 aliases:
   - "Subspace transmission core"
 source: "https://starwars.fandom.com/wiki/Subspace_tight-beam_transmission_core"
-revision: 14996545
-archived: 2026-12-03
+revision: 15890262
+archived: 2026-12-21
 categories:
   - "[[Category - Droid parts]]"
   - "[[Category - Legends articles]]"
@@ -14,7 +14,7 @@ kind: "Technology"
 tags:
   - fandom/starwars
 ---
-**Subspace tight-beam transmission cores** were integral components of an [[Espionage droid|espionage droid]]'s secondary programming. The core was used to relay information collected by the [[Droid - Legends|droid]] to its handler, using a relatively secure tight beam transmission that was normally undetectable unless caught by a [[Dedicated energy receptor - Legends|dedicated energy receptor]]. [[MerenData - Legends|MerenData]] produced the [[45-T InfoCore]].
+**Subspace tight-beam transmission cores** were integral components of an [[Espionage droid - Legends|espionage droid's]] secondary programming. The core was used to relay information collected by the [[Droid - Legends|droid]] to its handler, using a relatively secure tight beam transmission that was normally undetectable unless caught by a [[Dedicated energy receptor - Legends|dedicated energy receptor]]. [[MerenData - Legends|MerenData]] produced the [[45-T InfoCore]].
 
 ## Sources
 

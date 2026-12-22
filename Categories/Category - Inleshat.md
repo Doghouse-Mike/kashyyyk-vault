@@ -1,11 +1,15 @@
 ---
 title: "Category:Inleshat"
+aliases:
+  - "Category:Inleshat"
+source: "https://starwars.fandom.com/wiki/Category:Inleshat"
+revision: 3957623
+archived: 2026-12-22
+categories:
+  - "[[Category - Iskalonians]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Inleshat
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

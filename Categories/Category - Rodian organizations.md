@@ -1,11 +1,18 @@
 ---
 title: "Category:Rodian organizations"
+aliases:
+  - "Category:Rodian organizations"
+source: "https://starwars.fandom.com/wiki/Category:Rodian_organizations"
+revision: 6167309
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by species]]"
+  - "[[Category - Rodian culture]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rodian organizations
+This category is for organizations associated with the [[Rodian - Legends|Rodian]] [[Species - Legends|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

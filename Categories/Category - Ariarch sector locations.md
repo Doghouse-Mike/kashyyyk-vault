@@ -1,11 +1,19 @@
 ---
 title: "Category:Ariarch sector locations"
+aliases:
+  - "Category:Ariarch sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Ariarch_sector_locations"
+revision: 14895713
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - New Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ariarch sector locations
+Locations in the [[Ariarch sector - Legends|Ariarch sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

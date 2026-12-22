@@ -1,11 +1,18 @@
 ---
 title: "Category:Research vessels"
+aliases:
+  - "Category:Research vessels"
+source: "https://starwars.fandom.com/wiki/Category:Research_vessels"
+revision: 15750822
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships by type]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Research vessels
+This category is for [[Research vessel|research vessels]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

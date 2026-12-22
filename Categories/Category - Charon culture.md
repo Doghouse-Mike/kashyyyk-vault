@@ -1,19 +1,27 @@
 ---
 title: "Category:Charon culture"
+aliases:
+  - "Category:Charon culture"
+source: "https://starwars.fandom.com/wiki/Category:Charon_culture"
+revision: 12352193
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Charon culture
+This category is for elements of [[Charon - Legends|Charon]] culture.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (30)
+## Pages in this category (33)
 
 - [[Altar of death]]
 - [[Battle of Stronghold]]
 - [[Bioscientist]]
+- [[Category - Charon|Category:Charon]]
+- [[Category - Charon constructs|Category:Charon constructs]]
+- [[Category - Charon organizations|Category:Charon organizations]]
 - [[Chamber of armor]]
 - [[Chamber of nutrients]]
 - [[Chamber of sleep]]

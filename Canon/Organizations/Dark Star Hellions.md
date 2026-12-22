@@ -1,8 +1,8 @@
 ---
 title: "Dark Star Hellions"
 source: "https://starwars.fandom.com/wiki/Dark_Star_Hellions"
-revision: 15343460
-archived: 2026-12-02
+revision: 15899764
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Swoop gangs]]"
@@ -34,4 +34,5 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Dunkelsternteufel)
 - [français](https://starwars.fandom.com/fr/wiki/Mutins_de_l%27Astre_Noir)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%80%E3%83%BC%E3%82%AF%E3%83%BB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%83%98%E3%83%AA%E3%82%AA%E3%83%B3%E3%82%BA)
 - [polski](https://www.ossus.pl/biblioteka/Diab%C5%82y_Mrocznej_Gwiazdy)

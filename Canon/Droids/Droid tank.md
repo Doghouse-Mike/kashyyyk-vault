@@ -1,8 +1,8 @@
 ---
 title: "Droid tank"
 source: "https://starwars.fandom.com/wiki/Droid_tank"
-revision: 15811881
-archived: 2026-12-02
+revision: 15906279
+archived: 2026-12-21
 categories:
   - "[[Category - Battle droid models]]"
   - "[[Category - Canon articles]]"
@@ -30,6 +30,9 @@ A **droid tank** was a type of automated [[Tank|tank]] that were [[Droid|droids]
 ### Non-canon appearances
 
 - *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Crab Invaders!]]" — [[LEGO Star Wars 144|*LEGO Star Wars* 144]]
 
 ## Sources
 
@@ -55,4 +58,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E3%83%BB%E3%82%BF%E3%83%B3%E3%82%AF)
 
 - Related categories:
-- Droid tank models
+- [[Category - Droid tank models|Droid tank models]]

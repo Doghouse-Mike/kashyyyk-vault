@@ -1,8 +1,8 @@
 ---
 title: "Ki-Adi-Mundi's squad"
 source: "https://starwars.fandom.com/wiki/Ki-Adi-Mundi's_squad"
-revision: 15712365
-archived: 2026-12-02
+revision: 15897600
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Grand Army of the Republic squads]]"
@@ -102,7 +102,8 @@ In the comic book [[Kanan 2|*Kanan* 2]], while being faced with Order 66 on the 
 - *[[Ultimate Star Wars, New Edition]]*
 - *[[Star Wars - The Secrets of the Jedi|Star Wars: The Secrets of the Jedi]]* (Indirect mention only)
 - "[[Mace Windu and Other Users of the Force]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Twilight of the Republic]]* Card: [Execute Order 66: Plan](https://starwarsunlimited.com/cards?cid=4569767827)  ([backup link](https://megalodon.jp/2026-0919-1241-28/https://starwarsunlimited.com:443/cards?cid=4569767827))
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Twilight of the Republic]]* Card: [Execute Order 66: Plan](https://starwarsunlimited.com/cards?cid=4569767827)  (content now obsolete; [backup link](https://megalodon.jp/2026-0919-1241-28/https://starwarsunlimited.com:443/cards?cid=4569767827))
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 - [Clone Commander Bacara](https://www.starwars.com/databank/clone-commander-bacara) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170621144237/https://www.starwars.com/databank/clone-commander-bacara)) (Picture only)
 - [Clone Trooper Armor](https://www.starwars.com/databank/clone-trooper-armor) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910165634/https://www.starwars.com/databank/clone-trooper-armor)) (Picture only)
 - [Ki-Adi-Mundi](https://www.starwars.com/databank/ki-adi-mundi) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200221151522/https://www.starwars.com/databank/ki-adi-mundi)) (Indirect mention only)

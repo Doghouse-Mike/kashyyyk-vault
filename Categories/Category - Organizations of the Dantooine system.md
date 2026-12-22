@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of the Dantooine system"
+aliases:
+  - "Category:Organizations of the Dantooine system"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_the_Dantooine_system"
+revision: 14933401
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by star system]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of the Dantooine system
+This category is for organizations of the [[Dantooine system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

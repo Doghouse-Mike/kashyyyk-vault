@@ -1,11 +1,20 @@
 ---
 title: "Category:Sith overseers"
+aliases:
+  - "Category:Sith overseers"
+source: "https://starwars.fandom.com/wiki/Category:Sith_overseers"
+revision: 13960313
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith of the resurgent Sith Empire]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Sith overseers
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Surveillants)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Nadzorcy_Sith%C3%B3w)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

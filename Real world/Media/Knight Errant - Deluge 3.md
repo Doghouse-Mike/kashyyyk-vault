@@ -4,8 +4,8 @@ aliases:
   - "Knight Errant: Deluge 3"
   - "Star Wars: Knight Errant: Deluge 3"
 source: "https://starwars.fandom.com/wiki/Knight_Errant:_Deluge_3"
-revision: 14895581
-archived: 2026-12-02
+revision: 15893713
+archived: 2026-12-21
 categories:
   - "[[Category - 2011 releases]]"
   - "[[Category - Legends media]]"
@@ -123,7 +123,7 @@ Miscellanea
 
 [^Dark-Horse-1]: [Star Wars: Knight Errant—Deluge #3](https://www.darkhorse.com/Comics/17-782/Star-Wars-Knight-Errant-Deluge-3) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102070442/https://www.darkhorse.com/Comics/17-782/Star-Wars-Knight-Errant-Deluge-3))
 [^Dark-Horse-Blog-2011-2]: [2011: The Year of Star Wars](https://web.archive.org/web/20160411004417/https://www.darkhorse.com/Blog/321/2011-year-star-wars) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com)  ([original link](https://www.darkhorse.com/Blog/321/2011-year-star-wars) is obsolete)
-[^Miller-Blog-3]: [Double duty: John Jackson Miller pens Star Wars: Knight Errant novel and comics series!](https://blog.farawaypress.com/2010/02/double-duty-john-jackson-miller-pens.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20100216120056/https://blog.farawaypress.com/2010/02/double-duty-john-jackson-miller-pens.html))
+[^Miller-Blog-3]: [Double duty: John Jackson Miller pens Star Wars: Knight Errant novel and comics series!](https://blog.farawaypress.com/2010/02/double-duty-john-jackson-miller-pens.html) on [blog.farawaypress.com](https://blog.farawaypress.com) ([backup link](https://web.archive.org/web/20100216120056/https://blog.farawaypress.com/2010/02/double-duty-john-jackson-miller-pens.html))
 
 ## External links
 

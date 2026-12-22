@@ -1,11 +1,17 @@
 ---
 title: "Category:Concubines"
+aliases:
+  - "Category:Concubines"
+source: "https://starwars.fandom.com/wiki/Category:Concubines"
+revision: 15744444
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Concubines
+This category is for [[Concubine - Legends|concubines]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

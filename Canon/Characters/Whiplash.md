@@ -4,8 +4,8 @@ aliases:
   - "1174"
   - "Whiplash (Clone Youth Brigade)"
 source: "https://starwars.fandom.com/wiki/Whiplash"
-revision: 15880032
-archived: 2026-12-03
+revision: 15904224
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone Youth Brigade members]]"

@@ -1,11 +1,23 @@
 ---
 title: "Category:Hutt Space hyperlanes"
+aliases:
+  - "Category:Hutt Space hyperlanes"
+source: "https://starwars.fandom.com/wiki/Category:Hutt_Space_hyperlanes"
+revision: 14924893
+archived: 2026-12-21
+categories:
+  - "[[Category - Hutt Space locations]]"
+  - "[[Category - Hyperlanes by region]]"
+  - "[[Category - The Slice hyperlanes]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Hyperspace route|hyperlanes]] located in [[Hutt Space]].
 
-# Hutt Space hyperlanes
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hutt_Uzay%C4%B1_hiperyollar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

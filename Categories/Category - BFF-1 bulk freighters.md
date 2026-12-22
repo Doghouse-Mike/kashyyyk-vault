@@ -1,15 +1,29 @@
 ---
 title: "Category:BFF-1 bulk freighters"
+aliases:
+  - "Category:BFF-1 bulk freighters"
+source: "https://starwars.fandom.com/wiki/Category:BFF-1_bulk_freighters"
+revision: 11960541
+archived: 2026-12-21
+categories:
+  - "[[Category - Aratech Repulsor Company products]]"
+  - "[[Category - Bulk freighters]]"
+  - "[[Category - Damorian Manufacturing Corporation products]]"
+  - "[[Category - Phylon Freight products]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[BFF-1 bulk freighter - Legends|BFF-1 bulk freighters]].
 
-# BFF-1 bulk freighters
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:BFF-1-Klasse_Massenfrachter)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (113)
+## Pages in this category (114)
 
 - [[Anterab]]
 - [[Aratech (freighter group)]]
@@ -29,6 +43,7 @@ tags:
 - [[Bofar]]
 - [[Buffalo]]
 - [[Cargo-Go]]
+- [[Category - Onece group ships|Category:Onece group ships]]
 - [[Century 1]]
 - [[Century 2]]
 - [[Century 3]]

@@ -1,11 +1,21 @@
 ---
 title: "Category:Sarkhai"
+aliases:
+  - "Category:Sarkhai"
+source: "https://starwars.fandom.com/wiki/Category:Sarkhai"
+revision: 15401492
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sarkhai (species) - Legends|Sarkhai]] individuals.
 
-# Sarkhai
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Sarkhai)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

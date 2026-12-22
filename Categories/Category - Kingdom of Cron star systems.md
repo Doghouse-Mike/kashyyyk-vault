@@ -1,11 +1,18 @@
 ---
 title: "Category:Kingdom of Cron star systems"
+aliases:
+  - "Category:Kingdom of Cron star systems"
+source: "https://starwars.fandom.com/wiki/Category:Kingdom_of_Cron_star_systems"
+revision: 14759813
+archived: 2026-12-22
+categories:
+  - "[[Category - Kingdom of Cron astronomical objects]]"
+  - "[[Category - Star systems by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kingdom of Cron star systems
+This category is for [[Star system - Legends|star systems]] affiliated with the [[Kingdom of Cron]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

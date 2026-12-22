@@ -1,18 +1,35 @@
 ---
 title: "Jarlio"
 source: "https://starwars.fandom.com/wiki/Jarlio"
-revision: 13926757
-archived: 2026-12-02
+revision: 15891399
+archived: 2026-12-21
 categories:
-  - "[[Category - Humans]]"
+  - "[[Category - Confederacy of Independent Systems individuals]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Males]]"
+homeworld:
+  - "[[JanFathal]]"
 continuity: "Legends"
 kind: "Characters"
 tags:
   - fandom/starwars
 ---
-**Jarlio** was a [[Gender - Legends|male]] [[Human - Legends|Human]] citizen of [[Athar]] who lived on the [[Planet - Legends|planet]] [[JanFathal]] during the [[Clone Wars - Legends|Clone Wars]]. In [[22 BBY - Legends|22 BBY]],[^ERC-1] he participated, along with the local rebels and the support of [[Confederacy of Independent Systems - Legends|CIS]], in an uprising against the Republic-aligned [[Regent - Legends|Regent]].
+> [!infobox|character] Jarlio
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[JanFathal]][^NP-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^NP-1] |
+
+> "*It's not over yet. Jarlio says there's heavy fighting around the guard barracks. Who'd have thought they had the stomach for that?*"
+>
+> ―Merish Hath
+>
+
+**Jarlio** was a citizen of [[Athar]] who lived on the [[Planet - Legends|planet]] [[JanFathal]] during the [[Clone Wars - Legends|Clone Wars]].[^NP-1] In [[22 BBY - Legends|22 BBY]],[^ERC-2] he participated, along with the local rebels and the support of [[Confederacy of Independent Systems - Legends|CIS]], in an [[Battle of JanFathal|uprising]] against the Republic-aligned [[Regent - Legends|Regent]].[^NP-1]
 
 ## Appearances
 
@@ -20,7 +37,8 @@ tags:
 
 ## Notes and references
 
-[^ERC-1]: *[[The Essential Reader's Companion]]*
+[^NP-1]: *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]*
+[^ERC-2]: *[[The Essential Reader's Companion]]*
 
 In other languages
 

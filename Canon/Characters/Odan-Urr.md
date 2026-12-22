@@ -3,13 +3,13 @@ title: "Odan-Urr"
 aliases:
   - "Master Odan-Urr"
 source: "https://starwars.fandom.com/wiki/Odan-Urr"
-revision: 15622717
-archived: 2026-12-02
+revision: 15906331
+archived: 2026-12-21
 categories:
   - "[[Category - Authors]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified species]]"
-  - "[[Category - Jedi Masters of the Jedi Order]]"
+  - "[[Category - Jedi Masters during the Old Republic-era]]"
   - "[[Category - Males]]"
   - "[[Category - Ossus residents]]"
 counterpart: "[[Odan-Urr - Legends]]"
@@ -29,7 +29,7 @@ tags:
 > | Affiliation(s) | [[Jedi Order]][^TROS-VD-2] |
 > | Masters | [[Ooroo]] (in the Qel-Droma Epics)[^Nexus-of-Power-1] |
 
-**Odan-Urr** was a [[Jedi Master]] who served the [[Jedi Order]]. Odan-Urr was one of several [[Jedi]] who annotated the [[Sacred Jedi texts|sacred Jedi texts]], artifacts dating to [[Millennium|millennia]] before the [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]].
+**Odan-Urr** was a [[Jedi Master]] who served the [[Jedi Order]] during the [[Age of the Old Republic|Old Republic-era]]. He was one of several [[Jedi]] who annotated the [[Sacred Jedi texts|sacred Jedi texts]], artifacts dating to [[Millennium|millennia]] before the [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]].
 
 A prominent figure in the legendary [[Qel-Droma Epics]], Odan-Urr supposedly trained on the [[Planet|planet]] [[Ossus]] under Jedi Master [[Ooroo]], fighting alongside [[Empress]] [[Teta]] in the [[Unification Wars (Koros)|Unification Wars]]. According to the epics, Odan-Urr was responsible for the construction of both the [[Great Jedi Library]] and the [[Knossa Branch Library]] on Ossus, cataloguing and studying ancient artifacts.
 

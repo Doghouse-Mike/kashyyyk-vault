@@ -1,8 +1,8 @@
 ---
 title: "Foreman"
 source: "https://starwars.fandom.com/wiki/Foreman"
-revision: 15708969
-archived: 2026-12-02
+revision: 15905732
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems titles]]"
@@ -26,15 +26,30 @@ tags:
 > | **Organizational information** | |
 > | Government | [[Confederacy of Independent Systems]][^AOTC-1] |
 > | Organization | • [[Mining Guild]][^Crawler-Commandeers-2]<br>• [[Moonglow Polychemical]][^A-New-Dawn-3]<br>• [[Techno Union]][^Emir-Wat-Tambor-4] |
-> | Duties | Lead [[Engineer\|engineer]][^Emir-Wat-Tambor-4] |
+> | Duties | • Head of a group of workers[^Crawler-Commandeers-2]<br>• Lead [[Engineer\|engineer]][^Emir-Wat-Tambor-4] and organization leader (Techno Union)[^VisualEncyc-5] |
+
+> "*I will be* Foreman*, as my grandfather was. My people know their place. I will provide…and they will rejoice.*"
+>
+> ―Jul Tambor
+>
+
+**Foreman** was the title used for several difference purposes across [[The galaxy|the galaxy]]. For example, it was used to indicate the leader of a group of workers in civilian work. Meanwhile, the [[Techno Union]] indicated its leader via the title of foreman.
+
+## Description
+
+In civilian work, such as in [[Mining|mining]] operations, a foreman was a leader amongst a group of workers.[^A-New-Dawn-3] In the [[Techno Union]], the title of foreman indicated the individual who served as the organization's lead [[Engineer|engineer]].[^Emir-Wat-Tambor-4] The lead engineer, further, served as the Techno Union's leader.[^TechnoUnion-7] As such, the title of "Foreman" indicated who led the Techno Union.[^VisualEncyc-5] In [[Skakoan]] culture, the Techno Union's foreman was also a figure of great importance and leadership. The Skakoan [[Jul Tambor]] described the foreman as someone who would provide for the Skakoan people while, in turn, the foreman would be celebrated by the Skakoans.[^Vader-32-6]
+
+## History
 
 > "*I told them the foreman would be no match for a Jedi.*"\
 > "*Foreman? Let's hope you're right!*"
 >
-> ―Cikatro Vizago and Kanan Jarrus
+> ―Cikatro Vizago and Kanan Jarrus on Proach
 >
 
-**Foreman** was the title held by the lead [[Engineer|engineer]] of the [[Techno Union]]. [[Wat Tambor]] was the foreman of the Techno Union during the final [[Standard year|years]] of the [[Galactic Republic]] until his [[Death|death]][^Emir-Wat-Tambor-4] and the conglomerate's nationalization by the new [[Galactic Empire]] at the end of the [[Clone Wars]].[^Confederacy-of-Independent-Systems-5] [[Okadiah Garson]] was the foreman of a [[Moonglow Polychemical]] [[Mining|mining]] team.[^A-New-Dawn-3] [[Proach]] was a foreman for the [[Mining Guild]].[^Crawler-Commandeers-2] [[Darrus Rantarovo]] was a foreman on the [[Big Settlement hydro farm]].[^Cobalt-Squadron-6]
+[[Wat Tambor]] was the foreman of the Techno Union during the final [[Standard year|years]] of the [[Galactic Republic]] until his [[Death|death]][^Emir-Wat-Tambor-4] and the conglomerate's nationalization by the new [[Galactic Empire]] at the end of the [[Clone Wars]].[^Confederacy-of-Independent-Systems-8] [[Okadiah Garson]] was the foreman of a [[Moonglow Polychemical]] [[Mining|mining]] team.[^A-New-Dawn-3] [[Proach]] was a foreman for the [[Mining Guild]].[^Crawler-Commandeers-2]
+
+Jul Tambor longed to become foreman like his grandfather Wat.[^Vader-32-6] [[Darrus Rantarovo]] was a foreman on the [[Big Settlement hydro farm]].[^Cobalt-Squadron-9]
 
 ## Appearances
 
@@ -55,6 +70,7 @@ tags:
 - *[[Rise of the Separatists]]*
 - ["A Distant Echo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/a-distant-echo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200302163103/https://www.starwars.com/series/clone-wars/a-distant-echo-episode-guide))
 - *[[Star Wars - The Secrets of the Sith|Star Wars: The Secrets of the Sith]]* (Picture only)
+- *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 - [Wat Tambor](https://www.starwars.com/databank/wat-tambor) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170603221250/https://www.starwars.com/databank/wat-tambor))
 
 ## Notes and references
@@ -63,8 +79,11 @@ tags:
 [^Crawler-Commandeers-2]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Crawler Commandeers]]"
 [^A-New-Dawn-3]: [[A New Dawn (novel)|*A New Dawn*]]
 [^Emir-Wat-Tambor-4]: [Wat Tambor](https://www.starwars.com/databank/wat-tambor) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170603221250/https://www.starwars.com/databank/wat-tambor))
-[^Confederacy-of-Independent-Systems-5]: [Confederacy of Independent Systems](https://www.starwars.com/databank/confederacy-of-independent-systems) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201220231055/https://www.starwars.com/databank/confederacy-of-independent-systems))
-[^Cobalt-Squadron-6]: *[[The Last Jedi - Cobalt Squadron|The Last Jedi: Cobalt Squadron]]*
+[^VisualEncyc-5]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
+[^Vader-32-6]: [[Darth Vader (2020) 32|*Darth Vader* (2020) 32]]
+[^TechnoUnion-7]: [Techno Union](https://www.starwars.com/databank/techno-union) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200513133039/https://www.starwars.com/databank/techno-union))
+[^Confederacy-of-Independent-Systems-8]: [Confederacy of Independent Systems](https://www.starwars.com/databank/confederacy-of-independent-systems) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201220231055/https://www.starwars.com/databank/confederacy-of-independent-systems))
+[^Cobalt-Squadron-9]: *[[The Last Jedi - Cobalt Squadron|The Last Jedi: Cobalt Squadron]]*
 
 ## External links
 
@@ -77,4 +96,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Ustaba%C5%9F%C4%B1)
 
 - Related categories:
-- Foremans
+- [[Category - Foremans|Foremans]]

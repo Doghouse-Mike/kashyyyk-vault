@@ -3,8 +3,8 @@ title: "Na'daz"
 aliases:
   - "Master Na'daz"
 source: "https://starwars.fandom.com/wiki/Na'daz"
-revision: 15453986
-archived: 2026-12-02
+revision: 15889264
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Lords of the Sith of the New Sith Wars]]"
   - "[[Category - Legends articles]]"
@@ -27,7 +27,7 @@ tags:
 > | Gender | [[Gender - Legends\|Male]][^PoD-1] |
 > | Pronouns | He/him |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Sith Order (disambiguation)\|Sith Order]][^PoD-1] |
+> | Affiliation(s) | [[Brotherhood of Darkness - Legends\|Brotherhood of Darkness]][^PoD-1] |
 > | Apprentices | [[Kas'im]][^PoD-1] |
 
 > "*My Master was a great Sith Lord. He was particularly adept in the arts of lightsaber combat—a skill he passed on to me.*"

@@ -1,8 +1,8 @@
 ---
 title: "Serroco Colonial"
 source: "https://starwars.fandom.com/wiki/Serroco_Colonial"
-revision: 15532377
-archived: 2026-12-03
+revision: 15893620
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Ralltiir Corps units]]"
@@ -37,4 +37,4 @@ The Serroco Colonial was mentioned in the *[[Knights of the Old Republic Campaig
 [^KOTOR-guide-1]: *[[Knights of the Old Republic Campaign Guide]]*
 [^Atlas-2]: *[[The Essential Atlas]]*
 [^CSWE-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 140 ("Serroco")
-[^Miller-Campaign-4]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
+[^Miller-Campaign-4]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))

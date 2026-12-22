@@ -1,8 +1,8 @@
 ---
 title: "Skeck Draggle"
 source: "https://starwars.fandom.com/wiki/Skeck_Draggle"
-revision: 15110917
-archived: 2026-12-03
+revision: 15905996
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unidentified species]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -26,7 +26,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | *[[Drunk Dancer]]*[^Rise-2] |
 
-**Skeck Draggle** was the first mate of the *[[Drunk Dancer]]*. He belonged to the same six-fingered, lanky, severe-faced [[Humanoid - Legends|humanoid]] [[Species - Legends|species]] as [[Archyr Beil]]. The *[[Drunk Dancer]]*'s crew, which included captain [[Jula Shryne]], former [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne]], security-chief [[Archyr Beil]] and himself, were contacted by [[Cash Garrulan]] to smuggle former [[Senator - Legends|senator]] [[Fang Zar - Legends|Fang Zar]] of [[Alderaan - Legends|Alderaan]], to his homeplanet [[Sern Prime - Legends|Sern Prime]].[^Rise-2]
+**Skeck Draggle** was the first mate of the *[[Drunk Dancer]]*. He belonged to the same six-fingered, lanky, severe-faced [[Humanoid - Legends|humanoid]] [[Species - Legends|species]] as [[Archyr Beil]]. The *[[Drunk Dancer]]*'s crew, which included captain [[Jula Shryne]], former [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne - Legends|Roan Shryne]], security-chief [[Archyr Beil]] and himself, were contacted by [[Cash Garrulan]] to smuggle former [[Senator - Legends|senator]] [[Fang Zar - Legends|Fang Zar]] of [[Alderaan - Legends|Alderaan]], to his homeplanet [[Sern Prime - Legends|Sern Prime]].[^Rise-2]
 
 ## Appearances
 

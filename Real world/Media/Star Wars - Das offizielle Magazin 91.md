@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 91"
 aliases:
   - "Star Wars - The Official Magazine 91"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_91"
-revision: 14833482
-archived: 2026-12-03
+revision: 15890504
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -44,3 +44,7 @@ Newsstand cover
 ## Notes and references
 
 [^Date-1]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 91](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-91-ydoswm00318) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230203033933/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-91-ydoswm00318))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_91)

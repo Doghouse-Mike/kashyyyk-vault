@@ -1,8 +1,8 @@
 ---
 title: "Unidentified human woman"
 source: "https://starwars.fandom.com/wiki/Unidentified_human_woman"
-revision: 15392820
-archived: 2026-12-03
+revision: 15888398
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -17,7 +17,7 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Human]][^FACPOV-1][^FACPOV-1] |
+> | Species | [[Human]][^FACPOV-1] |
 > | Gender | [[Gender\|Female]][^FACPOV-1] |
 > | Pronouns | She/her[^FACPOV-1] |
 

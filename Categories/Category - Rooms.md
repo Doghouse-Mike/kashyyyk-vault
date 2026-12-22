@@ -1,17 +1,28 @@
 ---
 title: "Category:Rooms"
+aliases:
+  - "Category:Rooms"
+source: "https://starwars.fandom.com/wiki/Category:Rooms"
+revision: 12660360
+archived: 2026-12-22
+categories:
+  - "[[Category - Structures]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Rooms inside various buildings or ships.
 
-# Rooms
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Salas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9D%E1%83%97%E1%83%90%E1%83%AE%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Odalar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (162)
+## Pages in this category (168)
 
-- [[Accommodation Blocks]]
 - [[Anywhere Room]]
 - [[Apartment 4G]]
 - [[Artifact chamber]]
@@ -23,6 +34,12 @@ tags:
 - [[Bolo Tanga room]]
 - [[Bungalow 17]]
 - [[Catastrophic Mess]]
+- [[Category - Aldera Royal Palace locations|Category:Aldera Royal Palace locations]]
+- [[Category - Coruscant rooms|Category:Coruscant rooms]]
+- [[Category - Living quarters|Category:Living quarters]]
+- [[Category - Offices|Category:Offices]]
+- [[Category - Prison cells|Category:Prison cells]]
+- [[Category - Starship rooms|Category:Starship rooms]]
 - [[Ceremony Room]]
 - [[Chalmun's office]]
 - [[Chamber of Dark Justice]]
@@ -112,6 +129,7 @@ tags:
 - [[Obroa-skai's Stratosphere Room]]
 - [[Obsidian Room]]
 - [[Palace Dragon Room]]
+- [[Personal quarters of Qordis]]
 - [[Pijali palace treasury]]
 - [[Prime Chamber]]
 - [[Qrephs' residence]]

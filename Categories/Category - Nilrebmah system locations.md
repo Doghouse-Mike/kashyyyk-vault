@@ -1,11 +1,18 @@
 ---
 title: "Category:Nilrebmah system locations"
+aliases:
+  - "Category:Nilrebmah system locations"
+source: "https://starwars.fandom.com/wiki/Category:Nilrebmah_system_locations"
+revision: 14851544
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nilrebmah system locations
+Locations in the [[Nilrebmah system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

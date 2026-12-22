@@ -3,8 +3,8 @@ title: "April 30"
 aliases:
   - "Apr 30"
 source: "https://starwars.fandom.com/wiki/April_30"
-revision: 15552552
-archived: 2026-12-02
+revision: 15896017
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -14,6 +14,7 @@ tags:
 **April 30** is the 120th day of the year (121st in leap years), with 245 days remaining, as the last day in April.
 
 - [[1910s#1916|1916]] – [[Phil Brown]] is born.[^Phil-Brown-1]
+- [[1940s#1948|1948]] – [[Perry King]] is born.[^Perry-King-2]
 - [[1980]] – [[Star Wars Weekly 114|*Star Wars Weekly* 114]] published.
 - [[1996]] – [[Heir to the Empire 6|*Heir to the Empire* 6]] published.
 - [[1998]] – [[Star Wars Insider 37|*Star Wars Insider* 37]] published.
@@ -46,6 +47,7 @@ tags:
 ## Notes and references
 
 [^Phil-Brown-1]: *[[This Week! in Star Wars]]* [New Cassian Andor Series Cast Announced, Brand New Star Wars Day Merchandise, and More!](https://www.youtube.com/watch?v=ze6IdByPoIE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200609043206/https://www.youtube.com/watch?v=ze6IdByPoIE))
+[^Perry-King-2]: [Perry King](https://classes.stellaadler.com/profiles/perry-king/) on [Stella Adler Studio of Acting](https://en.wikipedia.org/wiki/Stella_Adler_Studio_of_Acting) ([backup link](https://web.archive.org/web/20250208101723/https://classes.stellaadler.com/profiles/perry-king/))
 
 ## External links
 

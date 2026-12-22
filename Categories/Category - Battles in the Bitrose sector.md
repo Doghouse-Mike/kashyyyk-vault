@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Bitrose sector"
+aliases:
+  - "Category:Battles in the Bitrose sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Bitrose_sector"
+revision: 15432767
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Outer Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Bitrose sector
+Battles in the [[Bitrose sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

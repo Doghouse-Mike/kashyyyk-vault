@@ -1,15 +1,27 @@
 ---
 title: "Category:Deceased actors"
+aliases:
+  - "Category:Deceased actors"
+source: "https://starwars.fandom.com/wiki/Category:Deceased_actors"
+revision: 10238997
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars actors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category contains articles of actors in *[[Star Wars]]* who are deceased.
 
-# Deceased actors
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Actores_fallecidos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%93%E1%83%90%E1%83%AA%E1%83%95%E1%83%9A%E1%83%98%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A1%E1%83%90%E1%83%AE%E1%83%98%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Merhum_oyuncular)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (168)
+## Pages in this category (169)
 
 - [[Alan Bennett]]
 - [[Alan Fernandez]]
@@ -106,6 +118,7 @@ tags:
 - [[Kenny Baker]]
 - [[Khan Bonfils]]
 - [[Kirby Morrow]]
+- [[Lance Henriksen]]
 - [[Larry Drake]]
 - [[Larry Keith]]
 - [[Larry Ward]]

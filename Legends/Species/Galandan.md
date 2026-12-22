@@ -1,8 +1,8 @@
 ---
 title: "Galandan"
 source: "https://starwars.fandom.com/wiki/Galandan"
-revision: 14990554
-archived: 2026-12-02
+revision: 15901312
+archived: 2026-12-21
 categories:
   - "[[Category - Core Worlds sentient species]]"
   - "[[Category - Human and Near-Human species]]"
@@ -26,10 +26,6 @@ tags:
 
 The **Galandans** were [[Near-Human|Near-Humans]] from [[Galand]]. A number of them emigrated to [[Rishi - Legends|Rishi]].
 
-## Appearances
-
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
-
 ## Sources
 
 - *[[The Essential Guide to Planets and Moons]]*
@@ -41,4 +37,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Galandan)
 
 - Related categories:
-- Galandans
+- [[Category - Galandans|Galandans]]

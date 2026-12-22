@@ -1,8 +1,8 @@
 ---
 title: "Bounty Hunter Hang Out"
 source: "https://starwars.fandom.com/wiki/Bounty_Hunter_Hang_Out"
-revision: 15704696
-archived: 2026-12-02
+revision: 15900982
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mos Eisley locations]]"
@@ -27,7 +27,7 @@ The **Bounty Hunter Hang Out** was a building in the city [[Mos Eisley]] on the 
 
 ## History
 
-During the [[Clone Wars]], the building was used as a base for [[Krayt's Claw|Boba Fett's syndicate]]. The [[Bounty hunter|bounty hunters]] that frequented the building was [[C-21 Highsinger]], [[Latts Razzi]], [[Embo]], [[Bossk'wassak'Cradossk|Bossk]], [[Dengar]] and [[Oked]]. Before heading to a [[Safe cargo objective|job]] on [[Quarzite]] they lost Oked in a [[Chalmun's Spaceport Cantina|bar]] mishap. Embo would not join their mission so Bossk and Razzi brought [[Asajj Ventress|Oked's killer]] who had agreed to fill in the position on the job. She said she had no name and was at first irritated at the young leadership of Fett but soon set out to Quarzite with them.[^Bounty-1]
+During the [[Clone Wars]], the building was used as a base for [[Krayt's Claw|Boba Fett's syndicate]]. The [[Bounty hunter|bounty hunters]] that frequented the building was [[C-21 Highsinger]], [[Latts Razzi]], [[Embo]], [[Bossk'wassak'Cradossk|Bossk]], [[Dengar]] and [[Oked]]. Before heading to a [[Job on Quarzite|job]] on [[Quarzite]] they lost Oked in a [[Chalmun's Spaceport Cantina|bar]] mishap. Embo would not join their mission so Bossk and Razzi brought [[Asajj Ventress|Oked's killer]] who had agreed to fill in the position on the job. She said she had no name and was at first irritated at the young leadership of Fett but soon set out to Quarzite with them.[^Bounty-1]
 
 ## Behind the scenes
 

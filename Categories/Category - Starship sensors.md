@@ -1,15 +1,26 @@
 ---
 title: "Category:Starship sensors"
+aliases:
+  - "Category:Starship sensors"
+source: "https://starwars.fandom.com/wiki/Category:Starship_sensors"
+revision: 15103720
+archived: 2026-12-22
+categories:
+  - "[[Category - Sensors by scale]]"
+  - "[[Category - Starship components by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sensor - Legends|sensors]] installed aboard [[Starship - Legends|starships]].
 
-# Starship sensors
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%9C%E1%83%A1%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (43)
+## Pages in this category (45)
 
 - [[Active sensor pulse generator]]
 - [[ANy-20 active sensor transceiver]]
@@ -18,6 +29,8 @@ tags:
 - [[Aural sensor - Legends|Aural sensor/Legends]]
 - [[Black box (2)|Black box]]
 - [[Black box - Legends|Black box/Legends]]
+- [[Category - Starfighter sensors|Category:Starfighter sensors]]
+- [[Category - Starship sensor arrays|Category:Starship sensor arrays]]
 - [[Com-scan (2)|Com-scan]]
 - [[Crystal gravfield trap]]
 - [[Dedicated energy receptor]]

@@ -5,8 +5,8 @@ aliases:
   - "Molecular climbing spike"
   - "Molecular climbing spikes"
 source: "https://starwars.fandom.com/wiki/Climbing_spikes/Legends"
-revision: 15750437
-archived: 2026-12-02
+revision: 15904996
+archived: 2026-12-21
 categories:
   - "[[Category - Climbing equipment]]"
   - "[[Category - Legends articles]]"
@@ -46,7 +46,7 @@ Climbing spikes were first identified in the article "Introducing: Boba Fett" wh
 
 ## Appearances
 
-- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]* (as boot spikes)
 - [[Operation - Elrood (book)|*Operation: Elrood*]]
 - [[Star Wars - Episode VI Return of the Jedi (junior novelization)|*Star Wars*: Episode VI *Return of the Jedi* junior novelization]]
 - *[[Boba Fett - Murder Most Foul|Boba Fett: Murder Most Foul]]*

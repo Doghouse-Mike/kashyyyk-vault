@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars: Imperial Assault Villain Packs"
+aliases:
+  - "Category:Star Wars: Imperial Assault Villain Packs"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Imperial_Assault_Villain_Packs"
+revision: 14268436
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars - Imperial Assault expansions]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Imperial Assault Villain Packs
+*[[Star Wars - Imperial Assault|Star Wars: Imperial Assault]]* Villain Packs
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

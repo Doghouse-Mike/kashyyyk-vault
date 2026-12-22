@@ -1,11 +1,16 @@
 ---
 title: "Category:Confederacy of Independent Systems starfighter wings"
+aliases:
+  - "Category:Confederacy of Independent Systems starfighter wings"
+source: "https://starwars.fandom.com/wiki/Category:Confederacy_of_Independent_Systems_starfighter_wings"
+revision: 13127535
+archived: 2026-12-21
+categories:
+  - "[[Category - Confederacy of Independent Systems navy units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Confederacy of Independent Systems starfighter wings
+This category is for [[Fighter wing|fighter wings]] of the [[Confederacy of Independent Systems]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

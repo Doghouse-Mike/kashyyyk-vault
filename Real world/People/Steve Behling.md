@@ -1,8 +1,8 @@
 ---
 title: "Steve Behling"
 source: "https://starwars.fandom.com/wiki/Steve_Behling"
-revision: 15883716
-archived: 2026-12-03
+revision: 15889908
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Young Reader authors]]"

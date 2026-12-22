@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Syni IV"
+aliases:
+  - "Category:Battles of Syni IV"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Syni_IV"
+revision: 11701311
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in Wild Space]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Syni IV
+Battles, missions, conflicts, etc. on or around [[Syni IV - Legends|Syni IV]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

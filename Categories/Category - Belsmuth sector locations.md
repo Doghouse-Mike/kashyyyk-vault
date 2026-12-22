@@ -1,15 +1,22 @@
 ---
 title: "Category:Belsmuth sector locations"
+aliases:
+  - "Category:Belsmuth sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Belsmuth_sector_locations"
+revision: 14865963
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Belsmuth sector locations
+Locations in the [[Belsmuth sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (65)
+## Pages in this category (68)
 
 - [[Alba system]]
 - [[Alba system - Legends|Alba system/Legends]]
@@ -25,6 +32,9 @@ tags:
 - [[Botajef system]]
 - [[Botajef system - Legends|Botajef system/Legends]]
 - [[Botajef - Legends|Botajef/Legends]]
+- [[Category - Botajef locations|Category:Botajef locations]]
+- [[Category - Galator III locations|Category:Galator III locations]]
+- [[Category - Katraasii Spaceport locations|Category:Katraasii Spaceport locations]]
 - [[Crombach Nebula]]
 - [[Crombach Nebula - Legends|Crombach Nebula/Legends]]
 - [[Dermos]]

@@ -4,8 +4,8 @@ aliases:
   - "Surveillance tagger/Legends"
   - "Sensor tag"
 source: "https://starwars.fandom.com/wiki/Surveillance_tagger/Legends"
-revision: 14996976
-archived: 2026-12-03
+revision: 15888214
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sensor tags]]"
@@ -40,6 +40,12 @@ A variety of models were available on the open market, including [[Rhinsome Trac
 
 - [[Cracken's Rebel Field Guide (sourcebook)|*Cracken's Rebel Field Guide*]] (as tracking device)
 - *[[The Essential Guide to Weapons and Technology]]* (as sensor tag)
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]] (as sensor tag)
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]] (as sensor tag)
 - *[[Galaxy of Intrigue]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

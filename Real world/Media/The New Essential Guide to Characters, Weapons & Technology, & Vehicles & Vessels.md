@@ -3,13 +3,12 @@ title: "The New Essential Guide to Characters, Weapons & Technology, & Vehicles 
 aliases:
   - "The New Essential Guide to Characters, Weapons and Technology, and Vehicles and Vessels"
 source: "https://starwars.fandom.com/wiki/The_New_Essential_Guide_to_Characters,_Weapons_&_Technology,_&_Vehicles_&_Vessels"
-revision: 15879343
-archived: 2026-12-03
+revision: 15893649
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Book reprints of earlier material]]"
   - "[[Category - Legends media]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
 kind: "Media"
 tags:
   - fandom/starwars

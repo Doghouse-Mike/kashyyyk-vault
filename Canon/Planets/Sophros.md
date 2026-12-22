@@ -3,8 +3,8 @@ title: "Sophros"
 aliases:
   - "Planet X"
 source: "https://starwars.fandom.com/wiki/Sophros"
-revision: 15819805
-archived: 2026-12-02
+revision: 15896348
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Planets in Wild Space]]"
@@ -139,3 +139,7 @@ Planet X was created for the *[[Star Wars - The High Republic|Star Wars: The Hig
 [^Temptation-10]: *[[The High Republic - Temptation of the Force|The High Republic: Temptation of the Force]]*
 [^Date-2-11]: The events of the flashback featuring Planet X in [[The High Republic - Eye of the Storm 2|*The High Republic: Eye of the Storm* 2]] take place between the [[Battle of Grizal]] and the [[Destruction of Starlight Beacon]], which are dated to [[231 BBY]] and [[230 BBY]] by *[[Star Wars - Timelines|Star Wars: Timelines]]*.
 [^Eye-1-12]: [[The High Republic - Eye of the Storm 1|*The High Republic: Eye of the Storm* 1]]
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%9D%E1%83%A4%E1%83%A0%E1%83%9D%E1%83%A1%E1%83%98)

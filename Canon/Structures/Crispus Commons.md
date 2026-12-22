@@ -1,8 +1,8 @@
 ---
 title: "Crispus Commons"
 source: "https://starwars.fandom.com/wiki/Crispus_Commons"
-revision: 15811282
-archived: 2026-12-02
+revision: 15893748
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire locations]]"
@@ -78,11 +78,11 @@ Crispus Commons appeared in [[A New Dawn (novel)|*A New Dawn*]], a [[2014]] nove
 [^Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[A New Dawn (novel)|*A New Dawn*]] to [[11 BBY]].
 [^Naming-4]: [[John Jackson Miller]] ([@jjmfaraway](https://twitter.com/jjmfaraway)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://web.archive.org/web/20230817032812/https://twitter.com/jjmfaraway/status/508486824571183105) on [[September 6]], [[2014]]): "@TheTrekspert It was more an echo of Saint Crispin/Crispinus, on whose day a famous battle was fought."  ([original link](https://twitter.com/jjmfaraway/status/508486824571183105) is obsolete) (screenshot) (In response to: @jjmfaraway Was Crispus Commons named for AC Crispin, by at chance?)
 [^catholiccrispus-5]: [CATHOLIC ENCYCLOPEDIA: Sts. Crispin and Crispinian](https://www.newadvent.org/cathen/04491a.htm) by Meier, Gabriel on [*New Advent*](https://en.wikipedia.org/wiki/New_Advent): "Crispin and Crispinian are the patron saints of shoemakers, saddlers, and tanners." ([backup link](https://web.archive.org/web/20221201000712/https://www.newadvent.org/cathen/04491a.htm))
-[^dawnproduction-6]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/starwarsanewdawn) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20210118133642/https://www.farawaypress.com/fiction/starwarsanewdawn))
+[^dawnproduction-6]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/starwarsanewdawn) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20210118133642/https://www.farawaypress.com/fiction/starwarsanewdawn))
 
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Crispus)
 
 - Related categories:
-- Crispus Commons locations
+- [[Category - Crispus Commons locations|Crispus Commons locations]]

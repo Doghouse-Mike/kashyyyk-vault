@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Gamorrean (Bib Fortuna)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Gamorrean_(Bib_Fortuna)"
-revision: 15867661
-archived: 2026-12-03
+revision: 15890713
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gamorreans]]"
@@ -22,9 +22,9 @@ tags:
 > | Gender | [[Gender\|Male]][^FACPOV-1] |
 > | Pronouns | He/him[^FACPOV-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Hutt Clan]][^FACPOV-1]<br>• [[Jabba's criminal empire]][^FACPOV-1] |
+> | Affiliation(s) | [[Jabba's criminal empire]][^FACPOV-1] |
 
-A **[[Gamorrean]]** [[Gender|male]] served as a guard that worked at [[Boba Fett's Palace|Jabba's palace]]. After the *[[Khetanna]]* was destroyed and Jabba was killed, he was one of the few survivors that found [[Bib Fortuna]] in the desert and revived hím.[^FACPOV-1]
+A **Gamorrean** [[Gender|male]] served as a guard that worked at [[Boba Fett's Palace|Jabba's palace]]. After the *[[Khetanna]]* was destroyed and Jabba was killed, he was one of the few survivors that found [[Bib Fortuna]] in the desert and revived him.[^FACPOV-1]
 
 ## Appearances
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 43 ABY"
+aliases:
+  - "Category:Battles in 43 ABY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_43_ABY"
+revision: 13925349
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 43 ABY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 43 ABY
+Battles in 43 ABY‏‎
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

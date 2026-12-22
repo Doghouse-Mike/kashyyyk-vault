@@ -1,8 +1,8 @@
 ---
 title: "32nd Air Combat Wing"
 source: "https://starwars.fandom.com/wiki/32nd_Air_Combat_Wing"
-revision: 15532209
-archived: 2026-12-02
+revision: 15906023
+archived: 2026-12-21
 categories:
   - "[[Category - Grand Army of the Republic units]]"
   - "[[Category - Imperial Army units]]"
@@ -20,7 +20,7 @@ tags:
 > | | |
 > |---|---|
 > | **Organizational information** | |
-> | Commanding officer(s) | [[Jedi General - Legends\|Jedi General]] [[Roan Shryne]][^Sith-1] |
+> | Commanding officer(s) | [[Jedi General - Legends\|Jedi General]] [[Roan Shryne - Legends\|Roan Shryne]][^Sith-1] |
 > | Second-in-command | [[Clone Commander - Legends\|Clone Commander]] [[Salvo (clone trooper)\|Salvo]][^Sith-1] |
 > | Staff officer(s) | A platoon leader[^Sith-1] |
 > | Sub-units | Salvo's platoon[^Sith-1] |

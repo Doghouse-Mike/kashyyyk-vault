@@ -1,8 +1,8 @@
 ---
 title: "Dyarchy"
 source: "https://starwars.fandom.com/wiki/Dyarchy"
-revision: 15608853
-archived: 2026-12-02
+revision: 15893676
+archived: 2026-12-21
 categories:
   - "[[Category - Governments during the New Sith Wars]]"
   - "[[Category - Legends articles]]"
@@ -82,4 +82,4 @@ The Dyarchy first appeared as a plot element in the second section of his stand-
 [^Knight-Errant-novel-1]: [[Knight Errant (novel)|*Knight Errant*]]
 [^TERC-2]: *[[The Essential Reader's Companion]]*
 [^Fleet-3]: In [[Knight Errant (novel)|*Knight Errant*]], Saaj Calician states that the fourteen battleships of the Fleet "had been constructed quietly over five years"
-[^Faraway-Press-4]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
+[^Faraway-Press-4]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))

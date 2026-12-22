@@ -1,8 +1,8 @@
 ---
 title: "Pkorian"
 source: "https://starwars.fandom.com/wiki/Pkorian"
-revision: 15756379
-archived: 2026-12-02
+revision: 15901012
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Wild Space sentient species]]"
@@ -44,19 +44,19 @@ According to one [[Unidentified Pkorian shepherd|Pkorian shepherd]], only two Pk
 
 On the planet Pkori, Pkorians lived in clans across one large settlement on a single continent completely cut off from the technological advancements beyond their world. They were uninterested in owning [[Starship|starships]] or [[Droid|droids]] and were often baffled by them when they encountered visitors with such technology, referring to them as being *'from the stars'.[^Date-2]*
 
-Pkorians spoke a unique [[Pkorian (language)|language]] known to [[RA-7 protocol droid|RA-7 protocol droids]]. Their [[Language|language]] featured clicking sounds and rolled r's, lending it a music like quality to the ears of Iskat Akaris.[^Date-2] Due to their isolated nature, this language was presumably not known to many in the wider galaxy.
+Pkorians spoke a unique [[Pkorian (language)|language]] known to [[RA-7 protocol droid|RA-7 protocol droids]]. Their [[Language|language]] featured clicking sounds and rolled r's, lending it a music like quality to the ears of Iskat Akaris.[^Inquisitor-1] Due to their isolated nature, this language was presumably not known to many in the wider galaxy.
 
-Members of the species lived simple lives and hand-made many of their tools and structures. Work was known to consist of simple activities such as farming animals like [[Cochukka|cochukka]] [[Sheep|sheep]], [[Bird|birds]] or red [[Ox (creature)|oxen]], cheesemaking, art, cooking, book-keeping and jewelry making. They were known to prepare and eat sheep's [[Cheese|cheese]], [[Seedcake|seedcakes]] and [[Umbikki stew|umbikki stew]].[^Date-2]
+Members of the species lived simple lives and hand-made many of their tools and structures. Work was known to consist of simple activities such as farming animals like [[Cochukka|cochukka]] [[Sheep|sheep]], [[Bird|birds]] or red [[Ox (creature)|oxen]], cheesemaking, art, cooking, book-keeping and jewelry making. They were known to prepare and eat sheep's [[Cheese|cheese]], [[Seedcake|seedcakes]] and [[Umbikki stew|umbikki stew]].[^Inquisitor-1]
 
 ![The long fingers of a Pkorian|250](https://static.wikia.nocookie.net/starwars/images/5/5b/IskatAkaris-2017DarthVader19.png/revision/latest/scale-to-width-down/800)
 
 The long fingers of a Pkorian
 
-Pkorians were known to keep family trees in ornate [[Library|libraries]], only tracking the matrilineal line as it was considered to be certain unlike the involvement of males in the bloodline. These records were known to have pleasant smelling flowers pressed into them and recorded the births and [[Death|deaths]] of every woman born into a given Pkorian family.[^Date-2]
+Pkorians were known to keep family trees in ornate [[Library|libraries]], only tracking the matrilineal line as it was considered to be certain unlike the involvement of males in the bloodline. These records were known to have pleasant smelling flowers pressed into them and recorded the births and [[Death|deaths]] of every woman born into a given Pkorian family.[^Inquisitor-1]
 
-Females of the species were known to live in family compounds together with the senior most woman being considered as the family's [[Matriarch|matriarch]], commanding respect from their descendants. Great importance was placed upon helping and loving kin and female Pkorians considered the birth of a child to be worthy of significant celebration.[^Date-2]
+Females of the species were known to live in family compounds together with the senior most woman being considered as the family's [[Matriarch|matriarch]], commanding respect from their descendants. Great importance was placed upon helping and loving kin and female Pkorians considered the birth of a child to be worthy of significant celebration.[^Inquisitor-1]
 
-Bright and colorful clothing was the standard for Pkorians. Women would wear breezy dresses that provided tremendous air flow to the body while moving along with an arm bracelet for every year an individual had lived on Pkori. When observing the more restrictive garments of other cultures in the galaxy, some Pkorians could not understand how these clothes were comfortable as they were in such stark contrast to their flowy skirts and dresses. Handcrafted jewelry often comprised of small beads were also worn in excess by females.[^Date-2]
+Bright and colorful clothing was the standard for Pkorians. Women would wear breezy dresses that provided tremendous air flow to the body while moving along with an arm bracelet for every year an individual had lived on Pkori. When observing the more restrictive garments of other cultures in the galaxy, some Pkorians could not understand how these clothes were comfortable as they were in such stark contrast to their flowy skirts and dresses. Handcrafted jewelry often comprised of small beads were also worn in excess by females.[^Inquisitor-1]
 
 ## Behind the scenes
 
@@ -81,4 +81,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Pkoriano)
 
 - Related categories:
-- Pkorians
+- [[Category - Pkorians|Pkorians]]

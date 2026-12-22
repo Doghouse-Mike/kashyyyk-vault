@@ -1,11 +1,19 @@
 ---
 title: "Category:Tynquay sector locations"
+aliases:
+  - "Category:Tynquay sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tynquay_sector_locations"
+revision: 14867418
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - Trans-Hydian Borderlands locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tynquay sector locations
+Locations in the [[Tynquay sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

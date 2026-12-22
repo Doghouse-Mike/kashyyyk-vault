@@ -1,11 +1,20 @@
 ---
 title: "Category:Cocktails"
+aliases:
+  - "Category:Cocktails"
+source: "https://starwars.fandom.com/wiki/Category:Cocktails"
+revision: 15627118
+archived: 2026-12-21
+categories:
+  - "[[Category - Alcoholic beverages]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Cocktails
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:C%C3%B3cteles)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A5%E1%83%A2%E1%83%94%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

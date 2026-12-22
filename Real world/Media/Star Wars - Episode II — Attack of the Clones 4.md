@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Episode II: Attack of the Clones 4"
   - "Star Wars: Episode II - Attack of the Clones 4"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_—_Attack_of_the_Clones_4"
-revision: 14744010
-archived: 2026-12-03
+revision: 15898679
+archived: 2026-12-21
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -144,7 +144,7 @@ Miscellanea
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_II:_%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%A2%E1%83%94%E1%83%95%E1%83%90_4)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_II_%E2%80%94_%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%A2%E1%83%94%E1%83%95%E1%83%90_4)
 - [polski](https://www.ossus.pl/biblioteka/Atak_klon%C3%B3w_4)
 
 ## Notes and references

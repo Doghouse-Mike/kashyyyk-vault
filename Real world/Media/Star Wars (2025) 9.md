@@ -1,8 +1,8 @@
 ---
 title: "Star Wars (2025) 9"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(2025)_9"
-revision: 15810314
-archived: 2026-12-03
+revision: 15888205
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -109,7 +109,7 @@ Solicit Variant cover by Luke Ross
 
 Characters
 
-| - [[Kith Alaytia]] - [[Kezrin Almovar]] (Mentioned only) - [[Bastion (agent)\|Bastion]] - [[C-3PO]] - [[Preeti Delmin]] - [[Jesrit]] - [[Kasan]] (First appearance) (Indirect appearance only) (as starfighter) - [[Mon Mothma]] - [[Leia Skywalker Organa Solo\|Leia Organa]] - [[Reyna Oskure]] - [[Luke Skywalker]] - [[Ben Solo]] - [[Han Solo]] - [[Stannix]] (First appearance) - [[Tuula]] - [[Unidentified helmeted Nagai]] (Indirectly mentioned only; in the opening crawl) - [[Unidentified Nagai]] (Indirectly mentioned only; in the opening crawl) - [[Unidentified Nagai crew member]] (First appearance) - [[Anakin Skywalker\|Darth Vader]] (Variant cover only) - [[Beilert Valance]] - [[Gallana Venk]] (Mentioned only) - [[Jarek Yeager]] (Indirect appearance only) (as starfighter) - [[Rynn Zenat]] |
+| - [[Kith Alaytia]] - [[Kezrin Almovar]] (Mentioned only) - [[Bastion (agent)\|Bastion]] - [[C-3PO]] - [[Preeti Delmin]] - [[Jesrit]] - [[Kasan Moor\|Kasan]] (First appearance) (Indirect appearance only) (as starfighter) - [[Mon Mothma]] - [[Leia Skywalker Organa Solo\|Leia Organa]] - [[Reyna Oskure]] - [[Luke Skywalker]] - [[Ben Solo]] - [[Han Solo]] - [[Stannix]] (First appearance) - [[Tuula]] - [[Unidentified helmeted Nagai]] (Indirectly mentioned only; in the opening crawl) - [[Unidentified Nagai]] (Indirectly mentioned only; in the opening crawl) - [[Unidentified Nagai crew member]] (First appearance) - [[Anakin Skywalker\|Darth Vader]] (Variant cover only) - [[Beilert Valance]] - [[Gallana Venk]] (Mentioned only) - [[Jarek Yeager]] (Indirect appearance only) (as starfighter) - [[Rynn Zenat]] |
 | --- |
 
 Organisms
@@ -134,7 +134,7 @@ Locations
 
 Organizations and titles
 
-| - [[Councillor\|Councilor]] - [[Elder Houses]]   - [[House of Organa]]     - [[Princess]] - [[Envoy]] - [[Fenril Consortium]]   - Fenril Consortium fleet (First identified as Fenril fleet)   - Praetor   - [[Prime Minister]] (Indirectly mentioned only; in the opening crawl) - [[Galactic Empire]] (Mentioned only) - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Knight]] - [[Mercenary]] - [[Mothma family]] - [[Nagai rebellion]] - [[New Republic]]   - [[Agent]]   - [[Chancellor (New Republic)\|Chancellor]]   - [[New Republic Defense Force]]     - [[New Republic Defense Fleet]]       - [[New Republic Defense Fleet Starfighter Corps]]         - [[New Republic pilot]]   - [[New Republic officer]] - [[Officer]]   - [[Captain]]   - [[General]] - [[Pilot]] - [[Pirate]] (Mentioned only; in the opening crawl) - Pirrosi (Mentioned only; in the opening crawl) - [[Skywalker family]] - [[Smuggler]] - [[Soldier]] - [[Solo family]] - [[Spicerunner\|Spice runner]] (Mentioned only) - [[Spice Runners of Kijimi]] - [[Valance family]] - [[Zantarrk Gang]] |
+| - [[Councillor\|Councilor]] - [[Elder Houses]]   - [[House of Organa]]     - [[Princess]] - [[Envoy]] - [[Fenril Consortium]]   - [[Fenril Consortium fleet]] (First identified as Fenril fleet)   - Praetor   - [[Prime Minister]] (Indirectly mentioned only; in the opening crawl) - [[Galactic Empire]] (Mentioned only) - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Knight]] - [[Mercenary]] - [[Mothma family]] - [[Nagai rebellion]] - [[New Republic]]   - [[Agent]]   - [[Chancellor (New Republic)\|Chancellor]]   - [[New Republic Defense Force]]     - [[New Republic Defense Fleet]]       - [[New Republic Defense Fleet Starfighter Corps]]         - [[New Republic pilot]]   - [[New Republic officer]] - [[Officer]]   - [[Captain]]   - [[General]] - [[Pilot]] - [[Pirate]] (Mentioned only; in the opening crawl) - Pirrosi (Mentioned only; in the opening crawl) - [[Skywalker family]] - [[Smuggler]] - [[Soldier]] - [[Solo family]] - [[Spicerunner\|Spice runner]] (Mentioned only) - [[Spice Runners of Kijimi]] - [[Valance family]] - [[Zantarrk Gang]] |
 | --- |
 
 Sentient species

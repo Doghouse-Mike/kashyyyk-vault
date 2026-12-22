@@ -1,15 +1,24 @@
 ---
 title: "Category:Ion engines"
+aliases:
+  - "Category:Ion engines"
+source: "https://starwars.fandom.com/wiki/Category:Ion_engines"
+revision: 15629924
+archived: 2026-12-22
+categories:
+  - "[[Category - Sublight engines]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Ion engines
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9D%E1%83%9C%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AB%E1%83%A0%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0yon_motorlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (74)
+## Pages in this category (76)
 
 - [[2a fission engine - Legends|2a fission engine/Legends]]
 - [[2b fission engine]]
@@ -23,6 +32,8 @@ tags:
 - [[Boav Ion Drive]]
 - [[Boshaa-C'hi Ion Drive]]
 - [[BPS-980 ion drive]]
+- [[Category - High-output ion turbines|Category:High-output ion turbines]]
+- [[Category - Twin ion engines|Category:Twin ion engines]]
 - [[CEC-3900hh ion engine]]
 - [[CEC-5900hh ion engine]]
 - [[Creveld-4 radial ion drive]]

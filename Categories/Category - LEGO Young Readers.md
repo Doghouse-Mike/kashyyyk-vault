@@ -1,16 +1,27 @@
 ---
 title: "Category:LEGO Young Readers"
+aliases:
+  - "Category:LEGO Young Readers"
+source: "https://starwars.fandom.com/wiki/Category:LEGO_Young_Readers"
+revision: 15417042
+archived: 2026-12-22
+categories:
+  - "[[Category - LEGO books]]"
+  - "[[Category - Non-canon Young Readers]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# LEGO Young Readers
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:LEGO-%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A7%E1%83%9B%E1%83%90%E1%83%AC%E1%83%95%E1%83%98%E1%83%9A%E1%83%9D_%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (34)
+## Pages in this category (36)
 
+- [[Category - LEGO activity books|Category:LEGO activity books]]
+- [[Category - LEGO story collections|Category:LEGO story collections]]
 - [[LEGO Star Wars Brickmaster - Battle for the Stolen Crystals|LEGO Star Wars Brickmaster: Battle for the Stolen Crystals]]
 - [[LEGO Star Wars Galaxy Mission]]
 - [[LEGO Star Wars - A New Hope (DK Readers)|LEGO Star Wars: A New Hope (DK Readers)]]

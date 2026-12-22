@@ -1,13 +1,13 @@
 ---
 title: "Ix Bantagash"
 source: "https://starwars.fandom.com/wiki/Ix_Bantagash"
-revision: 15880736
-archived: 2026-12-02
+revision: 15893280
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Legends articles]]"
+  - "[[Category - Ualaq]]"
 continuity: "Legends"
 kind: "Characters"
 tags:

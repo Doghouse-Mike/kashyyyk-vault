@@ -3,8 +3,8 @@ title: "Jempa/Legends"
 aliases:
   - "Jempa/Legends"
 source: "https://starwars.fandom.com/wiki/Jempa/Legends"
-revision: 15879183
-archived: 2026-12-02
+revision: 15889981
+archived: 2026-12-21
 categories:
   - "[[Category - Bear Clan]]"
   - "[[Category - Jedi trainees of the Jedi Order]]"
@@ -61,6 +61,7 @@ tags:
 - [[Star Wars (Hasbro toy line)|Hasbro's *Star Wars* toy line]] ('03 Basic Figure: [#16: Ashla & Jempa (Jedi Padwans)](https://www.rebelscum.com/sw0316ashlajempa.asp))  ([backup link](https://web.archive.org/web/20210125224204/https://www.rebelscum.com/sw0316ashlajempa.asp))
 - [[The Official Star Wars Fact File 138|*The Official Star Wars Fact File* 138]] BEA 1-2: Bear Clan
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[Star Wars A–Z|Star Wars A–Z: Barc speeder–Bespin]] (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - Frames|Star Wars: Frames]]* (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

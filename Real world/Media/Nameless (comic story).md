@@ -3,8 +3,8 @@ title: "Nameless (comic story)"
 aliases:
   - "Nameless (comic)"
 source: "https://starwars.fandom.com/wiki/Nameless_(comic_story)"
-revision: 15574004
-archived: 2026-12-02
+revision: 15885784
+archived: 2026-12-21
 categories:
   - "[[Category - 2001 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -40,9 +40,9 @@ tags:
 
 [[Palpatine - Legends|Darth Sidious]] questions his apprentice [[Darth Maul - Legends|Darth Maul]] to explain the story behind his new [[Double-bladed lightsaber - Legends|double-bladed lightsaber]].
 
-Maul was ordered to the [[Jentares system - Legends|Jentares system]] by Sidious to kill the Jedi master [[Siolo Ur Manka]]. But Manka easily defeated Maul's surprise attack, using only a wooden staff.
+Maul was ordered to the [[Jentares system - Legends|Jentares system]] by Sidious to kill the Jedi master [[Siolo Ur Manka]]. But Manka easily defeated Maul's surprise attack, using only a simple [[Wood - Legends|wooden]] [[Staff - Legends|staff]].
 
-Having fled, Maul regrouped and constructs his new weapon. In the next fight Maul surprises Manka, stabbing him through the back with the second blade.
+Having fled, Maul regrouped and constructs his new weapon. In the next fight Maul surprises Manka, [[Shiak|stabbing]] him through the back with the second blade.
 
 Sidious encourages Maul to name the weapon. However Maul does not want it to become anything more than an instrument of murder—and nameless.
 
@@ -92,6 +92,11 @@ Organizations and titles
 Sentient species
 
 | - [[Human - Legends\|Human]] - [[Twi'lek - Legends\|Twi'lek]] - [[Zabrak - Legends\|Zabrak]] |
+| --- |
+
+Vehicles and vessels
+
+| - [[Starship - Legends\|Starship]]   - [[Star Courier - Legends\|Star Courier]] (In flashback(s))     - *[[Scimitar - Legends\|Scimitar]]* (In flashback(s)) |
 | --- |
 
 Weapons and technology

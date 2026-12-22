@@ -1,11 +1,17 @@
 ---
 title: "Category:Sinsarans"
+aliases:
+  - "Category:Sinsarans"
+source: "https://starwars.fandom.com/wiki/Category:Sinsarans"
+revision: 15297829
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sinsarans
+This category is for [[Sinsaran|Sinsarans]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

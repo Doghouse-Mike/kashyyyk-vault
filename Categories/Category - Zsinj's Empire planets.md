@@ -1,11 +1,18 @@
 ---
 title: "Category:Zsinj's Empire planets"
+aliases:
+  - "Category:Zsinj's Empire planets"
+source: "https://starwars.fandom.com/wiki/Category:Zsinj's_Empire_planets"
+revision: 14762666
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial splinter factions planets]]"
+  - "[[Category - Zsinj's Empire astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zsinj's Empire planets
+This category is for [[Planet - Legends|planets]] affiliated with [[Zsinj's Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

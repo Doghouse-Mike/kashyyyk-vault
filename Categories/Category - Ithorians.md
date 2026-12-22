@@ -1,11 +1,26 @@
 ---
 title: "Category:Ithorians"
+aliases:
+  - "Category:Ithorians"
+source: "https://starwars.fandom.com/wiki/Category:Ithorians"
+revision: 13577800
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Ithorian culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Ithorian - Legends|Ithorians]].
 
-# Ithorians
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category:Category:Ithorianer)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Ithorien)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%97%E1%83%9D%E1%83%A0%E1%83%98%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Ithorians)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ithorlular)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

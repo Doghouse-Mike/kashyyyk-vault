@@ -1,11 +1,17 @@
 ---
 title: "Category:Airbases"
+aliases:
+  - "Category:Airbases"
+source: "https://starwars.fandom.com/wiki/Category:Airbases"
+revision: 14570294
+archived: 2026-12-21
+categories:
+  - "[[Category - Military bases by type]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Airbases
+[[Airbase|Airbases]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

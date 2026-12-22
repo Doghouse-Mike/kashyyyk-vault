@@ -1,11 +1,22 @@
 ---
 title: "Category:Black Sun companies"
+aliases:
+  - "Category:Black Sun companies"
+source: "https://starwars.fandom.com/wiki/Category:Black_Sun_companies"
+revision: 15515408
+archived: 2026-12-21
+categories:
+  - "[[Category - Black Sun organizations]]"
+  - "[[Category - Front companies]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is a category for [[Black Sun - Legends|Black Sun]] companies.
 
-# Black Sun companies
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kara_G%C3%BCne%C5%9F_%C5%9Firketleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

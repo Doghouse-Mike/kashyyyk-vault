@@ -4,8 +4,8 @@ aliases:
   - "Heater unit"
   - "Space heater"
 source: "https://starwars.fandom.com/wiki/Heating_unit"
-revision: 15366873
-archived: 2026-12-02
+revision: 15885792
+archived: 2026-12-21
 categories:
   - "[[Category - Appliances]]"
   - "[[Category - Legends articles]]"
@@ -20,6 +20,9 @@ Small versions were included in [[Environment suit - Legends|enviro-suits]] such
 ## Appearances
 
 - *[[Jedi Apprentice - The Mark of the Crown|Jedi Apprentice: The Mark of the Crown]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Snow Job]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]] (as heater)
 - "[[Glory Support]]" — *[[Shadows of the Empire Sourcebook]]*
 - ![DSCheader|56](https://static.wikia.nocookie.net/starwars/images/0/03/DSCheader.png/revision/latest/scale-to-width-down/800)
 

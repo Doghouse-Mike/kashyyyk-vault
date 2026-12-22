@@ -1,8 +1,8 @@
 ---
 title: "Summer fair"
 source: "https://starwars.fandom.com/wiki/Summer_fair"
-revision: 15637275
-archived: 2026-12-03
+revision: 15894571
+archived: 2026-12-21
 categories:
   - "[[Category - Events]]"
   - "[[Category - Non-canon Legends articles]]"
@@ -15,7 +15,7 @@ The **summer fair** was an event which occurred [[Season - Legends|seasonally]] 
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

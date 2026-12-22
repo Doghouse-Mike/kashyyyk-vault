@@ -1,8 +1,8 @@
 ---
 title: "Unidentified moon (Ryloth system)"
 source: "https://starwars.fandom.com/wiki/Unidentified_moon_(Ryloth_system)"
-revision: 15116397
-archived: 2026-12-02
+revision: 15893012
+archived: 2026-12-21
 categories:
   - "[[Category - Jungle moons]]"
   - "[[Category - Legends articles]]"
@@ -121,7 +121,9 @@ In [[0 ABY - Legends|0 ABY]], [[Princess - Legends|Princess]] [[Leia Organa Solo
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Essential Atlas]]* (Indirect mention only)
 
 ## Notes and references

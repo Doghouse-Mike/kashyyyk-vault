@@ -1,15 +1,27 @@
 ---
 title: "Category:Battles in the Inner Rim"
+aliases:
+  - "Category:Battles in the Inner Rim"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Inner_Rim"
+revision: 15538578
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by region]]"
+  - "[[Category - Conflicts of the Inner Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles that took place in the [[Inner Rim Territories|Inner Rim]].
 
-# Battles in the Inner Rim
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98_%E1%83%A8%E1%83%98%E1%83%93%E1%83%90_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%A8%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0%C3%A7_Halka_sava%C5%9Flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (84)
+## Pages in this category (145)
 
 - [['Inhibitor incident'|"Inhibitor incident"]]
 - [[Ambush at Gravan Seven]]
@@ -53,6 +65,67 @@ tags:
 - [[Battles of Rashfond - Legends|Battles of Rashfond/Legends]]
 - [[Bombardment of Mindabaal]]
 - [[Bombardment of Shalam]]
+- [[Category - Battles in the Airon sector|Category:Battles in the Airon sector]]
+- [[Category - Battles in the Anthos sector|Category:Battles in the Anthos sector]]
+- [[Category - Battles in the Bartahn sector|Category:Battles in the Bartahn sector]]
+- [[Category - Battles in the Bilbringi system|Category:Battles in the Bilbringi system]]
+- [[Category - Battles in the Bogden system|Category:Battles in the Bogden system]]
+- [[Category - Battles in the Callia sector|Category:Battles in the Callia sector]]
+- [[Category - Battles in the Corvair sector|Category:Battles in the Corvair sector]]
+- [[Category - Battles in the Croynar sector|Category:Battles in the Croynar sector]]
+- [[Category - Battles in the Elus sector|Category:Battles in the Elus sector]]
+- [[Category - Battles in the Fenril sector|Category:Battles in the Fenril sector]]
+- [[Category - Battles in the Hapes Cluster|Category:Battles in the Hapes Cluster]]
+- [[Category - Battles in the Inner Cluster|Category:Battles in the Inner Cluster]]
+- [[Category - Battles in the Iseno sector|Category:Battles in the Iseno sector]]
+- [[Category - Battles in the Japrael sector|Category:Battles in the Japrael sector]]
+- [[Category - Battles in the Jaso sector|Category:Battles in the Jaso sector]]
+- [[Category - Battles in the Kalakan sector|Category:Battles in the Kalakan sector]]
+- [[Category - Battles in the Kiffu sector|Category:Battles in the Kiffu sector]]
+- [[Category - Battles in the Ktilac Regions|Category:Battles in the Ktilac Regions]]
+- [[Category - Battles in the Marcol sector|Category:Battles in the Marcol sector]]
+- [[Category - Battles in the Merrick sector|Category:Battles in the Merrick sector]]
+- [[Category - Battles in the Nouane sector|Category:Battles in the Nouane sector]]
+- [[Category - Battles in the Nythlide Array|Category:Battles in the Nythlide Array]]
+- [[Category - Battles in the Omonoth system|Category:Battles in the Omonoth system]]
+- [[Category - Battles in the Orus sector|Category:Battles in the Orus sector]]
+- [[Category - Battles in the Pallis sector|Category:Battles in the Pallis sector]]
+- [[Category - Battles in the Pijal system|Category:Battles in the Pijal system]]
+- [[Category - Battles in the Prindaar system|Category:Battles in the Prindaar system]]
+- [[Category - Battles in the Tonnis sector|Category:Battles in the Tonnis sector]]
+- [[Category - Battles in the Vodilux sector|Category:Battles in the Vodilux sector]]
+- [[Category - Battles in the Zeemacht Cluster|Category:Battles in the Zeemacht Cluster]]
+- [[Category - Battles of Atzerri|Category:Battles of Atzerri]]
+- [[Category - Battles of Balith|Category:Battles of Balith]]
+- [[Category - Battles of Bestine IV|Category:Battles of Bestine IV]]
+- [[Category - Battles of Champala|Category:Battles of Champala]]
+- [[Category - Battles of Chorin|Category:Battles of Chorin]]
+- [[Category - Battles of Colla IV|Category:Battles of Colla IV]]
+- [[Category - Battles of Drearia|Category:Battles of Drearia]]
+- [[Category - Battles of Gorse|Category:Battles of Gorse]]
+- [[Category - Battles of Jakku|Category:Battles of Jakku]]
+- [[Category - Battles of Janara III|Category:Battles of Janara III]]
+- [[Category - Battles of Manaan|Category:Battles of Manaan]]
+- [[Category - Battles of Milvayne|Category:Battles of Milvayne]]
+- [[Category - Battles of Mindor|Category:Battles of Mindor]]
+- [[Category - Battles of Moorja|Category:Battles of Moorja]]
+- [[Category - Battles of Myrkr|Category:Battles of Myrkr]]
+- [[Category - Battles of Obroa-skai|Category:Battles of Obroa-skai]]
+- [[Category - Battles of Paqualis III|Category:Battles of Paqualis III]]
+- [[Category - Battles of Porus Vida|Category:Battles of Porus Vida]]
+- [[Category - Battles of Quarzite|Category:Battles of Quarzite]]
+- [[Category - Battles of Soika|Category:Battles of Soika]]
+- [[Category - Battles of Taanab|Category:Battles of Taanab]]
+- [[Category - Battles of Telti|Category:Battles of Telti]]
+- [[Category - Battles of Uphrades|Category:Battles of Uphrades]]
+- [[Category - Battles of Vagadarr Prime|Category:Battles of Vagadarr Prime]]
+- [[Category - Battles of Vaklin|Category:Battles of Vaklin]]
+- [[Category - Battles of Virujansi|Category:Battles of Virujansi]]
+- [[Category - Battles of Wroona|Category:Battles of Wroona]]
+- [[Category - Battles of Yag'Dhul|Category:Battles of Yag'Dhul]]
+- [[Category - Battles of Yorn Skot|Category:Battles of Yorn Skot]]
+- [[Category - Battles of Zeitooine|Category:Battles of Zeitooine]]
+- [[Category - Battles of Zeltros|Category:Battles of Zeltros]]
 - [[Collapse of the Clowse Glowstack]]
 - [[Destruction of the Ejolus outpost]]
 - [[Devastation of Ubduria]]

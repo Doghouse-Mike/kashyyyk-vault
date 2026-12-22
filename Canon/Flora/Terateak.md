@@ -1,8 +1,8 @@
 ---
 title: "Terateak"
 source: "https://starwars.fandom.com/wiki/Terateak"
-revision: 15882288
-archived: 2026-12-03
+revision: 15888112
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Plants of Batuu]]"
@@ -35,3 +35,7 @@ tags:
 
 [^Star-Wars-Tales-from-the-Galaxy-s-Edge-1]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
 [^Starcruiser-2]: [[Star Wars - Galactic Starcruiser|*Star Wars*: Galactic Starcruiser]]
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%86%E3%83%A9%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AF)

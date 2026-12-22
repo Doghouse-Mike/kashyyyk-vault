@@ -1,15 +1,25 @@
 ---
 title: "Category:Airspeeder models"
+aliases:
+  - "Category:Airspeeder models"
+source: "https://starwars.fandom.com/wiki/Category:Airspeeder_models"
+revision: 14108219
+archived: 2026-12-21
+categories:
+  - "[[Category - Atmospheric repulsorcraft models]]"
+  - "[[Category - Speeder models]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Airspeeder]] models.
 
-# Airspeeder models
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%B0%E1%83%90%E1%83%94%E1%83%A0%E1%83%9D_%E1%83%A1%E1%83%9E%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (136)
+## Pages in this category (140)
 
 - [['Deathhawk' combat airspeeder|"Deathhawk" combat airspeeder]]
 - [[Aerosled]]
@@ -26,6 +36,10 @@ tags:
 - [[B69 Elektra airspeeder]]
 - [[Barkhetta]]
 - [[BeamStreak]]
+- [[Category - Skyhopper models|Category:Skyhopper models]]
+- [[Category - Sling racer models|Category:Sling racer models]]
+- [[Category - Snowspeeders|Category:Snowspeeders]]
+- [[Category - Speeder taxi models|Category:Speeder taxi models]]
 - [[CAV-11 'Condor' airspeeder|CAV-11 "Condor" airspeeder]]
 - [[Cff-56]]
 - [[Coruscanti Compact Cruiser]]

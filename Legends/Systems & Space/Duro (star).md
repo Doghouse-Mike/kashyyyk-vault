@@ -1,8 +1,8 @@
 ---
 title: "Duro (star)"
 source: "https://starwars.fandom.com/wiki/Duro_(star)"
-revision: 15765606
-archived: 2026-12-02
+revision: 15886009
+archived: 2026-12-21
 categories:
   - "[[Category - Duro system locations]]"
   - "[[Category - Legends articles]]"
@@ -40,6 +40,9 @@ tags:
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]] (Indirect mention only)
 - *[[Coruscant and the Core Worlds]]* (First mentioned)
 
 ## Notes and references

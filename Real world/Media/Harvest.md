@@ -3,8 +3,8 @@ title: "Harvest"
 aliases:
   - "Harvest (episode)"
 source: "https://starwars.fandom.com/wiki/Harvest"
-revision: 15873861
-archived: 2026-12-02
+revision: 15904841
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -191,7 +191,7 @@ Locations
 
 Organizations and titles
 
-| - [[Alliance to Restore the Republic]]   - [[Axis network]] - [[Chandrilan charitable outreach program]] (Indirect mention only) - [[Galactic Empire]]   - [[Commission for the Preservation of the New Order]]     - [[Imperial Security Bureau]]   - [[Imperial Bureau of Standards]]   - [[Imperial Military]]     - [[Imperial Army]]       - [[Corporal]]       - [[Imperial Army trooper]]       - [[Krole's contingent]]         - [[Unit One (Galactic Empire)\|Unit One]] (First appearance)         - [[Unit Two (Galactic Empire)\|Unit Two]] (First appearance)       - [[Lieutenant]]       - [[Sergeant]]       - [[Stormtrooper Corps]]         - [[Stormtrooper]]     - [[Imperial Navy]]   - [[Senator]] - [[Technician]] |
+| - [[Alliance to Restore the Republic]]   - [[Axis network]] - [[Chandrilan charitable outreach program]] (Indirect mention only) - [[Galactic Empire]]   - [[Commission for the Preservation of the New Order]]     - [[Imperial Security Bureau]]   - [[Imperial Bureau of Standards]]   - [[Imperial Military]]     - [[Imperial Army]]       - [[Corporal]]       - [[Imperial Army trooper]]       - [[Krole's contingent]]         - [[Unit One (Galactic Empire)\|Unit One]] (First appearance)         - [[Unit Two (Galactic Empire)\|Unit Two]] (First appearance)       - [[Lieutenant]]       - [[Sergeant]]       - [[Stormtrooper Corps]]         - [[Stormtrooper]]     - [[Imperial Navy]]   - [[Senator]] - [[Semaj family]] - [[Technician]] |
 | --- |
 
 Sentient species

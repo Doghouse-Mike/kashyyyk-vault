@@ -1,8 +1,8 @@
 ---
 title: "Rexler Brath"
 source: "https://starwars.fandom.com/wiki/Rexler_Brath"
-revision: 13841918
-archived: 2026-12-03
+revision: 15887808
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -36,6 +36,10 @@ tags:
 ## Appearances
 
 - *[[Star Wars - Starfighter Missions|Star Wars: Starfighter Missions]]* (First appearance)
+
+## Sources
+
+- *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 
 ## Notes and references
 

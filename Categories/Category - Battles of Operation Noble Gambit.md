@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of Operation Noble Gambit"
+aliases:
+  - "Category:Battles of Operation Noble Gambit"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Operation_Noble_Gambit"
+revision: 11718052
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Cold War (Galactic Republic–Sith Empire)]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Operation Noble Gambit
+This category is for battles of [[Operation Noble Gambit]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

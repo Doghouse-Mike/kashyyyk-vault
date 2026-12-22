@@ -1,11 +1,18 @@
 ---
 title: "Category:Egmont collectible tins"
+aliases:
+  - "Category:Egmont collectible tins"
+source: "https://starwars.fandom.com/wiki/Category:Egmont_collectible_tins"
+revision: 15406014
+archived: 2026-12-21
+categories:
+  - "[[Category - Book collections]]"
+  - "[[Category - Egmont coloring and activity books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Egmont collectible tins
+Collectible tins from [[Egmont]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Pho Ph'eahians"
+aliases:
+  - "Category:Pho Ph'eahians"
+source: "https://starwars.fandom.com/wiki/Category:Pho_Ph'eahians"
+revision: 12000819
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pho Ph'eahians
+This category is for members of the [[Pho Ph'eahian]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

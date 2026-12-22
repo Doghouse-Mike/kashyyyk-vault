@@ -1,11 +1,18 @@
 ---
 title: "Category:Mon Gazza locations"
+aliases:
+  - "Category:Mon Gazza locations"
+source: "https://starwars.fandom.com/wiki/Category:Mon_Gazza_locations"
+revision: 14928063
+archived: 2026-12-22
+categories:
+  - "[[Category - Lambda sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mon Gazza locations
+This is a list of locations on the [[Planet - Legends|planet]] [[Mon Gazza - Legends|Mon Gazza]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

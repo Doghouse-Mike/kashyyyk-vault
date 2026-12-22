@@ -1,8 +1,8 @@
 ---
 title: "Ando Prime Galactic League race course"
 source: "https://starwars.fandom.com/wiki/Ando_Prime_Galactic_League_race_course"
-revision: 15829099
-archived: 2026-12-02
+revision: 15891376
+archived: 2026-12-21
 categories:
   - "[[Category - Ando Prime locations]]"
   - "[[Category - Canon articles]]"
@@ -45,7 +45,7 @@ Like all of the Galactic League courses, the course could be adjusted into sever
 - **Monastery Mountains**: A short closed-loop circuit around the Dai Bendu monastery.[^Racer-1]
 - **Mountain to Sea**: A point-to-point race starting high in the Andobi Mountains, running down the mountainside and ending in a straightaway across the ice fields.[^Racer-1]
 - **Vonium Pipeline**: A short closed-loop circuit around the vonium pipeline on the ice fields.[^Racer-1]
-- When reliving tales of his glory days as a [[Podracer (profession)|Podracer]], the [[Dug]] [[Sebulba]] told stories of a race on Ando Prime that he described as the "**[[Mawhonic]] Speedway**", though the veracity of his stories were of some doubt.[^Racer-1]
+- **Mawhonic Speedway**, a racing track[^Racer-1] named in honor of the [[Podracer (profession)|podracer]] [[Mawhonic]].[^Speed-Legends-Update-2]
 
 ## Behind the scenes
 
@@ -63,6 +63,7 @@ Ando Prime is one of several planets that appear in the [[2026]] video game *[[S
 ## Notes and references
 
 [^Racer-1]: *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
+[^Speed-Legends-Update-2]: [New Racing Icons and Vehicles Arrive in First *Star Wars: Galactic Racer* Expansion](https://www.starwars.com/news/star-wars-galactic-racer-dlc) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261207104815/https://www.starwars.com/news/star-wars-galactic-racer-dlc))
 
 In other languages
 

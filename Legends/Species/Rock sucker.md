@@ -1,8 +1,8 @@
 ---
 title: "Rock sucker"
 source: "https://starwars.fandom.com/wiki/Rock_sucker"
-revision: 15884163
-archived: 2026-12-03
+revision: 15890547
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of the Corporate Sector]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -28,7 +28,7 @@ tags:
 
 ## Behind the scenes
 
-Rock suckers were first mentioned in the [[1998]] reference book *[[The Essential Guide to Planets and Moons]]*, written by [[Daniel Wallace]].[^TEGtPaM-1]
+Rock suckers were first mentioned in the [[1998]] reference book *[[The Essential Guide to Planets and Moons]]*, written by [[Daniel Wallace]] and illustrated by [[Brandon McKinney]] and [[Scott Kolins]].[^TEGtPaM-1]
 
 ## Sources
 

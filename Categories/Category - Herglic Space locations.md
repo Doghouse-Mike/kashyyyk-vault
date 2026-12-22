@@ -1,16 +1,24 @@
 ---
 title: "Category:Herglic Space locations"
+aliases:
+  - "Category:Herglic Space locations"
+source: "https://starwars.fandom.com/wiki/Category:Herglic_Space_locations"
+revision: 14904824
+archived: 2026-12-21
+categories:
+  - "[[Category - Colonies locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Herglic Space locations
+Locations in [[Herglic Space - Legends|Herglic Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (10)
+## Pages in this category (11)
 
+- [[Category - Giju locations|Category:Giju locations]]
 - [[Caulbon]]
 - [[Caulbon system - Legends|Caulbon system/Legends]]
 - [[Giju]]

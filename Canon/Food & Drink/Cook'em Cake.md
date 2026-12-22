@@ -1,8 +1,8 @@
 ---
 title: "Cook'em Cake"
 source: "https://starwars.fandom.com/wiki/Cook'em_Cake"
-revision: 15877083
-archived: 2026-12-02
+revision: 15895496
+archived: 2026-12-21
 categories:
   - "[[Category - Cakes]]"
   - "[[Category - Canon articles]]"
@@ -24,14 +24,14 @@ tags:
 > | Other ingredients | Artificial [[Berry\|berry]]-scented [[Jelly\|jelly]][^MOF-1] |
 > | Edible by | • [[Heptooinian\|Heptooinians]][^MOF-1]<br>• [[Human\|Humans]][^MOF-1] |
 
-> "*Where are the Cook’em Cakes?*"
+> "*Where are the Cook'em Cakes?*"
 >
 > ―Haki Zeophrine, after returning to her and Chemish Runazha's safe house on Coruscant
 >
 
 **Cook'em Cakes** were a type of small instant [[Cake|cake]] that were stored in packets and [[Diet|edible]] by [[Heptooinian|Heptooinians]] and [[Human|humans]]. The cakes would instantly form after the packet was opened, with its [[Jelly|jelly]] giving off an artificial [[Berry|berry]] scent. The Heptooinian [[Spy|spy]] [[Haki Zeophrine]] kept Cook'em Cakes at her [[Haki Zeophrine's safe house|safe house]] on the [[Planet|planet]] [[Coruscant]] in [[19 BBY]].
 
-Zeophrine shared the cakes with her apprentice, [[Chemish Runazha]], while the Heptooinian was alive. Later at some point between 6 [['ABY-BBY' dating system|BBY]] and [[5 BBY]]—after Zeophrine had died—Runazha purchased two cakes from a [[Chemish's favorite corner store|corner store]] on Coruscant and brought them to Zeophrine's gravestone. There, Runazha ate the cakes while talking with their deceased mentor.
+Zeophrine shared the cakes with her apprentice, [[Chemish Runazha]]. Later, at some point between [[6 BBY]] and [[5 BBY]]—after Zeophrine's [[Death|death]]—Runazha purchased two cakes from a [[Chemish's favorite corner store|corner store]] on Coruscant and brought them to Zeophrine's gravestone. There, Runazha ate the cakes while talking with their deceased mentor.
 
 ## Description
 
@@ -39,23 +39,21 @@ Cook'em Cakes were a type of small [[Cake|cake]] filled with an artificial [[Ber
 
 ## History
 
-> "*I brought you one, Haki. It’s your favorite. I remembered.*"
+> "*I brought you one, Haki. It's your favorite. I remembered.*"
 >
-> ―Chemish Runazha to Haki Zeophrine's gravestone
+> ―Chemish Runazha, to Haki Zeophrine's gravestone
 >
 
-![Cook'em Cakes were sold on the planet Coruscant|300](https://static.wikia.nocookie.net/starwars/images/6/66/Coruscant_landscape_RotS.png/revision/latest/scale-to-width-down/800)
+![Cook'em Cakes were sold on the planet Coruscant.|300](https://static.wikia.nocookie.net/starwars/images/6/66/Coruscant_landscape_RotS.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Cook'em Cakes were sold on the planet Coruscant
+> Cook'em Cakes were sold on the planet Coruscant.
 
-Cook'em Cakes were sold on the planet Coruscant
+Cook'em Cakes were sold on the planet Coruscant.
 
-The cakes were a favorite of the [[Imperial Intelligence]] [[Spy|spy]] and Heptooinian [[Haki Zeophrine]], who kept Cook'em Cakes in the [[Haki Zeophrine's safe house|safe house]] she and her apprentice, [[Chemish Runazha]], shared on the [[Planet|planet]] [[Coruscant]] early into the [[Imperial Era|reign]] of the [[Galactic Empire]].[^MOF-1] In [[19 BBY]],[^Date-3] Zeophrine returned to the safe house to meet with Runazha and fumbled through its cabinets until she found a packet of Cook'em Cakes. When she opened it, she noticed the sweet jelly that gave off an aroma as it took form. Another time not long afterward, when Zeophrine returned from a [[Investigation into the framing of the Jedi|mission]] with [[Senator]] [[Bail Prestor Organa|Bail Organa]], she and Runahaza conversed and ate several Cook'em Cakes together while the latter informed their mentor of Coruscant's happenings while she had been away.[^MOF-1]
+The cakes were a favorite of [[Imperial Intelligence]] [[Spy|spy]] and Heptooinian [[Haki Zeophrine]], who kept Cook'em Cakes in the [[Haki Zeophrine's safe house|safe house]] shared with her apprentice, [[Chemish Runazha]], on the [[Planet|planet]] [[Coruscant]] early into the [[Imperial Era|reign]] of the [[Galactic Empire]].[^MOF-1] In [[19 BBY]],[^Date-3] Zeophrine returned to the safe house to meet with Runazha and fumbled through its cabinets until she found a packet of Cook'em Cakes. When she opened it, she noticed the sweet jelly that gave off an aroma as it took form. Another time not long afterward, when Zeophrine returned from a [[Investigation into the framing of the Jedi|mission]] with [[Senator]] [[Bail Prestor Organa|Bail Organa]], she and Runazha conversed and ate several Cook'em Cakes together while the latter informed their mentor of Coruscant's happenings during her absence.[^MOF-1]
 
-By [[6 BBY]],[^EOA-Start-Date-4] Zeophrine had [[Death|passed away]] and Runazha had become a spy for the [[Imperial Security Bureau]].[^EOA-2] At some point between 6 [['ABY-BBY' dating system|BBY]] and [[5 BBY]],[^EOA-End-Date-5] Runazha reflected on how glamorous and exciting spying had felt while at Zeophrine's safe house with the Cook'em Cakes, only to realize how isolating it could be while they were on a [[Infiltration of the Student Action Alliance|mission]] on the planet [[Ghorman]]. After completing their mission on Ghorman, Runazha returned to Coruscant where they visited their [[Chemish's favorite corner store|favorite corner store]] and purchased two Cook'em Cakes and bouquet of [[Flower|flowers]]. They then traveled to a Coruscant [[Unidentified park (Coruscant)|park]] where sat on a bench near Zeophrine's gravestone and offered the Heptooinian one of the cakes, noting that they had remembered the cakes were Zeophrine's favorite.[^EOA-2]
-
-While eating the other cake, Runazha talked with their deceased mentor about the Ghorman mission and their new found doubts with the Empire. After finishing their cake they looked at Zeophrine's untouched cake and asked if she would mind. Runazha spoke about their next mission and asked for Zeophrine's advice while they ate the second cake. Eventually Runazha was interrupted by a [[Unidentified maintenance man|maintenance man]] who informed them that the park was closing soon and asked if they were visiting a friend. Runazha answered in the affirmative before tossing the foil wrappers from the cakes in the [[Gender|man's]] bucket and exiting the park.[^EOA-2]
+By [[6 BBY]],[^EOA-Start-Date-4] Zeophrine had [[Death|passed away]] and Runazha had become a spy for the [[Imperial Security Bureau]].[^EOA-2] At some point between 6 [['ABY-BBY' dating system|BBY]] and [[5 BBY]],[^EOA-End-Date-5] Runazha visited their [[Chemish's favorite corner store|favorite corner store]] on Coruscant and purchased two Cook'em Cakes and bouquet of [[Flower|flowers]]. They then traveled to a Coruscant [[Unidentified park (Coruscant)|park]], where they sat on a bench near Zeophrine's gravestone and offered the Heptooinian one of the cakes, noting that they remembered the cakes were Zeophrine's favorite. While eating the other cake, Runazha talked with their deceased mentor about their recent [[Infiltration of the Student Action Alliance|mission]] for the Empire as well as their newfound doubts with the Empire. After finishing eating, they looked at Zeophrine's untouched cake and asked if she would mind. Runazha spoke about their next mission and asked for Zeophrine's advice while they ate the second cake. Eventually, Runazha was interrupted by a [[Unidentified maintenance man|maintenance man]] who informed them that the park was closing soon. Runazha tossed the foil wrappers from the cakes in the [[Gender|man's]] bucket and left the park.[^EOA-2]
 
 ## Behind the scenes
 

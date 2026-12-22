@@ -3,14 +3,13 @@ title: "Staven Kremmos/Legends"
 aliases:
   - "Staven Kremmos/Legends"
 source: "https://starwars.fandom.com/wiki/Staven_Kremmos/Legends"
-revision: 15466198
-archived: 2026-12-03
+revision: 15896935
+archived: 2026-12-21
 categories:
   - "[[Category - Engineers]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Naboo]]"
-  - "[[Category - Vehicle designers]]"
 counterpart: "[[Staven Kremmos]]"
 continuity: "Legends"
 kind: "Characters"

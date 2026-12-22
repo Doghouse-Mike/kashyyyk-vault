@@ -1,18 +1,27 @@
 ---
 title: "Category:Danjar sector locations"
+aliases:
+  - "Category:Danjar sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Danjar_sector_locations"
+revision: 14866014
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Danjar sector locations
+Locations in the [[Danjar sector - Legends|Danjar sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (30)
+## Pages in this category (32)
 
 - [[Abtin]]
 - [[Abtin system]]
+- [[Category - Engebo V locations|Category:Engebo V locations]]
+- [[Category - Rhamsis Callo locations|Category:Rhamsis Callo locations]]
 - [[Chagaria system]]
 - [[Chagaria system - Legends|Chagaria system/Legends]]
 - [[Engebo]]

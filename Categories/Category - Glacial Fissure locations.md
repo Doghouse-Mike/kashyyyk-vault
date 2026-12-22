@@ -1,11 +1,17 @@
 ---
 title: "Category:Glacial Fissure locations"
+aliases:
+  - "Category:Glacial Fissure locations"
+source: "https://starwars.fandom.com/wiki/Category:Glacial_Fissure_locations"
+revision: 12006909
+archived: 2026-12-21
+categories:
+  - "[[Category - Hoth locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Glacial Fissure locations
+Locations in the [[Glacial Fissure]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

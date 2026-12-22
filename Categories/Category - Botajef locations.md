@@ -1,11 +1,18 @@
 ---
 title: "Category:Botajef locations"
+aliases:
+  - "Category:Botajef locations"
+source: "https://starwars.fandom.com/wiki/Category:Botajef_locations"
+revision: 14927667
+archived: 2026-12-21
+categories:
+  - "[[Category - Belsmuth sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Botajef locations
+This category is for locations on [[Botajef]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Malé-Dee/Legends"
   - "Male-Dee"
 source: "https://starwars.fandom.com/wiki/Malé-Dee/Legends"
-revision: 15866702
-archived: 2026-12-02
+revision: 15901304
+archived: 2026-12-21
 categories:
   - "[[Category - Delegation of 2000]]"
   - "[[Category - Humans]]"
@@ -30,43 +30,71 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Uyter - Legends\|Uyter]][^db-1] |
+> | Homeworld | [[Uyter - Legends\|Uyter]][^DB-1] |
 > | **Descriptive information** | |
-> | Species | [[Human - Legends\|Human]][^db-1] |
-> | Gender | [[Gender - Legends\|Male]][^db-1] |
-> | Pronouns | He/him[^db-1] |
-> | Height | 1.68 [[Meter - Legends\|meters]][^db-1] |
-> | Hair color | [[Color - Legends\|Red]][^db-1] |
-> | Eye color | Brown[^db-1] |
-> | Skin color | Light[^db-1] |
+> | Species | [[Human - Legends\|Human]][^DB-1] |
+> | Gender | [[Gender - Legends\|Male]][^DB-1] |
+> | Pronouns | He/him[^DB-1] |
+> | Height | 1.68 [[Meter - Legends\|meters]][^DB-1] |
+> | Hair color | [[Color - Legends\|Red]][^DB-1] |
+> | Eye color | Brown[^DB-1] |
+> | Skin color | Light[^DB-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Galactic Republic - Legends\|Galactic Republic]][^db-1]<br>• [[Delegation of 2000]][^db-1]<br>• [[Galactic Senate - Legends\|Galactic Senate]][^db-1] |
+> | Affiliation(s) | • [[Galactic Republic - Legends\|Galactic Republic]][^DB-1]<br>• [[Delegation of 2000]][^DB-1]<br>• [[Loyalist Committee - Legends\|Loyalist Committee]][^DB-1] |
 
-**Malé-Dee** was a [[Human - Legends|Human]] [[Gender - Legends|male]] [[Senator - Legends|senator]] who represented [[Uyter - Legends|Uyter]] near the end of the [[Clone Wars - Legends|Clone Wars]], serving as a member of the [[Loyalist Committee - Legends|Loyalist Committee]] and later the [[Delegation of 2000]].
+**Malé-Dee** was a [[Human - Legends|Human]] [[Gender - Legends|male]] [[Senator - Legends|senator]] who represented his [[Homeworld - Legends|homeworld]], the independent-minded [[Agriworld - Legends|agriworld]] [[Uyter - Legends|Uyter]], in the [[Galactic Republic - Legends|Galactic Republic's]] [[Galactic Senate - Legends|Senate]] near the end of the [[Clone Wars - Legends|Clone Wars]]. He was elected to replace the [[Assassin - Legends|assassinated]] [[Lexi Dio - Legends|Lexi Dio]]. Malé-Dee served as a member of the [[Loyalist Committee - Legends|Loyalist Committee]], and was part of a group of senators who greeted [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] upon his safe return following the [[Battle of Coruscant - Legends|Battle of Coruscant]] in [[19 BBY - Legends|19 BBY]]. Malé-Dee later joined the [[Delegation of 2000]], and was a part of a small cadre of senators who personally presented the [[Petition of 2000]] to Palpatine and called for him to relinquish his accumulated emergency powers.
 
 ## Biography
 
-![Malé-Dee in office|150](https://static.wikia.nocookie.net/starwars/images/9/93/Male-Dee2000.jpg/revision/latest/scale-to-width-down/800)
+Malé-Dee was a [[Human - Legends|Human]] [[Gender - Legends|male]] who [[Homeworld - Legends|hailed]] from[^DB-1] humble roots[^Who-s-Who-2] on the [[Mid Rim - Legends|Mid Rim]][^EAOC-3] [[Agriworld - Legends|agriworld]] [[Uyter - Legends|Uyter]], specifically the [[Visdic territories]],[^DB-1] a province on the [[Planet - Legends|planet]]. In [[20 BBY - Legends|20 BBY]],[^Dio-death-date-4] Uyter's [[Galactic Republic - Legends|Galactic Republic]] [[Senator - Legends|Senator]], [[Lexi Dio - Legends|Lexi Dio]], was [[Assassin - Legends|assassinated]][^DB-Dio-5] and an election was held on Uyter to replace her in the [[Galactic Senate - Legends|Galactic Senate]], an election that was won by Malé-Dee.[^Who-s-Who-2] Like his predecessor, Malé-Dee became a member of the [[Loyalist Committee - Legends|Loyalist Committee]],[^DB-1] a committee organized by [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] to serve as an advisory body concerning the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]].[^Who-s-Who-2] His homeworld, historically independent-minded, picked senators who championed the rights of planets and [[Sector - Legends|sectors]] to govern themselves, bristling at giving more power to[^DB-1] the Galactic Republic's [[Capital - Legends|capital]] planet[^TEA-6] [[Coruscant - Legends|Coruscant]].[^DB-1]
 
-Malé-Dee in [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine's]] office
+![Malé-Dee spoke to his friend Nee Alavar after they greeted Chancellor Palpatine following the Battle of Coruscant.|300](https://static.wikia.nocookie.net/starwars/images/9/99/PalpatineAndEntourage-ROTS.png/revision/latest/scale-to-width-down/800)
 
-A [[Human - Legends|Human]] [[Gender - Legends|male]], Malé-Dee was a native of the [[Planet - Legends|planet]] [[Uyter - Legends|Uyter]], hailing from the world's [[Visdic territories]].[^db-1] In [[20 BBY - Legends|20 BBY]],[^DioDeath-2] during the [[Clone Wars - Legends|Clone Wars]] between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]], his homeworld's [[Senator - Legends|senator]] in the Republic's [[Galactic Senate - Legends|Galactic Senate]], [[Lexi Dio - Legends|Lexi Dio]], was [[Death - Legends|assassinated]]. The citizens of Uyter eventually elected Malé-Dee to occupy the senatorial position she held.[^Who-s-Who-3] Like his predecessor,[^db-1] he became a member of [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine's]] [[Loyalist Committee - Legends|Loyalist Committee]].[^CSWE-4]
+> [!quote] Image text
+> Malé-Dee spoke to his friend Nee Alavar after they greeted Chancellor Palpatine following the Battle of Coruscant.
 
-It was believed by his constituents that Malé-Dee would be less outspoken than his predecessor, and would take her place on the Loyalist Committee. Malé-Dee proved them wrong, however, and he too grew suspicious over [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine's]] growing power over the Senate. Near the end of the war, Malé-Dee joined the [[Delegation of 2000]], which presented Palpatine with the [[Petition of 2000]]; this document called for the Supreme Chancellor to relinquish his burgeoned powers at the war's conclusion, and denounced the renewed position of [[Moff - Legends|Moff]]. Palpatine was enraged by the screed, declaring its signatories to be traitors.[^ROTS-novel-5]
+Malé-Dee spoke to his friend Nee Alavar after they greeted Chancellor Palpatine following the Battle of Coruscant.
+
+In [[19 BBY - Legends|19 BBY]],[^ROTS-Date-7] following the [[Battle of Coruscant - Legends|Battle of Coruscant]], Malé-Dee was among a group of senators who gathered in front of the [[Republic Executive Building - Legends|Republic Executive Building]] on Coruscant to greet [[Chancellor - Legends|Chancellor]] Palpatine, who had been rescued from [[Prison - Legends|captivity]] aboard the Separatist [[Flagship - Legends|flagship]] during the battle. As Palpatine disembarked from a [[Jedi shuttlebus - Legends|Jedi shuttlebus]] with his rescuers, the [[Jedi - Legends|Jedi]] [[Anakin Skywalker - Legends|Anakin Skywalker]] and [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], Malé-Dee and the other dignitaries stepped forward. Malé-Dee followed behind as they walked into the building, speaking with his[^ROTS-8] friend[^Who-s-Who-2] [[Nee Alavar - Legends|Nee Alavar]].[^ROTS-8] The event was monitored by [[Armand Isard - Legends|Armand Isard]], head of the [[Senate Bureau of Intelligence - Legends|Senate Bureau of Intelligence]], who considered Malé-Dee as one of the "usual bunch" of members of the [[Delegation of 2000]], a group opposed to Palpatine's emergency powers. Isard was surprised that a secret meeting between Senators [[Des'sein]], [[Largetto]], and [[Fang Zar - Legends|Fang Zar]] was occurring nearby while Malé-Dee and others were greeting the Chancellor.[^MF-9]
+
+In the following [[Standard day - Legends|days]], Malé-Dee signed on to the [[Petition of 2000]], a document which called for Chancellor Palpatine to relinquish the emergency powers he had accumulated during the course of the war[^CSWE-10] and do away with his new [[Sector Governance Decree - Legends|system]] of regional [[Governor - Legends|governorship]].[^DB-1] Although he was not present during the petition's early brainstorming meetings,[^Who-s-Who-2] Malé-Dee was part of a group of Delegation senators who personally presented the document to Palpatine in his [[Chancellor's Suite - Legends|office]] in the Executive Building. They were observed by [[Jedi Knight - Legends|Knight]] Skywalker, who noted that neither Alavar nor Malé-Dee spoke during the meeting and hypothesized that they needed each other for emotional support. The meeting was led by Senator [[Padmé Amidala - Legends|Padmé Amidala]], who expressed the Delegation's concerns about Palpatine's amendments to the [[Galactic Constitution - Legends|Galactic Constitution]]. Palpatine told them that his powers would expire at the end of the [[Clone Wars - Legends|Clone Wars]], and then dismissed them from his office.[^ROTS-novel-11] Not long after, Palpatine [[Declaration of a New Order|reorganized]] the Republic into the [[Galactic Empire - Legends|Galactic Empire]],[^ROTS-8] and members of the Delegation began to be [[Senatorial arrests - Legends|arrested]].[^Who-s-Who-2]
 
 ## Personality and traits
 
-The [[Color - Legends|light]]-skinned and brown [[Eye - Legends|eyed]] senator stood at 1.68 [[Meter - Legends|meters]].[^db-1] Malé-Dee's hairstyle, styled in a way that signified a plea for peace, had his red [[Hair - Legends|hair]] start at the top of his forehead and run over his skull before terminating at the nape of his neck.[^CSWE-4] He had a unique appearance[^Scrapbook-6] and fashion statements were important to him.[^Who-s-Who-3] Compared to Lexi Dio, he was considerably less confrontational and more soft-spoken.[^db-1]
+![Malé-Dee had an unique appearance enhanced by his clothing and hair.|150](https://static.wikia.nocookie.net/starwars/images/9/93/Male-Dee2000.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Malé-Dee had an unique appearance enhanced by his clothing and hair.
+
+Malé-Dee had an unique appearance enhanced by his clothing and hair.
+
+Malé-Dee was [[Color - Legends|light]]-skinned and brown [[Eye - Legends|eyed]], and stood at a height of 1.68 [[Meter - Legends|meters]].[^DB-1] Malé-Dee's red [[Hair - Legends|hair]] was styled in a way that signified a plea for peace, with it starting at the top of his forehead and running over his skull before terminating at the nape of his neck.[^CSWE-10] He had a unique appearance,[^Scrapbook-12] and fashion statements were important to him.[^Who-s-Who-2]
+
+Compared to Lexi Dio, he was considerably less confrontational and more soft-spoken,[^DB-1] but nonetheless believed that Chancellor Palpatine may respond if he knew there was a large group of senators disaffected with his policies.[^ROTSVD-13] After presenting the Petition of 2000 to him, he was disappointed that the motion had proven ineffectual, and came to realize that the Petition had handed Palpatine a list of his enemies. Malé-Dee was a close friend of Nee Alavar, a fellow Delegation senator.[^Who-s-Who-2]
 
 ## Equipment
 
-Malé-Dee's unique appearance was enhanced[^Scrapbook-6] by the traditional[^Who-s-Who-3] [[Visdic body wrappings]] he wore.[^Scrapbook-6] The wrappings, denoting his humble roots, were from the Visdic territories of Uyter.[^Who-s-Who-3]
+Malé-Dee's unique appearance was enhanced[^Scrapbook-12] by the traditional [[Visdic body wrappings]] he wore. The wrappings, denoting his humble roots, were from[^Who-s-Who-2] his native Visdic territories on Uyter.[^DB-1]
 
 ## Behind the scenes
 
-Malé-Dee first appeared in the [[Star Wars - Revenge of the Sith (novelization)|novelization]] of the final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Revenge of the Sith*]], written by [[Matthew Stover]][^ROTS-novel-5] and released on [[April 2]], [[2005]].[^ROTS-novel-release-date-7] In *Revenge of the Sith* itself, Malé-Dee's portrayal was credited to [[Kee Chan]],[^ROTS-8] with the landing pad scenes featuring the character shot at [[Fox Studios, Sydney]] on [[July 22]], 2003.[^MakingOf-9] A scene featuring the character bringing the Petition of 2000 to the Supreme Chancellor was cut from the film[^ROTS-8] but adapted in the novelization.[^ROTS-novel-5]
+> "*He's got a great look. He actually looks like the visual reference, the concept art, developed for the character.*"
+>
+> ―Casting director Christine King, on Kee Chan's portrayal of Malé-Dee
+>
 
-Malé-Dee's name comes from his simple identification as "Male Senator" during pre-production character design.[^Who-s-Who-3] He was first pictured prior to the release of *Revenge of the Sith* by *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]*, written by [[Ryder Windham]][^Scrapbook-6] and released simultaneous to the *Revenge of the Sith* novelization[^ROTS-novel-release-date-7] on April 2, 2005,[^Date-10] though his name was misspelled as "Malé Dee."[^Scrapbook-6]
+Malé-Dee first appeared in the [[Star Wars - Revenge of the Sith (novelization)|novelization]] of the final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Revenge of the Sith*]], written by [[Matthew Stover]][^ROTS-novel-11] and released on [[April 2]], [[2005]].[^ROTS-novel-release-date-15] Prior to the release of the film on [[May 19]], 2005,[^YbY-16] Malé-Dee's portrayal by [[Kee Chan]] was revealed by the production update "Episode III Casting Updates" posted on [[StarWars.com]] on [[June 26]], [[2003]].[^Casting-Updates-17] Casting director [[Christine King]] picked Chan because she believed he looked like the concept art that had been made for the character.[^King-of-Casting-14]
+
+![Malé-Dee and other senators during filming for the landing platform scene.|300](https://static.wikia.nocookie.net/starwars/images/9/91/AwaitingTheChancellor-SithSnapshots.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Malé-Dee and other senators during filming for the landing platform scene.
+
+Malé-Dee and other senators during filming for the landing platform scene.
+
+In *Revenge of the Sith* itself, Malé-Dee's portrayal was credited to Kee Chan,[^ROTS-8] with the landing pad scenes featuring the character shot at [[Fox Studios, Sydney]] on [[July 22]], 2003.[^MakingOf-18] A scene featuring the character bringing the Petition of 2000 to the Supreme Chancellor[^ROTS-Deleted-Scene-19] was filmed a week earlier on July 15,[^MakingOf-18] but was cut from the film.[^ROTS-8] It was, however, adapted in the novelization.[^ROTS-novel-11]
+
+Malé-Dee's name comes from his simple identification as "Male Senator" during pre-production character design.[^Who-s-Who-2] Prior to the novelization's release, the "[[Prequel Update]]" portion of the [[Star Wars Insider 76|seventy-sixth]] issue of *[[Star Wars Insider]]*,[^Prequel-Update-20] published [[May 18]], [[2004]],[^SWI-76-release-date-21] used the spelling "Male Dee" while also revealing the appearance of the character in the film's deleted scene.[^Prequel-Update-20] Additionally, the spelling "Malé Dee" was used by *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]*, written by [[Ryder Windham]][^Scrapbook-12] and released simultaneous to the *Revenge of the Sith* novelization[^ROTS-novel-release-date-15] on April 2.[^Date-22]
 
 ## Appearances
 
@@ -78,32 +106,63 @@ Malé-Dee's name comes from his simple identification as "Male Senator" during p
 ## Sources
 
 - [Episode III Casting Updates](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/news20030626.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/news20030626.html) is defunct) (First mentioned) (Indirect mention only)
-- *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]* (as Malé Dee) (First pictured, simultaneous with *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*)
-- *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First pictured, simultaneous with *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]*)
+- [[Episode III Set Diary]] - [The King of Casting](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030626.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (Indirect mention only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Star Sightings]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]] (Indirect mention only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 76|*Star Wars Insider* 76]] (First pictured) (as Male Dee)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Best of Hyperspace]]" — [[Star Wars Insider 77|*Star Wars Insider* 77]] (Picture only)
+- [[Making Episode III Webdocs]] - [The Creatures of Episode III](http://www.starwars.com/hyperspace/member/me3/15.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
+- [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]]
+- *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]* (as Malé Dee)
+- *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
+- *[[The Making of Star Wars Revenge of the Sith]]*
 - [Unrest in the Senate](https://web.archive.org/web/20080419055744/https://www.starwars.com/databank/updates/news20050511.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20050511.html) is defunct)
 - [Episode III Easter Egg Hunt](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) is defunct)
+- *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
+- [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
+- *[[Obsessed With Star Wars]]*
 - *[[The Complete Star Wars Encyclopedia]]*
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Dio, Lexi](https://web.archive.org/web/20100210005614/http://starwars.com/databank/character/lexidio/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/lexidio/index.html) is defunct)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Malé-Dee](https://web.archive.org/web/20100210015452/http://starwars.com/databank/character/maledee/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/maledee/index.html) is defunct)
 
 ## Notes and references
 
-[^db-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Malé-Dee](https://web.archive.org/web/20100210015452/http://starwars.com/databank/character/maledee/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/maledee/index.html) is defunct)
-[^DioDeath-2]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Republic HoloNet News Core Edition 15 - 3 - 29|Republic HoloNet News Core Edition 15:3:29]]" — [[Star Wars Insider 76|*Star Wars Insider* 76]] is set on the date 15:3:29, which corresponds to [[20 BBY - Legends|20 BBY]] according to the reasoning here.
-[^Who-s-Who-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
-[^CSWE-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 280 ("Malé-Dee")
-[^ROTS-novel-5]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
-[^Scrapbook-6]: *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]*
-[^ROTS-novel-release-date-7]: [Matthew Woodring Stover](https://web.archive.org/web/20070701172926/https://www.randomhouse.com/author/results.pperl?authorid=30059) on [Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://web.archive.org/web/20060812111353/http://www.randomhouse.com)  ([original site](https://www.randomhouse.com/author/results.pperl?authorid=30059) is defunct)
+[^DB-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Malé-Dee](https://web.archive.org/web/20100210015452/http://starwars.com/databank/character/maledee/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/maledee/index.html) is defunct)
+[^Who-s-Who-2]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
+[^EAOC-3]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) — Based on corresponding data for the [[Uyter system - Legends|Uyter system]]
+[^Dio-death-date-4]: *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* states that Malé-Dee has been on the [[Loyalist Committee - Legends|Loyalist Committee]] for one [[Standard year - Legends|year]] following the [[Assassin - Legends|assassination]] of [[Lexi Dio - Legends|Lexi Dio]], during the events of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], which *[[The New Essential Chronology]]* dates to [[19 BBY - Legends|19 BBY]]. Thus, Dio was [[Death - Legends|killed]] in [[20 BBY - Legends|20 BBY]].
+[^DB-Dio-5]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Dio, Lexi](https://web.archive.org/web/20100210005614/http://starwars.com/databank/character/lexidio/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/lexidio/index.html) is defunct)
+[^TEA-6]: *[[The Essential Atlas]]*
+[^ROTS-Date-7]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] to [[19 BBY - Legends|19 BBY]].
 [^ROTS-8]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^MakingOf-9]: *[[The Making of Star Wars Revenge of the Sith]]*
-[^Date-10]: [Revenge of the Sith Scrapbook (Star Wars)](https://www.amazon.com/Revenge-Sith-Scrapbook-Star-Wars/dp/0375826114) on [Amazon.com](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20160528170422/https://www.amazon.com/Revenge-Sith-Scrapbook-Star-Wars/dp/0375826114))
+[^MF-9]: [[Millennium Falcon (novel)|*Millennium Falcon*]]
+[^CSWE-10]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 280 ("Malé-Dee")
+[^ROTS-novel-11]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
+[^Scrapbook-12]: *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]*
+[^ROTSVD-13]: *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
+[^King-of-Casting-14]: [[Episode III Set Diary]] - [The King of Casting](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030626.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
+[^ROTS-novel-release-date-15]: [Matthew Woodring Stover](https://web.archive.org/web/20070701172926/https://www.randomhouse.com/author/results.pperl?authorid=30059) on [Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://web.archive.org/web/20060812111353/http://www.randomhouse.com)  ([original site](https://www.randomhouse.com/author/results.pperl?authorid=30059) is defunct)
+[^YbY-16]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
+[^Casting-Updates-17]: [Episode III Casting Updates](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/news20030626.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/news20030626.html) is defunct)
+[^MakingOf-18]: *[[The Making of Star Wars Revenge of the Sith]]*
+[^ROTS-Deleted-Scene-19]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] Deleted Scene: Confronting the Chancellor
+[^Prequel-Update-20]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Prequel Update]]" — [[Star Wars Insider 76|*Star Wars Insider* 76]]
+[^SWI-76-release-date-21]: [The Artists of Episode III in *Insider* #76](https://web.archive.org/web/20050402023141/https://www.starwars.com/community/news/2004/04/news20040423.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2004/04/news20040423.html) is defunct)
+[^Date-22]: [Revenge of the Sith Scrapbook (Star Wars)](https://www.amazon.com/Revenge-Sith-Scrapbook-Star-Wars/dp/0375826114) on [Amazon.com](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20160528170422/https://www.amazon.com/Revenge-Sith-Scrapbook-Star-Wars/dp/0375826114))
 
 In other languages
 

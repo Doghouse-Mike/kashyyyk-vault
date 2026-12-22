@@ -1,8 +1,8 @@
 ---
 title: "Taskforce Shen"
 source: "https://starwars.fandom.com/wiki/Taskforce_Shen"
-revision: 15771782
-archived: 2026-12-03
+revision: 15886623
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic Special Forces units]]"
   - "[[Category - Legends articles]]"
@@ -11,7 +11,7 @@ continuity: "Legends"
 tags:
   - fandom/starwars
 ---
-**Taskforce Shen** was a [[Alliance Special Forces - Legends|SpecForce]] unit in the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. The unit was composed of two [[Infiltrator (starfighter)|Infiltrator]] [[Platoon - Legends|platoons]], a [[Pathfinders - Legends|Pathfinder]] platoon, and two technical squads.
+**Taskforce Shen** was a [[Alliance Special Forces - Legends|SpecForce]] unit in the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. The unit was composed of two [[Infiltrators - Legends|Infiltrator]] [[Platoon - Legends|platoons]], a [[Pathfinders - Legends|Pathfinder]] platoon, and two technical squads.
 
 Taskforce Shen was primarily active in the [[Mid Rim - Legends|Mid Rim]] region.
 

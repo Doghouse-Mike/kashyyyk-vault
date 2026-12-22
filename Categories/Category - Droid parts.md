@@ -1,15 +1,28 @@
 ---
 title: "Category:Droid parts"
+aliases:
+  - "Category:Droid parts"
+source: "https://starwars.fandom.com/wiki/Category:Droid_parts"
+revision: 14119648
+archived: 2026-12-21
+categories:
+  - "[[Category - Components]]"
+  - "[[Category - Droid technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Droid|droid]] parts.
 
-# Droid parts
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Equipamiento_droide)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Droid_par%C3%A7alar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (223)
+## Pages in this category (238)
 
 - [['Knack' Restraining bolt|"Knack" Restraining bolt]]
 - [['Lifeline' Astrogation Buffer|"Lifeline" Astrogation Buffer]]
@@ -47,6 +60,21 @@ tags:
 - [[Broadband antenna - Legends|Broadband antenna/Legends]]
 - [[Burtt acoustic signaler]]
 - [[Capacitor]]
+- [[Category - Droid armor|Category:Droid armor]]
+- [[Category - Droid interfaces|Category:Droid interfaces]]
+- [[Category - Droid limbs and body parts|Category:Droid limbs and body parts]]
+- [[Category - Droid lubricant containers|Category:Droid lubricant containers]]
+- [[Category - Droid modules|Category:Droid modules]]
+- [[Category - Droid motivators|Category:Droid motivators]]
+- [[Category - Droid processors|Category:Droid processors]]
+- [[Category - Droid sensors|Category:Droid sensors]]
+- [[Category - Droid shields|Category:Droid shields]]
+- [[Category - Droid tools and equipment|Category:Droid tools and equipment]]
+- [[Category - Droid weaponry|Category:Droid weaponry]]
+- [[Category - Slingshot's droideka configurations|Category:Slingshot's droideka configurations]]
+- [[Category - Sprocket's chairs and remote parts|Category:Sprocket's chairs and remote parts]]
+- [[Category - Translator units|Category:Translator units]]
+- [[Category - Tuya's grenade launchers and droid parts|Category:Tuya's grenade launchers and droid parts]]
 - [[CC-voice modulator]]
 - [[CG4XB Expanded Program Memory Core]]
 - [[Chronological circuitry]]

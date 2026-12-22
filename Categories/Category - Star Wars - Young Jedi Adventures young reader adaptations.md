@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars: Young Jedi Adventures young reader adaptations"
+aliases:
+  - "Category:Star Wars: Young Jedi Adventures young reader adaptations"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Young_Jedi_Adventures_young_reader_adaptations"
+revision: 15732257
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon Young Readers]]"
+  - "[[Category - Star Wars - Young Jedi Adventures]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Young Jedi Adventures young reader adaptations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

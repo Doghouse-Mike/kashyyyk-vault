@@ -1,11 +1,19 @@
 ---
 title: "Category:New Class starship classes"
+aliases:
+  - "Category:New Class starship classes"
+source: "https://starwars.fandom.com/wiki/Category:New_Class_starship_classes"
+revision: 14103977
+archived: 2026-12-22
+categories:
+  - "[[Category - Republic Engineering Corporation products]]"
+  - "[[Category - Starship classes of the New Republic]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# New Class starship classes
+For starships developed by the [[New Class Modernization Program]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

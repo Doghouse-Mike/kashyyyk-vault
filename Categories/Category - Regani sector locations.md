@@ -1,11 +1,17 @@
 ---
 title: "Category:Regani sector locations"
+aliases:
+  - "Category:Regani sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Regani_sector_locations"
+revision: 14924501
+archived: 2026-12-22
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Regani sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

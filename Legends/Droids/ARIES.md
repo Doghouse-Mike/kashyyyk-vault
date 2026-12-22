@@ -1,8 +1,8 @@
 ---
 title: "ARIES"
 source: "https://starwars.fandom.com/wiki/ARIES"
-revision: 15343422
-archived: 2026-12-02
+revision: 15904877
+archived: 2026-12-21
 categories:
   - "[[Category - Droids of Iokath]]"
   - "[[Category - Droids with masculine programming]]"

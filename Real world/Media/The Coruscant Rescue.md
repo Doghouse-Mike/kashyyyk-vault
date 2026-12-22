@@ -1,8 +1,8 @@
 ---
 title: "The Coruscant Rescue"
 source: "https://starwars.fandom.com/wiki/The_Coruscant_Rescue"
-revision: 15015894
-archived: 2026-12-03
+revision: 15895567
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 articles and stories]]"
   - "[[Category - Comics that need plot summary]]"
@@ -35,6 +35,7 @@ tags:
 ### Collected in
 
 - [[LEGO Star Wars 119|*LEGO Star Wars* 119]]
+- *[[LEGO Star Wars Comic 33 - Eiskalte Action!|LEGO Star Wars Comic 33: Eiskalte Action!]]*
 
 ## Appearances
 

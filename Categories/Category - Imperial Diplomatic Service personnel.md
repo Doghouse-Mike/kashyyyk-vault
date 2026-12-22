@@ -1,11 +1,23 @@
 ---
 title: "Category:Imperial Diplomatic Service personnel"
+aliases:
+  - "Category:Imperial Diplomatic Service personnel"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Diplomatic_Service_personnel"
+revision: 14533479
+archived: 2026-12-22
+categories:
+  - "[[Category - Diplomats]]"
+  - "[[Category - Sith Empire individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **members** of the [[Imperial Diplomatic Service]] of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
-# Imperial Diplomatic Service personnel
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_du_Service_Diplomatique_Imp%C3%A9rial)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0mparatorluk_Diplomasi_Servisi_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

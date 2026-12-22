@@ -1,15 +1,43 @@
 ---
 title: "Category:Humans"
+aliases:
+  - "Category:Humans"
+source: "https://starwars.fandom.com/wiki/Category:Humans"
+revision: 13605367
+archived: 2026-12-21
+categories:
+  - "[[Category - Human culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is the [[In-universe|in-universe]] category for members of the [[Human|human]] [[Species|species]].
 
-# Humans
+In other languages
+
+- [dansk](https://starwars.fandom.com/da/wiki/Kategori:Mennesker)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Menschen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Humanos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Humain)
+- [한국어](https://starwars.fandom.com/ko/wiki/%EB%B6%84%EB%A5%98:%EC%9D%B8%EA%B0%84)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Umani)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%93%E1%83%90%E1%83%9B%E1%83%98%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [magyar](https://starwars.fandom.com/hu/wiki/Kateg%C3%B3ria:Emberek)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Mensen)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E4%BA%BA%E9%96%93)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Ludzie)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Humanos)
+- [română](https://starwars.fandom.com/ro/wiki/Categorie:Oameni)
+- [српски / srpski](https://starwars.fandom.com/sr/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%98%D0%B0:%D0%89%D1%83%D0%B4%D0%B8)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Ihmiset)
+- [svenska](https://starwars.fandom.com/sv/wiki/Kategori:M%C3%A4nniskor)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0nsanlar)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9B%D1%8E%D0%B4%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (16,715)
+## Pages in this category (16,742)
 
 - [['Avenger'|"Avenger"]]
 - [['Backdraft'|"Backdraft"]]
@@ -17,6 +45,7 @@ tags:
 - [['Blackout'|"Blackout"]]
 - [['Breach'|"Breach"]]
 - [['Chaser'|"Chaser"]]
+- [['Dark Curse'|"Dark Curse"]]
 - [['Dread'|"Dread"]]
 - [['Duchess'|"Duchess"]]
 - [['Ember'|"Ember"]]
@@ -951,6 +980,7 @@ tags:
 - [[B4711]]
 - [[Ba'teil Skaveez]]
 - [[Baan]]
+- [[Baath brothers - Legends|Baath brothers/Legends]]
 - [[Bab Esrus]]
 - [[Bab-Udun]]
 - [[Babel Torsch]]
@@ -1009,7 +1039,5 @@ tags:
 - [[Ballala]]
 - [[Ballard]]
 - [[Ballax]]
-- [[Ballia Noaddo]]
-- [[Ballin Dreshig]]
 
-*…and 15,715 more — see this note's backlinks.*
+*…and 15,742 more — see this note's backlinks.*

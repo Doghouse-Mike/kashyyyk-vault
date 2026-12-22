@@ -1,8 +1,8 @@
 ---
 title: "B'omarr catacombs"
 source: "https://starwars.fandom.com/wiki/B'omarr_catacombs"
-revision: 15459345
-archived: 2026-12-02
+revision: 15895197
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dune Sea locations]]"

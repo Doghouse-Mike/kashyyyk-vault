@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Shikaakwa"
+aliases:
+  - "Category:Battles of Shikaakwa"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Shikaakwa"
+revision: 15450378
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Tython system]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Shikaakwa
+Battles, missions, conflicts, etc. on or around [[Shikaakwa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

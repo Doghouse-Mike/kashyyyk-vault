@@ -4,8 +4,8 @@ aliases:
   - "Celestial-Rakata Conflict"
   - "Celestial-Rakata War"
 source: "https://starwars.fandom.com/wiki/Rakatan_revolt"
-revision: 15789174
-archived: 2026-12-02
+revision: 15893161
+archived: 2026-12-21
 categories:
   - "[[Category - Celestial culture]]"
   - "[[Category - Conflicts during the Pre-Republic era]]"
@@ -20,7 +20,7 @@ tags:
 > [!infobox|battle300] Rakatan revolt
 > | | |
 > |---|---|
-> | Previous | [[Rakatan Debacle\|Battle between the Kwa and the Rakata]][^DOTJ-4-1] |
+> | Previous | [[Rakatan Debacle]][^DOTJ-4-1] |
 > | Next | [[War against Celestial client species]][^EGtW-2] |
 > | Beginning | At least by c. [[35,000 BBY]][^Infinite-Empire-date-3] |
 > | End | c. [[30,000 BBY]][^TEA-4] |

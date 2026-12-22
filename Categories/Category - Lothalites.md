@@ -1,11 +1,23 @@
 ---
 title: "Category:Lothalites"
+aliases:
+  - "Category:Lothalites"
+source: "https://starwars.fandom.com/wiki/Category:Lothalites"
+revision: 15568293
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Lothal]]"
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals living on or native to [[Lothal]].
 
-# Lothalites
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lothalitas)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%AD%E3%82%B6%E3%83%AA%E3%82%A2%E3%83%B3)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

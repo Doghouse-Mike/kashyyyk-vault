@@ -3,8 +3,8 @@ title: "Star Wars Insider 74"
 aliases:
   - "Insider 74"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Insider_74"
-revision: 14814199
-archived: 2026-12-03
+revision: 15900899
+archived: 2026-12-21
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Star Wars Insider issues]]"
@@ -46,7 +46,7 @@ tags:
 - [[Republic HoloNet News (Insider)|HoloNet News]] (by Pablo Hidalgo)
   - [[Republic HoloNet News Core Edition 15 - 2 - 22|Republic HoloNet News Core Edition 15:2:22]]
   - [[CIS Shadowfeed Dispatch 15 - 2 - 29 Edition|CIS Shadowfeed Dispatch 15:2:29 Edition]]
-- [[Set Piece]] — Geonosis Hidden Hangar (by [[Chris Trevas|Christopher Trevas]])
+- [[Set Piece]] — [[Dooku's hangar - Legends|Geonosis Hidden Hangar]] (by [[Chris Trevas|Christopher Trevas]])
 - [[Bookshelf]] — An Expanded Universe [[Survivor's Quest|Survivor Off on Another Quest]] (by [[Jason Fry]])
 - [[Comics Link]] — Bad To The Bone (by [[Daniel Wallace]])
 - [[Scouting the Galaxy]] (by [[Stephen J. Sansweet|Steve Sansweet]])
@@ -98,4 +98,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Star_Wars_Insider_74)
 
 - Related categories:
-- Star Wars Insider 74 articles
+- [[Category - Star Wars Insider 74 articles|Star Wars Insider 74 articles]]

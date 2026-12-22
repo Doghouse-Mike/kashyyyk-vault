@@ -1,8 +1,8 @@
 ---
 title: "Retro"
 source: "https://starwars.fandom.com/wiki/Retro"
-revision: 14757225
-archived: 2026-12-03
+revision: 15889499
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars Insider departments]]"
 kind: "Media"
@@ -47,3 +47,7 @@ tags:
 - [[Star Wars Insider Special Edition 2012|*Star Wars Insider* Special Edition 2012]] – *A Treat When You Eat!* (Reprint from *Star Wars Insider* 124)
 - [[Star Wars Insider Special Edition 2013|*Star Wars Insider* Special Edition 2013]] – *What a Wookiee!* (Reprint from *Star Wars Insider* 116)
 - [[Star Wars Insider Special Edition 2014|*Star Wars Insider* Special Edition 2014]] – *Boba's Bounty* and *On the Trail of a Slug!* (Reprints from *Star Wars Insider* 115 and *Star Wars Insider* 113)
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Retro)

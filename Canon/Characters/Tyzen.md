@@ -1,8 +1,8 @@
 ---
 title: "Tyzen"
 source: "https://starwars.fandom.com/wiki/Tyzen"
-revision: 15661552
-archived: 2026-12-03
+revision: 15895009
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire admirals and generals]]"
@@ -46,3 +46,4 @@ Tyzen was mentioned in "[[Messenger (episode)|Messenger]],"[^Messenger-1] the se
 In other languages
 
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A2%E1%83%90%E1%83%98%E1%83%96%E1%83%94%E1%83%9C%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Tyzen)

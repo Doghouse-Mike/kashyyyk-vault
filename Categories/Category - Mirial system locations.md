@@ -1,11 +1,18 @@
 ---
 title: "Category:Mirial system locations"
+aliases:
+  - "Category:Mirial system locations"
+source: "https://starwars.fandom.com/wiki/Category:Mirial_system_locations"
+revision: 15123328
+archived: 2026-12-22
+categories:
+  - "[[Category - Illisurevimurasi sector locations]]"
+  - "[[Category - Locations along the Listehol Run]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mirial system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

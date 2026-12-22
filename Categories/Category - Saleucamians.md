@@ -1,11 +1,16 @@
 ---
 title: "Category:Saleucamians"
+aliases:
+  - "Category:Saleucamians"
+source: "https://starwars.fandom.com/wiki/Category:Saleucamians"
+revision: 6647829
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Saleucamians
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

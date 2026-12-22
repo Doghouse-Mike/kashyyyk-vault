@@ -3,8 +3,8 @@ title: "Logray/Legends"
 aliases:
   - "Logray/Legends"
 source: "https://starwars.fandom.com/wiki/Logray/Legends"
-revision: 15803185
-archived: 2026-12-02
+revision: 15894402
+archived: 2026-12-21
 categories:
   - "[[Category - Bright Tree tribe]]"
   - "[[Category - Ewoks]]"
@@ -41,7 +41,7 @@ tags:
 > | Affiliation(s) | • [[Bright Tree Village - Legends\|Bright Tree Village]][^CharEnc-1]<br>• [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^CharEnc-1] |
 > | Apprentices | • [[Zarrak]][^The-First-Apprentice-3]<br>• [[Wicket Wystri Warrick - Legends\|Wicket Wystri Warrick]][^The-Ice-Demon-4]<br>• [[Teebo - Legends\|Teebo]][^Sunstar-vs-Shadowstone-5] |
 
-**Logray** (pronounced /[loʊgreɪ](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/)[^Cries-of-the-Trees-6], was the chief [[Shaman - Legends|shaman]] for the Ewok tribe who lived in Bright Tree Village. He was tall for an Ewok, with tan-striped skin. Logray wore a headdress made of a large [[Churi - Legends|churi]] bird skull. He carried a staff decorated with the bones of the spine of a defeated enemy.
+**Logray**[^Cries-of-the-Trees-6], was the chief [[Shaman - Legends|shaman]] for the Ewok tribe who lived in Bright Tree Village. He was tall for an Ewok, with tan-striped skin. Logray wore a headdress made of a large [[Churi - Legends|churi]] bird skull. He carried a staff decorated with the bones of the spine of a defeated enemy.
 
 ## Biography
 

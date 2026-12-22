@@ -1,16 +1,16 @@
 ---
 title: "Lunda Nyside"
 source: "https://starwars.fandom.com/wiki/Lunda_Nyside"
-revision: 15697192
-archived: 2026-12-02
+revision: 15893343
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Business owners and executives]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Hutt Clan individuals]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Merchants]]"
+  - "[[Category - Ualaq]]"
 skin_color:
   - "Brown"
 continuity: "Canon"

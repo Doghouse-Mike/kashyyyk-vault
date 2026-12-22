@@ -1,11 +1,17 @@
 ---
 title: "Category:Voss-Ka locations"
+aliases:
+  - "Category:Voss-Ka locations"
+source: "https://starwars.fandom.com/wiki/Category:Voss-Ka_locations"
+revision: 5153064
+archived: 2026-12-22
+categories:
+  - "[[Category - Voss locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Voss-Ka locations
+Locations in [[Voss-Ka]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

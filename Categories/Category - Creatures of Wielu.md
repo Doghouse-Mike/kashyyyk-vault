@@ -1,11 +1,17 @@
 ---
 title: "Category:Creatures of Wielu"
+aliases:
+  - "Category:Creatures of Wielu"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Wielu"
+revision: 9286009
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures of Wild Space]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Wielu
+For creatures native to [[Wielu]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

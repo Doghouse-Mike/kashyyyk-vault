@@ -1,8 +1,8 @@
 ---
 title: "General Grievous' TSMEU-6 Wheel Bike"
 source: "https://starwars.fandom.com/wiki/General_Grievous'_TSMEU-6_Wheel_Bike"
-revision: 15818841
-archived: 2026-12-02
+revision: 15905284
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Vehicles]]"
@@ -141,3 +141,7 @@ General Grievous' TSMEU-6 Wheel Bike first appeared in the [[2005]] film [[Star 
 [^TSMEU-6-Wheel-Bike-4]: [General Grievous' TSMEU-6 Wheel Bike](https://www.starwars.com/databank/general-grievous-tsmeu-6-wheel-bike) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200521132612/https://www.starwars.com/databank/general-grievous-tsmeu-6-wheel-bike))
 [^Complete-Vehicles-5]: [[Star Wars - Complete Vehicles (2016)|*Star Wars: Complete Vehicles* (2016)]]
 [^General-Grievous-TSMEU-6-Wheel-Bike-6]: [SWQ31 General Grievous' TSMEU-6 Wheel Bike](https://www.atomicmassgames.com/character/grievous-wheel-bike) on [[Atomic Mass Games]]' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20250718183043/https://www.atomicmassgames.com/character/grievous-wheel-bike))
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Motocicleta_TSMEU-6_del_General_Grievous)

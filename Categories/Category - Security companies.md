@@ -1,11 +1,17 @@
 ---
 title: "Category:Security companies"
+aliases:
+  - "Category:Security companies"
+source: "https://starwars.fandom.com/wiki/Category:Security_companies"
+revision: 12002177
+archived: 2026-12-22
+categories:
+  - "[[Category - Companies by industry]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Security companies
+This category is for [[Company - Legends|companies]] that provide security services.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

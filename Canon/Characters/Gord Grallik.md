@@ -1,8 +1,8 @@
 ---
 title: "Gord Grallik"
 source: "https://starwars.fandom.com/wiki/Gord_Grallik"
-revision: 15709601
-archived: 2026-12-02
+revision: 15893755
+archived: 2026-12-21
 categories:
   - "[[Category - Besalisks]]"
   - "[[Category - Canon articles]]"
@@ -77,7 +77,7 @@ Gord first appeared as a supporting character in [[John Jackson Miller]]'s [[201
 
 [^Date-Note-1]: The events of [[A New Dawn (novel)|*A New Dawn*]] take place eight years after [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]. We know from sources that *Revenge of the Sith* takes place nineteen years before [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], in which the Battle of Yavin is depicted. Simple math therefore reveals that the events of *A New Dawn*, including Grallik's death, took place eleven years before the Battle of Yavin.
 [^A-New-Dawn-2]: [[A New Dawn (novel)|*A New Dawn*]]
-[^A-New-Dawn-endnotes-3]: [Faraway Press A New Dawn endnotes](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
+[^A-New-Dawn-endnotes-3]: [Faraway Press A New Dawn endnotes](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
 
 In other languages
 

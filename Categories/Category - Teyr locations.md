@@ -1,11 +1,22 @@
 ---
 title: "Category:Teyr locations"
+aliases:
+  - "Category:Teyr locations"
+source: "https://starwars.fandom.com/wiki/Category:Teyr_locations"
+revision: 15148772
+archived: 2026-12-22
+categories:
+  - "[[Category - Colonies locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the planet [[Teyr - Legends|Teyr]].
 
-# Teyr locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Teyr)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

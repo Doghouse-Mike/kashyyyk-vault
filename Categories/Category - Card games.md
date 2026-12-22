@@ -1,19 +1,33 @@
 ---
 title: "Category:Card games"
+aliases:
+  - "Category:Card games"
+source: "https://starwars.fandom.com/wiki/Category:Card_games"
+revision: 13242371
+archived: 2026-12-21
+categories:
+  - "[[Category - Games]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# Card games
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Juegos_de_cartas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%90%E1%83%9C%E1%83%A5%E1%83%9D%E1%83%A1_%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (47)
 
 - [[Bakurat]]
 - [[Balaans]]
 - [[Bounty Hunter (card game)]]
+- [[Category - Highland Challenge|Category:Highland Challenge]]
+- [[Category - Sabacc|Category:Sabacc]]
+- [[Category - Zinbiddle|Category:Zinbiddle]]
 - [[Chambers]]
 - [[Chambers - Legends|Chambers/Legends]]
 - [[Dantooine double-hand - Legends|Dantooine double-hand/Legends]]

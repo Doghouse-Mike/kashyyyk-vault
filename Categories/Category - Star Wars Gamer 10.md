@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Gamer 10"
+aliases:
+  - "Category:Star Wars Gamer 10"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Gamer_10"
+revision: 14227006
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Gamer articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Gamer 10
+Articles and content from [[Star Wars Gamer 10|*Star Wars Gamer* 10]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

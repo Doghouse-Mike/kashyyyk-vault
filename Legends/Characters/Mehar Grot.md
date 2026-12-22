@@ -1,8 +1,8 @@
 ---
 title: "Mehar Grot"
 source: "https://starwars.fandom.com/wiki/Mehar_Grot"
-revision: 14255251
-archived: 2026-12-02
+revision: 15890251
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Military officers]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -19,7 +19,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^Cloak-1] |
 
-**Mehar Grot** was the [[Commander - Legends|Commander]] of [[Alliance Base 16]] on the [[Planet - Legends|planet]] [[Gaulus - Legends|Gaulus]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. Grot became aware that an [[Espionage droid|espionage droid]] had compromised the base's location, and requested evacuation as soon as possible, as well as informing [[Channe Dar]] of [[Alliance Intelligence - Legends|Alliance Intelligence]].
+**Mehar Grot** was the [[Commander - Legends|Commander]] of [[Alliance Base 16]] on the [[Planet - Legends|planet]] [[Gaulus - Legends|Gaulus]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. Grot became aware that an [[Espionage droid - Legends|espionage droid]] had compromised the base's location, and requested evacuation as soon as possible, as well as informing [[Channe Dar]] of [[Alliance Intelligence - Legends|Alliance Intelligence]].
 
 ## Appearances
 

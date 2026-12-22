@@ -1,11 +1,18 @@
 ---
 title: "Category:SD-series battle droid models"
+aliases:
+  - "Category:SD-series battle droid models"
+source: "https://starwars.fandom.com/wiki/Category:SD-series_battle_droid_models"
+revision: 8686399
+archived: 2026-12-22
+categories:
+  - "[[Category - Balmorran Arms products]]"
+  - "[[Category - Battle droid models]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# SD-series battle droid models
+Models of the [[SD-series battle droid - Legends|SD-series battle droid]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

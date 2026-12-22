@@ -1,11 +1,17 @@
 ---
 title: "Category:Cult of Gethul members"
+aliases:
+  - "Category:Cult of Gethul members"
+source: "https://starwars.fandom.com/wiki/Category:Cult_of_Gethul_members"
+revision: 14849229
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cult of Gethul members
+Members of the [[Cult of Gethul]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

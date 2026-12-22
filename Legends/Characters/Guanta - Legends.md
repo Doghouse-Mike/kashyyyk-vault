@@ -3,8 +3,8 @@ title: "Guanta/Legends"
 aliases:
   - "Guanta/Legends"
 source: "https://starwars.fandom.com/wiki/Guanta/Legends"
-revision: 15643951
-archived: 2026-12-02
+revision: 15901296
+archived: 2026-12-21
 categories:
   - "[[Category - Kashyyyk residents]]"
   - "[[Category - Legends articles]]"
@@ -87,7 +87,11 @@ Guanta was first mentioned in *[[Star Wars - Revenge of the Sith - The Visual Di
 
 ## Sources
 
-- [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]] (First pictured, simultaneous with *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]*)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 77|*Star Wars Insider* 77]] (First pictured)
+- [[Making Episode III Webdocs]]: [The Wookiees Are Back!](https://www.starwars.com/video/the-wookiees-are-back) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190910041048/https://www.starwars.com/video/the-wookiees-are-back))
+- [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]]
 - *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]* (Picture only)
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First mentioned, simultaneous with *[[The Making of Star Wars Revenge of the Sith]]*)
 - *[[The Making of Star Wars Revenge of the Sith]]*
@@ -111,8 +115,7 @@ Guanta was first mentioned in *[[Star Wars - Revenge of the Sith - The Visual Di
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: Wookiee Warriors!]]" — [[Star Wars Insider 141|*Star Wars Insider* 141]]
-
-   [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
+- [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
 
 ## Notes and references
 

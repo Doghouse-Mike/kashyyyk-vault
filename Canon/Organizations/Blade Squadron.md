@@ -1,8 +1,8 @@
 ---
 title: "Blade Squadron"
 source: "https://starwars.fandom.com/wiki/Blade_Squadron"
-revision: 15704426
-archived: 2026-12-02
+revision: 15896745
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic starfighter squadrons]]"
   - "[[Category - Canon articles]]"
@@ -38,7 +38,7 @@ tags:
 > ―Adon Fox, during the Battle of Endor
 >
 
-**Blade Squadron** was a [[A - SF-01 B-wing starfighter|B-wing]] [[Starfighter|starfighter]] [[Squadron|squadron]], consisted of an elite group of fighter pilots,[^HC6DB-5] that served with the [[Alliance to Restore the Republic|Rebel Alliance]] and later the [[New Republic]] during the [[Galactic Civil War]].
+**Blade Squadron** was a [[A - SF-01 B-wing starfighter|B-wing]] [[Starfighter|starfighter]] [[Squadron|squadron]], consisted of an elite group of fighter pilots, that served with the [[Alliance to Restore the Republic|Rebel Alliance]] and later the [[New Republic]] during the [[Galactic Civil War]].
 
 The squadron fought during the [[Battle of Endor]], where they single-handedly destroyed the [[Imperial-class Star Destroyer|*Imperial*-class Star Destroyer]] *[[Devastator]]*. The squadron's patch, a B-wing over a lightning bolt, was captioned with the words "strike as lightning" in [[Aurebesh]].
 
@@ -49,12 +49,21 @@ In [[5 ABY]], Blade Squadron also saw action at the [[Battle of Malastare (Galac
 ### Taris shipyards
 
 > "*Remember why we're here!*"\
-> "*Tell Blade Squadron, not us--they're the ones with the bombs!*"
+> "*Tell Blade Squadron, not us—they're the ones with the bombs!*"
 >
 > ―Luke Skywalker and one of his Rogue Squadron recruits, Taris system
 >
 
-Blade [[Squadron]] carried out an [[Destruction of the Taris shipyards|attack]] on an [[Galactic Empire|Imperial]] [[Shipyard|shipyard]] in the [[Taris system]]. [[T-65B X-wing starfighter|X-wings]] from [[Luke Skywalker]]'s [[Rogue Squadron]] provided cover for the bombers during their bombing run on the shipyard.[^Squad-Goals-1-6]
+![Blade Squadron was an elite formation with a high rate of turnover.|250](https://static.wikia.nocookie.net/starwars/images/3/30/Blade_Squadron.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Blade Squadron was an elite formation with a high rate of turnover.
+
+Blade Squadron was an elite formation with a high rate of turnover.
+
+Blade Squadron was a formation of [[A - SF-01 B-wing starfighter|A/SF-01 B-wing starfighters]] flown by an elite group of [[Rebel pilot|rebel pilots]][^HC6DB-6] for the [[Alliance to Restore the Republic]] during the [[Galactic Civil War]], during which [[Time|time]] the Alliance did not have many B-wings at its disposal. As such, Blade Squadron would often be deployed into missions that were seen as being too dangerous for [[BTL Y-wing starfighter]] [[Squadron|squadrons]] and, instead, required B-wing participation. As such, Blade Squadron was deployed so often into such dangerous missions that it had a high turnover rate. Even in the period before the [[Battle of Hoth]][^Star-Pilots-7] of [[3 ABY]],[^SquadDate-8] Blade Squadron had a high turnover rate.[^Star-Pilots-7]
+
+Between [[1 ABY]] and 3 [['ABY-BBY' dating system|ABY]],[^SquadDate-8] Blade Squadron carried out an [[Destruction of the Taris shipyards|attack]] on an [[Galactic Empire|Imperial]] [[Shipyard|shipyard]] in the [[Taris system]]. [[T-65B X-wing starfighter|X-wings]] from [[Luke Skywalker]]'s [[Rogue Squadron]] provided cover for the bombers during their bombing run on the shipyard.[^Squad-Goals-1-5]
 
 ### Battle of Endor
 
@@ -67,7 +76,9 @@ Blade [[Squadron]] carried out an [[Destruction of the Taris shipyards|attack]] 
 
 B-wings destroy the *Devastator* at Endor
 
-Blade Squadron participated in the [[Battle of Endor]], led by [[Wing Commander]] [[Adon Fox]], as a full [[A - SF-01 B-wing starfighter|B-wing]] flight and many of the detachment's newest recruits flying their first mission.[^HelmetCollection67-7] Upon realizing the trap the [[Galactic Empire|Empire]] had set, the squadron's rearguard mission was promptly aborted, and Blade Squadron was reassigned to attack the [[Blockade|blockade]] of Imperial [[Starship|ships]]. Adon Fox ordered his B-wings to target the [[Imperial-class Star Destroyer|*Imperial*-class Star Destroyer]] *[[Devastator]]*, which he recognized as the ship that destroyed his [[Adon Fox's wife|wife's]] [[Adon Fox's wife's transport|transport]] during the [[Battle of Hoth|evacuation of Hoth]][^Blade-Squadron-1] in [[3 ABY]].[^Galactic-Atlas-8] The *Devastator* was successfully destroyed along with [[Admiral]] [[Jhared Montferrat]], its [[Commanding officer|commanding officer]]. This cleared a pathway for the remaining [[Alliance to Restore the Republic|Rebel Alliance]] [[Starfighter|starfighters]] to start their attack on the [[DS-2 Death Star II Mobile Battle Station|Death Star]]. Blade Squadron suffered heavy losses, including the [[Death|death]] of [[Blade Leader]] at the hands of [[Commander]] [[Gradd]]'s [[TIE - IN interceptor|TIE Interceptor]].[^Blade-Squadron-1]
+Blade Squadron participated in the [[Battle of Endor]], led by [[Wing Commander]] [[Adon Fox]], as a full B-wing flight and many of the detachment's newest recruits flying their first mission.[^HelmetCollection67-9] At that time, Blade Squadron was the Alliance's only full squadron composed exclusively of B-wings. Its elite status, however, made up for its exclusivity.[^HC6DB-6]
+
+Upon realizing the trap the Empire had set, the squadron's rearguard mission was promptly aborted, and Blade Squadron was reassigned to attack the [[Blockade|blockade]] of Imperial [[Starship|ships]]. Adon Fox ordered his B-wings to target the [[Imperial-class Star Destroyer|*Imperial*-class Star Destroyer]] *[[Devastator]]*, which he recognized as the ship that destroyed his [[Adon Fox's wife|wife's]] [[Adon Fox's wife's transport|transport]] during the evacuation of Hoth. The *Devastator* was successfully destroyed along with [[Admiral]] [[Jhared Montferrat]], its [[Commanding officer|commanding officer]]. This cleared a pathway for the remaining [[Alliance to Restore the Republic|Rebel Alliance]] [[Starfighter|starfighters]] to start their attack on the [[DS-2 Death Star II Mobile Battle Station|Death Star]]. Blade Squadron suffered heavy losses, including the [[Death|death]] of [[Blade Leader]] at the hands of [[Commander]] [[Gradd]]'s [[TIE - IN interceptor|TIE Interceptor]].[^Blade-Squadron-1]
 
 ### After Endor
 
@@ -116,7 +127,7 @@ Blade Squadron, still composed of B-wings and X-wings, participated in the [[Bat
 
 ## Behind the scenes
 
-A group of B-wing starfighters first appeared in the [[1983]] film [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]].[^Episode-VI-9] It wasn't until the [[2014]] short story [[Blade Squadron (short story)|*Blade Squadron*]] that they were identified as Blade Squadron.[^Blade-Squadron-1]
+A group of B-wing starfighters first appeared in the [[1983]] film [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]].[^Episode-VI-10] It wasn't until the [[2014]] short story [[Blade Squadron (short story)|*Blade Squadron*]] that they were identified as Blade Squadron.[^Blade-Squadron-1]
 
 When the short story was published on *[[StarWars.com]]*, the character [[Fanty]] was replaced by an unnamed character as [[Blade Four]], with the former's lines given to Gina Moonsong instead. This has since led to some confusion among fans. Specifically, *StarWars.com* states Blade Four was destroyed at Endor, but Fanty reappears in the follow up short story *[[Blade Squadron - Zero Hour|Blade Squadron: Zero Hour]]*.
 
@@ -182,11 +193,12 @@ In Part I of the short story *Blade Squadron*, it states Adon Fox is flying an A
 [^Blade-Squadron-Zero-Hour-2]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blade Squadron - Zero Hour|Blade Squadron: Zero Hour]]" — [[Star Wars Insider 160|*Star Wars Insider* 160]]
 [^Blade-Squadron-Kuat-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blade Squadron - Kuat|Blade Squadron: Kuat]]" — [[Star Wars Insider 168|*Star Wars Insider* 168]]
 [^Blade-Squadron-Jakku-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blade Squadron - Jakku|Blade Squadron: Jakku]]" — [[Star Wars Insider 172|*Star Wars Insider* 172]]
-[^HC6DB-5]: [[Star Wars Helmet Collection 6|*Star Wars Helmet Collection*: TIE Fighter Pilot]] Databank A-Z: Jar Jar Binks–B'omarr Order
-[^Squad-Goals-1-6]: ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800) "[[Squad Goals, Part One]]" — [[Star Wars Adventures (2020) 11|*Star Wars Adventures* (2020) 11]]
-[^HelmetCollection67-7]: [[Star Wars Helmet Collection 67|*Star Wars Helmet Collection*: B-wing Pilot]] Helmets: B-Wing Pilot
-[^Galactic-Atlas-8]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^Episode-VI-9]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+[^Squad-Goals-1-5]: ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800) "[[Squad Goals, Part One]]" — [[Star Wars Adventures (2020) 11|*Star Wars Adventures* (2020) 11]]
+[^HC6DB-6]: [[Star Wars Helmet Collection 6|*Star Wars Helmet Collection*: TIE Fighter Pilot]] Databank A-Z: Jar Jar Binks–B'omarr Order
+[^Star-Pilots-7]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^SquadDate-8]: "[[Squad Goals, Part One]]" features [[Rogue Squadron]] being commanded by [[Luke Skywalker]]. *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]* and "[[Rendezvous Point (short story)|Rendezvous Point]]" — *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]* establish that [[Wedge Antilles]] replaced Luke as [[Commander|commander]] after the [[Battle of Hoth]]. As *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the founding of Rogue Squadron to [[1 ABY]] and the Battle of [[Hoth]] to 3 [['ABY-BBY' dating system|ABY]] "Squad Goals, Part One" takes place in between those two [[Standard year|years]].
+[^HelmetCollection67-9]: [[Star Wars Helmet Collection 67|*Star Wars Helmet Collection*: B-wing Pilot]] Helmets: B-Wing Pilot
+[^Episode-VI-10]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 
 In other languages
 
@@ -197,4 +209,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Eskadra_Ostrza)
 
 - Related categories:
-- Blade Squadron personnel
+- [[Category - Blade Squadron personnel|Blade Squadron personnel]]

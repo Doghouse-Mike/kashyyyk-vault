@@ -1,15 +1,26 @@
 ---
 title: "Category:Assault ship classes"
+aliases:
+  - "Category:Assault ship classes"
+source: "https://starwars.fandom.com/wiki/Category:Assault_ship_classes"
+revision: 15651275
+archived: 2026-12-21
+categories:
+  - "[[Category - Starship classes]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Assault ship|assault ship]] classes.
 
-# Assault ship classes
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%98%E1%83%94%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (49)
+## Pages in this category (59)
 
 - [[AAL-1971 - 9.1 Troop Transport|AAL-1971/9.1 Troop Transport]]
 - [[AAL-2100 - 9.5 atmospheric assault lander|AAL-2100/9.5 atmospheric assault lander]]
@@ -32,6 +43,16 @@ tags:
 - [[Assault transport]]
 - [[BTL-A4 Y-wing assault starfighter - bomber|BTL-A4 Y-wing assault starfighter/bomber]]
 - [[BTL-S8 K-wing assault starfighter]]
+- [[Category - Acclamator-class assault ship models|Category:Acclamator-class assault ship models]]
+- [[Category - Assault boat classes|Category:Assault boat classes]]
+- [[Category - Assault carrier classes|Category:Assault carrier classes]]
+- [[Category - Assault cruiser classes|Category:Assault cruiser classes]]
+- [[Category - Assault frigate classes|Category:Assault frigate classes]]
+- [[Category - Assault gunship classes|Category:Assault gunship classes]]
+- [[Category - Assault shuttle classes|Category:Assault shuttle classes]]
+- [[Category - Assault transport classes|Category:Assault transport classes]]
+- [[Category - Heavy assault starfighter classes|Category:Heavy assault starfighter classes]]
+- [[Category - Orbital assault pod classes|Category:Orbital assault pod classes]]
 - [[Conqueror-class assault ship]]
 - [[Convergence Tactical Assault Vehicle]]
 - [[Coruscant Security Force assault ship]]

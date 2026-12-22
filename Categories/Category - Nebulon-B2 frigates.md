@@ -1,20 +1,29 @@
 ---
 title: "Category:Nebulon-B2 frigates"
+aliases:
+  - "Category:Nebulon-B2 frigates"
+source: "https://starwars.fandom.com/wiki/Category:Nebulon-B2_frigates"
+revision: 12002830
+archived: 2026-12-22
+categories:
+  - "[[Category - Frigates]]"
+  - "[[Category - Kuat Drive Yards products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nebulon-B2 frigates
+This category is for [[Nebulon-B2 frigate|Nebulon-B2 frigates]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (30)
+## Pages in this category (31)
 
 - [[Archon (Nebulon-B2 frigate)]]
 - [[Barker]]
 - [[Bay Point]]
 - [[Blue Ruin]]
+- [[Category - Kuma group|Category:Kuma group]]
 - [[Cerebus (Nebulon-B2 frigate)]]
 - [[Colada]]
 - [[Dromon]]

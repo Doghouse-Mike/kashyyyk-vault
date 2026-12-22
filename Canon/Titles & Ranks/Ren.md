@@ -3,8 +3,8 @@ title: "Ren"
 aliases:
   - "Master of the Knights of Ren"
 source: "https://starwars.fandom.com/wiki/Ren"
-revision: 15884939
-archived: 2026-12-02
+revision: 15886616
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Phrases]]"
@@ -34,7 +34,7 @@ tags:
 
 "**Ren**" was an old name that stood for the leader of the [[Knights of Ren]]. By the [[Imperial Era]], the Knights were led by [[Ren (human)|Ren]], a [[Human|human]] [[Gender|male]] who had gained a [[Color|red]] [[Lightsaber|lightsaber]]—known as [[Ren (lightsaber)|the Ren]]—from an [[Ren (Ren's predecessor)|individual]] who held the same name. After his [[Death|death]], the name passed to the [[Jedi]] [[Ben Solo]] who was thereafter known as Kylo Ren.
 
-When held by Kylo Ren, the heir to the [[Skywalker family|Skywalker bloodline]], the title was also known as the **Master of the Knights of Ren** which he was referred to despite abandoning the Knights of Ren to be apprenticed to [[Supreme Leader]] [[Snoke]] of the [[First Order]]. After [[Battle of Oetchi|usurping]] control of the First Order from Snoke, Ren seized the title of Supreme Leader for himself. Although he became fond of the name in time, he confessed to himself that he, at first, would have preferred a name like "master of the dark side" or "commander of the Knights of Ren" to be his reigning title. Ren deployed the Knights of Ren to hunt the [[Padawan|Jedi apprentice]] [[Rey Skywalker|Rey]] during the final [[Standard day|days]] of the [[First Order-Resistance War]]. They also served as Ren's [[Bodyguard|bodyguards]], accepting orders only from their master to the consternation of the [[First Order Supreme Council|Supreme Council]]. During the [[Battle of Exegol]], the Knights revealed their true allegiance to the resurrected [[Sith Lord]] [[Darth Sidious]], turning against their former master, who returned to the [[Light side of the Force|light side of the Force]] as Ben Solo. The Knights' combined effort to stop him on [[Exegol]] failed, with all six members being killed by Solo.
+When held by Kylo Ren, the heir to the [[Skywalker family|Skywalker bloodline]], the title was also known as the **Master of the Knights of Ren** which he was referred to despite abandoning the Knights of Ren to be apprenticed to [[Supreme Leader]] [[Snoke]] of the [[First Order]]. After [[Battle of Oetchi|usurping]] control of the First Order from Snoke, Ren seized the title of Supreme Leader for himself. Although he became fond of the name in time, he confessed to himself that he, at first, would have preferred a name like "master of the dark side" or "commander of the Knights of Ren" to be his reigning title. Ren deployed the Knights of Ren to hunt the [[Padawan|Jedi apprentice]] [[Rey Skywalker|Rey]] during the final [[Standard day|days]] of the [[First Order-Resistance War]]. They also served as Ren's [[Bodyguard|bodyguards]], accepting orders only from their master to the consternation of the [[First Order Supreme Council|Supreme Council]]. During the [[Battle of Exegol]], the Knights revealed their renewed allegiance to the resurrected [[Sith Lord]] [[Darth Sidious]], turning against their former master, who had himself returned to the [[Light side of the Force|light side of the Force]] as Ben Solo. The Knights' combined effort to stop him on [[Exegol]] failed, with all six members being killed by Solo.
 
 ## Overview
 
@@ -129,11 +129,11 @@ The Knights of Ren returned to their master's side at the time of his helmet's r
 
 Kylo Ren was unaware that the Knights' true loyalty was to the reborn Sith Lord Darth Sidious upon Kylo Ren return to the Knights of Ren.
 
-During the last [[Standard day|days]] of the [[First Order-Resistance War]], Ren discovered the ancient Sith planet of [[Exegol]][^Episode-IX-8] where Darth Sidious was [[Transference|reborn]] under the care of the [[Sith Eternal]]. Though aware of Ren's internal struggle with the light side of the Force, Sidious tasked Ren with destroying the last remnant of the Jedi Order as a test to gauge his worthiness of inheriting the mantle of [[Galactic Emperor]].[^Secrets-of-the-Sith-6] Unbeknownst to Ren, his Knights' true allegiance was to Sidious.[^TROS-Expanded-Edition-15]
+During the last [[Standard day|days]] of the [[First Order-Resistance War]], Ren discovered the ancient Sith planet of [[Exegol]][^Episode-IX-8] where Darth Sidious was [[Transference|reborn]] under the care of the [[Sith Eternal]]. Though aware of Ren's internal struggle with the light side of the Force, Sidious tasked Ren with destroying the last remnant of the Jedi Order as a test to gauge his worthiness of inheriting the mantle of [[Galactic Emperor]].[^Secrets-of-the-Sith-6] Unbeknownst to Ren, his Knights' true allegiance was to Sidious[^TROS-Expanded-Edition-15] after he confirmed his return to them during their [[Mission to Jakku (Kylo Ren)|mission to Jakku]], where he threatened to kill the knights if they did not betray Kylo and return to his service.[^Fall-of-Kylo-Ren-5-25]
 
 Following his return from Exegol, Ren utilized the Knights as [[Jedi hunter|Jedi hunters]] in order to locate the Jedi apprentice [[Rey Skywalker|Rey]]. He failed to [[Mission to Pasaana (Resistance)|capture]] her on [[Pasaana]], but the Knights succeeded in tracking the former [[Scavenger|scavenger]] to [[Kijimi]], resulting in another [[Mission to Kijimi|confrontation]] between their master and the last Jedi. Ren's leadership of the First Order and the Knights of Ren ended when he renounced the dark side after his [[Mission to Kef Bir|final battle]] with Rey on [[Kef Bir]].[^Episode-IX-8]
 
-The Knights regrouped on Exegol, where Darth Sidious planned to launch the Sith Eternal's [[Fleet|fleet]], the [[Final Order]], against the galaxy. While the [[Battle of Exegol]] raged between between the [[Resistance]] and the Sith Eternal, Ben Solo arrived to stand with Rey against her [[Palpatine family|grandfather]]. The Knights confronted Solo upon his return, surprising their former master who still saw them as his allies. Solo sensed their hatred of him and realized that their true loyalty was to Sidious. He felt betrayed by the Knights whom he trained with and considered his brothers.[^TROS-Expanded-Edition-15] The Knights, however, regarded Solo's return to the light as a betrayal.[^Skywalker-A-Family-at-War-25]
+The Knights regrouped on Exegol, where Darth Sidious planned to launch the Sith Eternal's [[Fleet|fleet]], the [[Final Order]], against the galaxy. While the [[Battle of Exegol]] raged between between the [[Resistance]] and the Sith Eternal, Ben Solo arrived to stand with Rey against her [[Palpatine family|grandfather]]. The Knights confronted Solo upon his return, surprising their former master who still saw them as his allies. Solo sensed their hatred of him and realized that their true loyalty was to Sidious. He felt betrayed by the Knights whom he trained with and considered his brothers.[^TROS-Expanded-Edition-15] The Knights, however, regarded Solo's return to the light as a betrayal.[^Skywalker-A-Family-at-War-26]
 
 ![During the Battle of Exegol, the Knights of Ren were killed by their former master who reclaimed his identity as Ben Solo.|250](https://static.wikia.nocookie.net/starwars/images/4/4f/Like_Father_Like_Son.png/revision/latest/scale-to-width-down/800)
 
@@ -214,7 +214,8 @@ The title first appeared through Kylo Ren in the [[2015]] film [[Star Wars - Epi
 [^Episode-VIII-22]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
 [^Battlefront-II-23]: *[[Star Wars Battlefront II]]*
 [^TROS-JN-24]: *[[Star Wars - The Rise of Skywalker - A Junior Novel|Star Wars: The Rise of Skywalker: A Junior Novel]]*
-[^Skywalker-A-Family-at-War-25]: *[[Skywalker - A Family at War|Skywalker: A Family at War]]*
+[^Fall-of-Kylo-Ren-5-25]: [[The Fall of Kylo Ren 5|*The Fall of Kylo Ren* 5]]
+[^Skywalker-A-Family-at-War-26]: *[[Skywalker - A Family at War|Skywalker: A Family at War]]*
 
 In other languages
 
@@ -222,4 +223,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Ren)
 
 - Related categories:
-- Rens
+- [[Category - Rens|Rens]]

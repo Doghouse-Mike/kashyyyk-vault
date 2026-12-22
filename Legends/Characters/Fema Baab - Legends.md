@@ -3,8 +3,8 @@ title: "Fema Baab/Legends"
 aliases:
   - "Fema Baab/Legends"
 source: "https://starwars.fandom.com/wiki/Fema_Baab/Legends"
-revision: 15826756
-archived: 2026-12-02
+revision: 15897185
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Galactic Republic senators]]"
@@ -40,14 +40,14 @@ tags:
 
 ## Biography
 
-Fema Baab, a [[Human - Legends|Human]] [[Gender - Legends|female]], was a young and inexperienced [[Loyalist - Legends|Loyalist]] [[Senator - Legends|senator]] from the [[Bajic sector - Legends|Bajic sector]] who served in the [[Galactic Senate - Legends|Galactic Senate]] during the final [[Local day - Legends|days]] of the [[Galactic Republic - Legends|Galactic Republic]], representing Bajic.[^Databank-1] During the [[Clone Wars - Legends|Clone Wars]],[^CSWE-2] a [[Galaxy - Legends|galaxy]]-wide conflict between the Galactic Republic and the [[Confederacy of Independent Systems]],[^Clone-Wars-3] she was one of [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine's]] most loyal supporters. For the sake of diplomacy and bridging partisan gaps,[^Databank-1] she attempted to insinuate herself into[^CSWE-2] Senator[^Databank-1] [[Bail Prestor Organa - Legends|Bail Prestor Organa's]] inner circle of concerned senators[^CSWE-2] and work with him, Senator [[Mon Mothma - Legends|Mon Mothma]], and other critics of Palpatine's work as chancellor.[^Databank-1] Baab was unsuccessful[^CSWE-2] and never was able to fully insinuate herself, as some individuals believed to her to be a [[Spy - Legends|spy]] for Palpatine.[^Databank-1]
+Fema Baab, a [[Human - Legends|Human]] [[Gender - Legends|female]], was a young and inexperienced [[Loyalist - Legends|Loyalist]] [[Senator - Legends|senator]] from the [[Bajic sector - Legends|Bajic sector]] who served in the [[Galactic Senate - Legends|Galactic Senate]] during the final [[Local day - Legends|days]] of the [[Galactic Republic - Legends|Galactic Republic]], representing her home sector.[^Databank-1] During the [[Clone Wars - Legends|Clone Wars]],[^CSWE-2] a [[Galaxy - Legends|galaxy]]-wide conflict between the Galactic Republic and the [[Confederacy of Independent Systems]],[^Clone-Wars-3] she was one of [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine's]] most loyal supporters. For the sake of diplomacy and bridging partisan gaps,[^Databank-1] she attempted to insinuate herself into[^CSWE-2] Senator[^Databank-1] [[Bail Prestor Organa - Legends|Bail Prestor Organa's]] inner circle of concerned senators[^CSWE-2] and work with him, Senator [[Mon Mothma - Legends|Mon Mothma]], and other critics of Palpatine's work as chancellor.[^Databank-1] Baab was unsuccessful[^CSWE-2] and never was able to fully insinuate herself, as some individuals believed to her to be a [[Spy - Legends|spy]] for Palpatine.[^Databank-1]
 
-![Fema Baab, along with other Loyalist senators, greeted Palpatine.|350](https://static.wikia.nocookie.net/starwars/images/0/0a/PalpatineWelcomingCommittee-ROTS.png/revision/latest/scale-to-width-down/800)
+![Fema Baab (between and ) greeted Palpatine following his rescue.|300](https://static.wikia.nocookie.net/starwars/images/9/99/PalpatineAndEntourage-ROTS.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Fema Baab, along with other Loyalist senators, greeted Palpatine.
+> Fema Baab (between and ) greeted Palpatine following his rescue.
 
-Fema Baab, along with other Loyalist senators, greeted Palpatine.
+Fema Baab (between [[Orn Free Taa - Legends|Orn Free Taa]] and [[Jar Jar Binks - Legends|Jar Jar Binks]]) greeted Palpatine following his rescue.
 
 In [[19 BBY - Legends|19 BBY]],[^NEC-4] right after the [[Battle of Coruscant - Legends|Battle of Coruscant]], Baab and other[^Episode-III-5] Loyalist senators[^Databank-1] gathered on a landing platform[^Episode-III-5] of the [[Republic Executive Building - Legends|Republic Executive Building]] on the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^CL-6] [[Coruscant - Legends|Coruscant]] to greet Palpatine after his rescue by [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]]. When Palpatine exited the [[Jedi shuttlebus - Legends|Jedi shuttlebus]] he arrived in, Baab and other senators moved forward to him then walked behind him into the Senate Building.[^Episode-III-5] She was enthusiastic in her greeting of the Supreme Chancellor.[^Databank-1]
 
@@ -80,7 +80,8 @@ Fema Baab first appeared in the [[2005]] [[Prequel trilogy|prequel trilogy]] fil
    "[[Prequel Update]]" — [[Star Wars Insider 72|*Star Wars Insider* 72]] (First identified as Fema Baab)
 - [Unrest in the Senate](https://web.archive.org/web/20080419055744/https://www.starwars.com/databank/updates/news20050511.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20050511.html) is defunct)
 - [Episode III Easter Egg Hunt: Ships Aplenty](https://web.archive.org/web/20050528233807/https://www.starwars.com/episode-iii/bts/production/f20050526) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526) is defunct)
-- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (Picture only) ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
+- [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct)
+- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
 - *[[Star Wars Annual 2010]]* (Picture only)

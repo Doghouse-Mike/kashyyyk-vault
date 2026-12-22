@@ -1,11 +1,17 @@
 ---
 title: "Category:Battalions of the Republic Army"
+aliases:
+  - "Category:Battalions of the Republic Army"
+source: "https://starwars.fandom.com/wiki/Category:Battalions_of_the_Republic_Army"
+revision: 13616627
+archived: 2026-12-21
+categories:
+  - "[[Category - Military units and formations of the Republic Army by size]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battalions of the Republic Army
+This category is for **[[Battalion - Legends|battalion]]**-sized military units in the [[Republic Army]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,25 @@
 ---
 title: "Category:Events in 21 BBY"
+aliases:
+  - "Category:Events in 21 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Events_in_21_BBY"
+revision: 14351790
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by year]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Events in 21 BBY.
 
-# Events in 21 BBY
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:21_%E1%83%98%E1%83%91-%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%95%E1%83%9A%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (29)
 
 - [[Alderaan Conference on the Clone War Refugee Crisis]]
 - [[Alderaan Refugee Conference]]
@@ -20,6 +30,7 @@ tags:
 - [[Bombing on Kalevala]]
 - [[Bombing on Kalevala - Legends|Bombing on Kalevala/Legends]]
 - [[Capture of Galen Erso (Vallt)]]
+- [[Category - Battles in 21 BBY|Category:Battles in 21 BBY]]
 - [[Confederate–Republic peace conference - Legends|Confederate–Republic peace conference/Legends]]
 - [[Conference on Aviles Prime]]
 - [[Conference on Kashyyyk]]

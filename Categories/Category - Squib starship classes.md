@@ -1,11 +1,15 @@
 ---
 title: "Category:Squib starship classes"
+aliases:
+  - "Category:Squib starship classes"
+source: "https://starwars.fandom.com/wiki/Category:Squib_starship_classes"
+revision: 5435694
+archived: 2026-12-22
+categories:
+  - "[[Category - Squib culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Squib starship classes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

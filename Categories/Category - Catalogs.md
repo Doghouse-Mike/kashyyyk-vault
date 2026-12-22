@@ -1,11 +1,17 @@
 ---
 title: "Category:Catalogs"
+aliases:
+  - "Category:Catalogs"
+source: "https://starwars.fandom.com/wiki/Category:Catalogs"
+revision: 10237092
+archived: 2026-12-21
+categories:
+  - "[[Category - Documents]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Catalogs
+This category is for catalogs.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

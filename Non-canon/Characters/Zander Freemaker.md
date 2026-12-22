@@ -1,8 +1,8 @@
 ---
 title: "Zander Freemaker"
 source: "https://starwars.fandom.com/wiki/Zander_Freemaker"
-revision: 15689559
-archived: 2026-12-03
+revision: 15900836
+archived: 2026-12-21
 categories:
   - "[[Category - Blue Squadron personnel]]"
   - "[[Category - Business owners and executives]]"
@@ -271,7 +271,7 @@ After Naare had left, Zander and Kordi dug Rowan out of the debris. While Rowan 
 
 Zander flying the Blazemaker Mark II over Coruscant
 
-After Rowan repaired the Freemaker Garage and the *StarScavenger*, he proposed stealing the Kyber Saber from Naare by impersonating the Emperor. Zander and Kordi thought their brother's plan had little chance of success but agreed to support it nonetheless. The Freemakers traveled to the galactic capital of [[Coruscant]] where they infiltrated the [[Imperial Palace]] through the sewers. Meanwhile, Naare recovered the Kyber Saber and rebelled against the Emperor. She traveled back to Coruscant and used the Kyber Saber to [[Skirmish on Coruscant (Kyber Saber)|wipe out]] the orbiting Imperial fleet.[^Return-of-the-Kyber-Saber-6]
+After Rowan repaired the Freemaker Garage and the *StarScavenger*, he proposed stealing the Kyber Saber from Naare by impersonating the Emperor. Zander and Kordi thought their brother's plan had little chance of success but agreed to support it nonetheless. The Freemakers traveled to the galactic capital of [[Coruscant]] where they infiltrated the [[Imperial Palace]] through the sewers. Meanwhile, Naare recovered the Kyber Saber and rebelled against the Emperor. She traveled back to Coruscant and used the Kyber Saber to [[Clash on Coruscant - LEGO|wipe out]] the orbiting Imperial fleet.[^Return-of-the-Kyber-Saber-6]
 
 After Rowan managed to infiltrate the Imperial Palace, Zander and Kordi headed back to the *StarScavenger*. On they way, they found Roger's head, which had been discarded by Naare. The Freemakers then saved several civilians including Wick Cooper who had been thrown down a platform by an enraged Naare for not accepting her as Empress. Zander and Kordi then picked up Rowan after he had successfully stolen the Kyber Saber from Naare and the Emperor. They then fled on their ship through the sky lanes of Coruscant but were pursued by TIE fighters.[^Return-of-the-Kyber-Saber-6]
 

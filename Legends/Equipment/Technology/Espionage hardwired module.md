@@ -1,8 +1,8 @@
 ---
 title: "Espionage hardwired module"
 source: "https://starwars.fandom.com/wiki/Espionage_hardwired_module"
-revision: 14986234
-archived: 2026-12-02
+revision: 15890264
+archived: 2026-12-21
 categories:
   - "[[Category - Droid tools and equipment]]"
   - "[[Category - Legends articles]]"
@@ -11,7 +11,7 @@ kind: "Technology"
 tags:
   - fandom/starwars
 ---
-**Espionage hardwired modules** were used in [[Espionage droid|espionage droids]] such as the [[RM-2020 espionage droid]].[^CFTD-1] The modules included a complete information recording and broadcast system that allowed the RM-2020 to track enemy movements on the battlefield.[^EGTD-2]
+**Espionage hardwired modules** were used in [[Espionage droid - Legends|espionage droids]] such as the [[RM-2020 espionage droid]].[^CFTD-1] The modules included a complete information recording and broadcast system that allowed the RM-2020 to track enemy movements on the battlefield.[^EGTD-2]
 
 ## Sources
 

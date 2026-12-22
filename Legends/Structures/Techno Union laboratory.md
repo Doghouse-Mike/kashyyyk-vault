@@ -1,8 +1,8 @@
 ---
 title: "Techno Union laboratory"
 source: "https://starwars.fandom.com/wiki/Techno_Union_laboratory"
-revision: 13911640
-archived: 2026-12-03
+revision: 15888467
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems locations]]"
   - "[[Category - Laboratories]]"
@@ -44,6 +44,7 @@ The transformation chamber.
 - ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]* — "[[Chapter 25 (Star Wars - Clone Wars)|Chapter 25]]"
+- *[[The Rise and Fall of Darth Vader]]* (Mentioned only)
 
 ## Sources
 

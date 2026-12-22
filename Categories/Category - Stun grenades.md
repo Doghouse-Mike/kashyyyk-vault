@@ -1,11 +1,18 @@
 ---
 title: "Category:Stun grenades"
+aliases:
+  - "Category:Stun grenades"
+source: "https://starwars.fandom.com/wiki/Category:Stun_grenades"
+revision: 15629361
+archived: 2026-12-22
+categories:
+  - "[[Category - Grenades]]"
+  - "[[Category - Stun weaponry]]"
+kind: "Weapons"
+weapon_class: "Explosives"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stun grenades
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

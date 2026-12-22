@@ -1,11 +1,18 @@
 ---
 title: "Category:Star systems in the Northern Dependencies"
+aliases:
+  - "Category:Star systems in the Northern Dependencies"
+source: "https://starwars.fandom.com/wiki/Category:Star_systems_in_the_Northern_Dependencies"
+revision: 14924945
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Northern Dependencies]]"
+  - "[[Category - Star systems by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star systems in the Northern Dependencies
+This category is for [[Star system|star systems]] located in the [[Northern Dependencies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

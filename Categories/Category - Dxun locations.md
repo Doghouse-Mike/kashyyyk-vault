@@ -1,11 +1,18 @@
 ---
 title: "Category:Dxun locations"
+aliases:
+  - "Category:Dxun locations"
+source: "https://starwars.fandom.com/wiki/Category:Dxun_locations"
+revision: 14927789
+archived: 2026-12-21
+categories:
+  - "[[Category - Japrael system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dxun locations
+Locations on the moon [[Dxun - Legends|Dxun]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

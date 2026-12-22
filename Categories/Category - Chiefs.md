@@ -1,15 +1,26 @@
 ---
 title: "Category:Chiefs"
+aliases:
+  - "Category:Chiefs"
+source: "https://starwars.fandom.com/wiki/Category:Chiefs"
+revision: 12273675
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# Chiefs
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%94%E1%83%9A%E1%83%90%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C5%9Eefler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (69)
+## Pages in this category (71)
 
 - [[A'Yark]]
 - [[Allat Za]]
@@ -18,6 +29,8 @@ tags:
 - [[Beon Beonel]]
 - [[Bloodgouge]]
 - [[Bo-Attal]]
+- [[Category - Bright Tree tribe chiefs|Category:Bright Tree tribe chiefs]]
+- [[Category - Wookiee Chieftains|Category:Wookiee Chieftains]]
 - [[Chettkap]]
 - [[Chief manager (2)|Chief manager]]
 - [[Fara (Kelrodoan)]]

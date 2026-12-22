@@ -1,15 +1,25 @@
 ---
 title: "Category:Yuuzhan Vong technology"
+aliases:
+  - "Category:Yuuzhan Vong technology"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_technology"
+revision: 12950638
+archived: 2026-12-22
+categories:
+  - "[[Category - Biotechnology]]"
+  - "[[Category - Yuuzhan Vong culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Any non-weapon technology of the [[Yuuzhan Vong]]
 
-# Yuuzhan Vong technology
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yuuzhan_Vong_teknolojisi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (123)
+## Pages in this category (128)
 
 - [[Amphistaff]]
 - [[Arksh]]
@@ -21,6 +31,11 @@ tags:
 - [[Boiling Caress]]
 - [[Bone tongs]]
 - [[Calcifier]]
+- [[Category - Apparel of the Yuuzhan Vong|Category:Apparel of the Yuuzhan Vong]]
+- [[Category - Yuuzhan Vong creatures|Category:Yuuzhan Vong creatures]]
+- [[Category - Yuuzhan Vong starship classes|Category:Yuuzhan Vong starship classes]]
+- [[Category - Yuuzhan Vong starships|Category:Yuuzhan Vong starships]]
+- [[Category - Yuuzhan Vong vehicle classes|Category:Yuuzhan Vong vehicle classes]]
 - [[Chilab]]
 - [[Chitin carbine]]
 - [[Chom-Vrone]]

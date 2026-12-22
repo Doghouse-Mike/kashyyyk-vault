@@ -1,8 +1,8 @@
 ---
 title: "Matriarch"
 source: "https://starwars.fandom.com/wiki/Matriarch"
-revision: 15816375
-archived: 2026-12-02
+revision: 15893407
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Stubs]]"
@@ -27,7 +27,7 @@ tags:
 
 Mother Talzin was an influential matriarch of the Nightsisters.
 
-A **matriarch** was the title given to a [[Gender|female]] head of the family in various cultures. [[Pkorian]] females lived in family compounds, with the oldest woman serving as the family's matriarch.[^Rise-of-the-Red-Blade-1] [[Lanai]] [[Caretaker|Caretakers]] of [[Ahch-To]]'s [[Temple Island]] pass down their titles from [[Parent|mother]] to daughter in a matriarchal society.[^Ultimate-Star-Wars-New-Edition-2] The [[Nightsisters]] live on the harsh [[Planet|world]] of [[Dathomir]] in a [[Nightsister lair|villages]] and underground [[Cave|caverns]] in a purely matriarchal society.[^The-Star-Wars-Book-3] [[Mother (title)|Mother]] [[Talzin]][^Nightsisters-4] was a powerful elder matriarch[^The-Star-Wars-Book-3] of the Nightsisters of Dathomir[^Nightsisters-4] blessed with an extraordinarily long life.[^The-Star-Wars-Book-3] [[Catriona Graf]] was the matriarch of the [[Graf family]].[^OOTS-5] [[Mama]] the [[Hutt]][^Hunt-for-Ziro-6] was a clan matriarch[^Join-the-Battle-7] of the [[Desilijic]] family.[^Hunt-for-Ziro-6] [[Lady]] [[Proxima]][^Solo-8] was the fearsome [[Grindalid]] matriarch of the [[White Worms]].[^Lady-Proxima-9] The [[Gorocco matriarch|matriarch]] held the highest position in the hierarchical [[Gorocco]] pack structure.[^Survivor-10] [[The Armorer]] was the matriarch of the [[Children of the Watch]].[^ChildrenWatch-11]
+A **matriarch** was the title given to a [[Gender|female]] head of the family in various cultures. [[Pkorian]] females lived in family compounds, with the oldest woman serving as the family's matriarch. The matriarch of [[Thirteenth Sister|Iskat Akaris]]' family was [[Beamala]].[^Rise-of-the-Red-Blade-1] [[Lanai]] [[Caretaker|Caretakers]] of [[Ahch-To]]'s [[Temple Island]] pass down their titles from [[Parent|mother]] to daughter in a matriarchal society.[^Ultimate-Star-Wars-New-Edition-2] The [[Nightsisters]] live on the harsh [[Planet|world]] of [[Dathomir]] in a [[Nightsister lair|villages]] and underground [[Cave|caverns]] in a purely matriarchal society.[^The-Star-Wars-Book-3] [[Mother (title)|Mother]] [[Talzin]][^Nightsisters-4] was a powerful elder matriarch[^The-Star-Wars-Book-3] of the Nightsisters of Dathomir[^Nightsisters-4] blessed with an extraordinarily long life.[^The-Star-Wars-Book-3] [[Catriona Graf]] was the matriarch of the [[Graf family]].[^OOTS-5] [[Mama]] the [[Hutt]][^Hunt-for-Ziro-6] was a clan matriarch[^Join-the-Battle-7] of the [[Desilijic]] family.[^Hunt-for-Ziro-6] [[Lady]] [[Proxima]][^Solo-8] was the fearsome [[Grindalid]] matriarch of the [[White Worms]].[^Lady-Proxima-9] The [[Gorocco matriarch|matriarch]] held the highest position in the hierarchical [[Gorocco]] pack structure.[^Survivor-10] [[The Armorer]] was the matriarch of the [[Children of the Watch]].[^ChildrenWatch-11]
 
 ## Appearances
 

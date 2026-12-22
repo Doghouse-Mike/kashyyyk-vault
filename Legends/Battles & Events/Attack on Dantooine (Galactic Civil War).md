@@ -4,8 +4,8 @@ aliases:
   - "Bombing of Dantooine"
   - "Dantooine Massacre"
 source: "https://starwars.fandom.com/wiki/Attack_on_Dantooine_(Galactic_Civil_War)"
-revision: 14969166
-archived: 2026-12-02
+revision: 15886661
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 11 ABY]]"
   - "[[Category - Battles of Dantooine]]"
@@ -54,11 +54,20 @@ Gantoris was shown a vision of the massacre by the [[Force ghost - Legends|spiri
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The Unseen Planets of Star Wars|The Unseen Planets of *Star Wars*]]" — [[Star Wars Insider 36|*Star Wars Insider* 36]]
+- ![StarWarsKidsLogo|69](https://static.wikia.nocookie.net/starwars/images/e/ee/StarWarsKidsLogo.png/revision/latest/scale-to-width-down/800)
+
+   "[[Star Wars Kids Feature Planet|Feature Planet: Dantooine]]" — [[Star Wars Kids (1997) 11|*Star Wars Kids* (1997) 11]]
+- *[[Star Wars Encyclopedia]]*
 - *[[The Essential Guide to Planets and Moons]]*
+- *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 - *[[The New Jedi Order Sourcebook]]*
 - *[[The New Essential Guide to Characters]]*
-- *[[The Complete Star Wars Encyclopedia]]*
+- *[[Ultimate Alien Anthology]]*
+- *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
 - *[[The Essential Atlas]]*
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Dantooine](https://web.archive.org/web/20100203092657/http://starwars.com/databank/location/dantooine/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/dantooine/index.html) is defunct)
 - *[[The Essential Reader's Companion]]*
 
 ## Notes and references

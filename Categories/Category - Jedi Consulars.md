@@ -1,15 +1,29 @@
 ---
 title: "Category:Jedi Consulars"
+aliases:
+  - "Category:Jedi Consulars"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_Consulars"
+revision: 12281814
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jedi - Legends|Jedi]] [[Jedi Consular|Consulars]].
 
-# Jedi Consulars
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Jedi-Gesandte)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:C%C3%B3nsules_Jedi)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Consoli_Jedi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A1%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jedi_Dan%C4%B1%C5%9Fmanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (56)
+## Pages in this category (62)
 
 - [[Adi Gallia - Legends|Adi Gallia/Legends]]
 - [[Akial]]
@@ -18,6 +32,12 @@ tags:
 - [[Anoush Rahn]]
 - [[Astaal Vilbum]]
 - [[Brakiss]]
+- [[Category - Jedi Consulars of the Jedi Order|Category:Jedi Consulars of the Jedi Order]]
+- [[Category - Jedi Diplomats|Category:Jedi Diplomats]]
+- [[Category - Jedi healers|Category:Jedi healers]]
+- [[Category - Jedi Seers|Category:Jedi Seers]]
+- [[Category - Jedi Shadows|Category:Jedi Shadows]]
+- [[Category - Lore Keepers|Category:Lore Keepers]]
 - [[Celeste Morne]]
 - [[Chief Linguist]]
 - [[Cilghal]]

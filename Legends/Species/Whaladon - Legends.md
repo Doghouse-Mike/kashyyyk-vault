@@ -4,8 +4,8 @@ aliases:
   - "Whaladon/Legends"
   - "Whaladons"
 source: "https://starwars.fandom.com/wiki/Whaladon/Legends"
-revision: 15780050
-archived: 2026-12-03
+revision: 15894441
+archived: 2026-12-21
 categories:
   - "[[Category - Cetacean sentient species]]"
   - "[[Category - Legends articles]]"
@@ -47,7 +47,7 @@ tags:
 > ―Admiral Ackbar
 >
 
-**Whaladons** (pronounced /['ʍeɪlɑdɑn](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) were large [[Sentience - Legends|sentient]] [[Mammal - Legends|mammals]] that were native to the oceans of [[Dac - Legends|Dac]]. With a civilization totally separate to that of their neighbors, the [[Mon Calamari - Legends|Mon Calamari]] and the [[Quarren - Legends|Quarren]], the Whaladons communicated using sing-songs, and lived relatively peaceful lives. The poaching of Whaladons was forbidden by Mon Calamari law, but when the [[Galactic Empire - Legends|Galactic Empire]] occupied the planet, they did away with the old policies, and began hunting the mammals.
+**Whaladons** were large [[Sentience - Legends|sentient]] [[Mammal - Legends|mammals]] that were native to the oceans of [[Dac - Legends|Dac]]. With a civilization totally separate to that of their neighbors, the [[Mon Calamari - Legends|Mon Calamari]] and the [[Quarren - Legends|Quarren]], the Whaladons communicated using sing-songs, and lived relatively peaceful lives. The poaching of Whaladons was forbidden by Mon Calamari law, but when the [[Galactic Empire - Legends|Galactic Empire]] occupied the planet, they did away with the old policies, and began hunting the mammals.
 
 Following the [[Battle of Endor - Legends|Battle of Endor]], [[Captain - Legends|Captain]] [[Dunwell]] set up the [[Whaladon Processing Center]], and due to hunting by him and his [[Aqualish - Legends|Aqualish]] crew, the Whaladons soon found themselves endangered as a species. The rare white hump-back breed of Whaladon was almost totally wiped out, save for [[Leviathor]], leader of the Whaladons. He attempted to rally the aid of the [[New Republic - Legends|New Republic]], and thanks to their efforts, Dunwell was stopped, and his poaching operation disbanded. [[137 ABY|Over a century later]], the Whaladons, along with the other inhabitants of Mon Calamari, fell prey to spores unleashed into the oceans by [[One Sith|Sith]] scientist [[Vul Isen]]. Although many Whaladons died, some were successfully evacuated thanks to the efforts of the [[Galactic Alliance Remnant]].
 
@@ -198,4 +198,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Whaladon)
 
 - Related categories:
-- Whaladons
+- [[Category - Whaladons|Whaladons]]

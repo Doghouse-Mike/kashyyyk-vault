@@ -1,15 +1,29 @@
 ---
 title: "Category:Alderaan locations"
+aliases:
+  - "Category:Alderaan locations"
+source: "https://starwars.fandom.com/wiki/Category:Alderaan_locations"
+revision: 15089261
+archived: 2026-12-21
+categories:
+  - "[[Category - Alderaan system locations]]"
+  - "[[Category - Culture of Alderaan]]"
+  - "[[Category - Destroyed locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on [[Alderaan]].
 
-# Alderaan locations
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_d%27Alderaan)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Alderaan_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (99)
+## Pages in this category (107)
 
 - [[Aldera]]
 - [[Aldera Alps]]
@@ -30,6 +44,14 @@ tags:
 - [[Belleau-a-Lir]]
 - [[Byron College]]
 - [[Castle Lands]]
+- [[Category - Aldera locations|Category:Aldera locations]]
+- [[Category - Alsakan Lowlands locations|Category:Alsakan Lowlands locations]]
+- [[Category - Apalis Coast locations|Category:Apalis Coast locations]]
+- [[Category - Glarus Valley locations|Category:Glarus Valley locations]]
+- [[Category - Juran Mountains locations|Category:Juran Mountains locations]]
+- [[Category - Kaamos Territory locations|Category:Kaamos Territory locations]]
+- [[Category - King's Pass locations|Category:King's Pass locations]]
+- [[Category - Locations of House Ulgo|Category:Locations of House Ulgo]]
 - [[Chianar]]
 - [[Cloudshape Falls]]
 - [[Cobaltia]]

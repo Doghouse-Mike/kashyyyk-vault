@@ -3,8 +3,8 @@ title: "Oppo Rancisis's lightsaber"
 aliases:
   - "Oppo Rancisis' lightsaber"
 source: "https://starwars.fandom.com/wiki/Oppo_Rancisis's_lightsaber"
-revision: 15715193
-archived: 2026-12-02
+revision: 15888671
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Green lightsabers]]"
@@ -23,7 +23,7 @@ tags:
 **Other version:** [[Oppo Rancisis's lightsaber - Legends|Legends]]
 
 > [!infobox|lightsaber] Oppo Rancisis's lightsaber
-> ![Oppo Rancicis Lightsaber High Republic|250](https://static.wikia.nocookie.net/starwars/images/9/9c/Oppo_Rancicis_Lightsaber_High_Republic.png/revision/latest/scale-to-width-down/800)
+> ![OppoRancicisLightsaber-THRSOS1Cover|250](https://static.wikia.nocookie.net/starwars/images/d/d4/OppoRancicisLightsaber-THRSOS1Cover.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

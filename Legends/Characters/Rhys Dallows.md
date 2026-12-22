@@ -3,8 +3,8 @@ title: "Rhys Dallows"
 aliases:
   - "Rhys Dallow"
 source: "https://starwars.fandom.com/wiki/Rhys_Dallows"
-revision: 15790575
-archived: 2026-12-03
+revision: 15887838
+archived: 2026-12-21
 categories:
   - "[[Category - Aces]]"
   - "[[Category - Cut content from Star Wars Galaxies]]"
@@ -160,6 +160,9 @@ Rhys Dallows was mentioned in the [[2003]] video game *[[Star Wars Galaxies]]*, 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Gamescape]]" — [[Star Wars Insider 50|*Star Wars Insider* 50]]
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - [[Star Wars - Starfighter - Prima's Official Strategy Guide|*Star Wars: Starfighter*: Prima's Official Strategy Guide]]
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 

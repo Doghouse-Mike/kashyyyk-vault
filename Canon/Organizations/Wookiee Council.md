@@ -1,8 +1,8 @@
 ---
 title: "Wookiee Council"
 source: "https://starwars.fandom.com/wiki/Wookiee_Council"
-revision: 15661981
-archived: 2026-12-03
+revision: 15896092
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic-aligned governments]]"
@@ -40,4 +40,5 @@ The **Wookiee Council** was the [[Planet|planetary]] council of [[Kashyyyk]] tha
 In other languages
 
 - [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%A3%CF%85%CE%BC%CE%B2%CE%BF%CF%8D%CE%BB%CE%B9%CE%BF_%CF%84%CF%89%CE%BD_%CE%93%CE%BF%CF%8D%CE%BA%CE%B9)
+- [español](https://starwars.fandom.com/es/wiki/Consejo_Wookiee)
 - [Türkçe](https://starwarsturkiye.com/wiki/Wookiee_Konseyi)

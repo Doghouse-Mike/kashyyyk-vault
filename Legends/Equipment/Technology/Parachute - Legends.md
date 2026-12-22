@@ -3,8 +3,8 @@ title: "Parachute/Legends"
 aliases:
   - "Parachute/Legends"
 source: "https://starwars.fandom.com/wiki/Parachute/Legends"
-revision: 15786280
-archived: 2026-12-02
+revision: 15904887
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Safety devices]]"
@@ -36,6 +36,7 @@ During the [[Galactic Civil War - Legends|Galactic Civil War]], a [[Unidentified
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The Last Battle of Colonel Jace Malcom]]" — [[Star Wars Insider 137|*Star Wars Insider* 137]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 2|Star Wars Insider: The Fiction Collection Volume 2]]*) (Mentioned only)
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]* (Mentioned only)
 - ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Great Heep]]"

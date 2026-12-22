@@ -1,11 +1,16 @@
 ---
 title: "Category:Coronet Arms products"
+aliases:
+  - "Category:Coronet Arms products"
+source: "https://starwars.fandom.com/wiki/Category:Coronet_Arms_products"
+revision: 10239855
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Coronet Arms products
+This category is for products from [[Coronet Arms - Legends|Coronet Arms]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

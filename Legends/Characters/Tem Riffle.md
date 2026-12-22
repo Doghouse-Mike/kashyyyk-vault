@@ -1,14 +1,13 @@
 ---
 title: "Tem Riffle"
 source: "https://starwars.fandom.com/wiki/Tem_Riffle"
-revision: 15349498
-archived: 2026-12-03
+revision: 15896939
+archived: 2026-12-21
 categories:
   - "[[Category - Corellian Engineering Corporation employees]]"
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
-  - "[[Category - Vehicle designers]]"
 counterpart: "[[Tee Riffle]]"
 continuity: "Legends"
 kind: "Characters"

@@ -10,8 +10,8 @@ aliases:
   - "Operation:Knightfall"
   - "Raid on The Jedi Temple"
 source: "https://starwars.fandom.com/wiki/Operation:_Knightfall/Legends"
-revision: 15879847
-archived: 2026-12-02
+revision: 15906022
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of the Great Jedi Purge during the Clone Wars]]"
@@ -216,7 +216,7 @@ The clones continued clean-up operations after the Masters had departed. Piling 
 > ―Roan Shryne and Bol Chatak
 >
 
-The Jedi beacon's message reached the [[Outer Rim Territories - Legends|Outer Rim]] world [[Murkhana - Legends|Murkhana]], where it was received by Jedi Master [[Roan Shryne]]. Master [[Bol Chatak]], her Padawan [[Olee Starstone]], and Shryne escaped their former [[22nd Air Combat Wing|compatriot clones]] after Order 66 came down, surviving the initial wave of killings. Intent on following their orders, they made their way to [[Murkhana City - Legends|Murkhana City]], where they found transport off-world. However, before they could secure a starship, the group received the second message from the Temple. The trio was flabbergasted by the contradictory transmission, but before they could think about it, a large force of clones took them into custody. Shryne and Starstone escaped capture and fled without Chatak, who had been decapitated by Vader. The pair eventually learned of what had happened in the last few days: that the first Galactic Empire had risen, while the Jedi Order was no more. The duo resolved to find the other Jedi that had survived so that they could band together and rebuild the Order from the ground up.[^Dark-Lord-3]
+The Jedi beacon's message reached the [[Outer Rim Territories - Legends|Outer Rim]] world [[Murkhana - Legends|Murkhana]], where it was received by Jedi Master [[Roan Shryne - Legends|Roan Shryne]]. Master [[Bol Chatak]], her Padawan [[Olee Starstone]], and Shryne escaped their former [[22nd Air Combat Wing|compatriot clones]] after Order 66 came down, surviving the initial wave of killings. Intent on following their orders, they made their way to [[Murkhana City - Legends|Murkhana City]], where they found transport off-world. However, before they could secure a starship, the group received the second message from the Temple. The trio was flabbergasted by the contradictory transmission, but before they could think about it, a large force of clones took them into custody. Shryne and Starstone escaped capture and fled without Chatak, who had been decapitated by Vader. The pair eventually learned of what had happened in the last few days: that the first Galactic Empire had risen, while the Jedi Order was no more. The duo resolved to find the other Jedi that had survived so that they could band together and rebuild the Order from the ground up.[^Dark-Lord-3]
 
 ### Confusion
 

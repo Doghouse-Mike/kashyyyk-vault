@@ -1,8 +1,8 @@
 ---
 title: "Speeder accident 5744182"
 source: "https://starwars.fandom.com/wiki/Speeder_accident_5744182"
-revision: 15053937
-archived: 2026-12-03
+revision: 15889296
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Law enforcement documents]]"

@@ -1,11 +1,17 @@
 ---
 title: "Category:Kadri'Ra"
+aliases:
+  - "Category:Kadri'Ra"
+source: "https://starwars.fandom.com/wiki/Category:Kadri'Ra"
+revision: 3007386
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kadri'Ra
+This category is for **[[Kadri'Ra]]**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Stuart Freeborn"
 source: "https://starwars.fandom.com/wiki/Stuart_Freeborn"
-revision: 15494002
-archived: 2026-12-03
+revision: 15899565
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars original trilogy production staff]]"
   - "[[Category - The Star Wars Holiday Special production staff]]"
@@ -45,6 +45,7 @@ tags:
 - [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 - *[[The Star Wars Holiday Special]]*
 - [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 - *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

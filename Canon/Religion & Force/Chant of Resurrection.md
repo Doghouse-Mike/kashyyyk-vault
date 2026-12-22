@@ -3,8 +3,8 @@ title: "Chant of Resurrection"
 aliases:
   - "Resurrection incantation"
 source: "https://starwars.fandom.com/wiki/Chant_of_Resurrection"
-revision: 15822760
-archived: 2026-12-02
+revision: 15901372
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dathomir Magic]]"
@@ -37,7 +37,7 @@ tags:
 > ―Old Daka
 >
 
-The **Chant of Resurrection** was an immensely powerful and sinister spell used to temporarily [[Zombie|reanimate]] the [[Death|dead]]. Of [[Magick|magick]] origin, it manifested as a greenish mist channeled from or through a glowing orb/crystalline object and was required to be spoken in a [[Dathomirian language|special]] [[Language|language]]. Though powerful, the spell's effects would last only as long as the caster was active; should they cease maintaining it or be killed whilst using the spell, the undead would become immobile corpses once more.[^Massacre-1]
+The **Chant of Resurrection** was an immensely powerful and sinister spell used to temporarily [[Resurrection|reanimate]] the [[Death|dead]]. Of [[Magick|magick]] origin, it manifested as a greenish mist channeled from or through a glowing orb/crystalline object and was required to be spoken in a [[Dathomirian language|special]] [[Language|language]]. Though powerful, the spell's effects would last only as long as the caster was active; should they cease maintaining it or be killed whilst using the spell, the undead [[Zombie|zombies]] would become immobile corpses once more.[^Massacre-1]
 
 ## History
 

@@ -3,8 +3,8 @@ title: "Wanted by Cracken (sourcebook)"
 aliases:
   - "Wanted By Cracken"
 source: "https://starwars.fandom.com/wiki/Wanted_by_Cracken_(sourcebook)"
-revision: 15763862
-archived: 2026-12-03
+revision: 15890180
+archived: 2026-12-21
 categories:
   - "[[Category - 1993 releases]]"
   - "[[Category - In-universe source material]]"
@@ -127,7 +127,7 @@ Organisms
 
 Droid models
 
-| - [[Assassin droid - Legends\|Assassin droid]] (as assassination Droid)   - [[Uulshos justice droid]] (as Uulshos Justice Droid) - [[Astromech droid - Legends\|Astromech droid]] (as astromech Droid) - [[Sentry droid - Legends\|Patrol droid]] (as patrol Droid) - [[Probe droid - Legends\|Probe droid]] (as probe Droid) - [[Supervisor droid - Legends\|Supervisor droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]] (as espionage Droid) |
+| - [[Assassin droid - Legends\|Assassin droid]] (as assassination Droid)   - [[Uulshos justice droid]] (as Uulshos Justice Droid) - [[Astromech droid - Legends\|Astromech droid]] (as astromech Droid) - [[Sentry droid - Legends\|Patrol droid]] (as patrol Droid) - [[Probe droid - Legends\|Probe droid]] (as probe Droid) - [[Supervisor droid - Legends\|Supervisor droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]] (as espionage Droid) |
 | --- |
 
 Events

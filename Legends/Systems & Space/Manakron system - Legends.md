@@ -3,8 +3,8 @@ title: "Manakron system/Legends"
 aliases:
   - "Manakron system/Legends"
 source: "https://starwars.fandom.com/wiki/Manakron_system/Legends"
-revision: 15073451
-archived: 2026-12-02
+revision: 15891451
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square I-16]]"
@@ -42,6 +42,7 @@ The **Manakron system** was a [[Star system - Legends|star system]] located in t
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 - ["Droids" Video](https://web.archive.org/web/20170107023707/http://www.cartoonnetwork.com/promos/201007_secretcode/tools/downloads/video4/index.html) on [[Cartoon Network|CartoonNetwork.com]]  ([original site](http://www.cartoonnetwork.com/promos/201007_secretcode/tools/downloads/video4/index.html) is defunct) (First mentioned)
 - [*The Clone Wars* Episode Guide: Evil Plans](https://web.archive.org/web/20110902130517/https://www.starwars.com/theclonewars/guide/episode308.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode308.html) is defunct)
+- ["Evil Plans" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/evil-plans-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20110905152035/https://www.starwars.com/series/clone-wars/evil-plans-episode-guide))
 
 ## Notes and references
 

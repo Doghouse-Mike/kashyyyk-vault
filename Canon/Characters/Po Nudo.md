@@ -3,15 +3,15 @@ title: "Po Nudo"
 aliases:
   - "Nudo"
 source: "https://starwars.fandom.com/wiki/Po_Nudo"
-revision: 15716438
-archived: 2026-12-02
+revision: 15898191
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Males]]"
   - "[[Category - Separatist Council members]]"
+  - "[[Category - Ualaq]]"
 counterpart: "[[Po Nudo - Legends]]"
 homeworld:
   - "[[Ando]]"
@@ -110,4 +110,5 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Po_Nudo)
 - [français](https://starwars.fandom.com/fr/wiki/Po_Nudo)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9D%E3%83%BB%E3%83%8C%E3%83%BC%E3%83%89%E3%83%BC)
+- [polski](https://www.ossus.pl/biblioteka/Po_Nudo)
 - [português](https://starwars.fandom.com/pt/wiki/Po_Nudo)

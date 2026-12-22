@@ -3,8 +3,8 @@ title: "House of Tagge/Legends"
 aliases:
   - "House of Tagge/Legends"
 source: "https://starwars.fandom.com/wiki/House_of_Tagge/Legends"
-revision: 15636691
-archived: 2026-12-02
+revision: 15890813
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Families]]"
@@ -75,7 +75,7 @@ The House of Tagge framed and disgraced the rival [[Balfed family|House of Balfe
 - *[[Geonosis and the Outer Rim Worlds]]*
 - [[Rough and Tundra]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100218041522/http://www.wizards.com/default.asp?x=starwars/article/sw20040325adv)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20040325adv) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 8|*Star Wars: The Official Starships & Vehicles Collection* 8]]
+- [[Star Wars - The Official Starships & Vehicles Collection 8|*Star Wars: The Official Starships & Vehicles Collection* 8]] [[Welcome On Board|Welcome On Board: Darth Vader]]
 - [[Tinker, Tailor, Soldier, Praji]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110130211518/http://www.starwars.com/hyperspace/source/praji/20090205.html)) ([original site](http://www.starwars.com/hyperspace/source/praji/20090205.html) is defunct)
 - *[[The Essential Atlas]]*
 - *[[Galaxy of Intrigue]]* (as Tagge family)
@@ -97,4 +97,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Casa_de_Tagge)
 
 - Related categories:
-- House of Tagge
+- [[Category - House of Tagge|House of Tagge]]

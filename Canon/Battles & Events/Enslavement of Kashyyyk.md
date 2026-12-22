@@ -3,8 +3,8 @@ title: "Enslavement of Kashyyyk"
 aliases:
   - "Occupation of Kashyyyk"
 source: "https://starwars.fandom.com/wiki/Enslavement_of_Kashyyyk"
-revision: 15812138
-archived: 2026-12-02
+revision: 15892521
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Kashyyyk]]"
   - "[[Category - Campaigns during the Imperial Era]]"
@@ -55,8 +55,7 @@ The occupation was resisted by the Wookiees with repeated uprisings, but resulte
 
 ## Sources
 
-
-   [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (First mentioned)
+- [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (First mentioned)
 - [[Star Wars Helmet Collection 35|*Star Wars Helmet Collection*: Utapau Clone Trooper]] Helmets: 212th Attack Battalion
 - [[Star Wars Helmet Collection 73|*Star Wars Helmet Collection*: Commander Bly]] Databank A-Z: Admiral Wiskovis–The Works
 - *[[Forged in Battle]]*
@@ -94,10 +93,10 @@ The occupation was resisted by the Wookiees with repeated uprisings, but resulte
 
 In other languages
 
-- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%9A%CE%B1%CF%84%CE%BF%CF%87%CE%AE_%CF%84%CE%BF%CF%85_%CE%9A%CE%B1%CF%83%CE%AF%CE%BA)
+- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%A5%CF%80%CE%BF%CE%B4%CE%BF%CF%8D%CE%BB%CF%89%CF%83%CE%B7_%CF%84%CE%BF%CF%85_%CE%9A%CE%B1%CF%83%CE%AF%CE%BA)
 - [español](https://starwars.fandom.com/es/wiki/Ocupaci%C3%B3n_de_Kashyyyk)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%99%E1%83%90%E1%83%A8%E1%83%98%E1%83%98%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%93%E1%83%90%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%90)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B7%E3%83%BC%E3%82%AF%E3%81%AE%E5%8D%A0%E9%A0%98)
 
 - Related categories:
-- Battles of the occupation of Kashyyyk
+- [[Category - Battles of the occupation of Kashyyyk|Battles of the occupation of Kashyyyk]]

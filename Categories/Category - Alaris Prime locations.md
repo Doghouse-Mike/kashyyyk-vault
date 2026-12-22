@@ -1,11 +1,22 @@
 ---
 title: "Category:Alaris Prime locations"
+aliases:
+  - "Category:Alaris Prime locations"
+source: "https://starwars.fandom.com/wiki/Category:Alaris_Prime_locations"
+revision: 14927570
+archived: 2026-12-21
+categories:
+  - "[[Category - Kashyyyk system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the moon [[Alaris Prime - Legends|Alaris Prime]].
 
-# Alaris Prime locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Alaris_Prime)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Cut content from Star Wars Galaxies"
+aliases:
+  - "Category:Cut content from Star Wars Galaxies"
+source: "https://starwars.fandom.com/wiki/Category:Cut_content_from_Star_Wars_Galaxies"
+revision: 14074040
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars Galaxies]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cut content from Star Wars Galaxies
+Cut content from [[Star Wars Galaxies|*Star Wars Galaxies*]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

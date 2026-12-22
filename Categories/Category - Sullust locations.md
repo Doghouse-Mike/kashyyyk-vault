@@ -1,15 +1,22 @@
 ---
 title: "Category:Sullust locations"
+aliases:
+  - "Category:Sullust locations"
+source: "https://starwars.fandom.com/wiki/Category:Sullust_locations"
+revision: 15135775
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Sullust system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sullust locations
+This category is for locations on [[Sullust]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (53)
+## Pages in this category (54)
 
 - [[Abandoned weapons depot]]
 - [[AgriSuub research facility]]
@@ -17,6 +24,7 @@ tags:
 - [[Byllurun]]
 - [[Capacitor (Sullust)]]
 - [[Catacomb of Eminents]]
+- [[Category - Pinyumb locations|Category:Pinyumb locations]]
 - [[Eyewell]]
 - [[Fulluusub]]
 - [[Fulluusub safe house]]

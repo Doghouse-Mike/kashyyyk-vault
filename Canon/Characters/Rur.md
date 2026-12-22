@@ -3,8 +3,8 @@ title: "Rur"
 aliases:
   - "Fake Rur"
 source: "https://starwars.fandom.com/wiki/Rur"
-revision: 15818519
-archived: 2026-12-03
+revision: 15893783
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"

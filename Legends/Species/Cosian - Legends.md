@@ -3,8 +3,8 @@ title: "Cosian/Legends"
 aliases:
   - "Cosian/Legends"
 source: "https://starwars.fandom.com/wiki/Cosian/Legends"
-revision: 15638214
-archived: 2026-12-02
+revision: 15887721
+archived: 2026-12-21
 categories:
   - "[[Category - Deep Core sentient species]]"
   - "[[Category - Legends articles]]"
@@ -61,8 +61,7 @@ tags:
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 - *[[The Clone Wars - Jedi Heroes|The Clone Wars: Jedi Heroes]]*
 - *[[The Clone Wars - Masters of the Force|The Clone Wars: Masters of the Force]]* (Picture only)
-
-   [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
+- [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
 
 ## Notes and references
 
@@ -77,4 +76,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Cosianie)
 
 - Related categories:
-- Cosian
+- [[Category - Cosian|Cosian]]

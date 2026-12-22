@@ -1,11 +1,18 @@
 ---
 title: "Category:Belderone locations"
+aliases:
+  - "Category:Belderone locations"
+source: "https://starwars.fandom.com/wiki/Category:Belderone_locations"
+revision: 14927647
+archived: 2026-12-21
+categories:
+  - "[[Category - Belderone system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Belderone locations
+Locations on [[Belderone]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

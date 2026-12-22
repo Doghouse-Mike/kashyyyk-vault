@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Aaris III"
+aliases:
+  - "Category:Battles of Aaris III"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Aaris_III"
+revision: 12394294
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Kathol sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Aaris III
+Battles, missions, conflicts, etc. on or around [[Aaris III]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

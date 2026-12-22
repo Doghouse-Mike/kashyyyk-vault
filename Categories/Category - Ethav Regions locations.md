@@ -1,11 +1,17 @@
 ---
 title: "Category:Ethav Regions locations"
+aliases:
+  - "Category:Ethav Regions locations"
+source: "https://starwars.fandom.com/wiki/Category:Ethav_Regions_locations"
+revision: 14929151
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Wild Space locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ethav Regions locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Justicar territory locations"
+aliases:
+  - "Category:Justicar territory locations"
+source: "https://starwars.fandom.com/wiki/Category:Justicar_territory_locations"
+revision: 5116889
+archived: 2026-12-22
+categories:
+  - "[[Category - Coruscant locations by region]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Justicar territory locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

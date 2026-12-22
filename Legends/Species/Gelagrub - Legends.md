@@ -4,8 +4,8 @@ aliases:
   - "Gelagrub/Legends"
   - "Felucia ground beetle"
 source: "https://starwars.fandom.com/wiki/Gelagrub/Legends"
-revision: 15768075
-archived: 2026-12-02
+revision: 15898166
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Felucia]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -118,5 +118,5 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Gelagrub)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Gelagrub)
-- [polski](https://www.ossus.pl/biblioteka/Gelagrub)
+- [polski](https://www.ossus.pl/biblioteka/Gelagrub/Legendy)
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Gelagrub)

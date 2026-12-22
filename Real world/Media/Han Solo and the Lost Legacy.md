@@ -1,8 +1,8 @@
 ---
 title: "Han Solo and the Lost Legacy"
 source: "https://starwars.fandom.com/wiki/Han_Solo_and_the_Lost_Legacy"
-revision: 15666411
-archived: 2026-12-02
+revision: 15905937
+archived: 2026-12-21
 categories:
   - "[[Category - 1980 releases]]"
   - "[[Category - Legends media]]"
@@ -121,7 +121,7 @@ Weapons and technology
 
 Miscellanea
 
-| **Documents and Currency**   - [[Agreement of Aid]] - [[Military scrip]] (First mentioned) (as "Military Script")   **History**   - [[Expansionist Period - Legends\|Expansionist Period]] (Mentioned only) - [[Pre-Republic era]] (Mentioned only)   **Entertainment**   - [[Dejarik - Legends\|Dejarik]]   - [[Holomonster - Legends\|Holomonster]] - [[Jubilee Wheel (game)\|Jubilee Wheel]] (Mentioned only) (As expression) - [[Shockball - Legends\|Shockball]]   **Food and Beverages**   - [[Nutmeat]] (Mentioned only) - [[T'iil-T'iil]] (Mentioned only) - [[R'alla mineral water - Legends\|R'alla mineral water]] (Mentioned only)   **Materials, substances, minerals and gases**   - [[Formex]] (Mentioned only) - [[Greel wood - Legends\|Greel wood]] (First appearance) - [[Kiirium - Legends\|Kiirium]] - [[Mullanite lattice-sculpture]] - [[Mytag crystal - Legends\|Mytag crystal]] - [[Paper - Legends\|Paper]] - [[Permafrost]] (Mentioned only) | **Plants**   - [[Chak-root - Legends\|Chak-root]] - Dendroid [[Vine - Legends\|vine]]   **Social Customs**   - [[Bellows horn]] - [[By the Banks of the Warm, Pink Z'gag]] - [[Bynarrian jig]] - [[Cigarra - Legends\|Cigar]] - [[Fertility of the Soil, Challenge of the Sky]] - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] - [[Life debt - Legends\|Life debt]] - [[Rudrig University Anthem]] (First appearance) - [[Slavery - Legends\|Slavery]] (Mentioned only) - [[Swimmer's Law]] - [[Tympanic pulser]]   **Terms**   - [[Corellian Bloodstripe]] - [[Driit\|Dellaltian *driit*]] - [[List of phrases and slang - Legends\|Hurt vector]] - [[Hyperspace - Legends\|Hyperspace]] - [[Kessel Run - Legends\|Kessel Run]] (Mentioned only) - [[Parsec - Legends\|Parsec]] - [[Rampa Rapids]] (Mentioned only) |
+| **Documents and Currency**   - [[Agreement of Aid]] - [[Military scrip]] (First mentioned) (as "Military Script")   **History**   - [[Expansionist Period - Legends\|Expansionist Period]] (Mentioned only) - [[Pre-Republic era]] (Mentioned only)   **Entertainment**   - [[Dejarik - Legends\|Dejarik]]   - [[Holomonster - Legends\|Holomonster]] - [[Jubilee Wheel (game)\|Jubilee Wheel]] (Mentioned only) (As expression) - [[Shockball - Legends\|Shockball]]   **Food and Beverages**   - [[Nutmeat]] (Mentioned only) - [[T'iil-T'iil]] (Mentioned only) - [[R'alla mineral water - Legends\|R'alla mineral water]] (Mentioned only)   **Materials, substances, minerals and gases**   - [[Formex]] (Mentioned only) - [[Greel wood - Legends\|Greel wood]] (First appearance) - [[Kiirium - Legends\|Kiirium]] - [[Mullanite lattice-sculpture]] - [[Mytag crystal - Legends\|Mytag crystal]] - [[Paper - Legends\|Paper]] - [[Permafrost]] (Mentioned only) | **Plants**   - [[Chak-root - Legends\|Chak-root]] - Dendroid [[Vine - Legends\|vine]]   **Social Customs**   - [[Bellows horn]] - [[By the Banks of the Warm, Pink Z'gag]] - [[Bynarrian jig]] - [[Cigarra - Legends\|Cigar]] - [[Fertility of the Soil, Challenge of the Sky]] - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] - [[Life debt - Legends\|Life debt]] - [[Rudrig University Anthem]] (First appearance) - [[Slavery - Legends\|Slavery]] (Mentioned only) - [[Swimmer's Law]] - [[Tympanic pulser]]   **Terms**   - [[Corellian Bloodstripe]] - [[Driit\|Dellaltian *driit*]] - [[List of phrases and slang - Legends\|Hurt vector]] - [[Hyperspace - Legends\|Hyperspace]] - [[Kessel Run - Legends\|Kessel Run]] (Mentioned only) - [[Parsec - Legends\|Parsec]] - [[Rampa Rapids - Legends\|Rampa Rapids]] (Mentioned only) |
 | --- | --- |
 
 ## Sources

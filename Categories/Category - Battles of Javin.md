@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Javin"
+aliases:
+  - "Category:Battles of Javin"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Javin"
+revision: 15453961
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Javin sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Javin
+Battles, missions, conflicts, etc. on or around [[Javin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,25 @@
 ---
 title: "Category:Clone trooper captains"
+aliases:
+  - "Category:Clone trooper captains"
+source: "https://starwars.fandom.com/wiki/Category:Clone_trooper_captains"
+revision: 15664504
+archived: 2026-12-21
+categories:
+  - "[[Category - Captains]]"
+  - "[[Category - Clone trooper officers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Clone Captain|Clone Captains]] in the [[Grand Army of the Republic - Legends|Grand Army of the Republic]].
 
-# Clone trooper captains
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Soldados_clon_capitanes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%98_%E1%83%99%E1%83%90%E1%83%9E%E1%83%98%E1%83%A2%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%B3%E3%83%BB%E3%83%88%E3%83%AB%E3%83%BC%E3%83%91%E3%83%BC%E3%83%BB%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Klon_asker_y%C3%BCzba%C5%9F%C4%B1lar)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9A%D0%BB%D0%BE%D0%BD%D0%B8-%D0%BA%D0%B0%D0%BF%D1%96%D1%82%D0%B0%D0%BD%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -30,8 +44,8 @@ tags:
 - [[Grey (clone trooper)]]
 - [[Herc]]
 - [[Howzer]]
-- [[Jag]]
 - [[Jai'galaar (clone)]]
+- [[Jai'galar]]
 - [[Jangotat]]
 - [[Jek]]
 - [[Kagi - Legends|Kagi/Legends]]

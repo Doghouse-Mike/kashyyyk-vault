@@ -3,8 +3,8 @@ title: "Chronicles of the Old Republic"
 aliases:
   - "The Sith Lords Chronicles"
 source: "https://starwars.fandom.com/wiki/Chronicles_of_the_Old_Republic"
-revision: 15388480
-archived: 2026-12-02
+revision: 15900712
+archived: 2026-12-21
 categories:
   - "[[Category - Legends media]]"
   - "[[Category - Reference works]]"
@@ -22,8 +22,8 @@ The following continuity errors can be found in the Chronicles:
 
 - At some points [[Satal Keto - Legends|Satal Keto]] is simply mentioned as "[[Keto|KETO]]"
 - Revan is described as a [[Jedi Master - Legends|Jedi Master]] as early as the year [[3963 BBY]], but *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* states that he was a [[Jedi Knight - Legends|Jedi Knight]] during the [[Mandalorian Wars]].
-  - This is possibly explained in the [[Star Wars - Knights of the Old Republic (comic series)|comics]], in which Revan is an unofficial and "honorary" master to a number of followers though this explanation is weak at best and does not explain why Jedi Masters who did not follow him would refer to him as such.
-- Revan is said to have constructed a "stronghold" and a "shadow enclave" on [[Malachor V]] prior to the [[Battle of Malachor V]]. In context, such statements could only be referring to the [[Trayus Academy]], but *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* states that the academy was built by the mysterious "True Sith" thousands of years before. It is possible that Revan made his own constructions about it.
+  - This is possibly explained in the [[Star Wars - Knights of the Old Republic (comic series)|*Star Wars: Knights of the Old Republic*]] [[Star Wars comic books|comic]] series, in which Revan is an unofficial and "honorary" master to a number of followers though this explanation is weak at best and does not explain why Jedi Masters who did not follow him would refer to him as such.
+- Revan is said to have constructed a "stronghold" and a "shadow enclave" on [[Malachor V]] prior to the [[Battle of Malachor V]]. In context, such statements could only be referring to the [[Trayus Academy]], but *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* states that a [[Sith - Legends|Sith]] Empire built the academy thousands of years before. It is possible that Revan made additions to it.
 - The [[Jedi Enclave]] on [[Dantooine - Legends|Dantooine]] is said to be overseen by Master [[Vodo-Siosk Baas]] during the Mandalorian Wars, but that is impossible because numerous sources record that he died at the hand of his pupil, [[Exar Kun - Legends|Exar Kun]], during the [[Great Sith War - Legends|Great Sith War]].
 - The [[Meetra Surik|Jedi Exile]] is described as a [[Padawan - Legends|Padawan]] when she rebelled against the Jedi Council and entered the Mandalorian Wars. After the war, she is described as a [[Jedi Knight - Legends|Jedi Knight]], yet no explanation is provided to explain exactly how or when she attained that rank. It's possible that she was knighted along with many other followers of Revan by Revan himself.
 - Jolee Bindo is referred to as a Jedi Master, which contradicts Jolee's own account from *KotOR* in which he states that he never progressed beyond Padawan. However as his name is mentioned during the time of the [[First Jedi Purge]], so it is possible he attained the title of Master by then.

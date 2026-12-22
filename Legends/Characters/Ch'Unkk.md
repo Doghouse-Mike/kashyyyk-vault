@@ -4,8 +4,8 @@ aliases:
   - "Ch'unkk"
   - "Spearmaster Ch'unkk"
 source: "https://starwars.fandom.com/wiki/Ch'Unkk"
-revision: 15767786
-archived: 2026-12-02
+revision: 15893930
+archived: 2026-12-21
 categories:
   - "[[Category - Interim Ruling Council members]]"
   - "[[Category - Legends articles]]"
@@ -51,6 +51,8 @@ This action would eventually be Ch'Unkk's undoing because with the position of H
 
 - [[Star Wars Handbook 2 - Crimson Empire|*Star Wars Handbook* 2: *Crimson Empire*]]
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]] (Indirect mention only)
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ![Ch'Unkk fights to the death|250](https://static.wikia.nocookie.net/starwars/images/9/97/ChunkyStyleDeath-CE2.jpg/revision/latest/scale-to-width-down/800)

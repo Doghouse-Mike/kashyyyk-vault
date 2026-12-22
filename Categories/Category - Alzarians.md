@@ -1,11 +1,17 @@
 ---
 title: "Category:Alzarians"
+aliases:
+  - "Category:Alzarians"
+source: "https://starwars.fandom.com/wiki/Category:Alzarians"
+revision: 12007078
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Alzarians
+This category is for members of the **[[Alzarian - Legends|Alzarian]]** species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

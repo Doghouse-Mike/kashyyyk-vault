@@ -1,11 +1,18 @@
 ---
 title: "Category:Contruum locations"
+aliases:
+  - "Category:Contruum locations"
+source: "https://starwars.fandom.com/wiki/Category:Contruum_locations"
+revision: 14927719
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Truum sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Contruum locations
+Locations on the [[Planet|planet]] [[Contruum]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

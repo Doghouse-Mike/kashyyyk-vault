@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Sith Master (Dxun)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Sith_Master_(Dxun)"
-revision: 15467236
-archived: 2026-12-03
+revision: 15901601
+archived: 2026-12-21
 categories:
   - "[[Category - Humanoids]]"
   - "[[Category - Legends articles]]"
@@ -20,7 +20,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Died | [[3951 BBY]];[^NEC-note-1] [[Tomb of Freedon Nadd]], [[Dxun - Legends\|Dxun]][^KotOR-II-game-2] |
+> | Died | [[3951 BBY]];[^TEA-note-1] [[Tomb of Freedon Nadd]], [[Dxun - Legends\|Dxun]][^KotOR-II-game-2] |
 > | **Descriptive information** | |
 > | Species | [[Humanoid - Legends\|Humanoid]][^KotOR-II-game-2] |
 > | Gender | [[Gender - Legends\|Male]][^KotOR-II-game-2] |
@@ -49,7 +49,7 @@ This [[Sith Master - Legends|Sith Master]] joined the [[Sith Triumvirate]] after
 
 ## Notes and references
 
-[^NEC-note-1]: *[[The New Essential Chronology]]* establishes that *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* took place in [[3956 BBY]]. Dialogue within *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* states that it takes place 5 years after the first game. Therefore, it takes place in [[3951 BBY]]
+[^TEA-note-1]: *[[The Essential Atlas]]* establishes that *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* takes place in [[3951 BBY]].
 [^KotOR-II-game-2]: *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 [^Note-3]: The character of the Jedi Exile, the protagonist of *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*, was later confirmed to have been known as Meetra Surik in the novel *[[The Old Republic - Revan|The Old Republic: Revan]]*.
 

@@ -1,8 +1,8 @@
 ---
 title: "Credit ingot"
 source: "https://starwars.fandom.com/wiki/Credit_ingot"
-revision: 15811269
-archived: 2026-12-02
+revision: 15900618
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Currency]]"
@@ -30,20 +30,6 @@ A bribe of Republic credit ingots, given to a [[Unidentified Mandalorian customs
 **Credit ingots** were a physical form of [[Galactic Credit Standard|credits]],[^DV-8-2] the standard [[Currency|currency]] in the [[Galactic Republic]][^Episode-I-3] and later the [[Galactic Empire]].[^Episode-IV-4] They were small, flat, rectangular bars of [[Gold|gold]]- and [[Silver|silver]]-[[Color|colored]] metal, the silver ones being a bit longer than the gold ones. They had symbols stamped onto their surface, including the credit symbol ().[^Corruption-1] Credit ingots could be stacked into blocks that held themselves together for transportation.[^Bounty-5]
 
 Another means of carrying credits was through [[Credit chip|credit chips]].[^whatwookiee-6]
-
-## Denominational Values
-
-While the values of the credits are not stated directly, mathematical deduction can provide a likely estimate using information from "[[Evil Plans]]." In the episode, [[C-3PO]] and [[R2-D2]] were given 40 credits in the form of two gold ingots and a silver ingot. Assuming that gold ingots are more valuable than the silver ingots, this leaves six possible integer value pairs: 14 and 12, 15 and 10, 16 and 8, 17 and 6, 18 and 4, and 19 and 2.
-
-A useful currency system should be well-divisible, so 14, 17, 18, and 19 are unlikely values for the gold ingot. In the episode, C-3PO is not shown to be given change, but it is inferred that change is given as C-3PO states they have 8 credits left. This rules out 16 and 8 as the denomination values as they would have had perfect change for the vendor, yet they gave the vendor all three credit ingots which [[Anakin Skywalker|Anakin]] had given them.
-
-This leaves the only logical value conclusion as follows:
-
-Bronze - 1 Credit (Base)
-
-Silver - 10 Credits
-
-Gold - 15 Credits
 
 ## Appearances
 

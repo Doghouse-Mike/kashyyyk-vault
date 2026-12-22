@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of Eiram"
+aliases:
+  - "Category:Organizations of Eiram"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Eiram"
+revision: 14943907
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Organizations of the Dalnan sector]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Eiram
+This category is for organizations of [[Eiram]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

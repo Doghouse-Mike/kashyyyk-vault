@@ -1,8 +1,8 @@
 ---
 title: "Asterpuff"
 source: "https://starwars.fandom.com/wiki/Asterpuff"
-revision: 15567835
-archived: 2026-12-02
+revision: 15896187
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hallucinogens]]"

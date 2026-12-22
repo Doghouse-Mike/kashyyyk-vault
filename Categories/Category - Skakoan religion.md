@@ -1,11 +1,18 @@
 ---
 title: "Category:Skakoan religion"
+aliases:
+  - "Category:Skakoan religion"
+source: "https://starwars.fandom.com/wiki/Category:Skakoan_religion"
+revision: 12000330
+archived: 2026-12-22
+categories:
+  - "[[Category - Religions]]"
+  - "[[Category - Skakoan culture]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Skakoan religion
+The religion of the [[Skakoan - Legends|Skakoans]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Space stations in the Inner Rim"
+aliases:
+  - "Category:Space stations in the Inner Rim"
+source: "https://starwars.fandom.com/wiki/Category:Space_stations_in_the_Inner_Rim"
+revision: 14924857
+archived: 2026-12-22
+categories:
+  - "[[Category - Inner Rim structures]]"
+  - "[[Category - Space stations by region]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Space stations in the Inner Rim
+This category is for [[Space station|space stations]] located in the [[Inner Rim Territories|Inner Rim]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

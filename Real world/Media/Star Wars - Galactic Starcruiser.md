@@ -5,8 +5,8 @@ aliases:
   - "Galactic Starcruiser"
   - "SWGS"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Starcruiser"
-revision: 15655501
-archived: 2026-12-03
+revision: 15886487
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
 kind: "Media"
@@ -106,7 +106,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Access point]] - [[Armor]]   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's helmet]] - [[Blaster]]   - [[Blaster rifle]]     - [[F-11D blaster rifle]] - [[Code cylinder]] - [[Compass]]   - [[Hyperspace compass]] - [[Cooling supply unit]] (First appearance) - [[Databand]] - [[Droid]] - [[Fireworks]] - [[Holocron]] - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]]   - [[Skywalker lightsaber]] - [[Thermal blower]] (First appearance) - [[Torpedo]] |
+| - [[Access point]] - [[Armor]]   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's second helmet]] - [[Blaster]]   - [[Blaster rifle]]     - [[F-11D blaster rifle]] - [[Code cylinder]] - [[Compass]]   - [[Hyperspace compass]] - [[Cooling supply unit]] (First appearance) - [[Databand]] - [[Droid]] - [[Fireworks]] - [[Holocron]] - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]]   - [[Skywalker lightsaber]] - [[Thermal blower]] (First appearance) - [[Torpedo]] |
 | --- |
 
 Miscellanea

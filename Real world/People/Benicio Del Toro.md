@@ -1,23 +1,29 @@
 ---
-title: "Benicio Del Toro"
-source: "https://starwars.fandom.com/wiki/Benicio_Del_Toro"
-revision: 15877668
-archived: 2026-12-02
+title: "Benicio del Toro"
+aliases:
+  - "Benicio Del Toro"
+  - "Benicio Monserrate Rafael del Toro Sanchez"
+  - "Benicio Monserrate Rafael del Toro Sánchez"
+source: "https://starwars.fandom.com/wiki/Benicio_del_Toro"
+revision: 15899645
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Episode VIII The Last Jedi actors]]"
 kind: "People"
 tags:
   - fandom/starwars
 ---
-> [!infobox|person] Benicio Del Toro
+> [!infobox|person] Benicio del Toro
 > ![Benicio Del Toro|250](https://static.wikia.nocookie.net/starwars/images/c/c4/Benicio_Del_Toro.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[February 19]], [[1960s#1967\|1967]], [Santurce, San Juan, Puerto Rico](https://en.wikipedia.org/wiki/Santurce,_San_Juan,_Puerto_Rico)[^Biography-1] |
 > | **Career** | |
 > | Occupation | [Actor](https://en.wikipedia.org/wiki/Actor) |
 
-**Benicio Del Toro** is an [actor](https://en.wikipedia.org/wiki/Actor) who portrayed [[DJ]] in [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]].[^TLJ-1]
+**Benicio Monserrate Rafael del Toro Sánchez**, more commonly known as **Benicio del Toro** (born [[February 19]], [[1960s#1967|1967]] in [Santurce, San Juan, Puerto Rico](https://en.wikipedia.org/wiki/Santurce,_San_Juan,_Puerto_Rico)),[^Biography-1] is an [actor](https://en.wikipedia.org/wiki/Actor) who portrayed [[DJ]] in [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]].[^TLJ-2]
 
 ## Works
 
@@ -25,7 +31,7 @@ tags:
 
 | Year | Title | Contribution(s) |
 | --- | --- | --- |
-| [[2017]] | [[Star Wars - Episode VIII The Last Jedi\|*Star Wars*: Episode VIII *The Last Jedi*]] | [[DJ]][^TLJ-1] |
+| [[2017]] | [[Star Wars - Episode VIII The Last Jedi\|*Star Wars*: Episode VIII *The Last Jedi*]] | [[DJ]][^TLJ-2] |
 
 ## Sources
 
@@ -37,12 +43,13 @@ tags:
 
 ## Notes and references
 
-[^TLJ-1]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
+[^Biography-1]: [This is My Life: Benicio Del Toro – Memories of a bittersweet childhood](https://www.beniciodeltoro.ca/Biography.htm) by Gabriel de Lerma on The *[Miami Herald](https://en.wikipedia.org/wiki/Miami_Herald)* ([[October 10]], [[1997]]) ([backup link](https://web.archive.org/web/20070928075327/https://www.beniciodeltoro.ca/Biography.htm))
+[^TLJ-2]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
 
 ## External links
 
 - [Benicio Del Toro](https://en.wikipedia.org/wiki/Benicio_Del_Toro) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
-- [Benicio Del Toro](https://www.imdb.com/name/nm0001125) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
+- [Benicio del Toro](https://www.imdb.com/name/nm0001125) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
 
 In other languages
 

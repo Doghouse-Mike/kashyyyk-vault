@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Insider 174 articles"
+aliases:
+  - "Category:Star Wars Insider 174 articles"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_174_articles"
+revision: 12388920
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider articles by issue]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Insider 174 articles
+Articles from [[Star Wars Insider 174|*Star Wars Insider* 174]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

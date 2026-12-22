@@ -1,11 +1,20 @@
 ---
 title: "Category:Starship classes of the Dark Empire"
+aliases:
+  - "Category:Starship classes of the Dark Empire"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes_of_the_Dark_Empire"
+revision: 15336621
+archived: 2026-12-22
+categories:
+  - "[[Category - Dark Empire]]"
+  - "[[Category - Starship classes by affiliation]]"
+  - "[[Category - Vehicle classes of the Dark Empire]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starship classes of the Dark Empire
+Starship classes deployed by the [[Dark Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

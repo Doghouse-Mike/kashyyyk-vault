@@ -4,12 +4,12 @@ aliases:
   - "The Mandalorian and Grogu: A New Mission Launches at Disneyland Resort"
   - "Disney+ Insider: The Mandalorian and Grogu — A New Mission Launches at Disneyland Resort"
 source: "https://starwars.fandom.com/wiki/The_Mandalorian_and_Grogu:_A_New_Mission_Launches_at_Disneyland_Resort"
-revision: 15565111
-archived: 2026-12-03
+revision: 15906578
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
-  - "[[Category - Disney+ Special Looks]]"
+  - "[[Category - Disney+ documentary episodes]]"
 kind: "Media"
 tags:
   - fandom/starwars

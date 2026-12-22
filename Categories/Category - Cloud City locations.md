@@ -1,15 +1,24 @@
 ---
 title: "Category:Cloud City locations"
+aliases:
+  - "Category:Cloud City locations"
+source: "https://starwars.fandom.com/wiki/Category:Cloud_City_locations"
+revision: 11975947
+archived: 2026-12-21
+categories:
+  - "[[Category - Cloud City]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations within [[Cloud City]].
 
-# Cloud City locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Ciudad_Nube)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (120)
+## Pages in this category (124)
 
 - [[Administrator's Palace]]
 - [[Administrator's Palace - Legends|Administrator's Palace/Legends]]
@@ -29,6 +38,10 @@ tags:
 - [[Card Hall]]
 - [[CareLess Club]]
 - [[Caretaker's Bridge]]
+- [[Category - Cloud City districts|Category:Cloud City districts]]
+- [[Category - Cloud City landing platforms|Category:Cloud City landing platforms]]
+- [[Category - Cloud City levels|Category:Cloud City levels]]
+- [[Category - Promenade Level 16 locations|Category:Promenade Level 16 locations]]
 - [[Central Processing]]
 - [[Central Security Tower]]
 - [[Class three carbon-freezing chamber]]

@@ -1,11 +1,15 @@
 ---
 title: "Category:Salamanders"
+aliases:
+  - "Category:Salamanders"
+source: "https://starwars.fandom.com/wiki/Category:Salamanders"
+revision: 9714412
+archived: 2026-12-22
+categories:
+  - "[[Category - Amphibians]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Salamanders
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

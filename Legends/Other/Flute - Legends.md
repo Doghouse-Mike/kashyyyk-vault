@@ -3,8 +3,8 @@ title: "Flute/Legends"
 aliases:
   - "Flute/Legends"
 source: "https://starwars.fandom.com/wiki/Flute/Legends"
-revision: 15875606
-archived: 2026-12-02
+revision: 15896577
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Wind musical instruments]]"
@@ -70,6 +70,9 @@ The [[Ewok - Legends|Ewok]] [[Latara - Legends|Latara]] was a flutist.
 - *[[Wicket's World Coloring Book]]*
 - [[Star Wars - The Roleplaying Game (first edition)|*Star Wars: The Roleplaying Game*]]
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- [[Dané, Customs Security Agent]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508211330/http://www.wizards.com/starwars/article.asp?x=sw20010215c2)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c2) is defunct)
+- [[Dané, Soldier of Fortune]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508212243/http://www.wizards.com/starwars/article.asp?x=sw20010215c3)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c3) is defunct)
+- [[Dané, Assassin]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508212316/http://www.wizards.com/starwars/article.asp?x=sw20010215c4)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c4) is defunct)
 - [[Slugthrowers - An Overview of Popular Music and Musicians in a Galaxy Far, Far Away|Slugthrowers: An Overview of Popular Music and Musicians in a Galaxy Far, Far Away]]: [Part 2](https://web.archive.org/web/20180414233101/https://www.starwars.com/news/slugthrowers-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/slugthrowers-part-2) is obsolete)
 
 ## Notes and references

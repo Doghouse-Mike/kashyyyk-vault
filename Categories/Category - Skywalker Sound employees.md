@@ -1,11 +1,13 @@
 ---
 title: "Category:Skywalker Sound employees"
+aliases:
+  - "Category:Skywalker Sound employees"
+source: "https://starwars.fandom.com/wiki/Category:Skywalker_Sound_employees"
+revision: 15874980
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Skywalker Sound employees
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

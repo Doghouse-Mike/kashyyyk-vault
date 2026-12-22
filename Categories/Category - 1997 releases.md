@@ -1,15 +1,24 @@
 ---
 title: "Category:1997 releases"
+aliases:
+  - "Category:1997 releases"
+source: "https://starwars.fandom.com/wiki/Category:1997_releases"
+revision: 12549092
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 1997 releases
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:1997_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:1997_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (225)
+## Pages in this category (227)
 
 - [[1997 Topps Star Wars Special Edition Widevision]]
 - [[1997 Topps Star Wars Trilogy - The Complete Story|1997 Topps Star Wars Trilogy: The Complete Story]]
@@ -23,6 +32,8 @@ tags:
 - [[Boba Fett ½]]
 - [[Boba Fett - Murder Most Foul|Boba Fett: Murder Most Foul]]
 - [[Boba Fett - Twin Engines of Destruction|Boba Fett: Twin Engines of Destruction]]
+- [[Category - 1997 articles and stories|Category:1997 articles and stories]]
+- [[Category - 1997 miscellaneous releases|Category:1997 miscellaneous releases]]
 - [[Classic Adventures - Volume Four — The Best of the Journal|Classic Adventures: Volume Four — The Best of the Journal]]
 - [[Classic Star Wars - Han Solo at Stars' End|Classic Star Wars: Han Solo at Stars' End]]
 - [[Classic Star Wars - The Early Adventures (trade paperback)|Classic Star Wars: The Early Adventures (trade paperback)]]

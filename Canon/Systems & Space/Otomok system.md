@@ -3,8 +3,8 @@ title: "Otomok system"
 aliases:
   - "Otomok"
 source: "https://starwars.fandom.com/wiki/Otomok_system"
-revision: 15715287
-archived: 2026-12-02
+revision: 15889378
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Destroyed star systems]]"
@@ -20,8 +20,7 @@ grid_square: "K-6"
 other_species:
   - "Human"
 exports:
-  - "Crystalline ore\\"
-  - "Haysian smelt"
+  - "Crystalline ore"
 affiliation:
   - "[[First Order]]"
 continuity: "Canon"
@@ -41,7 +40,7 @@ tags:
 > | Orbiting bodies | • [[Hays Major]][^Cobalt-Squadron-4]<br>• [[Hays Minor]][^Cobalt-Squadron-4] |
 > | **Societal information** | |
 > | Other species | [[Human]][^Cobalt-Squadron-4] |
-> | Major exports | [[Crystal\|Crystalline]] [[Ore\|ore]][^Bomber-Command-1]\<br>[[Haysian smelt]] |
+> | Major exports | [[Crystal\|Crystalline]] [[Ore\|ore]][^Bomber-Command-1] |
 > | Affiliation | [[First Order]][^Cobalt-Squadron-4] |
 
 > "*The Otomok system? That brings back memories.*"
@@ -107,4 +106,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Uk%C5%82ad_Otomok)
 
 - Related categories:
-- Otomok system locations
+- [[Category - Otomok system locations|Otomok system locations]]

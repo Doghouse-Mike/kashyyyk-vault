@@ -1,11 +1,22 @@
 ---
 title: "Category:Republic Defense Coalition pilots"
+aliases:
+  - "Category:Republic Defense Coalition pilots"
+source: "https://starwars.fandom.com/wiki/Category:Republic_Defense_Coalition_pilots"
+revision: 12296019
+archived: 2026-12-22
+categories:
+  - "[[Category - Pilots]]"
+  - "[[Category - Republic Defense Coalition personnel]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Pilot|pilots]] of the [[Republic Defense Coalition]].
 
-# Republic Defense Coalition pilots
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cumhuriyet_Savunma_Koalisyonu_pilotlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Novaldex products"
+aliases:
+  - "Category:Novaldex products"
+source: "https://starwars.fandom.com/wiki/Category:Novaldex_products"
+revision: 12002632
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Novaldex products
+This category is for products from [[Novaldex - Legends|Novaldex]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

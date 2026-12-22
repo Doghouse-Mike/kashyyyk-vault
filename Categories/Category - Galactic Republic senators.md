@@ -1,15 +1,30 @@
 ---
 title: "Category:Galactic Republic senators"
+aliases:
+  - "Category:Galactic Republic senators"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_senators"
+revision: 14130656
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic bureaucrats]]"
+  - "[[Category - Senators]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For members of the [[Galactic Senate - Legends|Galactic Senate]], including [[Senator - Legends|senators]], [[Junior Representative - Legends|associate planetary representatives]].
 
-# Galactic Republic senators
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Senatoren_der_Galaktischen_Republik)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Senadores_de_la_Rep%C3%BAblica_Gal%C3%A1ctica)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:S%C3%A9nateurs_de_la_R%C3%A9publique_Galactique)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%9C%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Cumhuriyet_senat%C3%B6rleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (338)
+## Pages in this category (339)
 
 - [[Aang]]
 - [[Aang - Legends|Aang/Legends]]
@@ -29,7 +44,6 @@ tags:
 - [[Avi Singh]]
 - [[Bail Antilles]]
 - [[Bail Antilles - Legends|Bail Antilles/Legends]]
-- [[Bal-Cobor Sampurn]]
 - [[Baskol Yeesrim]]
 - [[Baskol Yeesrim - Legends|Baskol Yeesrim/Legends]]
 - [[Beka]]
@@ -51,6 +65,10 @@ tags:
 - [[Caelor Gaans]]
 - [[Candabrine Bu]]
 - [[Canny Mandary Bertar]]
+- [[Category - Delegation of 2,000|Category:Delegation of 2,000]]
+- [[Category - Delegation of 2000|Category:Delegation of 2000]]
+- [[Category - Galactic Republic senators during the High Republic Era|Category:Galactic Republic senators during the High Republic Era]]
+- [[Category - Loyalist Committee|Category:Loyalist Committee]]
 - [[Char Bibbeck]]
 - [[Chelan]]
 - [[Chom Frey Kaa]]
@@ -140,7 +158,6 @@ tags:
 - [[Ister Paddie - Legends|Ister Paddie/Legends]]
 - [[Jakker-Sun]]
 - [[Jakker-Sun - Legends|Jakker-Sun/Legends]]
-- [[Jamie Brasson]]
 - [[Jannie Ha'Nook]]
 - [[Janus Greejatus - Legends|Janus Greejatus/Legends]]
 - [[Jar Jar Binks]]
@@ -167,7 +184,6 @@ tags:
 - [[Lolo Purs]]
 - [[Lott Dod]]
 - [[Lott Dod - Legends|Lott Dod/Legends]]
-- [[Lu-reen Faraday's father]]
 - [[Lux Bonteri]]
 - [[Lux Bonteri - Legends|Lux Bonteri/Legends]]
 - [[Mareesh]]

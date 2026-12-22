@@ -1,8 +1,8 @@
 ---
 title: "The Occupation"
 source: "https://starwars.fandom.com/wiki/The_Occupation"
-revision: 15497523
-archived: 2026-12-03
+revision: 15904847
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Canon media]]"
@@ -166,7 +166,7 @@ Locations
 
 Organizations and titles
 
-| - [[Alliance to Restore the Republic]]   - [[Alliance Military]]     - [[Rebel Alliance Navy]] (Mentioned only)     - [[Massassi Group]]       - [[Spectres]]     - [[Alliance Army]]       - [[Rebel trooper]]     - [[Alliance officer]]     - [[Rebel pilot]]   - [[Lothal resistance group]] - [[Bartender]] - [[Bridger family]] - [[Broken Horn Syndicate]] - [[Crime lord]] - [[Galactic Empire]]   - [[Imperial Academy]] (Mentioned only)   - [[Imperial Military]]     - [[Imperial Army]]       - [[Imperial combat driver]]         - [[Imperial combat assault tank pilot]]       - [[Stormtrooper Corps]]         - [[Death trooper]]         - [[Squad 2 (Jhothal)\|Squad two]] (First appearance)         - [[Stormtrooper]]       - [[Vehicle commander]]         - [[Imperial combat assault tank commander]]     - [[Imperial Navy]]       - [[Imperial Starfighter Corps]]         - [[Imperial Starfighter Pilot]]           - [[Baron of the Empire]]       - [[Seventh Fleet (Galactic Empire)\|7th Fleet]]     - [[Lothal garrison]]   - [[Imperial Officer Corps]]     - [[Imperial officer]]   - [[Imperial Security Bureau]] (Mentioned only)   - [[Senator]] (Mentioned only) | - [[Jedi]]   - [[Jedi Knight]]   - [[Padawan]] - [[Journalist]] (Voice only) - [[Mandalorian]]   - [[House Vizsla]]     - [[Clan Wren]] - [[Mining Guild]] (Mentioned only) - [[Mothma family]] - [[Officer]]   - [[Captain]]   - [[Lieutenant Commander]] - [[Smuggler]] (Mentioned only) - [[Spy]] (Mentioned only) - [[Syndulla clan]] |
+| - [[Alliance to Restore the Republic]]   - [[Alliance Military]]     - [[Rebel Alliance Navy]] (Mentioned only)     - [[Massassi Group]]       - [[Spectres]]     - [[Alliance Army]]       - [[Rebel trooper]]     - [[Alliance officer]]     - [[Rebel pilot]]   - [[Lothal resistance group]] - [[Bartender]] - [[Bridger family]] - [[Broken Horn Syndicate]] - [[Crime lord]] - [[Galactic Empire]]   - [[Imperial Academy]] (Mentioned only)   - [[Imperial Military]]     - [[Imperial Army]]       - [[Imperial combat driver]]         - [[Imperial combat assault tank pilot]]       - [[Stormtrooper Corps]]         - [[Death trooper]]         - [[Squad 2 (Jhothal)\|Squad two]] (First appearance)         - [[Stormtrooper]]       - [[Vehicle commander]]         - [[Imperial combat assault tank commander]]     - [[Imperial Navy]]       - [[Imperial Starfighter Corps]]         - [[Imperial Starfighter Pilot]]           - [[Baron of the Empire]]       - [[Seventh Fleet (Galactic Empire)\|7th Fleet]]     - [[Lothal garrison]]   - [[Imperial Officer Corps]]     - [[Imperial officer]]   - [[Imperial Security Bureau]] (Mentioned only)   - [[Senator]] (Mentioned only) | - [[Jedi]]   - [[Jedi Knight]]   - [[Padawan]] - [[Journalist]] (Voice only) - [[Mandalorian]]   - [[House Vizsla]]     - [[Clan Wren]] - [[Mining Guild]] (Mentioned only) - [[Mothma family]] - [[Officer]]   - [[Captain]]   - [[Lieutenant Commander]] - [[Semaj family]] - [[Smuggler]] (Mentioned only) - [[Spy]] (Mentioned only) - [[Syndulla clan]] |
 | --- | --- |
 
 Sentient species

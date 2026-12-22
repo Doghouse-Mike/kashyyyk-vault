@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Reign of the Empire"
   - "Reign of the Empire"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Reign_of_the_Empire"
-revision: 15822783
-archived: 2026-12-03
+revision: 15896867
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Canon novel series]]"
@@ -23,9 +23,9 @@ tags:
 > | **Publication information** | |
 > | Publisher | [[Random House Worlds]][^Gizmodo-1] |
 > | First book published | [[February 25]], [[2025]][^Gizmodo-1] |
-> | Last book published | [[August 10]], [[2027]][^From-the-Ashes-2] |
+> | Last book published | [[February 22]], [[2028]][^From-the-Ashes-2] |
 > | **Chronology** | |
-> | Timeline | [[19 BBY]] to [[1 BBY]][^Years-3] |
+> | Timeline | [[19 BBY]][^3] to between [[2 BBY]]–[[0 ABY]][^FTAdate-4] |
 > | Number of books | 3[^Gizmodo-1] |
 
 > "*I'm enormously excited to be a part of this project and explore an era of* Star Wars *especially rich with the nuanced stories of 'ordinary' citizens—people living inside the machinery of the Empire, still figuring out what's happened to their government and in violent disagreement over ideas of democracy, resistance, revolution, and complicity.*"
@@ -33,13 +33,13 @@ tags:
 > ―Alexander Freed
 >
 
-***Star Wars: Reign of the Empire*** is a novel trilogy which takes place between the events of [[Star Wars - Episode III Revenge of the Sith|*Episode III: Revenge of the Sith*]] and [[Star Wars - Episode IV A New Hope|*Episode IV: A New Hope*]], and is set in the first years of the [[Galactic Empire]]'s reign, focusing on [[Mon Mothma]], [[Saw Gerrera]], and [[Bail Prestor Organa]]. The first novel, [[Reign of the Empire - The Mask of Fear|*The Mask of Fear*]], was written by [[Alexander Freed]] and published on [[February 25]], [[2025]]. The [[Reign of the Empire - Edge of the Abyss|second]] and [[Reign of the Empire - From the Ashes|third]] were written by [[Rebecca Roanhorse]] and [[Fran Wilde]] respectively and published on [[September 15]], [[2026]] and [[August 10]], [[2027]].
+***Star Wars: Reign of the Empire*** is an adult novel trilogy published by [[Random House Worlds]] which is set throughout the first two decades off the [[Galactic Empire]]'s [[Imperial Era|reign]] between the events of [[Star Wars - Episode III Revenge of the Sith|*Episode III: Revenge of the Sith*]] and [[Star Wars - Episode IV A New Hope|*Episode IV: A New Hope*]]. The novels serve as spin-offs of the TV series *[[Star Wars - Andor|Andor]]* and focus on the rebels [[Mon Mothma]], [[Saw Gerrera]], and [[Bail Prestor Organa]]. The first novel, [[Reign of the Empire - The Mask of Fear|*The Mask of Fear*]], was written by [[Alexander Freed]] and published on [[February 25]], [[2025]]. The second novel, *[[Reign of the Empire - Edge of the Abyss|Edge of the Abyss]]*, was written by [[Rebecca Roanhorse]] and published on [[September 15]], [[2026]]. The third novel, *[[Reign of the Empire - From the Ashes|From the Ashes]]* is written by [[Fran Wilde]] and is set to be published on [[February 22]], [[2028]]
 
 ## Novels
 
 - *[[Reign of the Empire - The Mask of Fear|Reign of the Empire: The Mask of Fear]]* by [[Alexander Freed]] ([[February 25]], [[2025]])[^Gizmodo-1]
-- *[[Reign of the Empire - Edge of the Abyss|Reign of the Empire: Edge of the Abyss]]* by [[Rebecca Roanhorse]] ([[September 15]], [[2026]])[^Edge-4]
-- *[[Reign of the Empire - From the Ashes|Reign of the Empire: From the Ashes]]* by [[Fran Wilde]] ([[August 10]], [[2027]])[^From-the-Ashes-2]
+- *[[Reign of the Empire - Edge of the Abyss|Reign of the Empire: Edge of the Abyss]]* by [[Rebecca Roanhorse]] ([[September 15]], [[2026]])[^Edge-5]
+- *[[Reign of the Empire - From the Ashes|Reign of the Empire: From the Ashes]]* by [[Fran Wilde]] ([[February 22]], [[2028]])[^From-the-Ashes-2]
 
 ## Sources
 
@@ -55,9 +55,10 @@ tags:
 ## Notes and references
 
 [^Gizmodo-1]: [*Star Wars'* New Book Trilogy Explores the Politics Behind the Rise of the Rebellion](https://gizmodo.com/star-wars-reign-of-the-empire-books-alexander-freed-andor-2000480472) by James Whitbrook on [*Gizmodo*](https://en.wikipedia.org/wiki/Gizmodo) ([[July 29]], [[2024]]) ([backup link](https://web.archive.org/web/20240729152141/https://gizmodo.com/star-wars-reign-of-the-empire-books-alexander-freed-andor-2000480472))
-[^From-the-Ashes-2]: [Star Wars: From the Ashes (Reign of the Empire)](https://www.penguinrandomhouse.com/books/760658/star-wars-from-the-ashes-reign-of-the-empire-by-fran-wilde) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20261017175554/https://www.penguinrandomhouse.com/books/760658/star-wars-from-the-ashes-reign-of-the-empire-by-fran-wilde))
-[^Years-3]: [*Star Wars'* New Book Trilogy Explores the Politics Behind the Rise of the Rebellion](https://gizmodo.com/star-wars-reign-of-the-empire-books-alexander-freed-andor-2000480472) by James Whitbrook on [*Gizmodo*](https://en.wikipedia.org/wiki/Gizmodo) ([[July 29]], [[2024]]) ([backup link](https://web.archive.org/web/20240729152141/https://gizmodo.com/star-wars-reign-of-the-empire-books-alexander-freed-andor-2000480472)) and  [[Tom Hoeler]] ([@DarthInternous](https://twitter.com/DarthInternous)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DarthInternous/status/1817946472551186755) on [[July 29]], [[2024]]) ([backup link](https://web.archive.org/web/20240729153309/https://twitter.com/DarthInternous/status/1817946472551186755)) state that *Star Wars: Reign of the Empire* will take place over the years between [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] and [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which correspond to [[19 BBY]] and [[1 BBY]] respectively according to *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]*.
-[^Edge-4]: [Star Wars: Edge of the Abyss](https://www.penguin.co.uk/books/465299/star-wars-edge-of-the-abyss-by-roanhorse-rebecca/9781804953167) on [Penguin Books'](https://en.wikipedia.org/wiki/Penguin_Random_House) [official United Kingdom website](https://www.penguin.co.uk) ([backup link](https://web.archive.org/web/20251212200753/https://www.penguin.co.uk/books/465299/star-wars-edge-of-the-abyss-by-roanhorse-rebecca/9781804953167))
+[^From-the-Ashes-2]: [‘Reign of the Empire: From the Ashes’ Delayed to February 2028](https://www.starwarsnewsnet.com/2026/12/reign-of-the-empire-from-the-ashes-delayed-to-february-2028.html) by Nate Manning on [www.starwarsnewsnet.com](https://www.starwarsnewsnet.com) ([[December 11]], [[2026]]) ([backup link](https://web.archive.org/web/20261214133401/https://www.starwarsnewsnet.com/2026/12/reign-of-the-empire-from-the-ashes-delayed-to-february-2028.html))
+[^3]: *[[Reign of the Empire - Edge of the Abyss|Reign of the Empire: Edge of the Abyss]]* establishes its events take place thirteen [[Standard year|years]] after the events of *[[Reign of the Empire - The Mask of Fear|Reign of the Empire: The Mask of Fear]]*.  [Star Wars: Edge of the Abyss (Reign of the Empire)](https://www.penguinrandomhouse.com/books/755774/star-wars-edge-of-the-abyss-reign-of-the-empire-by-rebecca-roanhorse) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20260310174224/https://www.penguinrandomhouse.com/books/755774/star-wars-edge-of-the-abyss-reign-of-the-empire-by-rebecca-roanhorse)) states that the events of *Edge of the Abyss* are set a year before the events of [[Andor Season 1|*Andor* Season 1]], which take place in [[5 BBY]] per the reasoning here. Therefore, the events of *Edge of the Abyss* must be set in [[6 BBY]], and the events of *The Mask of Fear* in [[19 BBY]].
+[^FTAdate-4]: [Star Wars: From the Ashes (Reign of the Empire)](https://www.penguinrandomhouse.com/books/760658/star-wars-from-the-ashes-reign-of-the-empire-by-fran-wilde) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20261017175554/https://www.penguinrandomhouse.com/books/760658/star-wars-from-the-ashes-reign-of-the-empire-by-fran-wilde)) establishes that the events of *Reign of the Empire: From the Ashes* begin after the [[Declaration of the Rebel Alliance|formation]] of the [[Alliance to Restore the Republic]], meaning they must begin no earlier than [[2 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*. It also states that the novel ends during the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], but after the [[Battle of Yavin]], which corresponds to [[0 ABY]] per *Timelines*.
+[^Edge-5]: [Star Wars: Edge of the Abyss](https://www.penguin.co.uk/books/465299/star-wars-edge-of-the-abyss-by-roanhorse-rebecca/9781804953167) on [Penguin Books'](https://en.wikipedia.org/wiki/Penguin_Random_House) [official United Kingdom website](https://www.penguin.co.uk) ([backup link](https://web.archive.org/web/20251212200753/https://www.penguin.co.uk/books/465299/star-wars-edge-of-the-abyss-by-roanhorse-rebecca/9781804953167))
 
 ## External links
 

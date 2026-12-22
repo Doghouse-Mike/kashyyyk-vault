@@ -3,12 +3,11 @@ title: "Edvin Biuković"
 aliases:
   - "Edvin Biukovic"
 source: "https://starwars.fandom.com/wiki/Edvin_Biuković"
-revision: 15839055
-archived: 2026-12-02
+revision: 15904137
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book inkers]]"
   - "[[Category - Comic book pencillers]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
 kind: "People"
 tags:
   - fandom/starwars

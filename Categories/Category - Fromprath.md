@@ -1,11 +1,17 @@
 ---
 title: "Category:Fromprath"
+aliases:
+  - "Category:Fromprath"
+source: "https://starwars.fandom.com/wiki/Category:Fromprath"
+revision: 7698084
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fromprath
+This category is for [[Fromprath]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

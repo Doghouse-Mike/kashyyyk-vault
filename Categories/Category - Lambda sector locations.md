@@ -1,15 +1,23 @@
 ---
 title: "Category:Lambda sector locations"
+aliases:
+  - "Category:Lambda sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Lambda_sector_locations"
+revision: 14881620
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lambda sector locations
+Locations in the [[Lambda sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (62)
+## Pages in this category (65)
 
 - [[Algara system]]
 - [[Algaran system]]
@@ -25,6 +33,9 @@ tags:
 - [[Argus]]
 - [[Argus system]]
 - [[Argus system - Legends|Argus system/Legends]]
+- [[Category - Algaran system locations|Category:Algaran system locations]]
+- [[Category - Ando system locations|Category:Ando system locations]]
+- [[Category - Mon Gazza locations|Category:Mon Gazza locations]]
 - [[Desstious]]
 - [[Desstious system]]
 - [[Desstious system - Legends|Desstious system/Legends]]

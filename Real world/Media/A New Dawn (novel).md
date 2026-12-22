@@ -3,8 +3,8 @@ title: "A New Dawn (novel)"
 aliases:
   - "A New Dawn: A Rebels Novel"
 source: "https://starwars.fandom.com/wiki/A_New_Dawn_(novel)"
-revision: 15761656
-archived: 2026-12-02
+revision: 15893742
+archived: 2026-12-21
 categories:
   - "[[Category - 2014 releases]]"
   - "[[Category - Canon adult novels]]"
@@ -255,8 +255,8 @@ Miscellanea
 [^Penguin-1]: [A New Dawn: Star Wars](https://web.archive.org/web/20150518052209/https://www.penguinrandomhouse.com/books/240647/a-new-dawn-star-wars-by-john-jackson-miller) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) (recorded on May 18, 2015; content not present on [current version](https://www.penguinrandomhouse.com/books/240647/a-new-dawn-star-wars-by-john-jackson-miller))
 [^Penguin-Paperback-2]: [A New Dawn: Star Wars](https://www.penguinrandomhouse.com/books/240647/a-new-dawn-star-wars-by-john-jackson-miller/9780553391473) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20190731231420/https://www.penguinrandomhouse.com/books/240647/a-new-dawn-star-wars-by-john-jackson-miller/9780553391473)) (Paperback)
 [^AND-Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *A New Dawn* to [[11 BBY]].
-[^Faraway-New-4]: [My new novel: STAR WARS: A NEW DAWN rises at Random House!](https://www.farawaypress.com/blog/2014/04/25/my-new-novel-star-wars-new-dawn-rises) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200804141909/https://www.farawaypress.com/blog/2014/04/25/my-new-novel-star-wars-new-dawn-rises))
-[^Faraway-Secret-5]: [My secret Star Wars mission (and no Bothans died in the process!)](https://blog.farawaypress.com/2014/04/my-secret-star-wars-mission-and-no.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922111123/https://blog.farawaypress.com/2014/04/my-secret-star-wars-mission-and-no.html))
+[^Faraway-New-4]: [My new novel: STAR WARS: A NEW DAWN rises at Random House!](https://www.farawaypress.com/blog/2014/04/25/my-new-novel-star-wars-new-dawn-rises) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200804141909/https://www.farawaypress.com/blog/2014/04/25/my-new-novel-star-wars-new-dawn-rises))
+[^Faraway-Secret-5]: [My secret Star Wars mission (and no Bothans died in the process!)](https://blog.farawaypress.com/2014/04/my-secret-star-wars-mission-and-no.html) on [blog.farawaypress.com](https://blog.farawaypress.com) ([backup link](https://web.archive.org/web/20170922111123/https://blog.farawaypress.com/2014/04/my-secret-star-wars-mission-and-no.html))
 [^Blogspot-6]: [Entrevista: John Jackson Miller](https://elrecovecodelgeek.blogspot.com/2020/01/entrevista-john-jackson-miller-y-he.html) — [El Recoveco del Geek](https://elrecovecodelgeek.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([[January 30]], [[2020]]) ([backup link](https://web.archive.org/web/20200702001442/https://elrecovecodelgeek.blogspot.com/2020/01/entrevista-john-jackson-miller-y-he.html))
 [^insider150-7]: [[Star Wars Insider 150|*Star Wars Insider* 150]]
 [^JJM-Name-1-8]: [[John Jackson Miller]] ([@johnjacksonmiller](https://www.tiktok.com/@johnjacksonmiller)) on [TikTok](https://en.wikipedia.org/wiki/TikTok): [More on the naming of books: the title of my #StarWars A NEW DAWN novel probably sounds like a simple reference to A NEW HOPE. But while that was in there, I had several working titles in mind, some of which survived in other ways. More on the other titles to come! #starwarsrebels #writing #booktok](https://www.tiktok.com/@johnjacksonmiller/video/7656512154002066719) ([[June 28]], [[2026]]) ([backup link](https://web.archive.org/web/20260629033332/https://www.tiktok.com/@johnjacksonmiller/video/7656512154002066719))

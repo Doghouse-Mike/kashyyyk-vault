@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Foerost"
+aliases:
+  - "Category:Battles of Foerost"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Foerost"
+revision: 12011332
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Core Worlds]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Foerost
+Battles, missions, conflicts, etc. on or around [[Foerost - Legends|Foerost]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

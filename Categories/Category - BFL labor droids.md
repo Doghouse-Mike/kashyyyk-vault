@@ -1,11 +1,17 @@
 ---
 title: "Category:BFL labor droids"
+aliases:
+  - "Category:BFL labor droids"
+source: "https://starwars.fandom.com/wiki/Category:BFL_labor_droids"
+revision: 14132533
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - General labor droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# BFL labor droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

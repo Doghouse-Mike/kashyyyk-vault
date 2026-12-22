@@ -1,21 +1,29 @@
 ---
 title: "Category:Locations along the Llanic Spice Run"
+aliases:
+  - "Category:Locations along the Llanic Spice Run"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Llanic_Spice_Run"
+revision: 14882847
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Llanic Spice Run
+This category is for locations on the [[Llanic Spice Run]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (41)
+## Pages in this category (43)
 
 - [[Andasala]]
 - [[Andasala system]]
 - [[Andasala system - Legends|Andasala system/Legends]]
 - [[Andasala - Legends|Andasala/Legends]]
 - [[Bahalian system - Legends|Bahalian system/Legends]]
+- [[Category - Reuss system locations|Category:Reuss system locations]]
+- [[Category - Socorro system locations|Category:Socorro system locations]]
 - [[Hazun]]
 - [[Hazun system]]
 - [[Jermac]]

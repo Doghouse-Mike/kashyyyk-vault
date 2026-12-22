@@ -1,11 +1,16 @@
 ---
 title: "Category:Shipyard space station classes"
+aliases:
+  - "Category:Shipyard space station classes"
+source: "https://starwars.fandom.com/wiki/Category:Shipyard_space_station_classes"
+revision: 15177144
+archived: 2026-12-22
+categories:
+  - "[[Category - Shipyards]]"
+  - "[[Category - Space station classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shipyard space station classes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

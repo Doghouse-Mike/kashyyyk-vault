@@ -3,8 +3,8 @@ title: "Ryan Kaufman (real person)"
 aliases:
   - "Ryan Kaufman (author)"
 source: "https://starwars.fandom.com/wiki/Ryan_Kaufman_(real_person)"
-revision: 15152405
-archived: 2026-12-03
+revision: 15894238
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Reference work authors]]"
@@ -23,7 +23,7 @@ A former continuity supervisor at [[LucasArts]], **Ryan Kaufman** worked on many
 
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   's [official blog](https://web.archive.org/web/20051122161353/https://blogs.starwars.com/RyanKaufman) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman) is defunct)
+   **Ryan Kaufman**'s [official blog](https://web.archive.org/web/20051122161353/https://blogs.starwars.com/ryankaufman) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman) is defunct)
 
 In other languages
 

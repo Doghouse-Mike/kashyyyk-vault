@@ -1,11 +1,17 @@
 ---
 title: "Category:Vehicle sensors"
+aliases:
+  - "Category:Vehicle sensors"
+source: "https://starwars.fandom.com/wiki/Category:Vehicle_sensors"
+revision: 6469635
+archived: 2026-12-22
+categories:
+  - "[[Category - Sensors by scale]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vehicle sensors
+This category is for [[Sensor - Legends|sensors]] used on [[Planet - Legends|planetary]] vehicles.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

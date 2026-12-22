@@ -1,11 +1,21 @@
 ---
 title: "Category:Atrisian Emperors"
+aliases:
+  - "Category:Atrisian Emperors"
+source: "https://starwars.fandom.com/wiki/Category:Atrisian_Emperors"
+revision: 12284561
+archived: 2026-12-21
+categories:
+  - "[[Category - Atrisians]]"
+  - "[[Category - Monarchs]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Atrisian Emperor|Atrisian Emperors]].
 
-# Atrisian Emperors
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Atrisial%C4%B1_%C4%B0mparatorlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

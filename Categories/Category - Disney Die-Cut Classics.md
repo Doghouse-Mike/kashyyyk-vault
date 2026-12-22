@@ -1,11 +1,20 @@
 ---
 title: "Category:Disney Die-Cut Classics"
+aliases:
+  - "Category:Disney Die-Cut Classics"
+source: "https://starwars.fandom.com/wiki/Category:Disney_Die-Cut_Classics"
+revision: 11617950
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon storybooks]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+*Star Wars* books published within the *[[Disney Die-Cut Classics]]* series.
 
-# Disney Die-Cut Classics
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Disney_Die-Cut_Classics)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

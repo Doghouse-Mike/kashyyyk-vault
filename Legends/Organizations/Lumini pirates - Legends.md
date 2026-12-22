@@ -5,8 +5,8 @@ aliases:
   - "Kaerobani's pirates"
   - "Lumini Pirates"
 source: "https://starwars.fandom.com/wiki/Lumini_pirates/Legends"
-revision: 15825422
-archived: 2026-12-02
+revision: 15887487
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Pirate organizations]]"
@@ -99,7 +99,7 @@ The pirates' fleet was led by their Interdictor cruiser and their [[EF76 Nebulon
 > ―Developer [[Ryan Kaufman (real person)|Ryan Kaufman]]
 >
 
-The Lumini pirates appeared in the [[1998]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*.[^MOTS-2] Designer [[Stephen Hwang]] laid out the game level where the pirates first appeared.[^Blog-4]
+The Lumini pirates first appeared in the [[1998]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*.[^MOTS-2] Designer [[Stephen Hwang]] laid out the game level where the pirates first appeared.[^Blog-4]
 
 ## Appearances
 

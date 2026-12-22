@@ -1,8 +1,8 @@
 ---
 title: "K-57B engine system"
 source: "https://starwars.fandom.com/wiki/K-57B_engine_system"
-revision: 12027125
-archived: 2026-12-02
+revision: 15890287
+archived: 2026-12-21
 categories:
   - "[[Category - Czerka Arms products]]"
   - "[[Category - Legends articles]]"
@@ -20,7 +20,7 @@ tags:
 
 A starfighter hosting the K-57B engine system
 
-The **K-57B engine system** was a type of [[Starship - Legends|starship]] engine produced by the [[Czerka Arms - Legends|Czerka Corporation]] during the the [[Galactic War]] between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]]. The system utilized an array of high-powered maneuvering thrusters, permitting starships to perform the newly-devised [[Koiogran turn]] maneuver—a tactic that spun the ship 180 degrees to face pursuers and yet maintained the ship's speed.
+The **K-57B engine system** was a type of [[Starship - Legends|starship]] engine produced by the [[Czerka Arms - Legends|Czerka Corporation]] during the the [[Galactic War]] between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]]. The system utilized an array of high-powered maneuvering thrusters, permitting starships to perform the newly-devised [[Koiogran turn - Legends|Koiogran turn]] maneuver—a tactic that spun the ship 180 degrees to face pursuers and yet maintained the ship's speed.
 
 ## Appearances
 

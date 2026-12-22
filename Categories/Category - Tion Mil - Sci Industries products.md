@@ -1,11 +1,16 @@
 ---
 title: "Category:Tion Mil/Sci Industries products"
+aliases:
+  - "Category:Tion Mil/Sci Industries products"
+source: "https://starwars.fandom.com/wiki/Category:Tion_Mil/Sci_Industries_products"
+revision: 12352719
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tion Mil/Sci Industries products
+For all products manufactured by [[Tion Mil - Sci Industries - Legends|Tion Mil/Sci Industries]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

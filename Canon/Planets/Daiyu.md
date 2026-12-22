@@ -1,8 +1,8 @@
 ---
 title: "Daiyu"
 source: "https://starwars.fandom.com/wiki/Daiyu"
-revision: 15811403
-archived: 2026-12-02
+revision: 15885948
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire planets]]"
@@ -102,7 +102,7 @@ Around [[33 BBY]][^33-BBY-10], [[Vigor Struk]] attacked three [[Houk]] brothers 
 
 In [[9 BBY]],[^KenobiDate-12] [[Reva Sevander|Third Sister]] of the [[Inquisitorius]] devised a plan to lure [[Jedi Master]] [[Obi-Wan Kenobi]] out of hiding by learning of his relationship with [[Senator]] [[Bail Prestor Organa|Bail Organa]]. The Third Sister had [[Vect Nokru]] and his [[Black Mask|gang]] [[Ambush on Alderaan|kidnap]] Organa's daughter [[Leia Skywalker Organa Solo|Leia]].[^Part-I-13] Kenobi tracked the gang to Daiyu, where [[Con artist|con artist]] [[Haja Estree]] helped him locate Leia in a cell in the back of a spice laboratory. Despite a hefty bounty placed on his head by the Third Sister and the intervention of the [[Fifth Brother]], [[Fourth Sister]], and [[Grand Inquisitor]], Kenobi managed to escape the planet with Leia.[^Part-II-5]
 
-Sometime after [[5 ABY]],[^Date-14] agents of the [[New Republic|New Republic's]] [[Department of Artifacts and Archival Goods Retrieval]] tracked artifact dealer [[Baff Baksheen]] — and the Luovian Gauntlet he had been attempting to sell — to Daiyu. After two teams of D.A.G.G.R. agents went missing while investigating Baksheen, the Department sent [[Chelli Lona Aphra]] and [[Luke Skywalker]] to retrieve the gauntlet. The two confronted Baksheen in a cantina in Daiyu City. During the ensuing scuffle, the gauntlet bonded itself to Skywalker's mechanical hand and began to emit dangerous energies. However, Aphra was able to remove the gauntlet, which the two of them returned safely to the D.A.G.G.R.'s custody.[^Doctor-Aphra-1-15]
+Sometime after [[5 ABY]],[^Date-14] agents of the [[New Republic|New Republic's]] [[Department of Artifacts and Archival Goods Retrieval]] tracked artifact dealer [[Baff Baksheen]] — and the Luovian Gauntlet he had been attempting to sell — to Daiyu. After two teams of D.A.A.G.R. agents went missing while investigating Baksheen, the Department sent [[Chelli Lona Aphra]] and [[Luke Skywalker]] to retrieve the gauntlet. The two confronted Baksheen in a cantina in Daiyu City. During the ensuing scuffle, the gauntlet bonded itself to Skywalker's mechanical hand and began to emit dangerous energies. However, Aphra was able to remove the gauntlet, which the two of them returned safely to the D.A.A.G.R.'s custody.[^Doctor-Aphra-1-15]
 
 ## Behind the scenes
 

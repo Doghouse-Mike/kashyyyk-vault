@@ -1,13 +1,12 @@
 ---
 title: "Staven Kremmos"
 source: "https://starwars.fandom.com/wiki/Staven_Kremmos"
-revision: 15349502
-archived: 2026-12-03
+revision: 15896934
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Males]]"
-  - "[[Category - Vehicle designers]]"
 counterpart: "[[Staven Kremmos - Legends]]"
 continuity: "Canon"
 kind: "Characters"

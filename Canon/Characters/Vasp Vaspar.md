@@ -3,8 +3,8 @@ title: "Vasp Vaspar"
 aliases:
   - "Vaspar"
 source: "https://starwars.fandom.com/wiki/Vasp_Vaspar"
-revision: 15821984
-archived: 2026-12-03
+revision: 15895011
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance High Command personnel]]"
   - "[[Category - Canon articles]]"
@@ -97,6 +97,7 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Vasp_Vaspar)
 - [français](https://starwars.fandom.com/fr/wiki/Vasp_Vaspar)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A1%E1%83%9E_%E1%83%95%E1%83%90%E1%83%A1%E1%83%9E%E1%83%90%E1%83%A0%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Vasp_Vaspar)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%B4%E3%82%A1%E3%82%B9%E3%83%97%E3%83%BB%E3%83%B4%E3%82%A1%E3%82%B9%E3%83%91%E3%83%BC)
 - [polski](https://www.ossus.pl/biblioteka/Vasp_Vaspar)
 - [Türkçe](https://starwarsturkiye.com/wiki/Vasp_Vaspar)

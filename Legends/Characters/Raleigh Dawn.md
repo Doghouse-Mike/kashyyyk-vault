@@ -1,8 +1,8 @@
 ---
 title: "Raleigh Dawn"
 source: "https://starwars.fandom.com/wiki/Raleigh_Dawn"
-revision: 14494920
-archived: 2026-12-02
+revision: 15891584
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -30,7 +30,7 @@ tags:
 > | Hair color | Black[^Rookies-Rendezvous-2] |
 > | Eye color | Green[^Rookies-Rendezvous-2] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^TCSWE-3]<br>• [[Reekeene's Roughnecks]][^TCSWE-3]<br>• [[Green squad (2)\|Green squad]][^TCSWE-3] |
+> | Affiliation(s) | • [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^TCSWE-3]<br>• [[Green squad (2)\|Green squad]][^TCSWE-3] |
 
 > "*I don't die so easily*"
 >
@@ -53,8 +53,6 @@ Kestrel found a ship and pilot that would take to the coordinates.
 
 Dawn was based on a character roleplayed by Kathryn, in the "Rebel Breakout" scenario of the [[Star Wars - The Roleplaying Game (first edition)|*Star Wars: The Roleplaying Game*]] gamemastered by [[Pablo Hidalgo]]. The RPG character was not nicknamed "Kestrel", but the alias was changed due to copyright concerns. Dawn's response to Vanis's apology for being unable to greet her, Raal Yorta, Sammie Staable and Smileredon-Verdont was based on dialogue assigned to the "6th Rebel" in the Adventure Script included with "Rebel Breakout."[^Origin-5]
 
-The name "Kestrel Dawn" was later established as an alias used by [[Jyn Erso]] in *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*.[^R1VG-6]
-
 ## Appearances
 
 - *[[Rookies - Rendezvous|Rookies: Rendezvous]]* (First appearance)
@@ -75,4 +73,3 @@ The name "Kestrel Dawn" was later established as an alias used by [[Jyn Erso]] i
 [^TCSWE-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 174 ("Dawn, Raleigh")
 [^Rookies-No-Turning-Back-4]: *[[Rookies - No Turning Back|Rookies: No Turning Back]]*
 [^Origin-5]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Origin of the Rookies](https://web.archive.org/web/20071011053533/https://blogs.starwars.com/pablog/88) — [[Pablo Hidalgo]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/pablog/88) is defunct)
-[^R1VG-6]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*

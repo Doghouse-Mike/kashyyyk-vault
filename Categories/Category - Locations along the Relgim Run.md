@@ -1,18 +1,26 @@
 ---
 title: "Category:Locations along the Relgim Run"
+aliases:
+  - "Category:Locations along the Relgim Run"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Relgim_Run"
+revision: 14882817
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Relgim Run
+This category is for locations on the [[Relgim Run]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (30)
 
 - [[Albarrio system - Legends|Albarrio system/Legends]]
 - [[Aris - Legends|Aris/Legends]]
+- [[Category - Generis system locations|Category:Generis system locations]]
+- [[Category - Horuz system locations|Category:Horuz system locations]]
 - [[Cezith system - Legends|Cezith system/Legends]]
 - [[Delephr system - Legends|Delephr system/Legends]]
 - [[Devon Four]]

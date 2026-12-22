@@ -4,12 +4,12 @@ aliases:
   - "Dawn of Defiance: Gamemaster Primer"
   - "Dawn of Defiance Campaign Outline"
 source: "https://starwars.fandom.com/wiki/Dawn_of_Defiance:_Gamemaster_Primer"
-revision: 15128332
-archived: 2026-12-02
+revision: 15898284
+archived: 2026-12-21
 categories:
   - "[[Category - Dawn of Defiance]]"
   - "[[Category - Legends media]]"
-  - "[[Category - Wizards of the Coast articles]]"
+  - "[[Category - Wizards.com web supplements]]"
 kind: "Media"
 tags:
   - fandom/starwars

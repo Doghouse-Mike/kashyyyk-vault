@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Doctor Aphra Vol. 5 — Worst Among Equals"
   - "Star Wars: Doctor Aphra Vol. 5 - Worst Among Equals"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Doctor_Aphra_Vol._5_—_Worst_Among_Equals"
-revision: 14834655
-archived: 2026-12-03
+revision: 15887129
+archived: 2026-12-21
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Canon media]]"
@@ -75,5 +75,5 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Star_Wars:_Doctora_Aphra_Vol._5_%E2%80%94_La_Peor_Entre_Iguales)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%93%E1%83%9D%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98_%E1%83%90%E1%83%A4%E1%83%A0%E1%83%90,_%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%98_5:_%E1%83%A7%E1%83%95%E1%83%94%E1%83%9A%E1%83%90%E1%83%96%E1%83%94_%E1%83%AA%E1%83%A3%E1%83%93%E1%83%94%E1%83%91%E1%83%98_%E1%83%97%E1%83%90%E1%83%9C%E1%83%90%E1%83%A1%E1%83%AC%E1%83%9D%E1%83%A0%E1%83%97%E1%83%90_%E1%83%A8%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%93%E1%83%9D%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98_%E1%83%90%E1%83%A4%E1%83%A0%E1%83%90,_%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%98_5:_%E1%83%A7%E1%83%95%E1%83%94%E1%83%9A%E1%83%90%E1%83%96%E1%83%94_%E1%83%AA%E1%83%A3%E1%83%93%E1%83%98_%E1%83%97%E1%83%90%E1%83%9C%E1%83%90%E1%83%A1%E1%83%AC%E1%83%9D%E1%83%A0%E1%83%97%E1%83%90_%E1%83%A8%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1)
 - [polski](https://www.ossus.pl/biblioteka/Doctor_Aphra:_Worst_Among_Equals_(wydanie_zbiorcze%29)

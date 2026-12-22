@@ -1,8 +1,8 @@
 ---
 title: "Ithorian Spore crisis"
 source: "https://starwars.fandom.com/wiki/Ithorian_Spore_crisis"
-revision: 15000760
-archived: 2026-12-02
+revision: 15898154
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Ithor]]"
   - "[[Category - Conflicts during the Great Peace of the Republic]]"
@@ -17,7 +17,7 @@ tags:
 > | | |
 > |---|---|
 > | Beginning | [[439 BBY]] |
-> | End | c. [[339 BBY]] |
+> | End | c. 339 BBY |
 > | Place | [[Ithor - Legends\|Ithor]] |
 > | Outcome | [[Spore]] neutralized on an [[Asteroid - Legends\|asteroid]] |
 

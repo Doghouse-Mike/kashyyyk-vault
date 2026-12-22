@@ -1,8 +1,8 @@
 ---
 title: "Life support"
 source: "https://starwars.fandom.com/wiki/Life_support"
-revision: 15713084
-archived: 2026-12-02
+revision: 15887188
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Survival gear]]"
@@ -83,7 +83,8 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Soporte_vital)
 - [français](https://starwars.fandom.com/fr/wiki/Syst%C3%A8me_de_support_de_vie)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%98%E1%83%AA%E1%83%9D%E1%83%AA%E1%83%AE%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A3%E1%83%96%E1%83%A0%E1%83%A3%E1%83%9C%E1%83%95%E1%83%94%E1%83%9A%E1%83%A7%E1%83%9D%E1%83%A4%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%90)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E7%94%9F%E5%91%BD%E7%B6%AD%E6%8C%81%E8%A3%85%E7%BD%AE)
 
 - Related categories:
-- Starship life support and atmospheric systems
-- Life support systems
+- [[Category - Starship life support and atmospheric systems|Starship life support and atmospheric systems]]
+- [[Category - Life support systems|Life support systems]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Redeemed Witches"
+aliases:
+  - "Category:Redeemed Witches"
+source: "https://starwars.fandom.com/wiki/Category:Redeemed_Witches"
+revision: 15512099
+archived: 2026-12-22
+categories:
+  - "[[Category - Redeemed Force-sensitives]]"
+  - "[[Category - Witches of Dathomir]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Redeemed Witches
+This category is for Witches from Dathomir that fell to the dark side and later returned to the light side
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

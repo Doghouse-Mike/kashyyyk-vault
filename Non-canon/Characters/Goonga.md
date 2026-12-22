@@ -1,21 +1,21 @@
 ---
 title: "Goonga"
 source: "https://starwars.fandom.com/wiki/Goonga"
-revision: 14942902
-archived: 2026-12-02
+revision: 15906239
+archived: 2026-12-21
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Entrepreneurs]]"
   - "[[Category - Hutts]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
 continuity: "Non-canon"
 kind: "Characters"
 tags:
   - fandom/starwars
 ---
-**Goonga** was a [[Hutt]] entrepreneur.[^Revenge-1]
+**Goonga** was a [[Hutt - Legends|Hutt]] entrepreneur.[^Revenge-1]
 
 ## Appearances
 

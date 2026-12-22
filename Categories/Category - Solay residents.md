@@ -1,11 +1,17 @@
 ---
 title: "Category:Solay residents"
+aliases:
+  - "Category:Solay residents"
+source: "https://starwars.fandom.com/wiki/Category:Solay_residents"
+revision: 10727684
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Solay residents
+This category is for the residents of the planet [[Solay]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

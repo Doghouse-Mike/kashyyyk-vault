@@ -1,11 +1,12 @@
 ---
 title: "Ion encumbrance system"
 aliases:
+  - "Ion Encumbrance System"
   - "Ion encumberance system"
   - "Ion-enabled sensor tag"
 source: "https://starwars.fandom.com/wiki/Ion_encumbrance_system"
-revision: 14616684
-archived: 2026-12-02
+revision: 15886907
+archived: 2026-12-21
 categories:
   - "[[Category - Countermeasures]]"
   - "[[Category - Ion weaponry]]"
@@ -24,6 +25,9 @@ The **ion encumbrance system** was a unique system fitted to the [[Vana Sage]]'s
 ## Sources
 
 - [[Star Wars - Starfighter - Prima's Official Strategy Guide|*Star Wars: Starfighter*: Prima's Official Strategy Guide]]
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

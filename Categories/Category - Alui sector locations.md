@@ -1,11 +1,18 @@
 ---
 title: "Category:Alui sector locations"
+aliases:
+  - "Category:Alui sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Alui_sector_locations"
+revision: 14895324
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Alui sector locations
+Locations in the [[Alui sector - Legends|Alui sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "October"
 aliases:
   - "Oct"
 source: "https://starwars.fandom.com/wiki/October"
-revision: 15884126
-archived: 2026-12-02
+revision: 15892996
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -33,7 +33,7 @@ tags:
 - **[[October 5|Oct 5]]** – Sam Vincent is born in 1971.
 - **Oct 5** – [[Noah Segan]] is born in 1983.
 - **[[October 6|Oct 6]]** – [[John Knoll]] is born in 1962.
-- **[[October 7|Oct 7]]** – [[Howard Chaykin]] is born in 1950.[^Howard-Chaykin-1]
+- **[[October 7|Oct 7]]** – [[Howard Chaykin]] is born in 1950.[^Comics-Industry-Birthdays-1]
 - **Oct 7** – [[Steve Behling]] is born in 1968.
 - **Oct 7** – [[Sean Kenin Elias-Reyes]] is born in 1972.
 - **Oct 7** – [[Charles Rocket]] dies in 2005.
@@ -60,6 +60,7 @@ tags:
 - **Oct 17** – [[Nathan Butler]] is born in 1979.
 - **Oct 17** – [[Felicity Jones]] is born in 1983.
 - **[[October 18|Oct 18]]** – [[David Tomblin]] is born in 1930.
+- **Oct 18** – [[Ken Hiller]] is born in 1938.[^Ken-Hiller-2]
 - **Oct 18** – [[Gerald Home]] is born in 1950.
 - **Oct 18** – [[John Hollis]] dies in 2005.
 - **[[October 19|Oct 19]]** – [[John Lithgow]] is born in 1945.
@@ -87,9 +88,10 @@ tags:
 - **Oct 25** – [[Kevin Michael Richardson]] is born in 1964.
 - **Oct 25** – [[Nika Futterman]] is born in 1969.
 - **Oct 25** – [[Christopher Sean]] is born in 1985.
-- **Oct 25** – [[Mia Goth]] is born in 1993.[^Mia-Goth-2]
-- **[[October 26|Oct 26]]** – [[Jennifer Roberson]] is born in 1953.
-- **Ocr 26** – [[June Brigman]] is born in 1960.
+- **Oct 25** – [[Mia Goth]] is born in 1993.[^Mia-Goth-3]
+- **[[October 26|Oct 26]]** – [[Glynis Oliver]] is born in 1949.[^Comics-Industry-Birthdays-1]
+- **Oct 26** – [[Jennifer Roberson]] is born in 1953.
+- **Oct 26** – [[June Brigman]] is born in 1960.
 - **[[October 27|Oct 27]]** – [[Peter Firth]] is born in 1953.
 - Oct 27 - Angus MacInnes is born in 1947.
 - **Oct 27**– [[Jan Duursema]] is born in 1954.
@@ -252,8 +254,9 @@ tags:
 
 ## Notes and references
 
-[^Howard-Chaykin-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
-[^Mia-Goth-2]: [Mia Goth Biography](https://www.fangoria.com/people/mia-goth/) on *[Fangoria](https://en.wikipedia.org/wiki/Fangoria)* ([backup link](https://web.archive.org/web/20241123090217/https://www.fangoria.com/people/mia-goth/))
+[^Comics-Industry-Birthdays-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^Ken-Hiller-2]: [Ken Hiller](https://web.archive.org/web/20240220053029/https://www.harpermorrismemorialchapel.com/obituary/4240298) on Harper-Morris Memorial Chapel ([original page](https://www.harpermorrismemorialchapel.com/obituary/4240298) now obsolete)
+[^Mia-Goth-3]: [Mia Goth Biography](https://www.fangoria.com/people/mia-goth/) on *[Fangoria](https://en.wikipedia.org/wiki/Fangoria)* ([backup link](https://web.archive.org/web/20241123090217/https://www.fangoria.com/people/mia-goth/))
 
 In other languages
 

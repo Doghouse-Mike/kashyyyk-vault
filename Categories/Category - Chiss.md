@@ -1,15 +1,29 @@
 ---
 title: "Category:Chiss"
+aliases:
+  - "Category:Chiss"
+source: "https://starwars.fandom.com/wiki/Category:Chiss"
+revision: 12945215
+archived: 2026-12-21
+categories:
+  - "[[Category - Chiss culture]]"
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the **[[Chiss]]** species.
 
-# Chiss
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Chissov%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Chiss)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A9%E1%83%98%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (260)
+## Pages in this category (261)
 
 - [[Ab'begh's caregiver]]
 - [[Al'iastov's former caregiver]]
@@ -31,6 +45,7 @@ tags:
 - [[Brisch]]
 - [[Bronze (Chiss)]]
 - [[Brosh]]
+- [[Category - Sky-walkers|Category:Sky-walkers]]
 - [[Chaf'ees'aklaio]]
 - [[Chaf'orm'bintrano]]
 - [[Chaf'pri'uhme]]

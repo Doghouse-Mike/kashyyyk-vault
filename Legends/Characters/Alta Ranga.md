@@ -1,8 +1,8 @@
 ---
 title: "Alta Ranga"
 source: "https://starwars.fandom.com/wiki/Alta_Ranga"
-revision: 15755877
-archived: 2026-12-02
+revision: 15890077
+archived: 2026-12-21
 categories:
   - "[[Category - Jedi assault team members]]"
   - "[[Category - Legends articles]]"
@@ -55,6 +55,7 @@ Alta was designed by [[Dermot Power]] and slated to appear in [[Star Wars - Epis
    [Jedi Casualties: Battle of Geonosis](https://web.archive.org/web/20100227232547/https://blogs.starwars.com/holocron/10) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/10) is defunct)
 - *[[Sculpting a Galaxy - Inside the Star Wars Model Shop|Sculpting a Galaxy: Inside the Star Wars Model Shop]]*
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - [[Back from the Drawing Board|Back from the Drawing Board: Recycled *Star Wars* Aliens]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170821032847/https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens)) ([original link](https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens) is obsolete)
 
 ## Notes and references

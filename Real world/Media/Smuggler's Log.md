@@ -3,8 +3,8 @@ title: "Smuggler's Log"
 aliases:
   - "Smugglers Log"
 source: "https://starwars.fandom.com/wiki/Smuggler's_Log"
-revision: 15415878
-archived: 2026-12-03
+revision: 15905945
+archived: 2026-12-21
 categories:
   - "[[Category - In-universe source material]]"
   - "[[Category - Legends media]]"
@@ -42,7 +42,7 @@ Events
 
 Locations
 
-| - [[Anarid Cluster]] - [[Brentaal IV - Legends\|Brentaal IV]]   - [[Brentaal spaceport]] - [[Kelada - Legends\|Kelada]]   - [[Kelada starport]]     - [[Lorana's Labyrinth]] - [[Rampa Rapids]] |
+| - [[Anarid Cluster]] - [[Brentaal IV - Legends\|Brentaal IV]]   - [[Brentaal spaceport]] - [[Kelada - Legends\|Kelada]]   - [[Kelada starport]]     - [[Lorana's Labyrinth]] - [[Rampa Rapids - Legends\|Rampa Rapids]] |
 | --- |
 
 Organizations and titles
@@ -222,7 +222,7 @@ Characters
 
 Locations
 
-| - [[Alderaan - Legends\|Alderaan]] - [[Byblos - Legends\|Byblos]]   - [[Byblos Starport Tower 214]] (as Byblos Tower 214) - [[Criton's Point]]   - [[Library of Xer]] - [[Kelada - Legends\|Kelada]]   - [[Kelada starport]] - [[Rampa Rapids]] - [[Spira - Legends\|Spira]] - [[Velcar Free Commerce Zone]] |
+| - [[Alderaan - Legends\|Alderaan]] - [[Byblos - Legends\|Byblos]]   - [[Byblos Starport Tower 214]] (as Byblos Tower 214) - [[Criton's Point]]   - [[Library of Xer]] - [[Kelada - Legends\|Kelada]]   - [[Kelada starport]] - [[Rampa Rapids - Legends\|Rampa Rapids]] - [[Spira - Legends\|Spira]] - [[Velcar Free Commerce Zone]] |
 | --- |
 
 Organizations and titles

@@ -1,8 +1,8 @@
 ---
 title: "Wes Chatham"
 source: "https://starwars.fandom.com/wiki/Wes_Chatham"
-revision: 15865795
-archived: 2026-12-03
+revision: 15904070
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Ahsoka actors]]"
 kind: "People"
@@ -17,7 +17,7 @@ tags:
 > | **Career** | |
 > | Occupation | [Actor](https://en.wikipedia.org/wiki/Actor)[^Part-VI-1] |
 
-‡ **John Wesley Chatham** is an actor who portrays [[Captain]] [[Enoch]] in *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*.[^Part-VI-1]
+**Wes Chatham** is an actor who portrays [[Captain]] [[Enoch]] in *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*.[^Part-VI-1]
 
 ## Works
 

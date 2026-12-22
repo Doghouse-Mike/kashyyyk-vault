@@ -1,11 +1,17 @@
 ---
 title: "Category:Laser communications"
+aliases:
+  - "Category:Laser communications"
+source: "https://starwars.fandom.com/wiki/Category:Laser_communications"
+revision: 6469092
+archived: 2026-12-22
+categories:
+  - "[[Category - Communications]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Laser communications
+This category is for communications involving [[Laser - Legends|lasers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

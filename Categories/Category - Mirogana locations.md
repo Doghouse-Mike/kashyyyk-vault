@@ -1,11 +1,17 @@
 ---
 title: "Category:Mirogana locations"
+aliases:
+  - "Category:Mirogana locations"
+source: "https://starwars.fandom.com/wiki/Category:Mirogana_locations"
+revision: 13844460
+archived: 2026-12-22
+categories:
+  - "[[Category - Toshara locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mirogana locations
+This category is for images of [[Mirogana]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

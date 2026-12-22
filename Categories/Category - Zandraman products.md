@@ -1,11 +1,16 @@
 ---
 title: "Category:Zandraman products"
+aliases:
+  - "Category:Zandraman products"
+source: "https://starwars.fandom.com/wiki/Category:Zandraman_products"
+revision: 7674622
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zandraman products
+For all products manufactured by [[Zandraman]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

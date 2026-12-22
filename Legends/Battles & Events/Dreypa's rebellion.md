@@ -1,8 +1,8 @@
 ---
 title: "Dreypa's rebellion"
 source: "https://starwars.fandom.com/wiki/Dreypa's_rebellion"
-revision: 15765387
-archived: 2026-12-02
+revision: 15893733
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Kesh]]"
   - "[[Category - Conflicts during the inter-Sith Wars period]]"
@@ -134,8 +134,8 @@ Dreypa's rebellion first appeared in [[John Jackson Miller]] [[Star Wars - Lost 
 [^Spiral-4-5]: [[Lost Tribe of the Sith — Spiral 4|*Lost Tribe of the Sith — Spiral* 4]]
 [^Spiral-1-6]: [[Lost Tribe of the Sith — Spiral 1|*Lost Tribe of the Sith — Spiral* 1]]
 [^First-Blood-7]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[First Blood (short story)|First Blood]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]]
-[^Faraway-8]: [Star Wars: Lost Tribe of the Sith—Spiral #3 production notes](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral3.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20121013191601/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral3.html))
-[^Faraway-2-9]: [Star Wars: Lost Tribe of the Sith—Spiral #4 production notes](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral4.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150621181622/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral4.html))
+[^Faraway-8]: [Star Wars: Lost Tribe of the Sith—Spiral #3 production notes](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral3.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20121013191601/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral3.html))
+[^Faraway-2-9]: [Star Wars: Lost Tribe of the Sith—Spiral #4 production notes](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral4.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150621181622/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral4.html))
 
 - Related categories:
-- Battles of Dreypa's rebellion
+- [[Category - Battles of Dreypa's rebellion|Battles of Dreypa's rebellion]]

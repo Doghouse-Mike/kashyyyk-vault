@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of the Virgillia system"
+aliases:
+  - "Category:Organizations of the Virgillia system"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_the_Virgillia_system"
+revision: 14933412
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by star system]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of the Virgillia system
+This category is for organizations of the [[Virgillia system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

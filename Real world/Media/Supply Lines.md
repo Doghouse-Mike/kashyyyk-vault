@@ -1,8 +1,8 @@
 ---
 title: "Supply Lines"
 source: "https://starwars.fandom.com/wiki/Supply_Lines"
-revision: 15674713
-archived: 2026-12-03
+revision: 15887616
+archived: 2026-12-21
 categories:
   - "[[Category - 2010 releases]]"
   - "[[Category - Canon media]]"
@@ -29,7 +29,7 @@ tags:
 > | **Episode chronology** | |
 > | Timeline  ([[Canon]]) | [[22 BBY]][^Date-2] |
 > | Timeline  ([[Star Wars Legends\|Legends]]) | [[22 BBY - Legends\|22 BBY]][^Legends-Date-3] |
-> | Prior episode | "[[ARC Troopers (episode)\|*ARC Troopers*]]"[^Supply-Lines-Ep-Guide-1] |
+> | Prior episode | "[[ARC Troopers (episode)\|ARC Troopers]]"[^Supply-Lines-Ep-Guide-1] |
 > | Next episode | "[[Sphere of Influence]]"[^Supply-Lines-Ep-Guide-1] |
 
 > "*Where there's a will, there's a way.*"

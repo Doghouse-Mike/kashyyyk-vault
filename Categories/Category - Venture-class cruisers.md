@@ -1,11 +1,18 @@
 ---
 title: "Category:Venture-class cruisers"
+aliases:
+  - "Category:Venture-class cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Venture-class_cruisers"
+revision: 14095260
+archived: 2026-12-22
+categories:
+  - "[[Category - Light freighters]]"
+  - "[[Category - Personal cruisers]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Venture-class cruisers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

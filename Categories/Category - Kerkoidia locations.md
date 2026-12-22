@@ -1,11 +1,18 @@
 ---
 title: "Category:Kerkoidia locations"
+aliases:
+  - "Category:Kerkoidia locations"
+source: "https://starwars.fandom.com/wiki/Category:Kerkoidia_locations"
+revision: 14927967
+archived: 2026-12-22
+categories:
+  - "[[Category - Kira sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kerkoidia locations
+This category is for locations on [[Kerkoidia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

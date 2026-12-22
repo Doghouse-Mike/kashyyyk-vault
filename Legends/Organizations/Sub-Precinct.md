@@ -1,8 +1,8 @@
 ---
 title: "Sub-Precinct"
 source: "https://starwars.fandom.com/wiki/Sub-Precinct"
-revision: 13908033
-archived: 2026-12-03
+revision: 15895453
+archived: 2026-12-21
 categories:
   - "[[Category - Corporate Sector Authority organizations]]"
   - "[[Category - Legends articles]]"

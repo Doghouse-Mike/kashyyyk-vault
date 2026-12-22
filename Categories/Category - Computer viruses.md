@@ -1,11 +1,15 @@
 ---
 title: "Category:Computer viruses"
+aliases:
+  - "Category:Computer viruses"
+source: "https://starwars.fandom.com/wiki/Category:Computer_viruses"
+revision: 12004669
+archived: 2026-12-21
+categories:
+  - "[[Category - Software]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Computer viruses
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars Komiks issues"
+aliases:
+  - "Category:Star Wars Komiks issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Komiks_issues"
+revision: 14226597
+archived: 2026-12-22
+categories:
+  - "[[Category - Comic reprint magazine issues]]"
+  - "[[Category - Egmont products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Komiks issues
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

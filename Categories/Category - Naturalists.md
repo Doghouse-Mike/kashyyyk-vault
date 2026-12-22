@@ -1,11 +1,17 @@
 ---
 title: "Category:Naturalists"
+aliases:
+  - "Category:Naturalists"
+source: "https://starwars.fandom.com/wiki/Category:Naturalists"
+revision: 14070082
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Naturalists
+Category for [[Biologist|biologists]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

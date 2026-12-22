@@ -1,8 +1,8 @@
 ---
 title: "Ben Burtt"
 source: "https://starwars.fandom.com/wiki/Ben_Burtt"
-revision: 15861673
-archived: 2026-12-02
+revision: 15894240
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed R2-D2]]"
   - "[[Category - Conlangers]]"
@@ -150,7 +150,7 @@ By the early 2000's, Burtt resided in Northern California with his wife Margaret
 [^Holiday-Special-5]: *[[The Star Wars Holiday Special]]*
 [^Much-to-Learn-6]: [Much to Learn You Still Have: 5 Things You Might Not Know About Kowakian Monkey-Lizards](https://www.starwars.com/news/much-to-learn-kowakian-monkey-lizards) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191124020401/https://www.starwars.com/news/much-to-learn-kowakian-monkey-lizards))
 [^wainerdi-7]: [*Jedi* at 40 | Ben Burtt and Randy Thom on Crafting Ewokese, Jabba's Voice, and the Rancor's Roar](https://www.starwars.com/news/jedi-at-40-ben-burtt-randy-thom) by Brandon Wainerdi on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230525162138/https://www.starwars.com/news/jedi-at-40-ben-burtt-randy-thom))
-[^Blog-RyanKaufman-4-8]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/RyanKaufman/4) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/4) is defunct)
+[^Blog-RyanKaufman-4-8]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/ryankaufman/4) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/4) is defunct)
 [^Blog-9]: [[Back from the Drawing Board|Drawing from the Present: Familiar Creatures in a Galaxy Far, Far Away]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170708200533/https://www.starwars.com/news/drawing-from-the-present-familiar-creatures-in-a-galaxy-far-far-away)) ([original link](https://www.starwars.com/news/drawing-from-the-present-familiar-creatures-in-a-galaxy-far-far-away) is obsolete)
 [^Much-to-learn-10]: [Much to Learn You Still Have: 8 Things You Might Not Know About Geonosians](https://www.starwars.com/news/much-to-learn-you-still-have-8-things-you-might-not-know-about-geonosians) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422212800/https://www.starwars.com/news/much-to-learn-you-still-have-8-things-you-might-not-know-about-geonosians))
 [^TCWS1-11]: [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]] ("Liberty on Ryloth" - Featurette)

@@ -1,11 +1,19 @@
 ---
 title: "Category:Kossa sector locations"
+aliases:
+  - "Category:Kossa sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Kossa_sector_locations"
+revision: 15022228
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kossa sector locations
+Locations in the [[Kossa sector - Legends|Kossa sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

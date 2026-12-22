@@ -1,11 +1,16 @@
 ---
 title: "Category:House Teraan"
+aliases:
+  - "Category:House Teraan"
+source: "https://starwars.fandom.com/wiki/Category:House_Teraan"
+revision: 4599466
+archived: 2026-12-21
+categories:
+  - "[[Category - Great Houses of Alderaan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# House Teraan
+Members, locations, etc. of [[House Teraan]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

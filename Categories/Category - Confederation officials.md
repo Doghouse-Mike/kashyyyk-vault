@@ -1,11 +1,21 @@
 ---
 title: "Category:Confederation officials"
+aliases:
+  - "Category:Confederation officials"
+source: "https://starwars.fandom.com/wiki/Category:Confederation_officials"
+revision: 14623091
+archived: 2026-12-21
+categories:
+  - "[[Category - Bureaucrats]]"
+  - "[[Category - Confederation personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Government officials of the [[Confederation]].
 
-# Confederation officials
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Konfederasyon_memurlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

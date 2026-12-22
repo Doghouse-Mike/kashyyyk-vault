@@ -1,15 +1,26 @@
 ---
 title: "Category:Security droid models"
+aliases:
+  - "Category:Security droid models"
+source: "https://starwars.fandom.com/wiki/Category:Security_droid_models"
+revision: 14553459
+archived: 2026-12-22
+categories:
+  - "[[Category - Class four droid models]]"
+  - "[[Category - Class four droids]]"
+  - "[[Category - Droid models by purpose]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Security droid models
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%AA%E1%83%95%E1%83%94%E1%83%9A%E1%83%98_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BB%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E3%81%AE%E6%A9%9F%E7%A8%AE)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (146)
+## Pages in this category (148)
 
 - [[301-MAX Nightlight]]
 - [[5-BT Threat Analysis Droid]]
@@ -29,6 +40,8 @@ tags:
 - [[BT-16 perimeter droid]]
 - [[C-Viper series]]
 - [[C7-A7 Guard Droid]]
+- [[Category - Police droid models|Category:Police droid models]]
+- [[Category - Sentry droid models|Category:Sentry droid models]]
 - [[Cesta security droid]]
 - [[CG guardian droid]]
 - [[Cloud City security droid]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Testarr sector locations"
+aliases:
+  - "Category:Testarr sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Testarr_sector_locations"
+revision: 14964872
+archived: 2026-12-22
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Testarr sector locations
+Locations in the [[Testarr sector - Legends|Testarr sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

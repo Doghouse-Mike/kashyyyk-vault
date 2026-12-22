@@ -1,8 +1,8 @@
 ---
 title: "Dieterschach"
 source: "https://starwars.fandom.com/wiki/Dieterschach"
-revision: 14981649
-archived: 2026-12-02
+revision: 15901318
+archived: 2026-12-21
 categories:
   - "[[Category - Companies]]"
   - "[[Category - Legends articles]]"
@@ -12,10 +12,6 @@ tags:
   - fandom/starwars
 ---
 **Dieterschach** was an architecture firm during the years of the [[Galactic Republic - Legends|Galactic Republic]].
-
-## Appearances
-
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 
 ## Sources
 

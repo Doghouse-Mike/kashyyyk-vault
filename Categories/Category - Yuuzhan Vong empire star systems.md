@@ -1,11 +1,17 @@
 ---
 title: "Category:Yuuzhan Vong empire star systems"
+aliases:
+  - "Category:Yuuzhan Vong empire star systems"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_empire_star_systems"
+revision: 15139141
+archived: 2026-12-22
+categories:
+  - "[[Category - Star systems by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yuuzhan Vong empire star systems
+Star systems captured by the [[Yuuzhan Vong]] during the [[Yuuzhan Vong War]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

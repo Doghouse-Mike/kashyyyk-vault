@@ -1,11 +1,22 @@
 ---
 title: "Category:Ord Cestus locations"
+aliases:
+  - "Category:Ord Cestus locations"
+source: "https://starwars.fandom.com/wiki/Category:Ord_Cestus_locations"
+revision: 15124478
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Ord Cestus system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on [[Ord Cestus - Legends|Ord Cestus]].
 
-# Ord Cestus locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Cestus)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

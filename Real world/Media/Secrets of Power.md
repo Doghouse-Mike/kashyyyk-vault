@@ -3,8 +3,8 @@ title: "Secrets of Power"
 aliases:
   - "Untitled sixth Star Wars: Unlimited set"
 source: "https://starwars.fandom.com/wiki/Secrets_of_Power"
-revision: 15753461
-archived: 2026-12-03
+revision: 15895760
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -34,11 +34,67 @@ tags:
 
 ***Secrets of Power***[^Gen-Con-2024-6] (**SWH06**) is the sixth set within the [[Star Wars - Unlimited|*Star Wars*: Unlimited]] card game by [[Fantasy Flight Games]]. Tyler Parrot is the head designer of the set.[^FFGLive-1] It was released on [[November 7]], [[2025]].[^SSU-2] The set features 266 cards.[^Cards-3]
 
-## Cover gallery
+## Media
+
+### Cover gallery
+
+![Logo|185](https://static.wikia.nocookie.net/starwars/images/e/e4/Secrets-of-power.png/revision/latest/scale-to-width-down/800)
+
+Logo
 
 ![Key art|185](https://static.wikia.nocookie.net/starwars/images/a/aa/SWU-SecretsofPower-KeyArt.png/revision/latest/scale-to-width-down/800)
 
 Key art
+
+![Banner|185](https://static.wikia.nocookie.net/starwars/images/b/b8/SWH06-banner.png/revision/latest/scale-to-width-down/800)
+
+Banner
+
+![Poster|185](https://static.wikia.nocookie.net/starwars/images/3/38/SWH06-poster.png/revision/latest/scale-to-width-down/800)
+
+Poster
+
+### Content gallery
+
+![Prerelease box|185](https://static.wikia.nocookie.net/starwars/images/6/6e/SWH06-Prerelease.png/revision/latest/scale-to-width-down/800)
+
+Prerelease box
+
+![Prerelease box back|185](https://static.wikia.nocookie.net/starwars/images/9/9c/SWH06-PrereleaseBack.png/revision/latest/scale-to-width-down/800)
+
+Prerelease box back
+
+![Hero Spotlight deck|185](https://static.wikia.nocookie.net/starwars/images/c/ce/SWH06-SpotlightDeckHero.png/revision/latest/scale-to-width-down/800)
+
+Hero Spotlight deck
+
+![Hero Spotlight deck back|185](https://static.wikia.nocookie.net/starwars/images/a/a4/SWH06-SpotlightDeckHero-back.png/revision/latest/scale-to-width-down/800)
+
+Hero Spotlight deck back
+
+![Hero Spotlight deck cards|185](https://static.wikia.nocookie.net/starwars/images/5/59/SWH06-SpotlightDeckHero-cards.png/revision/latest/scale-to-width-down/800)
+
+Hero Spotlight deck cards
+
+![Villain Spotlight deck|185](https://static.wikia.nocookie.net/starwars/images/1/1e/SWH06-SpotlightDeckVillain.png/revision/latest/scale-to-width-down/800)
+
+Villain Spotlight deck
+
+![Villain Spotlight deck back|185](https://static.wikia.nocookie.net/starwars/images/0/01/SWH06-SpotlightDeckVillain-back.png/revision/latest/scale-to-width-down/800)
+
+Villain Spotlight deck back
+
+![Villain Spotlight deck cards|185](https://static.wikia.nocookie.net/starwars/images/8/8d/SWH06-SpotlightDeckVillain-cards.png/revision/latest/scale-to-width-down/800)
+
+Villain Spotlight deck cards
+
+![Booster packs|185](https://static.wikia.nocookie.net/starwars/images/e/e5/SWH06-BoosterPacks.png/revision/latest/scale-to-width-down/800)
+
+Booster packs
+
+![Carbonite Edition Booster pack|185](https://static.wikia.nocookie.net/starwars/images/0/06/SWH06-CarboniteBoosterPack.png/revision/latest/scale-to-width-down/800)
+
+Carbonite Edition Booster pack
 
 ## Appearances
 

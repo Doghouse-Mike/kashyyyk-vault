@@ -1,11 +1,17 @@
 ---
 title: "Category:Ternion Building locations"
+aliases:
+  - "Category:Ternion Building locations"
+source: "https://starwars.fandom.com/wiki/Category:Ternion_Building_locations"
+revision: 7743333
+archived: 2026-12-22
+categories:
+  - "[[Category - Nar Shaddaa locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ternion Building locations
+This category is for locations within the [[Ternion Building]] on the moon of [[Nar Shaddaa - Legends|Nar Shaddaa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

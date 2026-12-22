@@ -1,15 +1,29 @@
 ---
 title: "Category:Scientists"
+aliases:
+  - "Category:Scientists"
+source: "https://starwars.fandom.com/wiki/Category:Scientists"
+revision: 15674738
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+  - "[[Category - Science]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for scientists, scholars, engineers, and inventors.
 
-# Scientists
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Cient%C3%ADficos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Scientifiques)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%94%E1%83%AA%E1%83%9C%E1%83%98%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bilimciler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (375)
+## Pages in this category (379)
 
 - [[0-0-0's creator]]
 - [[Aavin Bellor]]
@@ -54,6 +68,10 @@ tags:
 - [[Cantebarius H. Broom]]
 - [[Carl Barzon]]
 - [[Carsiri]]
+- [[Category - Confederacy science and engineering personnel|Category:Confederacy science and engineering personnel]]
+- [[Category - Extragalactic Society members|Category:Extragalactic Society members]]
+- [[Category - Galactic Empire science and engineering personnel|Category:Galactic Empire science and engineering personnel]]
+- [[Category - Scientists by field|Category:Scientists by field]]
 - [[Cavalz]]
 - [[Cawa]]
 - [[Chancey Yarrow]]

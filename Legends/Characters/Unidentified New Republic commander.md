@@ -1,8 +1,8 @@
 ---
 title: "Unidentified New Republic commander"
 source: "https://starwars.fandom.com/wiki/Unidentified_New_Republic_commander"
-revision: 15810536
-archived: 2026-12-03
+revision: 15904711
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -54,7 +54,7 @@ After a conversation with the leader of the New Republic, [[Mon Mothma - Legends
 
 The commander strategizing with other officers during an attack
 
-An [[Officer - Legends|officer]] served as a [[Commander - Legends|commander]] in the [[New Republic Army]], and they led [[New Republic soldier - Legends|soldiers]] and other experienced members of the officer corps.[^MOTS-1] By [[10 ABY - Legends|10 ABY]],[^NEC-2] during the [[Essence transfer|reborn]] [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine's]] military [[Operation Shadow Hand|campaign]], launched by the [[Dark Empire]] to retake control of [[The galaxy - Legends|the galaxy]],[^The-New-Essential-Guide-to-Characters-3] the commander ran the [[New Republic - Legends|New Republic]] [[Altyr V base|outpost]] on the [[Planet - Legends|planet]] [[Altyr V]] from the command center, [[Ops]]. He was joined there by a [[Jedi Knight - Legends|Jedi Knight]],[^MOTS-1] [[Kyle Katarn]], and his fellow [[Reciprocal apprenticeship|Jedi learner]] [[Mara Jade Skywalker|Mara Jade]], the former [[Emperor's Hand - Legends|Emperor's Hand]]-turned-[[Jedi - Legends|Jedi]].[^Hand-4]
+An [[Officer - Legends|officer]] served as a [[Commander - Legends|commander]] in the [[New Republic Army]], and they led [[New Republic soldier - Legends|soldiers]] and other experienced members of the officer corps.[^MOTS-1] By [[10 ABY - Legends|10 ABY]],[^Date-2] during the [[Essence transfer|reborn]] [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine's]] military [[Operation Shadow Hand|campaign]], launched by the [[Dark Empire]] to retake control of [[The galaxy - Legends|the galaxy]],[^The-New-Essential-Guide-to-Characters-3] the commander ran the [[New Republic - Legends|New Republic]] [[Altyr V base|outpost]] on the [[Planet - Legends|planet]] [[Altyr V]] from the command center, [[Ops]]. He was joined there by a [[Jedi Knight - Legends|Jedi Knight]],[^MOTS-1] [[Kyle Katarn]], and his fellow [[Reciprocal apprenticeship|Jedi learner]] [[Mara Jade Skywalker|Mara Jade]], the former [[Emperor's Hand - Legends|Emperor's Hand]]-turned-[[Jedi - Legends|Jedi]].[^Hand-4]
 
 One [[Standard day - Legends|day]], the Altyr V base's [[Sensor - Legends|sensors]] detected two [[Asteroid - Legends|asteroids]] approaching the planet. The asteroids entered a geosynchronous [[Orbit - Legends|orbit]] and [[Battle of Altyr V (Galactic Civil War)|bombarded]] the base's [[Deflector shield - Legends|shields]], revealing them to be [[Imperial artificial asteroids|Imperial weapons disguised as asteroids]] to take the base by surprise. Furthermore, an [[Unidentified New Republic officer (Altyr V)|officer]] informed them that long-range sensors on [[Delta 3]] picked up an Imperial strike force entering [[Hyperspace - Legends|hyperspace]]. The main Imperial force—which was large enough to destroy the entire base—was estimated to reach Altyr V in three [[Standard hour - Legends|hours]], and the commander could not issue evacuation orders with the continuing fire from the asteroids.[^MOTS-1]
 
@@ -125,7 +125,7 @@ In the game's manual, the character was named "Rebel Commander", despite the fac
 ## Notes and references
 
 [^MOTS-1]: *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*
-[^NEC-2]: According to the opening crawl of the game *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*, the game's events take place five [[Standard year - Legends|standard years]] after the events of the game *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*. *[[The New Essential Chronology]]* dates the events of the latter game to [[5 ABY - Legends|5 ABY]]. Therefore, *Mysteries of the Sith* occurs in [[10 ABY - Legends|10 ABY]].
+[^Date-2]: The opening crawl of *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* states that the [[Star Wars video games|game's]] events take place five [[Standard year - Legends|years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*, which *[[The New Essential Chronology]]* dates to [[5 ABY - Legends|5 ABY]]. Therefore, the events of *Mysteries of the Sith* must occur in [[10 ABY - Legends|10 ABY]].
 [^The-New-Essential-Guide-to-Characters-3]: *[[The New Essential Guide to Characters]]* ([[Kyle Katarn]] entry)
 [^Hand-4]: [[The Dark Forces Saga]]: [Part 1](https://web.archive.org/web/20100430040726/http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) is defunct)
 [^Dark-Empire-1-5]: [[Dark Empire 1|*Dark Empire* 1]]

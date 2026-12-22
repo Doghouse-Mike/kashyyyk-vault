@@ -1,8 +1,8 @@
 ---
 title: "Talia Moonseeker"
 source: "https://starwars.fandom.com/wiki/Talia_Moonseeker"
-revision: 15835801
-archived: 2026-12-03
+revision: 15890096
+archived: 2026-12-21
 categories:
   - "[[Category - Aargauuns]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -55,6 +55,10 @@ Moonseeker first appeared in [[The Clone Wars - Wild Space|*Wild Space*]], a tie
 ## Appearances
 
 - *[[The Clone Wars - Wild Space|The Clone Wars: Wild Space]]* (and [[The Clone Wars - Wild Space (audiobook)|audiobook]]) (First appearance)
+
+## Sources
+
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 
 ## Notes and references
 

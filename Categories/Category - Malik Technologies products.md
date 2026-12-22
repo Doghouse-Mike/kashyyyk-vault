@@ -1,11 +1,16 @@
 ---
 title: "Category:Malik Technologies products"
+aliases:
+  - "Category:Malik Technologies products"
+source: "https://starwars.fandom.com/wiki/Category:Malik_Technologies_products"
+revision: 7667006
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Malik Technologies products
+This category is for all [[Malik Technologies]] products.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

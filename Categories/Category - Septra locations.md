@@ -1,11 +1,18 @@
 ---
 title: "Category:Septra locations"
+aliases:
+  - "Category:Septra locations"
+source: "https://starwars.fandom.com/wiki/Category:Septra_locations"
+revision: 15148235
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Septra locations
+This category is for locations on [[Septra]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

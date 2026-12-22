@@ -1,11 +1,18 @@
 ---
 title: "Category:Imperial Army organizational battalions"
+aliases:
+  - "Category:Imperial Army organizational battalions"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Army_organizational_battalions"
+revision: 11595493
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Army battalions]]"
+  - "[[Category - Organizational military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Army organizational battalions
+This category is for the types of [[Battalion|battalions]] within the [[Galactic Empire]]'s [[Imperial Army]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

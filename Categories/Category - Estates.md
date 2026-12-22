@@ -1,16 +1,26 @@
 ---
 title: "Category:Estates"
+aliases:
+  - "Category:Estates"
+source: "https://starwars.fandom.com/wiki/Category:Estates"
+revision: 15130017
+archived: 2026-12-21
+categories:
+  - "[[Category - Residential buildings]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Estates
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%9B%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:M%C3%BClker)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (73)
+## Pages in this category (75)
 
+- [[Accommodation Blocks]]
 - [[Avesta Plantation]]
 - [[Bulq estate]]
 - [[Carisica Vanq's estate]]
@@ -44,6 +54,7 @@ tags:
 - [[Imperial Moff's Estate]]
 - [[Janu Coin's estate]]
 - [[Kabul Estate]]
+- [[Khoonda plains settlement]]
 - [[King Ozz's Personal Estate]]
 - [[King's private estate]]
 - [[Lord Grathan's estate]]
@@ -51,7 +62,6 @@ tags:
 - [[Marblewood Estate]]
 - [[Marcha's Estate]]
 - [[Martano estate]]
-- [[Matale estate]]
 - [[Memm's estate]]
 - [[Memm's villa]]
 - [[Milosh Varta's estate]]
@@ -63,6 +73,7 @@ tags:
 - [[Nalju family estate]]
 - [[Narek Manor]]
 - [[Plas Lelkot's chateau]]
+- [[Residential Area]]
 - [[Rin Praji's estate]]
 - [[Rugess Nome's estate]]
 - [[Sal Olbeg's estate]]

@@ -1,20 +1,36 @@
 ---
 title: "Category:Rifles"
+aliases:
+  - "Category:Rifles"
+source: "https://starwars.fandom.com/wiki/Category:Rifles"
+revision: 13862659
+archived: 2026-12-22
+categories:
+  - "[[Category - Personal weaponry]]"
+  - "[[Category - Ranged weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for any personal weapon that is intended to be used in two hands or extremities.
 
-# Rifles
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Fusils)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%90%E1%83%A8%E1%83%AE%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:T%C3%BCfekler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (48)
 
 - [[AJ-23 concussive rifle]]
 - [[ARC caster]]
 - [[Bulldog RLR]]
 - [[Carbonite gun]]
+- [[Category - Carbines|Category:Carbines]]
+- [[Category - Energy rifles|Category:Energy rifles]]
+- [[Category - Projectile rifles|Category:Projectile rifles]]
+- [[Category - Sniper rifles|Category:Sniper rifles]]
 - [[CC-V 'Legion' Cryo Projector]]
 - [[Compaction rifle]]
 - [[CR-24 Flame Rifle - Legends|CR-24 Flame Rifle/Legends]]

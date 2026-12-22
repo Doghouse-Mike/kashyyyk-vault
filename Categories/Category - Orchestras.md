@@ -1,11 +1,20 @@
 ---
 title: "Category:Orchestras"
+aliases:
+  - "Category:Orchestras"
+source: "https://starwars.fandom.com/wiki/Category:Orchestras"
+revision: 12272241
+archived: 2026-12-22
+categories:
+  - "[[Category - Musical groups]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This contains all articles on orchestras.
 
-# Orchestras
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Orkestralar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

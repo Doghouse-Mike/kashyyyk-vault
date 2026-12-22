@@ -1,11 +1,75 @@
 ---
 title: "Category:Star systems in the Mid Rim"
+aliases:
+  - "Category:Star systems in the Mid Rim"
+source: "https://starwars.fandom.com/wiki/Category:Star_systems_in_the_Mid_Rim"
+revision: 15538511
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Mid Rim]]"
+  - "[[Category - Star systems by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star system|star systems]] located in the [[Mid Rim Territories|Mid Rim]].
 
-# Star systems in the Mid Rim
+\
+Missing secondary region = 45
+
+- [[Alagon system - Legends|Alagon system/Legends]]
+- [[Aldin system - Legends|Aldin system/Legends]]
+- [[Almak system - Legends|Almak system/Legends]]
+- [[Bynarria system - Legends|Bynarria system/Legends]]
+- [[Carbos system - Legends|Carbos system/Legends]]
+- [[Cortilium Major system - Legends|Cortilium Major system/Legends]]
+- [[Darlon system - Legends|Darlon system/Legends]]
+- [[Elbara system - Legends|Elbara system/Legends]]
+- [[Entiia system - Legends|Entiia system/Legends]]
+- [[Fradian system - Legends|Fradian system/Legends]]
+- [[Gendius system - Legends|Gendius system/Legends]]
+- [[Gerinia system - Legends|Gerinia system/Legends]]
+- [[Gestron system - Legends|Gestron system/Legends]]
+- [[Hewl system - Legends|Hewl system/Legends]]
+- [[Hirsi system - Legends|Hirsi system/Legends]]
+- [[Hleua system - Legends|Hleua system/Legends]]
+- [[Iast system - Legends|Iast system/Legends]]
+- [[Ilamna system - Legends|Ilamna system/Legends]]
+- [[Jaloria system - Legends|Jaloria system/Legends]]
+- [[Jendiria system - Legends|Jendiria system/Legends]]
+- [[Jiaan system - Legends|Jiaan system/Legends]]
+- [[Jolia system - Legends|Jolia system/Legends]]
+- [[Kholes system - Legends|Kholes system/Legends]]
+- [[Luire system]]
+- [[Matabre system - Legends|Matabre system/Legends]]
+- [[Medepiest system - Legends|Medepiest system/Legends]]
+- [[Mileva system - Legends|Mileva system/Legends]]
+- [[Minoth system - Legends|Minoth system/Legends]]
+- [[Moravia system - Legends|Moravia system/Legends]]
+- [[Narrant system - Legends|Narrant system/Legends]]
+- [[Nath Goordi system - Legends|Nath Goordi system/Legends]]
+- [[Nymalia system - Legends|Nymalia system/Legends]]
+- [[Okator system - Legends|Okator system/Legends]]
+- [[Ondara system - Legends|Ondara system/Legends]]
+- [[Orto Norwe system - Legends|Orto Norwe system/Legends]]
+- [[Porchello system - Legends|Porchello system/Legends]]
+- [[Pothor system - Legends|Pothor system/Legends]]
+- [[Quilan system - Legends|Quilan system/Legends]]
+- [[Ringo Vinda system - Legends|Ringo Vinda system/Legends]]
+- [[Tay'ah'loo system - Legends|Tay'ah'loo system/Legends]]
+- [[Thaldo system - Legends|Thaldo system/Legends]]
+- [[Uthtara system - Legends|Uthtara system/Legends]]
+- [[Va'art system - Legends|Va'art system/Legends]]
+- [[Winagrew system - Legends|Winagrew system/Legends]]
+- [[Zuliria system - Legends|Zuliria system/Legends]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Sternensysteme_des_Mittleren_Randes)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Sistemas_estelares_del_Borde_Medio)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%A3%E1%83%90_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+- [magyar](https://starwars.fandom.com/hu/wiki/Kateg%C3%B3ria:A_K%C3%B6z%C3%A9ps%C5%91_Perem_rendszerei)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Orta_Halka_y%C4%B1ld%C4%B1z_sistemleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -847,7 +911,7 @@ tags:
 - [[Jalor system]]
 - [[Jaloria system]]
 - [[Jaloria system - Legends|Jaloria system/Legends]]
-- [[Janix's star system]]
+- [[Janix star system]]
 - [[Jante system]]
 - [[Jante system - Legends|Jante system/Legends]]
 - [[Japai system]]

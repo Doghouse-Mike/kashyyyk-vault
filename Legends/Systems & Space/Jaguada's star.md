@@ -1,8 +1,8 @@
 ---
 title: "Jaguada's star"
 source: "https://starwars.fandom.com/wiki/Jaguada's_star"
-revision: 15772292
-archived: 2026-12-02
+revision: 15906069
+archived: 2026-12-21
 categories:
   - "[[Category - Jaguada system locations]]"
   - "[[Category - Legends articles]]"
@@ -36,7 +36,7 @@ tags:
 
 A **star** was located in the [[Jaguada system - Legends|Jaguada system]][^DL-3] in the [[Sith Worlds - Legends|Sith Worlds]] region. It constituted a part of the [[Esstran sector - Legends|Esstran sector]][^OuterRim-1] in the [[Trans-Hydian - Legends|Trans-Hydian]] portion of[^TEA-2] the [[Outer Rim Territories - Legends|Outer Rim Territories]].[^OuterRim-1] Along with the rest of its [[Star system - Legends|system]], the [[Star - Legends|star]] was situated along the [[Kamat Aegit]] and [[Kamat Krote]] [[Hyperspace route - Legends|hyperlanes]][^TEA-2] and was [[Orbit - Legends|orbited]] by the [[Planet|planet]] [[Jaguada - Legends|Jaguada]] and its sole [[Jaguada's moon|moon]].[^DL-3]
 
-By [[19 BBY - Legends|19 BBY]],[^TERC-4] the star was dying. During the [[Galactic Empire - Legends|Galactic Empire's]] [[Great Jedi Purge - Legends|hunt]] for [[Roan Shryne]] and his companions that [[Standard year - Legends|year]], Jaguada's star was depicted as part of a large [[Holomap - Legends|holomap]] of the Jaguada system that was displayed before [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Anakin Skywalker - Legends|Darth Vader]] in the [[Jedi Temple central security station - Legends|beacon room]] of the [[Jedi Temple - Legends|Jedi Temple]] on the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]].[^DL-3]
+By [[19 BBY - Legends|19 BBY]],[^TERC-4] the star was dying. During the [[Galactic Empire - Legends|Galactic Empire's]] [[Great Jedi Purge - Legends|hunt]] for [[Roan Shryne - Legends|Roan Shryne]] and his companions that [[Standard year - Legends|year]], Jaguada's star was depicted as part of a large [[Holomap - Legends|holomap]] of the Jaguada system that was displayed before [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Anakin Skywalker - Legends|Darth Vader]] in the [[Jedi Temple central security station - Legends|beacon room]] of the [[Jedi Temple - Legends|Jedi Temple]] on the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]].[^DL-3]
 
 ## Behind the scenes
 

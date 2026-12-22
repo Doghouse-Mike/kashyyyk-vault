@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars: Rebel Force books"
+aliases:
+  - "Category:Star Wars: Rebel Force books"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Rebel_Force_books"
+revision: 15367440
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends young-reader novels]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Rebel Force books
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

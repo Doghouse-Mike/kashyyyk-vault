@@ -1,11 +1,17 @@
 ---
 title: "Category:Sludir"
+aliases:
+  - "Category:Sludir"
+source: "https://starwars.fandom.com/wiki/Category:Sludir"
+revision: 837143
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sludir
+This category is for **[[Sludir]]**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Hyallp"
+aliases:
+  - "Category:Hyallp"
+source: "https://starwars.fandom.com/wiki/Category:Hyallp"
+revision: 7695377
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hyallp
+This category is for [[Hyallp]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Erskin Semaj's father"
 source: "https://starwars.fandom.com/wiki/Erskin_Semaj's_father"
-revision: 15137508
-archived: 2026-12-02
+revision: 15901337
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chandrilans]]"
@@ -25,11 +25,18 @@ tags:
 > | Gender | [[Gender\|Male]][^Harvest-1] |
 > | Pronouns | He/him[^Harvest-1] |
 > | **Family information** | |
-> | Family | Semaj family[^Harvest-1] |
-> | Partner(s) | [[Erskin Semaj's mother]][^Harvest-1] |
+> | Family | [[Semaj family]][^Harvest-1] |
+> | Partner(s) | • A [[Marriage\|spouse]][^Harvest-1]<br>• [[Erskin Semaj's mother]][^Harvest-1] |
 > | Children | [[Erskin Semaj]][^Harvest-1] |
 
-An individual was the **father** of [[Erskin Semaj]], who would go on to become an aide to [[Senator]] [[Mon Mothma]] during the era of the early Rebellion. He had a wife but he was having an affair with [[Erskin Semaj's mother|Erskin Semaj mother]]. In [[4 BBY]], Semaj recounted information of his family history, including his father, to rebel leader [[Luthen Rael]] during a celebration on [[Chandrila]].[^Harvest-1]
+> "*Well, my father's Chandrilan. I was born in Naboo. My mother's Ghorman. He was married. It was a scandal.*"
+>
+> ―Erskin Semaj
+>
+
+A [[Gender|male]] [[Chandrilan]] was the **father** of [[Erskin Semaj]], a [[Human|human]] [[Reproduction|born]] on the [[Planet|planet]] [[Naboo]]. The man was [[Marriage|married]] but had an affair with a [[Ghorman (people)|Ghorman]] [[Erskin Semaj's mother|woman]], a scandal that made the [[Semaj family|family]] unwelcome on their [[Homeworld|homeworlds]].[^Harvest-1]
+
+In [[4 BBY]], during the [[Wedding of Stekan Sculdun and Leida Mothma|wedding]] of [[Stekan Sculdun]] and [[Leida Mothma]] at the [[Mothma Estate]] on [[Chandrila]],[^One-Year-Later-2] Erskin recounted his family history, including that of his [[Parent|father]], to rebel [[Spymaster|spymaster]] [[Luthen Rael]].[^Harvest-1]
 
 ## Appearances
 
@@ -40,6 +47,7 @@ An individual was the **father** of [[Erskin Semaj]], who would go on to become 
 ## Notes and references
 
 [^Harvest-1]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Harvest]]"
+[^One-Year-Later-2]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[One Year Later]]"
 
 In other languages
 

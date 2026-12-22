@@ -1,8 +1,8 @@
 ---
 title: "Lucasfilm Games"
 source: "https://starwars.fandom.com/wiki/Lucasfilm_Games"
-revision: 15615785
-archived: 2026-12-02
+revision: 15905504
+archived: 2026-12-21
 categories:
   - "[[Category - Computer and video game companies]]"
 kind: "Companies"
@@ -42,9 +42,10 @@ On [[January 25]], [[2022]], it was revealed that three new [[Electronic Arts]] 
 | 2024 | *[[Star Wars Outlaws]]* | [[Ubisoft]] | [[Massive Entertainment]][^Outlaws-23] |
 | [[2026]] | *[[Star Wars Zero Company]]* | Electronic Arts | [[Bit Reactor]] [[Respawn Entertainment]][^Zero-Company-16] |
 | 2026 | *[[Star Wars - Galactic Racer\|Star Wars: Galactic Racer]]* |  | [[Fuse Games]] [[Secret Mode]][^Racer-Trailer-24] |
-| TBA | *[[Star Wars Eclipse]]* |  | [[Quantic Dream]][^Eclipse-25] |
-| TBA | *[[Star Wars - Fate of the Old Republic\|Star Wars: Fate of the Old Republic]]* |  | [[Arcanaut Studios]][^FotoR-26] |
-| TBA | *[[Star Wars - Knights of the Old Republic – Remake\|Star Wars: Knights of the Old Republic – Remake]]* |  | [[Aspyr Media]][^KOTOR-Remake-27] [[Saber Interactive]][^Eurogamer-Saber-Interactive-28] |
+| 2026 | *[[Star Wars - The Old Republic - Masters of the Force\|Star Wars: The Old Republic: Masters of the Force]]* | Electronic Arts | Broadsword Online Games[^MotF-25] |
+| TBA | *[[Star Wars Eclipse]]* |  | [[Quantic Dream]][^Eclipse-26] |
+| TBA | *[[Star Wars - Fate of the Old Republic\|Star Wars: Fate of the Old Republic]]* |  | [[Arcanaut Studios]][^FotoR-27] |
+| TBA | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic Remake]]* |  | [[Saber Interactive]][^Eurogamer-Saber-Interactive-28] |
 | TBA | [[Untitled Paramount video game]] |  | [[Paramount Games Studio]][^Variety-29] |
 | TBA | [[Untitled Star Wars Jedi video game]] | Electronic Arts | Respawn Entertainment[^Final-game-30] |
 | Canceled[^FPS-Canceled-17] | [[Untitled Electronic Arts first-person shooter game]] | [[Electronic Arts]] | [[Respawn Entertainment]][^Respawn-14] |
@@ -80,9 +81,9 @@ On [[January 25]], [[2022]], it was revealed that three new [[Electronic Arts]] 
 [^Release-trailer-22]: [Star Wars: Hunters Launch Date Reveal Trailer](https://www.youtube.com/watch?v=4dZcq6m3y40) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240430171423/https://www.youtube.com/watch?v=4dZcq6m3y40))
 [^Outlaws-23]: [*Star Wars Outlaws* Revealed: Get the First Details on Ubisoft's Open-World *Star Wars* Game – Updated](https://www.starwars.com/news/star-wars-outlaws) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612203025/https://www.starwars.com/news/star-wars-outlaws))
 [^Racer-Trailer-24]: [Star Wars: Galactic Racer™ - Official Reveal Trailer](https://www.youtube.com/watch?v=RiavNl4qxWY) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20251212034120/https://www.youtube.com/watch?v=RiavNl4qxWY))
-[^Eclipse-25]: [In Star Wars Eclipse, Enter The High Republic in the First Video Game Set in the Era](https://www.starwars.com/news/star-wars-eclipse) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20211210012221/https://www.starwars.com/news/star-wars-eclipse))
-[^FotoR-26]: [*Star Wars: Fate of the Old Republic* Revealed with First Trailer - Exclusive Interview](https://www.starwars.com/news/star-wars-fate-of-the-old-republic-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251212012810/https://www.starwars.com/news/star-wars-fate-of-the-old-republic-trailer))
-[^KOTOR-Remake-27]: [*Star Wars: Knights of the Old Republic* Strikes Back with New Remake](https://www.starwars.com/news/knights-of-the-old-republic-remake) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210909210405/https://www.starwars.com/news/knights-of-the-old-republic-remake))
+[^MotF-25]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Game Update 8.0: Masters of the Force Revealed](https://www.swtor.com/info/news/article/20260813) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20260813180641/https://www.swtor.com/info/news/article/20260813))
+[^Eclipse-26]: [In Star Wars Eclipse, Enter The High Republic in the First Video Game Set in the Era](https://www.starwars.com/news/star-wars-eclipse) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20211210012221/https://www.starwars.com/news/star-wars-eclipse))
+[^FotoR-27]: [*Star Wars: Fate of the Old Republic* Revealed with First Trailer - Exclusive Interview](https://www.starwars.com/news/star-wars-fate-of-the-old-republic-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251212012810/https://www.starwars.com/news/star-wars-fate-of-the-old-republic-trailer))
 [^Eurogamer-Saber-Interactive-28]: [Saber Interactive joins development of Star Wars KOTOR remake](https://www.eurogamer.net/saber-interactive-joins-development-of-star-wars-kotor-remake) by Victoria Kennedy on [*Eurogamer*](https://en.wikipedia.org/wiki/Eurogamer) ([[May 19]], [[2022]]) ([backup link](https://web.archive.org/web/20220622043142/https://www.eurogamer.net/saber-interactive-joins-development-of-star-wars-kotor-remake))
 [^Variety-29]: [Paramount Skydance Launches New Video Game Studio as 'Core Pillar' of Content Strategy Alongside TV, Films and Streaming (EXCLUSIVE)](https://variety.com/2026/gaming/news/paramount-skydance-video-game-studio-1236767557) by Jennifer Maas on [*Variety*](https://en.wikipedia.org/wiki/Variety_(magazine%29) ([[June 5]], [[2026]]) ([backup link](https://web.archive.org/web/20260605170241/https://variety.com/2026/gaming/news/paramount-skydance-video-game-studio-1236767557))
 [^Final-game-30]: [Respawn is developing ‘the final chapter’ of the Star Wars Jedi story, EA says](https://www.videogameschronicle.com/news/respawn-is-developing-the-final-chapter-of-the-star-wars-jedi-story-ea-says) on [Video Games Chronicle](https://www.videogameschronicle.com) ([backup link](https://web.archive.org/web/20240920062747/https://www.videogameschronicle.com/news/respawn-is-developing-the-final-chapter-of-the-star-wars-jedi-story-ea-says)) |

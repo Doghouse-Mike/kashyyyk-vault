@@ -1,11 +1,22 @@
 ---
 title: "Category:Legends Marvel Omnibus volumes"
+aliases:
+  - "Category:Legends Marvel Omnibus volumes"
+source: "https://starwars.fandom.com/wiki/Category:Legends_Marvel_Omnibus_volumes"
+revision: 14240185
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends comic hardcovers]]"
+  - "[[Category - Marvel Comics hardcover collections]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Star Wars Legends|*Star Wars* Legends]] hardcover [[Star Wars comic books|comic-book]] collections from [[Marvel Comics]]
 
-# Legends Marvel Omnibus volumes
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Marvel-%E1%83%98%E1%83%A1_%E1%83%90%E1%83%9C%E1%83%97%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%98%E1%83%A1_%E1%83%9A%E1%83%94%E1%83%92%E1%83%94%E1%83%9C%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

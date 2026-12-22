@@ -4,8 +4,8 @@ aliases:
   - "Empire 22: Alone Together"
   - "Star Wars: Empire 22: Alone Together"
 source: "https://starwars.fandom.com/wiki/Empire_22"
-revision: 15422382
-archived: 2026-12-02
+revision: 15898674
+archived: 2026-12-21
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -118,7 +118,12 @@ Cover art
 
 Characters
 
-| - [[C-3PO - Legends\|C-3PO]] - [[Chewbacca - Legends\|Chewbacca]] - [[Leia Organa Solo - Legends\|Leia Organa]] - [[Prentiss]] (First mentioned) - [[Deena Shan]] (First appearance) - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Han Solo - Legends\|Han Solo]] - [[Yenley]] (First mentioned) |
+| - [[C-3PO - Legends\|C-3PO]] - [[Chewbacca - Legends\|Chewbacca]] - [[Leia Organa Solo - Legends\|Leia Organa]] - [[Prentiss]] (First mentioned) - [[Deena Shan]] (First appearance) - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Han Solo - Legends\|Han Solo]] - [[Unidentified crewmember (uncharted planet)\|Unidentified crewmember]] (First appearance) (Appears in hologram) - [[Yenley]] (First mentioned) |
+| --- |
+
+Organisms
+
+| - [[Carnivorous creeping creature]] (First appearance) |
 | --- |
 
 Droid models

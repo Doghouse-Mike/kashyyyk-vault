@@ -3,8 +3,8 @@ title: "Immodet"
 aliases:
   - "General Immodet"
 source: "https://starwars.fandom.com/wiki/Immodet"
-revision: 15770880
-archived: 2026-12-02
+revision: 15892078
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Imperial Army generals of the Galactic Empire]]"

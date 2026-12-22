@@ -1,15 +1,25 @@
 ---
 title: "Category:Forests and woods"
+aliases:
+  - "Category:Forests and woods"
+source: "https://starwars.fandom.com/wiki/Category:Forests_and_woods"
+revision: 11970669
+archived: 2026-12-21
+categories:
+  - "[[Category - Natural formations]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For forests and woods.
 
-# Forests and woods
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:W%C3%A4lder)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%A7%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (85)
+## Pages in this category (86)
 
 - [[Ancient Grove]]
 - [[Arblis Forest]]
@@ -21,6 +31,7 @@ tags:
 - [[Blan Forests]]
 - [[Bloodwoods]]
 - [[Cacti forests]]
+- [[Category - Jungles|Category:Jungles]]
 - [[Cathor Hills]]
 - [[Corvax Fen]]
 - [[Crystal Forest (Calipsa)]]

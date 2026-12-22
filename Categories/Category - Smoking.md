@@ -1,11 +1,16 @@
 ---
 title: "Category:Smoking"
+aliases:
+  - "Category:Smoking"
+source: "https://starwars.fandom.com/wiki/Category:Smoking"
+revision: 4101115
+archived: 2026-12-22
+categories:
+  - "[[Category - Drugs and medicine]]"
+kind: "Medicine"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Smoking
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

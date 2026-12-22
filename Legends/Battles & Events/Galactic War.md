@@ -3,10 +3,10 @@ title: "Galactic War"
 aliases:
   - "Second Galactic War"
 source: "https://starwars.fandom.com/wiki/Galactic_War"
-revision: 15868813
-archived: 2026-12-02
+revision: 15898992
+archived: 2026-12-21
 categories:
-  - "[[Category - Conflicts of the Sith Wars]]"
+  - "[[Category - Conflicts of the Sith Wars (3600s BBY)]]"
   - "[[Category - Galactic-scale conflicts]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Semi-protected pages]]"
@@ -148,7 +148,7 @@ SIS agent Theron Shan was instrumental in defeating Darth Karrid and destroying 
 
 The *[[Ascendant Spear]]*, a [[Terminus-class destroyer|*Terminus*-class destroyer]] by design, began to be modified into a long-range battle cruiser near the end of the Cold War. With enhanced hyperdrive capabilities and a devastating megalaser primary weapon, the *Ascendant Spear* was considered by many to be an Imperial [[Superweapon - Legends|superweapon]]. It would be commanded—*directly*—by [[Darth Karrid]] through a [[Cybernetics - Legends|cybernetic]] interface.[^Annihilation-9]
 
-The Republic had become aware of the ship several years earlier, when a covert [[Republic Strategic Information Service|SIS]] operation had uncovered its existence in the [[Vesla system - Legends|Vesla system]]. Eventually, the understanding of the threat coalesced into a [[Mission to Ziost|mission to Imperial space]] in which SIS agent [[Theron Shan]] teamed with Jedi Master [[Gnost-Dural]] to steal a [[Black cipher|black cipher]] encryption device from the Empire in order to track the ship's movements. The functionality of the encryption device was proven when the SIS learned of an impending imperial [[Battle of Ruan|attack]] on the Republic [[Agriworld - Legends|agriworld]] [[Ruan]]. But, in order to protect the knowledge that the Republic possessed the cipher device, [[Supreme Commander (Republic)|Supreme Commander]] [[Jace Malcom]] was unable to send any military assistance to aid the doomed world. The Imperial forces attacked, killing thousands and destroying Ruan's agricultural production capabilities.[^Annihilation-9]
+The Republic had become aware of the ship several years earlier, when a covert [[Republic Strategic Information Service|SIS]] operation had uncovered its existence in the [[Vesla system - Legends|Vesla system]]. Eventually, the understanding of the threat coalesced into a [[Mission to Ziost|mission to Imperial space]] in which SIS agent [[Theron Shan]] teamed with Jedi Master [[Gnost-Dural]] to steal a [[Black cipher|black cipher]] encryption device from the Empire in order to track the ship's movements. The functionality of the encryption device was proven when the SIS learned of an impending imperial [[Battle of Ruan|attack]] on the Republic [[Agriworld - Legends|agriworld]] [[Ruan]]. But, in order to protect the knowledge that the Republic possessed the cipher device, [[Supreme Commander (Galactic Republic)|Supreme Commander]] [[Jace Malcom]] was unable to send any military assistance to aid the doomed world. The Imperial forces attacked, killing thousands and destroying Ruan's agricultural production capabilities.[^Annihilation-9]
 
 Karrid began selection of her next target, while Republic forced hurriedly arranged for a trap to be laid. Through the actions of Republic covert intelligence, Darth Karrid was lured into [[Battle of Duro (Galactic War)|attacking]] the Republic [[Shipyard - Legends|shipyards]] at the planet [[Duro - Legends|Duro]]. The ambush was a success. The Republic forces under Supreme Commander Malcom were able to engage and destroy the fleet commanded by [[Moff - Legends|Moff]] [[Nezzor]], which in turned allowed Agent Shan and Master Gnost-Dural to infiltrate the *Ascendant Spear* itself. The pair were able to defeat Karrid, and the Imperial superweapon was destroyed.[^Annihilation-9]
 
@@ -448,4 +448,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Galaktik_Sava%C5%9F)
 
 - Related categories:
-- Galactic War
+- [[Category - Galactic War|Galactic War]]

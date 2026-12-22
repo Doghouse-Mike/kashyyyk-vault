@@ -1,15 +1,26 @@
 ---
 title: "Category:Data storage mediums"
+aliases:
+  - "Category:Data storage mediums"
+source: "https://starwars.fandom.com/wiki/Category:Data_storage_mediums"
+revision: 12211506
+archived: 2026-12-21
+categories:
+  - "[[Category - Data storage and processing]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for different mediums used to store data in [[The galaxy - Legends|the galaxy]].
 
-# Data storage mediums
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%90%E1%83%AA%E1%83%94%E1%83%9B%E1%83%97%E1%83%90_%E1%83%A8%E1%83%94%E1%83%9C%E1%83%90%E1%83%AE%E1%83%95%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A8%E1%83%A3%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Veri_depolama_ara%C3%A7lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (121)
+## Pages in this category (126)
 
 - [[Audio disc]]
 - [[Audiochip]]
@@ -17,6 +28,11 @@ tags:
 - [[Biochip implant]]
 - [[Book chip]]
 - [[Cassette]]
+- [[Category - Databases|Category:Databases]]
+- [[Category - Datacards|Category:Datacards]]
+- [[Category - Holocrons|Category:Holocrons]]
+- [[Category - Memory crystals|Category:Memory crystals]]
+- [[Category - Stationery|Category:Stationery]]
 - [[Comm Datacore]]
 - [[Computer tape]]
 - [[Covenant identichip]]

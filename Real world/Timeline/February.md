@@ -3,8 +3,8 @@ title: "February"
 aliases:
   - "Feb"
 source: "https://starwars.fandom.com/wiki/February"
-revision: 15770234
-archived: 2026-12-02
+revision: 15900701
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -33,6 +33,7 @@ tags:
 - **Feb 4** – [[Richard Bonehill]] dies in 2015.
 - **[[February 5|Feb 5]]** – [[Marjorie Eaton]] is born in 1901.
 - **Feb 5** – [[Robin Sachs]] is born in 1951.
+- **Feb 5** – [[Tim Meadows]] is born in 1961.[^Tim-Meadows-1]
 - **Feb 5** – [[Stuart Freeborn]] dies in 2013.
 - **[[February 6|Feb 6]]** – [[D.C. Douglas]] is born in 1966.
 - **Feb 6** – [[David Hayter]] is born in 1969.
@@ -53,13 +54,13 @@ tags:
 - **Feb 8** – [[Sharon Duncan-Brewster]] is born in 1976.
 - **Feb 8** – [[Josh Keaton]] is born in 1979.
 - **Feb 8** – [[Liam McIntyre]] is born in 1982.
-- **[[February 9|Feb 9]]** – [[Mary Jo Duffy]] is born in 1954.
+- **[[February 9|Feb 9]]** – [[Mary Jo Duffy]] is born in 1954.[^Mary-Jo-Duffy-2]
 - **Feb 9** – [[Timothy Truman]] is born in 1956.
 - **Feb 9** – [[Dan Bloom]] is born in 1969.
 - **Feb 9** – [[Dylan Haggerty]] is born in 1969.
 - **Feb 9** – [[Phil Brown]] dies in 2006.
 - **Feb 9** – [[Alethea McGrath]] dies in 2016.
-- **[[February 10|Feb 10]]** – [[Laura Dern]] is born in 1967.
+- **[[February 10|Feb 10]]** – [[Laura Dern]] is born in 1967.[^Laura-Dern-3]
 - **Feb 10** – [[Steve Gerber]] dies in 2008.
 - **Feb 10** – [[Ravi Cabot-Conyers]] is born in 2011.
 - **Feb 10** – [[David Anthony Pizzuto]] dies in 2012.
@@ -99,13 +100,14 @@ tags:
 - **[[February 17|Feb 17]]** – [[Don Scardino]] is born in 1949.
 - **Feb 17** – [[Joseph Gordon-Levitt]] is born in 1981.
 - **Feb 17** – [[Ed Sheeran]] is born in 1991.
+- **Feb 17** – [[Jeremy Allen White]] is born in 1991.[^Jeremy-Allen-White-4]
 - **Feb 17** – [[Ray West (sound editor)|Ray West]] dies in 2016.
 - **[[February 18|Feb 18]]** – [[Pat Fraley]] is born in 1949.
 - **Feb 18** – [[Simon Emanuel]] is born in 1975.
 - **Feb 18** – [[Malcolm Tierney]] dies in 2014.
 - **[[February 19|Feb 19]]** – [[Donald F. Glut]] is born in 1944.
 - **Feb 19** – [[Jessica Tuck]] is born in 1963.
-- **Feb 19** – [[Benicio Del Toro]] is born in 1967.
+- **Feb 19** – [[Benicio del Toro]] is born in 1967.[^Benicio-del-Toro-5]
 - **Feb 19** – [[Brendan Hay]] is born in 1979.
 - **Feb 19** – [[Josh Trank]] is born in 1984.
 - **Feb 19** – [[Nigel D. Findley]] dies in 1995.
@@ -125,6 +127,7 @@ tags:
 - **[[February 23|Feb 23]]** – [[Jack Rader]] is born in 1921.
 - **Feb 23** – [[Brian Albert Thies]] is born in 1979.
 - **Feb 23** – [[Josh Gad]] is born in 1981.
+- **Feb 23** – [[Julian Khazzouh]] is born in 1986.[^Julian-Khazzouh-6]
 - **[[February 24|Feb 24]]** – [[Steven Melching]] is born in 1968.
 - **[[February 25|Feb 25]]** – Malcolm Tierney is born in 1938.
 - **Feb 25** – [[Roger Christian]] is born in 1944.
@@ -230,7 +233,7 @@ tags:
 - **[[February 10|Feb 10]]** – [[Crimson Empire II - Council of Blood 4|*Crimson Empire II: Council of Blood* 4]] in 1999.
 - **Feb 10** – *[[Lost Tribe of the Sith - Paragon|Lost Tribe of the Sith: Paragon]]* in 2010.
 - **Feb 10** – *[[Star Wars - Legacy Volume 8 - Tatooine|Star Wars: Legacy Volume 8: Tatooine]]* in 2012.
-- **Feb 10** – *[[Star Wars - Book of Sith|Book of Sith: Secrets from the Dark Side]]* in 2012.
+- **Feb 10** – *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]* in 2012.
 - **Feb 10** – *[[A New Hope Read-Along Storybook and CD]]* in 2015.
 - **Feb 10** – [[Darth Vader (2015) 16|*Darth Vader* (2015) 16]] in 2016.
 - **[[February 11|Feb 11]]** – [[Shadows of the Empire - Evolution 1|*Shadows of the Empire: Evolution* 1]] in 1998.
@@ -412,7 +415,14 @@ tags:
 - **Feb 4** – An impersonator dressed as [[Chewbacca - Legends|Chewbacca]] arrested in front of [Grauman's Chinese Theater](https://en.wikipedia.org/wiki/Grauman%27s_Chinese_Theater) in [Hollywood](https://en.wikipedia.org/wiki/Hollywood,_Los_Angeles,_California), [California](https://en.wikipedia.org/wiki/California) for head-butting a tour guide operator in 2007.
 - **Feb 17** – A 5-year-old [Utah](https://en.wikipedia.org/wiki/Utah) boy with [congestive heart failure](https://en.wikipedia.org/wiki/congestive_heart_failure) was given a *[[Star Wars]]* party by the [Make-A-Wish Foundation](https://en.wikipedia.org/wiki/Make-A-Wish_Foundation) in 2006.
 
----
+## Notes and references
+
+[^Tim-Meadows-1]: [Celebrity birthdays for the week of Jan. 30-Feb. 5](https://apnews.com/article/entertainment-arts-and-entertainment-celebrity-christian-bale-music-595da2b9f12a2851c9506688fe1dd89a) on [The Associated Press](https://en.wikipedia.org/wiki/Associated_Press) ([[January 24]], [[2022]]) ([backup link](https://web.archive.org/web/20260208112111/https://apnews.com/article/entertainment-arts-and-entertainment-celebrity-christian-bale-music-595da2b9f12a2851c9506688fe1dd89a))
+[^Mary-Jo-Duffy-2]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^Laura-Dern-3]: [Laura Dern](https://www.britannica.com/biography/Laura-Dern) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20261120061054/https://www.britannica.com/biography/Laura-Dern))
+[^Jeremy-Allen-White-4]: [Jeremy Allen White](https://www.britannica.com/biography/Jeremy-Allen-White) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260326201518/https://www.britannica.com/biography/Jeremy-Allen-White))
+[^Benicio-del-Toro-5]: [This is My Life: Benicio Del Toro – Memories of a bittersweet childhood](https://www.beniciodeltoro.ca/Biography.htm) by Gabriel de Lerma on The *[Miami Herald](https://en.wikipedia.org/wiki/Miami_Herald)* ([[October 10]], [[1997]]) ([backup link](https://web.archive.org/web/20070928075327/https://www.beniciodeltoro.ca/Biography.htm))
+[^Julian-Khazzouh-6]: [Sydney Kings: Julian Khazzouh](https://web.archive.org/web/20101002064806/http://www.nbl.com.au/teams/kings-shortcut/team/roster/julian-khazzouh) on NBL.com.au ([original page](http://www.nbl.com.au/teams/kings-shortcut/team/roster/julian-khazzouh) now obsolete)
 
 In other languages
 

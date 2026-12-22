@@ -1,11 +1,17 @@
 ---
 title: "Category:Urubaians"
+aliases:
+  - "Category:Urubaians"
+source: "https://starwars.fandom.com/wiki/Category:Urubaians"
+revision: 15400491
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Urubaians
+This category is for [[Urubaian|Urubaians]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

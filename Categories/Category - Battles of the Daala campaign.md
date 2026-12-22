@@ -1,11 +1,21 @@
 ---
 title: "Category:Battles of the Daala campaign"
+aliases:
+  - "Category:Battles of the Daala campaign"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Daala_campaign"
+revision: 11972004
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[Daala campaign]].
 
-# Battles of the Daala campaign
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Batallas_de_la_campa%C3%B1a_de_Daala)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

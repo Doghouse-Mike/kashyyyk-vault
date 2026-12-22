@@ -1,11 +1,17 @@
 ---
 title: "Category:Graal articles"
+aliases:
+  - "Category:Graal articles"
+source: "https://starwars.fandom.com/wiki/Category:Graal_articles"
+revision: 13970782
+archived: 2026-12-21
+categories:
+  - "[[Category - Graal]]"
+  - "[[Category - Unlicensed roleplaying magazine articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Graal articles
+This category is for articles published in [[Graal (magazine)|*Graal*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

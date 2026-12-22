@@ -1,11 +1,22 @@
 ---
 title: "Category:R-series models"
+aliases:
+  - "Category:R-series models"
+source: "https://starwars.fandom.com/wiki/Category:R-series_models"
+revision: 10995929
+archived: 2026-12-22
+categories:
+  - "[[Category - Astromech droid models]]"
+  - "[[Category - Industrial Automaton products]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Models from the [[R-series - Legends|R-series]]
 
-# R-series models
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98%E1%83%90_R-%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -27,11 +38,11 @@ tags:
 - [[R3-D]]
 - [[R3-series astromech droid]]
 - [[R3-series astromech droid - Legends|R3-series astromech droid/Legends]]
-- [[R4 astromech droid]]
-- [[R4 astromech droid - Legends|R4 astromech droid/Legends]]
 - [[R4 courier droid]]
 - [[R4-P Astromech]]
 - [[R4-P astromech droid]]
+- [[R4-series astromech droid]]
+- [[R4-series astromech droid - Legends|R4-series astromech droid/Legends]]
 - [[R5 series astromech droid]]
 - [[R5-series astromech droid]]
 - [[R6 astromech droid]]

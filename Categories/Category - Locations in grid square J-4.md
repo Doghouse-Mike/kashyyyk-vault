@@ -1,11 +1,21 @@
 ---
 title: "Category:Locations in grid square J-4"
+aliases:
+  - "Category:Locations in grid square J-4"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_J-4"
+revision: 13641744
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for astronomical locations or objects located in [[Standard Galactic Grid|grid]] square J-4.
 
-# Locations in grid square J-4
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Izgara_karesi_J-4_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

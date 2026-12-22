@@ -1,11 +1,18 @@
 ---
 title: "Category:Fragmentation missiles"
+aliases:
+  - "Category:Fragmentation missiles"
+source: "https://starwars.fandom.com/wiki/Category:Fragmentation_missiles"
+revision: 15632436
+archived: 2026-12-21
+categories:
+  - "[[Category - Fragmentation demolitions]]"
+  - "[[Category - Missiles]]"
+kind: "Weapons"
+weapon_class: "Explosives"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fragmentation missiles
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

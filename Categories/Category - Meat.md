@@ -1,15 +1,24 @@
 ---
 title: "Category:Meat"
+aliases:
+  - "Category:Meat"
+  - "Meat"
+source: "https://starwars.fandom.com/wiki/Category:Meat"
+revision: 11968036
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by ingredient]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Meat
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%9D%E1%83%A0%E1%83%AA%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (181)
+## Pages in this category (189)
 
 - [[Arch grub - Legends|Arch grub/Legends]]
 - [[Aromatic Loralora Wing]]
@@ -40,6 +49,14 @@ tags:
 - [[Burger]]
 - [[Burger - Legends|Burger/Legends]]
 - [[Canron]]
+- [[Category - Bacon|Category:Bacon]]
+- [[Category - Burgers|Category:Burgers]]
+- [[Category - Jerky|Category:Jerky]]
+- [[Category - Kebabs|Category:Kebabs]]
+- [[Category - Nerf foodstuff|Category:Nerf foodstuff]]
+- [[Category - Ribs|Category:Ribs]]
+- [[Category - Sausages|Category:Sausages]]
+- [[Category - Steaks|Category:Steaks]]
 - [[Chandrilan squall tendermeat]]
 - [[Char Siu Chicken Tip-Yip Drumsticks]]
 - [[Chedd-Cheesy Beef Spiral Dumpling]]

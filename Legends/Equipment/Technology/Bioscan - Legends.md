@@ -8,8 +8,8 @@ aliases:
   - "Biosensor"
   - "Handheld bioscanner"
 source: "https://starwars.fandom.com/wiki/Bioscan/Legends"
-revision: 15758861
-archived: 2026-12-02
+revision: 15901150
+archived: 2026-12-21
 categories:
   - "[[Category - Emplacement sensors]]"
   - "[[Category - Legends articles]]"
@@ -63,6 +63,7 @@ On the [[Swokes Swokes - Legends|Swokes Swokes]] homeworld of [[Makem Te - Legen
 - *[[Gundark's Fantastic Technology - Personal Gear|Gundark's Fantastic Technology: Personal Gear]]*
 - *[[The Essential Guide to Weapons and Technology]]*
 - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct) (as biosensor)
 - [Makem Te: *Geonosis and the Outer Rim Worlds* Excerpt 2](https://web.archive.org/web/20040402082047/http://www.wizards.com/default.asp?x=starwars/article/sw20040205geonosis) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20040205geonosis) is defunct)
 - *[[Geonosis and the Outer Rim Worlds]]*
 - *[[The New Essential Guide to Weapons and Technology]]*

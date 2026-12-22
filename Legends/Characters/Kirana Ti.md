@@ -4,8 +4,8 @@ aliases:
   - "Kirana"
   - "Kirani Ti"
 source: "https://starwars.fandom.com/wiki/Kirana_Ti"
-revision: 15802546
-archived: 2026-12-02
+revision: 15892138
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Galactic Alliance individuals]]"
@@ -241,6 +241,7 @@ Kirana Ti was referenced as one of the earliest Witches of Dathomir in *[[Everyt
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the New Jedi Order]]" — [[Star Wars Insider 57|*Star Wars Insider* 57]]
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
 - *[[The New Essential Chronology]]*
 - *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)

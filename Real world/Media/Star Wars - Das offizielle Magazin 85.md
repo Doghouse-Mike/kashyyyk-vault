@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 85"
 aliases:
   - "Star Wars - The Official Magazine 85"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_85"
-revision: 14833394
-archived: 2026-12-03
+revision: 15900017
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Star Wars - Das offizielle Magazin issues]]"
@@ -80,3 +80,7 @@ Newsstand cover
    [Star Wars - Das offizielle Magazin 85](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-85-ydoswm00117) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230324070626/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-85-ydoswm00117))
 
 \
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_85)

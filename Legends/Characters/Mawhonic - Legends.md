@@ -3,8 +3,8 @@ title: "Mawhonic/Legends"
 aliases:
   - "Mawhonic/Legends"
 source: "https://starwars.fandom.com/wiki/Mawhonic/Legends"
-revision: 15884003
-archived: 2026-12-02
+revision: 15894360
+archived: 2026-12-21
 categories:
   - "[[Category - Gran]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -43,7 +43,7 @@ tags:
 > ―Mawhonic taunts a rival
 >
 
-**Mawhonic** (pronounced /[mɑ'hɑnɪk](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Gender - Legends|male]] [[Gran - Legends|Gran]] who hailed from the [[Planet - Legends|planet]] of [[Hok - Legends|Hok]]. By the [[Standard year - Legends|year]] [[32 BBY - Legends|32 BBY]], Mawhonic was an accomplished [[Podracer - Legends|Podracer]] [[Podracer (profession) - Legends|pilot]], with fame on worlds such as [[Ando Prime - Legends|Ando Prime]], [[Malastare - Legends|Malastare]], and [[Ryloth - Legends|Ryloth]]. Using a [[Color - Legends|green]] [[Galactic Power Engineering - Legends|Galactic Power Engineering]] [[GPE-3130 Podracer - Legends|GPE-3130]] Podracer, Mawhonic soared through the sport with several record times. In addition to racing, Mawhonic also struck out a living selling Podracer parts. Mawhonic participated in the [[Boonta Eve Classic - Legends|Boonta Eve Classic]] [[Boonta Eve Classic (32 BBY) - Legends|of 32 BBY]], which was based out of the [[Desert - Legends|desert]] planet of [[Tatooine - Legends|Tatooine]]. The Gran started on the front row, and during the first lap, Mawhonic's 3130 was destroyed by the [[Dug - Legends|Dug]] [[Sebulba - Legends|Sebulba]].
+**Mawhonic** was a [[Gender - Legends|male]] [[Gran - Legends|Gran]] who hailed from the [[Planet - Legends|planet]] of [[Hok - Legends|Hok]]. By the [[Standard year - Legends|year]] [[32 BBY - Legends|32 BBY]], Mawhonic was an accomplished [[Podracer - Legends|Podracer]] [[Podracer (profession) - Legends|pilot]], with fame on worlds such as [[Ando Prime - Legends|Ando Prime]], [[Malastare - Legends|Malastare]], and [[Ryloth - Legends|Ryloth]]. Using a [[Color - Legends|green]] [[Galactic Power Engineering - Legends|Galactic Power Engineering]] [[GPE-3130 Podracer - Legends|GPE-3130]] Podracer, Mawhonic soared through the sport with several record times. In addition to racing, Mawhonic also struck out a living selling Podracer parts. Mawhonic participated in the [[Boonta Eve Classic - Legends|Boonta Eve Classic]] [[Boonta Eve Classic (32 BBY) - Legends|of 32 BBY]], which was based out of the [[Desert - Legends|desert]] planet of [[Tatooine - Legends|Tatooine]]. The Gran started on the front row, and during the first lap, Mawhonic's 3130 was destroyed by the [[Dug - Legends|Dug]] [[Sebulba - Legends|Sebulba]].
 
 Despite the perceived severity of the crash, Mawhonic survived and later took part in the [[Vinta Harvest Classic - Legends|Vinta Harvest Classic]] race on Malastare. Although he was the local crowd favorite, Mawhonic lost another race to Sebulba. Furious about Sebulba's attempt to kill him in the Boonta, Mawhonic posted bounties on several of Sebulba's relatives, accepting them either [[Death - Legends|dead]] or alive. Several years later, Mawhonic, still [[Pilot - Legends|piloting]] a GPE Podracer, joined the [[24 BBY - Legends|24 BBY]] racing season. Mawhonic held two speed records, and also displayed his aggressive side when he made it onto competitor knockout charts. Mawhonic's career extended into the year [[22 BBY - Legends|22 BBY]], where the Podracing courses extended into worlds such as [[Felucia - Legends|Felucia]] and [[Coruscant - Legends|Coruscant]].
 

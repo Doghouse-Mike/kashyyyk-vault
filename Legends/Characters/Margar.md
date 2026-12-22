@@ -1,14 +1,14 @@
 ---
 title: "Margar"
 source: "https://starwars.fandom.com/wiki/Margar"
-revision: 14404346
-archived: 2026-12-02
+revision: 15893337
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Business owners and executives]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Merchants]]"
+  - "[[Category - Quara]]"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -20,7 +20,7 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Quara - Legends\|Quara]] [[Aqualish - Legends\|Aqualish]] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Quara - Legends\|Quara]]) |
 > | Gender | [[Gender - Legends\|Male]] |
 > | Hair color | [[Color - Legends\|Brown]] |
 > | Eye color | Black |
@@ -31,7 +31,7 @@ tags:
 > ―[[Meetra Surik]] and Margar
 >
 
-**Margar** was an [[Aqualish - Legends|Aqualish]] illegal arms dealer in [[Iziz - Legends|Iziz]] starport on [[Onderon - Legends|Onderon]] whom [[Meetra Surik]] met, while searching for [[Kavar]].
+**Margar** was a [[Quara - Legends|Quara]] [[Aqualish - Legends|Aqualish]] illegal arms dealer in [[Iziz - Legends|Iziz]] starport on [[Onderon - Legends|Onderon]] whom [[Meetra Surik]] met, while searching for [[Kavar]].
 
 ## Appearances
 

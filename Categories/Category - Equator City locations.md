@@ -1,11 +1,17 @@
 ---
 title: "Category:Equator City locations"
+aliases:
+  - "Category:Equator City locations"
+source: "https://starwars.fandom.com/wiki/Category:Equator_City_locations"
+revision: 15680626
+archived: 2026-12-21
+categories:
+  - "[[Category - Rodia locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Equator City locations
+Locations in [[Equator City - Legends|Equator City]] on [[Rodia - Legends|Rodia]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:YZ-775 medium transports"
+aliases:
+  - "Category:YZ-775 medium transports"
+source: "https://starwars.fandom.com/wiki/Category:YZ-775_medium_transports"
+revision: 14090288
+archived: 2026-12-22
+categories:
+  - "[[Category - YZ-series freighters]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# YZ-775 medium transports
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

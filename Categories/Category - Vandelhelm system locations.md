@@ -1,11 +1,18 @@
 ---
 title: "Category:Vandelhelm system locations"
+aliases:
+  - "Category:Vandelhelm system locations"
+source: "https://starwars.fandom.com/wiki/Category:Vandelhelm_system_locations"
+revision: 15116506
+archived: 2026-12-22
+categories:
+  - "[[Category - Epsi Collective locations]]"
+  - "[[Category - Locations along the Rimma Trade Route]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vandelhelm system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,9 +1,10 @@
 ---
 title: "Targeting beacon"
 source: "https://starwars.fandom.com/wiki/Targeting_beacon"
-revision: 14998378
-archived: 2026-12-03
+revision: 15895991
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Targeting systems]]"
 affiliation:

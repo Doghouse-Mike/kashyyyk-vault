@@ -1,8 +1,8 @@
 ---
 title: "Shadow AT-AT"
 source: "https://starwars.fandom.com/wiki/Shadow_AT-AT"
-revision: 15689672
-archived: 2026-12-03
+revision: 15901997
+archived: 2026-12-21
 categories:
   - "[[Category - AT-series models]]"
   - "[[Category - Kuat Drive Yards products]]"

@@ -7,8 +7,8 @@ aliases:
   - "Didi's Cafe"
   - "Didi's Café"
 source: "https://starwars.fandom.com/wiki/Dex's_Diner/Legends"
-revision: 15830220
-archived: 2026-12-02
+revision: 15890469
+archived: 2026-12-21
 categories:
   - "[[Category - CoCo Town locations]]"
   - "[[Category - Coruscant dining establishments]]"
@@ -189,8 +189,7 @@ Dex's Diner advertisement in [[HoloNet News - Legends|HoloNet News]]
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Dexter Jettster](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE_Cards) (★)) (Indirect mention only)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Dexter Jettster](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★))
 
-
-   [Dex's Diner](https://web.archive.org/web/20131113020018/http://starwars.com/explore/encyclopedia/locations/dexsdiner) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dexsdiner) is defunct)
+- [Dex's Diner](https://web.archive.org/web/20131113020018/http://starwars.com/explore/encyclopedia/locations/dexsdiner) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dexsdiner) is defunct)
 
 ## Notes and references
 
@@ -211,5 +210,5 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Dex%27s_Diner)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Dex%27s_Diner)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%87%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%E3%83%BB%E3%83%80%E3%82%A4%E3%83%8A%E3%83%BC)
-- [polski](https://www.ossus.pl/biblioteka/Jad%C5%82odajnia_Dexa)
+- [polski](https://www.ossus.pl/biblioteka/Jad%C5%82odajnia_Dexa/Legendy)
 - [português](https://starwars.fandom.com/pt/wiki/Lanchonete_do_Dex)

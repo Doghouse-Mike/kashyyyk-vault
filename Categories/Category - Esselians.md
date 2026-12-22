@@ -1,11 +1,17 @@
 ---
 title: "Category:Esselians"
+aliases:
+  - "Category:Esselians"
+source: "https://starwars.fandom.com/wiki/Category:Esselians"
+revision: 9195298
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Esselians
+Individuals from [[Esseles - Legends|Esseles]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

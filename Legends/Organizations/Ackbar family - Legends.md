@@ -3,8 +3,8 @@ title: "Ackbar family/Legends"
 aliases:
   - "Ackbar family/Legends"
 source: "https://starwars.fandom.com/wiki/Ackbar_family/Legends"
-revision: 15757376
-archived: 2026-12-02
+revision: 15887557
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mon Calamari families]]"
@@ -24,15 +24,15 @@ tags:
 > |---|---|
 > | **Familial information** | |
 > | Species | [[Mon Calamari - Legends\|Mon Calamari]][^X-Wing-Wraith-Squadron-1] |
-> | Place(s) of origin | [[Dac - Legends\|Dac]][^TCSWE-2] |
+> | Place(s) of origin | [[Dac - Legends\|Dac]][^Dark-Apprentice-2] |
 > | **Chronological and political information** | |
-> | Affiliation | • [[New Republic - Legends\|New Republic]][^X-Wing-Wraith-Squadron-1]<br>• [[New Jedi Order]][^Dark-Apprentice-3] |
+> | Affiliation | • [[New Republic - Legends\|New Republic]][^X-Wing-Wraith-Squadron-1]<br>• [[New Jedi Order]][^Dark-Apprentice-2] |
 
-The **Ackbar family** was a [[Mon Calamari - Legends|Mon Calamari]] family originating from the [[Planet - Legends|planet]] [[Dac - Legends|Dac]].[^TCSWE-2] The first known member of the family is [[Gial Ackbar - Legends|Gial Ackbar]][^Water-War-4]. The family had members who were part of the [[New Jedi Order]][^Dark-Apprentice-3] and the [[New Republic - Legends|New Republic]].[^X-Wing-Wraith-Squadron-1] The family's known members include:
+The **Ackbar family** was a [[Mon Calamari - Legends|Mon Calamari]] family originating from the [[Planet - Legends|planet]] [[Dac - Legends|Dac]].[^Dark-Apprentice-2] The first known member of the family is [[Gial Ackbar - Legends|Gial Ackbar]].[^Water-War-3] The family had members who were part of the [[New Jedi Order]][^Dark-Apprentice-2] and the [[New Republic - Legends|New Republic]].[^X-Wing-Wraith-Squadron-1] The family's known members include:
 
-- [[Gial Ackbar - Legends|Gial Ackbar]], [[Supreme Commander (Alliance) - Legends|Supreme Commander]] of the [[New Republic Defense Fleet - Legends|New Republic Defense Fleet]][^Essential-Atlas-5]
+- [[Gial Ackbar - Legends|Gial Ackbar]], [[Supreme Commander (Alliance) - Legends|Supreme Commander]] of the [[New Republic Defense Fleet - Legends|New Republic Defense Fleet]][^Heir-4]
 - [[Jesmin Ackbar]], niece of Ackbar and cousin of Cilghal, [[Pilot - Legends|pilot]] in the NRDF[^X-Wing-Wraith-Squadron-1]
-- [[Cilghal]], niece of Ackbar and cousin of Jesmin, [[Jedi Master - Legends|Jedi Master]] and [[Senator - Legends|Senator]] in the [[New Republic Senate - Legends|New Republic Senate]][^Power-of-the-Jedi-Sourcebook-6]
+- [[Cilghal]], niece of Ackbar and cousin of Jesmin, [[Jedi Master - Legends|Jedi Master]] and [[Senator - Legends|Senator]] in the [[New Republic Senate - Legends|New Republic Senate]][^Power-of-the-Jedi-Sourcebook-5]
 
 ## Family tree
 
@@ -79,11 +79,10 @@ The **Ackbar family** was a [[Mon Calamari - Legends|Mon Calamari]] family origi
 ## Notes and references
 
 [^X-Wing-Wraith-Squadron-1]: *[[X-Wing - Wraith Squadron|X-Wing: Wraith Squadron]]*
-[^TCSWE-2]: *[[The Complete Star Wars Encyclopedia]]*
-[^Dark-Apprentice-3]: [[Dark Apprentice (novel)|*Dark Apprentice*]]
-[^Water-War-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
-[^Essential-Atlas-5]: *[[The Essential Atlas]]*
-[^Power-of-the-Jedi-Sourcebook-6]: *[[Power of the Jedi Sourcebook]]*
+[^Dark-Apprentice-2]: [[Dark Apprentice (novel)|*Dark Apprentice*]]
+[^Water-War-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
+[^Heir-4]: *[[Heir to the Empire]]*
+[^Power-of-the-Jedi-Sourcebook-5]: *[[Power of the Jedi Sourcebook]]*
 
 In other languages
 

@@ -1,8 +1,8 @@
 ---
 title: "Unidentified clone paratrooper"
 source: "https://starwars.fandom.com/wiki/Unidentified_clone_paratrooper"
-revision: 14633213
-archived: 2026-12-03
+revision: 15898543
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone troopers]]"
@@ -40,7 +40,7 @@ A **clone trooper** served in the [[Grand Army of the Republic]] during the [[Cl
 
 ## Behind the scenes
 
-The clone trooper first appeared in the [[2005]] film [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]. He was voiced by actor [[Temuera Morrison]].[^Episode-III-2]
+The clone trooper first appeared in the [[2005]] film [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]. He was portrayed with computer-generated imagery and voiced by actor [[Temuera Morrison]].[^Episode-III-2]
 
 ## Appearances
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Caliphs"
+aliases:
+  - "Category:Caliphs"
+source: "https://starwars.fandom.com/wiki/Category:Caliphs"
+revision: 9537349
+archived: 2026-12-21
+categories:
+  - "[[Category - Royalty]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Caliphs
+[[Caliph|Caliphs]] of [[Makem Te - Legends|Makem Te]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

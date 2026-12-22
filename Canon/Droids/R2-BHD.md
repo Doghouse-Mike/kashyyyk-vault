@@ -3,8 +3,8 @@ title: "R2-BHD"
 aliases:
   - "Tooby"
 source: "https://starwars.fandom.com/wiki/R2-BHD"
-revision: 15716862
-archived: 2026-12-02
+revision: 15888343
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids of the Alliance to Restore the Republic]]"

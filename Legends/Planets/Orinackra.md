@@ -1,8 +1,8 @@
 ---
 title: "Orinackra"
 source: "https://starwars.fandom.com/wiki/Orinackra"
-revision: 15785086
-archived: 2026-12-02
+revision: 15890053
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire planets]]"
   - "[[Category - Legends articles]]"
@@ -86,7 +86,7 @@ Orinackra first appeared in the [[Star Wars video games|video game]] *[[Star War
 - *[[The New Essential Guide to Characters]]*
 - *[[The New Essential Chronology]]*
 - *[[The Complete Star Wars Encyclopedia]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]]
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Welcome On Board|Welcome On Board: General Crix Madine]]
 - *[[The Essential Atlas]]*
 - [[The Written Word]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/source/writtenword/index.html?page=1)) (content obsolete and backup link not available)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

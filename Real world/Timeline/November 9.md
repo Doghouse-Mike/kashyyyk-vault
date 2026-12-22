@@ -3,8 +3,8 @@ title: "November 9"
 aliases:
   - "Nov 9"
 source: "https://starwars.fandom.com/wiki/November_9"
-revision: 15750398
-archived: 2026-12-02
+revision: 15887166
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -19,7 +19,7 @@ tags:
 - 1985 – "[[Wicket's Wagon]]" of [[Ewoks (television series)|*Ewoks*]] airs on ABC.
 - 1985 – [[Return of the Jedi Weekly 125|*Return of the Jedi Weekly* 125]] published.
 - [[1989]] – [[Billy Howle]] is born.
-- [[2003]] – [[Art Carney]] dies.
+- [[2003]] – [[Art Carney]] dies.[^Art-Carney-1]
 - [[2005]] – [[Republic 79|*Republic* 79]] published.
 - 2005 – [[Empire 37|*Empire* 37]] published.
 - [[2016]] – [[Poe Dameron 8|*Poe Dameron* 8]] published.
@@ -28,12 +28,16 @@ tags:
 - 2021 – *[[Star Wars Insider - The Fiction Collection Volume 2|Star Wars Insider: The Fiction Collection Volume 2]]* published.
 - 2021 – *[[Star Wars Legends - Boba Fett – Blood Ties|Star Wars Legends: Boba Fett – Blood Ties]]* published.
 - 2021 – *[[Star Wars - The Life Day Cookbook|Star Wars: The Life Day Cookbook]]* published.
-- 2021 – *[[Star Wars - The Tiny Book of Grogu|Star Wars: The Mandalorian: The Tiny Book of Grogu]]* published.
+- 2021 – *[[Star Wars - The Tiny Book of Grogu|Star Wars: The Tiny Book of Grogu]]* published.
 - [[2022]] – [[The High Republic (2022) 2|*The High Republic* (2022) 2]] published.
 - 2022 – "[[One Way Out]]" of *[[Star Wars - Andor|Star Wars: Andor]]* released.
 - 2022 – [[Carlos Pacheco]] dies.
 - [[2023]] – "[[An Adventure with Yoda - The Talon Takeover|An Adventure with Yoda / The Talon Takeover]]" aired on [[Disney Junior]].
 - 2023 – *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* published in the UK.
+
+## Notes and references
+
+[^Art-Carney-1]: [Art Carney Dies](https://www.televisionacademy.com/features/news/art-carney-dies) on [Television Academy](https://en.wikipedia.org/wiki/Academy_of_Television_Arts_%26_Sciences) ([[November 11]], [[2003]]) ([backup link](https://web.archive.org/web/20260306031634/https://www.televisionacademy.com/features/news/art-carney-dies))
 
 ## External links
 

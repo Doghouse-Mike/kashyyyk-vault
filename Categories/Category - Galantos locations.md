@@ -1,11 +1,22 @@
 ---
 title: "Category:Galantos locations"
+aliases:
+  - "Category:Galantos locations"
+source: "https://starwars.fandom.com/wiki/Category:Galantos_locations"
+revision: 14927848
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Utos system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Galantos]].
 
-# Galantos locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Galantos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

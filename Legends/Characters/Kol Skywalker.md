@@ -3,8 +3,8 @@ title: "Kol Skywalker"
 aliases:
   - "Master Kol"
 source: "https://starwars.fandom.com/wiki/Kol_Skywalker"
-revision: 15802601
-archived: 2026-12-02
+revision: 15888776
+archived: 2026-12-21
 categories:
   - "[[Category - Combat instructors and training officers]]"
   - "[[Category - Force ghosts]]"
@@ -120,7 +120,7 @@ The forces of [[Darth Krayt]], [[Dark Lord of the Sith - Legends|Dark Lord of th
 
 Kol Skywalker's last stand
 
-As Cade departed for the shuttle, Nihl approached at the head of a column of Sith warriors. Skywalker and Sazen engaged them, but Sazen quickly received grievous injuries. Skywalker drove Nihl back and stood over his former student's body, summoning Sazen's lightsaber and warning the Sith back. He stood alone against an army of Sith but successfully held them back despite being surrounded; however, upon seeing Sazen fall, Cade once more left the shuttle and went to his father's aid. Skywalker admonished his son for placing his emotions above his duties, and commanded him to take Sazen, not yet dead, from the field and evacuate. Tearfully, Cade complied. Skywalker continued battling, holding back the Sith and standing upon a heap of the dead. Nihl, however, was able to strike Skywalker with [[Force lightning - Legends|Force lightning]], killing him as Cade watched from inside the shuttle. Skywalker sent a final message through the Force to Vao, ordering him to launch the shuttle.[^Broken-1]
+As Cade departed for the shuttle, Nihl approached at the head of a column of Sith warriors. Skywalker and Sazen engaged them, but Sazen quickly received grievous injuries. Skywalker drove Nihl back and stood over his former student's body, summoning Sazen's lightsaber and warning the Sith back. He stood alone against an army of Sith but successfully held them back despite being surrounded; however, upon seeing Sazen fall, Cade once more left the shuttle and went to his father's aid. Skywalker admonished his son for placing his emotions above his duties, and commanded him to take Sazen, not yet dead, from the field and evacuate. Tearfully, Cade complied. Skywalker continued battling, holding back the Sith and standing upon a heap of the dead, even reflecting a blast of blue fire back onto the Sith who had unleashed it. Nihl, however, was able to strike Skywalker with [[Force lightning - Legends|Force lightning]], killing him as Cade watched from inside the shuttle. Skywalker sent a final message through the Force to Vao, ordering him to launch the shuttle.[^Broken-1]
 
 ### Beyond death
 
@@ -179,9 +179,9 @@ Kol had a significant talent for tactics, leading him to teach the discipline to
 
 Skywalker in combat alongside his son Cade
 
-Kol was a talented Jedi, demonstrating skill with and understanding in the Force that made him a standout among the Jedi.[^Loyalties-4] He was skilled in battle, having an aptitude for tactics as well as personal combat; Nei Rin considered him the Jedi's greatest warrior.[^Broken-1][^Legacy-0-2][^Ghosts-9] Kol was skilled enough in the use of the lightsaber to train Shado Vao to an extremely high degree of competency and would use the two-lightsaber [[Jar'Kai - Legends|Jar'Kai]] style with proficiency when confronted by multiple foes.[^Broken-1][^Legacy-0-2] In the [[Massacre at Ossus]], he killed at least seven Sith and numerous stormtroopers, holding off even more, before being overcome and dying on a pile of those he had slain. In his final battle, Kol demonstrated skill in [[Telekinesis - Legends|telekinesis]] but found himself unable to stop Darth Nihl's Force lightning while defending from the lightning of another Sith and striking down a third.[^Broken-1]
+Kol was a talented Jedi, demonstrating skill with and understanding in the Force that made him a standout among the Jedi.[^Loyalties-4] He was skilled in battle, having an aptitude for tactics as well as personal combat; Nei Rin considered him the Jedi's greatest warrior.[^Broken-1][^Legacy-0-2][^Ghosts-9] Kol was skilled enough in the use of the lightsaber to train Shado Vao to an extremely high degree of competency and would use the two-lightsaber [[Jar'Kai - Legends|Jar'Kai]] style with proficiency when confronted by multiple foes, at one point frying a Sith by slashing the darksider's conjured lightning back at them.[^Broken-1][^Legacy-0-2] In the [[Massacre at Ossus]], he killed at least seven Sith and numerous stormtroopers, holding off even more, before being overcome and dying on a pile of those he had slain. In his final battle, Kol demonstrated skill in [[Telekinesis - Legends|telekinesis]] but found himself unable to stop Darth Nihl's Force lightning while defending from the lightning of another Sith and striking down a third.[^Broken-1]
 
-Though his body lingered after death, it disappeared while being cremated. Kol indeed became one with the Force while retaining his identity.[^Ghosts-9] Afterward, he was able to appear as a Force ghost, and in this state taught his son to use the [[Shatterpoint - Legends|Shatterpoint]] technique.[^Claws-of-the-Dragon-8]
+Though his body lingered after death, it disappeared while being cremated. Kol indeed became one with the Force while retaining his identity.[^Ghosts-9] Afterward, he was able to appear as a [[Force ghost - Legends|Force ghost]], and in this state taught his son to use the [[Shatterpoint - Legends|Shatterpoint]] technique.[^Claws-of-the-Dragon-8] He also appeared to his son again, helping him let go of the hatred Cade felt towards Kol's wife and heal her from a mortal wound.[^Legacy-War-3-16]
 
 ## Equipment
 
@@ -189,7 +189,7 @@ Though his body lingered after death, it disappeared while being cremated. Kol i
 
 Kol Skywalker's lightsaber
 
-[[Kol Skywalker's lightsaber|Kol's lightsaber]] consists of a very simple-looking hilt that resembles to [[Anakin Skywalker's second lightsaber - Legends|Anakin Skywalker's second lightsaber]], with a similar beveled blade emitter and possesses a similar handgrip at the bottom near the pommel. The other thing is that the pommel possesses a ring, capable of placing the weapon on a belt when not in use. Initially, the lightsaber's blade was blue, however after the crystal inside was badly burned prior, a Yuuzhan Vong lambent crystal was placed inside, changing the blade to green.[^Ghosts-9]
+[[Kol Skywalker's lightsaber|Kol's lightsaber]] consisted of a very simple-looking hilt that resembles to [[Anakin Skywalker's second lightsaber - Legends|Anakin Skywalker's second lightsaber]], with a similar beveled blade emitter and possesses a similar handgrip at the bottom near the pommel. The other thing is that the pommel possesses a ring, capable of placing the weapon on a belt when not in use. Initially, the lightsaber's blade was blue, however after the crystal inside was badly burned prior, a Yuuzhan Vong lambent crystal was placed inside, changing the blade to green.[^Ghosts-9]
 
 ## Behind the scenes
 

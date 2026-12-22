@@ -3,8 +3,8 @@ title: "Tanner Cadaman/Legends"
 aliases:
   - "Tanner Cadaman/Legends"
 source: "https://starwars.fandom.com/wiki/Tanner_Cadaman/Legends"
-revision: 15880895
-archived: 2026-12-03
+revision: 15896458
+archived: 2026-12-21
 categories:
   - "[[Category - Delegation of 2000]]"
   - "[[Category - Galactic Empire senators]]"
@@ -66,7 +66,7 @@ At Senator Amidala's [[Funeral - Legends|funeral]], Cadaman wore a black and mar
 
 ## Behind the scenes
 
-Tanner Cadaman appeared in the final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROTS-7] which released on [[May 19]], [[2005]].[^Year-by-Year-8] The funeral scene that featured the character was filmed at [[Fox Studios, Sydney]] on [[September 16]], [[2003]].[^MakingOf-11] The name "Tanner Cadaman" was first used in the article "[[Republic HoloNet News Special Inaugural Edition 16 - 5 - 241|Republic HoloNet News Special Inaugural Edition 16:5:241]]," which was written by [[Pablo Hidalgo]] and [[Daniel Wallace]] and published in the [[Star Wars Insider 84|84th edition]] of *[[Star Wars Insider]]*[^Insider84-12] on [[September 26]], 2005.[^SW-13] The connection between the film character and the name was made by Japanese special edition of *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*, written by Hidalgo and [[Stephen J. Sansweet]][^SWC-TP-1] and released on [[October 27]], 2005.[^SWCTP-date-14]
+Tanner Cadaman appeared in the final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROTS-7] which released on [[May 19]], [[2005]].[^Year-by-Year-8] The funeral scene that featured the character was filmed at [[Fox Studios, Sydney]] on [[September 16]], [[2003]].[^MakingOf-11] The name "Tanner Cadaman" was first used in the article "[[Republic HoloNet News Special Inaugural Edition 16 - 5 - 241|Republic HoloNet News Special Inaugural Edition 16:5:241]]," which was written by [[Pablo Hidalgo]] and [[Daniel Wallace]] and published in the [[Star Wars Insider 84|eighty-fourth edition]] of *[[Star Wars Insider]]*[^Insider84-12] on [[September 26]], 2005.[^SW-13] The connection between the film character and the name was made by Japanese special edition of *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*, written by Hidalgo and [[Stephen J. Sansweet]][^SWC-TP-1] and released on [[October 27]], 2005.[^SWCTP-date-14]
 
 ## Appearances
 

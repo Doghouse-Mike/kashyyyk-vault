@@ -1,15 +1,23 @@
 ---
 title: "Category:Targeting systems"
+aliases:
+  - "Category:Targeting systems"
+source: "https://starwars.fandom.com/wiki/Category:Targeting_systems"
+revision: 15622421
+archived: 2026-12-22
+categories:
+  - "[[Category - Computer technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Targeting systems
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%A1%E1%83%90%E1%83%9B%E1%83%98%E1%83%96%E1%83%9C%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (75)
+## Pages in this category (77)
 
 - [['Accu-Strike' integrated targeting computer|"Accu-Strike" integrated targeting computer]]
 - [['Crosshairs' 98j precision holo-targeter|"Crosshairs" 98j precision holo-targeter]]
@@ -30,6 +38,8 @@ tags:
 - [[ANr 1.3 tracking computer]]
 - [[Autopursuit]]
 - [[BQS-13 Active Matrix Targeting]]
+- [[Category - Droid targeting systems|Category:Droid targeting systems]]
+- [[Category - Targeting sensors|Category:Targeting sensors]]
 - [[CoMar Tri-Tracker chip]]
 - [[Combat Multi-view Display]]
 - [[Combat sensor]]

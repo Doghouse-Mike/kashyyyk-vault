@@ -1,8 +1,8 @@
 ---
 title: "Mrrov"
 source: "https://starwars.fandom.com/wiki/Mrrov"
-revision: 15767980
-archived: 2026-12-02
+revision: 15902594
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Engineers]]"

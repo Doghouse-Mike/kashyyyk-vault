@@ -1,11 +1,17 @@
 ---
 title: "Category:Reeds"
+aliases:
+  - "Category:Reeds"
+source: "https://starwars.fandom.com/wiki/Category:Reeds"
+revision: 15439088
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by type]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Reeds
+This category is for [[Reed (plant) - Legends|reeds]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

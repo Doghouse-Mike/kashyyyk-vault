@@ -1,15 +1,23 @@
 ---
 title: "Category:LEGO Star Wars (magazine) comics"
+aliases:
+  - "Category:LEGO Star Wars (magazine) comics"
+source: "https://starwars.fandom.com/wiki/Category:LEGO_Star_Wars_(magazine)_comics"
+revision: 14707014
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon LEGO comics]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# LEGO Star Wars (magazine) comics
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:LEGO_Star_Wars-%E1%83%98%E1%83%A1_(%E1%83%9F%E1%83%A3%E1%83%A0%E1%83%9C%E1%83%90%E1%83%9A%E1%83%98%29_%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (212)
+## Pages in this category (218)
 
 - [[A Dangerous Delivery]]
 - [[A Grievous Getaway]]
@@ -31,6 +39,7 @@ tags:
 - [[Battle of the Dark Side]]
 - [[Beach Battle]]
 - [[Beast of the Water]]
+- [[Best Empire Day Ever!]]
 - [[Best. Flight. Ever!]]
 - [[Bird Attack]]
 - [[Boba Theft]]
@@ -51,6 +60,7 @@ tags:
 - [[Confronting Kylo]]
 - [[Corellian Run (comic story)]]
 - [[Costume Calamity]]
+- [[Crab Invaders!]]
 - [[Daft Troopers]]
 - [[Dark Squadron (comic story)]]
 - [[Darth Vader - Hunter for Hire|Darth Vader: Hunter for Hire]]
@@ -79,6 +89,7 @@ tags:
 - [[Grogu Takes Over]]
 - [[Han's Hairpieces]]
 - [[Hide-and-snow-seek]]
+- [[Hiding in the Dark]]
 - [[High Spirits]]
 - [[Hostages on Takodana]]
 - [[Hostile Terrain]]
@@ -139,6 +150,7 @@ tags:
 - [[The Best Mandalorian]]
 - [[The Best of the Best]]
 - [[The Big Rush]]
+- [[The Bounty on Boba]]
 - [[The Calamitous Commandos]]
 - [[The Carbonite Collection]]
 - [[The Circle of Trouble]]
@@ -166,6 +178,7 @@ tags:
 - [[The Klatooinian Attack]]
 - [[The Kyber Crystal Hunt]]
 - [[The Last Laughs]]
+- [[The Legendary Lightsaber]]
 - [[The Lost Ewok]]
 - [[The Luck of Lando]]
 - [[The Lucky Shards]]
@@ -213,6 +226,7 @@ tags:
 - [[Troopers in Training]]
 - [[Trouble at Mos Eisley]]
 - [[Trouble on Takodana]]
+- [[Trust Exercise!]]
 - [[Turbo Charged]]
 - [[Unseen Advantages]]
 - [[Untitled LEGO Star Wars 15 comic story]]

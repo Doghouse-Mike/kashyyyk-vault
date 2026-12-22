@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Cularin"
+aliases:
+  - "Category:Creatures of Cularin"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Cularin"
+revision: 12006625
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Cularin system]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Cularin
+Creatures native to [[Cularin - Legends|Cularin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

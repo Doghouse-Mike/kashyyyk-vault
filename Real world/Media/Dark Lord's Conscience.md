@@ -3,8 +3,8 @@ title: "Dark Lord's Conscience"
 aliases:
   - "Devilworlds: Dark Lord's Conscience"
 source: "https://starwars.fandom.com/wiki/Dark_Lord's_Conscience"
-revision: 15625041
-archived: 2026-12-02
+revision: 15890737
+archived: 2026-12-21
 categories:
   - "[[Category - 1982 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -93,7 +93,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Firepath - Legends\|Firepath]] (First appearance)   - Beast's Ring   - [[Archex\|Cardinal]]   - Conjurer   - [[Droom's Gambit]]   - Merchant   - Sorcerer's Ring   - [[Surgeon's Variant]]   - Traitor's Ring - Skull stone |
+| - [[Firepath - Legends\|Firepath]] (First appearance)   - [[Beast's Ring]]   - [[Cardinal (Firepath)\|Cardinal]]   - [[Conjurer]]   - [[Droom's Gambit]]   - [[Merchant (Firepath)\|Merchant]]   - [[Sorcerer's Ring]]   - [[Surgeon's Variant]]   - [[Traitor's Ring]] - [[Skull stone]] |
 | --- |
 
 ## Sources

@@ -1,19 +1,27 @@
 ---
 title: "Category:Torranix sector locations"
+aliases:
+  - "Category:Torranix sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Torranix_sector_locations"
+revision: 14909707
+archived: 2026-12-22
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Torranix sector locations
+Locations in the [[Torranix sector - Legends|Torranix sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (11)
+## Pages in this category (12)
 
 - [[Cal-Seti system]]
 - [[Cal-Seti system - Legends|Cal-Seti system/Legends]]
 - [[Cal-Seti - Legends|Cal-Seti/Legends]]
+- [[Category - Fresia system locations|Category:Fresia system locations]]
 - [[Fre'ji system]]
 - [[Fresia system]]
 - [[Galand]]

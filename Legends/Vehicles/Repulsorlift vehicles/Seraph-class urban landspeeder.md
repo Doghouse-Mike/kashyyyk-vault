@@ -6,8 +6,8 @@ aliases:
   - "Seraph-Class Urban Landspeeder"
   - "Seraph-class Urban Landspeeder"
 source: "https://starwars.fandom.com/wiki/Seraph-class_urban_landspeeder"
-revision: 15827652
-archived: 2026-12-03
+revision: 15888178
+archived: 2026-12-21
 categories:
   - "[[Category - Landspeeder models]]"
   - "[[Category - Legends articles]]"
@@ -149,6 +149,9 @@ A Flash speeder deed was a special pre-order reward from [GameStop](https://en.w
 - [[Star Wars - Episode I (toy line)|*Star Wars: Episode I* toy line]] (Pack: [Flash Speeder](https://www.rebelscum.com/episodeIvehflashspeeder.asp))  ([backup link](https://web.archive.org/web/20190825230507/https://www.rebelscum.com/episodeIvehflashspeeder.asp))
 - [[Star Wars - Episode I Insider's Guide|*Star Wars*: Episode I *Insider's Guide*]]
 - *[[Star Wars Roleplaying Game Core Rulebook]]* (as Flash Speeder)
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]] (as Flash speeder)
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [7124 Flash Speeder](https://brickipedia.fandom.com/wiki/7124_Flash_Speeder))
 - *[[Secrets of Naboo]]*
 - [[The Official Star Wars Fact File 72|*The Official Star Wars Fact File* 72]] SPE 13-14: Naboo Speeders
@@ -176,10 +179,8 @@ A Flash speeder deed was a special pre-order reward from [GameStop](https://en.w
 
    [Flash speeder](https://web.archive.org/web/20110525001850/http://starwars.com/databank/vehicle/flashspeeder/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/vehicle/flashspeeder/index.html) is defunct)
 - *[[Suns of Fortune]]*
-
-   [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct)
-
-   [Gian speeder](https://web.archive.org/web/20140222201553/http://starwars.com/explore/encyclopedia/technology/gianspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gianspeeder) is defunct)
+- [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct)
+- [Gian speeder](https://web.archive.org/web/20140222201553/http://starwars.com/explore/encyclopedia/technology/gianspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gianspeeder) is defunct)
 
 ## Notes and references
 
@@ -188,7 +189,7 @@ A Flash speeder deed was a special pre-order reward from [GameStop](https://en.w
 [^EIICS-3]: *[[Star Wars - Episode I Incredible Cross-Sections|Star Wars: Episode I Incredible Cross-Sections]]*
 [^FF-4]: ° *[[The Official Star Wars Fact File]]*
 [^TCSWE-5]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 279 ("Flash speeder")
-[^SWE-6]:  [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct)
+[^SWE-6]: [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct)
 [^Republic-Commando-Triple-Zero-7]: *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*
 
 ## External links

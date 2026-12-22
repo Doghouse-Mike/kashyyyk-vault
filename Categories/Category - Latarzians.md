@@ -1,11 +1,17 @@
 ---
 title: "Category:Latarzians"
+aliases:
+  - "Category:Latarzians"
+source: "https://starwars.fandom.com/wiki/Category:Latarzians"
+revision: 7698583
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Latarzians
+This category is for [[Latarzian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Muunilinst"
+aliases:
+  - "Category:Battles of Muunilinst"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Muunilinst"
+revision: 11678786
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Obtrexta sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Muunilinst
+Battles, missions, conflicts, etc. on or around [[Muunilinst - Legends|Muunilinst]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

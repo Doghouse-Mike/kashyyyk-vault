@@ -1,11 +1,25 @@
 ---
 title: "Category:Starship classes of the Galactic Alliance"
+aliases:
+  - "Category:Starship classes of the Galactic Alliance"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes_of_the_Galactic_Alliance"
+revision: 14294858
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes by affiliation]]"
+  - "[[Category - Vehicle classes of the Galactic Alliance]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for ship classes of the [[Galactic Federation of Free Alliances]] [[Galactic Alliance Defense Fleet|Fleet]].
 
-# Starship classes of the Galactic Alliance
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Raumschiffsklassen_der_Galaktischen_Allianz)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_naves_estelares_de_la_Alianza_Gal%C3%A1ctica)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0ttifak_y%C4%B1ld%C4%B1z_gemisi_s%C4%B1n%C4%B1flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

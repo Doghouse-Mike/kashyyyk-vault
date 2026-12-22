@@ -1,11 +1,22 @@
 ---
 title: "Category:New Republic holidays"
+aliases:
+  - "Category:New Republic holidays"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_holidays"
+revision: 15469932
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of the New Republic]]"
+  - "[[Category - Holidays]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for holidays celebrated by the [[New Republic]].
 
-# New Republic holidays
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeni_Cumhuriyet_tatilleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

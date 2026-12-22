@@ -1,11 +1,17 @@
 ---
 title: "Category:Starlog articles"
+aliases:
+  - "Category:Starlog articles"
+source: "https://starwars.fandom.com/wiki/Category:Starlog_articles"
+revision: 15471089
+archived: 2026-12-22
+categories:
+  - "[[Category - Ignored categories for Source Engine traversal]]"
+  - "[[Category - Magazine articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starlog articles
+This category is for articles published in [[Starlog (magazine)|*Starlog*]] magazine. Please note that *Starlog* articles need only be created and categorized here if they are written by [[Lucasfilm]]/*[[Star Wars]]* creators or production staff, as *Starlog* is an unofficial, unlicensed publication.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

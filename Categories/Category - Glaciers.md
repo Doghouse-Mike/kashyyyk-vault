@@ -1,11 +1,16 @@
 ---
 title: "Category:Glaciers"
+aliases:
+  - "Category:Glaciers"
+source: "https://starwars.fandom.com/wiki/Category:Glaciers"
+revision: 10787958
+archived: 2026-12-21
+categories:
+  - "[[Category - Natural formations]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Glaciers
+For various [[Water|glaciers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

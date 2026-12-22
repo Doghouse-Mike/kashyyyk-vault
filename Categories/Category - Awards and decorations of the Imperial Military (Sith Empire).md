@@ -1,11 +1,17 @@
 ---
 title: "Category:Awards and decorations of the Imperial Military (Sith Empire)"
+aliases:
+  - "Category:Awards and decorations of the Imperial Military (Sith Empire)"
+source: "https://starwars.fandom.com/wiki/Category:Awards_and_decorations_of_the_Imperial_Military_(Sith_Empire)"
+revision: 7617430
+archived: 2026-12-21
+categories:
+  - "[[Category - Awards]]"
+  - "[[Category - Military of the Sith Empire (Post-Great Hyperspace War)]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Awards and decorations of the Imperial Military (Sith Empire)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

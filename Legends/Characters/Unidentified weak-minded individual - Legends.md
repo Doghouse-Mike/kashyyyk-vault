@@ -3,8 +3,8 @@ title: "Unidentified weak-minded individual/Legends"
 aliases:
   - "Unidentified weak-minded individual/Legends"
 source: "https://starwars.fandom.com/wiki/Unidentified_weak-minded_individual/Legends"
-revision: 15808843
-archived: 2026-12-03
+revision: 15898878
+archived: 2026-12-21
 categories:
   - "[[Category - Humanoids]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -36,7 +36,7 @@ While the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] an
 
 ## Behind the scenes
 
-The weak-minded individual was mentioned in the [[2003]] reference book *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*, which was written by [[Simon Beecroft]] and [[Curtis Saxton]].[^Inside-1] The character was illustrated by [[Hans Jenssen]].[^Artist-7]
+The weak-minded individual was first mentioned in the [[2003]] reference book *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*, which was written by [[Simon Beecroft]] and [[Curtis Saxton]].[^Inside-1] The character was illustrated by [[Hans Jenssen]].[^Artist-7]
 
 ## Sources
 

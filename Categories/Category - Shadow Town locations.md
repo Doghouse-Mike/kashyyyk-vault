@@ -1,11 +1,17 @@
 ---
 title: "Category:Shadow Town locations"
+aliases:
+  - "Category:Shadow Town locations"
+source: "https://starwars.fandom.com/wiki/Category:Shadow_Town_locations"
+revision: 6076431
+archived: 2026-12-22
+categories:
+  - "[[Category - Nar Shaddaa locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shadow Town locations
+Locations in [[Shadow Town]] on [[Nar Shaddaa - Legends|Nar Shaddaa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

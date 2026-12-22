@@ -4,8 +4,8 @@ aliases:
   - "Chapter 4: Pride and Vengeance"
   - "Pride and Vengeance"
 source: "https://starwars.fandom.com/wiki/Chapter_4:_Pride_and_Vengeance"
-revision: 15604548
-archived: 2026-12-02
+revision: 15889361
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -137,7 +137,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix's star system]]       - [[Janix]]         - [[Janix city]]           - [[Buffo's Blurrg Burgers\|Boffo's Blurrg Burgers]] (Mentioned in [[Aurebesh]] advertisement only)           - [[Janix Civil Defense HQ]]           - [[Sector 14-Q]] (First identified as Sector 14-Q)             - [[Maul's safe house]]       - [[Janix moon 1]]       - Janix moon 2   - [[Outer Rim Territories]]     - [[Kessel sector]]       - [[Oba Diah system]]         - [[Oba Diah]]           - [[Oba Diah city]]           - [[Pyke Palace]] |
+| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix star system]]       - [[Janix]]         - [[Janix city]]           - [[Buffo's Blurrg Burgers\|Boffo's Blurrg Burgers]] (Mentioned in [[Aurebesh]] advertisement only)           - [[Janix Civil Defense HQ]]           - [[Sector 14-Q]] (First identified as Sector 14-Q)             - [[Maul's safe house]]       - [[Janix moon 1]]       - Janix moon 2   - [[Outer Rim Territories]]     - [[Kessel sector]]       - [[Oba Diah system]]         - [[Oba Diah]]           - [[Oba Diah city]]           - [[Pyke Palace]] |
 | --- |
 
 Organizations and titles

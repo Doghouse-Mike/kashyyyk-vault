@@ -1,8 +1,8 @@
 ---
 title: "The Lonely Traveler is Home"
 source: "https://starwars.fandom.com/wiki/The_Lonely_Traveler_is_Home"
-revision: 15647781
-archived: 2026-12-03
+revision: 15886463
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -109,7 +109,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Bone]] - [[Color]] - [[Death]] (Mentioned only) - [[Eye]] - [[Fire]] (Mentioned only) - [[The Force]]   - [[Telekinesis]] - [[Force-sensitive]] - [[Gender]] - [[Groundquake]] (Mentioned only) - [[Holodrama]] (Mentioned only) - [[Jedi apparel\|Jedi robes]] - [[Language]]   - [[Aloxian (language)\|Aloxian]]   - [[Galactic Basic Standard]]     - "[[Wizard]]" - [[Levitation]] (Mentioned only) - [[Meditation]] (Mentioned only) - [[Music]] - [[Planet]] (Mentioned only) - [[Plant]] (Mentioned only) - [[Republic Fair]] (Mentioned only) - [[Scientist]] (Mentioned only) - [[Star]] - [[Steel]] (Mentioned only) - [[Stone]] (Mentioned only) - [[Time]]   - [[Standard hour]]   - [[Standard day]] - [[Valon]] - [[Chaos\|Void]] (Mentioned only) - [[Water]] - [[Youngling]] (Mentioned only) |
+| - [[Bone]] - [[Color]] - [[Death]] (Mentioned only) - [[Eye]] - [[Fire]] (Mentioned only) - [[The Force]]   - [[Telekinesis]] - [[Force-sensitive]] - [[Gender]] - [[Groundquake]] (Mentioned only) - [[Holodrama]] (Mentioned only) - [[Jedi apparel\|Jedi robes]] - [[Language]]   - [[Aloxian (language)\|Aloxian]]   - [[Galactic Basic Standard]]     - "[[Thank the Force]]"     - "[[Wizard]]" - [[Levitation]] (Mentioned only) - [[Meditation]] (Mentioned only) - [[Music]] - [[Planet]] (Mentioned only) - [[Plant]] (Mentioned only) - [[Republic Fair]] (Mentioned only) - [[Scientist]] (Mentioned only) - [[Star]] - [[Steel]] (Mentioned only) - [[Stone]] (Mentioned only) - [[Time]]   - [[Standard hour]]   - [[Standard day]] - [[Valon]] - [[Chaos\|Void]] (Mentioned only) - [[Water]] - [[Youngling]] (Mentioned only) |
 | --- |
 
 ## Sources

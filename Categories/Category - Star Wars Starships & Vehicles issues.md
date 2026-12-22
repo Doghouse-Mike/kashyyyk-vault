@@ -1,11 +1,23 @@
 ---
 title: "Category:Star Wars Starships & Vehicles issues"
+aliases:
+  - "Category:Star Wars Starships & Vehicles issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Starships_&_Vehicles_issues"
+revision: 14477118
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon reference magazine issues]]"
+  - "[[Category - De Agostini products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category contains issues of *[[Star Wars Starships & Vehicles]]*.
 
-# Star Wars Starships & Vehicles issues
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Star_Wars_Naves_y_Veh%C3%ADculos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Star_Wars_:_Vaisseaux_et_V%C3%A9hicules)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Starships_%26_Vehicles_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

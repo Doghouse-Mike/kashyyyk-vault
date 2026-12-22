@@ -1,15 +1,28 @@
 ---
 title: "Category:Separatist officers"
+aliases:
+  - "Category:Separatist officers"
+source: "https://starwars.fandom.com/wiki/Category:Separatist_officers"
+revision: 15304947
+archived: 2026-12-22
+categories:
+  - "[[Category - Confederacy military personnel]]"
+  - "[[Category - Military officers by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals having held commissioned rank in the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] military.
 
-# Separatist officers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Oficiales_Separatistas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A3%E1%83%99%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A4%E1%83%94%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A4%E1%83%98%E1%83%AA%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9E%D1%84%D1%96%D1%86%D0%B5%D1%80%D0%B8_%D0%9A%D0%9D%D0%A1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (169)
+## Pages in this category (171)
 
 - [[224]]
 - [[224 - Legends|224/Legends]]
@@ -24,6 +37,8 @@ tags:
 - [[Barev]]
 - [[Battle droid commander (Dorin)]]
 - [[Bomo Greenbark]]
+- [[Category - Confederacy of Independent Systems admirals and generals|Category:Confederacy of Independent Systems admirals and generals]]
+- [[Category - Confederacy of Independent Systems navy officers|Category:Confederacy of Independent Systems navy officers]]
 - [[Coburn Sear]]
 - [[Cyborg Separatist commander]]
 - [[Darts D'Nar]]

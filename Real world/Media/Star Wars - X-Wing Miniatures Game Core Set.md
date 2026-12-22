@@ -6,8 +6,8 @@ aliases:
   - "X-Wing Core Set"
   - "X-Wing: Core Set"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_X-Wing_Miniatures_Game_Core_Set"
-revision: 15883976
-archived: 2026-12-03
+revision: 15889240
+archived: 2026-12-21
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - Legends media]]"
@@ -194,5 +194,5 @@ Miscellanea
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/X-Wing_Miniaturenspiel_Grundspiel)
+- [Deutsch](https://www.jedipedia.net/wiki/X-Wing_Miniaturen-Spiel_Grundspiel)
 - [polski](https://www.ossus.pl/biblioteka/X-Wing:_Gra_figurkowa_-_zestaw_podstawowy)

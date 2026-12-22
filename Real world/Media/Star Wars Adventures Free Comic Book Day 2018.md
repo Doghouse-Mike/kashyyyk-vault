@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Adventures (2017) Free Comic Book Day 2018"
   - "Star Wars Adventures FCBD 2018"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures_Free_Comic_Book_Day_2018"
-revision: 14741778
-archived: 2026-12-03
+revision: 15895884
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -135,7 +135,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]]   - [[Speeder]]     - [[Landspeeder]] - [[Starship]]   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Starfighter]]     - [[G-1A starfighter]] (First appearance)       - *[[Mist Hunter]]* (First appearance) |
+| - [[Repulsorcraft]]   - [[Speeder]]     - [[Landspeeder]] - [[Starship]]   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Starfighter]]     - [[G-1A heavy starfighter]] (First appearance)       - *[[Mist Hunter]]* (First appearance) |
 | --- |
 
 Weapons and technology

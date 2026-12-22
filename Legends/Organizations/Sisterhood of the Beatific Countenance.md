@@ -1,8 +1,8 @@
 ---
 title: "Sisterhood of the Beatific Countenance"
 source: "https://starwars.fandom.com/wiki/Sisterhood_of_the_Beatific_Countenance"
-revision: 15786707
-archived: 2026-12-03
+revision: 15898898
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lorrdian culture]]"
@@ -39,7 +39,7 @@ Ultimately, Nod chose to rob Pratuhr, although she was ultimately caught while t
 
 ## Behind the scenes
 
-[[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] member [[Captain Yossarian]] created the Sisterhood of the Beatific Countenance when he wrote Seib Nod's entry for [[StarWars.com]]'s Hyperspace feature "[[What's The Story_|What's The Story?]],"[^db-2] published in [[2008]].[^jcf-7]
+[[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] member [[Captain Yossarian]] created the Sisterhood of the Beatific Countenance when he wrote Seib Nod's entry for [[StarWars.com]]'s Hyperspace feature "[[What's The Story_|What's The Story?]],"[^db-2] published on [[March 21]], [[2008]].[^FansSetTheFacts-7]
 
 ## Sources
 
@@ -56,7 +56,7 @@ Ultimately, Nod chose to rob Pratuhr, although she was ultimately caught while t
 [^NEC-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 386 ("Nod, Seib") mentions [[Seib Nod]] had left the Sisterhood of the Beatific Countenance [[Standard year - Legends|years]] before she visited the [[Outlander Club - Legends|Outlander Club]] on [[Coruscant - Legends|Coruscant]]. [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] shows Nod in the Outlander Club concurrently to the entry, and *[[The New Essential Chronology]]* establishes that the events of that film take place in [[22 BBY - Legends|22 BBY]].
 [^aotc-5]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^aotcvis-6]: *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
-[^jcf-7]: [Official "What's the Story?" Hyperspace Databank Feature Discussion](http://boards.theforce.net/posts/28246880) (post by Lord\_Hydronium) on the [[Jedi Council Forums]]' Literature board ([[March 27]], [[2008]]) ([backup link](https://web.archive.org/web/20150907225920/http://boards.theforce.net/threads/official-whats-the-story-hyperspace-databank-feature-discussion.20434695/page-97))
+[^FansSetTheFacts-7]: [What's the Story: The Fans Set the Facts](https://web.archive.org/web/20080629074906/https://www.starwars.com/databank/updates/news20080321.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20080321.html) is defunct)
 
 In other languages
 

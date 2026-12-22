@@ -1,8 +1,8 @@
 ---
 title: "Hell (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Hell_(disambiguation)"
-revision: 14904760
-archived: 2026-12-02
+revision: 15885548
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -13,12 +13,12 @@ tags:
 ## [[Canon]]
 
 - **[[Chaos]]**, also known as "**Hell**" or "**the Void**"
-- **[[Pit of Kerang|Dark side hellscape]]**
 - **[[Hellhound attack force]]**
 - ***[[Hellhound Two]]***
 - **[[Hellhulk]]**
 - **[[Hellhulk station]]**
 - **[[Imperial Hammers Elite Armor Unit]]**, also known as "**Hell's Hammers**"
+- **[[Pit of Kerang]]**, also known as a **dark side hellscape**
 
 ## [[Star Wars Legends|Legends]]
 

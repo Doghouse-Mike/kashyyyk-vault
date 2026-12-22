@@ -4,8 +4,8 @@ aliases:
   - "Simon the Ewok"
   - "Simon the Killer Ewok"
 source: "https://starwars.fandom.com/wiki/Simon_(Ewok)"
-revision: 15785509
-archived: 2026-12-03
+revision: 15887252
+archived: 2026-12-21
 categories:
   - "[[Category - Easter Egg articles]]"
   - "[[Category - Ewoks]]"
@@ -42,7 +42,7 @@ tags:
 
 Simon the Killer Ewok appeared in the [[2001]] [[LucasArts]] [[Star Wars video games|video game]] *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*, where they could be accessed by typing the cheat code "Simonsays" in the game's chat box. After the code is entered, Simon would appear on any stretch of land that the player is overlooking. The color of the plumes on Simon's headpiece are dependent on the team color of the player the Ewok is summoned by. They can be blue, red, green, yellow, purple, gray, orange, or cyan. Simon's model and profile image are identical to that of [[Chief - Legends|Chief]] [[Chirpa - Legends|Chirpa]], who appears in multiple campaigns in the game.[^GB-1]
 
-Unlike most of the game's other cheat codes, "Simonsays" was not mentioned in [[Prima Games]]' [[Star Wars - Galactic Battlegrounds - Prima's Official Strategy Guide|strategy guide]] for *Galactic Battlegrounds*,[^Prima-4] and was instead revealed on the LucasArts website.[^Lucas-5] *Galactic Battlegrounds* level designer [[Lily Mansfield]] believed that Simon was named in reference to [[Simon Jeffrey]], the president of LucasArts at the time.[^Interview-6] When asked about Simon's [[Canon|canonicity]] on the [[StarWars.com Message Boards]], [[Lucasfilm]]'s [[Holocron continuity database]] manager [[Leland Chee]] compared Simon to [[Max (bunny)|Max]],[^Chee-3] a character who appeared as an [[Easter egg (virtual)|Easter egg]] in the [[1997]] video game *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*.[^Dark-7]
+Unlike most of the game's other cheat codes, "Simonsays" was not mentioned in [[Prima Games]]' [[Star Wars - Galactic Battlegrounds - Prima's Official Strategy Guide|strategy guide]] for *Galactic Battlegrounds*[^Prima-4] and was instead revealed on the LucasArts website.[^Lucas-5] *Galactic Battlegrounds* level designer [[Lily Mansfield]] believed that Simon was named in reference to [[Simon Jeffrey]], the president of LucasArts at the time.[^Interview-6] When asked about Simon's [[Canon|canonicity]] on the [[StarWars.com Message Boards]], [[Lucasfilm]]'s [[Holocron continuity database]] manager [[Leland Chee]] compared Simon to [[Max (bunny)|Max]],[^Chee-3] a character who appeared as an [[Easter egg (virtual)|Easter egg]] in the [[1997]] video game *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*.[^Dark-7]
 
 ## Appearances
 

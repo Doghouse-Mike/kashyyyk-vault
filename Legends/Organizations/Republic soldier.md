@@ -4,8 +4,8 @@ aliases:
   - "Old Republic Guard"
   - "Republic Guardsman"
 source: "https://starwars.fandom.com/wiki/Republic_soldier"
-revision: 15790219
-archived: 2026-12-03
+revision: 15894090
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic soldiers]]"
   - "[[Category - Legends articles]]"
@@ -52,6 +52,7 @@ The [[Champions of the Force (Star Wars Miniatures)|*Champions of the Force*]] s
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[The Old Republic - Revan|The Old Republic: Revan]]* (and [[The Old Republic - Revan (audiobook)|audiobook]]) (Mentioned only)
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)

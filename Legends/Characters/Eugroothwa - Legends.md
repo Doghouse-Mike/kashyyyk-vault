@@ -3,8 +3,8 @@ title: "Eugroothwa/Legends"
 aliases:
   - "Eugroothwa/Legends"
 source: "https://starwars.fandom.com/wiki/Eugroothwa/Legends"
-revision: 15869592
-archived: 2026-12-02
+revision: 15901284
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
@@ -35,7 +35,7 @@ tags:
 
 ## Behind the scenes
 
-The name "Eugroothwa" was first used by *[[Star Wars - Revenge of the Sith Incredible Cross-Sections|Star Wars: Revenge of the Sith Incredible Cross-Sections]]*, a reference book written by [[Curtis Saxton]][^ROTS-ICS-3] which released on [[April 2]], [[2005]].[^ROTS-ICS-release-9] The character later appeared in [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], the final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]][^ROTS-1] which released on [[May 19]], 2005,[^YbY-10] but the name was not connected to the character until *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* released[^DaG-2] on [[October 11]] later that year.[^DaG-release-11] Eugroothwa was portrayed by [[Robert Cope]][^Eugroothwa-12] in *Revenge of the Sith*, appearing as Wookiee #4 in scenes shot between [[May 17]] and [[May 18|18]], [[2004]], on Stage 2 at [[Fox Studios, Sydney]].[^MakingOf-13]
+Eugroothwa was first shown by the "[[Prequel Update]]" portion of the [[Star Wars Insider 77|seventy-seventh]] issue of *[[Star Wars Insider]]*, written by [[Jane Irene Kelly]][^Insider-77-9] and released on [[August 3]], [[2004]].[^Insider-77-release-date-10] There, it was revealed that [[Robert Cope]] would be portraying a Wookiee character.[^Insider-77-9] The name "Eugroothwa" was first used by *[[Star Wars - Revenge of the Sith Incredible Cross-Sections|Star Wars: Revenge of the Sith Incredible Cross-Sections]]*, a reference book written by [[Curtis Saxton]][^ROTS-ICS-3] which released on [[April 2]], [[2005]].[^ROTS-ICS-release-11] The character later appeared in [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], the final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]][^ROTS-1] which released on [[May 19]], 2005,[^YbY-12] but the name was not connected to the character until *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* released[^DaG-2] on [[October 11]] later that year.[^DaG-release-13] Eugroothwa was portrayed by Robert Cope[^Eugroothwa-14] in *Revenge of the Sith*, appearing as Wookiee #4 in scenes shot between [[May 17]] and [[May 18|18]], 2004, on Stage 2 at [[Fox Studios, Sydney]].[^MakingOf-15]
 
 ## Appearances
 
@@ -43,6 +43,10 @@ The name "Eugroothwa" was first used by *[[Star Wars - Revenge of the Sith Incre
 
 ## Sources
 
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 77|*Star Wars Insider* 77]] (First pictured)
+- [[Making Episode III Webdocs]]: [The Wookiees Are Back!](https://www.starwars.com/video/the-wookiees-are-back) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190910041048/https://www.starwars.com/video/the-wookiees-are-back))
 - *[[Star Wars - Revenge of the Sith Incredible Cross-Sections|Star Wars: Revenge of the Sith Incredible Cross-Sections]]* (First mentioned)
 - *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]* (Picture only)
 - *[[The Making of Star Wars Revenge of the Sith]]*
@@ -57,8 +61,7 @@ The name "Eugroothwa" was first used by *[[Star Wars - Revenge of the Sith Incre
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: Wookiee Warriors!]]" — [[Star Wars Insider 141|*Star Wars Insider* 141]]
-
-   [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
+- [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
 
 ## Notes and references
 
@@ -70,11 +73,13 @@ The name "Eugroothwa" was first used by *[[Star Wars - Revenge of the Sith Incre
 [^Date-6]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] to [[19 BBY - Legends|19 BBY]].
 [^DB-Merumeru-7]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Merumeru](https://web.archive.org/web/20100209211904/http://starwars.com/databank/character/merumeru/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/merumeru/index.html) is defunct)
 [^TEA-8]: *[[The Essential Atlas]]*
-[^ROTS-ICS-release-9]: [Planning Your Episode III Bookshelf](https://web.archive.org/web/20080624032000/https://www.starwars.com/episode-iii/release/publishing/news20041124.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/release/publishing/news20041124.html) is defunct)
-[^YbY-10]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
-[^DaG-release-11]: [Dressing a Galaxy: Part 1: The Costumes of Star Wars (Hardback)](https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644) on [Waterstones](https://en.wikipedia.org/wiki/Waterstones) ([backup link](https://web.archive.org/web/20260701041521/https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644))
-[^Eugroothwa-12]: [[Robert Cope]] is the only "Robert" credited as a [[Wookiee - Legends|Wookiee]] in [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]. A Wookiee warrior, identified in *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* as Eugroothwa, is addressed as "Robert" in "The Wookiees Are Back!" feature of the [[Making Episode III Webdocs]]. As such, Eugroothwa must be played by Robert Cope.
-[^MakingOf-13]: *[[The Making of Star Wars Revenge of the Sith]]*
+[^Insider-77-9]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Prequel Update]]" — [[Star Wars Insider 77|*Star Wars Insider* 77]]
+[^Insider-77-release-date-10]: [Top Ten Trilogy Moments in *Insider* #77](https://web.archive.org/web/20070814111948/https://www.starwars.com/community/fanclub/mag/news20040713.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20040713.html) is defunct)
+[^ROTS-ICS-release-11]: [Planning Your Episode III Bookshelf](https://web.archive.org/web/20080624032000/https://www.starwars.com/episode-iii/release/publishing/news20041124.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/release/publishing/news20041124.html) is defunct)
+[^YbY-12]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
+[^DaG-release-13]: [Dressing a Galaxy: Part 1: The Costumes of Star Wars (Hardback)](https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644) on [Waterstones](https://en.wikipedia.org/wiki/Waterstones) ([backup link](https://web.archive.org/web/20260701041521/https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644))
+[^Eugroothwa-14]: [[Robert Cope]] is the only "Robert" credited as a [[Wookiee - Legends|Wookiee]] in [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]. A Wookiee warrior, identified in *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* as Eugroothwa, is addressed as "Robert" in "The Wookiees Are Back!" feature of the [[Making Episode III Webdocs]]. As such, Eugroothwa must be played by Robert Cope.
+[^MakingOf-15]: *[[The Making of Star Wars Revenge of the Sith]]*
 
 In other languages
 

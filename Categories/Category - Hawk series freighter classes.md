@@ -1,11 +1,17 @@
 ---
 title: "Category:Hawk series freighter classes"
+aliases:
+  - "Category:Hawk series freighter classes"
+source: "https://starwars.fandom.com/wiki/Category:Hawk_series_freighter_classes"
+revision: 14090316
+archived: 2026-12-21
+categories:
+  - "[[Category - Corellian Engineering Corporation products]]"
+  - "[[Category - Freighter classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hawk series freighter classes
+This category is for freighter classes in the [[Hawk series]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

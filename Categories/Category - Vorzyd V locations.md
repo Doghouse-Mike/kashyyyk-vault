@@ -1,11 +1,22 @@
 ---
 title: "Category:Vorzyd V locations"
+aliases:
+  - "Category:Vorzyd V locations"
+source: "https://starwars.fandom.com/wiki/Category:Vorzyd_V_locations"
+revision: 14928411
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Vorzyd sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the planet [[Vorzyd V - Legends|Vorzyd V]].
 
-# Vorzyd V locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Vorzyd_V)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,8 +5,8 @@ aliases:
   - "91st Recon Corps"
   - "91st Reconnaissance Corps"
 source: "https://starwars.fandom.com/wiki/91st_Mobile_Reconnaissance_Corps"
-revision: 15791542
-archived: 2026-12-02
+revision: 15897750
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Grand Army of the Republic corps]]"
@@ -35,7 +35,7 @@ tags:
 > | **Organizational information** | |
 > | Commanding officer(s) | • [[Jedi General]] [[Mace Windu]][^Helmet-Collection-76-4]<br>• [[Jedi]] [[General]] [[Adi Gallia]][^Nomad-Droids-5]<br>• Jedi General [[Oppo Rancisis]] (tentatively)[^GAR-6]<br>• Jedi General [[Stass Allie]] (tentatively)[^GAR-6] |
 > | Second-in-command | • [[Clone Marshal Commander]][^GAR-6] [[Neyo]][^91st-Recon-FC-7]<br>• [[Clone Commander]] [[Ponds]][^Helmet-Collection-76-multi-8] |
-> | Staff officer(s) | [[Unidentified clone lieutenant]][^Helmet-Collection-33-9] |
+> | Staff officer(s) | [[CT-3423 (2)\|Unidentified clone lieutenant]][^Helmet-Collection-33-9] |
 > | Sub-units | [[Lightning Squadron]][^Front-Lines-10] |
 > | Strength | • [[Advanced Recon Force trooper\|Advanced Recon Force Scout Troopers]][^Liberty-1]<br>• [[Biker Advanced Recon Commando\|Biker Advanced Recon Commandos]][^Episode-III-11]<br>• [[Clone trooper\|Clone troopers]][^Liberty-1]<br>• [[Clone sharpshooter\|Clone sharpshooters]][^Battlefront-II-12][^Battlefront-II-12]<br>• [[Clone trooper officer\|Clone trooper officers]][^Battlefront-II-12]<br>• [[Heavy weapons clone trooper\|Heavy weapons clone troopers]][^Battlefront-II-12] |
 > | Vehicles | • [[All Terrain Reconnaissance Transport\|All Terrain Reconnaissance Transports]][^Liberty-1]<br>• [[All Terrain Tactical Enforcer\|All Terrain Tactical Enforcers]][^Liberty-1]<br>• [[BARC speeder\|BARC speeders]][^Episode-III-11]<br>• [[Low Altitude Assault Transport - infantry\|Low Altitude Assault Transport/infantrys]][^Nomad-Droids-5] |
@@ -111,7 +111,7 @@ In [[20 BBY]],[^Timelines-23] [[Cloning|Clone]] Commander [[Neyo]]'s [[DUM-serie
 
 Commander Neyo executing Order 66 on Stass Allie
 
-Just as they had earlier in the war,[^Obi-Wan-4-18] the 91st was deployed to Saleucami during the [[Outer Rim Sieges]].[^Neyo-19] After the Republic claimed victory, [[General]] [[Stass Allie]], Neyo, and another [[Unidentified clone lieutenant|clone lieutenant]] patrolled the battlefield afterward. At that moment, Supreme Chancellor Palpatine triggered [[Order 66]], causing clone [[Trooper|troopers]] across [[The galaxy|the galaxy]] to betray and [[Death|kill]] their [[Jedi]] leaders.[^Episode-III-11] As a result, Allie was [[Great Jedi Purge|executed]] by Neyo and the other clone while on a [[BARC speeder|speeder bike]] patrol.[^Neyo-19]
+Just as they had earlier in the war,[^Obi-Wan-4-18] the 91st was deployed to Saleucami during the [[Outer Rim Sieges]].[^Neyo-19] After the Republic claimed victory, [[General]] [[Stass Allie]], Neyo, and another [[CT-3423 (2)|clone lieutenant]] patrolled the battlefield afterward. At that moment, Supreme Chancellor Palpatine triggered [[Order 66]], causing clone [[Trooper|troopers]] across [[The galaxy|the galaxy]] to betray and [[Death|kill]] their [[Jedi]] leaders.[^Episode-III-11] As a result, Allie was [[Great Jedi Purge|executed]] by Neyo and the other clone while on a [[BARC speeder|speeder bike]] patrol.[^Neyo-19]
 
 ### Under the Empire
 
@@ -161,6 +161,7 @@ After Order 66 and the [[Proclamation of the New Order|transformation]] of the R
 - "[[Database]]" — [[Star Wars - Das offizielle Magazin 121|*Star Wars - Das offizielle Magazin* 121]]
 - "[[Database]]" — [[Star Wars - Das offizielle Magazin 122|*Star Wars - Das offizielle Magazin* 122]]
 - "[[Database]]" — [[Star Wars - Das offizielle Magazin 123|*Star Wars - Das offizielle Magazin* 123]]
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 - [WAC-47](https://www.starwars.com/databank/wac-47) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170706204610/https://www.starwars.com/databank/wac-47)) (First identified as 91st Recon Corps)
 
 ## Notes and references
@@ -198,4 +199,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/91._Mobil_Ke%C5%9Fif_Kolordusu)
 
 - Related categories:
-- Members of the 91st Mobile Reconnaissance Corps
+- [[Category - Members of the 91st Mobile Reconnaissance Corps|Members of the 91st Mobile Reconnaissance Corps]]

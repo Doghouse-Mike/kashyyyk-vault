@@ -1,11 +1,17 @@
 ---
 title: "Category:Goats"
+aliases:
+  - "Category:Goats"
+source: "https://starwars.fandom.com/wiki/Category:Goats"
+revision: 13519656
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures of unspecified biology]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Goats
+This category is for types of [[Goat|goats]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

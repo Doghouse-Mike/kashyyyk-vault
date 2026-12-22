@@ -1,11 +1,17 @@
 ---
 title: "Category:Tambors"
+aliases:
+  - "Category:Tambors"
+source: "https://starwars.fandom.com/wiki/Category:Tambors"
+revision: 11870130
+archived: 2026-12-22
+categories:
+  - "[[Category - Families]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tambors
+This category is for the [[Tambors]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

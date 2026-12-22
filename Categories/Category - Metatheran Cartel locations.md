@@ -1,11 +1,17 @@
 ---
 title: "Category:Metatheran Cartel locations"
+aliases:
+  - "Category:Metatheran Cartel locations"
+source: "https://starwars.fandom.com/wiki/Category:Metatheran_Cartel_locations"
+revision: 9733028
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Metatheran Cartel locations
+This category is for locations affiliated with the [[Metatheran Cartel]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

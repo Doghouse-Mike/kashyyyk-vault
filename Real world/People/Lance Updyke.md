@@ -1,10 +1,11 @@
 ---
 title: "Lance Updyke"
 source: "https://starwars.fandom.com/wiki/Lance_Updyke"
-revision: 14235079
-archived: 2026-12-02
+revision: 15894349
+archived: 2026-12-21
 categories:
   - "[[Category - Star Tours production staff]]"
+  - "[[Category - Walt Disney Imagineers]]"
 kind: "People"
 tags:
   - fandom/starwars
@@ -16,7 +17,7 @@ tags:
 > | Occupation | Imagineer |
 > | Companies | [[The Walt Disney Company]] |
 
-**Lance Updyke** was a [[The Walt Disney Company|Disney]] imagineer who worked on the original [[Star Tours - Legends|*Star Tours*]] ride at [[Disneyland]]. Sheldon joined fellow imagineer [[Larry Sheldon]] in machining aluminum animatronic puppets of [[Captain - Legends|Captain]] [[RX-24 - Legends|Rex]], the [[Pilot droid - Legends|pilot droid]] and main character of the attraction, based on a foam sculpt created by [[Chris Runco]].[^SWI104-58-1]
+**Lance Updyke** was a [[The Walt Disney Company|Disney]] Imagineer who worked on the original [[Star Tours - Legends|*Star Tours*]] ride at [[Disneyland]]. Sheldon joined fellow Imagineer [[Larry Sheldon]] in machining aluminum animatronic puppets of [[Captain - Legends|Captain]] [[RX-24 - Legends|Rex]], the [[Pilot droid - Legends|pilot droid]] and main character of the attraction, based on a foam sculpt created by [[Chris Runco]].[^SWI104-58-1]
 
 ## Sources
 

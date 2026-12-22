@@ -1,15 +1,30 @@
 ---
 title: "Category:Planets in the Core Worlds"
+aliases:
+  - "Category:Planets in the Core Worlds"
+source: "https://starwars.fandom.com/wiki/Category:Planets_in_the_Core_Worlds"
+revision: 14888575
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Core Worlds]]"
+  - "[[Category - Planets by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] located in the [[Core Worlds]].
 
-# Planets in the Core Worlds
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category:Kernwelten)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_de_los_Mundos_del_N%C3%BAcleo)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Plan%C3%A8tes_des_Mondes_du_Noyau)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AA%E1%83%94%E1%83%9C%E1%83%A2%E1%83%A0%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%A7%E1%83%90%E1%83%A0%E1%83%9D%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Planety_%C5%9Awiat%C3%B3w_J%C4%85dra)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (488)
+## Pages in this category (489)
 
 - [[Aaeton]]
 - [[Aaghra]]
@@ -74,6 +89,7 @@ tags:
 - [[Camos]]
 - [[Caprioril]]
 - [[Cardota]]
+- [[Category - Core Founders|Category:Core Founders]]
 - [[Cavas]]
 - [[Cavas - Legends|Cavas/Legends]]
 - [[Challon]]

@@ -9,8 +9,8 @@ aliases:
   - "Camouflaged netting"
   - "Electromagnetic countermeasure camo-netting"
 source: "https://starwars.fandom.com/wiki/Camouflage_net"
-revision: 15823400
-archived: 2026-12-02
+revision: 15885689
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Nets]]"
@@ -46,6 +46,9 @@ Camouflage netting was an advanced netting that incorporated both light-bending 
 - [[Star Wars - The Clone Wars (novelization)|*Star Wars: The Clone Wars* novelization]] (and [[Star Wars - The Clone Wars (audiobook)|audiobook]])
 - "[[Infiltration (adventure)|Infiltration]]" — *[[Supernova (sourcebook)|Supernova]]*
 - "[[Rebel Breakout]]" — *[[Star Wars - The Roleplaying Game (first edition)|Star Wars: The Roleplaying Game]]* (as camouflage netting)
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Snow Job]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[The Great Herdship Heist]]" — [[Star Wars Adventure Journal 15|*Star Wars Adventure Journal* 15]] (as camo-netting)

@@ -3,8 +3,8 @@ title: "Elders (Naboo)/Legends"
 aliases:
   - "Elders (Naboo)/Legends"
 source: "https://starwars.fandom.com/wiki/Elders_(Naboo)/Legends"
-revision: 15815194
-archived: 2026-12-02
+revision: 15887576
+archived: 2026-12-21
 categories:
   - "[[Category - Deities]]"
   - "[[Category - Legends articles]]"
@@ -114,6 +114,7 @@ Whereas *[[The New Essential Guide to Alien Species]]* has the Gungans driving t
 
 - [[Star Wars - Episode I Insider's Guide|*Star Wars*: Episode I *Insider's Guide*]]
 - *[[Inside the Worlds of Star Wars - Episode I|Inside the Worlds of Star Wars: Episode I]]*
+- *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]* (Statues only)
 - [[The Official Star Wars Fact File 59|*The Official Star Wars Fact File* 59]] NAB 23-24: Naboo – Gungan Sacred Place
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*

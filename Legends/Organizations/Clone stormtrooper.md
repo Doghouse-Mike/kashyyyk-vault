@@ -4,8 +4,8 @@ aliases:
   - "Clone Stormtrooper"
   - "Cloned stormtrooper"
 source: "https://starwars.fandom.com/wiki/Clone_stormtrooper"
-revision: 15797419
-archived: 2026-12-02
+revision: 15905851
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire stormtrooper variants]]"
   - "[[Category - Legends articles]]"
@@ -112,7 +112,7 @@ The GeNode program produced genetically-engineered stormtroopers who were unawar
 
 A modified version of the Arkanian cloning process was developed during the early years of the New Order, enabling the Empire to initiate the [[GeNode]] program that created clone lines of soldiers that were noted for efficiency and obedience. But unlike the clones that were created through Kaminoan and Arkanian techniques, GeNode clones were conditioned to believe that they were real human beings,[^EG-Warfare-1] a falsehood reinforced by artificial memories and full names.[^PaxEmpirica-14] As a result of their programming, they could not comprehend the fact that they were clones, nor were they able to discuss cloning with other GeNode clones.[^EG-Warfare-1]
 
-GeNode clone lines were maintained in clandestine facilities located in the Empire's [[Outer Rim Territories - Legends|Outer Rim]]. The program used at least four genotypes, although GeNode subjects were conditioned with the inability to recognize fellow clones of the same template. A unit of GeNode stormtroopers participated in an [[Battle of Kashyyyk (19 BBY)|Imperial invasion]] of [[Kashyyyk - Legends|Kashyyyk]], the [[Wookiee - Legends|Wookiee]] [[Homeworld - Legends|homeworld]], where they served under the command of the Emperor's [[Sith apprentice - Legends|apprentice]], the [[Sith - Legends|Sith]] [[Lord - Legends|Lord]] [[Anakin Skywalker - Legends|Darth Vader]]. The GeNode program ultimately fell out of favor due to cases of psychological [[Clone madness|instability]] in its clone subjects. Despite all efforts to prevent the clones from discovering their true origins, some GeNodes overcame their programming and were horrified to find themselves surrounded by identical soldiers, leading to several occasions where defective [[Trooper - Legends|troopers]] [[Death - Legends|killed]] their fellow clones in rage and terror.[^EG-Warfare-1]
+GeNode clone lines were maintained in clandestine facilities located in the Empire's [[Outer Rim Territories - Legends|Outer Rim]]. The program used at least four genotypes, although GeNode subjects were conditioned with the inability to recognize fellow clones of the same template. A unit of GeNode stormtroopers participated in an [[Battle of Kashyyyk (19 BBY)|Imperial invasion]] of [[Kashyyyk - Legends|Kashyyyk]], the [[Wookiee - Legends|Wookiee]] [[Homeworld - Legends|homeworld]], where they served under the command of the Emperor's [[Sith apprentice - Legends|apprentice]], the [[Sith - Legends|Sith]] [[Lord - Legends|Lord]] [[Anakin Skywalker - Legends|Darth Vader]]. The GeNode program ultimately fell out of favor due to cases of psychological [[Clone madness - Legends|instability]] in its clone subjects. Despite all efforts to prevent the clones from discovering their true origins, some GeNodes overcame their programming and were horrified to find themselves surrounded by identical soldiers, leading to several occasions where defective [[Trooper - Legends|troopers]] [[Death - Legends|killed]] their fellow clones in rage and terror.[^EG-Warfare-1]
 
 ### Clone rebellion and consequence
 
@@ -219,8 +219,7 @@ Retaining their Phase II clone trooper armor, clone stormtroopers initially reta
 
    [Oicunn, Lieutenant](https://web.archive.org/web/20100209181545/http://starwars.com/databank/character/ltoicunn/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/ltoicunn/index.html) is defunct)
 - *[[The Essential Guide to Warfare]]*
-
-   [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
+- [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
 
 ### Non-canon sources
 
@@ -256,4 +255,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Soldado_de_asalto_clon)
 
 - Related categories:
-- Clone stormtroopers
+- [[Category - Clone stormtroopers|Clone stormtroopers]]

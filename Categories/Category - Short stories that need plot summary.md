@@ -1,15 +1,17 @@
 ---
 title: "Category:Short stories that need plot summary"
+aliases:
+  - "Category:Short stories that need plot summary"
+source: "https://starwars.fandom.com/wiki/Category:Short_stories_that_need_plot_summary"
+revision: 14718702
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Short stories that need plot summary
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (411)
+## Pages in this category (409)
 
 - [[A Bad Feeling About This]]
 - [[A Coruscant Solstice]]
@@ -108,7 +110,6 @@ tags:
 - [[Death Star Battle (short story)]]
 - [[Desperate Measures]]
 - [[Destroy the Death Star!]]
-- [[Differences of Opinion]]
 - [[Dirty Money]]
 - [[Disapproval]]
 - [[Disturbance]]
@@ -298,7 +299,6 @@ tags:
 - [[Swoop Gangs]]
 - [[Tales from the Occlusion Zone - Out with a Bang|Tales from the Occlusion Zone: Out with a Bang]]
 - [[Tales from the Occlusion Zone - Sparks Fly|Tales from the Occlusion Zone: Sparks Fly]]
-- [[Tales from the Occlusion Zone - The Fate of Eriadu|Tales from the Occlusion Zone: The Fate of Eriadu]]
 - [[Tales from the Occlusion Zone - The Will to Fight|Tales from the Occlusion Zone: The Will to Fight]]
 - [[Termination With Extreme Prejudice]]
 - [[That's Entertainment - The Tale of Salacious Crumb|That's Entertainment: The Tale of Salacious Crumb]]

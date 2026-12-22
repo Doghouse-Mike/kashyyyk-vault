@@ -1,8 +1,8 @@
 ---
 title: "Steve Perry"
 source: "https://starwars.fandom.com/wiki/Steve_Perry"
-revision: 15679304
-archived: 2026-12-03
+revision: 15892225
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Novel authors]]"

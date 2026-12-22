@@ -3,8 +3,8 @@ title: "Scarif Deployment"
 aliases:
   - "Scarif garrison"
 source: "https://starwars.fandom.com/wiki/Scarif_Deployment"
-revision: 15532947
-archived: 2026-12-03
+revision: 15891992
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Army garrisons]]"
@@ -45,12 +45,12 @@ The **Scarif Deployment**, also known as the **Scarif garrison**, was a [[Garris
 
 ## Description
 
-![The Scarif garrison deployed reinforcements in the .|250](https://static.wikia.nocookie.net/starwars/images/7/7c/DeploytheGarrison-2025EmpCommand.png/revision/latest/scale-to-width-down/800)
+![A coastal defender member of the Scarif Deployment watches the unfold in .|250](https://static.wikia.nocookie.net/starwars/images/4/45/Acme-ShowdownonScarif.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> The Scarif garrison deployed reinforcements in the .
+> A coastal defender member of the Scarif Deployment watches the unfold in .
 
-The Scarif garrison deployed [[Death trooper division|Death]] [[Death trooper|Trooper]] reinforcements in the [[Battle of Scarif]].
+A coastal defender member of the Scarif Deployment watches the [[Battle of Scarif]] unfold in [[1 BBY]].
 
 Making up its numbers were [[Stormtrooper|stormtroopers]] and [[Coastal defender stormtrooper|coastal defender stormtroopers]], who were otherwise known as "shoretroopers,"[^UVG-1] the Scarif garrison operated in tandem with [[Orbital Command]], the [[Navy|naval]] presence [[Orbit|around]] the [[Planet|planet]].[^Rogue-One-novel-6] On the [[Planet|planet]] [[Scarif]] during the [[Imperial Era]], the [[Imperial Army]] [[Garrison|garrison]] was maintained alongside the [[Scarif Military Police garrison|garrison]] of the [[Imperial Navy]]'s [[Military Police (Imperial Navy)|Military Police]], a [[Imperial Military|military]] [[Law enforcement agency|law enforcement]] [[Corps|corps]] that made use of shore patrol [[Officer|officers]].[^Dawn-7] [[Captain]] [[TK-32028]] served in the Scarif Deployment, while [[General]] [[Sotorus Ramda]] was the deployment's commanding officer.[^UVG-1]
 

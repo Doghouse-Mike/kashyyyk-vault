@@ -1,11 +1,21 @@
 ---
 title: "Category:Task Force Aster ships"
+aliases:
+  - "Category:Task Force Aster ships"
+source: "https://starwars.fandom.com/wiki/Category:Task_Force_Aster_ships"
+revision: 12340404
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic Fifth Fleet elements]]"
+  - "[[Category - Task forces]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for ships of [[Task Force Aster]]
 
-# Task Force Aster ships
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:G%C3%B6rev_G%C3%BCc%C3%BC_Aster_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

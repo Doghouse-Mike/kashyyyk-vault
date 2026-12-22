@@ -3,14 +3,13 @@ title: "Alpha-class Xg-1 Star Wing/Legends"
 aliases:
   - "Alpha-class Xg-1 Star Wing/Legends"
   - "Alpha Class Xg-1 Star Wing"
-  - "Assault Gunboat"
   - "Imperial assault gunship"
   - "Star Wing Assault Gunboat"
   - "Xg-1"
   - "Xg-1 Starwing"
 source: "https://starwars.fandom.com/wiki/Alpha-class_Xg-1_Star_Wing/Legends"
-revision: 15793839
-archived: 2026-12-02
+revision: 15896086
+archived: 2026-12-21
 categories:
   - "[[Category - Assault ship classes]]"
   - "[[Category - Cygnus Spaceworks products]]"
@@ -224,10 +223,10 @@ The *Alpha*-class Xg-1 Star Wing is playable in [[Fantasy Flight Games]]' [[Star
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/Alpha-Klasse_Xg-1_Angriffskanonenboot%23legends)
+- [Deutsch](https://www.jedipedia.net/wiki/Alpha-Klasse_Xg-1_Sternfl%C3%BCgler)
 - [español](https://starwars.fandom.com/es/wiki/Ala_Estelar_Xg-1_clase_Alfa/Leyendas)
 - [polski](https://www.ossus.pl/biblioteka/Kanonierka_szturmowa_typu_Alpha_Xg-1_StarWing)
 - [suomi](https://www.jedipedia.fi/wiki/Alpha-luokan_Xg-1_t%C3%A4htisiipi)
 
 - Related categories:
-- Alpha-class Xg-1 Star Wings
+- [[Category - Alpha-class Xg-1 Star Wings|Alpha-class Xg-1 Star Wings]]

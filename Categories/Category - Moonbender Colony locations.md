@@ -1,11 +1,17 @@
 ---
 title: "Category:Moonbender Colony locations"
+aliases:
+  - "Category:Moonbender Colony locations"
+source: "https://starwars.fandom.com/wiki/Category:Moonbender_Colony_locations"
+revision: 14928065
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Moonbender Colony locations
+This category is for locations in [[Moonbender Colony]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

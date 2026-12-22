@@ -1,11 +1,16 @@
 ---
 title: "Category:Gorothite j'bers"
+aliases:
+  - "Category:Gorothite j'bers"
+source: "https://starwars.fandom.com/wiki/Category:Gorothite_j'bers"
+revision: 13551580
+archived: 2026-12-21
+categories:
+  - "[[Category - Gorothite culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gorothite j'bers
+This category is for all [[Gorothite - Legends|Gorothite]] [[J'ber|j'bers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Mining starship classes"
+aliases:
+  - "Category:Mining starship classes"
+source: "https://starwars.fandom.com/wiki/Category:Mining_starship_classes"
+revision: 6075646
+archived: 2026-12-22
+categories:
+  - "[[Category - Mining technology]]"
+  - "[[Category - Starship classes]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mining starship classes
+This category is for [[Mining - Legends|mining]] [[Starship - Legends|starship]] classes.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

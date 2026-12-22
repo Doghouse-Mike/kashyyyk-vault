@@ -1,11 +1,18 @@
 ---
 title: "Category:Core Worlds governments"
+aliases:
+  - "Category:Core Worlds governments"
+source: "https://starwars.fandom.com/wiki/Category:Core_Worlds_governments"
+revision: 14932965
+archived: 2026-12-21
+categories:
+  - "[[Category - Core Worlds organizations]]"
+  - "[[Category - Governments by region]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Core Worlds governments
+This category is for governments in the [[Core Worlds]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

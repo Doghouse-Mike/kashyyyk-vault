@@ -1,11 +1,23 @@
 ---
 title: "Category:Alsakanians"
+aliases:
+  - "Category:Alsakanians"
+source: "https://starwars.fandom.com/wiki/Category:Alsakanians"
+revision: 12385320
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for residents of or people from the planet of [[Alsakan - Legends|Alsakan]].
 
-# Alsakanians
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Alsakanianos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9A%E1%83%A1%E1%83%90%E1%83%99%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Alsakanl%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

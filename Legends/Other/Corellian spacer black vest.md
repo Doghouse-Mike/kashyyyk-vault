@@ -1,8 +1,8 @@
 ---
 title: "Corellian spacer black vest"
 source: "https://starwars.fandom.com/wiki/Corellian_spacer_black_vest"
-revision: 15289272
-archived: 2026-12-02
+revision: 15892232
+archived: 2026-12-21
 categories:
   - "[[Category - Apparel of Corellia]]"
   - "[[Category - Harnesses and vests]]"

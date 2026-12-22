@@ -9,8 +9,8 @@ aliases:
   - "Storm trooper commander"
   - "Stormtrooper commander"
 source: "https://starwars.fandom.com/wiki/Stormtrooper_Commander"
-revision: 15868801
-archived: 2026-12-03
+revision: 15901082
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire stormtrooper variants]]"
@@ -196,7 +196,7 @@ For their [[Battle against the Benathy (First Order)|confrontation]] with the [[
 
 ## Behind the scenes
 
-The *[[Star Wars - Visions|Star Wars: Visions]]* short "[[The Pit (short film)|The Pit]]" features a [[Unidentified Stormtrooper Commander (The Pit)|Stormtrooper Commander]], who leads an Imperial expedition to a [[Unidentified planet (The Pit)|planet]] under the hopes of locating kyber crystals.[^ThePit-73]
+The *[[Star Wars - Visions|Star Wars: Visions]]* short "[[The Pit (short film)|The Pit]]" features a [[Unidentified Stormtrooper Commander (The Pit)|Stormtrooper Commander]], who leads an Imperial expedition to a [[Unidentified planet (The Pit)|planet]] under the hopes of locating kyber crystals.[^ThePit-73] The [[The LEGO Group|LEGO]] comic "[[Best Empire Day Ever!]]" features a Stormtrooper Commander in the form of Captain [[Varin]], who wins the [[Best Employee of the Month in History]] award after winning [[Employee of the Month]] every month for a year.[^LEGOBestEmpire-74]
 
 ## Appearances
 
@@ -210,6 +210,9 @@ The *[[Star Wars - Visions|Star Wars: Visions]]* short "[[The Pit (short film)|T
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[The Greatest Assistant|The Greatest ~~Apprentice~~ Assistant]]" — [[LEGO Star Wars 126|*LEGO Star Wars* 126]]
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Best Empire Day Ever!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 
@@ -304,7 +307,8 @@ The *[[Star Wars - Visions|Star Wars: Visions]]* short "[[The Pit (short film)|T
 [^Chapter-14-70]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 14 - The Tragedy|Chapter 14: The Tragedy]]"
 [^Chapter-16-71]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 16 - The Rescue|Chapter 16: The Rescue]]"
 [^AoR-Kylo-72]: [[Age of Resistance - Kylo Ren 1|*Age of Resistance - Kylo Ren* 1]]
-[^ThePit-73]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[The Pit (short film)|The Pit]]" |
+[^ThePit-73]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[The Pit (short film)|The Pit]]"
+[^LEGOBestEmpire-74]: ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest) "[[Best Empire Day Ever!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]] |
 | --- |
 
 ## External links
@@ -318,4 +322,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%83%88%E3%83%BC%E3%83%A0%E3%83%88%E3%83%AB%E3%83%BC%E3%83%91%E3%83%BC%E3%83%BB%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%80%E3%83%BC)
 
 - Related categories:
-- Stormtrooper Commanders
+- [[Category - Stormtrooper Commanders|Stormtrooper Commanders]]

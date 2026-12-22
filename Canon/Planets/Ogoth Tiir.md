@@ -1,8 +1,8 @@
 ---
 title: "Ogoth Tiir"
 source: "https://starwars.fandom.com/wiki/Ogoth_Tiir"
-revision: 15624369
-archived: 2026-12-02
+revision: 15888896
+archived: 2026-12-21
 categories:
   - "[[Category - Astronomical objects in the Outer Rim Territories]]"
   - "[[Category - Atravis sector locations]]"
@@ -36,7 +36,7 @@ tags:
 
 ## Behind the scenes
 
-Ogoth Tiir was mentioned in the current *[[Star Wars]]* [[Canon|canon]] in *[[Servants of the Empire - The Secret Academy|Servants of the Empire: The Secret Academy]]*, a [[2015]] young readers book written by [[Jason Fry]].[^secret-2] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, **Ogoth Tiir** was mentioned in *[[Han Solo and the Corporate Sector Sourcebook]]*, a roleplaying guide written by [[Michael Allen Horne]] and published in [[November]] [[1993]].[^HSCSS-3]
+Ogoth Tiir was mentioned in the current *[[Star Wars]]* [[Canon|canon]] in *[[Servants of the Empire - The Secret Academy|Servants of the Empire: The Secret Academy]]*, a [[2015]] young readers book written by [[Jason Fry]].[^secret-2] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Ogoth Tiir - Legends|Ogoth Tiir]] was mentioned in *[[Han Solo and the Corporate Sector Sourcebook]]*, a roleplaying guide written by [[Michael Allen Horne]] and published in [[November]] [[1993]].[^HSCSS-3]
 
 ## Appearances
 

@@ -3,8 +3,8 @@ title: "Super Star Wars"
 aliases:
   - "Super Star Wars (video game)"
 source: "https://starwars.fandom.com/wiki/Super_Star_Wars"
-revision: 15602319
-archived: 2026-12-03
+revision: 15892272
+archived: 2026-12-21
 categories:
   - "[[Category - 1992 releases]]"
   - "[[Category - Legends console and computer games]]"
@@ -52,8 +52,6 @@ The game's manual added a number of names and details not spelled out in the gam
 *Super Star Wars* generally follows the [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] plot closely, with some changes made to suit a platform action game. Characters have to fight their way from scene to scene. Instead of simply buying the [[Droid|droids]] from the [[Jawa - Legends|Jawas]], [[Luke Skywalker - Legends|Luke Skywalker]] meets [[C-3PO - Legends|C-3PO]] in the desert, then fights his way into and through the Jawa [[Sandcrawler - Legends|Sandcrawler]] to rescue [[R2-D2 - Legends|R2-D2]]. The player characters, not [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], shut down the [[Tractor beam - Legends|tractor beam]] after fighting a number of enemies.
 
 The player is able to initially control Luke Skywalker, then can choose [[Han Solo - Legends|Han Solo]] or [[Chewbacca - Legends|Chewbacca]] as the game progresses. Other levels have players control Luke's [[X-34 landspeeder - Legends|landspeeder]] and an X-wing fighter.
-
-At one point, the game was to include a [[Garbage Compactor 3263827|garbage compactor]] level, where the [[Dianoga - Legends|Dianoga]] would likely be the boss. Early press images included a screenshot from that scene.[^EGM37-4]
 
 ### Levels
 
@@ -135,6 +133,10 @@ The game's manual refers to many Cantina aliens by their individual names, but s
 
 \
 
+## Development
+
+At one point, the game was to include a [[Garbage Compactor 3263827|garbage compactor]] level, where the [[Dianoga - Legends|Dianoga]] would likely be the boss. Early press images included a screenshot from that scene.[^EGM37-4] According to video game artist [[Paul Mica]], a space level featuring a [[Star Destroyer - Legends|Star Destroyer]] was partially developed for the game, including the *Millennium Falcon* flying alongside the Imperial ship and destroying its cannons. That level was ultimately scrapped because the game did not have enough space to include it.[^Adventurer-12-5]
+
 ## Media
 
 ### Content gallery
@@ -174,7 +176,7 @@ Screenshot of the unused garbage compactor level
 
 Crew
 
-| **LucasArts Game Team**   - Direction and Design by [[Kalani Streicher]] - Art Supervision by [[Harrison Fong]] - Animation Supervision by [[Jon Knoles]] - Art and Animation by Jon Knoles, Harrison Fong, Paul Mica, James Dollar, Avril Harrison, Armand Cabrera, [[Peter Chan]], Larry Ahern, Anson Jew - Quality Assurance Supervision by Wayne Cline - Lead Testing by David Popovich - Product Marketing by Mary Bihr - Produced by Kalani Streicher - Package Design by Moore & Price Design Group, Inc. - Manual Design and Layout by Mark Shepard   **Sculptured Software, Inc. Team**   - Programmed by [[Peter Ward]] - Music and Sound Effects arranged and performed by [[Paul Webb]] - Art and Animation by Mike Lott, Lance Thornblad, Les Pardew, Lorin Nelson, Rob Kemp, Joe Hitchens - Additional Programming by Steve Aquirre and Adam Clayton - Additional Music and Sound Effects by Mark Ganus - Project Management by Hal Rushton |
+| **LucasArts Game Team**   - Direction and Design by [[Kalani Streicher]] - Art Supervision by [[Harrison Fong]] - Animation Supervision by [[Jon Knoles]] - Art and Animation by Jon Knoles, Harrison Fong, [[Paul Mica]], James Dollar, Avril Harrison, Armand Cabrera, [[Peter Chan]], Larry Ahern, Anson Jew - Quality Assurance Supervision by Wayne Cline - Lead Testing by David Popovich - Product Marketing by Mary Bihr - Produced by Kalani Streicher - Package Design by Moore & Price Design Group, Inc. - Manual Design and Layout by Mark Shepard   **Sculptured Software, Inc. Team**   - Programmed by [[Peter Ward]] - Music and Sound Effects arranged and performed by [[Paul Webb]] - Art and Animation by Mike Lott, Lance Thornblad, Les Pardew, Lorin Nelson, Rob Kemp, Joe Hitchens - Additional Programming by Steve Aquirre and Adam Clayton - Additional Music and Sound Effects by Mark Ganus - Project Management by Hal Rushton |
 | --- |
 
 Special thanks
@@ -251,6 +253,7 @@ Miscellanea
 [^Instructions-2]: *Super Star Wars* Instruction Booklet
 [^GameSecrets-3]: *[[Super Star Wars Official Game Secrets]]*
 [^EGM37-4]: "*Super Star Wars* - EGM Preview!". *Electronic Gaming Monthly*, No. 37. ([web archive](https://archive.org/details/Electronic_Gaming_Monthly_37/mode/2up))
+[^Adventurer-12-5]: "[[¿Lucas Who_|¿Lucas Who?]]" — [[The Adventurer 12|*The Adventurer* 12]]
 
 ## External links
 

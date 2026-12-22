@@ -1,15 +1,25 @@
 ---
 title: "Category:Gloves"
+aliases:
+  - "Category:Gloves"
+source: "https://starwars.fandom.com/wiki/Category:Gloves"
+revision: 15288873
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by type]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Glove|gloves]] and [[Gauntlet|gauntlets]] worn for function or fashion.
 
-# Gloves
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Guantes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%94%E1%83%9A%E1%83%97%E1%83%90%E1%83%97%E1%83%9B%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (72)
+## Pages in this category (74)
 
 - [[Accuracy gloves]]
 - [[Adarian traveler's wristwraps]]
@@ -24,6 +34,8 @@ tags:
 - [[Bracer computer]]
 - [[Brejik's gloves]]
 - [[Calling glove]]
+- [[Category - Gauntlets|Category:Gauntlets]]
+- [[Category - Glove and knuckle weaponry|Category:Glove and knuckle weaponry]]
 - [[Climbing Boot and Glove Set]]
 - [[Darth Vader's armor]]
 - [[Darth Vader's armor - Legends|Darth Vader's armor/Legends]]

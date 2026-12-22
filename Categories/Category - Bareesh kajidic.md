@@ -1,11 +1,16 @@
 ---
 title: "Category:Bareesh kajidic"
+aliases:
+  - "Category:Bareesh kajidic"
+source: "https://starwars.fandom.com/wiki/Category:Bareesh_kajidic"
+revision: 15048684
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bareesh kajidic
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

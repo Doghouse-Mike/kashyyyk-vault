@@ -1,11 +1,16 @@
 ---
 title: "Category:Clan Varad"
+aliases:
+  - "Category:Clan Varad"
+source: "https://starwars.fandom.com/wiki/Category:Clan_Varad"
+revision: 7667761
+archived: 2026-12-21
+categories:
+  - "[[Category - Mandalorians by clan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Clan Varad
+[[Mandalorian - Legends|Mandalorians]] of [[Clan Varad]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,21 +1,43 @@
 ---
 title: "Category:Energy technology"
+aliases:
+  - "Category:Energy technology"
+source: "https://starwars.fandom.com/wiki/Category:Energy_technology"
+revision: 11967390
+archived: 2026-12-21
+categories:
+  - "[[Category - Technology by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for types of technology relating to energy creation, collection, or transferal.
 
-# Energy technology
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%9C%E1%83%94%E1%83%A0%E1%83%92%E1%83%9D%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Enerji_teknolojisi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (112)
+## Pages in this category (123)
 
 - [[Alternating polarizer]]
 - [[Blaster cannon energizer]]
 - [[Booster - Legends|Booster/Legends]]
 - [[Breeze Globe]]
 - [[Capacitor - Legends|Capacitor/Legends]]
+- [[Category - Dams|Category:Dams]]
+- [[Category - Electricity technology|Category:Electricity technology]]
+- [[Category - Energy cells and power cells|Category:Energy cells and power cells]]
+- [[Category - Energy weaponry|Category:Energy weaponry]]
+- [[Category - Force field technology|Category:Force field technology]]
+- [[Category - Fuels|Category:Fuels]]
+- [[Category - Power converters|Category:Power converters]]
+- [[Category - Power pack rechargers|Category:Power pack rechargers]]
+- [[Category - Powerplants|Category:Powerplants]]
+- [[Category - Reactors and power generators|Category:Reactors and power generators]]
+- [[Category - Starship power systems|Category:Starship power systems]]
 - [[Charging array]]
 - [[Choah Belt fuel refinery - Legends|Choah Belt fuel refinery/Legends]]
 - [[Cyberfuse]]

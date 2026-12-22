@@ -1,11 +1,17 @@
 ---
 title: "Category:Enu"
+aliases:
+  - "Category:Enu"
+source: "https://starwars.fandom.com/wiki/Category:Enu"
+revision: 7682651
+archived: 2026-12-21
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Enu
+This category is for [[Enu]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Glii"
   - "Obratuk"
 source: "https://starwars.fandom.com/wiki/Obratuk_Glii"
-revision: 15878433
-archived: 2026-12-02
+revision: 15891429
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedi Masters during the High Republic Era]]"
@@ -37,6 +37,13 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Jedi Order]][^HRA-6-3] |
 > | Apprentices | • [[Farzala Tarabal]][^HRA-6-3]<br>• At least five other [[Padawan]] learners[^HRA-7-5] |
+
+> "*Ah, young Farzala, you are afraid, you say? Let me tell you, fear is not the enemy.\
+> "I thought fear was the enemy. That it leads to the Dark Side!"\
+> "Yes, yes, all this is true, young Farzala. But fear is also one of the great teachers, you know? How can we learn about something we've never felt? We cannot let fear rule us, hm? Each time we feel fear, it is an opportunity to become better at overcoming fear. Do you know why I carry so many lightsabers, young Farzala?*"
+>
+> ―Obratuk Glii and Farzala Tarabal
+>
 
 **Obratuk Glii** was a [[Gender|male]] [[Parwan]] [[Jedi Master]] who lived during the [[Fall of the Old Republic]] and the [[High Republic Era]].
 

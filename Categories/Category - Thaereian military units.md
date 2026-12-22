@@ -1,11 +1,18 @@
 ---
 title: "Category:Thaereian military units"
+aliases:
+  - "Category:Thaereian military units"
+source: "https://starwars.fandom.com/wiki/Category:Thaereian_military_units"
+revision: 13139259
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Thaere]]"
+  - "[[Category - Military units by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thaereian military units
+This category is for units of the [[Thaereian military]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

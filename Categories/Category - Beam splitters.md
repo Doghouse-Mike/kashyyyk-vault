@@ -1,11 +1,16 @@
 ---
 title: "Category:Beam splitters"
+aliases:
+  - "Category:Beam splitters"
+source: "https://starwars.fandom.com/wiki/Category:Beam_splitters"
+revision: 10713037
+archived: 2026-12-21
+categories:
+  - "[[Category - Weapon attachments]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Beam splitters
+This category is for [[Beam splitter|beam splitters]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

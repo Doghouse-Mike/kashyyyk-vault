@@ -1,11 +1,19 @@
 ---
 title: "Category:Mos Shuuta locations"
+aliases:
+  - "Category:Mos Shuuta locations"
+source: "https://starwars.fandom.com/wiki/Category:Mos_Shuuta_locations"
+revision: 15178325
+archived: 2026-12-22
+categories:
+  - "[[Category - Tatooine locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Mos Shuuta locations
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Mos_Shuuta)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

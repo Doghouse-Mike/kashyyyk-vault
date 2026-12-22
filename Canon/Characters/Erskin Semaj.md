@@ -3,8 +3,8 @@ title: "Erskin Semaj"
 aliases:
   - "Semaj"
 source: "https://starwars.fandom.com/wiki/Erskin_Semaj"
-revision: 15812181
-archived: 2026-12-02
+revision: 15898305
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Military members]]"
   - "[[Category - Canon articles]]"
@@ -39,7 +39,7 @@ tags:
 > | Eye color | Brown[^Secret-Cargo-3] |
 > | Skin color | Tan[^Secret-Cargo-3] |
 > | **Family information** | |
-> | Family | Semaj family[^Harvest-1] |
+> | Family | [[Semaj family]][^Harvest-1] |
 > | Parent(s) | • [[Erskin Semaj's father]][^Harvest-1]<br>• [[Erskin Semaj's mother]][^Harvest-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Axis network]][^Welcome-4]<br>• [[Alliance to Restore the Republic]][^Secret-Cargo-3]<br>• [[Alliance Military]][^The-Occupation-5] |
@@ -50,9 +50,9 @@ tags:
 > ―Erskin Semaj and Kleya Marki, to Cassian Andor
 >
 
-**Erskin Semaj** was a [[Human|human]] [[Gender|male]] [[Commander|commander]] who served as an [[Aide|aide]] to [[Senator]] [[Mon Mothma]] in the [[Galactic Empire|Imperial]] [[Galactic Senate]] and in her [[Early rebellion against the Galactic Empire|rebellious affairs]], while secretly operating as an agent of [[Luthen Rael]]'s [[Axis network]]. He played a pivotal role in [[Escape from the Senate|Mothma's escape]] from [[Coruscant]], working alongside [[Captain]] [[Cassian Jeron Andor|Cassian Andor]] immediately after her public condemnation of [[Galactic Emperor|Emperor]] [[Darth Sidious|Palpatine]].
+**Erskin Semaj** was a [[Human|human]] [[Gender|male]] who served as an [[Aide|aide]] to [[Senator]] [[Mon Mothma]] and assisted in her [[Early rebellion against the Galactic Empire|rebel activities]] against the [[Galactic Empire]]. In secret, he also worked for [[Luthen Rael]] as part of his [[Axis network|rebel network]].
 
-Semaj collaborated with [[Gold Squadron (Rebel Alliance)|Gold Squadron]] and [[Hera Syndulla]]'s rebel cell, [[Phoenix Squadron]], during the [[Operation Handoff|mission]] to escort Mothma to [[Dantooine]] to rally a unified [[Rebel Alliance Navy|rebel fleet]]. Afterwards, he remained a loyal servant to Mothma in the [[Alliance to Restore the Republic]].
+After Mothma publicly condemned [[Galactic Emperor|Emperor]] [[Darth Sidious|Palpatine]], Semaj, alongside [[Captain]] [[Cassian Jeron Andor|Cassian Andor]], helped Mothma [[Escape from the Senate|escape]] [[Coruscant]]. Semaj worked with [[Gold Squadron (Rebel Alliance)|Gold Squadron]] in their [[Operation Handoff|mission]] to escort Mothma to [[Dantooine]] where she rallied a unified [[Rebel Alliance Navy|rebel fleet]]. Afterward, he continued to serve Mothma in the [[Alliance to Restore the Republic]].
 
 ## Biography
 
@@ -64,18 +64,18 @@ Semaj collaborated with [[Gold Squadron (Rebel Alliance)|Gold Squadron]] and [[H
 > ―Luthen Rael and Erskin Semaj
 >
 
-Erskin Semaj was a [[Human|human]] [[Gender|male]] [[Reproduction|born]] on the [[Planet|planet]] [[Naboo]] to a [[Chandrilan]] [[Erskin Semaj's father|father]] and a [[Ghorman (people)|Ghorman]] [[Erskin Semaj's mother|mother]], the latter being a woman his father had an affair with.[^Harvest-1] After his mother’s [[Death|death]], Semaj was taken in by [[Galactic Empire|Imperial]] [[Senator]] [[Mon Mothma]] and became her [[Aide|aide]].[^DB-2]
+Erskin Semaj was a [[Human|human]] [[Gender|male]] [[Reproduction|born]] on the [[Planet|planet]] [[Naboo]] to a [[Marriage|married]] [[Chandrilan]] [[Erskin Semaj's father|father]] and a [[Ghorman (people)|Ghorman]] [[Erskin Semaj's mother|woman]] whom his father had an affair with, a scandal that left [[Semaj family|their family]] unwelcome on either world.[^Harvest-1] After his mother's [[Death|death]], Semaj was taken into [[Senator]] [[Mon Mothma]]'s care and began working as her [[Aide|aide]] and attaché.[^DB-2]
 
-By [[4 BBY]], Semaj served as Mothma’s senatorial attaché. That [[Standard year|year]], he attended the [[Wedding of Stekan Sculdun and Leida Mothma]] on [[Chandrila]], assisting Mothma in welcoming guests and addressing a parking issue involving the [[Governor|governor]]'s new [[Speeder|speeder]].[^One-Year-Later-6] Two [[Standard day|days]] later, during the post-wedding party, he spoke with [[Luthen Rael]], a collaborator with Mothma in the [[Axis network|burgeoning rebellion]].[^Harvest-1] Rael recruited Semaj to work covertly for him while continuing to serve Mothma. Semaj remained devoted to the senator, protecting her in ways she was unaware of.[^Welcome-4]
+In [[4 BBY]], Semaj attended the [[Wedding of Stekan Sculdun and Leida Mothma|wedding]] of [[Stekan Sculdun]] and [[Leida Mothma]] at the [[Mothma Estate]] on [[Chandrila]], where he assisted Senator Mothma in welcoming guests and addressed a parking issue involving [[Governor]] [[Klavin]]'s [[Starship|starship]].[^One-Year-Later-6] Two [[Standard day|days]] later, during the post-wedding party, Semaj socialized with the [[Antiques dealer|antique dealer]] [[Luthen Rael]], a collaborator in Mothma's secret [[Early rebellion against the Galactic Empire|rebel activities]] against the [[Galactic Empire]].[^Harvest-1] After the event, Rael recruited Semaj to work for him directly in his own [[Axis network|rebel network]], where he worked behind the scenes to assist Mothma on Rael's behalf without her knowledge.[^Welcome-4]
 
-![Erskin Semaj accompanies Mon Mothma during a vote run|240](https://static.wikia.nocookie.net/starwars/images/9/9d/Erskin_and_mon.png/revision/latest/scale-to-width-down/800)
+![Erskin Semaj accompanied Mon Mothma during a vote run.|240](https://static.wikia.nocookie.net/starwars/images/9/9d/Erskin_and_mon.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Erskin Semaj accompanies Mon Mothma during a vote run
+> Erskin Semaj accompanied Mon Mothma during a vote run.
 
-Erskin Semaj accompanies Mon Mothma during a vote run
+Erskin Semaj accompanied Mon Mothma during a vote run.
 
-During [[Senate Investiture|Senate Investiture Week]] in [[3 BBY]], Semaj accompanied Mothma as she sought votes to repeal the [[Public Order Resentencing Directive]]. He walked with her as she unsuccessfully attempted to persuade a [[Unidentified Tarsunt senator|Tarsunt senator]], while he himself spoke with an [[Ottegan]].[^Been-to-Ghorman--7] The following day, during the [[Oathkeeper|Imperial Oath]] recitation in the Senate, Semaj was at Mothma’s side as she stormed out of the [[Convocation Chambers]].[^Evening-8]
+In [[3 BBY]], during [[Senate Investiture]] [[Standard week|Week]], Semaj accompanied Mothma at the [[Imperial Plaza]] as she sought votes to repeal the [[Public Order Resentencing Directive]]. While Mothma unsuccessfully attempted to persuade a [[Unidentified Tarsunt senator|Tarsunt senator]], Semaj spoke with an [[Ottegan]].[^Been-to-Ghorman--7] The next day, while the [[Unidentified Oathkeeper|Oathkeeper]] led a chant of an oath of allegiance to the Empire in the [[Imperial Senate Building]], Semaj followed Mothma as she stormed out of the [[Convocation Chambers]].[^Evening-8]
 
 ### Ghorman Massacre
 
@@ -85,16 +85,16 @@ During [[Senate Investiture|Senate Investiture Week]] in [[3 BBY]], Semaj accomp
 > ―Mon Mothma and Luthen Rael
 >
 
-![Semaj secretly arranges Mothma to meet with Luthen.|250](https://static.wikia.nocookie.net/starwars/images/f/fe/MonMothmaSenateOffice-WelcomeToTheRebellion.jpg/revision/latest/scale-to-width-down/800)
+![Semaj secretly arranged Mothma to meet with Luthen.|250](https://static.wikia.nocookie.net/starwars/images/f/fe/MonMothmaSenateOffice-WelcomeToTheRebellion.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Semaj secretly arranges Mothma to meet with Luthen.
+> Semaj secretly arranged Mothma to meet with Luthen.
 
-Semaj secretly arranges Mothma to meet with Luthen.
+Semaj secretly arranged Mothma to meet with Luthen.
 
-In [[2 BBY]], the Empire began [[Ghorman Massacre|slaughtering]] the Ghorman people, justifying the massacre as the suppression of a supposed insurrection.[^Who-Are-You--9] That night, while Senator Mothma prepared a speech to condemn the killings, Semaj discovered a hidden [[Listening device|listening device]] in her office. Suspecting further surveillance, he advised Mothma to rehearse her speech in the [[Imperial Plaza|Senate Plaza]] while he continued searching for additional devices.[^Welcome-4]
+In [[2 BBY]],[^Who-Are-You--9] a day after the Empire carried out a [[Ghorman Massacre|massacre]] on the planet [[Ghorman]], Senator Mothma prepared a speech condemning the killings. In her [[Mon Mothma's Senate office|Senate office]], Semaj discovered a hidden [[Listening device|listening device]] planted by the [[Imperial Security Bureau]]. Suspecting futher surveillance and secretly acting on Rael's orders, he advised Mothma to rehearse her speech in the Senate Plaza while he searched for additional devices.[^Welcome-4]
 
-At dawn, Mothma returned, having learned from Rael that Semaj had secretly aided the [[Axis network]] for two years. Semaj admitted his involvement, claiming he had tried to protect her. Feeling betrayed, Mothma dismissed him. Semaj expressed his gratitude for the opportunity to work for her and left.[^Welcome-4]
+At dawn, Mothma returned to her office, having learned from Rael that Semaj had been working for his rebel network for the previous two years. Semaj admitted his involvement, and Mothma, feeling betrayed, dismissed him from her service. He told her that it had been an honor to work for her and left.[^Welcome-4]
 
 #### Escape from the Senate
 
@@ -104,18 +104,18 @@ At dawn, Mothma returned, having learned from Rael that Semaj had secretly aided
 > ―Erskin Semaj and Cassian Andor
 >
 
-As Semaj walked to the [[Imperial Senate Building|Senate Building]], Axis operative [[Kleya Marki]] contacted him. Struggling emotionally, Semaj could not confirm whether Mothma would proceed with her speech. Inside the building, he encountered [[Cassian Jeron Andor|Cassian Andor]], who planned to extract Mothma from [[Coruscant]] after her speech so she could flee to the [[Great Temple|rebel base]] on [[Yavin 4]]. Recognizing Andor, they rushed to a media lobby to await the speech. Aware that a previously planned extraction team organized by Senator [[Bail Prestor Organa|Bail Organa]] had been compromised by the [[Imperial Security Bureau]], Semaj watched a pair of unknown individuals with suspicion as they waited nearby.[^Welcome-4]
+As he left Mothma's office, Semaj was contacted by fellow Rael operative [[Kleya Marki]]. He could not confirm to her whether Mothma would proceed with her speech after learning of his betrayal. Inside the Senate Building, he encountered [[Cassian Jeron Andor|Cassian Andor]] disguised as a [[Journalist|journalist]]. Rael had instructed Andor to extract Mothma from [[Coruscant]] after her speech so that she could be safely delivered to the [[Great Temple|rebel base]] on [[Yavin 4]]. Recognizing each other, the two confirmed their identities and rushed to a media lobby to await the speech. Aware that a previously planned [[Bail Organa's resistance movement|extraction team]] organized by Senator [[Bail Prestor Organa|Bail Organa]] had been compromised by the ISB, Semaj watched a pair of unknown individuals waiting nearby with suspicion.[^Welcome-4]
 
-![Beska attempts to arrest Mothma as they flee the senate building.|250](https://static.wikia.nocookie.net/starwars/images/0/08/Andor-EscapeFromTheSenate.png/revision/latest/scale-to-width-down/800)
+![Beska attempted to arrest Mothma as she fled the Senate Building.|250](https://static.wikia.nocookie.net/starwars/images/0/08/Andor-EscapeFromTheSenate.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Beska attempts to arrest Mothma as they flee the senate building.
+> Beska attempted to arrest Mothma as she fled the Senate Building.
 
-Beska attempts to arrest Mothma as they flee the senate building.
+Beska attempted to arrest Mothma as she fled the Senate Building.
 
-Mothma delivered her speech, mourning the death of truth in the Imperial Senate and denouncing the Empire’s actions on Ghorman as genocide, directly placing the blame on [[Emperor]] [[Darth Sidious|Sheev Palpatine]]. Afterward, Andor brought Mothma into the lobby, where [[Journalist|journalists]] swarmed her. Semaj helped clear the crowd, but an ISB agent, [[Beska]], revealed her identity and attempted to arrest Mothma. Semaj distracted the agent by shouting that she was a rebel spy, allowing Andor to shoot and prevent the arrest. Armed with the agent’s [[Blaster|blaster]], Semaj urged Andor to escape with Mothma while he handled the crowd.[^Welcome-4]
+After her speech denouncing [[Emperor]] [[Darth Sidious|Sheev Palpatine]], Mothma was brought into the lobby by Andor, where journalists swarmed her. There, Semaj reunited with Mothma and helped clear the crowd. An ISB agent who had infiltrated Organa's team, [[Beska]], revealed her identity and attempted to arrest Mothma. Semaj distracted the agent by shouting that she was a rebel [[Spy|spy]], allowing Andor to take advantage of the confusion and shoot Beska. Semaj grabbed the agent's [[Blaster|blaster]] and held down the area, urging Andor to escape with Mothma.[^Welcome-4]
 
-[[Stormtrooper|Stormtroopers]] soon arrived, but in the chaos, Semaj slipped past them and escaped before the building was locked down. That evening, the group reunited at Rael’s [[Axis network safehouse|safehouse]]. When Semaj asked if Mothma was all right, she smiled, signaling a reborn trust. Semaj and Marki explained to Andor that the rebels planned to rewrite the story of Mothma’s escape and would use a Yavin escort to relocate her to the rebel base after [[Declaration of the Rebel Alliance|another speech]].[^Welcome-4]
+[[Stormtrooper|Stormtroopers]] soon arrived, but in the chaos, Semaj escaped before the building was locked down. That evening, after regrouping at Rael's [[Axis network safehouse|safehouse]], he welcomed Andor and Mothma upon their arrival. Semaj and Marki then explained to Andor that the [[Massassi Group]] planned to rewrite the story of Mothma's escape and would use a Yavin escort to finally deliver her to Yavin 4 after [[Declaration of the Rebel Alliance|another speech]].[^Welcome-4]
 
 #### Gold Squadron escort
 
@@ -124,11 +124,11 @@ Mothma delivered her speech, mourning the death of truth in the Imperial Senate 
 > ―Erskin Semaj, to Hera Syndulla
 >
 
-After [[Escape from the Senate|escaping the Senate]], Semaj and [[Gold Squadron (Rebel Alliance)|Gold Squadron]] accompanied Mothma into hiding aboard her [[Taylander shuttle]],[^Secret-Cargo-3] the *[[Chandrila Mistress]]*,[^Chandrila-Mistress-DB-10] escorted by [[BTL-A4 Y-wing assault starfighter - bomber|Y-wing starfighters]]. With Mothma and her rebels now fugitives, Senator Organa coordinated a deep-space rendezvous with [[Phoenix Leader]] [[Hera Syndulla]] and her crew, the [[Spectres]], to refuel their vessels.[^Secret-Cargo-3]
+After [[Escape from the Senate|escaping the Senate]], Semaj and the Yavin-sent [[Gold Squadron (Rebel Alliance)|Gold Squadron]] accompanied Mothma into hiding aboard her [[Taylander shuttle]],[^Secret-Cargo-3] the *[[Chandrila Mistress]]*,[^Chandrila-Mistress-DB-10] escorted by [[BTL-A4 Y-wing assault starfighter - bomber|Y-wing starfighters]]. With Mothma and her rebels now fugitives, Senator Organa coordinated a deep-space rendezvous with [[Phoenix Leader]] [[Hera Syndulla]] and her crew, the [[Spectres]], to [[Fuel|refuel]] their vessels.[^Secret-Cargo-3]
 
 Once Mothma’s freighter docked with Hera's [[VCX-100 light freighter]], the *[[Ghost]]*, Semaj and [[Gold Leader]] [[Captain]] [[Jon Vander]] boarded the rebel ship. The two met Hera and her crew, [[Garazeb Orrelios]], [[Ezra Bridger]], and the [[Astromech droid|astromech droid]] [[C1-10P|Chopper]]. When Ezra asked about Semaj about their cargo, he told them they were not allowed to board the *Chandrila Mistress* due to security concerns. The *Ghost* then began refueling the Y-wing escorts.[^Secret-Cargo-3]
 
-During refueling, a dispute arose between [[Gold Two (rebellion)|Gold Two]] and the Spectres over secrecy and tactics. Semaj mediated, suggesting an earlier [[X3-13|tactical infiltration pod]] was likely hunting them. When an [[Arquitens-class command cruiser|*Arquitens*-class command cruiser]] and a [[Gozanti-class cruiser|*Gozanti*-class cruiser]] exited [[Hyperspace|hyperspace]] and damaged Mothma’s ship, Semaj, Mothma, and the remaining crew fled aboard the *Ghost*. Alongside the Y-wing escorts, they fled to the [[Archeon Nebula]].[^Secret-Cargo-3]
+During refueling, a dispute arose between [[Gold Two (rebellion)|Gold Two]] and the Spectres over secrecy and tactics. Semaj mediated, suggesting an earlier [[X3-13|tactical infiltration pod]] was likely hunting them. When an [[Arquitens-class command cruiser|*Arquitens*-class command cruiser]] and a [[Gozanti-class cruiser|*Gozanti*-class cruiser]] exited [[Hyperspace|hyperspace]] and damaged Mothma’s ship, Semaj, Mothma, and the remaining crew evacuated to the *Ghost*. Alongside the Y-wing escorts, they fled to the [[Archeon Nebula]].[^Secret-Cargo-3]
 
 #### Birth of the Alliance
 
@@ -138,12 +138,12 @@ During refueling, a dispute arose between [[Gold Two (rebellion)|Gold Two]] and 
 > ―Erskin Semaj and Mon Mothma
 >
 
-![Semaj sits aboard the Ghost while Mon Mothma delivers her speech.|250](https://static.wikia.nocookie.net/starwars/images/5/5e/Secret_Cargo.jpg/revision/latest/scale-to-width-down/800)
+![Semaj sat aboard the Ghost while Mon Mothma delivered her speech.|250](https://static.wikia.nocookie.net/starwars/images/5/5e/Secret_Cargo.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Semaj sits aboard the Ghost while Mon Mothma delivers her speech.
+> Semaj sat aboard the Ghost while Mon Mothma delivered her speech.
 
-Semaj sits aboard the *Ghost* while Mon Mothma delivers her speech.
+Semaj sat aboard the *Ghost* while Mon Mothma delivered her speech.
 
 After their escape, Semaj urged Mothma to abandon the mission and retreat to a safe hiding place on Chandrila, but she refused, insisting her presence at [[Dantooine]] was essential. She briefed the rebels on her plan to unite rebel factions into a [[Alliance to Restore the Republic|Rebel Alliance]]. After evading an Imperial [[Operation Handoff|trap]] in the Archeon Nebula,[^Secret-Cargo-3] Semaj offered to help [[Hendri Underholt]], another of Mothma's aides, escape the Empire. Less than an [[Standard hour|hour]] later,[^Rebel-Files-11] the rebels reached Dantooine, where Mothma delivered her speech to the assembled [[Rebel Alliance Navy|rebel fleet]].[^Secret-Cargo-3]
 
@@ -154,9 +154,9 @@ After their escape, Semaj urged Mothma to abandon the mission and retreat to a s
 > ―Erskin Semaj, to Ezra Bridger
 >
 
-![Semaj speaks with General Dodonna.|250](https://static.wikia.nocookie.net/starwars/images/4/4a/Hera_and_Mon_Mothma_Crawler_Commandeers.jpg/revision/latest/scale-to-width-down/800)
+![Semaj spoke with General Dodonna.|250](https://static.wikia.nocookie.net/starwars/images/4/4a/Hera_and_Mon_Mothma_Crawler_Commandeers.jpg/revision/latest/scale-to-width-down/800)
 
-Semaj speaks with General Dodonna.
+Semaj spoke with General Dodonna.
 
 In [[1 BBY]], Phoenix Squadron arrived on Yavin 4 aboard the *Ghost*, where Semaj informed them that Senator Mothma had requested a meeting to discuss intelligence from [[Lothal resistance group]] leader [[Ryder Azadi]]. The Empire was testing a [[TIE - D Defender Elite|new kind]] of [[TIE - d 'Defender' Multi-Role Starfighter|TIE/d "Defender" Multi-Role Starfighter]]. The Spectres accepted the mission, infiltrating [[Lothal]] with the help of [[Crime lord|crime lord]] [[Cikatro Vizago]].[^The-Occupation-5]
 

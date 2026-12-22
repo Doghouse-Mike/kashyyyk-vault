@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Kligson's Moon"
+aliases:
+  - "Category:Battles of Kligson's Moon"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Kligson's_Moon"
+revision: 15438443
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Grohl sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Kligson's Moon
+Battles, missions, conflicts, etc. on or around [[Kligson's Moon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

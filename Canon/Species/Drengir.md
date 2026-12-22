@@ -3,8 +3,8 @@ title: "Drengir"
 aliases:
   - "The Drengir"
 source: "https://starwars.fandom.com/wiki/Drengir"
-revision: 15848403
-archived: 2026-12-02
+revision: 15894474
+archived: 2026-12-21
 categories:
   - "[[Category - Botanical sentient species]]"
   - "[[Category - Canon articles]]"
@@ -51,7 +51,7 @@ tags:
 > ―A Drengir gives Keeve Trennis an ultimatum
 >
 
-The **Drengir** (pronounced /[dʒɹɛnˈɡɪər](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) were a [[Plant|plant]]-like [[Species|species]] of [[Sentience|sentient]], amorphous [[Diet|carnivores]] from the [[Wild Space]] [[Planet|planet]] [[Mulita]] who threatened to reap [[Drengir crisis|harvest]] across the [[Galactic Frontier]] during the [[High Republic Era]]. With twisted tentacles and a [[Mouth|maw]] arrayed with [[Tooth|teeth]], the avaricious creatures shared a collective consciousness known as the root-mind that could dominate and corrupt other minds—even those of [[Jedi]]. The [[Jedi Knight|Jedi Knights]] feared the Drengir as [[Foodstuff|meat]] was their sole desire, and they spread a [[Dark side of the Force|darkness]] so great it perturbed and swayed [[Jedi Knight|Jedi Knights]] into their own collective mind, inflaming the chaos and imbalance upon which the Drengir thrived.
+The **Drengir** were a [[Plant|plant]]-like [[Species|species]] of [[Sentience|sentient]], amorphous [[Diet|carnivores]] from the [[Wild Space]] [[Planet|planet]] [[Mulita]] who threatened to reap [[Drengir crisis|harvest]] across the [[Galactic Frontier]] during the [[High Republic Era]]. With twisted tentacles and a [[Mouth|maw]] arrayed with [[Tooth|teeth]], the avaricious creatures shared a collective consciousness known as the root-mind that could dominate and corrupt other minds—even those of [[Jedi]]. The [[Jedi Knight|Jedi Knights]] feared the Drengir as [[Foodstuff|meat]] was their sole desire, and they spread a [[Dark side of the Force|darkness]] so great it perturbed and swayed [[Jedi Knight|Jedi Knights]] into their own collective mind, inflaming the chaos and imbalance upon which the Drengir thrived.
 
 With an aptitude for healing, the Drengir were largely impervious to the scorches of blasters and singes of [[Lightsaber|lightsabers]]. When seared in half by the blade of a lightsaber, a Drengir could simply reform with two animated bodies. In the aftermath of the [[Great Hyperspace Disaster]], the Drengir [[Drengir crisis|spread]] in search of food, although they lacked the scheming nature and power structure of the anarchistic [[Nihil]] marauders that battled the [[Galactic Republic]].
 
@@ -71,7 +71,7 @@ Reflecting hues of green, the plant-like carnivores pursued their purpose of con
 
 A wampa falls victim to the maw of a towering Drengir.
 
-An amorphous [[Diet|carnivorous]] [[Sentience|sentient]] [[Species|species]] that resembled [[Plant|plants]],[^DB-8] the Drengir (pronounced /[dʒɹɛnˈɡɪər](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/)[^Video-3] were born of darkness, hatred, and pain.[^DL-2] With [[Color|color]] in various hues of green and brown and an array of [[Tooth|teeth]], they possessed numerous tentacles and thorns.[^DB-8] The latter secreted deadly [[Poison|poisons]],[^ItD-4] and the mere presence of the Drengir inspired dread,[^DL-2] casting an intent and focused "[[Dark side of the Force|shadow]]" that was perceivable by sentients,[^ItD-4] even those not [[Force-sensitive|attuned]] to the currents of [[The Force|the Force]]. Plants were also affected by the Drengir's presence; the branches of plants near the creatures curled away, tainted and blackened.[^DL-2]
+An amorphous [[Diet|carnivorous]] [[Sentience|sentient]] [[Species|species]] that resembled [[Plant|plants]],[^DB-8] the Drengir[^Video-3] were born of darkness, hatred, and pain.[^DL-2] With [[Color|color]] in various hues of green and brown and an array of [[Tooth|teeth]], they possessed numerous tentacles and thorns.[^DB-8] The latter secreted deadly [[Poison|poisons]],[^ItD-4] and the mere presence of the Drengir inspired dread,[^DL-2] casting an intent and focused "[[Dark side of the Force|shadow]]" that was perceivable by sentients,[^ItD-4] even those not [[Force-sensitive|attuned]] to the currents of [[The Force|the Force]]. Plants were also affected by the Drengir's presence; the branches of plants near the creatures curled away, tainted and blackened.[^DL-2]
 
 As with plants, the Drengir spawned from [[Seed|seeds]], taking root and growing to towering masses within only a couple of [[Standard day|days]] of being planted.[^DL-2] They were able to use [[Photosynthesis|photosynthesis]] to feed themselves, although it was secondary to the consumption of meat.[^IntoTheLight-9] With a voracious hunger, the ancient and twisted mounds of greenery perceived all other life-forms as [[Foodstuff|food]], preferring to consume their prey alive. With innately warlike ways, the plant-like sentients fed life-forms such as [[Wampa|wampas]] directly into their maws.[^Video-3] The Drengir also captured sentients, strangling them with tentacles that reached into their bodies through their ears, nostrils, and mouth, and took [[Youngling|children's]] [[Living Force|vitality]], [[Force drain|draining]] away their very life.[^DL-2]
 
@@ -371,4 +371,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Drengirowie)
 
 - Related categories:
-- Drengir
+- [[Category - Drengir|Drengir]]

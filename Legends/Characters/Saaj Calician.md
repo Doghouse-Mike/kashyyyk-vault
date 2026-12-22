@@ -1,8 +1,8 @@
 ---
 title: "Saaj Calician"
 source: "https://starwars.fandom.com/wiki/Saaj_Calician"
-revision: 15608852
-archived: 2026-12-03
+revision: 15893674
+archived: 2026-12-21
 categories:
   - "[[Category - Krevaaki]]"
   - "[[Category - Legends articles]]"
@@ -121,8 +121,8 @@ On his personal website Faraway Press, Miller described Calician as playing the 
 [^Knight-Errant-novel-1]: [[Knight Errant (novel)|*Knight Errant*]]
 [^Reader-s-Companion-2]: *[[The Essential Reader's Companion]]*
 [^Dark-Age-3]: The *Knight Errant* novel is set in [[1032 BBY - Legends|1032 BBY]], and *[[The New Essential Chronology]]* identifies this [[Time - Legends|timeframe]] as being part of the [[Republic Dark Age]].
-[^Calician-Faraway-Press-4]: [Star Wars: Knight Errant (novel)](https://www.farawaypress.com/fiction/starwarsknighterrantnovel) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20211207215222/https://www.farawaypress.com/fiction/starwarsknighterrantnovel))
-[^Faraway-Star-Wars-Knight-Errant-Deluge-2-5]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
+[^Calician-Faraway-Press-4]: [Star Wars: Knight Errant (novel)](https://www.farawaypress.com/fiction/starwarsknighterrantnovel) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20211207215222/https://www.farawaypress.com/fiction/starwarsknighterrantnovel))
+[^Faraway-Star-Wars-Knight-Errant-Deluge-2-5]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
 
 In other languages
 

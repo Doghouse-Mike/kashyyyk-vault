@@ -3,8 +3,8 @@ title: "Coruscant uprising"
 aliases:
   - "Coruscant Uprising"
 source: "https://starwars.fandom.com/wiki/Coruscant_uprising"
-revision: 15885214
-archived: 2026-12-02
+revision: 15894755
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 4 ABY]]"
   - "[[Category - Battles of the Galactic Civil War]]"
@@ -45,20 +45,20 @@ An **uprising** took place on the city [[Planet - Legends|planet]] of [[Coruscan
 > ―Luke Skywalker
 >
 
-Following the [[Alliance to Restore the Republic - Legends|Rebel Alliance's]] [[Battle of Endor - Legends|triumph]] on [[Endor - Legends|Endor]] and the [[Death - Legends|deaths]] of [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] and his apprentice [[Anakin Skywalker - Legends|Darth Vader]], riots, uprisings, and celebrations took place on a multitude of [[Galactic Empire - Legends|Imperial]]-held worlds, as the news spread across [[The galaxy - Legends|the galaxy]].[^ROTJ-1] Despite the [[Galactic Empire - Legends|Empire's]] attempts to prevent the details of the Battle of Endor from becoming public until they could put a proper spin on it, several Rebel groups began transmitting the unaltered facts just hours after the Death Star was destroyed.[^XW-IF-6] Although the citizenry of the Empire were nominally loyal to Palpatine,[^C-tCW-8][^ROTJ-novel-9] there was nonetheless much rejoicing in at least the Monument Plaza.[^ROTJ-1]
+Following the [[Alliance to Restore the Republic - Legends|Rebel Alliance's]] [[Battle of Endor - Legends|triumph]] over the [[Galactic Empire - Legends|Galactic Empire]] on [[Endor - Legends|Endor]] and the [[Death - Legends|deaths]] of [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] and his apprentice [[Anakin Skywalker - Legends|Darth Vader]], riots, uprisings, and celebrations took place on a multitude of Imperial-held worlds, as the news spread across [[The galaxy - Legends|the galaxy]].[^ROTJ-1] Despite the Empire's attempts to prevent the details of the Battle of Endor from becoming public until they could put a proper spin on it, several Rebel groups began transmitting the unaltered facts just hours after the Death Star was destroyed.[^XW-IF-6] Although the citizenry of the Empire were nominally loyal to Palpatine,[^C-tCW-8][^ROTJ-novel-9] there was nonetheless much rejoicing[^ROTJ-1] in at least the [[Monument Plaza - Legends|Monument Plaza]].[^BMF12-4]
 
 ## The uprising
 
-On [[Coruscant - Legends|Coruscant]], several [[Alliance to Restore the Republic - Legends|Rebel]] insurgent groups, including one of which future [[Wraith Squadron]] pilot [[Castin Donn]] was a member, retransmitted the news feed from a [[New Republic HoloNet]] broadcast showing the explosion of the [[Death Star II - Legends|second]] [[Death Star - Legends|Death Star]]. The rebroadcast overrode the normal channels and went out on a wide band, ensuring that every personal [[Comlink - Legends|comlink]] and [[Holoprojector - Legends|holoprojector]] would show the footage.[^XW-IF-6]
+On [[Coruscant - Legends|Coruscant]], several Rebel insurgent groups, including one of which future [[Wraith Squadron]] pilot [[Castin Donn]] was a member, retransmitted the news feed from a [[New Republic HoloNet]] broadcast showing the explosion of the [[Death Star II - Legends|second]] [[Death Star - Legends|Death Star]]. The rebroadcast overrode the normal channels and went out on a wide band, ensuring that every personal [[Comlink - Legends|comlink]] and [[Holoprojector - Legends|holoprojector]] would show the footage.[^XW-IF-6]
 
-![A stormtrooper in the CSF is attacked by Rebel-loyal citizens during the uprising.|180](https://static.wikia.nocookie.net/starwars/images/8/84/Corsectrooper.jpg/revision/latest/scale-to-width-down/800)
+![A stormtrooper in the Coruscant Security Force is attacked by Rebel-loyal citizens during the uprising.|180](https://static.wikia.nocookie.net/starwars/images/8/84/Corsectrooper.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> A stormtrooper in the CSF is attacked by Rebel-loyal citizens during the uprising.
+> A stormtrooper in the Coruscant Security Force is attacked by Rebel-loyal citizens during the uprising.
 
-A stormtrooper in the CSF is attacked by Rebel-loyal citizens during the uprising.
+A stormtrooper in the Coruscant Security Force is attacked by Rebel-loyal citizens during the uprising.
 
-Subsequently, a significant amount of citizens began celebrating the fall of the Empire, and an armed uprising sprang out in several sectors. On [[Monument Plaza - Legends|Monument Plaza]],[^BMF12-4] [[Stormtrooper - Legends|Imperial patrols]] were attacked, statues of Palpatine were toppled with explosives and skimmers and other Imperial symbols were desecrated by Rebels and Rebel-leaning civilians. The citizens started cheering in celebration phrases such as "Down with the Emperor!", "Long live the Republic!", "Freedom!", and at least one Huttese saying of "[[Gi Shatta Gasha - Legends|Gi Shatta Gasha!]]"[^ROTJ-1][^Debunking-10] However, in the midst of all the celebrating and rioting, [[Director of Imperial Intelligence]] [[Ysanne Isard]] ordered a massive crackdown on the rebellious elements in the city-planet's population and gave full power to the [[Coruscant Security Force - Legends|local military force]] to end the uprising and restore order to the system.[^MJ-BTEH-5] The populace was eventually put back under control through military retaliation, with high death-tolls on the part of the insurrectionists. Donn himself witnessed a young mother being shot in the head and had to grab her infant son to prevent him from being trampled by the fleeing crowd.[^XW-IF-6]
+Subsequently,[^XW-IF-6] a significant amount of citizens began celebrating the fall of the Empire.[^ROTJ-1] On Monument Plaza,[^BMF12-4] a [[Stormtrooper - Legends|stormtrooper]] was attacked and a statue of Palpatine were toppled with explosives. The citizens started cheering in celebration phrases[^ROTJ-1] such as "Down with the Emperor!", "Long live the Republic!", "Freedom!", and at least one Huttese saying of "[[Gi Shatta Gasha - Legends|Gi Shatta Gasha!]]"[^ROTJ-1][^Debunking-10] However, in the midst of all the celebrating and rioting, [[Director of Imperial Intelligence]] [[Ysanne Isard]] ordered a massive crackdown on the rebellious elements in the city-planet's population and gave full power to the [[Coruscant Security Force - Legends|local military force]] to end the uprising and restore order to the system.[^MJ-BTEH-5] The populace was eventually put back under control through military retaliation, with high death-tolls on the part of the insurrectionists. Donn himself witnessed a young mother being shot in the head and had to grab her infant son to prevent him from being trampled by the fleeing crowd.[^XW-IF-6]
 
 ## Aftermath
 
@@ -78,7 +78,7 @@ On receiving the news that the uprising had been quelled, [[Grand Vizier - Legen
 
 ## Behind the scenes
 
-The Coruscant Uprising is somewhat of a retcon maneuver to erase the incompatibility between the celebration scenes inserted in the [[1997]] [[The Star Wars Trilogy Special Edition|special edition]] of [[Star Wars - Episode VI Return of the Jedi|*Return of the Jedi*]] and the notion of the Empire maintaining control of Coruscant for some years after the Battle of Endor. Despite this, however, the event technically was contradicted by Vader's thoughts when Palpatine arrived on the Death Star II in the [[Star Wars - Return of the Jedi (novelization)|novelization]] as well as the sourcebook *[[Coruscant and the Core Worlds]]*, which implied that the citizenry of the Empire had genuine loyalty to Palpatine.[^ROTJ-novel-9][^C-tCW-8]
+The Coruscant Uprising is a [[Retroactive continuity|retcon]] to reconcile the celebration scenes added in the [[1997]] [[The Star Wars Trilogy Special Edition|special edition]] of [[Star Wars - Episode VI Return of the Jedi|*Return of the Jedi*]] with the notion of the Empire maintaining control of Coruscant for some years after the Battle of Endor. Despite this, however, the event technically was contradicted by Vader's thoughts when Palpatine arrived on the Death Star II in the [[Star Wars - Return of the Jedi (novelization)|novelization]] as well as the sourcebook *[[Coruscant and the Core Worlds]]*, which implied that the citizenry of the Empire had genuine loyalty to Palpatine.[^ROTJ-novel-9][^C-tCW-8]
 
 Contrary to popular belief, the crowd was not shouting "The [[Son of Suns - Legends|Son of Suns]]" during the celebrations. [[Pablo Hidalgo]] verified with [[Matthew Wood]] that the chant in question was actually the Huttese phrase "Gi Shatta Gasha!"[^Debunking-10]
 
@@ -96,11 +96,15 @@ Contrary to popular belief, the crowd was not shouting "The [[Son of Suns - Lege
 
 ## Sources
 
-- *[[The New Essential Chronology]]*
+- [[The Essential Chronology (real-world book)|*The Essential Chronology*]] (Indirect mention only)
+- *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
+- *[[The New Essential Chronology]]* (Indirect mention only)
+- *[[Star Wars - The Ultimate Visual Guide - Special Edition|Star Wars: The Ultimate Visual Guide: Special Edition]]*
 - [Debunking the "Son of Suns" Myth](https://web.archive.org/web/20100116211738/https://www.starwars.com/movies/saga/20090204.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/movies/saga/20090204.html) is defunct)
+- *[[The Essential Atlas]]*
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 - *[[Star Wars - Beware the Sith|Star Wars: Beware the Sith]]* (Picture only)
-- *[[The Essential Guide to Warfare]]*
+- *[[The Essential Guide to Warfare]]* (Indirect mention only)
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - [[Star Wars - Build the Millennium Falcon 12|*Star Wars: Build the Millennium Falcon* 12]] [[Guide to the Galaxy|Guide to the Galaxy: Coruscant Locations]]
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Pijali security forces personnel"
+aliases:
+  - "Category:Pijali security forces personnel"
+source: "https://starwars.fandom.com/wiki/Category:Pijali_security_forces_personnel"
+revision: 12127835
+archived: 2026-12-22
+categories:
+  - "[[Category - Military personnel]]"
+  - "[[Category - Pijali security forces]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pijali security forces personnel
+This category is for individual members of the [[Pijali security forces]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

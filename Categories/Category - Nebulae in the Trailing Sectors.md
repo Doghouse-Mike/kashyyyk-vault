@@ -1,11 +1,18 @@
 ---
 title: "Category:Nebulae in the Trailing Sectors"
+aliases:
+  - "Category:Nebulae in the Trailing Sectors"
+source: "https://starwars.fandom.com/wiki/Category:Nebulae_in_the_Trailing_Sectors"
+revision: 15106720
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Trailing Sectors]]"
+  - "[[Category - Nebulae by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nebulae in the Trailing Sectors
+This category is for [[Nebula|nebulae]] located in the [[Trailing Sectors]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

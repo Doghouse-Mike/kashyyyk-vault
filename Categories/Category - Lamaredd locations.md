@@ -1,15 +1,24 @@
 ---
 title: "Category:Lamaredd locations"
+aliases:
+  - "Category:Lamaredd locations"
+source: "https://starwars.fandom.com/wiki/Category:Lamaredd_locations"
+revision: 15148197
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Wild Space locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Lamaredd locations
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Lamaredd)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (16)
+## Pages in this category (17)
 
 - [[Bartyn mansion]]
 - [[Bartyn's Landing]]
@@ -17,6 +26,7 @@ tags:
 - [[Bartyn's Retreat]]
 - [[Byrch Dyshkava's gang's hideout]]
 - [[Cape Regret]]
+- [[Category - Bartyn's Landing locations|Category:Bartyn's Landing locations]]
 - [[Farsands]]
 - [[Krakana's Maw]]
 - [[Lamaredd Sith Temple]]

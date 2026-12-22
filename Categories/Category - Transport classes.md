@@ -1,15 +1,28 @@
 ---
 title: "Category:Transport classes"
+aliases:
+  - "Category:Transport classes"
+source: "https://starwars.fandom.com/wiki/Category:Transport_classes"
+revision: 15651214
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Transport|transport]] classes.
 
-# Transport classes
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_transportes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%9B%E1%83%A7%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%93%E1%83%90_%E1%83%9B%E1%83%96%E1%83%98%E1%83%93%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Nakliye_s%C4%B1n%C4%B1flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (202)
+## Pages in this category (214)
 
 - [[578-R space transport]]
 - [[820 Transport]]
@@ -36,6 +49,18 @@ tags:
 - [[Cargo liner]]
 - [[Cargo orbiter]]
 - [[Cargolift vessel]]
+- [[Category - Assault transport classes|Category:Assault transport classes]]
+- [[Category - Bulk transport classes|Category:Bulk transport classes]]
+- [[Category - Colony ship classes|Category:Colony ship classes]]
+- [[Category - Courier classes|Category:Courier classes]]
+- [[Category - Drone barge classes|Category:Drone barge classes]]
+- [[Category - Dropship classes|Category:Dropship classes]]
+- [[Category - Freighter classes|Category:Freighter classes]]
+- [[Category - Personal cruiser classes|Category:Personal cruiser classes]]
+- [[Category - Prison ship classes|Category:Prison ship classes]]
+- [[Category - Shuttle classes|Category:Shuttle classes]]
+- [[Category - Tanker classes|Category:Tanker classes]]
+- [[Category - Troop transport starship classes|Category:Troop transport starship classes]]
 - [[Chellatine-class shuttle]]
 - [[Chiss Defense Force Transport]]
 - [[Chiss merchant ship]]

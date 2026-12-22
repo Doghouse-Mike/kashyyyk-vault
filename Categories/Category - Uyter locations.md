@@ -1,11 +1,18 @@
 ---
 title: "Category:Uyter locations"
+aliases:
+  - "Category:Uyter locations"
+source: "https://starwars.fandom.com/wiki/Category:Uyter_locations"
+revision: 14928375
+archived: 2026-12-22
+categories:
+  - "[[Category - Lantillian sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Uyter locations
+This category is for locations on the [[Planet|planet]] [[Uyter]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

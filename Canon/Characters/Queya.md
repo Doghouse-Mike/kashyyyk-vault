@@ -3,8 +3,8 @@ title: "Queya"
 aliases:
   - "Neimoidian Officer"
 source: "https://starwars.fandom.com/wiki/Queya"
-revision: 15339353
-archived: 2026-12-02
+revision: 15888081
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -90,7 +90,7 @@ Queya wore a black First Mate's command [[Hat|hat]] with a gold lining and black
 
 ## Behind the scenes
 
-Queya was portrayed by performance artist [[Benedict Stewardson]] in "[[Lost - Found|Lost / Found]],"[^Lost-Found-2] the first episode of the television series *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]*, which aired [[June 4]], [[2024]], on [[Disney+]].[^Announcement-5] The scenes on the *Fallon* were shot at [[Shinfield Studios]],[^Fantha-Part-I-6] [England](https://en.wikipedia.org/wiki/England).[^Julian-Foddy-7] Prior to the release of the episode, Queya was revealed in a trailer exclusively shown at [[Celebration Europe (2023)|Celebration Europe]][^Celebration-8] during the [[Lucasfilm]] Studio Showcase on [[April 7]], [[2023]].[^CelebrationDate-9] The episode's credits only identified the character as "Neimoidian Officer,"[^Lost-Found-2] and she was first named in [[Pablo Hidalgo]]'s [[2025]] reference book *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]*.[^AcolyteVG-1]
+Queya was portrayed by performance artist [[Benedict Stewardson]] in "[[Lost - Found|Lost / Found]],"[^Lost-Found-2] the first episode of the television series *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]*, which aired [[June 4]], [[2024]], on [[Disney+]].[^Announcement-5] The scenes on the *Fallon* were shot at [[Shinfield Studios]],[^Fantha-Part-I-6] [England](https://en.wikipedia.org/wiki/England),[^Julian-Foddy-7] with puppeteer [[Claire Roi Harvey]] working on the character.[^Wookieepedia-8] Prior to the release of the episode, Queya was revealed in a trailer exclusively shown at [[Celebration Europe (2023)|Celebration Europe]][^Celebration-9] during the [[Lucasfilm]] Studio Showcase on [[April 7]], [[2023]].[^CelebrationDate-10] The episode's credits only identified the character as "Neimoidian Officer,"[^Lost-Found-2] and she was first named in [[Pablo Hidalgo]]'s [[2025]] reference book *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]*.[^AcolyteVG-1]
 
 ## Appearances
 
@@ -113,8 +113,13 @@ Queya was portrayed by performance artist [[Benedict Stewardson]] in "[[Lost - F
 [^Announcement-5]: [*The Acolyte* Teaser Poster, Premiere Date Revealed](https://www.starwars.com/news/the-acolyte-teaser-poster) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240319174429/https://www.starwars.com/news/the-acolyte-teaser-poster))
 [^Fantha-Part-I-6]: [The Acolyte: A journey to the filming locations Part 1: Madeira](https://www.fanthatracks.com/news/the-acolyte-a-journey-to-the-filming-locations-part-1-madeira) on [Fantha Tracks](https://fanthatracks.com) ([backup link](https://web.archive.org/web/20241204220147/https://www.fanthatracks.com/news/the-acolyte-a-journey-to-the-filming-locations-part-1-madeira))
 [^Julian-Foddy-7]: ![Lucasfilm|50](https://static.wikia.nocookie.net/starwars/images/a/a8/Lucasfilm.svg/revision/latest) [*The Acolyte* Visual Effects Supervisor Julian Foddy](https://www.lucasfilm.com/news/julian-foddy-acolyte) on [[Lucasfilm]]'s [official website](https://www.lucasfilm.com) ([backup link](https://web.archive.org/web/20240801033110/https://www.lucasfilm.com/news/julian-foddy-acolyte))
-[^Celebration-8]: *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — [[Celebration Europe (2023)|Celebration Europe]] exclusive trailer
-[^CelebrationDate-9]: [SWCE 2023: 11 Highlights from Lucasfilm's Studio Showcase](https://www.starwars.com/news/swce-2023-lucasfilm-studio-showcase) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230408142848/https://www.starwars.com/news/swce-2023-lucasfilm-studio-showcase))
+[^Wookieepedia-8]: [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
+[^Celebration-9]: *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — [[Celebration Europe (2023)|Celebration Europe]] exclusive trailer
+[^CelebrationDate-10]: [SWCE 2023: 11 Highlights from Lucasfilm's Studio Showcase](https://www.starwars.com/news/swce-2023-lucasfilm-studio-showcase) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230408142848/https://www.starwars.com/news/swce-2023-lucasfilm-studio-showcase))
+
+## External links
+
+- [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
 
 In other languages
 

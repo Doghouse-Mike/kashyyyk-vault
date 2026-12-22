@@ -3,10 +3,11 @@ title: "Star Wars: The Mandalorian Cookbook"
 aliases:
   - "Star Wars: The Mandalorian Cookbook"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Cookbook"
-revision: 15836475
-archived: 2026-12-03
+revision: 15901517
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
+  - "[[Category - Canon media]]"
   - "[[Category - The Mandalorian publishing program]]"
 kind: "Media"
 tags:
@@ -95,6 +96,11 @@ Organizations and titles
 Sentient species
 
 | - [[Anzellan]] - [[Ardennian]] - [[Hutt]] - [[Jawa]] - [[Mon Calamari]] - [[Quarren]] |
+| --- |
+
+Miscellanea
+
+| - Hugo Durant's cookbook (First mentioned) |
 | --- |
 
 ## Sources

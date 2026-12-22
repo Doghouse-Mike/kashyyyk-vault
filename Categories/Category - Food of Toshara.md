@@ -1,11 +1,17 @@
 ---
 title: "Category:Food of Toshara"
+aliases:
+  - "Category:Food of Toshara"
+source: "https://starwars.fandom.com/wiki/Category:Food_of_Toshara"
+revision: 13628860
+archived: 2026-12-21
+categories:
+  - "[[Category - Food by culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Food of Toshara
+This category contains [[Foodstuff|food]] found on the [[Moon|moon]] [[Toshara]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

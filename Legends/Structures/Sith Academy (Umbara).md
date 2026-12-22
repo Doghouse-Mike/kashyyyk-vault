@@ -4,8 +4,8 @@ aliases:
   - "Ancient Sith Academy"
   - "Umbaran Sith Academy"
 source: "https://starwars.fandom.com/wiki/Sith_Academy_(Umbara)"
-revision: 15786726
-archived: 2026-12-03
+revision: 15886264
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith academies]]"
@@ -27,6 +27,11 @@ tags:
 > | Location | [[Umbara - Legends\|Umbara]][^DBPOD-1][^CWA-Umbara-2] |
 > | **Chronological and political information** | |
 > | Affiliation | • [[Brotherhood of Darkness - Legends\|Brotherhood of Darkness]][^DBPOD-1]<br>• [[Dark Acolyte - Legends\|Dark Acolytes]][^CWA-Umbara-2] |
+
+> "*Those with greater ability are sent to worlds that have allied with our cause to destroy the Republic: Ryloth, Umbara, Nar Shadaa* \[sic\]*. These students become creatures of shadow, learning to use the dark side for secrecy, deception, and manipulation. Those who survive the training became unstoppable assassins, capable of drawing on the dark side to kill their targets without ever moving a muscle.*"
+>
+> ―Qordis
+>
 
 The **Sith Academy** of [[Umbara - Legends|Umbara]] was established by the [[Brotherhood of Darkness - Legends|Brotherhood of Darkness]] near the end of the [[New Sith Wars]]. One of several academies established for [[Sith training]] during the era, the Umbaran academy was utilized for training [[Sith assassin - Legends|Sith assassins]] and [[Sith spy|spies]]. Taught the ways of the [[Dark side of the Force - Legends|dark side of the Force]], and schooled in secrecy and deception, students of the Umbaran academy preferred to use [[The Force - Legends|the Force]] to [[Death - Legends|kill]], and became some of the deadliest [[Assassin - Legends|assassins]] in [[The galaxy - Legends|the galaxy]]. [[Standard century - Legends|Centuries]] later, the [[Sith Lord - Legends|Sith Lord]] [[Darth Maul - Legends|Darth Maul]] and his [[Sith apprentice - Legends|apprenticed]] brother, [[Savage Opress - Legends|Savage Opress]], journeyed to the academy on Umbara.
 

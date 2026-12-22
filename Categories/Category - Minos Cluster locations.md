@@ -1,20 +1,32 @@
 ---
 title: "Category:Minos Cluster locations"
+aliases:
+  - "Category:Minos Cluster locations"
+source: "https://starwars.fandom.com/wiki/Category:Minos_Cluster_locations"
+revision: 14882732
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Minos Cluster locations
+Locations in the [[Minos Cluster]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (66)
+## Pages in this category (71)
 
 - [[Adarlon]]
 - [[Adarlon system]]
 - [[Adarlon system - Legends|Adarlon system/Legends]]
 - [[Adarlon - Legends|Adarlon/Legends]]
+- [[Category - Adarlon locations|Category:Adarlon locations]]
+- [[Category - Eliad locations|Category:Eliad locations]]
+- [[Category - Haven system locations|Category:Haven system locations]]
+- [[Category - Prandril system locations|Category:Prandril system locations]]
+- [[Category - Shesharile system locations|Category:Shesharile system locations]]
 - [[Corlaasi]]
 - [[Corlaasi system]]
 - [[Corlaasi system - Legends|Corlaasi system/Legends]]

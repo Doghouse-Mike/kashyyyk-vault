@@ -1,8 +1,8 @@
 ---
 title: "Mist Hunter"
 source: "https://starwars.fandom.com/wiki/Mist_Hunter"
-revision: 15816716
-archived: 2026-12-02
+revision: 15897470
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunter starships]]"
   - "[[Category - Canon articles]]"
@@ -10,7 +10,7 @@ categories:
 counterpart: "[[Mist Hunter - Legends]]"
 type: "Starfighter"
 model:
-  - "[[G-1A starfighter]]"
+  - "[[G-1A heavy starfighter]]"
 product_line:
   - "[[Byblos Drive Yards]]"
 cost: "162,900 credits"
@@ -38,7 +38,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Product line | [[Byblos Drive Yards]][^Allies-1] |
-> | Model | [[G-1A starfighter]][^Outer-Rim-2] |
+> | Model | [[G-1A heavy starfighter]][^Outer-Rim-2] |
 > | Type | [[Starfighter]][^Outer-Rim-2] |
 > | Cost | 162,900 [[Galactic Credit Standard\|credits]][^Starships-and-Speeders-3] |
 > | **Technical specifications** | |
@@ -51,7 +51,7 @@ tags:
 > | **Usage** | |
 > | Role(s) | [[Bounty hunter]] [[Starship\|vessel]][^Hunter-vs-Hunted-4] |
 
-The ***Mist Hunter***[^Hunter-vs-Hunted-4] was a modified [[Byblos Drive Yards]][^Allies-1] [[G-1A starfighter]][^Outer-Rim-2] owned by the [[Bounty hunter|bounty hunter]] [[Zuckuss]],[^Allies-1] used by him and his companion [[4-LOM]]. Holding cells aboard *Mist Hunter* were used to hold [[Beris Ford]] and [[Han Solo]] after his capture on the planet [[Valtos]].[^Hunter-vs-Hunted-4] It later crash-landed during a pursuit of Solo and the [[Wookiee]] [[Chewbacca]].[^Powered-Down-5]
+The ***Mist Hunter***[^Hunter-vs-Hunted-4] was a modified [[Byblos Drive Yards]][^Allies-1] [[G-1A heavy starfighter]][^Outer-Rim-2] owned by the [[Bounty hunter|bounty hunter]] [[Zuckuss]],[^Allies-1] used by him and his companion [[4-LOM]]. Holding cells aboard *Mist Hunter* were used to hold [[Beris Ford]] and [[Han Solo]] after his capture on the planet [[Valtos]].[^Hunter-vs-Hunted-4] It later crash-landed during a pursuit of Solo and the [[Wookiee]] [[Chewbacca]].[^Powered-Down-5]
 
 The *Mist Hunter* was repaired by the time Zuckuss and 4-LOM tracked [[Beilert Valance]] and [[Cadeliah]] to the [[Jungle|jungle]] [[Planet|planet]] [[Lowik]], where a [[Skirmish on Lowik|skirmish]] occurred with the [[Alliance to Restore the Republic|Rebel Alliance]], but the *Mist Hunter* also carried a cache of [[B2-series super battle droid|B2-series super battle droids]] to take care of the [[Rebel trooper|Rebel soldiers]]. After [[Stun|stunning]] Cadeliah, Zuckuss and 4-LOM went back to the *Mist Hunter* but was stopped by Valance, who gave them [[Fire ruby|fire ruby]], in exchange for the girl.[^Bounty-Hunters-7-6]
 
@@ -105,3 +105,7 @@ The *Mist Hunter* was repaired by the time Zuckuss and 4-LOM tracked [[Beilert V
 [^Hunter-vs-Hunted-4]: [[Star Wars Adventures Free Comic Book Day 2018|*Star Wars Adventures* Free Comic Book Day 2018]]
 [^Powered-Down-5]: ![IDWStarWarsAdventuresLogoSmaller|84](https://static.wikia.nocookie.net/starwars/images/d/db/IDWStarWarsAdventuresLogoSmaller.png/revision/latest/scale-to-width-down/800) "[[Powered Down, Part 1]]" — [[Star Wars Adventures (2017) 10|*Star Wars Adventures* (2017) 10]]
 [^Bounty-Hunters-7-6]: [[Bounty Hunters 7|*Bounty Hunters* 7]]
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9F%E3%82%B9%E3%83%88%E3%83%BB%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC)

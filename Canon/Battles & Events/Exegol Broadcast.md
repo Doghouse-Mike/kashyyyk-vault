@@ -3,14 +3,13 @@ title: "Exegol Broadcast"
 aliases:
   - "Palpatine's broadcast"
 source: "https://starwars.fandom.com/wiki/Exegol_Broadcast"
-revision: 15885250
-archived: 2026-12-02
+revision: 15887725
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Events during the First Order–Resistance war]]"
   - "[[Category - Events in 35 ABY]]"
   - "[[Category - Speeches]]"
-  - "[[Category - Spoiler usages without time parameter]]"
 continuity: "Canon"
 kind: "Battles & Events"
 tags:
@@ -21,25 +20,26 @@ tags:
 >
 > | | |
 > |---|---|
-> | Next | [[Mission to Mustafar (First Order)\|Mission to Mustafar]][^Episode-IX-1] |
-> | Date | [[35 ABY]][^Date-2] |
+> | Previous | Eventually the [[Battle of Barabesh]][^Timelines-1] |
+> | Next | [[Mission to Jakku (Kylo Ren)\|Mission to Jakku]][^Fall-of-Kylo-Ren-5-2] |
+> | Date | [[35 ABY]][^Timelines-1] |
 > | Place | [[Exegol]][^Rise-and-Fall-3] |
-> | Outcome | [[The galaxy]] is informed of the return of the [[Sith]] and [[Galactic Emperor\|Emperor]] [[Darth Sidious\|Palpatine]][^Episode-IX-1] |
-> | Affiliations involved | • [[Sith Eternal]][^Episode-IX-1]<br>• [[Final Order]][^Episode-IX-1] |
-> | Participants | [[Darth]] Sidious[^Episode-IX-1] |
+> | Outcome | [[The galaxy]] is informed of the return of the [[Sith]] and [[Galactic Emperor\|Emperor]] [[Darth Sidious\|Palpatine]][^Episode-IX-4] |
+> | Affiliations involved | • [[Sith Eternal]][^Episode-IX-4]<br>• [[Final Order]][^Episode-IX-4] |
+> | Participants | [[Darth]] Sidious[^Episode-IX-4] |
 
 > "*At last the work of generations is complete. The great error is corrected. The day of victory is at hand. The day of revenge. The day of the Sith.*"
 >
 > ―Darth Sidious
 >
 
-The **Exegol Broadcast**[^Rise-and-Fall-3] was a transmission broadcasting of the voice of the [[Death|late]] [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]], who was in truth the [[Sith Lord]] [[Darth]] Sidious, was delivered across [[The galaxy|the galaxy]][^TSWB-5] in [[35 ABY]].[^Date-2] It was a message of revenge; no longer concerned with hiding his [[Sith]] identity following his [[Cloning|resurrection]],[^TSWB-5] Sidious declared that the [[Standard day|day]] of the Sith was imminent, and that victory was near. At this [[Time|time]], the [[Galaxy|galaxy]] was engulfed in a [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]], led respectively by [[Supreme Leader]] [[Ben Solo|Kylo Ren]] and [[General]] [[Leia Skywalker Organa Solo|Leia Organa]].[^TROS-EE-4]
+The **Exegol Broadcast**[^Rise-and-Fall-3] was a transmission broadcasting of the voice of the [[Death|late]] [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]], who was in truth the [[Sith Lord]] [[Darth]] Sidious, was delivered across [[The galaxy|the galaxy]][^TSWB-6] in [[35 ABY]].[^Timelines-1] It was a message of revenge; no longer concerned with hiding his [[Sith]] identity following his [[Cloning|resurrection]],[^TSWB-6] Sidious declared that the [[Standard day|day]] of the Sith was imminent, and that victory was near. At this [[Time|time]], the [[Galaxy|galaxy]] was engulfed in a [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]], led respectively by [[Supreme Leader]] [[Ben Solo|Kylo Ren]] and [[General]] [[Leia Skywalker Organa Solo|Leia Organa]].[^TROS-EE-5]
 
-Ren subsequently undertook a [[Search for Exegol|search for answers]], leading him to a [[Mission to Mustafar (First Order)|mission]] to [[Mustafar]] in search of a [[Vader's wayfinder|path]] to the reborn [[Emperor]] to confront this threat and secure his power.[^Episode-IX-1]
+Ren subsequently undertook a [[Search for Exegol|search for answers]], leading him to a [[Mission to Mustafar (First Order)|mission]] to [[Mustafar]] in search of a [[Vader's wayfinder|path]] to the reborn [[Emperor]] to confront this threat and secure his power.[^Episode-IX-4]
 
 ## Behind the scenes
 
-Emperor Palpatine's broadcast was first heard in [[Fortnite X Star Wars|*Fortnite* X *Star Wars*]], a collaborative event that took place in the virtual world of *[[Fortnite]]*.[^Fortnite-6] It was later [[Canon|canonically]] mentioned in the [[2019]] film [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], the final installment of the *[[Star Wars]]* [[Sequel trilogy|sequel trilogy]].[^Episode-IX-1] While also featured in [[Rae Carson]]'s [[Star Wars - The Rise of Skywalker - Expanded Edition|novelization]], Carson stated that the broadcast was conceived by someone else, not by her nor the [*Fortnite*](https://en.wikipedia.org/wiki/Fortnite) developers.[^7]
+Emperor Palpatine's broadcast was first heard in [[Fortnite X Star Wars|*Fortnite* X *Star Wars*]], a collaborative event that took place in the virtual world of *[[Fortnite]]*.[^Fortnite-7] It was later [[Canon|canonically]] mentioned in the [[2019]] film [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], the final installment of the *[[Star Wars]]* [[Sequel trilogy|sequel trilogy]].[^Episode-IX-4] While also featured in [[Rae Carson]]'s [[Star Wars - The Rise of Skywalker - Expanded Edition|novelization]], Carson stated that the broadcast was conceived by someone else, not by her nor the [*Fortnite*](https://en.wikipedia.org/wiki/Fortnite) developers.[^8]
 
 ## Appearances
 
@@ -65,13 +65,14 @@ Emperor Palpatine's broadcast was first heard in [[Fortnite X Star Wars|*Fortnit
 
 ## Notes and references
 
-[^Episode-IX-1]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
-[^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^Timelines-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^Fall-of-Kylo-Ren-5-2]: [[The Fall of Kylo Ren 5|*The Fall of Kylo Ren* 5]]
 [^Rise-and-Fall-3]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
-[^TROS-EE-4]: *[[Star Wars - The Rise of Skywalker - Expanded Edition|Star Wars: The Rise of Skywalker: Expanded Edition]]*
-[^TSWB-5]: *[[The Star Wars Book]]*
-[^Fortnite-6]: [The Rise of Skywalker's opening crawl references an event you could only hear in Fortnite](https://www.polygon.com/fortnite/2019/12/20/21031513/star-wars-the-rise-of-skywalker-fortnite-opening-crawl-palpatines-message) by Good, Owen S. on [*Polygon*](https://en.wikipedia.org/wiki/Polygon_(website%29) ([[December 20]], [[2019]]) ([backup link](https://web.archive.org/web/20200121143555/https://www.polygon.com/fortnite/2019/12/20/21031513/star-wars-the-rise-of-skywalker-fortnite-opening-crawl-palpatines-message))
-[^7]: [[Rae Carson]] ([@raecarson](https://twitter.com/raecarson)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/raecarson/status/1244021201493585921)): "Someone else conceived it, and it was used by both me and Fortnite." ([backup link](https://web.archive.org/web/20200328223839/https://twitter.com/raecarson/status/1244021201493585921))
+[^Episode-IX-4]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^TROS-EE-5]: *[[Star Wars - The Rise of Skywalker - Expanded Edition|Star Wars: The Rise of Skywalker: Expanded Edition]]*
+[^TSWB-6]: *[[The Star Wars Book]]*
+[^Fortnite-7]: [The Rise of Skywalker's opening crawl references an event you could only hear in Fortnite](https://www.polygon.com/fortnite/2019/12/20/21031513/star-wars-the-rise-of-skywalker-fortnite-opening-crawl-palpatines-message) by Good, Owen S. on [*Polygon*](https://en.wikipedia.org/wiki/Polygon_(website%29) ([[December 20]], [[2019]]) ([backup link](https://web.archive.org/web/20200121143555/https://www.polygon.com/fortnite/2019/12/20/21031513/star-wars-the-rise-of-skywalker-fortnite-opening-crawl-palpatines-message))
+[^8]: [[Rae Carson]] ([@raecarson](https://twitter.com/raecarson)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/raecarson/status/1244021201493585921)): "Someone else conceived it, and it was used by both me and Fortnite." ([backup link](https://web.archive.org/web/20200328223839/https://twitter.com/raecarson/status/1244021201493585921))
 
 | First Order-Resistance War · ( · 34 ABY · – · 35 ABY · ) · Galactic timeline · Previous: · Cold War · Next: · Uprising against the First Order · Battles of the First Order–Resistance War · 34 ABY · Colossus (I) · ( · Castilon · ) · · · Kestro City · · · Takodana · · · Retribution · · · Starkiller Base · D'Qar (I) · · · Colossus · (II) · ( · D'Qar (II) · · · Colossus · (IV) · Outer Rim · · · Aeos Prime · · · Barabesh System · ) · Oetchi · · · Crait · · · Thunderer · · · Titan · · · Varkana · · · Dantooine · Outer Rim (III) · ( · Pastoria · · · Ikkrukk · · · Batuu · ) · · · Akiva · Corellia (I) · ( · Corellia (II) · ) · · · Bracca · · · Ryloth · · · Mon Cala · Kashyyyk · · · Tevel · · · Minfar · · · Garel · 35 ABY · Sinta Glacier Colony · · · Pasaana · · · Kijimi (I) · ( · Kijimi (II) · ) · · · Kef Bir · · · Exegol · Other · Coruscant · · · Horizon Base · · · Kamil · · · Kashyyyk · Related topics and articles · Contingency · · · Hosnian Cataclysm · · · First Order · · · Knights of Ren · · · Resistance · · · Jedi Order · · · Exegol Broadcast · Mustafar · · · Kijimi (III) · · · New Republic Era | |
 | --- | --- |

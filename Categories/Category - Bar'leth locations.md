@@ -1,11 +1,18 @@
 ---
 title: "Category:Bar'leth locations"
+aliases:
+  - "Category:Bar'leth locations"
+source: "https://starwars.fandom.com/wiki/Category:Bar'leth_locations"
+revision: 15148093
+archived: 2026-12-21
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bar'leth locations
+This category is for locations on [[Bar'leth]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

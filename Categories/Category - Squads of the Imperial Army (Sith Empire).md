@@ -1,11 +1,17 @@
 ---
 title: "Category:Squads of the Imperial Army (Sith Empire)"
+aliases:
+  - "Category:Squads of the Imperial Army (Sith Empire)"
+source: "https://starwars.fandom.com/wiki/Category:Squads_of_the_Imperial_Army_(Sith_Empire)"
+revision: 14810727
+archived: 2026-12-22
+categories:
+  - "[[Category - Military units and formations of the Imperial Army (Sith Empire)]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Squads of the Imperial Army (Sith Empire)
+This category is for **[[Squad - Legends|squad]]**-sized military units in the [[Imperial Army (Sith Empire)|Imperial Army]] of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

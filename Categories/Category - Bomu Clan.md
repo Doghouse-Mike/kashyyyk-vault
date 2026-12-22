@@ -1,11 +1,21 @@
 ---
 title: "Category:Bomu Clan"
+aliases:
+  - "Category:Bomu Clan"
+source: "https://starwars.fandom.com/wiki/Category:Bomu_Clan"
+revision: 4634154
+archived: 2026-12-21
+categories:
+  - "[[Category - Rodian clans]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Bomu Clan]].
 
-# Bomu Clan
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Mitglieder_des_Bomu-Clans)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

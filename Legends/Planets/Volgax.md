@@ -1,8 +1,8 @@
 ---
 title: "Volgax"
 source: "https://starwars.fandom.com/wiki/Volgax"
-revision: 15674483
-archived: 2026-12-02
+revision: 15893655
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square K-10]]"
@@ -81,7 +81,7 @@ Ancient [[Homeworld - Legends|homeworld]] of an [[Extinct Volgax society|extinct
 
 [^Atlas-1]: *[[The Essential Atlas]]*
 [^Region-2]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the entirety of the grid square K-10 portion of [[Core Worlds - Legends|Core Worlds]] in [[The Negs|the Negs]].
-[^Faraway--Star-Wars-Knights-of-the-Old-Republic-45--3]: [*Star Wars: Knights of the Old Republic #45*](https://www.farawaypress.com/comics/swknights/swkotor45.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160314171851/https://www.farawaypress.com/comics/swknights/swkotor45.html))
+[^Faraway--Star-Wars-Knights-of-the-Old-Republic-45--3]: [*Star Wars: Knights of the Old Republic #45*](https://www.farawaypress.com/comics/swknights/swkotor45.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160314171851/https://www.farawaypress.com/comics/swknights/swkotor45.html))
 
 In other languages
 

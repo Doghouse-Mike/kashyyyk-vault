@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations along Prously's Rim Run"
+aliases:
+  - "Category:Locations along Prously's Rim Run"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_Prously's_Rim_Run"
+revision: 15133343
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along Prously's Rim Run
+This category is for locations on the [[Prously's Rim Run]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Air Shuttle Hanger"
 source: "https://starwars.fandom.com/wiki/Air_Shuttle_Hanger"
-revision: 15656900
-archived: 2026-12-02
+revision: 15894408
+archived: 2026-12-21
 categories:
   - "[[Category - Docking bays]]"
   - "[[Category - Non-canon Legends articles]]"
@@ -14,6 +14,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|structure] Air Shuttle Hanger
+> ![Air Shuttle Hanger|250](https://static.wikia.nocookie.net/starwars/images/d/db/Air_Shuttle_Hanger.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **General information** | |
@@ -25,7 +27,7 @@ The **Air Shuttle Hanger** was a type of [[Hangar - Legends|hangar]] which was l
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

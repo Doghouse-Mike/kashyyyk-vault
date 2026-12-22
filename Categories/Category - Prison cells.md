@@ -1,11 +1,17 @@
 ---
 title: "Category:Prison cells"
+aliases:
+  - "Category:Prison cells"
+source: "https://starwars.fandom.com/wiki/Category:Prison_cells"
+revision: 15184906
+archived: 2026-12-22
+categories:
+  - "[[Category - Prisons]]"
+  - "[[Category - Rooms]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Prison cells
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

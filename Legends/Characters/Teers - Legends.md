@@ -4,8 +4,8 @@ aliases:
   - "Teers/Legends"
   - "Rep Teers"
 source: "https://starwars.fandom.com/wiki/Teers/Legends"
-revision: 15772107
-archived: 2026-12-03
+revision: 15894799
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -95,6 +95,9 @@ In *[[LEGO Star Wars - The Video Game|LEGO Star Wars: The Video Game]]* and *[[L
 - *[[Inside the Worlds of Star Wars - Episode I|Inside the Worlds of Star Wars: Episode I]]* (Picture only)
 - *[[Secrets of Naboo]]*
 - *[[Ultimate Alien Anthology]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Designing the Galaxy - Gavin Bocquet on the Star Wars Prequels|Designing the Galaxy: Gavin Bocquet on the *Star Wars* Prequels]]" — [[Star Wars Insider 69|*Star Wars Insider* 69]] (Picture only)
 - [[The Official Star Wars Fact File 105|*The Official Star Wars Fact File* 105]] TEE 1-2: Rep Teers
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*

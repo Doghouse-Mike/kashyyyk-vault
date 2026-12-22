@@ -1,11 +1,19 @@
 ---
 title: "Category:Hutt Space regions"
+aliases:
+  - "Category:Hutt Space regions"
+source: "https://starwars.fandom.com/wiki/Category:Hutt_Space_regions"
+revision: 15088958
+archived: 2026-12-21
+categories:
+  - "[[Category - Hutt Space locations]]"
+  - "[[Category - Regions in the galaxy]]"
+  - "[[Category - The Slice regions]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hutt Space regions
+This category is for regions located in [[Hutt Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

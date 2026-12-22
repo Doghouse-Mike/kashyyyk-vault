@@ -1,11 +1,17 @@
 ---
 title: "Category:Lotteries"
+aliases:
+  - "Category:Lotteries"
+source: "https://starwars.fandom.com/wiki/Category:Lotteries"
+revision: 12212423
+archived: 2026-12-22
+categories:
+  - "[[Category - Games]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lotteries
+In-universe lotteries.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

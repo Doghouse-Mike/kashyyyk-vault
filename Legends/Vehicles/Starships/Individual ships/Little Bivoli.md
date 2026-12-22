@@ -1,8 +1,8 @@
 ---
 title: "Little Bivoli"
 source: "https://starwars.fandom.com/wiki/Little_Bivoli"
-revision: 15447685
-archived: 2026-12-02
+revision: 15893553
+archived: 2026-12-21
 categories:
   - "[[Category - Captured starships]]"
   - "[[Category - Legends articles]]"
@@ -144,9 +144,9 @@ Miller derived the name for the *Little Bivoli* from Bivoli Tempari; a foodstuff
 [^KotORCG-1]: *[[Knights of the Old Republic Campaign Guide]]*
 [^DoF1-2]: [[Knights of the Old Republic 13|*Knights of the Old Republic* 13]]
 [^admiralslist-3]: "[[The Admiral's List - Remember Serroco! Edition|The Admiral's List: Remember Serroco! Edition]]" — [[Knights of the Old Republic 16|*Knights of the Old Republic* 16]]
-[^JJMnotes14-4]: [*Star Wars: Knights of the Old Republic #14*](https://www.farawaypress.com/comics/swknights/swkotor14.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211053723/https://www.farawaypress.com/comics/swknights/swkotor14.html))
+[^JJMnotes14-4]: [*Star Wars: Knights of the Old Republic #14*](https://www.farawaypress.com/comics/swknights/swkotor14.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211053723/https://www.farawaypress.com/comics/swknights/swkotor14.html))
 [^DoF3-5]: [[Knights of the Old Republic 15|*Knights of the Old Republic* 15]]
-[^JJMnotes13-6]: [*Star Wars: Knights of the Old Republic #13*](https://www.farawaypress.com/comics/swknights/swkotor13.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211132500/https://www.farawaypress.com/comics/swknights/swkotor13.html))
+[^JJMnotes13-6]: [*Star Wars: Knights of the Old Republic #13*](https://www.farawaypress.com/comics/swknights/swkotor13.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211132500/https://www.farawaypress.com/comics/swknights/swkotor13.html))
 [^DoF2-7]: [[Knights of the Old Republic 14|*Knights of the Old Republic* 14]]
 [^KotOR47-D1-8]: [[Knights of the Old Republic 47|*Knights of the Old Republic* 47]]
 [^Knights-of-the-Old-Republic-50-9]: [[Knights of the Old Republic 50|*Knights of the Old Republic* 50]]

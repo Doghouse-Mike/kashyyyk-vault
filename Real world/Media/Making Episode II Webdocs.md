@@ -1,8 +1,8 @@
 ---
 title: "Making Episode II Webdocs"
 source: "https://starwars.fandom.com/wiki/Making_Episode_II_Webdocs"
-revision: 14742120
-archived: 2026-12-02
+revision: 15891672
+archived: 2026-12-21
 categories:
   - "[[Category - Behind the scenes]]"
   - "[[Category - StarWars.com]]"
@@ -75,9 +75,7 @@ The twelve segments were later included on the DVD release of the film. Each epi
 
 ## External links
 
-- [Star Wars Videos and Behind the Scenes Featurettes](https://www.starwars.com/video) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200618172011/https://www.starwars.com/video))
-- [*Making Episode II Webdocs* home page](https://web.archive.org/web/20080624030002/https://www.starwars.com/episode-ii/bts/me2) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/bts/me2) is defunct)
-- [*Making Episode II Webdocs* archive](https://web.archive.org/web/20080624031853/https://www.starwars.com/episode-ii/bts/me2/archive.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/bts/me2/archive.html) is defunct)
+- [Making Episode II Webdocs](https://web.archive.org/web/20080624031853/https://www.starwars.com/episode-ii/bts/me2/archive.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/bts/me2/archive.html) is defunct)
 
 In other languages
 

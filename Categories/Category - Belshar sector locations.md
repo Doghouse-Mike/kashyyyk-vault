@@ -1,11 +1,18 @@
 ---
 title: "Category:Belshar sector locations"
+aliases:
+  - "Category:Belshar sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Belshar_sector_locations"
+revision: 14900199
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Belshar sector locations
+Locations in the [[Belshar sector - Legends|Belshar sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

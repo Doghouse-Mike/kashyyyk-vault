@@ -1,11 +1,17 @@
 ---
 title: "Category:Issori"
+aliases:
+  - "Category:Issori"
+source: "https://starwars.fandom.com/wiki/Category:Issori"
+revision: 7689934
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Issori
+This category is for [[Issori]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

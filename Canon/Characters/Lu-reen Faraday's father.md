@@ -1,11 +1,11 @@
 ---
 title: "Lu-reen Faraday's father"
 source: "https://starwars.fandom.com/wiki/Lu-reen_Faraday's_father"
-revision: 14461850
-archived: 2026-12-02
+revision: 15897825
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Galactic Republic senators]]"
+  - "[[Category - Galactic Republic senators during the High Republic Era]]"
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Males]]"

@@ -1,8 +1,8 @@
 ---
 title: "Clone Wars reenactment movement"
 source: "https://starwars.fandom.com/wiki/Clone_Wars_reenactment_movement"
-revision: 15705637
-archived: 2026-12-02
+revision: 15904387
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Entertainment]]"
@@ -43,7 +43,7 @@ Beaumont Kin wrote about the Clone Wars reenactment movement.
 
 The Clone Wars reenactment movement,[^Rise-and-Fall-1] or Clone War reenactment,[^Leia-2] was the trend during the [[Imperial Era]] of amateurs reenacting famous battles from the [[Clone Wars]][^Rise-and-Fall-1] of [[22 BBY]] to [[19 BBY]].[^Timelines-3] This activity was particularly prominent within the [[Core Worlds]]. Participants would dress up as [[Clone trooper|clone troopers]] and engage in mock battle with de-militarized [[Droid|droids]], thus representing the [[Grand Army of the Republic|Grand Army]] of the [[Galactic Empire]]'s predecessor, the [[Galactic Republic|Republic]], and the [[Separatist Droid Army|Droid Army]] of its defunct enemy, the [[Confederacy of Independent Systems|Confederacy]], respectively. Despite [[Alderaan]]'s history of pacifism, the [[Planet|planet]] was home to a sizeable group of Clone Wars reenactors.[^Rise-and-Fall-1] A notable example was [[Alderaanian]] [[Apprentice Legislator]] [[Kier Domadi]], who intended to become a Clone Wars [[Historian|historian]] and thus became involved in such reenactments[^Leia-2] by [[3 BBY]].[^LPoADate-4] He typically played the role of a [[Clone SCUBA trooper|clone SCUBA trooper]] for aquatic battle recreations.[^Leia-2]
 
-The reenactments were a rare instance of the Galactic Empire allowing Republic symbolism to be publicly displayed. In an interview with *[[Clone Wars Quarterly]]*, [[Colonel]] [[Toln Yurak]] stated their belief that the reenactments provided young people with training that would be beneficial to them in serving the Empire.[^Rise-and-Fall-1] In [[35 ABY]],[^Date-5] the historian [[Beaumont Kin]] mentioned the reenactments in[^Rise-and-Fall-1] his[^TROS-TVD-6] book *[[The Rise and Fall of the Galactic Empire]]*. While uncertain as to how prominent opinions like Yurak's were, Kin referenced the interview while discussing his thoughts on why the Empire tolerated the reenactments. He speculated that they were allowed because they helped translate public support from the [[Republic Military]] to the [[Imperial Army]] as well as keeping the resources and interest of the affluent upper classes engaged in a diversion that could not undermine the regime.[^Rise-and-Fall-1]
+The reenactments were a rare instance of the Galactic Empire allowing Republic symbolism to be publicly displayed. In an interview with *[[Clone Wars Quarterly]]*, [[Colonel]] [[Toln Yurak]] stated[^Rise-and-Fall-1] his[^StarPilots-5] belief that the reenactments provided young people with training that would be beneficial to them in serving the Empire.[^Rise-and-Fall-1] In [[35 ABY]],[^Date-6] the historian [[Beaumont Kin]] mentioned the reenactments in[^Rise-and-Fall-1] his[^TROS-TVD-7] book *[[The Rise and Fall of the Galactic Empire]]*. While uncertain as to how prominent opinions like Yurak's were, Kin referenced the interview while discussing his thoughts on why the Empire tolerated the reenactments. He speculated that they were allowed because they helped translate public support from the [[Republic Military]] to the [[Imperial Army]] as well as keeping the resources and interest of the affluent upper classes engaged in a diversion that could not undermine the regime.[^Rise-and-Fall-1]
 
 ## Behind the scenes
 
@@ -64,5 +64,6 @@ Clone War reenactment was first mentioned in *[[Leia, Princess of Alderaan]]*, a
 [^Leia-2]: *[[Leia, Princess of Alderaan]]*
 [^Timelines-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^LPoADate-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Leia, Princess of Alderaan]]* to [[3 BBY]].
-[^Date-5]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]* states that thirty [[Standard year|years]] have passed since the end of the [[Galactic Civil War]] and [[Standard month|months]] have passed since the [[Battle of Exegol]]. As *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Galactic Concordance|end]] of the war to [[5 ABY]] and the Battle of Exegol to [[35 ABY]], the [[In-universe|in-universe]] *[[The Rise and Fall of the Galactic Empire]]* must have been published in 35 [['ABY-BBY' dating system|ABY]].
-[^TROS-TVD-6]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
+[^StarPilots-5]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^Date-6]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]* states that thirty [[Standard year|years]] have passed since the end of the [[Galactic Civil War]] and [[Standard month|months]] have passed since the [[Battle of Exegol]]. As *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Galactic Concordance|end]] of the war to [[5 ABY]] and the Battle of Exegol to [[35 ABY]], the [[In-universe|in-universe]] *[[The Rise and Fall of the Galactic Empire]]* must have been published in 35 [['ABY-BBY' dating system|ABY]].
+[^TROS-TVD-7]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*

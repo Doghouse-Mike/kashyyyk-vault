@@ -1,11 +1,17 @@
 ---
 title: "Category:Conifers"
+aliases:
+  - "Category:Conifers"
+source: "https://starwars.fandom.com/wiki/Category:Conifers"
+revision: 14985195
+archived: 2026-12-21
+categories:
+  - "[[Category - Trees]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Conifers
+This category is for [[Conifer|conifers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

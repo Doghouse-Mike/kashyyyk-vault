@@ -1,11 +1,18 @@
 ---
 title: "Category:Asteroid fields in the Expansion Region"
+aliases:
+  - "Category:Asteroid fields in the Expansion Region"
+source: "https://starwars.fandom.com/wiki/Category:Asteroid_fields_in_the_Expansion_Region"
+revision: 14925591
+archived: 2026-12-21
+categories:
+  - "[[Category - Asteroid fields by region]]"
+  - "[[Category - Astronomical objects in the Expansion Region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Asteroid fields in the Expansion Region
+This category is for [[Asteroid field|asteroid fields]] located in the [[Expansion Region]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

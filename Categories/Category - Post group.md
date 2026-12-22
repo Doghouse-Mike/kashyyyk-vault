@@ -1,11 +1,18 @@
 ---
 title: "Category:Post group"
+aliases:
+  - "Category:Post group"
+source: "https://starwars.fandom.com/wiki/Category:Post_group"
+revision: 14081963
+archived: 2026-12-22
+categories:
+  - "[[Category - Alliance to Restore the Republic starship groups]]"
+  - "[[Category - Delta-class JV-7 escort shuttles]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Post group
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

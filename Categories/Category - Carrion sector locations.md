@@ -1,11 +1,19 @@
 ---
 title: "Category:Carrion sector locations"
+aliases:
+  - "Category:Carrion sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Carrion_sector_locations"
+revision: 14901369
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - New Territories locations]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Carrion sector locations
+Locations in the [[Carrion sector - Legends|Carrion sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

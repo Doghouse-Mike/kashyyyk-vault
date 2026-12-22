@@ -1,8 +1,8 @@
 ---
 title: "Arkuda"
 source: "https://starwars.fandom.com/wiki/Arkuda"
-revision: 15118815
-archived: 2026-12-02
+revision: 15905811
+archived: 2026-12-21
 categories:
   - "[[Category - Gordian Reach locations]]"
   - "[[Category - Legends articles]]"
@@ -50,11 +50,11 @@ tags:
 > | Class | Terrestrial[^TEA-1] |
 > | Terrain | Rocky[^TEA-1] |
 > | **Societal information** | |
-> | Native species | [[Arkudan]][^TEA-1] |
+> | Native species | [[Arkudan - Legends\|Arkudan]][^TEA-1] |
 
 **Arkuda** was a rocky [[Planet - Legends|world]] located in the [[Arkuda system - Legends|Arkuda system]]. It was situated in the [[Loop Worlds]] area of the [[Gordian Reach - Legends|Gordian Reach]] [[Sector - Legends|sector]] within the [[Trans-Hydian - Legends|Trans-Hydian]] portion of the [[Outer Rim Territories - Legends|Outer Rim Territories]]. The [[Hyperspace route - Legends|hyperlane]] known as the [[Junction-Tierell Loop - Legends|Junction-Tierell Loop]] connected Arkuda to the [[Gulvitch system - Legends|Gulvitch system]] and the [[Vallusk Cluster - Legends|Vallusk Cluster]]. [[Starship - Legends|Starships]] traveling along the [[Hyperspace - Legends|hyperspace]] route frequently stopped at the Vallusk Cluster to recalibrate their [[Navigation computer - Legends|navigation computers]] prior to making the jump to Arkuda. Arkuda was also linked by the [[Korphir Trace]] to the [[Korphir system - Legends|Korphir system]].[^TEA-1]
 
-Situated near the [[Nebula - Legends|nebula]] known as [[The Roil - Legends|the Roil]], Arkuda was known for its spectacular [[Local day - Legends|nighttime]] [[Atmosphere - Legends|skies]]. It was the [[Homeworld - Legends|homeworld]] of the [[Sentience - Legends|sentient]] [[Arkudan]] [[Species - Legends|species]].[^TEA-1]
+Situated near the [[Nebula - Legends|nebula]] known as [[The Roil - Legends|the Roil]], Arkuda was known for its spectacular [[Local day - Legends|nighttime]] [[Atmosphere - Legends|skies]]. It was the [[Homeworld - Legends|homeworld]] of the [[Sentience - Legends|sentient]] [[Arkudan - Legends|Arkudan]] [[Species - Legends|species]].[^TEA-1]
 
 ## Behind the scenes
 

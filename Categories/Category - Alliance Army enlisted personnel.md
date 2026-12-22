@@ -1,11 +1,22 @@
 ---
 title: "Category:Alliance Army enlisted personnel"
+aliases:
+  - "Category:Alliance Army enlisted personnel"
+source: "https://starwars.fandom.com/wiki/Category:Alliance_Army_enlisted_personnel"
+revision: 12279630
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance Army personnel]]"
+  - "[[Category - Alliance Military enlisted personnel]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals having held enlisted rank within the [[Alliance Army - Legends|Alliance Army]].
 
-# Alliance Army enlisted personnel
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Birlik_Ordusu_kay%C4%B1tl%C4%B1_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

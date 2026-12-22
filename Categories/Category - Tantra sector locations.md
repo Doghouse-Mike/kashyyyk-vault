@@ -1,11 +1,18 @@
 ---
 title: "Category:Tantra sector locations"
+aliases:
+  - "Category:Tantra sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tantra_sector_locations"
+revision: 15144709
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tantra sector locations
+Locations in the [[Tantra sector - Legends|Tantra sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

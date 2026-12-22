@@ -1,16 +1,24 @@
 ---
 title: "Category:Irishi sector locations"
+aliases:
+  - "Category:Irishi sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Irishi_sector_locations"
+revision: 14905290
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Irishi sector locations
+Locations in the [[Irishi sector - Legends|Irishi sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (25)
+## Pages in this category (26)
 
+- [[Category - Selnesh locations|Category:Selnesh locations]]
 - [[Elegasso]]
 - [[Elegasso system]]
 - [[Elegasso system - Legends|Elegasso system/Legends]]

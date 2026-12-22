@@ -1,11 +1,18 @@
 ---
 title: "Category:Nihil ministries"
+aliases:
+  - "Category:Nihil ministries"
+source: "https://starwars.fandom.com/wiki/Category:Nihil_ministries"
+revision: 13140456
+archived: 2026-12-22
+categories:
+  - "[[Category - Bureaucratic and government organizations]]"
+  - "[[Category - Nihil organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nihil ministries
+This category is for [[Nihil]] ministries.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

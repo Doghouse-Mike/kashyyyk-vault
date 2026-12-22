@@ -3,8 +3,8 @@ title: "Laze Loneozner"
 aliases:
   - "Fixer Loneozner"
 source: "https://starwars.fandom.com/wiki/Laze_Loneozner"
-revision: 15712911
-archived: 2026-12-02
+revision: 15897432
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -40,15 +40,20 @@ tags:
 > | **Family information** | |
 > | Partner(s) | [[Camie Marstrap]][^Card-Trader-1] |
 
-**Laze** **Loneozner**, also known as "**Fixer**", was a [[Gender|male]] [[Human|human]] who lived on the [[Outer Rim Territories|Outer Rim]] [[Desert|desert]] [[Planet|planet]] [[Tatooine]] during the [[Imperial Era|Age of the Empire]]. He was a childhood friend of [[Luke Skywalker]] and the boyfriend of [[Camie Marstrap]]. Fixer constantly felt out-performed by Skywalker and their friend [[Biggs Darklighter]], and would often put them down using nicknames.[^Card-Trader-1] The circle of friends also included [[Deak]] and [[Windy]].[^hopeillustrated-3] Loneozner ran [[Tosche Station]], but spent most of his [[Time|time]] talking and tinkering with Skywalker, Darklighter, and Marstrap.[^Complete-Locations-4]
+> "*Laze, love of my life, for the last time I told you not to bring that junked racer into the main shop. We've got no room to help any actual customers that come in. I want it cleared out before I'm back from Mos Espa. Kisses, Camie*"
+>
+> ―Camie, in a note to Laze
+>
+
+**Laze** **Loneozner**, also known as "**Fixer**", was a [[Gender|male]] [[Human|human]] who lived on the [[Outer Rim Territories|Outer Rim]] [[Desert|desert]] [[Planet|planet]] [[Tatooine]] during the [[Imperial Era|Age of the Empire]]. He was a childhood friend of [[Luke Skywalker]] and the boyfriend of [[Camie Marstrap]]. Fixer constantly felt out-performed by Skywalker and their friend [[Biggs Darklighter]], and would often put them down using nicknames.[^Card-Trader-1] The circle of friends also included [[Deak]] and [[Windy]].[^hopeillustrated-4] Loneozner ran [[Tosche Station]], but spent most of his [[Time|time]] talking and tinkering with Skywalker, Darklighter, and Marstrap.[^Complete-Locations-5]
 
 ## Biography
 
 ### Early life
 
-Laze Loneozner [[Homeworld|hailed]] from [[Tatooine]], a [[Star|sun]]-scorched [[Desert|desert]] [[Planet|planet]] located in the [[Outer Rim Territories]] of [[The galaxy|the galaxy]]. He was a childhood friend of [[Luke Skywalker]] and the boyfriend of [[Camie Marstrap]]. Fixer constantly felt out-performed by Skywalker and their friend [[Biggs Darklighter]], and would often put them down using nicknames.[^Card-Trader-1]
+Laze Loneozner [[Homeworld|hailed]] from [[Tatooine]], a [[Star|sun]]-scorched [[Desert|desert]] [[Planet|planet]] located in the [[Outer Rim Territories]] of [[The galaxy|the galaxy]]. He was a childhood friend of [[Luke Skywalker]] and the boyfriend of [[Camie Marstrap]]. Fixer constantly felt out-performed by Skywalker and their friend [[Biggs Darklighter]], and would often put them down using nicknames[^Card-Trader-1] as playful insults.[^SWETCGttSWG-6] While Skywalker and Darklighter left Tatooine to join the [[Alliance to Restore the Republic]], Loneozner stayed behind and continued dating Marstrap.[^SWETCGttSWG-6]
 
-### A mysterious stranger
+###### Later years
 
 > "*It's not right.*"\
 > "*Did you say something?*"\
@@ -64,7 +69,9 @@ Laze Loneozner [[Homeworld|hailed]] from [[Tatooine]], a [[Star|sun]]-scorched [
 
 Loneozner and Marstrap witness Boba Fett taking out the Nikto bikers.
 
-Sometime after Skywalker's [[Rescue of Han Solo|rescue]] of [[Han Solo]], Loneozner and Marstrap encountered several [[Nikto]] bikers at [[Tosche Station]]. They had several of their things and drinks taken from them. Loneozner verbally protested their actions, something Marstrap attempted to dissuade him from doing but failed to do so. The Niktos then began to rough him up. Marstrap attempted to intervene, shouting for them to stop, but she was restrained by one of the Niktos and was forced to watch the Niktos beat Loneozner with a [[Shock stick|shock stick]]. As he and Marstrap continued to struggle, the Niktos suddenly stopped their attack when [[Boba Fett]] entered the room. The Niktos then attacked Fett who proceeded to dispatch the Niktos one by one while Loneozner and Marstrap huddled in a corner and watched.[^Tribes-of-Tatooine-5]
+In [[3 ABY]],[^Outlawsdate-8] Marstrap had began working in a shop. At one occasion, she wrote a note to her boyfriend Loneozner in which she once again reminded him to not bring a junked racer into the main shop as it blocked space for customers to come in and told him to clear the vehicle out before she returned from [[Mos Espa]]. The note was left open on a [[Datapad|datapad]] laying inside Tosche Station[^Outlaws-3] that year.[^Outlawsdate-8]
+
+At one evening[^BoBF-Ch-2-7] in [[5 ABY]][^Flashback-date-9] after the end of the [[Galactic Civil War]], Marstrap and Loneozner were enjoying a quiet drink together at Tosche Station[^SWETCGttSWG-6] when they were harassed by several [[Nikto]] bikers who took several of their things and drinks from them. Loneozner verbally protested their actions, something Marstrap attempted to dissuade him from doing but failed to do so, and the Niktos then began to rough him up. Marstrap attempted to intervene, shouting for them to stop, but she was restrained by one of the Niktos and was forced to watch the Niktos beat her boyfriend with a [[Shock stick|shock stick]]. As she and Loneozner continued to struggle, the Niktos suddenly stopped their attack when [[Boba Fett]] entered the room. The Niktos then attacked Fett who proceeded to dispatch the Niktos one by one while Loneozner and Marstrap huddled in a corner and watched.[^BoBF-Ch-2-7]
 
 ## Behind the scenes
 
@@ -80,17 +87,17 @@ Sometime after Skywalker's [[Rescue of Han Solo|rescue]] of [[Han Solo]], Loneoz
 
 Loneozner in a deleted scene from A New Hope.
 
-In the original production of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] (then known as simply *Star Wars*) in [[1976]], there were several minutes of film involving Luke Skywalker spending time at Tosche power station with his friends. Fixer was played in that scene by [[Anthony Forrest]]. Although those scenes were not used in the final film release, they still appeared in the novelization of the film as well as the [[Star Wars (1977) 1|first issue]] of the [[Star Wars (1977)|*Marvel Star Wars*]] comics adaptation of *A New Hope*.[^MC1-7] They were also retained in the [[1981]] [[Star Wars (radio)|*Star Wars Radio Drama*]] broadcast by [[National Public Radio]]. In this dramatization, Fixer was voiced by [[Adam Arkin]].[^SWR-8]
+In the original production of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] (then known as simply *Star Wars*) in [[1976]], there were several minutes of film involving Luke Skywalker spending time at Tosche power station with his friends. Fixer was played in that scene by [[Anthony Forrest]]. Although those scenes were not used in the final film release, they still appeared in the novelization of the film as well as the [[Star Wars (1977) 1|first issue]] of the [[Star Wars (1977)|*Marvel Star Wars*]] comics adaptation of *A New Hope*.[^MC1-11] They were also retained in the [[1981]] [[Star Wars (radio)|*Star Wars Radio Drama*]] broadcast by [[National Public Radio]]. In this dramatization, Fixer was voiced by [[Adam Arkin]].[^SWR-12]
 
-Fixer made a few more appearances in various stories and sourcebooks. These sources are part of [[Star Wars Legends|*Star Wars* Legends]], previously known as the Expanded Universe, and are therefore not official [[Canon|canon]].[^EUNewPage-9] However, Fixer and his backstory were partially canonized by [[Topps]]'s app [[Star Wars - Card Trader|*Star Wars*: Card Trader]], which was released in [[2015]].[^Card-Trader-1]
+Fixer made a few more appearances in various stories and sourcebooks. These sources are part of [[Star Wars Legends|*Star Wars* Legends]], previously known as the Expanded Universe, and are therefore not official [[Canon|canon]].[^EUNewPage-13] However, Fixer and his backstory were partially canonized by [[Topps]]'s app [[Star Wars - Card Trader|*Star Wars*: Card Trader]], which was released in [[2015]].[^Card-Trader-1]
 
-In "[[Chapter 2 - The Tribes of Tatooine|Chapter 2: The Tribes of Tatooine]]," the second chapter of the series [[Star Wars - The Book of Boba Fett|*The Book of Boba Fett*]], he was portrayed by [[Skyler Bible]].[^Tribes-of-Tatooine-5]
+Camie and Fixer later made their first canonical on-screen debut when they made a surprise cameo appearance in the episode "[[Chapter 2 - The Tribes of Tatooine|Chapter 2: The Tribes of Tatooine]]" of the live-action television series *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* in [[2021]], where he was portrayed by [[Skyler Bible]]. The character was identified as "Fixer" by the episode's subtitles and credits[^BoBF-Ch-2-7] and an accompanying article on [[StarWars.com]].[^Ch2-EG--14]
 
 ## Appearances
 
 - [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] (In [[Content cut from Star Wars|deleted scene(s)]])
 - *[[A New Hope - The Princess, the Scoundrel, and the Farm Boy|A New Hope: The Princess, the Scoundrel, and the Farm Boy]]* (and [[A New Hope - The Princess, the Scoundrel, and the Farm Boy (audiobook)|audiobook]]) (Mentioned only)
-- *[[Star Wars Outlaws]]*
+- *[[Star Wars Outlaws]]* (Mentioned only)
 - *[[Star Wars - Hunters|Star Wars: Hunters]]* (Mentioned only)
 - *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 2 - The Tribes of Tatooine|Chapter 2: The Tribes of Tatooine]]" (First appearance) (In flashback(s))
 - *[[Star Wars - The Last Jedi - Expanded Edition|Star Wars: The Last Jedi: Expanded Edition]]* (and [[Star Wars - The Last Jedi - Expanded Edition (audiobook)|audiobook]]) (Mentioned only)
@@ -140,13 +147,18 @@ In "[[Chapter 2 - The Tribes of Tatooine|Chapter 2: The Tribes of Tatooine]]," t
 
 [^Card-Trader-1]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Fixer - Tosche Station](https://starwarscardtrader.fandom.com/wiki/Fixer_-_Tosche_Station_-_Base_Series_1)
 [^Databank-2]: [Fixer](https://www.starwars.com/databank/fixer) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220204235532/https://www.starwars.com/databank/fixer))
-[^hopeillustrated-3]: *[[A New Hope - The Princess, the Scoundrel, and the Farm Boy|A New Hope: The Princess, the Scoundrel, and the Farm Boy]]*
-[^Complete-Locations-4]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
-[^Tribes-of-Tatooine-5]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 2 - The Tribes of Tatooine|Chapter 2: The Tribes of Tatooine]]"
-[^Let-Me-See-6]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Let Me See Your Identification]]" — [[Star Wars Insider 216|*Star Wars Insider* 216]]
-[^MC1-7]: [[Star Wars (1977) 1|*Star Wars* (1977) 1]]
-[^SWR-8]: [[Star Wars (radio)|*Star Wars* radio drama]]
-[^EUNewPage-9]: [The Legendary Star Wars Expanded Universe Turns a New Page](https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170723213245/https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page))
+[^Outlaws-3]: *[[Star Wars Outlaws]]*
+[^hopeillustrated-4]: *[[A New Hope - The Princess, the Scoundrel, and the Farm Boy|A New Hope: The Princess, the Scoundrel, and the Farm Boy]]*
+[^Complete-Locations-5]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
+[^SWETCGttSWG-6]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+[^BoBF-Ch-2-7]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 2 - The Tribes of Tatooine|Chapter 2: The Tribes of Tatooine]]"
+[^Outlawsdate-8]: [Visit a Galaxy Far, Far Away with our Star Wars liveblog direct from San Diego Comic-Con 2024!](https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic) by [Joshua Lapin-Bertone](https://www.thepopverse.com/authors/joshua-lapin-bertone) on [Popverse](https://www.thepopverse.com) ([[July 19]], [[2024]]): "We're beginning our journey three years after the Battle of Yavin" ([backup link](https://web.archive.org/web/20250122122917/https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic)) dates the events of *[[Star Wars Outlaws]]* to [[3 ABY]].
+[^Flashback-date-9]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 225|*Star Wars Insider* 225]] states that flashback events of "[[Chapter 2 - The Tribes of Tatooine|Chapter 2: The Tribes of Tatooine]]" took place five [[Standard year|years]] after the events of [[Star Wars - Episode IV A New Hope|*Star Wars* Episode IV *A New Hope*]], corresponding to [[5 ABY]] according to *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*.
+[^Let-Me-See-10]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Let Me See Your Identification]]" — [[Star Wars Insider 216|*Star Wars Insider* 216]]
+[^MC1-11]: [[Star Wars (1977) 1|*Star Wars* (1977) 1]]
+[^SWR-12]: [[Star Wars (radio)|*Star Wars* radio drama]]
+[^EUNewPage-13]: [The Legendary Star Wars Expanded Universe Turns a New Page](https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170723213245/https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page))
+[^Ch2-EG--14]: [The Best of *The Book of Boba Fett*: 5 Highlights from "Chapter 2: The Tribes of Tatooine"](https://www.starwars.com/news/the-book-of-boba-fett-chapter-2-highlights) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220112172903/https://www.starwars.com/news/the-book-of-boba-fett-chapter-2-highlights))
 
 In other languages
 

@@ -1,15 +1,48 @@
 ---
 title: "Category:Sectors of the Expansion Region"
+aliases:
+  - "Category:Sectors of the Expansion Region"
+source: "https://starwars.fandom.com/wiki/Category:Sectors_of_the_Expansion_Region"
+revision: 15065481
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Sectors by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sector|sectors]] located in the [[Expansion Region]].
 
-# Sectors of the Expansion Region
+\
+Sectors without secondary region = 15
+
+- [[Arc d'Stot sector - Legends|Arc d'Stot sector/Legends]]
+- [[Cantons of Lahag - Legends|Cantons of Lahag/Legends]]
+- [[Chitarghar sector - Legends|Chitarghar sector/Legends]]
+- [[Extorin sector - Legends|Extorin sector/Legends]]
+- [[Great Agash sector - Legends|Great Agash sector/Legends]]
+- [[Har Worlds]]
+- [[Hijoian Space - Legends|Hijoian Space/Legends]]
+- [[Itopol sector - Legends|Itopol sector/Legends]]
+- [[Montitian Grant sector - Legends|Montitian Grant sector/Legends]]
+- [[Piryn Shar sector - Legends|Piryn Shar sector/Legends]]
+- [[Thand sector - Legends|Thand sector/Legends]]
+- [[Thuldin's Grant sector - Legends|Thuldin's Grant sector/Legends]]
+- [[Trailing Grant sector - Legends|Trailing Grant sector/Legends]]
+- [[Trans-Jardeen sector - Legends|Trans-Jardeen sector/Legends]]
+- [[Vatha sector - Legends|Vatha sector/Legends]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Sektoren_der_Expansionsregion)
+- [español](https://starwars.fandom.com/es/wiki/Category:Sectores_de_la_Regi%C3%B3n_de_Expansi%C3%B3n)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Secteurs_de_la_Zone_d%27Expansion)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yay%C4%B1l%C4%B1m_B%C3%B6lgesi_sekt%C3%B6rleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (211)
+## Pages in this category (213)
 
 - [[Alchenaut sector]]
 - [[Alchenaut sector - Legends|Alchenaut sector/Legends]]
@@ -46,6 +79,8 @@ tags:
 - [[Cantons of Lahag]]
 - [[Cantons of Lahag - Legends|Cantons of Lahag/Legends]]
 - [[Carvandir sector]]
+- [[Category - Outer Expansion Zone sectors|Category:Outer Expansion Zone sectors]]
+- [[Category - Subsectors of the Expansion Region|Category:Subsectors of the Expansion Region]]
 - [[Charra sector]]
 - [[Charra sector - Legends|Charra sector/Legends]]
 - [[Chaykin sector]]

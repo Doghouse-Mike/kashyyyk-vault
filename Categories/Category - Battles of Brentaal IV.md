@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Brentaal IV"
+aliases:
+  - "Category:Battles of Brentaal IV"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Brentaal_IV"
+revision: 12005411
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Brentaal system]]"
+  - "[[Category - Culture of Brentaal IV]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Brentaal IV
+Battles, missions, conflicts, etc. on or around [[Brentaal IV - Legends|Brentaal IV]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

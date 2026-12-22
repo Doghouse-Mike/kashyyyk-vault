@@ -1,11 +1,11 @@
 ---
 title: "Retreat from Parcelus Minor"
 source: "https://starwars.fandom.com/wiki/Retreat_from_Parcelus_Minor"
-revision: 13841885
-archived: 2026-12-03
+revision: 15886701
+archived: 2026-12-21
 categories:
+  - "[[Category - Battles]]"
   - "[[Category - Battles of Parcelus Minor]]"
-  - "[[Category - Battles of the Imperial Era]]"
   - "[[Category - Canon articles]]"
 continuity: "Canon"
 kind: "Battles & Events"
@@ -18,7 +18,7 @@ tags:
 > | Place | [[Parcelus Minor]][^Star-Wars-Smuggler-s-Guide-1] |
 > | Participants | [[Saponza]][^Star-Wars-Smuggler-s-Guide-1] |
 
-The **Retreat from Parcelus Minor** happened during the [[Imperial Era]]. The [[Mercenary|mercenary]] [[Saponza]] claimed to have participated in the retreat from [[Parcelus Minor]], in addition to the [[Mytaranor Campaign]] and the [[Kwymar Suppressions]].[^Star-Wars-Smuggler-s-Guide-1]
+The **Retreat from Parcelus Minor** was a withdrawal of forces centered around [[Parcelus Minor]]. The [[Mercenary|mercenary]] [[Saponza]] claimed to have participated in the retreat from Parcelus Minor, in addition to the [[Mytaranor Campaign]] and the [[Kwymar Suppressions]].[^Star-Wars-Smuggler-s-Guide-1]
 
 ## Sources
 

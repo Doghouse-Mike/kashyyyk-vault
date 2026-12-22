@@ -1,15 +1,28 @@
 ---
 title: "Category:Bright Jewel sector locations"
+aliases:
+  - "Category:Bright Jewel sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Bright_Jewel_sector_locations"
+revision: 15089798
+archived: 2026-12-21
+categories:
+  - "[[Category - Bright Jewel Oversector]]"
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - New Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Bright Jewel sector]].
 
-# Bright Jewel sector locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%97%E1%83%94%E1%83%9A%E1%83%98_%E1%83%90%E1%83%9A%E1%83%9B%E1%83%90%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (31)
+## Pages in this category (35)
 
 - [[Aleen system]]
 - [[Aleen system - Legends|Aleen system/Legends]]
@@ -24,6 +37,10 @@ tags:
 - [[Bright Jewel Cluster - Legends|Bright Jewel Cluster/Legends]]
 - [[Bright Jewel system]]
 - [[Bright Jewel system - Legends|Bright Jewel system/Legends]]
+- [[Category - Aleen system locations|Category:Aleen system locations]]
+- [[Category - Bright Jewel system locations|Category:Bright Jewel system locations]]
+- [[Category - Numidian Prime locations|Category:Numidian Prime locations]]
+- [[Category - Trohlu locations|Category:Trohlu locations]]
 - [[Dor Nameth]]
 - [[Dor Nameth system]]
 - [[Dor Nameth system - Legends|Dor Nameth system/Legends]]

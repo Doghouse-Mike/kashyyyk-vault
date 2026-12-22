@@ -1,11 +1,18 @@
 ---
 title: "Category:Xucphra Corporation products"
+aliases:
+  - "Category:Xucphra Corporation products"
+source: "https://starwars.fandom.com/wiki/Category:Xucphra_Corporation_products"
+revision: 13611240
+archived: 2026-12-22
+categories:
+  - "[[Category - Manufacturing companies]]"
+  - "[[Category - Products by company]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Xucphra Corporation products
+This category is for products from [[Xucphra Corp]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

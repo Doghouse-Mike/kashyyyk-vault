@@ -3,8 +3,8 @@ title: "Produce Level/Legends"
 aliases:
   - "Produce Level/Legends"
 source: "https://starwars.fandom.com/wiki/Produce_Level/Legends"
-revision: 14980880
-archived: 2026-12-02
+revision: 15901843
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Pau City locations]]"
@@ -22,3 +22,4 @@ The **Produce Level** was a level in [[Pau City - Legends|Pau City]] on [[Utapau
 
 - *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
+- [[Star Wars - The Official Starships & Vehicles Collection 27|*Star Wars: The Official Starships & Vehicles Collection* 27]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Pau City]]

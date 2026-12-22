@@ -1,11 +1,16 @@
 ---
 title: "Category:Interim Ruling Council members"
+aliases:
+  - "Category:Interim Ruling Council members"
+source: "https://starwars.fandom.com/wiki/Category:Interim_Ruling_Council_members"
+revision: 15319091
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Ruling Council members]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Interim Ruling Council members
+For members of the **[[Imperial Ruling Council - Legends|Imperial Interim Ruling Council]]**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

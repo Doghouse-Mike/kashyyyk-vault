@@ -1,11 +1,18 @@
 ---
 title: "Category:Mere"
+aliases:
+  - "Category:Mere"
+source: "https://starwars.fandom.com/wiki/Category:Mere"
+revision: 5435921
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Mere culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mere
+This category is for [[Mere]], inhabitants of [[Maramere]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

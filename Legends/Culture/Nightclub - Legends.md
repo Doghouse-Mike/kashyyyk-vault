@@ -3,8 +3,8 @@ title: "Nightclub/Legends"
 aliases:
   - "Nightclub/Legends"
 source: "https://starwars.fandom.com/wiki/Nightclub/Legends"
-revision: 14691920
-archived: 2026-12-02
+revision: 15887316
+archived: 2026-12-21
 categories:
   - "[[Category - Entertainment]]"
   - "[[Category - Legends articles]]"
@@ -36,7 +36,7 @@ A **nightclub** was an entertainment establishment which served [[Alcohol - Lege
 - *[[Wretched Hives of Scum & Villainy]]*
 - *[[Player's Guide to Tapani]]*
 - *[[Lords of the Expanse]]*
-- *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 431 ("Outlander Club")
+- *[[The Complete Star Wars Encyclopedia]]*, Vol. II ("Outlander Club")
 - *[[Dangerous Covenants]]*
 - *[[Far Horizons]]*
 - *[[Lords of Nal Hutta]]*

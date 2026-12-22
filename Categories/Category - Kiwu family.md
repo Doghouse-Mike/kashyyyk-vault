@@ -1,11 +1,16 @@
 ---
 title: "Category:Kiwu family"
+aliases:
+  - "Category:Kiwu family"
+source: "https://starwars.fandom.com/wiki/Category:Kiwu_family"
+revision: 15048891
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by Chiss family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kiwu family
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

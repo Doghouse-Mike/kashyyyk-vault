@@ -1,11 +1,24 @@
 ---
 title: "Category:Lok locations"
+aliases:
+  - "Category:Lok locations"
+source: "https://starwars.fandom.com/wiki/Category:Lok_locations"
+revision: 14928023
+archived: 2026-12-22
+categories:
+  - "[[Category - Karthakk system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the [[Planet - Legends|planet]] [[Lok - Legends|Lok]].
 
-# Lok locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Orte_auf_Lok)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Lok)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Lugares_em_Lok)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

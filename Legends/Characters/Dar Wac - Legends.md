@@ -3,8 +3,8 @@ title: "Dar Wac/Legends"
 aliases:
   - "Dar Wac/Legends"
 source: "https://starwars.fandom.com/wiki/Dar_Wac/Legends"
-revision: 15831364
-archived: 2026-12-02
+revision: 15891374
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic bureaucrats]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -74,6 +74,9 @@ Dar Wac first appeared in the [[Star Wars - Episode II Attack of the Clones (nov
 - *[[Power of the Jedi Sourcebook]]* (Picture only)
 - [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Ask Lobot]]" — [[Star Wars Insider 101|*Star Wars Insider* 101]]
 - *[[Obsessed With Star Wars]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

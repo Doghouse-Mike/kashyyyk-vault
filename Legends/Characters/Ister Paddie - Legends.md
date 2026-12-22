@@ -3,8 +3,8 @@ title: "Ister Paddie/Legends"
 aliases:
   - "Ister Paddie/Legends"
 source: "https://starwars.fandom.com/wiki/Ister_Paddie/Legends"
-revision: 15688671
-archived: 2026-12-02
+revision: 15899201
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Humans]]"
@@ -82,7 +82,7 @@ During his time as senator, Paddie was a loyalist who was particularly close to 
 
 Ister Paddie was played by [[William Clay]] in [[Star Wars - Episode II Attack of the Clones|*Attack of the Clones*]].
 
-Paddie's ornate headdress is reminiscent of that worn by the Imperial Dignitaries introduced in [[Star Wars - Episode VI Return of the Jedi|*Return of the Jedi*]]. This style also appears among concept sketches of [[Bespin - Legends|Bespin]] citizens created for [[Star Wars - Episode V The Empire Strikes Back|*The Empire Strikes Back*]].
+Paddie's ornate headdress is reminiscent of that worn by the [[Imperial Advisor - Legends|Imperial Dignitaries]] introduced in [[Star Wars - Episode VI Return of the Jedi|*Return of the Jedi*]]. This style also appears among concept sketches of [[Bespin - Legends|Bespin]] citizens created for [[Star Wars - Episode V The Empire Strikes Back|*The Empire Strikes Back*]].
 
 ## Appearances
 
@@ -95,9 +95,10 @@ Paddie's ornate headdress is reminiscent of that worn by the Imperial Dignitarie
 - ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800)
 
    [Palpatine forms Loyalist Committee](https://web.archive.org/web/20130728124856/http://www.holonetnews.com/49/news/13328_1.html) — [[HoloNet News Vol. 531 49|*HoloNet News Vol. 531* #49]]  ([original site](http://www.holonetnews.com/49/news/13328_1.html) is defunct) (First pictured)
-- [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] (First appearance)
-- *[[Star Wars - Attack of the Clones Movie Storybook|Star Wars: Attack of the Clones Movie Storybook]]* (Appears in illustration)
-- [[Star Wars - Attack of the Clones Cine-Manga|*Star Wars: Attack of the Clones* Cine-Manga]] (Picture only)
+- [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+- *[[Star Wars - Attack of the Clones Movie Storybook|Star Wars: Attack of the Clones Movie Storybook]]* (First appearance) (Appears in illustration)
+- [[Star Wars - Attack of the Clones Cine-Manga|*Star Wars: Attack of the Clones* Cine-Manga]]
+- [[Star Wars - Episode II — Attack of the Clones 3|*Star Wars: Episode II — Attack of the Clones* 3]]
 - [[Republic 63|*Republic* 63]]
 - "[[Looking In - Outward Bound|Looking In: Outward Bound]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - *[[Yoda - Dark Rendezvous|Yoda: Dark Rendezvous]]* (and [[Yoda - Dark Rendezvous (unabridged audiobook)|unabridged audiobook]]) (Indirect mention only)

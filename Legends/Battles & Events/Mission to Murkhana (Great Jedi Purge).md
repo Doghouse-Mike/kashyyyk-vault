@@ -3,8 +3,8 @@ title: "Mission to Murkhana (Great Jedi Purge)"
 aliases:
   - "Skirmish near Murkhana"
 source: "https://starwars.fandom.com/wiki/Mission_to_Murkhana_(Great_Jedi_Purge)"
-revision: 15779950
-archived: 2026-12-02
+revision: 15906066
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Murkhana]]"
@@ -24,7 +24,7 @@ tags:
 > | Conflict | [[Great Jedi Purge - Legends\|Great Jedi Purge]][^DL-1] |
 > | Date | [[19 BBY - Legends\|19 BBY]][^DL-1] |
 > | Place | [[Murkhana - Legends\|Murkhana]][^DL-1] |
-> | Outcome | • Escape of [[Jedi - Legends\|Jedi]] [[Roan Shryne]], [[Olee Starstone]], and [[Clone commando - Legends\|clone commandos]] [[Climber (clone)\|Climber]] and [[Trace (clone)\|Trace]][^DL-1]<br>• Death of Bol Chatak and two members of [[Ion Team]][^DL-1] |
+> | Outcome | • Escape of [[Jedi - Legends\|Jedi]] [[Roan Shryne - Legends\|Roan Shryne]], [[Olee Starstone]], and [[Clone commando - Legends\|clone commandos]] [[Climber (clone)\|Climber]] and [[Trace (clone)\|Trace]][^DL-1]<br>• Death of Bol Chatak and two members of [[Ion Team]][^DL-1] |
 
 > "*I want those clone troopers punished, as a reminder to all of them that for the rest of their abbreviated lives they would do well to understand whom they truly serve. It is time that you were revealed as my authority. I leave it to you to drive the point home."*\
 > *"And the surviving Jedi, Master?"*\
@@ -33,7 +33,7 @@ tags:
 > ―Darth Sidious sends his new apprentice, Darth Vader, to Murkhana.
 >
 
-Two [[Standard week - Legends|weeks]] after the end of the [[Clone Wars - Legends|Clone Wars]], the [[Sith Lord - Legends|Sith Lord]] [[Anakin Skywalker - Legends|Darth Vader]] led a **mission** to deal with traitorous [[Clone commando - Legends|Clone commando]] [[Squad - Legends|squad]] who had facilitated the escape of their former [[Jedi Commander - Legends|Jedi Commanderss]], rather than comply with [[Order 66]]. The [[Jedi - Legends|Jedi]] whom Vader pursued, [[Roan Shryne]] and [[Olee Starstone]], were able to evade the Sith Lord and escape into [[Hyperspace - Legends|hyperspace]].[^DL-1]
+Two [[Standard week - Legends|weeks]] after the end of the [[Clone Wars - Legends|Clone Wars]], the [[Sith Lord - Legends|Sith Lord]] [[Anakin Skywalker - Legends|Darth Vader]] led a **mission** to deal with traitorous [[Clone commando - Legends|Clone commando]] [[Squad - Legends|squad]] who had facilitated the escape of their former [[Jedi Commander - Legends|Jedi Commanderss]], rather than comply with [[Order 66]]. The [[Jedi - Legends|Jedi]] whom Vader pursued, [[Roan Shryne - Legends|Roan Shryne]] and [[Olee Starstone]], were able to evade the Sith Lord and escape into [[Hyperspace - Legends|hyperspace]].[^DL-1]
 
 ## Prelude
 

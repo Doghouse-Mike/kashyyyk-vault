@@ -1,8 +1,8 @@
 ---
 title: "Laura Dern"
 source: "https://starwars.fandom.com/wiki/Laura_Dern"
-revision: 15877710
-archived: 2026-12-02
+revision: 15899727
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Episode VIII The Last Jedi actors]]"
 kind: "People"
@@ -14,10 +14,12 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[February 10]], [[1960s#1967\|1967]], [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles), [California](https://en.wikipedia.org/wiki/California)[^Brittanica-1] |
 > | **Career** | |
 > | Occupation | [Actress](https://en.wikipedia.org/wiki/Actor) |
 
-**Laura Dern** is an [actress](https://en.wikipedia.org/wiki/Actor) who portrayed [[Vice Admiral]] [[Amilyn Holdo]] in [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]].[^Now-Filming-1]
+**Laura Dern** (born [[February 10]], [[1960s#1967|1967]], in [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles), [California](https://en.wikipedia.org/wiki/California))[^Brittanica-1] is an [actress](https://en.wikipedia.org/wiki/Actor) who portrayed [[Vice Admiral]] [[Amilyn Holdo]] in [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]].[^Now-Filming-2]
 
 ## Sources
 
@@ -29,7 +31,8 @@ tags:
 
 ## Notes and references
 
-[^Now-Filming-1]: [*Star Wars: Episode VIII* Now Filming](https://www.starwars.com/news/star-wars-episode-viii-now-filming) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200111200846/https://www.starwars.com/news/star-wars-episode-viii-now-filming))
+[^Brittanica-1]: [Laura Dern](https://www.britannica.com/biography/Laura-Dern) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20261120061054/https://www.britannica.com/biography/Laura-Dern))
+[^Now-Filming-2]: [*Star Wars: Episode VIII* Now Filming](https://www.starwars.com/news/star-wars-episode-viii-now-filming) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200111200846/https://www.starwars.com/news/star-wars-episode-viii-now-filming))
 
 ## External links
 

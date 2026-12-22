@@ -1,19 +1,34 @@
 ---
 title: "Category:Dark Horse Comics one-shot comics"
+aliases:
+  - "Category:Dark Horse Comics one-shot comics"
+source: "https://starwars.fandom.com/wiki/Category:Dark_Horse_Comics_one-shot_comics"
+revision: 14222830
+archived: 2026-12-21
+categories:
+  - "[[Category - Dark Horse Comics products]]"
+  - "[[Category - One-shot comics by publisher]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+One-shot comics published by [[Dark Horse Comics]].
 
-# Dark Horse Comics one-shot comics
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Dark_Horse_Comics-%E1%83%98%E1%83%A1_%E1%83%AA%E1%83%90%E1%83%9A%E1%83%99%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (40)
+## Pages in this category (44)
 
 - [[A Valentine Story]]
 - [[Battle of the Bounty Hunters]]
 - [[Boba Fett vs. The Empire]]
+- [[Category - Star Wars - Boba Fett one-shots|Category:Star Wars: Boba Fett one-shots]]
+- [[Category - Star Wars - Episode I one-shots|Category:Star Wars: Episode I one-shots]]
+- [[Category - Star Wars - Jabba the Hutt one-shots|Category:Star Wars: Jabba the Hutt one-shots]]
+- [[Category - Star Wars - Jedi one-shots|Category:Star Wars: Jedi one-shots]]
 - [[Dark Horse Presents Annual 1999]]
 - [[Dark Horse Presents Annual 2000]]
 - [[Dark Horse Twenty Years]]

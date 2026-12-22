@@ -1,8 +1,8 @@
 ---
 title: "Fozec"
 source: "https://starwars.fandom.com/wiki/Fozec"
-revision: 15867664
-archived: 2026-12-02
+revision: 15888404
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
@@ -31,7 +31,7 @@ tags:
 > | Hair color | [[Color\|Black]][^ROTJ-1] |
 > | Skin color | Dark[^ROTJ-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Hutt Clan]][^Geektionary-2]<br>• [[Jabba's criminal empire\|Jabba Desilijic Tiure's criminal empire]][^Geektionary-2] |
+> | Affiliation(s) | [[Jabba's criminal empire\|Jabba Desilijic Tiure's criminal empire]][^Geektionary-2] |
 
 **Fozec** was a [[Human|human]] [[Gender|male]] who worked as a guard at the [[Boba Fett's Palace|palace]] of the [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]] on the [[Planet|planet]] [[Tatooine]]. In [[4 ABY]], he watched a performance of the song "[[Jedi Rocks]]" by the [[Max Rebo Band]] and laughed when it ended with the [[Slavery|enslaved]] dancer [[Oola]] being eaten by Jabba's pet [[Rancor|rancor]], [[Pateesa]].
 

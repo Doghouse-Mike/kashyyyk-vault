@@ -1,11 +1,20 @@
 ---
 title: "Category:BlasTech Industries products"
+aliases:
+  - "Category:BlasTech Industries products"
+source: "https://starwars.fandom.com/wiki/Category:BlasTech_Industries_products"
+revision: 11962699
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[BlasTech Industries]].
 
-# BlasTech Industries products
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%9A%E1%83%90%E1%83%A1%E1%83%A2%E1%83%94%E1%83%A5%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%A0%E1%83%94%E1%83%AC%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

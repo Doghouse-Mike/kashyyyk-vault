@@ -1,11 +1,15 @@
 ---
 title: "Category:Decoy systems"
+aliases:
+  - "Category:Decoy systems"
+source: "https://starwars.fandom.com/wiki/Category:Decoy_systems"
+revision: 15633153
+archived: 2026-12-21
+categories:
+  - "[[Category - Countermeasures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Decoy systems
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

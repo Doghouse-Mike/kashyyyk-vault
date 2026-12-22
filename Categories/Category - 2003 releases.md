@@ -1,21 +1,32 @@
 ---
 title: "Category:2003 releases"
+aliases:
+  - "Category:2003 releases"
+source: "https://starwars.fandom.com/wiki/Category:2003_releases"
+revision: 12548601
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 2003 releases
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:2003_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:2003_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (148)
+## Pages in this category (150)
 
 - [[A Valentine Story]]
 - [[Battle of Yavin (TCG)]]
 - [[Boba Fett - Hunted|Boba Fett: Hunted]]
 - [[Boba Fett - Maze of Deception|Boba Fett: Maze of Deception]]
 - [[Carbon Connection]]
+- [[Category - 2003 articles and stories|Category:2003 articles and stories]]
+- [[Category - 2003 miscellaneous releases|Category:2003 miscellaneous releases]]
 - [[Chapter 1 (Star Wars - Clone Wars)|Chapter 1 (Star Wars: Clone Wars)]]
 - [[Chapter 10 (Star Wars - Clone Wars)|Chapter 10 (Star Wars: Clone Wars)]]
 - [[Chapter 2 (Star Wars - Clone Wars)|Chapter 2 (Star Wars: Clone Wars)]]

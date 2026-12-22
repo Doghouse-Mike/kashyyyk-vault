@@ -11,8 +11,8 @@ aliases:
   - "Second-Degree Droid"
   - "Second-degree droid"
 source: "https://starwars.fandom.com/wiki/Class_two_droid/Legends"
-revision: 15818823
-archived: 2026-12-02
+revision: 15899535
+archived: 2026-12-21
 categories:
   - "[[Category - Droid classifications]]"
   - "[[Category - Legends articles]]"
@@ -39,7 +39,7 @@ Second-degree droids were divided into a number of subcategories: [[Astromech dr
 
 ## Sources
 
-| - *[[A Guide to the Star Wars Universe]]* (Droid) - *[[The Star Wars Sourcebook]]* - *[[Star Wars Campaign Pack]]* - *[[Star Wars Gamemaster Kit]]* - [[Star Wars - The Roleplaying Game, Second Edition\|*Star Wars: The Roleplaying Game*, Second Edition]] - *[[Star Wars Gamemaster Screen]]* - *[[Dark Force Rising Sourcebook]]* - [[The Star Wars Sourcebook (Second Edition)\|*The Star Wars Sourcebook*, Second Edition]] - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[The History of R-Series Astromech Droids]]" — [[Star Wars Adventure Journal 7\|*Star Wars Adventure Journal* 7]] - *[[Star Wars Gamemaster Screen, Revised]]* - *[[Star Wars - The Roleplaying Game, Second Edition, Revised and Expanded\|Star Wars: The Roleplaying Game, Second Edition, Revised and Expanded]]* - *[[Gamemaster Toolkit - Live-Action Adventures\|Gamemaster Toolkit: Live-Action Adventures]]* - *[[Cynabar's Fantastic Technology - Droids\|Cynabar's Fantastic Technology: Droids]]* (as Second degree droid) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Cynabar's Droid Datalog (article series)\|Cynabar's Droid Datalog]]" — [[Star Wars Adventure Journal 13\|*Star Wars Adventure Journal* 13]] - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Cynabar's Droid Datalog (article series)\|Cynabar's Droid Datalog]]" — [[Star Wars Adventure Journal 14\|*Star Wars Adventure Journal* 14]] - *[[The Far Orbit Project]]* - *[[Star Wars Roleplaying Game Core Rulebook]]* - *[[The New Essential Guide to Droids]]* (as class two droid) - *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]* - *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Droid") - *[[Legacy Era Campaign Guide]]* - *[[Scavenger's Guide to Droids]]* - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] |
+| - [[The Making of 'The Empire Strikes Back'\|The Making of "The Empire Strikes Back"]] - *[[A Guide to the Star Wars Universe]]* (Droid) - *[[The Star Wars Sourcebook]]* - *[[Star Wars Campaign Pack]]* - *[[Star Wars Gamemaster Kit]]* - [[Star Wars - The Roleplaying Game, Second Edition\|*Star Wars: The Roleplaying Game*, Second Edition]] - *[[Star Wars Gamemaster Screen]]* - *[[Dark Force Rising Sourcebook]]* - [[The Star Wars Sourcebook (Second Edition)\|*The Star Wars Sourcebook*, Second Edition]] - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[The History of R-Series Astromech Droids]]" — [[Star Wars Adventure Journal 7\|*Star Wars Adventure Journal* 7]] - *[[Star Wars Gamemaster Screen, Revised]]* - *[[Star Wars - The Roleplaying Game, Second Edition, Revised and Expanded\|Star Wars: The Roleplaying Game, Second Edition, Revised and Expanded]]* - *[[Gamemaster Toolkit - Live-Action Adventures\|Gamemaster Toolkit: Live-Action Adventures]]* - *[[Cynabar's Fantastic Technology - Droids\|Cynabar's Fantastic Technology: Droids]]* (as Second degree droid) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Cynabar's Droid Datalog (article series)\|Cynabar's Droid Datalog]]" — [[Star Wars Adventure Journal 13\|*Star Wars Adventure Journal* 13]] - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Cynabar's Droid Datalog (article series)\|Cynabar's Droid Datalog]]" — [[Star Wars Adventure Journal 14\|*Star Wars Adventure Journal* 14]] - *[[The Far Orbit Project]]* - *[[Star Wars Roleplaying Game Core Rulebook]]* - *[[The New Essential Guide to Droids]]* (as class two droid) - *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]* - *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Droid") - *[[Legacy Era Campaign Guide]]* - *[[Scavenger's Guide to Droids]]* - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] |
 | --- |
 
 \
@@ -50,5 +50,5 @@ Second-degree droids were divided into a number of subcategories: [[Astromech dr
 | \[edit\] |
 
 - Related categories:
-- Class two droid models
-- Class two droids
+- [[Category - Class two droid models|Class two droid models]]
+- [[Category - Class two droids|Class two droids]]

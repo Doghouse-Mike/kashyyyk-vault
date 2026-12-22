@@ -1,8 +1,8 @@
 ---
 title: "Metatheran Cartel"
 source: "https://starwars.fandom.com/wiki/Metatheran_Cartel"
-revision: 15803893
-archived: 2026-12-02
+revision: 15890649
+archived: 2026-12-21
 categories:
   - "[[Category - Commerce and labor guilds and unions]]"
   - "[[Category - Conglomerates]]"
@@ -28,9 +28,9 @@ In Cularin, the Cartel was based in the [[Platform city|platform city]] of [[Tin
 
 The initial face of the Cartel was the Metatheran envoy to the Cularin system, [[Velin Wir]]. Wir had built a [[Metatheran Cartel jungle base|base]] in the Cularin jungles in secret from Cularin's residents. Though the base was soon revealed,[^ACP-2] Wir engaged in illegal activities, such as hiring pirates to steal from the competition and cutting down [[Ch'hala tree|ch'hala trees]].[^TRW-3]
 
-A [[Cularin resistance|resistance group]] came together on Cularin, fearing that the Cartel would be just like the Federation, and gathered proof of Wir's actions.[^TRW-3] The Cartel suspected something was amiss, and had armed guards patrolling the streets of [[Gadrin and Hedrett]]. They also tracked the resistance to their secret base and attacked it with a Caarite hit squad in reprisal for some secret data the resistance had stolen. The resistance attacked the jungle base to gain two final files containing evidence, and Velin Wir was killed during the attack. Wir was declared to have been acting on his own as a rogue,[^ARv-4] and his replacement, [[Thurm Loogg]], spent much of his time as envoy trying to live down that public-relations debacle.
+A [[Cularin resistance|resistance group]] came together on Cularin, fearing that the Cartel would be just like the Federation, and gathered proof of Wir's actions.[^TRW-3] The Cartel suspected something was amiss, and had armed guards patrolling the streets of [[Gadrin]] and [[Hedrett]]. They also tracked the resistance to their secret base and attacked it with a Caarite hit squad in reprisal for some secret data the resistance had stolen. The resistance attacked the jungle base to gain two final files containing evidence, and Velin Wir was killed during the attack. Wir was declared to have been acting on his own as a rogue,[^ARv-4] and his replacement, [[Thurm Loogg]], spent much of his time as envoy trying to live down that public-relations debacle.
 
-One of Loogg's first tasks in Cularin was to attempt to negotiate reestablishing offices on the surface of Cularin after Velin Wir's actions destroyed any trust the Cartel might have had. [[Governor - Legends|Governor]] [[Barnab Chistor]] of [[Gadrin]] ordered a vote but, after it ended in a tie, ultimately refused his petition. Loogg than presented a [[Warship - Legends|warship]] as a gift to the people of Cularin, claiming it as a gesture of goodwill, but it probably was an attempt to buy his way back into their good graces.[^AUP-5]
+One of Loogg's first tasks in Cularin was to attempt to negotiate reestablishing offices on the surface of Cularin after Velin Wir's actions destroyed any trust the Cartel might have had. [[Governor - Legends|Governor]] [[Barnab Chistor]] of Gadrin ordered a vote but, after it ended in a tie, ultimately refused his petition. Loogg than presented a [[Warship - Legends|warship]] as a gift to the people of Cularin, claiming it as a gesture of goodwill, but it probably was an attempt to buy his way back into their good graces.[^AUP-5]
 
 Soon afterwards, the Metatheran Cartel was contacted by [[The Cell]], a faction of [[Nirama]]'s criminal [[Organization]] unhappy with Nirama's personal policies. The Cell wanted to oust Nirama and ally with the Cartel, the most powerful trading force in the Cularin system, to create a business monopoly and exploit the available resources, including native [[Tarasin|Tarasins]] as slaves, in ways that Nirama opposed.[^TW-6] However, the Cell was discovered and disbanded by Nirama before that could happen.[^UW-7]
 
@@ -85,4 +85,4 @@ During the years before the [[Clone Wars - Legends|Clone Wars]], the [[Human - L
 [^MF-9]: [[Millennium Falcon (novel)|*Millennium Falcon*]]
 
 - Related categories:
-- Metatheran Cartel members
+- [[Category - Metatheran Cartel members|Metatheran Cartel members]]

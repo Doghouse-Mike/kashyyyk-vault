@@ -4,8 +4,8 @@ aliases:
   - "Red Neb"
   - "Red Neb."
 source: "https://starwars.fandom.com/wiki/Red_Nebula"
-revision: 15494473
-archived: 2026-12-02
+revision: 15889307
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square G-21]]"

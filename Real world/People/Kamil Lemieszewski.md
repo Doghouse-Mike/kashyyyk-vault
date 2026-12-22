@@ -1,8 +1,8 @@
 ---
 title: "Kamil Lemieszewski"
 source: "https://starwars.fandom.com/wiki/Kamil_Lemieszewski"
-revision: 15359982
-archived: 2026-12-02
+revision: 15892180
+archived: 2026-12-21
 categories:
   - "[[Category - Rogue One - A Star Wars Story actors]]"
   - "[[Category - Solo - A Star Wars Story actors]]"
@@ -30,7 +30,7 @@ tags:
 ## External links
 
 - [Kamil Lemieszewski](https://www.imdb.com/name/nm2630567) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
-- Kamil Lemieszewski ([@klemieszewski](https://twitter.com/klemieszewski)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://archive.is/1vcmi)) ‡
+- Kamil Lemieszewski ([@klemieszewski](https://twitter.com/klemieszewski)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://megalodon.jp/2026-1202-2114-10/https://x.com:443/klemieszewski))
 
 In other languages
 

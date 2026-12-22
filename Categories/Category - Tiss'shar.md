@@ -1,11 +1,18 @@
 ---
 title: "Category:Tiss'shar"
+aliases:
+  - "Category:Tiss'shar"
+source: "https://starwars.fandom.com/wiki/Category:Tiss'shar"
+revision: 15685803
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Tiss'shar culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tiss'shar
+This category is for members of the [[Tiss'shar - Legends|Tiss'shar]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

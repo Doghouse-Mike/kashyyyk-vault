@@ -1,15 +1,28 @@
 ---
 title: "Category:Officers"
+aliases:
+  - "Category:Officers"
+source: "https://starwars.fandom.com/wiki/Category:Officers"
+revision: 13651298
+archived: 2026-12-22
+categories:
+  - "[[Category - Military personnel by rank]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals having held a commissioned rank in a military.
 
-# Officers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Oficiales)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Officiers)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9D%E1%83%A4%E1%83%98%E1%83%AA%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Subaylar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (163)
+## Pages in this category (170)
 
 - [[Alask Vrei]]
 - [[Alroy Kever]]
@@ -29,6 +42,13 @@ tags:
 - [[Bur]]
 - [[Byzal]]
 - [[Caregg Oldathan]]
+- [[Category - Communications officers|Category:Communications officers]]
+- [[Category - Correction officers|Category:Correction officers]]
+- [[Category - Executive officers|Category:Executive officers]]
+- [[Category - Gunnery officers|Category:Gunnery officers]]
+- [[Category - Military officers by affiliation|Category:Military officers by affiliation]]
+- [[Category - Military officers by rank|Category:Military officers by rank]]
+- [[Category - Second officers|Category:Second officers]]
 - [[Collin Praji]]
 - [[D'Nore]]
 - [[Da'Gara]]

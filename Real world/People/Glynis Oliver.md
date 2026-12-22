@@ -3,8 +3,8 @@ title: "Glynis Oliver"
 aliases:
   - "Glynis Wein"
 source: "https://starwars.fandom.com/wiki/Glynis_Oliver"
-revision: 15431704
-archived: 2026-12-02
+revision: 15892213
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book colorists]]"
 kind: "People"
@@ -16,11 +16,13 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[October 26]], [[1940s#1949\|1949]][^John-Jackson-Miller-1] |
 > | **Career** | |
 > | Occupation | Colorist |
 > | Companies | [[Marvel Comics\|Marvel]] |
 
-**Glynis Oliver** is a comic-book [colorist](https://en.wikipedia.org/wiki/colorist) who worked on many comics in [[Star Wars (1977)|Marvel's *Star Wars*]] series. She went by the name **Glynis Wein** while she was married to [[Marvel Comics]] writer [[Len Wein]].
+**Glynis Oliver** (born [[October 26]], [[1940s#1949|1949]])[^John-Jackson-Miller-1] is a comic-book [colorist](https://en.wikipedia.org/wiki/colorist) who worked on many comics in [[Star Wars (1977)|Marvel's *Star Wars*]] series. She went by the name **Glynis Wein** while she was married to [[Marvel Comics]] writer [[Len Wein]].
 
 ## Works
 
@@ -91,3 +93,11 @@ tags:
 - *[[Star Wars - A Long Time Ago... Volume 5 - Fool's Bounty|Star Wars: A Long Time Ago... Volume 5: Fool's Bounty]]*
 - *[[Star Wars - A Long Time Ago... Volume 6 - Wookiee World|Star Wars: A Long Time Ago... Volume 6: Wookiee World]]*
 - *[[Star Wars - A Long Time Ago... Volume 7 - Far, Far Away|Star Wars: A Long Time Ago... Volume 7: Far, Far Away]]*
+
+## Notes and references
+
+[^John-Jackson-Miller-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+
+## External links
+
+- [Glynis Oliver](https://en.wikipedia.org/wiki/Glynis_Oliver) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)

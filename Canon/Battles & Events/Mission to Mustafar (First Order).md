@@ -3,8 +3,8 @@ title: "Mission to Mustafar (First Order)"
 aliases:
   - "Mission to obtain the Sith wayfinder"
 source: "https://starwars.fandom.com/wiki/Mission_to_Mustafar_(First_Order)"
-revision: 15714090
-archived: 2026-12-02
+revision: 15885872
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 35 ABY]]"
   - "[[Category - Battles of Mustafar]]"
@@ -20,13 +20,13 @@ tags:
 >
 > | | |
 > |---|---|
-> | Previous | [[Exegol Broadcast]][^Episode-IX-1] |
-> | Next | [[Mission to Sinta Glacier Colony]][^Episode-IX-1] |
-> | Conflict | [[Search for Exegol]][^Episode-IX-1] |
-> | Objective | Obtain an artifact from the ruins around [[Fortress Vader]] for guidance to the [[Sith]] [[Planet\|world]] of [[Exegol]][^IX-Visual-Dictionary-2] |
-> | Date | [[35 ABY]][^Date-3] |
-> | Place | [[Corvax Fen]], [[Mustafar]][^IX-Visual-Dictionary-2] |
-> | Outcome | • [[First Order]] victory[^Episode-IX-1]<br>• [[Supreme Leader]] [[Ben Solo\|Kylo Ren]] retrieves [[Vader's wayfinder\|the]] [[Sith wayfinder\|Sith]] [[Wayfinder\|wayfinder]] to Exegol, a [[Sith artifact]] of [[Anakin Skywalker\|Darth Vader]][^IX-Visual-Dictionary-2]<br>• The [[Alazmec of Winsit]] are wiped out[^IX-Visual-Dictionary-2] |
+> | Previous | [[Mission to Jakku (Kylo Ren)\|Mission to Jakku]][^Timeline-1] |
+> | Next | [[Mission to Sinta Glacier Colony]][^Episode-IX-2] |
+> | Conflict | [[Search for Exegol]][^Episode-IX-2] |
+> | Objective | Obtain an artifact from the ruins around [[Fortress Vader]] for guidance to the [[Sith]] [[Planet\|world]] of [[Exegol]][^IX-Visual-Dictionary-3] |
+> | Date | [[35 ABY]][^Date-4] |
+> | Place | [[Corvax Fen]], [[Mustafar]][^IX-Visual-Dictionary-3] |
+> | Outcome | • [[First Order]] victory[^Episode-IX-2]<br>• [[Supreme Leader]] [[Ben Solo\|Kylo Ren]] retrieves [[Vader's wayfinder\|the]] [[Sith wayfinder\|Sith]] [[Wayfinder\|wayfinder]] to Exegol, a [[Sith artifact]] of [[Anakin Skywalker\|Darth Vader]][^IX-Visual-Dictionary-3]<br>• The [[Alazmec of Winsit]] are wiped out[^IX-Visual-Dictionary-3] |
 
 > "*I am the Eye of Webbish Bog. I know what you seek. \[…\] You've been seeking it for a while, yes? I must warn you, our fiery planet burns away deception. If you proceed down this path, you will encounter your true self.*"
 >
@@ -49,7 +49,7 @@ A **mission** was undertaken in [[35 ABY]] by [[Supreme Leader]] [[Ben Solo|Kylo
 
 The First Order arrives on Mustafar to claim Vader's wayfinder.
 
-Following an [[Exegol Broadcast|ominous threat of revenge broadcast]] by the long-[[Death|deceased]] [[Darth Sidious]][^Episode-IX-1] in [[35 ABY]],[^Date-3] [[Supreme Leader]] [[Ben Solo|Kylo Ren]] immediately focused his [[Search for Exegol|efforts]] on eliminating what he perceived as a challenge to his newly obtained power.[^Episode-IX-1] Guided by the teachings of his former master [[Snoke]] regarding the arcane lore of the [[Sith]] [[Religion|religion]], Ren's course of action centered on travelling to the [[Volcano|fiery]] [[Planet|world]] of [[Mustafar]], hoping to find artifacts that would aid in his search for the legendary planet [[Exegol]], the hidden [[Throne of the Sith|world of the Sith]].[^IX-Visual-Dictionary-2]
+Following an [[Exegol Broadcast|ominous threat of revenge broadcast]] by the long-[[Death|deceased]] [[Darth Sidious]][^Episode-IX-2] in [[35 ABY]],[^Date-4] [[Supreme Leader]] [[Ben Solo|Kylo Ren]] immediately focused his [[Search for Exegol|efforts]] on eliminating what he perceived as a challenge to his newly obtained power.[^Episode-IX-2] Guided by the teachings of his former master [[Snoke]] regarding the arcane lore of the [[Sith]] [[Religion|religion]], Ren's course of action centered on travelling to the [[Volcano|fiery]] [[Planet|world]] of [[Mustafar]], hoping to find artifacts that would aid in his search for the legendary planet [[Exegol]], the hidden [[Throne of the Sith|world of the Sith]].[^IX-Visual-Dictionary-3]
 
 ## The mission
 
@@ -66,11 +66,11 @@ Following an [[Exegol Broadcast|ominous threat of revenge broadcast]] by the lon
 
 The First Order fought the Alazmec of Winsit on Mustafar.
 
-Supreme Leader Ren was accompanied to the [[Magma|scorched]] world by both [[General]] [[Armitage Hux]] and [[Galactic Civil War]] veteran [[Allegiant General]] [[Enric Pryde]], who would oversee Kylo Ren's onslaught while discussing the nature of Palpatine's alleged broadcast.[^TROS-EE-4]
+Supreme Leader Ren was accompanied to the [[Magma|scorched]] world by both [[General]] [[Armitage Hux]] and [[Galactic Civil War]] veteran [[Allegiant General]] [[Enric Pryde]], who would oversee Kylo Ren's onslaught while discussing the nature of Palpatine's alleged broadcast.[^TROS-EE-5]
 
-Once planetside at [[Corvax Fen]],[^TROS-EE-4] Kylo Ren and a [[Squad|squad]] of [[First Order stormtrooper|stormtroopers]] engaged the [[Alazmec of Winsit]],[^Episode-IX-1] a devout sect of [[Sith cultist|Sith cultists]] which worshiped Ren's [[Skywalker family|grandfather]], the fallen [[Sith Lord]] [[Anakin Skywalker|Darth Vader]].[^IX-Visual-Dictionary-2] The Alazmec sought to defend the castle grounds of [[Fortress Vader]] from the [[First Order]]'s incursion, though they were no match for the Supreme Leader and his elite [[Troop|troops]]. Fueled by rage and determination, Ren cut down the Alazmec cultists in his path, eventually clearing out the entire group that stood before him and his escort.[^TROS-EE-4]
+Once planetside at [[Corvax Fen]],[^TROS-EE-5] Kylo Ren and a [[Squad|squad]] of [[First Order stormtrooper|stormtroopers]] engaged the [[Alazmec of Winsit]],[^Episode-IX-2] a devout sect of [[Sith cultist|Sith cultists]] which worshiped Ren's [[Skywalker family|grandfather]], the fallen [[Sith Lord]] [[Anakin Skywalker|Darth Vader]].[^IX-Visual-Dictionary-3] The Alazmec sought to defend the castle grounds of [[Fortress Vader]] from the [[First Order]]'s incursion, though they were no match for the Supreme Leader and his elite [[Troop|troops]]. Fueled by rage and determination, Ren cut down the Alazmec cultists in his path, eventually clearing out the entire group that stood before him and his escort.[^TROS-EE-5]
 
-Ren continued alone and met the [[Eye of Webbish Bog]]. Ren tried to [[Mind trick|mind trick]] the symbiotic creature, but it was immune. The Eye then pointed the Supreme Leader toward [[Vader's wayfinder|Vader's]] [[Sith wayfinder]].[^TROS-EE-4]
+Ren continued alone and met the [[Eye of Webbish Bog]]. Ren tried to [[Mind trick|mind trick]] the symbiotic creature, but it was immune. The Eye then pointed the Supreme Leader toward [[Vader's wayfinder|Vader's]] [[Sith wayfinder]].[^TROS-EE-5]
 
 ## Aftermath
 
@@ -86,13 +86,13 @@ Ren continued alone and met the [[Eye of Webbish Bog]]. Ren tried to [[Mind tric
 
 Ren used the wayfinder to travel to Exegol to confront Darth Sidious.
 
-Ren located the [[Sith artifact]], and set course for its [[Galactic coordinates|coordinates]]—Exegol—aboard his [[TIE - wi interceptor (2)|TIE/wi modified interceptor]], seeking to finalize his goal to destroy Sidious and secure his position as [[The galaxy|the galaxy]]'s [[Dictatorship|sole ruler]].[^Episode-IX-1]
+Ren located the [[Sith artifact]], and set course for its [[Galactic coordinates|coordinates]]—Exegol—aboard his [[TIE - wi interceptor (2)|TIE/wi modified interceptor]], seeking to finalize his goal to destroy Sidious and secure his position as [[The galaxy|the galaxy]]'s [[Dictatorship|sole ruler]].[^Episode-IX-2]
 
 ## Behind the scenes
 
-The mission to Mustafar first appeared in the [[2019]] film [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], the third and final installment of the *[[Star Wars]]* [[Sequel trilogy|sequel trilogy]].[^Episode-IX-1]
+The mission to Mustafar first appeared in the [[2019]] film [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], the third and final installment of the *[[Star Wars]]* [[Sequel trilogy|sequel trilogy]].[^Episode-IX-2]
 
-Originally, [[Armitage Hux]] and [[Enric Pryde]] accompanied Kylo Ren to retrieve the [[Wayfinder|wayfinder]]. While their actors, [[Domhnall Gleeson]] and [[Richard E. Grant]] filmed the scene, it was [[Content cut from Star Wars|cut]] from the final product.[^Gleeson-Grant-Interview-5] The [[Star Wars - The Rise of Skywalker - Expanded Edition|novelization]] of the film, however, included this scene.[^TROS-EE-4]
+Originally, [[Armitage Hux]] and [[Enric Pryde]] accompanied Kylo Ren to retrieve the [[Wayfinder|wayfinder]]. While their actors, [[Domhnall Gleeson]] and [[Richard E. Grant]] filmed the scene, it was [[Content cut from Star Wars|cut]] from the final product.[^Gleeson-Grant-Interview-6] The [[Star Wars - The Rise of Skywalker - Expanded Edition|novelization]] of the film, however, included this scene.[^TROS-EE-5]
 
 ## Appearances
 
@@ -116,11 +116,12 @@ Originally, [[Armitage Hux]] and [[Enric Pryde]] accompanied Kylo Ren to retriev
 
 ## Notes and references
 
-[^Episode-IX-1]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
-[^IX-Visual-Dictionary-2]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
-[^Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
-[^TROS-EE-4]: *[[Star Wars - The Rise of Skywalker - Expanded Edition|Star Wars: The Rise of Skywalker: Expanded Edition]]*
-[^Gleeson-Grant-Interview-5]: [Interview Domhnall Gleeson & Richard E. Grant STAR WARS: THE RISE OF SKYWALKER](https://www.youtube.com/watch?v=u22p691evVs) on the [kinowetter](https://www.youtube.com/channel/UCIAoBNzgrpEMfNGyCkZyzcg) [YouTube channel](https://www.youtube.com/channel/UCIAoBNzgrpEMfNGyCkZyzcg) ([backup link](https://web.archive.org/web/20191230005718/https://www.youtube.com/watch?v=u22p691evVs))
+[^Timeline-1]: [[The Fall of Kylo Ren 5|*The Fall of Kylo Ren* 5]] establishes that the [[Search for Exegol|search for Exegol]] began with the [[Mission to Jakku (Kylo Ren)|mission to Jakku]]. [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]] then depicts the end of the search with the mission to Mustafar.
+[^Episode-IX-2]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^IX-Visual-Dictionary-3]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
+[^Date-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^TROS-EE-5]: *[[Star Wars - The Rise of Skywalker - Expanded Edition|Star Wars: The Rise of Skywalker: Expanded Edition]]*
+[^Gleeson-Grant-Interview-6]: [Interview Domhnall Gleeson & Richard E. Grant STAR WARS: THE RISE OF SKYWALKER](https://www.youtube.com/watch?v=u22p691evVs) on the [kinowetter](https://www.youtube.com/channel/UCIAoBNzgrpEMfNGyCkZyzcg) [YouTube channel](https://www.youtube.com/channel/UCIAoBNzgrpEMfNGyCkZyzcg) ([backup link](https://web.archive.org/web/20191230005718/https://www.youtube.com/watch?v=u22p691evVs))
 
 | First Order-Resistance War · ( · 34 ABY · – · 35 ABY · ) · Galactic timeline · Previous: · Cold War · Next: · Uprising against the First Order · Battles of the First Order–Resistance War · 34 ABY · Colossus (I) · ( · Castilon · ) · · · Kestro City · · · Takodana · · · Retribution · · · Starkiller Base · D'Qar (I) · · · Colossus · (II) · ( · D'Qar (II) · · · Colossus · (IV) · Outer Rim · · · Aeos Prime · · · Barabesh System · ) · Oetchi · · · Crait · · · Thunderer · · · Titan · · · Varkana · · · Dantooine · Outer Rim (III) · ( · Pastoria · · · Ikkrukk · · · Batuu · ) · · · Akiva · Corellia (I) · ( · Corellia (II) · ) · · · Bracca · · · Ryloth · · · Mon Cala · Kashyyyk · · · Tevel · · · Minfar · · · Garel · 35 ABY · Sinta Glacier Colony · · · Pasaana · · · Kijimi (I) · ( · Kijimi (II) · ) · · · Kef Bir · · · Exegol · Other · Coruscant · · · Horizon Base · · · Kamil · · · Kashyyyk · Related topics and articles · Contingency · · · Hosnian Cataclysm · · · First Order · · · Knights of Ren · · · Resistance · · · Jedi Order · · · Exegol Broadcast · Mustafar · · · Kijimi (III) · · · New Republic Era | |
 | --- | --- |

@@ -1,11 +1,18 @@
 ---
 title: "Category:Lightsaber lenses"
+aliases:
+  - "Category:Lightsaber lenses"
+source: "https://starwars.fandom.com/wiki/Category:Lightsaber_lenses"
+revision: 15629441
+archived: 2026-12-22
+categories:
+  - "[[Category - Lenses]]"
+  - "[[Category - Lightsaber components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lightsaber lenses
+This category is for [[Lightsaber|lightsaber]] lenses.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

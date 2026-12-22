@@ -1,16 +1,25 @@
 ---
 title: "Category:Sienar-Jaemus Fleet Systems products"
+aliases:
+  - "Category:Sienar-Jaemus Fleet Systems products"
+source: "https://starwars.fandom.com/wiki/Category:Sienar-Jaemus_Fleet_Systems_products"
+revision: 12007744
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sienar-Jaemus Fleet Systems products
+This category is for products from [[Sienar-Jaemus Fleet Systems]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (20)
+## Pages in this category (24)
 
+- [[Category - TIE - ba Baron Space Superiority Interceptors|Category:TIE/ba Baron Space Superiority Interceptors]]
+- [[Category - TIE - sf space superiority fighters|Category:TIE/sf space superiority fighters]]
+- [[Category - TIE - vn space superiority fighters|Category:TIE/vn space superiority fighters]]
+- [[Category - Upsilon-class command shuttles|Category:Upsilon-class command shuttles]]
 - [[I-a4b solar ionization reactor]]
 - [[III-a1a primary hypermatter-annihilation reactor]]
 - [[L-7.0 heavy laser cannon]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Ashiga Clan members"
+aliases:
+  - "Category:Ashiga Clan members"
+source: "https://starwars.fandom.com/wiki/Category:Ashiga_Clan_members"
+revision: 15264343
+archived: 2026-12-21
+categories:
+  - "[[Category - Ashiga Clan]]"
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Kijimi residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ashiga Clan members
+This category is for members of the [[Ashiga Clan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

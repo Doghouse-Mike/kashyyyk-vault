@@ -1,11 +1,16 @@
 ---
 title: "Category:Fast food establishments"
+aliases:
+  - "Category:Fast food establishments"
+source: "https://starwars.fandom.com/wiki/Category:Fast_food_establishments"
+revision: 11049383
+archived: 2026-12-21
+categories:
+  - "[[Category - Dining establishments]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fast food establishments
+This category is for [[Restaurant - Legends|dining establishments]] that served [[Fast food|fast food]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

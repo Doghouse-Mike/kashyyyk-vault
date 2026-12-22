@@ -1,8 +1,8 @@
 ---
 title: "Gestrex III"
 source: "https://starwars.fandom.com/wiki/Gestrex_III"
-revision: 15096672
-archived: 2026-12-02
+revision: 15890216
+archived: 2026-12-21
 categories:
   - "[[Category - Astronomical objects in the Outer Rim Territories]]"
   - "[[Category - Astronomical objects in the Slice]]"
@@ -50,7 +50,7 @@ tags:
 
 **Gestrex III** was a terrestrial astronomical object[^GG10-3] located in the [[Gestrex system - Legends|Gestrex system]], a part of the [[Calaron sector - Legends|Calaron sector]][^EAOC-1] in [[The Slice - Legends|the Slice]] portion of[^TEA-2] the [[Outer Rim Territories - Legends|Outer Rim Territories]].[^EAOC-1] It was connected to the [[Kegan system - Legends|Kegan]] and [[Norval system - Legends|Norval systems]] via the [[Super-hyperroute - Legends|hyperlane]] known as the [[Triellus Trade Route - Legends|Triellus Trade Route]].[^TEA-2]
 
-During the [[Galactic Civil War - Legends|Galactic Civil War]], a [[Gestrex III Imperial Navy base|base]] of the [[Galactic Empire - Legends|Galactic Empire's]] [[Imperial Navy - Legends|Navy]] was located on Gestrex III. The [[Guard droid - Legends|guard droid]] [[Armx]]—in reality an [[Espionage droid|espionage unit]] for [[Imperial Intelligence - Legends|Imperial Intelligence]]—was assigned to the base at one point.[^GG10-3] However, sometime between [[2 BBY - Legends|2 BBY]] and [[1 BBY - Legends|1 BBY]],[^Date-4] only three [[Standard day - Legends|days]] after the [[Droid - Legends|droid's]] posting on Gestrex III, the facility was decimated by a team of [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Commando - Legends|commandos]]. The base was subsequently abandoned, with only Armx remaining amidst its wreckage. The droid underwent an alteration in its original programming—whether due to [[Radiation - Legends|radiation]] leakage or damage sustained during the raid—over the following days and eventually became a [[Bounty hunter - Legends|bounty hunter]].[^GG10-3]
+During the [[Galactic Civil War - Legends|Galactic Civil War]], a [[Gestrex III Imperial Navy base|base]] of the [[Galactic Empire - Legends|Galactic Empire's]] [[Imperial Navy - Legends|Navy]] was located on Gestrex III. The [[Guard droid - Legends|guard droid]] [[Armx]]—in reality an [[Espionage droid - Legends|espionage unit]] for [[Imperial Intelligence - Legends|Imperial Intelligence]]—was assigned to the base at one point.[^GG10-3] However, sometime between [[2 BBY - Legends|2 BBY]] and [[1 BBY - Legends|1 BBY]],[^Date-4] only three [[Standard day - Legends|days]] after the [[Droid - Legends|droid's]] posting on Gestrex III, the facility was decimated by a team of [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Commando - Legends|commandos]]. The base was subsequently abandoned, with only Armx remaining amidst its wreckage. The droid underwent an alteration in its original programming—whether due to [[Radiation - Legends|radiation]] leakage or damage sustained during the raid—over the following days and eventually became a [[Bounty hunter - Legends|bounty hunter]].[^GG10-3]
 
 ## Behind the scenes
 

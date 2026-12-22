@@ -1,11 +1,17 @@
 ---
 title: "Category:Construction companies"
+aliases:
+  - "Category:Construction companies"
+source: "https://starwars.fandom.com/wiki/Category:Construction_companies"
+revision: 2745903
+archived: 2026-12-21
+categories:
+  - "[[Category - Companies by industry]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Construction companies
+This is a category for **construction companies**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

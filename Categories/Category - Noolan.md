@@ -1,11 +1,17 @@
 ---
 title: "Category:Noolan"
+aliases:
+  - "Category:Noolan"
+source: "https://starwars.fandom.com/wiki/Category:Noolan"
+revision: 3529310
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Noolan
+This category is for [[Noolan]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

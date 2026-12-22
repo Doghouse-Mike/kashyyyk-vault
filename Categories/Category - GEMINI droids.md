@@ -1,11 +1,17 @@
 ---
 title: "Category:GEMINI droids"
+aliases:
+  - "Category:GEMINI droids"
+source: "https://starwars.fandom.com/wiki/Category:GEMINI_droids"
+revision: 14131916
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - Droids of Iokath]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# GEMINI droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Kajin Savaros's mother"
 aliases:
   - "Kajin Savaros' mother"
 source: "https://starwars.fandom.com/wiki/Kajin_Savaros's_mother"
-revision: 14459270
-archived: 2026-12-02
+revision: 15890898
+archived: 2026-12-21
 categories:
   - "[[Category - Farmers]]"
   - "[[Category - Females]]"
@@ -15,7 +15,7 @@ kind: "Characters"
 tags:
   - fandom/starwars
 ---
-The **mother** of [[Kajin Savaros]] was a [[Gender - Legends|female]] [[Human - Legends|human]] [[Farmer - Legends|farmer]] on [[M'haeli - Legends|M'haeli]]. When an [[Inquisitorius - Legends|Inquisitor]] visited their world, she and her husband [[Bey Savaros|Bey]] decided to send their son to [[Coruscant - Legends|Coruscant]], hoping someone from the [[Jedi Order - Legends|Jedi Order]] would take him in and train him.[^POF-1]
+The **mother** of [[Kajin Savaros]] was a [[Gender - Legends|female]] [[Human - Legends|human]] [[Farmer - Legends|farmer]] on [[M'haeli - Legends|M'haeli]]. When an [[Unidentified Inquisitor (M'haeli)|Inquisitor]] visited their world, she and her husband [[Bey Savaros|Bey]] decided to send their son to [[Coruscant - Legends|Coruscant]], hoping someone from the [[Jedi Order - Legends|Jedi Order]] would take him in and train him.[^POF-1]
 
 ## Appearances
 

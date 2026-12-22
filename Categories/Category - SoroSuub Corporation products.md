@@ -1,15 +1,26 @@
 ---
 title: "Category:SoroSuub Corporation products"
+aliases:
+  - "Category:SoroSuub Corporation products"
+source: "https://starwars.fandom.com/wiki/Category:SoroSuub_Corporation_products"
+revision: 15539717
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[SoroSuub Corporation]].
 
-# SoroSuub Corporation products
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Productos_de_Corporaci%C3%B3n_SoroSuub)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%90_%E1%83%A1%E1%83%9D%E1%83%A0%E1%83%9D%E1%83%A1%E1%83%90%E1%83%90%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:SoroSuub_%C5%9Eirketi_%C3%BCr%C3%BCnleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (282)
+## Pages in this category (315)
 
 - [['AutoTracker' Droid GPS Module|"AutoTracker" Droid GPS Module]]
 - [['Enforcer' stunner|"Enforcer" stunner]]
@@ -48,6 +59,39 @@ tags:
 - [[Burellion's Deal]]
 - [[C1 personal comlink]]
 - [[C1 personal comlink - Legends|C1 personal comlink/Legends]]
+- [[Category - 12-4C-41 traffic control droids|Category:12-4C-41 traffic control droids]]
+- [[Category - 1550-LEX yachts|Category:1550-LEX yachts]]
+- [[Category - 501-Z police droids|Category:501-Z police droids]]
+- [[Category - B'zabuu-class transports|Category:B'zabuu-class transports]]
+- [[Category - Barzo cargo freighters|Category:Barzo cargo freighters]]
+- [[Category - Brayl-class bulk freighters|Category:Brayl-class bulk freighters]]
+- [[Category - Bulwark Mark III battlecruisers|Category:Bulwark Mark III battlecruisers]]
+- [[Category - Corsair-class cruisers|Category:Corsair-class cruisers]]
+- [[Category - Cutlass-9 patrol fighters|Category:Cutlass-9 patrol fighters]]
+- [[Category - Dauntless-class heavy cruisers|Category:Dauntless-class heavy cruisers]]
+- [[Category - Ferryboat liners|Category:Ferryboat liners]]
+- [[Category - G-59 Cannibalizers|Category:G-59 Cannibalizers]]
+- [[Category - G2 repair droids|Category:G2 repair droids]]
+- [[Category - Horizon-class star yachts|Category:Horizon-class star yachts]]
+- [[Category - Hornet-class carriers|Category:Hornet-class carriers]]
+- [[Category - Inyusu-class Star Yachts|Category:Inyusu-class Star Yachts]]
+- [[Category - Luxury 2400 yachts|Category:Luxury 2400 yachts]]
+- [[Category - Luxury 2800 yachts|Category:Luxury 2800 yachts]]
+- [[Category - Luxury 5000 yachts|Category:Luxury 5000 yachts]]
+- [[Category - Luxury Cruiser 200s|Category:Luxury Cruiser 200s]]
+- [[Category - N5 sentry droids|Category:N5 sentry droids]]
+- [[Category - Nella 342 light freighters|Category:Nella 342 light freighters]]
+- [[Category - Nestt-class light freighters|Category:Nestt-class light freighters]]
+- [[Category - Peregrine-class star yachts|Category:Peregrine-class star yachts]]
+- [[Category - Personal Luxury Yacht 3000s|Category:Personal Luxury Yacht 3000s]]
+- [[Category - Personal Luxury Yacht 3500s|Category:Personal Luxury Yacht 3500s]]
+- [[Category - Preybird-class starfighters|Category:Preybird-class starfighters]]
+- [[Category - Quasar Fire-class cruiser-carriers|Category:Quasar Fire-class cruiser-carriers]]
+- [[Category - RK-720 Light Freighters|Category:RK-720 Light Freighters]]
+- [[Category - Sprint-class rescue craft|Category:Sprint-class rescue craft]]
+- [[Category - StarMite light freighters|Category:StarMite light freighters]]
+- [[Category - StarTripper yachts|Category:StarTripper yachts]]
+- [[Category - TR-286 transports|Category:TR-286 transports]]
 - [[Chubby Gundark]]
 - [[CLD-50 Cryo-Case]]
 - [[Clusterfrag launcher]]

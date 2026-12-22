@@ -1,11 +1,16 @@
 ---
 title: "Category:The Wheel residents"
+aliases:
+  - "Category:The Wheel residents"
+source: "https://starwars.fandom.com/wiki/Category:The_Wheel_residents"
+revision: 15166309
+archived: 2026-12-22
+categories:
+  - "[[Category - Space station residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Wheel residents
+Residents of [[The Wheel - Legends|The Wheel]], including [[Administrator - Legends|Administrators]] and business owners and employees.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Zambarti"
+aliases:
+  - "Category:Zambarti"
+source: "https://starwars.fandom.com/wiki/Category:Zambarti"
+revision: 7683691
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zambarti
+This category is for [[Zambarti]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

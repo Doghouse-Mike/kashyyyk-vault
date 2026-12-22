@@ -1,11 +1,17 @@
 ---
 title: "Category:Gillanter Corporation members"
+aliases:
+  - "Category:Gillanter Corporation members"
+source: "https://starwars.fandom.com/wiki/Category:Gillanter_Corporation_members"
+revision: 14918858
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by company]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gillanter Corporation members
+This is a category for members of the Gillanter Corporation.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

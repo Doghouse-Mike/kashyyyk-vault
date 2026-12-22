@@ -1,11 +1,17 @@
 ---
 title: "Category:Gnats"
+aliases:
+  - "Category:Gnats"
+source: "https://starwars.fandom.com/wiki/Category:Gnats"
+revision: 13618324
+archived: 2026-12-21
+categories:
+  - "[[Category - Insects]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gnats
+[[Gnat|Gnats]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "The Nebula Assassin"
 aliases:
   - "Nebula Assassin"
 source: "https://starwars.fandom.com/wiki/The_Nebula_Assassin"
-revision: 15360704
-archived: 2026-12-03
+revision: 15890178
+archived: 2026-12-21
 categories:
   - "[[Category - 2002 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -48,7 +48,7 @@ Characters
 
 Droid models
 
-| - [[Droid - Legends\|Droid]]   - [[Protocol droid - Legends\|Protocol droid]]   - [[Espionage droid\|Spy droid]] |
+| - [[Droid - Legends\|Droid]]   - [[Protocol droid - Legends\|Protocol droid]]   - [[Espionage droid - Legends\|Spy droid]] |
 | --- |
 
 Locations

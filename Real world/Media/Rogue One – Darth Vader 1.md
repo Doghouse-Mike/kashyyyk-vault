@@ -3,8 +3,8 @@ title: "Rogue One – Darth Vader 1"
 aliases:
   - "Rogue One - Darth Vader 1"
 source: "https://starwars.fandom.com/wiki/Rogue_One_–_Darth_Vader_1"
-revision: 15881928
-archived: 2026-12-03
+revision: 15899799
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -152,7 +152,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Death Star]] (Mentioned only)   - [[DS-1 Orbital Battle Station]] (Mentioned only) - [[Starship]]   - [[Capital ship]]     - [[Star Destroyer]]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]   - [[Cruiser]] (Cover only)     - [[Star Cruiser]] (Cover only)       - [[MC-series star cruiser]] (Cover only)         - [[MC75 Star Cruiser]] (Cover only)           - *[[Profundity]]* (Cover only)   - [[Shuttle]]     - [[Abecederian line]]       - [[Delta-class T-3c shuttle\|*Delta*-class T-3c shuttle]]         - *[[ST-149]]*     - [[Sentinel-class landing craft\|*Sentinel*-class landing craft]] - [[Transport]]   - Imperial sea transport (First appearance) |
+| - [[Death Star]] (Mentioned only)   - [[DS-1 Orbital Battle Station]] (Mentioned only) - [[Starship]]   - [[Capital ship]]     - [[Star Destroyer]]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]   - [[Cruiser]] (Cover only)     - [[Star Cruiser]] (Cover only)       - [[MC-series star cruiser]] (Cover only)         - [[MC75 Star Cruiser]] (Cover only)           - *[[Profundity]]* (Cover only)   - [[Shuttle]]     - [[Abecederian line]]       - [[Delta-class T-3c shuttle\|*Delta*-class T-3c shuttle]]         - *[[ST-149]]*     - [[Sentinel-class landing craft\|*Sentinel*-class landing craft]] - [[Transport]]   - [[CSL-430 hover transport]] |
 | --- |
 
 Weapons and technology

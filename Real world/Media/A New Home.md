@@ -3,8 +3,8 @@ title: "A New Home"
 aliases:
   - "New Home"
 source: "https://starwars.fandom.com/wiki/A_New_Home"
-revision: 14716572
-archived: 2026-12-02
+revision: 15900833
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - LEGO Star Wars - The Freemaker Adventures]]"
@@ -85,7 +85,7 @@ Droid models
 
 Events
 
-| - [[Clone Wars]] (Mentioned only)   - [[Battle of Saleucami]] (Mentioned only) - [[Imperial Era]]   - [[Galactic Civil War]] (Mentioned only)     - [[Battle of Yavin]] (Mentioned only)     - [[Quest for the Kyber Saber Crystals]] (Mentioned only)       - [[Mission to Cloud City (Kyber Saber)\|Mission to Cloud City]] (Mentioned only)       - [[Skirmish on Coruscant (Kyber Saber)\|Skirmish on Coruscant]] (Mentioned only)     - [[Mission to obtain a Type A vector coil]] (First appearance)     - [[Skirmish with an Imperial Star Destroyer]] (First appearance)     - [[Assault on Strike Station Aurek]] (First appearance)     - [[Rebel-Imperial dogfight]] (First appearance)     - [[Mission to rescue Lando Calrissian and Chewbacca]] (First appearance) |
+| - [[Clone Wars]] (Mentioned only)   - [[Battle of Saleucami]] (Mentioned only) - [[Imperial Era]]   - [[Galactic Civil War]] (Mentioned only)     - [[Battle of Yavin]] (Mentioned only)     - [[Quest for the Kyber Saber Crystals]] (Mentioned only)       - [[Mission to Cloud City (Kyber Saber)\|Mission to Cloud City]] (Mentioned only)       - [[Clash on Coruscant - LEGO\|Clash on Coruscant]] (Mentioned only)     - [[Mission to obtain a Type A vector coil]] (First appearance)     - [[Skirmish with an Imperial Star Destroyer]] (First appearance)     - [[Assault on Strike Station Aurek]] (First appearance)     - [[Rebel-Imperial dogfight]] (First appearance)     - [[Mission to rescue Lando Calrissian and Chewbacca]] (First appearance) |
 | --- |
 
 Locations

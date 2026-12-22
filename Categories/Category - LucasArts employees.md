@@ -1,11 +1,17 @@
 ---
 title: "Category:LucasArts employees"
+aliases:
+  - "Category:LucasArts employees"
+source: "https://starwars.fandom.com/wiki/Category:LucasArts_employees"
+revision: 8903414
+archived: 2026-12-22
+categories:
+  - "[[Category - Lucasfilm employees]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# LucasArts employees
+Here is a list of [[LucasArts]] employees.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

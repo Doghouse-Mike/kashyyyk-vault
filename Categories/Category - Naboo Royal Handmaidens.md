@@ -1,11 +1,23 @@
 ---
 title: "Category:Naboo Royal Handmaidens"
+aliases:
+  - "Category:Naboo Royal Handmaidens"
+source: "https://starwars.fandom.com/wiki/Category:Naboo_Royal_Handmaidens"
+revision: 15670542
+archived: 2026-12-22
+categories:
+  - "[[Category - Attendants]]"
+  - "[[Category - Bodyguards]]"
+  - "[[Category - Handmaidens]]"
+  - "[[Category - Royal House of Naboo]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Naboo Royal Handmaidens
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Doncellas_Reales_de_Naboo)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%91%E1%83%A3%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%94%E1%83%A4%E1%83%9D_%E1%83%9B%E1%83%AE%E1%83%94%E1%83%95%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Naboo_Kraliyet_Hizmetlileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

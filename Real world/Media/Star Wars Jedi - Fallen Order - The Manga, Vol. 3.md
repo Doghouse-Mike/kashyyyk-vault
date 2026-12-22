@@ -3,8 +3,8 @@ title: "Star Wars Jedi: Fallen Order: The Manga, Vol. 3"
 aliases:
   - "Star Wars Jedi: Fallen Order: The Manga, Vol. 3"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order:_The_Manga,_Vol._3"
-revision: 15883952
-archived: 2026-12-03
+revision: 15901022
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -53,7 +53,7 @@ tags:
 
 Characters
 
-| - [[Greez Dritus]] - [[Cere Junda]] - [[Cal Kestis]] |
+| - [[BD-1]] - [[Choyyssyk]] - [[Eno Cordova]] - [[Greez Dritus]] - [[Grievous]] - [[Cere Junda]] - [[Cal Kestis]] - [[Kujet]] - [[Prauf]] - [[Taron Malicos]] - [[Merrin]] - [[Second Sister]] - [[Ninth Sister]] - [[Tarfful]] - [[Jaro Tapal]] - [[Anakin Skywalker\|Darth Vader]] (Vision) |
 | --- |
 
 ## Notes and references

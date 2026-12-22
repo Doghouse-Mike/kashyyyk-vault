@@ -1,8 +1,8 @@
 ---
 title: "Del Moomo"
 source: "https://starwars.fandom.com/wiki/Del_Moomo"
-revision: 15431922
-archived: 2026-12-02
+revision: 15893545
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Ithorians]]"
@@ -188,7 +188,7 @@ The character of Del Moomo was first introduced in *[[Star Wars - Knights of the
 [^kotor29-13]: [[Knights of the Old Republic 29|*Knights of the Old Republic* 29]]
 [^kotor30-14]: [[Knights of the Old Republic 30|*Knights of the Old Republic* 30]]
 [^kotor31-15]: [[Knights of the Old Republic 31|*Knights of the Old Republic* 31]]
-[^12note-16]: [*Star Wars: Knights of the Old Republic #12*](https://www.farawaypress.com/comics/swknights/swkotor12.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20151103160243/https://www.farawaypress.com/comics/swknights/swkotor12.html))
+[^12note-16]: [*Star Wars: Knights of the Old Republic #12*](https://www.farawaypress.com/comics/swknights/swkotor12.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20151103160243/https://www.farawaypress.com/comics/swknights/swkotor12.html))
 
 In other languages
 

@@ -1,14 +1,14 @@
 ---
 title: "Sopa Nandor"
 source: "https://starwars.fandom.com/wiki/Sopa_Nandor"
-revision: 15488840
-archived: 2026-12-03
+revision: 15893340
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Merchants]]"
+  - "[[Category - Ualaq]]"
 homeworld:
   - "[[Tatooine]]"
 skin_color:
@@ -26,7 +26,7 @@ tags:
 > | **Biographical information** | |
 > | Homeworld | [[Tatooine]][^Outlaws-1] |
 > | **Descriptive information** | |
-> | Species | [[Aqualish]][^Outlaws-1] |
+> | Species | [[Aqualish]] ([[Ualaq]])[^Outlaws-1] |
 > | Hair color | [[Color\|White]][^Outlaws-1] |
 > | Eye color | Black[^Outlaws-1] |
 > | Skin color | Grey[^Outlaws-1] |

@@ -1,11 +1,17 @@
 ---
 title: "Category:Tetsu Clan"
+aliases:
+  - "Category:Tetsu Clan"
+source: "https://starwars.fandom.com/wiki/Category:Tetsu_Clan"
+revision: 12001032
+archived: 2026-12-22
+categories:
+  - "[[Category - Rodian clans]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tetsu Clan
+This category is for members of the [[Rodian - Legends|Rodian]] **[[Tetsu Clan]]**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

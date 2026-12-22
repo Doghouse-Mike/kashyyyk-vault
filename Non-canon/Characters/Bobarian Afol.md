@@ -4,8 +4,8 @@ aliases:
   - "Bob (Jedi)"
   - "Jedi Bob"
 source: "https://starwars.fandom.com/wiki/Bobarian_Afol"
-revision: 15685279
-archived: 2026-12-02
+revision: 15902042
+archived: 2026-12-21
 categories:
   - "[[Category - Force Builders]]"
   - "[[Category - Humans]]"

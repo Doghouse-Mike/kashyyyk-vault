@@ -1,11 +1,18 @@
 ---
 title: "Category:Ciutric Hegemony star systems"
+aliases:
+  - "Category:Ciutric Hegemony star systems"
+source: "https://starwars.fandom.com/wiki/Category:Ciutric_Hegemony_star_systems"
+revision: 14777148
+archived: 2026-12-21
+categories:
+  - "[[Category - Ciutric Hegemony astronomical objects]]"
+  - "[[Category - Imperial splinter factions star systems]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ciutric Hegemony star systems
+This category is for [[Star system - Legends|star systems]] affiliated with the [[Ciutric Hegemony]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

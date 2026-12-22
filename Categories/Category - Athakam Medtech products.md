@@ -1,11 +1,16 @@
 ---
 title: "Category:Athakam Medtech products"
+aliases:
+  - "Category:Athakam Medtech products"
+source: "https://starwars.fandom.com/wiki/Category:Athakam_Medtech_products"
+revision: 10236858
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Athakam Medtech products
+This category is for products from [[Athakam Medtech - Legends|Athakam Medtech]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

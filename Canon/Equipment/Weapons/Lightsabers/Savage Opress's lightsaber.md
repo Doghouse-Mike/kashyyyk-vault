@@ -3,8 +3,8 @@ title: "Savage Opress's lightsaber"
 aliases:
   - "Savage Opress's Lightsaber/Canon"
 source: "https://starwars.fandom.com/wiki/Savage_Opress's_lightsaber"
-revision: 15775847
-archived: 2026-12-03
+revision: 15888085
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Red lightsabers]]"
@@ -38,14 +38,14 @@ tags:
 > | Model | [[Sith lightsaber]][^Witches-1] |
 > | Type | [[Double-bladed lightsaber]][^Witches-1] |
 > | Culture | [[Sith]][^Witches-1] |
-> | Date created | [[20 BBY]][^Witches-1] |
+> | Date created | [[20 BBY]][^Date-2] |
 > | Owners | [[Savage Opress]][^Witches-1] |
 > | **Physical and technical specifications** | |
-> | Crystal | [[Kyber crystal]][^Kyber-crystal-note-2] |
+> | Crystal | [[Kyber crystal]][^Kyber-crystal-note-3] |
 > | Blade color | [[Color\|Red]][^Witches-1] |
 > | **Usage and history** | |
 > | Purpose | [[Lightsaber combat]][^Witches-1] |
-> | Affiliation | • [[Maul's family]][^Witches-1]<br>• [[Sith]][^Witches-1]<br>• [[Nightbrothers]][^Mini-book-3]<br>• [[Confederacy of Independent Systems]][^Witches-1]<br>• [[Shadow Collective]][^Eminence-4] |
+> | Affiliation | • [[Maul's family]][^Witches-1]<br>• [[Sith]][^Witches-1]<br>• [[Nightbrothers]][^Mini-book-4]<br>• [[Confederacy of Independent Systems]][^Witches-1]<br>• [[Shadow Collective]][^Eminence-5] |
 
 **Savage Opress's lightsaber** was a [[Double-bladed lightsaber|double-bladed lightsaber]] used by [[Savage Opress]] during the [[Clone Wars]]. Savage used the lightsaber against foes like [[Adi Gallia]], [[Katuunko]], [[Obi-Wan Kenobi]], [[Darth Sidious]], and many others.
 
@@ -66,9 +66,9 @@ The double-bladed saber and its user
 
 Savage Opress in action with his double-bladed lightsaber.
 
-Opress first used his lightsaber in sparring practice with his master Dooku on the [[Planet|planet]] [[Serenno]]. In battle, he used his weapon against Dooku and [[Asajj Ventress]] after breaking free from controlling spell, as well as [[Jedi General|Jedi Generals]] [[Anakin Skywalker]] and [[Obi-Wan Kenobi]] during the [[Showdown at Toydaria]].[^Witches-1] He again used his weapon against Kenobi alongside his brother Maul on [[Raydonia]][^Revenge-5] and during their campaign of terror across the Outer Rim, during which Maul and Opress engaged Jedi [[Finn Ertay]] and [[Unidentified Nikto Jedi|another Jedi]] in a [[Duel at unidentified Outer Rim spaceport|Outer Rim spaceport]]. After killing the two Jedi, Maul and Opress [[Raid on the Cybloc Transfer Station|raided]] the [[Cybloc Transfer Station]], cutting through several [[Spaceport police droid|Spaceport police droids]]. After finding a vault, Opress used his lightsaber against his brother when he was taken aback by the change in power, but was quickly and ruthlessly defeated and forced to submit to his renegade Sith brother in accordance with the Sith [[Rule of Two]].[^Revival-6]
+Opress first used his lightsaber in sparring practice with his master Dooku on the [[Planet|planet]] [[Serenno]]. In battle, he used his weapon against Dooku and [[Asajj Ventress]] after breaking free from controlling spell, as well as [[Jedi General|Jedi Generals]] [[Anakin Skywalker]] and [[Obi-Wan Kenobi]] during the [[Showdown at Toydaria]].[^Witches-1] He again used his weapon against Kenobi alongside his brother Maul on [[Raydonia]][^Revenge-6] and during their campaign of terror across the Outer Rim, during which Maul and Opress engaged Jedi [[Finn Ertay]] and [[Unidentified Nikto Jedi|another Jedi]] in a [[Duel at unidentified Outer Rim spaceport|Outer Rim spaceport]]. After killing the two Jedi, Maul and Opress [[Raid on the Cybloc Transfer Station|raided]] the [[Cybloc Transfer Station]], cutting through several [[Spaceport police droid|Spaceport police droids]]. After finding a vault, Opress used his lightsaber against his brother when he was taken aback by the change in power, but was quickly and ruthlessly defeated and forced to submit to his renegade Sith brother in accordance with the Sith [[Rule of Two]].[^Revival-7]
 
-Later, on [[Florrum]], they [[Skirmish on Florrum|attacked]] the [[Ohnaka Gang]]'s [[Hondo's complex|base]], during which he also engaged and murdered Jedi Council member [[Adi Gallia]].[^Revival-6] He also used his lightsaber to kill several [[Mandalorian Guard|guards]] and to fight [[Pre Vizsla]] during on a plot to [[Takeover of Mandalore|overthrow]] [[Duchess]] [[Satine Kryze]] that was [[Shadow Collective|orchestrated]] by his brother [[Maul]].[^Shades-of-Reason-7] Savage used it one last time to fight his brother's former master, [[Darth Sidious]], who fatally impaled the hulking Zabrak with [[Darth Sidious' lightsabers|his lightsabers]].[^The-Lawless-8]
+Later, on [[Florrum]], they [[Skirmish on Florrum|attacked]] the [[Ohnaka Gang]]'s [[Hondo's complex|base]], during which he also engaged and murdered Jedi Council member [[Adi Gallia]].[^Revival-7] He also used his lightsaber to kill several [[Mandalorian Guard|guards]] and to fight [[Pre Vizsla]] during on a plot to [[Takeover of Mandalore|overthrow]] [[Duchess]] [[Satine Kryze]] that was [[Shadow Collective|orchestrated]] by his brother [[Maul]].[^Shades-of-Reason-8] Savage used it one last time to fight his brother's former master, [[Darth Sidious]], who fatally impaled the hulking Zabrak with [[Darth Sidious' lightsabers|his lightsabers]].[^The-Lawless-9]
 
 ## Appearances
 
@@ -98,8 +98,7 @@ Later, on [[Florrum]], they [[Skirmish on Florrum|attacked]] the [[Ohnaka Gang]]
 
 ## Sources
 
-
-   [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct)
+- [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct)
 - *[[Ultimate Star Wars]]*
 - [[Star Wars Helmet Collection 19|*Star Wars Helmet Collection*: Lando Calrissian]] Databank A-Z: GA-97–Geonosis
 - [[Star Wars Helmet Collection 42|*Star Wars Helmet Collection*: Captain Phasma]] Databank A-Z: OOM-9–Viceroy Bail Organa
@@ -122,13 +121,14 @@ Later, on [[Florrum]], they [[Skirmish on Florrum|attacked]] the [[Ohnaka Gang]]
 ## Notes and references
 
 [^Witches-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Witches of the Mist]]"
-[^Kyber-crystal-note-2]: *[[Ultimate Star Wars]]* states that [[Kyber crystal|kyber crystals]] form the [[Heart|heart]] of a [[Lightsaber|lightsaber]].
-[^Mini-book-3]: *[[Star Wars - The Mini Book of Lightsabers|Star Wars: The Mini Book of Lightsabers]]*
-[^Eminence-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
-[^Revenge-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revenge (episode)|Revenge]]"
-[^Revival-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revival (episode)|Revival]]"
-[^Shades-of-Reason-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shades of Reason]]"
-[^The-Lawless-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
+[^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of  *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Witches of the Mist]]", including the creation of [[Savage Opress]]'s [[Lightsaber|lightsaber]] on [[Dathomir]], to [[20 BBY]].
+[^Kyber-crystal-note-3]: *[[Ultimate Star Wars]]* states that [[Kyber crystal|kyber crystals]] form the [[Heart|heart]] of a [[Lightsaber|lightsaber]].
+[^Mini-book-4]: *[[Star Wars - The Mini Book of Lightsabers|Star Wars: The Mini Book of Lightsabers]]*
+[^Eminence-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
+[^Revenge-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revenge (episode)|Revenge]]"
+[^Revival-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revival (episode)|Revival]]"
+[^Shades-of-Reason-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shades of Reason]]"
+[^The-Lawless-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
 
 In other languages
 

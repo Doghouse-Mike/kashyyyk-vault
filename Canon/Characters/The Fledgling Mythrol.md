@@ -3,8 +3,8 @@ title: "The Fledgling Mythrol"
 aliases:
   - "The Mythrol"
 source: "https://starwars.fandom.com/wiki/The_Fledgling_Mythrol"
-revision: 15720949
-archived: 2026-12-03
+revision: 15902751
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Financial professionals]]"

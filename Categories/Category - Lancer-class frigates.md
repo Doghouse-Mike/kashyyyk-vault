@@ -1,11 +1,23 @@
 ---
 title: "Category:Lancer-class frigates"
+aliases:
+  - "Category:Lancer-class frigates"
+source: "https://starwars.fandom.com/wiki/Category:Lancer-class_frigates"
+revision: 14098658
+archived: 2026-12-22
+categories:
+  - "[[Category - Frigates]]"
+  - "[[Category - Kuat Drive Yards products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Lancer-class frigates
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Lanzen-Klasse)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Fragatas_classe_Lancer)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:M%C4%B1zrakl%C4%B1-s%C4%B1n%C4%B1f%C4%B1_f%C4%B1rkateynler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Sy Myrthians"
+aliases:
+  - "Category:Sy Myrthians"
+source: "https://starwars.fandom.com/wiki/Category:Sy_Myrthians"
+revision: 12000483
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sy Myrthians
+This category is for [[Sy Myrthian - Legends|Sy Myrthians]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

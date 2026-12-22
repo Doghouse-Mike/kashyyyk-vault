@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of the Sarlacc Project campaign"
+aliases:
+  - "Category:Battles of the Sarlacc Project campaign"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Sarlacc_Project_campaign"
+revision: 15513942
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by conflict]]"
+  - "[[Category - Battles during the Imperial Period]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Sarlacc Project campaign
+This category is for battles of the [[Sarlacc Project campaign]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

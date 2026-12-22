@@ -9,8 +9,8 @@ aliases:
   - "Lancer droid"
   - "Lancer droids"
 source: "https://starwars.fandom.com/wiki/IG_lancer_droid/Legends"
-revision: 15770741
-archived: 2026-12-02
+revision: 15905916
+archived: 2026-12-21
 categories:
   - "[[Category - Battle droid models]]"
   - "[[Category - Droid models of the Confederacy of Independent Systems]]"
@@ -53,7 +53,7 @@ tags:
 > | **Technical specifications** | |
 > | Height | 1.96 [[Meter - Legends\|meters]][^NEGD-1] |
 > | Sensor color | [[Color - Legends\|Red]] |
-> | Armament | [[Power lance]] |
+> | Armament | [[Power lance - Legends\|Power lance]] |
 > | Equipment | [[Speeder bike - Legends\|Speeder bike]] |
 > | **Chronological and political information** | |
 > | Affiliation | • [[InterGalactic Banking Clan - Legends\|InterGalactic Banking Clan]]<br>• [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] |
@@ -71,7 +71,7 @@ tags:
 
 An IG lancer [[Droid - Legends|droid]] on a [[Swoop - Legends|swoop bike]].
 
-These tall, thin battle [[Droid - Legends|droids]] were created to resemble their [[Muun - Legends|Muun]] creators. They were also more advanced than the standard [[Baktoid Armor Workshop - Legends|Baktoid]] [[B1-series battle droid - Legends|B1-Series battle droids]] used by the [[Trade Federation - Legends|Trade Federation]]. They were armed with giant [[Power lance|energy lances]] and anti-vehicle mines and rode into battle on [[Swoop - Legends|swoop bikes]].[^NEGD-1]
+These tall, thin battle [[Droid - Legends|droids]] were created to resemble their [[Muun - Legends|Muun]] creators. They were also more advanced than the standard [[Baktoid Armor Workshop - Legends|Baktoid]] [[B1-series battle droid - Legends|B1-Series battle droids]] used by the [[Trade Federation - Legends|Trade Federation]]. They were armed with giant [[Power lance - Legends|energy lances]] and anti-vehicle mines and rode into battle on [[Swoop - Legends|swoop bikes]].[^NEGD-1]
 
 They were developed by [[Phlut Design Systems - Legends|Phlut Design Systems]], a [[Muunilinst - Legends|Muunilinst]]-based weapons development firm that took out a large capital investment loan from the [[InterGalactic Banking Clan - Legends|InterGalactic Banking Clan]] to fund a secret battle droid program that it planned to sell to the [[Trade Federation - Legends|Trade Federation]]. When PDS was unable to repay the InterGalactic Banking Clan, the IBC responded by seizing the assets of the company and adding the battle droids to the military forces of the Confederacy of Independent Systems. As an InterGalactic Banking Clan asset, the new droids were renamed the IG-series.[^NEGD-1]
 

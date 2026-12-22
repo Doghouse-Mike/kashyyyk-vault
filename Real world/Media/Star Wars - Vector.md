@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Vector"
   - "Star Wars Vector"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Vector"
-revision: 15222928
-archived: 2026-12-03
+revision: 15893577
+archived: 2026-12-21
 categories:
   - "[[Category - Comic maxi-series and crossover events]]"
   - "[[Category - Legends media]]"
@@ -75,7 +75,7 @@ Years later, Vader led the [[Alliance to Restore the Republic - Legends|Rebels]]
 
 ## Notes and references
 
-[^Faraway-1]: [Knights suffer!](https://www.farawaypress.com/Home/tabid/58/EntryID/132/Default.aspx) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20080112234420/https://www.farawaypress.com/Home/tabid/58/EntryID/132/Default.aspx))
+[^Faraway-1]: [Knights suffer!](https://www.farawaypress.com/Home/tabid/58/EntryID/132/Default.aspx) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20080112234420/https://www.farawaypress.com/Home/tabid/58/EntryID/132/Default.aspx))
 [^Forums-2]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) ["Vector": the very first SW crossover](https://web.archive.org/web/20071031023500/http://www.darkhorse.com/boards/viewtopic.php?t=12126) by Woodstock on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[September 10]], [[2007]])  ([original site](http://www.darkhorse.com/boards/viewtopic.php?t=12126) is defunct)
 [^JCF-3]: [Star Wars: Vector](http://boards.theforce.net/posts/27444877) (post by [[John Ostrander|jfostrander01]]) on the [[Jedi Council Forums]]' Literature board ([[September 10]], [[2007]]) (**[backup link](https://web.archive.org/web/20180427121858/http://boards.theforce.net/threads/star-wars-vector.27444561)**)
 [^Hiatus-4]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [Dark Times and Rebellion to go on "Hiatus"](https://web.archive.org/web/20080411041719/http://www.darkhorse.com/boards/viewtopic.php?t=13310&postdays=0&postorder=asc&start=0) by Randy Stradley on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[April 2]], [[2008]])  ([original site](http://www.darkhorse.com/boards/viewtopic.php?t=13310&postdays=0&postorder=asc&start=0) is defunct)
@@ -102,5 +102,5 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Star_Wars:_Vector)
 
 - Related categories:
-- Star Wars: Vector crossover issues
-- Star Wars: Vector trade paperbacks
+- [[Category - Star Wars - Vector crossover issues|Star Wars: Vector crossover issues]]
+- [[Category - Star Wars - Vector trade paperbacks|Star Wars: Vector trade paperbacks]]

@@ -1,11 +1,17 @@
 ---
 title: "Category:Eastern Ice Shelf locations"
+aliases:
+  - "Category:Eastern Ice Shelf locations"
+source: "https://starwars.fandom.com/wiki/Category:Eastern_Ice_Shelf_locations"
+revision: 12006867
+archived: 2026-12-21
+categories:
+  - "[[Category - Ilum locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Eastern Ice Shelf locations
+Locations on the [[Eastern Ice Shelf]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

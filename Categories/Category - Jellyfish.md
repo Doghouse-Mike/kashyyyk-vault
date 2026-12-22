@@ -1,11 +1,16 @@
 ---
 title: "Category:Jellyfish"
+aliases:
+  - "Category:Jellyfish"
+source: "https://starwars.fandom.com/wiki/Category:Jellyfish"
+revision: 12006609
+archived: 2026-12-22
+categories:
+  - "[[Category - Invertebrates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jellyfish
+Jellyfish and similar creatures.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

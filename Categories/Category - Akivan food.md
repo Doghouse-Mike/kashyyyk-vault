@@ -1,11 +1,18 @@
 ---
 title: "Category:Akivan food"
+aliases:
+  - "Category:Akivan food"
+source: "https://starwars.fandom.com/wiki/Category:Akivan_food"
+revision: 8172081
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture of Akiva]]"
+  - "[[Category - Food by culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Akivan food
+[[Akiva|Akivan]] food and beverages.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

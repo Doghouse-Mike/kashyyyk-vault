@@ -4,8 +4,8 @@ aliases:
   - "Constantine"
   - "Konstantine"
 source: "https://starwars.fandom.com/wiki/Kassius_Konstantine"
-revision: 15824239
-archived: 2026-12-02
+revision: 15902674
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscanti]]"

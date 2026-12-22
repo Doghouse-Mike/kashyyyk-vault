@@ -3,8 +3,8 @@ title: "Warok/Legends"
 aliases:
   - "Warok/Legends"
 source: "https://starwars.fandom.com/wiki/Warok/Legends"
-revision: 15011136
-archived: 2026-12-03
+revision: 15887381
+archived: 2026-12-21
 categories:
   - "[[Category - Bright Tree tribe]]"
   - "[[Category - Ewoks]]"
@@ -52,11 +52,13 @@ Years later, Warok was among the many [[Ewok - Legends|Ewoks]] who helped the [[
 
 ## Behind the scenes
 
+Warok was portrayed by [[John Cumming]] in the [[1983]] [[Original trilogy|original trilogy]] film, [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]].
+
 Decipher's [[Star Wars Customizable Card Game]] "[[Paploo - Legends|Paploo]]" card, released as part of the [[Endor Limited]] expansion, claims Warok was Paploo's father.[^CCGPaploo-7] All other sources say that Warok's children were Teebo and Malani.
 
 [[Kenner Products|Kenner]] released a Warok action figure in [[1985]] in its last wave of *Star Wars* action figures, which was part of its [Power of the Force line](https://swmerchandise.fandom.com/wiki/Power_of_the_Force_(toyline%29). Like all the other action figures released in this wave, he was packaged with a collectors coin.
 
-The 2009 release of the "Battle for Endor" Battle Pack from Hasbro includes an Ewok named Warok with a glider in addition to [[Luke Skywalker - Legends|Luke]] and [[Colonel - Legends|Colonel]] [[Dyer - Legends|Dyer]], none of whom ever shared screen time in [[Star Wars - Episode VI Return of the Jedi|*Return of the Jedi*]].
+The [[2009]] release of the "Battle for Endor" Battle Pack from Hasbro includes an Ewok named Warok with a glider in addition to [[Luke Skywalker - Legends|Luke]] and [[Colonel - Legends|Colonel]] [[Dyer - Legends|Dyer]], none of whom ever shared screen time in [[Star Wars - Episode VI Return of the Jedi|*Return of the Jedi*]].
 
 ## Appearances
 

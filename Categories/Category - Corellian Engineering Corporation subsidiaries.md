@@ -1,11 +1,16 @@
 ---
 title: "Category:Corellian Engineering Corporation subsidiaries"
+aliases:
+  - "Category:Corellian Engineering Corporation subsidiaries"
+source: "https://starwars.fandom.com/wiki/Category:Corellian_Engineering_Corporation_subsidiaries"
+revision: 15861556
+archived: 2026-12-21
+categories:
+  - "[[Category - Conglomerates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corellian Engineering Corporation subsidiaries
+This category is for subsidiaries of the [[Corellian Engineering Corporation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

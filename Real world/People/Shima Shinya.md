@@ -1,8 +1,8 @@
 ---
 title: "Shima Shinya"
 source: "https://starwars.fandom.com/wiki/Shima_Shinya"
-revision: 15870188
-archived: 2026-12-03
+revision: 15892190
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
 kind: "People"
@@ -75,9 +75,9 @@ tags:
 
 ## Notes and references
 
-[^Birthday-1]: Shima Shinya ([@shima\_spoon](https://twitter.com/shima_spoon)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/shima_spoon/status/913000732697047040) on [[September 27]], [[2017]]): "birthday girl here,sharing ways to make me happy" ([backup link](https://archive.ph/9vKIA)) ‡
-[^Instagram-2]: Shima Shinya ([@shima\_spoon](https://instagram.com/shima_spoon)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://web.archive.org/web/20240805233736/https://instagram.com/shima_spoon)) ‡
-[^Nationality-3]: Shima Shinya ([@shima\_spoon](https://twitter.com/shima_spoon)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/shima_spoon/status/1432969529139728385) on [[September 1]], [[2021]]): "as a Japanese citizen it’s my responsibility to remember." (**[backup link](https://web.archive.org/web/20210901085915/https://twitter.com/shima_spoon/status/1432969529139728385)**)
+[^Birthday-1]: Shima Shinya ([@shima\_spoon](https://twitter.com/shima_spoon)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/shima_spoon/status/913000732697047040) on [[September 27]], [[2017]]): "birthday girl here,sharing ways to make me happy" ([backup link](https://megalodon.jp/2026-1123-1655-07/https://x.com:443/shima_spoon/status/913000732697047040))
+[^Instagram-2]: Shima Shinya ([@shima\_spoon](https://instagram.com/shima_spoon)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1111-1837-36/https://www.instagram.com:443/shima_spoon))
+[^Nationality-3]: Shima Shinya ([@shima\_spoon](https://twitter.com/shima_spoon)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/shima_spoon/status/1432969529139728385) on [[September 1]], [[2021]]): "as a Japanese citizen it’s my responsibility to remember." ([backup link](https://web.archive.org/web/20210901085915/https://twitter.com/shima_spoon/status/1432969529139728385))
 [^Live-Stream-4]: [Star Wars: The High Republic | Live Stream Launch Event](https://www.youtube.com/watch?v=uILPgvzj708) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20210104175801/https://www.youtube.com/watch?v=uILPgvzj708))
 [^Edge-of-Balance-1-5]: *[[The High Republic - The Edge of Balance, Vol. 1|The High Republic: The Edge of Balance, Vol. 1]]*
 [^Edge-of-Balance-2-6]: *[[The High Republic - The Edge of Balance, Vol. 2|The High Republic: The Edge of Balance, Vol. 2]]*
@@ -86,9 +86,9 @@ tags:
 
 ## External links
 
-- Shima Shinya ([@shima\_spoon](https://instagram.com/shima_spoon)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://web.archive.org/web/20240805233736/https://instagram.com/shima_spoon)) ‡
+- Shima Shinya ([@shima\_spoon](https://instagram.com/shima_spoon)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1111-1837-36/https://www.instagram.com:443/shima_spoon))
 - [Shima Shinya](https://www.simonandschuster.com/authors/Shima-Shinya/183752892) on [Simon & Schuster's](https://en.wikipedia.org/wiki/Simon_%26_Schuster) [official website](https://www.simonandschuster.com/) ([backup link](https://web.archive.org/web/20210120102824/https://www.simonandschuster.com/authors/Shima-Shinya/183752892))
-- Shima Shinya ([@shima\_spoon](https://twitter.com/shima_spoon)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) (**[backup link](https://web.archive.org/web/20191109085309/https://twitter.com/shima_spoon)**)
+- Shima Shinya ([@shima\_spoon](https://twitter.com/shima_spoon)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20191109085309/https://twitter.com/shima_spoon))
 
 In other languages
 

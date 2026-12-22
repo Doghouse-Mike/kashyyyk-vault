@@ -1,15 +1,28 @@
 ---
 title: "Category:Sith Empire individuals"
+aliases:
+  - "Category:Sith Empire individuals"
+source: "https://starwars.fandom.com/wiki/Category:Sith_Empire_individuals"
+revision: 15874258
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - Sith Empire (reconstituted)]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals affiliated with the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
-# Sith Empire individuals
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_de_l%27Empire_Sith_Ressuscit%C3%A9)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%98%E1%83%97%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sith_%C4%B0mparatorlu%C4%9Fu_bireyleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (206)
+## Pages in this category (222)
 
 - [[Addi'shon]]
 - [[Adon-larr]]
@@ -34,6 +47,22 @@ tags:
 - [[Caicos]]
 - [[Cal Falcone]]
 - [[Calphayus' wife]]
+- [[Category - Balmorran collaborators|Category:Balmorran collaborators]]
+- [[Category - Cipher Nine's crew|Category:Cipher Nine's crew]]
+- [[Category - Corellian collaborators|Category:Corellian collaborators]]
+- [[Category - Darth Nox's crew|Category:Darth Nox's crew]]
+- [[Category - Dread Executioners|Category:Dread Executioners]]
+- [[Category - Empire's Wrath's crew|Category:Empire's Wrath's crew]]
+- [[Category - Imperial Diplomatic Service personnel|Category:Imperial Diplomatic Service personnel]]
+- [[Category - Imperial Intelligence personnel of the resurgent Sith Empire|Category:Imperial Intelligence personnel of the resurgent Sith Empire]]
+- [[Category - Imperial Science Bureau personnel|Category:Imperial Science Bureau personnel]]
+- [[Category - Members of the Emperor's power base|Category:Members of the Emperor's power base]]
+- [[Category - Members of the Hand|Category:Members of the Hand]]
+- [[Category - Military personnel of the Sith Empire|Category:Military personnel of the Sith Empire]]
+- [[Category - Ministry of Logistics personnel|Category:Ministry of Logistics personnel]]
+- [[Category - Sith Empire families|Category:Sith Empire families]]
+- [[Category - Sith Intelligence personnel|Category:Sith Intelligence personnel]]
+- [[Category - Sith of the resurgent Sith Empire|Category:Sith of the resurgent Sith Empire]]
 - [[Cathan Dru]]
 - [[Cavill Arin]]
 - [[Charnagus]]

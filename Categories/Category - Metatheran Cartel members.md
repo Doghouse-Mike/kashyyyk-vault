@@ -1,11 +1,17 @@
 ---
 title: "Category:Metatheran Cartel members"
+aliases:
+  - "Category:Metatheran Cartel members"
+source: "https://starwars.fandom.com/wiki/Category:Metatheran_Cartel_members"
+revision: 1735857
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Metatheran Cartel members
+This category is for individuals belonging to the [[Metatheran Cartel]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

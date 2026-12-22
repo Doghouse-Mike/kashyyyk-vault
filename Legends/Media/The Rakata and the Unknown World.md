@@ -3,8 +3,8 @@ title: "The Rakata and the Unknown World"
 aliases:
   - "Rakata and the Unknown World"
 source: "https://starwars.fandom.com/wiki/The_Rakata_and_the_Unknown_World"
-revision: 15000299
-archived: 2026-12-03
+revision: 15890565
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith books and documents]]"
@@ -22,6 +22,11 @@ tags:
 > | **Publication information** | |
 > | Release date | Between [[3959 BBY]] and [[3957 BBY]][^Release-date-2] |
 > | Type | [[Book - Legends\|Book]][^PoD-1] |
+
+> "*Honor is a fool's prize. Glory is of no use to the dead.*"
+>
+> ―Darth Revan, *The Rakata and the Unknown World*
+>
 
 ***The Rakata and the Unknown World*** was a [[Book - Legends|book]] written by the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Revan - Legends|Darth Revan]] sometime during the [[Jedi Civil War]]. In the book, Revan focused on the ancient [[Rakata - Legends|Rakata]] [[Species - Legends|species]] and their [[Homeworld - Legends|homeworld]], known then as the "[[Lehon - Legends|Unknown World]]." During the [[New Sith Wars]], nearly [[1000 BBY - Legends|three millennia later]], the book was one of the texts kept in the [[Library - Legends|archives]] of the [[Sith Academy (Korriban)|Sith Academy]] on the [[Planet - Legends|planet]] [[Korriban - Legends|Korriban]]. There, the volume was extensively studied by the [[Sith - Legends|Sith]] student [[Darth Bane - Legends|Bane]].
 

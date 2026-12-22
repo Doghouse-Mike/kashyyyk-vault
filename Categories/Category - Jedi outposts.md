@@ -1,11 +1,21 @@
 ---
 title: "Category:Jedi outposts"
+aliases:
+  - "Category:Jedi outposts"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_outposts"
+revision: 11258646
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations of the Jedi Order]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jedi outpost (2)|outposts]] utilized by the [[Jedi Order]].
 
-# Jedi outposts
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jedi_karakollar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

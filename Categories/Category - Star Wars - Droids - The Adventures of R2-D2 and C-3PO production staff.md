@@ -1,11 +1,21 @@
 ---
 title: "Category:Star Wars: Droids: The Adventures of R2-D2 and C-3PO production staff"
+aliases:
+  - "Category:Star Wars: Droids: The Adventures of R2-D2 and C-3PO production staff"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Droids:_The_Adventures_of_R2-D2_and_C-3PO_production_staff"
+revision: 12270920
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Production staff that worked on *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]*.
 
-# Star Wars: Droids: The Adventures of R2-D2 and C-3PO production staff
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars:_The_Adventures_of_R2-D2_and_C-3PO_yap%C4%B1m_ekibi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

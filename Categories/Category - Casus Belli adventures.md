@@ -1,11 +1,17 @@
 ---
 title: "Category:Casus Belli adventures"
+aliases:
+  - "Category:Casus Belli adventures"
+source: "https://starwars.fandom.com/wiki/Category:Casus_Belli_adventures"
+revision: 13970672
+archived: 2026-12-21
+categories:
+  - "[[Category - Casus Belli]]"
+  - "[[Category - Unlicensed roleplaying game adventures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Casus Belli adventures
+This category is for [[Roleplaying game|roleplaying]] adventures published in [[Casus Belli (magazine)|*Casus Belli*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

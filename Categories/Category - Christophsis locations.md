@@ -1,11 +1,22 @@
 ---
 title: "Category:Christophsis locations"
+aliases:
+  - "Category:Christophsis locations"
+source: "https://starwars.fandom.com/wiki/Category:Christophsis_locations"
+revision: 14962752
+archived: 2026-12-21
+categories:
+  - "[[Category - Christoph system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Planet|planet]] [[Christophsis]].
 
-# Christophsis locations
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Christophsis_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

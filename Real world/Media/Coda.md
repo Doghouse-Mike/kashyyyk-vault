@@ -1,8 +1,8 @@
 ---
 title: "Coda"
 source: "https://starwars.fandom.com/wiki/Coda"
-revision: 15804881
-archived: 2026-12-02
+revision: 15901067
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 articles and stories]]"
   - "[[Category - Canon comic backup stories]]"
@@ -83,7 +83,7 @@ Events
 
 Locations
 
-| - [[Outer Rim Territories]]   - [[Arkanis sector]]     - [[Tatoo system]]       - [[Chenini]] (Appears in stylized art flashback only)       - [[Ghomrassen]] (Appears in stylized art flashback only)       - [[Guermessa]] (Appears in stylized art flashback only)       - [[Tatoo I]]       - [[Tatoo II]]       - [[Tatooine]]         - [[Dune Sea]]           - [[Unidentified Tusken Raider village]]         - [[Unidentified Tusken village\|Tusken Raider camp]] (Mentioned only; in the opening crawl)   - [[Spice Triangle]] |
+| - [[Outer Rim Territories]]   - [[Arkanis sector]]     - [[Tatoo system]]       - [[Chenini]] (Appears in stylized art flashback only)       - [[Ghomrassen]] (Appears in stylized art flashback only)       - [[Guermessa]] (Appears in stylized art flashback only)       - [[Tatoo I]]       - [[Tatoo II]]       - [[Tatooine]]         - [[Dune Sea]]           - [[Unidentified Tusken Raider village (Darth Vader)\|Unidentified Tusken Raider village]]         - [[Unidentified Tusken village\|Tusken Raider camp]] (Mentioned only; in the opening crawl)   - [[Spice Triangle]] |
 | --- |
 
 Organizations and titles

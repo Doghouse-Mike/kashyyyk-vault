@@ -3,8 +3,8 @@ title: "Xenophobia"
 aliases:
   - "Xenophobic"
 source: "https://starwars.fandom.com/wiki/Xenophobia"
-revision: 15822379
-archived: 2026-12-03
+revision: 15893484
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Prejudice]]"
@@ -216,7 +216,7 @@ In his production notes for [[A New Dawn (novel)|*A New Dawn*]], [[John Jackson 
 [^The-Screaming-Citadel-1-61]: [[The Screaming Citadel 1|*The Screaming Citadel* 1]]
 [^Episode-I-62]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^Wired-for-the-Classics-63]: [Jason Fry Keeps Talking To Us: Wired For The Classics](http://eleven-thirtyeight.com/2014/11/jason-fry-keeps-talking-to-us-wired-for-the-classics#more-5424) by Mike Cooper on [Eleven-ThirtyEight](http://eleven-thirtyeight.com) ([[November 14]], [[2014]]) ([backup link](https://web.archive.org/web/20200616162735/http://eleven-thirtyeight.com/2014/11/jason-fry-keeps-talking-to-us-wired-for-the-classics#more-5424))
-[^Faraway-64]: [Faraway Press: Star Wars: A New Dawn](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html)) |
+[^Faraway-64]: [Faraway Press: Star Wars: A New Dawn](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html)) |
 | --- |
 
 In other languages

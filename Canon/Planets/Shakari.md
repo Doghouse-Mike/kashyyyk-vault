@@ -5,8 +5,8 @@ aliases:
   - "Moon of Shakari"
   - "Shakari (business)"
 source: "https://starwars.fandom.com/wiki/Shakari"
-revision: 15873497
-archived: 2026-12-02
+revision: 15905562
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Remnant astronomical objects]]"
@@ -61,7 +61,12 @@ tags:
 > | Major cities | A [[Unidentified city (Shakari)\|city]][^TMAG-1] |
 > | Affiliation | • [[Imperial Remnant]] (secretly)[^TMAG-1]<br>• [[Janu Coin's Imperial remnant]] (secretly)[^TMAG-1] |
 
-**Shakari**,[^TMAG-1] also known as the **Moon of Shakari**,[^TMAG-Trivia-2] was one of several [[Moon|moons]] located in the [[Shakari system]] in the [[Outer Rim Territories]]. During the [[New Republic Era]] the moon was secretly under the control of the [[Imperial Remnant|Neo-Imperial]] [[Warlord|warlord]] [[Janu Coin]]. [[Din Djarin]], [[Din Grogu]], and [[Garazeb Orrelios]] visited the planet in search of [[Rotta|Rotta the Hutt]], during which time they conversed with the [[Ardennian]] [[Fry cook|fry cook]] [[Hugo Durant]] at the cook's [[Hugo's Grubs|food pod]].[^TMAG-1]
+> "*Shakari isn't the most pleasant of worlds, but the folks here are always hungry… and they ain't always looking for food. That's why I try to keep my eyes and ears open—so I know what's going down. For the right folks, I'm glad to serve up some quick, tasty bites with a heaping side of secrets.*"
+>
+> ―Hugo Durant
+>
+
+**Shakari**,[^TMAG-1] also known as the **Moon of Shakari**,[^TMAG-Trivia-3] was one of several [[Moon|moons]] located in the [[Shakari system]] in the [[Outer Rim Territories]]. During the [[New Republic Era]] the moon was secretly under the control of the [[Imperial Remnant|Neo-Imperial]] [[Warlord|warlord]] [[Janu Coin]]. [[Din Djarin]], [[Din Grogu]], and [[Garazeb Orrelios]] visited the planet in search of [[Rotta|Rotta the Hutt]], during which time they conversed with the [[Ardennian]] [[Fry cook|fry cook]] [[Hugo Durant]] at the cook's [[Hugo's Grubs|food pod]].[^TMAG-1] Durant mentioned that he worked on Shakari in his cookbook.[^Cookbook-2]
 
 ## Behind the scenes
 
@@ -70,7 +75,7 @@ tags:
 > ―Carrie Beck, on Shakari
 >
 
-Shakari was created for the film *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*,[^Mandalorian-FPNB-3] which was released on [[May 22]], [[2026]].[^TeaserTrailer-4] The world's design was based on 1920s [Prohibition-era](https://en.wikipedia.org/wiki/Prohibition_in_the_United_States) [Chicago](https://en.wikipedia.org/wiki/Chicago).[^Shakari-5]
+Shakari was created for the film *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*,[^Mandalorian-FPNB-4] which was released on [[May 22]], [[2026]].[^TeaserTrailer-5] The world's design was based on 1920s [Prohibition-era](https://en.wikipedia.org/wiki/Prohibition_in_the_United_States) [Chicago](https://en.wikipedia.org/wiki/Chicago).[^Shakari-6]
 
 ## Appearances
 
@@ -84,15 +89,17 @@ Shakari was created for the film *[[Star Wars - The Mandalorian and Grogu|Star W
 - [Composing the Magical Score for *Star Wars: The Mandalorian and Grogu*](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-soundtrack-feature) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260527200820/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-soundtrack-feature))
 - *[[Ginga Sai-Kyo-Oh Zukan]]* (Picture only)
 - [History of the Hutts](https://www.starwars.com/news/hutt-history) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260923130155/https://www.starwars.com/news/hutt-history))
+- *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
 - [Shakari](https://www.starwars.com/databank/shakari) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20260524091326/https://www.starwars.com/databank/shakari))
 
 ## Notes and references
 
 [^TMAG-1]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
-[^TMAG-Trivia-2]: [*Star Wars: The Mandalorian and Grogu* Behind-the-Scenes Facts and Trivia](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trivia) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260522201047/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trivia))
-[^Mandalorian-FPNB-3]: [THE MANDALORIAN AND GROGU Final Production Notes Bios](https://assets.dam.gettyimages.com/89x6wrqq6k2shtg5c4vr5cv/v/1338878322/original/THE%20MANDALORIAN%20AND%20GROGU%20Final%20Production%20Notes%20Bios.pdf?Expires=1789668033&KeyName=gcs-bfldr-prod&Signature=stGFhPbjuGXDSdh4IAC44icV1ro=) by [[The Walt Disney Company|The Walt Disney Studios]] on [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) ([[May 11]], [[2026]]) ([backup link](https://web.archive.org/web/20260916180100/https://assets.dam.gettyimages.com/89x6wrqq6k2shtg5c4vr5cv/v/1338878322/original/THE%20MANDALORIAN%20AND%20GROGU%20Final%20Production%20Notes%20Bios.pdf?Expires=1789668033&KeyName=gcs-bfldr-prod&Signature=stGFhPbjuGXDSdh4IAC44icV1ro=))
-[^TeaserTrailer-4]: [The Mandalorian and Grogu | Official Trailer | In Theaters May 22, 2026](https://www.youtube.com/watch?v=_pa1KLXuW0Y) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250922130638/https://www.youtube.com/watch?v=_pa1KLXuW0Y))
-[^Shakari-5]: [The newest Star Wars planet is a 1920s gangster world ripped from a Martin Scorsese movie](https://www.polygon.com/new-star-wars-planet-shakari-mandalorian-grogu-movie) by Jake Kleinman on [*Polygon*](https://en.wikipedia.org/wiki/Polygon_(website%29) ([[April 25]], [[2026]]) ([backup link](https://web.archive.org/web/20260426071059/https://www.polygon.com/new-star-wars-planet-shakari-mandalorian-grogu-movie))
+[^Cookbook-2]: *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
+[^TMAG-Trivia-3]: [*Star Wars: The Mandalorian and Grogu* Behind-the-Scenes Facts and Trivia](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trivia) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260522201047/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trivia))
+[^Mandalorian-FPNB-4]: [THE MANDALORIAN AND GROGU Final Production Notes Bios](https://assets.dam.gettyimages.com/89x6wrqq6k2shtg5c4vr5cv/v/1338878322/original/THE%20MANDALORIAN%20AND%20GROGU%20Final%20Production%20Notes%20Bios.pdf?Expires=1789668033&KeyName=gcs-bfldr-prod&Signature=stGFhPbjuGXDSdh4IAC44icV1ro=) by [[The Walt Disney Company|The Walt Disney Studios]] on [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) ([[May 11]], [[2026]]) ([backup link](https://web.archive.org/web/20260916180100/https://assets.dam.gettyimages.com/89x6wrqq6k2shtg5c4vr5cv/v/1338878322/original/THE%20MANDALORIAN%20AND%20GROGU%20Final%20Production%20Notes%20Bios.pdf?Expires=1789668033&KeyName=gcs-bfldr-prod&Signature=stGFhPbjuGXDSdh4IAC44icV1ro=))
+[^TeaserTrailer-5]: [The Mandalorian and Grogu | Official Trailer | In Theaters May 22, 2026](https://www.youtube.com/watch?v=_pa1KLXuW0Y) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250922130638/https://www.youtube.com/watch?v=_pa1KLXuW0Y))
+[^Shakari-6]: [The newest Star Wars planet is a 1920s gangster world ripped from a Martin Scorsese movie](https://www.polygon.com/new-star-wars-planet-shakari-mandalorian-grogu-movie) by Jake Kleinman on [*Polygon*](https://en.wikipedia.org/wiki/Polygon_(website%29) ([[April 25]], [[2026]]) ([backup link](https://web.archive.org/web/20260426071059/https://www.polygon.com/new-star-wars-planet-shakari-mandalorian-grogu-movie))
 
 ## External links
 

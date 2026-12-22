@@ -1,15 +1,33 @@
 ---
 title: "Category:Mercenaries"
+aliases:
+  - "Category:Mercenaries"
+source: "https://starwars.fandom.com/wiki/Category:Mercenaries"
+revision: 14181890
+archived: 2026-12-22
+categories:
+  - "[[Category - Bounty hunters]]"
+  - "[[Category - Criminals]]"
+  - "[[Category - Individuals by occupation]]"
+  - "[[Category - Military personnel]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Mercenary - Legends|mercenaries]]. See also [[Category - Bounty hunters|Category:Bounty hunters]].
 
-# Mercenaries
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:S%C3%B6ldner)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Mercenarios)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Mercenaires)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%A5%E1%83%98%E1%83%A0%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%9D%E1%83%9B%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Mercen%C3%A1rios)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Paral%C4%B1_askerler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (590)
+## Pages in this category (608)
 
 - [[8t88]]
 - [[Abediah Viess]]
@@ -97,6 +115,24 @@ tags:
 - [[Caratoo]]
 - [[Carta Railey]]
 - [[Cassian Jeron Andor]]
+- [[Category - Brommstaad Mercenaries|Category:Brommstaad Mercenaries]]
+- [[Category - Cad Bane's group|Category:Cad Bane's group]]
+- [[Category - Droid Gotra|Category:Droid Gotra]]
+- [[Category - InterStellar Regulators|Category:InterStellar Regulators]]
+- [[Category - Knights of Ren|Category:Knights of Ren]]
+- [[Category - Members of Krayt's Claw|Category:Members of Krayt's Claw]]
+- [[Category - Members of the Jedi Hunters|Category:Members of the Jedi Hunters]]
+- [[Category - Members of the Specialists|Category:Members of the Specialists]]
+- [[Category - Mercenary units|Category:Mercenary units]]
+- [[Category - Mistryl|Category:Mistryl]]
+- [[Category - Privateers|Category:Privateers]]
+- [[Category - Rusher's Brigade|Category:Rusher's Brigade]]
+- [[Category - Silver Knights|Category:Silver Knights]]
+- [[Category - Star's Nova members|Category:Star's Nova members]]
+- [[Category - Trade Spine League members|Category:Trade Spine League members]]
+- [[Category - True Mandalorians|Category:True Mandalorians]]
+- [[Category - Warstalkers|Category:Warstalkers]]
+- [[Category - Zero Company personnel|Category:Zero Company personnel]]
 - [[Cavik Toth]]
 - [[Caysin Bog]]
 - [[Cemma the Younger]]

@@ -1,15 +1,29 @@
 ---
 title: "Category:Officers of the First Order"
+aliases:
+  - "Category:Officers of the First Order"
+source: "https://starwars.fandom.com/wiki/Category:Officers_of_the_First_Order"
+revision: 15611578
+archived: 2026-12-22
+categories:
+  - "[[Category - First Order individuals]]"
+  - "[[Category - Military officers by affiliation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Military [[First Order officer|officers]] of the [[First Order]].
 
-# Officers of the First Order
+In other languages
+
+- [dansk](https://starwars.fandom.com/da/wiki/Kategori:Officerer_af_F%C3%B8rste_Ordren)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Oficiales_de_la_Primera_Orden)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%98%E1%83%A0%E1%83%95%E1%83%94%E1%83%9A%E1%83%98_%E1%83%9D%E1%83%A0%E1%83%93%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A4%E1%83%98%E1%83%AA%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0lk_D%C3%BCzen_subaylar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (81)
+## Pages in this category (84)
 
 - [[Aderat]]
 - [[Agnon]]
@@ -22,6 +36,9 @@ tags:
 - [[Branwayne Spiftz]]
 - [[Brilla Wolstenholme]]
 - [[Carid Tamb]]
+- [[Category - First Order admirals and generals|Category:First Order admirals and generals]]
+- [[Category - First Order Navy officers|Category:First Order Navy officers]]
+- [[Category - Stormtrooper officers of the First Order|Category:Stormtrooper officers of the First Order]]
 - [[Chetachi Gohl]]
 - [[Dihun]]
 - [[Dopheld Mitaka]]

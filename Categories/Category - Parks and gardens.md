@@ -1,11 +1,22 @@
 ---
 title: "Category:Parks and gardens"
+aliases:
+  - "Category:Parks and gardens"
+source: "https://starwars.fandom.com/wiki/Category:Parks_and_gardens"
+revision: 14584063
+archived: 2026-12-22
+categories:
+  - "[[Category - Life exhibition areas]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Parks, gardens, arboretums, and other developed nature areas.
 
-# Parks and gardens
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Parques_y_jardines)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%90%E1%83%A0%E1%83%99%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%91%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Park_ve_bah%C3%A7eler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

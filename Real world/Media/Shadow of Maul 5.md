@@ -1,8 +1,8 @@
 ---
 title: "Shadow of Maul 5"
 source: "https://starwars.fandom.com/wiki/Shadow_of_Maul_5"
-revision: 15637050
-archived: 2026-12-03
+revision: 15889356
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -84,7 +84,7 @@ Events
 
 Locations
 
-| - [[Mid Rim Territories]]   - [[Janix's star system]]     - [[Janix]]       - [[Janix city]]         - [[Janix Civil Defense HQ\|Police HQ]] |
+| - [[Mid Rim Territories]]   - [[Janix star system]]     - [[Janix]]       - [[Janix city]]         - [[Janix Civil Defense HQ\|Police HQ]] |
 | --- |
 
 Organizations and titles

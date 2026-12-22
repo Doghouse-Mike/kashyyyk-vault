@@ -1,15 +1,31 @@
 ---
 title: "Category:Alliance to Restore the Republic members"
+aliases:
+  - "Category:Alliance to Restore the Republic members"
+source: "https://starwars.fandom.com/wiki/Category:Alliance_to_Restore_the_Republic_members"
+revision: 15335842
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance to Restore the Republic]]"
+  - "[[Category - Freedom fighters]]"
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals associated with the [[Alliance to Restore the Republic]].
 
-# Alliance to Restore the Republic members
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Rebellen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Miembros_de_la_Alianza_para_Restaurar_la_Rep%C3%BAblica)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_de_l%27Alliance_Rebelle)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A6%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%90%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%94%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cumhuriyet%27i_Yeniden_Kurma_Birli%C4%9Fi_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (832)
+## Pages in this category (844)
 
 - [['Mouse' Temple|"Mouse" Temple]]
 - [[A. Drax]]
@@ -117,6 +133,17 @@ tags:
 - [[Carns Capra's father]]
 - [[Carran]]
 - [[Carson Teva]]
+- [[Category - Alderaan Flotilla members|Category:Alderaan Flotilla members]]
+- [[Category - Alliance High Command personnel|Category:Alliance High Command personnel]]
+- [[Category - Alliance Military members|Category:Alliance Military members]]
+- [[Category - Alliance to Restore the Republic defectors|Category:Alliance to Restore the Republic defectors]]
+- [[Category - Droids of the Alliance to Restore the Republic|Category:Droids of the Alliance to Restore the Republic]]
+- [[Category - Jedi affiliated with the Alliance to Restore the Republic|Category:Jedi affiliated with the Alliance to Restore the Republic]]
+- [[Category - M.A.R. Corps members|Category:M.A.R. Corps members]]
+- [[Category - Members of Magna Tolvan's crew|Category:Members of Magna Tolvan's crew]]
+- [[Category - Rebel privateers|Category:Rebel privateers]]
+- [[Category - Shrikes|Category:Shrikes]]
+- [[Category - Sullustan resistance members|Category:Sullustan resistance members]]
 - [[Celida Noerr]]
 - [[Cermack Rustill]]
 - [[Ch'no]]
@@ -724,6 +751,7 @@ tags:
 - [[Unidentified informant]]
 - [[Unidentified Ithorian (Freighter 2716)]]
 - [[Unidentified Ithorian (StarForge Station)]]
+- [[Unidentified kath hound]]
 - [[Unidentified librarian]]
 - [[Unidentified Llalik child]]
 - [[Unidentified medic (Ward 114)]]

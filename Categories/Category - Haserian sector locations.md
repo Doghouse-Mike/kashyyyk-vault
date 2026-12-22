@@ -1,17 +1,25 @@
 ---
 title: "Category:Haserian sector locations"
+aliases:
+  - "Category:Haserian sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Haserian_sector_locations"
+revision: 14904719
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Haserian sector locations
+Locations in the [[Haserian sector - Legends|Haserian sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (27)
+## Pages in this category (28)
 
 - [[Blackguard's Gorge]]
+- [[Category - Monastery locations|Category:Monastery locations]]
 - [[Dytrew]]
 - [[Dytrew system]]
 - [[Eriscot]]

@@ -1,8 +1,8 @@
 ---
 title: "Venerated Ones"
 source: "https://starwars.fandom.com/wiki/Venerated_Ones"
-revision: 15009539
-archived: 2026-12-03
+revision: 15893980
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Titles]]"
@@ -29,6 +29,7 @@ The Venerated Ones first appeared in [[Star Wars (1977) 98|*Star Wars* (1977) 98
 
 - *[[The Essential Guide to Characters]]*
 - [[Vandelhelm - Enemies and Alloys|Vandelhelm: Enemies and Alloys]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100226143607/http://www.wizards.com/default.asp?x=starwars/article/sw20040304vandelhelm)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20040304vandelhelm) is defunct)
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

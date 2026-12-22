@@ -1,11 +1,17 @@
 ---
 title: "Category:Colicoids"
+aliases:
+  - "Category:Colicoids"
+source: "https://starwars.fandom.com/wiki/Category:Colicoids"
+revision: 12000654
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Colicoids
+This category is for [[Colicoid - Legends|Colicoids]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

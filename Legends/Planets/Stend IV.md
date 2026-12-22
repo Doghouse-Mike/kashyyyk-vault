@@ -1,8 +1,8 @@
 ---
 title: "Stend IV"
 source: "https://starwars.fandom.com/wiki/Stend_IV"
-revision: 15822597
-archived: 2026-12-02
+revision: 15898021
+archived: 2026-12-21
 categories:
   - "[[Category - Jungle planets]]"
   - "[[Category - Legends articles]]"
@@ -132,7 +132,9 @@ Stend IV subsequently appeared in "[[Operation - Clodhopper|Operation: Clodhoppe
 ## Appearances
 
 - "[[The Defoliation Agenda]]" — *[[Secrets of Naboo]]* (First appearance)
-- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct)
+- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct) (Mentioned only)
+- [[Operation - Clodhopper|Operation: Clodhopper Part III: Accelerated Departure]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223014641/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3) is defunct)
+- [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct)
 
 ## Sources
 

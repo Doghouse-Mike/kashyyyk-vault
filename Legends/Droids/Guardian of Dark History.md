@@ -1,8 +1,8 @@
 ---
 title: "Guardian of Dark History"
 source: "https://starwars.fandom.com/wiki/Guardian_of_Dark_History"
-revision: 13060297
-archived: 2026-12-02
+revision: 15887532
+archived: 2026-12-21
 categories:
   - "[[Category - Battle droids]]"
   - "[[Category - Legends articles]]"
@@ -17,7 +17,7 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Date destroyed | [[3641 BBY]], [[Voss]][^TOR-1] |
+> | Date destroyed | c. [[3640 BBY]], [[Voss]][^TOR-1] |
 > | Product line | [[Battle droid - Legends\|Battle droid]][^TOR-1] |
 > | **Technical specifications** | |
 > | Sensor color | Red[^TOR-1] |
@@ -31,4 +31,4 @@ The **Guardian of Dark History** was a [[Battle droid - Legends|battle droid]] g
 
 ## Notes and references
 
-[^TOR-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Voss
+[^TOR-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Mission: \[Heroic\] "Ancient Guardians" on [[Voss]]

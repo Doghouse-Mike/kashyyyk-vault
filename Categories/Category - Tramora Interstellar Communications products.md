@@ -1,11 +1,16 @@
 ---
 title: "Category:Tramora Interstellar Communications products"
+aliases:
+  - "Category:Tramora Interstellar Communications products"
+source: "https://starwars.fandom.com/wiki/Category:Tramora_Interstellar_Communications_products"
+revision: 10237877
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tramora Interstellar Communications products
+This category is for products from [[Tramora Interstellar Communications]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

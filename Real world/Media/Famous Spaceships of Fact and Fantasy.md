@@ -1,8 +1,8 @@
 ---
 title: "Famous Spaceships of Fact and Fantasy"
 source: "https://starwars.fandom.com/wiki/Famous_Spaceships_of_Fact_and_Fantasy"
-revision: 15772476
-archived: 2026-12-02
+revision: 15892226
+archived: 2026-12-21
 categories:
   - "[[Category - 1979 releases]]"
   - "[[Category - Trivia and joke books]]"

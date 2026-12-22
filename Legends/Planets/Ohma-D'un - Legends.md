@@ -3,8 +3,8 @@ title: "Ohma-D'un/Legends"
 aliases:
   - "Ohma-D'un/Legends"
 source: "https://starwars.fandom.com/wiki/Ohma-D'un/Legends"
-revision: 15824836
-archived: 2026-12-02
+revision: 15901118
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems moons]]"
   - "[[Category - Galactic Republic moons]]"
@@ -99,6 +99,7 @@ In the [[2001]] [[Star Wars video games|video game]] *[[Star Wars - Galactic Bat
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Peril in the Ionosphere]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
+- [[Save the Mantaris!|Save the *Mantaris!*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010620103059/http://www.wizards.com/starwars/article2.asp?x=sw20010215a)) ([original site](http://www.wizards.com/starwars/article2.asp?x=sw20010215a) is defunct) (Indirect mention only)
 - [[Star Wars Episode I - The Gungan Frontier|*Star Wars* Episode I: *The Gungan Frontier*]]
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] (Indirect mention only)
 - [[Republic 51|*Republic* 51]]
@@ -127,6 +128,8 @@ Ohma-D'un as depicted in *The Phantom Menace* and *The Complete Star Wars Encycl
 
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - *[[Secrets of Naboo]]* (Indirect mention only)
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct) (Indirect mention only)
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
 - [[The Official Star Wars Fact File 6|*The Official Star Wars Fact File* 6]] NAB 1-2: Naboo Royal Starship
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
@@ -163,5 +166,5 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Ohma-D%27un)
 
 - Related categories:
-- Ohma-D'un locations
-- Plants of Ohma-D'un
+- [[Category - Ohma-D'un locations|Ohma-D'un locations]]
+- [[Category - Plants of Ohma-D'un|Plants of Ohma-D'un]]

@@ -1,11 +1,23 @@
 ---
 title: "Category:Battles of Hoth"
+aliases:
+  - "Category:Battles of Hoth"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Hoth"
+revision: 15442403
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Hoth system]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles, missions, conflicts, etc. on or around [[Hoth]].
 
-# Battles of Hoth
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Batallas_de_Hoth)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%9D%E1%83%97%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

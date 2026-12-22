@@ -3,8 +3,8 @@ title: "Pelikki/Legends"
 aliases:
   - "Pelikki/Legends"
 source: "https://starwars.fandom.com/wiki/Pelikki/Legends"
-revision: 14951790
-archived: 2026-12-02
+revision: 15890485
+archived: 2026-12-21
 categories:
   - "[[Category - Aquatic creatures]]"
   - "[[Category - Birds]]"
@@ -101,4 +101,4 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Pelikki%23legends)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Pelikki)
-- [polski](https://www.ossus.pl/biblioteka/Pelikki)
+- [polski](https://www.ossus.pl/biblioteka/Pelikki/Legendy)

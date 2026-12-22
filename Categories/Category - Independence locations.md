@@ -1,11 +1,17 @@
 ---
 title: "Category:Independence locations"
+aliases:
+  - "Category:Independence locations"
+source: "https://starwars.fandom.com/wiki/Category:Independence_locations"
+revision: 14210123
+archived: 2026-12-22
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Independence locations
+This category is for locations on board the [[Mon Calamari Star Cruiser - Legends|Mon Calamari Star Cruiser]] [[Independence - Legends|*Independence*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

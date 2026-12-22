@@ -3,8 +3,8 @@ title: "Jedi Mind Trick (cocktail)"
 aliases:
   - "Jedi Mind Trick (beverage)"
 source: "https://starwars.fandom.com/wiki/Jedi_Mind_Trick_(cocktail)"
-revision: 15813829
-archived: 2026-12-02
+revision: 15888645
+archived: 2026-12-21
 categories:
   - "[[Category - Beverages in Black Spire Outpost]]"
   - "[[Category - Canon articles]]"

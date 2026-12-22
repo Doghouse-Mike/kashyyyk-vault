@@ -1,11 +1,16 @@
 ---
 title: "Category:Jeedai Heretics"
+aliases:
+  - "Category:Jeedai Heretics"
+source: "https://starwars.fandom.com/wiki/Category:Jeedai_Heretics"
+revision: 12000735
+archived: 2026-12-22
+categories:
+  - "[[Category - Yuuzhan Vong]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jeedai Heretics
+This category is for followers of the [[Jeedai heresy]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

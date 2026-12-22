@@ -1,15 +1,22 @@
 ---
 title: "Category:Toblain sector locations"
+aliases:
+  - "Category:Toblain sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Toblain_sector_locations"
+revision: 14866676
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Toblain sector locations
+Locations in the [[Toblain sector - Legends|Toblain sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (22)
+## Pages in this category (23)
 
 - [[Altikar IV]]
 - [[Altikar system]]
@@ -17,6 +24,7 @@ tags:
 - [[Bi-Boran Cluster]]
 - [[Boneworld]]
 - [[Boneworld system]]
+- [[Category - Shadda-Bi-Boran system locations|Category:Shadda-Bi-Boran system locations]]
 - [[Quesna Base]]
 - [[Quesna system]]
 - [[Quesna system - Legends|Quesna system/Legends]]

@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Dark Reaper crisis"
+aliases:
+  - "Category:Battles of the Dark Reaper crisis"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Dark_Reaper_crisis"
+revision: 13213179
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Clone Wars]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Dark Reaper crisis
+This category is for battles of the [[Dark Reaper crisis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

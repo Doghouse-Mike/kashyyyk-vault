@@ -1,11 +1,18 @@
 ---
 title: "Category:Parcelus sector locations"
+aliases:
+  - "Category:Parcelus sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Parcelus_sector_locations"
+revision: 15143989
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Parcelus sector locations
+Locations in the [[Parcelus sector - Legends|Parcelus sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

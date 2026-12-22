@@ -1,8 +1,8 @@
 ---
 title: "Kirrek"
 source: "https://starwars.fandom.com/wiki/Kirrek"
-revision: 15802555
-archived: 2026-12-02
+revision: 15888483
+archived: 2026-12-21
 categories:
   - "[[Category - Empress Teta system locations]]"
   - "[[Category - Galactic Empire planets]]"
@@ -87,12 +87,15 @@ The PC game [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]] mistak
 - [[Star Wars - Rebellion - Prima's Official Strategy Guide|*Star Wars: Rebellion*: Prima's Official Strategy Guide]]
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[The Dark Side Sourcebook]]*
+- *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
 - *[[The New Essential Chronology]]*
+- *[[Star Wars - The Ultimate Visual Guide - Special Edition|Star Wars: The Ultimate Visual Guide: Special Edition]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Aarrba the Hutt](https://web.archive.org/web/20100328101446/http://starwars.com/databank/character/aarrba/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/aarrba/index.html) is defunct)
+- *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 
 In other languages
 

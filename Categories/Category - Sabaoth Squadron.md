@@ -1,11 +1,17 @@
 ---
 title: "Category:Sabaoth Squadron"
+aliases:
+  - "Category:Sabaoth Squadron"
+source: "https://starwars.fandom.com/wiki/Category:Sabaoth_Squadron"
+revision: 8392554
+archived: 2026-12-22
+categories:
+  - "[[Category - Separatist military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sabaoth Squadron
+This category is for articles relating to the [[Sabaoth Squadron - Legends|Sabaoth Squadron]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

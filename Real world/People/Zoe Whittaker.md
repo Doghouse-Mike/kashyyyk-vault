@@ -1,8 +1,8 @@
 ---
 title: "Zoe Whittaker"
 source: "https://starwars.fandom.com/wiki/Zoe_Whittaker"
-revision: 14288127
-archived: 2026-12-03
+revision: 15899643
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Episode II Attack of the Clones production staff]]"
   - "[[Category - Star Wars - Episode III Revenge of the Sith production staff]]"
@@ -21,7 +21,7 @@ tags:
 
 **Zoe Whittaker** worked as a video assist operator during the additional shooting on both [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] ([[2002]]) and [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] ([[2005]]). She later worked on [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]] ([[2017]]) as a video operator for the second unit.
 
-Other film credits include *The Wolfman* ([[2010]]) starring [[Benicio Del Toro]], and *Captain America: The First Avenger* ([[2011]]); both directed by [[Joe Johnston]]. In [[2004]], she worked on the film *Closer* starring [[Natalie Portman]].
+Other film credits include *The Wolfman* ([[2010]]) starring [[Benicio del Toro]], and *Captain America: The First Avenger* ([[2011]]); both directed by [[Joe Johnston]]. In [[2004]], she worked on the film *Closer* starring [[Natalie Portman]].
 
 ## Sources
 

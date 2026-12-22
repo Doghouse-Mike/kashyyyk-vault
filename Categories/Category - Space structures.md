@@ -1,11 +1,19 @@
 ---
 title: "Category:Space structures"
+aliases:
+  - "Category:Space structures"
+source: "https://starwars.fandom.com/wiki/Category:Space_structures"
+revision: 10309518
+archived: 2026-12-22
+categories:
+  - "[[Category - Space stations by type]]"
+  - "[[Category - Structures]]"
+  - "[[Category - Underpopulated categories]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Space structures
+This category is for immobile [[Space station|space stations]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

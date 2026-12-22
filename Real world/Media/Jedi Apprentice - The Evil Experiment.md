@@ -6,8 +6,8 @@ aliases:
   - "Jedi Apprentice 12: The Evil Experiment"
   - "The Evil Experiment"
 source: "https://starwars.fandom.com/wiki/Jedi_Apprentice:_The_Evil_Experiment"
-revision: 15883065
-archived: 2026-12-02
+revision: 15892568
+archived: 2026-12-21
 categories:
   - "[[Category - 2001 releases]]"
   - "[[Category - Legends media]]"
@@ -49,6 +49,14 @@ tags:
 *His survival depends on it.*
 
 ## Plot summary
+
+Qui-Gon Jinn wakes wounded and weak, suspended in a vapor-filled chamber in the secret laboratory of the scientist Jenna Zan Arbor. She is draining his blood to study the Force. He bargains for short periods of freedom and learns her secret: she once engineered plagues and famines so she could sell the cures and fund her research. Her earlier experiment on Ren S'orn, a Force-sensitive young man, ended in his death. Qui-Gon senses another Force-sensitive prisoner nearby.
+
+At the Jedi Temple, Obi-Wan Kenobi waits while Didi lies dying from an infection that only a Zan Arbor antitoxin can cure. Her lab has closed. Obi-Wan deduces that the bounty hunter attended Zan Arbor's café dinner under the alias "Reesa On," and Didi's daughter Astri insists on joining him. On Sorrus, Astri feeds a starving desert tribe, who reveal the hunter's name, Ona Nobis, and her hideout. Her datapad points to Cinnatar, but Obi-Wan doubts it and follows Ren's trail to the lawless world Simpla-12 instead. There, Ren's scoundrel friends Cholly, Weez, and Tup help him, and Obi-Wan saves a warehouse worker from Ona Nobis, who escapes. Back on Coruscant, Ren's mother, Senator S'orn, admits she had the murder investigation dropped. Ren's marked sabacc cards, decoded by his friends, reveal the lab's address on Simpla-12.
+
+Meanwhile, Qui-Gon overpowers his guard, Nil, and tries to escape, but he is paralyzed and recaptured. Zan Arbor decides to bleed him to death.
+
+Obi-Wan and Astri, who wears a visor and has shaved her head and carries the captured whip to pass as Ona Nobis, bluff their way into the lab. They free Qui-Gon and find the stockpile of medicines. Ona Nobis arrives, quarrels with Zan Arbor over payment, and leaves, promising to settle with Obi-Wan. Zan Arbor then warns that a transmitter in Qui-Gon's body will poison another prisoner if he leaves. Qui-Gon sends Obi-Wan and Astri away with the antitoxins and gives Obi-Wan's lightsaber into safekeeping. He stays to face Zan Arbor...
 
 ## Continuity
 

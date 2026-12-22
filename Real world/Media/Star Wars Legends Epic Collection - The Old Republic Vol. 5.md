@@ -3,8 +3,8 @@ title: "Star Wars Legends Epic Collection: The Old Republic Vol. 5"
 aliases:
   - "Star Wars Legends Epic Collection: The Old Republic Vol. 5"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Legends_Epic_Collection:_The_Old_Republic_Vol._5"
-revision: 14830688
-archived: 2026-12-03
+revision: 15896815
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Epic Collection]]"
@@ -92,7 +92,7 @@ Preliminary cover art
 
 ## Notes and references
 
-[^Twitter-Preview-1]: Epic Comic Podcast ([@epicmarvelpod](https://twitter.com/epicmarvelpod)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/epicmarvelpod/status/1624528754302390273)): "Star Wars Legends: The Old Republic, Vol. 5! This is the final volume of this series, featuring the Knight Errant trilogy!" ([backup link](https://archive.ph/OCaz3)) ‡
+[^Twitter-Preview-1]: Epic Comic Podcast ([@epicmarvelpod](https://twitter.com/epicmarvelpod)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/epicmarvelpod/status/1624528754302390273)): "Star Wars Legends: The Old Republic, Vol. 5! This is the final volume of this series, featuring the Knight Errant trilogy!" ([backup link](https://megalodon.jp/2026-1129-2205-21/https://x.com:443/epicmarvelpod/status/1624528754302390273))
 [^Random-House-2]: ![PenguinRandomHouseComicsRetail|64](https://static.wikia.nocookie.net/starwars/images/5/54/PenguinRandomHouseComicsRetail.png/revision/latest/scale-to-width-down/800) [STAR WARS LEGENDS EPIC COLLECTION: THE OLD REPUBLIC VOL. 5](https://www.prhcomics.com/book/?isbn=9781302950699) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [Comics Retail website](https://prhcomics.com) ([backup link](https://web.archive.org/web/20230322000552/https://www.prhcomics.com/book/?isbn=9781302950699))
 
 ## External links

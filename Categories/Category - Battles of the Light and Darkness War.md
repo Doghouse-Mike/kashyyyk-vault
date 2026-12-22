@@ -1,15 +1,25 @@
 ---
 title: "Category:Battles of the Light and Darkness War"
+aliases:
+  - "Category:Battles of the Light and Darkness War"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Light_and_Darkness_War"
+revision: 12774021
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the New Sith Wars]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[Light and Darkness War]].
 
-# Battles of the Light and Darkness War
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%98%E1%83%9C%E1%83%90%E1%83%97%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%93%E1%83%90_%E1%83%AC%E1%83%A7%E1%83%95%E1%83%93%E1%83%98%E1%83%90%E1%83%93%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (38)
+## Pages in this category (39)
 
 - [[Battle at Mindor]]
 - [[Battle of Ambria]]
@@ -45,6 +55,7 @@ tags:
 - [[Battle of Sy Myrth (New Sith Wars)]]
 - [[Battle of Taanab (New Sith Wars)]]
 - [[Battle of unidentified planet (Wud Mortull)]]
+- [[Category - Battles of the Ruusan campaign|Category:Battles of the Ruusan campaign]]
 - [[Duel in the Korriban Academy]]
 - [[Duel on Balowa]]
 - [[Duel on Lehon]]

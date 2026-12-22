@@ -5,8 +5,8 @@ aliases:
   - "Koros Army"
   - "Koros army"
 source: "https://starwars.fandom.com/wiki/Koros_fleet"
-revision: 15792677
-archived: 2026-12-02
+revision: 15905575
+archived: 2026-12-21
 categories:
   - "[[Category - Fleets]]"
   - "[[Category - Legends articles]]"
@@ -52,6 +52,7 @@ The **Koros fleet** was the military of the [[Empress Teta system - Legends|Koro
 ## Sources
 
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+- *[[The New Essential Chronology]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[Nexus of Power]]*
 

@@ -3,8 +3,8 @@ title: "Geonosian catacombs/Legends"
 aliases:
   - "Geonosian catacombs/Legends"
 source: "https://starwars.fandom.com/wiki/Geonosian_catacombs/Legends"
-revision: 15800991
-archived: 2026-12-02
+revision: 15895219
+archived: 2026-12-21
 categories:
   - "[[Category - Geonosis locations]]"
   - "[[Category - Legends articles]]"

@@ -3,8 +3,8 @@ title: "Lantillian Spacers' Brotherhood/Legends"
 aliases:
   - "Lantillian Spacers' Brotherhood/Legends"
 source: "https://starwars.fandom.com/wiki/Lantillian_Spacers'_Brotherhood/Legends"
-revision: 15343445
-archived: 2026-12-02
+revision: 15885779
+archived: 2026-12-21
 categories:
   - "[[Category - Commerce and labor guilds and unions]]"
   - "[[Category - Legends articles]]"
@@ -22,6 +22,10 @@ Members of the Lantillian Spacers' Brotherhood were entitled to certain benefits
 
 The Lantillian Spacers' Brotherhood had significantly fewer members, guildhouses, and economic clout than its primary rival, the Corellian Merchants' Guild. As a result of this, the Lantillian Spacers' Brotherhood was more likely to be harassed by the [[Galactic Empire - Legends|Galactic Empire]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. In order to avoid Imperial notice, guildhouses were forced to be generally law-abiding. This made [[Smuggler - Legends|smugglers]] less likely to join the Brotherhood, further reducing the membership. In general, only those independent traders who did not qualify for membership in the more powerful Corellian Merchants' Guild would join the Lantillian Spacers' Brotherhood.
 
+## History
+
+The Lantillian Spacers' Brotherhood possessed a run-down [[Ziro's Palace - Legends|tower]] on[^VG-1] the [[Core Worlds - Legends|Core Worlds]] planet[^TEA-2] [[Coruscant - Legends|Coruscant]]. The group no longer owned the building[^VG-1] by [[22 BBY - Legends|22 BBY]],[^Legends-Date-3] and it was converted into a palace for the [[Hutt - Legends|Hutt]] [[Crime lord - Legends|crime lord]] [[Ziro Desilijic Tiure - Legends|Ziro Desilijic Tiure]] following his move from[^VG-1] the [[Hutt Space - Legends|Hutt Space]] world[^TEA-2] [[Sleheyron - Legends|Sleheyron]].[^VG-1]
+
 ## Appearances
 
 - ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800)
@@ -35,6 +39,14 @@ The Lantillian Spacers' Brotherhood had significantly fewer members, guildhouses
 
    "[[A Free-Trader's Guide to the Planets]]" — [[Star Wars Adventure Journal 10|*Star Wars Adventure Journal* 10]]
 - *[[Star Wars - The Clone Wars - The Visual Guide|Star Wars: The Clone Wars: The Visual Guide]]*
+- *[[The Essential Guide to Warfare]]*
+- [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
+
+## Notes and references
+
+[^VG-1]: *[[Star Wars - The Clone Wars - The Visual Guide|Star Wars: The Clone Wars: The Visual Guide]]*
+[^TEA-2]: *[[The Essential Atlas]]*
+[^Legends-Date-3]: *[[The Essential Reader's Companion]]* dates the events of [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]] to [[22 BBY - Legends|22 BBY]].
 
 In other languages
 

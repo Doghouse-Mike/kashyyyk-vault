@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Thyferra"
+aliases:
+  - "Category:Battles of Thyferra"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Thyferra"
+revision: 8852069
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Jaso sector]]"
+  - "[[Category - Vratix culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Thyferra
+Battles, missions, conflicts, etc. on or around [[Thyferra - Legends|Thyferra]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

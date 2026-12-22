@@ -5,8 +5,8 @@ aliases:
   - "Apocalypse"
   - "Fate of the Jedi 9"
 source: "https://starwars.fandom.com/wiki/Fate_of_the_Jedi:_Apocalypse"
-revision: 15777746
-archived: 2026-12-02
+revision: 15890230
+archived: 2026-12-21
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - Legends media]]"
@@ -145,7 +145,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[R9-series astromech droid]] - [[Medical droid - Legends\|Medical droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[Maintenance droid - Legends\|Repair droid]] - [[Espionage droid\|Spy droid]] - STK-CLR stock-keeping droid (First appearance) |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[R9-series astromech droid]] - [[Medical droid - Legends\|Medical droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[Maintenance droid - Legends\|Repair droid]] - [[Espionage droid - Legends\|Spy droid]] - STK-CLR stock-keeping droid (First appearance) |
 | --- |
 
 Events

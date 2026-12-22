@@ -1,11 +1,12 @@
 ---
 title: "Dan Mora Chavez"
+aliases:
+  - "Dan Mora"
 source: "https://starwars.fandom.com/wiki/Dan_Mora_Chavez"
-revision: 14231636
-archived: 2026-12-02
+revision: 15903803
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book cover artists]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
 kind: "People"
 tags:
   - fandom/starwars

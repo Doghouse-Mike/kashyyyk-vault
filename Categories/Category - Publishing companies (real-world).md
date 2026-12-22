@@ -1,15 +1,24 @@
 ---
 title: "Category:Publishing companies (real-world)"
+aliases:
+  - "Category:Publishing companies (real-world)"
+  - "Publishers"
+source: "https://starwars.fandom.com/wiki/Category:Publishing_companies_(real-world)"
+revision: 14383462
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is the category for the publishing companies for real world books, comics, and other media.
 
-# Publishing companies (real-world)
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%9B%E1%83%93%E1%83%95%E1%83%98%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%A7%E1%83%90%E1%83%A0%E1%83%9D%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AA%E1%83%94%E1%83%9B%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ger%C3%A7ek_hayat_yay%C4%B1mc%C4%B1l%C4%B1k_%C5%9Firketleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (153)
+## Pages in this category (154)
 
 - [[A. W. Bruna]]
 - [[Abrams Books]]
@@ -34,6 +43,7 @@ tags:
 - [[Blue Ocean Entertainment]]
 - [[Boxtree]]
 - [[Carlton Books Limited]]
+- [[Category - Board game publishing companies|Category:Board game publishing companies]]
 - [[Century (Random House)]]
 - [[China Literature]]
 - [[Chronicle Books]]
@@ -43,7 +53,7 @@ tags:
 - [[Dark Dragon Books]]
 - [[Dark Horse Books]]
 - [[Dark Horse Comics]]
-- [[De Agostini]]
+- [[DeAgostini]]
 - [[Decipher]]
 - [[Del Rey]]
 - [[Delcourt]]

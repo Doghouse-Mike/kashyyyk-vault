@@ -3,8 +3,8 @@ title: "B'zabuu-class transport"
 aliases:
   - "B'zabuu-class Transport"
 source: "https://starwars.fandom.com/wiki/B'zabuu-class_transport"
-revision: 15467604
-archived: 2026-12-02
+revision: 15901214
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - SoroSuub Corporation products]]"
@@ -30,8 +30,8 @@ The ***B'zabuu-class transport*** was produced by the [[SoroSuub Corporation - L
 
 ## Sources
 
-- [The *Sea Killer*](https://web.archive.org/web/20090602013016/http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) is defunct)
+- [[The Sea Killer|The *Sea Killer*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090602013016/http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) is defunct)
 - [Meet Toba: Soldier and Scout](https://web.archive.org/web/20010421102628/http://www.wizards.com/starwars/article.asp?x=sw20010308a&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010308a&c=rpg) is defunct)
 
 - Related categories:
-- B'zabuu-class transports
+- [[Category - B'zabuu-class transports|B'zabuu-class transports]]

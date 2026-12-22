@@ -4,8 +4,8 @@ aliases:
   - "Repeating blaster cannon/Legends"
   - "Repeating Blaster Cannon"
 source: "https://starwars.fandom.com/wiki/Repeating_blaster_cannon/Legends"
-revision: 15790160
-archived: 2026-12-03
+revision: 15888973
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster cannons]]"
   - "[[Category - Legends articles]]"
@@ -61,4 +61,4 @@ A [[Mark II medium repeating blaster cannon]]
 - *[[Desperate Allies]]*
 
 - Related categories:
-- Repeating blaster cannons
+- [[Category - Repeating blaster cannons|Repeating blaster cannons]]

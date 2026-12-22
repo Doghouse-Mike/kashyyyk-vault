@@ -1,17 +1,28 @@
 ---
 title: "Category:Corporate Sector Authority organizations"
+aliases:
+  - "Category:Corporate Sector Authority organizations"
+source: "https://starwars.fandom.com/wiki/Category:Corporate_Sector_Authority_organizations"
+revision: 14464300
+archived: 2026-12-21
+categories:
+  - "[[Category - Corporate Sector Authority]]"
+  - "[[Category - Organizations by affiliation]]"
+  - "[[Category - Organizations of the Corporate Sector]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corporate Sector Authority organizations
+This category is for [[Corporate Sector Authority]] organizations.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (65)
+## Pages in this category (68)
 
 - [[Authority Ship Registry]]
+- [[Category - Corporate Sector Authority companies|Category:Corporate Sector Authority companies]]
+- [[Category - Corporate Sector Authority fleets|Category:Corporate Sector Authority fleets]]
+- [[Category - Security Police|Category:Security Police]]
 - [[Central Services]]
 - [[Contracting and Licensing]]
 - [[Corporate Expansion]]

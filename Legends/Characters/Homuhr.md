@@ -1,12 +1,12 @@
 ---
 title: "Homuhr"
 source: "https://starwars.fandom.com/wiki/Homuhr"
-revision: 15875794
-archived: 2026-12-02
+revision: 15893318
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
+  - "[[Category - Ualaq]]"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -20,14 +20,14 @@ tags:
 > | **Biographical information** | |
 > | Died | [[22 BBY - Legends\|22 BBY]],[^ERC-1][^Heroes-on-Both-Sides-2] [[The Rig]] (Presumed)[^SoF-3] |
 > | **Descriptive information** | |
-> | Species | [[Aqualish - Legends\|Aqualish]][^SoF-3] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Ualaq - Legends\|Ualaq]])[^SoF-3] |
 > | Gender | [[Gender - Legends\|Male]][^SoF-3] |
 > | Hair color | Gray[^SoF-3] |
 > | Eye color | Black[^SoF-3] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[The Rig]][^SoF-3] |
 
-**Homuhr** was a [[Gender - Legends|male]] [[Aqualish - Legends|Aqualish]] who worked on [[The Rig|the Rig]] in the [[Stenness Node]] during the [[Clone Wars - Legends|Clone Wars]].
+**Homuhr** was a [[Gender - Legends|male]] [[Ualaq - Legends|Ualaq]] [[Aqualish - Legends|Aqualish]] who worked on [[The Rig|the Rig]] in the [[Stenness Node]] during the [[Clone Wars - Legends|Clone Wars]].
 
 ## Biography
 

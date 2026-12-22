@@ -1,17 +1,25 @@
 ---
 title: "Category:Projectile pistols"
+aliases:
+  - "Category:Projectile pistols"
+source: "https://starwars.fandom.com/wiki/Category:Projectile_pistols"
+revision: 6903256
+archived: 2026-12-22
+categories:
+  - "[[Category - Pistols]]"
+  - "[[Category - Projectile weaponry by type]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Projectile pistols
+[[Pistol - Legends|Pistols]] that shoot projectiles.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (17)
+## Pages in this category (19)
 
 - [[Blast gun]]
+- [[Category - Needlers|Category:Needlers]]
+- [[Category - Slugthrower pistols|Category:Slugthrower pistols]]
 - [[Darter]]
 - [[Diamond blaster]]
 - [[Flame blaster]]

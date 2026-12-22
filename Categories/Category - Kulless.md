@@ -1,11 +1,17 @@
 ---
 title: "Category:Kulless"
+aliases:
+  - "Category:Kulless"
+source: "https://starwars.fandom.com/wiki/Category:Kulless"
+revision: 2796199
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kulless
+This category is for [[Kulless]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

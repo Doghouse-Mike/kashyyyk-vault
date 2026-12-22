@@ -3,8 +3,8 @@ title: "Star Wars: Rebellion: Prima's Official Strategy Guide"
 aliases:
   - "Star Wars: Rebellion: Prima's Official Strategy Guide"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Rebellion:_Prima's_Official_Strategy_Guide"
-revision: 15883025
-archived: 2026-12-03
+revision: 15890214
+archived: 2026-12-21
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Legends media]]"
@@ -40,7 +40,7 @@ tags:
 
 Droid models
 
-| - [[Droid - Legends\|Droid]]   - [[Spy droid - Legends\|Spy droid]]     - [[Espionage droid]]       - [[Imperial espionage droid]] |
+| - [[Droid - Legends\|Droid]]   - [[Spy droid - Legends\|Spy droid]]     - [[Espionage droid - Legends\|Espionage droid]]       - [[Imperial espionage droid]] |
 | --- |
 
 Locations

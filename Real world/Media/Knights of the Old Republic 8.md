@@ -5,8 +5,8 @@ aliases:
   - "Knights of the Old Republic 8: Flashpoint, Part 2"
   - "Star Wars: Knights of the Old Republic 8: Flashpoint, Part 2"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_8"
-revision: 14755529
-archived: 2026-12-02
+revision: 15893517
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -138,7 +138,7 @@ Miscellanea
 ## External links
 
 - [Star Wars: Knights of the Old Republic #8](https://www.darkhorse.com/Comics/12-894/Star-Wars-Knights-of-the-Old-Republic-8) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629182833/https://www.darkhorse.com/Comics/12-894/Star-Wars-Knights-of-the-Old-Republic-8))
-- [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
+- [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
 
 In other languages
 

@@ -1,8 +1,8 @@
 ---
 title: "Nexus of Power"
 source: "https://starwars.fandom.com/wiki/Nexus_of_Power"
-revision: 15738790
-archived: 2026-12-02
+revision: 15896368
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Canon media]]"
@@ -117,7 +117,7 @@ Canon droids
 
 Legends droids
 
-| - [[Krath war droid - Legends\|Krath war droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]]     - [[Chameleon droid - Legends\|Chameleon droid]] - [[Stone guardian - Legends\|Stone guardian]] |
+| - [[Krath war droid - Legends\|Krath war droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]]     - [[Chameleon droid - Legends\|Chameleon droid]] - [[Stone guardian - Legends\|Stone guardian]] |
 | --- |
 
 Events
@@ -218,4 +218,4 @@ Legends miscellanea
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Les_Domaines_de_la_Force)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%94%E1%83%9C%E1%83%94%E1%83%A0%E1%83%92%E1%83%98%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%A7%E1%83%90%E1%83%A0%E1%83%9D)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AB%E1%83%90%E1%83%9A%E1%83%90%E1%83%A3%E1%83%A4%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%A7%E1%83%90%E1%83%A0%E1%83%9D)

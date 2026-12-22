@@ -4,8 +4,8 @@ aliases:
   - "Chapter 2: Sinister Schemes"
   - "Sinister Schemes"
 source: "https://starwars.fandom.com/wiki/Chapter_2:_Sinister_Schemes"
-revision: 15604546
-archived: 2026-12-02
+revision: 15889359
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -70,7 +70,7 @@ Back at the police headquarters, Two-Boots tells Lawson that the police have int
 
 ### Plans in motion
 
-Later, Vario is released from his cell. Vario expresses relief but is kicked down a flight of stairs. He comes face to face with Maul who demands that he provide him with the time and location of the [[Pyke Syndicate]]'s smuggling operations in [[Janix's star system]]. His plan is for Vario to then set up a meeting with [[Marg Krim]], the crime lord of the Pyke Syndicate, so that Maul can kill him. Vario expresses reluctance so Maul intimidates him by levitating a sled containing several bars of metal currency above him. At the last moment, Maul drops the sled near Vario. Vario agrees to help Maul.
+Later, Vario is released from his cell. Vario expresses relief but is kicked down a flight of stairs. He comes face to face with Maul who demands that he provide him with the time and location of the [[Pyke Syndicate]]'s smuggling operations in [[Janix star system]]. His plan is for Vario to then set up a meeting with [[Marg Krim]], the crime lord of the Pyke Syndicate, so that Maul can kill him. Vario expresses reluctance so Maul intimidates him by levitating a sled containing several bars of metal currency above him. At the last moment, Maul drops the sled near Vario. Vario agrees to help Maul.
 
 Later that evening, Captain Lawson drives his [[Landspeeder|landspeeder]] into a large building with purple glowing lights. There, he meets with [[Rheena Sul]], a [[Gender|female]] [[Alien|alien]] with purple skin. After exchanging pleasantries over drinks, Lawson seeks information from Sul about the Shadow Collective. She recalls that the Collective was an underworld cartel that originated on [[Mandalore]] and was founded by Maul, who merged the Pykes, [[Crimson Dawn]] and the [[Black Sun]] crime syndicates. When Lawson asks about Maul, Sul says that Maul vanished after the [[Clone Wars]] and that the syndicates disbanded.
 
@@ -134,7 +134,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Catalor]] (First mentioned)   - [[Mid Rim Territories]]     - [[Janix's star system]]       - [[Janix]]         - [[Janix city]]           - [[Buffo's Blurrg Burgers\|Boffo's Blurrg Burgers]] (Advertisement only)           - [[Entertainment District (Janix)\|Entertainment District]] (First appearance)           - [[Janix Civil Defense HQ]]           - [[Lawson's apartment home]] (First appearance)           - [[The Mark and Claim]] (First appearance)             - [[Rheena Sul's office]] (First appearance)           - [[Sector 14-Q]]             - [[Maul's safe house]]           - [[T&J Repair]] (Advertisement only)       - [[Janix moon 1]] (First appearance)       - Janix moon 2 (First appearance) |
+| - [[The galaxy]]   - [[Catalor]] (First mentioned)   - [[Mid Rim Territories]]     - [[Janix star system]]       - [[Janix]]         - [[Janix city]]           - [[Buffo's Blurrg Burgers\|Boffo's Blurrg Burgers]] (Advertisement only)           - [[Entertainment District (Janix)\|Entertainment District]] (First appearance)           - [[Janix Civil Defense HQ]]           - [[Lawson's apartment home]] (First appearance)           - [[The Mark and Claim]] (First appearance)             - [[Rheena Sul's office]] (First appearance)           - [[Sector 14-Q]]             - [[Maul's safe house]]           - [[T&J Repair]] (Advertisement only)       - [[Janix moon 1]] (First appearance)       - Janix moon 2 (First appearance) |
 | --- |
 
 Organizations and titles

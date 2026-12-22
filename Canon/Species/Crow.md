@@ -1,8 +1,8 @@
 ---
 title: "Crow"
 source: "https://starwars.fandom.com/wiki/Crow"
-revision: 15706712
-archived: 2026-12-02
+revision: 15895349
+archived: 2026-12-21
 categories:
   - "[[Category - Birds]]"
   - "[[Category - Canon articles]]"
@@ -27,6 +27,9 @@ tags:
 
    *[[Star Wars - Maul - Shadow Lord|Star Wars: Maul - Shadow Lord]]* — "[[Chapter 7 - Call to Oblivion|Chapter 7: Call to Oblivion]]" (Mentioned only) (Audio description from [[Disney+]])
 - *[[Leia, Princess of Alderaan]]* (and [[Leia, Princess of Alderaan (audiobook)|audiobook]])
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Scorched]]" — [[Star Wars Insider 165|*Star Wars Insider* 165]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 2|Star Wars Insider: The Fiction Collection Volume 2]]*) (Mentioned only)
 
 ## Notes and references
 
@@ -38,4 +41,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A7%E1%83%95%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
 
 - Related categories:
-- Crows
+- [[Category - Crows|Crows]]

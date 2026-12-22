@@ -1,11 +1,16 @@
 ---
 title: "Category:Farrfin Droidworks products"
+aliases:
+  - "Category:Farrfin Droidworks products"
+source: "https://starwars.fandom.com/wiki/Category:Farrfin_Droidworks_products"
+revision: 4836306
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Farrfin Droidworks products
+This category is for products from [[Farrfin Droidworks]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

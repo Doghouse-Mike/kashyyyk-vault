@@ -1,11 +1,25 @@
 ---
 title: "Category:Yuuzhan Vong weapons"
+aliases:
+  - "Category:Yuuzhan Vong weapons"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_weapons"
+revision: 12331862
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture-specific weapons]]"
+  - "[[Category - Living weapons]]"
+  - "[[Category - Yuuzhan Vong creatures]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for weapons used by the [[Yuuzhan Vong]] [[Species - Legends|species]].
 
-# Yuuzhan Vong weapons
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Waffen_der_Yuuzhan_Vong)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Armas_yuuzhan_vong)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yuuzhan_Vong_silahlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

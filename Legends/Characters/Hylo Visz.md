@@ -5,8 +5,8 @@ aliases:
   - "Hylo"
   - "Visz"
 source: "https://starwars.fandom.com/wiki/Hylo_Visz"
-revision: 15770571
-archived: 2026-12-02
+revision: 15897769
+archived: 2026-12-21
 categories:
   - "[[Category - Captains]]"
   - "[[Category - Females]]"
@@ -450,6 +450,7 @@ During "The Nathema Conspiracy" flashpoint players can order Visz to evacuate ev
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]*
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 - "[[Dead in the Water]]" — [[Star Wars - Age of Rebellion Game Master's Kit|*Star Wars: Age of Rebellion* Game Master's Kit]] (Indirect mention only)
 
 ## Sources
@@ -481,7 +482,7 @@ During "The Nathema Conspiracy" flashpoint players can order Visz to evacuate ev
 [^Interlude-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* — Interlude: Shroud of Memory
 [^Timeline-6-7]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Timeline 6 - Onslaught of the Sith Empire|Timeline 6: Onslaught of the Sith Empire]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history))
 [^setting-8]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Game Setting](https://web.archive.org/web/20081023172015/https://www.swtor.com/info/story/setting) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com)  ([original link](https://www.swtor.com/info/story/setting) is obsolete)
-[^Balmorra-9]: [Balmorra](https://www.swtor.com/holonet/planets/balmorra) on [[The Holonet|*The Old Republic* Holonet]] ([backup link](https://web.archive.org/web/20170810035804/https://www.swtor.com/holonet/planets/balmorra))
+[^Balmorra-9]: [Balmorra](https://web.archive.org/web/20170810035804/https://www.swtor.com/holonet/planets/balmorra) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](https://www.swtor.com/holonet/planets/balmorra) is defunct)
 [^Encyclopedia-10]: *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
 [^Exes-and-Ohs-11]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Conversation with Gault Rennow: "Exes and Ohs"
 [^Timeline4-12]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Timeline 4 - The Empire Changes Strategy|Timeline 4: The Empire Changes Strategy]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history))

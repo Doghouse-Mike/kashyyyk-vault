@@ -1,11 +1,17 @@
 ---
 title: "Category:Yuuzhan Vong ranks"
+aliases:
+  - "Category:Yuuzhan Vong ranks"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_ranks"
+revision: 14652634
+archived: 2026-12-22
+categories:
+  - "[[Category - Military ranks by affiliation]]"
+  - "[[Category - Yuuzhan Vong titles]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yuuzhan Vong ranks
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

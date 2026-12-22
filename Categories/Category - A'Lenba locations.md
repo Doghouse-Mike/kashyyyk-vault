@@ -1,11 +1,17 @@
 ---
 title: "Category:A'Lenba locations"
+aliases:
+  - "Category:A'Lenba locations"
+source: "https://starwars.fandom.com/wiki/Category:A'Lenba_locations"
+revision: 12805155
+archived: 2026-12-21
+categories:
+  - "[[Category - Goroth Prime locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# A'Lenba locations
+For all locations within the [[O'beki|o'beki]] of [[A'Lenba]] on [[Goroth Prime - Legends|Goroth Prime]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

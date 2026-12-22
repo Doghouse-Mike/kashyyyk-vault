@@ -3,8 +3,8 @@ title: "Palsaang/Legends"
 aliases:
   - "Palsaang/Legends"
 source: "https://starwars.fandom.com/wiki/Palsaang/Legends"
-revision: 15676627
-archived: 2026-12-02
+revision: 15889937
+archived: 2026-12-21
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Kashyyyk locations]]"
@@ -20,6 +20,8 @@ tags:
 **Other version:** [[Palsaang|Canon]]
 
 > [!infobox|city] Palsaang
+> ![Palsaang-Republic81|250](https://static.wikia.nocookie.net/starwars/images/1/17/Palsaang-Republic81.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Location information** | |

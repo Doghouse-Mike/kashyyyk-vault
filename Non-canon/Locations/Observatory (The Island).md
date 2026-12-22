@@ -1,8 +1,8 @@
 ---
 title: "Observatory (The Island)"
 source: "https://starwars.fandom.com/wiki/Observatory_(The_Island)"
-revision: 15686877
-archived: 2026-12-02
+revision: 15886682
+archived: 2026-12-21
 categories:
   - "[[Category - LEGO content]]"
   - "[[Category - Non-canon articles]]"
@@ -35,7 +35,7 @@ tags:
 > ―[[TU-T0R]]
 >
 
-The **Observatory** was an ancient [[Observatory|building]] on [[The Island]].[^Castaway-1]
+The **Observatory** was an ancient building on [[The Island]].[^Castaway-1]
 
 ## Appearances
 

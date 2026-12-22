@@ -1,11 +1,18 @@
 ---
 title: "Category:Vandor-3 locations"
+aliases:
+  - "Category:Vandor-3 locations"
+source: "https://starwars.fandom.com/wiki/Category:Vandor-3_locations"
+revision: 14928383
+archived: 2026-12-22
+categories:
+  - "[[Category - Coruscant system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vandor-3 locations
+Locations on the planet of [[Vandor-3]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Scaly tauntaun"
 source: "https://starwars.fandom.com/wiki/Scaly_tauntaun"
-revision: 15036716
-archived: 2026-12-03
+revision: 15901290
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Hoth]]"
   - "[[Category - Legends articles]]"
@@ -45,10 +45,6 @@ This unusual variant of the common tauntaun was hairless, despite the evident ne
 ## Predators
 
 As with the common [[Tauntaun - Legends|tauntaun]], the scaly tauntauns were often hunted by [[Wampa - Legends|Wampas]]. The scaly tauntauns were extremely skittish, more so than the common tauntaun, and would dart for the safety of their underground chambers whenever a Wampa appeared. [[Wampa - Legends|Wampas]] would often use cunning tactics to lure the scaly tauntauns out of their lair. They would, at times, run into the heated tauntaun lair and back out again, hoping to scare them to the surface where they could be ambushed and killed.
-
-## Appearances
-
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct) (First mentioned)
 
 ## Sources
 

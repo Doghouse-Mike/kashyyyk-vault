@@ -4,8 +4,8 @@ aliases:
   - "Star Wars Rebels: Spark of Rebellion"
   - "Spark of Rebellion"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Spark_of_Rebellion"
-revision: 15829878
-archived: 2026-12-03
+revision: 15896051
+archived: 2026-12-21
 categories:
   - "[[Category - 2014 releases]]"
   - "[[Category - Canon media]]"
@@ -249,7 +249,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Speeder bike]]   - [[614-AvA speeder bike]] (First appearance) - [[Starship]]   - [[Capital ship]]     - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]       - [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]]         - *[[Lawbringer]]* (First appearance)           - Lower hangar (First appearance)           - Upper hangar (First mentioned)   - [[Cruiser]]     - [[Gozanti-class cruiser\|*Gozanti*-class cruiser]]       - [[C-ROC Gozanti-class light cruiser\|C-ROC *Gozanti*-class light cruiser]] (First appearance)       - [[Imperial Gozanti-class cruiser\|Imperial *Gozanti*-class cruiser]] (First appearance)         - [[Transport 651]] (First appearance)   - [[Freighter]]     - [[Light freighter]]       - [[VCX-100 light freighter]]         - *[[Ghost]]*   - [[Gunship]]     - [[Auzituck anti-slaver gunship\|*Auzituck* anti-slaver gunship]] (First appearance)   - [[Imperial Planetary Occupation Facility]]     - [[Imperial Complex (Lothal)\|Imperial Complex]]   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]     - [[VCX-series auxiliary starfighter]]       - *[[Phantom]]* - [[Walker]]   - [[AT-series\|All-terrain vehicle]]     - [[All Terrain Defense Pod]] |
+| - [[Speeder bike]]   - [[614-AvA speeder bike]] (First appearance) - [[Starship]]   - [[Capital ship]]     - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]       - [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]]         - *[[Lawbringer]]* (First appearance)           - Lower hangar (First appearance)           - Upper hangar (First mentioned)   - [[Cruiser]]     - [[Gozanti-class cruiser\|*Gozanti*-class cruiser]]       - [[C-ROC Gozanti-class light cruiser\|C-ROC *Gozanti*-class light cruiser]] (First appearance)       - [[Imperial Gozanti-class cruiser\|Imperial *Gozanti*-class cruiser]] (First appearance)         - [[Transport 651]] (First appearance)   - [[Freighter]]     - [[Light freighter]]       - [[VCX-100 light freighter]]         - *[[Ghost]]*   - [[Gunship]]     - [[Auzituck anti-slaver gunship\|*Auzituck* anti-slaver gunship]] (First appearance)       - [[Wullffwarro's Auzituck anti-slaver gunship]] (First appearance)   - [[Imperial Planetary Occupation Facility]]     - [[Imperial Complex (Lothal)\|Imperial Complex]]   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]     - [[VCX-series auxiliary starfighter]]       - *[[Phantom]]* - [[Walker]]   - [[AT-series\|All-terrain vehicle]]     - [[All Terrain Defense Pod]] |
 | --- |
 
 Weapons and technology

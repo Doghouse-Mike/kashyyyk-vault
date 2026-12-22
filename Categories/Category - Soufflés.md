@@ -1,11 +1,15 @@
 ---
 title: "Category:Soufflés"
+aliases:
+  - "Category:Soufflés"
+source: "https://starwars.fandom.com/wiki/Category:Soufflés"
+revision: 14419526
+archived: 2026-12-22
+categories:
+  - "[[Category - Baked goods]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Soufflés
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

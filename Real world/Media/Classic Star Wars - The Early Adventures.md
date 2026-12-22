@@ -3,8 +3,8 @@ title: "Classic Star Wars: The Early Adventures"
 aliases:
   - "Classic Star Wars: The Early Adventures"
 source: "https://starwars.fandom.com/wiki/Classic_Star_Wars:_The_Early_Adventures"
-revision: 15298886
-archived: 2026-12-02
+revision: 15899355
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Horse Comics comic miniseries]]"
   - "[[Category - Legends comic miniseries]]"
@@ -25,6 +25,8 @@ tags:
 > | Issues | 9 |
 
 ***Classic Star Wars: The Early Adventures*** is a comic series that is part of the *[[Classic Star Wars]]* series of comics and re-publishes [[Russ Manning]]'s [[Star Wars (comic strip)|*Star Wars* black-and-white newspaper strips]] which originally ran in [[1979]] and [[1980]]. The artwork has been colored, reformatted, and retouched by [[Dark Horse Comics]].
+
+The Sunday strips, that mostly abbreviated the week's portion of each comic, were not included in these reformattings. Instead they were included in [[Star Wars - The Classic Newspaper Comics Vol. 1|Star Wars: The Classic Newspaper Comics Vol. 1]] and [[Star Wars - The Classic Newspaper Comics Vol. 1|Vol. 2]], which republished the strips unaltered.
 
 The series is composed of 9 issues released between August [[1994]] and April [[1995]], and compiled in a trade paperback in May [[1997]].
 
@@ -75,4 +77,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Classic_Star_Wars:_The_Early_Adventures)
 
 - Related categories:
-- Classic Star Wars: The Early Adventures issues
+- [[Category - Classic Star Wars - The Early Adventures issues|Classic Star Wars: The Early Adventures issues]]

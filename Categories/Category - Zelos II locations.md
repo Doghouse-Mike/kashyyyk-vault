@@ -1,11 +1,22 @@
 ---
 title: "Category:Zelos II locations"
+aliases:
+  - "Category:Zelos II locations"
+source: "https://starwars.fandom.com/wiki/Category:Zelos_II_locations"
+revision: 15117318
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Zelos system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Zelos II]].
 
-# Zelos II locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Zelos_II)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

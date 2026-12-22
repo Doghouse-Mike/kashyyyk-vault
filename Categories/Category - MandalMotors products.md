@@ -1,15 +1,27 @@
 ---
 title: "Category:MandalMotors products"
+aliases:
+  - "Category:MandalMotors products"
+source: "https://starwars.fandom.com/wiki/Category:MandalMotors_products"
+revision: 15571200
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[MandalMotors - Legends|MandalMotors]].
 
-# MandalMotors products
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Produkte_von_MandalMotors)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%9A%E1%83%9B%E1%83%9D%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:MandalMotorlar_%C3%BCr%C3%BCnleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%86%D1%96%D1%8F_%C2%AB%D0%9C%D0%B0%D0%BD%D0%B4%D0%B0%D0%BB-%D0%9C%D0%BE%D1%82%D0%BE%D1%80%D1%81%C2%BB)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (47)
+## Pages in this category (56)
 
 - [[Aka'jor-class shuttle]]
 - [[Aka'jor-class shuttle - Legends|Aka'jor-class shuttle/Legends]]
@@ -21,6 +33,15 @@ tags:
 - [[Buirk'alor-class speeder]]
 - [[Cabur-class starfighter]]
 - [[Canderous-class assault tank]]
+- [[Category - G1-M4-C Dunelizard fighters|Category:G1-M4-C Dunelizard fighters]]
+- [[Category - HH-87 Starhoppers|Category:HH-87 Starhoppers]]
+- [[Category - Kandosii-type dreadnaughts|Category:Kandosii-type dreadnaughts]]
+- [[Category - Keldabe-class cruisers|Category:Keldabe-class cruisers]]
+- [[Category - Kom'rk-class fighter - transports|Category:Kom'rk-class fighter/transports]]
+- [[Category - Lancer-class pursuit craft|Category:Lancer-class pursuit craft]]
+- [[Category - Lictor-class dungeon ships|Category:Lictor-class dungeon ships]]
+- [[Category - Pursuer-class enforcement ships|Category:Pursuer-class enforcement ships]]
+- [[Category - Stathas-class freighters|Category:Stathas-class freighters]]
 - [[DXR-4 reactor]]
 - [[Fang-class Protectorate fighter]]
 - [[Firestorm 2 engine]]

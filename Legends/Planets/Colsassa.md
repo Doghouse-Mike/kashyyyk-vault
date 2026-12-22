@@ -1,8 +1,8 @@
 ---
 title: "Colsassa"
 source: "https://starwars.fandom.com/wiki/Colsassa"
-revision: 15777735
-archived: 2026-12-02
+revision: 15888792
+archived: 2026-12-21
 categories:
   - "[[Category - Adega system locations]]"
   - "[[Category - Gas giants]]"
@@ -16,6 +16,7 @@ region:
 sector:
   - "[[Auril sector - Legends]]"
 system:
+  - "[[Auril systems]]"
   - "[[Adega system - Legends]]"
 grid_square: "R-6"
 suns:
@@ -37,7 +38,7 @@ tags:
 > | **Astrographical information** | |
 > | Region | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^TEA-1]<br>• [[The Slice - Legends\|The Slice]][^TEA-Adega-2] |
 > | Sector | [[Auril sector - Legends\|Auril sector]][^EAOC-3] |
-> | System | [[Adega system - Legends\|Adega system]][^TEA-1] |
+> | System | • [[Auril systems]][^CSWE-4]<br>• [[Adega system - Legends\|Adega system]][^TEA-1] |
 > | Grid square | R-6[^TEA-Adega-2] |
 > | Suns | 2:<br>• [[Adega Prime]][^TEA-1]<br>• [[Adega Besh]][^TEA-1] |
 > | Orbital position | 4[^TEA-1] |
@@ -57,6 +58,7 @@ tags:
 [^TEA-1]: *[[The Essential Atlas]]*
 [^TEA-Adega-2]: *[[The Essential Atlas]]* — Based on corresponding data for [[Adega system - Legends|Adega system]]
 [^EAOC-3]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+[^CSWE-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 11 ("Adega system")
 
 In other languages
 

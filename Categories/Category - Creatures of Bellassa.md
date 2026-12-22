@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Bellassa"
+aliases:
+  - "Category:Creatures of Bellassa"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Bellassa"
+revision: 7123490
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Core Worlds]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Bellassa
+Creatures native to [[Bellassa - Legends|Bellassa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

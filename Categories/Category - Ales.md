@@ -1,15 +1,23 @@
 ---
 title: "Category:Ales"
+aliases:
+  - "Category:Ales"
+source: "https://starwars.fandom.com/wiki/Category:Ales"
+revision: 15627124
+archived: 2026-12-21
+categories:
+  - "[[Category - Beer]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Ales
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%95%D0%BB%D1%96)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (73)
+## Pages in this category (74)
 
 - [[Agaric ale]]
 - [[Agaric ale - Legends|Agaric ale/Legends]]
@@ -25,6 +33,7 @@ tags:
 - [[Black ale - Legends|Black ale/Legends]]
 - [[Boga noga]]
 - [[Carnelian ale]]
+- [[Category - Lums|Category:Lums]]
 - [[Chagarian ale]]
 - [[Corellian ale]]
 - [[Corellian ale - Legends|Corellian ale/Legends]]

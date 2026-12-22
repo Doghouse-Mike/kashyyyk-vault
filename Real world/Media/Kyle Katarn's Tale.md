@@ -1,8 +1,8 @@
 ---
 title: "Kyle Katarn's Tale"
 source: "https://starwars.fandom.com/wiki/Kyle_Katarn's_Tale"
-revision: 14903436
-archived: 2026-12-02
+revision: 15890188
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 articles and stories]]"
   - "[[Category - Dark Forces and Jedi Knight]]"
@@ -45,7 +45,7 @@ Organisms
 
 Droid models
 
-| - [[ASP-series labor droid - Legends\|ASP-series labor droid]] - [[BL-series Battle Legionnaire]] - [[EV-series supervisor droid]] - [[JMM assassin droid]] - [[Model 88-series administration droid]] - [[Phase I Dark Trooper\|Phase I dark trooper]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]] |
+| - [[ASP-series labor droid - Legends\|ASP-series labor droid]] - [[BL-series Battle Legionnaire]] - [[EV-series supervisor droid]] - [[JMM assassin droid]] - [[Model 88-series administration droid]] - [[Phase I Dark Trooper\|Phase I dark trooper]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]] |
 | --- |
 
 Events

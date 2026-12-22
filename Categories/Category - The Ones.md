@@ -1,11 +1,22 @@
 ---
 title: "Category:The Ones"
+aliases:
+  - "Category:The Ones"
+source: "https://starwars.fandom.com/wiki/Category:The_Ones"
+revision: 13096623
+archived: 2026-12-22
+categories:
+  - "[[Category - Force entities]]"
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[The Ones - Legends|the Ones]].
 
-# The Ones
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9D%E1%83%AF%E1%83%90%E1%83%AE%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

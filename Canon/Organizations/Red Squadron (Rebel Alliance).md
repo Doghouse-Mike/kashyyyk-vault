@@ -1,8 +1,8 @@
 ---
 title: "Red Squadron (Rebel Alliance)"
 source: "https://starwars.fandom.com/wiki/Red_Squadron_(Rebel_Alliance)"
-revision: 15829695
-archived: 2026-12-02
+revision: 15896708
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic starfighter squadrons]]"
   - "[[Category - Canon articles]]"
@@ -346,7 +346,9 @@ Shortly into the battle, the Fourth Division's ships emerged from hyperspace and
 > ―Leia Organa and Luke Skywalker
 >
 
-At some point prior to the [[Battle of Endor]], Wedge Antilles asked Luke Skywalker to rejoin Red Squadron, however he declined.[^BtPotDS--36] Skywalker even discussed not going back to flying with the squadron with Leia Organa, saying that the squadron belonged to Antilles and that it wouldn't be right to swoop in and take it away from him.[^Moving-Target-35]
+After the attack on the pirate asteroid outpost, Rogue Squadron had been reformed under Antilles command,[^Star-Pilots-36] but a version of Red Squadron also continued to exist.[^Moving-Target-35] Both Rogue Squadron[^Star-Pilots-36] and Red Squadron were commanded by Antilles.[^Moving-Target-35] Skywalker was very pleased to see Antilles become a squadron leader[^BtPotDS--37] and believed Red Squadron had become Antilles' own unit.[^Moving-Target-35]
+
+Red Squadron took part in the [[Unity Day attack]] with Antilles flying as Red leader and Skywalker flying as Red Five.[^Star-Wars-26-38] Despite that, Skywalker ultimately decided not to return to Red Squadron. Skywalker even discussed not going back to flying with the squadron with Leia Organa, saying that the squadron belonged to Antilles and that it would not be right to swoop in and take it away from him.[^Moving-Target-35]
 
 ### Battle of Endor
 
@@ -362,7 +364,7 @@ At some point prior to the [[Battle of Endor]], Wedge Antilles asked Luke Skywal
 
 Red Squadron and the fleet arrive at Endor
 
-In [[4 ABY]],[^Galactic-Atlas-37] Red Squadron participated in the Battle of Endor led by Commander Wedge Antilles. The squadron was composed of a mix of starfighters, including A-wings, X-wings, and Y-wings. When the Alliance fleet dropped out of hyperspace and started their assault on the [[DS-2 Death Star II Mobile Battle Station|second Death Star]], no one could get any readings on the state of the battle station's shields. General Lando Calrissian (Gold Leader), realized the shield was still up and ordered all craft to pull up, as Han Solo's [[Endor strike team|strike team]] hadn't yet disabled the shield. As the fleet turned away from the Death Star, a huge Imperial fleet, composed of many Star Destroyers, emerged from behind the sanctuary moon of [[Endor]], blocking their escape, [[Admiral]] [[Gial Ackbar]] realized it was trap. The Alliance ships were swarmed by Imperial TIEs, taking out many of the rebel starfighters.[^Episode-VI-3]
+In [[4 ABY]],[^Galactic-Atlas-39] Red Squadron participated in the Battle of Endor led by Commander Wedge Antilles. The squadron was composed of a mix of starfighters, including A-wings, X-wings, and Y-wings. When the Alliance fleet dropped out of hyperspace and started their assault on the [[DS-2 Death Star II Mobile Battle Station|second Death Star]], no one could get any readings on the state of the battle station's shields. General Lando Calrissian (Gold Leader), realized the shield was still up and ordered all craft to pull up, as Han Solo's [[Endor strike team|strike team]] hadn't yet disabled the shield. As the fleet turned away from the Death Star, a huge Imperial fleet, composed of many Star Destroyers, emerged from behind the sanctuary moon of [[Endor]], blocking their escape, [[Admiral]] [[Gial Ackbar]] realized it was trap. The Alliance ships were swarmed by Imperial TIEs, taking out many of the rebel starfighters.[^Episode-VI-3]
 
 ![Two Y-wing starfighters of Red Squadron at the battle|250](https://static.wikia.nocookie.net/starwars/images/6/60/RedSquadronYWing-JtL.png/revision/latest/scale-to-width-down/800)
 
@@ -444,8 +446,10 @@ After Han Solo's strike team finally destroyed the shield generator on Endor and
 [^Date-33]: [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Databank A-Z: Wedge Antilles–Azmorigan states that this event takes place while Luke Skywalker and Wedge Antilles are at [[Echo Base]] on [[Hoth]]. The *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* states that the [[Battle of Hoth]] took place in [[3 ABY]], and *[[Lost Stars]]* states that the base was inhabited for less than a month before the battle took place, therefore this event must have occurred around 3 ABY.
 [^HC3-34]: [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Databank A-Z: Wedge Antilles–Azmorigan
 [^Moving-Target-35]: *[[Moving Target - A Princess Leia Adventure|Moving Target: A Princess Leia Adventure]]*
-[^BtPotDS--36]: *[[Return of the Jedi - Beware the Power of the Dark Side!|Return of the Jedi: Beware the Power of the Dark Side!]]*
-[^Galactic-Atlas-37]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
+[^Star-Pilots-36]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^BtPotDS--37]: *[[Return of the Jedi - Beware the Power of the Dark Side!|Return of the Jedi: Beware the Power of the Dark Side!]]*
+[^Star-Wars-26-38]: [[Star Wars (2020) 26|*Star Wars* (2020) 26]]
+[^Galactic-Atlas-39]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 
 ## External links
 
@@ -471,4 +475,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Eskadra_Czerwonych_(Sojusz_dla_Przywr%C3%B3cenia_Republiki%29)
 
 - Related categories:
-- Red Squadron personnel
+- [[Category - Red Squadron personnel|Red Squadron personnel]]

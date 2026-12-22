@@ -1,11 +1,16 @@
 ---
 title: "Category:Omelettes"
+aliases:
+  - "Category:Omelettes"
+source: "https://starwars.fandom.com/wiki/Category:Omelettes"
+revision: 14419457
+archived: 2026-12-22
+categories:
+  - "[[Category - Breakfast foods]]"
+  - "[[Category - Egg products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Omelettes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

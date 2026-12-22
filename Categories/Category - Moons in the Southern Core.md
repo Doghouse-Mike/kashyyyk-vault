@@ -1,11 +1,17 @@
 ---
 title: "Category:Moons in the Southern Core"
+aliases:
+  - "Category:Moons in the Southern Core"
+source: "https://starwars.fandom.com/wiki/Category:Moons_in_the_Southern_Core"
+revision: 15106778
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Southern Core]]"
+  - "[[Category - Moons by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Moons in the Southern Core
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

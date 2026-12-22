@@ -1,11 +1,27 @@
 ---
 title: "Category:Planets in the Colonies"
+aliases:
+  - "Category:Planets in the Colonies"
+source: "https://starwars.fandom.com/wiki/Category:Planets_in_the_Colonies"
+revision: 14888583
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Colonies]]"
+  - "[[Category - Planets by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] located in the [[Colonies]].
 
-# Planets in the Colonies
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Planeten_der_Kolonien)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_de_las_Colonias)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Plan%C3%A8tes_des_Colonies)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Planety_Kolonii)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Koloniler_gezegenleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

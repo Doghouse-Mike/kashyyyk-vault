@@ -1,15 +1,23 @@
 ---
 title: "Category:Semi-protected pages"
+aliases:
+  - "Category:Semi-protected pages"
+source: "https://starwars.fandom.com/wiki/Category:Semi-protected_pages"
+revision: 14311719
+archived: 2026-12-22
+categories:
+  - "[[Category - Protected pages]]"
+  - "[[Category - Tracking maintenance categories]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category of articles which are semi-protected due to vandalism.
 
-# Semi-protected pages
+To place an article in this category, please use the template {{Top`|`sprot}}.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (126)
+## Pages in this category (130)
 
 - [['Holo'|"Holo"]]
 - [[1]]
@@ -34,6 +42,9 @@ tags:
 - [[Breast]]
 - [[Cal Kestis]]
 - [[Canon]]
+- [[Category - Females|Category:Females]]
+- [[Category - LGBTQIA+ individuals|Category:LGBTQIA+ individuals]]
+- [[Category - Super-semi-protected pages|Category:Super-semi-protected pages]]
 - [[Cody]]
 - [[Corwin Shelvay - Legends|Corwin Shelvay/Legends]]
 - [[Crik]]
@@ -68,6 +79,7 @@ tags:
 - [[Jedi]]
 - [[Jizz]]
 - [[Jizz - Legends|Jizz/Legends]]
+- [[Kaleesh]]
 - [[Kathleen Kennedy]]
 - [[Kelly Marie Tran]]
 - [[Keo Venzee]]

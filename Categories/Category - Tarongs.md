@@ -1,11 +1,17 @@
 ---
 title: "Category:Tarongs"
+aliases:
+  - "Category:Tarongs"
+source: "https://starwars.fandom.com/wiki/Category:Tarongs"
+revision: 8083153
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tarongs
+For all [[Tarong|Tarongs]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

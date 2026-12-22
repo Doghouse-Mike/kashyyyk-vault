@@ -1,11 +1,16 @@
 ---
 title: "Category:Ashiga Clan locations"
+aliases:
+  - "Category:Ashiga Clan locations"
+source: "https://starwars.fandom.com/wiki/Category:Ashiga_Clan_locations"
+revision: 14249879
+archived: 2026-12-21
+categories:
+  - "[[Category - Ashiga Clan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ashiga Clan locations
+Category for locations related to or controlled by the [[Ashiga Clan]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

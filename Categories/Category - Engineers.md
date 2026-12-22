@@ -1,15 +1,27 @@
 ---
 title: "Category:Engineers"
+aliases:
+  - "Category:Engineers"
+source: "https://starwars.fandom.com/wiki/Category:Engineers"
+revision: 13594006
+archived: 2026-12-21
+categories:
+  - "[[Category - Scientists by field]]"
+  - "[[Category - Technicians]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **[[Engineer - Legends|engineers]]**.
 
-# Engineers
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Ing%C3%A9nieurs)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9C%E1%83%9F%E1%83%98%E1%83%9C%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:M%C3%BChendisler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (349)
+## Pages in this category (352)
 
 - [[Aarrba]]
 - [[Ad'lestaa]]
@@ -46,6 +58,9 @@ tags:
 - [[Can Lar]]
 - [[Carl (engineer)]]
 - [[Cat (Resistance)]]
+- [[Category - Architects|Category:Architects]]
+- [[Category - Communications engineers|Category:Communications engineers]]
+- [[Category - Galactic Empire science and engineering personnel|Category:Galactic Empire science and engineering personnel]]
 - [[Celestra]]
 - [[Ceore]]
 - [[CH-1's creator]]
@@ -285,7 +300,6 @@ tags:
 - [[Tarnahok]]
 - [[Taros Fann]]
 - [[Tech]]
-- [[Techno Union scientist]]
 - [[Techno-Shaman]]
 - [[Ten Dorne - Legends|Ten Dorne/Legends]]
 - [[Thal K'sar]]
@@ -323,6 +337,7 @@ tags:
 - [[Unidentified Rebel crew chief]]
 - [[Unidentified ship engineer]]
 - [[Unidentified Sullustan engineer]]
+- [[Unidentified Techno Union scientist]]
 - [[Unidentified Ugnaught engineer]]
 - [[Unidentified Weequay engineer]]
 - [[Urbok]]

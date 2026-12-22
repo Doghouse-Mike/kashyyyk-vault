@@ -1,15 +1,32 @@
 ---
 title: "Category:Mandalorians"
+aliases:
+  - "Category:Mandalorians"
+source: "https://starwars.fandom.com/wiki/Category:Mandalorians"
+revision: 14321707
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - Mandalorian culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Mandalorian - Legends|Mandalorians]], including members of such splinter groups as the [[Death Watch - Legends|Death Watch]].
 
-# Mandalorians
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Mandalorian%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Mandalorianer)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Mandalorianos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Mandaloriens)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%9A%E1%83%9D%E1%83%A0%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Mandalorialaiset)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Mandalorlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (282)
+## Pages in this category (298)
 
 - [[Adiik]]
 - [[Agerin Minosh]]
@@ -41,6 +58,22 @@ tags:
 - [[Breyer Chorn]]
 - [[Briike]]
 - [[Cassus Fett's son]]
+- [[Category - Children of the Watch|Category:Children of the Watch]]
+- [[Category - Dar'manda|Category:Dar'manda]]
+- [[Category - Death Watch members|Category:Death Watch members]]
+- [[Category - Foundlings|Category:Foundlings]]
+- [[Category - Hidden Chain members|Category:Hidden Chain members]]
+- [[Category - Imperial Super Commandos|Category:Imperial Super Commandos]]
+- [[Category - Mand'alor|Category:Mand'alor]]
+- [[Category - Mandalore resistance members|Category:Mandalore resistance members]]
+- [[Category - Mandalorian Crusaders|Category:Mandalorian Crusaders]]
+- [[Category - Mandalorian Neo-Crusaders|Category:Mandalorian Neo-Crusaders]]
+- [[Category - Mandalorian Protectors|Category:Mandalorian Protectors]]
+- [[Category - Mandalorian resistance members|Category:Mandalorian resistance members]]
+- [[Category - Mandalorian super commandos|Category:Mandalorian super commandos]]
+- [[Category - Mandalorians by clan|Category:Mandalorians by clan]]
+- [[Category - New Mandalorians|Category:New Mandalorians]]
+- [[Category - True Mandalorians|Category:True Mandalorians]]
 - [[Chop'aa Notimo]]
 - [[Cikartan]]
 - [[Corbro Stanch]]

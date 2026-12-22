@@ -6,8 +6,8 @@ aliases:
   - "Communications Relay"
   - "Hyperspace relay/Legends"
 source: "https://starwars.fandom.com/wiki/Communications_relay/Legends"
-revision: 15315540
-archived: 2026-12-02
+revision: 15892208
+archived: 2026-12-21
 categories:
   - "[[Category - Arakyd Industries products]]"
   - "[[Category - Comm units]]"
@@ -80,6 +80,7 @@ Prior to the [[Battle of Endor - Legends|Battle of Endor]], Imperial [[Treason -
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Retreat from Coruscant]]" — [[Star Wars Adventure Journal 7|*Star Wars Adventure Journal* 7]] (reprinted in *[[Tales from the Empire]]* and [[Hyperspace - The Official Star Wars Fan Club|Hyperspace: The Official *Star Wars* Fan Club]]) (First mentioned)
+- *[[Specter of the Past]]* (and [[Specter of the Past (unabridged audiobook)|unabridged audiobook]]) (Mentioned only) (as hyperspace relay)
 
 ## Sources
 

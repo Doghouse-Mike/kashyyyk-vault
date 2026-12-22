@@ -3,8 +3,8 @@ title: "Ghost (folklore)/Legends"
 aliases:
   - "Ghost (folklore)/Legends"
 source: "https://starwars.fandom.com/wiki/Ghost_(folklore)/Legends"
-revision: 15801023
-archived: 2026-12-02
+revision: 15904889
+archived: 2026-12-21
 categories:
   - "[[Category - Ewok culture]]"
   - "[[Category - Legends articles]]"
@@ -37,7 +37,9 @@ In real life, ghosts appear in most belief systems. They are generally believed 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 - *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]* (Mentioned only)
 - *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]* (Mentioned only)
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]* (Mentioned only)
 - [[Star Wars - Clone Wars Adventures (video game)|*Star Wars: Clone Wars Adventures*]] (Costumes only)
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - [[The Clone Wars - Hunting the Hunters (Part III)|*The Clone Wars: Hunting the Hunters* (Part III)]] (Mentioned only)
 - ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
 

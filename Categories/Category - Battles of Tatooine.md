@@ -1,15 +1,27 @@
 ---
 title: "Category:Battles of Tatooine"
+aliases:
+  - "Category:Battles of Tatooine"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Tatooine"
+revision: 11975734
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Arkanis sector]]"
+  - "[[Category - Culture of Tatooine]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles, missions, conflicts, etc. on or around [[Tatooine - Legends|Tatooine]].
 
-# Battles of Tatooine
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%90%E1%83%A2%E1%83%A3%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (74)
+## Pages in this category (77)
 
 - [[Ambush at Mos Eisley]]
 - [[Ambush on Tatooine (Darth Maul)]]
@@ -37,6 +49,9 @@ tags:
 - [[Bombardment of Tatooine]]
 - [[Bombing of the Dune Sea]]
 - [[Campaign against the Tusken Raiders]]
+- [[Category - Battles of the operations on Tatooine|Category:Battles of the operations on Tatooine]]
+- [[Category - Battles of the war against the Pykes|Category:Battles of the war against the Pykes]]
+- [[Category - Missions to Tatooine|Category:Missions to Tatooine]]
 - [[Chase through Mos Espa]]
 - [[Cleansing of Tatooine]]
 - [[Comet Run Day Battle]]

@@ -5,8 +5,8 @@ aliases:
   - "Seismic mine"
   - "Sonic mines"
 source: "https://starwars.fandom.com/wiki/Seismic_charge/Legends"
-revision: 15217305
-archived: 2026-12-03
+revision: 15901525
+archived: 2026-12-21
 categories:
   - "[[Category - Bombs]]"
   - "[[Category - Legends articles]]"
@@ -60,6 +60,7 @@ In *[[Star Wars - Battlefront|Star Wars: Battlefront]]*, [[Wookiee - Legends|Woo
 - [[Star Wars - Episode II Attack of the Clones (novelization)|*Star Wars*: Episode II *Attack of the Clones* novelization]] (and [[Star Wars - Episode II Attack of the Clones (unabridged audiobook)|unabridged audiobook]])
 - [[Star Wars - Episode II Attack of the Clones (junior novelization)|*Star Wars*: Episode II *Attack of the Clones* junior novelization]] (and [[Star Wars - Episode II Attack of the Clones (junior novelization audiobook)|audiobook]])
 - [[Star Wars - Clone Wars Adventures (video game)|*Star Wars: Clone Wars Adventures*]]
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
 - *[[Star Tours - The Adventures Continue|Star Tours: The Adventures Continue]]*
 - *[[Star Wars - Empire at War|Star Wars: Empire at War]]*
 - *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]*
@@ -77,8 +78,7 @@ In *[[Star Wars - Battlefront|Star Wars: Battlefront]]*, [[Wookiee - Legends|Woo
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
 
    [Developer Update: Bomber Class Starfighter](https://www.swtor.com/info/news/blog/20140109) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20150408173203/https://www.swtor.com/info/news/blog/20140109))
-
-   [*Slave I*](https://web.archive.org/web/20140115071917/http://starwars.com/explore/encyclopedia/technology/slavei) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/slavei) is defunct)
+- [*Slave I*](https://web.archive.org/web/20140115071917/http://starwars.com/explore/encyclopedia/technology/slavei) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/slavei) is defunct)
 
 ## Notes and references
 

@@ -1,11 +1,22 @@
 ---
 title: "Category:Abregado-rae locations"
+aliases:
+  - "Category:Abregado-rae locations"
+source: "https://starwars.fandom.com/wiki/Category:Abregado-rae_locations"
+revision: 14927554
+archived: 2026-12-21
+categories:
+  - "[[Category - Abregado system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Abregado-rae - Legends|Abregado-rae]].
 
-# Abregado-rae locations
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_d%27Abregado-Rae)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

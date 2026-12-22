@@ -1,11 +1,18 @@
 ---
 title: "Category:Aduba-3 locations"
+aliases:
+  - "Category:Aduba-3 locations"
+source: "https://starwars.fandom.com/wiki/Category:Aduba-3_locations"
+revision: 15136036
+archived: 2026-12-21
+categories:
+  - "[[Category - Aduba system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Aduba-3 locations
+This page is for unique locations on [[Aduba-3 - Legends|Aduba-3]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

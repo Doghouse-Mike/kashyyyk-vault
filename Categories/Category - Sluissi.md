@@ -1,11 +1,22 @@
 ---
 title: "Category:Sluissi"
+aliases:
+  - "Category:Sluissi"
+source: "https://starwars.fandom.com/wiki/Category:Sluissi"
+revision: 11957845
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Sluissi]] race.
 
-# Sluissi
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Sluissi)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Sluissianie)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

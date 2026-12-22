@@ -1,8 +1,8 @@
 ---
 title: "D'ian orchid vine"
 source: "https://starwars.fandom.com/wiki/D'ian_orchid_vine"
-revision: 15223596
-archived: 2026-12-02
+revision: 15895161
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Plants of the Outer Rim Territories]]"
@@ -28,7 +28,7 @@ tags:
 
 ## Behind the scenes
 
-Orchid vines were first mentioned in *[[Han Solo's Revenge]]*, a novel written by [[Brian Daley]] in [[1979]]. More precisions were given in *[[A Guide to the Star Wars Universe]]*, a sourcebook written by [[Raymond L. Velasco]] and released in [[1994]], and in *[[The Essential Atlas]]*, another sourcebook written by [[Daniel Wallace]] and [[Jason Fry]] and released in [[2009]]. Then, in [[2011]], [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]], a [[Star Wars comic books|comic book]] written by [[John Ostrander]] and illustrated by [[Stéphane Roux]], was published, featuring the [[Orchard vine|orchard vine]], also from the Corporate Sector. However, despite the possibility of a typo in the comic, the two plants have completely different appearances and share nothing in common – except perhaps their similar-sounding names.
+Orchid vines were first mentioned in *[[Han Solo's Revenge]]*, a novel written by [[Brian Daley]] in [[1979]].[^SR-2] More precisions were given in *[[A Guide to the Star Wars Universe]]*, a sourcebook written by [[Raymond L. Velasco]] and released in [[1994]],[^GSWU-3] and in *[[The Essential Atlas]]*, another sourcebook written by [[Daniel Wallace]] and [[Jason Fry]] and released in [[2009]].[^TEA-1] Then, in [[2011]], [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]], a [[Star Wars comic books|comic book]] written by [[John Ostrander]] and illustrated by [[Stéphane Roux]], was published, featuring the [[Orchard vine|orchard vine]], also from the Corporate Sector.[^AotE-4] However, despite the possibility of a typo in the comic, the two plants have completely different appearances and share nothing in common – except perhaps their similar-sounding names.
 
 ## Appearances
 
@@ -44,3 +44,4 @@ Orchid vines were first mentioned in *[[Han Solo's Revenge]]*, a novel written b
 [^TEA-1]: *[[The Essential Atlas]]*
 [^SR-2]: *[[Han Solo's Revenge]]*
 [^GSWU-3]: *[[A Guide to the Star Wars Universe]]*
+[^AotE-4]: [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]]

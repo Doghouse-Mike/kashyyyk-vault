@@ -3,8 +3,8 @@ title: "Battle for the Darksaber"
 aliases:
   - "Battle of the Darksaber"
 source: "https://starwars.fandom.com/wiki/Battle_for_the_Darksaber"
-revision: 15795133
-archived: 2026-12-02
+revision: 15892550
+archived: 2026-12-21
 categories:
   - "[[Category - Battles during the post-Imperial era]]"
   - "[[Category - Battles in 12 ABY]]"

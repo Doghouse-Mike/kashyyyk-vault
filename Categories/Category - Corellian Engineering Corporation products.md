@@ -1,15 +1,27 @@
 ---
 title: "Category:Corellian Engineering Corporation products"
+aliases:
+  - "Category:Corellian Engineering Corporation products"
+source: "https://starwars.fandom.com/wiki/Category:Corellian_Engineering_Corporation_products"
+revision: 11962743
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Corellian Engineering Corporation - Legends|Corellian Engineering Corporation]].
 
-# Corellian Engineering Corporation products
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Raumschiffe_der_Corellianischen_Ingenieursgesellschaft)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Productos_de_la_Corporaci%C3%B3n_de_Ingenier%C3%ADa_Corelliana)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A5%E1%83%90%E1%83%9C%E1%83%90%E1%83%97%E1%83%9B%E1%83%A8%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%99%E1%83%9D%E1%83%A0%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%86%D1%96%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D0%BB%D0%BB%D1%96%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BE%D0%B1%D1%83%D0%B4%D1%96%D0%B2%D0%BD%D0%BE%D1%97_%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%86%D1%96%D1%97)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (171)
+## Pages in this category (235)
 
 - [['Savant' ship slave rig|"Savant" ship slave rig]]
 - [[1D servo turret - Legends|1D servo turret/Legends]]
@@ -29,6 +41,70 @@ tags:
 - [[BD-series]]
 - [[C-9X]]
 - [[Caisson-class engineering troop carrier]]
+- [[Category - Action IV transports|Category:Action IV transports]]
+- [[Category - Action series models|Category:Action series models]]
+- [[Category - Action V transports|Category:Action V transports]]
+- [[Category - Action VI bulk transports|Category:Action VI bulk transports]]
+- [[Category - Baleen-class heavy freighters|Category:Baleen-class heavy freighters]]
+- [[Category - Barloz-class medium freighters|Category:Barloz-class medium freighters]]
+- [[Category - BD-27 transports|Category:BD-27 transports]]
+- [[Category - CC-7700 frigates|Category:CC-7700 frigates]]
+- [[Category - CC-7700 - E interdiction cruisers|Category:CC-7700/E interdiction cruisers]]
+- [[Category - CC-series capital ship classes|Category:CC-series capital ship classes]]
+- [[Category - Class VI bulk freighters|Category:Class VI bulk freighters]]
+- [[Category - Consular-class light cruisers|Category:Consular-class light cruisers]]
+- [[Category - Corellian Buccaneers|Category:Corellian Buccaneers]]
+- [[Category - CR-series corvettes|Category:CR-series corvettes]]
+- [[Category - CR-series models|Category:CR-series models]]
+- [[Category - CR90 corvettes|Category:CR90 corvettes]]
+- [[Category - CR92a Assassin-class corvettes|Category:CR92a Assassin-class corvettes]]
+- [[Category - Crix-class diplomatic courier shuttles|Category:Crix-class diplomatic courier shuttles]]
+- [[Category - CSS-1 Corellian Star Shuttles|Category:CSS-1 Corellian Star Shuttles]]
+- [[Category - DP20 gunships|Category:DP20 gunships]]
+- [[Category - FA-504s transports|Category:FA-504s transports]]
+- [[Category - Free Virgillia-class Bunkerbusters|Category:Free Virgillia-class Bunkerbusters]]
+- [[Category - G9 Rigger-class light freighters|Category:G9 Rigger-class light freighters]]
+- [[Category - Gozanti-class cruiser models|Category:Gozanti-class cruiser models]]
+- [[Category - Gozanti-class cruisers|Category:Gozanti-class cruisers]]
+- [[Category - Hawk series freighter classes|Category:Hawk series freighter classes]]
+- [[Category - HT-150 light freighters|Category:HT-150 light freighters]]
+- [[Category - HT-2200 medium freighters|Category:HT-2200 medium freighters]]
+- [[Category - HWK-290 light freighters|Category:HWK-290 light freighters]]
+- [[Category - INT-66 interceptors|Category:INT-66 interceptors]]
+- [[Category - Interceptor-class frigates|Category:Interceptor-class frigates]]
+- [[Category - JumpMaster 5000 starships|Category:JumpMaster 5000 starships]]
+- [[Category - KR-TB 'Doomtreader'|Category:KR-TB "Doomtreader"]]
+- [[Category - KS-500 Spaceways Transport light freighters|Category:KS-500 Spaceways Transport light freighters]]
+- [[Category - KST-100 Kestrel light executive transports|Category:KST-100 Kestrel light executive transports]]
+- [[Category - Monarch-class cargo ships|Category:Monarch-class cargo ships]]
+- [[Category - MPO-1400 Purgill-class star cruisers|Category:MPO-1400 Purgill-class star cruisers]]
+- [[Category - PB-950 patrol boats|Category:PB-950 patrol boats]]
+- [[Category - Ranger-class gunships|Category:Ranger-class gunships]]
+- [[Category - Sphyrna-class Hammerhead corvettes|Category:Sphyrna-class Hammerhead corvettes]]
+- [[Category - SS-19 cargo transports|Category:SS-19 cargo transports]]
+- [[Category - ST-70 assault ships|Category:ST-70 assault ships]]
+- [[Category - StarHauler-class drone barges|Category:StarHauler-class drone barges]]
+- [[Category - Starrunner-class starships|Category:Starrunner-class starships]]
+- [[Category - TZ-6 executive shuttles|Category:TZ-6 executive shuttles]]
+- [[Category - VCX-series auxiliary starfighters|Category:VCX-series auxiliary starfighters]]
+- [[Category - VCX-series freighter classes|Category:VCX-series freighter classes]]
+- [[Category - VCX-series freighters|Category:VCX-series freighters]]
+- [[Category - WUD-500 star yachts|Category:WUD-500 star yachts]]
+- [[Category - XS stock light freighters|Category:XS stock light freighters]]
+- [[Category - XS-800 light freighters|Category:XS-800 light freighters]]
+- [[Category - Y-8 mining vessels|Category:Y-8 mining vessels]]
+- [[Category - YC-123B transport haulers|Category:YC-123B transport haulers]]
+- [[Category - YG-series freighter classes|Category:YG-series freighter classes]]
+- [[Category - YG-series freighters|Category:YG-series freighters]]
+- [[Category - YL-2200 light freighters|Category:YL-2200 light freighters]]
+- [[Category - YT-series freighter classes|Category:YT-series freighter classes]]
+- [[Category - YT-series freighters|Category:YT-series freighters]]
+- [[Category - YU-410 light freighters|Category:YU-410 light freighters]]
+- [[Category - YV-series freighter classes|Category:YV-series freighter classes]]
+- [[Category - YV-series freighters|Category:YV-series freighters]]
+- [[Category - YX-1980 space transports|Category:YX-1980 space transports]]
+- [[Category - YZ-series freighter classes|Category:YZ-series freighter classes]]
+- [[Category - YZ-series freighters|Category:YZ-series freighters]]
 - [[CAV-11 'Condor' airspeeder|CAV-11 "Condor" airspeeder]]
 - [[CC-series capital ship]]
 - [[CCS-8]]

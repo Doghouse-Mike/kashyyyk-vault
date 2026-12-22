@@ -1,11 +1,18 @@
 ---
 title: "Category:Starship classes of the Zantarrk Gang"
+aliases:
+  - "Category:Starship classes of the Zantarrk Gang"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes_of_the_Zantarrk_Gang"
+revision: 15298574
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starship classes of the Zantarrk Gang
+This category is for starship classes used by the [[Zantarrk Gang]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Sedri/Legends"
 aliases:
   - "Sedri/Legends"
 source: "https://starwars.fandom.com/wiki/Sedri/Legends"
-revision: 15483287
-archived: 2026-12-02
+revision: 15896190
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire planets]]"
   - "[[Category - Legends articles]]"
@@ -94,6 +94,11 @@ tags:
 > | Major exports | Water[^SSR-3] |
 > | Affiliation | • [[Galactic Empire - Legends\|Galactic Empire]][^BGS-2]<br>• [[New Republic - Legends\|New Republic]] |
 
+> "*Sedri is all oceans—no land at all. The sea cries at night when the water turns gold.*"
+>
+> ―Rekara
+>
+
 **Sedri** was a [[Waterworld - Legends|waterworld]], the third [[Planet - Legends|planet]] in the [[Sedri system - Legends|Sedri system]]. It was the [[Homeworld - Legends|homeworld]] of the [[Sedrian|Sedrians]] and the [[Golden Sun]], a living [[Coral - Legends|coral]] used as a power source.
 
 ## History
@@ -150,4 +155,4 @@ The PC game [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]] mistak
 [^SSR-3]: *[[Secrets of the Sisar Run]]*
 
 - Related categories:
-- Sedri locations
+- [[Category - Sedri locations|Sedri locations]]

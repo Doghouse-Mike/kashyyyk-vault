@@ -3,8 +3,8 @@ title: "Klaud"
 aliases:
   - "Klad"
 source: "https://starwars.fandom.com/wiki/Klaud"
-revision: 15512073
-archived: 2026-12-02
+revision: 15886677
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -28,8 +28,8 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Trodatome]][^TROS-VD-1] |
 > | Pronouns | He/him[^TROS-VD-1] |
-> | Height | 1.89 [[Meter\|meters]] (6[[Foot\|ft]] 2in)[^SWCEUAE-2] |
-> | Feather color | [[Color\|White]] |
+> | Height | 1.89 [[Meter\|meters]] (6 [[Foot\|ft]], 2 in)[^SWCEUAE-2] |
+> | Feather color | [[Color\|White]][^TROS-VD-1] |
 > | Eye color | Blue[^TROS-VD-1] |
 > | Skin color | Yellow, with light blue antennae tips and brown flippers[^TROS-VD-1] |
 > | **Chronological & political information** | |

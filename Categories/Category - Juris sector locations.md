@@ -1,16 +1,25 @@
 ---
 title: "Category:Juris sector locations"
+aliases:
+  - "Category:Juris sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Juris_sector_locations"
+revision: 14866052
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Juris sector locations
+Locations in the [[Juris sector - Legends|Juris sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (26)
 
+- [[Category - Stend system locations|Category:Stend system locations]]
+- [[Category - Vorusku locations|Category:Vorusku locations]]
 - [[Huvveck system]]
 - [[Huvveck system - Legends|Huvveck system/Legends]]
 - [[Kaliida Nebula]]

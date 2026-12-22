@@ -1,11 +1,17 @@
 ---
 title: "Category:High Security Section locations"
+aliases:
+  - "Category:High Security Section locations"
+source: "https://starwars.fandom.com/wiki/Category:High_Security_Section_locations"
+revision: 7122912
+archived: 2026-12-21
+categories:
+  - "[[Category - Belsavis locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# High Security Section locations
+Locations and facilities in the [[High Security Section]] on [[Belsavis - Legends|Belsavis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

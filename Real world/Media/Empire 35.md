@@ -5,8 +5,8 @@ aliases:
   - "Empire 35: A Model Officer"
   - "Star Wars: Empire 35: A Model Officer"
 source: "https://starwars.fandom.com/wiki/Empire_35"
-revision: 15502605
-archived: 2026-12-02
+revision: 15893477
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Legends media]]"
@@ -166,7 +166,7 @@ Miscellanea
 
 - [Star Wars: Empire #35](https://www.darkhorse.com/Comics/10-428/Star-Wars-Empire-35) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220103041556/https://www.darkhorse.com/Comics/10-428/Star-Wars-Empire-35))
 - [Star Wars: Empire (2002) #35](https://www.marvel.com/comics/issue/54205/star_wars_empire_2002_35) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220707033424/https://www.marvel.com/comics/issue/54205/star_wars_empire_2002_35))
-- [John Jackson Miller's notes about the issue](https://www.farawaypress.com/comics/swempire.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20190123112312/https://www.farawaypress.com/comics/swempire.html))
+- [John Jackson Miller's notes about the issue](https://www.farawaypress.com/comics/swempire.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20190123112312/https://www.farawaypress.com/comics/swempire.html))
 
 In other languages
 

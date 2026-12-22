@@ -3,8 +3,8 @@ title: "Vindication"
 aliases:
   - "Operation Vindication"
 source: "https://starwars.fandom.com/wiki/Vindication"
-revision: 15809042
-archived: 2026-12-03
+revision: 15893604
+archived: 2026-12-21
 categories:
   - "[[Category - Battles during the Old Sith Wars]]"
   - "[[Category - Battles in 3963 BBY]]"
@@ -143,10 +143,10 @@ John Jackson Miller saw the events of Vindication as the Jedi Order's [Watergate
 [^KotOR-1-8]: [[Knights of the Old Republic 1|*Knights of the Old Republic* 1]]
 [^KotOR-24-9]: [[Knights of the Old Republic 24|*Knights of the Old Republic* 24]]
 [^KotOR-31-10]: [[Knights of the Old Republic 31|*Knights of the Old Republic* 31]]
-[^Faraway-KotOR-35-11]: [*Star Wars: Knights of the Old Republic #35*](https://www.farawaypress.com/comics/swknights/swkotor35.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922111352/https://www.farawaypress.com/comics/swknights/swkotor35.html))
-[^Faraway-KotOR-36-12]: [*Star Wars: Knights of the Old Republic #36*](https://www.farawaypress.com/comics/swknights/swkotor36.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922111138/https://www.farawaypress.com/comics/swknights/swkotor36.html))
+[^Faraway-KotOR-35-11]: [*Star Wars: Knights of the Old Republic #35*](https://www.farawaypress.com/comics/swknights/swkotor35.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922111352/https://www.farawaypress.com/comics/swknights/swkotor35.html))
+[^Faraway-KotOR-36-12]: [*Star Wars: Knights of the Old Republic #36*](https://www.farawaypress.com/comics/swknights/swkotor36.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160314121429/https://www.farawaypress.com/comics/swknights/swkotor36.html))
 [^EpiVI-13]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
-[^Faraway-KotOR-32-14]: [*Star Wars: Knights of the Old Republic #32*](https://www.farawaypress.com/comics/swknights/swkotor32.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160726124639/https://www.farawaypress.com/comics/swknights/swkotor32.html))
+[^Faraway-KotOR-32-14]: [*Star Wars: Knights of the Old Republic #32*](https://www.farawaypress.com/comics/swknights/swkotor32.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160726124639/https://www.farawaypress.com/comics/swknights/swkotor32.html))
 
 In other languages
 

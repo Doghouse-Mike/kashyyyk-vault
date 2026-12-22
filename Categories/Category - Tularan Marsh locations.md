@@ -1,11 +1,18 @@
 ---
 title: "Category:Tularan Marsh locations"
+aliases:
+  - "Category:Tularan Marsh locations"
+source: "https://starwars.fandom.com/wiki/Category:Tularan_Marsh_locations"
+revision: 15178349
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by planetary region]]"
+  - "[[Category - Taris locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tularan Marsh locations
+Locations in the [[Tularan Marsh]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

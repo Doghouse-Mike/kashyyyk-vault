@@ -5,8 +5,8 @@ aliases:
   - "Ezra Bridger’s first lightsaber"
   - "Ezra's lightsaber"
 source: "https://starwars.fandom.com/wiki/Ezra_Bridger's_first_lightsaber"
-revision: 15708533
-archived: 2026-12-02
+revision: 15892429
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster pistols]]"
   - "[[Category - Blue lightsabers]]"
@@ -74,7 +74,15 @@ Bridger later replaced his lightsaber with a more traditional [[Sabine Wren's li
 
 Kanan Jarrus examining Ezra's lightsaber.
 
-[[Ezra Bridger]], a [[Padawan]] who trained as a [[Jedi]] in the [[Standard year|years]] following the [[Order 66|destruction]] of the [[Jedi Order]], built his own [[Lightsaber|lightsaber]] when he was 15, four years prior to the [[Battle of Yavin]].[^Path-of-the-Jedi-3] The weapon was a lightsaber-[[Blaster|blaster]] hybrid, allowing him to engage in [[Lightsaber combat|lightsaber combat]] as well as firefights.[^Visual-Guide-2] The lightsaber blade was light and swift, which complemented Bridger's speed and size. The blaster component was built as a result of Bridger's lack of skill at deflecting blaster bolts with his blade. A handguard connects the pommel to the blaster muzzle. Blaster mode, which required disengaging the lightsaber blade because the powerpack could not handle both at once, fired [[Stun|stun]] blasts at an enemy, giving Bridger time to escape dangerous situations.[^Designing-Rebels-6] Members of the Jedi Order would never have built such a weapon, and although some wayward Jedi did use blasters, they were never condoned by the [[Jedi High Council|Jedi Council]]. However, Bridger was not a typical Jedi[^Ultimate-Star-Wars-1] and valued surviving dangerous encounters over Jedi traditions.[^Visual-Guide-2] Additionally, using a lightsaber in the era of the [[Galactic Empire]] drew too much attention, so Bridger only did so as a last resort. The built-in [[Stun blaster|blaster function]] gave him the ability to engage in combat without revealing his identity, and it provided an advantage in confrontations that other Jedi would not have.[^Ultimate-Star-Wars-1] The inconspicuous design and utilitarian appearance also made it much less likely to be recognized as a lightsaber. Just like his master's lightsaber, Ezra also had a [[Training lightsaber|low-power setting]] to avoid injuring sparring partners during practice. In this setting, the blade had a different shade of [[Color|blue]], and the weapon vibrated at a slightly higher pitch.[^The-Mystery-of-Chopper-Base2-8] He also attached his old [[Energy slingshot|energy slingshot]] to the hilt of his lightsaber.[^Blasters-and-Firearms-9]
+[[Ezra Bridger]], a [[Padawan]] who trained as a [[Jedi]] in the [[Standard year|years]] following the [[Order 66|destruction]] of the [[Jedi Order]], built his own [[Lightsaber|lightsaber]] when he was 15, four years prior to the [[Battle of Yavin]].[^Path-of-the-Jedi-3] The weapon was a lightsaber-[[Blaster|blaster]] hybrid, allowing him to engage in [[Lightsaber combat|lightsaber combat]] as well as firefights.[^Visual-Guide-2] The lightsaber blade was light and swift, which complemented Bridger's speed and size. The blaster component was built as a result of Bridger's lack of skill at deflecting blaster bolts with his blade. A handguard connects the pommel to the blaster muzzle.
+
+Blaster mode, which required disengaging the lightsaber blade because the powerpack could not handle both at once, fired [[Stun|stun]] blasts at an enemy, giving Bridger time to escape dangerous situations.[^Designing-Rebels-6] Members of the Jedi Order would never have built such a weapon, and although some wayward Jedi did use blasters, they were never condoned by the [[Jedi High Council|Jedi Council]]. However, Bridger was not a typical Jedi[^Ultimate-Star-Wars-1] and valued surviving dangerous encounters over Jedi traditions.[^Visual-Guide-2]
+
+Additionally, using a lightsaber in the era of the [[Galactic Empire]] drew too much attention, so Bridger only did so as a last resort.
+
+The built-in [[Stun blaster|blaster function]] gave him the ability to engage in combat without revealing his identity, and it provided an advantage in confrontations that other Jedi would not have.[^Ultimate-Star-Wars-1] The inconspicuous design and utilitarian appearance also made it much less likely to be recognized as a lightsaber.
+
+Just like his master's lightsaber, Ezra also had a [[Training lightsaber|low-power setting]] to avoid injuring sparring partners during practice. In this setting, the blade had a different shade of [[Color|blue]], and the weapon vibrated at a slightly higher pitch.[^The-Mystery-of-Chopper-Base2-8] He also attached his old [[Energy slingshot|energy slingshot]] to the hilt of his lightsaber.[^Blasters-and-Firearms-9]
 
 ## Specifications
 

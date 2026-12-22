@@ -1,11 +1,17 @@
 ---
 title: "Category:Imperial Senate committees"
+aliases:
+  - "Category:Imperial Senate committees"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Senate_committees"
+revision: 14321069
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Senate organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Senate committees
+This category is for committees of the [[Imperial Senate]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

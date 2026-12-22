@@ -4,8 +4,8 @@ aliases:
   - "Ashaar"
   - "Khorda"
 source: "https://starwars.fandom.com/wiki/Ashaar_Khorda"
-revision: 14968796
-archived: 2026-12-02
+revision: 15891934
+archived: 2026-12-21
 categories:
   - "[[Category - Admirals and generals]]"
   - "[[Category - Annoo-dat Prime]]"
@@ -102,6 +102,7 @@ Ashaar Khorda was created for the [[2002]] [[Star Wars comic books|comic]] [[Sta
 - [[The Official Star Wars Fact File 101|*The Official Star Wars Fact File* 101]] WES 9-12: Zam Wesell
 - [[The Official Star Wars Fact File 106|*The Official Star Wars Fact File* 106]] POO 3-4: Yarael Poof
 - "[[Star Wars Droids - The Adventures of R2-D2 and C-3PO|Star Wars Droids: The Adventures of R2-D2 and C-3PO]]" — [[Polyhedron 170|*Polyhedron* 170]]
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
 - *[[The New Essential Chronology]]* (Indirect mention only)
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*

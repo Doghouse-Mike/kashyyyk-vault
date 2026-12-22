@@ -3,8 +3,8 @@ title: "Auzituck anti-slaver gunship"
 aliases:
   - "Wookiee gunship"
 source: "https://starwars.fandom.com/wiki/Auzituck_anti-slaver_gunship"
-revision: 15700307
-archived: 2026-12-02
+revision: 15896013
+archived: 2026-12-21
 categories:
   - "[[Category - Appazanna Engineering Works products]]"
   - "[[Category - Canon articles]]"
@@ -175,8 +175,8 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Auzituck-Antisklavenh%C3%A4ndler-Kanonenboot)
 - [español](https://starwars.fandom.com/es/wiki/Ca%C3%B1onera_antiesclavista_Auzituck)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Auzituck_Anti-Slaver_Gunship)
-- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AA%E3%83%BC%E3%82%B8%E3%82%BF%E3%83%83%E3%82%AF%E5%AF%BE%E5%A5%B4%E9%9A%B7%E5%95%86%E4%BA%BA%E3%82%AC%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AA%E3%83%BC%E3%82%B8%E3%82%BF%E3%83%83%E3%82%AF%E7%B4%9A%E3%82%AC%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97)
 - [polski](https://www.ossus.pl/biblioteka/Przeciwniewolnicza_kanonierka_typu_Auzituck)
 
 - Related categories:
-- Auzituck anti-slaver gunships
+- [[Category - Auzituck anti-slaver gunships|Auzituck anti-slaver gunships]]

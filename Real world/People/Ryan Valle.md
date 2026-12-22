@@ -1,8 +1,8 @@
 ---
 title: "Ryan Valle"
 source: "https://starwars.fandom.com/wiki/Ryan_Valle"
-revision: 15762920
-archived: 2026-12-03
+revision: 15897465
+archived: 2026-12-21
 categories:
   - "[[Category - Roleplaying game artists]]"
 kind: "People"
@@ -79,3 +79,7 @@ tags:
 ## External links
 
 - Ryan Valle ([article](https://rvalle.artstation.com)) on [ArtStation](https://www.artstation.com) ([backup link](https://web.archive.org/web/20210504112310/https://rvalle.artstation.com))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Ryan_Valle)

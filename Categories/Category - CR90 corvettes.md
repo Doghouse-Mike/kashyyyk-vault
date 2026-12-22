@@ -1,15 +1,25 @@
 ---
 title: "Category:CR90 corvettes"
+aliases:
+  - "Category:CR90 corvettes"
+source: "https://starwars.fandom.com/wiki/Category:CR90_corvettes"
+revision: 14098126
+archived: 2026-12-21
+categories:
+  - "[[Category - CR-series corvettes]]"
+  - "[[Category - Corellian Engineering Corporation products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# CR90 corvettes
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:CR90_%E1%83%99%E1%83%9D%E1%83%A0%E1%83%95%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (251)
+## Pages in this category (257)
 
 - [[1138 (CR90 corvette)]]
 - [[223]]
@@ -51,6 +61,12 @@ tags:
 - [[Bureaucrat's Triumph]]
 - [[Burke]]
 - [[Candor]]
+- [[Category - Charger Group|Category:Charger Group]]
+- [[Category - Phazer group|Category:Phazer group]]
+- [[Category - Ubote group|Category:Ubote group]]
+- [[Category - Z-Caplure group|Category:Z-Caplure group]]
+- [[Category - Z-Tallon group|Category:Z-Tallon group]]
+- [[Category - Z-Wieler group|Category:Z-Wieler group]]
 - [[Chandrila (CR90 corvette)]]
 - [[Charger Group]]
 - [[Chiller (CR90 corvette)]]

@@ -1,11 +1,25 @@
 ---
 title: "Category:Stars in the Outer Rim Territories"
+aliases:
+  - "Category:Stars in the Outer Rim Territories"
+source: "https://starwars.fandom.com/wiki/Category:Stars_in_the_Outer_Rim_Territories"
+revision: 15538486
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Outer Rim Territories]]"
+  - "[[Category - Stars by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+A category for [[Star|stars]] in the [[Outer Rim Territories]].
 
-# Stars in the Outer Rim Territories
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Sterne_des_%C3%84u%C3%9Feren_Randes)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Estrellas_de_los_Territorios_del_Borde_Exterior)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C4%B1%C5%9F_Halka_B%C3%B6lgeleri_y%C4%B1ld%C4%B1zlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

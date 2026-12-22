@@ -1,11 +1,16 @@
 ---
 title: "Category:Cog Hive Seven guards and inmates"
+aliases:
+  - "Category:Cog Hive Seven guards and inmates"
+source: "https://starwars.fandom.com/wiki/Category:Cog_Hive_Seven_guards_and_inmates"
+revision: 14922937
+archived: 2026-12-21
+categories:
+  - "[[Category - Space station residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cog Hive Seven guards and inmates
+Guards and inmates of [[Cog Hive Seven]] [[Space station - Legends|Space station]] [[Prison - Legends|prison]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

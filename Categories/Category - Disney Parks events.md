@@ -1,11 +1,14 @@
 ---
 title: "Category:Disney Parks events"
+aliases:
+  - "Category:Disney Parks events"
+source: "https://starwars.fandom.com/wiki/Category:Disney_Parks_events"
+revision: 13202370
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Disney Parks events
+This category is for real-world events held at [[The Walt Disney Company|Disney]] Parks.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

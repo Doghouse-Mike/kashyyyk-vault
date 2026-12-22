@@ -1,8 +1,8 @@
 ---
 title: "Moffi"
 source: "https://starwars.fandom.com/wiki/Moffi"
-revision: 15816739
-archived: 2026-12-02
+revision: 15895003
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"

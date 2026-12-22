@@ -1,8 +1,8 @@
 ---
 title: "Megan Crouse"
 source: "https://starwars.fandom.com/wiki/Megan_Crouse"
-revision: 15876372
-archived: 2026-12-02
+revision: 15897464
+archived: 2026-12-21
 categories:
   - "[[Category - Non-fiction authors]]"
   - "[[Category - StarWars.com contributors]]"
@@ -77,3 +77,7 @@ tags:
 - [Megan Crouse](https://www.starwars.com/news/contributor/megancrouse) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20211019223704/https://www.starwars.com/news/contributor/megancrouse))
 - Megan Crouse ([@blogfullofwords](https://twitter.com/blogfullofwords)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20140816055624/https://twitter.com/blogfullofwords))
 - [Interview with Megan Crouse](https://starwars.fandom.com/f/p/4400000000003916168) on [[Wookieepedia]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Megan_Crouse)

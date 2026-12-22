@@ -1,11 +1,21 @@
 ---
 title: "Category:Fausts"
+aliases:
+  - "Category:Fausts"
+source: "https://starwars.fandom.com/wiki/Category:Fausts"
+revision: 13853231
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals of the [[Faust]] species.
 
-# Fausts
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Faust)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

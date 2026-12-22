@@ -3,8 +3,8 @@ title: "First raid on the Sith Citadel"
 aliases:
   - "Raid on the Sith Citadel"
 source: "https://starwars.fandom.com/wiki/First_raid_on_the_Sith_Citadel"
-revision: 15800593
-archived: 2026-12-02
+revision: 15888443
+archived: 2026-12-21
 categories:
   - "[[Category - Battles during the Manderon Period]]"
   - "[[Category - Battles during the post-Manderon period]]"
@@ -42,6 +42,7 @@ In [[5000 BBY - Legends|5000 BBY]], [[Sith Lord - Legends|Sith Lord]] [[Naga Sad
 - *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]] (Indirect mention only)
 - *[[The Dark Side Sourcebook]]*
+- [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
 - *[[The New Essential Chronology]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)

@@ -1,11 +1,17 @@
 ---
 title: "Category:Theelin-Human hybrids"
+aliases:
+  - "Category:Theelin-Human hybrids"
+source: "https://starwars.fandom.com/wiki/Category:Theelin-Human_hybrids"
+revision: 15643280
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Human Hybrids]]"
+  - "[[Category - Theelins]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Theelin-Human hybrids
+This category is for [[Theelin-human hybrid|Theelin-human hybrids]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

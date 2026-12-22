@@ -1,11 +1,17 @@
 ---
 title: "Category:Shipyard companies"
+aliases:
+  - "Category:Shipyard companies"
+source: "https://starwars.fandom.com/wiki/Category:Shipyard_companies"
+revision: 15128225
+archived: 2026-12-22
+categories:
+  - "[[Category - Shipwrights]]"
+  - "[[Category - Shipyards]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shipyard companies
+Companies that also double as physical shipyards.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

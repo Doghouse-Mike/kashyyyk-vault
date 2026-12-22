@@ -1,11 +1,18 @@
 ---
 title: "Category:MRX-BR Pacifiers"
+aliases:
+  - "Category:MRX-BR Pacifiers"
+source: "https://starwars.fandom.com/wiki/Category:MRX-BR_Pacifiers"
+revision: 14091529
+archived: 2026-12-22
+categories:
+  - "[[Category - Scout starships]]"
+  - "[[Category - Sydon Vehicle Works products]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# MRX-BR Pacifiers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

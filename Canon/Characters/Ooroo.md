@@ -1,12 +1,12 @@
 ---
 title: "Ooroo"
 source: "https://starwars.fandom.com/wiki/Ooroo"
-revision: 15582320
-archived: 2026-12-02
+revision: 15906318
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified species]]"
-  - "[[Category - Jedi Masters of the Jedi Order]]"
+  - "[[Category - Jedi Masters during the Old Republic-era]]"
   - "[[Category - Males]]"
   - "[[Category - Ossus residents]]"
   - "[[Category - Qel-Droma Epics]]"

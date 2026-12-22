@@ -4,8 +4,8 @@ aliases:
   - "Hiding from the Dark: A Star Wars Horror Novel"
   - "I-Dunno system"
 source: "https://starwars.fandom.com/wiki/Hiding_from_the_Dark"
-revision: 15871841
-archived: 2026-12-02
+revision: 15897221
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"

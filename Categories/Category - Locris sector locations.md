@@ -1,11 +1,18 @@
 ---
 title: "Category:Locris sector locations"
+aliases:
+  - "Category:Locris sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Locris_sector_locations"
+revision: 14906360
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locris sector locations
+Locations in the [[Locris sector - Legends|Locris sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

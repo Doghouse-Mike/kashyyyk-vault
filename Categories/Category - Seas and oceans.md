@@ -1,11 +1,22 @@
 ---
 title: "Category:Seas and oceans"
+aliases:
+  - "Category:Seas and oceans"
+source: "https://starwars.fandom.com/wiki/Category:Seas_and_oceans"
+revision: 11966731
+archived: 2026-12-22
+categories:
+  - "[[Category - Bodies of water]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For seas and [[Ocean - Legends|oceans]] of [[The galaxy - Legends|the galaxy]].
 
-# Seas and oceans
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Meere_und_Ozeane)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Mares_y_oc%C3%A9anos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%96%E1%83%A6%E1%83%95%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%9D%E1%83%99%E1%83%94%E1%83%90%E1%83%9C%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

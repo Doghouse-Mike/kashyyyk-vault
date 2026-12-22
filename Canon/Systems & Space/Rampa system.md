@@ -1,8 +1,8 @@
 ---
 title: "Rampa system"
 source: "https://starwars.fandom.com/wiki/Rampa_system"
-revision: 15479139
-archived: 2026-12-02
+revision: 15906101
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Corporate Sector locations]]"
@@ -18,6 +18,7 @@ sector:
   - "[[Corporate Sector]]"
 grid_square: "S-4"
 trade_routes:
+  - "[[Rampa Rapids (2)]]"
   - "[[Bubble Wink]]"
 continuity: "Canon"
 kind: "Systems & Space"
@@ -34,7 +35,7 @@ tags:
 > | Sector | [[Corporate Sector]][^Appendix-1] |
 > | Grid square | [[Standard Galactic Grid\|S-4]][^Appendix-1] |
 > | Orbiting bodies | [[Rampa II]][^Smuggler-s-Guide-2] |
-> | Trade routes | • Rampa Rapids[^Smuggler-s-Guide-2]<br>• [[Bubble Wink]][^Smuggler-s-Guide-2] |
+> | Trade routes | • [[Rampa Rapids (2)\|Rampa Rapids]][^Smuggler-s-Guide-2]<br>• [[Bubble Wink]][^Smuggler-s-Guide-2] |
 
 The **Rampa system** was a [[Star system|star system]] located in the [[Corporate Sector]] of the [[Outer Rim Territories]]. It was located in grid square S-4 on the [[Standard Galactic Grid]].[^Appendix-1]
 

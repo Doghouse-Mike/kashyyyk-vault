@@ -1,11 +1,19 @@
 ---
 title: "Category:Obsidian Squadron members"
+aliases:
+  - "Category:Obsidian Squadron members"
+source: "https://starwars.fandom.com/wiki/Category:Obsidian_Squadron_members"
+revision: 12295766
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Navy pilots of the Galactic Empire]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Obsidian Squadron members
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Obsidyen_Filosu_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

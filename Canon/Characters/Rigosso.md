@@ -1,8 +1,8 @@
 ---
 title: "Rigosso"
 source: "https://starwars.fandom.com/wiki/Rigosso"
-revision: 15512371
-archived: 2026-12-03
+revision: 15900970
+archived: 2026-12-21
 categories:
   - "[[Category - Belugans]]"
   - "[[Category - Canon articles]]"
@@ -44,7 +44,7 @@ tags:
 > ―Krismo Sodi and Rigosso, shortly before the former kills the latter
 >
 
-[[Major]] **Rigosso** was a [[Belugan]] [[Gender|male]] military [[Officer|officer]] in the service of [[Lord]] [[Otua Blank]]'s [[Otua Blank's military force|military force]] on the [[Planet|planet]] [[Quarzite]]. In [[20 BBY]], the Belugans kidnapped the [[Kage]] female [[Pluma Sodi]] with orders to bring her back to Blank for the [[Dictatorship|dictator's]] personal pleasure. However, as the threat of Sodi's rescue by [[Kage Warriors]] loomed over the [[Safe cargo objective|mission]], Rigosso hired a [[Krayt's Claw|team]] of six [[Bounty hunter|bounty hunters]] to protect and safely deliver Sodi to [[Otua Blank's stronghold|Blank's stronghold]].
+[[Major]] **Rigosso** was a [[Belugan]] [[Gender|male]] military [[Officer|officer]] in the service of [[Lord]] [[Otua Blank]]'s [[Otua Blank's military force|military force]] on the [[Planet|planet]] [[Quarzite]]. In [[20 BBY]], the Belugans kidnapped the [[Kage]] female [[Pluma Sodi]] with orders to bring her back to Blank for the [[Dictatorship|dictator's]] personal pleasure. However, as the threat of Sodi's rescue by [[Kage Warriors]] loomed over the [[Job on Quarzite|mission]], Rigosso hired a [[Krayt's Claw|team]] of six [[Bounty hunter|bounty hunters]] to protect and safely deliver Sodi to [[Otua Blank's stronghold|Blank's stronghold]].
 
 After Rigosso greeted the [[Bounty|bounty]] [[Hunting|hunters]] at the [[Turbolift transport area|planetary turbolift]], which escorted Quarzite visitors below the planet's high-pressure surface, the Belugan major briefed the hunters on the mission and warned them of the dangers. Once underground, the delivery squad traveled by [[Subtram|subtram]] but were attacked by Kage Warriors en route. Following a prolonged fight between the two groups, Rigosso was [[Death|killed]] by Pluma's brother, [[Krismo Sodi]].
 
@@ -67,7 +67,7 @@ While on Quarzite, Rigosso served Otua Blank (pictured).
 
 A [[Belugan]] [[Gender|male]] from the [[Planet|planet]] [[Quarzite]], Rigosso served the Belugan [[Dictatorship|dictator]] [[Lord]] [[Otua Blank]] as a military [[Officer|officer]] with the [[Military rank|rank]] of [[Major|major]] during the [[Clone Wars]][^SWE-1] between the [[Galactic Republic]] and the [[Confederacy of Independent Systems|Separatists]].[^USWNE-4] In [[20 BBY]],[^Date-2] a [[War on Quarzite|conflict]] was waged between Quarzite's two [[Homeworld|native]] [[Species|species]], the Belugans and the [[Kage]]. The elite [[Kage Warriors]] were known to raid Belugan [[Subtram|subtrams]],[^databank-kage-5] and Rigosso's [[Otua Blank's military force|elite troops]] proved to be ineffectual against them. At some point, the Belugans kidnapped the Kage female [[Pluma Sodi]], whom Blank planned to make his [[Marriage|bride]].[^Bounty-3]
 
-However, with Blank's [[Soldier|soldiers]] outmatched by the Kage Warriors—who would likely attack Sodi's escort—the Belugans turned to outside help. For a fee of 600,000 [[Galactic Credit Standard|credits]], Rigosso hired[^SWE-1] a [[Krayt's Claw|team]] of six [[Bounty hunter|bounty hunters]] led by the up-and-coming [[Hunting|hunter]] [[Boba Fett]] to come to Quarzite. However, the [[Bounty|bounty]] hunters were initially unaware that their [[Safe cargo objective|assignment]] would be to protect Sodi from Kage rescue attempts.[^Bounty-3]
+However, with Blank's [[Soldier|soldiers]] outmatched by the Kage Warriors—who would likely attack Sodi's escort—the Belugans turned to outside help. For a fee of 600,000 [[Galactic Credit Standard|credits]], Rigosso hired[^SWE-1] a [[Krayt's Claw|team]] of six [[Bounty hunter|bounty hunters]] led by the up-and-coming [[Hunting|hunter]] [[Boba Fett]] to come to Quarzite. However, the [[Bounty|bounty]] hunters were initially unaware that their [[Job on Quarzite|assignment]] would be to protect Sodi from Kage rescue attempts.[^Bounty-3]
 
 ### Safe cargo
 
@@ -94,7 +94,7 @@ Rigosso and Fett discussed the mission further while riding the [[Turbolift|turb
 
 Rigosso was killed while inhibiting Pluma Sodi's rescue.
 
-The [[Acrobat|acrobatic]] Kage Warriors boarded the train en masse, and Rigosso worked with the bounty hunters to combat the Kage, firing his [[Weapon|weapon]] at two of the warriors and kicking one in the face. The major indicated to Razzi who their leader was—Sodi's brother, [[Krismo Sodi|Krismo]]—before placing himself in front of Pluma's container as a last line of defense. With the bounty hunters occupied, Rigosso confronted Krismo in a brief standoff before being [[Death|killed]] by one of Krismo's [[Electro sword|electro swords]],[^Bounty-3] his body left crumpled on the subtram's floor.[^TLN-6] Eventually, Ventress allowed Krismo and Pluma to escape in exchange for a sum of [[Currency|money]] after the bounty hunter had a change of heart over the mission objectives, thus rendering Rigosso's mission a failure.[^Bounty-3]
+The [[Acrobat|acrobatic]] Kage Warriors boarded the train en masse, and Rigosso worked with the bounty hunters to combat the Kage, firing his [[Weapon|weapon]] at two of the warriors and kicking one in the face. The major indicated to Razzi who their leader was—Sodi's brother, [[Krismo Sodi|Krismo]]—before placing himself in front of Pluma's container as a last line of defense. With the bounty hunters occupied, Rigosso confronted Krismo in a brief standoff; Krismo demands what he claims is his, and Rigosso laughs and says "Over my dead body!", which ends up be a poor choice of words, as he ends being [[Death|killed]] by one of Krismo's [[Electro sword|electro swords]],[^Bounty-3] his body left crumpled on the subtram's floor.[^TLN-6] Eventually, Ventress allowed Krismo and Pluma to escape in exchange for a sum of [[Currency|money]] after the bounty hunter had a change of heart over the mission objectives, thus rendering Rigosso's mission a failure.[^Bounty-3]
 
 ## Personality and traits
 
@@ -141,10 +141,8 @@ Rigosso first appeared in "[[Bounty (episode)|Bounty]],"[^Bounty-3] the twentiet
 ## Sources
 
 - ["Bounty" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211921/https://www.starwars.com/series/clone-wars/bounty-episode-guide))
-
-   [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
-
-   [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
+- [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
+- [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
 - *[[Ultimate Star Wars]]*
 - *[[Ultimate Star Wars, New Edition]]*
 - [*The Clone Wars* Rewatch: A "Bounty" of Trouble](https://www.starwars.com/news/the-clone-wars-rewatch-bounty) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200312213748/https://www.starwars.com/news/the-clone-wars-rewatch-bounty)) (Picture only)
@@ -157,7 +155,7 @@ Rigosso first appeared in "[[Bounty (episode)|Bounty]],"[^Bounty-3] the twentiet
 
 ## Notes and references
 
-[^SWE-1]:  [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
+[^SWE-1]: [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
 [^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Bounty (episode)|Bounty]]," which include Rigosso's [[Death|death]] on [[Quarzite]], to [[20 BBY]].
 [^Bounty-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty (episode)|Bounty]]"
 [^USWNE-4]: *[[Ultimate Star Wars, New Edition]]*

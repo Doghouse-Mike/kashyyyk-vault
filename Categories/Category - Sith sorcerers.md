@@ -1,11 +1,24 @@
 ---
 title: "Category:Sith sorcerers"
+aliases:
+  - "Category:Sith sorcerers"
+source: "https://starwars.fandom.com/wiki/Category:Sith_sorcerers"
+revision: 14036345
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals who were recognized as [[Sith sorcerer|Sith sorcerers]].
 
-# Sith sorcerers
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Sorciers_Sith)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%98%E1%83%97%E1%83%98_%E1%83%92%E1%83%A0%E1%83%AB%E1%83%9C%E1%83%94%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sith_b%C3%BCy%C3%BCc%C3%BCler)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A1%D0%B8%D1%82%D0%B8-%D1%87%D0%B0%D0%BA%D0%BB%D1%83%D0%BD%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

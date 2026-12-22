@@ -1,11 +1,17 @@
 ---
 title: "Category:Doornik-628 system locations"
+aliases:
+  - "Category:Doornik-628 system locations"
+source: "https://starwars.fandom.com/wiki/Category:Doornik-628_system_locations"
+revision: 14861185
+archived: 2026-12-21
+categories:
+  - "[[Category - Farlax sector locations]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Doornik-628 system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

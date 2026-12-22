@@ -3,8 +3,8 @@ title: "January 18"
 aliases:
   - "Jan 18"
 source: "https://starwars.fandom.com/wiki/January_18"
-revision: 15682784
-archived: 2026-12-02
+revision: 15901804
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **January 18** is the 18th day of the year. 347 days (348 in leap years) remain in the year after this day.
 
+- [[1960s#1969|1969]] – [[Dave Bautista]] is born.[^Dave-Bautista-1]
 - [[1980]] – [[Daniel José Older]] is born.
 - [[1983]] – [[Star Wars (1977) 70|*Star Wars* (1977) 70]] published.
 - [[1984]] – [[Return of the Jedi Weekly 31|*Return of the Jedi Weekly* 31]] published.
@@ -33,6 +34,10 @@ tags:
 - [[2023]] – "[[Faster]]" airs on [[Disney+]].
 - 2023 – [[Bounty Hunters 30|*Bounty Hunters* 30]] published.
 - 2023 – [[Han Solo & Chewbacca 9|*Han Solo & Chewbacca* 9]] published.
+
+## Notes and references
+
+[^Dave-Bautista-1]: [Dave Bautista](https://www.britannica.com/biography/Dave-Bautista) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260215044355/https://www.britannica.com/biography/Dave-Bautista))
 
 ## External links
 

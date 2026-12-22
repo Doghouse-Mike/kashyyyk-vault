@@ -1,17 +1,24 @@
 ---
 title: "Category:Lonisa City locations"
+aliases:
+  - "Category:Lonisa City locations"
+source: "https://starwars.fandom.com/wiki/Category:Lonisa_City_locations"
+revision: 10577768
+archived: 2026-12-22
+categories:
+  - "[[Category - Valo locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lonisa City locations
+Locations in [[Lonisa City]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (16)
+## Pages in this category (17)
 
 - [[Carnival District]]
+- [[Category - Carnival District locations|Category:Carnival District locations]]
 - [[City hall (2)|City hall]]
 - [[Government District]]
 - [[Haplak district]]

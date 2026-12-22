@@ -1,11 +1,17 @@
 ---
 title: "Category:Cethis residents"
+aliases:
+  - "Category:Cethis residents"
+source: "https://starwars.fandom.com/wiki/Category:Cethis_residents"
+revision: 13749085
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cethis residents
+This category is for residents of [[Cethis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

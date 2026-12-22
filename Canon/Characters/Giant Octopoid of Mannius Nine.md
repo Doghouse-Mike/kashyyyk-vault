@@ -1,8 +1,8 @@
 ---
 title: "Giant Octopoid of Mannius Nine"
 source: "https://starwars.fandom.com/wiki/Giant_Octopoid_of_Mannius_Nine"
-revision: 15874123
-archived: 2026-12-02
+revision: 15900801
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individual creatures]]"

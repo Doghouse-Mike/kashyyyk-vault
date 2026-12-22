@@ -1,11 +1,16 @@
 ---
 title: "Category:Czerka facilities"
+aliases:
+  - "Category:Czerka facilities"
+source: "https://starwars.fandom.com/wiki/Category:Czerka_facilities"
+revision: 12005920
+archived: 2026-12-21
+categories:
+  - "[[Category - Czerka]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Czerka facilities
+Labs, outposts, offices, etc. of [[Czerka Arms - Legends|Czerka Arms]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

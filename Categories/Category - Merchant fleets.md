@@ -1,11 +1,16 @@
 ---
 title: "Category:Merchant fleets"
+aliases:
+  - "Category:Merchant fleets"
+source: "https://starwars.fandom.com/wiki/Category:Merchant_fleets"
+revision: 5452284
+archived: 2026-12-22
+categories:
+  - "[[Category - Fleets]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Merchant fleets
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

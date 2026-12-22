@@ -1,8 +1,8 @@
 ---
 title: "Pauldron"
 source: "https://starwars.fandom.com/wiki/Pauldron"
-revision: 15884974
-archived: 2026-12-02
+revision: 15899964
+archived: 2026-12-21
 categories:
   - "[[Category - Armor]]"
   - "[[Category - Canon articles]]"
@@ -13,7 +13,7 @@ affiliation:
   - "[[Galactic Empire]]"
   - "[[First Order]]"
   - "[[Mandalorian]]"
-type: "Rank identifier/light shoulder armor"
+type: "Rank identifier; Shoulder armor"
 continuity: "Canon"
 kind: "Armour"
 tags:
@@ -27,30 +27,46 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Type | [[Military rank\|Rank]] identifier/light shoulder armor[^Ultimate-1] |
+> | Type | • [[Military rank\|Rank]] identifier[^Ultimate-1]<br>• Shoulder armor[^Chapter-1-2] |
 > | **Physical and technical specifications** | |
 > | Color | Variable[^Ultimate-1] |
 > | **Usage and history** | |
-> | Affiliation | • [[Galactic Republic]][^TCW-2]<br>• [[Galactic Empire]][^ANH-3]<br>• [[First Order]][^TFA-4]<br>• [[Mandalorian\|Mandalorians]][^Chapter-1-5] |
+> | Affiliation | • [[Galactic Republic]][^ROTS-3]<br>• [[Galactic Empire]][^ANH-4]<br>• [[First Order]][^TFA-5]<br>• [[Mandalorian\|Mandalorians]][^Chapter-1-2] |
 
 > "*A pauldron would be in order.*"
 >
-> ―[[The Armorer]], to [[Din Djarin]]
+> ―The Armorer, to Din Djarin
 >
 
-**Pauldrons** were a type of [[Armor|armor]] worn by [[Soldier|soldiers]] of the [[Galactic Republic]],[^TCW-2] the [[Galactic Empire]],[^ANH-3] the [[First Order]],[^TFA-4] and [[Mandalore]]. These represented the wearer's [[Military rank|rank]] or affiliation. These varied in [[Color|color]],[^Ultimate-1] and could sometimes feature symbols associated with the wearer's [[Commander|commander]].[^TIE-6]
+**Pauldrons** were a type of [[Armor|armor]] worn by [[Soldier|soldiers]] over or on their shoulder. In the [[Galactic Republic]], the [[Galactic Empire]], and the [[First Order]], pauldrons could represent the wearer's [[Military rank|rank]] or affiliation. These varied in [[Color|color]] and could sometimes feature symbols associated with the wearer's [[Commander|commander]].
 
-## Galactic Republic
+## Description
+
+### As a standard piece of armor
+
+A pauldron was a piece of [[Armor|armor]] worn atop an individual's body, sitting on[^Chapter-1-2] or over one of their shoulders.[^ANH-4] In some cases, pauldrons served simply as shoulder armor, acting as part as the wearer's standard armor set. Such was the case in [[Mandalorian armor]] for its pauldrons.[^Chapter-1-2] In that capacity, a pauldron shielded the shoulder of someone who wore it while giving them enough flexibility to still raise up a weapon to attack their enemies[^Visual-Encyc-6] or defend themselves.[^Spark-of-Rebellion-7]
+
+Mandalorian pauldrons also served as a place to put a [[Signet|signet]] to represent one's [[Mandalorian clan]][^Chapter-8-8] or role. Nonetheless, numerous Mandalorians kept their pauldrons empty. A Mandalorian could also chose to adjorn their pauldron with a more general symbol of their people, such as with a depiction of the [[Mythosaur]].[^Chapter-20-9]
+
+### As an indicator of rank or station
+
+Alternatively, a pauldron could serve as an optional piece of gear worn over a shoulder[^ANH-4] as an indication of position or [[Military rank|rank]]. In that capacity, the pauldron still offered shoulder protection as armor, all while still allowing freedom of movement. However, this type of pauldron type served an additional role of indicating the wear's affiliation and standing in their organization.[^Visual-Encyc-6] Pauldrons worn over the shoulder served that purpose in the [[Grand Army of the Republic|Grand Army]] of the [[Galactic Republic]], where pauldrons were worn by some [[Clone trooper officer|clone trooper officers]] as part of their station and by some specialized clone troopers as part of their gear.[^ARC-Troopers-10]
+
+Likewise, in the [[Stormtrooper Corps]] of the [[Galactic Empire]], pauldrons were worn by [[Stormtrooper Commander|stormtrooper officers]] to demonstrate their station as "Stormtrooper Commanders"[^JFO-11] and to help identify their specific command rank.[^Visual-Encyc-6] They were also worn by some stormtrooper variants as part of their specialized gear.[^A-Last-Chapter-12] In the [[Stormtrooper Corps (First Order)|Stormtrooper Corps]] of the [[First Order]], stormtrooper [[Officer|officers]] were equipped with pauldrons[^TFA-5] like in the Empire of old.[^ANH-4] In many such cases, wearing an over-the-shoulder pauldron could identify an officer among a group of lesser, non-pauldron armored [[Trooper|troopers]]. Such could be the case in the Grand Army[^ARC-Troopers-10] and both Stormtrooper Corps.[^ANH-4][^TFA-5] Nonetheless, cases did exist in both the Grand Army[^ROTS-3] and Imperial Stormtrooper Corps of more typical troopers wearing an over-the-shoulder pauldron, just like their officers did.[^Ultimate-1][^TIE-13] Pauldrons were also worn by [[Death trooper|death troopers]] to signify specialists.[^Visual-Guide-14]
+
+## History
+
+### Republic Era
 
 ![Clone Captain wears a pauldron|300](https://static.wikia.nocookie.net/starwars/images/f/f0/TCW_Tano_unit_2.png/revision/latest/scale-to-width-down/800)
 
 Clone Captain [[Rex]] wears a pauldron
 
-The [[Galactic Republic]]'s specialized and officer [[Clone trooper|clone troopers]] utilized pauldrons. [[Advanced Recon Commando|Advanced Recon Commandos]] were known to utilize them, as well as [[Clone Sergeant|Clone Sergeants]], [[Clone Lieutenant|Clone Lieutenants]], [[Clone Captain|Clone Captains]],[^ARC-Troopers-7] and [[Clone Commander|Clone Commanders]].[^Point-Rain-8]
+The Galactic Republic's [[Clone trooper|clone troopers]] sometimes utilized pauldrons. [[Advanced Recon Commando|Advanced Recon Commandos]] were known to utilize them.[^ARC-Troopers-10] Among clone trooper officers, [[Clone Sergeant|Clone Sergeants]],[^RogueAgents3-15] [[Clone Lieutenant|Clone Lieutenants]],[^Ambush-16] [[Clone Captain|Clone Captains]], and [[Clone Commander|Clone Commanders]] would sometimes wear command pauldrons. A pauldron could help a clone trooper officer stand out among lesser ranking [[Cloning|clones]].[^Point-Rain-17] Alternatively, pauldrons could be worn by standard [[Trooper|troopers]], at least under certain circumstances. The typical [[Phase II clone trooper armor|phase II clone trooper armor]] dress uniform of the [[327th Star Corps]] featured a pauldron for both troopers and officers.[^ROTS-3]
 
-The [[Wookiee warrior|Wookiee warriors]] of the Republic [[Planet|planet]] [[Kashyyyk]] utilized decorative pauldrons.[^CVD-9]
+The [[Wookiee warrior|Wookiee warriors]] of the Republic [[Planet|planet]] [[Kashyyyk]] utilized decorative pauldrons.[^CVD-18]
 
-## Galactic Empire
+### Imperial Era
 
 ![An Imperial shadow trooper equipped with a type of pauldron.|250](https://static.wikia.nocookie.net/starwars/images/f/f4/Shadow_trooper_pauldron.png/revision/latest/scale-to-width-down/800)
 
@@ -59,13 +75,28 @@ The [[Wookiee warrior|Wookiee warriors]] of the Republic [[Planet|planet]] [[Kas
 
 An Imperial shadow trooper equipped with a type of pauldron.
 
-Members of the [[Galactic Empire|Imperial]] [[Stormtrooper Corps]] known as [[Stormtrooper Commander|Stormtrooper Commanders]] wore pauldrons to represent their position as [[Officer|officers]].[^JFO-10] Pauldrons also were placed on the armor of [[Desert stormtrooper|sandtroopers]],[^ANH-3] [[Magma trooper|magma troopers]],[^Battlefront-11] [[Purge Trooper|Purge Troopers]],[^Part-IV-12] and [[Death trooper|death troopers]].[^Visual-Guide-13] A black colored pauldron seen on a stormtrooper indicated an enlisted trooper[^Ultimate-1] but also could be used for some Stormtrooper Commanders,[^Crawler-Commandeers-14] such as [[Corporal|corporals]][^Princess-15] and [[Sergeant|sergeants]].[^Databank-Sergeant-16] Indeed, in the case of Stormtrooper Commanders, pauldron color could indicate the wearer's [[Military rank|rank]], position or specialization.[^ANH-3] White was for sergeants,[^Ultimate-1] red was for squad leaders,[^Gathering-Forces-17] and orange was for unit leaders,[^Ultimate-1] including a squad leader,[^ANH-3] sergeants,[^AMG-Stormtrooper-18] [[Captain|captains]],[^ANH-paperback-19][^ANH-3] or commanders.[^Dark-Temple-1-20]
+Members of the Imperial Stormtrooper Corps known as Stormtrooper Commanders wore pauldrons to represent their position as officers.[^JFO-11] Pauldrons also were placed on the armor of [[Desert stormtrooper|sandtroopers]],[^ANH-4] [[Magma trooper|magma troopers]],[^Battlefront-19] [[Purge Trooper|Purge Troopers]],[^Part-IV-20] and [[Death trooper|death troopers]].[^Visual-Guide-14] A black colored pauldron seen on a stormtrooper indicated an enlisted trooper[^Ultimate-1] but also could be used for some Stormtrooper Commanders,[^Crawler-Commandeers-21] such as [[Corporal|corporals]][^Princess-22] and [[Sergeant|sergeants]].[^Databank-Sergeant-23] Indeed, in the case of Stormtrooper Commanders, pauldron color could indicate the wearer's [[Military rank|rank]], position or specialization.[^ANH-4] White was for sergeants,[^Ultimate-1] red was for squad leaders,[^Gathering-Forces-24] and orange was for unit leaders,[^Ultimate-1] including a squad leader,[^ANH-4] sergeants,[^AMG-Stormtrooper-25] [[Captain|captains]],[^ANH-paperback-26][^ANH-4] or commanders.[^Dark-Temple-1-27]
 
-[[Incinerator stormtrooper|Incinerator troopers]] wore red while [[Artillery stormtrooper|artillery stormtroopers]] wore yellow, though this was after the fall of the Emperor.[^Recon-Missions-21][^Strike-Missions-22] Imperial stormtroopers stationed aboard [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn's]] [[Flagship|flagship]] *[[Chimaera]]* wore pauldrons that, although in the normal color variations, featured a symbol of a stylized [[Chimaera (creature)|chimaera]] in the middle. This symbol was associated with the Grand [[Admiral]], and also appeared on the [[Imperial military uniforms|uniforms]] of [[Imperial officer|Imperial officers]] aboard the [[Starship|ship]].[^TIE-6] Death troopers used black pauldrons to signify specialists, who had access to additional weapons and equipment. The pauldrons provided additional information when viewed through a [[Death trooper armor|death trooper's helmet]].[^Visual-Guide-13]
+[[Incinerator stormtrooper|Incinerator troopers]] wore red pauldrons[^A-Last-Chapter-12] while [[Artillery stormtrooper|artillery stormtroopers]] wore yellow.[^ArtilleryStormtrooper-28] Some [[Stormtrooper sniper|stormtrooper snipers]] wore blue pauldrons.[^Recon-Missions-29][^Strike-Missions-30] Imperial stormtroopers stationed aboard [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn's]] [[Flagship|flagship]] *[[Chimaera]]* wore pauldrons that featured a symbol of a stylized [[Chimaera (creature)|chimaera]] in the middle. This symbol was associated with the Grand [[Admiral]] and also appeared on the [[Imperial military uniforms|uniforms]] of [[Imperial officer|Imperial officers]] aboard the [[Starship|ship]].[^TIE-13] Among the [[Death trooper division|death trooper division]], death troopers used black pauldrons to signify the specialists among their number who had access to additional weapons and equipment. The pauldrons provided additional information when viewed through a [[Death trooper armor|death trooper's helmet]].[^Visual-Guide-14]
 
-## First Order
+### New Republic Era
 
-The rise of the [[First Order]] witnessed the continuity of Imperial customs, one such tradition being the use of pauldrons to denote rank or specialty, such as [[First Order stormtrooper|stormtrooper]] officers in the [[First Order military]]. Officers wore red pauldrons, sergeants wore black, and squad leaders wore white.[^TFA-4]
+#### Among surviving Mandalorians
+
+![As the first of several upgrades to his Mandalorian armor, Din Djarin received a new pauldron forged from beskar in 9 ABY, wearing it upon his right shoulder.|250](https://static.wikia.nocookie.net/starwars/images/e/e9/Mando2-ToddNauck.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> As the first of several upgrades to his Mandalorian armor, Din Djarin received a new pauldron forged from beskar in 9 ABY, wearing it upon his right shoulder.
+
+As the first of several upgrades to his Mandalorian armor, Din Djarin received a new pauldron forged from beskar in 9 ABY, wearing it upon his right shoulder.
+
+The ancient Mandalorian people—who were known for their [[Mandalorian armor|powerful armor]][^Heroes-of-Mandalore-31] forged from [[Beskar|beskar]]—donned pauldrons as part of their typical armor set.[^Chapter-1-2] The Empire's [[Great Purge of Mandalore]][^Chapter-3-32] almost wiped out the Mandalorian people[^Chapter-6-33] and greatly reduced the production of Mandalorian armor. Afterward, the Mandalorian people made efforts to survive in scattered coverts.[^Chapter-9-34] In one such [[Nevarro Mandalorian covert|covert]], [[The Tribe|the Tribe]] lived in hiding, with the [[Mandalorian Armorer]] known as "[[The Armorer|the Armorer]]" continuing to forge Mandalorian armor, including pauldrons as they were needed.[^Chapter-1-2] In [[9 ABY]],[^MandoDate-35] when Tribe member [[Din Djarin]] returned to the Tribe with beskar sourced from the former Imperial known as "[[The Client|the Client]]," the Armorer mused that he could use a beskar pauldron and forged one.[^Chapter-1-2] When Djarin completed his [[Mission to Arvala-7|mission to Arvala-7]] and was paid with a [[Camtono|camtono]] full of beskar from the Client, the Armorer forged Djarin a full set of beskar armor, including another pauldron.[^Chapter-3-32]
+
+Another member of the Tribe was [[Emast Kelborn]], whose left pauldron had ionization burns[^MandoVG-36] by 9 [['ABY-BBY' dating system|ABY]].[^MandoDate-35] When Djarin returned to Nevarro and reunited with the Armorer amid a [[Clash on Nevarro|clash]] with [[Imperial Remnant]] forces, the Armorer declared him and his charge, [[Din Grogu|Grogu]], to be a [[Mandalorian clan]] of two: [[Clan Mudhorn]]. As such, she forged the signet of a [[Mudhorn]] onto one of Djarin's pauldrons.[^Chapter-8-8] After the Tribe had resettled on a [[Armorer's planet|new world]], the Mandalorian [[Nite Owls|Nite Owl]] [[Bo-Katan Kryze]] joined its ranks and lost one of her pauldrons during the [[Rescue of Ragnar Vizsla|rescue of Ragnar Vizsla]]. Noticing Kryze's missing pauldron upon her return from the mission, the Armorer forged Kryze a new, silver pauldron to replace one which she had lost. The Armorer was prepared to forge a Nite Owl-adorned pauldron for Kryze, although she personally requested the [[Mythosaur|mythosaur]] signet after she had seen a [[Unidentified mythosaur|surviving mythosaur]][^Chapter-20-9] on the abandoned Mandalorian homeworld of [[Mandalore]].[^Chapter-18-37]
+
+#### Among the First Order
+
+The rise of the [[First Order]] witnessed the continuity of Imperial customs. One such tradition was the use of pauldrons to denote rank or specialty, such as [[First Order stormtrooper|stormtrooper]] officers in the [[First Order military]]. Officers wore red pauldrons, sergeants wore black, and squad leaders wore white.[^TFA-5]
 
 ## Appearances
 
@@ -81,6 +112,9 @@ The rise of the [[First Order]] witnessed the continuity of Imperial customs, on
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[Stepping Up]]" — [[LEGO Star Wars 110|*LEGO Star Wars* 110]]
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Best Empire Day Ever!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 
@@ -93,28 +127,44 @@ The rise of the [[First Order]] witnessed the continuity of Imperial customs, on
 
 ## Notes and references
 
-[^Ultimate-1]: *[[Ultimate Star Wars]]*
-[^TCW-2]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
-[^ANH-3]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
-[^TFA-4]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
-[^Chapter-1-5]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 1 - The Mandalorian|Chapter 1: The Mandalorian]]"
-[^TIE-6]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Through Imperial Eyes]]"
-[^ARC-Troopers-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[ARC Troopers (episode)|ARC Troopers]]"
-[^Point-Rain-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]"
-[^CVD-9]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
-[^JFO-10]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
-[^Battlefront-11]: *[[Star Wars Battlefront]]*
-[^Part-IV-12]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part IV]]"
-[^Visual-Guide-13]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
-[^Crawler-Commandeers-14]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Crawler Commandeers]]"
-[^Princess-15]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[A Princess on Lothal]]"
-[^Databank-Sergeant-16]: [Databank Download: Stormtrooper Sergeant & Stormtroopers Preview Article](https://www.atomicmassgames.com/transmission/databank-download-stormtrooper-sergeant-stormtroopers-preview-article) on [[Atomic Mass Games]]' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20231227165803/https://www.atomicmassgames.com/transmission/databank-download-stormtrooper-sergeant-stormtroopers-preview-article))
-[^Gathering-Forces-17]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Gathering Forces]]"
-[^AMG-Stormtrooper-18]: [[Atomic Mass Games]] ([@atomicmassgames](https://twitter.com/atomicmassgames)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/atomicmassgames/status/1743316493343826118)): "A Stormtrooper Sergeant serves as Secondary support for Darth Vader in the Fear & Dead Men Squad Pack for STAR WARS: Shatterpoint." ([backup link](https://megalodon.jp/2026-1125-1829-31/https://x.com:443/atomicmassgames/status/1743316493343826118))
-[^ANH-paperback-19]: [[Star Wars - A New Hope (paperback novel)|*Star Wars: A New Hope* junior novelization]]
-[^Dark-Temple-1-20]: [[Jedi Fallen Order - Dark Temple 1|*Jedi Fallen Order - Dark Temple* 1]]
-[^Recon-Missions-21]: *[[Star Wars Rebels - Recon Missions|Star Wars Rebels: Recon Missions]]*
-[^Strike-Missions-22]: [[Star Wars Rebels - Strike Missions|*Star Wars Rebels: Strike Missions*]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20151016013549/https://www.starwars.com/games-apps/disneyxd-star-wars-rebels-strike-missions)) ([original link](https://www.starwars.com/games-apps/disneyxd-star-wars-rebels-strike-missions) is obsolete)
+| [^Ultimate-1]: *[[Ultimate Star Wars]]*
+[^Chapter-1-2]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 1 - The Mandalorian|Chapter 1: The Mandalorian]]"
+[^ROTS-3]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^ANH-4]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+[^TFA-5]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
+[^Visual-Encyc-6]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
+[^Spark-of-Rebellion-7]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Star Wars Rebels - Spark of Rebellion|Spark of Rebellion]]"
+[^Chapter-8-8]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 8 - Redemption|Chapter 8: Redemption]]"
+[^Chapter-20-9]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 20 - The Foundling|Chapter 20: The Foundling]]"
+[^ARC-Troopers-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[ARC Troopers (episode)|ARC Troopers]]"
+[^JFO-11]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
+[^A-Last-Chapter-12]: ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800) "[[Tales of Villainy - A Last Chapter|Tales of Villainy: A Last Chapter]]" — [[Star Wars Adventures (2020) 13|*Star Wars Adventures* (2020) 13]]
+[^TIE-13]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Through Imperial Eyes]]"
+[^Visual-Guide-14]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
+[^RogueAgents3-15]: [[Hyperspace Stories - The Bad Batch—Rogue Agents 3|*Hyperspace Stories: The Bad Batch—Rogue Agents* 3]]
+[^Ambush-16]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
+[^Point-Rain-17]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]"
+[^CVD-18]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
+[^Battlefront-19]: *[[Star Wars Battlefront]]*
+[^Part-IV-20]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part IV]]"
+[^Crawler-Commandeers-21]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Crawler Commandeers]]"
+[^Princess-22]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[A Princess on Lothal]]"
+[^Databank-Sergeant-23]: [Databank Download: Stormtrooper Sergeant & Stormtroopers Preview Article](https://www.atomicmassgames.com/transmission/databank-download-stormtrooper-sergeant-stormtroopers-preview-article) on [[Atomic Mass Games]]' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20231227165803/https://www.atomicmassgames.com/transmission/databank-download-stormtrooper-sergeant-stormtroopers-preview-article))
+[^Gathering-Forces-24]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Gathering Forces]]"
+[^AMG-Stormtrooper-25]: [[Atomic Mass Games]] ([@atomicmassgames](https://twitter.com/atomicmassgames)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/atomicmassgames/status/1743316493343826118)): "A Stormtrooper Sergeant serves as Secondary support for Darth Vader in the Fear & Dead Men Squad Pack for STAR WARS: Shatterpoint." ([backup link](https://megalodon.jp/2026-1125-1829-31/https://x.com:443/atomicmassgames/status/1743316493343826118))
+[^ANH-paperback-26]: [[Star Wars - A New Hope (paperback novel)|*Star Wars: A New Hope* junior novelization]]
+[^Dark-Temple-1-27]: [[Jedi Fallen Order - Dark Temple 1|*Jedi Fallen Order - Dark Temple* 1]]
+[^ArtilleryStormtrooper-28]: [Artillery stormtrooper](https://www.starwars.com/databank/artillery-stormtrooper) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220714223945/https://www.starwars.com/databank/artillery-stormtrooper))
+[^Recon-Missions-29]: *[[Star Wars Rebels - Recon Missions|Star Wars Rebels: Recon Missions]]*
+[^Strike-Missions-30]: [[Star Wars Rebels - Strike Missions|*Star Wars Rebels: Strike Missions*]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20151016013549/https://www.starwars.com/games-apps/disneyxd-star-wars-rebels-strike-missions)) ([original link](https://www.starwars.com/games-apps/disneyxd-star-wars-rebels-strike-missions) is obsolete)
+[^Heroes-of-Mandalore-31]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Heroes of Mandalore]]"
+[^Chapter-3-32]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 3 - The Sin|Chapter 3: The Sin]]"
+[^Chapter-6-33]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 6 - The Prisoner|Chapter 6: The Prisoner]]"
+[^Chapter-9-34]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 9 - The Marshal|Chapter 9: The Marshal]]"
+[^MandoDate-35]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 1 - The Mandalorian|Chapter 1: The Mandalorian]]" of [[The Mandalorian Season One|*The Mandalorian* Season One]] to [[9 ABY]]. In addition, ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 228|*Star Wars Insider* 228]] also dates "[[Part Seven - Dreams and Madness|Part Seven: Dreams and Madness]]" to nine [[Standard year|years]] after the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to 9 [['ABY-BBY' dating system|ABY]] per *Timelines*. "Part Seven: Dreams and Madness" takes place after the [[Liberation of Mandalore|liberation of Mandalore]], which is the main event depicted in "[[Chapter 23 - The Spies|Chapter 23: The Spies]]" and "[[Chapter 24 - The Return|Chapter 24: The Return]]," the final two episodes of [[The Mandalorian Season Three|*The Mandalorian* Season Three]]. Therefore, Seasons One through Three of *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* must all be set in 9 ABY as well.
+[^MandoVG-36]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
+[^Chapter-18-37]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 18 - The Mines of Mandalore|Chapter 18: The Mines of Mandalore]]" |
+| --- |
 
 ## External links
 

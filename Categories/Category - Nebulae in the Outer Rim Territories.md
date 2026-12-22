@@ -1,11 +1,22 @@
 ---
 title: "Category:Nebulae in the Outer Rim Territories"
+aliases:
+  - "Category:Nebulae in the Outer Rim Territories"
+source: "https://starwars.fandom.com/wiki/Category:Nebulae_in_the_Outer_Rim_Territories"
+revision: 15538490
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Outer Rim Territories]]"
+  - "[[Category - Nebulae by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Nebula|nebulae]] located in the [[Outer Rim Territories]].
 
-# Nebulae in the Outer Rim Territories
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%98%E1%83%A1%E1%83%9A%E1%83%94%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

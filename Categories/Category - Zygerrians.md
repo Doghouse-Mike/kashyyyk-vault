@@ -1,11 +1,28 @@
 ---
 title: "Category:Zygerrians"
+aliases:
+  - "Category:Zygerrians"
+source: "https://starwars.fandom.com/wiki/Category:Zygerrians"
+revision: 13493338
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Zygerrian culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# Zygerrians
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Zygerrian%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Zygerrianer)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Zygerrianos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Zygerrien)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%96%E1%83%90%E1%83%98%E1%83%92%E1%83%94%E1%83%A0%E1%83%98%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Zygerrianie)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Zygerrianos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

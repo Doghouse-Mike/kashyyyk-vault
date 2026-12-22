@@ -1,8 +1,8 @@
 ---
 title: "Corsa-Vinn"
 source: "https://starwars.fandom.com/wiki/Corsa-Vinn"
-revision: 15446245
-archived: 2026-12-02
+revision: 15886119
+archived: 2026-12-21
 categories:
   - "[[Category - 720 light freighters]]"
   - "[[Category - Legends articles]]"
@@ -44,6 +44,9 @@ The *Corsa-Vinn* was owned by several generations of [[Grumme Vinn]]'s family, i
 ## Sources
 
 - *[[Platt's Smugglers Guide]]* (First mentioned)
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 
 ## Notes and references
 

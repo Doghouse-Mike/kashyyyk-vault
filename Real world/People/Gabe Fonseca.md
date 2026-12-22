@@ -3,8 +3,8 @@ title: "Gabe Fonseca"
 aliases:
   - "Gabriel Fonseca"
 source: "https://starwars.fandom.com/wiki/Gabe_Fonseca"
-revision: 15852322
-archived: 2026-12-02
+revision: 15900724
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Obi-Wan Kenobi actors]]"
 kind: "People"

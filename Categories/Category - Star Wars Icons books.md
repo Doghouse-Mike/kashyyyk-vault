@@ -1,11 +1,14 @@
 ---
 title: "Category:Star Wars Icons books"
+aliases:
+  - "Category:Star Wars Icons books"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Icons_books"
+revision: 14808972
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Icons books
+Books in the *Star Wars Icons* series.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

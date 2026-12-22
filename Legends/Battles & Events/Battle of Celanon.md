@@ -1,8 +1,8 @@
 ---
 title: "Battle of Celanon"
 source: "https://starwars.fandom.com/wiki/Battle_of_Celanon"
-revision: 15630256
-archived: 2026-12-02
+revision: 15887147
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 13 ABY]]"
   - "[[Category - Battles of Celanon]]"
@@ -25,7 +25,7 @@ tags:
 > | Place | [[Celanon - Legends\|Celanon]][^TEA-1] |
 > | Outcome | New Republic victory[^TEA-1] |
 
-> "*Admiral Peilaeon, initially preoccupied with a protracted campaign against Adumar, eventually stopped his enemy from advancing into the heart of the Empire, though the effort cost him the Super Star Destroyer* Reaper*.*"
+> "*Admiral Pellaeon, initially preoccupied with a protracted campaign against Adumar, eventually stopped his enemy from advancing into the heart of the Empire, though the effort cost him the Super Star Destroyer* Reaper*.*"
 >
 > ―[[Voren Na'al - Legends|Voren Na'al]]
 >

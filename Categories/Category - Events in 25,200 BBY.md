@@ -1,11 +1,17 @@
 ---
 title: "Category:Events in 25,200 BBY"
+aliases:
+  - "Category:Events in 25,200 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Events_in_25,200_BBY"
+revision: 13952340
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by year]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Events in 25,200 BBY
+This category is for events in [[25,200 BBY]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Esaga sector locations"
+aliases:
+  - "Category:Esaga sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Esaga_sector_locations"
+revision: 14864828
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Esaga sector locations
+Locations in the [[Esaga sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

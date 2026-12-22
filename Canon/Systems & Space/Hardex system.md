@@ -1,8 +1,8 @@
 ---
 title: "Hardex system"
 source: "https://starwars.fandom.com/wiki/Hardex_system"
-revision: 15184176
-archived: 2026-12-02
+revision: 15892325
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jubilar sector locations]]"

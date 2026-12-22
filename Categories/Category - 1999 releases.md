@@ -1,15 +1,24 @@
 ---
 title: "Category:1999 releases"
+aliases:
+  - "Category:1999 releases"
+source: "https://starwars.fandom.com/wiki/Category:1999_releases"
+revision: 12548777
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 1999 releases
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:1999_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:1999_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (225)
+## Pages in this category (227)
 
 - [[1999 Topps Star Wars Chrome Archives]]
 - [[1999 Topps Star Wars - Episode I Widevision Series 1|1999 Topps Star Wars: Episode I Widevision Series 1]]
@@ -23,6 +32,8 @@ tags:
 - [[Boba Fett - Enemy of the Empire 3|Boba Fett: Enemy of the Empire 3]]
 - [[Boba Fett - Enemy of the Empire 4|Boba Fett: Enemy of the Empire 4]]
 - [[C-3PO - Tales of the Golden Droid|C-3PO: Tales of the Golden Droid]]
+- [[Category - 1999 articles and stories|Category:1999 articles and stories]]
+- [[Category - 1999 miscellaneous releases|Category:1999 miscellaneous releases]]
 - [[Classic Star Wars - A Long Time Ago... 1|Classic Star Wars: A Long Time Ago... 1]]
 - [[Classic Star Wars - A Long Time Ago... 2|Classic Star Wars: A Long Time Ago... 2]]
 - [[Classic Star Wars - A Long Time Ago... 3|Classic Star Wars: A Long Time Ago... 3]]

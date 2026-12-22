@@ -4,8 +4,8 @@ aliases:
   - "Petty Officer/Legends"
   - "Petty officer/Legends"
 source: "https://starwars.fandom.com/wiki/Petty_Officer/Legends"
-revision: 15854916
-archived: 2026-12-02
+revision: 15891167
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Military ranks]]"
@@ -25,6 +25,7 @@ This rank was in use in the [[Imperial Navy (Sith Empire)|Imperial Navy]] of the
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]])
 - [[Death Star (novel)|*Death Star*]]
 - "[[Perlemian Haul (adventure)|Perlemian Haul]]" — [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
 - *[[Star Wars Galaxies]]* (post-[[Star Wars Galaxies#New Game Enhancements|NGE]])
@@ -64,4 +65,4 @@ This rank was in use in the [[Imperial Navy (Sith Empire)|Imperial Navy]] of the
 - [Petty officer](https://en.wikipedia.org/wiki/Petty_officer) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 - Related categories:
-- Petty officers
+- [[Category - Petty officers|Petty officers]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Morishim locations"
+aliases:
+  - "Category:Morishim locations"
+source: "https://starwars.fandom.com/wiki/Category:Morishim_locations"
+revision: 14928071
+archived: 2026-12-22
+categories:
+  - "[[Category - Albarrio sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Morishim locations
+Locations on the planet [[Morishim]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

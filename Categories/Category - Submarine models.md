@@ -1,11 +1,16 @@
 ---
 title: "Category:Submarine models"
+aliases:
+  - "Category:Submarine models"
+source: "https://starwars.fandom.com/wiki/Category:Submarine_models"
+revision: 14108392
+archived: 2026-12-22
+categories:
+  - "[[Category - Aquatic vehicle models]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Submarine models
+This category is for [[Submarine|submarines]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,22 @@
 ---
 title: "Category:Junk dealers"
+aliases:
+  - "Category:Junk dealers"
+source: "https://starwars.fandom.com/wiki/Category:Junk_dealers"
+revision: 13525998
+archived: 2026-12-22
+categories:
+  - "[[Category - Merchants]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category for [[Junk dealer - Legends|junk dealers]].
 
-# Junk dealers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Comerciantes_de_chatarra)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%90%E1%83%A0%E1%83%97%E1%83%98%E1%83%97_%E1%83%9B%E1%83%9D%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%94%E1%83%9C%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hurda_sat%C4%B1c%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

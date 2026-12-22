@@ -1,11 +1,18 @@
 ---
 title: "Category:Bothan organizations"
+aliases:
+  - "Category:Bothan organizations"
+source: "https://starwars.fandom.com/wiki/Category:Bothan_organizations"
+revision: 6167424
+archived: 2026-12-21
+categories:
+  - "[[Category - Bothan culture]]"
+  - "[[Category - Organizations by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bothan organizations
+This category is for organization associated with the [[Bothan - Legends|Bothan]] [[Species - Legends|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

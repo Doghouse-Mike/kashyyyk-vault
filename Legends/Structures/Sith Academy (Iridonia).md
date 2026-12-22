@@ -1,8 +1,8 @@
 ---
 title: "Sith Academy (Iridonia)"
 source: "https://starwars.fandom.com/wiki/Sith_Academy_(Iridonia)"
-revision: 14424124
-archived: 2026-12-03
+revision: 15886289
+archived: 2026-12-21
 categories:
   - "[[Category - Iridonia locations]]"
   - "[[Category - Legends articles]]"
@@ -20,9 +20,14 @@ tags:
 > | | |
 > |---|---|
 > | **General information** | |
-> | Location | [[Iridonia - Legends\|Iridonia]] |
+> | Location | [[Iridonia - Legends\|Iridonia]][^DBPOD-1] |
 > | **Chronological and political information** | |
-> | Affiliation | [[Brotherhood of Darkness - Legends\|Brotherhood of Darkness]] |
+> | Affiliation | [[Brotherhood of Darkness - Legends\|Brotherhood of Darkness]][^DBPOD-1] |
+
+> "*The academies on Dathomir and Iridonia are most similar to the one here. There apprentices study under Sith Masters. Those who succeed in their training become the adepts and acolytes who swell the ranks of our armies. They are the counterparts to the Jedi Knights who stand in the way of our ultimate conquest.*"
+>
+> ―Qordis
+>
 
 The **[[Sith academy]] of [[Iridonia - Legends|Iridonia]]** was established by the [[Brotherhood of Darkness - Legends|Brotherhood of Darkness]] near the end of the [[New Sith Wars]]. They used it to [[Sith training|train]] [[Sith acolyte - Legends|Sith Acolytes]]. Trainees here were apprenticed to [[Sith Master - Legends|Sith Masters]]. The skills learned here equipped adepts with abilities on par with [[Jedi Knight - Legends|Jedi Knights]]. These warriors made up the bulk of the Brotherhood's armies.
 
@@ -42,3 +47,5 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Academia_Sith_(Iridonia%29)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Iridonia_Sith_Academy)
 - [Türkçe](https://starwarsturkiye.com/wiki/Sith_Akademisi_(Iridonia%29)
+
+[^DBPOD-1]: *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]*

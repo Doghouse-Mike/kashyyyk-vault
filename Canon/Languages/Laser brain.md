@@ -3,8 +3,8 @@ title: "Laser brain"
 aliases:
   - "Laserbrain"
 source: "https://starwars.fandom.com/wiki/Laser_brain"
-revision: 15815760
-archived: 2026-12-02
+revision: 15887249
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Phrases]]"
@@ -25,9 +25,9 @@ tags:
 
 "**Laser brain**,"[^ESB-subs-2] also spelled as "**laserbrain**"[^Dark-Disciple-3] and "**laser-brain**,"[^The-Nest-4] was an insult used in [[The galaxy|the galaxy]] to describe someone as foolish.[^High-Republic-2023-7-5] Notable users of this term included [[Kozmo Sundrel IV]],[^The-Queen-s-Bloom-6] [[Lourna Dee]],[^High-Republic-2023-7-5] [[Asajj Ventress]],[^Dark-Disciple-3] [[Jek Tono Porkins|Jek Porkins]],[^Desert-Son-7] [[Princess]] [[Leia Skywalker Organa Solo|Leia]],[^ESB-1] [[Maize Raynshi]][^Force-Collector-8] and [[Looti Vario]].[^The-Dark-Lord-9]
 
-Princess Leia called [[Han Solo]] "laser brain" on at least three separate occasions[^ESB-1][^Han-Solo-5-10][^Annual-3-11] and used the term once for a group of [[Stormtrooper|Imperial stormtroopers]].[^Princess-Scoundrel-Farm-Boy-12] When Looti Vario endeavored to divert a contingent of stormtroopers while [[Gender|he]] and his companions attempted to flee from [[Janix]], he shouted, "Over here, you [[Moof-milker|moof-milking]] laser brains!"[^The-Dark-Lord-9]
+Princess Leia called [[Han Solo]] "laser brain" on at least three separate occasions[^ESB-1][^Han-Solo-5-10][^Annual-3-11] and used the term once for a group of [[Stormtrooper|Imperial stormtroopers]].[^Princess-Scoundrel-Farm-Boy-12] When Looti Vario endeavored to divert a contingent of stormtroopers while he and his companions attempted to flee from [[Janix]], he shouted, "Over here, you [[Moof-milker|moof-milking]] laser brains!"[^The-Dark-Lord-9]
 
-==Behind the scenes==
+## Behind the scenes
 
 The word "laser brain" first appeared in the [[1980]] film [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]. The word[^ESB-1] is similar to the real-world insult "birdbrain."[^Birdbrain-13]
 

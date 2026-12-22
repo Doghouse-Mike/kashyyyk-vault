@@ -3,8 +3,8 @@ title: "Tantive III"
 aliases:
   - "Sundered Heart"
 source: "https://starwars.fandom.com/wiki/Tantive_III"
-revision: 15820353
-archived: 2026-12-03
+revision: 15894336
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaanian starships]]"
   - "[[Category - CR70 corvettes]]"
@@ -63,7 +63,7 @@ tags:
 > ―Obi-Wan Kenobi and Bail Organa
 >
 
-The ***Tantive III*** (pronounced /[ˈtæntɪˌvi 'θri:](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/),[^CL-5] also known as the ***Sundered Heart***,[^HC-2-6] was the personal [[Diplomat|diplomatic]] [[Cruiser|cruiser]] of [[Senator]] [[Bail Prestor Organa|Bail Organa]] of [[Alderaan]][^Alderaan-cruiser-2] during the [[Clone Wars]]. Its [[Captain|captain]] was [[Raymus Antilles]]. Unlike other ships of its class, the *Tantive III* had a [[Hangar|hangar]] large enough to fit a [[Starfighter|starfighter]] the size of [[Grievous]]'s [[Soulless One|personal ship]] inside. It was used by the senator to rescue the Jedi [[Grand Master]] [[Yoda]] and [[Jedi Master]] [[Obi-Wan Kenobi]], survivors of [[Order 66]] after the [[Battle of Utapau|end]] of the Clone Wars.[^Episode-III-3]
+The ***Tantive III***,[^CL-5] also known as the ***Sundered Heart***,[^HC-2-6] was the personal [[Diplomat|diplomatic]] [[Cruiser|cruiser]] of [[Senator]] [[Bail Prestor Organa|Bail Organa]] of [[Alderaan]][^Alderaan-cruiser-2] during the [[Clone Wars]]. Its [[Captain|captain]] was [[Raymus Antilles]]. Unlike other ships of its class, the *Tantive III* had a [[Hangar|hangar]] large enough to fit a [[Starfighter|starfighter]] the size of [[Grievous]]'s [[Soulless One|personal ship]] inside. It was used by the senator to rescue the Jedi [[Grand Master]] [[Yoda]] and [[Jedi Master]] [[Obi-Wan Kenobi]], survivors of [[Order 66]] after the [[Battle of Utapau|end]] of the Clone Wars.[^Episode-III-3]
 
 ## Behind the scenes
 
@@ -82,10 +82,8 @@ The canon version was identified as *Tantive III* in the [[2016]] edition of the
 
 ## Sources
 
-
-   [Alderaan cruiser](https://web.archive.org/web/20131230141043/http://starwars.com/explore/encyclopedia/technology/alderaancruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/alderaancruiser) is defunct)
-
-   [Captain Antilles](https://web.archive.org/web/20140107173825/http://starwars.com/explore/encyclopedia/characters/captainantilles) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captainantilles) is defunct)
+- [Alderaan cruiser](https://web.archive.org/web/20131230141043/http://starwars.com/explore/encyclopedia/technology/alderaancruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/alderaancruiser) is defunct)
+- [Captain Antilles](https://web.archive.org/web/20140107173825/http://starwars.com/explore/encyclopedia/characters/captainantilles) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captainantilles) is defunct)
 - [[Star Wars Helmet Collection 1|*Star Wars Helmet Collection*: Darth Vader]] Databank A-Z: Ask Aak–Stass Allie (Picture only)
 - [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Databank A-Z: Alzoc III–Antilles (First identified as *Sundered Heart*)
 - [[Star Wars Helmet Collection 12|*Star Wars Helmet Collection*: Imperial Gunner]] Databank A-Z: Cosians–Dagobah
@@ -106,7 +104,7 @@ The canon version was identified as *Tantive III* in the [[2016]] edition of the
 ## Notes and references
 
 [^Complete-VD-Updated-1]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
-[^Alderaan-cruiser-2]:  [Alderaan cruiser](https://web.archive.org/web/20131230141043/http://starwars.com/explore/encyclopedia/technology/alderaancruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/alderaancruiser) is defunct)
+[^Alderaan-cruiser-2]: [Alderaan cruiser](https://web.archive.org/web/20131230141043/http://starwars.com/explore/encyclopedia/technology/alderaancruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/alderaancruiser) is defunct)
 [^Episode-III-3]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Weapons-Uniforms-4]: [[Star Wars Helmet Collection 23|*Star Wars Helmet Collection*: Rebel Commando]] Weapons & Uniforms: Princess Leia Organa
 [^CL-5]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]

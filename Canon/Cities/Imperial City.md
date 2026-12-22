@@ -5,8 +5,8 @@ aliases:
   - "Imperial city"
   - "Republic City (Coruscant)"
 source: "https://starwars.fandom.com/wiki/Imperial_City"
-revision: 15808489
-archived: 2026-12-02
+revision: 15899940
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Capital cities]]"
@@ -109,6 +109,9 @@ Underneath Galactic City were the thousands of lower levels of Coruscant collect
    "[[Director Vader]]" — [[LEGO Star Wars 68|*LEGO Star Wars* 68]]
 - *[[LEGO Star Wars Terrifying Tales]]* (In flashback(s))
 - *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Best Empire Day Ever!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 

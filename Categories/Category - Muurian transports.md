@@ -1,11 +1,18 @@
 ---
 title: "Category:Muurian transports"
+aliases:
+  - "Category:Muurian transports"
+source: "https://starwars.fandom.com/wiki/Category:Muurian_transports"
+revision: 14090252
+archived: 2026-12-22
+categories:
+  - "[[Category - Light freighters]]"
+  - "[[Category - Muurian Interstellar products]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Muurian transports
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

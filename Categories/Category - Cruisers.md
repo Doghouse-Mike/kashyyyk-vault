@@ -1,15 +1,26 @@
 ---
 title: "Category:Cruisers"
+aliases:
+  - "Category:Cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Cruisers"
+revision: 14095355
+archived: 2026-12-21
+categories:
+  - "[[Category - Capital ships]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Cruiser - Legends|cruisers]].
 
-# Cruisers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Cruceros)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%A0%E1%83%94%E1%83%98%E1%83%A1%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kruvaz%C3%B6rler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (121)
+## Pages in this category (167)
 
 - [[Adamantine]]
 - [[Aralanni]]
@@ -26,6 +37,52 @@ tags:
 - [[Caelus]]
 - [[Caravan (starship)]]
 - [[Castellan]]
+- [[Category - Acclamator-class assault ships|Category:Acclamator-class assault ships]]
+- [[Category - Aramadia-class thrustships|Category:Aramadia-class thrustships]]
+- [[Category - Assault cruisers|Category:Assault cruisers]]
+- [[Category - Belarus-class medium cruisers|Category:Belarus-class medium cruisers]]
+- [[Category - Beta Cruisers|Category:Beta Cruisers]]
+- [[Category - Branch-class vehicles|Category:Branch-class vehicles]]
+- [[Category - Broadside-class cruisers|Category:Broadside-class cruisers]]
+- [[Category - Bulk cruisers|Category:Bulk cruisers]]
+- [[Category - Cantwell-class Arrestor Cruisers|Category:Cantwell-class Arrestor Cruisers]]
+- [[Category - Captor-class heavy munitions cruisers|Category:Captor-class heavy munitions cruisers]]
+- [[Category - CC-7700 - E interdiction cruisers|Category:CC-7700/E interdiction cruisers]]
+- [[Category - Defender-class cruisers|Category:Defender-class cruisers]]
+- [[Category - Discril-class attack cruisers|Category:Discril-class attack cruisers]]
+- [[Category - Hammerhead-class cruisers|Category:Hammerhead-class cruisers]]
+- [[Category - Hapan Battle Dragons|Category:Hapan Battle Dragons]]
+- [[Category - HC-A1A Medium Cruisers|Category:HC-A1A Medium Cruisers]]
+- [[Category - Heavy cruisers|Category:Heavy cruisers]]
+- [[Category - Inexpugnable-class ships|Category:Inexpugnable-class ships]]
+- [[Category - Interdictor-class cruisers|Category:Interdictor-class cruisers]]
+- [[Category - Jedi training cruisers|Category:Jedi training cruisers]]
+- [[Category - Keldabe-class cruisers|Category:Keldabe-class cruisers]]
+- [[Category - Kilji picket cruisers|Category:Kilji picket cruisers]]
+- [[Category - Kilji war cruisers|Category:Kilji war cruisers]]
+- [[Category - Light cruisers|Category:Light cruisers]]
+- [[Category - Longbeam cruisers|Category:Longbeam cruisers]]
+- [[Category - Lwhekk-class manufacturing ships|Category:Lwhekk-class manufacturing ships]]
+- [[Category - Marauder-class missile cruisers|Category:Marauder-class missile cruisers]]
+- [[Category - Mataloks|Category:Mataloks]]
+- [[Category - Mere cruisers|Category:Mere cruisers]]
+- [[Category - Modular Taskforce Cruisers|Category:Modular Taskforce Cruisers]]
+- [[Category - Mon Calamari cruisers|Category:Mon Calamari cruisers]]
+- [[Category - MPO-1400 Purgill-class star cruisers|Category:MPO-1400 Purgill-class star cruisers]]
+- [[Category - Munifex-class light cruisers|Category:Munifex-class light cruisers]]
+- [[Category - Pacifier-class sector patrol cruisers|Category:Pacifier-class sector patrol cruisers]]
+- [[Category - Padawan Academic Cruisers|Category:Padawan Academic Cruisers]]
+- [[Category - Qektoth attack cruisers|Category:Qektoth attack cruisers]]
+- [[Category - Quarantine Enforcement Cruisers|Category:Quarantine Enforcement Cruisers]]
+- [[Category - Quasar Fire-class cruiser-carriers|Category:Quasar Fire-class cruiser-carriers]]
+- [[Category - Reclamation cruisers|Category:Reclamation cruisers]]
+- [[Category - Republic-class cruisers|Category:Republic-class cruisers]]
+- [[Category - Sandonian 4XA Prensile Cruisers|Category:Sandonian 4XA Prensile Cruisers]]
+- [[Category - Spider Cruisers|Category:Spider Cruisers]]
+- [[Category - Stormcruisers|Category:Stormcruisers]]
+- [[Category - Strike-class medium cruisers|Category:Strike-class medium cruisers]]
+- [[Category - Tartan-class patrol cruisers|Category:Tartan-class patrol cruisers]]
+- [[Category - Trenchant-class cruisers|Category:Trenchant-class cruisers]]
 - [[Commenor (starship)]]
 - [[Corbantis]]
 - [[Coruscani Flame]]

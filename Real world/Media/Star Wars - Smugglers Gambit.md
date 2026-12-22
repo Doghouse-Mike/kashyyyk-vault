@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Smugglers Gambit"
   - "Smugglers Gambit"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Smugglers_Gambit"
-revision: 15822649
-archived: 2026-12-03
+revision: 15905334
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -68,13 +68,13 @@ The recruit infiltrates the *Retaliation* hoping to eliminate Kalt and destroy h
 
 - *Star Wars: Smugglers Gambit* is considered [[Canon|canon]] due to its narrative ties with the *[[Millennium Falcon - Smugglers Run (2)|Millennium Falcon: Smugglers Run]]* attraction and the themed land [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]][^Epic-Announcement-5] as supported by [Wookieepedia's own policy](https://starwars.fandom.com/wiki/Wookieepedia:Canon_policy#What_about...?).
 - The change that was made to the behavior of the [[Scatter gun|scatter gun]] into a [[Blaster|blaster]] weapon—[ACP Scatter Blaster](https://fortnite.fandom.com/wiki/ACP_Scatter_Blaster)—is not considered canonical as it is an asset reuse from *[[Fortnite]]*'s asset library.[^SR-6] The change itself was made prior to accommodate the gameplay of another gamemode *[[Fortnite Battle Royale]]*,[^FNBR-1-7] which was clarified by [[Leland Chee]],[^FNBR-2-8] a senior *[[Star Wars]]* lore advisor.[^Leland-Chee-9]
-- The "Rift Encounter" limited time events are considered non-canonical from the rest of the game—which was confirmed by environment [artist](https://en.wikipedia.org/wiki/Artist) Jobye-Kyle Karmaker to be the intention[^Jobyek-Rift-10]—due to their anachronistic or canon-contradictory nature.[^SR-6]
+- The "Rift Encounter" limited time events are considered non-canonical from the rest of the game—which environment [artist](https://en.wikipedia.org/wiki/Artist) Jobye-Kyle Karmaker confirmed to be the intent[^Jobyek-Rift-10]—due to their anachronistic or canon-contradictory nature.[^SR-6]
   - "Rift Encounter: [[Anakin Skywalker|Shogun Vader]]" introduced Shogun Vader and his [[Stormtrooper|Storm Samurai]][^SR-6]—based on the [Darth Vader Samurai](https://fortnite.fandom.com/wiki/Darth_Vader_Samurai)[^Vader-Samurai-11] and [Stormtrooper Samurai](https://fortnite.fandom.com/wiki/Stormtrooper_Samurai) *Fortnite* outfits[^Stormtrooper-Samurai-12]—as special enemies accessible through a rift portal randomly located in the [[Wilds]].[^SR-6]
   - "Rift Encounter: [[Ben Solo|Kylo Ren]]" introduced Kylo Ren and the [[First Order stormtrooper|First Order stormtroopers]] as special enemies accessible through a rift portal randomly located in the Wilds.[^SR-6]
 
 ## Media
 
-### Cover gallery
+### Banner gallery
 
 ![Original launch|185](https://static.wikia.nocookie.net/starwars/images/d/d3/SmugglersGambit-Cover.jpg/revision/latest/scale-to-width-down/800)
 
@@ -174,10 +174,10 @@ Miscellanea
 [^SR-6]: ***Star Wars: Smugglers Gambit*** in *[[Fortnite]]*
 [^FNBR-1-7]: [Strap in Starfighter, Star Wars is Taking Over in Fortnite: GALACTIC BATTLE!](https://www.fortnite.com/news/strap-in-starfighter-star-wars-is-taking-over-in-fortnite-galactic-battle) on *[[Fortnite]]*'s [official website](https://www.fortnite.com) ([backup link](https://web.archive.org/web/20250501145525/https://www.fortnite.com/news/strap-in-starfighter-star-wars-is-taking-over-in-fortnite-galactic-battle))
 [^FNBR-2-8]: Leland Chee (@.holocronkeeper) in [[Wookieepedia]]'s Discord server ([[May 6]], [[2025]]): "In the Holocron, I'm treating it as a gameplay purposes thing. If they fired physical projectiles, then ammo would be limited. But for the Fortnite event, all the weapons have to have unlimited ammo, and thus would need to be energy-based." ([message link](https://discord.com/channels/397848917036761090/492457166771322881/1369400126740762714)) (screenshot) (In response to: "Hey, @HolocronKeeper. With the new Star Wars season in Fortnite, we were introduced to the ACP Scatter Blaster. Naming wise, it's very similar to the Accelerated Charged Particle (ACP) Array Gun and them both being scatterblasters too. However, the design matches the scatter gun, which is a slugthrower from what we know. I was wondering if you might have any insights regarding the intention with that weapon in particular.")
-[^Leland-Chee-9]: Keeper of the Holocron ([@holocronkeeper.bsky.social](https://bsky.app/profile/holocronkeeper.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([backup link](https://ghostarchive.org/archive/7r2h9)) (screenshot)
+[^Leland-Chee-9]: Keeper of the Holocron ([@holocronkeeper.bsky.social](https://bsky.app/profile/holocronkeeper.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([backup link](https://ghostarchive.org/archive/7r2h9)) (screenshot)
 [^Jobyek-Rift-10]: [Star Wars: Smugglers Gambit - Rift Encounter Boss Arena](https://jobyek.com/projects/q0JEle) on Jobye-Kyle Karmaker's [official website](https://jobyek.com) ([backup link](https://web.archive.org/web/20261101100212/https://jobyek.com/projects/q0JEle))
-[^Vader-Samurai-11]: *[[Fortnite]]* — [Darth Vader Samurai](https://fortnite.fandom.com/wiki/Darth_Vader_Samurai)
-[^Stormtrooper-Samurai-12]: *[[Fortnite]]* — [Stormtrooper Samurai](https://fortnite.fandom.com/wiki/Stormtrooper_Samurai)
+[^Vader-Samurai-11]: *[[Fortnite]]* [cosmetic items](https://fortnite.fandom.com/wiki/Cosmetic_Items) — [Darth Vader Samurai](https://fortnite.fandom.com/wiki/Darth_Vader_Samurai)
+[^Stormtrooper-Samurai-12]: *[[Fortnite]]* [cosmetic items](https://fortnite.fandom.com/wiki/Cosmetic_Items) — [Stormtrooper Samurai](https://fortnite.fandom.com/wiki/Stormtrooper_Samurai)
 
 ## External links
 

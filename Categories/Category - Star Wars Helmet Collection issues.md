@@ -1,11 +1,25 @@
 ---
 title: "Category:Star Wars Helmet Collection issues"
+aliases:
+  - "Category:Star Wars Helmet Collection issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Helmet_Collection_issues"
+revision: 14291454
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon reference magazine issues]]"
+  - "[[Category - De Agostini products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for issues of *[[Star Wars Helmet Collection]]*.
 
-# Star Wars Helmet Collection issues
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Star_Wars_Helmet_Collection)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Star_Wars_:_Casques_de_Collection)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Helmet_Collection_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Star_Wars:_Capacetes_de_Cole%C3%A7%C3%A3o)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars_Helmet_Collection)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

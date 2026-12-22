@@ -9,8 +9,8 @@ aliases:
   - "Latin alphabet"
   - "Roman alphabet"
 source: "https://starwars.fandom.com/wiki/High_Galactic/Legends"
-revision: 15877180
-archived: 2026-12-02
+revision: 15905370
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Scripts of Galactic Basic Standard]]"
@@ -49,7 +49,7 @@ The logo of the [[Corporate Sector Authority - Legends|Corporate Sector Authorit
 > ―[[Weequay - Legends|Weequay]] bodyguard, speaking to his [[Quay (totem)|Quay]]
 >
 
-The alphabet originated as part of the [[High Galactic (language)|High Galactic language]], which was spoken by the colonists of [[Alsakan - Legends|Alsakan]], and originated during the [[Tionese War]] between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Tion Cluster - Legends|Tion Cluster]]. As the [[Tionese (group)|Tionese]] came in contact with the Alsakanese, the latter borrowed characters from the [[Old Tionese|Tionese script]] and introduced others of their own invention; the resulting system had no ties to the [[Aurebesh - Legends|Aurebesh]] or related scripts. In the centuries leading up to [[17,000 BBY]] and the first [[Alsakan Conflicts - Legends|Alsakan Conflicts]], the Alsakanese promoted their language and alphabet ofr political reasons. The High Galactic language and its script were favored mainly by the elite; although the High Galactic language was not as ubiquitous, its script was slighly more successful, and was used both for High Galactic and the [[Old Galactic Standard]] languages.[^WW-2]
+The alphabet originated as part of the [[High Galactic (language)|High Galactic language]], which was spoken by the colonists of [[Alsakan - Legends|Alsakan]], and originated during the [[Tionese War]] between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Tion Cluster - Legends|Tion Cluster]]. As the [[Tionese (group)|Tionese]] came in contact with the Alsakanese, the latter borrowed characters from the [[Old Tionese|Tionese script]] and introduced others of their own invention; the resulting system had no ties to the [[Aurebesh - Legends|Aurebesh]] or related scripts. In the centuries leading up to [[17,000 BBY]] and the first [[Alsakan Conflicts - Legends|Alsakan Conflicts]], the Alsakanese promoted their language and alphabet for political reasons. The High Galactic language and its script were favored mainly by the elite; although the High Galactic language was not as ubiquitous, its script was slightly more successful, and was used both for High Galactic and the [[Old Galactic Standard]] languages.[^WW-2]
 
 Millennia later, the alphabet continued to see fairly widespread use. By circa [[22 BBY - Legends|22 BBY]], [[Republic Census]] figures showed that the High Galactic alphabet was used by nearly one third of [[Galactic Basic Standard - Legends|Galactic Basic]] speakers when writing, and by over half of upper-class Basic speakers. As a result, Aurebesh and the High Galactic alphabet were often presented side by side. Nearly all Basic advertising was presented in the High Galactic alphabet, as were corporate logos that incorporated written language, such as those of [[Industrial Automaton - Legends|Industrial Automaton]], the [[Corellian Engineering Corporation - Legends|Corellian Engineering Corporation]], and [[Sienar Fleet Systems - Legends|Sienar Fleet Systems]].[^WW-2]
 

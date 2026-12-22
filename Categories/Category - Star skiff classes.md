@@ -1,11 +1,15 @@
 ---
 title: "Category:Star skiff classes"
+aliases:
+  - "Category:Star skiff classes"
+source: "https://starwars.fandom.com/wiki/Category:Star_skiff_classes"
+revision: 14103450
+archived: 2026-12-22
+categories:
+  - "[[Category - Yacht classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star skiff classes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

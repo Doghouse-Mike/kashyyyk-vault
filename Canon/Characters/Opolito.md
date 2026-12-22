@@ -1,8 +1,8 @@
 ---
 title: "Opolito"
 source: "https://starwars.fandom.com/wiki/Opolito"
-revision: 15817266
-archived: 2026-12-02
+revision: 15895061
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Engineers]]"
@@ -88,9 +88,11 @@ Opolito [[Clothing|wore]] a blue sweater with a black overall over it which had 
 
 Frank Ippolito in costume as Opolito with Shawna Trpcic (right), the designer of the character's clothing
 
-Opolito appeared in "[[Chapter 11 - The Heiress|Chapter 11: The Heiress]]" of [[Jon Favreau]]'s [[2019]] [[Disney+]] television series *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*, directed by [[Bryce Dallas Howard]][^Chapter-11-1] and released on [[November 13]], [[2020]].[^D23-7] Credited as "dock worker" in the subtitles,[^Chapter-11-1] he was played by the costume's craftsman [[Frank Ippolito]],[^Making-6] with [[Janina Gavankar]], who played [[Iden Versio]] in *[[Star Wars Battlefront II]]*, serving as one of two puppeteers.[^IGN-8] The character made a brief cameo appearance in a market on the planet [[Tao]] in the *[[Star Wars - Visions|Star Wars: Visions]]* short film "[[Lop & Ochō]]".[^Visions-9] While the English version of *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]* left the character unnamed,[^MandoVG-2] the French version identifies him as Opolito, presumably after Ippolito.[^MandoVG-fr-3]
+Opolito appeared in the episode "[[Chapter 11 - The Heiress|Chapter 11: The Heiress]]" of the [[The Mandalorian Season Two|second season]] of the live-action television series *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*, directed by [[Bryce Dallas Howard]][^Chapter-11-1] and released on [[November 13]], [[2020]].[^D23-7] Left uncredited and identified as "dock worker" in the subtitles,[^Chapter-11-1] he was played by the costume craftsman [[Frank Ippolito]],[^Making-6] who also created the headpiece.[^IGN-8] The Mon Calamari's clothing was designed by costume designer [[Shawna Trpcic]] and made from authentic wools which had been dyed, stained, and aged to look vintage.[^Making-6] The costume took two puppeteers to animate it and as the team still needed a second puppeteer to control the nostrils, Ippolito called his old friend and frequent collaborator [[Janina Gavankar]] to ask her for the task and she enthusiastically agreed. Gavankar had previously portrayed the protagonist character [[Iden Versio]] in the campaign of the [[2017]] video game *[[Star Wars Battlefront II]]* and her arrival was noticed by many people on set, including executive producer [[Dave Filoni]], who recognized her and was surprised. Gavankar revealed to him she was there as a puppeteer and he replied with "one of those 'of course you are,' kind of things".[^IGN-8]
 
-Ippolito created Opolito's headpiece and, because it took two puppeteers to animate it, he asked Gavankar to handle the nostrils when a second one was required.[^IGN-8] The Mon Calamari's clothing was designed by costume designer [[Shawna Trpcic]] and made from authentic wools which had been dyed, stained, and aged to look vintage.[^Making-6] Following the release of "Chapter 11: The Heiress," Opolito received attention on [Twitter](https://en.wikipedia.org/wiki/Twitter) for his sweater.[^Mashable-10]
+Gavankar revealed her role following the release of the episode in a phone call with news site *[IGN](https://en.wikipedia.org/wiki/IGN)*.[^IGN-8] The Mon Calamari furthermore also received fan attention on [Twitter](https://en.wikipedia.org/wiki/Twitter) for his sweater.[^Mashable-9] The character was first named in the [[2026]] reference book *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*.[^MandoVG-fr-3] While the book's original [English](https://en.wikipedia.org/wiki/English_language) version left the Mon Calamari unnamed,[^MandoVG-2] the [French](https://en.wikipedia.org/wiki/French_language) version identified him as Opolito, presumably named after Ippolito.[^MandoVG-fr-3]
+
+Opolito also made a brief cameo appearance in a market on the planet [[Tao]] in the non-canon *[[Star Wars - Visions|Star Wars: Visions]]* animated short film "[[Lop & Ochō]]" in [[2021]].[^Visions-10]
 
 ## Appearances
 
@@ -128,8 +130,8 @@ Ippolito created Opolito's headpiece and, because it took two puppeteers to anim
 [^Making-6]: ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Disney Gallery - The Mandalorian|Disney Gallery: The Mandalorian]]* — "[[Disney Gallery - The Mandalorian - Making of Season Two|Making of Season Two]]"
 [^D23-7]: [Everything New You Can Stream on Disney+ in November 2020](https://d23.com/everything-new-you-can-stream-on-disney-in-november-2020) on [D23.com](https://d23.com) ([backup link](https://web.archive.org/web/20201016195748/https://d23.com/everything-new-you-can-stream-on-disney-in-november-2020))
 [^IGN-8]: [Star Wars: Battlefront 2's Janina Gavankar Reveals Secret Cameo in The Mandalorian](https://www.ign.com/articles/mandalorian-janina-gavankar-battlefront-2-cameo?sf132475121=1) by Kim, Matt T.M. on [*IGN*](https://en.wikipedia.org/wiki/IGN) ([[November 14]], [[2020]]): "Where's Janina?" ([backup link](https://web.archive.org/web/20201130010744/https://www.ign.com/articles/mandalorian-janina-gavankar-battlefront-2-cameo?sf132475121=1))
-[^Visions-9]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[Lop & Ochō]]"
-[^Mashable-10]: ['The Mandalorian' births a new internet STAR: Mon Cal in a sweater](https://mashable.com/article/the-mandalorian-mon-calamari-sweater/?europe=true) by Gallucci, Nicole on [*Mashable*](https://en.wikipedia.org/wiki/Mashable) ([[November 15]], [[2020]]): "Beloved internet stars Baby Yoda and Chris Evans now have some serious competition: A Mon Calamari in a sweater." ([backup link](https://web.archive.org/web/20201116081725/https://mashable.com/article/the-mandalorian-mon-calamari-sweater/?europe=true))
+[^Mashable-9]: ['The Mandalorian' births a new internet STAR: Mon Cal in a sweater](https://mashable.com/article/the-mandalorian-mon-calamari-sweater/?europe=true) by Gallucci, Nicole on [*Mashable*](https://en.wikipedia.org/wiki/Mashable) ([[November 15]], [[2020]]): "Beloved internet stars Baby Yoda and Chris Evans now have some serious competition: A Mon Calamari in a sweater." ([backup link](https://web.archive.org/web/20201116081725/https://mashable.com/article/the-mandalorian-mon-calamari-sweater/?europe=true))
+[^Visions-10]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[Lop & Ochō]]"
 
 In other languages
 

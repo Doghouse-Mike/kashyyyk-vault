@@ -4,8 +4,8 @@ aliases:
   - "Clone Captain - Phase 1"
   - "Clone captain"
 source: "https://starwars.fandom.com/wiki/Clone_Captain"
-revision: 15811044
-archived: 2026-12-02
+revision: 15906284
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire ranks]]"
@@ -74,6 +74,9 @@ The rank of Clone Captain continued to exist in the [[Imperial Military]] during
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[The Carbonite Collection]]" — [[LEGO Star Wars 137|*LEGO Star Wars* 137]]
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Crab Invaders!]]" — [[LEGO Star Wars 144|*LEGO Star Wars* 144]]
 
 ## Sources
 
@@ -109,4 +112,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Klon_Y%C3%BCzba%C5%9F%C4%B1)
 
 - Related categories:
-- Clone trooper captains
+- [[Category - Clone trooper captains|Clone trooper captains]]

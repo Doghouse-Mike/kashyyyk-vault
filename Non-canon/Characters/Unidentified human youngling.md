@@ -1,8 +1,8 @@
 ---
 title: "Unidentified human youngling"
 source: "https://starwars.fandom.com/wiki/Unidentified_human_youngling"
-revision: 14932834
-archived: 2026-12-03
+revision: 15906501
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"

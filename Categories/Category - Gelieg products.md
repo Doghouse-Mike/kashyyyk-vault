@@ -1,11 +1,16 @@
 ---
 title: "Category:Gelieg products"
+aliases:
+  - "Category:Gelieg products"
+source: "https://starwars.fandom.com/wiki/Category:Gelieg_products"
+revision: 6816091
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gelieg products
+For all products manufactured by [[Gelieg - Legends|Gelieg]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

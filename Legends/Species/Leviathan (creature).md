@@ -5,8 +5,8 @@ aliases:
   - "Leviathans"
   - "Leviathans of Corbos"
 source: "https://starwars.fandom.com/wiki/Leviathan_(creature)"
-revision: 15803055
-archived: 2026-12-02
+revision: 15892136
+archived: 2026-12-21
 categories:
   - "[[Category - Biological superweapons]]"
   - "[[Category - Carnivorous creatures]]"
@@ -183,6 +183,7 @@ Leviathans also made a cameo flashback appearance in [[John Ostrander]] and [[Om
 
    "[[The Horse's Mouth|Straight from the Horse's Mouth]]" — [[Star Wars Insider 35|*Star Wars Insider* 35]] (First mentioned)
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[The New Essential Chronology]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[The Complete Star Wars Encyclopedia]]*

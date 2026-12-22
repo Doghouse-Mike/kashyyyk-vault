@@ -1,8 +1,8 @@
 ---
 title: "Nevarro reptavian"
 source: "https://starwars.fandom.com/wiki/Nevarro_reptavian"
-revision: 15793193
-archived: 2026-12-02
+revision: 15905554
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Nevarro]]"
@@ -39,9 +39,19 @@ tags:
 > | Habitat | [[Atmosphere\|Skies]][^SWECG-3] |
 > | Diet | [[Diet\|Carnivorous]][^Chapter-7-5] |
 
+> "*Mando says the reptavians on Nevarro are particularly dangerous, swooping in late at night and preying on innocent creatures and unfortunate folks.*"
+>
+> ―Hugo Durant
+>
+
 **Nevarro reptavians** were a [[Species|species]] of [[Limb|winged]], [[Diet|predatory]] [[Reptavian|reptavians]] [[Homeworld|native]] to the [[Planet|planet]] [[Nevarro]]. Venomous creatures, they hunted at night; at one point, several of them ambushed a group of [[Bounty hunter|bounty hunters]] and [[Mercenary|mercenaries]] seated around a campfire, taking one of their [[Unidentified Trandoshan bounty hunter|hunters]], two [[Blurrg|blurrgs]] and injuring [[Greef Karga]] in the process.
 
 ## Biology and appearance
+
+> "*I've been told that their talons are extremely delicious… and also highly venomous*"
+>
+> ―Hugo Durant, on the Nevarro reptavians
+>
 
 ![One of the creatures lifting a blurrg.|235](https://static.wikia.nocookie.net/starwars/images/e/ee/Unidentified_creature_Nevarro_Blurrg.png/revision/latest/scale-to-width-down/800)
 
@@ -58,11 +68,13 @@ With a [[Limb|wingspan]] averaging 11.44 [[Meter|meters]], reptavians' skin was 
 
 One of the creatures attacks a camp of mercenaries and bounty hunters.
 
-In [[9 ABY]],[^Date-6] several reptavians ambushed a camp of [[Bounty hunter|bounty hunters]] and [[Mercenary|mercenaries]], capturing two of their three [[Blurrg|blurrgs]] (one of which was struck by the bounty hunters' friendly fire) and one of the hunters, a [[Unidentified Trandoshan bounty hunter|Trandoshan]]. Only when one of the creatures was mortally wounded by the use of a [[Medpac|flamethrower]] were the others driven off. While [[Medpac|medpacs]] were ineffective to counter the venom, an infant known as [[Din Grogu|Grogu]] used [[The Force|the Force]] to [[Force healing|heal]] Greef's wound, much to his shock and amazement, saving his life.[^Chapter-7-5]
+In [[9 ABY]],[^Date-7] several reptavians ambushed a camp of [[Bounty hunter|bounty hunters]] and [[Mercenary|mercenaries]], capturing two of their three [[Blurrg|blurrgs]] (one of which was struck by the bounty hunters' friendly fire) and one of the hunters, a [[Unidentified Trandoshan bounty hunter|Trandoshan]]. Only when one of the creatures was mortally wounded by the use of a [[Medpac|flamethrower]] were the others driven off. While [[Medpac|medpacs]] were ineffective to counter the venom, an infant known as [[Din Grogu|Grogu]] used [[The Force|the Force]] to [[Force healing|heal]] Greef's wound, much to his shock and amazement, saving his life.[^Chapter-7-5]
+
+The [[Fry cook|fry cook]] [[Hugo Durant]] learned through conversation that the talons of Nevarro reptavians were apparently delicious, yet also highly venomous. In conversation with Djarin, Durant also learned about their hunting habits. Durant mentioned the Nevarro reptavian in his cookbook.[^Cookbook-6]
 
 ## Behind the scenes
 
-The reptavians first appeared in "[[Chapter 7 - The Reckoning|Chapter 7: The Reckoning]]," an episode of the [[The Mandalorian Season One|first season]] of [[Jon Favreau]]'s television series *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*. The episode was directed by [[Deborah Chow]] and aired on [[Disney+]][^Chapter-7-5] on [[December 18]], [[2019]].[^Airdate-7] The creature's design was based on [[Ralph McQuarrie]]'s original designs for dragonsnake creatures in [[Star Wars - Episode V The Empire Strikes Back|*Star Wars:* Episode V *The Empire Strikes Back*]]. Artist [[Christian Alzmann]] used the wings of flying [dinosaurs](https://en.wikipedia.org/wiki/Dinosaur) (like [pteranodons](https://en.wikipedia.org/wiki/Pteranodon)) as inspiration for the wings of the reptavians.[^EP-guide-8]
+The reptavians first appeared in "[[Chapter 7 - The Reckoning|Chapter 7: The Reckoning]]," an episode of the [[The Mandalorian Season One|first season]] of [[Jon Favreau]]'s television series *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*. The episode was directed by [[Deborah Chow]] and aired on [[Disney+]][^Chapter-7-5] on [[December 18]], [[2019]].[^Airdate-8] The creature's design was based on [[Ralph McQuarrie]]'s original designs for dragonsnake creatures in [[Star Wars - Episode V The Empire Strikes Back|*Star Wars:* Episode V *The Empire Strikes Back*]]. Artist [[Christian Alzmann]] used the wings of flying [dinosaurs](https://en.wikipedia.org/wiki/Dinosaur) (like [pteranodons](https://en.wikipedia.org/wiki/Pteranodon)) as inspiration for the wings of the reptavians.[^EP-guide-9]
 
 ## Appearances
 
@@ -85,6 +97,7 @@ The reptavians first appeared in "[[Chapter 7 - The Reckoning|Chapter 7: The Rec
 - "[[Mustafar and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - *[[Star Wars Bestiary, Vol. 1 - Creatures of the Galaxy|Star Wars Bestiary, Vol. 1: Creatures of the Galaxy]]*
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
 - [Nevarro reptavian](https://www.starwars.com/databank/nevarro-reptavian) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201125164247/https://www.starwars.com/databank/nevarro-reptavian)) (First identified as Nevarro reptavian)
 
 ## Notes and references
@@ -94,9 +107,10 @@ The reptavians first appeared in "[[Chapter 7 - The Reckoning|Chapter 7: The Rec
 [^SWECG-3]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^Mando-Handbook-4]: *[[Star Wars - The Mandalorian Handbook|Star Wars: The Mandalorian Handbook]]*
 [^Chapter-7-5]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 7 - The Reckoning|Chapter 7: The Reckoning]]"
-[^Date-6]: The events of "[[Chapter 7 - The Reckoning|Chapter 7: The Reckoning]]" took place in [[9 ABY]] per the reasoning here.
-[^Airdate-7]: [The Mandalorian Media Kit](https://lumiere-a.akamaihd.net/v1/documents/the_mandalorian_project_one-sheet_10_ec1e005f.pdf) ([PDF](https://en.wikipedia.org/wiki/PDF) [\[1\]](https://lumiere-a.akamaihd.net/v1/documents/the_mandalorian_project_one-sheet_10_ec1e005f.pdf#page=1)) on [Walt Disney Direct-to-Consumer & International](https://en.wikipedia.org/wiki/Walt_Disney_Direct-to-Consumer_%26_International) ([[September 24]], [[2019]]) ([backup link](https://web.archive.org/web/20210623202717/https://lumiere-a.akamaihd.net/v1/documents/the_mandalorian_project_one-sheet_10_ec1e005f.pdf))
-[^EP-guide-8]: ["The Reckoning" Episode Guide | The Mandalorian](https://www.starwars.com/series/the-mandalorian/chapter-7-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20201030104527/https://www.starwars.com/series/the-mandalorian/chapter-7-guide))
+[^Cookbook-6]: *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
+[^Date-7]: The events of "[[Chapter 7 - The Reckoning|Chapter 7: The Reckoning]]" took place in [[9 ABY]] per the reasoning here.
+[^Airdate-8]: [The Mandalorian Media Kit](https://lumiere-a.akamaihd.net/v1/documents/the_mandalorian_project_one-sheet_10_ec1e005f.pdf) ([PDF](https://en.wikipedia.org/wiki/PDF) [\[1\]](https://lumiere-a.akamaihd.net/v1/documents/the_mandalorian_project_one-sheet_10_ec1e005f.pdf#page=1)) on [Walt Disney Direct-to-Consumer & International](https://en.wikipedia.org/wiki/Walt_Disney_Direct-to-Consumer_%26_International) ([[September 24]], [[2019]]) ([backup link](https://web.archive.org/web/20210623202717/https://lumiere-a.akamaihd.net/v1/documents/the_mandalorian_project_one-sheet_10_ec1e005f.pdf))
+[^EP-guide-9]: ["The Reckoning" Episode Guide | The Mandalorian](https://www.starwars.com/series/the-mandalorian/chapter-7-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20201030104527/https://www.starwars.com/series/the-mandalorian/chapter-7-guide))
 
 In other languages
 

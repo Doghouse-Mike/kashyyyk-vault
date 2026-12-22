@@ -4,8 +4,8 @@ aliases:
   - "Revan's Sith Empire"
   - "Sith Empire (Jedi Civil War)"
 source: "https://starwars.fandom.com/wiki/Darth_Revan's_Sith_Empire"
-revision: 15764243
-archived: 2026-12-02
+revision: 15894070
+archived: 2026-12-21
 categories:
   - "[[Category - Empires]]"
   - "[[Category - Legends articles]]"
@@ -197,7 +197,7 @@ If the player of *[[Star Wars - Knights of the Old Republic II - The Sith Lords|
 - [[Iridonian Darkness]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100515061832/http://www.wizards.com/default.asp?x=starwars/article/iridonian)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/iridonian) is defunct)
 - *[[Knights of the Old Republic - Opportunities|Knights of the Old Republic: Opportunities]]* (Mentioned only)
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
-- *[[Star Wars - Knights of the Old Republic – Remake|Star Wars: Knights of the Old Republic – Remake]]* (Indirect mention only)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]* (Indirect mention only)
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 - *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]* (and [[Darth Bane - Path of Destruction (audiobook)|audiobook]]) (Mentioned only)
@@ -265,4 +265,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Darth_Revan%27%C4%B1n_Sith_%C4%B0mparatorlu%C4%9Fu)
 
 - Related categories:
-- Darth Revan's Sith Empire
+- [[Category - Darth Revan's Sith Empire|Darth Revan's Sith Empire]]

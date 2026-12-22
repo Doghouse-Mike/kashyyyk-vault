@@ -1,11 +1,16 @@
 ---
 title: "Category:Rark products"
+aliases:
+  - "Category:Rark products"
+source: "https://starwars.fandom.com/wiki/Category:Rark_products"
+revision: 7363037
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rark products
+Products produced by [[Rark (company)|Rark]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

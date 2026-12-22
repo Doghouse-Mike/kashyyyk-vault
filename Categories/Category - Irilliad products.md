@@ -1,11 +1,16 @@
 ---
 title: "Category:Irilliad products"
+aliases:
+  - "Category:Irilliad products"
+source: "https://starwars.fandom.com/wiki/Category:Irilliad_products"
+revision: 8730184
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Irilliad products
+This category is for products from [[Irilliad]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

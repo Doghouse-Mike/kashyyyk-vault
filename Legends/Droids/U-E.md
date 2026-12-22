@@ -1,8 +1,8 @@
 ---
 title: "U-E"
 source: "https://starwars.fandom.com/wiki/U-E"
-revision: 15005564
-archived: 2026-12-03
+revision: 15894820
+archived: 2026-12-21
 categories:
   - "[[Category - Droids with masculine programming]]"
   - "[[Category - Legends articles]]"
@@ -69,6 +69,7 @@ U-E made his first and only appearance in [[1994]]'s [[Droids (1994) 5|*Droids* 
 ## Sources
 
 - *[[The Essential Guide to Droids]]*
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

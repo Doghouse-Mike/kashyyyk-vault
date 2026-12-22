@@ -3,8 +3,8 @@ title: "Bortras/Legends"
 aliases:
   - "Bortras/Legends"
 source: "https://starwars.fandom.com/wiki/Bortras/Legends"
-revision: 15823999
-archived: 2026-12-02
+revision: 15902067
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic planets]]"
   - "[[Category - Jungle planets]]"

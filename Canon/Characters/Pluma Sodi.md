@@ -1,8 +1,8 @@
 ---
 title: "Pluma Sodi"
 source: "https://starwars.fandom.com/wiki/Pluma_Sodi"
-revision: 15880746
-archived: 2026-12-02
+revision: 15900971
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -46,7 +46,7 @@ tags:
 > ―Pluma Sodi and Asajj Ventress
 >
 
-**Pluma Sodi** was a young [[Gender|female]][^DD-4] [[Kage]] and sister of [[Krismo Sodi]], the leader of the [[Kage Warriors]]. During the [[Clone Wars]], the leader of her [[Homeworld|homeworld]] [[Quarzite]], the [[Belugan]] [[Lord]] [[Otua Blank]], sought her as his bride[^Bounty-2] despite her young age. Although Sodi did not wish to marry him, she was taken from her family to be married off to Blank.[^DD-4] As Kage Warriors attacked the [[Subtram|subtram]] that was being defended by a [[Krayt's Claw|group]] of [[Bounty hunter|bounty hunters]] led by [[Boba Fett]], the box she was tied up in tipped over and the hunters, who were not told what they were [[Safe cargo objective|transporting]], learned that they were defending the girl. Fett promised Pluma he would protect her from Krismo, not realizing she had been kidnapped and wanted to be rescued and was promptly slapped on the face by Pluma. However, Krismo was defeated by [[Asajj Ventress]] and Pluma and her brother were both tied up.[^Bounty-2]
+**Pluma Sodi** was a young [[Gender|female]][^DD-4] [[Kage]] and sister of [[Krismo Sodi]], the leader of the [[Kage Warriors]]. During the [[Clone Wars]], the leader of her [[Homeworld|homeworld]] [[Quarzite]], the [[Belugan]] [[Lord]] [[Otua Blank]], sought her as his bride[^Bounty-2] despite her young age. Although Sodi did not wish to marry him, she was taken from her family to be married off to Blank.[^DD-4] As Kage Warriors attacked the [[Subtram|subtram]] that was being defended by a [[Krayt's Claw|group]] of [[Bounty hunter|bounty hunters]] led by [[Boba Fett]], the box she was tied up in tipped over and the hunters, who were not told what they were [[Job on Quarzite|transporting]], learned that they were defending the girl. Fett promised Pluma he would protect her from Krismo, not realizing she had been kidnapped and wanted to be rescued and was promptly slapped on the face by Pluma. However, Krismo was defeated by [[Asajj Ventress]] and Pluma and her brother were both tied up.[^Bounty-2]
 
 As Boba and Ventress, the only two hunters remaining, guarded the tram, Pluma begged Ventress to set them free, and when she didn't, accused her of only caring about the [[Galactic Credit Standard|money]] and not valuing their lives. When Ventress sneered and told her that they were just another job to her, Pluma told her that she had no idea what it was like to be ripped away from her family. This struck a chord with Ventress, who had just witnessed the [[Nightsisters]] be [[Battle of Dathomir|slaughtered]]. She betrayed Boba, delivering him to [[Otua Blank's stronghold]] and collecting the payment before Blank realized he had been deceived. Pluma and Krismo were then given back to the Kage Warriors in return for a payment. Pluma thanked Ventress for saving her as she rode away on a [[Milodon|milodon]] with her companions.[^Bounty-2]
 
@@ -74,12 +74,9 @@ Pluma Sodi first appeared in the episode "[[Bounty (episode)|Bounty]]" of the [[
 ## Sources
 
 - ["Bounty" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211921/https://www.starwars.com/series/clone-wars/bounty-episode-guide))
-
-   [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-
-   [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
-
-   [Pluma Sodi](https://web.archive.org/web/20140108131533/http://starwars.com/explore/encyclopedia/characters/plumasodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/plumasodi) is defunct)
+- [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
+- [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
+- [Pluma Sodi](https://web.archive.org/web/20140108131533/http://starwars.com/explore/encyclopedia/characters/plumasodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/plumasodi) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 - [[Star Wars - Build the Millennium Falcon 66|*Star Wars: Build the Millennium Falcon* 66]] [[Guide to the Galaxy|Guide to the Galaxy: Visiting Quarzite]] (Indirect mention only)
 - *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
@@ -91,7 +88,7 @@ Pluma Sodi first appeared in the episode "[[Bounty (episode)|Bounty]]" of the [[
 
 ## Notes and references
 
-[^SWE-1]:  [Pluma Sodi](https://web.archive.org/web/20140108131533/http://starwars.com/explore/encyclopedia/characters/plumasodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/plumasodi) is defunct)
+[^SWE-1]: [Pluma Sodi](https://web.archive.org/web/20140108131533/http://starwars.com/explore/encyclopedia/characters/plumasodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/plumasodi) is defunct)
 [^Bounty-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty (episode)|Bounty]]"
 [^TCWE-3]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^DD-4]: *[[Dark Disciple]]*

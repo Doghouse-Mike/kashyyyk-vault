@@ -1,11 +1,18 @@
 ---
 title: "Category:Interdictor starship classes"
+aliases:
+  - "Category:Interdictor starship classes"
+source: "https://starwars.fandom.com/wiki/Category:Interdictor_starship_classes"
+revision: 14061492
+archived: 2026-12-22
+categories:
+  - "[[Category - Capital ship classes]]"
+  - "[[Category - Gravitational technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Interdictor starship classes
+This category is for [[Interdictor - Legends|interdictor]] starship classes equipped with a device capable of generating an [[Interdiction field - Legends|interdiction field]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

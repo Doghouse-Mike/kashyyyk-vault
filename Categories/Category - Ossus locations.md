@@ -1,21 +1,36 @@
 ---
 title: "Category:Ossus locations"
+aliases:
+  - "Category:Ossus locations"
+source: "https://starwars.fandom.com/wiki/Category:Ossus_locations"
+revision: 15087511
+archived: 2026-12-22
+categories:
+  - "[[Category - Adega system locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Ossus - Legends|Ossus]].
 
-# Ossus locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Ossus)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_d%27Ossus)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9D%E1%83%A1%E1%83%A3%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ossus_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (46)
+## Pages in this category (48)
 
 - [[Agorn Mountain]]
 - [[Agorn Mountain - Legends|Agorn Mountain/Legends]]
 - [[Ancient ruins (Ossus)]]
 - [[Ancient Ruins Outpost]]
 - [[Catacombs (Ossus)]]
+- [[Category - Great Jedi Library locations|Category:Great Jedi Library locations]]
+- [[Category - Ossus Academy locations|Category:Ossus Academy locations]]
 - [[Colony Security Bunker]]
 - [[Crystal Caves (Ossus)]]
 - [[Crystal Caves (Ossus) - Legends|Crystal Caves (Ossus)/Legends]]

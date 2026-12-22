@@ -1,8 +1,8 @@
 ---
 title: "BX Sniper Rifle"
 source: "https://starwars.fandom.com/wiki/BX_Sniper_Rifle"
-revision: 15652031
-archived: 2026-12-02
+revision: 15905589
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster sniper rifles]]"
   - "[[Category - Canon articles]]"
@@ -38,7 +38,7 @@ The **BX Sniper Rifle**[^Separatist-Alliance-Upgrades-3] was a type of [[Sniper 
 
 In [[21 BBY]], during the [[Battle of Saleucami]], After [[Supreme Martial Commander of the Separatist Droid Armies]] [[General]] [[Grievous]] was forced to crash-land on [[Saleucami]], [[Clone Captain]] [[Rex]] was sniped by a commando droid equipped with the rifle while leading his men through the wetlands.[^The-Deserter-1]
 
-Later on that same year, a [[Unidentified Death Watch assassin|Death Watch assassin]] sent by [[Pre Vizsla]], the leader of the [[Death Watch]], used a BX Sniper Rifle to assassinate [[Duchess]] [[Satine Kryze]]. Although the weapon was destroyed by [[Obi-Wan Kenobi]], using [[Obi-Wan Kenobi's third lightsaber|his]] [[Lightsaber|lightsaber]] to cut the weapon in half.[^Duchess-of-Mandalore-2]
+Later that same year, a [[Unidentified Death Watch assassin|Death Watch assassin]] sent by [[Pre Vizsla]], the leader of the [[Death Watch]], used a BX Sniper Rifle to assassinate [[Duchess]] [[Satine Kryze]]. Although the weapon was destroyed by [[Obi-Wan Kenobi]], using [[Obi-Wan Kenobi's third lightsaber|his]] [[Lightsaber|lightsaber]] to cut the weapon in half.[^Duchess-of-Mandalore-2]
 
 ## Appearances
 

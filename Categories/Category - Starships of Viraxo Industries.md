@@ -1,11 +1,18 @@
 ---
 title: "Category:Starships of Viraxo Industries"
+aliases:
+  - "Category:Starships of Viraxo Industries"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_Viraxo_Industries"
+revision: 14107472
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of Viraxo Industries
+This category is for starships of [[Viraxo Industries]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

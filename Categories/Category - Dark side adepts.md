@@ -1,15 +1,24 @@
 ---
 title: "Category:Dark side adepts"
+aliases:
+  - "Category:Dark side adepts"
+source: "https://starwars.fandom.com/wiki/Category:Dark_side_adepts"
+revision: 14520783
+archived: 2026-12-21
+categories:
+  - "[[Category - Darksiders]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Dark side adept|dark side adepts]].
 
-# Dark side adepts
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Karanl%C4%B1k_taraf_uzmanlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (76)
+## Pages in this category (84)
 
 - [[Am]]
 - [[Azlin Rell]]
@@ -18,6 +27,14 @@ tags:
 - [[Blaise Zirkonn]]
 - [[Brigta Hejaran]]
 - [[Carnor Jax]]
+- [[Category - Dark Jedi|Category:Dark Jedi]]
+- [[Category - Dark Side Elite|Category:Dark Side Elite]]
+- [[Category - Inquisitors|Category:Inquisitors]]
+- [[Category - Knights of Ren|Category:Knights of Ren]]
+- [[Category - Prophets of the Dark Side|Category:Prophets of the Dark Side]]
+- [[Category - Sith individuals|Category:Sith individuals]]
+- [[Category - Sorcerers of Rhand|Category:Sorcerers of Rhand]]
+- [[Category - Sorcerers of Tund|Category:Sorcerers of Tund]]
 - [[Constable of Homunculi]]
 - [[Cuis clone]]
 - [[Dark Jedi]]

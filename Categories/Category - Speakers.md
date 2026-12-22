@@ -1,11 +1,15 @@
 ---
 title: "Category:Speakers"
+aliases:
+  - "Category:Speakers"
+source: "https://starwars.fandom.com/wiki/Category:Speakers"
+revision: 15619559
+archived: 2026-12-22
+categories:
+  - "[[Category - Audio equipment]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Speakers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

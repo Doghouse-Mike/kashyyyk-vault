@@ -1,15 +1,31 @@
 ---
 title: "Category:Muuns"
+aliases:
+  - "Category:Muuns"
+source: "https://starwars.fandom.com/wiki/Category:Muuns"
+revision: 15291189
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Muun|Muuns]].
 
-# Muuns
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Muunov%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Muuns)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Muun)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%A3%E1%83%A3%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Muun)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Muunowie)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Muunlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (70)
+## Pages in this category (73)
 
 - [[Abrish]]
 - [[Aemont Sillib]]
@@ -19,6 +35,8 @@ tags:
 - [[Brult Kiais]]
 - [[Caar Damask's first wife]]
 - [[Canteval]]
+- [[Category - Damask clan|Category:Damask clan]]
+- [[Category - Tonith family|Category:Tonith family]]
 - [[Cels Sinant]]
 - [[Cheka]]
 - [[Chenik Kruun]]
@@ -57,7 +75,8 @@ tags:
 - [[Reep Tonith]]
 - [[San Hill]]
 - [[San Hill - Legends|San Hill/Legends]]
-- [[Tal Feint]]
+- [[Tal Feint (2)|Tal Feint]]
+- [[Tal Feint - Legends|Tal Feint/Legends]]
 - [[Tarlor Choh]]
 - [[Tonith]]
 - [[Tonith family]]

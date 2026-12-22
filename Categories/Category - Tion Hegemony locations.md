@@ -1,15 +1,25 @@
 ---
 title: "Category:Tion Hegemony locations"
+aliases:
+  - "Category:Tion Hegemony locations"
+source: "https://starwars.fandom.com/wiki/Category:Tion_Hegemony_locations"
+revision: 15087626
+archived: 2026-12-22
+categories:
+  - "[[Category - Tion Cluster locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Tion Hegemony]].
 
-# Tion Hegemony locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%98%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%B0%E1%83%94%E1%83%92%E1%83%94%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%98%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (74)
+## Pages in this category (80)
 
 - [[Abraxin]]
 - [[Abraxin system]]
@@ -28,6 +38,12 @@ tags:
 - [[Caluula system]]
 - [[Caluula system - Legends|Caluula system/Legends]]
 - [[Caluula - Legends|Caluula/Legends]]
+- [[Category - Abraxin locations|Category:Abraxin locations]]
+- [[Category - Crucival locations|Category:Crucival locations]]
+- [[Category - Dellalt locations|Category:Dellalt locations]]
+- [[Category - Desevro locations|Category:Desevro locations]]
+- [[Category - Kaon locations|Category:Kaon locations]]
+- [[Category - Raxus system locations|Category:Raxus system locations]]
 - [[Clariv]]
 - [[Clariv system]]
 - [[Clariv system - Legends|Clariv system/Legends]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Actlyon locations"
+aliases:
+  - "Category:Actlyon locations"
+source: "https://starwars.fandom.com/wiki/Category:Actlyon_locations"
+revision: 15135876
+archived: 2026-12-21
+categories:
+  - "[[Category - Jjannex sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Actlyon locations
+Locations of [[Actlyon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

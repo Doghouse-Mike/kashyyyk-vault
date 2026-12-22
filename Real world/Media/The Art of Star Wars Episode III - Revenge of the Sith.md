@@ -5,8 +5,8 @@ aliases:
   - "Art of Star Wars Episode III: Revenge of the Sith"
   - "The Art of Star Wars, Episode III - Revenge of the Sith"
 source: "https://starwars.fandom.com/wiki/The_Art_of_Star_Wars_Episode_III:_Revenge_of_the_Sith"
-revision: 15738544
-archived: 2026-12-03
+revision: 15898708
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Legends art books]]"
@@ -144,7 +144,7 @@ Miscellanea
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/The_Art_of_Star_Wars:_Episode_III_%E2%80%93_Die_Rache_der_Sith)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_III:_%E1%83%A1%E1%83%98%E1%83%97%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%A3%E1%83%A0%E1%83%98%E1%83%A1%E1%83%AB%E1%83%98%E1%83%94%E1%83%91%E1%83%90:_%E1%83%9B%E1%83%AE%E1%83%90%E1%83%A2%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%90)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_III_%E2%80%94_%E1%83%A1%E1%83%98%E1%83%97%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%A3%E1%83%A0%E1%83%98%E1%83%A1%E1%83%AB%E1%83%98%E1%83%94%E1%83%91%E1%83%90:_%E1%83%9B%E1%83%AE%E1%83%90%E1%83%A2%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%90)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%83%BC%E3%83%88%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA_%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%893_%E3%82%B7%E3%82%B9%E3%81%AE%E5%BE%A9%E8%AE%90)
 - [polski](https://www.ossus.pl/biblioteka/Zemsta_Sith%C3%B3w_(album%29)
 - [српски / srpski](https://starwars.fandom.com/sr/wiki/The_Art_of_Star_Wars_Episode_III_Revenge_of_the_Sith)

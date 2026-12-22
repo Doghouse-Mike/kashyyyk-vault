@@ -1,11 +1,16 @@
 ---
 title: "Category:Mrlsst Motorworks products"
+aliases:
+  - "Category:Mrlsst Motorworks products"
+source: "https://starwars.fandom.com/wiki/Category:Mrlsst_Motorworks_products"
+revision: 10237016
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mrlsst Motorworks products
+This category is for products from [[Mrlsst Motorworks]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

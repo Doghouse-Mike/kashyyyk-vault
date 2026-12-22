@@ -1,11 +1,22 @@
 ---
 title: "Category:Beaches"
+aliases:
+  - "Category:Beaches"
+source: "https://starwars.fandom.com/wiki/Category:Beaches"
+revision: 13228070
+archived: 2026-12-21
+categories:
+  - "[[Category - Natural formations]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Beach - Legends|beaches]].
 
-# Beaches
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Playas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%96%E1%83%A6%E1%83%95%E1%83%98%E1%83%A1%E1%83%9E%E1%83%98%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Category:Sahiller)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

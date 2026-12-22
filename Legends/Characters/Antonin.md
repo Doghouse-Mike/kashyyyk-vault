@@ -1,8 +1,8 @@
 ---
 title: "Antonin"
 source: "https://starwars.fandom.com/wiki/Antonin"
-revision: 15756171
-archived: 2026-12-02
+revision: 15893974
+archived: 2026-12-21
 categories:
   - "[[Category - Black Sun members]]"
   - "[[Category - Humans]]"
@@ -52,6 +52,7 @@ Before his death, Antonin persuaded the [[Bounty hunter - Legends|bounty hunter]
 - [[The Official Star Wars Fact File 65|*The Official Star Wars Fact File* 65]] WES 5-6: Zam Wesell
 - [[The Official Star Wars Fact File 71|*The Official Star Wars Fact File* 71]] WES 7-8: Zam Wesell
 - [[The Official Star Wars Fact File 140|*The Official Star Wars Fact File* 140]] HUT 15-18: The Hutts
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

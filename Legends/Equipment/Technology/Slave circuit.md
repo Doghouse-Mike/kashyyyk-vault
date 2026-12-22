@@ -7,8 +7,8 @@ aliases:
   - "Slaving circuit"
   - "Slaving-circuit"
 source: "https://starwars.fandom.com/wiki/Slave_circuit"
-revision: 15793627
-archived: 2026-12-03
+revision: 15901153
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Navigational technology]]"
@@ -49,7 +49,7 @@ Despite the convenience that a slave circuit afforded, many owners were averse t
 
 ## Sources
 
-| - *[[Dark Force Rising Sourcebook]]* - *[[Dark Empire Sourcebook]]* - [[Wanted by Cracken (sourcebook)\|*Wanted by Cracken*]] (as slave-rig) - *[[Star Wars Gamemaster Handbook]]* - *[[A Guide to the Star Wars Universe, Second Edition, Revised and Expanded]]* - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[The Free-Trader's Guide to Sevarcos]]" — [[Star Wars Adventure Journal 2\|*Star Wars Adventure Journal* 2]] (reprinted in [[The Best of the Star Wars Adventure Journal, Issues 1-4\|*The Best of the Star Wars Adventure Journal*, Issues 1-4]]) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[The History of R-Series Astromech Droids]]" — [[Star Wars Adventure Journal 7\|*Star Wars Adventure Journal* 7]] (as slave-rig) - *[[The Essential Guide to Vehicles and Vessels]]* (as slave-rig) - *[[The Thrawn Trilogy Sourcebook]]* - *[[Stock Ships]]* - *[[Cracken's Threat Dossier]]* - *[[Gundark's Fantastic Technology - Personal Gear\|Gundark's Fantastic Technology: Personal Gear]]* - *[[Star Wars Encyclopedia]]* - *[[The Essential Guide to Planets and Moons]]* - *[[The Essential Guide to Droids]]* - [[The Essential Chronology (real-world book)\|*The Essential Chronology*]] (as slave-rigged) - *[[Starships of the Galaxy]]* - [[Star Wars - Bounty Hunter - Prima's Official Strategy Guide\|*Star Wars: Bounty Hunter*: Prima's Official Strategy Guide]] - *[[Coruscant and the Core Worlds]]* - [[Starships of the Galaxy (Saga Edition)\|*Starships of the Galaxy*, Saga Edition]] - *[[The Complete Star Wars Encyclopedia]]* - *[[Suns of Fortune]]* - [[Stay on Target (sourcebook)\|*Stay on Target*]] |
+| - *[[Dark Force Rising Sourcebook]]* - *[[Dark Empire Sourcebook]]* - [[Wanted by Cracken (sourcebook)\|*Wanted by Cracken*]] (as slave-rig) - *[[Star Wars Gamemaster Handbook]]* - *[[A Guide to the Star Wars Universe, Second Edition, Revised and Expanded]]* - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[The Free-Trader's Guide to Sevarcos]]" — [[Star Wars Adventure Journal 2\|*Star Wars Adventure Journal* 2]] (reprinted in [[The Best of the Star Wars Adventure Journal, Issues 1-4\|*The Best of the Star Wars Adventure Journal*, Issues 1-4]]) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[The History of R-Series Astromech Droids]]" — [[Star Wars Adventure Journal 7\|*Star Wars Adventure Journal* 7]] (as slave-rig) - *[[The Essential Guide to Vehicles and Vessels]]* (as slave-rig) - *[[The Thrawn Trilogy Sourcebook]]* - *[[Stock Ships]]* - *[[Cracken's Threat Dossier]]* - *[[Gundark's Fantastic Technology - Personal Gear\|Gundark's Fantastic Technology: Personal Gear]]* - *[[Star Wars Encyclopedia]]* - *[[The Essential Guide to Planets and Moons]]* - *[[The Essential Guide to Droids]]* - [[The Essential Chronology (real-world book)\|*The Essential Chronology*]] (as slave-rigged) - [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct) - *[[Starships of the Galaxy]]* - [[Star Wars - Bounty Hunter - Prima's Official Strategy Guide\|*Star Wars: Bounty Hunter*: Prima's Official Strategy Guide]] - *[[Coruscant and the Core Worlds]]* - [[Starships of the Galaxy (Saga Edition)\|*Starships of the Galaxy*, Saga Edition]] - *[[The Complete Star Wars Encyclopedia]]* - *[[Suns of Fortune]]* - [[Stay on Target (sourcebook)\|*Stay on Target*]] |
 | --- |
 
 ## Notes and references
@@ -62,4 +62,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Alistusvirtapiiri)
 
 - Related categories:
-- Slave circuits
+- [[Category - Slave circuits|Slave circuits]]

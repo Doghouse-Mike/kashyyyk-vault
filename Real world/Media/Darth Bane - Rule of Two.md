@@ -10,8 +10,8 @@ aliases:
   - "Star Wars: Darth Bane: Rule of Two"
   - "Star Wars: Darth Bane: Rule of Two: A Novel of the Old Republic"
 source: "https://starwars.fandom.com/wiki/Darth_Bane:_Rule_of_Two"
-revision: 15831695
-archived: 2026-12-02
+revision: 15893875
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Legends media]]"
@@ -238,9 +238,9 @@ Miscellanea
 
 [^Novel-1]: ***Darth Bane: Rule of Two***
 [^Release-2]: [Sith Rules: An Interview with Drew Karpyshyn](https://web.archive.org/web/20100329234720/https://www.starwars.com/eu/lit/novel/f20071220/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/novel/f20071220/index.html) is defunct)
-[^Blog-DrewK-9-3]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Rule of Two FAQ - warning, very mild spoilers](https://web.archive.org/web/20090309062525/https://blogs.starwars.com/DrewK/9) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DrewK/9) is defunct)
+[^Blog-DrewK-9-3]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Rule of Two FAQ - warning, very mild spoilers](https://web.archive.org/web/20090309062525/https://blogs.starwars.com/drewk/9) — [[Drew Karpyshyn]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/drewk/9) is defunct)
 [^SWB-4]: [Books, Comics, & Television VIPs](https://web.archive.org/web/20070713004016/https://forums.starwars.com/thread.jspa?threadID=222689&start=04980#16712103) on the [[StarWars.com]] [[StarWars.com Message Boards|Message Boards]] ([[June 18]], [[2007]])  ([original site](https://forums.starwars.com/thread.jspa?threadID=222689&start=04980#16712103) is defunct)
-[^Blog-DrewK-6-5]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [He's baaack...](https://web.archive.org/web/20070915174610/https://blogs.starwars.com/DrewK/6) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DrewK/6) is defunct)
+[^Blog-DrewK-6-5]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [He's baaack...](https://web.archive.org/web/20070915174610/https://blogs.starwars.com/drewk/6) — [[Drew Karpyshyn]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/drewk/6) is defunct)
 [^Darth-Bane-Rule-of-Two-6]: ***Darth Bane: Rule of Two***
 [^Legacy-2006-5-7]: [[Legacy (2006) 5|*Legacy* (2006) 5]]
 [^Essential-Legends-8]: [Rule of Two: Star Wars Legends (Darth Bane)](https://www.penguinrandomhouse.com/books/89892/rule-of-two-star-wars-legends-darth-bane-by-drew-karpyshyn) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20200806140456/https://www.penguinrandomhouse.com/books/89892/rule-of-two-star-wars-legends-darth-bane-by-drew-karpyshyn))

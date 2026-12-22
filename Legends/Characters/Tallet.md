@@ -1,8 +1,8 @@
 ---
 title: "Tallet"
 source: "https://starwars.fandom.com/wiki/Tallet"
-revision: 15823921
-archived: 2026-12-03
+revision: 15893471
+archived: 2026-12-21
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Legends articles]]"
@@ -48,6 +48,7 @@ The Quarren criminals hid on the mountainous world of [[Talas]] until they were 
 - [[The Official Star Wars Fact File 132|*The Official Star Wars Fact File* 132]] COL 1-4: Colicoids
 - [[The Official Star Wars Fact File 134|*The Official Star Wars Fact File* 134]] TIK 1-2: Senator Tikkes
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

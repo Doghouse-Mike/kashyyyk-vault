@@ -1,16 +1,24 @@
 ---
 title: "Category:Events during the Pre-Republic era"
+aliases:
+  - "Category:Events during the Pre-Republic era"
+source: "https://starwars.fandom.com/wiki/Category:Events_during_the_Pre-Republic_era"
+revision: 13312085
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by era]]"
+  - "[[Category - Pre-Republic]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Events during the Pre-Republic era
+This category is for events that took place during the [[Pre-Republic era]] (—[[25,053 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (11)
+## Pages in this category (12)
 
+- [[Category - Conflicts during the Pre-Republic era|Category:Conflicts during the Pre-Republic era]]
 - [[Conclave of Worms]]
 - [[Galactic Constitution Conference]]
 - [[Golden Age (Duros)]]

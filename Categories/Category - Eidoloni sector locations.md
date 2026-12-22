@@ -1,15 +1,22 @@
 ---
 title: "Category:Eidoloni sector locations"
+aliases:
+  - "Category:Eidoloni sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Eidoloni_sector_locations"
+revision: 14903236
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Eidoloni sector locations
+Locations in the [[Eidoloni sector - Legends|Eidoloni sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (27)
+## Pages in this category (28)
 
 - [[Amorphiia]]
 - [[Amorphiia system]]
@@ -18,6 +25,7 @@ tags:
 - [[Ansek system]]
 - [[Ansek system - Legends|Ansek system/Legends]]
 - [[Aubreeyan Cluster]]
+- [[Category - Mesulan Remnants Belt locations|Category:Mesulan Remnants Belt locations]]
 - [[DX-11a]]
 - [[Eidoloni system]]
 - [[Eidoloni system - Legends|Eidoloni system/Legends]]

@@ -1,11 +1,29 @@
 ---
 title: "Category:Togruta"
+aliases:
+  - "Category:Togruta"
+source: "https://starwars.fandom.com/wiki/Category:Togruta"
+revision: 11956565
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Togruta culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Togruta]].
 
-# Togruta
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Togruti)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Togruta)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Togruta)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%9D%E1%83%92%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Togrutas)
+- [norsk](https://starwars.fandom.com/no/wiki/Kategori:Togruta)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Togrutanie)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Togrutalar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Sweet pies"
+aliases:
+  - "Category:Sweet pies"
+source: "https://starwars.fandom.com/wiki/Category:Sweet_pies"
+revision: 2746223
+archived: 2026-12-22
+categories:
+  - "[[Category - Desserts]]"
+  - "[[Category - Pies]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sweet pies
+This category is for sweet pies, generally containing fruit.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

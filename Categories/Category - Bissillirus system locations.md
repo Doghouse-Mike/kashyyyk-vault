@@ -1,11 +1,18 @@
 ---
 title: "Category:Bissillirus system locations"
+aliases:
+  - "Category:Bissillirus system locations"
+source: "https://starwars.fandom.com/wiki/Category:Bissillirus_system_locations"
+revision: 15120860
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations along the Terr'skiar Pass]]"
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Trax sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bissillirus system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

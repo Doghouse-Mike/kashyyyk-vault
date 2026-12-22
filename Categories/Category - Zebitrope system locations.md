@@ -1,11 +1,19 @@
 ---
 title: "Category:Zebitrope system locations"
+aliases:
+  - "Category:Zebitrope system locations"
+source: "https://starwars.fandom.com/wiki/Category:Zebitrope_system_locations"
+revision: 15117322
+archived: 2026-12-22
+categories:
+  - "[[Category - Centrality locations]]"
+  - "[[Category - Locations along the Cadma Conduit]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zebitrope system locations
+[[Zebitrope system - Legends|Zebitrope system]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

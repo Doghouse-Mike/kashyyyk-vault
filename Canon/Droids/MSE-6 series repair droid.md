@@ -9,8 +9,8 @@ aliases:
   - "MSE-6 series repair droid/Canon"
   - "Mouse droid"
 source: "https://starwars.fandom.com/wiki/MSE-6_series_repair_droid"
-revision: 15816855
-archived: 2026-12-02
+revision: 15899931
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid models of the Confederacy of Independent Systems]]"
@@ -228,6 +228,9 @@ Although *Absolutely Everything You Need to Know*[^AbEverything-4] and the Mouse
 
    "[[The Uncontained Cargo]]" — [[LEGO Star Wars 134|*LEGO Star Wars* 134]]
 - *[[Star Wars - Droid Tycoon|Star Wars: Droid Tycoon]]* in *[[Fortnite]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Best Empire Day Ever!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 
@@ -291,4 +294,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Droid_naprawczy_serii_MSE-6)
 
 - Related categories:
-- MSE-6 series repair droids
+- [[Category - MSE-6 series repair droids|MSE-6 series repair droids]]

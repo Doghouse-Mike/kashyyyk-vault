@@ -1,21 +1,29 @@
 ---
 title: "Category:Majoor sector locations"
+aliases:
+  - "Category:Majoor sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Majoor_sector_locations"
+revision: 15143521
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Majoor sector locations
+Locations in the [[Majoor sector - Legends|Majoor sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (34)
 
 - [[Ansillivog]]
 - [[Ansillivog system]]
 - [[Ansillivog system - Legends|Ansillivog system/Legends]]
 - [[Bimin Three system]]
 - [[Bimin Three system - Legends|Bimin Three system/Legends]]
+- [[Category - M'haeli locations|Category:M'haeli locations]]
 - [[Drashima III]]
 - [[Drashima system]]
 - [[Gorma]]

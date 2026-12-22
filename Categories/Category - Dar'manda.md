@@ -1,11 +1,15 @@
 ---
 title: "Category:Dar'manda"
+aliases:
+  - "Category:Dar'manda"
+source: "https://starwars.fandom.com/wiki/Category:Dar'manda"
+revision: 12011183
+archived: 2026-12-21
+categories:
+  - "[[Category - Mandalorians]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dar'manda
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

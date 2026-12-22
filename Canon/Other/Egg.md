@@ -4,8 +4,8 @@ aliases:
   - "Eggs"
   - "Roe"
 source: "https://starwars.fandom.com/wiki/Egg"
-revision: 15812013
-archived: 2026-12-02
+revision: 15886257
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Reproduction]]"
@@ -33,17 +33,17 @@ Some [[Species|species]] employed **eggs** as a means of [[Reproduction|birthing
 
 ### Description
 
-Eggs were known to be fragile; when the [[First Order]] attempted to break through the massive door which protected the [[Resistance]] [[Crait outpost|outpost]] during the [[Battle of Crait]], [[Poe Dameron]] remarked that the enemy's [[Superlaser siege cannon|superlaser siege cannon]] would crack the door open like an egg.[^TLJ-2]
+Eggs were known to be fragile; when the [[First Order]] attempted to break through the massive door which protected the [[Resistance]] [[Crait outpost|outpost]] during the [[Battle of Crait]], [[Poe Dameron]] remarked that the enemy's [[Superlaser siege cannon|superlaser siege cannon]] would crack the door open like an egg.[^TLJ-2] In addition, eggs commonly broke when dropped onto a hard surface.[^3]
 
 ### Reproduction
 
-Some [[Species|species]] of organism gave [[Reproduction|birth]] to their offspring in eggs instead of through live birth. The egg would protect the young until they eventually hatched.[^AEYNTK-3]
+Some [[Species|species]] of organism gave [[Reproduction|birth]] to their offspring in eggs instead of through live birth. The egg would protect the young until they eventually hatched.[^AEYNTK-4]
 
-The [[Shrikarai|Nameless]] hatched from eggs that resembled large jewels.[^The-Path-of-Deceit-4]
+The [[Shrikarai|Nameless]] hatched from eggs that resembled large jewels.[^The-Path-of-Deceit-5]
 
-The species [[Querm Rybet]] to which "[[Frog Lady]]" belonged [[Reproduction|reproduced]] via external fertilization, in which one member of the species laid eggs which needed to be fertilized by another.[^Chapter-10-The-Passenger-5] After hatching, tadpoles would emerge from the egg.[^Chapter-11-The-Heiress-6]
+The species [[Querm Rybet]] to which "[[Frog Lady]]" belonged [[Reproduction|reproduced]] via external fertilization, in which one member of the species laid eggs which needed to be fertilized by another.[^Chapter-10-The-Passenger-6] After hatching, tadpoles would emerge from the egg.[^Chapter-11-The-Heiress-7]
 
-The [[Knobby white ice spider|knobby white ice spiders]] laid eggs arranged in a wide area in caves.[^Chapter-10-The-Passenger-5]
+The [[Knobby white ice spider|knobby white ice spiders]] laid eggs arranged in a wide area in caves.[^Chapter-10-The-Passenger-6]
 
 ### Food
 
@@ -51,15 +51,15 @@ The [[Knobby white ice spider|knobby white ice spiders]] laid eggs arranged in a
 
 [[Porter Engle]] cracking eggs into a bowl
 
-The [[Jawa|Jawas]] from [[Arvala-7]] loved to eat [[Mudhorn egg|mudhorn eggs]][^Chapter-2-7] and [[Hugo Durant]] had an opened [[Mudhorn|mudhorn]] egg on the counter of his [[Hugo's Grubs|food truck]] on [[Shakari]].[^Mando-Trivia-8] Eggs could also be cracked into a bowl and used as an ingredient in cooking.[^Bake-Off-9]
+The [[Jawa|Jawas]] from [[Arvala-7]] loved to eat [[Mudhorn egg|mudhorn eggs]][^Chapter-2-8] and [[Hugo Durant]] had an opened [[Mudhorn|mudhorn]] egg on the counter of his [[Hugo's Grubs|food truck]] on [[Shakari]].[^Mando-Trivia-9] Eggs could also be cracked into a bowl and used as an ingredient in cooking.[^Bake-Off-10]
 
-Large pink eggs with blue spots the size of a [[Human|human]] head were sold at a stall in the [[Fry-market|fry-market]] on the [[Ring of Kafrene]].[^ROCassian-10] in [[1 BBY]],[^CassianAndor-Date-11] Cassian Andor threw them at the criminal [[Barger]] during a fight between the market stalls.[^ROCassian-10]
+Large pink eggs with blue spots the size of a [[Human|human]] head were sold at a stall in the [[Fry-market|fry-market]] on the [[Ring of Kafrene]].[^ROCassian-11] in [[1 BBY]],[^CassianAndor-Date-12] Cassian Andor threw them at the criminal [[Barger]] during a fight between the market stalls.[^ROCassian-11]
 
-[[Din Grogu|Grogu]] ate unfertilized eggs belonging to that of Frog Lady.[^Chapter-10-The-Passenger-5]
+[[Din Grogu|Grogu]] ate unfertilized eggs belonging to that of Frog Lady.[^Chapter-10-The-Passenger-6]
 
 ## Behind the scenes
 
-The *[[Star Wars]]*-*[[Puzzle & Dragons]]* collaboration featured major *Star Wars* characters who were unlocked via in-game "Egg Machines."[^Blog-Post-12]
+The *[[Star Wars]]*-*[[Puzzle & Dragons]]* collaboration featured major *Star Wars* characters who were unlocked via in-game "Egg Machines."[^Blog-Post-13]
 
 ## Appearances
 
@@ -82,16 +82,17 @@ The *[[Star Wars]]*-*[[Puzzle & Dragons]]* collaboration featured major *Star Wa
 
 [^Terror-1-1]: [[The High Republic Adventures – The Nameless Terror 1|*The High Republic Adventures – The Nameless Terror* 1]]
 [^TLJ-2]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
-[^AEYNTK-3]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
-[^The-Path-of-Deceit-4]: *[[The High Republic - Path of Deceit|The High Republic: Path of Deceit]]*
-[^Chapter-10-The-Passenger-5]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 10 - The Passenger|Chapter 10: The Passenger]]"
-[^Chapter-11-The-Heiress-6]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 11 - The Heiress|Chapter 11: The Heiress]]"
-[^Chapter-2-7]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 2 - The Child|Chapter 2: The Child]]"
-[^Mando-Trivia-8]: [*Star Wars: The Mandalorian and Grogu* Behind-the-Scenes Facts and Trivia](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trivia) on [[StarWars.com]] ([[May 22]], [[2026]]): "Sooga! Hugo Durant keeps a mudhorn egg in his stall. Fans may remember another mudhorn egg that featured prominently in Season 1 of The Mandalorian, in Chapter 2 “The Child.”" ([backup link](https://web.archive.org/web/20260522201047/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trivia))
-[^Bake-Off-9]: *[[The High Republic Adventures - Galactic Bake-Off Spectacular|The High Republic Adventures: Galactic Bake-Off Spectacular]]*
-[^ROCassian-10]: [[Rogue One – Cassian Andor 1|*Rogue One – Cassian Andor* 1]]
-[^CassianAndor-Date-11]: *Rogue One – Cassian Andor* 1 takes place during the [[Mission to the Ring of Kafrene|mission to the Ring of Kafrene]] between ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Jedha, Kyber, Erso]]" and *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[1 BBY]].
-[^Blog-Post-12]: [STAR WARS Collab Arrives!](https://www.puzzleanddragons.us/single-post/star-wars-collab-arrives) on *[[Puzzle & Dragons]]*' [official website](https://www.puzzleanddragons.us) ([backup link](https://web.archive.org/web/20240830161540/https://www.puzzleanddragons.us/single-post/star-wars-collab-arrives))
+[^3]: [[The Fall of Kylo Ren 1|*The Fall of Kylo Ren* 1]]
+[^AEYNTK-4]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
+[^The-Path-of-Deceit-5]: *[[The High Republic - Path of Deceit|The High Republic: Path of Deceit]]*
+[^Chapter-10-The-Passenger-6]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 10 - The Passenger|Chapter 10: The Passenger]]"
+[^Chapter-11-The-Heiress-7]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 11 - The Heiress|Chapter 11: The Heiress]]"
+[^Chapter-2-8]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 2 - The Child|Chapter 2: The Child]]"
+[^Mando-Trivia-9]: [*Star Wars: The Mandalorian and Grogu* Behind-the-Scenes Facts and Trivia](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trivia) on [[StarWars.com]] ([[May 22]], [[2026]]): "Sooga! Hugo Durant keeps a mudhorn egg in his stall. Fans may remember another mudhorn egg that featured prominently in Season 1 of The Mandalorian, in Chapter 2 “The Child.”" ([backup link](https://web.archive.org/web/20260522201047/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trivia))
+[^Bake-Off-10]: *[[The High Republic Adventures - Galactic Bake-Off Spectacular|The High Republic Adventures: Galactic Bake-Off Spectacular]]*
+[^ROCassian-11]: [[Rogue One – Cassian Andor 1|*Rogue One – Cassian Andor* 1]]
+[^CassianAndor-Date-12]: *Rogue One – Cassian Andor* 1 takes place during the [[Mission to the Ring of Kafrene|mission to the Ring of Kafrene]] between ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Jedha, Kyber, Erso]]" and *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[1 BBY]].
+[^Blog-Post-13]: [STAR WARS Collab Arrives!](https://www.puzzleanddragons.us/single-post/star-wars-collab-arrives) on *[[Puzzle & Dragons]]*' [official website](https://www.puzzleanddragons.us) ([backup link](https://web.archive.org/web/20240830161540/https://www.puzzleanddragons.us/single-post/star-wars-collab-arrives))
 
 In other languages
 
@@ -100,5 +101,5 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E5%8D%B5)
 
 - Related categories:
-- Eggs
-- Egg products
+- [[Category - Eggs|Eggs]]
+- [[Category - Egg products|Egg products]]

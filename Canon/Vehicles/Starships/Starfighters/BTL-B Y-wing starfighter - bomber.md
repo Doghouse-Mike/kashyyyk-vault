@@ -7,8 +7,8 @@ aliases:
   - "BTL-B Y-wing fighter/bomber"
   - "BTL-B Y-wing starfighter"
 source: "https://starwars.fandom.com/wiki/BTL-B_Y-wing_starfighter/bomber"
-revision: 15879720
-archived: 2026-12-02
+revision: 15897125
+archived: 2026-12-21
 categories:
   - "[[Category - BTL Y-wing starfighter models]]"
   - "[[Category - Canon articles]]"
@@ -229,4 +229,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/BTL-B_Y-wing)
 
 - Related categories:
-- BTL-B Y-wing starfighters
+- [[Category - BTL-B Y-wing starfighters|BTL-B Y-wing starfighters]]

@@ -1,11 +1,19 @@
 ---
 title: "Category:Mining stations"
+aliases:
+  - "Category:Mining stations"
+source: "https://starwars.fandom.com/wiki/Category:Mining_stations"
+revision: 12006408
+archived: 2026-12-22
+categories:
+  - "[[Category - Mining technology]]"
+  - "[[Category - Space stations by function]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mining stations
+\
+Space stations used for mining. [[Category - Mining areas|Category:Mining areas]] is for planetary mines.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

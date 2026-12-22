@@ -1,11 +1,18 @@
 ---
 title: "Category:Z-Omega group"
+aliases:
+  - "Category:Z-Omega group"
+source: "https://starwars.fandom.com/wiki/Category:Z-Omega_group"
+revision: 14107446
+archived: 2026-12-22
+categories:
+  - "[[Category - Gamma-class ATR-6 assault transports]]"
+  - "[[Category - Starships of Zaarin's forces]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Z-Omega group
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

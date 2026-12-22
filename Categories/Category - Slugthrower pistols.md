@@ -1,11 +1,16 @@
 ---
 title: "Category:Slugthrower pistols"
+aliases:
+  - "Category:Slugthrower pistols"
+source: "https://starwars.fandom.com/wiki/Category:Slugthrower_pistols"
+revision: 15627804
+archived: 2026-12-22
+categories:
+  - "[[Category - Projectile pistols]]"
+  - "[[Category - Slugthrowers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Slugthrower pistols
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

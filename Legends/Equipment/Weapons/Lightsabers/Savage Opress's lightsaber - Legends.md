@@ -5,8 +5,8 @@ aliases:
   - "Savage Opress' lightsaber"
   - "Savage Opress's Lightsaber"
 source: "https://starwars.fandom.com/wiki/Savage_Opress's_lightsaber/Legends"
-revision: 15823822
-archived: 2026-12-03
+revision: 15887860
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Red lightsabers]]"
@@ -147,8 +147,7 @@ During the [[Battle of Mandalore - Legends|battle]], he would later wield it in 
 
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]* (Picture only)
 - [[Sith Assault]] on [[Cartoon Network|CartoonNetwork.com]] ([backup link](https://web.archive.org/web/20120913040122/http://www.cartoonnetwork.com/games/star-wars/sith-assault/index.html)) ([original site](http://www.cartoonnetwork.com/games/star-wars/sith-assault/index.html) is defunct)
-
-   [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct)
+- [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct)
 
 In other languages
 

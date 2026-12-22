@@ -1,13 +1,14 @@
 ---
 title: "Dree-Tekes"
 source: "https://starwars.fandom.com/wiki/Dree-Tekes"
-revision: 14982940
-archived: 2026-12-02
+revision: 15897949
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Gran]]"
-  - "[[Category - Jedi trainees of the Jedi Order]]"
+  - "[[Category - Jedi Guardians]]"
   - "[[Category - Legends articles]]"
+  - "[[Category - Post-Ruusan Jedi]]"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -19,17 +20,17 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Gran - Legends\|Gran]][^OCH-1] |
 > | Gender | [[Gender - Legends\|Female]][^OCH-1] |
-> | Eye color | Black[^OCH-1] |
+> | Pronouns | She/her[^OCH-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Jedi Order - Legends\|Jedi Order]][^OCH-1]<br>• [[Galactic Republic - Legends\|Galactic Republic]][^OCH-1] |
 
-**Dree-Tekes** was a [[Gender - Legends|female]] [[Gran - Legends|Gran]] [[Jedi - Legends|Jedi]] [[Padawan - Legends|Padawan]] serving the [[Jedi Order - Legends|Jedi Order]] and the [[Galactic Republic - Legends|Galactic Republic]] during the decade leading up to the [[Clone Wars - Legends|Clone Wars]].
+**Dree-Tekes** was a [[Gender - Legends|female]] [[Gran - Legends|Gran]] [[Jedi Guardian - Legends|Jedi Guardian]] serving the [[Jedi Order - Legends|Jedi Order]] and the [[Galactic Republic - Legends|Galactic Republic]] during the decade leading up to the [[Clone Wars - Legends|Clone Wars]].
 
 ## Biography
 
-A [[Force-sensitive - Legends|Force-sensitive]] [[Gran - Legends|Gran]], Dree-Tekes was inducted into the [[Jedi Order - Legends|Jedi Order]] where she received [[Jedi training - Legends|instruction]] in the ways of [[The Force - Legends|the Force]], eventually being selected as a [[Padawan - Legends|Padawan]] by a [[Jedi Master - Legends|Jedi Master]]. During her apprenticeship, Dree-Tekes was dispatched to the Gran colony world, [[Stend IV]], in order to prevent the [[Army of Life]] from releasing [[Clodhopper|clodhoppers]] on the planet.[^OCH-1]
+A [[Force-sensitive - Legends|Force-sensitive]] [[Gran - Legends|Gran]], Dree-Tekes was a member of the [[Jedi Order - Legends|Jedi Order]]. As a [[Jedi Guardian - Legends|Jedi Guardian]], Dree-Tekes was dispatched to the Gran colony [[Planet - Legends|world]], [[Stend IV]], in order to prevent the [[Army of Life]] from releasing [[Clodhopper|clodhoppers]] on the planet.[^OCH-1]
 
-Upon her arrival on the planet, Dree-Tekes recruited four local Gran militiamen to help her in her attempt to board the terrorist group's delivery ship, the *[[Majestic Gundark]]*. As the [[Freighter - Legends|freighter]] touched down on the planet to deliver its cargo of clodhoppers which were intended to be used in restoring the natural order of the planet, Padawan Dree-Tekes led her allies in a raid on the ship, hoping to destroy the cargo before it could be unloaded.[^OCH-1]
+Upon her arrival on the planet, Dree-Tekes recruited four local Gran militiamen to help her in her attempt to board the [[Terrorist - Legends|terrorist]] group's delivery ship, the *[[Majestic Gundark]]*. As the [[Freighter - Legends|freighter]] touched down on the planet to deliver its cargo of clodhoppers which were intended to be used in restoring the natural order of the planet, Dree-Tekes led her allies in a raid on the ship, hoping to destroy the cargo before it could be unloaded.[^OCH-1]
 
 ## Appearances
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Star clusters in the Slice"
+aliases:
+  - "Category:Star clusters in the Slice"
+source: "https://starwars.fandom.com/wiki/Category:Star_clusters_in_the_Slice"
+revision: 15106774
+archived: 2026-12-22
+categories:
+  - "[[Category - Star clusters by region]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star clusters in the Slice
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

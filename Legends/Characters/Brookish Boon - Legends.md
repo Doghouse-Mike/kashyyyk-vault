@@ -4,8 +4,8 @@ aliases:
   - "Brookish Boon/Legends"
   - "Brookish Boone"
 source: "https://starwars.fandom.com/wiki/Brookish_Boon/Legends"
-revision: 15759803
-archived: 2026-12-02
+revision: 15901342
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Journalists]]"
@@ -94,8 +94,6 @@ While visiting the Galaxies Opera House, Boon kept under his purple Sy Myrthian 
 
 Brookish Boon was first mentioned in "Ando, Sy Myrth Secede," an article included in *[[HoloNet News Vol. 531#45|HoloNet News Vol. 531 #45]]*, on the [[HoloNet News (original website)|Holonet News]] website.[^AndoSecede-4] The article was written by [[Pablo Hidalgo]] and [[Paul Ens]][^credits-15] and was published on [[February 28]], [[2002]].[^HNN45-date-16] Boon was first pictured—in set photos for the then upcoming [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]—in the "[[Prequel Update]]" department of the [[Star Wars Insider 79|seventy-ninth issue]] of the *[[Star Wars Insider]]* magazine,[^Insider79-17] available for subscribers on [[November 23]], [[2004]].[^Date-18]
 
-In the [[2005]] reference book *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*, a Sy Myrthian character who appeared fleetingly in *Star Wars*: Episode III *Revenge of the Sith* was identified as "Brookish Boone." According to that book, "Brookish Boone" attended the [[Galaxies Opera House - Legends|Galaxies Opera House]] performance of [[Squid Lake - Legends|Squid Lake]] in [[19 BBY - Legends|19 BBY]], with a secret recording device hidden beneath her mantilla.[^ROSV-19]
-
 ## Appearances
 
 - ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800)
@@ -111,9 +109,10 @@ In the [[2005]] reference book *[[Star Wars - Revenge of the Sith - The Visual D
 
 ## Sources
 
+- [[Making Episode III Webdocs]] - [Pick-ups & Re-shoots](http://www.starwars.com/hyperspace/member/me3/10.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (First pictured) (Video clip only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[Prequel Update]]" — [[Star Wars Insider 79|*Star Wars Insider* 79]] (First pictured)
+   "[[Prequel Update]]" — [[Star Wars Insider 79|*Star Wars Insider* 79]] (Picture only)
 - [[Making Episode III Webdocs]] - [The Creatures of Episode III](http://www.starwars.com/hyperspace/member/me3/15.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
@@ -141,7 +140,6 @@ In the [[2005]] reference book *[[Star Wars - Revenge of the Sith - The Visual D
 [^HNN45-date-16]: Per [The Official HoloNetNews Discussion Thread](http://boards.theforce.net/posts/6042498) (post by IAmTheDarkSide) on the [[Jedi Council Forums]]' Literature board ([[March 14]], [[2002]]) ([backup link](https://web.archive.org/web/20220914072556/https://boards.theforce.net/threads/the-official-holonetnews-discussion-thread.5990764/page-4#post-6042498)), [[HoloNet News Vol. 531 47|*HoloNet News Vol. 531* #47]] was released on [[March 14]], [[2002]]. As [[HoloNet News (original website)|HoloNet News]] segments were published weekly, and ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [A Closer Look](https://web.archive.org/web/20130107024028/http://www.holonetnews.com/45) — [[HoloNet News Vol. 531 45|*HoloNet News Vol. 531* #45]]  ([original site](http://www.holonetnews.com/45) is defunct) was published two issues prior, it must have been released on [[February 28]] of the same year.
 [^Insider79-17]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Prequel Update]]" — [[Star Wars Insider 79|*Star Wars Insider* 79]]
 [^Date-18]: [Wookiees Roar Triumphant in *Star Wars Insider* #79](https://web.archive.org/web/20080604034326/https://www.starwars.com/community/fanclub/mag/news20041116.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20041116.html) is defunct)
-[^ROSV-19]: *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 
 In other languages
 

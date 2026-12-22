@@ -1,11 +1,17 @@
 ---
 title: "Category:Svivreni"
+aliases:
+  - "Category:Svivreni"
+source: "https://starwars.fandom.com/wiki/Category:Svivreni"
+revision: 12001306
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Svivreni
+This category is for [[Svivreni]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

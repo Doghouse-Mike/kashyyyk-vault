@@ -1,15 +1,25 @@
 ---
 title: "Category:Starfighter tactics"
+aliases:
+  - "Category:Starfighter tactics"
+source: "https://starwars.fandom.com/wiki/Category:Starfighter_tactics"
+revision: 13390377
+archived: 2026-12-22
+categories:
+  - "[[Category - Combat tactics]]"
+kind: "Tactics"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Starfighter|starfighter]] tactics.
 
-# Starfighter tactics
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%9C%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (102)
+## Pages in this category (104)
 
 - [[A-wing Slash]]
 - [[A-wing Slash - Legends|A-wing Slash/Legends]]
@@ -61,7 +71,8 @@ tags:
 - [[Jinking - Legends|Jinking/Legends]]
 - [[Kestrel's Dive (maneuver)]]
 - [[Kettch's Drill]]
-- [[Koiogran turn]]
+- [[Koiogran turn (2)|Koiogran turn]]
+- [[Koiogran turn - Legends|Koiogran turn/Legends]]
 - [[L'ulo Stand]]
 - [[Lag Pursuit]]
 - [[Loran Spitball]]
@@ -83,7 +94,8 @@ tags:
 - [[Scissors (tactic)]]
 - [[Scissors (tactic) - Legends|Scissors (tactic)/Legends]]
 - [[Screen formation]]
-- [[Segnor's Loop]]
+- [[Segnor's Loop (2)|Segnor's Loop]]
+- [[Segnor's Loop - Legends|Segnor's Loop/Legends]]
 - [[Shield trio]]
 - [[Silerian Stall]]
 - [[Skywalker Loop]]

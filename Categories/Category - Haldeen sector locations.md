@@ -1,11 +1,18 @@
 ---
 title: "Category:Haldeen sector locations"
+aliases:
+  - "Category:Haldeen sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Haldeen_sector_locations"
+revision: 14861419
+archived: 2026-12-21
+categories:
+  - "[[Category - Colonies locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Haldeen sector locations
+Locations in the [[Haldeen sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

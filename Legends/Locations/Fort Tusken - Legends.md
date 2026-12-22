@@ -4,8 +4,8 @@ aliases:
   - "Fort Tusken/Legends"
   - "Tusken Fort"
 source: "https://starwars.fandom.com/wiki/Fort_Tusken/Legends"
-revision: 15800697
-archived: 2026-12-02
+revision: 15890303
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Tatooine locations]]"
@@ -31,7 +31,7 @@ tags:
 > | **General information** | |
 > | Constructed | [[98 BBY]][^SoT-1] |
 > | Destroyed | [[95 BBY]][^SoT-1] |
-> | Location | [[Jundland Wastes - Legends\|Jundland Wastes]], [[Tatooine - Legends\|Tatooine]] |
+> | Location | [[Tusken Canyon]], [[Jundland Wastes - Legends\|Jundland Wastes]], [[Tatooine - Legends\|Tatooine]][^Manhunt-2] |
 > | **Chronological and political information** | |
 > | Affiliation | • [[Adar Tallon - Legends\|Adar Tallon]][^Manhunt-2]<br>• [[Mercenary - Legends\|Mercenaries]]<br>• [[Tusken Raider - Legends\|Tusken Raiders]] |
 
@@ -40,7 +40,7 @@ tags:
 > ―From a personal voice recorder found in a [[Jawa - Legends|Jawa]] junk sale
 >
 
-**Fort Tusken**, originally known as **Tusken**, was a settlement on [[Tatooine - Legends|Tatooine]] that was founded [[98 BBY]]. It was situated on the northern edge of the [[Jundland Wastes - Legends|Jundland Wastes]] near the [[Tusken March - Legends|Tusken March]]. It was named after an [[Tusken (island)|island]] on [[Bestine IV - Legends|Bestine IV]].
+**Fort Tusken**, originally known as **Tusken**, was a settlement on [[Tatooine - Legends|Tatooine]] that was founded [[98 BBY]]. It overlooked a former settlement in [[Tusken Canyon]], and was situated on the northern edge of the [[Jundland Wastes - Legends|Jundland Wastes]] near the [[Tusken March - Legends|Tusken March]]. It was named after an [[Tusken (island)|island]] on [[Bestine IV - Legends|Bestine IV]].
 
 ## History
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Star Tours (real-world)"
+aliases:
+  - "Category:Star Tours (real-world)"
+source: "https://starwars.fandom.com/wiki/Category:Star_Tours_(real-world)"
+revision: 14241079
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Star Tours (real-world)|*Star Tours* (real-world)]] and related articles.
 
-# Star Tours (real-world)
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Tours)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

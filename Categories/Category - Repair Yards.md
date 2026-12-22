@@ -1,11 +1,18 @@
 ---
 title: "Category:Repair Yards"
+aliases:
+  - "Category:Repair Yards"
+source: "https://starwars.fandom.com/wiki/Category:Repair_Yards"
+revision: 15198799
+archived: 2026-12-22
+categories:
+  - "[[Category - Shipyard space stations]]"
+  - "[[Category - Space stations by class]]"
+  - "[[Category - Telgorn Corporation products]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Repair Yards
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

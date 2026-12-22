@@ -1,11 +1,17 @@
 ---
 title: "Category:Termites"
+aliases:
+  - "Category:Termites"
+source: "https://starwars.fandom.com/wiki/Category:Termites"
+revision: 15240937
+archived: 2026-12-22
+categories:
+  - "[[Category - Insects]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Termites
+This category is for [[Termite|termites]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

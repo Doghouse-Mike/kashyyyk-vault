@@ -1,19 +1,20 @@
 ---
 title: "Svivren"
 source: "https://starwars.fandom.com/wiki/Svivren"
-revision: 15868677
-archived: 2026-12-02
+revision: 15899335
+archived: 2026-12-21
 categories:
-  - "[[Category - Astronomical objects in the Outer Rim Territories]]"
-  - "[[Category - Astronomical objects in the Trailing Sectors]]"
   - "[[Category - Canon articles]]"
+  - "[[Category - Galactic Empire planets]]"
   - "[[Category - Galactic Frontier locations]]"
   - "[[Category - Locations along the Five Veils Route]]"
   - "[[Category - Locations in grid square O-19]]"
-  - "[[Category - New Republic astronomical objects]]"
+  - "[[Category - New Republic planets]]"
   - "[[Category - Occlusion Zone locations]]"
+  - "[[Category - Planets in the Outer Rim Territories]]"
+  - "[[Category - Planets in the Trailing Sectors]]"
   - "[[Category - Svivreni sector locations]]"
-  - "[[Category - Terrestrial astronomical objects]]"
+  - "[[Category - Terrestrial planets]]"
 counterpart: "[[Svivren - Legends]]"
 region:
   - "[[Outer Rim Territories]]"
@@ -30,6 +31,7 @@ trade_routes:
 class:
   - "Terrestrial"
 affiliation:
+  - "[[Galactic Empire]]"
   - "[[New Republic]]"
 continuity: "Canon"
 kind: "Planets"
@@ -50,17 +52,24 @@ tags:
 > | Grid square | [[Standard Galactic Grid\|O-19]][^Appendix-1] |
 > | Trade routes | [[Five Veils Route]][^FiveVeils-5] |
 > | **Physical information** | |
-> | Class | Terrestrial[^MandoVG-6] |
+> | Class | Terrestrial[^Pilots-6] |
 > | **Societal information** | |
-> | Affiliation | [[New Republic]][^MandoVG-6] |
+> | Affiliation | • [[Galactic Empire]][^Pilots-6]<br>• [[New Republic]][^MandoVG-7] |
 
-**Svivren** was a terrestrial astronomical object located in the [[Svivren system]], which was within the [[Outer Rim Territories]]' [[Svivreni sector]]. The celestial body became part of the [[Occlusion Zone]] following its [[Deployment of the stormseeds|formation]] in [[230 BBY]] and was sealed behind a [[Stormwall|barrier]] preventing [[Hyperspace|hyperspace]] travel. In [[228 BBY]], the [[Mission to Planet X (Jedi Order)|Stormwall's fall]] dissolved the Occlusion Zone. Between [[4 ABY]] and [[9 ABY]], a [[Klatooinian]] raider [[Klatooinian raiders|tribe]] engaged in a [[Strike on Svivren|strike]] on Svivren using their [[AT-ST Raider]].
+> "*There was a pilot I lost touch with years ago called Ghero Jal, who was forced to crash during a recon mission to Svivren. That was a hyper-loyal Imperial planet with no rebel cells that he could find. So, he spent months working part-time jobs to save up enough credits to escape and make his way back to the Alliance.*"
+>
+> ―Wedge Antilles, *Star Pilots: A History of Space Combat*
+>
+
+**Svivren** was a terrestrial [[Planet|planet]] located in the [[Svivren system]], which was within the [[Outer Rim Territories]]' [[Svivreni sector]]. The celestial body became part of the [[Occlusion Zone]] following its [[Deployment of the stormseeds|formation]] in [[230 BBY]] and was sealed behind a [[Stormwall|barrier]] preventing [[Hyperspace|hyperspace]] travel. In [[228 BBY]], the [[Mission to Planet X (Jedi Order)|Stormwall's fall]] dissolved the Occlusion Zone. During the [[Galactic Civil War]], [[Alliance to Restore the Republic|Rebel Alliance]] [[RZ-1 A-wing interceptor|A-wings]] attacked [[Galactic Empire]] [[TIE - ln space superiority starfighter|TIE fighters]] with [[Ion missile|ion missiles]] near Svivren. One [[Unidentified TIE pilot (Duran Polt)|TIE fighter pilot]] was struck by a missile and left behind when his systems were taken offline. At another point during the war, [[Rebel pilot|rebel pilot]] [[Ghero Jal]] crashed on Svivren and worked part-time jobs until he saved up enough [[Galactic Credit Standard|credits]] to escape the planet. Between [[4 ABY]] and [[9 ABY]], a [[Klatooinian]] raider [[Klatooinian raiders|tribe]] engaged in a [[Strike on Svivren|strike]] on Svivren using their [[AT-ST Raider]].
 
 ## Description
 
-The terrestrial celestial body Svivren[^MandoVG-6] was located in the [[Svivren system]] of the [[Svivreni sector]], within the [[Outer Rim Territories]][^Appendix-1] and the [[Trailing Sectors]].[^TrailingSectors-4] The [[Star system|star system]] was situated in grid square O-19 of the [[Standard Galactic Grid]].[^Appendix-1] It was the endpoint[^Map-7] of a branch of the [[Five Veils Route]][^FiveVeils-5] that connected it to the [[Chagar system]].[^Map-7]
+The terrestrial [[Planet|planet]] Svivren[^Pilots-6] was located in the [[Svivren system]] of the [[Svivreni sector]], within the [[Outer Rim Territories]][^Appendix-1] and the [[Trailing Sectors]].[^TrailingSectors-4] The [[Star system|star system]] was situated in grid square O-19 of the [[Standard Galactic Grid]].[^Appendix-1] It was the endpoint[^Map-8] of a branch of the [[Five Veils Route]][^FiveVeils-5] that connected it to the [[Chagar system]].[^Map-8]
 
 ## History
+
+### High Republic Era
 
 ![The Svivren system fell within the Occlusion Zone established by the Nihil (emblem pictured).|250](https://static.wikia.nocookie.net/starwars/images/4/45/NihilEye-PhaseIII.svg/revision/latest)
 
@@ -69,15 +78,33 @@ The terrestrial celestial body Svivren[^MandoVG-6] was located in the [[Svivren 
 
 The Svivren system fell within the Occlusion Zone established by the Nihil (emblem pictured).
 
-During the [[High Republic Era]], the [[Galactic Republic]] designated a section of the Outer Rim—which included Svivren—as the [[Galactic Frontier]], locations considered removed far enough from the [[The galaxy|galaxy's]] center to send [[Scout|explorers]] there.[^Chronicles-2] In [[230 BBY]], the [[Nihil]] [[Pirate|marauders]] [[Deployment of the stormseeds|formed]] the [[Occlusion Zone]]—an area of [[Realspace|space]] in the Outer Rim's Frontier that was situated behind the [[Stormwall]] barrier preventing [[Hyperspace|hyperspace]] travel.[^Character-Encyclopedia-8]
+During the [[High Republic Era]], the [[Galactic Republic]] designated a section of the Outer Rim—which included Svivren—as the [[Galactic Frontier]], locations considered removed far enough from the [[The galaxy|galaxy's]] center to send [[Scout|explorers]] there.[^Chronicles-2] In [[230 BBY]], the [[Nihil]] [[Pirate|marauders]] [[Deployment of the stormseeds|formed]] the [[Occlusion Zone]]—an area of [[Realspace|space]] in the Outer Rim's Frontier that was situated behind the [[Stormwall]] barrier preventing [[Hyperspace|hyperspace]] travel.[^Character-Encyclopedia-9]
 
-As one of the systems in the Occlusion Zone, the Svivren system—which included Svivren[^AcolyteVG-3]—was cut off from the rest of Republic space, and the worlds within it were forced to [[Currency|pay]] tributes to the Nihil.[^EOD-9] In [[228 BBY]],[^TrialsDate-10] the Nihil surrendered to the Republic following the [[Mission to Planet X (Jedi Order)|Stormwall barrier's fall]], which dissolved the Occlusion Zone as a territory. The worlds of the Occlusion Zone were welcomed back into the Republic if they wished to rejoin. However, some opted to retain their independence, while others remained under the control of individual Nihil [[Warlord|warlords]].[^TOTJ-11]
+As one of the systems in the Occlusion Zone, the Svivren system—which included Svivren[^AcolyteVG-3]—was cut off from the rest of Republic space, and the worlds within it were forced to [[Currency|pay]] tributes to the Nihil.[^EOD-10] In [[228 BBY]],[^TrialsDate-11] the Nihil surrendered to the Republic following the [[Mission to Planet X (Jedi Order)|Stormwall barrier's fall]], which dissolved the Occlusion Zone as a territory. The worlds of the Occlusion Zone were welcomed back into the Republic if they wished to rejoin. However, some opted to retain their independence, while others remained under the control of individual Nihil [[Warlord|warlords]].[^TOTJ-12]
 
-Between [[4 ABY]] and [[9 ABY]],[^MandoDate-12] a [[Klatooinian raiders|tribe]] of [[Klatooinian]] raiders acquired and modified an [[All Terrain Scout Transport]] that became known as the [[AT-ST Raider]]. During that time, they used it to engage in strikes on several locations, including on [[Strike on Svivren|Svivren]].[^MandoVG-6] In 9 [['ABY-BBY' dating system|ABY]],[^MandoDate2-13] Svivren was part of the [[New Republic]]'s territories.[^MandoVG-6]
+### Galactic Civil War
+
+> "*I was out near Svivren once when we got jumped by some A-wings. They fired off some of those missiles and then jumped straight out of the system again before they even hit us.*"
+>
+> ―Duran Polt, in an interview with Arhul Hextrophon
+>
+
+![A-wings (example pictured) attacked TIE fighters near Svivren.|250](https://static.wikia.nocookie.net/starwars/images/8/8d/A-wing_DICE.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> A-wings (example pictured) attacked TIE fighters near Svivren.
+
+A-wings (example pictured) attacked TIE fighters near Svivren.
+
+During the [[Galactic Civil War]] between the [[Galactic Empire]] and the [[Alliance to Restore the Republic|Rebel Alliance]], a group of Alliance [[RZ-1 A-wing interceptor|A-wing]] [[Starfighter|starfighters]] attacked Imperial [[TIE - ln space superiority starfighter|TIE fighters]] with [[Ion missile|ion missiles]] near Svivren. The A-wings jumped out of the system before the missiles hit, and one of the TIEs was struck in the [[Hull|hull]]. As local command did not want to send a [[Shuttle|shuttle]] into a possible trap, the fighter's [[Unidentified TIE pilot (Duran Polt)|pilot]] was left behind. As one TIE pilot, [[Duran Polt]], flew past the abandoned pilot while leaving, the pilot hammered on his TIE's [[Viewport|viewport]]. At another point during the war, [[Rebel pilot|rebel pilot]] [[Ghero Jal]] was forced to crash during a [[Recon mission to Svivren|recon mission to Svivren]]. The planet was loyal to the Empire and had no [[Rebel cell|rebel cells]] that Jal could find, so he spent [[Standard month|months]] working part-time jobs until he saved up enough [[Galactic Credit Standard|credits]] to escape and rejoin the Alliance.[^Pilots-6]
+
+Between [[4 ABY]] and [[9 ABY]],[^MandoDate-13] a [[Klatooinian raiders|tribe]] of [[Klatooinian]] raiders acquired and modified an [[All Terrain Scout Transport]] that became known as the [[AT-ST Raider]]. During that time, they used it to engage in strikes on several locations, including on [[Strike on Svivren|Svivren]].[^MandoVG-7] In 9 [['ABY-BBY' dating system|ABY]],[^MandoDate2-14] Svivren was part of the [[New Republic]]'s territories.[^MandoVG-7]
+
+At some point after the Galactic Civil War [[Galactic Concordance|ended]][^Pilots-6] in [[5 ABY]],[^Timelines-15] Polt was interviewed by former rebel [[Arhul Hextrophon]] and spoke about the A-wing attack near Svivren. The interview was intended to be used at the canceled exhibition [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] at the [[Museum for Galactic Conflict|Museum of Galactic Conflict]] on the planet [[Coruscant]]. After the [[Battle of Exegol]][^Pilots-6] of [[35 ABY]],[^Timelines-15] former rebel pilot [[Wedge Antilles]] included Polt's interview mentioning Svivren in his [[Book|book]], also titled [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]], written with the help of the [[Protocol droid|protocol droid]] [[M-3PO (Emtrey)|M-3PO]]. In the same book, Antilles also mentioned Jal's escape from Svivren.[^Pilots-6]
 
 ## Behind the scenes
 
-Svivren was first introduced into the current *[[Star Wars]]* [[Canon|canon]] on a [[Galaxy|galactic]] map in in "[[Where in the Galaxy Are the Worlds of Star Wars - The Force Awakens_|Where in the Galaxy Are the Worlds of *Star Wars: The Force Awakens*?]]," an article written by [[Mark Newbold]] and published on [[StarWars.com]] on [[January 29]], [[2016]].[^WhereTFA-14] The [[2026]] reference book by *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]* by [[Pablo Hidalgo]] subsequently first described it as a distinct celestial body.[^MandoVG-6] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the [[Planet - Legends|planet]] [[Svivren - Legends|Svivren]] was first mentioned in *[[The Last Command]]*, a [[1993]] novel written by [[Timothy Zahn]] as the third volume of *[[Star Wars - The Thrawn Trilogy|Star Wars: The Thrawn Trilogy]]*.[^TLC-15] The world first appeared in the [[1998]] [[LucasArts]] [[Star Wars video games|video gane]] [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]].[^Rebellion-16]
+Svivren was first introduced into the current *[[Star Wars]]* [[Canon|canon]] on a [[Galaxy|galactic]] map in in "[[Where in the Galaxy Are the Worlds of Star Wars - The Force Awakens_|Where in the Galaxy Are the Worlds of *Star Wars: The Force Awakens*?]]," an article written by [[Mark Newbold]] and published on [[StarWars.com]] on [[January 29]], [[2016]].[^WhereTFA-16] The [[2026]] reference book by *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]* by [[Pablo Hidalgo]] subsequently first described it as a distinct celestial body.[^MandoVG-7] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the [[Planet - Legends|planet]] [[Svivren - Legends|Svivren]] was first mentioned in *[[The Last Command]]*, a [[1993]] novel written by [[Timothy Zahn]] as the third volume of *[[Star Wars - The Thrawn Trilogy|Star Wars: The Thrawn Trilogy]]*.[^TLC-17] The world first appeared in the [[1998]] [[LucasArts]] [[Star Wars video games|video gane]] [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]].[^Rebellion-18]
 
 ## Sources
 
@@ -95,15 +122,17 @@ Svivren was first introduced into the current *[[Star Wars]]* [[Canon|canon]] on
 [^Chronicles-2]: *[[Star Wars - The High Republic - Chronicles of the Jedi|Star Wars: The High Republic: Chronicles of the Jedi]]* — Based on corresponding data for the [[Occlusion Zone]]
 [^AcolyteVG-3]: *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]* — Based on corresponding data for the [[Svivren system]]
 [^TrailingSectors-4]: [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) places the [[Svivren system]], and therefore Svivren, in the area of [[Realspace|space]]  [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]] ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map)) establishes to be part of what *[[Star Wars - The Galactic Explorer's Guide|Star Wars: The Galactic Explorer's Guide]]* identifies as the [[Trailing Sectors]].
-[^FiveVeils-5]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]]. This assumes that the name "[[Five Veils Route]]," as used in "[[Bespin and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*, applies to the [[Canon|canon]] [[Hyperspace route|hyperspace route]] depicted on the map that matches the depiction of the [[Star Wars Legends|*Star Wars* Legends]] [[Five Veils Route - Legends|route]] with the same name in per  [[Jason Fry]] ([@jasoncfry.bsky.social](https://bsky.app/profile/jasoncfry.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/jasoncfry.bsky.social/post/3lesrzmvktc2q) on [[January 3]], [[2025]]): "They are indeed the same. Same galaxy, same map. In the rare event something needs to be changed, it will be discussed." ([backup link](https://ghostarchive.org/archive/yFCnL)) (screenshot) (In response to: Hi @jasoncfry.bsky.social, was hoping you could confirm for Wookieepedia purposes that the hyperspace routes depicted on the Galaxy Map given out at Celebration are intended to be the same routes as in Legends. Sorry to bother, but would make our lives much easier to have it confirmed!)
-[^MandoVG-6]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
-[^Map-7]: [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]] ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map))
-[^Character-Encyclopedia-8]: *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]*
-[^EOD-9]: *[[The High Republic - The Eye of Darkness|The High Republic: The Eye of Darkness]]*
-[^TrialsDate-10]: Chapters 5–23 of *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]*, which feature the [[Nihil]]'s surrender, are set immediately before and concurrent to the [[Battle of Eriadu]], which takes place in [[228 BBY]] per the reasoning here.
-[^TOTJ-11]: *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]*
-[^MandoDate-12]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 4 - Sanctuary|Chapter 4: Sanctuary]]" to [[9 ABY]]. *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]* establishes that the [[Klatooinian|Klatooinians]] acquired the [[AT-ST Raider]] and engaged in a [[Strike on Svivren|strike]] on Svivren in the five [[Standard year|years]] they had the [[All Terrain Scout Transport]]. As the AT-ST Raider was destroyed during "Chapter 4: The Sanctuary" in 9 [['ABY-BBY' dating system|ABY]], the Svivren strike must have taken place at some point between [[4 ABY]] and 9 ABY.
-[^MandoDate2-13]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]* depicts the state of [[The galaxy|the galaxy]] during the events of [[The Mandalorian Season One|Seasons One]] through [[The Mandalorian Season Three|Three]] of *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*, which take place in [[9 ABY]] per the reasoning here.
-[^WhereTFA-14]: [[Where in the Galaxy Are the Worlds of Star Wars - The Force Awakens_|Where in the Galaxy Are the Worlds of *Star Wars: The Force Awakens*?]] on [[StarWars.com]] ([article](https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-star-wars-the-force-awakens)) ([backup link](https://web.archive.org/web/20170706053829/https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-star-wars-the-force-awakens))
-[^TLC-15]: *[[The Last Command]]*
-[^Rebellion-16]: [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]]
+[^FiveVeils-5]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]]. This assumes that the name "[[Five Veils Route]]," as used in "[[Bespin and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*, applies to the [[Canon|canon]] [[Hyperspace route|hyperspace route]] depicted on the map that matches the depiction of the [[Star Wars Legends|*Star Wars* Legends]] [[Five Veils Route - Legends|route]] with the same name in per  [[Jason Fry]] ([@jasoncfry.bsky.social](https://bsky.app/profile/jasoncfry.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/jasoncfry.bsky.social/post/3lesrzmvktc2q) on [[January 3]], [[2025]]): "They are indeed the same. Same galaxy, same map. In the rare event something needs to be changed, it will be discussed." ([backup link](https://ghostarchive.org/archive/yFCnL)) (screenshot) (In response to: Hi @jasoncfry.bsky.social, was hoping you could confirm for Wookieepedia purposes that the hyperspace routes depicted on the Galaxy Map given out at Celebration are intended to be the same routes as in Legends. Sorry to bother, but would make our lives much easier to have it confirmed!)
+[^Pilots-6]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^MandoVG-7]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
+[^Map-8]: [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]] ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map))
+[^Character-Encyclopedia-9]: *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]*
+[^EOD-10]: *[[The High Republic - The Eye of Darkness|The High Republic: The Eye of Darkness]]*
+[^TrialsDate-11]: Chapters 5–23 of *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]*, which feature the [[Nihil]]'s surrender, are set immediately before and concurrent to the [[Battle of Eriadu]], which takes place in [[228 BBY]] per the reasoning here.
+[^TOTJ-12]: *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]*
+[^MandoDate-13]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 4 - Sanctuary|Chapter 4: Sanctuary]]" to [[9 ABY]]. *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]* establishes that the [[Klatooinian|Klatooinians]] acquired the [[AT-ST Raider]] and engaged in a [[Strike on Svivren|strike]] on Svivren in the five [[Standard year|years]] they had the [[All Terrain Scout Transport]]. As the AT-ST Raider was destroyed during "Chapter 4: The Sanctuary" in 9 [['ABY-BBY' dating system|ABY]], the Svivren strike must have taken place at some point between [[4 ABY]] and 9 ABY.
+[^MandoDate2-14]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]* depicts the state of [[The galaxy|the galaxy]] during the events of [[The Mandalorian Season One|Seasons One]] through [[The Mandalorian Season Three|Three]] of *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*, which take place in [[9 ABY]] per the reasoning here.
+[^Timelines-15]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^WhereTFA-16]: [[Where in the Galaxy Are the Worlds of Star Wars - The Force Awakens_|Where in the Galaxy Are the Worlds of *Star Wars: The Force Awakens*?]] on [[StarWars.com]] ([article](https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-star-wars-the-force-awakens)) ([backup link](https://web.archive.org/web/20170706053829/https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-star-wars-the-force-awakens))
+[^TLC-17]: *[[The Last Command]]*
+[^Rebellion-18]: [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]]

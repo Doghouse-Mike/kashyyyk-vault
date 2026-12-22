@@ -1,11 +1,17 @@
 ---
 title: "Category:Personnel of Delak Krennel's regime"
+aliases:
+  - "Category:Personnel of Delak Krennel's regime"
+source: "https://starwars.fandom.com/wiki/Category:Personnel_of_Delak_Krennel's_regime"
+revision: 13784641
+archived: 2026-12-22
+categories:
+  - "[[Category - Ciutric Hegemony]]"
+  - "[[Category - Imperial warlord personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Personnel of Delak Krennel's regime
+Personnel of [[Delak Krennel]]'s [[Ciutric Hegemony]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

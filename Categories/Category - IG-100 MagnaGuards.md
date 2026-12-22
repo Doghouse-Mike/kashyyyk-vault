@@ -1,11 +1,23 @@
 ---
 title: "Category:IG-100 MagnaGuards"
+aliases:
+  - "Category:IG-100 MagnaGuards"
+source: "https://starwars.fandom.com/wiki/Category:IG-100_MagnaGuards"
+revision: 14129043
+archived: 2026-12-21
+categories:
+  - "[[Category - Battle droids]]"
+  - "[[Category - Bodyguard droids]]"
+  - "[[Category - Droids by model]]"
+  - "[[Category - IG-series droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# IG-100 MagnaGuards
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:IG-100_%E1%83%9B%E1%83%90%E1%83%92%E1%83%9C%E1%83%90%E1%83%92%E1%83%A3%E1%83%A8%E1%83%90%E1%83%92%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:IG-100_MagnaGardiyanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

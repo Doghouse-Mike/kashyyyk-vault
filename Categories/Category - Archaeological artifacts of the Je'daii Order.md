@@ -1,11 +1,17 @@
 ---
 title: "Category:Archaeological artifacts of the Je'daii Order"
+aliases:
+  - "Category:Archaeological artifacts of the Je'daii Order"
+source: "https://starwars.fandom.com/wiki/Category:Archaeological_artifacts_of_the_Je'daii_Order"
+revision: 13602992
+archived: 2026-12-21
+categories:
+  - "[[Category - Archaeological artifacts by culture]]"
+  - "[[Category - Je'daii culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Archaeological artifacts of the Je'daii Order
+This category is for **[[Archaeology - Legends|archaeological]] artifacts** of the [[Je'daii Order]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

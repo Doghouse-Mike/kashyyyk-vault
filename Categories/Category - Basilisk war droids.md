@@ -1,11 +1,17 @@
 ---
 title: "Category:Basilisk war droids"
+aliases:
+  - "Category:Basilisk war droids"
+source: "https://starwars.fandom.com/wiki/Category:Basilisk_war_droids"
+revision: 14131274
+archived: 2026-12-21
+categories:
+  - "[[Category - Battle droids]]"
+  - "[[Category - Droids by model]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Basilisk war droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

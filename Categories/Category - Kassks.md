@@ -1,11 +1,17 @@
 ---
 title: "Category:Kassks"
+aliases:
+  - "Category:Kassks"
+source: "https://starwars.fandom.com/wiki/Category:Kassks"
+revision: 13314627
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kassks
+[[Kassk|Kassks]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,29 @@
 ---
 title: "Category:Philosophers"
+aliases:
+  - "Category:Philosophers"
+source: "https://starwars.fandom.com/wiki/Category:Philosophers"
+revision: 13876231
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for philosophers.
 
-# Philosophers
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Philosophen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Fil%C3%B3sofos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Philosophes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%98%E1%83%9A%E1%83%9D%E1%83%A1%E1%83%9D%E1%83%A4%E1%83%9D%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Filozoflar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (75)
+## Pages in this category (76)
 
 - [[Agapos the Ninth]]
 - [[Amin Galingal]]
@@ -20,6 +34,7 @@ tags:
 - [[Bucrkam Inney]]
 - [[Budhila Hestilic Amura]]
 - [[Canivar]]
+- [[Category - Four Sages of Dwartii|Category:Four Sages of Dwartii]]
 - [[Codus Romanthus]]
 - [[Collus (philosopher)]]
 - [[Corrimias]]

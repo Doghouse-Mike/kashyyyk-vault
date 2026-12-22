@@ -1,9 +1,10 @@
 ---
 title: "Remote relay beacon"
 source: "https://starwars.fandom.com/wiki/Remote_relay_beacon"
-revision: 13675127
-archived: 2026-12-02
+revision: 15895983
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Laser communications]]"
   - "[[Category - Legends articles]]"
 continuity: "Legends"

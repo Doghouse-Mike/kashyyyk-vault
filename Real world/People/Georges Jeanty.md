@@ -1,8 +1,8 @@
 ---
 title: "Georges Jeanty"
 source: "https://starwars.fandom.com/wiki/Georges_Jeanty"
-revision: 14644801
-archived: 2026-12-02
+revision: 15893055
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book pencillers]]"
@@ -19,4 +19,5 @@ tags:
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Georges_Jeanty)
 - [Türkçe](https://starwarsturkiye.com/wiki/Georges_Jeanty)

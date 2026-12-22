@@ -1,19 +1,28 @@
 ---
 title: "Category:Organizations of Dac"
+aliases:
+  - "Category:Organizations of Dac"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Dac"
+revision: 14943926
+archived: 2026-12-22
+categories:
+  - "[[Category - Mon Calamari culture]]"
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Dac
+This category is for organizations of [[Mon Cala|Dac]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (29)
+## Pages in this category (30)
 
 - [[Calamari Council]]
 - [[Calamari Council - Legends|Calamari Council/Legends]]
 - [[Calamari Shuttles]]
+- [[Category - Mon Calamari military units|Category:Mon Calamari military units]]
 - [[Court Of Justice]]
 - [[Crystal Reef Amusement and Tourism Council]]
 - [[Dac Extremists]]

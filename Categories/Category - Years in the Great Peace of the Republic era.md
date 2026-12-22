@@ -1,11 +1,21 @@
 ---
 title: "Category:Years in the Great Peace of the Republic era"
+aliases:
+  - "Category:Years in the Great Peace of the Republic era"
+source: "https://starwars.fandom.com/wiki/Category:Years_in_the_Great_Peace_of_the_Republic_era"
+revision: 15463334
+archived: 2026-12-22
+categories:
+  - "[[Category - Years by chronological era - Legends]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for years in the [[Great Peace of the Republic]] ([[1000 BBY - Legends|1000 BBY]]–[[22 BBY - Legends|22 BBY]]).
 
-# Years in the Great Peace of the Republic era
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:A%C3%B1os_en_la_era_de_la_Gran_Paz_de_la_Rep%C3%BAblica)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cumhuriyet_Devrinin_B%C3%BCy%C3%BCk_Bar%C4%B1%C5%9F_y%C4%B1llar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

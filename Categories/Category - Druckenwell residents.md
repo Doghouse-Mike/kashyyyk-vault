@@ -1,11 +1,17 @@
 ---
 title: "Category:Druckenwell residents"
+aliases:
+  - "Category:Druckenwell residents"
+source: "https://starwars.fandom.com/wiki/Category:Druckenwell_residents"
+revision: 7122910
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Druckenwell residents
+This category is for residents of the [[Planet - Legends|planet]] [[Druckenwell - Legends|Druckenwell]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

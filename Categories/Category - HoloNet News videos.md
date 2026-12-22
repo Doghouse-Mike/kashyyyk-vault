@@ -1,11 +1,17 @@
 ---
 title: "Category:HoloNet News videos"
+aliases:
+  - "Category:HoloNet News videos"
+source: "https://starwars.fandom.com/wiki/Category:HoloNet_News_videos"
+revision: 12545333
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars media by type]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# HoloNet News videos
+This category is for [[HoloNet News]] videos.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

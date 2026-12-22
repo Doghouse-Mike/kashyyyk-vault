@@ -1,15 +1,25 @@
 ---
 title: "Category:Communications networks"
+aliases:
+  - "Category:Communications networks"
+source: "https://starwars.fandom.com/wiki/Category:Communications_networks"
+revision: 10995586
+archived: 2026-12-21
+categories:
+  - "[[Category - Communications]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for communications networks.
 
-# Communications networks
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%99%E1%83%9D%E1%83%9B%E1%83%A3%E1%83%9C%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%9D_%E1%83%A5%E1%83%A1%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (34)
+## Pages in this category (35)
 
 - [[Alliance.reb]]
 - [[Baobab HoloNet]]
@@ -20,6 +30,7 @@ tags:
 - [[Comnet]]
 - [[Control Brain Network]]
 - [[DarkNet]]
+- [[DarkNet - Legends|DarkNet/Legends]]
 - [[DS-1OBS Network]]
 - [[Elrood Planetary Communication Net]]
 - [[FiNet]]

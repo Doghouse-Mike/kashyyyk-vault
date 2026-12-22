@@ -1,11 +1,16 @@
 ---
 title: "Category:Super Shape Golden Books"
+aliases:
+  - "Category:Super Shape Golden Books"
+source: "https://starwars.fandom.com/wiki/Category:Super_Shape_Golden_Books"
+revision: 13623337
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends Golden Books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Super Shape Golden Books
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

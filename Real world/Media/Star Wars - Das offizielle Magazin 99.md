@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 99"
 aliases:
   - "Star Wars - The Official Magazine 99"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_99"
-revision: 15695298
-archived: 2026-12-03
+revision: 15890613
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - Canon media]]"
@@ -105,3 +105,7 @@ Miscellanea
    [Star Wars - Das offizielle Magazin 99](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-99-ydoswm00320) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230223141713/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-99-ydoswm00320))
 
 - [*Jedipedia* in the Official Star Wars Magazine 99](https://www.jedipedia.net/wiki/Jedipedia:OSWM_99) on [www.jedipedia.net](https://www.jedipedia.net) ([backup link](https://web.archive.org/web/20240218141713/https://www.jedipedia.net/wiki/Jedipedia:OSWM_99))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_99)

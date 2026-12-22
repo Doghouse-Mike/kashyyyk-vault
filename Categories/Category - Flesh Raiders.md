@@ -1,11 +1,18 @@
 ---
 title: "Category:Flesh Raiders"
+aliases:
+  - "Category:Flesh Raiders"
+source: "https://starwars.fandom.com/wiki/Category:Flesh_Raiders"
+revision: 12004709
+archived: 2026-12-21
+categories:
+  - "[[Category - Flesh Raider culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Flesh Raiders
+This category is for [[Flesh Raider|Flesh Raiders]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

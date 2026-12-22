@@ -1,8 +1,8 @@
 ---
 title: "Battle of Bal'demnic"
 source: "https://starwars.fandom.com/wiki/Battle_of_Bal'demnic"
-revision: 15795173
-archived: 2026-12-02
+revision: 15889674
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Bal'demnic]]"
@@ -71,7 +71,7 @@ The battle was first briefly glimpsed in [[Chapter 22 (Star Wars - Clone Wars)|*
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [The Making of Bal'demnic: The Island Planet](https://web.archive.org/web/20100324061129/https://blogs.starwars.com/arfmaul/7) — [[Arf Maul]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/arfmaul/7) is defunct)
-- [[Star Wars - The Official Starships & Vehicles Collection 2|*Star Wars: The Official Starships & Vehicles Collection* 2]]
+- [[Star Wars - The Official Starships & Vehicles Collection 2|*Star Wars: The Official Starships & Vehicles Collection* 2]] [[Star Wars A–Z|Star Wars A–Z: Bacara, Commander–Bantha]]
 - *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
 - *[[The Essential Atlas]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 62|*Star Wars: The Official Starships & Vehicles Collection* 62]] [[Star Wars Planet Index|*Star Wars* Planet Index: Bakura–Byss]]

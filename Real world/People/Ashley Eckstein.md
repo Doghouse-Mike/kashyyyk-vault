@@ -3,8 +3,8 @@ title: "Ashley Eckstein"
 aliases:
   - "Ashley Drane"
 source: "https://starwars.fandom.com/wiki/Ashley_Eckstein"
-revision: 15289972
-archived: 2026-12-02
+revision: 15891681
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Ahsoka Tano]]"
   - "[[Category - Audiobook narrators]]"
@@ -127,65 +127,65 @@ Beyond her work as Ahsoka, Eckstein also is passionate about mental health. She 
 | [[2016]] | "[[Shroud of Darkness]]" | *Star Wars Rebels* | Ahsoka Tano[^Shroud-of-Darkness-81] |
 | 2016 | "[[The Mystery of Chopper Base]]" | *Star Wars Rebels* | Ahsoka Tano, [[Dicer\|Deiser]][^The-Mystery-of-Chopper-Base-82] |
 | 2016 | "[[Twilight of the Apprentice]]" | *Star Wars Rebels* | Ahsoka Tano[^Twilight-of-the-Apprentice-83] |
-| [[2017]] | "[[The Padawan Path]]" | *[[Star Wars Forces of Destiny]]*[^The-Padawan-Path-84] | Ahsoka Tano[^Star-Wars-Forces-of-Destiny-Volume-2-85] |
-| 2017 | "[[The Imposter Inside]]" | *Star Wars: Forces of Destiny*[^The-Imposter-Inside-86] | Ahsoka Tano[^Star-Wars-Forces-of-Destiny-Volume-2-85] |
-| 2017 | "[[The Stranger (episode)\|The Stranger]]" | *Star Wars: Forces of Destiny*[^The-Stranger-87] | [[Tookie's owner\|Little Girl]][^Star-Wars-Forces-of-Destiny-Volume-1-88] |
-| 2017 | "[[The Starfighter Stunt]]" | *Star Wars: Forces of Destiny*[^The-Starfighter-Stunt-89] | Ahsoka Tano[^Star-Wars-Forces-of-Destiny-Volume-1-88] |
-| 2017 | "[[Teach You, I Will]]" | *Star Wars: Forces of Destiny*[^Teach-You-I-Will-90] | Ahsoka Tano[^Star-Wars-Forces-of-Destiny-Volume-1-88] |
-| [[2018]] | "[[Wolves and a Door]]" | *Star Wars Rebels* | Ahsoka Tano[^Wolves-and-a-Door-91] |
+| [[2017]] | "[[The Padawan Path]]" | *[[Star Wars Forces of Destiny]]*[^The-Padawan-Path-84] | Ahsoka Tano |
+| 2017 | "[[The Imposter Inside]]" | *Star Wars: Forces of Destiny*[^The-Imposter-Inside-85] | Ahsoka Tano |
+| 2017 | "[[The Stranger (episode)\|The Stranger]]" | *Star Wars: Forces of Destiny*[^The-Stranger-86] | [[Tookie's owner\|Little Girl]] |
+| 2017 | "[[The Starfighter Stunt]]" | *Star Wars: Forces of Destiny*[^The-Starfighter-Stunt-87] | Ahsoka Tano |
+| 2017 | "[[Teach You, I Will]]" | *Star Wars: Forces of Destiny*[^Teach-You-I-Will-88] | Ahsoka Tano |
+| [[2018]] | "[[Wolves and a Door]]" | *Star Wars Rebels* | Ahsoka Tano[^Wolves-and-a-Door-89] |
 | 2018 | "[[A World Between Worlds]]" | *Star Wars Rebels* | Ahsoka Tano[^A-World-Between-Worlds-9] |
-| 2018 | "[[Unexpected Company]]" | *Star Wars: Forces of Destiny*[^Unexpected-Company-92] | Ahsoka Tano[^Star-Wars-Forces-of-Destiny-Volume-3-93] |
-| 2018 | "[[A Disarming Lesson]]" | *Star Wars: Forces of Destiny*[^A-Disarming-Lesson-94] | Ahsoka Tano[^Star-Wars-Forces-of-Destiny-Volume-4-95] |
-| [[2019]] | [[Star Wars - Episode IX The Rise of Skywalker\|*Star Wars*: Episode IX *The Rise of Skywalker*]] |  | Ahsoka Tano (voice)[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-96] |
+| 2018 | "[[Unexpected Company]]" | *Star Wars: Forces of Destiny*[^Unexpected-Company-90] | Ahsoka Tano |
+| 2018 | "[[A Disarming Lesson]]" | *Star Wars: Forces of Destiny*[^A-Disarming-Lesson-91] | Ahsoka Tano |
+| [[2019]] | [[Star Wars - Episode IX The Rise of Skywalker\|*Star Wars*: Episode IX *The Rise of Skywalker*]] |  | Ahsoka Tano (voice)[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-92] |
 | [[2020]] | "[[Gone with a Trace]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Gone-with-a-Trace-7] |
-| 2020 | "[[Deal No Deal]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Deal-No-Deal-97] |
-| 2020 | "[[Dangerous Debt]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Dangerous-Debt-98] |
-| 2020 | "[[Together Again]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Together-Again-99] |
-| 2020 | "[[Old Friends Not Forgotten]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Old-Friends-Not-Forgotten-100] |
-| 2020 | "[[The Phantom Apprentice]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^The-Phantom-Apprentice-101] |
-| 2020 | "[[Shattered]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Shattered-102] |
-| 2020 | "[[Victory and Death]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Victory-and-Death-103] |
-| [[2022]] | "Feel the Force" | *[[Star Wars Mindful Matters]]*[^Feel-the-Force-104] | Created, hosted, and written by[^Tweet-12] |
-| 2022 | "Breathe, Just Breathe" | *Star Wars Mindful Matters*[^Breathe-Just-Breathe-105] | Created, hosted, and written by[^Tweet-12] |
-| 2022 | "Droid Friends" | *Star Wars Mindful Matters*[^Droid-Friends-106] | Created, hosted, and written by[^Tweet-12] |
-| 2022 | "Wookiee Roars" | *Star Wars Mindful Matters*[^Wookiee-Roars-107] | Created, hosted, and written by[^Tweet-12] |
-| 2022 | "The Cave Challenge" | *Star Wars Mindful Matters*[^The-Cave-Challenge-108] | Created, hosted, and written by[^Tweet-12] |
+| 2020 | "[[Deal No Deal]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Deal-No-Deal-93] |
+| 2020 | "[[Dangerous Debt]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Dangerous-Debt-94] |
+| 2020 | "[[Together Again]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Together-Again-95] |
+| 2020 | "[[Old Friends Not Forgotten]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Old-Friends-Not-Forgotten-96] |
+| 2020 | "[[The Phantom Apprentice]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^The-Phantom-Apprentice-97] |
+| 2020 | "[[Shattered]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Shattered-98] |
+| 2020 | "[[Victory and Death]]" | *Star Wars: The Clone Wars* | Ahsoka Tano[^Victory-and-Death-99] |
+| [[2022]] | "Feel the Force" | *[[Star Wars Mindful Matters]]*[^Feel-the-Force-100] | Created, hosted, and written by[^Tweet-12] |
+| 2022 | "Breathe, Just Breathe" | *Star Wars Mindful Matters*[^Breathe-Just-Breathe-101] | Created, hosted, and written by[^Tweet-12] |
+| 2022 | "Droid Friends" | *Star Wars Mindful Matters*[^Droid-Friends-102] | Created, hosted, and written by[^Tweet-12] |
+| 2022 | "Wookiee Roars" | *Star Wars Mindful Matters*[^Wookiee-Roars-103] | Created, hosted, and written by[^Tweet-12] |
+| 2022 | "The Cave Challenge" | *Star Wars Mindful Matters*[^The-Cave-Challenge-104] | Created, hosted, and written by[^Tweet-12] |
 | 2022 | "[[Practice Makes Perfect (episode)\|Practice Makes Perfect]]" | [[Star Wars - Tales of the Jedi (television series)\|*Star Wars: Tales of the Jedi*]] | Ahsoka Tano[^Practice-Makes-Perfect-10] |
-| 2022 | "[[Resolve (episode)\|Resolve]]" | *Star Wars: Tales of the Jedi* | Ahsoka Tano[^109] |
-| 2025 |  | *[[LEGO Star Wars - Rebuild the Galaxy - Pieces of the Past\|LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past]]* | Ahsoka Tano[^Pieces-of-the-Past-110] |
+| 2022 | "[[Resolve (episode)\|Resolve]]" | *Star Wars: Tales of the Jedi* | Ahsoka Tano[^105] |
+| 2025 |  | *[[LEGO Star Wars - Rebuild the Galaxy - Pieces of the Past\|LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past]]* | Ahsoka Tano[^Pieces-of-the-Past-106] |
 
 ### Gameography
 
 | Year | Title | Contribution(s) | Notes |
 | --- | --- | --- | --- |
-| [[2008]] | *[[Star Wars - The Clone Wars - Jedi Alliance\|Star Wars: The Clone Wars: Jedi Alliance]]* | [[Ahsoka Tano]] | Credited as Ashley Drane[^Star-Wars-The-Clone-Wars-Jedi-Alliance-111] |
-| 2008 | *[[Star Wars - The Clone Wars - Lightsaber Duels\|Star Wars: The Clone Wars: Lightsaber Duels]]* | Ahsoka Tano[^Star-Wars-The-Clone-Wars-Lightsaber-Duels-112] |  |
-| [[2009]] | *[[Star Wars - The Clone Wars - Republic Heroes\|Star Wars: The Clone Wars: Republic Heroes]]* | Ahsoka Tano[^Star-Wars-The-Clone-Wars-Republic-Heroes-113] |  |
-| [[2010]] | [[Star Wars - Clone Wars Adventures (video game)\|*Star Wars: Clone Wars Adventures*]] | Ahsoka Tano[^Star-Wars-Clone-Wars-Adventures-114] |  |
-| [[2011]] | *[[LEGO Star Wars III - The Clone Wars\|LEGO Star Wars III: The Clone Wars]]* | Ahsoka Tano[^LEGO-Star-Wars-III-The-Clone-Wars-115] |  |
-| [[2013]] | *[[Star Wars Pinball]]* | Voice Talent[^Star-Wars-Pinball-116] |  |
-| [[2015]] | *[[Disney Infinity 3.0]]* | Voice Talent | Unspecified[^Disney-Infinity-3-0-117] |
+| [[2008]] | *[[Star Wars - The Clone Wars - Jedi Alliance\|Star Wars: The Clone Wars: Jedi Alliance]]* | [[Ahsoka Tano]] | Credited as Ashley Drane[^Star-Wars-The-Clone-Wars-Jedi-Alliance-107] |
+| 2008 | *[[Star Wars - The Clone Wars - Lightsaber Duels\|Star Wars: The Clone Wars: Lightsaber Duels]]* | Ahsoka Tano[^Star-Wars-The-Clone-Wars-Lightsaber-Duels-108] |  |
+| [[2009]] | *[[Star Wars - The Clone Wars - Republic Heroes\|Star Wars: The Clone Wars: Republic Heroes]]* | Ahsoka Tano[^Star-Wars-The-Clone-Wars-Republic-Heroes-109] |  |
+| [[2010]] | [[Star Wars - Clone Wars Adventures (video game)\|*Star Wars: Clone Wars Adventures*]] | Ahsoka Tano[^Star-Wars-Clone-Wars-Adventures-110] |  |
+| [[2011]] | *[[LEGO Star Wars III - The Clone Wars\|LEGO Star Wars III: The Clone Wars]]* | Ahsoka Tano[^LEGO-Star-Wars-III-The-Clone-Wars-111] |  |
+| [[2013]] | *[[Star Wars Pinball]]* | Voice Talent[^Star-Wars-Pinball-112] |  |
+| [[2015]] | *[[Disney Infinity 3.0]]* | Voice Talent | Unspecified[^Disney-Infinity-3-0-113] |
 
 ### Other Works
 
 | Year | Title | Contribution(s) |
 | --- | --- | --- |
-| [[2012]] | *[[Star Wars - Smuggler's Gambit\|Star Wars: Smuggler's Gambit]]* | Ryder Thorne[^Smuggler-s-Gambit-118] |
+| [[2012]] | *[[Star Wars - Smuggler's Gambit\|Star Wars: Smuggler's Gambit]]* | Ryder Thorne[^Smuggler-s-Gambit-114] |
 
 ### Discography
 
 | Year | Title | Contribution(s) | Notes |
 | --- | --- | --- | --- |
-| [[2016]] | [[Ahsoka (audiobook)\|*Ahsoka*]] | Narrator[^Ahsoka-audiobook--119] |  |
-| [[2017]] | "[[By Whatever Sun]]" | Narrator[^From-a-Certain-Point-of-View-Audiobook-120] | Published in [[From a Certain Point of View (audiobook)\|*From a Certain Point of View* audiobook]] |
+| [[2016]] | [[Ahsoka (audiobook)\|*Ahsoka*]] | Narrator[^Ahsoka-audiobook--115] |  |
+| [[2017]] | "[[By Whatever Sun]]" | Narrator[^From-a-Certain-Point-of-View-Audiobook-116] | Published in [[From a Certain Point of View (audiobook)\|*From a Certain Point of View* audiobook]] |
 
 ### Bibliography
 
 | Year | Title | Format | Contribution(s) |
 | --- | --- | --- | --- |
-| [[2017]] | "[[By Whatever Sun]]"—*[[From a Certain Point of View]]* | Short story in anthology[^From-a-Certain-Point-of-View-121] | Co-Author with [[E. K. Johnston]][^From-a-Certain-Point-of-View-121] |
-| [[2020]] | *[[Star Wars - I Am a Padawan\|Star Wars: I Am a Padawan]]* | Young-readers book | Author[^Star-Wars-I-Am-a-Padawan-122] |
-| [[2022]] | *[[Star Wars Everyday]]* | Book | Author[^Lucasfilm-Publishing-123] |
+| [[2017]] | "[[By Whatever Sun]]"—*[[From a Certain Point of View]]* | Short story in anthology[^From-a-Certain-Point-of-View-117] | Co-Author with [[E. K. Johnston]][^From-a-Certain-Point-of-View-117] |
+| [[2020]] | *[[Star Wars - I Am a Padawan\|Star Wars: I Am a Padawan]]* | Young-readers book | Author[^Star-Wars-I-Am-a-Padawan-118] |
+| [[2022]] | *[[Star Wars Everyday]]* | Book | Author[^Lucasfilm-Publishing-119] |
 
 ## Sources
 
@@ -278,45 +278,41 @@ Beyond her work as Ahsoka, Eckstein also is passionate about mental health. She 
 [^The-Mystery-of-Chopper-Base-82]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Mystery of Chopper Base]]"
 [^Twilight-of-the-Apprentice-83]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Twilight of the Apprentice]]"
 [^The-Padawan-Path-84]: [Star Wars Forces of Destiny | The Padawan Path | Disney](https://www.youtube.com/watch?v=jTxJpEkR7CE) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200716013358/https://www.youtube.com/watch?v=jTxJpEkR7CE))
-[^Star-Wars-Forces-of-Destiny-Volume-2-85]: [Star Wars Forces of Destiny: Volume 2 | Disney](https://www.youtube.com/watch?v=k9OjL410dgI) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200227025524/https://www.youtube.com/watch?v=k9OjL410dgI))
-[^The-Imposter-Inside-86]: [Star Wars Forces of Destiny | The Imposter Inside | Disney](https://www.youtube.com/watch?v=xPS6Od-oxcc) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200721160728/https://www.youtube.com/watch?v=xPS6Od-oxcc))
-[^The-Stranger-87]: [Star Wars Forces of Destiny | The Stranger | Disney](https://www.youtube.com/watch?v=xc0O1yP9kNo) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200724114043/https://www.youtube.com/watch?v=xc0O1yP9kNo))
-[^Star-Wars-Forces-of-Destiny-Volume-1-88]: [Star Wars Forces of Destiny: Volume 1 | Disney](https://www.youtube.com/watch?v=1yRP1ao1DUE) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200401142707/https://www.youtube.com/watch?v=1yRP1ao1DUE))
-[^The-Starfighter-Stunt-89]: [Star Wars Forces Of Destiny | The Starfighter Stunt | Disney](https://www.youtube.com/watch?v=5zEbEQ0LDWI) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200609153725/https://www.youtube.com/watch?v=5zEbEQ0LDWI))
-[^Teach-You-I-Will-90]: [Star Wars Forces Of Destiny | Teach You, I Will | Disney](https://www.youtube.com/watch?v=BIKip_fiJRw) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20190512102703/https://www.youtube.com/watch?v=BIKip_fiJRw))
-[^Wolves-and-a-Door-91]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Wolves and a Door]]"
-[^Unexpected-Company-92]: [Star Wars Forces of Destiny | Unexpected Company | Disney](https://www.youtube.com/watch?v=SIRtw4WufsA) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200713043723/https://www.youtube.com/watch?v=SIRtw4WufsA))
-[^Star-Wars-Forces-of-Destiny-Volume-3-93]: [Star Wars Forces of Destiny: Volume 3 | Disney](https://www.youtube.com/watch?v=WFsiE5u3cio) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20220124003830/https://www.youtube.com/watch?v=WFsiE5u3cio))
-[^A-Disarming-Lesson-94]: [Star Wars Forces of Destiny | A Disarming Lesson | Disney](https://www.youtube.com/watch?v=0rlugDqJOJ8) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200210071216/https://www.youtube.com/watch?v=0rlugDqJOJ8))
-[^Star-Wars-Forces-of-Destiny-Volume-4-95]: [Star Wars Forces of Destiny: Volume 4 | Disney](https://www.youtube.com/watch?v=u7DBQOuaK6U) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20190617151213/https://www.youtube.com/watch?v=u7DBQOuaK6U))
-[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-96]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
-[^Deal-No-Deal-97]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Deal No Deal]]"
-[^Dangerous-Debt-98]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Dangerous Debt]]"
-[^Together-Again-99]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Together Again]]"
-[^Old-Friends-Not-Forgotten-100]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Old Friends Not Forgotten]]"
-[^The-Phantom-Apprentice-101]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Phantom Apprentice]]"
-[^Shattered-102]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shattered]]"
-[^Victory-and-Death-103]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Victory and Death]]"
-[^Feel-the-Force-104]: [Feel The Force | Star Wars Mindful Matters](https://www.youtube.com/watch?v=qPdWuhkh6qY) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids) ([backup link](https://web.archive.org/web/20220504172232/https://www.youtube.com/watch?v=qPdWuhkh6qY))
-[^Breathe-Just-Breathe-105]: [Breathe, Just Breathe | Star Wars Mindful Matters](https://www.youtube.com/watch?v=Kj89X3PR3PI) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids) ([backup link](https://web.archive.org/web/20220504160950/https://www.youtube.com/watch?v=Kj89X3PR3PI))
-[^Droid-Friends-106]: [Droid Friends | Star Wars Mindful Matters](https://www.youtube.com/watch?v=2ookuc-2jZw) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids) ([backup link](https://web.archive.org/web/20220523160856/https://www.youtube.com/watch?v=2ookuc-2jZw))
-[^Wookiee-Roars-107]: [Wookiee Roars | Star Wars Mindful Matters](https://www.youtube.com/watch?v=OoiTCXoez3I) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids) ([backup link](https://web.archive.org/web/20220523160934/https://www.youtube.com/watch?v=OoiTCXoez3I))
-[^The-Cave-Challenge-108]: [The Cave Challenge | Star Wars Mindful Matters](https://www.youtube.com/watch?v=hrebAUjCBmU) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids) ([backup link](https://web.archive.org/web/20220523161016/https://www.youtube.com/watch?v=hrebAUjCBmU))
-[^109]: *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]* — "[[Resolve (episode)|Resolve]]"
-[^Pieces-of-the-Past-110]: [*LEGO Star Wars: Rebuild the Galaxy: Pieces of the Past* Will Feature LEGO BrickHeadz Ahsoka and… Jaxxon?!](https://www.starwars.com/news/star-wars-celebration-2025-lego-star-wars-rebuild-the-galaxy-pieces-of-the-past) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250419061039/https://www.starwars.com/news/star-wars-celebration-2025-lego-star-wars-rebuild-the-galaxy-pieces-of-the-past))
-[^Star-Wars-The-Clone-Wars-Jedi-Alliance-111]: *[[Star Wars - The Clone Wars - Jedi Alliance|Star Wars: The Clone Wars: Jedi Alliance]]*
-[^Star-Wars-The-Clone-Wars-Lightsaber-Duels-112]: *[[Star Wars - The Clone Wars - Lightsaber Duels|Star Wars: The Clone Wars: Lightsaber Duels]]*
-[^Star-Wars-The-Clone-Wars-Republic-Heroes-113]: *[[Star Wars - The Clone Wars - Republic Heroes|Star Wars: The Clone Wars: Republic Heroes]]*
-[^Star-Wars-Clone-Wars-Adventures-114]: [[Star Wars - Clone Wars Adventures (video game)|*Star Wars: Clone Wars Adventures*]]
-[^LEGO-Star-Wars-III-The-Clone-Wars-115]: *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III: The Clone Wars]]*
-[^Star-Wars-Pinball-116]: *[[Star Wars Pinball]]*
-[^Disney-Infinity-3-0-117]: *[[Disney Infinity 3.0]]*
-[^Smuggler-s-Gambit-118]: [SWCVI: Smuggler's Gambit](https://www.starwars.com/news/swcvi-smugglers-gambit) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191008034906/https://www.starwars.com/news/swcvi-smugglers-gambit))
-[^Ahsoka-audiobook--119]: [[Ahsoka (audiobook)|*Ahsoka*]]
-[^From-a-Certain-Point-of-View-Audiobook-120]: [[From a Certain Point of View (audiobook)|*From a Certain Point of View* audiobook]]
-[^From-a-Certain-Point-of-View-121]: *[[From a Certain Point of View]]*
-[^Star-Wars-I-Am-a-Padawan-122]: *[[Star Wars - I Am a Padawan|Star Wars: I Am a Padawan]]*
-[^Lucasfilm-Publishing-123]: [SWCC 2022: 7 Things We Learned from the Lucasfilm Publishing Behind the Page Panel](https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) |
+[^The-Imposter-Inside-85]: [Star Wars Forces of Destiny | The Imposter Inside | Disney](https://www.youtube.com/watch?v=xPS6Od-oxcc) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200721160728/https://www.youtube.com/watch?v=xPS6Od-oxcc))
+[^The-Stranger-86]: [Star Wars Forces of Destiny | The Stranger | Disney](https://www.youtube.com/watch?v=xc0O1yP9kNo) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200724114043/https://www.youtube.com/watch?v=xc0O1yP9kNo))
+[^The-Starfighter-Stunt-87]: [Star Wars Forces Of Destiny | The Starfighter Stunt | Disney](https://www.youtube.com/watch?v=5zEbEQ0LDWI) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200609153725/https://www.youtube.com/watch?v=5zEbEQ0LDWI))
+[^Teach-You-I-Will-88]: [Star Wars Forces Of Destiny | Teach You, I Will | Disney](https://www.youtube.com/watch?v=BIKip_fiJRw) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20190512102703/https://www.youtube.com/watch?v=BIKip_fiJRw))
+[^Wolves-and-a-Door-89]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Wolves and a Door]]"
+[^Unexpected-Company-90]: [Star Wars Forces of Destiny | Unexpected Company | Disney](https://www.youtube.com/watch?v=SIRtw4WufsA) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200713043723/https://www.youtube.com/watch?v=SIRtw4WufsA))
+[^A-Disarming-Lesson-91]: [Star Wars Forces of Destiny | A Disarming Lesson | Disney](https://www.youtube.com/watch?v=0rlugDqJOJ8) on the official [[The Walt Disney Company|Disney]] [YouTube channel](https://www.youtube.com/c/Disney) ([backup link](https://web.archive.org/web/20200210071216/https://www.youtube.com/watch?v=0rlugDqJOJ8))
+[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-92]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^Deal-No-Deal-93]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Deal No Deal]]"
+[^Dangerous-Debt-94]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Dangerous Debt]]"
+[^Together-Again-95]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Together Again]]"
+[^Old-Friends-Not-Forgotten-96]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Old Friends Not Forgotten]]"
+[^The-Phantom-Apprentice-97]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Phantom Apprentice]]"
+[^Shattered-98]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shattered]]"
+[^Victory-and-Death-99]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Victory and Death]]"
+[^Feel-the-Force-100]: [Feel The Force | Star Wars Mindful Matters](https://www.youtube.com/watch?v=qPdWuhkh6qY) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids) ([backup link](https://web.archive.org/web/20220504172232/https://www.youtube.com/watch?v=qPdWuhkh6qY))
+[^Breathe-Just-Breathe-101]: [Breathe, Just Breathe | Star Wars Mindful Matters](https://www.youtube.com/watch?v=Kj89X3PR3PI) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids) ([backup link](https://web.archive.org/web/20220504160950/https://www.youtube.com/watch?v=Kj89X3PR3PI))
+[^Droid-Friends-102]: [Droid Friends | Star Wars Mindful Matters](https://www.youtube.com/watch?v=2ookuc-2jZw) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids) ([backup link](https://web.archive.org/web/20220523160856/https://www.youtube.com/watch?v=2ookuc-2jZw))
+[^Wookiee-Roars-103]: [Wookiee Roars | Star Wars Mindful Matters](https://www.youtube.com/watch?v=OoiTCXoez3I) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids) ([backup link](https://web.archive.org/web/20220523160934/https://www.youtube.com/watch?v=OoiTCXoez3I))
+[^The-Cave-Challenge-104]: [The Cave Challenge | Star Wars Mindful Matters](https://www.youtube.com/watch?v=hrebAUjCBmU) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids) ([backup link](https://web.archive.org/web/20220523161016/https://www.youtube.com/watch?v=hrebAUjCBmU))
+[^105]: *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]* — "[[Resolve (episode)|Resolve]]"
+[^Pieces-of-the-Past-106]: [*LEGO Star Wars: Rebuild the Galaxy: Pieces of the Past* Will Feature LEGO BrickHeadz Ahsoka and… Jaxxon?!](https://www.starwars.com/news/star-wars-celebration-2025-lego-star-wars-rebuild-the-galaxy-pieces-of-the-past) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250419061039/https://www.starwars.com/news/star-wars-celebration-2025-lego-star-wars-rebuild-the-galaxy-pieces-of-the-past))
+[^Star-Wars-The-Clone-Wars-Jedi-Alliance-107]: *[[Star Wars - The Clone Wars - Jedi Alliance|Star Wars: The Clone Wars: Jedi Alliance]]*
+[^Star-Wars-The-Clone-Wars-Lightsaber-Duels-108]: *[[Star Wars - The Clone Wars - Lightsaber Duels|Star Wars: The Clone Wars: Lightsaber Duels]]*
+[^Star-Wars-The-Clone-Wars-Republic-Heroes-109]: *[[Star Wars - The Clone Wars - Republic Heroes|Star Wars: The Clone Wars: Republic Heroes]]*
+[^Star-Wars-Clone-Wars-Adventures-110]: [[Star Wars - Clone Wars Adventures (video game)|*Star Wars: Clone Wars Adventures*]]
+[^LEGO-Star-Wars-III-The-Clone-Wars-111]: *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III: The Clone Wars]]*
+[^Star-Wars-Pinball-112]: *[[Star Wars Pinball]]*
+[^Disney-Infinity-3-0-113]: *[[Disney Infinity 3.0]]*
+[^Smuggler-s-Gambit-114]: [SWCVI: Smuggler's Gambit](https://www.starwars.com/news/swcvi-smugglers-gambit) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191008034906/https://www.starwars.com/news/swcvi-smugglers-gambit))
+[^Ahsoka-audiobook--115]: [[Ahsoka (audiobook)|*Ahsoka*]]
+[^From-a-Certain-Point-of-View-Audiobook-116]: [[From a Certain Point of View (audiobook)|*From a Certain Point of View* audiobook]]
+[^From-a-Certain-Point-of-View-117]: *[[From a Certain Point of View]]*
+[^Star-Wars-I-Am-a-Padawan-118]: *[[Star Wars - I Am a Padawan|Star Wars: I Am a Padawan]]*
+[^Lucasfilm-Publishing-119]: [SWCC 2022: 7 Things We Learned from the Lucasfilm Publishing Behind the Page Panel](https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) |
 | --- |
 
 ## External links

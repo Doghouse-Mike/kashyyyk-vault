@@ -1,8 +1,8 @@
 ---
 title: "Thyrsian (language)"
 source: "https://starwars.fandom.com/wiki/Thyrsian_(language)"
-revision: 10169745
-archived: 2026-12-03
+revision: 15893867
+archived: 2026-12-21
 categories:
   - "[[Category - Languages]]"
   - "[[Category - Legends articles]]"
@@ -11,7 +11,7 @@ kind: "Languages"
 tags:
   - fandom/starwars
 ---
-**Thyrsian** was a [[Language - Legends|language]] spoken by the [[Echani - Legends|Echani]] people of the [[Thyrsian|same name]]. *Nilo*, *Xoni*, *Quo*, and *Kupe* were Thyrsian for "Zero," "One," "Two," and "Three."
+**Thyrsian** was a [[Language - Legends|language]] spoken by the [[Echani - Legends|Echani]] people of the [[Thyrsian|same name]]. *Nilo*, *Xoni*, *Quo*, *Kupe,* and *Tark* were Thyrsian for "Zero," "One," "Two," "Three," and "Four."
 
 ## Appearances
 

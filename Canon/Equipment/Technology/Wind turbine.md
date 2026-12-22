@@ -3,8 +3,8 @@ title: "Wind turbine"
 aliases:
   - "Windmill"
 source: "https://starwars.fandom.com/wiki/Wind_turbine"
-revision: 15724979
-archived: 2026-12-03
+revision: 15902422
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Reactors and power generators]]"

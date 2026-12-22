@@ -1,8 +1,8 @@
 ---
 title: "Bedat's gang"
 source: "https://starwars.fandom.com/wiki/Bedat's_gang"
-revision: 15809553
-archived: 2026-12-02
+revision: 15885705
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminal organizations]]"
@@ -48,7 +48,7 @@ Bedat's gang was first mentioned, albeit indirectly, in the [[Legacy of Vader 8|
 
 ## Appearances
 
-- [[Legacy of Vader 8|*Legacy of Vader* 8]] (Indirect mention only)
+- [[Legacy of Vader 8|*Legacy of Vader* 8]] (First mentioned) (Indirect mention only)
 - [[Legacy of Vader 9|*Legacy of Vader* 9]] (First appearance) (In flashback(s))
 
 ## Notes and references

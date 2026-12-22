@@ -1,11 +1,23 @@
 ---
 title: "Category:Agricultural companies"
+aliases:
+  - "Category:Agricultural companies"
+source: "https://starwars.fandom.com/wiki/Category:Agricultural_companies"
+revision: 12316095
+archived: 2026-12-21
+categories:
+  - "[[Category - Companies by industry]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **agricultural companies**.
 
-# Agricultural companies
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category%3DAgrarunternehmen,en%3DCategory%3DAgricultural_companies)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Compa%C3%B1%C3%ADas_agr%C3%ADcolas)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Tar%C4%B1m_%C5%9Firketleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

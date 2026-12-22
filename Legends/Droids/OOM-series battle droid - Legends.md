@@ -4,8 +4,8 @@ aliases:
   - "OOM-series battle droid/Legends"
   - "OOM battle droid"
 source: "https://starwars.fandom.com/wiki/OOM-series_battle_droid/Legends"
-revision: 15784435
-archived: 2026-12-02
+revision: 15899419
+archived: 2026-12-21
 categories:
   - "[[Category - B1-series battle droid models]]"
   - "[[Category - Droid models of the Confederacy of Independent Systems]]"
@@ -80,7 +80,7 @@ The OOM-series battle droid was first identified in the *[[Star Wars Roleplaying
 
 Originally, reference materials described all battle droids as being based on the same model, with ranks and functions determined by specialized programming and physically identified by color highlights.[^Star-Wars-Episode-I-The-Visual-Dictionary-4] Later, security and pilot droids were described as having the same processor as the OOM commander,[^Arms-2] then identified as OOM-series droids themselves.[^CWCG-5] All droids, including standard infantry, have also been described with the B1 designation,[^NEGD-6][^TEGTW-7] created around the release of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]].[^Star-Wars-Roleplaying-Game-Revised-Core-Rulebook-8]
 
-However, *[[The Clone Wars Campaign Guide]]* distinguishes the B1 and OOM droids from one another, by describing the former as largely replacing the latter by the time of the Clone Wars, due to the failure of the Naboo Invasion,[^CWCG-5] and remains the only source to treat them as such. It is possible that OOM droids are being confused with those droids used at Naboo, and B1 droids with those used at Geonosis. Later sources, such as *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*, ignore this distinction.[^Expanded-9] The short story "[[End Game]]" sees the [[Sith Lord - Legends|Sith Lord]] [[Darth Maul - Legends|Darth Maul]] identify [[OOM-9 - Legends|OOM-9]] as part of the predecessor line to the B1-series, to which [[Rune Haako - Legends|Rune Haako]] instead declares OOM-9 a "superior droid."[^EG-10] Indeed, a predecessor to the finalized B1-series had already been introduced via the [[Battle Droid Beta Version]] seen in *Star Wars: Galactic Battlegrounds*.[^GalacticBattlegrounds-11]
+However, *[[The Clone Wars Campaign Guide]]* distinguishes the B1 and OOM droids from one another, by describing the former as largely replacing the latter by the time of the Clone Wars, due to the failure of the Naboo Invasion,[^CWCG-5] and remains the only source to treat them as such. Later sources, such as *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*, ignore this distinction.[^Expanded-9] The short story "[[End Game]]" sees the [[Sith Lord - Legends|Sith Lord]] [[Darth Maul - Legends|Darth Maul]] identify [[OOM-9 - Legends|OOM-9]] as part of the predecessor line to the B1-series, to which [[Rune Haako - Legends|Rune Haako]] instead identifies OOM-9 as a "superior droid."[^EG-10] Indeed, a predecessor to the finalized B1-series had already been introduced via the [[Battle Droid Beta Version]] seen in *Star Wars: Galactic Battlegrounds*.[^GalacticBattlegrounds-11] OOM-9 himself has been identified as a B1-series unit on several occasions.[^NEGD-6][^GalacticBattlegrounds-11]
 
 While the terms "OOM" or "B1" are not used in the text of the novel *[[Cloak of Deception]]*, the description of the units provided clearly identifies them as such. At the start of the novel, the Trade Federation's forces are limited to security-tasked B1 units, including OOM command battle droid. However, an upgraded, combat-model of B1 is introduced later and based on that security design. Later in the text, an OOM command battle droid of this updated combat-design is featured.[^COD-12] It is unclear if the pre-combat status security units were meant to represent a pre-combat-design of the OOM-series security droid as no description is provided for a possible red coloration.
 
@@ -140,5 +140,5 @@ In other languages
 - [svenska](https://starwars.fandom.com/sv/wiki/OOM-seriens_stridsdroid)
 
 - Related categories:
-- OOM-series battle droid models
-- OOM-series battle droids
+- [[Category - OOM-series battle droid models|OOM-series battle droid models]]
+- [[Category - OOM-series battle droids|OOM-series battle droids]]

@@ -3,8 +3,8 @@ title: "Subspace/Legends"
 aliases:
   - "Subspace/Legends"
 source: "https://starwars.fandom.com/wiki/Subspace/Legends"
-revision: 14994117
-archived: 2026-12-03
+revision: 15901181
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Physics]]"
@@ -57,6 +57,7 @@ Subspace is also seen in space battleship yamato 2199 in the form of [subspace g
 - *[[Shadows of the Empire Sourcebook]]*
 - *[[The Essential Guide to Weapons and Technology]]*
 - *[[Platt's Smugglers Guide]]*
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [comlink](https://web.archive.org/web/20110903074849/http://starwars.com/databank/technology/comlink/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/technology/comlink/index.html) is defunct)

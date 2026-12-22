@@ -1,8 +1,8 @@
 ---
 title: "Bounty Hunters 10"
 source: "https://starwars.fandom.com/wiki/Bounty_Hunters_10"
-revision: 15804258
-archived: 2026-12-02
+revision: 15895895
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -125,7 +125,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Starship]]   - *[[Broken Wing]]* (Indirectly mentioned only; in the opening crawl)   - [[Corvette]]     - [[CR-series]]       - [[CR90 corvette]]   - [[Freighter]] (Mentioned only; in the opening crawl)   - [[Frigate]]     - [[Corona-class armed frigate\|*Corona*-class armed frigate]]     - [[EF76 Nebulon-B escort frigate]]   - [[Shuttle]]     - [[Flarestar-class attack shuttle\|*Flarestar*-class attack shuttle]]   - [[Starfighter]]     - [[A-wing starfighter]]       - [[RZ-1 A-wing interceptor]]     - [[G-1A starfighter]]       - *[[Mist Hunter]]*     - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]] (Mentioned only) (In flashback(s))     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]]   - [[Transport]]     - *[[Spirit of Jedha]]* - [[Swoop]] (Mentioned only) |
+| - [[Starship]]   - *[[Broken Wing]]* (Indirectly mentioned only; in the opening crawl)   - [[Corvette]]     - [[CR-series]]       - [[CR90 corvette]]   - [[Freighter]] (Mentioned only; in the opening crawl)   - [[Frigate]]     - [[Corona-class armed frigate\|*Corona*-class armed frigate]]     - [[EF76 Nebulon-B escort frigate]]   - [[Shuttle]]     - [[Flarestar-class attack shuttle\|*Flarestar*-class attack shuttle]]   - [[Starfighter]]     - [[A-wing starfighter]]       - [[RZ-1 A-wing interceptor]]     - [[G-1A heavy starfighter]]       - *[[Mist Hunter]]*     - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]] (Mentioned only) (In flashback(s))     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]]   - [[Transport]]     - *[[Spirit of Jedha]]* - [[Swoop]] (Mentioned only) |
 | --- |
 
 Weapons and technology

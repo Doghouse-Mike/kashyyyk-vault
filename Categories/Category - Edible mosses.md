@@ -1,11 +1,18 @@
 ---
 title: "Category:Edible mosses"
+aliases:
+  - "Category:Edible mosses"
+source: "https://starwars.fandom.com/wiki/Category:Edible_mosses"
+revision: 15000986
+archived: 2026-12-21
+categories:
+  - "[[Category - Edible plants]]"
+  - "[[Category - Mosses]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Edible mosses
+This category is for [[Diet|edible]] [[Moss|mosses]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

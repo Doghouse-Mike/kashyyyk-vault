@@ -1,8 +1,8 @@
 ---
 title: "Hoverpack"
 source: "https://starwars.fandom.com/wiki/Hoverpack"
-revision: 14107769
-archived: 2026-12-02
+revision: 15887184
+archived: 2026-12-21
 categories:
   - "[[Category - Antigrav technology]]"
   - "[[Category - Canon articles]]"
@@ -29,3 +29,7 @@ A **hoverpack** was a personal aerial transportation device that allowed the ope
 ## Notes and references
 
 [^Tales-1]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9B%E3%83%90%E3%83%BC%E3%83%91%E3%83%83%E3%82%AF)

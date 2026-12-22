@@ -1,8 +1,8 @@
 ---
 title: "Thrawn's forces"
 source: "https://starwars.fandom.com/wiki/Thrawn's_forces"
-revision: 15873503
-archived: 2026-12-03
+revision: 15896895
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Factions of the Imperial Remnant]]"

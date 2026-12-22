@@ -3,8 +3,8 @@ title: "Galaxywide NewsNets"
 aliases:
   - "Galaxywide News Nets"
 source: "https://starwars.fandom.com/wiki/Galaxywide_NewsNets"
-revision: 15831936
-archived: 2026-12-02
+revision: 15896670
+archived: 2026-12-21
 categories:
   - "[[Category - In-universe source material]]"
   - "[[Category - Legends media]]"
@@ -128,7 +128,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Computer - Legends\|Computer]] - [[Faln horn]] - [[HoloNet - Legends\|HoloNet]] - [[Pistol - Legends\|Pistol]] - [[Superweapon - Legends\|Superweapon]] |
+| - [[Computer - Legends\|Computer]] - [[Faln horn]] - [[HoloNet - Legends\|HoloNet]] - [[Pistol - Legends\|Pistol]] - [[Relay buoy - Legends\|Relay buoy]] (First mentioned) - [[Superweapon - Legends\|Superweapon]] |
 | --- |
 
 Miscellanea

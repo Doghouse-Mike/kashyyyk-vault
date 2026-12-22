@@ -4,8 +4,8 @@ aliases:
   - "Landry Quinn Walker"
   - "Landry Walker"
 source: "https://starwars.fandom.com/wiki/Landry_Q._Walker"
-revision: 15878067
-archived: 2026-12-02
+revision: 15899576
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Novel authors]]"
@@ -23,7 +23,7 @@ tags:
 
 **Landry Q. Walker** is a comic-book writer and novelist. He authored a series of short stories in the [[Journey to Star Wars - The Force Awakens|Journey to *Star Wars: The Force Awakens*]] series among other *[[Star Wars]]* works.[^Amazon-1]
 
-Walker has been writing stories for over twenty-five years and is know for work on comic books including [*Batman: The Brave and the Bold*](https://en.wikipedia.org/wiki/Batman:_The_Brave_and_the_Bold) and [*The Incredibles*](https://en.wikipedia.org/wiki/The_Incredibles). He is also the author of the series *Project Terra*.[^Penguin-Authors-2]
+Walker has been writing stories for over 25 years and is know for work on comic books including [*Batman: The Brave and the Bold*](https://en.wikipedia.org/wiki/Batman:_The_Brave_and_the_Bold) and [*The Incredibles*](https://en.wikipedia.org/wiki/The_Incredibles). He is also the author of the series *Project Terra*.[^Penguin-Authors-2]
 
 ## Works
 

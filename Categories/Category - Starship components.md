@@ -1,15 +1,27 @@
 ---
 title: "Category:Starship components"
+aliases:
+  - "Category:Starship components"
+source: "https://starwars.fandom.com/wiki/Category:Starship_components"
+revision: 15103398
+archived: 2026-12-22
+categories:
+  - "[[Category - Components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Starship - Legends|starship]] components.
 
-# Starship components
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Componentes_de_naves_estelares)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%94%E1%83%9A%E1%83%98_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Y%C4%B1ld%C4%B1z_gemisi_par%C3%A7alar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (249)
+## Pages in this category (255)
 
 - [[1D servo turret - Legends|1D servo turret/Legends]]
 - [[A1 Containment Field]]
@@ -42,6 +54,12 @@ tags:
 - [[Carbon-Ice Drive]]
 - [[Cargo pod]]
 - [[Catalyzer]]
+- [[Category - Ejector seats|Category:Ejector seats]]
+- [[Category - General starship components|Category:General starship components]]
+- [[Category - Hardened circuits|Category:Hardened circuits]]
+- [[Category - Starship components by scale|Category:Starship components by scale]]
+- [[Category - Starship components by type|Category:Starship components by type]]
+- [[Category - Starship weaponry|Category:Starship weaponry]]
 - [[Central ladderwell]]
 - [[Central lifter]]
 - [[Centrifugal debris extractor]]

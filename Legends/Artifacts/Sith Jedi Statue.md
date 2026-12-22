@@ -1,8 +1,8 @@
 ---
 title: "Sith Jedi Statue"
 source: "https://starwars.fandom.com/wiki/Sith_Jedi_Statue"
-revision: 15830078
-archived: 2026-12-03
+revision: 15904683
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith statues and sculptures]]"
@@ -39,7 +39,7 @@ tags:
 
 **Sith Jedi Statues** guarded the [[Dark Force Temple]] on the [[Planet - Legends|planet]] [[Dromund Kaas - Legends|Dromund Kaas]],[^MOTS-1] which had once been inhabited by [[Dark Force]] cultists known as the [[Prophets of the Dark Side]].[^DFS-3] Created by the [[Sith - Legends|Sith]], the statues silently guarded the [[Sith temple - Legends|temple]] alongside [[Sith undead|undead]] and other [[Sithspawn - Legends|Sithspawn]]. Unlike the [[Sword - Legends|sword-bearing]] [[Unidentified Sith statues|Sith statues]], the Jedi statues wielded [[Lightsaber - Legends|lightsabers]]; [[Color - Legends|gold]] guardians held red sabers, while the gray wielded yellow.[^MOTS-1] Their [[Stone - Legends|stone]] bodies absorbed [[The Force - Legends|the Force]] energy of trespassers, and once sufficiently energized,[^MOTS-manual-2] the automatons attacked intruders with their lightsaber ignited.[^MOTS-1] Any non-lightsaber wielder who met them was doomed since the temple's [[Dark side of the Force - Legends|dark]] Force [[Vergence - Legends|nexus]] interfered with all other mechanical [[Weapon - Legends|weapons]].[^Ascension-4]
 
-In [[10 ABY - Legends|10 ABY]],[^TNEC-5] the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] fought through the statues to [[Mission to Dromund Kaas (New Republic)|save]] [[Kyle Katarn]],[^MOTS-1] her [[Reciprocal apprenticeship|reciprocal apprentice]],[^DS1-6] from the temple's influence. When she destroyed the Force-powered guardians with her [[Mara Jade's second lightsaber|lightsaber]], their bodies exploded with a flash of light and a howl.[^MOTS-1]
+In [[10 ABY - Legends|10 ABY]],[^Date-5] the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] fought through the statues to [[Mission to Dromund Kaas (New Republic)|save]] [[Kyle Katarn]],[^MOTS-1] her [[Reciprocal apprenticeship|reciprocal apprentice]],[^DS1-6] from the temple's influence. When she destroyed the Force-powered guardians with her [[Mara Jade's second lightsaber|lightsaber]], their bodies exploded with a flash of light and a howl.[^MOTS-1]
 
 ## Behind the scenes
 
@@ -64,7 +64,7 @@ Sith Jedi Statues appeared in the [[1998]] [[Star Wars video games|video game]] 
 [^MOTS-manual-2]: *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* (manual)
 [^DFS-3]: [[The Dark Forces Saga]]: [Part 5: Two Peas in a Pod](https://web.archive.org/web/20100217120457/http://www.wizards.com/default.asp?x=starwars/article/sw20050609a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050609a) is defunct)
 [^Ascension-4]: *[[Fate of the Jedi - Ascension|Fate of the Jedi: Ascension]]*
-[^TNEC-5]: The events of *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* take place five [[Standard year - Legends|years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*, which *[[The New Essential Chronology]]* dates to [[5 ABY - Legends|5 ABY]]. Therefore, *Mysteries of the Sith* must occur in [[10 ABY - Legends|10 ABY]].
+[^Date-5]: The opening crawl of *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* states that the [[Star Wars video games|game's]] events take place five [[Standard year - Legends|years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*, which *[[The New Essential Chronology]]* dates to [[5 ABY - Legends|5 ABY]]. Therefore, the events of *Mysteries of the Sith* must occur in [[10 ABY - Legends|10 ABY]].
 [^DS1-6]: [[The Dark Forces Saga]]: [Part 1](https://web.archive.org/web/20100430040726/http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) is defunct)
 [^JKDF2-7]: *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*
 

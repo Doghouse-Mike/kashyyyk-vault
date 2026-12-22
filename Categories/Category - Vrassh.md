@@ -1,11 +1,17 @@
 ---
 title: "Category:Vrassh"
+aliases:
+  - "Category:Vrassh"
+source: "https://starwars.fandom.com/wiki/Category:Vrassh"
+revision: 7696656
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vrassh
+This category is for [[Vrassh]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

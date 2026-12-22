@@ -1,11 +1,17 @@
 ---
 title: "Category:Divo family"
+aliases:
+  - "Category:Divo family"
+source: "https://starwars.fandom.com/wiki/Category:Divo_family"
+revision: 12011097
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Divo family
+This category is for members of the [[Divo family]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

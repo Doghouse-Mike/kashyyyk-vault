@@ -1,8 +1,8 @@
 ---
 title: "Flask"
 source: "https://starwars.fandom.com/wiki/Flask"
-revision: 15708845
-archived: 2026-12-02
+revision: 15895842
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Containers]]"
@@ -32,15 +32,17 @@ A **flask** was a portable container for liquids. [[Rio Durant]] owned a metal f
 
    *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Day (episode)|Day]]"
 - *[[Mace Windu - The Glass Abyss|Mace Windu: The Glass Abyss]]* (and [[Mace Windu - The Glass Abyss (audiobook)|audiobook]])
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Sunny Day in the Void]]" (First appearance)
 - *[[Star Wars Outlaws - Low Red Moon|Star Wars Outlaws: Low Red Moon]]* (and [[Star Wars Outlaws - Low Red Moon (audiobook)|audiobook]])
 - *[[Reign of the Empire - The Mask of Fear|Reign of the Empire: The Mask of Fear]]* (and [[Reign of the Empire - The Mask of Fear (audiobook)|audiobook]])
-- *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]* (First appearance)
+- *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*
 - [[Bounty Hunters 24|*Bounty Hunters* 24]]
 - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 19 - The Convert|Chapter 19: The Convert]]"
 - *[[Shadow of the Sith]]* (and [[Shadow of the Sith (audiobook)|audiobook]])
 - [[Bloodline (novel)|*Bloodline*]] (and [[Bloodline (audiobook)|audiobook]])
+- [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
 - *[[Galaxy's Edge - Black Spire|Galaxy's Edge: Black Spire]]* (and [[Galaxy's Edge - Black Spire (audiobook)|audiobook]])
 - *[[The Jaws of Jakku]]* (In flashback(s))
 

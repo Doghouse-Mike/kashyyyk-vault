@@ -3,8 +3,8 @@ title: "Crseih black hole"
 aliases:
   - "Crseih black hole"
 source: "https://starwars.fandom.com/wiki/Crseih_black_hole"
-revision: 15763197
-archived: 2026-12-02
+revision: 15886981
+archived: 2026-12-21
 categories:
   - "[[Category - Black holes]]"
   - "[[Category - Crseih system locations]]"
@@ -43,7 +43,7 @@ tags:
 > ―Chamberlain Iyon
 >
 
-A **[[Black hole - Legends|black hole]]** was located in the [[Outer Rim Territories - Legends|Outer Rim Territories's]] [[Crseih system - Legends|Crseih system]]. It was formed from the remains of the [[Star - Legends|star's]] core, a [[Color - Legends|blue-white]] [[Supergiant|supergiant]] that was destroyed by the [[Supernova - Legends|supernova]].[^TCS-3]
+A **[[Black hole - Legends|black hole]]** was located in the [[Outer Rim Territories - Legends|Outer Rim Territories's]] [[Crseih system - Legends|Crseih system]]. It was formed from the remains of the [[Star - Legends|star's]] core, a [[Blue-white supergiant|blue-white supergiant]] that was destroyed by the [[Supernova - Legends|supernova]].[^TCS-3]
 
 ## Appearances
 

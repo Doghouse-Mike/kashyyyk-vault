@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish Sith"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_Sith"
-revision: 15140710
-archived: 2026-12-03
+revision: 15906486
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Legends articles]]"

@@ -1,8 +1,8 @@
 ---
 title: "Darth Hexid"
 source: "https://starwars.fandom.com/wiki/Darth_Hexid"
-revision: 15323752
-archived: 2026-12-02
+revision: 15899502
+archived: 2026-12-21
 categories:
   - "[[Category - Darths of the reconstituted Sith Empire]]"
   - "[[Category - Eternal Alliance individuals]]"
@@ -28,7 +28,7 @@ tags:
 > | Eye color | [[Color - Legends\|Yellow]] |
 > | Skin color | Red (with black [[Tattoo - Legends\|tattoos]]) |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]] |
+> | Affiliation(s) | [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]] |
 
 > "*I am the one and only Darth Hexid: tormentor of the weak and bane of all who challenge me.*"
 >

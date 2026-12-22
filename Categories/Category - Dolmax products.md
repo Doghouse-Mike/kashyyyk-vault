@@ -1,11 +1,16 @@
 ---
 title: "Category:Dolmax products"
+aliases:
+  - "Category:Dolmax products"
+source: "https://starwars.fandom.com/wiki/Category:Dolmax_products"
+revision: 14789860
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dolmax products
+Products made by [[Dolmax - Legends|Dolmax]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Clan Beroya"
+aliases:
+  - "Category:Clan Beroya"
+source: "https://starwars.fandom.com/wiki/Category:Clan_Beroya"
+revision: 12008149
+archived: 2026-12-21
+categories:
+  - "[[Category - Mandalorians by clan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Clan Beroya
+This category is for members of [[Clan Beroya]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

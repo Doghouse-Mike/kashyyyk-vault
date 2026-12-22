@@ -1,15 +1,29 @@
 ---
 title: "Category:Tools"
+aliases:
+  - "Category:Tools"
+  - "Tool"
+source: "https://starwars.fandom.com/wiki/Category:Tools"
+revision: 12220666
+archived: 2026-12-22
+categories:
+  - "[[Category - Overpopulated categories]]"
+  - "[[Category - Technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+A listing of tools in [[The galaxy - Legends|the galaxy]].
 
-# Tools
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Herramientas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%94%E1%83%9A%E1%83%A1%E1%83%90%E1%83%AC%E1%83%A7%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Aletler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (239)
+## Pages in this category (273)
 
 - [[Adze]]
 - [[Aeromagnifier]]
@@ -32,6 +46,40 @@ tags:
 - [[Cane - Legends|Cane/Legends]]
 - [[Carbon chisel]]
 - [[Cargo Grippers]]
+- [[Category - Adhesive tapes|Category:Adhesive tapes]]
+- [[Category - Airbrushes|Category:Airbrushes]]
+- [[Category - Canes|Category:Canes]]
+- [[Category - Chronometers|Category:Chronometers]]
+- [[Category - Clamps|Category:Clamps]]
+- [[Category - Cleaning tools|Category:Cleaning tools]]
+- [[Category - Climbing equipment|Category:Climbing equipment]]
+- [[Category - Comlinks|Category:Comlinks]]
+- [[Category - Containers|Category:Containers]]
+- [[Category - Cooking tools|Category:Cooking tools]]
+- [[Category - Cutting tools|Category:Cutting tools]]
+- [[Category - Digging tools|Category:Digging tools]]
+- [[Category - Drills|Category:Drills]]
+- [[Category - Droid tools and equipment|Category:Droid tools and equipment]]
+- [[Category - Eating utensils|Category:Eating utensils]]
+- [[Category - Eyewear|Category:Eyewear]]
+- [[Category - Grooming tools|Category:Grooming tools]]
+- [[Category - Hammers|Category:Hammers]]
+- [[Category - Illumination devices|Category:Illumination devices]]
+- [[Category - Impulse detectors|Category:Impulse detectors]]
+- [[Category - Medical tools|Category:Medical tools]]
+- [[Category - Microscopes|Category:Microscopes]]
+- [[Category - Mining tools|Category:Mining tools]]
+- [[Category - Picks|Category:Picks]]
+- [[Category - Pilex bit drivers|Category:Pilex bit drivers]]
+- [[Category - Prybars|Category:Prybars]]
+- [[Category - Ropes and cables|Category:Ropes and cables]]
+- [[Category - Sensors|Category:Sensors]]
+- [[Category - Spanners|Category:Spanners]]
+- [[Category - Tool kits|Category:Tool kits]]
+- [[Category - Tractor beams|Category:Tractor beams]]
+- [[Category - Welding tools|Category:Welding tools]]
+- [[Category - Whistles|Category:Whistles]]
+- [[Category - Wrenches|Category:Wrenches]]
 - [[Celestialabe]]
 - [[Censer]]
 - [[Cheems Sonic Chisel]]

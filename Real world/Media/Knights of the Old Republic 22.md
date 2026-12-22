@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Knights of the Old Republic 22: Knights of Suffering, Part 2"
   - "Star Wars: Knights of the Old Republic 22: Knights of Suffering, Part 1"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_22"
-revision: 14826173
-archived: 2026-12-02
+revision: 15893562
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -146,7 +146,7 @@ Miscellanea
 ## External links
 
 - [Star Wars: Knights of the Old Republic #22—Knights of Suffering Part 1](https://www.darkhorse.com/Comics/14-775/Star-Wars-Knights-of-the-Old-Republic-22--Knights-of-Suffering-part-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629153115/https://www.darkhorse.com/Comics/14-775/Star-Wars-Knights-of-the-Old-Republic-22--Knights-of-Suffering-part-1))
-- [*Star Wars: Knights of the Old Republic #22*](https://www.farawaypress.com/comics/swknights/swkotor22.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211132453/https://www.farawaypress.com/comics/swknights/swkotor22.html))
+- [*Star Wars: Knights of the Old Republic #22*](https://www.farawaypress.com/comics/swknights/swkotor22.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211132453/https://www.farawaypress.com/comics/swknights/swkotor22.html))
 
 In other languages
 

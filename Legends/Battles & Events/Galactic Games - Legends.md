@@ -3,8 +3,8 @@ title: "Galactic Games/Legends"
 aliases:
   - "Galactic Games/Legends"
 source: "https://starwars.fandom.com/wiki/Galactic_Games/Legends"
-revision: 15767695
-archived: 2026-12-02
+revision: 15898875
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sporting events]]"
@@ -49,6 +49,8 @@ During the reign of the [[Galactic Empire - Legends|Galactic Empire]], the games
 ## Sources
 
 - [[Coruscant - Center of the Empire|Coruscant: Center of the Empire]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100129173348/http://www.wizards.com/default.asp?x=starwars/article/sw20030403coruscant)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030403coruscant) is defunct)
+- *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*
+- [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

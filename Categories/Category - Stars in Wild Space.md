@@ -1,11 +1,22 @@
 ---
 title: "Category:Stars in Wild Space"
+aliases:
+  - "Category:Stars in Wild Space"
+source: "https://starwars.fandom.com/wiki/Category:Stars_in_Wild_Space"
+revision: 15106743
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in Wild Space]]"
+  - "[[Category - Stars by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+A category for stars in [[Wild Space - Legends|Wild Space]].
 
-# Stars in Wild Space
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Estrellas_del_Espacio_Salvaje)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

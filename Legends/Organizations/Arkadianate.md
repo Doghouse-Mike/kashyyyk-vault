@@ -1,8 +1,8 @@
 ---
 title: "Arkadianate"
 source: "https://starwars.fandom.com/wiki/Arkadianate"
-revision: 15214888
-archived: 2026-12-02
+revision: 15893675
+archived: 2026-12-21
 categories:
   - "[[Category - Governments during the New Sith Wars]]"
   - "[[Category - Legends articles]]"
@@ -102,4 +102,4 @@ The Arkadianate first appeared in [[John Jackson Miller]]'s stand-alone novel [[
 [^SWKE6-3]: [[Knight Errant - Deluge 1|*Knight Errant: Deluge* 1]]
 [^SWKE10-4]: [[Knight Errant - Deluge 5|*Knight Errant: Deluge* 5]]
 [^SWKE15-5]: [[Knight Errant - Escape 5|*Knight Errant: Escape* 5]]
-[^Faraway-Press-6]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
+[^Faraway-Press-6]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))

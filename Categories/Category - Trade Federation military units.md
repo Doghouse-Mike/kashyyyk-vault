@@ -1,11 +1,18 @@
 ---
 title: "Category:Trade Federation military units"
+aliases:
+  - "Category:Trade Federation military units"
+source: "https://starwars.fandom.com/wiki/Category:Trade_Federation_military_units"
+revision: 13139261
+archived: 2026-12-22
+categories:
+  - "[[Category - Military units by affiliation]]"
+  - "[[Category - Trade Federation organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trade Federation military units
+Military units of the [[Trade Federation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

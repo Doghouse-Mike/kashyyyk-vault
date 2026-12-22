@@ -1,8 +1,8 @@
 ---
 title: "Fermata Cage"
 source: "https://starwars.fandom.com/wiki/Fermata_Cage"
-revision: 15804474
-archived: 2026-12-02
+revision: 15885545
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sith artifacts]]"
@@ -26,7 +26,7 @@ tags:
 > | Creators | [[Darth Momin]][^Encyclopedia-2] |
 > | Date destroyed | Between [[3 ABY]] and [[4 ABY]][^Date-3] |
 > | Date discovered | Between 3 ABY and 4 ABY[^Date-2-4] |
-> | Locations | [[Pit of Kerang\|Dark side hellscape]][^Crimson-Reign-5-5] |
+> | Locations | [[Pit of Kerang]][^Crimson-Reign-5-5] |
 > | **Physical and technical specifications** | |
 > | Material(s) | [[Black hole\|Black holes]][^Hidden-Empire-2-6] |
 > | **Usage and history** | |
@@ -56,7 +56,7 @@ The Fermata Cage was designed and constructed long before the Imperial Era by th
 > ―Kho Phon Farrus on Qi'ra's plans for the Fermata Cage
 >
 
-Between [[3 ABY]] and [[4 ABY]],[^Date-2-4] [[Lady]] [[Qi'ra]], the [[Crime lord|leader]] of [[Crimson Dawn]], [[War against the Sith|plotted]] to destroy the [[Dark Lord of the Sith|Sith Lords]] [[Darth Sidious]] and [[Anakin Skywalker|Darth Vader]] by having them trapped inside the Fermata Cage.[^Aphra-29-10] In order to achieve this, she had the Cage [[Mission to a dark side hellscape|recovered]] by "[[The Archivist|the Archivist]]" and the [[Knights of Ren]], who had also [[Heist on Vader's Castle|stolen]] the [[Screaming Key]] from [[Fortress Vader]].[^Hidden-Empire-1-1] To lure Vader and Sidious into a confrontation and then trap them in the Cage, Qi'ra created a rumor that a [[Unidentified Sith Lord (Fermata Cage)|Sith Lord]] had been trapped inside the Cage.[^Aphra-29-10]
+Between [[3 ABY]] and [[4 ABY]],[^Date-2-4] [[Lady]] [[Qi'ra]], the [[Crime lord|leader]] of [[Crimson Dawn]], [[War against the Sith|plotted]] to destroy the [[Dark Lord of the Sith|Sith Lords]] [[Darth Sidious]] and [[Anakin Skywalker|Darth Vader]] by having them trapped inside the Fermata Cage.[^Aphra-29-10] In order to achieve this, she had the Cage [[Mission to the Pit of Kerang|recovered]] by "[[The Archivist|the Archivist]]" and the [[Knights of Ren]], who had also [[Heist on Vader's Castle|stolen]] the [[Screaming Key]] from [[Fortress Vader]].[^Hidden-Empire-1-1] To lure Vader and Sidious into a confrontation and then trap them in the Cage, Qi'ra created a rumor that a [[Unidentified Sith Lord (Fermata Cage)|Sith Lord]] had been trapped inside the Cage.[^Aphra-29-10]
 
 The Archivist was then tasked with unlocking the Cage. The task proved to be extremely difficult, and the Archivist called in [[Kho Phon Farrus]], an [[Archaeologist|archaeologist]] knowledgeable in the ways of the sect of the Ascendant to assist her. The duo tried a variety of methods to unlock the cage, to no avail. The result of their experiments was a complex machine which included at least four dissected [[Humanoid|humanoids]], a [[Cyborg|cyborg]] and two [[GNK-series power droid|GNK-series power droids]] as part of its mechanism, with the Fermata Cage on its core.[^Hidden-Empire-1-1]
 

@@ -4,8 +4,8 @@ aliases:
   - "Jax Pavan's Sith lightsaber"
   - "Jax Pavan's second lightsaber"
 source: "https://starwars.fandom.com/wiki/Aurra_Sing's_lightsaber"
-revision: 15824768
-archived: 2026-12-02
+revision: 15892991
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Red lightsabers]]"
@@ -81,7 +81,7 @@ Though her lightsaber was still usable as when she was investigating the [[Jedi 
 
 Captain Typho later gave the lightsaber to a delivery [[Droid - Legends|droid]] to deliver to Jax Pavan before Typho went to speak with and shorter after confront Darth Vader. Jax and his friends were initially confused but Jax accepted the package. Typho left a note in the package reading that a Jedi was deserving of a more suitable than a [[Jax Pavan's Velmorian energy sword|Velmorian energy sword]] and signed it a 'fellow revolutionary.' Jax kept the lightsaber on him and used it at a construction access way at [[Spaceport Nine]] to duel Aurra Sing, who fought him with her emerald lightsaber. Sing was determined to get the lightsaber back, even if it meant violating Vader's terms of capturing Jax and alive. Jax was barely able to keep up with Sing's relentless attacks due to the Force aiding him. He attempted to tire her out, but realized her stamina was greater than his and he was already beginning to get tired. He resorted to outsmarting her, jumping up onto a fabber. He anticipated that Aurra Sing would land on the fabber's safety field that stopped things from falling into the bin that churned sand. When Sing landed, Jax hit the button with his foot, causing the bounty hunter to fall in and quickly become engulfed by the swirling sand.[^CNII-SOS-1]
 
-![Jax Pavan using the lightsaber.|180](https://static.wikia.nocookie.net/starwars/images/3/3d/Pavan_vs_Vader.jpg/revision/latest/scale-to-width-down/800)
+![Jax Pavan using the lightsaber.|180](https://static.wikia.nocookie.net/starwars/images/f/f3/Patterns_Of_Force_Textless.jpg/revision/latest/scale-to-width-down/800)
 
 Jax Pavan using the lightsaber.
 

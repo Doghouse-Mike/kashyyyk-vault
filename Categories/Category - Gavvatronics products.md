@@ -1,11 +1,16 @@
 ---
 title: "Category:Gavvatronics products"
+aliases:
+  - "Category:Gavvatronics products"
+source: "https://starwars.fandom.com/wiki/Category:Gavvatronics_products"
+revision: 10236866
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gavvatronics products
+This category is for products from [[Gavvatronics]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

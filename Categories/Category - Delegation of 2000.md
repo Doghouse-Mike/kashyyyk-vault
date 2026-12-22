@@ -1,11 +1,20 @@
 ---
 title: "Category:Delegation of 2000"
+aliases:
+  - "Category:Delegation of 2000"
+source: "https://starwars.fandom.com/wiki/Category:Delegation_of_2000"
+revision: 15648602
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic senators]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Delegation of 2000]] who signed the [[Petition of 2000]].
 
-# Delegation of 2000
+> *See also: [[Category - Delegation of 2,000|Category:Delegation of 2,000]]*
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

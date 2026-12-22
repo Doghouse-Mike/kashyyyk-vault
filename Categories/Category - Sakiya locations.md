@@ -1,11 +1,17 @@
 ---
 title: "Category:Sakiya locations"
+aliases:
+  - "Category:Sakiya locations"
+source: "https://starwars.fandom.com/wiki/Category:Sakiya_locations"
+revision: 14888882
+archived: 2026-12-22
+categories:
+  - "[[Category - Hutt Space locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sakiya locations
+For locations on [[Sakiya]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

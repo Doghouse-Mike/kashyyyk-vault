@@ -1,15 +1,38 @@
 ---
 title: "Category:Events during the Clone Wars"
+aliases:
+  - "Category:Events during the Clone Wars"
+source: "https://starwars.fandom.com/wiki/Category:Events_during_the_Clone_Wars"
+revision: 15515591
+archived: 2026-12-21
+categories:
+  - "[[Category - Clone Wars]]"
+  - "[[Category - Events by conflict]]"
+  - "[[Category - Events during the Republic Era]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for events that took place during the time frame of the [[Clone Wars]], but were either not military operations or were not specifically related to the overall conflict, either directly or by proxy.
 
-# Events during the Clone Wars
+> For battles, see [[Category - Battles of the Clone Wars|Category:Battles of the Clone Wars]].
+>
+> For campaigns, see [[Category - Campaigns of the Clone Wars|Category:Campaigns of the Clone Wars]].
+>
+> For missions, see [[Category - Missions of the Clone Wars|Category:Missions of the Clone Wars]].
+>
+> For laws and acts, see [[Category - Clone Wars laws and acts|Category:Clone Wars laws and acts]].
+>
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Sucesos_durante_las_Guerras_Clon)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%95%E1%83%9A%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Klon_Sava%C5%9Flar%C4%B1_olaylar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (334)
+## Pages in this category (340)
 
 - [[Aid mission to Langston]]
 - [[Alderaan Conference on the Clone War Refugee Crisis]]
@@ -91,7 +114,10 @@ tags:
 - [[Capture of Lola Sayu]]
 - [[Capture of Luunata]]
 - [[Capture of Moregi]]
-- [[Capture of Skako]]
+- [[Category - Battles of the campaign against the Shadow Collective|Category:Battles of the campaign against the Shadow Collective]]
+- [[Category - Battles of the Great Jedi Purge during the Clone Wars|Category:Battles of the Great Jedi Purge during the Clone Wars]]
+- [[Category - Battles of the Mandalorian Civil War (19 BBY)|Category:Battles of the Mandalorian Civil War (19 BBY)]]
+- [[Category - Battles of the War on Quarzite|Category:Battles of the War on Quarzite]]
 - [[Chase against a bounty hunter]]
 - [[Conclave of Chanosant]]
 - [[Confederate–Republic peace conference]]
@@ -101,6 +127,7 @@ tags:
 - [[Conference on Gus Talon]]
 - [[Conference on Kashyyyk]]
 - [[Conquest of Kiros]]
+- [[Conquest of Skako]]
 - [[Coronation of Lee-Char]]
 - [[Coruscant mandatory blackouts]]
 - [[Coruscant mandatory blackouts - Legends|Coruscant mandatory blackouts/Legends]]
@@ -162,6 +189,7 @@ tags:
 - [[Invasion of Onderon]]
 - [[Invasion of Saleucami]]
 - [[Invasion of Utapau]]
+- [[Invasion of Utapau - Legends|Invasion of Utapau/Legends]]
 - [[Investigation on Rodia]]
 - [[Jailbreak]]
 - [[Jedi Schism]]
@@ -265,6 +293,7 @@ tags:
 - [[Rescue at Riflor]]
 - [[Rescue of Marg Krim's family]]
 - [[Rescue of Ruug Quarnom]]
+- [[Rescue of Sawtooth]]
 - [[Rescue of Tarfful]]
 - [[Rescue on Florrum]]
 - [[Rescue on Florrum - Legends|Rescue on Florrum/Legends]]

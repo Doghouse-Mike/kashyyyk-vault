@@ -1,11 +1,16 @@
 ---
 title: "Category:Droid factories"
+aliases:
+  - "Category:Droid factories"
+source: "https://starwars.fandom.com/wiki/Category:Droid_factories"
+revision: 12829647
+archived: 2026-12-21
+categories:
+  - "[[Category - Industrial facilities]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid factories
+This category is for [[Droid|droid]] factories.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

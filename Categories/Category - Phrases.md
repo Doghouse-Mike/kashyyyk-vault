@@ -1,15 +1,27 @@
 ---
 title: "Category:Phrases"
+aliases:
+  - "Category:Phrases"
+source: "https://starwars.fandom.com/wiki/Category:Phrases"
+revision: 14464539
+archived: 2026-12-22
+categories:
+  - "[[Category - Society and culture]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for phrases.
 
-# Phrases
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Ausdr%C3%BCcke)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%A0%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0fadeler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (288)
+## Pages in this category (293)
 
 - [[Ahred]]
 - [[Android]]
@@ -38,6 +50,9 @@ tags:
 - [[By the light]]
 - [[Caspian's Maw]]
 - [[Catching the wind]]
+- [[Category - Location groups|Category:Location groups]]
+- [[Category - Slang|Category:Slang]]
+- [[Category - Yuuzhan Vong phrases|Category:Yuuzhan Vong phrases]]
 - [[Choobies]]
 - [[Chubba]]
 - [[Class Four]]
@@ -256,6 +271,8 @@ tags:
 - [[Tanto]]
 - [[Tarrek's eyes!]]
 - [[Tetrahedron]]
+- [[Thank the Force]]
+- [[Thank the Force - Legends|Thank the Force/Legends]]
 - [[The Force works in mysterious ways]]
 - [[The Force works in mysterious ways - Legends|The Force works in mysterious ways/Legends]]
 - [[The Visitors]]

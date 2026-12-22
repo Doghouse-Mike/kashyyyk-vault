@@ -3,8 +3,8 @@ title: "Chamberlain"
 aliases:
   - "Chamberlain/Canon"
 source: "https://starwars.fandom.com/wiki/Chamberlain"
-revision: 15049599
-archived: 2026-12-02
+revision: 15891580
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Political titles]]"

@@ -1,8 +1,8 @@
 ---
 title: "Ismael Cruz Cordova"
 source: "https://starwars.fandom.com/wiki/Ismael_Cruz_Cordova"
-revision: 15875007
-archived: 2026-12-02
+revision: 15904033
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - The Mandalorian actors]]"
 kind: "People"
@@ -19,7 +19,7 @@ tags:
 > | **Career** | |
 > | Occupation | Actor |
 
-‡ **Ismael Enrique Cruz Córdova** is a [Puerto Rican](https://en.wikipedia.org/wiki/Puerto_Ricans) actor and comedian who portrayed [[Qin]] in *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*.[^TM-6-1]
+**Ismael Cruz Cordova** is a [Puerto Rican](https://en.wikipedia.org/wiki/Puerto_Ricans) actor and comedian who portrayed [[Qin]] in *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*.[^TM-6-1]
 
 ## Notes and references
 

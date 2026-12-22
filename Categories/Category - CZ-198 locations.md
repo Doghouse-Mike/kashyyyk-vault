@@ -1,11 +1,18 @@
 ---
 title: "Category:CZ-198 locations"
+aliases:
+  - "Category:CZ-198 locations"
+source: "https://starwars.fandom.com/wiki/Category:CZ-198_locations"
+revision: 15148153
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Unknown Regions locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# CZ-198 locations
+This category is for locations on the moon [[CZ-198]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "July 12"
 aliases:
   - "Jul 12"
 source: "https://starwars.fandom.com/wiki/July_12"
-revision: 15666170
-archived: 2026-12-02
+revision: 15891236
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -14,7 +14,7 @@ tags:
 **July 12** is the 193rd day (194th in leap years) of the year, with 172 days remaining.
 
 - [[1940s#1948|1948]] – [[Ben Burtt]] is born.[^Ben-Burtt-1]
-- [[1975]] – [[Phil Lord]] is born.
+- [[1975]] – [[Phil Lord]] is born.[^Phil-Lord-2]
 - [[1977]] – [[Star Wars (1977) 4|*Star Wars* (1977) 4]] published. The cover date is October.
 - [[1978]] – [[Star Wars Weekly 23|*Star Wars Weekly* 23]] published.
 - [[1979]] – [[Omid Abtahi]] is born.
@@ -35,6 +35,7 @@ tags:
 ## Notes and references
 
 [^Ben-Burtt-1]: *[[This Week! in Star Wars]]* [The Bad Batch Returns, Your Photos of The Child, and More!](https://www.youtube.com/watch?v=EU-glArwz-U) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200716192443/https://www.youtube.com/watch?v=EU-glArwz-U)) ([Posted on StarWars.com](https://web.archive.org/web/20200718152410/https://www.starwars.com/video/the-bad-batch-returns-your-photos-of-the-child-and-more))
+[^Phil-Lord-2]: [Phil Lord Biography](https://www.tribute.ca/people/biography/phil-lord/31951/) on *[Tribute](https://en.wikipedia.org/wiki/Tribute_(magazine%29)* ([backup link](https://web.archive.org/web/20221228161216/https://www.tribute.ca/people/biography/phil-lord/31951/))
 
 ## External links
 

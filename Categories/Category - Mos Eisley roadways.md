@@ -1,11 +1,18 @@
 ---
 title: "Category:Mos Eisley roadways"
+aliases:
+  - "Category:Mos Eisley roadways"
+source: "https://starwars.fandom.com/wiki/Category:Mos_Eisley_roadways"
+revision: 11193772
+archived: 2026-12-22
+categories:
+  - "[[Category - Mos Eisley locations]]"
+  - "[[Category - Roadways]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mos Eisley roadways
+This category is for roadways in [[Mos Eisley - Legends|Mos Eisley]], [[Tatooine - Legends|Tatooine]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

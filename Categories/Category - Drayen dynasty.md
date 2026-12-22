@@ -1,11 +1,18 @@
 ---
 title: "Category:Drayen dynasty"
+aliases:
+  - "Category:Drayen dynasty"
+source: "https://starwars.fandom.com/wiki/Category:Drayen_dynasty"
+revision: 4693517
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+  - "[[Category - Royalty]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Drayen dynasty
+Members of the [[Drayen dynasty]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

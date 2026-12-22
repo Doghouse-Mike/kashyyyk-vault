@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Telos IV"
+aliases:
+  - "Category:Battles of Telos IV"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Telos_IV"
+revision: 11559790
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Kwymar sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Telos IV
+Battles, missions, conflicts, etc. on or around [[Telos IV]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

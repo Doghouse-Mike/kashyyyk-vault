@@ -1,8 +1,8 @@
 ---
 title: "Hall of Heroes (Dac)"
 source: "https://starwars.fandom.com/wiki/Hall_of_Heroes_(Dac)"
-revision: 15506707
-archived: 2026-12-02
+revision: 15888848
+archived: 2026-12-21
 categories:
   - "[[Category - Buildings]]"
   - "[[Category - Legends articles]]"
@@ -29,6 +29,7 @@ The **Hall of Heroes** was a [[Museum - Legends|museum]] in the [[City - Legends
 
 ## Sources
 
+- [[Star Wars - Racer Revenge - Prima's Official Strategy Guide|*Star Wars: Racer Revenge*: Prima's Official Strategy Guide]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Strongholds of Resistance]]*
 

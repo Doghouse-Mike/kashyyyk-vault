@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 25,102 BBY"
+aliases:
+  - "Category:Battles in 25,102 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_25,102_BBY"
+revision: 13952206
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 25,102 BBY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 25,102 BBY
+This category is for battles in [[25,102 BBY]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Jabriel products"
+aliases:
+  - "Category:Jabriel products"
+source: "https://starwars.fandom.com/wiki/Category:Jabriel_products"
+revision: 9043619
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jabriel products
+For all products created by [[Jabriel]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

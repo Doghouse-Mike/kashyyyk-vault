@@ -1,11 +1,22 @@
 ---
 title: "Category:Fleets of the Open Circle Fleet"
+aliases:
+  - "Category:Fleets of the Open Circle Fleet"
+source: "https://starwars.fandom.com/wiki/Category:Fleets_of_the_Open_Circle_Fleet"
+revision: 14010532
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic fleets]]"
+  - "[[Category - Open Circle Fleet units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for fleets of the [[Open Circle Fleet]].
 
-# Fleets of the Open Circle Fleet
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:A%C3%A7%C4%B1k_Halka_Filolar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

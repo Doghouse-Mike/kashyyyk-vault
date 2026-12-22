@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish (Sabat's thugs)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_(Sabat's_thugs)"
-revision: 15505691
-archived: 2026-12-03
+revision: 15906481
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Individuals of unspecified gender]]"

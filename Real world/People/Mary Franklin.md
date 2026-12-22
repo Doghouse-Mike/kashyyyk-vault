@@ -1,8 +1,8 @@
 ---
 title: "Mary Franklin"
 source: "https://starwars.fandom.com/wiki/Mary_Franklin"
-revision: 14588077
-archived: 2026-12-02
+revision: 15900561
+archived: 2026-12-21
 categories:
   - "[[Category - Other Lucasfilm employees]]"
 kind: "People"
@@ -27,6 +27,9 @@ Franklin is the former editor of *[[Bantha Tracks (department)|Bantha Tracks]]*,
 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
+   "[[Star News]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
    [[Bantha Tracks (department)|*Bantha Tracks*]] — [[Star Wars Insider 78|*Star Wars Insider* 78]]
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
@@ -47,7 +50,7 @@ Franklin is the former editor of *[[Bantha Tracks (department)|Bantha Tracks]]*,
 - [Mary Franklin - Event Director - ReedPOP - A Quirky Offshoot of Reed Exhibitions](http://www.reedpop.com/Team/Member/?tm=mary-franklin) on [www.reedpop.com](http://www.reedpop.com) ([backup link](https://web.archive.org/web/20150420041830/http://www.reedpop.com/Team/Member/?tm=mary-franklin))
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   's [official blog](https://web.archive.org/web/20110421003022/https://blogs.starwars.com/Jessa) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Jessa) is defunct)
+   **Mary Franklin**'s [official blog](https://web.archive.org/web/20110421003022/https://blogs.starwars.com/jessa) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jessa) is defunct)
 
 In other languages
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:House Vandron"
+aliases:
+  - "Category:House Vandron"
+source: "https://starwars.fandom.com/wiki/Category:House_Vandron"
+revision: 15662642
+archived: 2026-12-21
+categories:
+  - "[[Category - Ancient Houses]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# House Vandron
+This category is for members of [[House Vandron]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

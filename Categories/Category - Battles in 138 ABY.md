@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 138 ABY"
+aliases:
+  - "Category:Battles in 138 ABY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_138_ABY"
+revision: 13925168
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 138 ABY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 138 ABY
+Battles in 138 ABY‏‎
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

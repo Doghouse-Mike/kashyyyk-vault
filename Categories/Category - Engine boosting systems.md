@@ -1,11 +1,17 @@
 ---
 title: "Category:Engine boosting systems"
+aliases:
+  - "Category:Engine boosting systems"
+source: "https://starwars.fandom.com/wiki/Category:Engine_boosting_systems"
+revision: 15633147
+archived: 2026-12-21
+categories:
+  - "[[Category - Air vehicle components]]"
+  - "[[Category - Engine components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Engine boosting systems
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

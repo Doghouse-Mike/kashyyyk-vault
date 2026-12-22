@@ -1,11 +1,18 @@
 ---
 title: "Category:Star Wars Jedi Master Magazine issues"
+aliases:
+  - "Category:Star Wars Jedi Master Magazine issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Jedi_Master_Magazine_issues"
+revision: 14228172
+archived: 2026-12-22
+categories:
+  - "[[Category - Fan magazine issues]]"
+  - "[[Category - Titan Magazines products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Jedi Master Magazine issues
+This category contains issues of [[Star Wars Jedi Master Magazine|*Star Wars Jedi Master* Magazine]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

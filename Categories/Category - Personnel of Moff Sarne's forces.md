@@ -1,18 +1,25 @@
 ---
 title: "Category:Personnel of Moff Sarne's forces"
+aliases:
+  - "Category:Personnel of Moff Sarne's forces"
+source: "https://starwars.fandom.com/wiki/Category:Personnel_of_Moff_Sarne's_forces"
+revision: 14764563
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial warlord personnel]]"
+  - "[[Category - Moff Sarne's forces]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Personnel of Moff Sarne's forces
+This category is for personnel from [[Moff - Legends|Moff]] [[Kentor Sarne]]'s [[Moff Sarne's forces|forces]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (39)
+## Pages in this category (40)
 
 - [[Akanseh]]
 - [[Brannij]]
+- [[Category - Officers of Moff Sarne's forces|Category:Officers of Moff Sarne's forces]]
 - [[Danthe]]
 - [[Dyril]]
 - [[Egamo]]

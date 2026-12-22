@@ -1,11 +1,17 @@
 ---
 title: "Category:Miniature astromech droids"
+aliases:
+  - "Category:Miniature astromech droids"
+source: "https://starwars.fandom.com/wiki/Category:Miniature_astromech_droids"
+revision: 15400420
+archived: 2026-12-22
+categories:
+  - "[[Category - Astromech droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Miniature astromech droids
+The M4-series astromech droid were pets from *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

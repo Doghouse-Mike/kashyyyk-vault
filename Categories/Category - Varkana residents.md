@@ -1,11 +1,17 @@
 ---
 title: "Category:Varkana residents"
+aliases:
+  - "Category:Varkana residents"
+source: "https://starwars.fandom.com/wiki/Category:Varkana_residents"
+revision: 13963811
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Varkana residents
+This category is for residents of the [[Planet|planet]] [[Varkana]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

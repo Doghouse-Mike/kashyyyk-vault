@@ -3,8 +3,8 @@ title: "Rozatta"
 aliases:
   - "Rozzata"
 source: "https://starwars.fandom.com/wiki/Rozatta"
-revision: 15757383
-archived: 2026-12-03
+revision: 15906146
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Females]]"

@@ -1,8 +1,8 @@
 ---
 title: "Chin"
 source: "https://starwars.fandom.com/wiki/Chin"
-revision: 15881642
-archived: 2026-12-02
+revision: 15905852
+archived: 2026-12-21
 categories:
   - "[[Category - Car'das members]]"
   - "[[Category - Engineers]]"
@@ -105,7 +105,7 @@ Karrde set up his new headquarters on the planet [[Hijarna]], and Chin was among
 
 Chin hands Karrde Sturm and Drang's leashes on Wayland.
 
-During the final days of Thrawn's campaign against the New Republic, a small team was [[Assault on Mount Tantiss|sent]] to the planet [[Wayland - Legends|Wayland]] to destroy Thrawn's cloning operation which included Skywalker, Solo, Calrissian, the [[Wookiee - Legends|Wookiee]] [[Chewbacca - Legends|Chewbacca]], and Mara Jade. Karrde learned of the mission from [[New Republic Provisional Council|New Republic Councilor]] [[Leia Organa Solo - Legends|Leia Organa Solo]] whilst on [[Coruscant - Legends|Coruscant]], the [[The galaxy - Legends|galactic]] [[Capital - Legends|capital]]. Organa Solo had recently discovered that Thrawn's cloning process relied on ysalamiri to create null-Force bubbles around the cloning cylinders to prevent [[Clone madness|clone madness]], and realized that Skywalker would be cut off from the Force once he reached his objective. Organa Solo contracted the *Wild Karrde* to take her to Wayland to warn her brother. Chin crewed on the ship, and made sure Karrde's vornskrs were harnessed and ready to track the New Republic team once the vessel had landed on the planet. Shortly after, the team succeeded in destroying the [[Mount Tantiss - Legends|Mount Tantiss]] cloning operation, and Thrawn was killed during the [[Battle of Bilbringi (9 ABY)|Battle of Bilbringi]], bringing an end to his campaign.[^LC-7]
+During the final days of Thrawn's campaign against the New Republic, a small team was [[Assault on Mount Tantiss|sent]] to the planet [[Wayland - Legends|Wayland]] to destroy Thrawn's cloning operation which included Skywalker, Solo, Calrissian, the [[Wookiee - Legends|Wookiee]] [[Chewbacca - Legends|Chewbacca]], and Mara Jade. Karrde learned of the mission from [[New Republic Provisional Council|New Republic Councilor]] [[Leia Organa Solo - Legends|Leia Organa Solo]] whilst on [[Coruscant - Legends|Coruscant]], the [[The galaxy - Legends|galactic]] [[Capital - Legends|capital]]. Organa Solo had recently discovered that Thrawn's cloning process relied on ysalamiri to create null-Force bubbles around the cloning cylinders to prevent [[Clone madness - Legends|clone madness]], and realized that Skywalker would be cut off from the Force once he reached his objective. Organa Solo contracted the *Wild Karrde* to take her to Wayland to warn her brother. Chin crewed on the ship, and made sure Karrde's vornskrs were harnessed and ready to track the New Republic team once the vessel had landed on the planet. Shortly after, the team succeeded in destroying the [[Mount Tantiss - Legends|Mount Tantiss]] cloning operation, and Thrawn was killed during the [[Battle of Bilbringi (9 ABY)|Battle of Bilbringi]], bringing an end to his campaign.[^LC-7]
 
 ### Later activities
 

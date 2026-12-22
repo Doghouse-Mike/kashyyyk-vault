@@ -3,8 +3,8 @@ title: "October 18"
 aliases:
   - "Oct 18"
 source: "https://starwars.fandom.com/wiki/October_18"
-revision: 15760646
-archived: 2026-12-02
+revision: 15892995
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,8 +13,9 @@ tags:
 ---
 **October 18** is the 291st day of the year (292nd in leap years). There are 74 days remaining.
 
-- [[1950s#1952|1952]] – [[Jeff Moon]] is born.[^Jeff-Moon-1]
-- [[1960s#1966|1966]] – [[Shawna Trpcic]] is born.[^Shawna-Trpcic-2]
+- [[1930s#1938|1938]] – [[Ken Hiller]] is born.[^Ken-Hiller-1]
+- [[1950s#1952|1952]] – [[Jeff Moon]] is born.[^Jeff-Moon-2]
+- [[1960s#1966|1966]] – [[Shawna Trpcic]] is born.[^Shawna-Trpcic-3]
 - [[1978]] – [[Star Wars Weekly 37|*Star Wars Weekly* 37]] published.
 - [[1983]] – [[Star Wars (1977) 79|*Star Wars* 79]] published.
 - [[1986]] – "[[Gone With the Mimphs]]" and "[[The First Apprentice]]" air on [[ABC Television Network|ABC]].
@@ -34,8 +35,9 @@ tags:
 
 ## Notes and references
 
-[^Jeff-Moon-1]: *[[This Week! in Star Wars]]* [The Mandalorian Season Two Hype, Tales from the Galaxy's Edge Action, and More!](https://www.youtube.com/watch?v=WDz6G4BMe7c) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201027104550/https://www.youtube.com/watch?v=WDz6G4BMe7c))
-[^Shawna-Trpcic-2]: [Shawna Trpcic, 'The Mandalorian' and 'Ahsoka' Costume Designer, Dies at 56](https://www.hollywoodreporter.com/tv/tv-news/shawna-trpcic-dead-the-mandalorian-ahsoka-costume-designer-1235611733) by Carly Thomas on [*The Hollywood Reporter*](https://en.wikipedia.org/wiki/The_Hollywood_Reporter) ([[October 6]], [[2023]]) ([backup link](https://web.archive.org/web/20231007075043/https://www.hollywoodreporter.com/tv/tv-news/shawna-trpcic-dead-the-mandalorian-ahsoka-costume-designer-1235611733))
+[^Ken-Hiller-1]: [Ken Hiller](https://web.archive.org/web/20240220053029/https://www.harpermorrismemorialchapel.com/obituary/4240298) on Harper-Morris Memorial Chapel ([original page](https://www.harpermorrismemorialchapel.com/obituary/4240298) now obsolete)
+[^Jeff-Moon-2]: *[[This Week! in Star Wars]]* [The Mandalorian Season Two Hype, Tales from the Galaxy's Edge Action, and More!](https://www.youtube.com/watch?v=WDz6G4BMe7c) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201027104550/https://www.youtube.com/watch?v=WDz6G4BMe7c))
+[^Shawna-Trpcic-3]: [Shawna Trpcic, 'The Mandalorian' and 'Ahsoka' Costume Designer, Dies at 56](https://www.hollywoodreporter.com/tv/tv-news/shawna-trpcic-dead-the-mandalorian-ahsoka-costume-designer-1235611733) by Carly Thomas on [*The Hollywood Reporter*](https://en.wikipedia.org/wiki/The_Hollywood_Reporter) ([[October 6]], [[2023]]) ([backup link](https://web.archive.org/web/20231007075043/https://www.hollywoodreporter.com/tv/tv-news/shawna-trpcic-dead-the-mandalorian-ahsoka-costume-designer-1235611733))
 
 ## External links
 

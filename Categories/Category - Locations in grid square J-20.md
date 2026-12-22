@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations in grid square J-20"
+aliases:
+  - "Category:Locations in grid square J-20"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_J-20"
+revision: 12415434
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations in grid square J-20
+This category is for astronomical locations or objects located in [[Standard Galactic Grid|grid]] square J-20.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Micro-Rocket Armor-Mountings"
+aliases:
+  - "Category:Micro-Rocket Armor-Mountings"
+source: "https://starwars.fandom.com/wiki/Category:Micro-Rocket_Armor-Mountings"
+revision: 15637346
+archived: 2026-12-22
+categories:
+  - "[[Category - Armor enhancements]]"
+  - "[[Category - Portable launchers]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Micro-Rocket Armor-Mountings
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,12 +1,12 @@
 ---
 title: "The Witch of Wakenfell"
 source: "https://starwars.fandom.com/wiki/The_Witch_of_Wakenfell"
-revision: 15879992
-archived: 2026-12-03
+revision: 15890786
+archived: 2026-12-21
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon young-adult novels]]"
-  - "[[Category - Future products]]"
+  - "[[Category - Future novels]]"
   - "[[Category - Panini products]]"
 kind: "Media"
 tags:

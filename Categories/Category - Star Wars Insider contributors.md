@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars Insider contributors"
+aliases:
+  - "Category:Star Wars Insider contributors"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_contributors"
+revision: 11438389
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars authors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Insider contributors
+For individuals who have contributed to the magazine *[[Star Wars Insider]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Trianii Space locations"
+aliases:
+  - "Category:Trianii Space locations"
+source: "https://starwars.fandom.com/wiki/Category:Trianii_Space_locations"
+revision: 15145038
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Wild Space locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trianii Space locations
+Locations in [[Trianii Space - Legends|Trianii Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

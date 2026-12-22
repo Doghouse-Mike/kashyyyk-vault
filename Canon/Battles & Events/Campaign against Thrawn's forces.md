@@ -1,8 +1,8 @@
 ---
 title: "Campaign against Thrawn's forces"
 source: "https://starwars.fandom.com/wiki/Campaign_against_Thrawn's_forces"
-revision: 15705099
-archived: 2026-12-02
+revision: 15906207
+archived: 2026-12-21
 categories:
   - "[[Category - Campaigns during the New Republic Era]]"
   - "[[Category - Campaigns in the Outer Rim Territories]]"
@@ -25,7 +25,6 @@ tags:
 > | Beginning | During or after [[9 ABY]][^Ahsoka-Date-3] |
 > | Place | [[The galaxy\|Galaxy-wide]][^Rise-and-Fall-4] |
 > | Outcome | • Fragmentation of the [[Imperial Remnant]] as a result of their defeat[^Rise-and-Fall-4]<br>• The turning point in the power balance between [[Neo-Imperialism]] and New Republicanism is marked[^Rise-and-Fall-4]<br>• Many of the details about the [[New Republic]]'s defense effort are classified[^Rise-and-Fall-4] |
-> | Major battles | Battle of Dathomir[^Ahsoka-S2-trailer-5] |
 
 > "*Citizens of the glorious Empire, I have returned. I took an oath to protect the Empire. I therefore declare war on the Rebel Alliance.*"
 >
@@ -112,16 +111,20 @@ Thrawn reunited with Elzbeth and the nightsister great mothers in preparation fo
 
 Upon reaching the [[Planet|planet]] Peridea in the far galaxy, Elsbeth and her forces reunited with [[Thrawn's forces|that of Grand Admiral Thrawn's]] at the [[Great Mothers' Fortress]], and soon began the transfer of coffins from the crypt below the Great Mothers' Fortress to the *Chimaera* while Sabine was allowed to leave to locate Ezra, who she soon found was living as a nomad among the planet's native [[Noti]].[^Part-6-28] Soon after, Ahsoka would reach the planet, but was forced to abandon her [[Starship|ship]] and her droid [[Huyang]] after being attacked by the *Eye of Sion*'s [[Turbolaser|turbolasers]]. After a brief duel with Baylan Skoll, Ahsoka came to rescue Ezra and Sabine, who had been located and surrounded by Thrawn's forces, including his [[Night Trooper|Night Troopers]].[^Part-7-29] With the coffin transfers still in progress, Thrawn further delayed the Jedi through the use of [[TIE - ln space superiority starfighter|TIE fighter]] strafing attacks, Night Troopers who had been resurrected by Nightsister [[Magick|magick]], and Morgan Elsbeth, who [[Death|died]] fighting the jedi. Ultimately, Thrawn was able to complete the coffin transfer and return to [[The galaxy|the galaxy]] aboard the *Chimera* attached to the *Eye of Sion*, though not before Ezra was able to board the *Chimera* to return to the galaxy as well.[^Part-8-30]
 
-## The Campaign
+## The campaign
 
 > "*The New Republic was painfully slow in recognizing the real threat of the Imperial remnant until it was effectively too late. The return to this galaxy of Grand Admiral Thrawn proved to be a turning point in the balance of power between the neo-Imperial forces biding their time and the New Republic ones trying desperately to raise the alarm.*"
 >
 > ―Beaumont Kin, *The Rise and Fall of the Galactic Empire*
 >
 
-After returning to the galaxy, Thrawn's forces made their way to[^Part-8-30] the remote Outer Rim planet[^Databank-Dathomir-31] of [[Dathomir]],[^Part-8-30] where a [[Mother Talzin's clan|clan]] of nightsisters had once resided in the galaxy.[^Nightsisters-32] Meanwhile, Ezra, having disguised himself as a Night Trooper, was able to escape and rendezvous with the [[New Republic Defense Fleet|New Republic naval]] [[Hera Syndulla's fleet|fleet]] of his old leader Hera Syndulla.[^Part-8-30] Following his return, Thrawn broadcasted a message to citizens under the Imperial Remnant that he had returned, and that he declared war on the New Republic, whom he still regarded as the "Rebel Alliance."[^Ahsoka-S2-trailer-5]
+![Conflict erupts over Dathomir|300](https://static.wikia.nocookie.net/starwars/images/6/6a/BattleAboveDathomir-AhsokaS2TeaserTrailer.png/revision/latest/scale-to-width-down/800)
 
-Among those present within the [[New Republic Defense Fleet]] during the campaign was [[Chalm Plesk]], a [[University of Coruscant]] [[Historian|historian]]. Owing to that, Plesk had the rare ability as a historian to watch the conflict unfold from the frontlines and actively served in the campaign. Plesk came to regard the conflict as "the last war" against the Empire.[^Rise-and-Fall-4]
+Conflict erupts over Dathomir
+
+After returning to the galaxy, Thrawn's forces made their way to[^Part-8-30] the remote Outer Rim planet[^Databank-Dathomir-31] of [[Dathomir]],[^Part-8-30] where a [[Mother Talzin's clan|clan]] of nightsisters had once resided in the galaxy.[^Nightsisters-32] Meanwhile, Ezra, having disguised himself as a Night Trooper, was able to escape and rendezvous with the [[New Republic Defense Fleet|New Republic naval]] [[Hera Syndulla's fleet|fleet]] of his old leader Hera Syndulla.[^Part-8-30] Following his return, Thrawn broadcasted a message to citizens under the Imperial Remnant that he had returned, and that he declared war on the New Republic, whom he still regarded as the "Rebel Alliance."[^Ahsoka-S2-trailer-6]
+
+Among those present within the [[New Republic Defense Fleet]] during the campaign was [[Chalm Plesk]], a [[University of Coruscant]] [[Historian|historian]]. Owing to that, Plesk had the rare ability as a historian to watch the conflict unfold from the frontlines and actively served in the campaign. Plesk came to regard the conflict as "the last war" against the Empire.[^Rise-and-Fall-4] The [[E-wing starfighter]] saw use in the campaign against Thrawn's forces, with those pilots who flew E-wings making use of training designed in part by the veteran pilot [[Wedge Antilles]].[^StarPilots-33]
 
 ## Aftermath
 
@@ -141,7 +144,7 @@ Among those present within the [[New Republic Defense Fleet]] during the campaig
 
 While the Imperial Remnant was defeated, the First Order arose in its place.
 
-Following the campaign, the New Republic defeated the Imperial Remnant. However, it failed to recognize the continued threat of the Remnant until it was too late, repeating its mistake by not acting or joining the [[Resistance]] to destroy the [[First Order]][^Rise-and-Fall-4] before [[34 ABY]], when the First Order unveiled its true might with the [[Hosnian Cataclysm]]—a decapitating strike against the New Republic fired from its [[Starkiller Base]] [[Superweapon|superweapon]]. The attack destroyed the [[Hosnian system]] and effectively crippled the New Republic by all but destroying its [[New Republic Senate|senate]] and Defense Fleet.[^Timelines-9]
+Following the campaign, the New Republic defeated the Imperial Remnant[^Rise-and-Fall-4] and, eventually, finally entered into a period of peace unmarred by Imperial remnants and warlords.[^StarPilots-33] However, it failed to recognize the continued threat of the Remnant until it was too late, repeating its mistake by not acting or joining the [[Resistance]] to destroy the [[First Order]][^Rise-and-Fall-4] before [[34 ABY]], when the First Order unveiled its true might with the [[Hosnian Cataclysm]]—a decapitating strike against the New Republic fired from its [[Starkiller Base]] [[Superweapon|superweapon]]. The attack destroyed the [[Hosnian system]] and effectively crippled the New Republic by all but destroying its [[New Republic Senate|senate]] and Defense Fleet.[^Timelines-9]
 
 After that, the First Order began its conquest of the galaxy. Overall, the historian [[Beaumont Kin]], who fought against the First Order as a member of the [[Resistance]], would describe the Thrawn campaign as the moment in history where the balance of power between [[Neo-Imperialism]] and Neo-Republicanism shifted once and for all; while the New Republic had triumphed against Thrawn's forces, Imperial ideology had been galvanized and survived well past that point, allowing for the First Order's rise.[^Rise-and-Fall-4]
 
@@ -161,7 +164,7 @@ Many of the details surrounding Thrawn's campaign were classified by the New Rep
 
 The New Republic kept the campaign and its details about its defense effort classified well until the Hosnian Cataclysm. However, Plesk sought to turn his experiences during the campaign into a historical text he named *[[The Last War Against the Galactic Empire - On Deployment with the New Republic Fleet|The Last War Against the Galactic Empire: On Deployment with the New Republic Fleet]]*, which was highly anticipated among historical circles for many years for its chance to delve into the campaign. Various New Republic military figures, however, blocked Plesk's efforts to publish the work out of security concerns.[^Rise-and-Fall-4]
 
-Ultimately, Plesk tried to argue his case before the [[New Republic Senate]]. It was at that exact time that the First Order unveiled its might and unleashed the Hosnian Cataclysm, however; as Plesk was present on [[Hosnian Prime]] when it was destroyed, he was persumed dead, thereby rending his work lost. His fellow [[Historian|historian]] [[Beaumont Kin]], however, expressed hope that copies of *The Last War Against the Galactic Empire* survived in some form elsewhere in the galaxy and might, one day, be released to the public upon their discovery. Following the defeat of the First Order and [[Sith Eternal]][^Rise-and-Fall-4] in [[35 ABY]],[^Timelines-9] the Thrawn campaign was mentioned in Kin's own history book, *[[The Rise and Fall of the Galactic Empire]]*. Owing the vast amount of detail that was classified, however, Kin was not able to describe much of the conflict in the book.[^Rise-and-Fall-4]
+Ultimately, Plesk tried to argue his case before the [[New Republic Senate]]. It was at that exact time that the First Order unveiled its might and unleashed the Hosnian Cataclysm, however; as Plesk was present on [[Hosnian Prime]] when it was destroyed, he was persumed dead, thereby rending his work lost. His fellow [[Historian|historian]] [[Beaumont Kin]], however, expressed hope that copies of *The Last War Against the Galactic Empire* survived in some form elsewhere in the galaxy and might, one day, be released to the public upon their discovery. Following the defeat of the First Order and [[Sith Eternal]][^Rise-and-Fall-4] in [[35 ABY]],[^Timelines-9] the Thrawn campaign was mentioned in Kin's own history book, *[[The Rise and Fall of the Galactic Empire]]*. Owing the vast amount of detail that was classified, however, Kin was not able to describe much of the conflict in the book.[^Rise-and-Fall-4] Antilles also touched on the fight against Thrawn in his work *[[Star Pilots - A History of Space Combat (book)|Star Pilots: A History of Space Combat]]*.[^StarPilots-33]
 
 ## Behind the scenes
 
@@ -177,9 +180,9 @@ Ultimately, Plesk tried to argue his case before the [[New Republic Senate]]. It
 
 The Thrawn campaign has its roots within the *Star Wars* Legends version of events (a breakdown the Legends Thrawn campaign, pictured).
 
-The campaign against Thrawn's forces was first mentioned, albeit indirectly, in "[[Part One - Master and Apprentice|Part One: Master and Apprentice]]", the first episode of the *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* television series[^Part-One-18] that was released on [[August 22]], [[2023]].[^New-Release-Date-35] More information appeared in the in-universe history book *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*, which was written by Doctor [[Chris Kempshall]][^Rise-and-Fall-4] and released on [[July 4]], [[2024]].[^DKUK-36] It is set to be featured in [[Ahsoka Season 2|*Ahsoka Season* 2]].[^Insider-237-37]
+The campaign against Thrawn's forces was first mentioned, albeit indirectly, in "[[Part One - Master and Apprentice|Part One: Master and Apprentice]]", the first episode of the *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* television series[^Part-One-18] that was released on [[August 22]], [[2023]].[^New-Release-Date-36] More information appeared in the in-universe history book *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*, which was written by Doctor [[Chris Kempshall]][^Rise-and-Fall-4] and released on [[July 4]], [[2024]].[^DKUK-37] It is set to be featured in [[Ahsoka Season 2|*Ahsoka Season* 2]].[^Insider-237-38]
 
-The concept of Thrawn leading an Imperial Remnant force against the New Republic after the Battle of Endor originally appeared in [[Star Wars Legends|*Star Wars* Legends]] through the [[Thrawn campaign]]. Originally created by author [[Timothy Zahn]] as the main conflict in his [[1991]] novel *[[Heir to the Empire]]*, the campaign was first depicted throughout the *[[Star Wars - The Thrawn Trilogy|The Thrawn Trilogy]]*, which *Heir to the Empire* began.[^Heir-to-the-Empire-38] The conflict was further expanded upon in his [[1992]] novel *[[Dark Force Rising]]*,[^Dark-Force-Rising-39] his [[1993]] novel *[[The Last Command]]*, and subsequent Legends stories[^IsardRev-40] and sources.[^Warfare-41] Very much like canon's campaign,[^Rise-and-Fall-4] the conflict was depicted as [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn's]] effort to lead a [[Thrawn's confederation|reinvigorated]] [[Galactic Empire - Legends|Galactic Empire]] against the [[New Republic - Legends|New Republic]][^The-Last-Command-34] in [[9 ABY - Legends|9 ABY]], albeit following his return from the [[Unknown Regions - Legends|Unknown Regions]][^Warfare-41] instead of a far galaxy.[^Part-Eight-1] Thrawn nearly crushed the New Republic until his defeat—brought about by his [[Assassin - Legends|assassination]] at the [[Limb - Legends|hands]] of his own [[Bodyguard - Legends|bodyguard]], [[Rukh - Legends|Rukh]]—at the [[Battle of Bilbringi (9 ABY)|Battle of Bilbringi]].[^The-Last-Command-34] The conflict was first identified as the Thrawn campaign in the [[1999]] novel *[[X-Wing - Isard's Revenge|X-Wing: Isard's Revenge]]* by [[Michael A. Stackpole]].[^IsardRev-40] The Legends version of events received a reference within *Ahsoka* "[[Part Four - Fallen Jedi|Part Four: Fallen Jedi]]," in which Tano refers to Thrawn as the "heir to the Empire,"[^Part-Four-26] the title of Zahn's first Legends novel.[^Heir-to-the-Empire-38]
+The concept of Thrawn leading an Imperial Remnant force against the New Republic after the Battle of Endor originally appeared in [[Star Wars Legends|*Star Wars* Legends]] through the [[Thrawn campaign]]. Originally created by author [[Timothy Zahn]] as the main conflict in his [[1991]] novel *[[Heir to the Empire]]*, the campaign was first depicted throughout the *[[Star Wars - The Thrawn Trilogy|The Thrawn Trilogy]]*, which *Heir to the Empire* began.[^Heir-to-the-Empire-39] The conflict was further expanded upon in his [[1992]] novel *[[Dark Force Rising]]*,[^Dark-Force-Rising-40] his [[1993]] novel *[[The Last Command]]*, and subsequent Legends stories[^IsardRev-41] and sources.[^Warfare-42] Very much like canon's campaign,[^Rise-and-Fall-4] the conflict was depicted as [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn's]] effort to lead a [[Thrawn's confederation|reinvigorated]] [[Galactic Empire - Legends|Galactic Empire]] against the [[New Republic - Legends|New Republic]][^The-Last-Command-35] in [[9 ABY - Legends|9 ABY]], albeit following his return from the [[Unknown Regions - Legends|Unknown Regions]][^Warfare-42] instead of a far galaxy.[^Part-Eight-1] Thrawn nearly crushed the New Republic until his defeat—brought about by his [[Assassin - Legends|assassination]] at the [[Limb - Legends|hands]] of his own [[Bodyguard - Legends|bodyguard]], [[Rukh - Legends|Rukh]]—at the [[Battle of Bilbringi (9 ABY)|Battle of Bilbringi]].[^The-Last-Command-35] The conflict was first identified as the Thrawn campaign in the [[1999]] novel *[[X-Wing - Isard's Revenge|X-Wing: Isard's Revenge]]* by [[Michael A. Stackpole]].[^IsardRev-41] The Legends version of events received a reference within *Ahsoka* "[[Part Four - Fallen Jedi|Part Four: Fallen Jedi]]," in which Tano refers to Thrawn as the "heir to the Empire,"[^Part-Four-26] the title of Zahn's first Legends novel.[^Heir-to-the-Empire-39]
 
 ## Appearances
 
@@ -216,6 +219,7 @@ The concept of Thrawn leading an Imperial Remnant force against the New Republic
 
    "[[Launchpad]]" — [[Star Wars Insider 237|*Star Wars Insider* 237]]
 - [Star Wars: Ahsoka Season 2 | Teaser Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=Fdar7gTQnog) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260815061338/https://www.youtube.com/watch?v=Fdar7gTQnog))
+- *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 
 ## Notes and references
 
@@ -223,8 +227,8 @@ The concept of Thrawn leading an Imperial Remnant force against the New Republic
 [^Bloodline-2]: [[Bloodline (novel)|*Bloodline*]]
 [^Ahsoka-Date-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 228|*Star Wars Insider* 228]] places the events of "[[Part Seven - Dreams and Madness|Part Seven: Dreams and Madness]]" to nine [[Standard year|years]] after [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to [[9 ABY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*. The preceding episodes also take place after the events of *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]*, which *Star Wars: Timelines* dates to 9 [['ABY-BBY' dating system|ABY]]. Since "[[Part Eight - The Jedi, the Witch, and the Warlord|Part Eight: The Jedi, the Witch, and the Warlord]]" takes place shortly after "Part Seven: Dreams and Madness," the events of [[Ahsoka Season 1|*Ahsoka* Season 1]] must take place in 9 ABY.
 [^Rise-and-Fall-4]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
-[^Ahsoka-S2-trailer-5]: [Star Wars: Ahsoka Season 2 | Teaser Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=Fdar7gTQnog) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260815061338/https://www.youtube.com/watch?v=Fdar7gTQnog))
-[^ItsATrap-6]: [5 Things We Learned at the *Star Wars* Celebration Japan *Ahsoka* Panel](https://www.starwars.com/news/star-wars-celebration-2025-ahsoka-season-2) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250420022618/https://www.starwars.com/news/star-wars-celebration-2025-ahsoka-season-2))
+[^ItsATrap-5]: [5 Things We Learned at the *Star Wars* Celebration Japan *Ahsoka* Panel](https://www.starwars.com/news/star-wars-celebration-2025-ahsoka-season-2) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250420022618/https://www.starwars.com/news/star-wars-celebration-2025-ahsoka-season-2))
+[^Ahsoka-S2-trailer-6]: [Star Wars: Ahsoka Season 2 | Teaser Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=Fdar7gTQnog) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260815061338/https://www.youtube.com/watch?v=Fdar7gTQnog))
 [^Insurgency-Rising-1-7]: [[Battle of Jakku — Insurgency Rising 1|*Battle of Jakku — Insurgency Rising* 1]]
 [^Family-Farewell-8]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Family Reunion – and Farewell]]"
 [^Timelines-9]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
@@ -251,15 +255,16 @@ The concept of Thrawn leading an Imperial Remnant force against the New Republic
 [^Part-8-30]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Eight - The Jedi, the Witch, and the Warlord|Part Eight: The Jedi, the Witch, and the Warlord]]"
 [^Databank-Dathomir-31]: [Dathomir](https://www.starwars.com/databank/dathomir) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20231201224937/https://www.starwars.com/databank/dathomir))
 [^Nightsisters-32]: [Nightsisters](https://www.starwars.com/databank/nightsisters) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230927114300/https://www.starwars.com/databank/nightsisters))
-[^BTA-33]: *[[Before the Awakening]]*
-[^The-Last-Command-34]: *[[The Last Command]]*
-[^New-Release-Date-35]: [*Ahsoka* Premiere Moves Up to Tuesday, August 22](https://www.starwars.com/news/ahsoka-new-premiere-date) on [[StarWars.com]] ([[August 18]], [[2023]]): "The two-episode premiere of *Ahsoka* will now arrive on Tuesday, August 22 at 6 p.m. PT on Disney+" ([backup link](https://web.archive.org/web/20230818174755/https://www.starwars.com/news/ahsoka-new-premiere-date))
-[^DKUK-36]: [Star Wars The Rise and Fall of the Galactic Empire](https://www.dk.com/uk/book/9780241655047-star-wars-the-rise-and-fall-of-the-galactic-empire) on [[Dorling Kindersley]]'s [official United Kingdom website](https://www.dk.com/) ([backup link](https://web.archive.org/web/20240712203524/https://www.dk.com/uk/book/9780241655047-star-wars-the-rise-and-fall-of-the-galactic-empire))
-[^Insider-237-37]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 237|*Star Wars Insider* 237]]
-[^Heir-to-the-Empire-38]: *[[Heir to the Empire]]*
-[^Dark-Force-Rising-39]: *[[Dark Force Rising]]*
-[^IsardRev-40]: *[[X-Wing - Isard's Revenge|X-Wing: Isard's Revenge]]*
-[^Warfare-41]: *[[The Essential Guide to Warfare]]* |
+[^StarPilots-33]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^BTA-34]: *[[Before the Awakening]]*
+[^The-Last-Command-35]: *[[The Last Command]]*
+[^New-Release-Date-36]: [*Ahsoka* Premiere Moves Up to Tuesday, August 22](https://www.starwars.com/news/ahsoka-new-premiere-date) on [[StarWars.com]] ([[August 18]], [[2023]]): "The two-episode premiere of *Ahsoka* will now arrive on Tuesday, August 22 at 6 p.m. PT on Disney+" ([backup link](https://web.archive.org/web/20230818174755/https://www.starwars.com/news/ahsoka-new-premiere-date))
+[^DKUK-37]: [Star Wars The Rise and Fall of the Galactic Empire](https://www.dk.com/uk/book/9780241655047-star-wars-the-rise-and-fall-of-the-galactic-empire) on [[Dorling Kindersley]]'s [official United Kingdom website](https://www.dk.com/) ([backup link](https://web.archive.org/web/20240712203524/https://www.dk.com/uk/book/9780241655047-star-wars-the-rise-and-fall-of-the-galactic-empire))
+[^Insider-237-38]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 237|*Star Wars Insider* 237]]
+[^Heir-to-the-Empire-39]: *[[Heir to the Empire]]*
+[^Dark-Force-Rising-40]: *[[Dark Force Rising]]*
+[^IsardRev-41]: *[[X-Wing - Isard's Revenge|X-Wing: Isard's Revenge]]*
+[^Warfare-42]: *[[The Essential Guide to Warfare]]* |
 | --- |
 
 ## External links
@@ -267,4 +272,4 @@ The concept of Thrawn leading an Imperial Remnant force against the New Republic
 - [AhsokaS2 TF 10](https://dam.gettyimages.com/thewaltdisneystudios/allaccess#!asset/wks3s7bm4wkvg64vt232fww) by [[The Walt Disney Company|The Walt Disney Studios]] on [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) ([backup link](https://ghostarchive.org/archive/l3Pfm))
 
 - Related categories:
-- Battles of the campaign against Thrawn's forces
+- [[Category - Battles of the campaign against Thrawn's forces|Battles of the campaign against Thrawn's forces]]

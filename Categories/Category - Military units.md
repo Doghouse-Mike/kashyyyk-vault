@@ -1,15 +1,29 @@
 ---
 title: "Category:Military units"
+aliases:
+  - "Category:Military units"
+source: "https://starwars.fandom.com/wiki/Category:Military_units"
+revision: 13847634
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by type]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for military units.
 
-# Military units
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Milit%C3%A4rische_Einheiten)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Unidades_militares)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Organisations_militaires)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AE%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D_%E1%83%A5%E1%83%95%E1%83%94%E1%83%93%E1%83%90%E1%83%9C%E1%83%90%E1%83%A7%E1%83%9D%E1%83%A4%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Askeri_birimler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (301)
+## Pages in this category (323)
 
 - [[12-4C-41's Droid Army]]
 - [[92nd Coruscant Engineers]]
@@ -55,6 +69,28 @@ tags:
 - [[Cademiman Guard]]
 - [[Cantina Commandos]]
 - [[Carver's squad]]
+- [[Category - Aquatic navies|Category:Aquatic navies]]
+- [[Category - Armies|Category:Armies]]
+- [[Category - Clovocs|Category:Clovocs]]
+- [[Category - Exocron Airfleet|Category:Exocron Airfleet]]
+- [[Category - Fleets|Category:Fleets]]
+- [[Category - Garrisons|Category:Garrisons]]
+- [[Category - Kyp's Dozen personnel|Category:Kyp's Dozen personnel]]
+- [[Category - Legions|Category:Legions]]
+- [[Category - Mandalorian organizations|Category:Mandalorian organizations]]
+- [[Category - Mercenary units|Category:Mercenary units]]
+- [[Category - Militaries|Category:Militaries]]
+- [[Category - Military units by affiliation|Category:Military units by affiliation]]
+- [[Category - Morgan Elsbeth's forces|Category:Morgan Elsbeth's forces]]
+- [[Category - Organizational military units|Category:Organizational military units]]
+- [[Category - Planetary Security Forces|Category:Planetary Security Forces]]
+- [[Category - Pre-Mor Enforcement units|Category:Pre-Mor Enforcement units]]
+- [[Category - Resistance groups|Category:Resistance groups]]
+- [[Category - Special forces units|Category:Special forces units]]
+- [[Category - Starfighter squadrons|Category:Starfighter squadrons]]
+- [[Category - Strike teams|Category:Strike teams]]
+- [[Category - Task forces|Category:Task forces]]
+- [[Category - Terrorist groups|Category:Terrorist groups]]
 - [[Chambell's militia]]
 - [[Charmer's squad]]
 - [[Chattza militia]]

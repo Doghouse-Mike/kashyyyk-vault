@@ -1,11 +1,24 @@
 ---
 title: "Category:Battles of Geonosis"
+aliases:
+  - "Category:Battles of Geonosis"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Geonosis"
+revision: 14769736
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Arkanis sector]]"
+  - "[[Category - Geonosian culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles, missions, conflicts, etc. on or around [[Geonosis - Legends|Geonosis]].
 
-# Battles of Geonosis
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Batailles_de_Geonosis)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%94%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%A1%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

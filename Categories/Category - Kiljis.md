@@ -1,11 +1,21 @@
 ---
 title: "Category:Kiljis"
+aliases:
+  - "Category:Kiljis"
+source: "https://starwars.fandom.com/wiki/Category:Kiljis"
+revision: 12174120
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Kilji]] species.
 
-# Kiljis
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Kiljis)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

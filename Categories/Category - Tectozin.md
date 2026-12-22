@@ -1,11 +1,17 @@
 ---
 title: "Category:Tectozin"
+aliases:
+  - "Category:Tectozin"
+source: "https://starwars.fandom.com/wiki/Category:Tectozin"
+revision: 8054682
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tectozin
+[[Tectozin]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

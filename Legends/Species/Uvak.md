@@ -1,8 +1,8 @@
 ---
 title: "Uvak"
 source: "https://starwars.fandom.com/wiki/Uvak"
-revision: 15777986
-archived: 2026-12-03
+revision: 15893639
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Kesh]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -167,7 +167,7 @@ Uvak also appeared in [[Star Wars - Lost Tribe of the Sith — Spiral|*Star Wars
 [^Testament-of-Varner-Hilts-11]: *[[Testament of Varner Hilts]]*
 [^Spiral-5-12]: [[Lost Tribe of the Sith — Spiral 5|*Lost Tribe of the Sith — Spiral* 5]]
 [^File-13]: Email from [[John Jackson Miller]] on [[September 27]], [[2013]] — Used with permission
-[^Spiral-1-notes-14]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
+[^Spiral-1-notes-14]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
 
 In other languages
 
@@ -175,4 +175,4 @@ In other languages
 - [српски / srpski](https://starwars.fandom.com/sr/wiki/Uvak)
 
 - Related categories:
-- Uvaks
+- [[Category - Uvaks|Uvaks]]

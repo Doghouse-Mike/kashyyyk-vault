@@ -3,8 +3,8 @@ title: "N-X Police Cruiser/Legends"
 aliases:
   - "N-X Police Cruiser/Legends"
 source: "https://starwars.fandom.com/wiki/N-X_Police_Cruiser/Legends"
-revision: 15781208
-archived: 2026-12-02
+revision: 15888189
+archived: 2026-12-21
 categories:
   - "[[Category - Air vehicle models]]"
   - "[[Category - Law enforcement vehicle classes]]"
@@ -106,6 +106,9 @@ The N-X Police Cruiser first appeared in the [[2000]] [[Star Wars video games|vi
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - ["The Starfighter Trap" Character Statistics](https://web.archive.org/web/20041012235945/http://www.wizards.com/starwars/article.asp?x=starfighter_stats) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=starfighter_stats) is defunct)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 

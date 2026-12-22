@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of the Sepan campaign"
+aliases:
+  - "Category:Battles of the Sepan campaign"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Sepan_campaign"
+revision: 15474825
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles during the Imperial Period]]"
+  - "[[Category - Battles of the Sepan Civil War]]"
+  - "[[Category - Events during the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Sepan campaign
+This category is for battles of the [[Sepan campaign]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

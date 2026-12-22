@@ -1,21 +1,31 @@
 ---
 title: "Vexxtal"
 source: "https://starwars.fandom.com/wiki/Vexxtal"
-revision: 13927714
-archived: 2026-12-03
+revision: 15892522
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lightsaber crystals]]"
+  - "[[Category - Stubs]]"
 continuity: "Legends"
 kind: "Substances"
 tags:
   - fandom/starwars
 ---
-Little is known about **Vexxtal Crystals** or their origins. They are generally only found in the [[Lightsaber - Legends|lightsabers]] of [[Dark side of the Force - Legends|dark side]] of [[The Force - Legends|the Force]] users. A corrupting aura is left on those wounded by lightsabers with this crystal.
+> [!infobox|substance] Vexxtal
+> | | |
+> |---|---|
+> | **Physical specifications** | |
+> | Substance type | [[Lightsaber crystal - Legends\|Lightsaber crystal]][^TFU-1] |
+> | Properties | Left a corrupting aura on those wounded by its blade[^TFU-1] |
+> | **Usage and history** | |
+> | Use(s) | Lightsaber [[Crystal - Legends\|crystal]][^TFU-1] |
+
+**Vexxtal crystals** were a type of [[Lightsaber crystal - Legends|lightsaber crystal]] of unknown origin that were generally utilized only by [[Dark side of the Force - Legends|dark side]] [[The Force - Legends|Force]] users. When installed in a [[Lightsaber - Legends|lightsaber]], a Vexxtal crystal left a corrupting aura on individuals wounded by its blade.[^TFU-1]
 
 ## Behind the scenes
 
-An interview with [[W. Haden Blackman]] indicated that this crystal is all that's left of "Force Plague," a power cut from the final version of [[Star Wars - The Force Unleashed|*The Force Unleashed*]].[^1]
+The Vexxtal crystal first appeared in the [[2008]] video game *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]* as an unlockable [[Crystal - Legends|power crystal]][^TFU-1] found inside a [[Jedi - Legends|Jedi]] [[Holocron - Legends|holocron]] on [[Felucia - Legends|Imperial Felucia]]. When equipped, the crystal gives lightsaber strikes a chance to corrupt opponents with a damaging aura. In a [[2008]] interview with [Kotaku](https://en.wikipedia.org/wiki/Kotaku), project lead [[W. Haden Blackman]] indicated that the Vexxtal crystal's effect was all that remained of "Force Plague," a [[Force power - Legends|Force power]] cut from the final version of the game.[^2]
 
 ## Appearances
 
@@ -23,4 +33,5 @@ An interview with [[W. Haden Blackman]] indicated that this crystal is all that'
 
 ## Notes and references
 
-[^1]: [A Talk with LucasArts: On Plagues, Reviews and Internal Development](http://kotaku.com/5056815/a-talk-with-lucasarts-on-plagues-reviews-and-internal-development) by Brian Crecente on [*Kotaku*](https://en.wikipedia.org/wiki/Kotaku) ([[October 3]], [[2008]]) ([backup link](https://web.archive.org/web/20081004232749/http://kotaku.com/5056815/a-talk-with-lucasarts-on-plagues-reviews-and-internal-development))
+[^TFU-1]: *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]*
+[^2]: [A Talk with LucasArts: On Plagues, Reviews and Internal Development](http://kotaku.com) by Brian Crecente on [*Kotaku*](https://en.wikipedia.org/wiki/Kotaku) ([[October 3]], [[2008]]) ([backup link](https://web.archive.org/web/20081004232749/http://kotaku.com))

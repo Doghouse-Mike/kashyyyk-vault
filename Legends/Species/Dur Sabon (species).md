@@ -1,8 +1,8 @@
 ---
 title: "Dur Sabon (species)"
 source: "https://starwars.fandom.com/wiki/Dur_Sabon_(species)"
-revision: 15650525
-archived: 2026-12-02
+revision: 15904767
+archived: 2026-12-21
 categories:
   - "[[Category - Aquatic sentient species]]"
   - "[[Category - Legends articles]]"
@@ -42,6 +42,10 @@ The **Dur Sabon** were a [[Species - Legends|species]] of tall, [[Eel - Legends|
 
 Around [[33 BBY]],[^NEGC-3] [[Princess - Legends|princess]] [[Foolookoola]] arrived on Dur Sabon as part of a covert operation, having been forced to flee the neighboring planet of [[Ootoola]] after her relatives were murdered by the [[Revolutionary Purist Council|conspirators]]. Friends of the overthrown [[Royal family of Ootoola|royal family]] took the young Foolookoola in and expressed hope that she would one day be able to return home safely.[^Deal-1]
 
+## Behind the scenes
+
+Dur Sabon first appeared in the [[John Ostrander]]'s [[Star Wars comic books|comic]] story "[[Deal with a Demon]]," which was published by [[Dark Horse Comics]][^Deal-1] on [[March 29]], [[2000]][^Marvel-4] as part of the [[Star Wars Tales 3|third]] issue of the *[[Star Wars Tales]]* comic-book series.[^Deal-1]
+
 ## Appearances
 
 - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
@@ -57,6 +61,7 @@ Around [[33 BBY]],[^NEGC-3] [[Princess - Legends|princess]] [[Foolookoola]] arri
 [^Deal-1]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Deal with a Demon]]" — [[Star Wars Tales 3|*Star Wars Tales* 3]]
 [^CSWE-2]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 219 ("Dur Sabon")
 [^NEGC-3]: *[[The New Essential Guide to Characters]]*
+[^Marvel-4]: [Star Wars Tales (1999) #3](https://www.marvel.com/comics/issue/53981/star_wars_tales_1999_3) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20200809181346/https://www.marvel.com/comics/issue/53981/star_wars_tales_1999_3))
 
 In other languages
 

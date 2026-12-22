@@ -1,11 +1,16 @@
 ---
 title: "Category:Bestine locations"
+aliases:
+  - "Category:Bestine locations"
+source: "https://starwars.fandom.com/wiki/Category:Bestine_locations"
+revision: 15178331
+archived: 2026-12-21
+categories:
+  - "[[Category - Tatooine locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bestine locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

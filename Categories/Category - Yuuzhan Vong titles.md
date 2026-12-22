@@ -1,18 +1,30 @@
 ---
 title: "Category:Yuuzhan Vong titles"
+aliases:
+  - "Category:Yuuzhan Vong titles"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_titles"
+revision: 12950639
+archived: 2026-12-22
+categories:
+  - "[[Category - Titles by species]]"
+  - "[[Category - Yuuzhan Vong culture]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Titles in the [[Yuuzhan Vong]] hierarchy.
 
-# Yuuzhan Vong titles
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yuuzhan_Vong_unvanlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (27)
+## Pages in this category (28)
 
 - [[Ancient]]
 - [[Attendant (Yuuzhan Vong rank)]]
+- [[Category - Yuuzhan Vong ranks|Category:Yuuzhan Vong ranks]]
 - [[Consul - Legends|Consul/Legends]]
 - [[Dread Lord]]
 - [[Elite (Yuuzhan Vong)]]

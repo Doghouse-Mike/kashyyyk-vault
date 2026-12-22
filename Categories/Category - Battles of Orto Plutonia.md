@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Orto Plutonia"
+aliases:
+  - "Category:Battles of Orto Plutonia"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Orto_Plutonia"
+revision: 11665048
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Pantora system]]"
+  - "[[Category - Talz culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Orto Plutonia
+Battles, missions, conflicts, etc. on or around [[Orto Plutonia - Legends|Orto Plutonia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

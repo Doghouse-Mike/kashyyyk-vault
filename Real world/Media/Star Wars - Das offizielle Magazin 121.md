@@ -1,8 +1,8 @@
 ---
 title: "Star Wars - Das offizielle Magazin 121"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_121"
-revision: 15465317
-archived: 2026-12-03
+revision: 15890706
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -50,3 +50,7 @@ tags:
 ## Notes and references
 
 [^Jedi-Bibliothek-1]: [Cover und Inhalt zum *Offiziellen Star Wars Magazin* und *JOTW* #121](https://jedi-bibliothek.de/2026/03/cover-inhalt-oswm-jotw-121/) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20260306191052/https://jedi-bibliothek.de/2026/03/cover-inhalt-oswm-jotw-121/))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_121)

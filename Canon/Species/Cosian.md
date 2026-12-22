@@ -1,8 +1,8 @@
 ---
 title: "Cosian"
 source: "https://starwars.fandom.com/wiki/Cosian"
-revision: 15811233
-archived: 2026-12-02
+revision: 15891948
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Deep Core sentient species]]"
@@ -80,7 +80,7 @@ At one point, the [[Nu-Cosian|Nu-Cosians]], a [[DNA|genetically]] [[Engineer|eng
 
 Original concept art by Terryl Whitlatch which would ultimately become Tera Sinube
 
-Cosians first appeared with the character Tera Sinube in "[[Grievous Intrigue]]", the ninth episode of the [[The Clone Wars - Season Two|second season]] of the animated series *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*,[^GG-13] which aired on [[January 1]], [[2010]],[^GG-EG-old-14] but the character was created for the eleventh episode of the season, "[[Lightsaber Lost]]", which was produced first[^Lightsaber-Lost-Trivia-15] and released on [[January 22]] of that same year.[^Lightsaber-Lost-EG-old-16] Their name was first identified in the episode guide for "Grievous Intrigue" on [[StarWars.com]].[^GG-EG-old-14] The design for Tera Sinube was adapted from unused concept art for an alien [[Senator|senator]] for the [[1999]] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]][^Lightsaber-Lost-Trivia-15] by [[Terryl Whitlatch]], which was finished in late [[1996]], titled "Alien Jedi".[^Insider-Guide-17][^Complete-Saga-18] [[Kevin Beentjes]] also noted on the official [[Star Wars Blog|*Star Wars* Blog]] that his head seems to have been inspired by the [Iguanodon](https://en.wikipedia.org/wiki/Iguanodon) of the early [Cretaceous](https://en.wikipedia.org/wiki/Cretaceous) period.[^Back-from-the-Drawing-Board-19] Sinube's final character design for the episode was finished on [[June 23]], [[2008]].[^Lightsaber-Lost-Concept-20] Concept art from sometime in 2008 also featured a note from [[June 14]] requesting him to have "a more saurian pose" and another piece of his head featured a note describing it as having a "[parrot](https://en.wikipedia.org/wiki/Parrot) like beak with a sharp-tipped tongue".[^TCW-S2-booklet-21][^TCW-Complete-S2-SWcom-22]
+Cosians first appeared with the character Tera Sinube in "[[Grievous Intrigue]]", the ninth episode of the [[The Clone Wars - Season Two|second season]] of the animated series *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*,[^GG-13] which aired on [[January 1]], [[2010]],[^GG-EG-old-14] but the character was created for the eleventh episode of the season, "[[Lightsaber Lost]]", which was produced first[^Lightsaber-Lost-Trivia-15] and released on [[January 22]] of that same year.[^Lightsaber-Lost-EG-old-16] His name was first identified in the episode guide for "Grievous Intrigue" on [[StarWars.com]].[^GG-EG-old-14] The design for Tera Sinube was adapted from unused concept art for an alien [[Senator|senator]] for the [[1999]] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]][^Lightsaber-Lost-Trivia-15] by [[Terryl Whitlatch]], which was finished in late [[1996]], titled "Alien Jedi".[^Insider-Guide-17][^Complete-Saga-18] [[Kevin Beentjes]] also noted on the official [[Star Wars Blog|*Star Wars* Blog]] that his head seems to have been inspired by the [Iguanodon](https://en.wikipedia.org/wiki/Iguanodon) of the early [Cretaceous](https://en.wikipedia.org/wiki/Cretaceous) period.[^Back-from-the-Drawing-Board-19] Sinube's final character design for the episode was finished on [[June 23]], [[2008]].[^Lightsaber-Lost-Concept-20] Concept art from sometime in 2008 also featured a note from [[June 14]] requesting him to have "a more saurian pose" and another piece of his head featured a note describing it as having a "[parrot](https://en.wikipedia.org/wiki/Parrot) like beak with a sharp-tipped tongue".[^TCW-S2-booklet-21][^TCW-Complete-S2-SWcom-22]
 
 Concept art of a Cosian Jedi Padawan for the [[The Clone Wars - Season Three|Season Three]] episode "[[Padawan Lost]]" was drawn by [[Kilian Plunkett]],[^ArtofTCW2013-23] but remained unused.[^PadawanLost-24]
 
@@ -92,8 +92,7 @@ Concept art of a Cosian Jedi Padawan for the [[The Clone Wars - Season Three|Sea
 ## Sources
 
 - ["Grievous Intrigue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310174945/https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide)) (First identified as Cosian)
-
-   [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
+- [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
 - [[Back from the Drawing Board|Back from the Drawing Board: Recycled *Star Wars* Aliens]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170821032847/https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens)) ([original link](https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens) is obsolete)
 - [[Star Wars Helmet Collection 12|*Star Wars Helmet Collection*: Imperial Gunner]] Databank A-Z: Cosians–Dagobah
 - *[[Ultimate Star Wars]]*
@@ -147,4 +146,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Cosiano)
 
 - Related categories:
-- Cosian
+- [[Category - Cosian|Cosian]]

@@ -5,8 +5,8 @@ aliases:
   - "Chapter 10: Finale"
   - "Finale"
 source: "https://starwars.fandom.com/wiki/Chapter_10:_The_Dark_Lord"
-revision: 15872799
-archived: 2026-12-02
+revision: 15906228
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -64,6 +64,13 @@ While Daki navigates through the ruined structure, Maul sits down on a staircase
 
 Once they are alone, Daki speaks with Maul. Maul says that the Sith Lord is powerful. Daki responds that they will be stronger if they defend one another. Maul disagrees with the Jedi philosophy, arguing that aggression is the only way. Daki continues his journey but the two are ambushed by Lord Vader, forcing them to resume the duel.
 
+![Marrok and the Eleventh Brother block Izara's path at a stone bridge.|250](https://static.wikia.nocookie.net/starwars/images/3/31/TheInquisitorsFaceDevon.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Marrok and the Eleventh Brother block Izara's path at a stone bridge.
+
+Marrok and the Eleventh Brother block Izara's path at a stone bridge.
+
 Meanwhile, Izara reaches a ruined stone bridge with holes around it. She finds her path blocked by [[Marrok]] and the [[Eleventh Brother]]. Izara discards her robe and fights off the advancing Inquisitors, who pursue her across the bridge. Daki and Maul retreat while fending off Vader. They cross paths with Izara and the Inquisitors at the bridge. Master Daki passes [[Eeko-Dio Daki's lightsaber|his lightsaber]] to Izara, who uses it to fend off the Inquisitors' lightsaber attacks. The three soon find themselves surrounded by the Inquisitors and Vader. Resuming the fight, Maul takes on Vader while the Jedi take on the Inquisitors.
 
 Elsewhere, the Lawsons, Two Boots and Vario encounter more [[TK stormtrooper|TK stormtroopers]] and a parked [[Galactic Empire|Imperial]] [[Lambda-class T-4a shuttle|*Lambda*-class shuttle]] in the fog. They engage the stormtroopers, who deploy an [[E-Web heavy repeating blaster cannon]]. As the fugitives retreat back into the forest, the [[Stormtrooper Commander]] orders the shuttle crew to take off. While the Jedi and Maul fight the Inquisitors and Vader, the other fugitives duck in the forest while stormtroopers search for them. The Imperial shuttle assists in the manhunt by strafing the forest below.
@@ -81,6 +88,13 @@ Daki fights the Sith Lord alone, using his lightsaber skills and Force abilities
 ### The rescue and turning points
 
 Shortly later, Dryden Vos arrives in his starship and shoots down the remaining LAAT/i gunship. His ship lands near the forest. While Vos and one his crew exchange fire with stormtroopers, Vario runs up the gangplank and tells Vos that Maul is behind him. Via [[Comlink|comlink]], Rylee tells his father that he is pinned down. Brander tells Rylee that he loves him and instructs Two Boots to get his son to [[Drea Lawson|his mother]]. Making a last stand, Brander attacks the stormtroopers with a [[Repeating blaster|repeating blaster]] while Rylee and Two Boots flee aboard Vos's ship. Rylee screams in shock and despair while Two Boots leads him aboard the ship.
+
+![The Eleventh Brother locks blades with Izara.|300](https://static.wikia.nocookie.net/starwars/images/b/b4/EleventhBrotherVsDevonMaulClose-MSL10.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Eleventh Brother locks blades with Izara.
+
+The Eleventh Brother locks blades with Izara.
 
 Meanwhile in the structure, Izara and Maul continue their fight against the Eleventh Brother and Lord Vader. Before Vader can finish off Izara, Maul uses the Force to bring down the temple. While Vader uses the Force to shield himself from the debris, Maul tells Izara that they need to go. Izara wants vengeance against the Inquisitor and the Sith Lord but Maul warns that she is not yet strong enough. He promises to train her and vows they will have their revenge. They flee before the structure collapses into ruins.
 
@@ -134,7 +148,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix's star system]]       - [[Janix]] |
+| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix star system]]       - [[Janix]] |
 | --- |
 
 Organizations and titles
@@ -154,12 +168,12 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[Helmet]]   - [[Stormtrooper armor]]     - [[TK stormtrooper armor]] - [[Blaster]]   - [[Blaster cannon (2)\|Blaster cannon]]     - [[E-Web heavy repeating blaster cannon]]   - [[Blaster pistol]]     - [[WESTAR line]]       - [[WESTAR-35 blaster pistol]]   - [[Blaster rifle]]     - [[Blaster carbine]]       - [[DC-15A blaster carbine]] - [[Comlink]] - [[Cybernetics]] - [[Droid]] - [[Laser]] - [[Lightsaber]]   - [[Darth Maul's double-bladed lightsaber]]   - [[Devon Izara's lightsaber]]   - [[Eeko-Dio Daki's lightsaber]]   - [[Eleventh Brother's lightsaber]]   - [[Marrok's lightsaber]] |
+| - [[Armor]]   - [[Helmet]]   - [[Stormtrooper armor]]     - [[TK stormtrooper armor]] - [[Comlink]] - [[Cybernetics]] - [[Droid]] - [[Laser]] - [[Weapon]]   - [[Blaster]]     - [[Blaster cannon (2)\|Blaster cannon]]       - [[E-Web heavy repeating blaster cannon]]     - [[Blaster pistol]]       - [[WESTAR line]]         - [[WESTAR-35 blaster pistol]]     - [[Blaster rifle]]       - [[Blaster carbine]]         - [[DC-15A blaster carbine]]   - [[Lightsaber]]     - [[Double-bladed lightsaber]]       - [[Darth Maul's double-bladed lightsaber]]       - [[Double-bladed spinning lightsaber]]         - [[Eleventh Brother's lightsaber]]         - [[Marrok's lightsaber]]     - [[Devon Izara's lightsaber]]     - [[Eeko-Dio Daki's lightsaber]] |
 | --- |
 
 Miscellanea
 
-| - [[Atmosphere]] - [[Clothing]]   - [[Boot]]   - [[Cloak]]   - [[Glove]]   - [[Holster]]   - [[Jacket]] - [[Cockpit]] - [[Death]] - [[Ear]] - [[Entry ramp]] - [[Eye]] - [[The Force]]   - [[Force power]]     - [[Force jump]]     - [[Telekinesis]]       - [[Force choke]]       - [[Force Stasis]]       - [[Force push]]   - [[Force-sensitive]] - [[Gender]] - [[Hair]] - [[Language]]   - [[Galactic Basic Standard]]     - "[[Laser brain]]"     - "[[Moof-milker\|Moof-milking]]" - [[Lekku]] - [[Lightsaber combat]]   - [[Lightsaber duel]] - [[Limb]] - [[Mouth]] - [[Nose]] - [[Planet]] - [[Plasma]] - [[Plastoid]] - [[Time]]   - [[Standard day]] - [[Tattoo]] - [[Tooth]] - [[Trooper]] |
+| - [[Atmosphere]] - [[Clothing]]   - [[Belt]]     - [[Utility belt]]   - [[Boot]]   - [[Cloak]]   - [[Glove]]   - [[Holster]]   - [[Jacket]] - [[Cockpit]] - [[Death]] - [[Ear]] - [[Entry ramp]] - [[Eye]] - [[The Force]]   - [[Force power]]     - [[Force jump]]     - [[Telekinesis]]       - [[Force choke]]       - [[Force Stasis]]       - [[Force push]]   - [[Force-sensitive]] - [[Gender]] - [[Hair]] - [[Imperial crest]] - [[Language]]   - [[Galactic Basic Standard]]     - "[[Laser brain]]"     - "[[Moof-milker\|Moof-milking]]" - [[Lekku]] - [[Lightsaber combat]]   - [[Lightsaber duel]] - [[Limb]] - [[Mouth]] - [[Nose]] - [[Planet]] - [[Plasma]] - [[Plastoid]] - [[Time]]   - [[Standard day]] - [[Tattoo]] - [[Tooth]] - [[Trooper]] |
 | --- |
 
 ## Sources

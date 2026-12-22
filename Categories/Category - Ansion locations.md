@@ -1,11 +1,25 @@
 ---
 title: "Category:Ansion locations"
+aliases:
+  - "Category:Ansion locations"
+source: "https://starwars.fandom.com/wiki/Category:Ansion_locations"
+revision: 15135732
+archived: 2026-12-21
+categories:
+  - "[[Category - Ansion system locations]]"
+  - "[[Category - Ansionian culture]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on [[Ansion]].
 
-# Ansion locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Orte_auf_Ansion)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Ansion)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_d%27Ansion)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

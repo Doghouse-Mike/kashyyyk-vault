@@ -1,8 +1,8 @@
 ---
 title: "Tem Chesko"
 source: "https://starwars.fandom.com/wiki/Tem_Chesko"
-revision: 15806856
-archived: 2026-12-03
+revision: 15891274
+archived: 2026-12-21
 categories:
   - "[[Category - Cyborgs with prosthetics]]"
   - "[[Category - Humans]]"
@@ -35,7 +35,7 @@ tags:
 
 ### Early life
 
-Tem Chesko was born around [[87 BBY - Legends|87 BBY]][^age-1] He eventually had a girlfriend named [[Maia]].[^Tales-from-Mos-Eisley-Mostly-Automatic-2]
+Tem Chesko was born around [[87 BBY - Legends|87 BBY]][^age-1] He eventually had a girlfriend named [[Maia (Tem Chesko)|Maia]].[^Tales-from-Mos-Eisley-Mostly-Automatic-2]
 
 ### Travel of Doom
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Vaccines and cures"
+aliases:
+  - "Category:Vaccines and cures"
+source: "https://starwars.fandom.com/wiki/Category:Vaccines_and_cures"
+revision: 4102938
+archived: 2026-12-22
+categories:
+  - "[[Category - Drugs and medicine]]"
+kind: "Medicine"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vaccines and cures
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

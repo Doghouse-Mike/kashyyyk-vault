@@ -1,11 +1,20 @@
 ---
 title: "Category:Grand Army of the Republic regiments"
+aliases:
+  - "Category:Grand Army of the Republic regiments"
+source: "https://starwars.fandom.com/wiki/Category:Grand_Army_of_the_Republic_regiments"
+revision: 12329272
+archived: 2026-12-21
+categories:
+  - "[[Category - Grand Army of the Republic units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For [[Regiment|regiments]] in the [[Grand Army of the Republic]].
 
-# Grand Army of the Republic regiments
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:B%C3%BCy%C3%BCk_Cumhuriyet_Ordusu_alaylar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

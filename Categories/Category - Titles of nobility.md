@@ -1,15 +1,27 @@
 ---
 title: "Category:Titles of nobility"
+aliases:
+  - "Category:Titles of nobility"
+source: "https://starwars.fandom.com/wiki/Category:Titles_of_nobility"
+revision: 15401486
+archived: 2026-12-22
+categories:
+  - "[[Category - Titles by type]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Titles held by [[Noble - Legends|nobles]].
 
-# Titles of nobility
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Titres_de_noblesse)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%98%E1%83%93%E1%83%92%E1%83%95%E1%83%90%E1%83%A0%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%97%E1%83%90_%E1%83%AC%E1%83%9D%E1%83%93%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Soyluluk_%C3%BCnvanlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (74)
+## Pages in this category (75)
 
 - [[Auditor]]
 - [[Baron]]
@@ -18,6 +30,7 @@ tags:
 - [[Baron - Legends|Baron/Legends]]
 - [[Baroness]]
 - [[Baroness - Legends|Baroness/Legends]]
+- [[Category - Titles of monarchs|Category:Titles of monarchs]]
 - [[Cavalier]]
 - [[Consort]]
 - [[Consort - Legends|Consort/Legends]]

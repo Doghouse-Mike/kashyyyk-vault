@@ -1,11 +1,22 @@
 ---
 title: "Category:House Thul military personnel"
+aliases:
+  - "Category:House Thul military personnel"
+source: "https://starwars.fandom.com/wiki/Category:House_Thul_military_personnel"
+revision: 15410169
+archived: 2026-12-21
+categories:
+  - "[[Category - Alderaan military personnel]]"
+  - "[[Category - House of Thul]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Military personnel in the service of [[House of Thul|House Thul]].
 
-# House Thul military personnel
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Personnel_de_la_famille_Thul)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

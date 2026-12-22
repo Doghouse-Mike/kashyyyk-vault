@@ -1,11 +1,21 @@
 ---
 title: "Category:Evocii"
+aliases:
+  - "Category:Evocii"
+source: "https://starwars.fandom.com/wiki/Category:Evocii"
+revision: 13636079
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Evocii]].
 
-# Evocii
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Evocii)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

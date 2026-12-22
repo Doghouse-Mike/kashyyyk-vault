@@ -1,8 +1,8 @@
 ---
 title: "Liquid cable"
 source: "https://starwars.fandom.com/wiki/Liquid_cable"
-revision: 15879226
-archived: 2026-12-02
+revision: 15896489
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Ropes and cables]]"
@@ -24,6 +24,7 @@ tags:
 
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - *[[Secrets of Naboo]]*
+- [[Dané, Soldier of Fortune]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508212243/http://www.wizards.com/starwars/article.asp?x=sw20010215c3)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c3) is defunct)
 
 ## Notes and references
 

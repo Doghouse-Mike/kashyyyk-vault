@@ -9,8 +9,8 @@ aliases:
   - "Barloz-class Medium Freighter"
   - "Barloz-class heavy freighter"
 source: "https://starwars.fandom.com/wiki/Barloz-class_medium_freighter/Legends"
-revision: 15757414
-archived: 2026-12-02
+revision: 15889283
+archived: 2026-12-21
 categories:
   - "[[Category - Corellian Engineering Corporation products]]"
   - "[[Category - Freighter classes]]"
@@ -20,7 +20,7 @@ affiliation:
   - "[[Galactic Republic - Legends]]"
   - "[[Alliance to Restore the Republic - Legends]]"
   - "[[Smuggler - Legends]]"
-type: "medium freighter"
+type: "Medium freighter"
 manufacturer:
   - "[[Corellian Engineering Corporation - Legends]]"
 cost: "120,000 credits (17,500 used)"
@@ -56,7 +56,7 @@ tags:
 > | Manufacturer | [[Corellian Engineering Corporation - Legends\|Corellian Engineering Corporation]] |
 > | Line | Pre-[[YT-series - Legends\|YT-series]] |
 > | Model | *Barloz*-class |
-> | Type | medium [[Freighter - Legends\|freighter]] |
+> | Type | Medium [[Freighter - Legends\|freighter]] |
 > | Cost | 120,000 [[Galactic Credit Standard - Legends\|credits]] (17,500 used)[^TCWCG-1] |
 > | **Technical specifications** | |
 > | Length | 41 [[Meter - Legends\|meters]][^SS-2] |
@@ -85,7 +85,7 @@ The ***Barloz*-class medium freighter** was a medium stock ship popular during t
 
 ![Barloz|180](https://static.wikia.nocookie.net/starwars/images/9/90/Barloz-class_freighter_TCWCG.jpg/revision/latest/scale-to-width-down/800)
 
-*Barloz* schematics
+*Barloz* [[Category - Technical drawing images|schematics]]
 
 The *Barloz*-class was manned by a crew of two, with one gunner and up to four passengers. It was armed with a single turret-mounted laser cannon.
 
@@ -154,4 +154,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Barloz-class_Freighter)
 
 - Related categories:
-- Barloz-class medium freighters
+- [[Category - Barloz-class medium freighters|Barloz-class medium freighters]]

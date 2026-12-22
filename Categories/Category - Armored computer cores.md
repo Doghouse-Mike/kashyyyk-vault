@@ -1,11 +1,16 @@
 ---
 title: "Category:Armored computer cores"
+aliases:
+  - "Category:Armored computer cores"
+source: "https://starwars.fandom.com/wiki/Category:Armored_computer_cores"
+revision: 10732281
+archived: 2026-12-21
+categories:
+  - "[[Category - Starship computer systems]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Armored computer cores
+This category is for [[Armored computer core|armored computer cores]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

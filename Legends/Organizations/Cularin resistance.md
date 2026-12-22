@@ -1,8 +1,8 @@
 ---
 title: "Cularin resistance"
 source: "https://starwars.fandom.com/wiki/Cularin_resistance"
-revision: 15797960
-archived: 2026-12-02
+revision: 15890659
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Resistance groups]]"
@@ -34,7 +34,7 @@ Though the battle went unnoticed, the disappearances of large numbers of people 
 
 By this time, the resistance had recordings of Cartel work forces cutting [[Ch'hala tree|ch'hala trees]]—a violation of the [[Cularin Compact]]—and a credit trail indicating that the Cartel was behind a group of [[Pirate - Legends|pirates]] that had been attacking local trading concerns in the previous months. The credit trail dried up just before reaching the Cartel, however, and the recordings could be accused of being doctored, so the resistance did not have anything actionable. They asked the group working for Lanius to reassure the Jedi Master that the missing people were fine without revealing their location or what they were doing. Gerta felt that the [[Jedi - Legends|Jedi]] would want to negotiate, and that negotiations favored the Cartel, since that sort of thing was their specialty.[^TRW-1]
 
-The group did not reveal specifics to E1,[^TRW-1] and a month later, Gerta approached them for help in gathering some final evidence from the Cartel's [[Gadrin and Hedrett|Gadrin]] office. They did so, and even brought back an extra [[Datapad - Legends|datapad]] which contained information on the bribes that Velin Wir had been giving to those in power. Though the information they brought back was helpful, two final files was needed that could only be gained in the Cartel's jungle base. Unfortunately, the extra datapad had a transmitter that led the Cartel to the resistance's base, and they sent a hit squad to attack the base. A number of resistance members died in the attack, and [[Gerta Haman]] would have been one of them if not for the quick actions of the allied group.
+The group did not reveal specifics to E1,[^TRW-1] and a month later, Gerta approached them for help in gathering some final evidence from the Cartel's [[Gadrin]] office. They did so, and even brought back an extra [[Datapad - Legends|datapad]] which contained information on the bribes that Velin Wir had been giving to those in power. Though the information they brought back was helpful, two final files was needed that could only be gained in the Cartel's jungle base. Unfortunately, the extra datapad had a transmitter that led the Cartel to the resistance's base, and they sent a hit squad to attack the base. A number of resistance members died in the attack, and [[Gerta Haman]] would have been one of them if not for the quick actions of the allied group.
 
 The resistance carried through with the plans to attack the Cartel's jungle base to gain the information, led by [[Broof Yurdel]] and his [[Gungan - Legends|Gungans]], along with [[Nim'Ri]] and fifty other resistance members. Due to the Cartel's attack, however, the original plan to only use [[Stun - Legends|stun]] settings was forgotten by many of the resistance members. Broof did reset his weapon for stun shortly before the attack, because it was what Gerta would have wanted.
 

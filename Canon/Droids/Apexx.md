@@ -1,8 +1,8 @@
 ---
 title: "Apexx"
 source: "https://starwars.fandom.com/wiki/Apexx"
-revision: 15698339
-archived: 2026-12-02
+revision: 15895678
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids with he - him pronouns]]"
@@ -31,7 +31,7 @@ tags:
 > ―Apexx taking matters in his own hands.
 >
 
-**Apexx** was an [[Droid|droid]] built by [[Rek Minuu]] who became sentient. Apexx was strong and fast.[^Apexx-Awakens-2]
+**Apexx** was a [[Droid|droid]] built by [[Rek Minuu]] who became sentient. Apexx was strong and fast.[^Apexx-Awakens-2]
 
 ## Behind the scenes
 

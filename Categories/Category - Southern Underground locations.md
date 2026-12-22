@@ -1,11 +1,17 @@
 ---
 title: "Category:Southern Underground locations"
+aliases:
+  - "Category:Southern Underground locations"
+source: "https://starwars.fandom.com/wiki/Category:Southern_Underground_locations"
+revision: 13294349
+archived: 2026-12-22
+categories:
+  - "[[Category - Coruscant underworld locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Southern Underground locations
+This category is for locations in the [[Southern Underground - Legends|Southern Underground]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Krel (deity)"
 source: "https://starwars.fandom.com/wiki/Krel_(deity)"
-revision: 13830960
-archived: 2026-12-02
+revision: 15895745
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Deities]]"
@@ -25,7 +25,7 @@ tags:
 > ―Phan-tu Zenn explains the origin of krel sharks
 >
 
-**Krel** was a [[Deity|deity]] of the [[Planet|planet]] [[Eiram]].[^Convergence-1]
+**Krel** was a [[Deity|deity]] of the [[Planet|planet]] [[Eiram]]. According to myth, the [[Ocean|oceans]] and storms of Eiram formed as a result of his birth and his swimming terraformed the world. He brought life to Eiram before eventually becoming a shark. Worship of Krel persisted into the [[High Republic Era]], and the Queen's consort, [[Odelia]], often prayed to him. The phrase "Krel's beard" was used to swear.[^Convergence-1]
 
 ## Appearances
 

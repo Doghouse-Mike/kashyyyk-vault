@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: A New Hope: The Complete Screenplay"
   - "Star Wars: A New Hope: The Shooting Script"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_A_New_Hope:_The_Complete_Screenplay"
-revision: 15861243
-archived: 2026-12-03
+revision: 15889572
+archived: 2026-12-21
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future books]]"
@@ -25,7 +25,7 @@ tags:
 > | Pages | 288[^Edelweiss-1] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9798337407180 |
 
-***Star Wars: A New Hope: The Complete Screenplay***, announced as ***Star Wars: A New Hope: The Shooting Script***,[^SW-2] is a forthcoming collector's edition release of the script of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]. It will be published by [[Insight Editions]] on [[April 27]], [[2027]], and was first announced on [[October 9]], [[2026]] at the Lucasfilm Publishing Panel at New York Comic-Con.[^SW-2]
+***Star Wars: A New Hope: The Complete Screenplay***, announced as ***Star Wars: A New Hope: The Shooting Script***,[^SW-2] is a forthcoming collector's edition release of the script of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]. It was first announced on [[October 9]], [[2026]] at the Lucasfilm Publishing Panel at New York Comic-Con[^SW-2], and will be published by [[Insight Editions]] on [[April 27]], [[2027]].[^Edelweiss-1]
 
 ## Publisher's summary
 

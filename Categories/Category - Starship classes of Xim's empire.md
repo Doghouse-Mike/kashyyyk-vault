@@ -1,11 +1,19 @@
 ---
 title: "Category:Starship classes of Xim's empire"
+aliases:
+  - "Category:Starship classes of Xim's empire"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes_of_Xim's_empire"
+revision: 14103988
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes by affiliation]]"
+  - "[[Category - Xim's empire]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starship classes of Xim's empire
+This category is for [[Starship - Legends|starship]] classes used by [[Xim's empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

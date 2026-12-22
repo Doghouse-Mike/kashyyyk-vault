@@ -1,11 +1,19 @@
 ---
 title: "Category:Armored robes"
+aliases:
+  - "Category:Armored robes"
+source: "https://starwars.fandom.com/wiki/Category:Armored_robes"
+revision: 6071350
+archived: 2026-12-21
+categories:
+  - "[[Category - Armor]]"
+  - "[[Category - Robes and cloaks]]"
+  - "[[Category - Uniforms]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Armored robes
+This category is for robes that also possess [[Armor - Legends|armor]] protection.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

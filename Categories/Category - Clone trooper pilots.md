@@ -1,11 +1,25 @@
 ---
 title: "Category:Clone trooper pilots"
+aliases:
+  - "Category:Clone trooper pilots"
+source: "https://starwars.fandom.com/wiki/Category:Clone_trooper_pilots"
+revision: 14303765
+archived: 2026-12-21
+categories:
+  - "[[Category - Clone troopers]]"
+  - "[[Category - Galactic Republic Starfighter Corps personnel]]"
+  - "[[Category - Pilots]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Clone trooper pilot - Legends|Clone trooper pilots]] in the [[Republic Starfighter Corps]].
 
-# Clone trooper pilots
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%98_%E1%83%9E%E1%83%98%E1%83%9A%E1%83%9D%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%B3%E3%83%BB%E3%83%88%E3%83%AB%E3%83%BC%E3%83%91%E3%83%BC%E3%83%BB%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Klon_pilot_askerler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -64,8 +78,8 @@ tags:
 - [[Herc]]
 - [[HOB-147]]
 - [[Hound (pilot)]]
-- [[Jag]]
 - [[Jai'galaar (clone)]]
+- [[Jai'galar]]
 - [[Jinx (clone trooper)]]
 - [[Kagi - Legends|Kagi/Legends]]
 - [[Kickback]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:Silvers"
+aliases:
+  - "Category:Silvers"
+source: "https://starwars.fandom.com/wiki/Category:Silvers"
+revision: 15632407
+archived: 2026-12-22
+categories:
+  - "[[Category - Metals]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Silvers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

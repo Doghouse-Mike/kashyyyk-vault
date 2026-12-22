@@ -1,15 +1,15 @@
 ---
 title: "Gorothin Vagger"
 source: "https://starwars.fandom.com/wiki/Gorothin_Vagger"
-revision: 15768747
-archived: 2026-12-02
+revision: 15897128
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Legends articles]]"
-homeworld:
-  - "[[Andosha II]]"
+  - "[[Category - Ualaq]]"
+skin_color:
+  - "Brown"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -20,29 +20,32 @@ tags:
 >
 > | | |
 > |---|---|
-> | **Biographical information** | |
-> | Homeworld | [[Andosha II]] |
 > | **Descriptive information** | |
-> | Species | [[Ualaq - Legends\|Ualaq]] [[Aqualish - Legends\|Aqualish]] |
-> | Hair color | [[Color - Legends\|Brown]] |
-> | Eye color | Black |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Ualaq - Legends\|Ualaq]])[^AOTC-1] |
+> | Hair color | [[Color - Legends\|Brown]][^AOTC-1] |
+> | Eye color | Black[^AOTC-1] |
+> | Skin color | Brown[^AOTC-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Galactic Republic - Legends\|Galactic Republic]] |
+> | Affiliation(s) | • [[Galactic Republic - Legends\|Galactic Republic]][^AOTC-1]<br>• [[Galactic Senate - Legends\|Galactic Senate]][^AOTC-1] |
 
 > "*Some of us still have a sense of loyalty to the Republic, and do not want to be branded as traitors. I will be there, on Coruscant, on the 16th, to make our voices heard. I believe in the Republic and in the Senate, and do not look to run away like the cowards in the Old World.*"
 >
 > ―Gorothin Vagger
 >
 
-**Gorothin Vagger** was a [[Aqualish - Legends|Aqualish]] [[Senator - Legends|Senator]] who represented the [[Andoan Free Colonies - Legends|Andoan Free Colonies]] during the [[Clone Wars - Legends|Clone Wars]].
+**Gorothin Vagger** was an [[Ualaq - Legends|Ualaq]] [[Aqualish - Legends|Aqualish]] [[Senator - Legends|Senator]] who represented the [[Andoan Free Colonies - Legends|Andoan Free Colonies]] during the [[Clone Wars - Legends|Clone Wars]].
 
 ## Biography
 
-Following the secession of [[Ando - Legends|Ando]] and the [[Lambda sector - Legends|Lambda sector]] and Senator [[Po Nudo - Legends|Po Nudo]], Senator Vagger declared his sector's full allegiance to the Republic.[^HNN49-1]
+Following the secession of [[Ando - Legends|Ando]] and the [[Lambda sector - Legends|Lambda sector]] and Senator [[Po Nudo - Legends|Po Nudo]], Senator Vagger declared his sector's full allegiance to the Republic.[^HNN49-2]
 
-Prior to the [[First Battle of Geonosis - Legends|First Battle of Geonosis]] of [[22 BBY - Legends|22 BBY]], Gorothin and two of his [[Aide - Legends|aides]] were present when [[Junior Representative - Legends|Representative]] [[Jar Jar Binks - Legends|Jar Jar Binks]] of [[Naboo - Legends|Naboo]] proposed the transfer of immediate emergency powers to [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]], thus triggering the [[Clone Wars - Legends|Clone Wars]].[^DepthCommentary-2]
+Prior to the [[First Battle of Geonosis - Legends|First Battle of Geonosis]] of [[22 BBY - Legends|22 BBY]], Gorothin and two of his [[Aide - Legends|aides]] were present when [[Junior Representative - Legends|Representative]] [[Jar Jar Binks - Legends|Jar Jar Binks]] of [[Naboo - Legends|Naboo]] proposed the transfer of immediate emergency powers to [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]], thus triggering the [[Clone Wars - Legends|Clone Wars]].[^DepthCommentary-3]
 
-In [[19 BBY - Legends|19 BBY]], three years later, Vagger was present when Palpatine was rescued by [[Jedi Knight - Legends|Jedi Knights]] [[Anakin Skywalker - Legends|Anakin Skywalker]] and [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] during the [[Battle of Coruscant - Legends|Battle of Coruscant]].[^ROTS-3]
+In [[19 BBY - Legends|19 BBY]], three years later, Vagger was present when Palpatine was rescued by [[Jedi Knight - Legends|Jedi Knights]] [[Anakin Skywalker - Legends|Anakin Skywalker]] and [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] during the [[Battle of Coruscant - Legends|Battle of Coruscant]].[^ROTS-4]
+
+## Behind the scenes
+
+Gorothin Vagger appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^AOTC-1] for which the balcony scene with the character was filmed on [[July 13]], [[2000]].[^365days-5] Vagger was portrayed by an uncredited extra wearing the re-used Po Nudo costume.[^AOTC-1] The character's name was first used in *[[HoloNet News Vol. 531 49|Holonet News Vol. 531 #49]]*, an [[In-universe|in-universe]] issue of [[HoloNet News (original website)|HoloNet News]] posted on the HoloNet News website.[^HNN49-2] The article was written by [[Paul Ens]] and [[Pablo Hidalgo]][^Credits-6] and published on [[March 28]], [[2002]].[^HNN49-date-7] Vagger was first pictured[^AOTCVD-8]—through an image from the then upcoming film[^AOTC-1]—in *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*, a reference book written by [[David West Reynolds (real person)|David West Reynolds]][^AOTCVD-8] and published on [[April 23]], 2002.[^VDRelease-9]
 
 ## Appearances
 
@@ -57,7 +60,7 @@ In [[19 BBY - Legends|19 BBY]], three years later, Vagger was present when Palpa
 
 ## Sources
 
-- *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]* (Picture only)
+- *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]* (First pictured)
 - [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (Picture only)
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]* (Picture only)
@@ -67,9 +70,15 @@ In [[19 BBY - Legends|19 BBY]], three years later, Vagger was present when Palpa
 
 ## Notes and references
 
-[^HNN49-1]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Andoan Free Colonies Criticize Aqualish](https://web.archive.org/web/20110809205008/http://www.holonetnews.com/49/regional/13328_1.html) — [[HoloNet News Vol. 531 49|*HoloNet News Vol. 531* #49]]  ([original site](http://www.holonetnews.com/49/regional/13328_1.html) is defunct)
-[^DepthCommentary-2]: [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette
-[^ROTS-3]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^AOTC-1]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+[^HNN49-2]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Andoan Free Colonies Criticize Aqualish](https://web.archive.org/web/20110809205008/http://www.holonetnews.com/49/regional/13328_1.html) — [[HoloNet News Vol. 531 49|*HoloNet News Vol. 531* #49]]  ([original site](http://www.holonetnews.com/49/regional/13328_1.html) is defunct)
+[^DepthCommentary-3]: [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette
+[^ROTS-4]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^365days-5]: *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]*
+[^Credits-6]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Credits](https://web.archive.org/web/20130728122554/http://www.holonetnews.com/credits.html) — [[HoloNet News Vol. 531|*HoloNet News Vol. 531*]]  ([original site](http://www.holonetnews.com/credits.html) is defunct)
+[^HNN49-date-7]: [The Official HoloNetNews Discussion Thread](http://boards.theforce.net/posts/6217551) (post by Dev Sibwarra) on the [[Jedi Council Forums]]' Literature board ([[March 28]], [[2002]]) ([backup link](https://web.archive.org/web/20200305125429/https://boards.theforce.net/threads/the-official-holonetnews-discussion-thread.5990764/page-13))
+[^AOTCVD-8]: *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
+[^VDRelease-9]: [Book Preview: DK Episode II Books](https://web.archive.org/web/20070912091035/https://www.starwars.com/eu/lit/ref/news20020227.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/news20020227.html) is defunct)
 
 In other languages
 

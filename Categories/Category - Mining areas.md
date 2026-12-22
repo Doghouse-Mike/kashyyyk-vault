@@ -1,15 +1,31 @@
 ---
 title: "Category:Mining areas"
+aliases:
+  - "Category:Mining areas"
+source: "https://starwars.fandom.com/wiki/Category:Mining_areas"
+revision: 12829722
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by type]]"
+  - "[[Category - Mining]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations that are mined.
 
-# Mining areas
+See also [[Category - Mining companies|Category:Mining companies]].
+
+NOTE: Not to be confused with [[Category - Mines|Category:Mines]].
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:%C3%81reas_mineras)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%97%E1%83%9D%E1%83%9B%E1%83%9D%E1%83%9E%E1%83%9D%E1%83%95%E1%83%94%E1%83%91%E1%83%98%E1%83%97%E1%83%98_%E1%83%96%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (176)
+## Pages in this category (179)
 
 - [[Abandoned Czerka Mining Complex]]
 - [[Abandoned mining mesa]]
@@ -27,6 +43,8 @@ tags:
 - [[Boltiga VII]]
 - [[Bos-Una Three]]
 - [[Calrissian-Nunb Mines]]
+- [[Category - Mining astronomical objects|Category:Mining astronomical objects]]
+- [[Category - Mustafar mines|Category:Mustafar mines]]
 - [[Chem-Basin Mine]]
 - [[Cid's mine]]
 - [[Cloud Mountain mines]]
@@ -176,6 +194,7 @@ tags:
 - [[Unidentified mining facility]]
 - [[Unidentified mining outpost]]
 - [[Unidentified mining outpost (Codia's second moon)]]
+- [[Unidentified mining site]]
 - [[Unidentified munka mines]]
 - [[Unidentified tibanna gas mining platform]]
 - [[Unidentified underground mining colony]]

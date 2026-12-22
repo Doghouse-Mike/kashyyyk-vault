@@ -1,11 +1,17 @@
 ---
 title: "Category:Farakai"
+aliases:
+  - "Category:Farakai"
+source: "https://starwars.fandom.com/wiki/Category:Farakai"
+revision: 13807860
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Farakai
+This category is for [[Farakai]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:New Republic planetary defense forces"
+aliases:
+  - "Category:New Republic planetary defense forces"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_planetary_defense_forces"
+revision: 12221398
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic military units]]"
+  - "[[Category - Planetary Security Forces]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# New Republic planetary defense forces
+For the various [[Planetary defense forces|planetary defense forces]] in the [[New Republic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

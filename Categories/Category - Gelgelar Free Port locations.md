@@ -1,11 +1,17 @@
 ---
 title: "Category:Gelgelar Free Port locations"
+aliases:
+  - "Category:Gelgelar Free Port locations"
+source: "https://starwars.fandom.com/wiki/Category:Gelgelar_Free_Port_locations"
+revision: 11234900
+archived: 2026-12-21
+categories:
+  - "[[Category - Gelgelar locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gelgelar Free Port locations
+This category is for locations in the [[Gelgelar Free Port - Legends|Gelgelar Free Port]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

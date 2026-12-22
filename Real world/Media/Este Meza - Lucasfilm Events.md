@@ -3,12 +3,11 @@ title: "Este Meza: Lucasfilm Events"
 aliases:
   - "Este Meza: Lucasfilm Events"
 source: "https://starwars.fandom.com/wiki/Este_Meza:_Lucasfilm_Events"
-revision: 15761595
-archived: 2026-12-02
+revision: 15906579
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 releases]]"
-  - "[[Category - Disney+ Originals]]"
-  - "[[Category - Documentary television episodes]]"
+  - "[[Category - Disney+ documentary episodes]]"
 kind: "Media"
 tags:
   - fandom/starwars

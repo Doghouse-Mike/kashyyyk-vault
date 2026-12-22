@@ -1,8 +1,8 @@
 ---
 title: "Interference"
 source: "https://starwars.fandom.com/wiki/Interference"
-revision: 15588609
-archived: 2026-12-02
+revision: 15893608
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 articles and stories]]"
   - "[[Category - Hyperspace-exclusive short stories]]"
@@ -105,11 +105,11 @@ Miscellanea
 [^Interference-3]: **"Interference"** on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/fiction/interference20090929.html)) (content obsolete and backup link not available)
 [^KOTOR-Vol4-DH-4]: [Star Wars: Knights of the Old Republic Volume 4—Daze of Hate, Knights of Suffering TPB](https://www.darkhorse.com/Books/15-042/Star-Wars-Knights-of-the-Old-Republic-Volume-4--Daze-of-Hate-Knights-of-Suffering-TPB) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200628233141/https://www.darkhorse.com/Books/15-042/Star-Wars-Knights-of-the-Old-Republic-Volume-4--Daze-of-Hate-Knights-of-Suffering-TPB))
 [^KOTOR-Vol5-DH-5]: [Star Wars: Vector Volume 1 (of 2)](https://www.darkhorse.com/Books/15-828/Star-Wars-Vector-Volume-1-of-2) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200628052422/https://www.darkhorse.com/Books/15-828/Star-Wars-Vector-Volume-1-of-2))
-[^Faraway21-6]: [*Star Wars: Knights of the Old Republic #21*](https://www.farawaypress.com/comics/swknights/swkotor21.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200805132634/https://www.farawaypress.com/comics/swknights/swkotor21.html))
+[^Faraway21-6]: [*Star Wars: Knights of the Old Republic #21*](https://www.farawaypress.com/comics/swknights/swkotor21.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141744/https://www.farawaypress.com/comics/swknights/swkotor21.html))
 
 ## External links
 
-- [*Star Wars: "Interference"*](https://www.farawaypress.com/fiction/shortstories/sw-interference.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200114070348/https://www.farawaypress.com/fiction/shortstories/sw-interference.html))
+- [*Star Wars: "Interference"*](https://www.farawaypress.com/fiction/shortstories/sw-interference.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200114070348/https://www.farawaypress.com/fiction/shortstories/sw-interference.html))
 - ["Interference"](http://www.starwars.com/hyperspace/fiction/interference20090929.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 - [Star Wars Shorts: *Interference*](https://web.archive.org/web/20180507235611/https://www.unboundworlds.com/2012/10/star-wars-shorts-interference) on [[Unbound Worlds|UnboundWorlds.com]]  ([original site](https://www.unboundworlds.com/2012/10/star-wars-shorts-interference) is defunct)
 

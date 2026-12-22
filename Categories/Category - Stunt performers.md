@@ -1,11 +1,20 @@
 ---
 title: "Category:Stunt performers"
+aliases:
+  - "Category:Stunt performers"
+source: "https://starwars.fandom.com/wiki/Category:Stunt_performers"
+revision: 15625182
+archived: 2026-12-22
+categories:
+  - "[[Category - Underpopulated categories]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category features the stunt performers , as well as the stunt doubles and stunt coordinators of the Star Wars films.
 
-# Stunt performers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dubl%C3%B6rler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

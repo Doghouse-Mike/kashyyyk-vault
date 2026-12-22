@@ -5,8 +5,8 @@ aliases:
   - "Dark Times-A Spark Remains 3"
   - "Star Wars: Dark Times 30: A Spark Remains, Part 3"
 source: "https://starwars.fandom.com/wiki/Dark_Times—A_Spark_Remains_3"
-revision: 15547851
-archived: 2026-12-02
+revision: 15892462
+archived: 2026-12-21
 categories:
   - "[[Category - 2013 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -122,5 +122,5 @@ Weapons and technology
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%91%E1%83%9C%E1%83%94%E1%83%9A%E1%83%98_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%94%E1%83%91%E1%83%90:_%E1%83%93%E1%83%90%E1%83%A0%E1%83%A9%E1%83%94%E1%83%9C%E1%83%98%E1%83%9A%E1%83%98_%E1%83%9C%E1%83%90%E1%83%9E%E1%83%94%E1%83%A0%E1%83%AC%E1%83%99%E1%83%90%E1%83%9A%E1%83%98_3)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%91%E1%83%9C%E1%83%94%E1%83%9A%E1%83%98_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%94%E1%83%91%E1%83%90:_%E1%83%9C%E1%83%90%E1%83%9E%E1%83%94%E1%83%A0%E1%83%AC%E1%83%99%E1%83%90%E1%83%9A%E1%83%98_%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95_%E1%83%A6%E1%83%95%E1%83%98%E1%83%95%E1%83%98%E1%83%A1_3)
 - [polski](https://www.ossus.pl/biblioteka/Mroczne_czasy_30:_Zarzewie,_cz%C4%99%C5%9B%C4%87_3)

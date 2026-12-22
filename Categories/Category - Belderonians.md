@@ -1,11 +1,17 @@
 ---
 title: "Category:Belderonians"
+aliases:
+  - "Category:Belderonians"
+source: "https://starwars.fandom.com/wiki/Category:Belderonians"
+revision: 10709600
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Belderonians
+This category is for the inhabitants of the planet [[Belderone - Legends|Belderone]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Wilst Molan"
 aliases:
   - "Nogo Molana"
 source: "https://starwars.fandom.com/wiki/Wilst_Molan"
-revision: 15876550
-archived: 2026-12-03
+revision: 15893445
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Females]]"
@@ -65,7 +65,7 @@ While in the Outlander Club, Molan wore a sleek and shimmering[^FF-6] blue dress
 
 Wilst Molan (center, behind Obi-Wan Kenobi) first appeared in *Star Wars*: Episode II *Attack of the Clones*.
 
-Wilst Molan first appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^aotc-8] which was released on [[May 16]], [[2002]].[^Year-11] The Outlander Club scenes including Molan, who was portrayed by an uncredited extra,[^aotc-8] were shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-12] Prior to the film's release, the character was first pictured in the documentary "[[Making Episode II Webdocs|A Twinkle Beyond Pluto]],"[^ATBP-13] released on [[July 31]], [[2001]].[^ATBP-Date-14] A sheet documenting the Outlander Club patrons, created during Episode II's production, named the character "Nogo Molana,"[^crc-15] though she was later identified as "Wilst Molan" in the [[StarWars.com]] article "Making Up is Hard to Do: Lesley Vanderwalt," which was published on [[February 15]], 2002.[^Lesley-Vanderwalt-16]
+Wilst Molan first appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^aotc-8] which was released on [[May 16]], [[2002]].[^Year-11] The Outlander Club scenes including Molan, who was portrayed by an uncredited extra,[^aotc-8] were shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-12] Prior to the film's release, the character was first pictured in the documentary "[[Making Episode II Webdocs|A Twinkle Beyond Pluto]],"[^ATBP-13] released on [[July 31]], [[2001]].[^ATBP-Date-14] A sheet documenting the Outlander Club patrons created during Episode II's production named the character "Nogo Molana,"[^crc-15] though she was later identified as "Wilst Molan" in the [[StarWars.com]] article "Making Up is Hard to Do: Lesley Vanderwalt," which was published on [[February 15]], 2002.[^Lesley-Vanderwalt-16]
 
 In the [[April 6]], [[2004]][^SW-com-17] article "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]," published in the [[Star Wars Insider 75|seventy-fifth issue]] of the *[[Star Wars Insider]]* magazine, author [[Daniel Wallace]] described Molan as one of the hardest characters to spot in the Outlander Club. Wallace also wrote that Episode II's spin-off material implied the character was a dancer hired by the Outlander Club.[^Insider-10]
 

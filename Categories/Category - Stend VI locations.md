@@ -1,11 +1,18 @@
 ---
 title: "Category:Stend VI locations"
+aliases:
+  - "Category:Stend VI locations"
+source: "https://starwars.fandom.com/wiki/Category:Stend_VI_locations"
+revision: 15139809
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Stend system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stend VI locations
+This category is for locations on [[Stend VI]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

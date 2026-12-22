@@ -3,8 +3,8 @@ title: "Mission to Lotho Minor"
 aliases:
   - "Junkers Lotho Minor skirmish"
 source: "https://starwars.fandom.com/wiki/Mission_to_Lotho_Minor"
-revision: 15714082
-archived: 2026-12-02
+revision: 15900978
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 20 BBY]]"
   - "[[Category - Battles of Lotho Minor]]"
@@ -24,7 +24,7 @@ tags:
 >
 > | | |
 > |---|---|
-> | Previous | [[Safe cargo objective]][^Timelines-1] |
+> | Previous | [[Job on Quarzite]][^Timelines-1] |
 > | Next | [[Massacre on Raydonia]][^Revenge-2] |
 > | Objective | Locate [[Maul\|Darth Maul]] on [[Lotho Minor]][^Brothers-3] |
 > | Date | [[20 BBY]][^Timelines-1] |

@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Episode II: Attack of the Clones 1"
   - "Star Wars: Episode II - Attack of the Clones 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_—_Attack_of_the_Clones_1"
-revision: 15496544
-archived: 2026-12-03
+revision: 15900430
+archived: 2026-12-21
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -89,8 +89,8 @@ Textless photo cover
 
 Characters
 
-| - [[Mas Amedda - Legends\|Mas Amedda]] - [[Padmé Amidala - Legends\|Padmé Amidala]] - [[ASN-121 - Legends\|ASN-121]] - [[Jar Jar Binks - Legends\|Jar Jar Binks]] - [[Cordé - Legends\|Cordé]] - [[Dooku - Legends\|Dooku]] (Mentioned only) - [[Dormé - Legends\|Dormé]] - [[Jango Fett - Legends\|Jango Fett]] - [[Kit Fisto - Legends\|Kit Fisto]] - [[Vilmarh Grahrk]] - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] - [[Ki-Adi-Mundi - Legends\|Ki-Adi-Mundi]] - [[Eeth Koth - Legends\|Eeth Koth]] - [[Sly Moore - Legends\|Sly Moore]] - [[Barriss Offee - Legends\|Barriss Offee]] - [[Palpatine - Legends\|Palpatine]] - [[R2-D2 - Legends\|R2-D2]] - [[Anakin Skywalker - Legends\|Anakin Skywalker]] - [[Shmi Skywalker Lars - Legends\|Shmi Skywalker]] (Indirect mention only) - [[Elan Sel'Sabagno - Legends\|Elan Sleazebaggano]] - [[Orn Free Taa - Legends\|Orn Free Taa]] - [[Saesee Tiin - Legends\|Saesee Tiin]] - [[Gregar Typho - Legends\|Gregar Typho]] - [[Luminara Unduli - Legends\|Luminara Unduli]] - [[Dar Wac - Legends\|Dar Wac]] (Appears in hologram) - [[Zam Wesell - Legends\|Zam Wesell]] - [[Mace Windu - Legends\|Mace Windu]] - [[Yoda - Legends\|Yoda]] |
-| --- |
+| - [[Mas Amedda - Legends\|Mas Amedda]] - [[Padmé Amidala - Legends\|Padmé Amidala]] - [[ASN-121 - Legends\|ASN-121]] - [[Jar Jar Binks - Legends\|Jar Jar Binks]] - [[Cordé - Legends\|Cordé]] - [[Dooku - Legends\|Dooku]] (Mentioned only) - [[Dormé - Legends\|Dormé]] - [[Kalyn Farnmir - Legends\|Kalyn Farnmir]] - [[Jango Fett - Legends\|Jango Fett]] - [[Kit Fisto - Legends\|Kit Fisto]] - [[Hayde Gofai]] - [[Vilmarh Grahrk]] - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] - [[Ki-Adi-Mundi - Legends\|Ki-Adi-Mundi]] - [[Eeth Koth - Legends\|Eeth Koth]] - [[Reina March]] - [[Sly Moore - Legends\|Sly Moore]] | - [[Barriss Offee - Legends\|Barriss Offee]] - [[Palpatine - Legends\|Palpatine]] - [[R2-D2 - Legends\|R2-D2]] - [[Anakin Skywalker - Legends\|Anakin Skywalker]] - [[Shmi Skywalker Lars - Legends\|Shmi Skywalker]] (Indirect mention only) - [[Elan Sel'Sabagno - Legends\|Elan Sleazebaggano]] - [[Orn Free Taa - Legends\|Orn Free Taa]] - [[Bufon Taire - Legends\|Bufon Taire]] - [[Saesee Tiin - Legends\|Saesee Tiin]] - [[Gregar Typho - Legends\|Gregar Typho]] - [[Luminara Unduli - Legends\|Luminara Unduli]] - [[Dar Wac - Legends\|Dar Wac]] (Appears in hologram) - [[Zam Wesell - Legends\|Zam Wesell]] - [[Nic Whoma]] - [[Mace Windu - Legends\|Mace Windu]] - [[Yoda - Legends\|Yoda]] |
+| --- | --- |
 
 Organisms
 
@@ -148,7 +148,7 @@ Miscellanea
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_II:_%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%A2%E1%83%94%E1%83%95%E1%83%90_1)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_II_%E2%80%94_%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%A2%E1%83%94%E1%83%95%E1%83%90_1)
 - [polski](https://www.ossus.pl/biblioteka/Atak_klon%C3%B3w_1)
 
 ## Notes and references

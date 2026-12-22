@@ -1,11 +1,17 @@
 ---
 title: "Category:Kuna's Eye system locations"
+aliases:
+  - "Category:Kuna's Eye system locations"
+source: "https://starwars.fandom.com/wiki/Category:Kuna's_Eye_system_locations"
+revision: 15169165
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Moddell sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kuna's Eye system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

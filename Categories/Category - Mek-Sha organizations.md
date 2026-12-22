@@ -1,11 +1,18 @@
 ---
 title: "Category:Mek-Sha organizations"
+aliases:
+  - "Category:Mek-Sha organizations"
+source: "https://starwars.fandom.com/wiki/Category:Mek-Sha_organizations"
+revision: 14943620
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mek-Sha organizations
+This category is for organizations of [[Mek-Sha]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

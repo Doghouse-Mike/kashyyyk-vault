@@ -3,8 +3,8 @@ title: "Pyrshak system"
 aliases:
   - "Manaan system/Legends"
 source: "https://starwars.fandom.com/wiki/Pyrshak_system"
-revision: 15382620
-archived: 2026-12-02
+revision: 15894136
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic star systems]]"
   - "[[Category - Legends articles]]"
@@ -45,6 +45,7 @@ The **Pyrshak system**, also known as the **Manaan system**, was a [[Star system
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]*
 - *[[Star Wars - The Old Republic - Galactic Strongholds|Star Wars: The Old Republic: Galactic Strongholds]]*
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
@@ -76,4 +77,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Sistema_Pyrshak)
 
 - Related categories:
-- Manaan system locations
+- [[Category - Manaan system locations|Manaan system locations]]

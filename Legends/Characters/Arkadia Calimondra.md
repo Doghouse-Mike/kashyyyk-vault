@@ -3,8 +3,8 @@ title: "Arkadia Calimondra"
 aliases:
   - "Arkadia"
 source: "https://starwars.fandom.com/wiki/Arkadia_Calimondra"
-revision: 15022663
-archived: 2026-12-02
+revision: 15893668
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -290,4 +290,4 @@ Miller admitted that he conceptualized Arkadia as a "self-imagined goddess of wi
 [^SWKE9-5]: [[Knight Errant - Deluge 4|*Knight Errant: Deluge* 4]]
 [^SWKE10-6]: [[Knight Errant - Deluge 5|*Knight Errant: Deluge* 5]]
 [^SWKE15-7]: [[Knight Errant - Escape 5|*Knight Errant: Escape* 5]]
-[^Faraway-Press-8]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
+[^Faraway-Press-8]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))

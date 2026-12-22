@@ -1,15 +1,22 @@
 ---
 title: "Category:Brak sector locations"
+aliases:
+  - "Category:Brak sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Brak_sector_locations"
+revision: 14900873
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Brak sector locations
+Locations in the [[Brak sector - Legends|Brak sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (70)
+## Pages in this category (75)
 
 - [[Aramand Cluster]]
 - [[Aramand system]]
@@ -20,6 +27,11 @@ tags:
 - [[Bacrana system]]
 - [[Bacrana system - Legends|Bacrana system/Legends]]
 - [[Brugga]]
+- [[Category - Aramand system locations|Category:Aramand system locations]]
+- [[Category - Bacrana system locations|Category:Bacrana system locations]]
+- [[Category - Demar system locations|Category:Demar system locations]]
+- [[Category - Genesia system locations|Category:Genesia system locations]]
+- [[Category - Tel Minor system locations|Category:Tel Minor system locations]]
 - [[Cirra system]]
 - [[Cirra system - Legends|Cirra system/Legends]]
 - [[De'nel system]]

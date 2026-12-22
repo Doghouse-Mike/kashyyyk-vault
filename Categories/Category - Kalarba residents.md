@@ -1,11 +1,17 @@
 ---
 title: "Category:Kalarba residents"
+aliases:
+  - "Category:Kalarba residents"
+source: "https://starwars.fandom.com/wiki/Category:Kalarba_residents"
+revision: 11030369
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kalarba residents
+This category is for the residents of the planet [[Kalarba - Legends|Kalarba]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

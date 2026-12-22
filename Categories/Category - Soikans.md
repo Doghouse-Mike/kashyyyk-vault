@@ -1,11 +1,17 @@
 ---
 title: "Category:Soikans"
+aliases:
+  - "Category:Soikans"
+source: "https://starwars.fandom.com/wiki/Category:Soikans"
+revision: 10222707
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Soikans
+Members of the [[Soikan]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of Admiral Hirken's campaign in the Northern Dependencies"
+aliases:
+  - "Category:Battles of Admiral Hirken's campaign in the Northern Dependencies"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Admiral_Hirken's_campaign_in_the_Northern_Dependencies"
+revision: 13314447
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Fifth Alsakan Conflict]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Admiral Hirken's campaign in the Northern Dependencies
+This category is for battles of [[Admiral Hirken's campaign in the Northern Dependencies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

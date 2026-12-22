@@ -1,11 +1,17 @@
 ---
 title: "Category:Algarian Bureaucracy organizations"
+aliases:
+  - "Category:Algarian Bureaucracy organizations"
+source: "https://starwars.fandom.com/wiki/Category:Algarian_Bureaucracy_organizations"
+revision: 5592404
+archived: 2026-12-21
+categories:
+  - "[[Category - Bureaucratic and government organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Algarian Bureaucracy organizations
+For all organizations connected with the [[Algarian Bureaucracy]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

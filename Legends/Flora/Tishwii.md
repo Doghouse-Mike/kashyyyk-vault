@@ -1,8 +1,8 @@
 ---
 title: "Tishwii"
 source: "https://starwars.fandom.com/wiki/Tishwii"
-revision: 13292033
-archived: 2026-12-03
+revision: 15889087
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Yuuzhan Vong plants]]"
@@ -11,12 +11,16 @@ kind: "Flora"
 tags:
   - fandom/starwars
 ---
-**Tishwii** was a [[Species - Legends|species]] of plant that was originally native to the [[Yuuzhan Vong galaxy]]. Grown by [[Shaper caste|shapers]], its leaves were burned by the [[Yuuzhan Vong]] during sacrificial ceremonies.
+**Tishwii** was a [[Species - Legends|species]] of plant that was originally native to the [[Yuuzhan Vong galaxy]]. Grown by [[Shaper caste|shapers]], its leaves were burned by the [[Yuuzhan Vong]] during sacrificial ceremonies.[^tuf-1]
 
 ## Appearances
 
 - *[[The New Jedi Order - Balance Point|The New Jedi Order: Balance Point]]* (First appearance)
 - *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]*
+
+## Notes and references
+
+[^tuf-1]: *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]*
 
 In other languages
 

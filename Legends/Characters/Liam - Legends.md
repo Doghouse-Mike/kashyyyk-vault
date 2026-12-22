@@ -3,8 +3,8 @@ title: "Liam/Legends"
 aliases:
   - "Liam/Legends"
 source: "https://starwars.fandom.com/wiki/Liam/Legends"
-revision: 15831365
-archived: 2026-12-02
+revision: 15889982
+archived: 2026-12-21
 categories:
   - "[[Category - Bear Clan]]"
   - "[[Category - Humans]]"
@@ -108,6 +108,7 @@ The character first appeared in the film's [[Star Wars - Episode II Attack of th
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - *[[Obsessed With Star Wars]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[Star Wars A–Z|Star Wars A–Z: Barc speeder–Bespin]] (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - Frames|Star Wars: Frames]]* (Picture only)
 - *[[Star Wars - Mysteries of the Jedi|Star Wars: Mysteries of the Jedi]]* (Picture only)

@@ -1,9 +1,10 @@
 ---
 title: "Admin. Building and Trade Goods Store"
 source: "https://starwars.fandom.com/wiki/Admin._Building_and_Trade_Goods_Store"
-revision: 15782303
-archived: 2026-12-02
+revision: 15895512
+archived: 2026-12-21
 categories:
+  - "[[Category - Commercial buildings]]"
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Starport locations]]"
 type: "Store"
@@ -13,6 +14,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|location] Admin. Building and Trade Goods Store
+> ![Admin Building and Trade Goods Store|250](https://static.wikia.nocookie.net/starwars/images/1/16/Admin_Building_and_Trade_Goods_Store.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **General information** | |
@@ -23,7 +26,7 @@ tags:
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

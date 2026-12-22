@@ -1,12 +1,12 @@
 ---
 title: "Myinyar"
 source: "https://starwars.fandom.com/wiki/Myinyar"
-revision: 15264189
-archived: 2026-12-02
+revision: 15893338
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Females]]"
   - "[[Category - Legends articles]]"
+  - "[[Category - Quara]]"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -16,7 +16,7 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Quara - Legends\|Quara]] [[Aqualish - Legends\|Aqualish]][^Courier-s-Deal-1] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Quara - Legends\|Quara]])[^Courier-s-Deal-1] |
 > | Gender | [[Gender - Legends\|Female]][^Courier-s-Deal-1] |
 
 **Myinyar** was a [[Quara - Legends|Quara]] [[Aqualish - Legends|Aqualish]] [[Gender - Legends|female]] who attempted to sell three [[Kilogram - Legends|kilograms]] of [[Sedrellium - Legends|sedrellium]] to a [[Human - Legends|Human]] [[Unidentified female Human (Ando)|contact]].[^Courier-s-Deal-1]

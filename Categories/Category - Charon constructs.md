@@ -1,11 +1,17 @@
 ---
 title: "Category:Charon constructs"
+aliases:
+  - "Category:Charon constructs"
+source: "https://starwars.fandom.com/wiki/Category:Charon_constructs"
+revision: 12352267
+archived: 2026-12-21
+categories:
+  - "[[Category - Biotechnology]]"
+  - "[[Category - Charon culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Charon constructs
+For all [[Bioengineering - Legends|bio-constructs]] created by the [[Charon - Legends|Charon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish mechanic (Mon Gazza)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_mechanic_(Mon_Gazza)"
-revision: 15466458
-archived: 2026-12-03
+revision: 15906483
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Confederacy of Independent Systems individuals]]"

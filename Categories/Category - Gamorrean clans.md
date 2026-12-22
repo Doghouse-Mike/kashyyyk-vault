@@ -1,11 +1,19 @@
 ---
 title: "Category:Gamorrean clans"
+aliases:
+  - "Category:Gamorrean clans"
+source: "https://starwars.fandom.com/wiki/Category:Gamorrean_clans"
+revision: 8009821
+archived: 2026-12-21
+categories:
+  - "[[Category - Clans]]"
+  - "[[Category - Families by species]]"
+  - "[[Category - Gamorreans]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gamorrean clans
+This category is for [[Gamorrean - Legends|Gamorrean]] clans.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

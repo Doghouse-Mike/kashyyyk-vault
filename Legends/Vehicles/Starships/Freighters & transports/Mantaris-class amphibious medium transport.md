@@ -5,10 +5,9 @@ aliases:
   - "Mantaris-class Amphibious Medium Transport"
   - "Mantaris-class transport"
   - "Ray Ship"
-  - "The Mantaris"
 source: "https://starwars.fandom.com/wiki/Mantaris-class_amphibious_medium_transport"
-revision: 15519627
-archived: 2026-12-02
+revision: 15894998
+archived: 2026-12-21
 categories:
   - "[[Category - Aquatic vehicle models]]"
   - "[[Category - Gungan vehicle classes]]"
@@ -143,12 +142,12 @@ In the [[August]] 1999, the *Mantaris*-class transport appeared in *[[Star Wars 
 ## Appearances
 
 - *[[Star Wars - Yoda's Challenge Activity Center|Star Wars: Yoda's Challenge Activity Center]]* (as Mantaris Amphibious Transport)
+- [[Save the Mantaris!|Save the *Mantaris!*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010620103059/http://www.wizards.com/starwars/article2.asp?x=sw20010215a)) ([original site](http://www.wizards.com/starwars/article2.asp?x=sw20010215a) is defunct)
 - [[Star Wars Episode I - The Gungan Frontier|*Star Wars* Episode I: *The Gungan Frontier*]] (as big bongo ship)
 
 ## Sources
 
-- [The *Mantaris*](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
-- [[Save the Mantaris!|Save the *Mantaris!*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010620103059/http://www.wizards.com/starwars/article2.asp?x=sw20010215a)) ([original site](http://www.wizards.com/starwars/article2.asp?x=sw20010215a) is defunct)
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
 - [[The Official Star Wars Fact File 104|*The Official Star Wars Fact File* 104]] ZAP 1-2: Graf Zapalo
 - *[[The Complete Star Wars Encyclopedia]]* (as Mantaris-class transport)
 

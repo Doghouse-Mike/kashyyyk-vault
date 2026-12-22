@@ -1,8 +1,8 @@
 ---
 title: "Tilnes"
 source: "https://starwars.fandom.com/wiki/Tilnes"
-revision: 15104848
-archived: 2026-12-02
+revision: 15906122
+archived: 2026-12-21
 categories:
   - "[[Category - Crystalline moons]]"
   - "[[Category - Cularin system locations]]"
@@ -60,7 +60,7 @@ tags:
 
 **Tilnes** was a [[Moon - Legends|moon]] of [[Cularin - Legends|Cularin]] with underground [[Crystal - Legends|crystal]] mines. Though it had an [[Atmosphere - Legends|atmosphere]], Tilnes was barely capable of sustaining life due to the fact that for two months a year, its orbit around Cularin took it too close to [[Morasil]], one of the [[Cularin system - Legends|Cularin system's]] suns. Only hardy grass and [[Yri worm|yri worms]] were native to the moon.[^LFC-3]
 
-The moon's rich crystal resources were not known until a meteor impact uncovered a deposit. The crystals were good for power foci for [[T-32S light blaster|T-32S]] light [[Blaster - Legends|blasters]], while others were suitable for the building of [[Lightsaber - Legends|lightsabers]]. Initial attempts at settlement of Tilnes ran into troubles during the passage close to Morasil. Eventually, underground settlements were created to hide from the high radiation. The [[Verga Mer Mining Company]] (VMMC) established the first of these around [[62 BBY - Legends|62 BBY]], the success of which granted them a charter, and they remained the largest mining firm on Tilnes. Miners from that and other companies met in *The [[Underground]]*, a cantina which was considered "politically neutral ground".[^LFC-3]
+The moon's rich crystal resources were not known until a meteor impact uncovered a deposit. The crystals were good for power foci for [[T-32S light blaster|T-32S]] light [[Blaster - Legends|blasters]], while others were suitable for the building of [[Lightsaber - Legends|lightsabers]]. Initial attempts at settlement of Tilnes ran into troubles during the passage close to Morasil. Eventually, underground settlements were created to hide from the high radiation. The [[Verga Mer Mining Company]] (VMMC) established the first of these around [[62 BBY - Legends|62 BBY]], the success of which granted them a charter, and they remained the largest mining firm on Tilnes. Miners from that and other companies met in "[[The Underground]]", a cantina which was considered "politically neutral ground".[^LFC-3]
 
 The nature of the moon's crystal deposits, radiation exposure, and seismic activity combined to send out pulses that interfered with the operation of droids (All the originally sent droids had left, except for advisor [[S-4QD]]). The mining of Tilnes became a task completed by a "purely organic workforce," which became a positive selling point in drawing workers to the mines. The possitive results of this measure during the first two years encouraged Verga Mer to set higher goals, which would never be reached. Nevertheless, the operation had no difficulty finding investors from Cularin and from other systems, and Verga Mer became an important economic power in the surrounding systems.[^LFC-3]
 
@@ -92,4 +92,4 @@ A large crevasse known as [[Kaernor's Smile]] was one of the most distinctive fe
 [^LFC-3]: *[[Living Force Campaign Guide]]*
 
 - Related categories:
-- Tilnes locations
+- [[Category - Tilnes locations|Tilnes locations]]

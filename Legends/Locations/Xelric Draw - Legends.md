@@ -4,8 +4,8 @@ aliases:
   - "Xelric Draw/Legends"
   - "Xeldric Draw"
 source: "https://starwars.fandom.com/wiki/Xelric_Draw/Legends"
-revision: 15780661
-archived: 2026-12-03
+revision: 15888061
+archived: 2026-12-21
 categories:
   - "[[Category - Canyons]]"
   - "[[Category - Legends articles]]"
@@ -48,6 +48,7 @@ Xelric Draw was the landing site of [[Monarch of Naboo - Legends|Queen]] [[Padm√
 - *[[The Wrath of Darth Maul]]* (Mentioned only)
 - [[Kenobi (novel)|*Kenobi*]] (and [[Kenobi (audiobook)|audiobook]])
 - *[[The Life and Legend of Obi-Wan Kenobi]]*
+- *[[The Rise and Fall of Darth Vader]]* (In flashback(s))
 - *[[Tatooine Ghost]]*
 
 ## Sources

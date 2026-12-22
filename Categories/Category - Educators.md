@@ -1,15 +1,27 @@
 ---
 title: "Category:Educators"
+aliases:
+  - "Category:Educators"
+source: "https://starwars.fandom.com/wiki/Category:Educators"
+revision: 11952434
+archived: 2026-12-21
+categories:
+  - "[[Category - Education]]"
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Academics, instructors, professors, scholars, and teachers.
 
-# Educators
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%94%E1%83%93%E1%83%90%E1%83%92%E1%83%9D%E1%83%92%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:E%C4%9Fitmenler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (217)
+## Pages in this category (224)
 
 - [[Aeradin]]
 - [[Aga (Imperial)]]
@@ -34,6 +46,13 @@ tags:
 - [[Callow Batta]]
 - [[Cantebarius H. Broom]]
 - [[Carl Barzon]]
+- [[Category - Combat instructors and training officers|Category:Combat instructors and training officers]]
+- [[Category - Deans of Reena University|Category:Deans of Reena University]]
+- [[Category - Educational droids|Category:Educational droids]]
+- [[Category - Historians|Category:Historians]]
+- [[Category - Jedi Masters|Category:Jedi Masters]]
+- [[Category - Savas|Category:Savas]]
+- [[Category - Sith Masters|Category:Sith Masters]]
 - [[CB-3DU]]
 - [[Cepa Bonshu]]
 - [[Chachi De Maal]]

@@ -3,8 +3,8 @@ title: "Kligson/Legends"
 aliases:
   - "Kligson/Legends"
 source: "https://starwars.fandom.com/wiki/Kligson/Legends"
-revision: 15605235
-archived: 2026-12-02
+revision: 15891413
+archived: 2026-12-21
 categories:
   - "[[Category - Cuy'val Dar]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -67,7 +67,7 @@ A native of the [[Outer Rim Territories - Legends|Outer Rim]] [[Planet - Legends
 
 Kligson suffered grievous wounds during his time in the Imperial Army, leading to his rebuilding as a cyborg.
 
-At some point during the [[Clone Wars - Legends|Clone Wars]], Kligson came into contact with [[Mandalorian - Legends|Mandalorian]] [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]], who recruited the now-seasoned fighter to the *[[Cuy'val Dar]]*—a group of warriors enlisted to train [[Advanced Recon Commando - Legends|ARC troopers]] and [[Clone commando - Legends|clone commandos]] on [[Kamino - Legends|Kamino]] for the [[Grand Army of the Republic - Legends|Grand Army of the Republic]]. However, itching to get back in the fight, Kligson soon enlisted in the Grand Army on his own, becoming one of the military force's few non-[[Cloning - Legends|clone]] [[Officer - Legends|officers]]. After seeing action on [[Sluis Van - Legends|Sluis Van]] and [[Praesitlyn - Legends|Praesitlyn]] and surviving until the end of the war, Kligson remained with his [[Clone trooper - Legends|troops]] as the Grand Army became the [[Imperial Army - Legends|Imperial Army]], becoming a [[Captain - Legends|Captain]] in the [[New Order - Legends|New Order]].[^EGWAC8-1]
+At some point before the [[Clone Wars - Legends|Clone Wars]], Kligson came into contact with [[Mandalorian - Legends|Mandalorian]] [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]], who recruited the now-seasoned fighter to the *[[Cuy'val Dar]]*—a group of warriors enlisted to train [[Advanced Recon Commando - Legends|ARC troopers]] and [[Clone commando - Legends|clone commandos]] on [[Kamino - Legends|Kamino]] for the [[Grand Army of the Republic - Legends|Grand Army of the Republic]]. However, itching to get back in the fight, Kligson soon enlisted in the Grand Army on his own, becoming one of the military force's few non-[[Cloning - Legends|clone]] [[Officer - Legends|officers]]. After seeing action on [[Sluis Van - Legends|Sluis Van]] and [[Praesitlyn - Legends|Praesitlyn]] and surviving until the end of the war, Kligson remained with his [[Clone trooper - Legends|troops]] as the Grand Army became the [[Imperial Army - Legends|Imperial Army]], becoming a [[Captain - Legends|Captain]] in the [[New Order - Legends|New Order]].[^EGWAC8-1]
 
 However, Kligson's career in Imperial service proved short. His new [[Commander - Legends|commanders]] soon sent Kligson back home to subjugate Sucharme in the Empire's name—a patriot, Kligson questioned his orders, and was immediately gunned down by his [[Stormtrooper - Legends|stormtroopers]]. Ironically, Kligson's life was saved by the very people he had been ordered to kill, when the Grohl Liberation Front launched a timely ambush and recovered their former brother-in-arms. The Grohl Liberation Front placed Kligson's barely-living remains in a [[Bacta tank - Legends|bacta tank]] and placed him in a [[Cybernetics - Legends|cybernetic]] body made out of [[B2-series super battle droid - Legends|B2 super battle droid]] parts, preserving his life by turning him into a [[Cyborg - Legends|cyborg]].[^EGWAC8-1]
 

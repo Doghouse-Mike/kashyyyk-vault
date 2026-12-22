@@ -1,11 +1,17 @@
 ---
 title: "Category:Dimok government planets"
+aliases:
+  - "Category:Dimok government planets"
+source: "https://starwars.fandom.com/wiki/Category:Dimok_government_planets"
+revision: 15192544
+archived: 2026-12-21
+categories:
+  - "[[Category - Planets by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dimok government planets
+This category is for [[Planet - Legends|planets]] affiliated with the [[Dimok government]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

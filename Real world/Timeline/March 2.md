@@ -3,8 +3,8 @@ title: "March 2"
 aliases:
   - "Mar 2"
 source: "https://starwars.fandom.com/wiki/March_2"
-revision: 15689748
-archived: 2026-12-02
+revision: 15901726
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -15,7 +15,7 @@ tags:
 
 - [[1960s#1968|1968]] – [[Daniel Craig]] is born.[^Daniel-Craig-1]
 - [[1975]] – [[Giuseppe Camuncoli]] is born.
-- [[1981]] – [[Bryce Dallas Howard]] is born.
+- [[1981]] – [[Bryce Dallas Howard]] is born.[^Bryce-Dallas-Howard-2]
 - 1981 – *[[Star Wars (radio)|Star Wars]]:* "[[A Wind to Shake the Stars]]" aired on [[National Public Radio]].
 - [[1985]] – [[Return of the Jedi Weekly 89|*Return of the Jedi Weekly* 89]] published.
 - [[1992]] – [[Anthony Lang]] dies.
@@ -39,6 +39,7 @@ tags:
 ## Notes and references
 
 [^Daniel-Craig-1]: *[[This Week! in Star Wars]]* [Ben Solo Turns to the Dark Side, The Rise of Skywalker Expands, and More! | This Week! In Star Wars](https://www.youtube.com/watch?v=GgnODdf3L3Y) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200501235405/https://www.youtube.com/watch?v=GgnODdf3L3Y))
+[^Bryce-Dallas-Howard-2]: [Bryce Dallas Howard](https://www.biography.com/actors/bryce-dallas-howard) on [*Biography*](https://en.wikipedia.org/wiki/Biography_(TV_program%29#Biography.com) ([backup link](https://web.archive.org/web/20261210203126/https://www.biography.com/actors/bryce-dallas-howard))
 
 ## External links
 

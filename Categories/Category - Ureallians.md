@@ -1,11 +1,17 @@
 ---
 title: "Category:Ureallians"
+aliases:
+  - "Category:Ureallians"
+source: "https://starwars.fandom.com/wiki/Category:Ureallians"
+revision: 10622312
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ureallians
+For members of the [[Yourellian|Ureallian]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

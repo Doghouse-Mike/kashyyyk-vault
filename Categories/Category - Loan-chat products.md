@@ -1,11 +1,16 @@
 ---
 title: "Category:Loan-chat products"
+aliases:
+  - "Category:Loan-chat products"
+source: "https://starwars.fandom.com/wiki/Category:Loan-chat_products"
+revision: 6301978
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Loan-chat products
+For all products manufactured by [[Loan-chat]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

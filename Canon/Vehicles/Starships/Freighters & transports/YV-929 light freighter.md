@@ -1,8 +1,8 @@
 ---
 title: "YV-929 light freighter"
 source: "https://starwars.fandom.com/wiki/YV-929_light_freighter"
-revision: 15725430
-archived: 2026-12-03
+revision: 15901614
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - YV-series freighter classes]]"
@@ -67,3 +67,7 @@ The **YV-929 light freighter** was a model of heavily armed and [[Armor|armored]
 ## Notes and references
 
 [^Starships-and-Speeders-1]: *[[Starships and Speeders]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/YV-929%E8%BB%BD%E8%B2%A8%E7%89%A9%E8%88%B9)

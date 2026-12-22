@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars: Legion combination rereleases"
+aliases:
+  - "Category:Star Wars: Legion combination rereleases"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Legion_combination_rereleases"
+revision: 15453123
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars - Legion (new edition) expansions]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Legion combination rereleases
+[[Star Wars - Legion|*Star Wars*: Legion]] new-edition expansion packs that are updated combinations of previously-released miniatures, rather than straight-up rereleases of the original packs.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

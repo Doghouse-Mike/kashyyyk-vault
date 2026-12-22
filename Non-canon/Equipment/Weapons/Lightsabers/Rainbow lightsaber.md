@@ -1,8 +1,8 @@
 ---
 title: "Rainbow lightsaber"
 source: "https://starwars.fandom.com/wiki/Rainbow_lightsaber"
-revision: 14932833
-archived: 2026-12-02
+revision: 15906499
+archived: 2026-12-21
 categories:
   - "[[Category - Lightsaber variations]]"
   - "[[Category - Non-canon articles]]"

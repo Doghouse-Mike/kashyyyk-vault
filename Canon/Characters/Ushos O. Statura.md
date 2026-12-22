@@ -3,8 +3,8 @@ title: "Ushos O. Statura"
 aliases:
   - "U.O. Statura"
 source: "https://starwars.fandom.com/wiki/Ushos_O._Statura"
-revision: 15825141
-archived: 2026-12-03
+revision: 15890308
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Canon articles]]"
@@ -58,6 +58,10 @@ tags:
 Ushos[^TROS-VD-11] O. Statura[^Flightlog-12] was [[Reproduction|born]] on [[Garel]] sometime prior to the [[Galactic Civil War]]. By the [[Time|time]] he was a teenager, he had [[Liberation of Garel|fought]] against the [[Galactic Empire]] to liberate his [[Homeworld|homeworld]]. Following the [[Battle of Endor]], he pursued a career in applied sciences.[^TVD-1]
 
 ### War against the First Order
+
+![Admiral Statura|175](https://static.wikia.nocookie.net/starwars/images/4/4f/Statura_CT.png/revision/latest/scale-to-width-down/800)
+
+Admiral Statura
 
 Eventually, Statura was recruited by [[General]] [[Leia Skywalker Organa Solo|Leia Organa]] as [[Commander|commander]] of [[Starship|ship]] procurement and logistics for her [[Resistance]] forces,[^TVD-1] becoming an [[Admiral|admiral]].[^VII-5] He was never far from Organa's side, as she relied upon Statura for advice and perspective.[^TVD-1] He awarded the [[Rieekan Ribbon for Bravery in Battle]] to [[Poe Dameron]] for his role in the [[Rescue of Admiral Ackbar|rescue of Admiral Ackbar]].[^Flightlog-12] After the [[Hosnian Cataclysm|destruction]] of the [[Hosnian system]], he helped plan the [[Battle of Starkiller Base|assault]] on [[Starkiller Base]].[^VII-5]
 

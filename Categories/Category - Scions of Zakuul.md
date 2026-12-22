@@ -1,11 +1,16 @@
 ---
 title: "Category:Scions of Zakuul"
+aliases:
+  - "Category:Scions of Zakuul"
+source: "https://starwars.fandom.com/wiki/Category:Scions_of_Zakuul"
+revision: 14796738
+archived: 2026-12-22
+categories:
+  - "[[Category - Knights of Zakuul]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Scions of Zakuul
+Members of the [[Scions of Zakuul]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

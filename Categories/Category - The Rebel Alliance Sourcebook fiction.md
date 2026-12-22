@@ -1,11 +1,17 @@
 ---
 title: "Category:The Rebel Alliance Sourcebook fiction"
+aliases:
+  - "Category:The Rebel Alliance Sourcebook fiction"
+source: "https://starwars.fandom.com/wiki/Category:The_Rebel_Alliance_Sourcebook_fiction"
+revision: 9450564
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars - The Roleplaying Game fiction]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Rebel Alliance Sourcebook fiction
+This category is for short companion narratives included in *[[The Rebel Alliance Sourcebook]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

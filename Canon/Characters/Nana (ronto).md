@@ -1,8 +1,8 @@
 ---
 title: "Nana (ronto)"
 source: "https://starwars.fandom.com/wiki/Nana_(ronto)"
-revision: 15883831
-archived: 2026-12-02
+revision: 15895816
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -50,3 +50,7 @@ Nana appeared in the [[2026]] [[Star Wars video games|video game]] *[[Star Wars 
 
 [^SWGR-1]: *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
 [^Date-2]: [Darius Pax](https://www.starwars.com/databank/darius-pax) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20261009185724/https://www.starwars.com/databank/darius-pax)) places the events of *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]* [[Standard year|years]] after the [[New Republic]] was [[Declaration of a New Republic|founded]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[4 ABY]], meaning the game takes place no earlier than [[6 ABY]]. As it takes place before the New Republic was [[Hosnian Cataclysm|destroyed]], in [[34 ABY]] per *Timelines*, the game takes place between 6 [['ABY-BBY' dating system|ABY]] and 34 ABY.
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%8A%E3%83%8A%EF%BC%88%E3%83%AD%E3%83%B3%E3%83%88%EF%BC%89)

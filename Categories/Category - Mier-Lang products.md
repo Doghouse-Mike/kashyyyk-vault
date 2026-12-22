@@ -1,11 +1,16 @@
 ---
 title: "Category:Mier-Lang products"
+aliases:
+  - "Category:Mier-Lang products"
+source: "https://starwars.fandom.com/wiki/Category:Mier-Lang_products"
+revision: 10236899
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mier-Lang products
+This category is for products from [[Mier-Lang - Legends|Mier-Lang]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

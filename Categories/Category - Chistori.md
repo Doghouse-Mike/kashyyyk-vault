@@ -1,11 +1,21 @@
 ---
 title: "Category:Chistori"
+aliases:
+  - "Category:Chistori"
+source: "https://starwars.fandom.com/wiki/Category:Chistori"
+revision: 11960956
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the **[[Chistori]]** sentient species.
 
-# Chistori
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category%3DChistori,pl%3DKategoria%3DChistori,pt%3DCategoria%3DChistori)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

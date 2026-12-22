@@ -1,11 +1,17 @@
 ---
 title: "Category:Opaline Creed"
+aliases:
+  - "Category:Opaline Creed"
+source: "https://starwars.fandom.com/wiki/Category:Opaline_Creed"
+revision: 9236836
+archived: 2026-12-22
+categories:
+  - "[[Category - Religious organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Opaline Creed
+This category is for all items, people, and locations associated with the [[Opaline Creed]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

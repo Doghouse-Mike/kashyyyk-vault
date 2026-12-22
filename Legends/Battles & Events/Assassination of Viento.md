@@ -1,8 +1,8 @@
 ---
 title: "Assassination of Viento"
 source: "https://starwars.fandom.com/wiki/Assassination_of_Viento"
-revision: 15756537
-archived: 2026-12-02
+revision: 15893923
+archived: 2026-12-21
 categories:
   - "[[Category - Assassinations]]"
   - "[[Category - Battles in 22 BBY]]"
@@ -54,6 +54,7 @@ Viento's body was [[Carbon-freezing - Legends|frozen]] in [[Carbonite - Legends|
 ## Sources
 
 - *[[The New Essential Chronology]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 
 ## Notes and references
 

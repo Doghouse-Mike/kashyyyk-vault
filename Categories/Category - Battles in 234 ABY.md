@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 234 ABY"
+aliases:
+  - "Category:Battles in 234 ABY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_234_ABY"
+revision: 15669551
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 234 ABY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 234 ABY
+Battles in 234 ABY.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "A-A5 Speeder Truck"
 aliases:
   - "A-A5 speeder truck"
 source: "https://starwars.fandom.com/wiki/A-A5_Speeder_Truck"
-revision: 15798662
-archived: 2026-12-02
+revision: 15902024
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Speeder truck models]]"

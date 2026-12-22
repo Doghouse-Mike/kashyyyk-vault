@@ -3,8 +3,8 @@ title: "Mekuun Corporation"
 aliases:
   - "Mekuun"
 source: "https://starwars.fandom.com/wiki/Mekuun_Corporation"
-revision: 15525483
-archived: 2026-12-02
+revision: 15905355
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Repulsorcraft manufacturers]]"
@@ -50,7 +50,8 @@ The **Mekuun Corporation** was a company which dealt primarily in [[Repulsorcraf
 
 In other languages
 
+- [español](https://starwars.fandom.com/es/wiki/Corporaci%C3%B3n_Mekuun)
 - [français](https://starwars.fandom.com/fr/wiki/Mekuun)
 
 - Related categories:
-- Mekuun Corporation products
+- [[Category - Mekuun Corporation products|Mekuun Corporation products]]

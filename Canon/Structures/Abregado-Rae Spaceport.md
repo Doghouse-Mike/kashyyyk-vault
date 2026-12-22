@@ -1,13 +1,14 @@
 ---
 title: "Abregado-Rae Spaceport"
 source: "https://starwars.fandom.com/wiki/Abregado-Rae_Spaceport"
-revision: 15798743
-archived: 2026-12-02
+revision: 15897397
+archived: 2026-12-21
 categories:
   - "[[Category - Abregado-rae locations]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Pyke Syndicate locations]]"
   - "[[Category - Spaceports]]"
+counterpart: "[[Abregado-rae Spaceport (2)]]"
 affiliation:
   - "[[Pyke Syndicate]]"
 continuity: "Canon"
@@ -15,6 +16,8 @@ kind: "Structures"
 tags:
   - fandom/starwars
 ---
+**Other version:** [[Abregado-rae Spaceport (2)|Legends]]
+
 > [!infobox|structure] Abregado-Rae Spaceport
 > ![AbregadoRaeSpaceport-BountyHunters12|250](https://static.wikia.nocookie.net/starwars/images/7/79/AbregadoRaeSpaceport-BountyHunters12.png/revision/latest/scale-to-width-down/800)
 >

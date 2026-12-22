@@ -5,8 +5,8 @@ aliases:
   - "Ultra-violet"
   - "Ultraviolet light"
 source: "https://starwars.fandom.com/wiki/Ultraviolet/Legends"
-revision: 15734411
-archived: 2026-12-03
+revision: 15886929
+archived: 2026-12-21
 categories:
   - "[[Category - Electromagnetic spectrum]]"
   - "[[Category - Legends articles]]"
@@ -21,7 +21,7 @@ tags:
 
 Certain beings could view in ultraviolet, such as [[Defel - Legends|Defel]], [[Umbaran - Legends|Umbarans]], [[Gand - Legends|Gand]], [[Kaminoan - Legends|Kaminoans]], [[Nediji]] and [[Hutt - Legends|Hutts]]. Certain [[Droid - Legends|droids]] could be fitted with [[Photoreceptor - Legends|photoreceptors]] that could see in ultraviolet. In poorly lit areas, guards would activate devices that could scan with ultraviolet optics. [[Glowrod - Legends|Glowrods]] allowed possessors to use ultraviolet light.
 
-[[Ka'Dedus]] was an ultraviolet [[Star|star]] that genetically altered the Defel to see in this wavelength.
+[[Ka'Dedus]] was an [[Ultraviolet supergiant|ultraviolet supergiant]] that genetically altered the Defel to see in this wavelength.
 
 ## Appearances
 

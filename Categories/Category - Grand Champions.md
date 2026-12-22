@@ -1,11 +1,20 @@
 ---
 title: "Category:Grand Champions"
+aliases:
+  - "Category:Grand Champions"
+source: "https://starwars.fandom.com/wiki/Category:Grand_Champions"
+revision: 12273409
+archived: 2026-12-21
+categories:
+  - "[[Category - Bounty hunters]]"
+  - "[[Category - Mandalorian culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Grand Champions
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ba%C5%9F_%C5%9Eampiyonlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

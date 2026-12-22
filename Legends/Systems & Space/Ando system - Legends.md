@@ -4,8 +4,8 @@ aliases:
   - "Ando system/Legends"
   - "Abdrim system"
 source: "https://starwars.fandom.com/wiki/Ando_system/Legends"
-revision: 15794068
-archived: 2026-12-02
+revision: 15885766
+archived: 2026-12-21
 categories:
   - "[[Category - Lambda sector locations]]"
   - "[[Category - Legends articles]]"
@@ -54,6 +54,9 @@ The **Ando system** was a three-[[Planet - Legends|planet]] [[Star system - Lege
 
    [Shots Fired in Andoan Space](https://web.archive.org/web/20110616192610/http://www.holonetnews.com/50/regional/1344_2.html) — [[HoloNet News Vol. 531 50|*HoloNet News Vol. 531* #50]]  ([original site](http://www.holonetnews.com/50/regional/1344_2.html) is defunct)
 - "[[Decision - Almas|Decision: Almas]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Snow Job]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]] (Indirect mention only)
 - [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]]
 - *[[The Last Command]]* (and [[The Last Command (unabridged audiobook)|unabridged audiobook]]) (First mentioned, in book)
 
@@ -82,4 +85,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Uk%C5%82ad_Ando)
 
 - Related categories:
-- Ando system locations
+- [[Category - Ando system locations|Ando system locations]]

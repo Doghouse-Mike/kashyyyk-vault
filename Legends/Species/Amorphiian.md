@@ -4,8 +4,8 @@ aliases:
   - "Amorphian Being"
   - "Amorphiian being"
 source: "https://starwars.fandom.com/wiki/Amorphiian"
-revision: 14948872
-archived: 2026-12-02
+revision: 15902439
+archived: 2026-12-21
 categories:
   - "[[Category - Cyborg and droid sentient species]]"
   - "[[Category - Legends articles]]"
@@ -127,4 +127,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Amorphiian)
 
 - Related categories:
-- Amorphiians
+- [[Category - Amorphiians|Amorphiians]]

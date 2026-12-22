@@ -1,15 +1,25 @@
 ---
 title: "Category:Emplacement sensors"
+aliases:
+  - "Category:Emplacement sensors"
+source: "https://starwars.fandom.com/wiki/Category:Emplacement_sensors"
+revision: 13191314
+archived: 2026-12-21
+categories:
+  - "[[Category - Sensors by scale]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sensor - Legends|sensors]] that were set up to scan a particular area or used in a facility or installation.
 
-# Emplacement sensors
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%9C%E1%83%90%E1%83%93%E1%83%92%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%9C%E1%83%A1%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (75)
+## Pages in this category (76)
 
 - [[57C holocam]]
 - [[9954 - I Sensor Array|9954/I Sensor Array]]
@@ -21,6 +31,7 @@ tags:
 - [[Bioscan]]
 - [[Bioscan - Legends|Bioscan/Legends]]
 - [[Blood-sensitive sensor]]
+- [[Category - Listening posts|Category:Listening posts]]
 - [[Com-scan (2)|Com-scan]]
 - [[Comm - scan processor|Comm/scan processor]]
 - [[Contact trigger]]

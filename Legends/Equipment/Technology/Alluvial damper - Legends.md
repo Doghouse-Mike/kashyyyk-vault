@@ -7,8 +7,8 @@ aliases:
   - "Alluvial dampers"
   - "Damper"
 source: "https://starwars.fandom.com/wiki/Alluvial_damper/Legends"
-revision: 15793810
-archived: 2026-12-02
+revision: 15891166
+archived: 2026-12-21
 categories:
   - "[[Category - Hyperdrive parts]]"
   - "[[Category - Legends articles]]"
@@ -47,6 +47,7 @@ An **alluvial damper** was a subsystem of a [[Starship - Legends|starship's]] [[
 - [[The Old Republic - Smuggler's Vanguard|*The Old Republic: Smuggler's Vanguard*]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20110630160854/https://www.starwars.com/games/videgames/tor_smugglersvanguard/index.html)) ([original site](https://www.starwars.com/games/videgames/tor_smugglersvanguard/index.html) is defunct) (Mentioned only)
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 - [[Outbound Flight (novel)|*Outbound Flight*]] (and [[Outbound Flight (unabridged audiobook)|unabridged audiobook]])
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - "[[A Hunter's Fate - Greedo's Tale|A Hunter's Fate: Greedo's Tale]]" — *[[Tales from the Mos Eisley Cantina]]*
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 

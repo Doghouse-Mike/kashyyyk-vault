@@ -1,11 +1,23 @@
 ---
 title: "Category:Murkhana locations"
+aliases:
+  - "Category:Murkhana locations"
+source: "https://starwars.fandom.com/wiki/Category:Murkhana_locations"
+revision: 14928076
+archived: 2026-12-22
+categories:
+  - "[[Category - Auril sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Tion Cluster locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Planet|planet]] [[Murkhana]].
 
-# Murkhana locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Murkhana)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Lubricant/Legends"
   - "Lubricating fluid"
 source: "https://starwars.fandom.com/wiki/Lubricant/Legends"
-revision: 15776988
-archived: 2026-12-02
+revision: 15886774
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Substances]]"
@@ -60,6 +60,9 @@ A **lubricant** was a substance used to lower the friction between two surfaces.
 - *[[Tales of the Jedi Companion]]*
 - *[[The Essential Guide to Weapons and Technology]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Chance Cube|Chance Cube: Random Cargo Generator]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[Fly Casual]]*
 
 ## Notes and references

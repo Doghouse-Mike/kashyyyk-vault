@@ -1,11 +1,18 @@
 ---
 title: "Category:Ryn"
+aliases:
+  - "Category:Ryn"
+source: "https://starwars.fandom.com/wiki/Category:Ryn"
+revision: 12000560
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Ryn culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ryn
+This category is for members of the nomadic species known as the [[Ryn - Legends|Ryn]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

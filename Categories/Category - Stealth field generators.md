@@ -1,11 +1,16 @@
 ---
 title: "Category:Stealth field generators"
+aliases:
+  - "Category:Stealth field generators"
+source: "https://starwars.fandom.com/wiki/Category:Stealth_field_generators"
+revision: 15629402
+archived: 2026-12-22
+categories:
+  - "[[Category - Stealth technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stealth field generators
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

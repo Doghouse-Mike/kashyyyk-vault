@@ -3,13 +3,14 @@ title: "Last Man"
 aliases:
   - "CT-0528"
 source: "https://starwars.fandom.com/wiki/Last_Man"
-revision: 15727292
-archived: 2026-12-02
+revision: 15900645
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone troopers]]"
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Males]]"
+  - "[[Category - Members of Spider's company]]"
 homeworld:
   - "[[Kamino]]"
 continuity: "Canon"

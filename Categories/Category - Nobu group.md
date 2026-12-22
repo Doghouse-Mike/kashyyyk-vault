@@ -1,11 +1,16 @@
 ---
 title: "Category:Nobu group"
+aliases:
+  - "Category:Nobu group"
+source: "https://starwars.fandom.com/wiki/Category:Nobu_group"
+revision: 14089686
+archived: 2026-12-22
+categories:
+  - "[[Category - Alliance to Restore the Republic starship groups]]"
+  - "[[Category - Cargo ferries]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nobu group
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Audio sensors"
+aliases:
+  - "Category:Audio sensors"
+source: "https://starwars.fandom.com/wiki/Category:Audio_sensors"
+revision: 15629378
+archived: 2026-12-21
+categories:
+  - "[[Category - Sensors by sensor type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Audio sensors
+This category is for sensors that monitor or record sounds.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Keshiri/Legends"
 aliases:
   - "Keshiri/Legends"
 source: "https://starwars.fandom.com/wiki/Keshiri/Legends"
-revision: 15829649
-archived: 2026-12-02
+revision: 15893638
+archived: 2026-12-21
 categories:
   - "[[Category - Enslaved sentient species]]"
   - "[[Category - Human and Near-Human species]]"
@@ -366,13 +366,13 @@ Miller's *Spiral* comic book series allowed the author to delve deeper into Kesh
 [^Backlash-24]: *[[Fate of the Jedi - Backlash|Fate of the Jedi: Backlash]]*
 [^Conviction-25]: *[[Fate of the Jedi - Conviction|Fate of the Jedi: Conviction]]*
 [^Ascension-26]: *[[Fate of the Jedi - Ascension|Fate of the Jedi: Ascension]]*
-[^Skyborn-notes-27]: [Star Wars: Lost Tribe of the Sith: Part 2: Skyborn](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160314115827/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith2.html))
-[^Savior-notes-28]: [Star Wars: Lost Tribe of the Sith: Part 4: Savior](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith4.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922093240/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith4.html))
-[^Sentinel-notes-29]: [*Star Wars: Lost Tribe of the Sith Part 6: Sentinel*](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith6.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211141720/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith6.html))
-[^Secrets-notes-30]: [Star Wars: Lost Tribe of the Sith: Part 8: Secrets](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith8.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922100237/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith8.html))
-[^Collected-Stories-notes-31]: [Star Wars: Lost Tribe of the Sith - The Collected Stories](https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120704032111/https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html))
-[^Spiral-1-notes-32]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
-[^Spiral-2-notes-33]: [Star Wars: Lost Tribe of the Sith — Spiral #2: 'Spiral' Part 2](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094538/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral2.html))
+[^Skyborn-notes-27]: [Star Wars: Lost Tribe of the Sith: Part 2: Skyborn](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160314115827/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith2.html))
+[^Savior-notes-28]: [Star Wars: Lost Tribe of the Sith: Part 4: Savior](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith4.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922093240/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith4.html))
+[^Sentinel-notes-29]: [*Star Wars: Lost Tribe of the Sith Part 6: Sentinel*](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith6.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141720/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith6.html))
+[^Secrets-notes-30]: [Star Wars: Lost Tribe of the Sith: Part 8: Secrets](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith8.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922100237/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith8.html))
+[^Collected-Stories-notes-31]: [Star Wars: Lost Tribe of the Sith - The Collected Stories](https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120704032111/https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html))
+[^Spiral-1-notes-32]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
+[^Spiral-2-notes-33]: [Star Wars: Lost Tribe of the Sith — Spiral #2: 'Spiral' Part 2](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094538/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral2.html))
 [^File-34]: Email from John Jackson Miller on [[August 29]], [[2013]] — Used with permission |
 | --- |
 
@@ -383,4 +383,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Keshiri)
 
 - Related categories:
-- Keshiri
+- [[Category - Keshiri|Keshiri]]

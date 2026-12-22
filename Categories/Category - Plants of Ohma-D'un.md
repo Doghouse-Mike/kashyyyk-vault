@@ -1,11 +1,19 @@
 ---
 title: "Category:Plants of Ohma-D'un"
+aliases:
+  - "Category:Plants of Ohma-D'un"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Ohma-D'un"
+revision: 14945327
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Mid Rim]]"
+  - "[[Category - Plants of the Trailing Sectors]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Ohma-D'un
+This category is for [[Plant|plants]] of [[Ohma-D'un]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Byss (Abyssin)/Legends"
   - "Byss (Outer Rim Territories)"
 source: "https://starwars.fandom.com/wiki/Byss_(Abyssin)/Legends"
-revision: 15759931
-archived: 2026-12-02
+revision: 15890129
+archived: 2026-12-21
 categories:
   - "[[Category - Abyss system locations]]"
   - "[[Category - Desert planets]]"
@@ -122,7 +122,7 @@ The PC game [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]] mistak
 - [[Galaxy Guide 4 - Alien Races (Second Edition)|*Galaxy Guide 4: Alien Races*, Second Edition]]
 - *[[Alliance Intelligence Reports]]*
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Premiere Limited]]* Card: [Myo](https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Dark/large/myo.gif) ([backup link](https://web.archive.org/web/20210825222032/https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Dark/large/myo.gif))
-- ![SWAJsmall|47](https://static.wikia.nocookie.net/starwars/images/e/ee/SWAJsmall.jpg/revision/latest/scale-to-width-down/800)
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[A Free-Trader's Guide to the Planets]]" — [[Star Wars Adventure Journal 10|*Star Wars Adventure Journal* 10]]
 - [[Star Wars - Rebellion - Prima's Official Strategy Guide|*Star Wars: Rebellion*: Prima's Official Strategy Guide]]
@@ -135,7 +135,7 @@ The PC game [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]] mistak
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[The Complete Star Wars Encyclopedia]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]]
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]]
 - *[[The Essential Atlas]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

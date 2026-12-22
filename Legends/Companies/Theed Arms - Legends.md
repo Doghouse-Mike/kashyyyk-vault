@@ -3,8 +3,8 @@ title: "Theed Arms/Legends"
 aliases:
   - "Theed Arms/Legends"
 source: "https://starwars.fandom.com/wiki/Theed_Arms/Legends"
-revision: 15823197
-archived: 2026-12-03
+revision: 15896470
+archived: 2026-12-21
 categories:
   - "[[Category - Arms manufacturing companies]]"
   - "[[Category - Legends articles]]"
@@ -48,6 +48,7 @@ tags:
 ## Sources
 
 - *[[Secrets of Naboo]]*
+- [[Dané, Soldier of Fortune]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508212243/http://www.wizards.com/starwars/article.asp?x=sw20010215c3)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c3) is defunct)
 - *[[The New Essential Guide to Weapons and Technology]]*
 - *[[Keeping the Peace]]*
 

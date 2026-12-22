@@ -1,0 +1,11 @@
+---
+title: "Category:Images of plants of Rori"
+aliases:
+  - "Category:Images of plants of Rori"
+source: "https://starwars.fandom.com/wiki/Category:Images_of_plants_of_Rori"
+revision: 9258662
+archived: 2026-12-22
+tags:
+  - fandom/starwars
+---
+This category is for images of [[Plant - Legends|plants]] found on [[Rori - Legends|Rori]].

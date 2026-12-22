@@ -1,8 +1,8 @@
 ---
 title: "The Official Star Wars Fact File 121"
 source: "https://starwars.fandom.com/wiki/The_Official_Star_Wars_Fact_File_121"
-revision: 15350209
-archived: 2026-12-03
+revision: 15890203
+archived: 2026-12-21
 categories:
   - "[[Category - 2004 miscellaneous releases]]"
   - "[[Category - The Official Star Wars Fact File (2002) issues]]"
@@ -19,7 +19,7 @@ tags:
 > | Editor(s) | [[Chris Spitale]], [[Jane Irene Kelly]] |
 > | Contributor(s) | [[Darren Allanson]], [[Matthew Harvey]], [[Andy Lane]], [[Iain Lowson]], [[Jim Swallow]] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[April 21]], [[2004]][^Date-1] |
 > | **General information** | |
 > | Issue # | 121 |
@@ -53,12 +53,12 @@ tags:
 
 Droid models
 
-| - [[Droid - Legends\|Droid]]   - [[Spy droid - Legends\|Spy droid]]     - [[Espionage droid]] |
+| - [[Droid - Legends\|Droid]]   - [[Spy droid - Legends\|Spy droid]]     - [[Espionage droid - Legends\|Espionage droid]] |
 | --- |
 
 ## Notes and references
 
-[^Date-1]: The [[The Official Star Wars Fact File 2|second issue]] of the [[De Agostini]] magazine *[[The Official Star Wars Fact File]]* was set to be published on [[January 9]], [[2002]], according to  [Star Wars Fact Files Available in UK](http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp) by Thomas on [[TheForce.net]] ([[December 27]], [[2001]]) ([backup link](https://web.archive.org/web/20220604071457/http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp)). Additionally, the series announcement on  [First Look: DeAgostini *Star Wars* Fact Files](https://web.archive.org/web/20050209010448/https://www.starwars.com/eu/lit/ref/news20010317.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/news20010317.html) is defunct) states that the magazine was to be published weekly. Therefore, it can be calculated that ***The Official Star Wars Fact File* 121** was published around [[April 21]], [[2004]].
+[^Date-1]: The [[The Official Star Wars Fact File 2|second issue]] of the [[DeAgostini|De Agostini]] magazine *[[The Official Star Wars Fact File]]* was set to be published on [[January 9]], [[2002]], according to  [Star Wars Fact Files Available in UK](http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp) by Thomas on [[TheForce.net]] ([[December 27]], [[2001]]) ([backup link](https://web.archive.org/web/20220604071457/http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp)). Additionally, the series announcement on  [First Look: DeAgostini *Star Wars* Fact Files](https://web.archive.org/web/20050209010448/https://www.starwars.com/eu/lit/ref/news20010317.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/news20010317.html) is defunct) states that the magazine was to be published weekly. Therefore, it can be calculated that ***The Official Star Wars Fact File* 121** was published around [[April 21]], [[2004]].
 
 In other languages
 

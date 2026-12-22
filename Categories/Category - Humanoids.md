@@ -1,15 +1,26 @@
 ---
 title: "Category:Humanoids"
+aliases:
+  - "Category:Humanoids"
+source: "https://starwars.fandom.com/wiki/Category:Humanoids"
+revision: 11165927
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals of unidentified species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Humanoid|humanoids]].
 
-# Humanoids
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%A3%E1%83%9B%E1%83%90%E1%83%9C%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0nsans%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (386)
+## Pages in this category (392)
 
 - [[8123]]
 - [[Aakars]]
@@ -138,6 +149,7 @@ tags:
 - [[Kandra Nilitz]]
 - [[Kaz Denko]]
 - [[Kefka]]
+- [[Kenox Oro]]
 - [[Kex]]
 - [[Keynes]]
 - [[Klag]]
@@ -189,6 +201,7 @@ tags:
 - [[Neralli]]
 - [[Nohogg]]
 - [[Null Chance]]
+- [[Odella]]
 - [[Ooris]]
 - [[Oovo Adnan]]
 - [[Ott]]
@@ -281,8 +294,11 @@ tags:
 - [[Unidentified bounty hunter (scaly humanoid)]]
 - [[Unidentified bounty hunter (Zenarita)]]
 - [[Unidentified citizen (search party)]]
+- [[Unidentified crewmember (uncharted planet)]]
 - [[Unidentified customs officer]]
+- [[Unidentified Dantooine Jedi Enclave Council member]]
 - [[Unidentified Dark Jedi (Force drain)]]
+- [[Unidentified Eternal Alliance corporal]]
 - [[Unidentified Gaze Electric Nihil]]
 - [[Unidentified GenoHaradan thug]]
 - [[Unidentified henchman (the Cauldron)]]
@@ -385,6 +401,7 @@ tags:
 - [[Vidara Jurness]]
 - [[Vit'ash Kolk]]
 - [[Vrak (Nihil)]]
+- [[Vunsilla Akossa]]
 - [[Waldee]]
 - [[Waldo (individual)]]
 - [[Weez]]

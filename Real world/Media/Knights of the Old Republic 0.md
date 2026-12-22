@@ -5,8 +5,8 @@ aliases:
   - "Knights of the Old Republic: Crossroads"
   - "Star Wars: Knights of the Old Republic 0: Crossroads"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_0"
-revision: 15241108
-archived: 2026-12-02
+revision: 15893506
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -139,13 +139,13 @@ Miscellanea
 ## Notes and references
 
 [^Issue-1]: ***Knights of the Old Republic* 0**
-[^Miller-2]: [*Star Wars: Knights of the Old Republic/Rebellion #0*](https://www.farawaypress.com/comics/swknights/swkotor0.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200221132303/https://www.farawaypress.com/comics/swknights/swkotor0.html))
+[^Miller-2]: [*Star Wars: Knights of the Old Republic/Rebellion #0*](https://www.farawaypress.com/comics/swknights/swkotor0.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200221132303/https://www.farawaypress.com/comics/swknights/swkotor0.html))
 [^Newsarama-3]: [John Jackson Miller on Knights of the Old Republic](http://www.newsarama.com/DarkHorsenew/StarWars/Knights/MillerKotOR.htm) on [*Newsarama*](https://en.wikipedia.org/wiki/Newsarama) ([backup link](https://web.archive.org/web/20060525201142/http://www.newsarama.com/DarkHorsenew/StarWars/Knights/MillerKotOR.htm))
 
 ## External links
 
 - [Star Wars: Knights of the Old Republic/Rebellion Flip Book](https://www.darkhorse.com/Comics/13-539/Star-Wars-Knights-of-the-Old-Republic-Rebellion-Flip-Book) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20160103083930/https://www.darkhorse.com/Comics/13-539/Star-Wars-Knights-of-the-Old-Republic-Rebellion-Flip-Book))
-- [*Star Wars: Knights of the Old Republic/Rebellion #0*](https://www.farawaypress.com/comics/swknights/swkotor0.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200221132303/https://www.farawaypress.com/comics/swknights/swkotor0.html))
+- [*Star Wars: Knights of the Old Republic/Rebellion #0*](https://www.farawaypress.com/comics/swknights/swkotor0.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200221132303/https://www.farawaypress.com/comics/swknights/swkotor0.html))
 
 In other languages
 

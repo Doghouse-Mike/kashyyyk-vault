@@ -1,9 +1,10 @@
 ---
 title: "Geosync beacon"
 source: "https://starwars.fandom.com/wiki/Geosync_beacon"
-revision: 14324855
-archived: 2026-12-02
+revision: 15895970
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Tracking devices]]"
 continuity: "Canon"

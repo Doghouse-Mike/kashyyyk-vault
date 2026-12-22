@@ -1,8 +1,8 @@
 ---
 title: "Dark side (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Dark_side_(disambiguation)"
-revision: 13959444
-archived: 2026-12-02
+revision: 15885547
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -15,7 +15,7 @@ tags:
 ### Locations
 
 - **[[Cave of Evil]]**, also known as the "**dark-side cave**"
-- **[[Pit of Kerang|Dark side hellscape]]**
+- **[[Pit of Kerang]]**, also known as a **dark side hellscape**
 - **[[Well of the Dark Side]]**
 
 ### Organizations and titles

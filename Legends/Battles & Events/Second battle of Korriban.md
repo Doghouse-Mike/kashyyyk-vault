@@ -1,8 +1,8 @@
 ---
 title: "Second battle of Korriban"
 source: "https://starwars.fandom.com/wiki/Second_battle_of_Korriban"
-revision: 15805466
-archived: 2026-12-03
+revision: 15888450
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 5000 BBY]]"
   - "[[Category - Battles of Korriban]]"
@@ -91,6 +91,7 @@ The Second Battle of Korriban first appeared in *[[Tales of the Jedi – The Fal
 - *[[The Dark Side Sourcebook]]* (Indirect mention only)
 - *[[The New Essential Guide to Characters]]*
 - *[[Power of the Jedi Sourcebook]]*
+- [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
 - *[[The New Essential Chronology]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[The Essential Atlas]]*

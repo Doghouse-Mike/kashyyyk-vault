@@ -1,11 +1,18 @@
 ---
 title: "Category:Lynna"
+aliases:
+  - "Category:Lynna"
+source: "https://starwars.fandom.com/wiki/Category:Lynna"
+revision: 9168529
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Lynna culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lynna
+This category is for [[Lynna]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

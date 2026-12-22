@@ -1,10 +1,11 @@
 ---
 title: "HAG-M"
 source: "https://starwars.fandom.com/wiki/HAG-M"
-revision: 15769252
-archived: 2026-12-02
+revision: 15887528
+archived: 2026-12-21
 categories:
   - "[[Category - Baktoid Armor Workshop products]]"
+  - "[[Category - Droid models of the Confederacy of Independent Systems]]"
   - "[[Category - Droid tank models]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Mobile artillery types]]"

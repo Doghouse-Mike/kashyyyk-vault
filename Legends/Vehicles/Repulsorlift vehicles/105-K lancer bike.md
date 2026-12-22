@@ -6,8 +6,8 @@ aliases:
   - "Lancer Swoop Bike"
   - "Lancer bike"
 source: "https://starwars.fandom.com/wiki/105-K_lancer_bike"
-revision: 15792839
-archived: 2026-12-02
+revision: 15905915
+archived: 2026-12-21
 categories:
   - "[[Category - Aratech Repulsor Company products]]"
   - "[[Category - Legends articles]]"
@@ -51,7 +51,7 @@ The [[Aratech Repulsor Company - Legends|Aratech]] **105-K lancer bikes**, more 
 
 Profile view of a 105-K.
 
-The [[Aratech Repulsor Company - Legends|Aratech]] 105-K lancer[^GAR-Guide-1] [[Swoop - Legends|swoop]] craft were painted white, possessed a black visor-like image on the front, and had a crest like the [[Clone trooper - Legends|clone trooper]] [[Phase I clone trooper armor - Legends|armor]] of the [[Cloning - Legends|clones]] that rode on them. Since the model lacked a safety harness, the impact of a [[Power lance|lance]] against an obstacle could well be expected to unseat the rider. The 105-K could attain speeds of several hundred [[Kilometer - Legends|kilometers]] per [[Standard hour - Legends|hour]] and could, at high speeds, climb steep cliffs.
+The [[Aratech Repulsor Company - Legends|Aratech]] 105-K lancer[^GAR-Guide-1] [[Swoop - Legends|swoop]] craft were painted white, possessed a black visor-like image on the front, and had a crest like the [[Clone trooper - Legends|clone trooper]] [[Phase I clone trooper armor - Legends|armor]] of the [[Cloning - Legends|clones]] that rode on them. Since the model lacked a safety harness, the impact of a [[Power lance - Legends|lance]] against an obstacle could well be expected to unseat the rider. The 105-K could attain speeds of several hundred [[Kilometer - Legends|kilometers]] per [[Standard hour - Legends|hour]] and could, at high speeds, climb steep cliffs.
 
 ## History
 

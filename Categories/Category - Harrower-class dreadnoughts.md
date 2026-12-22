@@ -1,11 +1,16 @@
 ---
 title: "Category:Harrower-class dreadnoughts"
+aliases:
+  - "Category:Harrower-class dreadnoughts"
+source: "https://starwars.fandom.com/wiki/Category:Harrower-class_dreadnoughts"
+revision: 14098334
+archived: 2026-12-21
+categories:
+  - "[[Category - Dreadnoughts]]"
+  - "[[Category - Taerab Starship Manufacturing products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Harrower-class dreadnoughts
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

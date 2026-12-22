@@ -1,8 +1,8 @@
 ---
 title: "SCRP-R"
 source: "https://starwars.fandom.com/wiki/SCRP-R"
-revision: 15826167
-archived: 2026-12-03
+revision: 15901691
+archived: 2026-12-21
 categories:
   - "[[Category - Astromech droid models]]"
   - "[[Category - Junk droids]]"
@@ -15,6 +15,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] SCRP-R
+> ![SCRP-R-DroidTycoon|250](https://static.wikia.nocookie.net/starwars/images/8/81/SCRP-R-DroidTycoon.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |

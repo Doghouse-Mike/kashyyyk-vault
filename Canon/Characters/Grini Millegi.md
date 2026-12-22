@@ -3,8 +3,8 @@ title: "Grini Millegi"
 aliases:
   - "Millegi"
 source: "https://starwars.fandom.com/wiki/Grini_Millegi"
-revision: 15673773
-archived: 2026-12-02
+revision: 15885495
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
@@ -30,7 +30,7 @@ tags:
 > | Eye color | [[Color\|Yellow]][^Faster-1] |
 > | Skin color | Orange[^Faster-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | Millegi's gang[^Encyclopedia-2] |
+> | Affiliation(s) | [[Millegi's gang]][^Encyclopedia-2] |
 
 > "*I never stop a fool from giving his life to make me rich.*"
 >
@@ -43,7 +43,7 @@ tags:
 
 He oversaw [[Riot Racing]] on the [[Planet|planet]] [[Serolonis]] during the early [[Imperial Era|reign]] of the [[Galactic Empire]]. Millegi did not trust Scaleback, aware of her checkered history, and the two had a rivalry over the [[Racer|racers]] they supported. Millegi personally backed the [[Nosaurian]] racer [[Jet Venim]].[^Faster-1]
 
-When Scaleback arrived to witness some races, backing the droid pilot [[TAY-0]], Millegi made a bet with her, which he eventually won when Venim caused TAY-0 to crash and emerged victorious. When he came to collect, Scaleback admitted that she did not have the agreed-upon funds, Millegi's companions, namely the [[Trandoshan]] [[Garnac]] and a [[Gamorrean]] individual, readied themselves for a conflict when Scaleback's entourage, [[Tech]], [[Wrecker]], and [[Omega]], steeled themselves for a fight. Eventually, Millegi accepted a double-or-nothing bet, taking Scaleback into custody in the meantime. With TAY-0 out of commission, Tech raced in his place and emerged an unlikely victor. When Tech, Wrecker, and Omega arrived to collect the winnings, Millegi paid them as agreed upon. When Venim, who had lost out to Tech, reached for his [[A140 blaster pistol|A140]] [[Blaster pistol|blaster pistol]], Millegi prevented him from doing so. Before the [[Cloning|clones]] left, Millegi warned them not to trust Scaleback and to always watch their backs when dealing with her.[^Faster-1] Months later, he would be proven right when Scaleback betrayed the clones to [[Royce Hemlock]] resulting in Omega’s capture.[^Faster2-3]
+When Scaleback arrived to witness some races, backing the [[Droid|droid]] pilot [[TAY-0]], Millegi made a bet with her, which he eventually won when Venim caused TAY-0 to crash and emerged victorious. When he came to collect, Scaleback admitted that she did not have the agreed-upon funds, Millegi's companions, namely the [[Trandoshan]] [[Garnac]] and a [[Gamorrean]] individual, readied themselves for a conflict when Scaleback's entourage, [[Tech]], [[Wrecker]], and [[Omega]], steeled themselves for a fight. Eventually, Millegi accepted a double-or-nothing bet, taking Scaleback into custody in the meantime. With TAY-0 out of commission, Tech raced in his place and emerged an unlikely victor. When Tech, Wrecker, and Omega arrived to collect the winnings, Millegi paid them as agreed upon. When Venim, who had lost out to Tech, reached for his [[A140 blaster pistol|A140]] [[Blaster pistol|blaster pistol]], Millegi prevented him from doing so. Before the [[Cloning|clones]] left, Millegi warned them not to trust Scaleback and to always watch their backs when dealing with her.[^Faster-1] Months later, he would be proven right when Scaleback betrayed the clones to [[Royce Hemlock]] resulting in Omega’s capture.[^Faster2-3]
 
 ## Behind the scenes
 

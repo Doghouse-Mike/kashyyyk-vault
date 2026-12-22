@@ -1,11 +1,18 @@
 ---
 title: "Category:Sewers"
+aliases:
+  - "Category:Sewers"
+source: "https://starwars.fandom.com/wiki/Category:Sewers"
+revision: 8625176
+archived: 2026-12-22
+categories:
+  - "[[Category - Structures]]"
+  - "[[Category - Waste disposal]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sewers
+A category for sewers.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

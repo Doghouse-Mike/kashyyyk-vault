@@ -1,8 +1,8 @@
 ---
 title: "Bazzra"
 source: "https://starwars.fandom.com/wiki/Bazzra"
-revision: 15703297
-archived: 2026-12-02
+revision: 15885540
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -20,7 +20,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Died | Between [[3 ABY]] and [[4 ABY]], [[Pit of Kerang\|dark side hellscape]][^Date-1] |
+> | Died | Between [[3 ABY]] and [[4 ABY]], the [[Pit of Kerang]][^Date-1] |
 > | **Descriptive information** | |
 > | Species | [[Twi'lek]][^Crimson-Reign-4-2] |
 > | Pronouns | She/her[^Crimson-Reign-4-2] |
@@ -59,7 +59,7 @@ As they entered the cave, Bazzra noticed what appeared to be a [[Mask of Lord Mo
 
 Bazzra is killed by a dark side creature.
 
-Having the Screaming Key in their possession, Qi'ra sent the knights to a [[Pit of Kerang|Dark side hellscape]] so they could serve as protectors of [[The Archivist]], who was going there to recover an item for Crimson Dawn. While some of the knights were uneasy about the place, Bazzra was on Ren's side and agreed that they didn't have much choice on the matter. After Ren activated the screaming key with the Force, Bazzra and the rest were startled by the agonizing sound that the key produced, which also woke up various petrified dark side creatures that started to attack them.[^Crimson-Reign-5-5]
+Having the Screaming Key in their possession, Qi'ra sent the knights to a [[Pit of Kerang|dark side hellscape]] so they could serve as protectors of [[The Archivist]], who was going there to recover an item for Crimson Dawn. While some of the knights were uneasy about the place, Bazzra was on Ren's side and agreed that they didn't have much choice on the matter. After Ren activated the screaming key with the Force, Bazzra and the rest were startled by the agonizing sound that the key produced, which also woke up various petrified dark side creatures that started to attack them.[^Crimson-Reign-5-5]
 
 While running away from the creatures of the hellscape, Ren put the Archivist under Bazzra's protection, and she carried her through the hellscape with the Force as the Archivist couldn't keep up. As blasters proved to be inefective against the creatures, Ren took charge with his saber while Bazzra continued to the Archivist towards the center of the hellscape. As one of the giant creatures came near the two, Bazzra pushed the Archivist out of the way, resulting in her demise as she was crushed under a giant fist.[^Crimson-Reign-5-5]
 
@@ -99,7 +99,7 @@ Like the rest of the knights, Bazzra had a helmet and wore black clothing that c
 
 ## Notes and references
 
-[^Date-1]: The events of *[[Star Wars - Crimson Reign|Star Wars: Crimson Reign]]*, including the [[Death|death]] of Bazzra at a [[Pit of Kerang|dark side hellscape]], take place after the [[Escape from Cloud City]] and before the [[Rescue of Han Solo]], which are dated to [[3 ABY]] and [[4 ABY]], respectively, by *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*.
+[^Date-1]: The events of *[[Star Wars - Crimson Reign|Star Wars: Crimson Reign]]*, including the [[Death|death]] of Bazzra at the [[Pit of Kerang]], take place after the [[Escape from Cloud City]] and before the [[Rescue of Han Solo]], which are dated to [[3 ABY]] and [[4 ABY]], respectively, by *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*.
 [^Crimson-Reign-4-2]: [[Crimson Reign 4|*Crimson Reign* 4]]
 [^Crimson-Reign-1-3]: [[Crimson Reign 1|*Crimson Reign* 1]]
 [^WotBH-5-4]: [[War of the Bounty Hunters 5|*War of the Bounty Hunters* 5]]

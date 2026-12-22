@@ -3,8 +3,8 @@ title: "Freemaker Salvage and Repair"
 aliases:
   - "Freemaker Garage"
 source: "https://starwars.fandom.com/wiki/Freemaker_Salvage_and_Repair"
-revision: 15689572
-archived: 2026-12-02
+revision: 15900845
+archived: 2026-12-21
 categories:
   - "[[Category - LEGO content]]"
   - "[[Category - Non-canon articles]]"
@@ -87,7 +87,7 @@ However, Rowan and Roger managed to [[Mission to Hoth (Kyber Saber)|obtain]] the
 
 ### Joining the Rebellion
 
-After Naare and Graballa had left, Rowan used the Force to repair the damaged garage and *StarScavenger*. The Freemakers then embarked on a [[Skirmish on Coruscant (Kyber Saber)|mission to steal the Kyber Saber]] from Naare and the Emperor on [[Coruscant]]. After the Emperor placed Rowan on his most wanted list, the Freemakers were unable to return the to the garage and instead joined the Rebel Alliance.[^Return-of-the-Kyber-Saber-15]
+After Naare and Graballa had left, Rowan used the Force to repair the damaged garage and *StarScavenger*. The Freemakers then embarked on a [[Clash on Coruscant - LEGO|mission to steal the Kyber Saber]] from Naare and the Emperor on [[Coruscant]]. After the Emperor placed Rowan on his most wanted list, the Freemakers were unable to return the to the garage and instead joined the Rebel Alliance.[^Return-of-the-Kyber-Saber-15]
 
 After joining the Rebel Alliance, the Freemakers repaired ships for the [[Rebel Alliance Navy|Alliance Fleet]]. Rowan offered one of Freemaker Salvage and Repair's cards to the [[Mon Calamari]] rebel starship builder [[Quarrie]] and convinced him to accompany the Freemakers on their [[Mission to Tibalt|mission]] to [[Tibalt - LEGO|Tibalt]].[^Trouble-on-Tibalt-2]
 

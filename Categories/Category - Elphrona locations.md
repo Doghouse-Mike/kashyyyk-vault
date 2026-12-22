@@ -1,11 +1,18 @@
 ---
 title: "Category:Elphrona locations"
+aliases:
+  - "Category:Elphrona locations"
+source: "https://starwars.fandom.com/wiki/Category:Elphrona_locations"
+revision: 15135915
+archived: 2026-12-21
+categories:
+  - "[[Category - Bri'ahl sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Elphrona locations
+Locations on [[Elphrona]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 79: Into the Unknown, Part 1"
   - "Star Wars: Republic 79: Into the Unknown, Part 1"
 source: "https://starwars.fandom.com/wiki/Republic_79"
-revision: 15738847
-archived: 2026-12-03
+revision: 15905888
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -85,7 +85,7 @@ Full cover art
 
 Characters
 
-| - [[Stass Allie - Legends\|Stass Allie]] (In flashback(s)) - [[CT-3423]] (In flashback(s)) - [[Bomo Greenbark]] (First appearance) - [[Kai Hudorra]] (First appearance) - [[Dass Jennir]] (First appearance) - [[Keller (clone commander)\|Keller]] (First appearance) - [[Plo Koon - Legends\|Plo Koon]] (In flashback(s)) - [[Noirah Na]] (First appearance) - [[Neyo - Legends\|Neyo]] (In flashback(s)) - [[Palpatine - Legends\|Palpatine]] (Mentioned only) - [[Simms]] (First appearance) (In flashback(s)) - [[Beyghor Sahdett]] (First appearance) - Unidentified clone trooper lieutenant (New Plympto) (First appearance) - [[Unidentified Human Jedi (Beyghor Sahdett)\|Unidentified Jedi General]] (First appearance) - [[Zao]] |
+| - [[Stass Allie - Legends\|Stass Allie]] (In flashback(s)) - [[CT-3423 - Legends\|CT-3423]] (In flashback(s)) - [[Bomo Greenbark]] (First appearance) - [[Kai Hudorra]] (First appearance) - [[Dass Jennir]] (First appearance) - [[Keller (clone commander)\|Keller]] (First appearance) - [[Plo Koon - Legends\|Plo Koon]] (In flashback(s)) - [[Noirah Na]] (First appearance) - [[Neyo - Legends\|Neyo]] (In flashback(s)) - [[Palpatine - Legends\|Palpatine]] (Mentioned only) - [[Simms]] (First appearance) (In flashback(s)) - [[Beyghor Sahdett]] (First appearance) - Unidentified clone trooper lieutenant (New Plympto) (First appearance) - [[Unidentified Human Jedi (Beyghor Sahdett)\|Unidentified Jedi General]] (First appearance) - Unidentified Ortolan (First appearance) - Unidentified Twi'lek (First appearance) - [[Zao]] |
 | --- |
 
 Organisms

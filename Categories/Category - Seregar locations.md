@@ -1,11 +1,18 @@
 ---
 title: "Category:Seregar locations"
+aliases:
+  - "Category:Seregar locations"
+source: "https://starwars.fandom.com/wiki/Category:Seregar_locations"
+revision: 14928258
+archived: 2026-12-22
+categories:
+  - "[[Category - Calaron sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Seregar locations
+This category is for locations on the [[Planet - Legends|planet]] [[Seregar]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Sarapin"
+aliases:
+  - "Category:Battles of Sarapin"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Sarapin"
+revision: 15450248
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Sarapin system]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Sarapin
+Battles, missions, conflicts, etc. on or around [[Sarapin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Faloen hoppers"
+aliases:
+  - "Category:Faloen hoppers"
+source: "https://starwars.fandom.com/wiki/Category:Faloen_hoppers"
+revision: 14640619
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Faloen hoppers
+This category is for [[Faloen hopper|faloen hoppers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Odessen"
 source: "https://starwars.fandom.com/wiki/Odessen"
-revision: 15098758
-archived: 2026-12-02
+revision: 15905908
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic planets]]"
   - "[[Category - Legends articles]]"
@@ -208,11 +208,11 @@ The Commander made a tough decision to save one of their allies first, reaching 
 
 Eternal Fleet controls were transfered to Odessen after the Eternal Empire's fall.
 
-The Commander engaged Vaylin and bested her in combat, but Vaylin unleashed a massive [[Force Storm]], threatening to bring down the entire Alliance base, and the Commander was forced to strike her down. With their will to fight gone, the Eternal Empire soldiers began surrendering by the thousands, while the Eternal Fleet retreated.[^KOTET-8-18] The Alliance then traveled to Zakuul and claimed the Eternal Throne, gaining control over the Eternal Fleet, and establishing control over what remained of the Zakuulan military. It reorganized itself into the new [[Eternal Alliance]], which continued to operate from Odessen even after growing from a small insurrection to one of the major galactic powers. The Eternal Alliance had relocated the Eternal Throne from the [[Spire (Zakuul)|Spire]] of Zakuul to Odessen, where it was installed in the Alliance base, issuing the new orders directly to the Eternal Fleet.[^KOTET-9-5]
+The Commander engaged Vaylin and bested her in combat, but Vaylin unleashed a massive [[Force Storm (disambiguation)|Force Storm]], threatening to bring down the entire Alliance base, and the Commander was forced to strike her down. With their will to fight gone, the Eternal Empire soldiers began surrendering by the thousands, while the Eternal Fleet retreated.[^KOTET-8-18] The Alliance then traveled to Zakuul and claimed the Eternal Throne, gaining control over the Eternal Fleet, and establishing control over what remained of the Zakuulan military. It reorganized itself into the new [[Eternal Alliance]], which continued to operate from Odessen even after growing from a small insurrection to one of the major galactic powers. The Eternal Alliance had relocated the Eternal Throne from the [[Spire (Zakuul)|Spire]] of Zakuul to Odessen, where it was installed in the Alliance base, issuing the new orders directly to the Eternal Fleet.[^KOTET-9-5]
 
 ## Behind the scenes
 
-Odessen first appears in [[Star Wars - The Old Republic - Knights of the Fallen Empire|*Knights of the Fallen Empire*]] **Chapter IX: The Alliance**, where it becomes the site of the player's Alliance new headquarters, which appears in almost every subsequent story update. Unlike most of the planets in the game, Odessen is not open to exploration outside the Alliance base, and most of the events on the planet take place inside instanced areas rather than in open world. Odessen also serves as a hub for gameplay activities, containing [[Galactic Trade Network]] terminals, Priority Mission consoles and entrances to several flashpoints. An "Odessen Proving Grounds" warzone was also added as a player-versus-player map.
+Odessen first appears in [[Star Wars - The Old Republic - Knights of the Fallen Empire|*Knights of the Fallen Empire*]] **Chapter IX: The Alliance**, where it becomes the site of the player's Alliance new headquarters, which appears in almost every subsequent story update. Unlike most of the planets in the game, Odessen is not open to exploration outside the Alliance base, and most of the events on the planet take place inside instanced areas rather than in open world. Odessen also serves as a hub for gameplay activities, containing [[Galactic Trade Network - Legends|Galactic Trade Network]] terminals, Priority Mission consoles and entrances to several flashpoints. An "Odessen Proving Grounds" warzone was also added as a player-versus-player map.
 
 At the end of the **Objective Meridian** flashpoint of the [[Star Wars - The Old Republic - Onslaught|*Onslaught*]] expansion, depending on which faction the player sided with, the player is given the option to bring Odessen into the Galactic Republic or the Sith Empire or keep it independent; for those who side with the Republic, Odessen would gain its own [[Senator - Legends|Senator]].
 
@@ -224,6 +224,7 @@ At the end of the **Objective Meridian** flashpoint of the [[Star Wars - The Old
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 

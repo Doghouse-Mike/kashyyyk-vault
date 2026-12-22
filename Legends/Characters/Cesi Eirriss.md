@@ -6,8 +6,8 @@ aliases:
   - "Doc Eirriss"
   - "Eirriss"
 source: "https://starwars.fandom.com/wiki/Cesi_Eirriss"
-revision: 15824087
-archived: 2026-12-02
+revision: 15891928
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -140,6 +140,7 @@ Whereas *Rogue Squadron* ½ showed Eirriss with [[Ear - Legends|ears]] and pale 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Comics Link]]" — [[Star Wars Insider 76|*Star Wars Insider* 76]] (Picture only)
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]*
 - [[Star Wars - The Legacy Collection|*Star Wars Evolutions*]] (Pack: [Rebel Pilot Legacy (Series 2)](https://www.rebelscum.com/tlcEVORebelPilots2.asp))  ([backup link](https://web.archive.org/web/20170712131652/https://www.rebelscum.com/tlcEVORebelPilots2.asp))
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Guide to Warfare]]*

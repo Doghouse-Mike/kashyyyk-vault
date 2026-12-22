@@ -5,8 +5,8 @@ aliases:
   - "Exogul"
   - "Ixigul"
 source: "https://starwars.fandom.com/wiki/Exegol"
-revision: 15880918
-archived: 2026-12-02
+revision: 15887313
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Desert planets]]"
@@ -95,7 +95,7 @@ tags:
 > ―[[C-3PO]]
 >
 
-**Exegol**, also known as **Ixigul** in ancient texts, was a dark [[Desert|desert]] [[Planet|planet]] in the [[Unknown Regions]] that served as a hidden redoubt world for the [[Sith]]. Once a verdant and green world, the Sith laid waste to Exegol following their arrival in the [[Old Republic-era]], leaving the planet barren and dead. Despite this, Exegol became a bastion for the Sith, serving as the Order's [[Throneworld|throneworld]] for a time, though the world still remained unknown even the most studious of [[The galaxy|galactic]] [[Historian|historian]]. According to legend, two [[Sith Lord|Sith Lords]], [[Darth Noctyss]] and [[Darth Sanguis]], ventured to Exegol in their individual quests for [[Immortality|immortality]], which they achieved by transforming into twisted creatures left alone and immortal.
+**Exegol**, also known as **Ixigul** in ancient texts, was a dark [[Desert|desert]] [[Planet|planet]] in the [[Unknown Regions]] that served as a hidden redoubt world for the [[Sith]]. Once a verdant and green world, the Sith laid waste to Exegol following their arrival in the [[Age of the Old Republic|Old Republic-era]], leaving the planet barren and dead. Despite this, Exegol became a bastion for the Sith, serving as the Order's [[Throneworld|throneworld]] for a time, though the world still remained unknown even the most studious of [[The galaxy|galactic]] [[Historian|historians]]. According to legend, two [[Sith Lord|Sith Lords]], [[Darth Sanguis]] and [[Darth Noctyss]], ventured to Exegol in their individual quests for [[Immortality|immortality]], which they achieved by transforming into twisted creatures left alone and immortal.
 
 By the [[Imperial Era]], the Sith-worshipping [[Religion|cult]] known as the [[Sith Eternal]] established their headquarters at a [[Sith Citadel|crumbling citadel]] on Exegol, having chosen the dead planet due to its remote location and obscurity. When the [[Dark Lord of the Sith]] [[Darth Sidious]] made himself the ruler of the [[Galactic Empire]]— and by extension, much of the [[Lesser Space|known galaxy]]—, the Sith Lord intended for Exegol to become his permanent seat of power. To this end, Sidious modernized and automated Exegol's ancient [[Shipyard|shipyards]], and tasked the [[Sith cultist|Sith cultists]] of the Sith Eternal to experiment with [[Cloning|cloning]], leading to the creation of several artificial constructs.
 
@@ -280,4 +280,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%95%D0%BA%D0%B7%D0%B5%D2%91%D0%BE%D0%BB)
 
 - Related categories:
-- Exegol locations
+- [[Category - Exegol locations|Exegol locations]]

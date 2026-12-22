@@ -1,11 +1,23 @@
 ---
 title: "Category:Moons in the Colonies"
+aliases:
+  - "Category:Moons in the Colonies"
+source: "https://starwars.fandom.com/wiki/Category:Moons_in_the_Colonies"
+revision: 15106690
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Colonies]]"
+  - "[[Category - Moons by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Moon|moons]] located in the [[Colonies]].
 
-# Moons in the Colonies
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Monde_der_Kolonien)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lunas_de_las_Colonias)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

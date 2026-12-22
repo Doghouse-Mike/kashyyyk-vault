@@ -1,11 +1,16 @@
 ---
 title: "Category:Archaeological discoveries of the Jedi Order"
+aliases:
+  - "Category:Archaeological discoveries of the Jedi Order"
+source: "https://starwars.fandom.com/wiki/Category:Archaeological_discoveries_of_the_Jedi_Order"
+revision: 13604697
+archived: 2026-12-21
+categories:
+  - "[[Category - Archaeological discoveries]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Archaeological discoveries of the Jedi Order
+This category is for **[[Archaeology - Legends|archaeological]] discoveries** of the [[Jedi Order - Legends|Jedi Order]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

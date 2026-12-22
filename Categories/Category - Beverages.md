@@ -1,15 +1,29 @@
 ---
 title: "Category:Beverages"
+aliases:
+  - "Category:Beverages"
+source: "https://starwars.fandom.com/wiki/Category:Beverages"
+revision: 13617441
+archived: 2026-12-21
+categories:
+  - "[[Category - Consumables]]"
+  - "[[Category - Liquids]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for beverages.
 
-# Beverages
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Getr%C3%A4nke)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Bebidas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%A1%E1%83%9B%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E9%A3%B2%E3%81%BF%E7%89%A9)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0%C3%A7ecekler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (238)
+## Pages in this category (244)
 
 - [['Chip' Magnet|"Chip" Magnet]]
 - [[A 'Jar Jar' of Drinks|A "Jar Jar" of Drinks]]
@@ -43,6 +57,11 @@ tags:
 - [[Cactus bliel]]
 - [[Cactus pulque]]
 - [[Cantina Crush]]
+- [[Category - Beverages by location|Category:Beverages by location]]
+- [[Category - Beverages by type|Category:Beverages by type]]
+- [[Category - The Life Day Cookbook recipes|Category:The Life Day Cookbook recipes]]
+- [[Category - The Official Black Spire Outpost Cookbook recipes|Category:The Official Black Spire Outpost Cookbook recipes]]
+- [[Category - The Ultimate Cookbook recipes|Category:The Ultimate Cookbook recipes]]
 - [[Chaffir]]
 - [[Chafir]]
 - [[Champala-lime spritz]]
@@ -208,6 +227,7 @@ tags:
 - [[Speed Demon]]
 - [[Spiced Jedi Mindbender]]
 - [[Spotchka]]
+- [[Spotchka - Legends|Spotchka/Legends]]
 - [[Squelt]]
 - [[Squig (beverage)]]
 - [[Star Racer]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Shadows of the Empire Planets Guide fiction"
+aliases:
+  - "Category:Shadows of the Empire Planets Guide fiction"
+source: "https://starwars.fandom.com/wiki/Category:Shadows_of_the_Empire_Planets_Guide_fiction"
+revision: 5192264
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars - Shadows of the Empire]]"
+  - "[[Category - Star Wars - The Roleplaying Game fiction]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shadows of the Empire Planets Guide fiction
+Short narratives and adventure outlines in the *[[Shadows of the Empire Planets Guide]]*
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

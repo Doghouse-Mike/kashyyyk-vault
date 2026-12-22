@@ -1,8 +1,8 @@
 ---
 title: "Battle of the Onderon highlands"
 source: "https://starwars.fandom.com/wiki/Battle_of_the_Onderon_highlands"
-revision: 15702834
-archived: 2026-12-02
+revision: 15889479
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 20 BBY]]"
   - "[[Category - Battles of the Onderonian Civil War]]"
@@ -42,3 +42,7 @@ A **battle** in the [[Onderon highlands]] was the last action of the [[Onderonia
 [^Soft-War-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Soft War]]"
 [^Tipping-Points-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Tipping Points]]"
 [^Date-note-3]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]* states that the [[Onderonian Civil War]] began the same [[Standard year|year]] the [[Clone Wars]] began, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[22 BBY]]. Therefore, the Onderonian Civil War began in 22 [['ABY-BBY' dating system|BBY]] as well. The Civil War's end, depicted in "[[Tipping Points]]," occurs in [[20 BBY]] according to *Star Wars: Timelines*.
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Batalla_de_las_tierras_altas_de_Onderon)

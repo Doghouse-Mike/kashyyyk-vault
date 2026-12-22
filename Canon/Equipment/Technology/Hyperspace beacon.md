@@ -4,9 +4,10 @@ aliases:
   - "Hyperwave beacon"
   - "Jump beacon"
 source: "https://starwars.fandom.com/wiki/Hyperspace_beacon"
-revision: 15040687
-archived: 2026-12-02
+revision: 15895971
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Hyperspace communications]]"
   - "[[Category - Navigational technology]]"
@@ -55,4 +56,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Baliza_hiperespacial)
 
 - Related categories:
-- Hyperspace beacons
+- [[Category - Hyperspace beacons|Hyperspace beacons]]

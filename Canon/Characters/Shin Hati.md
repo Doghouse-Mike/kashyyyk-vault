@@ -3,8 +3,8 @@ title: "Shin Hati"
 aliases:
   - "Hati"
 source: "https://starwars.fandom.com/wiki/Shin_Hati"
-revision: 15819006
-archived: 2026-12-03
+revision: 15888886
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dark Jedi]]"
@@ -365,11 +365,11 @@ Later, after the [[Battle of Peridea]], Hati approached a camp belonging to the 
 
 Hati was a skilled warrior.
 
-Shin Hati was a human female with blonde [[Hair|hair]], blue [[Eye|eyes]] accentuated by dark makeup, and light skin. Ambitious and loyal to her master, Baylan Skoll, she consistently sought his approval. Though Hati craved power, Skoll viewed it as fleeting. She was eager to find her purpose and saw potential in gaining power, though she pursued a different kind than the one Skoll sought.[^SW-Encyclopedia-11]
+Shin Hati was a human female with blonde [[Hair|hair]], light skin, and blue [[Eye|eyes]] accentuated by dark makeup. Ambitious and loyal to her master, she was eager to find her purpose and saw potential in gaining power, though she pursued a form of power different from the one Skoll sought.[^SW-Encyclopedia-11]
 
-Hati expressed discomfort with the idea of working with witches, a sentiment she shared with Skoll after encountering Morgan Elsbeth on Arcana[^Part-One-3] and the Great Mothers on Peridea. Hati regarded Sabine Wren's quest to find Ezra Bridger as a fool's errand. When Skoll agreed with Grand Admiral Thrawn to betray Wren, by tracking her with the intent to kill both her and Bridger, Hati was disappointed by her master's decision.[^Part-Six-4]
+Hati was uncomfortable working with witches, a sentiment she shared with Skoll after their encounters with Morgan Elsbeth on Arcana[^Part-One-3] and with the Great Mothers on Peridea. She considered Sabine Wren's search for Ezra Bridger futile. When Skoll agreed with Grand Admiral Thrawn to betray Wren by tracking her with the intention of kill both her and Bridger, Hati was disappointed by her master's decision.[^Part-Six-4]
 
-Hati saw herself as a Jedi, drawing parallels between herself and Bridger, whom Skoll described as a Bokken Jedi, a Jedi trained after the fall of the Order. However, Skoll clarified that he had trained her to be something more than a Jedi.[^Part-Six-4] After being abandoned by both Skoll and Thrawn,[^Part-Eight-5] Hati sought a new place among the bandits of Peridea.[^SW-Encyclopedia-11]
+Hati saw herself as a Jedi and drew parallels between herself and Bridger, whom Skoll described as a "Bokken Jedi", a Jedi trained after the fall of the Order. Skoll, however, clarified that he had trained her to be something more than a Jedi.[^Part-Six-4] After being abandoned by both Skoll and Thrawn,[^Part-Eight-5] Hati sought a new place among the bandits of Peridea.[^SW-Encyclopedia-11]
 
 ## Powers and abilities
 
@@ -378,11 +378,11 @@ Hati saw herself as a Jedi, drawing parallels between herself and Bridger, whom 
 > ―Baylan Skoll, to Shin Hati
 >
 
-Shin Hati was Force-sensitive and trained in the Jedi arts by her master, Baylan Skoll, though she was not a Jedi herself.[^Part-Six-4] She demonstrated proficiency in [[Telekinesis|telekinesis]], including the ability to push,[^Part-One-3] choke,[^Part-Four-9] and deflect using the Force.[^Part-Seven-10]
+Shin Hati was Force-sensitive and received training in the Jedi arts from Baylan Skoll, though she was not a Jedi herself.[^Part-Six-4] She demonstrated proficiency in [[Telekinesis|telekinesis]], including the ability to push,[^Part-One-3] choke,[^Part-Four-9] and deflect using the Force.[^Part-Seven-10]
 
-Hati devoted herself to mastering the Force and [[Lightsaber combat|lightsaber combat]], absorbing nearly all of Skoll's teachings.[^SW-Encyclopedia-11] Her skills earned her master's trust, leading him to entrust her with solo missions.[^Part-One-3]
+Hati dedicated herself to training in the Force and [[Lightsaber combat|lightsaber combat]], absorbing nearly all of Skoll's teachings.[^SW-Encyclopedia-11] Her abilities earned Skoll's confidence, and he assigned her missions to carry out on her own.[^Part-One-3]
 
-During the rescue of Morgan Elsbeth, Hati demonstrated her combat abilities by eliminating a [[New Republic Security Guard|New Republic security team]] and fighting her way to the command bridge of the *Vesper*, where she killed its crew.[^Part-One-3] Additionally, she was a skilled starfighter [[Pilot|pilot]].[^SW-Encyclopedia-11]
+During the rescue of Morgan Elsbeth, Hati eliminated a [[New Republic Security Guard|New Republic security team]] and fought her way to the command bridge of the *Vesper*, where she killed the ship's crew.[^Part-One-3] She was also a skilled starfighter [[Pilot|pilot]].[^SW-Encyclopedia-11]
 
 ## Equipment
 
@@ -395,11 +395,11 @@ During the rescue of Morgan Elsbeth, Hati demonstrated her combat abilities by e
 
 Hati on her howler.
 
-As the apprentice of Baylan Skoll, Shin Hati constructed an orange-red bladed lightsaber. The ancient droid [[Architect|architect]] Huyang described its [[Lightsaber hilt|hilt]] as elegant, noting that both its construction and design were executed in the manner he had taught [[Youngling|younglings]] to build lightsabers with the Jedi for [[Millennium|millennia]]. While stalking Sabine Wren on Lothal, Hati used a [[Unidentified probe droid model|probe droid]].[^Part-One-3]
+As Skoll's apprentice, Hati constructed a lightsaber with an orange-red blade. The ancient droid [[Architect|architect]] Huyang described the [[Lightsaber hilt|hilt]] as elegant, noting that its construction and design followed the methods he had taught [[Jedi Initiate|Jedi younglings]] for [[Millennium|millennia]]. While tracking Sabine Wren on Lothal, Hati used a [[Unidentified probe droid model|probe droid]].[^Part-One-3]
 
-As a mercenary, Hati wore a beige tunic, similar in construction to her master’s, complemented by [[Vambrace|vambraces]] and [[Pauldron|pauldrons]]. She also wore a brown [[Cloak|cloak]] with a hood, and her hair was styled with a [[Padawan braid|braid]] reminiscent of those worn by Jedi Padawans.[^Part-One-3] When approaching the bandits on Peridea with the intention of joining them, she wore a tattered brown cloak draped over her left shoulder, which covered the rest of her body.[^Part-Eight-5]
+As a mercenary, Hati wore a beige tunic similar in construction to that of her master, along with [[Vambrace|vambraces]] and [[Pauldron|pauldrons]]. She also wore a brown hooded [[Cloak|cloak]], and her hair was styled with a [[Padawan braid|braid]] reminiscent of those worn by Jedi Padawans.[^Part-One-3] When she approached the bandits of Peridea to join them, she wore a tattered brown cloak draped over her left shoulder.[^Part-Eight-5]
 
-During their time as mercenaries, Hati and Skoll traveled in a Jedi *Eta*-class shuttle.[^Part-One-3] While in the employ of the witch Morgan Elsbeth, Hati piloted a [[Shin Hati's Fiend fighter|modified]] [[RP82 Fiend fighter]], distinguished by its yellow and red paint scheme and additional structures on its wings.[^Part-Three-8] Later, while on Peridea, she rode a howler mount with light fur.[^Part-Six-4]
+While working as mercenaries, Hati and Skoll traveled aboard a Jedi *Eta*-class shuttle.[^Part-One-3] While in the employ of the witch Morgan Elsbeth, Hati piloted a [[Shin Hati's Fiend fighter|modified]] [[RP82 Fiend fighter]] distinguished by its yellow and red paint scheme and additional structures on its wings.[^Part-Three-8] Later, on Peridea, she rode a howler with light fur.[^Part-Six-4]
 
 ## Behind the scenes
 

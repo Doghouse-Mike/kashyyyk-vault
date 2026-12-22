@@ -1,11 +1,17 @@
 ---
 title: "Category:Tilnes locations"
+aliases:
+  - "Category:Tilnes locations"
+source: "https://starwars.fandom.com/wiki/Category:Tilnes_locations"
+revision: 14928336
+archived: 2026-12-22
+categories:
+  - "[[Category - Cularin system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tilnes locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -14,4 +20,4 @@ tags:
 - [[Kaernor's Smile]]
 - [[Metatheran Cartel Tilnes base]]
 - [[Thaereian military Tilnes base]]
-- [[Underground]]
+- [[The Underground]]

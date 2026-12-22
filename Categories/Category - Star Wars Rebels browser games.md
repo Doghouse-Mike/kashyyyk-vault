@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars Rebels browser games"
+aliases:
+  - "Category:Star Wars Rebels browser games"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Rebels_browser_games"
+revision: 15390383
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon web-based games]]"
+  - "[[Category - Star Wars Rebels]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Rebels browser games
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

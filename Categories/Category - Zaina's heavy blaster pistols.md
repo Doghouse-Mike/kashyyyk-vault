@@ -1,11 +1,19 @@
 ---
 title: "Category:Zaina's heavy blaster pistols"
+aliases:
+  - "Category:Zaina's heavy blaster pistols"
+source: "https://starwars.fandom.com/wiki/Category:Zaina's_heavy_blaster_pistols"
+revision: 15437472
+archived: 2026-12-22
+categories:
+  - "[[Category - Heavy blaster pistols]]"
+  - "[[Category - Hunters of the Outer Rim weapons]]"
+kind: "Weapons"
+weapon_class: "Blasters & ranged"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zaina's heavy blaster pistols
+This category is for [[Heavy blaster pistol|heavy blaster pistols]] owned by the [[Human|human]] [[Hunter (Grand Arena)|Hunter]] [[Zaina]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

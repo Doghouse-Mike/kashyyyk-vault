@@ -1,11 +1,18 @@
 ---
 title: "Category:Quanta sector locations"
+aliases:
+  - "Category:Quanta sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Quanta_sector_locations"
+revision: 14964026
+archived: 2026-12-22
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Quanta sector locations
+Locations in the [[Quanta sector - Legends|Quanta sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

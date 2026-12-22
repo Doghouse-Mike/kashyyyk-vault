@@ -4,8 +4,8 @@ aliases:
   - "Gen'dai"
   - "GenDai"
 source: "https://starwars.fandom.com/wiki/Gen'Dai"
-revision: 15812735
-archived: 2026-12-02
+revision: 15896074
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sentient species]]"
@@ -81,7 +81,9 @@ Gen'Dai came from a peaceful [[Gen'Dai homeworld|homeworld]], which was ravaged 
 > ―Rayvis
 >
 
-Despite their imposing nature, the Gen'Dai were noble and honorable people, serving until their oath could be considered fulfilled. In battle, their nobility came through when defeated, begging their opponent to grant them a warrior's [[Death|death]]. If the victorious opponent refused to grant a warrior's death, the defeated Gen'Dai might develop deep contempt for him, and even for those of his own kind, due to the great dishonor. This contempt could last for centuries. Alternatively, in such a situation could a Gen'Dai also choose to swear an oath of loyalty to the person who defeated him, if he felt enough respect for that person, just like [[Rayvis]] did it when he was defeated by [[Dagan Gera]] in an honorable fight. Such an oath was considered extremely binding for the Gen'Dai, as Rayvis made it clear to [[Cal Kestis]] that even a separation of 200 years from his master would in no way lessen his loyalty to Dagan. Although a Gen'Dai remained loyal to a chosen master, they were not required to serve their master for life, as Rayvis told Dagan that he would consider his oath to him as fulfilled once Dagan, with his help, would managed to successfully return to [[Tanalorr]]. The Gen'Dai did not often ally with other species.[^Survivor-1]
+Despite their imposing nature, the Gen'Dai were noble and honorable people, serving until their oath could be considered fulfilled. In battle, their nobility came through when defeated, begging their opponent to grant them a warrior's [[Death|death]]. If the victorious opponent refused to grant a warrior's death, the defeated Gen'Dai might develop deep contempt for him, and even for those of his own kind, due to the great dishonor. This contempt could last for centuries. Alternatively, in such a situation a Gen'Dai also could choose to swear an oath of loyalty to the person who defeated them if they felt enough respect for that person, just as the Gen'Dai [[Rayvis]] did when he was defeated by the [[Jedi Knight]] [[Dagan Gera]] in what he regarded as an honorable fight.[^Survivor-1]
+
+Such an oath was considered extremely binding for the Gen'Dai: even a separation of two hundred years from his master no way lessened Rayvis's loyalty to Dagan. Although a Gen'Dai remained loyal to a chosen master, they were not required to serve their master for life, as Rayvis told Dagan that he would consider his oath to him as fulfilled once Dagan, with his help, would managed to successfully return to the planet [[Tanalorr]]. Otherwise, the Gen'Dai did not often ally with other species.[^Survivor-1]
 
 ## Gen'Dai in the galaxy
 
@@ -110,11 +112,11 @@ During the [[Clone Wars]], the bounty hunter [[Durge]] worked with the [[Confede
 
 Concept art of Gen'Dai for *Jedi: Survivor*.
 
-The Gen'Dai first appeared in the [[Doctor Aphra (2020) 10|tenth issue]] of the [[2020]] [[Star Wars comic books|comic book]] series [[Star Wars - Doctor Aphra (2020)|*Doctor Aphra*]],[^Aphra-10-6] written by [[Alyssa Wong]], illustrated by [[Ray-Anthony Height]], and published by [[Marvel Comics]] on [[May 26]], [[2021]].[^Aphra-10-Release-9] However, the Gen'Dai were first confirmed to exist as a species in the current *[[Star Wars]]* [[Canon|canon]] through an article published by [IGN](https://en.wikipedia.org/wiki/IGN) on [[February 15]], [[2023]], entitled "*Star Wars Jedi: Survivor* - Meet the Gen'Dai | IGN First."[^IGN-Exclusive-2]
+The Gen'Dai, albeit unidentified, appeared in the [[Doctor Aphra (2020) 10|tenth issue]] of the [[2020]] [[Star Wars comic books|comic book]] series [[Star Wars - Doctor Aphra (2020)|*Doctor Aphra*]],[^Aphra-10-6] written by [[Alyssa Wong]], illustrated by [[Ray-Anthony Height]], and published by [[Marvel Comics]] on [[May 26]], [[2021]].[^Aphra-10-Release-9] However, the Gen'Dai were first confirmed to exist as a species in the current *[[Star Wars]]* [[Canon|canon]] through an article published by [IGN](https://en.wikipedia.org/wiki/IGN) on [[February 15]], [[2023]], entitled "*Star Wars Jedi: Survivor* - Meet the Gen'Dai | IGN First."[^IGN-Exclusive-2]
 
-The IGN article incorrectly spells the species' name as "Gen'dai," with lowercase "d."[^IGN-Exclusive-2] Other official published material, including the [[StarWars.com]] article "SWCE 2023: Respawn's Stig Asmussen Breaks Down New *Star Wars Jedi: Survivor* Final Gameplay Trailer – Exclusive"[^Stig-10] and the [[Bounty Hunters 35|thirty-fifth issue]] of the [[2020]] comic book series [[Star Wars - Bounty Hunters|*Bounty Hunters*]],[^BH-35-8] written by [[Ethan Sacks]] and published by Marvel Comics on [[June 21]], [[2023]],[^BH-35-Release-11] had since corrected the spelling mistake.[^BH-35-8]
+The IGN article incorrectly spells the species' name as "Gen'dai."[^IGN-Exclusive-2] However, other official materials, including the [[StarWars.com]] article "SWCE 2023: Respawn's Stig Asmussen Breaks Down New *Star Wars Jedi: Survivor* Final Gameplay Trailer – Exclusive"[^Stig-10] and the [[Bounty Hunters 35|thirty-fifth issue]] of the [[2020]] comic book series [[Star Wars - Bounty Hunters|*Bounty Hunters*]],[^BH-35-8] written by [[Ethan Sacks]] and published by Marvel Comics on [[June 21]], [[2023]],[^BH-35-Release-11] had since corrected the spelling mistake.[^BH-35-8]
 
-In the *Star Wars* [[Star Wars Legends|Legends]] continuity, the [[Gen'Dai - Legends|Gen'Dai]] species first appeared in the [[Republic 51|fifty-first issue]] of the [[1998]] comic book series [[Star Wars - Republic|*Republic*]],[^Republic-51-12] which was written by [[W. Haden Blackman|Haden Blackman]], illustrated by [[Tomás Giorello]], and published by [[Dark Horse Comics]] on [[March 19]], [[2003]].[^Republic-51-Release-13] More well-known, the species was featured in the [[Chapter 4 (Star Wars - Clone Wars)|fourth]],[^CW-4-14] [[Chapter 8 (Star Wars - Clone Wars)|eighth]],[^CW-8-15] and [[Chapter 9 (Star Wars - Clone Wars)|ninth]] chapter of [[Genndy Tartakovsky]]'s 2003 animated micro-series *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]*.[^CW-9-16]
+In the *Star Wars* [[Star Wars Legends|Legends]] continuity, the [[Gen'Dai - Legends|Gen'Dai]] species first appeared in the [[Republic 51|fifty-first issue]] of the [[1998]] comic book series [[Star Wars - Republic|*Republic*]],[^Republic-51-12] which was written by [[W. Haden Blackman|Haden Blackman]], illustrated by [[Tomás Giorello]], and published by [[Dark Horse Comics]] on [[March 19]], [[2003]].[^Republic-51-Release-13] The species was also featured in the [[Chapter 4 (Star Wars - Clone Wars)|fourth]],[^CW-4-14] [[Chapter 8 (Star Wars - Clone Wars)|eighth]],[^CW-8-15] and [[Chapter 9 (Star Wars - Clone Wars)|ninth]] chapter of [[Genndy Tartakovsky]]'s 2003 animated micro-series *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]*.[^CW-9-16]
 
 ## Appearances
 
@@ -178,4 +180,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Gen%27Dai)
 
 - Related categories:
-- Gen'Dai
+- [[Category - Gen'Dai|Gen'Dai]]

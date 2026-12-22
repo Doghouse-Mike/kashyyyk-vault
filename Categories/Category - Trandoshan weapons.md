@@ -1,11 +1,23 @@
 ---
 title: "Category:Trandoshan weapons"
+aliases:
+  - "Category:Trandoshan weapons"
+source: "https://starwars.fandom.com/wiki/Category:Trandoshan_weapons"
+revision: 13384562
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture-specific weapons]]"
+  - "[[Category - Trandoshan culture]]"
+kind: "Weapons"
+weapon_class: "Other"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for weapons used by the [[Trandoshan - Legends|Trandoshans]].
 
-# Trandoshan weapons
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%A0%E1%83%90%E1%83%9C%E1%83%93%E1%83%9D%E1%83%A8%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

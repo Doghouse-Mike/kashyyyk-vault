@@ -1,11 +1,21 @@
 ---
 title: "Category:D'vouran locations"
+aliases:
+  - "Category:D'vouran locations"
+source: "https://starwars.fandom.com/wiki/Category:D'vouran_locations"
+revision: 14927737
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[D'vouran]].
 
-# D'vouran locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_D%27vorah)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,25 @@
 ---
 title: "Category:Bridges"
+aliases:
+  - "Category:Bridges"
+source: "https://starwars.fandom.com/wiki/Category:Bridges"
+revision: 13181514
+archived: 2026-12-21
+categories:
+  - "[[Category - Structures]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for bridges.
 
-# Bridges
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (47)
+## Pages in this category (49)
 
 - [[Abrion Bridge]]
 - [[Alsakan Crossing]]
@@ -24,6 +34,7 @@ tags:
 - [[Bridge of Unity]]
 - [[Burning Plains Bridge]]
 - [[Caretaker's Bridge]]
+- [[Category - Bridge cities|Category:Bridge cities]]
 - [[Central Volcano Bridge]]
 - [[Crescent Canyon Bridge]]
 - [[Crescent Crossing]]
@@ -40,6 +51,7 @@ tags:
 - [[Lunar ice bridge]]
 - [[Main Boulevard Bridge]]
 - [[Mobile bridge]]
+- [[Office Complex Skybridge]]
 - [[Offworlders' Bridge]]
 - [[Pergola's Bridge]]
 - [[Pergola's Bridge - Legends|Pergola's Bridge/Legends]]

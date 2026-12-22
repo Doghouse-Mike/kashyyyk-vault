@@ -1,11 +1,16 @@
 ---
 title: "Category:Podracer models"
+aliases:
+  - "Category:Podracer models"
+source: "https://starwars.fandom.com/wiki/Category:Podracer_models"
+revision: 14117103
+archived: 2026-12-22
+categories:
+  - "[[Category - Repulsorcraft models]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Podracer models
+Specific models of [[Podracer|podracer]]. For individual podracers owned by individuals, see [[Category - Personal podracers|Category:Personal podracers]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

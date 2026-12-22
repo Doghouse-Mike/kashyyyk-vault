@@ -1,15 +1,22 @@
 ---
 title: "Category:Braxant sector locations"
+aliases:
+  - "Category:Braxant sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Braxant_sector_locations"
+revision: 14865975
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Braxant sector locations
+Locations in the [[Braxant sector - Legends|Braxant sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (19)
+## Pages in this category (20)
 
 - [[Anorelga system]]
 - [[Anorelga system - Legends|Anorelga system/Legends]]
@@ -19,6 +26,7 @@ tags:
 - [[Bnar system]]
 - [[Bnar system - Legends|Bnar system/Legends]]
 - [[Bnar VII]]
+- [[Category - Bastion system locations|Category:Bastion system locations]]
 - [[Kindlabethia]]
 - [[Kindlabethia system]]
 - [[Kindlabethia system - Legends|Kindlabethia system/Legends]]

@@ -1,11 +1,19 @@
 ---
 title: "Category:Plants of Bakura"
+aliases:
+  - "Category:Plants of Bakura"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Bakura"
+revision: 14973430
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Bakura]]"
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of Wild Space]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Bakura
+This category is for [[Plant|plants]] of [[Bakura]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

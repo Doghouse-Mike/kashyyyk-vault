@@ -1,11 +1,22 @@
 ---
 title: "Category:GE3-series protocol droids"
+aliases:
+  - "Category:GE3-series protocol droids"
+source: "https://starwars.fandom.com/wiki/Category:GE3-series_protocol_droids"
+revision: 14127007
+archived: 2026-12-21
+categories:
+  - "[[Category - Czerka Arms products]]"
+  - "[[Category - Droids by model]]"
+  - "[[Category - Protocol droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# GE3-series protocol droids
+- [Deutsch](https://www.jedipedia.net/wiki/Category:GE3-Serie_Protokolldroiden)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:GE3-serisi_protokol_droidleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

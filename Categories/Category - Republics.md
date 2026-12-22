@@ -1,11 +1,17 @@
 ---
 title: "Category:Republics"
+aliases:
+  - "Category:Republics"
+source: "https://starwars.fandom.com/wiki/Category:Republics"
+revision: 15823611
+archived: 2026-12-22
+categories:
+  - "[[Category - Governments by form of government]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Republics
+This category is for [[Politics#Republic|republics]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

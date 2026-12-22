@@ -1,11 +1,18 @@
 ---
 title: "Category:Star Wars Galaxies strategy guides"
+aliases:
+  - "Category:Star Wars Galaxies strategy guides"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Galaxies_strategy_guides"
+revision: 12946867
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Galaxies]]"
+  - "[[Category - Strategy guides]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Galaxies strategy guides
+This category is for strategy guides of the various editions of [[Star Wars Galaxies|*Star Wars Galaxies*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

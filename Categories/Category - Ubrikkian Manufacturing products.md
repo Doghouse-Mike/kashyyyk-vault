@@ -1,11 +1,16 @@
 ---
 title: "Category:Ubrikkian Manufacturing products"
+aliases:
+  - "Category:Ubrikkian Manufacturing products"
+source: "https://starwars.fandom.com/wiki/Category:Ubrikkian_Manufacturing_products"
+revision: 15522939
+archived: 2026-12-22
+categories:
+  - "[[Category - Ubrikkian Industries products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ubrikkian Manufacturing products
+This category is for products from Ubrikkian Manufacturing.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

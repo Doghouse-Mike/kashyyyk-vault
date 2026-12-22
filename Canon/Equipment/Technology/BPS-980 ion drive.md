@@ -1,8 +1,8 @@
 ---
 title: "BPS-980 ion drive"
 source: "https://starwars.fandom.com/wiki/BPS-980_ion_drive"
-revision: 15031785
-archived: 2026-12-02
+revision: 15895900
+archived: 2026-12-21
 categories:
   - "[[Category - Byblos Drive Yards products]]"
   - "[[Category - Canon articles]]"
@@ -26,7 +26,7 @@ tags:
 > | **Usage and history** | |
 > | Purpose | [[Engine]][^NoDisintegrations-1] |
 
-The **BPS-980 ion drive** was a powerful model of [[Ion engine|ion engine]] manufactured by [[Byblos Drive Yards]] for its [[G-1A starfighter]].[^NoDisintegrations-1]
+The **BPS-980 ion drive** was a powerful model of [[Ion engine|ion engine]] manufactured by [[Byblos Drive Yards]] for its [[G-1A heavy starfighter]].[^NoDisintegrations-1]
 
 ## Behind the scenes
 

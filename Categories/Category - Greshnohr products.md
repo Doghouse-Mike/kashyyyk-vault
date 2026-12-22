@@ -1,11 +1,16 @@
 ---
 title: "Category:Greshnohr products"
+aliases:
+  - "Category:Greshnohr products"
+source: "https://starwars.fandom.com/wiki/Category:Greshnohr_products"
+revision: 7674635
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Greshnohr products
+For all products manufactured by [[Greshnohr]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

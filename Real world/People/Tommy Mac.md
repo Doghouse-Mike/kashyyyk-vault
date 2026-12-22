@@ -4,8 +4,8 @@ aliases:
   - "DJ Maul"
   - "DJ Maul: Got Feet?"
 source: "https://starwars.fandom.com/wiki/Tommy_Mac"
-revision: 15874901
-archived: 2026-12-03
+revision: 15899223
+archived: 2026-12-21
 categories:
   - "[[Category - What's The Story_ authors]]"
 kind: "People"
@@ -34,10 +34,10 @@ He goes by the alias of *DJ Maul: Got Feet?* and has a long running Virtual Toy 
 
 ## Notes and references
 
-[^Blog-1]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [C4 Recap: The Bloggers Meet & Greet Party!](https://web.archive.org/web/20080704203700/https://blogs.starwars.com/DJMaul/127) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DJMaul/127) is defunct)
+[^Blog-1]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [C4 Recap: The Bloggers Meet & Greet Party!](https://web.archive.org/web/20080704203700/https://blogs.starwars.com/djmaul/127) — **Tommy Mac**'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/djmaul/127) is defunct)
 
 ## External links
 
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   's [official blog](https://web.archive.org/web/20051122144012/https://blogs.starwars.com/DJMaul) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DJMaul) is defunct)
+   **Tommy Mac**'s [official blog](https://web.archive.org/web/20051122144012/https://blogs.starwars.com/djmaul) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/djmaul) is defunct)

@@ -1,15 +1,22 @@
 ---
 title: "Category:Nebulae in the Slice"
+aliases:
+  - "Category:Nebulae in the Slice"
+source: "https://starwars.fandom.com/wiki/Category:Nebulae_in_the_Slice"
+revision: 15106719
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Slice]]"
+  - "[[Category - Nebulae by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nebulae in the Slice
+This category is for [[Nebula|nebulae]] located in [[The Slice|the Slice]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (39)
+## Pages in this category (42)
 
 - [[Aklasian Nebula]]
 - [[Archeon Nebula]]
@@ -18,6 +25,9 @@ tags:
 - [[Black Widow Nebula]]
 - [[Black Widow Nebula - Legends|Black Widow Nebula/Legends]]
 - [[Carida system - Legends|Carida system/Legends]]
+- [[Category - Nebulae in Hutt Space|Category:Nebulae in Hutt Space]]
+- [[Category - Nebulae in the Arrowhead|Category:Nebulae in the Arrowhead]]
+- [[Cron Drift - Legends|Cron Drift/Legends]]
 - [[D'Anjon Nebula]]
 - [[D'Anjon Nebula - Legends|D'Anjon Nebula/Legends]]
 - [[Dark Nebula]]

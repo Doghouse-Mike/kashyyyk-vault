@@ -1,8 +1,8 @@
 ---
 title: "Phaseera's capital city"
 source: "https://starwars.fandom.com/wiki/Phaseera's_capital_city"
-revision: 15884275
-archived: 2026-12-02
+revision: 15886201
+archived: 2026-12-21
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Lantillian sector locations]]"
@@ -21,7 +21,7 @@ tags:
 > | Location | [[Phaseera]][^PoD-1] |
 > | Points of interest | [[Galactic Republic - Legends\|Galactic Republic]] base camp[^PoD-1] |
 
-**Phaseera's capital city** was the [[Capital - Legends|capital]] [[City - Legends|city]] of [[Phaseera]] in [[1002 BBY]].[^PoD-1]
+A **city** served as the [[Capital - Legends|capital]] of [[Phaseera]] in [[1002 BBY]].[^PoD-1]
 
 ## Behind the scenes
 

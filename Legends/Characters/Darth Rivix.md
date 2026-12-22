@@ -3,8 +3,8 @@ title: "Darth Rivix"
 aliases:
   - "Rivix"
 source: "https://starwars.fandom.com/wiki/Darth_Rivix"
-revision: 15798673
-archived: 2026-12-02
+revision: 15897770
+archived: 2026-12-21
 categories:
   - "[[Category - Darths of the reconstituted Sith Empire]]"
   - "[[Category - Humanoids]]"
@@ -93,6 +93,7 @@ The player has the option to flirt with him regardless of their gender. Dependin
 - [[Cartel Market|*Star Wars: The Old Republic* Cartel Market]] (Mentioned only)
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* (First appearance)
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 

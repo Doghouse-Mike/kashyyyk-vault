@@ -1,11 +1,21 @@
 ---
 title: "Category:Scepters"
+aliases:
+  - "Category:Scepters"
+source: "https://starwars.fandom.com/wiki/Category:Scepters"
+revision: 13411950
+archived: 2026-12-22
+categories:
+  - "[[Category - Archaeological artifacts by type]]"
+  - "[[Category - Staffs]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **scepters**.
 
-# Scepters
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%99%E1%83%98%E1%83%9E%E1%83%A2%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Battle of Trevini"
   - "Theft of the Death Star plans"
 source: "https://starwars.fandom.com/wiki/Battle_of_Scarif"
-revision: 15809399
-archived: 2026-12-02
+revision: 15900019
+archived: 2026-12-21
 categories:
   - "[[Category - Artificial disasters]]"
   - "[[Category - Battles in 1 BBY]]"
@@ -34,7 +34,7 @@ tags:
 > ―Sergeant Jyn Erso
 >
 
-The **Battle of Scarif** was the first major battle of the [[Galactic Civil War]] which was fought in [[1 BBY]] between the [[Alliance to Restore the Republic]] and the [[Galactic Empire]]. The battle was preceded by years of [[Early rebellion against the Galactic Empire|attacks]] by the rebel cells against the Empire and began the five-year period in which the Alliance successfully fought to replace the Empire with the [[New Republic]].
+The **Battle of Scarif**, also known as the **Showdown on Scarif**, was the first major battle of the [[Galactic Civil War]] which was fought in [[1 BBY]] between the [[Alliance to Restore the Republic]] and the [[Galactic Empire]]. The battle was preceded by years of [[Early rebellion against the Galactic Empire|attacks]] by the rebel cells against the Empire and began the five-year period in which the Alliance successfully fought to replace the Empire with the [[New Republic]].
 
 Prior to the battle, [[Rebel Alliance Intelligence Service]] intercepted information suggesting that renowned [[Scientist|scientist]] [[Galen Walton Erso|Galen Erso]] was building an Imperial [[Superweapon|superweapon]] capable of destroying entire [[Planet|planets]]. [[Alliance High Command|Alliance leadership]] sent Galen Erso's daughter, [[Jyn Erso]], and [[Captain]] [[Cassian Jeron Andor|Cassian Andor]] to [[Operation Fracture|learn]] more about her father's involvement, and their subsequent efforts saw the Alliance discover the existence of the [[DS-1 Orbital Battle Station|Death Star]], as well as a fatal flaw in the design placed there by Galen Erso.
 
@@ -223,59 +223,105 @@ The Galactic Empire made sure that individuals in the common public, such as the
 
 ## Participants
 
-**Rebel Capital Ships**
+### Rebels
 
-| Name | Class | Status | Notes |
+**Starships**
+
+| Craft | Class | Crew | Status |
 | --- | --- | --- | --- |
-| *[[Profundity]]* | [[MC75 Star Cruiser]] | destroyed | command ship |
-| *[[Consonance]]* | [[Sphyrna-class Hammerhead corvette\|*Sphyrna*-class Hammerhead corvette]] |
-| *[[Lightmaker]]* | [[Sphyrna-class Hammerhead corvette\|*Sphyrna*-class Hammerhead corvette]] | Destroyed |
+| *[[Profundity]]*[^Rogue-One-1] | [[MC75 Star Cruiser]][^Rogue-One-1] | [[Admiral\|Adm.]] [[Raddus]]†[^Rogue-One-1][^TRAE-20] | Destroyed, with survivors[^Rogue-One-1] |
+| [[Lieutenant\|Lt.]] [[Shollan]]†[^Rogue-One-1][^TRAE-20] |
+| [[Aide]] [[Caitken]]†[^Rogue-One-1][^TRAE-20] |
+| *[[Consonance]]*[^Rogue-One-1] | [[Sphyrna-class Hammerhead corvette\|*Sphyrna*-class Hammerhead corvette]][^Rogue-One-1] |  |  |
+| *[[Lightmaker]]*[^Rogue-One-1] | [[Sphyrna-class Hammerhead corvette\|*Sphyrna*-class Hammerhead corvette]][^Rogue-One-1] | [[Captain\|Cpt.]] [[Kado Oquoné]][^Rogue-One-1] | Destroyed[^Rogue-One-1] |
+| *[[Tantive IV]]*[^Rogue-One-1] | [[CR90 corvette]][^Rogue-One-1] | [[Princess]] [[Leia Skywalker Organa Solo\|Leia Organa]][^Rogue-One-1] | Survived[^Rogue-One-1] |
+| Cpt. [[Raymus Antilles]][^Rogue-One-1] |
+| [[Toshma Jefkin]][^Rogue-One-1] |
+| *[[Ghost]]*[^Rogue-One-1] | [[VCX-100 light freighter]][^Rogue-One-1] | [[General\|Gen.]] [[Hera Syndulla]][^Helmet-Collection-79-6] | Survived[^Ahsoka-Part-1-21] |
 
-**Rebel Pilots**
+**Starfighters**
 
-| Name | Call Sign | Craft | Status | Notes |
-| --- | --- | --- | --- | --- |
-| [[General\|Gen.]] [[Antoc Merrick]] | Blue Leader | [[T-65 X-wing starfighter]] | KIA |  |
-| [[Torius Chord]] | Blue Two | [[T-65 X-wing starfighter]] |  |  |
-| [[Jaldine Gerams]] | Blue Three | [[T-65 X-wing starfighter]] |  |  |
-| [[Barion Raner]] | Blue Four | [[T-65 X-wing starfighter]] |  |  |
-| [[Farns Monsbee]] | Blue Five | [[T-65 X-wing starfighter]] |  |  |
-| [[Vangos Grek]] | Blue Six | [[T-65 X-wing starfighter]] | KIA (collided with shield gate) |  |
-| [[Robich Duggsin]] | Blue Seven |  |  |
-| [[Heff Tobber]] | Blue Eight | [[T-65 X-wing starfighter]] |  |  |
-| [[Calum Gram]] | Blue Nine |  |  |
-| [[Warrant Officer\|WO]] [[Laren Joma]] & [[Lieutenant\|Lt.]] [[Taslet Colb]] | Blue Eleven | [[UT-60D U-wing starfighter - support craft\|UT-60D U-wing starfighter/support craft]] | KIA/KIA |  |
-| [[Paril Ritta]] | Blue Twelve | [[BTL-B Y-wing starfighter - bomber\|BTL-B Y-wing starfighter/bomber]] |  |  |
-| [[Garven Dreis]] | Red Leader | [[T-65 X-wing starfighter]] | Survived - flew at [[Battle of Yavin\|Yavin]] as Red Leader |  |
-| [[Torius Chord]] | Red Two | [[T-65 X-wing starfighter]] |  |  |
-| [[Jaldine Gerams]] | Red Three | [[T-65 X-wing starfighter]] |  |  |
-| [[Barion Raner]] | Red Four | [[T-65 X-wing starfighter]] |  |  |
-| [[Pedrin Gaul]] | Red Five | [[T-65 X-wing starfighter]] | KIA |  |
-| [[Jek Tono Porkins]] | Red Six | [[T-65 X-wing starfighter]] | Survived - flew at [[Battle of Yavin\|Yavin]] as Red Six |  |
-| [[Cadet\|Cdt.]] [[Harb Binli]] | Red Seven | [[T-65 X-wing starfighter]] | Survived - flew at [[Battle of Yavin\|Yavin]] as Red Seven |  |
-| [[Zal Dinnes]] | Red Eight | [[T-65 X-wing starfighter]] | Survived - flew at [[Battle of Yavin\|Yavin]] as Red Eight |  |
-| [[Nozzo Naytaan]] | Red Nine |  | Survived - flew at [[Battle of Yavin\|Yavin]] as Red Nine |  |
-| [[Major\|Maj.]] [[Ralo Surrel]] | Red Eleven | [[T-65 X-wing starfighter]] | Survived - flew at [[Battle of Yavin\|Yavin]] as Red Eleven |  |
-|  | Red Twelve | [[T-65 X-wing starfighter]] | KIA |  |
-|  | Green Leader |  |  |  |
-| [[Torge Gommer]] | Green Two | [[T-65 X-wing starfighter]] | Survived |  |
-| [[Riss Clyos]] | Green Three | [[T-65 X-wing starfighter]] |  |  |
-| [[Attico Wred]] | Green Four | [[T-65 X-wing starfighter]] |  |  |
-| [[Chaff Korus]] | Green Six | [[T-65 X-wing starfighter]] |  |  |
-| [[Namen Takamen]] | Green Seven |  |  |
-| [[Broan Danurs]] | Green Ten | [[T-65 X-wing starfighter]] |  |
-| [[Wion Dillems]] | Green Twelve | [[T-65 X-wing starfighter]] |  |  |
-| [[Jon Vander\|Jon "Dutch" Vander]] | Gold Leader | [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]] | Survived - flew at [[Battle of Yavin\|Yavin]] as Gold Leader |  |
-| [[Evaan Verlaine]] | Gold Three | [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]] |  |  |
-| [[Brace Marko]] | Gold Six | [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]] |  |  |
-| [[Datchi Creel]] | Gold Eight | [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]] |  |  |
-| [[Wona Goban]] | Gold Nine | [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]] |  |  |
+| Crew | Call Sign | Craft | Status |
+| --- | --- | --- | --- |
+| [[General\|Gen.]] [[Antoc Merrick]][^Rogue-One-1] | [[Blue Leader]][^Rogue-One-1] | [[T-65 X-wing starfighter]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[R2-SHW]][^Rogue-One-1] |
+| [[Torius Chord]][^Visual-Guide-7] | [[Blue Two]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] |  |
+| [[Jaldine Gerams]][^Visual-Guide-7] | [[Blue Three]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] |  |
+| [[Barion Raner]][^Rogue-One-1] | [[Blue Four]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] |  |
+| [[Farns Monsbee]][^Visual-Guide-7] | [[Blue Five]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] |  |
+| [[Vangos Grek]][^Rogue-One-1] | [[Blue Six]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[Robich Duggsin]][^Visual-Guide-7] | [[Blue Seven]][^Visual-Guide-7] |  |  |
+| [[Heff Tobber]][^Visual-Guide-7] | [[Blue Eight]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] |  |
+| [[Calum Gram]][^Visual-Guide-7] | [[Blue Nine]][^Visual-Guide-7] |  |  |
+| [[Warrant Officer]] [[Laren Joma]][^Rogue-One-1] | [[Blue Eleven]][^Visual-Guide-7] | [[UT-60D U-wing starfighter - support craft\|UT-60D U-wing starfighter/support craft]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[Lieutenant\|Lt.]] [[Taslet Colb]][^Rogue-One-1] |
+| [[Corporal\|Corp.]] [[Bistan]][^Rogue-One-1] |
+| [[Paril Ritta]][^Visual-Guide-7] | [[Blue Twelve]][^Visual-Guide-7] | [[BTL-B Y-wing starfighter - bomber\|BTL-B Y-wing starfighter/bomber]][^Rogue-One-1] |  |
+| [[Garven Dreis]][^Rogue-One-1] | [[Red Leader]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] | Survived[^Episode-IV-2] |
+| [[Pedrin Gaul]][^Rogue-One-1] | [[Red Five]][^Rogue-One-1] | [[T-65 X-wing starfighter]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[Jek Tono Porkins]][^Visual-Guide-7] | [[Red Six]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] | Survived[^Episode-IV-2] |
+| [[Cadet\|Cdt.]] [[Harb Binli]][^Visual-Guide-7] | [[Red Seven]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] | Survived[^Duty-Roster-22] |
+| [[Zal Dinnes]][^Visual-Guide-7] | [[Red Eight]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] | Survived[^Duty-Roster-22] |
+| [[Nozzo Naytaan]][^Visual-Guide-7] | [[Red Nine]][^Visual-Guide-7] |  | Survived[^Duty-Roster-22] |
+| [[Major\|Maj.]] [[Ralo Surrel]][^Visual-Guide-7] | [[Red Eleven]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] | Survived[^Duty-Roster-22] |
+|  | [[Red Twelve]][^Rogue-One-1] | [[T-65 X-wing starfighter]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+|  | [[Green Leader]][^Rogue-One-1] |  |  |  |
+| [[Torge Gommer]][^Visual-Guide-7] | [[Green Two]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] | Survived[^Rogue-One-1] |
+| [[Riss Clyos]][^Visual-Guide-7] | [[Green Three]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] |  |
+| [[Attico Wred]][^Visual-Guide-7] | [[Green Four]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] |  |
+| [[Chaff Korus]][^Visual-Guide-7] | [[Green Six]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] |  |
+| [[Namen Takamen]][^Visual-Guide-7] | [[Green Seven]][^Visual-Guide-7] |  |  |
+| [[Broan Danurs]][^Visual-Guide-7] | [[Green Ten]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] |  |
+| [[Wion Dillems]][^Visual-Guide-7] | [[Green Twelve]][^Visual-Guide-7] | [[T-65 X-wing starfighter]][^Rogue-One-1] |  |
+| [[Jon Vander\|Jon "Dutch" Vander]][^Rogue-One-1] | [[Gold Leader]][^Rogue-One-1] | [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]][^Rogue-One-1] | Survived[^Episode-IV-2] |
+| [[Evaan Verlaine]][^Visual-Guide-7] | [[Gold Three]][^Visual-Guide-7] | [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]][^Rogue-One-1] |  |
+| [[Brace Marko]][^Visual-Guide-7] | [[Gold Six]][^Visual-Guide-7] | [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]][^Rogue-One-1] |  |
+| [[Datchi Creel]][^Visual-Guide-7] | [[Gold Eight]][^Visual-Guide-7] | [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]][^Rogue-One-1] |  |  | [[Wona Goban]][^Visual-Guide-7] | [[Gold Nine]][^Visual-Guide-7] | [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]][^Rogue-One-1] |  |
 
-**Rebel Associates**
+**Rogue One**
 
-| Name | Call Sign | Craft | Status | Notes |
-| --- | --- | --- | --- | --- |
-| *[[Ghost]]* |  | [[VCX-100 light freighter]] | Survived |  |
+| Name | Status |
+| --- | --- |
+| [[Sergeant\|Srgt.]] [[Jyn Erso]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[Captain\|Cpt.]] [[Cassian Jeron Andor]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| Srgt. [[Ruescott Melshi]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[Corporal\|Cpl.]] [[Stordan Tonc]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| Cpl. [[Jav Mefran]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| Cpl. [[Paodok'Draba'Takat Sap'De'Rekti Nik'Linke'Ti' Ki'Vef'Nik'NeSevef'Li'Kek]] "Pao"[^Rogue-One-1] | KIA[^Rogue-One-1] |
+| Cpl. [[Serchill Rostok]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| Cpl. [[Eskro Casrich]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[Lieutenant\|Lt.]] [[Taidu Sefla]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[Private\|Pvt.]] [[Yosh Calfor]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| Pvt. [[Arro Basteren]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| Pvt. [[Farsin Kappehl]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[Bodhi Rook]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[Chirrut Îmwe]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[Baze Malbus]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[K-2SO]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+
+### Imperials
+
+**Starships**
+**Starships**
+
+| Craft | Class | Crew | Status |
+| --- | --- | --- | --- |
+| *[[Intimidator]]*[^Rogue-One-1] | [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]][^Rogue-One-1] | [[Admiral\|Adm.]] [[Gorin]][^Rogue-One-1] | Destroyed[^Rogue-One-1] |
+| [[Lieutenant\|Lt.]] [[Casido]][^Rogue-One-1] |
+| *[[Persecutor]]*[^Rogue-One-1] | [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]][^Rogue-One-1] |  | Destroyed[^Rogue-One-1] |
+
+**Ground Forces**
+
+| Name | Status |
+| --- | --- |
+| [[Director]] [[Orson Callan Krennic]][^Rogue-One-1] | KIA[^Rogue-One-1] |
+| [[General\|Gen.]] [[Sotorus Ramda]][^Rogue-One-1] | KIA[^USWNE-23] |
+| [[Lieutenant\|Lt.]] [[Mytus Adema]][^Rogue-One-1] |  |
+| Lt. [[Milton Putna]][^Rogue-One-1] |  |
+| [[Inspector General\|Inspector Gen.]] [[Bozeden Jeems]][^Rogue-One-1] |  |
+| [[Junior Lieutenant\|Junior Lt.]] [[Tobix Chasser]][^Rogue-One-1] |  |
+| Lt. [[Niles Gavla]][^Rogue-One-1] | KIA[^USWNE-23] |
+| Lt. [[Criden Valdas]][^Rogue-One-1] | KIA[^USWNE-23] |
 
 ## Behind the scenes
 
@@ -293,17 +339,15 @@ The Galactic Empire made sure that individuals in the common public, such as the
 
 The first mention of the Battle of Scarif in the original *Star Wars* opening crawl
 
-The event that became the Battle of Scarif was first described in the [[Opening crawl|opening crawl]] of the [[1977]] film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], the first installment of the *[[Star Wars]]* [[Original trilogy|original trilogy]].[^Episode-IV-2] The event is the central plot of the [[2016]] [[Star Wars Anthology Series|*Star Wars* Anthology]] film *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*.[^Rogue-One-1] During a recorded conversation with [[Carol Titelman]] in [[August 5]], 1977, [[George Lucas]] described the battle in which the Death Star plans were obtained from the perspective of Princess Leia Organa. Intended to provide general notes for Lucasfilm, the conversation's details are not part of any official continuity. Lucas said that a large battle between rebel and Imperial star fleets was taking place when Princess Leia's ship intercepted a message from rebel spies who had been working on the Death Star; the princess' ship was chased but "didn't really take part in the battle."[^Making-20] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the battle where the plans were stolen was identified in the [[Star Wars (radio)|*Star Wars* radio drama]] of [[1981]]—which was overseen by Titelman and written by [[Brian Daley]][^NPR-21]—as the [[Battle of Toprawa]], while the operation as a whole was identified as [[Operation Skyhook]].[^Star-Wars-Radio-Drama-22]
+The event that became the Battle of Scarif was first described in the [[Opening crawl|opening crawl]] of the [[1977]] film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], the first installment of the *[[Star Wars]]* [[Original trilogy|original trilogy]].[^Episode-IV-2] The event is the central plot of the [[2016]] [[Star Wars Anthology Series|*Star Wars* Anthology]] film *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*.[^Rogue-One-1] During a recorded conversation with [[Carol Titelman]] in [[August 5]], 1977, [[George Lucas]] described the battle in which the Death Star plans were obtained from the perspective of Princess Leia Organa. Intended to provide general notes for Lucasfilm, the conversation's details are not part of any official continuity. Lucas said that a large battle between rebel and Imperial star fleets was taking place when Princess Leia's ship intercepted a message from rebel spies who had been working on the Death Star; the princess' ship was chased but "didn't really take part in the battle."[^Making-24] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the battle where the plans were stolen was identified in the [[Star Wars (radio)|*Star Wars* radio drama]] of [[1981]]—which was overseen by Titelman and written by [[Brian Daley]][^NPR-25]—as the [[Battle of Toprawa]], while the operation as a whole was identified as [[Operation Skyhook]].[^Star-Wars-Radio-Drama-26]
 
-Writer [[Gary Whitta]] originally pitched two different ideas for the battle's ending which ultimately went unused in the film. One included having Krennic surviving the Death Star's blast on Scarif, unlike the Rebels, only to be killed aboard a Star Destroyer by Darth Vader for failing to stop the theft of the Death Star plans. This concept was scrapped because Krennic's survival would have been too far-fetched.[^Krennic-s-Fate-23] The other proposed ending included Darth Vader's presence on Scarif's surface. He would slaughter a group of Rebels on his way to the Imperial security complex, but would arrive too late. This scene was replaced by the scene of Vader boarding the *Profundity*.[^Vader-On-Scarif-24]
+Writer [[Gary Whitta]] originally pitched two different ideas for the battle's ending which ultimately went unused in the film. One included having Krennic surviving the Death Star's blast on Scarif, unlike the Rebels, only to be killed aboard a Star Destroyer by Darth Vader for failing to stop the theft of the Death Star plans. This concept was scrapped because Krennic's survival would have been too far-fetched.[^Krennic-s-Fate-27] The other proposed ending included Darth Vader's presence on Scarif's surface. He would slaughter a group of Rebels on his way to the Imperial security complex, but would arrive too late. This scene was replaced by the scene of Vader boarding the *Profundity*.[^Vader-On-Scarif-28]
 
-The Battle of Scarif made its first appearance in *[[Star Wars Battlefront]]* as a free downloadable level available on [[December 6]], 2016 for season-pass holders.[^Battlefront-25] Earlier plans for the *[[Star Wars Rebels]]* animated series included the idea of having the [[Spectres]] stealing the Death Star plans. These plans, however, were dropped by [[Dave Filoni]] after *Rogue One* entered development. Filoni then decided that the show would focus on [[Ezra Bridger]]'s story.[^R1-In-Rebels--26]
+The Battle of Scarif made its first appearance in *[[Star Wars Battlefront]]* as a free downloadable level available on [[December 6]], 2016 for season-pass holders.[^Battlefront-29] Earlier plans for the *[[Star Wars Rebels]]* animated series included the idea of having the [[Spectres]] stealing the Death Star plans. These plans, however, were dropped by [[Dave Filoni]] after *Rogue One* entered development. Filoni then decided that the show would focus on [[Ezra Bridger]]'s story.[^R1-In-Rebels--30]
 
 ### Contradictions
 
-The short story *[[Grounded]]* establishes that [[Elyhek Rue]] flew as [[Red Seven]] during the Battle of Scarif.[^Grounded-12] However, *[[Duty Roster]]* establishes that [[Harb Binli]] flew as [[Red Seven]].[^Duty-Roster-27] This article assumes that *Duty Roster* is correct.
-
-Sources like [[Star Wars Helmet Collection 79|*Star Wars Helmet Collection*]] originally dated the Battle of Scarif to 0 [['ABY-BBY' dating system|BBY]].[^Helmet-Collection-79-6] However, its placement was later moved back to 1 BBY by *[[Star Wars - Timelines|Star Wars: Timelines]]*.[^Timelines-3]
+The short story *[[Grounded]]* establishes that [[Elyhek Rue]] flew as [[Red Seven]] during the Battle of Scarif.[^Grounded-12] However, *[[Duty Roster]]* establishes that [[Harb Binli]] flew as [[Red Seven]].[^Duty-Roster-22] This article assumes that *Duty Roster* is correct.
 
 ## Appearances
 
@@ -346,15 +390,22 @@ Sources like [[Star Wars Helmet Collection 79|*Star Wars Helmet Collection*]] or
 [^SWGeek-17]: *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*
 [^Saga-of-Rey-18]: "[[The Saga of Rey]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^Outlaws-19]: *[[Star Wars Outlaws]]*
-[^Making-20]: *[[The Making of Star Wars - The Definitive Story Behind the Original Film|The Making of Star Wars: The Definitive Story Behind the Original Film]]*
-[^NPR-21]: [[Star Wars - The National Public Radio Dramatization|*Star Wars*: The National Public Radio Dramatization]]
-[^Star-Wars-Radio-Drama-22]: [[Star Wars (radio)|*Star Wars* radio drama]]
-[^Krennic-s-Fate-23]: [Rogue One almost had a bonus Vader scene — killing a major character](https://ew.com/movies/2017/03/21/rogue-almost-got-more-vader-killing-a-major-character) by Breznican, Anthony on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([[March 21]], [[2017]]) ([backup link](https://web.archive.org/web/20200606075045/https://ew.com/movies/2017/03/21/rogue-almost-got-more-vader-killing-a-major-character))
-[^Vader-On-Scarif-24]: [[Gary Whitta]] ([@garywhitta](https://twitter.com/garywhitta)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/garywhitta/status/1021523531383754753)): "The version I pitched (but never wrote) had Vader on the Scarif beach single-handedly slaughtering his way through a Rebel blockade at the base of the Imperial tower. The version in the Raddus hallway works much better because it's so contained, feels more horror than action." ([backup link](https://web.archive.org/web/20230308100256/https://twitter.com/garywhitta/status/1021523531383754753))
-[^Battlefront-25]: *[[Star Wars Battlefront]]*: Rogue One: Scarif
-[^R1-In-Rebels--26]: [Initial 'Star Wars Rebels' Ideas Involved Discovering Death Star Plans](https://comicbook.com/starwars/news/star-wars-rebels-death-star-connection-details-dave-filoni) by Cavanaugh, Patrick on [*ComicBook.com*](https://en.wikipedia.org/wiki/ComicBook.com) ([[August 7]], [[2018]]) ([backup link](https://web.archive.org/web/20200717194954/https://comicbook.com/starwars/news/star-wars-rebels-death-star-connection-details-dave-filoni))
-[^Duty-Roster-27]: "[[Duty Roster]]" — *[[From a Certain Point of View]]* |
+[^TRAE-20]: "[[The Rebel Alliance (reference book)|The Rebel Alliance]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+[^Ahsoka-Part-1-21]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part One - Master and Apprentice|Part One: Master and Apprentice]]"
+[^Duty-Roster-22]: "[[Duty Roster]]" — *[[From a Certain Point of View]]*
+[^USWNE-23]: *[[Ultimate Star Wars, New Edition]]*
+[^Making-24]: *[[The Making of Star Wars - The Definitive Story Behind the Original Film|The Making of Star Wars: The Definitive Story Behind the Original Film]]*
+[^NPR-25]: [[Star Wars - The National Public Radio Dramatization|*Star Wars*: The National Public Radio Dramatization]]
+[^Star-Wars-Radio-Drama-26]: [[Star Wars (radio)|*Star Wars* radio drama]]
+[^Krennic-s-Fate-27]: [Rogue One almost had a bonus Vader scene — killing a major character](https://ew.com/movies/2017/03/21/rogue-almost-got-more-vader-killing-a-major-character) by Breznican, Anthony on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([[March 21]], [[2017]]) ([backup link](https://web.archive.org/web/20200606075045/https://ew.com/movies/2017/03/21/rogue-almost-got-more-vader-killing-a-major-character))
+[^Vader-On-Scarif-28]: [[Gary Whitta]] ([@garywhitta](https://twitter.com/garywhitta)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/garywhitta/status/1021523531383754753)): "The version I pitched (but never wrote) had Vader on the Scarif beach single-handedly slaughtering his way through a Rebel blockade at the base of the Imperial tower. The version in the Raddus hallway works much better because it's so contained, feels more horror than action." ([backup link](https://web.archive.org/web/20230308100256/https://twitter.com/garywhitta/status/1021523531383754753))
+[^Battlefront-29]: *[[Star Wars Battlefront]]*: Rogue One: Scarif
+[^R1-In-Rebels--30]: [Initial 'Star Wars Rebels' Ideas Involved Discovering Death Star Plans](https://comicbook.com/starwars/news/star-wars-rebels-death-star-connection-details-dave-filoni) by Cavanaugh, Patrick on [*ComicBook.com*](https://en.wikipedia.org/wiki/ComicBook.com) ([[August 7]], [[2018]]) ([backup link](https://web.archive.org/web/20200717194954/https://comicbook.com/starwars/news/star-wars-rebels-death-star-connection-details-dave-filoni)) |
 | --- |
+
+## External links
+
+- [Showdown on Scarif](https://www.acmearchivesdirect.com/collections/star-wars-artwork/products/showdown-on-scarif-christian-waggoner) on [[Acme Archives Direct]]'s [official website](https://www.acmearchivesdirect.com) (**[backup link](https://web.archive.org/web/20261209061644/https://www.acmearchivesdirect.com/collections/star-wars-artwork/products/showdown-on-scarif-christian-waggoner)**) (First identified as Showdown on Scarif)
 
 \
 

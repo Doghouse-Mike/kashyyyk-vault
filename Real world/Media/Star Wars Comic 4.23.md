@@ -3,8 +3,8 @@ title: "Star Wars Comic 4.23"
 aliases:
   - "Star Wars Comic UK 4.23"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Comic_4.23"
-revision: 15016700
-archived: 2026-12-03
+revision: 15901350
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 miscellaneous releases]]"
   - "[[Category - Star Wars Comic issues]]"
@@ -13,6 +13,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|media] Star Wars Comic 4.23
+> ![SWComic 423|250](https://static.wikia.nocookie.net/starwars/images/d/df/SWComic_423.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Publication information** | |

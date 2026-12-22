@@ -1,11 +1,17 @@
 ---
 title: "Category:Ancient Prison Caverns locations"
+aliases:
+  - "Category:Ancient Prison Caverns locations"
+source: "https://starwars.fandom.com/wiki/Category:Ancient_Prison_Caverns_locations"
+revision: 7122863
+archived: 2026-12-21
+categories:
+  - "[[Category - Belsavis locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ancient Prison Caverns locations
+Locations and facilities in the [[Ancient Prison Caverns]] on [[Belsavis - Legends|Belsavis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

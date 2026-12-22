@@ -1,11 +1,16 @@
 ---
 title: "Category:Sectors of the Negs"
+aliases:
+  - "Category:Sectors of the Negs"
+source: "https://starwars.fandom.com/wiki/Category:Sectors_of_the_Negs"
+revision: 15066937
+archived: 2026-12-22
+categories:
+  - "[[Category - Sectors by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sectors of the Negs
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

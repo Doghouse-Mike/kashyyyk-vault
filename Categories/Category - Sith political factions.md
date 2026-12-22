@@ -1,11 +1,17 @@
 ---
 title: "Category:Sith political factions"
+aliases:
+  - "Category:Sith political factions"
+source: "https://starwars.fandom.com/wiki/Category:Sith_political_factions"
+revision: 15254613
+archived: 2026-12-22
+categories:
+  - "[[Category - Political factions]]"
+  - "[[Category - Sith organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith political factions
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

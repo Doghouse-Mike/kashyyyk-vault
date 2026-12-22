@@ -1,11 +1,18 @@
 ---
 title: "Category:Moons in the Trailing Sectors"
+aliases:
+  - "Category:Moons in the Trailing Sectors"
+source: "https://starwars.fandom.com/wiki/Category:Moons_in_the_Trailing_Sectors"
+revision: 15106702
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Trailing Sectors]]"
+  - "[[Category - Moons by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Moons in the Trailing Sectors
+This category is for [[Moon|moons]] located in the [[Trailing Sectors]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

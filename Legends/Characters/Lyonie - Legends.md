@@ -3,8 +3,8 @@ title: "Lyonie/Legends"
 aliases:
   - "Lyonie/Legends"
 source: "https://starwars.fandom.com/wiki/Lyonie/Legends"
-revision: 15871757
-archived: 2026-12-02
+revision: 15898081
+archived: 2026-12-21
 categories:
   - "[[Category - Bosses]]"
   - "[[Category - Confederacy of Independent Systems individuals]]"
@@ -97,7 +97,7 @@ Eventually Nass came out[^The-Last-of-the-Jedi-Death-on-Naboo-11] of retirement[
 
 In the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* television series, Boss Lyonie was voiced by [[Ahmed Best]], who also voiced [[Jar Jar Binks - Legends|Jar Jar Binks]] for the series.[^Gungan-Attack-2][^Shadow-Warrior-3] The creation of the character was made as [[George Lucas]] wanted to make a story where [[Jar Jar Binks - Legends|Jar Jar Binks]] was easily mistaken for the leader of the Gungans.[^SW-Questions-Answered-Nass-Orphne-and-Willow-13] He was specifically created to resemble Jar Jar Binks, as they were built upon the same animation model. For the story to work Boss [[Rugor Nass - Legends|Nass]] was written out of the series. His name was "Boss Nat", but that proven too confusingly similar to Nass' name.[^SW-Shadow-Warrior---The-Clone-Wars-Episode-Guide-12]
 
-*[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]* retconned[^Star-Wars-The-Phantom-Menace-The-Expanded-Visual-Dictionary-5] one of the Gungans of High Council in [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]][^Star-Wars-Episode-I-The-Phantom-Menace-6] as Lyonie.[^Star-Wars-The-Phantom-Menace-The-Expanded-Visual-Dictionary-5] In the [[Star Wars Manga - The Phantom Menace 1|manga adaptation]] of the film such character appears to be covered by [[Rugor Nass - Legends|Rugor Nass]]' speech baloon.[^Star-Wars-Manga-The-Phantom-Menace-1-14]
+*[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]* retconned[^Star-Wars-The-Phantom-Menace-The-Expanded-Visual-Dictionary-5] one of the Gungans of High Council in [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]][^Star-Wars-Episode-I-The-Phantom-Menace-6] as Lyonie.[^Star-Wars-The-Phantom-Menace-The-Expanded-Visual-Dictionary-5] In the [[Star Wars Manga - The Phantom Menace 1|manga adaptation]] of the film such character appears to be covered by [[Rugor Nass - Legends|Rugor Nass]]' speech balloon.[^Star-Wars-Manga-The-Phantom-Menace-1-14]
 
 ## Appearances
 
@@ -124,17 +124,14 @@ In the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* television ser
 
    "[[Ask Lobot]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-
-   [Boss Lyonie](https://web.archive.org/web/20131123172741/http://starwars.com/explore/encyclopedia/characters/bosslyonie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bosslyonie) is defunct)
-
-   [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct)
-
-   [Rish Loo](https://web.archive.org/web/20131123174626/http://starwars.com/explore/encyclopedia/characters/rishloo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rishloo) is defunct)
+- [Boss Lyonie](https://web.archive.org/web/20131123172741/http://starwars.com/explore/encyclopedia/characters/bosslyonie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bosslyonie) is defunct)
+- [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct)
+- [Rish Loo](https://web.archive.org/web/20131123174626/http://starwars.com/explore/encyclopedia/characters/rishloo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rishloo) is defunct)
 - [Meet the Gungans: A History of Naboo's Bombad Aliens](https://web.archive.org/web/20190524013608/https://www.starwars.com/news/meet-the-gungans-a-history-of-naboo-bombad-aliens) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/meet-the-gungans-a-history-of-naboo-bombad-aliens) is obsolete)
 
 ## Notes and references
 
-[^SWE-Boss-Lyonie-1]:  [Boss Lyonie](https://web.archive.org/web/20131123172741/http://starwars.com/explore/encyclopedia/characters/bosslyonie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bosslyonie) is defunct)
+[^SWE-Boss-Lyonie-1]: [Boss Lyonie](https://web.archive.org/web/20131123172741/http://starwars.com/explore/encyclopedia/characters/bosslyonie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bosslyonie) is defunct)
 [^Gungan-Attack-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Gungan Attack]]"
 [^Shadow-Warrior-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shadow Warrior]]"
 [^The-Essential-Reader-s-Companion-4]: *[[The Essential Reader's Companion]]*

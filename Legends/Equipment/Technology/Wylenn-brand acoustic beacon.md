@@ -1,9 +1,10 @@
 ---
 title: "Wylenn-brand acoustic beacon"
 source: "https://starwars.fandom.com/wiki/Wylenn-brand_acoustic_beacon"
-revision: 13095548
-archived: 2026-12-03
+revision: 15895994
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Sonic technology]]"
 continuity: "Legends"

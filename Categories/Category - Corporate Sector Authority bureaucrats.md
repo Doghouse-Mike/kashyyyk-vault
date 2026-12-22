@@ -1,11 +1,16 @@
 ---
 title: "Category:Corporate Sector Authority bureaucrats"
+aliases:
+  - "Category:Corporate Sector Authority bureaucrats"
+source: "https://starwars.fandom.com/wiki/Category:Corporate_Sector_Authority_bureaucrats"
+revision: 13635767
+archived: 2026-12-21
+categories:
+  - "[[Category - Corporate Sector Authority employees]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corporate Sector Authority bureaucrats
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

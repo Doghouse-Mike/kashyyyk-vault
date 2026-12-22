@@ -3,8 +3,8 @@ title: "Throne Room Complex (Wayland)"
 aliases:
   - "Throne Room Complex"
 source: "https://starwars.fandom.com/wiki/Throne_Room_Complex_(Wayland)"
-revision: 15795811
-archived: 2026-12-03
+revision: 15905877
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mount Tantiss locations]]"
@@ -58,7 +58,7 @@ Eventually, by [[4 ABY - Legends|4 ABY]], Palpatine put Mount Tantiss, including
 > ―Grand Admiral Thrawn and Colonel Kleyn Selid
 >
 
-Eventually, [[Joruus C'baoth]], the [[Clone madness|insane]] [[Cloning - Legends|clone]] of [[Jedi - Legends|Jedi]] Master [[Jorus C'baoth]], arrived at Mount Tantiss, killed the guardian, and took up residence in it. In [[9 ABY - Legends|9 ABY]], he allied himself with [[Galactic Empire - Legends|Imperial]] [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]], but broke it off later on. In response, Thrawn ordered that he be imprisoned inside the mountain. As he was being transported, however, C'Baoth was able to take control of the minds of the Imperials guarding him, ordering them to put explosives next to the [[Force suppression|Force suppressing]] [[Ysalamiri - Legends|Ysalamir]] that had been placed around the mountain by Thrawn, and open up the [[Royal Chambers]] beneath the throne room for him. When Thrawn learned of what occurred, he contacted the throne room's secure holochambers to speak with the insane clone, who answered using the Emperor's private setting that caused the face of the user to appear extremely huge. The Grand Admiral allowed C'Baoth to roam freely around the Royal Chambers and throne room but ordered he not be allowed to leave and that all control circuits on those floors were to be disabled.[^The-Last-Command-2]
+Eventually, [[Joruus C'baoth]], the [[Clone madness - Legends|insane]] [[Cloning - Legends|clone]] of [[Jedi - Legends|Jedi]] Master [[Jorus C'baoth]], arrived at Mount Tantiss, killed the guardian, and took up residence in it. In [[9 ABY - Legends|9 ABY]], he allied himself with [[Galactic Empire - Legends|Imperial]] [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]], but broke it off later on. In response, Thrawn ordered that he be imprisoned inside the mountain. As he was being transported, however, C'Baoth was able to take control of the minds of the Imperials guarding him, ordering them to put explosives next to the [[Force suppression|Force suppressing]] [[Ysalamiri - Legends|Ysalamir]] that had been placed around the mountain by Thrawn, and open up the [[Royal Chambers]] beneath the throne room for him. When Thrawn learned of what occurred, he contacted the throne room's secure holochambers to speak with the insane clone, who answered using the Emperor's private setting that caused the face of the user to appear extremely huge. The Grand Admiral allowed C'Baoth to roam freely around the Royal Chambers and throne room but ordered he not be allowed to leave and that all control circuits on those floors were to be disabled.[^The-Last-Command-2]
 
 ![Luke Skywalker duels his in the throne room.|300](https://static.wikia.nocookie.net/starwars/images/1/15/LukeVersusluuke.jpg/revision/latest/scale-to-width-down/800)
 

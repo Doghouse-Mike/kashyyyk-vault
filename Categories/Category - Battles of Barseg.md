@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Barseg"
+aliases:
+  - "Category:Battles of Barseg"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Barseg"
+revision: 12392070
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Allied Tion sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Barseg
+Battles, missions, conflicts, etc. on or around [[Barseg]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

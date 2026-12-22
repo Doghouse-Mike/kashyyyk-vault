@@ -1,11 +1,17 @@
 ---
 title: "Category:Blastfield Shipyards locations"
+aliases:
+  - "Category:Blastfield Shipyards locations"
+source: "https://starwars.fandom.com/wiki/Category:Blastfield_Shipyards_locations"
+revision: 9246920
+archived: 2026-12-21
+categories:
+  - "[[Category - Coronet City locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Blastfield Shipyards locations
+Locations and buildings within the [[Blastfield Shipyards]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

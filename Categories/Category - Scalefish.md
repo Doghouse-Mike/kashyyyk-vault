@@ -1,11 +1,19 @@
 ---
 title: "Category:Scalefish"
+aliases:
+  - "Category:Scalefish"
+source: "https://starwars.fandom.com/wiki/Category:Scalefish"
+revision: 14038253
+archived: 2026-12-22
+categories:
+  - "[[Category - Creature subspecies]]"
+  - "[[Category - Creatures of Naboo]]"
+  - "[[Category - Fish]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Scalefish
+This category is for the [[Species|species]] variety of [[Scalefish|scalefish]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

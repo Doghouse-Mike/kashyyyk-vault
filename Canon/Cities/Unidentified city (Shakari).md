@@ -1,8 +1,8 @@
 ---
 title: "Unidentified city (Shakari)"
 source: "https://starwars.fandom.com/wiki/Unidentified_city_(Shakari)"
-revision: 15763138
-archived: 2026-12-03
+revision: 15895657
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cities]]"
@@ -11,7 +11,7 @@ climate:
   - "Urban"
 points_of_interest:
   - "[[The Den (business)]]"
-  - "[[Farrik's]]"
+  - "[[Fae Farrik's]]"
   - "[[Fboar]]"
   - "[[Grod's Grill]]"
   - "[[Hugo's Grubs]]"
@@ -47,7 +47,7 @@ tags:
 > | **Location information** | |
 > | Celestial body | [[Shakari]][^TMAG-1] |
 > | Climate | [[City\|Urban]][^TMAG-1] |
-> | Points of interest | • [[The Den (business)\|The Den]][^TMAG-1]<br>• [[Farrik's]][^TMAG-1]<br>• [[Fboar]][^TMAG-1]<br>• [[Grod's Grill]][^TMAG-1]<br>• [[Hugo's Grubs]][^TMAG-1]<br>• [[Krayt Brothers Butcher]][^TMAG-1]<br>• [[Oes]][^TMAG-1]<br>• [[The Pits (arena)\|The Pits]][^TMAG-1]<br>• [[Quality Shank Bogse]][^TMAG-1]<br>• [[Qurrek Law Office]][^TMAG-1]<br>• [[Salt Bar]][^TMAG-1]<br>• [[The Shakari]][^TMAG-1]<br>• [[Steve's Construction]][^TMAG-1]<br>• [[Street Cafe]][^TMAG-1]<br>• [[Sub Aveo]][^TMAG-1]<br>• [[Tatj]][^TMAG-1]<br>• [[Tuggs Spotchka Bar]][^TMAG-1]<br>• [[Volkano Vics]][^TMAG-1]<br>• [[Zeebu's Paste]][^TMAG-1] |
+> | Points of interest | • [[The Den (business)\|The Den]][^TMAG-1]<br>• [[Fae Farrik's]][^TMAG-1]<br>• [[Fboar]][^TMAG-1]<br>• [[Grod's Grill]][^TMAG-1]<br>• [[Hugo's Grubs]][^TMAG-1]<br>• [[Krayt Brothers Butcher]][^TMAG-1]<br>• [[Oes]][^TMAG-1]<br>• [[The Pits (arena)\|The Pits]][^TMAG-1]<br>• [[Quality Shank Bogse]][^TMAG-1]<br>• [[Qurrek Law Office]][^TMAG-1]<br>• [[Salt Bar]][^TMAG-1]<br>• [[The Shakari]][^TMAG-1]<br>• [[Steve's Construction]][^TMAG-1]<br>• [[Street Cafe]][^TMAG-1]<br>• [[Sub Aveo]][^TMAG-1]<br>• [[Tatj]][^TMAG-1]<br>• [[Tuggs Spotchka Bar]][^TMAG-1]<br>• [[Volkano Vics]][^TMAG-1]<br>• [[Zeebu's Paste]][^TMAG-1] |
 > | **Societal information** | |
 > | Affiliation | • [[Imperial Remnant]] (secretly)[^TMAG-1]<br>• [[Janu Coin's Imperial remnant]] (secretly)[^TMAG-1] |
 
@@ -76,4 +76,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A3%E1%83%AA%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_%E1%83%A5%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%98_(%E1%83%A8%E1%83%90%E1%83%99%E1%83%90%E1%83%A0%E1%83%98%29)
 
 - Related categories:
-- Unidentified city (Shakari) locations
+- [[Category - Unidentified city (Shakari) locations|Unidentified city (Shakari) locations]]

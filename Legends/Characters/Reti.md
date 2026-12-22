@@ -1,8 +1,8 @@
 ---
 title: "Reti"
 source: "https://starwars.fandom.com/wiki/Reti"
-revision: 15608040
-archived: 2026-12-03
+revision: 15887847
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
@@ -82,6 +82,9 @@ In the Prison Break mission of *Star Wars: Jedi Starfighter*, upon destroying se
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - [[Star Wars - Starfighter - Prima's Official Strategy Guide|*Star Wars: Starfighter*: Prima's Official Strategy Guide]]
 - [Meet Reti, Salvage Pilot](https://web.archive.org/web/20090602012812/http://www.wizards.com/starwars/article.asp?x=sw20011115c_reti&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20011115c_reti&c=rpg) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*

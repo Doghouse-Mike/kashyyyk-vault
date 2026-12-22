@@ -1,8 +1,8 @@
 ---
 title: "The Fall of Kylo Ren 5"
 source: "https://starwars.fandom.com/wiki/The_Fall_of_Kylo_Ren_5"
-revision: 15885577
-archived: 2026-12-03
+revision: 15886491
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -120,7 +120,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[Darth Vader's armor]]   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's helmet]]   - [[Pauldron]] - [[Blaster]]   - [[Blaster pistol]]   - [[Blaster rifle]]     - [[F-11D blaster rifle]]     - [[Kuruk's blaster rifle]] - [[Breathing tube]] - [[Cannon]]   - [[Arm cannon]]     - [[Cardo's arm cannon]] - [[Comlink]] - [[Cybernetics]]   - [[Ommin harness]] - [[Datapad]] - [[Droid]] - [[Hologram]] - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]] - [[Melee weapon]]   - [[Axe]]     - [[Vibro-ax]]       - [[Munit'kad halberd]]         - [[Ap'lek's Mandalorian executioner vibro-ax]]   - [[Club]]     - [[War club]]       - [[Ushar's war club]]   - [[Knife]]     - [[Machete]]       - [[Vibro-machete]]   - [[Scythe]]   - [[Vibro-weapon]]     - [[Vibrocleaver]]       - [[Trudgen's vibrocleaver]]     - [[Vibro-scythe]]       - [[Vicrul's scythe]] - [[Reactor]] (Mentioned only) - [[Superweapon]] (Appears as a model) |
+| - [[Armor]]   - [[Darth Vader's armor]]   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's second helmet]]   - [[Pauldron]] - [[Blaster]]   - [[Blaster pistol]]   - [[Blaster rifle]]     - [[F-11D blaster rifle]]     - [[Kuruk's blaster rifle]] - [[Breathing tube]] - [[Cannon]]   - [[Arm cannon]]     - [[Cardo's arm cannon]] - [[Comlink]] - [[Cybernetics]]   - [[Ommin harness]] - [[Datapad]] - [[Droid]] - [[Hologram]] - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]] - [[Melee weapon]]   - [[Axe]]     - [[Vibro-ax]]       - [[Munit'kad halberd]]         - [[Ap'lek's Mandalorian executioner vibro-ax]]   - [[Club]]     - [[War club]]       - [[Ushar's war club]]   - [[Knife]]     - [[Machete]]       - [[Vibro-machete]]   - [[Scythe]]   - [[Vibro-weapon]]     - [[Vibrocleaver]]       - [[Trudgen's vibrocleaver]]     - [[Vibro-scythe]]       - [[Vicrul's scythe]] - [[Reactor]] (Mentioned only) - [[Superweapon]] (Appears as a model) |
 | --- |
 
 Miscellanea

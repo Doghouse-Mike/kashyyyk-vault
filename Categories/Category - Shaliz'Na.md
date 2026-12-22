@@ -1,11 +1,17 @@
 ---
 title: "Category:Shaliz'Na"
+aliases:
+  - "Category:Shaliz'Na"
+source: "https://starwars.fandom.com/wiki/Category:Shaliz'Na"
+revision: 7674861
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shaliz'Na
+This category is for [[Shaliz'Na]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

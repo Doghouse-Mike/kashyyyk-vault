@@ -1,8 +1,8 @@
 ---
 title: "Tatj"
 source: "https://starwars.fandom.com/wiki/Tatj"
-revision: 15820403
-archived: 2026-12-03
+revision: 15895480
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dining establishments]]"
@@ -42,7 +42,7 @@ Around [[14 ABY]],[^MandoDate-3] a mix of ten combatants and creatures broke out
 
 ## Behind the scenes
 
-Tatj was created for the [[2026]] film *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*.[^Mando-Grogu-1] The scenes on the streets of [[Shakari]] were filmed in a warehouse in [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles).[^Featurette-2] While sign[^Mando-Grogu-1] reading "HOT • COLD FOOD"[^Featurette-2] is seen in the film, the lighting conditions renders the sign illegible and the [[Color|colors]] are washed out; however, it can be clearly seen in the Blu-ray featurette "Welcome to Shakari." In the movie, the sign[^Mando-Grogu-1] reading "[[Tea|TEA]]"[^Featurette-2] is partially obscured, with the last character being blocked from view by [[Grod's Grill]] stall;[^Mando-Grogu-1] however, the sign can be seen in its entirety in the featurette.[^Featurette-2]
+Tatj was created for the [[2026]] film *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*.[^Mando-Grogu-1] The scenes on the streets of [[Shakari]] were filmed in a warehouse in [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles).[^Featurette-2] While the sign[^Mando-Grogu-1] reading "HOT • COLD FOOD"[^Featurette-2] is seen in the film, the lighting conditions render the sign illegible and the [[Color|colors]] are washed out;[^Mando-Grogu-1] however, it can be clearly seen in the Blu-ray featurette "Welcome to Shakari."[^Featurette-2] In the movie, the sign[^Mando-Grogu-1] reading "[[Tea|TEA]]"[^Featurette-2] is partially obscured, with the last character being blocked from view by [[Grod's Grill]] stall;[^Mando-Grogu-1] however, the sign can be seen in its entirety in the featurette.[^Featurette-2]
 
 ## Appearances
 
@@ -51,7 +51,7 @@ Tatj was created for the [[2026]] film *[[Star Wars - The Mandalorian and Grogu|
 ## Notes and references
 
 [^Mando-Grogu-1]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
-[^Featurette-2]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
+[^Featurette-2]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]* Blu-ray featurette: "Welcome to Shakari"
 [^MandoDate-3]: "[[Growing Up]]" — *[[Star Wars - The Mandalorian and Grogu Official Podcast|Star Wars: The Mandalorian and Grogu Official Podcast]]* established that the events of *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]* take place about ten [[Standard year|years]] into the thirty-year period between [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]] and [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. Since *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Return of the Jedi* to [[4 ABY]], *The Mandalorian and Grogu* must take place around [[14 ABY]].
 
 In other languages

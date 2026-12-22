@@ -1,11 +1,20 @@
 ---
 title: "Category:Years in the Old Sith Wars"
+aliases:
+  - "Category:Years in the Old Sith Wars"
+source: "https://starwars.fandom.com/wiki/Category:Years_in_the_Old_Sith_Wars"
+revision: 15463330
+archived: 2026-12-22
+categories:
+  - "[[Category - Years by chronological era - Legends]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for years in the [[Old Sith Wars]] ([[4000 BBY - Legends|4000 BBY]]–[[3950 BBY]]).
 
-# Years in the Old Sith Wars
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Eski_Sith_Sava%C5%9Flar%C4%B1_y%C4%B1llar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

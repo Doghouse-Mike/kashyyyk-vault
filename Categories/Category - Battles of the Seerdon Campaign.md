@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Seerdon Campaign"
+aliases:
+  - "Category:Battles of the Seerdon Campaign"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Seerdon_Campaign"
+revision: 11647174
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Seerdon Campaign
+This category is for battles of the [[Seerdon Campaign]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

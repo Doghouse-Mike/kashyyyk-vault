@@ -1,8 +1,8 @@
 ---
 title: "Langoona"
 source: "https://starwars.fandom.com/wiki/Langoona"
-revision: 15831783
-archived: 2026-12-02
+revision: 15900673
+archived: 2026-12-21
 categories:
   - "[[Category - Bootana Hutta locations]]"
   - "[[Category - Legends articles]]"
@@ -56,7 +56,7 @@ tags:
 
 ## Description
 
-This [[Planet - Legends|planet]][^TEA-1] was located in a [[Langoona system - Legends|star system]] of the same name[^EAOC-3] deep within [[Hutt Space - Legends|Hutt Space]][^TEA-1] in the [[Bootana Hutta - Legends|very heart]] of the region.[^LH-2] Langoona was the homeworld of a [[Sentience - Legends|sentient]] [[Species - Legends|species]] known as the [[Langoonan|Langoonans]].[^TEA-1] The natives, who lived on islands, carved [[Langoonan deathmask|death-masks]] that they decorated with semiprecious [[Gemstone - Legends|gems]] and inlays of [[Silver - Legends|silver]], [[Gold - Legends|gold]], [[Platinum - Legends|platinum]], and iridescent shell-casings from their warm [[Water - Legends|seas]].[^RD-4]
+This [[Planet - Legends|planet]][^TEA-1] was located in a [[Langoona system - Legends|star system]] of the same name[^EAOC-3] deep within [[Hutt Space - Legends|Hutt Space]][^TEA-1] in the [[Bootana Hutta - Legends|very heart]] of the region.[^LH-2] Langoona was the homeworld of a [[Sentience - Legends|sentient]] [[Species - Legends|species]] known as the [[Langoonan|Langoonans]].[^TEA-1] The natives, who lived on islands, carved [[Death-mask|death-masks]] that they decorated with semiprecious [[Gemstone - Legends|gems]] and inlays of [[Silver - Legends|silver]], [[Gold - Legends|gold]], [[Platinum - Legends|platinum]], and [[Iridescent shell-casing|iridescent shell-casings]] from their warm [[Water - Legends|seas]].[^RD-4]
 
 ## History
 

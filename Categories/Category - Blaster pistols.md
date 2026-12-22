@@ -1,15 +1,27 @@
 ---
 title: "Category:Blaster pistols"
+aliases:
+  - "Category:Blaster pistols"
+source: "https://starwars.fandom.com/wiki/Category:Blaster_pistols"
+revision: 12402114
+archived: 2026-12-21
+categories:
+  - "[[Category - Blaster weaponry]]"
+  - "[[Category - Energy pistols]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for any blaster that is intended to be used in one hand or extremity.
 
-# Blaster pistols
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%9A%E1%83%90%E1%83%A1%E1%83%A2%E1%83%94%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9E%E1%83%98%E1%83%A1%E1%83%A2%E1%83%9D%E1%83%9A%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Kuvat_s%C3%A4depistooleista)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Blaster_tabancalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (432)
+## Pages in this category (439)
 
 - [['Snubble special' pistol|"Snubble special" pistol]]
 - [[035 blaster pistol]]
@@ -84,6 +96,13 @@ tags:
 - [[C-52 Elite Marksman Interceptor]]
 - [[C-52B Elite Marksman Interceptor]]
 - [[Carth Onasi's blaster]]
+- [[Category - Aran Tal's twin blaster pistols|Category:Aran Tal's twin blaster pistols]]
+- [[Category - Heavy blaster pistols|Category:Heavy blaster pistols]]
+- [[Category - Hold-out blasters|Category:Hold-out blasters]]
+- [[Category - Micro-pulse blasters|Category:Micro-pulse blasters]]
+- [[Category - Pulse-wave blaster pistols|Category:Pulse-wave blaster pistols]]
+- [[Category - Repeating blaster pistols|Category:Repeating blaster pistols]]
+- [[Category - Sporting blaster pistols|Category:Sporting blaster pistols]]
 - [[CC-420 pistol]]
 - [[CDEF blaster pistol]]
 - [[Centurion Defender blaster]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Celanon locations"
+aliases:
+  - "Category:Celanon locations"
+source: "https://starwars.fandom.com/wiki/Category:Celanon_locations"
+revision: 15124414
+archived: 2026-12-21
+categories:
+  - "[[Category - Celanon system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Celanon locations
+For all locations on the [[Planet - Legends|planet]] [[Celanon - Legends|Celanon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

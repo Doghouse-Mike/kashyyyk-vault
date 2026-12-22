@@ -1,8 +1,8 @@
 ---
 title: "Legends of the Force – A Celebration of Star Wars"
 source: "https://starwars.fandom.com/wiki/Legends_of_the_Force_–_A_Celebration_of_Star_Wars"
-revision: 15881811
-archived: 2026-12-02
+revision: 15900355
+archived: 2026-12-21
 categories:
   - "[[Category - Disney Parks events]]"
 kind: "Battles & Events"
@@ -30,7 +30,7 @@ The first season of Legends of the Force at [[Disneyland Paris]] was held in ear
 > ―[[The Walt Disney Company|Disney Holidays]] official website
 >
 
-The debut season of Legends of the Force featured *[[Star Wars]]*-themed offerings at both Disneyland Park and [[Walt Disney Studios Park]]. At the latter, guests could watch two stage shows in the [Production Courtyard](https://en.wikipedia.org/wiki/Production_Courtyard) land, both of which featured costumed *Star Wars* characters. One show, entitled Legends of a Galaxy Far, Far, Away, featuring many costumed *Star Wars* characters and video clips from the *Star Wars* films. The other, the nighttime spectacular *Star Wars*: A Galactic Celebration, featured fireworks and projection effects onto the [*The Twilight Zone* Tower of Terror](https://en.wikipedia.org/wiki/The_Twilight_Zone_Tower_of_Terror) as well as the costumed characters. Both shows used the same stage and video screen system. Also in Walt Disney Studios Park was a meet-and-greet with [[Chewbacca]][^Holidays-2019-1] in the Studio D building of the Production Courtyard called the [[Star Wars - Command Post|*Star Wars*: Command Post]].[^2019-Chewbacca-Vid-5] Guests could also enjoy patrolling [[Stormtrooper|stormtroopers]] and the [[First Order]] March featuring [[Captain]] [[Phasma]] and her [[First Order stormtrooper|First Order stormtroopers]].[^Holidays-2019-1]
+The debut season of Legends of the Force featured *[[Star Wars]]*-themed offerings at both Disneyland Park and [[Walt Disney Studios Park]]. At the latter, guests could watch two stage shows in the [Production Courtyard](https://en.wikipedia.org/wiki/Production_Courtyard) land, both of which featured costumed *Star Wars* characters. One show, entitled [[Star Wars - A Galaxy Far, Far Away|Legends of a Galaxy Far, Far Away]], featured many costumed *Star Wars* characters and video clips from the *Star Wars* films. The other, the nighttime spectacular *Star Wars*: A Galactic Celebration, featured fireworks and projection effects onto the [*The Twilight Zone* Tower of Terror](https://en.wikipedia.org/wiki/The_Twilight_Zone_Tower_of_Terror) as well as the costumed characters. Both shows used the same stage and video screen system. Also in Walt Disney Studios Park was a meet-and-greet with [[Chewbacca]][^Holidays-2019-1] in the Studio D building of the Production Courtyard called the [[Star Wars - Command Post|*Star Wars*: Command Post]].[^2019-Chewbacca-Vid-5] Guests could also enjoy patrolling [[Stormtrooper|stormtroopers]] and the [[First Order]] March featuring [[Captain]] [[Phasma]] and her [[First Order stormtrooper|First Order stormtroopers]].[^Holidays-2019-1]
 
 In Disneyland Park were the park's regular *Star Wars* offerings in the [Discoveryland](https://en.wikipedia.org/wiki/Discoveryland) area, including the attractions [[Star Tours - The Adventures Continue|Star Tours: The Adventures Continue]] and [[Hyperspace Mountain|Hyperspace Mountain: Rebel Mission]], as well as meet-and-greets with [[Anakin Skywalker|Darth Vader]] in the [[Starport (Disneyland Paris)|Starport]] building. Additionally, on [Sleeping Beauty Castle](https://en.wikipedia.org/wiki/Le_Ch%C3%A2teau_de_la_Belle_au_Bois_Dormant) were *Star Wars*-themed projections of explosive battles as a segment of the [Disney Illuminations](https://en.wikipedia.org/wiki/Disney_Illuminations) nighttime spectacular.[^Holidays-2019-1]
 

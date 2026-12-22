@@ -1,19 +1,30 @@
 ---
 title: "Category:Rseik sector locations"
+aliases:
+  - "Category:Rseik sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Rseik_sector_locations"
+revision: 14882079
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Frontier locations]]"
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rseik sector locations
+This category is for locations in the [[Rseik sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (66)
+## Pages in this category (69)
 
 - [[Agricultural Hub 42]]
 - [[Bororn]]
 - [[Bororn system]]
+- [[Category - Iakar locations|Category:Iakar locations]]
+- [[Category - Taroon system locations|Category:Taroon system locations]]
+- [[Category - Valo locations|Category:Valo locations]]
 - [[Chortose]]
 - [[Chortose system]]
 - [[Chortose system - Legends|Chortose system/Legends]]

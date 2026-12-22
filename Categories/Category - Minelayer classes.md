@@ -1,11 +1,17 @@
 ---
 title: "Category:Minelayer classes"
+aliases:
+  - "Category:Minelayer classes"
+source: "https://starwars.fandom.com/wiki/Category:Minelayer_classes"
+revision: 14100293
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Minelayer classes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

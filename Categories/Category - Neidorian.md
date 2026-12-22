@@ -1,11 +1,17 @@
 ---
 title: "Category:Neidorian"
+aliases:
+  - "Category:Neidorian"
+source: "https://starwars.fandom.com/wiki/Category:Neidorian"
+revision: 15237942
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Neidorian
+This category is for [[Neidorian]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

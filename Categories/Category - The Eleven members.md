@@ -1,11 +1,18 @@
 ---
 title: "Category:The Eleven members"
+aliases:
+  - "Category:The Eleven members"
+source: "https://starwars.fandom.com/wiki/Category:The_Eleven_members"
+revision: 14133891
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - Resistance fighters]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Eleven members
+This category is for members of [[The Eleven|the Eleven]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

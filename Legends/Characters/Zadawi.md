@@ -1,8 +1,8 @@
 ---
 title: "Zadawi"
 source: "https://starwars.fandom.com/wiki/Zadawi"
-revision: 14499611
-archived: 2026-12-03
+revision: 15893566
+archived: 2026-12-21
 categories:
   - "[[Category - Arkanians]]"
   - "[[Category - Females]]"
@@ -97,7 +97,7 @@ Zadawi first appeared in the [[Knights of the Old Republic 16|sixteenth issue]] 
 
 [^kotor16-1]: [[Knights of the Old Republic 16|*Knights of the Old Republic* 16]]
 [^cswe-2]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 11 ("Adascopolis")
-[^jjm-3]: [*Star Wars: Knights of the Old Republic #16*](https://www.farawaypress.com/comics/swknights/swkotor16.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211141748/https://www.farawaypress.com/comics/swknights/swkotor16.html))
+[^jjm-3]: [*Star Wars: Knights of the Old Republic #16*](https://www.farawaypress.com/comics/swknights/swkotor16.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141748/https://www.farawaypress.com/comics/swknights/swkotor16.html))
 [^DH-4]: [Star Wars: Knights of the Old Republic #16](https://www.darkhorse.com/Comics/14-397/Star-Wars-Knights-of-the-Old-Republic-16) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20170729223746/https://www.darkhorse.com/Comics/14-397/Star-Wars-Knights-of-the-Old-Republic-16))
 
 In other languages

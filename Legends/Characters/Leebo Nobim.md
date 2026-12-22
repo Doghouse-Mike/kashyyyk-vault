@@ -1,8 +1,8 @@
 ---
 title: "Leebo Nobim"
 source: "https://starwars.fandom.com/wiki/Leebo_Nobim"
-revision: 15576869
-archived: 2026-12-02
+revision: 15886810
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"

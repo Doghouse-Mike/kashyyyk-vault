@@ -1,11 +1,16 @@
 ---
 title: "Category:Vector Technologies products"
+aliases:
+  - "Category:Vector Technologies products"
+source: "https://starwars.fandom.com/wiki/Category:Vector_Technologies_products"
+revision: 9116079
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vector Technologies products
+For all products manufactured by [[Vector Technologies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

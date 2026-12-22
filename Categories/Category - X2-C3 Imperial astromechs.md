@@ -1,11 +1,18 @@
 ---
 title: "Category:X2-C3 Imperial astromechs"
+aliases:
+  - "Category:X2-C3 Imperial astromechs"
+source: "https://starwars.fandom.com/wiki/Category:X2-C3_Imperial_astromechs"
+revision: 14125630
+archived: 2026-12-22
+categories:
+  - "[[Category - Astromech droids]]"
+  - "[[Category - Droids by model]]"
+  - "[[Category - Droids of the Sith Empire]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# X2-C3 Imperial astromechs
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

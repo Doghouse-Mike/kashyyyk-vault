@@ -1,11 +1,22 @@
 ---
 title: "Category:Battles in 4 ABY"
+aliases:
+  - "Category:Battles in 4 ABY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_4_ABY"
+revision: 14351879
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 4 ABY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles in 4 ABY.
 
-# Battles in 4 ABY
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:4_%E1%83%98%E1%83%91%E1%83%A8-%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -102,6 +113,7 @@ tags:
 - [[Campaign in the Ssi-ruuk Star Cluster]]
 - [[Capture of Hoyel]]
 - [[Capture of Rowan Freemaker]]
+- [[Clash on Coruscant - LEGO|Clash on Coruscant/LEGO]]
 - [[Confrontation on Caprioril]]
 - [[Conquest of Saijo]]
 - [[Coruscant uprising]]
@@ -207,7 +219,6 @@ tags:
 - [[Skirmish in the Cantros system]]
 - [[Skirmish in the Jendorn system]]
 - [[Skirmish on Argai Minor]]
-- [[Skirmish on Coruscant (Kyber Saber)]]
 - [[Skirmish on Endor (Recon-A)]]
 - [[Skirmish on Kabray]]
 - [[Skirmish on Kashyyyk (Freemakers)]]

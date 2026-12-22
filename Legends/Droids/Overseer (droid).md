@@ -1,8 +1,8 @@
 ---
 title: "Overseer (droid)"
 source: "https://starwars.fandom.com/wiki/Overseer_(droid)"
-revision: 15390494
-archived: 2026-12-02
+revision: 15895636
+archived: 2026-12-21
 categories:
   - "[[Category - Infinite Empire individuals]]"
   - "[[Category - Legends articles]]"
@@ -51,7 +51,7 @@ In [[3956 BBY]], the amnesiac Revan returned to the Rakatan ruins with [[Bastila
 
 In *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*, the Overseer says that the Rakata left it on Dantooine more than 20,000 [[Standard year - Legends|years]] earlier, which [[Bastila Shan|Bastila]] says would make it "nearly 5,000 years older than the Republic itself." However, since the Republic was founded [[25,053 BBY|circa 25,000 BBY]] and *Knights of the Old Republic* takes place [[3956 BBY|circa 4,000 BBY]], this is apparently an error. This article assumes that the claim that the droid was 5,000 years older than the Republic is correct, placing it on Dantooine [[30,000 BBY|circa 30,000 BBY]].
 
-The droid also remarks that Revan and Bastila are "not of the slave species," implying that [[Human - Legends|Humans]] were not enslaved by the Infinite Empire, but this would later be contradicted by *[[Star Wars - Dawn of the Jedi|Star Wars: Dawn of the Jedi]]*.
+The droid also remarks that Revan and Bastila are "not of the slave species," implying that [[Human - Legends|Humans]] were not enslaved by the Infinite Empire, but this would later be contradicted by *[[The New Essential Chronology]]*, *[[The Essential Atlas]]*, and *[[Star Wars - Dawn of the Jedi|Star Wars: Dawn of the Jedi]]*.
 
 ## Appearances
 

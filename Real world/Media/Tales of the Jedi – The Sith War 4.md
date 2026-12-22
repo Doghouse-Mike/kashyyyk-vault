@@ -4,8 +4,8 @@ aliases:
   - "Tales of the Jedi - The Sith War 4"
   - "Tales of the Jedi: The Sith War 4: Jedi Holocaust"
 source: "https://starwars.fandom.com/wiki/Tales_of_the_Jedi_–_The_Sith_War_4"
-revision: 15805014
-archived: 2026-12-03
+revision: 15889893
+archived: 2026-12-21
 categories:
   - "[[Category - 1995 releases]]"
   - "[[Category - Legends media]]"
@@ -123,7 +123,7 @@ Events
 
 Locations
 
-| - [[Auril sector - Legends\|Auril sector]]   - [[Cron system]] (First appearance)     - [[Cron Cluster - Legends\|Cron Cluster]] (First appearance)       - [[Kemplex Nine]] (First appearance)     - [[Cron Drift - Legends\|Cron Drift]] - [[Coruscant - Legends\|Coruscant]] (Mentioned only) - [[Dominus' hut]] (First appearance) - [[Ossus - Legends\|Ossus]]   - [[Great Jedi Library - Legends\|Great Jedi Library]]   - [[Knossa - Legends\|Knossa]] | - [[Stenness Node]]   - [[Ambria system - Legends\|Stenness system]]     - [[Ambria - Legends\|Ambria]]       - [[Lake Natth]]       - [[Ambria Jedi Enclave\|Master Thon's compound]] - [[Yavin 4 - Legends\|Yavin 4]]   - [[Great Temple - Legends\|Great Temple]]   - [[Temple of Exar Kun]] |
+| - [[Auril sector - Legends\|Auril sector]]   - [[Cron system]] (First appearance)     - [[Cron Cluster - Legends\|Cron Cluster]] (First appearance)       - [[Unidentified dead moon (Cron system)\|Unidentified dead moon]] (First appearance)         - [[Kemplex Nine]] (First appearance) - [[Coruscant - Legends\|Coruscant]] (Mentioned only) - [[Dominus' hut]] (First appearance) - [[Ossus - Legends\|Ossus]]   - [[Great Jedi Library - Legends\|Great Jedi Library]]   - [[Knossa - Legends\|Knossa]] | - [[Stenness Node]]   - [[Ambria system - Legends\|Stenness system]]     - [[Ambria - Legends\|Ambria]]       - [[Lake Natth]]       - [[Ambria Jedi Enclave\|Master Thon's compound]] - [[Yavin 4 - Legends\|Yavin 4]]   - [[Great Temple - Legends\|Great Temple]]   - [[Temple of Exar Kun]] |
 | --- | --- |
 
 Organizations and titles

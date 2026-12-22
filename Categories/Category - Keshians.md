@@ -1,11 +1,21 @@
 ---
 title: "Category:Keshians"
+aliases:
+  - "Category:Keshians"
+source: "https://starwars.fandom.com/wiki/Category:Keshians"
+revision: 11993318
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Keshian]] individuals.
 
-# Keshians
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Keshianos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

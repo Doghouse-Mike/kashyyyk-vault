@@ -1,11 +1,17 @@
 ---
 title: "Category:Kilji Illumine technology"
+aliases:
+  - "Category:Kilji Illumine technology"
+source: "https://starwars.fandom.com/wiki/Category:Kilji_Illumine_technology"
+revision: 12639521
+archived: 2026-12-22
+categories:
+  - "[[Category - Kilji Illumine]]"
+  - "[[Category - Technology by faction]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kilji Illumine technology
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

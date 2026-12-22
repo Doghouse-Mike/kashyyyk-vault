@@ -10,8 +10,8 @@ aliases:
   - "Talespinning: Dark Horse Comics Gets Its Doctorate in Anthology with Star Wars Tales"
   - "The Passing of a Legend: Archie Goodwin"
 source: "https://starwars.fandom.com/wiki/The_Horse's_Mouth"
-revision: 15550102
-archived: 2026-12-03
+revision: 15889897
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars Insider departments]]"
 kind: "Media"
@@ -145,7 +145,7 @@ Events
 
 Locations
 
-| - [[Ambria - Legends\|Ambria]]   - [[Lake Natth]] - [[Coruscant - Legends\|Coruscant]]   - [[Galactic Museum - Legends\|Galactic Museum]] - [[Deneba - Legends\|Deneba]]   - [[Mount Meru (Deneba)\|Mount Meru]] - [[Empress Teta system - Legends\|Empress Teta system]]   - [[Empress Teta - Legends\|Empress Teta]]     - [[Cinnagar - Legends\|Cinnagar]]       - [[Iron Citadel - Legends\|Iron Citadel]]   - [[Kirrek]] - [[Foerost - Legends\|Foerost]] - [[Korriban - Legends\|Korriban]] - [[Kuar system - Legends\|Kuar system]]   - [[Kuar]]     - [[Plains of Harkul]] - [[Onderon - Legends\|Onderon]]   - [[Iziz - Legends\|Iziz]] - [[Ossus - Legends\|Ossus]]   - [[Gardens of T'alla - Legends\|Gardens of T'alla]]   - [[Knossa Spaceport - Legends\|Knossa Spaceport]] - [[Yavin 4 - Legends\|Yavin 4]] |
+| - [[Ambria - Legends\|Ambria]]   - [[Lake Natth]] - [[Coruscant - Legends\|Coruscant]]   - [[Galactic Museum - Legends\|Galactic Museum]] - [[Cron system]]   - [[Unidentified dead moon (Cron system)\|Unidentified dead moon]]     - [[Kemplex Nine]] - [[Deneba - Legends\|Deneba]]   - [[Mount Meru (Deneba)\|Mount Meru]] - [[Empress Teta system - Legends\|Empress Teta system]]   - [[Empress Teta - Legends\|Empress Teta]]     - [[Cinnagar - Legends\|Cinnagar]]       - [[Iron Citadel - Legends\|Iron Citadel]]   - [[Kirrek]] - [[Foerost - Legends\|Foerost]] - [[Korriban - Legends\|Korriban]] - [[Kuar system - Legends\|Kuar system]]   - [[Kuar]]     - [[Plains of Harkul]] - [[Onderon - Legends\|Onderon]]   - [[Iziz - Legends\|Iziz]] - [[Ossus - Legends\|Ossus]]   - [[Gardens of T'alla - Legends\|Gardens of T'alla]]   - [[Knossa Spaceport - Legends\|Knossa Spaceport]] - [[Yavin 4 - Legends\|Yavin 4]] |
 | --- |
 
 Organizations and titles
@@ -160,7 +160,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - *[[Golthar's Sky]]* - *[[Kemplex Nine]]* - *[[Kestrel Nova]]* - *[[Krath Enchanter]]* - *[[Lightside Explorer]]* |
+| - *[[Golthar's Sky]]* - *[[Kestrel Nova]]* - *[[Krath Enchanter]]* - *[[Lightside Explorer]]* |
 | --- |
 
 Weapons and technology

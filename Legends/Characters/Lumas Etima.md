@@ -3,8 +3,8 @@ title: "Lumas Etima"
 aliases:
   - "Etima"
 source: "https://starwars.fandom.com/wiki/Lumas_Etima"
-revision: 15879188
-archived: 2026-12-02
+revision: 15890114
+archived: 2026-12-21
 categories:
   - "[[Category - Boma Clan]]"
   - "[[Category - Humans]]"
@@ -73,6 +73,7 @@ An action figure of Lumas Etima was included in the [[Jedi Knight - Legends|Jedi
 
    [Jedi Casualties: Battle of Geonosis](https://web.archive.org/web/20100227232547/https://blogs.starwars.com/holocron/10) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/10) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - *[[Star Wars Annual 2013]]* (Picture only)
 - *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
 - [Meet the Geonosis Jedi](https://www.starwars.com/news/meet-the-geonosis-jedi) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20181002035905/https://www.starwars.com/news/meet-the-geonosis-jedi))

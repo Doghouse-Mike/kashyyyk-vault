@@ -7,8 +7,8 @@ aliases:
   - "Sidious's Imperial Museum"
   - "The Imperial Archive"
 source: "https://starwars.fandom.com/wiki/Imperial_Archives_(museum)/Legends"
-revision: 14998817
-archived: 2026-12-02
+revision: 15888065
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscant government buildings]]"
   - "[[Category - Galactic Empire locations]]"
@@ -38,7 +38,7 @@ tags:
 
 The **Imperial Archives** was a archival [[Museum - Legends|museum]] on the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]]. It held a small [[Cantina - Legends|cantina]] and [[Palpatine - Legends|Palpatine's]] vault with a [[Carbonite Sith Army holocron|mysterious]] [[Sith - Legends|Sith]] [[Holocron - Legends|holocron]] inside.[^FoC-1]
 
-The vault was perhaps the most heavily guarded room in the museum. Imperial [[Force Adept|Force Adepts]] as well as [[Emperor's Royal Guard - Legends|Royal Guards]] and elite [[Stormtrooper - Legends|Stormtrooper]] squads all guarded the room.[^FoC-1]
+The vault was perhaps the most heavily guarded room in the museum. [[Force Adept (Imperial)|Imperial Force Adepts]] as well as [[Emperor's Royal Guard - Legends|Royal Guards]] and elite [[Stormtrooper - Legends|Stormtrooper]] squads all guarded the room.[^FoC-1]
 
 Other rooms in the museum held scale models of different planets, like [[Felucia - Legends|Felucia]], [[Tatooine - Legends|Tatooine]], and [[Naboo - Legends|Naboo]]. There was a room filled with scale models of [[Galactic Empire - Legends|Imperial]] [[Imperial Army - Legends|armed forces]], like [[Dark Trooper - Legends|dark troopers]], [[All Terrain Armored Transport - Legends|AT-ATs]], and even a model of the [[Death Star II - Legends|second]] [[Death Star - Legends|Death Star]]. Many of these models could, when faced with threat, activate and fire at enemies. This happened to Silri when all three phases of Dark Troopers activated as she came near.[^FoC-1]
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Miyuki smuggler caches"
+aliases:
+  - "Category:Miyuki smuggler caches"
+source: "https://starwars.fandom.com/wiki/Category:Miyuki_smuggler_caches"
+revision: 14822746
+archived: 2026-12-22
+categories:
+  - "[[Category - Containers]]"
+  - "[[Category - Miyuki Trade League locations]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Miyuki smuggler caches
+Equipment and material caches used the [[Miyuki Trade League]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

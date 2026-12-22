@@ -3,8 +3,8 @@ title: "Utapauan Security Force"
 aliases:
   - "Dragonriders"
 source: "https://starwars.fandom.com/wiki/Utapauan_Security_Force"
-revision: 15777950
-archived: 2026-12-03
+revision: 15894254
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Military units]]"
@@ -27,22 +27,22 @@ tags:
 > | **General information** | |
 > | Military unit type | • Government organization[^FF1417-1]<br>• Fighting force[^FF1417-1] |
 > | **Organizational information** | |
-> | Strength | • [[Dactillion - Legends\|Dactillion]][^FF1417-1]<br>• **Dragonriders**[^CSWE-2]<br>• Pau'an warriors[^CharacterEncyclopedia-3]<br>• [[Varactyl - Legends\|Varactyl]][^FF1417-1] |
+> | Sub-units | [[Utapau Skyforce - Legends\|Utapau Skyforce]][^ROTS-ICS-2] |
 > | Location(s) | [[Utapau - Legends\|Utapau]][^FF1417-1] |
 > | **Other information** | |
 > | Affiliation | [[Galactic Republic - Legends\|Galactic Republic]][^CharacterEncyclopedia-3] |
 
-The **Utapau Security Forces** were the [[Planetary Security Forces]] for the Planet of [[Utapau - Legends|Utapau]].
+The **Utapauan Security Force** (**USF**), alternatively called the **Dragonriders**, was the [[Planetary Security Forces|planetary security force]] for the [[Outer Rim Territories - Legends|Outer Rim]] [[Planet - Legends|planet]] [[Utapau - Legends|Utapau]].
 
 ## Description
 
-The Utapauan Security Force (USF) was the primary military organization on [[Utapau - Legends|Utapau]], a planet composed of independent city-states.[^SEWE-TP-4][^FF1417-1] The USF was the only part of the government that remained active at all times, getting involved with visitors only when they posed a threat to the entire planet.[^SEWE-TP-4] All ranks of the USF were drawn from the [[Pau'an - Legends|Pau’an]],[^FF1417-1] a native [[Species - Legends|species]] of Utapau that represented the public face of the planet,[^Databank-5] while the [[Utai - Legends|Utai]],[^FF1417-1] another native species that comprised Utapau's working class,[^Databank-5] carried out the armed forces’ more menial and technical roles. The USF standardized the training and equipment of Utapau’s warriors, forming an effective fighting force. The USF maintained spacious stables for its cavalry, housing [[Dactillion - Legends|Dactillions]] and [[Varactyl - Legends|Varactyls]] in specialized stalls and storing armaments in dedicated racks and storerooms. Massed formations could deliver coordinated fire from behind shield walls, supported by snipers armed with blaster rifles such as the [[HB-9 rifle|Zenoti Arms HB-9]], with most of the USF’s equipment supplied by [[Zenoti Arms - Legends|Zenoti Arms]].[^FF1417-1]
+The Utapauan Security Force (USF) was the primary military organization on [[Utapau - Legends|Utapau]], a planet composed of independent city-states.[^SEWE-TP-4][^FF1417-1] The USF was the only part of the government that remained active at all times, getting involved with visitors only when they posed a threat to the entire planet.[^SEWE-TP-4] All ranks of the USF were drawn from the [[Pau'an - Legends|Pau’an]],[^FF1417-1] a native [[Species - Legends|species]] of Utapau that represented the public face of the planet,[^Databank-5] while the [[Utai - Legends|Utai]],[^FF1417-1] another native species that comprised Utapau's working class,[^Databank-5] carried out the armed forces’ more menial and technical roles. The USF standardized the training and equipment of Utapau’s warriors, forming an effective fighting force. The USF maintained spacious stables for its dragonriding cavalry, housing [[Dactillion - Legends|dactillions]] and [[Varactyl - Legends|varactyls]] in specialized stalls and storing armaments in dedicated racks and storerooms. Massed formations could deliver coordinated fire from behind shield walls, supported by snipers armed with blaster rifles such as the [[HB-9 rifle|Zenoti Arms HB-9]], with most of the USF’s equipment supplied by [[Zenoti Arms - Legends|Zenoti Arms]].[^FF1417-1]
 
 Utapauan warriors wore blood-red, multi-layered garments of heavy cloth reinforced with armor plates, which were originally made of bone but were later replaced with blaster-resistant metals. They carried traditional shields with two-pronged cutaways at the bottom that could lock together to form shield walls. The standard weapon of the USF was the [[Utapaun bident - Legends|Utapaun bident]], which combined a double [[Vibroblade - Legends|Vibroblade]] for close combat with a blaster for ranged attacks.[^FF1417-1]
 
 ## History
 
-During the Clone Wars, the USF defeated [[Grievous - Legends|General Grievous’]] droid army in [[Pau City - Legends|Pau City]].[^FF1417-1] When the [[Confederacy of Independent Systems - Legends|Confederacy]] invaded Utapau, the homemade USF [[Dreadnaught-class heavy cruiser - Legends|*Dreadnaught*-class heavy cruisers]] were destroyed[^SEWE-TP-4], and the [[Utapau Skyforce - Legends|Utapau Skyforce]] was forced into hiding in Utapau’s natural caverns or in deep space.[^ROTS-ICS-6] During the subsequent [[Battle of Utapau - Legends|Battle of Utapau]], the security force, led by [[Senin Vant - Legends|Senin Vant]], resurfaced and deployed [[Porax-38 starfighter|P-38 starfighters]] and dactillions against the [[Techno Union - Legends|Techno Union]] [[Mankvim-814 light interceptor - Legends|Mankvim-814 light interceptors]].[^ROTS-ICS-6] Following the battle, however, the [[Galactic Empire - Legends|Galactic Empire]] fully occupied the planet, and the USF’s remaining stock of weapons, armor, and equipment was confiscated and destroyed.[^FF1417-1]
+During the Clone Wars, the USF defeated [[Grievous - Legends|General Grievous’]] droid army in [[Pau City - Legends|Pau City]].[^FF1417-1] When the [[Confederacy of Independent Systems - Legends|Confederacy]] invaded Utapau, the homemade USF [[Dreadnaught-class heavy cruiser - Legends|*Dreadnaught*-class heavy cruisers]] were destroyed,[^SEWE-TP-4] and the [[Utapau Skyforce - Legends|Utapau Skyforce]] was forced into hiding in Utapau’s natural caverns or in deep space.[^ROTS-ICS-6] During the subsequent [[Battle of Utapau - Legends|Battle of Utapau]], the security force, led by [[Senin Vant - Legends|Senin Vant]], resurfaced and deployed [[Porax-38 starfighter|P-38 starfighters]] and dactillions against the [[Techno Union - Legends|Techno Union]] [[Mankvim-814 light interceptor - Legends|Mankvim-814 light interceptors]].[^ROTS-ICS-6] Following the battle, however, the [[Galactic Empire - Legends|Galactic Empire]] fully occupied the planet, and the USF’s remaining stock of weapons, armor, and equipment was confiscated and destroyed.[^FF1417-1]
 
 ## Behind the scenes
 
@@ -81,13 +81,13 @@ Concept design by [[Sang Jun Lee]][^BC68-9]
 - [Saga Edition Web Enhancement: The Pau'ans](https://web.archive.org/web/20071021083307/http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementpauans) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementpauans) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Dragonriders")
 - *[[Star Wars Character Encyclopedia]]*
-- [[The Official Star Wars Fact File Part 17|*The Official Star Wars Fact File Part* 17]] UTA 1-2: Utapaun Warrior Equipment
+- [[The Official Star Wars Fact File Part 17|*The Official Star Wars Fact File Part* 17]] UTA 1-2: Utapaun Warrior Equipment (First identified as Utapauan Security Force and USF)
 - [[The Official Star Wars Fact File Part 39|*The Official Star Wars Fact File Part* 39]] 19 BBY 25-30: The Battle of Utapau
 
 ## Notes and references
 
 [^FF1417-1]: [[The Official Star Wars Fact File Part 17|*The Official Star Wars Fact File Part* 17]] UTA 1-2: Utapaun Warrior Equipment
-[^CSWE-2]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 204 ("Dragonriders")
+[^ROTS-ICS-2]: *[[Star Wars - Revenge of the Sith Incredible Cross-Sections|Star Wars: Revenge of the Sith Incredible Cross-Sections]]*
 [^CharacterEncyclopedia-3]: *[[Star Wars Character Encyclopedia]]*
 [^SEWE-TP-4]: [Saga Edition Web Enhancement: The Pau'ans](https://web.archive.org/web/20071021083307/http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementpauans) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementpauans) is defunct)
 [^Databank-5]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Utapaun](https://web.archive.org/web/20110524233916/http://starwars.com/databank/species/utapaun/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/species/utapaun/index.html) is defunct)

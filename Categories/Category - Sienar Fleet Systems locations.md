@@ -1,11 +1,17 @@
 ---
 title: "Category:Sienar Fleet Systems locations"
+aliases:
+  - "Category:Sienar Fleet Systems locations"
+source: "https://starwars.fandom.com/wiki/Category:Sienar_Fleet_Systems_locations"
+revision: 15687589
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sienar Fleet Systems locations
+This category is for locations affiliated with [[Sienar Fleet Systems]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

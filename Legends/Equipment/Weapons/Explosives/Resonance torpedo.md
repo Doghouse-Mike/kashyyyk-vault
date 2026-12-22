@@ -3,8 +3,8 @@ title: "Resonance torpedo"
 aliases:
   - "Energy resonance torpedo"
 source: "https://starwars.fandom.com/wiki/Resonance_torpedo"
-revision: 15732094
-archived: 2026-12-03
+revision: 15886956
+archived: 2026-12-21
 categories:
   - "[[Category - Air-to-air missiles]]"
   - "[[Category - Legends articles]]"
@@ -57,9 +57,9 @@ Unlike [[Superlaser - Legends|superlaser]]-based superweapons, resonance torpedo
 
 Resonance torpedoes were conceptualized during the development of the [[DS-1 Orbital Battle Station - Legends|Death Star]] between [[19 BBY - Legends|19]] and [[0 BBY - Legends|0 BBY]], as a proposed weapons system for the immense battle station. These variants were significantly larger than the final version.
 
-Resonance torpedoes were developed around [[1 ABY - Legends|1 ABY]] at the [[Galactic Empire - Legends|Galactic Empire's]] hidden [[Maw Installation]]. Rogue Imperial [[Commander - Legends|Commander]] [[Rezi Soresh]] used his knowledge of the hidden facility to acquire three of the prototype weapons. After luring those responsible for his exile, the Imperial leader [[Anakin Skywalker - Legends|Darth Vader]], and the [[Alliance Fleet - Legends|Rebel Alliance starfleet]] to his outpost in the [[Sixela system - Legends|Sixela system]], Soresh launched three torpedoes at the system's star. The torpedoes did not travel at the speed of light, taking nearly three hours to start the chain reaction. The star went supernova, turning the system into a storm of [[Radiation - Legends|radiation]] and debris. The fleets escaped before the chain reaction, and Soresh was [[Death - Legends|killed]] by [[Han Solo - Legends|Han Solo]].[^RF-Uprising-2]
+Resonance torpedoes were developed around [[1 ABY - Legends|1 ABY]] at the [[Galactic Empire - Legends|Galactic Empire's]] hidden [[Maw Installation]]. Rogue Imperial [[Commander - Legends|Commander]] [[Rezi Soresh]] used his knowledge of the hidden facility to acquire three of the prototype weapons. After luring those responsible for his exile, the Imperial leader [[Anakin Skywalker - Legends|Darth Vader]], and the [[Alliance Fleet - Legends|Rebel Alliance starfleet]] to his outpost in the [[Sixela system - Legends|Sixela system]], Soresh launched three torpedoes at the system's [[Star - Legends|star]]. The torpedoes did not travel at the speed of light, taking nearly three hours to start the chain reaction. The star went supernova, turning the system into a storm of [[Radiation - Legends|radiation]] and debris. The fleets escaped before the chain reaction, and Soresh was [[Death - Legends|killed]] by [[Han Solo - Legends|Han Solo]].[^RF-Uprising-2]
 
-The [[Sun Crusher]] had eleven of these torpedoes. Seven were fired into the [[Cauldron Nebula - Legends|Cauldron Nebula]] to ignite a cluster of hot blue suns to destroy the [[Basilisk (Star Destroyer)|*Basilisk*]] and *[[Gorgon]]*. The *Basilisk* was destroyed due to being already damaged, but *Gorgon* escaped with reserve [[TIE - ln space superiority starfighter - Legends|TIE fighters]] and a seared hull. One was used to destroy the [[Carida system - Legends|Carida system]] while another was used to ignite a red dwarf and destroy a shipyard for [[Victory-class Star Destroyer - Legends|*Victory*-class Star Destroyers]].[^Jedi-Search-4]
+The [[Sun Crusher]] had eleven of these torpedoes. Seven were fired into the [[Cauldron Nebula - Legends|Cauldron Nebula]] to ignite a cluster of [[Blue supergiant|blue supergiant]] stars to destroy the [[Basilisk (Star Destroyer)|*Basilisk*]] and *[[Gorgon]]*. The *Basilisk* was destroyed due to being already damaged, but *Gorgon* escaped with reserve [[TIE - ln space superiority starfighter - Legends|TIE fighters]] and a seared hull. One was used to destroy the [[Carida system - Legends|Carida system]] while another was used to ignite a red dwarf and destroy a shipyard for [[Victory-class Star Destroyer - Legends|*Victory*-class Star Destroyers]].[^Jedi-Search-4]
 
 The final two were used in attempts to destroy, or at least disable, the [[Death Star prototype]] at the [[Battle of the Maw]] Installation. They were never seen again after the Sun Crusher followed the prototype Death Star into one of [[Maw Cluster - Legends|The Maw's]] black holes.[^Champions-of-the-Force-5]
 

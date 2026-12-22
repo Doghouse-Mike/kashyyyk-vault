@@ -1,11 +1,17 @@
 ---
 title: "Category:Starship-mounted blaster cannons"
+aliases:
+  - "Category:Starship-mounted blaster cannons"
+source: "https://starwars.fandom.com/wiki/Category:Starship-mounted_blaster_cannons"
+revision: 6469490
+archived: 2026-12-22
+categories:
+  - "[[Category - Blaster cannons]]"
+  - "[[Category - Starship weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starship-mounted blaster cannons
+[[Blaster cannon - Legends|Blaster cannons]] mounted on [[Starship - Legends|starships]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

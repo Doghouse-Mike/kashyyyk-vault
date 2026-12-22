@@ -1,11 +1,24 @@
 ---
 title: "Category:Starships of Darth Krayt's Galactic Empire"
+aliases:
+  - "Category:Starships of Darth Krayt's Galactic Empire"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_Darth_Krayt's_Galactic_Empire"
+revision: 14113866
+archived: 2026-12-22
+categories:
+  - "[[Category - Darth Krayt's Galactic Empire]]"
+  - "[[Category - Starships by affiliation]]"
+  - "[[Category - Starships of the Sith]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starships of [[Darth Krayt's Galactic Empire]].
 
-# Starships of Darth Krayt's Galactic Empire
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category%3DRaumschiffe_von_Darth_Krayts_Sith-Imperium)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

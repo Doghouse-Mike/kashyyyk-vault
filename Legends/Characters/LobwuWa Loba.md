@@ -1,15 +1,15 @@
 ---
 title: "LobwuWa Loba"
 source: "https://starwars.fandom.com/wiki/LobwuWa_Loba"
-revision: 15240081
-archived: 2026-12-02
+revision: 15893333
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Podracer pilots]]"
   - "[[Category - Tatooinians]]"
+  - "[[Category - Ualaq]]"
 homeworld:
   - "[[Tatooine - Legends]]"
 skin_color:

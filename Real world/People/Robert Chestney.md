@@ -4,8 +4,8 @@ aliases:
   - "Bob Chestney"
   - "Rob Chestney"
 source: "https://starwars.fandom.com/wiki/Robert_Chestney"
-revision: 15866383
-archived: 2026-12-03
+revision: 15904064
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Game screenwriters]]"
@@ -21,7 +21,7 @@ tags:
 > | Occupation | • Writer<br>• Game Developer |
 > | Companies | [[BioWare]] |
 
-‡ **Rob Chestney** is an employee of [[BioWare]] and one of the writers of *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*, a massively multiplayer online game. He also is the writer of the *[[Star Wars - The Old Republic, Threat of Peace|Star Wars: The Old Republic, Threat of Peace]]* webcomic, which tied into the [[Star Wars video games|video game]]. He also wrote *[[The Old Republic - Smuggler's Vanguard|The Old Republic: Smuggler's Vanguard]]*, a short story published exclusively on [[StarWars.com]] which told a story about an adventure of the [[Mirialan - Legends|Mirialan]] [[Smuggler - Legends|smuggler]] [[Hylo Visz]].
+**Robert Chestney** is an employee of [[BioWare]] and one of the writers of *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*, a massively multiplayer online game. He also is the writer of the *[[Star Wars - The Old Republic, Threat of Peace|Star Wars: The Old Republic, Threat of Peace]]* webcomic, which tied into the [[Star Wars video games|video game]]. He also wrote *[[The Old Republic - Smuggler's Vanguard|The Old Republic: Smuggler's Vanguard]]*, a short story published exclusively on [[StarWars.com]] which told a story about an adventure of the [[Mirialan - Legends|Mirialan]] [[Smuggler - Legends|smuggler]] [[Hylo Visz]].
 
 ## Works
 

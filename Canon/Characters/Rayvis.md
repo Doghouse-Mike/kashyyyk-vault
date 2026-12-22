@@ -1,8 +1,8 @@
 ---
 title: "Rayvis"
 source: "https://starwars.fandom.com/wiki/Rayvis"
-revision: 15818089
-archived: 2026-12-02
+revision: 15887127
+archived: 2026-12-21
 categories:
   - "[[Category - Bedlam Raiders members]]"
   - "[[Category - Canon articles]]"

@@ -1,11 +1,15 @@
 ---
 title: "Category:Skyfighter classes"
+aliases:
+  - "Category:Skyfighter classes"
+source: "https://starwars.fandom.com/wiki/Category:Skyfighter_classes"
+revision: 14107862
+archived: 2026-12-22
+categories:
+  - "[[Category - Atmospheric repulsorcraft models]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Skyfighter classes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

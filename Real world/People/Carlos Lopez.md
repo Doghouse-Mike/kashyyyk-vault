@@ -1,8 +1,8 @@
 ---
 title: "Carlos Lopez"
 source: "https://starwars.fandom.com/wiki/Carlos_Lopez"
-revision: 14230180
-archived: 2026-12-02
+revision: 15893061
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book colorists]]"
 kind: "People"
@@ -17,4 +17,5 @@ tags:
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Carlos_Lopez)
 - [Türkçe](https://starwarsturkiye.com/wiki/Carlos_Lopez)

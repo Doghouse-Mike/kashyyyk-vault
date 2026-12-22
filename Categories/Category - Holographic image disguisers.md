@@ -1,11 +1,18 @@
 ---
 title: "Category:Holographic image disguisers"
+aliases:
+  - "Category:Holographic image disguisers"
+source: "https://starwars.fandom.com/wiki/Category:Holographic_image_disguisers"
+revision: 6468705
+archived: 2026-12-21
+categories:
+  - "[[Category - Holographic technology]]"
+  - "[[Category - Stealth technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Holographic image disguisers
+This category is for [[Multispectrum disguise suite|holographic image disguisers]] and other [[Holoprojector - Legends|holoprojectors]] used for stealth purposes.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

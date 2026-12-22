@@ -1,8 +1,8 @@
 ---
 title: "Howlrunner (Theta Squadron)"
 source: "https://starwars.fandom.com/wiki/Howlrunner_(Theta_Squadron)"
-revision: 15673194
-archived: 2026-12-02
+revision: 15889534
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -35,7 +35,11 @@ tags:
 > ―Howlrunner explains her chosen nickname to Amara Kel
 >
 
-**Howlrunner**, often referred to as **Howl**, was a [[Gender|female]][^FACPOV-2] [[Human|human]][^USW-1] [[Imperial Starfighter Pilot|TIE fighter pilot]] who served the [[Galactic Empire]]. She flew a [[TIE - ln space superiority starfighter|TIE/ln space superiority starfighter]] in [[Theta Squadron (Galactic Empire)|Theta Squadron]] under the designation [[Theta Seven]]. During the [[Galactic Civil War]], she was romantically involved with fellow [[Squadron|squadron]] member [[Amara Kel]].[^FACPOV-2]
+**Howlrunner**, often referred to as **Howl**, was a [[Gender|female]][^FACPOV-2] [[Human|human]][^USW-1] [[Imperial Starfighter Pilot|TIE fighter pilot]] who served the [[Galactic Empire]]. She flew a [[TIE - ln space superiority starfighter|TIE/ln space superiority starfighter]] in [[Theta Squadron (Galactic Empire)|Theta Squadron]] under the designation [[Theta Seven]]. During the [[Galactic Civil War]], she was romantically involved with fellow [[Squadron|squadron]] member [[Amara Kel]], and participated in the hunt for the *[[Millennium Falcon]]* in the aftermath of the [[Battle of Hoth]]. Howlrunner was nearly eaten by the [[Exogorth|exogorth]] that inhabited the [[Hoth asteroid field]], and her and Kel were among the only survivors of the six Theta Squadron pilots who entered the [[Asteroid field|asteroid field]].[^FACPOV-2]
+
+## Behind the scenes
+
+Howlrunner was created for the short story "[[Amara Kel's Rules for TIE Pilot Survival (Probably)]]," written by [[Django Wexler]] and published in the [[2020]] anthology *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]*.[^FACPOV-2] The callsign "Howlrunner" had previously been used by [[Civé Rashon]], another female TIE pilot who originated from the [[Star Wars Legends|*Star Wars* Legends]] continuity, but Rashon flew for [[Obsidian Squadron]] instead of Theta Squadron. The reference book *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]* further established that Rashon was part of Obsidian Squadron during the Battle of Hoth, making the two separate characters.[^Pilots-3]
 
 ## Appearances
 
@@ -45,3 +49,4 @@ tags:
 
 [^USW-1]: *[[Ultimate Star Wars]]* establishes that the [[Imperial Starfighter Pilot|TIE fighter pilots]] of the [[Galactic Empire]] were all [[Human|humans]].
 [^FACPOV-2]: "[[Amara Kel's Rules for TIE Pilot Survival (Probably)]]" — *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]*
+[^Pilots-3]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*

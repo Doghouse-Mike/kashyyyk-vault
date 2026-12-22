@@ -1,8 +1,8 @@
 ---
 title: "Z-band"
 source: "https://starwars.fandom.com/wiki/Z-band"
-revision: 14499610
-archived: 2026-12-03
+revision: 15893637
+archived: 2026-12-21
 categories:
   - "[[Category - Communications]]"
   - "[[Category - Legends articles]]"
@@ -36,7 +36,7 @@ The Z-band's first and only appearance is in the short story "[[Interference]],"
 
 [^Interference-1]: [[Interference|"Interference"]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/fiction/interference20090929.html)) (content obsolete and backup link not available)
 [^KOTOR-47-2]: [[Knights of the Old Republic 47|*Knights of the Old Republic* 47]]
-[^JJM-notes-3]: [*Star Wars: "Interference"*](https://www.farawaypress.com/fiction/shortstories/sw-interference.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200114070348/https://www.farawaypress.com/fiction/shortstories/sw-interference.html))
+[^JJM-notes-3]: [*Star Wars: "Interference"*](https://www.farawaypress.com/fiction/shortstories/sw-interference.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200114070348/https://www.farawaypress.com/fiction/shortstories/sw-interference.html))
 [^KOTOR-1-4]: [[Knights of the Old Republic 1|*Knights of the Old Republic* 1]]
 
 In other languages

@@ -1,11 +1,22 @@
 ---
 title: "Category:Lucazec locations"
+aliases:
+  - "Category:Lucazec locations"
+source: "https://starwars.fandom.com/wiki/Category:Lucazec_locations"
+revision: 15135758
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Lucazec system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Lucazec]].
 
-# Lucazec locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Lucazec)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

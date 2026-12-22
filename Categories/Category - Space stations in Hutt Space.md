@@ -1,11 +1,19 @@
 ---
 title: "Category:Space stations in Hutt Space"
+aliases:
+  - "Category:Space stations in Hutt Space"
+source: "https://starwars.fandom.com/wiki/Category:Space_stations_in_Hutt_Space"
+revision: 14925040
+archived: 2026-12-22
+categories:
+  - "[[Category - Hutt Space structures]]"
+  - "[[Category - Space stations by region]]"
+  - "[[Category - Space stations in the Slice]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Space stations in Hutt Space
+This category is for [[Space station|space stations]] located in [[Hutt Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

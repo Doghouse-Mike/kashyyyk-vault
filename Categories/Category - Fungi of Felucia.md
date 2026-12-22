@@ -1,11 +1,18 @@
 ---
 title: "Category:Fungi of Felucia"
+aliases:
+  - "Category:Fungi of Felucia"
+source: "https://starwars.fandom.com/wiki/Category:Fungi_of_Felucia"
+revision: 15021897
+archived: 2026-12-21
+categories:
+  - "[[Category - Fungi by astronomical object]]"
+  - "[[Category - Fungi of the Outer Rim Territories]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fungi of Felucia
+This category is for [[Fungus|fungi]] of [[Felucia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

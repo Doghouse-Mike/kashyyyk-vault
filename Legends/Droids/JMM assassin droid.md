@@ -5,8 +5,8 @@ aliases:
   - "JMM espionage droid"
   - "JMM series droid"
 source: "https://starwars.fandom.com/wiki/JMM_assassin_droid"
-revision: 15773147
-archived: 2026-12-02
+revision: 15890201
+archived: 2026-12-21
 categories:
   - "[[Category - Assassin droid models]]"
   - "[[Category - Espionage and infiltration droid models]]"
@@ -27,7 +27,7 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Class | • [[Assassin droid - Legends\|Assassin droid]][^Barely-Tolerable-1]<br>• [[Espionage droid]][^Katarn-s-Tale-2] |
+> | Class | • [[Assassin droid - Legends\|Assassin droid]][^Barely-Tolerable-1]<br>• [[Espionage droid - Legends\|Espionage droid]][^Katarn-s-Tale-2] |
 > | **Technical specifications** | |
 > | Sensor color | • [[Color\|White]] and red [[Photoreceptor - Legends\|photoreceptors]][^JK-3]<br>• Directional audio [[Sensor - Legends\|sensor]][^FactFile-4]<br>• Infrared sensor[^FactFile-4]<br>• [[Holograph\|Holographic]] projector and recorder[^FactFile-4]<br>• Microscopic imager[^FactFile-4]<br>• [[Vocabulator - Legends\|Vocabulator]][^FactFile-4] |
 > | Plating color | Grey[^FactFile-4] |
@@ -83,7 +83,7 @@ During [[10 ABY - Legends|10 ABY]],[^TNEC-11] the [[Lumini pirates - Legends|Lum
 
 Droid information broker 8t88 had the head of a JMM droid.
 
-The assassin droid's head featured two [[Photoreceptor - Legends|photoreceptors]], one [[Color - Legends|red]] and one white.[^JK-3] Additionally, as a well-equipped [[Espionage droid|espionage droid]], its head included memory systems,[^Katarn-s-Tale-2] a [[Vocabulator - Legends|vocabulator]], an infrared [[Sensor - Legends|sensor]], a microscopic imager, a [[Holograph|holographic]] projector and recorder, and a directional audio sensor, all connected to a scanner plate.[^FactFile-4] Due to its collection of parts stored within, the JMM unit's grey head weighed ten [[Kilogram - Legends|kilos]].[^RA-10] The JMMs also included two [[Humanoid - Legends|humanoid]] arms that ended in five fingered hands.[^Queen-7]
+The assassin droid's head featured two [[Photoreceptor - Legends|photoreceptors]], one [[Color - Legends|red]] and one white.[^JK-3] Additionally, as a well-equipped [[Espionage droid - Legends|espionage droid]], its head included memory systems,[^Katarn-s-Tale-2] a [[Vocabulator - Legends|vocabulator]], an infrared [[Sensor - Legends|sensor]], a microscopic imager, a [[Holograph|holographic]] projector and recorder, and a directional audio sensor, all connected to a scanner plate.[^FactFile-4] Due to its collection of parts stored within, the JMM unit's grey head weighed ten [[Kilogram - Legends|kilos]].[^RA-10] The JMMs also included two [[Humanoid - Legends|humanoid]] arms that ended in five fingered hands.[^Queen-7]
 
 ## Behind the scenes
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Starships of Star Tours"
+aliases:
+  - "Category:Starships of Star Tours"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_Star_Tours"
+revision: 14107412
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Tours]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of Star Tours
+This category is for starships operated by [[Star Tours - Legends|Star Tours]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

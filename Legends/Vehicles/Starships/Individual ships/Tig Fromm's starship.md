@@ -1,17 +1,16 @@
 ---
 title: "Tig Fromm's starship"
 source: "https://starwars.fandom.com/wiki/Tig_Fromm's_starship"
-revision: 15446892
-archived: 2026-12-03
+revision: 15896810
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starships of the Fromm Gang]]"
-  - "[[Category - Transports]]"
 affiliation:
   - "[[Fromm Gang - Legends]]"
 armament:
-  - "Heavy"
-  - "Powerful laser"
+  - "Laser cannon (2)"
+  - "Experimental laser"
 owners:
   - "[[Tig Fromm]]"
 continuity: "Legends"
@@ -26,30 +25,50 @@ tags:
 > | | |
 > |---|---|
 > | **Technical specifications** | |
-> | Engine unit(s) | One large main [[Engine - Legends\|engine]][^Droids-UW-1] |
-> | Armament | • Heavy[^Droids-UW-1]<br>• Powerful [[Laser - Legends\|laser]][^Droids-UW-1] |
+> | Engine unit(s) | [[Engine - Legends\|Equipped]][^Droids-2-1] |
+> | Armament | • [[Laser cannon - Legends\|Laser cannon]] (2)[^Droids-2-1]<br>• Experimental [[Laser - Legends\|laser]][^Droids-2-1] |
 > | **Usage** | |
-> | Affiliation | [[Fromm Gang - Legends\|Fromm Gang]][^Droids-UW-1] |
-> | Owner(s) | [[Tig Fromm]][^Droids-UW-1] |
+> | Affiliation | [[Fromm Gang - Legends\|Fromm Gang]][^Droids-2-1] |
+> | Owner(s) | [[Tig Fromm]][^Droids-2-1] |
 
 > "*WOW! That's some scary–looking ship!*"
 >
-> ―Nikki Idd
+> ―Nikki Idd to Vik Idd
 >
 
-The [[Annoo-dat]] [[Gangster - Legends|gangster]] [[Tig Fromm]], one of the leaders of the [[Fromm Gang - Legends|Fromm Gang]] criminal organization, used a **starship** as [[Gender - Legends|his]] personal [[Realspace - Legends|space]] [[Transport - Legends|transport]]. The triangular-shaped [[Starship - Legends|starship]] was heavily armed and saw use during the early [[Standard year - Legends|years]] of the [[Galactic Empire - Legends|Galactic Empire]].
+The [[Annoo-dat]] [[Gangster - Legends|gangster]] [[Tig Fromm]], one of the leaders of the [[Fromm Gang - Legends|Fromm Gang]] criminal organization, used a [[Color - Legends|yellow]] and red **starship** around [[15 BBY - Legends|15 BBY]]. Despite the [[Starship - Legends|ship]] already being considered heavily armed, Fromm sought to increase its armament that [[Standard year - Legends|year]] when he attempted to force [[Lonn Idd]], [[Human - Legends|Human]] [[Scientist - Legends|scientist]], to install a powerful new [[Laser - Legends|laser]] that Lonn had developed.
 
 ## Description
 
-The [[Starship - Legends|starship]] of the [[Annoo-dat]] [[Gangster - Legends|gangster]] [[Tig Fromm]] had a basic shape that was a slightly triangulated red and yellow [[Color - Legends|colored]] disc with yellow landing gear on the underside. The ship had one large main [[Engine - Legends|engine]] with large blue and yellow fins on either side. The section of the ship situated on top of the disc was blue and yellow in color and had heavy armaments mounted on it.[^Droids-UW-1]
+> "*And you will install your new laser device on my ship! Lonn Idd*"\
+> "*I developed that laser to aid me in my droid research, not as a weapon.*"
+>
+> ―Tig Fromm and Lonn Idd
+>
+
+The [[Starship - Legends|starship]] of the [[Annoo-dat]] [[Gangster - Legends|gangster]] [[Tig Fromm]] was equipped with at least two large [[Laser cannon - Legends|laser cannon]] and considered to be heavily armed. Its main body was composed of a slightly triangular red and yellow [[Color - Legends|colored]] disc with landing gear on its underside, a single large [[Engine - Legends|engine]] at its rear and two large blue and yellow fins on either side. The section of the ship situated on top of the disc was blue and yellow in color.[^Droids-2-1]
 
 ## History
 
-Tig Fromm, one of the leaders of [[Fromm Gang - Legends|Fromm Gang]] crime organization, used the starship[^Droids-UW-1] during the [[Time - Legends|time]] of the [[Galactic Empire - Legends|Galactic Empire]] a few [[Standard year - Legends|years]] after the [[Clone Wars - Legends|Clone Wars]].[^Blog-2] Fromm once attempted to improve the ship's weaponry further by infiltrating the [[Lonn Idd's repair station|repair station]] of a [[Human - Legends|Human]] [[Scientist - Legends|scientist]] named [[Lonn Idd]], who was known for his [[Laser - Legends|laser]] expertise. There Fromm forced Idd to install the scientist's new powerful laser by holding his son and daughter, [[Vik Idd|Vik]] and [[Nikki Idd|Nikki]], respectively, as hostages. After the laser was installed, [[Protocol droid - Legends|protocol]] [[Droid - Legends|droid]] [[C-3PO - Legends|C-3PO]] and Vik managed to trap Fromm and his companions, who were handed over to the [[Law enforcement agency - Legends|authorities]] afterwards.[^Droids-UW-1]
+> "*Installation of the laser is nearly complete, Tig*"
+>
+> ―Vlix Oncard to Tig Fromm
+>
+
+![Tig Fromm (picture) was the owner of the starship|250](https://static.wikia.nocookie.net/starwars/images/2/21/Tig_Fromm.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Tig Fromm (picture) was the owner of the starship
+
+Tig Fromm (picture) was the owner of the starship
+
+Tig Fromm, one of the leaders of [[Fromm Gang - Legends|Fromm Gang]] crime organization, used the starship[^Droids-2-1] around [[15 BBY - Legends|15 BBY]],[^Droids-Re-animated-2] during the [[Imperial Era - Legends|reign]] of the [[Galactic Empire - Legends|Galactic Empire]]. Fromm once attempted to improve the ship's weaponry further by infiltrating the [[Lonn Idd's repair station|repair station]] of the [[Human - Legends|Human]] [[Scientist - Legends|scientist]] [[Lonn Idd]], who had developed a new type of laser as part of his [[Droid - Legends|droid]] research.[^Droids-2-1]
+
+Meanwhile, Lonn's children, [[Vik Idd]] and [[Nikki Idd]], returned home to the station with the [[Protocol droid - Legends|protocol droid]] [[C-3PO - Legends|C-3PO]] and the [[Astromech droid - Legends|astromech droid]] [[R2-D2 - Legends|R2-D2]] and noticed Fromm's scary looking ship in the station's [[Hangar - Legends|hangar]]. Soon after, Nikki was captured by Fromm's head of security, [[Vlix Oncard]], and used as a hostage to force the scientist to install the device. While the device was installed onto the ship C-3PO, R2-D2, and Vik plotted to free Nikki and Loon from the gang. After Lonn's laser was installed on the ship, the trio managed to captured the gang, who they later handed over to the [[Law enforcement agency - Legends|authorities]].[^Droids-2-1]
 
 ## Behind the scenes
 
-Tig Fromm's ship was introduced in the [[June]] [[1986]] [[Marvel Comics]] issue [[Droids (1986) 2|*Droids* (1986) 2]], which was written by [[David Manak|Dave Manak]] and drawn by [[John Romita Sr|John Romita Sr.]] In the comic, the ship was seen docked in Lonn Idd's repair station.
+Tig Fromm's ship first appeared in the [[Droids (1986) 2|second issue]] of the [[1986]] [[Star Wars - Droids (1986)|Star Wars: Droids]] [[Star Wars comic books|comic series]]. The issue was written by [[David Manak]], drawn by [[John Romita Sr|John Romita Sr.]], and published by [[Marvel Comics]][^Droids-2-1] on [[March 18]] of that year.[^Marvel-Age-3]
 
 ## Appearances
 
@@ -61,5 +80,6 @@ Tig Fromm's ship was introduced in the [[June]] [[1986]] [[Marvel Comics]] issue
 
 ## Notes and references
 
-[^Droids-UW-1]: [[Droids (1986) 2|*Droids* (1986) 2]]
-[^Blog-2]: The [[StarWars.com]] [[Star Wars - Blogs|Blog]] [[The Droids Re-Animated|*The Droids Re-Animated, Part 1*]] noted that the *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* series takes place [[15 BBY - Legends|15 years]] before the [[Battle of Yavin - Legends|Battle of Yavin]], or a few years after the [[Clone Wars - Legends|Clone Wars]] ended in [[19 BBY - Legends|19 BBY]], according to the reference book *[[The Essential Reader's Companion]]*
+[^Droids-2-1]: [[Droids (1986) 2|*Droids* (1986) 2]]
+[^Droids-Re-animated-2]: [[The Droids Re-Animated]]: [Part 1](https://web.archive.org/web/20190910031316/https://www.starwars.com/news/the-droids-re-animated-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-droids-re-animated-part-1) is obsolete)
+[^Marvel-Age-3]: *[[Marvel Age]]* 38

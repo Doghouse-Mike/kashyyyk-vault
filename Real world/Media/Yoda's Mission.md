@@ -1,8 +1,8 @@
 ---
 title: "Yoda's Mission"
 source: "https://starwars.fandom.com/wiki/Yoda's_Mission"
-revision: 15770646
-archived: 2026-12-03
+revision: 15889333
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -99,7 +99,7 @@ The three Jedi were soon picked up by Durango, who had arrived in the newly repa
 
 Brightstar ignites his new lightsaber.
 
-At the [[Kublop Springs]] festival, the locals watched and cheered as the younglings demonstrated their lightsaber skills. Brightstar and his friends arrived with the seeds, which Yoda revealed were rare [[Sparkle-fire seed|sparkle-fire seeds]], a symbol of friendship between the Jedi and the people of [[The galaxy|the galaxy]]. They celebrated the promise of young ones to grow up young and bright. As an [[Eclipse|eclipse]] of Tenoo's [[Tenoo's small moon|blue moon]] and [[Dedoon|red moon]] occurred, Yoda planted the seeds in a pot which quickly sprouted into a [[Plant|plant]] that let off colored [[Fireworks|fireworks]].
+At [[Kublop Springs]]'s [[Welcome Festival]], the locals watched and cheered as the younglings demonstrated their skill in a two-person lightsaber [[Form|form]]. Brightstar and his friends arrived with the seeds, which Yoda revealed were rare [[Sparkle-fire seed|sparkle-fire seeds]], a symbol of friendship between the Jedi and the people of [[The galaxy|the galaxy]]. They celebrated the promise of young ones to grow up young and bright. As an [[Eclipse|eclipse]] of Tenoo's [[Tenoo's small moon|blue moon]] and [[Dedoon|red moon]] occurred, Yoda planted the seeds in a pot which quickly sprouted into a [[Plant|plant]] that let off colored [[Fireworks|fireworks]].
 
 Later, Brightstar told Yoda that he had lost his lightsaber during the mission. Though he doubted his own abilities, Yoda reassured him that he made a selfless choice and gifted Brightstar his own [[Brightstar's second lightsaber|training lightsaber]], which he had wielded when he was Brightstar's age. Yoda told Brightstar that he would be a great Jedi one day. Brightstar then raised the [[Color|green]] lightsaber.
 
@@ -128,7 +128,7 @@ Droid models
 
 Events
 
-| - [[Republic Era]]   - [[High Republic Era]]     - [[Welcome Festival\|Kublop Springs festival]] (First appearance)     - [[Mission to retrieve the sparkle-fire seeds]] (First appearance) |
+| - [[Republic Era]]   - [[High Republic Era]]     - [[Welcome Festival]] (First appearance)     - [[Mission to retrieve the sparkle-fire seeds]] (First appearance) |
 | --- |
 
 Locations
@@ -158,7 +158,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Cane]] - [[Clothing]]   - [[Robe]]     - [[Jedi apparel]] - [[Crystal]] (Mentioned only) - [[Ear]] - [[Eye]] - [[Fireworks]] - [[Foodstuff]] - [[The Force]]   - [[Force power]]     - [[Force jump\|Force Jump]]     - [[Telekinesis]] - [[Galaxy]] - [[Hair]] - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]]     - "[[May the Force be with you]]"     - "[[Moof-milker]]"   - [[Gamorrean (language)\|Gamorrean language]]   - [[Poobian]]   - [[Writing]]     - [[Aurebesh]] - [[Limb]] - [[Mouth]] - [[Nose]] - [[Plasma]] |
+| - [[Cane]] - [[Clothing]]   - [[Robe]]     - [[Jedi apparel]] - [[Crystal]] (Mentioned only) - [[Ear]] - [[Eye]] - [[Fireworks]] - [[Foodstuff]] - [[The Force]]   - [[Force power]]     - [[Force jump\|Force Jump]]     - [[Telekinesis]] - [[Form\|Forms]] - [[Galaxy]] - [[Hair]] - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]]     - "[[May the Force be with you]]"     - "[[Moof-milker]]"   - [[Gamorrean (language)\|Gamorrean language]]   - [[Poobian]]   - [[Writing]]     - [[Aurebesh]] - [[Limb]] - [[Mouth]] - [[Nose]] - [[Plasma]] |
 | --- |
 
 ## Sources

@@ -1,11 +1,18 @@
 ---
 title: "Category:Sarumo locations"
+aliases:
+  - "Category:Sarumo locations"
+source: "https://starwars.fandom.com/wiki/Category:Sarumo_locations"
+revision: 15148233
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sarumo locations
+Locations on [[Sarumo]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

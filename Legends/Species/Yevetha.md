@@ -4,8 +4,8 @@ aliases:
   - "Yevethan"
   - "Yevethans"
 source: "https://starwars.fandom.com/wiki/Yevetha"
-revision: 15793088
-archived: 2026-12-03
+revision: 15894391
+archived: 2026-12-21
 categories:
   - "[[Category - Core Worlds sentient species]]"
   - "[[Category - Enslaved sentient species]]"
@@ -47,7 +47,7 @@ tags:
 > ―[[Nil Spaar]]
 >
 
-The **Yevetha** (pronounced /[jɛ'vəθə](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) were a lithe, skeletal [[Species - Legends|species]] indigenous to [[N'zoth (2)|N'zoth]] in the [[Koornacht Cluster - Legends|Koornacht Cluster]] in the [[Core Worlds - Legends|Core Worlds]], known for their xenophobia and death-centered culture.
+The **Yevetha** were a lithe, skeletal [[Species - Legends|species]] indigenous to [[N'zoth (2)|N'zoth]] in the [[Koornacht Cluster - Legends|Koornacht Cluster]] in the [[Core Worlds - Legends|Core Worlds]], known for their xenophobia and death-centered culture.
 
 ## Biology and appearance
 
@@ -228,4 +228,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Yevetha)
 
 - Related categories:
-- Yevetha
+- [[Category - Yevetha|Yevetha]]

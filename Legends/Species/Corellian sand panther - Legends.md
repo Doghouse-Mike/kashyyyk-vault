@@ -9,8 +9,8 @@ aliases:
   - "Razor cat"
   - "Sand panther"
 source: "https://starwars.fandom.com/wiki/Corellian_sand_panther/Legends"
-revision: 14977203
-archived: 2026-12-02
+revision: 15891295
+archived: 2026-12-21
 categories:
   - "[[Category - Carnivorous creatures]]"
   - "[[Category - Creatures of Corellia]]"
@@ -80,6 +80,7 @@ Sometime before [[4 ABY - Legends|4 ABY]] the [[Geranite - Legends|Geranite]] hu
 - [[Cat and Mouse (adventure)|Cat and Mouse]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20091016022844/http://www.wizards.com/default.asp?x=starwars/article/sw20040701adv)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20040701adv) is defunct)
 - *[[Star Wars - Jedi Starfighter|Star Wars: Jedi Starfighter]]* (Mentioned only)
 - [[Shatterpoint (novel)|*Shatterpoint*]] (and [[Shatterpoint (unabridged audiobook)|unabridged audiobook]]) (Mentioned only)
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - *[[Republic Commando - True Colors|Republic Commando: True Colors]]* (Mentioned only)
 - "[[Looking In - Memories|Looking In: Memories]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
 - *[[Yoda - Dark Rendezvous|Yoda: Dark Rendezvous]]* (and [[Yoda - Dark Rendezvous (unabridged audiobook)|unabridged audiobook]]) (Mentioned only)

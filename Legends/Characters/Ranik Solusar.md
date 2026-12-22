@@ -3,8 +3,8 @@ title: "Ranik Solusar"
 aliases:
   - "Ranik"
 source: "https://starwars.fandom.com/wiki/Ranik_Solusar"
-revision: 15805920
-archived: 2026-12-02
+revision: 15890108
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Jedi Purge victims]]"
@@ -109,6 +109,7 @@ Later that year, the character was referenced in *[[The New Essential Guide to C
    "[[Who's Who in the New Jedi Order]]" — [[Star Wars Insider 57|*Star Wars Insider* 57]]
 - *[[The New Essential Guide to Characters]]* (Under *Solusar, Kam*)
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 
 ## Notes and references
 

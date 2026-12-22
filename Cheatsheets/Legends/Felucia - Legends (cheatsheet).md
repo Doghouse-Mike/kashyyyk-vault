@@ -104,7 +104,7 @@ tags:
 > **Atmosphere:** Type I and Type II (Shu Mai's Compound)  
 > **Climate:** Hot and humid  
 > **Terrain:** Fungus forests  
-> **Fauna:** [[Acklay - Legends]], [[Manta (Felucia) - Legends]], [[Felucian ripper]], [[Gelagrub - Legends]], [[Kaaten]], [[Rancor - Legends]], [[Jungle rancor - Legends]], [[Sarlacc - Legends]] and 2 more  
+> **Fauna:** [[Acklay - Legends]], [[Manta (Felucia) - Legends]], [[Felucian ripper (2)]], [[Gelagrub - Legends]], [[Kaaten]], [[Rancor - Legends]], [[Jungle rancor - Legends]], [[Sarlacc - Legends]] and 2 more  
 > **Flora:** [[Nysillin - Legends]], [[Yerdua poison-spitter - Legends]]  
 
 > [!info] People & power

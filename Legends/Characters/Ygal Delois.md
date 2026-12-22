@@ -4,8 +4,8 @@ aliases:
   - "Delois"
   - "Ygal"
 source: "https://starwars.fandom.com/wiki/Ygal_Delois"
-revision: 15013396
-archived: 2026-12-03
+revision: 15896924
+archived: 2026-12-21
 categories:
   - "[[Category - Agents of the Galactic Empire]]"
   - "[[Category - Calians]]"
@@ -70,6 +70,10 @@ Not long thereafter, the Imperials used one such bomb to destroy the [[City - Le
 >
 > ―Ygal Delois
 >
+
+![Ygal Delois betrayed Aron Peacebringer.|230](https://static.wikia.nocookie.net/starwars/images/d/df/DeloisBetrayedAron.jpg/revision/latest/scale-to-width-down/800)
+
+Ygal Delois betrayed Aron Peacebringer.
 
 A longtime friend and companion of Aron Peacebringer, Ygal Delois was secretly covetous of all his friend had, and desired it for himself.[^marvel53-1] However, that was not the only reason for his betrayal: a self-proclaimed realist, Delois thought it a certainty that the Empire would rule over Shiva IV, and wanted to be on the correct side of the conflict. His ambition outweighed any allegiance to his people, and he was willing to sacrifice the heart of the Calian Confederacy, killing many of his fellow Calians, in order to take power.[^marvel54-2]
 

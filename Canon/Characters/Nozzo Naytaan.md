@@ -6,8 +6,8 @@ aliases:
   - "Naytaan"
   - "Nozzo Naytaan/Canon"
 source: "https://starwars.fandom.com/wiki/Nozzo_Naytaan"
-revision: 15817122
-archived: 2026-12-02
+revision: 15893003
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Starfighter Corps officers]]"
   - "[[Category - Canon articles]]"
@@ -52,7 +52,7 @@ tags:
 
 **Nozzo Naytaan** was a [[Human|human]] [[Gender|male]] [[Rebel pilot]] and [[Lieutenant|lieutenant]][^Rebel-Files-6] who served in the [[Galactic Civil War]]. A member of [[Red Squadron (Rebel Alliance)|Red Squadron]], he flew in the [[Battle of Scarif]] with the [[Callsign|callsign]] of [[Red Nine]]. Both from [[Corellia]], Naytaan and [[Lieutenant]] [[Attico Wred]], a fellow [[Alliance to Restore the Republic|Rebel]] [[Pilot|pilot]] who flew with [[Green Squadron (Rebel Alliance)|Green Squadron]] as [[Green Four]], had a friendly rivalry.[^SWROUVG-1] Just [[Standard day|days]] after the Battle of Scarif, Naytaan was [[Death|killed]] during the [[Battle of Yavin]].[^Duty-Roster-2]
 
-During the [[Imperialization]] of the [[Corellian Engineering Corporation]], Naytaan was a test pilot for the company. After learning that he would be assigned to test [[TIE - ln space superiority starfighter|TIE fighters]] for the [[Galactic Empire]], Naytaan fled and joined the Rebellion.[^SWROUVG-1] At some point after it's theft by Cassian Andor[^Star-Pilots-7] in [[4 BBY]],[^Andor-8] Lieutenant Nozzo Naytaan test flew the [[TIE Avenger prototype]] on [[Yavin 4]].[^Star-Pilots-7]
+During the [[Imperialization]] of the [[Corellian Engineering Corporation]], Naytaan was a test pilot for the company. After learning that he would be assigned to test [[TIE - ln space superiority starfighter|TIE fighters]] for the [[Galactic Empire]], Naytaan fled and joined the Rebellion.[^SWROUVG-1] At some point after its [[Theft of the TIE Avenger prototype|theft]] by [[Cassian Jeron Andor|Cassian Andor]][^Star-Pilots-7] in [[4 BBY]],[^Andor-8] Lieutenant Nozzo Naytaan test flew the [[TIE Avenger prototype]] on [[Yavin 4]].[^Star-Pilots-7]
 
 At some point prior to [[1 BBY]],[^Date-9] Naytaan was scheduled Shift Cycle 2 of an X-wing flight patrol mission accompanying fellow pilots [[Cadet|Cdt.]] [[Harb Binli]] ([[Red Seven]]) and [[Pedrin Gaul]] ([[Red Five]]). Their mission was to route from Yavin to [[Gordian Reach|Gordian]] Trace Relays, perform a flyby of surrounding space, then after verifying visual and sensor all clear, perform close uplink of passive relay recordings.[^Rebel-Files-6]
 

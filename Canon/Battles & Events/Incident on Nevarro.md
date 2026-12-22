@@ -4,8 +4,8 @@ aliases:
   - "Rescue of Grogu"
   - "Rescue of the Child"
 source: "https://starwars.fandom.com/wiki/Incident_on_Nevarro"
-revision: 15582450
-archived: 2026-12-02
+revision: 15886754
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 9 ABY]]"
   - "[[Category - Battles of Nevarro]]"

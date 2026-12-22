@@ -1,10 +1,10 @@
 ---
 title: "Bipopa Bogzider"
 source: "https://starwars.fandom.com/wiki/Bipopa_Bogzider"
-revision: 14971705
-archived: 2026-12-02
+revision: 15893299
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
+  - "[[Category - Aquala]]"
   - "[[Category - Cyborgs]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
@@ -22,7 +22,7 @@ tags:
 > | **Biographical information** | |
 > | Homeworld | [[Ando - Legends\|Ando]] |
 > | **Descriptive information** | |
-> | Species | [[Aquala - Legends\|Aquala]] [[Aqualish - Legends\|Aqualish]] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Aquala - Legends\|Aquala]]) |
 > | Gender | [[Gender - Legends\|Male]] |
 > | Cybernetics | One eye, one hand, and one leg |
 

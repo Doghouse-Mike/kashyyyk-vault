@@ -1,11 +1,18 @@
 ---
 title: "Category:Boz Pity locations"
+aliases:
+  - "Category:Boz Pity locations"
+source: "https://starwars.fandom.com/wiki/Category:Boz_Pity_locations"
+revision: 14927669
+archived: 2026-12-21
+categories:
+  - "[[Category - Boz Pity system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Boz Pity locations
+Locations on [[Boz Pity - Legends|Boz Pity]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

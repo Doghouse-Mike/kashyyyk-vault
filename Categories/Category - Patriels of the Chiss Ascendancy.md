@@ -1,11 +1,22 @@
 ---
 title: "Category:Patriels of the Chiss Ascendancy"
+aliases:
+  - "Category:Patriels of the Chiss Ascendancy"
+source: "https://starwars.fandom.com/wiki/Category:Patriels_of_the_Chiss_Ascendancy"
+revision: 12286531
+archived: 2026-12-22
+categories:
+  - "[[Category - Chiss Ascendancy political ranks]]"
+  - "[[Category - Civilian officials of the Chiss Ascendancy]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For [[Patriel|Patriels]] of the [[Chiss Ascendancy]]'s [[Chiss family|families]].
 
-# Patriels of the Chiss Ascendancy
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Chiss_Y%C3%BCkseli%C5%9Fi_Patrielleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

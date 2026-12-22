@@ -3,8 +3,8 @@ title: "The High Republic Adventures Phase III Annual"
 aliases:
   - "Star Wars: The High Republic Adventures Phase III Annual"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_Phase_III_Annual"
-revision: 15438370
-archived: 2026-12-03
+revision: 15906507
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon comic annuals]]"
@@ -25,7 +25,7 @@ tags:
 > | Writer | • [[Charles Soule]][^Dark-Horse-1]<br>• [[Rosemary Soule]][^Dark-Horse-1]<br>• [[Alyssa Wong]][^Dark-Horse-1]<br>• [[Zoraida Córdova]][^Dark-Horse-1]<br>• [[Cavan Scott]][^Dark-Horse-1]<br>• [[Justina Ireland]][^Dark-Horse-1] |
 > | Penciller | • [[Andy Duggan]][^Dark-Horse-1]<br>• [[Liana Kangas]][^Dark-Horse-1]<br>• [[Juan Samu]][^Issue-2]<br>• [[Nick Brokenshire]][^Dark-Horse-1]<br>• Colin Craker[^Dark-Horse-1] |
 > | Letterer | • [[Tyler Smith]][^Issue-2]<br>• [[Bobby Bradford]][^Issue-2] |
-> | Colorist | • [[Dan Jackson]][^Issue-2]<br>• Diana Sousa[^Issue-2]<br>• Juan Samu[^Issue-2]<br>• Vladamir Popov[^Issue-2]<br>• Kelly Fitpatrick[^Issue-2] |
+> | Colorist | • [[Dan Jackson]][^Issue-2]<br>• Diana Sousa[^Issue-2]<br>• [[Juan Samu]][^Issue-2]<br>• Vladamir Popov[^Issue-2]<br>• Kelly Fitzpatrick[^Issue-2] |
 > | Cover artist | • Eduardo Francisco[^Dark-Horse-1]<br>• Augusto Grillo[^Issue-2] |
 > | Editor | [[Spencer Cushing]][^Issue-2] |
 > | **Publication information** | |
@@ -36,7 +36,7 @@ tags:
 > | Series | *[[Star Wars - The High Republic\|Star Wars: The High Republic]]* ([[Phase III - Trials of the Jedi\|Phase III]])[^Dark-Horse-1] |
 > | Issue number | 2025 annual[^Dark-Horse-1] |
 
-***The High Republic Adventures Phase III Annual*** is an anthology annual published as part of the *[[Star Wars - The High Republic|Star Wars: The High Republic]]* multimedia project's [[Phase III - Trials of the Jedi|Phase III]]. The issue includes stories written by [[Charles Soule]], [[Rosemary Soule]], [[Alyssa Wong]], [[Zoraida Córdova]], [[Cavan Scott]], and [[Justina Ireland]]. The stories were illustrated by [[Andy Duggan]], [[Liana Kangas]], [[Juan Samu]], [[Nick Brokenshire]], Colin Craker, [[Dan Jackson]], Diana Sousa, Vladamir Popov, and Kelly Fitpatrick, and published by [[Dark Horse Comics]] on [[January 29]], [[2025]].
+***The High Republic Adventures Phase III Annual*** is an anthology annual published as part of the *[[Star Wars - The High Republic|Star Wars: The High Republic]]* multimedia project's [[Phase III - Trials of the Jedi|Phase III]]. The issue includes stories written by [[Charles Soule]], [[Rosemary Soule]], [[Alyssa Wong]], [[Zoraida Córdova]], [[Cavan Scott]], and [[Justina Ireland]]. The stories were illustrated by [[Andy Duggan]], [[Liana Kangas]], [[Juan Samu]], [[Nick Brokenshire]], Colin Craker, [[Dan Jackson]], Diana Sousa, Vladamir Popov, and Kelly Fitzpatrick, and published by [[Dark Horse Comics]] on [[January 29]], [[2025]].
 
 ## Publisher's summary
 
@@ -136,4 +136,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%A7%E1%83%95%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90:_%E1%83%97%E1%83%90%E1%83%95%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%A1%E1%83%90%E1%83%95%E1%83%9A%E1%83%94%E1%83%91%E1%83%98,_%E1%83%A4%E1%83%90%E1%83%96%E1%83%90_III:_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%98%E1%83%AC%E1%83%93%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98)
 
 - Related categories:
-- The High Republic Adventures Phase III Annual stories
+- [[Category - The High Republic Adventures Phase III Annual stories|The High Republic Adventures Phase III Annual stories]]

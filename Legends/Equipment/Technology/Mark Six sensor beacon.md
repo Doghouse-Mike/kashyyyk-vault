@@ -1,9 +1,10 @@
 ---
 title: "Mark Six sensor beacon"
 source: "https://starwars.fandom.com/wiki/Mark_Six_sensor_beacon"
-revision: 15397147
-archived: 2026-12-02
+revision: 15895980
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Carbanti United Electronics products]]"
   - "[[Category - Communications sensors]]"
   - "[[Category - Drone models]]"

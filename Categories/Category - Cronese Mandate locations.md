@@ -1,15 +1,25 @@
 ---
 title: "Category:Cronese Mandate locations"
+aliases:
+  - "Category:Cronese Mandate locations"
+source: "https://starwars.fandom.com/wiki/Category:Cronese_Mandate_locations"
+revision: 15087629
+archived: 2026-12-21
+categories:
+  - "[[Category - Tion Cluster locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Cronese Mandate - Legends|Cronese Mandate]].
 
-# Cronese Mandate locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (64)
+## Pages in this category (69)
 
 - [[Algor]]
 - [[Algor system]]
@@ -25,6 +35,11 @@ tags:
 - [[Barancar]]
 - [[Barancar system]]
 - [[Barancar system - Legends|Barancar system/Legends]]
+- [[Category - Arcan IV locations|Category:Arcan IV locations]]
+- [[Category - Argai locations|Category:Argai locations]]
+- [[Category - Corvus locations|Category:Corvus locations]]
+- [[Category - Duinarbulon locations|Category:Duinarbulon locations]]
+- [[Category - Panna system locations|Category:Panna system locations]]
 - [[Chandaar]]
 - [[Chandaar system]]
 - [[Chandaar system - Legends|Chandaar system/Legends]]

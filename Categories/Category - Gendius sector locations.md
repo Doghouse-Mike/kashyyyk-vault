@@ -1,11 +1,18 @@
 ---
 title: "Category:Gendius sector locations"
+aliases:
+  - "Category:Gendius sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Gendius_sector_locations"
+revision: 14904149
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gendius sector locations
+Locations in the [[Gendius sector - Legends|Gendius sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

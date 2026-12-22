@@ -1,15 +1,28 @@
 ---
 title: "Category:Shipwrights"
+aliases:
+  - "Category:Shipwrights"
+source: "https://starwars.fandom.com/wiki/Category:Shipwrights"
+revision: 13185932
+archived: 2026-12-22
+categories:
+  - "[[Category - Vehicle manufacturing companies]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is a category for **shipwrights**.
 
-# Shipwrights
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Schiffbauunternehmen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Constructores_de_naves_estelares)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%94%E1%83%9B%E1%83%97%E1%83%9B%E1%83%A8%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Gemi_yap%C4%B1mc%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (204)
+## Pages in this category (208)
 
 - [[Aavman Extravagance]]
 - [[Alderaan Royal Engineers]]
@@ -34,6 +47,10 @@ tags:
 - [[Buuper Torsckil Abbey Devices - Legends|Buuper Torsckil Abbey Devices/Legends]]
 - [[Byblos Drive Yards]]
 - [[Byblos Drive Yards - Legends|Byblos Drive Yards/Legends]]
+- [[Category - Confederacy of Independent Systems shipwrights|Category:Confederacy of Independent Systems shipwrights]]
+- [[Category - Galactic Empire shipwrights|Category:Galactic Empire shipwrights]]
+- [[Category - Galactic Republic shipwrights|Category:Galactic Republic shipwrights]]
+- [[Category - Shipyard companies|Category:Shipyard companies]]
 - [[Celestial Industries]]
 - [[Cindev]]
 - [[Ckratar Crafts]]

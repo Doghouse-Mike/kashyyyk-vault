@@ -1,11 +1,15 @@
 ---
 title: "Category:Members of Surat Nuat's gang"
+aliases:
+  - "Category:Members of Surat Nuat's gang"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_Surat_Nuat's_gang"
+revision: 15015683
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals by faction]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of Surat Nuat's gang
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

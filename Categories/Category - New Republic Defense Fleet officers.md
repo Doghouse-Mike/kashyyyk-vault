@@ -1,15 +1,27 @@
 ---
 title: "Category:New Republic Defense Fleet officers"
+aliases:
+  - "Category:New Republic Defense Fleet officers"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_Defense_Fleet_officers"
+revision: 11949502
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic Defense Fleet personnel]]"
+  - "[[Category - New Republic Defense Force officers]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals having held commissioned rank in the [[New Republic Defense Fleet - Legends|New Republic Defense Fleet]].
 
-# New Republic Defense Fleet officers
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category:Flottenoffiziere_der_Neuen_Republik)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%97%E1%83%90%E1%83%95%E1%83%93%E1%83%90%E1%83%AA%E1%83%95%E1%83%98%E1%83%A1_%E1%83%A4%E1%83%9A%E1%83%9D%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A4%E1%83%98%E1%83%AA%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (107)
+## Pages in this category (109)
 
 - [[Ackdool]]
 - [[Alinda Solaris]]
@@ -21,6 +33,8 @@ tags:
 - [[Baysee]]
 - [[Bril Parry]]
 - [[Bylsma (New Republic)]]
+- [[Category - New Republic Defense Fleet admirals|Category:New Republic Defense Fleet admirals]]
+- [[Category - New Republic Defense Fleet captains|Category:New Republic Defense Fleet captains]]
 - [[Cho P'qun]]
 - [[Colton (FarStar crewmember)]]
 - [[Colton (Home One)]]

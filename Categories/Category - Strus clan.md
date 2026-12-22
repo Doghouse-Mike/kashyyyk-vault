@@ -1,11 +1,21 @@
 ---
 title: "Category:Strus clan"
+aliases:
+  - "Category:Strus clan"
+source: "https://starwars.fandom.com/wiki/Category:Strus_clan"
+revision: 12276403
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminal organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Articles relating to the [[Strus clan]]
 
-# Strus clan
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Strus_klan%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

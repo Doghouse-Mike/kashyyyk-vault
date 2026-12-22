@@ -4,8 +4,8 @@ aliases:
   - "Orvax Four"
   - "Ovrax IV"
 source: "https://starwars.fandom.com/wiki/Orvax_IV"
-revision: 15785287
-archived: 2026-12-02
+revision: 15893914
+archived: 2026-12-21
 categories:
   - "[[Category - Dalchon sector locations]]"
   - "[[Category - Galactic Empire planets]]"
@@ -112,6 +112,7 @@ On the Outer Rim map of [[Star Wars - The Essential Atlas Online Companion|*The 
    "[[Who's Who in the Max Rebo Band]]" — [[Star Wars Insider 67|*Star Wars Insider* 67]] (First identified as Orvax IV)
 - [Star Wars Galaxy Map](https://www.darkhorse.com/Features/Desktops/547/Star-Wars-Galaxy-Map) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20101215140239/https://www.darkhorse.com/Features/Desktops/547/Star-Wars-Galaxy-Map))
 - *[[Star Wars - The Ultimate Visual Guide - Special Edition|Star Wars: The Ultimate Visual Guide: Special Edition]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
@@ -136,4 +137,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Orvax_IV)
 
 - Related categories:
-- Orvax IV locations
+- [[Category - Orvax IV locations|Orvax IV locations]]

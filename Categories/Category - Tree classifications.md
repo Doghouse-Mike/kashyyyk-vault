@@ -1,11 +1,18 @@
 ---
 title: "Category:Tree classifications"
+aliases:
+  - "Category:Tree classifications"
+source: "https://starwars.fandom.com/wiki/Category:Tree_classifications"
+revision: 14985194
+archived: 2026-12-22
+categories:
+  - "[[Category - Botanical classifications]]"
+  - "[[Category - Trees]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tree classifications
+This category is for the various types and classifications of [[Tree|trees]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

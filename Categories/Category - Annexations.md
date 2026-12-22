@@ -1,11 +1,17 @@
 ---
 title: "Category:Annexations"
+aliases:
+  - "Category:Annexations"
+source: "https://starwars.fandom.com/wiki/Category:Annexations"
+revision: 11481535
+archived: 2026-12-21
+categories:
+  - "[[Category - Conflicts by type]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Annexations
+This category is for annexations.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

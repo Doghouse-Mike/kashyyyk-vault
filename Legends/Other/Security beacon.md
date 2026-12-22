@@ -1,9 +1,10 @@
 ---
 title: "Security beacon"
 source: "https://starwars.fandom.com/wiki/Security_beacon"
-revision: 15136897
-archived: 2026-12-03
+revision: 15895988
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Security countermeasures]]"
 continuity: "Legends"

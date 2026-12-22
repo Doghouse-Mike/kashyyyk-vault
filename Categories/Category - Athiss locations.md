@@ -1,11 +1,18 @@
 ---
 title: "Category:Athiss locations"
+aliases:
+  - "Category:Athiss locations"
+source: "https://starwars.fandom.com/wiki/Category:Athiss_locations"
+revision: 15139389
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Sith Worlds locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Athiss locations
+This page contains locations on the [[Planet - Legends|planet]] [[Athiss - Legends|Athiss]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

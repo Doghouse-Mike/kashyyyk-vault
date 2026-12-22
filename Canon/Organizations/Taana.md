@@ -1,8 +1,8 @@
 ---
 title: "Taana"
 source: "https://starwars.fandom.com/wiki/Taana"
-revision: 15882937
-archived: 2026-12-03
+revision: 15890361
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Planetary cultural groups]]"
@@ -30,3 +30,7 @@ tags:
 ## Notes and references
 
 [^SWGR-1]: *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%BF%E3%82%A2%E3%83%8A)

@@ -1,11 +1,17 @@
 ---
 title: "Category:Omwati"
+aliases:
+  - "Category:Omwati"
+source: "https://starwars.fandom.com/wiki/Category:Omwati"
+revision: 12000542
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Omwati
+This category is for members of the [[Omwati - Legends|Omwati]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

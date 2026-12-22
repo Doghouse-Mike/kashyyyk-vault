@@ -1,14 +1,14 @@
 ---
 title: "Weirla"
 source: "https://starwars.fandom.com/wiki/Weirla"
-revision: 15605705
-archived: 2026-12-03
+revision: 15893366
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with she - her pronouns]]"
+  - "[[Category - Ualaq]]"
 skin_color:
   - "Grey"
 continuity: "Canon"

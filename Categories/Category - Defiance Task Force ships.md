@@ -1,11 +1,22 @@
 ---
 title: "Category:Defiance Task Force ships"
+aliases:
+  - "Category:Defiance Task Force ships"
+source: "https://starwars.fandom.com/wiki/Category:Defiance_Task_Force_ships"
+revision: 14105749
+archived: 2026-12-21
+categories:
+  - "[[Category - Starships of the Alliance to Restore the Republic]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Starship - Legends|starships]] of the [[Defiance Task Force]].
 
-# Defiance Task Force ships
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Defiance_G%C3%B6rev_G%C3%BCc%C3%BC_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

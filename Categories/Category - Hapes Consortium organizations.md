@@ -1,16 +1,26 @@
 ---
 title: "Category:Hapes Consortium organizations"
+aliases:
+  - "Category:Hapes Consortium organizations"
+source: "https://starwars.fandom.com/wiki/Category:Hapes_Consortium_organizations"
+revision: 11573129
+archived: 2026-12-21
+categories:
+  - "[[Category - Hapes Consortium]]"
+  - "[[Category - Organizations by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hapes Consortium organizations
+This category is for all organizations of the [[Hapes Consortium]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (10)
+## Pages in this category (13)
 
+- [[Category - Hapan families|Category:Hapan families]]
+- [[Category - Hapan Security|Category:Hapan Security]]
+- [[Category - Hapes Consortium military|Category:Hapes Consortium military]]
 - [[Hapan Royal Communications Authority]]
 - [[Hapan Royal Court]]
 - [[Hapan Royal Guard]]

@@ -1,11 +1,21 @@
 ---
 title: "Category:Echo Squadron personnel"
+aliases:
+  - "Category:Echo Squadron personnel"
+source: "https://starwars.fandom.com/wiki/Category:Echo_Squadron_personnel"
+revision: 12279963
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance Starfighter Corps personnel]]"
+  - "[[Category - New Republic Starfighter Corps personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for all members of [[Echo Squadron]].
 
-# Echo Squadron personnel
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Akis_Filosu_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

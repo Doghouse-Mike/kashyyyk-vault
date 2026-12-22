@@ -3,8 +3,8 @@ title: "January 26"
 aliases:
   - "Jan 26"
 source: "https://starwars.fandom.com/wiki/January_26"
-revision: 15861230
-archived: 2026-12-02
+revision: 15894516
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,9 +13,10 @@ tags:
 ---
 **January 26** is the 26th day of the year. There are 339 days remaining (340 in leap years).
 
+- [[1940s#1949|1949]] – [[Derek Holt]] is born.[^Derek-Holt-1]
 - [[1979]] – [[Yoon Ha Lee]] is born.
 - [[1985]] – [[Return of the Jedi Weekly 84|*Return of the Jedi Weekly* 84]] published.
-- [[1992]] – [[Mercedes Varnado]] is born.[^Mercedes-Varnado-1]
+- [[1992]] – [[Mercedes Varnado]] is born.[^Mercedes-Varnado-2]
 - [[1995]] – [[Pat Welsh]] dies.
 - [[2000]] – [[Star Wars (1998) 14|*Star Wars* (1998) 14]] published.
 - [[2006]] – [[Len Carlson]] dies.
@@ -23,7 +24,7 @@ tags:
 - 2010 – [[The Dark Times (Star Wars Miniatures)|*Star Wars Miniatures: The Dark Times*]] released.
 - [[2011]] – [[Darth Vader and the Lost Command 1|*Darth Vader and the Lost Command* 1]] published.
 - 2011 – [[Legacy — War 2|*Legacy — War* 2]] published.
-- [[2012]] – [[Ian Abercrombie]] dies.[^Ian-Abercrombie-2]
+- [[2012]] – [[Ian Abercrombie]] dies.[^Ian-Abercrombie-3]
 - [[2013]] – "[[Shades of Reason]]" airs on [[Cartoon Network]].
 - [[2016]] – *[[Lords of the Sith]]* paperback published.
 - [[2020]] – "[[The Escape (episode)|The Escape]]" airs on [[Disney Channel]].
@@ -41,8 +42,9 @@ tags:
 
 ## Notes and references
 
-[^Mercedes-Varnado-1]: [Profile - Mercedes Mone](https://www.espn.in/wwe/story/_/id/17173311/wwe-profile-page-sasha-banks) on [ESPN](https://en.wikipedia.org/wiki/ESPN)'s [official website](https://www.espn.in) (**January 26**, [[2024]]) ([backup link](https://web.archive.org/web/20221025233526/https://www.espn.in/wwe/story/_/id/17173311/wwe-profile-page-sasha-banks))
-[^Ian-Abercrombie-2]: [Ian Abercrombie, Who Played the Boss on 'Seinfeld,' Dies at 77](http://www.nytimes.com/2012/02/01/arts/television/ian-abercrombie-elaines-boss-on-seinfeld-dies-at-77.html) by [The Associated Press](https://en.wikipedia.org/wiki/Associated_Press) on [*The New York Times*](https://en.wikipedia.org/wiki/The_New_York_Times) ([[February 1]], [[2012]]) ([backup link](https://web.archive.org/web/20120201101333/http://www.nytimes.com/2012/02/01/arts/television/ian-abercrombie-elaines-boss-on-seinfeld-dies-at-77.html))
+[^Derek-Holt-1]: [2018-20 J2 Cards Classic Rock #909 Derek Holt](https://www.tcdb.com/ViewCard.cfm/sid/195449/cid/14676204/2018-20-J2-Cards-Classic-Rock-909-Derek-Holt) on the [Trading Card Database](https://tcdb.com) ([backup link](https://web.archive.org/web/20261211154046/https://www.tcdb.com/ViewCard.cfm/sid/195449/cid/14676204/2018-20-J2-Cards-Classic-Rock-909-Derek-Holt))
+[^Mercedes-Varnado-2]: [Profile - Mercedes Mone](https://www.espn.in/wwe/story/_/id/17173311/wwe-profile-page-sasha-banks) on [ESPN](https://en.wikipedia.org/wiki/ESPN)'s [official website](https://www.espn.in) (**January 26**, [[2024]]) ([backup link](https://web.archive.org/web/20221025233526/https://www.espn.in/wwe/story/_/id/17173311/wwe-profile-page-sasha-banks))
+[^Ian-Abercrombie-3]: [Ian Abercrombie, Who Played the Boss on 'Seinfeld,' Dies at 77](http://www.nytimes.com/2012/02/01/arts/television/ian-abercrombie-elaines-boss-on-seinfeld-dies-at-77.html) by [The Associated Press](https://en.wikipedia.org/wiki/Associated_Press) on [*The New York Times*](https://en.wikipedia.org/wiki/The_New_York_Times) ([[February 1]], [[2012]]) ([backup link](https://web.archive.org/web/20120201101333/http://www.nytimes.com/2012/02/01/arts/television/ian-abercrombie-elaines-boss-on-seinfeld-dies-at-77.html))
 
 ## External links
 

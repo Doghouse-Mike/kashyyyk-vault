@@ -1,11 +1,23 @@
 ---
 title: "Category:Sector Armies"
+aliases:
+  - "Category:Sector Armies"
+source: "https://starwars.fandom.com/wiki/Category:Sector_Armies"
+revision: 11974111
+archived: 2026-12-22
+categories:
+  - "[[Category - Grand Army of the Republic units]]"
+  - "[[Category - Imperial military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sector Army|Sector Armies]] of the [[Grand Army of the Republic]] and later the [[Imperial Military]].
 
-# Sector Armies
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Ej%C3%A9rcitos_de_Sector)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sekt%C3%B6r_Ordular%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

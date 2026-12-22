@@ -4,8 +4,8 @@ aliases:
   - "Dauntless (Imperial II-class)"
   - "Dauntless (Imperial-class Star Destroyer)"
 source: "https://starwars.fandom.com/wiki/Dauntless_(Imperial-class)"
-revision: 15446393
-archived: 2026-12-02
+revision: 15904323
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial II-class Star Destroyers]]"
@@ -70,7 +70,7 @@ The ***Dauntless*** was an[^Battlefront-II-1] [[Imperial II-class Star Destroyer
 
 ## Behind the scenes
 
-The *Dauntless* first appeared in *[[Star Wars Battlefront II]]*, a [[Canon|canon]] [[Star Wars video games|video game]] that was developed by [[DICE]], [[Motive Studios]], and [[Criterion Games]] and published by [[Electronic Arts]] on [[November 17]], [[2017]].[^Battlefront-II-1] The *Dauntless* shares its name with the [[Imperial I-class Star Destroyer|*Imperial I*-class Star Destroyer]] [[Dauntless (Imperial I-class)|*Dauntless*]][^Rogue-One-VD-5] that appeared in the [[2016]] live-action film *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*.[^Rogue-One-6] *[[Star Wars - Timelines|Star Wars: Timelines]]* depicts the *Dauntless* with an image used to represent an *Imperial II*-class Star Destroyer by the "[[Starships of the Empire and the Rebellion]]" issue of [[De Agostini]]'s [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]].[^Note-2]
+The *Dauntless* first appeared in *[[Star Wars Battlefront II]]*, a [[Canon|canon]] [[Star Wars video games|video game]] that was developed by [[DICE]], [[Motive Studios]], and [[Criterion Games]] and published by [[Electronic Arts]] on [[November 17]], [[2017]].[^Battlefront-II-1] The *Dauntless* shares its name with the [[Imperial I-class Star Destroyer|*Imperial I*-class Star Destroyer]] [[Dauntless (Imperial I-class)|*Dauntless*]][^Rogue-One-VD-5] that appeared in the [[2016]] live-action film *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*.[^Rogue-One-6] *[[Star Wars - Timelines|Star Wars: Timelines]]* depicts the *Dauntless* with an image used to represent an *Imperial II*-class Star Destroyer by the "[[Starships of the Empire and the Rebellion]]" issue of [[DeAgostini|De Agostini]]'s [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]].[^Note-2]
 
 ## Appearances
 

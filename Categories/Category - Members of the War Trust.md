@@ -1,11 +1,17 @@
 ---
 title: "Category:Members of the War Trust"
+aliases:
+  - "Category:Members of the War Trust"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_the_War_Trust"
+revision: 13461278
+archived: 2026-12-22
+categories:
+  - "[[Category - Members of Republic Strategic High Command]]"
+  - "[[Category - Republic Army generals]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of the War Trust
+Members of the [[War Trust]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Dob Moomo"
 aliases:
   - "Dob"
 source: "https://starwars.fandom.com/wiki/Dob_Moomo"
-revision: 14386420
-archived: 2026-12-02
+revision: 15893544
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Ithorians]]"
@@ -84,8 +84,8 @@ Dob, just like his brother Del, was obsessed with weapons of all kinds. They rar
 ## Notes and references
 
 [^KOTORCG-1]: *[[Knights of the Old Republic Campaign Guide]]*
-[^Faraway-KotOR-11-2]: [*Star Wars: Knights of the Old Republic #11*](https://www.farawaypress.com/comics/swknights/swkotor11.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160309172335/https://www.farawaypress.com/comics/swknights/swkotor11.html))
-[^Faraway-KotOR-12-3]: [*Star Wars: Knights of the Old Republic #12*](https://www.farawaypress.com/comics/swknights/swkotor12.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20151103160243/https://www.farawaypress.com/comics/swknights/swkotor12.html))
+[^Faraway-KotOR-11-2]: [*Star Wars: Knights of the Old Republic #11*](https://www.farawaypress.com/comics/swknights/swkotor11.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160309172335/https://www.farawaypress.com/comics/swknights/swkotor11.html))
+[^Faraway-KotOR-12-3]: [*Star Wars: Knights of the Old Republic #12*](https://www.farawaypress.com/comics/swknights/swkotor12.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20151103160243/https://www.farawaypress.com/comics/swknights/swkotor12.html))
 
 In other languages
 

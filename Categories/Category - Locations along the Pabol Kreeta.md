@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations along the Pabol Kreeta"
+aliases:
+  - "Category:Locations along the Pabol Kreeta"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Pabol_Kreeta"
+revision: 15685767
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Pabol Kreeta
+This category is for locations on the [[Pabol Kreeta - Legends|Pabol Kreeta]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

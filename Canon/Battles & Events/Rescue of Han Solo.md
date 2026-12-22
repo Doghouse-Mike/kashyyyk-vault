@@ -5,8 +5,8 @@ aliases:
   - "Mission to Jabba the Hutt's palace (Galactic Civil War)"
   - "Mission to steal from Jabba"
 source: "https://starwars.fandom.com/wiki/Rescue_of_Han_Solo"
-revision: 15822006
-archived: 2026-12-03
+revision: 15901005
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 4 ABY]]"
   - "[[Category - Canon articles]]"
@@ -149,7 +149,7 @@ The prisoners were taken to the pit on a [[Bantha-II cargo skiff]], with another
 
 R2-D2 snuck to the top deck while C-3P0 was tasked with relaying Jabba's message to his prisoners over a microphone. Sneering that he hoped they would die honorably, Jabba also offered a chance for them to beg for mercy, earning a defiant rebuke from Solo. On the plank of the skiff, Skywalker warned Jabba that it was his last chance to avoid death, a threat the crime lord brushed off and ordered [[Pagetti Rook]] to push him in. Saluting to R2-D2, the young Jedi jumped off the plank, catching hold of the plank as he fell and springboarding himself back onto the skiff with a flip. As he flew through the air and landed, R2 launched his master's lightsaber into his master's waiting hand. Skywalker promptly activated the weapon and began holding his position on the skiff, quickly slashing his way through the crew. [[Kithaba]] and [[Velken Tezeri]] fell over the skiff's railing while trying to avoid the lightsaber blade; the latter becoming the first fatality of the battle when he tumbled directly into the pit, followed soon after by Rook and [[Rintel Aren]].[^Episode-VI-4]
 
-Calrissian also helped incapacitate some of the guards, and was in a struggle with the [[Kajain'sa'Nikto]] pilot [[Vedain]] when,[^AEYNTK-26] from aboard the *Khetanna*, the [[Weapons master|weapons master]] [[Vizam]] mounted a [[Gi - 9 antipersonnel laser cannon|Gi/9 antipersonnel laser cannon]] and began to open fire on the rogue skiff.[^Hasbro-27] One of the shots spilled Calrissian and Vedain overboard; the human managed to grab a rope while the Nikto lost his hold and fell in. [^Episode-VI-4]
+Calrissian also helped incapacitate some of the guards, and was in a struggle with the [[Kajain'sa'Nikto]] pilot [[Vedain]] when,[^AEYNTK-26] from aboard the *Khetanna*, the [[Weapons master|weapons master]] [[Vizam]] mounted a [[Gi - 9 antipersonnel laser cannon|Gi/9 antipersonnel laser cannon]] and began to open fire on the rogue skiff.[^Hasbro-27] One of the shots spilled Calrissian and Vedain overboard; the human managed to grab a rope while the Nikto lost his hold and fell in.[^Episode-VI-4]
 
 Further complicating matters, Fett rocketed to the commandeered skiff and promptly engaged Skywalker. The Jedi quickly cut the bounty hunter's [[EE-3 carbine rifle]] in half as it was aimed at him, only for Fett to launch a [[Whipcord launcher|whipcord]] at Skywalker; however, he quickly cut the cord, and in the same swipe deflected another blast from the sail barge, temporarily disabling Fett.[^Episode-VI-4]
 

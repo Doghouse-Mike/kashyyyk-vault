@@ -4,8 +4,8 @@ aliases:
   - "House Palpatine"
   - "Rey's family"
 source: "https://starwars.fandom.com/wiki/Palpatine_family"
-revision: 15880962
-archived: 2026-12-02
+revision: 15896093
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Force-sensitive bloodlines]]"
@@ -492,7 +492,7 @@ When it mattered, Rey ultimately finished what Anakin started as Darth Vader; by
 |  | |  | | [[Rey Skywalker]] ([[Skywalker family\|honorary Skywalker]])[^Skywalker-A-Family-at-War-16] ♀ | | | | | |  | |
 |
 
-==Behind the scenes==
+## Behind the scenes
 
 > "*Rian's answer to, 'What's the worst news that Rey could receive?' was that she comes from junk traders, and that's true. She does come from junk traders; we didn't contradict that. But when J.J. and I spoke, he said, 'Well, what's an even worse answer or elaboration of that news?'*"
 >
@@ -587,7 +587,7 @@ However, Abrams said he felt *The Last Jedi*'s script "didn't get in the way of 
 [^Episode-VIII-55]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
 [^Episode-VII-56]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
 [^Star-Wars-The-Lightsaber-Collection-57]: *[[Star Wars - The Lightsaber Collection|Star Wars: The Lightsaber Collection]]*
-[^YodaSWE-58]:  [Yoda](https://web.archive.org/web/20140104071254/http://starwars.com/explore/encyclopedia/characters/yoda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/yoda) is defunct)
+[^YodaSWE-58]: [Yoda](https://web.archive.org/web/20140104071254/http://starwars.com/explore/encyclopedia/characters/yoda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/yoda) is defunct)
 [^Weapons-Uniforms-59]: [[Star Wars Helmet Collection 14|*Star Wars Helmet Collection*: AT-ST Pilot]] Weapons & Uniforms: The Sith
 [^HelmetCollection51-60]: [[Star Wars Helmet Collection 51|*Star Wars Helmet Collection*: Inquisitor]] Weapons & Uniforms: Dark Side Servants
 [^Secrets-of-the-Jedi-61]: *[[Star Wars - The Secrets of the Jedi|Star Wars: The Secrets of the Jedi]]*
@@ -609,4 +609,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9E%E1%83%90%E1%83%9A%E1%83%9E%E1%83%90%E1%83%A2%E1%83%98%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%AF%E1%83%90%E1%83%AE%E1%83%98)
 
 - Related categories:
-- Palpatine family
+- [[Category - Palpatine family|Palpatine family]]

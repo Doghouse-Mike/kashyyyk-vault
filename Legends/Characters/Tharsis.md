@@ -1,8 +1,8 @@
 ---
 title: "Tharsis"
 source: "https://starwars.fandom.com/wiki/Tharsis"
-revision: 14012023
-archived: 2026-12-03
+revision: 15897629
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -23,15 +23,15 @@ tags:
 > | **Biographical information** | |
 > | Died | c. [[3642 BBY]], [[Balmorra - Legends\|Balmorra]][^TOR-1] |
 > | **Descriptive information** | |
-> | Species | [[Human - Legends\|Human]] |
+> | Species | [[Human - Legends\|Human]][^TOR-1] |
 > | Gender | [[Gender - Legends\|Male]][^TOR-1] |
-> | Hair color | [[Color - Legends\|Grey]] (balding) |
+> | Hair color | [[Color - Legends\|Grey]] (balding)[^TOR-1] |
 > | Skin color | Fair |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]][^TOR-1] |
 > | Apprentices | [[Loell]] |
 
-**Tharsis** was a [[Human - Legends|Human]] [[Gender - Legends|male]] [[Sith Lord - Legends|Sith Lord]] of the [[Sith Empire (Post–Great Hyperspace War)|resurgent Empire]] who was stationed on [[Balmorra - Legends|Balmorra]] during the [[Great Galactic War]], the [[Cold War (Galactic Republic–Sith Empire)|Cold War]], and the [[Galactic War]]. During the [[Battle of Balmorra (Galactic Wars)|liberation of Balmorra]] on the [[Moraine Gulch]] Territory, he was lured into a trap and was [[Death - Legends|killed]] by a [[Galactic Republic - Legends|Republic]] individual.
+**Tharsis** was a [[Human - Legends|Human]] [[Gender - Legends|male]] [[Sith Lord - Legends|Sith Lord]] who served the [[Sith Empire (Post–Great Hyperspace War)|resurgent Sith Empire]]. Stationed on [[Balmorra - Legends|Balmorra]] throughout the [[Great Galactic War]], the [[Cold War (Galactic Republic–Sith Empire)|Cold War]], and the [[Galactic War]], he was ultimately lured into a trap and [[Death - Legends|killed]] by a [[Galactic Republic - Legends|Republic]] individual in the [[Moraine Gulch]] territory during the [[Battle of Balmorra (Galactic Wars)|planet's liberation]].
 
 ## Appearances
 

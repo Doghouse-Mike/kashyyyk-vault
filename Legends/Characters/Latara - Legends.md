@@ -3,8 +3,8 @@ title: "Latara/Legends"
 aliases:
   - "Latara/Legends"
 source: "https://starwars.fandom.com/wiki/Latara/Legends"
-revision: 15376980
-archived: 2026-12-02
+revision: 15887593
+archived: 2026-12-21
 categories:
   - "[[Category - Bright Tree tribe]]"
   - "[[Category - Ewoks]]"
@@ -78,7 +78,7 @@ Upon reaching the Snow Palace, the Ewoks found it surrounded with Iceheads, and 
 
 ### Wokling minder
 
-When the [[Bright Tree Fête]] came about, Latara was charged with minding woklings, much to her discontent. Coincidentally, Warrick and Teebo had suffered the same fate, and had been forced to view the entertainment stylings of the [[Unidentified Tumble Bunny trainer|Tumble Bunny trainer]]. Upon seeing the show, Latara backed away in horror, bumping into her cohorts. She supported Warrick in his vocal and extended attack on the [[Tumble Bunny]] trainer's show, though this was met with disapproval from Princess Kneesaa. Warrick found alternate entertainment for the group in [[Horville's Hut of Horrors]]. Latara, against better judgment, escorted her wokling into the attraction, but soon regretted it. The wokling was thrown into a state of shock, but Warrick found a solution in which the four of them would avoid retribution from their parents: they would host a slumber party for the woklings.[^hhh-5]
+When the [[Unidentified Ewok carnival|Ewok carnival]] came about, Latara was charged with minding woklings, much to her discontent. Coincidentally, Warrick and Teebo had suffered the same fate, and had been forced to view the entertainment stylings of the [[Unidentified Tumble Bunny trainer|Tumble Bunny trainer]]. Upon seeing the show, Latara backed away in horror, bumping into her cohorts. She supported Warrick in his vocal and extended attack on the [[Tumble Bunny]] trainer's show, though this was met with disapproval from Princess Kneesaa. Warrick found alternate entertainment for the group in [[Horville's Hut of Horrors]]. Latara, against better judgment, escorted her wokling into the attraction, but soon regretted it. The wokling was thrown into a state of shock, but Warrick found a solution in which the four of them would avoid retribution from their parents: they would host a slumber party for the woklings.[^hhh-5]
 
 Despite constant servings of [[Sunberry pie|sunberry pie]], the woklings' lust for tumble bunnies was not slaked. Eventually, Teebo utilized his elite shaman skills and created a [[Dream sucking device|dream sucking device]], and the woklings slept a restful night without mishap. Her duties fulfilled, Latara attended Warrick's own rendition of the Tumble Bunny trainer's show, though it held no interest for her, and set her to sleep.[^hhh-5]
 
@@ -109,7 +109,7 @@ On their way back to Bright Tree Village, the group heard the cry of a [[Perkle|
 
 Latara.
 
-Alerted, an [[Imperial Reconnaissance Droid]] made its way into the clearing to investigate the ruckus. It apprehended Teebo, and at the same time, Dr. [[Raygar]], of the [[Galactic Empire - Legends|Galactic Empire]], made his entrance on his [[Battlefield Subjugation Floatie]], stunned the Princess, and demanded the location of Bright Tree Village and the Sunstar from Warrick and Latara. Though the Princess urged them not to tell, Warrick caved, and gave Raygar accurate directions. Pleased, Raygar had his droids capture all four Ewoks, and have them taken back to his [[Raygar's freighter|ship]].[^bss-7]
+Alerted, an [[Raygar's droid model|Imperial Reconnaissance Droid]] made its way into the clearing to investigate the ruckus. It apprehended Teebo, and at the same time, Dr. [[Raygar]], of the [[Galactic Empire - Legends|Galactic Empire]], made his entrance on his [[Raygar's attack pod|Battlefield Subjugation Floatie]], stunned the Princess, and demanded the location of Bright Tree Village and the Sunstar from Warrick and Latara. Though the Princess urged them not to tell, Warrick caved, and gave Raygar accurate directions. Pleased, Raygar had his droids capture all four Ewoks, and have them taken back to his [[Raygar's ship|ship]].[^bss-7]
 
 Latara and the others were thrown into a holding cell on Raygar's ship, while Raygar set off with two of his recon droids to recover the Sunstar. When Raygar's pilot droid, [[PD-28]] attempted to bring the children some victuals, the remaining recon droid barred his entrance, leaving Latara and her friends to starve. But PD was able to find an alternate route, and was able to nourish the captives. Warrick then convinced the diminutive droid to aid them in the escape, and PD led them to a [[Escape pod - Legends|shuttle pod]]. The young Ewoks accidentally activated the craft, rocketing them towards Bright Tree Village.[^bss-7]
 

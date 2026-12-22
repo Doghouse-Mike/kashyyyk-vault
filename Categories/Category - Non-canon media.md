@@ -1,15 +1,27 @@
 ---
 title: "Category:Non-canon media"
+aliases:
+  - "Category:Non-canon media"
+source: "https://starwars.fandom.com/wiki/Category:Non-canon_media"
+revision: 13654445
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars media by canonicity]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Media considered non-canon under the [[Canon]] continuity. For media non-canon to the [[Star Wars Legends|Legends]] continuity, see [[Category - Non-canon Legends media|Category:Non-canon Legends media]].
 
-# Non-canon media
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Medios_no_can%C3%B3nicos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%A0%E1%83%90%E1%83%99%E1%83%90%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Canon_d%C4%B1%C5%9F%C4%B1_medya)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (888)
+## Pages in this category (905)
 
 - [['The Last Jedi' 360 Experience|"The Last Jedi" 360 Experience]]
 - [[25 Years]]
@@ -63,6 +75,7 @@ tags:
 - [[Ben Solo and the Bug Hunters – Chapter 1]]
 - [[Ben Solo and the Bug Hunters – Chapter 2]]
 - [[Ben Solo and the Bug Hunters – Chapter 3]]
+- [[Best Empire Day Ever!]]
 - [[Best. Flight. Ever!]]
 - [[Beware, the Gamorrean Flu!]]
 - [[Bird Attack]]
@@ -85,6 +98,14 @@ tags:
 - [[Button-Smash Clash]]
 - [[Calrissian's Comet (comic story)]]
 - [[Carving Up the Competition]]
+- [[Category - Canon LEGO media|Category:Canon LEGO media]]
+- [[Category - Images from Star Friends|Category:Images from Star Friends]]
+- [[Category - Non-canon books|Category:Non-canon books]]
+- [[Category - Non-canon comic media|Category:Non-canon comic media]]
+- [[Category - Non-canon computer and video games|Category:Non-canon computer and video games]]
+- [[Category - Non-canon television media|Category:Non-canon television media]]
+- [[Category - Star Wars - Visions|Category:Star Wars: Visions]]
+- [[Category - Star Wars - Visions Presents|Category:Star Wars: Visions Presents]]
 - [[Caught in a Minefield]]
 - [[Chewie's Holiday Cheer Up]]
 - [[Chewie, the Porgs, and the Sea Monster - Chapter 1]]
@@ -96,6 +117,7 @@ tags:
 - [[Confronting Kylo]]
 - [[Corellian Run (comic story)]]
 - [[Costume Calamity]]
+- [[Crab Invaders!]]
 - [[Crisis on Coruscant]]
 - [[Crossing Paths]]
 - [[Cruising with Luke]]
@@ -177,6 +199,7 @@ tags:
 - [[Hasbro Star Wars Mission Fleet]]
 - [[Hey You]]
 - [[Hide-and-snow-seek]]
+- [[Hiding in the Dark]]
 - [[High Spirits]]
 - [[Home One (episode)]]
 - [[Hostages on Takodana]]
@@ -260,6 +283,8 @@ tags:
 - [[LEGO Star Wars 140]]
 - [[LEGO Star Wars 141]]
 - [[LEGO Star Wars 142]]
+- [[LEGO Star Wars 143]]
+- [[LEGO Star Wars 144]]
 - [[LEGO Star Wars 15]]
 - [[LEGO Star Wars 16]]
 - [[LEGO Star Wars 17]]
@@ -386,6 +411,7 @@ tags:
 - [[LEGO Star Wars Comic 30 - Geballte Action!|LEGO Star Wars Comic 30: Geballte Action!]]
 - [[LEGO Star Wars Comic 31 - Krasse Action!|LEGO Star Wars Comic 31: Krasse Action!]]
 - [[LEGO Star Wars Comic 32 - Spannende Action!|LEGO Star Wars Comic 32: Spannende Action!]]
+- [[LEGO Star Wars Comic 33 - Eiskalte Action!|LEGO Star Wars Comic 33: Eiskalte Action!]]
 - [[LEGO Star Wars Comic 3 - Rebellen gegen das Imperium!|LEGO Star Wars Comic 3: Rebellen gegen das Imperium!]]
 - [[LEGO Star Wars Comic 4 - Die Rückkehr der Jedi Ritter|LEGO Star Wars Comic 4: Die Rückkehr der Jedi Ritter]]
 - [[LEGO Star Wars Comic 5 - Abenteuer auf Tatooine|LEGO Star Wars Comic 5: Abenteuer auf Tatooine]]
@@ -711,6 +737,7 @@ tags:
 - [[The Big Rush]]
 - [[The Bird of Paradise]]
 - [[The Bounty Hunters]]
+- [[The Bounty on Boba]]
 - [[The Calamitous Commandos]]
 - [[The Carbonite Collection]]
 - [[The Chase (episode)]]
@@ -758,6 +785,7 @@ tags:
 - [[The Kyber Crystal Hunt]]
 - [[The Kyber Saber Crystal Chase]]
 - [[The Last Laughs]]
+- [[The Legendary Lightsaber]]
 - [[The LEGO Star Wars Holiday Special]]
 - [[The Life Of A Jedi Master]]
 - [[The Lost Book]]
@@ -846,6 +874,7 @@ tags:
 - [[Trouble at Mos Eisley]]
 - [[Trouble on Takodana]]
 - [[Trouble on Tibalt]]
+- [[Trust Exercise!]]
 - [[Turbo Charged]]
 - [[Twas the Night Before Life Day]]
 - [[Ultimate Factivity Collection - LEGO Star Wars|Ultimate Factivity Collection: LEGO Star Wars]]

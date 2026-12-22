@@ -1,8 +1,8 @@
 ---
 title: "Iazacal tree"
 source: "https://starwars.fandom.com/wiki/Iazacal_tree"
-revision: 14958699
-archived: 2026-12-02
+revision: 15896186
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Plants of E'ronoh]]"

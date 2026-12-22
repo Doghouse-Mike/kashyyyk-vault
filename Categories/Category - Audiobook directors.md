@@ -1,11 +1,17 @@
 ---
 title: "Category:Audiobook directors"
+aliases:
+  - "Category:Audiobook directors"
+source: "https://starwars.fandom.com/wiki/Category:Audiobook_directors"
+revision: 13969992
+archived: 2026-12-21
+categories:
+  - "[[Category - Directors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Audiobook directors
+This category is for directors of audiobooks
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,16 @@
 ---
 title: "Graballa"
 source: "https://starwars.fandom.com/wiki/Graballa"
-revision: 15709645
-archived: 2026-12-02
+revision: 15906377
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crime lords]]"
   - "[[Category - Desilijic kajidic]]"
   - "[[Category - Hutt Clan individuals]]"
   - "[[Category - Hutts]]"
-  - "[[Category - Males]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals with unspecified pronouns]]"
 continuity: "Canon"
 kind: "Characters"
 tags:
@@ -20,11 +21,15 @@ tags:
 > |---|---|
 > | **Descriptive information** | |
 > | Species | [[Hutt]][^Droidography-1] |
-> | Gender | [[Gender\|Male]][^Insider-2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Hutt Clan]][^Insider-2] |
 
-**Graballa** was a [[Hutt]] [[Gender|male]][^Insider-2] who operated in the [[Belgaroth asteroid field]].[^Droidography-1] He was the cousin of [[Jabba Desilijic Tiure]] and remained loyal to his cousin.[^Insider-2]
+> "*Fun fact: I once cleverly disguised myself as a bounty hunter named IG-89 to infiltrate Graballa the Hutt's lair.*"
+>
+> ―R0-GR, sharing his past with Graballa through *Droidography*
+>
+
+**Graballa** was a [[Hutt]] and known to be the cousin of [[Jabba Desilijic Tiure]]. During the [[Imperial Era]], Graballa remained loyal to Jabba, who was the leader of the [[Hutt Clan]] at the [[Time|time]].[^Insider-2]
 
 ## Behind the scenes
 

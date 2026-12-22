@@ -1,11 +1,18 @@
 ---
 title: "Category:Transponders"
+aliases:
+  - "Category:Transponders"
+source: "https://starwars.fandom.com/wiki/Category:Transponders"
+revision: 11437753
+archived: 2026-12-22
+categories:
+  - "[[Category - Communications]]"
+  - "[[Category - Tracking devices]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Transponders
+This category is for transponders of all kinds.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

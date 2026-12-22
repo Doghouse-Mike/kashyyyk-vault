@@ -6,8 +6,8 @@ aliases:
   - "Scarab starfighter"
   - "Scarab-class droid starfighter"
 source: "https://starwars.fandom.com/wiki/Scarab-class_starfighter/Legends"
-revision: 15470771
-archived: 2026-12-03
+revision: 15888190
+archived: 2026-12-21
 categories:
   - "[[Category - Droid starfighter classes]]"
   - "[[Category - Haor Chall Engineering products]]"
@@ -103,6 +103,9 @@ Scarabs first appeared in the [[2001]] [[Star Wars video games|video game]] [[St
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - [[Star Wars - Starfighter - Prima's Official Strategy Guide|*Star Wars: Starfighter*: Prima's Official Strategy Guide]]
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 

@@ -1,8 +1,8 @@
 ---
 title: "The Fall of Kylo Ren 3"
 source: "https://starwars.fandom.com/wiki/The_Fall_of_Kylo_Ren_3"
-revision: 15885881
-archived: 2026-12-03
+revision: 15886492
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -121,7 +121,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[First Order stormtrooper armor]]   - [[Helmet]] - [[Blaster]]   - [[Blaster pistol]] (In flashback(s))     - [[DH-17 blaster pistol]] (In flashback(s))   - [[Blaster rifle]]     - [[F-11D blaster rifle]]     - [[Kuruk's blaster rifle]] (In flashback(s)) - [[Breathing tube]] - [[Cannon]] (In flashback(s))   - [[Arm cannon]] (In flashback(s))     - [[Cardo's arm cannon]] (In flashback(s)) - [[Comlink]] - [[Droid]] - [[Grenade]] (In flashback(s))   - [[Concussion grenade]] (In flashback(s)) - [[Headset comlink]] - [[Holocron]] (In flashback(s)) - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]] - [[Melee weapon]] (In flashback(s))   - [[Club]] (In flashback(s))     - [[War club]] (In flashback(s))       - [[Ushar's war club]] (In flashback(s))   - [[Staff]] (In flashback(s))     - [[Electrostaff]] (In flashback(s))   - [[Vibro-weapon]] (In flashback(s))     - [[Vibrocleaver]] (In flashback(s))       - [[Trudgen's vibrocleaver]] (In flashback(s))     - [[Vibro-scythe]] (In flashback(s))       - [[Vicrul's scythe]] (In flashback(s)) - [[Pistol]] (In flashback(s)) - [[Stuncuffs]] - [[Transponder code\|Transponder]] (Mentioned only) |
+| - [[Armor]]   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's second helmet]] (Variant cover only) - [[Blaster]]   - [[Blaster pistol]] (In flashback(s))     - [[DH-17 blaster pistol]] (In flashback(s))   - [[Blaster rifle]]     - [[F-11D blaster rifle]]     - [[Kuruk's blaster rifle]] (In flashback(s)) - [[Breathing tube]] - [[Cannon]] (In flashback(s))   - [[Arm cannon]] (In flashback(s))     - [[Cardo's arm cannon]] (In flashback(s)) - [[Comlink]] - [[Droid]] - [[Grenade]] (In flashback(s))   - [[Concussion grenade]] (In flashback(s)) - [[Headset comlink]] - [[Holocron]] (In flashback(s)) - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]] - [[Melee weapon]] (In flashback(s))   - [[Club]] (In flashback(s))     - [[War club]] (In flashback(s))       - [[Ushar's war club]] (In flashback(s))   - [[Staff]] (In flashback(s))     - [[Electrostaff]] (In flashback(s))   - [[Vibro-weapon]] (In flashback(s))     - [[Vibrocleaver]] (In flashback(s))       - [[Trudgen's vibrocleaver]] (In flashback(s))     - [[Vibro-scythe]] (In flashback(s))       - [[Vicrul's scythe]] (In flashback(s)) - [[Pistol]] (In flashback(s)) - [[Stuncuffs]] - [[Transponder code\|Transponder]] (Mentioned only) |
 | --- |
 
 Miscellanea

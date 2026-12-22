@@ -3,8 +3,8 @@ title: "S-1 FireHawke Heavy Repulsortank"
 aliases:
   - "Firehawk repulsortank"
 source: "https://starwars.fandom.com/wiki/S-1_FireHawke_Heavy_Repulsortank"
-revision: 14987567
-archived: 2026-12-03
+revision: 15895325
+archived: 2026-12-21
 categories:
   - "[[Category - Gorm•Talquist products]]"
   - "[[Category - Hovertank models]]"
@@ -82,5 +82,5 @@ The Firehawke was eventually replaced by the [[Imperial-class 1-H repulsortank -
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/S-1_FireHawke_Heavy_Repulsortank%23legends)
+- [Deutsch](https://www.jedipedia.net/wiki/S-1_FireHawke_Schwerer_Repulsorpanzer)
 - [español](https://starwars.fandom.com/es/wiki/Tanque_Repulsor_Pesado_S-1_FireHawke)

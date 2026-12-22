@@ -1,11 +1,17 @@
 ---
 title: "Category:Slave markets"
+aliases:
+  - "Category:Slave markets"
+source: "https://starwars.fandom.com/wiki/Category:Slave_markets"
+revision: 15666313
+archived: 2026-12-22
+categories:
+  - "[[Category - Markets]]"
+  - "[[Category - Slavery]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Slave markets
+Category for slave markets.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

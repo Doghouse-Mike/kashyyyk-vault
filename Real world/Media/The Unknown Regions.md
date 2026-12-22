@@ -1,8 +1,8 @@
 ---
 title: "The Unknown Regions"
 source: "https://starwars.fandom.com/wiki/The_Unknown_Regions"
-revision: 15670310
-archived: 2026-12-03
+revision: 15905931
+archived: 2026-12-21
 categories:
   - "[[Category - 2010 releases]]"
   - "[[Category - Legends media]]"
@@ -116,7 +116,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Antidote synthesizer]] - Assembly line - [[Autoturret - Legends\|Blaster turret]] - [[Black-powder pistol]] - [[Blast door - Legends\|Blast door]] - [[Blastsword]] - [[Climbing harness]] - [[Comlink - Legends\|Comlink]] - [[Concussion rifle - Legends\|Concussion rifle]] - [[Contact stunner]] - [[Crossbow - Legends\|Crossbow]] - [[Dagger - Legends\|Dagger]] - [[Detonite - Legends\|Detonite]] - [[Electropole - Legends\|Electropole]] - [[Emergency vacuum seal]] - [[Explosive charge - Legends\|Explosive charge]] - Explosive trap - [[Fire paste - Legends\|Fire paste]] - [[Fire rod]] - [[Heavy slugthrower pistol]] - [[Hypoinjector wristband]] - [[Living shield]] - [[Magna caster]] - [[Microlab]] - [[Multi-tool - Legends\|Multi-tool]] - [[Personal translator]] - [[Plasma conduit]] - [[Plastent - Legends\|Plastent]] - [[Poison - Legends\|Poison]]   - [[Knockout drops]]   - Paralytic poison - [[Portable beacon]] - [[Power lance]] - [[Projectile launcher - Legends\|Projectile launcher]] - [[Repulsor boots]] - [[Repulsor hitch]] - [[Shipsuit]] - [[Signal wand]] - [[Sonar mapper]] - [[Space mine - Legends\|Space minefield]] - [[Spear - Legends\|Spear]] - [[Stun pistol]] - [[Subsonic field emitter]] - [[Survival knife]] - [[LD-1 target blaster rifle\|Targeting blaster rifle]] - [[Tehk'la blade]] (Picture only) - [[Tensor rifle\|Squib Tensor rifle]] - [[Garbage compactor\|Trash compactor]] - [[Verpine shatter gun]] - [[Vibrosaw\|Vibro-saw]] - [[Water extractor]] |
+| - [[Antidote synthesizer]] - Assembly line - [[Autoturret - Legends\|Blaster turret]] - [[Black-powder pistol]] - [[Blast door - Legends\|Blast door]] - [[Blastsword]] - [[Climbing harness]] - [[Comlink - Legends\|Comlink]] - [[Concussion rifle - Legends\|Concussion rifle]] - [[Contact stunner]] - [[Crossbow - Legends\|Crossbow]] - [[Dagger - Legends\|Dagger]] - [[Detonite - Legends\|Detonite]] - [[Electropole - Legends\|Electropole]] - [[Emergency vacuum seal]] - [[Explosive charge - Legends\|Explosive charge]] - Explosive trap - [[Fire paste - Legends\|Fire paste]] - [[Fire rod]] - [[Heavy slugthrower pistol]] - [[Hypoinjector wristband]] - [[Living shield]] - [[Magna caster]] - [[Microlab]] - [[Multi-tool - Legends\|Multi-tool]] - [[Personal translator]] - [[Plasma conduit]] - [[Plastent - Legends\|Plastent]] - [[Poison - Legends\|Poison]]   - [[Knockout drops]]   - Paralytic poison - [[Portable beacon]] - [[Power lance - Legends\|Power lance]] - [[Projectile launcher - Legends\|Projectile launcher]] - [[Repulsor boots]] - [[Repulsor hitch]] - [[Shipsuit]] - [[Signal wand]] - [[Sonar mapper]] - [[Space mine - Legends\|Space minefield]] - [[Spear - Legends\|Spear]] - [[Stun pistol]] - [[Subsonic field emitter]] - [[Survival knife]] - [[LD-1 target blaster rifle\|Targeting blaster rifle]] - [[Tehk'la blade]] (Picture only) - [[Tensor rifle\|Squib Tensor rifle]] - [[Garbage compactor\|Trash compactor]] - [[Verpine shatter gun]] - [[Vibrosaw\|Vibro-saw]] - [[Water extractor]] |
 | --- |
 
 Miscellanea

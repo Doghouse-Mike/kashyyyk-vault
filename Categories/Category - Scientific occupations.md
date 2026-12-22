@@ -1,15 +1,24 @@
 ---
 title: "Category:Scientific occupations"
+aliases:
+  - "Category:Scientific occupations"
+source: "https://starwars.fandom.com/wiki/Category:Scientific_occupations"
+revision: 14679344
+archived: 2026-12-22
+categories:
+  - "[[Category - Occupations by type]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Scientific occupations
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%94%E1%83%AA%E1%83%9C%E1%83%98%E1%83%94%E1%83%A0%E1%83%9D_%E1%83%A1%E1%83%90%E1%83%A5%E1%83%9B%E1%83%98%E1%83%90%E1%83%9C%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bilimsel_meslekler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (79)
+## Pages in this category (82)
 
 - [[Agricultural expert]]
 - [[Agronomist]]
@@ -28,6 +37,7 @@ tags:
 - [[Botanist - Legends|Botanist/Legends]]
 - [[Cartographer]]
 - [[Cartographer - Legends|Cartographer/Legends]]
+- [[Category - Medical occupations|Category:Medical occupations]]
 - [[Chemist]]
 - [[Chemist - Legends|Chemist/Legends]]
 - [[Clone Master - Legends|Clone Master/Legends]]
@@ -75,6 +85,7 @@ tags:
 - [[Scientist]]
 - [[Scientist - Legends|Scientist/Legends]]
 - [[Seismologist]]
+- [[Spice chemist]]
 - [[Toxicologist]]
 - [[Xenoanthropologist]]
 - [[Xenoanthropologist - Legends|Xenoanthropologist/Legends]]
@@ -83,6 +94,7 @@ tags:
 - [[Xenobiologist - Legends|Xenobiologist/Legends]]
 - [[Xenobotanist]]
 - [[Xenochemist]]
+- [[Xenogeneticist]]
 - [[Xenographologist]]
 - [[Xenolinguist - Legends|Xenolinguist/Legends]]
 - [[Xenonaturalist]]

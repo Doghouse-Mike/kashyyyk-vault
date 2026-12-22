@@ -1,8 +1,8 @@
 ---
 title: "Kaggath"
 source: "https://starwars.fandom.com/wiki/Kaggath"
-revision: 15773717
-archived: 2026-12-02
+revision: 15901398
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith practices and rituals]]"
@@ -16,7 +16,7 @@ tags:
 > ―Darth Thanaton
 >
 
-The **Kaggath** (pronounced /[kʌˈɡæθ](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/)[^Pronunciation-2] was an ancient, but rarely employed, rite of the [[Sith - Legends|Sith]]. One part duel, one part large-scale [[Dejarik - Legends|dejarik]]-match, the Kaggath pitted Sith against Sith unto humiliation and death.
+The **Kaggath**[^Pronunciation-2] was an ancient, but rarely employed, rite of the [[Sith - Legends|Sith]]. One part duel, one part large-scale [[Dejarik - Legends|dejarik]]-match, the Kaggath pitted Sith against Sith unto humiliation and death.
 
 ## Rules
 
@@ -32,7 +32,7 @@ The Kaggath reached a conclusion when one side was defeated or had surrendered, 
 
 According to [[Darth - Legends|Darth]] [[Darth Thanaton|Thanaton]], [[Sith Lord - Legends|Sith Lords]] such as [[Tulak Hord]], [[Marka Ragnos]], and [[Ludo Kressh]] have competed Kaggaths at various points.[^Star-Wars-The-Old-Republic-1] Upon winning [[Tulak Hord's Kaggath|his Kaggath]], the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] Tulak Hord ordered for the name of his opponent to be erased from history.[^Kaggath-Codex-3]
 
-[[Darth Qalar]] and [[Darth Victun]], members of the [[Dark Council]], once participated in a [[Kaggath (c. 4043 BBY)|Kaggath]] that destroyed the [[Imperial Citadel (Sith Empire)|Imperial Citadel]], and they were executed by the rest of the Dark Council as punishment.[^Imperial-Citadel-Codex-4][^TOR-Encyclopedia-5]
+[[Darth Qalar]] and [[Darth Victun]], members of the [[Dark Council]], once participated in a [[Kaggath (c. 4043 BBY)|Kaggath]] that destroyed the [[Imperial Citadel (Sith Empire)|Imperial Citadel]], on [[Dromund Kaas]]. When the two called a draw, the remaining ten Councilors executed them both, seized their assets to fund the Citadel's reconstruction, and eradicated their bloodlines.[^Imperial-Citadel-Codex-4][^TOR-Encyclopedia-5]
 
 At some point in his life, [[Darth Tormen]] defeated Lord [[Fatalissar]] in a Kaggath on the planet [[Ziost - Legends|Ziost]], as his opponent was naming the arena in which it would take place, before the event began.[^TOR-Encyclopedia-5]
 
@@ -63,5 +63,5 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Kaggath)
 
 - Related categories:
-- Duels
-- Kaggaths
+- [[Category - Duels|Duels]]
+- [[Category - Kaggaths|Kaggaths]]

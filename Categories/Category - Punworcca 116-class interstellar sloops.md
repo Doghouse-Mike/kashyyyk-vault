@@ -1,11 +1,17 @@
 ---
 title: "Category:Punworcca 116-class interstellar sloops"
+aliases:
+  - "Category:Punworcca 116-class interstellar sloops"
+source: "https://starwars.fandom.com/wiki/Category:Punworcca_116-class_interstellar_sloops"
+revision: 6469297
+archived: 2026-12-22
+categories:
+  - "[[Category - Huppla Pasa Tisc Shipwrights Collective products]]"
+  - "[[Category - Yachts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Punworcca 116-class interstellar sloops
+This category is for [[Punworcca 116-class interstellar sloop - Legends|*Punworcca 116*-class interstellar sloops]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

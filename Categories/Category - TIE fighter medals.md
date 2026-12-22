@@ -1,11 +1,22 @@
 ---
 title: "Category:TIE fighter medals"
+aliases:
+  - "Category:TIE fighter medals"
+source: "https://starwars.fandom.com/wiki/Category:TIE_fighter_medals"
+revision: 12229452
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Empire awards]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for medals awarded to [[TIE series - Legends|TIE]] [[Starfighter - Legends|fighter]] [[Pilot - Legends|pilots]] by the [[Galactic Empire - Legends|Galactic Empire]].
 
-# TIE fighter medals
+\
+
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:TIE_sava%C5%9F%C3%A7%C4%B1_madalyalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

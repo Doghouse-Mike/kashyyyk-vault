@@ -1,20 +1,31 @@
 ---
 title: "Category:Ropes and cables"
+aliases:
+  - "Category:Ropes and cables"
+source: "https://starwars.fandom.com/wiki/Category:Ropes_and_cables"
+revision: 13387159
+archived: 2026-12-22
+categories:
+  - "[[Category - Tools]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Ropes and cables used in [[The galaxy - Legends|the galaxy]].
 
-# Ropes and cables
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%90%E1%83%AC%E1%83%A0%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%91%E1%83%90%E1%83%92%E1%83%98%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (42)
+## Pages in this category (43)
 
 - [[Advanced Deployment Harpoon]]
 - [[Audio - visual - holo cable|Audio/visual/holo cable]]
 - [[Binding wire]]
 - [[Carbon-rope]]
+- [[Category - Net and cord launchers|Category:Net and cord launchers]]
 - [[Claw-cable]]
 - [[Climbing Syntherope]]
 - [[Descent cable]]

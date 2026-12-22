@@ -1,11 +1,16 @@
 ---
 title: "Category:Praediums"
+aliases:
+  - "Category:Praediums"
+source: "https://starwars.fandom.com/wiki/Category:Praediums"
+revision: 12468700
+archived: 2026-12-22
+categories:
+  - "[[Category - Hyperlanes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Praediums
+This category is for [[Praedium|praediums]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

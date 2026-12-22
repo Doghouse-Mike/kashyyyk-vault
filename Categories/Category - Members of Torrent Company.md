@@ -1,11 +1,16 @@
 ---
 title: "Category:Members of Torrent Company"
+aliases:
+  - "Category:Members of Torrent Company"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_Torrent_Company"
+revision: 15292776
+archived: 2026-12-22
+categories:
+  - "[[Category - Members of the 501st Legion (Galactic Republic)]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of Torrent Company
+For members of [[Torrent Company]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

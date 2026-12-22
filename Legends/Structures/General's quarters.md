@@ -3,8 +3,8 @@ title: "General's quarters"
 aliases:
   - "General's Quarters"
 source: "https://starwars.fandom.com/wiki/General's_quarters"
-revision: 15800977
-archived: 2026-12-02
+revision: 15894733
+archived: 2026-12-21
 categories:
   - "[[Category - Invisible Hand locations]]"
   - "[[Category - Legends articles]]"
@@ -65,7 +65,7 @@ Grievous brought [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine
 
 Anakin Skywalker, Obi-Wan Kenobi, and Count Dooku fighting in the General's quarters.
 
-The Jedi cut a hole in the door to the General's quarters with their lightsabers[^RotS-Novel-4] and made their way down the staircase, where they greeted the Chancellor. Palpatine spotted spotted Dooku entering the General's quarters flanked by two [[B2-series super battle droid - Legends|B2 super battle droids]][^RotS-1] and several [[OOM-series security droid - Legends|OOM security droids]],[^RotS-Comic-5] to which he alerted the Jedi. Dooku jumped over the railing of the platform and drew his [[Dooku's lightsaber - Legends|lightsaber]]; the Jedi doing the same. The Count asked Kenobi and Skywalker to hand over their lightsabers, claiming that he didn't want to make a mess in front of the Chancellor, but Kenobi responded that they weren't going to let Dooku escape and ignited his, followed by Skywalker and Dooku. The trio fought Dooku up the stairs and onto the platform, with Kenobi taking out the battle droids in the process. On top of the platform, Dooku kicked aside Skywalker and lifted Kenobi into the air with [[The Force - Legends|the Force]], [[Telekinesis - Legends|choking]] him. Skywalker watched as he threw Kenobi underneath one of the overhead catwalks across the room, which he proceeded to bring down on top of him, knocking Kenobi unconscious. In response, Skywalker got up and kicked Dooku over the railing, before jumping over it himself to continue fighting.[^RotS-1]
+The Jedi cut a hole in the door to the General's quarters with their lightsabers[^RotS-Novel-4] and made their way down the staircase, where they greeted the Chancellor. Palpatine spotted Dooku entering the General's quarters flanked by two [[B2-series super battle droid - Legends|B2 super battle droids]][^RotS-1] and several [[OOM-series security droid - Legends|OOM security droids]],[^RotS-Comic-5] to which he alerted the Jedi. Dooku jumped over the railing of the platform and drew his [[Dooku's lightsaber - Legends|lightsaber]]; the Jedi doing the same. The Count asked Kenobi and Skywalker to hand over their lightsabers, claiming that he didn't want to make a mess in front of the Chancellor, but Kenobi responded that they weren't going to let Dooku escape and ignited his, followed by Skywalker and Dooku. The trio fought Dooku up the stairs and onto the platform, with Kenobi taking out the battle droids in the process. On top of the platform, Dooku kicked aside Skywalker and lifted Kenobi into the air with [[The Force - Legends|the Force]], [[Telekinesis - Legends|choking]] him. Skywalker watched as he threw Kenobi underneath one of the overhead catwalks across the room, which he proceeded to bring down on top of him, knocking Kenobi unconscious. In response, Skywalker got up and kicked Dooku over the railing, before jumping over it himself to continue fighting.[^RotS-1]
 
 Skywalker and Dooku slowly made their way back towards the General's chair, during which the latter taunted the former, goading him to utilize the [[Dark side of the Force - Legends|dark side of the Force]]. Skywalker did just that and bested Dooku, cutting off both of his hands in a single slice, much to the Sith Lord's horror. The Jedi grabbed the Count's lightsaber and ignited it as Dooku fell to his knees, with his head in between Skywalker's blade and his own. Palpatine commended Skywalker for his victory and ordered him to kill Dooku, who looked at him in surprise. Skywalker hesitated, but Palpatine continued pressuring him and the Jedi gave in, cutting off Dooku's head and sheathing the lightsabers. Skywalker freed the Chancellor, who reassured him that Dooku was too dangerous to be left alive and the pair began to head towards the turbolift lobby. As they passed Kenobi, Skywalker bent down to check on him and determined that he was still living. Palpatine told Skywalker to leave him, fearing that dragging Kenobi with them would slow them down and cause them to be killed, but the latter firmly told the former that Kenobi's fate would be the same as theirs.[^RotS-1]
 
@@ -98,8 +98,7 @@ Not long later, the *Invisible Hand* began plummeting towards Coruscant and the 
 - *[[Star Wars - Revenge of the Sith Incredible Cross-Sections|Star Wars: Revenge of the Sith Incredible Cross-Sections]]*
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
-
-   [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
+- [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
 
 ## Notes and references
 

@@ -1,15 +1,25 @@
 ---
 title: "Category:Capital ship classifications"
+aliases:
+  - "Category:Capital ship classifications"
+source: "https://starwars.fandom.com/wiki/Category:Capital_ship_classifications"
+revision: 15634189
+archived: 2026-12-21
+categories:
+  - "[[Category - Starship types]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Capital ship classifications
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%98%E1%83%93%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%98%E1%83%A4%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ana_muharebe_gemisi_s%C4%B1n%C4%B1fland%C4%B1rmalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (43)
+## Pages in this category (45)
 
 - [[Battlecarrier]]
 - [[BattleChief]]
@@ -18,6 +28,8 @@ tags:
 - [[Battlewagon]]
 - [[Carrier]]
 - [[Carrier - Legends|Carrier/Legends]]
+- [[Category - Cruiser classifications|Category:Cruiser classifications]]
+- [[Category - Frigate classifications|Category:Frigate classifications]]
 - [[Command ship]]
 - [[Command ship - Legends|Command ship/Legends]]
 - [[Corvette]]

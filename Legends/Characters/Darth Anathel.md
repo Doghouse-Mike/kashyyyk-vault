@@ -3,8 +3,8 @@ title: "Darth Anathel"
 aliases:
   - "Anathel"
 source: "https://starwars.fandom.com/wiki/Darth_Anathel"
-revision: 15234203
-archived: 2026-12-02
+revision: 15892071
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Councilors]]"
   - "[[Category - Humans]]"
@@ -37,7 +37,7 @@ He would later rise to the position of Darth during the intervening years, and w
 
 ## Gameplay alternatives
 
-During the *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* expansion, an [[Sith Empire (Post–Great Hyperspace War)|Imperial]] [[Darth Nox|player character]] who is a [[Sith - Legends|Sith]] [[Sith Inquisitor|Inquisitor]] could choose to demand Anathel's seat on the Dark Council back the next time they meet. In response, Anathel dismisses their claim, given that the Sith Inquisitor is no longer a member of the Dark Council nor of the Empire and thus had no grounds to challenge him. He later sends a HoloNet message to the player character, declaring his rival too feeble compared to him. Following the [[Battle of the Meridian Complex]], as the Dark Council assembled on [[Vaiken Spacedock]] in person, the player character proceeds to [[Death - Legends|kill]] Anathel. Alternatively, if the player does not challenge Anathel during the *Onslaught* prologue, his life will be spared at the end of the expansion.[^Onslaught-1]
+During the *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* expansion, an [[Sith Empire (Post–Great Hyperspace War)|Imperial]] [[Darth Nox|player character]] who is a [[Sith - Legends|Sith]] [[Sith Inquisitor|Inquisitor]] could choose to demand Anathel's seat on the [[Dark Council]] back the next time they meet. In response, Anathel dismisses their claim, given that the Sith Inquisitor is no longer a member of the Dark Council nor of the Empire and thus had no grounds to challenge him. He later sends a [[HoloNet - Legends|HoloNet]] message to the player character, declaring his rival too feeble compared to him. Following the [[Battle of the Meridian Complex]], as the Dark Council assembled on [[Vaiken Spacedock]] in person, the player character proceeds to [[Death - Legends|kill]] Anathel. Alternatively, if the player does not challenge Anathel during the *Onslaught* prologue, his life will be spared at the end of the expansion.[^Onslaught-1]
 
 ## Appearances
 

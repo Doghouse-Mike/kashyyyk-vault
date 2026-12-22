@@ -1,11 +1,18 @@
 ---
 title: "Category:Naboo textiles"
+aliases:
+  - "Category:Naboo textiles"
+source: "https://starwars.fandom.com/wiki/Category:Naboo_textiles"
+revision: 12950670
+archived: 2026-12-22
+categories:
+  - "[[Category - Materials and textiles]]"
+  - "[[Category - Naboo culture]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Naboo textiles
+Textiles used by the [[Naboo (people)|Naboo]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

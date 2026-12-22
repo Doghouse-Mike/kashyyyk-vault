@@ -1,15 +1,24 @@
 ---
 title: "Category:Racing sports"
+aliases:
+  - "Category:Racing sports"
+source: "https://starwars.fandom.com/wiki/Category:Racing_sports"
+revision: 12272795
+archived: 2026-12-22
+categories:
+  - "[[Category - Sports]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Racing sports
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%A0%E1%83%91%E1%83%9D%E1%83%9A%E1%83%9D_%E1%83%A1%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yar%C4%B1%C5%9F_sporlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (41)
+## Pages in this category (44)
 
 - [[All Aces Battle Royale]]
 - [[Asteroid slalom]]
@@ -17,6 +26,9 @@ tags:
 - [[Bongo Rally]]
 - [[Boonta Races]]
 - [[Boonta Speeder Race]]
+- [[Category - Blob racing|Category:Blob racing]]
+- [[Category - Podracing|Category:Podracing]]
+- [[Category - Swoop racing|Category:Swoop racing]]
 - [[Cheruban glach race]]
 - [[Comet Run Podrace]]
 - [[Crestracing]]

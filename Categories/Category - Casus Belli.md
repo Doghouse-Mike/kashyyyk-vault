@@ -1,15 +1,21 @@
 ---
 title: "Category:Casus Belli"
+aliases:
+  - "Category:Casus Belli"
+source: "https://starwars.fandom.com/wiki/Category:Casus_Belli"
+revision: 13970607
+archived: 2026-12-21
+categories:
+  - "[[Category - Unlicensed roleplaying magazines]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Casus Belli
+This category is for issues of [[Casus Belli (magazine)|*Casus Belli*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (32)
+## Pages in this category (34)
 
 - [[Casus Belli 101]]
 - [[Casus Belli 103]]
@@ -43,3 +49,5 @@ tags:
 - [[Casus Belli HS24]]
 - [[Casus Belli HS6]]
 - [[Casus Belli Volume 4 Issue 22]]
+- [[Category - Casus Belli adventures|Category:Casus Belli adventures]]
+- [[Category - Casus Belli articles|Category:Casus Belli articles]]

@@ -1,8 +1,8 @@
 ---
 title: "Subjugation of Wayland"
 source: "https://starwars.fandom.com/wiki/Subjugation_of_Wayland"
-revision: 15789054
-archived: 2026-12-03
+revision: 15905878
+archived: 2026-12-21
 categories:
   - "[[Category - Battles during the post-Imperial era]]"
   - "[[Category - Battles of Wayland]]"
@@ -28,7 +28,7 @@ tags:
 > ―C-3PO, to Luke Skywalker
 >
 
-A **subjugation** of the [[Planet - Legends|planet]] [[Wayland - Legends|Wayland]] occured when a [[Dark Jedi - Legends|Dark Jedi]] [[Joruus C'baoth]], the [[Clone madness|insane]] [[Cloning - Legends|clone]] of [[Jedi Master - Legends|Jedi Master]] [[Jorus C'baoth]],[^EGtC-4] forced the native [[Myneyrsh]], [[Psadan]], and [[Human - Legends|Human]] populations to live together[^TLC-1]—creating his own [[Joruus C'baoth's kingdom|kingdom]] in the [[Mount Tantiss city|city]] at the base of [[Mount Tantiss - Legends|Mount Tantiss]].[^EGtC-4] At some point during the rule of the [[New Republic - Legends|New Republic]], the [[Shi'ido]] [[Xenoanthropologist - Legends|anthropologist]] [[Mammon Hoole]] mentioned the subjugation in the entires on the Myneyrshi and Psadans in his publication, *[[The Essential Guide to Alien Species]]*.[^EGtAS-5]
+A **subjugation** of the [[Planet - Legends|planet]] [[Wayland - Legends|Wayland]] occured when a [[Dark Jedi - Legends|Dark Jedi]] [[Joruus C'baoth]], the [[Clone madness - Legends|insane]] [[Cloning - Legends|clone]] of [[Jedi Master - Legends|Jedi Master]] [[Jorus C'baoth]],[^EGtC-4] forced the native [[Myneyrsh]], [[Psadan]], and [[Human - Legends|Human]] populations to live together[^TLC-1]—creating his own [[Joruus C'baoth's kingdom|kingdom]] in the [[Mount Tantiss city|city]] at the base of [[Mount Tantiss - Legends|Mount Tantiss]].[^EGtC-4] At some point during the rule of the [[New Republic - Legends|New Republic]], the [[Shi'ido]] [[Xenoanthropologist - Legends|anthropologist]] [[Mammon Hoole]] mentioned the subjugation in the entires on the Myneyrshi and Psadans in his publication, *[[The Essential Guide to Alien Species]]*.[^EGtAS-5]
 
 ## Appearances
 

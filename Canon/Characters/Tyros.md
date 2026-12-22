@@ -1,8 +1,8 @@
 ---
 title: "Tyros"
 source: "https://starwars.fandom.com/wiki/Tyros"
-revision: 15236135
-archived: 2026-12-03
+revision: 15893826
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -29,7 +29,7 @@ tags:
 > ―Tyros and "Devon Lhent"
 >
 
-**Tyros** was a [[Gender|male]] [[Dig-rig|dig-rig]] worker who worked with a [[Unidentified dig-rig crew|crew]] on the [[Planet|planet]] [[Vernid]] during the [[Galactic Civil War]]. He had a crush on a [[Unidentified boy (Vernid)|boy]] in a nearby [[City|town]] whom he visited [[Standard week|weekly]]. In [[4 ABY]], he partnered with the newer worker "[[Soran Keize|Devon Lhent]]," questioning his crewmate about an incident the [[Local day|night]] before, although Lhent downplayed the situation. The next night, Tyros and other workers visited the [[Red Moon Festival]] at the settlement [[Bakerstown]]. There, he encouraged Lhent to speak to his friends about their work to make him look good. After around half an [[Standard hour|hour]] of conversation, Tyros promised to introduce his crewmate to any girls the man found pretty, claiming he knew everyone.
+**Tyros** was a [[Gender|male]] [[Dig-rig|dig-rig]] worker who worked with a [[Unidentified dig-rig crew|crew]] on the [[Planet|planet]] [[Vernid]] during the [[Galactic Civil War]]. He had a crush on a [[Unidentified boy (Vernid)|boy]] in a nearby [[City|town]] whom he visited [[Standard week|weekly]]. In [[4 ABY]], he partnered with the newer worker "[[Soran Keize|Devon Lhent]]," questioning his crewmate about an incident the [[Local day|night]] before, although Lhent downplayed the situation. The next night, Tyros and other workers visited the [[Red Moon Festival]] at the settlement [[Bakerstown]]. There, he encouraged Lhent to speak to his friends about their work to make him look good. After around half an [[Standard hour|hour]] of conversation, Tyros promised to introduce his crewmate to any person the man found pretty, claiming he knew everyone.
 
 ## Biography
 

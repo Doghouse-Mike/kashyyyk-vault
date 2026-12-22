@@ -1,15 +1,27 @@
 ---
 title: "Category:Bakura locations"
+aliases:
+  - "Category:Bakura locations"
+source: "https://starwars.fandom.com/wiki/Category:Bakura_locations"
+revision: 14927623
+archived: 2026-12-21
+categories:
+  - "[[Category - Bakura system locations]]"
+  - "[[Category - Culture of Bakura]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Bakura]].
 
-# Bakura locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Bakura)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (31)
+## Pages in this category (32)
 
 - [[Arden Repulsorlift Plant]]
 - [[Arden Stadia Complex]]
@@ -19,6 +31,7 @@ tags:
 - [[Bakuran Senate Chamber]]
 - [[Blaine Harris's private chambers]]
 - [[Braad]]
+- [[Category - Salis D'aar locations|Category:Salis D'aar locations]]
 - [[Cell 12-17]]
 - [[D'aarmont]]
 - [[Downtown]]

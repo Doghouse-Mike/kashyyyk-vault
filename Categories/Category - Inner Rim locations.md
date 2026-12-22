@@ -1,17 +1,115 @@
 ---
 title: "Category:Inner Rim locations"
+aliases:
+  - "Category:Inner Rim locations"
+source: "https://starwars.fandom.com/wiki/Category:Inner_Rim_locations"
+revision: 15538392
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by region]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations in the [[Inner Rim Territories|Inner Rim]].
 
-# Inner Rim locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%98%E1%83%93%E1%83%90_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (13)
+## Pages in this category (101)
 
 - [[Anadeen]]
+- [[Category - Adari sector locations|Category:Adari sector locations]]
+- [[Category - Airon sector locations|Category:Airon sector locations]]
+- [[Category - Anthos sector locations|Category:Anthos sector locations]]
+- [[Category - Astronomical objects in the Inner Rim|Category:Astronomical objects in the Inner Rim]]
+- [[Category - Atrig system locations|Category:Atrig system locations]]
+- [[Category - Atzerri locations|Category:Atzerri locations]]
+- [[Category - Bamula sector locations|Category:Bamula sector locations]]
+- [[Category - Bartahn sector locations|Category:Bartahn sector locations]]
+- [[Category - Bastatha locations|Category:Bastatha locations]]
+- [[Category - Bestine system locations|Category:Bestine system locations]]
+- [[Category - Bilbringi system locations|Category:Bilbringi system locations]]
+- [[Category - Bogden system locations|Category:Bogden system locations]]
+- [[Category - Callia sector locations|Category:Callia sector locations]]
+- [[Category - Chadawa system locations|Category:Chadawa system locations]]
+- [[Category - Champala locations|Category:Champala locations]]
+- [[Category - Chardaan system locations|Category:Chardaan system locations]]
+- [[Category - Chorin locations|Category:Chorin locations]]
+- [[Category - Chrona locations|Category:Chrona locations]]
+- [[Category - Corvair sector locations|Category:Corvair sector locations]]
+- [[Category - Croynar sector locations|Category:Croynar sector locations]]
+- [[Category - Darlonn sector locations|Category:Darlonn sector locations]]
+- [[Category - Dunnak locations|Category:Dunnak locations]]
+- [[Category - Eislomi sector locations|Category:Eislomi sector locations]]
+- [[Category - Elus sector locations|Category:Elus sector locations]]
+- [[Category - Faultheen sector locations|Category:Faultheen sector locations]]
+- [[Category - Gomar sector locations|Category:Gomar sector locations]]
+- [[Category - Gorse system locations|Category:Gorse system locations]]
+- [[Category - Guagenian sector locations|Category:Guagenian sector locations]]
+- [[Category - Gulhadar III locations|Category:Gulhadar III locations]]
+- [[Category - H'ratth locations|Category:H'ratth locations]]
+- [[Category - Haariden locations|Category:Haariden locations]]
+- [[Category - Hapes Cluster locations|Category:Hapes Cluster locations]]
+- [[Category - Harrin sector locations|Category:Harrin sector locations]]
+- [[Category - Inner Cluster locations|Category:Inner Cluster locations]]
+- [[Category - Inner Rim hyperlanes|Category:Inner Rim hyperlanes]]
+- [[Category - Inner Rim regions|Category:Inner Rim regions]]
+- [[Category - Inner Rim structures|Category:Inner Rim structures]]
+- [[Category - Iseno sector locations|Category:Iseno sector locations]]
+- [[Category - Jakku locations|Category:Jakku locations]]
+- [[Category - Japrael sector locations|Category:Japrael sector locations]]
+- [[Category - Jaso sector locations|Category:Jaso sector locations]]
+- [[Category - Kalakan sector locations|Category:Kalakan sector locations]]
+- [[Category - Kiffu sector locations|Category:Kiffu sector locations]]
+- [[Category - Krenhner sector locations|Category:Krenhner sector locations]]
+- [[Category - Ktilac Regions locations|Category:Ktilac Regions locations]]
+- [[Category - Larrin sector locations|Category:Larrin sector locations]]
+- [[Category - Lixal sector locations|Category:Lixal sector locations]]
+- [[Category - Manaan system locations|Category:Manaan system locations]]
+- [[Category - Marcol sector locations|Category:Marcol sector locations]]
+- [[Category - Mechis system locations|Category:Mechis system locations]]
+- [[Category - Merrick sector locations|Category:Merrick sector locations]]
+- [[Category - Mestani sector locations|Category:Mestani sector locations]]
+- [[Category - Milvayne locations|Category:Milvayne locations]]
+- [[Category - Minfar locations|Category:Minfar locations]]
+- [[Category - Mittoblade locations|Category:Mittoblade locations]]
+- [[Category - Moorja locations|Category:Moorja locations]]
+- [[Category - Myrkr locations|Category:Myrkr locations]]
+- [[Category - Neshig sector locations|Category:Neshig sector locations]]
+- [[Category - Nouane sector locations|Category:Nouane sector locations]]
+- [[Category - Nythlide Array locations|Category:Nythlide Array locations]]
+- [[Category - Obroa-skai system locations|Category:Obroa-skai system locations]]
+- [[Category - Orus sector locations|Category:Orus sector locations]]
+- [[Category - Pallis sector locations|Category:Pallis sector locations]]
+- [[Category - Paqualis III locations|Category:Paqualis III locations]]
+- [[Category - Pijal system locations|Category:Pijal system locations]]
+- [[Category - Polyneus locations|Category:Polyneus locations]]
+- [[Category - Prindaar system locations|Category:Prindaar system locations]]
+- [[Category - Quarzite system locations|Category:Quarzite system locations]]
+- [[Category - Quohag sector locations|Category:Quohag sector locations]]
+- [[Category - Regani sector locations|Category:Regani sector locations]]
+- [[Category - Sectors of the Inner Rim|Category:Sectors of the Inner Rim]]
+- [[Category - Shataum sector locations|Category:Shataum sector locations]]
+- [[Category - Soika locations|Category:Soika locations]]
+- [[Category - Taanab system locations|Category:Taanab system locations]]
+- [[Category - Tasar system locations|Category:Tasar system locations]]
+- [[Category - Taspan system locations|Category:Taspan system locations]]
+- [[Category - Tonnis sector locations|Category:Tonnis sector locations]]
+- [[Category - Vagadarr Prime locations|Category:Vagadarr Prime locations]]
+- [[Category - Vaklin locations|Category:Vaklin locations]]
+- [[Category - Valtava sector locations|Category:Valtava sector locations]]
+- [[Category - Vaxal system locations|Category:Vaxal system locations]]
+- [[Category - Vodilux sector locations|Category:Vodilux sector locations]]
+- [[Category - Wielu locations|Category:Wielu locations]]
+- [[Category - Wroona locations|Category:Wroona locations]]
+- [[Category - Zaric sector locations|Category:Zaric sector locations]]
+- [[Category - Zeemacht Cluster locations|Category:Zeemacht Cluster locations]]
+- [[Category - Zeitooine locations|Category:Zeitooine locations]]
+- [[Category - Zeltros system locations|Category:Zeltros system locations]]
 - [[Ceiran]]
 - [[Dalastine Rebel base]]
 - [[Deltron]]

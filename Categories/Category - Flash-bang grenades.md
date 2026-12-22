@@ -1,11 +1,19 @@
 ---
 title: "Category:Flash-bang grenades"
+aliases:
+  - "Category:Flash-bang grenades"
+source: "https://starwars.fandom.com/wiki/Category:Flash-bang_grenades"
+revision: 4702764
+archived: 2026-12-21
+categories:
+  - "[[Category - Flash-bang demolitions]]"
+  - "[[Category - Grenades]]"
+  - "[[Category - Sonic demolitions]]"
+kind: "Weapons"
+weapon_class: "Explosives"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Flash-bang grenades
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,8 +5,8 @@ aliases:
   - "Virgillian Sector"
   - "Virgillian sector"
 source: "https://starwars.fandom.com/wiki/Koradin_sector/Legends"
-revision: 15802615
-archived: 2026-12-02
+revision: 15898447
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square I-18]]"
@@ -60,6 +60,7 @@ The latter contained[^EAOC-1] the [[Planet - Legends|planet]] [[Tegrat]], which 
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 
@@ -85,4 +86,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Secteur_Koradin/L%C3%A9gendes)
 
 - Related categories:
-- Koradin sector locations
+- [[Category - Koradin sector locations|Koradin sector locations]]

@@ -1,11 +1,21 @@
 ---
 title: "Category:Ketton"
+aliases:
+  - "Category:Ketton"
+source: "https://starwars.fandom.com/wiki/Category:Ketton"
+revision: 9087919
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Ketton - Legends|Ketton]].
 
-# Ketton
+In other languages
+
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Kettonowie)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

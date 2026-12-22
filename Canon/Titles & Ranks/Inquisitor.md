@@ -3,8 +3,8 @@ title: "Inquisitor"
 aliases:
   - "Brother/Sister"
 source: "https://starwars.fandom.com/wiki/Inquisitor"
-revision: 15711421
-archived: 2026-12-02
+revision: 15893193
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Titles of the Inquisitorius]]"
@@ -41,6 +41,13 @@ The [[Grand Inquisitor]] led the Inquisitors. An [[The Grand Inquisitor|eponymou
 
 ### Overview
 
+![Inquisitors wore uniform gear and gave up their prior names for new numerical identities.|300](https://static.wikia.nocookie.net/starwars/images/9/9a/Three_Inquisitors.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Inquisitors wore uniform gear and gave up their prior names for new numerical identities.
+
+Inquisitors wore uniform gear and gave up their prior names for new numerical identities.
+
 > "*Who are they?*"\
 > "*Inquisitors. Many were Jedi who turned to the dark side. Now, they hunt their own kind.*"
 >
@@ -65,9 +72,11 @@ Inquisitors,[^Darth-Vader-17-7] also known as Imperial Inquisitors,[^Ultimate-St
 
 The Inquisitors hunted down the last of the Jedi and other Force-sensitive enemies of the Sith.
 
-A high-ranking title within the [[Galactic Empire]],[^The-Art-of-Star-Wars-Rebels-10] Inquisitors were mainly tasked with identifying and either capturing young [[Force-sensitive]] individuals or eliminating them, including former [[Jedi]], [[Padawan|Padawans]], and those originating from other [[The Force|Force]]-wielding traditions.[^Dawn-4] Inquisitors also acted as enforcers, eliminating [[Politics|political]] dissidents[^Second-Sister-Databank-11] and threats such as rebel factions and [[Galactic Republic|Old Republic]] sympathizers.[^Card-Topps-REB-13---Fifth-Brother-12] Their nature, objective, and membership were kept secret from most other branches of the Empire.[^Dawn-4]
+A high-ranking title within the [[Galactic Empire]],[^The-Art-of-Star-Wars-Rebels-10] Inquisitors were [[Agent|agents]] under the command of the [[Dark Lord of the Sith]], [[Anakin Skywalker|Darth Vader]], and held discretionary authority to commandeer and command Imperial assets required to complete their mission[^Dawn-4] and personally commanded [[Purge Trooper|Purge Troopers]].[^Fallen-Order-11] Inquisitors super-ceded ranks such as a [[Admiral]][^ROTOR-12] and could perform [[Death penalty|summary executions]] on [[Imperial Senate|Imperial Senators]].[^Star-Wars-Jedi-Survivor-13] However, Inquisitors were subordinate to the [[Grand Inquisitor]] and other high-ranking Imperial positions, including a [[Grand Moff]].[^Dawn-4] In-fighting among themsevles was frequent to rise in station as they hoped to impress Vader.[^Countdown-14]
 
-As [[Agent|agents]] under the command of the [[Dark Lord of the Sith]] [[Anakin Skywalker|Darth Vader]],[^Darth-Vader-6-13] Inquisitors held a high status in the Empire and had discretionary authority to commandeer and command Imperial assets required to complete their mission,[^Dawn-4] personally commanded [[Purge Trooper|Purge Troopers]],[^Fallen-Order-14] and some even held a commander rank within Inquisitorius.[^Lightsaber-Collection-15] However, Inquisitors were subordinate to the [[Grand Inquisitor]] and other high-ranking Imperial positions, including a [[Grand Moff]].[^Dawn-4] The Inquisitors frequently fought amongst themselves in order to rise in station and hoped, in the process, they would be able to impress Vader.[^Countdown-16]
+Their nature, objective, and membership were kept secret from most other branches of the Empire[^Dawn2-15] and the [[Imperial Senate]], the latter following the discovery [[Sanver|a senator]] harboring fugitive Jedi and Palpatine using the situation to detach anti-Jedi operations from the political wing of the Empire, allowing them to operate with impunity from the Senate.[^16]
+
+Inquisitors were primarily tasked to identify and capture former [[Jedi]] and other force sensitivies, including those from other Force-wielding traditions.[^Dawn-4] Their secondary tasks included retrievals of force sensitive children,[^17] acting as enforcers against political dissidents,[^Second-Sister-Databank-18] threats from rebel factions, and [[Galactic Republic|Old Republic]] sympathizers.[^Card-Topps-REB-13---Fifth-Brother-19]
 
 ### Skills and training
 
@@ -84,9 +93,9 @@ As [[Agent|agents]] under the command of the [[Dark Lord of the Sith]] [[Anakin 
 
 The Inquisitors were taught by Darth Vader to be more aggressive in combat.
 
-At first, the Inquisitors were weak in the [[Dark side of the Force|dark side of the Force]], for their fighting style was reminiscent of their [[Jedi training (2)|Jedi training]]. In order to rectify this, [[Darth]] Vader trained them to change their fighting style from a defensive style to an offensive one. Some of Vader's training sessions caused some Inquisitors to lose limbs as a lesson in loss. As they were servants of the [[Sith]], [[Darth Sidious]] also ensured that the Inquisitors weren't privy to all the knowledge and skills of a [[Sith Lord]].[^Dark-Lord-7-17]
+At first, the Inquisitors were weak in the [[Dark side of the Force|dark side of the Force]], for their fighting style was reminiscent of their [[Jedi training (2)|Jedi training]]. In order to rectify this, [[Darth]] Vader trained them to change their fighting style from a defensive style to an offensive one. Some of Vader's training sessions caused some Inquisitors to lose limbs as a lesson in loss. As they were servants of the [[Sith]], [[Darth Sidious]] also ensured that the Inquisitors weren't privy to all the knowledge and skills of a [[Sith Lord]].[^Dark-Lord-7-20]
 
-Vader trained the Inquisitors to be more aggressive, which resulted in them often being the first to strike in a duel.[^Inquisitor-18] In [[Time|time]], Inquisitors grew in power and skill, though no more than their Sith masters allowed them to be. Still, they came to be considered some of the most skilled fighters in [[The galaxy|the galaxy]].[^Dawn-4] Among known Inquisitors, [[Seventh Sister]], [[Second Sister]], and [[Ninth Sister]] were examples of distinguished inquisitors whose abilities made them among the most deadliest of fighters within [[Inquisitorius]].[^Lightsaber-Collection-15][^Second-Sister-Databank-11][^Jedi-Survivor-19]
+Vader trained the Inquisitors to be more aggressive, which resulted in them often being the first to strike in a duel.[^Inquisitor-21] In [[Time|time]], Inquisitors grew in power and skill, though no more than their Sith masters allowed them to be. Still, they came to be considered some of the most skilled fighters in [[The galaxy|the galaxy]].[^Dawn-4] Among known Inquisitors, [[Seventh Sister]], [[Second Sister]], and [[Ninth Sister]] were examples of distinguished inquisitors whose abilities made them among the most deadliest of fighters within [[Inquisitorius]].[^Lightsaber-Collection-22][^Second-Sister-Databank-18][^Jedi-Survivor-23]
 
 ### Equipment
 
@@ -95,7 +104,7 @@ Vader trained the Inquisitors to be more aggressive, which resulted in them ofte
 > ―Darth Sidious
 >
 
-The Inquisitors wore [[Color|black]] and grey bodysuits with [[Armor|armor]], and were equipped with [[Color|crimson]]-bladed [[Lightsaber|lightsabers]]. Inquisitors typically used [[Double-bladed spinning lightsaber|double-bladed spinning lightsabers]], which were equipped with a spinning mechanism that allowed the saber to be spun automatically in order to improve their ability to deflect incoming attacks.[^Dawn-4][^Fallen-Order-14] Inquisitors could also be equipped with other weaponry, such as [[S-Mine Detonator|S-Mine Detonators]].[^Twilight-of-the-Apprentice-21]
+The Inquisitors wore [[Color|black]] and grey bodysuits with [[Armor|armor]], and were equipped with [[Color|crimson]]-bladed [[Lightsaber|lightsabers]]. Inquisitors typically used [[Double-bladed spinning lightsaber|double-bladed spinning lightsabers]], which were equipped with a spinning mechanism that allowed the saber to be spun automatically in order to improve their ability to deflect incoming attacks.[^Dawn-4][^Fallen-Order-11] Inquisitors could also be equipped with other weaponry, such as [[S-Mine Detonator|S-Mine Detonators]].[^Twilight-of-the-Apprentice-25]
 
 ## History
 
@@ -108,13 +117,13 @@ The Inquisitors wore [[Color|black]] and grey bodysuits with [[Armor|armor]], an
 
 Inquisitors train with Darth Vader
 
-The rank of Inquisitor was active by [[19 BBY]] in the aftermath of the [[Order 66]]. Fearing the threat that the surviving Jedi posed to his rule, Darth Sidious created the Inquisitorius to track down and corrupt or eliminate the last remaining Jedi.[^AEYNK-23] Sidious then tasked his [[Sith apprentice]], Darth Vader, with training the former Jedi in the dark side to become Inquisitors in their service. The Inquisitors were led by the [[The Grand Inquisitor|the Grand Inquisitor]], who had been personally chosen by the Emperor and came to work alongside Vader.[^Darth-Vader-6-13] As Dark Lord of the Sith, Vader governed the Inquisitorius in the name of his [[Sith Master|master]], Darth Sidious.[^Fallen-Order-14] Members of the Inquisitorius were frowned upon by some members of the rest of the [[Galactic Empire]]. [[Imperial Security Bureau]] chief supervisor [[Lank Denvik]], for example, doubted the effectiveness of the Inquisitorius, viewing the Inquisitors as "armored abominations."[^Star-Wars-Jedi-Survivor-24]
+The rank of Inquisitor was active by [[19 BBY]] in the aftermath of the [[Order 66]]. Fearing the threat that the surviving Jedi posed to his rule, Darth Sidious created the Inquisitorius to track down and corrupt or eliminate the last remaining Jedi.[^AEYNK-27] Sidious then tasked his [[Sith apprentice]], Darth Vader, with training the former Jedi in the dark side to become Inquisitors in their service. The Inquisitors were led by the [[The Grand Inquisitor|the Grand Inquisitor]], who had been personally chosen by the Emperor and came to work alongside Vader.[^Darth-Vader-6-28] As Dark Lord of the Sith, Vader governed the Inquisitorius in the name of his [[Sith Master|master]], Darth Sidious.[^Fallen-Order-11] Members of the Inquisitorius were frowned upon by some members of the rest of the [[Galactic Empire]]. [[Imperial Security Bureau]] chief supervisor [[Lank Denvik]], for example, doubted the effectiveness of the Inquisitorius, viewing the Inquisitors as "armored abominations."[^Star-Wars-Jedi-Survivor-13]
 
-In [[14 BBY]],[^Timelines-25] the Second Sister and [[Ninth Sister]] [[Secret mission to rebuild the Jedi Order|hunted down]] the Padawan survivor [[Cal Kestis]] and his [[Stinger Mantis crew|crew]] on the *[[Stinger Mantis]]*. The Second Sister took a personal interest in Kestis, as she used him to find [[Eno Cordova's holocron]], which contained a copy of a list of Force-sensitive children made during the final days of the Jedi Order, in an effort win the favor of the Emperor. Both the Second Sister and Ninth Sister were ultimately defeated by Cal Kestis, with the former having a change of faith after her former [[Jedi Master]], [[Cere Junda]], apologized for her role in her transformation as an Inquisitor. With Darth Vader perceiving her change of faith as failure, she was executed by the Dark Lord.[^Fallen-Order-14] The Ninth Sister was finally killed by Kestis in [[9 BBY]] on Coruscant.[^Survivor-26]
+In [[14 BBY]],[^Timelines-29] the Second Sister and [[Ninth Sister]] [[Secret mission to rebuild the Jedi Order|hunted down]] the Padawan survivor [[Cal Kestis]] and his [[Stinger Mantis crew|crew]] on the *[[Stinger Mantis]]*. The Second Sister took a personal interest in Kestis, as she used him to find [[Eno Cordova's holocron]], which contained a copy of a list of Force-sensitive children made during the final days of the Jedi Order, in an effort win the favor of the Emperor. Both the Second Sister and Ninth Sister were ultimately defeated by Cal Kestis, with the former having a change of faith after her former [[Jedi Master]], [[Cere Junda]], apologized for her role in her transformation as an Inquisitor. With Darth Vader perceiving her change of faith as failure, she was executed by the Dark Lord.[^Fallen-Order-11] The Ninth Sister was finally killed by Kestis in [[9 BBY]] on Coruscant.[^Survivor-30]
 
-At some point between [[18 BBY|18]] and [[5 BBY]][^Resolve-date-27], the [[Eleventh Brother]] was alerted to [[Ahsoka Tano]]'s presence in a farming village. After [[Attack on a farm village|burning]] the village, Tano engaged and eventually killed him.[^Resolve-28]
+At some point between [[18 BBY|18]] and [[5 BBY]][^Resolve-date-31], the [[Eleventh Brother]] was alerted to [[Ahsoka Tano]]'s presence in a farming village. After [[Attack on a farm village|burning]] the village, Tano engaged and eventually killed him.[^Resolve-32]
 
-[[Blaise Zirkonn]], a Force-sensitive [[Agent|agent]] of the Inquisitorius who worked with the organization for nearly a [[Standard decade|decade]], hoped to be promoted to the rank of Inquisitor.[^Nexus-3] In [[4 BBY]], after the [[Action at Mustafar|death]] of the Grand Inquisitor, the [[Seventh Sister]] became a vital commander within the ranks of Inquisitorius.[^Lightsaber-Collection-15] She and other Inquisitors sought to ultimately replace their previous leader as the new Grand Inquisitor,[^Always-Two-There-Are-29] though she was ultimately [[Mission to Malachor|killed]] alongside the [[Fifth Brother]] and the [[Eighth Brother]].[^Twilight-of-the-Apprentice-21]
+[[Blaise Zirkonn]], a Force-sensitive [[Agent|agent]] of the Inquisitorius who worked with the organization for nearly a [[Standard decade|decade]], hoped to be promoted to the rank of Inquisitor.[^Nexus-3] In [[4 BBY]], after the [[Action at Mustafar|death]] of the Grand Inquisitor, the [[Seventh Sister]] became a vital commander within the ranks of Inquisitorius.[^Lightsaber-Collection-22] She and other Inquisitors sought to ultimately replace their previous leader as the new Grand Inquisitor,[^Always-Two-There-Are-33] though she was ultimately [[Mission to Malachor|killed]] alongside the [[Fifth Brother]] and the [[Eighth Brother]].[^Twilight-of-the-Apprentice-25]
 
 ![Though it was thought that Darth Vader was all that was left of the Inquisitors, Marrok outlived Vader to remain active during the New Republic Era.|250](https://static.wikia.nocookie.net/starwars/images/8/82/Marrok-SWAhsoka.jpg/revision/latest/scale-to-width-down/800)
 
@@ -123,7 +132,7 @@ At some point between [[18 BBY|18]] and [[5 BBY]][^Resolve-date-27], the [[Eleve
 
 Though it was thought that Darth Vader was all that was left of the Inquisitors, Marrok outlived Vader to remain active during the New Republic Era.
 
-Eventually, the Empire came to consider the Jedi to be finally extinct, and the Inquisitorius were said to have vanished with them, especially with the death of the Grand Inquisitor.[^The-Secrets-of-the-Jedi-22][^InsideIntel-30] Around the time of the [[Battle of Yavin]], Vader was considered to be the last of the Jedi religion left in the Empire.[^Episode-IV-31] However, Vader had kept the Grand Inquisitor's spirit from passing beyond the world of the living, turning him into a trap for any aspiring Jedi who ventured to the [[Jedi outpost (Tempes)|Tempes Jedi outpost]].[^SW-6-32] Around the time of the [[Battle of Jakku]], [[Reyna Oskure]], an [[Acolytes of the Beyond|Acolyte of the Beyond]], utilized an Inquisitor lightsaber.[^Insurgency-Rising-4-33] Additionally, a humanoid Inquisitor by the name of [[Marrok]] would be active during the [[New Republic Era]][^Databank-34] past Vader's own demise.[^Episode-VI-35] Marrok took up the life of a [[Mercenary|mercenary]] and was employed by Imperial loyalist [[Morgan Elsbeth]]. The mysterious Inquisitor[^Databank-34] assisted Elsbeth in her efforts to locate [[Grand Admiral]] [[Mitth'raw'nuruodo]] "Thrawn," whose return to the galaxy could galvanize the divided Imperial remnants.[^Part-One-36]
+Eventually, the Empire came to consider the Jedi to be finally extinct, and the Inquisitorius were said to have vanished with them, especially with the death of the Grand Inquisitor.[^The-Secrets-of-the-Jedi-26][^InsideIntel-34] Around the time of the [[Battle of Yavin]], Vader was considered to be the last of the Jedi religion left in the Empire.[^Episode-IV-35] However, Vader had kept the Grand Inquisitor's spirit from passing beyond the world of the living, turning him into a trap for any aspiring Jedi who ventured to the [[Jedi outpost (Tempes)|Tempes Jedi outpost]].[^SW-6-36] Around the time of the [[Battle of Jakku]], [[Reyna Oskure]], an [[Acolytes of the Beyond|Acolyte of the Beyond]], utilized an Inquisitor lightsaber.[^Insurgency-Rising-4-37] Additionally, a humanoid Inquisitor by the name of [[Marrok]] would be active during the [[New Republic Era]][^Databank-38] past Vader's own demise.[^Episode-VI-39] Marrok took up the life of a [[Mercenary|mercenary]] and was employed by Imperial loyalist [[Morgan Elsbeth]]. The mysterious Inquisitor[^Databank-38] assisted Elsbeth in her efforts to locate [[Grand Admiral]] [[Mitth'raw'nuruodo]] "Thrawn," whose return to the galaxy could galvanize the divided Imperial remnants.[^Part-One-40]
 
 ## Appearances
 
@@ -178,32 +187,36 @@ Eventually, the Empire came to consider the Jedi to be finally extinct, and the 
 [^Ultimate-Star-Wars-8]: *[[Ultimate Star Wars]]*
 [^Dark-Lord-6-9]: [[Darth Vader (2017) 6|*Darth Vader* (2017) 6]]
 [^The-Art-of-Star-Wars-Rebels-10]: *[[The Art of Star Wars Rebels]]*
-[^Second-Sister-Databank-11]: [Second Sister](https://www.starwars.com/databank/second-sister) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191030022141/https://www.starwars.com/databank/second-sister))
-[^Card-Topps-REB-13---Fifth-Brother-12]: [[2017 Topps Star Wars Galactic Files Reborn|2017 Topps *Star Wars* Galactic Files Reborn]] Card: REB-13 - Fifth Brother
-[^Darth-Vader-6-13]: [[Darth Vader (2017) 6|*Darth Vader* (2017) 6]]
-[^Fallen-Order-14]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
-[^Lightsaber-Collection-15]: *[[Star Wars - The Lightsaber Collection|Star Wars: The Lightsaber Collection]]*
-[^Countdown-16]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Inquisitor Countdown]]" — [[Star Wars Insider 229|*Star Wars Insider* 229]]
-[^Dark-Lord-7-17]: [[Darth Vader (2017) 7|*Darth Vader* (2017) 7]]
-[^Inquisitor-18]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
-[^Jedi-Survivor-19]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
-[^Secrets-of-the-Sith-20]: *[[Star Wars - The Secrets of the Sith|Star Wars: The Secrets of the Sith]]*
-[^Twilight-of-the-Apprentice-21]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Twilight of the Apprentice]]"
-[^The-Secrets-of-the-Jedi-22]: *[[Star Wars - The Secrets of the Jedi|Star Wars: The Secrets of the Jedi]]*
-[^AEYNK-23]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
-[^Star-Wars-Jedi-Survivor-24]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
-[^Timelines-25]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
-[^Survivor-26]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
-[^Resolve-date-27]: [[Ahsoka (novel)|*Ahsoka*]] establishes that the [[Sixth Brother]] was the first Inquisitor [[Ahsoka Tano]] ever encountered. As *Ahsoka* dates itself to be a [[Standard year|year]] into the [[Imperial Era]], which started in [[19 BBY]] according *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*, the events of the novel must occur in 18 [['ABY-BBY' dating system|BBY]]. As such, the events of "Resolve" must take place during or after that year because it features Tano [[Attack on a farm village|encountering]] a different Inquisitor. It also takes place before Tano actively became part of the Rebellion by the events of "[[Out of Darkness]]," which [[The Official Star Wars Fact File Part 84|*The Official Star Wars Fact File Part* 84]] 5 BBY 27-30: Out of Darkness dates to [[5 BBY]].
-[^Resolve-28]: *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]* — "[[Resolve (episode)|Resolve]]"
-[^Always-Two-There-Are-29]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Always Two There Are]]"
-[^InsideIntel-30]: [[Star Wars Inside Intel|*Star Wars* Inside Intel: The Inquisitorius]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-inside-intel-the-inquisitorius)) ([backup link](https://web.archive.org/web/20220624130508/https://www.starwars.com/news/star-wars-inside-intel-the-inquisitorius))
-[^Episode-IV-31]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
-[^SW-6-32]: [[Star Wars (2020) 6|*Star Wars* (2020) 6]]
-[^Insurgency-Rising-4-33]: [[Battle of Jakku — Insurgency Rising 4|*Battle of Jakku — Insurgency Rising* 4]]
-[^Databank-34]: [Marrok (Inquisitor)](https://www.starwars.com/databank/marrok-inquisitor) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230728181751/https://www.starwars.com/databank/marrok-inquisitor))
-[^Episode-VI-35]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
-[^Part-One-36]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part One - Master and Apprentice|Part One: Master and Apprentice]]"
+[^Fallen-Order-11]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
+[^ROTOR-12]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Relics of the Old Republic]]"
+[^Star-Wars-Jedi-Survivor-13]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
+[^Countdown-14]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Inquisitor Countdown]]" — [[Star Wars Insider 229|*Star Wars Insider* 229]]
+[^Dawn2-15]: *[[Dawn of Rebellion]]*
+[^16]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
+[^17]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Future of the Force]]"
+[^Second-Sister-Databank-18]: [Second Sister](https://www.starwars.com/databank/second-sister) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191030022141/https://www.starwars.com/databank/second-sister))
+[^Card-Topps-REB-13---Fifth-Brother-19]: [[2017 Topps Star Wars Galactic Files Reborn|2017 Topps *Star Wars* Galactic Files Reborn]] Card: REB-13 - Fifth Brother
+[^Dark-Lord-7-20]: [[Darth Vader (2017) 7|*Darth Vader* (2017) 7]]
+[^Inquisitor-21]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
+[^Lightsaber-Collection-22]: *[[Star Wars - The Lightsaber Collection|Star Wars: The Lightsaber Collection]]*
+[^Jedi-Survivor-23]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
+[^Secrets-of-the-Sith-24]: *[[Star Wars - The Secrets of the Sith|Star Wars: The Secrets of the Sith]]*
+[^Twilight-of-the-Apprentice-25]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Twilight of the Apprentice]]"
+[^The-Secrets-of-the-Jedi-26]: *[[Star Wars - The Secrets of the Jedi|Star Wars: The Secrets of the Jedi]]*
+[^AEYNK-27]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
+[^Darth-Vader-6-28]: [[Darth Vader (2017) 6|*Darth Vader* (2017) 6]]
+[^Timelines-29]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^Survivor-30]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
+[^Resolve-date-31]: [[Ahsoka (novel)|*Ahsoka*]] establishes that the [[Sixth Brother]] was the first Inquisitor [[Ahsoka Tano]] ever encountered. As *Ahsoka* dates itself to be a [[Standard year|year]] into the [[Imperial Era]], which started in [[19 BBY]] according *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*, the events of the novel must occur in 18 [['ABY-BBY' dating system|BBY]]. As such, the events of "Resolve" must take place during or after that year because it features Tano [[Attack on a farm village|encountering]] a different Inquisitor. It also takes place before Tano actively became part of the Rebellion by the events of "[[Out of Darkness]]," which [[The Official Star Wars Fact File Part 84|*The Official Star Wars Fact File Part* 84]] 5 BBY 27-30: Out of Darkness dates to [[5 BBY]].
+[^Resolve-32]: *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]* — "[[Resolve (episode)|Resolve]]"
+[^Always-Two-There-Are-33]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Always Two There Are]]"
+[^InsideIntel-34]: [[Star Wars Inside Intel|*Star Wars* Inside Intel: The Inquisitorius]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-inside-intel-the-inquisitorius)) ([backup link](https://web.archive.org/web/20220624130508/https://www.starwars.com/news/star-wars-inside-intel-the-inquisitorius))
+[^Episode-IV-35]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+[^SW-6-36]: [[Star Wars (2020) 6|*Star Wars* (2020) 6]]
+[^Insurgency-Rising-4-37]: [[Battle of Jakku — Insurgency Rising 4|*Battle of Jakku — Insurgency Rising* 4]]
+[^Databank-38]: [Marrok (Inquisitor)](https://www.starwars.com/databank/marrok-inquisitor) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230728181751/https://www.starwars.com/databank/marrok-inquisitor))
+[^Episode-VI-39]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+[^Part-One-40]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part One - Master and Apprentice|Part One: Master and Apprentice]]"
 
 In other languages
 
@@ -217,4 +230,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Engizisyoncu)
 
 - Related categories:
-- Inquisitors
+- [[Category - Inquisitors|Inquisitors]]

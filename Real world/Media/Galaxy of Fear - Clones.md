@@ -3,8 +3,8 @@ title: "Galaxy of Fear: Clones"
 aliases:
   - "Galaxy of Fear: Clones"
 source: "https://starwars.fandom.com/wiki/Galaxy_of_Fear:_Clones"
-revision: 15691724
-archived: 2026-12-02
+revision: 15886666
+archived: 2026-12-21
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Legends media]]"
@@ -42,7 +42,7 @@ tags:
 
 ## Plot summary
 
-[[Darth Vader (clone)|Something strange]] is going on in the old Jedi ruins. Something dark and evil... and Tash Arranda senses the [[Dark side of the Force - Legends|Dark side of the force]] within the ruins.
+[[Darth Vader (clone)|Something strange]] is going on in the old Jedi ruins. Something dark and evil... and Tash Arranda senses the [[Dark side of the Force - Legends|dark side of the Force]] within the ruins.
 
 ## Appearances
 

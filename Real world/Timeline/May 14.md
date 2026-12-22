@@ -1,8 +1,8 @@
 ---
 title: "May 14"
 source: "https://starwars.fandom.com/wiki/May_14"
-revision: 15696714
-archived: 2026-12-02
+revision: 15888888
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -11,8 +11,9 @@ tags:
 ---
 **May 14** is the 134th day of the year (135th in leap years). There are 231 days remaining.
 
-- [[1940s#1944|1944]] – [[George Lucas]] is born.[^George-Lucas-1]
-- [[1971]] – [[Sofia Coppola]] is born.[^Sofia-Coppola-2]
+- [[1930s#1933|1933]] – [[Siân Phillips]] is born.[^Si-n-Phillips-1]
+- [[1940s#1944|1944]] – [[George Lucas]] is born.[^George-Lucas-2]
+- [[1971]] – [[Sofia Coppola]] is born.[^Sofia-Coppola-3]
 - [[1985]] – [[Star Wars (1977) 98|*Star Wars* (1977) 98]] published.
 - [[1988]] – [[Charlie Bowater]] is born.
 - [[2002]] – *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]* released.
@@ -29,8 +30,9 @@ tags:
 
 ## Notes and references
 
-[^George-Lucas-1]: *[[The Star Wars Archives - Episodes IV–VI, 1977–1983|The Star Wars Archives: Episodes IV–VI, 1977–1983]]*
-[^Sofia-Coppola-2]: [Sofia Coppola](https://www.britannica.com/biography/Sofia-Coppola) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20211006013812/https://www.britannica.com/biography/Sofia-Coppola))
+[^Si-n-Phillips-1]: [Siân Phillips](https://www.bbc.co.uk/wales/arts/sites/sian-phillips/) on the [BBC](https://en.wikipedia.org/wiki/BBC) ([[March 2]], [[2010]]) ([backup link](https://web.archive.org/web/20260829105612/https://www.bbc.co.uk/wales/arts/sites/sian-phillips/))
+[^George-Lucas-2]: *[[The Star Wars Archives - Episodes IV–VI, 1977–1983|The Star Wars Archives: Episodes IV–VI, 1977–1983]]*
+[^Sofia-Coppola-3]: [Sofia Coppola](https://www.britannica.com/biography/Sofia-Coppola) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20211006013812/https://www.britannica.com/biography/Sofia-Coppola))
 
 ## External links
 

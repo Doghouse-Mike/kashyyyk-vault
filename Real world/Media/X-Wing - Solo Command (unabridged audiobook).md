@@ -3,8 +3,8 @@ title: "X-Wing: Solo Command (unabridged audiobook)"
 aliases:
   - "X-Wing: Solo Command (unabridged audiobook)"
 source: "https://starwars.fandom.com/wiki/X-Wing:_Solo_Command_(unabridged_audiobook)"
-revision: 15734339
-archived: 2026-12-03
+revision: 15887739
+archived: 2026-12-21
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Legends media]]"

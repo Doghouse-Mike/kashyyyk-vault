@@ -3,8 +3,8 @@ title: "April 1"
 aliases:
   - "Apr 1"
 source: "https://starwars.fandom.com/wiki/April_1"
-revision: 15730153
-archived: 2026-12-02
+revision: 15894196
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -54,7 +54,7 @@ In many countries, the first day of April is known as [**April Fool's Day**](htt
 - [[2012]] – "[[An Apology]]" published.
 - [[2015]] – [[Kanan 1|*Kanan* 1]] published.
 - [[2016]] – [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]] released on digital HD and Disney Movies.
-- [[2019]] – [[Vonda N. McIntyre]] dies.
+- [[2019]] – [[Vonda N. McIntyre]] dies.[^Vonda-N-McIntyre-8]
 - 2019 – *[[LEGO Star Wars Visual Dictionary, New Edition]]* published.
 - [[2020]] – [[Star Wars Insider 196|*Star Wars Insider* 196]] published.
 - [[2025]] – *[[The High Republic - Into the Light|The High Republic: Into the Light]]* published.
@@ -62,7 +62,7 @@ In many countries, the first day of April is known as [**April Fool's Day**](htt
 - 2025 – *[[Lords of the Sith]]* reprinted in paperback.
 - 2025 – *[[Master & Apprentice]]* reprinted in paperback.
 - 2025 – *[[LEGO Star Wars Character Encyclopedia Updated Edition]]* published.
-- [[2027]] – [[Celebration Los Angeles]] will begin.[^Celebration-Visits-Los-Angeles-8]
+- [[2027]] – [[Celebration Los Angeles]] will begin.[^Celebration-Visits-Los-Angeles-9]
 
 ## Notes and references
 
@@ -73,7 +73,8 @@ In many countries, the first day of April is known as [**April Fool's Day**](htt
 [^SW-com-2006-5]: [The Shadow War Chronicles](https://web.archive.org/web/20080624031742/https://www.starwars.com/databank/updates/401/news20060401.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/401/news20060401.html) is defunct)
 [^SWTOR-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Sarlacc Enforcer, Devourer of Injustice](https://web.archive.org/web/20101201022858/https://www.swtor.com/news/news-article/20100401_001) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com)  ([original link](https://www.swtor.com/news/news-article/20100401_001) is obsolete)
 [^John-Barbata-7]: [John Barbata Dies: Jefferson Starship's Original Drummer & The Turtles, CSN&Y Alum Was 79](https://deadline.com/2024/05/john-barbata-dead-jefferson-starship-drummer-1235916228) by Erik Pedersen on [*Deadline*](https://en.wikipedia.org/wiki/Deadline_Hollywood) ([[May 14]], [[2024]]) ([backup link](https://web.archive.org/web/20240521000028/https://deadline.com/2024/05/john-barbata-dead-jefferson-starship-drummer-1235916228))
-[^Celebration-Visits-Los-Angeles-8]: [*Star Wars* Celebration Visits Los Angeles in 2027](https://www.starwars.com/news/star-wars-celebration-2027) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250420065030/https://www.starwars.com/news/star-wars-celebration-2027))
+[^Vonda-N-McIntyre-8]: [Vonda N McIntyre obituary](https://www.theguardian.com/books/2019/apr/04/vonda-mcintyre-obituary) by Steve Holland on [*The Guardian*](https://en.wikipedia.org/wiki/The_Guardian) ([[April 4]], [[2019]]) ([backup link](https://web.archive.org/web/20260308041411/https://www.theguardian.com/books/2019/apr/04/vonda-mcintyre-obituary))
+[^Celebration-Visits-Los-Angeles-9]: [*Star Wars* Celebration Visits Los Angeles in 2027](https://www.starwars.com/news/star-wars-celebration-2027) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250420065030/https://www.starwars.com/news/star-wars-celebration-2027))
 
 ## External links
 

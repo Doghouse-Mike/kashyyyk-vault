@@ -1,8 +1,8 @@
 ---
 title: "Unidentified senator (R3-T7)"
 source: "https://starwars.fandom.com/wiki/Unidentified_senator_(R3-T7)"
-revision: 15880229
-archived: 2026-12-03
+revision: 15906517
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Individuals of unspecified gender]]"

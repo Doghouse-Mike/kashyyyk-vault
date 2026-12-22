@@ -1,11 +1,16 @@
 ---
 title: "Category:Heavy Lifters"
+aliases:
+  - "Category:Heavy Lifters"
+source: "https://starwars.fandom.com/wiki/Category:Heavy_Lifters"
+revision: 14089401
+archived: 2026-12-21
+categories:
+  - "[[Category - Patel Ironwerks products]]"
+  - "[[Category - Tugs]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Heavy Lifters
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

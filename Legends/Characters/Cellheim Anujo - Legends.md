@@ -3,8 +3,8 @@ title: "Cellheim Anujo/Legends"
 aliases:
   - "Cellheim Anujo/Legends"
 source: "https://starwars.fandom.com/wiki/Cellheim_Anujo/Legends"
-revision: 15878889
-archived: 2026-12-02
+revision: 15895618
+archived: 2026-12-21
 categories:
   - "[[Category - Clerical workers and assistants]]"
   - "[[Category - Galactic Republic bureaucrats]]"
@@ -80,6 +80,7 @@ The character was portrayed by [[T.V. Moore]][^Snapshot-15] during filming in [A
 - [[Episode III Set Diary]] - [Two Dozen's A Crowd](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030722.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (First mentioned) (Indirect mention only)
 - [*Sith* Snapshots: Loyal Delegates](https://web.archive.org/web/20051013075035/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051010.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051010.html) is defunct)
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (First identified as Cellheim Anujo)
+- [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Annual 2010]]* (Picture only)

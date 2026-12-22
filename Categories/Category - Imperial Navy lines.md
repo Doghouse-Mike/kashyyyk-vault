@@ -1,11 +1,18 @@
 ---
 title: "Category:Imperial Navy lines"
+aliases:
+  - "Category:Imperial Navy lines"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Navy_lines"
+revision: 11595505
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Navy units]]"
+  - "[[Category - Organizational military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Navy lines
+For all [[Line|lines]] in the [[Imperial Navy - Legends|Imperial Navy]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

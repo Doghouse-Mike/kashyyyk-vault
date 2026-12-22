@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Adventures (2020) 14"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_14"
-revision: 15545033
-archived: 2026-12-03
+revision: 15900082
+archived: 2026-12-21
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -20,6 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Writer | • [[George Mann]][^Comixology-1]<br>• [[Justina Ireland]][^Comixology-1] |
 > | Penciller | • [[Butch Mapa]][^Comixology-1]<br>• [[Nick Brokenshire]][^Comixology-1] |
+> | Letterer | [[Johanna Nattalie]] |
 > | Cover artist | [[Francesco Francavilla]][^Comixology-1] |
 > | **Publication information** | |
 > | Publisher | [[IDW Publishing]][^Comixology-1] |

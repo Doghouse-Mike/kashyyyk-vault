@@ -4,8 +4,8 @@ aliases:
   - "Nico Okarr's blaster pistols"
   - "Snare"
 source: "https://starwars.fandom.com/wiki/Nico_Okarr"
-revision: 15571186
-archived: 2026-12-02
+revision: 15896183
+archived: 2026-12-21
 categories:
   - "[[Category - Eternal Alliance individuals]]"
   - "[[Category - Humans]]"
@@ -63,6 +63,14 @@ Okarr delivered Shan, Malcom and T7-O1 to warn [[Coruscant - Legends|Coruscant]]
 Nico Okarr flying his ship
 
 By [[3631 BBY]], almost fifty years after being last seen in the larger galaxy, Nico Okarr was touring the cantinas in the [[Spire (Zakuul)|Spire]], the capital city of the [[Wild Space - Legends|Wild Space]] planet [[Zakuul]]. Rumours of his stay there reached smuggler captain [[Hylo Visz]] who was a member of the [[Eternal Alliance|Alliance]] that opposed Zakuul's [[Eternal Empire]]. Visz asked [[Alliance Commander|the Alliance Commander]] to investigate the rumours, who managed to track down and approach Nico Okarr in the [[Platform 6 cantina]] in Zakuul's [[Old World]]. The smuggler recognized the famous galactic figure, but was unable to remember their name on the spot. He was then inquired about how he managed not to age in almost half a century and implied that a [[Nico Okarr's Sith artifact|relic from Korriban]] might be involved. Okarr than asked his potential employee to make him a drink to show their character. Approving of their choice of ingredients, Okarr agreed to work for the Alliance and piloted *Redshifter* to the [[Alliance base]] on [[Odessen]]. There, he worked alongside underworld logistics specialist Hylo Visz[^KOTFE-4] and later helped defend the Alliance base during the [[Assault on Odessen]] by Eternal [[Empress - Legends|Empress]] [[Vaylin]].[^KOTET-7]
+
+## Personality and traits
+
+Nico was a human male with brown hair and eyes, and light skin. Okarr was self-assured and resourceful and, due to the enormous debts he had accumulated, also was reckless. He was indifferent to the morality of his jobs and never felt remorse for their consequences. Nevertheless, Okarr avoided killing people whenever possible, preferring to drug them instead. He had a fondness for women and alcohol, and was rarely particular about what he drank. The smuggler was ambidextrous and wielded two blaster pistols. He was also an exceptional pilot, capable of executing daring maneuvers even while flying a heavily damaged ship.
+
+## Equipment
+
+Nico wore a brown trench coat, boots, and a hat. He carried dual blaster pistols.
 
 ## Behind the scenes
 

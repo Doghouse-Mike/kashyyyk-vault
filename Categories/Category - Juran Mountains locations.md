@@ -1,11 +1,19 @@
 ---
 title: "Category:Juran Mountains locations"
+aliases:
+  - "Category:Juran Mountains locations"
+source: "https://starwars.fandom.com/wiki/Category:Juran_Mountains_locations"
+revision: 15409377
+archived: 2026-12-22
+categories:
+  - "[[Category - Alderaan locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Juran Mountains locations
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_des_Montagnes_de_Juran)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

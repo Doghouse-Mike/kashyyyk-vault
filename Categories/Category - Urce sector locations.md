@@ -1,11 +1,18 @@
 ---
 title: "Category:Urce sector locations"
+aliases:
+  - "Category:Urce sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Urce_sector_locations"
+revision: 15242528
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Urce sector locations
+Locations in the [[Urce sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

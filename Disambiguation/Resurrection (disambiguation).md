@@ -1,8 +1,8 @@
 ---
 title: "Resurrection (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Resurrection_(disambiguation)"
-revision: 15164310
-archived: 2026-12-03
+revision: 15901371
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -20,6 +20,7 @@ tags:
 
 ### Legends
 
+- The **Resurrection**, the coming back to life of the [[Death - Legends|dead]]
 - The **[[Chant of Resurrection - Legends|Chant of Resurrection]]**, a powerful spell of [[Dathomir Magic]].
 
 ## Out-of-universe

@@ -3,8 +3,8 @@ title: "Soujen Vak-Nhalis"
 aliases:
   - "Hress"
 source: "https://starwars.fandom.com/wiki/Soujen_Vak-Nhalis"
-revision: 15884212
-archived: 2026-12-03
+revision: 15898778
+archived: 2026-12-21
 categories:
   - "[[Category - Alvadorjians]]"
   - "[[Category - Assassins]]"
@@ -50,7 +50,7 @@ tags:
 
 At some point during the war, he was approached by [[Techno Union]] representatives and [[Tychon Nulvolio]] on his [[Homeworld|homeworld]], seeking to recruit him. The curse of his people, a biological mutability, made him a promising candidate for cybernetic implantation. Vak-Nhalis obliged and was subsequently upgraded with several cybernetic implants by a Confederate surgeon team on the planet [[Skako]] under [[Doctor]] [[Ro-Yai]]. With these modifications, he was to become an operative capable of [[Assassin|assassination]], sabotage, and even was selected as a part of a contingency plan of the Confederacy to continue the war on the [[Galactic Republic|Republic]] in case of military defeat.[^MOF-1]
 
-He was stored in a hibernation pod in a cache on the planet [[Eyo-Dajuritz]] which, after the [[Mission to Mustafar|end]] of the Clone Wars, was raided by [[Krezchak]] and his pirate crew in around [[19 BBY]]. However, the pirate's ship was soon raided by the revolutionary [[Saw Gerrera]] and his [[Partisans]], who captured Vak-Nhalis in the process. Awakened from hibernation, Vak-Nhalis sought vengeance against the newly formed [[Galactic Empire]], agreeing to work with Gerrera to lead him to the cache where he had been in stasis. During their [[Attack on Eyo-Dajuritz|mission]] on Eyo-Dajuritz, Vak-Nhalis abandoned Gerrera's group and would briefly ally himself with [[Senator]] [[Bail Prestor Organa]] to present evidence he found in the cache's databank, exonerating the Jedi, to the chief justice of the [[Galactic Empire|Empire]]. They traveled to [[Coruscant]] together, although they would separate and he subsequently fled Imperial forces, becoming a wanted fugitive. Vak-Nhalis attempted to assassinate [[Galactic Emperor|Emperor]] [[Darth Sidious|Palpatine]], but was instead [[Death|killed]] by Senator [[Mon Mothma]], who activated his [[Self-destruct mechanism|self-destruct mechanism]] by sequentially uttering the hardcoded words "oubliette" and "sublime."[^MOF-1]
+He was stored in a hibernation pod in a cache on the planet [[Eyo-Dajuritz]] which, after the [[Mission to Mustafar|end]] of the Clone Wars, was raided by [[Krezchak]] and his pirate crew in around [[19 BBY]]. However, the pirate's ship was soon raided by the revolutionary [[Saw Gerrera]] and his [[Partisans]], who captured Vak-Nhalis in the process. Awakened from hibernation, Vak-Nhalis sought vengeance against the newly formed [[Galactic Empire]], agreeing to work with Gerrera to lead him to the cache where he had been in stasis. During their [[Attack on Eyo-Dajuritz|mission]] on Eyo-Dajuritz, Vak-Nhalis abandoned Gerrera's group and would briefly ally himself with [[Senator]] [[Bail Prestor Organa]] to present evidence he found in the cache's databank, exonerating the Jedi, to the chief justice of the Empire. They traveled to [[Coruscant]] together, although they would separate and he subsequently fled Imperial forces, becoming a wanted fugitive. Vak-Nhalis attempted to assassinate [[Galactic Emperor|Emperor]] [[Darth Sidious|Palpatine]], but was instead [[Death|killed]] by Senator [[Mon Mothma]], who activated his [[Self-destruct mechanism|self-destruct mechanism]] by sequentially uttering the hardcoded words "oubliette" and "sublime."[^MOF-1]
 
 ## Appearances
 

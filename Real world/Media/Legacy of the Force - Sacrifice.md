@@ -5,8 +5,8 @@ aliases:
   - "Sacrifice (novel)"
   - "Star Wars: Legacy of the Force: Sacrifice"
 source: "https://starwars.fandom.com/wiki/Legacy_of_the_Force:_Sacrifice"
-revision: 15793954
-archived: 2026-12-02
+revision: 15890202
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Legends media]]"
@@ -145,7 +145,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]] (Mentioned only) - [[Battle droid - Legends\|Battle droid]] (Mentioned only) - [[Cleaning droid - Legends\|Cleaning droid]] "Cleaning droid" - [[Gel-form droid]] (First appearance) - HNE news droid - [[Legal analyst droid]] - [[Loader droid - Legends\|Loader droid]] - [[Maintenance droid - Legends\|Maintenance droid]] "Repair droid" (Mentioned only) - [[Security droid - Legends\|Security droid]] - [[Espionage droid\|Spy droid]] (Mentioned only) |
+| - [[Astromech droid - Legends\|Astromech droid]] (Mentioned only) - [[Battle droid - Legends\|Battle droid]] (Mentioned only) - [[Cleaning droid - Legends\|Cleaning droid]] "Cleaning droid" - [[Gel-form droid]] (First appearance) - HNE news droid - [[Legal analyst droid]] - [[Loader droid - Legends\|Loader droid]] - [[Maintenance droid - Legends\|Maintenance droid]] "Repair droid" (Mentioned only) - [[Security droid - Legends\|Security droid]] - [[Espionage droid - Legends\|Spy droid]] (Mentioned only) |
 | --- |
 
 Events

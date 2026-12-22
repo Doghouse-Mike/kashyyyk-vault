@@ -1,11 +1,21 @@
 ---
 title: "Category:Government District locations"
+aliases:
+  - "Category:Government District locations"
+source: "https://starwars.fandom.com/wiki/Category:Government_District_locations"
+revision: 12387352
+archived: 2026-12-21
+categories:
+  - "[[Category - Coronet City locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations and buildings in the [[Governmental Sector|Government District]] of [[Coronet City - Legends|Coronet City]]
 
-# Government District locations
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:H%C3%BCk%C3%BCmet_B%C3%B6lgesi_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

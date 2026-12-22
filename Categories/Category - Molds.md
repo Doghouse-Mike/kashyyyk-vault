@@ -1,11 +1,17 @@
 ---
 title: "Category:Molds"
+aliases:
+  - "Category:Molds"
+source: "https://starwars.fandom.com/wiki/Category:Molds"
+revision: 14984813
+archived: 2026-12-22
+categories:
+  - "[[Category - Fungi by type]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Molds
+This category is for [[Mold|molds]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

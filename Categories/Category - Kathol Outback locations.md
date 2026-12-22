@@ -1,15 +1,20 @@
 ---
 title: "Category:Kathol Outback locations"
+aliases:
+  - "Category:Kathol Outback locations"
+source: "https://starwars.fandom.com/wiki/Category:Kathol_Outback_locations"
+revision: 15139976
+archived: 2026-12-22
+categories:
+  - "[[Category - Kathol sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kathol Outback locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (48)
+## Pages in this category (51)
 
 - [[Binaros]]
 - [[Binaros system]]
@@ -17,6 +22,9 @@ tags:
 - [[Bresan]]
 - [[Bresan system]]
 - [[Bresan system - Legends|Bresan system/Legends]]
+- [[Category - Episol system locations|Category:Episol system locations]]
+- [[Category - Exocron locations|Category:Exocron locations]]
+- [[Category - Pitann locations|Category:Pitann locations]]
 - [[Danoor]]
 - [[Danoor system]]
 - [[Dayark system]]

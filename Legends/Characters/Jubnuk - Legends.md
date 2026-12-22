@@ -4,8 +4,8 @@ aliases:
   - "Jubnuk/Legends"
   - "Jubnik"
 source: "https://starwars.fandom.com/wiki/Jubnuk/Legends"
-revision: 15773398
-archived: 2026-12-02
+revision: 15889655
+archived: 2026-12-21
 categories:
   - "[[Category - Gamorreans]]"
   - "[[Category - Guards]]"
@@ -106,6 +106,7 @@ In the game *[[Star Wars Trilogy - Apprentice of the Force|Star Wars Trilogy: Ap
 - *[[Inside the Worlds of Star Wars Trilogy]]*
 - [[Photoreceptor (Hyperspace)|Photoreceptor]] - [The Other Green Meat](http://www.starwars.com/hyperspace/member/photoreceptor/2005/03/photoreceptor20050302.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
+- [[Star Wars - The Official Starships & Vehicles Collection 2|*Star Wars: The Official Starships & Vehicles Collection* 2]] [[Welcome On Board|Welcome On Board: Luke Skywalker]] (Picture only)
 - [[Scum and Villainy (sourcebook)|*Scum and Villainy*]] (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Galaxy of Intrigue]]* (Picture only)

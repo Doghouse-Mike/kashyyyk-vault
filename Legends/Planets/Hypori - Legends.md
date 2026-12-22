@@ -3,8 +3,8 @@ title: "Hypori/Legends"
 aliases:
   - "Hypori/Legends"
 source: "https://starwars.fandom.com/wiki/Hypori/Legends"
-revision: 15770628
-archived: 2026-12-02
+revision: 15894389
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Factory worlds]]"
@@ -42,7 +42,7 @@ terrain:
   - "Rocky landscapes"
   - "Small oceans"
 points_of_interest:
-  - "[[Hypori droid factory]]"
+  - "[[Hypori droid factory (2)]]"
 fauna:
   - "[[Windrail]]"
   - "[[Massiff - Legends]]"
@@ -87,7 +87,7 @@ tags:
 > | Atmosphere | [[Atmosphere - Legends#Type I atmospheres\|Type I]] (breathable)[^FoC-5] |
 > | Climate | • Rain[^FoC-POGG-1]<br>• [[Temperature - Legends\|Temperate]][^FoC-POGG-1] |
 > | Terrain | • Rocky landscapes[^FoC-POGG-1]<br>• Small [[Ocean - Legends\|oceans]][^FoC-POGG-1] |
-> | Points of interest | [[Hypori droid factory]][^FoC-POGG-1] |
+> | Points of interest | [[Hypori droid factory (2)\|Hypori droid factory]][^FoC-POGG-1] |
 > | Fauna | • [[Windrail\|Windrails]][^FoC-POGG-1]<br>• [[Massiff - Legends\|Massiffs]][^FoC-POGG-1] |
 > | **Societal information** | |
 > | Native species | None[^FoC-POGG-1] |
@@ -100,7 +100,7 @@ tags:
 > ―Daakman Barrek requests assistance from Obi-Wan Kenobi
 >
 
-**Hypori** (pronounced /[haɪ'poɹi](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Planet - Legends|planet]] located in the [[Hypori system - Legends|Hypori system]] of the [[Ferra sector - Legends|Ferra sector]] in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. It was [[Homeworld - Legends|home]] to no [[Sentience - Legends|sentient]] [[Species - Legends|species]], though it was host to [[Windrail|windrails]] and [[Massiff - Legends|massiffs]]. Its surface was covered in rocky landscapes and small [[Ocean - Legends|oceans]].
+**Hypori** was a [[Planet - Legends|planet]] located in the [[Hypori system - Legends|Hypori system]] of the [[Ferra sector - Legends|Ferra sector]] in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. It was [[Homeworld - Legends|home]] to no [[Sentience - Legends|sentient]] [[Species - Legends|species]], though it was host to [[Windrail|windrails]] and [[Massiff - Legends|massiffs]]. Its surface was covered in rocky landscapes and small [[Ocean - Legends|oceans]].
 
 During the [[Galactic War]] between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]], a [[Battle above Hypori|battle]] took place over the planet. In [[37 BBY - Legends|37 BBY]], the [[Zabrak - Legends|Zabrak]] [[Darth Maul - Legends|Darth Maul]] spent a [[Standard month - Legends|month]] on Hypori with no [[Foodstuff - Legends|food]] or [[Water - Legends|water]] under command from his master, [[Palpatine - Legends|Darth Sidious]]. Left to face a horde of [[Assassin droid - Legends|assassin droids]], Maul survived, dueling his master at the end and losing. He gained the admiration of Sidious, however, and was given the title of [[Sith Lord - Legends|Sith Lord]]. After the [[Invasion of Naboo - Legends|Invasion of Naboo]] in [[32 BBY - Legends|32 BBY]], Hypori was transformed into a [[Droid - Legends|droid]] [[Factory - Legends|factory]] world by the [[Techno Union - Legends|Techno Union]] and [[Trade Federation - Legends|Trade Federation]], with its purpose being to manufacture [[Battle droid - Legends|battle droids]] for the upcoming [[Clone Wars - Legends|Clone Wars]].
 
@@ -140,7 +140,7 @@ In [[54 BBY - Legends|54 BBY]], the [[Dark Lord of the Sith - Legends|Dark Lord 
 
 [[B2-series super battle droid - Legends|B2 super battle droids]] on the surface of Hypori
 
-Following the [[Invasion of Naboo - Legends|Invasion of Naboo]], Hypori and the nearby planet [[Geonosis - Legends|Geonosis]] were transformed into secret [[Factory world - Legends|foundry worlds]] for the [[Trade Federation - Legends|Trade Federation]], in order to bypass the Republic's new laws strictly regulating the manufacture and distribution of battle droids.[^db-4] The [[Baktoid Armor Workshop - Legends|Baktoid Armor Workshop]], a subsidiary of the Trade Federation,[^TNEGtVaV-12] took ownership of Hypori, with the intention of constructing and maintaining the new [[Droid factory|droid factories]] for the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]. The planet appealed to Baktoid due to its abundance of natural minerals and [[Ore - Legends|ore]], which they planned to use as a source of raw materials for its factories. In addition, Hypori's lack of sentient inhabitants made it much easier for Baktoid to take ownership of the world.[^CSWE-7] As part of their colonization efforts, Baktoid relocated an entire hive of [[Geonosian - Legends|Geonosian]] workers to Hypori. The Geonosians found that the planet's tough bedrock and soil proved difficult to assimilate into a proper hive-mound, but their workers eventually converted much of the planet into a series of huge underground foundries. The existence of these [[Droid - Legends|droid]] factories was kept secret from the Republic during the lead-up to the [[Clone Wars - Legends|Clone Wars]].[^db-4]
+Following the [[Invasion of Naboo - Legends|Invasion of Naboo]], Hypori and the nearby planet [[Geonosis - Legends|Geonosis]] were transformed into secret [[Factory world - Legends|foundry worlds]] for the [[Trade Federation - Legends|Trade Federation]], in order to bypass the Republic's new laws strictly regulating the manufacture and distribution of battle droids.[^db-4] The [[Baktoid Armor Workshop - Legends|Baktoid Armor Workshop]], a subsidiary of the Trade Federation,[^TNEGtVaV-12] took ownership of Hypori, with the intention of constructing and maintaining the new [[Droid factory (disambiguation)|droid factories]] for the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]. The planet appealed to Baktoid due to its abundance of natural minerals and [[Ore - Legends|ore]], which they planned to use as a source of raw materials for its factories. In addition, Hypori's lack of sentient inhabitants made it much easier for Baktoid to take ownership of the world.[^CSWE-7] As part of their colonization efforts, Baktoid relocated an entire hive of [[Geonosian - Legends|Geonosian]] workers to Hypori. The Geonosians found that the planet's tough bedrock and soil proved difficult to assimilate into a proper hive-mound, but their workers eventually converted much of the planet into a series of huge underground foundries. The existence of these [[Droid - Legends|droid]] factories was kept secret from the Republic during the lead-up to the [[Clone Wars - Legends|Clone Wars]].[^db-4]
 
 Shortly after the [[First Battle of Geonosis - Legends|onset]] of the Clone Wars, [[Jedi Master - Legends|Jedi Master]] [[Daakman Barrek]] and his [[Padawan - Legends|Padawan]], [[Sha'a Gi]], uncovered the Separatist operations on Hypori during an intelligence-gathering mission in the sector. They reported back to the [[Jedi High Council - Legends|Jedi High Council]] on [[Coruscant - Legends|Coruscant]], which dispatched an elite [[Jedi - Legends|Jedi]] and [[Clone trooper - Legends|clone trooper]] strike team to investigate further.[^db-4]
 
@@ -163,7 +163,7 @@ Though some of the [[Battle droid - Legends|battle droids]] were destroyed durin
 > ―Tyber Zann, to Urai Fen
 >
 
-During the [[Galactic Civil War - Legends|Galactic Civil War]] between the [[Galactic Empire - Legends|Galactic Empire]] and the [[Alliance to Restore the Republic - Legends|Rebel Alliance]], [[Tyber Zann]], [[Crime lord - Legends|leader]] of the criminal empire known as the [[Zann Consortium - Legends|Zann Consortium]], was lured by [[Jabba Desilijic Tiure - Legends|Jabba the Hutt]] of the [[Hutt Cartel - Legends|Hutt Cartel]] to Hypori. Jabba hoped that Zann would destroy the [[Droideka Mark II|droideka Mark IIs]] in a [[Hypori droid factory|droid factory]] that had been constructed by [[Geonosian - Legends|Geonosians]] during the Clone Wars, though the [[Hutt - Legends|Hutt]] was counting on Zann dying in the process, as the two were enemies. Jabba used data stored on the planet [[Saleucami - Legends|Saleucami]], which Zann had recently captured, to tempt Zann with the prospect of building an [[Army - Legends|army]]. In order to scope out the opportunity, Zann sent his associate, [[Urai Fen]], ahead to gather intel.[^FoC-5]
+During the [[Galactic Civil War - Legends|Galactic Civil War]] between the [[Galactic Empire - Legends|Galactic Empire]] and the [[Alliance to Restore the Republic - Legends|Rebel Alliance]], [[Tyber Zann]], [[Crime lord - Legends|leader]] of the criminal empire known as the [[Zann Consortium - Legends|Zann Consortium]], was lured by [[Jabba Desilijic Tiure - Legends|Jabba the Hutt]] of the [[Hutt Cartel - Legends|Hutt Cartel]] to Hypori. Jabba hoped that Zann would destroy the [[Droideka Mark II|droideka Mark IIs]] in a [[Hypori droid factory (2)|droid factory]] that had been constructed by [[Geonosian - Legends|Geonosians]] during the Clone Wars, though the [[Hutt - Legends|Hutt]] was counting on Zann dying in the process, as the two were enemies. Jabba used data stored on the planet [[Saleucami - Legends|Saleucami]], which Zann had recently captured, to tempt Zann with the prospect of building an [[Army - Legends|army]]. In order to scope out the opportunity, Zann sent his associate, [[Urai Fen]], ahead to gather intel.[^FoC-5]
 
 ![Jabba confronts Zann in the droid factory.|250](https://static.wikia.nocookie.net/starwars/images/d/df/Jabba-Zann-Hypori.png/revision/latest/scale-to-width-down/800)
 

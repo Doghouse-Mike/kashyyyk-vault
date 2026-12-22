@@ -1,11 +1,18 @@
 ---
 title: "Category:Chiss Expansionary Defense Fleet locations"
+aliases:
+  - "Category:Chiss Expansionary Defense Fleet locations"
+source: "https://starwars.fandom.com/wiki/Category:Chiss_Expansionary_Defense_Fleet_locations"
+revision: 11848822
+archived: 2026-12-21
+categories:
+  - "[[Category - Chiss Ascendancy locations]]"
+  - "[[Category - Chiss Expansionary Defense Fleet]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chiss Expansionary Defense Fleet locations
+This category is for locations of the [[Chiss Expansionary Defense Fleet]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Charms"
+aliases:
+  - "Category:Charms"
+source: "https://starwars.fandom.com/wiki/Category:Charms"
+revision: 13668940
+archived: 2026-12-21
+categories:
+  - "[[Category - Products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Charms
+This category contains objects used as charms.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

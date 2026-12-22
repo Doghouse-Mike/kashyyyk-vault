@@ -1,8 +1,10 @@
 ---
-title: "Unidentified Blast range"
-source: "https://starwars.fandom.com/wiki/Unidentified_Blast_range"
-revision: 15722503
-archived: 2026-12-03
+title: "Unidentified blast range"
+aliases:
+  - "Unidentified Blast range"
+source: "https://starwars.fandom.com/wiki/Unidentified_blast_range"
+revision: 15898151
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Eadu locations]]"
@@ -15,7 +17,7 @@ kind: "Locations"
 tags:
   - fandom/starwars
 ---
-> [!infobox|location] Unidentified Blast range
+> [!infobox|location] Unidentified blast range
 > | | |
 > |---|---|
 > | **General information** | |

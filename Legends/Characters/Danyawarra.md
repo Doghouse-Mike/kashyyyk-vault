@@ -1,8 +1,8 @@
 ---
 title: "Danyawarra"
 source: "https://starwars.fandom.com/wiki/Danyawarra"
-revision: 15763538
-archived: 2026-12-02
+revision: 15895679
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"

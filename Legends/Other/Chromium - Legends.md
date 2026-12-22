@@ -4,8 +4,8 @@ aliases:
   - "Chromium/Legends"
   - "Chromium rush"
 source: "https://starwars.fandom.com/wiki/Chromium/Legends"
-revision: 15871622
-archived: 2026-12-02
+revision: 15888372
+archived: 2026-12-21
 categories:
   - "[[Category - Elements]]"
   - "[[Category - Legends articles]]"
@@ -74,6 +74,9 @@ The floating city [[Ipsus]], over [[Genarius]], was coated with chromium to prot
    "Droid Works: Make Your Own Droid" — [[Star Wars Kids (1998) 1|*Star Wars Kids* (1998) 1]]
 - *[[Star Wars - Episode I - The Visual Dictionary|Star Wars: Episode I: The Visual Dictionary]]*
 - *[[Secrets of Naboo]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[Living Force Campaign Guide]]*
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 

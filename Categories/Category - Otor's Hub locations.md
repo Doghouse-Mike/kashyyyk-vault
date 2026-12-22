@@ -1,11 +1,18 @@
 ---
 title: "Category:Otor's Hub locations"
+aliases:
+  - "Category:Otor's Hub locations"
+source: "https://starwars.fandom.com/wiki/Category:Otor's_Hub_locations"
+revision: 14881739
+archived: 2026-12-22
+categories:
+  - "[[Category - Ojoster sector locations]]"
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Otor's Hub locations
+Locations on [[Otor's Hub]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Zenoti Arms products"
+aliases:
+  - "Category:Zenoti Arms products"
+source: "https://starwars.fandom.com/wiki/Category:Zenoti_Arms_products"
+revision: 4836537
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zenoti Arms products
+This category is for products from [[Zenoti Arms]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

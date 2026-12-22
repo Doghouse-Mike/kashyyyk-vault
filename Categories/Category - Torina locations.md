@@ -1,11 +1,18 @@
 ---
 title: "Category:Torina locations"
+aliases:
+  - "Category:Torina locations"
+source: "https://starwars.fandom.com/wiki/Category:Torina_locations"
+revision: 14928344
+archived: 2026-12-22
+categories:
+  - "[[Category - Elrood sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Torina locations
+For all locations on the [[Planet - Legends|planet]] [[Torina]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

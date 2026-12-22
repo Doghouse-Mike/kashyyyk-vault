@@ -1,15 +1,29 @@
 ---
 title: "Category:Alliance Military members"
+aliases:
+  - "Category:Alliance Military members"
+source: "https://starwars.fandom.com/wiki/Category:Alliance_Military_members"
+revision: 15338802
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance to Restore the Republic members]]"
+  - "[[Category - Military personnel]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Alliance Military]] of the [[Alliance to Restore the Republic]].
 
-# Alliance Military members
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Miembros_de_las_Fuerzas_Armadas_de_la_Alianza)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%AB%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Membros_das_For%C3%A7as_Armadas_da_Alian%C3%A7a)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Birlik_Askeriyesi_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (193)
+## Pages in this category (204)
 
 - [[Andur Thorsim]]
 - [[Anita]]
@@ -31,6 +45,17 @@ tags:
 - [[Cal Omas]]
 - [[Caled Galfridian]]
 - [[Carasynthia Dune]]
+- [[Category - Alliance Army personnel|Category:Alliance Army personnel]]
+- [[Category - Alliance Fleet personnel|Category:Alliance Fleet personnel]]
+- [[Category - Alliance Military enlisted personnel|Category:Alliance Military enlisted personnel]]
+- [[Category - Alliance Military officers|Category:Alliance Military officers]]
+- [[Category - Alliance Special Forces personnel|Category:Alliance Special Forces personnel]]
+- [[Category - Alliance Special Operations personnel|Category:Alliance Special Operations personnel]]
+- [[Category - Lothal resistance members|Category:Lothal resistance members]]
+- [[Category - Massassi Group personnel|Category:Massassi Group personnel]]
+- [[Category - Rebel Four members|Category:Rebel Four members]]
+- [[Category - Reekeene's Roughnecks personnel|Category:Reekeene's Roughnecks personnel]]
+- [[Category - Task Force on Alliance Security personnel|Category:Task Force on Alliance Security personnel]]
 - [[Char'Shen Larcuna]]
 - [[Chirrut Îmwe]]
 - [[Choday Hrakness]]

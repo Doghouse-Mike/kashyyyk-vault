@@ -1,11 +1,18 @@
 ---
 title: "Category:Zirtran's Anchor locations"
+aliases:
+  - "Category:Zirtran's Anchor locations"
+source: "https://starwars.fandom.com/wiki/Category:Zirtran's_Anchor_locations"
+revision: 14861800
+archived: 2026-12-22
+categories:
+  - "[[Category - Atravis sector locations]]"
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zirtran's Anchor locations
+This category subsumes locations in the strange *[[Zirtran's Anchor - Legends|Zirtran's Anchor]]* [[Space station - Legends|space station]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,8 +5,8 @@ aliases:
   - "CSA/Legends"
   - "Corporate Authority"
 source: "https://starwars.fandom.com/wiki/Corporate_Sector_Authority/Legends"
-revision: 15797649
-archived: 2026-12-02
+revision: 15885967
+archived: 2026-12-21
 categories:
   - "[[Category - Imperial client states]]"
   - "[[Category - Interplanetary governments]]"
@@ -134,9 +134,9 @@ As with its other client states, the Galactic Empire maintained an embassy to th
 
 ## Economy
 
-*(For a list of companies that were affiliated with the Corporate Sector Authority, go here)*
+*(For a list of companies that were affiliated with the Corporate Sector Authority, go [[Category - Corporate Sector Authority companies|here]])*
 
-*(For a list of companies that were signatory sponsors of the Corporate Sector Authority, go here)*
+*(For a list of companies that were signatory sponsors of the Corporate Sector Authority, go [[Category - Corporate Sector Authority signatory sponsors|here]])*
 
 ## Culture
 
@@ -155,7 +155,7 @@ On the other hand, the Corporate Sector Authority historically violated the righ
 
 Espos terrorizing citizens
 
-The Security Division of the Corporate Sector Authority was responsible for law enforcement of it territories. The police of the CSA, known as [[Security Police - Legends|Espos]], had a reputation for brutality. Many of those convicted of political crimes within the Sector were sentenced to terms at a secret prison called [[Stars' End - Legends|Stars' End]].
+The Security Division of the Corporate Sector Authority was responsible for law enforcement of it territories. The Security Police of the CSA, nicknamed the [[Security Police - Legends|Espos]], had a reputation for brutality. Many of those convicted of political crimes within the Sector were sentenced to terms at a secret prison called [[Stars' End - Legends|Stars' End]].
 
 The Security Division also maintained a [[Picket Fleet - Legends|large fleet]] to patrol their territory, that consisted of relatively outdated vessels bought from various Imperial fleets[^RECG-13] and Imperial surplus stock. The fleet's operators were trained by advisors from system defense navies that still utilized the aging designs. Ships included first-generation [[Victory I-class Star Destroyer - Legends|*Victory-I*-class Star Destroyers]], *Invincible*-class Dreadnaught cruisers,[^HSATCSSB-1] second-hand [[Lucrehulk-class battleship - Legends|*Lucrehulk*-class battleships]],[^NEGTVAV-14] [[Recusant-class light destroyer - Legends|*Recusant*-class light destroyers]][^SOTG07-15] and [[Marauder-class Assault Corvette - Legends|*Marauder*-class corvettes]]. The [[IRD starfighter|Authority IRD]] was one of the numerous types of starfighters used by the Security Division, as was the former CIS [[Mankvim-814 light interceptor - Legends|Mankvim-814 light interceptor]].[^SOTG07-15] The CSA began purchasing large numbers of [[Dreadnaught-class heavy cruiser - Legends|*Dreadnaught*-class heavy cruisers]] as soon as they were developed. At some point prior to the [[Battle of Yavin - Legends|Battle of Yavin]], the CSA military sold a number of its older Marauder corvettes to the fledgling Rebel Alliance.
 
@@ -206,4 +206,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Corporate_Sector_Authority)
 
 - Related categories:
-- Corporate Sector Authority
+- [[Category - Corporate Sector Authority|Corporate Sector Authority]]

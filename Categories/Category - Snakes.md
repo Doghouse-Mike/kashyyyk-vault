@@ -1,15 +1,26 @@
 ---
 title: "Category:Snakes"
+aliases:
+  - "Category:Snakes"
+source: "https://starwars.fandom.com/wiki/Category:Snakes"
+revision: 13194326
+archived: 2026-12-22
+categories:
+  - "[[Category - Reptiles]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Snake|Snakes]].
 
-# Snakes
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Schlangen)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%95%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (118)
+## Pages in this category (119)
 
 - [[Akivan viper]]
 - [[Altorian fire-snake]]
@@ -28,6 +39,7 @@ tags:
 - [[Canyon adder]]
 - [[Carrion serpent]]
 - [[Caskan wolf-snake]]
+- [[Category - Schinga subspecies|Category:Schinga subspecies]]
 - [[Chiaki]]
 - [[Circarpousian water snake]]
 - [[Cloudsnake]]

@@ -1,8 +1,8 @@
 ---
 title: "Attack on an asteroid mining station"
 source: "https://starwars.fandom.com/wiki/Attack_on_an_asteroid_mining_station"
-revision: 15474961
-archived: 2026-12-02
+revision: 15896653
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 3 ABY]]"
   - "[[Category - Battles of the Imperial Era]]"
@@ -53,16 +53,23 @@ Antilles, led the squadron, in a pincer maneuver on the pirate base, using two f
 > ―Mon Mothma, to Red Squadron
 >
 
-Of the twelve pilots that participated, only nine returned from the mission to the fleet's flagship *[[Home One]]*, after the deaths of Barlon Hightower, Ix Ixstra and Penn Zowlie. However, the mission was ultimately successful and the Alliance's rendezvous point remained safe.[^Rendezvous-Point-1] Ultimately, Organa, Skywalker, and the crew of the *Millennium Falcon* would reunite with the [[Fourth Division]][^Star-Wars-1-4] instead of Antilles' group, only reuniting with Antilles, Red Squadron, and the Seventh Division during the [[Battle at Elessia|battle at Elessia]].[^Star-Wars-8-3] Mothma, meanwhile, was part of the [[Eleventh Division]] by the time of the [[Battle of Ab Dalis]].[^SW-15-5]
+Of the twelve pilots that participated, only nine returned from the mission to the fleet's flagship *[[Home One]]*, after the deaths of Barlon Hightower, Ix Ixstra and Penn Zowlie. However, the mission was ultimately successful and the Alliance's rendezvous point remained safe.[^Rendezvous-Point-1] As a result of the success, Red Squadron was officially reformed into the new [[Rogue Squadron]].[^Star-Pilots-4]
+
+Ultimately, Organa, Skywalker, and the crew of the *Millennium Falcon* would reunite with the [[Fourth Division]][^Star-Wars-1-5] instead of Antilles' group, only reuniting with Antilles, Red Squadron, and the Seventh Division during the [[Battle at Elessia|battle at Elessia]].[^Star-Wars-8-3] Mothma, meanwhile, was part of the [[Eleventh Division]] by the time of the [[Battle of Ab Dalis]].[^SW-15-6]
 
 ## Appearances
 
 - "[[Rendezvous Point (short story)|Rendezvous Point]]" — *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]* (and [[From a Certain Point of View - The Empire Strikes Back (audiobook)|audiobook]]) (First appearance)
+
+## Sources
+
+- *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 
 ## Notes and references
 
 [^Rendezvous-Point-1]: "[[Rendezvous Point (short story)|Rendezvous Point]]" — *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]*
 [^Date-2]: "[[Rendezvous Point (short story)|Rendezvous Point]]" is set in the aftermath of the [[Battle of Hoth]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[3 ABY]]. As such, the events in "Rendezvous Point" must have taken place around that year.
 [^Star-Wars-8-3]: [[Star Wars (2020) 8|*Star Wars* (2020) 8]]
-[^Star-Wars-1-4]: [[Star Wars (2020) 1|*Star Wars* (2020) 1]]
-[^SW-15-5]: [[Star Wars (2020) 15|*Star Wars* (2020) 15]]
+[^Star-Pilots-4]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^Star-Wars-1-5]: [[Star Wars (2020) 1|*Star Wars* (2020) 1]]
+[^SW-15-6]: [[Star Wars (2020) 15|*Star Wars* (2020) 15]]

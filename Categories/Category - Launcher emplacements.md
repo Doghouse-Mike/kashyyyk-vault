@@ -1,11 +1,16 @@
 ---
 title: "Category:Launcher emplacements"
+aliases:
+  - "Category:Launcher emplacements"
+source: "https://starwars.fandom.com/wiki/Category:Launcher_emplacements"
+revision: 7933793
+archived: 2026-12-22
+categories:
+  - "[[Category - Emplacement weaponry]]"
+  - "[[Category - Explosive projectile launchers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Launcher emplacements
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

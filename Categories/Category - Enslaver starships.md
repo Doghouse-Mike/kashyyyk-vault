@@ -1,11 +1,20 @@
 ---
 title: "Category:Enslaver starships"
+aliases:
+  - "Category:Enslaver starships"
+source: "https://starwars.fandom.com/wiki/Category:Enslaver_starships"
+revision: 14105559
+archived: 2026-12-21
+categories:
+  - "[[Category - Criminal starships]]"
+  - "[[Category - Prison ships]]"
+  - "[[Category - Slavery]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Enslaver starships
+This category is for starships operated by [[Slavery - Legends|slavers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

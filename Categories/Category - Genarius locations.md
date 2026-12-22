@@ -1,11 +1,22 @@
 ---
 title: "Category:Genarius locations"
+aliases:
+  - "Category:Genarius locations"
+source: "https://starwars.fandom.com/wiki/Category:Genarius_locations"
+revision: 14927861
+archived: 2026-12-21
+categories:
+  - "[[Category - Cularin system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Genarius]].
 
-# Genarius locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Genarius)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

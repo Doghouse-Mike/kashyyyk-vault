@@ -1,15 +1,30 @@
 ---
 title: "Category:Resistance fighters"
+aliases:
+  - "Category:Resistance fighters"
+source: "https://starwars.fandom.com/wiki/Category:Resistance_fighters"
+revision: 15300567
+archived: 2026-12-22
+categories:
+  - "[[Category - Freedom fighters]]"
+  - "[[Category - Military personnel]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of armed movements fighting in opposition to a government, not including the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]].
 
-# Resistance fighters
+For members of the [[Resistance]], see [[Category - Resistance members|Category:Resistance members]].
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Luchadores_de_resistencia)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AC%E1%83%98%E1%83%9C%E1%83%90%E1%83%90%E1%83%A6%E1%83%9B%E1%83%93%E1%83%94%E1%83%92%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%94%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Direni%C5%9F_sava%C5%9F%C3%A7%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (333)
+## Pages in this category (353)
 
 - [[Adari Vaal]]
 - [[Adaroo]]
@@ -54,6 +69,26 @@ tags:
 - [[Cardy]]
 - [[Carl Barzon]]
 - [[Carl Mosik]]
+- [[Category - Agamar Resistance members|Category:Agamar Resistance members]]
+- [[Category - Alderaanian Resistance members|Category:Alderaanian Resistance members]]
+- [[Category - Antilles's Rogues|Category:Antilles's Rogues]]
+- [[Category - Avesta Militia members|Category:Avesta Militia members]]
+- [[Category - Balmorran resistance members|Category:Balmorran resistance members]]
+- [[Category - Bravo Rising|Category:Bravo Rising]]
+- [[Category - Cloud-Riders members|Category:Cloud-Riders members]]
+- [[Category - Corellian Resistance members|Category:Corellian Resistance members]]
+- [[Category - Cularin Militia members|Category:Cularin Militia members]]
+- [[Category - Free Ryloth movement members|Category:Free Ryloth movement members]]
+- [[Category - Iron Squadron members|Category:Iron Squadron members]]
+- [[Category - Mantellian separatists|Category:Mantellian separatists]]
+- [[Category - Members of Blue's partisans|Category:Members of Blue's partisans]]
+- [[Category - Members of Maya Pei Brigade|Category:Members of Maya Pei Brigade]]
+- [[Category - Members of the Ghorman Front|Category:Members of the Ghorman Front]]
+- [[Category - Mon Calamari Rangers|Category:Mon Calamari Rangers]]
+- [[Category - Partisan members|Category:Partisan members]]
+- [[Category - Separatist holdouts individuals|Category:Separatist holdouts individuals]]
+- [[Category - The Eleven members|Category:The Eleven members]]
+- [[Category - Whiplash members|Category:Whiplash members]]
 - [[Catta Dionize]]
 - [[Cebz]]
 - [[Cerasi]]

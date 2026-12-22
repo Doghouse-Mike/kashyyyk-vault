@@ -1,11 +1,17 @@
 ---
 title: "Category:Survival kits"
+aliases:
+  - "Category:Survival kits"
+source: "https://starwars.fandom.com/wiki/Category:Survival_kits"
+revision: 12008707
+archived: 2026-12-22
+categories:
+  - "[[Category - Survival gear]]"
+  - "[[Category - Tool kits]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Survival kits
+This category is for [[Survival kit - Legends|survival kits]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

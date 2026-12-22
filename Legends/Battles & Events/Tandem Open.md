@@ -1,8 +1,8 @@
 ---
 title: "Tandem Open"
 source: "https://starwars.fandom.com/wiki/Tandem_Open"
-revision: 14365011
-archived: 2026-12-03
+revision: 15893633
+archived: 2026-12-21
 categories:
   - "[[Category - Events during the Mandalorian Wars]]"
   - "[[Category - Legends articles]]"
@@ -24,4 +24,4 @@ The **Tandem Open**, or the **Open**, was an event in the [[Swoopdueling - Legen
 
 ## Notes and references
 
-[^Tandem-Final-1]: [Farawaypress.com](https://www.farawaypress.com/Home/tabid/58/EntryID/106/Default.aspx) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20080113004138/https://www.farawaypress.com/Home/tabid/58/EntryID/106/Default.aspx))
+[^Tandem-Final-1]: [Farawaypress.com](https://www.farawaypress.com/Home/tabid/58/EntryID/106/Default.aspx) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20080113004138/https://www.farawaypress.com/Home/tabid/58/EntryID/106/Default.aspx))

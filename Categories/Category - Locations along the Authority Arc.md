@@ -1,11 +1,16 @@
 ---
 title: "Category:Locations along the Authority Arc"
+aliases:
+  - "Category:Locations along the Authority Arc"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Authority_Arc"
+revision: 15120013
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Authority Arc
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

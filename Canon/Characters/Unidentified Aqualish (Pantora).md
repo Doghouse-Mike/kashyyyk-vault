@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish (Pantora)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_(Pantora)"
-revision: 15505690
-archived: 2026-12-03
+revision: 15906480
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"

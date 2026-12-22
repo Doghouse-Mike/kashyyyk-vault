@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Quantxi"
+aliases:
+  - "Category:Battles of Quantxi"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Quantxi"
+revision: 13057623
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Bright Jewel system]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Quantxi
+Battles, missions, conflicts, etc. on or around [[Quantxi]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

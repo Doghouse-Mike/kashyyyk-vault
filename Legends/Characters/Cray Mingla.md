@@ -5,8 +5,8 @@ aliases:
   - "Doctor Mingla"
   - "Trooper Mingla"
 source: "https://starwars.fandom.com/wiki/Cray_Mingla"
-revision: 15767979
-archived: 2026-12-02
+revision: 15891214
+archived: 2026-12-21
 categories:
   - "[[Category - Engineers]]"
   - "[[Category - Females]]"
@@ -90,7 +90,7 @@ In [[13 ABY - Legends|13 ABY]] Callista would use Cray's name as an alias while 
 - *[[The New Essential Chronology]]*
 - *[[The New Essential Guide to Droids]]*
 - *[[The Complete Star Wars Encyclopedia]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 8|*Star Wars: The Official Starships & Vehicles Collection* 8]]
+- [[Star Wars - The Official Starships & Vehicles Collection 8|*Star Wars: The Official Starships & Vehicles Collection* 8]] [[Star Wars A–Z|Star Wars A–Z: Callista–Chameleon Droid]] (Indirect mention only)
 - *[[The Essential Reader's Companion]]*
 
 ## Notes and references

@@ -1,11 +1,18 @@
 ---
 title: "Category:Droid models of the Hutt Clan"
+aliases:
+  - "Category:Droid models of the Hutt Clan"
+source: "https://starwars.fandom.com/wiki/Category:Droid_models_of_the_Hutt_Clan"
+revision: 14192167
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid models by affiliation]]"
+  - "[[Category - Hutt Clan]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid models of the Hutt Clan
+Droid models used in an official or large-scale capacity by the [[Hutt Clan]]/[[Hutt Cartel - Legends|Hutt Cartel]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

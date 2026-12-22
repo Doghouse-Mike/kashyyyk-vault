@@ -1,11 +1,15 @@
 ---
 title: "Category:Micro-grenade launchers"
+aliases:
+  - "Category:Micro-grenade launchers"
+source: "https://starwars.fandom.com/wiki/Category:Micro-grenade_launchers"
+revision: 15637338
+archived: 2026-12-22
+categories:
+  - "[[Category - Grenade launchers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Micro-grenade launchers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

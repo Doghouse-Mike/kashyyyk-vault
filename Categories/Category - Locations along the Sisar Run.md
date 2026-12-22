@@ -1,16 +1,23 @@
 ---
 title: "Category:Locations along the Sisar Run"
+aliases:
+  - "Category:Locations along the Sisar Run"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Sisar_Run"
+revision: 15085778
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Sisar Run
+This category is for locations on the [[Sisar Run]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (20)
+## Pages in this category (21)
 
+- [[Category - Sriluur system locations|Category:Sriluur system locations]]
 - [[Cyborrea system]]
 - [[Cyborrea system - Legends|Cyborrea system/Legends]]
 - [[Cyborrea - Legends|Cyborrea/Legends]]

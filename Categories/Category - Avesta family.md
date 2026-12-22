@@ -1,11 +1,21 @@
 ---
 title: "Category:Avesta family"
+aliases:
+  - "Category:Avesta family"
+source: "https://starwars.fandom.com/wiki/Category:Avesta_family"
+revision: 12328868
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Avesta family]].
 
-# Avesta family
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Avesta_ailesi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

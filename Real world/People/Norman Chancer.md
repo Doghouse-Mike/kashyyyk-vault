@@ -1,8 +1,8 @@
 ---
 title: "Norman Chancer"
 source: "https://starwars.fandom.com/wiki/Norman_Chancer"
-revision: 15865682
-archived: 2026-12-02
+revision: 15901701
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Episode V The Empire Strikes Back actors]]"
 kind: "People"
@@ -17,6 +17,10 @@ tags:
 Norman as Tamizander Ray in *The Empire Srikes Back*
 
 **Norman Chancer** was an actor who played [[Tamizander Rey]] in [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]].
+
+## Sources
+
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 
 ## External links
 

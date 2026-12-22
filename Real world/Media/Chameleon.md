@@ -1,8 +1,8 @@
 ---
 title: "Chameleon"
 source: "https://starwars.fandom.com/wiki/Chameleon"
-revision: 15360568
-archived: 2026-12-02
+revision: 15899761
+archived: 2026-12-21
 categories:
   - "[[Category - 1992 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -66,5 +66,4 @@ Miscellanea
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Cham%C3%A4leon%23legends)
-
-## Notes and references
+- [français](https://starwars.fandom.com/fr/wiki/Chameleon)

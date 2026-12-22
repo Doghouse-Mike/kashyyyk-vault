@@ -5,8 +5,8 @@ aliases:
   - "High Republic Character Encyclopedia"
   - "The High Republic Character Encyclopedia"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia"
-revision: 15881084
-archived: 2026-12-03
+revision: 15897462
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -157,5 +157,7 @@ Miscellanea
 
 In other languages
 
+- [Deutsch](https://www.jedipedia.net/wiki/Lexikon_der_Jedi,_ihrer_Verb%C3%BCndeten_und_Widersacher)
+- [français](https://starwars.fandom.com/fr/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%90%E1%83%A7%E1%83%95%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90:_%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A1%E1%83%9D%E1%83%9C%E1%83%90%E1%83%9F%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%94%E1%83%9C%E1%83%AA%E1%83%98%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9E%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
 - [polski](https://www.ossus.pl/biblioteka/Wielka_Republika:_Encyklopedia_postaci)

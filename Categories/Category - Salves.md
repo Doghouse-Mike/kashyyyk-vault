@@ -1,11 +1,16 @@
 ---
 title: "Category:Salves"
+aliases:
+  - "Category:Salves"
+source: "https://starwars.fandom.com/wiki/Category:Salves"
+revision: 15632412
+archived: 2026-12-22
+categories:
+  - "[[Category - Drugs and medicine]]"
+kind: "Medicine"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Salves
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

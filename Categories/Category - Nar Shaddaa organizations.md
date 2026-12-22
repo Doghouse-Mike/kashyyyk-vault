@@ -1,11 +1,19 @@
 ---
 title: "Category:Nar Shaddaa organizations"
+aliases:
+  - "Category:Nar Shaddaa organizations"
+source: "https://starwars.fandom.com/wiki/Category:Nar_Shaddaa_organizations"
+revision: 14943622
+archived: 2026-12-22
+categories:
+  - "[[Category - Hutt Space organizations]]"
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nar Shaddaa organizations
+This category is for organizations of [[Nar Shaddaa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Felne 6 locations"
+aliases:
+  - "Category:Felne 6 locations"
+source: "https://starwars.fandom.com/wiki/Category:Felne_6_locations"
+revision: 14927825
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Felne 6 locations
+Locations on [[Felne 6]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

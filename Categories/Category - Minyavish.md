@@ -1,11 +1,17 @@
 ---
 title: "Category:Minyavish"
+aliases:
+  - "Category:Minyavish"
+source: "https://starwars.fandom.com/wiki/Category:Minyavish"
+revision: 7939594
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Minyavish
+This category is for [[Minyavish]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

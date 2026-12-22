@@ -1,8 +1,8 @@
 ---
 title: "Gerhalt III"
 source: "https://starwars.fandom.com/wiki/Gerhalt_III"
-revision: 15085465
-archived: 2026-12-02
+revision: 15887386
+archived: 2026-12-21
 categories:
   - "[[Category - Altier sector locations]]"
   - "[[Category - Astronomical objects in the Expansion Region]]"
@@ -36,7 +36,7 @@ tags:
 > | **Physical information** | |
 > | Class | Terrestrial[^Gamer2-4] |
 
-**Gerhalt III** was a terrestrial astronomical object[^Gamer2-4] located in the [[Altier sector - Legends|Altier sector]],[^EAOC-Gerhalt-1] a part of [[The Slice - Legends|the Slice]] portion of[^Slice-2] the [[Expansion Region - Legends|Expansion Region]].[^EAOC-Gerhalt-1] Gerhalt III[^Gamer2-4] was situated in the [[Gerhalt system - Legends|Gerhalt system]],[^EAOC-Gerhalt-1] which was a part of the [[Galactic Republic - Legends|Galactic Republic]] by [[17,000 BBY]]. From that [[Standard year - Legends|year]][^EGTW-5] till [[3996 BBY]], a [[Hyperspace route - Legends|hyperlane]] connected the [[Star system - Legends|system]] to the [[Surron system - Legends|Surron]] and [[Tarmidia system - Legends|Tarmidia systems]]; however, the [[Hyperspace - Legends|hyperspace]] route had ceased to exist by [[3960 BBY]].[^TEA-3]
+**Gerhalt III** was a terrestrial astronomical object[^Gamer2-4] located in the [[Altier sector - Legends|Altier sector]],[^EAOC-Gerhalt-1] a part of [[The Slice - Legends|the Slice]] portion of[^Slice-2] the [[Expansion Region - Legends|Expansion Region]].[^EAOC-Gerhalt-1] Gerhalt III[^Gamer2-4] was situated in the [[Gerhalt system - Legends|Gerhalt system]],[^EAOC-Gerhalt-1] which was a part of the [[Galactic Republic - Legends|Galactic Republic]] by [[17,000 BBY]]. From that [[Standard year - Legends|year]][^EGTW-5] until [[3996 BBY]], a [[Hyperspace route - Legends|hyperlane]] connected the [[Star system - Legends|system]] to the [[Surron system - Legends|Surron]] and [[Tarmidia system - Legends|Tarmidia systems]]; however, the [[Hyperspace - Legends|hyperspace]] route had ceased to exist by [[3960 BBY]].[^TEA-3]
 
 At some point during the history of the Republic, [[Duros - Legends|Duros]] [[Spacer - Legends|spacers]] helped avert the [[Vinth Conflict]][^Gamer2-4]—the namesake of the [[Vinth system - Legends|Vinth system]][^EAOC-6] in the Altier [[Sector - Legends|sector's]] neighboring[^Expansion-7] [[Venzeiia sector - Legends|Venzeiia sector]][^EAOC-6]—on Gerhalt III.[^Gamer2-4]
 

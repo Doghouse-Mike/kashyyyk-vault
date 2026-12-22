@@ -1,11 +1,16 @@
 ---
 title: "Category:Torplex products"
+aliases:
+  - "Category:Torplex products"
+source: "https://starwars.fandom.com/wiki/Category:Torplex_products"
+revision: 6301876
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Torplex products
+For all products manufactured by [[Torplex - Legends|Torplex]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

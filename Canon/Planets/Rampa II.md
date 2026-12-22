@@ -1,8 +1,8 @@
 ---
 title: "Rampa II"
 source: "https://starwars.fandom.com/wiki/Rampa_II"
-revision: 15118633
-archived: 2026-12-02
+revision: 15906099
+archived: 2026-12-21
 categories:
   - "[[Category - Astronomical objects in the Outer Rim Territories]]"
   - "[[Category - Canon articles]]"
@@ -18,6 +18,7 @@ system:
   - "[[Rampa system]]"
 grid_square: "S-4"
 trade_routes:
+  - "[[Rampa Rapids (2)]]"
   - "[[Bubble Wink]]"
 points_of_interest:
   - "[[Port Hoshim]]"
@@ -36,7 +37,7 @@ tags:
 > | Sector | [[Corporate Sector]][^Smuggler-s-Guide-1] |
 > | System | [[Rampa system]][^Appendix-2] |
 > | Grid square | [[Standard Galactic Grid\|S-4]][^Appendix-2] |
-> | Trade routes | • Rampa Rapids[^Smuggler-s-Guide-1]<br>• [[Bubble Wink]][^Smuggler-s-Guide-1] |
+> | Trade routes | • [[Rampa Rapids (2)\|Rampa Rapids]][^Smuggler-s-Guide-1]<br>• [[Bubble Wink]][^Smuggler-s-Guide-1] |
 > | **Physical information** | |
 > | Points of interest | [[Port Hoshim]][^Smuggler-s-Guide-1] |
 > | **Societal information** | |
@@ -53,7 +54,7 @@ tags:
 
 Between [[10 BBY]] and [[3 ABY]],[^Date-3] [[Han Solo]] and [[Chewbacca]] worked with the [[Briil Twins]] to smuggle hundred bottles of [[R'alla mineral water]] to the people of Rampa II. Solo hoped that they'll earn enough to get them off the [[Red List]] and shake the debt collectors.[^Smuggler-s-Guide-1]
 
-Later, the pair were intercepted on the Rampa Rapids and imprisoned on Rampa II. Then the [[Smuggler|smuggler]] [[Sana Starros]], who wished to claim the belongings of her [[Marriage|husband]] [[Han Solo]] and his co-[[Pilot|pilot]] [[Chewbacca]], bribed [[Customs official|customs agent]] of the [[Rampa II Port Authority]] [[373-CR]], who approved Starros's merchandise claim form, allowing her to take the gear, which included the [[Book|book]] known as the *[[Smuggler's Guide]]*, in which Starros wrote about bribing the agent.[^Smuggler-s-Guide-1]
+Later, the pair were intercepted on the [[Rampa Rapids (2)|Rampa Rapids]] and imprisoned on Rampa II. Then the [[Smuggler|smuggler]] [[Sana Starros]], who wished to claim the belongings of her [[Marriage|husband]] [[Han Solo]] and his co-[[Pilot|pilot]] [[Chewbacca]], bribed [[Customs official|customs agent]] of the [[Rampa II Port Authority]] [[373-CR]], who approved Starros's merchandise claim form, allowing her to take the gear, which included the [[Book|book]] known as the *[[Smuggler's Guide]]*, in which Starros wrote about bribing the agent.[^Smuggler-s-Guide-1]
 
 ## Behind the scenes
 

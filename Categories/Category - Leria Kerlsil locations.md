@@ -1,11 +1,18 @@
 ---
 title: "Category:Leria Kerlsil locations"
+aliases:
+  - "Category:Leria Kerlsil locations"
+source: "https://starwars.fandom.com/wiki/Category:Leria_Kerlsil_locations"
+revision: 15148199
+archived: 2026-12-22
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Leria Kerlsil locations
+Locations on [[Leria Kerlsil]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Saylind Donels/Legends"
 aliases:
   - "Saylind Donels/Legends"
 source: "https://starwars.fandom.com/wiki/Saylind_Donels/Legends"
-revision: 14421393
-archived: 2026-12-03
+revision: 15889979
+archived: 2026-12-21
 categories:
   - "[[Category - Bear Clan]]"
   - "[[Category - Humans]]"
@@ -44,6 +44,7 @@ He trained in the [[Bear Clan - Legends|Bear Clan]] under the guidance of [[Yoda
 
 ## Sources
 
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[Star Wars A–Z|Star Wars A–Z: Barc speeder–Bespin]] (Indirect mention only)
 - *[[Star Wars - Attack of the Clones - The Ultimate Illustrated Guide|Star Wars: Attack of the Clones: The Ultimate Illustrated Guide]]* (First identified as Saylind Donels)
 
 ## Notes and references

@@ -1,11 +1,21 @@
 ---
 title: "Category:Zanibar"
+aliases:
+  - "Category:Zanibar"
+source: "https://starwars.fandom.com/wiki/Category:Zanibar"
+revision: 10239322
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Zanibar]] individuals.
 
-# Zanibar
+In other languages
+
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Zanibarowie)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

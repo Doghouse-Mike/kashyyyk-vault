@@ -1,11 +1,17 @@
 ---
 title: "Category:Treasure ships"
+aliases:
+  - "Category:Treasure ships"
+source: "https://starwars.fandom.com/wiki/Category:Treasure_ships"
+revision: 14132011
+archived: 2026-12-22
+categories:
+  - "[[Category - Transports]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Treasure ships
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

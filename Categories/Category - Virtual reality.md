@@ -1,17 +1,28 @@
 ---
 title: "Category:Virtual reality"
+aliases:
+  - "Category:Virtual reality"
+source: "https://starwars.fandom.com/wiki/Category:Virtual_reality"
+revision: 12628518
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Virtual reality
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%98%E1%83%A0%E1%83%A2%E1%83%A3%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%90%E1%83%9A%E1%83%9D%E1%83%91%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sanal_ger%C3%A7eklik)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (5)
+## Pages in this category (7)
 
 - [[Blind Squirrel Games]]
+- [[Category - Virtual reality games|Category:Virtual reality games]]
+- [[Category - Virtual reality videos|Category:Virtual reality videos]]
 - [[GameVision Studios]]
 - [[ILM Immersive]]
 - [[Schell Games]]

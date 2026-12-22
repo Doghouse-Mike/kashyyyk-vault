@@ -1,8 +1,8 @@
 ---
 title: "Talas"
 source: "https://starwars.fandom.com/wiki/Talas"
-revision: 15877268
-archived: 2026-12-02
+revision: 15893466
+archived: 2026-12-21
 categories:
   - "[[Category - Calamari sector locations]]"
   - "[[Category - Legends articles]]"
@@ -63,7 +63,9 @@ tags:
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 
 In other languages
 

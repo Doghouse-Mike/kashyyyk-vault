@@ -1,11 +1,17 @@
 ---
 title: "Category:Tiger Electronics handheld games"
+aliases:
+  - "Category:Tiger Electronics handheld games"
+source: "https://starwars.fandom.com/wiki/Category:Tiger_Electronics_handheld_games"
+revision: 15813937
+archived: 2026-12-22
+categories:
+  - "[[Category - Ignored categories for Source Engine traversal]]"
+  - "[[Category - Legends console and computer games]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tiger Electronics handheld games
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

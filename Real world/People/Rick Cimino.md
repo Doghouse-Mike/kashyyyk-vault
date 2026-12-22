@@ -1,8 +1,8 @@
 ---
 title: "Rick Cimino"
 source: "https://starwars.fandom.com/wiki/Rick_Cimino"
-revision: 15867225
-archived: 2026-12-03
+revision: 15904061
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Ewoks voice actors]]"
 kind: "People"
@@ -15,7 +15,7 @@ tags:
 > | **Career** | |
 > | Occupation | Voice actor |
 
-‡ **Richard Angelo Cimino** voiced [[Chief - Legends|Chief]] [[Chirpa - Legends|Chirpa]] in the second season of [[Ewoks (television series)|*Ewoks*]].
+**Rick Cimino** voiced [[Chief - Legends|Chief]] [[Chirpa - Legends|Chirpa]] in the second season of [[Ewoks (television series)|*Ewoks*]].
 
 ## External links
 

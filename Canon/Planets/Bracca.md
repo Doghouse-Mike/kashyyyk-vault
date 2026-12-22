@@ -1,8 +1,8 @@
 ---
 title: "Bracca"
 source: "https://starwars.fandom.com/wiki/Bracca"
-revision: 15809902
-archived: 2026-12-02
+revision: 15886687
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - First Order planets]]"
@@ -98,7 +98,7 @@ tags:
 > | Fauna | • [[Bisnu]][^YJA-SfaS-9]<br>• [[Bird\|Birds]][^Battle-Scars-10]<br>• [[Ibdis Maw]][^Resistance-Reborn-8]<br>• [[Mygora]][^YJA-SfaS-9]<br>• [[Scrap rat]][^Jedi-Fallen-Order-1] |
 > | **Societal information** | |
 > | Other species | • [[Abednedo]][^Jedi-Fallen-Order-1]<br>• [[Dianoga]][^Battle-Scars-10]<br>• [[Human]][^Jedi-Fallen-Order-1]<br>• [[Mirialan]][^Jedi-Fallen-Order-1]<br>• [[Pantoran]][^Jedi-Fallen-Order-1]<br>• [[Pikpik]][^Finders-Keepers-11]<br>• [[Rodian]][^Jedi-Fallen-Order-1] |
-> | Major imports | • Decommissioned and destroyed [[Starship\|starships]][^Jedi-Fallen-Order-1]<br>• Scrap<br>• Ship parts |
+> | Major imports | • Decommissioned and destroyed [[Starship\|starships]][^Jedi-Fallen-Order-1]<br>• Scrap[^Jedi-Fallen-Order-1]<br>• Ship parts[^Jedi-Fallen-Order-1] |
 > | Major exports | • Starships[^Jedi-Fallen-Order-1]<br>• Scrap[^Jedi-Fallen-Order-1] |
 > | Affiliation | • [[Galactic Republic]][^Jedi-Fallen-Order-1]<br>• [[Scrapper Guild]][^Jedi-Fallen-Order-1]<br>• [[Galactic Empire]][^Jedi-Fallen-Order-1]<br>• [[New Republic]][^MandoVG-12]<br>• [[First Order]][^Resistance-Reborn-8] |
 
@@ -116,7 +116,7 @@ tags:
 
 The shipbreaking yard on Bracca
 
-Bracca was a poor [[Mid Rim Territories|Mid Rim]] [[Planet|world]] dominated by rocky plains. Large swathes of the planet's surface were comprised of [[Salvage yard|junkyards]], with countless decommissioned starships and other machinery spread haphazardly, awaiting destruction. It was orbited by one moon.[^Jedi-Fallen-Order-1]
+Bracca was a poor [[Mid Rim Territories|Mid Rim]] [[Planet|world]] dominated by rocky plains. Large swathes of the planet's surface were comprised of [[Salvage yard (2)|junkyards]], with countless decommissioned starships and other machinery spread haphazardly, awaiting destruction. It was orbited by one moon.[^Jedi-Fallen-Order-1]
 
 Given the generally inhospitable nature of the world, the majority of its population was comprised of [[Scrapper|scrappers]], who made their living breaking down and selling the trash left on the world. The Scrapper Guild used to fix and build starships, hiring many [[Engineer|engineers]], but by the [[14 BBY|fifth year]] of the Imperial Era, engineers had turned into scrappers.[^Jedi-Fallen-Order-1] Nearly all services on Bracca were operated by the [[Scrapper Guild]]. Credits earned in a workday were quickly recouped by the Guild due to the prices for food, lodging, and other necessities.[^Art-JFO-13]
 
@@ -221,7 +221,7 @@ Bracca was created for the [[2019]] video game *[[Star Wars Jedi - Fallen Order|
 [^Slice-2]: *[[Star Wars - Complete Locations, New Edition|Star Wars: Complete Locations, New Edition]]* places Bracca in the area of [[Realspace|space]] between the [[Perlemian Trade Route]] and the [[Corellian Run]], which are the borders of [[The Slice|the Slice]] as defined by "[[Scarif and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*, and outside of the [[Core Worlds]], which is the coreward edge of the Slice per *[[The Living Force]]*.
 [^Encyclopedia-3]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^Galaxy-Map-4]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
-[^Randon-5]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]]. This assumes that the name "[[Randon Run]]," as used in [[Star Wars - Build the Millennium Falcon 43|*Star Wars: Build the Millennium Falcon* 43]] [[Guide to the Galaxy|Guide to the Galaxy: Kashyyyk's Fight for Freedom]], applies to the [[Canon|canon]] [[Hyperspace route|hyperspace route]] depicted on the map that matches the depiction of the [[Star Wars Legends|*Star Wars* Legends]] [[Randon Run - Legends|route]] with the same name in *[[The Essential Atlas]]* per  [[Jason Fry]] ([@jasoncfry.bsky.social](https://bsky.app/profile/jasoncfry.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/jasoncfry.bsky.social/post/3lesrzmvktc2q) on [[January 3]], [[2025]]): "They are indeed the same. Same galaxy, same map. In the rare event something needs to be changed, it will be discussed." ([backup link](https://ghostarchive.org/archive/yFCnL)) (screenshot) (In response to: Hi @jasoncfry.bsky.social, was hoping you could confirm for Wookieepedia purposes that the hyperspace routes depicted on the Galaxy Map given out at Celebration are intended to be the same routes as in Legends. Sorry to bother, but would make our lives much easier to have it confirmed!)
+[^Randon-5]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]]. This assumes that the name "[[Randon Run]]," as used in [[Star Wars - Build the Millennium Falcon 43|*Star Wars: Build the Millennium Falcon* 43]] [[Guide to the Galaxy|Guide to the Galaxy: Kashyyyk's Fight for Freedom]], applies to the [[Canon|canon]] [[Hyperspace route|hyperspace route]] depicted on the map that matches the depiction of the [[Star Wars Legends|*Star Wars* Legends]] [[Randon Run - Legends|route]] with the same name in *[[The Essential Atlas]]* per  [[Jason Fry]] ([@jasoncfry.bsky.social](https://bsky.app/profile/jasoncfry.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/jasoncfry.bsky.social/post/3lesrzmvktc2q) on [[January 3]], [[2025]]): "They are indeed the same. Same galaxy, same map. In the rare event something needs to be changed, it will be discussed." ([backup link](https://ghostarchive.org/archive/yFCnL)) (screenshot) (In response to: Hi @jasoncfry.bsky.social, was hoping you could confirm for Wookieepedia purposes that the hyperspace routes depicted on the Galaxy Map given out at Celebration are intended to be the same routes as in Legends. Sorry to bother, but would make our lives much easier to have it confirmed!)
 [^Databank-6]: [Bracca](https://www.starwars.com/databank/bracca) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210614131934/https://www.starwars.com/databank/bracca))
 [^YJA-JttBB-7]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Journey to the Bracca Badlands]]"
 [^Resistance-Reborn-8]: *[[Resistance Reborn]]*
@@ -259,4 +259,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Bracca)
 
 - Related categories:
-- Bracca locations
+- [[Category - Bracca locations|Bracca locations]]

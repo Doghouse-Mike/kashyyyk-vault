@@ -1,11 +1,22 @@
 ---
 title: "Category:Pasaana locations"
+aliases:
+  - "Category:Pasaana locations"
+source: "https://starwars.fandom.com/wiki/Category:Pasaana_locations"
+revision: 15148900
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Middian system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Pasaana]].
 
-# Pasaana locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Pasaana)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

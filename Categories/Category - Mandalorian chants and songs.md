@@ -1,11 +1,18 @@
 ---
 title: "Category:Mandalorian chants and songs"
+aliases:
+  - "Category:Mandalorian chants and songs"
+source: "https://starwars.fandom.com/wiki/Category:Mandalorian_chants_and_songs"
+revision: 6935044
+archived: 2026-12-22
+categories:
+  - "[[Category - Mandalorian culture]]"
+  - "[[Category - Songs]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mandalorian chants and songs
+This category is for [[Mandalorian - Legends|Mandalorian]] chants and songs.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

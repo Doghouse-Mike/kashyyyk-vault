@@ -1,11 +1,18 @@
 ---
 title: "Category:Hertae sector locations"
+aliases:
+  - "Category:Hertae sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Hertae_sector_locations"
+revision: 14904864
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hertae sector locations
+Locations in the [[Hertae sector - Legends|Hertae sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

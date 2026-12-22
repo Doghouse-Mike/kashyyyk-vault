@@ -4,8 +4,8 @@ aliases:
   - "Star Wars (Marvel 2015)"
   - "Star Wars (Marvel Comics 2015)"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(2015)"
-revision: 15753540
-archived: 2026-12-03
+revision: 15900600
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Canon ongoing series]]"
@@ -164,6 +164,7 @@ Issue [[Star Wars (2015) 6|6]] was the last issue with art by Cassady, and each 
 - *[[Star Wars Modern Era Epic Collection - The Screaming Citadel|Star Wars Modern Era Epic Collection: The Screaming Citadel]]*
 - *[[Star Wars Modern Era Epic Collection - Mutiny at Mon Cala|Star Wars Modern Era Epic Collection: Mutiny at Mon Cala]]*
 - *[[Star Wars - Skywalker Strikes (compact edition)|Star Wars: Skywalker Strikes (compact edition)]]*
+- *[[Star Wars Modern Era Epic Collection - Rebels and Rogues|Star Wars Modern Era Epic Collection: Rebels and Rogues]]*
 
 ## Sources
 
@@ -315,6 +316,6 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%97%D0%BE%D1%80%D1%8F%D0%BD%D1%96_%D0%B2%D1%96%D0%B9%D0%BD%D0%B8_(Marvel,_2015%29)
 
 - Related categories:
-- Star Wars (2015) issues
-- Star Wars (2015) story arcs
-- Star Wars (2015) trade paperbacks
+- [[Category - Star Wars (2015) issues|Star Wars (2015) issues]]
+- [[Category - Star Wars (2015) story arcs|Star Wars (2015) story arcs]]
+- [[Category - Star Wars (2015) trade paperbacks|Star Wars (2015) trade paperbacks]]

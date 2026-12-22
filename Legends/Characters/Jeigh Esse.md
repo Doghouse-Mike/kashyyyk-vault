@@ -1,8 +1,8 @@
 ---
 title: "Jeigh Esse"
 source: "https://starwars.fandom.com/wiki/Jeigh_Esse"
-revision: 14398018
-archived: 2026-12-02
+revision: 15894416
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Females]]"
@@ -27,7 +27,7 @@ tags:
 > | Gender | [[Gender - Legends\|Female]][^daa-1] |
 > | Eye color | [[Color - Legends\|Black]][^daa-1] |
 
-**Jeigh Esse** (pronounced /[Jay ess](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Gender - Legends|female]] [[Stellan (species)|Stellan]] who was cast off-[[Stellan (planet)|world]] at an early age when it was discovered that she had an aggressive temperament. She later became a [[Bounty hunter - Legends|bounty hunter]] after having been raised by a group of [[Rodian - Legends|Rodians]]. Esse distinguished herself in her career by [[Death - Legends|killing]] her targets with some of the more unorthodox weaponry at her disposal.
+**Jeigh Esse** was a [[Gender - Legends|female]] [[Stellan (species)|Stellan]] who was cast off-[[Stellan (planet)|world]] at an early age when it was discovered that she had an aggressive temperament. She later became a [[Bounty hunter - Legends|bounty hunter]] after having been raised by a group of [[Rodian - Legends|Rodians]]. Esse distinguished herself in her career by [[Death - Legends|killing]] her targets with some of the more unorthodox weaponry at her disposal.
 
 ## Biography
 

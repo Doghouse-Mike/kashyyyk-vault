@@ -1,11 +1,19 @@
 ---
 title: "Category:Oktos sector locations"
+aliases:
+  - "Category:Oktos sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Oktos_sector_locations"
+revision: 14963667
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Oktos sector locations
+Locations in the [[Oktos sector - Legends|Oktos sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

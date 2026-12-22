@@ -1,11 +1,21 @@
 ---
 title: "Category:House Alde"
+aliases:
+  - "Category:House Alde"
+source: "https://starwars.fandom.com/wiki/Category:House_Alde"
+revision: 15557221
+archived: 2026-12-21
+categories:
+  - "[[Category - Great Houses of Alderaan]]"
+  - "[[Category - Royalty]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of and locations associated with [[House Alde]]
 
-# House Alde
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Maison_Alde)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

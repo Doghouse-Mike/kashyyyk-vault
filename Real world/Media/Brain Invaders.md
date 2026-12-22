@@ -1,8 +1,8 @@
 ---
 title: "Brain Invaders"
 source: "https://starwars.fandom.com/wiki/Brain_Invaders"
-revision: 15625029
-archived: 2026-12-02
+revision: 15887613
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Canon media]]"
@@ -41,7 +41,7 @@ tags:
 
 ## Official description
 
-*"*When Geonosian brain worms take control of their supply ship, Ahsoka and Barriss must battle to stop the vessel from unleashing the deadly plague upon the galaxy*."*
+*When Geonosian brain worms take control of their supply ship, Ahsoka and Barriss must battle to stop the vessel from unleashing the deadly plague upon the galaxy*.
 
 ## Opening narration
 

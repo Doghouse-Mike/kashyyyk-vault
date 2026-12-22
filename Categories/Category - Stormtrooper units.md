@@ -1,15 +1,29 @@
 ---
 title: "Category:Stormtrooper units"
+aliases:
+  - "Category:Stormtrooper units"
+source: "https://starwars.fandom.com/wiki/Category:Stormtrooper_units"
+revision: 15534762
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial military units]]"
+  - "[[Category - Stormtroopers]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For all [[Stormtrooper - Legends|stormtrooper]] units and their various subunits.
 
-# Stormtrooper units
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Unidades_de_soldados_de_asalto)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%98%E1%83%94%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%97%E1%83%90_%E1%83%A5%E1%83%95%E1%83%94%E1%83%93%E1%83%90%E1%83%9C%E1%83%90%E1%83%A7%E1%83%9D%E1%83%A4%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Stormtrooper_birimleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D0%A8%D1%82%D1%83%D1%80%D0%BC%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D1%83)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (105)
+## Pages in this category (112)
 
 - [[1,001st stormtrooper division]]
 - [[105th Stormtrooper Platoon]]
@@ -29,6 +43,13 @@ tags:
 - [[Bissillirus Blaster]]
 - [[Black Team]]
 - [[Blue Team]]
+- [[Category - Death trooper units|Category:Death trooper units]]
+- [[Category - Desert stormtrooper units|Category:Desert stormtrooper units]]
+- [[Category - Scout trooper units|Category:Scout trooper units]]
+- [[Category - Snowtrooper units|Category:Snowtrooper units]]
+- [[Category - Spacetrooper units|Category:Spacetrooper units]]
+- [[Category - Storm Commando units|Category:Storm Commando units]]
+- [[Category - Swamptrooper units|Category:Swamptrooper units]]
 - [[Cattena Squadron]]
 - [[Coastal Defense Division]]
 - [[Company C]]

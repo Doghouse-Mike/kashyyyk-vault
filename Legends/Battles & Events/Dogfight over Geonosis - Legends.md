@@ -5,8 +5,8 @@ aliases:
   - "Attack in the Asteroid Belt"
   - "Skirmish over Geonosis"
 source: "https://starwars.fandom.com/wiki/Dogfight_over_Geonosis/Legends"
-revision: 14982186
-archived: 2026-12-02
+revision: 15901532
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 22 BBY]]"
   - "[[Category - Battles of Geonosis]]"
@@ -61,7 +61,7 @@ A seismic charge detonating.
 > ―Boba Fett to his "father"
 >
 
-Obi-Wan Kenobi followed in close pursuit of Jango, dodging asteroids and incoming [[Seismic charge - Legends|seismic charges]]. Jango flew through tunnels in asteroids, but Kenobi would not give up. Getting the drop on Obi-Wan, Jango was now in pursuit and fired blasters until Obi-Wan's [[Delta-7 Aethersprite-class light interceptor - Legends|interceptor]] was hit. Jango then fired a homing missile, intending to finish it off.
+Obi-Wan Kenobi followed in close pursuit of Jango, dodging asteroids and incoming [[Seismic charge - Legends|seismic charges]]. Jango flew through tunnels in asteroids, but Kenobi would not give up. Getting the drop on Obi-Wan, Jango was now in pursuit and fired blasters until Obi-Wan's [[Delta-7 Aethersprite-class light interceptor - Legends|interceptor]] was hit. Jango then fired a [[Torpedo - Legends|torpedo]], intending to finish it off.[^tfts-2]
 
 > "*R4, prepare to jettison the spare part canisters. Fire them now!*"
 >
@@ -86,6 +86,7 @@ Finally, Kenobi told his [[Astromech droid - Legends|astromech]] [[R4-P17 - Lege
 ## Notes and references
 
 [^aotc-1]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+[^tfts-2]: *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
 
 | Separatist Crisis · ( · 32 · – · 22 BBY · ) · Galactic timeline · Previous: · Naboo Crisis · ( · 32 BBY · ) · Concurrent: · Karthakk Occupation · ( · 32 · – · 22 BBY · ) · Next: · Clone Wars · ( · 22 · – · 19 BBY · ) · Events of the Separatist Crisis · Kashyyyk · · · Kabal · · · Antar 4 · · · Ando · · · Sy Myrth · · · Yirt-4138-Grek-12 · · · Vuchelle · · · Ruby Nebula · · · Trade Federation base · · · Ansion · · · Gotal hostages · · · Yag'Dhul · · · Spacestation 1138 · Coruscant/Senator Amidala plot · Kamino · · · Trade Federation Sensor Station · · · Point Modie · · · Mount Merakan · Nod Kartha · · · First Geonosis · · · Tatooine · · · Lok · · · Second Geonosis · Related topics and articles · Padmé Amidala · · · CIS · · · Corporate Alliance · · · Dooku · · · Jango Fett · · · Financial Reform Act · · · Nute Gunray · InterGalactic Banking Clan · · · Obi-Wan Kenobi · · · Military Creation Act · · · Palpatine · · · Trade Federation | | |
 | --- | --- | --- |

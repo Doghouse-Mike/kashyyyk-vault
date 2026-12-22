@@ -6,8 +6,8 @@ aliases:
   - "TX-225 GAVw \"Occupier\" assault tank"
   - "TX-225 GAVw Imperial tank"
 source: "https://starwars.fandom.com/wiki/TX-225_GAVw_\"Occupier\"_combat_assault_tank"
-revision: 15821180
-archived: 2026-12-03
+revision: 15902937
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crawler and wheeled vehicle models]]"

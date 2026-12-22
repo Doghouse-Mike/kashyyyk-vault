@@ -1,11 +1,18 @@
 ---
 title: "Category:Mbandamonte sector locations"
+aliases:
+  - "Category:Mbandamonte sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Mbandamonte_sector_locations"
+revision: 15143587
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mbandamonte sector locations
+Locations in the [[Mbandamonte sector - Legends|Mbandamonte sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

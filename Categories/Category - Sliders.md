@@ -1,11 +1,16 @@
 ---
 title: "Category:Sliders"
+aliases:
+  - "Category:Sliders"
+source: "https://starwars.fandom.com/wiki/Category:Sliders"
+revision: 10687103
+archived: 2026-12-22
+categories:
+  - "[[Category - Sandwiches]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sliders
+This category is for [[Slider|sliders]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

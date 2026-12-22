@@ -1,11 +1,17 @@
 ---
 title: "Category:Navies"
+aliases:
+  - "Category:Navies"
+source: "https://starwars.fandom.com/wiki/Category:Navies"
+revision: 15710540
+archived: 2026-12-22
+categories:
+  - "[[Category - Fleets]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Navies
+This category is for [[Navy|navies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

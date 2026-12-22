@@ -1,11 +1,17 @@
 ---
 title: "Category:Medium armor"
+aliases:
+  - "Category:Medium armor"
+source: "https://starwars.fandom.com/wiki/Category:Medium_armor"
+revision: 12002270
+archived: 2026-12-22
+categories:
+  - "[[Category - Armor]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Medium armor
+This category is for [[Armor - Legends|armor]] of medium strength and quality.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

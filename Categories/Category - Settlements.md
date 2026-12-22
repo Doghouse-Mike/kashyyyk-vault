@@ -1,15 +1,26 @@
 ---
 title: "Category:Settlements"
+aliases:
+  - "Category:Settlements"
+source: "https://starwars.fandom.com/wiki/Category:Settlements"
+revision: 15153420
+archived: 2026-12-22
+categories:
+  - "[[Category - Cities by type]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for settlements too small to be described as cities.
 
-# Settlements
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Asentamientos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%A1%E1%83%90%E1%83%AE%E1%83%9A%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (295)
+## Pages in this category (301)
 
 - [[Abandoned Village]]
 - [[Actyallu]]
@@ -44,6 +55,10 @@ tags:
 - [[Captain Dedelin's camp]]
 - [[Caretaker village]]
 - [[Carmelle]]
+- [[Category - Batuu settlements|Category:Batuu settlements]]
+- [[Category - Colonies|Category:Colonies]]
+- [[Category - Refugee camps|Category:Refugee camps]]
+- [[Category - Tusken camps|Category:Tusken camps]]
 - [[Chakton]]
 - [[Chiss Hunter Settlement]]
 - [[Chukba]]
@@ -71,6 +86,7 @@ tags:
 - [[DN-949A]]
 - [[Dractuvian village]]
 - [[Dreviad Outpost]]
+- [[Droidsmith Outpost]]
 - [[Drop Canyon]]
 - [[Drua's Village]]
 - [[Duny Gap]]
@@ -123,6 +139,7 @@ tags:
 - [[Karak's settlement]]
 - [[Karran village]]
 - [[Kenari Village]]
+- [[Khoonda plains settlement]]
 - [[Khux Zxoko's village]]
 - [[Kinpany Gap mining settlement]]
 - [[Kovit]]
@@ -268,7 +285,7 @@ tags:
 - [[Unidentified town (Skuhl)]]
 - [[Unidentified town (Tiems)]]
 - [[Unidentified Trade Federation base]]
-- [[Unidentified Tusken Raider village]]
+- [[Unidentified Tusken Raider village (Darth Vader)]]
 - [[Unidentified Tusken Raider village (Krayt)]]
 - [[Unidentified Tusken village]]
 - [[Unidentified Tusken village - Legends|Unidentified Tusken village/Legends]]

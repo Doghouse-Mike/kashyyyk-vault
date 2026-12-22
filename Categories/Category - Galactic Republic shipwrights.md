@@ -1,11 +1,23 @@
 ---
 title: "Category:Galactic Republic shipwrights"
+aliases:
+  - "Category:Galactic Republic shipwrights"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_shipwrights"
+revision: 15129272
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic corporations]]"
+  - "[[Category - Shipwrights]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For [[Starshipwright|Starshipwrights]] affiliated with the [[Galactic Republic]]
 
-# Galactic Republic shipwrights
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%92%E1%83%94%E1%83%9B%E1%83%97%E1%83%9B%E1%83%A8%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Cumhuriyet_gemi_yap%C4%B1mc%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

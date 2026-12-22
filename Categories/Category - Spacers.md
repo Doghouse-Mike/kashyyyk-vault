@@ -1,15 +1,26 @@
 ---
 title: "Category:Spacers"
+aliases:
+  - "Category:Spacers"
+source: "https://starwars.fandom.com/wiki/Category:Spacers"
+revision: 12275657
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Spacer - Legends|spacers]] of [[The galaxy - Legends|the galaxy]].
 
-# Spacers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A1%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%A4%E1%83%A0%E1%83%98%E1%83%9C%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Uzayc%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (171)
+## Pages in this category (172)
 
 - [[Adriav Kavos]]
 - [[Affie Hollow]]
@@ -26,6 +37,8 @@ tags:
 - [[C'bal]]
 - [[Caira]]
 - [[Calquad Dominé]]
+- [[Category - Smugglers|Category:Smugglers]]
+- [[Category - Space explorers|Category:Space explorers]]
 - [[Cecil]]
 - [[Chalco]]
 - [[Cleven]]
@@ -115,7 +128,6 @@ tags:
 - [[Phylo Gandish]]
 - [[Polain]]
 - [[Pollux]]
-- [[Prentiss]]
 - [[Pwi'lin's first mate]]
 - [[Pyrron Nox]]
 - [[QT-3PO's master]]

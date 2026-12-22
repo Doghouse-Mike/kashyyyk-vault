@@ -1,15 +1,36 @@
 ---
 title: "Category:Individuals with she/her pronouns"
+aliases:
+  - "Category:Individuals with she/her pronouns"
+source: "https://starwars.fandom.com/wiki/Category:Individuals_with_she/her_pronouns"
+revision: 13522310
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by pronouns]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category contains individuals that use she/her pronouns and creatures referred to with she/her pronouns.
 
-# Individuals with she/her pronouns
+Related categories:
+
+- [[Category - Individuals by gender|Category:Individuals by gender]]
+  - [[Category - Females|Category:Females]]
+  - [[Category - Genderless individuals|Category:Genderless individuals]]
+  - [[Category - Males|Category:Males]]
+  - [[Category - Non-binary individuals|Category:Non-binary individuals]]
+  - [[Category - Trans individuals|Category:Trans individuals]]
+  - [[Category - Individuals of unidentified gender|Category:Individuals of unidentified gender]]
+  - [[Category - Individuals of unspecified gender|Category:Individuals of unspecified gender]]
+
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:She/her_zamirleri_kullanan_bireyler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (3,530)
+## Pages in this category (3,546)
 
 - [['Muse'|"Muse"]]
 - [['Quickdraw'|"Quickdraw"]]
@@ -75,6 +96,7 @@ tags:
 - [[Aleene]]
 - [[Alees June]]
 - [[Alema Rar]]
+- [[Alemawa'ran]]
 - [[Alexan's daughter]]
 - [[Alexis Cov-Prim]]
 - [[Alfkenda]]
@@ -429,6 +451,7 @@ tags:
 - [[Casti Tholon]]
 - [[Cat Miin - Legends|Cat Miin/Legends]]
 - [[Catarine Towani]]
+- [[Category - Droids with she - her pronouns|Category:Droids with she/her pronouns]]
 - [[Cato Parasitti]]
 - [[Cato Parasitti - Legends|Cato Parasitti/Legends]]
 - [[Catriona Graf]]
@@ -811,6 +834,7 @@ tags:
 - [[Eno (Twi'lek)]]
 - [[Enraged Ewok]]
 - [[Enya Keen]]
+- [[Enyo]]
 - [[Enza Rylanz]]
 - [[Ephru Shinn]]
 - [[Eppie Belden]]
@@ -895,6 +919,7 @@ tags:
 - [[Fitz]]
 - [[Fiula Blay]]
 - [[Fixer 308]]
+- [[Flarga]]
 - [[Fliss Woora]]
 - [[Florinda Jackard]]
 - [[Flower Queen]]
@@ -926,6 +951,7 @@ tags:
 - [[Galamal]]
 - [[Galek]]
 - [[Galena Rans]]
+- [[Gali]]
 - [[Galiria]]
 - [[Gallana Venk]]
 - [[Gallia Kryder]]
@@ -1006,10 +1032,5 @@ tags:
 - [[Gretta]]
 - [[Greyamina Tiss]]
 - [[Gria Cappo]]
-- [[Griswal]]
-- [[Grizela]]
-- [[Gruyver's daughter]]
-- [[Gruyver's niece]]
-- [[Guho]]
 
-*…and 2,530 more — see this note's backlinks.*
+*…and 2,546 more — see this note's backlinks.*

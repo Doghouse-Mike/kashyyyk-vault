@@ -1,15 +1,26 @@
 ---
 title: "Category:Markets"
+aliases:
+  - "Category:Markets"
+source: "https://starwars.fandom.com/wiki/Category:Markets"
+revision: 11961733
+archived: 2026-12-22
+categories:
+  - "[[Category - Finance]]"
+  - "[[Category - Locations by type]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for markets.
 
-# Markets
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%90%E1%83%96%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (110)
+## Pages in this category (113)
 
 - [[A68 Market]]
 - [[Achillea Great Market]]
@@ -27,6 +38,8 @@ tags:
 - [[Black Spire Outpost Market]]
 - [[Bootlegger's Market]]
 - [[Bsellis City market district]]
+- [[Category - Auction houses|Category:Auction houses]]
+- [[Category - Slave markets|Category:Slave markets]]
 - [[Central market]]
 - [[Central marketplace]]
 - [[Colossus marketplace]]
@@ -34,6 +47,7 @@ tags:
 - [[Creators' Market]]
 - [[Daiyu marketplace]]
 - [[Dicsato Smi's corner market]]
+- [[Dodds Street]]
 - [[Ferdan market]]
 - [[Fish market]]
 - [[Flower Market]]

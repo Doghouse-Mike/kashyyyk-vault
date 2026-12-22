@@ -1,11 +1,12 @@
 ---
 title: "Raphael Sbarge"
 source: "https://starwars.fandom.com/wiki/Raphael_Sbarge"
-revision: 15676231
-archived: 2026-12-02
+revision: 15894676
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Force Commander voice actors]]"
   - "[[Category - Star Wars - Knights of the Old Republic II - The Sith Lords voice actors]]"
+  - "[[Category - Star Wars - Knights of the Old Republic Remake voice actors]]"
   - "[[Category - Star Wars - Knights of the Old Republic voice actors]]"
   - "[[Category - Star Wars - Republic Commando voice actors]]"
   - "[[Category - Star Wars - Rogue Squadron voice actors]]"
@@ -33,6 +34,7 @@ tags:
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*, [[Carth Onasi]]
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*, Carth Onasi
 - *[[Star Wars - Republic Commando|Star Wars: Republic Commando]]*, [[Scorch - Legends|Scorch]]
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*, Carth Onasi
 
 ## External links
 

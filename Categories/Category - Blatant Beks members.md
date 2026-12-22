@@ -1,11 +1,20 @@
 ---
 title: "Category:Blatant Beks members"
+aliases:
+  - "Category:Blatant Beks members"
+source: "https://starwars.fandom.com/wiki/Category:Blatant_Beks_members"
+revision: 12302761
+archived: 2026-12-21
+categories:
+  - "[[Category - Swoop gang members]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category for members of the [[Blatant Beks]].
 
-# Blatant Beks members
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kaba_Bekler_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

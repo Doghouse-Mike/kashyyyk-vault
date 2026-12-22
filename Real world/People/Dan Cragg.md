@@ -1,8 +1,8 @@
 ---
 title: "Dan Cragg"
 source: "https://starwars.fandom.com/wiki/Dan_Cragg"
-revision: 15868422
-archived: 2026-12-02
+revision: 15900775
+archived: 2026-12-21
 categories:
   - "[[Category - Novel authors]]"
 kind: "People"
@@ -14,10 +14,12 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[September 6]], [[1930s#1939\|1939]]\<br>[Rochester, New York](https://en.wikipedia.org/wiki/Rochester,_New_York)[^Encyclopedia-1] |
 > | **Career** | |
-> | Occupation | Author |
+> | Occupation | • Author[^Encyclopedia-1]<br>• Career soldier[^Encyclopedia-1] |
 
-**Dan Cragg** is an author who co-wrote the novel *[[Jedi Trial]]* with [[David Sherman]].
+**Dan Cragg** (born [[September 6]], [[1930s#1939|1939]] in [Rochester, New York](https://en.wikipedia.org/wiki/Rochester,_New_York))[^Encyclopedia-1] is an author who co-wrote the [[2004]] novel *[[Jedi Trial]]* with [[David Sherman]].
 
 ## Works
 
@@ -26,6 +28,10 @@ tags:
 | Year | Title |
 | --- | --- |
 | [[2004]] | *[[Jedi Trial]]* |
+
+## Notes and references
+
+[^Encyclopedia-1]: [Cragg, Dan 1939—](https://www.encyclopedia.com/arts/educational-magazines/cragg-dan-1939) on [Encyclopedia.com](https://en.wikipedia.org/wiki/Encyclopedia.com) ([backup link](https://web.archive.org/web/20250808212844/https://www.encyclopedia.com/arts/educational-magazines/cragg-dan-1939))
 
 ## External links
 

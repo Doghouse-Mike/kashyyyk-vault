@@ -1,11 +1,22 @@
 ---
 title: "Category:Computer and video game companies"
+aliases:
+  - "Category:Computer and video game companies"
+source: "https://starwars.fandom.com/wiki/Category:Computer_and_video_game_companies"
+revision: 15263877
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for real-world companies that develop or produce [[Star Wars video games|*Star Wars* video games]].
 
-# Computer and video game companies
+> See also [[Category - Computer and software companies|Category:Computer and software companies]] for in-universe companies.
+>
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%9B%E1%83%9E%E1%83%98%E1%83%A3%E1%83%A2%E1%83%94%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%93%E1%83%90_%E1%83%95%E1%83%98%E1%83%93%E1%83%94%E1%83%9D%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9B%E1%83%9E%E1%83%90%E1%83%9C%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bilgisayar_ve_video_oyunu_%C5%9Firketleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

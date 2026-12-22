@@ -3,8 +3,8 @@ title: "Són Halliikeenovich"
 aliases:
   - "Son Halliikeenovich"
 source: "https://starwars.fandom.com/wiki/Són_Halliikeenovich"
-revision: 15865103
-archived: 2026-12-03
+revision: 15888761
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -54,6 +54,7 @@ Són Halliikeenovich first appeared, albeit unnamed, in [[Star Wars - Episode II
 - *[[Star Wars - Frames|Star Wars: Frames]]* (Picture only)
 - [[Star Wars - The Complete Saga|*Star Wars: The Complete Saga*]] — "[[Episode III - Coruscant|Episode III: Coruscant]]" Featurette (Video clip only)
 - [*Star Wars*, A Family Affair](https://web.archive.org/web/20190415183458/https://www.starwars.com/news/star-wars-a-family-affair) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-a-family-affair) is obsolete)
+- *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]* (Picture only)
 
 ## Notes and references
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Light repeating blasters"
+aliases:
+  - "Category:Light repeating blasters"
+source: "https://starwars.fandom.com/wiki/Category:Light_repeating_blasters"
+revision: 15644138
+archived: 2026-12-22
+categories:
+  - "[[Category - Repeating blasters]]"
+kind: "Weapons"
+weapon_class: "Heavy weapons"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Light repeating blasters
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

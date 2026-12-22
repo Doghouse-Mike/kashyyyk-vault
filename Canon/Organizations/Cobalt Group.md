@@ -1,8 +1,8 @@
 ---
 title: "Cobalt Group"
 source: "https://starwars.fandom.com/wiki/Cobalt_Group"
-revision: 15879937
-archived: 2026-12-02
+revision: 15889705
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic military units]]"
   - "[[Category - Canon articles]]"

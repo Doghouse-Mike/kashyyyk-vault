@@ -1,11 +1,17 @@
 ---
 title: "Category:Kabairans"
+aliases:
+  - "Category:Kabairans"
+source: "https://starwars.fandom.com/wiki/Category:Kabairans"
+revision: 8033364
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kabairans
+For all [[Kabairan|Kabairans]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Separatist officer"
 source: "https://starwars.fandom.com/wiki/Separatist_officer"
-revision: 15818855
-archived: 2026-12-03
+revision: 15905067
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy military personnel]]"
@@ -61,7 +61,8 @@ tags:
 
 In other languages
 
+- [español](https://starwars.fandom.com/es/wiki/Oficial_Separatista)
 - [Türkçe](https://starwarsturkiye.com/wiki/Ayr%C4%B1l%C4%B1k%C3%A7%C4%B1_subay%C4%B1)
 
 - Related categories:
-- Separatist officers
+- [[Category - Separatist officers|Separatist officers]]

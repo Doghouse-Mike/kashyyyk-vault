@@ -1,11 +1,15 @@
 ---
 title: "Category:Cheeses"
+aliases:
+  - "Category:Cheeses"
+source: "https://starwars.fandom.com/wiki/Category:Cheeses"
+revision: 15632425
+archived: 2026-12-21
+categories:
+  - "[[Category - Dairy products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cheeses
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

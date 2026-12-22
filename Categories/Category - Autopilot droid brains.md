@@ -1,11 +1,16 @@
 ---
 title: "Category:Autopilot droid brains"
+aliases:
+  - "Category:Autopilot droid brains"
+source: "https://starwars.fandom.com/wiki/Category:Autopilot_droid_brains"
+revision: 15629452
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid brains]]"
+  - "[[Category - Starship computer systems]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Autopilot droid brains
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

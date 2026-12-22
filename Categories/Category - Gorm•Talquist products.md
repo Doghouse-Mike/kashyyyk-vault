@@ -1,11 +1,16 @@
 ---
 title: "Category:Gorm•Talquist products"
+aliases:
+  - "Category:Gorm•Talquist products"
+source: "https://starwars.fandom.com/wiki/Category:Gorm•Talquist_products"
+revision: 8297081
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gorm•Talquist products
+For all products manufactured by [[Gorm•Talquist]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

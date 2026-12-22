@@ -1,11 +1,17 @@
 ---
 title: "Category:Powders"
+aliases:
+  - "Category:Powders"
+source: "https://starwars.fandom.com/wiki/Category:Powders"
+revision: 13634681
+archived: 2026-12-22
+categories:
+  - "[[Category - Substances]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Powders
+This category is for various powders.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

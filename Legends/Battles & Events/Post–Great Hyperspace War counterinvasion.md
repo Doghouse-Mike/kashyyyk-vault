@@ -5,8 +5,8 @@ aliases:
   - "Sith genocide"
   - "Sith holocaust"
 source: "https://starwars.fandom.com/wiki/Post–Great_Hyperspace_War_counterinvasion"
-revision: 15883255
-archived: 2026-12-02
+revision: 15904825
+archived: 2026-12-21
 categories:
   - "[[Category - Conflicts during the post-Manderon period]]"
   - "[[Category - Conflicts of the Colonies]]"
@@ -143,7 +143,7 @@ At the height of its power, the Sith Empire of antiquity oversaw and ruled some 
 
 On Thule, a remote [[Vergence - Legends|Force nexus]][^GatORW-15] nestled outside the Caldera on its westernmost flanks,[^TEA-1] a number of Sith loyalists joined themselves to a [[Sith stealth regiment]] headquartered on the planet. Confident that the Empire's defeat at the hands of the Republic would be temporary, this [[Special forces - Legends|special forces]] unit trained in preparation to serve as an advance force for the resurgent Sith Empire they predicted would eventually arise to avenge its defeat. While the Thule survivors remained in contact with other groups of survivors, their numbers depleted over the centuries, though their descendants continued to abide on Thule and serve the Sith even into the [[Imperial Era - Legends|Imperial Period]].[^GatORW-15]
 
-Other Sith refugees fled to the distant planet of [[Tund - Legends|Tund]], a heavily [[Force-sensitive - Legends|Forceful]] world[^KOTORCGWE5-35] lost on the northeastern borders of the [[Open Sea - Legends|Open Sea]].[^TEA-1] Originally the haunt of [[Kissai heretics|heretical Kissai priests]] who interpreted the death of [[Adas]] in the [[27,700 BBY]] [[Rakata - Legends|Rakata]] [[Invasion of Korriban|invasion of Korriban]][^JvSxviii-36] as a sign to reject the dark side,[^KOTORCGWE5-35] Tund was subsequently used as a Sith penal colony in the years prior to the arrival of the [[Exiles]] in [[6900 BBY]].[^BoS-31] Over time, Sith refugees fleeing the Stygian Caldera merged with the native Sith abiding on Tund to form the [[Sorcerers of Tund - Legends|Sorcerers of Tund]], a mystical group of Force users who resided on Tund until its destruction in [[5 BBY - Legends|5 BBY]] at the hands of [[Rokur Gepta]].[^TEA-1]
+Other Sith refugees fled to the distant planet of [[Tund - Legends|Tund]], a heavily [[Force-sensitive - Legends|Forceful]] world[^KOTORCGWE5-35] lost on the northeastern borders of the [[Open Sea - Legends|Open Sea]].[^TEA-1] Originally the haunt of [[Kissai heretics|heretical Kissai priests]] who interpreted the death of [[Adas]][^KOTORCGWE5-35] in the [[27,700 BBY]] [[Rakata - Legends|Rakata]] [[Invasion of Korriban|invasion of Korriban]][^JvSxviii-36] as a sign to reject the dark side,[^KOTORCGWE5-35] Tund was subsequently used as a Sith penal colony in the years prior to the arrival of the [[Exiles]] in [[6900 BBY]].[^BoS-31] Over time, Sith refugees fleeing the Stygian Caldera merged with the native Sith abiding on Tund to form the [[Sorcerers of Tund - Legends|Sorcerers of Tund]], a mystical group of Force users who resided on Tund until its destruction in [[5 BBY - Legends|5 BBY]] at the hands of [[Rokur Gepta]].[^TEA-1]
 
 ## Behind the scenes
 
@@ -184,7 +184,7 @@ In [[Tales of the Jedi – Dark Lords of the Sith 6]], Marka Ragnos is described
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
 
    [[Timeline 12 - The Great Hyperspace War|Timeline 12: The Great Hyperspace War]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history))
-- [Dromund Kaas](https://www.swtor.com/holonet/planets/dromund-kaas) on [[The Holonet|*The Old Republic* Holonet]] ([backup link](https://web.archive.org/web/20190623073618/https://www.swtor.com/holonet/planets/dromund-kaas))
+- [Dromund Kaas](https://web.archive.org/web/20190623073618/https://www.swtor.com/holonet/planets/dromund-kaas) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](https://www.swtor.com/holonet/planets/dromund-kaas) is defunct)
 - [[The Journal of Master Gnost-Dural (real-life book)|*The Journal of Master Gnost-Dural*]]
 - *[[The Essential Guide to Warfare]]*
 - *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
@@ -235,4 +235,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Contrainvasi%C3%B3n_Post-Gran_Guerra_Hiperespacial)
 
 - Related categories:
-- Post–Great Hyperspace War counterinvasion
+- [[Category - Post–Great Hyperspace War counterinvasion|Post–Great Hyperspace War counterinvasion]]

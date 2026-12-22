@@ -1,11 +1,17 @@
 ---
 title: "Category:Pau City locations"
+aliases:
+  - "Category:Pau City locations"
+source: "https://starwars.fandom.com/wiki/Category:Pau_City_locations"
+revision: 6075908
+archived: 2026-12-22
+categories:
+  - "[[Category - Utapau locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pau City locations
+Locations in [[Pau City - Legends|Pau City]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

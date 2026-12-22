@@ -1,11 +1,20 @@
 ---
 title: "Category:Order 66"
+aliases:
+  - "Category:Order 66"
+source: "https://starwars.fandom.com/wiki/Category:Order_66"
+revision: 12368863
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Empire codes]]"
+  - "[[Category - Galactic Republic codes]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Order 66
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:66._Emir)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

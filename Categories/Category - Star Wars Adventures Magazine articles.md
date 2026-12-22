@@ -1,11 +1,15 @@
 ---
 title: "Category:Star Wars Adventures Magazine articles"
+aliases:
+  - "Category:Star Wars Adventures Magazine articles"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Adventures_Magazine_articles"
+revision: 14227129
+archived: 2026-12-22
+categories:
+  - "[[Category - Magazine articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Adventures Magazine articles
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Imperial espionage droid"
 aliases:
   - "Imperial Espionage Droid"
 source: "https://starwars.fandom.com/wiki/Imperial_espionage_droid"
-revision: 15498160
-archived: 2026-12-02
+revision: 15890196
+archived: 2026-12-21
 categories:
   - "[[Category - Cybot Galactica products]]"
   - "[[Category - Droid models of the Galactic Empire]]"
@@ -30,7 +30,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Manufacturer | [[Cybot Galactica - Legends\|Cybot Galactica]][^RECG-1] |
-> | Class | [[Espionage droid]][^RECG-1] |
+> | Class | [[Espionage droid - Legends\|Espionage droid]][^RECG-1] |
 > | **Technical specifications** | |
 > | Sensor color | Yellow |
 > | Equipment | Relay transmitters[^RECG-1] |

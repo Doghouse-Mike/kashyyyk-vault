@@ -1,15 +1,24 @@
 ---
 title: "Category:Ubrikkian Industries products"
+aliases:
+  - "Category:Ubrikkian Industries products"
+source: "https://starwars.fandom.com/wiki/Category:Ubrikkian_Industries_products"
+revision: 11963092
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Ubrikkian Industries - Legends|Ubrikkian Industries]].
 
-# Ubrikkian Industries products
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A3%E1%83%91%E1%83%A0%E1%83%98%E1%83%99%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%A0%E1%83%94%E1%83%AC%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (72)
+## Pages in this category (82)
 
 - [[222 fishing trawler]]
 - [[6500 ATV]]
@@ -25,6 +34,16 @@ tags:
 - [[BBE Repulsorsub]]
 - [[BBK Repulsorsub]]
 - [[Cargo skiff]]
+- [[Category - Dartiss-5 Caravels|Category:Dartiss-5 Caravels]]
+- [[Category - DD-13 medical assistant droids|Category:DD-13 medical assistant droids]]
+- [[Category - FX-77 Star Yachts|Category:FX-77 Star Yachts]]
+- [[Category - Imperial-class repulsortank models|Category:Imperial-class repulsortank models]]
+- [[Category - Minstrel-class space yachts|Category:Minstrel-class space yachts]]
+- [[Category - Seltiss-1 caravels|Category:Seltiss-1 caravels]]
+- [[Category - Ubrikkian Arms products|Category:Ubrikkian Arms products]]
+- [[Category - Ubrikkian Manufacturing products|Category:Ubrikkian Manufacturing products]]
+- [[Category - Ubrikkian Steamworks products|Category:Ubrikkian Steamworks products]]
+- [[Category - Ubrikkian Transports products|Category:Ubrikkian Transports products]]
 - [[CL69 Landspeeder]]
 - [[Commuter Gravsled]]
 - [[Crimson Bolt]]

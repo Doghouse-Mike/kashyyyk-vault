@@ -1,15 +1,27 @@
 ---
 title: "Category:Culture of Alderaan"
+aliases:
+  - "Category:Culture of Alderaan"
+source: "https://starwars.fandom.com/wiki/Category:Culture_of_Alderaan"
+revision: 14038702
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture by region]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Culture relating to [[Alderaan - Legends|Alderaan]] and its inhabitants.
 
-# Culture of Alderaan
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Kultur_von_Alderaan)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Culture_Alderaanienne)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Alderaan_k%C3%BClt%C3%BCr%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (84)
+## Pages in this category (97)
 
 - [[25th anniversary of the settling of the Alderaan Ascendancy Contention]]
 - [[Age of responsibility]]
@@ -33,6 +45,19 @@ tags:
 - [[Archive of the Great Library of Alderaan]]
 - [[Boasa]]
 - [[Cantham House - Legends|Cantham House/Legends]]
+- [[Category - Alderaan locations|Category:Alderaan locations]]
+- [[Category - Alderaan military personnel|Category:Alderaan military personnel]]
+- [[Category - Alderaanian food|Category:Alderaanian food]]
+- [[Category - Alderaanian holidays|Category:Alderaanian holidays]]
+- [[Category - Alderaanian starships|Category:Alderaanian starships]]
+- [[Category - Alderaanians|Category:Alderaanians]]
+- [[Category - Apparel of Alderaan|Category:Apparel of Alderaan]]
+- [[Category - Battles of Alderaan|Category:Battles of Alderaan]]
+- [[Category - Battles of New Alderaan|Category:Battles of New Alderaan]]
+- [[Category - Battles of the Purge of Alderaanians|Category:Battles of the Purge of Alderaanians]]
+- [[Category - Monarchs of Alderaan|Category:Monarchs of Alderaan]]
+- [[Category - Organizations of Alderaan|Category:Organizations of Alderaan]]
+- [[Category - Plants of Alderaan|Category:Plants of Alderaan]]
 - [[Ceremony of Waters]]
 - [[Chalcedony waves]]
 - [[Challenge of the Body]]

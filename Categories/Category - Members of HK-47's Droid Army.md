@@ -1,11 +1,18 @@
 ---
 title: "Category:Members of HK-47's Droid Army"
+aliases:
+  - "Category:Members of HK-47's Droid Army"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_HK-47's_Droid_Army"
+revision: 14569760
+archived: 2026-12-22
+categories:
+  - "[[Category - Droids by affiliation]]"
+  - "[[Category - Mustafar residents]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of HK-47's Droid Army
+Category for [[HK-47's Droid Army]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

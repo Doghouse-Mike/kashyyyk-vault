@@ -1,11 +1,15 @@
 ---
 title: "Category:Marbles"
+aliases:
+  - "Category:Marbles"
+source: "https://starwars.fandom.com/wiki/Category:Marbles"
+revision: 15632419
+archived: 2026-12-22
+categories:
+  - "[[Category - Rocks]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Marbles
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

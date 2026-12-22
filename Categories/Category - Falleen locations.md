@@ -1,11 +1,18 @@
 ---
 title: "Category:Falleen locations"
+aliases:
+  - "Category:Falleen locations"
+source: "https://starwars.fandom.com/wiki/Category:Falleen_locations"
+revision: 14927823
+archived: 2026-12-21
+categories:
+  - "[[Category - Doldur sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Falleen locations
+Location on the [[Planet - Legends|planet]] [[Falleen (planet) - Legends|Falleen]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Temple staff"
+aliases:
+  - "Category:Temple staff"
+source: "https://starwars.fandom.com/wiki/Category:Temple_staff"
+revision: 15755176
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi Order organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Temple staff
+This category is for members of the [[Temple staff]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

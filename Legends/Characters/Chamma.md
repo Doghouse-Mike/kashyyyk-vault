@@ -1,8 +1,8 @@
 ---
 title: "Chamma"
 source: "https://starwars.fandom.com/wiki/Chamma"
-revision: 15760455
-archived: 2026-12-02
+revision: 15893483
+archived: 2026-12-21
 categories:
   - "[[Category - Devaronians]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -145,7 +145,7 @@ In [[Knights of the Old Republic 33|*Knights of the Old Republic* 33]] flashback
 [^TOR-2]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 [^Tales-of-the-Jedi-Companion-3]: *[[Tales of the Jedi Companion]]*
 [^Encyclopedia-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 118 ("Chamma, Master")
-[^farawaypress-5]: [*Star Wars: Knights of the Old Republic #33*](https://www.farawaypress.com/comics/swknights/swkotor33.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211141737/https://www.farawaypress.com/comics/swknights/swkotor33.html))
+[^farawaypress-5]: [*Star Wars: Knights of the Old Republic #33*](https://www.farawaypress.com/comics/swknights/swkotor33.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141737/https://www.farawaypress.com/comics/swknights/swkotor33.html))
 [^Tales-of-the-Jedi-4-The-Saga-of-Nomi-Sunrider-Part-2-6]: [[Tales of the Jedi 4|*Tales of the Jedi* 4]]
 
 In other languages

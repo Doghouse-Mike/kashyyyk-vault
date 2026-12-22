@@ -1,8 +1,8 @@
 ---
 title: "Garden"
 source: "https://starwars.fandom.com/wiki/Garden"
-revision: 15812682
-archived: 2026-12-02
+revision: 15890080
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Life exhibition areas]]"
@@ -14,7 +14,7 @@ tags:
 ---
 **Other version:** [[Garden - Legends|Legends]]
 
-A **garden** was an area in which plants were cultivated for recreational or aesthetic, rather than purely [[Farm|agricultural]], reasons.[^Cataclysm-1] They could range from large public gardens, tended by professional gardeners, to small private plots for the raising of flowers or fresh crops.[^QH-2]
+A **garden** was an area in which [[Plant|plants]] were cultivated for recreational or aesthetic, rather than purely [[Farm|agricultural]], reasons.[^Cataclysm-1] They could range from large public gardens, tended by professional gardeners, to small private plots for the raising of flowers or fresh crops.[^QH-2]
 
 [[Gallius Rax]] had a garden on the [[Executor-class Star Dreadnought]], *[[Ravager]]*.[^Aftermath-Life-Debt-3]
 
@@ -43,4 +43,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Bah%C3%A7e)
 
 - Related categories:
-- Parks and gardens
+- [[Category - Parks and gardens|Parks and gardens]]

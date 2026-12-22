@@ -1,11 +1,17 @@
 ---
 title: "Category:Directive 7 members"
+aliases:
+  - "Category:Directive 7 members"
+source: "https://starwars.fandom.com/wiki/Category:Directive_7_members"
+revision: 9355885
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by affiliation]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Directive 7 members
+For [[Droid - Legends|droids]] that participated in the [[Directive 7]] uprising
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

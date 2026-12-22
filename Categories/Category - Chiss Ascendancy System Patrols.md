@@ -1,11 +1,18 @@
 ---
 title: "Category:Chiss Ascendancy System Patrols"
+aliases:
+  - "Category:Chiss Ascendancy System Patrols"
+source: "https://starwars.fandom.com/wiki/Category:Chiss_Ascendancy_System_Patrols"
+revision: 11385612
+archived: 2026-12-21
+categories:
+  - "[[Category - Chiss military units]]"
+  - "[[Category - Planetary defense fleets]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chiss Ascendancy System Patrols
+This is a category page for System Patrols of the [[Chiss Ascendancy]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

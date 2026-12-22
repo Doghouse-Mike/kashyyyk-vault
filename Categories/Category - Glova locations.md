@@ -1,11 +1,18 @@
 ---
 title: "Category:Glova locations"
+aliases:
+  - "Category:Glova locations"
+source: "https://starwars.fandom.com/wiki/Category:Glova_locations"
+revision: 14927868
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Tarabba sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Glova locations
+Locations on the planet [[Glova]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Unidentified dark-crested species"
 source: "https://starwars.fandom.com/wiki/Unidentified_dark-crested_species"
-revision: 15197506
-archived: 2026-12-03
+revision: 15902721
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sentient species]]"
@@ -36,7 +36,7 @@ In [[2 BBY]], at least one member of this species was present in the [[Imperial 
 
 ## Behind the scenes
 
-The species made their debut in the [[Welcome to the Rebellion|ninth episode]] of the [[Andor Season 2|second season]] of the television series *[[Star Wars - Andor|Star Wars: Andor]]*,[^Welcome-to-the-Rebellion-1] directed by [[Janus Metz]] and aired on [[May 6]], [[2025]][^Trailer-News-3]
+The species made their debut in the [[Welcome to the Rebellion|ninth episode]] of the [[Andor Season 2|second season]] of the television series *[[Star Wars - Andor|Star Wars: Andor]]*,[^Welcome-to-the-Rebellion-1] directed by [[Janus Metz]] and aired on [[May 6]], [[2025]].[^Trailer-News-3]
 
 ## Appearances
 

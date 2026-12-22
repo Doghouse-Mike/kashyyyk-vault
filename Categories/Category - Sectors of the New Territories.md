@@ -1,15 +1,26 @@
 ---
 title: "Category:Sectors of the New Territories"
+aliases:
+  - "Category:Sectors of the New Territories"
+source: "https://starwars.fandom.com/wiki/Category:Sectors_of_the_New_Territories"
+revision: 15092597
+archived: 2026-12-22
+categories:
+  - "[[Category - New Territories locations]]"
+  - "[[Category - Sectors by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sector|sectors]] located in the [[New Territories]].
 
-# Sectors of the New Territories
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (116)
+## Pages in this category (117)
 
 - [[Abaar sector - Legends|Abaar sector/Legends]]
 - [[Albarrio sector]]
@@ -33,6 +44,7 @@ tags:
 - [[Cademimu sector - Legends|Cademimu sector/Legends]]
 - [[Carrion sector - Legends|Carrion sector/Legends]]
 - [[Cassander sector - Legends|Cassander sector/Legends]]
+- [[Category - Subsectors of the New Territories|Category:Subsectors of the New Territories]]
 - [[Chaama sector - Legends|Chaama sector/Legends]]
 - [[Chopani sector - Legends|Chopani sector/Legends]]
 - [[Churnis sector - Legends|Churnis sector/Legends]]

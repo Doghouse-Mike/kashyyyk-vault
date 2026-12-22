@@ -1,15 +1,28 @@
 ---
 title: "Category:Galactic Republic military bases"
+aliases:
+  - "Category:Galactic Republic military bases"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_military_bases"
+revision: 13662167
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic locations]]"
+  - "[[Category - Military bases by affiliation]]"
+  - "[[Category - Republic Military]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **military bases** of the [[Galactic Republic]].
 
-# Galactic Republic military bases
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Bases_militaires_de_la_R%C3%A9publique_Galactique)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AE%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D_%E1%83%91%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (130)
+## Pages in this category (131)
 
 - [[Adrenal Research Base]]
 - [[Aegis Base]]
@@ -32,6 +45,7 @@ tags:
 - [[Camp Overlook]]
 - [[Camp Three (Serroco)]]
 - [[Carrick Station]]
+- [[Category - Ordnance - Regional Depots|Category:Ordnance/Regional Depots]]
 - [[Central Armory]]
 - [[Christophsis Republic base]]
 - [[Christophsis Republic base - Legends|Christophsis Republic base/Legends]]

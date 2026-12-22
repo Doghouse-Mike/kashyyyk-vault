@@ -1,15 +1,28 @@
 ---
 title: "Category:Computer technology"
+aliases:
+  - "Category:Computer technology"
+source: "https://starwars.fandom.com/wiki/Category:Computer_technology"
+revision: 14034479
+archived: 2026-12-21
+categories:
+  - "[[Category - Data storage and processing]]"
+  - "[[Category - Technology by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for technology related to [[Computer - Legends|computers]].
 
-# Computer technology
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Ordinateurs)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%9B%E1%83%9E%E1%83%98%E1%83%A3%E1%83%A2%E1%83%94%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bilgisayar_teknolojisi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (187)
+## Pages in this category (195)
 
 - [[4XB calculation unit]]
 - [[A - E computer|A/E computer]]
@@ -38,6 +51,14 @@ tags:
 - [[BXT-4 central processing computer]]
 - [[C-37 computer relay]]
 - [[Carbon-Ice Drive]]
+- [[Category - Datapads|Category:Datapads]]
+- [[Category - Droid interfaces|Category:Droid interfaces]]
+- [[Category - Keypads|Category:Keypads]]
+- [[Category - Navigational technology|Category:Navigational technology]]
+- [[Category - Software|Category:Software]]
+- [[Category - Starship computer systems|Category:Starship computer systems]]
+- [[Category - Supercomputers|Category:Supercomputers]]
+- [[Category - Targeting systems|Category:Targeting systems]]
 - [[Central Computer]]
 - [[Central Computer Core]]
 - [[Central Control Computer]]

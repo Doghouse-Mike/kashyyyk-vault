@@ -1,11 +1,17 @@
 ---
 title: "Category:Kiffu Guardians"
+aliases:
+  - "Category:Kiffu Guardians"
+source: "https://starwars.fandom.com/wiki/Category:Kiffu_Guardians"
+revision: 12003095
+archived: 2026-12-22
+categories:
+  - "[[Category - Military personnel]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kiffu Guardians
+[[Kiffu Guardians]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

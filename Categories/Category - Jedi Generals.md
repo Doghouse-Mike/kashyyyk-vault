@@ -1,11 +1,28 @@
 ---
 title: "Category:Jedi Generals"
+aliases:
+  - "Category:Jedi Generals"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_Generals"
+revision: 15573049
+archived: 2026-12-22
+categories:
+  - "[[Category - Admirals and generals]]"
+  - "[[Category - Jedi individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jedi - Legends|Jedi]] who led military forces as [[Jedi General - Legends|Jedi Generals]] on behalf of the [[Galactic Republic - Legends|Galactic Republic]] or the [[New Republic - Legends|New Republic]].
 
-# Jedi Generals
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category:Jedi-Gener%C3%A4le)
+- [español](https://starwars.fandom.com/es/wiki/Category:Generales_Jedi)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Generali_Jedi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%94%E1%83%9C%E1%83%94%E1%83%A0%E1%83%90%E1%83%9A%E1%83%98_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Jedi_Generals)
+- [suomi](https://www.jedipedia.fi/wiki/Category:Jedikenraalit)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jedi_Generaller)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -152,7 +169,7 @@ tags:
 - [[Rees Alrix]]
 - [[Rii'ke En]]
 - [[Ring-Sol Ambase]]
-- [[Roan Shryne]]
+- [[Roan Shryne - Legends|Roan Shryne/Legends]]
 - [[Roblio Darté]]
 - [[Ronhar Kim]]
 - [[Roron Corobb - Legends|Roron Corobb/Legends]]

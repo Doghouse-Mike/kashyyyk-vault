@@ -1,11 +1,17 @@
 ---
 title: "Category:Tempest-class gunships"
+aliases:
+  - "Category:Tempest-class gunships"
+source: "https://starwars.fandom.com/wiki/Category:Tempest-class_gunships"
+revision: 14092090
+archived: 2026-12-22
+categories:
+  - "[[Category - Gunship starships]]"
+kind: "Starships"
+ship_class: "Shuttles & small craft"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tempest-class gunships
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

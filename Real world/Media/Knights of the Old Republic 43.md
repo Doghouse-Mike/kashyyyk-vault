@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Knights of the Old Republic 43: The Reaping, Part 1"
   - "Star Wars: Knights of the Old Republic 43: The Reaping, Part 1"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_43"
-revision: 15240151
-archived: 2026-12-02
+revision: 15893628
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -133,7 +133,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic #43--The Reaping part 1](https://www.darkhorse.com/Comics/15-955/Star-Wars-Knights-of-the-Old-Republic-43--The-Reaping-part-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102154818/https://www.darkhorse.com/Comics/15-955/Star-Wars-Knights-of-the-Old-Republic-43--The-Reaping-part-1))
 - [Star Wars: Knights of the Old Republic (2006) #43](https://www.marvel.com/comics/issue/54362/star_wars_knights_of_the_old_republic_2006_43) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220528051232/https://www.marvel.com/comics/issue/54362/star_wars_knights_of_the_old_republic_2006_43))
-- [*Star Wars: Knights of the Old Republic #43*](https://www.farawaypress.com/comics/swknights/swkotor43.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200221132302/https://www.farawaypress.com/comics/swknights/swkotor43.html))
+- [*Star Wars: Knights of the Old Republic #43*](https://www.farawaypress.com/comics/swknights/swkotor43.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200221132302/https://www.farawaypress.com/comics/swknights/swkotor43.html))
 
 In other languages
 

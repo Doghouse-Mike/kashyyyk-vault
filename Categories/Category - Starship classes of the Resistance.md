@@ -1,11 +1,24 @@
 ---
 title: "Category:Starship classes of the Resistance"
+aliases:
+  - "Category:Starship classes of the Resistance"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes_of_the_Resistance"
+revision: 15104144
+archived: 2026-12-22
+categories:
+  - "[[Category - Resistance]]"
+  - "[[Category - Starship classes by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starship classes used by the [[Resistance]].
 
-# Starship classes of the Resistance
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_naves_estelares_de_la_Resistencia)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AC%E1%83%98%E1%83%9C%E1%83%90%E1%83%90%E1%83%A6%E1%83%9B%E1%83%93%E1%83%94%E1%83%92%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

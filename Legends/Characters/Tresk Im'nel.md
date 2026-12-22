@@ -4,8 +4,8 @@ aliases:
   - "Im'nel"
   - "Imnel"
 source: "https://starwars.fandom.com/wiki/Tresk_Im'nel"
-revision: 14994424
-archived: 2026-12-03
+revision: 15892654
+archived: 2026-12-21
 categories:
   - "[[Category - Bothans]]"
   - "[[Category - Diplomats]]"
@@ -67,12 +67,12 @@ Throughout his career as both a diplomat and a Jedi, Im'nel owned a second-hand 
 
 ## Sources
 
-- [Tresk Im'nel, Bothan Noble](https://web.archive.org/web/20090926082841/http://www.wizards.com/starwars/article.asp?x=npc_tresk) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=npc_tresk) is defunct) (First mentioned)
+- [[Tresk Im'nel, Bothan Noble]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090926082841/http://www.wizards.com/starwars/article.asp?x=npc_tresk)) ([original site](http://www.wizards.com/starwars/article.asp?x=npc_tresk) is defunct) (First mentioned)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references
 
-[^wotc-1]: [Tresk Im'nel, Bothan Noble](https://web.archive.org/web/20090926082841/http://www.wizards.com/starwars/article.asp?x=npc_tresk) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=npc_tresk) is defunct)
+[^wotc-1]: [[Tresk Im'nel, Bothan Noble]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090926082841/http://www.wizards.com/starwars/article.asp?x=npc_tresk)) ([original site](http://www.wizards.com/starwars/article.asp?x=npc_tresk) is defunct)
 [^GCG-2]: *[[Galactic Campaign Guide]]*
 [^The-New-Jedi-Order-The-Unifying-Force-3]: *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]*
 

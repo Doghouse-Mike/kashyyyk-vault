@@ -1,15 +1,30 @@
 ---
 title: "Category:Locations of the Jedi Order"
+aliases:
+  - "Category:Locations of the Jedi Order"
+source: "https://starwars.fandom.com/wiki/Category:Locations_of_the_Jedi_Order"
+revision: 14028612
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi culture]]"
+  - "[[Category - Locations by affiliation]]"
+  - "[[Category - Locations of Force-based groups]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+The [[Jedi Order - Legends|Jedi Order]] had many outposts on many worlds throughout its history. There are many worlds and places which are tied tightly to the [[Jedi - Legends|Jedi]] and their history.
 
-# Locations of the Jedi Order
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_la_Orden_Jedi)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_de_l%27Ordre_Jedi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%93%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jedi_D%C3%BCzeni_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (87)
+## Pages in this category (95)
 
 - [[Al'doleem Jedi monastery]]
 - [[Ancient grove (2)|Ancient grove]]
@@ -17,6 +32,14 @@ tags:
 - [[Artillery command tower]]
 - [[Batuu Jedi temple archive]]
 - [[Catacombs (Ossus)]]
+- [[Category - Dalna temple locations|Category:Dalna temple locations]]
+- [[Category - Jedi academies|Category:Jedi academies]]
+- [[Category - Jedi astronomical objects|Category:Jedi astronomical objects]]
+- [[Category - Jedi outposts|Category:Jedi outposts]]
+- [[Category - Jedi space stations|Category:Jedi space stations]]
+- [[Category - Jedi temples|Category:Jedi temples]]
+- [[Category - New Jedi Order locations|Category:New Jedi Order locations]]
+- [[Category - Star Hopper locations|Category:Star Hopper locations]]
 - [[Cavern of Light]]
 - [[Caves of Masposhani]]
 - [[Cell of Imu]]

@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Adventures (2020) 13"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_13"
-revision: 15311871
-archived: 2026-12-03
+revision: 15900081
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -20,6 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Writer | • [[George Mann]]<br>• [[Danny Lore]] |
 > | Penciller | • [[Butch Mapa]]<br>• [[Simone D'Armini]] |
+> | Letterer | [[Johanna Nattalie]] |
 > | Cover artist | [[Francesco Francavilla]] |
 > | **Publication information** | |
 > | Publisher | [[IDW Publishing]] |

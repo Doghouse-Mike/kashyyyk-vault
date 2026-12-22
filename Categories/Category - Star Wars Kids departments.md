@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Kids departments"
+aliases:
+  - "Category:Star Wars Kids departments"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Kids_departments"
+revision: 14240375
+archived: 2026-12-22
+categories:
+  - "[[Category - Magazine departments]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Kids departments
+This category is for recurring departments that appeared in [[Star Wars Kids (1997)|*Star Wars Kids*]] magazine.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

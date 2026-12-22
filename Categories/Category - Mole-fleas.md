@@ -1,11 +1,17 @@
 ---
 title: "Category:Mole-fleas"
+aliases:
+  - "Category:Mole-fleas"
+source: "https://starwars.fandom.com/wiki/Category:Mole-fleas"
+revision: 12009543
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mole-fleas
+This category is for [[Mole-flea|Mole-fleas]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -7,8 +7,8 @@ aliases:
   - "Noghri Bodyguard"
   - "Nohgri"
 source: "https://starwars.fandom.com/wiki/Noghri/Legends"
-revision: 15882076
-archived: 2026-12-02
+revision: 15894364
+archived: 2026-12-21
 categories:
   - "[[Category - Enslaved sentient species]]"
   - "[[Category - Legends articles]]"
@@ -51,7 +51,7 @@ tags:
 > ―[[Urai Fen]]
 >
 
-**Noghri** (pronounced /['no.gɹi](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) were a primitive [[Humanoid - Legends|humanoid]] [[Species - Legends|species]] [[Homeworld - Legends|hailing]] from the [[Planet - Legends|planet]] [[Honoghr - Legends|Honoghr]] in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. They had steely gray or blue skin, and were extremely skilled assassins due to their abilities in stealth and hand-to-hand combat. Despite their small size, they were efficient killing machines, with claws, fangs, and a sense of smell so acute, they could smell one's bloodline (as exemplified by [[Khabarakh]]'s identification of [[Leia Organa Solo - Legends|Leia Organa Solo]] as [[Anakin Skywalker - Legends|Darth Vader's]] daughter, which made her the [[Mal'ary'ush]]). They were much like the [[Wookiee - Legends|Wookiee]] species culturally, in that they respected honor above all else. Noghri society was clan-based, revolving around the *[[Dukha|dukha]]*, or community building, at the center of each village.
+**Noghri** were a primitive [[Humanoid - Legends|humanoid]] [[Species - Legends|species]] [[Homeworld - Legends|hailing]] from the [[Planet - Legends|planet]] [[Honoghr - Legends|Honoghr]] in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. They had steely gray or blue skin, and were extremely skilled assassins due to their abilities in stealth and hand-to-hand combat. Despite their small size, they were efficient killing machines, with claws, fangs, and a sense of smell so acute, they could smell one's bloodline (as exemplified by [[Khabarakh]]'s identification of [[Leia Organa Solo - Legends|Leia Organa Solo]] as [[Anakin Skywalker - Legends|Darth Vader's]] daughter, which made her the [[Mal'ary'ush]]). They were much like the [[Wookiee - Legends|Wookiee]] species culturally, in that they respected honor above all else. Noghri society was clan-based, revolving around the *[[Dukha|dukha]]*, or community building, at the center of each village.
 
 ## Biology and appearance
 
@@ -242,4 +242,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Noghrit/Legends)
 
 - Related categories:
-- Noghri
+- [[Category - Noghri|Noghri]]

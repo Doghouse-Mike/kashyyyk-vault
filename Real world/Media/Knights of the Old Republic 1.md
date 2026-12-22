@@ -6,8 +6,8 @@ aliases:
   - "Knights of the Old Republic: Commencement Part 1"
   - "Star Wars: Knights of the Old Republic 1: Commencement, Part 1"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_1"
-revision: 15455769
-archived: 2026-12-02
+revision: 15893488
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -147,17 +147,17 @@ Miscellanea
 
 [^Issue-1]: ***Knights of the Old Republic* 1**
 [^DH-2]: [Star Wars: Knights of the Old Republic #1](https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200218120523/https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1))
-[^Miller-1-3]: [*Star Wars: Knights of the Old Republic #1*](https://www.farawaypress.com/comics/swknights/swkotor01.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20191213233442/https://www.farawaypress.com/comics/swknights/swkotor01.html))
+[^Miller-1-3]: [*Star Wars: Knights of the Old Republic #1*](https://www.farawaypress.com/comics/swknights/swkotor01.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20191213233442/https://www.farawaypress.com/comics/swknights/swkotor01.html))
 [^Lightsabre-4]: [The Lightsabre Interview: John Jackson Miller](http://www.lightsabre.co.uk) (Interview) on [www.lightsabre.co.uk](http://www.lightsabre.co.uk) ([[June 4]], [[2006]]) ([backup link](https://web.archive.org/web/20070709203507/http://www.lightsabre.co.uk))
 [^Stradley-DH-Saddle-5]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [Dark Horse is Back in the Saddle](http://boards.darkhorse.com/viewtopic.php?p=127639#p127639) by Randy Stradley on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[May 16]], [[2006]]) (content obsolete and backup link not available)
-[^Countdown-7-6]: [KOTOR Countdown #7: Just-Asked Questions, Part Two](https://www.farawaypress.com/blog/2010/02/14/kotor-countdown-7-just-asked-questions) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200829090903/https://www.farawaypress.com/blog/2010/02/14/kotor-countdown-7-just-asked-questions))
+[^Countdown-7-6]: [KOTOR Countdown #7: Just-Asked Questions, Part Two](https://www.farawaypress.com/blog/2010/02/14/kotor-countdown-7-just-asked-questions) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200829090903/https://www.farawaypress.com/blog/2010/02/14/kotor-countdown-7-just-asked-questions))
 [^Page-9-Original-7]: [KOTOR #1, pg 9 original](https://brianching.blogspot.com/2006/05/kotor-1-pg-9-original.html) — [The Art of Brian Ching](https://brianching.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([backup link](https://web.archive.org/web/20171103172036/https://brianching.blogspot.com/2006/05/kotor-1-pg-9-original.html))
 
 ## External links
 
 - [Star Wars: Knights of the Old Republic #1](https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200218120523/https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1))
 - [Star Wars: Knights of the Old Republic (2006) #1](https://www.marvel.com/comics/issue/54320/star_wars_knights_of_the_old_republic_2006_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220529051850/https://www.marvel.com/comics/issue/54320/star_wars_knights_of_the_old_republic_2006_1))
-- [*Star Wars: Knights of the Old Republic #1*](https://www.farawaypress.com/comics/swknights/swkotor01.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20191213233442/https://www.farawaypress.com/comics/swknights/swkotor01.html))
+- [*Star Wars: Knights of the Old Republic #1*](https://www.farawaypress.com/comics/swknights/swkotor01.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20191213233442/https://www.farawaypress.com/comics/swknights/swkotor01.html))
 
 In other languages
 

@@ -3,8 +3,8 @@ title: "Pursuit of Peace"
 aliases:
   - "Star Wars: The Clone Wars: Pursuit of Peace"
 source: "https://starwars.fandom.com/wiki/Pursuit_of_Peace"
-revision: 15765070
-archived: 2026-12-02
+revision: 15904823
+archived: 2026-12-21
 categories:
   - "[[Category - 2010 releases]]"
   - "[[Category - Canon media]]"
@@ -212,7 +212,7 @@ Canon miscellanea
 
 Legends miscellanea
 
-| - [[Alcohol - Legends\|Alcohol]]   - [[Wine - Legends\|Wine]]     - [[Unidentified red colored wine - Legends\|Unidentified red colored wine]] - [[Aquarium - Legends\|Aquarium]] - [[Aurebesh - Legends\|Aurebesh]] - [[Coruscant Nights - Legends\|Coruscant Nights]] (Posters only) - [[Galactic Credit Standard - Legends\|Credit]] (Mentioned only) - [[Death - Legends\|Death]] (Mentioned only) - [[Dejarik - Legends\|Dejarik]] - [[Eye patch - Legends\|Eye patch]] - [[Goggles - Legends\|Goggles]] - [[Kashyk (beverage) - Legends\|Kashyk]] (Advertisement only) - [[Medcenter - Legends\|Medcenter]] (Mentioned only) - [[Music - Legends\|Music]] - [[Politics - Legends\|Politics]] - [[Painting - Legends\|Poster]]   - *[[Concert Every Night - Legends\|Concert Every Night]]*   - *[[Concert Solo - Legends\|Concert Solo]]*   - [[Dasha Sigweed (poster) - Legends\|*Dasha Sigweed* (poster)]]   - [[Jumpsuit pin-up - Legends\|Jumpsuit pin-up]]   - *[[Kashyk Welcomes You - Legends\|Kashyk Welcomes You]]*   - *[[Max Reebo – Coruscant Nights - Legends\|Max Reebo – Coruscant Nights]]*   - [[Rodian pin-up - Legends\|Rodian pin-up]]   - *[[Ryloth (billboard advertisement) - Legends\|Ryloth]]* (First appearance)   - [[Spaceworld (poster) - Legends\|*Spaceworld* (poster)]]   - [[Star Tours (advertisement) - Legends\|*Star Tours* (advertisement)]]   - *[[Sulcasky! An Exhibition - Legends\|Sulcasky! An Exhibition]]* - [[Rodese - Legends\|Rodese]] - [[Spaceworld - Legends\|Spaceworld]] (Poster only) - [[Speaker's staff - Legends\|Speaker's staff]] - [[Star Tours - Legends\|Star Tours]] (Mentioned in advertisement only) - [[Sulcasky! - Legends\|Sulcasky!]] (Poster only) |
+| - [[Alcohol - Legends\|Alcohol]]   - [[Wine - Legends\|Wine]]     - [[Unidentified red colored wine - Legends\|Unidentified red colored wine]] - [[Aquarium - Legends\|Aquarium]] - [[Aurebesh - Legends\|Aurebesh]] - [[Clothing - Legends\|Clothing]]   - [[Eye patch - Legends\|Eye patch]]   - [[Goggles - Legends\|Goggles]]   - [[Hat - Legends\|Hat]]     - [[Kuati turban]] - [[Coruscant Nights - Legends\|Coruscant Nights]] (Posters only) - [[Galactic Credit Standard - Legends\|Credit]] (Mentioned only) - [[Death - Legends\|Death]] (Mentioned only) - [[Dejarik - Legends\|Dejarik]] - [[Kashyk (beverage) - Legends\|Kashyk]] (Advertisement only) - [[Medcenter - Legends\|Medcenter]] (Mentioned only) - [[Music - Legends\|Music]] - [[Politics - Legends\|Politics]] - [[Painting - Legends\|Poster]]   - *[[Concert Every Night - Legends\|Concert Every Night]]*   - *[[Concert Solo - Legends\|Concert Solo]]*   - [[Dasha Sigweed (poster) - Legends\|*Dasha Sigweed* (poster)]]   - [[Jumpsuit pin-up - Legends\|Jumpsuit pin-up]]   - *[[Kashyk Welcomes You - Legends\|Kashyk Welcomes You]]*   - *[[Max Reebo – Coruscant Nights - Legends\|Max Reebo – Coruscant Nights]]*   - [[Rodian pin-up - Legends\|Rodian pin-up]]   - *[[Ryloth (billboard advertisement) - Legends\|Ryloth]]* (First appearance)   - [[Spaceworld (poster) - Legends\|*Spaceworld* (poster)]]   - [[Star Tours (advertisement) - Legends\|*Star Tours* (advertisement)]]   - *[[Sulcasky! An Exhibition - Legends\|Sulcasky! An Exhibition]]* - [[Rodese - Legends\|Rodese]] - [[Spaceworld - Legends\|Spaceworld]] (Poster only) - [[Speaker's staff - Legends\|Speaker's staff]] - [[Star Tours - Legends\|Star Tours]] (Mentioned in advertisement only) - [[Sulcasky! - Legends\|Sulcasky!]] (Poster only) |
 | --- |
 
 ## Sources

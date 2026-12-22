@@ -1,8 +1,8 @@
 ---
 title: "Diplopod"
 source: "https://starwars.fandom.com/wiki/Diplopod"
-revision: 15034681
-archived: 2026-12-02
+revision: 15887232
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures]]"
@@ -28,7 +28,7 @@ tags:
 > | **Sociocultural characteristics** | |
 > | Diet | Rotten meat[^secret-1] |
 
-A **dipolopod** was an [[Insect|insect]]-like creature that could be used as a beast of burden. Dipolopods had hard [[Color|green]] plates, [[Eye|eyeless]] heads, clawed legs and wicked-looking stingers. They could be ridden with the use of a [[Saddle|saddle]], but often needed prodding using an [[Electro-shock prod|electro-prod]]. They enjoyed eating rotten meat. The [[Arkanis Academy]] kept a number of these creatures.[^secret-1]
+A **diplopod** was an [[Insect|insect]]-like creature that could be used as a beast of burden. Diplopods had hard [[Color|green]] plates, [[Eye|eyeless]] heads, clawed legs and wicked-looking stingers. They could be ridden with the use of a [[Saddle|saddle]], but often needed prodding using an [[Electro-shock prod|electro-prod]]. They enjoyed eating rotten meat. The [[Arkanis Academy]] kept a number of these creatures.[^secret-1]
 
 ## Behind the scenes
 

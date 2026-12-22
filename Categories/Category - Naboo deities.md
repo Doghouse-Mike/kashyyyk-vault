@@ -1,11 +1,18 @@
 ---
 title: "Category:Naboo deities"
+aliases:
+  - "Category:Naboo deities"
+source: "https://starwars.fandom.com/wiki/Category:Naboo_deities"
+revision: 12950665
+archived: 2026-12-22
+categories:
+  - "[[Category - Deities]]"
+  - "[[Category - Naboo culture]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Naboo deities
+Deities of the [[Naboo (people)|Naboo]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

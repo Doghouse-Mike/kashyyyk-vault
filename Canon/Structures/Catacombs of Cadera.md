@@ -4,8 +4,8 @@ aliases:
   - "Cadera Monastery"
   - "Jedha catacombs"
 source: "https://starwars.fandom.com/wiki/Catacombs_of_Cadera"
-revision: 15705204
-archived: 2026-12-02
+revision: 15895200
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedha locations]]"

@@ -1,11 +1,18 @@
 ---
 title: "Category:Tulpaa locations"
+aliases:
+  - "Category:Tulpaa locations"
+source: "https://starwars.fandom.com/wiki/Category:Tulpaa_locations"
+revision: 15136006
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Rakatan Archipelago locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tulpaa locations
+This category is for locations on [[Tulpaa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

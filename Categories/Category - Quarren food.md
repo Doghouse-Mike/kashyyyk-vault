@@ -1,11 +1,17 @@
 ---
 title: "Category:Quarren food"
+aliases:
+  - "Category:Quarren food"
+source: "https://starwars.fandom.com/wiki/Category:Quarren_food"
+revision: 4602393
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by culture]]"
+  - "[[Category - Quarren culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Quarren food
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

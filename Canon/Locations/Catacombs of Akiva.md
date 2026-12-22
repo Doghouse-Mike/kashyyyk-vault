@@ -1,8 +1,8 @@
 ---
 title: "Catacombs of Akiva"
 source: "https://starwars.fandom.com/wiki/Catacombs_of_Akiva"
-revision: 15810391
-archived: 2026-12-02
+revision: 15895199
+archived: 2026-12-21
 categories:
   - "[[Category - Akiva locations]]"
   - "[[Category - Canon articles]]"

@@ -1,16 +1,26 @@
 ---
 title: "Category:Pakuuni sector locations"
+aliases:
+  - "Category:Pakuuni sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Pakuuni_sector_locations"
+revision: 14907616
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pakuuni sector locations
+Locations in the [[Pakuuni sector - Legends|Pakuuni sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (46)
+## Pages in this category (48)
 
+- [[Category - Crseih system locations|Category:Crseih system locations]]
+- [[Category - Munto Codru locations|Category:Munto Codru locations]]
 - [[Codru system]]
 - [[Crseih Station]]
 - [[Crseih system]]

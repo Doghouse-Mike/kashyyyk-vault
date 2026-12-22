@@ -1,11 +1,18 @@
 ---
 title: "Category:Star Wars: Armada expansion packs"
+aliases:
+  - "Category:Star Wars: Armada expansion packs"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Armada_expansion_packs"
+revision: 14260395
+archived: 2026-12-22
+categories:
+  - "[[Category - Atomic Mass Games products]]"
+  - "[[Category - Fantasy Flight Games products]]"
+  - "[[Category - Miniatures game expansion packs]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Armada expansion packs
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

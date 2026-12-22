@@ -1,11 +1,15 @@
 ---
 title: "Category:Boards"
+aliases:
+  - "Category:Boards"
+source: "https://starwars.fandom.com/wiki/Category:Boards"
+revision: 8985943
+archived: 2026-12-21
+categories:
+  - "[[Category - Economic institutions]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Boards
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

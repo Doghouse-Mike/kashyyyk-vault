@@ -1,19 +1,45 @@
 ---
 title: "Category:Locations of the Sith"
+aliases:
+  - "Category:Locations of the Sith"
+  - "Locations of the Sith"
+source: "https://starwars.fandom.com/wiki/Category:Locations_of_the_Sith"
+revision: 14753450
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by affiliation]]"
+  - "[[Category - Locations of Force-based groups]]"
+  - "[[Category - Sith culture]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations affiliated with the [[Sith]].
 
-# Locations of the Sith
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_los_Sith)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%98%E1%83%97%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sith_konumlar%C4%B1)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9B%D0%BE%D0%BA%D0%B0%D1%86%D1%96%D1%97_%D1%81%D0%B8%D1%82%D1%96%D0%B2)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (68)
+## Pages in this category (78)
 
 - [[Ambria Sith obelisk]]
 - [[Arcane Library]]
 - [[Castle Serenno]]
+- [[Category - Darth Krayt's Galactic Empire locations|Category:Darth Krayt's Galactic Empire locations]]
+- [[Category - Emperor's throne rooms|Category:Emperor's throne rooms]]
+- [[Category - Inquisitorius Headquarters locations|Category:Inquisitorius Headquarters locations]]
+- [[Category - Sith academies|Category:Sith academies]]
+- [[Category - Sith astronomical objects|Category:Sith astronomical objects]]
+- [[Category - Sith Empire locations|Category:Sith Empire locations]]
+- [[Category - Sith fortresses|Category:Sith fortresses]]
+- [[Category - Sith space stations|Category:Sith space stations]]
+- [[Category - Sith temples|Category:Sith temples]]
+- [[Category - Sith tombs|Category:Sith tombs]]
 - [[Circle]]
 - [[Coruscant Believers base]]
 - [[Corvax Fen]]

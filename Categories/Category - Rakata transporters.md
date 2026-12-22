@@ -1,11 +1,17 @@
 ---
 title: "Category:Rakata transporters"
+aliases:
+  - "Category:Rakata transporters"
+source: "https://starwars.fandom.com/wiki/Category:Rakata_transporters"
+revision: 5363401
+archived: 2026-12-22
+categories:
+  - "[[Category - Infinite Empire technology]]"
+  - "[[Category - Transportation technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rakata transporters
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Star Wars: Saga Legends"
 aliases:
   - "Star Wars: Saga Legends"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Saga_Legends"
-revision: 15589253
-archived: 2026-12-03
+revision: 15906062
+archived: 2026-12-21
 categories:
   - "[[Category - Hasbro toy lines]]"
   - "[[Category - Legends media]]"
@@ -39,12 +39,12 @@ Note that most of the toys included an assortment number that included SL before
 
 Characters
 
-| - [[Boba Fett - Legends\|Boba Fett]] - [[Cody - Legends\|Commander Cody]] - [[Deviss - Legends\|Captain Deviss]] - [[Jango Fett - Legends\|Jango Fett]] - [[Sarrissa Jeng - Legends\|Sarrissa Jeng]] - [[Sephjet Josall - Legends\|Sephjet Josall]] - [[Selig Kenjenn]] - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] - [[Darth Maul - Legends\|Darth Maul]] - [[Palpatine - Legends\|Palpatine]] - [[Ponds - Legends\|Commander Ponds]] - [[Khaat Qiyn - Legends\|Khaat Qiyn]] - [[R4-P17 - Legends\|R4-P17]] - [[Que-Mars Redath-Gom - Legends\|Que-Mars Redath-Gom]] - [[Rex - Legends\|Captain Rex]] - [[Roan Shryne]] - [[Anakin Skywalker - Legends\|Anakin Skywalker]] - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Mace Windu - Legends\|Mace Windu]] - [[Yoda - Legends\|Yoda]] |
+| - [[Boba Fett - Legends\|Boba Fett]] - [[Cody - Legends\|Commander Cody]] - [[Deviss - Legends\|Captain Deviss]] - [[Jango Fett - Legends\|Jango Fett]] - [[Sarrissa Jeng - Legends\|Sarrissa Jeng]] - [[Sephjet Josall - Legends\|Sephjet Josall]] - [[Selig Kenjenn]] - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] - [[Darth Maul - Legends\|Darth Maul]] - [[Palpatine - Legends\|Palpatine]] - [[Ponds - Legends\|Commander Ponds]] - [[Khaat Qiyn - Legends\|Khaat Qiyn]] - [[R4-P17 - Legends\|R4-P17]] - [[Que-Mars Redath-Gom - Legends\|Que-Mars Redath-Gom]] - [[Rex - Legends\|Captain Rex]] - [[Roan Shryne - Legends\|Roan Shryne]] - [[Anakin Skywalker - Legends\|Anakin Skywalker]] - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Mace Windu - Legends\|Mace Windu]] - [[Yoda - Legends\|Yoda]] |
 | --- |
 
 Droid models
 
-| - [[R4 astromech droid - Legends\|R4-series agromech droid]] - [[B2-series super battle droid - Legends\|B2 super battle droid]] - [[DD-13 medical assistant droid - Legends\|DD-13 medical assistant droid]] |
+| - [[R4-series astromech droid - Legends\|R4-series agromech droid]] - [[B2-series super battle droid - Legends\|B2 super battle droid]] - [[DD-13 medical assistant droid - Legends\|DD-13 medical assistant droid]] |
 | --- |
 
 Events

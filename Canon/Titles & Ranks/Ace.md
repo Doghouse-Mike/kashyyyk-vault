@@ -1,8 +1,8 @@
 ---
 title: "Ace"
 source: "https://starwars.fandom.com/wiki/Ace"
-revision: 15868504
-archived: 2026-12-02
+revision: 15896376
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Stubs]]"
@@ -107,6 +107,8 @@ Darth Vader was an ace pilot in service to the Galactic Empire, but his high sta
 Meanwhile, Darth Vader continued his service as an exceptional pilot and powerful warrior, but he also made himself known as a leader who had demanding expectations for those who served under him.[^Siege-of-Lothal-15] In fact, he often used execution to punish under-performance or failure, with some Imperials even believing that Vader was open to executing those who simply annoyed him. As such, the most elite of the Imperial Starfighter Corps were actually kept out of his immediate vicinity, lest they be lost trying to protect Vader or be executed by him. Leading Imperial aces, such as Fel, were kept out of Vader's reach for as long as military higher-ups could manage. Wedge Antilles would later ponder if numerous leading pilots were lost to Vader's wrath before the military made the decision to keep the best of their best away from him. Antilles also reasoned that numerous elite squadrons must have been lost when the [[DS-1 Orbital Battle Station]] was destroyed at the [[Battle of Yavin]], thereby making any remaining elite pilots even more valuable, necessitating a careful selection when it came to what missions they were allowed to go on during the Galactic Civil War.[^Star-Pilots-1]
 
 Losing an elite pilot or ace to Vader's wrath would have also been a crippling blow to Imperial propaganda, even more than if they were downed in combat. While pilots killed in action could be made into posthumous heroes, any pilot killed by Vader would need to either be publicly branded as a traitor or claimed to have been incompetent, either of which would a blow to the pre-existing propaganda about their skill as a leading ace. Any effort to cover up the pilot's execution, likewise, would have encountered friction once rumors of the pilot's real fate began to surface and surviving pilots shared the news of their contemporary's fate. Ultimately, Antilles was forced to conclude that the Imperial Military must have been stuck with an ongoing balancing act where it needed to balance the benefits of having publicly known aces against the chances of them being captured, killed in action, or executed. Otherwise, "heroes" in Imperial circles included [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]], who was held up as the pinnacle of Imperial society,[^Star-Pilots-1] and Vader himself, who became a hero to the Imperial rank-and-file as he fought alongside them on the frontline,[^FactFile-119-23] although he could just as easily inspire fear should they fail him.[^Star-Pilots-1]
+
+Leading Imperial aces, such as Fel, were also kept out of the reach of [[Imperial Security Bureau]] [[Loyalty officer|loyalty officers]] and spiteful [[Bureaucrat|bureaucrats]], who might have tried to interfere with the pilots or have them executed for one reason or another. While the military shielded these aces from the ISB and bureaucracy, that protection left other Imperial pilots free to feel the wrath of their superiors, including in highly critical post-mission debriefings. As later recalled by pilot [[Arhul Hextrophon]] in the context of the war against the rebellion, these debriefings were always filled with punishments and failed to consider either pilot experience or skill, something made all the stranger by the likes of Fel being protected from such punishment entirely due to status and skill.[^Star-Pilots-1]
 
 #### Galactic Civil War
 

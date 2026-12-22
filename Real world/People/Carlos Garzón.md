@@ -3,13 +3,12 @@ title: "Carlos Garzón"
 aliases:
   - "Carlos Garzon"
 source: "https://starwars.fandom.com/wiki/Carlos_Garzón"
-revision: 15498436
-archived: 2026-12-02
+revision: 15903438
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
   - "[[Category - Comic book pencillers]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
 kind: "People"
 tags:
   - fandom/starwars

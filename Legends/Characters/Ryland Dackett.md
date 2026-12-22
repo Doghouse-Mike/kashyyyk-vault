@@ -1,8 +1,8 @@
 ---
 title: "Ryland Dackett"
 source: "https://starwars.fandom.com/wiki/Ryland_Dackett"
-revision: 13618035
-archived: 2026-12-03
+revision: 15893709
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Humans]]"
@@ -34,4 +34,4 @@ He had an artificial arm and gapped teeth which often whistled when he talked. H
 
 ## Notes and references
 
-[^Q-A-1]: [*Knight Errant* Q&A](https://web.archive.org/web/20110307092259/https://blog.farawaypress.com/2011/03/knight-errant-novel-answers-part-i-and.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com)  ([original link](https://blog.farawaypress.com/2011/03/knight-errant-novel-answers-part-i-and.html) is obsolete)
+[^Q-A-1]: [*Knight Errant* Q&A](https://web.archive.org/web/20110307092259/https://blog.farawaypress.com/2011/03/knight-errant-novel-answers-part-i-and.html) on [blog.farawaypress.com](https://blog.farawaypress.com) ([original page](https://blog.farawaypress.com/2011/03/knight-errant-novel-answers-part-i-and.html) now obsolete)

@@ -1,11 +1,16 @@
 ---
 title: "Category:New Republic Thirty-First personnel"
+aliases:
+  - "Category:New Republic Thirty-First personnel"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_Thirty-First_personnel"
+revision: 10074541
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic Army personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# New Republic Thirty-First personnel
+This category is for members of the [[New Republic Thirty-First]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

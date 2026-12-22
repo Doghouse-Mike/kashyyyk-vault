@@ -1,15 +1,28 @@
 ---
 title: "Category:Mammals"
+aliases:
+  - "Category:Mammals"
+source: "https://starwars.fandom.com/wiki/Category:Mammals"
+revision: 13807029
+archived: 2026-12-22
+categories:
+  - "[[Category - Vertebrates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Mammal|Mammals]] and varieties of mammals. As with all creature categories, it includes only **species**, not individual creatures.
 
-# Mammals
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:S%C3%A4ugetiere)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Mam%C3%ADferos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Mammif%C3%A8res)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AB%E1%83%A3%E1%83%AB%E1%83%A3%E1%83%9B%E1%83%AC%E1%83%9D%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Memeliler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (259)
+## Pages in this category (272)
 
 - [[Anooba]]
 - [[Ash-rabbit]]
@@ -27,6 +40,19 @@ tags:
 - [[Brackaset]]
 - [[Bulfus]]
 - [[Cag]]
+- [[Category - Bats|Category:Bats]]
+- [[Category - Bears|Category:Bears]]
+- [[Category - Canines|Category:Canines]]
+- [[Category - Cetaceans|Category:Cetaceans]]
+- [[Category - Felines|Category:Felines]]
+- [[Category - Gundark subspecies|Category:Gundark subspecies]]
+- [[Category - Hares|Category:Hares]]
+- [[Category - Nerf subspecies|Category:Nerf subspecies]]
+- [[Category - Pigs|Category:Pigs]]
+- [[Category - Primates|Category:Primates]]
+- [[Category - Rodents|Category:Rodents]]
+- [[Category - Ruminants|Category:Ruminants]]
+- [[Category - Ungulates|Category:Ungulates]]
 - [[Cattle - Legends|Cattle/Legends]]
 - [[Chadra-Fan precursor species]]
 - [[Chickatili]]

@@ -1,8 +1,8 @@
 ---
 title: "Des Webb"
 source: "https://starwars.fandom.com/wiki/Des_Webb"
-revision: 15587409
-archived: 2026-12-02
+revision: 15897615
+archived: 2026-12-21
 categories:
   - "[[Category - Deceased actors]]"
   - "[[Category - Star Wars - Episode V The Empire Strikes Back actors]]"
@@ -38,6 +38,7 @@ For the [[1997]] re-release of *Empire Strikes Back*, special effects had advanc
 
 ## Sources
 
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - *[[The Jedi Master's Quizbook]]*
 - *[[The Star Wars Archives - Episodes I–VI, 1977–2005|The Star Wars Archives: Episodes I–VI, 1977–2005]]*
 

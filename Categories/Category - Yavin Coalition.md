@@ -1,11 +1,17 @@
 ---
 title: "Category:Yavin Coalition"
+aliases:
+  - "Category:Yavin Coalition"
+source: "https://starwars.fandom.com/wiki/Category:Yavin_Coalition"
+revision: 9537115
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yavin Coalition
+This category is for members of the [[Yavin Coalition]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

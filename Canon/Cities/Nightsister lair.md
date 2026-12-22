@@ -1,8 +1,8 @@
 ---
 title: "Nightsister lair"
 source: "https://starwars.fandom.com/wiki/Nightsister_lair"
-revision: 15714799
-archived: 2026-12-02
+revision: 15905342
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cities]]"
@@ -22,7 +22,7 @@ tags:
 **Other version:** [[Nightsister fortress|Legends]]
 
 > [!infobox|city] Nightsister lair
-> ![NightsisterFortress-Nightsisters|250](https://static.wikia.nocookie.net/starwars/images/2/29/NightsisterFortress-Nightsisters.png/revision/latest/scale-to-width-down/800)
+> ![NightsisterLair-LotF|250](https://static.wikia.nocookie.net/starwars/images/6/6e/NightsisterLair-LotF.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

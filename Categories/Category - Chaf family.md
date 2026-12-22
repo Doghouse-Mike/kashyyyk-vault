@@ -1,11 +1,16 @@
 ---
 title: "Category:Chaf family"
+aliases:
+  - "Category:Chaf family"
+source: "https://starwars.fandom.com/wiki/Category:Chaf_family"
+revision: 15048866
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by Chiss family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chaf family
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

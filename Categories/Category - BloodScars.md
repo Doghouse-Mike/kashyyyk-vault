@@ -1,11 +1,22 @@
 ---
 title: "Category:BloodScars"
+aliases:
+  - "Category:BloodScars"
+source: "https://starwars.fandom.com/wiki/Category:BloodScars"
+revision: 12275647
+archived: 2026-12-21
+categories:
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Pirates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Pirate - Legends|Pirates]] affiliated with the [[BloodScar]] gang.
 
-# BloodScars
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category%3DBloodScars)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:KanYaralar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

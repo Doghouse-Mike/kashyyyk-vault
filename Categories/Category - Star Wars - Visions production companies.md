@@ -1,11 +1,14 @@
 ---
 title: "Category:Star Wars: Visions production companies"
+aliases:
+  - "Category:Star Wars: Visions production companies"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Visions_production_companies"
+revision: 15410484
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Visions production companies
+Companies that contributed to *[[Star Wars - Visions|Star Wars: Visions]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

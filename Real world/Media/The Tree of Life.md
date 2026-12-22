@@ -3,8 +3,8 @@ title: "The Tree of Life"
 aliases:
   - "Untitled Kashyyyk short story"
 source: "https://starwars.fandom.com/wiki/The_Tree_of_Life"
-revision: 15870992
-archived: 2026-12-03
+revision: 15886482
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -94,7 +94,7 @@ Weapons and technology
 
 Miscellanea
 
-| - Beacon of Caalbeth (First appearance) - [[Cane]] - [[Clothing]]   - [[Bandolier]]   - [[Robe]]     - [[Life Day robes\|Life day robes]] - [[Crown]] (Mentioned only)   - Crown of Rwookrrorro (First mentioned) - [[Dejarik]] - [[Drum]]   - [[Tree-drum]] (First appearance) - [[Eye]] - [[The Force]] (Mentioned only) - [[Forest]] - [[Hair\|Fur]] - [[Hangar]] - [[Hull]] - [[Galaxy]]   - [[The galaxy]] - [[Glass]] - [[Heart]] (Mentioned only) - [[Language]]   - [[Galactic Basic Standard]]   - [[Shyriiwook]] - [[Life Day Orb]] - [[Mouth]] - [[Music]] - [[Parent]] - [[Planet]] - [[Plant]]   - [[Flower]] (Engraving only)     - Boocon flower (First appearance) (Engraving only)   - [[Grass]]     - Rkkk-grass (First appearance)   - Kokll leaf (First appearance)   - [[Moss]]   - [[Tree]]     - [[Tree of Life]] (Mentioned only)     - [[Wroshyr tree]]   - [[Vine]]     - [[Sllltp vine]] (First appearance) - [[Rrwii bead]] (First appearance) - [[Slavery]] (Indirect mention only) - [[Spaceport]] - [[Staff]] - [[Star]] - [[Temperature]] - [[Time]]   - [[Second]]   - [[Standard day]]   - [[Standard year]] - [[Wood]]   - Shi-shok wood (First appearance)   - [[Wroshyr wood]] - [[Youngling]] |
+| - Beacon of Caalbeth (First appearance) - [[Cane]] - [[Clothing]]   - [[Bandolier]]   - [[Robe]]     - [[Life Day robes\|Life day robes]] - [[Crown]] (Mentioned only)   - Crown of Rwookrrorro (First mentioned) - [[Dejarik]] - [[Drum]]   - [[Tree-drum]] (First appearance) - [[Eye]] - [[The Force]] (Mentioned only) - [[Forest]] - [[Hair\|Fur]] - [[Hangar]] - [[Hull]] - [[Galaxy]]   - [[The galaxy]] - [[Glass]] - [[Heart]] (Mentioned only) - [[Language]]   - [[Galactic Basic Standard]]     - "[[Thank the Force]]"   - [[Shyriiwook]] - [[Life Day Orb]] - [[Mouth]] - [[Music]] - [[Parent]] - [[Planet]] - [[Plant]]   - [[Flower]] (Engraving only)     - Boocon flower (First appearance) (Engraving only)   - [[Grass]]     - Rkkk-grass (First appearance)   - Kokll leaf (First appearance)   - [[Moss]]   - [[Tree]]     - [[Tree of Life]] (Mentioned only)     - [[Wroshyr tree]]   - [[Vine]]     - [[Sllltp vine]] (First appearance) - [[Rrwii bead]] (First appearance) - [[Slavery]] (Indirect mention only) - [[Spaceport]] - [[Staff]] - [[Star]] - [[Temperature]] - [[Time]]   - [[Second]]   - [[Standard day]]   - [[Standard year]] - [[Wood]]   - Shi-shok wood (First appearance)   - [[Wroshyr wood]] - [[Youngling]] |
 | --- |
 
 ## Notes and references

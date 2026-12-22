@@ -1,15 +1,27 @@
 ---
 title: "Category:Terrestrial astronomical objects"
+aliases:
+  - "Category:Terrestrial astronomical objects"
+source: "https://starwars.fandom.com/wiki/Category:Terrestrial_astronomical_objects"
+revision: 15561217
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects by surface feature]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for terrestrial astronomical objects.
 
-# Terrestrial astronomical objects
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Cuerpos_astron%C3%B3micos_terrestres)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%98%E1%83%AC%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%98%E1%83%9E%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9D%E1%83%91%E1%83%98%E1%83%94%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Karasal_astronomik_cisimler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (531)
+## Pages in this category (544)
 
 - [[Adalog]]
 - [[Adarlon]]
@@ -88,6 +100,20 @@ tags:
 - [[Caskadag homeworld]]
 - [[Cassidode VI]]
 - [[Catalor]]
+- [[Category - Arboreal astronomical objects|Category:Arboreal astronomical objects]]
+- [[Category - Crystalline astronomical objects|Category:Crystalline astronomical objects]]
+- [[Category - Desert astronomical objects|Category:Desert astronomical objects]]
+- [[Category - Ecumenopolises|Category:Ecumenopolises]]
+- [[Category - Ice astronomical objects|Category:Ice astronomical objects]]
+- [[Category - Junk astronomical objects|Category:Junk astronomical objects]]
+- [[Category - Oceanic astronomical objects|Category:Oceanic astronomical objects]]
+- [[Category - Rocky astronomical objects|Category:Rocky astronomical objects]]
+- [[Category - Savanna astronomical objects|Category:Savanna astronomical objects]]
+- [[Category - Swamp astronomical objects|Category:Swamp astronomical objects]]
+- [[Category - Terrestrial moons|Category:Terrestrial moons]]
+- [[Category - Terrestrial planetoids|Category:Terrestrial planetoids]]
+- [[Category - Terrestrial planets|Category:Terrestrial planets]]
+- [[Category - Volcanic astronomical objects|Category:Volcanic astronomical objects]]
 - [[Caviness IV]]
 - [[Cedonne]]
 - [[Celes IV]]
@@ -425,7 +451,6 @@ tags:
 - [[Suba Tren]]
 - [[Sulorine - Legends|Sulorine/Legends]]
 - [[Svaaha]]
-- [[Svivren]]
 - [[Syned One]]
 - [[Syngia]]
 - [[Ta'klah]]
@@ -475,6 +500,7 @@ tags:
 - [[Unidentified astronomical object (Cort)]]
 - [[Unidentified astronomical object (IG-88)]]
 - [[Unidentified astronomical object (Marda Ro)]]
+- [[Unidentified astronomical object (Ngani Zho)]]
 - [[Unidentified astronomical object (Reo system)]]
 - [[Unidentified astronomical object (Sabé)]]
 - [[Unidentified astronomical object (Shogun)]]
@@ -491,7 +517,6 @@ tags:
 - [[Unidentified world (Darth Vader battle)]]
 - [[Unidentified world (Kylo Ren)]]
 - [[Unidentified world (Latts Razzi)]]
-- [[Unidentified world (Ngani Zho)]]
 - [[Unidentified world (Stranger)]]
 - [[Unox]]
 - [[Upper Brightday]]

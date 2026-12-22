@@ -5,8 +5,8 @@ aliases:
   - "D'aelgoth Sector"
   - "D'aelgoth sector"
 source: "https://starwars.fandom.com/wiki/D'Aelgoth_sector/Legends"
-revision: 15825003
-archived: 2026-12-02
+revision: 15896363
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square K-17]]"
@@ -52,6 +52,8 @@ tags:
 
 The **D'Aelgoth sector** was a [[Sector - Legends|sector]] located within the [[Mid Rim - Legends|Mid Rim]]. [[Xaverri]] and [[Han Solo - Legends|Han Solo]] once conned most of the life savings from the Assistant Secretary to the sector's [[Moff - Legends|Moff]] and framed him for [[Treason - Legends|treason]].
 
+The sector contained the [[Feenix system - Legends|Feenix system]],[^EAOC-1] and [[Tanner Cadaman - Legends|Tanner Cadaman]] represented the [[Planet - Legends|planet]] [[Feenix - Legends|Feenix]] and its surrounding[^Insider-85-4] D'Aelgoth sector[^EAOC-1] in the [[Galactic Senate - Legends|Galactic Senate]]. Cadaman signed the [[Petition of 2000]], in protest of [[Palpatine - Legends|Palpatine's]] growing [[Politics - Legends|political]] power.[^Insider-85-4]
+
 ## Appearances
 
 - *[[The Hutt Gambit]]* (First mention before [[Retroactive continuity|retcon]])
@@ -76,10 +78,11 @@ The **D'Aelgoth sector** was a [[Sector - Legends|sector]] located within the [[
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Region-2]: [Essential Atlas Extra: Sectors of the Mid Rim](https://www.starwars.com/news/essential-atlas-extra-sectors-of-the-mid-rim) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170713024921/https://www.starwars.com/news/essential-atlas-extra-sectors-of-the-mid-rim)) places the sector in the [[Western Reaches - Legends|Western Reaches]] as defined by *[[The Essential Atlas]]*
 [^TEA-3]: *[[The Essential Atlas]]*
+[^Insider-85-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
 
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/D%27Aelgoth-Sektor)
 
 - Related categories:
-- D'Aelgoth sector locations
+- [[Category - D'Aelgoth sector locations|D'Aelgoth sector locations]]

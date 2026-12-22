@@ -1,8 +1,8 @@
 ---
 title: "Laman system"
 source: "https://starwars.fandom.com/wiki/Laman_system"
-revision: 15157103
-archived: 2026-12-02
+revision: 15900280
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square L-13]]"

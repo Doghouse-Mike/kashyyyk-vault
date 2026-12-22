@@ -1,8 +1,8 @@
 ---
 title: "Erskin Semaj's mother"
 source: "https://starwars.fandom.com/wiki/Erskin_Semaj's_mother"
-revision: 15137510
-archived: 2026-12-02
+revision: 15901344
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -26,11 +26,18 @@ tags:
 > | Gender | [[Gender\|Female]][^Harvest-1] |
 > | Pronouns | She/her[^Harvest-1] |
 > | **Family information** | |
-> | Family | Semaj family[^Harvest-1] |
+> | Family | [[Semaj family]][^Harvest-1] |
 > | Partner(s) | [[Erskin Semaj's father]][^Harvest-1] |
 > | Children | [[Erskin Semaj]][^Harvest-1] |
 
-An individual was the **mother** of [[Erskin Semaj]], who would go on to become an aide to [[Senator]] [[Mon Mothma]] during the era of the early Rebellion. In [[4 BBY]], Semaj recounted information of his family history, including his mother, to rebel leader [[Luthen Rael]] during a celebration on [[Chandrila]].[^Harvest-1]
+> "*Well, we weren't really welcome anywhere for a while. We bounced around until she passed away, and then Mon stepped in.*"
+>
+> ―Erskin Semaj
+>
+
+A [[Gender|female]] [[Ghorman (people)|Ghorman]] was the **mother** of [[Erskin Semaj]], a [[Human|human]] [[Reproduction|born]] on the [[Planet|planet]] [[Naboo]]. The woman had a relationship with a [[Marriage|married]] [[Chandrilan]] [[Erskin Semaj's father|man]], causing a scandal that made the [[Semaj family|family]] unwelcome on their [[Homeworld|homeworlds]]. After the woman's [[Death|death]], Erskin was taken into [[Senator]] [[Mon Mothma]]'s care and began working as her [[Aide|aide]].[^Harvest-1]
+
+In [[4 BBY]], during the [[Wedding of Stekan Sculdun and Leida Mothma|wedding]] of [[Stekan Sculdun]] and [[Leida Mothma]] at the [[Mothma Estate]] on [[Chandrila]],[^One-Year-Later-3] Erskin recounted his family history, including that of his [[Parent|mother]], to rebel [[Spymaster|spymaster]] [[Luthen Rael]].[^Harvest-1]
 
 ## Appearances
 
@@ -42,6 +49,7 @@ An individual was the **mother** of [[Erskin Semaj]], who would go on to become 
 
 [^Harvest-1]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Harvest]]"
 [^Date-2]: "[[One Year Later]]" dates the first arc of [[Andor Season 2|*Andor* 2]], including "[[Harvest]]" to [[4 BBY]]. As "Harvest" establishes that [[Erskin Semaj]]'s [[Parent|mother]] [[Death|died]] before its events, she must have passed away by that [[Standard year|year]].
+[^One-Year-Later-3]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[One Year Later]]"
 
 In other languages
 

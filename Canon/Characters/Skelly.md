@@ -1,8 +1,8 @@
 ---
 title: "Skelly"
 source: "https://starwars.fandom.com/wiki/Skelly"
-revision: 15718682
-archived: 2026-12-03
+revision: 15893746
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Corellians]]"
@@ -209,7 +209,7 @@ Skelly was first introduced in [[A New Dawn (novel)|*A New Dawn*]], a novel writ
 [^A-New-Dawn-1]: [[A New Dawn (novel)|*A New Dawn*]]
 [^birth-2]: [[A New Dawn (novel)|*A New Dawn*]] establishes that Skelly was [[Reproduction|born]] on [[Corellia]] forty [[Standard year|standard years]] before the events of *A New Dawn*, which takes place in [[11 BBY]] per the *[[Star Wars - Timelines|Star Wars: Timelines]]*. Therefore he must have been born around [[51 BBY]].
 [^Chronology-Note-3]: *[[Star Wars Rebels - The Visual Guide|Star Wars Rebels: The Visual Guide]]* states that [[Kanan Jarrus]] and [[Hera Syndulla]] met on [[Gorse]], as depicted in the novel [[A New Dawn (novel)|*A New Dawn*]], six [[Standard year|years]] prior to the events of *[[Star Wars Rebels]]*. *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* states that *Star Wars Rebels* begins in the [[Standard year|year]] [[5 BBY]], thereby dating the events of *A New Dawn* to [[11 BBY]].
-[^blog-4]: [*A New Dawn* production notes](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
+[^blog-4]: [*A New Dawn* production notes](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
 [^A-New-Dawn-Announcement-5]: [Disney Publishing Worldwide and Random House Announce Relaunch of Star Wars Adult Fiction Line](https://www.starwars.com/news/disney-publishing-worldwide-and-random-house-announce-relaunch-of-star-wars-adult-fiction-line) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191214034827/https://www.starwars.com/news/disney-publishing-worldwide-and-random-house-announce-relaunch-of-star-wars-adult-fiction-line))
 [^JJMTweet1-6]: [[John Jackson Miller]] ([@jjmfaraway](https://twitter.com/jjmfaraway)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jjmfaraway/status/512401392158666752) on [[September 17]], [[2014]]): "Combat engineers would've worked in support of the clones in some engagements; local militias would've had them." (screenshot) (In response to: Question from Wookieepedia (@WookOfficial)! Regarding Skelly, is it safe to assume the Republic also used non-clones in the war? The question is from a discussion over how Skelly can be a Clone Wars vet and not a clone. https://starwars.fandom.com/wiki/Forum:KB:Skelly)
 [^JJMTweet2-7]: [[John Jackson Miller]] ([@jjmfaraway](https://twitter.com/jjmfaraway)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jjmfaraway/status/512402126857723904) on [[September 17]], [[2014]]): "Skelly I imagined as a sapper or miner, in the historical sense. Dangerous, messy job. [http://en.wikipedia.org/wiki/Sapper](http://en.wikipedia.org/wiki/Sapper)" (screenshot) (In response to: Question from Wookieepedia (@WookOfficial)! Regarding Skelly, is it safe to assume the Republic also used non-clones in the war? The question is from a discussion over how Skelly can be a Clone Wars vet and not a clone. https://starwars.fandom.com/wiki/Forum:KB:Skelly)

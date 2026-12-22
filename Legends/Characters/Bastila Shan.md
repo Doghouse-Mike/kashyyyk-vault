@@ -6,8 +6,8 @@ aliases:
   - "Bastilla Shan"
   - "Sareth Dorn"
 source: "https://starwars.fandom.com/wiki/Bastila_Shan"
-revision: 15795081
-archived: 2026-12-02
+revision: 15897519
+archived: 2026-12-21
 categories:
   - "[[Category - Enslaved individuals]]"
   - "[[Category - Females]]"
@@ -371,7 +371,7 @@ Also, in the dark side ending, on the Command Deck, instead of facing Bastila, R
    "[[Shadows and Light]]" — [[Star Wars Tales 23|*Star Wars Tales* 23]] (Vision to [[Duron Qel-Droma]])
 - *[[Knights of the Old Republic - Opportunities|Knights of the Old Republic: Opportunities]]* (Mentioned only)
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
-- *[[Star Wars - Knights of the Old Republic – Remake|Star Wars: Knights of the Old Republic – Remake]]* (Voice only)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[The Old Republic - Revan|The Old Republic: Revan]]* (and [[The Old Republic - Revan (audiobook)|audiobook]])
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - *[[The Old Republic, Threat of Peace Act 1 - Treaty of Coruscant|The Old Republic, Threat of Peace Act 1: Treaty of Coruscant]]* (Mentioned only)

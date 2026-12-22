@@ -1,11 +1,16 @@
 ---
 title: "Category:Wheel games"
+aliases:
+  - "Category:Wheel games"
+source: "https://starwars.fandom.com/wiki/Category:Wheel_games"
+revision: 8441091
+archived: 2026-12-22
+categories:
+  - "[[Category - Games]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wheel games
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

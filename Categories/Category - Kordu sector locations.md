@@ -1,11 +1,18 @@
 ---
 title: "Category:Kordu sector locations"
+aliases:
+  - "Category:Kordu sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Kordu_sector_locations"
+revision: 15022207
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kordu sector locations
+Locations in the [[Kordu sector - Legends|Kordu sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

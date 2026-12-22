@@ -13,8 +13,8 @@ aliases:
   - "K’Kruhk"
   - "Master K'Kruhk"
 source: "https://starwars.fandom.com/wiki/K'Kruhk"
-revision: 15883051
-archived: 2026-12-02
+revision: 15893478
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Jedi Council members of the New Jedi Order]]"
@@ -62,7 +62,7 @@ tags:
 
 Despite countless brushes with death, K'Kruhk survived both the Clone Wars and the [[Great Jedi Purge - Legends|Great Jedi Purge]], living to see the demise of the [[Galactic Empire - Legends|Galactic Empire]] and the return of the Jedi, albeit while in hiding from the agents of [[Anakin Skywalker - Legends|Darth Vader]]. Only when [[Luke Skywalker - Legends|Luke Skywalker's]] New Jedi Order was well-established and the last elements of [[Palpatine - Legends|Palpatine's]] Empire destroyed did the Whiphid finally emerge from hiding.
 
-Some period between the events of the [[Galactic Civil War - Legends|Galactic Civil War]] and the [[Yuuzhan Vong War]], K'Kruhk joined the New Jedi Order and was still active even past the rise of [[Darth Krayt]], serving as a member of the [[Jedi High Council (New Jedi Order)|Jedi High Council]], and taking a leading role in the Jedi resistance to the ascendant [[Sith - Legends|Sith]]. K'Kruhk's efforts were integral in forging an alliance between the Jedi, the [[Galactic Alliance Remnant]], and the [[Fel Empire]]. With the death of [[T'ra Saa - Legends|T'ra Saa]] [[Attack on the Hidden Temple|at]] [[Taivas]], K'Kruhk became the oldest and most experienced of the surviving Jedi and participated in the alliance's final [[Battle of Coruscant (Second Imperial Civil War)|assault]] on the Sith-held [[Coruscant - Legends|Coruscant]].
+Some period between the events of the [[Galactic Civil War - Legends|Galactic Civil War]] and the [[Sith–Imperial War]], K'Kruhk joined the New Jedi Order and was still active even past the rise of [[Darth Krayt]], serving as a member of the [[Jedi High Council (New Jedi Order)|Jedi High Council]], and taking a leading role in the Jedi resistance to the ascendant [[Sith - Legends|Sith]]. K'Kruhk's efforts were integral in forging an alliance between the Jedi, the [[Galactic Alliance Remnant]], and the [[Fel Empire]]. With the death of [[T'ra Saa - Legends|T'ra Saa]] [[Attack on the Hidden Temple|at]] [[Taivas]], K'Kruhk became the oldest and most experienced of the surviving Jedi and participated in the alliance's final [[Battle of Coruscant (Second Imperial Civil War)|assault]] on the Sith-held [[Coruscant - Legends|Coruscant]].
 
 Following the deaths of Darth Krayt and [[Roan Fel]], K'Kruhk became one of the three [[Galactic Federation Triumvirate|Triumvirs]] of the restored [[Galactic Federation of Free Alliances|Galactic Alliance]]. During his tenure, K'Kruhk had to contend with both Empress Fel's ambitious [[G51 communications array]] project and the threat posed by an underground One Sith Order, whose members had infiltrated key government positions across the galaxy. K'Kruhk was also concerned by the emergence of the rogue Sith [[Darth Wredd]], who wanted to destroy the One Sith and reinstate the [[Rule of Two - Legends|Rule of Two]]. He was one of the first high-ranking Triumvirate officials to realize that Darth Wredd was pursuing his own independent agenda.
 
@@ -243,7 +243,7 @@ For a moment while out, K'Kruhk stumbled upon a propaganda recording of Darth Va
 
 They escaped the camp, looking for a safer place to stay and found out later that the militia slaughtered the refugees. After they were detected, K'Kruhk managed to stop the militia by destroying their main vessel and neutralizing their ground forces. In the aftermath, the Jedi master encountered Teron, with whom he had fought together on Saleucami. Teron told K'Kruhk that he and other officers haven't forgotten the good the Jedi did and promised him to give him supplies and everything he and the padawans need to start a new life on the planet. K'Kruhk accepted the offer, and some time later, he and Zao established a "[[Hidden Temple (Arkinnea)|Hidden Temple]]" on the planet.[^nec-6]
 
-While numerous other survivors of the initial purge were eventually hunted down, K'Kruhk survived the fall of the Empire and eventually joined the [[New Jedi Order]] created by [[Luke Skywalker - Legends|Luke Skywalker]], most likely sometime between the events of the [[Galactic Civil War - Legends|Galactic Civil War]] and the [[Yuuzhan Vong War]]. He would continue to be a part of Luke's Jedi Order for the next century.[^SWLG11-4]
+While numerous other survivors of the initial purge were eventually hunted down, K'Kruhk survived the fall of the Empire and eventually joined the [[New Jedi Order]] created by [[Luke Skywalker - Legends|Luke Skywalker]].[^SWLG11-4]
 
 ### New Jedi Order
 
@@ -381,7 +381,7 @@ K'Kruhk, powerful Jedi and fierce warrior
 
 Despite his gentle soul, K'Kruhk was a powerful warrior, his large Whiphid frame giving him an advantage against smaller opponents and his Jedi talents granting him a speed and agility few of his species could match. K'Kruhk's fighting prowess allowed him to hold his own against Asajj Ventress[^jmw-3] and General Grievous.[^cw-12] Despite being unable to actually defeat them, he was one of the few Jedi who managed to survive an encounter with them. He was also able to hold his own against [[Quinlan Vos - Legends|Quinlan Vos]].[^sfts-9]
 
-K'Kruhk was skilled at using the Force to heal wounds, not just his own, but also the injuries of others, as proven when he healed Chase Piru.[^swdtp4-17] He also attempted to use this ability to save Oppo Rancisis, but failed. In addition, K'Kruhk possessed an incredibly powerful Force Sense, as he was the only known Jedi besides Yoda who was able to sense the intention of the clone troopers during Order 66.[^swdtp1-15] Further evidence of his exceptional Force Sense was his ability to detect Quinlan Vos, who was skilled at hiding his presence even from other Force users.[^sfts-9]
+K'Kruhk was skilled at using the Force to heal wounds, not just his own, but also the injuries of others, as proven when he healed Chase Piru.[^swdtp4-17] He also attempted to use this ability to save Oppo Rancisis, but failed. In addition, K'Kruhk possessed an incredibly powerful Force Sense, as he was the only known Jedi besides Yoda who was able to sense the intention of the clone troopers during Order 66.[^swdtp1-15] Further evidence of his exceptional Force Sense was his ability to detect Quinlan Vos, who was skilled at [[Force stealth|hiding his presence]] even from other Force users.[^sfts-9]
 
 K'Kruhk's most remarkable talent was that of survival. Thanks to both the natural fortitude and inborn "healing trance" of his kind,[^trance-13] he was able to survive injuries that in any other Jedi might prove fatal. Left for dead on battlefields as diverse as Teyr,[^jmw-3] Hypori,[^cw-12] and Ossus,[^SWLG11-4] K'Kruhk was remarkable for his ability to live to see another day. Even a fall from the heights of Coruscant was unable to end the mighty Whiphid's life,[^sfts-9] nor could the complete destruction of the Ossus temple by the [[One Sith|new Sith Order]].[^SWLG11-4]
 
@@ -436,8 +436,10 @@ The hat's later appearances have apparently been a tribute to the fandom; it is 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Jawa's Corner]]" — [[Star Wars Insider 95|*Star Wars Insider* 95]]
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - *[[The Clone Wars Campaign Guide]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

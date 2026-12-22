@@ -1,11 +1,16 @@
 ---
 title: "Category:Savory pies"
+aliases:
+  - "Category:Savory pies"
+source: "https://starwars.fandom.com/wiki/Category:Savory_pies"
+revision: 9691076
+archived: 2026-12-22
+categories:
+  - "[[Category - Pies]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Savory pies
+This category is for savoury pies, generally containing meat.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Treffani sector locations"
+aliases:
+  - "Category:Treffani sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Treffani_sector_locations"
+revision: 15144980
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Treffani sector locations
+Locations in the [[Treffani sector - Legends|Treffani sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

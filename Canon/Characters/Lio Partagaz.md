@@ -5,8 +5,8 @@ aliases:
   - "Partagaz"
   - "Unidentified Imperial Security Bureau lieutenant"
 source: "https://starwars.fandom.com/wiki/Lio_Partagaz"
-revision: 15815965
-archived: 2026-12-02
+revision: 15890932
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscanti]]"
@@ -172,7 +172,7 @@ Later, Krennic interrogated Meero for having memos concerning Project Stardust s
 > ―Major Partagaz and Director Krennic
 >
 
-After Heert determined that Marki operated alone and brought the news to Partagaz and Krennic, Partagaz sat silently as Krennic ordered Heert to find Marki at all costs, threatening to place him in "the ever-lengthening ISB death march" should he fail. As Heert asked if they would be charging Marki for sedition or murder, Partagaz stated their cover story would be that she escaped the hospital with an infectious disease. After Krennic sent Heert off, he forewarned Partagaz that he couldn't protect him from the Emperor's wrath for the security leak. Partagaz protested that it had been a miracle that the ISB kept word of the weapon from getting out as long as they had, given the recurring delays to the project's completion, and scornfully told Krennic to save his excuses about the delays for the Emperor, though he did wish Krennic luck trying to stem further leaks of the Death Star on his end before the latter departed for [[Scarif]].[^WEK-26]
+After Heert determined that Marki operated alone and brought the news to Partagaz and Krennic, Partagaz sat silently as Krennic ordered Heert to find Marki at all costs, threatening to place him in "the ever-lengthening ISB death march" should he fail. As Heert asked if they would be charging Marki for sedition or murder, Partagaz stated their cover story would be that she escaped the hospital with an infectious disease. After Krennic sent Heert off, he forewarned Partagaz that he could not protect him from the Emperor's wrath for the security leak. Partagaz protested that it had been a miracle that the ISB kept word of the weapon from getting out as long as they had, given the recurring delays to the project's completion, and scornfully told Krennic to save his excuses about the delays for the Emperor, though he did wish Krennic luck trying to stem further leaks of the Death Star on his end before the latter departed for [[Scarif]].[^WEK-26]
 
 ![Partagaz oversees the raid|300](https://static.wikia.nocookie.net/starwars/images/d/d5/PartagazSituationRoom.png/revision/latest/scale-to-width-down/800)
 
@@ -324,6 +324,7 @@ Partagaz, who was portrayed by [[Anton Lesser]],[^Aldhani-3] was first pictured 
 
 In other languages
 
+- [Deutsch](https://www.jedipedia.net/wiki/Lio_Partagaz)
 - [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%9B%CE%AF%CE%BF_%CE%A0%CE%AC%CF%81%CF%84%CE%B1%CE%B3%CE%BA%CE%B1%CE%B6)
 - [español](https://starwars.fandom.com/es/wiki/Lio_Partagaz)
 - [français](https://starwars.fandom.com/fr/wiki/Lio_Partagaz)

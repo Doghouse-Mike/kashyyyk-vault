@@ -6,8 +6,8 @@ aliases:
   - "Oan Pakkerd"
   - "Warlord Zsinj"
 source: "https://starwars.fandom.com/wiki/Zsinj"
-revision: 15875847
-archived: 2026-12-03
+revision: 15894452
+archived: 2026-12-21
 categories:
   - "[[Category - Fondorians]]"
   - "[[Category - Grand Moffs of the Galactic Empire]]"
@@ -54,7 +54,7 @@ tags:
 > ―Leia Organa
 >
 
-**Zsinj** (pronounced /[zɪnd͡ʒ](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Gender - Legends|male]] [[Human - Legends|Human]] from [[Fondor - Legends|Fondor]]. Although he bore no first name per the traditions of his [[Zsinj's father|father]], a [[Fondorian]] [[Shipyard - Legends|shipyard]] [[Technician - Legends|mechanic]], Zsinj preferred to follow in the footsteps of his more famous [[Parent - Legends|mother]], [[Maarisa Zsinj]], a [[Chandrilan - Legends|Chandrilan]] [[Admiral - Legends|Admiral]] in the [[Outland Regions Security Force - Legends|Republic Outland Regions Security Force]] popularly known as the "Ace of the Spacelanes." Zsinj served under his mother until the end of the [[Clone Wars - Legends|Clone Wars]].
+**Zsinj** was a [[Gender - Legends|male]] [[Human - Legends|Human]] from [[Fondor - Legends|Fondor]]. Although he bore no first name per the traditions of his [[Zsinj's father|father]], a [[Fondorian]] [[Shipyard - Legends|shipyard]] [[Technician - Legends|mechanic]], Zsinj preferred to follow in the footsteps of his more famous [[Parent - Legends|mother]], [[Maarisa Zsinj]], a [[Chandrilan - Legends|Chandrilan]] [[Admiral - Legends|Admiral]] in the [[Outland Regions Security Force - Legends|Republic Outland Regions Security Force]] popularly known as the "Ace of the Spacelanes." Zsinj served under his mother until the end of the [[Clone Wars - Legends|Clone Wars]].
 
 After the [[Declaration of a New Order|birth]] of the [[Galactic Empire - Legends|Galactic Empire]], Maarisa Zsinj refused the order to return her [[Starship - Legends|starship]], the [[Venator-class Star Destroyer - Legends|*Venator*-class Star Destroyer]] [[Retaliation (Maarisa Zsinj)|*Retaliation*]], to port for decommissioning. The elder Zsinj denounced the new government as corrupt and went rogue, preying on ships of the Empire as a [[Pirate - Legends|pirate]]. Young Zsinj was granted [[Commanding officer - Legends|command]] of the aging [[Victory-class Star Destroyer - Legends|*Victory*-class Star Destroyer]] [[Iron Fist (Victory-class)|*Iron Fist*]] to hunt down his own mother. The campaign was intense but ultimately successful, and Maarisa Zsinj was [[Death - Legends|killed]] by her own son. The younger Zsinj was officially named the first [[Warlord of the Empire]], and the elder Zsinj was expunged from Imperial history. This was the beginning of a string of victories that would lead to ever greater power for Zsinj, but also initiated a pattern of absurd thinking that would confound future opponents and analysts.
 

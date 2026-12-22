@@ -1,15 +1,26 @@
 ---
 title: "Category:Mustafar locations"
+aliases:
+  - "Category:Mustafar locations"
+source: "https://starwars.fandom.com/wiki/Category:Mustafar_locations"
+revision: 15057192
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Mustafar system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Planet|planet]] [[Mustafar]].
 
-# Mustafar locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%A3%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A4%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (62)
+## Pages in this category (64)
 
 - [[Berken's Flow]]
 - [[Berken's Flow Bridge]]
@@ -19,6 +30,8 @@ tags:
 - [[Burning Plains]]
 - [[Burning Plains Bridge]]
 - [[Burning Plains - Legends|Burning Plains/Legends]]
+- [[Category - Fortress Vader locations|Category:Fortress Vader locations]]
+- [[Category - Mustafar mines|Category:Mustafar mines]]
 - [[Central volcano]]
 - [[Central Volcano Bridge]]
 - [[Central volcano - Legends|Central volcano/Legends]]

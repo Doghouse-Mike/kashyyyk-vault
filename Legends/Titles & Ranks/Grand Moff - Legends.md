@@ -6,8 +6,8 @@ aliases:
   - "Grand moff"
   - "Grand moffs"
 source: "https://starwars.fandom.com/wiki/Grand_Moff/Legends"
-revision: 15878973
-archived: 2026-12-02
+revision: 15887946
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire ranks]]"
   - "[[Category - Law enforcement ranks]]"
@@ -36,7 +36,7 @@ tags:
 > | **Historical information** | |
 > | Established by | [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]][^Timeline-11-1] |
 > | **Organizational information** | |
-> | Government | • Sith Empire[^Timeline-11-1]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^ANH-2]<br>• [[Imperial Remnant - Legends\|Imperial Remnant]][^Revelation-3]<br>• [[Fel Empire]][^Legacy-1-4]<br>• [[Darth Krayt's Galactic Empire]][^Legacy-1-4] |
+> | Government | • Sith Empire[^Timeline-11-1]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^Death-Star-novel-2]<br>• [[Imperial Remnant - Legends\|Imperial Remnant]][^Revelation-3]<br>• [[Fel Empire]][^Legacy-1-4]<br>• [[Darth Krayt's Galactic Empire]][^Legacy-1-4] |
 > | Organization | [[Council of Moffs - Legends\|Council of Moffs]][^SOTP-5] |
 
 > "*They know they're accountable to some Grand Moffing Toffhead down the line, so it has to be spot on.*"
@@ -211,7 +211,7 @@ This is a complex problem given that the *[[Death Star Technical Companion]]* wa
 ## Notes and references
 
 [^Timeline-11-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Timeline 11 - Rebirth of the Sith Empire|Timeline 11: Rebirth of the Sith Empire]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history))
-[^ANH-2]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] credits
+[^Death-Star-novel-2]: [[Death Star (novel)|*Death Star*]]
 [^Revelation-3]: *[[Legacy of the Force - Revelation|Legacy of the Force: Revelation]]*
 [^Legacy-1-4]: [[Legacy (2006) 1|*Legacy* (2006) 1]]
 [^SOTP-5]: *[[Specter of the Past]]*
@@ -234,4 +234,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Suurmoffi)
 
 - Related categories:
-- Grand Moffs
+- [[Category - Grand Moffs|Grand Moffs]]

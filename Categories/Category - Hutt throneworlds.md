@@ -1,11 +1,18 @@
 ---
 title: "Category:Hutt throneworlds"
+aliases:
+  - "Category:Hutt throneworlds"
+source: "https://starwars.fandom.com/wiki/Category:Hutt_throneworlds"
+revision: 14182862
+archived: 2026-12-21
+categories:
+  - "[[Category - Hutt Clan planets]]"
+  - "[[Category - Throneworlds]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hutt throneworlds
+This category is for [[Hutt - Legends|Hutt]] [[Throneworld - Legends|throneworlds]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

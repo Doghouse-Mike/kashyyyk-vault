@@ -1,11 +1,15 @@
 ---
 title: "Category:Subspace transceivers"
+aliases:
+  - "Category:Subspace transceivers"
+source: "https://starwars.fandom.com/wiki/Category:Subspace_transceivers"
+revision: 15622441
+archived: 2026-12-22
+categories:
+  - "[[Category - Transceivers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Subspace transceivers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Tara Rashin"
 source: "https://starwars.fandom.com/wiki/Tara_Rashin"
-revision: 15820362
-archived: 2026-12-03
+revision: 15889265
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -70,3 +70,7 @@ Tara Rashin was portrayed by [[Debra Wilson]] in the virtual reality experience 
 [^MeetTara-3]: [Tara Rashin: Meet the Characters of Tales from the Galaxy's Edge](https://web.archive.org/web/20210821115201/https://www.ilmimmersive.com/news/tara-meet-the-characters-of-tales-from-the-galaxys-edge-2) on [[Industrial Light & Magic]]'s [Immersive Entertainment website](https://www.ilmimmersive.com)  ([original site](https://www.ilmimmersive.com/news/tara-meet-the-characters-of-tales-from-the-galaxys-edge-2) is defunct)
 [^Encyclopedia-4]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^Cast-5]: [New *Star Wars: Tales from the Galaxy's Edge* Story and Cast Details Revealed](https://www.starwars.com/news/new-star-wars-tales-from-the-galaxys-edge-story-and-cast-details-revealed) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200728180833/https://www.starwars.com/news/new-star-wars-tales-from-the-galaxys-edge-story-and-cast-details-revealed))
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%BF%E3%83%BC%E3%83%A9%E3%83%BB%E3%83%A9%E3%82%B7%E3%83%B3)

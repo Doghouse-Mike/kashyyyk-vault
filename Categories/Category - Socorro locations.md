@@ -1,11 +1,23 @@
 ---
 title: "Category:Socorro locations"
+aliases:
+  - "Category:Socorro locations"
+source: "https://starwars.fandom.com/wiki/Category:Socorro_locations"
+revision: 15116591
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Socorro]]"
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Socorro system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on [[Socorro - Legends|Socorro]].
 
-# Socorro locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Socorro)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,8 +5,8 @@ aliases:
   - "Tumblebunnies"
   - "Tumblebunny"
 source: "https://starwars.fandom.com/wiki/Tumble_Bunny"
-revision: 15880088
-archived: 2026-12-03
+revision: 15887595
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of unspecified diet]]"
   - "[[Category - Legends articles]]"
@@ -31,7 +31,7 @@ tags:
 > ―The Tumble Bunny trainer
 >
 
-**Tumble Bunnies** were three-eared [[Rabbit - Legends|rabbits]]. On the [[Endor - Legends|Forest Moon of Endor]], Tumble Bunnies were taught by a [[Unidentified Tumble Bunny trainer|trainer]] to do tricks at a [[Bright Tree Fête|carnival]] to the delight of [[Youngling - Legends|young]] [[Ewok - Legends|Ewoks]]; as punishment for scaring those [[Wokling - Legends|woklings]], the Ewok [[Wicket Wystri Warrick - Legends|Wicket Warrick]] had to perform several Tumble Bunny shows.
+**Tumble Bunnies** were three-eared [[Rabbit - Legends|rabbits]]. On the [[Endor - Legends|Forest Moon of Endor]], Tumble Bunnies were taught by a [[Unidentified Tumble Bunny trainer|trainer]] to do tricks at a [[Unidentified Ewok carnival|carnival]] to the delight of [[Youngling - Legends|young]] [[Ewok - Legends|Ewoks]]; as punishment for scaring those [[Wokling - Legends|woklings]], the Ewok [[Wicket Wystri Warrick - Legends|Wicket Warrick]] had to perform several Tumble Bunny shows.
 
 ## Biology and appearance
 
@@ -45,7 +45,7 @@ Tumble Bunnies were a [[Species - Legends|species]] of [[Rabbit - Legends|rabbit
 > ―Kneesaa a Jari Kintaka and Teebo on the Tumble Bunnies' show
 >
 
-Tumble Bunnies on the [[Endor - Legends|Forest Moon of Endor]] were part of an attraction that was put on during a [[Bright Tree Fête|carnival]], where a [[Unidentified Tumble Bunny trainer|trainer]] had them do several tricks. The bunnies were able to jump through a small, raised hoop, and they became excited when an audience gathered for them.[^hhh-1]
+Tumble Bunnies on the [[Endor - Legends|Forest Moon of Endor]] were part of an attraction that was put on during a [[Unidentified Ewok carnival|carnival]], where a [[Unidentified Tumble Bunny trainer|trainer]] had them do several tricks. The bunnies were able to jump through a small, raised hoop, and they became excited when an audience gathered for them.[^hhh-1]
 
 ## History
 

@@ -1,8 +1,8 @@
 ---
 title: "The Empire Strikes Back Official Poster Monthly"
 source: "https://starwars.fandom.com/wiki/The_Empire_Strikes_Back_Official_Poster_Monthly"
-revision: 15094122
-archived: 2026-12-03
+revision: 15893847
+archived: 2026-12-21
 categories:
   - "[[Category - Legends media]]"
   - "[[Category - Legends reference magazines]]"
@@ -22,7 +22,7 @@ tags:
 > | **General information** | |
 > | # of issues | 5 |
 
-***The Empire Strikes Back Official Poster Monthly*** was a magazine published by [[Paradise Press]] beginning in May 1980. It was the continuation of the *[[Star Wars Official Poster Monthly]]* last published two months earlier. Five monthly issues were produced, with issue 5 appearing in September [[1980]]. The cover price in the United States was $1.50.
+***The Empire Strikes Back Official Poster Monthly*** was a magazine published by [[Paradise Press]] beginning in May 1980. It was the continuation of the *[[Star Wars Official Poster Monthly]]* last published in [[March]] [[1979]]. Five monthly issues were produced, with issue 5 appearing in September [[1980]]. The cover price in the United States was $1.50.
 
 Its main feature was a large full-color poster (advertised as "a giant, nearly 2 foot by 3 foot poster") of a character or scene from *The Empire Strikes Back*, along with a number of articles. The articles included character profiles and behind the scenes information.
 
@@ -77,4 +77,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/The_Empire_Strikes_Back_Official_Poster_Monthly)
 
 - Related categories:
-- The Empire Strikes Back Official Poster Monthly issues
+- [[Category - The Empire Strikes Back Official Poster Monthly issues|The Empire Strikes Back Official Poster Monthly issues]]

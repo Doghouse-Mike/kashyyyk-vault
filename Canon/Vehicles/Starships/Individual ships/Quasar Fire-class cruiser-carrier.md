@@ -5,8 +5,8 @@ aliases:
   - "Quasar Fire"
   - "Quasar Fire-Class Cruiser-Carrier"
 source: "https://starwars.fandom.com/wiki/Quasar_Fire-class_cruiser-carrier"
-revision: 15716778
-archived: 2026-12-02
+revision: 15889340
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Carrier classes]]"
@@ -210,4 +210,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Kr%C4%85%C5%BCownik_typu_Quasar_Fire)
 
 - Related categories:
-- Quasar Fire-class cruiser-carriers
+- [[Category - Quasar Fire-class cruiser-carriers|Quasar Fire-class cruiser-carriers]]

@@ -1,15 +1,20 @@
 ---
 title: "Category:Life support systems"
+aliases:
+  - "Category:Life support systems"
+source: "https://starwars.fandom.com/wiki/Category:Life_support_systems"
+revision: 12008706
+archived: 2026-12-22
+categories:
+  - "[[Category - Survival gear]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Life support systems
+This category is for [[Life support - Legends|life support]] systems.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (51)
+## Pages in this category (52)
 
 - [[Air exchange filter]]
 - [[Air processor]]
@@ -21,6 +26,7 @@ tags:
 - [[Atmospheric reprocessor]]
 - [[Atmospheric scrubber]]
 - [[Biological converter]]
+- [[Category - Starship life support and atmospheric systems|Category:Starship life support and atmospheric systems]]
 - [[Celegian life support chamber]]
 - [[Chemical converter]]
 - [[Dehumidifier]]

@@ -4,8 +4,8 @@ aliases:
   - "Jabba the Hutt: Betrayal"
   - "Jabba the Hutt 4"
 source: "https://starwars.fandom.com/wiki/Jabba_the_Hutt:_Betrayal"
-revision: 15509323
-archived: 2026-12-02
+revision: 15904818
+archived: 2026-12-21
 categories:
   - "[[Category - 1996 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -107,7 +107,7 @@ Miscellanea
 ## Notes and references
 
 [^Marvel-1]: [Star Wars: Jabba the Hutt - Betrayal (1995) #1](https://www.marvel.com/comics/issue/54267/star_wars_jabba_the_hutt_-_betrayal_1995_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20230529114007/https://www.marvel.com/comics/issue/54267/star_wars_jabba_the_hutt_-_betrayal_1995_1))
-[^DHCT-2]: The date of this story is established by  [Comics Timeline](https://www.darkhorse.com/Zones/StarWars/Timeline) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20120323175815/https://www.darkhorse.com/Zones/StarWars/Timeline)) in relation to [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which *[[The Essential Reader's Companion]]* dates to [[0 BBY - Legends|0 BBY]].
+[^DHCT-2]: [Comics Timeline](https://web.archive.org/web/20120323175815/https://www.darkhorse.com/Zones/StarWars/Timeline) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com)  ([original link](https://www.darkhorse.com/Zones/StarWars/Timeline) is obsolete) places the events of *[[Star Wars - Jabba the Hutt - The Art of the Deal|Star Wars: Jabba the Hutt: The Art of the Deal]]* to five [[Standard year - Legends|years]] before the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which *[[The Essential Reader's Companion]]* dates to [[0 BBY - Legends|0 BBY]]. Therefore, the events of the trade paperback, including the issue *Jabba the Hutt: Betrayal*, must occur in [[5 BBY - Legends|5 BBY]].
 
 ## External links
 

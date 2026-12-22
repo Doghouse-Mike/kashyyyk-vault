@@ -1,11 +1,11 @@
 ---
 title: "Unidentified battle (Great Sith Wars)"
 source: "https://starwars.fandom.com/wiki/Unidentified_battle_(Great_Sith_Wars)"
-revision: 15882946
-archived: 2026-12-03
+revision: 15899064
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 4,000 BBY]]"
-  - "[[Category - Battles of the Old Republic-era]]"
+  - "[[Category - Battles of the Great Sith War]]"
   - "[[Category - Canon articles]]"
 continuity: "Canon"
 kind: "Battles & Events"

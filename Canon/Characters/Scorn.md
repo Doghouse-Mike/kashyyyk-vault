@@ -1,8 +1,8 @@
 ---
 title: "Scorn"
 source: "https://starwars.fandom.com/wiki/Scorn"
-revision: 15832047
-archived: 2026-12-03
+revision: 15900425
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dathomirians]]"
@@ -67,6 +67,13 @@ Vario later took a Lau cargo ship to the [[Pyke Palace]] on [[Oba Diah]], where 
 Later as many [[Police droid|police droids]] and officers arrive at [[Sector 14-Q]], Scorn appeared where Maul offered a truce to Lawson but was rejected. Scorn emerged from the shadows with the rest of the Shadow Collective to converge around the police officers. On Maul's orders Scorn aided his allies in fighting all the officers before escaping underground when more even police speeders arrived. Later as they escaped, Spybot informed the collective that Empire, with an [[Imperial-class Star Destroyer|Imperial Star Destroyer]] arrived on the planet.[^MSL-Ch4-8]
 
 Scorn is present in a room in [[Maul's new safe house]] where his brother Icarus was repairing Maul's [[Cybernetics|cybernetic legs]] he sustained[^MSL-Ch5-9] from his fight with Daki.[^MSL-Ch4-8] When Kast came in, Icarus and Scorn left where Kast informed Maul that the two Jedi had been unable to leave the city due to the Imperial patrols surrounding the city, this in turn delighted Maul who still intended to recruit Izara as his apprentice.[^MSL-Ch5-9]
+
+![Scorn was impaled by the Eleventh Brother's lightsaber.|300](https://static.wikia.nocookie.net/starwars/images/a/a8/ScornKebab-MSL7.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Scorn was impaled by the Eleventh Brother's lightsaber.
+
+Scorn was impaled by the Eleventh Brother's lightsaber.
 
 When retreating to their ship, a [[Kom'rk-class fighter - transport|*Kom'rk*-class fighter/transport]] named the [[Hex (Kom'rk-class)|*Hex*]], Scorn carried Vario when the group jumped into the tunnels. Following Maul's duel with the [[Inquisitor]] [[Marrok|First Brother]], the group fled their hideout but were ambushed by Imperial forces, including First Brother and the [[Eleventh Brother]]. Maul was separated from his allies to confront the two Inquisitors, he was soon joined by Scorn, who saved his life by pushing the Eleventh Brother away—only for the First Brother to slice his blaster cannon, after which the Eleventh Brother stabbed him through the back. Maul, alongside his brother Icarus, was visibly shaken by Scorn's death, with Icarus watching his body fall after the Eleventh Brother [[Force push|Force-pushed]] it out of the cave.[^MSL-Ch7-2]
 

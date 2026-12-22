@@ -1,11 +1,21 @@
 ---
 title: "Category:New Empire individuals"
+aliases:
+  - "Category:New Empire individuals"
+source: "https://starwars.fandom.com/wiki/Category:New_Empire_individuals"
+revision: 14503922
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals affiliated with the [[New Empire]].
 
-# New Empire individuals
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_du_Nouvel_Empire)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

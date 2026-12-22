@@ -1,11 +1,18 @@
 ---
 title: "Category:Z-Tallon group"
+aliases:
+  - "Category:Z-Tallon group"
+source: "https://starwars.fandom.com/wiki/Category:Z-Tallon_group"
+revision: 14107444
+archived: 2026-12-22
+categories:
+  - "[[Category - CR90 corvettes]]"
+  - "[[Category - Starships of Zaarin's forces]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Z-Tallon group
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

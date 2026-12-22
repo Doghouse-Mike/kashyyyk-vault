@@ -1,11 +1,19 @@
 ---
 title: "Category:Broadside-class cruisers"
+aliases:
+  - "Category:Broadside-class cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Broadside-class_cruisers"
+revision: 5420173
+archived: 2026-12-21
+categories:
+  - "[[Category - Cruisers]]"
+  - "[[Category - Kuat Drive Yards products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Broadside-class cruisers
+This category is for [[Broadside-class cruiser kdb-1|*Broadside*-class cruisers kdb-1]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

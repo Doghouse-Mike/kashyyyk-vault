@@ -3,8 +3,8 @@ title: "Kowakian crumb cake/Legends"
 aliases:
   - "Kowakian crumb cake/Legends"
 source: "https://starwars.fandom.com/wiki/Kowakian_crumb_cake/Legends"
-revision: 15669373
-archived: 2026-12-02
+revision: 15889968
+archived: 2026-12-21
 categories:
   - "[[Category - Cakes]]"
   - "[[Category - Food at Dex's Diner]]"
@@ -58,6 +58,7 @@ Kowakian crumb cake was created for the [[Prequel trilogy|prequel trilogy]] film
 - [[Image Attack]]: [Piece of Cake](https://web.archive.org/web/20080325095820/https://www.starwars.com/episode-ii/explore/attack/2003/06/imageattack20030612.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/explore/attack/2003/06/imageattack20030612.html) is defunct)
 - [[The Official Star Wars Fact File 126|*The Official Star Wars Fact File* 126]] FOO 1-4: Galactic Food and Drink (Picture only)
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]* (Picture only)
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Coruscant – Dex's Diner]] (Picture only)
 - [[Dining at Dex's]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20100116182635/http://www.starwars.com/fans/hyperspace/source/dexdiner/index.html)) ([original site](http://www.starwars.com/fans/hyperspace/source/dexdiner/index.html) is defunct) (First identified as Kowakian crumb cake)
 
 ## Notes and references

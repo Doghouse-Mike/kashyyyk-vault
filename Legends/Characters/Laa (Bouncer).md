@@ -1,8 +1,8 @@
 ---
 title: "Laa (Bouncer)"
 source: "https://starwars.fandom.com/wiki/Laa_(Bouncer)"
-revision: 15714705
-archived: 2026-12-02
+revision: 15893612
+archived: 2026-12-21
 categories:
   - "[[Category - Bouncers]]"
   - "[[Category - Females]]"
@@ -93,6 +93,7 @@ Laa's death was first depicted in [[Jedi vs. Sith 5|*Jedi vs. Sith* 5]] and late
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

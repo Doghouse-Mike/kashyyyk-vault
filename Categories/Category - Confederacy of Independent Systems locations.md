@@ -1,15 +1,28 @@
 ---
 title: "Category:Confederacy of Independent Systems locations"
+aliases:
+  - "Category:Confederacy of Independent Systems locations"
+source: "https://starwars.fandom.com/wiki/Category:Confederacy_of_Independent_Systems_locations"
+revision: 13249852
+archived: 2026-12-21
+categories:
+  - "[[Category - Confederacy of Independent Systems]]"
+  - "[[Category - Locations by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations affiliated with the [[Confederacy of Independent Systems]].
 
-# Confederacy of Independent Systems locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_la_Confederaci%C3%B3n_de_Sistemas_Independientes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A3%E1%83%99%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A4%E1%83%94%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%9B%E1%83%93%E1%83%94%E1%83%91%E1%83%90%E1%83%A0%E1%83%94%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ba%C4%9F%C4%B1ms%C4%B1z_Sistemler_Konfederasyonu_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (145)
+## Pages in this category (150)
 
 - [[Abandoned Hideout]]
 - [[Akiva production plant]]
@@ -28,6 +41,11 @@ tags:
 - [[Carbon processing center]]
 - [[Castle Serenno]]
 - [[Castle Ventress]]
+- [[Category - Confederacy of Independent Systems astronomical objects|Category:Confederacy of Independent Systems astronomical objects]]
+- [[Category - Confederacy of Independent Systems cities|Category:Confederacy of Independent Systems cities]]
+- [[Category - Confederacy of Independent Systems military bases|Category:Confederacy of Independent Systems military bases]]
+- [[Category - Confederacy of Independent Systems space stations|Category:Confederacy of Independent Systems space stations]]
+- [[Category - Invisible Hand locations|Category:Invisible Hand locations]]
 - [[Christophsis double-towered building - Legends|Christophsis double-towered building/Legends]]
 - [[Christophsis Separatist headquarters - Legends|Christophsis Separatist headquarters/Legends]]
 - [[Christophsis Separatist tower]]

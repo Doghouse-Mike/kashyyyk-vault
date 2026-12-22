@@ -1,8 +1,8 @@
 ---
 title: "Jatz (astromech)"
 source: "https://starwars.fandom.com/wiki/Jatz_(astromech)"
-revision: 15727318
-archived: 2026-12-02
+revision: 15892739
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids of the Galactic Republic]]"
@@ -43,11 +43,11 @@ tags:
 
 ## Biography
 
-Between [[22 BBY]] and [[19 BBY]],[^Date-2] [[Jatz]] was attached by the [[Galactic Republic]] to the [[Spider's company|company]] of [[Clone trooper|clone troopers]] led by [[Jedi Knight]] [[Tualon Yaluna]] and [[Clone Captain]] [[Spider (Clone Captain)|Spider]].[^Inquisitor-1] Between [[20 BBY]] and [[19 BBY]],[^Date-2] the [[Company|detachment]] was accompanied by [[Jedi]] Knight [[Thirteenth Sister|Iskat Akaris]] on a [[Mission to Olgothon 3|mission]] to the [[Moon|moon]] [[Olgothon 3]]. One night, while en route, Akaris met Jatz when she woke up and left her bunk to check the time. Misunderstanding her intentions, the droid directed her to the bathroom by activating glowing lights on the cabin floor. Akaris chuckled and clarified before heading back to bed with Jatz playing a whisper-soft melody in response.[^Inquisitor-1]
+Between [[22 BBY]] and [[19 BBY]],[^Date-2] an [[R3-series astromech droid]] was attached by the [[Galactic Republic]] to the [[Spider's company|company]] of [[Clone trooper|clone troopers]] led by [[Clone Captain]] [[Spider (Clone Captain)|Spider]]; they named the [[Droid|droid]] "Jatz."[^Inquisitor-1] Between [[20 BBY]] and [[19 BBY]],[^Date-2] the [[Company|detachment]] was dispatched under the command of [[Jedi Knight|Jedi Knights]] [[Tualon Yaluna]] and [[Thirteenth Sister|Iskat Akaris]] on a [[Mission to Olgothon 3|mission]] to the [[Moon|moon]] [[Olgothon 3]]. Their first night en route, Akaris met Jatz when she woke up and left her bunk to check the time. Misunderstanding her intentions, the droid directed her to the [[Refresher|bathroom]] by activating glowing lights on the cabin floor. Akaris chuckled and clarified before heading back to bed with Jatz playing a whisper-soft melody in response.[^Inquisitor-1]
 
 ## Characteristics
 
-An [[R3-series astromech droid|R3-series]] [[Astromech droid|astromech droid]], Jatz was painted [[Color|green]] and indigo. He was capable of emitting a wide variety of musical sounds; to Iskat Akaris, they seemed to serve as a way to convey how Jatz was feeling. The droid was given his name in reflection of the way he seemed to like music more than most of his kind. Jatz would often play music that fit the mood, and would provide background music during times of relaxation.[^Inquisitor-1]
+An [[R3-series astromech droid|R3-series]] [[Astromech droid|astromech droid]], Jatz was painted [[Color|green]] and indigo. He was capable of emitting a wide variety of musical sounds; to Iskat Akaris, they seemed to serve as a way for Jatz to convey how he was feeling. The droid was given his name in reflection of the way he seemed to like music more than most of his kind. Jatz would often play music that fit the mood, and would provide background music during times of relaxation.[^Inquisitor-1]
 
 ## Behind the scenes
 

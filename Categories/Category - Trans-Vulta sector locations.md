@@ -1,17 +1,27 @@
 ---
 title: "Category:Trans-Vulta sector locations"
+aliases:
+  - "Category:Trans-Vulta sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Trans-Vulta_sector_locations"
+revision: 14909743
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trans-Vulta sector locations
+Locations in the [[Trans-Vulta sector - Legends|Trans-Vulta sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (29)
+## Pages in this category (32)
 
 - [[Atreyis system]]
+- [[Category - Luire system locations|Category:Luire system locations]]
+- [[Category - Nyriaan locations|Category:Nyriaan locations]]
+- [[Category - Vulta locations|Category:Vulta locations]]
 - [[Gerinia system]]
 - [[Gerinia system - Legends|Gerinia system/Legends]]
 - [[Geris system]]

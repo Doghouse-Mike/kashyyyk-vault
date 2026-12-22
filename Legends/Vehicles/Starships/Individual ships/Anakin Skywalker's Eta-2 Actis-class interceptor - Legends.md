@@ -5,8 +5,8 @@ aliases:
   - "Anakin's Eta-2"
   - "Anakin's Eta-2 Actis-class light interceptor"
 source: "https://starwars.fandom.com/wiki/Anakin_Skywalker's_Eta-2_Actis-class_interceptor/Legends"
-revision: 15794027
-archived: 2026-12-02
+revision: 15901278
+archived: 2026-12-21
 categories:
   - "[[Category - Eta-2 Actis-class interceptors]]"
   - "[[Category - Legends articles]]"
@@ -138,6 +138,9 @@ The [[Aurebesh - Legends|Aurebesh]] markings on the sides of the craft read "Elb
 
 ## Sources
 
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 77|*Star Wars Insider* 77]]
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 - *[[Vader - The Ultimate Guide|Vader: The Ultimate Guide]]*
 - *[[Star Wars - Titanium Series|Star Wars: Titanium Series]]* (Pack: [Anakin Skywalker's Jedi Starfighter](https://www.rebelscum.com/SW05TSjedianakin.asp))  ([backup link](https://web.archive.org/web/20210306120204/https://www.rebelscum.com/SW05TSjedianakin.asp))

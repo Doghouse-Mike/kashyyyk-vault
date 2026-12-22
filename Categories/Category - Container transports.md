@@ -1,11 +1,19 @@
 ---
 title: "Category:Container transports"
+aliases:
+  - "Category:Container transports"
+source: "https://starwars.fandom.com/wiki/Category:Container_transports"
+revision: 14089574
+archived: 2026-12-21
+categories:
+  - "[[Category - Transports]]"
+  - "[[Category - Xizor Transport Systems products]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Container transports
+This category is for [[Container transport|container transports]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

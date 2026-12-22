@@ -1,11 +1,18 @@
 ---
 title: "Category:Wyl sector locations"
+aliases:
+  - "Category:Wyl sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Wyl_sector_locations"
+revision: 14889259
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wyl sector locations
+Locations in the [[Wyl sector - Legends|Wyl sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

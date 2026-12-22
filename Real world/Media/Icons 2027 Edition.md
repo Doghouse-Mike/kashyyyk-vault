@@ -1,8 +1,8 @@
 ---
 title: "Icons 2027 Edition"
 source: "https://starwars.fandom.com/wiki/Icons_2027_Edition"
-revision: 15784961
-archived: 2026-12-02
+revision: 15895804
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Star Wars - Unlimited]]"
@@ -22,13 +22,22 @@ tags:
 > | **General information** | |
 > | No. of cards | Over 190[^Icons-1] |
 
-***Icons 2027 Edition*** is a forthcoming expansion to the [[Star Wars - Unlimited|*Star Wars*: Unlimited]] trading card game.[^Icons-1] It is scheduled for release on [[November 20]], [[2026]].[^Icons-Date-2] Smaller than a typical set, *Icons* serves as a great entry point for new players. Because of this, the set offers an *Icons 2027 Edition Starter Box* that allows players to participate in tutorial-like games before diving into full-scale gameplay.[^Icons-Starter-3]
+***Icons 2027 Edition*** is an expansion to the [[Star Wars - Unlimited|*Star Wars*: Unlimited]] trading card game.[^Icons-1] It released on [[November 20]], [[2026]].[^Icons-Date-2] Smaller than a typical set, *Icons* serves as a great entry point for new players. Because of this, the set offers an *Icons 2027 Edition Starter Box* that allows players to participate in tutorial-like games before diving into full-scale gameplay.[^Icons-Starter-3]
 
-## Cover gallery
+## Media
+
+### Cover gallery
 
 ![Key art by Johnny Morrow|185](https://static.wikia.nocookie.net/starwars/images/d/d8/SWU-Icons2027-KeyArt.png/revision/latest/scale-to-width-down/800)
 
 Key art by Johnny Morrow
+
+![Isolated Ahsoka Tano key art by Johnny Morrow|185](https://static.wikia.nocookie.net/starwars/images/1/14/AhsokaTano-Icons2027KeyArt.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Isolated Ahsoka Tano key art by Johnny Morrow
+
+Isolated [[Ahsoka Tano]] key art by Johnny Morrow
 
 ## Appearances
 

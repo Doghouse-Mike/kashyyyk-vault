@@ -1,8 +1,8 @@
 ---
 title: "Thal"
 source: "https://starwars.fandom.com/wiki/Thal"
-revision: 15684720
-archived: 2026-12-03
+revision: 15899080
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Weequay culture]]"

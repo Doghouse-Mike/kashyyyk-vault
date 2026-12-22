@@ -7,8 +7,8 @@ aliases:
   - "MC80a cruiser"
   - "MC80a star cruiser"
 source: "https://starwars.fandom.com/wiki/MC80A_Home_One_Type_Heavy_Star_Cruiser"
-revision: 15816404
-archived: 2026-12-02
+revision: 15897438
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Heavy cruiser classes]]"
@@ -104,7 +104,7 @@ tags:
 > | Year introduced | By [[2 BBY]][^Secret-Cargo-12] |
 > | Affiliation | • [[Mon Calamari monarchy]][^Star-Wars-44-13]<br>• [[Mon Cala Mercantile Fleet]][^Star-Wars-44-13]<br>• [[Galactic Empire]][^Star-Wars-44-13]<br>• Mon Cala Imperial Trade Fleet[^Star-Wars-44-13]<br>• [[Alliance to Restore the Republic]][^Episode-VI-14]<br>• [[Rebel Alliance Navy]][^Episode-VI-14]<br>• [[New Republic]][^Aftermath-15]<br>• [[New Republic Defense Fleet]][^Aftermath-15]<br>• [[Resistance]][^BTA-16]<br>• [[Resistance navy]][^BTA-16] |
 
-The **MC80A *Home One* Type Heavy Star Cruiser**,[^Starships-and-Speeders-3] also known as the **MC80A star cruiser**,[^AB-Update-17][^Starfighters-5] or **MC80a cruiser**,[^S-V6-18] was a variant of [[MC80 Star Cruiser]] used by the [[Alliance to Restore the Republic]] and [[New Republic]]. During the [[Galactic Civil War]], several of these ships participated in battles such as [[Battle of Endor|Endor]][^Episode-VI-14] and [[Battle of Jakku|Jakku]].[^Battlefront-19] Around 30 [[Standard year|years]] after the Battle of Endor, the MC80A Star Cruiser was still used by the [[Resistance]].[^BTA-16]
+The **MC80A *Home One* Type Heavy Star Cruiser**,[^Starships-and-Speeders-3] also known as the **MC80A Home One star cruiser**, **MC80A star cruiser**,[^AB-Update-17][^Starfighters-5] or **MC80a cruiser**,[^S-V6-18] was a variant of [[MC80 Star Cruiser]] used by the [[Alliance to Restore the Republic]] and [[New Republic]]. During the [[Galactic Civil War]], several of these ships participated in battles such as [[Battle of Endor|Endor]][^Episode-VI-14] and [[Battle of Jakku|Jakku]].[^Battlefront-19] Around 30 [[Standard year|years]] after the Battle of Endor, the MC80A Star Cruiser was still used by the [[Resistance]].[^BTA-16]
 
 One famous example was the ship *[[Home One]]*, which was a modified version of the MC80A Star Cruiser, and the most advanced vessel in the [[Rebel Alliance Navy|Alliance Fleet]].[^AB-Update-17]
 
@@ -202,4 +202,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%90%E1%83%AE%E1%83%9A%E1%83%98_%E1%83%94%E1%83%A0%E1%83%97%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%98%E1%83%9E%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%AB%E1%83%98%E1%83%9B%E1%83%94_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%99%E1%83%A0%E1%83%94%E1%83%98%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98_MC80A)
 
 - Related categories:
-- MC80A Home One Type Heavy Star Cruisers
+- [[Category - MC80A Home One Type Heavy Star Cruisers|MC80A Home One Type Heavy Star Cruisers]]

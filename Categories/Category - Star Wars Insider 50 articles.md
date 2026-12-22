@@ -1,11 +1,20 @@
 ---
 title: "Category:Star Wars Insider 50 articles"
+aliases:
+  - "Category:Star Wars Insider 50 articles"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_50_articles"
+revision: 13303196
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider articles by issue]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Articles from [[Star Wars Insider 50|*Star Wars Insider* 50]]
 
-# Star Wars Insider 50 articles
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars_Insider_50_makaleleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

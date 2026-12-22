@@ -1,8 +1,8 @@
 ---
 title: "Tresk Im'nel's translator droid"
 source: "https://starwars.fandom.com/wiki/Tresk_Im'nel's_translator_droid"
-revision: 15881588
-archived: 2026-12-03
+revision: 15892655
+archived: 2026-12-21
 categories:
   - "[[Category - Droids with unspecified gender programming]]"
   - "[[Category - Droids with unspecified pronouns]]"
@@ -33,8 +33,8 @@ Tresk Imnel's translator droid was mentioned in "Tresk Im'nel, Bothan Noble," a 
 
 ## Sources
 
-- [Tresk Im'nel, Bothan Noble](https://web.archive.org/web/20090926082841/http://www.wizards.com/starwars/article.asp?x=npc_tresk) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=npc_tresk) is defunct) (First mentioned)
+- [[Tresk Im'nel, Bothan Noble]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090926082841/http://www.wizards.com/starwars/article.asp?x=npc_tresk)) ([original site](http://www.wizards.com/starwars/article.asp?x=npc_tresk) is defunct) (First mentioned)
 
 ## Notes and references
 
-[^TIBN-1]: [Tresk Im'nel, Bothan Noble](https://web.archive.org/web/20090926082841/http://www.wizards.com/starwars/article.asp?x=npc_tresk) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=npc_tresk) is defunct)
+[^TIBN-1]: [[Tresk Im'nel, Bothan Noble]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090926082841/http://www.wizards.com/starwars/article.asp?x=npc_tresk)) ([original site](http://www.wizards.com/starwars/article.asp?x=npc_tresk) is defunct)

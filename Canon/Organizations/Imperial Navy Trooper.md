@@ -3,8 +3,8 @@ title: "Imperial Navy Trooper"
 aliases:
   - "Imperial fleet trooper"
 source: "https://starwars.fandom.com/wiki/Imperial_Navy_Trooper"
-revision: 15711252
-archived: 2026-12-02
+revision: 15899946
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Navy specializations]]"
@@ -111,6 +111,9 @@ In [[3 ABY]],[^GA-22] several navy troopers dragged away the lifeless body of [[
 
    "[[Spy Hunt]]" — [[LEGO Star Wars 139|*LEGO Star Wars* 139]]
 - *[[Star Wars Visions - Tsukumo|Star Wars Visions: Tsukumo]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Best Empire Day Ever!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 
@@ -186,4 +189,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A1%D0%BE%D0%BB%D0%B4%D0%B0%D1%82_%D0%86%D0%BC%D0%BF%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%84%D0%BB%D0%BE%D1%82%D1%83)
 
 - Related categories:
-- Imperial Navy Troopers variants
+- [[Category - Imperial Navy Troopers variants|Imperial Navy Troopers variants]]

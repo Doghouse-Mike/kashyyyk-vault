@@ -1,11 +1,16 @@
 ---
 title: "Category:Clams"
+aliases:
+  - "Category:Clams"
+source: "https://starwars.fandom.com/wiki/Category:Clams"
+revision: 12170681
+archived: 2026-12-21
+categories:
+  - "[[Category - Molluscs]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Clams
+This category is for [[Clam|clams]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

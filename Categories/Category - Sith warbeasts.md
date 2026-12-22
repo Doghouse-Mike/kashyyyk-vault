@@ -1,11 +1,16 @@
 ---
 title: "Category:Sith warbeasts"
+aliases:
+  - "Category:Sith warbeasts"
+source: "https://starwars.fandom.com/wiki/Category:Sith_warbeasts"
+revision: 15640152
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith culture]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith warbeasts
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

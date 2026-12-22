@@ -1,8 +1,8 @@
 ---
 title: "Onoh"
 source: "https://starwars.fandom.com/wiki/Onoh"
-revision: 15784362
-archived: 2026-12-02
+revision: 15892096
+archived: 2026-12-21
 categories:
   - "[[Category - Besadii servants]]"
   - "[[Category - Guards]]"
@@ -81,6 +81,7 @@ A [[Lizling]], Onoh had scaly [[Color - Legends|yellow]] skin and large, bulbous
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Unusual Suspects]]" — [[Star Wars Gamer 6|*Star Wars Gamer* 6]] (Picture only)
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

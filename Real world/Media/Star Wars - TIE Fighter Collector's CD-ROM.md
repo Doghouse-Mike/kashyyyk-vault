@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: TIE Fighter Collector's CD-ROM"
   - "Star Wars: TIE Fighter: Collector's CD-ROM"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_TIE_Fighter_Collector's_CD-ROM"
-revision: 15491796
-archived: 2026-12-03
+revision: 15897575
+archived: 2026-12-21
 categories:
   - "[[Category - 1995 releases]]"
   - "[[Category - Legends media]]"
@@ -73,7 +73,7 @@ tags:
 
 ### Collected in
 
-- *[[Star Wars - X-Wing Collector Series|X-Wing Collector Series]]*
+- *[[Star Wars - X-Wing Collector Series|Star Wars: X-Wing Collector Series]]*
 
 ## Sources
 

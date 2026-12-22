@@ -11,8 +11,8 @@ aliases:
   - "Ahto-East"
   - "East Ahto"
 source: "https://starwars.fandom.com/wiki/Ahto_City/Legends"
-revision: 15735006
-archived: 2026-12-02
+revision: 15894139
+archived: 2026-12-21
 categories:
   - "[[Category - Capital cities]]"
   - "[[Category - Destroyed cities]]"
@@ -189,6 +189,7 @@ In the video game *[[Star Wars - Knights of the Old Republic|Star Wars: Knights 
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* (Mentioned only) (Codex entry)
 - *[[Star Wars - Empire at War|Star Wars: Empire at War]]*
 - *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]*

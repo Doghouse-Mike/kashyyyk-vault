@@ -1,11 +1,23 @@
 ---
 title: "Category:Balmorran resistance members"
+aliases:
+  - "Category:Balmorran resistance members"
+source: "https://starwars.fandom.com/wiki/Category:Balmorran_resistance_members"
+revision: 13586419
+archived: 2026-12-21
+categories:
+  - "[[Category - Balmorrans]]"
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - Resistance fighters]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Balmorran resistance]].
 
-# Balmorran resistance members
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_de_la_R%C3%A9sistance_balmorr%C3%A9enne)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

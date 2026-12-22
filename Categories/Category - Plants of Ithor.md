@@ -1,11 +1,23 @@
 ---
 title: "Category:Plants of Ithor"
+aliases:
+  - "Category:Plants of Ithor"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Ithor"
+revision: 14945275
+archived: 2026-12-22
+categories:
+  - "[[Category - Ithorian culture]]"
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Mid Rim]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Plant|plants]] of [[Ithor]].
 
-# Plants of Ithor
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Plantas_de_Ithor)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

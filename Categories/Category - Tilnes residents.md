@@ -1,11 +1,16 @@
 ---
 title: "Category:Tilnes residents"
+aliases:
+  - "Category:Tilnes residents"
+source: "https://starwars.fandom.com/wiki/Category:Tilnes_residents"
+revision: 1715523
+archived: 2026-12-22
+categories:
+  - "[[Category - Cularin residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tilnes residents
+This category is for individuals who were native to or residents on [[Tilnes]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

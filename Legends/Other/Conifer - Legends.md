@@ -3,8 +3,8 @@ title: "Conifer/Legends"
 aliases:
   - "Conifer/Legends"
 source: "https://starwars.fandom.com/wiki/Conifer/Legends"
-revision: 14985198
-archived: 2026-12-02
+revision: 15889125
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Tree classifications]]"
@@ -23,6 +23,7 @@ The forests located in the north of [[Vlemoth Port - Legends|Vlemoth Port]], an 
 
 - [[The Last Jedi (novel)|*The Last Jedi*]] (First appearance)
 - *[[Friends Like These]]*
+- *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]*
 
 ## Sources
 
@@ -40,4 +41,4 @@ The forests located in the north of [[Vlemoth Port - Legends|Vlemoth Port]], an 
 - [Conifer](https://en.wikipedia.org/wiki/Conifer) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 - Related categories:
-- Conifers
+- [[Category - Conifers|Conifers]]

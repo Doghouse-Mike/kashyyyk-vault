@@ -1,15 +1,27 @@
 ---
 title: "Category:Sporting events"
+aliases:
+  - "Category:Sporting events"
+source: "https://starwars.fandom.com/wiki/Category:Sporting_events"
+revision: 13605739
+archived: 2026-12-22
+categories:
+  - "[[Category - Gaming events]]"
+  - "[[Category - Sports]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for sporting events.
 
-# Sporting events
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A6%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A1%E1%83%AB%E1%83%98%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Spor_olaylar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (158)
+## Pages in this category (161)
 
 - [[12th Solassi Interzonals Challenge Match]]
 - [[29th Annual Bricklayers' Classic]]
@@ -41,6 +53,8 @@ tags:
 - [[Carida Grand Prix]]
 - [[Cartann Ground Championship]]
 - [[Castilon Run Cup]]
+- [[Category - Great Hunts|Category:Great Hunts]]
+- [[Category - Swoop races|Category:Swoop races]]
 - [[Celanon Circuit]]
 - [[Chandrila Equinoid Derby]]
 - [[Chandrilan Cometary Games]]
@@ -101,6 +115,7 @@ tags:
 - [[Level fifty-ninety-one air race]]
 - [[Life Day Grand Prix]]
 - [[Lightsaber Fencing Tournament]]
+- [[Malastare Classic]]
 - [[Microdroid wrestling]]
 - [[Mid-Year Fete]]
 - [[Midsummer festival]]

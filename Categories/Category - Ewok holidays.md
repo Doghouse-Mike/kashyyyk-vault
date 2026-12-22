@@ -1,11 +1,18 @@
 ---
 title: "Category:Ewok holidays"
+aliases:
+  - "Category:Ewok holidays"
+source: "https://starwars.fandom.com/wiki/Category:Ewok_holidays"
+revision: 12950651
+archived: 2026-12-21
+categories:
+  - "[[Category - Ewok culture]]"
+  - "[[Category - Holidays]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ewok holidays
+This category is for [[Holiday (disambiguation)|holidays]] celebrated by the [[Ewok - Legends|Ewoks]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

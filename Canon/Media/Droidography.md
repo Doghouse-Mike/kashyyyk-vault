@@ -1,8 +1,8 @@
 ---
 title: "Droidography"
 source: "https://starwars.fandom.com/wiki/Droidography"
-revision: 15459928
-archived: 2026-12-02
+revision: 15906381
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Manuals and instruction guides]]"
@@ -22,7 +22,7 @@ tags:
 > | Release date | During or after [[34 ABY]][^Year-2] |
 > | Type | [[Book]][^Droidography-1] |
 
-The "**droidography**" was a [[Book|book]] compiled by the [[B1-series battle droid]] [[R0-GR]] while he served with the [[Resistance]] that detailed different types and models of [[Droid|droids]].[^Droidography-1]
+The ***Droidography*** was a [[Book|book]] compiled by the [[B1-series battle droid]] [[R0-GR]] while he served with the [[Resistance]]. The book detailed the manny different types and models of [[Droid|droids]] as well as R0-GR's personal experiences.[^Droidography-1]
 
 ## Sources
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Arli's moon locations"
+aliases:
+  - "Category:Arli's moon locations"
+source: "https://starwars.fandom.com/wiki/Category:Arli's_moon_locations"
+revision: 15148074
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Arli's moon locations
+This category is for locations on [[Arli's moon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

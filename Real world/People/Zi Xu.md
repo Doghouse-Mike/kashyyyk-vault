@@ -1,8 +1,8 @@
 ---
 title: "Zi Xu"
 source: "https://starwars.fandom.com/wiki/Zi_Xu"
-revision: 14588251
-archived: 2026-12-03
+revision: 15892159
+archived: 2026-12-21
 categories:
   - "[[Category - Poster artists]]"
 kind: "People"
@@ -31,6 +31,6 @@ tags:
 ## External links
 
 - [Official website](https://www.zixu.co) ([backup link](https://web.archive.org/web/20180805120059/https://www.zixu.co))
-- Zi Xu ([@ziqqix](https://instagram.com/ziqqix)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://web.archive.org/web/20170214014846/https://instagram.com/ziqqix)) ‡
+- Zi Xu ([@ziqqix](https://instagram.com/ziqqix)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1114-1428-27/https://www.instagram.com:443/ziqqix))
 - [Zi Xu](https://www.linkedin.com/in/ziqqix) on [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) ([backup link](https://web.archive.org/web/https://www.linkedin.com/in/ziqqix)  needs confirmation (in/ziqqix))
-- Zi Xu ([@ziqqix](https://twitter.com/ziqqix)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) (**[backup link](https://web.archive.org/web/20200515043617/https://twitter.com/ziqqix)**)
+- Zi Xu ([@ziqqix](https://twitter.com/ziqqix)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20200515043617/https://twitter.com/ziqqix))

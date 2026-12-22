@@ -1,11 +1,18 @@
 ---
 title: "Category:Kabaira locations"
+aliases:
+  - "Category:Kabaira locations"
+source: "https://starwars.fandom.com/wiki/Category:Kabaira_locations"
+revision: 14927937
+archived: 2026-12-22
+categories:
+  - "[[Category - Bajic sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kabaira locations
+For all locations on the planet [[Kabaira]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

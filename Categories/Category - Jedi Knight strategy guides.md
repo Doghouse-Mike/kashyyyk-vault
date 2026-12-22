@@ -1,11 +1,16 @@
 ---
 title: "Category:Jedi Knight strategy guides"
+aliases:
+  - "Category:Jedi Knight strategy guides"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_Knight_strategy_guides"
+revision: 15390151
+archived: 2026-12-22
+categories:
+  - "[[Category - Strategy guides]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jedi Knight strategy guides
+This category is for [[Star Wars video games|video games]] strategy guides of the [[Dark Forces - Jedi Knight|*Dark Forces*/*Jedi Knight*]] series.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Scum and Villainy Conversion Kit"
 source: "https://starwars.fandom.com/wiki/Scum_and_Villainy_Conversion_Kit"
-revision: 15512164
-archived: 2026-12-03
+revision: 15895909
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Star Wars - X-Wing Second Edition expansion packs]]"
@@ -78,7 +78,7 @@ Legends characters
 
 Droid models
 
-| - [[Astromech droid]]   - [[R2-series astromech droid\|R2 Astromech]]   - [[R3-series astromech droid\|R3 Astromech]]   - [[R4 astromech droid\|R4 Astromech]]   - [[R5 series astromech droid\|R5 Astromech]] |
+| - [[Astromech droid]]   - [[R2-series astromech droid\|R2 Astromech]]   - [[R3-series astromech droid\|R3 Astromech]]   - [[R4-series astromech droid\|R4 Astromech]]   - [[R5 series astromech droid\|R5 Astromech]] |
 | --- |
 
 Organizations and titles
@@ -88,7 +88,7 @@ Organizations and titles
 
 Vehicles and vessels
 
-| - [[Aggressor-class Assault Fighter\|*Aggressor*-class Assault Fighter]]   - *[[IG-2000]]* - [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-Wing]] - [[Fang-class Protectorate fighter\|Fang Fighter]] - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]   - *Andrasta*   - [[Koshka Frost's Firespray-31-class patrol and attack craft]] (First pictured)   - *[[Slave I]]* - [[G-1A starfighter\|G-1A Starfighter]]   - *[[Mist Hunter]]* - [[JumpMaster 5000]]   - *[[Punishing One]]* - [[Kihraxz Light Starfighter\|Kihraxz Fighter]] - [[Lancer-class pursuit craft\|*Lancer*-class Pursuit Craft]]   - *[[Shadow Caster]]* - [[M12-L Kimogila heavy starfighter]] - [[M3-A Scyk interceptor\|M3-A Interceptor]] - [[TUG-b13\|Quadrijet Transfer Spacetug]] - [[Scurrg H-6 Bomber]]   - [[Havoc (starfighter)\|*Havoc*]] - [[StarViper-class attack platform\|StarViper-class Attack Platform]]   - *Virago* - [[YV-666 light freighter\|YV-666 Light Freighter]]   - *[[Hound's Tooth]]* - [[Z-95-AF4 Headhunter]] |
+| - [[Aggressor-class Assault Fighter\|*Aggressor*-class Assault Fighter]]   - *[[IG-2000]]* - [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-Wing]] - [[Fang-class Protectorate fighter\|Fang Fighter]] - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]   - *Andrasta*   - [[Koshka Frost's Firespray-31-class patrol and attack craft]] (First pictured)   - *[[Slave I]]* - [[G-1A heavy starfighter\|G-1A Starfighter]]   - *[[Mist Hunter]]* - [[JumpMaster 5000]]   - *[[Punishing One]]* - [[Kihraxz Light Starfighter\|Kihraxz Fighter]] - [[Lancer-class pursuit craft\|*Lancer*-class Pursuit Craft]]   - *[[Shadow Caster]]* - [[M12-L Kimogila heavy starfighter]] - [[M3-A Scyk interceptor\|M3-A Interceptor]] - [[TUG-b13\|Quadrijet Transfer Spacetug]] - [[Scurrg H-6 Bomber]]   - [[Havoc (starfighter)\|*Havoc*]] - [[StarViper-class attack platform\|StarViper-class Attack Platform]]   - *Virago* - [[YV-666 light freighter\|YV-666 Light Freighter]]   - *[[Hound's Tooth]]* - [[Z-95-AF4 Headhunter]] |
 | --- |
 
 Weapons and technology

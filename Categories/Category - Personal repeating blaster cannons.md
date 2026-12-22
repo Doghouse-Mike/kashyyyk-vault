@@ -1,11 +1,17 @@
 ---
 title: "Category:Personal repeating blaster cannons"
+aliases:
+  - "Category:Personal repeating blaster cannons"
+source: "https://starwars.fandom.com/wiki/Category:Personal_repeating_blaster_cannons"
+revision: 13482984
+archived: 2026-12-22
+categories:
+  - "[[Category - Personal blaster cannons]]"
+  - "[[Category - Repeating blaster cannons]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Personal repeating blaster cannons
+[[Repeating blaster cannon - Legends|Repeating blaster cannons]] that are portable and meant as infantry weapons.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

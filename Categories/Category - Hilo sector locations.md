@@ -1,11 +1,18 @@
 ---
 title: "Category:Hilo sector locations"
+aliases:
+  - "Category:Hilo sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Hilo_sector_locations"
+revision: 14904952
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hilo sector locations
+Locations in the [[Hilo sector - Legends|Hilo sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

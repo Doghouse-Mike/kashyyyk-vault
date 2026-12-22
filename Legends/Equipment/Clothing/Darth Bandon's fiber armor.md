@@ -3,8 +3,8 @@ title: "Darth Bandon's fiber armor"
 aliases:
   - "Darth Bandon's Fiber Armor"
 source: "https://starwars.fandom.com/wiki/Darth_Bandon's_fiber_armor"
-revision: 15763661
-archived: 2026-12-02
+revision: 15894094
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Light armor]]"
@@ -35,6 +35,7 @@ It may not be on Manaan that the duel between Darth Bandon and Revan takes place
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 
 ## Sources
 

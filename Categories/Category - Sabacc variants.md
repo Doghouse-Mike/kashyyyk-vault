@@ -1,11 +1,17 @@
 ---
 title: "Category:Sabacc variants"
+aliases:
+  - "Category:Sabacc variants"
+source: "https://starwars.fandom.com/wiki/Category:Sabacc_variants"
+revision: 8150770
+archived: 2026-12-22
+categories:
+  - "[[Category - Sabacc]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sabacc variants
+Variants of [[Sabacc|sabacc]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

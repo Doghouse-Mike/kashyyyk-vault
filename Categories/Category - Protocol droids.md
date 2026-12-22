@@ -1,15 +1,32 @@
 ---
 title: "Category:Protocol droids"
+aliases:
+  - "Category:Protocol droids"
+source: "https://starwars.fandom.com/wiki/Category:Protocol_droids"
+revision: 15830430
+archived: 2026-12-22
+categories:
+  - "[[Category - Class three droids]]"
+  - "[[Category - Droids by purpose]]"
+  - "[[Category - Translators and interpreters]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for various models of third-degree [[Protocol droid - Legends|protocol droids]].
 
-# Protocol droids
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Protokolldroiden)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Droides_de_protocolo)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%A2%E1%83%9D%E1%83%99%E1%83%9D%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%97%E3%83%AD%E3%83%88%E3%82%B3%E3%83%AB%E3%83%BB%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E3%81%AE%E5%80%8B%E4%BD%93)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Dr%C3%B3ides_de_protocolo)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Protokol_droidleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (250)
+## Pages in this category (279)
 
 - [[05-D6]]
 - [[11-4D]]
@@ -61,6 +78,35 @@ tags:
 - [[C9-RX0]]
 - [[CAL-Q-L8]]
 - [[Candor Six Six Twelve]]
+- [[Category - 2PO-series protocol droids|Category:2PO-series protocol droids]]
+- [[Category - 3D-4X administrative droids|Category:3D-4X administrative droids]]
+- [[Category - 3DO protocol - service droids|Category:3DO protocol/service droids]]
+- [[Category - 3PX-series protocol droids|Category:3PX-series protocol droids]]
+- [[Category - 5DS Ebranite Relations Droids|Category:5DS Ebranite Relations Droids]]
+- [[Category - 5YQ-series protocol droids|Category:5YQ-series protocol droids]]
+- [[Category - 79 Human-Cyborg Relations Droids|Category:79 Human-Cyborg Relations Droids]]
+- [[Category - 9PO-series protocol droids|Category:9PO-series protocol droids]]
+- [[Category - B-1 series protocol droids|Category:B-1 series protocol droids]]
+- [[Category - BK-series Administrative Protocol Droids|Category:BK-series Administrative Protocol Droids]]
+- [[Category - CM3-series protocol droids|Category:CM3-series protocol droids]]
+- [[Category - Cybot Galactica model protocol droids|Category:Cybot Galactica model protocol droids]]
+- [[Category - D-series protocol droids|Category:D-series protocol droids]]
+- [[Category - GE3-series protocol droids|Category:GE3-series protocol droids]]
+- [[Category - J9 worker drones|Category:J9 worker drones]]
+- [[Category - L8O protocol droids|Category:L8O protocol droids]]
+- [[Category - LE manifest droids|Category:LE manifest droids]]
+- [[Category - LOM-series protocol droids|Category:LOM-series protocol droids]]
+- [[Category - M-3PO military protocol droids|Category:M-3PO military protocol droids]]
+- [[Category - P4T protocol droids|Category:P4T protocol droids]]
+- [[Category - PD-series protocol droids|Category:PD-series protocol droids]]
+- [[Category - PZ protocol droids|Category:PZ protocol droids]]
+- [[Category - RA-7 protocol droids|Category:RA-7 protocol droids]]
+- [[Category - RA-9O protocol droids|Category:RA-9O protocol droids]]
+- [[Category - RQ protocol droids|Category:RQ protocol droids]]
+- [[Category - SA-5 protocol droids|Category:SA-5 protocol droids]]
+- [[Category - Seneschal-series factotum droids|Category:Seneschal-series factotum droids]]
+- [[Category - TDA-series droid assistants|Category:TDA-series droid assistants]]
+- [[Category - TO-series protocol droids|Category:TO-series protocol droids]]
 - [[CB-3DU]]
 - [[CBX-9]]
 - [[CC-9G]]

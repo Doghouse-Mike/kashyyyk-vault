@@ -1,11 +1,18 @@
 ---
 title: "Category:Plants of Relkass"
+aliases:
+  - "Category:Plants of Relkass"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Relkass"
+revision: 14985068
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Outer Rim Territories]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Relkass
+This category is for [[Plant - Legends|plants]] of [[Relkass]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

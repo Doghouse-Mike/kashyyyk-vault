@@ -1,11 +1,16 @@
 ---
 title: "Category:Malaxan Firepower Incorporated products"
+aliases:
+  - "Category:Malaxan Firepower Incorporated products"
+source: "https://starwars.fandom.com/wiki/Category:Malaxan_Firepower_Incorporated_products"
+revision: 8512608
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Malaxan Firepower Incorporated products
+For all products manufactured by [[Malaxan Firepower Incorporated - Legends|Malaxan Firepower Incorporated]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

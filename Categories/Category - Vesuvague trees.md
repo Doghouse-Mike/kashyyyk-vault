@@ -1,11 +1,17 @@
 ---
 title: "Category:Vesuvague trees"
+aliases:
+  - "Category:Vesuvague trees"
+source: "https://starwars.fandom.com/wiki/Category:Vesuvague_trees"
+revision: 2137595
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vesuvague trees
+This category is for **[[Vesuvague tree|Vesuvague trees]]**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

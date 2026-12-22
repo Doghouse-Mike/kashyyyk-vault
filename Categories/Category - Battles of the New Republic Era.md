@@ -1,15 +1,26 @@
 ---
 title: "Category:Battles of the New Republic Era"
+aliases:
+  - "Category:Battles of the New Republic Era"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_New_Republic_Era"
+revision: 15529620
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by era]]"
+  - "[[Category - Conflicts during the New Republic Era]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles that took place during the [[New Republic Era]] ([[5 ABY]]–[[35 ABY]]).
 
-# Battles of the New Republic Era
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%94%E1%83%9E%E1%83%9D%E1%83%A5%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (64)
+## Pages in this category (78)
 
 - [[Ambush outside of the Sanctuary]]
 - [[Assault on Naboo (First Order)]]
@@ -33,6 +44,20 @@ tags:
 - [[Bombardment of Didyma V]]
 - [[Bombing of Kryze Castle]]
 - [[Bombing of Sebris Gamma]]
+- [[Category - Battles of the Amaxine warrior crisis|Category:Battles of the Amaxine warrior crisis]]
+- [[Category - Battles of the Benathy expansion|Category:Battles of the Benathy expansion]]
+- [[Category - Battles of the campaign against Thrawn's forces|Category:Battles of the campaign against Thrawn's forces]]
+- [[Category - Battles of the Cold War|Category:Battles of the Cold War]]
+- [[Category - Battles of the Fenril crisis|Category:Battles of the Fenril crisis]]
+- [[Category - Battles of the First Order–Resistance war|Category:Battles of the First Order–Resistance war]]
+- [[Category - Battles of the Hunt for Grogu|Category:Battles of the Hunt for Grogu]]
+- [[Category - Battles of the Mission to At Attin|Category:Battles of the Mission to At Attin]]
+- [[Category - Battles of the Quest for Exegol|Category:Battles of the Quest for Exegol]]
+- [[Category - Battles of the quest to find Ezra Bridger|Category:Battles of the quest to find Ezra Bridger]]
+- [[Category - Battles of the Search for Exegol|Category:Battles of the Search for Exegol]]
+- [[Category - Battles of the Search for the Darksaber|Category:Battles of the Search for the Darksaber]]
+- [[Category - Battles of the Search for the Phylanx Redux Transmitter|Category:Battles of the Search for the Phylanx Redux Transmitter]]
+- [[Category - Battles of the war against the Pykes|Category:Battles of the war against the Pykes]]
 - [[Chase through Mos Espa]]
 - [[Conquest of Corellia]]
 - [[Coruscant Deployment]]

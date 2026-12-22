@@ -1,11 +1,17 @@
 ---
 title: "Category:Scanner goggles"
+aliases:
+  - "Category:Scanner goggles"
+source: "https://starwars.fandom.com/wiki/Category:Scanner_goggles"
+revision: 15629388
+archived: 2026-12-22
+categories:
+  - "[[Category - Goggles]]"
+  - "[[Category - Optical sensors]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Scanner goggles
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

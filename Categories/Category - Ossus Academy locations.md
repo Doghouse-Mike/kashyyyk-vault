@@ -1,11 +1,18 @@
 ---
 title: "Category:Ossus Academy locations"
+aliases:
+  - "Category:Ossus Academy locations"
+source: "https://starwars.fandom.com/wiki/Category:Ossus_Academy_locations"
+revision: 12002221
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi temples]]"
+  - "[[Category - Ossus locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ossus Academy locations
+This category is for locations within the [[Jedi Academy (Ossus)|Ossus Academy]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

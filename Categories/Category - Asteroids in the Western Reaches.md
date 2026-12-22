@@ -1,11 +1,18 @@
 ---
 title: "Category:Asteroids in the Western Reaches"
+aliases:
+  - "Category:Asteroids in the Western Reaches"
+source: "https://starwars.fandom.com/wiki/Category:Asteroids_in_the_Western_Reaches"
+revision: 15103095
+archived: 2026-12-21
+categories:
+  - "[[Category - Asteroids by region]]"
+  - "[[Category - Astronomical objects in the Western Reaches]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Asteroids in the Western Reaches
+This category is for [[Asteroid|asteroids]] located in the [[Western Reaches]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

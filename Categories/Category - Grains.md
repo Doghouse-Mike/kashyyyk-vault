@@ -1,11 +1,20 @@
 ---
 title: "Category:Grains"
+aliases:
+  - "Category:Grains"
+source: "https://starwars.fandom.com/wiki/Category:Grains"
+revision: 14982788
+archived: 2026-12-21
+categories:
+  - "[[Category - Edible nuts and seeds]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Grain|grains]].
 
-# Grains
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AA%E1%83%95%E1%83%9A%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

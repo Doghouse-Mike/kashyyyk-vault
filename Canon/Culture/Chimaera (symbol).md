@@ -1,8 +1,8 @@
 ---
 title: "Chimaera (symbol)"
 source: "https://starwars.fandom.com/wiki/Chimaera_(symbol)"
-revision: 15705453
-archived: 2026-12-02
+revision: 15891583
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Paccian Governance]]"

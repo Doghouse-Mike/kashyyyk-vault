@@ -1,15 +1,20 @@
 ---
 title: "Category:Flight schools"
+aliases:
+  - "Category:Flight schools"
+source: "https://starwars.fandom.com/wiki/Category:Flight_schools"
+revision: 11863587
+archived: 2026-12-21
+categories:
+  - "[[Category - Schools]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Flight schools
+This category is for schools that trained [[Pilot|space pilots]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (11)
+## Pages in this category (12)
 
 - [[Farstey flight school]]
 - [[Flight school]]
@@ -20,5 +25,6 @@ tags:
 - [[Lucrehulk Prime]]
 - [[New Academy for Space Pilots]]
 - [[Pilot Academy Middle School]]
-- [[Sebs Jemas Flight School]]
+- [[Sebs Jemas Memorial Flight School]]
 - [[Sila Kott flight school]]
+- [[Skystrike Academy]]

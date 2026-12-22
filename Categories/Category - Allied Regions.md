@@ -1,11 +1,23 @@
 ---
 title: "Category:Allied Regions"
+aliases:
+  - "Category:Allied Regions"
+source: "https://starwars.fandom.com/wiki/Category:Allied_Regions"
+revision: 15088949
+archived: 2026-12-21
+categories:
+  - "[[Category - Regions in the galaxy]]"
+  - "[[Category - Sectors]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Allied Region|Allied Regions]].
 
-# Allied Regions
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/M%C3%BCttefik_B%C3%B6lgeler)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:M%C3%BCttefik_B%C3%B6lgeler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

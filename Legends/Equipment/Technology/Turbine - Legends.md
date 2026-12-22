@@ -3,8 +3,8 @@ title: "Turbine/Legends"
 aliases:
   - "Turbine/Legends"
 source: "https://starwars.fandom.com/wiki/Turbine/Legends"
-revision: 15005097
-archived: 2026-12-03
+revision: 15906417
+archived: 2026-12-21
 categories:
   - "[[Category - Engine components]]"
   - "[[Category - Legends articles]]"

@@ -100,7 +100,7 @@ tags:
 > **Atmosphere:** Breathable  
 > **Climate:** Temperate  
 > **Terrain:** Forests, Jungles, Oceans, Industrial urban  
-> **Fauna:** [[Bay squid]], [[Bluevev glider]], [[Corellian gluttonbug]], [[Corellian hound]], [[Corellian sand panther]], [[Garsmelt]], [[Needlegawp]], [[Pulsar skate]] and 4 more  
+> **Fauna:** [[Bay squid]], [[Bluevev glider]], [[Corellian gluttonbug]], [[Corellian hound]], [[Corellian sand panther]], [[Garsmelt]], [[Needlegawp]], [[Pulsar skate (2)]] and 4 more  
 > **Flora:** [[Tree]]  
 
 > [!info] People & power
@@ -113,7 +113,7 @@ tags:
 > [!tip] Trade & places
 > **Exports:** Starships  
 > **Major cities:** [[Coronet City]], [[Capital]], [[Kor Vella]], [[Tyrena]], [[Bela Vistal]], [[Doaba Guerfel]]  
-> **Points of interest:** [[Bottoms]], [[Gilded Descent Casino]], [[Imperial training center]], [[Navigation institute]], [[Santhe Shipyards]], [[Facility 301G]], [[Unbroken Clan Palace]], [[YT-Series Warranty and Repair Shipyard B33]]  
+> **Points of interest:** [[Bottoms]], [[Gilded Descent Casino]], [[Imperial training center (2)]], [[Navigation institute]], [[Santhe Shipyards]], [[Facility 301G]], [[Unbroken Clan Palace]], [[YT-Series Warranty and Repair Shipyard B33]]  
 
 ## Through the eras
 

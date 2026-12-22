@@ -5,8 +5,8 @@ aliases:
   - "Senior Administrative Assistant"
   - "Staff Aide"
 source: "https://starwars.fandom.com/wiki/Senior_Administrative_Aide/Legends"
-revision: 15831521
-archived: 2026-12-03
+revision: 15895032
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Titles]]"
@@ -46,11 +46,12 @@ The position of Staff Aide was prestigious enough that the Staff Aide could sit 
 
 - *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 35|*Star Wars: The Official Starships & Vehicles Collection* 35]] [[Star Wars A–Z|Star Wars A–Z: Mimban–Mynock]]
 
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Ayudante_Administrativo)
 
 - Related categories:
-- Galactic Republic bureaucrats
-- Galactic Republic senators
+- [[Category - Galactic Republic bureaucrats|Galactic Republic bureaucrats]]
+- [[Category - Galactic Republic senators|Galactic Republic senators]]

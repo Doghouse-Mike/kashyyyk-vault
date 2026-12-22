@@ -3,8 +3,8 @@ title: "Reptavian"
 aliases:
   - "Reptavians"
 source: "https://starwars.fandom.com/wiki/Reptavian"
-revision: 15794755
-archived: 2026-12-03
+revision: 15898473
+archived: 2026-12-21
 categories:
   - "[[Category - Biological classifications]]"
   - "[[Category - Canon articles]]"
@@ -16,11 +16,16 @@ tags:
 ---
 **Other version:** [[Reptavian - Legends|Legends]]
 
+> "*Reptavians are flying lizards found all over the place, and they come in all shapes and sizes. Some types are nastier than others.*"
+>
+> ―[[Hugo Durant]]
+>
+
 ![The rupings of were a reptavian .|250](https://static.wikia.nocookie.net/starwars/images/c/c9/Ruping_in_flight.jpg/revision/latest/scale-to-width-down/800)
 
 The rupings of [[Onderon]] were a reptavian [[Species|species]].
 
-**Reptavians** were [[Species|creatures]] that exhibited both [[Reptile|reptilian]] and [[Bird|avian]] traits. They were swift creatures, most of which were large enough to ride. Notable examples included the [[Canyon raptor|canyon raptor]], [[Kaadu|kaadu]], [[Ruping|ruping]], [[Varactyl|varactyl]], [[Pikobi|pikobi]], [[Bogwing|bogwing]], [[Brezak|brezak]] and [[Dactillion|dactillion]].[^EV-1]
+**Reptavians** were [[Species|creatures]] that exhibited both [[Reptile|reptilian]] and [[Bird|avian]] traits. They were swift creatures, most of which were large enough to ride. Examples included the [[Canyon raptor|canyon raptor]], [[Kaadu|kaadu]], [[Ruping|ruping]], [[Varactyl|varactyl]], [[Pikobi|pikobi]], [[Bogwing|bogwing]], [[Brezak|brezak]], [[Dactillion|dactillion]],[^EV-2] and [[Nevarro reptavian]].[^Cookbook-1]
 
 ## Appearances
 
@@ -39,12 +44,13 @@ The rupings of [[Onderon]] were a reptavian [[Species|species]].
 
 ## Sources
 
-| -     [ruping](https://web.archive.org/web/20130616042329/http://starwars.com/explore/encyclopedia/characters/ruping) in the [[Encyclopedia (StarWars.com)\|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ruping) is defunct) - *[[Ultimate Star Wars]]* - *[[Star Wars - Absolutely Everything You Need to Know\|Star Wars: Absolutely Everything You Need to Know]]* - [[Star Wars Helmet Collection 64\|*Star Wars Helmet Collection*: Captain Rex]] Databank A-Z: Valorum–Vassek - *[[Star Wars - The Visual Encyclopedia\|Star Wars: The Visual Encyclopedia]]* - [[Star Wars Helmet Collection 68\|*Star Wars Helmet Collection*: First Order Engineer]] Databank A-Z: Pre Vizsla–Quinlan Vos - *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded\|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]* - [[Star Wars Helmet Collection 67\|*Star Wars Helmet Collection*: B-wing Pilot]] Highlights of the Saga: Birth of the Blade Wing - *[[Star Wars - The Complete Visual Dictionary, New Edition\|Star Wars: The Complete Visual Dictionary, New Edition]]* - *[[Star Wars - Alien Archive\|Star Wars: Alien Archive]]* - *[[Star Wars - Creatures Big & Small\|Star Wars: Creatures Big & Small]]* - *[[Ultimate Star Wars, New Edition]]* - ["The Reckoning" Episode Guide \| The Mandalorian](https://www.starwars.com/series/the-mandalorian/chapter-7-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20201030104527/https://www.starwars.com/series/the-mandalorian/chapter-7-guide)) - [[The Art of Star Wars - The Mandalorian (Season One)\|*The Art of Star Wars: The Mandalorian* Season One]] - ["Aftermath" Episode Guide \| The Bad Batch](https://www.starwars.com/series/the-bad-batch/aftermath-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210507132620/https://www.starwars.com/series/the-bad-batch/aftermath-episode-guide)) (Picture only) - [[Star Wars - The Mandalorian - Guide to Season One\|*Star Wars: The Mandalorian*: Guide to Season One]] - *[[Star Wars Galaxy of Sounds]]* — "[[Beeps]]" - *[[Star Wars - Battles that Changed the Galaxy\|Star Wars: Battles that Changed the Galaxy]]* - *[[Star Wars - The Mandalorian Handbook\|Star Wars: The Mandalorian Handbook]]* - *[[Behind the Mac - Skywalker Sound\|Behind the Mac: Skywalker Sound]]* (Video clip only) - *[[Star Wars Bestiary, Vol. 1 - Creatures of the Galaxy\|Star Wars Bestiary, Vol. 1: Creatures of the Galaxy]]* - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy\|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* - [Brezak](https://www.starwars.com/databank/brezak) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20210628002430/https://www.starwars.com/databank/brezak)) - [Nevarro reptavian](https://www.starwars.com/databank/nevarro-reptavian) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20201125164247/https://www.starwars.com/databank/nevarro-reptavian)) - [Ruping](https://www.starwars.com/databank/ruping) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200527021603/https://www.starwars.com/databank/ruping)) - [Varactyl](https://www.starwars.com/databank/varactyl) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20190910041822/https://www.starwars.com/databank/varactyl)) |
+| - [ruping](https://web.archive.org/web/20130616042329/http://starwars.com/explore/encyclopedia/characters/ruping) in the [[Encyclopedia (StarWars.com)\|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ruping) is defunct) - *[[Ultimate Star Wars]]* - *[[Star Wars - Absolutely Everything You Need to Know\|Star Wars: Absolutely Everything You Need to Know]]* - [[Star Wars Helmet Collection 64\|*Star Wars Helmet Collection*: Captain Rex]] Databank A-Z: Valorum–Vassek - *[[Star Wars - The Visual Encyclopedia\|Star Wars: The Visual Encyclopedia]]* - [[Star Wars Helmet Collection 68\|*Star Wars Helmet Collection*: First Order Engineer]] Databank A-Z: Pre Vizsla–Quinlan Vos - *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded\|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]* - [[Star Wars Helmet Collection 67\|*Star Wars Helmet Collection*: B-wing Pilot]] Highlights of the Saga: Birth of the Blade Wing - *[[Star Wars - The Complete Visual Dictionary, New Edition\|Star Wars: The Complete Visual Dictionary, New Edition]]* - *[[Star Wars - Alien Archive\|Star Wars: Alien Archive]]* - *[[Star Wars - Creatures Big & Small\|Star Wars: Creatures Big & Small]]* - *[[Ultimate Star Wars, New Edition]]* - ["The Reckoning" Episode Guide \| The Mandalorian](https://www.starwars.com/series/the-mandalorian/chapter-7-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20201030104527/https://www.starwars.com/series/the-mandalorian/chapter-7-guide)) - [[The Art of Star Wars - The Mandalorian (Season One)\|*The Art of Star Wars: The Mandalorian* Season One]] - ["Aftermath" Episode Guide \| The Bad Batch](https://www.starwars.com/series/the-bad-batch/aftermath-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210507132620/https://www.starwars.com/series/the-bad-batch/aftermath-episode-guide)) (Picture only) - [[Star Wars - The Mandalorian - Guide to Season One\|*Star Wars: The Mandalorian*: Guide to Season One]] - *[[Star Wars Galaxy of Sounds]]* — "[[Beeps]]" - *[[Star Wars - Battles that Changed the Galaxy\|Star Wars: Battles that Changed the Galaxy]]* - *[[Star Wars - The Mandalorian Handbook\|Star Wars: The Mandalorian Handbook]]* - *[[Behind the Mac - Skywalker Sound\|Behind the Mac: Skywalker Sound]]* (Video clip only) - *[[Star Wars Bestiary, Vol. 1 - Creatures of the Galaxy\|Star Wars Bestiary, Vol. 1: Creatures of the Galaxy]]* - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy\|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* - *[[Star Wars - The Mandalorian Cookbook\|Star Wars: The Mandalorian Cookbook]]* - [Brezak](https://www.starwars.com/databank/brezak) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20210628002430/https://www.starwars.com/databank/brezak)) - [Nevarro reptavian](https://www.starwars.com/databank/nevarro-reptavian) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20201125164247/https://www.starwars.com/databank/nevarro-reptavian)) - [Ruping](https://www.starwars.com/databank/ruping) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200527021603/https://www.starwars.com/databank/ruping)) - [Varactyl](https://www.starwars.com/databank/varactyl) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20190910041822/https://www.starwars.com/databank/varactyl)) |
 | --- |
 
 ## Notes and references
 
-[^EV-1]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
+[^Cookbook-1]: *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
+[^EV-2]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 
 In other languages
 
@@ -54,4 +60,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%AC%E3%83%97%E3%82%BF%E3%83%B4%E3%82%A3%E3%82%A2%E3%83%B3)
 
 - Related categories:
-- Reptavians
+- [[Category - Reptavians|Reptavians]]

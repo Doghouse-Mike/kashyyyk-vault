@@ -1,11 +1,17 @@
 ---
 title: "Category:Extorin sector locations"
+aliases:
+  - "Category:Extorin sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Extorin_sector_locations"
+revision: 14886473
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Extorin sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Jovan Station"
 source: "https://starwars.fandom.com/wiki/Jovan_Station"
-revision: 15173633
-archived: 2026-12-02
+revision: 15899674
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire space stations]]"
   - "[[Category - Galactic Republic space stations]]"
@@ -68,7 +68,7 @@ After the [[Battle of Yavin - Legends|Battle of Yavin]], the Jovan Station becam
 
 - *[[Yoda - Dark Rendezvous|Yoda: Dark Rendezvous]]* (and [[Yoda - Dark Rendezvous (unabridged audiobook)|unabridged audiobook]])
 - "[[Darth Vader Strikes]]" (colorized in [[Classic Star Wars 2|*Classic Star Wars* 2]]–[[Classic Star Wars 4|4]]) (First appearance)
-- "[[Race for Survival]]" (colorized in [[Classic Star Wars 15|*Classic Star Wars* 15]]–[[Classic Star Wars 17|17]])
+- "[[Race for Survival]]" (colorized in [[Classic Star Wars 15|*Classic Star Wars* 15]]–[[Classic Star Wars 17|17]]) (First identified as Jovan Station)
 
 ## Sources
 

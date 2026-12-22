@@ -1,11 +1,22 @@
 ---
 title: "Category:Coway"
+aliases:
+  - "Category:Coway"
+source: "https://starwars.fandom.com/wiki/Category:Coway"
+revision: 11961145
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Star Wars Legends|Legends]] **[[Coway]]** [[Species|species]].
 
-# Coway
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Coway)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Coway)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

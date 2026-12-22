@@ -1,11 +1,16 @@
 ---
 title: "Category:Duskhan League planets"
+aliases:
+  - "Category:Duskhan League planets"
+source: "https://starwars.fandom.com/wiki/Category:Duskhan_League_planets"
+revision: 11011652
+archived: 2026-12-21
+categories:
+  - "[[Category - Planets by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Duskhan League planets
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

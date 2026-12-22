@@ -1,15 +1,29 @@
 ---
 title: "Category:Imperial Intelligence personnel of the resurgent Sith Empire"
+aliases:
+  - "Category:Imperial Intelligence personnel of the resurgent Sith Empire"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Intelligence_personnel_of_the_resurgent_Sith_Empire"
+revision: 15016522
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Intelligence of the resurgent Sith Empire]]"
+  - "[[Category - Intelligence members by faction]]"
+  - "[[Category - Sith Empire individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **individuals** serving in [[Imperial Intelligence (Sith Empire)|Imperial Intelligence]] in the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]]. For [[Sith Intelligence]] personnel, see [[Category - Sith Intelligence personnel|Category:Sith Intelligence personnel]].
 
-# Imperial Intelligence personnel of the resurgent Sith Empire
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Imperialer_Geheimdienst_(Sith-Imperium%29)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_des_Services_Secrets_Imp%C3%A9riaux)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeniden_yap%C4%B1land%C4%B1r%C4%B1lan_Sith_%C4%B0mparatorlu%C4%9Fu%27nun_%C4%B0mparatorluk_%C4%B0stihbarat%C4%B1_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (94)
+## Pages in this category (98)
 
 - [[Ada Klee]]
 - [[Akindra]]
@@ -29,6 +43,10 @@ tags:
 - [[Breerdin]]
 - [[Caille]]
 - [[Carto]]
+- [[Category - Cipher Agents|Category:Cipher Agents]]
+- [[Category - Fixers|Category:Fixers]]
+- [[Category - Minders|Category:Minders]]
+- [[Category - Watchers|Category:Watchers]]
 - [[Craige Graf]]
 - [[Dannin]]
 - [[Darmas Pollaran]]

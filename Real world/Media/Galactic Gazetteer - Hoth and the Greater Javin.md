@@ -3,11 +3,11 @@ title: "Galactic Gazetteer: Hoth and the Greater Javin"
 aliases:
   - "Galactic Gazetteer: Hoth and the Greater Javin"
 source: "https://starwars.fandom.com/wiki/Galactic_Gazetteer:_Hoth_and_the_Greater_Javin"
-revision: 15872090
-archived: 2026-12-02
+revision: 15898283
+archived: 2026-12-21
 categories:
   - "[[Category - 2004 miscellaneous releases]]"
-  - "[[Category - Wizards of the Coast articles]]"
+  - "[[Category - Wizards.com web supplements]]"
 kind: "Media"
 tags:
   - fandom/starwars

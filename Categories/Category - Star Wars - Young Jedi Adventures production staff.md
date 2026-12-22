@@ -1,11 +1,22 @@
 ---
 title: "Category:Star Wars: Young Jedi Adventures production staff"
+aliases:
+  - "Category:Star Wars: Young Jedi Adventures production staff"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Young_Jedi_Adventures_production_staff"
+revision: 12270927
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+  - "[[Category - Star Wars - Young Jedi Adventures]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category includes people associated with the production of *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]*.
 
-# Star Wars: Young Jedi Adventures production staff
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars:_Young_Jedi_Adventures_yap%C4%B1m_ekibi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

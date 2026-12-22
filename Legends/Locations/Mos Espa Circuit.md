@@ -6,8 +6,8 @@ aliases:
   - "Mos Espa Raceway"
   - "Old Mos Espa Arena Circuit"
 source: "https://starwars.fandom.com/wiki/Mos_Espa_Circuit"
-revision: 15884411
-archived: 2026-12-02
+revision: 15888289
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Podracing courses]]"
@@ -63,6 +63,9 @@ The film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The 
 ## Sources
 
 - *[[Inside the Worlds of Star Wars - Episode I|Inside the Worlds of Star Wars: Episode I]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [Publish 9: Secrets of the Force](https://web.archive.org/web/20051016001053/http://starwarsgalaxies.station.sony.com/recent_updates.jsp?o=62675) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/recent_updates.jsp?o=62675) is defunct)
 - [Old Swoop Tracks](https://web.archive.org/web/20040810142608/http://starwarsgalaxies.station.sony.com/content.jsp?page=Old%20Swoop%20Tracks) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/content.jsp?page=Old%20Swoop%20Tracks) is defunct) (First identified as Mos Espa Circuit)
 - [In Live](https://web.archive.org/web/20040810203907/http://starwarsgalaxies.station.sony.com/in_live.jsp?page=In%20Live) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/in_live.jsp?page=In%20Live) is defunct)

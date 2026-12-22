@@ -3,8 +3,8 @@ title: "Uyter/Legends"
 aliases:
   - "Uyter/Legends"
 source: "https://starwars.fandom.com/wiki/Uyter/Legends"
-revision: 15685560
-archived: 2026-12-02
+revision: 15895181
+archived: 2026-12-21
 categories:
   - "[[Category - Agriworlds]]"
   - "[[Category - Lantillian sector locations]]"
@@ -32,13 +32,15 @@ class:
   - "Terrestrial"
 terrain:
   - "Fields"
+points_of_interest:
+  - "[[Visdic territories]]"
 other_species:
   - "Human"
 languages:
   - "[[Galactic Basic Standard - Legends]]"
+population:
+  - "100–500 million (c. 25 ABY)"
 demonym: "Uyterese; Uyterran"
-major_cities:
-  - "[[Visdic]]"
 exports:
   - "Food"
 affiliation:
@@ -64,11 +66,12 @@ tags:
 > | **Physical information** | |
 > | Class | Terrestrial |
 > | Terrain | Fields |
+> | Points of interest | [[Visdic territories]][^DB-Male-Dee-4] |
 > | **Societal information** | |
 > | Other species | [[Human - Legends\|Human]][^TEA-2] |
 > | Primary language(s) | [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] |
-> | Demonym | • Uyterese[^TEA-2]<br>• Uyterran[^HNN56-4] |
-> | Major cities | [[Visdic]] |
+> | Population | 100–500 million (c. [[25 ABY - Legends\|25 ABY]])[^TEA-2] |
+> | Demonym | • Uyterese[^TEA-2]<br>• Uyterran[^HNN56-5] |
 > | Major exports | [[Foodstuff - Legends\|Food]] |
 > | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]]<br>• [[Galactic Empire - Legends\|Galactic Empire]]<br>• [[New Republic - Legends\|New Republic]][^TEA-2] |
 
@@ -82,7 +85,7 @@ Senator Malé-Dee of Uyter
 
 Uyter received many new contracts from the [[Galactic Republic - Legends|Galactic Republic]] when [[Abrion sector - Legends|Abrion sector]] seceded.
 
-It was represented in the [[Galactic Senate - Legends|Galactic Senate]] by [[Lexi Dio - Legends|Lexi Dio]]. Upon her [[Assassin - Legends|assassination]], she was replaced by [[Malé-Dee - Legends|Malé-Dee]] from the [[Visdic]] province. Both [[Senator - Legends|Senators]] championed decentralized government and the rights of local [[Planet - Legends|planetary]] and [[Sector - Legends|sectorial]] governments. It was this belief in decentralization that led both Senators to oppose the increasing executive power of [[Palpatine - Legends|Palpatine]], resulting in Dio's assassination for being too outspoken and in Malé-Dee joining the ill-fated [[Delegation of 2000]].
+It was represented in the [[Galactic Senate - Legends|Galactic Senate]] by [[Lexi Dio - Legends|Lexi Dio]]. Upon her [[Assassin - Legends|assassination]], she was replaced by [[Malé-Dee - Legends|Malé-Dee]] from the [[Visdic territories]]. Both [[Senator - Legends|Senators]] championed decentralized government and the rights of local [[Planet - Legends|planetary]] and [[Sector - Legends|sectorial]] governments. It was this belief in decentralization that led both Senators to oppose the increasing executive power of [[Palpatine - Legends|Palpatine]], resulting in Dio's assassination for being too outspoken and in Malé-Dee joining the ill-fated [[Delegation of 2000]].
 
 Uyter became a [[New Republic - Legends|New Republic]] stronghold during the [[Yuuzhan Vong War]].[^TEA-2]
 
@@ -126,7 +129,8 @@ Uyter became a [[New Republic - Legends|New Republic]] stronghold during the [[Y
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^TEA-2]: *[[The Essential Atlas]]*
 [^Region-3]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the entirety of grid square P-9 in [[The Slice - Legends|the Slice]].
-[^HNN56-4]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Loyalist Committee Split on Vote](https://web.archive.org/web/20020602000143/http://www.holonetnews.com/56/news/13516_3.html) — [[HoloNet News Vol. 531 56|*HoloNet News Vol. 531* #56]]  ([original site](http://www.holonetnews.com/56/news/13516_3.html) is defunct)
+[^DB-Male-Dee-4]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Malé-Dee](https://web.archive.org/web/20100210015452/http://starwars.com/databank/character/maledee/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/maledee/index.html) is defunct)
+[^HNN56-5]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Loyalist Committee Split on Vote](https://web.archive.org/web/20020602000143/http://www.holonetnews.com/56/news/13516_3.html) — [[HoloNet News Vol. 531 56|*HoloNet News Vol. 531* #56]]  ([original site](http://www.holonetnews.com/56/news/13516_3.html) is defunct)
 
 In other languages
 
@@ -137,4 +141,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Uyter)
 
 - Related categories:
-- Uyter locations
+- [[Category - Uyter locations|Uyter locations]]

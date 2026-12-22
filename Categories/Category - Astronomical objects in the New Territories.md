@@ -1,15 +1,27 @@
 ---
 title: "Category:Astronomical objects in the New Territories"
+aliases:
+  - "Category:Astronomical objects in the New Territories"
+source: "https://starwars.fandom.com/wiki/Category:Astronomical_objects_in_the_New_Territories"
+revision: 14888448
+archived: 2026-12-21
+categories:
+  - "[[Category - Astronomical objects by location]]"
+  - "[[Category - New Territories locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for astronomical objects located in the [[New Territories]].
 
-# Astronomical objects in the New Territories
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9D%E1%83%91%E1%83%98%E1%83%94%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeni_B%C3%B6lgeler_astronomik_objeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (98)
+## Pages in this category (107)
 
 - [[Akuria]]
 - [[Aldhani crystal belt]]
@@ -28,6 +40,15 @@ tags:
 - [[Caphexdis]]
 - [[Caraxl]]
 - [[Cassidode VI]]
+- [[Category - Asteroid fields in the New Territories|Category:Asteroid fields in the New Territories]]
+- [[Category - Asteroids in the New Territories|Category:Asteroids in the New Territories]]
+- [[Category - Moons in the New Territories|Category:Moons in the New Territories]]
+- [[Category - Nebulae in the New Territories|Category:Nebulae in the New Territories]]
+- [[Category - Planetoids in the New Territories|Category:Planetoids in the New Territories]]
+- [[Category - Planets in the New Territories|Category:Planets in the New Territories]]
+- [[Category - Star clusters in the New Territories|Category:Star clusters in the New Territories]]
+- [[Category - Star systems in the New Territories|Category:Star systems in the New Territories]]
+- [[Category - Stars in the New Territories|Category:Stars in the New Territories]]
 - [[Celanon]]
 - [[Chanceuxi]]
 - [[Cryon]]

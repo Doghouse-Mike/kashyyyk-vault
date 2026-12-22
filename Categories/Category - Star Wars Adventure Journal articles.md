@@ -1,15 +1,24 @@
 ---
 title: "Category:Star Wars Adventure Journal articles"
+aliases:
+  - "Category:Star Wars Adventure Journal articles"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Adventure_Journal_articles"
+revision: 15552674
+archived: 2026-12-22
+categories:
+  - "[[Category - Magazine articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Articles appearing in the *[[Star Wars Adventure Journal]]*.
 
-# Star Wars Adventure Journal articles
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Adventure_Journal-%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (49)
+## Pages in this category (51)
 
 - [[A Buyer's Guide to Alternative Starships]]
 - [[A Free-Trader's Guide to the Planets]]
@@ -18,6 +27,8 @@ tags:
 - [[Alliance Intelligence Report - TIE Fighters|Alliance Intelligence Report: TIE Fighters]]
 - [[An Inside Look at Star Wars Gaming]]
 - [[Blasters for Hire]]
+- [[Category - Star Wars Adventure Journal adventures|Category:Star Wars Adventure Journal adventures]]
+- [[Category - Star Wars Adventure Journal fiction|Category:Star Wars Adventure Journal fiction]]
 - [[Corellian Translines (article)]]
 - [[Cracken's Rebel Field Guide - Scanners|Cracken's Rebel Field Guide: Scanners]]
 - [[Cracken's Rebel Field Guide - Slicing Aids|Cracken's Rebel Field Guide: Slicing Aids]]

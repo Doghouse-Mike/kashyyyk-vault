@@ -1,8 +1,8 @@
 ---
 title: "Unidentified star system (Charity)"
 source: "https://starwars.fandom.com/wiki/Unidentified_star_system_(Charity)"
-revision: 15682260
-archived: 2026-12-03
+revision: 15894572
+archived: 2026-12-21
 categories:
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Star systems]]"
@@ -17,7 +17,8 @@ tags:
 > | | |
 > |---|---|
 > | **Astrographical information** | |
-> | Orbiting bodies | • [[Charity]][^ACAC-1]<br>• [[Charon (moon)\|Charon]][^ACAC-1] |
+> | Orbiting bodies | • [[Charity]][^ACAC-1]<br>• A [[Gas giant - Legends\|gas giant]][^ACAC-1]<br>• [[Charon (moon)\|Charon]][^ACAC-1]<br>• Other [[Planet - Legends\|planets]][^ACAC-1] |
+> | Space stations | A small [[Space station - Legends\|space station]][^ACAC-1] |
 > | **Societal information** | |
 > | Other species | [[Human - Legends\|Human]][^ACAC-1] |
 
@@ -25,7 +26,7 @@ A **star system** which contained the [[Planet - Legends|planet]] [[Charity]], t
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

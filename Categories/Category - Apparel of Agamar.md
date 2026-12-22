@@ -1,11 +1,16 @@
 ---
 title: "Category:Apparel of Agamar"
+aliases:
+  - "Category:Apparel of Agamar"
+source: "https://starwars.fandom.com/wiki/Category:Apparel_of_Agamar"
+revision: 15289656
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Apparel of Agamar
+[[Clothing]] and [[Armor]] from [[Agamar]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

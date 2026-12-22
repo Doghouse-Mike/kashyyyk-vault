@@ -1,11 +1,16 @@
 ---
 title: "Category:Collor Pondrat products"
+aliases:
+  - "Category:Collor Pondrat products"
+source: "https://starwars.fandom.com/wiki/Category:Collor_Pondrat_products"
+revision: 6071952
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Collor Pondrat products
+This category is for products from [[Collor Pondrat - Legends|Collor Pondrat]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Crowd artists"
+aliases:
+  - "Category:Crowd artists"
+source: "https://starwars.fandom.com/wiki/Category:Crowd_artists"
+revision: 14083150
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Crowd artists
+For individuals who worked as crowd artists on various *[[Star Wars]]* products.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

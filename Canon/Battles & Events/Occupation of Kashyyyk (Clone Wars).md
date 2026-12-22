@@ -1,8 +1,8 @@
 ---
 title: "Occupation of Kashyyyk (Clone Wars)"
 source: "https://starwars.fandom.com/wiki/Occupation_of_Kashyyyk_(Clone_Wars)"
-revision: 15790282
-archived: 2026-12-02
+revision: 15895411
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Kashyyyk]]"
   - "[[Category - Campaigns during the Republic Era]]"
@@ -34,3 +34,7 @@ The **occupation of Kashyyyk** was launched on the [[Planet|planet]] [[Kashyyyk]
 [^BMF-43-1]: [[Star Wars - Build the Millennium Falcon 43|*Star Wars: Build the Millennium Falcon* 43]] [[Guide to the Galaxy|Guide to the Galaxy: Kashyyyk's Fight for Freedom]]
 [^Date-2]: [[Star Wars - Build the Millennium Falcon 43|*Star Wars: Build the Millennium Falcon* 43]] [[Guide to the Galaxy|Guide to the Galaxy: Kashyyyk's Fight for Freedom]] establishes that [[Kashyyyk]] was occupied by the [[Confederacy of Independent Systems]] sometime before to the [[Battle of Kashyyyk]]. As *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the Battle of Kashyyyk to [[19 BBY]], the occupation of Kashyyyk must have taken place sometime before or during 19 [['ABY-BBY' dating system|BBY]].
 [^SWGA-3]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Ocupaci%C3%B3n_de_Kashyyyk_(Guerras_Clon%29)

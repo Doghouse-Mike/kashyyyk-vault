@@ -1,8 +1,8 @@
 ---
 title: "Tecave City"
 source: "https://starwars.fandom.com/wiki/Tecave_City"
-revision: 15806827
-archived: 2026-12-03
+revision: 15894377
+archived: 2026-12-21
 categories:
   - "[[Category - Capital cities]]"
   - "[[Category - Cerea locations]]"
@@ -24,7 +24,7 @@ tags:
 > | **Societal information** | |
 > | Affiliation | [[Cerean - Legends\|Cereans]] |
 
-**Tecave City** (pronounced /[tɛ'kɑve](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was the [[Capital - Legends|capital]] [[City - Legends|city]] of [[Cerea - Legends|Cerea]]. Notable for its ornamented, architecturally distinctive buildings, Tecave City shared its name with the [[Tecave]] plant. The one deviation from the semi-tall buildings that characterized the city was the structure that housed the [[Council of Elders (Cerea)|Council of Elders]]; a massive, metallic edifice seemingly overgrown with vegetation.[^Star-Wars-Prelude-to-Rebellion-1]
+**Tecave City** was the [[Capital - Legends|capital]] [[City - Legends|city]] of [[Cerea - Legends|Cerea]]. Notable for its ornamented, architecturally distinctive buildings, Tecave City shared its name with the [[Tecave]] plant. The one deviation from the semi-tall buildings that characterized the city was the structure that housed the [[Council of Elders (Cerea)|Council of Elders]]; a massive, metallic edifice seemingly overgrown with vegetation.[^Star-Wars-Prelude-to-Rebellion-1]
 
 ## Appearances
 

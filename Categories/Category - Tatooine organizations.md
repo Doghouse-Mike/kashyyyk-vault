@@ -1,15 +1,27 @@
 ---
 title: "Category:Tatooine organizations"
+aliases:
+  - "Category:Tatooine organizations"
+source: "https://starwars.fandom.com/wiki/Category:Tatooine_organizations"
+revision: 14943849
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Tatooine]]"
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Organizations of the Arkanis sector]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for organizations of [[Tatooine]].
 
-# Tatooine organizations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%90%E1%83%A2%E1%83%A3%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (92)
+## Pages in this category (93)
 
 - [[Adopt A Bantha Foundation]]
 - [[Affiliated Moisture Farmers]]
@@ -20,6 +32,7 @@ tags:
 - [[Bestine Chamber of Commerce]]
 - [[Bestine Port Authority]]
 - [[Cantina Commandos]]
+- [[Category - Tusken Raider groups|Category:Tusken Raider groups]]
 - [[Citizens' Militia]]
 - [[Clan of Grk'kkrs'ar]]
 - [[Cliegg Lars' quadrille]]

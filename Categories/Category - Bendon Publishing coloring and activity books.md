@@ -1,11 +1,20 @@
 ---
 title: "Category:Bendon Publishing coloring and activity books"
+aliases:
+  - "Category:Bendon Publishing coloring and activity books"
+source: "https://starwars.fandom.com/wiki/Category:Bendon_Publishing_coloring_and_activity_books"
+revision: 15642303
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon coloring and activity books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Bendon Publishing coloring and activity books
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Bendon_Publishing-%E1%83%98%E1%83%A1_%E1%83%92%E1%83%90%E1%83%A1%E1%83%90%E1%83%A4%E1%83%94%E1%83%A0%E1%83%90%E1%83%93%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%A1%E1%83%90%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%9D_%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bendon_Coloring_and_Activity_Books)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

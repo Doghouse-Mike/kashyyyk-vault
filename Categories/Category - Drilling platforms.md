@@ -1,11 +1,17 @@
 ---
 title: "Category:Drilling platforms"
+aliases:
+  - "Category:Drilling platforms"
+source: "https://starwars.fandom.com/wiki/Category:Drilling_platforms"
+revision: 9354819
+archived: 2026-12-21
+categories:
+  - "[[Category - Mining technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Drilling platforms
+For drilling platforms found in [[The galaxy - Legends|the galaxy]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

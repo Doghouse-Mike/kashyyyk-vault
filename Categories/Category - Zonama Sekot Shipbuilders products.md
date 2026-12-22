@@ -1,11 +1,16 @@
 ---
 title: "Category:Zonama Sekot Shipbuilders products"
+aliases:
+  - "Category:Zonama Sekot Shipbuilders products"
+source: "https://starwars.fandom.com/wiki/Category:Zonama_Sekot_Shipbuilders_products"
+revision: 12002054
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zonama Sekot Shipbuilders products
+This category is for products from [[Zonama Sekot Shipbuilders]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

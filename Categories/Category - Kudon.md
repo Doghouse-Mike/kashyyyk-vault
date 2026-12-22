@@ -1,11 +1,17 @@
 ---
 title: "Category:Kudon"
+aliases:
+  - "Category:Kudon"
+source: "https://starwars.fandom.com/wiki/Category:Kudon"
+revision: 7852348
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kudon
+This category is for members of the [[Kudon]] [[Species|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Droid starfighter/Legends"
 aliases:
   - "Droid starfighter/Legends"
 source: "https://starwars.fandom.com/wiki/Droid_starfighter/Legends"
-revision: 15827655
-archived: 2026-12-02
+revision: 15888185
+archived: 2026-12-21
 categories:
   - "[[Category - Battle droid models]]"
   - "[[Category - Droid classifications]]"
@@ -47,6 +47,9 @@ A **droid starfighter** was any [[Starfighter - Legends|starfighter]] powered by
 
 - *[[The Star Wars Sourcebook]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - *[[Secrets of Naboo]]*
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Coruscant Limited]]*
@@ -78,10 +81,8 @@ A **droid starfighter** was any [[Starfighter - Legends|starfighter]] powered by
 - [[Star Wars - The Official Starships & Vehicles Collection 77|*Star Wars: The Official Starships & Vehicles Collection* 77]] [[In Command|In Command: Commerce Guild Destroyer]]
 - [[Star Wars - The Official Starships & Vehicles Collection 77|*Star Wars: The Official Starships & Vehicles Collection* 77]] [[Did You Know_|Did You Know?]]
 
-
-   [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct)
-
-   [vulture droid](https://web.archive.org/web/20140223021940/http://starwars.com/explore/encyclopedia/technology/vulturedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vulturedroid) is defunct)
+- [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct)
+- [vulture droid](https://web.archive.org/web/20140223021940/http://starwars.com/explore/encyclopedia/technology/vulturedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vulturedroid) is defunct)
 - *[[Strongholds of Resistance]]*
 
 ## Notes and references
@@ -96,5 +97,5 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Droid_Starfighter)
 
 - Related categories:
-- Droid starfighter classes
-- Droid starfighters
+- [[Category - Droid starfighter classes|Droid starfighter classes]]
+- [[Category - Droid starfighters|Droid starfighters]]

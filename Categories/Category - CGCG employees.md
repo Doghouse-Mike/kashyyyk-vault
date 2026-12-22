@@ -1,11 +1,18 @@
 ---
 title: "Category:CGCG employees"
+aliases:
+  - "Category:CGCG employees"
+source: "https://starwars.fandom.com/wiki/Category:CGCG_employees"
+revision: 14563449
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Employees of the animation company [[CGCG|CGCG, Inc.]]
 
-# CGCG employees
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:CGCG,_Inc._%C3%A7al%C4%B1%C5%9Fanlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

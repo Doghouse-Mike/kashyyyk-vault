@@ -1,8 +1,8 @@
 ---
 title: "Sith cult"
 source: "https://starwars.fandom.com/wiki/Sith_cult"
-revision: 15881032
-archived: 2026-12-03
+revision: 15888003
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dark side organizations]]"
@@ -37,7 +37,7 @@ tags:
 
 A **Sith cult** was a cult comprised of [[Sith cultist|Sith cultists]] that followed the [[Sith]] [[Religion|religion]] and worshiped the [[Dark side of the Force|dark side of the Force]]. Some cults, such as the [[Sith Eternal]], would worship one or more specific [[Sith Lord|Sith Lords]] and practice their teachings, sometimes even with the goal of resurrecting the Sith Lord. Some cults were in possession of [[Sith artifact|artifacts]] and treated them as relics and sometimes even instruments to gain power.
 
-By the [[New Republic Era|time]] of the [[New Republic]], multiple cults had been formed following the Sith [[Battle of Endor|extinction]]. Such cults practiced their teachings included the [[Acolytes of the Beyond]], and the [[Alazmec of Winsit]], and continued to venerate and worship the Sith, despite there [[Galactic Civil War|destruction]].
+By the [[New Republic Era|time]] of the [[New Republic]], multiple cults had been formed following the Sith [[Battle of Endor|extinction]]. Such cults practiced their teachings included the [[Acolytes of the Beyond]], and the [[Alazmec of Winsit]], and continued to venerate and worship the Sith, despite their [[Galactic Civil War|destruction]].
 
 ## History
 
@@ -75,4 +75,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Culto_Sith)
 
 - Related categories:
-- Sith cults
+- [[Category - Sith cults|Sith cults]]

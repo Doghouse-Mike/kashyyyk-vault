@@ -1,11 +1,18 @@
 ---
 title: "Category:Destroyed stars"
+aliases:
+  - "Category:Destroyed stars"
+source: "https://starwars.fandom.com/wiki/Category:Destroyed_stars"
+revision: 15149238
+archived: 2026-12-21
+categories:
+  - "[[Category - Destroyed astronomical objects]]"
+  - "[[Category - Stars]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Destroyed stars
+This category is for [[Star|stars]] that [[Supernova|died]] or were destroyed.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

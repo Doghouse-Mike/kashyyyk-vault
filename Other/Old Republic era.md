@@ -4,8 +4,8 @@ aliases:
   - "Sith Era"
   - "Sith era"
 source: "https://starwars.fandom.com/wiki/Old_Republic_era"
-revision: 15777861
-archived: 2026-12-02
+revision: 15905413
+archived: 2026-12-21
 categories:
   - "[[Category - Publishing eras]]"
 tags:
@@ -199,7 +199,7 @@ The [[Great Hyperspace War - Legends|Great Hyperspace War]] took place in [[5000
 
 ### [[3678 BBY]]
 
-- *Star Wars: The Old Republic: Blood of the Empire*
+- *[[Star Wars - The Old Republic, Blood of the Empire|Star Wars: The Old Republic: Blood of the Empire]]*
 
 ### [[3667 BBY]]
 

@@ -1,15 +1,30 @@
 ---
 title: "Category:Assassins"
+aliases:
+  - "Category:Assassins"
+source: "https://starwars.fandom.com/wiki/Category:Assassins"
+revision: 14582878
+archived: 2026-12-21
+categories:
+  - "[[Category - Bounty hunters]]"
+  - "[[Category - Criminals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Assassin - Legends|assassins]]. See also [[Category - Bounty hunters|Category:Bounty hunters]].
 
-# Assassins
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Asesinos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Assassins)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%98%E1%83%99%E1%83%95%E1%83%98%E1%83%93%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Suikast%C3%A7%C4%B1lar)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%92%D0%B1%D0%B8%D0%B2%D1%86%D1%96)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (330)
+## Pages in this category (338)
 
 - [[Ahnjai Rahmma]]
 - [[Akku Seii]]
@@ -50,6 +65,14 @@ tags:
 - [[Caiza Quill]]
 - [[Callandri]]
 - [[Cassian Jeron Andor]]
+- [[Category - Assassin droids|Category:Assassin droids]]
+- [[Category - Assassin's Guild members|Category:Assassin's Guild members]]
+- [[Category - Clone X troopers|Category:Clone X troopers]]
+- [[Category - Covert Ops clone troopers|Category:Covert Ops clone troopers]]
+- [[Category - Emperor's Hands|Category:Emperor's Hands]]
+- [[Category - Members of the Kouhun|Category:Members of the Kouhun]]
+- [[Category - Order of the Night Wind members|Category:Order of the Night Wind members]]
+- [[Category - Shadow Killers|Category:Shadow Killers]]
 - [[Cato Parasitti]]
 - [[Cato Parasitti - Legends|Cato Parasitti/Legends]]
 - [[Chik Apla]]

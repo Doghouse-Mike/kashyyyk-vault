@@ -1,15 +1,29 @@
 ---
 title: "Category:Battles of Coruscant"
+aliases:
+  - "Category:Battles of Coruscant"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Coruscant"
+revision: 15452332
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Coruscant system]]"
+  - "[[Category - Culture of Coruscant]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles, missions, conflicts, etc. on or around [[Coruscant]].
 
-# Battles of Coruscant
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Batailles_de_Coruscant)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%A3%E1%83%A1%E1%83%90%E1%83%9C%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Coruscant_sava%C5%9Flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (131)
+## Pages in this category (139)
 
 - [[Ambush in the Coruscant system]]
 - [[Assault on Coruscant]]
@@ -50,6 +64,15 @@ tags:
 - [[Capture of Ahsoka Tano]]
 - [[Capture of Ahsoka Tano - Legends|Capture of Ahsoka Tano/Legends]]
 - [[Capture of the Death Star design team]]
+- [[Category - Battles of the Coruscant civil war|Category:Battles of the Coruscant civil war]]
+- [[Category - Battles of the Jedi Temple|Category:Battles of the Jedi Temple]]
+- [[Category - Battles of the Senate|Category:Battles of the Senate]]
+- [[Category - Battles of the Zhell–Taung war|Category:Battles of the Zhell–Taung war]]
+- [[Category - Coruscant riots|Category:Coruscant riots]]
+- [[Category - Coruscant terrorist attacks|Category:Coruscant terrorist attacks]]
+- [[Category - Missions to Coruscant|Category:Missions to Coruscant]]
+- [[Clash on Coruscant]]
+- [[Clash on Coruscant - LEGO|Clash on Coruscant/LEGO]]
 - [[Corellian privateer attack on Coruscant]]
 - [[Coruscant civil war]]
 - [[Coruscant Deployment]]
@@ -130,7 +153,6 @@ tags:
 - [[Skirmish in Zi-Zhinn Marketplace]]
 - [[Skirmish on Coruscant (32 BBY)]]
 - [[Skirmish on Coruscant (Clone Wars)]]
-- [[Skirmish on Coruscant (Kyber Saber)]]
 - [[Skirmish on Coruscant (Second Galactic Civil War)]]
 - [[Skirmish on Shinarcan Bridge Extension]]
 - [[Skirmishes on Coruscant]]

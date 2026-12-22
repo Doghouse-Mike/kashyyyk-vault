@@ -4,12 +4,11 @@ aliases:
   - "John Romita Sr."
   - "John Romita"
 source: "https://starwars.fandom.com/wiki/John_Romita_Sr."
-revision: 15373486
-archived: 2026-12-02
+revision: 15903915
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book pencillers]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
 kind: "People"
 tags:
   - fandom/starwars

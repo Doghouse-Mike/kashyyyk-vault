@@ -3,8 +3,8 @@ title: "Star Wars Battlefront: Prima Official Game Guide"
 aliases:
   - "Star Wars Battlefront: Prima Official Game Guide"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Battlefront:_Prima_Official_Game_Guide"
-revision: 14986763
-archived: 2026-12-03
+revision: 15894937
+archived: 2026-12-21
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Legends media]]"
@@ -63,7 +63,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R4 astromech droid - Legends\|R4 astromech droid]] - [[B-series battle droid - Legends\|B-series battle droid]]   - [[B1-series battle droid - Legends\|B1-series battle droid]]     - [[Assault battle droid]]     - [[Battle droid assassin]]   - [[B2-series super battle droid - Legends\|B2 super battle droid]] - [[Droideka - Legends\|Droideka]] - [[IG-227 Hailfire-class droid tank - Legends\|IG-227 *Hailfire*-class droid tank]] - [[GNK power droid - Legends\|GNK power droid]] - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]]   - [[FX-7 medical assistant droid - Legends\|FX-7 medical assistant droid]] - [[MSE-6 series repair droid - Legends\|MSE-6 series repair droid]] - [[OG-9 homing spider droid - Legends\|OG-9 homing spider droid]] - [[OOM-series battle droid - Legends\|OOM-series battle droid]]   - [[OOM pilot battle droid - Legends\|OOM pilot battle droid]] - [[Probe droid - Legends\|Probe droid]]   - [[R-1 recon droid]]   - [[R-4 recon droid]]   - [[Mark IV recon droid]] - [[Vulture-class starfighter - Legends\|Variable Geometry Self-Propelled Battle Droid, Mark I]] |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R4-series astromech droid - Legends\|R4 astromech droid]] - [[B-series battle droid - Legends\|B-series battle droid]]   - [[B1-series battle droid - Legends\|B1-series battle droid]]     - [[Assault battle droid]]     - [[Battle droid assassin]]   - [[B2-series super battle droid - Legends\|B2 super battle droid]] - [[Droideka - Legends\|Droideka]] - [[IG-227 Hailfire-class droid tank - Legends\|IG-227 *Hailfire*-class droid tank]] - [[GNK power droid - Legends\|GNK power droid]] - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]]   - [[FX-7 medical assistant droid - Legends\|FX-7 medical assistant droid]] - [[MSE-6 series repair droid - Legends\|MSE-6 series repair droid]] - [[OG-9 homing spider droid - Legends\|OG-9 homing spider droid]] - [[OOM-series battle droid - Legends\|OOM-series battle droid]]   - [[OOM pilot battle droid - Legends\|OOM pilot battle droid]] - [[Probe droid - Legends\|Probe droid]]   - [[R-1 recon droid]]   - [[R-4 recon droid]]   - [[Mark IV recon droid]] - [[Vulture-class starfighter - Legends\|Variable Geometry Self-Propelled Battle Droid, Mark I]] |
 | --- |
 
 Events
@@ -113,4 +113,5 @@ Miscellanea
 
 In other languages
 
+- [Deutsch](https://www.jedipedia.net/wiki/Battlefront:_Prima%27s_offizielles_L%C3%B6sungsbuch)
 - [polski](https://www.ossus.pl/biblioteka/Battlefront:_Prima_Official_Game_Guide)

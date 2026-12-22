@@ -5,8 +5,8 @@ aliases:
   - "Knights of the Old Republic 37: Prophet Motive, Part 2"
   - "Star Wars: Knights of the Old Republic 37: Prophet Motive, Part 2"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_37"
-revision: 14738421
-archived: 2026-12-02
+revision: 15893611
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -136,7 +136,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic #37--Prophet Motive part 2 (of 2)](https://www.darkhorse.com/Comics/15-786/Star-Wars-Knights-of-the-Old-Republic-37--Prophet-Motive-part-2-of-2) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20211231210840/https://www.darkhorse.com/Comics/15-786/Star-Wars-Knights-of-the-Old-Republic-37--Prophet-Motive-part-2-of-2))
 - [Star Wars: Knights of the Old Republic (2006) #37](https://www.marvel.com/comics/issue/54356/star_wars_knights_of_the_old_republic_2006_37) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220528051314/https://www.marvel.com/comics/issue/54356/star_wars_knights_of_the_old_republic_2006_37))
-- [*Star Wars: Knights of the Old Republic #37*](https://www.farawaypress.com/comics/swknights/swkotor37.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160315161520/https://www.farawaypress.com/comics/swknights/swkotor37.html))
+- [*Star Wars: Knights of the Old Republic #37*](https://www.farawaypress.com/comics/swknights/swkotor37.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160315161520/https://www.farawaypress.com/comics/swknights/swkotor37.html))
 
 In other languages
 

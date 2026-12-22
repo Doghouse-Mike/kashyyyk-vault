@@ -1,11 +1,15 @@
 ---
 title: "Category:Horizon Guard"
+aliases:
+  - "Category:Horizon Guard"
+source: "https://starwars.fandom.com/wiki/Category:Horizon_Guard"
+revision: 14796735
+archived: 2026-12-21
+categories:
+  - "[[Category - Knights of Zakuul]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Horizon Guard
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

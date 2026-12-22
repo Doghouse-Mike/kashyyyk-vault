@@ -1,11 +1,17 @@
 ---
 title: "Category:Zaarin military units"
+aliases:
+  - "Category:Zaarin military units"
+source: "https://starwars.fandom.com/wiki/Category:Zaarin_military_units"
+revision: 14107438
+archived: 2026-12-22
+categories:
+  - "[[Category - Military units by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zaarin military units
+Military units serving the [[Zaarin coup forces|rogue]] [[Zaarin's fleet|forces]] of [[Grand Admiral - Legends|Grand Admiral]] [[Demetrius Zaarin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

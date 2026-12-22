@@ -1,11 +1,16 @@
 ---
 title: "Category:Sonda Armament products"
+aliases:
+  - "Category:Sonda Armament products"
+source: "https://starwars.fandom.com/wiki/Category:Sonda_Armament_products"
+revision: 6290558
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sonda Armament products
+For all products manufactured by [[Sonda Armament]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Darropolis locations"
+aliases:
+  - "Category:Darropolis locations"
+source: "https://starwars.fandom.com/wiki/Category:Darropolis_locations"
+revision: 15653030
+archived: 2026-12-21
+categories:
+  - "[[Category - Hosnian Prime locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Darropolis locations
+This category is for locations on [[Darropolis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

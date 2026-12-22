@@ -4,8 +4,8 @@ aliases:
   - "Chidinkalu horn"
   - "Kitonak pipe"
 source: "https://starwars.fandom.com/wiki/Chidinkalu"
-revision: 15760603
-archived: 2026-12-02
+revision: 15890042
+archived: 2026-12-21
 categories:
   - "[[Category - Kitonak culture]]"
   - "[[Category - Legends articles]]"
@@ -71,6 +71,7 @@ The **Chidinkalu**, **Chidinkalu horn**, or **Kitonak pipe** was a [[Music - Leg
 - *[[Ultimate Alien Anthology]]*
 - [Friday Feature – Music Makers](https://web.archive.org/web/20110924011022/http://starwarsgalaxies.station.sony.com/players/news_archive.vm?id=67313&month=062007) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/players/news_archive.vm?id=67313&month=062007) is defunct)
 - [Music Makers: Guide to Musical Instruments](https://web.archive.org/web/20111124000847/http://starwarsgalaxies.station.sony.com/players/guides.vm?id=80153) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/players/guides.vm?id=80153) is defunct)
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Tatooine – Jabba the Hutt's Palace]] (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]* (First identified as Chidinkalu)
 - [[Star Wars - The Official Starships & Vehicles Collection 34|*Star Wars: The Official Starships & Vehicles Collection* 34]]
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

@@ -1,8 +1,8 @@
 ---
 title: "Milodon"
 source: "https://starwars.fandom.com/wiki/Milodon"
-revision: 15683098
-archived: 2026-12-02
+revision: 15900976
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Carnivorous creatures]]"
@@ -53,7 +53,7 @@ tags:
 > ―Kit Fisto and a milodon
 >
 
-**Milodons** were [[Sentience|non-sentient]], [[Centipede|centipede]]-like [[Insect|insects]] [[Homeworld|native]] to the [[Cave|caves]] of the [[Planet|planet]] [[Quarzite]], where they were used as mounts by the indigenous [[Kage]]. They could also be found on [[Hissrich]], where one attacked [[Jedi Master|Jedi Masters]] [[Kit Fisto]] and [[Tenth Brother|Prosset Dibs]] during the [[Clone Wars]]. Later, the [[Kage Warriors]] used milodons during their [[Safe cargo objective|rescue]] of [[Pluma Sodi]].
+**Milodons** were [[Sentience|non-sentient]], [[Centipede|centipede]]-like [[Insect|insects]] [[Homeworld|native]] to the [[Cave|caves]] of the [[Planet|planet]] [[Quarzite]], where they were used as mounts by the indigenous [[Kage]]. They could also be found on [[Hissrich]], where one attacked [[Jedi Master|Jedi Masters]] [[Kit Fisto]] and [[Tenth Brother|Prosset Dibs]] during the [[Clone Wars]]. Later, the [[Kage Warriors]] used milodons during their [[Job on Quarzite|rescue]] of [[Pluma Sodi]].
 
 ## Biology and appearance
 
@@ -74,7 +74,7 @@ Milodons found on [[Quarzite]] had mottled [[Color|purple]] and brown carapaces 
 > ―Kit Fisto and Prosset Dibs
 >
 
-[[Homeworld|Native]] to the deep [[Crystal|crystal]] [[Cave|caves]] of the [[Planet|planet]] Quarzite,[^Absolutely-Everything-You-Need-to-Know-5] milodons were ridden by the indigenous [[Kage]],[^Encyclopedia-1] who used them to carry people and goods over long distances.[^Absolutely-Everything-You-Need-to-Know-5] They also inhabited caves on Hissrich, where one attacked [[Jedi Master|Jedi Masters]] [[Kit Fisto]] and [[Tenth Brother|Prosset Dibs]] early in the [[Clone Wars]], though the pair managed to drive it off with their [[Lightsaber|lightsabers]].[^Mace-Windu-Part-III-3] In the [[Standard year|year]] [[20 BBY]],[^Galactic-Atlas-8] the [[Kage Warriors]] used several of these scampering creatures to catch and board a racing subtram to [[Safe cargo objective|rescue]] captive[^Bounty-2] warrior[^Absolutely-Everything-You-Need-to-Know-5] [[Pluma Sodi]], the sister of Kage Warrior leader [[Krismo Sodi]].[^Bounty-2]
+[[Homeworld|Native]] to the deep [[Crystal|crystal]] [[Cave|caves]] of the [[Planet|planet]] Quarzite,[^Absolutely-Everything-You-Need-to-Know-5] milodons were ridden by the indigenous [[Kage]],[^Encyclopedia-1] who used them to carry people and goods over long distances.[^Absolutely-Everything-You-Need-to-Know-5] They also inhabited caves on Hissrich, where one attacked [[Jedi Master|Jedi Masters]] [[Kit Fisto]] and [[Tenth Brother|Prosset Dibs]] early in the [[Clone Wars]], though the pair managed to drive it off with their [[Lightsaber|lightsabers]].[^Mace-Windu-Part-III-3] In the [[Standard year|year]] [[20 BBY]],[^Galactic-Atlas-8] the [[Kage Warriors]] used several of these scampering creatures to catch and board a racing subtram to [[Job on Quarzite|rescue]] captive[^Bounty-2] warrior[^Absolutely-Everything-You-Need-to-Know-5] [[Pluma Sodi]], the sister of Kage Warrior leader [[Krismo Sodi]].[^Bounty-2]
 
 ## Behind the scenes
 
@@ -93,10 +93,8 @@ A "pinup of a Quazite girl giving a piece of meat to a baby Quarzite millipede" 
 
 - [[Star Wars - The Clone Wars The Complete Season Four|*Star Wars: The Clone Wars* The Complete Season Four]]
 - ["Bounty" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211921/https://www.starwars.com/series/clone-wars/bounty-episode-guide)) (First identified as milodon)
-
-   [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-
-   [Krismo Sodi](https://web.archive.org/web/20131107231552/http://starwars.com/explore/encyclopedia/characters/krismosodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/krismosodi) is defunct)
+- [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
+- [Krismo Sodi](https://web.archive.org/web/20131107231552/http://starwars.com/explore/encyclopedia/characters/krismosodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/krismosodi) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 - [[Star Wars - Build the Millennium Falcon 66|*Star Wars: Build the Millennium Falcon* 66]] [[Guide to the Galaxy|Guide to the Galaxy: Visiting Quarzite]]
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*

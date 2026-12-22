@@ -3,8 +3,8 @@ title: "Colonization of Ohma-D'un/Legends"
 aliases:
   - "Colonization of Ohma-D'un/Legends"
 source: "https://starwars.fandom.com/wiki/Colonization_of_Ohma-D'un/Legends"
-revision: 15798871
-archived: 2026-12-02
+revision: 15901107
+archived: 2026-12-21
 categories:
   - "[[Category - Culture of Naboo]]"
   - "[[Category - Events during the Great Peace of the Republic]]"
@@ -85,7 +85,8 @@ Although the colonization effort was successful, the new Gungan moon did not enj
 
 ## Sources
 
-- [The *Mantaris*](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
 - [Meet Toba: Soldier and Scout](https://web.archive.org/web/20010421102628/http://www.wizards.com/starwars/article.asp?x=sw20010308a&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010308a&c=rpg) is defunct)
 - ["The Starfighter Trap" Character Statistics](https://web.archive.org/web/20041012235945/http://www.wizards.com/starwars/article.asp?x=starfighter_stats) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=starfighter_stats) is defunct)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

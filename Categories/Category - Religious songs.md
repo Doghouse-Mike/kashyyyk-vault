@@ -1,11 +1,19 @@
 ---
 title: "Category:Religious songs"
+aliases:
+  - "Category:Religious songs"
+source: "https://starwars.fandom.com/wiki/Category:Religious_songs"
+revision: 2073321
+archived: 2026-12-22
+categories:
+  - "[[Category - Religions]]"
+  - "[[Category - Religious codes and documents]]"
+  - "[[Category - Songs]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Religious songs
+Category of religious and spiritual songs.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

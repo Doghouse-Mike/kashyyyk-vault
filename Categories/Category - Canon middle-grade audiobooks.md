@@ -1,18 +1,30 @@
 ---
 title: "Category:Canon middle-grade audiobooks"
+aliases:
+  - "Category:Canon middle-grade audiobooks"
+source: "https://starwars.fandom.com/wiki/Category:Canon_middle-grade_audiobooks"
+revision: 14295678
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon audiobooks]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Canon]] [middle-grade](https://en.wikipedia.org/wiki/Middle_grade_literature) audiobooks. Usually these are adapted from [[Category - Canon middle-grade novels|middle-grade novels]]
 
-# Canon middle-grade audiobooks
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%A3%E1%83%93%E1%83%98%E1%83%9D%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%94%E1%83%91%E1%83%98_%E1%83%A1%E1%83%90%E1%83%A8%E1%83%A3%E1%83%90%E1%83%9A%E1%83%9D_%E1%83%A1%E1%83%99%E1%83%9D%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A1%E1%83%90%E1%83%99%E1%83%98%E1%83%A1%E1%83%97%E1%83%95%E1%83%98%E1%83%A1)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Canon_gen%C3%A7_okuyucu_sesli_kitaplar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (26)
+## Pages in this category (28)
 
 - [[A New Hope - The Princess, the Scoundrel, and the Farm Boy (audiobook)|A New Hope: The Princess, the Scoundrel, and the Farm Boy (audiobook)]]
+- [[Ahsoka - A Novelization of Season One (audiobook)|Ahsoka: A Novelization of Season One (audiobook)]]
 - [[Before the Awakening (audiobook)]]
+- [[Category - Star Wars - The High Republic middle-grade audiobooks|Category:Star Wars: The High Republic middle-grade audiobooks]]
 - [[Hiding from the Dark (audiobook)]]
 - [[Hunters - Battle for the Arena (audiobook)|Hunters: Battle for the Arena (audiobook)]]
 - [[Join the Resistance - Books 1-3|Join the Resistance: Books 1-3]]

@@ -1,11 +1,17 @@
 ---
 title: "Category:Sedrians"
+aliases:
+  - "Category:Sedrians"
+source: "https://starwars.fandom.com/wiki/Category:Sedrians"
+revision: 915446
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sedrians
+This is the category for [[Sedrian|Sedrians]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

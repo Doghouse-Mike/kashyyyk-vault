@@ -3,8 +3,8 @@ title: "Fairouz Ai"
 aliases:
   - "Ai Fairouz"
 source: "https://starwars.fandom.com/wiki/Fairouz_Ai"
-revision: 15846950
-archived: 2026-12-02
+revision: 15900339
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Visions voice actors]]"
 kind: "People"
@@ -137,8 +137,11 @@ Fairouz Ai also voiced the [[Bounty hunter|bounty hunter]] [[Sevn]] in the origi
 
 ## External links
 
-- ファイルーズあい 🎃 Fairouz Ai ([@fairouz\_ai](https://instagram.com/fairouz_ai)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-0924-0024-55/https://instagram.com:443/fairouz_ai)) (screenshot)
+- [Official website](https://mausu.net/talent/fairouz-ai.html) ([backup link](https://web.archive.org/web/20251001202307/https://mausu.net/talent/fairouz-ai.html))
+- ファイルーズあい🦋Fairouz Ai ([@fairouz\_ai](https://instagram.com/fairouz_ai)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-0924-0024-55/https://instagram.com:443/fairouz_ai)) (screenshot)
 - ファイルーズあい 🎃 Fairouz Ai ([@fairouzzzzzz](https://twitter.com/fairouzzzzzz)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20230228032555/https://twitter.com/fairouzzzzzz))
+- [ファイルーズあい / Fairouz Ai](https://www.youtube.com/channel/UC8ENpaCUAHChPhSq-0NaR6w) on [YouTube](https://www.youtube.com/) ([backup link](https://web.archive.org/web/20261106173529/https://www.youtube.com/channel/UC8ENpaCUAHChPhSq-0NaR6w))
+- [‎Fairouz Ai](https://music.apple.com/us/artist/fairouz-ai/1542295912) on [Apple](https://en.wikipedia.org/wiki/Apple_Inc.)'s [official website](https://www.apple.com/) ([backup link](https://web.archive.org/web/20261204093701/https://music.apple.com/us/artist/fairouz-ai/1542295912))
+- [ファイルーズあい](https://open.spotify.com/intl-us/artist/1RZGU2Iid8PBaoW37CVDZz) on [Spotify](https://en.wikipedia.org/wiki/Spotify) ([backup link](https://megalodon.jp/2026-1204-1850-48/https://open.spotify.com:443/intl-us/artist/1RZGU2Iid8PBaoW37CVDZz))
 - [Fairouz Ai](https://en.wikipedia.org/wiki/Fairouz_Ai) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Fairouz Ai](https://www.imdb.com/name/nm10667764) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
-- [ファイルーズあい | 所属タレント](https://mausu.net/talent/fairouz-ai.html) ([Japanese](https://en.wikipedia.org/wiki/Japanese_language)) on [Mausu Promotion](https://en.wikipedia.org/wiki/Mausu_Promotion) ([backup link](https://web.archive.org/web/20251001202307/https://mausu.net/talent/fairouz-ai.html))

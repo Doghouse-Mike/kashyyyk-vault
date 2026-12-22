@@ -3,8 +3,8 @@ title: "Ahsoka: Sabine's Loth-Cat"
 aliases:
   - "Ahsoka: Sabine's Loth-Cat"
 source: "https://starwars.fandom.com/wiki/Ahsoka:_Sabine's_Loth-Cat"
-revision: 14718927
-archived: 2026-12-02
+revision: 15886897
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -71,7 +71,7 @@ Locations
 
 [^Disney--1]: [Ahsoka: Sabine's Loth-Cat](https://www.disneyplus.com/movies/ahsoka-sabines-loth-cat/7WrueeJH7mqL) on [[Disney+]] ([backup link](https://web.archive.org/web/20231223224443/https://www.disneyplus.com/movies/ahsoka-sabines-loth-cat/7WrueeJH7mqL))
 [^Lofi-2]: [Sabine's Loth-Cat | Star Wars Lofi | #Ahsoka](https://www.youtube.com/watch?v=uSqsyC780OY) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20231003141859/https://www.youtube.com/watch?v=uSqsyC780OY))
-[^Tweet-3]: [[Disney+]] ([@DisneyPlus](https://twitter.com/DisneyPlus)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DisneyPlus/status/1738197700045336772)): "This is your sign to kick off your holiday weekend. 🎁🎄" ([backup link](https://archive.ph/R9QEv)) ‡
+[^Tweet-3]: [[Disney+]] ([@DisneyPlus](https://twitter.com/DisneyPlus)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DisneyPlus/status/1738197700045336772)): "This is your sign to kick off your holiday weekend. 🎁🎄" ([backup link](https://megalodon.jp/2026-1129-2205-13/https://x.com:443/DisneyPlus/status/1738197700045336772))
 
 ## External links
 

@@ -1,8 +1,8 @@
 ---
 title: "Kindred"
 source: "https://starwars.fandom.com/wiki/Kindred"
-revision: 15569631
-archived: 2026-12-02
+revision: 15904848
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Canon media]]"
@@ -155,7 +155,7 @@ Locations
 
 Organizations and titles
 
-| - [[Agent]] - [[Alliance to Restore the Republic]]   - [[Alliance Military]]     - [[Massassi Group]]       - [[Spectres]]     - [[Alliance Army]]       - [[Rebel trooper]]     - [[Alliance officer\|Rebel officer]]     - [[Rebel pilot]]   - [[Lothal resistance group]]   - [[Alliance High Command\|Rebel Command]] (Mentioned only) - [[Assassin]] - [[Bridger family]] - [[Galactic Empire]]   - [[Imperial Military]]     - [[Imperial Army]]       - [[Imperial combat driver]]       - [[Stormtrooper Corps]]         - [[Scout trooper]]         - [[Stormtrooper]]     - [[Imperial Navy]]       - [[Imperial Starfighter Corps]]         - [[Imperial Starfighter Pilot\|TIE fighter pilot]]       - [[Seventh Fleet (Galactic Empire)\|7th Fleet]]     - [[Lothal garrison]]   - [[Imperial Officer Corps]]     - [[Imperial officer]]       - [[Imperial Navy's officer corps]]         - [[Chimaera's bridge officer corps\|*Chimaera*'s bridge officer corps]] | - [[Governor]]   - [[Governor\|Governor of the Lothal sector]] - [[Jedi]]   - [[Jedi Knight]]   - [[Padawan]] - [[Mandalorian]]   - [[House Vizsla]]     - [[Clan Wren]] - [[Mothma family]] - [[Officer]]   - [[Captain]]   - [[Commander]]   - [[Grand Admiral]]   - [[Lieutenant Commander]] - [[Pryce family]] - [[Syndulla clan]] |
+| - [[Agent]] - [[Alliance to Restore the Republic]]   - [[Alliance Military]]     - [[Massassi Group]]       - [[Spectres]]     - [[Alliance Army]]       - [[Rebel trooper]]     - [[Alliance officer\|Rebel officer]]     - [[Rebel pilot]]   - [[Lothal resistance group]]   - [[Alliance High Command\|Rebel Command]] (Mentioned only) - [[Assassin]] - [[Bridger family]] - [[Galactic Empire]]   - [[Imperial Military]]     - [[Imperial Army]]       - [[Imperial combat driver]]       - [[Stormtrooper Corps]]         - [[Scout trooper]]         - [[Stormtrooper]]     - [[Imperial Navy]]       - [[Imperial Starfighter Corps]]         - [[Imperial Starfighter Pilot\|TIE fighter pilot]]       - [[Seventh Fleet (Galactic Empire)\|7th Fleet]]     - [[Lothal garrison]]   - [[Imperial Officer Corps]]     - [[Imperial officer]]       - [[Imperial Navy's officer corps]]         - [[Chimaera's bridge officer corps\|*Chimaera*'s bridge officer corps]] | - [[Governor]]   - [[Governor\|Governor of the Lothal sector]] - [[Jedi]]   - [[Jedi Knight]]   - [[Padawan]] - [[Mandalorian]]   - [[House Vizsla]]     - [[Clan Wren]] - [[Mothma family]] - [[Officer]]   - [[Captain]]   - [[Commander]]   - [[Grand Admiral]]   - [[Lieutenant Commander]] - [[Pryce family]] - [[Semaj family]] - [[Syndulla clan]] |
 | --- | --- |
 
 Sentient species

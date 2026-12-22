@@ -1,11 +1,21 @@
 ---
 title: "Category:Jinata Security personnel"
+aliases:
+  - "Category:Jinata Security personnel"
+source: "https://starwars.fandom.com/wiki/Category:Jinata_Security_personnel"
+revision: 15064465
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals affiliated with **[[Jinata Security]]**
 
-# Jinata Security personnel
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Personal_de_Seguridad_Jinata)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

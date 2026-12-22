@@ -1,8 +1,8 @@
 ---
 title: "Gennoh Ikagi's lightsaber"
 source: "https://starwars.fandom.com/wiki/Gennoh_Ikagi's_lightsaber"
-revision: 15869014
-archived: 2026-12-02
+revision: 15892177
+archived: 2026-12-21
 categories:
   - "[[Category - Non-canon articles]]"
   - "[[Category - Red lightsabers]]"
@@ -86,7 +86,7 @@ Concept art designed by Miori Tsusaka.[^Lightsaber-Showcase-3-3]
 
 [^A-New-Threat-1]: ![TheNinthJedi-TemplateLogo|108](https://static.wikia.nocookie.net/starwars/images/e/e7/TheNinthJedi-TemplateLogo.png/revision/latest/scale-to-width-down/800) [[Star Wars - Visions Presents - The Ninth Jedi|*Star Wars: Visions Presents - The Ninth Jedi*]] — "[[A New Threat]]"
 [^Trailer-Debut-2]: [*Star Wars: Visions Presents - The Ninth Jedi* Trailer Debut - Update](https://www.starwars.com/news/star-wars-visions-presents-the-ninth-jedi-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260701211005/https://www.starwars.com/news/star-wars-visions-presents-the-ninth-jedi-trailer))
-[^Lightsaber-Showcase-3-3]: [[Production I.G]] ([@ProductionIG](https://twitter.com/ProductionIG)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/ProductionIG/status/2089351552322637995) on [[August 17]], [[2026]]): "Lightsaber Showcase Part 3! Check out the lightsabers of Tafflah, Bee-Toh, and Gennoh! ✨ As a survivor of the Sith, Gennoh wields a Sith saber, not one made by Zhima.⚔️ Lightsaber Design: Miori Tsusaka" ([backup link](https://megalodon.jp/2026-0903-0731-03/https://x.com:443/ProductionIG/status/2089351552322637995)) (screenshot) ‡
+[^Lightsaber-Showcase-3-3]: [[Production I.G]] ([@ProductionIG](https://twitter.com/ProductionIG)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/ProductionIG/status/2089351552322637995) on [[August 17]], [[2026]]): "Lightsaber Showcase Part 3! Check out the lightsabers of Tafflah, Bee-Toh, and Gennoh! ✨ As a survivor of the Sith, Gennoh wields a Sith saber, not one made by Zhima.⚔️ Lightsaber Design: Miori Tsusaka" ([backup link](https://web.archive.org/web/20260817140003/https://twitter.com/ProductionIG/status/2089351552322637995)) (screenshot)
 
 In other languages
 

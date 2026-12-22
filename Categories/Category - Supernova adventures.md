@@ -1,11 +1,17 @@
 ---
 title: "Category:Supernova adventures"
+aliases:
+  - "Category:Supernova adventures"
+source: "https://starwars.fandom.com/wiki/Category:Supernova_adventures"
+revision: 10239470
+archived: 2026-12-22
+categories:
+  - "[[Category - West End Games adventures]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Supernova adventures
+This category is for [[Roleplaying game|roleplaying game]] adventures included within [[Supernova (sourcebook)|*Supernova*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

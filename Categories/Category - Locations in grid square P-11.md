@@ -1,11 +1,16 @@
 ---
 title: "Category:Locations in grid square P-11"
+aliases:
+  - "Category:Locations in grid square P-11"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_P-11"
+revision: 12132073
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations in grid square P-11
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

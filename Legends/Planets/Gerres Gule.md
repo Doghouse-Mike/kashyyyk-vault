@@ -1,8 +1,8 @@
 ---
 title: "Gerres Gule"
 source: "https://starwars.fandom.com/wiki/Gerres_Gule"
-revision: 15884691
-archived: 2026-12-02
+revision: 15893401
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square P-15]]"
@@ -35,7 +35,7 @@ tags:
 > | **Societal information** | |
 > | Native species | [[Kulless]][^CSWE-Gule-3] |
 
-**Gerres Gule** was a [[Planet - Legends|planet]][^CSWE-Gule-3] that was an orbiting body of the [[Gerres Gule system - Legends|Gerres Gule system]], located in the [[Primtara sector - Legends|Primtara sector]] of the [[Mid Rim - Legends|Mid Rim]].[^EAOC-1] The planet was the [[Homeworld - Legends|homeworld]] of[^CSWE-Gule-3] the [[Sentience - Legends|sentient]] [[Kulless]] [[Species - Legends|species]].[^Guide-4]
+**Gerres Gule** was a [[Planet - Legends|planet]][^CSWE-Gule-3] of the [[Gerres Gule system - Legends|Gerres Gule system]], located in the [[Primtara sector - Legends|Primtara sector]][^EAOC-1] that lay within the boundaries of [[Trailing Sectors - Legends|Trailing Sectors]][^Region-2] portion of the [[Mid Rim - Legends|Mid Rim]].[^EAOC-1] The planet was the [[Homeworld - Legends|homeworld]] of[^CSWE-Gule-3] the [[Sentience - Legends|sentient]] [[Kulless]] [[Species - Legends|species]].[^Guide-4]
 
 ## Behind the scenes
 
@@ -57,4 +57,4 @@ Gerres Gule was introduced in the manual for the [[2002]] [[Rainbow Studios]] [[
 [^CSWE-Gule-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 335 ("Gerres Gule")
 [^Guide-4]: [[Star Wars - Racer Revenge - Prima's Official Strategy Guide|*Star Wars: Racer Revenge*: Prima's Official Strategy Guide]]
 [^Racer-5]: *[[Star Wars - Racer Revenge|Star Wars: Racer Revenge]]* (manual)
-[^TEA-6]: *[[The Essential Atlas]]* — Based on corresponding data for [[Gerres Gule system - Legends|Gerres Gule system/Legends]]
+[^TEA-6]: *[[The Essential Atlas]]* — Based on corresponding data for [[Gerres Gule system - Legends|Gerres Gule system]]

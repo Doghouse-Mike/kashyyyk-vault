@@ -1,11 +1,17 @@
 ---
 title: "Category:Obas system locations"
+aliases:
+  - "Category:Obas system locations"
+source: "https://starwars.fandom.com/wiki/Category:Obas_system_locations"
+revision: 15120358
+archived: 2026-12-22
+categories:
+  - "[[Category - Andirma sector locations]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Obas system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

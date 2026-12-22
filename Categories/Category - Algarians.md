@@ -1,11 +1,18 @@
 ---
 title: "Category:Algarians"
+aliases:
+  - "Category:Algarians"
+source: "https://starwars.fandom.com/wiki/Category:Algarians"
+revision: 6167377
+archived: 2026-12-21
+categories:
+  - "[[Category - Algarian culture]]"
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Algarians
+For all [[Algarian|Algarians]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

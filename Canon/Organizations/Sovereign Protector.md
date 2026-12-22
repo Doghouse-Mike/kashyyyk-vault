@@ -3,8 +3,8 @@ title: "Sovereign Protector"
 aliases:
   - "Sovereign Protectors"
 source: "https://starwars.fandom.com/wiki/Sovereign_Protector"
-revision: 15619958
-archived: 2026-12-03
+revision: 15899716
+archived: 2026-12-21
 categories:
   - "[[Category - Bodyguards]]"
   - "[[Category - Canon articles]]"
@@ -54,7 +54,7 @@ As soon as Rey ignited [[Leia's lightsaber (2)|Leia's lightsaber]] in defiance t
 
 ## Organization
 
-A [[Military rank|military rank]] similar to that of the [[Galactic Empire|Old Empire's]] [[Emperor's Royal Guard|Royal Guard]],[^TROS-VD-1] individuals of this position acted as the personal guards of [[Darth]] Sidious.[^TROS-EE-3] Such a rank within the [[Sith Eternal]] could only have been achieved by the best of their [[Sith Eternal army|army's]] [[Sith trooper|Sith troopers]].[^TROS-VD-1]
+A [[Military rank|military rank]] similar to that of the [[Emperor's Royal Guard]] of the [[Galactic Empire]],[^TROS-VD-1] individuals of this position acted as the personal guards of [[Darth]] Sidious.[^TROS-EE-3] Such a rank within the [[Sith Eternal]] could only have been achieved by the best of their [[Sith Eternal army|army's]] [[Sith trooper|Sith troopers]].[^TROS-VD-1]
 
 ## Equipment
 

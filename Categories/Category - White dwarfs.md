@@ -1,11 +1,18 @@
 ---
 title: "Category:White dwarfs"
+aliases:
+  - "Category:White dwarfs"
+source: "https://starwars.fandom.com/wiki/Category:White_dwarfs"
+revision: 14750566
+archived: 2026-12-22
+categories:
+  - "[[Category - Compact stars]]"
+  - "[[Category - Dwarf stars]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# White dwarfs
+This category is for [[White dwarf (2)|white dwarfs]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

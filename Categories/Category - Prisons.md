@@ -1,15 +1,28 @@
 ---
 title: "Category:Prisons"
+aliases:
+  - "Category:Prisons"
+source: "https://starwars.fandom.com/wiki/Category:Prisons"
+revision: 14034312
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by type]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Prison|prisons]], penitentiaries, jails, correctional facilities, and detention centers.
 
-# Prisons
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Gef%C3%A4ngnisse)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Prisiones)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Prisons)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AA%E1%83%98%E1%83%AE%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (173)
+## Pages in this category (183)
 
 - [[Abridon holding camp]]
 - [[Akrit'tar prison]]
@@ -32,6 +45,16 @@ tags:
 - [[Camp Four - Legends|Camp Four/Legends]]
 - [[Camp Three (Naboo)]]
 - [[Cantham Cellar]]
+- [[Category - Imperial factory facilities|Category:Imperial factory facilities]]
+- [[Category - Jails and holding areas|Category:Jails and holding areas]]
+- [[Category - Labor camps|Category:Labor camps]]
+- [[Category - Prison astronomical objects|Category:Prison astronomical objects]]
+- [[Category - Prison cells|Category:Prison cells]]
+- [[Category - Prison colonies|Category:Prison colonies]]
+- [[Category - Prison ship classes|Category:Prison ship classes]]
+- [[Category - Prison ships|Category:Prison ships]]
+- [[Category - Prison stations|Category:Prison stations]]
+- [[Category - Prison types|Category:Prison types]]
 - [[Centax-1 Maximum Correctional]]
 - [[Cestus Penitentiary]]
 - [[Chambers of Persuasion]]

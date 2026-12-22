@@ -1,11 +1,16 @@
 ---
 title: "Category:Chance cubes"
+aliases:
+  - "Category:Chance cubes"
+source: "https://starwars.fandom.com/wiki/Category:Chance_cubes"
+revision: 13568890
+archived: 2026-12-21
+categories:
+  - "[[Category - Gaming]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chance cubes
+This category is for [[Chance cube (2)|chance cubes]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

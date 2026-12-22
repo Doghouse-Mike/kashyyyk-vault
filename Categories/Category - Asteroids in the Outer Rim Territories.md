@@ -1,15 +1,26 @@
 ---
 title: "Category:Asteroids in the Outer Rim Territories"
+aliases:
+  - "Category:Asteroids in the Outer Rim Territories"
+source: "https://starwars.fandom.com/wiki/Category:Asteroids_in_the_Outer_Rim_Territories"
+revision: 15538483
+archived: 2026-12-21
+categories:
+  - "[[Category - Asteroids by region]]"
+  - "[[Category - Astronomical objects in the Outer Rim Territories]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Asteroid|asteroids]] located in the [[Outer Rim Territories]].
 
-# Asteroids in the Outer Rim Territories
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A1%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (67)
+## Pages in this category (68)
 
 - [['Woern's Asteroid'|"Woern's Asteroid"]]
 - [[24 Tredway]]
@@ -22,7 +33,7 @@ tags:
 - [[Alpha-Omega]]
 - [[Asteroid X342]]
 - [[Attila]]
-- [[AX-235]]
+- [[Ax-235]]
 - [[Bandin Dobah's asteroid base]]
 - [[Banvhar Station]]
 - [[Belderone sector prison asteroid]]
@@ -33,6 +44,7 @@ tags:
 - [[Buula's Rocky Home]]
 - [[Cairn]]
 - [[Cantrosian asteroid base]]
+- [[Category - Lake asteroids|Category:Lake asteroids]]
 - [[Cavrilhu's Kauron base]]
 - [[Crseih Station]]
 - [[Deva's asteroid]]

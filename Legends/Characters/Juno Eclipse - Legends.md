@@ -3,8 +3,8 @@ title: "Juno Eclipse/Legends"
 aliases:
   - "Juno Eclipse/Legends"
 source: "https://starwars.fandom.com/wiki/Juno_Eclipse/Legends"
-revision: 15773517
-archived: 2026-12-02
+revision: 15905854
+archived: 2026-12-21
 categories:
   - "[[Category - 19 BBY births]]"
   - "[[Category - Alliance Fleet captains]]"
@@ -322,7 +322,7 @@ When Boba Fett reached Kamino, he landed *Slave I* in Timira City, where Vader w
 
 As they made their way towards the top of the cloning facility, Eclipse noticed multiple [[Kamino cloning chamber|cloning tubes]] containing specimens that all possessed a distinctly familiar face. Then the realization dawned on her—each of the figures contained in a separate cloning tank had Starkiller's face. They were all clones of Galen Marek.[^TFUIIn-10] Shocked and dumbfounded, her hope that Starkiller was truly alive again was virtually shattered by the discovery that Boba Fett had told her the truth after all.[^TFUIIc-11] She quickly began putting the pieces together and realized that Vader was indeed responsible for Starkiller's miraculous return, only it wasn't technically "Starkiller" whom she saw on the *Salvation*—just a copy of the original Starkiller who died on the Death Star. As much as Eclipse didn't want to, she was forced to admit that it was the most logical explanation, one that made far more sense than her hope that Starkiller was able to stave off death itself.[^TFUIIn-10]
 
-Her mind drifted back to the clone she had seen on the *Salvation*, causing her to think about the inherent dangers and unreliability of [[Cloning - Legends|cloning]]. Considering the fact that many clones [[Clone madness|went insane]] in the past due to identity crises, she feared that the first clone she had seen might not be any different. Eclipse was also repulsed by the thought of how the clones were obviously created from the real Starkiller, or more specifically, his corpse's cells. Despite all of her doubt and uncertainty, Eclipse decided to believe that the clone she saw on the *Salvation* would turn out to be the same hero that the first Starkiller had been. After persuading herself to not judge the clone's feelings as counterfeit, she desperately hoped that Darth Vader would fail in his efforts to mold the clone into a monster, just as he failed to do so with Marek.[^TFUIIn-10]
+Her mind drifted back to the clone she had seen on the *Salvation*, causing her to think about the inherent dangers and unreliability of [[Cloning - Legends|cloning]]. Considering the fact that many clones [[Clone madness - Legends|went insane]] in the past due to identity crises, she feared that the first clone she had seen might not be any different. Eclipse was also repulsed by the thought of how the clones were obviously created from the real Starkiller, or more specifically, his corpse's cells. Despite all of her doubt and uncertainty, Eclipse decided to believe that the clone she saw on the *Salvation* would turn out to be the same hero that the first Starkiller had been. After persuading herself to not judge the clone's feelings as counterfeit, she desperately hoped that Darth Vader would fail in his efforts to mold the clone into a monster, just as he failed to do so with Marek.[^TFUIIn-10]
 
 ### Clone of Starkiller
 

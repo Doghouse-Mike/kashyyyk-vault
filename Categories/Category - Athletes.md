@@ -1,15 +1,27 @@
 ---
 title: "Category:Athletes"
+aliases:
+  - "Category:Athletes"
+source: "https://starwars.fandom.com/wiki/Category:Athletes"
+revision: 12272333
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+  - "[[Category - Sports]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+A category for athletes who participate in the varied sports throughout the [[The galaxy - Legends|galaxy]].
 
-# Athletes
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%97%E1%83%9A%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Atletler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (95)
+## Pages in this category (103)
 
 - [[Aerobat]]
 - [[Aimee Kraeff]]
@@ -24,6 +36,14 @@ tags:
 - [[Calder Brya]]
 - [[Campion Dey]]
 - [[Cassilyda Cryar]]
+- [[Category - Duelists|Category:Duelists]]
+- [[Category - Fathier jockeys|Category:Fathier jockeys]]
+- [[Category - Gladiators|Category:Gladiators]]
+- [[Category - Grav-ball players|Category:Grav-ball players]]
+- [[Category - Hunters of the Outer Rim competitors|Category:Hunters of the Outer Rim competitors]]
+- [[Category - Jabba's demolition games contestants|Category:Jabba's demolition games contestants]]
+- [[Category - Racers|Category:Racers]]
+- [[Category - Smashball players|Category:Smashball players]]
 - [[Celjo Mi]]
 - [[Chaq-Quaj Ee]]
 - [[Clyngunn]]

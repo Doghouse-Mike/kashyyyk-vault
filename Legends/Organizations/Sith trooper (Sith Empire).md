@@ -12,8 +12,8 @@ aliases:
   - "Sith troopers"
   - "Sith wrangler"
 source: "https://starwars.fandom.com/wiki/Sith_trooper_(Sith_Empire)"
-revision: 15719135
-archived: 2026-12-03
+revision: 15894079
+archived: 2026-12-21
 categories:
   - "[[Category - Darth Revan's Sith Empire organizations]]"
   - "[[Category - Legends articles]]"
@@ -98,6 +98,7 @@ Nonstandard soldiers were typically Sith soldiers who advanced in status or Repu
 
 - [[Iridonian Darkness]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100515061832/http://www.wizards.com/default.asp?x=starwars/article/iridonian)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/iridonian) is defunct)
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only) (Codex entry)
 - [[Cartel Market|*Star Wars: The Old Republic* Cartel Market]]

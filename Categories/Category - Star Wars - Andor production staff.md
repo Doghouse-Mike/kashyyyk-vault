@@ -1,15 +1,28 @@
 ---
 title: "Category:Star Wars: Andor production staff"
+aliases:
+  - "Category:Star Wars: Andor production staff"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Andor_production_staff"
+revision: 14785012
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+  - "[[Category - Star Wars - Andor]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category includes people associated with the production of the live-action television series *[[Star Wars - Andor|Star Wars: Andor]]*.
 
-# Star Wars: Andor production staff
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Personal_de_producci%C3%B3n_de_Andor)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%90%E1%83%9C%E1%83%93%E1%83%9D%E1%83%A0%E1%83%98_(%E1%83%9B%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%29)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Andor_yap%C4%B1m_ekibi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,781)
+## Pages in this category (2,782)
 
 - [[A Ryang Heo]]
 - [[Aaron Afonso]]
@@ -410,6 +423,7 @@ tags:
 - [[Caspar Phillips]]
 - [[Cassidy Gillivan]]
 - [[Cat Easterbrook]]
+- [[Category - Andor directors|Category:Andor directors]]
 - [[Caterina Vanzi]]
 - [[Catherine Bradshaw]]
 - [[Catherine Haugh]]
@@ -1010,6 +1024,5 @@ tags:
 - [[Hannah Mills]]
 - [[Hannah Mitchell]]
 - [[Hannah Saveall]]
-- [[Hannah Starkins]]
 
-*…and 1,781 more — see this note's backlinks.*
+*…and 1,782 more — see this note's backlinks.*

@@ -1,8 +1,8 @@
 ---
 title: "R'alla"
 source: "https://starwars.fandom.com/wiki/R'alla"
-revision: 15119284
-archived: 2026-12-02
+revision: 15905942
+archived: 2026-12-21
 categories:
   - "[[Category - Corporate Sector Authority planets]]"
   - "[[Category - Corporate Sector locations]]"
@@ -20,7 +20,7 @@ system:
   - "[[R'alla system - Legends]]"
 grid_square: "S-3"
 trade_routes:
-  - "[[Rampa Rapids]]"
+  - "[[Rampa Rapids - Legends]]"
   - "[[Solenbaran Merchant Route]]"
 exports:
   - "R'alla mineral water"
@@ -37,11 +37,11 @@ tags:
 > | Sector | [[Corporate Sector - Legends\|Corporate Sector]][^TEA-1] |
 > | System | [[R'alla system - Legends\|R'alla system]][^TEA-1] |
 > | Grid square | S-3[^TEA-1] |
-> | Trade routes | • [[Rampa Rapids]][^TEA-1]<br>• [[Solenbaran Merchant Route]][^TEA-1] |
+> | Trade routes | • [[Rampa Rapids - Legends\|Rampa Rapids]][^TEA-1]<br>• [[Solenbaran Merchant Route]][^TEA-1] |
 > | **Societal information** | |
 > | Major exports | [[R'alla mineral water - Legends\|R'alla mineral water]][^TEA-1] |
 
-**R'alla** was a [[Planet - Legends|planet]] in the [[Corporate Sector - Legends|Corporate Sector]], located on the [[Solenbaran Merchant Route]] between [[Bonadan - Legends|Bonadan]] and [[Kir]]. R'alla was home to many of the [[Corporate Sector Authority - Legends|Corporate Sector Authority's]] top media companies, and its lush, [[Color - Legends|green]] landscape had many farms and bubbling [[Water - Legends|water]] springs.[^TEA-1] [[R'alla mineral water - Legends|R'alla mineral water]]—which was found in underground caverns below a [[Mountain - Legends|mountain]] town also called [[R'alla (town)|R'alla]]—[^cswe-2] was widely exported throughout the Corporate Sector and beyond, and was often [[Smuggler - Legends|smuggled]] to nearby, drought-ridden [[Rampa III]]. The short route between R'alla and Rampa III was heavy policed by Authority [[Gunship - Legends|gunships]], and was popularly referred to as the [[Rampa Rapids]].[^TEA-1]
+**R'alla** was a [[Planet - Legends|planet]] in the [[Corporate Sector - Legends|Corporate Sector]], located on the [[Solenbaran Merchant Route]] between [[Bonadan - Legends|Bonadan]] and [[Kir]]. R'alla was home to many of the [[Corporate Sector Authority - Legends|Corporate Sector Authority's]] top media companies, and its lush, [[Color - Legends|green]] landscape had many farms and bubbling [[Water - Legends|water]] springs.[^TEA-1] [[R'alla mineral water - Legends|R'alla mineral water]]—which was found in underground caverns below a [[Mountain - Legends|mountain]] town also called [[R'alla (town)|R'alla]]—[^cswe-2] was widely exported throughout the Corporate Sector and beyond, and was often [[Smuggler - Legends|smuggled]] to nearby, drought-ridden [[Rampa III]]. The short route between R'alla and Rampa III was heavy policed by Authority [[Gunship - Legends|gunships]], and was popularly referred to as the [[Rampa Rapids - Legends|Rampa Rapids]].[^TEA-1]
 
 ## Behind the scenes
 

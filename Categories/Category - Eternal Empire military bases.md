@@ -1,11 +1,17 @@
 ---
 title: "Category:Eternal Empire military bases"
+aliases:
+  - "Category:Eternal Empire military bases"
+source: "https://starwars.fandom.com/wiki/Category:Eternal_Empire_military_bases"
+revision: 13627175
+archived: 2026-12-21
+categories:
+  - "[[Category - Eternal Empire military]]"
+  - "[[Category - Military bases by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Eternal Empire military bases
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

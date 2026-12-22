@@ -1,15 +1,25 @@
 ---
 title: "Category:Wookiee culture"
+aliases:
+  - "Category:Wookiee culture"
+source: "https://starwars.fandom.com/wiki/Category:Wookiee_culture"
+revision: 11958715
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for elements of [[Wookiee - Legends|Wookiee]] culture.
 
-# Wookiee culture
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%A3%E1%83%99%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Wookiee_k%C3%BClt%C3%BCr%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (90)
+## Pages in this category (106)
 
 - [[A Day to Celebrate]]
 - [[Agia]]
@@ -18,6 +28,22 @@ tags:
 - [[Berserker]]
 - [[Bowcaster trooper]]
 - [[Captain of the Guard - Legends|Captain of the Guard/Legends]]
+- [[Category - Alaris Prime colonists|Category:Alaris Prime colonists]]
+- [[Category - Apparel of the Wookiees|Category:Apparel of the Wookiees]]
+- [[Category - Battles of Alaris Prime|Category:Battles of Alaris Prime]]
+- [[Category - Battles of Kashyyyk|Category:Battles of Kashyyyk]]
+- [[Category - Kashyyyk locations|Category:Kashyyyk locations]]
+- [[Category - Life Day|Category:Life Day]]
+- [[Category - Members of the First Wookiee Expeditionary Force|Category:Members of the First Wookiee Expeditionary Force]]
+- [[Category - Plants of Kashyyyk|Category:Plants of Kashyyyk]]
+- [[Category - Wookiee Chieftains|Category:Wookiee Chieftains]]
+- [[Category - Wookiee choir|Category:Wookiee choir]]
+- [[Category - Wookiee food|Category:Wookiee food]]
+- [[Category - Wookiee languages|Category:Wookiee languages]]
+- [[Category - Wookiee titles|Category:Wookiee titles]]
+- [[Category - Wookiee vehicle classes|Category:Wookiee vehicle classes]]
+- [[Category - Wookiee weapons|Category:Wookiee weapons]]
+- [[Category - Wookiees|Category:Wookiees]]
 - [[Ceremonial pipe]]
 - [[Chief]]
 - [[Claatuvac Guildmaster]]

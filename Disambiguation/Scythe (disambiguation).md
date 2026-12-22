@@ -1,8 +1,8 @@
 ---
 title: "Scythe (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Scythe_(disambiguation)"
-revision: 15027100
-archived: 2026-12-03
+revision: 15892033
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -37,4 +37,4 @@ tags:
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Scythe)
-- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B5%E3%82%A4%E3%82%B9)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B5%E3%82%A4%E3%82%B9%EF%BC%88%E6%9B%96%E6%98%A7%E3%81%95%E5%9B%9E%E9%81%BF%EF%BC%89)

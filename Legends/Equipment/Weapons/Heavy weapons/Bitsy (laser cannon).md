@@ -1,8 +1,8 @@
 ---
 title: "Bitsy (laser cannon)"
 source: "https://starwars.fandom.com/wiki/Bitsy_(laser_cannon)"
-revision: 14971740
-archived: 2026-12-02
+revision: 15893677
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starship-mounted laser cannons]]"
@@ -40,4 +40,4 @@ tags:
 
 [^KOTOR-1]: [[Knights of the Old Republic 31|*Knights of the Old Republic* 31]]
 [^KE-2]: [[Knight Errant (novel)|*Knight Errant*]]
-[^Faraway-Star-Wars-Knight-Errant-Deluge-2-3]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
+[^Faraway-Star-Wars-Knight-Errant-Deluge-2-3]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))

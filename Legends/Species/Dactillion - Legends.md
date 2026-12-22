@@ -5,8 +5,8 @@ aliases:
   - "Daktillion"
   - "Utapaun bird"
 source: "https://starwars.fandom.com/wiki/Dactillion/Legends"
-revision: 15558787
-archived: 2026-12-02
+revision: 15899330
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Utapau]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -83,6 +83,10 @@ The dactillions were first envisioned as a Jedi mount on the world of Utapau. As
    *[[Star Wars Miniatures]]* — [[Bounty Hunters (Star Wars Miniatures)|*Bounty Hunters*]] Pack: [Utapaun on Dactillion](https://web.archive.org/web/20070208010910/http://wizards.com/default.asp?x=starwars/article/bountyhuntersgallery)
 - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
 - *[[The New Essential Guide to Alien Species]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Unknown Origins]]" — [[Star Wars Insider 92|*Star Wars Insider* 92]] (Picture only)
+- [Saga Edition Web Enhancement: The Pau'ans](https://web.archive.org/web/20071021083307/http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementpauans) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementpauans) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Clone Wars Campaign Guide]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 11|*Star Wars: The Official Starships & Vehicles Collection* 11]]
@@ -106,4 +110,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Dactillion%23legends)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Dactillion)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%80%E3%82%AF%E3%83%86%E3%82%A3%E3%83%AA%E3%82%AA%E3%83%B3)
-- [polski](https://www.ossus.pl/biblioteka/Dactyllion)
+- [polski](https://www.ossus.pl/biblioteka/Dactyllion/Legendy)

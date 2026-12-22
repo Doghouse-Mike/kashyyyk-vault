@@ -1,11 +1,19 @@
 ---
 title: "Category:Demetras sector locations"
+aliases:
+  - "Category:Demetras sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Demetras_sector_locations"
+revision: 14902544
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - Trans-Hydian Borderlands locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Demetras sector locations
+This category is for locations in the [[Demetras sector - Legends|Demetras sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

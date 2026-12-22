@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 97"
 aliases:
   - "Star Wars - The Official Magazine 97"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_97"
-revision: 15491447
-archived: 2026-12-03
+revision: 15890601
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - Canon media]]"
@@ -131,3 +131,7 @@ Miscellanea
    [Star Wars - Das offizielle Magazin 97](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-97-ydoswm00120) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230129065440/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-97-ydoswm00120))
 
 - [Das Offizielle Star Wars Magazin 97](https://www.journal-of-the-whills.de/das-offizielle-star-wars-magazin-97) on [www.journal-of-the-whills.de](https://www.journal-of-the-whills.de) ([backup link](https://web.archive.org/web/20250115062450/https://www.journal-of-the-whills.de/das-offizielle-star-wars-magazin-97))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_97)

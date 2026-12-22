@@ -1,15 +1,26 @@
 ---
 title: "Category:Chemical weaponry"
+aliases:
+  - "Category:Chemical weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Chemical_weaponry"
+revision: 12348185
+archived: 2026-12-21
+categories:
+  - "[[Category - Weapons by technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Weapons that utilize chemical compounds or gases.
 
-# Chemical weaponry
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A5%E1%83%98%E1%83%9B%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kimyasal_silahlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (56)
+## Pages in this category (63)
 
 - [[Acid Stream Launcher]]
 - [[Acidthrower]]
@@ -21,6 +32,13 @@ tags:
 - [[Blinding dust - Legends|Blinding dust/Legends]]
 - [[Boarding harpoon]]
 - [[Burnball]]
+- [[Category - Biological and chemical bombs|Category:Biological and chemical bombs]]
+- [[Category - CryoBan weaponry|Category:CryoBan weaponry]]
+- [[Category - Gas demolitions|Category:Gas demolitions]]
+- [[Category - Incendiary weaponry|Category:Incendiary weaponry]]
+- [[Category - Needlers|Category:Needlers]]
+- [[Category - Skora's dart guns|Category:Skora's dart guns]]
+- [[Category - Weaponized chemicals|Category:Weaponized chemicals]]
 - [[Chemical bomb]]
 - [[Chemical load grenade]]
 - [[Corrosive charge]]

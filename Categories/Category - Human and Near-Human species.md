@@ -1,15 +1,31 @@
 ---
 title: "Category:Human and Near-Human species"
+aliases:
+  - "Category:Human and Near-Human species"
+source: "https://starwars.fandom.com/wiki/Category:Human_and_Near-Human_species"
+revision: 13924022
+archived: 2026-12-21
+categories:
+  - "[[Category - Primate sentient species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for species classed as [[Human - Legends|Human]] or [[Near-Human]].
 
-# Human and Near-Human species
+See also [[Category - Human races|Category:Human races]], as the distinction between Humans and Near-Humans is often blurred.
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Especies_humanas_y_casi_humanas)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Humains_et_Proche-Humains)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%93%E1%83%90%E1%83%9B%E1%83%98%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%93%E1%83%90_%E1%83%97%E1%83%98%E1%83%97%E1%83%A5%E1%83%9B%E1%83%98%E1%83%A1-%E1%83%90%E1%83%93%E1%83%90%E1%83%9B%E1%83%98%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Esp%C3%A9cies_Humanas_e_Quase-Humanas)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0nsan_ve_%C4%B0nsana_Yak%C4%B1n_t%C3%BCrler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (184)
+## Pages in this category (186)
 
 - [[Altiri - Legends|Altiri/Legends]]
 - [[Ame Llom's species]]
@@ -39,6 +55,7 @@ tags:
 - [[Borneck]]
 - [[Bpfasshi - Legends|Bpfasshi/Legends]]
 - [[Brosin]]
+- [[Category - Human races|Category:Human races]]
 - [[Centran]]
 - [[Chalactan - Legends|Chalactan/Legends]]
 - [[Chev]]
@@ -76,6 +93,7 @@ tags:
 - [[Geranite]]
 - [[Geranite - Legends|Geranite/Legends]]
 - [[Godoan - Legends|Godoan/Legends]]
+- [[Govian]]
 - [[Grannan]]
 - [[Hapan]]
 - [[Hill people]]

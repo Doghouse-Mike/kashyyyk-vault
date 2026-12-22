@@ -1,15 +1,27 @@
 ---
 title: "Category:Planetary leaders"
+aliases:
+  - "Category:Planetary leaders"
+source: "https://starwars.fandom.com/wiki/Category:Planetary_leaders"
+revision: 12286080
+archived: 2026-12-22
+categories:
+  - "[[Category - Heads of government and state]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who were political leaders of their planet.
 
-# Planetary leaders
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie%3DStaatsoberh%C3%A4upter,en%3DCategory%3DPlanetary_leaders)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:L%C3%ADderes_planetarios)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%97%E1%83%90%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Gezegensel_liderler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (306)
+## Pages in this category (322)
 
 - [[A'lbaran]]
 - [[Aaren Larker]]
@@ -54,6 +66,22 @@ tags:
 - [[Candobar Inglet]]
 - [[Carigan]]
 - [[Cassel (monarch)]]
+- [[Category - Confederacy of Independent Systems planetary leaders|Category:Confederacy of Independent Systems planetary leaders]]
+- [[Category - Counts of Serenno|Category:Counts of Serenno]]
+- [[Category - Galactic Alliance governors|Category:Galactic Alliance governors]]
+- [[Category - Galactic Republic governors|Category:Galactic Republic governors]]
+- [[Category - Geonosian archdukes|Category:Geonosian archdukes]]
+- [[Category - Grand Protectors of the Rodians|Category:Grand Protectors of the Rodians]]
+- [[Category - Imperial governors|Category:Imperial governors]]
+- [[Category - Magisters of Zonama Sekot|Category:Magisters of Zonama Sekot]]
+- [[Category - Magnuses of O'reen|Category:Magnuses of O'reen]]
+- [[Category - Monarchs of Naboo|Category:Monarchs of Naboo]]
+- [[Category - Monarchs of Pijal|Category:Monarchs of Pijal]]
+- [[Category - New Republic governors|Category:New Republic governors]]
+- [[Category - Planetary governors|Category:Planetary governors]]
+- [[Category - Priest-Princes|Category:Priest-Princes]]
+- [[Category - Satraps|Category:Satraps]]
+- [[Category - Sith kings|Category:Sith kings]]
 - [[Ceok Orou'cya]]
 - [[Chairman of Utapau - Legends|Chairman of Utapau/Legends]]
 - [[Chi Cho]]
@@ -283,6 +311,7 @@ tags:
 - [[Unidentified Gama-Senn ruler]]
 - [[Unidentified governor (Ord Mantell)]]
 - [[Unidentified Hisseenian premier]]
+- [[Unidentified JanFathal regent]]
 - [[Unidentified King of Falleen]]
 - [[Unidentified liege]]
 - [[Unidentified president of Hofsgut]]
@@ -311,7 +340,6 @@ tags:
 - [[Yudiah Dee]]
 - [[Yura Telamarch]]
 - [[Zeffren Ecka]]
-- [[Zenobia le Ingiana]]
 - [[Zereldspidar]]
 - [[Zil]]
 - [[Zim Azul]]

@@ -1,8 +1,8 @@
 ---
 title: "Eksa Fa'kar"
 source: "https://starwars.fandom.com/wiki/Eksa_Fa'kar"
-revision: 15355967
-archived: 2026-12-02
+revision: 15899849
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -18,6 +18,7 @@ tags:
 ## Appearances
 
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* (First mentioned) (Codex entry)
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* (Mentioned only) (Codex entry)
 
 ## Notes and references
 

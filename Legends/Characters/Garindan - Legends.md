@@ -6,8 +6,8 @@ aliases:
   - "Long-Snoot"
   - "Longsnoot"
 source: "https://starwars.fandom.com/wiki/Garindan/Legends"
-revision: 15767957
-archived: 2026-12-02
+revision: 15890971
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Information brokers]]"
@@ -41,7 +41,7 @@ tags:
 > | Height | 1.85 [[Meter - Legends\|meters]][^EGC-1] |
 > | Mass | 82 [[Kilogram - Legends\|kilograms]][^H2H-2] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Galactic Empire - Legends\|Galactic Empire]][^card-3]<br>• [[Jabba's criminal empire - Legends\|Jabba Desilijic Tiure's criminal empire]][^card-3] |
+> | Affiliation(s) | • [[Galactic Empire - Legends\|Galactic Empire]][^Episode-IV-3]<br>• [[Jabba's criminal empire - Legends\|Jabba Desilijic Tiure's criminal empire]][^card-4] |
 
 > "*I can tell you where to find them... for a price.*"
 >
@@ -71,9 +71,9 @@ Around [[0 BBY - Legends|0 BBY]],[^Date-6] Garindan visited [[Chalmun's Spacepor
 
 Garindan with Zeta Squadron
 
-Just prior to the [[Battle of Yavin - Legends|Battle of Yavin]], he was hired by the local Imperial prefect to find two missing [[Droid - Legends|droids]]. Once he discovered them, he followed the droids and their new owner to [[Docking Bay 94 - Legends|Docking Bay 94]] and called in a squad of Imperial [[Stormtrooper - Legends|stormtroopers]] to attack. Despite this, the droids were able to escape, in part due to the help of stormtrooper [[Davin Felth - Legends|Davin Felth's]] betrayal when he shot his commanding officer in the back.
+Just prior to the [[Battle of Yavin - Legends|Battle of Yavin]],[^Episode-IV-3] he was hired by the local Imperial prefect to find two missing [[Droid - Legends|droids]]. Once he discovered them, he followed the droids and their new owner to [[Docking Bay 94 - Legends|Docking Bay 94]] and called in a squad of Imperial [[Stormtrooper - Legends|stormtroopers]] to attack.[^EGC-1] Despite this, the droids were able to escape,[^Episode-IV-3] in part due to the help of stormtrooper [[Davin Felth - Legends|Davin Felth's]] betrayal when he shot his commanding officer in the back.[^Desert-Wind-Turns-8]
 
-Afterward, Garindan met with the [[Ketton - Legends|Ketton]] [[Spy - Legends|spy]] [[Derrida - Legends|Derrida]] and conferred. The meeting was witnessed by [[Meysen Kayson|Meyser Kayson]]'s son, who reported it to the Rebel Alliance.[^air-8]
+Afterward, Garindan met with the [[Ketton - Legends|Ketton]] [[Spy - Legends|spy]] [[Derrida - Legends|Derrida]] and conferred. The meeting was witnessed by [[Meysen Kayson|Meyser Kayson]]'s son, who reported it to the Rebel Alliance.[^air-9]
 
 Garindan later was interrogated by the [[Alliance to Restore the Republic - Legends|Rebellion]] to discover the location of his cousin, [[Udin]]. He also discovered that [[Luke Skywalker - Legends|Luke Skywalker]] had sold a [[Landspeeder - Legends|landspeeder]] in [[Mos Eisley - Legends|Mos Eisley]], helping [[Anakin Skywalker - Legends|Darth Vader]] to confirm the origins and identity of the [[DS-1 Orbital Battle Station - Legends|Death Star's]] destroyer. After the battle of Yavin Garindan went to Hoth. He had heard there where [[Jedi Hunters (Cularin)|Jedi Hunters]] hunting a [[Jedi - Legends|Jedi]]. Garindan was paid by pirates to find the location of the Jedi. Garindan killed the crew of pirates and gave the information to the Jedi Hunters.
 
@@ -90,7 +90,7 @@ Garindan's eyes were hidden beneath dark goggles, as they were extremely sensiti
 
 Garindan within the shadows of Mos Eisley
 
-Garindan was played by [[Sadie Edon|Sadie Eddon]] in [[Star Wars - Episode IV A New Hope|*A New Hope*]]. His voice is a processed version of [[John Wayne]]'s.[^Star-Wars-Insider-110-9]
+Garindan was played by [[Sadie Edon|Sadie Eddon]] in [[Star Wars - Episode IV A New Hope|*A New Hope*]]. His voice is a processed version of [[John Wayne]]'s.[^Star-Wars-Insider-110-10]
 
 In [[Star Wars (1977) 2|*Star Wars* (1977) 2]], Garindan is portrayed as [[Human - Legends|Human]].
 
@@ -131,13 +131,14 @@ You can play as him in both games without having to unlock or purchase him, as h
 
 [^EGC-1]: *[[The Essential Guide to Characters]]*
 [^H2H-2]: *[[Star Wars - Head-to-Head Tag Teams|Star Wars: Head-to-Head Tag Teams]]*
-[^card-3]: *[[Star Wars Galaxies Trading Card Game]]* — *[[Agents of Deception]]* Card: [Garindan](https://swg.fandom.com/wiki/Special:Redirect/file/Garindan_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Garindan_(card%29.JPG))
-[^Galaxy-Guide-1-A-New-Hope-4]: *[[Galaxy Guide 1 - A New Hope|Galaxy Guide 1: A New Hope]]*
-[^Episode-IV-5]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+[^Episode-IV-3]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+[^card-4]: *[[Star Wars Galaxies Trading Card Game]]* — *[[Agents of Deception]]* Card: [Garindan](https://swg.fandom.com/wiki/Special:Redirect/file/Garindan_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Garindan_(card%29.JPG))
+[^Galaxy-Guide-1-A-New-Hope-5]: *[[Galaxy Guide 1 - A New Hope|Galaxy Guide 1: A New Hope]]*
 [^Date-6]: *[[The Mos Eisley Cantina Pop-Up Book]]* is set by the [[Time - Legends|time]] of the [[Chalmun's Spaceport Cantina - Legends|Chalmun's Spaceport Cantina]] events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] take place, which corresponds to [[0 BBY - Legends|0 BBY]] per *[[The New Essential Chronology]]*.
 [^Cantina-Pop-Up-7]: *[[The Mos Eisley Cantina Pop-Up Book]]*
-[^air-8]: *[[Alliance Intelligence Reports]]*
-[^Star-Wars-Insider-110-9]: [[Star Wars Insider 110|*Star Wars Insider* 110]]
+[^Desert-Wind-Turns-8]: "[[When the Desert Wind Turns - The Stormtrooper's Tale|When the Desert Wind Turns: The Stormtrooper's Tale]]" — *[[Tales from the Mos Eisley Cantina]]*
+[^air-9]: *[[Alliance Intelligence Reports]]*
+[^Star-Wars-Insider-110-10]: [[Star Wars Insider 110|*Star Wars Insider* 110]]
 
 ## External links
 

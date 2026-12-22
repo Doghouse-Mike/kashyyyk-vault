@@ -1,15 +1,27 @@
 ---
 title: "Category:Battles of the Republic Era"
+aliases:
+  - "Category:Battles of the Republic Era"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Republic_Era"
+revision: 15435786
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by era]]"
+  - "[[Category - Conflicts during the Republic Era]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles that took place during the [[Republic Era]] ([[1032 BBY]]–[[19 BBY]]).
 
-# Battles of the Republic Era
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%94%E1%83%9E%E1%83%9D%E1%83%A5%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cumhuriyet_Devri_sava%C5%9Flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (108)
+## Pages in this category (120)
 
 - [[Altercation on Nar Shaddaa]]
 - [[Ambush on Raxus Secundus]]
@@ -59,8 +71,20 @@ tags:
 - [[Capture of Lola Sayu]]
 - [[Capture of Luunata]]
 - [[Capture of Moregi]]
-- [[Capture of Skako]]
+- [[Category - Battles of the blackguard campaign|Category:Battles of the blackguard campaign]]
+- [[Category - Battles of the campaign against the Shadow Collective|Category:Battles of the campaign against the Shadow Collective]]
+- [[Category - Battles of the Clone Wars|Category:Battles of the Clone Wars]]
+- [[Category - Battles of the Great Jedi Purge during the Clone Wars|Category:Battles of the Great Jedi Purge during the Clone Wars]]
+- [[Category - Battles of the High Republic Era|Category:Battles of the High Republic Era]]
+- [[Category - Battles of the Lioaoin pirate campaign|Category:Battles of the Lioaoin pirate campaign]]
+- [[Category - Battles of the Mandalorian Civil War (19 BBY)|Category:Battles of the Mandalorian Civil War (19 BBY)]]
+- [[Category - Battles of the Naboo Crisis|Category:Battles of the Naboo Crisis]]
+- [[Category - Battles of the Open-Closed War|Category:Battles of the Open-Closed War]]
+- [[Category - Battles of the Separatist Crisis|Category:Battles of the Separatist Crisis]]
+- [[Category - Battles of the Vagaari pirate operations|Category:Battles of the Vagaari pirate operations]]
+- [[Category - Battles of the War on Quarzite|Category:Battles of the War on Quarzite]]
 - [[Conquest of Kiros]]
+- [[Conquest of Skako]]
 - [[Coup on Vallt]]
 - [[Defense of Kwenn]]
 - [[Duel at the Jedi Temple]]

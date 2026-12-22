@@ -3,8 +3,8 @@ title: "Joint Chiefs of the Imperial Military"
 aliases:
   - "Joint Chiefs"
 source: "https://starwars.fandom.com/wiki/Joint_Chiefs_of_the_Imperial_Military"
-revision: 15813950
-archived: 2026-12-02
+revision: 15904921
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Military organizations]]"
@@ -80,7 +80,7 @@ While Tarkin was away from active duty due to his station at [[Sentinel Base]][^
 
 Members of the Joint Chiefs meet aboard the Death Star in 1 BBY
 
-[[Director]] Krennic was a member of the Joint Chiefs until his death at the [[Battle of Scarif]][^Fully-12] in [[1 BBY]].[^Timelines-13] At a meeting of the Joint Chiefs shortly after Krennic death, membership was as follows.[^Fully-12] General Tagge and Admiral Motti remained members of the Joint Chiefs, serving as [[Chief of the Imperial Army]] and [[Chief of the Imperial Navy]], respectively.[^AEYNTK2-14] Admiral Ozzel and Jerjerrod remained members of the Joint Chiefs. Yularen, Tarkin,[^Intel-15] [[Chief]] [[Siward Cass]],[^Incident-Report-7] General [[Moradmin Bast]],[^Episode-IV-4] who served as Tarkin's aide on the [[DS-1 Orbital Battle Station]],[^Bast-CT-16] General Romodi, General [[Trech Molock]],[^Incident-Report-7] and [[Sith Lord|Sith]] [[Warlord|warlord]][^Vader-17][^Dark-Lord-12-18] [[Anakin Skywalker|Darth Vader]], were all members of the Joint Chiefs at that time.[^Incident-Report-7] As informal [[Commander-in-Chief]][^Bust-Collection-19] with power delegated directly to him by his [[Sith Master]], [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] himself,[^Dark-Lord-12-18] [[Lord]] Vader was seen by many as his rank within the [[Imperial Military]][^Bust-Collection-19] and was referred to as "2" by the military, whereas Palpatine was "1."[^LotS-20]
+[[Director]] Krennic was a member of the Joint Chiefs until his death at the [[Battle of Scarif]][^Fully-12] in [[1 BBY]].[^Timelines-13] At a [[Death Star Summit|meeting of the Joint Chiefs]] shortly after Krennic death, membership was as follows.[^Fully-12] General Tagge and Admiral Motti remained members of the Joint Chiefs, serving as [[Chief of the Imperial Army]] and [[Chief of the Imperial Navy]], respectively.[^AEYNTK2-14] Admiral Ozzel and Jerjerrod remained members of the Joint Chiefs. Yularen, Tarkin,[^Intel-15] [[Chief]] [[Siward Cass]],[^Incident-Report-7] General [[Moradmin Bast]],[^Episode-IV-4] who served as Tarkin's aide on the [[DS-1 Orbital Battle Station]],[^Bast-CT-16] General Romodi, General [[Trech Molock]],[^Incident-Report-7] and [[Sith Lord|Sith]] [[Warlord|warlord]][^Vader-17][^Dark-Lord-12-18] [[Anakin Skywalker|Darth Vader]], were all members of the Joint Chiefs at that time.[^Incident-Report-7] As informal [[Commander-in-Chief]][^Bust-Collection-19] with power delegated directly to him by his [[Sith Master]], [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] himself,[^Dark-Lord-12-18] [[Lord]] Vader was seen by many as his rank within the [[Imperial Military]][^Bust-Collection-19] and was referred to as "2" by the military, whereas Palpatine was "1."[^LotS-20]
 
 Following the destruction of the Death Star at the [[Battle of Yavin]], the membership of the Joint Chiefs was greatly diminished.[^Rise-and-Fall-6] General Tagge was promoted to [[Grand General]] and given the position of [[Supreme Commander (Galactic Empire)|Supreme Commander]].[^Note-21] General Romodi also continued to serve in the Imperial Army.[^Vader-22-22] Lord Vader, who killed General Tagge for his failings after [[Doctor]] [[Cylo]]'s attempted [[Cylo Hijacking]].[^Vader-2015-25-23] was elevated by Emperor Palpatine to the position of [[Supreme commander of the Imperial fleet|Supreme Commander of the Imperial Fleet]] and given personal control over [[Death Squadron]]. Admiral Ozzel became in charge of the Sith Lord's armada, while[^Episode-V-24] [[Jhared Montferrat]] was added to the Joint Chiefs sometime after Tagge's death,[^Rise-and-Fall-6] and Jerjerrod, who also got promoted to [[Moff]] at some point, was assigned to the [[DS-2 Death Star II Mobile Battle Station]] as the [[Director of Imperial Energy Systems]] and Commander.[^Character-Encyclopedia-25] While [[Darth]] Vader was fully committed to the hunt for the Rebel base, the Joint Chiefs were allowed to focus on the rest of the war effort, such as disrupting the Alliance's supply lines and ability to sustain its own military effort.[^Rise-and-Fall-6]
 
@@ -203,4 +203,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/%C4%B0mparatorluk_Askeriyesi_Kolektif_Amirli%C4%9Fi)
 
 - Related categories:
-- Joint Chiefs of the Imperial Military
+- [[Category - Joint Chiefs of the Imperial Military|Joint Chiefs of the Imperial Military]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Metatessu sector"
+aliases:
+  - "Category:Battles in the Metatessu sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Metatessu_sector"
+revision: 11163906
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Mid Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Metatessu sector
+Battles in the [[Metatessu sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

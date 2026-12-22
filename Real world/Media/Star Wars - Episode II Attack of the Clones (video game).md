@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Episode II Attack of the Clones (video game)"
   - "Star Wars Episode II: Attack of the Clones (video game)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones_(video_game)"
-revision: 15765668
-archived: 2026-12-03
+revision: 15900036
+archived: 2026-12-21
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Legends console and computer games]]"
@@ -36,6 +36,23 @@ tags:
 The player starts off levels with 3 lives, and low [[The Force - Legends|Force]] power. They can block and deflect blaster bolts and slash with their lightsaber, kick, and punch to attack, and throw detonators to disengage and stun opponent enemies. The player is also allowed to jump. On the course of each level, you can acquire power ups to help aid in defending your position and use in attacks and maneuver higher jumps. Numerous swift saber attacks can easily help aid in the confrontations.[^Gameplay-2]
 
 On the main screen under "options", the player can choose what difficulty rating they want. The player can choose from: Padawan (easy), Knight (normal), or Master (hard). With each difficulty, more and more enemies spawn, health bars on bosses increase, and encounters get progressively harder. As you traverse through the story, the player has to fight off waves in order to progress forward and, when cornered by a horde, they must find different ways of countering them.[^Gameplay-2]
+
+## Credits
+
+**By type**
+
+| Cast | Uncredited cast | Crew | Uncredited crew | Special thanks |
+| --- | --- | --- | --- | --- |
+
+Crew
+
+| **David A. Palmer Productions**   - Executive Producer: David A. Palmer - Producer: James Palmer - Lead Programmer: Roo - Lead 3-D Programmer: Matthew Hopwood - Artwork & Animation: Ian Terry, Stoo Cambridge, Tim Claycomb, Paul Simon, [[James Clarke]] - Music & SFX: Allister Brimble, Will Davis, Michael Delaney - Utilities: Damian Slee, Jason Grace - David A. Palmer Productions Special Thanks: Helen Bark, David M. Boyles, Nigel Speight, David Spinks, Iris Williams and all at NOA   **THQ Inc.**   - V.P.—Product Development: Michael Rubinelli - Executive Producer: Scott Krager - Producer: Nathan Rose - Associate Producer: Kevin Elrod - Assistant Producer: Razmig Pulurian - Senior Tester: Jay Cardellio - Testers: Bradley Zybert, Scott Frazier, Jason Thompson - QA Technician: Mario Waibel - QA Database Administrator: Jason Roberts - QA Manager: Monica Vallejo - Director of Quality Assurance: Jeremy S. Barnes - V.P.—Marketing: Peter Dille - Group Marketing Manager: Alison Quirion - Product Marketing Manager: Monica Guerra - Associate Product Manager: Heather Hall - Director, Public Relations: Liz Pieri - Public Relations Manager: Reilly Brennan - Associate Public Relations Manager: Kendall Boyd - Creative Services Director: Howard Liebeskind - Senior Creative Services Manager: Kathy Helgason - Associate Creative Services Manager: Kirk Somdal   **LucasArts Entertainment Company LLC**   - Producer: Joe Brisbois - Content Coordinator: [[Justin Lambros]] - Sound Design: Dave Levison - Concept Art: [[Cory Allemeier]] - Marketing: Karina Hallum, Logan Parr - Lucas Licensing: [[Stacy Cheregotis]], [[Chris Gollaher]], [[Howard Roffman]], [[Kristi Kaufman]], Amanda Burns |
+| --- |
+
+Special thanks
+
+| - Very Special Thanks: [[George Lucas]] |
+| --- |
 
 ## Appearances
 

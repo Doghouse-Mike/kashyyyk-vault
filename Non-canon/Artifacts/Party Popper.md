@@ -1,8 +1,8 @@
 ---
 title: "Party Popper"
 source: "https://starwars.fandom.com/wiki/Party_Popper"
-revision: 15686902
-archived: 2026-12-02
+revision: 15900056
+archived: 2026-12-21
 categories:
   - "[[Category - Dance]]"
   - "[[Category - LEGO content]]"
@@ -31,7 +31,7 @@ A **Party Popper** was an object that could be found in the [[Palm tree|palm tre
 > ―One of the potential missions
 >
 
-The Party Popper first appeared in the [[2021]] [[Star Wars video games|mobile game]] *[[LEGO Star Wars - Castaways|LEGO Star Wars: Castaways]]*. They are named in randomly given daily and weekly missions where the [[Unidentified Castaway|player character]] must hit other players with them, causing them to dance. Despite the mission stating to hit players, hitting non-player character counts towards the mission's completion.[^Castaways-1]
+The Party Popper first appeared in the [[2021]] [[Star Wars video games|mobile game]] *[[LEGO Star Wars - Castaways|LEGO Star Wars: Castaways]]*, which eventually shut down on [[November 1]], [[2026]].[^ShutdownCast-2] They are named in randomly given daily and weekly missions where the [[Unidentified Castaway|player character]] must hit other players with them, causing them to dance. Despite the mission stating to hit players, hitting non-player character counts towards the mission's completion.[^Castaways-1]
 
 ## Appearances
 
@@ -45,3 +45,4 @@ The Party Popper first appeared in the [[2021]] [[Star Wars video games|mobile g
 ## Notes and references
 
 [^Castaways-1]: *[[LEGO Star Wars - Castaways|LEGO Star Wars: Castaways]]*
+[^ShutdownCast-2]: [LEGO Star Wars Castaways Seemingly Shutting Down This Month](https://bespinbulletin.com/lego-star-wars-castaways-seemingly-shutting-down-this-month) on [Bespin Bulletin](https://bespinbulletin.com) ([[October 23]], [[2026]]): "In an update to their Apple Arcade subscribers, the Cupertino-based company says LEGO Star Wars Castaways will leave the service at the end of this month, October 2026." ([backup link](https://web.archive.org/web/20261217155148/https://bespinbulletin.com/lego-star-wars-castaways-seemingly-shutting-down-this-month))

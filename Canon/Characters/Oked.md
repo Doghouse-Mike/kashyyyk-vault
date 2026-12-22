@@ -1,8 +1,8 @@
 ---
 title: "Oked"
 source: "https://starwars.fandom.com/wiki/Oked"
-revision: 15715072
-archived: 2026-12-02
+revision: 15900959
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Males]]"
@@ -48,7 +48,7 @@ tags:
 > ―Bossk informs Ventress of who Oked was
 >
 
-During the [[Clone Wars]] between the [[Galactic Republic]] and [[Confederacy of Independent Systems]], the [[Gender|male]] [[Bounty hunter|bounty hunter]] Oked joined up with fellow [[Bounty|bounty]] hunters [[Bossk'wassak'Cradossk|Bossk]], [[C-21 Highsinger]], [[Dengar]], and [[Latts Razzi]] under the leadership of the young [[Cloning|clone]] [[Boba Fett]] in order to complete a [[Safe cargo objective|cargo escort job]] on the [[Planet|planet]] [[Quarzite]] for the [[Belugan]] [[King]] [[Otua Blank]],[^Bounty-2] which was set to become Oked's first job with Fett's [[Krayt's Claw]] crew.[^BountyStickers-3] Before journeying to Quarzite, the hunters gathered in [[Mos Eisley]] [[Spaceport|spaceport]], where Oked, along with Bossk and Razzi, visited a [[Chalmun's Spaceport Cantina|local cantina]].[^Bounty-2]
+During the [[Clone Wars]] between the [[Galactic Republic]] and [[Confederacy of Independent Systems]], the [[Gender|male]] [[Bounty hunter|bounty hunter]] Oked joined up with fellow [[Bounty|bounty]] hunters [[Bossk'wassak'Cradossk|Bossk]], [[C-21 Highsinger]], [[Dengar]], and [[Latts Razzi]] under the leadership of the young [[Cloning|clone]] [[Boba Fett]] in order to complete a [[Job on Quarzite|cargo escort job]] on the [[Planet|planet]] [[Quarzite]] for the [[Belugan]] [[King]] [[Otua Blank]],[^Bounty-2] which was set to become Oked's first job with Fett's [[Krayt's Claw]] crew.[^BountyStickers-3] Before journeying to Quarzite, the hunters gathered in [[Mos Eisley]] [[Spaceport|spaceport]], where Oked, along with Bossk and Razzi, visited a [[Chalmun's Spaceport Cantina|local cantina]].[^Bounty-2]
 
 ![Oked impaled by Ventress' lightsaber|200](https://static.wikia.nocookie.net/starwars/images/3/33/OkedDead-Bounty.png/revision/latest/scale-to-width-down/800)
 

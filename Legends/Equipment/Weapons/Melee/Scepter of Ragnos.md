@@ -3,8 +3,8 @@ title: "Scepter of Ragnos"
 aliases:
   - "Sceptre of Ragnos"
 source: "https://starwars.fandom.com/wiki/Scepter_of_Ragnos"
-revision: 15783149
-archived: 2026-12-03
+revision: 15900539
+archived: 2026-12-21
 categories:
   - "[[Category - Archaeological artifacts of the Sith Empire]]"
   - "[[Category - Legends articles]]"
@@ -84,7 +84,7 @@ Assumption ends here.
 
 ## Behind the scenes
 
-The Scepter of Ragnos first appeared in the [[Raven Software]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Jedi Academy|Star Wars: Jedi Knight: Jedi Academy]]*, which was released on [[September 16]], [[2003]]. It was later mentioned in the [[2008]] compendium *[[The Complete Star Wars Encyclopedia]]*, written by [[Stephen J. Sansweet]] and [[Pablo Hidalgo]]. In the non-[[Canon|canonical]] dark side alternative ending of *Jedi Academy*, Korr had no intention to destroy the Scepter. After Korr killed Axmis, Jedi Master Kyle Katarn entered the tomb to stop his former apprentice. After a brief battle, Korr fired a blast of energy at Kyle knocking him out, he then proceeded to fire at the roof causing rubble to fall over a knocked out kyle, partially trapping the Jedi Master in the tomb. Korr then blasted his way out of the tomb with the Scepter. After hijacking an [[Imperial II-class Star Destroyer - Legends|*Imperial II*-class Star Destroyer]], and taking over the [[Imperial Remnant - Legends|Imperial Remnant]], Korr kept the Scepter for personal use.
+The Scepter of Ragnos first appeared in the [[Raven Software]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Jedi Academy|Star Wars: Jedi Knight: Jedi Academy]]*, which was released on [[September 16]], [[2003]]. It was later mentioned in the [[2008]] compendium *[[The Complete Star Wars Encyclopedia]]*, written by [[Stephen J. Sansweet]] and [[Pablo Hidalgo]]. In the non-[[Canon|canonical]] dark side alternative ending of *Jedi Academy*, Korr had no intention to destroy the Scepter. After Korr killed Axmis, Jedi Master Kyle Katarn entered the tomb to stop his former apprentice. After a brief battle, Korr fired a blast of energy at Kyle knocking him out, he then proceeded to fire at the roof causing rubble to fall over a knocked out Kyle, partially trapping the Jedi Master in the tomb. Korr then blasted his way out of the tomb with the Scepter. After hijacking an [[Imperial II-class Star Destroyer - Legends|*Imperial II*-class Star Destroyer]], and taking over the [[Imperial Remnant - Legends|Imperial Remnant]], Korr kept the Scepter for personal use.
 
 ## Appearances
 

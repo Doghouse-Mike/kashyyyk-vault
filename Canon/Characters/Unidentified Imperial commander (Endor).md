@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Imperial commander (Endor)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Imperial_commander_(Endor)"
-revision: 15604258
-archived: 2026-12-03
+revision: 15888388
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -18,10 +18,9 @@ tags:
 > | | |
 > |---|---|
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Galactic Empire]][^Wolf-Trap-1] |
+> | Affiliation(s) | [[Galactic Empire]][^Wolf-Trap-1] |
 
-An **Imperial commander** was an individual who stationed on the planet [[Endor]]. He became aware in- and outcoming ships near the bunker of the Shield generator of Death Star II., the commander dispatched a team of [[Stormtrooper|stormtroopers]], including [[TK-830]], to gather information
-.[^Wolf-Trap-1]
+An **Imperial commander** was stationed on the [[Moon|moon]] [[Endor]] during the [[Imperial Era]]. They became aware of in-and-outcoming [[Starship|ships]] near the bunker of the shield generator of [[DS-2 Death Star II Mobile Battle Station|Death Star II]]. The commander dispatched a team of [[Stormtrooper|stormtroopers]], including [[TK-830]], to gather information.[^Wolf-Trap-1]
 
 ## Appearances
 

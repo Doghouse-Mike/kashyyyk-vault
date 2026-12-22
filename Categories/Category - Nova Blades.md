@@ -1,11 +1,21 @@
 ---
 title: "Category:Nova Blades"
+aliases:
+  - "Category:Nova Blades"
+source: "https://starwars.fandom.com/wiki/Category:Nova_Blades"
+revision: 12275791
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Pirates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Nova Blades]].
 
-# Nova Blades
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Nova_B%C4%B1%C3%A7aklar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

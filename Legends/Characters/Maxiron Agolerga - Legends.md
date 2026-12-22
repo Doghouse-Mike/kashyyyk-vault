@@ -3,8 +3,8 @@ title: "Maxiron Agolerga/Legends"
 aliases:
   - "Maxiron Agolerga/Legends"
 source: "https://starwars.fandom.com/wiki/Maxiron_Agolerga/Legends"
-revision: 15806393
-archived: 2026-12-02
+revision: 15896512
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -77,6 +77,8 @@ Through [[StarWars.com]]'s [[Hyperspace - The Official Star Wars Fan Club|Hypers
 - *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*
 - [[Image Attack]]: [Holier Than Thou](https://web.archive.org/web/20080325095835/https://www.starwars.com/episode-ii/explore/attack/2003/06/imageattack20030619.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/explore/attack/2003/06/imageattack20030619.html) is defunct)
 - [[The Official Star Wars Fact File 119|*The Official Star Wars Fact File* 119]] SEC 1-2: Secret Union
+- *[[The Cinema of George Lucas]]*
+- *[[Star Wars - Galactic Crisis!|Star Wars: Galactic Crisis!]]* (Picture only)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [They were the chosen ones](https://web.archive.org/web/20100414013925/https://blogs.starwars.com/teekay-421/13) — [[Tim Veekhoven|Sompeetalay]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/teekay-421/13) is defunct)

@@ -1,8 +1,8 @@
 ---
 title: "Massin"
 source: "https://starwars.fandom.com/wiki/Massin"
-revision: 15575599
-archived: 2026-12-02
+revision: 15891119
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -18,10 +18,20 @@ tags:
 > | | |
 > |---|---|
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Galactic Republic - Legends\|Galactic Republic]]<br>• [[Republic Navy - Legends\|Republic Navy]] |
+> | Affiliation(s) | • [[Galactic Republic - Legends\|Galactic Republic]][^NP-1]<br>• [[Republic Navy - Legends\|Republic Navy]][^NP-1] |
 
-**Massin** served as a [[Chief - Legends|Chief]] on the [[Acclamator-class transgalactic military assault ship - Legends|Republic Assault Ship]] *[[Leveler]]* under [[Captain - Legends|Captain]] [[Gilad Pellaeon - Legends|Gilad Pellaeon]]. In [[22 BBY - Legends|22 BBY]], they escorted young [[Padawan - Legends|Padawan]] [[Ahsoka Tano - Legends|Ahsoka Tano]] to her cabin.
+> "*Chief Massin will show you to your cabin.*"
+>
+> ―Gilad Pellaeon to Ahsoka Tano
+>
+
+**Massin** served as a [[Chief - Legends|Chief]] on the [[Acclamator-class transgalactic military assault ship - Legends|Republic Assault Ship]] *[[Leveler]]* under [[Captain - Legends|Captain]] [[Gilad Pellaeon - Legends|Gilad Pellaeon]]. In [[22 BBY - Legends|22 BBY]],[^ERC-2] they escorted young [[Padawan - Legends|Padawan]] [[Ahsoka Tano - Legends|Ahsoka Tano]] to her cabin.[^NP-1]
 
 ## Appearances
 
 - *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (First appearance)
+
+## Notes and references
+
+[^NP-1]: *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]*
+[^ERC-2]: *[[The Essential Reader's Companion]]*

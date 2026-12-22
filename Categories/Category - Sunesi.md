@@ -1,11 +1,17 @@
 ---
 title: "Category:Sunesi"
+aliases:
+  - "Category:Sunesi"
+source: "https://starwars.fandom.com/wiki/Category:Sunesi"
+revision: 814532
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sunesi
+This is the category for members of the [[Sunesi]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

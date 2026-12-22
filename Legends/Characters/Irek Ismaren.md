@@ -3,8 +3,8 @@ title: "Irek Ismaren"
 aliases:
   - "Lord Irek"
 source: "https://starwars.fandom.com/wiki/Irek_Ismaren"
-revision: 15865242
-archived: 2026-12-02
+revision: 15900408
+archived: 2026-12-21
 categories:
   - "[[Category - Cyborgs]]"
   - "[[Category - Dark side adepts]]"

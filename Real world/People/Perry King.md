@@ -1,8 +1,10 @@
 ---
 title: "Perry King"
+aliases:
+  - "Perry Firestone King"
 source: "https://starwars.fandom.com/wiki/Perry_King"
-revision: 14287555
-archived: 2026-12-02
+revision: 15896016
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Han Solo]]"
   - "[[Category - Return of the Jedi radio drama voice actors]]"
@@ -17,10 +19,13 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Died | [[April 30]], [[1940s#1948\|1948]][^Stella-Adler-1] |
+> | Nationality | [American](https://en.wikipedia.org/wiki/Americans)[^Stella-Adler-1] |
 > | **Career** | |
-> | Occupation | [Voice artist](https://en.wikipedia.org/wiki/Voice_acting)[^RadioDramas-1] |
+> | Occupation | • Actor[^Stella-Adler-1]<br>• [Voice artist](https://en.wikipedia.org/wiki/Voice_acting)[^RadioDramas-2] |
 
-**Perry King** is a [voice artist](https://en.wikipedia.org/wiki/Voice_acting) who portrayed [[Han Solo - Legends|Han Solo]] in the [[Star Wars radio dramas]][^RadioDramas-1] and the [[1997]] read–alongs of the [[Original trilogy|original trilogy]].[^ANH-2] The same read–along audio was later used in the [[2015]] [[Canon|canon]] read-along storybooks of the Original trilogy.[^ANH-2]
+**Perry Firestone King** (born [[April 30]], [[1940s#1948|1948]]) is an [American](https://en.wikipedia.org/wiki/Americans) actor[^Stella-Adler-1] and [voice actor](https://en.wikipedia.org/wiki/Voice_acting) who portrayed [[Han Solo - Legends|Han Solo]] in the [[Star Wars radio dramas]][^RadioDramas-2] and the [[1997]] read–alongs of the [[Original trilogy|original trilogy]].[^ANH-3] The same read–along audio was later used in the [[2015]] [[Canon|canon]] read-along storybooks of the Original trilogy.[^ANH-3]
 
 ## Works
 
@@ -28,14 +33,14 @@ tags:
 
 | Year | Title | Contribution(s) | Continuity |
 | --- | --- | --- | --- |
-| [[1981]] | [[Star Wars (radio)\|*Star Wars* (radio)]] | [[Han Solo - Legends\|Han Solo]][^RadioDramas-1] | [[Star Wars Legends\|Legends]] |
-| [[1983]] | [[The Empire Strikes Back (radio)\|*The Empire Strikes Back* (radio)]] | Han Solo[^RadioDramas-1] | Legends |
-| [[1996]] | [[Return of the Jedi (radio)\|*Return of the Jedi* (radio)]][^RadioDramas-1] | Han Solo | Legends |
-| [[1997]] | *[[A New Hope Read-Along]]* | Han Solo[^ANH-2] | Legends |
-| 1997 | *[[The Empire Strikes Back Read-Along]]* | Han Solo[^ESB-3] | Legends |
-| 1997 | *[[Return of the Jedi Read-Along]]* | Han Solo[^RotJ-4] | Legends |
-| [[2015]] | *[[A New Hope Read-Along Storybook and CD]]* | [[Han Solo]][^ANH-Storybook-5] | [[Canon]] |
-| 2015 | *[[The Empire Strikes Back Read-Along Storybook and CD]]* | Han Solo[^ESB-Storybook-6] | Canon |
+| [[1981]] | [[Star Wars (radio)\|*Star Wars* (radio)]] | [[Han Solo - Legends\|Han Solo]][^RadioDramas-2] | [[Star Wars Legends\|Legends]] |
+| [[1983]] | [[The Empire Strikes Back (radio)\|*The Empire Strikes Back* (radio)]] | Han Solo[^RadioDramas-2] | Legends |
+| [[1996]] | [[Return of the Jedi (radio)\|*Return of the Jedi* (radio)]][^RadioDramas-2] | Han Solo | Legends |
+| [[1997]] | *[[A New Hope Read-Along]]* | Han Solo[^ANH-3] | Legends |
+| 1997 | *[[The Empire Strikes Back Read-Along]]* | Han Solo[^ESB-4] | Legends |
+| 1997 | *[[Return of the Jedi Read-Along]]* | Han Solo[^RotJ-5] | Legends |
+| [[2015]] | *[[A New Hope Read-Along Storybook and CD]]* | [[Han Solo]][^ANH-Storybook-6] | [[Canon]] |
+| 2015 | *[[The Empire Strikes Back Read-Along Storybook and CD]]* | Han Solo[^ESB-Storybook-7] | Canon |
 
 ## Sources
 
@@ -49,12 +54,13 @@ tags:
 
 ## Notes and references
 
-[^RadioDramas-1]: [[Star Wars radio dramas]]
-[^ANH-2]: *[[A New Hope Read-Along]]*
-[^ESB-3]: *[[The Empire Strikes Back Read-Along]]*
-[^RotJ-4]: *[[Return of the Jedi Read-Along]]*
-[^ANH-Storybook-5]: *[[A New Hope Read-Along Storybook and CD]]*
-[^ESB-Storybook-6]: *[[The Empire Strikes Back Read-Along Storybook and CD]]*
+[^Stella-Adler-1]: [Perry King](https://classes.stellaadler.com/profiles/perry-king/) on [Stella Adler Studio of Acting](https://en.wikipedia.org/wiki/Stella_Adler_Studio_of_Acting) ([backup link](https://web.archive.org/web/20250208101723/https://classes.stellaadler.com/profiles/perry-king/))
+[^RadioDramas-2]: [[Star Wars radio dramas]]
+[^ANH-3]: *[[A New Hope Read-Along]]*
+[^ESB-4]: *[[The Empire Strikes Back Read-Along]]*
+[^RotJ-5]: *[[Return of the Jedi Read-Along]]*
+[^ANH-Storybook-6]: *[[A New Hope Read-Along Storybook and CD]]*
+[^ESB-Storybook-7]: *[[The Empire Strikes Back Read-Along Storybook and CD]]*
 
 ## External links
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Torch Nebula locations"
+aliases:
+  - "Category:Torch Nebula locations"
+source: "https://starwars.fandom.com/wiki/Category:Torch_Nebula_locations"
+revision: 14882749
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Torch Nebula locations
+This category is for locations in the [[Torch Nebula - Legends|Torch Nebula]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

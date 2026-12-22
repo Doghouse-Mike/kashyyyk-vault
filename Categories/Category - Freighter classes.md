@@ -1,15 +1,26 @@
 ---
 title: "Category:Freighter classes"
+aliases:
+  - "Category:Freighter classes"
+source: "https://starwars.fandom.com/wiki/Category:Freighter_classes"
+revision: 15651160
+archived: 2026-12-21
+categories:
+  - "[[Category - Transport classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Freighter|freighter]] classes.
 
-# Freighter classes
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Raumfrachterklassen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_cargueros)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%A4%E1%83%A0%E1%83%90%E1%83%AE%E1%83%A2%E1%83%9D_%E1%83%92%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (203)
+## Pages in this category (211)
 
 - [[3-Z light freighter]]
 - [[440 freighter]]
@@ -43,6 +54,14 @@ tags:
 - [[Cargo Empress super freighter]]
 - [[Cargo Empress-class super freighter]]
 - [[Cargo tanker]]
+- [[Category - Gymsnor-series freighter classes|Category:Gymsnor-series freighter classes]]
+- [[Category - Hawk series freighter classes|Category:Hawk series freighter classes]]
+- [[Category - TL-series transport classes|Category:TL-series transport classes]]
+- [[Category - VCX-series freighter classes|Category:VCX-series freighter classes]]
+- [[Category - YG-series freighter classes|Category:YG-series freighter classes]]
+- [[Category - YT-series freighter classes|Category:YT-series freighter classes]]
+- [[Category - YV-series freighter classes|Category:YV-series freighter classes]]
+- [[Category - YZ-series freighter classes|Category:YZ-series freighter classes]]
 - [[CE-2 Transport]]
 - [[CHM-series light freighter]]
 - [[Class four container transport]]

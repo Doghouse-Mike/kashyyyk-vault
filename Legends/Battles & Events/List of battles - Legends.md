@@ -7,8 +7,8 @@ aliases:
   - "Star Wars Battles"
   - "Timeline of battles"
 source: "https://starwars.fandom.com/wiki/List_of_battles/Legends"
-revision: 15738334
-archived: 2026-12-02
+revision: 15898527
+archived: 2026-12-21
 categories:
   - "[[Category - Battles]]"
   - "[[Category - Legends articles]]"
@@ -2576,7 +2576,7 @@ This is a **list of known battles, wars, disputes, and other deadly conflicts**,
 - ? [[Galactic Standard Calendar|BBY]] – [[Battle on the Ash Plains of Lenico IV]]
 - ? [[Galactic Standard Calendar|BBY]] – [[Battle of Loronar]]
 - ? [[Galactic Standard Calendar|BBY]] – [[Devastation of Manaan]]
-- ? [[Galactic Standard Calendar|BBY]] – [[Battle of unidentified world (Ngani Zho)|Battle of unidentified planet (Ngani Zho)]]
+- ? [[Galactic Standard Calendar|BBY]] – [[Battle on an unidentified astronomical object|Battle of unidentified planet (Ngani Zho)]]
 - ? [[Galactic Standard Calendar|BBY]] – [[Cleansing of Nopsin]]
 - ? [[Galactic Standard Calendar|BBY]] – [[Operation - Aphelion|Operation: Aphelion]]
 - ? [[Galactic Standard Calendar|BBY]] – [[Operation - Hightower|Operation: Hightower]]
@@ -2630,7 +2630,7 @@ This is a **list of known battles, wars, disputes, and other deadly conflicts**,
 - ? [[Galactic Standard Calendar|BBY]] – [[Battle at Almas|Battle of Almas]]
 - ? [[Galactic Standard Calendar|BBY]] – [[Duel on Kiffex]]
 - ? [[Galactic Standard Calendar|BBY]] – [[Sith civil war (2)|Sith civil war]]
-- ? [[Galactic Standard Calendar|BBY]] – Galatic Republic–Mugaari war
+- ? [[Galactic Standard Calendar|BBY]] – [[Galactic Republic–Mugaari war]]
 - ? [[Galactic Standard Calendar|BBY]] - [[Attack on Coruscant - Legends|Attack on Coruscant]]
 
 ### Galactic Republic Battles of Unknown Placement

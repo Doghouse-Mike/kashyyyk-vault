@@ -4,8 +4,8 @@ aliases:
   - "Captain Ying"
   - "Valius"
 source: "https://starwars.fandom.com/wiki/Valius_Ying"
-revision: 15008954
-archived: 2026-12-03
+revision: 15893523
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -106,7 +106,7 @@ Valius Ying made his first two appearances in *[[Star Wars - Knights of the Old 
 [^kotor5-3]: [[Knights of the Old Republic 5|*Knights of the Old Republic* 5]]
 [^kotor11-4]: [[Knights of the Old Republic 11|*Knights of the Old Republic* 11]]
 [^war4-5]: [[Knights of the Old Republic - War 4|*Knights of the Old Republic: War* 4]]
-[^miller-6]: [*Star Wars: Knights of the Old Republic #6*](https://www.farawaypress.com/comics/swknights/swkotor06.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211073441/https://www.farawaypress.com/comics/swknights/swkotor06.html))
+[^miller-6]: [*Star Wars: Knights of the Old Republic #6*](https://www.farawaypress.com/comics/swknights/swkotor06.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211073441/https://www.farawaypress.com/comics/swknights/swkotor06.html))
 
 In other languages
 

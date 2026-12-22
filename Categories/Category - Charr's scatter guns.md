@@ -1,11 +1,19 @@
 ---
 title: "Category:Charr's scatter guns"
+aliases:
+  - "Category:Charr's scatter guns"
+source: "https://starwars.fandom.com/wiki/Category:Charr's_scatter_guns"
+revision: 15438753
+archived: 2026-12-21
+categories:
+  - "[[Category - Hunters of the Outer Rim weapons]]"
+  - "[[Category - Scatterguns]]"
+kind: "Weapons"
+weapon_class: "Blasters & ranged"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Charr's scatter guns
+This category is for [[Scattergun|scatterguns]] owned by the [[Trandoshan]] [[Hunter (Grand Arena)|Hunter]] [[Charr]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

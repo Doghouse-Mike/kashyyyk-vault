@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Quellor"
+aliases:
+  - "Category:Battles of Quellor"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Quellor"
+revision: 15442276
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Quellor sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Quellor
+Battles, missions, conflicts, etc. on or around [[Quellor - Legends|Quellor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

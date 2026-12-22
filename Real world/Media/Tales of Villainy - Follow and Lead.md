@@ -4,8 +4,8 @@ aliases:
   - "Tales of Villainy: Follow and Lead"
   - "Follow and Lead"
 source: "https://starwars.fandom.com/wiki/Tales_of_Villainy:_Follow_and_Lead"
-revision: 15681795
-archived: 2026-12-03
+revision: 15886490
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -90,7 +90,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's helmet]] - [[Blaster]]   - [[Blaster pistol]]   - [[Blaster rifle]]     - [[F-11D blaster rifle]] - [[Code cylinder]] - [[Datapad]] - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]] - [[Melee weapon]]   - [[Baton]]     - [[Z6 riot control baton]] - [[Shield (physical armor)\|Shield]]   - [[Riot shield]] |
+| - [[Armor]]   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's second helmet]] - [[Blaster]]   - [[Blaster pistol]]   - [[Blaster rifle]]     - [[F-11D blaster rifle]] - [[Code cylinder]] - [[Datapad]] - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]] - [[Melee weapon]]   - [[Baton]]     - [[Z6 riot control baton]] - [[Shield (physical armor)\|Shield]]   - [[Riot shield]] |
 | --- |
 
 Miscellanea

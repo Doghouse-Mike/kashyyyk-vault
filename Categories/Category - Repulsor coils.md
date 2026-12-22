@@ -1,11 +1,18 @@
 ---
 title: "Category:Repulsor coils"
+aliases:
+  - "Category:Repulsor coils"
+source: "https://starwars.fandom.com/wiki/Category:Repulsor_coils"
+revision: 13395984
+archived: 2026-12-22
+categories:
+  - "[[Category - Air vehicle engines]]"
+  - "[[Category - Repulsorlift engines]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Repulsor coils
+This category is for [[Repulsor coil - Legends|repulsor coils]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

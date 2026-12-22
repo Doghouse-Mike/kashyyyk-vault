@@ -1,8 +1,8 @@
 ---
 title: "Incom Factory"
 source: "https://starwars.fandom.com/wiki/Incom_Factory"
-revision: 14396750
-archived: 2026-12-02
+revision: 15895938
+archived: 2026-12-21
 categories:
   - "[[Category - Incom Corporation]]"
   - "[[Category - Industrial facilities]]"

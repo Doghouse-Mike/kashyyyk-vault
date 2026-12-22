@@ -3,8 +3,8 @@ title: "72 BBY/Legends"
 aliases:
   - "72 BBY/Legends"
 source: "https://starwars.fandom.com/wiki/72_BBY/Legends"
-revision: 15792855
-archived: 2026-12-02
+revision: 15906265
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Years in the Great Peace of the Republic era]]"
@@ -32,6 +32,7 @@ The following events took place in **72 [[Galactic Standard Calendar|BBY]]**.
 - [[Riboga]] begins sponsoring starfighter races through the tunnels of [[Eskaron]].[^LFCG-7]
 - [[Shmi Skywalker Lars - Legends|Shmi Skywalker Lars]], earliest known ancestor of the [[Skywalker family - Legends|Skywalker family]], is born.[^SWEITPMn-8]
 - [[Naat Lare]] is committed to [[Bedlam Institution for the Criminally Demented]]. (Approximate date)[^Darth-P-9]
+- A group of [[Mandalorian - Legends|Mandalorians]] participated in the [[Mission to Mes Cavoli]].[^o66-10]
 
 ## Births
 
@@ -42,9 +43,9 @@ The following events took place in **72 [[Galactic Standard Calendar|BBY]]**.
 
 Legendary [[Jedi Master - Legends|Jedi Master]] Mace Windu was born on Haruun Kal in 72 BBY.
 
-- [[Shmi Skywalker Lars - Legends|Shmi Skywalker]][^FF140-10]
-- [[Mace Windu - Legends|Mace Windu]] on [[Haruun Kal - Legends|Haruun Kal]][^JvS-11]
-- [[Meekerdin-maa]][^Meekerdin-maa-birthdate-12]
+- [[Shmi Skywalker Lars - Legends|Shmi Skywalker]][^FF140-11]
+- [[Mace Windu - Legends|Mace Windu]] on [[Haruun Kal - Legends|Haruun Kal]][^JvS-12]
+- [[Meekerdin-maa]][^Meekerdin-maa-birthdate-13]
 
 ## Sources
 
@@ -65,9 +66,10 @@ Legendary [[Jedi Master - Legends|Jedi Master]] Mace Windu was born on Haruun Ka
 [^LFCG-7]: *[[Living Force Campaign Guide]]*
 [^SWEITPMn-8]: [[Star Wars - Episode I The Phantom Menace (novelization)|*Star Wars*: Episode I *The Phantom Menace* novelization]]
 [^Darth-P-9]: [[Darth Plagueis (novel)|*Darth Plagueis*]]
-[^FF140-10]: [[The Official Star Wars Fact File 140|*The Official Star Wars Fact File* 140]] FAM 1-2: Skywalker Family Tree
-[^JvS-11]: [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
-[^Meekerdin-maa-birthdate-12]: In [[Dark Times 1|*Dark Times* 1]], Meekerdin-maa states to be fifty-three. The date of *Dark Times* 1 is established internally in relation to the [[Battle of Yavin - Legends|Battle of Yavin]], which *[[The New Essential Chronology]]* dates to [[0 BBY - Legends|0 BBY]]. *Dark Times* 1 therefore takes place in [[19 BBY - Legends|19 BBY]], and math dates Meekerdin-maa's birth year to **72 BBY**.
+[^o66-10]: *[[Republic Commando - Order 66|Republic Commando: Order 66]]*
+[^FF140-11]: [[The Official Star Wars Fact File 140|*The Official Star Wars Fact File* 140]] FAM 1-2: Skywalker Family Tree
+[^JvS-12]: [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
+[^Meekerdin-maa-birthdate-13]: In [[Dark Times 1|*Dark Times* 1]], Meekerdin-maa states to be fifty-three. The date of *Dark Times* 1 is established internally in relation to the [[Battle of Yavin - Legends|Battle of Yavin]], which *[[The New Essential Chronology]]* dates to [[0 BBY - Legends|0 BBY]]. *Dark Times* 1 therefore takes place in [[19 BBY - Legends|19 BBY]], and math dates Meekerdin-maa's birth year to **72 BBY**.
 
 ---
 

@@ -1,11 +1,25 @@
 ---
 title: "Category:Dark Councilors"
+aliases:
+  - "Category:Dark Councilors"
+source: "https://starwars.fandom.com/wiki/Category:Dark_Councilors"
+revision: 13588756
+archived: 2026-12-21
+categories:
+  - "[[Category - Dark Lords of the Sith]]"
+  - "[[Category - Darths of the reconstituted Sith Empire]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For [[Dark Lord of the Sith - Legends|Dark Lords of the Sith]] of the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] who sat on the [[Dark Council]].
 
-# Dark Councilors
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Mitglieder_des_Dunklen_Rates)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_du_Conseil_Noir)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Cz%C5%82onkowie_Mrocznej_Rady)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A7%D0%BB%D0%B5%D0%BD%D0%B8_%D0%A2%D0%B5%D0%BC%D0%BD%D0%BE%D1%97_%D1%80%D0%B0%D0%B4%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

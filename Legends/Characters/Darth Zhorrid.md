@@ -3,8 +3,8 @@ title: "Darth Zhorrid"
 aliases:
   - "Darth Jadus's daughter"
 source: "https://starwars.fandom.com/wiki/Darth_Zhorrid"
-revision: 14979926
-archived: 2026-12-02
+revision: 15894172
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Councilors]]"
   - "[[Category - Dromund Kaas residents]]"
@@ -71,7 +71,7 @@ Darth Zhorrid wielded a single-bladed [[Sith lightsaber - Legends|Sith lightsabe
 
 Darth Zhorrid was first indirectly mentioned in Darth Jadus's [[The Holonet|Holonet]] entry on the website for [[BioWare]]'s [[Star Wars video games|video game]] *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*. The entry contains several [[Aurebesh - Legends|Aurebesh]] phrases; one of them is "Daughter is only known apprentice."[^Holonet-1]
 
-She would be killed if the Agent allied with the secretly alive Darth Jadus; otherwise, the Agent presumably remained loyal to Zhorrid.
+She would be killed if the [[Cipher Nine|Agent]] allied with the secretly alive [[Darth Jadus]]; otherwise, the Agent presumably remained loyal to Zhorrid.
 
 ## Appearances
 

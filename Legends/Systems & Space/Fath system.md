@@ -3,8 +3,8 @@ title: "Fath system"
 aliases:
   - "JanFathal system/Legends"
 source: "https://starwars.fandom.com/wiki/Fath_system"
-revision: 15135513
-archived: 2026-12-02
+revision: 15891171
+archived: 2026-12-21
 categories:
   - "[[Category - Fath sector locations]]"
   - "[[Category - Galactic Republic star systems]]"
@@ -42,6 +42,11 @@ tags:
 > | Trade routes | [[Entralla Route - Legends\|Entralla Route]][^TEA-5] |
 > | **Societal information** | |
 > | Affiliation | [[Galactic Republic - Legends\|Galactic Republic]][^TEA-5] |
+
+> "*Ops to Pellaeon, we have enemy vessels exiting hyperspace in the Fath system. Stand by.*"
+>
+> ―*Leveler* OP's to Gilad Pellaeon
+>
 
 The **Fath system**,[^TCWNP-4] also known as the **JanFathal system**,[^TEA-5] was a [[Star system - Legends|star system]] that was located in the [[Fath sector - Legends|Fath sector]], in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. Its main [[Planet - Legends|planet]] was [[JanFathal]],[^TCWNP-4] which became a member of the [[Galactic Republic - Legends|Galactic Republic]].[^TEA-5] During the [[Clone Wars - Legends|Clone Wars]], the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] sent a task force to the Fath system to capture JanFathal.
 

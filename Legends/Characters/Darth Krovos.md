@@ -3,8 +3,8 @@ title: "Darth Krovos"
 aliases:
   - "Krovos"
 source: "https://starwars.fandom.com/wiki/Darth_Krovos"
-revision: 15764140
-archived: 2026-12-02
+revision: 15897773
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Councilors]]"
   - "[[Category - Females]]"
@@ -73,6 +73,7 @@ Krovos first appeared in the [[Star Wars - The Old Republic - Galactic Starfight
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 

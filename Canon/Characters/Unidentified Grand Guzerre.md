@@ -1,12 +1,13 @@
 ---
 title: "Unidentified Grand Guzerre"
 source: "https://starwars.fandom.com/wiki/Unidentified_Grand_Guzerre"
-revision: 15885121
-archived: 2026-12-03
+revision: 15892220
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
   - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Religious workers]]"
   - "[[Category - Twi'leks]]"
 homeworld:
   - "[[Ryloth]]"
@@ -37,7 +38,7 @@ tags:
 > ―Obi-Wan Kenobi
 >
 
-A [[Gender|female]] [[Twi'lek]] **individual** held the position of Grand Guzerre during the [[Republic Era]], serving as a high-ranking [[Priestess|priestess]] for the Twi'lek first family in [[Ryloth]]'s [[Lessu City]]. The priestess provided spiritual counsel and was knowledgeable of local folklore. Following the [[Death|death]] of [[Tarmid Dall]], first father of Ryl, the individual warned [[Princess]] [[Daesha]] of attempting to commune with her grandfather's spirit during the celestial event known as the [[Nightmare Conjunction]]. Despite the priestess's warnings, Daesha and [[Jedi]] [[Padawan]] [[Anakin Skywalker]] conducted a séance near Dall's remains, inviting [[Ghost (folklore)|spirits]] into the palace of the first family, including the malevolent [[Hitanaga]].[^TftN-1-1]
+A [[Gender|female]] [[Twi'lek]] **individual** held the position of [[Grand Guzerre]] during the [[Republic Era]], serving as a high-ranking [[Priestess|priestess]] for the Twi'lek first family in [[Ryloth]]'s [[Lessu City]]. The priestess provided spiritual counsel and was knowledgeable of local folklore. Following the [[Death|death]] of [[Tarmid Dall]], first father of Ryl, the individual warned [[Princess]] [[Daesha]] of attempting to commune with her grandfather's spirit during the celestial event known as the [[Nightmare Conjunction]]. Despite the priestess's warnings, Daesha and [[Jedi]] [[Padawan]] [[Anakin Skywalker]] conducted a séance near Dall's remains, inviting [[Ghost (folklore)|spirits]] into the palace of the first family, including the malevolent [[Hitanaga]].[^TftN-1-1]
 
 ## Appearances
 

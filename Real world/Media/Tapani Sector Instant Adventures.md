@@ -1,8 +1,8 @@
 ---
 title: "Tapani Sector Instant Adventures"
 source: "https://starwars.fandom.com/wiki/Tapani_Sector_Instant_Adventures"
-revision: 15738542
-archived: 2026-12-03
+revision: 15899241
+archived: 2026-12-21
 categories:
   - "[[Category - 1997 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -23,7 +23,7 @@ tags:
 > | **Publication information** | |
 > | Publisher | [[West End Games]] |
 > | Game | *[[Star Wars - The Roleplaying Game\|Star Wars: The Roleplaying Game]]* |
-> | Release date | June [[1997]][^Cargo-1] |
+> | Release date | [[July]] [[1997]][^BN-1] |
 
 "***Tapani Sector Instant Adventures***" is a book for *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]*.
 
@@ -105,4 +105,4 @@ Miscellanea
 
 ## Notes and references
 
-[^Cargo-1]: ![Cargo Bay|90](https://static.wikia.nocookie.net/starwars/images/6/6f/CargoBay.svg/revision/latest) [Sourcebooks](https://web.archive.org/web/20041110011436/https://cargobay.starwars.com/webapps/cargobay/browse/305/80-10) in the [[StarWars.com]] [Cargo Bay](https://web.archive.org/web/20040822011049/http://cargobay.starwars.com)  ([original site](https://cargobay.starwars.com/webapps/cargobay/browse/305/80-10) is defunct)
+[^BN-1]: Published as a supplement to *[[Lords of the Expanse]]*, which was published on [[July 28]], [[1997]] according to  [Star Wars the Roleplaying Game: Lords of the Expanse](https://www.barnesandnoble.com/w/star-wars-the-roleplaying-game-set-box/1018175982) on [Barnes & Noble's](https://en.wikipedia.org/wiki/Barnes_%26_Noble) [official website](https://www.barnesandnoble.com) ([backup link](https://web.archive.org/web/20191119161611/https://webcache.googleusercontent.com/search?q=cache:dyybizmkni4j:https://www.barnesandnoble.com/w/star-wars-the-roleplaying-game-set-box/1018175982+&cd=1&hl=en&ct=clnk&gl=us))

@@ -4,8 +4,8 @@ aliases:
   - "Stylus/Legends"
   - "Data stylus"
 source: "https://starwars.fandom.com/wiki/Stylus/Legends"
-revision: 14996442
-archived: 2026-12-03
+revision: 15891400
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stationery]]"
@@ -23,6 +23,7 @@ Using a stylus was one of the methods through which a user could input data into
 ## Appearances
 
 - *[[Lost Tribe of the Sith - Secrets|Lost Tribe of the Sith: Secrets]]*
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]])
 - *[[Imperial Commando - 501st|Imperial Commando: 501st]]*
 - *[[The Paradise Snare]]*
 - *[[Lando Calrissian and the Mindharp of Sharu]]*

@@ -1,11 +1,13 @@
 ---
 title: "Scavenger droid (Koboh)"
 source: "https://starwars.fandom.com/wiki/Scavenger_droid_(Koboh)"
-revision: 15629509
-archived: 2026-12-03
+revision: 15892909
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Droid models]]"
+  - "[[Category - Salvage droid models]]"
+class:
+  - "Scavenger droid"
 continuity: "Canon"
 kind: "Droids"
 tags:
@@ -18,6 +20,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Place of manufacture | [[Koboh]][^Survivor-1] |
+> | Class | [[Salvage droid\|Scavenger droid]][^Survivor-1] |
 
 **Scavenger droids** were originally created to bring scrap to their owners but started to work independently[^Survivor-1] by [[9 BBY]].[^Date-2] They were seen digging up scrap from the [[Planet|planet]] of [[Koboh]] and hoarding it for themselves. They were also found on [[Coruscant]] [[Level 2046|level 2046]] and [[Jedha]].[^Survivor-1]
 

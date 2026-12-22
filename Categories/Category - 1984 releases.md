@@ -1,15 +1,24 @@
 ---
 title: "Category:1984 releases"
+aliases:
+  - "Category:1984 releases"
+source: "https://starwars.fandom.com/wiki/Category:1984_releases"
+revision: 12549054
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 1984 releases
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:1984_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:1984_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (40)
+## Pages in this category (41)
 
 - [[1984 Kellogg's Star Wars Series]]
 - [[A Guide to the Star Wars Universe]]
@@ -18,6 +27,7 @@ tags:
 - [[Bantha Tracks 25]]
 - [[Bantha Tracks 26]]
 - [[Caravan of Courage - An Ewok Adventure|Caravan of Courage: An Ewok Adventure]]
+- [[Category - 1984 miscellaneous releases|Category:1984 miscellaneous releases]]
 - [[Ewoks Save the Trees!]]
 - [[How the Ewoks Saved the Trees - An Old Ewok Legend|How the Ewoks Saved the Trees: An Old Ewok Legend]]
 - [[How to Draw Star Wars Heroes, Creatures, Spaceships, and other Fantastic Things]]

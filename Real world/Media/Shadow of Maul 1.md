@@ -1,8 +1,8 @@
 ---
 title: "Shadow of Maul 1"
 source: "https://starwars.fandom.com/wiki/Shadow_of_Maul_1"
-revision: 15875993
-archived: 2026-12-03
+revision: 15889352
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -197,7 +197,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Cina system]] (First appearance)   - [[Mid Rim Territories]]     - [[Janix's star system]] (First appearance)       - [[Janix]] (First appearance)         - [[Janix city]] (First appearance) (First identified as Janix city)           - [[Janix Civil Defense HQ\|Police HQ]] (First appearance)           - [[Unidentified cantina (Janix)\|Unidentified cantina]] (First appearance) (In flashback(s))           - [[Unidentified safe house (Janix)\|Unidentified safe house]] (First appearance) (In flashback(s)) |
+| - [[The galaxy]]   - [[Cina system]] (First appearance)   - [[Mid Rim Territories]]     - [[Janix star system]] (First appearance)       - [[Janix]] (First appearance)         - [[Janix city]] (First appearance) (First identified as Janix city)           - [[Janix Civil Defense HQ\|Police HQ]] (First appearance)           - [[Unidentified cantina (Janix)\|Unidentified cantina]] (First appearance) (In flashback(s))           - [[Unidentified safe house (Janix)\|Unidentified safe house]] (First appearance) (In flashback(s)) |
 | --- |
 
 Organizations and titles

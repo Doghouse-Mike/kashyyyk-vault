@@ -1,11 +1,22 @@
 ---
 title: "Category:Confederacy of Independent Systems fleets"
+aliases:
+  - "Category:Confederacy of Independent Systems fleets"
+source: "https://starwars.fandom.com/wiki/Category:Confederacy_of_Independent_Systems_fleets"
+revision: 12877704
+archived: 2026-12-21
+categories:
+  - "[[Category - Confederacy of Independent Systems navy units]]"
+  - "[[Category - Fleets]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Fleet|fleets]] of the [[Confederacy of Independent Systems]].
 
-# Confederacy of Independent Systems fleets
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie%3DFlottenverb%C3%A4nde_der_Separatisten)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Legends poster and art books"
+aliases:
+  - "Category:Legends poster and art books"
+source: "https://starwars.fandom.com/wiki/Category:Legends_poster_and_art_books"
+revision: 15772461
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends reference books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Legends poster and art books
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

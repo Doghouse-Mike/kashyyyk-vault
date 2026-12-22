@@ -1,11 +1,22 @@
 ---
 title: "Category:Nar Shaddaa residents"
+aliases:
+  - "Category:Nar Shaddaa residents"
+source: "https://starwars.fandom.com/wiki/Category:Nar_Shaddaa_residents"
+revision: 15568279
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# Nar Shaddaa residents
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%A0_%E1%83%A8%E1%83%90%E1%83%93%E1%83%90%E1%83%90%E1%83%A1_%E1%83%9B%E1%83%AA%E1%83%AE%E1%83%9D%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%9C%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%8A%E3%83%BC%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%80%E3%83%BC%E3%81%AE%E4%BD%8F%E6%B0%91)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -142,7 +153,7 @@ tags:
 - [[Lanni]]
 - [[Lelsk]]
 - [[Lido Mufrenes]]
-- [[Lisali Mitillan]]
+- [[Lisali Mitillan - Legends|Lisali Mitillan/Legends]]
 - [[Loonoo]]
 - [[Lungru Nokko Vimmas]]
 - [[Lupo Shar]]
@@ -227,7 +238,7 @@ tags:
 - [[Spurch Goa]]
 - [[Suyin]]
 - [[Tabbers]]
-- [[Tal Feint]]
+- [[Tal Feint - Legends|Tal Feint/Legends]]
 - [[Tanno Vik]]
 - [[Tebien Ros]]
 - [[Tennum]]

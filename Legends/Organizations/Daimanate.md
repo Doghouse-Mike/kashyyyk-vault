@@ -4,8 +4,8 @@ aliases:
   - "Daimanite"
   - "Daimanites"
 source: "https://starwars.fandom.com/wiki/Daimanate"
-revision: 15122934
-archived: 2026-12-02
+revision: 15893672
+archived: 2026-12-21
 categories:
   - "[[Category - Governments during the New Sith Wars]]"
   - "[[Category - Legends articles]]"
@@ -161,7 +161,7 @@ The Daimanate was first developed as a major antagonistic Sith entity in [[John 
 [^SWKE12-16]: [[Knight Errant - Escape 2|*Knight Errant: Escape* 2]]
 [^SWKE14-17]: [[Knight Errant - Escape 4|*Knight Errant: Escape* 4]]
 [^SWKE15-18]: [[Knight Errant - Escape 5|*Knight Errant: Escape* 5]]
-[^Faraway-Star-Wars-Knight-Errant-Deluge-2-19]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
+[^Faraway-Star-Wars-Knight-Errant-Deluge-2-19]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
 
 In other languages
 

@@ -3,8 +3,8 @@ title: "Fema Baab"
 aliases:
   - "Fema"
 source: "https://starwars.fandom.com/wiki/Fema_Baab"
-revision: 15708648
-archived: 2026-12-02
+revision: 15897794
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"

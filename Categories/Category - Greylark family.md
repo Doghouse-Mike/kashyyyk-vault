@@ -1,11 +1,17 @@
 ---
 title: "Category:Greylark family"
+aliases:
+  - "Category:Greylark family"
+source: "https://starwars.fandom.com/wiki/Category:Greylark_family"
+revision: 13302807
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Greylark family
+This category is for members of the [[Greylark family]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

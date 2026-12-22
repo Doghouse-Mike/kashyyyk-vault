@@ -3,8 +3,8 @@ title: "Lushros Dofine/Legends"
 aliases:
   - "Lushros Dofine/Legends"
 source: "https://starwars.fandom.com/wiki/Lushros_Dofine/Legends"
-revision: 15803341
-archived: 2026-12-02
+revision: 15897313
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems navy officers]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -117,6 +117,7 @@ Dofine then appeared, still unnamed, in the [[Star Wars - Revenge of the Sith (n
 ## Sources
 
 - [[Episode III Set Diary]] - [To the Bridge](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030801.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (First mentioned) (Indirect mention only)
+- [[Homing Beacon (newsletter)|Homing Beacon]] [#91 - Day in a Set Diary](http://www.starwars.com/episode-iii/bts/production/beacon91.html) on [[StarWars.com]] (content now obsolete; [backup link](https://web.archive.org/web/20060323042648/http://www.starwars.com/episode-iii/bts/production/beacon91.html)) (Indirect mention only)
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
 - *[[Star Wars - The Saga Collection|Star Wars: The Saga Collection]]* (Pack: [#023: Lushros Dofine](https://www.rebelscum.com/tsc023lushros.asp))  ([backup link](https://web.archive.org/web/20231024192313/https://www.rebelscum.com/tsc023lushros.asp))
 - [What's the Story: The Fans Set the Facts](https://web.archive.org/web/20080629074906/https://www.starwars.com/databank/updates/news20080321.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20080321.html) is defunct)

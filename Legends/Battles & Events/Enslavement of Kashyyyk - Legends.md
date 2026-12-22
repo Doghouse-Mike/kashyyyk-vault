@@ -3,8 +3,8 @@ title: "Enslavement of Kashyyyk/Legends"
 aliases:
   - "Enslavement of Kashyyyk/Legends"
 source: "https://starwars.fandom.com/wiki/Enslavement_of_Kashyyyk/Legends"
-revision: 15799760
-archived: 2026-12-02
+revision: 15906057
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Kashyyyk]]"
   - "[[Category - Campaigns during the Imperial Period]]"

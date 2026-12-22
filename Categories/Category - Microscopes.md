@@ -1,11 +1,17 @@
 ---
 title: "Category:Microscopes"
+aliases:
+  - "Category:Microscopes"
+source: "https://starwars.fandom.com/wiki/Category:Microscopes"
+revision: 10336523
+archived: 2026-12-22
+categories:
+  - "[[Category - Tools]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Microscopes
+This category is for [[Microscope - Legends|microscopes]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

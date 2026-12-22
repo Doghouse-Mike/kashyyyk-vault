@@ -1,16 +1,24 @@
 ---
 title: "Category:Starships of the Order of the Sith Lords"
+aliases:
+  - "Category:Starships of the Order of the Sith Lords"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Order_of_the_Sith_Lords"
+revision: 14107385
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships of the Sith]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of the Order of the Sith Lords
+This category is for starships used by members of the [[Order of the Sith Lords]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (21)
+## Pages in this category (22)
 
+- [[Category - Sith Infiltrators|Category:Sith Infiltrators]]
 - [[Count Dooku's solar sailer]]
 - [[Count Dooku's solar sailer - Legends|Count Dooku's solar sailer/Legends]]
 - [[Darth Plagueis's starship]]

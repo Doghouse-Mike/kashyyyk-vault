@@ -1,11 +1,20 @@
 ---
 title: "Category:Living Force short stories"
+aliases:
+  - "Category:Living Force short stories"
+source: "https://starwars.fandom.com/wiki/Category:Living_Force_short_stories"
+revision: 15345406
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends short stories]]"
+  - "[[Category - Living Force articles]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Living Force short stories
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Living_Force-%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%97%E1%83%AE%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

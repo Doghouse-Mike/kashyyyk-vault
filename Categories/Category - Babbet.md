@@ -1,11 +1,17 @@
 ---
 title: "Category:Babbet"
+aliases:
+  - "Category:Babbet"
+source: "https://starwars.fandom.com/wiki/Category:Babbet"
+revision: 12009991
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Babbet
+This category is for [[Babbet]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

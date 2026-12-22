@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Gamorrean guard 1"
 source: "https://starwars.fandom.com/wiki/Unidentified_Gamorrean_guard_1"
-revision: 15867662
-archived: 2026-12-03
+revision: 15888406
+archived: 2026-12-21
 categories:
   - "[[Category - Bodyguards]]"
   - "[[Category - Canon articles]]"
@@ -30,7 +30,7 @@ tags:
 > | Gender | [[Gender\|Male]][^Streets-3] |
 > | Skin color | [[Color\|Green]] and yellow[^Stranger-in-a-Strange-Land-2] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Hutt Clan]][^Stranger-in-a-Strange-Land-2]<br>• [[Jabba's criminal empire]][^Stranger-in-a-Strange-Land-2]<br>• [[Fett gotra]][^Stranger-in-a-Strange-Land-2] |
+> | Affiliation(s) | • [[Jabba's criminal empire]][^Stranger-in-a-Strange-Land-2]<br>• [[Fett gotra]][^Stranger-in-a-Strange-Land-2] |
 
 > "*You were loyal to both your bosses. Would you be loyal to me if I were to spare you?*"
 >

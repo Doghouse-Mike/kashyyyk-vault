@@ -1,8 +1,8 @@
 ---
 title: "D'Wopp"
 source: "https://starwars.fandom.com/wiki/D'Wopp"
-revision: 15763367
-archived: 2026-12-02
+revision: 15894466
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Legends articles]]"
@@ -80,7 +80,7 @@ Lady Valarian's late husband first appeared in [[August]] [[1995]] in "[[We Don'
 
 There is a slight discrepancy in the sources regarding D'Wopp's height. In "The Band's Tale," both D'Wopp and Valarian were described as "two gargantuan Whiphids—two and a half meters of [[Tooth - Legends|tusk]] and claw and pale yellow fur."[^TBT-1] In the [[2012]] reference book *[[The Essential Reader's Companion]]*, D'Wopp was depicted as visibly taller than his bride,[^ERC-10] whose height was established as 2.5 meters in *[[The Essential Guide to Characters]]*.[^EGC-7] However, since the [[Bith - Legends|Bith]] [[Doikk Na'ts - Legends|Doikk Na'ts]] was the [[In-universe|in-universe]] narrator of "The Band's Tale," his estimate of the Whiphids' respective heights may have been inaccurate.[^TBT-1]
 
-In the [[We Don't Do Weddings - The Band's Tale (audio drama)|audio dramatization]] of "The Band's Tale," D'Wopp was voiced by voice actor/musician [[Danny Louis]] of the band Gov't Mule.[^Louis-FB-11] His name was (pronounced /[ˈdu.ˌwɑp](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/),[^TBTR-4] which is a homophone of [doo-wop](https://en.wikipedia.org/wiki/Doo-wop)—a style of [rhythm and blues](https://en.wikipedia.org/wiki/Rhythm_and_blues) vocalizing developed in the United States in the [[1950s]].[^Doo-wop-12]
+In the [[We Don't Do Weddings - The Band's Tale (audio drama)|audio dramatization]] of "The Band's Tale," D'Wopp was voiced by voice actor/musician [[Danny Louis]] of the band Gov't Mule.[^Louis-FB-11] His name was D'Wopp,[^TBTR-4] which is a homophone of [doo-wop](https://en.wikipedia.org/wiki/Doo-wop)—a style of [rhythm and blues](https://en.wikipedia.org/wiki/Rhythm_and_blues) vocalizing developed in the United States in the [[1950s]].[^Doo-wop-12]
 
 ## Appearances
 

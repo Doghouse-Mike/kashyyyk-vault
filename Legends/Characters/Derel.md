@@ -1,8 +1,8 @@
 ---
 title: "Derel"
 source: "https://starwars.fandom.com/wiki/Derel"
-revision: 15438289
-archived: 2026-12-02
+revision: 15892026
+archived: 2026-12-21
 categories:
   - "[[Category - Clone naval officers]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -38,7 +38,7 @@ tags:
 > ―Gilad Pellaeon and Derel
 >
 
-**Derel** was a [[Clone navigation officer - Legends|clone naval officer]] who served in the [[Republic Navy - Legends|Republic Navy]] during the [[Clone Wars - Legends|Clone Wars]]. Holding the rank of [[Clone Lieutenant - Legends|lieutenant]], he served as a principal warfare officer of *[[Leveler]]*, under command of [[Captain - Legends|Captain]] [[Gilad Pellaeon - Legends|Gilad Pellaeon]]. Pellaeon commented that he wished all the bridge posts on his ship were manned by clones such as Derel. Derel was stationed aboard the *Leveler* during the [[Battle of JanFathal|engagement]] with the [[Confederate Navy - Legends|Separatist fleet]] over [[JanFathal]].
+**Derel** was a [[Clone navigation officer - Legends|clone naval officer]] who served in the [[Republic Navy - Legends|Republic Navy]] during the [[Clone Wars - Legends|Clone Wars]]. Holding the rank of [[Clone Lieutenant - Legends|lieutenant]], he served as a principal warfare officer of *[[Leveler]]*, an [[Acclamator-class transgalactic military assault ship - Legends|*Acclamator*-class assault ship]] under the command of [[Captain - Legends|Captain]] [[Gilad Pellaeon - Legends|Gilad Pellaeon]]. Pellaeon commented that he wished all the bridge posts on his ship were manned by clones such as Derel. Derel was stationed aboard the *Leveler* during the [[Battle of JanFathal|engagement]] with the [[Confederate Navy - Legends|Separatist fleet]] over the [[Planet - Legends|planet]] [[JanFathal]].[^NoPrisoners-2]
 
 ## Appearances
 

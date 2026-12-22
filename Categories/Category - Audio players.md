@@ -1,11 +1,17 @@
 ---
 title: "Category:Audio players"
+aliases:
+  - "Category:Audio players"
+source: "https://starwars.fandom.com/wiki/Category:Audio_players"
+revision: 2711476
+archived: 2026-12-21
+categories:
+  - "[[Category - Appliances]]"
+  - "[[Category - Music]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Audio players
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

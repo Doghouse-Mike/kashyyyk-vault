@@ -1,11 +1,16 @@
 ---
 title: "Category:Pijal varactyls"
+aliases:
+  - "Category:Pijal varactyls"
+source: "https://starwars.fandom.com/wiki/Category:Pijal_varactyls"
+revision: 15386741
+archived: 2026-12-22
+categories:
+  - "[[Category - Varactyls]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pijal varactyls
+This category is for [[Pijal varactyl|Pijal varactyls]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

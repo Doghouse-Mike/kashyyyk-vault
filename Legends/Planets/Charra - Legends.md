@@ -3,8 +3,8 @@ title: "Charra/Legends"
 aliases:
   - "Charra/Legends"
 source: "https://starwars.fandom.com/wiki/Charra/Legends"
-revision: 15388314
-archived: 2026-12-02
+revision: 15891156
+archived: 2026-12-21
 categories:
   - "[[Category - Agriworlds]]"
   - "[[Category - Charra sector locations]]"
@@ -51,6 +51,11 @@ tags:
 > | Major exports | [[Caf - Legends\|Caf]] |
 > | Affiliation | [[Galactic Republic - Legends\|Galactic Republic]][^TEA-3] |
 
+> "*Ani, have you gone to Charra to grow that caf yourself?*"
+>
+> ―Padme Amidala to Anakin Skywalker
+>
+
 **Charra** was a [[Planet - Legends|planet]] in the [[Expansion Region - Legends|Expansion Region]] that produced [[Caf - Legends|caf]].
 
 ## Appearances
@@ -68,6 +73,7 @@ tags:
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Region-2]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the entirety of grid square P-14 in [[The Slice - Legends|the Slice]].
 [^TEA-3]: *[[The Essential Atlas]]*
+[^NP-4]: *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]*
 
 In other languages
 

@@ -3,8 +3,8 @@ title: "September 24"
 aliases:
   - "Sep 24"
 source: "https://starwars.fandom.com/wiki/September_24"
-revision: 15749947
-archived: 2026-12-03
+revision: 15893005
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,8 +13,9 @@ tags:
 ---
 **September 24** is the 267th day of the year (268th in leap years). There are 98 days remaining.
 
-- [[1950s|1950]] – [[Harriet Walter]].[^Harriet-Walter-1]
+- [[1950s|1950]] – [[Harriet Walter]] is born.[^Harriet-Walter-1]
 - [[1960s#1961|1961]] – [[Michael Tavera]] is born.[^Michael-Tavera-2]
+- [[1960s#1962|1962]] – [[Nia Vardalos]] is born.[^Nia-Vardalos-3]
 - [[1979]] – Filming for [[Star Wars - Episode V The Empire Strikes Back|*The Empire Strikes Back*]] finishes.
 - [[1980]] – [[The Empire Strikes Back Weekly 135|*The Empire Strikes Back Weekly* 135]] published.
 - [[1987]] – *[[Ewoks - The Ewok Fun Colouring Book|Ewoks: The Ewok Fun Colouring Book]]* published.
@@ -43,6 +44,7 @@ tags:
 
 [^Harriet-Walter-1]: [Harriet Walter](https://www.ibdb.com/broadway-cast-staff/harriet-walter-85514) on the [Internet Broadway Database](https://en.wikipedia.org/wiki/Internet_Broadway_Database) ([backup link](https://web.archive.org/web/20260929042959/https://www.ibdb.com/broadway-cast-staff/harriet-walter-85514))
 [^Michael-Tavera-2]: *[[This Week! in Star Wars]]* [A New Lightsaber from Star Wars: The High Republic, Building The Mandalorian's Ship, and More!](https://www.youtube.com/watch?v=rQdgd0o5oX4) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200924190146/https://www.youtube.com/watch?v=rQdgd0o5oX4))
+[^Nia-Vardalos-3]: [Vardalos, Nia 1962—](https://www.encyclopedia.com/arts/educational-magazines/vardalos-nia-1962) on [Encyclopedia.com](https://en.wikipedia.org/wiki/Encyclopedia.com) ([backup link](https://web.archive.org/web/20260216084023/https://www.encyclopedia.com/arts/educational-magazines/vardalos-nia-1962))
 
 ## External links
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Holocameras"
+aliases:
+  - "Category:Holocameras"
+source: "https://starwars.fandom.com/wiki/Category:Holocameras"
+revision: 15629392
+archived: 2026-12-21
+categories:
+  - "[[Category - Cameras]]"
+  - "[[Category - Holorecorders]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Holocameras
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

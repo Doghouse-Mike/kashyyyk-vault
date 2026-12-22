@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Gamer 8"
+aliases:
+  - "Category:Star Wars Gamer 8"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Gamer_8"
+revision: 14227004
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Gamer articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Gamer 8
+Articles and content from [[Star Wars Gamer 8|*Star Wars Gamer* 8]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,13 +1,13 @@
 ---
 title: "Qualung Tulla"
 source: "https://starwars.fandom.com/wiki/Qualung_Tulla"
-revision: 15398298
-archived: 2026-12-02
+revision: 15893354
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Thieves]]"
+  - "[[Category - Ualaq]]"
 homeworld:
   - "[[Ando - Legends]]"
 continuity: "Legends"
@@ -23,12 +23,12 @@ tags:
 > | **Biographical information** | |
 > | Homeworld | [[Ando - Legends\|Ando]] |
 > | **Descriptive information** | |
-> | Species | [[Aqualish - Legends\|Aqualish]] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Ualaq - Legends\|Ualaq]]) |
 > | Gender | [[Gender - Legends\|Male]] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Meeko Ghintee]] |
 
-**Qualung Tulla** was a [[Gender - Legends|male]] [[Aqualish - Legends|Aqualish]] who worked for [[Meeko Ghintee]] during the waning [[Standard year - Legends|years]] of the [[Galactic Republic - Legends|Galactic Republic]]. In [[32 BBY - Legends|32 BBY]], he wanted by the [[Toydarian - Legends|Toydarian]] [[Rozatta]] for stealing her [[Fuel cell - Legends|fuel cell]] shipments. His [[Bounty - Legends|bounty]], worth 3,000 [[Galactic Credit Standard - Legends|credits]] alive and 1,500 dead, was claimed by the [[Mandalorian - Legends|Mandalorian]]-turned [[Bounty hunter - Legends|Bounty hunter]] [[Jango Fett - Legends|Jango Fett]].
+**Qualung Tulla** was a [[Gender - Legends|male]] [[Ualaq - Legends|Ualaq]] [[Aqualish - Legends|Aqualish]] who worked for [[Meeko Ghintee]] during the waning [[Standard year - Legends|years]] of the [[Galactic Republic - Legends|Galactic Republic]]. In [[32 BBY - Legends|32 BBY]], he wanted by the [[Toydarian - Legends|Toydarian]] [[Rozatta]] for stealing her [[Fuel cell - Legends|fuel cell]] shipments. His [[Bounty - Legends|bounty]], worth 3,000 [[Galactic Credit Standard - Legends|credits]] alive and 1,500 dead, was claimed by the [[Mandalorian - Legends|Mandalorian]]-turned [[Bounty hunter - Legends|Bounty hunter]] [[Jango Fett - Legends|Jango Fett]].
 
 ## Appearances
 

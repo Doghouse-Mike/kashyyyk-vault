@@ -1,11 +1,20 @@
 ---
 title: "Category:Pet stores"
+aliases:
+  - "Category:Pet stores"
+source: "https://starwars.fandom.com/wiki/Category:Pet_stores"
+revision: 14273930
+archived: 2026-12-22
+categories:
+  - "[[Category - Businesses]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Pet stores.
 
-# Pet stores
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%96%E1%83%9D%E1%83%9D%E1%83%9B%E1%83%90%E1%83%A6%E1%83%90%E1%83%96%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

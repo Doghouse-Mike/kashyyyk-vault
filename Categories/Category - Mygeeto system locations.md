@@ -1,16 +1,29 @@
 ---
 title: "Category:Mygeeto system locations"
+aliases:
+  - "Category:Mygeeto system locations"
+source: "https://starwars.fandom.com/wiki/Category:Mygeeto_system_locations"
+revision: 15116225
+archived: 2026-12-22
+categories:
+  - "[[Category - Albarrio sector locations]]"
+  - "[[Category - Locations along the Braxant Run]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Mygeeto system - Legends|Mygeeto system]].
 
-# Mygeeto system locations
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Mygeeto_sistemi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (12)
+## Pages in this category (13)
 
+- [[Category - Mygeeto locations|Category:Mygeeto locations]]
 - [[Itzeho]]
 - [[Itzeho - Legends|Itzeho/Legends]]
 - [[Malola]]

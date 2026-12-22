@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Guiteica"
+aliases:
+  - "Category:Battles of Guiteica"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Guiteica"
+revision: 12341002
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Kadok Regions]]"
+  - "[[Category - Bitthævrian culture]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Guiteica
+Battles, missions, conflicts, etc. on or around [[Guiteica]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

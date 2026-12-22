@@ -1,8 +1,8 @@
 ---
 title: "Verdanth"
 source: "https://starwars.fandom.com/wiki/Verdanth"
-revision: 15879510
-archived: 2026-12-02
+revision: 15893979
+archived: 2026-12-21
 categories:
   - "[[Category - Bon'nyuw-Luq sector locations]]"
   - "[[Category - Jungle planets]]"
@@ -103,6 +103,7 @@ Although the [[The Knight Errant Gazetteer|*The* Knight Errant *Gazetteer*]] sta
    "[[ComicScan|ComicScan: Coming Full Circle]]" — [[Star Wars Galaxy Collector 3|*Star Wars Galaxy Collector* 3]]
 - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 - [[The Official Star Wars Fact File 93|*The Official Star Wars Fact File* 93]] ART 21-22: R2-D2
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[The Knight Errant Gazetteer|Essential Atlas Extra: The Knight Errant Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter))
 

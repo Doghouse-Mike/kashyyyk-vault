@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish senator"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_senator"
-revision: 15006024
-archived: 2026-12-03
+revision: 15906485
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Galactic Republic senators]]"

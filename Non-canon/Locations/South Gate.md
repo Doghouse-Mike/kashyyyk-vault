@@ -1,10 +1,11 @@
 ---
 title: "South Gate"
 source: "https://starwars.fandom.com/wiki/South_Gate"
-revision: 15785561
-archived: 2026-12-03
+revision: 15904147
+archived: 2026-12-21
 categories:
   - "[[Category - Non-canon Legends articles]]"
+  - "[[Category - Structures]]"
   - "[[Category - Vehrdampat locations]]"
 type: "Gate"
 continuity: "Non-canon"
@@ -21,15 +22,15 @@ tags:
 > | Type | Gate[^ACAC-1] |
 > | Location | [[Vehrdampat]], [[Charity]][^ACAC-1] |
 
-The **South Gate** was one of two gates that were located around the [[City - Legends|town]] of [[Vehrdampat]] on the [[Planet - Legends|planet]] [[Charity]] during the [[Imperial Era - Legends|Imperial Era]]. The gate was opposite of the [[North Gate]], which unlike the South Gate, possessed a [[Blast wall|blast wall]] around it which could be opened during [[Winter - Legends|winter]] storms.[^ACAC-1]
+The **South Gate** was one of two gates that were located around the [[City - Legends|town]] [[Vehrdampat]] on the [[Planet - Legends|planet]] [[Charity]] during the [[Imperial Era - Legends|Imperial Era]]. It sat opposite of the [[North Gate]], which, unlike the South Gate, was surrounded by a [[Blast wall|blast wall]] that allowed the gate to be opened during [[Winter - Legends|winter]] storms.[^ACAC-1]
 
 ## Behind the scenes
 
-The South Gate appeared in the [[Roleplaying game|roleplaying]] adventure "[[As Cold as Charity]]" written by [[Jim Webster]]. The adventure was published in the [[Role Player Independent 2|second issue]] of the *[[Role Player Independent]]* magazine, released in [[January]] [[1993]].[^ACAC-1] Since the adventure was released outside of the [[Lucas Licensing]] process, it is considered non-[[Canon|canonical]] with respect to the [[Star Wars Legends|*Star Wars* Legends]] continuity.[^UnlicensedStatus-2]
+The South Gate was introduced in the [[Roleplaying game|roleplaying]] article "[[As Cold as Charity]]," which was written by [[Jim Webster]] and illustrated by [[Ralph Horsley]]. The article was published in the [[Role Player Independent 2|second issue]] of the *[[Role Player Independent]]* magazine, released in [[January]] [[1993]].[^ACAC-1] Since the article was released outside of the [[Lucas Licensing]] process, it is considered non-[[Canon|canonical]] with respect to the [[Star Wars Legends|*Star Wars* Legends]] continuity.[^UnlicensedStatus-2]
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

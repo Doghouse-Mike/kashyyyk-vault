@@ -1,11 +1,24 @@
 ---
 title: "Category:Confederacy of Independent Systems military bases"
+aliases:
+  - "Category:Confederacy of Independent Systems military bases"
+source: "https://starwars.fandom.com/wiki/Category:Confederacy_of_Independent_Systems_military_bases"
+revision: 13969861
+archived: 2026-12-21
+categories:
+  - "[[Category - Confederacy military]]"
+  - "[[Category - Confederacy of Independent Systems locations]]"
+  - "[[Category - Military bases by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Military bases used by the [[Confederacy of Independent Systems]].
 
-# Confederacy of Independent Systems military bases
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Bases_militaires_de_la_CSI)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A3%E1%83%99%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A4%E1%83%94%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AE%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D_%E1%83%91%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

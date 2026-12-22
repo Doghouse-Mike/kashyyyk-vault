@@ -1,11 +1,18 @@
 ---
 title: "Category:BT-7 Thunderclaps"
+aliases:
+  - "Category:BT-7 Thunderclaps"
+source: "https://starwars.fandom.com/wiki/Category:BT-7_Thunderclaps"
+revision: 14091361
+archived: 2026-12-21
+categories:
+  - "[[Category - Rendili Hyperworks products]]"
+  - "[[Category - Troop transport starships]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# BT-7 Thunderclaps
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

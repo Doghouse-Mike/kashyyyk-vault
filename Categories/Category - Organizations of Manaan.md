@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of Manaan"
+aliases:
+  - "Category:Organizations of Manaan"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Manaan"
+revision: 14943947
+archived: 2026-12-22
+categories:
+  - "[[Category - Inner Rim organizations]]"
+  - "[[Category - Organizations by planet]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Manaan
+This category is for organizations of [[Manaan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

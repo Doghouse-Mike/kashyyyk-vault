@@ -1,8 +1,8 @@
 ---
 title: "Tamaron"
 source: "https://starwars.fandom.com/wiki/Tamaron"
-revision: 15723007
-archived: 2026-12-03
+revision: 15890145
+archived: 2026-12-21
 categories:
   - "[[Category - Airams]]"
   - "[[Category - Alliance to Restore the Republic members]]"
@@ -19,8 +19,10 @@ tags:
 > |---|---|
 > | **Descriptive information** | |
 > | Gender | [[Gender - Legends\|Male]] |
+> | **Family information** | |
+> | Family | [[Airam Clans]] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Airam Clans]]<br>• Airam Council<br>• [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]] |
+> | Affiliation(s) | [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]] |
 
 > "*As clan leader for my people, I encourage the Airam Council's decision to ally with the Rebel Alliance. For too long we have lived under the burden of Imperial Law and Tariffs. Yes, it is true that the Imperial presence has always been low in this sector. But has no one else noticed the Armada of war-ships that are beginning to patrol our borders, or the garrison of troops now stationed at our spaceports? I tell you now that the Empire will stop at nothing to find the Rebels, and will crush anyone who gets in its way. How long will we sit idly by and let them take advantage of us? The time for action is now. With our combined strength, the Airam clans and the Rebellion can win back this sector, and establish the free trade routes that have been our livelihood. There is a time for peace, my friends, and there is a time for war. The time for war is now!*"
 >

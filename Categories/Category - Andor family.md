@@ -1,11 +1,17 @@
 ---
 title: "Category:Andor family"
+aliases:
+  - "Category:Andor family"
+source: "https://starwars.fandom.com/wiki/Category:Andor_family"
+revision: 15603992
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Andor family
+This category is for members of the [[Andor family]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

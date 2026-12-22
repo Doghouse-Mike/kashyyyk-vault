@@ -1,11 +1,19 @@
 ---
 title: "Category:Vibroswords"
+aliases:
+  - "Category:Vibroswords"
+source: "https://starwars.fandom.com/wiki/Category:Vibroswords"
+revision: 15629343
+archived: 2026-12-22
+categories:
+  - "[[Category - Swords]]"
+  - "[[Category - Vibroblades]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Vibroswords
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%98%E1%83%91%E1%83%A0%E1%83%9D%E1%83%AE%E1%83%9B%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

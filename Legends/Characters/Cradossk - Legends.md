@@ -3,8 +3,8 @@ title: "Cradossk/Legends"
 aliases:
   - "Cradossk/Legends"
 source: "https://starwars.fandom.com/wiki/Cradossk/Legends"
-revision: 15763055
-archived: 2026-12-02
+revision: 15890007
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty Hunters' Guild bounty hunters]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -102,6 +102,7 @@ Cradossk built up a fearsome reputation during his time as a hunter, and it was 
    "[[Underworld - A Galaxy of Scum and Villainy|Underworld: A Galaxy of Scum and Villainy]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
 - *[[Threats of the Galaxy]]*
 - *[[The Force Unleashed Campaign Guide]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[Star Wars A–Z|Star Wars A–Z: BoShek–Bowcaster]] (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

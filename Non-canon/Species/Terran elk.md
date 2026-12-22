@@ -1,8 +1,8 @@
 ---
 title: "Terran elk"
 source: "https://starwars.fandom.com/wiki/Terran_elk"
-revision: 15637270
-archived: 2026-12-03
+revision: 15894570
+archived: 2026-12-21
 categories:
   - "[[Category - Elks]]"
   - "[[Category - Non-canon Legends articles]]"
@@ -23,7 +23,7 @@ The **terran elk** was a type of [[Elk (creature)|elk]] which existed in [[The g
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

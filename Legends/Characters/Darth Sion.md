@@ -8,8 +8,8 @@ aliases:
   - "Lord of Pain"
   - "Sith Lord of Pain"
 source: "https://starwars.fandom.com/wiki/Darth_Sion"
-revision: 15763526
-archived: 2026-12-02
+revision: 15901550
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Lords of the Sith]]"
   - "[[Category - Darths]]"
@@ -40,7 +40,7 @@ tags:
 > | Eye color | • [[Color - Legends\|White]] (right [[Eye - Legends\|eye]])[^KotOR-II-4]<br>• Brown (left eye)[^KotOR-II-4] |
 > | Skin color | Gray[^KotOR-II-4] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Sith - Legends\|Sith]][^KotOR-II-4]<br>• [[Sith Empire (Exar Kun) - Legends\|Exar Kun's Sith Empire]][^KOTORCG-2]<br>• [[Darth Revan's Sith Empire]][^KOTORCG-2]<br>• [[Sith Triumvirate]][^KotOR-II-4] |
+> | Affiliation(s) | • [[Sith - Legends\|Sith]][^KotOR-II-4]<br>• [[Sith Empire (Exar Kun) - Legends\|Exar Kun's Sith Empire]][^KOTORCG-2]<br>• [[Darth Revan's Sith Empire]][^KotOR-II-4]<br>• [[Sith Triumvirate]][^KotOR-II-4] |
 > | Masters | [[Kreia\|Darth Traya]][^KotOR-II-4] |
 
 > "*Yes… of pain he has learned much. Of knowledge, of teaching, he knows nothing.*"
@@ -68,7 +68,7 @@ In the [[Great Sith War - Legends|Great Sith War]] of [[3996 BBY]], Sion served 
 
 In [[3964 BBY]], the [[Mandalorian Wars]] fell across [[The galaxy - Legends|the galaxy]] as the [[Mandalorian Neo-Crusaders - Legends|Mandalorian Neo-Crusaders]] invaded the [[Galactic Republic - Legends|Galactic Republic]].[^KOTORCG-2] [[Kreia]] would later claim that Sion was "spawned by the horrors" of this war.[^KotOR-II-4] In [[3963 BBY]], the [[Sith acolyte - Legends|Sith Acolyte]] [[Haazen]] prophesied that the [[Jedi Guardian - Legends|Jedi Guardian]] [[Lucien Draay]] would teach Haazen's new Sith, suggesting "Darth Sion" as a possible name he could take;[^KOTOR-34-5] Haazen was later defeated and Draay turned away from the path of the Lord of Pain.[^KOTOR-35-6]
 
-When the Mandalorian Wars ended and [[Revan - Legends|Darth Revan]], the new [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]], and his apprentice, [[Darth Malak]], formed a new [[Darth Revan's Sith Empire|Sith Empire]], Sion became a [[Sith Lord - Legends|Sith Lord]] of Revan's empire.[^KOTORCG-2] Yet this one was not to last either; Sion was shocked, as Revan, redeemed by the [[Jedi Council - Legends|Jedi Council]], succumbed to what Sion saw as weakness and betrayed the Sith. Malak was killed by his old master and, with his death, the Empire came apart. Sion was at the [[Sith Academy (Korriban)|Sith Academy]] on [[Korriban - Legends|Korriban]] in its final days, and he watched as the Sith turned on each other.[^KotOR-II-4] Sion survived this bout of backstabbing, though. With the disintegration of the Empire, a number of Sith Lords declared themselves to be [[Warlord - Legends|warlords]] of their own domains,[^KOTORCG-2] while other remnants fled for the [[Unknown Regions - Legends|Unknown Regions]].[^KotOR-II-4]
+When the Mandalorian Wars ended and [[Revan - Legends|Darth Revan]], the new [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]], and his apprentice, [[Darth Malak]], formed a new [[Darth Revan's Sith Empire|Sith Empire]], Sion joined Revan's empire. Yet this one was not to last either; Sion was shocked, as Revan, redeemed by the [[Jedi Council - Legends|Jedi Council]], succumbed to what Sion saw as weakness and betrayed the Sith. Malak was killed by his old master and, with his death, the Empire came apart. Sion was at the [[Sith Academy (Korriban)|Sith Academy]] on [[Korriban - Legends|Korriban]] in its final days, and he watched as the Sith turned on each other.[^KotOR-II-4] Sion survived this bout of backstabbing. With the disintegration of the Empire, a number of [[Sith Lord - Legends|Sith Lords]] declared themselves to be [[Warlord - Legends|warlords]] of their own domains,[^KOTORCG-2] while other remnants fled for the [[Unknown Regions - Legends|Unknown Regions]].[^KotOR-II-4]
 
 ### The Sith Triumvirate
 

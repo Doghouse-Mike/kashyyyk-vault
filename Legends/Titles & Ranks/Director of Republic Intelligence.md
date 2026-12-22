@@ -1,8 +1,8 @@
 ---
 title: "Director of Republic Intelligence"
 source: "https://starwars.fandom.com/wiki/Director_of_Republic_Intelligence"
-revision: 15831518
-archived: 2026-12-02
+revision: 15891083
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic titles]]"
   - "[[Category - Legends articles]]"
@@ -16,6 +16,7 @@ The **Director of Republic Intelligence** was the [[Director - Legends|director]
 ## Appearances
 
 - *[[Jedi Trial]]* (First appearance)
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]*
 
 ## Sources
 
@@ -35,4 +36,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Director_de_la_Inteligencia_de_la_Rep%C3%BAblica)
 
 - Related categories:
-- Galactic Republic intelligence personnel
+- [[Category - Galactic Republic intelligence personnel|Galactic Republic intelligence personnel]]

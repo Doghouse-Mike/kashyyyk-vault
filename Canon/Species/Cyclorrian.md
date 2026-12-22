@@ -1,8 +1,8 @@
 ---
 title: "Cyclorrian"
 source: "https://starwars.fandom.com/wiki/Cyclorrian"
-revision: 15706819
-archived: 2026-12-02
+revision: 15898131
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Insectoid sentient species]]"
@@ -68,6 +68,8 @@ Although the Nihil jammed communications to and from the shipyard with their [[S
 
 Master Engle deemed the Cyclorrians valiant in battle, and the shipbuilders informed the Jedi that the Nihil's [[Sarn Starbreaker's Cloudship|lead ship]] had been destroyed, thanks to the efforts of Zettifar.[^The-Rising-Storm-2]
 
+They were noted by [[WAC-47]] for their bug-like appearance in the survival compendium "[[Clankers from A to Z and where to find them]]."[^OSWM-124-5]
+
 One Cyclorrian swarm joined the [[Resistance]], including [[Vazzet Dipterz]] and [[Wizzich Mozzer]].[^TROS-VD-1]
 
 ## Appearances
@@ -93,6 +95,7 @@ One Cyclorrian swarm joined the [[Resistance]], including [[Vazzet Dipterz]] and
    "[[The Eyes Have It]]" — [[Star Wars Insider 202|*Star Wars Insider* 202]]
 - *[[Star Wars - The High Republic - Chronicles of the Jedi|Star Wars: The High Republic: Chronicles of the Jedi]]*
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 
 ## Notes and references
 
@@ -100,6 +103,7 @@ One Cyclorrian swarm joined the [[Resistance]], including [[Vazzet Dipterz]] and
 [^The-Rising-Storm-2]: *[[The High Republic - The Rising Storm|The High Republic: The Rising Storm]]*
 [^Map-3]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
 [^Timelines-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^OSWM-124-5]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 
 In other languages
 
@@ -111,4 +115,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Cyclorrianie)
 
 - Related categories:
-- Cyclorrians
+- [[Category - Cyclorrians|Cyclorrians]]

@@ -1,8 +1,8 @@
 ---
 title: "Feeorin"
 source: "https://starwars.fandom.com/wiki/Feeorin"
-revision: 15035995
-archived: 2026-12-02
+revision: 15900501
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Reptilian sentient species]]"
@@ -36,11 +36,11 @@ tags:
 > ―A patron of [[Gladiator Night]] asks about Warjak and [[Borbig Drob]]
 >
 
-**Feeorins** were a [[Sentience|sentient]] [[Species|species]] with thick tendrils hanging from the back of their heads. During the early [[Standard year|years]] of the [[Galactic Empire]]'s [[Imperial Era|reign]], a Feeorin named [[Warjak]] performed as a [[Gladiator|gladiator]], holding the title of champion of the [[Outer Rim Carve-up]].[^EG-1] [[Zira]] was a [[Gender|female]] [[Pirate|pirate]] who was also a member of this species.[^Off-the-Rails-3]
+**Feeorins** were a [[Sentience|sentient]] [[Species|species]] with thick tendrils hanging from the back of their heads. [[Burlug]] was a Feeorin second-in-command to [[Zilastra]], the leader of the [[Riftwalkers]].[^TLF-4] During the early years of the [[Galactic Empire]]'s [[Imperial Era|reign]], a Feeorin named [[Warjak]] performed as a [[Gladiator|gladiator]], holding the title of champion of the [[Outer Rim Carve-up]].[^EG-1] [[Zira]] was a [[Gender|female]] [[Pirate|pirate]] who was also a member of this species.[^Off-the-Rails-3]
 
 ## Behind the scenes
 
-The Feeorins made their first [[Canon|canonical]] appearance in *[[Ezra's Gamble]]*, a *[[Star Wars Rebels]]* junior novel by [[Ryder Windham]] that was released on [[August 5]], [[2014]].[^EG-1] They originated in [[Star Wars - Starfighter (video game)|*Star Wars: Starfighter*]], a [[Star Wars Legends|Legends]] flight simulation video game that was released on [[February 19]], [[2001]].[^Starfighter-4]
+The Feeorins made their first [[Canon|canonical]] appearance in *[[Ezra's Gamble]]*, a *[[Star Wars Rebels]]* junior novel by [[Ryder Windham]] that was released on [[August 5]], [[2014]].[^EG-1] They originated in [[Star Wars - Starfighter (video game)|*Star Wars: Starfighter*]], a [[Star Wars Legends|Legends]] flight simulation video game that was released on [[February 19]], [[2001]].[^Starfighter-5]
 
 ## Appearances
 
@@ -64,7 +64,8 @@ The Feeorins made their first [[Canon|canonical]] appearance in *[[Ezra's Gamble
 [^EG-1]: *[[Ezra's Gamble]]*
 [^Darth-Maul-1-2]: [[Darth Maul (2017) 1|*Darth Maul* (2017) 1]]
 [^Off-the-Rails-3]: ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800) "[[Off the Rails (comic story)|Off the Rails]]" — [[Star Wars Rebels Magazine 31|*Star Wars Rebels Magazine* 31]]
-[^Starfighter-4]: [[Star Wars - Starfighter (video game)|*Star Wars: Starfighter*]]
+[^TLF-4]: *[[The Living Force]]*
+[^Starfighter-5]: [[Star Wars - Starfighter (video game)|*Star Wars: Starfighter*]]
 
 In other languages
 
@@ -72,4 +73,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Feeorin)
 
 - Related categories:
-- Feeorin
+- [[Category - Feeorin|Feeorin]]

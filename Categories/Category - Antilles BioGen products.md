@@ -1,11 +1,16 @@
 ---
 title: "Category:Antilles BioGen products"
+aliases:
+  - "Category:Antilles BioGen products"
+source: "https://starwars.fandom.com/wiki/Category:Antilles_BioGen_products"
+revision: 4836244
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Antilles BioGen products
+This category is for products from [[Antilles BioGen]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

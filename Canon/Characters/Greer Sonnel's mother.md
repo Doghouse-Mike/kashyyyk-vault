@@ -1,8 +1,8 @@
 ---
 title: "Greer Sonnel's mother"
 source: "https://starwars.fandom.com/wiki/Greer_Sonnel's_mother"
-revision: 14462699
-archived: 2026-12-02
+revision: 15895351
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Fleet personnel]]"
   - "[[Category - Canon articles]]"
@@ -25,7 +25,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Empire]][^Bloodline-2]<br>• [[Imperial Navy]][^Bloodline-2]<br>• [[Alliance to Restore the Republic]][^Scorched-1]<br>• [[Rebel Alliance Navy]][^Scorched-1] |
 
-A [[Gender|female]] individual was the **mother** of [[Greer Sonnel]]. She and her partner once served within the [[Imperial Military|military]] of the [[Galactic Empire]] as only two of many from the [[Planet|planet]] [[Pamarthe]] that chose to do so, but defected to instead fly for the [[Alliance to Restore the Republic|Rebel Alliance]] after learning of the [[Destruction of Alderaan|destruction]] of [[Alderaan]]. She told Sonnel tales of when she had flew for the rebels and also told her daughter to race in the [[Five Sabers]] and make her proud. When she was old enough, Sonnel used to borrow her mother's beat-up [[BTL-A4 Y-wing assault starfighter - bomber|Y-wing]] and joyride across the stormy seas of [[Pamarthe]].[^Scorched-1]
+A [[Gender|female]] individual was the **mother** of [[Greer Sonnel]]. They and their partner once served within the [[Imperial Military|military]] of the [[Galactic Empire]] as only two of many from the [[Planet|planet]] [[Pamarthe]] that chose to do so, but defected to instead fly for the [[Alliance to Restore the Republic|Rebel Alliance]] after learning of the [[Destruction of Alderaan|destruction]] of [[Alderaan]]. They told Sonnel tales of when they had flew for the rebels and also told her daughter to race in the [[Five Sabers]] and make them proud. When they were old enough, Sonnel used to borrow her mother's beat-up [[BTL-A4 Y-wing assault starfighter - bomber|Y-wing]] and joyride across the stormy seas of [[Pamarthe]].[^Scorched-1]
 
 ## Appearances
 

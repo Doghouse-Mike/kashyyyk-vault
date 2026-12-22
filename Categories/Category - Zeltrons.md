@@ -1,11 +1,24 @@
 ---
 title: "Category:Zeltrons"
+aliases:
+  - "Category:Zeltrons"
+source: "https://starwars.fandom.com/wiki/Category:Zeltrons"
+revision: 14945593
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Near-Humans]]"
+  - "[[Category - Zeltron culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Zeltron - Legends|Zeltrons]].
 
-# Zeltrons
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Zeltroni)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Zeltroner)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

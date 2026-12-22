@@ -1,11 +1,17 @@
 ---
 title: "Category:Qaestar Town locations"
+aliases:
+  - "Category:Qaestar Town locations"
+source: "https://starwars.fandom.com/wiki/Category:Qaestar_Town_locations"
+revision: 9267470
+archived: 2026-12-22
+categories:
+  - "[[Category - Talus locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Qaestar Town locations
+For locations in [[Qaestar Town]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

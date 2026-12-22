@@ -3,8 +3,8 @@ title: "Megacorporation/Legends"
 aliases:
   - "Megacorporation/Legends"
 source: "https://starwars.fandom.com/wiki/Megacorporation/Legends"
-revision: 15778926
-archived: 2026-12-02
+revision: 15886162
+archived: 2026-12-21
 categories:
   - "[[Category - Companies]]"
   - "[[Category - Legends articles]]"
@@ -60,6 +60,9 @@ A **megacorporation** was a type of corporation. During the [[Clone Wars - Legen
 - *[[The Far Orbit Project]]*
 - *[[Alien Encounters]]*
 - *[[The Essential Guide to Planets and Moons]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[The Story of General Grievous - Lord of War|The Story of General Grievous: Lord of War]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/member/insideronline/86/indexp2.html)) (content obsolete and backup link not available)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Planet Hoppers]]: [[Planet Hoppers - Skako|Skako]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100226154046/http://www.wizards.com/default.asp?x=starwars/article/PHSkako)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/PHSkako) is defunct)

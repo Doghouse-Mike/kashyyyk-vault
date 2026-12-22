@@ -3,8 +3,8 @@ title: "Gideon Hask"
 aliases:
   - "Gid Farren"
 source: "https://starwars.fandom.com/wiki/Gideon_Hask"
-revision: 15804503
-archived: 2026-12-02
+revision: 15899324
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -496,7 +496,7 @@ Gideon Hask was portrayed by [[Paul Blackthorne]] in *[[Star Wars Battlefront II
 ## Notes and references
 
 [^Inferno-Squad-1]: *[[Battlefront II - Inferno Squad|Battlefront II: Inferno Squad]]*
-[^Birth-date-2]: *[[Battlefront II - Inferno Squad|Battlefront II: Inferno Squad]]* establishes Gideon Hask is twenty-seven [[Standard year|years]] old. As this is mentioned three [[Standard day|days]] after the [[Battle of Yavin]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[0 ABY]], it places Hask's [[Reproduction|birth]] around [[27 BBY]].
+[^Birth-date-2]: *[[Battlefront II - Inferno Squad|Battlefront II: Inferno Squad]]* establishes Gideon Hask is twenty-seven [[Standard year|years]] old. As this is mentioned three [[Standard day|days]] after the [[Battle of Yavin]], which corresponds to [[0 ABY]] per *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]*, he must have been [[Reproduction|born]] around [[27 BBY]].
 [^Timelines-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Battlefront-II-4]: *[[Star Wars Battlefront II]]*
 [^Databank-5]: [Agent Gideon Hask](https://www.starwars.com/databank/agent-gideon-hask) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220528162816/https://www.starwars.com/databank/agent-gideon-hask))

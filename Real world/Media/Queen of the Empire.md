@@ -1,8 +1,8 @@
 ---
 title: "Queen of the Empire"
 source: "https://starwars.fandom.com/wiki/Queen_of_the_Empire"
-revision: 15823877
-archived: 2026-12-02
+revision: 15890186
+archived: 2026-12-21
 categories:
   - "[[Category - 1993 releases]]"
   - "[[Category - Adventures of a Jedi Prince books]]"
@@ -98,7 +98,7 @@ Organisms
 
 Droid models
 
-| - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[MD-5 medical droid]] - [[Human replica droid]] - [[R2-series astromech droid - Legends\|R2-series astromech droid]] - [[Spy droid - Legends\|Spy droid]] (arms only)   - [[Espionage droid]] (arms only)     - [[JMM assassin droid]] (arms only) - [[Fun World Document Droids]] |
+| - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[MD-5 medical droid]] - [[Human replica droid]] - [[R2-series astromech droid - Legends\|R2-series astromech droid]] - [[Spy droid - Legends\|Spy droid]] (arms only)   - [[Espionage droid - Legends\|Espionage droid]] (arms only)     - [[JMM assassin droid]] (arms only) - [[Fun World Document Droids]] |
 | --- |
 
 Events

@@ -1,11 +1,16 @@
 ---
 title: "Category:Apparel for weddings"
+aliases:
+  - "Category:Apparel for weddings"
+source: "https://starwars.fandom.com/wiki/Category:Apparel_for_weddings"
+revision: 15289292
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by purpose]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Apparel for weddings
+Apparel worn for [[Marriage]] ceremonies.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,20 @@
 ---
 title: "Category:Star Wars: Visions writers"
+aliases:
+  - "Category:Star Wars: Visions writers"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Visions_writers"
+revision: 12270906
+archived: 2026-12-22
+categories:
+  - "[[Category - TV screenwriters]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for people who wrote episodes of *[[Star Wars - Visions|Star Wars: Visions]]*.
 
-# Star Wars: Visions writers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars:_Visions_yazarlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

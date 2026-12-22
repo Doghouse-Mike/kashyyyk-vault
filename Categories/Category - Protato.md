@@ -1,11 +1,18 @@
 ---
 title: "Category:Protato"
+aliases:
+  - "Category:Protato"
+source: "https://starwars.fandom.com/wiki/Category:Protato"
+revision: 10309840
+archived: 2026-12-22
+categories:
+  - "[[Category - Fruits and vegetables]]"
+  - "[[Category - Synthetic food]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Protato
+This category is for [[Foodstuff - Legends|food]] made of [[Protato|protatoes]]. Not to be confused with [[Category - Potato|Category:Potato]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

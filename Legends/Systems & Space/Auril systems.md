@@ -1,33 +1,35 @@
 ---
 title: "Auril systems"
 source: "https://starwars.fandom.com/wiki/Auril_systems"
-revision: 15794734
-archived: 2026-12-02
+revision: 15889399
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector locations]]"
-  - "[[Category - Destroyed star systems]]"
   - "[[Category - Legends articles]]"
+  - "[[Category - Locations in grid square R-6]]"
   - "[[Category - Star system groups]]"
   - "[[Category - Star systems in the Outer Rim Territories]]"
   - "[[Category - Star systems in the Slice]]"
-region:
-  - "[[Outer Rim Territories - Legends]]"
-  - "[[The Slice - Legends]]"
-sector:
-  - "[[Auril sector - Legends]]"
+grid_square: "R-6"
 continuity: "Legends"
 kind: "Systems & Space"
 tags:
   - fandom/starwars
 ---
 > [!infobox|astro] Auril systems
+> ![AurilSystemNespisVIIIBase|250](https://static.wikia.nocookie.net/starwars/images/7/7f/AurilSystemNespisVIIIBase.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Astrographical information** | |
-> | Region | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^EAOC-1]<br>• [[The Slice - Legends\|The Slice]][^Region-2] |
-> | Sector | [[Auril sector - Legends\|Auril sector]] |
+> | Region(s) | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^EAOC-1]<br>• [[Auril sector - Legends\|Auril sector]][^EAOC-1]<br>• [[The Slice - Legends\|The Slice]][^Region-2] |
+> | Grid square | R-6[^EAOC-1] |
+> | Systems | • [[Adega system - Legends\|Adega system]][^SWE-3]<br>• [[Auril system - Legends\|Auril system]][^SWE-3]<br>• 4 [[Star system - Legends\|star systems]][^SWE-3]<br>• 3 other star systems (formerly)[^SWE-3] |
+> | Asteroids | [[Cron Drift - Legends\|Cron Drift]][^SWE-3] |
 
-The **Auril systems** were a group of six [[Star system - Legends|star systems]] located within the [[Auril sector - Legends|Auril sector]]. The group had included three other [[Star - Legends|star]] systems before the [[Great Sith War - Legends|Great Sith War]], however, these three were destroyed in a multiple [[Supernova - Legends|supernova]] during the war.
+The **Auril systems** were a group of six [[Star system - Legends|star systems]] located within the [[Auril sector - Legends|Auril sector]]. The group had included three other systems before the [[Great Sith War - Legends|Great Sith War]], however, these three systems were destroyed by the shock wave of the [[Cron Supernova - Legends|Cron Supernova]].[^SWE-3]
+
+The Auril systems contained the [[Adega system - Legends|Adega system]], home to the [[Planet - Legends|planet]] [[Ossus - Legends|Ossus]], and also encompassed the [[Cron Drift - Legends|Cron Drift]]. [[Nespis VIII]], a [[Space station - Legends|space station]] located in the [[Auril system]], was situated at the center of the Auril systems.[^SWE-3]
 
 ## Appearances
 
@@ -36,12 +38,18 @@ The **Auril systems** were a group of six [[Star system - Legends|star systems]]
 
 ### Non-canon appearances
 
-- [[Lightsider (story)|*Lightsider*]] (Unpublished) (canceled)
+- [[Lightsider (story)|*Lightsider*]] (Canceled)
 
 ## Sources
 
+- *[[A Guide to the Star Wars Universe]]* (First mentioned) (Indirect mention only)
+- *[[A Guide to the Star Wars Universe, Second Edition, Revised and Expanded]]* (Indirect mention only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Horse's Mouth|Straight from the Horse's Mouth: A Guide to the *Star Wars: Tales of the Jedi* Universe, Part 1]]" — [[Star Wars Insider 26|*Star Wars Insider* 26]] (Indirect mention only)
 - *[[Star Wars Encyclopedia]]*
 - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
+- *[[Geonosis and the Outer Rim Worlds]]* (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
 - *[[The Essential Atlas]]*
 
@@ -49,3 +57,4 @@ The **Auril systems** were a group of six [[Star system - Legends|star systems]]
 
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Region-2]: *[[The Essential Atlas]]* defines [[The Slice - Legends|the Slice]] as the section of the galaxy that falls between the [[Perlemian Trade Route - Legends|Perlemian Trade Route]] and [[Corellian Run - Legends|Corellian Run]] hyperlanes.
+[^SWE-3]: *[[Star Wars Encyclopedia]]*

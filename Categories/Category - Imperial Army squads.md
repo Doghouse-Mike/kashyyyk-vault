@@ -1,15 +1,25 @@
 ---
 title: "Category:Imperial Army squads"
+aliases:
+  - "Category:Imperial Army squads"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Army_squads"
+revision: 14096556
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Army units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For all [[Squad|squad]] formations of the [[Imperial Army]].
 
-# Imperial Army squads
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%90%E1%83%96%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0mparatorluk_Ordusu_mangalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (100)
+## Pages in this category (101)
 
 - [[Arati Squad]]
 - [[Baker Company (snowtrooper)]]
@@ -18,6 +28,7 @@ tags:
 - [[Bissillirus Blaster]]
 - [[Bloy's riot squad]]
 - [[Brantz Squad]]
+- [[Category - Imperial Army organizational squads|Category:Imperial Army organizational squads]]
 - [[Chelli Lona Aphra's squad]]
 - [[Clone Force 99]]
 - [[Crosshair and Cody's team]]

@@ -3,8 +3,8 @@ title: "Battle of Nal Hutta (Din Djarin)"
 aliases:
   - "Battle of Nal Hutta (11 ABY)"
 source: "https://starwars.fandom.com/wiki/Battle_of_Nal_Hutta_(Din_Djarin)"
-revision: 15809383
-archived: 2026-12-02
+revision: 15906562
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 14 ABY]]"
   - "[[Category - Battles of Nal Hutta]]"

@@ -1,11 +1,17 @@
 ---
 title: "Category:Choss locations"
+aliases:
+  - "Category:Choss locations"
+source: "https://starwars.fandom.com/wiki/Category:Choss_locations"
+revision: 15148149
+archived: 2026-12-21
+categories:
+  - "[[Category - Colonies locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Choss locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

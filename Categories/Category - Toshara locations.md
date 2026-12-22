@@ -1,15 +1,26 @@
 ---
 title: "Category:Toshara locations"
+aliases:
+  - "Category:Toshara locations"
+source: "https://starwars.fandom.com/wiki/Category:Toshara_locations"
+revision: 14931713
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Toshaal system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Moon|moon]] of [[Toshara]].
 
-# Toshara locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Toshara)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (101)
+## Pages in this category (103)
 
 - [[Abandoned skiff]]
 - [[Amberine Cave]]
@@ -20,6 +31,8 @@ tags:
 - [[Bosan Mound cantina]]
 - [[Boulder Forest]]
 - [[Carver's Maze]]
+- [[Category - Jaunta's Hope locations|Category:Jaunta's Hope locations]]
+- [[Category - Mirogana locations|Category:Mirogana locations]]
 - [[Central plain]]
 - [[Central Wideroad]]
 - [[Crimson Dawn Hideout (Boulder Forest)]]

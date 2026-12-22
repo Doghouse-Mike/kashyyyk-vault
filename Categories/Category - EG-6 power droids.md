@@ -1,11 +1,18 @@
 ---
 title: "Category:EG-6 power droids"
+aliases:
+  - "Category:EG-6 power droids"
+source: "https://starwars.fandom.com/wiki/Category:EG-6_power_droids"
+revision: 14134527
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - EG-series power droids]]"
+  - "[[Category - Veril Line Systems products]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# EG-6 power droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

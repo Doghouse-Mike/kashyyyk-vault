@@ -1,8 +1,8 @@
 ---
 title: "Dee Bradley Baker"
 source: "https://starwars.fandom.com/wiki/Dee_Bradley_Baker"
-revision: 15834252
-archived: 2026-12-02
+revision: 15902657
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Appo]]"
   - "[[Category - Actors who have portrayed Boba Fett]]"
@@ -85,7 +85,7 @@ tags:
 | [[2019]] | *[[Star Wars Jedi - Fallen Order\|Star Wars Jedi: Fallen Order]]* | Clone troopers[^SWJFO-14] |
 | [[2022]] | *[[LEGO Star Wars - The Skywalker Saga\|LEGO Star Wars: The Skywalker Saga]]* | [[Jango Fett]], Commander Cody, and Clone troopers[^LEGO-Star-Wars-The-Skywalker-Saga-15] |
 | [[2024]] | *[[Star Wars Outlaws]]* | [[Nix]], [[Jabba Desilijic Tiure]][^OutlawsSetting-16] |
-| [[2026]] | *[[Star Wars Zero Company]]* | [[Trick]][^SWZC-cast-reveal-17] |
+| [[2026]] | *[[Star Wars Zero Company]]* | [[Trick]], Clone troopers[^SWZC-cast-reveal-17] |
 
 ### Filmography
 

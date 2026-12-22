@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Cato Neimoidia"
+aliases:
+  - "Category:Battles of Cato Neimoidia"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Cato_Neimoidia"
+revision: 12344475
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Quellor sector]]"
+  - "[[Category - Neimoidian culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Cato Neimoidia
+Battles, missions, conflicts, etc. on or around [[Cato Neimoidia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

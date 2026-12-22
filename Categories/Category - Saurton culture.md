@@ -1,11 +1,16 @@
 ---
 title: "Category:Saurton culture"
+aliases:
+  - "Category:Saurton culture"
+source: "https://starwars.fandom.com/wiki/Category:Saurton_culture"
+revision: 5570888
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Saurton culture
+For all articles relating to the culture of the [[Saurton]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

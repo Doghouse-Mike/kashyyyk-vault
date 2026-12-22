@@ -1,11 +1,18 @@
 ---
 title: "Category:News articles and reports"
+aliases:
+  - "Category:News articles and reports"
+source: "https://starwars.fandom.com/wiki/Category:News_articles_and_reports"
+revision: 5332179
+archived: 2026-12-22
+categories:
+  - "[[Category - Documents]]"
+  - "[[Category - News media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# News articles and reports
+This category is for [[In-universe|in-universe]] news reports and articles.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

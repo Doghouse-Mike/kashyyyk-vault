@@ -3,8 +3,8 @@ title: "Osseriton"
 aliases:
   - "Oserriton"
 source: "https://starwars.fandom.com/wiki/Osseriton"
-revision: 15817330
-archived: 2026-12-02
+revision: 15885658
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square G-9]]"
@@ -52,6 +52,7 @@ In the current *[[Star Wars]]* [[Canon|canon]], Osseriton was first mentioned in
 - "[[Starships of the First Order and the Resistance]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- [Star Wars Celebration LIVE! 2025 - DAY 2](https://www.youtube.com/watch?v=q0trVP56Cy0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250418195329/https://www.youtube.com/watch?v=q0trVP56Cy0)) (Appears as point(s) on [[The galaxy|galactic]] map(s))
 - [[Star Wars Encyclopedia of Starfighters and Other Vehicles (second edition)|*Star Wars Encyclopedia of Starfighters and Other Vehicles*, second edition]]
 - [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]] ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map)) (Appears as point(s) on [[The galaxy|galactic]] map(s))
 

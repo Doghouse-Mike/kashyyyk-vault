@@ -1,11 +1,20 @@
 ---
 title: "Category:Years in the Post-Imperial Period"
+aliases:
+  - "Category:Years in the Post-Imperial Period"
+source: "https://starwars.fandom.com/wiki/Category:Years_in_the_Post-Imperial_Period"
+revision: 15463338
+archived: 2026-12-22
+categories:
+  - "[[Category - Years by chronological era - Legends]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for years in the [[Post-Imperial era - Legends|post-Imperial era]] ([[4 ABY - Legends|4 ABY]]—).
 
-# Years in the Post-Imperial Period
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0mparatorluk_sonras%C4%B1_d%C3%B6nem_y%C4%B1llar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

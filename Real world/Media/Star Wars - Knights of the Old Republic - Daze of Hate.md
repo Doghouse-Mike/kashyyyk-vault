@@ -5,8 +5,8 @@ aliases:
   - "Daze of Hate"
   - "Knights of the Old Republic: Daze of Hate"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic:_Daze_of_Hate"
-revision: 14744353
-archived: 2026-12-03
+revision: 15893543
+archived: 2026-12-21
 categories:
   - "[[Category - Legends media]]"
   - "[[Category - Star Wars - Knights of the Old Republic story arcs]]"
@@ -74,8 +74,8 @@ In the observation dome, Mandalore further extends his offer to Adasca by granti
 ## Notes and references
 
 [^KOTOR-19-1]: [[Knights of the Old Republic 19|*Knights of the Old Republic* 19]]
-[^Start-Date-2]: [*Star Wars: Knights of the Old Republic #19*](https://www.farawaypress.com/comics/swknights/swkotor19.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20180330094645/https://www.farawaypress.com/comics/swknights/swkotor19.html))
-[^End-Date-3]: [*Star Wars: Knights of the Old Republic #21*](https://www.farawaypress.com/comics/swknights/swkotor21.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200805132634/https://www.farawaypress.com/comics/swknights/swkotor21.html))
+[^Start-Date-2]: [*Star Wars: Knights of the Old Republic #19*](https://www.farawaypress.com/comics/swknights/swkotor19.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20180330094645/https://www.farawaypress.com/comics/swknights/swkotor19.html))
+[^End-Date-3]: [*Star Wars: Knights of the Old Republic #21*](https://www.farawaypress.com/comics/swknights/swkotor21.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141744/https://www.farawaypress.com/comics/swknights/swkotor21.html))
 [^Arc-4]: ***Star Wars: Knights of the Old Republic: Daze of Hate***
 [^k20-5]: [[Knights of the Old Republic 20|*Knights of the Old Republic* 20]]
 [^k21-6]: [[Knights of the Old Republic 21|*Knights of the Old Republic* 21]]

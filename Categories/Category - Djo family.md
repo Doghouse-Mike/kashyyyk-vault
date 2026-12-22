@@ -1,11 +1,18 @@
 ---
 title: "Category:Djo family"
+aliases:
+  - "Category:Djo family"
+source: "https://starwars.fandom.com/wiki/Category:Djo_family"
+revision: 13539638
+archived: 2026-12-21
+categories:
+  - "[[Category - Force-sensitive bloodlines]]"
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Djo family
+This category is for members of the [[Djo family]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

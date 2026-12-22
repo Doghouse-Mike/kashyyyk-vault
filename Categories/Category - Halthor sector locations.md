@@ -1,19 +1,27 @@
 ---
 title: "Category:Halthor sector locations"
+aliases:
+  - "Category:Halthor sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Halthor_sector_locations"
+revision: 14866036
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Halthor sector locations
+Locations in the [[Halthor sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (43)
+## Pages in this category (44)
 
 - [[Bazaar (planet)]]
 - [[Bazaar system]]
 - [[Bazaar system - Legends|Bazaar system/Legends]]
+- [[Category - Essien locations|Category:Essien locations]]
 - [[Doan]]
 - [[Doan system]]
 - [[Doan system - Legends|Doan system/Legends]]

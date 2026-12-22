@@ -1,11 +1,18 @@
 ---
 title: "Category:Lake asteroids"
+aliases:
+  - "Category:Lake asteroids"
+source: "https://starwars.fandom.com/wiki/Category:Lake_asteroids"
+revision: 14882084
+archived: 2026-12-22
+categories:
+  - "[[Category - Aakaash system locations]]"
+  - "[[Category - Asteroids in the Outer Rim Territories]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lake asteroids
+This category is for the numerous [[Asteroid|asteroids]] of the [[Lake (asteroid field)|Lake]] [[Asteroid field|asteroid field]] in the [[Aakaash system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

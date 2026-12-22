@@ -1,8 +1,8 @@
 ---
 title: "Age of Rebellion - Grand Moff Tarkin 1"
 source: "https://starwars.fandom.com/wiki/Age_of_Rebellion_-_Grand_Moff_Tarkin_1"
-revision: 15561979
-archived: 2026-12-02
+revision: 15888053
+archived: 2026-12-21
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Canon media]]"
@@ -119,7 +119,7 @@ Cover B, textless
 
 Cover C
 
-![The movie variant cover, as shown in the Star Wars: Age of Rebellion hardcover|185](https://static.wikia.nocookie.net/starwars/images/f/fa/MovieImageVariant-Tarkin1.png/revision/latest/scale-to-width-down/800)
+![The movie variant cover, as shown in the Star Wars: Age of Rebellion hardcover|185](https://static.wikia.nocookie.net/starwars/images/f/fd/AoR-GrandMoffTarkin1-Film-AoRHardcover.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > The movie variant cover, as shown in the Star Wars: Age of Rebellion hardcover

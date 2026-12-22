@@ -1,11 +1,18 @@
 ---
 title: "Category:Asteroids in the Slice"
+aliases:
+  - "Category:Asteroids in the Slice"
+source: "https://starwars.fandom.com/wiki/Category:Asteroids_in_the_Slice"
+revision: 14925514
+archived: 2026-12-21
+categories:
+  - "[[Category - Asteroids by region]]"
+  - "[[Category - Astronomical objects in the Slice]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Asteroids in the Slice
+This category is for [[Asteroid|asteroids]] located in [[The Slice|the Slice]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

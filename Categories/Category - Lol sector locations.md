@@ -1,16 +1,24 @@
 ---
 title: "Category:Lol sector locations"
+aliases:
+  - "Category:Lol sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Lol_sector_locations"
+revision: 14866066
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lol sector locations
+Locations in the [[Lol sector - Legends|Lol sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (23)
+## Pages in this category (24)
 
+- [[Category - Drexel system locations|Category:Drexel system locations]]
 - [[Dom-Bradden]]
 - [[Dom-Bradden system]]
 - [[Dom-Bradden system - Legends|Dom-Bradden system/Legends]]

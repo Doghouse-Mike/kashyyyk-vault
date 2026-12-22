@@ -1,11 +1,33 @@
 ---
 title: "Category:Males"
+aliases:
+  - "Category:Males"
+source: "https://starwars.fandom.com/wiki/Category:Males"
+revision: 13565407
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by gender]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Gender|male]] individuals.
 
-# Males
+- [[Category - Individuals by pronouns|Category:Individuals by pronouns]]
+  - [[Category - Individuals with he - him pronouns|Category:Individuals with he/him pronouns]]
+  - [[Category - Individuals with it - its pronouns|Category:Individuals with it/its pronouns]]
+  - [[Category - Individuals with she - her pronouns|Category:Individuals with she/her pronouns]]
+  - [[Category - Individuals with they - them pronouns|Category:Individuals with they/them pronouns]]
+  - [[Category - Individuals with unspecified pronouns|Category:Individuals with unspecified pronouns]]
+  - [[Category - Individuals with zhe - zher pronouns|Category:Individuals with zhe/zher pronouns]]
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Individuos_masculinos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Personnages_masculins)
+- [한국어](https://starwars.fandom.com/ko/wiki/%EB%B6%84%EB%A5%98:%EB%82%A8%EC%84%B1)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%9B%E1%83%A0%E1%83%9D%E1%83%91%E1%83%98%E1%83%97%E1%83%98_%E1%83%A1%E1%83%A5%E1%83%94%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Erkekler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -537,7 +559,6 @@ tags:
 - [[Ander Onos]]
 - [[Ander Rendrake - Legends|Ander Rendrake/Legends]]
 - [[Anderam]]
-- [[Anders (captain)]]
 - [[Anders (corporal)]]
 - [[Andershan]]
 - [[Anderton Kloff]]
@@ -914,6 +935,7 @@ tags:
 - [[Artonian Dobonold]]
 - [[Artoz]]
 - [[Artruk]]
+- [[Artuo Pratuhr]]
 - [[Artur Essada]]
 - [[Artur Manliss]]
 - [[Artus Imperial warden]]

@@ -1,11 +1,20 @@
 ---
 title: "Category:Plants of Naboo"
+aliases:
+  - "Category:Plants of Naboo"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Naboo"
+revision: 14945326
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Naboo]]"
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Mid Rim]]"
+  - "[[Category - Plants of the Trailing Sectors]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Naboo
+This category is for [[Plant|plants]] of [[Naboo]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

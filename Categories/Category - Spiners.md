@@ -1,11 +1,17 @@
 ---
 title: "Category:Spiners"
+aliases:
+  - "Category:Spiners"
+source: "https://starwars.fandom.com/wiki/Category:Spiners"
+revision: 369162
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Spiners
+This category is for [[Spiner|Spiners]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

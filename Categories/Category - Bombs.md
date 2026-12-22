@@ -1,15 +1,24 @@
 ---
 title: "Category:Bombs"
+aliases:
+  - "Category:Bombs"
+source: "https://starwars.fandom.com/wiki/Category:Bombs"
+revision: 11977289
+archived: 2026-12-21
+categories:
+  - "[[Category - Demolitions by classification]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Bombs.
 
-# Bombs
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A7%E1%83%A3%E1%83%9B%E1%83%91%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (84)
+## Pages in this category (87)
 
 - [[Actinium bomb]]
 - [[Air-to-surface bomb]]
@@ -17,6 +26,9 @@ tags:
 - [[Blister bomb]]
 - [[Broadcap bomb]]
 - [[Bunker-buster]]
+- [[Category - Biological and chemical bombs|Category:Biological and chemical bombs]]
+- [[Category - Nuclear bombs|Category:Nuclear bombs]]
+- [[Category - Proton bombs|Category:Proton bombs]]
 - [[Chemical bomb]]
 - [[CL-3 antistarfighter cluster bomb]]
 - [[Cluster bomb]]

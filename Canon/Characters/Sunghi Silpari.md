@@ -1,8 +1,8 @@
 ---
 title: "Sunghi Silpari"
 source: "https://starwars.fandom.com/wiki/Sunghi_Silpari"
-revision: 15727320
-archived: 2026-12-03
+revision: 15900656
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -10,6 +10,7 @@ categories:
   - "[[Category - Jedi Knights of the Jedi Order]]"
   - "[[Category - Jedi Purge victims]]"
   - "[[Category - Kiffar]]"
+  - "[[Category - Officers of Spider's company]]"
 continuity: "Canon"
 kind: "Characters"
 tags:

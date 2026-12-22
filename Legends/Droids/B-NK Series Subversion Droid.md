@@ -1,8 +1,8 @@
 ---
 title: "B-NK Series Subversion Droid"
 source: "https://starwars.fandom.com/wiki/B-NK_Series_Subversion_Droid"
-revision: 14969661
-archived: 2026-12-02
+revision: 15890257
+archived: 2026-12-21
 categories:
   - "[[Category - Espionage and infiltration droid models]]"
   - "[[Category - Legends articles]]"
@@ -26,7 +26,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Place of manufacture | [[Nar Shaddaa - Legends\|Nar Shaddaa]][^TOR-1] |
-> | Class | [[Espionage droid]][^TOR-1] |
+> | Class | [[Espionage droid - Legends\|Espionage droid]][^TOR-1] |
 > | **Technical specifications** | |
 > | Sensor color | [[Color - Legends\|Orange]][^TOR-1] |
 > | Plating color | Silver[^TOR-1] |
@@ -34,7 +34,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[The Shroud's syndicate\|The Shroud's organization]][^TOR-1] |
 
-The **B-NK Series Subversion Droid** was an [[Espionage droid|espionage droid]] model produced by [[The Shroud (Human)|the Shroud]], a freelance [[Spy - Legends|spy]] during the [[Galactic War]]. Manufactured in the Shroud's factory on [[Nar Shaddaa - Legends|Nar Shaddaa]], the B-NK Series appeared to be an ordinary [[Protocol droid - Legends|protocol droid]], but possessed hidden [[Vibroblade - Legends|vibroblades]], [[Missile - Legends|missile]] launchers, and [[Blaster - Legends|blasters]]. [[B-NK1]], one of the Shroud's lieutenants, was a B-NK Series, and the Shroud planned to disseminate the B-NK droids throughout [[The galaxy - Legends|the galaxy]].[^TOR-1]
+The **B-NK Series Subversion Droid** was an [[Espionage droid - Legends|espionage droid]] model produced by [[The Shroud (Human)|the Shroud]], a freelance [[Spy - Legends|spy]] during the [[Galactic War]]. Manufactured in the Shroud's factory on [[Nar Shaddaa - Legends|Nar Shaddaa]], the B-NK Series appeared to be an ordinary [[Protocol droid - Legends|protocol droid]], but possessed hidden [[Vibroblade - Legends|vibroblades]], [[Missile - Legends|missile]] launchers, and [[Blaster - Legends|blasters]]. [[B-NK1]], one of the Shroud's lieutenants, was a B-NK Series, and the Shroud planned to disseminate the B-NK droids throughout [[The galaxy - Legends|the galaxy]].[^TOR-1]
 
 ## Behind the scenes
 

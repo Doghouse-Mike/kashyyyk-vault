@@ -3,8 +3,8 @@ title: "S-R6"
 aliases:
   - "Essar"
 source: "https://starwars.fandom.com/wiki/S-R6"
-revision: 15782169
-archived: 2026-12-03
+revision: 15890236
+archived: 2026-12-21
 categories:
   - "[[Category - Assassin droids]]"
   - "[[Category - Collectors]]"
@@ -49,7 +49,7 @@ S-R6 was hired to assassinate the Imperial governor of Trevura.
 
 At some point between [[0 BBY - Legends|0 BBY]] and [[5 ABY - Legends|5 ABY]],[^Date-2] an [[Trevura droid resistance|underground droid enclave]] on the [[Planet - Legends|planet]] [[Trevura]] hired S-R6, who arrived from off-world, to [[Assassin - Legends|kill]] the local [[Galactic Empire - Legends|Imperial]] [[Governor - Legends|governor]], [[Merno Blask]]. The assassin [[Droid - Legends|droid]] subsequently established a hideout in a [[Essar's garage|landspeeder garage]] in Trevura's [[Capital - Legends|capital]] [[City - Legends|city]], [[Voma]]. When Blask learned that a droid would attempt to [[Death - Legends|kill]] him, the governor was afraid that it would be a high-level assassin like [[IG-88B - Legends|IG-88]]. In response, Blask arranged for an Imperial research-and-development team to carry out a field test of the [[Inhibit setting|inhibit setting]], a recently developed [[Blaster - Legends|blaster]] mode of operation designed to disable droids, in Voma.[^Wizards-1]
 
-As part of the test, Imperial [[Stormtrooper - Legends|stormtroopers]] were equipped with [[DLT-19 heavy blaster rifle - Legends|blaster rifles]] outfitted with the inhibitor setting. On a [[Standard day - Legends|day]] before S-R6 planned to assassinate Blask, stormtroopers patrolled the city's streets, [[Ion blaster - Legends|ionizing]] any nearby droids under the pretense of the latter having gone rogue. Meanwhile, a [[Espionage droid|spy eye droid]] employed by S-R6 observed the Imperial activities.[^Wizards-1]
+As part of the test, Imperial [[Stormtrooper - Legends|stormtroopers]] were equipped with [[DLT-19 heavy blaster rifle - Legends|blaster rifles]] outfitted with the inhibitor setting. On a [[Standard day - Legends|day]] before S-R6 planned to assassinate Blask, stormtroopers patrolled the city's streets, [[Ion blaster - Legends|ionizing]] any nearby droids under the pretense of the latter having gone rogue. Meanwhile, a [[Espionage droid - Legends|spy eye droid]] employed by S-R6 observed the Imperial activities.[^Wizards-1]
 
 ### Meeting Rebel agents
 

@@ -1,15 +1,27 @@
 ---
 title: "Category:Spies"
+aliases:
+  - "Category:Spies"
+source: "https://starwars.fandom.com/wiki/Category:Spies"
+revision: 15056111
+archived: 2026-12-22
+categories:
+  - "[[Category - Intelligence members by function]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Spy|spies]].
 
-# Spies
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Spione)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Espions)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%90%E1%83%A8%E1%83%A3%E1%83%A8%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Casuslar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (514)
+## Pages in this category (516)
 
 - [[4-A7]]
 - [[4A-7 - Legends|4A-7/Legends]]
@@ -77,6 +89,8 @@ tags:
 - [[Cair San Tekka]]
 - [[Calder Behrens]]
 - [[Cassian Jeron Andor]]
+- [[Category - Children of the Emperor|Category:Children of the Emperor]]
+- [[Category - Spy droids|Category:Spy droids]]
 - [[Cato Parasitti]]
 - [[Cato Parasitti - Legends|Cato Parasitti/Legends]]
 - [[Celida Noerr]]

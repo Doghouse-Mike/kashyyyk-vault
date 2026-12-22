@@ -1,8 +1,8 @@
 ---
 title: "Mission to Tatooine (Imperial Era)"
 source: "https://starwars.fandom.com/wiki/Mission_to_Tatooine_(Imperial_Era)"
-revision: 15714133
-archived: 2026-12-02
+revision: 15888998
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 2 BBY]]"
   - "[[Category - Canon articles]]"

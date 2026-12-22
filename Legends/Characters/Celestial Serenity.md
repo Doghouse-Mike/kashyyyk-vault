@@ -1,8 +1,8 @@
 ---
 title: "Celestial Serenity"
 source: "https://starwars.fandom.com/wiki/Celestial_Serenity"
-revision: 13261216
-archived: 2026-12-02
+revision: 15891452
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Gamblers]]"
@@ -18,6 +18,11 @@ tags:
 ## Appearances
 
 - *[[The Crystal Star]]* (First appearance)
+
+## Sources
+
+- *[[Star Wars Encyclopedia]]*
+- *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 
 In other languages
 

@@ -1,11 +1,21 @@
 ---
 title: "Category:Phindians"
+aliases:
+  - "Category:Phindians"
+source: "https://starwars.fandom.com/wiki/Category:Phindians"
+revision: 15619922
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Phindians
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Phindian%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Phindaner)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%98%E1%83%9C%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

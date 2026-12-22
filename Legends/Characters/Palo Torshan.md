@@ -1,8 +1,8 @@
 ---
 title: "Palo Torshan"
 source: "https://starwars.fandom.com/wiki/Palo_Torshan"
-revision: 15786179
-archived: 2026-12-02
+revision: 15890194
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Military officers]]"
   - "[[Category - Humans]]"
@@ -47,7 +47,7 @@ In [[3 ABY - Legends|3 ABY]],[^Date-5] just before the [[Battle of Hoth - Legend
 
 ## Personality and traits
 
-Palo Torshan's instincts concerning R-3PO's value as a [[Espionage droid|spy droid]] proved correct after R-3PO snuffed out several Imperial infiltration attempts at Echo Base and, later, with Alliance High Command.[^Who-s-Who-3] Torshan also possessed a certain level of [[Force-attunement]]. A [[Human - Legends|Human]], he had light skin.[^Special-Edition-Limited-1]
+Palo Torshan's instincts concerning R-3PO's value as a [[Espionage droid - Legends|spy droid]] proved correct after R-3PO snuffed out several Imperial infiltration attempts at Echo Base and, later, with Alliance High Command.[^Who-s-Who-3] Torshan also possessed a certain level of [[Force-attunement]]. A [[Human - Legends|Human]], he had light skin.[^Special-Edition-Limited-1]
 
 ## Equipment
 

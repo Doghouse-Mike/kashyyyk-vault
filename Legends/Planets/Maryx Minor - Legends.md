@@ -3,8 +3,8 @@ title: "Maryx Minor/Legends"
 aliases:
   - "Maryx Minor/Legends"
 source: "https://starwars.fandom.com/wiki/Maryx_Minor/Legends"
-revision: 15143561
-archived: 2026-12-02
+revision: 15893915
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square O-19]]"
@@ -77,7 +77,9 @@ tags:
 - *[[Aurra Sing - Dawn of the Bounty Hunters|Aurra Sing: Dawn of the Bounty Hunters]]*
 - *[[The New Essential Guide to Characters]]*
 - [[The Official Star Wars Fact File 27|*The Official Star Wars Fact File* 27]] FET 9-14: Boba Fett
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*

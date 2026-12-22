@@ -1,11 +1,18 @@
 ---
 title: "Category:Mataou locations"
+aliases:
+  - "Category:Mataou locations"
+source: "https://starwars.fandom.com/wiki/Category:Mataou_locations"
+revision: 15135706
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Mataou system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mataou locations
+This category is for locations on the [[Planet|planet]] [[Mataou]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

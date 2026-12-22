@@ -1,15 +1,29 @@
 ---
 title: "Category:Starships of the New Republic"
+aliases:
+  - "Category:Starships of the New Republic"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_New_Republic"
+revision: 15106310
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starships that served under the [[New Republic - Legends|New Republic]].
 
-# Starships of the New Republic
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Naves_estelares_de_la_Nueva_Rep%C3%BAblica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeni_Cumhuriyet_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (396)
+## Pages in this category (399)
 
 - [[203]]
 - [[239]]
@@ -66,6 +80,8 @@ tags:
 - [[Calamari (starship)]]
 - [[Callahan's E-wing]]
 - [[Canny Bargain]]
+- [[Category - New Republic Fifth Fleet elements|Category:New Republic Fifth Fleet elements]]
+- [[Category - Starships of the Adelphi Rangers|Category:Starships of the Adelphi Rangers]]
 - [[Celestial Dancer]]
 - [[Champion (Bothan Assault Cruiser)]]
 - [[Chandrila (CR90 corvette)]]
@@ -192,6 +208,7 @@ tags:
 - [[Lightning (Prinawe racer)]]
 - [[Lightning Rod]]
 - [[Lindsey's CR90 corvette]]
+- [[Linna's A-wing]]
 - [[Lodestar]]
 - [[Lost Hope]]
 - [[Lucan's Nightmare]]

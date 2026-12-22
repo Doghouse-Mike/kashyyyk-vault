@@ -3,8 +3,8 @@ title: "LEGO Star Wars: Castaways"
 aliases:
   - "LEGO Star Wars: Castaways"
 source: "https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Castaways"
-revision: 15614148
-archived: 2026-12-02
+revision: 15891745
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - LEGO console and computer games]]"
@@ -24,8 +24,10 @@ tags:
 > | Publisher(s) | Gameloft[^Apple-2] |
 > | Release date | [[November 19]], [[2021]][^SW-com-3] |
 > | Platform(s) | • [iOS](https://en.wikipedia.org/wiki/iOS)[^Apple-2]<br>• [Mac OS](https://en.wikipedia.org/wiki/Mac_OS)[^Apple-2] |
+> | **Chronological information** | |
+> | Timeline | Long after [[34 ABY]][^Date-4] |
 
-***LEGO Star Wars: Castaways*** is a social, action-adventure mobile [[Star Wars video games|game]] by [[Gameloft]].[^Apple-2] It was announced on [[October 19]], [[2021]] on the Apple Arcade Twitter account.[^Twitter-4] The game was released on [[November 19]], [[2021]].[^SW-com-3]
+***LEGO Star Wars: Castaways*** is a social, action-adventure mobile [[Star Wars video games|game]] by [[Gameloft]].[^Apple-2] It was announced on [[October 19]], [[2021]] on the Apple Arcade Twitter account.[^Twitter-5] The game was released on [[November 19]], [[2021]].[^SW-com-3]
 
 ## Publisher's summary
 
@@ -72,7 +74,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid]]   - [[BB-series astromech droid]]   - [[R-series]] - [[Battle droid]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))   - [[B1-series battle droid]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))     - [[OOM-series battle droid]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))       - [[OOM command battle droid]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))       - [[OOM pilot battle droid]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))       - [[OOM-series security droid]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))   - [[Droideka]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content)) - [[Brain walker]] (Appears in hologram) - [[Power droid]] (Appears in hologram)   - [[GNK-series power droid]] (Appears in hologram) - [[Protocol droid]]   - [[RA-7 protocol droid]] - [[Maintenance droid\|Repair droid]]   - [[DUM-series pit droid]] - [[Security droid]] (Appears in hologram)   - [[TT-8L - Y7 gatekeeper droid\|TT-8L/Y7 gatekeeper droid]] (Appears in hologram) |
+| - [[Astromech droid]]   - [[BB-series astromech droid]]   - [[R-series]] - [[Battle droid]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))   - [[B1-series battle droid]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))     - [[OOM-series battle droid]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))       - [[OOM command battle droid]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))       - [[OOM pilot battle droid]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))       - [[OOM-series security droid]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))   - [[Droideka]] (Appears in hologram) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content)) - [[Bird droid (2)\|Bird droid]] (First mentioned) - [[Brain walker]] (Appears in hologram) - [[Power droid]] (Appears in hologram)   - [[GNK-series power droid]] (Appears in hologram) - [[Protocol droid]]   - [[RA-7 protocol droid]] - [[Maintenance droid\|Repair droid]]   - [[DUM-series pit droid]] - [[Security droid]] (Appears in hologram)   - [[TT-8L - Y7 gatekeeper droid\|TT-8L/Y7 gatekeeper droid]] (Appears in hologram) |
 | --- |
 
 Events
@@ -126,7 +128,8 @@ Miscellanea
 [^Announcement-1]: [Discover a New World in LEGO® Star Wars™: Castaways, Launching Exclusively on Apple Arcade on November 19](https://www.gameloft.com/newsroom/discover-a-new-world-in-lego-star-wars-castaways-4594) on [[Gameloft]]'s [official website](https://www.gameloft.com) ([[October 18]], [[2021]]) ([backup link](https://web.archive.org/web/20240204104600/https://www.gameloft.com/newsroom/discover-a-new-world-in-lego-star-wars-castaways-4594))
 [^Apple-2]: [LEGO® Star Wars™: Castaways](https://apps.apple.com/us/app/lego-star-wars-castaways/id1474344996) on the [App Store](https://en.wikipedia.org/wiki/App_Store_(Apple%29) [website](https://www.apple.com/app-store) ([backup link](https://web.archive.org/web/20230325045508/https://apps.apple.com/us/app/lego-star-wars-castaways/id1474344996))
 [^SW-com-3]: [*LEGO Star Wars: Castaways* Coming to Apple Arcade – Exclusive Reveal](https://www.starwars.com/news/lego-star-wars-castaways) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20211019170742/https://www.starwars.com/news/lego-star-wars-castaways))
-[^Twitter-4]: Apple Arcade ([@AppleArcade](https://twitter.com/AppleArcade)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/AppleArcade/status/1450483373097590788)) (**[backup link](https://web.archive.org/web/20211019163143/https://twitter.com/AppleArcade/status/1450483373097590788)**)
+[^Date-4]: *LEGO Star Wars: Castaways* establishes that [[Poe Dameron]]'s [[X-wing starfighter]] *[[Black One]]* would be ancient by the [[Time|time]] the events of the [[Star Wars video games|game]] take place. The [[Starfighter|starfighter]] was seen in use up until its destruction depicted in [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]. Since *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of the film to [[34 ABY]], then the events of *LEGO Star Wars: Castaways* must take place long after 34 [['ABY-BBY' dating system|ABY]].
+[^Twitter-5]: Apple Arcade ([@AppleArcade](https://twitter.com/AppleArcade)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/AppleArcade/status/1450483373097590788)) (**[backup link](https://web.archive.org/web/20211019163143/https://twitter.com/AppleArcade/status/1450483373097590788)**)
 
 ## External links
 

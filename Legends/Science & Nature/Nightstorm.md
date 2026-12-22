@@ -1,8 +1,8 @@
 ---
 title: "Nightstorm"
 source: "https://starwars.fandom.com/wiki/Nightstorm"
-revision: 15880526
-archived: 2026-12-02
+revision: 15892526
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Storms]]"

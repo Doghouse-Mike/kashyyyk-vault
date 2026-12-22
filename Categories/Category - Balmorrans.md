@@ -1,15 +1,21 @@
 ---
 title: "Category:Balmorrans"
+aliases:
+  - "Category:Balmorrans"
+source: "https://starwars.fandom.com/wiki/Category:Balmorrans"
+revision: 15668573
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Balmorrans
+This category is for [[Balmorran|natives and residents]] of [[Balmorra - Legends|Balmorra]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (40)
+## Pages in this category (42)
 
 - [[Adun]]
 - [[Aliniaca Verr]]
@@ -17,6 +23,8 @@ tags:
 - [[Ba'teil Skaveez]]
 - [[Benx]]
 - [[Bertrin]]
+- [[Category - Balmorran collaborators|Category:Balmorran collaborators]]
+- [[Category - Balmorran resistance members|Category:Balmorran resistance members]]
 - [[Dok'madd]]
 - [[Eamul]]
 - [[Elek]]

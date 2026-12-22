@@ -1,11 +1,16 @@
 ---
 title: "Category:Mitth family"
+aliases:
+  - "Category:Mitth family"
+source: "https://starwars.fandom.com/wiki/Category:Mitth_family"
+revision: 15048871
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by Chiss family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mitth family
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

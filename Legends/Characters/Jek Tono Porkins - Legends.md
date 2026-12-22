@@ -3,8 +3,8 @@ title: "Jek Tono Porkins/Legends"
 aliases:
   - "Jek Tono Porkins/Legends"
 source: "https://starwars.fandom.com/wiki/Jek_Tono_Porkins/Legends"
-revision: 15861777
-archived: 2026-12-02
+revision: 15886959
+archived: 2026-12-21
 categories:
   - "[[Category - Bestinians]]"
   - "[[Category - Humans]]"

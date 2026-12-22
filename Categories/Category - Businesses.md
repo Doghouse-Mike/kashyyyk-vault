@@ -1,15 +1,28 @@
 ---
 title: "Category:Businesses"
+aliases:
+  - "Category:Businesses"
+source: "https://starwars.fandom.com/wiki/Category:Businesses"
+revision: 12481515
+archived: 2026-12-21
+categories:
+  - "[[Category - Commerce and trade organizations]]"
+  - "[[Category - Commercial buildings]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is a category for businesses and shops/stores.
 
-# Businesses
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Gesch%C3%A4fte)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%98%E1%83%96%E1%83%9C%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0%C5%9Fletmeler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (357)
+## Pages in this category (369)
 
 - [[31 Hundred Flavors]]
 - [[8Key]]
@@ -45,6 +58,18 @@ tags:
 - [[Capital Reclamation and Sanitation Company]]
 - [[Carford & Sons]]
 - [[Carl's]]
+- [[Category - Antique stores|Category:Antique stores]]
+- [[Category - Batuu stores|Category:Batuu stores]]
+- [[Category - Clothing stores|Category:Clothing stores]]
+- [[Category - Companies|Category:Companies]]
+- [[Category - Criminal organizations|Category:Criminal organizations]]
+- [[Category - Dining establishments|Category:Dining establishments]]
+- [[Category - Droid-related businesses|Category:Droid-related businesses]]
+- [[Category - Pawn shops|Category:Pawn shops]]
+- [[Category - Pet stores|Category:Pet stores]]
+- [[Category - Repair and salvage yards|Category:Repair and salvage yards]]
+- [[Category - Sporting teams|Category:Sporting teams]]
+- [[Category - Weapon stores|Category:Weapon stores]]
 - [[Cato (Coruscant)]]
 - [[Cato (Coruscant) - Legends|Cato (Coruscant)/Legends]]
 - [[Cavalier Club]]
@@ -93,9 +118,9 @@ tags:
 - [[Esselian conglomerate]]
 - [[Eunice Ino's chop shop]]
 - [[Exchange Center (Arena)]]
+- [[Fae Farrik's]]
 - [[Farlander's Outfitting and Supply]]
 - [[Farming Supplies]]
-- [[Farrik's]]
 - [[Fathoms]]
 - [[Flaming Lizard]]
 - [[Fortuna Gifts]]

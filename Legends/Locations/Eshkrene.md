@@ -1,8 +1,8 @@
 ---
 title: "Eshkrene"
 source: "https://starwars.fandom.com/wiki/Eshkrene"
-revision: 15766258
-archived: 2026-12-02
+revision: 15893727
+archived: 2026-12-21
 categories:
   - "[[Category - Continents]]"
   - "[[Category - Kesh locations]]"
@@ -98,7 +98,7 @@ They also dedicated themselves to maintaining a watchful vigil over the Keshiri 
 [^Spiral-5-3]: [[Lost Tribe of the Sith — Spiral 5|*Lost Tribe of the Sith — Spiral* 5]]
 [^Pandemonium-4]: [[Lost Tribe of the Sith - Pandemonium|*Lost Tribe of the Sith: Pandemonium*]] — *[[Star Wars - Lost Tribe of the Sith - The Collected Stories|Star Wars: Lost Tribe of the Sith: The Collected Stories]]*
 [^Spiral-4-5]: [[Lost Tribe of the Sith — Spiral 4|*Lost Tribe of the Sith — Spiral* 4]]
-[^Faraway-6]: [Star Wars: Lost Tribe of the Sith — Spiral #2](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094538/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral2.html))
+[^Faraway-6]: [Star Wars: Lost Tribe of the Sith — Spiral #2](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094538/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral2.html))
 [^Spiral-3-7]: [[Lost Tribe of the Sith — Spiral 3|*Lost Tribe of the Sith — Spiral* 3]]
 
 In other languages

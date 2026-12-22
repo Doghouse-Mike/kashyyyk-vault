@@ -1,11 +1,16 @@
 ---
 title: "Category:Jewelers"
+aliases:
+  - "Category:Jewelers"
+source: "https://starwars.fandom.com/wiki/Category:Jewelers"
+revision: 13864114
+archived: 2026-12-22
+categories:
+  - "[[Category - Artisans]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jewelers
+This category is for [[Artisan|jewelers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

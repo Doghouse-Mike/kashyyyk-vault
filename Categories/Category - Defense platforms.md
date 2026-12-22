@@ -1,16 +1,23 @@
 ---
 title: "Category:Defense platforms"
+aliases:
+  - "Category:Defense platforms"
+source: "https://starwars.fandom.com/wiki/Category:Defense_platforms"
+revision: 5738159
+archived: 2026-12-21
+categories:
+  - "[[Category - Space emplacements]]"
+  - "[[Category - Space stations by function]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Defense platforms
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (9)
+## Pages in this category (10)
 
+- [[Category - FireStar-class Orbital Defense Stations|Category:FireStar-class Orbital Defense Stations]]
 - [[Derilyn Space Defense Platform]]
 - [[Golan I (space station)]]
 - [[Green One]]

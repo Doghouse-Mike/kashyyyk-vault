@@ -1,11 +1,19 @@
 ---
 title: "Category:Likasha sector locations"
+aliases:
+  - "Category:Likasha sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Likasha_sector_locations"
+revision: 15143405
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Likasha sector locations
+Locations in the [[Likasha sector - Legends|Likasha sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

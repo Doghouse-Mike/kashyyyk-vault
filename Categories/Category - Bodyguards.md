@@ -1,15 +1,27 @@
 ---
 title: "Category:Bodyguards"
+aliases:
+  - "Category:Bodyguards"
+source: "https://starwars.fandom.com/wiki/Category:Bodyguards"
+revision: 12634307
+archived: 2026-12-21
+categories:
+  - "[[Category - Guards]]"
+  - "[[Category - Underpopulated categories]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Bodyguard|bodyguards]].
 
-# Bodyguards
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%98%E1%83%A0%E1%83%90%E1%83%93%E1%83%98_%E1%83%9B%E1%83%AA%E1%83%95%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Fedailer)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A2%D1%96%D0%BB%D0%BE%D1%85%D0%BE%D1%80%D0%BE%D0%BD%D1%86%D1%96)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (184)
+## Pages in this category (193)
 
 - [[Adri Reenogga]]
 - [[Aldar Beedo - Legends|Aldar Beedo/Legends]]
@@ -28,6 +40,15 @@ tags:
 - [[Burborok]]
 - [[BX-00]]
 - [[Camille]]
+- [[Category - Coruscant Guard troopers|Category:Coruscant Guard troopers]]
+- [[Category - Elite Praetorian Guards|Category:Elite Praetorian Guards]]
+- [[Category - Hylobon Enforcers|Category:Hylobon Enforcers]]
+- [[Category - Leia Organa Solo's bodyguards|Category:Leia Organa Solo's bodyguards]]
+- [[Category - Naboo Royal Handmaidens|Category:Naboo Royal Handmaidens]]
+- [[Category - Royal Guard|Category:Royal Guard]]
+- [[Category - Senate Guard|Category:Senate Guard]]
+- [[Category - She'ar members|Category:She'ar members]]
+- [[Category - Supreme Coronet City Diplomat Protection personnel|Category:Supreme Coronet City Diplomat Protection personnel]]
 - [[Chackra]]
 - [[Chaf'orm'bintrano's honor guard]]
 - [[Chanward's personal bodyguard]]

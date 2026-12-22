@@ -1,15 +1,27 @@
 ---
 title: "Category:Conflicts during the Great Peace of the Republic"
+aliases:
+  - "Category:Conflicts during the Great Peace of the Republic"
+source: "https://starwars.fandom.com/wiki/Category:Conflicts_during_the_Great_Peace_of_the_Republic"
+revision: 15428501
+archived: 2026-12-21
+categories:
+  - "[[Category - Conflicts by period]]"
+  - "[[Category - Events during the Great Peace of the Republic]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for conflicts that took place during the [[Great Peace of the Republic]] ([[1000 BBY - Legends|1000 BBY]]–[[22 BBY - Legends|22 BBY]]).
 
-# Conflicts during the Great Peace of the Republic
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%93%E1%83%98%E1%83%93%E1%83%98_%E1%83%9B%E1%83%A8%E1%83%95%E1%83%98%E1%83%93%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A4%E1%83%9A%E1%83%98%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:B%C3%BCy%C3%BCk_Cumhuriyet_Bar%C4%B1%C5%9F%C4%B1_%C3%A7at%C4%B1%C5%9Fmalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (69)
+## Pages in this category (76)
 
 - [[Ab'Bshingh civil war]]
 - [[Alaris Prime colonial war]]
@@ -22,6 +34,13 @@ tags:
 - [[Battles of the Black Delve]]
 - [[Begali Uprising]]
 - [[Bitthævrian War]]
+- [[Category - Battles during the Great Peace of the Republic|Category:Battles during the Great Peace of the Republic]]
+- [[Category - Campaigns during the Great Peace of the Republic|Category:Campaigns during the Great Peace of the Republic]]
+- [[Category - Missions during the Great Peace of the Republic|Category:Missions during the Great Peace of the Republic]]
+- [[Category - Naboo Crisis|Category:Naboo Crisis]]
+- [[Category - Outbound Flight Project|Category:Outbound Flight Project]]
+- [[Category - Separatist Crisis|Category:Separatist Crisis]]
+- [[Category - Unification Campaigns|Category:Unification Campaigns]]
 - [[Civil war on Ostega]]
 - [[Crash of the Martyr]]
 - [[Crimson Days]]

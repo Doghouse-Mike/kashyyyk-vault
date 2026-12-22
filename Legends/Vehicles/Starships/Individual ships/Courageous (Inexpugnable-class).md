@@ -1,8 +1,8 @@
 ---
 title: "Courageous (Inexpugnable-class)"
 source: "https://starwars.fandom.com/wiki/Courageous_(Inexpugnable-class)"
-revision: 15805474
-archived: 2026-12-02
+revision: 15893534
+archived: 2026-12-21
 categories:
   - "[[Category - Flagships]]"
   - "[[Category - Inexpugnable-class ships]]"
@@ -225,7 +225,7 @@ The *Courageous* first appeared in [[Knights of the Old Republic 8|eighth issue]
 [^kotor-16]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 [^DH-17]: [Star Wars: Knights of the Old Republic #8](https://www.darkhorse.com/Comics/12-894/Star-Wars-Knights-of-the-Old-Republic-8) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629182833/https://www.darkhorse.com/Comics/12-894/Star-Wars-Knights-of-the-Old-Republic-8))
 [^legos-18]: [Engineering with LEGOs: Creating the Ships of *Knight Errant*](https://web.archive.org/web/20110913184901/https://www.starwars.com/vault/books/knight_errant_lego/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/knight_errant_lego/index.html) is defunct)
-[^jjmnotes-19]: [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
+[^jjmnotes-19]: [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
 
 In other languages
 

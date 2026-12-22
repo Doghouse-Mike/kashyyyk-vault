@@ -1,11 +1,19 @@
 ---
 title: "Category:Creatures of Roon"
+aliases:
+  - "Category:Creatures of Roon"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Roon"
+revision: 13663679
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Abrion sector]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Roon
+\
+Creatures native to [[Roon - Legends|Roon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

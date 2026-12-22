@@ -1,11 +1,17 @@
 ---
 title: "Category:Nyriaan residents"
+aliases:
+  - "Category:Nyriaan residents"
+source: "https://starwars.fandom.com/wiki/Category:Nyriaan_residents"
+revision: 6075827
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nyriaan residents
+This category is for residents of the [[Planet - Legends|planet]] [[Nyriaan - Legends|Nyriaan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,25 @@
 ---
 title: "Category:Post-Ruusan Jedi High Council members"
+aliases:
+  - "Category:Post-Ruusan Jedi High Council members"
+source: "https://starwars.fandom.com/wiki/Category:Post-Ruusan_Jedi_High_Council_members"
+revision: 12277118
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi High Council members]]"
+  - "[[Category - Post-Ruusan Jedi]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Jedi High Council - Legends|Jedi High Council]] after the post-Ruusan reformation.
 
-# Post-Ruusan Jedi High Council members
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Mitglieder_des_Hohen_Rates_der_Jedi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%A3%E1%83%A3%E1%83%A1%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%9B%E1%83%93%E1%83%92%E1%83%9D%E1%83%9B%E1%83%98_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A3%E1%83%96%E1%83%94%E1%83%9C%E1%83%90%E1%83%94%E1%83%A1%E1%83%98_%E1%83%A1%E1%83%90%E1%83%91%E1%83%AD%E1%83%9D%E1%83%A1_%E1%83%AC%E1%83%94%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Cz%C5%82onkowie_Najwy%C5%BCszej_Rady_Jedi)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ruusan_sonras%C4%B1_Jedi_Y%C3%BCksek_Konseyi_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

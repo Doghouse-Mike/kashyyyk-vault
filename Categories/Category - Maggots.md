@@ -1,11 +1,18 @@
 ---
 title: "Category:Maggots"
+aliases:
+  - "Category:Maggots"
+source: "https://starwars.fandom.com/wiki/Category:Maggots"
+revision: 9782013
+archived: 2026-12-22
+categories:
+  - "[[Category - Insects]]"
+  - "[[Category - Invertebrates]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Maggots
+This category is for [[Maggot|maggots]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

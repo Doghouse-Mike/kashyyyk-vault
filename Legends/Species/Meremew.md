@@ -1,8 +1,8 @@
 ---
 title: "Meremew"
 source: "https://starwars.fandom.com/wiki/Meremew"
-revision: 13942099
-archived: 2026-12-02
+revision: 15895685
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Endor]]"
   - "[[Category - Creatures of unspecified biology]]"
@@ -14,8 +14,12 @@ kind: "Species"
 tags:
   - fandom/starwars
 ---
-**Meremews** were small creatures that could be found on the forest [[Moon - Legends|moon]] of [[Endor - Legends|Endor]].
+**Meremew** was a small creature that lived on the [[Endor - Legends|forest moon]] of [[Endor (planet) - Legends|Endor]].[^CE-1]
 
 ## Sources
 
 - *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^CE-1]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 307 ("Meremew")

@@ -1,11 +1,17 @@
 ---
 title: "Category:Tosharan culture"
+aliases:
+  - "Category:Tosharan culture"
+source: "https://starwars.fandom.com/wiki/Category:Tosharan_culture"
+revision: 15230622
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by people]]"
+  - "[[Category - Culture of Toshara]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tosharan culture
+Culture of the [[Tosharan]] people.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

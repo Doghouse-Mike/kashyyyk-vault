@@ -1,11 +1,18 @@
 ---
 title: "Category:House Girard"
+aliases:
+  - "Category:House Girard"
+source: "https://starwars.fandom.com/wiki/Category:House_Girard"
+revision: 15404581
+archived: 2026-12-21
+categories:
+  - "[[Category - Great Houses of Alderaan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# House Girard
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Maison_Girard)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

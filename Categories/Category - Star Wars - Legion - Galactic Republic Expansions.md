@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars: Legion: Galactic Republic Expansions"
+aliases:
+  - "Category:Star Wars: Legion: Galactic Republic Expansions"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Legion:_Galactic_Republic_Expansions"
+revision: 14607809
+archived: 2026-12-22
+categories:
+  - "[[Category - Miniatures game expansion packs]]"
+  - "[[Category - Star Wars - Legion]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Legion: Galactic Republic Expansions
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Sigil (starfighter)"
 source: "https://starwars.fandom.com/wiki/Sigil_(starfighter)"
-revision: 14991385
-archived: 2026-12-03
+revision: 15888191
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starfighter classes]]"
@@ -56,6 +56,12 @@ A starfighter of this class appears as a non-player character wingmate in the [[
 
 - [[Star Wars - Starfighter (video game)|*Star Wars: Starfighter*]] (First appearance)
 - *[[Star Wars - Jedi Starfighter|Star Wars: Jedi Starfighter]]*
+
+## Sources
+
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 
 In other languages
 

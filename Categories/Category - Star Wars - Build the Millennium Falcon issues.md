@@ -1,11 +1,23 @@
 ---
 title: "Category:Star Wars: Build the Millennium Falcon issues"
+aliases:
+  - "Category:Star Wars: Build the Millennium Falcon issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Build_the_Millennium_Falcon_issues"
+revision: 14637894
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon reference magazine issues]]"
+  - "[[Category - De Agostini products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the issues of [[Star Wars - Build the Millennium Falcon|*Star Wars: Build the Millennium Falcon*]].
 
-# Star Wars: Build the Millennium Falcon issues
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Star_Wars_:_Faucon_Millenium)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars:_Build_the_Millennium_Falcon_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars:_Build_the_Millennium_Falcon)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

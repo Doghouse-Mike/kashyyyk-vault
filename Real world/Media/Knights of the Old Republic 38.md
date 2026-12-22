@@ -7,8 +7,8 @@ aliases:
   - "Star Wars Knights of the Old Republic 38: Faithful Execution"
   - "Star Wars: Knights of the Old Republic 38: Faithful Execution"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_38"
-revision: 14986969
-archived: 2026-12-02
+revision: 15893613
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -130,7 +130,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic #38 -- Faithful Execution](https://www.darkhorse.com/Comics/15-787/Star-Wars-Knights-of-the-Old-Republic-38----Faithful-Execution) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20160103083919/https://www.darkhorse.com/Comics/15-787/Star-Wars-Knights-of-the-Old-Republic-38----Faithful-Execution))
 - [Star Wars: Knights of the Old Republic (2006) #38](https://www.marvel.com/comics/issue/54357/star_wars_knights_of_the_old_republic_2006_38) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20230215081644/https://www.marvel.com/comics/issue/54357/star_wars_knights_of_the_old_republic_2006_38))
-- [*Star Wars: Knights of the Old Republic #38*](https://www.farawaypress.com/comics/swknights/swkotor38.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200826073108/https://www.farawaypress.com/comics/swknights/swkotor38.html))
+- [*Star Wars: Knights of the Old Republic #38*](https://www.farawaypress.com/comics/swknights/swkotor38.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200826073108/https://www.farawaypress.com/comics/swknights/swkotor38.html))
 
 In other languages
 

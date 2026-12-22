@@ -3,8 +3,8 @@ title: "Walt Simonson"
 aliases:
   - "Walter Simonson"
 source: "https://starwars.fandom.com/wiki/Walt_Simonson"
-revision: 15878186
-archived: 2026-12-03
+revision: 15891304
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Comic book cover artists]]"
@@ -19,11 +19,13 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[September 2]], [[1940s#1946\|1946]][^John-Jackson-Miller-1] |
 > | **Career** | |
 > | Occupation | • Writer<br>• Artist |
 > | Companies | [[Marvel Comics]] |
 
-**Walter "Walt" Simonson** is a comic book creator who was a regular penciller, writer, and cover artist for the [[Star Wars (1977)|*Marvel Star Wars*]] series of comics. Simonson's early professional work was for [DC Comics](https://en.wikipedia.org/wiki/DC_Comics), illustrating war stories in the early 1970s. Soon after, he and writer [[Archie Goodwin]] co-created the critically acclaimed [*Manhunter*](https://en.wikipedia.org/wiki/Manhunter_(comics%29) backup feature in [*Detective Comics*](https://en.wikipedia.org/wiki/Detective_Comics).
+**Walter "Walt" Simonson** (born [[September 2]], [[1940s#1946|1946]])[^John-Jackson-Miller-1] is a comic book creator who was a regular penciller, writer, and cover artist for the [[Star Wars (1977)|*Marvel Star Wars*]] series of comics. Simonson's early professional work was for [DC Comics](https://en.wikipedia.org/wiki/DC_Comics), illustrating war stories in the early 1970s. Soon after, he and writer [[Archie Goodwin]] co-created the critically acclaimed [*Manhunter*](https://en.wikipedia.org/wiki/Manhunter_(comics%29) backup feature in [*Detective Comics*](https://en.wikipedia.org/wiki/Detective_Comics).
 
 Before he became the regular penciller on [[Star Wars]], he worked on a single issue with Goodwin and they co-created the fan favorite character, [[Beilert Valance - Legends|Beilert Valance]] in [[Star Wars (1977) 16|*The Hunter*]]. In [[1981]] he took over the pencilling chores on a regular basis, and this time working with writer [[David Michelinie]] developed such characters as [[Lumiya|Shira Brie]] and [[Plif - Legends|Plif]] and concepts like the [[Talking bomb|talking bomb]].
 
@@ -75,6 +77,10 @@ The character [[Wald (pilot)|Wald]], created by Simonson for [[Star Wars (1977) 
 
    "[[Launchpad]]" — [[Star Wars Insider 226|*Star Wars Insider* 226]]
 - [The Circle is Now Complete: Classic Marvel Talents](https://web.archive.org/web/20050207070338/https://www.starwars.com/eu/lit/comics/f20020718/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/comics/f20020718/index.html) is defunct)
+
+## Notes and references
+
+[^John-Jackson-Miller-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
 
 ## External links
 

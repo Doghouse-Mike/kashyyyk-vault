@@ -1,8 +1,8 @@
 ---
 title: "Landing pad five"
 source: "https://starwars.fandom.com/wiki/Landing_pad_five"
-revision: 15727299
-archived: 2026-12-02
+revision: 15904883
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Docking bays]]"
@@ -29,7 +29,7 @@ tags:
 > ―Mace Windu, to Iskat Akaris
 >
 
-**Landing pad five** was a [[Imperial Palace|Jedi Temple]] [[Hangar|landing pad]] on the [[Planet|planet]] [[Coruscant]] that was used by various members of the [[Jedi Order]].[^Inquisitor-1] Between [[20 BBY]] and [[19 BBY]],[^Date-2] [[Jedi Master]] [[Mace Windu]] directed [[Jedi Knight]] [[Thirteenth Sister|Iskat Akaris]] to report to landing pad five, where she would join a team about to embark on a [[Mission to Olgothon 3|mission]]. Akaris found fellow Knight [[Tualon Yaluna]] and [[Clone Captain]] [[Spider (Clone Captain)|Spider]] at the landing pad, where a [[Company|company]] of [[Clone trooper|clone troopers]] was loading the [[Shuttle|shuttle]] *[[Chalice]]* with crates of supplies. After she exchanged brief greetings with her two fellow commanders; shortly thereafter, [[Spider's company|everyone]] boarded the shuttle and left Coruscant en route to the [[Moon|moon]] [[Olgothon 3]].[^Inquisitor-1]
+**Landing pad five** was a [[Imperial Palace|Jedi Temple]] [[Hangar|landing pad]] on the [[Planet|planet]] [[Coruscant]] that was used by various members of the [[Jedi Order]].[^Inquisitor-1] Between [[20 BBY]] and [[19 BBY]],[^Date-2] [[Jedi Master]] [[Mace Windu]] directed [[Jedi Knight]] [[Thirteenth Sister|Iskat Akaris]] to report to landing pad five, where she would join a team about to embark on a [[Mission to Olgothon 3|mission]]. Akaris found fellow Knight [[Tualon Yaluna]] and [[Clone Captain]] [[Spider (Clone Captain)|Spider]] at the landing pad, where a [[Company|company]] of [[Clone trooper|clone troopers]] was loading the [[Shuttle|shuttle]] *[[Chalice]]* with crates of supplies. She exchanged brief greetings with her two fellow commanders; shortly thereafter, [[Spider's company|everyone]] boarded the shuttle and left Coruscant en route to the [[Moon|moon]] [[Olgothon 3]].[^Inquisitor-1]
 
 ## Behind the scenes
 

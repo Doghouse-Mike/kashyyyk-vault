@@ -1,11 +1,19 @@
 ---
 title: "Category:Marauder-class missile cruisers"
+aliases:
+  - "Category:Marauder-class missile cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Marauder-class_missile_cruisers"
+revision: 15651570
+archived: 2026-12-22
+categories:
+  - "[[Category - Cruisers]]"
+  - "[[Category - Marauder-class Assault Corvettes]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Marauder-class missile cruisers
+This category is for [[Marauder-class Assault Corvette - Legends|*Marauder*-class]] [[Missile cruiser|missile cruisers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Gandorthral Atmospherics products"
+aliases:
+  - "Category:Gandorthral Atmospherics products"
+source: "https://starwars.fandom.com/wiki/Category:Gandorthral_Atmospherics_products"
+revision: 8354465
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gandorthral Atmospherics products
+This category is for products from [[Gandorthral Atmospherics - Legends|Gandorthral Atmospherics]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

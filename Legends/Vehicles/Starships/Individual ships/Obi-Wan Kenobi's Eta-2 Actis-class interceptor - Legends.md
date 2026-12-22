@@ -3,8 +3,8 @@ title: "Obi-Wan Kenobi's Eta-2 Actis-class interceptor/Legends"
 aliases:
   - "Obi-Wan Kenobi's Eta-2 Actis-class interceptor/Legends"
 source: "https://starwars.fandom.com/wiki/Obi-Wan_Kenobi's_Eta-2_Actis-class_interceptor/Legends"
-revision: 15783349
-archived: 2026-12-02
+revision: 15901279
+archived: 2026-12-21
 categories:
   - "[[Category - Eta-2 Actis-class interceptors]]"
   - "[[Category - Legends articles]]"
@@ -112,6 +112,9 @@ Although Anakin Skywalker was able to help guide Kenobi to a safe landing inside
 
 ## Sources
 
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 77|*Star Wars Insider* 77]]
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 - *[[Star Wars - Titanium Series|Star Wars: Titanium Series]]* (Pack: [Obi-Wan Kenobi's Jedi Starfighter](https://www.rebelscum.com/SWTS06obifighter.asp))  ([backup link](https://web.archive.org/web/20210306120204/https://www.rebelscum.com/SWTS06obifighter.asp))
 - [[Star Wars PocketModel TCG|*Star Wars* PocketModel TCG]] [[Star Wars PocketModel TCG - Base Set|Base Set]] Card: [Obi-Wan Kenobi's Jedi Interceptor](http://www.swpocketmodels.com/images/ship18a.jpg)  (content now obsolete; [backup link](https://web.archive.org/web/20210825171104/http://www.swpocketmodels.com/images/ship18a.jpg))

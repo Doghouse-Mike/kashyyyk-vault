@@ -1,11 +1,19 @@
 ---
 title: "Category:Star Wars Galaxies expansion packs"
+aliases:
+  - "Category:Star Wars Galaxies expansion packs"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Galaxies_expansion_packs"
+revision: 15390177
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends computer and video games]]"
+  - "[[Category - Star Wars Galaxies]]"
+  - "[[Category - Video game expansion packs and DLC]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Galaxies expansion packs
+This category is for [[Star Wars Galaxies|*Star Wars Galaxies*]] expansion packs.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

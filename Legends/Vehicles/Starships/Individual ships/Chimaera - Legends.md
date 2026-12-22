@@ -3,8 +3,8 @@ title: "Chimaera/Legends"
 aliases:
   - "Chimaera/Legends"
 source: "https://starwars.fandom.com/wiki/Chimaera/Legends"
-revision: 15882856
-archived: 2026-12-02
+revision: 15894500
+archived: 2026-12-21
 categories:
   - "[[Category - Captured starships]]"
   - "[[Category - Flagships]]"
@@ -97,7 +97,7 @@ tags:
 > ―Captain Pellaeon to Lieutenant [[Tschel]]
 >
 
-The ***Chimaera*** (pronounced /[kaɪˈmɪərə](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was an [[Imperial II-class Star Destroyer - Legends|*Imperial II*-class Star Destroyer]] of the [[Imperial Navy - Legends|Imperial Navy]] of the [[Galactic Empire - Legends|Empire]] that served for over forty years and fought during the [[Galactic Civil War - Legends|Galactic Civil War]], the [[Yuuzhan Vong War]] and the [[Second Galactic Civil War]]. Under command of the famous [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]], it led the [[Chiss - Legends|Chiss]] [[Admiral - Legends|admiral's]] [[Thrawn's fleet (Galactic Empire)|fleet]] during his brilliant [[Thrawn campaign|campaign]] against the [[New Republic - Legends|New Republic]]. In the following years, it became the [[Flagship - Legends|flagship]] of the [[Imperial Remnant - Legends|Imperial Remnant]] under [[Gilad Pellaeon - Legends|Gilad Pellaeon]]. The Remnant would lose the *Chimaera* following the Yuuzhan Vong War when it was severely damaged. The starship was eventually recovered by former Imperial Admiral [[Natasi Daala]], who made it the flagship of her private [[Fleet - Legends|fleet]], the [[Maw Irregular Fleet]].
+The ***Chimaera*** was an [[Imperial II-class Star Destroyer - Legends|*Imperial II*-class Star Destroyer]] of the [[Imperial Navy - Legends|Imperial Navy]] of the [[Galactic Empire - Legends|Empire]] that served for over forty years and fought during the [[Galactic Civil War - Legends|Galactic Civil War]], the [[Yuuzhan Vong War]] and the [[Second Galactic Civil War]]. Under command of the famous [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]], it led the [[Chiss - Legends|Chiss]] [[Admiral - Legends|admiral's]] [[Thrawn's fleet (Galactic Empire)|fleet]] during his brilliant [[Thrawn campaign|campaign]] against the [[New Republic - Legends|New Republic]]. In the following years, it became the [[Flagship - Legends|flagship]] of the [[Imperial Remnant - Legends|Imperial Remnant]] under [[Gilad Pellaeon - Legends|Gilad Pellaeon]]. The Remnant would lose the *Chimaera* following the Yuuzhan Vong War when it was severely damaged. The starship was eventually recovered by former Imperial Admiral [[Natasi Daala]], who made it the flagship of her private [[Fleet - Legends|fleet]], the [[Maw Irregular Fleet]].
 
 ## History
 
@@ -428,4 +428,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Quimera)
 
 - Related categories:
-- Chimaera locations
+- [[Category - Chimaera locations|Chimaera locations]]

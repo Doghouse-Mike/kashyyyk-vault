@@ -1,11 +1,16 @@
 ---
 title: "Category:Biographies"
+aliases:
+  - "Category:Biographies"
+source: "https://starwars.fandom.com/wiki/Category:Biographies"
+revision: 9546988
+archived: 2026-12-21
+categories:
+  - "[[Category - Journals and memoirs]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Biographies
+This category is for in-universe biographies.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

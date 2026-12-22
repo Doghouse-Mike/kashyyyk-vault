@@ -1,8 +1,8 @@
 ---
 title: "Hiro"
 source: "https://starwars.fandom.com/wiki/Hiro"
-revision: 15048697
-archived: 2026-12-02
+revision: 15888110
+archived: 2026-12-21
 categories:
   - "[[Category - Batuu residents]]"
   - "[[Category - Canon articles]]"
@@ -54,3 +54,4 @@ Hiro was first created for [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edg
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Hiro)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%92%E3%83%AD%EF%BC%88%E3%83%8F%E3%83%83%E3%83%88%EF%BC%89)

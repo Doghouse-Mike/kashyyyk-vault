@@ -1,8 +1,8 @@
 ---
 title: "Secure the Future Squad Pack"
 source: "https://starwars.fandom.com/wiki/Secure_the_Future_Squad_Pack"
-revision: 15799574
-archived: 2026-12-03
+revision: 15892029
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Star Wars - Shatterpoint Squad Packs]]"
@@ -11,7 +11,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|media] Secure the Future Squad Pack
-> ![SWP82|250](https://static.wikia.nocookie.net/starwars/images/c/c6/SWP82.png/revision/latest/scale-to-width-down/800)
+> ![SecureTheFuture-SquadPack|250](https://static.wikia.nocookie.net/starwars/images/4/46/SecureTheFuture-SquadPack.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

@@ -1,15 +1,28 @@
 ---
 title: "Category:Jungle planets"
+aliases:
+  - "Category:Jungle planets"
+source: "https://starwars.fandom.com/wiki/Category:Jungle_planets"
+revision: 14719608
+archived: 2026-12-22
+categories:
+  - "[[Category - Arboreal planets]]"
+  - "[[Category - Jungle astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] predominantly covered by [[Jungle|jungles]].
 
-# Jungle planets
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_selv%C3%A1ticos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%A3%E1%83%9C%E1%83%92%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ya%C4%9Fmur_orman%C4%B1_gezegenleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (193)
+## Pages in this category (195)
 
 - [[Aargau - Legends|Aargau/Legends]]
 - [[Aaris III]]
@@ -130,10 +143,12 @@ tags:
 - [[Ogden Minor]]
 - [[Onderon]]
 - [[Onderon - Legends|Onderon/Legends]]
+- [[Ooo-sek]]
 - [[Orellon II]]
 - [[Oulanne - Legends|Oulanne/Legends]]
 - [[Palme du Tigre]]
 - [[Panatha]]
+- [[Parcelus Minor - Legends|Parcelus Minor/Legends]]
 - [[Pendalanor]]
 - [[Plavin 6]]
 - [[Polyneus]]

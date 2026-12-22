@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Episode I: The Phantom Menace 1"
   - "Star Wars: Episode I - The Phantom Menace 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_—_The_Phantom_Menace_1"
-revision: 15116957
-archived: 2026-12-03
+revision: 15898583
+archived: 2026-12-21
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Legends media]]"
@@ -104,5 +104,5 @@ Textless photo cover
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Star_Wars_Episodio_I:_La_Amenaza_Fantasma_1)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I:_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90_1)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I_%E2%80%94_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90_1)
 - [polski](https://www.ossus.pl/biblioteka/Mroczne_widmo_1)

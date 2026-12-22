@@ -1,11 +1,20 @@
 ---
 title: "Category:Dwarf-star types"
+aliases:
+  - "Category:Dwarf-star types"
+source: "https://starwars.fandom.com/wiki/Category:Dwarf-star_types"
+revision: 14750591
+archived: 2026-12-21
+categories:
+  - "[[Category - Star types]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the different types of [[Dwarf star (2)|dwarf stars]].
 
-# Dwarf-star types
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:C%C3%BCce_y%C4%B1ld%C4%B1z_t%C3%BCrleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

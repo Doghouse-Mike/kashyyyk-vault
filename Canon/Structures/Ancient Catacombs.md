@@ -1,8 +1,8 @@
 ---
 title: "Ancient Catacombs"
 source: "https://starwars.fandom.com/wiki/Ancient_Catacombs"
-revision: 13811977
-archived: 2026-12-02
+revision: 15895196
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Zeffo locations]]"

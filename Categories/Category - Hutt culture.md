@@ -1,15 +1,27 @@
 ---
 title: "Category:Hutt culture"
+aliases:
+  - "Category:Hutt culture"
+source: "https://starwars.fandom.com/wiki/Category:Hutt_culture"
+revision: 13952681
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Culture of the [[Hutt - Legends|Hutts]].
 
-# Hutt culture
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Cultura_hutt)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Culture_Hutt)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%90%E1%83%A2%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hutt_k%C3%BClt%C3%BCr%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (62)
+## Pages in this category (70)
 
 - [[Alay Makcheesas]]
 - [[Alpha Point Zero]]
@@ -20,6 +32,14 @@ tags:
 - [[Brood pouch]]
 - [[Brood pouch - Legends|Brood pouch/Legends]]
 - [[Cannibalism]]
+- [[Category - Battles of the Xim Wars|Category:Battles of the Xim Wars]]
+- [[Category - Conflicts of Hutt Space|Category:Conflicts of Hutt Space]]
+- [[Category - Hutt Clan|Category:Hutt Clan]]
+- [[Category - Hutt food|Category:Hutt food]]
+- [[Category - Hutt locations|Category:Hutt locations]]
+- [[Category - Hutt organizations|Category:Hutt organizations]]
+- [[Category - Hutt titles|Category:Hutt titles]]
+- [[Category - Hutts|Category:Hutts]]
 - [[Chief steward]]
 - [[Clans of the Ancients]]
 - [[Classical architectural Hutt style]]

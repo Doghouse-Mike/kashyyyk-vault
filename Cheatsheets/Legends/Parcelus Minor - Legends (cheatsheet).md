@@ -10,7 +10,6 @@ system:
   - "[[Parcelus Minor system - Legends]]"
 grid_square: "O-12"
 terrain:
-  - "Small landmass"
   - "Swamp jungles"
 affiliation:
   - "[[Galactic Republic - Legends]]"
@@ -38,9 +37,13 @@ tags:
 
 > [!note] World
 > **Class:** Terrestrial  
-> **Terrain:** Small landmass, Swamp jungles  
+> **Atmosphere:** Type I (breathable)  
+> **Terrain:** Swamp jungles  
+> **Fauna:** [[Limb - Legends]]  
+> **Flora:** [[Tree - Legends]]  
 
 > [!info] People & power
+> **Population:** A native population  
 > **Affiliation:** [[Galactic Republic - Legends]], [[Confederacy of Independent Systems - Legends]]  
 
 ## Through the eras

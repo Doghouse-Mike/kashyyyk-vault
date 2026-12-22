@@ -1,15 +1,23 @@
 ---
 title: "Category:Goggles"
+aliases:
+  - "Category:Goggles"
+source: "https://starwars.fandom.com/wiki/Category:Goggles"
+revision: 15629389
+archived: 2026-12-21
+categories:
+  - "[[Category - Eyewear]]"
+  - "[[Category - Headgear]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Goggles
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%97%E1%83%95%E1%83%90%E1%83%9A%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (38)
+## Pages in this category (39)
 
 - [[AG - 1 Mk III targeting goggles|AG/1 Mk III targeting goggles]]
 - [[AG - L Mk. III targeting goggles|AG/L Mk. III targeting goggles]]
@@ -19,6 +27,7 @@ tags:
 - [[Arkanian-diamond goggles]]
 - [[Armascan Weapon Detection Goggles]]
 - [[Blast goggles]]
+- [[Category - Scanner goggles|Category:Scanner goggles]]
 - [[Computerized navigoggles]]
 - [[Dark goggles]]
 - [[Data goggles]]

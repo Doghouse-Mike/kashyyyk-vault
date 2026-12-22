@@ -1,8 +1,8 @@
 ---
 title: "C1-EZ8"
 source: "https://starwars.fandom.com/wiki/C1-EZ8"
-revision: 15783798
-archived: 2026-12-02
+revision: 15890234
+archived: 2026-12-21
 categories:
   - "[[Category - Assassin droids]]"
   - "[[Category - Cut content from Star Wars Adventure Journal 17]]"
@@ -34,7 +34,7 @@ tags:
 > ―C1-EZ8
 >
 
-**C1-EZ8**, also known as **Eazy**, was an [[Espionage droid|espionage droid]] and assassin of the [[Galactic Empire - Legends|Empire]].[^Shifting-Gears-1]
+**C1-EZ8**, also known as **Eazy**, was an [[Espionage droid - Legends|espionage droid]] and assassin of the [[Galactic Empire - Legends|Empire]].[^Shifting-Gears-1]
 
 ## Appearances
 

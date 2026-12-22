@@ -1,11 +1,16 @@
 ---
 title: "Category:Power companies"
+aliases:
+  - "Category:Power companies"
+source: "https://starwars.fandom.com/wiki/Category:Power_companies"
+revision: 2746239
+archived: 2026-12-22
+categories:
+  - "[[Category - Utilities companies]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Power companies
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

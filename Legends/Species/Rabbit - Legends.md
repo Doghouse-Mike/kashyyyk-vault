@@ -3,8 +3,8 @@ title: "Rabbit/Legends"
 aliases:
   - "Rabbit/Legends"
 source: "https://starwars.fandom.com/wiki/Rabbit/Legends"
-revision: 15788914
-archived: 2026-12-02
+revision: 15904988
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of unspecified diet]]"
   - "[[Category - Domesticated creatures]]"

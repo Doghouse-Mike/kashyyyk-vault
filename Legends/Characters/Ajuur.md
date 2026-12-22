@@ -3,8 +3,8 @@ title: "Ajuur"
 aliases:
   - "Ajuur the Hutt"
 source: "https://starwars.fandom.com/wiki/Ajuur"
-revision: 15755230
-archived: 2026-12-02
+revision: 15894133
+archived: 2026-12-21
 categories:
   - "[[Category - Exchange members]]"
   - "[[Category - Hutts]]"
@@ -43,6 +43,11 @@ tags:
 **Ajuur** was a [[Hutt - Legends|Hutt]] who found work as a bookmaker for the [[Exchange]], a criminal syndicate, in the [[Upper City Cantina]] of the [[Planet - Legends|planet]] [[Taris - Legends|Taris]]. He also owned a [[Taris dueling ring|combat arena]] where duels to the [[Death - Legends|death]] were broadcast as a spectator sport.
 
 ## Biography
+
+> «*My name is Ajuur. I organize all the duels here. We need a new face in the dueling game, human. Maybe you want to step into the duel ring? It can be a highly profitable venture.*»
+>
+> ―Ajuur recruiting Revan
+>
 
 In [[3956 BBY]], the [[Darth Revan's Sith Empire|Sith Empire]] conquered Taris from the [[Galactic Republic - Legends|Galactic Republic]] and outlawed death matches, forcing Ajuur to make battles non-lethal. Nevertheless, the sport remained popular, with gladiators such as [[Ice (duelist)|Ice]], [[Gerlon Two-Fingers]], [[Marl]], [[Twitch (Rodian)|Twitch]], and [[Deadeye Duncan]] rising to fame.[^kotor-1]
 

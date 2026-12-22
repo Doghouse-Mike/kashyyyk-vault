@@ -4,8 +4,8 @@ aliases:
   - "Aargau/Legends"
   - "Zug (planet)"
 source: "https://starwars.fandom.com/wiki/Aargau/Legends"
-revision: 15793012
-archived: 2026-12-02
+revision: 15894352
+archived: 2026-12-21
 categories:
   - "[[Category - Fortress worlds]]"
   - "[[Category - Galactic Republic planets]]"
@@ -129,7 +129,7 @@ tags:
 > ―Aargau security captain
 >
 
-**Aargau** (pronounced /[är-'gou](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/),[^MSW48-6] also known as **Zug**,[^TNEGtD-7][^Email-8] was a [[Planet - Legends|planet]] in the [[Zug system - Legends|Zug system]] of the [[Core Worlds - Legends|Core Worlds]] region, not far from [[Coruscant - Legends|Coruscant]] and the [[Corellian Run - Legends|Corellian Run]]. It was run by and served as the headquarters for the [[Bank of Aargau - Legends|Bank of Aargau]], which was part of the [[InterGalactic Banking Clan - Legends|InterGalactic Banking Clan]]. Numerous other banks and corporations were also based on Aargau, including the [[Z-Gomot Ternbuell Guppat Corporation - Legends|Z-Gomot Ternbuell Guppat Corporation]]. Aargau was an exceptionally wealthy world, due both to its status as a financial center, as well as the planet's vast reserves of rare and precious metals, which were the basis of the value of the [[Imperial credit|Imperial Credit]].
+**Aargau**,[^MSW48-6] also known as **Zug**,[^TNEGtD-7][^Email-8] was a [[Planet - Legends|planet]] in the [[Zug system - Legends|Zug system]] of the [[Core Worlds - Legends|Core Worlds]] region, not far from [[Coruscant - Legends|Coruscant]] and the [[Corellian Run - Legends|Corellian Run]]. It was run by and served as the headquarters for the [[Bank of Aargau - Legends|Bank of Aargau]], which was part of the [[InterGalactic Banking Clan - Legends|InterGalactic Banking Clan]]. Numerous other banks and corporations were also based on Aargau, including the [[Z-Gomot Ternbuell Guppat Corporation - Legends|Z-Gomot Ternbuell Guppat Corporation]]. Aargau was an exceptionally wealthy world, due both to its status as a financial center, as well as the planet's vast reserves of rare and precious metals, which were the basis of the value of the [[Imperial credit|Imperial Credit]].
 
 Aargau was a member of the [[Galactic Republic - Legends|Galactic Republic]] from its discovery until the end of that [[The galaxy - Legends|galactic]] power. After the fall of the [[Galactic Empire - Legends|Galactic Empire]], it was considered a [[New Republic - Legends|New Republic]] stronghold. The region of [[Realspace - Legends|space]] occupied by the planet would later fall under the hegemony of first the [[Galactic Federation of Free Alliances]], and then subsequently [[Darth Krayt's Galactic Empire]]. Despite this, Aargau took a neutral approach to [[Politics - Legends|politics]], which meant that warring factions were mutually welcome to conduct business on the planet. The planetary government imposed, among others, three primary laws on citizens and visitors, called the [[Three Statutes of Aargau]]. These laws focused on the export of Aargau's natural resources, the absolute ban on weapons for visitors—and, conversely, the requirement to bear arms for Aargauuns—as well as maintaining the integrity of the Bank of Aargau. Breaking any of these rules was punishable by immediate [[Death - Legends|execution]].
 
@@ -256,4 +256,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Aargau)
 
 - Related categories:
-- Aargau locations
+- [[Category - Aargau locations|Aargau locations]]

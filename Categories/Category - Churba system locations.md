@@ -1,11 +1,19 @@
 ---
 title: "Category:Churba system locations"
+aliases:
+  - "Category:Churba system locations"
+source: "https://starwars.fandom.com/wiki/Category:Churba_system_locations"
+revision: 15118295
+archived: 2026-12-21
+categories:
+  - "[[Category - Churba sector locations]]"
+  - "[[Category - Locations along the Corellian Run]]"
+  - "[[Category - Locations along the Duros Space Run]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Churba system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

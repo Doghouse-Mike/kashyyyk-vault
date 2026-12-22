@@ -1,15 +1,24 @@
 ---
 title: "Category:Bounty Hunters' Guild"
+aliases:
+  - "Category:Bounty Hunters' Guild"
+source: "https://starwars.fandom.com/wiki/Category:Bounty_Hunters'_Guild"
+revision: 13644252
+archived: 2026-12-21
+categories:
+  - "[[Category - Bounty hunter guilds]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Bounty Hunters' Guild
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%98%E1%83%9A%E1%83%93%E1%83%9D%E1%83%96%E1%83%94_%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%90%E1%83%93%E1%83%98%E1%83%A0%E1%83%94%E1%83%97%E1%83%90_%E1%83%92%E1%83%98%E1%83%9A%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%96d%C3%BCl_Avc%C4%B1lar%C4%B1_Loncas%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (27)
+## Pages in this category (31)
 
 - [[Armory Master]]
 - [[Associate Managing Director of Accounts]]
@@ -21,6 +30,9 @@ tags:
 - [[Bounty Hunters Guild Handbook]]
 - [[Bounty Hunters Guild Social Club]]
 - [[Bounty Hunters' Creed]]
+- [[Category - Bounty hunter houses|Category:Bounty hunter houses]]
+- [[Category - Bounty Hunters' Guild members|Category:Bounty Hunters' Guild members]]
+- [[Category - Crimson Nova members|Category:Crimson Nova members]]
 - [[Credit recovery division]]
 - [[Director of Recruiting]]
 - [[Guild Council]]
@@ -32,6 +44,7 @@ tags:
 - [[Imperial Peace-Keeping Certificate - Legends|Imperial Peace-Keeping Certificate/Legends]]
 - [[Nevarro Hunters]]
 - [[Reputation merit]]
+- [[Rovessh]]
 - [[Rozatta's on Primeday]]
 - [[Saki chapter of the Bounty Hunters' Guild]]
 - [[SEPI principle]]

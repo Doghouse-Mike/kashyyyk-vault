@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of Operation Starlight"
+aliases:
+  - "Category:Battles of Operation Starlight"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Operation_Starlight"
+revision: 11559086
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Operation Starlight
+This category is for battles of [[Operation Starlight]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

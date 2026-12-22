@@ -1,11 +1,21 @@
 ---
 title: "Category:Hyperlane nexuses"
+aliases:
+  - "Category:Hyperlane nexuses"
+source: "https://starwars.fandom.com/wiki/Category:Hyperlane_nexuses"
+revision: 15418587
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Star systems that are located at the intersection of multiple hyperspace routes.
 
-# Hyperlane nexuses
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%98%E1%83%9E%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A8%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%98%E1%83%92%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

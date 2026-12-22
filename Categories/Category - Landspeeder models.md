@@ -1,15 +1,22 @@
 ---
 title: "Category:Landspeeder models"
+aliases:
+  - "Category:Landspeeder models"
+source: "https://starwars.fandom.com/wiki/Category:Landspeeder_models"
+revision: 14424923
+archived: 2026-12-22
+categories:
+  - "[[Category - Repulsorcraft models]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Landspeeder models
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%AE%E1%83%9B%E1%83%94%E1%83%9A%E1%83%94%E1%83%97%E1%83%9D_%E1%83%A1%E1%83%9E%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (182)
+## Pages in this category (184)
 
 - [['Escort Speeder'|"Escort Speeder"]]
 - [[008 Heavy Landspeeder]]
@@ -40,6 +47,8 @@ tags:
 - [[C - L-22 Karozzin|C/L-22 Karozzin]]
 - [[C - L-82 landspeeder|C/L-82 landspeeder]]
 - [[Capital (landspeeder)]]
+- [[Category - Luxury landspeeder models|Category:Luxury landspeeder models]]
+- [[Category - Speeder truck models|Category:Speeder truck models]]
 - [[Champion (landspeeder)]]
 - [[CL69 Landspeeder]]
 - [[Colette]]
@@ -102,7 +111,7 @@ tags:
 - [[Limousine - Legends|Limousine/Legends]]
 - [[LLS-3 landspeeder]]
 - [[LUX-3 landspeeder]]
-- [[M-335]]
+- [[M-335 landspeeder]]
 - [[M-350 landspeeder]]
 - [[M-68 landspeeder]]
 - [[Maeltorp Cargorunner]]

@@ -1,11 +1,21 @@
 ---
 title: "Category:Arms dealers"
+aliases:
+  - "Category:Arms dealers"
+source: "https://starwars.fandom.com/wiki/Category:Arms_dealers"
+revision: 12777893
+archived: 2026-12-21
+categories:
+  - "[[Category - Businesspeople]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Arms dealer - Legends|Arms dealers]].
 
-# Arms dealers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%98%E1%83%97_%E1%83%9B%E1%83%9D%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%94%E1%83%9C%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Silah_t%C3%BCccarlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

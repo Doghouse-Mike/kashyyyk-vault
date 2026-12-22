@@ -1,15 +1,27 @@
 ---
 title: "Category:Commerce and labor guilds and unions"
+aliases:
+  - "Category:Commerce and labor guilds and unions"
+source: "https://starwars.fandom.com/wiki/Category:Commerce_and_labor_guilds_and_unions"
+revision: 12481789
+archived: 2026-12-21
+categories:
+  - "[[Category - Commerce and trade organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for workers' unions and commerce guilds throughout [[The galaxy|the galaxy]].
 
-# Commerce and labor guilds and unions
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Asociaciones_comerciales)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%9B%E1%83%94%E1%83%A0%E1%83%AA%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%93%E1%83%90_%E1%83%A1%E1%83%90%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%9D_%E1%83%92%E1%83%98%E1%83%9A%E1%83%93%E1%83%98%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%99%E1%83%90%E1%83%95%E1%83%A8%E1%83%98%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ticaret_ve_i%C5%9F_loncalar%C4%B1_ve_sendikalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (97)
+## Pages in this category (99)
 
 - [[Ardennian Guild of Technicians]]
 - [[Artisans' Guild]]
@@ -24,6 +36,8 @@ tags:
 - [[Byne Guild]]
 - [[Carbonite Miners' Union]]
 - [[Carver's Guild]]
+- [[Category - Bounty hunter guilds|Category:Bounty hunter guilds]]
+- [[Category - Musicians' guilds|Category:Musicians' guilds]]
 - [[Cloud City Miner's Guild]]
 - [[Corellian Discreet Shipping Industry Chamber of Commerce]]
 - [[Corellian Merchants' Guild]]
@@ -33,7 +47,7 @@ tags:
 - [[Corporate Alliance - Legends|Corporate Alliance/Legends]]
 - [[Coruscant Merchants' Guild]]
 - [[Cularin Spacer's Union]]
-- [[Elesa Mining Union]]
+- [[Elesa mining union]]
 - [[Exotic Entertainers' Union]]
 - [[Free Spacers Guild]]
 - [[Galactic Finders Guild]]

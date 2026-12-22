@@ -4,8 +4,8 @@ aliases:
   - "Broken Orbits: Tilnes Rising"
   - "Tilnes Rising"
 source: "https://starwars.fandom.com/wiki/Broken_Orbits:_Tilnes_Rising"
-revision: 15360567
-archived: 2026-12-02
+revision: 15906125
+archived: 2026-12-21
 categories:
   - "[[Category - 2001 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -58,7 +58,7 @@ Organisms
 
 Locations
 
-| - [[Almas Academy]] (Mentioned only) - [[Cularin - Legends\|Cularin]]   - [[Gadrin]]     - [[Tarasin Way]] - [[Jax Warehouse]] (Mentioned only) - [[Morasil]] - [[Termadus]] (Mentioned only) - [[Thaereian system\|Thaere]] (Mentioned only) - [[Tilnes]]   - [[Metatheran Cartel Tilnes base]]   - [[Thaereian military Tilnes base]] (Mentioned only)   - [[Underground]] |
+| - [[Almas Academy]] (Mentioned only) - [[Cularin - Legends\|Cularin]]   - [[Gadrin]]     - [[Tarasin Way]] - [[Jax Warehouse]] (Mentioned only) - [[Morasil]] - [[Termadus]] (Mentioned only) - [[Thaereian system\|Thaere]] (Mentioned only) - [[Tilnes]]   - [[Metatheran Cartel Tilnes base]]   - [[Thaereian military Tilnes base]] (Mentioned only)   - [[The Underground]] |
 | --- |
 
 Organizations and titles

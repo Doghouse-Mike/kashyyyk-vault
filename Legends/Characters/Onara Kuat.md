@@ -3,8 +3,8 @@ title: "Onara Kuat"
 aliases:
   - "Denise Ream's Opera House Patron"
 source: "https://starwars.fandom.com/wiki/Onara_Kuat"
-revision: 15872371
-archived: 2026-12-02
+revision: 15898978
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Females]]"
@@ -66,12 +66,12 @@ During her tenure, Onara was seen as a prime example of the cutthroat and labyri
 
 > "*First things first:* Why Kuat? *Well…why not. To elaborate further: The hat.*"
 >
-> ―[[Darth NTM|Aidan Hennessy]]
+> ―[[Darth NTM]]
 >
 
 The character of Onara Kuat first appeared as an unnamed extra in the "Galaxies Opera House" sequence of [[George Lucas]]' [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]].[^rots-4] She was played by visual effects executive producer [[Denise Ream]], and is seen in one of the boxes at the Opera House. Accompanying Ream, cameos were also made by visual effects supervisor [[John Knoll]] as [[Tannon Praji - Legends|Tannon Praji]], animation director [[Rob Coleman]] as [[Romeo Treblanc]], visual effects supervisor [[Roger Guyett]] as [[Ottegru Grey]], and visual effects producers [[Jill Brooks]] and [[Janet Lewin]].[^Hyp-10]
 
-In [[2006]], the character of Kuat was named and fleshed out by [[Darth NTM|Aidan Hennessy]], through the [[StarWars.com]] [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] feature, "[[What's The Story_|What's The Story?]]" Noting that the character wore elaborate headgear similar to characters from Kuat, such as Giddean Danu, Risi Lenoan, and Kuat of Kuat, he decided to connect Ream's character with the planet. Since he felt the time period had been underused in the [[Star Wars Legends|Expanded Universe]], Hennessy loosely tied Kuat's entry to the [[New Sith Wars]] that had originated in [[Terry Brooks]]' [[Star Wars - Episode I The Phantom Menace (novelization)|*Star Wars*: Episode I *The Phantom Menace* novelization]].[^blog-9]
+In [[2006]], the character of Kuat was named and fleshed out by "[[Darth NTM]]," through the [[StarWars.com]] [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] feature, "[[What's The Story_|What's The Story?]]" Noting that the character wore elaborate headgear similar to characters from Kuat, such as Giddean Danu, Risi Lenoan, and Kuat of Kuat, he decided to connect Ream's character with the planet. Since he felt the time period had been underused in the [[Star Wars Legends|Expanded Universe]], Hennessy loosely tied Kuat's entry to the [[New Sith Wars]] that had originated in [[Terry Brooks]]' [[Star Wars - Episode I The Phantom Menace (novelization)|*Star Wars*: Episode I *The Phantom Menace* novelization]].[^blog-9]
 
 In addition, he utilized the characters of Risi Lenoan from the [[HoloNet News (original website)|HoloNet News]] website, and Giddean Danu from *Revenge of the Sith*, meshing them with the story of Kuat. Some minor details that he had written about the characters were cut, concerning Danu's origins and fate, as well as Lenoan's embezzlement of funds. Kuat of Kuat originated in [[K. W. Jeter]]'s *[[Bounty Hunter Wars]]* trilogy, who had been used sparingly in the Expanded Universe outside his original appearances in those books. As a further tie, he wrote Ottegru Grey, who had also been fleshed out through "What's the Story?" into his entry.[^blog-9]
 
@@ -84,7 +84,7 @@ In addition, he utilized the characters of Risi Lenoan from the [[HoloNet News (
 - [What's the Story, Round 6](https://web.archive.org/web/20080608205912/https://www.starwars.com/databank/updates/news20060831.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20060831.html) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Onara Kuat - Behind the Scenes](https://web.archive.org/web/20061115052810/https://blogs.starwars.com/QuentinGeorge/1) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/QuentinGeorge/1) is defunct)
+   [Onara Kuat - Behind the Scenes](https://web.archive.org/web/20061115052810/https://blogs.starwars.com/quentingeorge/1) — [[Darth NTM]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/quentingeorge/1) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. II ("Lenoan, Risi")
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
 - [[Star Wars - The Complete Saga|*Star Wars: The Complete Saga*]] — "[[Episode III - Coruscant|Episode III: Coruscant]]" Featurette (Video clip only)
@@ -103,7 +103,7 @@ In addition, he utilized the characters of Risi Lenoan from the [[HoloNet News (
 [^dbtp-6]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Praji, Tannon](https://web.archive.org/web/20100325204904/http://starwars.com/databank/character/tannonpraji/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/tannonpraji/index.html) is defunct)
 [^dbog-7]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Grey, Ottegru](https://web.archive.org/web/20101116014529/http://starwars.com/databank/character/ottegrugrey/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/ottegrugrey/index.html) is defunct)
 [^tma-8]: *[[The Mandalorian Armor]]*
-[^blog-9]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Onara Kuat - Behind the Scenes](https://web.archive.org/web/20061115052810/https://blogs.starwars.com/QuentinGeorge/1) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/QuentinGeorge/1) is defunct)
+[^blog-9]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Onara Kuat - Behind the Scenes](https://web.archive.org/web/20061115052810/https://blogs.starwars.com/quentingeorge/1) — [[Darth NTM]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/quentingeorge/1) is defunct)
 [^Hyp-10]: [[Episode III Post Notes]] - [Part of the Coruscant Elite](https://web.archive.org/web/20110828040109/http://www.starwars.com/hyperspace/member/postnotes/news20041124.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]]  ([original site](http://www.starwars.com/hyperspace/member/postnotes/news20041124.html) is defunct)
 
 In other languages

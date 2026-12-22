@@ -1,11 +1,18 @@
 ---
 title: "Category:Imperial Remnant military specializations"
+aliases:
+  - "Category:Imperial Remnant military specializations"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Remnant_military_specializations"
+revision: 15631951
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Remnant]]"
+  - "[[Category - Military specializations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Remnant military specializations
+This category is for military specializations of the [[Imperial Remnant]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

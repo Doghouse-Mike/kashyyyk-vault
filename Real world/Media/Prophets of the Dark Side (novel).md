@@ -1,8 +1,8 @@
 ---
 title: "Prophets of the Dark Side (novel)"
 source: "https://starwars.fandom.com/wiki/Prophets_of_the_Dark_Side_(novel)"
-revision: 15823881
-archived: 2026-12-02
+revision: 15890187
+archived: 2026-12-21
 categories:
   - "[[Category - 1993 releases]]"
   - "[[Category - Adventures of a Jedi Prince books]]"
@@ -108,7 +108,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]] - [[Homework Correction Droid]] - [[Human replica droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[Spy droid - Legends\|Spy droid]] (arms only)   - [[Espionage droid]] (arms only)     - [[JMM assassin droid]] (arms only) - [[Viper probe droid - Legends\|Viper probe droid]] |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]] - [[Homework Correction Droid]] - [[Human replica droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[Spy droid - Legends\|Spy droid]] (arms only)   - [[Espionage droid - Legends\|Espionage droid]] (arms only)     - [[JMM assassin droid]] (arms only) - [[Viper probe droid - Legends\|Viper probe droid]] |
 | --- |
 
 Events

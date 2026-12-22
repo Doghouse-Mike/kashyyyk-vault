@@ -4,8 +4,8 @@ aliases:
   - "Farmers"
   - "Rancher"
 source: "https://starwars.fandom.com/wiki/Farmer"
-revision: 15812295
-archived: 2026-12-02
+revision: 15892023
+archived: 2026-12-21
 categories:
   - "[[Category - Agricultural occupations]]"
   - "[[Category - Canon articles]]"
@@ -69,4 +69,5 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Granjero)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A4%E1%83%94%E1%83%A0%E1%83%9B%E1%83%94%E1%83%A0%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E8%BE%B2%E6%B0%91)
 - [Türkçe](https://starwarsturkiye.com/wiki/%C3%87ift%C3%A7i)

@@ -1,8 +1,8 @@
 ---
 title: "Coral Depths City"
 source: "https://starwars.fandom.com/wiki/Coral_Depths_City"
-revision: 15676691
-archived: 2026-12-02
+revision: 15888008
+archived: 2026-12-21
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Galactic Empire cities]]"
@@ -38,9 +38,9 @@ It was the birthplace of [[Admiral - Legends|Admiral]] [[Gial Ackbar - Legends|G
 
 Along with [[Foamwander City]] and [[Reef Home City]], it was charged with coordinating orbital defense.
 
-Many leaders and Senators fled there after the [[Yuuzhan Vong]] captured [[Coruscant - Legends|Coruscant]].[^TCSWE-2]
+During the [[Attack on Mon Calamari|attack on Mon Calamari]], it came under assault by three [[Squadron - Legends|squadrons]] of Admiral [[Natasi Daala|Daala's]] [[TIE - ln space superiority starfighter - Legends|TIE Fighters]].[^DA-3]
 
-During the [[Attack on Mon Calamari|attack on Mon Calamari]], it came under assault by three [[Squadron - Legends|squadrons]] of Admiral [[Natasi Daala|Daala's]] [[TIE - ln space superiority starfighter - Legends|TIE Fighters]].
+Many leaders and Senators fled there after the [[Yuuzhan Vong]] captured [[Coruscant - Legends|Coruscant]].[^TCSWE-2]
 
 ## Behind the scenes
 
@@ -68,4 +68,5 @@ In *[[The Essential Atlas]]* the city is described as a pressurized base on the 
 ## Notes and references
 
 [^Strongholds-1]: *[[Strongholds of Resistance]]*
-[^TCSWE-2]: *[[The Complete Star Wars Encyclopedia]]*
+[^TCSWE-2]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 139 ("Coral Depths City")
+[^DA-3]: [[Dark Apprentice (novel)|*Dark Apprentice*]]

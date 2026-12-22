@@ -1,16 +1,41 @@
 ---
 title: "Category:Canon reference books"
+aliases:
+  - "Category:Canon reference books"
+source: "https://starwars.fandom.com/wiki/Category:Canon_reference_books"
+revision: 15816363
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon reference works]]"
+  - "[[Category - Reference books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# Canon reference books
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Libros_de_referencia_Canon)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%94%E1%83%9C%E1%83%AA%E1%83%98%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9E%E1%83%94%E1%83%93%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E6%AD%A3%E5%8F%B2%E3%81%AE%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%E3%83%BB%E3%83%96%E3%83%83%E3%82%AF)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Canon_referans_kitaplar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (70)
+## Pages in this category (81)
 
+- [[Category - Backstories|Category:Backstories]]
+- [[Category - Canon art books|Category:Canon art books]]
+- [[Category - Canon in-universe reference books|Category:Canon in-universe reference books]]
+- [[Category - Canon poster and art books|Category:Canon poster and art books]]
+- [[Category - Canon roleplaying game reference books|Category:Canon roleplaying game reference books]]
+- [[Category - Japanese reference books|Category:Japanese reference books]]
+- [[Category - Star Wars Cinematic Classics|Category:Star Wars Cinematic Classics]]
+- [[Category - Star Wars Construction Books|Category:Star Wars Construction Books]]
+- [[Category - Star Wars Encyclopedia volumes|Category:Star Wars Encyclopedia volumes]]
+- [[Category - Star Wars - The High Republic reference books|Category:Star Wars: The High Republic reference books]]
+- [[Category - Tiny & Mini Books|Category:Tiny & Mini Books]]
 - [[Solo - A Star Wars Story The Official Guide|Solo: A Star Wars Story The Official Guide]]
 - [[Solo - A Star Wars Story - Meet the Crew|Solo: A Star Wars Story: Meet the Crew]]
 - [[Star Wars Character Encyclopedia, New Edition]]

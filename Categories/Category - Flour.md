@@ -1,11 +1,17 @@
 ---
 title: "Category:Flour"
+aliases:
+  - "Category:Flour"
+source: "https://starwars.fandom.com/wiki/Category:Flour"
+revision: 11004193
+archived: 2026-12-21
+categories:
+  - "[[Category - Food additives]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Flour
+For various types of [[Flour|flour]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

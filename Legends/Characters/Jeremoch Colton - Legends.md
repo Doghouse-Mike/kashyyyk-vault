@@ -3,8 +3,8 @@ title: "Jeremoch Colton/Legends"
 aliases:
   - "Jeremoch Colton/Legends"
 source: "https://starwars.fandom.com/wiki/Jeremoch_Colton/Legends"
-revision: 15651807
-archived: 2026-12-02
+revision: 15901343
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaanians]]"
   - "[[Category - Educators]]"
@@ -73,6 +73,9 @@ The name Colton Antilles is given for Raymus Antilles in some sources, leading s
 - *[[A Guide to the Star Wars Universe, Second Edition, Revised and Expanded]]*
 - *[[The Essential Guide to Characters]]*
 - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 79|*Star Wars Insider* 79]]
 - [*Sith* Snapshots: Colton's Orders](https://web.archive.org/web/20050923233606/https://www.starwars.com/episode-iii/explore/sithsnap/2005/08/sithsnap20050825.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/08/sithsnap20050825.html) is defunct)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
@@ -83,8 +86,7 @@ The name Colton Antilles is given for Raymus Antilles in some sources, leading s
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[The Droids Re-Animated]]: [Part 1](https://web.archive.org/web/20190910031316/https://www.starwars.com/news/the-droids-re-animated-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-droids-re-animated-part-1) is obsolete)
 - [[2013 Topps Star Wars Galactic Files Series 2|2013 Topps *Star Wars* Galactic Files Series 2]] Card: Captain Colton (Diplomatic Cruiser)
-
-   [Captain Antilles](https://web.archive.org/web/20140107173825/http://starwars.com/explore/encyclopedia/characters/captainantilles) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captainantilles) is defunct)
+- [Captain Antilles](https://web.archive.org/web/20140107173825/http://starwars.com/explore/encyclopedia/characters/captainantilles) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captainantilles) is defunct)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Red Five (department)|Red Five: Adam Bray]]" — [[Star Wars Insider 159|*Star Wars Insider* 159]] (reprinted in [[Star Wars Insider Special Edition 2018|Special Edition 2018]])

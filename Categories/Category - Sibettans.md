@@ -1,11 +1,17 @@
 ---
 title: "Category:Sibettans"
+aliases:
+  - "Category:Sibettans"
+source: "https://starwars.fandom.com/wiki/Category:Sibettans"
+revision: 13951276
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sibettans
+This category is for [[Sibettan]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,12 @@
 ---
 title: "Vana-Xo"
 source: "https://starwars.fandom.com/wiki/Vana-Xo"
-revision: 14413852
-archived: 2026-12-03
+revision: 15888497
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Healers and doctors]]"
+  - "[[Category - Individuals with she - her pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Voss Mystics]]"
 homeworld:
@@ -27,6 +28,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Voss (species)\|Voss]][^The-Pain-of-Healing-1] |
 > | Gender | [[Gender - Legends\|Female]][^The-Pain-of-Healing-1] |
+> | Pronouns | She/her[^The-Pain-of-Healing-1] |
 > | Eye color | [[Color - Legends\|Blue]][^The-Pain-of-Healing-1] |
 > | Skin color | Red[^The-Pain-of-Healing-1] |
 > | **Chronological & political information** | |

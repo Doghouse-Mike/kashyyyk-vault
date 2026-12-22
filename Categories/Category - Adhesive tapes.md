@@ -1,11 +1,18 @@
 ---
 title: "Category:Adhesive tapes"
+aliases:
+  - "Category:Adhesive tapes"
+  - "Tape"
+source: "https://starwars.fandom.com/wiki/Category:Adhesive_tapes"
+revision: 3727094
+archived: 2026-12-21
+categories:
+  - "[[Category - Products]]"
+  - "[[Category - Tools]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Adhesive tapes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

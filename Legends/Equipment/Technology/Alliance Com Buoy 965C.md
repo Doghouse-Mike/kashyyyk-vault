@@ -1,8 +1,8 @@
 ---
 title: "Alliance Com Buoy 965C"
 source: "https://starwars.fandom.com/wiki/Alliance_Com_Buoy_965C"
-revision: 14959801
-archived: 2026-12-02
+revision: 15896266
+archived: 2026-12-21
 categories:
   - "[[Category - Buoys]]"
   - "[[Category - Communications satellites]]"
@@ -16,4 +16,4 @@ tags:
 
 ## Appearances
 
-- [[Scavenger Hunt (adventure)|*Scavenger Hunt*]]
+- [[Scavenger Hunt (adventure)|*Scavenger Hunt*]] (First mentioned)

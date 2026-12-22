@@ -1,8 +1,8 @@
 ---
 title: "Rilka"
 source: "https://starwars.fandom.com/wiki/Rilka"
-revision: 15790660
-archived: 2026-12-03
+revision: 15894140
+archived: 2026-12-21
 categories:
   - "[[Category - Dantooinians]]"
   - "[[Category - Farmers]]"
@@ -38,7 +38,7 @@ tags:
 
 **Rilka** was a [[Human - Legends|Human]] [[Gender - Legends|female]] [[Farmer - Legends|farmer]] who lived on the agrarian [[Outer Rim Territories - Legends|Outer Rim]] [[Planet - Legends|planet]] of [[Dantooine - Legends|Dantooine]]. During the [[Jedi Civil War]], a conflict between the [[Galactic Republic - Legends|Galactic Republic]] and [[Darth Revan's Sith Empire]], she lived on one of Dantooine's northern [[Farm - Legends|farms]] with her [[Marriage - Legends|husband]], [[Gar (Dantooine)|Gar]].[^KOTOR-1]
 
-In [[3956 BBY]],[^Date1-2] [[Cathar - Legends|Cathar]] [[Jedi - Legends|Jedi]] [[Padawan - Legends|padawan]] [[Juhani]], believing she had [[Death - Legends|killed]] her [[Jedi Master - Legends|Master]] [[Quatra]] in anger, fled to an [[Ancient grove (2)|ancient grove]] used by Jedi to meditate. The grove became tainted by Juhani's emotions, causing [[Kath hound - Legends|Kath hounds]] in the area to become aggressive, even attacking some settlers.[^KOTOR-1] A few weeks after the [[Destruction of Taris|destruction]] of the Outer Rim [[Ecumenopolis - Legends|ecumenopolis]] of [[Taris - Legends|Taris]],[^Date2-3] Rilka and her husband traveled to the [[Jedi Enclave]] on Dantooine seeking an audience with the [[Dantooine Jedi Enclave Council|Jedi Council]] there. They wanted to petition the Council for protection from the Kath hounds and [[Mandalorian - Legends|Mandalorian]] raiders that had been afflicting the settlers for some time.[^KOTOR-1]
+In [[3956 BBY]],[^Date1-2] [[Cathar - Legends|Cathar]] [[Jedi - Legends|Jedi]] [[Padawan - Legends|padawan]] [[Juhani]], believing she had [[Death - Legends|killed]] her [[Jedi Master - Legends|Master]] [[Quatra]] in anger, fled to an [[Ancient Grove (Dantooine)|ancient grove]] used by Jedi to meditate. The grove became tainted by Juhani's emotions, causing [[Kath hound - Legends|Kath hounds]] in the area to become aggressive, even attacking some settlers.[^KOTOR-1] A few weeks after the [[Destruction of Taris|destruction]] of the Outer Rim [[Ecumenopolis - Legends|ecumenopolis]] of [[Taris - Legends|Taris]],[^Date2-3] Rilka and her husband traveled to the [[Jedi Enclave]] on Dantooine seeking an audience with the [[Dantooine Jedi Enclave Council|Jedi Council]] there. They wanted to petition the Council for protection from the Kath hounds and [[Mandalorian - Legends|Mandalorian]] raiders that had been afflicting the settlers for some time.[^KOTOR-1]
 
 While waiting in the Enclave's courtyard, Rilka was approached by former [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Revan - Legends|Revan]], who had [[Amnesia - Legends|lost]] his memories and was retraining as a Jedi at the Enclave. She told Revan that she wasn't good at explaining things and directed him to Gar instead. While he was speaking with Gar, she mentioned that it was a pleasure to meet Revan.[^KOTOR-1]
 

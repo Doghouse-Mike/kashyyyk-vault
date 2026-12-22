@@ -3,8 +3,8 @@ title: "R6 astromech droid"
 aliases:
   - "R6 astromech"
 source: "https://starwars.fandom.com/wiki/R6_astromech_droid"
-revision: 15819172
-archived: 2026-12-02
+revision: 15891981
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid models of the New Republic]]"
@@ -109,6 +109,7 @@ The R6 series was used by the [[Resistance]] in [[Starfighter|starfighters]] suc
 - [[Star Wars - Droid Factory (toy line)|*Star Wars: Droid Factory* toy line]] (Pack: [R6-SNO](https://www.shopdisney.com/r6-sn0-christmas-droid-factory-figure--star-wars-461033516225.html))  (content now obsolete; [backup link](https://web.archive.org/web/20221011005136/https://www.shopdisney.com/r6-sn0-christmas-droid-factory-figure--star-wars-461033516225.html))
 - [[Star Wars - Droid Factory (toy line)|*Star Wars: Droid Factory* toy line]] (Pack: [Pride Collection](https://galacticfigures.com/figureDetails.aspx?id=30615))  ([backup link](https://web.archive.org/web/20230610204530/https://galacticfigures.com/figureDetails.aspx?id=30615))
 - [[Star Wars - Droid Factory (toy line)|*Star Wars: Droid Factory* toy line]] (Pack: [R6-D23](https://www.shopdisney.com/r6-d23-star-wars-droid-factory-figure-d23-the-ultimate-disney-fan-event-417132560195.html))  (content now obsolete; [backup link](https://web.archive.org/web/20240808222734/https://www.shopdisney.com/r6-d23-star-wars-droid-factory-figure-d23-the-ultimate-disney-fan-event-417132560195.html))
+- [[Star Wars - Droid Factory (toy line)|*Star Wars: Droid Factory* toy line]] (Build-A-Droid: [R8-26](https://www.disneystore.com/r8-26-droid-factory-figure-build-a-droid-series-star-wars-418141281750.html))  ([backup link](https://web.archive.org/web/20261124041448/https://www.disneystore.com/r8-26-droid-factory-figure-build-a-droid-series-star-wars-418141281750.html))
 
 ## Notes and references
 
@@ -133,4 +134,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/R6%E3%82%A2%E3%82%B9%E3%83%88%E3%83%AD%E3%83%A1%E3%82%AF%E3%83%BB%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89)
 
 - Related categories:
-- R6 astromech droids
+- [[Category - R6 astromech droids|R6 astromech droids]]

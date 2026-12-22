@@ -5,8 +5,8 @@ aliases:
   - "Af'El system"
   - "Afiel system"
 source: "https://starwars.fandom.com/wiki/Ka'Dedus_system/Legends"
-revision: 15882670
-archived: 2026-12-02
+revision: 15886921
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square S-8]]"
@@ -49,7 +49,7 @@ tags:
 > | Native species | [[Defel - Legends\|Defel]] |
 > | Language | [[Defel (language)\|Defel]] |
 
-The **Ka'Dedus system** contained [[Af'El - Legends|Af'El]], which was the only [[Planet - Legends|planet]] in the [[Star system - Legends|system]] capable of sustaining life. Its [[Star - Legends|primary]] was the [[Ultraviolet - Legends|ultraviolet]] supergiant [[Ka'Dedus]]. All six of the planets in the system were gaseous, high-[[Gravity - Legends|gravity]] worlds.
+The **Ka'Dedus system** contained [[Af'El - Legends|Af'El]], which was the only [[Planet - Legends|planet]] in the [[Star system - Legends|system]] capable of sustaining life. Its primary [[Star - Legends|star]] was the [[Ultraviolet supergiant|ultraviolet supergiant]] [[Ka'Dedus]]. All six of the planets in the system were gaseous, high-[[Gravity - Legends|gravity]] worlds.
 
 ## Sources
 

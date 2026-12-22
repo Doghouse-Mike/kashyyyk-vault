@@ -3,8 +3,8 @@ title: "Adari Vaal"
 aliases:
   - "Rock of Kesh"
 source: "https://starwars.fandom.com/wiki/Adari_Vaal"
-revision: 15767053
-archived: 2026-12-02
+revision: 15893648
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Geologists]]"
@@ -150,7 +150,7 @@ The character of Adari Vaal was created by [[John Jackson Miller]] for his eBook
 [^paragon-4]: *[[Lost Tribe of the Sith - Paragon|Lost Tribe of the Sith: Paragon]]*
 [^teaoc-5]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^precipice-6]: *[[Lost Tribe of the Sith - Precipice|Lost Tribe of the Sith: Precipice]]*
-[^skybornjm-7]: [Star Wars: Lost Tribe of the Sith Part 2: Skyborn](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160314115827/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith2.html))
+[^skybornjm-7]: [Star Wars: Lost Tribe of the Sith Part 2: Skyborn](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160314115827/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith2.html))
 [^erc-8]: *[[The Essential Reader's Companion]]*
 
 In other languages

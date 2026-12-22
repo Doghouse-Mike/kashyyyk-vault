@@ -1,8 +1,8 @@
 ---
 title: "Local month"
 source: "https://starwars.fandom.com/wiki/Local_month"
-revision: 15639971
-archived: 2026-12-02
+revision: 15894604
+archived: 2026-12-21
 categories:
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Stubs]]"
@@ -16,7 +16,7 @@ A **local month** was a measurement of [[Time - Legends|time]] that was found on
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

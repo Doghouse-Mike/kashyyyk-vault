@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Onatos sector"
+aliases:
+  - "Category:Battles in the Onatos sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Onatos_sector"
+revision: 15431355
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Mid Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Onatos sector
+Battles in the [[Onatos sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Anri"
 aliases:
   - "Major Anri"
 source: "https://starwars.fandom.com/wiki/Anri"
-revision: 15794121
-archived: 2026-12-02
+revision: 15897775
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Imperial Army officers of the Sith Empire]]"
@@ -69,7 +69,7 @@ Anri and the Imperial player reunite on [[Elom (planet) - Legends|Elom]] when [[
 
 Anri and the Imperial player reunite once again on [[Odessen]] when she and [[Darth Rivix]] join the procession of [[Darth Acina|Empress Acina]] or [[Darth Vowrawn|Emperor Vowrawn]] and the [[Dark Council]], and witnesses the Empire's rulers confront the player over their possession of Darth Nul's holocron and place the planet on lockdown. Anri supports the player when they plot to sneak off of Odessen in order to meet with the reemerged [[Darth Jadus]], but grows suspicious when Darth Rivix orders her to stay behind. Trusting her own intuition, Anri follows the player and Rivix to their meeting point with Jadus on the [[Enigma (research vessel)|*Enigma*]], where her instincts are proven correct when she arrives just in time to rescue the player after having been betrayed and left for dead by Jadus and Rivix. She and the player then prepare to return to Odessen to marshal their forces to travel to [[Khar Shian]] in order to confront their enemies.[^Masters-Enigma-9]
 
-Upon returning to Odessen, Anri will defend the player to the Empress or Emperor and help convince everyone to work together to prepare for the coming [[Battle of Khar Shian]]. During the battle, Anri will pilot Darth Krovos's [[Fury-class Imperial interceptor|*Fury*-class Imperial interceptor]], the *Stygian Talon*, in space while the player confronts their enemies on the ground in [[Naga Sadow's fortress]].[^Legacy-Reborn-10]
+Upon returning to Odessen, Anri will defend the player to the Empress or Emperor and help convince everyone to work together to prepare for the coming [[Battle on Khar Shian|Battle of Khar Shian]]. During the battle, Anri will pilot Darth Krovos's [[Fury-class Imperial interceptor|*Fury*-class Imperial interceptor]], the *[[Stygian Talon]]*, in space while the player confronts their enemies on the ground in [[Naga Sadow's fortress]].[^Legacy-Reborn-10]
 
 ### Romance
 
@@ -80,6 +80,7 @@ Anri can be flirted with by Imperial players of either [[Gender - Legends|sex]] 
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* (First appearance)
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 

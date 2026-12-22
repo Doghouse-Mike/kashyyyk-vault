@@ -1,8 +1,8 @@
 ---
 title: "Norel Quo"
 source: "https://starwars.fandom.com/wiki/Norel_Quo"
-revision: 15046239
-archived: 2026-12-02
+revision: 15896225
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clerical workers and assistants]]"

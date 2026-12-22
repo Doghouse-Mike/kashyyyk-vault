@@ -1,11 +1,17 @@
 ---
 title: "Category:New Republic propaganda"
+aliases:
+  - "Category:New Republic propaganda"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_propaganda"
+revision: 12108461
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic]]"
+  - "[[Category - Propaganda]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# New Republic propaganda
+[[Propaganda]] created by the [[New Republic]] and it citizens.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

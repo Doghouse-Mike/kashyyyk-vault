@@ -1,11 +1,16 @@
 ---
 title: "Category:Talorons"
+aliases:
+  - "Category:Talorons"
+source: "https://starwars.fandom.com/wiki/Category:Talorons"
+revision: 4210740
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Talorons
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

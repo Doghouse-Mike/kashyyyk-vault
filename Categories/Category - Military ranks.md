@@ -1,15 +1,30 @@
 ---
 title: "Category:Military ranks"
+aliases:
+  - "Category:Military ranks"
+source: "https://starwars.fandom.com/wiki/Category:Military_ranks"
+revision: 14679303
+archived: 2026-12-22
+categories:
+  - "[[Category - Titles by type]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Military rank|ranks held by members of military forces]].
 
-# Military ranks
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Milit%C3%A4rische_R%C3%A4nge)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Rangos_militares)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Rangs_militaires)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AE%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D_%E1%83%A0%E1%83%90%E1%83%9C%E1%83%92%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Patentes_militares)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Askeri_r%C3%BCtbeler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (204)
+## Pages in this category (206)
 
 - [[Acting Lieutenant]]
 - [[Adacap]]
@@ -32,6 +47,8 @@ tags:
 - [[Cadet - Legends|Cadet/Legends]]
 - [[Captain of the Guard - Legends|Captain of the Guard/Legends]]
 - [[Captain Third Class]]
+- [[Category - Military ranks by affiliation|Category:Military ranks by affiliation]]
+- [[Category - Xim's empire titles|Category:Xim's empire titles]]
 - [[Chief]]
 - [[Chief Gunner - Legends|Chief Gunner/Legends]]
 - [[Chief military administrator]]

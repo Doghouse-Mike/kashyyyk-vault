@@ -3,8 +3,8 @@ title: "Sinjir Rath Velus"
 aliases:
   - "Sinjir"
 source: "https://starwars.fandom.com/wiki/Sinjir_Rath_Velus"
-revision: 15885145
-archived: 2026-12-03
+revision: 15885863
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire deserters]]"
@@ -24,7 +24,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Sinjir Rath Velus
-> ![Sinjir FFG Covert Missions|250](https://static.wikia.nocookie.net/starwars/images/5/51/Sinjir_FFG_Covert_Missions.png/revision/latest/scale-to-width-down/800)
+> ![JangoFett4-SinjirCroppedCover-Garron|250](https://static.wikia.nocookie.net/starwars/images/8/84/JangoFett4-SinjirCroppedCover-Garron.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -97,6 +97,10 @@ By the time of the [[Battle of Endor]], he had been assigned to the [[Death Star
 >
 > ―Jas Emari and Sinjir Rath Velus
 >
+
+![Sinjir Rath Velus at a bar|300](https://static.wikia.nocookie.net/starwars/images/5/51/Sinjir_FFG_Covert_Missions.png/revision/latest/scale-to-width-down/800)
+
+Sinjir Rath Velus at a bar
 
 Aware of [[Akiva]]'s seedy reputation and wanting to avoid the Empire, Sinjir Velus traveled to the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]]'s [[Capital|capital]], [[Myrra]]. There, he sought refuge at an [[Oka-wood|oka-wood]] bar called [[Pok's Place]], which was owned by a [[Mon Calamari]] [[Bartender|bartender]] called [[Pok (Mon Calamari)|Pok]]. Sinjir plied his time by pushing drinks across the bar table, [[Standard day|day]] and night for a [[Standard week|week]]. One morning, however, [[Orgadomo Dokura]] approached him and showed him a [[Hologram|holovid]] of [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]], announcing the birth of the [[New Republic]], the successor government to the Rebel Alliance. When he learned of the Imperial [[Blockade|blockade]] and the [[Vigilance (Imperial-class)|*Vigilance*]]'s presence over the planet, Velus sought to leave the planet by striking a deal with [[Surat Nuat]] in [[The Alcazar]].[^Aftermath-2]
 
@@ -363,7 +367,7 @@ Two years after the Battle of Jakku, Sinjir was still acting as Mothma's advisor
 > ―Sinjir was loyal to his friends and would go to any means to avenge them
 >
 
-![Sinjir Rath Velus|180](https://static.wikia.nocookie.net/starwars/images/c/c1/JangoFett4-colorlessvariant-Garron.jpg/revision/latest/scale-to-width-down/800)
+![Sinjir Rath Velus|300](https://static.wikia.nocookie.net/starwars/images/f/fa/JangoFett4-textlessSinjirvariant-Garron.png/revision/latest/scale-to-width-down/800)
 
 Sinjir Rath Velus
 

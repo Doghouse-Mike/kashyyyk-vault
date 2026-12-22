@@ -1,11 +1,18 @@
 ---
 title: "Category:Lenthalis locations"
+aliases:
+  - "Category:Lenthalis locations"
+source: "https://starwars.fandom.com/wiki/Category:Lenthalis_locations"
+revision: 14928014
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Spirva sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lenthalis locations
+Locations on [[Lenthalis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

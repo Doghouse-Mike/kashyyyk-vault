@@ -1,11 +1,18 @@
 ---
 title: "Category:Military ranks of the reconstituted Sith Empire"
+aliases:
+  - "Category:Military ranks of the reconstituted Sith Empire"
+source: "https://starwars.fandom.com/wiki/Category:Military_ranks_of_the_reconstituted_Sith_Empire"
+revision: 14680749
+archived: 2026-12-22
+categories:
+  - "[[Category - Military ranks by affiliation]]"
+  - "[[Category - Sith Empire titles]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Military ranks of the reconstituted Sith Empire
+This category is for **[[Military rank - Legends|military ranks]]** of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

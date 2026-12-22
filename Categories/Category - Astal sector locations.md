@@ -1,18 +1,26 @@
 ---
 title: "Category:Astal sector locations"
+aliases:
+  - "Category:Astal sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Astal_sector_locations"
+revision: 14895856
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Astal sector locations
+Locations in the [[Astal sector - Legends|Astal sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (26)
+## Pages in this category (27)
 
 - [[Bahalian system]]
 - [[Bahalian system - Legends|Bahalian system/Legends]]
+- [[Category - Ennth locations|Category:Ennth locations]]
 - [[Ennth]]
 - [[Ennth system]]
 - [[Ennth system - Legends|Ennth system/Legends]]

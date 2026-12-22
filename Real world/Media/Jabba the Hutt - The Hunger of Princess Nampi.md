@@ -4,8 +4,8 @@ aliases:
   - "Jabba the Hutt: The Hunger of Princess Nampi"
   - "Jabba the Hutt 2"
 source: "https://starwars.fandom.com/wiki/Jabba_the_Hutt:_The_Hunger_of_Princess_Nampi"
-revision: 14754733
-archived: 2026-12-02
+revision: 15904589
+archived: 2026-12-21
 categories:
   - "[[Category - 1995 releases]]"
   - "[[Category - Legends media]]"
@@ -88,7 +88,7 @@ Characters
 
 Organisms
 
-| - [[Sand louse]] (Mentioned only) - Snitworm (Mentioned only) - Spoggick (Mentioned only) |
+| - [[Sand louse]] (Mentioned only) - Snitworm (Mentioned only) - [[Spoggick]] (First mentioned) |
 | --- |
 
 Locations
@@ -118,7 +118,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Blood chowder]] (Mentioned only) - [[Galactic Credit Standard\|Credit]] (Mentioned only) - [[Nuffese]] - [[Xenoboric acid - Legends\|Xenoboric acid]] (First appearance) |
+| - [[Blood chowder]] (Mentioned only) - [[Boboqueequee]] (First mentioned) - [[Galactic Credit Standard\|Credit]] (Mentioned only) - [[Nuffese]] - [[Spoggick - Legends\|Spoggick]] (First mentioned) - [[Xenoboric acid - Legends\|Xenoboric acid]] (First appearance) |
 | --- |
 
 ## Notes and references

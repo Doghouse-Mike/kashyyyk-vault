@@ -8,8 +8,8 @@ aliases:
   - "Willrow"
   - "Wilrow Hood"
 source: "https://starwars.fandom.com/wiki/Willrow_Hood"
-revision: 15822290
-archived: 2026-12-03
+revision: 15899245
+archived: 2026-12-21
 categories:
   - "[[Category - Bespinites]]"
   - "[[Category - Canon articles]]"
@@ -325,7 +325,7 @@ In [[2024]], Hood received a trading card for the [[Topps Star Wars Living Set|T
 - *[[Star Wars Full Circle]]*: [Tatooine](https://web.archive.org/web/20210825012331/https://www.youtube.com/watch?v=DELyQ75F8bg) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=DELyQ75F8bg) is obsolete)
 - [[Topps Star Wars Living Set|Topps *Star Wars* Living Set]] Card: [#500: Willrow Hood](https://www.topps.com/products/topps-star-wars-living-setr-card-500-willrow-hood.html) ([backup link](https://web.archive.org/web/20240429210956/https://www.topps.com/products/topps-star-wars-living-setr-card-500-willrow-hood.html))
 - *[[Weird But True! Star Wars]]*
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Secrets of Power]]* Card: [Willrow Hood: On the Run (Hyperspace)](https://starwarsunlimited.com/cards?cid=1542078035)  ([backup link](https://megalodon.jp/2026-0920-2309-12/https://starwarsunlimited.com:443/cards?cid=1542078035))
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Secrets of Power]]* Card: [Willrow Hood: On the Run (Hyperspace)](https://starwarsunlimited.com/cards?cid=1542078035)  (content now obsolete; [backup link](https://megalodon.jp/2026-0920-2309-12/https://starwarsunlimited.com:443/cards?cid=1542078035))
 
 ## Notes and references
 
@@ -345,7 +345,7 @@ In [[2024]], Hood received a trading card for the [[Topps Star Wars Living Set|T
 [^SWCCG-14]: [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Cloud City Limited]]* Card: [Tibanna Gas Miner (Light)](https://res.starwarsccg.org/cards/CloudCity-Light/large/tibannagasminer.gif) ([backup link](https://web.archive.org/web/20251210234016/https://res.starwarsccg.org/cards/CloudCity-Light/large/tibannagasminer.gif))
 [^Decipher-15]: ![Decipher|70](https://static.wikia.nocookie.net/starwars/images/d/d2/Decipher.jpg/revision/latest/scale-to-width-down/800) [The Expansions](https://web.archive.org/web/19990504174938/http://www.decipher.com/starwars/productlibrary/thecollection/index.html) on [[Decipher]]'s [official website](http://www.decipher.com)  ([original site](http://www.decipher.com/starwars/productlibrary/thecollection/index.html) is defunct)
 [^Card-Trader-Date-16]: [Topps' *Star Wars* Card Trader App Now Available - Exclusive!](https://www.starwars.com/news/topps-star-wars-card-trader-app-now-available-exclusive) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20171015103153/https://www.starwars.com/news/topps-star-wars-card-trader-app-now-available-exclusive))
-[^SWBlog-17]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/Yossarian/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/2) is defunct)
+[^SWBlog-17]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/yossarian/2) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/2) is defunct)
 [^Insider49-18]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[The Ultimate Empire Strikes Back Insider's Guide|The Ultimate *Empire Strikes Back* Insider's Guide]]" — [[Star Wars Insider 49|*Star Wars Insider* 49]]
 [^Ice-Cream-19]: [Willrow Hood (Ice Cream Maker Guy)](https://jedibusiness.com/figureDetails.aspx?id=385) on [JediBusiness](https://jedibusiness.com) ([backup link](https://web.archive.org/web/20201111230332/https://jedibusiness.com/figureDetails.aspx?id=385))
 [^Full-circle-20]: *[[Star Wars Full Circle]]*: [Tatooine](https://web.archive.org/web/20210825012331/https://www.youtube.com/watch?v=DELyQ75F8bg) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=DELyQ75F8bg) is obsolete)

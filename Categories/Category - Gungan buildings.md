@@ -1,11 +1,18 @@
 ---
 title: "Category:Gungan buildings"
+aliases:
+  - "Category:Gungan buildings"
+source: "https://starwars.fandom.com/wiki/Category:Gungan_buildings"
+revision: 15657729
+archived: 2026-12-21
+categories:
+  - "[[Category - Building types]]"
+  - "[[Category - Gungan culture]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gungan buildings
+This category is for buildings used by the [[Gungan - Legends|Gungans]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

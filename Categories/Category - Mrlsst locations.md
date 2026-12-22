@@ -1,11 +1,22 @@
 ---
 title: "Category:Mrlsst locations"
+aliases:
+  - "Category:Mrlsst locations"
+source: "https://starwars.fandom.com/wiki/Category:Mrlsst_locations"
+revision: 14928074
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Tapani sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on [[Mrlsst - Legends|Mrlsst]], in the [[Tapani sector - Legends|Tapani sector]].
 
-# Mrlsst locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Mrlsst)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,9 +1,10 @@
 ---
 title: "Tony Baxter"
 source: "https://starwars.fandom.com/wiki/Tony_Baxter"
-revision: 15875033
-archived: 2026-12-03
+revision: 15894362
+archived: 2026-12-21
 categories:
+  - "[[Category - Star Tours production staff]]"
   - "[[Category - Walt Disney Imagineers]]"
 kind: "People"
 tags:

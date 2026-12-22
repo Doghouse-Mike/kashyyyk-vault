@@ -6,8 +6,8 @@ aliases:
   - "Solo family tree"
   - "Solos"
 source: "https://starwars.fandom.com/wiki/Solo_family/Legends"
-revision: 15806518
-archived: 2026-12-03
+revision: 15886338
+archived: 2026-12-21
 categories:
   - "[[Category - Corellian culture]]"
   - "[[Category - Families]]"
@@ -95,7 +95,7 @@ In [[138 ABY]], [[Ania Solo]], a descendant of the House of Solo, was working as
 |
 |  | |  | |  | |  | |  | |  | |  |  |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |
 |
-|  | |  | |  | |  | |  | | (many \[6?\] generations) | | | | | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |
+|  | |  | |  | |  | |  | | (many \[7\] generations) | | | | | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |
 |
 |  | |  | |  | |  | |  | |  | |  |  |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |
 |
@@ -210,4 +210,4 @@ In other languages
 - [română](https://starwars.fandom.com/ro/wiki/Solo)
 
 - Related categories:
-- House of Solo
+- [[Category - House of Solo|House of Solo]]

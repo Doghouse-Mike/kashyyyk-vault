@@ -6,8 +6,8 @@ aliases:
   - "Jedi Apprentice 11: The Deadly Hunter"
   - "The Deadly Hunter"
 source: "https://starwars.fandom.com/wiki/Jedi_Apprentice:_The_Deadly_Hunter"
-revision: 15698052
-archived: 2026-12-02
+revision: 15892537
+archived: 2026-12-21
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends media]]"
@@ -48,6 +48,16 @@ Strength over Fear**
 *Her target: an old friend of Qui-Gon Jinn's.*
 
 *Qui-Gon and his apprentice, Obi-Wan Kenobi, make an attempt to catch her...and fail. Now they are her targets, too.*
+
+## Plot summary
+
+Qui-Gon Jinn and his Padawan Obi-Wan Kenobi stop on Coruscant so Qui-Gon can visit his old friend Didi, who runs a struggling café with his daughter Astri. The visit turns dangerous when a silent, shaven-headed Sorrusian bounty hunter tries to kidnap Didi. She is armed with a whip that can switch to a laser mode, and she can squeeze through impossibly small gaps. The Jedi drive her off, but she keeps returning in disguise.
+
+The trail leads through the Senate district to a black-market tavern. There the Jedi learn that Didi's informant friend Fligh was hired by Helb's Tech Raiders gang to steal a data pad. Fligh is then found dead, drained of blood, just as Senator S'orn's son Ren once died. Qui-Gon senses these killings are driven by emotion, not profit, and grows uneasy about Jenna Zan Arbor, a famous scientist whose cold smile troubles him. Meanwhile, the hunter ransacks the café, knocks Astri unconscious, and nearly captures Didi before escaping. Later, disguised as a parking clerk, she hurls Obi-Wan over a hotel landing platform railing. He saves himself with a grappling cable.
+
+Qui-Gon and Obi-Wan confront Helb at a salvage yard on Vandor-3. He admits Fligh stole the data pad, but says Fligh took the wrong one. The Jedi hide Didi and Astri in a remote, snowbound mountain house. Astri reveals she has the missing data pad, hidden in a broken oven. It holds coded files that appear to be Zan Arbor's formulas. As Qui-Gon sends them to Tahl for decoding, the hunter, who has posed as the house's caretaker, seals the doors and windows.
+
+After a fight in the dark, the Jedi break out, but the hunter chases them across the snow on an improvised sled. She shoots Didi and pins Astri, and Obi-Wan stops her with a leaping kick. She escapes to her cruiser, and Qui-Gon leaps aboard but is shot as the ramp closes. His fate is left unknown.
 
 ## Media
 

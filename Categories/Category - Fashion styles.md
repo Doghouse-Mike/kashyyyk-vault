@@ -1,11 +1,16 @@
 ---
 title: "Category:Fashion styles"
+aliases:
+  - "Category:Fashion styles"
+source: "https://starwars.fandom.com/wiki/Category:Fashion_styles"
+revision: 15288735
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel and fashion]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fashion styles
+Types of fashion styles
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

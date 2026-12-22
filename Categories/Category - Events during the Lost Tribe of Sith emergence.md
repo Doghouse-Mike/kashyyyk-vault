@@ -1,11 +1,24 @@
 ---
 title: "Category:Events during the Lost Tribe of Sith emergence"
+aliases:
+  - "Category:Events during the Lost Tribe of Sith emergence"
+source: "https://starwars.fandom.com/wiki/Category:Events_during_the_Lost_Tribe_of_Sith_emergence"
+revision: 15430187
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by conflict]]"
+  - "[[Category - Events during the post-Imperial era]]"
+  - "[[Category - Lost Tribe of Sith emergence]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for events that took place during the time frame of the [[Lost Tribe of Sith emergence]], but were either not military operations or were not specifically related to the overall conflict, either directly or by proxy.
 
-# Events during the Lost Tribe of Sith emergence
+> For battles, see [[Category - Battles of the Lost Tribe of Sith emergence|Category:Battles of the Lost Tribe of Sith emergence]].
+>
+> For campaigns, see [[Category - Campaigns of the Lost Tribe of Sith emergence|Category:Campaigns of the Lost Tribe of Sith emergence]].
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

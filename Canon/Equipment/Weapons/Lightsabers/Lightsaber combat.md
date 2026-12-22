@@ -1,8 +1,8 @@
 ---
 title: "Lightsaber combat"
 source: "https://starwars.fandom.com/wiki/Lightsaber_combat"
-revision: 15885025
-archived: 2026-12-02
+revision: 15885521
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lightsabers]]"
@@ -379,4 +379,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/I%C5%9F%C4%B1n_k%C4%B1l%C4%B1c%C4%B1_muharebesi)
 
 - Related categories:
-- Lightsaber combat
+- [[Category - Lightsaber combat|Lightsaber combat]]

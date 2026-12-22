@@ -1,11 +1,18 @@
 ---
 title: "Category:Corellian collaborators"
+aliases:
+  - "Category:Corellian collaborators"
+source: "https://starwars.fandom.com/wiki/Category:Corellian_collaborators"
+revision: 10604406
+archived: 2026-12-21
+categories:
+  - "[[Category - Corellians]]"
+  - "[[Category - Sith Empire individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corellian collaborators
+Corellian people who collaborated with the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] during the Imperial occupation of [[Corellia - Legends|Corellia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

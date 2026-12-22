@@ -1,11 +1,21 @@
 ---
 title: "Category:True Believers"
+aliases:
+  - "Category:True Believers"
+source: "https://starwars.fandom.com/wiki/Category:True_Believers"
+revision: 14215080
+archived: 2026-12-22
+categories:
+  - "[[Category - Marvel Comics products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+*[[Star Wars]]* [[Star Wars comic books|comic books]] published as part of [[Marvel Comics|Marvel's]] *True Believers* budget reprint program
 
-# True Believers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:True_Believers)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Star Wars Insider Presents"
+aliases:
+  - "Category:Star Wars Insider Presents"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_Presents"
+revision: 14045697
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider commemorative issues]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Star Wars Insider Presents
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Insider_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%92%E1%83%98%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%97)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:New Plympto clans"
+aliases:
+  - "Category:New Plympto clans"
+source: "https://starwars.fandom.com/wiki/Category:New_Plympto_clans"
+revision: 9212366
+archived: 2026-12-22
+categories:
+  - "[[Category - Clans]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# New Plympto clans
+For all clans found on the [[Planet - Legends|planet]] [[New Plympto - Legends|New Plympto]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

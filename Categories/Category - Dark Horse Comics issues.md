@@ -1,11 +1,20 @@
 ---
 title: "Category:Dark Horse Comics issues"
+aliases:
+  - "Category:Dark Horse Comics issues"
+source: "https://starwars.fandom.com/wiki/Category:Dark_Horse_Comics_issues"
+revision: 14490096
+archived: 2026-12-21
+categories:
+  - "[[Category - Comic reprint magazine issues]]"
+  - "[[Category - Dark Horse Comics products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Dark Horse Comics issues
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Dark_Horse_Comics-%E1%83%98%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

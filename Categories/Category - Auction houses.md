@@ -1,11 +1,17 @@
 ---
 title: "Category:Auction houses"
+aliases:
+  - "Category:Auction houses"
+source: "https://starwars.fandom.com/wiki/Category:Auction_houses"
+revision: 9071143
+archived: 2026-12-21
+categories:
+  - "[[Category - Buildings]]"
+  - "[[Category - Markets]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Auction houses
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

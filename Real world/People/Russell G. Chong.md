@@ -4,13 +4,12 @@ aliases:
   - "Russel Chong"
   - "Russell Chong"
 source: "https://starwars.fandom.com/wiki/Russell_G._Chong"
-revision: 15878040
-archived: 2026-12-03
+revision: 15903788
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Concept artists]]"
   - "[[Category - Lucasfilm Animation employees]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
 kind: "People"
 tags:
   - fandom/starwars

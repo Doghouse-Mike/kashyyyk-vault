@@ -4,8 +4,8 @@ aliases:
   - "Wedding of Anakin Skywalker and Padmé Amidala/Legends"
   - "Marriage of Anakin Skywalker"
 source: "https://starwars.fandom.com/wiki/Wedding_of_Anakin_Skywalker_and_Padmé_Amidala/Legends"
-revision: 15828900
-archived: 2026-12-03
+revision: 15891938
+archived: 2026-12-21
 categories:
   - "[[Category - Events during the Clone Wars]]"
   - "[[Category - Events in 22 BBY]]"
@@ -299,6 +299,7 @@ The secret marriage of Anakin Skywalker and Padmé Amidala appeared in [[Star Wa
 
 - [[The Official Star Wars Fact File 119|*The Official Star Wars Fact File* 119]] SEC 1-2: Secret Union
 - [[The Official Star Wars Fact File 122|*The Official Star Wars Fact File* 122]] RIT 1-4: Galactic Rituals
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 - [[Star Wars Trivial Pursuit]] (First mentioned)
 - *[[The New Essential Chronology]]*

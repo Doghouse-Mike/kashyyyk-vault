@@ -1,8 +1,8 @@
 ---
 title: "Naradan D'ulin"
 source: "https://starwars.fandom.com/wiki/Naradan_D'ulin"
-revision: 15492464
-archived: 2026-12-02
+revision: 15904759
+archived: 2026-12-21
 categories:
   - "[[Category - Bodyguards]]"
   - "[[Category - Females]]"
@@ -67,7 +67,7 @@ For a long time, the planet Ootoola was ruled by a [[Theocracy|theocratic]] [[Ki
 > ―Naradan D'ulin threatens Vilmarh Grahrk
 >
 
-Since the [[Galactic Republic - Legends|Republic]] ignored the regime change on the distant [[Outer Rim Territories - Legends|Outer Rim]] planet and the new rulers forbade the [[Jedi Order - Legends|Jedi Order]] from intervening, the loyalists were left to act on their own. They hired the [[Smuggler - Legends|smuggler]] [[Vilmarh Grahrk]] and asked him to transport the princess to nearby planet [[Dur Sabon]]. From their very first meeting, D’ulin expressed distrust toward the mercenary. However, seeing no other way off the planet, she agreed to cooperate as main Foolookoola’s protector.
+Since the [[Galactic Republic - Legends|Republic]] ignored the regime change on the distant [[Outer Rim Territories - Legends|Outer Rim]] planet and the new rulers forbade the [[Jedi Order - Legends|Jedi Order]] from intervening, the loyalists were left to act on their own. They hired the [[Smuggler - Legends|smuggler]] [[Vilmarh Grahrk]] and asked him to transport the princess to nearby planet [[Dur Sabon]]. From their very first meeting, D’ulin expressed distrust toward the mercenary. However, seeing no other way off the planet, she agreed to cooperate as main Foolookoola’s protector.[^Deal-3]
 
 ![Naradan immediately warns Vilmarh what awaits if he betrays them.|300](https://static.wikia.nocookie.net/starwars/images/f/fa/NaradanGrahrk.jpg/revision/latest/scale-to-width-down/800)
 
@@ -85,7 +85,7 @@ On the way to the ship, the princess was surprised by Grahrk’s resemblance to 
 
 Naradan trusts Grahrk for the second time.
 
-The prisoners were sentenced to execution the following morning and locked in a dungeon. All through the night, Naradan comforted Foolookoola, promising to come up with a plan for escape — and revenge. Suddenly, blaster fire echoed outside the cell. At first, the Mistryl thought it might be the princess’s uncles coming to their aid, but after the door exploded open, it was Vilmarh Grahrk who appeared. Enraged, Naradan attacked the Devaronian, intending to kill him. The smuggler quickly explained his plan: the princess’s capture had been a ruse to distract the revolutionaries, and now that no one was looking for them, escape would be far easier. Still uncertain of the mercenary’s sincerity, D’ulin took up a blaster, grabbed Foolookoola’s hand, and followed Grahrk.
+The prisoners were sentenced to execution the following morning and locked in a dungeon. All through the night, Naradan comforted Foolookoola, promising to come up with a plan for escape — and revenge. Suddenly, blaster fire echoed outside the cell. At first, the Mistryl thought it might be the princess’s uncles coming to their aid, but after the door exploded open, it was Vilmarh Grahrk who appeared. Enraged, Naradan attacked the Devaronian, intending to kill him. The smuggler quickly explained his plan: the princess’s capture had been a ruse to distract the revolutionaries, and now that no one was looking for them, escape would be far easier. Still uncertain of the mercenary’s sincerity, D’ulin took up a blaster, grabbed Foolookoola’s hand, and followed Grahrk.[^Deal-3]
 
 ![D'ulin was shocked by the destruction of the Central Palace.|250](https://static.wikia.nocookie.net/starwars/images/8/8e/ShockNaradan.jpg/revision/latest/scale-to-width-down/800)
 
@@ -111,6 +111,10 @@ On Dur Sabon, Foolookoola was warmly welcomed by friends of her family. They off
 
 Over the following years, the thrilling tale of Grahrk’s daring mission and the princess’s rescue was retold in [[Cantina - Legends|cantinas]] across the Outer Rim Territories among various [[Spacer - Legends|spacers]].[^R40-5]
 
+## Behind the scenes
+
+Naradan D'ulin first appeared in the [[John Ostrander]]'s [[Star Wars comic books|comic]] story "[[Deal with a Demon]]," which was published by [[Dark Horse Comics]][^Deal-3] on [[March 29]], [[2000]][^Marvel-6] as part of the [[Star Wars Tales 3|third]] issue of the *[[Star Wars Tales]]* comic-book series.[^Deal-3]
+
 ## Appearances
 
 - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
@@ -130,6 +134,7 @@ Over the following years, the thrilling tale of Grahrk’s daring mission and th
 [^Deal-3]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Deal with a Demon]]" — [[Star Wars Tales 3|*Star Wars Tales* 3]]
 [^NEGC-4]: *[[The New Essential Guide to Characters]]*
 [^R40-5]: [[Star Wars (1998) 40|*Star Wars* (1998) 40]]
+[^Marvel-6]: [Star Wars Tales (1999) #3](https://www.marvel.com/comics/issue/53981/star_wars_tales_1999_3) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20200809181346/https://www.marvel.com/comics/issue/53981/star_wars_tales_1999_3))
 
 In other languages
 

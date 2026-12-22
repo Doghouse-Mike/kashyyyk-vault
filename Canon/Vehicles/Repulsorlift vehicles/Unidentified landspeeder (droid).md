@@ -1,8 +1,8 @@
 ---
 title: "Unidentified landspeeder (droid)"
 source: "https://starwars.fandom.com/wiki/Unidentified_landspeeder_(droid)"
-revision: 15723187
-archived: 2026-12-03
+revision: 15891267
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Landspeeders]]"
@@ -28,7 +28,7 @@ tags:
 
 A model of **[[Landspeeder|landspeeder]]** that was [[Pilot|piloted]] by an [[Unidentified astromech droid pilot|astromech droid]] on the [[Water|ice]] [[Planet|planet]] [[Pagodon]] around [[9 ABY]]. When the [[Mandalorian]] [[Bounty hunter|bounty hunter]] [[Din Djarin]] was hiring transport to his [[Starship|ship]], the *[[Razor Crest]],* from a [[Barlidan|Kubaz ferryman]], he was first offered this [[Droid|droid]]-piloted landspeeder.[^CH1-1]
 
-The [[Speeder|speeder]] had a gold color scheme, two turbines at the rear, a rounded, curved front and four passenger seats. There was also an [[Astromech socket|astromech socket]] for the astromech droid pilot. By then, it was in a good and well-maintained condition, as opposed to the [[M-335|speeder]] that Din ultimately hired.[^CH1-1]
+The [[Speeder|speeder]] had a gold color scheme, two turbines at the rear, a rounded, curved front and four passenger seats. There was also an [[Astromech socket|astromech socket]] for the astromech droid pilot. By then, it was in a good and well-maintained condition, as opposed to the [[M-335 landspeeder|speeder]] that Din ultimately hired.[^CH1-1]
 
 ## Appearances
 

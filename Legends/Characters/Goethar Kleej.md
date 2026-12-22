@@ -3,8 +3,8 @@ title: "Goethar Kleej"
 aliases:
   - "Goethar"
 source: "https://starwars.fandom.com/wiki/Goethar_Kleej"
-revision: 15768539
-archived: 2026-12-02
+revision: 15893625
+archived: 2026-12-21
 categories:
   - "[[Category - Duelists]]"
   - "[[Category - Enslaved individuals]]"
@@ -115,4 +115,4 @@ Goethar Kleej's first and only appearance was in the [[2009]] story arc of the [
 [^KOTOR40-DA2-3]: [[Knights of the Old Republic 40|*Knights of the Old Republic* 40]]
 [^TEA-4]: *[[The Essential Atlas]]*
 [^KOTOR46-D2-5]: [[Knights of the Old Republic 46|*Knights of the Old Republic* 46]]
-[^Faraway40-6]: [*Star Wars: Knights of the Old Republic #40*](https://www.farawaypress.com/comics/swknights/swkotor40.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211141755/https://www.farawaypress.com/comics/swknights/swkotor40.html))
+[^Faraway40-6]: [*Star Wars: Knights of the Old Republic #40*](https://www.farawaypress.com/comics/swknights/swkotor40.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141755/https://www.farawaypress.com/comics/swknights/swkotor40.html))

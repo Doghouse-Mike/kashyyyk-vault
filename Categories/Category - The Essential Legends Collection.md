@@ -1,16 +1,29 @@
 ---
 title: "Category:The Essential Legends Collection"
+aliases:
+  - "Category:The Essential Legends Collection"
+source: "https://starwars.fandom.com/wiki/Category:The_Essential_Legends_Collection"
+revision: 14351005
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends novels]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Books in *[[The Essential Legends Collection]]* series.
 
-# The Essential Legends Collection
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%94%E1%83%92%E1%83%94%E1%83%9C%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%AB%E1%83%98%E1%83%A0%E1%83%98%E1%83%97%E1%83%90%E1%83%93%E1%83%98_%E1%83%99%E1%83%9D%E1%83%9A%E1%83%94%E1%83%A5%E1%83%AA%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:The_Essential_Legends_Collection)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (23)
+## Pages in this category (25)
 
+- [[Category - Old Republic novels|Category:Old Republic novels]]
+- [[Category - The Essential Legends Collection audiobooks|Category:The Essential Legends Collection audiobooks]]
 - [[Dark Force Rising]]
 - [[Darth Bane - Dynasty of Evil|Darth Bane: Dynasty of Evil]]
 - [[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]

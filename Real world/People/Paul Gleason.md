@@ -1,8 +1,8 @@
 ---
 title: "Paul Gleason"
 source: "https://starwars.fandom.com/wiki/Paul_Gleason"
-revision: 15853679
-archived: 2026-12-02
+revision: 15895423
+archived: 2026-12-21
 categories:
   - "[[Category - Deceased actors]]"
   - "[[Category - Ewoks - The Battle for Endor actors]]"
@@ -11,12 +11,17 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|person] Paul Gleason
+> ![Paulgleason|250](https://static.wikia.nocookie.net/starwars/images/8/89/Paulgleason.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[1930s#1939\|1939]][^Mesothelioma-1] |
+> | Died | [[May 27]], [[2006]][^Mesothelioma-1] |
 > | **Career** | |
-> | Occupation | Actor[^Battle-for-Endor-1] |
+> | Occupation | Actor[^Battle-for-Endor-2] |
 
-**Paul Gleason** portrayed [[Jeremitt Towani]] in *[[Ewoks - The Battle for Endor|Ewoks: The Battle for Endor]]* ([[1985]]).[^Battle-for-Endor-1]
+**Paul Gleason** ([[1930s#1939|1939]]—[[May 27]], [[2006]])[^Mesothelioma-1] portrayed [[Jeremitt Towani]] in *[[Ewoks - The Battle for Endor|Ewoks: The Battle for Endor]]* ([[1985]]).[^Battle-for-Endor-2]
 
 ## Works
 
@@ -24,11 +29,12 @@ tags:
 
 | Year | Title | Contribution(s) |
 | --- | --- | --- |
-| [[1985]] | *[[Ewoks - The Battle for Endor\|Ewoks: The Battle for Endor]]* | [[Jeremitt Towani]][^Battle-for-Endor-1] |
+| [[1985]] | *[[Ewoks - The Battle for Endor\|Ewoks: The Battle for Endor]]* | [[Jeremitt Towani]][^Battle-for-Endor-2] |
 
 ## Notes and references
 
-[^Battle-for-Endor-1]: *[[Ewoks - The Battle for Endor|Ewoks: The Battle for Endor]]*
+[^Mesothelioma-1]: [Remembering Paul Gleason (1939-2006)](https://www.mesotheliomaguide.com/community/remembering-paul-gleason/) by Devin Golden on [Mesothelioma Guide](https://www.mesotheliomaguide.com) ([[May 28]], [[2013]]) ([backup link](https://web.archive.org/web/20250421141306/https://www.mesotheliomaguide.com/community/remembering-paul-gleason/))
+[^Battle-for-Endor-2]: *[[Ewoks - The Battle for Endor|Ewoks: The Battle for Endor]]*
 
 ## External links
 

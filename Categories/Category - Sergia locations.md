@@ -1,11 +1,18 @@
 ---
 title: "Category:Sergia locations"
+aliases:
+  - "Category:Sergia locations"
+source: "https://starwars.fandom.com/wiki/Category:Sergia_locations"
+revision: 15135985
+archived: 2026-12-22
+categories:
+  - "[[Category - Kalakan sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sergia locations
+This category is for locations on [[Sergia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

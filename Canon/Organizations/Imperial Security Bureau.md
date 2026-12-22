@@ -4,8 +4,8 @@ aliases:
   - "ISB"
   - "Imperial Security Office"
 source: "https://starwars.fandom.com/wiki/Imperial_Security_Bureau"
-revision: 15834631
-archived: 2026-12-02
+revision: 15896549
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Commission for the Preservation of the New Order organizations]]"
@@ -537,4 +537,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/%C4%B0mparatorluk_G%C3%BCvenlik_B%C3%BCrosu)
 
 - Related categories:
-- Imperial Security Bureau
+- [[Category - Imperial Security Bureau|Imperial Security Bureau]]

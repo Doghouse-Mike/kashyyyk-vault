@@ -1,8 +1,8 @@
 ---
 title: "Yoss"
 source: "https://starwars.fandom.com/wiki/Yoss"
-revision: 15687395
-archived: 2026-12-03
+revision: 15888943
+archived: 2026-12-21
 categories:
   - "[[Category - Canon cut content]]"
   - "[[Category - Gungans of unspecified race]]"

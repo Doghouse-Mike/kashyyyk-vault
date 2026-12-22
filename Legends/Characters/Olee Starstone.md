@@ -4,8 +4,8 @@ aliases:
   - "Olee"
   - "Starstone"
 source: "https://starwars.fandom.com/wiki/Olee_Starstone"
-revision: 15784073
-archived: 2026-12-02
+revision: 15905989
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -37,7 +37,7 @@ tags:
 > "*Does she ever stop?*"\
 > "*I haven't been able to find the off switch.*"
 >
-> ―[[Roan Shryne]] and [[Bol Chatak]] on [[Murkhana - Legends|Murkhana]]
+> ―[[Roan Shryne - Legends|Roan Shryne]] and [[Bol Chatak]] on [[Murkhana - Legends|Murkhana]]
 >
 
 **Olee Starstone** was a [[Gender - Legends|female]] [[Human - Legends|Human]] [[Padawan - Legends|Padawan]] who was trained first by the [[Jedi librarian - Legends|Jedi librarian]] [[Jocasta Nu - Legends|Jocasta Nu]] and later by [[Jedi Master - Legends|Jedi Master]] [[Bol Chatak]] during the waning [[Standard year - Legends|years]] of the [[Galactic Republic - Legends|Galactic Republic]]. She bore a blue [[Lightsaber - Legends|lightsaber]] and was physically fit, but her best skills were those of a researcher and historian, like her original Master.
@@ -48,7 +48,7 @@ tags:
 
 > "*Don't try to argue with her. She spent half her life in the Temple library polishing the busts of those Lost Twenty.*"
 >
-> ―[[Roan Shryne]] to [[Jula Shryne|his mother]] on Olee Starstone
+> ―[[Roan Shryne - Legends|Roan Shryne]] to [[Jula Shryne|his mother]] on Olee Starstone
 >
 
 Olee Starstone was accepted into the [[Jedi Order - Legends|Jedi Order]] and grew up in the [[Jedi Temple - Legends|Jedi Temple]], where she was selected as a Padawan of the [[Chief Librarian - Legends|Chief Librarian]], [[Jocasta Nu - Legends|Jocasta Nu]]. Starstone hoped to one day succeed Nu in her position amongst the [[Jedi Archives - Legends|Jedi Archives]]. Shortly before the [[First Battle of Geonosis - Legends|First Battle of Geonosis]], in [[22 BBY - Legends|22 BBY]], in an attempt to broaden her horizons, Starstone went on a mission to [[Eriadu - Legends|Eriadu]]. It was there that she first met [[Jedi Master - Legends|Master]] [[Bol Chatak]].[^Dark-Lord-The-Rise-of-Darth-Vader-1]
@@ -63,7 +63,7 @@ Olee Starstone was accepted into the [[Jedi Order - Legends|Jedi Order]] and gre
 
 In [[21 BBY - Legends|21 BBY]], at the behest of the [[Jedi High Council - Legends|Jedi Council]], Starstone was reassigned to Chatak, becoming her Padawan. The Council felt that athletic, skilled young [[Jedi - Legends|Jedi]] were needed more on the battlefield of the [[Clone Wars - Legends|Clone Wars]] than at the [[Jedi Temple - Legends|Jedi Temple]].[^Dark-Lord-The-Rise-of-Darth-Vader-1]
 
-Two years later, in [[19 BBY - Legends|19 BBY]], Starstone and Chatak were among six Jedi who traveled to [[Murkhana - Legends|Murkhana]], site of one of the many [[Outer Rim Sieges - Legends|Outer Rim Sieges]]. They were joined by Jedi Master [[Roan Shryne]], who, having lost his former [[Saras Loorne|Master]] and two Padawans during the war, had become disillusioned and bitter, while also losing much of his connection with [[The Force - Legends|the Force]]. [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] and [[Republic High Command - Legends|Republic High Command]] had decided that the policy of "winning the hearts and minds of the Separatists" was the most sound plan for taking Murkhana, having given the [[Corporate Alliance - Legends|Corporate Alliance]] several weeks to surrender for before launching their attack. During this time, however, the [[Confederacy of Independent Systems - Legends|Separatists]] used the opportunity to seed the atmosphere of the planet with [[Anti-laser aerosol|anti-laser aerosols]], which were designed to scatter [[Blaster - Legends|blaster]] fire.[^Dark-Lord-The-Rise-of-Darth-Vader-1]
+Two years later, in [[19 BBY - Legends|19 BBY]], Starstone and Chatak were among six Jedi who traveled to [[Murkhana - Legends|Murkhana]], site of one of the many [[Outer Rim Sieges - Legends|Outer Rim Sieges]]. They were joined by Jedi Master [[Roan Shryne - Legends|Roan Shryne]], who, having lost his former [[Saras Loorne|Master]] and two Padawans during the war, had become disillusioned and bitter, while also losing much of his connection with [[The Force - Legends|the Force]]. [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] and [[Republic High Command - Legends|Republic High Command]] had decided that the policy of "winning the hearts and minds of the Separatists" was the most sound plan for taking Murkhana, having given the [[Corporate Alliance - Legends|Corporate Alliance]] several weeks to surrender for before launching their attack. During this time, however, the [[Confederacy of Independent Systems - Legends|Separatists]] used the opportunity to seed the atmosphere of the planet with [[Anti-laser aerosol|anti-laser aerosols]], which were designed to scatter [[Blaster - Legends|blaster]] fire.[^Dark-Lord-The-Rise-of-Darth-Vader-1]
 
 Eventually, the [[Battle of Murkhana (Clone Wars)|Battle of Murkhana]] began, the conflict lasting over three weeks. Starstone and Chatak accompanied Shryne and [[Clone Commander - Legends|Clone Commander]] [[Salvo (clone trooper)|Salvo]] aboard a wing of [[Low Altitude Assault Transport - infantry - Legends|LAAT/i gunships]], departing from the [[Victory I-class Star Destroyer - Legends|Star Destroyer]] [[Gallant (Victory I-class)|*Gallant*]]. They assaulted a Corporate Alliance landing platform in [[Murkhana City - Legends|Murkhana City]], and once landed, began to fight across the city. Starstone, Chatak, and Shryne accompanied [[Ion Team]], a [[Clone commando - Legends|clone commando]] unit led by Captain [[Climber (clone)|Climber]], to the [[Deflector shield generator - Legends|deflector shield generator]] that protected the landing platform. During the fight to destroy the generator, Shryne saved Climber's life by lending him his lightsaber to kill an attacking [[Mercenary - Legends|mercenary]]. The group was successful, causing the landing platform to lose its defenses.[^Dark-Lord-The-Rise-of-Darth-Vader-1]
 

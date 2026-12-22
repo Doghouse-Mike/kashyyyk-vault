@@ -1,11 +1,18 @@
 ---
 title: "Category:Ontotho locations"
+aliases:
+  - "Category:Ontotho locations"
+source: "https://starwars.fandom.com/wiki/Category:Ontotho_locations"
+revision: 15135973
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Nembus sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ontotho locations
+This category is for locations on [[Ontotho]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Saponza"
 source: "https://starwars.fandom.com/wiki/Saponza"
-revision: 15052416
-archived: 2026-12-03
+revision: 15894341
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Canon articles]]"
@@ -51,7 +51,7 @@ At the time of the Galactic Civil War, Saponza was an older, yet broad-shouldere
 
 ## Behind the scenes
 
-Saponza (pronounced /[sə.ˈpæn.zə](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was created for *[[Star Wars - Commander|Star Wars: Commander]]*, a [[2014]] mobile strategy [[Star Wars video games|game]] by [[Disney Interactive]]. In the game, Saponza assists the player regardless of the player's affiliation.[^Gameplay-2]
+Saponza was created for *[[Star Wars - Commander|Star Wars: Commander]]*, a [[2014]] mobile strategy [[Star Wars video games|game]] by [[Disney Interactive]]. In the game, Saponza assists the player regardless of the player's affiliation.[^Gameplay-2]
 
 ## Appearances
 

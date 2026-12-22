@@ -1,15 +1,28 @@
 ---
 title: "Category:Fleets"
+aliases:
+  - "Category:Fleets"
+source: "https://starwars.fandom.com/wiki/Category:Fleets"
+revision: 11957693
+archived: 2026-12-21
+categories:
+  - "[[Category - Military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category subsumes known [[Fleet|fleets]] and fleet-like entities in the history of [[The galaxy|the galaxy]].
 
-# Fleets
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Flottenverb%C3%A4nde)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%9A%E1%83%9D%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Frotas)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Filolar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (107)
+## Pages in this category (130)
 
 - [[Abeloth's fleet]]
 - [[Alderaan Flotilla]]
@@ -22,6 +35,26 @@ tags:
 - [[Blackshackle]]
 - [[Burning Gear (flotilla)]]
 - [[Calian Fleet]]
+- [[Category - Alliance to Restore the Republic fleets|Category:Alliance to Restore the Republic fleets]]
+- [[Category - Confederacy of Independent Systems fleets|Category:Confederacy of Independent Systems fleets]]
+- [[Category - Confederation fleets|Category:Confederation fleets]]
+- [[Category - Corporate Sector Authority fleets|Category:Corporate Sector Authority fleets]]
+- [[Category - Darth Krayt's Galactic Empire fleets|Category:Darth Krayt's Galactic Empire fleets]]
+- [[Category - Empire-in-exile fleets|Category:Empire-in-exile fleets]]
+- [[Category - Family fleets|Category:Family fleets]]
+- [[Category - Fel Empire fleets|Category:Fel Empire fleets]]
+- [[Category - Galactic Alliance fleets|Category:Galactic Alliance fleets]]
+- [[Category - Galactic Republic fleets|Category:Galactic Republic fleets]]
+- [[Category - Hapan fleets|Category:Hapan fleets]]
+- [[Category - Imperial fleets|Category:Imperial fleets]]
+- [[Category - Merchant fleets|Category:Merchant fleets]]
+- [[Category - Moff Sarne's fleets|Category:Moff Sarne's fleets]]
+- [[Category - Navies|Category:Navies]]
+- [[Category - New Republic fleets|Category:New Republic fleets]]
+- [[Category - Planetary defense fleets|Category:Planetary defense fleets]]
+- [[Category - Resistance fleets|Category:Resistance fleets]]
+- [[Category - Sith Empire fleets|Category:Sith Empire fleets]]
+- [[Category - Yuuzhan Vong fleets|Category:Yuuzhan Vong fleets]]
 - [[Chadawan navy]]
 - [[Chiewab Amalgamated Pharmaceuticals exploratory fleet]]
 - [[Chiss Defense Fleet]]
@@ -55,6 +88,7 @@ tags:
 - [[Eternal Fleet]]
 - [[Exocron Combined Air-Space Fleet]]
 - [[Family fleet]]
+- [[Fenril Consortium fleet]]
 - [[Final Order]]
 - [[Flux Screw fleet]]
 - [[Free Spacers Fleet]]
@@ -65,6 +99,8 @@ tags:
 - [[Great Swarm]]
 - [[Greylark's fleet]]
 - [[Group One (Zsinj)]]
+- [[Group Three (Zsinj)]]
+- [[Group Two (Zsinj)]]
 - [[Hetzalian Refugee Fleet]]
 - [[Hook Talons]]
 - [[Hynestian royal fleet]]

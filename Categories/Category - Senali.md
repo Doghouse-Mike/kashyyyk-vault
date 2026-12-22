@@ -1,11 +1,17 @@
 ---
 title: "Category:Senali"
+aliases:
+  - "Category:Senali"
+source: "https://starwars.fandom.com/wiki/Category:Senali"
+revision: 551037
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Senali
+This category is for [[Senali (species)|Senali]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,14 @@
 ---
 title: "Category:Sources subpages"
+aliases:
+  - "Category:Sources subpages"
+source: "https://starwars.fandom.com/wiki/Category:Sources_subpages"
+revision: 15412053
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sources subpages
+Subpages that contains the Sources sections for extremely large articles. This category is automatically applied by {{SourcesPageHeader}}.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

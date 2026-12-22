@@ -1,8 +1,8 @@
 ---
 title: "May 2"
 source: "https://starwars.fandom.com/wiki/May_2"
-revision: 15706283
-archived: 2026-12-02
+revision: 15890356
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,7 +13,7 @@ tags:
 
 - [[1960s#1961|1961]] – [[Stephen Daldry]] is born.[^Stephen-Daldry-1]
 - [[1972]] – [[Dwayne Johnson]] is born.[^Dwayne-Johnson-2]
-- [[1974]] – [[Matt Berry]] is born.
+- [[1974]] – [[Matt Berry]] is born.[^Matt-Berry-3]
 - [[1979]] – [[Star Wars Weekly 62|*Star Wars Weekly* 62]] published.
 - [[1984]] – [[Return of the Jedi Weekly 46|*Return of the Jedi Weekly* 46]] published.
 - [[1992]] – *[[Heir to the Empire]]* paperback published.
@@ -45,6 +45,7 @@ tags:
 
 [^Stephen-Daldry-1]: [Stephen Daldry](https://www.britannica.com/biography/Stephen-Daldry) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20240528233827/https://www.britannica.com/biography/Stephen-Daldry))
 [^Dwayne-Johnson-2]: [Dwayne Johnson Biography: Film Actor, Athlete (1972–)](http://www.biography.com/people/dwayne-johnson-11818916) on [*Biography*](https://en.wikipedia.org/wiki/Biography_(TV_program%29#Biography.com) ([[December 12]], [[2017]]) ([backup link](https://web.archive.org/web/20171213142522/http://www.biography.com/people/dwayne-johnson-11818916))
+[^Matt-Berry-3]: [Matt Berry holds back tears as he turns 50 on final day filming What We Do in the Shadows](https://www.express.co.uk/showbiz/tv-radio/1895311/matt-berry-age-birthday-50-what-we-do-in-the-shadows-final-season) by Lucas Hill-Paul on [The *Daily Express*](https://en.wikipedia.org/wiki/Daily_Express) ([[May 3]], [[2024]]) ([backup link](https://web.archive.org/web/20260316010800/https://www.express.co.uk/showbiz/tv-radio/1895311/matt-berry-age-birthday-50-what-we-do-in-the-shadows-final-season))
 
 ## External links
 

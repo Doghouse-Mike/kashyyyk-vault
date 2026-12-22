@@ -4,8 +4,8 @@ aliases:
   - "Imperial officer's uniform/Legends"
   - "Imperial uniform"
 source: "https://starwars.fandom.com/wiki/Imperial_officer's_uniform/Legends"
-revision: 15801818
-archived: 2026-12-02
+revision: 15887990
+archived: 2026-12-21
 categories:
   - "[[Category - Apparel of the Galactic Empire]]"
   - "[[Category - Legends articles]]"
@@ -91,6 +91,7 @@ The **Imperial officer's uniform** was the formal standard-issue dress worn by [
 - [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
 - "[[Drone Alone]]" — [[Star Wars Comic 7.10|*Star Wars Comic* 7.10]]
 - [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+- *[[The Rise and Fall of Darth Vader]]*
 - "[[Operation - Pet Show|Operation: Pet Show]]" — *[[Twin Stars of Kira (sourcebook)|Twin Stars of Kira]]*
 
 ## Sources

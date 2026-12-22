@@ -1,11 +1,18 @@
 ---
 title: "Category:Brell Sediment locations"
+aliases:
+  - "Category:Brell Sediment locations"
+source: "https://starwars.fandom.com/wiki/Category:Brell_Sediment_locations"
+revision: 15178353
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by planetary region]]"
+  - "[[Category - Taris locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Brell Sediment locations
+This category is for **locations** in the [[Brell Sediment]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

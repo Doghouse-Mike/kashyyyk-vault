@@ -1,11 +1,16 @@
 ---
 title: "Category:Governors of Darth Krayt's Galactic Empire"
+aliases:
+  - "Category:Governors of Darth Krayt's Galactic Empire"
+source: "https://starwars.fandom.com/wiki/Category:Governors_of_Darth_Krayt's_Galactic_Empire"
+revision: 15599079
+archived: 2026-12-21
+categories:
+  - "[[Category - Bureaucrats of Darth Krayt's Galactic Empire]]"
+  - "[[Category - Imperial governors]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Governors of Darth Krayt's Galactic Empire
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

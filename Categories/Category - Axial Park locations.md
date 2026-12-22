@@ -1,11 +1,17 @@
 ---
 title: "Category:Axial Park locations"
+aliases:
+  - "Category:Axial Park locations"
+source: "https://starwars.fandom.com/wiki/Category:Axial_Park_locations"
+revision: 9246919
+archived: 2026-12-21
+categories:
+  - "[[Category - Coronet City locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Axial Park locations
+Locations within [[Axial Park]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

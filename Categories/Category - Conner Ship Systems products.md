@@ -1,11 +1,16 @@
 ---
 title: "Category:Conner Ship Systems products"
+aliases:
+  - "Category:Conner Ship Systems products"
+source: "https://starwars.fandom.com/wiki/Category:Conner_Ship_Systems_products"
+revision: 12002266
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Conner Ship Systems products
+This category is for products from [[Conner Ship Systems]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

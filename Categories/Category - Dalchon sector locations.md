@@ -1,15 +1,22 @@
 ---
 title: "Category:Dalchon sector locations"
+aliases:
+  - "Category:Dalchon sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Dalchon_sector_locations"
+revision: 14866008
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dalchon sector locations
+Locations in the [[Dalchon sector - Legends|Dalchon sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (42)
+## Pages in this category (44)
 
 - [[Arapia]]
 - [[Arapia system]]
@@ -19,6 +26,8 @@ tags:
 - [[Beta Rhama system - Legends|Beta Rhama system/Legends]]
 - [[Birjis system]]
 - [[Birjis system - Legends|Birjis system/Legends]]
+- [[Category - Mynos III locations|Category:Mynos III locations]]
+- [[Category - Orvax IV locations|Category:Orvax IV locations]]
 - [[Dalchon system]]
 - [[Dalchon system - Legends|Dalchon system/Legends]]
 - [[Derora]]

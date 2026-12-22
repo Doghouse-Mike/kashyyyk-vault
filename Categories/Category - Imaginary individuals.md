@@ -1,11 +1,20 @@
 ---
 title: "Category:Imaginary individuals"
+aliases:
+  - "Category:Imaginary individuals"
+source: "https://starwars.fandom.com/wiki/Category:Imaginary_individuals"
+revision: 14777111
+archived: 2026-12-22
+categories:
+  - "[[Category - Fictional characters]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who are nothing but figments of a character's imagination.
 
-# Imaginary individuals
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hayali_bireyler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

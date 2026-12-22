@@ -1,11 +1,17 @@
 ---
 title: "Category:Cracian thumpers"
+aliases:
+  - "Category:Cracian thumpers"
+source: "https://starwars.fandom.com/wiki/Category:Cracian_thumpers"
+revision: 5020244
+archived: 2026-12-21
+categories:
+  - "[[Category - Individual creatures by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cracian thumpers
+This category is for [[Cracian thumper|Cracian thumpers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

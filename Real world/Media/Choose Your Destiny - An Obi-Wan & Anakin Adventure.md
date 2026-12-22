@@ -4,8 +4,8 @@ aliases:
   - "Choose Your Destiny: An Obi-Wan & Anakin Adventure"
   - "Choose Your Destiny: An Obi-Wan and Anakin Adventure"
 source: "https://starwars.fandom.com/wiki/Choose_Your_Destiny:_An_Obi-Wan_&_Anakin_Adventure"
-revision: 15881739
-archived: 2026-12-02
+revision: 15888812
+archived: 2026-12-21
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Canon media]]"
@@ -36,7 +36,7 @@ tags:
 
 ***Choose Your Destiny: An Obi-Wan & Anakin Adventure*** is a [[Canon|canon]] adventure book written by [[Cavan Scott]] and illustrated by [[Elsa Charretier]], and it is the third novel in the *[[Star Wars - Choose Your Destiny|Star Wars: Choose Your Destiny]]* series. It was published by [[Disney–Lucasfilm Press]] on [[March 19]], [[2019]]. The story is set before the events of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], and it has over twenty possible outcomes, one of which is considered canonical. The book was first published on [[March 19]], [[2019]] by [[Disney–Lucasfilm Press]].[^Penguin-1]
 
-[[Choose Your Destiny - An Obi-Wan & Anakin Adventure (audiobook)|An audiobook adaption]] was also exclusively released as an Amazon [Alexa](https://en.wikipedia.org/wiki/Alexa) skill with an Amazon FreeTime Unlimited in 2019.[^2019-Scott-3] As of June [[2024]], the series' audiobooks are available with an [Amazon Kids+](https://en.wikipedia.org/wiki/Amazon_Prime) subscription.[^Skill-4] They can be accessed by saying "Alexa, start Star Wars Choose Your Destiny" or "Alexa, open Star Wars Choose Your Destiny." On [[February 12]], [[2026]],[^Audible-5] a new audiobook adaption was released as part of the Amazon [Audible](https://en.wikipedia.org/wiki/Audible) *[[Star Wars Audio Adventures]]* series under the title *[[Mission Stories - Obi-Wan & Anakin|Mission Stories: Obi-Wan & Anakin]]*, although it only adapts the [[Canon|canonical]] route of the original story. The the release of the audiobook was a surprise to Cavan Scott himself.[^2026-Scott-6]
+[[Choose Your Destiny - An Obi-Wan & Anakin Adventure (audiobook)|An audiobook adaption]] was also exclusively released as an Amazon [Alexa](https://en.wikipedia.org/wiki/Alexa) skill with an Amazon FreeTime Unlimited in 2019.[^2019-Scott-3] As of June [[2024]], the series' audiobooks are available with an [Amazon Kids+](https://en.wikipedia.org/wiki/Amazon_Prime) subscription.[^Skill-4] They can be accessed by saying "Alexa, start Star Wars Choose Your Destiny" or "Alexa, open Star Wars Choose Your Destiny." On [[February 12]], [[2026]],[^Audible-5] a new audiobook adaption was released as part of the Amazon [Audible](https://en.wikipedia.org/wiki/Audible) *[[Star Wars Audio Adventures]]* series under the title *[[Mission Stories - Obi-Wan & Anakin|Mission Stories: Obi-Wan & Anakin]]*, although it only adapts the [[Canon|canonical]] route of the original story. The release of the audiobook was a surprise to Cavan Scott himself.[^2026-Scott-6]
 
 ## Publisher's summary
 

@@ -3,8 +3,8 @@ title: "Charlotte Louise"
 aliases:
   - "Charlotte Louise Baker"
 source: "https://starwars.fandom.com/wiki/Charlotte_Louise"
-revision: 15826754
-archived: 2026-12-02
+revision: 15889928
+archived: 2026-12-21
 categories:
   - "[[Category - Puppeteers]]"
   - "[[Category - Rogue One - A Star Wars Story production staff]]"
@@ -170,7 +170,7 @@ Released [[April 29|one week later]],[^Trailer-News-39] she also was credited fo
 [^TLJ-7]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
 [^Encyclopedia-8]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^Solo-9]: *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*
-[^Twi-lek--10]: Charlotte Louise ([@RealCharLouise](https://twitter.com/RealCharLouise)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/RealCharLouise/status/1002263213776437249) on [[May 31]], [[2018]]): "My Twi'lek character from Solo: A Star Wars Story on the Star Wars Website ☺️👽" (screenshot)
+[^Twi-lek--10]: Charlotte Louise ([@RealCharLouise](https://twitter.com/RealCharLouise)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/RealCharLouise/status/1002263213776437249) on [[May 31]], [[2018]]): "My Twi'lek character from Solo: A Star Wars Story on the Star Wars Website ☺️👽" ([backup link](https://megalodon.jp/2026-1209-2216-39/https://x.com:443/RealCharLouise/status/1002263213776437249)) (screenshot)
 [^TROS-11]: Charlotte Louise Baker ([@charlotte\_louise\_baker](https://instagram.com/charlotte_louise_baker)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/B6SzDkYFLyS) on [[December 20]], [[2019]]): "So proud to share one of my creatures (LAZU LIRONA) from 🅁🄸🅂🄴 🄾🄵 🅂🄺🅈🅆🄰🄻🄺🄴🅁" ([backup link](https://megalodon.jp/2026-1030-2328-42/https://www.instagram.com:443/p/B6SzDkYFLyS)) (screenshot)
 [^TROSVD-12]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
 [^Charlu-Sisi-tweet-13]: Charlotte Louise ([@RealCharLouise](https://twitter.com/RealCharLouise)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/RealCharLouise/status/1210146150570967040) on [[December 26]], [[2019]]): "My CHARLU SISI creature in Rise of Skywalker Visual Dictionary" ([backup link](https://web.archive.org/web/20191226205658/https://twitter.com/RealCharLouise/status/1210146150570967040))

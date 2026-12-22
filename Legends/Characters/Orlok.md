@@ -4,8 +4,8 @@ aliases:
   - "Commander Orlok"
   - "Orlock"
 source: "https://starwars.fandom.com/wiki/Orlok"
-revision: 15364109
-archived: 2026-12-02
+revision: 15900590
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -75,7 +75,7 @@ While approaching Ackbar's position, however, the [[Unidentified Imperial Army p
 
 The Rebels reached Ackbar's crash site ahead of Orlok, though Solo was forced to set the *Millennium Falcon* down on the surface of a [[Mud lake|mud lake]], the only available landing spot. Before they could rescue the downed Mon Calamari, two giant [[Lake worm|lake worms]] emerged from the water and dragged the *Millennium Falcon* below in their grasp. The Rebels were able to swim to freedom on the shores of the lake but with the realization that they were now trapped on Daluuj without a [[Transport - Legends|transport]] and with Orlok's forces inexorably bearing down on them.[^Trap-1]
 
-Orlok's ground-skimmers soon hit a patch of dense fog, forcing the lead [[Scout - Legends|scout]] craft to stop in its approach. Angered, Orlok demanded to know why their progress had been halted. The lead craft's [[Unidentified Imperial Army pilot (lead ground-skimmer)|pilot]] reported echoes and distortions on their [[Scanner (disambiguation)|scanning]] equipment because of the fog and warned that proceeding further would only risk wrecking the vehicles or missing the Rebels' position. Not to be denied his opportunity, Orlok ordered the stalled craft to hold its position—he would be taking the lead himself.[^Trap-1]
+Orlok's ground-skimmers soon hit a patch of dense fog, forcing the lead [[Scout - Legends|scout]] craft to stop in its approach. Angered, Orlok demanded to know why their progress had been halted. The lead craft's [[Unidentified Imperial Army pilot (lead ground-skimmer)|pilot]] reported echoes and distortions on their scanning equipment because of the fog and warned that proceeding further would only risk wrecking the vehicles or missing the Rebels' position. Not to be denied his opportunity, Orlok ordered the stalled craft to hold its position—he would be taking the lead himself.[^Trap-1]
 
 However, Solo, Skywalker, and the [[Wookiee - Legends|Wookiee]] [[Chewbacca - Legends|Chewbacca]]—having set out from the Rebels' crash site together to slow the Imperials while Ackbar and his men worked to free the *Millennium Falcon* from the lake—ambushed the waiting lead ground-skimmer before Orlok could reach its position, neutralizing the craft's stormtroopers, but the commotion they made in the attack alerted Orlok and the main Imperial party. When the fog cleared away soon thereafter, opening the way for the rest of the Imperials to rush to the aid of their attacked comrades, Orlok devised a plan to instead gain the surprise advantage on the Rebels. He split his forces in two, sending the remaining two ground-skimmers forward and using the sound of their approaching [[Engine - Legends|engines]] to mask a large group of stormtroopers, led by Orlok, secretly taking up positions atop a nearby bluff.[^Trap-1]
 

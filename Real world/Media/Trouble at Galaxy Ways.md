@@ -1,8 +1,8 @@
 ---
 title: "Trouble at Galaxy Ways"
 source: "https://starwars.fandom.com/wiki/Trouble_at_Galaxy_Ways"
-revision: 14780896
-archived: 2026-12-03
+revision: 15899594
+archived: 2026-12-21
 categories:
   - "[[Category - 1992 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -79,3 +79,7 @@ Miscellanea
 [^GS-25-2]: *[[Star Wars Gamemaster Screen]]*, p. 25.
 [^Star-Wars-Gamemaster-Screen-3]: *[[Star Wars Gamemaster Screen]]*, pp. 25–26.
 [^GS-26-4]: *[[Star Wars Gamemaster Screen]]*, p. 26.
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Trouble_at_Galaxy_Ways)

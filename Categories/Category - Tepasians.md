@@ -1,11 +1,17 @@
 ---
 title: "Category:Tepasians"
+aliases:
+  - "Category:Tepasians"
+source: "https://starwars.fandom.com/wiki/Category:Tepasians"
+revision: 13653769
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tepasians
+This category contains individuals from the [[Planet|planet]] [[Tepasi]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

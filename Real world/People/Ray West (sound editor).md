@@ -3,15 +3,23 @@ title: "Ray West (sound editor)"
 aliases:
   - "Ray West"
 source: "https://starwars.fandom.com/wiki/Ray_West_(sound_editor)"
-revision: 15451017
-archived: 2026-12-02
+revision: 15893002
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Episode IV A New Hope production staff]]"
 kind: "People"
 tags:
   - fandom/starwars
 ---
-**Ray West** was an Oscar award winning sound editor. He was credited as being a Re-Recording Mixer on [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].[^ANH-1]
+> [!infobox|person] Ray West
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Died | [[February 17]], [[2016]][^Variety-1] |
+> | **Career** | |
+> | Occupation | Sound editor |
+
+**Ray West** (died [[February 17]], [[2016]])[^Variety-1] was an Oscar-winning sound editor. He was credited as being a Re-Recording Mixer on [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].[^ANH-2]
 
 ## Works
 
@@ -19,7 +27,7 @@ tags:
 
 | Year | Title | Contribution(s) |
 | --- | --- | --- |
-| [[1977]] | [[Star Wars - Episode IV A New Hope\|*Star Wars*: Episode IV *A New Hope*]] | Re-recording Mixer[^ANH-1] |
+| [[1977]] | [[Star Wars - Episode IV A New Hope\|*Star Wars*: Episode IV *A New Hope*]] | Re-recording Mixer[^ANH-2] |
 
 ## Sources
 
@@ -27,7 +35,8 @@ tags:
 
 ## Notes and references
 
-[^ANH-1]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+[^Variety-1]: [Ray West, Oscar-Winning 'Star Wars' Sound Mixer, Dies at 90](https://variety.com/2016/film/news/ray-west-dead-died-won-oscar-for-star-wars-sound-mixing-1201721179) on [*Variety*](https://en.wikipedia.org/wiki/Variety_(magazine%29) ([[March 2]], [[2016]]) ([backup link](https://web.archive.org/web/20221201135250/https://variety.com/2016/film/news/ray-west-dead-died-won-oscar-for-star-wars-sound-mixing-1201721179))
+[^ANH-2]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 
 ## External links
 

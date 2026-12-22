@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Takodana"
+aliases:
+  - "Category:Battles of Takodana"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Takodana"
+revision: 15434094
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Takodana system]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Takodana
+Battles, missions, conflicts, etc. on or around [[Takodana]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

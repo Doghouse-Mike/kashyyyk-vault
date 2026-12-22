@@ -4,8 +4,8 @@ aliases:
   - "Keelkana/Legends"
   - "Keeklana"
 source: "https://starwars.fandom.com/wiki/Keelkana/Legends"
-revision: 15003570
-archived: 2026-12-02
+revision: 15888849
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Dac]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -44,14 +44,16 @@ tags:
 
 ## Appearances
 
+- *[[Star Wars - Racer Revenge|Star Wars: Racer Revenge]]* (First appearance) (Statue only) ([[Retroactive continuity|Retcon]])
 - [[Star Wars - Clone Wars Cine-Manga|*Star Wars: Clone Wars* Cine-Manga]]
 - ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800)
 
-   *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]* — "[[Chapter 5 (Star Wars - Clone Wars)|Chapter 5]]" (First appearance)
+   *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]* — "[[Chapter 5 (Star Wars - Clone Wars)|Chapter 5]]" (First appearance before [[Retroactive continuity|retcon]])
 - *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]] (Tooth only)
 
 ## Sources
 
+- [[Star Wars - Racer Revenge - Prima's Official Strategy Guide|*Star Wars: Racer Revenge*: Prima's Official Strategy Guide]] ([[Retroactive continuity|Retcon]])
 - *[[Ultimate Sticker Book - Star Wars - Clone Wars|Ultimate Sticker Book: Star Wars: Clone Wars]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Squadrons Over Corellia]]* Card: [Keelkana Tooth](https://swg.fandom.com/wiki/Special:Redirect/file/Keelkana_Tooth_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Keelkana_Tooth_(card%29.JPG))

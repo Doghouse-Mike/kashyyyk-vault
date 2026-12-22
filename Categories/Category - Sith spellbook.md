@@ -1,11 +1,16 @@
 ---
 title: "Category:Sith spellbook"
+aliases:
+  - "Category:Sith spellbook"
+source: "https://starwars.fandom.com/wiki/Category:Sith_spellbook"
+revision: 13214547
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith books and documents]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith spellbook
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

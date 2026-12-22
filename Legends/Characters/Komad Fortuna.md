@@ -1,8 +1,8 @@
 ---
 title: "Komad Fortuna"
 source: "https://starwars.fandom.com/wiki/Komad_Fortuna"
-revision: 15774978
-archived: 2026-12-02
+revision: 15894072
+archived: 2026-12-21
 categories:
   - "[[Category - Hunters]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -69,6 +69,7 @@ In another dark side pathway, when Komad tells the player his plan to kill the k
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 
 ## Sources
 

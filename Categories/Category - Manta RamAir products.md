@@ -1,11 +1,16 @@
 ---
 title: "Category:Manta RamAir products"
+aliases:
+  - "Category:Manta RamAir products"
+source: "https://starwars.fandom.com/wiki/Category:Manta_RamAir_products"
+revision: 11040085
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Manta RamAir products
+This category is for products from [[Manta RamAir - Legends|Manta RamAir]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

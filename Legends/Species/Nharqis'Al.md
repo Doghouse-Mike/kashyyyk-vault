@@ -1,8 +1,8 @@
 ---
 title: "Nharqis'Al"
 source: "https://starwars.fandom.com/wiki/Nharqis'Al"
-revision: 15014973
-archived: 2026-12-02
+revision: 15897602
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of unspecified biology]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -14,7 +14,7 @@ kind: "Species"
 tags:
   - fandom/starwars
 ---
-The ***Nharqis'Al*** was said to be a hideous, mythical leviathan that supposedly dwelled inside the *[[Nharqis'I]]*.
+The ***Nharqis'Al*** was a hideous, mythical leviathan said to dwell within the *[[Nharqis'I]]*.
 
 ## Appearances
 

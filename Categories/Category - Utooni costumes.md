@@ -1,11 +1,16 @@
 ---
 title: "Category:Utooni costumes"
+aliases:
+  - "Category:Utooni costumes"
+source: "https://starwars.fandom.com/wiki/Category:Utooni_costumes"
+revision: 15373377
+archived: 2026-12-22
+categories:
+  - "[[Category - Hunters of the Outer Rim costumes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Utooni costumes
+This category is for [[Clothing|costumes]] worn by [[Utooni]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

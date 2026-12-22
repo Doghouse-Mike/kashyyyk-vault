@@ -3,8 +3,8 @@ title: "Vot Integrity"
 aliases:
   - "Vot Hallast"
 source: "https://starwars.fandom.com/wiki/Vot_Integrity"
-revision: 15835700
-archived: 2026-12-03
+revision: 15900757
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire senators]]"
@@ -31,6 +31,7 @@ tags:
 > | Gender | [[Gender\|Male]][^EOA-1] |
 > | Pronouns | He/him[^EOA-1] |
 > | Hair color | [[Color\|Black]] (whitened at the temples)[^EOA-1] |
+> | Eye color | Purple[^EOA-1] |
 > | Skin color | Pale violet[^EOA-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Empire]][^EOA-1]<br>• [[Imperial Senate]][^EOA-1] |
@@ -40,7 +41,7 @@ tags:
 > ―Vot Integrity
 >
 
-**Vot Integrity**, previously known as **Vot Hallast**, was a [[Lawyer|lawyer]] and [[Senator|senator]] for the [[Planet|planet]] [[Mirial]].[^EOA-1] Between [[6 BBY]] and [[5 BBY]],[^EOAdate-2] he headed the [[Galactic Judicial Oversight Committee]]. At the request of his friend [[Bail Prestor Organa|Bail Organa]], Integrity ensured that barrister [[Yulien Honor]] served on the defense of [[Inusagi massacre]] participant and imprisoned [[Partisans|Partisan]] [[Nankry]].[^EOA-1]
+**Vot Integrity**, previously known as **Vot Hallast**, was a [[Lawyer|lawyer]] and [[Senator|senator]] for the [[Planet|planet]] [[Mirial]].[^EOA-1] Between [[6 BBY]] and [[5 BBY]],[^EOAdate-2] he headed the [[Galactic Judicial Oversight Committee]]. At the request of his friend [[Bail Prestor Organa|Bail Organa]], Integrity ensured that barrister [[Yulien Honor]] served on the defense of imprisoned [[Partisans|Partisan]] and [[Inusagi massacre]] participant [[Nankry]].[^EOA-1]
 
 ## Behind the scenes
 

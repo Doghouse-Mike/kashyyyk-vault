@@ -1,11 +1,16 @@
 ---
 title: "Category:Sprocket costumes"
+aliases:
+  - "Category:Sprocket costumes"
+source: "https://starwars.fandom.com/wiki/Category:Sprocket_costumes"
+revision: 15411104
+archived: 2026-12-22
+categories:
+  - "[[Category - Hunters of the Outer Rim costumes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sprocket costumes
+[[Clothing|Costumes]] worn by [[Sprocket]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

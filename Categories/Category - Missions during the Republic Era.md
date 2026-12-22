@@ -1,18 +1,33 @@
 ---
 title: "Category:Missions during the Republic Era"
+aliases:
+  - "Category:Missions during the Republic Era"
+source: "https://starwars.fandom.com/wiki/Category:Missions_during_the_Republic_Era"
+revision: 15435787
+archived: 2026-12-22
+categories:
+  - "[[Category - Conflicts during the Republic Era]]"
+  - "[[Category - Missions by era]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for missions that took place during the [[Republic Era]] ([[1032 BBY]]–[[19 BBY]]).
 
-# Missions during the Republic Era
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%94%E1%83%9E%E1%83%9D%E1%83%A5%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%98%E1%83%A1%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (98)
+## Pages in this category (104)
 
 - [[Aid mission to Langston]]
 - [[Attempted kidnapping of Roo-Roo Page]]
+- [[Category - Assassinations during the Republic Era|Category:Assassinations during the Republic Era]]
+- [[Category - Missions during the High Republic Era|Category:Missions during the High Republic Era]]
+- [[Category - Missions of the Clone Wars|Category:Missions of the Clone Wars]]
+- [[Category - Missions of the Separatist Crisis|Category:Missions of the Separatist Crisis]]
 - [[Chase against a bounty hunter]]
 - [[Diplomatic mission to Bardotta]]
 - [[Diplomatic mission to Chandrila]]
@@ -57,6 +72,7 @@ tags:
 - [[Mission to Level 1325]]
 - [[Mission to Lotho Minor]]
 - [[Mission to Mathas]]
+- [[Mission to Mes Cavoli]]
 - [[Mission to Metagos]]
 - [[Mission to Moraband]]
 - [[Mission to Mortis]]
@@ -95,6 +111,7 @@ tags:
 - [[Rescue of Marg Krim's family]]
 - [[Rescue of Qui-Gon Jinn]]
 - [[Rescue of Ruug Quarnom]]
+- [[Rescue of Sawtooth]]
 - [[Rescue of Tarfful]]
 - [[Rescue of Wilmar]]
 - [[Rescue of Yoda]]

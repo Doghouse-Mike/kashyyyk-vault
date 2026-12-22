@@ -1,11 +1,16 @@
 ---
 title: "Category:Dawn of Defiance"
+aliases:
+  - "Category:Dawn of Defiance"
+source: "https://starwars.fandom.com/wiki/Category:Dawn_of_Defiance"
+revision: 8088827
+archived: 2026-12-21
+categories:
+  - "[[Category - Web adventures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dawn of Defiance
+Entries in the *[[Dawn of Defiance]]* campaign.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

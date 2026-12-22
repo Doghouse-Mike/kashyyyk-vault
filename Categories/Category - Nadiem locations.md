@@ -1,11 +1,18 @@
 ---
 title: "Category:Nadiem locations"
+aliases:
+  - "Category:Nadiem locations"
+source: "https://starwars.fandom.com/wiki/Category:Nadiem_locations"
+revision: 15311432
+archived: 2026-12-22
+categories:
+  - "[[Category - Baxel sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nadiem locations
+This category is for locations on [[Nadiem]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,8 +5,8 @@ aliases:
   - "The Mandalorian Chapter 7"
   - "The Reckoning"
 source: "https://starwars.fandom.com/wiki/Chapter_7:_The_Reckoning"
-revision: 15866734
-archived: 2026-12-02
+revision: 15898776
+archived: 2026-12-21
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Canon media]]"
@@ -197,7 +197,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorlift]]   - [[Repulsorcraft]]     - [[Troop transport]]       - [[K79-S80 Imperial Troop Transport]] - [[Speeder bike]]   - [[74-Z speeder bike]] - [[Starship]]   - [[Gunship]]     - [[ST-70 M-111 Razor Crest series\|ST-70 class Razor Crest M-111]]       - *[[Razor Crest]]*   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[Outland TIE fighter]] (First appearance)         - [[Gideon's Outland TIE fighter]] (First appearance) |
+| - [[Repulsorlift]]   - [[Repulsorcraft]]     - [[Troop transport]]       - [[K79-S80 Imperial Troop Transport]] - [[Speeder bike]]   - 74-series speeder bike     - [[74-Z speeder bike]] - [[Starship]]   - [[Gunship]]     - [[ST-70 M-111 Razor Crest series\|ST-70 class Razor Crest M-111]]       - *[[Razor Crest]]*   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[Outland TIE fighter]] (First appearance)         - [[Gideon's Outland TIE fighter]] (First appearance) |
 | --- |
 
 Weapons and technology
@@ -230,7 +230,7 @@ Miscellanea
 [^Chap7-5]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "**Chapter 7: The Reckoning**"
 [^Art-of-Mando-6]: [[The Art of Star Wars - The Mandalorian (Season One)|*The Art of Star Wars: The Mandalorian* Season One]]
 [^Disney-Gallery-Connections-7]: ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Disney Gallery - The Mandalorian|Disney Gallery: The Mandalorian]]* — "[[Connections (Disney Gallery - The Mandalorian)|Connections]]"
-[^DavidWCollins-Tweet-8]: [[David W. Collins]] ([@DavidWCollins](https://twitter.com/DavidWCollins)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DavidWCollins/status/1197954752274788352)): "It's true! Was lucky enough to perform voices in all 8 episodes of the #Mandalorian , including Stormtroopers, Jawas, and other various voices" (screenshot)
+[^DavidWCollins-Tweet-8]: [[David W. Collins]] ([@DavidWCollins](https://twitter.com/DavidWCollins)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DavidWCollins/status/1197954752274788352)): "It's true! Was lucky enough to perform voices in all 8 episodes of the #Mandalorian , including Stormtroopers, Jawas, and other various voices" ([backup link](https://web.archive.org/web/20191122192326/https://twitter.com/DavidWCollins/status/1197954752274788352)) (screenshot)
 [^Pracitcal-9]: ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Disney Gallery - The Mandalorian|Disney Gallery: The Mandalorian]]* — "[[Practical (Disney Gallery - The Mandalorian)|Practical]]"
 [^Pamm-10]: [[Pamm Riddle]] ([@pammriddlework](https://instagram.com/pammriddlework)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/CQ6_v6Vs9R0) on [[November 1]], [[2022]]): "A long time ago in a #Galaxy Far, Far away I got to play a #Rodian #BountyHunter in #TheMandalorian. You can see me in Season 1….Chapter One “The Mandalorian” in the #Cantina & Chapter Three “The Sin” where I get disintegrated by the #Mandalorian Chapter 7 “The Reckoning” you might see me in the crowd cheering #CaraDune on and in Season 2 Chapter 16 “The Rescue” in the Cantina when #Mando & #BobaFett meet up with #BoKatan Was a #DreamComeTrue 🙌🏼 #StarWars #Nevarro #DisneyPlus #Legacy #Wknuto🙏🏼" ([backup link](https://megalodon.jp/2026-1104-1054-14/https://www.instagram.com:443/p/CQ6_v6Vs9R0))
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Imperial Customs Corvettes"
+aliases:
+  - "Category:Imperial Customs Corvettes"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Customs_Corvettes"
+revision: 14095410
+archived: 2026-12-22
+categories:
+  - "[[Category - Corvettes]]"
+  - "[[Category - Rendili StarDrive products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Customs Corvettes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

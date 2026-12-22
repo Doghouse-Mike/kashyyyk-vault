@@ -1,8 +1,8 @@
 ---
 title: "Sinjan Outpost"
 source: "https://starwars.fandom.com/wiki/Sinjan_Outpost"
-revision: 14991589
-archived: 2026-12-03
+revision: 15890238
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic military bases]]"
   - "[[Category - Legends articles]]"
@@ -11,7 +11,7 @@ kind: "Locations"
 tags:
   - fandom/starwars
 ---
-The **Sinjan Outpost** was a [[Alliance to Restore the Republic - Legends|Rebel Alliance]] base on [[Sinjan]]. Its security was compromised by an [[Galactic Empire - Legends|Imperial]] [[Espionage droid|espionage droid]].
+The **Sinjan Outpost** was a [[Alliance to Restore the Republic - Legends|Rebel Alliance]] base on [[Sinjan]]. Its security was compromised by an [[Galactic Empire - Legends|Imperial]] [[Espionage droid - Legends|espionage droid]].
 
 ## Sources
 

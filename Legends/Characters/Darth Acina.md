@@ -4,8 +4,8 @@ aliases:
   - "Acina"
   - "Empress Acina"
 source: "https://starwars.fandom.com/wiki/Darth_Acina"
-revision: 15800528
-archived: 2026-12-02
+revision: 15898868
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Councilors]]"
   - "[[Category - Dark Lords of the Sith]]"
@@ -44,7 +44,7 @@ tags:
 > ―Empress Acina
 >
 
-**Darth Acina** was a [[Human - Legends|Human]] [[Gender - Legends|female]] [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] who ruled the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]] as [[Sith Emperor - Legends|Sith Empress]]. Prior to her accession, she was a member of the [[Dark Council]] and head of the [[Sphere of Technology]].
+**Darth Acina** was a [[Human - Legends|Human]] [[Gender - Legends|female]] [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] who ruled the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]] as [[Sith Emperor - Legends|Sith Empress]], succeeding [[Tenebrae|Emperor Vitiate]]. Prior to her accession, she was a member of the [[Dark Council]] and head of the [[Sphere of Technology]].
 
 Under her reign, the Sith Empire waged [[War against Zakuul|war]] against the [[Eternal Empire]] of [[Zakuul]]. Not long after Zakuul was [[Battle of Zakuul|overthrown]], she met her end at the hands of an [[Iokath]] [[Superweapon - Legends|superweapon]] that she had hoped to [[War on Iokath|claim]] for the Empire. She was thereafter succeeded by [[Darth Vowrawn]].
 
@@ -112,7 +112,7 @@ Empress Acina listens to Commander's victory speech.
 
 The Commander's Alliance proceeded to wage war against Vaylin, eventually striking her down. Unfortunately, that left the Eternal Throne empty, leading the [[GEMINI]] captains to revert to their basic programming and commanding the Eternal Fleet to bombard inhabited worlds indiscriminately. Acina issued an emergency distress call to the Alliance, who proceeded to claim the Eternal Throne and take control of the Eternal Fleet. Wary of the power the Eternal Alliance now possessed, Empress Acina began preparing her people for war even as cleanup continued on Dromund Kaas from the last Eternal Fleet bombardment.
 
-When the Empire received an anonymous intel regarding an immensely powerful superweapon on a recently rediscovered world of [[Iokath]], Acina sent a detachment of Imperial forces to secure the weapon. While on Iokath, Imperials encountered Republic forces who were after the same objective and were soon joined by the Eternal Alliance's Eternal Fleet. Acina sent Major Quinn as an ambassador to the Alliance Commander, with the orders to sabotage the meeting and escape should the Alliance turned against Empire. The Empress herself made a holocall and formally asked the Commander to side with the Empire against the Republic forces led by [[Supreme Commander (Republic)|Supreme Commander]] [[Jace Malcom]].
+When the Empire received an anonymous intel regarding an immensely powerful superweapon on a recently rediscovered world of [[Iokath]], Acina sent a detachment of Imperial forces to secure the weapon. While on Iokath, Imperials encountered Republic forces who were after the same objective and were soon joined by the Eternal Alliance's Eternal Fleet. Acina sent Major Quinn as an ambassador to the Alliance Commander, with the orders to sabotage the meeting and escape should the Alliance turned against Empire. The Empress herself made a holocall and formally asked the Commander to side with the Empire against the Republic forces led by [[Supreme Commander (Galactic Republic)|Supreme Commander]] [[Jace Malcom]].
 
 ![Acina assumes the Iokathi throne which kills her.|250](https://static.wikia.nocookie.net/starwars/images/a/ad/Darth_Acina_3.png/revision/latest/scale-to-width-down/800)
 
@@ -198,6 +198,12 @@ Acina will be debriefed on the whereabouts of [[Darth Malgus]] by [[Darth Rivix]
 
 After Malgus is defeated on [[Elom (planet) - Legends|Elom]], Acina will arrive to help restrain him with the Force and arrest him.[^Ruins-of-Nul-16]
 
+Acina, along with [[Darth Krovos]] and [[Darth Xarion]], later contact the Alliance Commander to discuss the burgeoning [[Mandalorian civil war (Third Galactic War)|Mandalorian civil war]] and [[Mandalore the Avenger|Mandalorian the Avenger’s]] inability to stop it. The Commander can choose to reveal Shae Vizla’s disappearance or cover it up, but either way the conversation is interrupted by an alert from [[Sa'har Kateen]], and Acina leaves unsatisfied with the Commander's answers.[^17]
+
+Acina appears in-person again in the *Master's Enigma* storyline, visiting the [[Alliance base|Alliance Base]] on Odessen. Escorted by Krovos, Xarion, Rivix, and the Imperial Fleet, Acina confronts the Commander about Shae Vizla's actions in freeing Darth Malgus. The confrontation eventually escalates when Acina orders the Commander to relinquish [[Darth Nul's holocron|Darth Nul's Holocron]]. After Krovos accuses the Commander of sabotaging it, Acina heeds her accusations and orders Odessen on lockdown, despite the Commander's protests. Acina and the Dark Council then depart, though Darth Rivix and [[Major - Legends|Major]] [[Anri]] stay behind to speak with the Commander.[^18]
+
+In *Legacy Reborn,* a furious Acina confronts the Alliance Commander after they disobey her orders and leave Odessen to meet with [[Darth Jadus]] with the help of a traitorous Darth Rivix. If the Commander is a saboteur for the Republic, Acina will out them when they attempt to defend their actions. The Empress threatens to arrest Commander, but is interrupted when the [[Mandalorian Trat'ade]] arrive to back the Commander up. A squadron of Mandalorians led by [[Arbiter (Mandalorians)|Arbiter]] [[Jekiah Ordo]] land and threaten to attack Acina and her forces unless they support the Commander in their efforts to stop Jadus and the [[Hidden Chain]] Mandalorians. Faced with the show of force, Acina relents, but threatens to deal with the Commander once the immediate threat is dealt with.[^19]
+
 ## Appearances
 
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* (First appearance)
@@ -206,6 +212,7 @@ After Malgus is defeated on [[Elom (planet) - Legends|Elom]], Acina will arrive 
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* (player-determined)
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* (player-determined)
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* (player-determined)
 
 ## Sources
 
@@ -237,7 +244,10 @@ After Malgus is defeated on [[Elom (planet) - Legends|Elom]], Acina will arrive 
 [^Jedi-Under-Siege-14]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* — Mission: "Jedi Under Siege" on Ossus
 [^Secrets-15]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* — Flashpoint: "Secrets of the Enclave"
 [^Ruins-of-Nul-16]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Flashpoint: "Ruins of Nul"
-[^Codex-17]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* — Codex: "Darth Acina"
+[^17]: ![SWTOR mini|60](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)<br>[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]] – Mission: "Desperate Defiance" on Odessen
+[^18]: ![SWTOR mini|60](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)<br>[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]] – Mission: "Master's Enigma" on Odessen
+[^19]: ![SWTOR mini|60](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)<br>[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]] – Mission: "Into the Shadows"
+[^Codex-20]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* — Codex: "Darth Acina"
 
 ## External links
 

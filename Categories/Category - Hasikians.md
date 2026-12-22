@@ -1,11 +1,17 @@
 ---
 title: "Category:Hasikians"
+aliases:
+  - "Category:Hasikians"
+source: "https://starwars.fandom.com/wiki/Category:Hasikians"
+revision: 7704793
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hasikians
+This category is for [[Hasikian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

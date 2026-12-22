@@ -3,8 +3,8 @@ title: "Data goggles/Legends"
 aliases:
   - "Data goggles/Legends"
 source: "https://starwars.fandom.com/wiki/Data_goggles/Legends"
-revision: 15798721
-archived: 2026-12-02
+revision: 15892057
+archived: 2026-12-21
 categories:
   - "[[Category - Communications]]"
   - "[[Category - Cybernetics]]"
@@ -58,6 +58,7 @@ Data goggles first appeared in [[1999]] with the release of [[Star Wars - Episod
 
    [Port Crowding Increases Virus Risks](https://web.archive.org/web/20040502071003/http://www.holonetnews.com/51/news/13411_3.html) — [[HoloNet News Vol. 531 51|*HoloNet News Vol. 531* #51]]  ([original site](http://www.holonetnews.com/51/news/13411_3.html) is defunct)
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]])
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Storm Over Ryloth]]"
 - "[[Deep Forest]]" — *[[Star Wars - Visionaries|Star Wars: Visionaries]]*
 - "[[Update]]" — [[Star Wars - The Clone Wars Comic 6.53|*Star Wars: The Clone Wars Comic* 6.53]]

@@ -1,8 +1,8 @@
 ---
 title: "Haidoral Prime"
 source: "https://starwars.fandom.com/wiki/Haidoral_Prime"
-revision: 15882033
-archived: 2026-12-02
+revision: 15897367
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire planets]]"
@@ -33,7 +33,7 @@ atmosphere:
 terrain:
   - "Crystalline mountains"
 points_of_interest:
-  - "[[Governor's mansion]]"
+  - "[[Governor's mansion (2)]]"
 other_species:
   - "Felinx"
   - "Human"
@@ -62,7 +62,7 @@ tags:
 > | Class | Terrestrial[^BTC-7] |
 > | Atmosphere | [[Atmosphere\|Type I]] (breathable)[^Atmosphere-8] |
 > | Terrain | [[Crystal\|Crystalline]] [[Mountain\|mountains]][^BTC-7] |
-> | Points of interest | [[Governor's mansion]][^BTC-7] |
+> | Points of interest | [[Governor's mansion (2)\|Governor's mansion]][^BTC-7] |
 > | **Societal information** | |
 > | Other species | • [[Felinx]][^BTC-7]<br>• [[Human]][^BTC-7] |
 > | Major cities | [[Haidoral Administrative Center One]][^BTC-7] |
@@ -77,7 +77,7 @@ tags:
 
 The [[Alliance to Restore the Republic|Rebel Alliance's]] [[61st Mobile Infantry]], also known as Twilight Company, [[Attack on Haidoral Prime|attacked]] Haidoral Prime in [[3 ABY]], overcoming its Imperial defenses and raiding the planet. During the conflict, rebel [[First Sergeant]] [[Hazram Namir]] and his [[Namir's squad|squad]] fought Imperial fire teams before meeting other rebel units at the central plaza of Haidoral's [[Haidoral Administrative Center One|capital city]], where a recruitment drive was held by Twilight Company.
 
-Chalis, believing her Imperial career was over, planned to defect to the [[Company|company]] and sent a secret message claiming there were rebel captives in her [[Governor's mansion|mansion]]. As a result, Namir's squad was sent to investigate. The unit infiltrated the mansion and [[Death|killed]] a number of guards before finding a makeshift tactical center with [[Imperial officer|Imperial officers]]. There, Chalis arrived and helped kill the [[Officer|officers]] before offering to defect to Twilight Company. The governor was subsequently [[Stun|stunned]] and taken back to the rest of the company, which left Haidoral Prime after.
+Chalis, believing her Imperial career was over, planned to defect to the [[Company|company]] and sent a secret message claiming there were rebel captives in her [[Governor's mansion (2)|mansion]]. As a result, Namir's squad was sent to investigate. The unit infiltrated the mansion and [[Death|killed]] a number of guards before finding a makeshift tactical center with [[Imperial officer|Imperial officers]]. There, Chalis arrived and helped kill the [[Officer|officers]] before offering to defect to Twilight Company. The governor was subsequently [[Stun|stunned]] and taken back to the rest of the company, which left Haidoral Prime after.
 
 ## Description
 
@@ -119,7 +119,7 @@ Everi Chalis (pictured) was appointed governor of Haidoral Prime as a punishment
 
 Around [[1 ABY]],[^1-ABY-12] during the [[Galactic Civil War]] between the Empire and the [[Alliance to Restore the Republic|Rebel Alliance]], [[Everi Chalis]], an [[Emissary|emissary]] to the [[Imperial Ruling Council]] and honorary [[Grand Architect of the New Order]], was appointed as [[Governor|governor]] of Haidoral. Her new position came as a punishment after [[Galactic Emperor|Emperor]] [[Darth Sidious|Palpatine]] blamed incompetence among the highest echelons of the Galactic Empire for the [[Battle of Yavin|destruction]] of the [[DS-1 Orbital Battle Station|Death Star]] [[Superweapon|superweapon]].[^BTC-7]
 
-During her time as governor, Chalis ruled from a [[Governor's mansion|mansion]] in the outskirts of Haidoral Administrative Center One. She believed that too many felinx were turning feral and hindering the city's reputation. Therefore, she ordered a [[Death|culling]] of the creatures. One resident named [[Corbo]] lost his felinx under Chalis's orders. However, the [[Emperor]] eventually chose to replace Chalis's staff with a number of [[Imperial Army]] [[Imperial officer|officers]], who policed the governor for [[Standard month|months]]. Around that time, a Haidoral resident named [[Roach]] was put into an Imperial detention center, the reasons largely involving her [[Spice|spice]] addiction. The sentence led her to have a grudge against Chalis and the Empire.[^BTC-7]
+During her time as governor, Chalis ruled from a [[Governor's mansion (2)|mansion]] in the outskirts of Haidoral Administrative Center One. She believed that too many felinx were turning feral and hindering the city's reputation. Therefore, she ordered a [[Death|culling]] of the creatures. One resident named [[Corbo]] lost his felinx under Chalis's orders. However, the [[Emperor]] eventually chose to replace Chalis's staff with a number of [[Imperial Army]] [[Imperial officer|officers]], who policed the governor for [[Standard month|months]]. Around that time, a Haidoral resident named [[Roach]] was put into an Imperial detention center, the reasons largely involving her [[Spice|spice]] addiction. The sentence led her to have a grudge against Chalis and the Empire.[^BTC-7]
 
 ### Even more changes in powers
 
@@ -230,7 +230,7 @@ Haidoral Prime first appeared in the [[2015]] novel *[[Battlefront - Twilight Co
 [^Slice-3]: [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]] ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map)) places the [[Haidoral Prime system]], and therefore Haidoral Prime itself, in the area of [[Realspace|space]] *[[Star Wars - The Galactic Explorer's Guide|Star Wars: The Galactic Explorer's Guide]]* identifies as [[The Slice|the Slice]].
 [^Galaxy-4]: [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]] ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map))
 [^EOTA-5]: *[[Reign of the Empire - Edge of the Abyss|Reign of the Empire: Edge of the Abyss]]*
-[^Ootmian-6]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]]. This assumes that the name "[[Ootmian Pabol]]," as used in *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*, applies to the [[Canon|canon]] [[Hyperspace route|hyperspace route]] depicted on the map that matches the depiction of the [[Star Wars Legends|*Star Wars* Legends]] [[Ootmian Pabol - Legends|route]] with the same name in *[[The Essential Atlas]]* per  [[Jason Fry]] ([@jasoncfry.bsky.social](https://bsky.app/profile/jasoncfry.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/jasoncfry.bsky.social/post/3lesrzmvktc2q) on [[January 3]], [[2025]]): "They are indeed the same. Same galaxy, same map. In the rare event something needs to be changed, it will be discussed." ([backup link](https://ghostarchive.org/archive/yFCnL)) (screenshot) (In response to: Hi @jasoncfry.bsky.social, was hoping you could confirm for Wookieepedia purposes that the hyperspace routes depicted on the Galaxy Map given out at Celebration are intended to be the same routes as in Legends. Sorry to bother, but would make our lives much easier to have it confirmed!)
+[^Ootmian-6]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]]. This assumes that the name "[[Ootmian Pabol]]," as used in *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*, applies to the [[Canon|canon]] [[Hyperspace route|hyperspace route]] depicted on the map that matches the depiction of the [[Star Wars Legends|*Star Wars* Legends]] [[Ootmian Pabol - Legends|route]] with the same name in *[[The Essential Atlas]]* per  [[Jason Fry]] ([@jasoncfry.bsky.social](https://bsky.app/profile/jasoncfry.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/jasoncfry.bsky.social/post/3lesrzmvktc2q) on [[January 3]], [[2025]]): "They are indeed the same. Same galaxy, same map. In the rare event something needs to be changed, it will be discussed." ([backup link](https://ghostarchive.org/archive/yFCnL)) (screenshot) (In response to: Hi @jasoncfry.bsky.social, was hoping you could confirm for Wookieepedia purposes that the hyperspace routes depicted on the Galaxy Map given out at Celebration are intended to be the same routes as in Legends. Sorry to bother, but would make our lives much easier to have it confirmed!)
 [^BTC-7]: *[[Battlefront - Twilight Company|Battlefront: Twilight Company]]*
 [^Atmosphere-8]: *[[Battlefront - Twilight Company|Battlefront: Twilight Company]]* establishes that Haidoral Prime had a breathable [[Atmosphere|atmosphere]] that [[Star Wars - Build the Millennium Falcon 43|*Star Wars: Build the Millennium Falcon* 43]] [[Secrets of Spaceflight|Secrets of Spaceflight: Types of Atmosphere]] classifies as Type I.
 [^Outlaws-9]: *[[Star Wars Outlaws]]*
@@ -256,4 +256,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Haidoral_Prime)
 
 - Related categories:
-- Haidoral Prime locations
+- [[Category - Haidoral Prime locations|Haidoral Prime locations]]

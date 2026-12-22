@@ -1,11 +1,18 @@
 ---
 title: "Category:Plants of Felucia"
+aliases:
+  - "Category:Plants of Felucia"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Felucia"
+revision: 14955016
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Outer Rim Territories]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Felucia
+This category is for [[Plant|plants]] of [[Felucia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

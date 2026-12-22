@@ -4,8 +4,8 @@ aliases:
   - "USW"
   - "Ultimate Star WArs"
 source: "https://starwars.fandom.com/wiki/Ultimate_Star_Wars"
-revision: 15864520
-archived: 2026-12-03
+revision: 15887138
+archived: 2026-12-21
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Canon media]]"
@@ -29,7 +29,7 @@ tags:
 > | Dimensions | 9 7/8" × 11 7/8"[^DK-1] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9781465436016 |
 
-***Ultimate Star Wars*** is a [[Canon|canon]] reference book written by [[Ryder Windham]], [[Tricia Barr]], [[Adam Bray]], and [[Daniel Wallace]], including a foreword by actor [[Anthony Daniels]], who plays [[C-3PO]] in various forms of *[[Star Wars]]* media. The book was released by [[Dorling Kindersley]] on [[April 28]], [[2015]], and on [[September 1]], 2015, a special edition with frame images, props, and behind-the-scenes shots of the cast and crew of [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]], as well as two [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]] behind-the-scenes prints was released. The reference book features info on characters, locations, weapons, and vehicles pulled from various corners of *Star Wars* canon.
+***Ultimate Star Wars*** is a [[Canon|canon]] reference book written by [[Ryder Windham]], [[Tricia Barr]], [[Adam Bray]], and [[Daniel Wallace]], including a foreword by actor [[Anthony Daniels]], who plays [[C-3PO]] in various forms of *[[Star Wars]]* media. The book was released by [[Dorling Kindersley]] on [[April 28]], [[2015]], and on [[September 1]], 2015, a special edition with frame images, props, and behind-the-scenes shots of the cast and crew of [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]], as well as two [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]] behind-the-scenes prints was released. The reference book features info on [[Category - Individuals|characters]], [[Category - Locations|locations]], [[Category - Weapons|weapons]], and [[Category - Vehicles|vehicles]] pulled from various corners of *Star Wars* canon.
 
 In [[October]] of [[2019]], an [[Ultimate Star Wars, New Edition|updated edition]] of the book, which featured info from [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]], [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]], [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], and *[[Star Wars Resistance]]*, was released.
 
@@ -177,7 +177,7 @@ Miscellanea
 [^TCW-LoG-11]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lair of Grievous]]"
 [^Pablo-Hidalgo-Twitterpablo1-12]: [[Pablo Hidalgo]] ([@pablohidalgo](https://twitter.com/pablohidalgo)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/pablohidalgo/status/710136823515881472)): "@LelalMekha It should be Kendal. Unfortunately, I think this stubborn typo made it's way into the Character Encyclopedia too." (screenshot) (content now obsolete)
 [^Jason-Fry-Cite-13]: [Wookieepedia, the Star Wars wiki](http://boards.theforce.net/posts/53103573) (post by jasonfry) on the [[Jedi Council Forums]]' Literature board ([[January 8]], [[2016]]): "To better fit the storytelling. Scipio was placed in the Core when nothing was known about it other than that it was the homeworld of Rush Clovis. A Core placement seemed to fit based on that, though it wasn't much to go on. When Clone Wars gave us stories actually set on Scipio, we saw that it was a critical IGBC world with a significant Muun presence, so it was moved to a location in the ORT near Muunilinst. Which makes \*far\*more sense than the Core. This change was actually made for Ultimate Star Wars -- note it says Scipio is in Albarrio sector, which is in the ORT. The region wasn't changed because of an editing mistake." (**[backup link](https://web.archive.org/web/20160220103244/https://boards.theforce.net/threads/wookieepedia-the-star-wars-wiki.20673016/page-111)**)
-[^Twitterpablo2-14]: [[Pablo Hidalgo]] ([@pablohidalgo](https://twitter.com/pablohidalgo)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/pablohidalgo/status/1089307723517186048)): "It was a mistake in Ultimate SW. Not sure if it was repeated. He never gave Lor the map. Lor helped Luke find Ahch-To, though." (screenshot) (content now obsolete)
+[^Twitterpablo2-14]: [[Pablo Hidalgo]] ([@pablohidalgo](https://twitter.com/pablohidalgo)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://web.archive.org/web/20190722122401/https://twitter.com/pablohidalgo/status/1089307723517186048)): "It was a mistake in Ultimate SW. Not sure if it was repeated. He never gave Lor the map. Lor helped Luke find Ahch-To, though."  ([original link](https://twitter.com/pablohidalgo/status/1089307723517186048) is obsolete) (screenshot)
 [^Book-People-15]: ***Ultimate Star Wars***, [The Book People Ltd](https://en.wikipedia.org/wiki/Book_People) edition
 
 ## External links
@@ -187,7 +187,7 @@ Miscellanea
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/Das_ultimative_Buch%23kanon)
+- [Deutsch](https://www.jedipedia.net/wiki/Das_ultimative_Buch_(2015%29)
 - [español](https://starwars.fandom.com/es/wiki/Universo_Star_Wars)
 - [français](https://starwars.fandom.com/fr/wiki/Ultimate_Star_Wars)
 - [한국어](https://starwars.fandom.com/ko/wiki/%EC%8A%A4%ED%83%80%EC%9B%8C%EC%A6%88_%EB%B0%B1%EA%B3%BC%EC%82%AC%EC%A0%84)

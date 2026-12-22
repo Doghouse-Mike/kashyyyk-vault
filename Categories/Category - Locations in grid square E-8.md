@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations in grid square E-8"
+aliases:
+  - "Category:Locations in grid square E-8"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_E-8"
+revision: 12075154
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations in grid square E-8
+This category is for astronomical locations or objects located in [[Standard Galactic Grid|grid]] square E-8.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

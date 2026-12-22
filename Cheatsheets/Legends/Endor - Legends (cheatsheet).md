@@ -138,7 +138,7 @@ tags:
 > **Imports:** None  
 > **Exports:** Foodstuffs, Medicinal goods  
 > **Major cities:** [[Bright Tree Village - Legends]], [[Hanging Moss Village]], [[Terak's Keep]], [[Happy Grove - Legends]], [[Red Bush Grove]]  
-> **Points of interest:** [[Death Star ruins - Legends]], [[Lightning Forest]], [[Molten Mountains]], [[Vacant Valley]], [[Lake Sui - Legends]]  
+> **Points of interest:** [[Death Star ruins - Legends]], [[Lightning Forest]], [[Molten Mountains]], [[Vacant Valley]], [[Lake Sui - Legends]], [[Category - Endor locations]]  
 
 ## Through the eras
 

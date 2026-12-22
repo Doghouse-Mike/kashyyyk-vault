@@ -1,11 +1,19 @@
 ---
 title: "Category:Gungan organizations"
+aliases:
+  - "Category:Gungan organizations"
+source: "https://starwars.fandom.com/wiki/Category:Gungan_organizations"
+revision: 12950660
+archived: 2026-12-21
+categories:
+  - "[[Category - Gungan culture]]"
+  - "[[Category - Organizations by species]]"
+  - "[[Category - Organizations of Naboo]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gungan organizations
+[[Gungan]] organizations.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

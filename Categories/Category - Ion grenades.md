@@ -1,11 +1,19 @@
 ---
 title: "Category:Ion grenades"
+aliases:
+  - "Category:Ion grenades"
+source: "https://starwars.fandom.com/wiki/Category:Ion_grenades"
+revision: 15633171
+archived: 2026-12-22
+categories:
+  - "[[Category - EMP demolitions]]"
+  - "[[Category - Grenades]]"
+  - "[[Category - Ion weaponry]]"
+kind: "Weapons"
+weapon_class: "Explosives"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ion grenades
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Sith Sabers"
+aliases:
+  - "Category:Sith Sabers"
+source: "https://starwars.fandom.com/wiki/Category:Sith_Sabers"
+revision: 12003459
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith in the Lost Tribe of Sith]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith Sabers
+[[Sith Saber|Sith Sabers]] in the [[Lost Tribe of Sith]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

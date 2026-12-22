@@ -1,8 +1,8 @@
 ---
 title: "Aries Tu"
 source: "https://starwars.fandom.com/wiki/Aries_Tu"
-revision: 15865880
-archived: 2026-12-02
+revision: 15904876
+archived: 2026-12-21
 categories:
   - "[[Category - CGCG employees]]"
 kind: "People"

@@ -3,8 +3,8 @@ title: "K-OB7"
 aliases:
   - "Kayo"
 source: "https://starwars.fandom.com/wiki/K-OB7"
-revision: 15002861
-archived: 2026-12-02
+revision: 15893623
+archived: 2026-12-21
 categories:
   - "[[Category - Class three droids]]"
   - "[[Category - Droids with he - him pronouns]]"
@@ -66,7 +66,7 @@ Rohlan Dyre soon figured out that the passengers and crew of the *Fillorean* did
 ## Notes and references
 
 [^KOTOR38-1]: [[Knights of the Old Republic 38|*Knights of the Old Republic* 38]]
-[^KOTOR38Notes-2]: [*Star Wars: Knights of the Old Republic #38*](https://www.farawaypress.com/comics/swknights/swkotor38.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200826073108/https://www.farawaypress.com/comics/swknights/swkotor38.html))
+[^KOTOR38Notes-2]: [*Star Wars: Knights of the Old Republic #38*](https://www.farawaypress.com/comics/swknights/swkotor38.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200826073108/https://www.farawaypress.com/comics/swknights/swkotor38.html))
 
 In other languages
 

@@ -4,8 +4,8 @@ aliases:
   - "Solo: A Star Wars Story Adaptation 5"
   - "Solo Adaptation 5"
 source: "https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story_Adaptation_5"
-revision: 15810254
-archived: 2026-12-03
+revision: 15887243
+archived: 2026-12-21
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Canon media]]"
@@ -106,7 +106,7 @@ Organisms
 
 Droid models
 
-| - [[Labor droid]] (Faceplate only)   - [[ASP-series labor droid]] (Faceplate only)     - [[ASP-2]] (Faceplate only) - [[Monster droid]] (Appears as a corpse) - [[Pilot droid]] (Appears as a corpse) |
+| - [[Labor droid]] (Faceplate only)   - [[ASP-series labor droid]] (Faceplate only)     - [[ASP-2 droid]] (Faceplate only) - [[Monster droid]] (Appears as a corpse) - [[Pilot droid]] (Appears as a corpse) |
 | --- |
 
 Events

@@ -1,11 +1,16 @@
 ---
 title: "Category:Easter Egg articles"
+aliases:
+  - "Category:Easter Egg articles"
+source: "https://starwars.fandom.com/wiki/Category:Easter_Egg_articles"
+revision: 15304422
+archived: 2026-12-21
+categories:
+  - "[[Category - In-universe articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Easter Egg articles
+These articles may or may not be canon, and appear as easter eggs in media.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

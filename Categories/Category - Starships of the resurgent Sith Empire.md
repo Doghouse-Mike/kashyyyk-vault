@@ -1,21 +1,34 @@
 ---
 title: "Category:Starships of the resurgent Sith Empire"
+aliases:
+  - "Category:Starships of the resurgent Sith Empire"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_resurgent_Sith_Empire"
+revision: 15304440
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith Empire (reconstituted)]]"
+  - "[[Category - Starships of the Sith]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starships of the [[Sith Empire (Post–Great Hyperspace War)|resurgent Sith Empire]].
 
-# Starships of the resurgent Sith Empire
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Vaisseaux_de_l%27Empire_Sith_Ressuscit%C3%A9)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (67)
+## Pages in this category (68)
 
 - [[Ambria's Fury]]
 - [[Archival Node 803-A]]
 - [[Ascendant Spear]]
 - [[Black Talon]]
 - [[Carnage]]
+- [[Category - Imperial shuttles|Category:Imperial shuttles]]
 - [[Cipher Nine's X-70B Phantom-class prototype]]
 - [[Darkness (battlecruiser)]]
 - [[Darth Immern's cruiser]]

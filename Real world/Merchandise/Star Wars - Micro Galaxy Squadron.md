@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Micro Galaxy Squadron"
   - "Micro Galaxy Squadron"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Micro_Galaxy_Squadron"
-revision: 15883252
-archived: 2026-12-03
+revision: 15887776
+archived: 2026-12-21
 categories:
   - "[[Category - Toy lines]]"
 kind: "Merchandise"
@@ -224,6 +224,7 @@ tags:
 - 0056A. [[Obi-Wan Kenobi's Eta-2 Actis-class interceptor|Obi-Wan Kenobi's Jedi Interceptor]] with [[Obi-Wan Kenobi]] and [[R4-P17]]
 - 0057A. [[Anakin Skywalker's Eta-2 Actis-class interceptor|Anakin Skywalker's Jedi Interceptor]] with [[Anakin Skywalker]] and [[R2-D2]]
 - 0078A. [[TIE - IN interceptor|TIE Interceptor]] with [[Imperial Starfighter Pilot|TIE Pilot]]
+- 0121A. [[Callahan's E-wing|Lt. Callahan's E-wing]] with [[Callahan]] and [[KE4-N4]]
 
 ### Starfighter Class
 
@@ -270,12 +271,12 @@ Droid models
 
 Canon droids
 
-| - [[Astromech droid]]   - [[BB-series astromech droid]]   - [[C-series]]     - [[C1-series astromech droid]]   - [[R-series]]     - [[R2-series astromech droid\|R2 series astromech droid]]     - [[R4 astromech droid]]       - [[R4-P Astromech]] |
+| - [[Astromech droid]]   - [[BB-series astromech droid]]   - [[C-series]]     - [[C1-series astromech droid]]   - [[R-series]]     - [[R2-series astromech droid\|R2 series astromech droid]]     - [[R4-series astromech droid\|R4 astromech droid]]       - [[R4-P Astromech]] |
 | --- |
 
 Legends droids
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R3-series astromech droid - Legends\|R3-series astromech droid]]     - [[R4 astromech droid - Legends\|R4 astromech droid]] |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R3-series astromech droid - Legends\|R3-series astromech droid]]     - [[R4-series astromech droid - Legends\|R4 astromech droid]] |
 | --- |
 
 Organizations and titles

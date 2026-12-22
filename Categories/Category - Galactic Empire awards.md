@@ -1,19 +1,31 @@
 ---
 title: "Category:Galactic Empire awards"
+aliases:
+  - "Category:Galactic Empire awards"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Empire_awards"
+revision: 12229448
+archived: 2026-12-21
+categories:
+  - "[[Category - Awards]]"
+  - "[[Category - Galactic Empire]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+These were **military decorations** awarded by the [[Galactic Empire]].
 
-# Galactic Empire awards
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk_%C3%B6d%C3%BClleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (47)
+## Pages in this category (50)
 
 - [['The belt'|"The belt"]]
 - [[Baron of the Empire]]
 - [[Baron of the Empire - Legends|Baron of the Empire/Legends]]
+- [[Category - Empire Day awards|Category:Empire Day awards]]
+- [[Category - TIE fighter medals|Category:TIE fighter medals]]
 - [[Combat Victory Accreditation]]
 - [[Crimson Star]]
 - [[Distinguished Flight Medal]]
@@ -21,6 +33,7 @@ tags:
 - [[Distinguished Medal of Imperial Honor]]
 - [[Distinguished Medal of Imperial Honor - Legends|Distinguished Medal of Imperial Honor/Legends]]
 - [[Emperor's Will (medal)]]
+- [[Employee of the Month]]
 - [[Galactic War on Insurgency medal]]
 - [[Gilded Sun]]
 - [[Hero of the Empire (award)]]

@@ -1,8 +1,8 @@
 ---
 title: "Who's Who in the Delegation of 2000"
 source: "https://starwars.fandom.com/wiki/Who's_Who_in_the_Delegation_of_2000"
-revision: 14760104
-archived: 2026-12-03
+revision: 15904837
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 articles and stories]]"
   - "[[Category - Star Wars Insider 85 articles]]"
@@ -58,7 +58,7 @@ Events
 
 Locations
 
-| - [[Colonies - Legends\|Colonies]]   - [[Sern sector - Legends\|Sern sector]]     - [[Ghorman - Legends\|Ghorman]]     - [[Sern Prime - Legends\|Sern Prime]] - [[Core Worlds - Legends\|Core Worlds]]   - [[Alderaan system - Legends\|Alderaan system]]     - [[Alderaan - Legends\|Alderaan]]   - [[Chandrila - Legends\|Chandrila]]     - [[Silver Sea - Legends\|Silver Sea]]   - [[Corellia - Legends\|Corellia]]   - [[Coruscant - Legends\|Coruscant]]     - [[Bail Organa's office - Legends\|Bail Organa's office]]     - [[Galaxies Opera House - Legends\|Galaxies Opera House]]     - [[Jedi Temple - Legends\|Jedi Temple]]     - [[Outlander Club - Legends\|Outlander Club]]     - [[Naboo Queen (restaurant)\|Padmé Amidala's apartment]]   - [[Humbarine sector - Legends\|Humbarine sector]]   - [[Kuat - Legends\|Kuat]] - [[Expansion Region - Legends\|Expansion Region]]   - [[Tynna - Legends\|Tynna]] - [[Inner Rim - Legends\|Inner Rim]]   - [[Wroona - Legends\|Wroona]] - [[Mid Rim - Legends\|Mid Rim]]   - [[Feenix - Legends\|Feenix]]   - [[Herdessa - Legends\|Herdessa]]   - [[Naboo - Legends\|Naboo]]     - [[Theed - Legends\|Theed]]   - [[Senex sector - Legends\|Senex sector]]     - [[Neelanon - Legends\|Neelanon]]   - [[Uyter - Legends\|Uyter]]     - [[Visdic]] - [[Outer Rim Territories - Legends\|Outer Rim Territories]]   - [[Brodo Asogi]]   - [[Dac - Legends\|Dac]]   - [[Geonosis - Legends\|Geonosis]]     - [[Petranaki arena (2)\|Petranaki arena]]   - [[Kanz sector - Legends\|Kanz sector]]     - [[Lorrd - Legends\|Lorrd]]   - [[Kestos Minor - Legends\|Kestos Minor]] |
+| - [[Colonies - Legends\|Colonies]]   - [[Sern sector - Legends\|Sern sector]]     - [[Ghorman - Legends\|Ghorman]]     - [[Sern Prime - Legends\|Sern Prime]] - [[Core Worlds - Legends\|Core Worlds]]   - [[Alderaan system - Legends\|Alderaan system]]     - [[Alderaan - Legends\|Alderaan]]   - [[Chandrila - Legends\|Chandrila]]     - [[Silver Sea - Legends\|Silver Sea]]   - [[Corellia - Legends\|Corellia]]   - [[Coruscant - Legends\|Coruscant]]     - [[Bail Organa's office - Legends\|Bail Organa's office]]     - [[Galaxies Opera House - Legends\|Galaxies Opera House]]     - [[Jedi Temple - Legends\|Jedi Temple]]     - [[Outlander Club - Legends\|Outlander Club]]     - [[Naboo Queen (restaurant)\|Padmé Amidala's apartment]]   - [[Humbarine sector - Legends\|Humbarine sector]]   - [[Kuat - Legends\|Kuat]] - [[Expansion Region - Legends\|Expansion Region]]   - [[Tynna - Legends\|Tynna]] - [[Inner Rim - Legends\|Inner Rim]]   - [[Wroona - Legends\|Wroona]] - [[Mid Rim - Legends\|Mid Rim]]   - [[Feenix - Legends\|Feenix]]   - [[Herdessa - Legends\|Herdessa]]   - [[Naboo - Legends\|Naboo]]     - [[Theed - Legends\|Theed]]   - [[Senex sector - Legends\|Senex sector]]     - [[Neelanon - Legends\|Neelanon]]   - [[Uyter - Legends\|Uyter]]     - [[Visdic territories]] - [[Outer Rim Territories - Legends\|Outer Rim Territories]]   - [[Brodo Asogi]]   - [[Dac - Legends\|Dac]]   - [[Geonosis - Legends\|Geonosis]]     - [[Petranaki arena (2)\|Petranaki arena]]   - [[Kanz sector - Legends\|Kanz sector]]     - [[Lorrd - Legends\|Lorrd]]   - [[Kestos Minor - Legends\|Kestos Minor]] |
 | --- |
 
 Organizations and titles
@@ -73,7 +73,7 @@ Sentient species
 
 Miscellanea
 
-| - [[Corellian Treaty]] (Mentioned only) - [[Lekku - Legends\|Lekku]] - [[Marriage - Legends\|Marriage]] (Mentioned only) - [[Molf]] (Mentioned only) - [[Petition of 2000]] - [[Sector Governance Decree - Legends\|Sector Governance Decree]] (Mentioned only) - [[The Force - Legends\|The Force]] (Mentioned only) |
+| - [[Clothing - Legends\|Clothing]]   - [[Hat - Legends\|Hat]]     - [[Kuati turban]] - [[Corellian Treaty]] (Mentioned only) - [[Lekku - Legends\|Lekku]] - [[Marriage - Legends\|Marriage]] (Mentioned only) - [[Molf]] (Mentioned only) - [[Petition of 2000]] - [[Sector Governance Decree - Legends\|Sector Governance Decree]] (Mentioned only) - [[The Force - Legends\|The Force]] (Mentioned only) |
 | --- |
 
 ## Notes and references

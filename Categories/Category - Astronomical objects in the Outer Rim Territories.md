@@ -1,15 +1,84 @@
 ---
 title: "Category:Astronomical objects in the Outer Rim Territories"
+aliases:
+  - "Category:Astronomical objects in the Outer Rim Territories"
+source: "https://starwars.fandom.com/wiki/Category:Astronomical_objects_in_the_Outer_Rim_Territories"
+revision: 15538488
+archived: 2026-12-21
+categories:
+  - "[[Category - Astronomical objects by location]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for astronomical objects located in the [[Outer Rim Territories]].
 
-# Astronomical objects in the Outer Rim Territories
+\
+Missing secondary region = 53
+
+- [[Anthus]]
+- [[Baes Logia]]
+- [[Bancar]]
+- [[Breta Yaga]]
+- [[Calgon]]
+- [[Chelleya]]
+- [[Chortose - Legends|Chortose/Legends]]
+- [[Corlaasi]]
+- [[Delemede - Legends|Delemede/Legends]]
+- [[Durollia]]
+- [[Duunir]]
+- [[Ebiwaan]]
+- [[Eczar]]
+- [[Gallshebbis Prime]]
+- [[Gerzob]]
+- [[Graveyard of Lost Ships]]
+- [[Gymelo]]
+- [[Laria]]
+- [[Mepha'as Prime]]
+- [[Narigus III]]
+- [[Nysza III]]
+- [[Pako Ramoon]]
+- [[Plesstil]]
+- [[Pulassas Minor]]
+- [[Purala IV]]
+- [[Ragnar VIII]]
+- [[Regellia]]
+- [[Rezi-9]]
+- [[Rior - Legends|Rior/Legends]]
+- [[Rocrin]]
+- [[Rseik]]
+- [[Rya]]
+- [[Salteract]]
+- [[Skustell - Legends|Skustell/Legends]]
+- [[Skynara]]
+- [[Spee]]
+- [[Stensen's Colony]]
+- [[Tarabba Prime - Legends|Tarabba Prime/Legends]]
+- [[The Home]]
+- [[Thorsgild]]
+- [[Till Chorios]]
+- [[Tulatharri Junction]]
+- [[Tureen VI]]
+- [[Tyne Albamon]]
+- [[Unidentified protoplanetary disk]]
+- [[Unidentified world (Almar system)]]
+- [[Varic]]
+- [[Veccacopia]]
+- [[Vinzen Neela 5]]
+- [[Wazta - Legends|Wazta/Legends]]
+- [[Xiunsrus]]
+- [[Yarkora homeworld]]
+- [[Yoberra]]
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9D%E1%83%91%E1%83%98%E1%83%94%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C4%B1%C5%9F_Halka_B%C3%B6lgeleri_astronomik_cisimleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (525)
+## Pages in this category (532)
 
 - [[Abrion Major - Legends|Abrion Major/Legends]]
 - [[Adarlon]]
@@ -87,6 +156,15 @@ tags:
 - [[Carrandar Secundus]]
 - [[Cassidode VI]]
 - [[Cataract of Moons]]
+- [[Category - Asteroid fields in the Outer Rim Territories|Category:Asteroid fields in the Outer Rim Territories]]
+- [[Category - Asteroids in the Outer Rim Territories|Category:Asteroids in the Outer Rim Territories]]
+- [[Category - Moons in the Outer Rim Territories|Category:Moons in the Outer Rim Territories]]
+- [[Category - Nebulae in the Outer Rim Territories|Category:Nebulae in the Outer Rim Territories]]
+- [[Category - Planetoids in the Outer Rim Territories|Category:Planetoids in the Outer Rim Territories]]
+- [[Category - Planets in the Outer Rim Territories|Category:Planets in the Outer Rim Territories]]
+- [[Category - Star clusters in the Outer Rim Territories|Category:Star clusters in the Outer Rim Territories]]
+- [[Category - Star systems in the Outer Rim Territories|Category:Star systems in the Outer Rim Territories]]
+- [[Category - Stars in the Outer Rim Territories|Category:Stars in the Outer Rim Territories]]
 - [[Cathar (location)]]
 - [[Celanon]]
 - [[Chanceuxi]]
@@ -417,7 +495,6 @@ tags:
 - [[Suraz 4]]
 - [[Suraz 5]]
 - [[Sva'leer]]
-- [[Svivren]]
 - [[Syned One]]
 - [[Syngia]]
 - [[Synistahg]]
@@ -440,7 +517,6 @@ tags:
 - [[Telos]]
 - [[Tempes]]
 - [[Terminus]]
-- [[Tessen]]
 - [[Thakwaa]]
 - [[Tharl]]
 - [[The Drift]]

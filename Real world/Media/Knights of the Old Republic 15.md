@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Knights of the Old Republic 15: Days of Fear, Part 3"
   - "Star Wars: Knights of the Old Republic 15: Days of Fear, Part 3"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_15"
-revision: 14908736
-archived: 2026-12-02
+revision: 15893541
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Legends media]]"
@@ -67,7 +67,7 @@ Upon the arrival of the Mandalorian fleet to [[Serroco]], the following line is 
 > ―Dallan Morvis
 >
 
-Author [[John Jackson Miller]] has explained in his online notes that the word "ecliptic" is meant to be the [astronomical term](https://en.wikipedia.org/wiki/Ecliptic),[^Faraway-3] and explains in the comments section that the italicization of the word was a mistake. According to him, it will be fixed in the issue's trade paperback.[^Faraway-comments-5]
+Author [[John Jackson Miller]] has explained in his online notes that the word "ecliptic" is meant to be the [astronomical term](https://en.wikipedia.org/wiki/Ecliptic), and explains in the comments section that the italicization of the word was a mistake.[^Faraway-3] It was later corrected in the trade paperback, *[[Star Wars - Knights of the Old Republic Volume 3 - Days of Fear, Nights of Anger|Star Wars: Knights of the Old Republic Volume 3: Days of Fear, Nights of Anger]]*.[^TPB-5]
 
 ## Media
 
@@ -145,14 +145,14 @@ Miscellanea
 
 [^Issue-1]: *Star Wars Knights of the Old Republic 15: Days of Fear, Part 3*
 [^DH-2]: [Star Wars: Knights of the Old Republic #15](https://www.darkhorse.com/Comics/14-396/Star-Wars-Knights-of-the-Old-Republic-15) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200523151152/https://www.darkhorse.com/Comics/14-396/Star-Wars-Knights-of-the-Old-Republic-15))
-[^Faraway-3]: [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
+[^Faraway-3]: [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
 [^Knights-of-the-Old-Republic-15-4]: ***Knights of the Old Republic* 15**
-[^Faraway-comments-5]: ["Zayne's luck gets worse"](https://www.farawaypress.com/Home/tabid/58/EntryID/73/Default.aspx) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20071101101152/https://www.farawaypress.com/Home/tabid/58/EntryID/73/Default.aspx))
+[^TPB-5]: *[[Star Wars - Knights of the Old Republic Volume 3 - Days of Fear, Nights of Anger|Star Wars: Knights of the Old Republic Volume 3: Days of Fear, Nights of Anger]]*
 
 ## External links
 
 - [Star Wars: Knights of the Old Republic #15](https://www.darkhorse.com/Comics/14-396/Star-Wars-Knights-of-the-Old-Republic-15) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200523151152/https://www.darkhorse.com/Comics/14-396/Star-Wars-Knights-of-the-Old-Republic-15))
-- [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
+- [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
 
 In other languages
 

@@ -1,11 +1,22 @@
 ---
 title: "Category:Marvel Illustrated Books"
+aliases:
+  - "Category:Marvel Illustrated Books"
+source: "https://starwars.fandom.com/wiki/Category:Marvel_Illustrated_Books"
+revision: 14196693
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends trade paperbacks]]"
+  - "[[Category - Marvel Comics trade paperbacks]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for *[[Marvel Comics|Marvel Illustrated Books]]*.
 
-# Marvel Illustrated Books
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Marvel_Illustrated_Books)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

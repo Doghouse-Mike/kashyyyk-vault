@@ -4,8 +4,8 @@ aliases:
   - "Hibi"
   - "Unidentified Ardennian (Shade)"
 source: "https://starwars.fandom.com/wiki/Hibi_Esuufa"
-revision: 15880696
-archived: 2026-12-02
+revision: 15888246
+archived: 2026-12-21
 categories:
   - "[[Category - Ardennians]]"
   - "[[Category - Canon articles]]"
@@ -71,3 +71,7 @@ Hibi appears in the [[Star Wars video games|video game]] *[[Star Wars - Galactic
 [^Galactic-Racer-2]: *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
 [^Sound-3]: ![GalacticRacer-Logo|57](https://static.wikia.nocookie.net/starwars/images/2/28/GalacticRacer-Logo.png/revision/latest/scale-to-width-down/800) [Sounds of the Galactic League – Hibi](https://www.starwarsgalacticracer.com/news/sounds-of-the-galactic-league-hibi) on *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*'s [official website](https://starwarsgalacticracer.com) ([backup link](https://web.archive.org/web/20260925202043/https://www.starwarsgalacticracer.com/news/sounds-of-the-galactic-league-hibi)) ([YouTube video](https://web.archive.org/web/20260925202218/https://www.youtube.com/watch?v=DKo2Ro6I62w))
 [^SoundsHibi-4]: ![GalacticRacer-Logo|57](https://static.wikia.nocookie.net/starwars/images/2/28/GalacticRacer-Logo.png/revision/latest/scale-to-width-down/800) [[Under the Hood with Hibi]]: [Episode 1: Landspeeders](https://www.starwarsgalacticracer.com/news/under-the-hood-with-hibi-episode-1-landspeeders) on *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*'s [official website](https://starwarsgalacticracer.com) ([backup link](https://web.archive.org/web/20260824173426/https://www.starwarsgalacticracer.com/news/under-the-hood-with-hibi-episode-1-landspeeders)) ([YouTube video](https://web.archive.org/web/20260807170337/https://www.youtube.com/watch?v=IyE4NdiEDAk))
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%92%E3%83%93%E3%83%BC%E3%83%BB%E3%82%A8%E3%82%B9%E3%83%BC%E3%83%95%E3%82%A1)

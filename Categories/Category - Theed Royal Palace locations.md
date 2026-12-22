@@ -1,11 +1,17 @@
 ---
 title: "Category:Theed Royal Palace locations"
+aliases:
+  - "Category:Theed Royal Palace locations"
+source: "https://starwars.fandom.com/wiki/Category:Theed_Royal_Palace_locations"
+revision: 6076905
+archived: 2026-12-22
+categories:
+  - "[[Category - Theed locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Theed Royal Palace locations
+Locations in or on the grounds of the [[Theed Royal Palace - Legends|Theed Royal Palace]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

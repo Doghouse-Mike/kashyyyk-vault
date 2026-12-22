@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Piryn Shar sector"
+aliases:
+  - "Category:Battles in the Piryn Shar sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Piryn_Shar_sector"
+revision: 15431209
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Expansion Region]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Piryn Shar sector
+Battles in the [[Piryn Shar sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

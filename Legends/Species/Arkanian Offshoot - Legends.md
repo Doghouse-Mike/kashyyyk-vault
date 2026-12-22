@@ -6,8 +6,8 @@ aliases:
   - "Offshoot"
   - "Offshoot Arkanian"
 source: "https://starwars.fandom.com/wiki/Arkanian_Offshoot/Legends"
-revision: 15794418
-archived: 2026-12-02
+revision: 15902375
+archived: 2026-12-21
 categories:
   - "[[Category - Arkanian culture]]"
   - "[[Category - Colonies sentient species]]"

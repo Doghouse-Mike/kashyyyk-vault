@@ -3,8 +3,8 @@ title: "Koiogra system/Legends"
 aliases:
   - "Koiogra system/Legends"
 source: "https://starwars.fandom.com/wiki/Koiogra_system/Legends"
-revision: 15143700
-archived: 2026-12-02
+revision: 15890284
+archived: 2026-12-21
 categories:
   - "[[Category - Grohl sector locations]]"
   - "[[Category - Legends articles]]"
@@ -45,7 +45,7 @@ tags:
 
 The **Koiogra system** was located in the [[Grohl sector - Legends|Grohl sector]][^EAOC-1] within [[The Slice - Legends|the Slice]] portion of[^TEA-2] the [[Outer Rim Territories - Legends|Outer Rim Territories]].[^EAOC-1] It was situated on the [[Super-hyperroute - Legends|super-hyperroute]] known as the [[Triellus Trade Route - Legends|Triellus Trade Route]], which linked it to the [[Molavar system - Legends|Molavar]] and [[Piroket system - Legends|Piroket systems]].[^TEA-2]
 
-By [[3637 BBY]],[^Date-3] the [[Human - Legends|Human]] [[Republic Navy - Legends|Republic Navy]] [[Slicer - Legends|slicer]] [[Kendra Novar]], who hailed from the Koiogra [[Star system - Legends|system]], popularized the naming of the [[Starship - Legends|starship]] maneuver known as the [[Koiogran turn]] after her home system.[^Codex-4] By the [[Time - Legends|time]] of Imperial [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn's]] [[Thrawn campaign|campaign]] against the [[New Republic - Legends|New Republic]] in [[9 ABY - Legends|9 ABY]], the Koiogra system lay in [[Realspace - Legends|space]] affiliated with [[Thrawn's confederation]] of Imperial factions.[^TEA-2]
+By [[3637 BBY]],[^Date-3] the [[Human - Legends|Human]] [[Republic Navy - Legends|Republic Navy]] [[Slicer - Legends|slicer]] [[Kendra Novar]], who hailed from the Koiogra [[Star system - Legends|system]], popularized the naming of the [[Starship - Legends|starship]] maneuver known as the [[Koiogran turn - Legends|Koiogran turn]] after her home system.[^Codex-4] By the [[Time - Legends|time]] of Imperial [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn's]] [[Thrawn campaign|campaign]] against the [[New Republic - Legends|New Republic]] in [[9 ABY - Legends|9 ABY]], the Koiogra system lay in [[Realspace - Legends|space]] affiliated with [[Thrawn's confederation]] of Imperial factions.[^TEA-2]
 
 ## Behind the scenes
 

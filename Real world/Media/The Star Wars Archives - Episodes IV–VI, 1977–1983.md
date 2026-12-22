@@ -5,10 +5,12 @@ aliases:
   - "The Star Wars Archives: Episodes IV-VI 1977-1983"
   - "The Star Wars Archives: Episodes IV-VI, 1977-1983"
 source: "https://starwars.fandom.com/wiki/The_Star_Wars_Archives:_Episodes_IV–VI,_1977–1983"
-revision: 15691081
-archived: 2026-12-03
+revision: 15897034
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 releases]]"
+  - "[[Category - 2020 releases]]"
+weight: "3.93 kg (later printing); 1.46 kg (\"45th Ed.\")"
 kind: "Media"
 tags:
   - fandom/starwars
@@ -22,12 +24,15 @@ tags:
 > | Author(s) | [[Paul Duncan]] |
 > | **Publication information** | |
 > | Publisher | [[TASCHEN]] |
-> | Release date | • [[November 27]], [[2018]] (UK)[^Amazon-UK-1]<br>• [[December 15]], 2018 (US)[^Amazon-US-2] |
+> | Release date | • [[November 14]], [[2018]] (UK)[^Amazon-UK-1]<br>• [[December 15]], 2018 (US)[^Amazon-US-2]<br>• [[October 13]], [[2020]] ("45th Ed.")[^Amazon-45th-3] |
 > | Media type | Hardcover |
-> | Pages | 604 |
+> | Pages | • 604 (standard edition)[^Amazon-UK-1]<br>• 512 ("45th Ed.")[^Taschen-45th-4] |
+> | Dimensions | • 41.1 x 7.3 x 30 cm (first printing)[^Amazon-UK-1]<br>• 33.7 x 24.6 cm (later printing)[^Taschen-5]<br>• 15.6 x 21.7 cm ("45th Ed.")[^Taschen-45th-4] |
+> | Weight | • 3.93 kg (later printing)[^Taschen-5]<br>• 1.46 kg ("45th Ed.")[^Taschen-45th-4] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9783836563406 |
+> | Followed by | *[[The Star Wars Archives - Episodes I–III, 1999–2005\|The Star Wars Archives: Episodes I–III, 1999–2005]]* |
 
-***The Star Wars Archives: Episodes IV–VI, 1977–1983*** is a reference book based on the *[[Star Wars]]* [[Original trilogy|original trilogy]]. It was written by [[Paul Duncan]] and published by [[TASCHEN]] on [[December 15]], [[2018]]. The book was followed by *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]* in [[2020]].
+***The Star Wars Archives: Episodes IV–VI, 1977–1983*** is a reference book based on the *[[Star Wars]]* [[Original trilogy|original trilogy]]. It was written by [[Paul Duncan]] and published by [[TASCHEN]] on [[December 15]], [[2018]]. The book was followed by *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]* in [[2020]]. A shorter, reformatted version with 512 instead of 604 pages was also later released with the title "45th Ed." on [[October 13]], [[2020]]. The book was followed by Duncan's *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]* in [[2020]].
 
 ## Publisher's summary
 
@@ -46,9 +51,10 @@ Made with the full cooperation of George Lucas and Lucasfilm, this first volume 
 
 ### Editions
 
-- ISBN 9783836563406; [[December 15]], [[2018]]; [[TASCHEN]]; US hardcover[^Amazon-US-2]
-- ISBN 9783836581172; [[October 13]], [[2020]]; TASCHEN; US hardocver
-- ISBN 9783836598194; [[September 3]], [[2024]]; TASCHEN; US hardocver
+- ISBN 9783836563406; [[November 14]], [[2018]]; [[TASCHEN]]; UK hardcover[^Amazon-UK-1]
+- ISBN 9783836563406; [[December 15]], 2018; TASCHEN; US hardcover[^Amazon-US-2]
+- ISBN 9783836581172; [[October 13]], [[2020]]; TASCHEN; 45th Edition[^Amazon-45th-3]
+- ISBN 9783836598194;[^Taschen-5] [[September 3]], [[2024]]; TASCHEN; US hardcover, later printing[^Taschen-5]
 
 ## Appearances
 
@@ -121,6 +127,7 @@ Media
 
 - [*The Star Wars Archives* Author Paul Duncan on George Lucas and the Making of a Universe](https://web.archive.org/web/20191108095445/https://www.starwars.com/news/the-star-wars-archives) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-star-wars-archives) is obsolete)
 - *[[The Star Wars Show]]*: [Author Paul Duncan Talks Star Wars Archives, Plus Celebration Exclusives First Look!](https://www.youtube.com/watch?v=h8fsv6u0-lQ) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20190610115227/https://www.youtube.com/watch?v=h8fsv6u0-lQ)) ([Posted on StarWars.com](https://web.archive.org/web/20190407010923/https://www.starwars.com/video/author-paul-duncan-talks-star-wars-archives-plus-celebration-exclusives-first-look))
+- [10 Things We Learned from *The Star Wars Archives 1999-2005*](https://www.starwars.com/news/10-things-we-learned-from-the-star-wars-archives-1999-2005) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20201210213800/https://www.starwars.com/news/10-things-we-learned-from-the-star-wars-archives-1999-2005))
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Launchpad]]" — [[Star Wars Insider 200|*Star Wars Insider* 200]]
@@ -129,10 +136,14 @@ Media
 
 [^Amazon-UK-1]: [THE STAR WARS ARCHIVES: 1977–1983 - 0 - ENG](https://www.amazon.co.uk/Star-Wars-Archives-1977-1983/dp/3836563401) on [Amazon.co.uk](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20210212011225/https://www.amazon.co.uk/Star-Wars-Archives-1977-1983/dp/3836563401))
 [^Amazon-US-2]: [The Star Wars Archives: 1977-1983](https://www.amazon.com/Star-Wars-Archives-1977-1983/dp/3836563401) on [Amazon.com](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20210212011225/https://www.amazon.com/Star-Wars-Archives-1977-1983/dp/3836563401))
+[^Amazon-45th-3]: [The Star Wars Archives: 1977–1983. 45th Ed. (45th Edition)](https://www.amazon.com/Star-Wars-Archives-1977-1983-Anniversary/dp/3836581175) on [Amazon.com](https://en.wikipedia.org/wiki/Amazon_(company%29) (**[backup link](https://web.archive.org/web/20261103132043/https://www.amazon.com/Star-Wars-Archives-1977-1983-Anniversary/dp/3836581175)**)
+[^Taschen-45th-4]: [The Star Wars Archives. 1977–1983. 45th Ed.](https://www.taschen.com/en/books/film/43957/the-star-wars-archives-1977-1983-45th-ed) on [[TASCHEN]]'s [official website](https://www.taschen.com) ([backup link](https://web.archive.org/web/20260606050320/https://www.taschen.com/en/books/film/43957/the-star-wars-archives-1977-1983-45th-ed))
+[^Taschen-5]: [The Star Wars Archives. 1977–1983](https://www.taschen.com/en/books/film/41417/the-star-wars-archives-1977-1983) on [[TASCHEN]]'s [official website](https://www.taschen.com) ([backup link](https://web.archive.org/web/20261123082413/https://www.taschen.com/en/books/film/41417/the-star-wars-archives-1977-1983))
 
 ## External links
 
-- [The Star Wars Archives. 1977–1983](https://www.taschen.com/pages/en/catalogue/film/all/01170/facts.the_star_wars_archives_19771983.htm) on [[TASCHEN]]'s [official website](https://www.taschen.com) ([backup link](https://web.archive.org/web/20210212010036/https://www.taschen.com/pages/en/catalogue/film/all/01170/facts.the_star_wars_archives_19771983.htm))
+- [The Star Wars Archives. 1977–1983](https://www.taschen.com/en/books/film/41417/the-star-wars-archives-1977-1983) on [[TASCHEN]]'s [official website](https://www.taschen.com) ([backup link](https://web.archive.org/web/20261123082413/https://www.taschen.com/en/books/film/41417/the-star-wars-archives-1977-1983))
+- [The Star Wars Archives. 1977–1983. 45th Ed.](https://www.taschen.com/en/books/film/43957/the-star-wars-archives-1977-1983-45th-ed) on [[TASCHEN]]'s [official website](https://www.taschen.com) ([backup link](https://web.archive.org/web/20260606050320/https://www.taschen.com/en/books/film/43957/the-star-wars-archives-1977-1983-45th-ed))
 - [The Star Wars Archives by Paul Duncan - Unboxing by Author](https://www.youtube.com/watch?v=fgKQaRMBuVs) on the [Wordsmith](https://www.youtube.com/channel/UCer1eiysQ5-DERHnXCGD9-Q) [YouTube channel](https://www.youtube.com/channel/UCer1eiysQ5-DERHnXCGD9-Q) ([backup link](https://web.archive.org/web/20200716051340/https://www.youtube.com/watch?v=fgKQaRMBuVs))
 
 In other languages

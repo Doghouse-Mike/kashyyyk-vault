@@ -1,15 +1,25 @@
 ---
 title: "Category:Armor enhancements"
+aliases:
+  - "Category:Armor enhancements"
+source: "https://starwars.fandom.com/wiki/Category:Armor_enhancements"
+revision: 15625880
+archived: 2026-12-21
+categories:
+  - "[[Category - Armor]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Armor accessory|enhancements]] that can be added to suits of [[Armor - Legends|armor]].
 
-# Armor enhancements
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%90%E1%83%95%E1%83%A8%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%92%E1%83%90%E1%83%A3%E1%83%9B%E1%83%AF%E1%83%9D%E1%83%91%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (84)
+## Pages in this category (96)
 
 - [['Accu-Strike' integrated targeting computer|"Accu-Strike" integrated targeting computer]]
 - [['Big Shock'|"Big Shock"]]
@@ -30,6 +40,18 @@ tags:
 - [[Biorestorative underlay]]
 - [[Bonded plates]]
 - [[Breather hood]]
+- [[Category - Automated weapon mountings|Category:Automated weapon mountings]]
+- [[Category - Biofeedback systems|Category:Biofeedback systems]]
+- [[Category - Droid brain defense systems|Category:Droid brain defense systems]]
+- [[Category - Energy dispersion systems|Category:Energy dispersion systems]]
+- [[Category - Enhanced optics suites|Category:Enhanced optics suites]]
+- [[Category - Heating systems|Category:Heating systems]]
+- [[Category - Micro-Rocket Armor-Mountings|Category:Micro-Rocket Armor-Mountings]]
+- [[Category - Optical camouflage systems|Category:Optical camouflage systems]]
+- [[Category - Repulsor packs|Category:Repulsor packs]]
+- [[Category - Self-repair systems|Category:Self-repair systems]]
+- [[Category - Strength enhancing systems|Category:Strength enhancing systems]]
+- [[Category - Utility arms|Category:Utility arms]]
 - [[Cortosis weave]]
 - [[Cortosis-weave]]
 - [[Customized heat diffusion plating]]

@@ -1,8 +1,8 @@
 ---
 title: "Ownellco"
 source: "https://starwars.fandom.com/wiki/Ownellco"
-revision: 15341362
-archived: 2026-12-02
+revision: 15893351
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -29,7 +29,7 @@ tags:
 > | Eye color | Black[^Mythe-2] |
 > | Skin color | Fair[^Mythe-2] |
 
-**Ownellco**[^Mythe-2] was a [[Lutrillian]] that spent time in [[Chalmun's Spaceport Cantina]] in [[Mos Eisley]] [[Spaceport|spaceport]] on the [[Planet|planet]] [[Tatooine]][^ANH-1] in [[1 BBY]].[^Atlas-3] When the local [[Moisture farmer|moisture farmer]] [[Luke Skywalker]] and his [[Droid|droids]] [[R2-D2]] and [[C-3PO]] entered the [[Cantina (2)|cantina]], Ownellco was stood with[^ANH-1] the [[Qiraash]] [[Leesub Sirln]][^SWCT-4] near one of the establishment's tables. Ownellco then moved across the room and sat with a drink in [[Limb|hand]] at a table between two of the cantina's booths with another Lutrillian, looking up at Skywalker as the moisture farmer approached the bar.[^ANH-1]
+**Ownellco**[^Mythe-2] was a [[Lutrillian]] that spent time in [[Chalmun's Spaceport Cantina]] in [[Mos Eisley]] [[Spaceport|spaceport]] on the [[Planet|planet]] [[Tatooine]][^ANH-1] in [[1 BBY]].[^Atlas-3] When the local [[Moisture farmer|moisture farmer]] [[Luke Skywalker]] and his [[Droid|droids]] [[R2-D2]] and [[C-3PO]] entered the [[Cantina (2)|cantina]], Ownellco was standing with[^ANH-1] the [[Qiraash]] [[Leesub Sirln]][^SWCT-4] near one of the establishment's tables. Ownellco then moved across the room and sat with a drink in [[Limb|hand]] at a table between two of the cantina's booths with another Lutrillian, looking up at Skywalker as the moisture farmer approached the bar.[^ANH-1]
 
 The Lutrillian later left the cantina[^ANH-1] and walked past Skywalker and the [[Jedi]] [[Obi-Wan Kenobi]][^Mythe-2] as they hurried through the streets of Mos Eisley toward [[Docking Bay 94]].[^ANH-1] Ownellco had fair skin, [[Color|brown]] [[Hair|hair]] and black [[Eye|eyes]].[^Mythe-2] While in Mos Eisley the Lutrillian wore a light brown [[Jacket|jacket]], black pants, and a cream [[Scarf|ascot]].[^ANH-1]
 

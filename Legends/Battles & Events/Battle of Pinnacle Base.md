@@ -1,8 +1,8 @@
 ---
 title: "Battle of Pinnacle Base"
 source: "https://starwars.fandom.com/wiki/Battle_of_Pinnacle_Base"
-revision: 15788672
-archived: 2026-12-02
+revision: 15885633
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 10 ABY]]"
   - "[[Category - Battles of Da Soocha V]]"
@@ -128,11 +128,11 @@ Luke Skywalker and Leia Organa Solo confront Palpatine.
 
 The Battle of Pinnacle Base first appeared in the issue [[Dark Empire 6|*Dark Empire* 6]] of the *[[Star Wars - Dark Empire|Star Wars: Dark Empire]]* series of comics. The battle was conceived and written by author [[Tom Veitch]], illustrated by artist [[Cam Kennedy]], with cover art by [[Dave Dorman]]. Veitch used this as the climax of the story; pitting Emperor Palpatine against the Jedi Master Luke Skywalker and his sister Leia Organa Solo.
 
+In contrast to the duels featured in the [[Original trilogy|original trilogy]], Kennedy depicts the Jedi involved wielding a red lightsaber and the [[Darksider]] a blue one, reflecting Luke's recent corruption and Palpatine's misappropriation of Jedi weaponry, respectively. However, Dorman's cover art does not follow suit, giving the corresponding characters green and red blades instead.
+
 The Battle of Pinnacle Base would eventually be featured in the [[Dark Empire (audio drama)|*Dark Empire* audio drama]], which witnessed the climax take on a whole new personality through the voice acting of [[John Cygan]] (Luke Skywalker), [[Ann Patricio]] (Princess Leia) and [[Nick Jameson]] (Emperor Palpatine).
 
-This duel features an interesting reversal in that the Jedi involved is wielding a red lightsaber and the Sith involved is wielding a blue-bladed weapon.
-
-The confrontation between Luke Skywalker/Leia Organa Solo and Emperor Palpatine's clone is depicted in [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]], though there are some mistakes. The description says that the meeting took place on Byss instead of on the Eclipse. Moreover, Luke wields a green-bladed lightsaber instead of the red one.
+The confrontation between Luke, Leia and Palpatine's clone is depicted in [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]], though there are some mistakes. The description says that the meeting took place on Byss instead of on board the *Eclipse*. Moreover, Luke wields a green-bladed lightsaber instead of the red one, much like the original comic's cover art.
 
 ## Appearances
 

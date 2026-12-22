@@ -1,8 +1,8 @@
 ---
 title: "Morseerian"
 source: "https://starwars.fandom.com/wiki/Morseerian"
-revision: 15728668
-archived: 2026-12-02
+revision: 15897940
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Methane-breathing sentient species]]"
@@ -121,8 +121,7 @@ The head of the [[Rodian]] originally fit the head of a four-armed creature name
 
 ## Sources
 
-
-   [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct)
+- [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 - *[[The Art of Star Wars - Uprising|The Art of Star Wars: Uprising]]*
 - [[Star Wars Helmet Collection 78|*Star Wars Helmet Collection*: Zuckuss]] Weapons & Uniforms: Mos Eisley Spaceport Cantina (Picture only)
@@ -142,6 +141,7 @@ The head of the [[Rodian]] originally fit the head of a four-armed creature name
    *[[Disney Gallery - The Mandalorian|Disney Gallery: The Mandalorian]]* — "[[Connections (Disney Gallery - The Mandalorian)|Connections]]"
 - [[Star Wars Day-at-a-Time Calendar 2023|*Star Wars* Day-at-a-Time Calendar 2023]]
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 - [DD-BD](https://www.starwars.com/databank/dd-bd) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20181208104103/https://www.starwars.com/databank/dd-bd))
 
 ## Notes and references
@@ -198,4 +198,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Morseerianie)
 
 - Related categories:
-- Morseerians
+- [[Category - Morseerians|Morseerians]]

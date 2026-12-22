@@ -1,11 +1,18 @@
 ---
 title: "Category:New Republic scientific facilities"
+aliases:
+  - "Category:New Republic scientific facilities"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_scientific_facilities"
+revision: 13336693
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic locations]]"
+  - "[[Category - Scientific facilities]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# New Republic scientific facilities
+This category is for scientific and research facilities of the [[New Republic - Legends|New Republic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

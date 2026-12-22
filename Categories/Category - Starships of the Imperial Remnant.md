@@ -1,21 +1,35 @@
 ---
 title: "Category:Starships of the Imperial Remnant"
+aliases:
+  - "Category:Starships of the Imperial Remnant"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Imperial_Remnant"
+revision: 15637688
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships by affiliation]]"
+  - "[[Category - Vehicles of the Imperial Remnant]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Starship - Legends|Starships]] and [[Warship - Legends|warships]] serving under the [[Imperial Remnant - Legends|Imperial Remnant]].
 
-# Starships of the Imperial Remnant
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0mparatorluk_Kal%C4%B1nt%C4%B1s%C4%B1_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (51)
+## Pages in this category (53)
 
 - [[13X]]
 - [[Agonizer (starship)]]
 - [[Aramadia (Super Star Destroyer)]]
 - [[Baylan's shuttle]]
 - [[Bloodfin (Star Destroyer)]]
+- [[Category - Starship classes of the Imperial Remnant|Category:Starship classes of the Imperial Remnant]]
+- [[Category - Starships of Gideon's Imperial remnant|Category:Starships of Gideon's Imperial remnant]]
 - [[Chimaera]]
 - [[Chimaera - Legends|Chimaera/Legends]]
 - [[Concussor]]

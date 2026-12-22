@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of the Myto sector"
+aliases:
+  - "Category:Creatures of the Myto sector"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_the_Myto_sector"
+revision: 15569704
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by sector]]"
+  - "[[Category - Creatures of the Outer Rim Territories]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of the Myto sector
+Creatures native to the [[Myto sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

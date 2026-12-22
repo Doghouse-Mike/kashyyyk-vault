@@ -1,15 +1,22 @@
 ---
 title: "Category:Droid brains"
+aliases:
+  - "Category:Droid brains"
+source: "https://starwars.fandom.com/wiki/Category:Droid_brains"
+revision: 15629428
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid processors]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Droid brains
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%95%E1%83%98%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (46)
+## Pages in this category (51)
 
 - [[Ace-6 droid brain]]
 - [[AI-4 droid brain]]
@@ -21,6 +28,11 @@ tags:
 - [[Autopilot droid brain - Legends|Autopilot droid brain/Legends]]
 - [[AX-1 Espionage Brain]]
 - [[C3-DD NeuroNet brain]]
+- [[Category - Autopilot droid brains|Category:Autopilot droid brains]]
+- [[Category - Droid brain defense systems|Category:Droid brain defense systems]]
+- [[Category - Droid brain detonators|Category:Droid brain detonators]]
+- [[Category - Droid targeting systems|Category:Droid targeting systems]]
+- [[Category - Verbobrains|Category:Verbobrains]]
 - [[CD-13z astrogator droid brain]]
 - [[CD-14c Gunner droid brain]]
 - [[Central Learning Chip]]

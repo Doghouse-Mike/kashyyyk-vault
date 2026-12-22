@@ -1,8 +1,8 @@
 ---
 title: "Doonium"
 source: "https://starwars.fandom.com/wiki/Doonium"
-revision: 15811818
-archived: 2026-12-02
+revision: 15906091
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Metals]]"
@@ -21,23 +21,51 @@ tags:
 > | | |
 > |---|---|
 > | **Historical information** | |
-> | Location(s) | • [[Batonn]][^Thrawn-1]<br>• [[Lothal]][^Thrawn-1]<br>• [[Samovar]][^Catalyst-2]<br>• [[Socorro asteroid belts]][^Thrawn-1]<br>• [[Umbara]][^Thrawn-1]<br>• [[Ryloth]][^DevilsDeal-3] |
+> | Location(s) | • [[Atraken]][^OSWM-124-1]<br>• [[Batonn]][^Thrawn-2]<br>• [[Lothal]][^Thrawn-2]<br>• [[Samovar]][^Catalyst-3]<br>• [[Socorro asteroid belts]][^Thrawn-2]<br>• [[Umbara]][^Thrawn-2]<br>• [[Ryloth]][^DevilsDeal-4] |
 > | **Physical specifications** | |
-> | Substance type | [[Metal]][^Catalyst-2] |
-> | Color | [[Color\|White-gray]] |
-> | Properties | Among the hardest known metals[^Thrawn-1] |
+> | Substance type | [[Metal]][^Catalyst-3] |
+> | Color | [[Color\|White-gray]][^Thrawn-6-5] |
+> | Properties | Among the hardest known metals[^Thrawn-2] |
 > | **Usage and history** | |
-> | Use(s) | [[Starship]] construction[^Catalyst-2] |
+> | Use(s) | [[Starship]] hull construction[^OSWM-124-1] |
 
-**Doonium** was a heavy [[Metal|metal]] that was used primarily for [[Starship|starship]] construction. Doonium was found and [[Mining|mined]] on numerous [[Planet|planets]] and [[Asteroid field|asteroid fields]] around [[The galaxy|the galaxy]],[^Catalyst-2] a few of these locations being the [[Planet|planets]] [[Batonn]], [[Umbara]],[^Thrawn-1] [[Samovar]],[^Catalyst-2] [[Lothal]], and the [[Socorro]] [[Socorro asteroid belts|asteroid belts]].
+> "*Consequently, the price of doonium ore on the Galactic Trade Network has absolutely skyrocketed—and yet, this stuff is essential for ship hulls!*"
+>
+> ―WAC-47
+>
+
+**Doonium** was a heavy [[Metal|metal]][^Thrawn-2] that was used for [[Starship|starship]] hull construction,[^OSWM-124-1] particularly in [[Warship|warships]]. Doonium was found and [[Mining|mined]] on numerous [[Planet|planets]] and [[Asteroid field|asteroid fields]] around [[The galaxy|the galaxy]], a few of these locations being the [[Planet|planets]] [[Batonn]], [[Umbara]],[^Thrawn-2] [[Samovar]],[^Catalyst-3] [[Atraken]],[^OSWM-124-1] [[Lothal]], and the [[Socorro]] [[Socorro asteroid belts|asteroid belts]].[^Catalyst-3] Doonium was an expensive metal. During the [[Clone Wars]], the price skyrocketed after Atraken's deposits were left virtually inaccessible following the [[Fall of Atraken|fall of Atraken]].[^OSWM-124-1] The price remained high in the [[Imperial Era]] thanks to the [[Galactic Empire]]'s great demand for it.[^Thrawn-2]
 
 ## History
 
-During the [[High Republic Era]], doonium was used with [[Durasteel|durasteel]] and [[Tolisian ore]] to create armor to protect Jedi from the effect of the [[Shrikarai|Nameless]].[^Trials-4]
+### Republic Era
 
-The [[Pryce Mine|Lothal doonium mine]] was run by [[Pryce Mining]] until [[Arihnda Pryce]] made a deal with [[Senator]] [[Domus Renking]] to have ownership transferred to the [[Galactic Empire]]. Doonium saw use in [[Mark One Pistoeka sabotage droid|Mark One Pistoeka sabotage droids]].[^Thrawn-1]
+> "*That particular model had a doonium shell protecting the brain core. It was removed in later versions. The high value of the metal meant that the cost outweighed the defensive benefits.*"
+>
+> ―Thrawn, on the first mark of the buzz droid line
+>
 
-Following the end of the [[Clone Wars]], the Empire extensively mined and stockpiled large amounts of doonium, secretly utilizing it in the [[Project Stardust|construction]] of the [[DS-1 Orbital Battle Station|Death Star]] [[Superweapon|superweapon]],[^Thrawn-1] for which, along with [[Dolovite|dolovite]], it was essential in shielding the [[Hypermatter|hypermatter]] [[Reactor|reactor]] core and focusing dish.[^Catalyst-2] Around this [[Imperial Era|time]], three people in particular, [[Mitth'raw'nuruodo|Thrawn]], [[Eli N. Vanto|Eli Vanto]] and [[Nevil Cygni]] all noticed that doonium was being transferred to an unknown point in the galaxy, though only Cygni, the rebel agent "Nightswan," actively [[Batonn sector insurgency|fought]] to prevent the Empire's shipments of the mineral in fear of whatever the Empire was creating. Thrawn later learned from unguarded dispatches the true nature of the doonium's secret use.[^Thrawn-1]
+During the [[High Republic Era]], doonium was used with [[Durasteel|durasteel]] and [[Tolisian ore]] to create armor to protect Jedi from the effect of the [[Shrikarai|Nameless]].[^Trials-7]
+
+![Doonium was used in the Mark One buzz droid.|300](https://static.wikia.nocookie.net/starwars/images/c/c3/BuzzDroidMark1-ThrawnMangaVol1.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Doonium was used in the Mark One buzz droid.
+
+Doonium was used in the Mark One buzz droid.
+
+Doonium saw use in [[Mark One Pistoeka sabotage droid|Mark One Pistoeka sabotage droids]] to protect their internal brain core and mechanisms.[^Thrawn-2] This was believed to be because the [[Colicoid|Colicoids]], who designed the Pistoeka, had a penchant for extravagance, as doonium was quite expensive to be used in this way. [[Atraken]] was a major deposit for doomium. However, the [[Fall of Atraken|fall of Atraken]] was an attack that devastated the [[Planet|planet]] and left its doonium deposits virtually inaccessible. This caused doonium prices to be raised by a lot on the [[Galactic Trade Network (2)|Galactic Trade Network]]. As such, the [[Confederacy of Independent Systems|Separatist]] corporations determined that, despite its tactical and defensive benefits, it was impractical to spend this much on doonium for buzz [[Droid|droids]], especially given their short average lifespan. Doonium was replaced with cheaper metals for the [[Pistoeka sabotage droid|Type II model]]. This led to the Mark One being highly sought after by [[Collector|collectors]].[^OSWM-124-1]
+
+### Imperial Era
+
+> "*Okay. So. The Empire came to our colony a few months before you were born. An Imperial officer assembled us in the core and told us that the company we worked for had been taken over by the Empire. He said it was because the company wasn't meeting safety regulations, but that was a lie. He knew it and we knew it. The Empire needed doonium, and we had a lot of it. And if there's one thing you need to know and understand about the Empire it is that it will take whatever it wants, whenever it wants it. The Empire will take everything you care about, everything and everyone you love, if you let them.*"
+>
+> ―[[Ryland]]
+>
+
+A [[Pryce Mine|Lothal doonium mine]] was run by [[Pryce Mining]] until [[Arihnda Pryce]] made a deal with [[Senator]] [[Domus Renking]] to have ownership transferred to the [[Galactic Empire]].[^Thrawn-2] Following the end of the [[Clone Wars]], the Empire extensively mined and stockpiled large amounts of doonium, secretly utilizing it in the [[Project Stardust|construction]] of the [[DS-1 Orbital Battle Station|Death Star]] [[Superweapon|superweapon]],[^Thrawn-2] for which, along with [[Dolovite|dolovite]], it was essential in shielding the [[Hypermatter|hypermatter]] [[Reactor|reactor]] core and focusing dish.[^Catalyst-3] Doonium was also used in the walls of the Death Star.[^FullyOperational-9]
+
+Around this [[Imperial Era|time]], three people in particular, [[Mitth'raw'nuruodo|Thrawn]], [[Eli N. Vanto|Eli Vanto]] and [[Nevil Cygni]] all noticed that doonium was being transferred to an unknown point in the galaxy, though only Cygni, the rebel agent "Nightswan," actively [[Batonn sector insurgency|fought]] to prevent the Empire's shipments of the mineral in fear of whatever the Empire was creating. Thrawn later learned from unguarded dispatches the true nature of the doonium's secret use.[^Thrawn-2] While aboard the Death Star[^FullyOperational-9] in [[1 BBY]],[^Atlas-10] [[General]] [[Cassio Tagge]] reflected that power was simmering beneath the doonium as he walked. During the [[Death Star Summit]], Tagge realized that his fellow [[Joint Chiefs of the Imperial Military]] felt overly safe within the doonium walls of the Death Star, failing to realize it could just as easily be a target as much as it was a weapon.[^FullyOperational-9]
 
 ## Appearances
 
@@ -47,6 +75,7 @@ Following the end of the [[Clone Wars]], the Empire extensively mined and stockp
 - *[[Star Wars Zero Company]]* (Mentioned only)
 - *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Devil's Deal]]" (Mentioned only)
 - [[Thrawn (novel)|*Thrawn*]] (and [[Thrawn (audiobook)|audiobook]])
+- [[Thrawn - The Manga, Vol. 1|*Thrawn: The Manga*, Vol. 1]]
 - [[Thrawn 2|*Thrawn* 2]] (First pictured)
 - [[Thrawn 3|*Thrawn* 3]] (Mentioned only)
 - [[Thrawn 4|*Thrawn* 4]] (Mentioned only)
@@ -68,15 +97,22 @@ Following the end of the [[Clone Wars]], the Empire extensively mined and stockp
 - *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]*
 - [5 Behind-the-Pages Secrets of *Star Wars: Dawn of Rebellion*](https://www.starwars.com/news/dawn-of-rebellion) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20231205141255/https://www.starwars.com/news/dawn-of-rebellion))
 - *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 - [Imperial doonium refinery](https://www.starwars.com/databank/imperial-doonium-refinery) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210712140319/https://www.starwars.com/databank/imperial-doonium-refinery))
 - [*Rho*-class transport shuttle](https://www.starwars.com/databank/rho-class-transport-shuttle) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210719140823/https://www.starwars.com/databank/rho-class-transport-shuttle))
 
 ## Notes and references
 
-[^Thrawn-1]: [[Thrawn (novel)|*Thrawn*]]
-[^Catalyst-2]: *[[Catalyst - A Rogue One Novel|Catalyst: A Rogue One Novel]]*
-[^DevilsDeal-3]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Devil's Deal]]"
-[^Trials-4]: *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]*
+[^OSWM-124-1]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
+[^Thrawn-2]: [[Thrawn (novel)|*Thrawn*]]
+[^Catalyst-3]: *[[Catalyst - A Rogue One Novel|Catalyst: A Rogue One Novel]]*
+[^DevilsDeal-4]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Devil's Deal]]"
+[^Thrawn-6-5]: [[Thrawn 6|*Thrawn* 6]]
+[^Thrawn-2-6]: [[Thrawn 2|*Thrawn* 2]]
+[^Trials-7]: *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]*
+[^Laina-8]: "[[Laina (short story)|Laina]]" — *[[From a Certain Point of View]]*
+[^FullyOperational-9]: "[[Fully Operational (short story)|Fully Operational]]" — *[[From a Certain Point of View]]*
+[^Atlas-10]: *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]*
 
 In other languages
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Vaiken Spacedock residents"
+aliases:
+  - "Category:Vaiken Spacedock residents"
+source: "https://starwars.fandom.com/wiki/Category:Vaiken_Spacedock_residents"
+revision: 14017800
+archived: 2026-12-22
+categories:
+  - "[[Category - Space station residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vaiken Spacedock residents
+Residents of [[Vaiken Spacedock]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

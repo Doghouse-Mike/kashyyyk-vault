@@ -1,8 +1,8 @@
 ---
 title: "Unidentified core ship"
 source: "https://starwars.fandom.com/wiki/Unidentified_core_ship"
-revision: 15882576
-archived: 2026-12-03
+revision: 15905162
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Core ships]]"
@@ -87,8 +87,7 @@ A converted **core ship** served as the command center for the [[Confederacy of 
 
 ## Sources
 
-
-   [Utapau](https://web.archive.org/web/20131023082947/http://starwars.com/explore/encyclopedia/locations/utapau) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/utapau) is defunct)
+- [Utapau](https://web.archive.org/web/20131023082947/http://starwars.com/explore/encyclopedia/locations/utapau) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/utapau) is defunct)
 
 - [[Star Wars Helmet Collection 8|*Star Wars Helmet Collection*: General Grievous]]
 
@@ -112,3 +111,7 @@ A converted **core ship** served as the command center for the [[Confederacy of 
 [^Western-Reaches-4]: [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]] places [[Utapau]], and therefore the [[Core ship|core ship]], in the area of space *[[Star Wars - The Galactic Explorer's Guide|Star Wars: The Galactic Explorer's Guide]]* identifies as the [[Western Reaches]].
 [^The-Force-Awakens-Beginner-Game-5]: [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]]
 [^Build-R2-40-6]: [[Star Wars - Build Your Own R2-D2 40|*Star Wars: Build Your Own R2-D2* 40]] [[Droid Directory|Droid Directory: Octuptarra Combat Tri-Droids]]
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Nave_n%C3%BAcleo_no_identificada)

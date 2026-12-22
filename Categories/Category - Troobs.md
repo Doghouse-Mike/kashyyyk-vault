@@ -1,11 +1,17 @@
 ---
 title: "Category:Troobs"
+aliases:
+  - "Category:Troobs"
+source: "https://starwars.fandom.com/wiki/Category:Troobs"
+revision: 496037
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Troobs
+This category is for [[Troob|Troobs]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

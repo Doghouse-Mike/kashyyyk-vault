@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Eiram"
+aliases:
+  - "Category:Creatures of Eiram"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Eiram"
+revision: 14693556
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Dalnan sector]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Eiram
+This category is for creatures of [[Eiram]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,40 @@
 ---
 title: "Category:Individuals with they/them pronouns"
+aliases:
+  - "Category:Individuals with they/them pronouns"
+source: "https://starwars.fandom.com/wiki/Category:Individuals_with_they/them_pronouns"
+revision: 14800050
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by pronouns]]"
+  - "[[Category - LGBTQIA+ individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category contains individuals who use they/them pronouns.
 
-# Individuals with they/them pronouns
+Related categories:
+
+- [[Category - Individuals by gender|Category:Individuals by gender]]
+  - [[Category - Females|Category:Females]]
+  - [[Category - Genderless individuals|Category:Genderless individuals]]
+  - [[Category - Genderfluid individuals|Category:Genderfluid individuals]]
+  - [[Category - Males|Category:Males]]
+  - [[Category - Non-binary individuals|Category:Non-binary individuals]]
+  - [[Category - Trans individuals|Category:Trans individuals]]
+  - [[Category - Individuals of unidentified gender|Category:Individuals of unidentified gender]]
+  - [[Category - Individuals of unspecified gender|Category:Individuals of unspecified gender]]
+
+\
+
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:O/onlar_zamirleri_kullanan_bireyler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (115)
+## Pages in this category (117)
 
 - [['Ember'|"Ember"]]
 - [['Holo'|"Holo"]]
@@ -24,6 +49,7 @@ tags:
 - [[Bryn (Nihil)]]
 - [[Bullgar]]
 - [[Catak]]
+- [[Category - Droids with they - them pronouns|Category:Droids with they/them pronouns]]
 - [[Ceret]]
 - [[Chal]]
 - [[Chemish Runazha]]
@@ -63,6 +89,7 @@ tags:
 - [[Lapin Tagge]]
 - [[Lelie Ruemerll]]
 - [[Lionine Graf]]
+- [[Lokan's apprentice]]
 - [[Marr]]
 - [[Mee'ma]]
 - [[Miktrull]]

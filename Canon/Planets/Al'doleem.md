@@ -1,10 +1,11 @@
 ---
 title: "Al'doleem"
 aliases:
+  - "River Moon of Al'doleem"
   - "River moon of Al'doleem"
 source: "https://starwars.fandom.com/wiki/Al'doleem"
-revision: 15884911
-archived: 2026-12-02
+revision: 15885578
+archived: 2026-12-21
 categories:
   - "[[Category - Arboreal moons]]"
   - "[[Category - Canon articles]]"
@@ -71,12 +72,12 @@ tags:
 > ―Arex, to Kirak Infil'a
 >
 
-**Al'doleem**,[^Darth-Vader-Storybook-9] also known as the **river moon of Al'doleem**, was a [[Moon|moon]] located in [[The galaxy|the galaxy]]'s [[Mid Rim Territories|Mid Rim]] that the [[Droid|droid]] [[Arex]] spent many [[Standard year|years]] on with many [[Jedi]]. During the early stages of the [[Great Jedi Purge]], [[Jedi Master]] [[Kirak Infil'a]] lived in seclusion on the moon.[^Dark-Lord-3-1]
+**Al'doleem**,[^Darth-Vader-Storybook-9] also known as the **River Moon of Al'doleem**, was a [[Moon|moon]] located in [[The galaxy|the galaxy]]'s [[Mid Rim Territories|Mid Rim]] that the [[Droid|droid]] [[Arex]] spent many [[Standard year|years]] on with many [[Jedi]]. During the early stages of the [[Great Jedi Purge]], [[Jedi Master]] [[Kirak Infil'a]] lived in seclusion on the moon.[^Dark-Lord-3-1]
 
 ## Appearances
 
 - [[Darth Vader (2017) 2|*Darth Vader* (2017) 2]] (First appearance)
-- [[Darth Vader (2017) 3|*Darth Vader* (2017) 3]] (First identified as river moon of Al'doleem)
+- [[Darth Vader (2017) 3|*Darth Vader* (2017) 3]] (First identified as River Moon of Al'doleem)
 - [[Darth Vader (2017) 4|*Darth Vader* (2017) 4]]
 - [[Darth Vader (2017) 5|*Darth Vader* (2017) 5]] (Mentioned only; in the opening crawl)
 - "[[Darth Vader and the Weapon of a Sith]]" — *[[Galactic Adventures Storybook Collection]]* (and [[Galactic Adventures Storybook Collection (audiobook)|audiobook]]) (First identified as Al'doleem, in book)
@@ -92,7 +93,7 @@ tags:
 - [[Darth Vader (2020) 37|*Darth Vader* (2020) 37]] (Mentioned only)
 - [[Legacy of Vader 6|*Legacy of Vader* 6]] (In flashback(s))
 - [[Legacy (novel)|*Legacy*]] (and [[Legacy (audiobook)|audiobook]]) (Mentioned only)
-- [[The Fall of Kylo Ren 5|*The Fall of Kylo Ren* 5]] (First identified as River Moon of Al'doleem)
+- [[The Fall of Kylo Ren 5|*The Fall of Kylo Ren* 5]]
 
 ## Sources
 
@@ -124,4 +125,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Al%27doleem)
 
 - Related categories:
-- Al'doleem locations
+- [[Category - Al'doleem locations|Al'doleem locations]]

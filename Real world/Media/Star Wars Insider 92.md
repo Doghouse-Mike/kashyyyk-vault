@@ -3,8 +3,8 @@ title: "Star Wars Insider 92"
 aliases:
   - "Insider 92"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Insider_92"
-revision: 14763130
-archived: 2026-12-03
+revision: 15902066
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Star Wars Insider issues]]"
@@ -19,7 +19,7 @@ tags:
 > |---|---|
 > | **Attribution information** | |
 > | Editor(s) | [[Frank Parisi]] |
-> | Contributor(s) | • [[Jonathan W. Rinzler]]<br>• [[Gus Lopez]]<br>• Tim O'Connell |
+> | Contributor(s) | • [[Daniel Wallace]]<br>• [[Jason Fry]]<br>• [[Chris Trevas]]<br>• [[Stephen J. Sansweet\|Steve Sansweet]]<br>• [[Pablo Hidalgo]]<br>• [[Mary Franklin]]<br>• [[Bonnie Burton]]<br>• [[Pete Vilmur]]<br>• [[Gus Lopez]]<br>• [[Jonathan W. Rinzler]]<br>• [[Patrice Girod]]<br>• [[Chris Fawcett]]<br>• [[Robin Pronovost]]<br>• [[Jan Salazar\|Jan Romel Salazar]]<br>• [[Seth Sirbaugh]]<br>• Tim O'Connell |
 > | **Publication information** | |
 > | Publisher | [[IDG Entertainment]] |
 > | Release date | [[February 19]], [[2007]][^Date-1] |

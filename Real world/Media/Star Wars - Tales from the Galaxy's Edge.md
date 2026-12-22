@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Tales from the Galaxy's Edge"
   - "Tales from the Galaxy's Edge"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Tales_from_the_Galaxy's_Edge"
-revision: 15884104
-archived: 2026-12-03
+revision: 15896816
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - Canon media]]"
@@ -132,7 +132,7 @@ Locations
 
 Organizations and titles
 
-| - [[Bartender]] - [[First Order]] (Mentioned only) - [[Guavian Death Gang]]   - [[Guavian security soldier]] - [[Jedi Order]]   - [[Jedi]]   - [[Jedi High Council]] (Mentioned only)   - [[Jedi Master]]   - [[Padawan]] - [[Merchant]] - [[Officer]]   - [[General]] (Mentioned only) - [[Pilot]] - [[Pirate]] - [[Resistance]] - [[Savi & Son Salvage]] - [[Smuggler]] - [[Spy]] (Mentioned only) - [[Technician]] - [[Deckhand]] |
+| - [[Bartender]] - [[First Order]] (Mentioned only) - [[Guavian Death Gang]]   - Guavian Berserker (First appearance)   - Guavian Chief Gunner (First appearance)   - Guavian Hellion (First appearance)   - Guavian Hunter (First appearance)   - [[Guavian security soldier]] (as Guavian Sentinel) - [[Jedi Order]]   - [[Jedi]]   - [[Jedi High Council]] (Mentioned only)   - [[Jedi Master]]   - [[Padawan]] - [[Merchant]] - [[Officer]]   - [[General]] (Mentioned only) - [[Pilot]] - [[Pirate]] - [[Resistance]] - [[Savi & Son Salvage]] - [[Smuggler]] - [[Spy]] (Mentioned only) - [[Technician]] - [[Deckhand]] |
 | --- |
 
 Sentient species
@@ -169,13 +169,13 @@ Miscellanea
 [^Trapanese-interview-5]: [Joseph Trapanese: Exclusive Interview and Score – Tales from the Galaxy's Edge](https://web.archive.org/web/20201113175515/https://www.ilmimmersive.com/news/tftge-composer-joseph-trapanese) on [[Industrial Light & Magic]]'s [Immersive Entertainment website](https://www.ilmimmersive.com)  ([original site](https://www.ilmimmersive.com/news/tftge-composer-joseph-trapanese) is defunct)
 [^Date1-6]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]] to [[34 ABY]].
 [^Date2-7]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "Temple of Darkness"—***Star Wars: Tales from the Galaxy's Edge*** to between [[233 BBY]] and [[232 BBY]].
-[^Tweet-8]: [[ILM Immersive|ILMxLAB]] ([@ILMxLAB](https://twitter.com/ILMxLAB)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/ILMxLAB/status/1628425010703667201)): "With upgraded high-fidelity visuals, headset-based controller and eye tracking, and audio/haptics, you can become a hero and live through unforgettable Tales in #StarWarsTales from the Galaxy's Edge - Enhanced Edition, available today on the #PSVR2." ([backup link](https://archive.ph/wvZPq)) ‡
+[^Tweet-8]: [[ILM Immersive|ILMxLAB]] ([@ILMxLAB](https://twitter.com/ILMxLAB)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/ILMxLAB/status/1628425010703667201)): "With upgraded high-fidelity visuals, headset-based controller and eye tracking, and audio/haptics, you can become a hero and live through unforgettable Tales in #StarWarsTales from the Galaxy's Edge - Enhanced Edition, available today on the #PSVR2." ([backup link](https://megalodon.jp/2026-1129-2208-20/https://x.com:443/ILMxLAB/status/1628425010703667201))
 [^Game-9]: ***Star Wars: Tales from the Galaxy's Edge***
 [^THR-Show-10]: *[[Star Wars - The High Republic Show|Star Wars: The High Republic Show]]*: [A Deep Dive Into Star Wars: The High Republic, Bringing A Younger Yoda to Life (in VR), and More!](https://www.youtube.com/watch?v=v5phi7oXDms) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20210127202842/https://www.youtube.com/watch?v=v5phi7oXDms)) ([Posted on StarWars.com](https://web.archive.org/web/20210201225607/https://www.starwars.com/video/a-deep-dive-into-star-wars-the-high-republic-bringing-a-younger-yoda-to-life-in-vr-and-more))
 
 ## External links
 
-- [How Star Wars: Tales from the Galaxy's Edge – Enhanced Edition provides an incredibly immersive experience on PS VR2](https://blog.playstation.com/2023/02/21/how-star-wars-tales-from-the-galaxys-edge-enhanced-edition-provides-an-incredibly-immersive-experience-on-ps-vr2) on [Playstation Blog](https://en.wikipedia.org/wiki/PlayStation#PlayStation_Blog) (**[backup link](https://archive.ph/zvqUf)**)
+- [How Star Wars: Tales from the Galaxy's Edge – Enhanced Edition provides an incredibly immersive experience on PS VR2](https://blog.playstation.com/2023/02/21/how-star-wars-tales-from-the-galaxys-edge-enhanced-edition-provides-an-incredibly-immersive-experience-on-ps-vr2) on [Playstation Blog](https://en.wikipedia.org/wiki/PlayStation#PlayStation_Blog) ([backup link](https://archive.ph/zvqUf))
 
 In other languages
 

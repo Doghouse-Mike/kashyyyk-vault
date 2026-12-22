@@ -1,11 +1,19 @@
 ---
 title: "Category:Hangshan sector locations"
+aliases:
+  - "Category:Hangshan sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Hangshan_sector_locations"
+revision: 14904657
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hangshan sector locations
+Locations in the [[Hangshan sector - Legends|Hangshan sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

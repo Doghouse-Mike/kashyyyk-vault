@@ -1,11 +1,16 @@
 ---
 title: "Category:Imperial Munitions products"
+aliases:
+  - "Category:Imperial Munitions products"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Munitions_products"
+revision: 8467269
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Munitions products
+For all products produced by [[Imperial Munitions]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

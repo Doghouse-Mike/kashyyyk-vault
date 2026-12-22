@@ -4,8 +4,8 @@ aliases:
   - "Ylesian white worm"
   - "Ylesian white worms"
 source: "https://starwars.fandom.com/wiki/Ylesian_white_worm"
-revision: 15013456
-archived: 2026-12-03
+revision: 15901998
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Ylesia]]"
   - "[[Category - Creatures of unspecified diet]]"

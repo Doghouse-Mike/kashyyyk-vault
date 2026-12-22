@@ -1,11 +1,17 @@
 ---
 title: "Category:Hapes Cluster quadrants"
+aliases:
+  - "Category:Hapes Cluster quadrants"
+source: "https://starwars.fandom.com/wiki/Category:Hapes_Cluster_quadrants"
+revision: 15088878
+archived: 2026-12-21
+categories:
+  - "[[Category - Hapes Cluster locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hapes Cluster quadrants
+This category is for quadrants of [[Realspace - Legends|space]] in the [[Hapes Cluster - Legends|Hapes Cluster]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

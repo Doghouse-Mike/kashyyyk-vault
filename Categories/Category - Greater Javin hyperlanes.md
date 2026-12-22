@@ -1,11 +1,19 @@
 ---
 title: "Category:Greater Javin hyperlanes"
+aliases:
+  - "Category:Greater Javin hyperlanes"
+source: "https://starwars.fandom.com/wiki/Category:Greater_Javin_hyperlanes"
+revision: 14889048
+archived: 2026-12-21
+categories:
+  - "[[Category - Greater Javin locations]]"
+  - "[[Category - Outer Rim Territories hyperlanes]]"
+  - "[[Category - Western Reaches hyperlanes]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Greater Javin hyperlanes
+This category is for [[Hyperspace route|hyperlanes]] located exclusively in the [[Greater Javin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

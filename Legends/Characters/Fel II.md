@@ -1,8 +1,8 @@
 ---
 title: "Fel II"
 source: "https://starwars.fandom.com/wiki/Fel_II"
-revision: 15174646
-archived: 2026-12-02
+revision: 15891843
+archived: 2026-12-21
 categories:
   - "[[Category - Fel family]]"
   - "[[Category - Galactic Emperors of the Fel Empire]]"
@@ -22,7 +22,7 @@ tags:
 > | Gender | [[Gender - Legends\|Male]][^Legacy-33-1] |
 > | **Family information** | |
 > | Family | [[Fel dynasty]][^Legacy-33-1] |
-> | Parent(s) | [[Jagged Fel]][^Legacy-33-1] |
+> | Parent(s) | • [[Jagged Fel]][^Legacy-33-1]<br>• [[Jaina Solo Fel\|Jaina Solo]] |
 > | Children | [[Roan Fel]][^Legacy-33-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Fel Empire]] |

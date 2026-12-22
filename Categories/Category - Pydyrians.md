@@ -1,11 +1,17 @@
 ---
 title: "Category:Pydyrians"
+aliases:
+  - "Category:Pydyrians"
+source: "https://starwars.fandom.com/wiki/Category:Pydyrians"
+revision: 7695262
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pydyrians
+This category is for [[Pydyrian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

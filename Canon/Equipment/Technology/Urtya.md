@@ -1,8 +1,8 @@
 ---
 title: "Urtya"
 source: "https://starwars.fandom.com/wiki/Urtya"
-revision: 15724048
-archived: 2026-12-03
+revision: 15890483
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Phrases]]"
@@ -70,4 +70,5 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Urtya)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A3%E1%83%A0%E1%83%A2%E1%83%98%E1%83%90)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%83%A4)
+- [polski](https://www.ossus.pl/biblioteka/Urtya)
 - [Türkçe](https://starwarsturkiye.com/wiki/Urtya)

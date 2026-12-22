@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of New Alderaan"
+aliases:
+  - "Category:Battles of New Alderaan"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_New_Alderaan"
+revision: 10334790
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Ash Worlds]]"
+  - "[[Category - Culture of Alderaan]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of New Alderaan
+Battles, missions, conflicts, etc. on or around [[New Alderaan - Legends|New Alderaan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

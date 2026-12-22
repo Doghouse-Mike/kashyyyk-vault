@@ -1,8 +1,8 @@
 ---
 title: "Dave Dorman"
 source: "https://starwars.fandom.com/wiki/Dave_Dorman"
-revision: 15878176
-archived: 2026-12-02
+revision: 15889380
+archived: 2026-12-21
 categories:
   - "[[Category - Card game artists]]"
   - "[[Category - Comic book cover artists]]"
@@ -122,6 +122,13 @@ Boba Fett print based on the artwork from *Dark Empire II* 2
 | [[2026]] | [[The Fall of Kylo Ren 1\|*The Fall of Kylo Ren* 1]] |
 
 ### Other works
+
+![Dorman's promotional Dark Empire II art was used as the cover of .|200](https://static.wikia.nocookie.net/starwars/images/0/0d/HeroIllustrated26-art.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Dorman's promotional Dark Empire II art was used as the cover of .
+
+Dorman's promotional *Dark Empire II* art was used as the cover of [*Hero Illustrated* #26](https://community.fandom.com/wiki/Hero_Illustrated).
 
 | Year | Title |
 | --- | --- |

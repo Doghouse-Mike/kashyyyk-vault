@@ -3,8 +3,8 @@ title: "Lost Tribe of the Sith: Skyborn"
 aliases:
   - "Lost Tribe of the Sith: Skyborn"
 source: "https://starwars.fandom.com/wiki/Lost_Tribe_of_the_Sith:_Skyborn"
-revision: 15770242
-archived: 2026-12-02
+revision: 15893647
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Legends media]]"
@@ -121,7 +121,7 @@ Miscellanea
 
 ## External links
 
-- [John Jackson Miller's notes](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160314115827/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith2.html))
+- [John Jackson Miller's notes](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160314115827/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith2.html))
 
 \
 

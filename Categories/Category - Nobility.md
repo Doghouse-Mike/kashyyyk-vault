@@ -1,15 +1,28 @@
 ---
 title: "Category:Nobility"
+aliases:
+  - "Category:Nobility"
+source: "https://starwars.fandom.com/wiki/Category:Nobility"
+revision: 13653846
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Holders of noble titles.
 
-# Nobility
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Nobles)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%E1%83%A2%E1%83%9D%E1%83%99%E1%83%A0%E1%83%90%E1%83%A2%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Soyluluk)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%90%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (439)
+## Pages in this category (460)
 
 - [[Ag'Tra]]
 - [[Agatha]]
@@ -61,6 +74,27 @@ tags:
 - [[Carisica Vanq]]
 - [[Carria]]
 - [[Cassio Tagge - Legends|Cassio Tagge/Legends]]
+- [[Category - Apparel for nobles|Category:Apparel for nobles]]
+- [[Category - Bakarn family|Category:Bakarn family]]
+- [[Category - Clan Kryze|Category:Clan Kryze]]
+- [[Category - D'Asta family|Category:D'Asta family]]
+- [[Category - Duchesses|Category:Duchesses]]
+- [[Category - Earls|Category:Earls]]
+- [[Category - Geonosian archdukes|Category:Geonosian archdukes]]
+- [[Category - Hejaran family|Category:Hejaran family]]
+- [[Category - House Borgin|Category:House Borgin]]
+- [[Category - House Malvern|Category:House Malvern]]
+- [[Category - House of Adasca|Category:House of Adasca]]
+- [[Category - House of Dooku|Category:House of Dooku]]
+- [[Category - House of Tagge|Category:House of Tagge]]
+- [[Category - House Sizhran|Category:House Sizhran]]
+- [[Category - Noble houses|Category:Noble houses]]
+- [[Category - Princes|Category:Princes]]
+- [[Category - Royal Court of Virujansi|Category:Royal Court of Virujansi]]
+- [[Category - Royalty|Category:Royalty]]
+- [[Category - Trade Barons|Category:Trade Barons]]
+- [[Category - Viscountesses|Category:Viscountesses]]
+- [[Category - Viscounts|Category:Viscounts]]
 - [[Cedarik Killesa]]
 - [[Cednah Faenel]]
 - [[Centada Ressad]]

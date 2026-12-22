@@ -1,8 +1,8 @@
 ---
 title: "Shil Kaval"
 source: "https://starwars.fandom.com/wiki/Shil_Kaval"
-revision: 13900951
-archived: 2026-12-03
+revision: 15902590
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems individuals]]"
   - "[[Category - Criminals]]"

@@ -1,11 +1,23 @@
 ---
 title: "Category:Arquitens-class light cruisers"
+aliases:
+  - "Category:Arquitens-class light cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Arquitens-class_light_cruisers"
+revision: 11975882
+archived: 2026-12-21
+categories:
+  - "[[Category - Kuat Drive Yards products]]"
+  - "[[Category - Light cruisers]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Arquitens-class light cruiser|*Arquitens*-class light cruisers]].
 
-# Arquitens-class light cruisers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Cruceros_ligeros_clase_Arquitens)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

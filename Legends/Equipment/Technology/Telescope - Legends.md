@@ -3,8 +3,8 @@ title: "Telescope/Legends"
 aliases:
   - "Telescope/Legends"
 source: "https://starwars.fandom.com/wiki/Telescope/Legends"
-revision: 15772199
-archived: 2026-12-03
+revision: 15901190
+archived: 2026-12-21
 categories:
   - "[[Category - Emplacement sensors]]"
   - "[[Category - Legends articles]]"
@@ -63,6 +63,7 @@ Prior to its destruction at the beginning of the [[Yuuzhan Vong War]], the outpo
 - *[[The Star Wars Planets Collection]]*
 - *[[Star Wars Trilogy Sourcebook, Special Edition]]*
 - *[[The Essential Guide to Weapons and Technology]]*
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct) (as telescopic vision)
 - [*Arms & Equipment Guide* Extras!](https://web.archive.org/web/20091016004403/http://www.wizards.com/default.asp?x=starwars/article/sw20021017web) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20021017web) is defunct)
 - [We Don't Need That Scum](https://web.archive.org/web/20090603071210/http://www.wizards.com/default.asp?x=starwars/article/sw20050120a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050120a) is defunct)
 - *[[Suns of Fortune]]*
@@ -80,4 +81,4 @@ Prior to its destruction at the beginning of the [[Yuuzhan Vong War]], the outpo
 - [Telescope](https://en.wikipedia.org/wiki/Telescope) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 - Related categories:
-- Scopes
+- [[Category - Scopes|Scopes]]

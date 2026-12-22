@@ -1,15 +1,26 @@
 ---
 title: "Category:Rodents"
+aliases:
+  - "Category:Rodents"
+source: "https://starwars.fandom.com/wiki/Category:Rodents"
+revision: 13606672
+archived: 2026-12-22
+categories:
+  - "[[Category - Mammals]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Rodent - Legends|rodents]].
 
-# Rodents
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%A6%E1%83%A0%E1%83%A6%E1%83%9C%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kemirgenler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (99)
+## Pages in this category (101)
 
 - [[Arabore]]
 - [[Aucfan]]
@@ -21,6 +32,8 @@ tags:
 - [[Brush-mouse]]
 - [[Bulba]]
 - [[Burrower]]
+- [[Category - Mice|Category:Mice]]
+- [[Category - Rats|Category:Rats]]
 - [[Chak-chak]]
 - [[Chroma-neeka]]
 - [[Chylaroo]]

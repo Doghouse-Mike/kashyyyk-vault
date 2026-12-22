@@ -3,8 +3,8 @@ title: "Rocket dart/Legends"
 aliases:
   - "Rocket dart/Legends"
 source: "https://starwars.fandom.com/wiki/Rocket_dart/Legends"
-revision: 15732096
-archived: 2026-12-03
+revision: 15904997
+archived: 2026-12-21
 categories:
   - "[[Category - Dart weapons]]"
   - "[[Category - Legends articles]]"
@@ -25,6 +25,7 @@ A **rocket dart** was a type of projectile weapon. The [[Bounty hunter - Legends
 
 ## Appearances
 
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]* (Mentioned only)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lethal Trackdown]]"
 - *[[Tatooine Manhunt]]* (reprinted in *[[Classic Adventures - Volume Three|Classic Adventures: Volume Three]]*)
 - "[[The Weapons Master!]]" — [[Star Wars Weekly 104|*Star Wars Weekly* 104]] (colorized in [[Star Wars (Marvel Illustrated Books)|Marvel Illustrated Books *Star Wars*]]) (First appearance) (In flashback(s))

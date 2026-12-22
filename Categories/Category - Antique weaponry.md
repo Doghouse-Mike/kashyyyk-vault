@@ -1,11 +1,19 @@
 ---
 title: "Category:Antique weaponry"
+aliases:
+  - "Category:Antique weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Antique_weaponry"
+revision: 13586677
+archived: 2026-12-21
+categories:
+  - "[[Category - Archaeological artifacts by type]]"
+  - "[[Category - Weapons]]"
+kind: "Weapons"
+weapon_class: "Other"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Antique weaponry
+This category is for **antique weaponry**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

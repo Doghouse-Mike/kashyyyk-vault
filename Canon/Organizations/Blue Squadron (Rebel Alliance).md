@@ -1,8 +1,8 @@
 ---
 title: "Blue Squadron (Rebel Alliance)"
 source: "https://starwars.fandom.com/wiki/Blue_Squadron_(Rebel_Alliance)"
-revision: 15879939
-archived: 2026-12-02
+revision: 15904728
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic starfighter squadrons]]"
   - "[[Category - Canon articles]]"
@@ -117,7 +117,13 @@ On the surface around the Citadel, [[Blue Eleven]], the U-wing crewed by Warrant
 
 Blue Squadron flying at Vrogas Vas
 
-Some time during the Galactic Civil War, the Rebel Alliance established a [[Rebel Refueling Base|refueling base]] on the [[Planet|planet]] [[Vrogas Vas]]. In 0 ABY,[^VrogasVasDate-16] Blue Squadron was one of three X-wing squadrons present, carrying out training drills above the planet, when [[Anakin Skywalker|Darth Vader]] arrived there in the search for his son [[Luke Skywalker]]. Blue squadron, along with [[Yellow Squadron (Rebel Alliance)|Yellow Squadron]], were entirely wiped out in the resulting [[Battle of Vrogas Vas|battle]] with the [[Sith Lord]] in his [[TIE Advanced x1]]. Luke Skywalker (Red Five) purposely rammed into him with his X-wing. Father and son both fell to the planet's surface.[^Vader-Down-1-3] In a report to General [[Jan Dodonna]], [[Commander]] [[Arhul Narra]] from Red Squadron, described the event as one of the worst culling of starfighter pilots he'd ever seen, with the loss of Blue, [[Gray Squadron (Rebel Alliance)|Gray]] and Yellow Squadrons, as well as abandoning their starfighter outpost following the arrival of the [[Imperial Navy|Imperial fleet]]. Darth Vader escaped capture, however all Alliance command staff members escaped and all sensitive information stored at the outpost was recovered or intentionally destroyed. The Alliance were able to capture Dr. [[Chelli Lona Aphra]], a high-value prisoner, who was remanded to a [[Sunspot Prison|max security penitentiary]] at [[Sunspot]].[^Rebel-Files-17]
+Some time during the Galactic Civil War, the Rebel Alliance established a [[Rebel Refueling Base|refueling base]] on the [[Planet|planet]] [[Vrogas Vas]]. In 0 ABY,[^VrogasVasDate-16] Blue Squadron was one of three X-wing squadrons present, carrying out training drills above the planet, when [[Anakin Skywalker|Darth Vader]] arrived there in the search for his son [[Luke Skywalker]]. Blue squadron, along with [[Yellow Squadron (Rebel Alliance)|Yellow Squadron]], were entirely wiped out in the resulting [[Battle of Vrogas Vas|battle]] with the [[Sith Lord]] in his [[TIE Advanced x1]]. Luke Skywalker (Red Five) purposely rammed into him with his X-wing. Father and son both fell to the planet's surface.[^Vader-Down-1-3]
+
+Blue Squadron pilot Barion Raner had not been at Vogras Vas and believed that he would have died with his fellow Blue Squadron pilots who were present there if he had been.[^StarPilots-17] In a report to General [[Jan Dodonna]], [[Commander]] [[Arhul Narra]] from Red Squadron described the event as one of the worst culling of starfighter pilots he'd ever seen, with the loss of Blue, [[Gray Squadron (Rebel Alliance)|Gray]] and Yellow Squadrons, as well as abandoning their starfighter outpost following the arrival of the [[Imperial Navy|Imperial fleet]]. Darth Vader escaped capture, but all Alliance command staff members escaped and all sensitive information stored at the outpost was recovered or intentionally destroyed. The Alliance were able to capture Dr. [[Chelli Lona Aphra]], a high-value prisoner, who was remanded to a [[Sunspot Prison|max security penitentiary]] at [[Sunspot]][^Rebel-Files-18] until she [[Prison siege at Sunspot|escaped]].[^Star-Wars-19-19]
+
+### Elliirad
+
+After the incident on Vrogas Vas, Blue Squadron entered a period of rebuilding after the losses sustained at Vader's hands. As part of the rebuild, its surviving pilots, such as Barion Raner, were assigned [[RZ-1 A-wing interceptor|RZ-1 A-wing interceptors]] for the time being while the Alliance rebuilt the squadron. It was with those starfighters that Blue Squadron took part in the Battle of Elliirad as part of Operation: Quick Strike, where Blue Squadron and Yellow Squadron attacked the Elliirad system platform. The Alliance escaped with a fair amount of supplies, but it was unclear whether the battle could be considered a clear Imperial or Rebel "victory."[^StarPilots-17]
 
 ### Tureen VII
 
@@ -130,11 +136,11 @@ Some time during the Galactic Civil War, the Rebel Alliance established a [[Rebe
 
 Blue Group deploy from the *Harbinger*
 
-After the incident on Vrogas Vas, Blue Squadron (Blue Group) were deployed by the stolen [[Imperial I-class Star Destroyer|*Imperial I*-class Star Destroyer]] [[Harbinger (Imperial I-class)|*Harbinger*]], to break the Imperial [[Siege on Tureen VII|blockage]] on [[Tureen VII]]. They were tasked with protecting the *Harbinger* from Imperial TIE fighters, led by Darth Vader in his TIE Advanced x1, while Red Squadron (Red Team) attacked the moon bases. Leia Organa ordered Red Team to provide more room so the supplies could reach the surface but Vader was not making it easy. Luke Skywalker (Red Five) successfully destroyed the moon bases and tried to go after Vader. However, as the Alliance forces had suffered heavy losses, including the *Harbinger* which had to be abandoned, he was urged to stay on mission as there were wounded to evacuate. Several of the squadron's X-wings were destroyed.[^SW-24-9]
+Blue Squadron (Blue Group) were deployed by the stolen [[Imperial I-class Star Destroyer|*Imperial I*-class Star Destroyer]] [[Harbinger (Imperial I-class)|*Harbinger*]], to break the Imperial [[Siege on Tureen VII|blockage]] on [[Tureen VII]]. They were tasked with protecting the *Harbinger* from Imperial TIE fighters, led by Darth Vader in his TIE Advanced x1, while Red Squadron (Red Team) attacked the moon bases. Leia Organa ordered Red Team to provide more room so the supplies could reach the surface but Vader was not making it easy. Luke Skywalker (Red Five) successfully destroyed the moon bases and tried to go after Vader. However, as the Alliance forces had suffered heavy losses, including the *Harbinger* which had to be abandoned, he was urged to stay on mission as there were wounded to evacuate. Several of the squadron's X-wings were destroyed.[^SW-24-9]
 
 ### Battle of Hoth
 
-In [[3 ABY]],[^Galactic-Atlas-18] Blue Squadron was part of the Rebel force stationed on [[Hoth]] when the Empire discovered the base, launching an invasion that signaled the commencement of the [[Battle of Hoth]]. Using T-47 airspeeders, the pilots of Blue Squadron helped to defend [[Echo Base]] from [[All Terrain Armored Transport|All Terrain Armored Transports]] (AT-ATs) and [[All Terrain Scout Transport|All Terrain Scout Transports]] (AT-STs). They destroyed the AT-STs with the [[Speeder|speeder]]'s primary blasters and used their harpoon and tow cables to defeat the AT-ATs. This allowed three transports to escape the base.[^Battlefront-1]
+In [[3 ABY]],[^Galactic-Atlas-20] Blue Squadron was part of the Rebel force stationed on [[Hoth]] when the Empire discovered the base, launching an invasion that signaled the commencement of the [[Battle of Hoth]]. Using T-47 airspeeders, the pilots of Blue Squadron helped to defend [[Echo Base]] from [[All Terrain Armored Transport|All Terrain Armored Transports]] (AT-ATs) and [[All Terrain Scout Transport|All Terrain Scout Transports]] (AT-STs). They destroyed the AT-STs with the [[Speeder|speeder]]'s primary blasters and used their harpoon and tow cables to defeat the AT-ATs. This allowed three transports to escape the base.[^Battlefront-1]
 
 ### Battle on Bakura
 
@@ -146,15 +152,15 @@ At some point during the Galactic Civil War, Blue Squadron were instrumental in 
 
 Blue Squadron B-wing flown by Ten Numb
 
-In [[4 ABY]],[^Galactic-Atlas-18] Blue Squadron participated in the [[Battle of Endor]], composed of a mix of A/SF-01 B-wing starfighters and RZ-1 A-wing interceptors and included a [[Sullustan]] bounty hunter-turned-rebel [[Ten Numb]]. With the A-wings flying fighter cover—a "luxury" other B-Wing squadrons such as [[Blade Squadron]] did not have—and managed to bring down [[Imperial-class Star Destroyer|two]] [[Star Destroyer|Star Destroyers]].[^HelmetCollection67-8] Ten Numb flew a B-wing starfighter under the [[Callsign|callsign]] [[Blue Five]].[^SWCT-Ten-Numb-19]
+In [[4 ABY]],[^Galactic-Atlas-20] Blue Squadron participated in the [[Battle of Endor]], composed of a mix of A/SF-01 B-wing starfighters and RZ-1 A-wing interceptors and included a [[Sullustan]] bounty hunter-turned-rebel [[Ten Numb]]. With the A-wings flying fighter cover—a "luxury" other B-Wing squadrons such as [[Blade Squadron]] did not have—and managed to bring down [[Imperial-class Star Destroyer|two]] [[Star Destroyer|Star Destroyers]].[^HelmetCollection67-8] Ten Numb flew a B-wing starfighter under the [[Callsign|callsign]] [[Blue Five]].[^SWCT-Ten-Numb-21]
 
 ### Subsequent Blue Squadrons
 
-Under the [[New Republic]], [[77 Squadron]] flew as Blue Squadron at the [[Battle of Jakku]].[^HM-20] A [[Blue Squadron (Resistance)|Blue Squadron]] was also active as part of the [[Resistance Starfighter Corps]].[^Episode-VII-21]
+Under the [[New Republic]], [[77 Squadron]] flew as Blue Squadron at the [[Battle of Jakku]].[^HM-22] A [[Blue Squadron (Resistance)|Blue Squadron]] was also active as part of the [[Resistance Starfighter Corps]].[^Episode-VII-23]
 
 ## Behind the scenes
 
-Blue Squadron appears in the [[LEGO Star Wars - The Freemaker Adventures Season Two|second season]] of the non-[[Canon|canon]] *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* animated series. The squadron appeared in four of the five promotional short films designed to promote the series. Blue Squadron is led by Lieutenant [[Colvett Valeria]], who leads the squadron into combat against the Galactic Empire in several skirmishes. In the series, Blue Squadron act as supporting characters to the [[Freemakers - LEGO|Freemakers]], a family of scavengers who join the Rebel Alliance.[^Thrown-Into-Battle-22][^Rowan-s-Secret-Adventure-23][^ZFSPG-24] Under Valeria's leadership, Blue Squadron attacks an Imperial repair depot near [[Alzoc III]] and also participates in the Battle of Endor.[^A-Perilous-Rescue-25][^RROTJ-26] Blue Squadron appeared as a starfighter cosmetic option in the [[2020]] video game *[[Star Wars - Squadrons|Star Wars: Squadrons]]*, that also mentioned their first connection to Valeria and Bakura in Star Wars canon.[^Squadrons-4]
+Blue Squadron appears in the [[LEGO Star Wars - The Freemaker Adventures Season Two|second season]] of the non-[[Canon|canon]] *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* animated series. The squadron appeared in four of the five promotional short films designed to promote the series. Blue Squadron is led by Lieutenant [[Colvett Valeria]], who leads the squadron into combat against the Galactic Empire in several skirmishes. In the series, Blue Squadron act as supporting characters to the [[Freemakers - LEGO|Freemakers]], a family of scavengers who join the Rebel Alliance.[^Thrown-Into-Battle-24][^Rowan-s-Secret-Adventure-25][^ZFSPG-26] Under Valeria's leadership, Blue Squadron attacks an Imperial repair depot near [[Alzoc III]] and also participates in the Battle of Endor.[^A-Perilous-Rescue-27][^RROTJ-28] Blue Squadron appeared as a starfighter cosmetic option in the [[2020]] video game *[[Star Wars - Squadrons|Star Wars: Squadrons]]*, that also mentioned their first connection to Valeria and Bakura in Star Wars canon.[^Squadrons-4]
 
 ## Appearances
 
@@ -201,16 +207,18 @@ Blue Squadron appears in the [[LEGO Star Wars - The Freemaker Adventures Season 
 [^Grounded-14]: "[[Grounded]]" — *[[From a Certain Point of View]]*
 [^SWGeek-15]: *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*
 [^VrogasVasDate-16]: *[[The Star Wars Book]]* places the Battle of Vrogas Vas in the year immediately following the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* states concluded in 0 ABY. Therefore, the [[Battle of Vrogas Vas]] must have taken place in 0 ABY.
-[^Rebel-Files-17]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
-[^Galactic-Atlas-18]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^SWCT-Ten-Numb-19]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Ten Numb - B-Wing Pilot](https://starwarscardtrader.fandom.com/wiki/Ten_Numb_-_B-Wing_Pilot_-_Base_Series_1)
-[^HM-20]: *[[Hyperspace Mountain]]*
-[^Episode-VII-21]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
-[^Thrown-Into-Battle-22]: *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Thrown Into Battle]]"
-[^Rowan-s-Secret-Adventure-23]: *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Rowan's Secret Adventure]]"
-[^ZFSPG-24]: *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Zander Freemaker, Superstar Pilot Guy!]]"
-[^A-Perilous-Rescue-25]: *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[A Perilous Rescue]]"
-[^RROTJ-26]: *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Return of the Return of the Jedi]]"
+[^StarPilots-17]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^Rebel-Files-18]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
+[^Star-Wars-19-19]: [[Star Wars (2015) 19|*Star Wars* (2015) 19]]
+[^Galactic-Atlas-20]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
+[^SWCT-Ten-Numb-21]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Ten Numb - B-Wing Pilot](https://starwarscardtrader.fandom.com/wiki/Ten_Numb_-_B-Wing_Pilot_-_Base_Series_1)
+[^HM-22]: *[[Hyperspace Mountain]]*
+[^Episode-VII-23]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
+[^Thrown-Into-Battle-24]: *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Thrown Into Battle]]"
+[^Rowan-s-Secret-Adventure-25]: *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Rowan's Secret Adventure]]"
+[^ZFSPG-26]: *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Zander Freemaker, Superstar Pilot Guy!]]"
+[^A-Perilous-Rescue-27]: *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[A Perilous Rescue]]"
+[^RROTJ-28]: *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Return of the Return of the Jedi]]"
 
 In other languages
 
@@ -220,4 +228,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Eskadra_Niebieskich_(Sojusz_dla_Przywr%C3%B3cenia_Republiki%29)
 
 - Related categories:
-- Blue Squadron personnel
+- [[Category - Blue Squadron personnel|Blue Squadron personnel]]

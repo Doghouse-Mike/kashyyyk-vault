@@ -4,8 +4,8 @@ aliases:
   - "Knights of the Old Republic 12: Reunion, Part 2"
   - "Star Wars: Knights of the Old Republic 12: Reunion, Part 2"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_12"
-revision: 14755546
-archived: 2026-12-02
+revision: 15893532
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Legends media]]"
@@ -138,12 +138,12 @@ Miscellanea
 
 [^Issue-1]: ***Knights of the Old Republic* 12**
 [^DH-2]: [Star Wars: Knights of the Old Republic #12](https://www.darkhorse.com/Comics/12-932/Star-Wars-Knights-of-the-Old-Republic-12) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629064345/https://www.darkhorse.com/Comics/12-932/Star-Wars-Knights-of-the-Old-Republic-12))
-[^Miller-3]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
+[^Miller-3]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
 
 ## External links
 
 - [Star Wars: Knights of the Old Republic #12](https://www.darkhorse.com/Comics/12-932/Star-Wars-Knights-of-the-Old-Republic-12) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629064345/https://www.darkhorse.com/Comics/12-932/Star-Wars-Knights-of-the-Old-Republic-12))
-- [*Star Wars: Knights of the Old Republic #12*](https://www.farawaypress.com/comics/swknights/swkotor12.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20151103160243/https://www.farawaypress.com/comics/swknights/swkotor12.html))
+- [*Star Wars: Knights of the Old Republic #12*](https://www.farawaypress.com/comics/swknights/swkotor12.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20151103160243/https://www.farawaypress.com/comics/swknights/swkotor12.html))
 
 In other languages
 

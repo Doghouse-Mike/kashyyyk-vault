@@ -1,13 +1,15 @@
 ---
 title: "Miridio IV"
 source: "https://starwars.fandom.com/wiki/Miridio_IV"
-revision: 15876025
-archived: 2026-12-02
+revision: 15898098
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Terrestrial astronomical objects]]"
 class:
   - "Terrestrial"
+points_of_interest:
+  - "[[Antolus Base]]"
 continuity: "Canon"
 kind: "Planets"
 tags:
@@ -18,14 +20,14 @@ tags:
 > |---|---|
 > | **Physical information** | |
 > | Class | Terrestrial[^Pathfinders-6-1] |
-> | Points of interest | Antolus Base[^Pathfinders-6-1] |
+> | Points of interest | [[Antolus Base]][^Pathfinders-6-1] |
 
 > "*Masters Temesh, Fonnick, and Nitani? There's an urgent call. Pirates have raided the Antolus Base on Miridio IV. They're requesting urgent assistance.*"
 >
-> ―A [[Jedi]] reporting the raid on Miridio IV
+> ―A Jedi reporting the raid on Miridio IV
 >
 
-**Miridio IV** was a terrestrial astronomical object that was the site of the Antolus Base during the [[High Republic Era]].[^Pathfinders-6-1] Around [[362 BBY]],[^Date-2] the Antolus Base was raided by [[Pirate|pirates]] and an [[Distress signal|urgent call]] was sent to the [[Batuu Jedi temple|Jedi temple]] on[^Pathfinders-6-1] the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]][^Encyclopedia-3] [[Batuu]] requiring urgent assistance. A [[Unidentified Jedi (Batuu)|Jedi]] then reported the call to three [[Jedi Master|Jedi Masters]]—the [[Human|human]] [[Rooper Nitani]], the [[Twi'lek]][^Pathfinders-6-1] [[Vix Fonnick]],[^Pathfinders-2-4] and the [[Mirialan]] [[Temesh]]—with Nitani suggesting they answer the call. Fonnick, Temesh, and Temesh's [[Padawan]]—the human [[Anula]]—then all agreed with Nitani.[^Pathfinders-6-1]
+**Miridio IV** was a terrestrial astronomical object that was the site of the [[Antolus Base]] during the [[High Republic Era]].[^Pathfinders-6-1] Around [[362 BBY]],[^Date-2] the Antolus Base was [[Raid on the Antolus Base|raided]] by [[Pirate|pirates]] and a [[Distress signal|call]] was sent to the [[Batuu Jedi temple|Jedi temple]] on[^Pathfinders-6-1] the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]][^Encyclopedia-3] [[Batuu]] requiring urgent assistance. A [[Unidentified Jedi (Batuu)|Jedi]] then reported the call to three [[Jedi Master|Jedi Masters]]—the [[Human|human]] [[Rooper Nitani]], the [[Twi'lek]][^Pathfinders-6-1] [[Vix Fonnick]],[^Pathfinders-2-4] and the [[Mirialan]] [[Temesh]]—with Nitani suggesting they answer the call. Fonnick, Temesh, and Temesh's [[Padawan]]—the human [[Anula]]—then all agreed with Nitani.[^Pathfinders-6-1]
 
 ## Behind the scenes
 

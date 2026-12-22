@@ -1,11 +1,16 @@
 ---
 title: "Category:Student organizations"
+aliases:
+  - "Category:Student organizations"
+source: "https://starwars.fandom.com/wiki/Category:Student_organizations"
+revision: 15696226
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by type]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Student organizations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

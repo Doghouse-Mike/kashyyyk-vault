@@ -1,20 +1,33 @@
 ---
 title: "Category:Dathomir Magic"
+aliases:
+  - "Category:Dathomir Magic"
+source: "https://starwars.fandom.com/wiki/Category:Dathomir_Magic"
+revision: 13172682
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture of Dathomir]]"
+  - "[[Category - Force powers]]"
+  - "[[Category - Magic]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is primarily for applications of [[Dathomir Magic]]—spells, chants, and other employments of magic, including [[Force power - Legends|Force powers]] that are *specifically* associated with Dathomir Magic.
 
-# Dathomir Magic
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%97%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%90%E1%83%92%E1%83%98%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (53)
+## Pages in this category (54)
 
 - [[Aspect of the Storm]]
 - [[Bardottan Sphere]]
 - [[Bardottan Sphere - Legends|Bardottan Sphere/Legends]]
 - [[Blood trail]]
+- [[Category - Voodoo|Category:Voodoo]]
 - [[Chant of Resurrection]]
 - [[Chant of Resurrection - Legends|Chant of Resurrection/Legends]]
 - [[Control web]]

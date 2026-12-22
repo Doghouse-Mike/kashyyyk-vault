@@ -1,11 +1,17 @@
 ---
 title: "Category:Slyte"
+aliases:
+  - "Category:Slyte"
+source: "https://starwars.fandom.com/wiki/Category:Slyte"
+revision: 7690022
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Slyte
+This category is for [[Slyte]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

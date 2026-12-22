@@ -1,11 +1,17 @@
 ---
 title: "Category:Studio Colorido employees"
+aliases:
+  - "Category:Studio Colorido employees"
+source: "https://starwars.fandom.com/wiki/Category:Studio_Colorido_employees"
+revision: 13660531
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars - Visions production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Studio Colorido employees
+[[Studio Colorido]] employees.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

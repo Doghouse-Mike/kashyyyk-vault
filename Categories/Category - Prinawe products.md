@@ -1,11 +1,15 @@
 ---
 title: "Category:Prinawe products"
+aliases:
+  - "Category:Prinawe products"
+source: "https://starwars.fandom.com/wiki/Category:Prinawe_products"
+revision: 6099695
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Prinawe products
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

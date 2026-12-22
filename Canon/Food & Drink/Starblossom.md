@@ -1,8 +1,8 @@
 ---
 title: "Starblossom"
 source: "https://starwars.fandom.com/wiki/Starblossom"
-revision: 15720103
-archived: 2026-12-03
+revision: 15892555
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaanian food]]"
   - "[[Category - Canon articles]]"
@@ -81,6 +81,7 @@ The starblossom fruit was mentioned in the current *[[Star Wars]]* [[Canon|canon
 ## Sources
 
 - "[[Core Worlds, Colonies, the Inner Rim and Expansion Region]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+- [[Star Wars - Darth Vader 15 (magazine)|*Star Wars: Darth Vader* 15]] [[Planets (department)|Planets: Alderaan]]
 
 ## Notes and references
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Meads"
+aliases:
+  - "Category:Meads"
+source: "https://starwars.fandom.com/wiki/Category:Meads"
+revision: 15627121
+archived: 2026-12-22
+categories:
+  - "[[Category - Alcoholic beverages]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Meads
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Met)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

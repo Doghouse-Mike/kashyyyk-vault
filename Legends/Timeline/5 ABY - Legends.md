@@ -3,8 +3,8 @@ title: "5 ABY/Legends"
 aliases:
   - "5 ABY/Legends"
 source: "https://starwars.fandom.com/wiki/5_ABY/Legends"
-revision: 15792749
-archived: 2026-12-02
+revision: 15886640
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Years in the Post-Imperial Period]]"
@@ -47,7 +47,7 @@ This year was known as **Year 40** after the [[Great ReSynchronization]].
 - [[Yevetha]] captured [[Black Fifteen]]; [[Duskhan League]] formed.
 - Resurrection of [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure's]] [[Jabba's criminal empire - Legends|criminal empire]] by his [[Zorba Desilijic Tiure|father]] and [[Gorga Desilijic Aarrpo - Legends|nephew]].
 - [[Han Solo - Legends|Han Solo's]] [[Most comfortable chair ever designed|levitating pillow-chair]] categorically recognised as the most comfortable ever designed in the [[Galaxy]].
-- [[Tiercam Dam]] burst on [[Duro - Legends|Duro]] and flooded the [[Valley of Royalty]] with [[Acid - Legends|acid]].
+- [[Tiercan Dam]] burst on [[Duro - Legends|Duro]] and flooded the [[Valley of Royalty]] with [[Acid - Legends|acid]].
 - [[Eriadu Authority]] was fragmented after the defeat of [[Superior General]] [[Sander Delvardus]]. Delvardus fled to the [[Deep Core - Legends|Deep Core]].[^TEA-12]
 - [[Clak'dor VII - Legends|Clak'dor VII]] was liberated by the New Republic.[^TEA-12]
 - The Empire abandoned [[Chazwa - Legends|Chazwa]], [[Deysum III]] and [[Obroa-skai - Legends|Obroa-skai]].[^TEA-12]

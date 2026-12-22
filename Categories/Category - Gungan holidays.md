@@ -1,11 +1,18 @@
 ---
 title: "Category:Gungan holidays"
+aliases:
+  - "Category:Gungan holidays"
+source: "https://starwars.fandom.com/wiki/Category:Gungan_holidays"
+revision: 11527720
+archived: 2026-12-21
+categories:
+  - "[[Category - Gungan culture]]"
+  - "[[Category - Holidays]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gungan holidays
+This category is for [[Holiday (disambiguation)|holidays]] celebrated by the [[Gungan - Legends|Gungans]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

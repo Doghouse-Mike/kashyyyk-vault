@@ -1,11 +1,21 @@
 ---
 title: "Category:Kadas'sa'Nikto"
+aliases:
+  - "Category:Kadas'sa'Nikto"
+source: "https://starwars.fandom.com/wiki/Category:Kadas'sa'Nikto"
+revision: 13256825
+archived: 2026-12-22
+categories:
+  - "[[Category - Nikto]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Nikto - Legends|Nikto]] of the [[Kadas'sa'Nikto - Legends|Kadas'sa'Nikto]] subspecies.
 
-# Kadas'sa'Nikto
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Kadas%27sa%27nikto)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%93%E1%83%90%E1%83%A1%27%E1%83%A1%E1%83%90%27%E1%83%9C%E1%83%98%E1%83%99%E1%83%A2%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

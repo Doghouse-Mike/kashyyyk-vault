@@ -1,15 +1,29 @@
 ---
 title: "Category:Diseases and maladies"
+aliases:
+  - "Category:Diseases and maladies"
+source: "https://starwars.fandom.com/wiki/Category:Diseases_and_maladies"
+revision: 12219105
+archived: 2026-12-21
+categories:
+  - "[[Category - Biology]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Disease|diseases]] and maladies.
 
-# Diseases and maladies
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category%3DKrankheiten,en%3DCategory%3DDiseases_and_maladies,fr%3DCat%C3%A9gorie%3DMaladies)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Enfermedades_y_dolencias)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Maladies)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%90%E1%83%95%E1%83%90%E1%83%93%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%A1%E1%83%9C%E1%83%94%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hastal%C4%B1klar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (251)
+## Pages in this category (257)
 
 - [[Affliceria]]
 - [[Alum mineral sickness]]
@@ -48,6 +62,12 @@ tags:
 - [[Cardiac tamponade]]
 - [[Cardooine Chills]]
 - [[Catatonia]]
+- [[Category - Fictional diseases and maladies|Category:Fictional diseases and maladies]]
+- [[Category - Flu|Category:Flu]]
+- [[Category - Medical conditions|Category:Medical conditions]]
+- [[Category - Mental conditions|Category:Mental conditions]]
+- [[Category - Rodian diseases|Category:Rodian diseases]]
+- [[Category - Viruses|Category:Viruses]]
 - [[Cathington's Disorder]]
 - [[Cathor Fever]]
 - [[Cavern fever]]

@@ -1,11 +1,17 @@
 ---
 title: "Category:Zeetsa"
+aliases:
+  - "Category:Zeetsa"
+source: "https://starwars.fandom.com/wiki/Category:Zeetsa"
+revision: 533669
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zeetsa
+This category is for [[Zeetsa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

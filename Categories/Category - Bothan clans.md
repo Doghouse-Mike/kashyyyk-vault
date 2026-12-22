@@ -1,11 +1,19 @@
 ---
 title: "Category:Bothan clans"
+aliases:
+  - "Category:Bothan clans"
+source: "https://starwars.fandom.com/wiki/Category:Bothan_clans"
+revision: 8445464
+archived: 2026-12-21
+categories:
+  - "[[Category - Bothan culture]]"
+  - "[[Category - Clans]]"
+  - "[[Category - Families by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bothan clans
+This category is for [[Clan|Bothan clans]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

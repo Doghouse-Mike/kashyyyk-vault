@@ -1,11 +1,17 @@
 ---
 title: "Category:Atterrans"
+aliases:
+  - "Category:Atterrans"
+source: "https://starwars.fandom.com/wiki/Category:Atterrans"
+revision: 8625497
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Atterrans
+This category is for individuals from the planet [[Atterra Bravo]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

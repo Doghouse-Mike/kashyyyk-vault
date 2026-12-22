@@ -1,19 +1,41 @@
 ---
 title: "Category:Mandalorian organizations"
+aliases:
+  - "Category:Mandalorian organizations"
+source: "https://starwars.fandom.com/wiki/Category:Mandalorian_organizations"
+revision: 12470007
+archived: 2026-12-22
+categories:
+  - "[[Category - Mandalorian culture]]"
+  - "[[Category - Military units]]"
+  - "[[Category - Organizations by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+The various organizations of the [[Mandalorian - Legends|Mandalorians]].
 
-# Mandalorian organizations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category:Milit%C3%A4rische_Einheiten_(Mandalorianer%29)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Organizaciones_mandalorianas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%9A%E1%83%9D%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Mandalor_organizasyonlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (72)
+## Pages in this category (79)
 
 - [[Aka'liit]]
 - [[Ash'ad]]
 - [[Bloodguard]]
+- [[Category - Ash'ad|Category:Ash'ad]]
+- [[Category - Death Watch|Category:Death Watch]]
+- [[Category - Hidden Chain|Category:Hidden Chain]]
+- [[Category - Hunter's crew|Category:Hunter's crew]]
+- [[Category - Mandalorian clans|Category:Mandalorian clans]]
+- [[Category - Mandalorian Protectors|Category:Mandalorian Protectors]]
+- [[Category - Mandalorian warrior variants|Category:Mandalorian warrior variants]]
 - [[Children of the Watch]]
 - [[Concord Dawn Protectorate]]
 - [[Concordian Crescent Technologies]]

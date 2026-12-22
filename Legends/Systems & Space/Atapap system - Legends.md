@@ -3,8 +3,8 @@ title: "Atapap system/Legends"
 aliases:
   - "Atapap system/Legends"
 source: "https://starwars.fandom.com/wiki/Atapap_system/Legends"
-revision: 15105298
-archived: 2026-12-02
+revision: 15886058
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square N-12]]"
@@ -28,7 +28,7 @@ tags:
 > | **Astrographical information** | |
 > | Region | • [[Inner Rim - Legends\|Inner Rim]][^EAOC-1]<br>• [[The Slice - Legends\|The Slice]][^Region-2] |
 > | Grid square | N-12[^EAOC-1] |
-> | Orbiting bodies | [[Atapap I]] |
+> | Orbiting bodies | [[Atapap One]] |
 
 The **Atapap system** was a [[Star system - Legends|star system]] located within the [[Inner Rim - Legends|Inner Rim]] region of [[The galaxy - Legends|the galaxy]].
 

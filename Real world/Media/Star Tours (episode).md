@@ -4,12 +4,11 @@ aliases:
   - "Behind the Attraction"
   - "Star Tours (Behind the Attraction)"
 source: "https://starwars.fandom.com/wiki/Star_Tours_(episode)"
-revision: 15259862
-archived: 2026-12-03
+revision: 15906581
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
-  - "[[Category - Disney+ Originals]]"
-  - "[[Category - Documentary television episodes]]"
+  - "[[Category - Disney+ documentary episodes]]"
 kind: "Media"
 tags:
   - fandom/starwars

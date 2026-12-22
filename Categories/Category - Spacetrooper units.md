@@ -1,11 +1,16 @@
 ---
 title: "Category:Spacetrooper units"
+aliases:
+  - "Category:Spacetrooper units"
+source: "https://starwars.fandom.com/wiki/Category:Spacetrooper_units"
+revision: 4742410
+archived: 2026-12-22
+categories:
+  - "[[Category - Stormtrooper units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Spacetrooper units
+For all [[Zero-G assault stormtrooper]] units.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:House Praji"
+aliases:
+  - "Category:House Praji"
+source: "https://starwars.fandom.com/wiki/Category:House_Praji"
+revision: 8448179
+archived: 2026-12-21
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Individuals by family]]"
+  - "[[Category - Noble houses]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# House Praji
+Members of [[House Praji - Legends|House Praji]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

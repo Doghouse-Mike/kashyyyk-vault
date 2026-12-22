@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Adventures (2020) 6"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_6"
-revision: 15545031
-archived: 2026-12-03
+revision: 15900070
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -20,6 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Writer | • [[Katie Cook]]<br>• [[Daniel José Older]] |
 > | Penciller | • [[Cara McGee]]<br>• [[Nick Brokenshire]] |
+> | Letterer | [[Johanna Nattalie]] |
 > | Cover artist | [[Francesco Francavilla]] |
 > | **Publication information** | |
 > | Publisher | [[IDW Publishing]] |

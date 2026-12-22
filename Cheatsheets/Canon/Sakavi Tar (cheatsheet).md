@@ -3,6 +3,8 @@ planet: "[[Sakavi Tar]]"
 continuity: "Canon"
 region:
   - "[[Outer Rim Territories]]"
+sector:
+  - "[[Freestanding subsectors]]"
 system:
   - "[[Sakavi Tar system]]"
 grid_square: "I-19"
@@ -14,6 +16,7 @@ species_names:
   - "Sakavian"
 place_names:
   - "Outer Rim Territories"
+  - "Freestanding subsectors"
   - "Sakavi Tar system"
 eras_covered: 0
 generated_by: "cheatsheets.py"
@@ -25,6 +28,7 @@ tags:
 > [!abstract] Location
 > **Grid square:** I-19  
 > **Region:** [[Outer Rim Territories]]  
+> **Sector:** [[Freestanding subsectors]]  
 > **System:** [[Sakavi Tar system]]  
 
 > [!note] World

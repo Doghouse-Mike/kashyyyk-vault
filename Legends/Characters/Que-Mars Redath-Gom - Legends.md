@@ -3,8 +3,8 @@ title: "Que-Mars Redath-Gom/Legends"
 aliases:
   - "Que-Mars Redath-Gom/Legends"
 source: "https://starwars.fandom.com/wiki/Que-Mars_Redath-Gom/Legends"
-revision: 15877175
-archived: 2026-12-02
+revision: 15890115
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -82,6 +82,7 @@ Que-Mars Redath-Gom first appeared in the[^AotC-6] [[2002]][^Year2-7] [[Prequel 
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[The New Essential Guide to Alien Species]]*
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - *[[Star Wars Annual 2013]]* (Picture only)
 - [[2013 Topps Star Wars Galactic Files Series 2|2013 Topps *Star Wars* Galactic Files Series 2]] Card: [Que-Mars Redath-Gom (Jedi Knight)](https://www.tcdb.com/ViewCard.cfm/sid/93283/cid/6569457/2013-Topps-Star-Wars:-Galactic-Files-Series-2-431-Que-Mars-Redath-Gom)  ([backup link](https://web.archive.org/web/20231103100734/https://www.tcdb.com/ViewCard.cfm/sid/93283/cid/6569457/2013-Topps-Star-Wars:-Galactic-Files-Series-2-431-Que-Mars-Redath-Gom))
 - *[[Star Wars - Saga Legends|Star Wars: Saga Legends]]* (Pack: [Battle of Geonosis (Jedi Knights)](https://www.rebelscum.com/Hasbro-Star-Wars/saga-legends-2013/multipacks/tru-exclusive-battle-of-geonosis-jedi-knights-deviss/photo-archive.asp))  ([backup link](https://web.archive.org/web/20180924061517/https://www.rebelscum.com/Hasbro-Star-Wars/saga-legends-2013/multipacks/tru-exclusive-battle-of-geonosis-jedi-knights-deviss/photo-archive.asp))

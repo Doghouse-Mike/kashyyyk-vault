@@ -1,11 +1,16 @@
 ---
 title: "Category:Domain Val"
+aliases:
+  - "Category:Domain Val"
+source: "https://starwars.fandom.com/wiki/Category:Domain_Val"
+revision: 15046704
+archived: 2026-12-21
+categories:
+  - "[[Category - Yuuzhan Vong]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Domain Val
+This category is for members of [[Domain Val]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

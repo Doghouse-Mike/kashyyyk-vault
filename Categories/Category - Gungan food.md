@@ -1,11 +1,18 @@
 ---
 title: "Category:Gungan food"
+aliases:
+  - "Category:Gungan food"
+source: "https://starwars.fandom.com/wiki/Category:Gungan_food"
+revision: 12950657
+archived: 2026-12-21
+categories:
+  - "[[Category - Food of Naboo]]"
+  - "[[Category - Gungan culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gungan food
+This category is for [[Gungan - Legends|Gungan]] food and beverages.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

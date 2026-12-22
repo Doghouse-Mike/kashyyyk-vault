@@ -1,11 +1,19 @@
 ---
 title: "Category:Berries"
+aliases:
+  - "Category:Berries"
+source: "https://starwars.fandom.com/wiki/Category:Berries"
+revision: 15627144
+archived: 2026-12-21
+categories:
+  - "[[Category - Fruits and vegetables]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Berries
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yumu%C5%9Fak_meyveler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

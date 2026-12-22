@@ -1,8 +1,8 @@
 ---
 title: "Csilla"
 source: "https://starwars.fandom.com/wiki/Csilla"
-revision: 15706754
-archived: 2026-12-02
+revision: 15894331
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Csilla system locations]]"
@@ -82,7 +82,7 @@ tags:
 > ―An artist, in his journal
 >
 
-**Csilla** (pronounced /[ˈt͡ʃiːlə](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Temperature|frigid]], [[Water|ice]]-locked [[Planet|planet]] in the [[Unknown Regions]]. It was the [[Homeworld|homeworld]] of the [[Sentience|sentient]], [[Near-human|near-human]] [[Chiss]] [[Species|species]] and the [[Capital|capital]] world of the [[Chiss Ascendancy]]. Though largely unknown to the wider [[The galaxy|galaxy]] during the [[Imperial Era|age]] of the Galactic Empire, [[Scout|exploratory]] missions to the Unknown Regions conducted [[Standard year|years]] later revealed Csilla and other worlds that could be reached through cautious [[Hyperspace|hyperspace]] jumps.
+**Csilla** was a [[Temperature|frigid]], [[Water|ice]]-locked [[Planet|planet]] in the [[Unknown Regions]]. It was the [[Homeworld|homeworld]] of the [[Sentience|sentient]], [[Near-human (2)|near-human]] [[Chiss]] [[Species|species]] and the [[Capital|capital]] world of the [[Chiss Ascendancy]]. Though largely unknown to the wider [[The galaxy|galaxy]] during the [[Imperial Era|age]] of the Galactic Empire, [[Scout|exploratory]] missions to the Unknown Regions conducted [[Standard year|years]] later revealed Csilla and other worlds that could be reached through cautious [[Hyperspace|hyperspace]] jumps.
 
 ## Description
 
@@ -187,4 +187,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Csilla)
 
 - Related categories:
-- Csilla locations
+- [[Category - Csilla locations|Csilla locations]]

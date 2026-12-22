@@ -3,8 +3,8 @@ title: "Scarf/Legends"
 aliases:
   - "Scarf/Legends"
 source: "https://starwars.fandom.com/wiki/Scarf/Legends"
-revision: 15783120
-archived: 2026-12-03
+revision: 15894173
+archived: 2026-12-21
 categories:
   - "[[Category - Apparel by type]]"
   - "[[Category - Legends articles]]"
@@ -31,6 +31,7 @@ Latara and her scarf
 
 - *[[The Old Republic - Revan|The Old Republic: Revan]]* (and [[The Old Republic - Revan (audiobook)|audiobook]])
 - *[[Cloak of Deception]]* (and [[Cloak of Deception (unabridged audiobook)|unabridged audiobook]])
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]])
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Lumrunners]]" — [[Star Wars Adventure Journal 9|*Star Wars Adventure Journal* 9]]
@@ -89,4 +90,4 @@ Latara and her scarf
 - [Scarf](https://en.wikipedia.org/wiki/Scarf)
 
 - Related categories:
-- Scarfs
+- [[Category - Scarfs|Scarfs]]

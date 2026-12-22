@@ -3,8 +3,8 @@ title: "The Rebellion Begins"
 aliases:
   - "Star Wars Rebels: The Rebellion Begins"
 source: "https://starwars.fandom.com/wiki/The_Rebellion_Begins"
-revision: 15469747
-archived: 2026-12-03
+revision: 15896052
+archived: 2026-12-21
 categories:
   - "[[Category - 2014 releases]]"
   - "[[Category - Adaptations that need plot summary]]"
@@ -91,7 +91,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]]   - [[Speeder]]     - [[Speeder bike]]     - [[Speeder bus]]   - [[Troop transport]]     - [[K79-S80 Imperial Troop Transport]] - [[Starship]]   - [[Capital ship]]     - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]       - [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]]         - *[[Devastator]]* (Mentioned only)         - *[[Lawbringer]]*   - [[Corvette]] (Mentioned only)   - [[Cruiser]]     - [[Gozanti-class cruiser\|*Gozanti*-class cruiser]]       - [[Imperial Gozanti-class cruiser\|Imperial *Gozanti*-class cruiser]]         - [[Transport 651]]   - [[Freighter]]     - [[Light freighter]]       - [[VCX-100 light freighter]]         - *[[Ghost]]*   - [[Gunship]]     - [[Auzituck anti-slaver gunship\|*Auzituck* anti-slaver gunship]]   - [[Shuttle]]     - [[Passenger shuttle]] (First appearance)   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]   - [[Transport]] - [[Walker]]   - [[AT-series\|All-terrain vehicle]]     - [[All Terrain Defense Pod]] |
+| - [[Repulsorcraft]]   - [[Speeder]]     - [[Speeder bike]]     - [[Speeder bus]]   - [[Troop transport]]     - [[K79-S80 Imperial Troop Transport]] - [[Starship]]   - [[Capital ship]]     - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]       - [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]]         - *[[Devastator]]* (Mentioned only)         - *[[Lawbringer]]*   - [[Corvette]] (Mentioned only)   - [[Cruiser]]     - [[Gozanti-class cruiser\|*Gozanti*-class cruiser]]       - [[Imperial Gozanti-class cruiser\|Imperial *Gozanti*-class cruiser]]         - [[Transport 651]]   - [[Freighter]]     - [[Light freighter]]       - [[VCX-100 light freighter]]         - *[[Ghost]]*   - [[Gunship]]     - [[Auzituck anti-slaver gunship\|*Auzituck* anti-slaver gunship]]       - [[Wullffwarro's Auzituck anti-slaver gunship]]   - [[Shuttle]]     - [[Passenger shuttle]] (First appearance)   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]   - [[Transport]] - [[Walker]]   - [[AT-series\|All-terrain vehicle]]     - [[All Terrain Defense Pod]] |
 | --- |
 
 Weapons and technology

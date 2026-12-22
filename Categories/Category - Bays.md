@@ -1,11 +1,16 @@
 ---
 title: "Category:Bays"
+aliases:
+  - "Category:Bays"
+source: "https://starwars.fandom.com/wiki/Category:Bays"
+revision: 10787457
+archived: 2026-12-21
+categories:
+  - "[[Category - Bodies of water]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bays
+For various [[Water - Legends|bays]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

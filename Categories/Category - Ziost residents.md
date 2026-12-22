@@ -1,11 +1,17 @@
 ---
 title: "Category:Ziost residents"
+aliases:
+  - "Category:Ziost residents"
+source: "https://starwars.fandom.com/wiki/Category:Ziost_residents"
+revision: 13285905
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ziost residents
+Residents of the [[Planet - Legends|planet]] [[Ziost - Legends|Ziost]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

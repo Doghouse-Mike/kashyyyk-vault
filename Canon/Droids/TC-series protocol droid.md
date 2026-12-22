@@ -3,8 +3,8 @@ title: "TC-series protocol droid"
 aliases:
   - "TC-series protocol droid/Canon"
 source: "https://starwars.fandom.com/wiki/TC-series_protocol_droid"
-revision: 15820428
-archived: 2026-12-03
+revision: 15896212
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cybot Galactica products]]"
@@ -18,6 +18,7 @@ affiliation:
   - "[[Jabba's criminal empire]]"
   - "[[Galactic Republic]]"
   - "[[Galactic Empire]]"
+  - "[[Emperor's Royal Guard]]"
 manufacturer:
   - "[[Cybot Galactica]]"
 continuity: "Canon"
@@ -39,7 +40,7 @@ tags:
 > | **Technical specifications** | |
 > | Height | 1.67 [[Meter\|meters]][^AEYNTK-2] |
 > | **Chronological and political information** | |
-> | Affiliation | • [[Trade Federation]][^TPM-4]<br>• [[Hutt Clan]][^TCW-film-5]<br>• [[Jabba's criminal empire]][^TCW-film-5]<br>• [[Galactic Republic]][^Brain-Invaders-6]<br>• [[Galactic Empire]][^Master-of-Evil-7] |
+> | Affiliation | • [[Trade Federation]][^TPM-4]<br>• [[Hutt Clan]][^TCW-film-5]<br>• [[Jabba's criminal empire]][^TCW-film-5]<br>• [[Galactic Republic]][^Brain-Invaders-6]<br>• [[Galactic Empire]][^Master-of-Evil-7]<br>• [[Emperor's Royal Guard]][^Master-of-Evil-7] |
 
 The **TC-series protocol droid** was a model of [[Protocol droid|protocol droid]] manufactured by [[Cybot Galactica]].[^Protocol-and-Service-Droids-1] The predecessor of[^Master-of-Evil-7] the popular [[3PO-series protocol droid|3PO-series]], it had the same overall appearance and size as that model, but presented a few differences: notably, the manufacturer advertised TC units as being cooler and more unflappable than their 3PO cousins.[^Protocol-and-Service-Droids-1]
 
@@ -106,4 +107,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Droid_protokolarny_serii_TC)
 
 - Related categories:
-- TC-series protocol droids
+- [[Category - TC-series protocol droids|TC-series protocol droids]]

@@ -4,8 +4,8 @@ aliases:
   - "Imperial Interdictor"
   - "Interdictor (Interdictor-class Star Destroyer)"
 source: "https://starwars.fandom.com/wiki/Interdictor_(Interdictor-class)"
-revision: 15514456
-archived: 2026-12-02
+revision: 15896341
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Interdictor-class heavy cruisers]]"
@@ -133,6 +133,7 @@ Admiral Titus ordered his crew to power the gravity well projectors, but they in
 - *[[Ultimate Star Wars, New Edition]]*
 - *[[Star Wars By the Numbers]]*: [Every Type of Ship in Rebels](https://web.archive.org/web/20200116171129/https://www.youtube.com/watch?v=iasSt3JSV4Q) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=iasSt3JSV4Q) is obsolete)
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 - [Brom Titus](https://www.starwars.com/databank/brom-titus) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20180327061652/https://www.starwars.com/databank/brom-titus))
 - [Imperial Interdictor](https://www.starwars.com/databank/imperial-interdictor) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170806144235/https://www.starwars.com/databank/imperial-interdictor))
 

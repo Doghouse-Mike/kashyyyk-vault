@@ -1,11 +1,16 @@
 ---
 title: "Category:Grantek products"
+aliases:
+  - "Category:Grantek products"
+source: "https://starwars.fandom.com/wiki/Category:Grantek_products"
+revision: 14030767
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Grantek products
+This category is for products by [[Grantek]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

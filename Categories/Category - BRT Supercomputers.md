@@ -1,11 +1,19 @@
 ---
 title: "Category:BRT Supercomputers"
+aliases:
+  - "Category:BRT Supercomputers"
+source: "https://starwars.fandom.com/wiki/Category:BRT_Supercomputers"
+revision: 14128127
+archived: 2026-12-21
+categories:
+  - "[[Category - Aratech Repulsor Company products]]"
+  - "[[Category - Artificial intelligences]]"
+  - "[[Category - Class one droids]]"
+  - "[[Category - Supercomputers]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# BRT Supercomputers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

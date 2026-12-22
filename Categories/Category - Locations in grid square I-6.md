@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations in grid square I-6"
+aliases:
+  - "Category:Locations in grid square I-6"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_I-6"
+revision: 12075576
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations in grid square I-6
+This category is for astronomical locations or objects located in [[Standard Galactic Grid|grid]] square I-6.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

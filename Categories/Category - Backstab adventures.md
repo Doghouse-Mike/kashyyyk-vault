@@ -1,11 +1,17 @@
 ---
 title: "Category:Backstab adventures"
+aliases:
+  - "Category:Backstab adventures"
+source: "https://starwars.fandom.com/wiki/Category:Backstab_adventures"
+revision: 13970751
+archived: 2026-12-21
+categories:
+  - "[[Category - Backstab]]"
+  - "[[Category - Unlicensed roleplaying game adventures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Backstab adventures
+This category is for [[Roleplaying game|roleplaying]] adventures published in [[Backstab (magazine)|*Backstab*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,27 @@
 ---
 title: "Category:Lightsaber components"
+aliases:
+  - "Category:Lightsaber components"
+source: "https://starwars.fandom.com/wiki/Category:Lightsaber_components"
+revision: 11962753
+archived: 2026-12-22
+categories:
+  - "[[Category - Lightsabers]]"
+  - "[[Category - Weapon components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is a category for the various components of [[Lightsaber|lightsabers]].
 
-# Lightsaber components
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Lichtschwertteile)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%98%E1%83%9C%E1%83%90%E1%83%97%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%AE%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%94%E1%83%9A%E1%83%98_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (58)
+## Pages in this category (63)
 
 - [[Activation stud]]
 - [[Activator (lightsaber component)]]
@@ -20,6 +32,11 @@ tags:
 - [[Blade emitter - Legends|Blade emitter/Legends]]
 - [[Blade power adjustment knob]]
 - [[Blade-length adjuster]]
+- [[Category - Lightsaber auxiliaries|Category:Lightsaber auxiliaries]]
+- [[Category - Lightsaber crystals|Category:Lightsaber crystals]]
+- [[Category - Lightsaber emitters|Category:Lightsaber emitters]]
+- [[Category - Lightsaber hilts|Category:Lightsaber hilts]]
+- [[Category - Lightsaber lenses|Category:Lightsaber lenses]]
 - [[Charging port]]
 - [[Crystal Lens Assembly]]
 - [[Cyclic crystal array]]

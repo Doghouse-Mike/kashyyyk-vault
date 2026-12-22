@@ -1,15 +1,21 @@
 ---
 title: "Category:1988 miscellaneous releases"
+aliases:
+  - "Category:1988 miscellaneous releases"
+source: "https://starwars.fandom.com/wiki/Category:1988_miscellaneous_releases"
+revision: 14606971
+archived: 2026-12-21
+categories:
+  - "[[Category - 1988 releases]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 1988 miscellaneous releases
+Comic reprint magazines, reference magazines, unlicensed content, and other miscellaneous media released in [[1988]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (21)
+## Pages in this category (23)
 
 - [[Alone Against the Empire]]
 - [[Cargaison Dangereuse]]
@@ -32,3 +38,5 @@ tags:
 - [[Pour une autre guerre|Pour une autre guerre...]]
 - [[Star Comics Magazine 5]]
 - [[Star Wars - Le jeu de rôle de la Guerre des Étoiles|Star Wars: Le jeu de rôle de la Guerre des Étoiles]]
+- [[Team Recovery]]
+- [[The H-Wing Strike Fighter]]

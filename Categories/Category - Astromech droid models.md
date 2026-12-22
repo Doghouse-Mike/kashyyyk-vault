@@ -1,15 +1,27 @@
 ---
 title: "Category:Astromech droid models"
+aliases:
+  - "Category:Astromech droid models"
+source: "https://starwars.fandom.com/wiki/Category:Astromech_droid_models"
+revision: 15695544
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid models by purpose]]"
+  - "[[Category - Maintenance droid models (class two)]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Astromech droid models
+- [Deutsch](https://www.jedipedia.net/wiki/Categor%C3%ADa:Modelos_de_droides_astromec%C3%A1nicos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%94%E1%83%A5%E1%83%90%E1%83%9C%E1%83%98%E1%83%99%E1%83%9D%E1%83%A1%E1%83%98_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%A2%E3%82%B9%E3%83%88%E3%83%AD%E3%83%A1%E3%82%AF%E3%83%BB%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E3%81%AE%E6%A9%9F%E7%A8%AE)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Modelos_de_droides_astromec%C3%A2nicos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (51)
+## Pages in this category (53)
 
 - [[2BB]]
 - [[A-LT Utility Droid]]
@@ -21,6 +33,7 @@ tags:
 - [[BR-series]]
 - [[C-series]]
 - [[C1-series astromech droid]]
+- [[Category - R-series models|Category:R-series models]]
 - [[CB]]
 - [[Cyclens]]
 - [[DRFT-R]]
@@ -32,6 +45,7 @@ tags:
 - [[LE-series droid]]
 - [[Lothal astromech droid]]
 - [[M4-T3 Astromech Droid]]
+- [[Marksman-series Remote]]
 - [[MO-Trak]]
 - [[Orb-Walker]]
 - [[P2 astromech unit]]

@@ -4,8 +4,8 @@ aliases:
   - "Cane Adiss/Legends"
   - "Adiss"
 source: "https://starwars.fandom.com/wiki/Cane_Adiss/Legends"
-revision: 15872372
-archived: 2026-12-02
+revision: 15899209
+archived: 2026-12-21
 categories:
   - "[[Category - Desilijic servants]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -128,7 +128,7 @@ On [[June 4]], [[2002]],[^SW-com-20] "[[Who's Who in Jabba's Palace]]," an artic
 - [What's the Story, Round 6](https://web.archive.org/web/20080608205912/https://www.starwars.com/databank/updates/news20060831.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20060831.html) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jSarek/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jSarek/2) is defunct)
+   [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jsarek/2) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/2) is defunct)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Star Wars Q&A|*Star Wars* Q&A]]" — [[Star Wars Insider 98|*Star Wars Insider* 98]]
@@ -161,7 +161,7 @@ On [[June 4]], [[2002]],[^SW-com-20] "[[Who's Who in Jabba's Palace]]," an artic
 [^Copyright-for-BtM-18]: [Star Wars :behind the magic.](https://publicrecords.copyright.gov/detailed-record/voyager_11750138) on the [U.S. Copyright Office Public Records System](https://en.wikipedia.org/wiki/United_States_Copyright_Office) ([backup link](https://web.archive.org/web/20251007153634/https://publicrecords.copyright.gov/detailed-record/voyager_11750138))
 [^virginia-19]: ![Decipher|70](https://static.wikia.nocookie.net/starwars/images/d/d2/Decipher.jpg/revision/latest/scale-to-width-down/800) [Cane Adiss](https://web.archive.org/web/20050307112658/http://www.decipher.com/artshow/eastereggs/starwarsccg/jabbaspalace/dark/ecaneadiss.html) on [[Decipher]]'s [official website](http://www.decipher.com)  ([original site](http://www.decipher.com/artshow/eastereggs/starwarsccg/jabbaspalace/dark/ecaneadiss.html) is defunct)
 [^SW-com-20]: [Post-*Clones* Fan Magazines](https://web.archive.org/web/20080304002210/https://www.starwars.com/community/fanclub/mag/news20020510.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20020510.html) is defunct)
-[^blog2-21]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jSarek/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jSarek/2) is defunct)
+[^blog2-21]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jsarek/2) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/2) is defunct)
 
 In other languages
 

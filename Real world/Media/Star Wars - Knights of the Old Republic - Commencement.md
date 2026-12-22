@@ -5,8 +5,8 @@ aliases:
   - "Commencement"
   - "Knights of the Old Republic: Commencement"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic:_Commencement"
-revision: 14780973
-archived: 2026-12-03
+revision: 15893492
+archived: 2026-12-21
 categories:
   - "[[Category - Legends media]]"
   - "[[Category - Star Wars - Knights of the Old Republic story arcs]]"
@@ -82,12 +82,12 @@ All issues in the story arc were written by [[John Jackson Miller]], colored by 
 [^Start-Date-3]: [Star Wars: Knights of the Old Republic #1](https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200218120523/https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1))
 [^End-Date-4]: [Star Wars: Knights of the Old Republic #6](https://www.darkhorse.com/Comics/12-892/Star-Wars-Knights-of-the-Old-Republic-6) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629105023/https://www.darkhorse.com/Comics/12-892/Star-Wars-Knights-of-the-Old-Republic-6))
 [^Arc-5]: ***Star Wars: Knights of the Old Republic: Commencement***
-[^Faraway-Star-Wars-Knights-of-the-Old-Republic-5-6]: [*Star Wars: Knights of the Old Republic #5*](https://www.farawaypress.com/comics/swknights/swkotor05.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922095204/https://www.farawaypress.com/comics/swknights/swkotor05.html))
+[^Faraway-Star-Wars-Knights-of-the-Old-Republic-5-6]: [*Star Wars: Knights of the Old Republic #5*](https://www.farawaypress.com/comics/swknights/swkotor05.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922095204/https://www.farawaypress.com/comics/swknights/swkotor05.html))
 [^DarkHorse-Interview-with-Star-Wars-KOTOR-writer-John-Jackson-Miller-5-21-07-7]: [Interview with Star Wars: KOTOR writer John Jackson Miller 5/21/07](https://www.darkhorse.com/Interviews/1436/Interview-with-Star-Wars-KOTOR-writer-John-Jackson-Miller-5-21-07) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([[May 21]], [[2007]]) ([backup link](https://web.archive.org/web/20220516083709/https://www.darkhorse.com/Interviews/1436/Interview-with-Star-Wars-KOTOR-writer-John-Jackson-Miller-5-21-07))
 
 ## External links
 
-- [*Star Wars: Knights of the Old Republic Vol. 1: Commencement*](https://www.farawaypress.com/fiction/books/swkotortpb01.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922103159/https://www.farawaypress.com/fiction/books/swkotortpb01.html))
+- [*Star Wars: Knights of the Old Republic Vol. 1: Commencement*](https://www.farawaypress.com/fiction/books/swkotortpb01.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922103159/https://www.farawaypress.com/fiction/books/swkotortpb01.html))
 
 In other languages
 

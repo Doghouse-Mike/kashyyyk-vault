@@ -1,11 +1,16 @@
 ---
 title: "Category:Locations along the Great Rim Route"
+aliases:
+  - "Category:Locations along the Great Rim Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Great_Rim_Route"
+revision: 15119233
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Great Rim Route
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

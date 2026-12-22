@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: The Concept Art of Ralph McQuarrie"
   - "Star Wars: The Concept Art of Ralph McQuarrie Mini Book"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Concept_Art_of_Ralph_McQuarrie"
-revision: 14799787
-archived: 2026-12-03
+revision: 15897000
+archived: 2026-12-21
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Canon media]]"

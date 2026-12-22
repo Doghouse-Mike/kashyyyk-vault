@@ -1,8 +1,8 @@
 ---
 title: "Gan Tarre"
 source: "https://starwars.fandom.com/wiki/Gan_Tarre"
-revision: 15697879
-archived: 2026-12-02
+revision: 15894319
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems planets]]"
@@ -44,7 +44,7 @@ tags:
 > ―A Republic news anchor, *Missives from the Front*
 >
 
-**Gan Tarre** (pronounced /[gæn tɑrə](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Planet|planet]] in the [[Treskall sector]] of the [[Outer Rim Territories]] known for its [[Engineer|engineers]]. For [[Standard decade|decades]], [[Tarran]] materials experts assisted builders of the [[Galactic Republic]], supplying geopolymers and composite materials.[^Zero-Company-1]
+**Gan Tarre** was a [[Planet|planet]] in the [[Treskall sector]] of the [[Outer Rim Territories]] known for its [[Engineer|engineers]]. For [[Standard decade|decades]], [[Tarran]] materials experts assisted builders of the [[Galactic Republic]], supplying geopolymers and composite materials.[^Zero-Company-1]
 
 In [[19 BBY]],[^Timelines-2] during the [[Outer Rim Sieges]] of the [[Clone Wars]], a [[Politics|political]] bloc in the [[Tarran Assembly]] ratified [[Articles of Secession]], withdrawing Gan Tarre from the Galactic Republic. This allowed a [[Fleet|fleet]] from the [[Confederacy of Independent Systems]] to occupy the world, leading to the removal of [[Kaiser]] [[Traumont]], a Republic ally and a personal friend of [[Supreme Chancellor]] [[Darth Sidious|Sheev Palpatine]].[^Zero-Company-1]
 

@@ -1,15 +1,32 @@
 ---
 title: "Category:Imperial military units"
+aliases:
+  - "Category:Imperial military units"
+  - "Imperial military units"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_military_units"
+revision: 13139239
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Military organizations]]"
+  - "[[Category - Military units by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For units of the [[Imperial Military]].
 
-# Imperial military units
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category:Milit%C3%A4rische_Einheiten_(Galaktisches_Imperium%29)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Unidades_militares_Imperiales)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AE%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D_%E1%83%A5%E1%83%95%E1%83%94%E1%83%93%E1%83%90%E1%83%9C%E1%83%90%E1%83%A7%E1%83%9D%E1%83%A4%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Unidades_militares_Imperiais)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0mparatorluk_askeri_birimleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%92%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B2%D1%96_%D1%84%D0%BE%D1%80%D0%BC%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D0%93%D0%B0%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D1%97_%D0%86%D0%BC%D0%BF%D0%B5%D1%80%D1%96%D1%97)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (123)
+## Pages in this category (138)
 
 - [[108th]]
 - [[39th Recon]]
@@ -24,6 +41,21 @@ tags:
 - [[Batonn Defense Force]]
 - [[Black Banthas]]
 - [[Camp Pa'aal Squadron]]
+- [[Category - Coruscant Guard|Category:Coruscant Guard]]
+- [[Category - Darth Krayt's Galactic Empire military units|Category:Darth Krayt's Galactic Empire military units]]
+- [[Category - Empire-in-exile military units|Category:Empire-in-exile military units]]
+- [[Category - Fel Empire military units|Category:Fel Empire military units]]
+- [[Category - Galactic Empire transport groups|Category:Galactic Empire transport groups]]
+- [[Category - Hell's Hammers|Category:Hell's Hammers]]
+- [[Category - Imperial Army units|Category:Imperial Army units]]
+- [[Category - Imperial fleets|Category:Imperial fleets]]
+- [[Category - Imperial garrisons|Category:Imperial garrisons]]
+- [[Category - Imperial Navy units|Category:Imperial Navy units]]
+- [[Category - Imperial Special Forces units|Category:Imperial Special Forces units]]
+- [[Category - ISB tactical agents|Category:ISB tactical agents]]
+- [[Category - Sector Armies|Category:Sector Armies]]
+- [[Category - Stormtrooper units|Category:Stormtrooper units]]
+- [[Category - Thrawn's confederation units|Category:Thrawn's confederation units]]
 - [[Ceptor (shuttles)]]
 - [[Citadel Guardsmen]]
 - [[Citadel Watchmen]]

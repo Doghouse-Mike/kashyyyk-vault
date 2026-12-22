@@ -1,11 +1,17 @@
 ---
 title: "Category:Sanitation droid models"
+aliases:
+  - "Category:Sanitation droid models"
+source: "https://starwars.fandom.com/wiki/Category:Sanitation_droid_models"
+revision: 14133841
+archived: 2026-12-22
+categories:
+  - "[[Category - Cleaning droid models]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sanitation droid models
+[[Cleaning droid|Cleaning droids]] used for large-scale sanitation.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

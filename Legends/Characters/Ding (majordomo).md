@@ -1,8 +1,8 @@
 ---
 title: "Ding (majordomo)"
 source: "https://starwars.fandom.com/wiki/Ding_(majordomo)"
-revision: 14386235
-archived: 2026-12-02
+revision: 15892095
+archived: 2026-12-21
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Desilijic servants]]"
@@ -36,6 +36,7 @@ tags:
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 In other languages

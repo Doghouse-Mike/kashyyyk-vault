@@ -1,15 +1,25 @@
 ---
 title: "Category:Sandwiches"
+aliases:
+  - "Category:Sandwiches"
+source: "https://starwars.fandom.com/wiki/Category:Sandwiches"
+revision: 13451321
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by type]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category for [[Sandwich|sandwiches]].
 
-# Sandwiches
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%94%E1%83%9C%E1%83%93%E1%83%95%E1%83%98%E1%83%A9%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (46)
 
 - [['Hungry Hutt' breakfast sandwich|"Hungry Hutt" breakfast sandwich]]
 - [[Bantha cheese hoagie]]
@@ -20,6 +30,8 @@ tags:
 - [[Burger]]
 - [[Burger - Legends|Burger/Legends]]
 - [[Canto Club Sandwich]]
+- [[Category - Burgers|Category:Burgers]]
+- [[Category - Sliders|Category:Sliders]]
 - [[Channelfish sandwich]]
 - [[Chudde and orxtle sandwich]]
 - [[Crispy Kaadu Cutlet Sandwich]]

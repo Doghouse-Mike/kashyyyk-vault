@@ -1,11 +1,17 @@
 ---
 title: "Category:Mutated Geonosians"
+aliases:
+  - "Category:Mutated Geonosians"
+source: "https://starwars.fandom.com/wiki/Category:Mutated_Geonosians"
+revision: 10387109
+archived: 2026-12-22
+categories:
+  - "[[Category - Geonosians]]"
+  - "[[Category - Hybrids]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mutated Geonosians
+Category for [[Mutated Geonosian|Mutated Geonosians]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,27 @@
 ---
 title: "Category:Imperial Intelligence personnel of the Galactic Empire"
+aliases:
+  - "Category:Imperial Intelligence personnel of the Galactic Empire"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Intelligence_personnel_of_the_Galactic_Empire"
+revision: 12290502
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Empire military personnel]]"
+  - "[[Category - Imperial Intelligence personnel]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Personnel serving in [[Imperial Intelligence]] under the [[Galactic Empire]].
 
-# Imperial Intelligence personnel of the Galactic Empire
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%93%E1%83%90%E1%83%96%E1%83%95%E1%83%94%E1%83%A0%E1%83%95%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk%27un_%C4%B0mparatorluk_%C4%B0stihbarat%C4%B1_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (112)
+## Pages in this category (116)
 
 - [[3-9]]
 - [[4D6-J-A7]]
@@ -23,6 +35,10 @@ tags:
 - [[Benkin]]
 - [[Berch Teller]]
 - [[Boon]]
+- [[Category - Advanced Weapons Research personnel|Category:Advanced Weapons Research personnel]]
+- [[Category - Death troopers|Category:Death troopers]]
+- [[Category - Members of the Inquisitorius|Category:Members of the Inquisitorius]]
+- [[Category - Naval Intelligence Agency personnel|Category:Naval Intelligence Agency personnel]]
 - [[Chellwinark Frethylrin]]
 - [[Chemish Runazha]]
 - [[Cor Mynus]]

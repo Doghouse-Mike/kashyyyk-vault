@@ -1,11 +1,17 @@
 ---
 title: "Category:Talaos City locations"
+aliases:
+  - "Category:Talaos City locations"
+source: "https://starwars.fandom.com/wiki/Category:Talaos_City_locations"
+revision: 15680630
+archived: 2026-12-22
+categories:
+  - "[[Category - Makeb locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Talaos City locations
+[[Talaos City]] locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

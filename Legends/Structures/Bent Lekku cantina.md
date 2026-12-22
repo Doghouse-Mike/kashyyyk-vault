@@ -1,8 +1,8 @@
 ---
 title: "Bent Lekku cantina"
 source: "https://starwars.fandom.com/wiki/Bent_Lekku_cantina"
-revision: 14971414
-archived: 2026-12-02
+revision: 15898019
+archived: 2026-12-21
 categories:
   - "[[Category - Cantinas]]"
   - "[[Category - Legends articles]]"
@@ -22,4 +22,4 @@ The **Bent Lekku cantina** was a [[Cantina - Legends|cantina]] that was located 
 
 ## Appearances
 
-- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct) (Mentioned only)
+- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct) (First appearance)

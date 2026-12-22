@@ -3,8 +3,8 @@ title: "Combat gloves"
 aliases:
   - "Combat Gloves"
 source: "https://starwars.fandom.com/wiki/Combat_gloves"
-revision: 15354948
-archived: 2026-12-02
+revision: 15886745
+archived: 2026-12-21
 categories:
   - "[[Category - Glove and knuckle weaponry]]"
   - "[[Category - Legends articles]]"
@@ -44,6 +44,9 @@ tags:
 ## Sources
 
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Chance Cube|Chance Cube: Random Cargo Generator]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[Star Wars Roleplaying Game Revised Core Rulebook]]*
 - [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Official Game Guide|*Star Wars: Knights of the Old Republic II: The Sith Lords*: Prima Official Game Guide]]
 - *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]*

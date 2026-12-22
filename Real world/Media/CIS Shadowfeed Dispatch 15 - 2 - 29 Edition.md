@@ -4,8 +4,8 @@ aliases:
   - "CIS Shadowfeed Dispatch 15:2:29 Edition"
   - "Breaking News: Confederacy Storms Duro"
 source: "https://starwars.fandom.com/wiki/CIS_Shadowfeed_Dispatch_15:2:29_Edition"
-revision: 14753775
-archived: 2026-12-02
+revision: 15905919
+archived: 2026-12-21
 categories:
   - "[[Category - 2004 articles and stories]]"
   - "[[Category - CIS Shadowfeed]]"
@@ -88,7 +88,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Chronometer - Legends\|Chrono]] (Mentioned only) - [[Power lance]] (Picture only) - [[Seismic EMP countermine\|Seismic EMP countermines]] (Mentioned only) |
+| - [[Chronometer - Legends\|Chrono]] (Mentioned only) - [[Power lance - Legends\|Power lance]] (Picture only) - [[Seismic EMP countermine\|Seismic EMP countermines]] (Mentioned only) |
 | --- |
 
 Miscellanea

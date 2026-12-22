@@ -1,8 +1,8 @@
 ---
 title: "Selenium"
 source: "https://starwars.fandom.com/wiki/Selenium"
-revision: 15818781
-archived: 2026-12-03
+revision: 15895826
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Substances]]"
@@ -32,6 +32,8 @@ tags:
 ## Sources
 
 - *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
+- [[Star Wars - Build the Millennium Falcon 94|*Star Wars: Build the Millennium Falcon* 94]] [[Secrets of Spaceflight|Secrets of Spaceflight: Astromechs — BB-8]]
+- [[Star Wars - Build Your Own R2-D2 58|*Star Wars: Build Your Own R2-D2* 58]] [[Droid Directory|Droid Directory: BB-8 Astromech, Part 1]]
 - *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
 - *[[Star Wars - List It!|Star Wars: List It!]]*: [10 Helpful Droids](https://web.archive.org/web/20210409190533/https://www.youtube.com/watch?v=kxt1Nohn5wo) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=kxt1Nohn5wo) is obsolete)
 

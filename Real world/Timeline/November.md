@@ -3,8 +3,8 @@ title: "November"
 aliases:
   - "Nov"
 source: "https://starwars.fandom.com/wiki/November"
-revision: 15884186
-archived: 2026-12-02
+revision: 15892127
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -59,7 +59,7 @@ tags:
 - **Nov 15** – [[Ryan Odagawa]] is born in 1975.
 - **[[November 17|Nov 17]]** – [[James Warwick]] is born in 1947.
 - **[[November 18|Nov 18]]** – [[Alan Dean Foster]] is born in 1946.
-- **Nov 18** – [[Alan Moore]] is born in 1953.
+- **Nov 18** – [[Alan Moore]] is born in 1953.[^Alan-Moore-2]
 - **Nov 18** – [[Dominic Armato]] is born in 1976.
 - **Nov 18** – [[Nathan Kress]] is born in 1992.
 - **[[November 19|Nov 19]]** – [[Terrence Carson]] is born in 1958.
@@ -68,7 +68,7 @@ tags:
 - **[[November 21|Nov 21]]** – [[Christie Golden]] is born in 1963.
 - **Nov 21** – [[Megan Ilnitzki]] is born in 1991.
 - **Nov 21** – [[Jack Purvis]] dies in 1997.
-- **[[November 22|Nov 22]]** – [[Roy Thomas]] is born in 1940.[^Roy-Thomas-2]
+- **[[November 22|Nov 22]]** – [[Roy Thomas]] is born in 1940.[^Roy-Thomas-3]
 - **Nov 22** – [[Mads Mikkelsen]] is born in 1965.
 - **Nov 22** – [[Michael Kenneth Williams]] is born in 1966.
 - **Nov 22** – [[Leeanna Walsman]] is born in 1979.
@@ -215,7 +215,8 @@ tags:
 ## Notes and references
 
 [^Ryan-Gosling-1]: [Ryan Gosling Facts](https://www.britannica.com/facts/Ryan-Gosling) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20261113070803/https://www.britannica.com/facts/Ryan-Gosling))
-[^Roy-Thomas-2]: [Making History All His Own: Celebrating the Great Roy Thomas!](https://comicsalliance.com/tribute-roy-thomas/) by Patrick A. Reed on [ComicsAlliance](https://en.wikipedia.org/wiki/ComicsAlliance) ([[November 22]], [[2016]]) ([backup link](https://web.archive.org/web/20260706203832/https://comicsalliance.com/tribute-roy-thomas/))
+[^Alan-Moore-2]: [Alan Moore](https://www.britannica.com/biography/Alan-Moore) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260310014409/https://www.britannica.com/biography/Alan-Moore))
+[^Roy-Thomas-3]: [Making History All His Own: Celebrating the Great Roy Thomas!](https://comicsalliance.com/tribute-roy-thomas/) by Patrick A. Reed on [ComicsAlliance](https://en.wikipedia.org/wiki/ComicsAlliance) ([[November 22]], [[2016]]) ([backup link](https://web.archive.org/web/20260706203832/https://comicsalliance.com/tribute-roy-thomas/))
 
 In other languages
 

@@ -1,11 +1,23 @@
 ---
 title: "Category:Darts"
+aliases:
+  - "Category:Darts"
+source: "https://starwars.fandom.com/wiki/Category:Darts"
+revision: 13172646
+archived: 2026-12-21
+categories:
+  - "[[Category - Dart weapons]]"
+  - "[[Category - Projectiles]]"
+kind: "Weapons"
+weapon_class: "Blasters & ranged"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Darts.
 
-# Darts
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%94%E1%83%9A%E1%83%A8%E1%83%A3%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

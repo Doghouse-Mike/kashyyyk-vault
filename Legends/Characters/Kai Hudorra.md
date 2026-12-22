@@ -5,8 +5,8 @@ aliases:
   - "Kai Huddora"
   - "Master Hudorra"
 source: "https://starwars.fandom.com/wiki/Kai_Hudorra"
-revision: 15883066
-archived: 2026-12-02
+revision: 15893801
+archived: 2026-12-21
 categories:
   - "[[Category - 21st Nova Corps personnel]]"
   - "[[Category - Bothans]]"
@@ -125,6 +125,7 @@ Before he died, Hudorra entrusted [[Bryti]] with a [[Hologram disc - Legends|hol
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[Star Wars - The Ultimate Visual Guide - Special Edition|Star Wars: The Ultimate Visual Guide: Special Edition]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*

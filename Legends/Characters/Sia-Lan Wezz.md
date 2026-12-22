@@ -4,8 +4,8 @@ aliases:
   - "Sia-Lan"
   - "Wezz"
 source: "https://starwars.fandom.com/wiki/Sia-Lan_Wezz"
-revision: 15806389
-archived: 2026-12-03
+revision: 15904750
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -90,6 +90,7 @@ In [[Purge (comic book)|*Star Wars: Purge*]], Sia-Lan's lightsaber blade changes
 ## Appearances
 
 - "[[Shadows of Coruscant]]" — *[[Star Wars Roleplaying Game Core Rulebook]]* (First appearance) (Picture only)
+- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct) (Cover only)
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
 - "[[Battle for Theed]]"
 - "[[Peril on Naboo]]" — *[[Secrets of Naboo]]*

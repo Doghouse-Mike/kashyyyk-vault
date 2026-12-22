@@ -1,8 +1,8 @@
 ---
 title: "Mission to Norval II"
 source: "https://starwars.fandom.com/wiki/Mission_to_Norval_II"
-revision: 15804021
-archived: 2026-12-02
+revision: 15905845
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles in 20 BBY]]"
@@ -39,7 +39,7 @@ Late in the [[Clone Wars - Legends|Clone Wars]],[^GAW-1] [[Confederacy of Indepe
 
 ## Aftermath
 
-The mission would be the Mandalorian Protectors' last: after the Clone Wars, the shell-shocked Alpha-Ø2 left for the [[Extrictarium Nebula - Legends|Extrictarium Nebula]], where he succumbed to [[Clone madness|clone madness]], leaving Dala and Shysa to rebuild the Protectors on the [[Galactic Empire - Legends|Imperial]]-[[Slavery - Legends|enslaved]] [[Mandalore - Legends|Mandalore]].[^HOTM-3]
+The mission would be the Mandalorian Protectors' last: after the Clone Wars, the shell-shocked Alpha-Ø2 left for the [[Extrictarium Nebula - Legends|Extrictarium Nebula]], where he succumbed to [[Clone madness - Legends|clone madness]], leaving Dala and Shysa to rebuild the Protectors on the [[Galactic Empire - Legends|Imperial]]-[[Slavery - Legends|enslaved]] [[Mandalore - Legends|Mandalore]].[^HOTM-3]
 
 ## Appearances
 

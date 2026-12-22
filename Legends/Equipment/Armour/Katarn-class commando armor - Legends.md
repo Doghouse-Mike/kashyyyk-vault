@@ -4,8 +4,8 @@ aliases:
   - "Katarn-class commando armor/Legends"
   - "Visor Mode"
 source: "https://starwars.fandom.com/wiki/Katarn-class_commando_armor/Legends"
-revision: 15856002
-archived: 2026-12-02
+revision: 15903373
+archived: 2026-12-21
 categories:
   - "[[Category - Clone commando armor variants]]"
   - "[[Category - Legends articles]]"

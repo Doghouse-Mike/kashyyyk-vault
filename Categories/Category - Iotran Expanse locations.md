@@ -1,11 +1,16 @@
 ---
 title: "Category:Iotran Expanse locations"
+aliases:
+  - "Category:Iotran Expanse locations"
+source: "https://starwars.fandom.com/wiki/Category:Iotran_Expanse_locations"
+revision: 15240476
+archived: 2026-12-22
+categories:
+  - "[[Category - Suolriep sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Iotran Expanse locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

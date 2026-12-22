@@ -1,8 +1,8 @@
 ---
 title: "Paul Darrow"
 source: "https://starwars.fandom.com/wiki/Paul_Darrow"
-revision: 15876572
-archived: 2026-12-02
+revision: 15904052
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Wilhuff Tarkin]]"
   - "[[Category - Deceased actors]]"
@@ -18,7 +18,7 @@ tags:
 > | **Career** | |
 > | Occupation | Actor |
 
-‡ **Paul Valentine Birkby** was an actor who provided the voice of [[Grand Moff - Legends|Grand Moff]] [[Wilhuff Tarkin - Legends|Wilhuff Tarkin]] in *[[Star Wars - Empire at War|Star Wars: Empire at War]]*, as well as for [[Tremel]], a character who appears prominently in the early stages of the [[Empire's Wrath|Sith Warrior]] storyline of *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*.
+**Paul Darrow** was an actor who provided the voice of [[Grand Moff - Legends|Grand Moff]] [[Wilhuff Tarkin - Legends|Wilhuff Tarkin]] in *[[Star Wars - Empire at War|Star Wars: Empire at War]]*, as well as for [[Tremel]], a character who appears prominently in the early stages of the [[Empire's Wrath|Sith Warrior]] storyline of *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*.
 
 ## External links
 

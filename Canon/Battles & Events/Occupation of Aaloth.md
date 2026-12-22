@@ -1,11 +1,12 @@
 ---
 title: "Occupation of Aaloth"
 source: "https://starwars.fandom.com/wiki/Occupation_of_Aaloth"
-revision: 15461077
-archived: 2026-12-02
+revision: 15900815
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Aaloth]]"
   - "[[Category - Canon articles]]"
+  - "[[Category - Conflicts during the Old Republic-era]]"
   - "[[Category - Conquests and occupations]]"
   - "[[Category - Twi'lek culture]]"
 continuity: "Canon"

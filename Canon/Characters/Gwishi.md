@@ -1,14 +1,14 @@
 ---
 title: "Gwishi"
 source: "https://starwars.fandom.com/wiki/Gwishi"
-revision: 15677049
-archived: 2026-12-02
+revision: 15893315
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Males]]"
   - "[[Category - Members of Kassav's Tempest]]"
+  - "[[Category - Ualaq]]"
 skin_color:
   - "Brown"
 continuity: "Canon"
@@ -22,7 +22,7 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Aqualish]][^A-Test-of-Courage-1] |
+> | Species | [[Aqualish]] ([[Ualaq]])[^A-Test-of-Courage-1] |
 > | Gender | [[Gender\|Male]][^A-Test-of-Courage-1] |
 > | Pronouns | He/him[^High-Republic-Character-Encyclopedia-2] |
 > | Height | 1.78 [[Meter\|meters]] (5 [[Foot\|ft]], 10 in)[^High-Republic-Character-Encyclopedia-2] |
@@ -32,7 +32,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Nihil]][^A-Test-of-Courage-1] |
 
-**Gwishi** was a [[Aqualish]] [[Gender|male]] [[Pirate|pirate]] who held the rank of [[Strike]] in [[Kassav's Tempest]] within the [[Nihil]]. He had three [[Eye|eyes]], having lost his lower right eye, with the area covered by blue scar tissue. Along with [[Klinith Da]], Gwishi was sent to destroy the [[Starship|starship]] *[[Steady Wing]]* as it departed the outpost of [[Port Haileap]]. Whilst at Port Haileap, he posed as a [[Technician|mechanic]], and wore [[Color|orange]] coveralls. As [[Jedi Knight]] [[Vernestra Rwoh]] was boarding the [[Starship|starship]] with her charge [[Avon Sunvale|Avon Starros]] and the [[Protocol droid|protocol droid]] [[J-6]], Gwishi was tinkering with an access panel next to the [[Entry ramp|boarding ramp]]. Rwoh felt an alert sensation through [[The Force|the Force]] when she saw him, a sensation that felt "spiky" to her which she could not explain, although she attempted to brush it off and board the ship.[^A-Test-of-Courage-1]
+**Gwishi** was an [[Ualaq]] [[Aqualish]] [[Gender|male]] [[Pirate|pirate]] who held the rank of [[Strike]] in [[Kassav's Tempest]] within the [[Nihil]]. He had three [[Eye|eyes]], having lost his lower right eye, with the area covered by blue scar tissue. Along with [[Klinith Da]], Gwishi was sent to destroy the [[Starship|starship]] *[[Steady Wing]]* as it departed the outpost of [[Port Haileap]]. Whilst at Port Haileap, he posed as a [[Technician|mechanic]], and wore [[Color|orange]] coveralls. As [[Jedi Knight]] [[Vernestra Rwoh]] was boarding the [[Starship|starship]] with her charge [[Avon Sunvale|Avon Starros]] and the [[Protocol droid|protocol droid]] [[J-6]], Gwishi was tinkering with an access panel next to the [[Entry ramp|boarding ramp]]. Rwoh felt an alert sensation through [[The Force|the Force]] when she saw him, a sensation that felt "spiky" to her which she could not explain, although she attempted to brush it off and board the ship.[^A-Test-of-Courage-1]
 
 ## Appearances
 

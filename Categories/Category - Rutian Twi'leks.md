@@ -1,11 +1,22 @@
 ---
 title: "Category:Rutian Twi'leks"
+aliases:
+  - "Category:Rutian Twi'leks"
+source: "https://starwars.fandom.com/wiki/Category:Rutian_Twi'leks"
+revision: 12823227
+archived: 2026-12-22
+categories:
+  - "[[Category - Twi'leks]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Twi'lek|Twi'leks]] of the [[Rutian]] race.
 
-# Rutian Twi'leks
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Rutianische_Twi%27leks)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%A2%E1%83%95%E1%83%98%27%E1%83%9A%E1%83%94%E1%83%99%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Rutian_Twi%27lekler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

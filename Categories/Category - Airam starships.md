@@ -1,11 +1,20 @@
 ---
 title: "Category:Airam starships"
+aliases:
+  - "Category:Airam starships"
+source: "https://starwars.fandom.com/wiki/Category:Airam_starships"
+revision: 13600955
+archived: 2026-12-21
+categories:
+  - "[[Category - Airams]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Starship - Legends|starships]] that served under the [[Airam (group)|Airam]] clans.
 
-# Airam starships
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Airam_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

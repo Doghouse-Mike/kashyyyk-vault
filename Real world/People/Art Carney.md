@@ -1,8 +1,8 @@
 ---
 title: "Art Carney"
 source: "https://starwars.fandom.com/wiki/Art_Carney"
-revision: 15869976
-archived: 2026-12-02
+revision: 15887152
+archived: 2026-12-21
 categories:
   - "[[Category - Deceased actors]]"
   - "[[Category - The Star Wars Holiday Special actors]]"
@@ -16,11 +16,12 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Born | [[November 4]], [[1910s\|1918]][^This-Week-1] |
+> | Born | [[November 4]], [[1910s#1918\|1918]][^This-Week-1] |
+> | Died | [[November 9]], [[2003]], [Westbrook, Connecticut](https://en.wikipedia.org/wiki/Westbrook,_Connecticut)[^Television-Academy-Obituary-2] |
 > | **Career** | |
 > | Occupation | Actor |
 
-**Art Carney** (born [[November 4]], [[1910s#1918|1918]])[^This-Week-1] portrayed [[Saun Dann]] in *[[The Star Wars Holiday Special]]*.
+**Art Carney** ([[November 4]], [[1910s#1918|1918]][^This-Week-1]—[[November 9]], [[2003]][^Television-Academy-Obituary-2]) portrayed [[Saun Dann]] in [[1978]]'s *[[The Star Wars Holiday Special]]*.
 
 ## Works
 
@@ -37,6 +38,7 @@ tags:
 ## Notes and references
 
 [^This-Week-1]: *[[This Week! in Star Wars]]* [Star Wars LEGO Holiday Cheer, A Mando Mondays Mystery, and More!](https://www.youtube.com/watch?v=DXg-w8u6kL4) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201105203550/https://www.youtube.com/watch?v=DXg-w8u6kL4)) ([Posted on StarWars.com](https://web.archive.org/web/20201114011512/https://www.starwars.com/video/star-wars-lego-holiday-cheer-a-mando-mondays-mystery-and-more))
+[^Television-Academy-Obituary-2]: [Art Carney Dies](https://www.televisionacademy.com/features/news/art-carney-dies) on [Television Academy](https://en.wikipedia.org/wiki/Academy_of_Television_Arts_%26_Sciences) ([[November 11]], [[2003]]) ([backup link](https://web.archive.org/web/20260306031634/https://www.televisionacademy.com/features/news/art-carney-dies))
 
 ## External links
 

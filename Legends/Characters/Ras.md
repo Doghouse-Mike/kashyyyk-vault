@@ -5,8 +5,8 @@ aliases:
   - "Ion Team's Munitions expert"
   - "Ion Team's munitions expert"
 source: "https://starwars.fandom.com/wiki/Ras"
-revision: 15225264
-archived: 2026-12-02
+revision: 15905992
+archived: 2026-12-21
 categories:
   - "[[Category - Clone commandos]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -37,7 +37,7 @@ tags:
 
 ## Biography
 
-Ras, the spec-three of [[Ion Team]], served as the squad's munitions expert. Ras served alongside [[Jedi General - Legends|Jedi General]] [[Roan Shryne]] during the [[Battle of Murkhana (Clone Wars)|Battle of Murkhana]]. Along with his companions [[Captain - Legends|Captain]] [[Climber (clone)|Climber]], [[Trace (clone)|Trace]], and [[Ion Team's spec-one|another commando]], Ras helped ambush [[Clone Commander - Legends|Commander]] [[Salvo (clone trooper)|Salvo's]] attempt to carry out [[Order 66 - Legends|Order 66]], saving [[Jedi - Legends|Jedi]] Shryne, [[Bol Chatak]], and her [[Padawan - Legends|Padawan]] [[Olee Starstone]] from execution. He was later captured along with the rest of his squad and taken to [[Anakin Skywalker - Legends|Darth Vader]].[^Rise-of-Vader-2]
+Ras, the spec-three of [[Ion Team]], served as the squad's munitions expert. Ras served alongside [[Jedi General - Legends|Jedi General]] [[Roan Shryne - Legends|Roan Shryne]] during the [[Battle of Murkhana (Clone Wars)|Battle of Murkhana]]. Along with his companions [[Captain - Legends|Captain]] [[Climber (clone)|Climber]], [[Trace (clone)|Trace]], and [[Ion Team's spec-one|another commando]], Ras helped ambush [[Clone Commander - Legends|Commander]] [[Salvo (clone trooper)|Salvo's]] attempt to carry out [[Order 66 - Legends|Order 66]], saving [[Jedi - Legends|Jedi]] Shryne, [[Bol Chatak]], and her [[Padawan - Legends|Padawan]] [[Olee Starstone]] from execution. He was later captured along with the rest of his squad and taken to [[Anakin Skywalker - Legends|Darth Vader]].[^Rise-of-Vader-2]
 
 ## Behind the scenes
 

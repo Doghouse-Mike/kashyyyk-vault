@@ -1,12 +1,12 @@
 ---
 title: "Making a Full Recovery"
 source: "https://starwars.fandom.com/wiki/Making_a_Full_Recovery"
-revision: 15770236
-archived: 2026-12-02
+revision: 15898279
+archived: 2026-12-21
 categories:
   - "[[Category - 2002 miscellaneous releases]]"
   - "[[Category - Legends media]]"
-  - "[[Category - Wizards of the Coast articles]]"
+  - "[[Category - Wizards.com web supplements]]"
 kind: "Media"
 tags:
   - fandom/starwars

@@ -1,8 +1,8 @@
 ---
 title: "Sai"
 source: "https://starwars.fandom.com/wiki/Sai"
-revision: 15782446
-archived: 2026-12-03
+revision: 15906020
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lightsaber combat]]"
@@ -30,7 +30,7 @@ Luke Skywalker performing the *sai* during his duel with Darth Vader
 
 While the primary purpose of the *sai* was to simply overleap an attack, it could also be applied tactically, such as facilitating retreat or counter-attack. What action the duelist performed depended on the way he jumped, the Force being the main backbone of the [strength](https://en.wikipedia.org/wiki/strength), [height](https://en.wikipedia.org/wiki/height), and [speed](https://en.wikipedia.org/wiki/speed) at which the jump was executed.[^Fightsaber-1]
 
-For counter-attacking, the *sai* provided several options. The most common was to use the fall as the fulcrum for an overhand blow, a maneuver demonstrated by [[Anakin Skywalker - Legends|Darth Vader]] during his duel with [[Roan Shryne]].[^TRODV-2] Another method of countering involved simply using the height of the jump to attack from above, an example being [[Kit Fisto - Legends|Kit Fisto's]] midair cartwheeling during [[Mission to Grievous's castle - Legends|his duel]] with [[Grievous - Legends|Grievous]], allowing him to cut at the cyborg.[^Lair-of-Grievous-3] [[Dooku - Legends|Dooku]] demonstrated a more passive variation of this method during his bout with [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], flourishing his blade as he leapt to drive back Kenobi.[^AOTC-4]
+For counter-attacking, the *sai* provided several options. The most common was to use the fall as the fulcrum for an overhand blow, a maneuver demonstrated by [[Anakin Skywalker - Legends|Darth Vader]] during his duel with [[Roan Shryne - Legends|Roan Shryne]].[^TRODV-2] Another method of countering involved simply using the height of the jump to attack from above, an example being [[Kit Fisto - Legends|Kit Fisto's]] midair cartwheeling during [[Mission to Grievous's castle - Legends|his duel]] with [[Grievous - Legends|Grievous]], allowing him to cut at the cyborg.[^Lair-of-Grievous-3] [[Dooku - Legends|Dooku]] demonstrated a more passive variation of this method during his bout with [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], flourishing his blade as he leapt to drive back Kenobi.[^AOTC-4]
 
 The *sai* has also been applied in more tactical functions, for retreating or outflanking opponents. A technique demonstrated by [[Luke Skywalker - Legends|Luke Skywalker]] during his duel with Darth Vader involved leaping above the opponent and attacking from behind.[^TESB-5] This method became associated with the [[Form IV - Legends|Ataru combat form]]. However, it was not without risk, as the opponent could simply stab upward while the duelist was above them.[^ROTSn-6] The *sai* has also been applied to allow for retreat, the duelist simply leaping away when they overleapt the attack, as shown by Luke Skywalker's retreat from Vader during [[Battle of Endor - Legends#Demise of the Sith|their rematch]], leaping onto an overhead gantry.[^ROTJ-7]
 

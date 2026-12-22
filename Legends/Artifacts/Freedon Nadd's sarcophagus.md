@@ -1,8 +1,8 @@
 ---
 title: "Freedon Nadd's sarcophagus"
 source: "https://starwars.fandom.com/wiki/Freedon_Nadd's_sarcophagus"
-revision: 14806169
-archived: 2026-12-02
+revision: 15900137
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith sarcophagi]]"
@@ -44,7 +44,7 @@ tags:
 > ―Master [[Arca Jeth]]
 >
 
-Within the [[Tomb of Freedon Nadd|tomb of Freedon Nadd]] was **a sarcophagus** that contained the physical remains of [[Freedon Nadd]], [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]]. The sarcophagus also contained [[Freedon Nadd's short lightsaber]], which could have been taken from it by companions of [[Meetra Surik]].
+Within the [[Tomb of Freedon Nadd|tomb of Freedon Nadd]] was **a sarcophagus** that contained the physical remains of [[Freedon Nadd]],[^DLOTS2-2] [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]].[^EGTTF-3] The sarcophagus also contained [[Freedon Nadd's short lightsaber]], which could have been taken from it by companions of [[Meetra Surik]].[^KotOR-II-4]
 
 ## Appearances
 
@@ -77,3 +77,6 @@ Within the [[Tomb of Freedon Nadd|tomb of Freedon Nadd]] was **a sarcophagus** t
 ## Notes and references
 
 [^Tales-of-the-Jedi-audio--1]: [[Tales of the Jedi (audio drama)|*Tales of the Jedi* audio drama]]
+[^DLOTS2-2]: [[Tales of the Jedi – Dark Lords of the Sith 2|*Tales of the Jedi – Dark Lords of the Sith* 2]]
+[^EGTTF-3]: [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
+[^KotOR-II-4]: *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*

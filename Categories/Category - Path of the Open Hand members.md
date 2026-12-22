@@ -1,15 +1,25 @@
 ---
 title: "Category:Path of the Open Hand members"
+aliases:
+  - "Category:Path of the Open Hand members"
+source: "https://starwars.fandom.com/wiki/Category:Path_of_the_Open_Hand_members"
+revision: 13300443
+archived: 2026-12-22
+categories:
+  - "[[Category - Path of the Open Hand]]"
+  - "[[Category - Religious workers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Path of the Open Hand]].
 
-# Path of the Open Hand members
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A8%E1%83%9A%E1%83%98%E1%83%9A%E1%83%98_%E1%83%AE%E1%83%94%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%94%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (85)
+## Pages in this category (87)
 
 - [[Alirya]]
 - [[Aris Ade]]
@@ -18,6 +28,8 @@ tags:
 - [[Binnot Ullo]]
 - [[Bokana Koss]]
 - [[Calar]]
+- [[Category - Children of the Open Hand|Category:Children of the Open Hand]]
+- [[Category - Littles|Category:Littles]]
 - [[Chal]]
 - [[Delwin]]
 - [[Dinube]]

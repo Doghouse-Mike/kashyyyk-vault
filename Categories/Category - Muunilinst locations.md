@@ -1,11 +1,18 @@
 ---
 title: "Category:Muunilinst locations"
+aliases:
+  - "Category:Muunilinst locations"
+source: "https://starwars.fandom.com/wiki/Category:Muunilinst_locations"
+revision: 15135761
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Muunilinst system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Muunilinst locations
+This category is for locations on the planet of [[Muunilinst - Legends|Muunilinst]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

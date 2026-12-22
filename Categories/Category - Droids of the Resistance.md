@@ -1,11 +1,18 @@
 ---
 title: "Category:Droids of the Resistance"
+aliases:
+  - "Category:Droids of the Resistance"
+source: "https://starwars.fandom.com/wiki/Category:Droids_of_the_Resistance"
+revision: 14415241
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by affiliation]]"
+  - "[[Category - Resistance members]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droids of the Resistance
+Individual droids who worked for the [[Resistance]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

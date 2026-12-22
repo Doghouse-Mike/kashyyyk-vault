@@ -4,8 +4,8 @@ aliases:
   - "48 Roller wheel bike/Legends"
   - "48 Roller"
 source: "https://starwars.fandom.com/wiki/48_Roller_wheel_bike/Legends"
-revision: 14967741
-archived: 2026-12-02
+revision: 15890449
+archived: 2026-12-21
 categories:
   - "[[Category - Gallis-Tech products]]"
   - "[[Category - Legends articles]]"
@@ -51,6 +51,8 @@ Jann Tosh's wheel bike
 
 The 48 Roller was essentially a single large wheel, with its motor and seats contained within its circumference.
 
+It was powered by a pair of jet [[Engine - Legends|engines]], which gave it impressive speed but also made it harder to control. A skilled operator could steer it simply by leaning in the desired direction, while an inexperienced rider was likely to crash. The type was often found on frontier worlds of the [[Outer Rim Territories - Legends|Outer Rim Territories]], where it was particularly popular among the young.[^FDCR-1]
+
 A variant of the type seen in the early years of the Empire had a pair of outrigger pods on either side, each with three seats, the central seat on each side being raised higher for a pilot and equipped with handlebars.[^TLP-3]
 
 However, the normal capacity of the type is stated as just one pilot and one passenger, with the pilot sitting within the wheel, and steering using a combination of handlebars and shifting body weight.[^TUR-2]
@@ -69,7 +71,7 @@ Gallis-Tech also produced a two-seater wheelbike type with somewhat differing ch
 
 The real-life counterpart to the wheel bike is the [monowheel](https://en.wikipedia.org/wiki/Monowheel).
 
-The original depiction of the 48 Roller differs considerably fron the more recent descriptions in sourcebooks, which appear to be influenced by the [[Scout Wheelbike]], although enough differences of detail remain to confirm the distinction between the two types.
+The original depiction of the 48 Roller differs considerably from the more recent descriptions in sourcebooks, which appear to be influenced by the [[Scout Wheelbike]], although enough differences of detail remain to confirm the distinction between the two types.
 
 ## Appearances
 

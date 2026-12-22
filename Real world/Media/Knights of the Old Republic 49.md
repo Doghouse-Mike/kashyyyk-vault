@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Knights of the Old Republic 49: Demon, Part 3"
   - "Star Wars: Knights of the Old Republic 49: Demon, Part 3"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_49"
-revision: 14738433
-archived: 2026-12-02
+revision: 15893657
+archived: 2026-12-21
 categories:
   - "[[Category - 2010 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -125,7 +125,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic #49 -- Demon part 3](https://www.darkhorse.com/Comics/16-419/Star-Wars-Knights-of-the-Old-Republic-49----Demon-part-3) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102154403/https://www.darkhorse.com/Comics/16-419/Star-Wars-Knights-of-the-Old-Republic-49----Demon-part-3))
 - [Star Wars: Knights of the Old Republic (2006) #49](https://www.marvel.com/comics/issue/54368/star_wars_knights_of_the_old_republic_2006_49) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20230215081656/https://www.marvel.com/comics/issue/54368/star_wars_knights_of_the_old_republic_2006_49))
-- [*Star Wars: Knights of the Old Republic #49*](https://www.farawaypress.com/comics/swknights/swkotor49.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20100419130146/https://www.farawaypress.com/comics/swknights/swkotor49.html))
+- [*Star Wars: Knights of the Old Republic #49*](https://www.farawaypress.com/comics/swknights/swkotor49.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20100419130146/https://www.farawaypress.com/comics/swknights/swkotor49.html))
 
 In other languages
 

@@ -1,15 +1,28 @@
 ---
 title: "Category:Interplanetary governments"
+aliases:
+  - "Category:Interplanetary governments"
+source: "https://starwars.fandom.com/wiki/Category:Interplanetary_governments"
+revision: 14815765
+archived: 2026-12-22
+categories:
+  - "[[Category - Governments by type]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for interplanetary governments that controlled more than one [[Planet|planet]].
 
-# Interplanetary governments
+For planetary governments, see [[Category - Planetary governments|Category:Planetary governments]].
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%90%E1%83%97%E1%83%90%E1%83%A8%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1%E1%83%98_%E1%83%9B%E1%83%97%E1%83%90%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Gezegenler_aras%C4%B1_h%C3%BCk%C3%BCmetler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (80)
+## Pages in this category (84)
 
 - [[Adarian government]]
 - [[Advozse Hegemony]]
@@ -20,6 +33,10 @@ tags:
 - [[Atrisian Commonwealth - Legends|Atrisian Commonwealth/Legends]]
 - [[Azure Imperium]]
 - [[Botor Enclave - Legends|Botor Enclave/Legends]]
+- [[Category - Galactic governments|Category:Galactic governments]]
+- [[Category - Imperial states and governments|Category:Imperial states and governments]]
+- [[Category - Sith states and governments|Category:Sith states and governments]]
+- [[Category - Tion Cluster historic states|Category:Tion Cluster historic states]]
 - [[Chiss Ascendancy]]
 - [[Chiss Ascendancy - Legends|Chiss Ascendancy/Legends]]
 - [[Clan Assembly]]

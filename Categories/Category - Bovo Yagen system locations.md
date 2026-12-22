@@ -1,11 +1,17 @@
 ---
 title: "Category:Bovo Yagen system locations"
+aliases:
+  - "Category:Bovo Yagen system locations"
+source: "https://starwars.fandom.com/wiki/Category:Bovo_Yagen_system_locations"
+revision: 15120784
+archived: 2026-12-21
+categories:
+  - "[[Category - Kailion sector locations]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bovo Yagen system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

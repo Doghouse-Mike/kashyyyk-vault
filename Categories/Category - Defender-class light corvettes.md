@@ -1,11 +1,19 @@
 ---
 title: "Category:Defender-class light corvettes"
+aliases:
+  - "Category:Defender-class light corvettes"
+source: "https://starwars.fandom.com/wiki/Category:Defender-class_light_corvettes"
+revision: 10433511
+archived: 2026-12-21
+categories:
+  - "[[Category - Corvettes]]"
+  - "[[Category - Rendili Vehicle Corporation products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Defender-class light corvettes
+This category is for [[Defender-class light corvette - Legends|*Defender*-class light corvettes]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

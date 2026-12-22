@@ -1,8 +1,8 @@
 ---
 title: "Return of the Kyber Saber"
 source: "https://starwars.fandom.com/wiki/Return_of_the_Kyber_Saber"
-revision: 15516540
-archived: 2026-12-03
+revision: 15900844
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - LEGO Star Wars - The Freemaker Adventures]]"
@@ -62,7 +62,7 @@ On the planet of Rowan's hiding place, Naare disembarks from the *[[Eclipse Figh
 
 Back at the Freemaker Garage, Rowan devises a plot that involves impersonating the Emperor and tricking Naare into giving the Kyber Saber to him. Zander and Kordi think that Rowan's plan has a poor chance of success until Rowan convinces them that the fate of the Galaxy rests on three kids. Before departing, Kordi proposes the use of a wild card. Meanwhile on the uncharted planet, Naare uses the Kyber Saber to destroy a nearby planet. While celebrating her victory, she is contacted by the Emperor who demands his Kyber Saber. He vows to wipe out the [[Alliance to Restore the Republic|Rebellion]] before dinner as well as anyone he doesn't like. The Emperor is enraged to see Naare using the weapon; remarking that he would not let Vader let alone a "second-rate" Sith like Naare touch it.
 
-Naare responds that she is wielding the most powerful weapon in the Galaxy and asks the Emperor why she should give it to him. While the Emperor struggles to come up with an answer, Naare tells him that she is coming to give him the weapon and tear him into a thousand pieces. The Emperor tries to make amends but Naare responds that when she [[Skirmish on Coruscant (Kyber Saber)|arrives]] on Coruscant she would be the [[Galactic Emperor|Empress]]. Palpatine responds that would be a problem.
+Naare responds that she is wielding the most powerful weapon in the Galaxy and asks the Emperor why she should give it to him. While the Emperor struggles to come up with an answer, Naare tells him that she is coming to give him the weapon and tear him into a thousand pieces. The Emperor tries to make amends but Naare responds that when she [[Clash on Coruscant - LEGO|arrives]] on Coruscant she would be the [[Galactic Emperor|Empress]]. Palpatine responds that would be a problem.
 
 ### Infiltrating Coruscant
 
@@ -149,7 +149,7 @@ Droid models
 
 Events
 
-| - [[Imperial Era]]   - [[Empire Day]]   - [[Galactic Civil War]]     - [[Mission to investigate Mygeeto]] (First mentioned)   - [[Quest for the Kyber Saber Crystals]]     - [[Duel on the Wheel]] (Mentioned only)     - [[Skirmish on Coruscant (Kyber Saber)\|Skirmish on Coruscant]] (First appearance) |
+| - [[Imperial Era]]   - [[Empire Day]]   - [[Galactic Civil War]]     - [[Mission to investigate Mygeeto]] (First mentioned)   - [[Quest for the Kyber Saber Crystals]]     - [[Duel on the Wheel]] (Mentioned only)     - [[Clash on Coruscant - LEGO\|Skirmish on Coruscant]] (First appearance) |
 | --- |
 
 Locations

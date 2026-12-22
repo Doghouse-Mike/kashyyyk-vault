@@ -2,9 +2,10 @@
 title: "Aquala/Legends"
 aliases:
   - "Aquala/Legends"
+  - "Finned Aqualish"
 source: "https://starwars.fandom.com/wiki/Aquala/Legends"
-revision: 15729434
-archived: 2026-12-02
+revision: 15889638
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish subspecies]]"
   - "[[Category - Legends articles]]"
@@ -60,6 +61,7 @@ tags:
 - *[[Alien Anthology]]*
 - [[Ando - Planet of the Walrus Men|Ando: Planet of the Walrus Men]]: [Part 1: Any Port in a Storm](https://web.archive.org/web/20090603071720/http://www.wizards.com/default.asp?x=starwars/article/sw20030703ando1) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030703ando1) is defunct)
 - *[[The New Essential Guide to Alien Species]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] [[Star Wars A–Z|Star Wars A–Z: AA-9 Cargo Transporter–Aqualish]]
 - *[[Dangerous Covenants]]*
 
 ## Notes and references

@@ -1,8 +1,8 @@
 ---
 title: "Phylo Gandish"
 source: "https://starwars.fandom.com/wiki/Phylo_Gandish"
-revision: 15607215
-archived: 2026-12-02
+revision: 15904662
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"

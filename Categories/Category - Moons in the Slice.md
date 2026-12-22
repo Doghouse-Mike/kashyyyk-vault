@@ -1,15 +1,26 @@
 ---
 title: "Category:Moons in the Slice"
+aliases:
+  - "Category:Moons in the Slice"
+source: "https://starwars.fandom.com/wiki/Category:Moons_in_the_Slice"
+revision: 15106701
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Slice]]"
+  - "[[Category - Moons by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Moon|moons]] located in [[The Slice|the Slice]].
 
-# Moons in the Slice
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%AD%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%97%E1%83%95%E1%83%90%E1%83%A0%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (178)
+## Pages in this category (181)
 
 - [[Aderalis]]
 - [[Aereen]]
@@ -30,6 +41,8 @@ tags:
 - [[Blathar III]]
 - [[Brelor]]
 - [[Calito]]
+- [[Category - Moons in Hutt Space|Category:Moons in Hutt Space]]
+- [[Category - Moons in the Arrowhead|Category:Moons in the Arrowhead]]
 - [[Cather]]
 - [[Chenini]]
 - [[Chenini - Legends|Chenini/Legends]]
@@ -169,6 +182,7 @@ tags:
 - [[Ulbasca]]
 - [[Umbara's outermost moon]]
 - [[Uncovalor]]
+- [[Unidentified dead moon (Cron system)]]
 - [[Unidentified farming moon]]
 - [[Unidentified moon (Ando system)]]
 - [[Unidentified moon (Gansevor)]]

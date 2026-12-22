@@ -1,11 +1,18 @@
 ---
 title: "Category:Starships of the Rneekii"
+aliases:
+  - "Category:Starships of the Rneekii"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Rneekii"
+revision: 14104868
+archived: 2026-12-22
+categories:
+  - "[[Category - Pirate starships]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of the Rneekii
+This category is for starships operated by the [[Rneekii]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

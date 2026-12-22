@@ -1,8 +1,8 @@
 ---
 title: "Lead Cloning Technician"
 source: "https://starwars.fandom.com/wiki/Lead_Cloning_Technician"
-revision: 15006441
-archived: 2026-12-02
+revision: 15905873
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -66,7 +66,7 @@ As the project neared its end, only two clones proved to be more stable than tho
 
 Darth Vader allows the Dark Apprentice, the Lead Cloning Technician's greatest creation, to view the dead body of Galen Marek.
 
-The clone who became Darth Vader's "Dark Apprentice" proved to be far greater and more impressive than his renegade "brother," as well as the rest of his imperfect precursors. Although his rate of progress impressed both Vader and the Technician who observed his development, the clone was initially troubled as the others were, but to a lesser degree. Early signs of his inherent weaknesses included the first memory he experienced upon his decanting—a memory of Juno Eclipse. In spite of his initial curiosity about her whereabouts, the clone maintained a steady focus on the objective of passing his trials without error. Nevertheless, he still experienced the same identity crisis that drove his brothers to [[Clone madness|madness]], but eventually overcame the side-effects after compartmentalizing Marek's memories, an action which allowed him to distinguish his own experiences from those of Marek.[^TFU2-databank-1][^DT-5]
+The clone who became Darth Vader's "Dark Apprentice" proved to be far greater and more impressive than his renegade "brother," as well as the rest of his imperfect precursors. Although his rate of progress impressed both Vader and the Technician who observed his development, the clone was initially troubled as the others were, but to a lesser degree. Early signs of his inherent weaknesses included the first memory he experienced upon his decanting—a memory of Juno Eclipse. In spite of his initial curiosity about her whereabouts, the clone maintained a steady focus on the objective of passing his trials without error. Nevertheless, he still experienced the same identity crisis that drove his brothers to [[Clone madness - Legends|madness]], but eventually overcame the side-effects after compartmentalizing Marek's memories, an action which allowed him to distinguish his own experiences from those of Marek.[^TFU2-databank-1][^DT-5]
 
 The clone's rate of success astounded the shocked Lead Cloning Technician, who finally concluded that the project was finally ready to be deemed a success. With the project's conclusion, the Technician anticipated an opportunity to leave Kamino for home. By this time, the results of the entire project had been recorded onto the Technician's personal entry logs in the form of a private journal. In the aftermath of the [[Assault on Kamino]], fought between the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] and the Galactic Empire, the Technician's notes were found in the garbage processing facility on [[Kamino Station X]].[^TFU2-databank-1]
 

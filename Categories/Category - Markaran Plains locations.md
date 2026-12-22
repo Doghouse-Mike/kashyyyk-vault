@@ -1,11 +1,17 @@
 ---
 title: "Category:Markaran Plains locations"
+aliases:
+  - "Category:Markaran Plains locations"
+source: "https://starwars.fandom.com/wiki/Category:Markaran_Plains_locations"
+revision: 5155273
+archived: 2026-12-22
+categories:
+  - "[[Category - Balmorra locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Markaran Plains locations
+Locations in the [[Markaran Plains]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

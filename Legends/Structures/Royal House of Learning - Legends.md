@@ -3,8 +3,8 @@ title: "Royal House of Learning/Legends"
 aliases:
   - "Royal House of Learning/Legends"
 source: "https://starwars.fandom.com/wiki/Royal_House_of_Learning/Legends"
-revision: 15661708
-archived: 2026-12-03
+revision: 15904718
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Schools]]"
@@ -40,6 +40,7 @@ The institute was so well respected that even members of the [[Jedi Order - Lege
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The Predators]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
+- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
 
 ## Sources

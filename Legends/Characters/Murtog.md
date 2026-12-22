@@ -1,8 +1,8 @@
 ---
 title: "Murtog"
 source: "https://starwars.fandom.com/wiki/Murtog"
-revision: 15808338
-archived: 2026-12-02
+revision: 15889330
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -38,4 +38,5 @@ tags:
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Murtog)
+- [polski](https://www.ossus.pl/biblioteka/Murtog)
 - [Türkçe](https://starwarsturkiye.com/wiki/Murtog)

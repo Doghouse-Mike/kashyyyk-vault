@@ -1,8 +1,8 @@
 ---
 title: "Encyclopedia (StarWars.com)"
 source: "https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)"
-revision: 15761593
-archived: 2026-12-02
+revision: 15904838
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Online reference databases]]"
@@ -11,8 +11,6 @@ kind: "Media"
 tags:
   - fandom/starwars
 ---
-
-
 Logo for the Encyclopedia
 
 The **Encyclopedia** was, from [[September 13]], [[2011]] to [[July 1]], [[2014]], the [[Databank (original)|Databank]]'s successor as the only official *[[Star Wars]]* information database made available to the public. It was replaced by another online encyclopedia called the [[Databank (2014-)|Databank]]. It was available on [[StarWars.com]]. All entries featured a link to [[Wookieepedia]]. The Encyclopedia entries only contained information pertaining to the six *Star Wars* films and [[Star Wars - The Clone Wars|*The Clone Wars*]] series, and did not incorporate any [[Star Wars Legends|Expanded Universe]] material, although they did include some extra background information not shown in the films or *The Clone Wars* themselves.
@@ -134,7 +132,7 @@ Canon miscellanea
 
 Legends miscellanea
 
-| - [[Bioelectricity - Legends\|Bioelectricity]] - [[Clothing - Legends\|Clothing]]   - [[Cannom collar - Legends\|Cannom Collar]] (Picture only) - [[Geyser - Legends\|Geyser]] |
+| - [[Bioelectricity - Legends\|Bioelectricity]] - [[Clothing - Legends\|Clothing]]   - [[Cannom collar - Legends\|Cannom Collar]] (Picture only)   - [[Hat - Legends\|Hat]]     - [[Kuati turban]] (Picture only) - [[Geyser - Legends\|Geyser]] |
 | --- |
 
 ## Sources
@@ -143,7 +141,7 @@ Legends miscellanea
 
 ## Notes and references
 
-[^Question--1]: Pablo Hidalgo ([@infinata.bsky.social](https://bsky.app/profile/infinata.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/infinata.bsky.social/post/3md72cbo7n22e) on [[January 24]], [[2026]]): "When it started in 2011-2012, it only drew material from George Lucas' Star Wars, so that wouldn't include Legends. But after that, I'm not sure what its next steps of evolution would entail." ([backup link](https://web.archive.org/web/20260125025344/https://bsky.app/profile/infinata.bsky.social/post/3md72cbo7n22e))
+[^Question--1]: Pablo Hidalgo ([@infinata.bsky.social](https://bsky.app/profile/infinata.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/infinata.bsky.social/post/3md72cbo7n22e) on [[January 24]], [[2026]]): "When it started in 2011-2012, it only drew material from George Lucas' Star Wars, so that wouldn't include Legends. But after that, I'm not sure what its next steps of evolution would entail." ([backup link](https://web.archive.org/web/20260125025344/https://bsky.app/profile/infinata.bsky.social/post/3md72cbo7n22e))
 
 ## External links
 

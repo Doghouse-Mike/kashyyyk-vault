@@ -1,11 +1,16 @@
 ---
 title: "Category:Ergesh culture"
+aliases:
+  - "Category:Ergesh culture"
+source: "https://starwars.fandom.com/wiki/Category:Ergesh_culture"
+revision: 4621424
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ergesh culture
+This category is for elements of [[Ergesh]] culture.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

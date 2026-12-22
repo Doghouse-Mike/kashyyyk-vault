@@ -1,11 +1,16 @@
 ---
 title: "Category:Red supergiants"
+aliases:
+  - "Category:Red supergiants"
+source: "https://starwars.fandom.com/wiki/Category:Red_supergiants"
+revision: 14750675
+archived: 2026-12-22
+categories:
+  - "[[Category - Supergiants]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Red supergiants
+This category is for [[Red supergiant|red supergiants]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

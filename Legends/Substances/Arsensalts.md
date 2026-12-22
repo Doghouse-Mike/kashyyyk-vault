@@ -3,8 +3,8 @@ title: "Arsensalts"
 aliases:
   - "Arsensalt"
 source: "https://starwars.fandom.com/wiki/Arsensalts"
-revision: 13875125
-archived: 2026-12-02
+revision: 15889054
+archived: 2026-12-21
 categories:
   - "[[Category - Jedi equipment]]"
   - "[[Category - Legends articles]]"
@@ -14,7 +14,7 @@ kind: "Substances"
 tags:
   - fandom/starwars
 ---
-**Arsensalts** referred to a [[Mineral - Legends|mineral]] concoction that was developed by the [[New Jedi Order]] for use as a countermeasure against [[Blorash jelly|blorash jelly]], a particularly effective biot utilized by [[Yuuzhan Vong]] [[Warrior caste|Warriors]]. It literally dissolved the living gelatin, freeing the victim from its grasp.
+**Arsensalts** referred to a [[Mineral - Legends|mineral]] concoction that was developed by the [[New Jedi Order]] for use as a countermeasure against [[Blorash jelly|blorash jelly]], a particularly effective biot utilized by [[Yuuzhan Vong]] [[Warrior caste|Warriors]]. It literally dissolved the living gelatin, freeing the victim from its grasp.[^tuf-1]
 
 ## Appearances
 
@@ -24,6 +24,10 @@ tags:
 ## Sources
 
 - *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^tuf-1]: *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]*
 
 In other languages
 

@@ -3,8 +3,8 @@ title: "Barnab Chistor"
 aliases:
   - "Chistor"
 source: "https://starwars.fandom.com/wiki/Barnab_Chistor"
-revision: 15795018
-archived: 2026-12-02
+revision: 15905781
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaanians]]"
   - "[[Category - Cularin residents]]"
@@ -24,30 +24,30 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Alderaan - Legends\|Alderaan]] |
+> | Homeworld | [[Alderaan - Legends\|Alderaan]][^LFCG-1] |
 > | **Descriptive information** | |
-> | Species | [[Human - Legends\|Human]] |
-> | Gender | [[Gender - Legends\|Male]] |
-> | Pronouns | He/him[^Encyclopedia-1] |
-> | Eye color | Blue |
+> | Species | [[Human - Legends\|Human]][^LFCG-1] |
+> | Gender | [[Gender - Legends\|Male]][^LFCG-1] |
+> | Pronouns | He/him[^LFCG-1] |
+> | Eye color | Blue[^LFCG-1] |
 
-**Barnab Chistor** was a [[Human - Legends|Human]] [[Gender - Legends|male]] who served as the governor of [[Gadrin]] in the decades leading up to the [[Clone Wars - Legends|Clone Wars]] and the formation of the [[Galactic Empire - Legends|Galactic Empire]].[^LFC-2]
+**Barnab Chistor** was a [[Human - Legends|Human]] [[Gender - Legends|male]] who served as the governor of [[Gadrin]] in the decades leading up to the [[Clone Wars - Legends|Clone Wars]] and the formation of the [[Galactic Empire - Legends|Galactic Empire]].
 
 ## Biography
 
-Born and raised on [[Alderaan - Legends|Alderaan]], he wanted to be an explorer when he finished his education. Denied admission to the first university of his choice, he ended up attending a lesser school, where he took politics as a secondary course of study. He excelled at those political courses, but failed those scientific courses associated with exploring, so he chose to begin a career of public service. He thought that the recently discovered [[Cularin system - Legends|Cularin system]] might offer him the chance to follow both fields.[^LFC-2]
+Born and raised on [[Alderaan - Legends|Alderaan]], he wanted to be an explorer when he finished his education. Denied admission to the first university of his choice, he ended up attending a lesser school, where he took politics as a secondary course of study. He excelled at those political courses, but failed those scientific courses associated with exploring, so he chose to begin a career of public service. He thought that the recently discovered [[Cularin system - Legends|Cularin system]] might offer him the chance to follow both fields.[^LFCG-1]
 
-Shortly after coming to Gadrin, Chistor talked his way onto a [[Scout ship - Legends|scout vessel]] leaving on an expedition to [[Uffel]]. He discovered that exploring was too much like work, and was not comfortable. He returned to Gadrin and entered politics full time, maneuvering into the governor's position.[^LFC-2]
+Shortly after coming to Gadrin, Chistor talked his way onto a [[Scout ship - Legends|scout vessel]] leaving on an expedition to [[Uffel]]. He discovered that exploring was too much like work, and was not comfortable. He returned to Gadrin and entered politics full time, maneuvering into the governor's position.[^LFCG-1]
 
-He became a good governor, having in mind the needs of his subjects and learning about local matters such as the native [[Tarasin|Tarasins]]. He enjoyed his job, and attempted to keep his constituents as uninterested in politics as possible, which in Gadrin was easy. A real election had not been held in over thirty years by the time of the [[Trade Wars]].[^LFC-2]
+He became a good governor, having in mind the needs of his subjects and learning about local matters such as the native [[Tarasin|Tarasins]]. He enjoyed his job, and attempted to keep his constituents as uninterested in politics as possible, which in Gadrin was easy. A real election had not been held in over thirty years by the time of the [[Trade Wars]].[^LFCG-1]
 
-Possibly due to his Alderaanian upbringing, Chistor was very interested in galactic high culture. He spent public funding on bringing in concerts, operas, dance recitals, and holotheatres, even though the rest of Gadrin did not seem that interested, and rival city [[Hedrett]], equipped with a spaceport, had a quicker access to cultural novelties. He tried to keep in shape, though his easy life did put some weight onto him. He kept his hair short, and his blue eyes had been described as "piercing."[^LFC-2]
+Possibly due to his Alderaanian upbringing, Chistor was very interested in galactic high culture. He spent public funding on bringing in concerts, operas, dance recitals, and holotheatres, even though the rest of Gadrin did not seem that interested, and rival city [[Hedrett]], equipped with a spaceport, had a quicker access to cultural novelties. He tried to keep in shape, though his easy life did put some weight onto him. He kept his hair short, and his blue eyes had been described as "piercing."[^LFCG-1]
 
-In [[31 BBY - Legends|31 BBY]], Chistor called for a celebration in Gadrin after the [[Metatheran Cartel]] forces of [[Velin Wir]] were defeated by the [[Cularin resistance]], and Wir's illegal activities exposed. Chistor granted medals to the leaders of the resistance, as well as to a group of heroes who had assisted them. The Cartel declared that Velin Wir had been a rogue, and that they were looking for more corrupt agents in their staff to uproot them.[^ARv-3] Later, they sent [[Thurm Loogg]] as a new envoy, asking for permission to reestablish offices on Cularin's surface.[^AUP-4]
+In [[31 BBY - Legends|31 BBY]], Chistor called for a celebration in Gadrin after the [[Metatheran Cartel]] forces of [[Velin Wir]] were defeated by the [[Cularin resistance]], and Wir's illegal activities exposed. Chistor granted medals to the leaders of the resistance, as well as to a group of heroes who had assisted them. The Cartel declared that Velin Wir had been a rogue, and that they were looking for more corrupt agents in their staff to uproot them.[^ARv-2] Later, they sent [[Thurm Loogg]] as a new envoy, asking for permission to reestablish offices on Cularin's surface.[^AUP-3]
 
-Chistor left the matter up to a vote of the people attending the celebration, but when that vote came up a tie, Chistor decided to refuse the Cartel's request.[^AUP-4] This refusal probably applied only to Gadrin, but Hedrett was likely to follow his lead. As these were the only settlements allowed on the planet's surface by the [[Cularin Compact]], it kept the Cartel off the surface, though they probably could have turned to one of the [[Platform city|platform cities]].
+Chistor left the matter up to a vote of the people attending the celebration, but when that vote came up a tie, Chistor decided to refuse the Cartel's request.[^AUP-3] This refusal probably applied only to Gadrin, but Hedrett was likely to follow his lead. As these were the only settlements allowed on the planet's surface by the [[Cularin Compact]], it kept the Cartel off the surface, though they probably could have turned to one of the [[Platform city|platform cities]].
 
-In about [[20 BBY - Legends|20 BBY]],[^20-BBY-5] Governor Chistor traveled to the [[Almas Academy]], to take part in a private ceremony of gratitude towards the heroes who defeated slaver [[Phylus Mon]].[^AMA-6]
+In about [[20 BBY - Legends|20 BBY]],[^20-BBY-4] Governor Chistor traveled to the [[Almas Academy]], to take part in a private ceremony of gratitude towards the heroes who defeated slaver [[Phylus Mon]].[^AMA-5]
 
 ## Appearances
 
@@ -81,12 +81,11 @@ In about [[20 BBY - Legends|20 BBY]],[^20-BBY-5] Governor Chistor traveled to th
 
 ## Notes and references
 
-[^Encyclopedia-1]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 125 ("Chistor, Barnab")
-[^LFC-2]: *[[Living Force Campaign Guide]]*
-[^ARv-3]: "[[Eye of the Sun - Revelation and Refutation|Eye of the Sun: Revelation and Refutation]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
-[^AUP-4]: "[[An Uneasy Peace]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
-[^20-BBY-5]: The *[[Living Force Campaign Guide]]* states that the [[Living Force (roleplaying campaign)|*Living Force*]] campaign is set one [[Standard year - Legends|year]] after the [[Invasion of Naboo - Legends|Invasion of Naboo]], an event that is dated to [[32 BBY - Legends|32 BBY]] by *[[The New Essential Chronology]]*. As the *Living Force* adventure *[[Below the Belt - Philology|Philology]]* [[Cularin's disappearance|moved]] the campaign forward ten years to the [[Time - Legends|time]] of the [[Clone Wars - Legends|Clone Wars]], and the adventure *[[Night Eyes - Night's Homecoming|Night's Homecoming]]* established that by Year 4 of the campaign over a year had elapsed since the events of *Philology*, "[[A Mon Alone]]" can therefore be dated to circa [[20 BBY - Legends|20 BBY]].
-[^AMA-6]: "[[A Mon Alone]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+[^LFCG-1]: *[[Living Force Campaign Guide]]*
+[^ARv-2]: "[[Eye of the Sun - Revelation and Refutation|Eye of the Sun: Revelation and Refutation]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+[^AUP-3]: "[[An Uneasy Peace]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+[^20-BBY-4]: The *[[Living Force Campaign Guide]]* states that the [[Living Force (roleplaying campaign)|*Living Force*]] campaign is set one [[Standard year - Legends|year]] after the [[Invasion of Naboo - Legends|Invasion of Naboo]], an event that is dated to [[32 BBY - Legends|32 BBY]] by *[[The New Essential Chronology]]*. As the *Living Force* adventure *[[Below the Belt - Philology|Philology]]* [[Cularin's disappearance|moved]] the campaign forward ten years to the [[Time - Legends|time]] of the [[Clone Wars - Legends|Clone Wars]], and the adventure *[[Night Eyes - Night's Homecoming|Night's Homecoming]]* established that by Year 4 of the campaign over a year had elapsed since the events of *Philology*, "[[A Mon Alone]]" can therefore be dated to circa [[20 BBY - Legends|20 BBY]].
+[^AMA-5]: "[[A Mon Alone]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 
 In other languages
 

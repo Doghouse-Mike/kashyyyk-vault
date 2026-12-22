@@ -3,8 +3,8 @@ title: "Hoth Limited"
 aliases:
   - "CCG: Hoth Limited"
 source: "https://starwars.fandom.com/wiki/Hoth_Limited"
-revision: 15869205
-archived: 2026-12-02
+revision: 15890192
+archived: 2026-12-21
 categories:
   - "[[Category - 1996 releases]]"
   - "[[Category - Legends media]]"
@@ -79,7 +79,7 @@ Organisms
 
 Droid models
 
-| - [[Droid - Legends\|Droid]]   - [[Astromech droid - Legends\|Astromech droid]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[R5-series astromech droid]]   - [[Espionage droid]]     - [[Imperial espionage droid]]   - [[Maintenance droid - Legends\|Maintenance droid]]     - [[WED Treadwell repair droid - Legends\|WED Treadwell repair droid]]   - [[Medical droid - Legends\|Medical droid]]     - [[2-1B surgical droid - Legends\|2-1B surgical droid]]     - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]]       - [[FX-7 medical assistant droid - Legends\|FX-7 medical assistant droid]]   - [[Power droid - Legends\|Power droid]]     - [[EG-series power droid - Legends\|EG-series power droid]]       - [[EG-4 power droid]]   - [[Probe droid - Legends\|Probe droid]]     - [[Viper probe droid - Legends\|Viper probe droid]]   - [[Protocol droid - Legends\|Protocol droid]]     - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]   - [[Spy droid - Legends\|Spy droid]] |
+| - [[Droid - Legends\|Droid]]   - [[Astromech droid - Legends\|Astromech droid]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[R5-series astromech droid]]   - [[Espionage droid - Legends\|Espionage droid]]     - [[Imperial espionage droid]]   - [[Maintenance droid - Legends\|Maintenance droid]]     - [[WED Treadwell repair droid - Legends\|WED Treadwell repair droid]]   - [[Medical droid - Legends\|Medical droid]]     - [[2-1B surgical droid - Legends\|2-1B surgical droid]]     - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]]       - [[FX-7 medical assistant droid - Legends\|FX-7 medical assistant droid]]   - [[Power droid - Legends\|Power droid]]     - [[EG-series power droid - Legends\|EG-series power droid]]       - [[EG-4 power droid]]   - [[Probe droid - Legends\|Probe droid]]     - [[Viper probe droid - Legends\|Viper probe droid]]   - [[Protocol droid - Legends\|Protocol droid]]     - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]   - [[Spy droid - Legends\|Spy droid]] |
 | --- |
 
 Events

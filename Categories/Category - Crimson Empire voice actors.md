@@ -1,11 +1,17 @@
 ---
 title: "Category:Crimson Empire voice actors"
+aliases:
+  - "Category:Crimson Empire voice actors"
+source: "https://starwars.fandom.com/wiki/Category:Crimson_Empire_voice_actors"
+revision: 10237989
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars radio and audio drama voice actors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Crimson Empire voice actors
+Voice actors who contributed to the [[Crimson Empire (audio drama)|*Crimson Empire*]] audio drama.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

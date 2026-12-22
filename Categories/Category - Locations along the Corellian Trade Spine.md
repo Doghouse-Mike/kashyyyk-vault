@@ -1,15 +1,26 @@
 ---
 title: "Category:Locations along the Corellian Trade Spine"
+aliases:
+  - "Category:Locations along the Corellian Trade Spine"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Corellian_Trade_Spine"
+revision: 15085635
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Corellian Trade Spine]].
 
-# Locations along the Corellian Trade Spine
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%90%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%9D_%E1%83%92%E1%83%96%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Corellia_Ticaret_Omurgas%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (208)
+## Pages in this category (218)
 
 - [[Abelor]]
 - [[Abelor system]]
@@ -50,6 +61,16 @@ tags:
 - [[Calus system - Legends|Calus system/Legends]]
 - [[Cargamalis system]]
 - [[Cargamalis system - Legends|Cargamalis system/Legends]]
+- [[Category - Bestine system locations|Category:Bestine system locations]]
+- [[Category - Corellian system locations|Category:Corellian system locations]]
+- [[Category - Devaron system locations|Category:Devaron system locations]]
+- [[Category - Duro system locations|Category:Duro system locations]]
+- [[Category - Gerrenthum system locations|Category:Gerrenthum system locations]]
+- [[Category - Hosnian system locations|Category:Hosnian system locations]]
+- [[Category - Jiroch system locations|Category:Jiroch system locations]]
+- [[Category - Mataou system locations|Category:Mataou system locations]]
+- [[Category - Mechis system locations|Category:Mechis system locations]]
+- [[Category - New Plympto system locations|Category:New Plympto system locations]]
 - [[Chasin]]
 - [[Chasin system - Legends|Chasin system/Legends]]
 - [[Chibias system - Legends|Chibias system/Legends]]

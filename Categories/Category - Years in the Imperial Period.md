@@ -1,11 +1,16 @@
 ---
 title: "Category:Years in the Imperial Period"
+aliases:
+  - "Category:Years in the Imperial Period"
+source: "https://starwars.fandom.com/wiki/Category:Years_in_the_Imperial_Period"
+revision: 15463336
+archived: 2026-12-22
+categories:
+  - "[[Category - Years by chronological era - Legends]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Years in the Imperial Period
+This category is for years in the [[Imperial Era - Legends|Imperial Period]] ([[19 BBY - Legends|19 BBY]]–[[4 ABY - Legends|4 ABY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

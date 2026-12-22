@@ -1,11 +1,15 @@
 ---
 title: "Category:Wrist mounts"
+aliases:
+  - "Category:Wrist mounts"
+source: "https://starwars.fandom.com/wiki/Category:Wrist_mounts"
+revision: 15627974
+archived: 2026-12-22
+categories:
+  - "[[Category - Weapon attachments]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wrist mounts
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Merumeru"
 source: "https://starwars.fandom.com/wiki/Merumeru"
-revision: 15627107
-archived: 2026-12-02
+revision: 15895336
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Kashyyyk residents]]"
@@ -57,8 +57,7 @@ The helmet Merumeru wore in *Revenge of the Sith* wasn't completed in time for p
 ## Sources
 
 - [The Creatures of Star Wars Episode III: Revenge of the Sith](https://www.youtube.com/watch?v=krNvSGdN2Wg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221229235634/https://www.youtube.com/watch?v=krNvSGdN2Wg)) ([Posted on StarWars.com](https://web.archive.org/web/20191222062633/https://www.starwars.com/video/the-creatures-of-episode-iii))
-
-   [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
+- [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
 - *[[Ultimate Star Wars]]* (First identified as Merumeru)
 - *[[Star Wars - Aliens of the Galaxy|Star Wars: Aliens of the Galaxy]]* (Picture only)
 - *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]* (Picture only)
@@ -80,5 +79,6 @@ The helmet Merumeru wore in *Revenge of the Sith* wasn't completed in time for p
 
 In other languages
 
+- [español](https://starwars.fandom.com/es/wiki/Merumeru)
 - [français](https://starwars.fandom.com/fr/wiki/Merumeru)
 - [polski](https://www.ossus.pl/biblioteka/Merumeru)

@@ -7,8 +7,8 @@ aliases:
   - "Mumblechops"
   - "The Camper"
 source: "https://starwars.fandom.com/wiki/Gorman_Vandrayk"
-revision: 15638169
-archived: 2026-12-02
+revision: 15893509
+archived: 2026-12-21
 categories:
   - "[[Category - Arkanians]]"
   - "[[Category - Biologists]]"
@@ -242,7 +242,7 @@ The character of Camper first appeared in *[[Star Wars - Knights of the Old Repu
 [^kotor48-23]: [[Knights of the Old Republic 48|*Knights of the Old Republic* 48]]
 [^kotor21-24]: [[Knights of the Old Republic 21|*Knights of the Old Republic* 21]]
 [^tor-25]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Conversation with Tharan Cedrax: "Tharan's Masterpiece"
-[^jjm16-26]: [*Star Wars: Knights of the Old Republic #16*](https://www.farawaypress.com/comics/swknights/swkotor16.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211141748/https://www.farawaypress.com/comics/swknights/swkotor16.html))
+[^jjm16-26]: [*Star Wars: Knights of the Old Republic #16*](https://www.farawaypress.com/comics/swknights/swkotor16.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141748/https://www.farawaypress.com/comics/swknights/swkotor16.html))
 
 In other languages
 

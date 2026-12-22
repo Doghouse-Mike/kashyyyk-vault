@@ -1,15 +1,26 @@
 ---
 title: "Category:Koradin sector locations"
+aliases:
+  - "Category:Koradin sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Koradin_sector_locations"
+revision: 15089312
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Koradin sector - Legends|Koradin sector]].
 
-# Koradin sector locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%90%E1%83%93%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (65)
+## Pages in this category (71)
 
 - [[Abridon]]
 - [[Abridon system]]
@@ -19,6 +30,12 @@ tags:
 - [[Brint-wo Colony]]
 - [[Brint-wo system]]
 - [[Brint-wo system - Legends|Brint-wo system/Legends]]
+- [[Category - Abridon locations|Category:Abridon locations]]
+- [[Category - Coveway locations|Category:Coveway locations]]
+- [[Category - Merokia locations|Category:Merokia locations]]
+- [[Category - Shuraden locations|Category:Shuraden locations]]
+- [[Category - Tiikae locations|Category:Tiikae locations]]
+- [[Category - Virgillia system locations|Category:Virgillia system locations]]
 - [[Coveway]]
 - [[Coveway system]]
 - [[Coveway system - Legends|Coveway system/Legends]]

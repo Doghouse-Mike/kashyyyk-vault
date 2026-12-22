@@ -1,15 +1,28 @@
 ---
 title: "Category:Healers and doctors"
+aliases:
+  - "Category:Healers and doctors"
+source: "https://starwars.fandom.com/wiki/Category:Healers_and_doctors"
+revision: 15585675
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+  - "[[Category - Medicine]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Healers, [[Doctor - Legends|doctors]], [[Nurse - Legends|nurses]], [[Medic - Legends|medics]], and [[Medical droid - Legends|medical droids]].
 
-# Healers and doctors
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:M%C3%A9decins_et_Gu%C3%A9risseurs)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%99%E1%83%A3%E1%83%A0%E1%83%9C%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%94%E1%83%A5%E1%83%98%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C5%9Eifac%C4%B1_ve_doktorlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (374)
+## Pages in this category (382)
 
 - [[Aber]]
 - [[Aboo Aramflahad]]
@@ -63,6 +76,14 @@ tags:
 - [[Caleb]]
 - [[Calleh]]
 - [[Carsiri]]
+- [[Category - Clone trooper medics|Category:Clone trooper medics]]
+- [[Category - Imperial Medical Corps personnel|Category:Imperial Medical Corps personnel]]
+- [[Category - Imperial medics|Category:Imperial medics]]
+- [[Category - Jedi healers|Category:Jedi healers]]
+- [[Category - Medical droids|Category:Medical droids]]
+- [[Category - Medical professionals|Category:Medical professionals]]
+- [[Category - Nurses|Category:Nurses]]
+- [[Category - Sith healers|Category:Sith healers]]
 - [[Charnagus]]
 - [[Chavani]]
 - [[Chelah]]

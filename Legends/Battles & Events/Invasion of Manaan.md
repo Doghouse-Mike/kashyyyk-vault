@@ -1,8 +1,8 @@
 ---
 title: "Invasion of Manaan"
 source: "https://starwars.fandom.com/wiki/Invasion_of_Manaan"
-revision: 15771614
-archived: 2026-12-02
+revision: 15906134
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 3625 BBY]]"
   - "[[Category - Battles of Manaan]]"
@@ -68,4 +68,4 @@ The [[Planet - Legends|planet]] [[Manaan - Legends|Manaan]] was **invaded** arou
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Invasion_de_Manaan)
-- [українська](https://starwars.fandom.com/uk/wiki/%D0%92%D1%82%D0%BE%D1%80%D0%B3%D0%BD%D0%B5%D0%BD%D0%BD%D1%8F_%D0%BD%D0%B0_%D0%9C%D0%B5%D0%BD%D0%B0%D0%B0%D0%BD)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%92%D1%82%D0%BE%D1%80%D0%B3%D0%BD%D0%B5%D0%BD%D0%BD%D1%8F_%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BD%D0%B0%D0%BD)

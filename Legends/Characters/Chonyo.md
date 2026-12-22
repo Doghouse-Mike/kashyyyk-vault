@@ -1,8 +1,8 @@
 ---
 title: "Chonyo"
 source: "https://starwars.fandom.com/wiki/Chonyo"
-revision: 15878392
-archived: 2026-12-02
+revision: 15887023
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -22,7 +22,7 @@ tags:
 > | Species | [[Yuuzhan Vong]][^Legacy-44-1] |
 > | Pronouns | He/him[^Legacy-44-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Warrior caste]][^Legacy-44-1]<br>• [[Rav]][^Legacy-17-2][^LECG-3] |
+> | Affiliation(s) | • [[Warrior caste]][^Legacy-44-1]<br>• [[Rav]][^Legacy-17-2] |
 
 > "*I am impressed! You know not only the language of the Yuuzhan Vong, but the ways of the warrior. What is your name?*"\
 > "*Jariah Syn. Served once with a Yuuzhan Vong warrior named Chonyo. He taught me a lot.*"
@@ -30,11 +30,11 @@ tags:
 > ―Fionah Ti and Jariah Syn
 >
 
-**Chonyo** was a [[Yuuzhan Vong]] [[Warrior caste|warrior]][^Legacy-44-1] who crewed aboard the *[[Crimson Axe]]* at some point before the [[Standard year - Legends|year]] [[137 ABY]].[^Legacy-17-2] The *Crimson Axe* was a [[Starship - Legends|vessel]] [[Captain - Legends|captained]] by [[Rav]], a notorious [[Feeorin - Legends|Feeorin]] [[Pirate - Legends|pirate]] whose opportunistic crew helped him attack ships and settlements throughout [[The galaxy - Legends|the galaxy]].[^LECG-3] While serving aboard the vessel, Chonyo taught the young [[Human - Legends|Human]] [[Jariah Syn]][^Legacy-17-2] to manipulate Yuuzhan Vong [[Biot|biotechnology]] and to operate illegal Yuuzhan Vong weaponry[^LECG-3] such as [[Nang hul|thud bugs]][^Legacy-17-2] and [[Amphistaff|amphistaffs]],[^Legacy-44-1] both of which Syn could easily handle by 137 ABY.[^Legacy-44-1][^Legacy-17-2] Chonyo was fluent in the [[Yuuzhan Vong (language)|Yuuzhan Vong]], a [[Language - Legends|tongue]] that he also taught to Syn.[^Legacy-44-1]
+**Chonyo** was a [[Yuuzhan Vong]] [[Warrior caste|warrior]][^Legacy-44-1] who had joined the crew of the *[[Crimson Axe]]*, a [[Frigate - Legends|frigate]] [[Captain - Legends|captained]] by notorious [[Feeorin - Legends|Feeorin]] [[Pirate - Legends|pirate]] [[Rav]],[^Legacy-17-2] by around [[137 ABY]].[^Legacy-Date-3] While serving aboard the vessel, Chonyo taught the young [[Human - Legends|Human]] [[Jariah Syn]][^Legacy-17-2] to speak the [[Yuuzhan Vong (language)|Yuuzhan Vong]] [[Language - Legends|language]],[^Legacy-44-1] manipulate Yuuzhan Vong [[Biot|biotechnology]], and to operate illegal Yuuzhan Vong weaponry[^LECG-4] such as [[Nang hul|thud bugs]][^Legacy-17-2] and [[Amphistaff|amphistaffs]].[^Legacy-44-1] That [[Standard year - Legends|year]],[^Legacy-Date-3] Syn mentioned Chonyo's mentorship after fellow Human, [[Fionah Ti]], noted Syn's knowledge of the Yuuzhan Vong.[^Legacy-44-1]
 
 ## Behind the scenes
 
-Created by [[John Ostrander]] and [[Jan Duursema]], Chonyo was first mentioned, albeit unidentified, in [[2007]] in the [[Legacy (2006) 17|seventeenth issue]] of the [[Star Wars comic books|comic series]] *[[Star Wars - Legacy|Star Wars: Legacy]]*.[^Legacy-17-2] He was later identified in [[2010]] in the [[Legacy (2006) 44|forty-fourth issue]] of the series.[^Legacy-44-1]
+Chonyo was first mentioned, albeit unidentified, in the [[Legacy (2006) 17|seventeenth issue]] of the [[Star Wars comic books|comic series]] *[[Star Wars - Legacy|Star Wars: Legacy]]* published by [[Dark Horse Comics]][^Legacy-17-2] on [[October 31]], [[2007]].[^Legacy-17-Release-5] Chonyo was later identified in the [[Legacy (2006) 44|forty-fourth issue]] of the series, which was released by Dark Horse Comics[^Legacy-44-1] on [[January 27]], [[2010]].[^Legacy-44-Release-6] Both issues were written by [[John Ostrander]] and [[Jan Duursema]].[^Legacy-44-1][^Legacy-17-2]
 
 ## Appearances
 
@@ -49,7 +49,10 @@ Created by [[John Ostrander]] and [[Jan Duursema]], Chonyo was first mentioned, 
 
 [^Legacy-44-1]: [[Legacy (2006) 44|*Legacy* (2006) 44]]
 [^Legacy-17-2]: [[Legacy (2006) 17|*Legacy* (2006) 17]]
-[^LECG-3]: *[[Legacy Era Campaign Guide]]*
+[^Legacy-Date-3]: [[Legacy (2006) 17|*Legacy* (2006) 17]] and [[Legacy (2006) 44|*Legacy* (2006) 44]] both date themselves to 137 [[Standard year - Legends|years]] after the [[Battle of Yavin - Legends|Battle of Yavin]]. Since *[[The New Essential Chronology]]* dates the battle to [[0 ABY - Legends|0 ABY]], the events of *Legacy* must occur around [[137 ABY]].
+[^LECG-4]: *[[Legacy Era Campaign Guide]]*
+[^Legacy-17-Release-5]: [Star Wars: Legacy (2006) #17](https://www.marvel.com/comics/issue/54389/star_wars_legacy_2006_17) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20210929105512/https://www.marvel.com/comics/issue/54389/star_wars_legacy_2006_17))
+[^Legacy-44-Release-6]: [Star Wars: Legacy (2006) #44](https://www.marvel.com/comics/issue/54416/star_wars_legacy_2006_44) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20230402072022/https://www.marvel.com/comics/issue/54416/star_wars_legacy_2006_44))
 
 In other languages
 

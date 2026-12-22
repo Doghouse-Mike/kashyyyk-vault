@@ -1,11 +1,17 @@
 ---
 title: "Category:Multispectrum disguise suites"
+aliases:
+  - "Category:Multispectrum disguise suites"
+source: "https://starwars.fandom.com/wiki/Category:Multispectrum_disguise_suites"
+revision: 15629401
+archived: 2026-12-22
+categories:
+  - "[[Category - Holographic technology]]"
+  - "[[Category - Stealth technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Multispectrum disguise suites
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

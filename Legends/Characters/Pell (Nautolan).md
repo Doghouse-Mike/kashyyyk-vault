@@ -1,10 +1,11 @@
 ---
 title: "Pell (Nautolan)"
 source: "https://starwars.fandom.com/wiki/Pell_(Nautolan)"
-revision: 14671567
-archived: 2026-12-02
+revision: 15886277
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic military sergeants]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Nautolans]]"
@@ -24,6 +25,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Nautolan - Legends\|Nautolan]][^SWTOR-1] |
 > | Gender | [[Gender - Legends\|Male]][^SWTOR-1] |
+> | Pronouns | He/him[^SWTOR-1] |
 > | Eye color | [[Color - Legends\|Blue]][^SWTOR-1] |
 > | Skin color | Blue[^SWTOR-1] |
 > | **Chronological & political information** | |
@@ -41,4 +43,4 @@ Sergeant Pell appears in the [[Star Wars video games|video game]] *[[Star Wars -
 
 ## Notes and references
 
-[^SWTOR-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Pilot Down Mission: "Ilum" on
+[^SWTOR-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Republic Mission: "Pilot Down" on Ilum

@@ -1,15 +1,37 @@
 ---
 title: "Category:Droids with feminine programming"
+aliases:
+  - "Category:Droids with feminine programming"
+source: "https://starwars.fandom.com/wiki/Category:Droids_with_feminine_programming"
+revision: 15830127
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by programming gender]]"
+  - "[[Category - Females]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Droid - Legends|droids]] with feminine programming.
 
-# Droids with feminine programming
+- [[Category - Individuals by pronouns|Category:Individuals by pronouns]]
+  - [[Category - Droids with he - him pronouns|Category:Droids with he/him pronouns]]
+  - [[Category - Individuals with it - its pronouns|Category:Individuals with it/its pronouns]]
+  - [[Category - Droids with she - her pronouns|Category:Droids with she/her pronouns]]
+  - [[Category - Individuals with they - them pronouns|Category:Individuals with they/them pronouns]]
+  - [[Category - Individuals with unspecified pronouns|Category:Individuals with unspecified pronouns]]
+  - [[Category - Individuals with zhe - zher pronouns|Category:Individuals with zhe/zher pronouns]]
+
+\
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98_%E1%83%9B%E1%83%93%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D%E1%83%91%E1%83%98%E1%83%97%E1%83%98_%E1%83%93%E1%83%90%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%92%E1%83%A0%E1%83%90%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%97)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Di%C5%9Fi_programlamaya_sahip_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (159)
+## Pages in this category (160)
 
 - [[10-K8]]
 - [[2-1B33]]
@@ -38,6 +60,7 @@ tags:
 - [[Bobbie]]
 - [[C-2C]]
 - [[Carly]]
+- [[Category - WA-7 waitress droids|Category:WA-7 waitress droids]]
 - [[CB-23]]
 - [[CB-3DU]]
 - [[CG-67]]

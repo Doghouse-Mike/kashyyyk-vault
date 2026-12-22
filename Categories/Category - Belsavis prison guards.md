@@ -1,11 +1,17 @@
 ---
 title: "Category:Belsavis prison guards"
+aliases:
+  - "Category:Belsavis prison guards"
+source: "https://starwars.fandom.com/wiki/Category:Belsavis_prison_guards"
+revision: 14885112
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Belsavis prison guards
+Guards of [[Belsavis prison]] during the [[Cold War (Galactic Republic–Sith Empire)|Cold War]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

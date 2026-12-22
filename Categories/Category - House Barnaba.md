@@ -1,11 +1,18 @@
 ---
 title: "Category:House Barnaba"
+aliases:
+  - "Category:House Barnaba"
+source: "https://starwars.fandom.com/wiki/Category:House_Barnaba"
+revision: 15665583
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+  - "[[Category - Tapani Noble Houses]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# House Barnaba
+This category is for members of [[House Barnaba]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

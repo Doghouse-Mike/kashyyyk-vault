@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations in grid square G-9"
+aliases:
+  - "Category:Locations in grid square G-9"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_G-9"
+revision: 12075648
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations in grid square G-9
+This category is for astronomical locations or objects located in [[Standard Galactic Grid|grid]] square G-9.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

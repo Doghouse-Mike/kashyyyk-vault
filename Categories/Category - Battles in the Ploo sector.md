@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Ploo sector"
+aliases:
+  - "Category:Battles in the Ploo sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Ploo_sector"
+revision: 14907908
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Expansion Region]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Ploo sector
+Battles in the [[Ploo sector - Legends|Ploo sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

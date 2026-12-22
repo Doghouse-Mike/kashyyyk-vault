@@ -1,0 +1,14 @@
+---
+title: "Category:Audio files of Faiza"
+aliases:
+  - "Category:Audio files of Faiza"
+source: "https://starwars.fandom.com/wiki/Category:Audio_files_of_Faiza"
+revision: 14717824
+archived: 2026-12-21
+categories:
+  - "[[Category - Audio files of females]]"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+This category contains audio files of [[Faiza]].

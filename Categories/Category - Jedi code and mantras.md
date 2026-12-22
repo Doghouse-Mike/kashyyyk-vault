@@ -1,11 +1,16 @@
 ---
 title: "Category:Jedi code and mantras"
+aliases:
+  - "Category:Jedi code and mantras"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_code_and_mantras"
+revision: 13603877
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi writings]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jedi code and mantras
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

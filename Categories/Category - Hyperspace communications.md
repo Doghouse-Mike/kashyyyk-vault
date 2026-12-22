@@ -1,11 +1,18 @@
 ---
 title: "Category:Hyperspace communications"
+aliases:
+  - "Category:Hyperspace communications"
+source: "https://starwars.fandom.com/wiki/Category:Hyperspace_communications"
+revision: 13281690
+archived: 2026-12-21
+categories:
+  - "[[Category - Communications]]"
+  - "[[Category - Hyperspace technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hyperspace communications
+This category is for communications sent through [[Hyperspace - Legends|hyperspace]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

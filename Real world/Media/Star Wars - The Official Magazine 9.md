@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: The Official Magazine 9"
   - "Star Wars Magazine UK 9"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Official_Magazine_9"
-revision: 14763286
-archived: 2026-12-03
+revision: 15890723
+archived: 2026-12-21
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Star Wars - The Official Magazine issues]]"
@@ -85,4 +85,5 @@ tags:
 
 In other languages
 
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars:_The_Official_Magazine_9)
 - [suomi](https://www.jedipedia.fi/wiki/Star_Wars_Magazine_UK_9)

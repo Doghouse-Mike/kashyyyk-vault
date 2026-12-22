@@ -1,8 +1,8 @@
 ---
 title: "Timeline of canon comics"
 source: "https://starwars.fandom.com/wiki/Timeline_of_canon_comics"
-revision: 15884730
-archived: 2026-12-03
+revision: 15891835
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Future comics]]"
@@ -1407,7 +1407,7 @@ This is a **timeline of comics considered canon in the new continuity**. It is n
 [^Free2018-107]: [[Star Wars Helmet Collection 78|*Star Wars Helmet Collection*: Zuckuss]] Highlights of the Saga: Quadruple-cross
 [^PoweredDown-108]: *[[Powered Down, Part 1]]* and *[[Powered Down, Part 2|II]]* takes place immediately after *[[Star Wars Adventures Free Comic Book Day 2018]]*, which [[Star Wars Helmet Collection 78|*Star Wars Helmet Collection*: Zuckuss]] Highlights of the Saga: Quadruple-cross places in [[9 BBY]].
 [^SW-7-15-20-109]: [[Star Wars (2015) 7|*Star Wars* (2015) 7]] takes place a [[Standard year|year]] before [[Star Wars (2015) 15|*Star Wars* (2015) 15]], which is set immediately before [[Star Wars (2015) 20|*Star Wars* (2015) 20]]. In these [[Star Wars comic books|comics]], [[Owen Lars]] is visibly older than his appearance in *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]*, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of to [[9 BBY]]. Additionally, these comics depict [[Obi-Wan Kenobi]] in [[Ben Kenobi's home]], a home he did not occupy until after the events of *Obi-Wan Kenobi*, meaning the comics have to take place after the series. However, [[Star Wars (LINE Webtoon)|*Star Wars* LINE Webtoon]]: Chapter 2—"Meeting the Droids" depicts Obi-Wan Kenobi visibly older than his appearance in the aforementioned comics; *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]* states that [[Luke Skywalker]] was twelve years old in the Webtoon chapter, and since he was [[Reproduction|born]] in 19 [['ABY-BBY' dating system|BBY]] according to *Timelines*, he was twelve in [[7 BBY]] and this is the latest the comics can take place. Therefore, due to the year-long gap, *Star Wars* (2015) 7 is set in either 9 [['ABY-BBY' dating system|BBY]] or [[8 BBY]], and *Star Wars* (2015) 15 and *Star Wars* (2015) 20 both take place in either 8 BBY or 7 BBY.
-[^Black-Sun-Eclipse-date-110]: [[Adam Lance Garcia]] ([@adamlancegarcia.bsky.social](https://bsky.app/profile/adamlancegarcia.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/adamlancegarcia.bsky.social/post/3mxmnkvogjs2m)): "Set two years after SOLO: A STAR WARS STORY, Han, Lando, and Chewie are in debt to the criminal syndicate, Black Sun, but don’t worry… Han has a plan. All they need to do is survive the eclipse. Coming Fall 2027 from @papercutzgn.bsky.social" ([backup link](https://web.archive.org/web/20261017205132/https://bsky.app/profile/adamlancegarcia.bsky.social/post/3mxmnkvogjs2m)) establishes the events of *Smugglers and Scoundrels: The Black Sun Eclipse* take place two [[Standard year|years]] after the events of *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*, which corresponds to [[8 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
+[^Black-Sun-Eclipse-date-110]: [[Adam Lance Garcia]] ([@adamlancegarcia.bsky.social](https://bsky.app/profile/adamlancegarcia.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/adamlancegarcia.bsky.social/post/3mxmnkvogjs2m)): "Set two years after SOLO: A STAR WARS STORY, Han, Lando, and Chewie are in debt to the criminal syndicate, Black Sun, but don’t worry… Han has a plan. All they need to do is survive the eclipse. Coming Fall 2027 from @papercutzgn.bsky.social" ([backup link](https://web.archive.org/web/20261017205132/https://bsky.app/profile/adamlancegarcia.bsky.social/post/3mxmnkvogjs2m)) establishes the events of *Smugglers and Scoundrels: The Black Sun Eclipse* take place two [[Standard year|years]] after the events of *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*, which corresponds to [[8 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
 [^Han-Solo-Chewbacca-date-111]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Star Wars - Han Solo & Chewbacca|Star Wars: Han Solo & Chewbacca]]* to between around [[8 BBY]] and [[2 BBY]].
 [^SparkOfRebellion-112]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* places all the episodes *[[Spark of Rebellion - A Star Wars Rebels Cinestory Comic|Spark of Rebellion: A Star Wars Rebels Cinestory Comic]]* adapts in [[5 BBY]].
 [^RingRace-113]: Email from [[Martin Fisher]] on [[January 14]], [[2016]] — Used with permission places "Ring Race" between "[[Fighter Flight]]" and "[[Rise of the Old Masters]]." "Rise of the Old Masters" takes place between "Fighter Flight" and "[[Breaking Ranks]]," which are both dated to [[5 BBY]] by *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*, meaning that "Ring Race" must also take place in 5 [['ABY-BBY' dating system|BBY]]
@@ -1597,5 +1597,5 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Canon_%C3%A7izgi_romanlar_okuma_listesi)
 
 - Related categories:
-- Comics
-- Future comics
+- [[Category - Comics|Comics]]
+- [[Category - Future comics|Future comics]]

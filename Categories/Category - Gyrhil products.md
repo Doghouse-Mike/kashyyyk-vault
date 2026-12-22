@@ -1,11 +1,16 @@
 ---
 title: "Category:Gyrhil products"
+aliases:
+  - "Category:Gyrhil products"
+source: "https://starwars.fandom.com/wiki/Category:Gyrhil_products"
+revision: 8760920
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gyrhil products
+This category is for products from [[Gyrhil]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

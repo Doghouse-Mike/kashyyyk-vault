@@ -1,8 +1,8 @@
 ---
 title: "Sanyassa IV"
 source: "https://starwars.fandom.com/wiki/Sanyassa_IV"
-revision: 15880101
-archived: 2026-12-02
+revision: 15899805
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations along the Bakura Trace]]"
@@ -141,6 +141,7 @@ Sanyassa IV was first mentioned in the [[Star Wars Gamer 9|ninth issue]] of the 
 
    "[[Warriors of Endor]]" — [[Star Wars Insider 110|*Star Wars Insider* 110]] (reprinted in [[Star Wars Insider Special Edition 2013|Special Edition 2013]])
 - *[[The Essential Atlas]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 59|*Star Wars: The Official Starships & Vehicles Collection* 59]] [[Star Wars A–Z|Star Wars A-Z: TBD]]
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Sanyassan Marauders](https://web.archive.org/web/20100210060753/http://starwars.com/databank/species/marauder/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/species/marauder/index.html) is defunct)

@@ -5,8 +5,8 @@ aliases:
   - "Make herself small"
   - "Making herself small"
 source: "https://starwars.fandom.com/wiki/Art_of_the_Small"
-revision: 15756450
-archived: 2026-12-02
+revision: 15892292
+archived: 2026-12-21
 categories:
   - "[[Category - Alter powers]]"
   - "[[Category - Force healing]]"
@@ -49,7 +49,7 @@ As demonstrated by [[Vergere]], the failed [[Sith apprentice - Legends|Sith appr
 
 Vergere used her powers to give her tears healing properties, which helped [[Mara Jade Skywalker]] in combating the [[Coomb spore|coomb spores]] she was infected with. She managed to teach the art to [[Darth Caedus|Jacen Solo]] and [[Cilghal]]. [[Onimi]], jester to [[Shimrra Jamaane]], also had this ability, but his level of control was much greater than Vergere's. He was able to amplify the current of energy flowing through his mismatched form, as well as compose deadly toxins and chemicals, able to be released through almost every aspect of his body; his blood, his sweat, his tears, his fang, and even his curving fingernails. These abilities allowed him to control Shimrra and become the true [[Supreme Overlord]] of the [[Yuuzhan Vong]].
 
-Jacen Solo taught the technique to [[Ben Skywalker]], who in turn taught it to his mother, [[Mara Jade Skywalker]]. Both used the ability to hide their presence in the Force. Mara described the technique to her husband, [[Luke Skywalker - Legends|Luke Skywalker]] shortly before her death. [[Allana Djo Solo|Allana Solo]] also used this technique on [[Planet - Legends|planet]] [[Klatooine - Legends|Klatooine]] to shrink her presence and follow a [[Querdan Dei|powerful dark side user]].
+[[Allana Djo Solo|Allana Solo]] also used this technique on [[Planet - Legends|planet]] [[Klatooine - Legends|Klatooine]] to shrink her presence and follow a [[Querdan Dei|powerful dark side user]].
 
 ## Appearances
 

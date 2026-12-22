@@ -1,15 +1,29 @@
 ---
 title: "Category:Stormtrooper armor"
+aliases:
+  - "Category:Stormtrooper armor"
+source: "https://starwars.fandom.com/wiki/Category:Stormtrooper_armor"
+revision: 15629425
+archived: 2026-12-22
+categories:
+  - "[[Category - Apparel of the Galactic Empire]]"
+  - "[[Category - Armor]]"
+  - "[[Category - Stormtroopers]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For all variants of stormtrooper armor in both [[Stormtrooper armor|Canon]] and [[Stormtrooper armor - Legends|Legends]]
 
-# Stormtrooper armor
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Armadura_de_soldado_de_asalto)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%98%E1%83%94%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%97%E1%83%90_%E1%83%AF%E1%83%90%E1%83%95%E1%83%A8%E1%83%90%E1%83%9C%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Stormtrooper_z%C4%B1rh%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (67)
+## Pages in this category (68)
 
 - [[Beskar Buckethead]]
 - [[Camo Commander]]
@@ -18,6 +32,7 @@ tags:
 - [[Camouflaged Trooper]]
 - [[Cardinal's armor]]
 - [[Carnage Armor]]
+- [[Category - Sentinel costumes|Category:Sentinel costumes]]
 - [[Coruscant Guard armor]]
 - [[Crimson Vanguard]]
 - [[Dark Trooper phase 4]]

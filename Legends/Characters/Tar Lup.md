@@ -1,8 +1,8 @@
 ---
 title: "Tar Lup"
 source: "https://starwars.fandom.com/wiki/Tar_Lup"
-revision: 15641004
-archived: 2026-12-03
+revision: 15896944
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Legends articles]]"
@@ -23,8 +23,6 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Shistavanen - Legends\|Shistavanen]][^GG7-1] |
 > | Gender | [[Gender - Legends\|Male]][^TM-2] |
-> | **Family information** | |
-> | Partner(s) | [[Kal Lup]] (wife) |
 
 **Tar Lup** was a [[Gender - Legends|male]] [[Shistavanen - Legends|Shistavanen]] who owned [[Lup's Wares and Supplies]] with his wife [[Kal Lup]]. Although Tar was generally easygoing, he had an old [[Blaster carbine - Legends|blaster carbine]] hidden beneath the counter.
 

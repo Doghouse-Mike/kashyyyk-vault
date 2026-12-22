@@ -1,15 +1,25 @@
 ---
 title: "Category:Circuses"
+aliases:
+  - "Category:Circuses"
+source: "https://starwars.fandom.com/wiki/Category:Circuses"
+revision: 12272182
+archived: 2026-12-21
+categories:
+  - "[[Category - Performing arts organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category for [[Circus - Legends|circuses]].
 
-# Circuses
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sirkler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (16)
+## Pages in this category (17)
 
 - [[Alsakan Circo-Menagerie]]
 - [[Animal Instincts]]
@@ -22,6 +32,7 @@ tags:
 - [[Frinn Mak Traveling Circus]]
 - [[Funfair]]
 - [[Galactic Circus]]
+- [[Gar Jan Rue's Traveling Menagerie]]
 - [[Molpol's Traveling Circus]]
 - [[Preigo's Traveling World of Wonder]]
 - [[Preigo's Traveling World of Wonder - Legends|Preigo's Traveling World of Wonder/Legends]]

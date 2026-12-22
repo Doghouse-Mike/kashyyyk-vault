@@ -3,8 +3,8 @@ title: "Torpedo/Legends"
 aliases:
   - "Torpedo/Legends"
 source: "https://starwars.fandom.com/wiki/Torpedo/Legends"
-revision: 15774015
-archived: 2026-12-03
+revision: 15901530
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Projectiles]]"
@@ -38,6 +38,7 @@ Torpedoes designed to be used underwater could not be used in an [[Atmosphere - 
 
 ## Appearances
 
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
 - "[[The Farlander Papers]]" — *[[Star Wars - X-Wing (video game)|Star Wars: X-Wing]]* (Mentioned only)
 - *[[Strike Force - Shantipole|Strike Force: Shantipole]]* (reprinted in *[[Classic Adventures - Volume Five|Classic Adventures: Volume Five]]*)
 - *[[Onslaught at Arda I]]*

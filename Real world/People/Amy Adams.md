@@ -1,8 +1,8 @@
 ---
 title: "Amy Adams"
 source: "https://starwars.fandom.com/wiki/Amy_Adams"
-revision: 15846914
-archived: 2026-12-02
+revision: 15887170
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Starfighter actors]]"
 kind: "People"
@@ -14,10 +14,13 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[August 20]], [[1974]], [Vicenza](https://en.wikipedia.org/wiki/Vicenza), [Italy](https://en.wikipedia.org/wiki/Italy)[^Brittanica-1] |
+> | Nationality | [American](https://en.wikipedia.org/wiki/Americans)[^Brittanica-1] |
 > | **Career** | |
-> | Occupation | Actress[^Announcement-1] |
+> | Occupation | Actress[^Announcement-2] |
 
-**Amy Adams** is an actress who is set to appear in *[[Star Wars - Starfighter|Star Wars: Starfighter]]*.[^Announcement-1]
+**Amy Adams** (born [[August 20]], [[1974]], in [Vicenza](https://en.wikipedia.org/wiki/Vicenza), [Italy](https://en.wikipedia.org/wiki/Italy)) is an [American](https://en.wikipedia.org/wiki/Americans) actress[^Brittanica-1] who is set to appear in *[[Star Wars - Starfighter|Star Wars: Starfighter]]*.[^Announcement-2]
 
 ## Works
 
@@ -25,7 +28,7 @@ tags:
 
 | Year | Title |
 | --- | --- |
-| [[2027]] | *[[Star Wars - Starfighter\|Star Wars: Starfighter]]*[^Announcement-1] |
+| [[2027]] | *[[Star Wars - Starfighter\|Star Wars: Starfighter]]*[^Announcement-2] |
 
 ## Sources
 
@@ -34,7 +37,8 @@ tags:
 
 ## Notes and references
 
-[^Announcement-1]: [Lucasfilm Announces Casting for *Star Wars: Starfighter*](https://www.starwars.com/news/star-wars-starfighter-cast) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250828172827/https://www.starwars.com/news/star-wars-starfighter-cast))
+[^Brittanica-1]: [Amy Adams](https://www.britannica.com/biography/Amy-Adams) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260312152713/https://www.britannica.com/biography/Amy-Adams))
+[^Announcement-2]: [Lucasfilm Announces Casting for *Star Wars: Starfighter*](https://www.starwars.com/news/star-wars-starfighter-cast) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250828172827/https://www.starwars.com/news/star-wars-starfighter-cast))
 
 ## External links
 

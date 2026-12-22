@@ -1,8 +1,8 @@
 ---
 title: "ZRO-Tec"
 source: "https://starwars.fandom.com/wiki/ZRO-Tec"
-revision: 15735065
-archived: 2026-12-03
+revision: 15901699
+archived: 2026-12-21
 categories:
   - "[[Category - Astromech droid models]]"
   - "[[Category - Junk droids]]"
@@ -15,6 +15,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] ZRO-Tec
+> ![ZRO-Tec-DroidTycoon|250](https://static.wikia.nocookie.net/starwars/images/f/f5/ZRO-Tec-DroidTycoon.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |

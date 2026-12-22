@@ -1,11 +1,18 @@
 ---
 title: "Category:Toprawa locations"
+aliases:
+  - "Category:Toprawa locations"
+source: "https://starwars.fandom.com/wiki/Category:Toprawa_locations"
+revision: 14928343
+archived: 2026-12-22
+categories:
+  - "[[Category - Kalamith sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Toprawa locations
+This category is for locations on [[Toprawa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

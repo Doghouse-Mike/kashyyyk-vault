@@ -1,15 +1,22 @@
 ---
 title: "Category:Prackla sector locations"
+aliases:
+  - "Category:Prackla sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Prackla_sector_locations"
+revision: 14963977
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Prackla sector locations
+Locations in the [[Prackla sector - Legends|Prackla sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (20)
+## Pages in this category (21)
 
 - [[Anukara]]
 - [[Anukara system]]
@@ -18,6 +25,7 @@ tags:
 - [[Cartao system]]
 - [[Cartao system - Legends|Cartao system/Legends]]
 - [[Cartao - Legends|Cartao/Legends]]
+- [[Category - Lerct locations|Category:Lerct locations]]
 - [[Gavriza]]
 - [[Gavriza system]]
 - [[Janx II]]

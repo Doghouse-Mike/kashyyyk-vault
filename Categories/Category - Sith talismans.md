@@ -1,11 +1,16 @@
 ---
 title: "Category:Sith talismans"
+aliases:
+  - "Category:Sith talismans"
+source: "https://starwars.fandom.com/wiki/Category:Sith_talismans"
+revision: 15660441
+archived: 2026-12-22
+categories:
+  - "[[Category - Archaeological artifacts of the Sith by type]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith talismans
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

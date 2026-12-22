@@ -1,11 +1,18 @@
 ---
 title: "Category:Tokamac sector locations"
+aliases:
+  - "Category:Tokamac sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tokamac_sector_locations"
+revision: 14965064
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tokamac sector locations
+Locations in the [[Tokamac sector - Legends|Tokamac sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

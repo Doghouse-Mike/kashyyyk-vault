@@ -1,11 +1,11 @@
 ---
 title: "Spheres of Influence"
 source: "https://starwars.fandom.com/wiki/Spheres_of_Influence"
-revision: 15806555
-archived: 2026-12-03
+revision: 15889258
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
-  - "[[Category - Sith Empire (reconstituted) organizations]]"
+  - "[[Category - Spheres of Influence]]"
 affiliation:
   - "[[Sith Empire (Post–Great Hyperspace War)]]"
 continuity: "Legends"
@@ -146,5 +146,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Sph%C3%A8res_d%27Influences)
 - [Türkçe](https://starwarsturkiye.com/wiki/Etki_Alanlar%C4%B1)
 
-- Related categories:
-- Spheres of Influence
+|

@@ -3,8 +3,8 @@ title: "Surveillance detector/Legends"
 aliases:
   - "Surveillance detector/Legends"
 source: "https://starwars.fandom.com/wiki/Surveillance_detector/Legends"
-revision: 15789339
-archived: 2026-12-03
+revision: 15895791
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sensor types]]"
@@ -20,4 +20,5 @@ A **surveillance detector** was a specialized [[Sensor - Legends|sensor]] that s
 ## Sources
 
 - *[[Galladinium's Fantastic Technology]]*
+- [[Dané, Customs Security Agent]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508211330/http://www.wizards.com/starwars/article.asp?x=sw20010215c2)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c2) is defunct) (as Surveillance Scanner)
 - *[[Galaxy of Intrigue]]*

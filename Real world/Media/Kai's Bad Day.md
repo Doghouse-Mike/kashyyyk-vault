@@ -1,8 +1,8 @@
 ---
 title: "Kai's Bad Day"
 source: "https://starwars.fandom.com/wiki/Kai's_Bad_Day"
-revision: 15542116
-archived: 2026-12-02
+revision: 15886026
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -90,7 +90,7 @@ Organisms
 
 Droid models
 
-| - [[Remote]]   - [[Marksman-H training remote]] - [[RJ unit]] (First identified as RJ unit) |
+| - [[Remote]]   - [[Marksman-series Remote]]     - [[Marksman-H training remote]] - [[RJ unit]] (First identified as RJ unit) |
 | --- |
 
 Events

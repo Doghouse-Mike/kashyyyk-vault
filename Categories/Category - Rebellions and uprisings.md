@@ -1,15 +1,27 @@
 ---
 title: "Category:Rebellions and uprisings"
+aliases:
+  - "Category:Rebellions and uprisings"
+source: "https://starwars.fandom.com/wiki/Category:Rebellions_and_uprisings"
+revision: 13283711
+archived: 2026-12-22
+categories:
+  - "[[Category - Conflicts by type]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for insurgencies, insurrections, mutinies, protests, rebellions, revolts, revolutions, riots, uprisings, etc.
 
-# Rebellions and uprisings
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Rebeliones_y_levantamientos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%AF%E1%83%90%E1%83%9C%E1%83%A7%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%90%E1%83%9B%E1%83%91%E1%83%9D%E1%83%AE%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0syan_ve_ayaklanmalar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (226)
+## Pages in this category (229)
 
 - [[Adacin and Zanisk's uprising]]
 - [[Aerial Plankton Uprising]]
@@ -35,6 +47,9 @@ tags:
 - [[Bpfassh Uprising]]
 - [[Cademimu uprising]]
 - [[Calamarian Revolt]]
+- [[Category - Battles of the uprising against the First Order|Category:Battles of the uprising against the First Order]]
+- [[Category - Coruscant riots|Category:Coruscant riots]]
+- [[Category - Droid revolts|Category:Droid revolts]]
 - [[Charis uprising]]
 - [[Chase on Milvayne]]
 - [[Churruma rebellion]]

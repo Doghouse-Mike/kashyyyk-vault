@@ -1,11 +1,19 @@
 ---
 title: "Category:Pizzazz issues"
+aliases:
+  - "Category:Pizzazz issues"
+source: "https://starwars.fandom.com/wiki/Category:Pizzazz_issues"
+revision: 14246603
+archived: 2026-12-22
+categories:
+  - "[[Category - Comic magazine issues]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Pizzazz issues
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Pizzazz_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

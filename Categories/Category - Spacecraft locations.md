@@ -1,15 +1,27 @@
 ---
 title: "Category:Spacecraft locations"
+aliases:
+  - "Category:Spacecraft locations"
+source: "https://starwars.fandom.com/wiki/Category:Spacecraft_locations"
+revision: 15089319
+archived: 2026-12-22
+categories:
+  - "[[Category - Spacecraft]]"
+  - "[[Category - Structures]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on spacecraft or space stations.
 
-# Spacecraft locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A1%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Uzay_arac%C4%B1_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (127)
+## Pages in this category (176)
 
 - [[3Eng]]
 - [[Acquisition cell one]]
@@ -34,6 +46,55 @@ tags:
 - [[Brig]]
 - [[Bunk 23]]
 - [[Cargo Bay 17]]
+- [[Category - Achra Station locations|Category:Achra Station locations]]
+- [[Category - Anakin Solo locations|Category:Anakin Solo locations]]
+- [[Category - Asylum locations|Category:Asylum locations]]
+- [[Category - Bazaar locations|Category:Bazaar locations]]
+- [[Category - Centerpoint Station locations|Category:Centerpoint Station locations]]
+- [[Category - Chimaera locations|Category:Chimaera locations]]
+- [[Category - Citadel Station locations|Category:Citadel Station locations]]
+- [[Category - Colossus locations|Category:Colossus locations]]
+- [[Category - Darknon Station locations|Category:Darknon Station locations]]
+- [[Category - Death Star locations|Category:Death Star locations]]
+- [[Category - Errant Venture locations|Category:Errant Venture locations]]
+- [[Category - Executor locations|Category:Executor locations]]
+- [[Category - Five Points locations|Category:Five Points locations]]
+- [[Category - Gaze Electric locations|Category:Gaze Electric locations]]
+- [[Category - Glavis locations|Category:Glavis locations]]
+- [[Category - Halcyon locations|Category:Halcyon locations]]
+- [[Category - Hauler's Keep locations|Category:Hauler's Keep locations]]
+- [[Category - Independence locations|Category:Independence locations]]
+- [[Category - Invisible Hand locations|Category:Invisible Hand locations]]
+- [[Category - Korvix Vorn locations|Category:Korvix Vorn locations]]
+- [[Category - Kuari Princess locations|Category:Kuari Princess locations]]
+- [[Category - Kwenn Space Station locations|Category:Kwenn Space Station locations]]
+- [[Category - Locations of the Supremacy|Category:Locations of the Supremacy]]
+- [[Category - Lodestar locations|Category:Lodestar locations]]
+- [[Category - Mek-Sha locations|Category:Mek-Sha locations]]
+- [[Category - Morenia locations|Category:Morenia locations]]
+- [[Category - Omze's Incredible Traveling Starport locations|Category:Omze's Incredible Traveling Starport locations]]
+- [[Category - Ordo Eris locations|Category:Ordo Eris locations]]
+- [[Category - Otor's Hub locations|Category:Otor's Hub locations]]
+- [[Category - Outbound Flight locations|Category:Outbound Flight locations]]
+- [[Category - Prosecutor locations|Category:Prosecutor locations]]
+- [[Category - Reasonable Doubt locations|Category:Reasonable Doubt locations]]
+- [[Category - Renpalli Station locations|Category:Renpalli Station locations]]
+- [[Category - Sel Zonn Station locations|Category:Sel Zonn Station locations]]
+- [[Category - Spaceport THX1138 locations|Category:Spaceport THX1138 locations]]
+- [[Category - Star Hopper locations|Category:Star Hopper locations]]
+- [[Category - StarForge Station locations|Category:StarForge Station locations]]
+- [[Category - Starlight Beacon locations|Category:Starlight Beacon locations]]
+- [[Category - Starlyte Station locations|Category:Starlyte Station locations]]
+- [[Category - Starship rooms|Category:Starship rooms]]
+- [[Category - Station Zeta locations|Category:Station Zeta locations]]
+- [[Category - Sunspot Prison locations|Category:Sunspot Prison locations]]
+- [[Category - Tanquilla Beach locations|Category:Tanquilla Beach locations]]
+- [[Category - The Wheel locations|Category:The Wheel locations]]
+- [[Category - Thunderer locations|Category:Thunderer locations]]
+- [[Category - Titan locations|Category:Titan locations]]
+- [[Category - Tomorrowland Starport locations|Category:Tomorrowland Starport locations]]
+- [[Category - Yag-prime locations|Category:Yag-prime locations]]
+- [[Category - Zirtran's Anchor locations|Category:Zirtran's Anchor locations]]
 - [[Cell 2187 (Prosecutor)]]
 - [[Cell five-two-five-seven-seven]]
 - [[Central Block B-25]]

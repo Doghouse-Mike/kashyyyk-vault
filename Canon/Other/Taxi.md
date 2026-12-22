@@ -3,8 +3,8 @@ title: "Taxi"
 aliases:
   - "Cab"
 source: "https://starwars.fandom.com/wiki/Taxi"
-revision: 15820415
-archived: 2026-12-03
+revision: 15892011
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Vehicle types]]"
@@ -43,8 +43,7 @@ An air taxi on [[Coruscant]]
 
 - ["Lethal Trackdown" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/lethal-trackdown-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221175854/https://www.starwars.com/series/clone-wars/lethal-trackdown-episode-guide))
 - ["Orders" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/orders-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320170724/https://www.starwars.com/series/clone-wars/orders-episode-guide))
-
-   [Coruscant air taxi](https://web.archive.org/web/20130720035736/http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) is defunct)
+- [Coruscant air taxi](https://web.archive.org/web/20130720035736/http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 - [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
@@ -70,6 +69,7 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Taxi)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A2%E1%83%90%E1%83%A5%E1%83%A1%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC)
 
 - Related categories:
-- Taxis
+- [[Category - Taxis|Taxis]]

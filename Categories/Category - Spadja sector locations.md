@@ -1,21 +1,32 @@
 ---
 title: "Category:Spadja sector locations"
+aliases:
+  - "Category:Spadja sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Spadja_sector_locations"
+revision: 15144531
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - Trans-Hydian Borderlands locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Spadja sector locations
+Locations in the [[Spadja sector - Legends|Spadja sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (37)
+## Pages in this category (40)
 
 - [[Arcopola]]
 - [[Arcopola system]]
 - [[Arcopola system - Legends|Arcopola system/Legends]]
 - [[Bravis system]]
 - [[Bravis system - Legends|Bravis system/Legends]]
+- [[Category - Hissrich locations|Category:Hissrich locations]]
+- [[Category - Skuhl locations|Category:Skuhl locations]]
+- [[Category - Spintir locations|Category:Spintir locations]]
 - [[Gambolla]]
 - [[Graal'diin]]
 - [[Graal'diin system]]

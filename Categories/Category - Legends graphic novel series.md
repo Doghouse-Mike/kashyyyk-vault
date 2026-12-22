@@ -1,11 +1,17 @@
 ---
 title: "Category:Legends graphic novel series"
+aliases:
+  - "Category:Legends graphic novel series"
+source: "https://starwars.fandom.com/wiki/Category:Legends_graphic_novel_series"
+revision: 15621742
+archived: 2026-12-22
+categories:
+  - "[[Category - Graphic novel series]]"
+  - "[[Category - Legends comic media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Legends graphic novel series
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

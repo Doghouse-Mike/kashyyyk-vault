@@ -1,11 +1,17 @@
 ---
 title: "Category:Urukabb products"
+aliases:
+  - "Category:Urukabb products"
+source: "https://starwars.fandom.com/wiki/Category:Urukabb_products"
+revision: 8912589
+archived: 2026-12-22
+categories:
+  - "[[Category - Mon Calamari culture]]"
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Urukabb products
+Products of the manufacturer [[Urukabb]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

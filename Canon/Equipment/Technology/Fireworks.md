@@ -1,8 +1,8 @@
 ---
 title: "Fireworks"
 source: "https://starwars.fandom.com/wiki/Fireworks"
-revision: 15861378
-archived: 2026-12-02
+revision: 15899971
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Entertainment]]"
@@ -54,6 +54,9 @@ tags:
 
    "[[Dark Squadron (comic story)|Dark Squadron]]" — [[LEGO Star Wars 131|*LEGO Star Wars* 131]] (Mentioned only)
 - *[[Star Wars - Droid Tycoon|Star Wars: Droid Tycoon]]* in *[[Fortnite]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Best Empire Day Ever!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 
@@ -89,4 +92,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A4%E1%83%94%E1%83%98%E1%83%94%E1%83%A0%E1%83%95%E1%83%94%E1%83%A0%E1%83%99%E1%83%98)
 
 - Related categories:
-- Fireworks
+- [[Category - Fireworks|Fireworks]]

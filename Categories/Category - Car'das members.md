@@ -1,11 +1,23 @@
 ---
 title: "Category:Car'das members"
+aliases:
+  - "Category:Car'das members"
+source: "https://starwars.fandom.com/wiki/Category:Car'das_members"
+revision: 12275653
+archived: 2026-12-21
+categories:
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Smugglers]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Car'das - Legends|Car'das smugglers]], the smuggling and information-brokering syndicate run by [[Jorj Car'das]] and then [[Talon Karrde]].
 
-# Car'das members
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%A0%27%E1%83%93%E1%83%90%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%94%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Car%27das_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

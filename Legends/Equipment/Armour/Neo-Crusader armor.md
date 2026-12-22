@@ -5,8 +5,8 @@ aliases:
   - "Neo-Crusader Armor"
   - "Neo-Crusader light armor"
 source: "https://starwars.fandom.com/wiki/Neo-Crusader_armor"
-revision: 15809406
-archived: 2026-12-02
+revision: 15904351
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mandalorian armor]]"

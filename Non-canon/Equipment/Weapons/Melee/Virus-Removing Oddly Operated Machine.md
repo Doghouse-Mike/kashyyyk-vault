@@ -3,8 +3,8 @@ title: "Virus-Removing Oddly Operated Machine"
 aliases:
   - "V.R.O.O.M."
 source: "https://starwars.fandom.com/wiki/Virus-Removing_Oddly_Operated_Machine"
-revision: 15520184
-archived: 2026-12-03
+revision: 15900049
+archived: 2026-12-21
 categories:
   - "[[Category - LEGO content]]"
   - "[[Category - Melee weaponry]]"
@@ -69,7 +69,7 @@ Equipped with the V.R.O.O.M., the pilot entered the HoloSimulator of the Observa
 
 ## Behind the scenes
 
-The Virus-Removing Oddly Operated Machine appeared in the [[2021]] [[Star Wars video games|mobile game]] *[[LEGO Star Wars - Castaways|LEGO Star Wars: Castaways]]*. The V.R.O.O.M. serves as the first [[Weapon|weapon]] the player uses and is only used in the tutorial level and cannot be used after the tutorial's completion.[^Castaways-1]
+The Virus-Removing Oddly Operated Machine appeared in the [[2021]] [[Star Wars video games|mobile game]] *[[LEGO Star Wars - Castaways|LEGO Star Wars: Castaways]]*,[^Castaways-1] which eventually shut down on [[November 1]], [[2026]].[^ShutdownCast-3] The V.R.O.O.M. serves as the first [[Weapon|weapon]] the player uses and is only used in the tutorial level and cannot be used after the tutorial's completion.[^Castaways-1]
 
 ## Appearances
 
@@ -79,6 +79,7 @@ The Virus-Removing Oddly Operated Machine appeared in the [[2021]] [[Star Wars v
 
 [^Castaways-1]: *[[LEGO Star Wars - Castaways|LEGO Star Wars: Castaways]]*
 [^Ency-Starfighters-2]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
+[^ShutdownCast-3]: [LEGO Star Wars Castaways Seemingly Shutting Down This Month](https://bespinbulletin.com/lego-star-wars-castaways-seemingly-shutting-down-this-month) on [Bespin Bulletin](https://bespinbulletin.com) ([[October 23]], [[2026]]): "In an update to their Apple Arcade subscribers, the Cupertino-based company says LEGO Star Wars Castaways will leave the service at the end of this month, October 2026." ([backup link](https://web.archive.org/web/20261217155148/https://bespinbulletin.com/lego-star-wars-castaways-seemingly-shutting-down-this-month))
 
 In other languages
 

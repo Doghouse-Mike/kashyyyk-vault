@@ -4,8 +4,8 @@ aliases:
   - "Theed Palace Space Vessel Engineering Corps/Legends"
   - "Theed Hangars"
 source: "https://starwars.fandom.com/wiki/Theed_Palace_Space_Vessel_Engineering_Corps/Legends"
-revision: 15826796
-archived: 2026-12-03
+revision: 15894896
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Naboo organizations]]"
@@ -45,6 +45,7 @@ tags:
 - *[[Star Wars - Episode I Incredible Cross-Sections|Star Wars: Episode I Incredible Cross-Sections]]* (First mentioned)
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - *[[Secrets of Naboo]]*
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Coruscant Limited]]* Card: [Naboo Defense Fighter](https://res.starwarsccg.org/cardlists/images/starwars/Coruscant-Light/large/naboodefensefighter.gif) ([backup link](https://web.archive.org/web/20210825203731/https://res.starwarsccg.org/cardlists/images/starwars/Coruscant-Light/large/naboodefensefighter.gif))
 - *[[Starships of the Galaxy]]*
 - [[The Official Star Wars Fact File 6|*The Official Star Wars Fact File* 6]] NAB 1-2: Naboo Royal Starship
@@ -66,4 +67,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Theed_Palace_Space_Vessel_Engineering_Corps/Legendy)
 
 - Related categories:
-- Theed Palace Space Vessel Engineering Corps products
+- [[Category - Theed Palace Space Vessel Engineering Corps products|Theed Palace Space Vessel Engineering Corps products]]

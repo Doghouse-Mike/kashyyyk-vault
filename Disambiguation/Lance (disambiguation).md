@@ -1,8 +1,8 @@
 ---
 title: "Lance (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Lance_(disambiguation)"
-revision: 13387906
-archived: 2026-12-02
+revision: 15905927
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -40,7 +40,7 @@ Boushh's lance
 - [[Energy lance - Legends|Energy lance]]
 - [[Lance]]
 - [[Obsidian Lance|Obsidian lance]]
-- [[Power lance]]
+- [[Power lance - Legends|Power lance]]
 - [[Verpine power-lance]]
 - [[Vibro-lance - Legends|Vibro-lance]]
 

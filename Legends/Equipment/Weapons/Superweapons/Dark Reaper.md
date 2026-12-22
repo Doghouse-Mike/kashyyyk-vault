@@ -1,8 +1,8 @@
 ---
 title: "Dark Reaper"
 source: "https://starwars.fandom.com/wiki/Dark_Reaper"
-revision: 15763595
-archived: 2026-12-02
+revision: 15898882
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith weapons]]"
@@ -143,5 +143,6 @@ The core mechanism of the Dark Reaper as recorded in the [[Qel-Droma Holocron]]
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/Dunkler_Verheerer%23legends)
+- [Deutsch](https://www.jedipedia.net/wiki/Dunkler_Verheerer)
 - [español](https://starwars.fandom.com/es/wiki/Segadora_Oscura)
+- [français](https://starwars.fandom.com/fr/wiki/Faucheuse_noire)

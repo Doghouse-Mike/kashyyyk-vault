@@ -8,8 +8,8 @@ aliases:
   - "Null ARC Ordo"
   - "Null-11"
 source: "https://starwars.fandom.com/wiki/Ordo_Skirata"
-revision: 15785000
-archived: 2026-12-02
+revision: 15886208
+archived: 2026-12-21
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Clan Skirata]]"
@@ -357,7 +357,7 @@ Although the [[Star Wars Legends|*Star Wars* Legends]] [[Canon|continuity]] did 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Omega Squad - Targets|Omega Squad: Targets]]" — [[Star Wars Insider 81|*Star Wars Insider* 81]] (First appearance)
-- *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*
+- *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]* (First identified as N-11, Null Eleven, and En-one-one)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Odds]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]]

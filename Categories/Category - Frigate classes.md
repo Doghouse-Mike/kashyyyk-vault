@@ -1,15 +1,24 @@
 ---
 title: "Category:Frigate classes"
+aliases:
+  - "Category:Frigate classes"
+source: "https://starwars.fandom.com/wiki/Category:Frigate_classes"
+revision: 14098491
+archived: 2026-12-21
+categories:
+  - "[[Category - Capital ship classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Frigate classes
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_fragatas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%A0%E1%83%94%E1%83%92%E1%83%90%E1%83%A2%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:F%C4%B1rkateyn_s%C4%B1n%C4%B1flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (90)
+## Pages in this category (94)
 
 - [[Active-class fast attack frigate]]
 - [[Active-class fast attack frigate - Legends|Active-class fast attack frigate/Legends]]
@@ -18,6 +27,10 @@ tags:
 - [[Ardent-class fast frigate]]
 - [[Axehead frigate]]
 - [[Bothan frigate]]
+- [[Category - Assault frigate classes|Category:Assault frigate classes]]
+- [[Category - Frigate classifications|Category:Frigate classifications]]
+- [[Category - Nebulon-series models|Category:Nebulon-series models]]
+- [[Category - Pelta-class frigate variants|Category:Pelta-class frigate variants]]
 - [[CC-7700 frigate]]
 - [[CC-7700 frigate - Legends|CC-7700 frigate/Legends]]
 - [[CC-9600 frigate]]

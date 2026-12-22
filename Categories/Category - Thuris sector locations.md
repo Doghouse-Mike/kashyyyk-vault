@@ -1,11 +1,18 @@
 ---
 title: "Category:Thuris sector locations"
+aliases:
+  - "Category:Thuris sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Thuris_sector_locations"
+revision: 14866673
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thuris sector locations
+Locations in the [[Thuris sector - Legends|Thuris sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

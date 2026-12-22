@@ -4,8 +4,8 @@ aliases:
   - "Iskat"
   - "Iskat Akaris"
 source: "https://starwars.fandom.com/wiki/Thirteenth_Sister"
-revision: 15864466
-archived: 2026-12-03
+revision: 15901015
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -14,6 +14,7 @@ categories:
   - "[[Category - Jedi Generals]]"
   - "[[Category - Jedi Knights of the Jedi Order]]"
   - "[[Category - Jedi assault team members]]"
+  - "[[Category - Officers of Spider's company]]"
   - "[[Category - Pkorians]]"
   - "[[Category - Semi-protected pages]]"
 homeworld:

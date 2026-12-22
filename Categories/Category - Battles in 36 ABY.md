@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 36 ABY"
+aliases:
+  - "Category:Battles in 36 ABY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_36_ABY"
+revision: 15363047
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 36 ABY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 36 ABY
+Battles in 36 ABY‏‎
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:The Barsen'thor's crew"
+aliases:
+  - "Category:The Barsen'thor's crew"
+source: "https://starwars.fandom.com/wiki/Category:The_Barsen'thor's_crew"
+revision: 9494595
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi Order organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Barsen'thor's crew
+Category for [[The Barsen'thor|the Barsen'thor]]'s companions.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

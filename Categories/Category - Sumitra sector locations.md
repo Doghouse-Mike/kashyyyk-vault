@@ -1,15 +1,22 @@
 ---
 title: "Category:Sumitra sector locations"
+aliases:
+  - "Category:Sumitra sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Sumitra_sector_locations"
+revision: 14964699
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sumitra sector locations
+Locations in the [[Sumitra sector - Legends|Sumitra sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (30)
+## Pages in this category (33)
 
 - [[Alk'Lellish III]]
 - [[Alk'Lellish system]]
@@ -20,6 +27,9 @@ tags:
 - [[Boordii]]
 - [[Boordii system]]
 - [[Boordii system - Legends|Boordii system/Legends]]
+- [[Category - Flitter locations|Category:Flitter locations]]
+- [[Category - Thustra system locations|Category:Thustra system locations]]
+- [[Category - Tierfon system locations|Category:Tierfon system locations]]
 - [[Cvetaen system]]
 - [[Cvetaen system - Legends|Cvetaen system/Legends]]
 - [[Flax]]

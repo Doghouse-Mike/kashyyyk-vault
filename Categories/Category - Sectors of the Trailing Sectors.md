@@ -1,15 +1,27 @@
 ---
 title: "Category:Sectors of the Trailing Sectors"
+aliases:
+  - "Category:Sectors of the Trailing Sectors"
+source: "https://starwars.fandom.com/wiki/Category:Sectors_of_the_Trailing_Sectors"
+revision: 14925470
+archived: 2026-12-22
+categories:
+  - "[[Category - Sectors by region]]"
+  - "[[Category - Trailing Sectors locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sector|sectors]] located in the [[Trailing Sectors]].
 
-# Sectors of the Trailing Sectors
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A3%E1%83%99%E1%83%90%E1%83%9C%E1%83%90_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0zleyen_Sekt%C3%B6rler_sekt%C3%B6rleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (120)
+## Pages in this category (121)
 
 - [[Ado sector - Legends|Ado sector/Legends]]
 - [[Alui sector - Legends|Alui sector/Legends]]
@@ -28,6 +40,7 @@ tags:
 - [[Cadavine sector]]
 - [[Cadavine sector - Legends|Cadavine sector/Legends]]
 - [[Callia sector - Legends|Callia sector/Legends]]
+- [[Category - Subsectors of the Trailing Sectors|Category:Subsectors of the Trailing Sectors]]
 - [[Chaykin sector - Legends|Chaykin sector/Legends]]
 - [[Chommell sector - Legends|Chommell sector/Legends]]
 - [[Churba sector - Legends|Churba sector/Legends]]

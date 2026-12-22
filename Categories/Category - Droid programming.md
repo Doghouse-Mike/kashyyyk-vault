@@ -1,11 +1,22 @@
 ---
 title: "Category:Droid programming"
+aliases:
+  - "Category:Droid programming"
+source: "https://starwars.fandom.com/wiki/Category:Droid_programming"
+revision: 14119716
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid technology]]"
+  - "[[Category - Software]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Droid - Legends|droid]] programming systems and subsystems.
 
-# Droid programming
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Droid_programlamas%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Dark Force Rising Sourcebook"
 source: "https://starwars.fandom.com/wiki/Dark_Force_Rising_Sourcebook"
-revision: 15824019
-archived: 2026-12-02
+revision: 15890185
+archived: 2026-12-21
 categories:
   - "[[Category - 1993 releases]]"
   - "[[Category - Legends media]]"
@@ -250,7 +250,7 @@ tags:
 
 - [[Decon III|Decon Droids]]
   - Decon Droid
-- [[Espionage droid|Espionage Droids]]
+- [[Espionage droid - Legends|Espionage Droids]]
   - Espionage Droid
   - The [[Slave circuit|Slave Circuit]]/[[Droid - Legends|Droid]] Debate
 - [[Security droid - Legends|Guard Droids]]
@@ -391,7 +391,7 @@ Organisms
 
 Droid models
 
-| - [[Assassin droid - Legends\|Assassin droid]] (as assassin Droid) - [[Astromech droid - Legends\|Astromech droid]] (as astromech Droid)   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[R4 astromech droid - Legends\|R4 astromech droid]] (as R4) - [[Battle droid - Legends\|Battle droid]] (as combat Droid) - [[Decon droid]] (as decon Droid)   - [[Decon III]] - [[Class five droid - Legends\|Class five droid]] - [[Class one droid - Legends\|Class one droid]] - [[Class four droid - Legends\|Class four droid]] - [[Guard droid - Legends\|Guard droid]] (as guard Droid)   - [[G-2RD series guard droid]] (as G-2RD Guard Droid) - [[Interrogation droid - Legends\|Interrogation droid]] (as interrogator Droid)   - [[IT-O interrogation droid - Legends\|IT-O interrogation droid]] (as IT-0 Interrogator Droid)   - [[IT-3 Interrogator]] (as IT-3) - [[Labor droid - Legends\|Labor droid]] (Also as "laborer Droid") - [[Medical droid - Legends\|Medical droid]] (as medical Droid)   - [[2-1B surgical droid - Legends\|2-1B surgical droid]] (as 2-1B surgical Droid)   - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]] (as FX medical assistant series)   - [[MD-series medical droid - Legends\|MD-series medical droid]]     - [[MD-0 medical droid]] (as MD-0 diagnostic Droid)     - [[MD-3 medical droid]] (as MD-3 pharmaceutical Droid)     - [[MD-5 medical droid]] (as MD-5 general practitioner Droid) - [[MSE-6 series repair droid - Legends\|MSE-6 series repair droid]] (as MSE-6) - [[Probe droid - Legends\|Probe droid]] (as probe Droid)   - [[Viper probe droid - Legends\|Viper probe droid]] (as Viper military probe Droid" and "Viper Probe Droid) - [[Protocol droid - Legends\|Protocol droid]] (as protocol Droid)   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[Class two droid - Legends\|Class two droid]] - [[Service droid - Legends\|Service droid]] (as servant Droid)   - [[SE4 servant droid]] (as SE4 Servant Droid) - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]] (as espionage Droid) - [[Class three droid - Legends\|Class three droid]] |
+| - [[Assassin droid - Legends\|Assassin droid]] (as assassin Droid) - [[Astromech droid - Legends\|Astromech droid]] (as astromech Droid)   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[R4-series astromech droid - Legends\|R4 astromech droid]] (as R4) - [[Battle droid - Legends\|Battle droid]] (as combat Droid) - [[Decon droid]] (as decon Droid)   - [[Decon III]] - [[Class five droid - Legends\|Class five droid]] - [[Class one droid - Legends\|Class one droid]] - [[Class four droid - Legends\|Class four droid]] - [[Guard droid - Legends\|Guard droid]] (as guard Droid)   - [[G-2RD series guard droid]] (as G-2RD Guard Droid) - [[Interrogation droid - Legends\|Interrogation droid]] (as interrogator Droid)   - [[IT-O interrogation droid - Legends\|IT-O interrogation droid]] (as IT-0 Interrogator Droid)   - [[IT-3 Interrogator]] (as IT-3) - [[Labor droid - Legends\|Labor droid]] (Also as "laborer Droid") - [[Medical droid - Legends\|Medical droid]] (as medical Droid)   - [[2-1B surgical droid - Legends\|2-1B surgical droid]] (as 2-1B surgical Droid)   - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]] (as FX medical assistant series)   - [[MD-series medical droid - Legends\|MD-series medical droid]]     - [[MD-0 medical droid]] (as MD-0 diagnostic Droid)     - [[MD-3 medical droid]] (as MD-3 pharmaceutical Droid)     - [[MD-5 medical droid]] (as MD-5 general practitioner Droid) - [[MSE-6 series repair droid - Legends\|MSE-6 series repair droid]] (as MSE-6) - [[Probe droid - Legends\|Probe droid]] (as probe Droid)   - [[Viper probe droid - Legends\|Viper probe droid]] (as Viper military probe Droid" and "Viper Probe Droid) - [[Protocol droid - Legends\|Protocol droid]] (as protocol Droid)   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[Class two droid - Legends\|Class two droid]] - [[Service droid - Legends\|Service droid]] (as servant Droid)   - [[SE4 servant droid]] (as SE4 Servant Droid) - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]] (as espionage Droid) - [[Class three droid - Legends\|Class three droid]] |
 | --- |
 
 Events

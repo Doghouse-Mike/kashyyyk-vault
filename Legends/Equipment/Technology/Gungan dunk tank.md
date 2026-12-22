@@ -1,8 +1,8 @@
 ---
 title: "Gungan dunk tank"
 source: "https://starwars.fandom.com/wiki/Gungan_dunk_tank"
-revision: 15884502
-archived: 2026-12-02
+revision: 15890889
+archived: 2026-12-21
 categories:
   - "[[Category - Entertainment]]"
   - "[[Category - Gungan culture]]"

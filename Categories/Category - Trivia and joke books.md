@@ -1,11 +1,13 @@
 ---
 title: "Category:Trivia and joke books"
+aliases:
+  - "Category:Trivia and joke books"
+source: "https://starwars.fandom.com/wiki/Category:Trivia_and_joke_books"
+revision: 15772240
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trivia and joke books
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Lightsaber classes"
+aliases:
+  - "Category:Lightsaber classes"
+source: "https://starwars.fandom.com/wiki/Category:Lightsaber_classes"
+revision: 11175804
+archived: 2026-12-22
+categories:
+  - "[[Category - Lightsabers]]"
+kind: "Weapons"
+weapon_class: "Lightsabers"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lightsaber classes
+For the primary classes of lightsaber design.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

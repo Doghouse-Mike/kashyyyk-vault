@@ -1,8 +1,8 @@
 ---
 title: "Invasion of Utapau"
 source: "https://starwars.fandom.com/wiki/Invasion_of_Utapau"
-revision: 15813585
-archived: 2026-12-02
+revision: 15905177
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Utapau]]"
@@ -10,11 +10,14 @@ categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Events during the Clone Wars]]"
   - "[[Category - Invasions]]"
+counterpart: "[[Invasion of Utapau - Legends]]"
 continuity: "Canon"
 kind: "Battles & Events"
 tags:
   - fandom/starwars
 ---
+**Other version:** [[Invasion of Utapau - Legends|Legends]]
+
 > [!infobox|battle300] Invasion of Utapau
 > | | |
 > |---|---|
@@ -69,8 +72,7 @@ The reference magazine [[Star Wars Bust Collection 68|*Star Wars Bust Collection
 
 ## Sources
 
-
-   [Utapau](https://web.archive.org/web/20131023082947/http://starwars.com/explore/encyclopedia/locations/utapau) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/utapau) is defunct) (First mentioned)
+- [Utapau](https://web.archive.org/web/20131023082947/http://starwars.com/explore/encyclopedia/locations/utapau) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/utapau) is defunct) (First mentioned)
 - [[Star Wars Helmet Collection 25|*Star Wars Helmet Collection*: Commander Cody]] Highlights of the Saga: Intrigue on Utapau (Indirect mention only)
 
 - [[Star Wars Helmet Collection 35|*Star Wars Helmet Collection*: Utapau Clone Trooper]]
@@ -92,7 +94,7 @@ The reference magazine [[Star Wars Bust Collection 68|*Star Wars Bust Collection
 [^ROTS-2]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Date-3]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* establishes that the [[Mission to Utapau|mission to Utapau]] and the [[Battle of Utapau]] took place in [[19 BBY]]. As "[[A Death on Utapau]]" establishes that [[Utapau]] was not under the control of the [[Confederacy of Independent Systems]] during the mission, while [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] depicts the [[Planet|planet]] under CIS occupation by the battle, the invasion must have occurred between the two events. Therefore, the invasion also took place in 19 [['ABY-BBY' dating system|BBY]].
 [^Grievous-wheel-bike-4]: [General Grievous' TSMEU-6 Wheel Bike](https://www.starwars.com/databank/general-grievous-tsmeu-6-wheel-bike) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200521132612/https://www.starwars.com/databank/general-grievous-tsmeu-6-wheel-bike))
-[^SWEUtapau-5]:  [Utapau](https://web.archive.org/web/20131023082947/http://starwars.com/explore/encyclopedia/locations/utapau) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/utapau) is defunct)
+[^SWEUtapau-5]: [Utapau](https://web.archive.org/web/20131023082947/http://starwars.com/explore/encyclopedia/locations/utapau) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/utapau) is defunct)
 [^CVD-6]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
 [^Collapse-7]: *[[Collapse of the Republic]]*
 [^A-Death-on-Utapau-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Death on Utapau]]"
@@ -109,3 +111,7 @@ The reference magazine [[Star Wars Bust Collection 68|*Star Wars Bust Collection
 [^On-the-Front-Lines-19]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
 [^The-Phantom-Apprentice-20]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Phantom Apprentice]]"
 [^Shattered-21]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shattered]]"
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Invasi%C3%B3n_de_Utapau)

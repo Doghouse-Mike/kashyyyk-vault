@@ -1,11 +1,22 @@
 ---
 title: "Category:Herd and pack creatures"
+aliases:
+  - "Category:Herd and pack creatures"
+source: "https://starwars.fandom.com/wiki/Category:Herd_and_pack_creatures"
+revision: 11562415
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by trait]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Creatures that primarily live in herds, packs, schools, swarms, etc.
 
-# Herd and pack creatures
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%9D%E1%83%92%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%93%E1%83%90_%E1%83%AE%E1%83%A0%E1%83%9D%E1%83%95%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:S%C3%BCr%C3%BC_ve_y%C4%B1%C4%9F%C4%B1n_yarat%C4%B1klar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

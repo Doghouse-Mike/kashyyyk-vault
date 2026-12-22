@@ -1,11 +1,17 @@
 ---
 title: "Category:Nevoota"
+aliases:
+  - "Category:Nevoota"
+source: "https://starwars.fandom.com/wiki/Category:Nevoota"
+revision: 10859689
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nevoota
+This category is for members of the [[Nevoota - Legends|Nevoota]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

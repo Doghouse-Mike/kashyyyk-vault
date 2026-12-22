@@ -4,8 +4,8 @@ aliases:
   - "Beryl Chiffonage/Legends"
   - "Berryl Chiffonage"
 source: "https://starwars.fandom.com/wiki/Beryl_Chiffonage/Legends"
-revision: 15869174
-archived: 2026-12-02
+revision: 15898833
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Military officers]]"
   - "[[Category - Humans]]"

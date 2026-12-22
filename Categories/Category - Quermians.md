@@ -1,11 +1,27 @@
 ---
 title: "Category:Quermians"
+aliases:
+  - "Category:Quermians"
+source: "https://starwars.fandom.com/wiki/Category:Quermians"
+revision: 11957772
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Quermian culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Quermian - Legends|Quermian]] race.
 
-# Quermians
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Quermian%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Quermianer)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Quermianos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%A3%E1%83%94%E1%83%A0%E1%83%9B%E1%83%98%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Quermians)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Quermianos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

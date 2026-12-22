@@ -1,11 +1,19 @@
 ---
 title: "Category:Tales of the Jedi voice actors"
+aliases:
+  - "Category:Tales of the Jedi voice actors"
+source: "https://starwars.fandom.com/wiki/Category:Tales_of_the_Jedi_voice_actors"
+revision: 11691175
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars radio and audio drama voice actors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Voice actors who contributed to the [[Tales of the Jedi (audio drama)|*Tales of the Jedi* audio drama]]
 
-# Tales of the Jedi voice actors
+For articles pertaining to the animated series [[Star Wars - Tales of the Jedi (television series)|*Star Wars: Tales of the Jedi*]], see [[Category - Star Wars - Tales of the Jedi voice actors|here]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

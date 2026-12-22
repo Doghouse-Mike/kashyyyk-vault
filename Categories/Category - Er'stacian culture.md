@@ -1,11 +1,15 @@
 ---
 title: "Category:Er'stacian culture"
+aliases:
+  - "Category:Er'stacian culture"
+source: "https://starwars.fandom.com/wiki/Category:Er'stacian_culture"
+revision: 3255961
+archived: 2026-12-21
+categories:
+  - "[[Category - Er'stacians]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Er'stacian culture
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

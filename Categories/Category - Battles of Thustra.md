@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Thustra"
+aliases:
+  - "Category:Battles of Thustra"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Thustra"
+revision: 15442262
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Sumitra sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Thustra
+Battles, missions, conflicts, etc. on or around [[Thustra - Legends|Thustra]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

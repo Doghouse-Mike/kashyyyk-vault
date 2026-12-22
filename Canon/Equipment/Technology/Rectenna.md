@@ -4,8 +4,8 @@ aliases:
   - "Data dish"
   - "Sensor dish"
 source: "https://starwars.fandom.com/wiki/Rectenna"
-revision: 15717167
-archived: 2026-12-02
+revision: 15897110
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Communications sensors]]"
@@ -32,7 +32,22 @@ tags:
 
 A **rectenna**, also called **rectifying antenna**,[^IncrediBuilds-2] **sensor dish**,[^CardTrader-3] **radar dish**, or **data dish**,[^Hunters-4] was a type of [[Sensor|sensor]] installed on a [[Starship|starship]] that had the ability to both detect and target hostile crafts.[^Battle-to-the-End-1]
 
-The *[[Millennium Falcon]]*, a modified [[YT-1300 light freighter]] owned by the [[Smuggler|smuggler]] [[Han Solo]], was equipped with a round military-grade rectenna at the time of the [[Galactic Civil War]]. However, the dish snapped off during the [[Battle of Endor]], and Solo had to replace it with a rectangular civilian model,[^Cross-5] but that one snapped off too during the [[Battle of Crait]].[^Episode-VIII-6] After the Battle of Crait, the civilian model rectenna was replaced with a round military-grade rectenna similar to the first.[^Episode-IX-7]
+## History
+
+> "*—did* what *to my ship? What're you laughing at? We're going to have to find a* replacement*.*"\
+> "*She's* mostly *in one piece.*"\
+> "Mostly?*"*
+>
+> ―Han Solo and Lando Calrissian discuss the loss of the *Millennium Falcon*'s rectenna after the Battle of Endor
+>
+
+![The rectenna of the Mellennium Falcon|250](https://static.wikia.nocookie.net/starwars/images/8/8f/Falcon_rectenna.png/revision/latest/scale-to-width-down/800)
+
+The rectenna of the *Mellennium Falcon*
+
+The *[[Millennium Falcon]]*, a modified [[YT-1300 light freighter]] owned by the [[Smuggler|smuggler]] [[Han Solo]], was equipped with a round military-grade rectenna at the time of the [[Galactic Civil War]].[^Cross-6] For the [[Battle of Endor]] in [[4 ABY]],[^Timelines-7] Solo loaned the *Falcon* to his friend and fellow [[Alliance to Restore the Republic]] [[General]] [[Landonis Balthazar Calrissian|Lando Calrissian]],[^Episode-VI-8] who also happened to the *Falcon*'s former owner,[^Episode-V-9] on the condition the ship would not receive any damage whatsoever.[^Episode-VI-8] However, the dish snapped off[^Cross-6] as Calrissian flew through the superstructure of the [[DS-2 Death Star II Mobile Battle Station]].[^Episode-VI-8]
+
+After the battle, Calrissian initially lied by affirming to Solo the *Falcon* had not suffered a scratch[^BtPotDS--10] but, eventually, admitted he had lost the rectenna, which greatly irritated Solo, who bemoaned that he and his [[First Mate]] [[Chewbacca]] would need to get a replacement.[^Shattered-Empire-1-5] Solo replaced the lost rectenna with a rectangular civilian model,[^Cross-6] but that one snapped off too during the [[Battle of Crait]][^Episode-VIII-11] in [[34 ABY]].[^Timelines-7] After the Battle of Crait, the civilian model rectenna was replaced with a round military-grade rectenna similar to the first.[^Episode-IX-12]
 
 ## Appearances
 
@@ -73,9 +88,14 @@ The *[[Millennium Falcon]]*, a modified [[YT-1300 light freighter]] owned by the
 [^IncrediBuilds-2]: *[[IncrediBuilds - Star Wars - Millennium Falcon|IncrediBuilds: Star Wars: Millennium Falcon]]*
 [^CardTrader-3]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Blueprints](https://starwarscardtrader.fandom.com/wiki/Blueprints), Card: [Millennium Falcon](https://starwarscardtrader.fandom.com/wiki/Millennium_Falcon_-_Blueprints)
 [^Hunters-4]: *[[Star Wars - Hunters|Star Wars: Hunters]]*
-[^Cross-5]: *[[Star Wars - The Force Awakens - Incredible Cross-Sections|Star Wars: The Force Awakens: Incredible Cross-Sections]]*
-[^Episode-VIII-6]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
-[^Episode-IX-7]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^Shattered-Empire-1-5]: [[Shattered Empire 1|*Shattered Empire* 1]]
+[^Cross-6]: *[[Star Wars - The Force Awakens - Incredible Cross-Sections|Star Wars: The Force Awakens: Incredible Cross-Sections]]*
+[^Timelines-7]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^Episode-VI-8]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+[^Episode-V-9]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
+[^BtPotDS--10]: *[[Return of the Jedi - Beware the Power of the Dark Side!|Return of the Jedi: Beware the Power of the Dark Side!]]*
+[^Episode-VIII-11]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
+[^Episode-IX-12]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
 
 ## External links
 

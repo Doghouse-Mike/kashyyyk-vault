@@ -1,8 +1,8 @@
 ---
 title: "Zuur"
 source: "https://starwars.fandom.com/wiki/Zuur"
-revision: 14656078
-archived: 2026-12-03
+revision: 15893944
+archived: 2026-12-21
 categories:
   - "[[Category - Falleen]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -44,6 +44,7 @@ Six months after the [[Battle of Yavin - Legends|Battle of Yavin]], Zuur, along 
 
 ## Sources
 
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

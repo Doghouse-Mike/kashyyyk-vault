@@ -3,8 +3,8 @@ title: "R0-GR/LEGO"
 aliases:
   - "R0-GR/LEGO"
 source: "https://starwars.fandom.com/wiki/R0-GR/LEGO"
-revision: 15794753
-archived: 2026-12-02
+revision: 15900840
+archived: 2026-12-21
 categories:
   - "[[Category - Authors]]"
   - "[[Category - B1-series battle droids]]"
@@ -338,7 +338,7 @@ Roger then made the mistake of telling Naare that he had taught Rowan everything
 
 R0-GR and the Freemakers joined the Rebellion
 
-After Naare arrived on the mysterious planet to claim the seventh Kyber Saber crystal, Roger implored her to look into herself. However, the Sith acolyte tossed the droid's head back into her starfighter cockpit. Naare then reforged the Kyber Saber and used it to carve up a mountain and destroy a nearby planet. Having tested the Kyber Saber's power, Naare then decided to rebel against her master Emperor Palpatine and [[Skirmish on Coruscant (Kyber Saber)|attack]] [[Coruscant]], the capital of the Galactic Empire. Using the Kyber Saber, Naare wiped out the Imperial fleet defending Coruscant and headed towards the [[Imperial Palace]] to confront the Emperor. Upon landing, she tossed Roger's head aside; no longer having any need for his services.[^Return-of-the-Kyber-Saber-5]
+After Naare arrived on the mysterious planet to claim the seventh Kyber Saber crystal, Roger implored her to look into herself. However, the Sith acolyte tossed the droid's head back into her starfighter cockpit. Naare then reforged the Kyber Saber and used it to carve up a mountain and destroy a nearby planet. Having tested the Kyber Saber's power, Naare then decided to rebel against her master Emperor Palpatine and [[Clash on Coruscant - LEGO|attack]] [[Coruscant]], the capital of the Galactic Empire. Using the Kyber Saber, Naare wiped out the Imperial fleet defending Coruscant and headed towards the [[Imperial Palace]] to confront the Emperor. Upon landing, she tossed Roger's head aside; no longer having any need for his services.[^Return-of-the-Kyber-Saber-5]
 
 Roger was then found by Zander and Kordi who reattached his head to his body. After Rowan stole the Kyber Saber from Naare, the Freemakers fled Coruscant on the *StarScavenger*. Despite being pursued by Imperial forces, they managed to flee into hyperspace. Rowan then destroyed the Kyber Saber by tossing it into the [[Volcano|volcano]] world of [[Sullust]]. Having incurred the wrath of the Emperor, the Freemakers realized that they could not return to their garage on the Wheel. Instead, they decided to travel throughout the galaxy. Shortly later, the Freemakers were discovered by [[Admiral]] [[Gial Ackbar|Ackbar]], who invited them to join the Rebel Alliance.[^Return-of-the-Kyber-Saber-5]
 

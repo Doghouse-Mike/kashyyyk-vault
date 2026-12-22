@@ -1,11 +1,17 @@
 ---
 title: "Category:Gins"
+aliases:
+  - "Category:Gins"
+source: "https://starwars.fandom.com/wiki/Category:Gins"
+revision: 13516762
+archived: 2026-12-21
+categories:
+  - "[[Category - Liquors]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gins
+For all varieties of [[Gin - Legends|gin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

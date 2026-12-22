@@ -3,13 +3,12 @@ title: "Jamie Brasson"
 aliases:
   - "Jamie Brasen"
 source: "https://starwars.fandom.com/wiki/Jamie_Brasson"
-revision: 15577193
-archived: 2026-12-02
+revision: 15897823
+archived: 2026-12-21
 categories:
   - "[[Category - Begamorians]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
-  - "[[Category - Galactic Republic senators]]"
   - "[[Category - Galactic Republic senators during the High Republic Era]]"
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"

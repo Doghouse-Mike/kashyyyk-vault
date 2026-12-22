@@ -1,11 +1,17 @@
 ---
 title: "Category:1990 miscellaneous releases"
+aliases:
+  - "Category:1990 miscellaneous releases"
+source: "https://starwars.fandom.com/wiki/Category:1990_miscellaneous_releases"
+revision: 14606973
+archived: 2026-12-21
+categories:
+  - "[[Category - 1990 releases]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 1990 miscellaneous releases
+Comic reprint magazines, reference magazines, unlicensed content, and other miscellaneous media released in [[1990]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

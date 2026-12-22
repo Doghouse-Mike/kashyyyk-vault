@@ -4,8 +4,8 @@ aliases:
   - "Commodore/Legends"
   - "Commodore Admiral"
 source: "https://starwars.fandom.com/wiki/Commodore/Legends"
-revision: 15792838
-archived: 2026-12-02
+revision: 15892961
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic ranks]]"
   - "[[Category - Confederacy of Independent Systems titles]]"
@@ -48,6 +48,7 @@ Other military forces used the term "commodore" in different ways; for instance,
 - *[[The Old Republic, Blood of the Empire Act 1 - Shades of the Sith|The Old Republic, Blood of the Empire Act 1: Shades of the Sith]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - "[[Picutorion Viewed From the Top]]" — *[[Imperial Sourcebook]]* (reprinted in [[Imperial Sourcebook (Second Edition)|Second Edition]])
 - [[Star Wars - The Force Unleashed II (novelization)|*Star Wars: The Force Unleashed II* novelization]] (and [[Star Wars - The Force Unleashed II (audiobook)|audiobook]])
 - [[Allegiance (novel)|*Allegiance*]] (and [[Allegiance (audiobook)|audiobook]])

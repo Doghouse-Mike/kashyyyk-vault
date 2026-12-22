@@ -1,15 +1,28 @@
 ---
 title: "Category:Government figures"
+aliases:
+  - "Category:Government figures"
+source: "https://starwars.fandom.com/wiki/Category:Government_figures"
+revision: 13543894
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+  - "[[Category - Politics]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Politicians, bureaucrats, rulers, and other government figures.
 
-# Government figures
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Figuras_de_gobierno)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%97%E1%83%90%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%9D_%E1%83%A4%E1%83%98%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:H%C3%BCk%C3%BBmet_%C5%9Fah%C4%B1slar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (201)
+## Pages in this category (213)
 
 - [[A'jidre Skrigatov]]
 - [[Almec - Legends|Almec/Legends]]
@@ -23,6 +36,17 @@ tags:
 - [[Barnab Chistor]]
 - [[Bok Yost]]
 - [[Braata - Legends|Braata/Legends]]
+- [[Category - Bureaucrats|Category:Bureaucrats]]
+- [[Category - Diplomats|Category:Diplomats]]
+- [[Category - Elders|Category:Elders]]
+- [[Category - Heads of government and state|Category:Heads of government and state]]
+- [[Category - Legislators and councilors|Category:Legislators and councilors]]
+- [[Category - Makeb officials|Category:Makeb officials]]
+- [[Category - Noghri clan leaders|Category:Noghri clan leaders]]
+- [[Category - Political titles|Category:Political titles]]
+- [[Category - Politicians|Category:Politicians]]
+- [[Category - Warlords|Category:Warlords]]
+- [[Category - Yuuzhan Vong intendants|Category:Yuuzhan Vong intendants]]
 - [[Chal Haan]]
 - [[Charde (politician)]]
 - [[Ciran Ern]]
@@ -54,6 +78,7 @@ tags:
 - [[Gerane Metara]]
 - [[Gerom]]
 - [[Gilfrome]]
+- [[Gizran'erak]]
 - [[Gorson]]
 - [[Grady Mannd]]
 - [[Grejic]]

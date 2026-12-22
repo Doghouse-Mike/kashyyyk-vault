@@ -1,20 +1,29 @@
 ---
 title: "Category:Locations along the Commenor Run"
+aliases:
+  - "Category:Locations along the Commenor Run"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Commenor_Run"
+revision: 15114729
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Commenor Run
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (26)
+## Pages in this category (30)
 
 - [[Alderaan system]]
 - [[Alderaan system - Legends|Alderaan system/Legends]]
 - [[Brentaal system]]
 - [[Brentaal system - Legends|Brentaal system/Legends]]
+- [[Category - Alderaan system locations|Category:Alderaan system locations]]
+- [[Category - Brentaal system locations|Category:Brentaal system locations]]
+- [[Category - Cirius system locations|Category:Cirius system locations]]
+- [[Category - Commenor system locations|Category:Commenor system locations]]
 - [[Cirius system]]
 - [[Cirius system - Legends|Cirius system/Legends]]
 - [[Commenor system]]

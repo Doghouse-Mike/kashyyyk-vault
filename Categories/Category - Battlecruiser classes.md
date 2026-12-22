@@ -1,11 +1,19 @@
 ---
 title: "Category:Battlecruiser classes"
+aliases:
+  - "Category:Battlecruiser classes"
+source: "https://starwars.fandom.com/wiki/Category:Battlecruiser_classes"
+revision: 14095360
+archived: 2026-12-21
+categories:
+  - "[[Category - Capital ship classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Battlecruiser classes
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Classes_de_cruzadores_de_batalha)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Muharebe_kruvaz%C3%B6r%C3%BC_s%C4%B1n%C4%B1flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

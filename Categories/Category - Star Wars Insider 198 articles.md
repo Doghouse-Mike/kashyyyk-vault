@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Insider 198 articles"
+aliases:
+  - "Category:Star Wars Insider 198 articles"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_198_articles"
+revision: 12388947
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider articles by issue]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Insider 198 articles
+Articles from [[Star Wars Insider 198|*Star Wars Insider* 198]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

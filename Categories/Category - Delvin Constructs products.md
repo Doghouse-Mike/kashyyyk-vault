@@ -1,11 +1,20 @@
 ---
 title: "Category:Delvin Constructs products"
+aliases:
+  - "Category:Delvin Constructs products"
+source: "https://starwars.fandom.com/wiki/Category:Delvin_Constructs_products"
+revision: 10741665
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Delvin Constructs - Legends|Delvin Constructs]].
 
-# Delvin Constructs products
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Produkte_von_Delvin_Constructs)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Kashyyyk lizard"
 source: "https://starwars.fandom.com/wiki/Unidentified_Kashyyyk_lizard"
-revision: 15346670
-archived: 2026-12-03
+revision: 15895330
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Kashyyyk]]"
   - "[[Category - Creatures of unspecified diet]]"

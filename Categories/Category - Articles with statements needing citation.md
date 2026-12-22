@@ -1,15 +1,13 @@
 ---
 title: "Category:Articles with statements needing citation"
+aliases:
+  - "Category:Articles with statements needing citation"
+source: "https://starwars.fandom.com/wiki/Category:Articles_with_statements_needing_citation"
+revision: 15213214
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for articles and pages needing citation.
 
-# Articles with statements needing citation
-
-%% fandom2obsidian: category members below, regenerated each run %%
-
-## Pages in this category (2)
-
-- [[Coruscant]]
-- [[Tatooine - Legends|Tatooine/Legends]]
+To place an article in this category, please use {{Fact}} inline to request a citation for an individual statement. {{Citation}} may be used instead if the whole article or a large section of it is in need of referencing, though this will instead place the article into [[Category - Articles needing citation|Category:Articles needing citation]].

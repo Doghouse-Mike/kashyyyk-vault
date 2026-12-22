@@ -1,15 +1,27 @@
 ---
 title: "Category:Clone stormtroopers"
+aliases:
+  - "Category:Clone stormtroopers"
+source: "https://starwars.fandom.com/wiki/Category:Clone_stormtroopers"
+revision: 15559500
+archived: 2026-12-21
+categories:
+  - "[[Category - Clones of Jango Fett]]"
+  - "[[Category - Stormtroopers of the Galactic Empire]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+The former [[Clone trooper|clone troopers]] of the [[Galactic Republic]] that served as the initial [[Stormtrooper|stormtroopers]] of the [[Galactic Empire]].
 
-# Clone stormtroopers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%98_%E1%83%9B%E1%83%9D%E1%83%98%E1%83%94%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Klon_stormtrooperlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (61)
+## Pages in this category (63)
 
 - [[Baker]]
 - [[Bishop]]
@@ -17,6 +29,8 @@ tags:
 - [[Bry (clone trooper)]]
 - [[Burner (Coruscant Guard)]]
 - [[Cade]]
+- [[Category - Clone stormtrooper officers of the Galactic Empire|Category:Clone stormtrooper officers of the Galactic Empire]]
+- [[Category - Clone X troopers|Category:Clone X troopers]]
 - [[Contrail - Legends|Contrail/Legends]]
 - [[Crag]]
 - [[CT-3278]]

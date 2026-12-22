@@ -1,11 +1,16 @@
 ---
 title: "Category:MicroData Technologies products"
+aliases:
+  - "Category:MicroData Technologies products"
+source: "https://starwars.fandom.com/wiki/Category:MicroData_Technologies_products"
+revision: 15369478
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# MicroData Technologies products
+This category is for products from [[MicroData Technologies - Legends|MicroData Technologies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Moggonites"
+aliases:
+  - "Category:Moggonites"
+source: "https://starwars.fandom.com/wiki/Category:Moggonites"
+revision: 11737766
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Moggonites
+This category is for [[Moggonite - Legends|Moggonites]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

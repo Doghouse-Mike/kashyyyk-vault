@@ -1,11 +1,22 @@
 ---
 title: "Category:Creatures of Belsavis"
+aliases:
+  - "Category:Creatures of Belsavis"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Belsavis"
+revision: 11978557
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Bozhnee sector]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Creatures native to [[Belsavis - Legends|Belsavis]].
 
-# Creatures of Belsavis
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Tiere_von_Belsavis)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

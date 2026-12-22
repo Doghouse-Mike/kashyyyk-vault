@@ -1,11 +1,18 @@
 ---
 title: "Category:Phateem locations"
+aliases:
+  - "Category:Phateem locations"
+source: "https://starwars.fandom.com/wiki/Category:Phateem_locations"
+revision: 15643805
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Nouane sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Phateem locations
+This category is for locations on the planet [[Phateem]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Sporting concepts"
+aliases:
+  - "Category:Sporting concepts"
+source: "https://starwars.fandom.com/wiki/Category:Sporting_concepts"
+revision: 15177448
+archived: 2026-12-22
+categories:
+  - "[[Category - Sports]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sporting concepts
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Darkknell locations"
+aliases:
+  - "Category:Darkknell locations"
+source: "https://starwars.fandom.com/wiki/Category:Darkknell_locations"
+revision: 15114796
+archived: 2026-12-21
+categories:
+  - "[[Category - Darkknell system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Darkknell locations
+This category is for locations on the planet of [[Darkknell - Legends|Darkknell]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

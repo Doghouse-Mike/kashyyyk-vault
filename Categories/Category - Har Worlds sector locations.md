@@ -1,11 +1,17 @@
 ---
 title: "Category:Har Worlds sector locations"
+aliases:
+  - "Category:Har Worlds sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Har_Worlds_sector_locations"
+revision: 14864116
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Har Worlds sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

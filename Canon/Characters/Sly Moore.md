@@ -3,8 +3,8 @@ title: "Sly Moore"
 aliases:
   - "The Umbaran"
 source: "https://starwars.fandom.com/wiki/Sly_Moore"
-revision: 15819708
-archived: 2026-12-03
+revision: 15896794
+archived: 2026-12-21
 categories:
   - "[[Category - Administrators]]"
   - "[[Category - Bureaucrats of the Galactic Empire]]"
@@ -283,6 +283,13 @@ Following the end of the Galactic Civil War, Sly Moore's ultimate fate remained 
 >
 > ―Sly Moore, to Corleque, Fabarian, and Tauntauza
 >
+
+![Moore loyally served Darth Sidious as Chancellor of the Republic and into his reign as Galactic Emperor.|300](https://static.wikia.nocookie.net/starwars/images/2/28/SlyMooreLeader-SoP.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Moore loyally served Darth Sidious as Chancellor of the Republic and into his reign as Galactic Emperor.
+
+Moore loyally served Darth Sidious as Chancellor of the Republic and into his reign as Galactic Emperor.
 
 An [[Umbaran]] female[^Ultimate-Star-Wars-1] with a lifelong interest in the Sith Order,[^Sith-Information-Guide-11] Sly Moore had [[Color|pale]] skin and white [[Eye|eyes]], and her head was bald.[^Episode-II-3] She was always at Palpatine's side—even when he addressed the galaxy from atop his podium in the Senate Chamber—but kept silent in most situations and zealously guarded her master's secrets.[^Ultimate-Star-Wars-1] Moore was completely aware of Palpatine's identity as a Sith and remained loyal to him even as he dismantled the Republic, forming the Galactic Empire. While Moore's loyalty to the Empire seemed questionable without context, as she conspired to kill Darth Vader, she was loyal to Palpatine himself and working to better his rule.[^Darth-Vader-13-6] Later, however, she would take command of the Schism Imperial, a breakaway faction with plans of overthrowing Sidious. As described by her, the Schism was made up of Imperials like herself who were tired of Palpatine's caprice and failures.[^DV-2020-42-42]
 

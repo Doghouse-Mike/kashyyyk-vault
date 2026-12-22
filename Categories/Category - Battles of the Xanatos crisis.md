@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of the Xanatos crisis"
+aliases:
+  - "Category:Battles of the Xanatos crisis"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Xanatos_crisis"
+revision: 15434844
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by conflict]]"
+  - "[[Category - Battles during the Great Peace of the Republic]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Xanatos crisis
+This category is for battles of the [[Xanatos crisis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

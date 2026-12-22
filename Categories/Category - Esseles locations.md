@@ -1,11 +1,22 @@
 ---
 title: "Category:Esseles locations"
+aliases:
+  - "Category:Esseles locations"
+source: "https://starwars.fandom.com/wiki/Category:Esseles_locations"
+revision: 15139355
+archived: 2026-12-21
+categories:
+  - "[[Category - Esseles system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations found on the planet [[Esseles - Legends|Esseles]].
 
-# Esseles locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Esseles)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

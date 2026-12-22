@@ -1,11 +1,33 @@
 ---
 title: "Category:Jedi Purge survivors"
+aliases:
+  - "Category:Jedi Purge survivors"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_Purge_survivors"
+revision: 13605375
+archived: 2026-12-22
+categories:
+  - "[[Category - Great Jedi Purge]]"
+  - "[[Category - Post-Ruusan Jedi]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jedi]] of the [[Jedi Order]] who survived both [[Order 66]] and the [[Great Jedi Purge]].
 
-# Jedi Purge survivors
+> For victims, see [[Category - Jedi Purge victims|Category:Jedi Purge victims]].
+>
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Supervivientes_de_la_Purga_Jedi)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Survivants_de_la_Purge_Jedi)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Jedi_scampati_all%27ordine_66)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%9B%E1%83%94%E1%83%9C%E1%83%93%E1%83%98%E1%83%A1%E1%83%90%E1%83%A1_%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%A0%E1%83%A9%E1%83%94%E1%83%9C%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [magyar](https://starwars.fandom.com/hu/wiki/Kateg%C3%B3ria:Jedi_tisztogat%C3%A1st_t%C3%BAl%C3%A9l%C5%91k)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Overlevenden_van_Order_66)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Sobreviventes_do_Purgo_Jedi)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Jedipuhdistuksesta_selvinneet)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jedi_Tasfiyesi_kurtulanlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

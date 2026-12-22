@@ -1,11 +1,24 @@
 ---
 title: "Category:Flagships"
+aliases:
+  - "Category:Flagships"
+source: "https://starwars.fandom.com/wiki/Category:Flagships"
+revision: 11961666
+archived: 2026-12-21
+categories:
+  - "[[Category - Starships]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is a listing of canonically-named [[Flagship|flagships]] that served as command vessels for various [[Fleet|fleets]] and [[Navy|space navies]].
 
-# Flagships
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Naves_insignia)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%9A%E1%83%90%E1%83%92%E1%83%9B%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sancak_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

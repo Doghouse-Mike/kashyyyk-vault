@@ -6,8 +6,8 @@ aliases:
   - "Ecumenopoleis"
   - "Ecumenopolises"
 source: "https://starwars.fandom.com/wiki/Ecumenopolis/Legends"
-revision: 15833289
-archived: 2026-12-02
+revision: 15892577
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Types of astronomical objects]]"
@@ -65,8 +65,6 @@ There were many ecumenopolises within [[The galaxy - Legends|the galaxy]], most 
 - [[Empress Teta - Legends|Empress Teta]]
 - [[Er'Kit - Legends|Er'Kit]]
 - [[Fondor - Legends|Fondor]]
-
-- [[Gerrenthum - Legends|Gerrenthum]]
 - [[Humbarine - Legends|Humbarine]]
 - [[Jutrand]]
 - [[Karideph]]
@@ -79,8 +77,6 @@ There were many ecumenopolises within [[The galaxy - Legends|the galaxy]], most 
 - [[Sump - Legends|Sump]]
 - [[Taris - Legends|Taris]]
 - [[Thisspias - Legends|Thisspias]]
-
-\
 
 ## Behind the scenes
 
@@ -122,4 +118,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A8%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%8E%E3%83%9D%E3%83%AA%E3%82%B9)
 
 - Related categories:
-- Ecumenopolises
+- [[Category - Ecumenopolises|Ecumenopolises]]

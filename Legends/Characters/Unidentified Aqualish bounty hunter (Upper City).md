@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish bounty hunter (Upper City)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_bounty_hunter_(Upper_City)"
-revision: 15775433
-archived: 2026-12-03
+revision: 15906493
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Bounty hunters]]"

@@ -1,11 +1,17 @@
 ---
 title: "Category:Wolf Clan"
+aliases:
+  - "Category:Wolf Clan"
+source: "https://starwars.fandom.com/wiki/Category:Wolf_Clan"
+revision: 8633005
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi clans]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wolf Clan
+This category is for the members of the [[Wolf Clan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

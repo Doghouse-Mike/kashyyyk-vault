@@ -1,8 +1,8 @@
 ---
 title: "The Rook market"
 source: "https://starwars.fandom.com/wiki/The_Rook_market"
-revision: 15720991
-archived: 2026-12-03
+revision: 15896127
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Markets]]"
@@ -25,7 +25,7 @@ tags:
 > ―A haggler in the market
 >
 
-A **market** was located in the [[Capital|capital]] [[City|city]] of the [[Planet|planet]] [[E'ronoh]], [[The Rook|the Rook]]. Vendors there sold items such as [[Tip-yip|tip-yip]] and [[Asterpuff|asterpuff]].[^Convergence-1]
+A **market** was located in the [[Capital|capital]] [[City|city]] of the [[Planet|planet]] [[E'ronoh]], [[The Rook|the Rook]]. Vendors there sold items such as [[Tip-yip|tip-yip]] and [[Asterpuff|asterpuff]] as well as [[Egg|eggs]], meat and [[Fruit|fruit]]. [[Water]] rations were distributed in the market, sometimes leading to fights over water. The market place was located near the royal launchpad and [[Hangar|hangar]]. [^Convergence-1]
 
 ## Appearances
 

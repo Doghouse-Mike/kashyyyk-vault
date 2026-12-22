@@ -1,11 +1,21 @@
 ---
 title: "Category:Duros Sector locations"
+aliases:
+  - "Category:Duros Sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Duros_Sector_locations"
+revision: 15374847
+archived: 2026-12-21
+categories:
+  - "[[Category - Nar Shaddaa locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Duros Sector]].
 
-# Duros Sector locations
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_du_Secteur_Duros)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

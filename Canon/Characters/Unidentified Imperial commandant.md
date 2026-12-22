@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Imperial commandant"
 source: "https://starwars.fandom.com/wiki/Unidentified_Imperial_commandant"
-revision: 15877307
-archived: 2026-12-03
+revision: 15895020
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial warlords]]"
@@ -27,7 +27,7 @@ tags:
 > ―Din Djarin and Ward
 >
 
-A **commandant** who served as an [[Imperial officer|officer]] in the [[Imperial Officer Corps|officer corps]] of the [[Galactic Empire]][^Mando-Grogu-1] operated as a [[Warlord|warlord]] following the [[Battle of Jakku|collapse]] of the Empire,[^Warlord-2] during which time they kept a large collection of vintage vehicles including a restored stock [[ST-70 M-111 Razor Crest series]] [[Razor Crest 2.0|starship]].[^Mando-Grogu-1] By around [[14 ABY]],[^MandoDate-3] the [[Commandant|commandant]] was captured by the [[New Republic]], who found the perfectly restored Razor Crest [[Starship|starship]].[^Mando-Grogu-1] Around 14 [['ABY-BBY' dating system|ABY]],[^MandoDate-3] [[Colonel]] [[Ward]] of the New Republic's [[Adelphi Rangers]] presented and gave the Razor Crest[^Mando-Grogu-1] [[Gunship|gunship]][^Mandalorian-Panel-4] to [[Mandalorian]] [[Bounty hunter|bounty hunter]] [[Din Djarin]] of [[Clan Mudhorn]] as a [[Bounty|bounty]] for the [[Attack on Barro's Imperial remnant|death]] of Imperial warlord [[Commander]] [[Barro]] and as a down payment for the clan's [[Mission to Shakari|next mission]], during which time Ward mentioned the Imperial commandant in relation to the New Republic's sourcing of the ship.[^Mando-Grogu-1]
+A **commandant** who served as an [[Imperial officer|officer]] in the [[Imperial Officer Corps|officer corps]] of the [[Galactic Empire]][^Mando-Grogu-1] operated as a [[Warlord|warlord]] following the [[Battle of Jakku|collapse]] of the Empire,[^Warlord-2] during which [[Time|time]] they kept a large collection of vintage vehicles, including a restored stock [[ST-70 M-111 Razor Crest series]] [[Razor Crest 2.0|starship]].[^Mando-Grogu-1] By around [[14 ABY]],[^MandoDate-3] the [[Commandant|commandant]] was captured by the [[New Republic]], who found the perfectly restored Razor Crest [[Starship|starship]].[^Mando-Grogu-1] Around 14 [['ABY-BBY' dating system|ABY]],[^MandoDate-3] [[Colonel]] [[Ward]] of the New Republic's [[Adelphi Rangers]] presented and gave the Razor Crest[^Mando-Grogu-1] [[Gunship|gunship]][^Mandalorian-Panel-4] to [[Mandalorian]] [[Bounty hunter|bounty hunter]] [[Din Djarin]] of [[Clan Mudhorn]] as a [[Bounty|bounty]] for the [[Attack on Barro's Imperial remnant|death]] of Imperial warlord [[Commander]] [[Barro]] and as a down payment for the clan's [[Mission to Shakari|next mission]], during which time Ward mentioned the Imperial commandant in relation to the New Republic's sourcing of the ship.[^Mando-Grogu-1]
 
 ## Behind the scenes
 
@@ -46,7 +46,7 @@ The commandant was mentioned in the [[2026]] film *[[Star Wars - The Mandalorian
 [^Mando-Grogu-1]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
 [^Warlord-2]: [How *Star Wars: The Mandalorian and Grogu* Made the *Razor Crest* Soar](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-razor-crest) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260616075416/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-razor-crest))
 [^MandoDate-3]: "[[Growing Up]]" — *[[Star Wars - The Mandalorian and Grogu Official Podcast|Star Wars: The Mandalorian and Grogu Official Podcast]]* established that the events of *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]* take place about ten [[Standard year|years]] into the thirty-year period between [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]] and [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. Since *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Return of the Jedi* to [[4 ABY]], *The Mandalorian and Grogu* must take place around [[14 ABY]].
-[^Mandalorian-Panel-4]: [The Mandalorian Panel – Sunday](https://web.archive.org/web/20200319022056/https://www.youtube.com/watch?v=GrlTosbjylA) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars)  ([original link](https://www.youtube.com/watch?v=GrlTosbjylA) is obsolete)
+[^Mandalorian-Panel-4]: [The Mandalorian Panel – Sunday](https://www.youtube.com/watch?v=GrlTosbjylA) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200319022056/https://www.youtube.com/watch?v=GrlTosbjylA))
 
 In other languages
 

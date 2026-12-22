@@ -1,11 +1,18 @@
 ---
 title: "Category:Dodz locations"
+aliases:
+  - "Category:Dodz locations"
+source: "https://starwars.fandom.com/wiki/Category:Dodz_locations"
+revision: 14927771
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Zoraster sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dodz locations
+This category is for locations on the planet of [[Dodz]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

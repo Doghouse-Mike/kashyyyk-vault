@@ -1,11 +1,16 @@
 ---
 title: "Category:Telex-Delcor products"
+aliases:
+  - "Category:Telex-Delcor products"
+source: "https://starwars.fandom.com/wiki/Category:Telex-Delcor_products"
+revision: 7517192
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Telex-Delcor products
+This page contains products produced by [[Telex-Delcor - Legends|Telex-Delcor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

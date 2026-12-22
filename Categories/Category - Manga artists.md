@@ -1,11 +1,17 @@
 ---
 title: "Category:Manga artists"
+aliases:
+  - "Category:Manga artists"
+source: "https://starwars.fandom.com/wiki/Category:Manga_artists"
+revision: 9663974
+archived: 2026-12-22
+categories:
+  - "[[Category - Comic book artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Manga artists
+Artists of *[[Star Wars]]* manga.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

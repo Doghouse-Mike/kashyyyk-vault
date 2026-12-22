@@ -1,16 +1,47 @@
 ---
 title: "Category:Legends trade paperbacks"
+aliases:
+  - "Category:Legends trade paperbacks"
+source: "https://starwars.fandom.com/wiki/Category:Legends_trade_paperbacks"
+revision: 14213610
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends comic media]]"
+  - "[[Category - Trade paperbacks]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Star Wars Legends|*Star Wars* Legends]] [[Star Wars comic books|trade paperbacks]]
 
-# Legends trade paperbacks
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%94%E1%83%92%E1%83%94%E1%83%9C%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%91%E1%83%98%E1%83%9A%E1%83%A7%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%99%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Legends_ticari_ciltsizler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (70)
+## Pages in this category (89)
 
+- [[Category - Classic Star Wars trade paperbacks|Category:Classic Star Wars trade paperbacks]]
+- [[Category - Classic Star Wars - A Long Time Ago|Category:Classic Star Wars: A Long Time Ago...]]
+- [[Category - Epic Collection|Category:Epic Collection]]
+- [[Category - Marvel Illustrated Books|Category:Marvel Illustrated Books]]
+- [[Category - Star Wars (1998) trade paperbacks|Category:Star Wars (1998) trade paperbacks]]
+- [[Category - Star Wars (2013) trade paperbacks|Category:Star Wars (2013) trade paperbacks]]
+- [[Category - Star Wars Omnibus|Category:Star Wars Omnibus]]
+- [[Category - Star Wars Tales trade paperbacks|Category:Star Wars Tales trade paperbacks]]
+- [[Category - Star Wars - Clone Wars trade paperbacks|Category:Star Wars: Clone Wars trade paperbacks]]
+- [[Category - Star Wars - Dark Times trade paperbacks|Category:Star Wars: Dark Times trade paperbacks]]
+- [[Category - Star Wars - Empire trade paperbacks|Category:Star Wars: Empire trade paperbacks]]
+- [[Category - Star Wars - Knights of the Old Republic trade paperbacks|Category:Star Wars: Knights of the Old Republic trade paperbacks]]
+- [[Category - Star Wars - Legacy trade paperbacks|Category:Star Wars: Legacy trade paperbacks]]
+- [[Category - Star Wars - Legacy Volume 2 trade paperbacks|Category:Star Wars: Legacy Volume 2 trade paperbacks]]
+- [[Category - Star Wars - Rebellion trade paperbacks|Category:Star Wars: Rebellion trade paperbacks]]
+- [[Category - Star Wars - Tales of the Jedi trade paperbacks|Category:Star Wars: Tales of the Jedi trade paperbacks]]
+- [[Category - Star Wars - The Clone Wars trade paperbacks|Category:Star Wars: The Clone Wars trade paperbacks]]
+- [[Category - Star Wars - Vector trade paperbacks|Category:Star Wars: Vector trade paperbacks]]
+- [[Category - Star Wars - X-Wing Rogue Squadron trade paperbacks|Category:Star Wars: X-Wing Rogue Squadron trade paperbacks]]
 - [[Classic Star Wars - The Early Adventures (trade paperback)|Classic Star Wars: The Early Adventures (trade paperback)]]
 - [[Star Wars Legends - Boba Fett – Blood Ties|Star Wars Legends: Boba Fett – Blood Ties]]
 - [[Star Wars Legends - Forever Crimson|Star Wars Legends: Forever Crimson]]

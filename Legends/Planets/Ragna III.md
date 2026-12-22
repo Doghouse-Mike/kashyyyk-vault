@@ -1,8 +1,8 @@
 ---
 title: "Ragna III"
 source: "https://starwars.fandom.com/wiki/Ragna_III"
-revision: 15288058
-archived: 2026-12-02
+revision: 15901940
+archived: 2026-12-21
 categories:
   - "[[Category - Daimar sector locations]]"
   - "[[Category - Legends articles]]"

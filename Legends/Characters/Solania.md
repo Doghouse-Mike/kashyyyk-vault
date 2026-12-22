@@ -1,8 +1,8 @@
 ---
 title: "Solania"
 source: "https://starwars.fandom.com/wiki/Solania"
-revision: 15787573
-archived: 2026-12-03
+revision: 15887256
+archived: 2026-12-21
 categories:
   - "[[Category - Carrick Station residents]]"
   - "[[Category - Humans]]"
@@ -50,7 +50,7 @@ Master Solania first appeared as a [[Rakata - Legends|Rakata]] Gear vendor for J
 ## Notes and references
 
 [^TOR-1]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
-[^Jedipedia-NPCData-2]: [Master Solania](https://swtor.jedipedia.net/en/npc/master-solania-3) on [[Jedipedia]]'s [SWTOR Database](https://swtor.jedipedia.net/en) ([backup link](https://archive.ph/ZHCsG))
+[^Jedipedia-NPCData-2]: [Master Solania](https://swtor.jedipedia.net/en/npc/master-solania-3) on [[Jedipedia]]'s [SWTOR Database](https://swtor.jedipedia.net/en) ([backup link](https://web.archive.org/web/20210622142248/https://swtor.jedipedia.net/en/npc/master-solania-3))
 [^5-0-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Game Update 5.0: Knights of the Eternal Throne Early Access Patch Notes](https://www.swtor.com/patchnotes/11292016/game-update-5.0-knights-eternal-throne-early-access) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20191205221817/https://www.swtor.com/patchnotes/11292016/game-update-5.0-knights-eternal-throne-early-access))
 
 In other languages

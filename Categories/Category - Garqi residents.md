@@ -1,11 +1,17 @@
 ---
 title: "Category:Garqi residents"
+aliases:
+  - "Category:Garqi residents"
+source: "https://starwars.fandom.com/wiki/Category:Garqi_residents"
+revision: 11068740
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Garqi residents
+This category is for the residents of the planet [[Garqi - Legends|Garqi]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

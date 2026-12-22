@@ -1,11 +1,18 @@
 ---
 title: "Category:Jewelry artifacts"
+aliases:
+  - "Category:Jewelry artifacts"
+source: "https://starwars.fandom.com/wiki/Category:Jewelry_artifacts"
+revision: 13185974
+archived: 2026-12-22
+categories:
+  - "[[Category - Archaeological artifacts by type]]"
+  - "[[Category - Jewelry]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jewelry artifacts
+This category is for **jewelry artifacts**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

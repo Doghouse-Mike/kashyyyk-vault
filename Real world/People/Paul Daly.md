@@ -1,8 +1,8 @@
 ---
 title: "Paul Daly"
 source: "https://starwars.fandom.com/wiki/Paul_Daly"
-revision: 15876504
-archived: 2026-12-02
+revision: 15898721
+archived: 2026-12-21
 categories:
   - "[[Category - Roleplaying game artists]]"
 kind: "People"
@@ -36,3 +36,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Paul_Daly)
+- [français](https://starwars.fandom.com/fr/wiki/Paul_Daly)

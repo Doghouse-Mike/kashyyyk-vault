@@ -1,8 +1,8 @@
 ---
 title: "Wait for It"
 source: "https://starwars.fandom.com/wiki/Wait_for_It"
-revision: 15739491
-archived: 2026-12-03
+revision: 15901071
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -68,7 +68,7 @@ Events
 
 Locations
 
-| - [[Corellia]] (Mentioned only) - [[Outer Rim Territories]]   - [[Anoat sector]]     - [[Hoth system]]       - [[Hoth asteroid field\|Hoth asteroid belt]]   - [[Batuu]] (Indirect mention only)   - [[Tatooine]] (Mentioned only)     - [[Chalmun's Spaceport Cantina]] (Mentioned only)     - [[Dune Sea]] (Indirect mention only)     - [[Unidentified Tusken Raider village]] (Indirect mention only) - [[Republic Judiciary Central Detention Center]] (Indirect mention only) |
+| - [[Corellia]] (Mentioned only) - [[Outer Rim Territories]]   - [[Anoat sector]]     - [[Hoth system]]       - [[Hoth asteroid field\|Hoth asteroid belt]]   - [[Batuu]] (Indirect mention only)   - [[Tatooine]] (Mentioned only)     - [[Chalmun's Spaceport Cantina]] (Mentioned only)     - [[Dune Sea]] (Indirect mention only)     - [[Unidentified Tusken Raider village (Darth Vader)\|Unidentified Tusken Raider village]] (Indirect mention only) - [[Republic Judiciary Central Detention Center]] (Indirect mention only) |
 | --- |
 
 Organizations and titles
@@ -83,7 +83,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Death Star]] (Mentioned only)   - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]] (Mentioned only) - [[Starship]]   - [[Capital ship]]     - [[Dreadnought]]       - [[Star Dreadnought]]         - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]           - *[[Executor]]*     - [[Star Destroyer]]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]         - [[Imperial II-class Star Destroyer\|*Imperial II*-class Star Destroyer]]           - *[[Avenger]]*   - [[Freighter]]     - [[Light freighter]]       - *[[Millennium Falcon]]* (Mentioned only)       - [[YV-series]]         - [[YV-666 light freighter]]           - *[[Hound's Tooth]]*   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]     - *[[Slave I]]*   - [[Patrol ship\|Patrol boat]]     - [[JumpMaster 5000]]       - *[[Punishing One]]*   - [[Starfighter]]     - [[G-1A starfighter]]       - *[[Mist Hunter]]*     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]] |
+| - [[Death Star]] (Mentioned only)   - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]] (Mentioned only) - [[Starship]]   - [[Capital ship]]     - [[Dreadnought]]       - [[Star Dreadnought]]         - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]           - *[[Executor]]*     - [[Star Destroyer]]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]         - [[Imperial II-class Star Destroyer\|*Imperial II*-class Star Destroyer]]           - *[[Avenger]]*   - [[Freighter]]     - [[Light freighter]]       - *[[Millennium Falcon]]* (Mentioned only)       - [[YV-series]]         - [[YV-666 light freighter]]           - *[[Hound's Tooth]]*   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]     - *[[Slave I]]*   - [[Patrol ship\|Patrol boat]]     - [[JumpMaster 5000]]       - *[[Punishing One]]*   - [[Starfighter]]     - [[G-1A heavy starfighter]]       - *[[Mist Hunter]]*     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]] |
 | --- |
 
 Weapons and technology

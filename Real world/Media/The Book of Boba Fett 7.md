@@ -1,12 +1,11 @@
 ---
 title: "The Book of Boba Fett 7"
 source: "https://starwars.fandom.com/wiki/The_Book_of_Boba_Fett_7"
-revision: 15874423
-archived: 2026-12-03
+revision: 15891829
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
-  - "[[Category - Future comics]]"
   - "[[Category - Star Wars - The Book of Boba Fett issues]]"
 kind: "Media"
 tags:
@@ -34,11 +33,18 @@ tags:
 > | Issue number | 7[^Marvel-1] |
 > | Preceded by | [[The Book of Boba Fett 6\|*The Book of Boba Fett* 6]] |
 
-***The Book of Boba Fett* 7** is the upcoming seventh and final issue of the [[2026]] [[Canon|canon]] [[Star Wars comic books|comic]] series [[Star Wars - The Book of Boba Fett (comic series)|*Star Wars: The Book of Boba Fett*]]. It is an adaptation of the [[Chapter 7 - In the Name of Honor|seventh episode]] of the television series *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]*. The issue will be written by [[Rodney Barnes]], illustrated by [[Will Sliney]] and [[Rachelle Rosenberg]], and published by [[Marvel Comics]] on [[December 9]], 2026.
+***The Book of Boba Fett* 7** is the seventh and final issue of the [[2026]] [[Canon|canon]] [[Star Wars comic books|comic]] series [[Star Wars - The Book of Boba Fett (comic series)|*Star Wars: The Book of Boba Fett*]]. It is an adaptation of the [[Chapter 7 - In the Name of Honor|seventh episode]] of the television series *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]*. The issue was written by [[Rodney Barnes]], illustrated by [[Will Sliney]] and [[Rachelle Rosenberg]], and published by [[Marvel Comics]] on [[December 9]], 2026.
 
 ## Publisher's summary
 
 *THE FINAL SHOWDOWN! BOBA FETT and DIN DJARIN make their stand against the PYKE SYNDICATE! Can the unlikely alliance of MOS ESPA's defenders survive an all-out war? Guest-starring GROGU, THE MANDALORIAN and a rampaging RANCOR!*
+
+## Opening crawl
+
+| CHAPTER 7: IN THE NAME OF HONOR |
+| --- |
+| ``` BOBA FETT, clone and son to JANGO FETT, became one of the most feared bounty hunters throughout the galaxy, capturing HAN SOLO for the Empire and delivering him to vile gangster JABBA THE HUTT. After a daring rescue of SOLO, FETT was knocked into the SARLACC PIT—but eventually fought his way out….  While Boba Fett was slaying the Sarlacc and toppling crime rings, the Mandalorian visited Ossus to deliver a gift to Grogu, the foundling child he once protected who is now under the tutelage of Jedi Master Luke Skywalker.  Later, Mando arrived on Tatooine, where he joined forces with Boba Fett and Fennec Shand to provide ground support for their fight against the Pyke Syndicate. After he had convinced Freetown's marshal, Cobb Vanth, to consider his case, Vanth was shot by a mercenary hired by the Pykes — the infamous Cad Bane! Meanwhile, back on Ossus, Grogu must choose between continuing his Jedi training or reuniting with his former Mandalorian protector…. ``` |
+|  |
 
 ## Media
 

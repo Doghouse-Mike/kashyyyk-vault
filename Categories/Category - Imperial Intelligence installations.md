@@ -1,11 +1,18 @@
 ---
 title: "Category:Imperial Intelligence installations"
+aliases:
+  - "Category:Imperial Intelligence installations"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Intelligence_installations"
+revision: 8761070
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Intelligence of the Galactic Empire]]"
+  - "[[Category - Imperial military bases]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Intelligence installations
+For all installations related to [[Imperial Intelligence]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Personal cruiser classes"
+aliases:
+  - "Category:Personal cruiser classes"
+source: "https://starwars.fandom.com/wiki/Category:Personal_cruiser_classes"
+revision: 14095258
+archived: 2026-12-22
+categories:
+  - "[[Category - Transport classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Personal cruiser classes
+This category is for ship classes described as "cruisers" but that are not [[Capital ship|capital ship]] [[Cruiser|cruisers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

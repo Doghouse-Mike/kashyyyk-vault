@@ -3,8 +3,8 @@ title: "List of planets A/Legends"
 aliases:
   - "List of planets A/Legends"
 source: "https://starwars.fandom.com/wiki/List_of_planets_A/Legends"
-revision: 15869185
-archived: 2026-12-02
+revision: 15905810
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lists of planets]]"
@@ -236,7 +236,7 @@ tags:
 | **[[Arkanis - Legends\|Arkanis]]** | [[Outer Rim Territories - Legends\|Outer Rim Territories]] | [[Arkanis sector - Legends\|Arkanis sector]] | Unknown | [[Human - Legends\|Humans]] | Unknown | Unknown | R-17 |
 | [[Arkinnea\|**Arkinnea**]] | [[Expansion Region - Legends\|Expansion Region]] | [[Axion sector - Legends\|Axion sector]] | [[Arkinnea system - Legends\|Arkinnea system]] | [[Yunu]] (indigenous), [[Human - Legends\|Humans]] | Unknown | Unknown | P-10 |
 | **[[Arkonne III]]** | [[Outer Rim Territories - Legends\|Outer Rim Territories]] | Unknown | Unknown | [[Human - Legends\|Humans]] | Unknown | Unknown | M-19 |
-| **[[Arkuda]]** | [[Outer Rim Territories - Legends\|Outer Rim Territories]] | [[Gordian Reach - Legends\|Gordian Reach]] | [[Arkuda system - Legends\|Arkuda system]] | [[Arkudan\|Arkudans]] | Unknown | Unknown | Q-6 |
+| **[[Arkuda]]** | [[Outer Rim Territories - Legends\|Outer Rim Territories]] | [[Gordian Reach - Legends\|Gordian Reach]] | [[Arkuda system - Legends\|Arkuda system]] | [[Arkudan - Legends\|Arkudans]] | Unknown | Unknown | Q-6 |
 | **[[Armath]]** | [[Expansion Region - Legends\|Expansion Region]] | Unknown | Unknown | [[Human - Legends\|Humans]]? | Unknown | Unknown | N-15 |
 | **[[Arodoni]]** | [[Outer Rim Territories - Legends\|Outer Rim Territories]] | [[Quelii sector - Legends\|Quelii sector]] | [[Dathomir system - Legends\|Dathomir system]] | Unknown | Unknown | Gas giant | O-6 |
 | **[[Arorua]]** | [[Outer Rim Territories - Legends\|Outer Rim Territories]] | Unknown | Unknown | [[Moggonite - Legends\|Moggonites]] (indigenous) | Unknown | Moist (jungle) | R-5 |
@@ -263,7 +263,7 @@ tags:
 | **[[Asmeru - Legends\|Asmeru]]** | [[Mid Rim - Legends\|Mid Rim]] | [[Senex sector - Legends\|Senex sector]] | Unknown | Native species (indigenous; extinct), [[Ossan\|Ossans]], etc. | Unknown | Desert, rock | L-17 |
 | **[[Asrat]]** | [[Inner Rim - Legends\|Inner Rim]] | Unknown | Unknown | [[Human - Legends\|Humans]]? | Unknown | Unknown | N-8 |
 | **[[Ast Kikorie - Legends\|Ast Kikorie]]** | [[Outer Rim Territories - Legends\|Outer Rim Territories]] | [[Moddell sector - Legends\|Moddell sector]] | Unknown | [[Human - Legends\|Humans]] | [[Kikorie City]] | Plains | H-16 |
-| **[[Atapap I]]** | [[Inner Rim - Legends\|Inner Rim]] | [[Duro sector - Legends\|Duro sector]] | [[Atapap system - Legends\|Atapap system]] | [[Duros - Legends\|Duros]] | Unknown | Unknown | N-12 |
+| **[[Atapap One]]** | [[Inner Rim - Legends\|Inner Rim]] | [[Duro sector - Legends\|Duro sector]] | [[Atapap system - Legends\|Atapap system]] | [[Duros - Legends\|Duros]] | Unknown | Unknown | N-12 |
 | **[[Ather]]** | [[Outer Rim Territories - Legends\|Outer Rim Territories]] | Unknown | Unknown | [[Human - Legends\|Humans]]? | Unknown | Unknown | L-20 |
 | **[[Athiss - Legends\|Athiss]]** | [[Outer Rim Territories - Legends\|Outer Rim Territories]] | [[Sith Worlds - Legends\|Sith Worlds]] | [[Loro Babis system]] | [[Sith (species) - Legends\|Sith]]? (extinct) | Unknown | Unknown | R-4 |
 | **[[Atoa - Legends\|Atoa]]** | [[Expansion Region - Legends\|Expansion Region]] | [[Ghost Nebula - Legends\|Ghost Nebula]] | [[Atoan system]] | [[Atoan]] | Unknown | Unknown | P-10 |

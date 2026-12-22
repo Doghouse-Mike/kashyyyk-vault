@@ -1,11 +1,18 @@
 ---
 title: "Category:Schenor"
+aliases:
+  - "Category:Schenor"
+source: "https://starwars.fandom.com/wiki/Category:Schenor"
+revision: 4621498
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Schenor culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Schenor
+This category is for [[Schenor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

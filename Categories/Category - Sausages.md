@@ -1,11 +1,15 @@
 ---
 title: "Category:Sausages"
+aliases:
+  - "Category:Sausages"
+source: "https://starwars.fandom.com/wiki/Category:Sausages"
+revision: 11256495
+archived: 2026-12-22
+categories:
+  - "[[Category - Meat]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sausages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

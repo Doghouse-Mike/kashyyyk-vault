@@ -1,18 +1,29 @@
 ---
 title: "Category:Locking mechanisms"
+aliases:
+  - "Category:Locking mechanisms"
+source: "https://starwars.fandom.com/wiki/Category:Locking_mechanisms"
+revision: 13451419
+archived: 2026-12-22
+categories:
+  - "[[Category - Security technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for keys, security locks, and other locking mechanisms.
 
-# Locking mechanisms
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A9%E1%83%90%E1%83%99%E1%83%94%E1%83%A2%E1%83%95%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%94%E1%83%A5%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (35)
+## Pages in this category (36)
 
 - [[BiVVol RVR-325]]
 - [[Cardset System]]
+- [[Category - Keys|Category:Keys]]
 - [[Cipher Security Seal]]
 - [[CS20 Board Plate]]
 - [[Cyberlock]]

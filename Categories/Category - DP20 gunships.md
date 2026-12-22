@@ -1,11 +1,18 @@
 ---
 title: "Category:DP20 gunships"
+aliases:
+  - "Category:DP20 gunships"
+source: "https://starwars.fandom.com/wiki/Category:DP20_gunships"
+revision: 14098499
+archived: 2026-12-21
+categories:
+  - "[[Category - Corellian Engineering Corporation products]]"
+  - "[[Category - Frigates]]"
+kind: "Starships"
+ship_class: "Shuttles & small craft"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# DP20 gunships
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

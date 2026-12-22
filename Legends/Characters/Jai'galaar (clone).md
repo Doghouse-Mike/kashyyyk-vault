@@ -3,8 +3,8 @@ title: "Jai'galaar (clone)"
 aliases:
   - "CT-55/11-9009/Legends"
 source: "https://starwars.fandom.com/wiki/Jai'galaar_(clone)"
-revision: 15837185
-archived: 2026-12-02
+revision: 15902793
+archived: 2026-12-21
 categories:
   - "[[Category - Clone trooper captains]]"
   - "[[Category - Clone trooper pilots]]"
@@ -12,7 +12,7 @@ categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
-counterpart: "[[Jag]]"
+counterpart: "[[Jai'galar]]"
 homeworld:
   - "[[Kamino - Legends]]"
 skin_color:
@@ -22,7 +22,7 @@ kind: "Characters"
 tags:
   - fandom/starwars
 ---
-**Other version:** [[Jag|Canon]]
+**Other version:** [[Jai'galar|Canon]]
 
 > [!infobox|character] Jai'galaar CT-55/11-9009
 > ![Jag|250](https://static.wikia.nocookie.net/starwars/images/7/7c/Jag.jpg/revision/latest/scale-to-width-down/800)

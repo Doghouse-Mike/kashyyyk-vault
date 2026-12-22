@@ -5,8 +5,8 @@ aliases:
   - "GG10"
   - "Galaxy Guide 10"
 source: "https://starwars.fandom.com/wiki/Galaxy_Guide_10:_Bounty_Hunters"
-revision: 15738617
-archived: 2026-12-02
+revision: 15890184
+archived: 2026-12-21
 categories:
   - "[[Category - 1994 releases]]"
   - "[[Category - Galaxy Guides]]"
@@ -120,7 +120,7 @@ Organisms
 
 Droid models
 
-| - [[Droid - Legends\|Droid]]   - [[Armorer droid]]     - [[AD-series weapons maintenance droid]]     - [[House Paramexor Squire Armorer Droid]]   - [[Assassin droid - Legends\|Assassin droid]]     - [[IG-88 assassin droid - Legends\|IG-88 assassin droid]]   - [[Bartender droid - Legends\|Bartender droid]] (as robotender)   - [[Bodyguard droid - Legends\|Bodyguard droid]]   - [[Guard droid - Legends\|Guard droid]]   - [[Maintenance droid - Legends\|Maintenance droid]]   - [[Medical droid - Legends\|Medical droid]]     - [[2-1B surgical droid - Legends\|2-1B surgical droid]] (Picture only)     - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]] (as FX medical droid)   - [[Protocol droid - Legends\|Protocol droid]]     - [[LOM-series protocol droid - Legends\|LOM-series protocol droid]] (as 4-LOM Protocol Droid)   - [[Spy droid - Legends\|Spy droid]]     - [[Espionage droid]]       - [[RM-2020 espionage droid]] |
+| - [[Droid - Legends\|Droid]]   - [[Armorer droid]]     - [[AD-series weapons maintenance droid]]     - [[House Paramexor Squire Armorer Droid]]   - [[Assassin droid - Legends\|Assassin droid]]     - [[IG-88 assassin droid - Legends\|IG-88 assassin droid]]   - [[Bartender droid - Legends\|Bartender droid]] (as robotender)   - [[Bodyguard droid - Legends\|Bodyguard droid]]   - [[Guard droid - Legends\|Guard droid]]   - [[Maintenance droid - Legends\|Maintenance droid]]   - [[Medical droid - Legends\|Medical droid]]     - [[2-1B surgical droid - Legends\|2-1B surgical droid]] (Picture only)     - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]] (as FX medical droid)   - [[Protocol droid - Legends\|Protocol droid]]     - [[LOM-series protocol droid - Legends\|LOM-series protocol droid]] (as 4-LOM Protocol Droid)   - [[Spy droid - Legends\|Spy droid]]     - [[Espionage droid - Legends\|Espionage droid]]       - [[RM-2020 espionage droid]] |
 | --- |
 
 Events

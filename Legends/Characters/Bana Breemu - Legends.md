@@ -4,8 +4,8 @@ aliases:
   - "Bana Breemu/Legends"
   - "Breemu"
 source: "https://starwars.fandom.com/wiki/Bana_Breemu/Legends"
-revision: 15879048
-archived: 2026-12-02
+revision: 15900904
+archived: 2026-12-21
 categories:
   - "[[Category - Delegation of 2000]]"
   - "[[Category - Females]]"
@@ -131,9 +131,9 @@ While meeting with Chancellor Palpatine in his office, Breemu was draped head-to
 
 Bai Ling portrayed Bana Breemu in a deleted scene in *Revenge of the Sith*.
 
-Bana Breemu was first alluded to by "The King of Casting," an entry in [[Pablo Hidalgo]]'s [[Episode III Set Diary]] published on the [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] feature of [[StarWars.com]] on [[June 26]], [[2003]]. There, it was revealed that a Senator character would be portrayed by [[Bai Ling]] in the upcoming final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]].[^King-of-Casting-22] However, Breemu first appeared in *[[Labyrinth of Evil]]*, a novel by [[James Luceno]][^LoE-2] released on [[January 25]], [[2005]],[^LoE-release-date-23] a tie-in to the film itself.[^LoE-2] Her appearance in the movie was revealed by "[[Material World]]," an interview with costume designer [[Trisha Biggar]] published in the [[Star Wars Insider 81|eighty-first]] edition of *[[Star Wars Insider]]*[^Material-World-24] released on [[March 28]], 2005.[^Insider-81-25]
+Bana Breemu was first alluded to by "The King of Casting," an entry in [[Pablo Hidalgo]]'s [[Episode III Set Diary]] published on the [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] feature of [[StarWars.com]] on [[June 26]], [[2003]]. There, it was revealed that a Senator character would be portrayed by [[Bai Ling]] in the upcoming final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]].[^King-of-Casting-22] Her appearance and name in the movie was revealed by "[[Prequel Update]]," published in the [[Star Wars Insider 71|seventy-first]] edition of *[[Star Wars Insider]]*[^SWI-71-23] released in early [[October]] 2003.[^Insider-71-24] However, Breemu first appeared in *[[Labyrinth of Evil]]*, a novel by [[James Luceno]][^LoE-2] released on [[January 25]], [[2005]][^LoE-release-date-25] as a tie-in to the film.[^LoE-2]
 
-Bana Breemu ultimately did not appear in *Revenge of the Sith* upon its release[^ROTS-3] on [[May 19]], 2005,[^Year-by-Year-26] as her sole scene[^DB-1] was cut from the movie.[^ROTS-3] The scene, filmed on Stage 1 at [[Fox Studios, Sydney]] on [[July 2]], 2003,[^Making-of-27] featured Breemu meeting with members of the Delegation of 2000 in Padmé Amidala's apartment.[^Seeds-of-Rebellion-28] The reference book *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*, written by Biggar[^DaG-29] and released on [[October 11]], 2005,[^DressingDate-30] misspelled Bana Breemu as "Bana Bremu" in its costume index.[^DaG-29]
+Bana Breemu ultimately did not appear in *Revenge of the Sith* upon its release[^ROTS-3] on [[May 19]], 2005,[^Year-by-Year-26] as her sole scene[^DB-1] was cut from the movie.[^ROTS-3] The scene, filmed on Stage 1 at [[Fox Studios, Sydney]] on [[July 2]], 2003,[^Making-of-27] featured Breemu meeting with members of the Delegation of 2000 in Padmé Amidala's apartment.[^Seeds-of-Rebellion-28] The reference book *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*, written by [[Trisha Biggar]][^DaG-29] and released on [[October 11]], 2005,[^DressingDate-30] misspelled Bana Breemu as "Bana Bremu" in its costume index.[^DaG-29]
 
 ### Ling's portrayal
 
@@ -144,7 +144,7 @@ Bana Breemu ultimately did not appear in *Revenge of the Sith* upon its release[
 
 Bai Ling received the role of Bana Breemu after befriending [[Katie Lucas]], daughter of director [[George Lucas]], at the 2003 [MTV Music Awards](https://en.wikipedia.org/wiki/MTV_Video_Music_Awards). Katie introduced the actress to her father, who recognized her from the film [*Red Corner*](https://en.wikipedia.org/wiki/Red_Corner), and Ling informed him that it would be a dream come true to appear in *Star Wars*. Two weeks later, she was offered a role in *Revenge of the Sith*. Ling later described her experience on set as being akin to an amusement park, owing to Lucas' laid-back directorial style. Lucas gave her artistic freedom on her portrayal of Breemu.[^Ling-interview-31]
 
-Ultimately, Ling's appearance as Breemu was cut from the final film. She claimed that that may have been the result of her posing for a *Star Wars*-themed spread in an issue of [*Playboy*](https://en.wikipedia.org/wiki/Playboy) magazine that was published at around the time of the film's release,[^Ling-interview-31] although Lucas claimed that the cuts were made due to time constraints nearly a year prior to her posing for the magazine.[^Episode-III-DVD-Commentary-32] Ling insisted that she was not disappointed to be cut, enjoying the process rather than the final result.[^Ling-interview-31]
+Ling never appeared as Breemu in the final film, as her sole scene was cut. She claimed that that may have been the result of her posing for a *Star Wars*-themed spread in an issue of [*Playboy*](https://en.wikipedia.org/wiki/Playboy) magazine that was published at around the time of the film's release,[^Ling-interview-31] although Lucas claimed that the cuts were made due to time constraints nearly a year prior to her posing for the magazine.[^Episode-III-DVD-Commentary-32] Ling insisted that she was not disappointed to be cut, enjoying the process rather than the final result.[^Ling-interview-31]
 
 ## Appearances
 
@@ -157,7 +157,18 @@ Ultimately, Ling's appearance as Breemu was cut from the final film. She claimed
 - [[Episode III Set Diary]] - [The King of Casting](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030626.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (First mentioned) (Indirect mention only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[Material World]]" — [[Star Wars Insider 81|*Star Wars Insider* 81]] (First pictured)
+   "[[Prequel Update]]" — [[Star Wars Insider 71|*Star Wars Insider* 71]] (First pictured) (First identified as Bana Breemu)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Star Sightings]]" — [[Star Wars Insider 73|*Star Wars Insider* 73]] (Indirect mention only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Star Sightings]]" — [[Star Wars Insider 74|*Star Wars Insider* 74]]
+- [[Making Episode III Webdocs]] - [C-3PO: His Moment to Shine](http://www.starwars.com/hyperspace/member/me3/9.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (Video clip only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Material World]]" — [[Star Wars Insider 81|*Star Wars Insider* 81]]
+- [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]]
 - *[[The Making of Star Wars Revenge of the Sith]]*
 - *[[Star Wars - Revenge of the Sith - Official Episode III Souvenir Movie Guide|Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide]]* (Picture only)
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (as Bana Bremu)
@@ -207,9 +218,9 @@ Ultimately, Ling's appearance as Breemu was cut from the final film. She claimed
 [^S-V-5-20]: [[Star Wars - The Official Starships & Vehicles Collection 5|*Star Wars: The Official Starships & Vehicles Collection* 5]] [[Star Wars A–Z|Star Wars A–Z: BD-3000–Breemu, Bana]]
 [^SWI-84-21]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Republic HoloNet News Special Inaugural Edition 16 - 5 - 241|Republic HoloNet News Special Inaugural Edition 16:5:241]]" — [[Star Wars Insider 84|*Star Wars Insider* 84]]
 [^King-of-Casting-22]: [[Episode III Set Diary]] - [The King of Casting](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030626.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
-[^LoE-release-date-23]: [James Luceno](https://web.archive.org/web/20080804075719/https://www.randomhouse.com/author/results.pperl?authorid=18222) on [Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://web.archive.org/web/20060812111353/http://www.randomhouse.com)  ([original site](https://www.randomhouse.com/author/results.pperl?authorid=18222) is defunct)
-[^Material-World-24]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Material World]]" — [[Star Wars Insider 81|*Star Wars Insider* 81]]
-[^Insider-81-25]: [General Kenobi in *Star Wars Insider* #81](https://web.archive.org/web/20080609054659/https://www.starwars.com/community/fanclub/mag/news20050301.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20050301.html) is defunct)
+[^SWI-71-23]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Prequel Update]]" — [[Star Wars Insider 71|*Star Wars Insider* 71]]
+[^Insider-71-24]: [Collectors Extravaganza in *Insider* #71](https://web.archive.org/web/20050402023113/https://www.starwars.com/community/news/2003/09/news20030924.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2003/09/news20030924.html) is defunct)
+[^LoE-release-date-25]: [James Luceno](https://web.archive.org/web/20080804075719/https://www.randomhouse.com/author/results.pperl?authorid=18222) on [Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://web.archive.org/web/20060812111353/http://www.randomhouse.com)  ([original site](https://www.randomhouse.com/author/results.pperl?authorid=18222) is defunct)
 [^Year-by-Year-26]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
 [^Making-of-27]: *[[The Making of Star Wars Revenge of the Sith]]*
 [^Seeds-of-Rebellion-28]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] Deleted Scene: Seeds of Rebellion

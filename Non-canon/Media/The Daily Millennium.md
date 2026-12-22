@@ -1,11 +1,11 @@
 ---
 title: "The Daily Millennium"
 source: "https://starwars.fandom.com/wiki/The_Daily_Millennium"
-revision: 15687087
-archived: 2026-12-03
+revision: 15906317
+archived: 2026-12-21
 categories:
   - "[[Category - News media]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Stubs]]"
 continuity: "Non-canon"
 kind: "Media"

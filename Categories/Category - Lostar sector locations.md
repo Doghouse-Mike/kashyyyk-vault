@@ -1,11 +1,18 @@
 ---
 title: "Category:Lostar sector locations"
+aliases:
+  - "Category:Lostar sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Lostar_sector_locations"
+revision: 15143474
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lostar sector locations
+Locations in the [[Lostar sector - Legends|Lostar sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

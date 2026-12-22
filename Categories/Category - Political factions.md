@@ -1,15 +1,25 @@
 ---
 title: "Category:Political factions"
+aliases:
+  - "Category:Political factions"
+source: "https://starwars.fandom.com/wiki/Category:Political_factions"
+revision: 12183970
+archived: 2026-12-22
+categories:
+  - "[[Category - Political institutions]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+A category for political parties, factions, advocacy groups, and the like.
 
-# Political factions
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%9D%E1%83%9A%E1%83%98%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A4%E1%83%A0%E1%83%90%E1%83%A5%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Siyasi_hizipler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (157)
+## Pages in this category (164)
 
 - [[Absolutists]]
 - [[Aggregate Civil Liberties Organization]]
@@ -25,6 +35,13 @@ tags:
 - [[Association of Free Trade Worlds]]
 - [[Beray faction]]
 - [[Cardean Party]]
+- [[Category - Droid rights organizations|Category:Droid rights organizations]]
+- [[Category - Mandalorian houses|Category:Mandalorian houses]]
+- [[Category - Pius Dea|Category:Pius Dea]]
+- [[Category - Resistance groups|Category:Resistance groups]]
+- [[Category - Senatorial delegations|Category:Senatorial delegations]]
+- [[Category - Sith political factions|Category:Sith political factions]]
+- [[Category - Terrorist groups|Category:Terrorist groups]]
 - [[Centerpoint Party]]
 - [[Centrists]]
 - [[Citizen Watch]]

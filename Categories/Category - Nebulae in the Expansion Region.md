@@ -1,11 +1,18 @@
 ---
 title: "Category:Nebulae in the Expansion Region"
+aliases:
+  - "Category:Nebulae in the Expansion Region"
+source: "https://starwars.fandom.com/wiki/Category:Nebulae_in_the_Expansion_Region"
+revision: 15106711
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Expansion Region]]"
+  - "[[Category - Nebulae by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nebulae in the Expansion Region
+This category is for [[Nebula|nebulae]] located in the [[Expansion Region]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

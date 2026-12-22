@@ -1,11 +1,17 @@
 ---
 title: "Category:Dalicron-4 residents"
+aliases:
+  - "Category:Dalicron-4 residents"
+source: "https://starwars.fandom.com/wiki/Category:Dalicron-4_residents"
+revision: 2741777
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dalicron-4 residents
+This category is for individuals who were native to or residents on [[Dalicron-4]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Aldino sector locations"
+aliases:
+  - "Category:Aldino sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Aldino_sector_locations"
+revision: 14895032
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Aldino sector locations
+Locations in the [[Aldino sector - Legends|Aldino sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -6,8 +6,8 @@ aliases:
   - "Dirty Twenty"
   - "Lost 20"
 source: "https://starwars.fandom.com/wiki/Lost_Twenty/Legends"
-revision: 15776914
-archived: 2026-12-02
+revision: 15905974
+archived: 2026-12-21
 categories:
   - "[[Category - Jedi culture]]"
   - "[[Category - Legends articles]]"
@@ -40,7 +40,7 @@ The **Lost Twenty**, originally known as **The Lost**, were the [[Jedi Master - 
 > "*You're one of the Lost Twenty. Like Dooku.*"\
 > "*I am the twenty-first, Master Shryne. Surely you've heard of Anakin Skywalker. The Chosen One.*"
 >
-> ―[[Roan Shryne]] and [[Anakin Skywalker - Legends|Darth Vader]]
+> ―[[Roan Shryne - Legends|Roan Shryne]] and [[Anakin Skywalker - Legends|Darth Vader]]
 >
 
 ![Darth Ruin, formerly known as Phanius, an early member of the Lost Twenty.|180](https://static.wikia.nocookie.net/starwars/images/6/6c/DarthRuin-EGF.jpg/revision/latest/scale-to-width-down/800)
@@ -58,7 +58,7 @@ Along with the most venerable Masters,[^DB-9] the Lost were remembered in the fo
 
 Sidious later jotted down notes about the Twenty in the *[[Book of Sith]]* under [[Sorzus Syn]]'s diary section on the [[First Great Schism]], where he mentioned that the Lost Twenty were examples of Jedi who left the Order yet did not become combatants, while expressing his disgust at their philosophies being retained.[^Book-of-Sith-10]
 
-Despite never achieving the rank of Jedi Master, Darth Vader considered himself to be the twenty-first member of the Lost and declared himself as such to a dying Jedi Master [[Roan Shryne]] after their duel on [[Kashyyyk - Legends|Kashyyyk]].[^Dark-Lord-The-Rise-of-Darth-Vader-3]
+Despite never achieving the rank of Jedi Master, Darth Vader considered himself to be the twenty-first member of the Lost and declared himself as such to a dying Jedi Master [[Roan Shryne - Legends|Roan Shryne]] after their duel on [[Kashyyyk - Legends|Kashyyyk]].[^Dark-Lord-The-Rise-of-Darth-Vader-3]
 
 ## Behind the scenes
 
@@ -123,4 +123,4 @@ In other languages
 - [српски / srpski](https://starwars.fandom.com/sr/wiki/Lost_Twenty)
 
 - Related categories:
-- Lost Twenty
+- [[Category - Lost Twenty|Lost Twenty]]

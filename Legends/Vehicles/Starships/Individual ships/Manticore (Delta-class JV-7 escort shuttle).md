@@ -1,8 +1,8 @@
 ---
 title: "Manticore (Delta-class JV-7 escort shuttle)"
 source: "https://starwars.fandom.com/wiki/Manticore_(Delta-class_JV-7_escort_shuttle)"
-revision: 15447778
-archived: 2026-12-02
+revision: 15890143
+archived: 2026-12-21
 categories:
   - "[[Category - Delta-class JV-7 escort shuttles]]"
   - "[[Category - Legends articles]]"
@@ -46,5 +46,5 @@ tags:
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/Manticore)
+- [Deutsch](https://www.jedipedia.net/wiki/Manticore_(Raumf%C3%A4hre%29)
 - [magyar](https://starwars.fandom.com/hu/wiki/Manticore)

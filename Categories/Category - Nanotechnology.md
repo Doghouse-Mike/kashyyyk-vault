@@ -1,11 +1,16 @@
 ---
 title: "Category:Nanotechnology"
+aliases:
+  - "Category:Nanotechnology"
+source: "https://starwars.fandom.com/wiki/Category:Nanotechnology"
+revision: 15633166
+archived: 2026-12-22
+categories:
+  - "[[Category - Technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nanotechnology
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

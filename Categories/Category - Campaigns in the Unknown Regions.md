@@ -1,11 +1,18 @@
 ---
 title: "Category:Campaigns in the Unknown Regions"
+aliases:
+  - "Category:Campaigns in the Unknown Regions"
+source: "https://starwars.fandom.com/wiki/Category:Campaigns_in_the_Unknown_Regions"
+revision: 15528353
+archived: 2026-12-21
+categories:
+  - "[[Category - Campaigns by location]]"
+  - "[[Category - Conflicts of the Unknown Regions]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Campaigns in the Unknown Regions
+This category is for military campaigns that took place in the [[Unknown Regions]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

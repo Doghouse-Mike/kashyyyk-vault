@@ -1,8 +1,8 @@
 ---
 title: "TC-SC infiltration droid"
 source: "https://starwars.fandom.com/wiki/TC-SC_infiltration_droid"
-revision: 14998760
-archived: 2026-12-03
+revision: 15890240
+archived: 2026-12-21
 categories:
   - "[[Category - Assassin droid models]]"
   - "[[Category - Cybot Galactica products]]"
@@ -33,7 +33,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Manufacturer | [[Cybot Galactica - Legends\|Cybot Galactica]][^EV-1] |
-> | Class | • [[Assassin droid - Legends\|Assassin droid]][^EV-1]<br>• [[Espionage droid]][^EV-1] |
+> | Class | • [[Assassin droid - Legends\|Assassin droid]][^EV-1]<br>• [[Espionage droid - Legends\|Espionage droid]][^EV-1] |
 > | Degree | [[Class four droid - Legends\|Class four droid]][^EV-1] |
 > | Cost | 15,600[^EV-1] – 20,380[^SGD-2] [[Galactic Credit Standard - Legends\|credits]] |
 > | **Technical specifications** | |
@@ -43,7 +43,7 @@ tags:
 > | Armament | • Concealed [[Blaster pistol - Legends\|blaster pistol]][^SGD-2]<br>• Concealed [[Knife - Legends\|knife]][^SGD-2] |
 > | Equipment | [[CQ-3.80 multispectrum disguise suite]][^EV-1] |
 
-The **TC-SC infiltration droid** was an [[Espionage droid|espionage droid]] manufactured by [[Cybot Galactica - Legends|Cybot Galactica]] and designed for obtaining intelligence from areas too difficult to breach by less-advanced espionage [[Droid - Legends|droids]].
+The **TC-SC infiltration droid** was an [[Espionage droid - Legends|espionage droid]] manufactured by [[Cybot Galactica - Legends|Cybot Galactica]] and designed for obtaining intelligence from areas too difficult to breach by less-advanced espionage [[Droid - Legends|droids]].
 
 ## Characteristics
 

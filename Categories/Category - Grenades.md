@@ -1,15 +1,25 @@
 ---
 title: "Category:Grenades"
+aliases:
+  - "Category:Grenades"
+source: "https://starwars.fandom.com/wiki/Category:Grenades"
+revision: 13390591
+archived: 2026-12-21
+categories:
+  - "[[Category - Demolitions by classification]]"
+  - "[[Category - Thrown weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for any demolition that is intended to be thrown.
 
-# Grenades
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AD%E1%83%A3%E1%83%A0%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (116)
+## Pages in this category (128)
 
 - [[7-PrG proton grenade]]
 - [[7-PrG proton grenade - Legends|7-PrG proton grenade/Legends]]
@@ -34,6 +44,18 @@ tags:
 - [[BNO impact grenade]]
 - [[Breaching grenade]]
 - [[Carbon-freeze bomb]]
+- [[Category - Adhesive grenades|Category:Adhesive grenades]]
+- [[Category - Concussion grenades|Category:Concussion grenades]]
+- [[Category - CryoBan grenades|Category:CryoBan grenades]]
+- [[Category - Flash-bang grenades|Category:Flash-bang grenades]]
+- [[Category - Fragmentation grenades|Category:Fragmentation grenades]]
+- [[Category - Gas grenades|Category:Gas grenades]]
+- [[Category - Incendiary grenades|Category:Incendiary grenades]]
+- [[Category - Ion grenades|Category:Ion grenades]]
+- [[Category - Plasma grenades|Category:Plasma grenades]]
+- [[Category - Sonic grenades|Category:Sonic grenades]]
+- [[Category - Stun grenades|Category:Stun grenades]]
+- [[Category - Thermal detonators|Category:Thermal detonators]]
 - [[Class-D detonator]]
 - [[Cluster grenade]]
 - [[Concussion grenade]]

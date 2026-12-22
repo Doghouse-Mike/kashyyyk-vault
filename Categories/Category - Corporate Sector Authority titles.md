@@ -1,11 +1,18 @@
 ---
 title: "Category:Corporate Sector Authority titles"
+aliases:
+  - "Category:Corporate Sector Authority titles"
+source: "https://starwars.fandom.com/wiki/Category:Corporate_Sector_Authority_titles"
+revision: 11398524
+archived: 2026-12-21
+categories:
+  - "[[Category - Corporate Sector Authority]]"
+  - "[[Category - Titles by affiliation]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corporate Sector Authority titles
+Titles used by the [[Corporate Sector Authority - Legends|Corporate Sector Authority]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

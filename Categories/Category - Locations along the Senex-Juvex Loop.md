@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations along the Senex-Juvex Loop"
+aliases:
+  - "Category:Locations along the Senex-Juvex Loop"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Senex-Juvex_Loop"
+revision: 15088126
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Senex-Juvex Loop
+This category is for locations on the [[Senex-Juvex Loop]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

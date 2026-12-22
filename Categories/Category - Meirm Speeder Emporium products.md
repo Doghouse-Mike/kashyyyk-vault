@@ -1,11 +1,16 @@
 ---
 title: "Category:Meirm Speeder Emporium products"
+aliases:
+  - "Category:Meirm Speeder Emporium products"
+source: "https://starwars.fandom.com/wiki/Category:Meirm_Speeder_Emporium_products"
+revision: 4836450
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Meirm Speeder Emporium products
+This category is for products from [[Meirm Speeder Emporium]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

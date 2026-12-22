@@ -1,11 +1,25 @@
 ---
 title: "Category:Kel Dor"
+aliases:
+  - "Category:Kel Dor"
+source: "https://starwars.fandom.com/wiki/Category:Kel_Dor"
+revision: 13578879
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Kel Dor - Legends|Kel Dor]].
 
-# Kel Dor
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Kel_Dorov%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Kel%27Dor)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Kel_Dor)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%94%E1%83%9A_%E1%83%93%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Kel_Dor)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Tal'cara locations"
+aliases:
+  - "Category:Tal'cara locations"
+source: "https://starwars.fandom.com/wiki/Category:Tal'cara_locations"
+revision: 6076817
+archived: 2026-12-22
+categories:
+  - "[[Category - Kothlis locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tal'cara locations
+Locations in [[Tal'cara]], [[Capital - Legends|capital]] [[City - Legends|city]] of [[Kothlis - Legends|Kothlis]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

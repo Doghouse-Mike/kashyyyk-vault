@@ -1,8 +1,8 @@
 ---
 title: "June 8"
 source: "https://starwars.fandom.com/wiki/June_8"
-revision: 15698395
-archived: 2026-12-02
+revision: 15887978
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -23,7 +23,8 @@ tags:
 - 2022 – [[Star Wars (2020) 24|*Star Wars* (2020) 24]] published.
 - 2022 – *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* released on [Nintendo Switch](https://en.wikipedia.org/wiki/Nintendo_Switch).
 - 2022 – [[Part IV]] episode of [[Star Wars - Obi-Wan Kenobi|*Obi-Wan Kenobi*]] released.
-- [[2027]] – *[[Star Wars - The Original Marvel Years Omnibus Vol. 3|Star Wars: The Original Marvel Years Omnibus Vol. 3]]* to be reprinted.
+- [[2027]] – *[[Reign of the Empire - Edge of the Abyss|Reign of the Empire: Edge of the Abyss]]* to be reprinted in paperback.
+- 2027 – *[[Star Wars - The Original Marvel Years Omnibus Vol. 3|Star Wars: The Original Marvel Years Omnibus Vol. 3]]* to be reprinted.
 - 2027 – [[Star Wars - The Book of Boba Fett (trade paperback)|*Star Wars: The Book of Boba Fett* trade paperback]] to be published.
 - 2027 – [[Star Wars Jedi - Fallen Order - The Manga, Vol. 2|*Jedi Fallen Order: The Manga, Vol. 2*]] to be published in the US.
 

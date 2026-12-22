@@ -1,11 +1,16 @@
 ---
 title: "Category:Omega Flight Group personnel"
+aliases:
+  - "Category:Omega Flight Group personnel"
+source: "https://starwars.fandom.com/wiki/Category:Omega_Flight_Group_personnel"
+revision: 10070171
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial flight groups]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Omega Flight Group personnel
+This category is for members of [[Omega Flight Group]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

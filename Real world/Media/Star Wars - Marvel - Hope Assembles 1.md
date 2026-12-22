@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 1"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_1"
-revision: 15881082
-archived: 2026-12-03
+revision: 15889559
+archived: 2026-12-21
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future comics]]"
@@ -88,7 +88,7 @@ Reveal Retro variant cover by [[Dan Jurgens]]
 
 Characters
 
-| - [[C-3PO]][^Marvel2-3] - Doctor Doom[^Marvel-2] - [[Greedo]][^Marvel2-3] - [[Leia Skywalker Organa Solo\|Leia Organa]][^Marvel3-4] - Peter Parker "Spider-Man"[^Marvel-2] - [[R2-D2]][^Marvel2-3] - Steve Rogers "Captain America"[^Marvel3-4] - [[Luke Skywalker]][^Marvel-2] - [[Han Solo]][^Marvel-2] - [[Wilhuff Tarkin]][^Marvel2-3] - Tony Stark "Iron Man"[^Marvel3-4] - [[Anakin Skywalker\|Darth Vader]][^Marvel2-3] - Johnny Storm "Human Torch"[^Book-of-Boba-Fett-4-5] - T'Challa "Black Panther"[^Book-of-Boba-Fett-4-5] - Ben Grimm "Thing"[^Book-of-Boba-Fett-4-5] - Sue Storm "Invisible Woman"[^Book-of-Boba-Fett-4-5] - Thor Odinson[^Book-of-Boba-Fett-4-5] - Natasha Romanoff "Black Widow"[^Book-of-Boba-Fett-4-5] |
+| - [[C-3PO]][^Marvel2-3] - Doctor Doom[^Marvel-2] - [[Greedo]][^Marvel2-3] - [[Leia Skywalker Organa Solo\|Leia Organa]][^Marvel3-4] - [[Peter Parker]] "Spider-Man"[^Marvel-2] - [[R2-D2]][^Marvel2-3] - Steve Rogers "Captain America"[^Marvel3-4] - [[Luke Skywalker]][^Marvel-2] - [[Han Solo]][^Marvel-2] - [[Wilhuff Tarkin]][^Marvel2-3] - Tony Stark "Iron Man"[^Marvel3-4] - [[Anakin Skywalker\|Darth Vader]][^Marvel2-3] - Johnny Storm "Human Torch"[^Book-of-Boba-Fett-4-5] - T'Challa "Black Panther"[^Book-of-Boba-Fett-4-5] - Ben Grimm "Thing"[^Book-of-Boba-Fett-4-5] - Sue Storm "Invisible Woman"[^Book-of-Boba-Fett-4-5] - Thor Odinson[^Book-of-Boba-Fett-4-5] - Natasha Romanoff "Black Widow"[^Book-of-Boba-Fett-4-5] |
 | --- |
 
 Droid models

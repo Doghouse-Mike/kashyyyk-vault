@@ -1,11 +1,17 @@
 ---
 title: "Category:Yag-prime locations"
+aliases:
+  - "Category:Yag-prime locations"
+source: "https://starwars.fandom.com/wiki/Category:Yag-prime_locations"
+revision: 6077231
+archived: 2026-12-22
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yag-prime locations
+Locations in the *[[Yag-prime]]* [[Space station - Legends|space station]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

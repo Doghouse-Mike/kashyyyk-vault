@@ -1,15 +1,28 @@
 ---
 title: "Category:Imperial starfighter squadrons"
+aliases:
+  - "Category:Imperial starfighter squadrons"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_starfighter_squadrons"
+revision: 14443183
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Navy units]]"
+  - "[[Category - Starfighter squadrons by affiliation]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Starfighter|starfighter]] [[Squadron|squadrons]] that served with the [[Imperial Navy]], during the [[Galactic Civil War]], [[Sith–Imperial War]] and later conflicts.
 
-# Imperial starfighter squadrons
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Staffeln_des_Galaktischen_Imperiums)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Escuadrones_de_cazas_estelares_Imperiales)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%9C%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%94%E1%83%A1%E1%83%99%E1%83%90%E1%83%93%E1%83%A0%E1%83%98%E1%83%9A%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0mparatorluk_y%C4%B1ld%C4%B1z_sava%C5%9F%C3%A7%C4%B1s%C4%B1_filolar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (162)
+## Pages in this category (174)
 
 - [[128th Fighter Group]]
 - [[128th TIE Interceptor Squadron]]
@@ -40,6 +53,18 @@ tags:
 - [[Black Squadron (TIE striker)]]
 - [[Broadaxe Squadron]]
 - [[Carida Squadron]]
+- [[Category - Banshee Squadron pilots|Category:Banshee Squadron pilots]]
+- [[Category - Black Squadron members|Category:Black Squadron members]]
+- [[Category - Dark Squadron members|Category:Dark Squadron members]]
+- [[Category - Harkov's starfighter squadrons|Category:Harkov's starfighter squadrons]]
+- [[Category - Helix Squadron personnel|Category:Helix Squadron personnel]]
+- [[Category - Squadron Five members|Category:Squadron Five members]]
+- [[Category - Squadron One members|Category:Squadron One members]]
+- [[Category - Squadron Six members|Category:Squadron Six members]]
+- [[Category - Squadron Three members|Category:Squadron Three members]]
+- [[Category - Squadron Two members|Category:Squadron Two members]]
+- [[Category - Theta Squadron personnel|Category:Theta Squadron personnel]]
+- [[Category - Titan Squadron personnel|Category:Titan Squadron personnel]]
 - [[Crimson Squadron (Galactic Empire)]]
 - [[Cutlass Squadron]]
 - [[Dark Blade Squadron]]

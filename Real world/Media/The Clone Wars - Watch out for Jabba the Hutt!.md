@@ -9,8 +9,8 @@ aliases:
   - "Watch Out for Jabba the Hutt"
   - "Watch Out for Jabba the Hutt!"
 source: "https://starwars.fandom.com/wiki/The_Clone_Wars:_Watch_out_for_Jabba_the_Hutt!"
-revision: 15545749
-archived: 2026-12-03
+revision: 15890221
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 releases]]"
   - "[[Category - Legends media]]"
@@ -94,7 +94,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R2-series astromech droid - Legends\|R2-series astromech droid]] - [[Battle droid - Legends\|Battle droid]]   - [[B1-series battle droid - Legends\|B1-Series battle droid]] - [[Espionage droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[TC-series protocol droid - Legends\|TC-series protocol droid/Legends]] |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R2-series astromech droid - Legends\|R2-series astromech droid]] - [[Battle droid - Legends\|Battle droid]]   - [[B1-series battle droid - Legends\|B1-Series battle droid]] - [[Espionage droid - Legends\|Espionage droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[TC-series protocol droid - Legends\|TC-series protocol droid/Legends]] |
 | --- |
 
 Events

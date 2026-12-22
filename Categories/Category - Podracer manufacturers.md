@@ -1,11 +1,16 @@
 ---
 title: "Category:Podracer manufacturers"
+aliases:
+  - "Category:Podracer manufacturers"
+source: "https://starwars.fandom.com/wiki/Category:Podracer_manufacturers"
+revision: 6469275
+archived: 2026-12-22
+categories:
+  - "[[Category - Repulsorcraft manufacturers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Podracer manufacturers
+This category is for corporations that manufactured and marketed [[Podracer - Legends|podracers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

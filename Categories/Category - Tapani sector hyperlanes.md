@@ -1,11 +1,19 @@
 ---
 title: "Category:Tapani sector hyperlanes"
+aliases:
+  - "Category:Tapani sector hyperlanes"
+source: "https://starwars.fandom.com/wiki/Category:Tapani_sector_hyperlanes"
+revision: 14861716
+archived: 2026-12-22
+categories:
+  - "[[Category - Colonies hyperlanes]]"
+  - "[[Category - Southern Core hyperlanes]]"
+  - "[[Category - Tapani sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tapani sector hyperlanes
+This category is for [[Hyperspace route|hyperlanes]] located exclusively in the [[Tapani sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

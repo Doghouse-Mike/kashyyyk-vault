@@ -1,11 +1,19 @@
 ---
 title: "Category:Starships of the Corporate Alliance"
+aliases:
+  - "Category:Starships of the Corporate Alliance"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Corporate_Alliance"
+revision: 14115462
+archived: 2026-12-22
+categories:
+  - "[[Category - Corporate Alliance]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of the Corporate Alliance
+This category is for [[Starship|starships]] of the [[Corporate Alliance]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

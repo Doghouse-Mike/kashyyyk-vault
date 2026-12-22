@@ -5,8 +5,8 @@ aliases:
   - "Marrock"
   - "Marrok (Inquisitor)"
 source: "https://starwars.fandom.com/wiki/Marrok"
-revision: 15882216
-archived: 2026-12-02
+revision: 15900519
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humanoids]]"
@@ -174,23 +174,30 @@ After failing to kill Maul, the First Brother and Eleventh Brother moved to taki
 > ―The First Brother and Maul
 >
 
-![Devon Izara, Eeko-Dio Daki and Maul duelled the First Brother and Eleventh Brother.|250](https://static.wikia.nocookie.net/starwars/images/8/80/TheJediAndMaulFaceTheInquisitors.png/revision/latest/scale-to-width-down/800)
+![The First Brother and Eleventh Brother tracked the fugitives to a warehouse.|300](https://static.wikia.nocookie.net/starwars/images/a/a9/WaitingForTheElevator-MSL8.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The First Brother and Eleventh Brother tracked the fugitives to a warehouse.
+
+The First Brother and Eleventh Brother tracked the fugitives to a warehouse.
+
+The First Brother and Eleventh Brother survived the explosion and continued their hunt. Using his psychometry, the two gradually following Izara, Daki, Lawson, Rylee, and 2B0T tracks all across the city from an warehouse. The First and Eleventh Brothers moved through the warehouse as the fugitives discussed their next move but when the Eleventh Brother used the Force to open the door where they were hiding, only to discovered a swiveling chair, due to the group leaving because Izara gained a message from Maul to meet at the [[Armistice Fountain]]. Unbeknownst to them, during their pursuit they met with Maul and his forces and partnered up to escape Janix. Maul had received a call from [[Dryden Vos]] but couldn't escape Janix on his own. Lawson led them to an underground passage before reaching a river [[Acid|acidic]] toxic waste. Upon arriving at the Armistice Fountain, the First Brother realized the fugitives weren't here and used his psychometry, before both noticed an explosion, which was caused by an [[All Terrain Armored Cannon]] [[Walker|walker]], which was destroyed by Maul. Realizing the fugitives making their escape, the Inquisitors took a LAAT/i gunship to get the the smoke. Arriving at the power station on a LAAT/i gunship, a TK [[Stormtrooper Commander]] briefed the two who tells them that they have searched through the power station but have found no sign of the fugitives, with the First Brother getting closer, making the commander uncomfortable. Heading in, the First Brother sensed the fugitives making their escape and stumble upon the grated manhole covering.[^SA-27]
+
+![Devon Izara, Eeko-Dio Daki and Maul duelled the First Brother and Eleventh Brother.|300](https://static.wikia.nocookie.net/starwars/images/8/80/TheJediAndMaulFaceTheInquisitors.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Devon Izara, Eeko-Dio Daki and Maul duelled the First Brother and Eleventh Brother.
 
 Devon Izara, Eeko-Dio Daki and Maul duelled the First Brother and Eleventh Brother.
 
-The First Brother and Eleventh Brother survived the explosion and continued their hunt. Using his psychometry, the two gradually following Izara, Daki, Lawson, Rylee, and 2B0T tracks all across the city from an warehouse. The First and Eleventh Brothers moved through the warehouse as the fugitives discussed their next move but when the Eleventh Brother used the Force to open the door where they were hiding, only to discovered a swiveling chair, due to the group leaving because Izara gained a message from Maul to meet at the [[Armistice Fountain]]. Unbeknownst to them, during their pursuit they met with Maul and his forces and partnered up to escape Janix. Maul had received a call from [[Dryden Vos]] but couldn't escape Janix on his own. Lawson led them to an underground passage before reaching a river [[Acid|acidic]] toxic waste. Upon arriving at the Armistice Fountain, the First Brother realized the fugitives weren't here and used his psychometry, before both noticed an explosion, which was caused by an [[All Terrain Armored Cannon]] [[Walker|walker]], which was destroyed by Maul. Realizing the fugitives making their escape, the Inquisitors took a LAAT/i gunship to get the the smoke. Arriving at the power station on a LAAT/i gunship, a TK [[Stormtrooper Commander]] briefed the two who tells them that they have searched through the power station but have found no sign of the fugitives, with the First Brother getting closer, making the commander uncomfortable. Heading in, the First Brother sensed the fugitives making their escape and stumble upon the grated manhole covering.[^SA-27]
-
 On a platform that could only hold two at a time, everyone started moving to the other side, with Spybot carrying the [[Skiff|skiff]]. However, the First Brother and Eleventh Brother found them and engaged the Jedi and Maul in a duel. The two Inquisitors would occasionally find themselves under fire from Maul's forces, to which they'd swiftly defend themselves. The First Brother ran straight to Maul and fought him before deflecting some blaster bolts from [[Rook Kast]]. The First Brother deflected them before Force pushing Kast and fighting Maul and deflecting fire from Spybot, after the droid got Kast and a [[Mandalorian]] commando across. The First Brother and Maul shared an exchange during their duel where Maul tried to get the First Brother to understand he is a tool of Palpatine. Despite this, the First Brother ignored the remark and kicked Maul away before throwing his lightsaber at Spybot, leaving the skiff in the middle of the lake. The First Brother's blade slashed across Spybot and he dropped into the toxic waste. Maul continued to engage the First Brother, enraged at the Inquisitor's blow. During the fight, a [[Mandalorian super commando]] attempted to fire upon the First Brother, but the Inquisitor deflected the blaster fire before killing the commando and letting his body fall into the acid lake, before the Nightbrother [[Icarus]] soon followed but took down several TK [[Stormtrooper|stormtroopers]] into the acid, which enrage Maul to throw his lightsaber at three more TK stormtroopers before re-engaging the Inquisitor. Izara was ordered by Daki to go, after some reluctance Izara jumped onto the now stationary platform. Soon enough Daki followed with Maul willing gives time for Daki to get across and fights both Inquisitors and split his lightsaber into two single blades for better reach and leverage. Fully unleashing his mastery of [[Jar'Kai]], the determined Zabrak handled his aggressors well enough to place a good kick on the First Brother’s head and sprang to leap onto the small skiff, where the First Brother threw his lightsaber but Maul manage to deflect his weapon back. The First Brother told the Eleventh Brother and a TK Stormtrooper Commander to inform their master as Maul, Izara, Daki, the Lawsons, 2B0T, and Maul's forces were headed their master's way.[^SA-27]
 
-![The First Brother and Eleventh Brother intercepted Devon Izara|250](https://static.wikia.nocookie.net/starwars/images/3/31/TheInquisitorsFaceDevon.png/revision/latest/scale-to-width-down/800)
+![The First Brother and Eleventh Brother clashed with Devon Izara.|300](https://static.wikia.nocookie.net/starwars/images/c/cd/DevonVsInquisitors-MSL10.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> The First Brother and Eleventh Brother intercepted Devon Izara
+> The First Brother and Eleventh Brother clashed with Devon Izara.
 
-The First Brother and Eleventh Brother intercepted Devon Izara
+The First Brother and Eleventh Brother clashed with Devon Izara.
 
 Maul, the Jedi, the Lawsons, 2B0T, [[Looti Vario]], Kast, and a Mandalorian commando [[Scout|scouted]] the area but soon found that the Inquisitors master had awaited them, Darth Vader. The two [[Mandalorian warrior|Mandalorian warriors]] were eliminated by Vader.[^SA-27] The Lawsons, 2B0T and Vario ran as Maul and the two Jedi engaged the Sith Lord to no avail. Maul and the two Jedi did their best to retreat, though Vader kept pursuing them. Eventually they escaped him for a time inside of ruins. Daki ordered Izara to go and assist the Lawsons. Izara obeyed her master and went to find them, only to find the First Brother and Eleventh Brother awaiting her. She attempted to engage them but struggled. Eventually Maul and Daki, who had been found by Vader and continued fighting reached Izara. Daki ran over to Izara and threw his lightsaber at her for her to use. Izara used it to ward off the two Inquisitors for a brief time before Izara handed it back to Daki. At that point the two Inquisitors engaged their second lightsaber blades before engaging the two Jedi. Izara and Daki fought the two Inquisitors for a time but then tried to run only for the First Brother to throw his lightsaber at them. Daki parried the incoming blades and continued to fight the First Brother. The First Brother almost kicked Daki off the ruins and into the jungle below, though Daki caught himself before he fell. The First Brother charged at Daki, but Daki knocked the Inquisitor's lightsaber out his hand. Despite this the First Brother attempted to punch Daki, who leapt over him. Then the First Brother summoned his lightsaber back to his hand, ignited the blades, and attempted to strike Daki. Though before he could land the strike, Daki used the Force to push the First Brother off the ruins and down into the jungle.[^TDL-28]
 

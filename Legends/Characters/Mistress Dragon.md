@@ -1,8 +1,8 @@
 ---
 title: "Mistress Dragon"
 source: "https://starwars.fandom.com/wiki/Mistress_Dragon"
-revision: 13945732
-archived: 2026-12-02
+revision: 15887580
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Named creatures]]"
@@ -35,7 +35,7 @@ The children had to leave her behind, because the road that they would have to t
 
 ## Appearances
 
-- *[[The Crystal Star]]*
+- *[[The Crystal Star]]* (First appearance)
 
 ## Sources
 

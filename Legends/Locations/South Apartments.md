@@ -1,8 +1,8 @@
 ---
 title: "South Apartments"
 source: "https://starwars.fandom.com/wiki/South_Apartments"
-revision: 15787816
-archived: 2026-12-03
+revision: 15894119
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Residential buildings]]"
@@ -25,11 +25,16 @@ tags:
 > | | |
 > |---|---|
 > | **General information** | |
-> | Destroyed | [[3956 BBY]] |
-> | Location | [[Upper City]], [[Taris - Legends\|Taris]] |
+> | Destroyed | [[3956 BBY]][^KOTOR-1] |
+> | Location | [[Upper City]], [[Taris - Legends\|Taris]][^KOTOR-1] |
 > | Points of interest | • [[Larrim's kiosk]]<br>• [[Dia]]'s room<br>• [[Revan's hideout]] |
 > | **Chronological and political information** | |
 > | Affiliation | • [[Darth Revan's Sith Empire]] |
+
+> «*Well, I don't see too many of your kind around here. Most of the residents in this run down old apartment are illegal aliens.*»
+>
+> ―Larrim to Revan
+>
 
 The **South Apartments** was a residential complex located in the [[Upper City]] of the [[Planet - Legends|planet]] [[Taris - Legends|Taris]]. [[Galactic Republic - Legends|Galactic Republic]] [[Republic soldier|soldiers]] [[Carth Onasi]] and [[Revan - Legends|Revan]] used one of the apartments as a temporary hideout during the [[Rescue of Bastila Shan|rescue]] of [[Bastila Shan]].
 
@@ -59,10 +64,15 @@ The Ithorians were fearful and dismissive of Revan engaging them, and so was the
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 
 ## Sources
 
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
+
+## Notes and references
+
+[^KOTOR-1]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 
 In other languages
 

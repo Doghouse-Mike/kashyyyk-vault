@@ -1,8 +1,8 @@
 ---
 title: "Dilanni"
 source: "https://starwars.fandom.com/wiki/Dilanni"
-revision: 15811735
-archived: 2026-12-02
+revision: 15896405
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Farmers]]"
@@ -63,6 +63,7 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Dilanni)
 - [español](https://starwars.fandom.com/es/wiki/Dilanni)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%98%E1%83%9A%E1%83%90%E1%83%9C%E1%83%98)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Dilanni)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%87%E3%82%A3%E3%83%A9%E3%83%BC%E3%83%8B)
 - [polski](https://www.ossus.pl/biblioteka/Dilanni)

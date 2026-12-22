@@ -1,11 +1,22 @@
 ---
 title: "Category:X'ting"
+aliases:
+  - "Category:X'ting"
+source: "https://starwars.fandom.com/wiki/Category:X'ting"
+revision: 15878805
+archived: 2026-12-22
+categories:
+  - "[[Category - Cestians]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[X'Ting]].
 
-# X'ting
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category%3DX%27Ting)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

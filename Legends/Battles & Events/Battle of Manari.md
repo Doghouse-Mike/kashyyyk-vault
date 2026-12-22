@@ -1,8 +1,8 @@
 ---
 title: "Battle of Manari"
 source: "https://starwars.fandom.com/wiki/Battle_of_Manari"
-revision: 15395700
-archived: 2026-12-02
+revision: 15906028
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles in the Brevost sector]]"
@@ -20,7 +20,7 @@ tags:
 > | Date | [[19 BBY - Legends\|19.5 BBY]][^Date-2] |
 > | Place | [[Manari]],[^DL-1] [[Expansion Region - Legends\|Expansion Region]][^EAOC-3] |
 
-The **Battle of Manari** was fought[^DL-1] in [[19 BBY - Legends|19.5 BBY]][^Date-2] as part of the [[Clone Wars - Legends|Clone Wars]] between the [[Galactic Republic - Legends|Galactic Republic]] and an anti-Republic force[^DL-1] on the [[Expansion Region - Legends|Expansion Region]][^EAOC-3] [[Planet - Legends|planet]] [[Manari]]. [[Jedi General - Legends|Jedi General]] [[Roan Shryne]] was one of the combatants present, and his [[Roan Shryne's second Padawan|second]] [[Padawan - Legends|Padawan]] [[Death - Legends|died]] during the fighting. As a result of his Padawan's death, Shryne changed, becoming disillusioned about the war and losing hope in the [[Jedi Council - Legends|Jedi Council]].[^DL-1]
+The **Battle of Manari** was fought[^DL-1] in [[19 BBY - Legends|19.5 BBY]][^Date-2] as part of the [[Clone Wars - Legends|Clone Wars]] between the [[Galactic Republic - Legends|Galactic Republic]] and an anti-Republic force[^DL-1] on the [[Expansion Region - Legends|Expansion Region]][^EAOC-3] [[Planet - Legends|planet]] [[Manari]]. [[Jedi General - Legends|Jedi General]] [[Roan Shryne - Legends|Roan Shryne]] was one of the combatants present, and his [[Roan Shryne's second Padawan|second]] [[Padawan - Legends|Padawan]] [[Death - Legends|died]] during the fighting. As a result of his Padawan's death, Shryne changed, becoming disillusioned about the war and losing hope in the [[Jedi Council - Legends|Jedi Council]].[^DL-1]
 
 ## Behind the scenes
 

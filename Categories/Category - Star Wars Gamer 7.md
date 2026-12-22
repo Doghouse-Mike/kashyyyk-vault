@@ -1,11 +1,21 @@
 ---
 title: "Category:Star Wars Gamer 7"
+aliases:
+  - "Category:Star Wars Gamer 7"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Gamer_7"
+revision: 15549373
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Gamer articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Articles and content from [[Star Wars Gamer 7|*Star Wars Gamer* 7]]
 
-# Star Wars Gamer 7
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Gamer_7)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars_Gamer_7)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

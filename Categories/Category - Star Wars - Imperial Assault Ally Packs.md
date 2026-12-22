@@ -1,11 +1,21 @@
 ---
 title: "Category:Star Wars: Imperial Assault Ally Packs"
+aliases:
+  - "Category:Star Wars: Imperial Assault Ally Packs"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Imperial_Assault_Ally_Packs"
+revision: 14268425
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars - Imperial Assault expansions]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+*[[Star Wars - Imperial Assault|Star Wars: Imperial Assault]]* Ally Packs
 
-# Star Wars: Imperial Assault Ally Packs
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ally_Pack%27ler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

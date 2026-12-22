@@ -1,8 +1,8 @@
 ---
 title: "Crocin"
 source: "https://starwars.fandom.com/wiki/Crocin"
-revision: 15828047
-archived: 2026-12-02
+revision: 15890980
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Reptilian sentient species]]"
@@ -38,11 +38,11 @@ tags:
 
 ## Biology and appearance
 
-Crocins had short bodies and [[Tooth|teeth]] that protruded from the tops of their [[Mouth|mouth]].[^Alien-Archive-1]
+Crocins had short bodies. [[Tooth|Teeth]] protruded from the tops of their [[Mouth|mouth]].[^Alien-Archive-1]
 
 ## Society and culture
 
-Crocins built their [[City|cities]] in caverns near [[Water|water]] on their [[Homeworld|homeworld]] of [[Croce]], and were unused to bright sunlight. When traveling to [[Temperature|warmer]] climates, they wore protective [[Goggles|goggles]] to prevent damage to their sensitive [[Eye|eyesight]].[^Alien-Archive-1]
+Crocins built their [[City|cities]] in caverns near [[Water|water]] on their [[Homeworld|homeworld]] of [[Croce]], and were unused to bright sunlight. When traveling to [[Temperature|warmer]] climates, they wore protective [[Goggles|goggles]] to prevent damage to their sensitive [[Eye|eyesight]].[^Alien-Archive-1] The native Crocin [[Language|language]] was [[Croci]],[^SWKids-3] though some members of the species were known to converse in [[Huttese]] as well.[^Galactic-Racer-4]
 
 [[Biddy Blas]], a [[Racer|racer]] in the [[Galactic League]], claimed that gift-giving was a major part of Crocin culture, a virtuous practice that had been instilled in him by his mother. Blas' "gifts" for his fellow racers, however, were actually [[Bomb|bombs]] in disguise.[^Galactic-Racer-4]
 
@@ -60,7 +60,7 @@ Biddy Blas was a fame-obsessed Crocin who competed in the Galactic League during
 
 ## Behind the scenes
 
-Crocins first appeared in the [[2018]] film *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*.[^Solo-2]
+Crocins first appeared in the [[2018]] film *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*.[^Solo-2] The species was designed by artist [[Jake Lunt Davies]], who based their features off of [crocodiles](https://en.wikipedia.org/wiki/Crococile), [caimans](https://en.wikipedia.org/wiki/Caiman), and [sawfish](https://en.wikipedia.org/wiki/Sawfish).[^Art-of-Solo-6]
 
 ## Appearances
 
@@ -90,6 +90,7 @@ Crocins first appeared in the [[2018]] film *[[Solo - A Star Wars Story|Solo: A 
 [^SWKids-3]: *[[Star Wars By the Numbers]]*: [Every Language in Star Wars Movies](https://web.archive.org/web/20220120200827/https://www.youtube.com/watch?v=CZp8Civk2co) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=CZp8Civk2co) is obsolete)
 [^Galactic-Racer-4]: *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
 [^The-Rising-Storm-5]: *[[The High Republic - The Rising Storm|The High Republic: The Rising Storm]]*
+[^Art-of-Solo-6]: *[[The Art of Solo - A Star Wars Story|The Art of Solo: A Star Wars Story]]*
 
 In other languages
 
@@ -100,4 +101,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AF%E3%83%AD%E3%82%B7%E3%83%B3)
 
 - Related categories:
-- Crocins
+- [[Category - Crocins|Crocins]]

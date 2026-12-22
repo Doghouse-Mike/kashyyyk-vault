@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Basilisk"
+aliases:
+  - "Category:Battles of Basilisk"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Basilisk"
+revision: 8960044
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Core Worlds]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Basilisk
+Battles, missions, conflicts, etc. on or around [[Basilisk]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

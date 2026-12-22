@@ -1,8 +1,8 @@
 ---
 title: "Rogue Element"
 source: "https://starwars.fandom.com/wiki/Rogue_Element"
-revision: 15592909
-archived: 2026-12-03
+revision: 15892161
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -110,9 +110,9 @@ Miscellanea
 ## Notes and references
 
 [^Amazon-1]: [Star Wars: The High Republic: Tales of Light and Life](https://www.penguinrandomhouse.com/books/727523/star-wars-the-high-republic-tales-of-light-and-life-by-lucasfilm-press) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20200426150904/https://www.penguinrandomhouse.com/books/727523/star-wars-the-high-republic-tales-of-light-and-life-by-lucasfilm-press))
-[^Tweet-2]: LaughingPlace ([@laughing\_place](https://twitter.com/laughing_place)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/laughing_place/status/1644677230025490432)): "#DoctorAphra writer @crashwong has joined the team of #TheHighRepublic writers for the "Tales of Light and Life" short story collection. #StarWarsCelebration" ([backup link](https://archive.ph/Thw28)) ‡
+[^Tweet-2]: LaughingPlace ([@laughing\_place](https://twitter.com/laughing_place)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/laughing_place/status/1644677230025490432)): "#DoctorAphra writer @crashwong has joined the team of #TheHighRepublic writers for the "Tales of Light and Life" short story collection. #StarWarsCelebration" ([backup link](https://web.archive.org/web/20230408173236/https://twitter.com/laughing_place/status/1644677230025490432))
 [^Date-3]: The events of "Rogue Element" take place one [[Standard year|year]] after the [[Destruction of Starlight Beacon|destruction of Starlight Beacon]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[230 BBY]].
-[^Five-days-4]: [[Alyssa Wong]] ([@crashwong](https://twitter.com/crashwong)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/crashwong/status/1697395705835356510)): "Five days!!! So soon!!! Get you the Barnes & Noble edition if you can, because it's got my High Republic debut short story in it!!" (**[backup link](https://web.archive.org/web/20230902201738/https://twitter.com/crashwong/status/1697395705835356510)**)
+[^Five-days-4]: [[Alyssa Wong]] ([@crashwong](https://twitter.com/crashwong)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/crashwong/status/1697395705835356510)): "Five days!!! So soon!!! Get you the Barnes & Noble edition if you can, because it's got my High Republic debut short story in it!!" ([backup link](https://web.archive.org/web/20230902201738/https://twitter.com/crashwong/status/1697395705835356510))
 
 In other languages
 

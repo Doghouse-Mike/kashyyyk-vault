@@ -3,8 +3,8 @@ title: "Compound Flex-5 Detonite Tape"
 aliases:
   - "Detonite tape"
 source: "https://starwars.fandom.com/wiki/Compound_Flex-5_Detonite_Tape"
-revision: 15434603
-archived: 2026-12-02
+revision: 15892959
+archived: 2026-12-21
 categories:
   - "[[Category - Explosive charges]]"
   - "[[Category - Legends articles]]"
@@ -33,6 +33,7 @@ The **Compound Flex-5 Detonite Tape** was a plastic adhesive explosive manufactu
 
 ## Appearances
 
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (as detonite tape)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Fair Prey]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]] (as detonite tape)

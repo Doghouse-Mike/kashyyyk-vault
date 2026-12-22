@@ -1,11 +1,21 @@
 ---
 title: "Category:Return of the Jedi radio drama voice actors"
+aliases:
+  - "Category:Return of the Jedi radio drama voice actors"
+source: "https://starwars.fandom.com/wiki/Category:Return_of_the_Jedi_radio_drama_voice_actors"
+revision: 12464166
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars radio and audio drama voice actors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals who provided voices in the [[Return of the Jedi (radio)|*Return of the Jedi*]] radio drama.
 
-# Return of the Jedi radio drama voice actors
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Return_of_the_Jedi_radyo_dramas%C4%B1_seslendirme_sanat%C3%A7%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

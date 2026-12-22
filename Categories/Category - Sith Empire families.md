@@ -1,11 +1,18 @@
 ---
 title: "Category:Sith Empire families"
+aliases:
+  - "Category:Sith Empire families"
+source: "https://starwars.fandom.com/wiki/Category:Sith_Empire_families"
+revision: 15304452
+archived: 2026-12-22
+categories:
+  - "[[Category - Families]]"
+  - "[[Category - Sith Empire individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith Empire families
+Category for families aligned with the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

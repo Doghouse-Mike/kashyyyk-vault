@@ -1,8 +1,8 @@
 ---
 title: "Tekli"
 source: "https://starwars.fandom.com/wiki/Tekli"
-revision: 15240422
-archived: 2026-12-03
+revision: 15900172
+archived: 2026-12-21
 categories:
   - "[[Category - Chadra-Fan]]"
   - "[[Category - Darkmeld]]"
@@ -112,6 +112,14 @@ It took almost three months to move the entire [[Jedi Order - Legends|Jedi Order
 
 Tekli was in attendance of the [[Wedding of Jagged Fel and Jaina Solo]].
 
+## Personality and Traits
+
+Tekli was a female Chadra-Fan, she was a small being at 1 meter in height with golden fur and black eyes. While quiet Tekli was firm in her beliefs and making suggestions during gatherings of the Jedi. She was a kind individual and a natural healer who did her best to keep the patients in her care alive regardless of the risks to herself, though she had a pragmatic side as she supported Anakin's final decision and helped him get Tahiri away knowing he was going to his death.[^0-4]
+
+## Powers and abilities
+
+Tekli was considered to be one of the weakest Jedi of the Order in terms of Force ability but was amongst their most skilled healers, her abilities having helped keep Anakin Solo alive longer than her should have been during the Mission to Myrkr.[^0-4] Later during the Dark Nest Crisis her abilities helped save the lives of many Kiliks.[^5]
+
 ## Appearances
 
 - *[[The New Jedi Order - Balance Point|The New Jedi Order: Balance Point]]* (First appearance)
@@ -152,6 +160,8 @@ Tekli was in attendance of the [[Wedding of Jagged Fel and Jaina Solo]].
 [^CSWE-1]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 228 ("Tekli")
 [^Abyss-2]: *[[Fate of the Jedi - Abyss|Fate of the Jedi: Abyss]]*
 [^Destiny-s-Way-3]: *[[The New Jedi Order - Destiny's Way|The New Jedi Order: Destiny's Way]]*
+[^0-4]: [[The New Jedi Order - Star by Star|The New Jedi Order: Star by Star]]
+[^5]: [[Dark Nest I - The Joiner King|Dark Nest I: The Joiner King]]
 
 In other languages
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Garwian Unity organizations"
+aliases:
+  - "Category:Garwian Unity organizations"
+source: "https://starwars.fandom.com/wiki/Category:Garwian_Unity_organizations"
+revision: 11747997
+archived: 2026-12-21
+categories:
+  - "[[Category - Garwian Unity]]"
+  - "[[Category - Organizations by affiliation]]"
+  - "[[Category - Unknown Regions organizations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Garwian Unity organizations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

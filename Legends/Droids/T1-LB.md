@@ -3,8 +3,8 @@ title: "T1-LB"
 aliases:
   - "Elbee"
 source: "https://starwars.fandom.com/wiki/T1-LB"
-revision: 15806683
-archived: 2026-12-03
+revision: 15893515
+archived: 2026-12-21
 categories:
   - "[[Category - Droids of the Jedi Order]]"
   - "[[Category - Droids with masculine programming]]"
@@ -154,7 +154,7 @@ Since the LB designation indicates the primary function of this particular subty
 [^KotOR20-19]: [[Knights of the Old Republic 20|*Knights of the Old Republic* 20]]
 [^KotOR21-20]: [[Knights of the Old Republic 21|*Knights of the Old Republic* 21]]
 [^KotOR-41-21]: [[Knights of the Old Republic 41|*Knights of the Old Republic* 41]]
-[^Faraway-Star-Wars-Knights-of-the-Old-Republic-7-22]: [*Star Wars: Knights of the Old Republic #7*](https://www.farawaypress.com/comics/swknights/swkotor07.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921065036/https://www.farawaypress.com/comics/swknights/swkotor07.html)) |
+[^Faraway-Star-Wars-Knights-of-the-Old-Republic-7-22]: [*Star Wars: Knights of the Old Republic #7*](https://www.farawaypress.com/comics/swknights/swkotor07.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921065036/https://www.farawaypress.com/comics/swknights/swkotor07.html)) |
 | --- |
 
 In other languages

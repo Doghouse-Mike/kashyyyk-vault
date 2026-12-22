@@ -1,8 +1,8 @@
 ---
 title: "Bombard"
 source: "https://starwars.fandom.com/wiki/Bombard"
-revision: 15445994
-archived: 2026-12-02
+revision: 15890198
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starships of the Galactic Empire]]"
@@ -67,7 +67,7 @@ The ***Bombard*** was a [[Victory-class Star Destroyer - Legends|*Victory*-class
 
 Commanded by [[Captain - Legends|Captain]] [[Alistar Dadefra]], this ship, along with her sister ship [[Crusader (Victory-class)|*Crusader*]], destroyed the [[Eyttyrmin Batiiv]] pirate armada at the [[Battle of Khuiumin]]. At [[Courkrus|Khuiumin]], Dadefra ordered the *Bombard* into the thick of the pirate fleet. The ship first used its [[Tractor beam - Legends|tractor beams]] to shield itself with enemy [[CR90 corvette - Legends|corvettes]], before deploying [[Zero-G assault stormtrooper|spacetroopers]] to capture those ships. The shock of seeing their own ships turned against them, along with the *Bombard's* jamming, sent the pirates into disarray, making them easy to destroy.
 
-The [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] planted an [[Espionage droid|espionage droid]] onboard the *Bombard*.[^RASB2-3]
+The [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] planted an [[Espionage droid - Legends|espionage droid]] onboard the *Bombard*.[^RASB2-3]
 
 ## Appearances
 

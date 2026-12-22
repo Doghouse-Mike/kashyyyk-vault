@@ -1,15 +1,30 @@
 ---
 title: "Category:House of Organa"
+aliases:
+  - "Category:House of Organa"
+source: "https://starwars.fandom.com/wiki/Category:House_of_Organa"
+revision: 15476292
+archived: 2026-12-21
+categories:
+  - "[[Category - Ancient Houses]]"
+  - "[[Category - Great Houses of Alderaan]]"
+  - "[[Category - Royalty]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[House of Organa]] and [[House of Organa - Legends|House of Organa/Legends]].
 
-# House of Organa
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Casa_de_Organa)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Famille_Organa)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%90%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%AE%E1%83%9A%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Organa_Hanesi)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%94%D1%96%D0%BC_%D0%9E%D1%80%D2%91%D0%B0%D0%BD%D0%B0)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (71)
+## Pages in this category (73)
 
 - [[Agira]]
 - [[All-Terrain Attack Vehicle]]
@@ -21,6 +36,8 @@ tags:
 - [[Breha Organa]]
 - [[Breha Organa - Legends|Breha Organa/Legends]]
 - [[Castle Organa]]
+- [[Category - House of Organa servants|Category:House of Organa servants]]
+- [[Category - House Organa military personnel|Category:House Organa military personnel]]
 - [[Celly Organa]]
 - [[Celly Organa - Legends|Celly Organa/Legends]]
 - [[Charle Remmot Organa]]

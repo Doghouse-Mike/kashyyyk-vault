@@ -1,11 +1,17 @@
 ---
 title: "Category:Carvandir sector locations"
+aliases:
+  - "Category:Carvandir sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Carvandir_sector_locations"
+revision: 14923874
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Carvandir sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Hapes Consortium locations"
+aliases:
+  - "Category:Hapes Consortium locations"
+source: "https://starwars.fandom.com/wiki/Category:Hapes_Consortium_locations"
+revision: 12418327
+archived: 2026-12-21
+categories:
+  - "[[Category - Hapes Consortium]]"
+  - "[[Category - Locations by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hapes Consortium locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

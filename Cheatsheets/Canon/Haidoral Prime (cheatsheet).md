@@ -57,7 +57,7 @@ tags:
 
 > [!tip] Trade & places
 > **Major cities:** [[Haidoral Administrative Center One]]  
-> **Points of interest:** [[Governor's mansion]]  
+> **Points of interest:** [[Governor's mansion (2)]]  
 
 ## Through the eras
 

@@ -1,11 +1,21 @@
 ---
 title: "Category:Cut content from Star Wars: The Old Republic"
+aliases:
+  - "Category:Cut content from Star Wars: The Old Republic"
+source: "https://starwars.fandom.com/wiki/Category:Cut_content_from_Star_Wars:_The_Old_Republic"
+revision: 14074050
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars - The Old Republic]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Cut content from *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 
-# Cut content from Star Wars: The Old Republic
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kesilmi%C5%9F_Star_Wars:_The_Old_Republic_i%C3%A7erikleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

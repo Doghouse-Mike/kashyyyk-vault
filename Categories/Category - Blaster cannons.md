@@ -1,15 +1,25 @@
 ---
 title: "Category:Blaster cannons"
+aliases:
+  - "Category:Blaster cannons"
+source: "https://starwars.fandom.com/wiki/Category:Blaster_cannons"
+revision: 15622328
+archived: 2026-12-21
+categories:
+  - "[[Category - Blaster weaponry]]"
+  - "[[Category - Energy cannons]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Blaster cannons
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%9A%E1%83%90%E1%83%A1%E1%83%A2%E1%83%94%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A5%E1%83%95%E1%83%94%E1%83%9B%E1%83%94%E1%83%AE%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Canh%C3%B5es_de_blaster)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Blaster_toplar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (34)
+## Pages in this category (39)
 
 - [[Antipersonnel 'just let 'em run away' gun|Antipersonnel "just let 'em run away" gun]]
 - [[Autoblaster]]
@@ -18,6 +28,11 @@ tags:
 - [[Bp.2 anti-infantry turret]]
 - [[Bp.4 anti-vehicle turret]]
 - [[Bp.5 anti-aircraft turret]]
+- [[Category - Personal blaster cannons|Category:Personal blaster cannons]]
+- [[Category - Repeating blaster cannons|Category:Repeating blaster cannons]]
+- [[Category - Sentinel's heavy repeating blasters|Category:Sentinel's heavy repeating blasters]]
+- [[Category - Starship-mounted blaster cannons|Category:Starship-mounted blaster cannons]]
+- [[Category - Vehicle-mounted blaster cannons|Category:Vehicle-mounted blaster cannons]]
 - [[Corellian target-assist blaster defense turret]]
 - [[CR-1 blast cannon]]
 - [[Dual Cannon]]

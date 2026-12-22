@@ -3,8 +3,8 @@ title: "John R. Mullaney"
 aliases:
   - "John Mullaney"
 source: "https://starwars.fandom.com/wiki/John_R._Mullaney"
-revision: 15870321
-archived: 2026-12-02
+revision: 15891248
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars artists]]"
 kind: "People"
@@ -28,8 +28,8 @@ tags:
 
 ## Notes and references
 
-[^Personal-Site-1]: [Official website](https://www.thetopdraw.com/) ([backup link](https://web.archive.org/web/20260927130645/https://www.thetopdraw.com/))
+[^Personal-Site-1]: [Official website](https://www.thetopdraw.com) ([backup link](https://web.archive.org/web/20260927130645/https://www.thetopdraw.com))
 
 ## External links
 
-- [Official website](https://www.thetopdraw.com/) ([backup link](https://web.archive.org/web/20260927130645/https://www.thetopdraw.com/))
+- [Official website](https://www.thetopdraw.com) ([backup link](https://web.archive.org/web/20260927130645/https://www.thetopdraw.com))

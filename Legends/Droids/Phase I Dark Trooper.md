@@ -5,8 +5,8 @@ aliases:
   - "Phase I dark trooper"
   - "Phase One Dark Trooper"
 source: "https://starwars.fandom.com/wiki/Phase_I_Dark_Trooper"
-revision: 15786953
-archived: 2026-12-02
+revision: 15894204
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Trooper models]]"
   - "[[Category - Imperial Department of Military Research products]]"
@@ -45,7 +45,7 @@ tags:
 > | Gender | [[Gender - Legends\|Masculine programming]] |
 > | Sensor color | Black |
 > | Armament | [[Vibroblade - Legends\|Vibroblade]] |
-> | Equipment | [[Deflector shield - Legends\|Blast shield]] |
+> | Equipment | [[Blast shield - Legends\|Blast shield]] |
 > | **Chronological and political information** | |
 > | Affiliation | • [[Galactic Empire - Legends\|Galactic Empire]]<br>• [[Dark Trooper Project]] |
 > | Date introduced | [[0 ABY - Legends\|0 ABY]] |
@@ -57,7 +57,7 @@ The **Phase I Dark Trooper** was the first model in the [[Dark Trooper - Legends
 
 ![Phase I .|120](https://static.wikia.nocookie.net/starwars/images/f/f3/DarkTrooper1_egtd.png/revision/latest/scale-to-width-down/800)
 
-Phase I schematics.
+Phase I [[Category - Technical drawing images|schematics]].
 
 The [[Droid - Legends|droid]] was little more than a skeletal frame equipped with a [[Vibrosword - Legends|vibrosword]] attached to its right arm and a [[Blast shield - Legends|blast shield]] on its left, plus basic [[Artificial intelligence - Legends|artificial intelligence]].
 

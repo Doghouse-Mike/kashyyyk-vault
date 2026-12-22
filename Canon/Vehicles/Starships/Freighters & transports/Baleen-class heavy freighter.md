@@ -1,8 +1,8 @@
 ---
 title: "Baleen-class heavy freighter"
 source: "https://starwars.fandom.com/wiki/Baleen-class_heavy_freighter"
-revision: 15808589
-archived: 2026-12-02
+revision: 15895335
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Corellian Engineering Corporation products]]"

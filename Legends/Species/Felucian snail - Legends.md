@@ -3,8 +3,8 @@ title: "Felucian snail/Legends"
 aliases:
   - "Felucian snail/Legends"
 source: "https://starwars.fandom.com/wiki/Felucian_snail/Legends"
-revision: 15684864
-archived: 2026-12-02
+revision: 15888072
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Felucia]]"
   - "[[Category - Creatures of unspecified biology]]"
@@ -52,6 +52,10 @@ tags:
 ## Appearances
 
 - *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]*
+
+## Sources
+
+- *[[The Art and Making of Star Wars - The Force Unleashed|The Art and Making of Star Wars: The Force Unleashed]]* (Picture only)
 
 ## Notes and references
 

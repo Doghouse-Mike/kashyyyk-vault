@@ -1,18 +1,29 @@
 ---
 title: "Category:Golan Arms products"
+aliases:
+  - "Category:Golan Arms products"
+source: "https://starwars.fandom.com/wiki/Category:Golan_Arms_products"
+revision: 11964003
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Golan Arms - Legends|Golan Arms]].
 
-# Golan Arms products
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Produkte_von_Golan_Waffenbau)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (46)
+## Pages in this category (48)
 
 - [[Blister blaster]]
 - [[C - AF.9|C/AF.9]]
+- [[Category - Golan defense platform models|Category:Golan defense platform models]]
+- [[Category - Golan space colonies|Category:Golan space colonies]]
 - [[CR-1 blaster cannon - Legends|CR-1 blaster cannon/Legends]]
 - [[DF .1 Spray Blaster]]
 - [[DF .9 Mobile Emplacement Gun]]

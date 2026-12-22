@@ -3,8 +3,8 @@ title: "Fiony Vold"
 aliases:
   - "Fiony"
 source: "https://starwars.fandom.com/wiki/Fiony_Vold"
-revision: 15881054
-archived: 2026-12-02
+revision: 15898111
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -29,7 +29,7 @@ tags:
 > ―Lorya Rewn, in an interview with Corwi Selgrothe
 >
 
-**Fiony Vold** was the [[Gender|sister]] of [[Alliance to Restore the Republic|Rebel Alliance]] [[Rebel pilot|pilot]] [[Tervus Vold]]. After Vold was [[Death|killed]] prior to the [[Battle of Yavin]], his fellow [[Pilot|pilot]] [[Lorya Rewn]] decided to write to Fiony to tell her how Tervus had looked after them. Fiony responded, and the two shared their grief over Tervus and maintained contact throughout the [[Galactic Civil War]]. After the end of the war in [[5 ABY]], Rewn spoke about their messages with Fiony in an interview with the [[Holojournalist|holojournalist]] [[Corwi Selgrothe]]. Following the interview, Fiony and Rewn planned to meet for the first time on a date.
+**Fiony Vold** was the [[Gender|sister]] of [[Alliance to Restore the Republic|Rebel Alliance]] [[Rebel pilot|pilot]] [[Tervus Vold]]. After Tervus' [[Death|death]] prior to the [[Battle of Yavin]], his fellow [[Pilot|pilot]] [[Lorya Rewn]] decided to write to Fiony to tell her how Tervus had looked after them. Fiony responded, and the two shared their grief over Tervus, maintaining contact throughout the [[Galactic Civil War]]. After the [[Battle of Jakku|end]] of the war in [[5 ABY]], Rewn spoke about their messages with Fiony in an interview with the [[Holojournalist|holojournalist]] [[Corwi Selgrothe]]. Following the interview, Fiony and Rewn planned to meet for the first time on a date.
 
 ## Biography
 
@@ -45,9 +45,9 @@ tags:
 
 Wedge Antilles (pictured) included an interview mentioning Fiony Vold in *Star Pilots: A History of Space Combat*.
 
-Fiony Vold was a [[Gender|female]] individual who was the sister of [[Alliance to Restore the Republic|Rebel Alliance]] [[Rebel pilot|pilot]] [[Tervus Vold]]. Tervus often spoke to his friend and fellow [[Pilot|pilot]] [[Lorya Rewn]] about Fiony and his home on the [[Planet|planet]] [[Coruscant]]. After Tervus was [[Death|killed]] during a mission prior to the [[Battle of Yavin]], Rewn, who was about the same age as Fiony, decided to write to her and tell her that Tervus had looked after them in the same way he had tried to look after Fiony. Fiony sent a reply, and although she was upset, she and Rewn stayed in contact throughout the [[Galactic Civil War]]. Rewn had no one else to write to due their family disowning them, and so wrote to Fiony whenever they could. Both Fiony and Rewn were grieving Tervus, and Rewn felt good about being able to share that.[^Pilots-1]
+Fiony Vold was a [[Gender|female]] individual and the sister of [[Alliance to Restore the Republic|Rebel Alliance]] [[Rebel pilot|pilot]] [[Tervus Vold]]. Tervus often spoke to his friend and fellow [[Pilot|pilot]] [[Lorya Rewn]] about Fiony and his home on the [[Planet|planet]] [[Coruscant]]. After Tervus was [[Death|killed]] during a mission prior to the [[Battle of Yavin]], Rewn, who was about the same age as Fiony, decided to write to her and tell her that Tervus had looked after them in the same way he had tried to look after his sister. Fiony sent a reply, and although upset, she stayed in contact with Rewn throughout the [[Galactic Civil War]]. Rewn had no one else to write to due their family disowning them, and so wrote to Fiony whenever they could. Both Fiony and Rewn were grieving Tervus, and Rewn felt good about being able to share the grief.[^Pilots-1]
 
-After the war ended[^Pilots-1] in [[5 ABY]],[^Timelines-2] Rewn spoke about their messages with Fiony in an interview with the [[Holojournalist|holojournalist]] [[Corwi Selgrothe]] and revealed that they and Fiony planned to go on a date and meet for the first time after the interview. The interview was intended to be used at the exhibition [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] at the [[Museum for Galactic Conflict|Museum of Galactic Conflict]] on Coruscant. However, the exhibition's funding was pulled, resulting in the interview going unpublished until after the [[Battle of Exegol]][^Pilots-1] in [[35 ABY]],[^Timelines-2] when former Alliance pilot [[Wedge Antilles]] included it in his [[Book|book]], also titled [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]], written with the help of the [[Protocol droid|protocol droid]] [[M-3PO (Emtrey)|M-3PO]].[^Pilots-1]
+After the war [[Battle of Jakku|ended]][^Pilots-1] in [[5 ABY]],[^Timelines-2] Rewn spoke about their messages with Fiony in an interview with the [[Holojournalist|holojournalist]] [[Corwi Selgrothe]] and revealed that they and Fiony planned to go on a date and meet for the first time after the interview. The interview was intended to be used at the exhibition [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] at the [[Museum for Galactic Conflict|Museum of Galactic Conflict]] on Coruscant. However, the exhibition's funding was pulled, resulting in the interview going unpublished until after the [[Battle of Exegol]][^Pilots-1] in [[35 ABY]],[^Timelines-2] when former Alliance pilot [[Wedge Antilles]] included it in his [[Book|book]], also titled [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]], written with the help of the [[Protocol droid|protocol droid]] [[M-3PO (Emtrey)|M-3PO]].[^Pilots-1]
 
 ## Behind the scenes
 

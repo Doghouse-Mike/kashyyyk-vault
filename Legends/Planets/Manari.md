@@ -1,8 +1,8 @@
 ---
 title: "Manari"
 source: "https://starwars.fandom.com/wiki/Manari"
-revision: 15179412
-archived: 2026-12-02
+revision: 15906046
+archived: 2026-12-21
 categories:
   - "[[Category - Brevost sector locations]]"
   - "[[Category - Galactic Empire planets]]"
@@ -36,7 +36,7 @@ tags:
 > | **Societal information** | |
 > | Affiliation | [[Galactic Empire - Legends\|Galactic Empire]][^TEGtW-3] |
 
-**Manari** was a [[Planet - Legends|planet]] in the [[Manari system - Legends|Manari system]] of the [[Brevost sector - Legends|Brevost sector]],[^EAOC-1] one of the [[Trailing Sectors - Legends|Trailing Sectors]][^Region-2] in the [[Expansion Region - Legends|Expansion Region]].[^EAOC-1] During the [[Time - Legends|time]] of the [[Great Galactic War]] between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]], Manari was ruled by tradition-bound leaders who had a very delicate [[Politics - Legends|political]] etiquette.[^Crew-Mission-4] In [[19 BBY - Legends|19.5 BBY]],[^Date-5] during the [[Clone Wars - Legends|Clone Wars]] between the Republic and the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]], Republic forces fought in the [[Battle of Manari]] against an anti-Republic force. [[Jedi General - Legends|Jedi General]] [[Roan Shryne]] lost [[Roan Shryne's second Padawan|his second Padawan]] during the battle and as a result, the [[Jedi Master - Legends|Jedi Master]] became disillusioned about the war and lost hope in the [[Jedi Council - Legends|Jedi Council]].[^DL-6] After the end of the war, Manari was part of the Republic's successor regime, the [[Galactic Empire - Legends|Galactic Empire]].[^TEGtW-3]
+**Manari** was a [[Planet - Legends|planet]] in the [[Manari system - Legends|Manari system]] of the [[Brevost sector - Legends|Brevost sector]],[^EAOC-1] one of the [[Trailing Sectors - Legends|Trailing Sectors]][^Region-2] in the [[Expansion Region - Legends|Expansion Region]].[^EAOC-1] During the [[Time - Legends|time]] of the [[Great Galactic War]] between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]], Manari was ruled by tradition-bound leaders who had a very delicate [[Politics - Legends|political]] etiquette.[^Crew-Mission-4] In [[19 BBY - Legends|19.5 BBY]],[^Date-5] during the [[Clone Wars - Legends|Clone Wars]] between the Republic and the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]], Republic forces fought in the [[Battle of Manari]] against an anti-Republic force. [[Jedi General - Legends|Jedi General]] [[Roan Shryne - Legends|Roan Shryne]] lost [[Roan Shryne's second Padawan|his second Padawan]] during the battle and as a result, the [[Jedi Master - Legends|Jedi Master]] became disillusioned about the war and lost hope in the [[Jedi Council - Legends|Jedi Council]].[^DL-6] After the end of the war, Manari was part of the Republic's successor regime, the [[Galactic Empire - Legends|Galactic Empire]].[^TEGtW-3]
 
 ## Behind the scenes
 

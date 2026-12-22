@@ -1,11 +1,17 @@
 ---
 title: "Category:Takodana food"
+aliases:
+  - "Category:Takodana food"
+source: "https://starwars.fandom.com/wiki/Category:Takodana_food"
+revision: 14098672
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Takodana food
+Food and beverages found on [[Takodana]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

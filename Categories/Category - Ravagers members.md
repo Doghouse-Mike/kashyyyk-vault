@@ -1,11 +1,21 @@
 ---
 title: "Category:Ravagers members"
+aliases:
+  - "Category:Ravagers members"
+source: "https://starwars.fandom.com/wiki/Category:Ravagers_members"
+revision: 12316919
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Pirates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Ravagers]].
 
-# Ravagers members
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%87apulcular_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

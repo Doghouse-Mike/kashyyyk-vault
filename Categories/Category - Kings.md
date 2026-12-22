@@ -1,15 +1,27 @@
 ---
 title: "Category:Kings"
+aliases:
+  - "Category:Kings"
+source: "https://starwars.fandom.com/wiki/Category:Kings"
+revision: 12285618
+archived: 2026-12-22
+categories:
+  - "[[Category - Males]]"
+  - "[[Category - Monarchs]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[King|kings]].
 
-# Kings
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%94%E1%83%A4%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Krallar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (101)
+## Pages in this category (104)
 
 - [[A'lbaran]]
 - [[Actavarus III]]
@@ -26,6 +38,9 @@ tags:
 - [[Blackart]]
 - [[Caled Galfridian]]
 - [[Cana]]
+- [[Category - Kings of Cron|Category:Kings of Cron]]
+- [[Category - Kings of Mon Cala|Category:Kings of Mon Cala]]
+- [[Category - Sith kings|Category:Sith kings]]
 - [[Chai (king)]]
 - [[Cleroff]]
 - [[Dahon Indupar]]

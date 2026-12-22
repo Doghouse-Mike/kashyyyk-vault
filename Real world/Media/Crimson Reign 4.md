@@ -1,8 +1,8 @@
 ---
 title: "Crimson Reign 4"
 source: "https://starwars.fandom.com/wiki/Crimson_Reign_4"
-revision: 15834159
-archived: 2026-12-02
+revision: 15885537
+archived: 2026-12-21
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -163,7 +163,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Pit of Kerang\|Dark side hellscape]] (Indirect mention only)   - [[Mid Rim Territories]] (In flashback(s))     - [[Varnak]] (In flashback(s))   - [[Outer Rim Territories]]     - [[Atravis sector]]       - [[Mustafar system]]         - [[Mustafar]]           - [[Gahenn Plains]]             - [[Fortress Vader]]             - [[Sith cave]]         - [[Priate]] |
+| - [[The galaxy]]   - [[Mid Rim Territories]] (In flashback(s))     - [[Varnak]] (In flashback(s))   - [[Outer Rim Territories]]     - [[Atravis sector]]       - [[Mustafar system]]         - [[Mustafar]]           - [[Gahenn Plains]]             - [[Fortress Vader]]             - [[Sith cave]]         - [[Priate]]   - [[Pit of Kerang]] (Indirect mention only) |
 | --- |
 
 Organizations and titles

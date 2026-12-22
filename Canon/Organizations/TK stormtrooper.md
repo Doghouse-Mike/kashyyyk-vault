@@ -3,8 +3,8 @@ title: "TK stormtrooper"
 aliases:
   - "TK trooper"
 source: "https://starwars.fandom.com/wiki/TK_stormtrooper"
-revision: 15844248
-archived: 2026-12-03
+revision: 15906354
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire stormtrooper variants]]"
@@ -86,7 +86,21 @@ Clone commandos clandestinely trained TK stormtrooper recruits.
 
 With the non-clone soldiers effectiveness proven through the victory on Onderon, a hidden [[Imperial Base on Daro|Imperial training facility]] was established on the planet [[Daro]] that contained the first thousand non-clone stormtroopers in secret,[^War-Mantle-1] without the [[Imperial Senate]]'s knowledge,[^Truth-and-Consequences-12] who were recruited from across the galaxy[^War-Mantle-1] and represented its first wave, and were trained by elite [[Clone commando|clone commandos]] like Captain [[Gregor|CC-5576]] "Gregor."[^Gregor-databank-13] In the early weeks of the Imperial era, six TK stormtroopers were present aboard the *[[Harrow]]*, an Imperial[^Master-of-Evil-14] [[Victory-class Star Destroyer|*Victory*-class Star Destroyer]].[^RitR-15] in the [[Orbit|orbit]] of [[Therezar]]. There, they formed a security detail to receive ST-295, the damaged *Theta*-class T-4a shuttle of the [[Dark Lord of the Sith]] [[Anakin Skywalker|Darth Vader]] and the survivors of his [[Shadow Platoon]], a clone trooper unit that served under Vader and [[Clone Commander]] [[Appo]], after a skirmish on Etti IV.[^Master-of-Evil-14]
 
+![TK stormtroopers in training on Umbara were ambushed by insurgents after their clone instructor chose to defect.|250](https://static.wikia.nocookie.net/starwars/images/2/21/RexAndHawksAttackBakersSquad-SWZC.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> TK stormtroopers in training on Umbara were ambushed by insurgents after their clone instructor chose to defect.
+
+TK stormtroopers in training on Umbara were ambushed by insurgents after their clone instructor chose to defect.
+
 On Daro, Gregor would eventually become disillusioned with the Imperial cause and would attempt to defect and fled the Imperial installation but was caught and imprisoned. Clone Force 99, employed by another rogue clone, [[Rex]], would later infiltrate the base and extract Gregor from captivity. As the rogue clones ran through the facility's hallways, squads of TK stormtroopers, led by their clone commando instructors, attempted to harry their progress. Gregor would later comment that, while the troopers were not as skilled as their clone predecessors, there would be an endless supply of them as they were recruited from all across the galaxy.[^War-Mantle-1] Similarly on the planet of [[Umbara]], another training facility was set up where [[Clone Lieutenant]] [[Baker]] would lead units of TK stormtroopers on training maneuvers through the Umbaran jungle. Though like Gregor, Baker would eventually become disillusioned with his work for the Empire and call upon Rex's [[Clone Underground]] to help extract him. Employing the help of [[Zero Company]], Rex and his mercenaries would assault the training facility and free Baker after battling his TK stormtrooper, grenadier, and sharpshooter recruits.[^ZeroCompany-16]
+
+![TK stormtroopers were deployed on Kamino alongside Elite Squad Troopers prior to the cloning facility's destruction.|250](https://static.wikia.nocookie.net/starwars/images/1/1c/RampartFaceHunter-RtK.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> TK stormtroopers were deployed on Kamino alongside Elite Squad Troopers prior to the cloning facility's destruction.
+
+TK stormtroopers were deployed on Kamino alongside Elite Squad Troopers prior to the cloning facility's destruction.
 
 With the continued progress of Project-War Mantle, the Empire would eventually terminate its contract with the Kaminoans, officially shutting down the clone trooper program. Just as Lama Su had feared, the Empire would not allow the cloners to continue their operations and quickly moved to extract their cloning technology. After all clone troopers had been reassigned off-world, squads of TK stormtroopers were deployed to gather and extract the Kaminoans' cloning equipment. Once the facilities had been cleared, a fleet of [[Venator-class Star Destroyer|*Venator*-class Star Destroyers]] bombarded [[Tipoca City]],[^Return-to-Kamino-17] as well as other Kaminoan facilities across the planet.[^Kamino-Lost-18]
 
@@ -205,10 +219,6 @@ TK stormtroopers under Lieutenant Blake led the hunt for the renegade Sith Lord 
 
 Sometime between [[17 BBY]] and around [[13 BBY]],[^ShadowLordDate-37] TK stormtroopers were deployed to the Mid Rim world of [[Janix]] after [[2B0T]] "Two Boots" alerted the Galactic Empire of the renegade Sith Lord [[Maul]] after a ambush from [[Brander Lawson]] and the [[Tactical Defense Force]] failed to catch him and his [[Shadow Collective]] operatives. They were led by Lieutenant [[Blake]], who took over the investigation and had the planet locked down. In the [[Train|train]] station, [[Jedi Master]] [[Eeko-Dio Daki]] and his [[Padawan]] [[Devon Izara]] ran into a TK stormtrooper asking for identification, but the [[Mosyk]] used a Jedi [[Mind trick]] to let them pass peacefully, though [[TK-0228]] admonished his fellow trooper for falling victim to it, and chased the fugitive Jedi until they hid, causing the trooper to call it in to the [[Inquisitor]] [[Marrok|First Brother]].[^Chapter5-36] Shortly after, a [[Stormtrooper Commander|TK stormtrooper sergeant]] led his troopers in a raid on [[Rheena Sul]]'s [[Rheena Sul's office|office]] in her [[Casino|casino]], where Daki and Izara were seeking refugee along with Brander Lawson and his [[Rylee Lawson|son]]. The group got separated with Lawson and Daki fighting the TK stormtroopers, while Rylee and Izara encountered the First Brother, narrowly avoiding him when they went to a [[Train|train]] tunnel where Maul rescued the two from the Inquisitor and Izara cutted the connection clamp between the [[Hovertrain|hovertrain]].[^Chapter6-38]
 
-As the Empire further took control of [[Janix city]], many TK troopers marched through the streets and several of them inspected the train where the connection clamp was cut. A TK stormtrooper informed the First Brother that a [[Phi-class shuttle|transport]] was soon to arriving on Janix with another Inquisitor, known as the [[Eleventh Brother]] for backup. Many TK stormtroopers fought the Shadow Collective in their new safe house in Sector Two-X. While Izara and Maul's forces manage to escape, the TK stormtroopers manage to capture Rylee and took him back to the [[Janix Civil Defense HQ]]. That night, many TK stormtroopers and the Inquisitors ambushed Maul's forces from reaching their ship, the [[Hex (Kom'rk-class)|*Hex*]], in Janix's forests. Maul's forces engaged the TK troopers, with Spybot throwing a trooper and the LAATi gunships deploying more troops. Three [[Mandalorian super commando|Mandalorian super commandos]], including [[Kebris]], attempted to flee on the *Hex*, but were shot down by 2 LAATi [[Gunship|gunships]]. Maul's forces also lost [[Scorn]] who attempted to help Maul fight the Inquisitors but was killed and his forces were forced to retreat back into the tunnels.[^Chapter7-39]
-
-At the Janix Civil Defense HQ, [[Lieutenant]] Blake lead several TK stormtroopers to capture the fugitives. Two-Boots learned from officer [[Wade]] that [[Chief]] [[Klyce]] is dead and there was never going to be an investigation, which motivated Two-Boots to rescue Rylee. Before he made it out the doors, two TK stormtroopers stopped him but Two-Boots [[Stun|stunned]] the two before stunning two more and exited. Upon exiting, Two-Boots and Rylee met with Lawson and Daki, but more TK stormtroopers exited before Izara entered on a stolen [[Landspeeder|landspeeder]]. Several TK stormtroopers gave a chase on [[Speeder bike|speeder bikes]] but were quickly defeated, with one being crashed into a LAATi gunship.[^Chapter8-40]
-
 ![TK stormtroopers emerged as the first generation of recruited troopers in the Empire.|300](https://static.wikia.nocookie.net/starwars/images/1/12/TKTroopers-MaulShadowLord.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
@@ -216,9 +226,20 @@ At the Janix Civil Defense HQ, [[Lieutenant]] Blake lead several TK stormtrooper
 
 TK stormtroopers emerged as the first generation of recruited troopers in the Empire.
 
+As the Empire further took control of [[Janix city]], many TK troopers marched through the streets and several of them inspected the train where the connection clamp was cut. A TK stormtrooper informed the First Brother that a [[Phi-class shuttle|transport]] was soon to arriving on Janix with another Inquisitor, known as the [[Eleventh Brother]] for backup. Many TK stormtroopers fought the Shadow Collective in their new safe house in Sector Two-X. While Izara and Maul's forces manage to escape, the TK stormtroopers manage to capture Rylee and took him back to the [[Janix Civil Defense HQ]]. That night, many TK stormtroopers and the Inquisitors ambushed Maul's forces from reaching their ship, the [[Hex (Kom'rk-class)|*Hex*]], in Janix's forests. Maul's forces engaged the TK troopers, with Spybot throwing a trooper and the LAATi gunships deploying more troops. Three [[Mandalorian super commando|Mandalorian super commandos]], including [[Kebris]], attempted to flee on the *Hex*, but were shot down by 2 LAATi [[Gunship|gunships]]. Maul's forces also lost [[Scorn]] who attempted to help Maul fight the Inquisitors but was killed and his forces were forced to retreat back into the tunnels.[^Chapter7-39]
+
+At the Janix Civil Defense HQ, [[Lieutenant]] Blake lead several TK stormtroopers to capture the fugitives. Two-Boots learned from officer [[Wade]] that [[Chief]] [[Klyce]] is dead and there was never going to be an investigation, which motivated Two-Boots to rescue Rylee. Before he made it out the doors, two TK stormtroopers stopped him but Two-Boots [[Stun|stunned]] the two before stunning two more and exited. Upon exiting, Two-Boots and Rylee met with Lawson and Daki, but more TK stormtroopers exited before Izara entered on a stolen [[Landspeeder|landspeeder]]. Several TK stormtroopers gave a chase on [[Speeder bike|speeder bikes]] but were quickly defeated, with one being crashed into a LAATi gunship.[^Chapter8-40]
+
 Several TK stormtroopers were with the Inquisitors and Blake in an empty warehouse where Sul was waiting for the group to escape on a [[Transport|transport]]. Sul secretly alerted the group and upon seeing the [[Turbolift|turbolift]] empty, Sul fought several stormtroopers, taking one of their [[Blaster carbine|blaster carbines]] and blowing up the transport's engines, causing an explosion that incapacitated Blake and several nearby stormtroopers, while Sul hid behind a crate.[^Chapter8-40]
 
 When the group agreed to team up with Maul, they went to a power station, where several TK stormtroopers guarded the entrance, along with an [[All Terrain Armored Cannon]] [[Walker|walker]]. After [[Spybot]] [[Sensor jammer|jammed]] the troopers' comms, the group defeated the troopers, while Rylee stunning a trooper on a speeder bike. The fugitives then entered an underground passage. Soon after, many TK stormtroopers investigated the battle scene, and a TK Stormtrooper Commander informed both Inquisitors of the wreckage.[^Chapter9-41]
+
+![TK stormtroopers reinforced the Inquisitorius during their effort to subdue Maul on Janix|300](https://static.wikia.nocookie.net/starwars/images/a/a9/WaitingForTheElevator-MSL8.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> TK stormtroopers reinforced the Inquisitorius during their effort to subdue Maul on Janix
+
+TK stormtroopers reinforced the Inquisitorius during their effort to subdue Maul on Janix
 
 Upon catching up with the fugitives, the TK stormtroopers engaged [[Rook Kast]], [[Icarus]], and three Mandalorian super commandos, while the Inquisitors fought Maul and the two Jedi. On the other side, the Lawsons, Two-Boots and [[Looti Vario]] exchanged fire with the stormtroopers on the other side of the [[Acid|acidic]] lake. After Kast and a commando reached the other side, a TK trooper killed one commando, causing his body fall near the lake. After the First Brother killed another commando, several TK troopers engaged Icarus, who used one of the troopers as a human shield. The TK troopers overwhelmed Icarus, who threw three [[Knife|knives]] at three of the TK stormtroopers, killing two, while the last one pulled the knife out. As two more stormtroopers approached Icarus, the [[Zabrak]] charged at the three troopers, pushing them in the acid along with himself. As Maul made it to the other side of the lake, the Eleventh Brother signaled the troopers not to open fire and as the fugitives left, the First Brother had a TK Stormtrooper Commander inform their [[Anakin Skywalker|master]] that the fugitives were heading his way.[^Chapter9-41]
 
@@ -347,4 +368,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/TK%E3%82%B9%E3%83%88%E3%83%BC%E3%83%A0%E3%83%88%E3%83%AB%E3%83%BC%E3%83%91%E3%83%BC)
 
 - Related categories:
-- TK stormtroopers
+- [[Category - TK stormtroopers|TK stormtroopers]]

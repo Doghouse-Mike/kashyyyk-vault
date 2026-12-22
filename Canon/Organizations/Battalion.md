@@ -3,8 +3,8 @@ title: "Battalion"
 aliases:
   - "Battalions"
 source: "https://starwars.fandom.com/wiki/Battalion"
-revision: 15874061
-archived: 2026-12-02
+revision: 15895470
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Organizational military units]]"
@@ -51,6 +51,8 @@ In the [[Grand Army of the Republic|Grand Army]] of the [[Galactic Republic]], a
 
 ## History
 
+### Old Republic and modern Republic Eras
+
 Battalions were used as organizing units for combat forces throughout [[Timeline of galactic history|galactic history]]. The [[Coruscant Revolutionary Battalion]] was a battalion active during the early [[Standard year|years]] of the [[Galactic Republic]],[^MOF-9] a government which was established between circa [[25,000 BBY]][^TheBook-16][^Falcon-26-17] to circa [[20,000 BBY]].[^Timelines-18] During the [[High Republic Era]], the [[Wookiee]] [[Tangor]] worked as a member of [[Supreme Coronet City Diplomat Protection]]. After he began working with the group[^Midnight-Horizon-19] in [[230 BBY]],[^Timelines-18] [[Padawan]] [[Ram Jomaram]] got the impression that Tangor would take on and cut through an entire battalion of attackers if she needed to in order to protect him, not only because it was her job but because she valued loyalty to the protection crew.[^Midnight-Horizon-19]
 
 ![Clone Commander Cody led the 212th Attack Battalion of the Grand Army of the Republic.|300](https://static.wikia.nocookie.net/starwars/images/4/45/CloneCommanderCody-Icons2027.png/revision/latest/scale-to-width-down/800)
@@ -62,13 +64,22 @@ Clone Commander Cody led the 212th Attack Battalion of the Grand Army of the Rep
 
 Both the [[Separatist Droid Army|armies]] of the [[Confederacy of Independent Systems]][^Ambush-20] and the Grand Army of the Galactic Republic deployed battalions of troops during the [[Clone Wars]].[^Episode-III-1] The Confederacy integrated [[DSD1 dwarf spider droid|DSD1 dwarf spider droids]] into their droid battalions.[^SWE-Tanks-Droids-21] At the start of the war[^Episode-II-22] in [[22 BBY]],[^Timelines-18] numerous[^Episode-II-22] clone battalions[^Timelines-18] assembled on the Republic [[Capital|capital]] [[Planet|world]] of [[Coruscant]] to prepare for deployment[^Episode-II-22] to battlefields across [[The galaxy|the galaxy]].[^Timelines-18] These clones moved as organized units and marched into [[Acclamator-class transgalactic military assault ship|*Acclamator*-class transgalactic military assault ships]] for their deployments.[^Episode-II-22] The deployment of these battalions was overseen by [[Supreme Chancellor]] [[Darth Sidious|Sheev Palpatine]] and several [[Senator|senators]], including [[Bail Prestor Organa|Bail Organa]].[^Timelines-18]
 
-The [[Imperial Army]] of the Galactic Empire made use of infantry battalions composed of stormtroopers[^SuperGraphic-12] and heavy battalions, which made use of armored cavalry such as [[All Terrain Armored Transport|All Terrain Armored Transports]], [[K79-S80 Imperial Troop Transport|Imperial Troop Transports]], and [[All Terrain Defense Pod|All Terrain Defense Pods]]. [[Galactic Empire|Imperial]] [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn's]] [[Unidentified armored division|armored division]] included heavy battalions, which served him during the [[Battle of Atollon]].[^Zero-Hour-4] The [[Alliance to Restore the Republic]] utilized standard infantry battalions[^Vader-Down-23] and maintenance battalions as part of its military organization. Wandering [[Technician|mechanics]] were always welcome in those meintenance units.[^Fully-Operational-5]
+Specific numbered battalions within the GAR included the [[9th Engineering Battalion]],[^Friends-6] [[13th Battalion|13th "Iron" Battalion]],[^Art-of-JFO-23] the [[41st Scout Battalion]] of the [[41st Elite Corps]], the [[104th Battalion|104th "Wolf Pack" Battalion]],[^Battlefront-II-24] the [[One-Eighty-Fourth Attack Battalion]],[^Dooku-Jedi-Lost-script-25] the [[187th Battalion]],[^Hasbro187-26] [[212th Attack Battalion]] of the [[7th Sky Corps]],[^BattlesthatChanged-27] the [[302nd Battalion]],[^Brotherhood-28] the [[442nd Siege Battalion]],[^BattlesthatChanged-27] and the [[501st Legion|501st Clone Battalion]], which transformed into the 501st Legion.[^Imperial-Troops-29] At some stage of the war, a Separatist battle droid battalion was deployed into the [[Battle on Arkax Station|battle]] for [[Arkax Station]][^WDSTKH-30] in the [[Inner Rim Territories]],[^Galaxy-Map-31] where they clashed with Republic forces, including at least two Jedi. The Jedi fought back against the droids and saved the lives of a young [[Wuher]], earning them his respect. However, the droid battalion had killed his parents, leaving him with a lifelong hatred of droids.[^WDSTKH-30]
 
-The [[Stormtrooper Corps (First Order)|Stormtrooper Corps]] of the [[First Order]] was composed of many battalions of [[First Order stormtrooper|First Order stormtroopers]], whose number were deployed into [[The galaxy|the galaxy]] after the [[Hosnian Cataclysm]]. As part of the advance, stormtrooper battalions were positioned aboard the [[Starship|starships]] of the [[First Order Navy]] and [[Garrison|garrisoned]] at strategic locations in the galaxy.[^Legacy-of-Vader-1-24] The First Order deployed a [[Unidentified TIE fighter battalion|TIE fighter battalion]] against the [[Resistance]] in a [[Skirmish over D'Qar|skirmish over D'Qar]].[^A-Quick-8]
+### Imperial and New Republic Eras
+
+> "*Random acts of insurrection are occurring constantly throughout the galaxy. There are whole armies, battalions that have no idea that they've already enlisted in the cause. Remember that the frontier of the Rebellion is everywhere.*"
+>
+> ―[[Karis Nemik]], *[[The Trail of Political Consciousness]]*
+>
+
+The [[Imperial Army]] of the Galactic Empire made use of infantry battalions composed of stormtroopers[^SuperGraphic-12] and heavy battalions, which made use of armored cavalry such as [[All Terrain Armored Transport|All Terrain Armored Transports]], [[K79-S80 Imperial Troop Transport|Imperial Troop Transports]], and [[All Terrain Defense Pod|All Terrain Defense Pods]]. [[Galactic Empire|Imperial]] [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn's]] [[Unidentified armored division|armored division]] included heavy battalions, which served him during the [[Battle of Atollon]].[^Zero-Hour-4] The [[Alliance to Restore the Republic]] utilized standard infantry battalions[^Vader-Down-33] and maintenance battalions as part of its military organization. Wandering [[Technician|mechanics]] were always welcome in those meintenance units.[^Fully-Operational-5]
+
+The [[Stormtrooper Corps (First Order)|Stormtrooper Corps]] of the [[First Order]] was composed of many battalions of [[First Order stormtrooper|First Order stormtroopers]], whose number were deployed into [[The galaxy|the galaxy]] after the [[Hosnian Cataclysm]]. As part of the advance, stormtrooper battalions were positioned aboard the [[Starship|starships]] of the [[First Order Navy]] and [[Garrison|garrisoned]] at strategic locations in the galaxy.[^Legacy-of-Vader-1-34] The First Order deployed a [[Unidentified TIE fighter battalion|TIE fighter battalion]] against the [[Resistance]] in a [[Skirmish over D'Qar|skirmish over D'Qar]].[^A-Quick-8]
 
 ## Behind the scenes
 
-According to the "[[Secrets of Spaceflight]]" section in [[Star Wars - Build the Millennium Falcon 93|*Star Wars: Build the Millennium Falcon* 93]][^Build93-25] and its update in [[Star Wars - Millennium Falcon 93|*Star Wars: Millennium Falcon* 93]], stormtrooper battalions were composed of 820 individuals[^Falcon93-26] whereas *[[Star Wars Super Graphic - A Visual Guide to a Galaxy Far, Far Away|Star Wars Super Graphic: A Visual Guide to a Galaxy Far, Far Away]]* gave the number of 800 stormtroopers per battalion.[^SuperGraphic-12]
+According to the "[[Secrets of Spaceflight]]" section in [[Star Wars - Build the Millennium Falcon 93|*Star Wars: Build the Millennium Falcon* 93]][^Build93-35] and its update in [[Star Wars - Millennium Falcon 93|*Star Wars: Millennium Falcon* 93]], stormtrooper battalions were composed of 820 individuals[^Falcon93-36] whereas *[[Star Wars Super Graphic - A Visual Guide to a Galaxy Far, Far Away|Star Wars Super Graphic: A Visual Guide to a Galaxy Far, Far Away]]* gave the number of 800 stormtroopers per battalion.[^SuperGraphic-12]
 
 ## Appearances
 
@@ -104,10 +115,20 @@ According to the "[[Secrets of Spaceflight]]" section in [[Star Wars - Build the
 [^Ambush-20]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
 [^SWE-Tanks-Droids-21]: "[[Droid Tanks and Vehicles, and Other Mechanicals]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^Episode-II-22]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^Vader-Down-23]: [[Vader Down 1|*Vader Down* 1]]
-[^Legacy-of-Vader-1-24]: [[Legacy of Vader 1|*Legacy of Vader* 1]]
-[^Build93-25]: [[Star Wars - Build the Millennium Falcon 93|*Star Wars: Build the Millennium Falcon* 93]] [[Secrets of Spaceflight|Secrets of Spaceflight: Military Command Structure]]
-[^Falcon93-26]: [[Star Wars - Millennium Falcon 93|*Star Wars: Millennium Falcon* 93]] [[Secrets of Spaceflight|Secrets of Spaceflight: Military Command and Naval Structure]]
+[^Art-of-JFO-23]: *[[The Art of Star Wars Jedi - Fallen Order|The Art of Star Wars Jedi: Fallen Order]]*
+[^Battlefront-II-24]: *[[Star Wars Battlefront II]]*
+[^Dooku-Jedi-Lost-script-25]: [[Dooku - Jedi Lost (script)|*Dooku: Jedi Lost* script]]
+[^Hasbro187-26]: *[[Star Wars - The Black Series|Star Wars: The Black Series]]* (*Star Wars: The Clone Wars* Figure: [#10: Clone Trooper (187th Battalion)](https://www.amazon.com/Star-Wars-6-Inch-Scale-F5599-Multicolored/dp/B0B8CMGFC1))  ([backup link](https://web.archive.org/web/20230110160557/https://www.amazon.com/Star-Wars-6-Inch-Scale-F5599-Multicolored/dp/B0B8CMGFC1))
+[^BattlesthatChanged-27]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
+[^Brotherhood-28]: [[Brotherhood (novel)|*Brotherhood*]]
+[^Imperial-Troops-29]: "[[Imperial Troops]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+[^WDSTKH-30]: "[[We Don't Serve Their Kind Here]]" — *[[From a Certain Point of View]]*
+[^Galaxy-Map-31]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
+[^Rix-Road-32]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Rix Road (episode)|Rix Road]]"
+[^Vader-Down-33]: [[Vader Down 1|*Vader Down* 1]]
+[^Legacy-of-Vader-1-34]: [[Legacy of Vader 1|*Legacy of Vader* 1]]
+[^Build93-35]: [[Star Wars - Build the Millennium Falcon 93|*Star Wars: Build the Millennium Falcon* 93]] [[Secrets of Spaceflight|Secrets of Spaceflight: Military Command Structure]]
+[^Falcon93-36]: [[Star Wars - Millennium Falcon 93|*Star Wars: Millennium Falcon* 93]] [[Secrets of Spaceflight|Secrets of Spaceflight: Military Command and Naval Structure]]
 
 ## External links
 

@@ -1,11 +1,24 @@
 ---
 title: "Category:Ugnaughts"
+aliases:
+  - "Category:Ugnaughts"
+source: "https://starwars.fandom.com/wiki/Category:Ugnaughts"
+revision: 12950748
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Ugnaught culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Ugnaught - Legends|Ugnaughts]].
 
-# Ugnaughts
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Ugnaughts)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A3%E1%83%92%E1%83%9C%E1%83%9D%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ugnaughtlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

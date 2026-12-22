@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: Lost Tribe of the Sith-Spiral"
   - "Star Wars: Lost Tribe of the Sith—Spiral"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Lost_Tribe_of_the_Sith_—_Spiral"
-revision: 15770254
-archived: 2026-12-03
+revision: 15893732
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Horse Comics comic miniseries]]"
   - "[[Category - Legends comic miniseries]]"
@@ -142,13 +142,13 @@ Miscellanea
 
 [^Marvel-1-1]: [Star Wars: Lost Tribe of the Sith - Spiral (2012) #1](https://www.marvel.com/comics/issue/54447/star_wars_lost_tribe_of_the_sith_-_spiral_2012_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220908021733/https://www.marvel.com/comics/issue/54447/star_wars_lost_tribe_of_the_sith_-_spiral_2012_1))
 [^Marvel-2-2]: [Star Wars: Lost Tribe of the Sith - Spiral (2012) #5](https://www.marvel.com/comics/issue/54451/star_wars_lost_tribe_of_the_sith_-_spiral_2012_5) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220528051626/https://www.marvel.com/comics/issue/54451/star_wars_lost_tribe_of_the_sith_-_spiral_2012_5))
-[^Miller-3]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
+[^Miller-3]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
 [^DHmb-4]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [Star Wars Series Update Request](https://web.archive.org/web/20120725092830/http://boards.darkhorse.com/viewtopic.php?f=1&t=19481&p=260591#p260591) by [[Randy Stradley]] on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[June 18]], [[2012]])  ([original site](http://boards.darkhorse.com/viewtopic.php?f=1&t=19481&p=260591#p260591) is defunct)
 [^Amazon-5]: [Star Wars: Lost Tribe of the Sith — Spiral TPB](https://www.darkhorse.com/Books/21-326/Star-Wars-Lost-Tribe-of-the-Sith-Spiral-TPB) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20181010201031/https://www.darkhorse.com/Books/21-326/Star-Wars-Lost-Tribe-of-the-Sith-Spiral-TPB))
 
 ## External links
 
-- [Star Wars: Lost Tribe of the Sith: Spiral](https://www.farawaypress.com/comics/swlosttribeofthesithspiral.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200229054447/https://www.farawaypress.com/comics/swlosttribeofthesithspiral.html))
+- [Star Wars: Lost Tribe of the Sith: Spiral](https://www.farawaypress.com/comics/swlosttribeofthesithspiral.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200229054447/https://www.farawaypress.com/comics/swlosttribeofthesithspiral.html))
 - [Announcement](http://www.usatoday.com/life/comics/story/2012-05-04/Star-Wars-Lost-Tribe-of-the-Sith-comic-book-series/54730214/1) on [*USA Today*](https://en.wikipedia.org/wiki/USA_Today) ([backup link](https://web.archive.org/web/20120505000028/http://www.usatoday.com/life/comics/story/2012-05-04/Star-Wars-Lost-Tribe-of-the-Sith-comic-book-series/54730214/1))
 
 \
@@ -161,4 +161,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Lost_Tribe_of_the_Sith:_Spiral)
 
 - Related categories:
-- Star Wars: Lost Tribe of the Sith — Spiral issues
+- [[Category - Star Wars - Lost Tribe of the Sith — Spiral issues|Star Wars: Lost Tribe of the Sith — Spiral issues]]

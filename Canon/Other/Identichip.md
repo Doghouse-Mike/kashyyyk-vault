@@ -4,8 +4,8 @@ aliases:
   - "Identicard"
   - "Identification Card"
 source: "https://starwars.fandom.com/wiki/Identichip"
-revision: 15710959
-archived: 2026-12-02
+revision: 15895649
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Identification devices]]"
@@ -16,7 +16,7 @@ tags:
 ---
 **Other version:** [[Identichip - Legends|Legends]]
 
-> "*If our absence has been reported, out identichips will trigger alarms all over the terminal.*"
+> "*If our absence has been reported, our identichips will trigger alarms all over the terminal.*"
 >
 > ―[[Galen Walton Erso|Galen Erso]]
 >

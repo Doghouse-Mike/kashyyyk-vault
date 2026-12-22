@@ -12,8 +12,8 @@ aliases:
   - "Plagueis the Wise"
   - "Plagueis/Legends"
 source: "https://starwars.fandom.com/wiki/Darth_Plagueis/Legends"
-revision: 15764240
-archived: 2026-12-02
+revision: 15895722
+archived: 2026-12-21
 categories:
   - "[[Category - Banite Sith]]"
   - "[[Category - Bankers]]"
@@ -561,6 +561,8 @@ Darth Plagueis used a red-bladed lightsaber that was crafted sometime in his yea
 
 ## Behind the scenes
 
+### First glimpses
+
 > "*In some respects, Plagueis is a different breed of Sith, he's passionate and arrogant, but loyal to the Sith imperative to topple the Republic and eradicate the Jedi Order. But he is not infallible, and his sense of commitment could be interpreted as a fatal flaw.*"
 >
 > ―[[James Luceno]]
@@ -573,7 +575,9 @@ Darth Plagueis used a red-bladed lightsaber that was crafted sometime in his yea
 
 A non-canonical image of Darth Plagueis from *[[Tag & Bink - Revenge of the Clone Menace|Tag & Bink: Revenge of the Clone Menace]]*
 
-Darth Plagueis was named as early as the first draft of the [[2005]] film [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] ([[April]] [[2003]]) and possibly earlier.[^ROTS-Making-of-27] His name is clearly derived from the English word "plague," a connection later made in-universe in the [[Wizards of the Coast]] article "[[Behind the Threat - The Sith|Behind the Threat: The Sith]], Part 2: The Becoming".[^TB-28] Plagueis's first appearance of any sort was in the non-[[Canon|canon]] *[[Tag & Bink - Revenge of the Clone Menace|Tag & Bink: Revenge of the Clone Menace]]*. This comic stated that Plagueis's manipulation of the midi-chlorians produced Force-sensitivity in [[Tag Greenly]] and [[Bink Otauna - Legends|Bink Otauna]] who would later become heroes. This also marked the only appearance of [[Darth Plagueis's staff]] in any [[Star Wars]] story.[^T-B-29]
+Darth Plagueis was named as early as the first draft of the [[2005]] film [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] ([[April]] [[2003]]) and possibly earlier.[^ROTS-Making-of-27] His name is clearly derived from the English word "plague," a connection later made in-universe in the [[Wizards of the Coast]] article "[[Behind the Threat - The Sith|Behind the Threat: The Sith]], Part 2: The Becoming".[^TB-28]
+
+Plagueis's first appearance of any sort was in the non-[[Canon|canon]] *[[Tag & Bink - Revenge of the Clone Menace|Tag & Bink: Revenge of the Clone Menace]]*. This comic stated that Plagueis's manipulation of the midi-chlorians produced Force-sensitivity in [[Tag Greenly]] and [[Bink Otauna - Legends|Bink Otauna]] who would later become heroes. This also marked the only appearance of [[Darth Plagueis's staff]] in any [[Star Wars]] story.[^T-B-29]
 
 ### The Darth Plagueis novel
 

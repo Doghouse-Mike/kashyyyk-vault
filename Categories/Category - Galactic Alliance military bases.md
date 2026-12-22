@@ -1,11 +1,18 @@
 ---
 title: "Category:Galactic Alliance military bases"
+aliases:
+  - "Category:Galactic Alliance military bases"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Alliance_military_bases"
+revision: 13627176
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Alliance]]"
+  - "[[Category - Military bases by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Alliance military bases
+Bases of the [[Galactic Alliance Defense Force]]:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

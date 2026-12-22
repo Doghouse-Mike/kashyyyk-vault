@@ -1,11 +1,16 @@
 ---
 title: "Category:Orlean products"
+aliases:
+  - "Category:Orlean products"
+source: "https://starwars.fandom.com/wiki/Category:Orlean_products"
+revision: 4836500
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Orlean products
+This category is for products from [[Orlean]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

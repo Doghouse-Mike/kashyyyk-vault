@@ -1,8 +1,8 @@
 ---
 title: "Stephen Hwang"
 source: "https://starwars.fandom.com/wiki/Stephen_Hwang"
-revision: 15882097
-archived: 2026-12-03
+revision: 15894246
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars game developers]]"
 kind: "People"
@@ -40,10 +40,10 @@ tags:
 - *[[Star Wars - Episode I Racer|Star Wars: Episode I Racer]]*
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/RyanKaufman/4) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/4) is defunct)
+   [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/ryankaufman/4) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/4) is defunct)
 
 ## Notes and references
 
 [^Racer-1]: *[[Star Wars - Episode I Racer|Star Wars: Episode I Racer]]*
-[^Blog-2]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/RyanKaufman/4) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/4) is defunct)
+[^Blog-2]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/ryankaufman/4) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/4) is defunct)
 [^MotSmanual-3]: *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* Instruction Manual

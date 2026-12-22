@@ -1,11 +1,16 @@
 ---
 title: "Category:Wynz-Tek products"
+aliases:
+  - "Category:Wynz-Tek products"
+source: "https://starwars.fandom.com/wiki/Category:Wynz-Tek_products"
+revision: 8512479
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wynz-Tek products
+This category is for products from [[Wynz-Tek - Legends|Wynz-Tek]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

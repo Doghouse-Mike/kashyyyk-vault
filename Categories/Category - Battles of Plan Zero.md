@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of Plan Zero"
+aliases:
+  - "Category:Battles of Plan Zero"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Plan_Zero"
+revision: 15523013
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Cold War (Galactic Republic–Sith Empire)]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Plan Zero
+This category is for battles of [[Plan Zero]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

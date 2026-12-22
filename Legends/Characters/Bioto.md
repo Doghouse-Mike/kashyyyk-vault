@@ -1,8 +1,8 @@
 ---
 title: "Bioto"
 source: "https://starwars.fandom.com/wiki/Bioto"
-revision: 15040876
-archived: 2026-12-02
+revision: 15905995
+archived: 2026-12-21
 categories:
   - "[[Category - Koorivar]]"
   - "[[Category - Legends articles]]"
@@ -26,7 +26,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • *[[Dead Ringer]]* |
 
-**Bioto** was a [[Gender - Legends|male]] [[Koorivar - Legends|Koorivar]] [[Smuggler - Legends|smuggler]] from [[Murkhana - Legends|Murkhana]], serving as the [[Captain - Legends|captain]] of the *[[Dead Ringer]]* and a rival of [[Cash Garrulan]]. Garrulan framed Bioto, resulting in his [[Starship - Legends|ship]] being impounded by the *[[Exactor - Legends|Exactor]]* under the incorrect suspicion of carrying [[Great Jedi Purge - Legends|Jedi Purge]] survivors [[Roan Shryne]] and [[Olee Starstone]]. [[Anakin Skywalker - Legends|Darth Vader]] had Bioto thrown in the brig.
+**Bioto** was a [[Gender - Legends|male]] [[Koorivar - Legends|Koorivar]] [[Smuggler - Legends|smuggler]] from [[Murkhana - Legends|Murkhana]], serving as the [[Captain - Legends|captain]] of the *[[Dead Ringer]]* and a rival of [[Cash Garrulan]]. Garrulan framed Bioto, resulting in his [[Starship - Legends|ship]] being impounded by the *[[Exactor - Legends|Exactor]]* under the incorrect suspicion of carrying [[Great Jedi Purge - Legends|Jedi Purge]] survivors [[Roan Shryne - Legends|Roan Shryne]] and [[Olee Starstone]]. [[Anakin Skywalker - Legends|Darth Vader]] had Bioto thrown in the brig.
 
 ## Appearances
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Lorrd locations"
+aliases:
+  - "Category:Lorrd locations"
+source: "https://starwars.fandom.com/wiki/Category:Lorrd_locations"
+revision: 15131793
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Lorrd system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lorrd locations
+Locations on the planet [[Lorrd - Legends|Lorrd]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -22,6 +29,6 @@ tags:
 - [[Performance Square]]
 - [[Qatamer]]
 - [[School of Conceptual Design]]
-- [[Sebs Jemas Flight School]]
+- [[Sebs Jemas Memorial Flight School]]
 - [[Slave Pits of Lorrd]]
 - [[University of Pangalactic Cultural Studies]]

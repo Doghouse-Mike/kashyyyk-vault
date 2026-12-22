@@ -3,8 +3,8 @@ title: "Battle of Kemplex Nine"
 aliases:
   - "Battle of Kemplex IX"
 source: "https://starwars.fandom.com/wiki/Battle_of_Kemplex_Nine"
-revision: 15795410
-archived: 2026-12-02
+revision: 15888554
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 3996 BBY]]"
   - "[[Category - Battles in the Cron system]]"
@@ -105,29 +105,26 @@ There has been some confusion since the first appearance of the battle surroundi
 
 ## Appearances
 
+- [[Tales of the Jedi – The Sith War 3|*Tales of the Jedi – The Sith War* 3]] (Mentioned only)
 - [[Tales of the Jedi – The Sith War 4|*Tales of the Jedi – The Sith War* 4]] (First appearance)
+- [[Tales of the Jedi – The Sith War 5|*Tales of the Jedi – The Sith War* 5]] (Mentioned only)
+- [[Tales of the Jedi – The Sith War 6|*Tales of the Jedi – The Sith War* 6]] (Mentioned only; in the opening crawl)
 - [[Tales of the Jedi – Redemption 2|*Tales of the Jedi – Redemption* 2]] (Indirect mention only)
 - [[Tales of the Jedi – Redemption 3|*Tales of the Jedi – Redemption* 3]] (Indirect mention only)
 - [[Tales of the Jedi – Redemption 4|*Tales of the Jedi – Redemption* 4]] (Indirect mention only)
 - [[Tales of the Jedi – Redemption 5|*Tales of the Jedi – Redemption* 5]] (Indirect mention only)
+- *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Mentioned only)
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Codex entry)
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* (Mentioned only)
 
+### Non-canon appearances
+
+- "[[Le facteur X]]" — [[Casus Belli 115|*Casus Belli* 115]] ([[List of unlicensed sources|Unlicensed]])
+
 ## Sources
 
-- *[[Star Wars Encyclopedia]]*
-- [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
-- *[[The Dark Side Sourcebook]]*
-- *[[Power of the Jedi Sourcebook]]*
-- [[The Official Star Wars Fact File 107|*The Official Star Wars Fact File* 107]] OSS 3-4: Ossus (Indirect mention only)
-- [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
-- *[[The New Essential Chronology]]*
-- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
-
-   [Kun, Exar](https://web.archive.org/web/20100326073303/http://starwars.com/databank/character/exarkun/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/exarkun/index.html) is defunct)
-- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
-
-   [Qel-Droma, Ulic](https://web.archive.org/web/20110629023225/http://starwars.com/databank/character/ulicqeldroma/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/ulicqeldroma/index.html) is defunct)
+| - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[The Horse's Mouth\|Straight from the Horse's Mouth: A Guide to the *Star Wars: Tales of the Jedi* Universe, Part 1]]" — [[Star Wars Insider 26\|*Star Wars Insider* 26]] (First mentioned) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[From the Files of Corellia Antilles]]" — [[Star Wars Adventure Journal 14\|*Star Wars Adventure Journal* 14]] - *[[Star Wars Encyclopedia]]* - *[[The Essential Guide to Planets and Moons]]* - [[The Essential Chronology (real-world book)\|*The Essential Chronology*]] - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]* - *[[The Dark Side Sourcebook]]* - *[[The New Essential Guide to Characters]]* - [[The Official Star Wars Fact File 20\|*The Official Star Wars Fact File* 20]] WAR 1-4: The Sith War - *[[The Dark Side Sourcebook]]* - *[[Power of the Jedi Sourcebook]]* - [[The Official Star Wars Fact File 46\|*The Official Star Wars Fact File* 46]] HOL 1-4: Holocrons - [[The Official Star Wars Fact File 87\|*The Official Star Wars Fact File* 87]] OSS 1-2: Ossus - [[The Official Star Wars Fact File 107\|*The Official Star Wars Fact File* 107]] OSS 3-4: Ossus - *[[Geonosis and the Outer Rim Worlds]]* - [[Chronicles of the Old Republic\|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct) - [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Official Game Guide\|*Star Wars: Knights of the Old Republic II: The Sith Lords*: Prima Official Game Guide]] - *[[The New Essential Chronology]]* - *[[Star Wars - The Comics Companion\|Star Wars: The Comics Companion]]* - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)\|*Jedi vs. Sith: The Essential Guide to the Force*]] - *[[Knights of the Old Republic Campaign Guide]]* - *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry) - *[[Legacy Era Campaign Guide]]* - *[[Jedi Academy Training Manual]]* - *[[The Essential Atlas]]* - *[[Galaxy at War]]* - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Ask Lobot]]" — [[Star Wars Insider 119\|*Star Wars Insider* 119]] - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Kun, Exar](https://web.archive.org/web/20100326073303/http://starwars.com/databank/character/exarkun/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/character/exarkun/index.html) is defunct) - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Qel-Droma, Ulic](https://web.archive.org/web/20110629023225/http://starwars.com/databank/character/ulicqeldroma/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/character/ulicqeldroma/index.html) is defunct) - [[Star Wars - Force and Destiny Core Rulebook\|*Star Wars: Force and Destiny* Core Rulebook]] - *[[Nexus of Power]]* |
+| --- |
 
 ## Notes and references
 

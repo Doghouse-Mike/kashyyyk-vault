@@ -1,8 +1,8 @@
 ---
 title: "Vahss"
 source: "https://starwars.fandom.com/wiki/Vahss"
-revision: 15867536
-archived: 2026-12-03
+revision: 15893686
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -56,4 +56,4 @@ Following a confrontation between Jenn and Kerra over the intercom, Jenn ordered
 
 [^SWKED3-1]: [[Knight Errant - Deluge 3|*Knight Errant: Deluge* 3]]
 [^SWKE2-2]: [[Knight Errant - Deluge 2|*Knight Errant: Deluge* 2]]
-[^Faraway-3]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/starwarsknighterrantdeluge/starwarsknighterrantdeluge2) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20230531184851/https://www.farawaypress.com/comics/starwarsknighterrantdeluge/starwarsknighterrantdeluge2))
+[^Faraway-3]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/starwarsknighterrantdeluge/starwarsknighterrantdeluge2) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20230531184851/https://www.farawaypress.com/comics/starwarsknighterrantdeluge/starwarsknighterrantdeluge2))

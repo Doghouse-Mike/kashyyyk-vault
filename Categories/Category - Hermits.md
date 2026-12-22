@@ -1,11 +1,17 @@
 ---
 title: "Category:Hermits"
+aliases:
+  - "Category:Hermits"
+source: "https://starwars.fandom.com/wiki/Category:Hermits"
+revision: 15573383
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hermits
+This category is for [[Hermit|hermits]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,27 @@
 ---
 title: "Category:Jawas"
+aliases:
+  - "Category:Jawas"
+source: "https://starwars.fandom.com/wiki/Category:Jawas"
+revision: 13846963
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Jawa culture]]"
+  - "[[Category - Tatooinians]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the various [[Jawa - Legends|Jawas]] in the galaxy.
 
-# Jawas
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Jawas)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Jawa)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Jawa)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Jawas)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

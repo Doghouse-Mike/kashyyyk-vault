@@ -3,8 +3,8 @@ title: "Sluis system"
 aliases:
   - "Sluis Van system/Legends"
 source: "https://starwars.fandom.com/wiki/Sluis_system"
-revision: 15683367
-archived: 2026-12-03
+revision: 15894410
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems star systems]]"
   - "[[Category - Galactic Republic star systems]]"
@@ -59,7 +59,7 @@ tags:
 > ―[[HoloNet News - Legends|HoloNet News]]
 >
 
-The **Sluis system** (pronounced /['slu.i](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/), also known as the **Sluis Van system**, was the central [[Star system - Legends|star system]] in the [[Sluis sector - Legends|Sluis sector]] of the [[Outer Rim Territories - Legends|Outer Rim Territories]]. The system's primary [[Planet - Legends|planet]] was [[Sluis Van - Legends|Sluis Van]].
+The **Sluis system** also known as the **Sluis Van system**, was the central [[Star system - Legends|star system]] in the [[Sluis sector - Legends|Sluis sector]] of the [[Outer Rim Territories - Legends|Outer Rim Territories]]. The system's primary [[Planet - Legends|planet]] was [[Sluis Van - Legends|Sluis Van]].
 
 ## History
 

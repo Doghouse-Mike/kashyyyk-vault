@@ -1,11 +1,16 @@
 ---
 title: "Category:Corellian Merchants' Guildhouses"
+aliases:
+  - "Category:Corellian Merchants' Guildhouses"
+source: "https://starwars.fandom.com/wiki/Category:Corellian_Merchants'_Guildhouses"
+revision: 8022476
+archived: 2026-12-21
+categories:
+  - "[[Category - Guildhalls]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corellian Merchants' Guildhouses
+For all [[Corellian Merchants' Guild - Legends|Corellian Merchants' Guild]] guildhouses.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

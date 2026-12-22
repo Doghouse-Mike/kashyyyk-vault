@@ -119,7 +119,7 @@ tags:
 > **Climate:** Varied:, Subarctic, Temperate, Arid  
 > **Terrain:** Mountains, Valleys, Deserts, Tundra, Ice cap on night side, Forests, Plains  
 > **Surface water:** Underground rivers; Springs  
-> **Fauna:** [[Bibfort - Legends]], [[Blurrg - Legends]], [[Can-cell - Legends]], [[Doashim - Legends]], [[Gutkurr - Legends]], [[Lylek - Legends]], [[Mazer]], [[Rycrit - Legends]]  
+> **Fauna:** [[Bibfort - Legends]], [[Blurrg - Legends]], [[Can-cell - Legends]], [[Doashim - Legends]], [[Gutkurr - Legends]], [[Lylek - Legends]], [[Mazer]], [[Rycrit - Legends]] and 1 more  
 
 > [!info] People & power
 > **Population:** 1.5 billion:; 76% Twi'lek; 24% other  
@@ -133,7 +133,7 @@ tags:
 > [!tip] Trade & places
 > **Imports:** Foodstuffs, Medicine, Technology  
 > **Exports:** Ryll, Slaves  
-> **Major cities:** [[Kala'uun - Legends]], [[Lessu City - Legends]], [[Capital - Legends]], [[Sal'kaasa]], [[Kala'din (city)]], [[Leb'Reen]], [[Nabat - Legends]], [[Resdin]]  
+> **Major cities:** [[Kala'uun - Legends]], [[Lessu City - Legends]], [[Capital - Legends]], [[Sal'kaasa]], [[Kala'din (city)]], [[Leb'Reen]], [[Nabat - Legends]], [[Resdin]], [[Konanat]]  
 > **Points of interest:** [[Bright Lands]], [[Crater Sea]], [[Floating Rock Gardens of Ryloth]], [[Fungus Pit]], [[Great Tusks]], [[Leb'Reen]], [[Hunvar's Spire]], [[Joreikna]], [[Junkard]], [[Lohema]] and 5 more  
 
 ## Through the eras

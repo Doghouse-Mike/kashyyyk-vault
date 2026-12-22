@@ -4,8 +4,8 @@ aliases:
   - "FO"
   - "First Order Space"
 source: "https://starwars.fandom.com/wiki/First_Order"
-revision: 15883387
-archived: 2026-12-02
+revision: 15888316
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire successor states]]"
@@ -1204,4 +1204,4 @@ In other languages
 - [中文](https://starwars.fandom.com/zh/wiki/%E7%AC%AC%E4%B8%80%E7%A7%A9%E5%BA%8F)
 
 - Related categories:
-- First Order
+- [[Category - First Order|First Order]]

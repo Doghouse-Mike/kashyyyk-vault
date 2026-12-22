@@ -3,8 +3,8 @@ title: "Cassus Fett"
 aliases:
   - "Cassus"
 source: "https://starwars.fandom.com/wiki/Cassus_Fett"
-revision: 15760274
-archived: 2026-12-02
+revision: 15893475
+archived: 2026-12-21
 categories:
   - "[[Category - Clan Fett]]"
   - "[[Category - Humans]]"
@@ -232,10 +232,10 @@ Miller spent some time trying to find the right tone for Fett's speech in *The T
 [^KOTOR-49-22]: [[Knights of the Old Republic 49|*Knights of the Old Republic* 49]]
 [^KOTOR-23]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 [^Kol-s-Insurrection-24]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Codex: "Be'manda Skira: Kol's Insurrection"
-[^JJM-KOTOR-27-25]: [*Star Wars: Knights of the Old Republic #27*](https://www.farawaypress.com/comics/swknights/swkotor27.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211132457/https://www.farawaypress.com/comics/swknights/swkotor27.html))
+[^JJM-KOTOR-27-25]: [*Star Wars: Knights of the Old Republic #27*](https://www.farawaypress.com/comics/swknights/swkotor27.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211132457/https://www.farawaypress.com/comics/swknights/swkotor27.html))
 [^DH-boards-26]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KNIGHTS of the OLD REPUBLIC #8 - The doctor will see you now](https://web.archive.org/web/20081009224957/http://www.darkhorse.com/Help/Boards/viewtopic.php?t=10089) by John Jackson Miller on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[September 20]], [[2006]])  ([original site](http://www.darkhorse.com/Help/Boards/viewtopic.php?t=10089) is defunct) on the [[Dark Horse Comics|Dark Horse]] Message Boards, Sep 20, 2006 5:34 pm and 6:06 pm
-[^JJM-Handbook-27]: [*Star Wars: Knights of the Old Republic Handbook #1*](https://www.farawaypress.com/comics/swkotorhb1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20151101151917/https://www.farawaypress.com/comics/swkotorhb1.html))
-[^JJM-KOTOR-21-28]: [*Star Wars: Knights of the Old Republic #21*](https://www.farawaypress.com/comics/swknights/swkotor21.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200805132634/https://www.farawaypress.com/comics/swknights/swkotor21.html))
+[^JJM-Handbook-27]: [*Star Wars: Knights of the Old Republic Handbook #1*](https://www.farawaypress.com/comics/swkotorhb1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20151101151917/https://www.farawaypress.com/comics/swkotorhb1.html))
+[^JJM-KOTOR-21-28]: [*Star Wars: Knights of the Old Republic #21*](https://www.farawaypress.com/comics/swknights/swkotor21.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141744/https://www.farawaypress.com/comics/swknights/swkotor21.html))
 
 In other languages
 

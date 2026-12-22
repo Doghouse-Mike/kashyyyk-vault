@@ -3,8 +3,8 @@ title: "Greedo the Elder"
 aliases:
   - "Greedo Sr"
 source: "https://starwars.fandom.com/wiki/Greedo_the_Elder"
-revision: 15408820
-archived: 2026-12-02
+revision: 15891932
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Legends articles]]"
@@ -64,6 +64,7 @@ The original intention was that the Greedo scuffling with Anakin Skywalker in th
 - *[[The Essential Guide to Characters]]*
 - *[[Star Wars Trilogy Sourcebook, Special Edition]]* (Indirect mention only)
 - *[[The New Essential Guide to Characters]]* (First identified as Greedo the Elder)
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - *[[The Essential Reader's Companion]]*
 - [[The Not-So Magnificent Seven]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170706223459/https://www.starwars.com/news/the-not-so-magnificent-seven)) ([original link](https://www.starwars.com/news/the-not-so-magnificent-seven) is obsolete)

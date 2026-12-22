@@ -1,15 +1,22 @@
 ---
 title: "Category:Star Wars game developers"
+aliases:
+  - "Category:Star Wars game developers"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_game_developers"
+revision: 13864902
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for people who have worked on *Star Wars* video games in roles other than actors, such as programmers, producers and composers.
 
-# Star Wars game developers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars_oyun_geli%C5%9Ftiricileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (720)
+## Pages in this category (722)
 
 - [[Aaron Brown]]
 - [[Aaron Deorive]]
@@ -115,6 +122,7 @@ tags:
 - [[Carrie Meade]]
 - [[Casey Donahue Ackley]]
 - [[Casey Winn]]
+- [[Category - Game screenwriters|Category:Game screenwriters]]
 - [[Catherine Farinas]]
 - [[CG Guardian]]
 - [[Chad Folz]]
@@ -565,6 +573,7 @@ tags:
 - [[Patrick Chan]]
 - [[Patty Hill]]
 - [[Paul Gorman]]
+- [[Paul Mica]]
 - [[Paul Topolos]]
 - [[Paul Zabierek]]
 - [[Paul Zastoupil]]

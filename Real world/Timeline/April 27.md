@@ -3,8 +3,8 @@ title: "April 27"
 aliases:
   - "Apr 27"
 source: "https://starwars.fandom.com/wiki/April_27"
-revision: 15861349
-archived: 2026-12-02
+revision: 15896861
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -14,8 +14,9 @@ tags:
 **April 27** is the 117th day of the year (118th in leap years), with 248 days remaining.
 
 - [[1976]] – [[Sally Hawkins]] is born.
-- [[1981]] – *[[Star Wars (radio)|Star Wars]]:* "[[Rogues, Rebels, and Robots|Rogues, Rebels and Robots]]" aired on [[National Public Radio]].
+- [[1981]] – *[[Star Wars (radio)|Star Wars]]:* "[[Rogues, Rebels, and Robots]]" aired on [[National Public Radio]].
 - [[1985]] – [[Return of the Jedi Weekly 97|*Return of the Jedi Weekly* 97]] published.
+- [[1988]] – [[Lizzo]] is born.[^Lizzo-1]
 - [[1993]] – *[[George Lucas' Super Live Adventure]]* premieres in Japan.
 - [[2002]] – [[George Alec Effinger]] dies.
 - [[2004]] – [[Star Wars Insider 76|*Star Wars Insider* 76]] is released for subscribers.
@@ -50,7 +51,11 @@ tags:
 - [[2027]] – *[[Star Wars Legends - Legacy Omnibus Vol. 2|Star Wars Legends: Legacy Omnibus Vol. 2]]* to be published.
 - 2027 – *[[Star Wars - A New Hope - The Complete Screenplay|Star Wars: A New Hope: The Complete Screenplay]]* to be published.
 - 2027 – *[[Star Wars - A New Hope - 50th Anniversary Deluxe Edition|Star Wars: A New Hope - 50th Anniversary Deluxe Edition]]* to be published.
-- 2027 – *[[Star Wars - A New Hope - Triple Take|Star Wars: A New Hope - Triple Take]]* to be published.
+- 2027 – *[[Star Wars - A New Hope - Triple Take|Star Wars: A New Hope: Triple Take]]* to be published.
+
+## Notes and references
+
+[^Lizzo-1]: [Lizzo: All I knew was mainstream and 'hood](https://web.archive.org/web/20140301040210/http://blogs.citypages.com/gimmenoise/2013/12/lizzo_interview.php) by Reed Fischer on *[City Pages](https://en.wikipedia.org/wiki/City_Pages)* ([[December 27]], [[2013]]) ([original page](http://blogs.citypages.com/gimmenoise/2013/12/lizzo_interview.php) now obsolete)
 
 ## External links
 

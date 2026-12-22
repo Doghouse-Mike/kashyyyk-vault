@@ -6,8 +6,8 @@ aliases:
   - "Star Wars: Tales from the Galaxy's Edge – Part II"
   - "Tales from the Galaxy's Edge – Last Call"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Tales_from_the_Galaxy's_Edge_–_Last_Call"
-revision: 15833138
-archived: 2026-12-03
+revision: 15896817
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -119,12 +119,12 @@ Miscellanea
 [^Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Star Wars: Tales from the Galaxy's Edge – Last Call* to [[34 ABY]].
 [^Date2-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "The Sacred Garden" to around [[220 BBY]].
 [^Date3-5]: "The Bounty of Boggs Triff"—*Star Wars: Tales from the Galaxy's Edge – Last Call* takes place concurrently to [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[3 ABY]].
-[^Tweet-6]: [[ILM Immersive|ILMxLAB]] ([@ILMxLAB](https://twitter.com/ILMxLAB)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/ILMxLAB/status/1628425010703667201)): "With upgraded high-fidelity visuals, headset-based controller and eye tracking, and audio/haptics, you can become a hero and live through unforgettable Tales in #StarWarsTales from the Galaxy's Edge - Enhanced Edition, available today on the #PSVR2." ([backup link](https://archive.ph/wvZPq)) ‡
+[^Tweet-6]: [[ILM Immersive|ILMxLAB]] ([@ILMxLAB](https://twitter.com/ILMxLAB)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/ILMxLAB/status/1628425010703667201)): "With upgraded high-fidelity visuals, headset-based controller and eye tracking, and audio/haptics, you can become a hero and live through unforgettable Tales in #StarWarsTales from the Galaxy's Edge - Enhanced Edition, available today on the #PSVR2." ([backup link](https://megalodon.jp/2026-1129-2208-20/https://x.com:443/ILMxLAB/status/1628425010703667201))
 
 ## External links
 
 - [Star Wars: Tales from the Galaxy's Edge – Last Call](https://web.archive.org/web/20210811143917/https://www.ilmimmersive.com/tales) on [[Industrial Light & Magic]]'s [Immersive Entertainment website](https://www.ilmimmersive.com)  ([original site](https://www.ilmimmersive.com/tales) is defunct)
-- [How Star Wars: Tales from the Galaxy's Edge – Enhanced Edition provides an incredibly immersive experience on PS VR2](https://blog.playstation.com/2023/02/21/how-star-wars-tales-from-the-galaxys-edge-enhanced-edition-provides-an-incredibly-immersive-experience-on-ps-vr2) on [Playstation Blog](https://en.wikipedia.org/wiki/PlayStation#PlayStation_Blog) (**[backup link](https://archive.ph/zvqUf)**)
+- [How Star Wars: Tales from the Galaxy's Edge – Enhanced Edition provides an incredibly immersive experience on PS VR2](https://blog.playstation.com/2023/02/21/how-star-wars-tales-from-the-galaxys-edge-enhanced-edition-provides-an-incredibly-immersive-experience-on-ps-vr2) on [Playstation Blog](https://en.wikipedia.org/wiki/PlayStation#PlayStation_Blog) ([backup link](https://archive.ph/zvqUf))
 
 In other languages
 

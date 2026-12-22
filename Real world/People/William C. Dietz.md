@@ -1,8 +1,8 @@
 ---
 title: "William C. Dietz"
 source: "https://starwars.fandom.com/wiki/William_C._Dietz"
-revision: 15877795
-archived: 2026-12-03
+revision: 15904084
+archived: 2026-12-21
 categories:
   - "[[Category - Novel authors]]"
 kind: "People"
@@ -19,7 +19,7 @@ tags:
 > | **Career** | |
 > | Occupation | Writer |
 
-‡ **William Corey Dietz**, informally known as **Bill Dietz**, was a science-fiction author, who wrote the [[Star Wars - Dark Forces (novellas)|Dark Forces trilogy]], which consists of *[[Dark Forces - Soldier for the Empire|Dark Forces: Soldier for the Empire]]*, *[[Dark Forces - Rebel Agent|Dark Forces: Rebel Agent]]*, and *[[Dark Forces - Jedi Knight (2)|Dark Forces: Jedi Knight]]*, based on the computer games *[[Star Wars - Dark Forces|Star Wars: Dark Forces]]* and *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*. He was also slated to write *[[Escape from Dagu]]*, but the novel was canceled.
+**William Corey Dietz**, informally known as **Bill Dietz** and credited as **William C. Dietz**, was a science-fiction author, who wrote the [[Star Wars - Dark Forces (novellas)|Dark Forces trilogy]], which consists of *[[Dark Forces - Soldier for the Empire|Dark Forces: Soldier for the Empire]]*, *[[Dark Forces - Rebel Agent|Dark Forces: Rebel Agent]]*, and *[[Dark Forces - Jedi Knight (2)|Dark Forces: Jedi Knight]]*, based on the computer games *[[Star Wars - Dark Forces|Star Wars: Dark Forces]]* and *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*. He was also slated to write *[[Escape from Dagu]]*, but the novel was canceled.
 
 Dietz passed away in [[March]] [[2026]].[^Escapist-1]
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Uscru Entertainment District locations"
+aliases:
+  - "Category:Uscru Entertainment District locations"
+source: "https://starwars.fandom.com/wiki/Category:Uscru_Entertainment_District_locations"
+revision: 13305043
+archived: 2026-12-22
+categories:
+  - "[[Category - Uscru District locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Uscru Entertainment District locations
+This category is for locations in the [[Uscru Entertainment District]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

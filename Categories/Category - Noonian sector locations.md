@@ -1,15 +1,22 @@
 ---
 title: "Category:Noonian sector locations"
+aliases:
+  - "Category:Noonian sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Noonian_sector_locations"
+revision: 14866596
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Noonian sector locations
+Locations in the [[Noonian sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (56)
+## Pages in this category (59)
 
 - [[Balanor]]
 - [[Balanor system]]
@@ -17,6 +24,9 @@ tags:
 - [[Baskarn]]
 - [[Baskarn system]]
 - [[Baskarn system - Legends|Baskarn system/Legends]]
+- [[Category - Er'Kit locations|Category:Er'Kit locations]]
+- [[Category - Mako-Ta system locations|Category:Mako-Ta system locations]]
+- [[Category - Storinal locations|Category:Storinal locations]]
 - [[Delderaan]]
 - [[Delderaan system]]
 - [[Delderaan system - Legends|Delderaan system/Legends]]

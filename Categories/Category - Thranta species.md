@@ -1,11 +1,20 @@
 ---
 title: "Category:Thranta species"
+aliases:
+  - "Category:Thranta species"
+source: "https://starwars.fandom.com/wiki/Category:Thranta_species"
+revision: 6911165
+archived: 2026-12-22
+categories:
+  - "[[Category - Creature subspecies]]"
+  - "[[Category - Creatures of Alderaan]]"
+  - "[[Category - Flying creatures]]"
+  - "[[Category - Vertebrates]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thranta species
+Subspecies of [[Thranta|thrantas]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

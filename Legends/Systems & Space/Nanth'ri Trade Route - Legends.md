@@ -6,8 +6,8 @@ aliases:
   - "Nanth'ri space route"
   - "Nanthri Route"
 source: "https://starwars.fandom.com/wiki/Nanth'ri_Trade_Route/Legends"
-revision: 15465661
-archived: 2026-12-02
+revision: 15902347
+archived: 2026-12-21
 categories:
   - "[[Category - Colonies hyperlanes]]"
   - "[[Category - Expansion Region hyperlanes]]"
@@ -63,4 +63,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Nanth%27ri_Trade_Route)
 
 - Related categories:
-- Locations along the Nanth'ri Trade Route
+- [[Category - Locations along the Nanth'ri Trade Route|Locations along the Nanth'ri Trade Route]]

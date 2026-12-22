@@ -4,8 +4,8 @@ aliases:
   - "Kyril Sarn"
   - "Syril Karin"
 source: "https://starwars.fandom.com/wiki/Syril_Karn"
-revision: 15825617
-archived: 2026-12-03
+revision: 15889611
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscanti]]"
@@ -128,7 +128,7 @@ Karn soon confronted Maarva's droid, [[B2EMO]], and ordered his power supply pul
 
 Karn's attempt to capture Andor resulted in a firefight, in which several members of his team were killed.
 
-As Karn got into position, however, he was instead ambushed and disarmed by Andor and Rael who emerged from a hidden tunnel, and when threatened quickly gave up the number of corpos in the Pre-Mor security team. Despite Rael's urging to kill Karn, Andor instead gagged and hogtied him, taking [[AD-616K6KA|his weapon]] and leaving him in a nearby home. Karn was soon discovered by another Pre-Mor security officer and released. As he headed outside, Karn saw a [[Speeder|speeder]] departing and, assuming it was Andor and Rael, called all Pre-Mor soldiers to begin firing on the speeder. After disabling the speeder Karn was shocked to see a second speeder carrying Rael and Andor to safety, while the first speeder, rigged with [[Bomb|explosives]], detonated, killing and injuring more Pre-Mor security officers. Stunned by the loss of so many men and in shock at the situation, Karn simply stared blankly as Sergeant Mosk attempted to gather his men for evacuation. Mosk urged Karn to evacuate with him and with Karn unresponsive Mosk screamed into his face to wake him up. When even this did not work, Mosk was forced to physically grab Karn and drag him to the evacuation craft.[^Reckoning-10]
+As Karn got into position, however, he was instead ambushed and disarmed by Andor and Rael, who emerged from a hidden tunnel, and when threatened, Karn quickly gave up the number of corpos in the Pre-Mor security team. Despite Rael's urging to kill Karn, Andor instead gagged and hogtied him, taking [[AD-616K6KA|his weapon]] and leaving him in a nearby home. Karn was soon discovered by another Pre-Mor security officer and released. As he headed outside, Karn saw a [[Speeder|speeder]] departing and, assuming it was Andor and Rael, called all Pre-Mor soldiers to begin firing on the speeder. After disabling the speeder, Karn was shocked to see a second speeder carrying Rael and Andor to safety, while the first speeder, rigged with [[Bomb|explosives]], detonated, killing and injuring more Pre-Mor security officers. Stunned by the loss of so many men and in shock at the situation, Karn simply stared blankly as Sergeant Mosk attempted to gather his men for evacuation. Mosk urged Karn to evacuate with him, and with Karn unresponsive, Mosk screamed into his face to wake him up. When even this did not work, Mosk was forced to physically grab Karn and drag him to the evacuation craft.[^Reckoning-10]
 
 #### Fired
 
@@ -144,7 +144,7 @@ As Karn got into position, however, he was instead ambushed and disarmed by Ando
 
 Karn's actions caused an Imperial takeover of the Morlani system.
 
-Karn, Mosk, and Hyne were summoned to a meeting with [[ISB Supervisor]] [[Lieutenant]] [[Blevin]], who was the [[Imperial Security Bureau]] officer tasked with overseeing the [[Free Trade sector|sector]] the Morlani [[Star system|system]] was located in. Blevin heavily berated the three for their incompetence, stating that out of all the disastrous fiascos he'd seen corporate security involved in this incident was by far the worst. He specifically singled out Karn, stating that Karn should at least take comfort in the fact he would not be replaced because all corporate security in the Morlani system was being dissolved and the Empire would now assume direct control over the system. Karn was then fired and returned home to his mother in disgrace. His mother at first slapped him before embracing him crying and inviting him back into her home.[^Aldhani-7]
+Karn, Mosk, and Hyne were summoned to a meeting with [[ISB Supervisor]] [[Lieutenant]] [[Blevin]], who was the [[Imperial Security Bureau]] officer tasked with overseeing the [[Free Trade sector|sector]] the Morlani [[Star system|system]] was located in. Blevin heavily berated the three for their incompetence, stating that out of all the disastrous fiascos he had seen corporate security involved with, in this incident was by far the worst. He specifically singled out Karn, stating that Karn should at least take comfort in the fact he would not be replaced because all corporate security in the Morlani system was being dissolved, and the Empire would now assume direct control over the system. Karn was then fired and returned home to his mother in disgrace. His mother at first slapped him before embracing him crying and inviting him back into her home.[^Aldhani-7]
 
 ### A new beginning on Coruscant
 
@@ -190,7 +190,7 @@ When Meero returned, Karn found many inconsistencies in the signed Blevin's repo
 > ―Syril Karn and Dedra Meero
 >
 
-Soon after the interrogation, Karn returned to the Bureau of Standards, where he received a promotion from his boss for "a service rendered to the Empire." During a conversation with his mother, he was outraged that she had secretly began to spy on him, although she was unhappy with such a reproach from Karn, and framed it as him being ungrateful for all she'd done for him. Karn was not deterred in his attraction to Meero, and sometimes he stopped near the [[Imperial Security Bureau Central Office|ISB Central Office]] in the hope of seeing her and continuing their conversation.[^NL-22]
+Soon after the interrogation, Karn returned to the Bureau of Standards, where he received a promotion from his boss for "a service rendered to the Empire." During a conversation with his mother, he was outraged that she had secretly began to spy on him, although she was unhappy with such a reproach from Karn, and framed it as him being ungrateful for all she had done for him. Karn was not deterred in his attraction to Meero, and sometimes he stopped near the [[Imperial Security Bureau Central Office|ISB Central Office]] in the hope of seeing her and continuing their conversation.[^NL-22]
 
 ![Karn waited for Meero at the ISB Central Office, leading the ISB Supervisor to wonder if he was stalking her.|250](https://static.wikia.nocookie.net/starwars/images/7/73/NobodysListening-AndorS1E9.png/revision/latest/scale-to-width-down/800)
 
@@ -244,7 +244,7 @@ The Ghorman Front had tapped communications from the Bureau of Standards field o
 
 Karn traveled to Coruscant to visit his mother and Meero. He first returned home to Meero where she stated they only had an hour together. Karn was frustrated that she had him followed there, but she simply ordered him to turn out the lights. He later visited Eedy, and gave her a Ghorman spider she mockingly nicknamed Syril. Karn then met with Meero and Partagaz, where he briefed them on the rebel members, and described the Front as inexperienced but eager. The trio decided to continue with Meero's plan to bait the Front into doing something drastic, which would justify increasing Imperial presence. Karn is ordered to pass along accurate information on transport schedules so they enact a heist, after Partagaz left, Karn stated it was the best day of his life.[^FriendsEverywhere-20]
 
-Back on Ghorman, Karn hid on a rooftop and viewed the heist from afar. He directly contacted Meero and Partagaz to update them on the proceedings as they happened. Karn continued to watch this, and reported everything was going to plan when suddenly he heard shots being fired as [[Cinta Kaz]] was killed. He reported this to them in a panic, as he witnessed the distressed reactions of the Ghormans, as well as [[Vel Sartha]], however, the plan then continued smoothly.[^Festive-26]
+Back on Ghorman, Karn hid on a rooftop and viewed the heist from afar. He directly contacted Meero and Partagaz to update them on the proceedings as they happened. Karn continued to watch this, and reported everything was going to plan, when suddenly he heard shots being fired as [[Cinta Kaz]] was killed. He reported this to them in a panic, as he witnessed the distressed reactions of the Ghormans, as well as [[Vel Sartha]], however, the plan then continued smoothly.[^Festive-26]
 
 ### Ghorman Massacre
 

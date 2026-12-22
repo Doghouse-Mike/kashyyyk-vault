@@ -1,18 +1,26 @@
 ---
 title: "Category:Mathematics"
+aliases:
+  - "Category:Mathematics"
+source: "https://starwars.fandom.com/wiki/Category:Mathematics"
+revision: 14748035
+archived: 2026-12-22
+categories:
+  - "[[Category - Scientific specialties]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Mathematics
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Matematik)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (15)
+## Pages in this category (16)
 
 - [[Algorithm]]
 - [[Calculus]]
+- [[Category - Mathematicians|Category:Mathematicians]]
 - [[Gherillian theoretical proof]]
 - [[Givin-Paigun probability calculus]]
 - [[Helrossi-principal Octratics]]

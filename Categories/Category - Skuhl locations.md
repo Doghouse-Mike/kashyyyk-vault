@@ -1,11 +1,18 @@
 ---
 title: "Category:Skuhl locations"
+aliases:
+  - "Category:Skuhl locations"
+source: "https://starwars.fandom.com/wiki/Category:Skuhl_locations"
+revision: 15135993
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Spadja sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Skuhl locations
+Locations on the [[Planet|planet]] [[Skuhl]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,21 @@
 ---
 title: "Category:Leather and hides"
+aliases:
+  - "Category:Leather and hides"
+source: "https://starwars.fandom.com/wiki/Category:Leather_and_hides"
+revision: 14041353
+archived: 2026-12-22
+categories:
+  - "[[Category - Materials and textiles]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Leather - Legends|leather]] and other animal hides.
 
-# Leather and hides
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%A7%E1%83%90%E1%83%95%E1%83%98_%E1%83%93%E1%83%90_%E1%83%91%E1%83%94%E1%83%AC%E1%83%95%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

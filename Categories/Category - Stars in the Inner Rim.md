@@ -1,11 +1,22 @@
 ---
 title: "Category:Stars in the Inner Rim"
+aliases:
+  - "Category:Stars in the Inner Rim"
+source: "https://starwars.fandom.com/wiki/Category:Stars_in_the_Inner_Rim"
+revision: 15106738
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Inner Rim]]"
+  - "[[Category - Stars by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star|stars]] located in the [[Inner Rim Territories|Inner Rim]].
 
-# Stars in the Inner Rim
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Estrellas_del_Borde_Interior)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

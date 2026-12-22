@@ -1,11 +1,25 @@
 ---
 title: "Category:Capital cities"
+aliases:
+  - "Category:Capital cities"
+source: "https://starwars.fandom.com/wiki/Category:Capital_cities"
+revision: 15398735
+archived: 2026-12-21
+categories:
+  - "[[Category - Cities by type]]"
+  - "[[Category - Social institutions]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Capital|capital]] [[City|cities]].
 
-# Capital cities
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Capitales)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Capitales)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%94%E1%83%93%E1%83%90%E1%83%A5%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ba%C5%9Fkentler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Ralltiir"
+aliases:
+  - "Category:Battles of Ralltiir"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Ralltiir"
+revision: 8778120
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Darpa sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Ralltiir
+Battles, missions, conflicts, etc. on or around [[Ralltiir - Legends|Ralltiir]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

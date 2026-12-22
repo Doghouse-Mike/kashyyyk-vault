@@ -1,8 +1,8 @@
 ---
 title: "J. Ras-Teker"
 source: "https://starwars.fandom.com/wiki/J._Ras-Teker"
-revision: 15825176
-archived: 2026-12-02
+revision: 15896232
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire admirals and generals]]"
@@ -26,7 +26,7 @@ tags:
 > ―Alecia Beck, reporting to Ras-Teker
 >
 
-**J. Ras-Teker** was an [[Admiral|admiral]] in the [[Imperial Security Bureau]] (or ISB for short),[^Twitt-2] an agency of the [[Galactic Empire]] tasked with ensuring that both the civilian populace and [[Imperial Military|military]] personnel remained obedient to the government's [[New Order|ideals]].[^RVG-3] In the immediate aftermath of the [[Battle of Yavin]], ISB [[Senior Commander]] [[Alecia Beck]] reported to Ras-Teker.[^SR-anim-1]
+**J. Ras-Teker** was an [[Admiral|admiral]] in the [[Imperial Security Bureau]],[^Twitt-2] an agency of the [[Galactic Empire]] tasked with ensuring that both the civilian populace and [[Imperial Military|military]] personnel remained obedient to the government's [[New Order|ideals]].[^RVG-3] In the immediate aftermath of the [[Battle of Yavin]], ISB [[Senior Commander]] [[Alecia Beck]] reported to Ras-Teker.[^SR-anim-1]
 After failing twice to apprehend [[Caluan Ematt]]—a [[Lieutenant|lieutenant]] in the enemy [[Alliance to Restore the Republic|Rebel Alliance]]—first on [[Taanab]] and then on [[Cyrkon]], Beck dispatched a communiqué to Admiral Ras-Teker,[^SR-anim-1] who was at that time stationed with [[ISB high command|ISB Command]] on [[Coruscant]],[^Twitt-2] the [[Capital|capital]] [[Planet|planet]] of the Empire.[^Tarkin-4]
 
 ## Behind the scenes

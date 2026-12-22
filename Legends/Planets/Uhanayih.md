@@ -1,8 +1,8 @@
 ---
 title: "Uhanayih"
 source: "https://starwars.fandom.com/wiki/Uhanayih"
-revision: 15807541
-archived: 2026-12-02
+revision: 15893955
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square L-8]]"
@@ -75,6 +75,7 @@ tags:
 ## Sources
 
 - *[[The New Essential Chronology]]*
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 

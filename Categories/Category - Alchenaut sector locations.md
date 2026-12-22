@@ -1,11 +1,18 @@
 ---
 title: "Category:Alchenaut sector locations"
+aliases:
+  - "Category:Alchenaut sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Alchenaut_sector_locations"
+revision: 14895010
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Alchenaut sector locations
+Locations in the [[Alchenaut sector - Legends|Alchenaut sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

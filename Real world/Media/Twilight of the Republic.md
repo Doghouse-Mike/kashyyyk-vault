@@ -3,8 +3,8 @@ title: "Twilight of the Republic"
 aliases:
   - "Twilight of the Republic (Star Wars: Unlimited)"
 source: "https://starwars.fandom.com/wiki/Twilight_of_the_Republic"
-revision: 15825726
-archived: 2026-12-03
+revision: 15889062
+archived: 2026-12-21
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Star Wars - Unlimited]]"
@@ -28,19 +28,68 @@ tags:
 
 **Twilight of the Republic** (**SWH03**) is the third set of [[Star Wars - Unlimited|*Star Wars*: Unlimited]].[^Livestream-1] It focuses on the [[Clone Wars]] era.[^Interview-5]
 
-## Cover gallery
+## Media
+
+### Cover gallery
+
+![Logo|185](https://static.wikia.nocookie.net/starwars/images/3/35/TwilightoftheRepubliclogo.png/revision/latest/scale-to-width-down/800)
+
+Logo
 
 ![Key art by David M. Buisán|185](https://static.wikia.nocookie.net/starwars/images/0/0a/SWH03-TwilightoftheRepublic-ArtoftheGame.png/revision/latest/scale-to-width-down/800)
 
 Key art by [[David M. Buisán]]
 
-![Key art alternate layout|185](https://static.wikia.nocookie.net/starwars/images/1/16/SWU-TwilightoftheRepublic-KeyArt.png/revision/latest/scale-to-width-down/800)
+![Key art alternate layout (no turbolasers)|185](https://static.wikia.nocookie.net/starwars/images/1/16/SWU-TwilightoftheRepublic-KeyArt.png/revision/latest/scale-to-width-down/800)
 
-Key art alternate layout
+> [!quote] Image text
+> Key art alternate layout (no turbolasers)
 
-![Key art alternate layout|185](https://static.wikia.nocookie.net/starwars/images/5/5b/SWH03-TwilightoftheRepublic-KeyArt.png/revision/latest/scale-to-width-down/800)
+Key art alternate layout (no turbolasers)
 
-Key art alternate layout
+![Key art alternate layout (with turbolasers)|185](https://static.wikia.nocookie.net/starwars/images/5/5b/SWH03-TwilightoftheRepublic-KeyArt.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Key art alternate layout (with turbolasers)
+
+Key art alternate layout (with turbolasers)
+
+![Poster (horizontal)|185](https://static.wikia.nocookie.net/starwars/images/d/d8/SWH03-Poster-H.png/revision/latest/scale-to-width-down/800)
+
+Poster (horizontal)
+
+![Poster (vertical)|185](https://static.wikia.nocookie.net/starwars/images/8/8f/SWH03-Poster-V.png/revision/latest/scale-to-width-down/800)
+
+Poster (vertical)
+
+![Organized Play Prerelease poster|185](https://static.wikia.nocookie.net/starwars/images/0/0b/SWH03-OP-PrereleasePoster.png/revision/latest/scale-to-width-down/800)
+
+Organized Play Prerelease poster
+
+![Organized Play Planetary Qualifier poster|185](https://static.wikia.nocookie.net/starwars/images/5/5c/SWH03-OP-PlanetaryQualifierPoster.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Organized Play Planetary Qualifier poster
+
+Organized Play Planetary Qualifier poster
+
+### Content gallery
+
+![Prerelease box and contents|185](https://static.wikia.nocookie.net/starwars/images/e/e7/SWH03-PrereleaseBox-spread.png/revision/latest/scale-to-width-down/800)
+
+Prerelease box and contents
+
+![Two-Player Starter box and contents|185](https://static.wikia.nocookie.net/starwars/images/8/8d/SWH03-TwoPlayerStarter-spread.png/revision/latest/scale-to-width-down/800)
+
+Two-Player Starter box and contents
+
+![Booster packs|185](https://static.wikia.nocookie.net/starwars/images/9/90/SWH03-BooserPacks.png/revision/latest/scale-to-width-down/800)
+
+Booster packs
+
+![Card sample|185](https://static.wikia.nocookie.net/starwars/images/5/54/SWH03-CardSample.png/revision/latest/scale-to-width-down/800)
+
+Card sample
 
 ## Appearances
 

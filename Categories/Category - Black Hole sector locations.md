@@ -1,11 +1,18 @@
 ---
 title: "Category:Black Hole sector locations"
+aliases:
+  - "Category:Black Hole sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Black_Hole_sector_locations"
+revision: 14852285
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Unknown Regions locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Black Hole sector locations
+Locations in the [[Black Hole sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

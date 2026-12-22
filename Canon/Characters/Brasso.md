@@ -1,8 +1,8 @@
 ---
 title: "Brasso"
 source: "https://starwars.fandom.com/wiki/Brasso"
-revision: 15814333
-archived: 2026-12-02
+revision: 15904647
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Ferrixians]]"
@@ -112,7 +112,7 @@ During a meal with other Mina-Rau farmers, Kellen arrived and informed Brasso th
 
 ### Arrest by the Empire and death
 
-At their [[Mobil-haus|housing unit]], Brasso shared an emotional goodbye with B-2EMO and left him in Talia's care, but the moment was interrupted by a [[TIE - rp Reaper attack lander|TIE Reaper]] arriving carrying the inspection team. Brasso met Caleen and decided they must leave now, but they found Paak and his speeder missing. Taking off on his own speeder in search of the boy, Brasso returned to Kellen's shop and attempted to sneak around the newly arrived Imperials, but a stormtrooper caught him and took him prisoner. Sergeant [[Stang]] interrogated Brasso, but he instead removed any suspicion of Kellen by acting as if Kellen had betrayed him, protecting him from being detained. Stang quickly took off with most of the squadron and left Brasso under guard with the others, but they were soon engaged by Andor, who had returned in a stolen experimental [[TIE Avenger prototype|TIE Avenger]].[^Harvest-11]
+At their [[Mobil-haus|housing unit]], Brasso shared an emotional goodbye with B-2EMO and left him in Talia's care, but the moment was interrupted by a [[TIE - rp Reaper attack lander|TIE Reaper]] arriving carrying the inspection team. Brasso met Caleen and decided they must leave now, but they found Paak and his speeder missing. Taking off on his own speeder in search of the boy, Brasso returned to Kellen's shop and attempted to sneak around the newly arrived Imperials, but a stormtrooper caught him and took him prisoner. Sergeant [[Stang]] interrogated Brasso, who reacted with anger at Kellen once realizing he reported them to the Empire, hence the heightened military force taking the audit rather than a standard patrol division. Thrown to the ground by Imperial [[Stormtrooper|Stormtroopers]] after lunging at Kellen, Brasso spat on the ground and furiously glared at the nervous Kellen with contempt. After receiving a distress call from [[Pyke (individual)|Corporal Pyke]] at the [[Mobil-haus|Mobil-Haus]], Stang quickly took off with most of the squadron and left Brasso under guard with the others,. However, they were soon engaged by Andor, who had returned in a stolen experimental [[TIE Avenger prototype|TIE Avenger]].[^Harvest-11]
 
 ![Cassian cradles the dying Brasso in his arms.|250](https://static.wikia.nocookie.net/starwars/images/c/c1/BrassoDeath-Harvest.png/revision/latest/scale-to-width-down/800)
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Coruscant orbital locations"
+aliases:
+  - "Category:Coruscant orbital locations"
+source: "https://starwars.fandom.com/wiki/Category:Coruscant_orbital_locations"
+revision: 15554304
+archived: 2026-12-21
+categories:
+  - "[[Category - Coruscant locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Coruscant orbital locations
+This category is for locations in orbit of [[Coruscant - Legends|Coruscant]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

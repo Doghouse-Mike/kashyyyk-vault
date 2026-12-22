@@ -1,15 +1,29 @@
 ---
 title: "Category:Kashyyyk locations"
+aliases:
+  - "Category:Kashyyyk locations"
+source: "https://starwars.fandom.com/wiki/Category:Kashyyyk_locations"
+revision: 15115675
+archived: 2026-12-22
+categories:
+  - "[[Category - Kashyyyk system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Wookiee culture]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the planet [[Kashyyyk]].
 
-# Kashyyyk locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Orte_auf_Kashyyyk)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Kashyyyk)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%A8%E1%83%98%E1%83%98%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (157)
+## Pages in this category (158)
 
 - [[Abandoned Wookiee village]]
 - [[Anarrad]]
@@ -25,6 +39,7 @@ tags:
 - [[Canopy bandit's camp]]
 - [[Cargo Pad 119-Grek]]
 - [[Cascade of Rrynorrorun]]
+- [[Category - Shadowlands locations|Category:Shadowlands locations]]
 - [[Chenachochan]]
 - [[Chenataa river]]
 - [[Chewbacca's home]]

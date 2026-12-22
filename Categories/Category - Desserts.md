@@ -1,15 +1,26 @@
 ---
 title: "Category:Desserts"
+aliases:
+  - "Category:Desserts"
+source: "https://starwars.fandom.com/wiki/Category:Desserts"
+revision: 15653257
+archived: 2026-12-21
+categories:
+  - "[[Category - Food by meal]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Foodstuff|desserts]].
 
-# Desserts
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Nachtische)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9F%D0%B5%D1%87%D0%B8%D0%B2%D0%BE)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (117)
+## Pages in this category (125)
 
 - [[Arayakyak Tart]]
 - [[Atomically aerated cream]]
@@ -37,6 +48,14 @@ tags:
 - [[Caramel-filled Éclair]]
 - [[Caramelized Pkneb]]
 - [[Carbonite 'n' Cream Pie]]
+- [[Category - Biscuits and cookies|Category:Biscuits and cookies]]
+- [[Category - Cakes|Category:Cakes]]
+- [[Category - Candy|Category:Candy]]
+- [[Category - Ice cream|Category:Ice cream]]
+- [[Category - Muffins|Category:Muffins]]
+- [[Category - Parfaits|Category:Parfaits]]
+- [[Category - Puddings|Category:Puddings]]
+- [[Category - Sweet pies|Category:Sweet pies]]
 - [[Cavaellin Creams - Legends|Cavaellin Creams/Legends]]
 - [[Cerean cone]]
 - [[Chantilly crème]]

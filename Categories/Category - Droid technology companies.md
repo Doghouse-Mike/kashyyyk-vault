@@ -1,11 +1,17 @@
 ---
 title: "Category:Droid technology companies"
+aliases:
+  - "Category:Droid technology companies"
+source: "https://starwars.fandom.com/wiki/Category:Droid_technology_companies"
+revision: 6072444
+archived: 2026-12-21
+categories:
+  - "[[Category - Technology companies]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid technology companies
+This category is for companies that produce various [[Droid - Legends|droid]] components.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

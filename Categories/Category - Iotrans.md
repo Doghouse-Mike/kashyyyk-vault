@@ -1,11 +1,18 @@
 ---
 title: "Category:Iotrans"
+aliases:
+  - "Category:Iotrans"
+source: "https://starwars.fandom.com/wiki/Category:Iotrans"
+revision: 12001299
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Iotran culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Iotrans
+This category is for members of the [[Iotran - Legends|Iotran]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

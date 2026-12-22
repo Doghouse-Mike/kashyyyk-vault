@@ -1,11 +1,17 @@
 ---
 title: "Category:1991 miscellaneous releases"
+aliases:
+  - "Category:1991 miscellaneous releases"
+source: "https://starwars.fandom.com/wiki/Category:1991_miscellaneous_releases"
+revision: 14606974
+archived: 2026-12-21
+categories:
+  - "[[Category - 1991 releases]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 1991 miscellaneous releases
+Comic reprint magazines, reference magazines, unlicensed content, and other miscellaneous media released in [[1991]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

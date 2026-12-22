@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish security officer"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_security_officer"
-revision: 14408978
-archived: 2026-12-03
+revision: 15906484
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Legends articles]]"

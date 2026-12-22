@@ -1,11 +1,18 @@
 ---
 title: "Category:Arkanis locations"
+aliases:
+  - "Category:Arkanis locations"
+source: "https://starwars.fandom.com/wiki/Category:Arkanis_locations"
+revision: 14927605
+archived: 2026-12-21
+categories:
+  - "[[Category - Arkanis sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Arkanis locations
+This category is for locations on [[Arkanis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

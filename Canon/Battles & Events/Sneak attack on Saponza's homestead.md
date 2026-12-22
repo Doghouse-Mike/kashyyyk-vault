@@ -1,8 +1,8 @@
 ---
 title: "Sneak attack on Saponza's homestead"
 source: "https://starwars.fandom.com/wiki/Sneak_attack_on_Saponza's_homestead"
-revision: 15475036
-archived: 2026-12-03
+revision: 15906457
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 0 ABY]]"
   - "[[Category - Battles of Tatooine]]"
@@ -43,15 +43,25 @@ A [[Tatooine rebel cell|gang]] of [[Mercenary|mercenaries]] led by the [[Human]]
 
 ## The attack
 
+> "*Agent, I have intercepted a transmission between mercenary groups operating on Tatooine. They are the groups responsible behind the attempts to breed and engineer Womp Rats. They're massing for a sneak attack against you. When your base is attacked, you can use your Strix or readied starships to strike the attackers.*"
+>
+> ―Jennica Pierce warns Saponza's partner of the attack
+>
+
 Immediately after receiving the warning, Saponza and his partner's forces were attacked by [[Blaster|blaster]]-wielding mercenaries. The homestead's defenses successfully killed seven attackers, although others managed to escape.[^SWC2-4]
 
 ## Aftermath
+
+> "*I've heard from my network that the mercenaries who attacked you have two bases. Launch an attack when ready.*"
+>
+> ―Jennica Pirece
+>
 
 Following the attack, Saponza and his partner prepared for a counterattack by upgrading their troop transport facilities so that they could gather a larger army. While the gang built up their troops, their allies sent [[Scout|scouts]] to find the attacking mercenaries bases. Once they discovered the locations, Saponza and his forces counterattacked and destroyed the smaller of the two bases first and moved on to destroy the other.[^SWC2-4]
 
 ## Behind the scenes
 
-The attack first appeared as a mission in *[[Star Wars - Commander|Star Wars: Commander]]*, a mobile strategy [[Star Wars video games|game]] released by [[Disney Interactive]] in [[2014]].
+The attack first appeared as a mission in *[[Star Wars - Commander|Star Wars: Commander]]*, a mobile strategy [[Star Wars video games|game]] released by [[Disney Interactive]] in [[2014]].[^SWC2-4]
 
 ## Appearances
 

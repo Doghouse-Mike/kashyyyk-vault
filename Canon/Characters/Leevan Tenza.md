@@ -1,8 +1,8 @@
 ---
 title: "Leevan Tenza"
 source: "https://starwars.fandom.com/wiki/Leevan_Tenza"
-revision: 15712938
-archived: 2026-12-02
+revision: 15886557
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic defectors]]"
   - "[[Category - Canon articles]]"
@@ -57,7 +57,7 @@ He then moved to another part of the catacombs and was stood at a terminal as th
 
 ## Personality and traits
 
-Leevan Tenza was a defiant and laconic individual who embraced his guilt rather than declaring his innocence when he was arrested by the Alliance for disobeying an order.[^ROUVG-2] He was better suited to life amongst the more casually organization of the Partisans and proved to be a particularly efficient member, especially when using his [[DH-447 sniper rifle]]. His casual terseness was put to the test when he came to fully understand that the blast wave from the [[Death Star]]'s attack was headed toward the catacombs.[^Geektionary-4] He had [[Color|pink]] skin and gray [[Hair|hair]].[^RO-3]
+Leevan Tenza was a defiant and laconic individual who embraced his guilt rather than declaring his innocence when he was arrested by the Alliance for disobeying an order.[^ROUVG-2] He was better suited to life amongst the more casual organization of the Partisans and proved to be a particularly efficient member, especially when using his [[DH-447 sniper rifle]]. His casual terseness was put to the test when he came to fully understand that the blast wave from the [[Death Star]]'s attack was headed toward the catacombs.[^Geektionary-4] He had [[Color|pink]] skin and gray [[Hair|hair]].[^RO-3]
 
 ## Equipment
 

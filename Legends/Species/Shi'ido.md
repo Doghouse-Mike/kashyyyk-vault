@@ -1,8 +1,8 @@
 ---
 title: "Shi'ido"
 source: "https://starwars.fandom.com/wiki/Shi'ido"
-revision: 15785890
-archived: 2026-12-03
+revision: 15891387
+archived: 2026-12-21
 categories:
   - "[[Category - Human and Near-Human species]]"
   - "[[Category - Legends articles]]"
@@ -112,6 +112,9 @@ By the time of the [[Clone Wars - Legends|Clone Wars]], two Shi'ido were working
    "[[The University of Sanbra Guide to Intelligent Life - The Clawdites|The University of Sanbra Guide to Intelligent Life: The Clawdites]]" — [[Star Wars Gamer 10|*Star Wars Gamer* 10]]
 - *[[Ultimate Alien Anthology]]*
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Ask Lobot]]" — [[Star Wars Insider 101|*Star Wars Insider* 101]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
@@ -132,4 +135,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Shi%27ido)
 
 - Related categories:
-- Shi'ido
+- [[Category - Shi'ido|Shi'ido]]

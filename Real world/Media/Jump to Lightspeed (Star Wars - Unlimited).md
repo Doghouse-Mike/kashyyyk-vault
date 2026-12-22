@@ -4,8 +4,8 @@ aliases:
   - "Jump to Lightspeed (Star Wars: Unlimited)"
   - "Untitled fourth Star Wars: Unlimited set"
 source: "https://starwars.fandom.com/wiki/Jump_to_Lightspeed_(Star_Wars:_Unlimited)"
-revision: 15663040
-archived: 2026-12-02
+revision: 15890299
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Star Wars - Unlimited]]"
@@ -29,7 +29,13 @@ tags:
 
 **Jump to Lightspeed**[^Release-2] (**SWH04**) is the fourth [[Star Wars - Unlimited|*Star Wars*: Unlimited]] set developed by [[Fantasy Flight Games]]. It was released on [[March 14]], [[2025]]. Jeremy Zwirn is the head designer of the set.[^FFGLive-1]
 
-## Cover gallery
+## Media
+
+### Cover gallery
+
+![Logo|185](https://static.wikia.nocookie.net/starwars/images/8/8a/JumpToLightspeed.png/revision/latest/scale-to-width-down/800)
+
+Logo
 
 ![Key art by Reno|185](https://static.wikia.nocookie.net/starwars/images/d/db/SWH04-JumptoLightspeed-KeyArt.png/revision/latest/scale-to-width-down/800)
 
@@ -38,6 +44,44 @@ Key art by Reno
 ![Key art alternate layout|185](https://static.wikia.nocookie.net/starwars/images/e/e6/SWU-JumptoLightspeed-KeyArt.png/revision/latest/scale-to-width-down/800)
 
 Key art alternate layout
+
+![Banner|185](https://static.wikia.nocookie.net/starwars/images/5/5d/SWH04-banner.png/revision/latest/scale-to-width-down/800)
+
+Banner
+
+![Poster|185](https://static.wikia.nocookie.net/starwars/images/7/74/SWH04-poster.png/revision/latest/scale-to-width-down/800)
+
+Poster
+
+### Content gallery
+
+![Prerelease box and contents|185](https://static.wikia.nocookie.net/starwars/images/8/87/SWH04-Prerelease-box.png/revision/latest/scale-to-width-down/800)
+
+Prerelease box and contents
+
+![Hero Spotlight Desk box|185](https://static.wikia.nocookie.net/starwars/images/6/67/SWH04-SpotlightDeck-Hero.png/revision/latest/scale-to-width-down/800)
+
+Hero Spotlight Desk box
+
+![Hero card sample|185](https://static.wikia.nocookie.net/starwars/images/a/ae/SWH04-SpotlightDeck-HeroCards.png/revision/latest/scale-to-width-down/800)
+
+Hero card sample
+
+![Villain Spotlight Desk box|185](https://static.wikia.nocookie.net/starwars/images/d/db/SWH04-SpotlightDeck-Villain.png/revision/latest/scale-to-width-down/800)
+
+Villain Spotlight Desk box
+
+![Villain card sample|185](https://static.wikia.nocookie.net/starwars/images/f/f0/SWH04-SpotlightDeck-VillainCards.png/revision/latest/scale-to-width-down/800)
+
+Villain card sample
+
+![Booster packs|185](https://static.wikia.nocookie.net/starwars/images/c/ce/SWH04-BoosterPacks.png/revision/latest/scale-to-width-down/800)
+
+Booster packs
+
+![Carbonite booster pack|185](https://static.wikia.nocookie.net/starwars/images/0/04/SWH04-CarboniteBoosterPack.png/revision/latest/scale-to-width-down/800)
+
+Carbonite booster pack
 
 ## Appearances
 
@@ -59,7 +103,7 @@ Sentient species
 
 Miscellanea
 
-| - [[Albinism]] - Koiogran turn (First mentioned) |
+| - [[Albinism]] - [[Koiogran turn (2)\|Koiogran turn]] (First mentioned) |
 | --- |
 
 ## Sources
@@ -69,7 +113,7 @@ Miscellanea
 ## Notes and references
 
 [^FFGLive-1]: [STAR WARS: Unlimited Designer Insight | Fantasy Flight Games](https://www.youtube.com/watch?v=FbA5ZtoUegE) on the [Fantasy Flight Games](https://www.youtube.com/FantastFlightGames1) [YouTube channel](https://www.youtube.com/FantastFlightGames1) ([backup link](https://web.archive.org/web/20231207011821/https://www.youtube.com/watch?v=FbA5ZtoUegE))
-[^Release-2]: [[Star Wars - Unlimited|Star Wars: Unlimited]] by FFG ([@UnlimitedFFG](https://twitter.com/UnlimitedFFG)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/UnlimitedFFG/status/1864414494379634962) on [[December 4]], [[2024]]) (screenshot)
+[^Release-2]: [[Star Wars - Unlimited|Star Wars: Unlimited]] by FFG ([@UnlimitedFFG](https://twitter.com/UnlimitedFFG)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/UnlimitedFFG/status/1864414494379634962) on [[December 4]], [[2024]]) ([backup link](https://web.archive.org/web/20241204210029/https://twitter.com/UnlimitedFFG/status/1864414494379634962)) (screenshot)
 [^Card-List-3]: [Cards Expansion](https://www.starwarsunlimited.com/cards?expansion=23) on [[Star Wars - Unlimited|*Star Wars*: Unlimited's]] [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20250905012717/https://www.starwarsunlimited.com/cards?expansion=23))
 [^First-look-4]: [Star Wars: Unlimited First Look](https://www.youtube.com/watch?v=GoIRGHGsdQM) on the official [[Fantasy Flight Games]] [YouTube channel](https://www.youtube.com/c/FantasyFlightGames1) ([backup link](https://web.archive.org/web/20230516201146/https://www.youtube.com/watch?v=GoIRGHGsdQM))
 [^CunningPreview-5]: [STAR WARS: Unlimited Cunning Aspect Preview | Fantasy Flight Games](https://www.youtube.com/watch?v=_xZaeJ9oq_4) on the official [[Fantasy Flight Games]] [YouTube channel](https://www.youtube.com/c/FantasyFlightGames1) ([backup link](https://web.archive.org/web/20231108201246/https://www.youtube.com/watch?v=_xZaeJ9oq_4))
@@ -77,7 +121,7 @@ Miscellanea
 ## External links
 
 - [Jump to Lightspeed](https://www.starwarsunlimited.com/products/set-4-jump-to-lightspeed) on [[Star Wars - Unlimited|*Star Wars*: Unlimited's]] [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20250508204957/https://www.starwarsunlimited.com/products/set-4-jump-to-lightspeed))
-- [[Star Wars - Unlimited|Star Wars: Unlimited]] by FFG ([@UnlimitedFFG](https://twitter.com/UnlimitedFFG)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/UnlimitedFFG/status/1864414494379634962)) (screenshot)
+- [[Star Wars - Unlimited|Star Wars: Unlimited]] by FFG ([@UnlimitedFFG](https://twitter.com/UnlimitedFFG)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/UnlimitedFFG/status/1864414494379634962)) ([backup link](https://web.archive.org/web/20241204210029/https://twitter.com/UnlimitedFFG/status/1864414494379634962)) (screenshot)
 
 In other languages
 

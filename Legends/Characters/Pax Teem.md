@@ -1,8 +1,8 @@
 ---
 title: "Pax Teem"
 source: "https://starwars.fandom.com/wiki/Pax_Teem"
-revision: 15671307
-archived: 2026-12-02
+revision: 15889021
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Gran]]"
@@ -51,7 +51,7 @@ When the Sun Guards discovered that Teem was hosting a party in the [[Gran Prote
 
 ## Personality
 
-Pax Teem was a cruel politiican who was not heistiant to use methods such as murder and kidnapping to achieve his goals. He was also incredibly vain and boastful, as he hoated a party to celebrate his percieved victory when he believed that he had achieved his goals. However, despite his percieved ruthlessness, he ultimatetly proved to be a coward, as he was absolutely terrified by the sight of a lightsaber-wielding Darth Sidious, gawking at him af if he were ap apparition form a nightmare. Teem then desperately begged for his life before Palpatine set him ablaze, further cementing his status as a coward.[^Darth-Plagueis-1]
+Pax Teem was a cruel politician who was not hesitant to use methods such as murder and kidnapping to achieve his goals. Vain and boastful, he hosted a party to celebrate his perceived victory when he believed that he had achieved his goals. However, despite his perceived ruthlessness, he ultimately proved to be a coward, as he was terrified by the sight of a lightsaber-wielding Darth Sidious, gawking at him as if he were an apparition from a nightmare. Teem then begged for his life before Palpatine set him ablaze.[^Darth-Plagueis-1]
 
 ## Appearances
 

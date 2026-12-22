@@ -1,11 +1,21 @@
 ---
 title: "Category:Campaigns of Jixtus's plan"
+aliases:
+  - "Category:Campaigns of Jixtus's plan"
+source: "https://starwars.fandom.com/wiki/Category:Campaigns_of_Jixtus's_plan"
+revision: 12949853
+archived: 2026-12-21
+categories:
+  - "[[Category - Campaigns of the Chiss–Grysk conflict]]"
+  - "[[Category - Jixtus's plan]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for military campaigns of [[Jixtus's plan]].
 
-# Campaigns of Jixtus's plan
+> For battles, see [[Category - Battles of Jixtus's plan|Category:Battles of Jixtus's plan]].
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

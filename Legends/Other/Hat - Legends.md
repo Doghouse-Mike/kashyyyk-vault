@@ -3,8 +3,8 @@ title: "Hat/Legends"
 aliases:
   - "Hat/Legends"
 source: "https://starwars.fandom.com/wiki/Hat/Legends"
-revision: 15871628
-archived: 2026-12-02
+revision: 15899553
+archived: 2026-12-21
 categories:
   - "[[Category - Headgear]]"
   - "[[Category - Legends articles]]"
@@ -36,12 +36,12 @@ Hats also served to disguise the cranial structure if it were to draw unwanted a
 ## Sources
 
 - *[[Christmas in the Stars]]* (Mentioned only)
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - *[[Secrets of Naboo]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - [[So Uncivilized - Great Gunslingers in Star Wars|So Uncivilized: Great Gunslingers in *Star Wars*]] [Part 1](https://web.archive.org/web/20170908055512/https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) is obsolete)
 - *[[Enter the Unknown]]* (Picture only)
-
-   [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
+- [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
 - *[[Lords of Nal Hutta]]*
 

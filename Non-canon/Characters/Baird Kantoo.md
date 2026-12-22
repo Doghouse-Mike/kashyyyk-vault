@@ -1,8 +1,8 @@
 ---
 title: "Baird Kantoo"
 source: "https://starwars.fandom.com/wiki/Baird_Kantoo"
-revision: 15684770
-archived: 2026-12-02
+revision: 15900843
+archived: 2026-12-21
 categories:
   - "[[Category - Force Builders]]"
   - "[[Category - Humans]]"
@@ -75,7 +75,7 @@ Sometime after Kantoo's incident with the Kyber Saber, the Master joined the [[F
 
 Rowan Freemaker discovers Baird Kantoo's holocron.
 
-Through Freemaker's ability, Naare quickly found the seven crystals, and during an [[Empire Day]] celebration, the Sith agent rebuilt the Kyber Saber, [[Skirmish on Coruscant (Kyber Saber)|wreaking havoc]] at the [[Imperial Palace]] on the planet [[Coruscant]]. When Freemaker learned of Naare's true identity, he used his connection to the Kyber Saber crystals to overpower her, taking the weapon for himself. With his siblings [[Zander Freemaker|Zander]] and [[Kordi Freemaker - LEGO|Kordi]], Freemaker traveled to[^Return-of-the-Kyber-Saber-6] [[Sullust]],[^Return-of-the-Return-of-the-Jedu-7] where he honored Kantoo by throwing the Kyber Saber into a river of [[Magma|lava]], destroying the weapon.[^Return-of-the-Kyber-Saber-6] Sometime later, Freemaker [[Mission to obtain a Kyber crystal|visited]] the world on which the Kyber Saber was initially destroyed, and the boy found Kantoo's holocron in the Jedi temple. The holocron presented a [[Hologram|visage]] of Kantoo, and it revealed the secret of building with kyber crystals, also issuing a warning of the destructive potential. Grasping the possible dangers, Freemaker was initially hesitant to use the technique. However, after talking to his sister Kordi, the boy concluded that Emperor Palpatine could not be defeated without taking the risk, and he constructed an amalgam of various kyber crystals to power his family's [[Starship|starship]], the [[Arrowhead (Freemakers)|*Arrowhead*]].[^The-Pit-and-the-Pinnacle-2]
+Through Freemaker's ability, Naare quickly found the seven crystals, and during an [[Empire Day]] celebration, the Sith agent rebuilt the Kyber Saber, [[Clash on Coruscant - LEGO|wreaking havoc]] at the [[Imperial Palace]] on the planet [[Coruscant]]. When Freemaker learned of Naare's true identity, he used his connection to the Kyber Saber crystals to overpower her, taking the weapon for himself. With his siblings [[Zander Freemaker|Zander]] and [[Kordi Freemaker - LEGO|Kordi]], Freemaker traveled to[^Return-of-the-Kyber-Saber-6] [[Sullust]],[^Return-of-the-Return-of-the-Jedu-7] where he honored Kantoo by throwing the Kyber Saber into a river of [[Magma|lava]], destroying the weapon.[^Return-of-the-Kyber-Saber-6] Sometime later, Freemaker [[Mission to obtain a Kyber crystal|visited]] the world on which the Kyber Saber was initially destroyed, and the boy found Kantoo's holocron in the Jedi temple. The holocron presented a [[Hologram|visage]] of Kantoo, and it revealed the secret of building with kyber crystals, also issuing a warning of the destructive potential. Grasping the possible dangers, Freemaker was initially hesitant to use the technique. However, after talking to his sister Kordi, the boy concluded that Emperor Palpatine could not be defeated without taking the risk, and he constructed an amalgam of various kyber crystals to power his family's [[Starship|starship]], the [[Arrowhead (Freemakers)|*Arrowhead*]].[^The-Pit-and-the-Pinnacle-2]
 
 ## Personality and traits
 

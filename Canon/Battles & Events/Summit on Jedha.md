@@ -1,8 +1,8 @@
 ---
 title: "Summit on Jedha"
 source: "https://starwars.fandom.com/wiki/Summit_on_Jedha"
-revision: 15873990
-archived: 2026-12-03
+revision: 15900033
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Events in 382 BBY]]"
@@ -25,7 +25,7 @@ tags:
 > | Affiliations involved | • [[Jedi Order]][^Battle-of-Jedha-1]<br>• Eiram delegates[^Battle-of-Jedha-1]<br>• E'ronoh delgates[^Battle-of-Jedha-1] |
 > | Participants | • [[Morton San Tekka]] (mediator)[^Battle-of-Jedha-1]<br>• [[Tilson Graf]] (Mediator)[^Battle-of-Jedha-1]<br>• Ambassador [[Lian Cerox]] (Eiram representive)[^Battle-of-Jedha-1]<br>• Ambassador [[Tintak]] (E'ronoh representive)[^Battle-of-Jedha-1] |
 
-> "*Welcome all on this most momentous occasion. I, Morton San Tekka thank you all for gathering in this holiest of places to witness what will surely become known as one of the most important triumphs of peace of our generation today we stand on the precipice of something bigger than us all. Today two worlds will set aside their profound differences. Differences, that have lead to years of terrible conflict. To instead focus on their commonalities, to reach out hand and embrace across the vast gulf of space, to welcome a new age of peace, gathered witnesses I give to you the chosen representatives of Eiram and E'ronoh ambassadors Cerox and Tintak.*"
+> "*Welcome all on this most momentous occasion. I, Morton San Tekka thank you all for gathering in this holiest of places to witness what will surely become known as one of the most important triumphs of peace of our generation today we stand on the precipice of something bigger than us all. Today two worlds will set aside their profound differences. Differences, that have led to years of terrible conflict. To instead focus on their commonalities, to reach out hand and embrace across the vast gulf of space, to welcome a new age of peace, gathered witnesses I give to you the chosen representatives of Eiram and E'ronoh ambassadors Cerox and Tintak.*"
 >
 > ―[[Morton San Tekka]]'s opening speech at the Summit on Jedha
 >

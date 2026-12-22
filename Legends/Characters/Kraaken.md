@@ -3,8 +3,8 @@ title: "Kraaken"
 aliases:
   - "Deputy Commander Kraaken"
 source: "https://starwars.fandom.com/wiki/Kraaken"
-revision: 15005225
-archived: 2026-12-02
+revision: 15894822
+archived: 2026-12-21
 categories:
   - "[[Category - Agents of the Galactic Empire]]"
   - "[[Category - Individuals of unidentified species]]"
@@ -82,6 +82,7 @@ Kraaken appeared in *[[Traitor's Gambit]]*, a [[Star Wars (comic strip)|comic st
 - *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
 - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 - [[The Official Star Wars Fact File 138|*The Official Star Wars Fact File* 138]] FYR 1-2: Silver Fyre
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

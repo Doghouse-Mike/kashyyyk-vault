@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of Makeb"
+aliases:
+  - "Category:Organizations of Makeb"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Makeb"
+revision: 14943946
+archived: 2026-12-22
+categories:
+  - "[[Category - Mid Rim organizations]]"
+  - "[[Category - Organizations by planet]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Makeb
+This category is for organizations of [[Makeb]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

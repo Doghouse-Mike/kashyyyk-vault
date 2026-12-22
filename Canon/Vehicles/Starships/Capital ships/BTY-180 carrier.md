@@ -5,8 +5,8 @@ aliases:
   - "Pre-Mor Authority carrier"
   - "Preox-Morlana personnel carrier"
 source: "https://starwars.fandom.com/wiki/BTY-180_carrier"
-revision: 15881327
-archived: 2026-12-02
+revision: 15906119
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Carrier classes]]"

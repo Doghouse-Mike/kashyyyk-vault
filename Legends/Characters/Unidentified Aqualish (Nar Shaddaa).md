@@ -3,8 +3,8 @@ title: "Unidentified Aqualish (Nar Shaddaa)"
 aliases:
   - "Aqualish thug"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_(Nar_Shaddaa)"
-revision: 15584178
-archived: 2026-12-03
+revision: 15906476
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Bounty hunters]]"

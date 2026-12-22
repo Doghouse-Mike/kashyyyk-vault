@@ -1,11 +1,17 @@
 ---
 title: "Category:Yarin"
+aliases:
+  - "Category:Yarin"
+source: "https://starwars.fandom.com/wiki/Category:Yarin"
+revision: 15685940
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yarin
+This category is for [[Yarin - Legends|Yarin]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Motion sensors"
+aliases:
+  - "Category:Motion sensors"
+source: "https://starwars.fandom.com/wiki/Category:Motion_sensors"
+revision: 15629381
+archived: 2026-12-22
+categories:
+  - "[[Category - Sensors by sensor type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Motion sensors
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

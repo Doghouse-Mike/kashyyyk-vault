@@ -3,8 +3,8 @@ title: "Star Wars: Episode II Attack of the Clones (novelization)"
 aliases:
   - "Star Wars: Episode II Attack of the Clones (novelization)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones_(novelization)"
-revision: 15691815
-archived: 2026-12-03
+revision: 15898663
+archived: 2026-12-21
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Clone Wars novels]]"
@@ -214,7 +214,7 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Episode_II_%E2%80%93_Angriff_der_Klonkrieger_(Roman%29)
 - [español](https://starwars.fandom.com/es/wiki/Star_Wars:_Episodio_II_El_Ataque_de_los_Clones_(novela%29)
 - [français](https://starwars.fandom.com/fr/wiki/Star_Wars_%C3%A9pisode_II_:_L%27Attaque_des_Clones_(roman%29)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_II:_%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%A2%E1%83%94%E1%83%95%E1%83%90_(%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9C%E1%83%98%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_II_%E2%80%94_%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%A2%E1%83%94%E1%83%95%E1%83%90_(%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9C%E1%83%98%29)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA_%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%892%EF%BC%9A%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%B3%E3%81%AE%E6%94%BB%E6%92%83%EF%BC%88%E5%B0%8F%E8%AA%AC%EF%BC%89)
 - [polski](https://www.ossus.pl/biblioteka/Atak_klon%C3%B3w_(adaptacja_powie%C5%9Bciowa%29)
 - [српски / srpski](https://starwars.fandom.com/sr/wiki/Star_Wars_Episode_II:_Attack_of_the_Clones_(novel%29)

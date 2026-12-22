@@ -3,8 +3,8 @@ title: "Waru"
 aliases:
   - "The Waru"
 source: "https://starwars.fandom.com/wiki/Waru"
-revision: 15779740
-archived: 2026-12-03
+revision: 15905706
+archived: 2026-12-21
 categories:
   - "[[Category - Deities]]"
   - "[[Category - Empire Reborn members]]"
@@ -269,19 +269,32 @@ Peña has also written a couple of blogs about Waru and *The Crystal Star*.[^Pe-
 - *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
+- *[[The Dark Side Sourcebook]]*
+- *[[The New Essential Guide to Characters]]*
+- [[The Official Star Wars Fact File 110|*The Official Star Wars Fact File* 110]] SOL 27-30: Han Solo
+- [[The Official Star Wars Fact File 114|*The Official Star Wars Fact File* 114]] SOL 33-36: Anakin Solo
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [So I Became a Prophet Yesterday…](https://web.archive.org/web/20060225001652/https://blogs.starwars.com/abelgpena/2) — [[Abel G. Peña]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/abelgpena/2) is defunct)
 - [[The Dark Forces Saga]]: [Part 6: Outcasts and Megalomaniacs Welcome](https://web.archive.org/web/20100203124431/http://www.wizards.com/default.asp?x=starwars/article/sw20050616a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050616a) is defunct)
 - *[[The New Essential Chronology]]*
+- [Endnotes for *The New Essential Chronology* Part Nine: Uprisings and Insurgencies](https://web.archive.org/web/20101005095739/https://www.starwars.com/eu/lit/ref/f20051025/index.html?page=10) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/f20051025/index.html?page=10) is defunct)
+- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [Star Weird: The Crystal Star](https://web.archive.org/web/20070911001106/https://blogs.starwars.com/abelgpena/92) — [[Abel G. Peña]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/abelgpena/92) is defunct)
-- [[Aliens in the Empire]] - [Part 1: Hierarchy of Power](http://www.starwars.com/hyperspace/member/insideronline/96/indexp2.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
+- [[Aliens in the Empire]] - [Part 2: To a Traitor Go the Spoils](http://www.starwars.com/hyperspace/member/insideronline/97/indexp4.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Jedi Academy Training Manual]]*
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Endnotes for Star Wars: The Unknown Regions](https://web.archive.org/web/20120520173334/https://blogs.starwars.com/danwallace/168) — [[Daniel Wallace]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/danwallace/168) is defunct)
 - *[[The Unknown Regions]]* (Indirect mention only)
+- *[[Star Wars Year by Year - A Visual Chronicle|Star Wars Year by Year: A Visual Chronicle]]*
 - *[[The Essential Reader's Companion]]*
+- [[Star Wars Year by Year - A Visual Chronicle (updated edition)|*Star Wars Year by Year: A Visual Chronicle*, Updated Edition]]
+- *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
+- *[[Star Wars Year By Year - A Visual History, New Edition|Star Wars Year By Year: A Visual History, New Edition]]*
 
 ## Notes and references
 
@@ -301,7 +314,7 @@ Peña has also written a couple of blogs about Waru and *The Crystal Star*.[^Pe-
 
 ## External links
 
-- [Endnotes for Star Wars: The Unknown Regions](https://geekosity.blogspot.com/2010/04/endnotes-for-star-wars-unknown-regions.html) — [Daniel Wallace's Geekosity](https://geekosity.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([backup link](https://web.archive.org/web/20171103135400/https://geekosity.blogspot.com/2010/04/endnotes-for-star-wars-unknown-regions.html))
+- [EG to Warfare: Endnotes Pt. 11](https://jasonfry.tumblr.com/post/24881617404/eg-to-warfare-endnotes-pt-11) — [Jason Fry's Dorkery](https://jasonfry.tumblr.com) on [Tumblr](https://en.wikipedia.org/wiki/Tumblr) ([backup link](https://web.archive.org/web/20121212031451/https://jasonfry.tumblr.com/post/24881617404/eg-to-warfare-endnotes-pt-11))
 
 In other languages
 

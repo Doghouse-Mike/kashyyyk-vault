@@ -1,11 +1,18 @@
 ---
 title: "Category:Chelloa locations"
+aliases:
+  - "Category:Chelloa locations"
+source: "https://starwars.fandom.com/wiki/Category:Chelloa_locations"
+revision: 14927706
+archived: 2026-12-21
+categories:
+  - "[[Category - Grumani sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chelloa locations
+This category is for locations on the [[Planet - Legends|planet]] [[Chelloa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

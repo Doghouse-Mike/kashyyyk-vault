@@ -1,11 +1,18 @@
 ---
 title: "Category:Imara Vex costumes"
+aliases:
+  - "Category:Imara Vex costumes"
+source: "https://starwars.fandom.com/wiki/Category:Imara_Vex_costumes"
+revision: 15362546
+archived: 2026-12-22
+categories:
+  - "[[Category - Armor]]"
+  - "[[Category - Hunters of the Outer Rim costumes]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imara Vex costumes
+This category is for [[Clothing|costumes]] worn by [[Imara Vex]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

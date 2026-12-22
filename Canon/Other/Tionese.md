@@ -1,8 +1,8 @@
 ---
 title: "Tionese"
 source: "https://starwars.fandom.com/wiki/Tionese"
-revision: 12781101
-archived: 2026-12-03
+revision: 15897828
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Writing systems]]"
@@ -28,8 +28,10 @@ Tionese was first mentioned in the book *[[Star Wars - The Rise of Skywalker - T
 
 ## Sources
 
-- *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]* (First mentioned)
+- [[Star Wars - Build the Millennium Falcon 48|*Star Wars: Build the Millennium Falcon* 48]] [[Secrets of Spaceflight|Secrets of Spaceflight: Aurebesh]] (First mentioned)
+- *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
 - *[[Star Wars 100 Objects]]*
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 
 ## Notes and references
 

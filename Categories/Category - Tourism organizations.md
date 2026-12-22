@@ -1,11 +1,16 @@
 ---
 title: "Category:Tourism organizations"
+aliases:
+  - "Category:Tourism organizations"
+source: "https://starwars.fandom.com/wiki/Category:Tourism_organizations"
+revision: 5827283
+archived: 2026-12-22
+categories:
+  - "[[Category - Bureaucratic and government organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tourism organizations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

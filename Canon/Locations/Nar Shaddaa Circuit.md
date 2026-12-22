@@ -1,8 +1,8 @@
 ---
 title: "Nar Shaddaa Circuit"
 source: "https://starwars.fandom.com/wiki/Nar_Shaddaa_Circuit"
-revision: 15829306
-archived: 2026-12-02
+revision: 15895817
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Nar Shaddaa locations]]"
@@ -49,3 +49,7 @@ The Nar Shaddaa Circuit is a podracing track that can be played in the Arcade mo
 ## Notes and references
 
 [^Beyond-Victory-1]: [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]]
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%8A%E3%83%BC%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%80%E3%83%BC%E3%83%BB%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%83%E3%83%88)

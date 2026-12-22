@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars: X-Wing Miniatures Game expansion packs"
+aliases:
+  - "Category:Star Wars: X-Wing Miniatures Game expansion packs"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_X-Wing_Miniatures_Game_expansion_packs"
+revision: 14260300
+archived: 2026-12-22
+categories:
+  - "[[Category - Fantasy Flight Games products]]"
+  - "[[Category - Miniatures game expansion packs]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: X-Wing Miniatures Game expansion packs
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

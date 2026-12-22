@@ -1,11 +1,22 @@
 ---
 title: "Category:Vulpter locations"
+aliases:
+  - "Category:Vulpter locations"
+source: "https://starwars.fandom.com/wiki/Category:Vulpter_locations"
+revision: 15148253
+archived: 2026-12-22
+categories:
+  - "[[Category - Deep Core locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Vulpter - Legends|Vulpter]].
 
-# Vulpter locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Vulpter)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

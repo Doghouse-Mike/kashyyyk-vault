@@ -1,11 +1,16 @@
 ---
 title: "Category:Diago costumes"
+aliases:
+  - "Category:Diago costumes"
+source: "https://starwars.fandom.com/wiki/Category:Diago_costumes"
+revision: 14555988
+archived: 2026-12-21
+categories:
+  - "[[Category - Hunters of the Outer Rim costumes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Diago costumes
+This category is for [[Clothing|costumes]] worn by [[Diago Velaar]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Skal'nas"
 aliases:
   - "Skal-nas"
 source: "https://starwars.fandom.com/wiki/Skal'nas"
-revision: 15581884
-archived: 2026-12-03
+revision: 15901248
+archived: 2026-12-21
 categories:
   - "[[Category - Force-sensitives]]"
   - "[[Category - Legends articles]]"
@@ -61,7 +61,7 @@ During the invasion, Tul'kar was murdered by Xesh and Tul'kar's ship crashed ont
 
 Sometime later, Skal'nas continued the planned invasion of the [[Tython system - Legends|Tython system]], with Sub-Predor Ceh'let helping him. During the invasion, Skal'nas and his fleet came across the [[Je'daii Order|Je'daii]], who fought to defend their home. Soon, [[Ceh'let's flagship|Ceh'let's ship]] was being fired upon and Skal'nas told the female Rakata to retreat, and she did so, but not before defying him. Skal'nas retreated to [[Ska Gora]], where Ceh'let would later join him. Skal'nas told Ceh'let that the Rakata were starting to lose their Force-sensitivity and that the Rakata would need to start using the [[Prime Gate (Tython)|Infinity Gate]] on Tython. He also said that they would rule Tython together once they defeated the Je'daii, though this was a lie. Once Ceh'let lowered her defenses, Skal'nas killed her with [[Force lightning - Legends|Force lightning]] for defying him.[^FW-1-3]
 
-Later, on Tython, Skal'nas dueled both Xesh and his brother, only to be sliced across the chest, falling to his death within a pool of acid.[^Force-War-5-1]
+Later, on Tython, Skal'nas dueled both Xesh and his lover Shae Koda, only to be sliced across the chest, falling to his death within a pool of acid.[^Force-War-5-1]
 
 ## Appearances
 

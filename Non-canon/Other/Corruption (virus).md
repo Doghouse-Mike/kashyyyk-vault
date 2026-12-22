@@ -1,8 +1,8 @@
 ---
 title: "Corruption (virus)"
 source: "https://starwars.fandom.com/wiki/Corruption_(virus)"
-revision: 15520185
-archived: 2026-12-02
+revision: 15886679
+archived: 2026-12-21
 categories:
   - "[[Category - Computer viruses]]"
   - "[[Category - LEGO content]]"
@@ -12,12 +12,12 @@ continuity: "Non-canon"
 tags:
   - fandom/starwars
 ---
-![Purple electricity emanating from the Observatory due to the corruption.|250](https://static.wikia.nocookie.net/starwars/images/f/f9/Castaways-Corruption.png/revision/latest/scale-to-width-down/800)
+![Purple energy emanating from the Observatory due to the corruption|250](https://static.wikia.nocookie.net/starwars/images/f/f9/Castaways-Corruption.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Purple electricity emanating from the Observatory due to the corruption.
+> Purple energy emanating from the Observatory due to the corruption
 
-Purple electricity emanating from the Observatory due to the corruption.
+Purple energy emanating from the Observatory due to the corruption
 
 The **corruption** was a virus that plagued the [[Observatory (The Island)|Observatory]] and its connected [[Observatory HoloSimulator]]. Its presence risked destroying the history stored in the Observatory's archives.[^Castaways-1]
 

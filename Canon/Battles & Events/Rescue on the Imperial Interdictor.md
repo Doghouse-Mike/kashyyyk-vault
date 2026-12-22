@@ -1,8 +1,8 @@
 ---
 title: "Rescue on the Imperial Interdictor"
 source: "https://starwars.fandom.com/wiki/Rescue_on_the_Imperial_Interdictor"
-revision: 15613755
-archived: 2026-12-03
+revision: 15896336
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 4 BBY]]"
   - "[[Category - Battles in the Mid Rim]]"
@@ -111,13 +111,15 @@ After breaking free of the Imperial Interdictor, Commander Sato's CR90 corvette 
 > ―Jun Sato and Ezra Bridger, referring to Kanan and Rex during the rescue.
 >
 
-The destruction of the Imperial Interdictor was another victory in the rebellion's struggle against the Galactic Empire. The rebels not only succeeded in rescuing their captured comrades but also managed to deprive the Empire of another weapon. While Commander Sato praised Jarrus, Rex, and Bridger for rescuing them, he neglected to mention Chopper's role. When Chopper hooted, Bridger assured him that it was a team effort.[^Stealth-Strike-3]
+The destruction of the Imperial Interdictor was another victory in the rebellion's struggle against the Galactic Empire. The rebels not only succeeded in rescuing their captured comrades but also managed to deprive the Empire of another weapon. While Commander Sato praised Jarrus, Rex, and Bridger for rescuing them, he neglected to mention Chopper's role. When Chopper hooted, Bridger assured him that it was a team effort.[^Stealth-Strike-3] After the mission, [[Hera Syndulla]] and the Spectres reported the existence of the *Interdictor* to [[Alliance High Command]].[^Star-Pilots-4]
 
 Unknown to the rebels, Admiral Titus survived the destruction of the Imperial Interdictor and its escort ships by fleeing into an [[Escape pod|escape pod]]. However, many Imperial personnel were killed in the explosion. Shortly later, Agent Kallus arrived with a fleet of [[Imperial-class Star Destroyer|Imperial Star Destroyers]]. When a humiliated Admiral Titus contacted Kallus via [[Hologram|hologram]], Kallus mockingly asked the Admiral whether he had any problems with the boy. For the Empire, the destruction of the Imperial Interdictor was one in a chain of losses against the rebellion.[^Stealth-Strike-3]
 
 ## Behind the scenes
 
 The rescue on the Imperial Interdictor first appeared on the *[[Star Wars Rebels]]* episode "[[Stealth Strike]]," which debuted on [[Disney XD]] on [[November 25]], [[2015]]. This episode marked the introduction of a new secondary antagonist [[Brom Titus]], who was played by [[Derek Partridge]]. It also saw the reappearance of the [[Interdictor]] vessel, a warship that had first appeared in the [[1989]] [[Star Wars Legends|Legends]] role-playing guide *[[Imperial Sourcebook]]*.
+
+The in-universe history book *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]* erroneously describes the rebel pilot [[Wedge Antilles]] as being active in the rebellion at the time of the rescue mission aboard the *Interdictor*.[^Star-Pilots-4] However, Antilles only joined the rebellion long after the rescue mission[^Timeline-1] during the events of [[Star Wars Rebels Season Three|*Star Wars Rebels* Season Three]] in the episode "[[The Antilles Extraction]]."[^Extrac-5]
 
 ## Appearances
 
@@ -144,6 +146,8 @@ The rescue on the Imperial Interdictor first appeared on the *[[Star Wars Rebels
 [^Timeline-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^DayDutyDate-2]: [[Martin Fisher]] ([@tronprogram2](https://twitter.com/tronprogram2)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/tronprogram2/status/702946976934002688) on [[February 25]], [[2016]]): "@LelalMekha between Stealth Strike and Future of the Force" (screenshot) (In response to: @tronprogram2 And now, my usual question, if you don't mind: where in the timeline? :-)) places "[[A Day's Duty]]," which features the [[Battle with Phoenix Squadron]], after "[[Stealth Strike]]," which features the rescue on the Imperial Interdictor.
 [^Stealth-Strike-3]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Stealth Strike]]"
+[^Star-Pilots-4]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^Extrac-5]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Antilles Extraction]]"
 
 \
 

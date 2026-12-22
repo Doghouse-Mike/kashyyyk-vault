@@ -5,8 +5,8 @@ aliases:
   - "Ancient krayt dragon"
   - "Bull dragon"
 source: "https://starwars.fandom.com/wiki/Krayt_dragon/Legends"
-revision: 15814944
-archived: 2026-12-02
+revision: 15890148
+archived: 2026-12-21
 categories:
   - "[[Category - Carnivorous creatures]]"
   - "[[Category - Creatures of Tatooine]]"
@@ -101,6 +101,11 @@ Krayt dragon meat was edible. The cookbook *[[Essential Cooking Skills]]* detail
 
 ## Species
 
+> "*Them's Krayt Dragons, some of the most fearsome creatures to walk the Tatooine sands.*"
+>
+> ―[[Arno (Tatooinian)|Arno]]
+>
+
 At least two species and several subspecies of krayt dragons existed.
 
 ![A in the deserts of|200](https://static.wikia.nocookie.net/starwars/images/c/c7/Krayt-swg1.jpg/revision/latest/scale-to-width-down/800)
@@ -148,15 +153,15 @@ A krayt dragon skeleton exhibited at the Corellian Science Museum.
 
 The Sand People often made fearsome-looking backpacks from the skulls of krayt dragons.
 
-In [[32 BBY - Legends|32 BBY]], [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]] was captured by [[Crime lord - Legends|crime lord]] [[Gardulla Besadii the Elder - Legends|Gardulla]] and was forced to battle her [[Gardulla's krayt dragon|krayt dragon]], ultimately slaying the beast.[^bountyhunter-11]
+In [[32 BBY - Legends|32 BBY]], [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]] was captured by [[Crime lord - Legends|crime lord]] [[Gardulla Besadii the Elder - Legends|Gardulla]] and was forced to battle her [[Gardulla's krayt dragon|krayt dragon]], ultimately slaying the beast.[^bountyhunter-12]
 
-According to [[Han Solo - Legends|Han Solo]] and [[Gavin Darklighter]], Krayt Dragons were an integral part of a traditional Tatooine pre-wedding party for the groom-to-be, which is why it was perhaps fortunate that [[Luke Skywalker - Legends|Luke Skywalker's]] was held on [[Coruscant - Legends|Coruscant]], in the [[Corellia - Legends|Corellian]] tradition instead.[^union-12]
+According to [[Han Solo - Legends|Han Solo]] and [[Gavin Darklighter]], Krayt Dragons were an integral part of a traditional Tatooine pre-wedding party for the groom-to-be, which is why it was perhaps fortunate that [[Luke Skywalker - Legends|Luke Skywalker's]] was held on [[Coruscant - Legends|Coruscant]], in the [[Corellia - Legends|Corellian]] tradition instead.[^union-13]
 
 [[Darth Krayt|A'Sharad Hett]], a [[Human - Legends|Human]] [[Jedi - Legends|Jedi]] who lived among the Sand People with [[Sharad Hett|his father]], took the name Darth Krayt after the dragons upon becoming a [[Sith Lord - Legends|Sith Lord]].
 
 **The following section contains information from a *[[Star Wars Tales]]* [[Star Wars Tales 1|1]]–[[Star Wars Tales 20|20]] story that was referenced in no other [[Star Wars Legends|*Star Wars* Legends]] source. [[Lucasfilm]] considered all *Tales* 1–20 content that was not "completely outrageous or intentionally comic" to have some level of [[Canon|canonicity]] within the Legends continuity. Editor discretion is advised.**
 
-In [[9 BBY - Legends|9 BBY]], [[Luke Skywalker - Legends|Luke Skywalker]] and another boy called [[Anakin Skywalker - Legends|Annie]] encountered a krayt dragon during a sandstorm and Luke was able to kill it with a [[Gaderffii stick|gaffii stick]] that the pair had taken from the body of a [[Tusken Raider - Legends|tusken raider]]. However, when his [[Owen Lars - Legends|Uncle Owen]] and other searchers found Luke there was no sign of the other boy or the dragon and believed the experience to be a hallucination due to [[Dust fever|dust fever]]. [^Sandstorm-comic-13]
+In [[9 BBY - Legends|9 BBY]], [[Luke Skywalker - Legends|Luke Skywalker]] and another boy called [[Anakin Skywalker - Legends|Annie]] encountered a krayt dragon during a sandstorm and Luke was able to kill it with a [[Gaderffii stick|gaffii stick]] that the pair had taken from the body of a [[Tusken Raider - Legends|tusken raider]]. However, when his [[Owen Lars - Legends|Uncle Owen]] and other searchers found Luke there was no sign of the other boy or the dragon and believed the experience to be a hallucination due to [[Dust fever|dust fever]]. [^Sandstorm-comic-14]
 
 ***Star Wars Tales* 1–20 information ends here.**
 
@@ -207,10 +212,11 @@ Krayt dragons were intended to first appear in *[[Star Wars - Dark Forces|Star W
 [^KOTOR-7]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 [^Shadows-of-Mindor-8]: *[[Luke Skywalker and the Shadows of Mindor]]*
 [^SWG-ECS-9]: [[Star Wars Galaxies#An Empire Divided|*Star Wars Galaxies: An Empire Divided*]] — Item: "ESSENTIAL COOKING SKILLS"
-[^Star-Wars-Republic-Outlander-10]: ° *[[Star Wars - Outlander|Star Wars: Outlander]]*
-[^bountyhunter-11]: *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]*
-[^union-12]: ° *[[Star Wars - Union|Star Wars: Union]]*
-[^Sandstorm-comic-13]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Sandstorm (comic story)|Sandstorm]]" — [[Star Wars Tales 15|*Star Wars Tales* 15]]
+[^Tatooine-Manhunt-10]: *[[Tatooine Manhunt]]*
+[^Star-Wars-Republic-Outlander-11]: ° *[[Star Wars - Outlander|Star Wars: Outlander]]*
+[^bountyhunter-12]: *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]*
+[^union-13]: ° *[[Star Wars - Union|Star Wars: Union]]*
+[^Sandstorm-comic-14]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Sandstorm (comic story)|Sandstorm]]" — [[Star Wars Tales 15|*Star Wars Tales* 15]]
 
 ## External links
 

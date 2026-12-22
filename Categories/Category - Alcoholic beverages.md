@@ -1,15 +1,29 @@
 ---
 title: "Category:Alcoholic beverages"
+aliases:
+  - "Category:Alcoholic beverages"
+source: "https://starwars.fandom.com/wiki/Category:Alcoholic_beverages"
+revision: 15627114
+archived: 2026-12-21
+categories:
+  - "[[Category - Beverages by type]]"
+  - "[[Category - Drugs and medicine]]"
+kind: "Medicine"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Alcohol|alcoholic]] [[Alcohol - Legends|beverages]].
 
-# Alcoholic beverages
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Alkoholische_Getr%C3%A4nke)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9A%E1%83%99%E1%83%9D%E1%83%B0%E1%83%9D%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%90%E1%83%A1%E1%83%9B%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Alkoll%C3%BC_i%C3%A7ecekler)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%90%D0%BB%D0%BA%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C%D0%BD%D1%96_%D0%BD%D0%B0%D0%BF%D0%BE%D1%97)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (238)
+## Pages in this category (244)
 
 - [[Abrax]]
 - [[Accarrgm]]
@@ -50,6 +64,12 @@ tags:
 - [[Calamari Xinphar]]
 - [[Captain's Special]]
 - [[Cassandran choholl]]
+- [[Category - Beer|Category:Beer]]
+- [[Category - Cocktails|Category:Cocktails]]
+- [[Category - Corellian alcohols|Category:Corellian alcohols]]
+- [[Category - Liquors|Category:Liquors]]
+- [[Category - Meads|Category:Meads]]
+- [[Category - Wines|Category:Wines]]
 - [[Chandrilan Blue '439]]
 - [[Chandrilan raava]]
 - [[Cider - Legends|Cider/Legends]]

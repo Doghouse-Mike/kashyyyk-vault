@@ -1,11 +1,19 @@
 ---
 title: "Category:720 light freighters"
+aliases:
+  - "Category:720 light freighters"
+source: "https://starwars.fandom.com/wiki/Category:720_light_freighters"
+revision: 14075693
+archived: 2026-12-21
+categories:
+  - "[[Category - Ghtroc Industries products]]"
+  - "[[Category - Light freighters]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 720 light freighters
+This category is for [[720 light freighter - Legends|Class 720 freighters]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

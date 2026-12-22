@@ -1,11 +1,18 @@
 ---
 title: "Category:Double-bladed spinning lightsabers"
+aliases:
+  - "Category:Double-bladed spinning lightsabers"
+source: "https://starwars.fandom.com/wiki/Category:Double-bladed_spinning_lightsabers"
+revision: 15629448
+archived: 2026-12-21
+categories:
+  - "[[Category - Lightsabers]]"
+kind: "Weapons"
+weapon_class: "Lightsabers"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Double-bladed spinning lightsabers
+This category is for individual [[Double-bladed spinning lightsaber|double-bladed spinning lightsabers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

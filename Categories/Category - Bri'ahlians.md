@@ -1,11 +1,17 @@
 ---
 title: "Category:Bri'ahlians"
+aliases:
+  - "Category:Bri'ahlians"
+source: "https://starwars.fandom.com/wiki/Category:Bri'ahlians"
+revision: 8445466
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bri'ahlians
+This category is for members of the **[[Bri'ahl (species)|Bri'ahlian]]** species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

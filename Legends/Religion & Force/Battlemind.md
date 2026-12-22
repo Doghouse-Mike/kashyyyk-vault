@@ -5,8 +5,8 @@ aliases:
   - "Battle strike"
   - "Battlestrike"
 source: "https://starwars.fandom.com/wiki/Battlemind"
-revision: 15882416
-archived: 2026-12-02
+revision: 15905157
+archived: 2026-12-21
 categories:
   - "[[Category - Control powers]]"
   - "[[Category - Legends articles]]"
@@ -45,7 +45,9 @@ The most notable practitioner of Battlemind was [[Mace Windu - Legends|Mace Wind
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The Predators]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]] (Mentioned only)
+- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct) (Mentioned only)
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
+- [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct)
 - "[[No Place Like Home]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - "[[Heart of Evil - A Hero Seeks Not Vengeance|Heart of Evil: A Hero Seeks Not Vengeance]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - *[[The Last of the Jedi - Master of Deception|The Last of the Jedi: Master of Deception]]* (Mentioned only) (as battle-mind)

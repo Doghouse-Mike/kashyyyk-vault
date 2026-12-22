@@ -1,8 +1,8 @@
 ---
 title: "Counselor to the Empire"
 source: "https://starwars.fandom.com/wiki/Counselor_to_the_Empire"
-revision: 15811241
-archived: 2026-12-02
+revision: 15899720
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire ranks]]"
@@ -46,12 +46,12 @@ By his will, Rax rallied the remaining [[Imperial Military]] under his banner an
 > ―Rae Sloane, to Gallius Rax
 >
 
-![The Counselor to the Empire was the de facto regent of the Galactic Empire during the last days of the Galactic Civil War.|250](https://static.wikia.nocookie.net/starwars/images/8/82/ShadowCouncil-BattleOfJakkuRepublicUnderSiege2.png/revision/latest/scale-to-width-down/800)
+![The Counselor to the Empire was the de facto regent of the Galactic Empire during its last days.|250](https://static.wikia.nocookie.net/starwars/images/8/82/ShadowCouncil-BattleOfJakkuRepublicUnderSiege2.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> The Counselor to the Empire was the de facto regent of the Galactic Empire during the last days of the Galactic Civil War.
+> The Counselor to the Empire was the de facto regent of the Galactic Empire during its last days.
 
-The Counselor to the Empire was the *de facto* regent of the Galactic Empire during the last days of the Galactic Civil War.
+The Counselor to the Empire was the *de facto* regent of the Galactic Empire during its last days.
 
 The loyalist portions[^Victory-s-Price-4] of the [[Galactic Empire]] were effectively ruled by the Counselor to the Empire during the final [[Standard month|months]] of the [[Galactic Civil War]]. Effectively ruling the Empire in all but [[Galactic Emperor|name]], the counselor superseded the [[Grand Vizier]]—the second-highest [[Politics|political]] office in the Imperial regime—in power if not in rank. Though the counselor was officially the equivalent of an [[Advisor|advisor]], the position was in reality—a [[Galactic Emperor|regency]] that filled the vacuum of power that ensued after [[Darth Sidious]]' [[Death|death]], making the position an [[Emperor]] in all but name.[^Life-Debt-1] The counselor was, therefore, the leader of the [[Shadow Council]], rather than its advisor, due to [[Fleet Admiral]] [[Gallius Rax]]'s personal authority and influence as its founder.[^Empire-s-End-3]
 

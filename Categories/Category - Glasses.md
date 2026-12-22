@@ -1,11 +1,17 @@
 ---
 title: "Category:Glasses"
+aliases:
+  - "Category:Glasses"
+source: "https://starwars.fandom.com/wiki/Category:Glasses"
+revision: 15629412
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by type]]"
+  - "[[Category - Eyewear]]"
+  - "[[Category - Headgear]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Glasses
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

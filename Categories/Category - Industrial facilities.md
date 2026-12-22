@@ -1,15 +1,27 @@
 ---
 title: "Category:Industrial facilities"
+aliases:
+  - "Category:Industrial facilities"
+source: "https://starwars.fandom.com/wiki/Category:Industrial_facilities"
+revision: 14269663
+archived: 2026-12-22
+categories:
+  - "[[Category - Buildings]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Factories, refineries, mines, and other production facilities.
 
-# Industrial facilities
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Instalaciones_industriales)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Installations_industrielles)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%A0%E1%83%94%E1%83%AC%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D_%E1%83%93%E1%83%90%E1%83%AC%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (179)
+## Pages in this category (190)
 
 - [[Abandoned smelting plant]]
 - [[Adrenal synthesis factory]]
@@ -26,7 +38,15 @@ tags:
 - [[Bis Refinery]]
 - [[Boonda's fortress]]
 - [[Bubble wort processing plant]]
+- [[Cadmium Beet Processing]]
 - [[Carbonite-processing plant]]
+- [[Category - Droid factories|Category:Droid factories]]
+- [[Category - Factory types|Category:Factory types]]
+- [[Category - Factory worlds|Category:Factory worlds]]
+- [[Category - Foundries|Category:Foundries]]
+- [[Category - Imperial factory facilities|Category:Imperial factory facilities]]
+- [[Category - Mining facilities|Category:Mining facilities]]
+- [[Category - Shipyards|Category:Shipyards]]
 - [[CIS Weapons Factory]]
 - [[Class-3 toxic weapons dump]]
 - [[CMC-RP05 resource pad]]
@@ -67,6 +87,7 @@ tags:
 - [[Gratz Foundry]]
 - [[Gullet]]
 - [[Helical HyperCom production facility]]
+- [[Honest Igor's Chemical Emporium]]
 - [[Hrakert Station]]
 - [[Hyperfuel refinery]]
 - [[Ice Station Beta - Legends|Ice Station Beta/Legends]]
@@ -142,6 +163,7 @@ tags:
 - [[Shipyard - Legends|Shipyard/Legends]]
 - [[Sienar Fleet Systems facility]]
 - [[Sienar Fleet Systems factory]]
+- [[Slaughter House]]
 - [[Sorbee Manufacturing facility]]
 - [[SoroSuub Refinery]]
 - [[SoroSuub Research Facility]]
@@ -149,6 +171,7 @@ tags:
 - [[Station 321]]
 - [[Station 432]]
 - [[Sulphur Pits of Vulcar]]
+- [[Tannery]]
 - [[Taris ChemWorks Factory]]
 - [[Taspir III power plant]]
 - [[Theed plasma refinery]]

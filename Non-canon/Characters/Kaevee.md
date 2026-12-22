@@ -1,8 +1,8 @@
 ---
 title: "Kaevee"
 source: "https://starwars.fandom.com/wiki/Kaevee"
-revision: 15643025
-archived: 2026-12-02
+revision: 15899516
+archived: 2026-12-21
 categories:
   - "[[Category - Cut content from Star Wars - Knights of the Old Republic II - The Sith Lords]]"
   - "[[Category - Females]]"
@@ -31,11 +31,11 @@ tags:
 > | Affiliation(s) | [[Jedi Order - Legends\|Jedi Order]] |
 > | Masters | [[Kaevee's Jedi Master]] |
 
-**Kaevee** (pronounced /[keɪ'vi](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Gender - Legends|female]] [[Padawan - Legends|Padawan]] studying at the Jedi Enclave on [[Dantooine - Legends|Dantooine]] during the [[Jedi Civil War]].
+**Kaevee** was a [[Gender - Legends|female]] [[Padawan - Legends|Padawan]] studying at the Jedi Enclave on [[Dantooine - Legends|Dantooine]] during the [[Jedi Civil War]].
 
 ## Biography
 
-By the [[Attack on Dantooine (Jedi Civil War)|Attack on Dantooine]] in [[3956 BBY]], Kaevee was at an early training stage, not yet knowing all of the [[Jedi Code - Legends|Jedi Code]] and unable to distinguish the two sides of [[The Force - Legends|the Force]]. When the [[Sith - Legends|Sith]] assaulted the [[Jedi Enclave]], seeking [[Revan - Legends|Revan]]—and asking questions only about Revan—Kaevee was outside the Enclave. She tried hiding in the [[Matale family|Matale]] [[Matale estate|estate]], only to see [[Shen Matale]] and other Matales die and their house burn.
+By the [[Attack on Dantooine (Jedi Civil War)|Attack on Dantooine]] in [[3956 BBY]], Kaevee was at an early training stage, not yet knowing all of the [[Jedi Code - Legends|Jedi Code]] and unable to distinguish the two sides of [[The Force - Legends|the Force]]. When the [[Sith - Legends|Sith]] assaulted the [[Jedi Enclave]], seeking [[Revan - Legends|Revan]]—and asking questions only about Revan—Kaevee was outside the Enclave. She tried hiding in the [[Matale family|Matale]] [[Khoonda plains settlement|estate]], only to see [[Shen Matale]] and other Matales die and their house burn.
 
 She took residence in the Enclave sublevel, summoning [[Laigrek|laigreks]] and ordering them to kill any intruders, calling them her "pets," as she felt her mission was to protect the Enclave at all costs. Eventually, she was discovered by [[Meetra Surik]].
 

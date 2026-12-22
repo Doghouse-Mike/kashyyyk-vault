@@ -1,11 +1,14 @@
 ---
 title: "Category:Chirq Council"
+aliases:
+  - "Category:Chirq Council"
+source: "https://starwars.fandom.com/wiki/Category:Chirq_Council"
+revision: 11860945
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chirq Council
+This category is for articles related of the [[Chirq Council]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

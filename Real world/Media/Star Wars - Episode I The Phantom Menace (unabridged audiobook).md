@@ -3,8 +3,8 @@ title: "Star Wars: Episode I The Phantom Menace (unabridged audiobook)"
 aliases:
   - "Star Wars: Episode I The Phantom Menace (unabridged audiobook)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace_(unabridged_audiobook)"
-revision: 15360892
-archived: 2026-12-03
+revision: 15898580
+archived: 2026-12-21
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Audiobooks with French editions]]"
@@ -155,4 +155,4 @@ Miscellanea
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Star_Wars_%C3%A9pisode_I_:_La_Menace_Fant%C3%B4me_(livre_audio%29)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I:_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90_(%E1%83%A8%E1%83%94%E1%83%A3%E1%83%9B%E1%83%9D%E1%83%99%E1%83%9A%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%90%E1%83%A3%E1%83%93%E1%83%98%E1%83%9D%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%98%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I_%E2%80%94_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90_(%E1%83%A8%E1%83%94%E1%83%A3%E1%83%9B%E1%83%9D%E1%83%99%E1%83%9A%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%90%E1%83%A3%E1%83%93%E1%83%98%E1%83%9D%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%98%29)

@@ -1,8 +1,8 @@
 ---
 title: "StarScavenger"
 source: "https://starwars.fandom.com/wiki/StarScavenger"
-revision: 15689588
-archived: 2026-12-03
+revision: 15900842
+archived: 2026-12-21
 categories:
   - "[[Category - Freighters]]"
   - "[[Category - LEGO set content]]"
@@ -129,7 +129,7 @@ The *StarScavenger* on Tatooine
 
 Worried about their younger brother, Zander and Kordi traveled to Naboo, Cloud City, Kashyyyk and Tatooine in an attempt to find him. After having their tools stolen by [[Jawa|Jawas]] on Tatooine, the Freemakers decided to return to the Freemaker Garage. After landing the *StarScavenger*, they were confronted by Furlac who demanded payment for their rent. Naare, Graballa, and his henchmen then ambushed the Freemakers. In an attempt to draw Rowan out of hiding, Naare [[Torture|tortured]] Kordi and Zander psychologically. She damaged the *StarScavenger* and ripped its cannons off to break him. This had the desired effect and Rowan returned within Roger to [[Duel on the Wheel|fight]] Naare. Despite a fierce resistance by the Freemakers, Naare discovered that Roger knew where the seventh Kyber Saber crystal was hidden and stole his head.[^Duel-of-Destiny-4]
 
-Using his Force powers, Rowan repaired the damaged *StarScavenger*. The Freemakers then [[Skirmish on Coruscant (Kyber Saber)|traveled]] to the galactic capital [[Coruscant]] as part of Rowan's plan to steal the Kyber Saber from Naare by posing as Emperor Palpatine. After infiltrating the [[Imperial Palace]] and recovering Roger's head, Kordi and Zander returned to the *StarScavenger*. When Naare threw several civilians from a platform, Kordi and Zander used the *StarScavenger* to rescue them. Later, the two siblings used the *StarScavenger* to pick up Rowan and the stolen Kyber Saber from the Imperial Palace.[^Return-12]
+Using his Force powers, Rowan repaired the damaged *StarScavenger*. The Freemakers then [[Clash on Coruscant - LEGO|traveled]] to the galactic capital [[Coruscant]] as part of Rowan's plan to steal the Kyber Saber from Naare by posing as Emperor Palpatine. After infiltrating the [[Imperial Palace]] and recovering Roger's head, Kordi and Zander returned to the *StarScavenger*. When Naare threw several civilians from a platform, Kordi and Zander used the *StarScavenger* to rescue them. Later, the two siblings used the *StarScavenger* to pick up Rowan and the stolen Kyber Saber from the Imperial Palace.[^Return-12]
 
 The Freemakers then raced their ship through the skylanes of Coruscant with TIE fighters in pursuit. While Zander used the [[Blazemaker Mark II]] to distract the Imperials, Rowan used the Force to reconfigure the *StarScavenger*'s shape and escape into space. Once in space, the Freemakers traveled to [[Sullust]] where Rowan plunged the Kyber Saber into a [[Volcano|volcano]], destroying it. The Freemakers then decided not to return to the Wheel and to instead travel through the galaxy. Later, the *StarScavenger* encountered the [[Rebel Alliance Navy|Alliance Fleet]] and accepted an invitation by [[Admiral]] [[Gial Ackbar|Acbkar]] to join the [[Alliance to Restore the Republic|Rebel Alliance]].[^Return-12]
 

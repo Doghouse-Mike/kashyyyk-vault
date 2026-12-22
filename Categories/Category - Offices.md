@@ -1,15 +1,26 @@
 ---
 title: "Category:Offices"
+aliases:
+  - "Category:Offices"
+source: "https://starwars.fandom.com/wiki/Category:Offices"
+revision: 13559714
+archived: 2026-12-22
+categories:
+  - "[[Category - Rooms]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Offices.
 
-# Offices
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Oficinas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%91%E1%83%98%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ofisler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (112)
+## Pages in this category (115)
 
 - [[Administration building (2)|Administration building]]
 - [[Administrator Senior's office]]
@@ -22,6 +33,7 @@ tags:
 - [[Bail Organa's office - Legends|Bail Organa's office/Legends]]
 - [[Balada's office]]
 - [[Blevin's office]]
+- [[Category - Citizen assistance offices|Category:Citizen assistance offices]]
 - [[Cathers' office]]
 - [[Chancellor's Suite - Legends|Chancellor's Suite/Legends]]
 - [[Chancellor's working office]]
@@ -76,6 +88,7 @@ tags:
 - [[Melan's office]]
 - [[Metatheran Cartel operations office]]
 - [[Moap's office]]
+- [[Mon Mothma's home office]]
 - [[Mon Mothma's office (Chandrila)]]
 - [[Mon Mothma's Senate office]]
 - [[Morlish Veed's office]]
@@ -122,4 +135,5 @@ tags:
 - [[Vark Tarpalin's office]]
 - [[VeerTa's temporary office]]
 - [[Xanatos's private office]]
+- [[Zakuul Office Complex]]
 - [[Zax's bounty office]]

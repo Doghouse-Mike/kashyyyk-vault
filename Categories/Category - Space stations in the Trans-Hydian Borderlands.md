@@ -1,11 +1,18 @@
 ---
 title: "Category:Space stations in the Trans-Hydian Borderlands"
+aliases:
+  - "Category:Space stations in the Trans-Hydian Borderlands"
+source: "https://starwars.fandom.com/wiki/Category:Space_stations_in_the_Trans-Hydian_Borderlands"
+revision: 14924849
+archived: 2026-12-22
+categories:
+  - "[[Category - Space stations by region]]"
+  - "[[Category - Trans-Hydian Borderlands locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Space stations in the Trans-Hydian Borderlands
+This category is for [[Space station|space stations]] located in the [[Trans-Hydian Borderlands]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

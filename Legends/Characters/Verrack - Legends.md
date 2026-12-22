@@ -3,8 +3,8 @@ title: "Verrack/Legends"
 aliases:
   - "Verrack/Legends"
 source: "https://starwars.fandom.com/wiki/Verrack/Legends"
-revision: 15778773
-archived: 2026-12-03
+revision: 15888530
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Fleet captains]]"
   - "[[Category - Legends articles]]"
@@ -26,10 +26,10 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Mon Calamari - Legends\|Mon Calamari]][^ROTJ-1] |
-> | Gender | [[Gender - Legends\|Male]][^ROTJ-1] |
+> | Species | [[Mon Calamari - Legends\|Mon Calamari]][^Customizable-Card-Game-1] |
+> | Pronouns | His[^Customizable-Card-Game-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^Customizable-Card-Game-2]<br>• [[Alliance Fleet - Legends\|Alliance Fleet]][^Customizable-Card-Game-2]<br>• [[New Republic - Legends\|New Republic]][^TEGTW-3]<br>• [[New Republic Defense Fleet - Legends\|New Republic Defense Fleet]][^TEGTW-3]<br>• [[New Republic Third Fleet\|New Republic Third Battle Group]][^TEGTW-3] |
+> | Affiliation(s) | • [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^ROTJ-2]<br>• [[Alliance Fleet - Legends\|Alliance Fleet]][^ROTJ-2]<br>• [[New Republic - Legends\|New Republic]][^TEGTW-3]<br>• [[New Republic Defense Fleet - Legends\|New Republic Defense Fleet]][^TEGTW-3]<br>• [[New Republic Third Fleet\|New Republic Third Battle Group]][^TEGTW-3] |
 
 > "*Admiral! We have enemy ships in sector 47!*"\
 > "*It's a trap!*"
@@ -41,7 +41,7 @@ tags:
 
 ## Biography
 
-Verrack's expertise in power systems was greatly appreciated as well as needed by the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic's]] [[Alliance Fleet - Legends|fleet]]. In addition to his technical skills, Verrack also had experience as a [[Gunner - Legends|gunner]].[^Customizable-Card-Game-2] He served aboard [[Home One - Legends|*Home One*]] during the [[Battle of Endor - Legends|Battle of Endor]], sitting behind [[Admiral - Legends|Admiral]] [[Gial Ackbar - Legends|Ackbar]] at one of the bridge consoles.[^ROTJ-1]
+Verrack's expertise in power systems was greatly appreciated as well as needed by the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic's]] [[Alliance Fleet - Legends|fleet]]. In addition to his technical skills, Verrack also had experience as a [[Gunner - Legends|gunner]].[^Customizable-Card-Game-1] He served aboard [[Home One - Legends|*Home One*]] during the [[Battle of Endor - Legends|Battle of Endor]], sitting behind [[Admiral - Legends|Admiral]] [[Gial Ackbar - Legends|Ackbar]] at one of the bridge consoles.[^ROTJ-2]
 
 Following the Battle of Endor, Verrack was promoted [[Captain - Legends|captain]] of the [[Maria (MC80 Star Cruiser)|*Maria*]], in the [[New Republic Third Fleet]]. He destroyed [[Grand Admiral - Legends|Grand Admiral]] [[Peccati Syn|Syn's]] [[Silooth (Star Destroyer)|*Silooth*]] during the [[Liberation of Kashyyyk - Legends|Liberation of Kashyyyk]].[^TEGTW-3]
 
@@ -52,7 +52,7 @@ Following the Battle of Endor, Verrack was promoted [[Captain - Legends|captain]
 > ―A Mon Calamari controller.
 >
 
-Verrack first appeared as an unnamed Mon Calamari controller in the [[Star Wars - Return of the Jedi (novelization)|*Star Wars: Return of the Jedi* novelization]] written by [[James Kahn]] and published on [[May 12]], [[1983]].[^YBY-5] He would makes his screen debut in [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]], though with slightly altered lines.[^ROTJ-1] Verrack later received a name and a quick backstory in the *[[Death Star II Limited]]* expansion set of the [[Star Wars Customizable Card Game]], released in [[July]] [[2000]].[^Customizable-Card-Game-2]
+Verrack first appeared as an unnamed Mon Calamari controller in the [[Star Wars - Return of the Jedi (novelization)|*Star Wars: Return of the Jedi* novelization]] written by [[James Kahn]] and published on [[May 12]], [[1983]].[^YBY-5] He would makes his screen debut in [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]], though with slightly altered lines.[^ROTJ-2] Verrack later received a name and a quick backstory in the *[[Death Star II Limited]]* expansion set of the [[Star Wars Customizable Card Game]], released in [[July]] [[2000]].[^Customizable-Card-Game-1]
 
 ## Appearances
 
@@ -79,8 +79,8 @@ Verrack first appeared as an unnamed Mon Calamari controller in the [[Star Wars 
 
 ## Notes and references
 
-[^ROTJ-1]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
-[^Customizable-Card-Game-2]: [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Death Star II Limited]]* Card: [Captain Verrack](https://res.starwarsccg.org/cardlists/images/starwars/DeathStarII-Light/large/captainverrack.gif) ([backup link](https://web.archive.org/web/20220801172220/https://res.starwarsccg.org/cardlists/images/starwars/DeathStarII-Light/large/captainverrack.gif))
+[^Customizable-Card-Game-1]: [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Death Star II Limited]]* Card: [Captain Verrack](https://res.starwarsccg.org/cardlists/images/starwars/DeathStarII-Light/large/captainverrack.gif) ([backup link](https://web.archive.org/web/20220801172220/https://res.starwarsccg.org/cardlists/images/starwars/DeathStarII-Light/large/captainverrack.gif))
+[^ROTJ-2]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^TEGTW-3]: *[[The Essential Guide to Warfare]]*
 [^ROTJ-Novel-4]: [[Star Wars - Return of the Jedi (novelization)|*Star Wars: Return of the Jedi* novelization]]
 [^YBY-5]: *[[Star Wars Year By Year - A Visual History, New Edition|Star Wars Year By Year: A Visual History, New Edition]]*

@@ -3,8 +3,8 @@ title: "Hydian Way/Legends"
 aliases:
   - "Hydian Way/Legends"
 source: "https://starwars.fandom.com/wiki/Hydian_Way/Legends"
-revision: 15770529
-archived: 2026-12-02
+revision: 15894357
+archived: 2026-12-21
 categories:
   - "[[Category - Arrowhead hyperlanes]]"
   - "[[Category - Colonies hyperlanes]]"
@@ -49,7 +49,7 @@ tags:
 > ―[[Boba Fett - Legends|Boba Fett]]
 >
 
-The **Hydian Way** (pronounced /['haɪ.di.ən](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/)[^Timeline3-7] was a [[Super-hyperroute - Legends|super-hyperroute]] that began at the [[Corporate Sector - Legends|Corporate Sector]] on one side of [[The galaxy - Legends|the galaxy]] and continued through the core to the other side, past [[Eriadu - Legends|Eriadu]]. It was the only route that passed through the entire galaxy. The Hydian Way was blazed around [[3700 BBY - Legends|3700 BBY]],[^TEA-1] by famed [[Brentaal IV - Legends|Brentaal IV]] native [[Freia Kallea - Legends|Freia Kallea]],[^IDC-8] and helped open up much of the galaxy beyond the region known as [[The Slice - Legends|The Slice]], fundamentally altering the scale of galactic civilization. The route was named in honor of [[Duros - Legends|Duros]] [[Scout - Legends|scout]], and later Kallea's colleague, [[Banu Hydia]].[^TEA-1]
+The **Hydian Way**[^Timeline3-7] was a [[Super-hyperroute - Legends|super-hyperroute]] that began at the [[Corporate Sector - Legends|Corporate Sector]] on one side of [[The galaxy - Legends|the galaxy]] and continued through the core to the other side, past [[Eriadu - Legends|Eriadu]]. It was the only route that passed through the entire galaxy. The Hydian Way was blazed around [[3700 BBY - Legends|3700 BBY]],[^TEA-1] by famed [[Brentaal IV - Legends|Brentaal IV]] native [[Freia Kallea - Legends|Freia Kallea]],[^IDC-8] and helped open up much of the galaxy beyond the region known as [[The Slice - Legends|The Slice]], fundamentally altering the scale of galactic civilization. The route was named in honor of [[Duros - Legends|Duros]] [[Scout - Legends|scout]], and later Kallea's colleague, [[Banu Hydia]].[^TEA-1]
 
 ## Astrography
 
@@ -129,4 +129,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Via_Hydiana)
 
 - Related categories:
-- Locations along the Hydian Way
+- [[Category - Locations along the Hydian Way|Locations along the Hydian Way]]

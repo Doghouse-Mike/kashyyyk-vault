@@ -3,8 +3,8 @@ title: "Squalls"
 aliases:
   - "Sergeant Squalls"
 source: "https://starwars.fandom.com/wiki/Squalls"
-revision: 15435121
-archived: 2026-12-03
+revision: 15900586
+archived: 2026-12-21
 categories:
   - "[[Category - Endor strike team personnel]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -60,7 +60,7 @@ Squalls and the strike team infiltrated Endor aboard a stolen Imperial [[Lambda-
 > ―General Han Solo, to Major Bren Derlin
 >
 
-Making their way toward the shield generator later that afternoon, Squalls and the rest of the strike team bypassed several Imperial [[Scout - Legends|scouts]] without compromising their position. At [[Standard day - Legends|nightfall]], they camped in a well-covered shallow ravine, posting two sentries and setting up a [[Blanket grid|blanket grid]] with their [[Scanner (disambiguation)|scanning equipment]]. They were barely into their first [[Sleep - Legends|sleeping]] shift when they detected an [[All Terrain Scout Transport - Legends|All Terrain Scout Transport]] [[Walker - Legends|walker]] on patrol moving toward their position.[^Night-Attack-8]
+Making their way toward the shield generator later that afternoon, Squalls and the rest of the strike team bypassed several Imperial [[Scout - Legends|scouts]] without compromising their position. At [[Standard day - Legends|nightfall]], they camped in a well-covered shallow ravine, posting two sentries and setting up a [[Blanket grid|blanket grid]] with their scanning equipment. They were barely into their first [[Sleep - Legends|sleeping]] shift when they detected an [[All Terrain Scout Transport - Legends|All Terrain Scout Transport]] [[Walker - Legends|walker]] on patrol moving toward their position.[^Night-Attack-8]
 
 ![The strike team breaches the Endor shield generator bunker.|250](https://static.wikia.nocookie.net/starwars/images/4/4f/PoorTriggerDisciplineAllAround-ROTJ.png/revision/latest/scale-to-width-down/800)
 

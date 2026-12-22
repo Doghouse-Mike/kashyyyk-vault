@@ -1,11 +1,17 @@
 ---
 title: "Category:Divisions of the Republic Army"
+aliases:
+  - "Category:Divisions of the Republic Army"
+source: "https://starwars.fandom.com/wiki/Category:Divisions_of_the_Republic_Army"
+revision: 13616642
+archived: 2026-12-21
+categories:
+  - "[[Category - Military units and formations of the Republic Army by size]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Divisions of the Republic Army
+This category is for **[[Division - Legends|division]]**-sized military units in the [[Republic Army]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

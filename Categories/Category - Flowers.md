@@ -1,15 +1,29 @@
 ---
 title: "Category:Flowers"
+aliases:
+  - "Category:Flowers"
+source: "https://starwars.fandom.com/wiki/Category:Flowers"
+revision: 14983613
+archived: 2026-12-21
+categories:
+  - "[[Category - Plants by type]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Flower|flowers]].
 
-# Flowers
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Blumen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Flores)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A7%E1%83%95%E1%83%90%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Flores)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%87i%C3%A7ekler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (166)
+## Pages in this category (171)
 
 - [[Acada-ear flower]]
 - [[Alparas flower]]
@@ -34,6 +48,11 @@ tags:
 - [[Brora flower]]
 - [[Candlewick flower]]
 - [[Cannu flower]]
+- [[Category - Edible flowers|Category:Edible flowers]]
+- [[Category - Flower classifications|Category:Flower classifications]]
+- [[Category - Lilies|Category:Lilies]]
+- [[Category - Orchids|Category:Orchids]]
+- [[Category - Roses|Category:Roses]]
 - [[Centaurea]]
 - [[Century flower]]
 - [[Coma-bloom]]

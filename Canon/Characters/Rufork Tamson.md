@@ -1,8 +1,10 @@
 ---
 title: "Rufork Tamson"
+aliases:
+  - "Sharp Tooth"
 source: "https://starwars.fandom.com/wiki/Rufork_Tamson"
-revision: 15052107
-archived: 2026-12-03
+revision: 15906452
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gullet Gang members]]"
@@ -26,14 +28,14 @@ tags:
 > | Eye color | [[Color\|Black]][^Smuggler-s-Guide-1] |
 > | Skin color | Blue and white[^Smuggler-s-Guide-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Gullet Gang]][^Smuggler-s-Guide-1]<br>• Mon Cal opera[^Smuggler-s-Guide-1] |
+> | Affiliation(s) | • [[Gullet Gang]][^Smuggler-s-Guide-1]<br>• [[Mon Cala Opera]][^Smuggler-s-Guide-1] |
 
 > "*Joined the Mon Cal opera players but injured a fin during performance of 'The Neka-Chilse'*"
 >
 > ―a note in the *Smuggler's Guide*
 >
 
-**Rufork Tamson**, nicknamed "**Sharp Tooth**", was a [[Karkarodon]] stunt racer who became a member of the criminal [[Gullet Gang]]. The [[Galactic Empire]] issued an alert in the [[Terrabe sector]] warning commerical [[Starship|ship]] [[Captain|captains]] of the gang's activity in the [[Sector|region]] and included an image of Tamson in the communique. The gang had split up[^Smuggler-s-Guide-1] by [[1 BBY]],[^Date-2] with Tamson going on to join the Mon Cal opera before injuring a [[Limb|fin]] during a performance of "[[The Neka-Chisler]]."[^Smuggler-s-Guide-1]
+**Rufork Tamson**, nicknamed "**Sharp Tooth**", was a [[Karkarodon]] stunt racer who became a member of the criminal [[Gullet Gang]]. The [[Galactic Empire]] issued an alert in the [[Terrabe sector]] warning commerical [[Starship|ship]] [[Captain|captains]] of the gang's activity in the [[Sector|region]] and included an image of Tamson in the communique. The gang had split up[^Smuggler-s-Guide-1] by [[1 BBY]],[^Date-2] with Tamson going on to join the [[Mon Cala Opera]] before injuring a [[Limb|fin]] during a performance of "[[The Neka-Chisler]]."[^Smuggler-s-Guide-1]
 
 Former Gullet Gang member [[Cycyed Ock]] later considered reuniting the gang to raid a treasure vault on the [[Planet|planet]] [[Iskalon]], but ruled out Tamson due to the injury and ultimately chose to recruit a new gang instead. While planning, Ock added the Imperial alert showing Tamson to the [[Book|book]] known as the *[[Smuggler's Guide]]*. The Karkarodon had [[Color|blue]] and white skin and black [[Eye|eyes]]. They wore white and blue [[Armor|armor]] with the icon of the [[Confederacy of Independent Systems]] on the front in the image used in the Imperial alert. Tamson shared a surname with[^Smuggler-s-Guide-1] [[Riff Tamson]], a Karkarodon member of the Confederacy.[^Water-War-3]
 

@@ -1,15 +1,36 @@
 ---
 title: "Category:Hutts"
+aliases:
+  - "Category:Hutts"
+  - "List of Hutts"
+  - "List of hutts"
+source: "https://starwars.fandom.com/wiki/Category:Hutts"
+revision: 13578861
+archived: 2026-12-21
+categories:
+  - "[[Category - Hutt culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Hutt - Legends|Hutts]].
 
-# Hutts
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Huttov%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Hutts)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Hutts)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Hutt)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%90%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Hutts)
+- [norsk](https://starwars.fandom.com/no/wiki/Kategori:Hutter)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Huttit)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Huttlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (364)
+## Pages in this category (377)
 
 - [[Aarrba]]
 - [[Aggaba]]
@@ -55,6 +76,18 @@ tags:
 - [[Buggine]]
 - [[Bulcha]]
 - [[Bwahl]]
+- [[Category - Hutt Council|Category:Hutt Council]]
+- [[Category - Hutts of the Gorensla clan|Category:Hutts of the Gorensla clan]]
+- [[Category - Hutts of the Hestilic clan|Category:Hutts of the Hestilic clan]]
+- [[Category - Hutts of the Jiramma clan|Category:Hutts of the Jiramma clan]]
+- [[Category - Hutts of the Kajidier clan|Category:Hutts of the Kajidier clan]]
+- [[Category - Hutts of the Vanderijar clan|Category:Hutts of the Vanderijar clan]]
+- [[Category - Hutts of the Vermilic clan|Category:Hutts of the Vermilic clan]]
+- [[Category - Hutts of the Vosadii clan|Category:Hutts of the Vosadii clan]]
+- [[Category - Kajidiis|Category:Kajidiis]]
+- [[Category - Shell Hutts|Category:Shell Hutts]]
+- [[Category - Supreme Moguls|Category:Supreme Moguls]]
+- [[Category - Three Families|Category:Three Families]]
 - [[Cedraa]]
 - [[Churabba]]
 - [[Churo]]
@@ -78,6 +111,7 @@ tags:
 - [[Dromo]]
 - [[Droog]]
 - [[Drooga]]
+- [[Drukka]]
 - [[Durga]]
 - [[Durga Besadii Tai]]
 - [[Duuba]]
@@ -88,7 +122,7 @@ tags:
 - [[Embra]]
 - [[Encaasa Bareesh]]
 - [[Filba]]
-- [[Flarga the Flatulent]]
+- [[Flarga]]
 - [[Gaboorga]]
 - [[Gamblor]]
 - [[Ganis]]

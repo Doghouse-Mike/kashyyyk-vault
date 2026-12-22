@@ -1,11 +1,19 @@
 ---
 title: "Category:Delta-7 Aethersprite-class light interceptors"
+aliases:
+  - "Category:Delta-7 Aethersprite-class light interceptors"
+source: "https://starwars.fandom.com/wiki/Category:Delta-7_Aethersprite-class_light_interceptors"
+revision: 14085203
+archived: 2026-12-21
+categories:
+  - "[[Category - Jedi starfighters]]"
+  - "[[Category - Kuat Systems Engineering products]]"
+  - "[[Category - Starfighters]]"
+kind: "Starships"
+ship_class: "Starfighters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Delta-7 Aethersprite-class light interceptors
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

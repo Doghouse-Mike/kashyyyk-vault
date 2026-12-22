@@ -1,16 +1,30 @@
 ---
 title: "Category:Thaere sector locations"
+aliases:
+  - "Category:Thaere sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Thaere_sector_locations"
+revision: 14964914
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Thaere sector - Legends|Thaere sector]].
 
-# Thaere sector locations
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Thaere_sekt%C3%B6r%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (14)
+## Pages in this category (17)
 
+- [[Category - Cularin system locations|Category:Cularin system locations]]
+- [[Category - Rothe Gate locations|Category:Rothe Gate locations]]
+- [[Category - Thaereian system locations|Category:Thaereian system locations]]
 - [[Cularin system]]
 - [[Cularin system - Legends|Cularin system/Legends]]
 - [[Dinlo]]

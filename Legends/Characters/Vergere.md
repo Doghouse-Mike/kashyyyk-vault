@@ -3,8 +3,8 @@ title: "Vergere"
 aliases:
   - "Featherbag"
 source: "https://starwars.fandom.com/wiki/Vergere"
-revision: 15885624
-archived: 2026-12-03
+revision: 15894390
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Force ghosts]]"
@@ -47,7 +47,7 @@ tags:
 > ―Vergere, to Jacen Solo
 >
 
-**Vergere** (pronounced /[vɚ'ʒɪɹ](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Gender - Legends|female]] [[Fosh - Legends|Fosh]] [[Jedi Knight - Legends|Jedi Knight]] in the [[Great Peace of the Republic|waning years]] of the [[Galactic Republic - Legends|Galactic Republic]]. She was the former [[Padawan - Legends|Padawan]] of [[Jedi Master - Legends|Jedi Master]] [[Thracia Cho Leem]] and disappeared in [[30 BBY - Legends|30 BBY]], finding the [[Yuuzhan Vong]] on [[Zonama Sekot - Legends|Zonama Sekot]] and secretly living with them for half a [[Standard century - Legends|century]].
+**Vergere** was a [[Gender - Legends|female]] [[Fosh - Legends|Fosh]] [[Jedi Knight - Legends|Jedi Knight]] in the [[Great Peace of the Republic|waning years]] of the [[Galactic Republic - Legends|Galactic Republic]]. She was the former [[Padawan - Legends|Padawan]] of [[Jedi Master - Legends|Jedi Master]] [[Thracia Cho Leem]] and disappeared in [[30 BBY - Legends|30 BBY]], finding the [[Yuuzhan Vong]] on [[Zonama Sekot - Legends|Zonama Sekot]] and secretly living with them for half a [[Standard century - Legends|century]].
 
 During the [[Time - Legends|time]] of the [[Yuuzhan Vong War]], Vergere reappeared as an agent of the Yuuzhan Vong. After the mission to Myrkyr, she took [[Darth Caedus|Jacen Solo]] into captivity, teaching him a broader view of the Force until they both escaped. At the climactic [[Battle of Ebaq]], she sacrificed herself, [[Death - Legends|killing]] many Yuuzhan Vong to save Solo.
 

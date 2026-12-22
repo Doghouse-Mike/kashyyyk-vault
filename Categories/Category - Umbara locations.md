@@ -1,11 +1,24 @@
 ---
 title: "Category:Umbara locations"
+aliases:
+  - "Category:Umbara locations"
+source: "https://starwars.fandom.com/wiki/Category:Umbara_locations"
+revision: 15125324
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Umbara system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Planet - Legends|planet]] [[Umbara - Legends|Umbara]].
 
-# Umbara locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Orte_auf_Umbara)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Umbara)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Lugares_em_Umbara)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

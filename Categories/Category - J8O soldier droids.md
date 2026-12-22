@@ -1,11 +1,17 @@
 ---
 title: "Category:J8O soldier droids"
+aliases:
+  - "Category:J8O soldier droids"
+source: "https://starwars.fandom.com/wiki/Category:J8O_soldier_droids"
+revision: 14129144
+archived: 2026-12-22
+categories:
+  - "[[Category - Battle droids]]"
+  - "[[Category - Droids by model]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# J8O soldier droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

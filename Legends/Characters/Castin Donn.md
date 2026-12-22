@@ -1,8 +1,8 @@
 ---
 title: "Castin Donn"
 source: "https://starwars.fandom.com/wiki/Castin_Donn"
-revision: 15883662
-archived: 2026-12-02
+revision: 15899748
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Humans]]"
@@ -32,9 +32,9 @@ tags:
 > | Species | [[Human - Legends\|Human]][^IF-1] |
 > | Gender | [[Gender - Legends\|Male]][^IF-1] |
 > | Pronouns | He/him[^IF-1] |
-> | Hair color | Blond[^IF-1] |
+> | Hair color | [[Color - Legends\|Blond]][^IF-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Unidentified Coruscant rebel group]][^IF-1]<br>• [[New Republic - Legends\|New Republic]][^IF-1]<br>• [[New Republic Defense Fleet - Legends\|New Republic Defense Fleet]]<br>• [[New Republic Starfighter Command - Legends\|New Republic Starfighter Command]]<br>• [[Wraith Squadron]][^IF-1] |
+> | Affiliation(s) | • [[Unidentified Coruscant rebel group\|A Coruscant rebel group]][^IF-1]<br>• [[New Republic - Legends\|New Republic]][^IF-1]<br>• [[New Republic Defense Fleet - Legends\|New Republic Defense Fleet]]<br>• [[Wraith Squadron]][^IF-1] |
 
 > "*I wanted to be where things happened. And things always happen around Commander Antilles. I want to go after enemies like Zsinj and eliminate them. Erase them. Overwrite them to the point that no one in the galaxy even remembers them.*"
 >
@@ -56,11 +56,11 @@ Believing Antilles was being too cautious, Donn disobeyed a direct order to rema
 > ―Wes Janson on Castin Donn
 >
 
-![Coruscant, Castin Donn's homeworld|180](https://static.wikia.nocookie.net/starwars/images/1/16/Coruscant-EotE.jpg/revision/latest/scale-to-width-down/800)
+![Coruscant, Castin Donn's homeworld|200](https://static.wikia.nocookie.net/starwars/images/1/16/Coruscant-EotE.jpg/revision/latest/scale-to-width-down/800)
 
 Coruscant, Castin Donn's homeworld
 
-**Castin Donn** was a [[Human - Legends|Human]] [[Gender - Legends|male]] native to the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]], the [[The galaxy - Legends|galactic]] [[Capital - Legends|capital]]. Donn began [[Slicer - Legends|code-slicing]] in his teens. During the [[Galactic Civil War - Legends|Galactic Civil War]] between the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] and [[Galactic Empire - Legends|Galactic Empire]], Donn joined a Coruscant-based [[Unidentified Coruscant rebel group|rebel group]] independent of the Alliance. He participated in the group's efforts to broadcast news footage of the [[Battle of Endor - Legends|destruction]] of the [[Death Star II - Legends|Second Death Star]] on Coruscant's public [[Holoprojector - Legends|holoprojectors]].[^IF-1]
+Castin Donn was a [[Human - Legends|Human]] [[Gender - Legends|male]] native to the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]], the [[The galaxy - Legends|galactic]] [[Capital - Legends|capital]]. Donn began [[Slicer - Legends|code-slicing]] in his teens. During the [[Galactic Civil War - Legends|Galactic Civil War]] between the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] and [[Galactic Empire - Legends|Galactic Empire]], Donn joined a Coruscant-based [[Unidentified Coruscant rebel group|rebel group]] independent of the Alliance. He participated in the group's efforts to broadcast news footage of the [[Battle of Endor - Legends|destruction]] of the [[Death Star II - Legends|Second Death Star]] on Coruscant's public [[Holoprojector - Legends|holoprojectors]].[^IF-1]
 
 During his time on his [[Homeworld - Legends|homeworld]], Donn acquired a criminal record for insurgency. He attempted to erase all traces of his record but failed when copies spread too quickly. He later created a false identity and arranged passage off-world, eventually reaching [[New Republic - Legends|New Republic]]-controlled [[Realspace - Legends|space]], where he joined the [[New Republic Defense Fleet - Legends|New Republic Defense Fleet]] as a slicer.[^IF-1]
 
@@ -73,26 +73,22 @@ Two [[Standard year|years]] later, Donn transferred to [[New Republic Starfighte
 > ―Wedge Antilles to Wraith Squadron
 >
 
-![The patch of Wraith Squadron|160](https://static.wikia.nocookie.net/starwars/images/d/dc/Wraithpatch.svg/revision/latest)
+![Castin Donn was member of Wraith Squadron (patch depicted).|200](https://static.wikia.nocookie.net/starwars/images/d/dc/Wraithpatch.svg/revision/latest)
 
-The patch of Wraith Squadron
+> [!quote] Image text
+> Castin Donn was member of Wraith Squadron (patch depicted).
+
+Castin Donn was member of Wraith Squadron (patch depicted).
 
 The Wraiths received their new [[Halmad campaign|mission]] from the [[Commander-in-Chief - Legends|Commander-in-Chief]] of New Republic military operations, [[Admiral - Legends|Admiral]] [[Gial Ackbar - Legends|Ackbar]], as part of the Republic's [[Hunt for Zsinj|campaign]] against [[Warlord - Legends|Warlord]] [[Zsinj]]. During a brainstorming session, the Wraiths combined proposals from [[Voort saBinring]]'s group and [[Hohass Ekwesh]]'s group to devise a plan to operate as [[Pirate - Legends|pirates]] in the [[Halmad system - Legends|Halmad system]], targeting the Imperial-controlled planet [[Halmad - Legends|Halmad]]. Their objectives were twofold: to establish a reputation as pirates to attract Zsinj's attention and force Halmad's government to seek his protection.[^IF-1]
 
 Operating under the alias [[Hawk-bat Independent Space Force]], the Wraiths infiltrated [[Victory Base]], the Imperial installation on Halmad, and stole five [[TIE - IN interceptor - Legends|TIE Interceptors]] to bolster their forces. Donn's slicing skills proved instrumental: he forged an immediate maintenance order for the base's hangar and disabled its [[Holocamera - Legends|holocams]], allowing the Wraiths to enter undetected. Their cover was blown when Wraith [[Actor - Legends|actor]] [[Garik Loran]] gave the replacement sentry the wrong password, prompting Donn to create a diversion. He activated the base's antiquated air-raid siren system, convincing personnel that an unknown force was attacking and throwing the installation into confusion. Amid the chaos, the Wraiths flew their stolen Interceptors out of the hangar while Donn and the others escaped aboard a commandeered [[Skimmer - Legends|skimmer]].[^IF-1]
 
-![General Han Solo, tasked to hunt down Warlord Zsinj|180](https://static.wikia.nocookie.net/starwars/images/a/ad/Han_Twilight.jpg/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> General Han Solo, tasked to hunt down Warlord Zsinj
-
-General Han Solo, tasked to hunt down Warlord Zsinj
-
 The Wraiths' first pirate operation involved ambushing the [[Corellian - Legends|Corellian]] [[Freighter - Legends|freighter]] *[[Barderia]]* and looting its cargo. Donn was among those who boarded the [[Starship - Legends|ship]] to verify its cargo manifest. By slicing into the freighter's systems, he obtained information that allowed the Wraiths to ambush the *Barderia* again on its return journey.[^IF-1]
 
 To maintain the illusion that Wraith Squadron belonged to the [[Solo Fleet]], the New Republic force hunting Zsinj, most of the Wraiths visited the *[[Mon Remonda - Legends|Mon Remonda]]*, [[General - Legends|General]] [[Han Solo - Legends|Han Solo's]] [[Flagship - Legends|flagship]], and flew a [[Battle of Lavisar|mission]] alongside the elite [[Rogue Squadron - Legends|Rogue Squadron]]. Only Donn, Ekwesh, [[Kell Tainer]], and [[Ton Phanan]] remained at [[Hawk-bat Base]], the squadron's temporary operations center. Acting on their own initiative, the four Wraiths launched several raids on Halmad. Their first raid targetted [[Fellon]]'s port warehouse district, where they stole large quantities of Imperial propaganda and recreational [[Holodrama - Legends|holos]]. They then strafed the city's [[Fellon's marina|marina]] before escaping.[^IF-1]
 
-![The Wraiths raiding Halmad|180](https://static.wikia.nocookie.net/starwars/images/c/c8/Iron_Fist.jpg/revision/latest/scale-to-width-down/800)
+![The Wraiths raiding Halmad|200](https://static.wikia.nocookie.net/starwars/images/c/c8/Iron_Fist.jpg/revision/latest/scale-to-width-down/800)
 
 The Wraiths raiding Halmad
 
@@ -107,20 +103,13 @@ Donn joined Tainer's group, which was tasked with capturing the [[Refueling tank
 > ―Castin Donn to Wedge Antilles
 >
 
-![Warlord Zsinj|180](https://static.wikia.nocookie.net/starwars/images/3/3f/Zsinj-TEA.jpg/revision/latest/scale-to-width-down/800)
+Shortly after escaping Zsinj's ambush, Donn received a message from Zsinj through one of the accounts he had compromised in Halmad's planetary defense satellite network. The message featured a [[Hologram - Legends|hologram]] of Zsinj inviting the Hawk-bats aboard the *Iron Fist* to discuss a possible partnership. The Wraiths saw the invitation as a sign that their undercover operation had succeeded. Antilles began selecting members for the envoy group but excluded Donn because of his criminal record on Coruscant, fearing Zsinj might have a copy of his file. Undeterred, Donn approached Antilles after the other pilots had been dismissed and proposed sneaking aboard the *Iron Fist* disguised as a [[Stormtrooper - Legends|stormtrooper]], while the envoy group met with Zsinj.[^IF-1]
+
+![Warlord Zsinj|200](https://static.wikia.nocookie.net/starwars/images/3/3f/Zsinj-TEA.jpg/revision/latest/scale-to-width-down/800)
 
 Warlord Zsinj
 
-Shortly after escaping Zsinj's ambush, Donn received a message from Zsinj through one of the accounts he had compromised in Halmad's planetary defense satellite network. The message featured a [[Hologram - Legends|hologram]] of Zsinj inviting the Hawk-bats aboard the *Iron Fist* to discuss a possible partnership. The Wraiths saw the invitation as a sign that their undercover operation had succeeded. Antilles began selecting members for the envoy group but excluded Donn because of his criminal record on Coruscant, fearing Zsinj might have a copy of his file. Undeterred, Donn approached Antilles after the other pilots had been dismissed and proposed sneaking aboard the *Iron Fist* disguised as a [[Stormtrooper - Legends|stormtrooper]], while the envoy group met with Zsinj.[^IF-1]
-
 Once aboard, Donn planned to install a [[Castin Donn's tracking program|program]] that would make the *Iron Fist* periodically transmit its location. Since a [[Capital ship - Legends|capital ship's]] routine protocols included memory flushing and program scans, he calculated that the program would last only two [[Standard week|weeks]]. He hoped the Wraiths could use that time to identify the ship's regular destinations and plan an ambush. The program would work similarly to [[Project Morrt]], a ship-tracking initiative established by Zsinj's late subordinate, Admiral [[Apwar Trigit]]. Antilles approved the plan and ordered Donn to develop the program but informed him that it would not be used during the initial meeting, as Zsinj would be wary of unfamiliar pirates boarding his ship.[^IF-1]
-
-![Wedge Antilles, Castin Donn's superior officer|180](https://static.wikia.nocookie.net/starwars/images/7/75/WedgeWhosWho.png/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> Wedge Antilles, Castin Donn's superior officer
-
-Wedge Antilles, Castin Donn's superior officer
 
 Antilles assured Donn that the program could be deployed during subsequent meetings, once they had gained Zsinj's trust and *Iron Fist*'s security had become more relaxed. Donn vehemently argued that he could outsmart Zsinj's security team and insisted that his plan be implemented immediately. Noting his stubbornness, Antilles ordered him to proceed with developing the program and rejected his request to join the initial meeting before dismissing him.[^IF-1]
 
@@ -134,16 +123,18 @@ Donn proposed his plan once again during a joint briefing covering the Wraiths' 
 > ―General Melvar to Warlord Zsinj regarding Castin Donn
 >
 
-![An Executor-class Star Dreadnought, similar to the Iron Fist|200](https://static.wikia.nocookie.net/starwars/images/5/51/Executor-CHRON.jpg/revision/latest/scale-to-width-down/800)
+![Castin Donn wore stormtrooper armor while infiltrating the Iron Fist|180](https://static.wikia.nocookie.net/starwars/images/e/ec/StormtrooperArmor-NEGWT.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> An Executor-class Star Dreadnought, similar to the Iron Fist
+> Castin Donn wore stormtrooper armor while infiltrating the Iron Fist
 
-An Executor-class Star Dreadnought, similar to the *Iron Fist*
+Castin Donn wore stormtrooper armor while infiltrating the *Iron Fist*
 
 Unbeknownst to the envoy team—Loran, Tainer, and [[Dia Passik]]—Donn defied Antilles's orders and hid in the *Narra*'s [[Smuggling compartment - Legends|smuggling compartment]]. Concealed behind a reflective [[Mirror - Legends|mirror]], he fooled Tainer into believing the compartment was empty during the inspection. After the *Narra* landed aboard the *Iron Fist* and passed inspection by Zsinj's forces, Donn emerged wearing [[Stormtrooper armor - Legends|stormtrooper armor]]. While searching for a [[Computer - Legends|computer]] terminal to upload his program, he entered a laboratory and discovered a [[Project Chubar|biomedical research project]] being conducted by Zsinj's [[Scientist - Legends|scientists]].[^IF-1]
 
 Donn was interrupted while carrying out his task when a [[Squad - Legends|squad]] of stormtroopers arrived to inspect the laboratory. Believing they were searching for him, he shot and killed the [[Unidentified lead stormtrooper (Iron Fist)|lead]] stormtrooper, triggering a brief shootout. Sympathizing with the test subject, Donn freed a [[Unidentified Talz (Iron Fist)|modified]] [[Talz - Legends|Talz]] being experimented on before continuing his escape. However, one of the remaining stormtroopers shot him in the thigh with a [[Blaster rifle - Legends|blaster rifle]]. Realizing that his capture was imminent, Donn destroyed his [[Datapad - Legends|datapad]] so that Zsinj would not discover his identity and mission.[^IF-1]
+
+Donn's unconscious body was brought to the dining hall, where Zsinj was meeting with the envoy team. Although unconscious, his chest rose and fell in a regular rhythm. To determine whether Donn was one of the Hawk-bats, Zsinj ordered "General [[Garik Loran|Kargin]]"—Loran’s Hawk-bat identity—to execute him. Loran stalled while trying to devise a plan, but "Seku"—Passik's Hawk-bat identity—quickly shot Donn in the [[Throat - Legends|throat]]. Convinced that Donn was not one of the Hawk-bats, Zsinj allowed the team to leave.[^IF-1]
 
 ![Dia Passik shot Castin Donn in the throat.|200](https://static.wikia.nocookie.net/starwars/images/9/9c/DiapassikHS.jpg/revision/latest/scale-to-width-down/800)
 
@@ -151,8 +142,6 @@ Donn was interrupted while carrying out his task when a [[Squad - Legends|squad]
 > Dia Passik shot Castin Donn in the throat.
 
 Dia Passik shot Castin Donn in the throat.
-
-Donn's unconscious body was brought to the dining hall, where Zsinj was meeting with the envoy team. Although unconscious, his chest rose and fell in a regular rhythm. To determine whether Donn was one of the Hawk-bats, Zsinj ordered "General [[Garik Loran|Kargin]]"—Loran’s Hawk-bat identity—to execute him. Loran stalled while trying to devise a plan, but "Seku"—Passik's Hawk-bat identity—quickly shot Donn in the [[Throat - Legends|throat]]. Convinced that Donn was not one of the Hawk-bats, Zsinj allowed the team to leave.[^IF-1]
 
 Once safely aboard the *Narra* and traveling through [[Hyperspace - Legends|hyperspace]], Passik explained that she believed Donn had already been dead when they brought him to the dining hall. She noted that a concealed device behind the armor had made his chest appear to rise and fall. She also observed that the [[Blaster - Legends|blaster]] charring on his pelvic plate should have extended up to his chestplate but did not, suggesting that his original chestplate had been replaced with a new one after being burned through when he was killed. Additionally, the way the stormtroopers carried him suggested they were transporting a corpse rather than someone who might awaken.[^IF-1]
 
@@ -182,7 +171,14 @@ Donn's tracking program was later modified by [[Gara Petothel|Lara Notsil]], who
 > ―Wedge Antilles to Garik Loran
 >
 
-Castin Donn was proud and highly confident in his abilities, sometimes to the point of disobeying orders or disrespecting superior officers to prove himself right. On one occassion, he claimed to be better than Zsinj's chief of security despite never having met or even heard of the individual. Naturally brave, Donn regularly put himself in dangerous situations, from joining a rebel group opposed to the Empire to volunteering for Wedge Antilles's Wraith Squadron. When asked why he wanted to join the Wraiths, Donn explained that he wanted to be where things happened, which he believed was wherever Antilles was. During his service in the New Republic Defense Fleet, he received numerous citations for courage and ingenuity under fire.[^IF-1]
+![Castin Donn wanted to be wherever his superior officer Wedge Antilles (pictured) was.|200](https://static.wikia.nocookie.net/starwars/images/7/75/WedgeWhosWho.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Castin Donn wanted to be wherever his superior officer Wedge Antilles (pictured) was.
+
+Castin Donn wanted to be wherever his superior officer Wedge Antilles (pictured) was.
+
+Castin Donn a [[Color - Legends|blond]]-[[Hair - Legends|haired]] Human who was proud and highly confident in his abilities, sometimes to the point of disobeying orders or disrespecting superior officers to prove himself right. On one occassion, he claimed to be better than Zsinj's chief of security despite never having met or even heard of the individual. Naturally brave, Donn regularly put himself in dangerous situations, from joining a rebel group opposed to the Empire to volunteering for Wedge Antilles's Wraith Squadron. When asked why he wanted to join the Wraiths, Donn explained that he wanted to be where things happened, which he believed was wherever Antilles was. During his service in the New Republic Defense Fleet, he received numerous citations for courage and ingenuity under fire.[^IF-1]
 
 A career code slicer, Donn exhibited several traits associated with his profession. He received disciplinary action from the Defense Fleet for routinely neglecting his duties. His posture was generally nonmilitary, as he habitually leaned against objects or slouched when seated. Antilles once remarked that Donn looked like someone who had left his spine somewhere else. When uncomfortable, Donn displayed a childlike tendency to squirm, a mannerism Antilles considered unusual in a grown man.[^IF-1]
 
@@ -205,11 +201,9 @@ Castin Donn owned a datapad that he used for most of his code slicing.[^IF-1]
 
 ## Behind the scenes
 
-Castin Donn was created by [[Aaron Allston]] for his [[1998]] novel *[[X-Wing - Iron Fist|X-Wing: Iron Fist]]*, the fifth volume in the [[Star Wars - X-Wing (novel series)|*Star Wars: X-Wing*]] series.[^IF-1] He was illustrated by *[[Star Wars]]* artist [[Scott Roller]] in the article *[[Who's Who in Rogue Squadron]]*, which appeared in [[Star Wars Insider 59|*Star Wars Insider* 59]].[^SW59-3]
+Castin Donn was created by [[Aaron Allston]] for his [[1998]] novel *[[X-Wing - Iron Fist|X-Wing: Iron Fist]]*, the fifth volume in the [[Star Wars - X-Wing (novel series)|*Star Wars: X-Wing*]] series.[^IF-1] He was first illustrated by *[[Star Wars]]* artist [[Scott Roller]] in the [[Jason Fry]]-written article *[[Who's Who in Rogue Squadron]]*, which appeared in the [[Star Wars Insider 59|fifty-ninth issue]] of [[Star Wars Insider 59|*Star Wars Insider*]][^SW59-3] published on [[April 2]], [[2002]].[^SW-com-4]
 
-The circumstances surrounding Donn's death aboard the *Iron Fist* are ambiguous. The novel does not specifically state whether Donn was alive or dead when Dia Passik shot him in the throat. However, according to Passik's entry in *[[The Complete Star Wars Encyclopedia]]*, published in [[2008]], Donn was nearing death when she shot him.[^CSWE-4]
-
-Donn's own entry in the encyclopedia states that he was executed by an Imperial officer named Captain Seku, the same name as Passik's pirate alias in the Hawk-bat Independent Space Force.[^CSWE-4]
+The circumstances surrounding Donn's death aboard the *Iron Fist* are ambiguous. The novel does not specifically state whether Donn was alive or dead when Dia Passik shot him in the throat. However, according to Passik's entry in *[[The Complete Star Wars Encyclopedia]]*, published in [[2008]], Donn was nearing death when she shot him.[^CSWEPASSIK-5] Donn's own entry in the encyclopedia states that he was executed by an Imperial officer named Captain Seku, the same name as Passik's pirate alias in the Hawk-bat Independent Space Force.[^CSWEDONN-6]
 
 ## Appearances
 
@@ -231,10 +225,12 @@ Donn's own entry in the encyclopedia states that he was executed by an Imperial 
 
 [^IF-1]: *[[X-Wing - Iron Fist|X-Wing: Iron Fist]]*
 [^ERC-2]: *[[The Essential Reader's Companion]]* dates the events of *[[X-Wing - Iron Fist|X-Wing: Iron Fist]]*, in which Castin Donn is [[Death - Legends|killed]] aboard the [[Iron Fist (Executor-class)|*Iron Fist*]] to [[7 ABY - Legends|7 ABY]].
-[^SW59-3]: [[Star Wars Insider 59|*Star Wars Insider* 59]]
-[^CSWE-4]: *[[The Complete Star Wars Encyclopedia]]*
-[^WS-5]: *[[X-Wing - Wraith Squadron|X-Wing: Wraith Squadron]]*
-[^SC-6]: *[[X-Wing - Solo Command|X-Wing: Solo Command]]*
+[^SW59-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Who's Who in Rogue Squadron]]" — [[Star Wars Insider 59|*Star Wars Insider* 59]]
+[^SW-com-4]: [25 Years of *Star Wars* in New Insider](https://web.archive.org/web/20080117215557/https://www.starwars.com/community/fanclub/mag/news20020308.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20020308.html) is defunct)
+[^CSWEPASSIK-5]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 14 ("Passik, Dia")
+[^CSWEDONN-6]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 197 ("Donn, Castin")
+[^WS-7]: *[[X-Wing - Wraith Squadron|X-Wing: Wraith Squadron]]*
+[^SC-8]: *[[X-Wing - Solo Command|X-Wing: Solo Command]]*
 
 In other languages
 

@@ -1,14 +1,14 @@
 ---
 title: "Pyash Yopayomba"
 source: "https://starwars.fandom.com/wiki/Pyash_Yopayomba"
-revision: 15298198
-archived: 2026-12-02
+revision: 15893367
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Females]]"
   - "[[Category - Individuals with she - her pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Pirate monarchs]]"
+  - "[[Category - Quara]]"
 homeworld:
   - "[[Ando - Legends]]"
 continuity: "Legends"

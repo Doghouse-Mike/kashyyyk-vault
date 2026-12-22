@@ -3,8 +3,8 @@ title: "Mayze Vice"
 aliases:
   - "Mayze"
 source: "https://starwars.fandom.com/wiki/Mayze_Vice"
-revision: 15871529
-archived: 2026-12-02
+revision: 15896250
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Canon articles]]"
@@ -75,9 +75,9 @@ After Grakkus discovered Sebulba and his companions had [[Hutt colosseum heist|s
 
 Mayze Vice served as Grakkus's righthand muscle.
 
-Mayze Vice was a [[Skakoan]][^Beyond-Victory-2] from the [[Planet|planet]] [[Skako Minor]][^Homeworld-1] who worked as a [[Bounty hunter|bounty hunter]] until she impressed the [[Hutt]] [[Crime lord|crime lord]] [[Grakkus Jahibakti Tingi]]—kingpin of a [[Grakkus's criminal empire|criminal empire]] on the [[Moon|moon]] [[Nar Shaddaa]]—enough to earn an offer to be his righthand [[Enforcer (occupation)|muscle]], which kept her busy.[^Beyond-Victory-2] Around [[10 BBY]],[^Date-3] the demolitions expert [[Trizz Vezcro]], the [[Slicer|slicer]] [[Luuda Fluxion]], and the [[Podracer (profession)|podracers]] [[Sebulba]] and [[Volo Bolus]] [[Escape from Sorbee Manufacturing|stole]] a valuable [[Binder coil|binder coil]] from a [[Sorbee Manufacturing facility|facility]] belonging to the company [[Sorbee Manufacturing]] on the planet [[Malastare]]. As Sorbee Manufacturing had recently come under Grakkus's protection, Vice was [[Bounty|sent]] to capture Sebulba alive and [[Death|eliminate]] the other three [[Thief|thieves]].[^Beyond-Victory-2]
+Mayze Vice was a [[Skakoan]][^Beyond-Victory-2] from the [[Planet|planet]] [[Skako Minor]][^Homeworld-1] who worked as a [[Bounty hunter|bounty hunter]] until she impressed the [[Hutt]] [[Crime lord|crime lord]][^Beyond-Victory-2] [[Grakkus Jahibakti Tingi]][^Smugglers-3]—kingpin of a [[Grakkus's criminal empire|criminal empire]] on the [[Moon|moon]] [[Nar Shaddaa]]—enough to earn an offer to be his righthand [[Enforcer (occupation)|muscle]], which kept her busy.[^Beyond-Victory-2] Around [[10 BBY]],[^Date-4] the demolitions expert [[Trizz Vezcro]], the [[Slicer|slicer]] [[Luuda Fluxion]], and the [[Podracer (profession)|podracers]] [[Sebulba]] and [[Volo Bolus]] [[Escape from Sorbee Manufacturing|stole]] a valuable [[Binder coil|binder coil]] from a [[Sorbee Manufacturing facility|facility]] belonging to the company [[Sorbee Manufacturing]] on the planet [[Malastare]]. As Sorbee Manufacturing had recently come under Grakkus's protection, Vice was [[Bounty|sent]] to capture Sebulba alive and [[Death|eliminate]] the other three [[Thief|thieves]].[^Beyond-Victory-2]
 
-Traveling in her [[Starship|starship]], the [[Keeradak (starship)|*Keeradak*]], Vice arrived at [[Sornah's Garage]] on Malastare, where Bolus worked and the [[Sebulba's crew|other three criminals]] were preparing with him for an upcoming race. Bolus initially mistook Vice for a customer as she landed beside the garage, but the others were more concerned. Two of the garage's [[DUM-series pit droid|DUM-series pit droids]] approached the bottom of the *Keeradak's* [[Entry ramp|entry ramp]] as it lowered, but Vice opened fire with her [[K-16 Bryar Pistol]] from within, downing both [[Droid|droids]] and causing an explosive Vezcro was transporting to detonate. The four thieves immediately took cover behind [[Sebulba's mini-barge]], where Fluxion called out to Vice by name and asked her why she was attacking them. The Skakoan explained what they had done to anger Grakkus, shooting one of the pit droids in the head when it tried to stand.[^Beyond-Victory-2]
+Traveling in her [[Starship|starship]],[^Beyond-Victory-2] the [[Keeradak (starship)|*Keeradak*]],[^Keeradak-5] Vice arrived at [[Sornah's Garage]] on Malastare, where Bolus worked and the [[Sebulba's crew|other three criminals]] were preparing with him for an upcoming race. Bolus initially mistook Vice for a customer as she landed beside the garage, but the others were more concerned. Two of the garage's [[DUM-series pit droid|DUM-series pit droids]] approached the bottom of the *Keeradak's* [[Entry ramp|entry ramp]] as it lowered, but Vice opened fire with her [[K-16 Bryar Pistol]] from within, downing both [[Droid|droids]] and causing an explosive Vezcro was transporting to detonate. The four thieves immediately took cover behind [[Sebulba's mini-barge]], where Fluxion called out to Vice by name and asked her why she was attacking them. The Skakoan explained what they had done to anger Grakkus, shooting one of the pit droids in the head when it tried to stand.[^Beyond-Victory-2]
 
 ### An intriguing offer
 
@@ -98,7 +98,7 @@ Mayze Vice was sent to capture Sebulba and eliminate his allies.
 
 The group behind the [[Mini-barge|mini-barge]] had not realized that Sorbee was under Grakkus's protection, and Fluxion did not like their odds against Vice in a [[Blaster|blaster]] fight. [[Language|Speaking]] in [[Huttese]], Sebulba claimed to have a plan and threw his [[Snub-blaster|snub-blaster]] out onto the ground by Vice from behind the barge. The Skakoan admitted that she was curious to hear what the podracer had to say, asking if the tossed [[Weapon|weapon]] was a sign of surrender or if Sebulba had mistaken it for a [[Thermal detonator (2)|thermal detonator]]. Sebulba emerged from his hiding place and she agreed to let him speak, as she needed him alive.[^Beyond-Victory-2]
 
-When Fluxion also emerged, Vice took a shot at her, clarifying that she only needed Sebulba and that the others were as good as dead already. Sebulba proposed that Bolus race for Grakkus on the [[Hydian-Hutta Podracing Circuit]], as Grakkus's current podracer, [[Weebahn]], had gone missing. This proposal intrigued Vice, and although she kept her weapon raised, she did not fire when Sebulba's three companions emerged from behind the barge. Bolus was hesitant about working for Grakkus, but the Skakoan ignored him and announced that she would take the suggestion back to Grakkus rather than killing or capturing them. She specified that, at the next race, Bolus would need to humiliate [[Staka]] and [[Raka]]—the racers for Grakkus's rival [[Jabba Desilijic Tiure]]—as there was nothing her employer loved more than outdoing his foe. Vice then departed in the *Keeradak*.[^Beyond-Victory-2]
+When Fluxion also emerged, Vice took a shot at her, clarifying that she only needed Sebulba and that the others were as good as dead already. Sebulba proposed that Bolus race for Grakkus on the [[Hydian-Hutta Podracing Circuit]], as Grakkus's current podracer, [[Weebahn]], had gone missing. This proposal intrigued Vice, and although she kept her weapon raised, she did not fire when Sebulba's three companions emerged from behind the barge. Bolus was hesitant about working for Grakkus, but the Skakoan ignored him and announced that she would take the suggestion back to Grakkus rather than killing or capturing them. She specified that, at the next race, Bolus would need to humiliate [[Staka]] and [[Raka]]—the racers for Grakkus's rival[^Beyond-Victory-2] [[Jabba Desilijic Tiure]][^AEYNTK-6]—as there was nothing her employer loved more than outdoing his foe. Vice then departed in the *Keeradak*.[^Beyond-Victory-2]
 
 ### Hutt heist
 
@@ -192,7 +192,7 @@ Mayze Vice wore a red and white [[Pressure suit|pressure suit]] with black pipin
 
 ## Behind the scenes
 
-Mayze Vice was voiced by [[Mouzam Makkar]] in the [[Industrial Light & Magic]] [[Star Wars video games|virtual reality game]] [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]],[^Beyond-Victory-2] which was released on [[October 7]], [[2025]].[^Release-Date-4] Concept art of a screen in Sornah's Garage showing Vice and the *Keeradak* was created for the game,[^Beyond-Victory-AMA-event-5] although no such screen appears in the final release.[^Beyond-Victory-2] Prior to the release of the game, the character was first revealed in a trailer on [[March 17]], 2025.[^Trailer-6] The game provided the character's name.[^Beyond-Victory-2]
+Mayze Vice was voiced by [[Mouzam Makkar]] in the [[Industrial Light & Magic]] [[Star Wars video games|virtual reality game]] [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]],[^Beyond-Victory-2] which was released on [[October 7]], [[2025]].[^Release-Date-7] Concept art of a screen in Sornah's Garage showing Vice and the *Keeradak* was created for the game,[^Beyond-Victory-AMA-event-8] although no such screen appears in the final release.[^Beyond-Victory-2] Prior to the release of the game, the character was first revealed in a trailer on [[March 17]], 2025.[^Trailer-9] The game provided the character's name.[^Beyond-Victory-2]
 
 ### Concept art galleries
 
@@ -203,9 +203,9 @@ Mayze Vice was voiced by [[Mouzam Makkar]] in the [[Industrial Light & Magic]] [
 
 Concept art
 
-![Concept art[5|185](https://static.wikia.nocookie.net/starwars/images/8/88/BeyondVictory-ConceptArt-5.png/revision/latest/scale-to-width-down/800)
+![Concept art[8|185](https://static.wikia.nocookie.net/starwars/images/8/88/BeyondVictory-ConceptArt-5.png/revision/latest/scale-to-width-down/800)
 
-Concept art[^Beyond-Victory-AMA-event-5]
+Concept art[^Beyond-Victory-AMA-event-8]
 
 |  |
 | --- |
@@ -222,10 +222,13 @@ Concept art[^Beyond-Victory-AMA-event-5]
 
 [^Homeworld-1]: [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]] states that [[Keeradak|keeradaks]] are from Mayze Vice's [[Homeworld|homeworld]]. *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* states that keeradaks are native to the [[Planet|planet]] [[Skako Minor]].
 [^Beyond-Victory-2]: [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]]
-[^Date-3]: [*Star Wars: Beyond Victory - A Mixed Reality Playset* from ILM – Exclusive Reveal](https://www.starwars.com/news/star-wars-beyond-victory-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250327153130/https://www.starwars.com/news/star-wars-beyond-victory-announce)) establishes that [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]] takes place around the time of the events of *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[10 BBY]]. Therefore, *Star Wars: Beyond Victory* must take place around 10 [['ABY-BBY' dating system|BBY]].
-[^Release-Date-4]: ['Star Wars: Beyond Victory – A Mixed Reality Playset' Arrives October 7, 2025](https://www.ilm.com/star-wars-beyond-victory-release-date-trailer-announce) on [[Industrial Light & Magic]]'s [official website](https://www.ilm.com) ([backup link](https://web.archive.org/web/20250909160817/https://www.ilm.com/star-wars-beyond-victory-release-date-trailer-announce))
-[^Beyond-Victory-AMA-event-5]: MQHW Community Developer AMA - ILM - Star Wars: Beyond Victory in [Meta Quest and Horizon World](https://en.wikipedia.org/wiki/Meta_Quest)'s [Discord server](https://en.wikipedia.org/wiki/Discord) ([[October 24]], [[2025]]) ([event link](https://discord.com/events/1152286282941218907/1428800213862055986)) (screenshot)
-[^Trailer-6]: [Celebrate Star Wars on Meta Quest](https://www.youtube.com/watch?v=pglZ8I_YzHA) on the official [[Industrial Light & Magic]] [YouTube channel](https://www.youtube.com/c/ILMVFX) ([backup link](https://web.archive.org/web/20250517103445/https://www.youtube.com/watch?v=pglZ8I_YzHA))
+[^Smugglers-3]: *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*
+[^Date-4]: [*Star Wars: Beyond Victory - A Mixed Reality Playset* from ILM – Exclusive Reveal](https://www.starwars.com/news/star-wars-beyond-victory-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250327153130/https://www.starwars.com/news/star-wars-beyond-victory-announce)) establishes that [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]] takes place around the time of the events of *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[10 BBY]]. Therefore, *Star Wars: Beyond Victory* must take place around 10 [['ABY-BBY' dating system|BBY]].
+[^Keeradak-5]: [Celebrate Star Wars on Meta Quest](https://www.youtube.com/watch?v=pglZ8I_YzHA) on the official [[Industrial Light & Magic]] [YouTube channel](https://www.youtube.com/c/ILMVFX) ([backup link](https://web.archive.org/web/20250517103445/https://www.youtube.com/watch?v=pglZ8I_YzHA))
+[^AEYNTK-6]: *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]*
+[^Release-Date-7]: ['Star Wars: Beyond Victory – A Mixed Reality Playset' Arrives October 7, 2025](https://www.ilm.com/star-wars-beyond-victory-release-date-trailer-announce) on [[Industrial Light & Magic]]'s [official website](https://www.ilm.com) ([backup link](https://web.archive.org/web/20250909160817/https://www.ilm.com/star-wars-beyond-victory-release-date-trailer-announce))
+[^Beyond-Victory-AMA-event-8]: MQHW Community Developer AMA - ILM - Star Wars: Beyond Victory in [Meta Quest and Horizon World](https://en.wikipedia.org/wiki/Meta_Quest)'s [Discord server](https://en.wikipedia.org/wiki/Discord) ([[October 24]], [[2025]]) ([event link](https://discord.com/events/1152286282941218907/1428800213862055986)) (screenshot)
+[^Trailer-9]: [Celebrate Star Wars on Meta Quest](https://www.youtube.com/watch?v=pglZ8I_YzHA) on the official [[Industrial Light & Magic]] [YouTube channel](https://www.youtube.com/c/ILMVFX) ([backup link](https://web.archive.org/web/20250517103445/https://www.youtube.com/watch?v=pglZ8I_YzHA))
 
 In other languages
 

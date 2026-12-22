@@ -1,11 +1,17 @@
 ---
 title: "Category:CWW8 Battle Droids"
+aliases:
+  - "Category:CWW8 Battle Droids"
+source: "https://starwars.fandom.com/wiki/Category:CWW8_Battle_Droids"
+revision: 14129098
+archived: 2026-12-21
+categories:
+  - "[[Category - Battle droids]]"
+  - "[[Category - Droids by model]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# CWW8 Battle Droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

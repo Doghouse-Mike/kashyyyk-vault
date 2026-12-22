@@ -3,8 +3,8 @@ title: "Rebel base (disambiguation)"
 aliases:
   - "Rebel base"
 source: "https://starwars.fandom.com/wiki/Rebel_base_(disambiguation)"
-revision: 15883123
-archived: 2026-12-02
+revision: 15888311
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic military bases]]"
   - "[[Category - Disambiguation pages]]"
@@ -127,7 +127,7 @@ The [[Alliance to Restore the Republic]] had several bases:
 - [[Cathis system - Legends|Cathis system]] – [[Cathis Rebel starfighter base]]
 - [[Choah Belt - Legends|Choah Belt]] – [[Choah Belt fuel refinery - Legends|Fuel refinery]]
 - [[Chrellis]] – [[Chrellis Base]]
-- [[Cron Drift - Legends|Cron Drift]] – [[AX-235]]
+- [[Cron Drift - Legends|Cron Drift]] – [[Ax-235]]
 - [[Dantooine - Legends|Dantooine]] – [[Dantooine base - Legends|Dantooine base]] and [[Rebel outpost (Dantooine)|Rebel outpost]]
 - [[Dathomir - Legends|Dathomir]] – [[Rebel hangar]]
 - [[Endor - Legends|Endor]] – [[Endor Station]]

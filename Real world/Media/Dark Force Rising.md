@@ -4,8 +4,8 @@ aliases:
   - "DFR"
   - "Thrawn Trilogy: Dark Force Rising"
 source: "https://starwars.fandom.com/wiki/Dark_Force_Rising"
-revision: 15883021
-archived: 2026-12-02
+revision: 15890160
+archived: 2026-12-21
 categories:
   - "[[Category - 1992 releases]]"
   - "[[Category - Legends media]]"
@@ -96,7 +96,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R2-series astromech droid - Legends\|R2-series astromech droid]] - [[Decon droid]] (First appearance)   - [[Decon III]] (First appearance) - [[G-2RD series guard droid\|G-2RD guard droid]] (First identified as G-2RD guard droid) - [[Interrogation droid - Legends\|Interrogator droid]] (Mentioned only) - [[Maintenance droid - Legends\|Maintenance droid]] - [[Medical droid - Legends\|Medic droid]] (Mentioned only) - [[MSE-series]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[SE4 servant droid]] (First appearance) - [[Spy droid - Legends\|Spy droid]] (Mentioned only)   - [[Espionage droid]] (Mentioned only) - [[Viper probe droid - Legends\|Viper probe droid]] (Mentioned only) |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R2-series astromech droid - Legends\|R2-series astromech droid]] - [[Decon droid]] (First appearance)   - [[Decon III]] (First appearance) - [[G-2RD series guard droid\|G-2RD guard droid]] (First identified as G-2RD guard droid) - [[Interrogation droid - Legends\|Interrogator droid]] (Mentioned only) - [[Maintenance droid - Legends\|Maintenance droid]] - [[Medical droid - Legends\|Medic droid]] (Mentioned only) - [[MSE-series]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[SE4 servant droid]] (First appearance) - [[Spy droid - Legends\|Spy droid]] (Mentioned only)   - [[Espionage droid - Legends\|Espionage droid]] (Mentioned only) - [[Viper probe droid - Legends\|Viper probe droid]] (Mentioned only) |
 | --- |
 
 Events

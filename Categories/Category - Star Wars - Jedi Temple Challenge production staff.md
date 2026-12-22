@@ -1,11 +1,18 @@
 ---
 title: "Category:Star Wars: Jedi Temple Challenge production staff"
+aliases:
+  - "Category:Star Wars: Jedi Temple Challenge production staff"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Jedi_Temple_Challenge_production_staff"
+revision: 14040419
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+  - "[[Category - Star Wars - Jedi Temple Challenge]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Jedi Temple Challenge production staff
+This category includes people associated with the production of *[[Star Wars - Jedi Temple Challenge|Star Wars: Jedi Temple Challenge]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Freighter tramper/Legends"
 aliases:
   - "Freighter tramper/Legends"
 source: "https://starwars.fandom.com/wiki/Freighter_tramper/Legends"
-revision: 15614655
-archived: 2026-12-02
+revision: 15888024
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Occupations]]"
@@ -49,6 +49,7 @@ Many forms of the media portrayed the life of a freighter tramper as the romanti
 
    [Lost? Tramper? Immigrant? Proceed to Eastport & declare ALL goods](https://web.archive.org/web/20071012114317/http://www.holonetnews.com/meta/img/ads/194_3.gif) — [[HoloNet News (original website)|HoloNet News]] advertisements  ([original site](http://www.holonetnews.com/meta/img/ads/194_3.gif) is defunct) (First mentioned)
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] (First appearance)
+- *[[Star Wars - Jedi Knight - Jedi Academy|Star Wars: Jedi Knight: Jedi Academy]]* (Picture only)
 
 ## Sources
 
@@ -84,4 +85,4 @@ Many forms of the media portrayed the life of a freighter tramper as the romanti
 [^FF95-7]: [[The Official Star Wars Fact File 95|*The Official Star Wars Fact File* 95]] HAN 1-4: Hand Tools
 
 - Related categories:
-- Freighter trampers
+- [[Category - Freighter trampers|Freighter trampers]]

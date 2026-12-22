@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Esseles"
+aliases:
+  - "Category:Battles of Esseles"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Esseles"
+revision: 9196935
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Darpa sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Esseles
+Battles, missions, conflicts, etc. on or around [[Esseles - Legends|Esseles]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,26 @@
 ---
 title: "Category:Nightsister culture"
+aliases:
+  - "Category:Nightsister culture"
+source: "https://starwars.fandom.com/wiki/Category:Nightsister_culture"
+revision: 15551071
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by people]]"
+  - "[[Category - Culture of Dathomir]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is a list related to the [[Nightsisters - Legends|Nightsisters]] (and [[Nightbrothers - Legends|Nightbrothers]]) of [[Dathomir - Legends|Dathomir]].
 
-# Nightsister culture
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Cultura_de_las_Hermanas_de_la_Noche)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A6%E1%83%90%E1%83%9B%E1%83%98%E1%83%A1_%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (108)
+## Pages in this category (115)
 
 - [[Adepts (Nightbrother)]]
 - [[Aranei]]
@@ -22,6 +33,13 @@ tags:
 - [[Brother - Legends|Brother/Legends]]
 - [[Burial pod]]
 - [[Carnage beret]]
+- [[Category - Apparel of the Nightsisters|Category:Apparel of the Nightsisters]]
+- [[Category - Dathomirians|Category:Dathomirians]]
+- [[Category - Nightbrother village locations|Category:Nightbrother village locations]]
+- [[Category - Nightbrother villages|Category:Nightbrother villages]]
+- [[Category - Nightbrothers|Category:Nightbrothers]]
+- [[Category - Nightsister talismans|Category:Nightsister talismans]]
+- [[Category - Nightsisters|Category:Nightsisters]]
 - [[Chain Sickle]]
 - [[Chain-sickle]]
 - [[Chamber of Banishment]]

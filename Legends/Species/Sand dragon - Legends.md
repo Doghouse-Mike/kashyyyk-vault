@@ -3,8 +3,8 @@ title: "Sand dragon/Legends"
 aliases:
   - "Sand dragon/Legends"
 source: "https://starwars.fandom.com/wiki/Sand_dragon/Legends"
-revision: 15783531
-archived: 2026-12-03
+revision: 15887582
+archived: 2026-12-21
 categories:
   - "[[Category - Carnivorous creatures]]"
   - "[[Category - Desert creatures]]"
@@ -26,7 +26,7 @@ The [[Galactic Empire - Legends|Imperial]] [[Procurator of Justice]] and leader 
 
 ## Appearances
 
-- *[[The Crystal Star]]*
+- *[[The Crystal Star]]* (First appearance)
 
 ## Sources
 

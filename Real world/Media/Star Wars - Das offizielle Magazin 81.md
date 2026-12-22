@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 81"
 aliases:
   - "Star Wars - The Official Magazine 81"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_81"
-revision: 15469968
-archived: 2026-12-03
+revision: 15890106
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Canon media]]"
@@ -58,3 +58,7 @@ Newsstand cover
 ## Notes and references
 
 [^Date-1]: [Update on the publication schedule of the Official Star Wars Magazine](https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250225043723/https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_81)

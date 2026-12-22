@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Mustafar"
+aliases:
+  - "Category:Creatures of Mustafar"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Mustafar"
+revision: 12006649
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Atravis sector]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Mustafar
+Creatures native to [[Mustafar - Legends|Mustafar]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

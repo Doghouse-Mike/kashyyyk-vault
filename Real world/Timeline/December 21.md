@@ -3,8 +3,8 @@ title: "December 21"
 aliases:
   - "Dec 21"
 source: "https://starwars.fandom.com/wiki/December_21"
-revision: 15542182
-archived: 2026-12-02
+revision: 15900893
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **December 21** is the 355th day (356th in leap years) of the year. There are 10 days remaining.
 
+- [[1940s#1948|1948]] – [[Samuel L. Jackson]] is born.[^Sam-Jackson-1]
 - [[1975]] – [[Chip Zdarsky]] is born.
 - [[1977]] – [[Jacopo Camagni]] is born.
 - [[1982]] – [[Luis Antonio Delgado]] is born.
@@ -35,6 +36,10 @@ tags:
 - 2021 – *[[Star Wars - Be More Boba Fett|Star Wars: Be More Boba Fett]]* published.
 - 2021 – *[[Star Wars - Darth Vader by Charles Soule Omnibus|Star Wars: Darth Vader by Charles Soule Omnibus]]* published.
 - 2021 – "[[Star Wars Inside Intel|*Star Wars* Inside Intel: Holidays of the Galaxy]]" published on [[StarWars.com]].
+
+## Notes and references
+
+[^Sam-Jackson-1]: [Samuel L. Jackson](https://www.britannica.com/biography/Samuel-L-Jackson) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260107225257/https://www.britannica.com/biography/Samuel-L-Jackson))
 
 ## External links
 

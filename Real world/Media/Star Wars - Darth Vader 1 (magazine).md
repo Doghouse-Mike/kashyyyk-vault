@@ -3,8 +3,8 @@ title: "Star Wars: Darth Vader 1 (magazine)"
 aliases:
   - "Star Wars: Darth Vader 1 (magazine)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_1_(magazine)"
-revision: 15877869
-archived: 2026-12-03
+revision: 15900993
+archived: 2026-12-21
 categories:
   - "[[Category - 2024 miscellaneous releases]]"
   - "[[Category - Star Wars - Darth Vader (magazine) issues]]"
@@ -18,14 +18,14 @@ tags:
 > | | |
 > |---|---|
 > | **Publication information** | |
-> | Publisher | [[De Agostini]][^Fanhome-1] |
+> | Publisher | [[DeAgostini\|De Agostini]][^Fanhome-1] |
 > | First released | [[December]] [[2024]][^Issue-Date-2] |
 > | **General information** | |
 > | Issue # | 1 |
 > | Series | [[Star Wars - Darth Vader (magazine)\|*Star Wars: Darth Vader*]][^Fanhome-1] |
 > | Next | [[Star Wars - Darth Vader 2 (magazine)\|Issue 2]] |
 
-***Star Wars: Darth Vader* 1** is the first issue of the [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] partwork magazine published by [[De Agostini]] and its Altaya and Fanhome brands, first published in [[December]] [[2024]]. The French and Spanish editions included the "[[Starships and Equipment]]" and "[[Planets (department)|Planets]]" sections, as well as the "[[Galactic Villains]]" and "[[The Dark Side (department)|The Dark Side]]" sections included in all other language versions.
+***Star Wars: Darth Vader* 1** is the first issue of the [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] partwork magazine published by [[DeAgostini|De Agostini]] and its Altaya and Fanhome brands, first published in [[December]] [[2024]]. The French and Spanish editions included the "[[Starships and Equipment]]" and "[[Planets (department)|Planets]]" sections, as well as the "[[Galactic Villains]]" and "[[The Dark Side (department)|The Dark Side]]" sections included in all other language versions.
 
 ## Contents
 
@@ -70,7 +70,7 @@ Droid models
 
 Events
 
-| - [[Battle of Naboo]] - [[Battle of Yavin]] - [[Clone Wars]]   - [[First Battle of Geonosis]]   - [[Mission to Mustafar]] - [[Order 66]] - [[Safe cargo objective]] (First identified as Mission on Quarzite) - [[Wedding of Anakin Skywalker and Padmé Amidala]] |
+| - [[Battle of Naboo]] - [[Battle of Yavin]] - [[Clone Wars]]   - [[First Battle of Geonosis]]   - [[Mission to Mustafar]] - [[Order 66]] - [[Job on Quarzite]] (First identified as Mission on Quarzite) - [[Wedding of Anakin Skywalker and Padmé Amidala]] |
 | --- |
 
 Locations
@@ -105,8 +105,8 @@ Miscellanea
 
 ## Notes and references
 
-[^Fanhome-1]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[De Agostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader))
-[^Issue-Date-2]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[De Agostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader)) indicates that [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] is shipped monthly starting in [[December]] [[2024]], and shipments include six issues, aside from the first three shipments of issues 1-2, issues 3-5, and issues 6-8.
+[^Fanhome-1]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[DeAgostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader))
+[^Issue-Date-2]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[DeAgostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader)) indicates that [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] is shipped monthly starting in [[December]] [[2024]], and shipments include six issues, aside from the first three shipments of issues 1-2, issues 3-5, and issues 6-8.
 
 In other languages
 

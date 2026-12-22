@@ -4,19 +4,19 @@ aliases:
   - "Calli-Merc"
   - "Calli-Merc blaster pistol"
 source: "https://starwars.fandom.com/wiki/Caelli-Merced_Syndicate"
-revision: 15876145
-archived: 2026-12-02
+revision: 15898787
+archived: 2026-12-21
 categories:
   - "[[Category - Arms manufacturing companies]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Vehicle manufacturing companies]]"
-counterpart: "[[Caelli-Merced]]"
+counterpart: "[[Caelli-Merced Repulsorcraft]]"
 continuity: "Legends"
 kind: "Companies"
 tags:
   - fandom/starwars
 ---
-**Other version:** [[Caelli-Merced|Canon]]
+**Other version:** [[Caelli-Merced Repulsorcraft|Canon]]
 
 > [!infobox|company] Caelli-Merced Syndicate
 > | | |
@@ -58,4 +58,4 @@ During the [[Battle of Restuss]], they sold various weapons to both the [[Allian
 [^SonyCite-2]: [Weapons don't start wars… You Do!](https://web.archive.org/web/20111124014113/http://starwarsgalaxies.station.sony.com/players/content.vm?id=66908&resource=features) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/players/content.vm?id=66908&resource=features) is defunct)
 
 - Related categories:
-- Caelli-Merced Syndicate products
+- [[Category - Caelli-Merced Syndicate products|Caelli-Merced Syndicate products]]

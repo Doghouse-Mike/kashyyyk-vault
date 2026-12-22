@@ -1,8 +1,8 @@
 ---
 title: "Sandral-Matale feud"
 source: "https://starwars.fandom.com/wiki/Sandral-Matale_feud"
-revision: 15782691
-archived: 2026-12-03
+revision: 15899538
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Dantooine]]"
   - "[[Category - Conflicts during the Old Sith Wars]]"
@@ -68,7 +68,7 @@ Some weeks later, causing the feud's peak, [[Shen Matale]] disappeared with his 
 
 **This section of the article assumes that the player chooses only "[[Light side of the Force - Legends|light side]]" options in the course of the game. Alternate stories are noted in the "Behind the scenes" section. Note: The events in this section may or may not have been confirmed as [[Canon|canon]] within the [[Star Wars Legends|*Star Wars* Legends]] continuity.**
 
-The Jedi later sent the [[Amnesia - Legends|amnesiac]] [[Padawan - Legends|Jedi Padawan]] [[Revan - Legends|Revan]] to investigate the disappearance of Shen Matale in [[3956 BBY]]. Revan questioned Matale at [[Matale estate|his estate]] first before heading to the [[Sandral estate]]. But Matale attempted to bribe Revan with credits to motivate him to find his son which irritated the Padawan.[^KOTOR-1]
+The Jedi later sent the [[Amnesia - Legends|amnesiac]] [[Padawan - Legends|Jedi Padawan]] [[Revan - Legends|Revan]] to investigate the disappearance of Shen Matale in [[3956 BBY]]. Revan questioned Matale at [[Khoonda plains settlement|his estate]] first before heading to the [[Sandral estate]]. But Matale attempted to bribe Revan with credits to motivate him to find his son which irritated the Padawan.[^KOTOR-1]
 
 Revan soon found [[Kath hound - Legends|kath hounds]] around a corpse that turned out to be Casus Sandral who had disappeared. The [[Datapad - Legends|datapad]] near his corpse indicated that he came under attack while investigating the ancient [[Rakata - Legends|Rakatan]] [[Rakatan ruins (Dantooine)|ruins]] on the planet. His disappearance led his father to believe Matale was involved and so had kidnapped Shen in retaliation for his son's disappearance despite the fact that Nurik had no idea his son had been killed.[^KOTOR-1] Revan informed Nurik of the death of his son and handed him his old datapad before Nurik excused himself. Before he could leave, Revan met Nurik's daughter [[Rahasia Sandral|Rahasia]] who informed Revan that she had fallen in love with Shen whom Nurik had kidnapped and was being held in their estate. Rahasia enlisted Revan in freeing Shen who would leave on the basis that Rahasia would join him so that she would avoid her father's anger.
 

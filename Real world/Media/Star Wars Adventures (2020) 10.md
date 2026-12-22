@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Adventures (2020) 10"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_10"
-revision: 15409000
-archived: 2026-12-03
+revision: 15900077
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -20,6 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Writer | • [[Michael Moreci]]<br>• [[Dave Scheidt]] |
 > | Penciller | • [[Michael Avon-Oeming]]<br>• [[Stefano Simeone]] |
+> | Letterer | [[Johanna Nattalie]] |
 > | Cover artist | [[Francesco Francavilla]] |
 > | **Publication information** | |
 > | Publisher | [[IDW Publishing]] |

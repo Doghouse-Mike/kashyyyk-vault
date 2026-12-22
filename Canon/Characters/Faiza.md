@@ -1,8 +1,8 @@
 ---
 title: "Faiza"
 source: "https://starwars.fandom.com/wiki/Faiza"
-revision: 15827959
-archived: 2026-12-02
+revision: 15900145
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -142,7 +142,7 @@ The member of the trio from season one with the most face and body movement was 
 [^Announcement-10]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Announcement]]"
 [^Release-dates-11]: [[Star Wars]] ([@starwars](https://twitter.com/starwars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/starwars/status/1557442379975573504) on [[August 10]], [[2022]]): "This is what revolution looks like. Watch #Andor, a Star Wars Original Series, streaming only on @DisneyPlus September 21." ([backup link](https://web.archive.org/web/20220810191942/https://twitter.com/starwars/status/1557442379975573504))
 [^BerryInterview-12]: [Interview with Tim Berry](https://starwars.fandom.com/f/p/4400000000003961302) on [[Wookieepedia]]
-[^B-A-13]: Failes, Ian. *befores & aftersnumber=#33*, 2025-06-17, 60. ISBN 979-8287898458. ([web archive](https://www.amazon.com/dp/B0FDKBM53C))
+[^B-A-13]: Failes, Ian. *befores & afters*, #33, 2025-06-17, 60. ISBN 979-8287898458. ([web archive](https://www.amazon.com/dp/B0FDKBM53C))
 [^ClaireRoiHarvey-14]: [[Claire Roi Harvey]] ([@claireroiharvey](https://instagram.com/claireroiharvey)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/DJwcPhYKwPU/c/18069230554945382) on [[May 17]], [[2025]]): "Such great work Tim! Thrilled that one of the grannies got a full moment in the limelight- and what a scene…!!!! Really brilliant that they kept @wimoppenheimer s vocal performance in there too. 🔥👏" ([backup link](https://megalodon.jp/2026-1018-1506-02/https://www.instagram.com:443/p/DJwcPhYKwPU)) (screenshot)
 [^JKE-15]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Jedha, Kyber, Erso]]"
 

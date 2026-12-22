@@ -1,11 +1,15 @@
 ---
 title: "Category:StarSpeeder 3000s"
+aliases:
+  - "Category:StarSpeeder 3000s"
+source: "https://starwars.fandom.com/wiki/Category:StarSpeeder_3000s"
+revision: 14091870
+archived: 2026-12-22
+categories:
+  - "[[Category - Liners]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# StarSpeeder 3000s
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

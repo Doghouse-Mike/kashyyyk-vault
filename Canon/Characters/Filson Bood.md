@@ -1,8 +1,8 @@
 ---
 title: "Filson Bood"
 source: "https://starwars.fandom.com/wiki/Filson_Bood"
-revision: 15606558
-archived: 2026-12-02
+revision: 15905070
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -15,6 +15,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Filson Bood
+> ![FilsonBood|250](https://static.wikia.nocookie.net/starwars/images/6/68/FilsonBood.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Descriptive information** | |

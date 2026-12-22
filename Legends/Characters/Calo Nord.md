@@ -4,8 +4,8 @@ aliases:
   - "Calo"
   - "Calo nard"
 source: "https://starwars.fandom.com/wiki/Calo_Nord"
-revision: 15796635
-archived: 2026-12-02
+revision: 15893464
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Darth Revan's Sith Empire individuals]]"
@@ -208,7 +208,7 @@ The first time Nord is encountered in gameplay is in Javyar's Cantina in the Tar
 [^DB-Malak-Darth-8]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Malak, Darth](https://web.archive.org/web/20110524190624/http://starwars.com/databank/character/darthmalak/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/darthmalak/index.html) is defunct)
 [^Bounty-Hunters-Star-Wars-Miniatures-9]: ![Swminatures-mini|75](https://static.wikia.nocookie.net/starwars/images/a/aa/Swminatures-mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars Miniatures]]* — [[Bounty Hunters (Star Wars Miniatures)|*Bounty Hunters*]] Pack: [Calo Nord](https://web.archive.org/web/20070208010910/http://wizards.com/default.asp?x=starwars/article/bountyhuntersgallery)
 [^The-Complete-Star-Wars-Encyclopedia-10]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 389 ("Nord, Calo")
-[^Faraway-KOTOR-Countdown-7-Just-Asked-Questions-Part-Two-11]: [KOTOR Countdown #7: Just-Asked Questions, Part Two](https://www.farawaypress.com/blog/2010/02/14/kotor-countdown-7-just-asked-questions) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200829090903/https://www.farawaypress.com/blog/2010/02/14/kotor-countdown-7-just-asked-questions))
+[^Faraway-KOTOR-Countdown-7-Just-Asked-Questions-Part-Two-11]: [KOTOR Countdown #7: Just-Asked Questions, Part Two](https://www.farawaypress.com/blog/2010/02/14/kotor-countdown-7-just-asked-questions) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200829090903/https://www.farawaypress.com/blog/2010/02/14/kotor-countdown-7-just-asked-questions))
 [^Archon-12]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Archon's Contraband Pack](https://www.swtor.com/info/news/blog/20130611) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20191118031311/https://www.swtor.com/info/news/blog/20130611))
 
 In other languages

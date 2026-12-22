@@ -1,11 +1,19 @@
 ---
 title: "Category:Sith Empire space stations"
+aliases:
+  - "Category:Sith Empire space stations"
+source: "https://starwars.fandom.com/wiki/Category:Sith_Empire_space_stations"
+revision: 12154667
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith Empire military bases]]"
+  - "[[Category - Sith space stations]]"
+  - "[[Category - Space stations by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith Empire space stations
+[[Space station - Legends|Space stations]] belonging to the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

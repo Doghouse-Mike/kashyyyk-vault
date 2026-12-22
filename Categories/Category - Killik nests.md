@@ -1,11 +1,16 @@
 ---
 title: "Category:Killik nests"
+aliases:
+  - "Category:Killik nests"
+source: "https://starwars.fandom.com/wiki/Category:Killik_nests"
+revision: 12006842
+archived: 2026-12-22
+categories:
+  - "[[Category - Killik culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Killik nests
+Physical nests and burrows used by [[Killik - Legends|Killiks]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

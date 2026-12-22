@@ -1,11 +1,17 @@
 ---
 title: "Category:1986 miscellaneous releases"
+aliases:
+  - "Category:1986 miscellaneous releases"
+source: "https://starwars.fandom.com/wiki/Category:1986_miscellaneous_releases"
+revision: 14606969
+archived: 2026-12-21
+categories:
+  - "[[Category - 1986 releases]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 1986 miscellaneous releases
+Comic reprint magazines, reference magazines, unlicensed content, and other miscellaneous media released in [[1986]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

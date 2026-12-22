@@ -1,11 +1,20 @@
 ---
 title: "Category:Battles of Malastare"
+aliases:
+  - "Category:Battles of Malastare"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Malastare"
+revision: 15906398
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Dustig sector]]"
+  - "[[Category - Dug culture]]"
+  - "[[Category - Events on Malastare]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Malastare
+Battles, missions, conflicts, etc. on or around [[Malastare]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Tricia Barr's Hero's Journey series"
+aliases:
+  - "Category:Tricia Barr's Hero's Journey series"
+source: "https://starwars.fandom.com/wiki/Category:Tricia_Barr's_Hero's_Journey_series"
+revision: 14450455
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider recurring features]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tricia Barr's Hero's Journey series
+Articles in [[Tricia Barr]]'s "Hero's Journey" series of *[[Star Wars Insider]]* articles.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

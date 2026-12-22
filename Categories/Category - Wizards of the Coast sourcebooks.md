@@ -1,11 +1,23 @@
 ---
 title: "Category:Wizards of the Coast sourcebooks"
+aliases:
+  - "Category:Wizards of the Coast sourcebooks"
+source: "https://starwars.fandom.com/wiki/Category:Wizards_of_the_Coast_sourcebooks"
+revision: 14929074
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends roleplaying game reference books]]"
+  - "[[Category - Star Wars Roleplaying Game]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individual books published by [[Wizards of the Coast]] for use in the *[[Star Wars Roleplaying Game]]*.
 
-# Wizards of the Coast sourcebooks
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Wizards_of_the_Coast-%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%94%E1%83%92%E1%83%96%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Wizards_of_the_Coast_kaynak_kitaplar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

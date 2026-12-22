@@ -1,11 +1,19 @@
 ---
 title: "Category:Strike-class medium cruisers"
+aliases:
+  - "Category:Strike-class medium cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Strike-class_medium_cruisers"
+revision: 12001210
+archived: 2026-12-22
+categories:
+  - "[[Category - Cruisers]]"
+  - "[[Category - Loronar Corporation products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Strike-class medium cruisers
+This category is for [[Strike-class medium cruiser|Strike-class medium cruisers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

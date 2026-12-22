@@ -1,8 +1,8 @@
 ---
 title: "Trinia"
 source: "https://starwars.fandom.com/wiki/Trinia"
-revision: 15721848
-archived: 2026-12-03
+revision: 15887736
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"

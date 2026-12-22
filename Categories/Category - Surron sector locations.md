@@ -1,11 +1,18 @@
 ---
 title: "Category:Surron sector locations"
+aliases:
+  - "Category:Surron sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Surron_sector_locations"
+revision: 15144647
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Surron sector locations
+Locations in the [[Surron sector - Legends|Surron sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

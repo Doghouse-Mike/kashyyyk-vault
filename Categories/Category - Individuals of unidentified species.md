@@ -1,21 +1,37 @@
 ---
 title: "Category:Individuals of unidentified species"
+aliases:
+  - "Category:Individuals of unidentified species"
+source: "https://starwars.fandom.com/wiki/Category:Individuals_of_unidentified_species"
+revision: 15573561
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals whose species name is currently unknown. Note that many of these species may be known in-universe; they just have not yet been named in any official sources.
 
-# Individuals of unidentified species
+For individuals who have not been given any species information or physical description, please use [[Category - Individuals of unspecified species|Category:Individuals of unspecified species]].
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Individuos_de_especie_no_identificada)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Personnages_d%27esp%C3%A8ces_ind%C3%A9termin%C3%A9es)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E7%A8%AE%E6%97%8F%E5%90%8D%E3%81%8C%E4%B8%8D%E6%98%8E%E3%81%AE%E4%BA%BA%E7%89%A9)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:T%C3%BCr%C3%BC_tan%C4%B1mlanamayan_bireyler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,208)
+## Pages in this category (1,226)
 
 - [[0-0-0's creator]]
 - [[26-424]]
 - [[Aanxi Raanxi Laanxi]]
 - [[Aaston Lok]]
 - [[Aber]]
+- [[Abron Mar]]
 - [[Abu-Kar]]
 - [[Aeradin]]
 - [[Aga Culpa]]
@@ -125,6 +141,23 @@ tags:
 - [[Cappandar]]
 - [[Carto Deeves]]
 - [[Caspus Pillar]]
+- [[Category - Force Priestesses|Category:Force Priestesses]]
+- [[Category - Humanoids|Category:Humanoids]]
+- [[Category - Individuals of green-finned species|Category:Individuals of green-finned species]]
+- [[Category - Members of an unidentified tentacle-faced species|Category:Members of an unidentified tentacle-faced species]]
+- [[Category - Members of Armo Malou's species|Category:Members of Armo Malou's species]]
+- [[Category - Members of Endor's amphibious species|Category:Members of Endor's amphibious species]]
+- [[Category - Members of Grayla Stindy's species|Category:Members of Grayla Stindy's species]]
+- [[Category - Members of Lo's species|Category:Members of Lo's species]]
+- [[Category - Members of snouted species|Category:Members of snouted species]]
+- [[Category - Members of Th'er's species|Category:Members of Th'er's species]]
+- [[Category - Members of the unidentified Majoor species|Category:Members of the unidentified Majoor species]]
+- [[Category - Members of Yarzion Vell's species|Category:Members of Yarzion Vell's species]]
+- [[Category - Members of Yesula's species|Category:Members of Yesula's species]]
+- [[Category - Members of Yoda's species|Category:Members of Yoda's species]]
+- [[Category - Members of Zornak's species|Category:Members of Zornak's species]]
+- [[Category - Red Nebula species|Category:Red Nebula species]]
+- [[Category - Shape-shifting individuals|Category:Shape-shifting individuals]]
 - [[Cermack Rustill]]
 - [[Cha-Val Sha-Vak]]
 - [[Chalmun's personal pilot]]
@@ -993,23 +1026,5 @@ tags:
 - [[Unidentified female (Pizztov)]]
 - [[Unidentified female biologist]]
 - [[Unidentified fin-headed Jedi Master]]
-- [[Unidentified fin-headed Jedi Master - Legends|Unidentified fin-headed Jedi Master/Legends]]
-- [[Unidentified Final Occultation leader]]
-- [[Unidentified fleshy Jedi Master]]
-- [[Unidentified fleshy Jedi Master - Legends|Unidentified fleshy Jedi Master/Legends]]
-- [[Unidentified floating-eye merchant]]
-- [[Unidentified fog-like creature]]
-- [[Unidentified Force-sensitive individual]]
-- [[Unidentified four-armed alien]]
-- [[Unidentified four-armed bard]]
-- [[Unidentified four-armed Nihil]]
-- [[Unidentified freighter captain (Taanab)]]
-- [[Unidentified fry cook]]
-- [[Unidentified furred humanoid]]
-- [[Unidentified gatekeeper]]
-- [[Unidentified gladiator]]
-- [[Unidentified greasy creature]]
-- [[Unidentified green alien musician]]
-- [[Unidentified green arthropod]]
 
-*…and 208 more — see this note's backlinks.*
+*…and 226 more — see this note's backlinks.*

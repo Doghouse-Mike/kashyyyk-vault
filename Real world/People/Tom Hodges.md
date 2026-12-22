@@ -3,12 +3,11 @@ title: "Tom Hodges"
 aliases:
   - "Thomas Hodges"
 source: "https://starwars.fandom.com/wiki/Tom_Hodges"
-revision: 15706233
-archived: 2026-12-03
+revision: 15903699
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book inkers]]"
   - "[[Category - Comic book pencillers]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
 kind: "People"
 tags:
   - fandom/starwars

@@ -1,11 +1,15 @@
 ---
 title: "Category:Worldcraft"
+aliases:
+  - "Category:Worldcraft"
+source: "https://starwars.fandom.com/wiki/Category:Worldcraft"
+revision: 14091410
+archived: 2026-12-22
+categories:
+  - "[[Category - Battlestations]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Worldcraft
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

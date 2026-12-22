@@ -1,15 +1,24 @@
 ---
 title: "Category:Robes and cloaks"
+aliases:
+  - "Category:Robes and cloaks"
+source: "https://starwars.fandom.com/wiki/Category:Robes_and_cloaks"
+revision: 15288766
+archived: 2026-12-22
+categories:
+  - "[[Category - Apparel by type]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for robes and cloaks: Long, lightweight, loose, undivided garments which could be fully opened up at the front. Includes both indoor and outdoor garments.
 
-# Robes and cloaks
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A2%E1%83%98%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%9A%E1%83%90%E1%83%91%E1%83%90%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (75)
+## Pages in this category (77)
 
 - [[Alderaanian cloak]]
 - [[All-Temperature Cloak]]
@@ -20,6 +29,8 @@ tags:
 - [[Blue Gown of the Sullen Moon]]
 - [[Cape]]
 - [[Cape - Legends|Cape/Legends]]
+- [[Category - Armored robes|Category:Armored robes]]
+- [[Category - Jedi robes|Category:Jedi robes]]
 - [[Chiss formalwear robes]]
 - [[Chiss robes of state]]
 - [[Chunky cape]]

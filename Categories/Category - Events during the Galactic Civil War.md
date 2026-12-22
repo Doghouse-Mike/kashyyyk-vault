@@ -1,15 +1,34 @@
 ---
 title: "Category:Events during the Galactic Civil War"
+aliases:
+  - "Category:Events during the Galactic Civil War"
+source: "https://starwars.fandom.com/wiki/Category:Events_during_the_Galactic_Civil_War"
+revision: 15540513
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by conflict]]"
+  - "[[Category - Events during the Imperial Era]]"
+  - "[[Category - Events during the Imperial Period]]"
+  - "[[Category - Events during the post-Imperial era]]"
+  - "[[Category - Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for events that took place during the time frame of the [[Galactic Civil War]], but were not specifically related to the overall conflict, either directly or by proxy.
 
-# Events during the Galactic Civil War
+> For battles, see [[Category - Battles of the Galactic Civil War|Category:Battles of the Galactic Civil War]].
+>
+> For campaigns, see [[Category - Galactic Civil War campaigns|Category:Galactic Civil War campaigns]].
+>
+> For missions, see [[Category - Missions of the Galactic Civil War|Category:Missions of the Galactic Civil War]].
+>
+> For events that were related to the conflict, but not specifically military operations, see [[Category - Events of the Galactic Civil War|Category:Events of the Galactic Civil War]].
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (581)
+## Pages in this category (611)
 
 - [[12-4C-41's droid revolt]]
 - [[2,367th annual Priole Danna Festival]]
@@ -157,7 +176,6 @@ tags:
 - [[Border skirmishes with the New Separatist Union]]
 - [[Bothan Spynet intelligence operation]]
 - [[Bounty Hunter Wars]]
-- [[Bright Tree Fête]]
 - [[Campaign against a swoop gang]]
 - [[Campaign against the Tusken Raiders]]
 - [[Campaign in the Ssi-ruuk Star Cluster]]
@@ -173,6 +191,36 @@ tags:
 - [[Capture of the Solar Terrors]]
 - [[Capture of transports in the Pyros system]]
 - [[Carida Grand Prix]]
+- [[Category - Battles of Jaylen Vrax's campaign|Category:Battles of Jaylen Vrax's campaign]]
+- [[Category - Battles of the Almanian Uprising|Category:Battles of the Almanian Uprising]]
+- [[Category - Battles of the Bandit purges|Category:Battles of the Bandit purges]]
+- [[Category - Battles of the Black Fleet Crisis|Category:Battles of the Black Fleet Crisis]]
+- [[Category - Battles of the Corellian Crisis|Category:Battles of the Corellian Crisis]]
+- [[Category - Battles of the CSA–Trianii War|Category:Battles of the CSA–Trianii War]]
+- [[Category - Battles of the Eiattu Civil War|Category:Battles of the Eiattu Civil War]]
+- [[Category - Battles of the Ewok–Dulok wars|Category:Battles of the Ewok–Dulok wars]]
+- [[Category - Battles of the Great Purge of Mandalore|Category:Battles of the Great Purge of Mandalore]]
+- [[Category - Battles of the Hunt for Valance|Category:Battles of the Hunt for Valance]]
+- [[Category - Battles of the Imperial Civil War|Category:Battles of the Imperial Civil War]]
+- [[Category - Battles of the Imperial-Ewok War|Category:Battles of the Imperial-Ewok War]]
+- [[Category - Battles of the Imperial–Grysk conflict|Category:Battles of the Imperial–Grysk conflict]]
+- [[Category - Battles of the Mandalorian Civil War (Imperial Era)|Category:Battles of the Mandalorian Civil War (Imperial Era)]]
+- [[Category - Battles of the Odra crisis|Category:Battles of the Odra crisis]]
+- [[Category - Battles of the Purge of Alderaanians|Category:Battles of the Purge of Alderaanians]]
+- [[Category - Battles of the Quest for the Kyber Saber Crystals|Category:Battles of the Quest for the Kyber Saber Crystals]]
+- [[Category - Battles of the Scourge crisis|Category:Battles of the Scourge crisis]]
+- [[Category - Battles of the Sepan campaign|Category:Battles of the Sepan campaign]]
+- [[Category - Battles of the Shu-Torun War|Category:Battles of the Shu-Torun War]]
+- [[Category - Battles of the Solay Civil War|Category:Battles of the Solay Civil War]]
+- [[Category - Battles of the Ssi-ruuk-Chiss conflict|Category:Battles of the Ssi-ruuk-Chiss conflict]]
+- [[Category - Battles of the Stenax Massacres|Category:Battles of the Stenax Massacres]]
+- [[Category - Battles of the Stranger War|Category:Battles of the Stranger War]]
+- [[Category - Battles of the Stranglethorn crisis|Category:Battles of the Stranglethorn crisis]]
+- [[Category - Battles of the Uprising on Skako Minor|Category:Battles of the Uprising on Skako Minor]]
+- [[Category - Battles of the War against the Sith|Category:Battles of the War against the Sith]]
+- [[Category - Nuso Esva's conquests|Category:Nuso Esva's conquests]]
+- [[Category - Uprisings against the Galactic Empire|Category:Uprisings against the Galactic Empire]]
+- [[Category - War of the Bounty Hunters|Category:War of the Bounty Hunters]]
 - [[Charis uprising]]
 - [[Chase on Milvayne]]
 - [[Churruma rebellion]]
@@ -569,6 +617,7 @@ tags:
 - [[Tusken Raider Invasion of Mos Espa]]
 - [[Twilight of the Ordu Aspectu]]
 - [[Tynquay Skirmishes]]
+- [[Unidentified Ewok carnival]]
 - [[Unidentified pirate raid]]
 - [[Unidentified supply mission]]
 - [[Unidentified supply run]]

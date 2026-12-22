@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: Purge"
   - "Star Wars:Purge"
 source: "https://starwars.fandom.com/wiki/Purge_(comic_book)"
-revision: 15738373
-archived: 2026-12-02
+revision: 15887995
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Clone Wars multimedia project]]"
@@ -136,7 +136,7 @@ Sentient species
 
 Weapons and technology
 
-| - [[Armor - Legends\|Armor]]   - [[Darth Vader's armor - Legends\|Darth Vader's armor]]   - [[Phase II clone trooper armor - Legends\|Phase II clone trooper armor]] - [[Blaster - Legends\|Blaster]]   - [[Blaster cannon - Legends\|Blaster cannon]]     - [[Z-6 rotary blaster cannon - Legends\|Z-6 rotary blaster cannon]]   - [[DC-15S - Legends\|DC-15S]] - [[Cortosis sword - Legends\|Cortosis sword]] - [[Glowrod - Legends\|Glowrod]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Crossguard lightsaber - Legends\|Crossguard lightsaber]]   - [[Darth Vader's lightsaber - Legends\|Darth Vader's lightsaber]]   - [[Double-bladed lightsaber - Legends\|Double-bladed lightsaber]] |
+| - [[Armor - Legends\|Armor]]   - [[Darth Vader's armor - Legends\|Darth Vader's armor]]   - [[Phase II clone trooper armor - Legends\|Phase II clone trooper armor]] - [[Blaster - Legends\|Blaster]]   - [[Blaster cannon - Legends\|Blaster cannon]]     - [[Z-6 rotary blaster cannon - Legends\|Z-6 rotary blaster cannon]]   - [[DC-15S - Legends\|DC-15S]] - [[Cortosis sword - Legends\|Cortosis sword]] - [[Glowrod - Legends\|Glowrod]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Crossguard lightsaber - Legends\|Crossguard lightsaber]]   - [[Darth Vader's lightsaber - Legends\|Darth Vader's lightsaber]]   - [[Double-bladed lightsaber - Legends\|Double-bladed lightsaber]]   - [[Roblio Darté's lightsaber]] |
 | --- |
 
 Miscellanea

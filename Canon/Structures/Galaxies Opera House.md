@@ -1,8 +1,8 @@
 ---
 title: "Galaxies Opera House"
 source: "https://starwars.fandom.com/wiki/Galaxies_Opera_House"
-revision: 15812639
-archived: 2026-12-02
+revision: 15890471
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscant entertainment buildings]]"
@@ -130,4 +130,5 @@ In other languages
 - [한국어](https://starwars.fandom.com/ko/wiki/%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%8A%A4_%EC%98%A4%ED%8E%98%EB%9D%BC_%ED%95%98%EC%9A%B0%EC%8A%A4)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%97%E1%83%94%E1%83%90%E1%83%A2%E1%83%A0%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AE%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%BB%E3%82%AA%E3%83%9A%E3%83%A9%E3%83%BB%E3%83%8F%E3%82%A6%E3%82%B9)
+- [polski](https://www.ossus.pl/biblioteka/Opera_Galaktyk)
 - [suomi](https://www.jedipedia.fi/wiki/Galaksien_oopperatalo)

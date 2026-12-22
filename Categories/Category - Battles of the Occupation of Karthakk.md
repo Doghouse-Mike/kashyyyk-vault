@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Occupation of Karthakk"
+aliases:
+  - "Category:Battles of the Occupation of Karthakk"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Occupation_of_Karthakk"
+revision: 15434830
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Separatist Crisis]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Occupation of Karthakk
+This category is for battles of the [[Occupation of Karthakk]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

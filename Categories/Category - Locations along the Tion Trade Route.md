@@ -1,15 +1,21 @@
 ---
 title: "Category:Locations along the Tion Trade Route"
+aliases:
+  - "Category:Locations along the Tion Trade Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Tion_Trade_Route"
+revision: 15088092
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Tion Trade Route
+This category is for locations on the [[Tion Trade Route]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (23)
+## Pages in this category (24)
 
 - [[Argoon]]
 - [[Argoon system - Legends|Argoon system/Legends]]
@@ -17,6 +23,7 @@ tags:
 - [[Brigia - Legends|Brigia/Legends]]
 - [[Caluula system - Legends|Caluula system/Legends]]
 - [[Caluula - Legends|Caluula/Legends]]
+- [[Category - Raxus system locations|Category:Raxus system locations]]
 - [[Clariv]]
 - [[Clariv system - Legends|Clariv system/Legends]]
 - [[Dellalt system - Legends|Dellalt system/Legends]]

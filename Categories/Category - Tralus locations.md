@@ -1,11 +1,18 @@
 ---
 title: "Category:Tralus locations"
+aliases:
+  - "Category:Tralus locations"
+source: "https://starwars.fandom.com/wiki/Category:Tralus_locations"
+revision: 14928348
+archived: 2026-12-22
+categories:
+  - "[[Category - Corellian system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tralus locations
+Locations on [[Tralus - Legends|Tralus]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

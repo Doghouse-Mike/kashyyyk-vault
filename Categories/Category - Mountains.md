@@ -1,15 +1,28 @@
 ---
 title: "Category:Mountains"
+aliases:
+  - "Category:Mountains"
+source: "https://starwars.fandom.com/wiki/Category:Mountains"
+revision: 14006293
+archived: 2026-12-22
+categories:
+  - "[[Category - Natural formations]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Mountains, hills, and volcanoes.
 
-# Mountains
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Berge)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Monta%C3%B1as)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Montagnes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%97%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Da%C4%9Flar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (152)
+## Pages in this category (154)
 
 - [[Adni's Hill]]
 - [[Agorn Mountain]]
@@ -25,6 +38,8 @@ tags:
 - [[Bright Sun Hill]]
 - [[Canaitith Mountain]]
 - [[Carannian hills]]
+- [[Category - Mountain ranges|Category:Mountain ranges]]
+- [[Category - Volcanoes|Category:Volcanoes]]
 - [[Collo Fauale Pass]]
 - [[Conical Six]]
 - [[Crashpoint Peak]]

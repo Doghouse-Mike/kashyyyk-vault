@@ -1,11 +1,16 @@
 ---
 title: "Category:Financial publications"
+aliases:
+  - "Category:Financial publications"
+source: "https://starwars.fandom.com/wiki/Category:Financial_publications"
+revision: 4770227
+archived: 2026-12-21
+categories:
+  - "[[Category - Finance]]"
+  - "[[Category - Publications and journals]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Financial publications
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

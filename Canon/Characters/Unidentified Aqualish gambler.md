@@ -1,14 +1,14 @@
 ---
 title: "Unidentified Aqualish gambler"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_gambler"
-revision: 15722410
-archived: 2026-12-03
+revision: 15893360
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Gamblers]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Ualaq]]"
 skin_color:
   - "Grey"
 continuity: "Canon"

@@ -4,8 +4,8 @@ aliases:
   - "Echoes of Fear 2"
   - "The High Republic Adventures - Echoes of Fear 2"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Echoes_of_Fear_2"
-revision: 15587762
-archived: 2026-12-03
+revision: 15906500
+archived: 2026-12-21
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Canon media]]"
@@ -24,7 +24,7 @@ tags:
 > | Penciller | • [[Vincenzo Federici]][^Dark-Horse-1]<br>• [[Juan Samu]][^Dark-Horse-1] |
 > | Letterer | • [[Tyler Smith]][^Dark-Horse-1]<br>• [[Jimmy Betancourt]][^Dark-Horse-1] |
 > | Colorist | [[Michael Atiyeh]][^Dark-Horse-1] |
-> | Cover artist | • [[Eduardo Mello]][^Dark-Horse-1]<br>• Valentina Tadde[^Dark-Horse-1] |
+> | Cover artist | • [[Eduardo Mello]][^Dark-Horse-1]<br>• [[Valentina Taddeo]][^Dark-Horse-1] |
 > | Editor | [[Spencer Cushing]][^Issue-2] |
 > | **Publication information** | |
 > | Publisher | [[Dark Horse Comics]][^Dark-Horse-1] |

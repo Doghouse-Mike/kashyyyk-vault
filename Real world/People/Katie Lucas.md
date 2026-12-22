@@ -3,8 +3,8 @@ title: "Katie Lucas"
 aliases:
   - "Jenna Green"
 source: "https://starwars.fandom.com/wiki/Katie_Lucas"
-revision: 15494245
-archived: 2026-12-02
+revision: 15891412
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars prequel trilogy actors]]"
   - "[[Category - TV screenwriters]]"

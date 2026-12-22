@@ -4,8 +4,8 @@ aliases:
   - "Mar Tuuk/Legends"
   - "Martuk"
 source: "https://starwars.fandom.com/wiki/Mar_Tuuk/Legends"
-revision: 15591303
-archived: 2026-12-02
+revision: 15894415
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems navy officers]]"
   - "[[Category - Legends articles]]"
@@ -43,7 +43,7 @@ tags:
 > ―Mar Tuuk
 >
 
-**Mar Tuuk** (pronounced /[mɑɹ tuk](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Gender - Legends|male]] [[Neimoidian - Legends|Neimoidian]] [[Captain - Legends|captain]] in the [[Confederate Navy - Legends|Navy]] of the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]. A shrewd tactician noted for his study of military history, he was charged by [[Emir - Legends|Emir]] [[Wat Tambor - Legends|Wat Tambor]] with overseeing the Separatist [[Ryloth blockade - Legends|blockade]] of the [[Planet - Legends|planet]] [[Ryloth - Legends|Ryloth]] during the [[Clone Wars - Legends|Clone Wars]]. Tuuk commanded a [[Fleet - Legends|fleet]] of [[Munificent-class star frigate - Legends|*Munificent*-class star frigates]] from his [[Flagship - Legends|flagship]], the [[Lucrehulk-class battleship - Legends|*Lucrehulk*-class Droid Control Ship]] *[[Procurer]]*, deploying the [[Starship - Legends|vessels]] to thwart any attempt by the [[Galactic Republic - Legends|Galactic Republic]] to liberate the world.
+**Mar Tuuk** was a [[Gender - Legends|male]] [[Neimoidian - Legends|Neimoidian]] [[Captain - Legends|captain]] in the [[Confederate Navy - Legends|Navy]] of the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]. A shrewd tactician noted for his study of military history, he was charged by [[Emir - Legends|Emir]] [[Wat Tambor - Legends|Wat Tambor]] with overseeing the Separatist [[Ryloth blockade - Legends|blockade]] of the [[Planet - Legends|planet]] [[Ryloth - Legends|Ryloth]] during the [[Clone Wars - Legends|Clone Wars]]. Tuuk commanded a [[Fleet - Legends|fleet]] of [[Munificent-class star frigate - Legends|*Munificent*-class star frigates]] from his [[Flagship - Legends|flagship]], the [[Lucrehulk-class battleship - Legends|*Lucrehulk*-class Droid Control Ship]] *[[Procurer]]*, deploying the [[Starship - Legends|vessels]] to thwart any attempt by the [[Galactic Republic - Legends|Galactic Republic]] to liberate the world.
 
 During the [[Battle of Ryloth - Legends|Battle of Ryloth]], Tuuk went up against [[Jedi General - Legends|Jedi General]] [[Anakin Skywalker - Legends|Anakin Skywalker]] and his forces, luring them into a trap that destroyed [[Redeemer - Legends|one]] of Skywalker's three [[Venator-class Star Destroyer - Legends|*Venator*-class Star Destroyers]] and forced the remaining two to flee. After realizing that the [[Resolute - Legends|*Resolute*]], Skywalker's flagship, had been present, Tuuk studied the [[Jedi Knight - Legends|Jedi Knight's]] history of accomplishments and began to respect him. Knowing that the [[Jedi - Legends|Jedi]] would attempt another attack, Tuuk believed that should he defeat Skywalker, he would earn much prestige in the [[Eye - Legends|eyes]] of his comrades in the Confederate [[Navy - Legends|Navy]].
 

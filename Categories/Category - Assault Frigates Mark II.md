@@ -1,11 +1,19 @@
 ---
 title: "Category:Assault Frigates Mark II"
+aliases:
+  - "Category:Assault Frigates Mark II"
+source: "https://starwars.fandom.com/wiki/Category:Assault_Frigates_Mark_II"
+revision: 15651517
+archived: 2026-12-21
+categories:
+  - "[[Category - Assault frigates]]"
+  - "[[Category - Rendili StarDrive products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Assault Frigates Mark II
+This category is for [[Assault Frigate Mark II - Legends|Assault Frigates Mark II]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

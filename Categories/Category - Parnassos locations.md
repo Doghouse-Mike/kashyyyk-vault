@@ -1,11 +1,22 @@
 ---
 title: "Category:Parnassos locations"
+aliases:
+  - "Category:Parnassos locations"
+source: "https://starwars.fandom.com/wiki/Category:Parnassos_locations"
+revision: 15148215
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Unknown Regions locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Planet|planet]] [[Parnassos]].
 
-# Parnassos locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Parnassos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Dantooine system/Legends"
 aliases:
   - "Dantooine system/Legends"
 source: "https://starwars.fandom.com/wiki/Dantooine_system/Legends"
-revision: 15763534
-archived: 2026-12-02
+revision: 15894051
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems star systems]]"
   - "[[Category - Galactic Republic star systems]]"
@@ -80,6 +80,7 @@ Following the [[Battle of Yavin - Legends|Battle of Yavin]], rumors of an [[Dant
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
@@ -119,5 +120,5 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Sistema_Dantooine/Leyendas)
 
 - Related categories:
-- Dantooine system locations
-- Organizations of the Dantooine system
+- [[Category - Dantooine system locations|Dantooine system locations]]
+- [[Category - Organizations of the Dantooine system|Organizations of the Dantooine system]]

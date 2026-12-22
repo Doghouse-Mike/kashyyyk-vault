@@ -1,8 +1,8 @@
 ---
 title: "Outlaw's Den"
 source: "https://starwars.fandom.com/wiki/Outlaw's_Den"
-revision: 15785655
-archived: 2026-12-02
+revision: 15905907
+archived: 2026-12-21
 categories:
   - "[[Category - Jundland Chasm locations]]"
   - "[[Category - Legends articles]]"
@@ -31,7 +31,7 @@ The Outlaw's Den was a ghost town with a history of conquest. Dozens of gangs, [
 
 ## Behind the scenes
 
-The Outlaw's Den was created for *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*, a [[Star Wars video games|massively multiplayer online role-playing video game]] released by [[BioWare]] on [[December 20]], [[2011]]. It appears in the game as a player versus player area. The area also contains a [[Galactic Trade Network]] kiosk.[^TOR-OD-6]
+The Outlaw's Den was created for *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*, a [[Star Wars video games|massively multiplayer online role-playing video game]] released by [[BioWare]] on [[December 20]], [[2011]]. It appears in the game as a player versus player area. The area also contains a [[Galactic Trade Network - Legends|Galactic Trade Network]] kiosk.[^TOR-OD-6]
 
 ## Appearances
 

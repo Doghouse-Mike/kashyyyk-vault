@@ -1,11 +1,17 @@
 ---
 title: "Category:Paints"
+aliases:
+  - "Category:Paints"
+source: "https://starwars.fandom.com/wiki/Category:Paints"
+revision: 10732704
+archived: 2026-12-22
+categories:
+  - "[[Category - Chemicals]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Paints
+This category is for type of paints.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Matale family"
 aliases:
   - "Matale"
 source: "https://starwars.fandom.com/wiki/Matale_family"
-revision: 13940733
-archived: 2026-12-02
+revision: 15899519
+archived: 2026-12-21
 categories:
   - "[[Category - Dantooinians]]"
   - "[[Category - Families]]"
@@ -22,7 +22,7 @@ tags:
 > | Family head(s) | [[Ahlan Matale]][^KOTOR-1] |
 > | Place(s) of origin | [[Dantooine - Legends\|Dantooine]][^KOTOR-1] |
 
-In [[3956 BBY]],[^NEC-2] the **Matale family** was composed of two members: [[Ahlan Matale]], the [[Parent - Legends|father]], and [[Shen Matale]], his son. They lived in a private [[Matale estate|estate]] on [[Dantooine - Legends|Dantooine]]. The Matale family had a long running feud with the [[Sandral family]]. Even with assistance from the [[Jedi Enclave]] on the [[Planet - Legends|planet]], no compromise could be reached to settle the arguing.[^KOTOR-1]
+In [[3956 BBY]],[^NEC-2] the **Matale family** was composed of two members: [[Ahlan Matale]], the [[Parent - Legends|father]], and [[Shen Matale]], his son. They lived in a private [[Khoonda plains settlement|estate]] on [[Dantooine - Legends|Dantooine]]. The Matale family had a long running feud with the [[Sandral family]]. Even with assistance from the [[Jedi Enclave]] on the [[Planet - Legends|planet]], no compromise could be reached to settle the arguing.[^KOTOR-1]
 
 After the disappearance of [[Nurik Sandral]]'s son, [[Casus Sandral]], Nurik believed Casus had been [[Death - Legends|killed]] by the Matales and kidnapped Shen in retaliation. When the [[Jedi - Legends|Jedi]] [[Revan - Legends|Revan]] arrived at the Sandral estate as an [[Amnesia - Legends|amnesiac]] [[Padawan - Legends|Padawan]], he was told of the kidnapping by Nurik's daughter and Shen's lover, [[Rahasia Sandral]]. Due to Revan's intervention, Shen escaped with Rahasia, but both were ambushed by their parents outside the estate. Revan was able to convince the fathers to allow their kids to live their own lives, and the two patriarchs agreed to purchase a new house for their offspring to reside in together.[^KOTOR-1]
 

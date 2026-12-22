@@ -4,8 +4,8 @@ aliases:
   - "A-17"
   - "Alpha-17"
 source: "https://starwars.fandom.com/wiki/Alpha_(Advanced_Recon_Commando)"
-revision: 15793833
-archived: 2026-12-02
+revision: 15886157
+archived: 2026-12-21
 categories:
   - "[[Category - Alpha-class Advanced Recon Commandos]]"
   - "[[Category - Clone trooper captains]]"
@@ -138,8 +138,8 @@ According to the [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars*
 ## Appearances
 
 - [[Republic 50|*Republic* 50]] (First appearance)
-- [[Republic 51|*Republic* 51]] (First identified as Alpha)
-- [[Republic 52|*Republic* 52]]
+- [[Republic 51|*Republic* 51]]
+- [[Republic 52|*Republic* 52]] (First identified as A-17 and Alpha)
 - [[Republic 55|*Republic* 55]]
 - [[Republic 60|*Republic* 60]]
 - [[Republic 62|*Republic* 62]]

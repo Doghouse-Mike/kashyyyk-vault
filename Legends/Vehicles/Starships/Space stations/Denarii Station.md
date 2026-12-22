@@ -1,8 +1,8 @@
 ---
 title: "Denarii Station"
 source: "https://starwars.fandom.com/wiki/Denarii_Station"
-revision: 15798993
-archived: 2026-12-02
+revision: 15905040
+archived: 2026-12-21
 categories:
   - "[[Category - Deep space stations]]"
   - "[[Category - Gordian Reach locations]]"
@@ -43,7 +43,7 @@ tags:
 > | Retired | [[Standard century - Legends\|Centuries]] before [[43 ABY]][^TEA-1] |
 > | Population | • Astrophysicists (historic)[^TEA-1]<br>• Various[^TEA-1] |
 
-**Denarii Station** was a [[Space station - Legends|base]] of laboratories and habitation modules in the [[Denarii Nebula - Legends|Denarii Nebula]]—the [[Gas - Legends|gaseous]], highly ionized remnant of the [[Denarii system]], a [[Binary star system - Legends|double-star]] [[Star system - Legends|system]][^TEA-1] that was [[Battle at the Denarii Nova|destroyed]] by the [[Sith Lord - Legends|Sith Lord]] [[Naga Sadow - Legends|Naga Sadow]] during the [[Great Hyperspace War - Legends|Great Hyperspace War]] of [[5000 BBY - Legends|5000 BBY]][^TFOTSE-2]—in the [[Gordian Reach - Legends|Gordian Reach]] [[Sector - Legends|sector]] of the [[Trans-Hydian - Legends|Trans-Hydian]] part of the [[Outer Rim Territories - Legends|Outer Rim Territories]]. It was originally used by [[Astrophysicist - Legends|astrophysicists]] for studying the [[Nebula - Legends|nebula]], but it fell into disuse [[Standard year - Legends|centuries]] before [[43 ABY]]. Nevertheless, the station was still used as a hideout by the desperate.[^TEA-1]
+**Denarii Station** was a [[Space station - Legends|base]] of laboratories and habitation modules in the [[Denarii Nebula - Legends|Denarii Nebula]]—the [[Gas - Legends|gaseous]], highly ionized remnant of the [[Denarii system]], a [[Binary star system - Legends|double-star]] [[Star system - Legends|system]][^TEA-1] that was [[Battle at the Denarii Nova|destroyed]] by the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Naga Sadow - Legends|Naga Sadow]] during the [[Great Hyperspace War - Legends|Great Hyperspace War]] of [[5000 BBY - Legends|5000 BBY]][^TFOTSE-2]—in the [[Gordian Reach - Legends|Gordian Reach]] [[Sector - Legends|sector]] of the [[Trans-Hydian - Legends|Trans-Hydian]] part of the [[Outer Rim Territories - Legends|Outer Rim Territories]]. It was originally used by [[Astrophysicist - Legends|astrophysicists]] for studying the [[Nebula - Legends|nebula]], but it fell into disuse [[Standard year - Legends|centuries]] before [[43 ABY]]. Nevertheless, the station was still used as a hideout by the desperate.[^TEA-1]
 
 ## Behind the scenes
 

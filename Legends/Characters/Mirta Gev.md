@@ -3,8 +3,8 @@ title: "Mirta Gev"
 aliases:
   - "Mirta"
 source: "https://starwars.fandom.com/wiki/Mirta_Gev"
-revision: 15631064
-archived: 2026-12-02
+revision: 15899253
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Clan Fett]]"
@@ -45,6 +45,7 @@ tags:
 > | Partner(s) | [[Ghes Orade]][^Revelation-5] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Mandalorian - Legends\|Mandalorians]][^Bloodlines-1]<br>• [[Galactic Exploitation Technologies]][^Crucible-6] |
+> | Masters | [[Boba Fett - Legends\|Boba Fett]] [^Bloodlines-1] |
 
 > "*I'm just trying to get by in a tough galaxy.*"
 >

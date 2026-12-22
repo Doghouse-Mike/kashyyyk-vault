@@ -1,15 +1,26 @@
 ---
 title: "Category:Sauces"
+aliases:
+  - "Category:Sauces"
+source: "https://starwars.fandom.com/wiki/Category:Sauces"
+revision: 11968034
+archived: 2026-12-22
+categories:
+  - "[[Category - Food additives]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for sauces, dressings, gravies, and other similar foods.
 
-# Sauces
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:So%C3%9Fen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Salsas)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (71)
+## Pages in this category (73)
 
 - [['Pleasure planet' sauce|"Pleasure planet" sauce]]
 - [[Apple slug sauce]]
@@ -21,6 +32,8 @@ tags:
 - [[Brub berry sauce]]
 - [[Butter sauce]]
 - [[Candleberry reduction sauce]]
+- [[Category - Dressings|Category:Dressings]]
+- [[Category - Mustards|Category:Mustards]]
 - [[Chak-root sauce]]
 - [[Chandrilan sauce]]
 - [[Clutch Sauce]]

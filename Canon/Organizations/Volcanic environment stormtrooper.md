@@ -4,8 +4,8 @@ aliases:
   - "Lava Trooper"
   - "Lava trooper"
 source: "https://starwars.fandom.com/wiki/Volcanic_environment_stormtrooper"
-revision: 15822118
-archived: 2026-12-03
+revision: 15888828
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire stormtrooper variants]]"
@@ -119,6 +119,7 @@ Volcanic environment stormtroopers first appeared in the [[Star Wars Adventures 
 - [The Galaxy in Comics: Over 5 Issues, *Tales from Vader's Castle* Delivers Fun *Star Wars* Chills](https://www.starwars.com/news/tales-from-vaders-castle-galaxy-in-comics) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200523003925/https://www.starwars.com/news/tales-from-vaders-castle-galaxy-in-comics)) (Picture only)
 - [Darth Vader Awaits in *Return to Vader's Castle* #5 - Exclusive](https://www.starwars.com/news/return-to-vaders-castle-5-exclusive) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191023190803/https://www.starwars.com/news/return-to-vaders-castle-5-exclusive))
 - *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]* (First identified as volcanic environment stormtrooper)
+- [[Star Wars - Darth Vader 118|*Star Wars: Darth Vader* 118]] [[The Dark Side (department)|The Dark Side: Ren]]
 
 ## Notes and references
 

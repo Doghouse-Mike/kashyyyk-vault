@@ -4,8 +4,8 @@ aliases:
   - "1647"
   - "Treaty of 1647"
 source: "https://starwars.fandom.com/wiki/Commerce_Treaty_of_1647"
-revision: 15706128
-archived: 2026-12-02
+revision: 15889393
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic laws and acts]]"

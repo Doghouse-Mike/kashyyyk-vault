@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Search for Tulak Hord's artifacts"
+aliases:
+  - "Category:Battles of the Search for Tulak Hord's artifacts"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Search_for_Tulak_Hord's_artifacts"
+revision: 11718152
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Cold War (Galactic Republic–Sith Empire)]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Search for Tulak Hord's artifacts
+This category is for battles of the [[Search for Tulak Hord's artifacts]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

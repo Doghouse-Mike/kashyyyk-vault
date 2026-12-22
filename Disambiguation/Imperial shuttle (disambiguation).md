@@ -3,8 +3,8 @@ title: "Imperial shuttle (disambiguation)"
 aliases:
   - "Imperial Shuttle"
 source: "https://starwars.fandom.com/wiki/Imperial_shuttle_(disambiguation)"
-revision: 14819804
-archived: 2026-12-02
+revision: 15901921
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -13,10 +13,10 @@ tags:
 **Imperial shuttle** can refer to several different types of shuttles:
 
 - [[Delta-class JV-7 escort shuttle|*Delta*-class JV-7 escort shuttle]]
-- [[Delta-class T-3c shuttle]]
+- [[Delta-class T-3c shuttle|*Delta*-class T-3c shuttle]]
 - [[Kappa-class shuttle|*Kappa*-class shuttle]]
-- [[Lambda-class T-4a shuttle - Legends|*Lambda*-class T-4a shuttle]]
-- [[Theta-class T-2c shuttle - Legends|*Theta*-class T-2c shuttle]]
+- [[Lambda-class T-4a shuttle|*Lambda*-class T-4a shuttle]]
+- [[Theta-class T-2c shuttle|*Theta*-class T-2c shuttle]]
 - [[Nune-class Imperial shuttle|*Nune*-class Imperial shuttle]]
 - [[Zeta-class long-range shuttle|*Zeta*-class long range shuttle]]
 - [[ISP-6 Imperial Shuttle Pod]]

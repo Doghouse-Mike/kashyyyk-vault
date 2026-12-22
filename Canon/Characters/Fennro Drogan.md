@@ -5,8 +5,8 @@ aliases:
   - "Drogan"
   - "Fenro Drogan"
 source: "https://starwars.fandom.com/wiki/Fennro_Drogan"
-revision: 15846571
-archived: 2026-12-02
+revision: 15896142
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Army officers]]"
   - "[[Category - Canon articles]]"
@@ -44,9 +44,9 @@ tags:
 > | Eye color | [[Color\|Brown]][^swgoh-1] |
 > | Skin color | Tan[^swgoh-1] |
 > | **Family information** | |
-> | Parent(s) | • Fennro Drogan's father[^Edge-of-the-Abyss-2]<br>• Fennro Drogan's mother[^Edge-of-the-Abyss-2] |
+> | Parent(s) | • Fennro Drogan's father[^Edge-of-the-Abyss-2]<br>• [[Fennro Drogan's mother]][^Edge-of-the-Abyss-2] |
 > | Partner(s) | [[Chemish Runazha]][^Edge-of-the-Abyss-2] |
-> | Sibling(s) | Fennro Drogan's sister[^Edge-of-the-Abyss-2] |
+> | Sibling(s) | [[Fennro Drogan's sister]][^Edge-of-the-Abyss-2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Student Action Alliance]][^Edge-of-the-Abyss-2]<br>• [[Ghorman Front]][^swgoh-1]<br>• [[Alliance to Restore the Republic]][^swgoh-1]<br>• [[Bitter Pill Company]][^swgoh-1]<br>• [[Endor strike team]][^swgoh-1]<br>• [[New Republic]][^swgoh-1] |
 
@@ -66,7 +66,7 @@ tags:
 > ―Fennro Drogan
 >
 
-As of [[6 BBY]]-[[5 BBY]],[^EOAdate-3] Drogan lived with his family in a small apartment on the [[Planet|planet]] [[Ghorman]]. He was a chemistry student at [[Palmo University]] on a scholarship, and belonged to several university clubs and organizations, such as the [[Student Action Alliance]] (SAA). That same year, the undercover [[Imperial Security Bureau]] (ISB) agent [[Chemish Runazha]] befriended and romantically pursued Drogan to [[Infiltration of the Student Action Alliance|get close]] to SAA leader [[Deata Dau]], who was seen by the ISB as a person of interest for her anti-Imperial activity. Over the course of a few months, Runazha and Drogan fell in love with one another and began dating.[^Edge-of-the-Abyss-2]
+As of [[6 BBY]]-[[5 BBY]],[^EOAdate-3] Drogan lived with his family in a [[Fennro's family apartment|small apartment]] on the [[Planet|planet]] [[Ghorman]]. He was a chemistry student at [[Palmo University]] on a scholarship, and belonged to several university clubs and organizations, such as the [[Student Action Alliance]] (SAA). That same year, the undercover [[Imperial Security Bureau]] (ISB) agent [[Chemish Runazha]] befriended and romantically pursued Drogan to [[Infiltration of the Student Action Alliance|get close]] to SAA leader [[Deata Dau]], who was seen by the ISB as a person of interest for her anti-Imperial activity. Over the course of a few months, Runazha and Drogan fell in love with one another and began dating.[^Edge-of-the-Abyss-2]
 
 Along with fellow SAA members Deata Dau, [[V'reh Gella]], [[Wessin Wattas]], [[Ougin Toog]] and the undercover [[Kleya Marki]] (taking on the name of "Hallah Acardi"), Drogan opposed the [[Galactic Empire]]. When a false-flag [[Protest at Palmo University|protest]] erupted at Palmo University, Drogan rushed to try to help Dau.[^Edge-of-the-Abyss-2]
 

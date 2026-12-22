@@ -1,11 +1,18 @@
 ---
 title: "Category:Visors"
+aliases:
+  - "Category:Visors"
+source: "https://starwars.fandom.com/wiki/Category:Visors"
+revision: 15295325
+archived: 2026-12-22
+categories:
+  - "[[Category - Apparel by type]]"
+  - "[[Category - Eyewear]]"
+  - "[[Category - Headgear]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Visors
+This category is for various types of visors
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

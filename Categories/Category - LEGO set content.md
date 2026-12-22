@@ -1,15 +1,20 @@
 ---
 title: "Category:LEGO set content"
+aliases:
+  - "Category:LEGO set content"
+source: "https://starwars.fandom.com/wiki/Category:LEGO_set_content"
+revision: 15407483
+archived: 2026-12-22
+categories:
+  - "[[Category - LEGO content]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# LEGO set content
+LEGO vehicles, technology, etc. that originate exclusively from LEGO sets.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (38)
+## Pages in this category (39)
 
 - [[Arrowhead (Freemakers)]]
 - [[Assassin droid speeder]]
@@ -37,6 +42,7 @@ tags:
 - [[Rebel Scout Speeder]]
 - [[Recon trooper]]
 - [[Republic artillery cannon]]
+- [[Republic speeder bike]]
 - [[Riot Control Walker]]
 - [[Shadow ARF Trooper]]
 - [[Shadow Trooper Speeder]]

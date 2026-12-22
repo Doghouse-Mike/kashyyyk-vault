@@ -3,8 +3,8 @@ title: "Yuuzhan'tar"
 aliases:
   - "Creche of the Gods"
 source: "https://starwars.fandom.com/wiki/Yuuzhan'tar"
-revision: 15635671
-archived: 2026-12-02
+revision: 15888077
+archived: 2026-12-21
 categories:
   - "[[Category - Destroyed planets]]"
   - "[[Category - Extragalactic planets]]"
@@ -71,7 +71,7 @@ With much of the galaxy in their hands, the various [[Domain|Domains]] fractured
 
 Separated from their original symbiosis with their homeworld, the Yuuzhan Vong were stripped from [[The Force - Legends|the Force]], and as a result experienced great pain. Thus, the species saw pain as the only way to get back to that symbiosis and practiced body modifications on themselves. In place of their homeworld, the Yuuzhan Vong created several deities which would govern nearly every aspect of their civilization.
 
-Towards the end of the war, [[Steng]] emerged as the first [[Warmaster]]. A rival Warmaster, [[Yo'gand]], invented the [[Yo'gand's Core]] tactic, in which he used to destroy the planet [[Ygziir]] and its moon. The [[Battle of Ygziir|destruction of Ygziir]] resulted in the death of Steng and the end of the war. Eventually, Yo'gand united the Domains into a single socio-political entity and became the first [[Supreme Overlord]] of the Yuuzhan Vong.
+Towards the end of the war, [[Steng]] emerged as the first [[Warmaster (2)|Warmaster]]. A rival Warmaster, [[Yo'gand]], invented the [[Yo'gand's Core]] tactic, in which he used to destroy the planet [[Ygziir]] and its moon. The [[Battle of Ygziir|destruction of Ygziir]] resulted in the death of Steng and the end of the war. Eventually, Yo'gand united the Domains into a single socio-political entity and became the first [[Supreme Overlord]] of the Yuuzhan Vong.
 
 However, with much of their galaxy now in-ruins, the Yuuzhan Vong began a long trek to [[The galaxy - Legends|another galaxy]] in search of a new home. For millennia, the Yuuzhan Vong were forced to travel through the [[Intergalactic Void]] in their massive, organically-constructed [[Koros-Strohna|worldships]]. a period of time they nearly destroyed themselves. Violence and competition had been built-into their society, and, without an external target, they often turned their aggression against each other. Though there were no all-out wars in the magnitude of the [[Cremlevian War]], the Domains continued to fight each other for the favor of the Supreme Overlords.
 
@@ -96,6 +96,7 @@ In [[Daniel Wallace]]'s endnotes for *[[The New Essential Guide to Droids]]*, th
 - [[The Official Star Wars Fact File 140|*The Official Star Wars Fact File* 140]] YUU 11-12: Yuuzhan Vong Incursions (Indirect mention only)
 - *[[The New Essential Chronology]]*
 - *[[The New Essential Guide to Alien Species]]*
+- [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Legacy Era Campaign Guide]]*
 

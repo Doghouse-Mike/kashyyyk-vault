@@ -3,8 +3,8 @@ title: "Empire Day"
 aliases:
   - "Imperial Unity Day"
 source: "https://starwars.fandom.com/wiki/Empire_Day"
-revision: 15708291
-archived: 2026-12-02
+revision: 15899938
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire holidays]]"
@@ -44,9 +44,22 @@ Unity Day also celebrated the camaraderie of its citizenry. Festivities of the e
 
 ## Behind the scenes
 
-The real-world [Empire Day](https://en.wikipedia.org/wiki/Commonwealth_Day) was a holiday of the [British Empire](https://en.wikipedia.org/wiki/British_Empire) that was celebrated on [[May 24]], the birthday of [Queen Victoria](https://en.wikipedia.org/wiki/Queen_Victoria), and is rebranded as "Commonwealth Day" in the [United Kingdom](https://en.wikipedia.org/wiki/United_Kingdom) and the [Commonwealth of Nations](https://en.wikipedia.org/wiki/Commonwealth_of_Nations).[^Old-Vic-13] The premiere of [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]] in the British capital, [London](https://en.wikipedia.org/wiki/London), was held on [[May 20]], [[1980]], and the term "Empire Day" was used in the event's marketing.[^Empire-Day-real-14] As a royal charity premiere, it was attended by [Princess Margaret](https://en.wikipedia.org/wiki/Princess_Margaret,_Countess_of_Snowdon) and benefited children's charities.[^Evening-News-15]
+### Milestones
 
-In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the holiday of Empire Day was first mentioned in the [[Star Wars - Revenge of the Sith (novelization)|novelization]] of [[Star Wars - Episode III Revenge of the Sith|*Revenge of the Sith*]].[^ROTS-novel-16]
+!["Imperial Unity Day" is celebrated in Star Wars 26.|300](https://static.wikia.nocookie.net/starwars/images/d/d4/UnityDayParade-2020StarWars26.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> "Imperial Unity Day" is celebrated in Star Wars 26.
+
+"Imperial Unity Day" is celebrated in *Star Wars* 26.
+
+"Empire Day" first appeared, retroactively, through the [[2005]] film [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] through its depiction of the founding of the Galactic Empire.[^ROTS-3] In [[Canon|canon]], the founding of the Empire was first established to be a holiday known as "Empire Day" though the *[[Star Wars Rebels]]* episode "[[Empire Day (episode)|Empire Day]],"[^Empire-Day-1] which first debuted on [[November 10]], [[2014]],[^Insider-156-13] as the eighth episode of [[Star Wars Rebels Season One|*Star Wars Rebels* Season One]].[^SW-com-Rebels-14] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the [[Empire Day - Legends|holiday of Empire Day]] was first established in the [[Star Wars - Revenge of the Sith (novelization)|novelization]] of [[Star Wars - Episode III Revenge of the Sith|*Revenge of the Sith*]].[^ROTS-novel-15]
+
+The [[Star Wars (2020) 26|twenty-sixth issue]] of the [[Star Wars (2020)|2020 *Star Wars* comic]]—which was written by [[Charles Soule]], illustrated by [[Andrés Genolet]], and released on [[August 17]], [[2022]][^Marvel26-16]—features the holiday of "Imperial Unity Day," which was celebrated with a parade that the Rebel Alliance attacked.[^SW-2020-26-8] [[Star Wars (2020) 36|*Star Wars* issue thirty-six]] then went onto confirm that Imperial Unity Day was the same event as Empire Day by describing the event as a "Empire-Day parade."[^SW-2020-36-9] *Star Wars* 36 was written by Soule, illustrated by [[Andrea Di Vito]], and released on [[July 5]], [[2023]].[^Marvel36-17]
+
+### Real world comparisons
+
+The real-world [Empire Day](https://en.wikipedia.org/wiki/Commonwealth_Day) was a holiday of the [British Empire](https://en.wikipedia.org/wiki/British_Empire) that was celebrated on [[May 24]], the birthday of [Queen Victoria](https://en.wikipedia.org/wiki/Queen_Victoria), and is rebranded as "Commonwealth Day" in the [United Kingdom](https://en.wikipedia.org/wiki/United_Kingdom) and the [Commonwealth of Nations](https://en.wikipedia.org/wiki/Commonwealth_of_Nations).[^Old-Vic-18] The premiere of [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]] in the British capital, [London](https://en.wikipedia.org/wiki/London), was held on [[May 20]], [[1980]], and the term "Empire Day" was used in the event's marketing.[^Empire-Day-real-19] As a royal charity premiere, it was attended by [Princess Margaret](https://en.wikipedia.org/wiki/Princess_Margaret,_Countess_of_Snowdon) and benefited children's charities.[^Evening-News-20]
 
 ## Appearances
 
@@ -58,6 +71,9 @@ In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the holiday of Empi
 - *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Duel of Destiny]]" (Mentioned only)
 - *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Return of the Kyber Saber]]"
 - *[[LEGO Star Wars Summer Vacation]]* (In flashback(s))
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Best Empire Day Ever!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 
@@ -78,10 +94,14 @@ In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the holiday of Empi
 [^Siege-RR-10]: ![Recon|45](https://static.wikia.nocookie.net/starwars/images/4/45/Recon.png/revision/latest/scale-to-width-down/800) [[Rebels Recon]] [#2.01: Inside "The Siege of Lothal" | Star Wars Rebels](https://www.youtube.com/watch?v=mTkd0MKEm2I) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20190520144930/https://www.youtube.com/watch?v=mTkd0MKEm2I)) ([Posted on StarWars.com](https://web.archive.org/web/20190719012216/https://www.starwars.com/video/rebels-recon-inside-the-siege-of-lothal))
 [^Absolutely-11]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 [^Thrawn-12]: [[Thrawn (novel)|*Thrawn*]]
-[^Old-Vic-13]: [Commonwealth Day](http://www.oxfordlearnersdictionaries.com/definition/english/commonwealth-day) on [Oxford Learner's Dictionary](https://www.oxfordlearnersdictionaries.com) ([backup link](https://web.archive.org/web/20171009195025/http://www.oxfordlearnersdictionaries.com/definition/english/commonwealth-day))
-[^Empire-Day-real-14]: [An 'Empire Day' to Remember](https://www.starwars.com/news/an-empire-day-to-remember) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190719012252/https://www.starwars.com/news/an-empire-day-to-remember))
-[^Evening-News-15]: [IT'S EMPIRE DAY TODAY](https://www.tiefighters.com/post/102938129372/an-empire-day-to-remember-back-in-1980-when-the) by Mottram, Terry on [*Evening News*](https://en.wikipedia.org/wiki/The_Evening_News_(London_newspaper%29), via [TieFighters](https://www.tiefighters.com) ([[May 20]], [[1980]]) ([backup link](https://archive.is/zewnS))
-[^ROTS-novel-16]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
+[^Insider-156-13]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Star Wars Rebels Recounted|*Star Wars Rebels* Recounted]]" — [[Star Wars Insider 156|*Star Wars Insider* 156]]
+[^SW-com-Rebels-14]: [*Star Wars Rebels*](https://www.starwars.com/series/star-wars-rebels) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200306121014/https://www.starwars.com/series/star-wars-rebels))
+[^ROTS-novel-15]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
+[^Marvel26-16]: [Star Wars (2020) #26](https://www.marvel.com/comics/issue/95846/star_wars_2020_26) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20221205073238/https://www.marvel.com/comics/issue/95846/star_wars_2020_26))
+[^Marvel36-17]: [Star Wars (2020) #36](https://www.marvel.com/comics/issue/103043/star_wars_2020_36) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20230701023512/https://www.marvel.com/comics/issue/103043/star_wars_2020_36))
+[^Old-Vic-18]: [Commonwealth Day](http://www.oxfordlearnersdictionaries.com/definition/english/commonwealth-day) on [Oxford Learner's Dictionary](https://www.oxfordlearnersdictionaries.com) ([backup link](https://web.archive.org/web/20171009195025/http://www.oxfordlearnersdictionaries.com/definition/english/commonwealth-day))
+[^Empire-Day-real-19]: [An 'Empire Day' to Remember](https://www.starwars.com/news/an-empire-day-to-remember) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190719012252/https://www.starwars.com/news/an-empire-day-to-remember))
+[^Evening-News-20]: [IT'S EMPIRE DAY TODAY](https://www.tiefighters.com/post/102938129372/an-empire-day-to-remember-back-in-1980-when-the) by Mottram, Terry on [*Evening News*](https://en.wikipedia.org/wiki/The_Evening_News_(London_newspaper%29), via [TieFighters](https://www.tiefighters.com) ([[May 20]], [[1980]]) ([backup link](https://archive.is/zewnS))
 
 In other languages
 

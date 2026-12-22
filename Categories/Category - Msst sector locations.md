@@ -1,21 +1,30 @@
 ---
 title: "Category:Msst sector locations"
+aliases:
+  - "Category:Msst sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Msst_sector_locations"
+revision: 15143750
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Msst sector locations
+Locations in the [[Msst sector - Legends|Msst sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (21)
+## Pages in this category (23)
 
 - [[Bseto system]]
 - [[Bseto system - Legends|Bseto system/Legends]]
 - [[Cadannia]]
 - [[Cadannia system]]
 - [[Cadannia system - Legends|Cadannia system/Legends]]
+- [[Category - Bseto system locations|Category:Bseto system locations]]
+- [[Category - Garos system locations|Category:Garos system locations]]
 - [[Crystal swamps]]
 - [[Dinzo]]
 - [[Dinzo system]]

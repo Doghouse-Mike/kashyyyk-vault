@@ -1,11 +1,18 @@
 ---
 title: "Category:Yuuzhan'tar locations"
+aliases:
+  - "Category:Yuuzhan'tar locations"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan'tar_locations"
+revision: 12000268
+archived: 2026-12-22
+categories:
+  - "[[Category - Coruscant locations by region]]"
+  - "[[Category - Yuuzhan Vong culture]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yuuzhan'tar locations
+Category for places located on [[Coruscant - Legends#Yuuzhan'tar|Yuuzhan'tar]], the terraformed [[Coruscant - Legends|Coruscant]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

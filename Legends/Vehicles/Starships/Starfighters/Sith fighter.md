@@ -4,8 +4,8 @@ aliases:
   - "Sith Fighter"
   - "Sith Fighters"
 source: "https://starwars.fandom.com/wiki/Sith_fighter"
-revision: 15603410
-archived: 2026-12-03
+revision: 15894066
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starfighter classes]]"
@@ -100,6 +100,7 @@ Several centuries after the conclusion of the Jedi Civil War, the [[Daimanate]] 
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]*
 

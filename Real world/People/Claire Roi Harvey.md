@@ -1,14 +1,15 @@
 ---
 title: "Claire Roi Harvey"
 source: "https://starwars.fandom.com/wiki/Claire_Roi_Harvey"
-revision: 15529786
-archived: 2026-12-02
+revision: 15887906
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Maz Kanata]]"
   - "[[Category - Star Wars - Andor production staff]]"
   - "[[Category - Star Wars - Episode IX The Rise of Skywalker production staff]]"
   - "[[Category - Star Wars - The Acolyte production staff]]"
   - "[[Category - Stubs]]"
+  - "[[Category - TV screenwriters]]"
 kind: "People"
 tags:
   - fandom/starwars
@@ -72,6 +73,10 @@ tags:
 [^Day-6]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Day (episode)|Day]]"
 [^Destiny-7]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Destiny (The Acolyte)|Destiny]]"
 [^Festive-8]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[What a Festive Evening]]"
+
+## External links
+
+- [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
 
 In other languages
 

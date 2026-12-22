@@ -1,8 +1,8 @@
 ---
 title: "Broadsword Online Games"
 source: "https://starwars.fandom.com/wiki/Broadsword_Online_Games"
-revision: 15753564
-archived: 2026-12-02
+revision: 15886798
+archived: 2026-12-21
 categories:
   - "[[Category - Computer and video game companies]]"
 kind: "Companies"
@@ -27,7 +27,8 @@ In June [[2023]], [[BioWare]] handed off development and further update of *[[St
 
 | **Year** | **Title** | **Platform** |
 | --- | --- | --- |
-| [[2023]] | *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]* | [PC](https://en.wikipedia.org/wiki/Personal_computer)[^TOR-4] |
+| [[2023]] | *[[Star Wars - The Old Republic - Legacy of the Sith\|Star Wars: The Old Republic: Legacy of the Sith]]* | [PC](https://en.wikipedia.org/wiki/Personal_computer)[^TOR-4] |
+| [[2026]] | *[[Star Wars - The Old Republic - Masters of the Force\|Star Wars: The Old Republic: Masters of the Force]]* | PC |
 
 ## Sources
 

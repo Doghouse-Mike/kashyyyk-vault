@@ -1,11 +1,18 @@
 ---
 title: "Category:Trianii"
+aliases:
+  - "Category:Trianii"
+source: "https://starwars.fandom.com/wiki/Category:Trianii"
+revision: 12000915
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Trianii culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trianii
+This category is for members of the [[Trianii - Legends|Trianii]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

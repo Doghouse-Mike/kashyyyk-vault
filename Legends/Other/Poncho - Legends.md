@@ -3,8 +3,8 @@ title: "Poncho/Legends"
 aliases:
   - "Poncho/Legends"
 source: "https://starwars.fandom.com/wiki/Poncho/Legends"
-revision: 15787613
-archived: 2026-12-02
+revision: 15904948
+archived: 2026-12-21
 categories:
   - "[[Category - Apparel by type]]"
   - "[[Category - Legends articles]]"
@@ -28,6 +28,7 @@ A **poncho** was an article of clothing worn by [[Sentience - Legends|beings]] o
 
 - [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
 - ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]* — "[[Chapter 1 (Star Wars - Clone Wars)|Chapter 1]]"
@@ -53,4 +54,4 @@ A **poncho** was an article of clothing worn by [[Sentience - Legends|beings]] o
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 
 - Related categories:
-- Ponchos
+- [[Category - Ponchos|Ponchos]]

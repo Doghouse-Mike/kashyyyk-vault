@@ -1,11 +1,16 @@
 ---
 title: "Category:Lhosan Industries products"
+aliases:
+  - "Category:Lhosan Industries products"
+source: "https://starwars.fandom.com/wiki/Category:Lhosan_Industries_products"
+revision: 2347921
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lhosan Industries products
+This category is for products from [[Lhosan Industries]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Shiwal sector locations"
+aliases:
+  - "Category:Shiwal sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Shiwal_sector_locations"
+revision: 15144447
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - New Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shiwal sector locations
+Locations in the [[Shiwal sector - Legends|Shiwal sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

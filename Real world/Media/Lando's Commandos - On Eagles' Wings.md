@@ -5,8 +5,8 @@ aliases:
   - "On Eagle's Wings"
   - "On Eagles' Wings"
 source: "https://starwars.fandom.com/wiki/Lando's_Commandos:_On_Eagles'_Wings"
-revision: 15612432
-archived: 2026-12-02
+revision: 15896702
+archived: 2026-12-21
 categories:
   - "[[Category - 2000 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -114,7 +114,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Blaster - Legends\|Blaster]]   - [[Blaster pistol - Legends\|Blaster pistol]] - [[Cybernetics - Legends\|Cybernetics]]   - [[AJ_6 cyborg construct - Legends\|Borg Construct Aj^6]] - Ion stream projector - [[Lightsaber - Legends\|Lightsaber]] |
+| - [[Blaster - Legends\|Blaster]]   - [[Blaster pistol - Legends\|Blaster pistol]] - [[Cybernetics - Legends\|Cybernetics]]   - [[AJ_6 cyborg construct - Legends\|Borg Construct Aj^6]] - [[Distress buoy]] - Ion stream projector - [[Lightsaber - Legends\|Lightsaber]] |
 | --- |
 
 Miscellanea

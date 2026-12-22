@@ -3,8 +3,8 @@ title: "Sellaccc Orryak"
 aliases:
   - "Ssilock"
 source: "https://starwars.fandom.com/wiki/Sellaccc_Orryak"
-revision: 15530340
-archived: 2026-12-03
+revision: 15900502
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"

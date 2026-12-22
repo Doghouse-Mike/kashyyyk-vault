@@ -3,8 +3,8 @@ title: "Kadir (Moff)"
 aliases:
   - "Moff Kadir"
 source: "https://starwars.fandom.com/wiki/Kadir_(Moff)"
-revision: 15802309
-archived: 2026-12-02
+revision: 15893912
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscant Security Force officers]]"
   - "[[Category - Humans]]"
@@ -75,6 +75,7 @@ Kadir is sometimes assumed to be Moff of [[Coruscant sector - Legends|Imperial s
 - [[The Official Star Wars Fact File 135|*The Official Star Wars Fact File* 135]] BET 5-6: Imperial Betrayal
 - [[The Official Star Wars Fact File 137|*The Official Star Wars Fact File* 137]] BET 7-8: Imperial Betrayal
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Rebellion Era Campaign Guide]]*
 

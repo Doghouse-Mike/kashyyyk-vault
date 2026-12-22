@@ -1,11 +1,16 @@
 ---
 title: "Category:Neuro-Saav Technologies products"
+aliases:
+  - "Category:Neuro-Saav Technologies products"
+source: "https://starwars.fandom.com/wiki/Category:Neuro-Saav_Technologies_products"
+revision: 10744025
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Neuro-Saav Technologies products
+This category is for products from [[Neuro-Saav Technologies - Legends|Neuro-Saav Technologies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

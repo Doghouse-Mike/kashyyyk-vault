@@ -1,11 +1,17 @@
 ---
 title: "Category:Veermok"
+aliases:
+  - "Category:Veermok"
+source: "https://starwars.fandom.com/wiki/Category:Veermok"
+revision: 13179082
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual creatures by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Veermok
+For members of the [[Veermok|veermok]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

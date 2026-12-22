@@ -1,11 +1,25 @@
 ---
 title: "Category:Venator-class Star Destroyers"
+aliases:
+  - "Category:Venator-class Star Destroyers"
+source: "https://starwars.fandom.com/wiki/Category:Venator-class_Star_Destroyers"
+revision: 14092981
+archived: 2026-12-22
+categories:
+  - "[[Category - Kuat Drive Yards products]]"
+  - "[[Category - Star Destroyers]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Venator-class Star Destroyers
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Venator-Klasse)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%94%E1%83%9C%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9C%E1%83%90%E1%83%A6%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Destr%C3%B3ieres_Estelares_classe_Venator)
+- [svenska](https://starwars.fandom.com/sv/wiki/Kategori:Venator-klass_stj%C3%A4rnjagare)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Venator-s%C4%B1n%C4%B1f%C4%B1_Y%C4%B1ld%C4%B1z_Destroyerleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

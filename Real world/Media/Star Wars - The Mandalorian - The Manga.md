@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: The Mandalorian (manga)"
   - "The Mandalorian manga"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian:_The_Manga"
-revision: 15882832
-archived: 2026-12-03
+revision: 15891268
+archived: 2026-12-21
 categories:
   - "[[Category - Canon manga series]]"
   - "[[Category - Canon media]]"
@@ -137,7 +137,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Boat]]   - [[Keelboat]] - [[Repulsorcraft]]   - Lev-loader   - [[Speeder]]     - [[Landspeeder]]       - [[M-335]]     - [[Speeder bike]]       - [[74-Z speeder bike]]       - [[712-AvA speeder bike]]       - [[Zephyr-J speeder bike]]     - [[Troop transport]]       - [[K79-H20 Imperial Troop Transport]] - [[Sandcrawler]]   - [[Unidentified sandcrawler]] - [[Space station]]   - [[The Roost\|Roost]] - [[Starship]]   - [[Gunship]]     - [[ST-70 M-111 Razor Crest series\|ST-70 assault ship]]       - *[[Razor Crest]]*   - [[Prison ship]]     - [[CR-225T\|New Republic Correctional Transport]]       - *[[Bothan-5]]*         - [[Cell two-two-one]]   - [[Starfighter]]     - [[Helix J-104 starfighter]]       - [[Riot Mar's starfighter]]     - [[TIE series]]       - [[Outland TIE fighter]]         - [[Gideon's Outland TIE fighter]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]] (Appears through imagination)     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]] - [[Walker]]   - [[AT-series]]     - [[All Terrain Armored Transport]] (Appears through imagination)       - [[All Terrain Armored Transport (Galactic Civil War)]] (Appears through imagination)     - [[All Terrain Scout Transport]]       - [[AT-ST Raider]] |
+| - [[Boat]]   - [[Keelboat]] - [[Repulsorcraft]]   - Lev-loader   - [[Speeder]]     - [[Landspeeder]]       - [[M-335 landspeeder]]     - [[Speeder bike]]       - [[74-Z speeder bike]]       - [[712-AvA speeder bike]]       - [[Zephyr-J speeder bike]]     - [[Troop transport]]       - [[K79-H20 Imperial Troop Transport]] - [[Sandcrawler]]   - [[Unidentified sandcrawler]] - [[Space station]]   - [[The Roost\|Roost]] - [[Starship]]   - [[Gunship]]     - [[ST-70 M-111 Razor Crest series\|ST-70 assault ship]]       - *[[Razor Crest]]*   - [[Prison ship]]     - [[CR-225T\|New Republic Correctional Transport]]       - *[[Bothan-5]]*         - [[Cell two-two-one]]   - [[Starfighter]]     - [[Helix J-104 starfighter]]       - [[Riot Mar's starfighter]]     - [[TIE series]]       - [[Outland TIE fighter]]         - [[Gideon's Outland TIE fighter]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]] (Appears through imagination)     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]] - [[Walker]]   - [[AT-series]]     - [[All Terrain Armored Transport]] (Appears through imagination)       - [[All Terrain Armored Transport (Galactic Civil War)]] (Appears through imagination)     - [[All Terrain Scout Transport]]       - [[AT-ST Raider]] |
 | --- |
 
 Weapons and technology
@@ -211,4 +211,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%9B%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%9A%E1%83%9D%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98:_%E1%83%9B%E1%83%90%E1%83%9C%E1%83%92%E1%83%90)
 
 - Related categories:
-- Star Wars: The Mandalorian: The Manga volumes
+- [[Category - Star Wars - The Mandalorian - The Manga volumes|Star Wars: The Mandalorian: The Manga volumes]]

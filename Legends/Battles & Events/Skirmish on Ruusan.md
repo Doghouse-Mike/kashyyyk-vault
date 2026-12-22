@@ -3,8 +3,8 @@ title: "Skirmish on Ruusan"
 aliases:
   - "Battle on Ruusan (New Sith Wars)"
 source: "https://starwars.fandom.com/wiki/Skirmish_on_Ruusan"
-revision: 15540692
-archived: 2026-12-03
+revision: 15893041
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 1000 BBY]]"
   - "[[Category - Battles of the Ruusan campaign]]"
@@ -31,7 +31,7 @@ tags:
 
 This **battle** was one of the final battles of the [[New Sith Wars]].
 
-A great victory of the [[Army of Light - Legends|Army of Light]], the day before the battle, [[Kiel Charny]] and his men destroyed the gun turrets guarding the Sith encampment and charged the next morning.
+A great victory of the [[Army of Light - Legends|Army of Light]], the day before the battle, [[Kiel Charny]] and his men destroyed the gun turrets guarding the [[Sith encampment]] and charged the next morning.
 
 The ranks of Kaan's army were broken, and the vassals of the Sith died by the thousands. [[Darth Bane - Legends|Darth Bane]], poisoned by his rival [[Skere Kaan]], did not participate, but came across the dead and a [[Unidentified Sith Lord (Darth Bane's first Ruusan victim)|Sith Lord]], and mocked them for their failure.
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:P0 adminmech droids"
+aliases:
+  - "Category:P0 adminmech droids"
+source: "https://starwars.fandom.com/wiki/Category:P0_adminmech_droids"
+revision: 14126093
+archived: 2026-12-22
+categories:
+  - "[[Category - Adminmech droids]]"
+  - "[[Category - Droids by model]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# P0 adminmech droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

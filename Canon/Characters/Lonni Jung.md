@@ -1,8 +1,8 @@
 ---
 title: "Lonni Jung"
 source: "https://starwars.fandom.com/wiki/Lonni_Jung"
-revision: 15828826
-archived: 2026-12-02
+revision: 15889658
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -292,7 +292,7 @@ Jung's agent Beska unsuccessfully attempted to arrest Mon Mothma.
 
 In [[2 BBY]],[^2-BBY-22] the Ghorman project culminated in Imperial forces, overseen by Meero, [[Ghorman Massacre|massacring]] many [[Ghorman (people)|Ghormans]] after staging the murder of one of their [[Imperial security trooper|security troopers]] during a protest.[^Andor-208-23] In response, [[Senator]] [[Mon Mothma]] planned to speak out against the Empire's narrative on the events. One of Jung's [[Agent|agents]], [[Beska]], infiltrated a team of rebel spies secretly put together to [[Escape from the Senate|extract]] Mothma.[^Andor-209-21]
 
-Rael soon learned about the team's corruption and informed Mothma, arranging for an alternative rescue in the form of his operative [[Cassian Jeron Andor|Cassian Andor]]. Beska entered the [[Imperial Senate Building]] and met with her two associates, learning of Mothma's plans from the [[Charval|lead spy]]. However, despite her efforts to sabotage their extraction and arrest Mothma after her speech, the agent was ultimately killed by Andor.[^Andor-209-21] Mothma went and [[Declaration of the Rebel Alliance|officialized]] the [[Alliance to Restore the Republic|Rebel Alliance]] against the Empire shortly afterwards.[^Timelines-24] Around the same time, Jung managed to acquire the code cert for Meero's private storage, choosing to save using it for the right time. He also didn't inform Rael of the fact, fearing Rael would pressure him to use it, regardless of the danger of the data breach being traced back to Jung.[^Andor-210-1]
+Rael soon learned about the team's corruption and informed Mothma, arranging for an alternative rescue in the form of his operative [[Cassian Jeron Andor|Cassian Andor]]. Beska entered the [[Imperial Senate Building]] and met with her two associates, learning of Mothma's plans from the [[Charval|lead spy]]. However, despite her efforts to sabotage their extraction and arrest Mothma after her speech, the agent was ultimately killed by Andor.[^Andor-209-21] Mothma went and [[Declaration of the Rebel Alliance|officialized]] the [[Alliance to Restore the Republic|Rebel Alliance]] against the Empire shortly afterwards.[^Timelines-24] Around the same time, Jung managed to acquire the code cert for Meero's private storage, choosing to save using it for the right time. He also did not inform Rael of the fact, fearing Rael would pressure him to use it, regardless of the danger of the data breach being traced back to Jung.[^Andor-210-1]
 
 ### A deadly discovery
 

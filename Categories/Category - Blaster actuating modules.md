@@ -1,11 +1,16 @@
 ---
 title: "Category:Blaster actuating modules"
+aliases:
+  - "Category:Blaster actuating modules"
+source: "https://starwars.fandom.com/wiki/Category:Blaster_actuating_modules"
+revision: 15627977
+archived: 2026-12-21
+categories:
+  - "[[Category - Weapon components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Blaster actuating modules
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

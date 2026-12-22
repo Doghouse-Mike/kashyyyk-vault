@@ -1,8 +1,8 @@
 ---
 title: "Iskat's blade"
 source: "https://starwars.fandom.com/wiki/Iskat's_blade"
-revision: 15728341
-archived: 2026-12-02
+revision: 15901011
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Green lightsabers]]"
@@ -28,7 +28,7 @@ tags:
 > | Succeeding lightsaber(s) | [[Thirteenth Sister's lightsaber]][^Inquisitor-1] |
 > | Affiliation | • [[Jedi Order]][^Inquisitor-1]<br>• [[Inquisitorius]][^Inquisitor-1] |
 
-Iskat Akaris' second lightsaber, known as **Iskat's blade**, was a green-bladed lightsaber built and used by the [[Pkorian]] [[Jedi Knight]] [[Thirteenth Sister|Iskat Akaris]].[^Inquisitor-1]
+**Iskat Akaris' second lightsaber**, known as **Iskat's blade**, was a green-bladed lightsaber built and used by the [[Pkorian]] [[Jedi Knight]] [[Thirteenth Sister|Iskat Akaris]].[^Inquisitor-1]
 
 ## Appearances
 

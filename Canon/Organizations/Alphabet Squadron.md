@@ -3,11 +3,12 @@ title: "Alphabet Squadron"
 aliases:
   - "Caern Adan's Task Force"
 source: "https://starwars.fandom.com/wiki/Alphabet_Squadron"
-revision: 15680023
-archived: 2026-12-02
+revision: 15891976
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - New Republic intelligence organizations]]"
+  - "[[Category - New Republic starfighter squadrons]]"
 affiliation:
   - "[[New Republic]]"
   - "[[New Republic Intelligence]]"
@@ -202,4 +203,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Alphabet_Filosu)
 
 - Related categories:
-- Alphabet Squadron personnel
+- [[Category - Alphabet Squadron personnel|Alphabet Squadron personnel]]

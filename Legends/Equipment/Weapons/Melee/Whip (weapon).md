@@ -1,8 +1,8 @@
 ---
 title: "Whip (weapon)"
 source: "https://starwars.fandom.com/wiki/Whip_(weapon)"
-revision: 15831608
-archived: 2026-12-03
+revision: 15905001
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Whips]]"
@@ -46,6 +46,7 @@ In the [MMORPG](https://en.wikipedia.org/wiki/MMORPG) *[[Star Wars Galaxies]]*, 
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]* (Mentioned only)
 - *[[Jedi Trial]]* (Mentioned only)
 - *[[Star Wars Galaxies]]* (post-[[Star Wars Galaxies#New Game Enhancements|NGE]])
 - [[Ewoks (1985) 4|*Ewoks* (1985) 4]] (First appearance)

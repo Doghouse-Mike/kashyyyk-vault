@@ -1,8 +1,8 @@
 ---
 title: "AXI-Pod"
 source: "https://starwars.fandom.com/wiki/AXI-Pod"
-revision: 15826154
-archived: 2026-12-02
+revision: 15901655
+archived: 2026-12-21
 categories:
   - "[[Category - Astromech droid models]]"
   - "[[Category - Junk droids]]"
@@ -15,6 +15,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] AXI-Pod
+> ![AXI-Pod-DroidTycoon|250](https://static.wikia.nocookie.net/starwars/images/a/ab/AXI-Pod-DroidTycoon.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |

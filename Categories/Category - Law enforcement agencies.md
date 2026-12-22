@@ -1,15 +1,27 @@
 ---
 title: "Category:Law enforcement agencies"
+aliases:
+  - "Category:Law enforcement agencies"
+source: "https://starwars.fandom.com/wiki/Category:Law_enforcement_agencies"
+revision: 15677215
+archived: 2026-12-22
+categories:
+  - "[[Category - Law enforcement]]"
+  - "[[Category - Organizations by type]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Law enforcement agency|law enforcement agencies]].
 
-# Law enforcement agencies
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Forces_de_l%27ordre)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%97%E1%83%90%E1%83%9A%E1%83%93%E1%83%90%E1%83%9B%E1%83%AA%E1%83%90%E1%83%95%E1%83%98_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (231)
+## Pages in this category (237)
 
 - [[Absolutes]]
 - [[Adjudicators]]
@@ -42,6 +54,11 @@ tags:
 - [[Capital Security]]
 - [[Carreras Major security force]]
 - [[Cartann Guard]]
+- [[Category - Galactic Empire law enforcement agencies|Category:Galactic Empire law enforcement agencies]]
+- [[Category - Images of Tactical Defense Force units|Category:Images of Tactical Defense Force units]]
+- [[Category - Law enforcement by affiliation|Category:Law enforcement by affiliation]]
+- [[Category - Planetary Security Forces|Category:Planetary Security Forces]]
+- [[Category - Royal Naboo Security Forces|Category:Royal Naboo Security Forces]]
 - [[Celanon Organized Protectorate]]
 - [[Centerpoint Station Security]]
 - [[Chandrilan Park Ranger Service]]
@@ -111,6 +128,7 @@ tags:
 - [[Iotran Guard - Legends|Iotran Guard/Legends]]
 - [[Iotran Police Force]]
 - [[Iritsa Civil Guard]]
+- [[JanFathal police]]
 - [[Janix Civil Defense]]
 - [[Jedi Order - Legends|Jedi Order/Legends]]
 - [[Jedi - Legends|Jedi/Legends]]

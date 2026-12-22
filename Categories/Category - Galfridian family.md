@@ -1,11 +1,18 @@
 ---
 title: "Category:Galfridian family"
+aliases:
+  - "Category:Galfridian family"
+source: "https://starwars.fandom.com/wiki/Category:Galfridian_family"
+revision: 7628587
+archived: 2026-12-21
+categories:
+  - "[[Category - Force-sensitive bloodlines]]"
+  - "[[Category - Royalty]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galfridian family
+This category is for the [[Galfridian family]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

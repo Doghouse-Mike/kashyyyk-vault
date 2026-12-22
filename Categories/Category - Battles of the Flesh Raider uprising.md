@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of the Flesh Raider uprising"
+aliases:
+  - "Category:Battles of the Flesh Raider uprising"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Flesh_Raider_uprising"
+revision: 15450372
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of Tython]]"
+  - "[[Category - Battles of the Cold War (Galactic Republic–Sith Empire)]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Flesh Raider uprising
+This category is for battles of the [[Flesh Raider uprising]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

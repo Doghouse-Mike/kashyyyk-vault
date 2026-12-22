@@ -1,11 +1,21 @@
 ---
 title: "Category:Riggers"
+aliases:
+  - "Category:Riggers"
+source: "https://starwars.fandom.com/wiki/Category:Riggers"
+revision: 12270865
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For individuals who worked as riggers on various *[[Star Wars]]* products.
 
-# Riggers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kablocular)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

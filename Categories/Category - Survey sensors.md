@@ -1,11 +1,17 @@
 ---
 title: "Category:Survey sensors"
+aliases:
+  - "Category:Survey sensors"
+source: "https://starwars.fandom.com/wiki/Category:Survey_sensors"
+revision: 6469529
+archived: 2026-12-22
+categories:
+  - "[[Category - Sensors by sensor type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Survey sensors
+This category is for [[Sensor - Legends|sensors]] used to conduct [[Planet - Legends|planetary]] surveys.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

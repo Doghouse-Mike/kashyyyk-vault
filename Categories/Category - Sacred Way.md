@@ -1,11 +1,16 @@
 ---
 title: "Category:Sacred Way"
+aliases:
+  - "Category:Sacred Way"
+source: "https://starwars.fandom.com/wiki/Category:Sacred_Way"
+revision: 4246829
+archived: 2026-12-22
+categories:
+  - "[[Category - Religions]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sacred Way
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

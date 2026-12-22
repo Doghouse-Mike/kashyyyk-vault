@@ -1,11 +1,17 @@
 ---
 title: "Category:Blade series models"
+aliases:
+  - "Category:Blade series models"
+source: "https://starwars.fandom.com/wiki/Category:Blade_series_models"
+revision: 15512212
+archived: 2026-12-21
+categories:
+  - "[[Category - Adumari vehicle classes]]"
+  - "[[Category - Starfighter classes]]"
+  - "[[Category - Starship class variants and subclasses]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Blade series models
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Domain Shai"
+aliases:
+  - "Category:Domain Shai"
+source: "https://starwars.fandom.com/wiki/Category:Domain_Shai"
+revision: 15046710
+archived: 2026-12-21
+categories:
+  - "[[Category - Yuuzhan Vong]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Domain Shai
+This category is for members of [[Domain Shai]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

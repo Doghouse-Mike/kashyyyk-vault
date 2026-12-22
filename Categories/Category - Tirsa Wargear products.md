@@ -1,11 +1,16 @@
 ---
 title: "Category:Tirsa Wargear products"
+aliases:
+  - "Category:Tirsa Wargear products"
+source: "https://starwars.fandom.com/wiki/Category:Tirsa_Wargear_products"
+revision: 6290321
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tirsa Wargear products
+For all products manufactured by [[Tirsa Wargear]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

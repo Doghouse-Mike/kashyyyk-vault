@@ -1,14 +1,14 @@
 ---
 title: "Quaysail"
 source: "https://starwars.fandom.com/wiki/Quaysail"
-revision: 15050832
-archived: 2026-12-02
+revision: 15893281
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Hound Squadron personnel]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with she - her pronouns]]"
+  - "[[Category - Ualaq]]"
 continuity: "Canon"
 kind: "Characters"
 tags:

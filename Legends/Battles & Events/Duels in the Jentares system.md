@@ -1,8 +1,8 @@
 ---
 title: "Duels in the Jentares system"
 source: "https://starwars.fandom.com/wiki/Duels_in_the_Jentares_system"
-revision: 15765541
-archived: 2026-12-02
+revision: 15885780
+archived: 2026-12-21
 categories:
   - "[[Category - Battles during the Great Peace of the Republic]]"
   - "[[Category - Battles in the Mieru'kar sector]]"
@@ -32,7 +32,7 @@ The **duels in the [[Jentares system - Legends|Jentares system]]** were a series
 
 ### Prelude
 
-In preparation for his eventual takeover, [[Palpatine - Legends|Darth Sidious]] dispatched his apprentice, [[Darth Maul - Legends|Darth Maul]], to hunt down [[Siolo Ur Manka]]. Manka was one of the greatest [[Jedi - Legends|Jedi]] warriors living, and one of the few individuals capable of threatening his power play. Following coordinates provided by his master, Maul found Siolo Ur Manka in the [[Jentares system - Legends|Jentares system]] on an unspecified jungle [[Planet - Legends|world]]. Manka had since gone into seclusion to meditate on [[The Force - Legends|the Force]], renouncing the [[Lightsaber - Legends|lightsaber]] to focus on what he felt was a "purer technique".[^Nameless-1]
+In preparation for his eventual takeover, [[Palpatine - Legends|Darth Sidious]] dispatched his apprentice, [[Darth Maul - Legends|Darth Maul]], to hunt down [[Siolo Ur Manka]]. Manka was one of the greatest [[Jedi - Legends|Jedi]] warriors living, but had since gone into seclusion to meditate on [[The Force - Legends|the Force]], renouncing the [[Lightsaber - Legends|lightsaber]] to focus on what he considered being a "purer technique". Following coordinates provided by his master, Maul found Siolo Ur Manka in the [[Jentares system - Legends|Jentares system]] on a [[Jungle - Legends|jungle]] [[Planet - Legends|world]].[^Nameless-1]
 
 ### First duel
 
@@ -41,7 +41,7 @@ In preparation for his eventual takeover, [[Palpatine - Legends|Darth Sidious]] 
 > ―Darth Maul on Siolo Ur Manka
 >
 
-Maul quietly approached his target from behind, his lightsaber already out. Believing that he could quickly assassinate the meditating Manka, Maul ignited his lightsaber and prepared to kill the Jedi Master. At that instant, Manka sprang into action. Wielding a simple wooden staff, Manka beat Maul across the face with the weapon as he swiveled to face the Sith Lord. Maul quickly countered with a quick vertical slash, though Manka managed to evade it. Attempting to focus through the pain, Maul extended his lightsaber aggressively. However, he only opened himself up, and Manka batted his lightsaber out of his hand. Unarmed and injured, Maul was at Manka's mercy. Manka, hoping that the Sith Lord was competent enough to realize his own inferiority, allowed him to flee.[^Nameless-1]
+Maul quietly approached his target from behind, his lightsaber already out. Believing that he could quickly assassinate the meditating Manka, Maul ignited his lightsaber and prepared to kill the Jedi Master. At that instant, Manka sprang into action. Wielding a simple wooden staff, Manka beat Maul across the face with the weapon as he swiveled to face the Sith Lord. Maul quickly countered with a quick vertical slash, though Manka managed to evade it. Attempting to focus through the pain, Maul extended his lightsaber aggressively. However, he only opened himself up, and Manka batted his lightsaber out of his hand. Unarmed and injured, Maul was chose to flee the scene.[^Nameless-1]
 
 ### Retrospective assessment
 
@@ -57,7 +57,7 @@ Maul fabricating his double-bladed lightsaber.
 > ―Darth Maul resolves to create his new weapon
 >
 
-Maul quietly left the planet while determining what to do. Knowing that Manka possessed greater physical speed and his weapon possessed better range, Maul resolved that he had to get inside the Jedi Master's guard and strike before Manka could defend. To this end, Maul required a more specialized weapon. He created this weapon by fabricating two lightsabers and then welded them together, pommel to pommel, creating a [[Double-bladed lightsaber - Legends|double-bladed lightsaber]].[^Nameless-1]
+Maul quietly left the planet while determining what to do. Knowing that Manka possessed greater physical speed and his weapon possessed better range, Maul resolved that he had to get inside the Jedi Master's guard and strike before Manka could defend. To this end, Maul required a more specialized weapon. He created this weapon by fabricating two lightsabers and then welding them together, pommel to pommel, creating a [[Double-bladed lightsaber - Legends|double-bladed lightsaber]].[^Nameless-1]
 
 ### Second duel
 
@@ -67,9 +67,9 @@ Maul quietly left the planet while determining what to do. Knowing that Manka po
 > ―Siolo Ur Manka upon his death
 >
 
-Returning to the jungle world, Maul again approached Manka, who stood ready. Lamenting Maul's lack of honor or artistry in favor of pure skill, Manka took up a combat stance and offered Maul one last chance to flee. Maul ignited one of the blades of his weapon. Manka attacked first, charging with his staff. Maul barely managed to sidestep before countering. Seeing no point in waiting, Maul used the exact same maneuver he used previously, allowing himself to be disarmed. As Maul caught the weapon in his left hand, Manka rushed inside the Sith Lord's guard, with Maul's extended arm and the "pommel" of his lightsaber pinned against the Jedi's own back while he held his staff to Maul's throat.[^Nameless-1]
+Returning to the jungle world, Maul again approached Manka, who stood ready. Lamenting Maul's lack of honor or artistry in favor of pure skill, Manka took up a combat stance and offered Maul one last chance to flee, hoping the Sith Lord was competent enough to realize his own inferiority. As Maul ignited one of the blades of his weapon, Manka attacked him charging with his staff. Maul barely managed to sidestep before countering. Seeing no point in waiting, Maul used the exact same maneuver he had used previously, allowing himself to be disarmed. As Maul caught the weapon in his left hand, Manka rushed inside the Sith Lord's guard, with Maul's extended arm and the "pommel" of his lightsaber pinned against the Jedi's own back while he held his staff to Maul's throat.[^Nameless-1]
 
-Declaring Maul beaten, as he could crush Maul's throat long before the Sith Lord could bring his lightsaber around to attack, Manka was caught utterly off-guard when Maul triggered the second blade of his weapon, igniting it through the Jedi's chest. As he died in Maul's arms, Manka asked if the Sith Lord had used some sort of trick. Maul replied that he simply achieved victory.[^Nameless-1]
+Declaring Maul beaten, as he could crush Maul's throat long before the Sith Lord could bring his lightsaber around to attack, Manka was caught utterly off-guard when Maul triggered the second blade of his weapon, igniting it through the Jedi's chest and killing the Jedi Master with a *[[Shiak|shiak]]*. As he died in Maul's arms, Manka realized that the Sith Lord had used a trick to defeat him. Maul replied that he did not consider it a trick but simply a way to achieve victory.[^Nameless-1]
 
 ### Aftermath
 
@@ -77,7 +77,7 @@ Maul returned to his master and reported his success. Presenting [[Darth Maul's 
 
 ## Behind the scenes
 
-The duels in the Jentares system were originally featured in the short story "[[Nameless (comic story)|Nameless]]," released in the comic anthology, [[Star Wars Tales 10|*Star Wars Tales*]]. Most stories published in the *Star Wars Tales* originally had their canon status unclear, but the events of *Nameless* were canonized by the reference in *[[The Complete Star Wars Encyclopedia]]*.
+The duels in the Jentares system were originally featured in the short story "[[Nameless (comic story)|Nameless]]," released in the comic anthology, [[Star Wars Tales 10|*Star Wars Tales*]]. Most stories published in the *Star Wars Tales* originally had their canon status unclear, but the events of *Nameless* were aknowledged by being referenced in *[[The Complete Star Wars Encyclopedia]]*.
 
 ## Appearances
 

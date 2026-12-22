@@ -1,8 +1,8 @@
 ---
 title: "Finalizer"
 source: "https://starwars.fandom.com/wiki/Finalizer"
-revision: 15870846
-archived: 2026-12-02
+revision: 15897245
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Flagships]]"
@@ -99,7 +99,7 @@ tags:
 > ―Kylo Ren, in reference to the captured Poe Dameron
 >
 
-The ***Finalizer*** was a [[Resurgent-class Star Destroyer|*Resurgent*-class Star Destroyer]] of the [[First Order Navy|naval forces]] of the [[First Order]]. It served as the [[Flagship|flagship]] of [[General]] [[Armitage Hux]] and [[Ben Solo|Kylo Ren]].
+The ***Finalizer*** was the first [[Resurgent-class Star Destroyer|*Resurgent*-class Star Destroyer]] in the [[First Order Navy|naval forces]] of the [[First Order]]. It served as the [[Flagship|flagship]] of [[General]] [[Armitage Hux]] and [[Ben Solo|Kylo Ren]].
 
 ## Description
 
@@ -109,7 +109,7 @@ The *Finalizer* was a [[Resurgent-class Star Destroyer|*Resurgent*-class Star De
 
 ### Early years
 
-The *Finalizer* was secretly built by the [[First Order]] in their "distant [[Orbit|orbital]] [[Factory|factories]]"[^TFAN-17] in the [[Standard year|years]] after the [[Battle of Endor|Battle]] of [[Endor]],[^Episode-VII-5] which was in violation of the [[Galactic Concordance]].[^TFA-Visual-Dictionary-12]
+The *Finalizer* was secretly built by the [[First Order]] in their distant [[Orbit|orbital]] [[Factory|factories]][^TFAN-17] as the first of the new *Resurgent*-class Star Destroyer line.[^CompleteVehicles2020-18] Built in the [[Standard year|years]] after the [[Battle of Endor]], the starship's very existence, thanks to its firepower and scale, was a clear violation of the [[Capital ship|capital ship]]-governing treaties that existed between the First Order and [[New Republic]],[^CompleteVehicles2020-18] including the [[Galactic Concordance]].[^TFA-Visual-Dictionary-12]
 
 It was the site of the advanced training for older stormtrooper [[Cadet|cadets]]. After the [[Parnassos]] warrior [[Phasma]] was brought into the First Order inner circle by [[General]] [[Brendol Hux]], [[Captain]] [[Archex|Cardinal]] was marginalized and the training was turned over to Phasma.[^Phasma-8]
 
@@ -133,7 +133,7 @@ The *Finalizer* later participated in the hunt for the Resistance fleet after D'
 
 #### Pursuing the Resistance fleet
 
-It later participated in the [[First Order Navy]]'s [[Battle of Oetchi|attack]] on the fleeing Resistance fleet.[^Episode-VIII-13][^TLJ-Visual-Dictionary-9] With the damage sustained to the *Supremacy* in the battle,[^Episode-VIII-13] the *Finalizer* took over as the First Order flagship.[^Legacy-of-Vader-1-18]
+It later participated in the [[First Order Navy]]'s [[Battle of Oetchi|attack]] on the fleeing Resistance fleet.[^Episode-VIII-13][^TLJ-Visual-Dictionary-9] With the damage sustained to the *Supremacy* in the battle,[^Episode-VIII-13] the *Finalizer* took over as the First Order flagship.[^Legacy-of-Vader-1-19]
 
 #### Kylo Ren’s ceremony
 
@@ -144,7 +144,7 @@ It later participated in the [[First Order Navy]]'s [[Battle of Oetchi|attack]] 
 
 Snoke’s remains float into space from the hangar
 
-After the escape of the remaining Resistance forces from the [[Battle of Crait]], Kylo Ren held a ceremony aboard the ship officially becoming the new [[Supreme Leader]] of the First Order, using the force to lift the remains of the bisected previous leader [[Snoke]] above the heads of attending stormtroopers and blaming the Resistance for his death, finally pushing his body out of the hangar to float into space.[^Legacy-of-Vader-1-18]
+After the escape of the remaining Resistance forces from the [[Battle of Crait]], Kylo Ren held a ceremony aboard the ship officially becoming the new [[Supreme Leader]] of the First Order, using the force to lift the remains of the bisected previous leader [[Snoke]] above the heads of attending stormtroopers and blaming the Resistance for his death, finally pushing his body out of the hangar to float into space.[^Legacy-of-Vader-1-19]
 
 #### Destruction of Tah'Nuhna
 
@@ -160,11 +160,11 @@ General Hux and Captain Peavey presided over bridge operations on the *Finalizer
 
 ## Behind the scenes
 
-The *Finalizer* first appeared in the second teaser trailer for the film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]] on [[April 16]], [[2015]].[^TFA-second-teaser-19] It was first named in a [[Databank (2014-)|Databank]] entry posted on [[StarWars.com]] on [[September 4]].[^FinalizerDB-11]
+The *Finalizer* first appeared in the second teaser trailer for the film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]] on [[April 16]], [[2015]].[^TFA-second-teaser-20] It was first named in a [[Databank (2014-)|Databank]] entry posted on [[StarWars.com]] on [[September 4]].[^FinalizerDB-11]
 
-In the [[The Rise of Skywalker Adaptation 3|third issue]] of the [[2025]] [[Star Wars comic books|comic]] [[Star Wars - The Rise of Skywalker Adaptation|adaptation]] of [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], the *Steadfast* is erroneously named the "Finalizer".[^TROS-3-20]
+In the [[The Rise of Skywalker Adaptation 3|third issue]] of the [[2025]] [[Star Wars comic books|comic]] [[Star Wars - The Rise of Skywalker Adaptation|adaptation]] of [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], the *Steadfast* is erroneously named the "Finalizer".[^TROS-3-21]
 
-In the second episode of the *[[LEGO Star Wars - The Resistance Rises|LEGO Star Wars: The Resistance Rises]]* television series, entitled "[[The Trouble with Rathtars]]," the *Finalizer* intercepted the [[Smuggler|smuggler]] [[Han Solo]] who was transporting [[Rathtar|Rathtars]] onboard the [[Freighter|freighter]] *[[Eravana]]*.[^Trouble-21]
+In the second episode of the *[[LEGO Star Wars - The Resistance Rises|LEGO Star Wars: The Resistance Rises]]* television series, entitled "[[The Trouble with Rathtars]]," the *Finalizer* intercepted the [[Smuggler|smuggler]] [[Han Solo]] who was transporting [[Rathtar|Rathtars]] onboard the [[Freighter|freighter]] *[[Eravana]]*.[^Trouble-22]
 
 ## Appearances
 
@@ -206,10 +206,11 @@ In the second episode of the *[[LEGO Star Wars - The Resistance Rises|LEGO Star 
 [^POV-220-15]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 220|*Star Wars Insider* 220]]
 [^The-Force-Awakens-Adaptation-1-16]: [[The Force Awakens Adaptation 1|*The Force Awakens Adaptation* 1]]
 [^TFAN-17]: [[Star Wars - The Force Awakens (novelization)|*Star Wars: The Force Awakens* novelization]]
-[^Legacy-of-Vader-1-18]: [[Legacy of Vader 1|*Legacy of Vader* 1]]
-[^TFA-second-teaser-19]: [Star Wars: The Force Awakens Official Teaser #2](https://www.youtube.com/watch?v=ngElkyQ6Rhs) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20190321151746/https://www.youtube.com/watch?v=ngElkyQ6Rhs)) ([Posted on StarWars.com](https://web.archive.org/web/20200221140852/https://www.starwars.com/video/star-wars-the-force-awakens-official-teaser-2))
-[^TROS-3-20]: [[The Rise of Skywalker Adaptation 3|*The Rise of Skywalker Adaptation* 3]]
-[^Trouble-21]: ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest) *[[LEGO Star Wars - The Resistance Rises|LEGO Star Wars: The Resistance Rises]]* — "[[The Trouble with Rathtars]]"
+[^CompleteVehicles2020-18]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
+[^Legacy-of-Vader-1-19]: [[Legacy of Vader 1|*Legacy of Vader* 1]]
+[^TFA-second-teaser-20]: [Star Wars: The Force Awakens Official Teaser #2](https://www.youtube.com/watch?v=ngElkyQ6Rhs) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20190321151746/https://www.youtube.com/watch?v=ngElkyQ6Rhs)) ([Posted on StarWars.com](https://web.archive.org/web/20200221140852/https://www.starwars.com/video/star-wars-the-force-awakens-official-teaser-2))
+[^TROS-3-21]: [[The Rise of Skywalker Adaptation 3|*The Rise of Skywalker Adaptation* 3]]
+[^Trouble-22]: ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest) *[[LEGO Star Wars - The Resistance Rises|LEGO Star Wars: The Resistance Rises]]* — "[[The Trouble with Rathtars]]"
 
 In other languages
 

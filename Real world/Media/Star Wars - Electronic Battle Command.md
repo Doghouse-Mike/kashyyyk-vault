@@ -3,8 +3,8 @@ title: "Star Wars: Electronic Battle Command"
 aliases:
   - "Star Wars: Electronic Battle Command"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Electronic_Battle_Command"
-revision: 14763184
-archived: 2026-12-03
+revision: 15891289
+archived: 2026-12-21
 categories:
   - "[[Category - 1978 releases]]"
   - "[[Category - Legends computer and video games]]"

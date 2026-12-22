@@ -1,15 +1,29 @@
 ---
 title: "Category:Codes"
+aliases:
+  - "Category:Codes"
+source: "https://starwars.fandom.com/wiki/Category:Codes"
+revision: 12202360
+archived: 2026-12-21
+categories:
+  - "[[Category - Communications]]"
+  - "[[Category - Security technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Encryption or communication codes.
 
-# Codes
+See also: [[Category - Codes and regulations|Category:Codes and regulations]]
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kodlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (62)
+## Pages in this category (71)
 
 - [[3207D]]
 - [[Alert Status 1]]
@@ -19,6 +33,14 @@ tags:
 - [[BD-1's tapping code]]
 - [[Bio-hexacrypt]]
 - [[Black Dwarf]]
+- [[Category - Alliance to Restore the Republic codes|Category:Alliance to Restore the Republic codes]]
+- [[Category - Chiss Ascendancy military codes|Category:Chiss Ascendancy military codes]]
+- [[Category - Commands|Category:Commands]]
+- [[Category - First Order codes|Category:First Order codes]]
+- [[Category - Galactic Empire codes|Category:Galactic Empire codes]]
+- [[Category - Galactic Republic codes|Category:Galactic Republic codes]]
+- [[Category - Imperial Remnant codes|Category:Imperial Remnant codes]]
+- [[Category - New Republic codes|Category:New Republic codes]]
 - [[Class One Emergency]]
 - [[Code 11]]
 - [[Code Alpha-five-zed-alpha]]
@@ -66,6 +88,7 @@ tags:
 - [[Return-to-Coruscant]]
 - [[Rogue Angel Seven]]
 - [[Stormies (code)]]
+- [[Surprise Party]]
 - [[Tap code]]
 - [[Three seven nine aitch oh ell forty-four underscore bee nine two one]]
 - [[Toribota clan language]]

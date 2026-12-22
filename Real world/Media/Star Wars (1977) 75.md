@@ -6,8 +6,8 @@ aliases:
   - "Star Wars 75: Tidal"
   - "Tidal"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1977)_75"
-revision: 15645194
-archived: 2026-12-03
+revision: 15890190
+archived: 2026-12-21
 categories:
   - "[[Category - 1983 releases]]"
   - "[[Category - Legends media]]"
@@ -82,7 +82,7 @@ Characters
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[R5-series astromech droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] (First identified as 3P series)     - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]     - [[3PX-series protocol droid]] (First appearance)     - [[A3 (droid model)]] (First mentioned)     - [[C3]] (First mentioned) - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]]     - [[Imperial espionage droid]] (First appearance) |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[R5-series astromech droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] (First identified as 3P series)     - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]     - [[3PX-series protocol droid]] (First appearance)     - [[A3 (droid model)]] (First mentioned)     - [[C3]] (First mentioned) - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]]     - [[Imperial espionage droid]] (First appearance) |
 | --- |
 
 Events

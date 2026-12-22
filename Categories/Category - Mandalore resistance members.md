@@ -1,11 +1,19 @@
 ---
 title: "Category:Mandalore resistance members"
+aliases:
+  - "Category:Mandalore resistance members"
+source: "https://starwars.fandom.com/wiki/Category:Mandalore_resistance_members"
+revision: 15191904
+archived: 2026-12-22
+categories:
+  - "[[Category - Mandalorians]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Mandalore resistance]] that was active during the Clone Wars.
 
-# Mandalore resistance members
+> *See also: [[Category - Mandalorian resistance members|Category:Mandalorian resistance members]]*
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Farghul/Legends"
 aliases:
   - "Farghul/Legends"
 source: "https://starwars.fandom.com/wiki/Farghul/Legends"
-revision: 15800008
-archived: 2026-12-02
+revision: 15894236
+archived: 2026-12-21
 categories:
   - "[[Category - Core Worlds sentient species]]"
   - "[[Category - Feline sentient species]]"
@@ -51,7 +51,7 @@ The Farghul's reputation for being cheaters, con artists, and thieves originated
 
 ## Behind the scenes
 
-[[Ryan Kaufman (real person)|Ryan Kaufman]] originally named Breela "Mika'a," intending to show that Farghul children are named after their parents, with an extra letter added to denote ancestry. However, it was changed before the final draft.[^Ryan-Kaufman-s-Star-Wars-Blog-entry-3]
+[[Ryan Kaufman (real person)|Ryan Kaufman]] originally named Breela "Mika'a," intending to show that Farghul children are named after their parents, with an extra letter added to denote ancestry. However, it was changed before the final draft.[^Ryan-Kaufman-Blog-3]
 
 ## Appearances
 
@@ -78,14 +78,14 @@ The Farghul's reputation for being cheaters, con artists, and thieves originated
 - *[[Ultimate Alien Anthology]]*
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/RyanKaufman/42) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/42) is defunct)
+   [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/ryankaufman/42) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/42) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references
 
 [^AE-1]: *[[Alien Encounters]]*
 [^Ultimate-Alien-Anthology-2]: *[[Ultimate Alien Anthology]]*
-[^Ryan-Kaufman-s-Star-Wars-Blog-entry-3]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/RyanKaufman/42) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/42) is defunct)
+[^Ryan-Kaufman-Blog-3]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/ryankaufman/42) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/42) is defunct)
 
 In other languages
 
@@ -93,4 +93,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Farghul)
 
 - Related categories:
-- Farghul
+- [[Category - Farghul|Farghul]]

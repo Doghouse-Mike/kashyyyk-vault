@@ -1,8 +1,8 @@
 ---
 title: "Full of Sith Podcast"
 source: "https://starwars.fandom.com/wiki/Full_of_Sith_Podcast"
-revision: 14583475
-archived: 2026-12-02
+revision: 15891671
+archived: 2026-12-21
 categories:
   - "[[Category - Podcasts]]"
 tags:
@@ -16,7 +16,6 @@ Full of Sith logo
 
 ## Sources
 
-- [*Star Wars* Fans, Fan Sites, and Blogs](https://www.starwars.com/community) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200603133814/https://www.starwars.com/community))
 - [Wil Wheaton Talks *Star Wars*](https://www.starwars.com/news/wil-wheaton-talks-star-wars) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190910031607/https://www.starwars.com/news/wil-wheaton-talks-star-wars))
 - [Travis Beacham, *Pacific Rim* Screenwriter, Talks *Star Wars*](https://www.starwars.com/news/travis-beacham-pacific-rim-screenwriter-talks-star-wars) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190910161233/https://www.starwars.com/news/travis-beacham-pacific-rim-screenwriter-talks-star-wars))
 - [Orlando Jones Talks *Star Wars*](https://www.starwars.com/news/orlando-jones-talks-star-wars) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190910161729/https://www.starwars.com/news/orlando-jones-talks-star-wars))

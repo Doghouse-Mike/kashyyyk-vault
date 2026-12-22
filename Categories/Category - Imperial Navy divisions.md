@@ -1,11 +1,16 @@
 ---
 title: "Category:Imperial Navy divisions"
+aliases:
+  - "Category:Imperial Navy divisions"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Navy_divisions"
+revision: 6075074
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Navy branches]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Navy divisions
+For all divisions located with the various branches of the [[Imperial Navy - Legends|Imperial Navy]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

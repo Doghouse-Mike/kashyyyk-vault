@@ -1,10 +1,11 @@
 ---
 title: "Darth Marr's flagship"
 aliases:
+  - "Darth Marr's destroyer"
   - "Darth Marr's frigate"
 source: "https://starwars.fandom.com/wiki/Darth_Marr's_flagship"
-revision: 15446383
-archived: 2026-12-02
+revision: 15897517
+archived: 2026-12-21
 categories:
   - "[[Category - Flagships]]"
   - "[[Category - Legends articles]]"
@@ -63,13 +64,13 @@ tags:
 > | Owner(s) | [[Darth Marr]][^RotHC-1] |
 > | Commander(s) | [[Captain - Legends\|Captain]] [[Fora]][^Chapter-1-3] |
 
-**Darth Marr's flagship**,[^Nadia-5] also known as **Darth Marr's frigate**,[^Raina-6] was a [[Terminus-class destroyer|*Terminus*-class destroyer]] that was used by the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire's]] [[Dark Council]] member [[Darth Marr]] during the [[Galactic War]] while campaigning at [[Ziost - Legends|Ziost]] and then later within [[Wild Space - Legends|Wild Space]] before it was destroyed during an [[Destruction of Darth Marr's flagship|engagement]] with the [[Eternal Fleet]].[^Chapter-1-3]
+**Darth Marr's flagship**,[^Nadia-5] also known as **Darth Marr's frigate**,[^Raina-6] or **Darth Marr's destroyer**,[^Asylum-7] was a [[Terminus-class destroyer|*Terminus*-class destroyer]] that was used by the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire's]] [[Dark Council]] member [[Darth Marr]] during the [[Galactic War]] while campaigning at [[Ziost - Legends|Ziost]] and then later within [[Wild Space - Legends|Wild Space]] before it was destroyed during an [[Destruction of Darth Marr's flagship|engagement]] with the [[Eternal Fleet]].[^Chapter-1-3]
 
 ## Appearances
 
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* (First appearance)
 - *[[Star Wars - The Old Republic - Shadow of Revan|Star Wars: The Old Republic: Shadow of Revan]]*
-- *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* (First identified as Darth Marr's flagship and Darth Marr's frigate)
+- *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* (First identified as Darth Marr's flagship, Darth Marr's frigate, and Darth Marr's destroyer)
 
 ## Notes and references
 
@@ -79,6 +80,7 @@ tags:
 [^Date-4]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Forums: Dear Story Team, What Year Are We Currently In?](https://www.swtor.com/community/showthread.php?p=9852711#edit9852711) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?p=9852711#edit9852711)), the first chapter of *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* takes place in [[3636 BBY]] and the ninth chapter in [[3630 BBY]]. The expansion states that [[Alliance Commander|the Outlander]] woke up five [[Standard year - Legends|years]] after the events of the first chapter, placing Chapters II through VIII in [[3631 BBY]].
 [^Nadia-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* — The message *I will find you* from Nadia Grell
 [^Raina-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* — The message *I'm not ready for this* from Raina Temple
+[^Asylum-7]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* — Chapter VI: Asylum
 
 ## External links
 

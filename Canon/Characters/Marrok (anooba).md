@@ -3,8 +3,8 @@ title: "Marrok (anooba)"
 aliases:
   - "Marrok (creature)"
 source: "https://starwars.fandom.com/wiki/Marrok_(anooba)"
-revision: 15827444
-archived: 2026-12-02
+revision: 15900965
+archived: 2026-12-21
 categories:
   - "[[Category - Anoobas]]"
   - "[[Category - Canon articles]]"
@@ -59,7 +59,7 @@ At some point between [[21 BBY|21]] and [[20 BBY]],[^HSDate-6] Embo was present 
 
 Marrok outside the Krayt's Claw cabin on Tatooine.
 
-In 20 BBY,[^Timelines-12] Marrok was present with Embo on the [[Planet|planet]] [[Tatooine]] along with members of the [[Bounty|bounty]] hunter [[Boba Fett]]'s [[Krayt's Claw]] syndicate. Most of the group soon departed for a [[Safe cargo objective|mission]] on the planet [[Quarzite]], although Marrok and Embo did not.[^Bounty-13] Marrok was with Embo at a table at [[Chalmun's Spaceport Cantina]], when Ventress took a [[Bounty|bounty]] on her former associate [[Savage Opress]].[^Revenge-4] Later, Marrok, Embo, and several fellow bounty hunters were on the planet [[Nal Hutta]] when the leadership of the burgeoning [[Shadow Collective]], namely the rogue [[Sith Lord]] [[Maul]], his brother and [[Sith apprentice]] [[Savage Opress]], and the [[Mandalorian]] [[Death Watch]] leader [[Pre Vizsla]], came to ally with members of the [[Grand Hutt Council]]. The [[Hutt|Hutts]] refused to cooperate with Shadow Collective and ordered the hunters to attack.[^Eminence-14]
+In 20 BBY,[^Timelines-12] Marrok was present with Embo on the [[Planet|planet]] [[Tatooine]] along with members of the [[Bounty|bounty]] hunter [[Boba Fett]]'s [[Krayt's Claw]] syndicate. Most of the group soon departed for a [[Job on Quarzite|mission]] on the planet [[Quarzite]], although Marrok and Embo did not.[^Bounty-13] Marrok was with Embo at a table at [[Chalmun's Spaceport Cantina]], when Ventress took a [[Bounty|bounty]] on her former associate [[Savage Opress]].[^Revenge-4] Later, Marrok, Embo, and several fellow bounty hunters were on the planet [[Nal Hutta]] when the leadership of the burgeoning [[Shadow Collective]], namely the rogue [[Sith Lord]] [[Maul]], his brother and [[Sith apprentice]] [[Savage Opress]], and the [[Mandalorian]] [[Death Watch]] leader [[Pre Vizsla]], came to ally with members of the [[Grand Hutt Council]]. The [[Hutt|Hutts]] refused to cooperate with Shadow Collective and ordered the hunters to attack.[^Eminence-14]
 
 As the [[Mission to Nal Hutta|battle]] began, Marrok remained alongside Embo as the Kyuzo fired his [[Bowcaster|bowcaster]] before charging Maul, who [[Telekinesis|pushed]] the anooba back with [[The Force|the Force]]. As their outnumbered opponents decided to flee, the bounty hunters gave chase, with Marrok outpacing them before stopping as the Shadow Collective leadership was surrounded. When a trio of Mandalorian [[Nite Owls]] arrived and fired rockets at them, Marrok took cover alongside Embo. The fight continued, and as Embo's associate [[Sugi (bounty hunter)|Sugi]] found herself at the mercy of [[Maul's lightsaber]], Marrok leapt towards the [[Sith]] and knocked him over, jumping on top of him and attempted to bite him. As Embo engaged Opress in hand-to-hand combat, Maul struggled to dislodge Marrok but eventually forced him away. After Embo was thrown to the ground by Opress, the bounty hunters [[Dengar]] and [[Latts Razzi]] tossed down [[Smoke grenade|smoke grenades]] to allow the hunters to retreat, with Embo limping away and Marrok retrieving Embo's hat.[^Eminence-14]
 

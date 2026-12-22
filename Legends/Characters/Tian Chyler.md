@@ -1,8 +1,8 @@
 ---
 title: "Tian Chyler"
 source: "https://starwars.fandom.com/wiki/Tian_Chyler"
-revision: 15773529
-archived: 2026-12-03
+revision: 15899240
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Bespinites]]"
@@ -84,7 +84,7 @@ In his "What's The Story?" submission for Willrow Hood, [[Captain Yossarian|Benj
    [Behind the Story - Chyler](https://web.archive.org/web/20091124133238/https://blogs.starwars.com/waadub9/54/comments) — [[Yoda's waiter|yoda's waiter]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/waadub9/54/comments) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/Yossarian/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/2) is defunct)
+   [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/yossarian/2) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/2) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[The Price of Victory]]* Card: [Tian Chyler](https://swg.fandom.com/wiki/Special:Redirect/file/Tian_Chyler_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Tian_Chyler_(card%29.JPG))
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
@@ -107,7 +107,7 @@ In his "What's The Story?" submission for Willrow Hood, [[Captain Yossarian|Benj
 [^JCF-9]: [Full ANH text and picture spoilers up](http://boards.theforce.net/posts/9266031) (post by Ocelot\_X) on the [[Jedi Council Forums]]' CCG, TCG, and Boardgames board ([[October 24]], [[2002]]) ([backup link](https://web.archive.org/web/20180505121714/http://boards.theforce.net/threads/full-anh-text-and-picture-spoilers-up.9218109/#post-9266031)) — Information was originally posted on [[Decipher]].com; however, the site is no longer available.
 [^blog1-10]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Story - Chyler](https://web.archive.org/web/20091124133238/https://blogs.starwars.com/waadub9/54/comments) — [[Yoda's waiter|yoda's waiter]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/waadub9/54/comments) is defunct)
 [^blog2-11]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Tian Chyler: A (brief) 'What's the Story?' Story](https://web.archive.org/web/20091124124529/https://blogs.starwars.com/thefragrantwookiee/48/comments) — [[The fragrant wookiee|the fragrant wookiee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/thefragrantwookiee/48/comments) is defunct)
-[^icmgblog-12]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/Yossarian/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/2) is defunct)
+[^icmgblog-12]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/yossarian/2) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/2) is defunct)
 
 In other languages
 

@@ -1,16 +1,30 @@
 ---
 title: "Category:Culture of Kuat"
+aliases:
+  - "Category:Culture of Kuat"
+source: "https://starwars.fandom.com/wiki/Category:Culture_of_Kuat"
+revision: 12296613
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture by region]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Culture relating to [[Kuat - Legends|Kuat]] and its [[Kuati - Legends|inhabitants]].
 
-# Culture of Kuat
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%A3%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kuat_k%C3%BClt%C3%BCr%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (27)
+## Pages in this category (32)
 
+- [[Category - Battles of Kuat|Category:Battles of Kuat]]
+- [[Category - Kuat locations|Category:Kuat locations]]
+- [[Category - Kuati|Category:Kuati]]
+- [[Category - Kuati noble houses|Category:Kuati noble houses]]
 - [[Core Founder - Legends|Core Founder/Legends]]
 - [[HyperTech Industries]]
 - [[Inheritance Exemption]]
@@ -33,6 +47,7 @@ tags:
 - [[Kuati First Holo-News]]
 - [[Kuati Sector Forces]]
 - [[Kuati Security Forces]]
+- [[Kuati turban]]
 - [[Master of Etiquette]]
 - [[Sub-Capital Division]]
 - [[Technician (title)]]

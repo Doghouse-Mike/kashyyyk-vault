@@ -1,11 +1,17 @@
 ---
 title: "Category:Apparel of Confederacy of Independent Systems"
+aliases:
+  - "Category:Apparel of Confederacy of Independent Systems"
+source: "https://starwars.fandom.com/wiki/Category:Apparel_of_Confederacy_of_Independent_Systems"
+revision: 15288757
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by culture]]"
+  - "[[Category - Confederacy of Independent Systems]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Apparel of Confederacy of Independent Systems
+[[Clothing]] and [[Armor]] worn by the [[Confederacy of Independent Systems]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

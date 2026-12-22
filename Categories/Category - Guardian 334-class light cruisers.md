@@ -1,11 +1,19 @@
 ---
 title: "Category:Guardian 334-class light cruisers"
+aliases:
+  - "Category:Guardian 334-class light cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Guardian_334-class_light_cruisers"
+revision: 6468678
+archived: 2026-12-21
+categories:
+  - "[[Category - Light cruisers]]"
+  - "[[Category - Sienar Fleet Systems products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Guardian 334-class light cruisers
+This category is for [[Guardian 334-class light cruiser|*Guardian 334*-class light cruisers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

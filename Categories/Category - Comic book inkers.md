@@ -1,15 +1,27 @@
 ---
 title: "Category:Comic book inkers"
+aliases:
+  - "Category:Comic book inkers"
+source: "https://starwars.fandom.com/wiki/Category:Comic_book_inkers"
+revision: 13547924
+archived: 2026-12-21
+categories:
+  - "[[Category - Comic book artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Artists who worked as inkers for [[Star Wars comic books|comic books]].
 
-# Comic book inkers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Entintadores_de_c%C3%B3mics)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%A3%E1%83%A8%E1%83%98%E1%83%97_%E1%83%9B%E1%83%AE%E1%83%90%E1%83%A2%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%87izgi_roman_m%C3%BCrekkepleyicileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (423)
+## Pages in this category (424)
 
 - [[Aaron McBride]]
 - [[Adam DeKraker]]
@@ -93,6 +105,7 @@ tags:
 - [[Chris Fenoglio]]
 - [[Chris Scalf]]
 - [[ChrisCross]]
+- [[Christian Colbert]]
 - [[Christian Dalla Vecchia]]
 - [[Christopher Chuckry]]
 - [[Christopher Ivy]]

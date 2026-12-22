@@ -1,11 +1,15 @@
 ---
 title: "Category:Web adventures for any era"
+aliases:
+  - "Category:Web adventures for any era"
+source: "https://starwars.fandom.com/wiki/Category:Web_adventures_for_any_era"
+revision: 13666192
+archived: 2026-12-22
+categories:
+  - "[[Category - Web adventures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Web adventures for any era
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

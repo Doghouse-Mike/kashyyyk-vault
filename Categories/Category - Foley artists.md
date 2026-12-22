@@ -1,11 +1,21 @@
 ---
 title: "Category:Foley artists"
+aliases:
+  - "Category:Foley artists"
+source: "https://starwars.fandom.com/wiki/Category:Foley_artists"
+revision: 12270619
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For individuals who have worked as foley artists on various *[[Star Wars]]* projects.
 
-# Foley artists
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Foley_sanat%C3%A7%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

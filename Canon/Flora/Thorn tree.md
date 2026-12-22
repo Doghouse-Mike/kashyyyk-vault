@@ -1,8 +1,8 @@
 ---
 title: "Thorn tree"
 source: "https://starwars.fandom.com/wiki/Thorn_tree"
-revision: 15563747
-archived: 2026-12-03
+revision: 15896184
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Plants of E'ronoh]]"

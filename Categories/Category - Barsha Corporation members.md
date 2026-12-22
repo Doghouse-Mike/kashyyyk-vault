@@ -1,11 +1,17 @@
 ---
 title: "Category:Barsha Corporation members"
+aliases:
+  - "Category:Barsha Corporation members"
+source: "https://starwars.fandom.com/wiki/Category:Barsha_Corporation_members"
+revision: 15395191
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by company]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Barsha Corporation members
+This category is for members of the [[Barsha Corporation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Cam Lindon"
 source: "https://starwars.fandom.com/wiki/Cam_Lindon"
-revision: 15810061
-archived: 2026-12-02
+revision: 15885832
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -43,7 +43,7 @@ tags:
 
 ## Biography
 
-Cam became the Padawan of [[Jedi Master]] [[Eve Byre]] following the death of her then-current Padawan, [[Zaph Mora]], in a [[Shrikarai|Nameless]] attack in [[228 BBY]]. A few weeks later, he traveled with his master, as well as [[Alcedian]] [[Jedi Initiate|younglings]] [[Tep Tep]] and [[Kildo]], on the Republic ship *[[Innovator]]* for a scientific mission to study the Blight. But heeding a distress call from Jedi Master [[Ackmora]], the group instead went to [[Barraza City]] on [[Eiram]] to assist in investigating a series of missing people. [^Seeds-of-Starlight-1] Master Eve Byre was eventually taken as well, and the culprits of all of these kidnappings were revealed to be the [[Drengir]], who survived the [[Destruction of Starlight Beacon|crash of]] [[Starlight Beacon]] in the oceans of Eiram. Cam helped rescue Master Byre from the Drengir, taking part in the conflict against them in Barraza City, concluding in the plant-like creatures leaving Eiram aboard the *Innovator.*[^Haunted-Starlight-5]
+Cam Lindon was born on [[Bantoo]] and was taken in by the [[Jedi Order]] at a young age. He lived in the [[Imperial Palace|Jedi Temple]] on [[Coruscant]]. Cam was involved in a [[Landspeeder|hovercar]] crash that damaged his larynx. [[Jedi Master]] [[Ash Masingani]] took him to the [[Jedi Temple medical bay|Jedi Temple's infirmary]] to recover, but Cam required a [[Vocabulator|vocoder]] prosthetic in order to regain the ability to speak. Years later, Cam became the Padawan of Jedi Master [[Eve Byre]] following the death of her then-current Padawan, [[Zaph Mora]], in a [[Shrikarai|Nameless]] attack in [[228 BBY]]. A few weeks later, he traveled with his master, as well as [[Alcedian]] [[Jedi Initiate|younglings]] [[Tep Tep]] and [[Kildo]], on the Republic ship *[[Innovator]]* for a scientific mission to study the Blight. But heeding a distress call from Jedi Master [[Ackmora]], the group instead went to [[Barraza City]] on [[Eiram]] to assist in investigating a series of missing people. [^Seeds-of-Starlight-1] Master Eve Byre was eventually taken as well, and the culprits of all of these kidnappings were revealed to be the [[Drengir]], who survived the [[Destruction of Starlight Beacon|crash of]] [[Starlight Beacon]] in the oceans of Eiram. Cam helped rescue Master Byre from the Drengir, taking part in the conflict against them in Barraza City, concluding in the plant-like creatures leaving Eiram aboard the *Innovator.*[^Haunted-Starlight-5]
 
 ## Behind the scenes
 

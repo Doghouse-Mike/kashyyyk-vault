@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations along the Spar Trade Route"
+aliases:
+  - "Category:Locations along the Spar Trade Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Spar_Trade_Route"
+revision: 14890534
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Spar Trade Route
+This category is for locations on the [[Spar Trade Route]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

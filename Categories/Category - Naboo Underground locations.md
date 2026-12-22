@@ -1,11 +1,18 @@
 ---
 title: "Category:Naboo Underground locations"
+aliases:
+  - "Category:Naboo Underground locations"
+source: "https://starwars.fandom.com/wiki/Category:Naboo_Underground_locations"
+revision: 11827772
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by affiliation]]"
+  - "[[Category - Naboo Underground]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Naboo Underground locations
+This category is for locations associated with the [[Naboo Underground]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

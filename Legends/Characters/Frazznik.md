@@ -1,8 +1,8 @@
 ---
 title: "Frazznik"
 source: "https://starwars.fandom.com/wiki/Frazznik"
-revision: 15767417
-archived: 2026-12-02
+revision: 15893592
+archived: 2026-12-21
 categories:
   - "[[Category - Black Vulkars]]"
   - "[[Category - Legends articles]]"
@@ -82,7 +82,7 @@ Frazznik first appeared in [[Knights of the Old Republic 3|*Knights of the Old R
 [^kotor26-3]: [[Knights of the Old Republic 26|*Knights of the Old Republic* 26]]
 [^kotor22-4]: [[Knights of the Old Republic 22|*Knights of the Old Republic* 22]]
 [^kotor28-5]: [[Knights of the Old Republic 28|*Knights of the Old Republic* 28]]
-[^jjm-6]: [*Star Wars: Knights of the Old Republic #26*](https://www.farawaypress.com/comics/swknights/swkotor26.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211071425/https://www.farawaypress.com/comics/swknights/swkotor26.html))
+[^jjm-6]: [*Star Wars: Knights of the Old Republic #26*](https://www.farawaypress.com/comics/swknights/swkotor26.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211071425/https://www.farawaypress.com/comics/swknights/swkotor26.html))
 
 In other languages
 

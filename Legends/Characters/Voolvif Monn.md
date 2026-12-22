@@ -3,8 +3,8 @@ title: "Voolvif Monn"
 aliases:
   - "Voolvif"
 source: "https://starwars.fandom.com/wiki/Voolvif_Monn"
-revision: 15779370
-archived: 2026-12-03
+revision: 15890100
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Jedi Generals]]"
@@ -117,6 +117,7 @@ Voolvif Monn was created as part of a [Cartoon Network](https://en.wikipedia.org
    "[[Jawa's Corner]]" — [[Star Wars Insider 96|*Star Wars Insider* 96]]
 - *[[Star Wars - 30th Anniversary Collection|Star Wars: 30th Anniversary Collection]]* (Pack: [#58: Voolvif Monn (Jedi Master)](https://www.rebelscum.com/TAC58voolvif.asp))  ([backup link](https://web.archive.org/web/20241013142321/https://www.rebelscum.com/TAC58voolvif.asp))
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - ![Swminatures-mini|75](https://static.wikia.nocookie.net/starwars/images/a/aa/Swminatures-mini.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars Miniatures]]* — [[Masters of the Force (Star Wars Miniatures)|*Masters of the Force*]] Pack: [Voolvif Monn](https://www.rebelscum.com/SWminiMOTF12VoolvifMonn.asp)

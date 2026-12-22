@@ -1,8 +1,8 @@
 ---
 title: "Grymish"
 source: "https://starwars.fandom.com/wiki/Grymish"
-revision: 15763674
-archived: 2026-12-02
+revision: 15893231
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -39,7 +39,7 @@ tags:
 
 ### Ghorman espionage
 
-![Grymish worked in ISB tech.|180](https://static.wikia.nocookie.net/starwars/images/5/50/ISB-tech-sweep-Andor205.png/revision/latest/scale-to-width-down/800)
+![Grymish worked in ISB tech.|300](https://static.wikia.nocookie.net/starwars/images/5/50/ISB-tech-sweep-Andor205.png/revision/latest/scale-to-width-down/800)
 
 Grymish worked in ISB tech.
 
@@ -47,7 +47,7 @@ During the [[Imperial Era|reign]] of the [[Galactic Empire]], Grymish served in 
 
 The Ghorman Front had indeed bugged the office with [[Listening device|listening devices]] and had a member of the cell, [[Leeza]], working there. The rebel group indeed listened in on Karn and took an interest in his performative rhetoric on the Empire's handling over Ghorman, inviting him to a public town hall meeting. As part of the ruse for Karn, an ISB tech team led by Grymish was sent to the field office for a tech sweep on suspicions of listening devices. Walking into the office, the attendant told all of the employees to step away from their work stations and leave the room. Leeza secretly alarmed the listening Ghorman Front, who cut their connection to the field office. Karn stepped out of his personal office and asked what was going on, telling his workers to stay where they were.[^Friends-1]
 
-![Grymish clears the Bureau of Standards field office for an ISB tech sweep.|180](https://static.wikia.nocookie.net/starwars/images/8/8f/AnyoneElse-Andor205.png/revision/latest/scale-to-width-down/800)
+![Grymish clears the Bureau of Standards field office for an ISB tech sweep.|300](https://static.wikia.nocookie.net/starwars/images/8/8f/AnyoneElse-Andor205.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Grymish clears the Bureau of Standards field office for an ISB tech sweep.
@@ -60,7 +60,7 @@ Grymish introduced himself and explained the situation. Karn defiantly told him 
 
 In the following year, tensions between the Empire and the Ghormans increased, with multiple incidents taking place that media called "inexplicable Ghorman resistance to Imperial norms." Grymish and other assets of Meero's operated out of the Imperial office complex at Palmo Plaza. In the meantime, Karn's relationship with the Ghorman Front deteriorated, and he found himself left in the dark by the ISB. After a [[Firebombing at the Imperial Naval Terminal|firebombing]] at an [[Imperial Naval Terminal]] at Palmo, [[Galactic Emperor|Emperor]] [[Darth Sidious|Sheev Palpatine]] and [[Director of Advanced Weapons Research|Director]] [[Orson Callan Krennic|Orson Krennic]] passed down the affirmative to force the need for a [[Declaration of Martial Domain]] on Ghorman via Meero's superior, [[Major]] [[Lio Partagaz]].[^Messenger-6]
 
-![Grymish joins Dedra Meero watching the new soldiers security troops arrive.|180](https://static.wikia.nocookie.net/starwars/images/8/8d/Meero-Grymish-Andor207.jpg/revision/latest/scale-to-width-down/800)
+![Grymish joins Dedra Meero watching the new soldiers security troops arrive.|300](https://static.wikia.nocookie.net/starwars/images/8/8d/Meero-Grymish-Andor207.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Grymish joins Dedra Meero watching the new soldiers security troops arrive.
@@ -71,7 +71,7 @@ Grymish joins Dedra Meero watching the new soldiers security troops arrive.
 
 ### Operation unmasked
 
-![Grymish led Syril Karn to a safe room during the protesting at Palmo Plaza.|180](https://static.wikia.nocookie.net/starwars/images/9/94/SyrilsSafety-Andor208.png/revision/latest/scale-to-width-down/800)
+![Grymish led Syril Karn to a safe room during the protesting at Palmo Plaza.|300](https://static.wikia.nocookie.net/starwars/images/9/94/SyrilsSafety-Andor208.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Grymish led Syril Karn to a safe room during the protesting at Palmo Plaza.
@@ -82,7 +82,7 @@ That night, reports came in of Imperial mining equipment arriving all over Ghorm
 
 While the protest broke into an [[We Are the Ghor|anthem]], Karn left the safe room and went to over to Meero's office. Grymish caught onto this and tried to stop Karn as he confronted Meero, but the supervisor promptly dismissed the attendant, having the officer close the door. Karn forced Meero to reveal the Empire's true intentions for Ghorman, choosing to leave her behind and flee the building when he learned the truth. After the confrontation, Grymish went to the terminal in Meero's office, where Partagaz made contact. As Meero came back in to order that Karn not leave the building, the attendant directed her to the line with Partagaz.[^Who-7]
 
-![Grymish watched as the order was given to start the Ghorman Massacre.|180](https://static.wikia.nocookie.net/starwars/images/0/0b/TheOrder-Andor208.png/revision/latest/scale-to-width-down/800)
+![Grymish watched as the order was given to start the Ghorman Massacre.|300](https://static.wikia.nocookie.net/starwars/images/0/0b/TheOrder-Andor208.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Grymish watched as the order was given to start the Ghorman Massacre.

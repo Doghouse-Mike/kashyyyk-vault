@@ -1,15 +1,25 @@
 ---
 title: "Category:Weapon attachments"
+aliases:
+  - "Category:Weapon attachments"
+source: "https://starwars.fandom.com/wiki/Category:Weapon_attachments"
+revision: 12387328
+archived: 2026-12-22
+categories:
+  - "[[Category - Weapon accessories]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for any object that is attached to a weapon to enhance or modify its operation.
 
-# Weapon attachments
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%AC%E1%83%A7%E1%83%9D%E1%83%91%E1%83%98%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Silah_eklentileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (128)
+## Pages in this category (146)
 
 - [['Firestorm' under-barrel flame projector|"Firestorm" under-barrel flame projector]]
 - [['One-Shot' Overcharge Valve|"One-Shot" Overcharge Valve]]
@@ -40,6 +50,24 @@ tags:
 - [[Blaster suppressor]]
 - [[Broadened chamber]]
 - [[Capacitor overcharger]]
+- [[Category - Amplifying chambers|Category:Amplifying chambers]]
+- [[Category - Augmented spin barrels|Category:Augmented spin barrels]]
+- [[Category - Beam splitters|Category:Beam splitters]]
+- [[Category - Blaster sights|Category:Blaster sights]]
+- [[Category - Droid targeting systems|Category:Droid targeting systems]]
+- [[Category - Grenade clings|Category:Grenade clings]]
+- [[Category - Marked-Target Firing Locks|Category:Marked-Target Firing Locks]]
+- [[Category - Marksman barrels|Category:Marksman barrels]]
+- [[Category - Proximity detonators|Category:Proximity detonators]]
+- [[Category - Rocket guidance systems|Category:Rocket guidance systems]]
+- [[Category - Shortened barrels|Category:Shortened barrels]]
+- [[Category - Spread barrels|Category:Spread barrels]]
+- [[Category - Stun pulses|Category:Stun pulses]]
+- [[Category - Targeting scopes|Category:Targeting scopes]]
+- [[Category - Under-barrel grenade launchers|Category:Under-barrel grenade launchers]]
+- [[Category - Under-Barrel Micro-Rocket Racks|Category:Under-Barrel Micro-Rocket Racks]]
+- [[Category - Underslung scatterguns|Category:Underslung scatterguns]]
+- [[Category - Wrist mounts|Category:Wrist mounts]]
 - [[Cautionary pulser]]
 - [[Contoured grip]]
 - [[D3x macroscope]]

@@ -1,16 +1,29 @@
 ---
 title: "Category:Ewoks books"
+aliases:
+  - "Category:Ewoks books"
+source: "https://starwars.fandom.com/wiki/Category:Ewoks_books"
+revision: 14535499
+archived: 2026-12-21
+categories:
+  - "[[Category - Legends Young Readers]]"
+  - "[[Category - Star Wars - Ewoks]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for books based around the [[Ewoks (television series)|*Ewoks*]] TV series and related spin-offs.
 
-# Ewoks books
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%95%E1%83%9D%E1%83%99%E1%83%94%E1%83%91%E1%83%98_(%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (15)
+## Pages in this category (17)
 
+- [[Category - Ewok Adventure books|Category:Ewok Adventure books]]
+- [[Category - Ewoks Dragon Picture Books|Category:Ewoks Dragon Picture Books]]
 - [[Ewoks (picture book)]]
 - [[Ewoks Coloring Book]]
 - [[Ewoks Winter Fun]]

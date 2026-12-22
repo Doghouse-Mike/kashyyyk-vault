@@ -1,11 +1,18 @@
 ---
 title: "Category:Cantons of Lahag locations"
+aliases:
+  - "Category:Cantons of Lahag locations"
+source: "https://starwars.fandom.com/wiki/Category:Cantons_of_Lahag_locations"
+revision: 14901320
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cantons of Lahag locations
+Locations in the [[Cantons of Lahag - Legends|Cantons of Lahag]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

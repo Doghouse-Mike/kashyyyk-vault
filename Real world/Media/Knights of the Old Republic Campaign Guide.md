@@ -11,8 +11,8 @@ aliases:
   - "KOTOR Campaign Guide Web Enhancement 8: The Last Resort and the Moomo Williwaw"
   - "KOTOR campaign guide"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_Campaign_Guide"
-revision: 15864734
-archived: 2026-12-02
+revision: 15894373
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 releases]]"
   - "[[Category - Legends media]]"
@@ -27,17 +27,19 @@ tags:
 > | | |
 > |---|---|
 > | **Attribution information** | |
-> | Author(s) | • [[Rodney Thompson]]<br>• [[Sterling Hershey]]<br>• [[John Jackson Miller]]<br>• [[Abel G. Peña]] |
-> | Illustrator(s) | • [[Brian Snoddy]]<br>• [[Christopher West]]<br>• [[Drew Baker]]<br>• [[Francis Tsai]]<br>• [[Franz Vohwinkel]]<br>• [[Gonzalo Flores]]<br>• [[Jonathan Hill]]<br>• [[Miguel Coimbra]]<br>• [[Rebecca A. Wrigley]]<br>• [[Steve Argyle]]<br>• [[Steve Ellis]]<br>• [[UDON]] |
+> | Author(s) | • [[Rodney Thompson]][^Wizards-1]<br>• [[Sterling Hershey]][^Wizards-1]<br>• [[John Jackson Miller]][^Wizards-1]<br>• [[Abel G. Peña]][^Wizards-1] |
+> | Cover artist | Soe Murayama[^Book-2] |
+> | Illustrator(s) | • Jino Choi, Breanne Miller (graphic designers)[^Book-2]<br>• [[Brian Snoddy]], [[Christopher West]], [[Drew Baker]], [[Francis Tsai]], [[Franz Vohwinkel]], [[Gonzalo Flores]], [[Jonathan Hill]], [[Miguel Coimbra]], [[Rebecca A. Wrigley]], [[Steve Argyle]], [[Steve Ellis]], [[UDON]] (interior artists)[^Book-2] |
+> | Editor(s) | [[Bradley Will]][^Book-2] |
 > | **Publication information** | |
-> | Publisher | [[Wizards of the Coast]] |
+> | Publisher | [[Wizards of the Coast]][^Wizards-1] |
 > | Release date | [[August 19]], [[2008]][^Wizards-1] |
-> | Media type | Hardcover |
-> | Pages | 224 |
+> | Media type | Hardcover[^Book-2] |
+> | Pages | 224[^Book-2] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9780786949236 |
-> | Series | *[[Star Wars Roleplaying Game]]* |
+> | Series | *[[Star Wars Roleplaying Game]]*[^Wizards-1] |
 
-***Knights of the Old Republic Campaign Guide*** is a hardcover supplement to [[Wizards of the Coast]]'s *[[Star Wars Roleplaying Game]]*, written by [[Rodney Thompson]], [[Sterling Hershey]], [[John Jackson Miller]], and [[Abel G. Peña]].
+***Knights of the Old Republic Campaign Guide*** is a hardcover supplement to [[Wizards of the Coast]]'s *[[Star Wars Roleplaying Game]]*, written by [[Rodney Thompson]], [[Sterling Hershey]], [[John Jackson Miller]], and [[Abel G. Peña]], and published on [[August 19]], [[2008]]. It covers the Old Republic Era, primarily focusing on the [[Old Sith Wars]] from the video games *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* and *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Knights of the Old Republic II: The Sith Lords]]* and the [[Star Wars - Knights of the Old Republic (comic series)|*Knights of the Old Republic* comic series]].
 
 ## Publisher's summary
 
@@ -48,7 +50,7 @@ tags:
 - *Features new game material from a variety of sources and includes characters, weapons, droids, and vehicles*
 - *Includes an introductory adventure as well as adventure seeds and ready-to-use game statistics for key adversaries*
 - *Contains new Force powers, Force techniques, and Force secrets for Jedi and Sith characters, as well as new options for characters of all classes*
-- *New talents and feats for Mandalorian neo-crusader, Republic soldier, and Jedi*[^WotC-2]
+- *New talents and feats for Mandalorian neo-crusader, Republic soldier, and Jedi*[^Wizards-1]
 
 ### Back cover
 
@@ -61,15 +63,15 @@ tags:
 - *A complete campaign setting covering the* Tales of the Jedi *and* Knights of the Old Republic *comics and video games*.
 - *An in-depth look at the species, technology, heroes and villains from the distant past of* **Star Wars**.
 - *New character options, including talents and feats, as well as expanded uses of character abilities features in the* **Star Wars** Roleplaying Game Saga Edition *core rulebook*.
-- *A detailed examination of the Mandalorians, the Sith, the Jedi and the Old Republic*.[^Book-3]
+- *A detailed examination of the Mandalorians, the Sith, the Jedi and the Old Republic*.[^Book-2]
 
 ## Development
 
-The *Knights of the Old Republic Campaign Guide* is a supplemental guide to the [[Wizards of the Coast]] [[Star Wars Roleplaying Game]]. The *Campaign Guide*, which covers much of and builds off the two *Knights of the Old Republic* games and the comic series, was co-written by [[Rodney Thompson]], [[Sterling Hershey]], [[Abel G. Peña]], and [[John Jackson Miller]].
+The *Knights of the Old Republic Campaign Guide* is a supplemental guide to the [[Wizards of the Coast]] *[[Star Wars Roleplaying Game]]*. The *Campaign Guide*, which covers much of and builds off the two *Knights of the Old Republic* games and the comic series, was co-written by [[Rodney Thompson]], [[Sterling Hershey]], [[Abel G. Peña]], and [[John Jackson Miller]].[^Miller-Campaign-3]
 
-The guide was first thought of by Miller in early 2007, when Miller learned from his colleague James Mishler that Wizards of the Coast was relaunching the *Star Wars Roleplaying Guide*, though he had no idea how to pursue the idea. Later that spring, one of Miller's friends at [[Celebration IV]] suggested the same idea and pointed out the Roleplaying Game's head designer, Rodney Thompson. Miller became sidetracked before he could speak with him, but a [[Lucasfilm]] representative introduced Miller to Thompson after Miller's panel: Thompson wanted Miller to help create an already-scheduled campaign guide for the *Knights of the Old Republic* series.
+The guide was first thought of by *KotOR* comic's author, Miller, in early [[2007]], when he learned from his colleague James Mishler that Wizards of the Coast was relaunching the *Star Wars Roleplaying Guide*, though he had no idea how to pursue the idea. Later that spring, one of Miller's friends at [[Celebration IV]] suggested the same idea and pointed out the Roleplaying Game's head designer, Rodney Thompson. Miller became sidetracked before he could speak with him, but a [[Lucasfilm]] representative introduced him to Thompson after Miller's panel: Thompson wanted Miller to help create an already-scheduled campaign guide for the *Knights of the Old Republic* series.[^Miller-Campaign-3]
 
-Miller was originally only tasked with continuity oversight, but as Miller had some background in roleplaying games, Thompson asked Miller to write some of the sections. Miller's wife Meredith helped him develop many of the stats and information needed for the game, and Miller ended up writing the guide's chapters on Mandalorians and the Republic; he used the guide as an opportunity to advance some of the stories that he had not yet had an opportunity to do so within the comics, such as that of [[Haydel Goravvus]]. However, when it came to the subject of Squint and [[Darth Malak|Malak]]—whom the comics' creative team had always intended to eventually link together—Miller suggested that they stay away from Malak's previous identity and early days. This resulted in a later problem: Alek's "surname" of Squinquargesimus, which was assigned by Republic immigration but not used by Alek, made its way into the *Campaign Guide* despite the fact that Miller had not yet explained in the comics that it wasn't really the character's last name. Another error resulted when a late addition to the guide included a segment on the planet [[Bespin - Legends|Bespin]], the discovery of which Miller intended to use in [[Knights of the Old Republic 36|*Knights of the Old Republic* 36]]. Miller had been unaware of the addition while working on issue #36, but he discovered the segment on Bespin shortly before issue #36 was completed. As a result, the "Bespin" that appeared in issue #36 was recolored and given a different diameter to differentiate it from Bespin.[^Miller-Campaign-4]
+Miller was originally only tasked with continuity oversight, but as he had some background in roleplaying games, Thompson asked him to write some of the sections. Miller's wife Meredith helped him develop many of the stats and information needed for the game, and he ended up writing the guide's chapters on Mandalorians and the Republic; he used the guide as an opportunity to advance some of the stories that he had not yet had an opportunity to do so within the comics, such as that of [[Haydel Goravvus]]. However, when it came to the subject of Squint and [[Darth Malak|Malak]]—whom the comics' creative team had always intended to eventually link together but were still not entirely decided on—Miller suggested that they stay away from Malak's previous identity and early days. This resulted in a later problem: Alek's "surname" of Squinquargesimus, which was assigned by Republic immigration but not used by Alek, made its way into the *Campaign Guide* despite the fact that Miller had not yet explained in the comics that it wasn't really the character's last name. Another error resulted when a late addition to the guide included a segment on the planet [[Bespin - Legends|Bespin]], the discovery of which Miller intended to use in [[Knights of the Old Republic 36|*Knights of the Old Republic* 36]]. Miller had been unaware of the addition while working on issue #36, but he discovered the segment on Bespin shortly before issue #36 was completed. As a result, the "Bespin" that appeared in issue #36 was recolored and given a different diameter to differentiate it from Bespin.[^Miller-Campaign-3]
 
 ## Media
 
@@ -83,13 +85,13 @@ Miller was originally only tasked with continuity oversight, but as Miller had s
 
 Cover
 
-![Back cover art of the guide|185](https://static.wikia.nocookie.net/starwars/images/f/fb/Heroes_KOTORCG.jpg/revision/latest/scale-to-width-down/800)
-
-Back cover art of the guide
-
 ![Full cover art|185](https://static.wikia.nocookie.net/starwars/images/a/a9/KOTORCG_art.png/revision/latest/scale-to-width-down/800)
 
 Full cover art
+
+![Back cover art|185](https://static.wikia.nocookie.net/starwars/images/f/fb/Heroes_KOTORCG.jpg/revision/latest/scale-to-width-down/800)
+
+Back cover art
 
 ## Appearances
 
@@ -141,7 +143,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor - Legends\|Armor]]   - [[Armor accessory\|Armor reinforcement]]   - [[Personal energy shield - Legends\|Energy shield]]   - [[Reinforced fiber armor\|Fiber armor]]   - [[Light battle armor]]   - [[Matrix armor]]   - [[Mesh armor]]   - [[Powered battle armor]]   - [[Powered heavy battle armor]]   - [[Powered light battle armor]]   - [[Weave armor]] - [[Beam splitter - Legends\|Beam splitter]] - [[Durasteel bonding]] - [[Enhanced energy cell\|Enhanced energy projector]] - [[Grenade - Legends\|Grenade]]   - [[Adhesive grenade]]   - [[CryoBan grenade - Legends\|CryoBan grenade]] - Implant   - [[Bio-stabilizer implant]]   - [[Cardio package\|Cardio Implant]]   - [[Combat implant]]   - [[Memory package\|Memory implant]]   - [[Nerve enhancement package\|Nerve reinforcement implant]]   - [[Health package\|Regenerative implant]]   - [[Advanced sensory implant\|Sensory implant]] - [[Hair trigger - Legends\|Hair trigger]] - Headgear   - [[Aural amplifier]]   - [[Computer interface visor]]   - [[Demolition sensor]]   - [[Mechanical interface visor]]   - [[Medical interface visor]]   - [[Motion detection goggles\|Motion sensing visor]]   - [[Neural band]]   - [[Stealth field generator - Legends\|Stealth field generator]]   - [[Vacuum mask]] - [[Improved energy cell]] | - [[Lightsaber - Legends\|Lightsaber]]   - [[Bondar]] [[Crystal - Legends\|crystal]]   - [[Firkrann]] [[Crystal - Legends\|crystal]]   - [[Jenruax\|Jenraux]] [[Crystal - Legends\|crystal]]   - [[Opila]] [[Crystal - Legends\|crystal]]   - [[Phond]] [[Crystal - Legends\|crystal]]   - [[Rubat]] [[Crystal - Legends\|crystal]]   - [[Sigil]] [[Crystal - Legends\|crystal]]   - [[Solari crystal - Legends\|Solari crystal]] [[Crystal - Legends\|crystal]] - [[Lightfoil - Legends\|Lightfoil]] - [[Melee weapon - Legends\|Melee weapons]]   - [[Arg'garok - Legends\|Arg'garok]]   - [[Fira]]   - [[Shockstaff - Legends\|Shockstaff]]   - [[Short sword]]   - [[Shyarn]]   - [[Vibroblade - Legends\|Vibroblade]]   - [[Zhaboka - Legends\|Zhaboka]] - [[Mesh underlay]] - Personal weapons   - [[Assault blaster rifle]]   - [[Systech aural blaster\|Aurial blaster]]   - [[Carbonite gun\|Carbonite rifle]]   - [[Commando special rifle]]   - [[Heavy sonic blaster\|Heavy sonic pistol]]   - [[Ion carbine]]   - [[Lanvarok]]   - [[Needler - Legends\|Needler]]   - [[Pulse-wave blaster\|Pulse-wave pistol]]   - [[Pulse-wave rifle]]   - [[Repeating blaster carbine]]   - [[Ripper (weapon)\|Ripper]]   - [[Sonic disruptor]]   - [[Sonic pistol]]   - [[Sonic rifle]] - [[Sith poison]] - [[Sith talisman - Legends\|Sith talisman]] - [[Tremor cell]] |
+| - [[Armor - Legends\|Armor]]   - [[Armor accessory\|Armor reinforcement]]   - [[Personal energy shield - Legends\|Energy shield]]   - [[Reinforced fiber armor\|Fiber armor]]   - [[Light battle armor]]   - [[Matrix armor]]   - [[Mesh armor]]   - [[Powered battle armor]]   - [[Powered heavy battle armor]]   - [[Powered light battle armor]]   - [[Weave armor]] - [[Beam splitter - Legends\|Beam splitter]] - [[Durasteel bonding]] - [[Enhanced energy cell\|Enhanced energy projector]] - [[Grenade - Legends\|Grenade]]   - [[Adhesive grenade]]   - [[CryoBan grenade - Legends\|CryoBan grenade]] - [[Category - Cybernetics\|Implant]]   - [[Bio-stabilizer implant]]   - [[Cardio package\|Cardio Implant]]   - [[Combat implant]]   - [[Memory package\|Memory implant]]   - [[Nerve enhancement package\|Nerve reinforcement implant]]   - [[Health package\|Regenerative implant]]   - [[Advanced sensory implant\|Sensory implant]] - [[Hair trigger - Legends\|Hair trigger]] - [[Category - Headgear\|Headgear]]   - [[Aural amplifier]]   - [[Computer interface visor]]   - [[Demolition sensor]]   - [[Mechanical interface visor]]   - [[Medical interface visor]]   - [[Motion detection goggles\|Motion sensing visor]]   - [[Neural band]]   - [[Stealth field generator - Legends\|Stealth field generator]]   - [[Vacuum mask]] - [[Improved energy cell]] | - [[Lightsaber - Legends\|Lightsaber]]   - [[Bondar]] [[Crystal - Legends\|crystal]]   - [[Firkrann]] [[Crystal - Legends\|crystal]]   - [[Jenruax\|Jenraux]] [[Crystal - Legends\|crystal]]   - [[Opila]] [[Crystal - Legends\|crystal]]   - [[Phond]] [[Crystal - Legends\|crystal]]   - [[Rubat]] [[Crystal - Legends\|crystal]]   - [[Sigil]] [[Crystal - Legends\|crystal]]   - [[Solari crystal - Legends\|Solari crystal]] [[Crystal - Legends\|crystal]] - [[Lightfoil - Legends\|Lightfoil]] - [[Melee weapon - Legends\|Melee weapons]]   - [[Arg'garok - Legends\|Arg'garok]]   - [[Fira]]   - [[Shockstaff - Legends\|Shockstaff]]   - [[Short sword]]   - [[Shyarn]]   - [[Vibroblade - Legends\|Vibroblade]]   - [[Zhaboka - Legends\|Zhaboka]] - [[Mesh underlay]] - Personal weapons   - [[Assault blaster rifle]]   - [[Systech aural blaster\|Aurial blaster]]   - [[Carbonite gun\|Carbonite rifle]]   - [[Commando special rifle]]   - [[Heavy sonic blaster\|Heavy sonic pistol]]   - [[Ion carbine]]   - [[Lanvarok]]   - [[Needler - Legends\|Needler]]   - [[Pulse-wave blaster\|Pulse-wave pistol]]   - [[Pulse-wave rifle]]   - [[Repeating blaster carbine]]   - [[Ripper (weapon)\|Ripper]]   - [[Sonic disruptor]]   - [[Sonic pistol]]   - [[Sonic rifle]] - [[Sith poison]] - [[Sith talisman - Legends\|Sith talisman]] - [[Tremor cell]] |
 | --- | --- |
 
 Miscellanea
@@ -170,14 +172,13 @@ Miscellanea
 ## Notes and references
 
 [^Wizards-1]: [*Knights of the Old Republic* Campaign Guide](https://web.archive.org/web/20080704013308/http://www.wizards.com/default.asp?x=starwars/article/KOTORguide) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/KOTORguide) is defunct)
-[^WotC-2]: [*Knights of the Old Republic* Campaign Guide](https://web.archive.org/web/20080704013308/http://www.wizards.com/default.asp?x=starwars/article/KOTORguide) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/KOTORguide) is defunct)
-[^Book-3]: *Knights of the Old Republic Campaign Guide*
-[^Miller-Campaign-4]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
+[^Book-2]: ***Knights of the Old Republic Campaign Guide***
+[^Miller-Campaign-3]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
 
 ## External links
 
 - [*Knights of the Old Republic* Campaign Guide](https://web.archive.org/web/20080704013308/http://www.wizards.com/default.asp?x=starwars/article/KOTORguide) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/KOTORguide) is defunct)
-- [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
+- [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
 
 In other languages
 

@@ -3,15 +3,15 @@ title: "Joshua Scott Chasez"
 aliases:
   - "JC Chasez"
 source: "https://starwars.fandom.com/wiki/Joshua_Scott_Chasez"
-revision: 15865780
-archived: 2026-12-02
+revision: 15904037
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Episode II Attack of the Clones actors]]"
 kind: "People"
 tags:
   - fandom/starwars
 ---
-‡ **Joshua Scott "JC" Chasez** is a musician and actor best known as a member of the boy band [NSYNC](https://en.wikipedia.org/wiki/NSYNC). Chasez was originally set to appear as a [[Jedi]] in the [[2002]] [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] alongside fellow band members [[Joey Fatone]] and [[Chris Kirkpatrick]], as well as Fatone's brother [[Steven Fatone]].[^EW1-1] However, Fatone later confirmed that their scene had been cut as a result of fan backlash. Despite this, [[Lucasfilm]] spokesperson [[Lynne Hale]] could not corroborate that their roles had been cut, stating it was ultimately the decision of director and franchise creator [[George Lucas]].[^E-2] Ultimately, Chasez's character and scene were not present in *Attack of the Clones*.[^EpII-3]
+**Joshua Scott Chasez** is a musician and actor best known as a member of the boy band [NSYNC](https://en.wikipedia.org/wiki/NSYNC). Chasez was originally set to appear as a [[Jedi]] in the [[2002]] [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] alongside fellow band members [[Joey Fatone]] and [[Chris Kirkpatrick]], as well as Fatone's brother [[Steven Fatone]].[^EW1-1] However, Fatone later confirmed that their scene had been cut as a result of fan backlash. Despite this, [[Lucasfilm]] spokesperson [[Lynne Hale]] could not corroborate that their roles had been cut, stating it was ultimately the decision of director and franchise creator [[George Lucas]].[^E-2] Ultimately, Chasez's character and scene were not present in *Attack of the Clones*.[^EpII-3]
 
 ## Works
 

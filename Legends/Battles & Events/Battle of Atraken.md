@@ -1,21 +1,21 @@
 ---
 title: "Battle of Atraken"
 source: "https://starwars.fandom.com/wiki/Battle_of_Atraken"
-revision: 15757958
-archived: 2026-12-02
+revision: 15904642
+archived: 2026-12-21
 categories:
   - "[[Category - Artificial disasters]]"
   - "[[Category - Battles of Atraken]]"
   - "[[Category - Campaigns in the Outer Rim Territories]]"
   - "[[Category - Campaigns of the Clone Wars]]"
   - "[[Category - Legends articles]]"
-counterpart: "[[Attack on Atraken]]"
+counterpart: "[[Fall of Atraken]]"
 continuity: "Legends"
 kind: "Battles & Events"
 tags:
   - fandom/starwars
 ---
-**Other version:** [[Attack on Atraken|Canon]]
+**Other version:** [[Fall of Atraken|Canon]]
 
 > [!infobox|battle350] Battle of Atraken
 > ![67BattleofAtrakenFinal|250](https://static.wikia.nocookie.net/starwars/images/7/75/67BattleofAtrakenFinal.jpg/revision/latest/scale-to-width-down/800)
@@ -37,7 +37,7 @@ tags:
 > ―[[Kaysil Verwood]]
 >
 
-The **Battle of Atraken**, also known as the **disaster of Atraken**[^PotG-1] and the **Atraken campaign**,[^TNEC-3] was one of the longest battles of the [[Clone Wars - Legends|Clone Wars]]. It resulted in the devastation of the [[Planet - Legends|planet]], rendering it uninhabitable.
+The **Battle of Atraken**,[^Insider-67-HN-2] also known as the **disaster of Atraken**,[^PotG-1] the **Death of Atraken**, or the **Atraken campaign**,[^TNEC-3] was one of the longest battles of the [[Clone Wars - Legends|Clone Wars]]. It resulted in the devastation of the [[Planet - Legends|planet]], rendering it uninhabitable.
 
 ## Background
 
@@ -55,14 +55,14 @@ The Battle of Atraken also proved to the Republic that it was impossible to wage
 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[Republic HoloNet News Core Edition 14 - 4 - 14|Republic HoloNet News Core Edition 14:4:14]]" — [[Star Wars Insider 67|*Star Wars Insider* 67]] (First appearance)
+   "[[Republic HoloNet News Core Edition 14 - 4 - 14|Republic HoloNet News Core Edition 14:4:14]]" — [[Star Wars Insider 67|*Star Wars Insider* 67]] (First appearance) (First identified as Battle of Atraken)
 - *[[Coruscant Nights I - Jedi Twilight|Coruscant Nights I: Jedi Twilight]]* (Mentioned only)
 
 ## Sources
 
 - *[[Planets of the Galaxy, Volume Two]]* (First mentioned)
 - *[[The Star Wars Planets Collection]]*
-- *[[The New Essential Chronology]]*
+- *[[The New Essential Chronology]]* (First identified as Death of Atraken and Atraken campaign)
 - *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
 - *[[The Essential Atlas]]*
 
@@ -81,4 +81,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Batalla_de_Atraken)
 
 - Related categories:
-- Battles of the Battle of Atraken
+- [[Category - Battles of the Battle of Atraken|Battles of the Battle of Atraken]]

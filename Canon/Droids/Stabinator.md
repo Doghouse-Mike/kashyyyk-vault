@@ -1,8 +1,8 @@
 ---
 title: "Stabinator"
 source: "https://starwars.fandom.com/wiki/Stabinator"
-revision: 14256719
-archived: 2026-12-03
+revision: 15906097
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids of the Hutt Clan]]"
@@ -33,7 +33,7 @@ tags:
 > ―Stabinator, in the Smuggler's Guide
 >
 
-**Stabinator** was a modified [[Mark VII gladiator droid]] who worked for the [[Grakkus Arena]] around [[0 ABY]] and had 15 clean kills on the Wumpo circuit using a power lance. Stabinator was [[Manumission|manumitted]] after a slave uprising instigated by [[Wrollanppf]]. The [[Droid|droid]] later recounted the happenings in an interview included in [[Maz Kanata]]'s [[Smuggler's Guide]].[^Smugglers-Guide-1]
+**Stabinator** was a modified [[Mark VII gladiator droid]] who worked for the [[Grakkus Arena]] around [[0 ABY]] and had 15 clean kills on the [[Wumpo circuit]] using a [[Power lance (2)|power lance]]. Stabinator was [[Manumission|manumitted]] after a slave uprising instigated by [[Wrollanppf]]. The [[Droid|droid]] later recounted the happenings in an interview included in [[Maz Kanata]]'s [[Smuggler's Guide]].[^Smugglers-Guide-1]
 
 ## Behind the scenes
 

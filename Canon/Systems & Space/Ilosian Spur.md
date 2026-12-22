@@ -1,8 +1,8 @@
 ---
 title: "Ilosian Spur"
 source: "https://starwars.fandom.com/wiki/Ilosian_Spur"
-revision: 15711003
-archived: 2026-12-02
+revision: 15906214
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hutt Space hyperlanes]]"
@@ -27,11 +27,11 @@ tags:
 > | Transit points | Bimmisaari - [[Boz Pity system\|Boz Pity]] - [[Alee system\|Alee]] - [[Tal Nami system\|Tal Nami]] - Ilos Minor[^YouTube-1] |
 > | Junctions | • [[Lesser Lantillian Route]][^YouTube-1]<br>• [[Pabol Sleheyron]][^YouTube-1] |
 
-The **Ilosian Spur** was a [[Hyperspace route|hyperspace route]] that linked the [[Lesser Lantillian Route]][^YouTube-1] in the [[Mid Rim Territories]][^Appendix-2] with the [[Pabol Sleheyron]] route in [[Hutt Space]]. It branched off the Lesser Lantillian Route at the [[Bimmisaari system]],[^YouTube-1] located in the [[Halla sector]][^Appendix-2] and [[Kashyyyk Region]] in grid square R-9 of the [[Standard Galactic Grid]], and passed through the [[Boz Pity system]][^YouTube-1] in the same [[Sector|sector]][^Appendix-2] and region but in grid square S-9. It then returned to square R-9 and entered Hutt Space, connecting to the [[Alee system]] and the [[Tal Nami system]], before reaching the [[Ilos Minor system]] on the Pabol Sleheyron in grid square R-10.[^YouTube-1]
+The **Ilosian Spur** was a [[Hyperspace route|hyperspace route]] that linked the [[Lesser Lantillian Route]][^YouTube-1] in the [[Mid Rim Territories]][^Appendix-2] with the [[Pabol Sleheyron]] route in [[Hutt Space]]. It branched off the Lesser Lantillian Route at the [[Bimmisaari system]],[^YouTube-1] located in the [[Halla sector]][^Appendix-2] and [[Kashyyyk Region]] in grid square R-9 of the [[Standard Galactic Grid]], and passed through the [[Boz Pity system]][^YouTube-1] in the same [[Sector|sector]][^Appendix-2] and region but in grid square S-9. It then returned to square R-9 and entered Hutt Space, connecting to the [[Alee system]] and the [[Tal Nami system]] before reaching the [[Ilos Minor system]] on the Pabol Sleheyron in grid square R-10.[^YouTube-1]
 
 ## Behind the scenes
 
-In the current *[[Star Wars]]* [[Canon|canon]], Ilosian Spur was mentioned in "Meet the Hutts: The Galaxy's Biggest Crime Lords," a video in the *[[Star Wars - Galaxy Guide|Star Wars: Galaxy Guide]]* series published on the official *Star Wars* [YouTube](https://en.wikipedia.org/wiki/YouTube) channel on [[September 16]], [[2026]]. It reused a map showing the Ilosian Spur[^YouTube-1] that had been created by the artist [[Modi]] for *[[The Essential Atlas]]*, a [[2009]] reference book written by [[Jason Fry]] and [[Daniel Wallace]] that marked the first mention of the **route** in the [[Star Wars Legends|*Star Wars* Legends]] continuity.[^TEA-3]
+In the current *[[Star Wars]]* [[Canon|canon]], the Ilosian Spur was mentioned in "Meet the Hutts: The Galaxy's Biggest Crime Lords," a video in the *[[Star Wars - Galaxy Guide|Star Wars: Galaxy Guide]]* series published on the official *Star Wars* [YouTube](https://en.wikipedia.org/wiki/YouTube) channel on [[September 16]], [[2026]]. It reused a map showing the Ilosian Spur[^YouTube-1] that had been created by the artist [[Modi]] for *[[The Essential Atlas]]*, a [[2009]] reference book written by [[Jason Fry]] and [[Daniel Wallace]] that marked the first mention of the [[Ilosian Spur - Legends|route]] in the [[Star Wars Legends|*Star Wars* Legends]] continuity.[^TEA-3]
 
 ## Sources
 
@@ -44,4 +44,4 @@ In the current *[[Star Wars]]* [[Canon|canon]], Ilosian Spur was mentioned in "M
 [^TEA-3]: *[[The Essential Atlas]]*
 
 - Related categories:
-- Locations along the Ilosian Spur
+- [[Category - Locations along the Ilosian Spur|Locations along the Ilosian Spur]]

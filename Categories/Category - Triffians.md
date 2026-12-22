@@ -1,11 +1,24 @@
 ---
 title: "Category:Triffians"
+aliases:
+  - "Category:Triffians"
+source: "https://starwars.fandom.com/wiki/Category:Triffians"
+revision: 11958436
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Triffian culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Triffian - Legends|Triffians]].
 
-# Triffians
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Triffianer)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Triffians)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Triffianie)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Songs by Figrin D'an and the Modal Nodes"
+aliases:
+  - "Category:Songs by Figrin D'an and the Modal Nodes"
+source: "https://starwars.fandom.com/wiki/Category:Songs_by_Figrin_D'an_and_the_Modal_Nodes"
+revision: 6076588
+archived: 2026-12-22
+categories:
+  - "[[Category - Songs by artist]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Songs by Figrin D'an and the Modal Nodes
+This category is for songs by the band [[Figrin D'an and the Modal Nodes - Legends|Figrin D'an and the Modal Nodes]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

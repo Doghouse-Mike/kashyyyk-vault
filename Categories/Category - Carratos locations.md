@@ -1,11 +1,17 @@
 ---
 title: "Category:Carratos locations"
+aliases:
+  - "Category:Carratos locations"
+source: "https://starwars.fandom.com/wiki/Category:Carratos_locations"
+revision: 15672723
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Carratos locations
+This category is for locations on the [[Planet - Legends|planet]] [[Carratos]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

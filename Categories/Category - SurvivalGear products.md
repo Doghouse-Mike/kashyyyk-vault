@@ -1,11 +1,16 @@
 ---
 title: "Category:SurvivalGear products"
+aliases:
+  - "Category:SurvivalGear products"
+source: "https://starwars.fandom.com/wiki/Category:SurvivalGear_products"
+revision: 10744555
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# SurvivalGear products
+This category is for products from [[SurvivalGear - Legends|SurvivalGear]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,17 +1,24 @@
 ---
 title: "Category:Holorecorders"
+aliases:
+  - "Category:Holorecorders"
+source: "https://starwars.fandom.com/wiki/Category:Holorecorders"
+revision: 15629393
+archived: 2026-12-21
+categories:
+  - "[[Category - Holographic technology]]"
+  - "[[Category - Visual sensors]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Holorecorders
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (10)
+## Pages in this category (11)
 
 - [[BX-333 Biorecorder]]
+- [[Category - Holocameras|Category:Holocameras]]
 - [[CX-3.1 hologram recorder]]
 - [[Experimental Holorecording Macrobinoculars]]
 - [[Holographic recording mode]]

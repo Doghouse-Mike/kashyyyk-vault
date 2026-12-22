@@ -1,11 +1,17 @@
 ---
 title: "Category:Otoh Gunga locations"
+aliases:
+  - "Category:Otoh Gunga locations"
+source: "https://starwars.fandom.com/wiki/Category:Otoh_Gunga_locations"
+revision: 15680629
+archived: 2026-12-22
+categories:
+  - "[[Category - Naboo locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Otoh Gunga locations
+Locations in [[Otoh Gunga - Legends|Otoh Gunga]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

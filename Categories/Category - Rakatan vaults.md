@@ -1,11 +1,16 @@
 ---
 title: "Category:Rakatan vaults"
+aliases:
+  - "Category:Rakatan vaults"
+source: "https://starwars.fandom.com/wiki/Category:Rakatan_vaults"
+revision: 14211141
+archived: 2026-12-22
+categories:
+  - "[[Category - Rakata culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rakatan vaults
+This category is for vaults constructed by the [[Rakata - Legends|Rakata]] [[Species - Legends|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

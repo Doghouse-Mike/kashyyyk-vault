@@ -3,8 +3,8 @@ title: "Senate Murders"
 aliases:
   - "Star Wars: The Clone Wars: Senate Murders"
 source: "https://starwars.fandom.com/wiki/Senate_Murders"
-revision: 15831960
-archived: 2026-12-03
+revision: 15904824
+archived: 2026-12-21
 categories:
   - "[[Category - 2010 releases]]"
   - "[[Category - Canon media]]"
@@ -230,7 +230,7 @@ Canon miscellanea
 
 Legends miscellanea
 
-| - [[Bacta - Legends\|Bacta]] (In flashback(s)) - [[Blood - Legends\|Blood]] (Mentioned only) - [[Cargo container - Legends\|Cargo container]] - [[Death - Legends\|Death]] - [[Funeral - Legends\|Funeral]] - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] - [[Heart - Legends\|Heart]] (Mentioned only) - [[Poison - Legends\|Poison]] (Mentioned only) - [[Politics - Legends\|Politics]] - [[Reduced military spending bill - Legends\|Reduced military spending bill]] (First appearance) - [[Rodese - Legends\|Rodese]] - [[Speaker's staff - Legends\|Speaker's staff]] - [[Wine - Legends\|Wine]]   - [[Domaine de la Maison sur le Lac - Legends\|Domaine de la Maison sur le Lac]] (First appearance) - [[Writing - Legends\|Writing]]   - [[Aurebesh - Legends\|Aurebesh]]   - [[High Galactic - Legends\|High Galactic]] |
+| - [[Bacta - Legends\|Bacta]] (In flashback(s)) - [[Blood - Legends\|Blood]] (Mentioned only) - [[Cargo container - Legends\|Cargo container]] - [[Clothing - Legends\|Clothing]]   - [[Hat - Legends\|Hat]]     - [[Kuati turban]] - [[Death - Legends\|Death]] - [[Funeral - Legends\|Funeral]] - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] - [[Heart - Legends\|Heart]] (Mentioned only) - [[Poison - Legends\|Poison]] (Mentioned only) - [[Politics - Legends\|Politics]] - [[Reduced military spending bill - Legends\|Reduced military spending bill]] (First appearance) - [[Rodese - Legends\|Rodese]] - [[Speaker's staff - Legends\|Speaker's staff]] - [[Wine - Legends\|Wine]]   - [[Domaine de la Maison sur le Lac - Legends\|Domaine de la Maison sur le Lac]] (First appearance) - [[Writing - Legends\|Writing]]   - [[Aurebesh - Legends\|Aurebesh]]   - [[High Galactic - Legends\|High Galactic]] |
 | --- |
 
 ## Sources

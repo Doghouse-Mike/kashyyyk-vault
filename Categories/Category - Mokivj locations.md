@@ -1,11 +1,22 @@
 ---
 title: "Category:Mokivj locations"
+aliases:
+  - "Category:Mokivj locations"
+source: "https://starwars.fandom.com/wiki/Category:Mokivj_locations"
+revision: 15135962
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Pacanth Reach locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Mokivj]].
 
-# Mokivj locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Mokivj)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

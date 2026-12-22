@@ -1,8 +1,8 @@
 ---
 title: "BN-4UC GTN Access Droid"
 source: "https://starwars.fandom.com/wiki/BN-4UC_GTN_Access_Droid"
-revision: 15795959
-archived: 2026-12-02
+revision: 15905910
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Secretary droid models]]"
@@ -20,9 +20,9 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Product line | BN-series[^BN-1] |
-> | Class | [[Galactic Trade Network]] access droid[^TOR-2] |
+> | Class | [[Galactic Trade Network - Legends\|Galactic Trade Network]] access droid[^TOR-2] |
 
-The **BN-4UC GTN Access Droid** was a model of [[Galactic Trade Network]] access droid which was around during the [[Third Galactic War]].[^TOR-2]
+The **BN-4UC GTN Access Droid** was a model of [[Galactic Trade Network - Legends|Galactic Trade Network]] access droid which was around during the [[Third Galactic War]].[^TOR-2]
 
 ## Behind the scenes
 

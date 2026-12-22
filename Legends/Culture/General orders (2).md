@@ -3,8 +3,8 @@ title: "General orders"
 aliases:
   - "General orders"
 source: "https://starwars.fandom.com/wiki/General_orders"
-revision: 15140512
-archived: 2026-12-02
+revision: 15893671
+archived: 2026-12-21
 categories:
   - "[[Category - Laws]]"
   - "[[Category - Legends articles]]"
@@ -22,4 +22,4 @@ The **general orders** were the set of bylaws around which [[The Crucible]] slav
 
 ## External links
 
-- [*Star Wars: Knights of the Old Republic #46*](https://www.farawaypress.com/comics/swknights/swkotor46.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211193525/https://www.farawaypress.com/comics/swknights/swkotor46.html)) (as "general orders")
+- [*Star Wars: Knights of the Old Republic #46*](https://www.farawaypress.com/comics/swknights/swkotor46.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211193525/https://www.farawaypress.com/comics/swknights/swkotor46.html)) (as "general orders")

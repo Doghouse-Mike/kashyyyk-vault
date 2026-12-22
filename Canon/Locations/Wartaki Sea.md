@@ -1,8 +1,8 @@
 ---
 title: "Wartaki Sea"
 source: "https://starwars.fandom.com/wiki/Wartaki_Sea"
-revision: 15655804
-archived: 2026-12-03
+revision: 15896085
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Kashyyyk locations]]"
@@ -45,4 +45,5 @@ The **Wartaki Sea** was a [[Ocean|body]] of [[Salt|salt]] [[Water|water]] locate
 
 In other languages
 
+- [español](https://starwars.fandom.com/es/wiki/Mar_Wartaki)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%AF%E3%83%BC%E3%82%BF%E3%82%AD%E6%B5%B7)

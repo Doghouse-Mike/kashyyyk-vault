@@ -1,11 +1,17 @@
 ---
 title: "Category:Vultans"
+aliases:
+  - "Category:Vultans"
+source: "https://starwars.fandom.com/wiki/Category:Vultans"
+revision: 7682649
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vultans
+This category is for [[Vultan|Vultans]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

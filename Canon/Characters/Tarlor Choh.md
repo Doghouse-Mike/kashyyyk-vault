@@ -1,8 +1,8 @@
 ---
 title: "Tarlor Choh"
 source: "https://starwars.fandom.com/wiki/Tarlor_Choh"
-revision: 14499593
-archived: 2026-12-03
+revision: 15893751
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Males]]"
@@ -47,7 +47,7 @@ Tarlor Choh first appeared in [[A New Dawn (novel)|*A New Dawn*]], a novel writt
 
 ## Notes and references
 
-[^blog-1]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
+[^blog-1]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
 [^AND-2]: [[A New Dawn (novel)|*A New Dawn*]]
 
 In other languages

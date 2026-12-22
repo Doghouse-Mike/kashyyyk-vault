@@ -3,8 +3,8 @@ title: "Desperate Measures"
 aliases:
   - "Desperate Measures (short story)"
 source: "https://starwars.fandom.com/wiki/Desperate_Measures"
-revision: 15831916
-archived: 2026-12-02
+revision: 15895382
+archived: 2026-12-21
 categories:
   - "[[Category - 1996 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -104,4 +104,4 @@ Miscellanea
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%9B%E1%83%90%E1%83%9D_%E1%83%9B%E1%83%AA%E1%83%93%E1%83%94%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%9B%E1%83%90%E1%83%9D_%E1%83%96%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)

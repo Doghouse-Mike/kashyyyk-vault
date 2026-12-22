@@ -1,11 +1,17 @@
 ---
 title: "Category:Stealth suits"
+aliases:
+  - "Category:Stealth suits"
+source: "https://starwars.fandom.com/wiki/Category:Stealth_suits"
+revision: 15629404
+archived: 2026-12-22
+categories:
+  - "[[Category - Apparel by type]]"
+  - "[[Category - Stealth technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stealth suits
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

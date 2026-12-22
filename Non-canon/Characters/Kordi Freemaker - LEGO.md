@@ -3,8 +3,8 @@ title: "Kordi Freemaker/LEGO"
 aliases:
   - "Kordi Freemaker/LEGO"
 source: "https://starwars.fandom.com/wiki/Kordi_Freemaker/LEGO"
-revision: 15689557
-archived: 2026-12-02
+revision: 15900837
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Business owners and executives]]"
@@ -265,7 +265,7 @@ Working together, Kordi and Zander managed to trap Baash and Raam under a magnet
 
 Kordi and her siblings encounter the Rebel Alliance
 
-After Rowan used the Force to repair the Freemaker Garage and the *StarScavenger*, Kordi and Zander reluctantly agreed to support Rowan's plan to stop Naare by posing as the Emperor. Putting their plan into action, the Freemakers traveled on the *StarScavenger* to the galactic capital [[Coruscant]]. There, they [[Skirmish on Coruscant (Kyber Saber)|infiltrated]] the [[Imperial Palace]] through the sewers. On the way, she encountered a pair of stormtroopers. Instead of reasoning with them, she decided to chain them up. Meanwhile, Naare rebelled against the Emperor and returned to Coruscant to overthrow him with the reforged Kyber Saber. After infiltrating Rowan into the palace, Kordi and Zander retrieved Roger's head and returned to the *StarScavenger*.[^Return-of-the-Kyber-Saber-5]
+After Rowan used the Force to repair the Freemaker Garage and the *StarScavenger*, Kordi and Zander reluctantly agreed to support Rowan's plan to stop Naare by posing as the Emperor. Putting their plan into action, the Freemakers traveled on the *StarScavenger* to the galactic capital [[Coruscant]]. There, they [[Clash on Coruscant - LEGO|infiltrated]] the [[Imperial Palace]] through the sewers. On the way, she encountered a pair of stormtroopers. Instead of reasoning with them, she decided to chain them up. Meanwhile, Naare rebelled against the Emperor and returned to Coruscant to overthrow him with the reforged Kyber Saber. After infiltrating Rowan into the palace, Kordi and Zander retrieved Roger's head and returned to the *StarScavenger*.[^Return-of-the-Kyber-Saber-5]
 
 Zander and Kordi later used the *StarScavenger* to rescue several spectators including Wick Cooper who had been thrown from a platform by Naare for refusing to recognize her as Empress of the Galaxy. Later, the two siblings picked up their younger brother Rowan from the Imperial Palace after he escaped with the Kyber Saber. The Freemakers then fled on their ship through the sky lanes of Coruscant pursued by Imperial TIE fighters. Kordi and Rowan managed to escape by disguising the *StarScavenger* while Zander took out several TIEs with his [[Blazemaker Mark II]].[^Return-of-the-Kyber-Saber-5]
 

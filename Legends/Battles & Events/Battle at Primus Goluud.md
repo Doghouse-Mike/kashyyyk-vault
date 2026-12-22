@@ -1,8 +1,8 @@
 ---
 title: "Battle at Primus Goluud"
 source: "https://starwars.fandom.com/wiki/Battle_at_Primus_Goluud"
-revision: 15474103
-archived: 2026-12-02
+revision: 15905057
+archived: 2026-12-21
 categories:
   - "[[Category - Artificial disasters]]"
   - "[[Category - Battles in 5000 BBY]]"
@@ -77,7 +77,7 @@ With Daragon's coordinates in hand, Teta's forces followed Sadow back to the Sit
 
 ## Behind the scenes
 
-The Battle at Primus Goluud was an event occurring in [[Star Wars - Tales of the Jedi – The Fall of the Sith Empire|*Tales of the Jedi: The Fall of the Sith Empire*]], a story arc of the [[Star Wars - Tales of the Jedi (comic series)|*Tales of the Jedi*]] [[Star Wars comic books|comic book]] series, written by [[Kevin J. Anderson]] and released in [[1996]]. The battle took place over several pages of the arc's fourth issue, [[Tales of the Jedi – The Fall of the Sith Empire 4|*The Dogs of War*]].[^dogs-1] A galactic history entry in the in-game Codex of the [[Star Wars video games|video game]] *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* was the first to provide a name for the battle.[^TOR-5]
+The Battle at Primus Goluud is an event that occurrs in the [[Tales of the Jedi – The Fall of the Sith Empire 4|fourth issue]] of the [[Star Wars - Tales of the Jedi – The Fall of the Sith Empire|*The Fall of the Sith Empire*]] story arc of the [[Star Wars - Tales of the Jedi (comic series)|*Tales of the Jedi*]] [[Star Wars comic books|comic book]] series, written by [[Kevin J. Anderson]][^dogs-1] and published by [[Dark Horse Comics]] on [[September 17]], [[1997]].[^Dark-Horse-5] *[[The Essential Atlas]]* was the first source to provide a name for the battle[^TEA-6] and a galactic history entry in the in-game Codex of the [[Star Wars video games|video game]] *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* was the first source to identify the battle as the Battle at Primus Goluud.[^TOR-7]
 
 ## Appearances
 
@@ -92,14 +92,18 @@ The Battle at Primus Goluud was an event occurring in [[Star Wars - Tales of the
 ## Sources
 
 - *[[Star Wars Encyclopedia]]* (Indirect mention only)
-- [[The Essential Chronology (real-world book)|*The Essential Chronology*]] (Indirect mention only)
+- [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[The Dark Side Sourcebook]]* (Indirect mention only)
-- *[[The Complete Star Wars Encyclopedia]]*
+- *[[The New Essential Guide to Characters]]*
+- [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
+- *[[The New Essential Chronology]]*
+- *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
 - *[[The Essential Atlas]]* (First identified as Battle of Primus Goluud)
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
 
    [[Timeline 12 - The Great Hyperspace War|Timeline 12: The Great Hyperspace War]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history)) (Appears in hologram)
 - [[The Journal of Master Gnost-Dural (real-life book)|*The Journal of Master Gnost-Dural*]]
+- *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
 
 ## Notes and references
 
@@ -107,7 +111,9 @@ The Battle at Primus Goluud was an event occurring in [[Star Wars - Tales of the
 [^end-2]: [[Tales of the Jedi – The Fall of the Sith Empire 5|*Tales of the Jedi – The Fall of the Sith Empire* 5]]
 [^NEC-3]: *[[The New Essential Chronology]]*
 [^encounter-4]: [[Tales of the Jedi – The Fall of the Sith Empire 3|*Tales of the Jedi – The Fall of the Sith Empire* 3]]
-[^TOR-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Galactic History 28: The Battle at Primus Goluud"
+[^Dark-Horse-5]: [Dark Horse Comics: *The Fall of the Sith Empire* #4](https://www.darkhorse.com/Comics/95-302/Star-Wars-Tales-of-the-Jedi---The-Fall-of-the-Sith-Empire-4-of-5) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102113038/https://www.darkhorse.com/Comics/95-302/Star-Wars-Tales-of-the-Jedi---The-Fall-of-the-Sith-Empire-4-of-5))
+[^TEA-6]: *[[The Essential Atlas]]*
+[^TOR-7]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Galactic History 28: The Battle at Primus Goluud"
 
 | Great Hyperspace War · ( · 5000 BBY · ) · Galactic timeline · Previous: · Unification Wars (Koros) · ( · 5010 · – · 5000 BBY · ) · Next: · Post–Great Hyperspace War counterinvasion · (ca. · 5000 BBY · ) · Battles of the Great Hyperspace War · Coruscant · · · Koros Major · · · Kirrek · · · Primus Goluud · · · First Korriban · · · Second Korriban · · · Denarii Nova · Related topics and articles · Jori Daragon · · · Ludo Kressh · · · Memit Nadill · · · Odan-Urr · · · Naga Sadow · · · Sith Empire · · · Sith species | |
 | --- | --- |

@@ -1,15 +1,28 @@
 ---
 title: "Category:Transportation technology"
+aliases:
+  - "Category:Transportation technology"
+  - "Transportation"
+source: "https://starwars.fandom.com/wiki/Category:Transportation_technology"
+revision: 14840437
+archived: 2026-12-22
+categories:
+  - "[[Category - Technology by type]]"
+  - "[[Category - Travel]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for technology used in [[The galaxy - Legends|the galaxy]] for transportation.
 
-# Transportation technology
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%A0%E1%83%90%E1%83%9C%E1%83%A1%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%98%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ula%C5%9F%C4%B1m_teknolojisi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (121)
+## Pages in this category (133)
 
 - [[3224]]
 - [[3224 - Legends|3224/Legends]]
@@ -32,6 +45,18 @@ tags:
 - [[Cargo shunt]]
 - [[Cargo tube]]
 - [[Cargo-lifting arm]]
+- [[Category - Air transportation technology|Category:Air transportation technology]]
+- [[Category - Antigrav technology|Category:Antigrav technology]]
+- [[Category - Cargo container classes|Category:Cargo container classes]]
+- [[Category - Cargo containers|Category:Cargo containers]]
+- [[Category - Hyperspace technology|Category:Hyperspace technology]]
+- [[Category - Lifts|Category:Lifts]]
+- [[Category - Navigational technology|Category:Navigational technology]]
+- [[Category - Rakata transporters|Category:Rakata transporters]]
+- [[Category - Sleds|Category:Sleds]]
+- [[Category - Star Temples|Category:Star Temples]]
+- [[Category - Tractor beams|Category:Tractor beams]]
+- [[Category - Vehicles|Category:Vehicles]]
 - [[Combat Umbrella]]
 - [[Credit tube]]
 - [[Current tube]]

@@ -1,11 +1,19 @@
 ---
 title: "Category:Gordian Reach hyperlanes"
+aliases:
+  - "Category:Gordian Reach hyperlanes"
+source: "https://starwars.fandom.com/wiki/Category:Gordian_Reach_hyperlanes"
+revision: 14869312
+archived: 2026-12-21
+categories:
+  - "[[Category - Gordian Reach locations]]"
+  - "[[Category - Outer Rim Territories hyperlanes]]"
+  - "[[Category - Trans-Hydian hyperlanes]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gordian Reach hyperlanes
+This category is for [[Hyperspace route|hyperlanes]] located exclusively in the [[Gordian Reach]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

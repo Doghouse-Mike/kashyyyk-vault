@@ -1,15 +1,29 @@
 ---
 title: "Category:Moons in the Outer Rim Territories"
+aliases:
+  - "Category:Moons in the Outer Rim Territories"
+source: "https://starwars.fandom.com/wiki/Category:Moons_in_the_Outer_Rim_Territories"
+revision: 15538489
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Outer Rim Territories]]"
+  - "[[Category - Moons by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Moons located within the [[Outer Rim Territories]].
 
-# Moons in the Outer Rim Territories
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Monde_des_%C3%84u%C3%9Feren_Randes)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lunas_de_los_Territorios_del_Borde_Exterior)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lunes_de_la_Bordure_Ext%C3%A9rieure)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%97%E1%83%95%E1%83%90%E1%83%A0%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (314)
+## Pages in this category (316)
 
 - [[3rd Moon]]
 - [[Aderalis]]
@@ -112,6 +126,7 @@ tags:
 - [[Hagamoor 3]]
 - [[Haroon]]
 - [[Hearts in Alignment]]
+- [[Hei 8]]
 - [[Hiit]]
 - [[Hiroth Besh]]
 - [[HS-197]]
@@ -275,6 +290,7 @@ tags:
 - [[Umnub]]
 - [[Uncovalor]]
 - [[Unidentified airless moon (Outer Rim)]]
+- [[Unidentified dead moon (Cron system)]]
 - [[Unidentified dead red moon]]
 - [[Unidentified moon (Arvel Skeen)]]
 - [[Unidentified moon (Farj system)]]

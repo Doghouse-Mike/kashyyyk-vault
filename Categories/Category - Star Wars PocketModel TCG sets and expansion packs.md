@@ -1,11 +1,18 @@
 ---
 title: "Category:Star Wars PocketModel TCG sets and expansion packs"
+aliases:
+  - "Category:Star Wars PocketModel TCG sets and expansion packs"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_PocketModel_TCG_sets_and_expansion_packs"
+revision: 15443565
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends card game sets and expansion packs]]"
+  - "[[Category - Legends miniatures games]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars PocketModel TCG sets and expansion packs
+Articles related to [[WizKids Games]]' *[[Star Wars PocketModel TCG]]* game.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

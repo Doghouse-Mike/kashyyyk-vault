@@ -5,8 +5,8 @@ aliases:
   - "Call to the Oblivion"
   - "Chapter 7: Call to the Oblivion"
 source: "https://starwars.fandom.com/wiki/Chapter_7:_Call_to_Oblivion"
-revision: 15831054
-archived: 2026-12-02
+revision: 15895517
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -151,7 +151,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix's star system]]       - [[Janix]]         - [[Janix city]]           - [[Banking District]]             - [[Nico Deemis' bank tower]]           - [[Buffo's Blurrg Burgers\|Boffo's Blurrg Burgers]] (Advertisement only)           - [[Janix Civil Defense HQ]]           - Northeast plaza (First mentioned)           - Sector Two-X (First identified as Sector Two-X)             - [[Maul's new safe house]]           - Sector Six (Mentioned only)           - Sector Eight (Mentioned only)           - Sector Ten (First appearance) |
+| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix star system]]       - [[Janix]]         - [[Janix city]]           - [[Banking District]]             - [[Nico Deemis' bank tower]]           - [[Buffo's Blurrg Burgers\|Boffo's Blurrg Burgers]] (Advertisement only)           - [[Janix Civil Defense HQ]]           - Northeast plaza (First mentioned)           - Sector Two-X (First identified as Sector Two-X)             - [[Maul's new safe house]]           - Sector Six (Mentioned only)           - Sector Eight (Mentioned only)           - Sector Ten (First appearance) |
 | --- |
 
 Organizations and titles
@@ -171,12 +171,12 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[Helmet]]   - [[Mandalorian armor]]   - [[Stormtrooper armor]]     - [[TK stormtrooper armor]] - [[Blaster]]   - [[Blaster pistol]]     - [[WESTAR line]]       - [[WESTAR-35 blaster pistol]]   - [[Blaster rifle]]     - [[Blaster carbine]]       - [[DC-15A blaster carbine]]       - [[GALAAR line]]         - [[GALAAR-15 blaster carbine]]   - [[Chaingun\|Gatling blaster]] - [[Cannon]]   - [[Laser cannon]] - [[Code cylinder]] - [[Comlink]] - [[Computer]] - [[Cybernetics]] - [[Datacard\|Data disk]] - [[Droid]] - [[Engine]]   - [[Sublight engine]] - [[Hologram]] - [[Holopuck]] - [[Laser]] - [[Lightsaber]]   - [[Darth Maul's double-bladed lightsaber]]   - [[Devon Izara's lightsaber]]   - [[Eeko-Dio Daki's lightsaber]]   - [[Eleventh Brother's lightsaber]]   - [[Marrok's lightsaber]] - [[Memory wipe]] (Mentioned only) - [[Missile launcher]] - [[Officer's disk]] - [[Vambrace]]   - [[Mandalorian vambrace]] |
+| - [[Armor]]   - [[Helmet]]   - [[Mandalorian armor]]   - [[Stormtrooper armor]]     - [[TK stormtrooper armor]] - [[Cannon]]   - [[Laser cannon]] - [[Code cylinder]] - [[Comlink]] - [[Computer]] - [[Cybernetics]] - [[Datacard\|Data disk]] - [[Droid]] - [[Emitter ring]] - [[Engine]]   - [[Sublight engine]] - [[Hologram]] - [[Holopuck]] - [[Laser]] - [[Memory wipe]] (Mentioned only) - [[Missile launcher]] - [[Officer's disk]] - [[Vambrace]]   - [[Mandalorian vambrace]] - [[Weapon]]   - [[Blaster]]     - [[Blaster pistol]]       - [[WESTAR line]]         - [[WESTAR-35 blaster pistol]]     - [[Blaster rifle]]       - [[Blaster carbine]]         - [[DC-15A blaster carbine]]         - [[GALAAR line]]           - [[GALAAR-15 blaster carbine]]     - [[Chaingun\|Gatling blaster]]   - [[Lightsaber]]     - [[Double-bladed lightsaber]]       - [[Double-bladed spinning lightsaber]]         - [[Eleventh Brother's lightsaber]]         - [[Marrok's lightsaber]]       - [[Darth Maul's double-bladed lightsaber]]     - [[Devon Izara's lightsaber]]     - [[Eeko-Dio Daki's lightsaber]] |
 | --- |
 
 Miscellanea
 
-| - [[Atmosphere]] - [[Bank]] - [[Beskar]] - [[Burger]] (mentioned in advertisement only; as "blurrger") - [[Cane]] - [[Cave]] - [[City]]   - [[Capital]] - [[Clothing]]   - [[Boot]]   - [[Cloak]]   - [[Glove]]   - [[Hat]]     - [[Imperial kepi]]   - [[Holster]]   - [[Imperial officer's uniform]]     - [[Rank insignia plaque]]   - [[Jacket]] - [[Cockpit]] - [[Currency]] (Indirect mention only)   - [[Galactic Credit Standard]] (Mentioned only) - [[Death]] - [[Ear]] - [[Entry ramp]] - [[Eye]] - [[Foodstuff]]   - [[Caf]] - [[The Force]]   - [[Force power]]     - [[Force jump]]     - [[Telekinesis]]       - [[Force Stasis]]       - [[Force push]]   - [[Force-sensitive]] - [[Gender]] - [[Hair]] - [[Holster]] - [[Language]]   - [[Galactic Basic Standard]]   - [[Writing]]     - [[Aurebesh]] - [[Lekku]] - [[Lightsaber combat]]   - [[Lightsaber duel]] - [[Limb]] - [[Map]] - [[Mouth]] - [[Nose]] - [[Planet]] - [[Plasma]] - [[Plastoid]] - [[Painting\|Poster]]   - *[[Visit Coruscant]]* - [[Time]]   - [[Standard day]] - [[Tattoo]] - [[Tooth]] - [[Trooper]] - [[Water]] |
+| - [[Atmosphere]] - [[Bank]] - [[Beskar]] - [[Burger]] (mentioned in advertisement only; as "blurrger") - [[Cane]] - [[Cave]] - [[City]]   - [[Capital]] - [[Clothing]]   - [[Belt]]     - [[Utility belt]]   - [[Boot]]   - [[Cloak]]   - [[Glove]]   - [[Hat]]     - [[Imperial kepi]]   - [[Holster]]   - [[Imperial officer's uniform]]     - [[Rank insignia plaque]]   - [[Jacket]] - [[Cockpit]] - [[Currency]] (Indirect mention only)   - [[Galactic Credit Standard]] (Mentioned only) - [[Death]] - [[Ear]] - [[Entry ramp]] - [[Eye]] - [[Foodstuff]]   - [[Caf]] - [[The Force]]   - [[Force power]]     - [[Force jump]]     - [[Telekinesis]]       - [[Force Stasis]]       - [[Force push]]   - [[Force-sensitive]] - [[Gender]] - [[Hair]] - [[Holster]] - [[Imperial crest]] - [[Language]]   - [[Galactic Basic Standard]]   - [[Writing]]     - [[Aurebesh]] - [[Lekku]] - [[Lightsaber combat]]   - [[Lightsaber duel]] - [[Limb]] - [[Map]] - [[Mouth]] - [[Nose]] - [[Planet]] - [[Plasma]] - [[Plastoid]] - [[Painting\|Poster]]   - *[[Visit Coruscant]]* - [[Time]]   - [[Standard day]] - [[Tattoo]] - [[Tooth]] - [[Trooper]] - [[Water]] |
 | --- |
 
 ## Sources

@@ -1,11 +1,17 @@
 ---
 title: "Category:Rodisar"
+aliases:
+  - "Category:Rodisar"
+source: "https://starwars.fandom.com/wiki/Category:Rodisar"
+revision: 12009954
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rodisar
+This category is for [[Rodisar]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

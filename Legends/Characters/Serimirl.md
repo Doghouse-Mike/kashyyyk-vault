@@ -1,8 +1,8 @@
 ---
 title: "Serimirl"
 source: "https://starwars.fandom.com/wiki/Serimirl"
-revision: 15784928
-archived: 2026-12-03
+revision: 15896980
+archived: 2026-12-21
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Individuals of unidentified species]]"
@@ -36,9 +36,9 @@ Eventually, Serimirl discovered members of the [[Alliance to Restore the Republi
 
 ## Biography
 
-"Serimirl," a [[Hutt - Legends|Hutt]] term commonly translated to "allegiant," was the adopted name of a young [[Near-Human|near-Human]] criminal. An individual of mysterious origin, she was installed by the Hutt [[Crime lord - Legends|crime lord]] [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] as the head of his largest dummy company in the [[Outer Rim Territories - Legends|Outer Rim Territories]][^GG11-1] around [[2 BBY - Legends|2 BBY]].[^Date-2] The Hutt was later [[Death - Legends|killed]] at the [[Battle of the Great Pit of Carkoon]][^ROTJ-3] in [[4 ABY - Legends|4 ABY]].[^Date-2] Though the Hutt was killed by a [[Leia Organa Solo - Legends|member]] of the [[Alliance to Restore the Republic - Legends|Rebel Alliance]],[^ROTJ-3] Serimirl assumed that it was the work of a rival clan. Acting on what she assumed, Serimirl purged her organization of anyone who could potentially be a sympathizer to her rivals. When the purging concluded, Serimirl temporarily withdrew her organization to adopt a wait and see approach.[^GG11-1]
+"Serimirl," a [[Hutt - Legends|Hutt]] term commonly translated to "allegiant," was the adopted name of a young [[Near-Human|near-Human]] criminal. An individual of mysterious origin, she was installed by the Hutt [[Crime lord - Legends|crime lord]] [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] as the head of his largest dummy company in the [[Outer Rim Territories - Legends|Outer Rim Territories]][^GG11-1] around [[2 BBY - Legends|2 BBY]].[^Date-2] The Hutt was later [[Death - Legends|killed]] at the [[Battle of the Great Pit of Carkoon]][^ROTJ-3] in [[4 ABY - Legends|4 ABY]].[^Date-2] Though Jabba was killed by a [[Leia Organa Solo - Legends|member]] of the [[Alliance to Restore the Republic - Legends|Rebel Alliance]],[^ROTJ-3] Serimirl assumed that it was the work of a rival clan. Acting on what she assumed, Serimirl purged her organization of anyone who could potentially be a sympathizer to her rivals. When the purging concluded, Serimirl temporarily withdrew her organization to adopt a wait and see approach.[^GG11-1]
 
-The crime boss eventually learned that Jabba was killed by the members of the Rebel Alliance and vowed to enact revenge against those who had betrayed the Hutt's legacy by forming their own organizations, even though she was a hypocrite in doing exactly that.[^GG11-1] After the [[New Republic - Legends|New Republic]] was formed by the Alliance,[^HtE-4] Serimirl's vendetta against those Rebels disrupted the Republic governing on many of its [[Planet - Legends|worlds]]. Her direction led to the deaths of members of various Republic-allied governments, sowing mutual discontent and suspicion among the government's member worlds.[^GG11-1]
+The crime boss eventually learned that Jabba was killed by the members of the Rebel Alliance and vowed to enact revenge against those who had betrayed the Hutt's legacy by forming their own organizations, not recognizing the hypocrisy in her own actions.[^GG11-1] After the [[New Republic - Legends|New Republic's]] formation from the Alliance,[^HtE-4] Serimirl's vendetta against those Rebels disrupted the Republic governing on many of its [[Planet - Legends|worlds]]. Her direction led to the deaths of members of various Republic-allied governments, sowing mutual discontent and suspicion among the government's member worlds.[^GG11-1]
 
 ## Personality and traits
 

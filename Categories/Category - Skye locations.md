@@ -1,11 +1,22 @@
 ---
 title: "Category:Skye locations"
+aliases:
+  - "Category:Skye locations"
+source: "https://starwars.fandom.com/wiki/Category:Skye_locations"
+revision: 14928285
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Varada sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Skye - Legends|Skye]].
 
-# Skye locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Skye)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:World Devastators"
+aliases:
+  - "Category:World Devastators"
+source: "https://starwars.fandom.com/wiki/Category:World_Devastators"
+revision: 14120095
+archived: 2026-12-22
+categories:
+  - "[[Category - Battle droids]]"
+  - "[[Category - Imperial Department of Military Research products]]"
+  - "[[Category - Starship superweapons]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# World Devastators
+This category is for [[World Devastator|World Devastators]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

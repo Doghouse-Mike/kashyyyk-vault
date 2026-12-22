@@ -1,11 +1,17 @@
 ---
 title: "Category:Years in the pre-Republic era"
+aliases:
+  - "Category:Years in the pre-Republic era"
+source: "https://starwars.fandom.com/wiki/Category:Years_in_the_pre-Republic_era"
+revision: 15463313
+archived: 2026-12-22
+categories:
+  - "[[Category - Pre-Republic]]"
+  - "[[Category - Years by chronological era - Legends]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Years in the pre-Republic era
+This category is for years in the [[Pre-Republic era|pre-Republic era]] (—[[25,053 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

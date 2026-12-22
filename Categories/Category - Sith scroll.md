@@ -1,11 +1,16 @@
 ---
 title: "Category:Sith scroll"
+aliases:
+  - "Category:Sith scroll"
+source: "https://starwars.fandom.com/wiki/Category:Sith_scroll"
+revision: 13214559
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith books and documents]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith scroll
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

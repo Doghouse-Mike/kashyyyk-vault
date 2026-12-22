@@ -1,20 +1,30 @@
 ---
 title: "Category:Albanin sector locations"
+aliases:
+  - "Category:Albanin sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Albanin_sector_locations"
+revision: 14894992
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Albanin sector locations
+Locations in the [[Albanin sector - Legends|Albanin sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (32)
+## Pages in this category (34)
 
 - [[Barab system]]
 - [[Barab system - Legends|Barab system/Legends]]
 - [[Blaudu Octus]]
 - [[Blaudu Sextus]]
+- [[Category - Barab system locations|Category:Barab system locations]]
+- [[Category - Daluuj locations|Category:Daluuj locations]]
 - [[Clantaano III]]
 - [[Clantaano system]]
 - [[Clantaano system - Legends|Clantaano system/Legends]]

@@ -1,11 +1,17 @@
 ---
 title: "Category:Axil Research Station locations"
+aliases:
+  - "Category:Axil Research Station locations"
+source: "https://starwars.fandom.com/wiki/Category:Axil_Research_Station_locations"
+revision: 15409593
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations in the galaxy]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Axil Research Station locations
+This category is for locations on the [[Axil Research Station]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

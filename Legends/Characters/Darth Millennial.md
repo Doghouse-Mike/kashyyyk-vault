@@ -4,8 +4,8 @@ aliases:
   - "Darth Millenial"
   - "Millennial"
 source: "https://starwars.fandom.com/wiki/Darth_Millennial"
-revision: 15791537
-archived: 2026-12-02
+revision: 15894208
+archived: 2026-12-21
 categories:
   - "[[Category - Banite Sith]]"
   - "[[Category - Darths]]"
@@ -74,7 +74,7 @@ Millennial's existence was known to the [[New Jedi Order]],[^Ascension-8] and, a
 
 Millennial was not one to blindly follow his superiors and questioned everything he was taught, formulating his own opinions. He saw strength in numbers and felt that the Sith would thrive under the Rule by the Strong. He felt that a leader should be the strongest of the group and that if another became stronger than the leader, he or she had the right to claim command for himself or herself. Millennial himself was a strong leader, as he persuaded many followers of the dark side to leave their respective orders and join him on Dromund Kaas.[^END-1]
 
-Millennial had great belief in himself and his abilities, particularly those that allowed him to see the future, and he thought that he was special enough to be chosen as the prophet of the will of the Force.[^Blog-10] But while Millennial was supremely confident in himself, he knew when to run and hide. After his and his Master's confrontations over how the Sith should be ruled escalated, he knew he was no match for her and went into hiding.[^JvS-6] Millennial was pale-skinned, with a black-and-silver-colored [[Hair - Legends|beard]]. He had two blue eyes and an yellow-colored third eye that was positioned in the center of his forehead.[^CSWE-2]
+Millennial had great belief in himself and his abilities, particularly those that allowed him to see the future, and he thought that he was special enough to be chosen as the prophet of the will of the Force.[^Blog-10] But while Millennial was supremely confident in himself, he knew when to run and hide. After his and his Master's confrontations over how the Sith should be ruled escalated, he knew he was no match for her and went into hiding.[^JvS-6] Millennial was pale-skinned, with a black-and-silver-colored [[Hair - Legends|beard]]. He had two blue eyes and a yellow-colored third eye that was positioned in the center of his forehead.[^CSWE-2]
 
 ## Powers and abilities
 

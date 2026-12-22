@@ -1,16 +1,29 @@
 ---
 title: "Category:Marvel Comics hardcover collections"
+aliases:
+  - "Category:Marvel Comics hardcover collections"
+source: "https://starwars.fandom.com/wiki/Category:Marvel_Comics_hardcover_collections"
+revision: 14213520
+archived: 2026-12-22
+categories:
+  - "[[Category - Comic hardcovers by publisher]]"
+  - "[[Category - Marvel Comics products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+*[[Star Wars]]* hardcover [[Star Wars comic books|comic-book]] collections from [[Marvel Comics]]
 
-# Marvel Comics hardcover collections
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Marvel_Comics-%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%92%E1%83%90%E1%83%A0%E1%83%A7%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%99%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (26)
 
+- [[Category - Canon Marvel Omnibus volumes|Category:Canon Marvel Omnibus volumes]]
+- [[Category - Legends Marvel Omnibus volumes|Category:Legends Marvel Omnibus volumes]]
 - [[Star Wars Vol. 1]]
 - [[Star Wars Vol. 2]]
 - [[Star Wars Vol. 3]]

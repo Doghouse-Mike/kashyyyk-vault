@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Keshiri bartender"
 source: "https://starwars.fandom.com/wiki/Unidentified_Keshiri_bartender"
-revision: 15776555
-archived: 2026-12-03
+revision: 15893679
+archived: 2026-12-21
 categories:
   - "[[Category - Bartenders]]"
   - "[[Category - Keshiri]]"
@@ -70,4 +70,4 @@ The bartender was created by [[John Jackson Miller]] for *[[Lost Tribe of the Si
 ## Notes and references
 
 [^sentinel-1]: *[[Lost Tribe of the Sith - Sentinel|Lost Tribe of the Sith: Sentinel]]*
-[^Faraway-2]: [*Star Wars: Lost Tribe of the Sith Part 6: Sentinel*](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith6.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211141720/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith6.html))
+[^Faraway-2]: [*Star Wars: Lost Tribe of the Sith Part 6: Sentinel*](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith6.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141720/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith6.html))

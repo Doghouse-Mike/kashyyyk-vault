@@ -3,8 +3,8 @@ title: "Khoonda plains"
 aliases:
   - "Khoonda Plains"
 source: "https://starwars.fandom.com/wiki/Khoonda_plains"
-revision: 13931934
-archived: 2026-12-02
+revision: 15899522
+archived: 2026-12-21
 categories:
   - "[[Category - Dantooine locations]]"
   - "[[Category - Legends articles]]"
@@ -18,7 +18,7 @@ tags:
 
 The Khoonda Plains.
 
-The **Khoonda plains** were the area on the [[Planet - Legends|planet]] [[Dantooine - Legends|Dantooine]] that were the location of the [[Matale estate]]—which later was rebuilt and came to be known as [[Khoonda]], the seat of the Dantooine government after the [[Jedi Civil War]]. The plains were near the [[Jedi Enclave]], and were the access point of the [[Crystal Cave (Dantooine)|crystal cave]]. During the [[First Jedi Purge]], the plains were the site of the [[Battle of Khoonda]]. The area was inhabited by [[Kinrath - Legends|kinrath]], [[Kath hound - Legends|kath hounds]] and [[Human - Legends|Humans]] from the nearby Khoonda settlement.
+The **Khoonda plains** were the area on the [[Planet - Legends|planet]] [[Dantooine - Legends|Dantooine]] that were the location of the [[Khoonda plains settlement|Matale estate]]—which later was rebuilt and came to be known as Khoonda, the seat of the Dantooine government after the [[Jedi Civil War]]. The plains were near the [[Jedi Enclave]], and were the access point of the [[Crystal Cave (Dantooine)|crystal cave]]. During the [[First Jedi Purge]], the plains were the site of the [[Battle of Khoonda]]. The area was inhabited by [[Kinrath - Legends|kinrath]], [[Kath hound - Legends|kath hounds]] and [[Human - Legends|Humans]] from the nearby Khoonda settlement.
 
 ## Appearances
 

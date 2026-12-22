@@ -1,11 +1,16 @@
 ---
 title: "Category:SpecForce Marines"
+aliases:
+  - "Category:SpecForce Marines"
+source: "https://starwars.fandom.com/wiki/Category:SpecForce_Marines"
+revision: 5042156
+archived: 2026-12-22
+categories:
+  - "[[Category - Alliance Special Forces personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# SpecForce Marines
+For all [[Marines (SpecForce)|SpecForce Marines]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Selkath"
 source: "https://starwars.fandom.com/wiki/Selkath"
-revision: 15718154
-archived: 2026-12-03
+revision: 15898161
+archived: 2026-12-21
 categories:
   - "[[Category - Aquatic sentient species]]"
   - "[[Category - Canon articles]]"
@@ -64,8 +64,7 @@ The Selkath first appeared in [[Star Wars Legends|*Star Wars* Legends]], in the 
 
 - ["Pursuit of Peace" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160917/https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide))
 - ["Padawan Lost" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/padawan-lost-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309154304/https://www.starwars.com/series/clone-wars/padawan-lost-episode-guide))
-
-   [Mantu](https://web.archive.org/web/20140531062157/http://starwars.com/explore/encyclopedia/characters/mantu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mantu) is defunct)
+- [Mantu](https://web.archive.org/web/20140531062157/http://starwars.com/explore/encyclopedia/characters/mantu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mantu) is defunct)
 - [[No Disintegrations (Fantasy Flight Games)|*No Disintegrations*]]
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 - *[[Solo - A Star Wars Story - Tales from Vandor|Solo: A Star Wars Story: Tales from Vandor]]*
@@ -81,7 +80,7 @@ The Selkath first appeared in [[Star Wars Legends|*Star Wars* Legends]], in the 
 
 [^Alien-Archive-1]: *[[Star Wars - Alien Archive|Star Wars: Alien Archive]]*
 [^PoP-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Pursuit of Peace]]"
-[^SWEman-3]:  [Mantu](https://web.archive.org/web/20140531062157/http://starwars.com/explore/encyclopedia/characters/mantu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mantu) is defunct)
+[^SWEman-3]: [Mantu](https://web.archive.org/web/20140531062157/http://starwars.com/explore/encyclopedia/characters/mantu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mantu) is defunct)
 [^Chewie-s-Day-Off-4]: ![IDWStarWarsAdventuresLogoSmaller|84](https://static.wikia.nocookie.net/starwars/images/d/db/IDWStarWarsAdventuresLogoSmaller.png/revision/latest/scale-to-width-down/800) "[[Chewie's Day Off]]" — [[Star Wars Adventures (2017) 14|*Star Wars Adventures* (2017) 14]]
 [^PoP-EG-5]: ["Pursuit of Peace" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160917/https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide))
 [^Manaan-6]: [Manaan](https://www.starwars.com/databank/manaan) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20160727121130/https://www.starwars.com/databank/manaan))
@@ -98,6 +97,7 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Selkath)
 - [français](https://starwars.fandom.com/fr/wiki/Selkath)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%94%E1%83%9A%E1%83%99%E1%83%90%E1%83%97%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Selkathowie)
 
 - Related categories:
-- Selkath
+- [[Category - Selkath|Selkath]]

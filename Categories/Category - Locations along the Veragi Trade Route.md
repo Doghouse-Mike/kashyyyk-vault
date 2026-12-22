@@ -1,15 +1,25 @@
 ---
 title: "Category:Locations along the Veragi Trade Route"
+aliases:
+  - "Category:Locations along the Veragi Trade Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Veragi_Trade_Route"
+revision: 15629792
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Veragi Trade Route]].
 
-# Locations along the Veragi Trade Route
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%94%E1%83%A0%E1%83%90%E1%83%92%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%9D_%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A8%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (55)
+## Pages in this category (62)
 
 - [[Agoliba-Tu system]]
 - [[Ahakista system - Legends|Ahakista system/Legends]]
@@ -31,6 +41,13 @@ tags:
 - [[Birgis]]
 - [[Birgis system]]
 - [[Birgis system - Legends|Birgis system/Legends]]
+- [[Category - Agoliba-Tu system locations|Category:Agoliba-Tu system locations]]
+- [[Category - Atterra system locations|Category:Atterra system locations]]
+- [[Category - Bimmiel system locations|Category:Bimmiel system locations]]
+- [[Category - Corvis Minor system locations|Category:Corvis Minor system locations]]
+- [[Category - Dantooine system locations|Category:Dantooine system locations]]
+- [[Category - Dubrillion system locations|Category:Dubrillion system locations]]
+- [[Category - Sernpidal system locations|Category:Sernpidal system locations]]
 - [[Chanceuxi]]
 - [[Ciutric IV]]
 - [[Ciutric system]]

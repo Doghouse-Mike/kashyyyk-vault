@@ -1,15 +1,29 @@
 ---
 title: "Category:Documents"
+aliases:
+  - "Category:Documents"
+source: "https://starwars.fandom.com/wiki/Category:Documents"
+revision: 14034459
+archived: 2026-12-21
+categories:
+  - "[[Category - Media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for in-universe articles, book, and documents.
 
-# Documents
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Dokumente)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Documentos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Documents)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Belgeler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (131)
+## Pages in this category (153)
 
 - [[032944]]
 - [[035762]]
@@ -34,6 +48,27 @@ tags:
 - [[Beyond Basic - Eleven Words that Unite a Galaxy|Beyond Basic: Eleven Words that Unite a Galaxy]]
 - [[Blacklist]]
 - [[Bounty Listing X489J2]]
+- [[Category - Alliance to Restore the Republic documents|Category:Alliance to Restore the Republic documents]]
+- [[Category - Articles and academic papers|Category:Articles and academic papers]]
+- [[Category - Books|Category:Books]]
+- [[Category - Catalogs|Category:Catalogs]]
+- [[Category - Datacards|Category:Datacards]]
+- [[Category - Doctrines|Category:Doctrines]]
+- [[Category - Educational courses and lectures|Category:Educational courses and lectures]]
+- [[Category - Imperial Communiques|Category:Imperial Communiques]]
+- [[Category - Intelligence reports and documents|Category:Intelligence reports and documents]]
+- [[Category - Journals and memoirs|Category:Journals and memoirs]]
+- [[Category - Law enforcement documents|Category:Law enforcement documents]]
+- [[Category - Legal documents|Category:Legal documents]]
+- [[Category - Manuals and instruction guides|Category:Manuals and instruction guides]]
+- [[Category - Maps|Category:Maps]]
+- [[Category - Military reports and documents|Category:Military reports and documents]]
+- [[Category - News articles and reports|Category:News articles and reports]]
+- [[Category - Political documents and media|Category:Political documents and media]]
+- [[Category - Publications and journals|Category:Publications and journals]]
+- [[Category - Religious codes and documents|Category:Religious codes and documents]]
+- [[Category - Reports and forms|Category:Reports and forms]]
+- [[Category - Travel guides|Category:Travel guides]]
 - [[Chasin Document]]
 - [[Chronicle]]
 - [[Chronicles of Lord Skaysh]]
@@ -83,6 +118,7 @@ tags:
 - [[Mas Amedda, Interrogation Note 254]]
 - [[Mecetti File]]
 - [[Memo of complaint regarding use of Imperial weaponry]]
+- [[Naga Sadow's treatise]]
 - [[Nav Guild release 5570.A6]]
 - [[Nav Guild release 5572.C5]]
 - [[Noble Curator's Code]]

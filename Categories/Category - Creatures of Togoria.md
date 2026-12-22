@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Togoria"
+aliases:
+  - "Category:Creatures of Togoria"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Togoria"
+revision: 7123617
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Taldot sector]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Togoria
+Creatures native to [[Togoria - Legends|Togoria]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

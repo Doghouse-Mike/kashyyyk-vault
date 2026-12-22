@@ -1,11 +1,17 @@
 ---
 title: "Category:Tendrannan sector locations"
+aliases:
+  - "Category:Tendrannan sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tendrannan_sector_locations"
+revision: 14909410
+archived: 2026-12-22
+categories:
+  - "[[Category - Cassander sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tendrannan sector locations
+This category is for locations in the [[Tendrannan sector - Legends|Tendrannan sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

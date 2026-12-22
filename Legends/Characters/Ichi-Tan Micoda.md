@@ -1,8 +1,8 @@
 ---
 title: "Ichi-Tan Micoda"
 source: "https://starwars.fandom.com/wiki/Ichi-Tan_Micoda"
-revision: 15801715
-archived: 2026-12-02
+revision: 15890119
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Jedi assault team members]]"
@@ -40,6 +40,7 @@ tags:
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [Jedi Casualties: Battle of Geonosis](https://web.archive.org/web/20100227232547/https://blogs.starwars.com/holocron/10) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/10) is defunct)
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - [Meet the Geonosis Jedi](https://www.starwars.com/news/meet-the-geonosis-jedi) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20181002035905/https://www.starwars.com/news/meet-the-geonosis-jedi))
 
 ## Notes and references

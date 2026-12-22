@@ -3,8 +3,8 @@ title: "Begol Toulin"
 aliases:
   - "Begol Reigel"
 source: "https://starwars.fandom.com/wiki/Begol_Toulin"
-revision: 15783138
-archived: 2026-12-02
+revision: 15904315
+archived: 2026-12-21
 categories:
   - "[[Category - Bothans]]"
   - "[[Category - Cut content from Star Wars Galaxies]]"

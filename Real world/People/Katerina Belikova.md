@@ -4,8 +4,8 @@ aliases:
   - "Katerina Balikova"
   - "Ninja Jo"
 source: "https://starwars.fandom.com/wiki/Katerina_Belikova"
-revision: 15836028
-archived: 2026-12-02
+revision: 15893046
+archived: 2026-12-21
 categories:
   - "[[Category - Cover artists]]"
 kind: "People"
@@ -69,3 +69,7 @@ tags:
 - Katerina Belikova ([@ninjajoart](https://www.facebook.com/ninjajoart)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([backup link](https://megalodon.jp/2026-0930-1755-41/https://www.facebook.com:443/ninjajoart))
 - Katerina Belikova ([@ninjajo\_art](https://instagram.com/ninjajo_art)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-0930-1802-25/https://www.instagram.com:443/ninjajo_art))
 - [Ninja Jo Art](https://www.youtube.com/c/NinjaJoArt) on [YouTube](https://www.youtube.com/) ([backup link](https://web.archive.org/web/20260516201627/https://www.youtube.com/c/NinjaJoArt))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Katerina_Belikova)

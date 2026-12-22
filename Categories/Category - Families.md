@@ -1,15 +1,31 @@
 ---
 title: "Category:Families"
+aliases:
+  - "Category:Families"
+source: "https://starwars.fandom.com/wiki/Category:Families"
+revision: 15191885
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals]]"
+  - "[[Category - Organizations by type]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for families of various individuals.
 
-# Families
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Familien)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Familias)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Familles)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9D%E1%83%AF%E1%83%90%E1%83%AE%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Aileler)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A1%D1%96%D0%BC%27%D1%97)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (626)
+## Pages in this category (644)
 
 - [[A]]
 - [[A'mari]]
@@ -85,6 +101,21 @@ tags:
 - [[Calrissian family - Legends|Calrissian family/Legends]]
 - [[Captison family]]
 - [[Carrick family]]
+- [[Category - Ammuud clans|Category:Ammuud clans]]
+- [[Category - Clans|Category:Clans]]
+- [[Category - Families by species|Category:Families by species]]
+- [[Category - Firevale's royal family|Category:Firevale's royal family]]
+- [[Category - Force-sensitive bloodlines|Category:Force-sensitive bloodlines]]
+- [[Category - Four great families|Category:Four great families]]
+- [[Category - Graf family|Category:Graf family]]
+- [[Category - Individuals by family|Category:Individuals by family]]
+- [[Category - Mandalorian clans|Category:Mandalorian clans]]
+- [[Category - Naboo families|Category:Naboo families]]
+- [[Category - Noble houses|Category:Noble houses]]
+- [[Category - Sith Empire families|Category:Sith Empire families]]
+- [[Category - Tambors|Category:Tambors]]
+- [[Category - Tribes|Category:Tribes]]
+- [[Category - Ugnaught clans|Category:Ugnaught clans]]
 - [[Chadkol Gee's family]]
 - [[Chas]]
 - [[Cheems family]]
@@ -369,6 +400,7 @@ tags:
 - [[Mish-ra]]
 - [[Momin's family]]
 - [[Motti family]]
+- [[Mox family]]
 - [[Muldoon family]]
 - [[Mundi family]]
 - [[Nakano Lash's family]]
@@ -466,6 +498,7 @@ tags:
 - [[Saresh family]]
 - [[Sarkhai royal family]]
 - [[Sebatyne nest]]
+- [[Semaj family]]
 - [[Senali Royal Family]]
 - [[Seville Family]]
 - [[Sha-kae]]
@@ -553,6 +586,7 @@ tags:
 - [[Trillot's brood]]
 - [[Tsuulo's family]]
 - [[Tull family]]
+- [[Tundra Dowmeia's family]]
 - [[Turhaya family]]
 - [[Twin]]
 - [[Twin - Legends|Twin/Legends]]

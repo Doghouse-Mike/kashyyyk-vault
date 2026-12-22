@@ -1,8 +1,8 @@
 ---
 title: "Electronic lock"
 source: "https://starwars.fandom.com/wiki/Electronic_lock"
-revision: 15882386
-archived: 2026-12-02
+revision: 15905110
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locking mechanisms]]"
@@ -25,6 +25,7 @@ tags:
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The Predators]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
+- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
 
 ## Sources

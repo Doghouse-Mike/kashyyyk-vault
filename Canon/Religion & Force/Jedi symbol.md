@@ -3,23 +3,26 @@ title: "Jedi symbol"
 aliases:
   - "Old Republic symbol"
 source: "https://starwars.fandom.com/wiki/Jedi_symbol"
-revision: 15813839
-archived: 2026-12-02
+revision: 15904608
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedi culture]]"
   - "[[Category - Stubs]]"
   - "[[Category - Symbols]]"
+counterpart: "[[Old Republic symbol - Legends]]"
 continuity: "Canon"
 kind: "Religion & Force"
 tags:
   - fandom/starwars
 ---
+**Other version:** [[Old Republic symbol - Legends|Legends]]
+
 ![The Jedi symbol of the Old Republic|250](https://static.wikia.nocookie.net/starwars/images/d/da/OldRepublicEmblem.svg/revision/latest)
 
 The Jedi symbol of the Old Republic
 
-The **Jedi symbol**, or **Old Republic symbol**[^ATOS-Gallery-1] was a stylized depiction of a bird rising up in the air, wings spread. This ancient symbol was used by the [[Jedi]] during the [[Old Republic-era|Old Republic]], and was used on [[Republic Medallion|medallions]], to honor heroes of the past who fought for peace and justice.[^Squadrons-2]
+The **Jedi symbol**, or **Old Republic symbol**[^ATOS-Gallery-1] was a stylized depiction of a bird rising up in the air, wings spread. This ancient symbol was used by the [[Jedi]] during the [[Age of the Old Republic|Old Republic]], and was used on [[Republic Medallion|medallions]], to honor heroes of the past who fought for peace and justice.[^Squadrons-2]
 
 ## Appearances
 

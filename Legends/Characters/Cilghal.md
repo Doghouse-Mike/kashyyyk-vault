@@ -6,8 +6,8 @@ aliases:
   - "Master Cilghal"
   - "Mistress Cilghal"
 source: "https://starwars.fandom.com/wiki/Cilghal"
-revision: 15797324
-archived: 2026-12-02
+revision: 15887246
+archived: 2026-12-21
 categories:
   - "[[Category - Darkmeld]]"
   - "[[Category - Females]]"
@@ -155,7 +155,7 @@ Despite her preference for healing and focusing on her Force powers, Master Cilg
 
 ## Behind the scenes
 
-Several sources misspell her name as **Clighal**.
+Several sources misspell her name as Clighal.
 
 ## Appearances
 

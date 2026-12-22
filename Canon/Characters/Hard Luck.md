@@ -1,8 +1,8 @@
 ---
 title: "Hard Luck"
 source: "https://starwars.fandom.com/wiki/Hard_Luck"
-revision: 15861767
-archived: 2026-12-02
+revision: 15893165
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Fathiers]]"
@@ -82,7 +82,7 @@ Later that night, with the help of the Countess, Lexo was able to break into [[S
 > ―Joris, to Lexo Sooger
 >
 
-Hard Luck was a gelded [[Gender|male]] fathier who running, so much so that Joris believed that he would run right off that track if he was given the chance. Luck also loved treats and would dance in place every time he saw Lula.[^Hear-Nothing-1] In 34 [['ABY-BBY' dating system|ABY]],[^Date-2] Hard Luck's hock joint was giving out, making him to weak to push back against Casual Retort.[^Hear-Nothing-1]
+Hard Luck was a gelded [[Gender|male]] fathier who loved running, so much so that Joris believed that he would run right off that track if he was given the chance. Luck also loved treats and would dance in place every time he saw Lula.[^Hear-Nothing-1] In 34 [['ABY-BBY' dating system|ABY]],[^Date-2] Hard Luck's hock joint was giving out, making him too weak to push back against Casual Retort.[^Hear-Nothing-1]
 
 ## Behind the scenes
 

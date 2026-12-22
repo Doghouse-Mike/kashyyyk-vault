@@ -1,11 +1,20 @@
 ---
 title: "Category:LEGO Star Wars: The Yoda Chronicles Mini Movies"
+aliases:
+  - "Category:LEGO Star Wars: The Yoda Chronicles Mini Movies"
+source: "https://starwars.fandom.com/wiki/Category:LEGO_Star_Wars:_The_Yoda_Chronicles_Mini_Movies"
+revision: 15562105
+archived: 2026-12-22
+categories:
+  - "[[Category - LEGO Star Wars - The Yoda Chronicles]]"
+  - "[[Category - Legends LEGO films]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+The Mini-Movies TV episodes in *[[LEGO Star Wars - The Yoda Chronicles|LEGO Star Wars: The Yoda Chronicles]].*
 
-# LEGO Star Wars: The Yoda Chronicles Mini Movies
+'
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

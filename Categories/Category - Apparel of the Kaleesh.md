@@ -1,11 +1,17 @@
 ---
 title: "Category:Apparel of the Kaleesh"
+aliases:
+  - "Category:Apparel of the Kaleesh"
+source: "https://starwars.fandom.com/wiki/Category:Apparel_of_the_Kaleesh"
+revision: 15295205
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by culture]]"
+  - "[[Category - Kaleesh culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Apparel of the Kaleesh
+[[Clothing]] and [[Armor|armor]] relating to the [[Kaleesh]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Prax Arms products"
+aliases:
+  - "Category:Prax Arms products"
+source: "https://starwars.fandom.com/wiki/Category:Prax_Arms_products"
+revision: 10591881
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Prax Arms products
+This category is for products from [[Prax Arms - Legends|Prax Arms]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

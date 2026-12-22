@@ -3,8 +3,8 @@ title: "Alkhara/Legends"
 aliases:
   - "Alkhara/Legends"
 source: "https://starwars.fandom.com/wiki/Alkhara/Legends"
-revision: 15793731
-archived: 2026-12-02
+revision: 15890033
+archived: 2026-12-21
 categories:
   - "[[Category - Crime lords]]"
   - "[[Category - Humans]]"
@@ -85,7 +85,7 @@ Alkhara was given a brief mention as a prior owner of Jabba the Hutt's palace in
 - *[[Inside the Worlds of Star Wars Trilogy]]*
 - [[Star Wars Battlefront II - Prima Official Game Guide|*Star Wars Battlefront II*: Prima Official Game Guide]]
 - [[CorSec Database A-G]] on the official *[[Star Wars Galaxies]]* website ([backup link](https://web.archive.org/web/20080209092829/http://starwarsgalaxies.station.sony.com/players/guides.vm?id=80112)) ([original site](http://starwarsgalaxies.station.sony.com/players/guides.vm?id=80112) is defunct)
-- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]]
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Tatooine – Jabba the Hutt's Palace]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

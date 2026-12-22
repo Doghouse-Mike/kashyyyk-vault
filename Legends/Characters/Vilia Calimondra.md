@@ -3,8 +3,8 @@ title: "Vilia Calimondra"
 aliases:
   - "Calimondra"
 source: "https://starwars.fandom.com/wiki/Vilia_Calimondra"
-revision: 15695696
-archived: 2026-12-03
+revision: 15893673
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -100,4 +100,4 @@ Vilia Calimondra makes her first appearance in [[John Jackson Miller]]'s first p
 [^Knight-Errant-novel-2]: [[Knight Errant (novel)|*Knight Errant*]]
 [^SWKE14-3]: [[Knight Errant - Escape 4|*Knight Errant: Escape* 4]]
 [^SWKE15-4]: [[Knight Errant - Escape 5|*Knight Errant: Escape* 5]]
-[^Faraway-Star-Wars-Knight-Errant-Deluge-2-5]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
+[^Faraway-Star-Wars-Knight-Errant-Deluge-2-5]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))

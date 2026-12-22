@@ -1,8 +1,8 @@
 ---
 title: "Delta 42"
 source: "https://starwars.fandom.com/wiki/Delta_42"
-revision: 15587442
-archived: 2026-12-02
+revision: 15885900
+archived: 2026-12-21
 categories:
   - "[[Category - Clone trooper pilots]]"
   - "[[Category - Legends articles]]"
@@ -35,7 +35,7 @@ tags:
 > ―RC-1138, to Delta 42
 >
 
-**Delta 42** was [[Delta Squad - Legends|Delta Squad's]] [[Low Altitude Assault Transport - Legends|LAAT]] [[Pilot - Legends|pilot]] who gave them various air support and extractions. They helped Delta Squad out of an exploding [[Core ship - Legends|Core ship]] on [[Geonosis - Legends|Geonosis]].[^SW-RC-2]
+**Delta 42**, or simply **Four-Two**, was [[Delta Squad - Legends|Delta Squad's]] [[Low Altitude Assault Transport - Legends|LAAT]] [[Pilot - Legends|pilot]] who gave them various air support and extractions. They helped Delta Squad out of an exploding [[Core ship - Legends|Core ship]] on [[Geonosis - Legends|Geonosis]].[^SW-RC-2]
 
 ## Behind the scenes
 

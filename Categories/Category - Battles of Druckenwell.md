@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Druckenwell"
+aliases:
+  - "Category:Battles of Druckenwell"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Druckenwell"
+revision: 12005494
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Doldur sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Druckenwell
+Battles, missions, conflicts, etc. on or around [[Druckenwell - Legends|Druckenwell]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

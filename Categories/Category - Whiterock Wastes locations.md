@@ -1,11 +1,17 @@
 ---
 title: "Category:Whiterock Wastes locations"
+aliases:
+  - "Category:Whiterock Wastes locations"
+source: "https://starwars.fandom.com/wiki/Category:Whiterock_Wastes_locations"
+revision: 5173281
+archived: 2026-12-22
+categories:
+  - "[[Category - Hoth locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Whiterock Wastes locations
+Locations in the [[Whiterock Wastes]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

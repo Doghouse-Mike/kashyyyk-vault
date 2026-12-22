@@ -1,15 +1,26 @@
 ---
 title: "Category:Survival gear"
+aliases:
+  - "Category:Survival gear"
+source: "https://starwars.fandom.com/wiki/Category:Survival_gear"
+revision: 11966050
+archived: 2026-12-22
+categories:
+  - "[[Category - Technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for survival gear.
 
-# Survival gear
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Equipo_de_supervivencia)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D_%E1%83%90%E1%83%A6%E1%83%AD%E1%83%A3%E1%83%A0%E1%83%95%E1%83%98%E1%83%9A%E1%83%9D%E1%83%91%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (99)
+## Pages in this category (107)
 
 - [[Adverse environment gear]]
 - [[Airtight fabric oversuit]]
@@ -21,6 +32,14 @@ tags:
 - [[Breath mask - Legends|Breath mask/Legends]]
 - [[Breathing tube]]
 - [[Breathing tube - Legends|Breathing tube/Legends]]
+- [[Category - Apparel for health and survival|Category:Apparel for health and survival]]
+- [[Category - Breath masks|Category:Breath masks]]
+- [[Category - Diving equipment|Category:Diving equipment]]
+- [[Category - Enviro-suits|Category:Enviro-suits]]
+- [[Category - Heating technology|Category:Heating technology]]
+- [[Category - Life support systems|Category:Life support systems]]
+- [[Category - Portable shelters|Category:Portable shelters]]
+- [[Category - Survival kits|Category:Survival kits]]
 - [[Climate regulator]]
 - [[Climate-regulating suit]]
 - [[Condenser unit]]

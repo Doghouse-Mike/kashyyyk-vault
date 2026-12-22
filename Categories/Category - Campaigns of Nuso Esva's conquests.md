@@ -1,11 +1,21 @@
 ---
 title: "Category:Campaigns of Nuso Esva's conquests"
+aliases:
+  - "Category:Campaigns of Nuso Esva's conquests"
+source: "https://starwars.fandom.com/wiki/Category:Campaigns_of_Nuso_Esva's_conquests"
+revision: 15536255
+archived: 2026-12-21
+categories:
+  - "[[Category - Campaigns by conflict]]"
+  - "[[Category - Nuso Esva's conquests]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for military campaigns of [[Nuso Esva's conquests]].
 
-# Campaigns of Nuso Esva's conquests
+> For battles, see [[Category - Battles of Nuso Esva's conquests|Category:Battles of Nuso Esva's conquests]].
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

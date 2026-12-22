@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Le jeu de rôle de la Guerre des Étoiles"
   - "Star Wars: Le jeu de role de la Guerre des Etoiles"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Le_jeu_de_rôle_de_la_Guerre_des_Étoiles"
-revision: 15809226
-archived: 2026-12-03
+revision: 15896825
+archived: 2026-12-21
 categories:
   - "[[Category - 1988 miscellaneous releases]]"
   - "[[Category - Casus Belli articles]]"
@@ -50,6 +50,11 @@ Characters
 Droid models
 
 | - [[Probe droid - Legends\|Probe droid]] |
+| --- |
+
+Locations
+
+| - Uvlyn sector (First mentioned) (First identified as Uvlyn Sector, Yvlyn Sector) |
 | --- |
 
 Organizations and titles

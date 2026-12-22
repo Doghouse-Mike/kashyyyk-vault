@@ -4,12 +4,11 @@ aliases:
   - "Shockstaff/Legends"
   - "Neural stinger"
 source: "https://starwars.fandom.com/wiki/Shockstaff/Legends"
-revision: 15368446
-archived: 2026-12-03
+revision: 15896948
+archived: 2026-12-21
 categories:
   - "[[Category - Electrostaffs]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Stun weaponry]]"
 counterpart: "[[Shockstaff]]"
 type: "Melee weapon"
 cost: "3,500 credits"

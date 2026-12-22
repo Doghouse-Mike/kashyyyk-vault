@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Knights of the Old Republic 48: Demon, Part 2"
   - "Star Wars: Knights of the Old Republic 48: Demon, Part 2"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_48"
-revision: 14809818
-archived: 2026-12-02
+revision: 15893653
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -129,7 +129,7 @@ Miscellanea
 - [Star Wars: Knights of the Old Republic #48 -- Demon part 2](https://www.darkhorse.com/Comics/16-136/Star-Wars-Knights-of-the-Old-Republic-48----Demon-part-2) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102071906/https://www.darkhorse.com/Comics/16-136/Star-Wars-Knights-of-the-Old-Republic-48----Demon-part-2))
 - [Star Wars: Knights of the Old Republic (2006) #48](https://www.marvel.com/comics/issue/54367/star_wars_knights_of_the_old_republic_2006_48) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20230217105430/https://www.marvel.com/comics/issue/54367/star_wars_knights_of_the_old_republic_2006_48))
 - [Miller Draws the Curtain on "KotOR"](https://www.cbr.com/miller-draws-the-curtain-on-kotor) on [*CBR*](https://en.wikipedia.org/wiki/Comic_Book_Resources) ([backup link](https://web.archive.org/web/20210125035924/https://www.cbr.com/miller-draws-the-curtain-on-kotor))
-- [*Star Wars: Knights of the Old Republic #48*](https://www.farawaypress.com/comics/swknights/swkotor48.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200306022126/https://www.farawaypress.com/comics/swknights/swkotor48.html))
+- [*Star Wars: Knights of the Old Republic #48*](https://www.farawaypress.com/comics/swknights/swkotor48.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200306022126/https://www.farawaypress.com/comics/swknights/swkotor48.html))
 
 In other languages
 

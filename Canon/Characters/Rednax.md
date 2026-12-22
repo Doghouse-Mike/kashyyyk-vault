@@ -1,8 +1,8 @@
 ---
 title: "Rednax"
 source: "https://starwars.fandom.com/wiki/Rednax"
-revision: 15818153
-archived: 2026-12-02
+revision: 15899207
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dugs]]"
@@ -73,5 +73,5 @@ In the "[[Star Wars Q&A|*Star Wars* Q&A]]" section of [[Star Wars Insider 66|*St
 [^Insider66-15]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Star Wars Q&A|*Star Wars* Q&A]]" — [[Star Wars Insider 66|*Star Wars Insider* 66]]
 [^SW-com-16]: [*Star Wars Insider* #66](https://web.archive.org/web/20050402023045/https://www.starwars.com/community/news/2003/02/news20030203.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2003/02/news20030203.html) is defunct)
 [^Holocron-17]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Mistaken Identities](https://web.archive.org/web/20090405061828/https://blogs.starwars.com/holocron/29) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/29) is defunct)
-[^Hazlett-18]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Scenes - Slyther Bushforb](https://web.archive.org/web/20120510054648/https://blogs.starwars.com/jSarek/6) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jSarek/6) is defunct)
+[^Hazlett-18]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Scenes - Slyther Bushforb](https://web.archive.org/web/20120510054648/https://blogs.starwars.com/jsarek/6) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/6) is defunct)
 [^jcf-19]: [Official "What's the Story?" Hyperspace Databank Feature Discussion](https://web.archive.org/web/20150915174927/http://boards.theforce.net/threads/official-whats-the-story-hyperspace-databank-feature-discussion.20434695/page-96) (post by kttch809) on the [[Jedi Council Forums]]' Literature board ([[March 27]], [[2008]])  ([original link](http://boards.theforce.net/posts/28246564) is obsolete)

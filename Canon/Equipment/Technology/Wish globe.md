@@ -1,8 +1,8 @@
 ---
 title: "Wish globe"
 source: "https://starwars.fandom.com/wiki/Wish_globe"
-revision: 15458751
-archived: 2026-12-03
+revision: 15893835
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Illumination devices]]"
@@ -28,7 +28,7 @@ tags:
 > | **Usage and history** | |
 > | Purpose | Lighting[^VE-1] |
 
-**Wish globes** were illumination devices that consisted of a black sphere with white veins sat in a transparent dish atop a tripod of golden legs.[^VE-1] In [[19 BBY]],[^Date-3] [[Senator]] [[Padmé Amidala Naberrie|Padmé Amidala]] of the [[Planet|planet]] [[Naboo]] had at least two wish globes in her [[Padmé's Apartment|apartment]] in the [[Senate apartment complex]] on the planet [[Coruscant]]. Each stood on a [[Glass|glass]] table between two chairs in one of the corners at the opposite end of the room to the doorway to Amidala's bedroom.[^ROTS-2]
+**Wish globes** were illumination devices that consisted of a [[Color|brown]] sphere with white veins sat in a transparent dish atop a tripod of golden legs.[^VE-1] In [[19 BBY]],[^Date-3] [[Senator]] [[Padmé Amidala Naberrie|Padmé Amidala]] of the [[Planet|planet]] [[Naboo]] had at least two wish globes in her [[Padmé's Apartment|apartment]] in the [[Senate apartment complex]] on the planet [[Coruscant]]. Each stood on a [[Glass|glass]] table between two chairs in one of the corners at the opposite end of the room to the doorway to Amidala's bedroom.[^ROTS-2]
 
 ## Behind the scenes
 

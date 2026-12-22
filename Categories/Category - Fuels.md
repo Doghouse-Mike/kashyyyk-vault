@@ -1,15 +1,25 @@
 ---
 title: "Category:Fuels"
+aliases:
+  - "Category:Fuels"
+source: "https://starwars.fandom.com/wiki/Category:Fuels"
+revision: 15629939
+archived: 2026-12-21
+categories:
+  - "[[Category - Energy technology]]"
+  - "[[Category - Products]]"
+  - "[[Category - Substances by use]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Fuels
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%AC%E1%83%95%E1%83%90%E1%83%95%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (62)
+## Pages in this category (63)
 
 - [[Abafar Fuel Blend]]
 - [[Accelerite]]
@@ -71,5 +81,6 @@ tags:
 - [[Tar-fuel]]
 - [[Tibanna]]
 - [[Tralgaria Fuel Blend]]
+- [[Tzeotine]]
 - [[Voyager III]]
 - [[Zylium 12]]

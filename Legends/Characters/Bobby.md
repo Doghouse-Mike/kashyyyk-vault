@@ -1,8 +1,8 @@
 ---
 title: "Bobby"
 source: "https://starwars.fandom.com/wiki/Bobby"
-revision: 15795988
-archived: 2026-12-02
+revision: 15889976
+archived: 2026-12-21
 categories:
   - "[[Category - Bear Clan]]"
   - "[[Category - Humans]]"
@@ -59,6 +59,10 @@ Bobby first appeared in the junior novelization of [[Star Wars - Episode II Atta
 - ![Yoda Chronicles mini logo|148](https://static.wikia.nocookie.net/starwars/images/9/95/Yoda_Chronicles_mini_logo.png/revision/latest/scale-to-width-down/800)
 
    *[[LEGO Star Wars - The Yoda Chronicles|LEGO Star Wars: The Yoda Chronicles]]* — "[[Escape from the Jedi Temple]]" (*[[LEGO Star Wars - The Yoda Chronicles|LEGO Star Wars: The Yoda Chronicles]]*)
+
+## Sources
+
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[Star Wars A–Z|Star Wars A–Z: Barc speeder–Bespin]] (Indirect mention only)
 
 ## Notes and references
 

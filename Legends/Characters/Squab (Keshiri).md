@@ -1,8 +1,8 @@
 ---
 title: "Squab (Keshiri)"
 source: "https://starwars.fandom.com/wiki/Squab_(Keshiri)"
-revision: 15788239
-archived: 2026-12-03
+revision: 15893731
+archived: 2026-12-21
 categories:
   - "[[Category - Enslaved individuals]]"
   - "[[Category - Keshiri]]"
@@ -137,4 +137,4 @@ Squab first appeared as a supporting, non-point-of-view character in [[John Jack
 [^Pandemonium-1]: [[Lost Tribe of the Sith - Pandemonium|*Lost Tribe of the Sith: Pandemonium*]] — *[[Star Wars - Lost Tribe of the Sith - The Collected Stories|Star Wars: Lost Tribe of the Sith: The Collected Stories]]*
 [^JJM-Email-2]: Email from [[John Jackson Miller]] on [[January 22]], [[2014]] — Used with permission
 [^Miller-email-conversation-2014-3]: Email from [[John Jackson Miller]] on [[January 26]], [[2013]] — Used with permission
-[^Collected-Stories-notes-4]: [Star Wars: Lost Tribe of the Sith - The Collected Stories](https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120704032111/https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html))
+[^Collected-Stories-notes-4]: [Star Wars: Lost Tribe of the Sith - The Collected Stories](https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120704032111/https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html))

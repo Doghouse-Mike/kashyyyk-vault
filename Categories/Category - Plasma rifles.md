@@ -1,11 +1,17 @@
 ---
 title: "Category:Plasma rifles"
+aliases:
+  - "Category:Plasma rifles"
+source: "https://starwars.fandom.com/wiki/Category:Plasma_rifles"
+revision: 10336264
+archived: 2026-12-22
+categories:
+  - "[[Category - Blaster rifles]]"
+  - "[[Category - Plasma weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plasma rifles
+[[Plasma rifle - Legends|Plasma rifles]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

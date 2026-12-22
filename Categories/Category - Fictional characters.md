@@ -1,15 +1,30 @@
 ---
 title: "Category:Fictional characters"
+aliases:
+  - "Category:Fictional characters"
+source: "https://starwars.fandom.com/wiki/Category:Fictional_characters"
+revision: 14777113
+archived: 2026-12-21
+categories:
+  - "[[Category - Fiction]]"
+  - "[[Category - Individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[In-universe|in-universe]] fictional characters.
 
-# Fictional characters
+> See also, [[Category - Mythological characters|Category:Mythological characters]].
+>
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%92%E1%83%9D%E1%83%9C%E1%83%98%E1%83%9A%E1%83%98_%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A1%E1%83%9D%E1%83%9C%E1%83%90%E1%83%9F%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kurgusal_karakterler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (93)
+## Pages in this category (96)
 
 - [[ADAM]]
 - [[Albee Dewaw]]
@@ -26,6 +41,9 @@ tags:
 - [[Bluebrow]]
 - [[Brik]]
 - [[Busteromuchmacho]]
+- [[Category - Fictional individual creatures|Category:Fictional individual creatures]]
+- [[Category - Holodrama characters|Category:Holodrama characters]]
+- [[Category - Imaginary individuals|Category:Imaginary individuals]]
 - [[Chaia]]
 - [[Charlie (Jawa)]]
 - [[Darth Krist-Ov]]

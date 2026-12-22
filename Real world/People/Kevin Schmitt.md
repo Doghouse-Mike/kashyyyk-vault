@@ -1,8 +1,8 @@
 ---
 title: "Kevin Schmitt"
 source: "https://starwars.fandom.com/wiki/Kevin_Schmitt"
-revision: 15873577
-archived: 2026-12-02
+revision: 15894239
+archived: 2026-12-21
 categories:
   - "[[Category - Other Lucasfilm employees]]"
   - "[[Category - Star Wars game developers]]"
@@ -45,8 +45,8 @@ tags:
 ## Notes and references
 
 [^LinkedIn-1]: [Kevin Schmitt](https://www.linkedin.com/in/kevin-schmitt-4282b81) on [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) ([backup link](https://web.archive.org/web/https://www.linkedin.com/in/kevin-schmitt-4282b81)  needs confirmation (in/kevin-schmitt-4282b81))
-[^Blog42-2]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/RyanKaufman/42) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/42) is defunct)
+[^Blog42-2]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/ryankaufman/42) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/42) is defunct)
 [^MOTS-3]: *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*
 [^SWRS-4]: *[[Star Wars - Rogue Squadron (video game)|Star Wars: Rogue Squadron (video game)]]*
 [^Commando-5]: *[[Star Wars - Republic Commando|Star Wars: Republic Commando]]*
-[^Blog8-6]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [What's In a Name?](https://web.archive.org/web/20110916142432/https://blogs.starwars.com/RyanKaufman/8) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/8) is defunct)
+[^Blog8-6]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [What's In a Name?](https://web.archive.org/web/20110916142432/https://blogs.starwars.com/ryankaufman/8) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/8) is defunct)

@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 3630 BBY"
+aliases:
+  - "Category:Battles in 3630 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_3630_BBY"
+revision: 13925238
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 3630 BBY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 3630 BBY
+Battles in 3630 BBY‏‎
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

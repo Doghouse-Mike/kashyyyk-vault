@@ -1,15 +1,25 @@
 ---
 title: "Category:Industrial Automaton products"
+aliases:
+  - "Category:Industrial Automaton products"
+source: "https://starwars.fandom.com/wiki/Category:Industrial_Automaton_products"
+revision: 12290034
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Industrial Automaton - Legends|Industrial Automaton]].
 
-# Industrial Automaton products
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%A0%E1%83%94%E1%83%AC%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D_%E1%83%90%E1%83%95%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%90%E1%83%A2%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:End%C3%BCstriyel_Otomaton_%C3%BCr%C3%BCnleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (104)
+## Pages in this category (131)
 
 - [['Accu-Strike' integrated targeting computer|"Accu-Strike" integrated targeting computer]]
 - [[11P Armored Protocol Torso]]
@@ -31,6 +41,33 @@ tags:
 - [[C-10-L Rapid Response Droid]]
 - [[C-series]]
 - [[C1-series astromech droid]]
+- [[Category - 2-1B surgical droids|Category:2-1B surgical droids]]
+- [[Category - 2V9 cargo lifter droids|Category:2V9 cargo lifter droids]]
+- [[Category - 3Z3 medical droids|Category:3Z3 medical droids]]
+- [[Category - ASP-series labor droids|Category:ASP-series labor droids]]
+- [[Category - ASP-series models|Category:ASP-series models]]
+- [[Category - Baker droids|Category:Baker droids]]
+- [[Category - BB-series astromech droids|Category:BB-series astromech droids]]
+- [[Category - BU-series bartender droids|Category:BU-series bartender droids]]
+- [[Category - C-series astromech droids|Category:C-series astromech droids]]
+- [[Category - COO-series cook droids|Category:COO-series cook droids]]
+- [[Category - GNK power droids|Category:GNK power droids]]
+- [[Category - K-Series spaceport control droids|Category:K-Series spaceport control droids]]
+- [[Category - LB-series courier droids|Category:LB-series courier droids]]
+- [[Category - LGR series cooking droids|Category:LGR series cooking droids]]
+- [[Category - LOM-series protocol droids|Category:LOM-series protocol droids]]
+- [[Category - MD-series medical droid models|Category:MD-series medical droid models]]
+- [[Category - MD-series medical droids|Category:MD-series medical droids]]
+- [[Category - P2-series astromech droids|Category:P2-series astromech droids]]
+- [[Category - PLNK-series power droids|Category:PLNK-series power droids]]
+- [[Category - Q9-series astromech droids|Category:Q9-series astromech droids]]
+- [[Category - R-series astromech droids|Category:R-series astromech droids]]
+- [[Category - R-series models|Category:R-series models]]
+- [[Category - R2z Starship Maintenance Droids|Category:R2z Starship Maintenance Droids]]
+- [[Category - RX-series pilot droids|Category:RX-series pilot droids]]
+- [[Category - SE4 servant droids|Category:SE4 servant droids]]
+- [[Category - SK series droids|Category:SK series droids]]
+- [[Category - V6-series pilot droids|Category:V6-series pilot droids]]
 - [[COO-series cook droid]]
 - [[COO-series cook droid - Legends|COO-series cook droid/Legends]]
 - [[Cylindrical Power Torso]]

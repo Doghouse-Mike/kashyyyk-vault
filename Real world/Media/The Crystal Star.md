@@ -4,8 +4,8 @@ aliases:
   - "Crystal Star"
   - "Star Wars: The Crystal Star"
 source: "https://starwars.fandom.com/wiki/The_Crystal_Star"
-revision: 15692809
-archived: 2026-12-03
+revision: 15897563
+archived: 2026-12-21
 categories:
   - "[[Category - 1994 releases]]"
   - "[[Category - Legends media]]"
@@ -56,7 +56,7 @@ On [[Munto Codru - Legends|Munto Codru]], Jacen, Jaina and Anakin are kidnapped 
 
 *[[The Essential Reader's Companion]]* ([[2012]]) dates the events of *The Crystal Star* to [[14 ABY - Legends|14 ABY]], placing it between the novels *[[Planet of Twilight]]* ([[1997]]) and *[[Before the Storm]]* ([[1996]]). It was the first book to develop the characters of the three young Solo children.[^Essential-Reader-s-Companion-1]
 
-On page 114, during a scene when Luke activates his lightsaber, it is said to cast a blue light. However, at the end of *[[The Last Command]]* he gave his [[Anakin Skywalker's second lightsaber - Legends|first blue lightsaber]] to Mara Jade and carried his self-constructed green lightsaber with him.
+On page 114, during a scene when Luke activates his lightsaber, it is said to cast a blue light. However, at the end of *[[The Last Command]]* he gave his [[Anakin Skywalker's second lightsaber - Legends|first blue lightsaber]] to Mara Jade and carried his self-constructed green lightsaber with him. Later in the novel Luke's saber described as filling the room with "ghostly green light."
 
 Han Solo is depicted to have a beard in the novel, however appears clean-shaven on the cover.
 

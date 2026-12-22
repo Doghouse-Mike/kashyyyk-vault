@@ -1,11 +1,18 @@
 ---
 title: "Category:K-A0S costumes"
+aliases:
+  - "Category:K-A0S costumes"
+source: "https://starwars.fandom.com/wiki/Category:K-A0S_costumes"
+revision: 15426225
+archived: 2026-12-22
+categories:
+  - "[[Category - Droid armor]]"
+  - "[[Category - Hunters of the Outer Rim costumes]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# K-A0S costumes
+This category is for [[Clothing|costumes]] worn by [[K-A0S]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

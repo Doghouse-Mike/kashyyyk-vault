@@ -1,15 +1,26 @@
 ---
 title: "Category:Alliance to Restore the Republic starfighter squadrons"
+aliases:
+  - "Category:Alliance to Restore the Republic starfighter squadrons"
+source: "https://starwars.fandom.com/wiki/Category:Alliance_to_Restore_the_Republic_starfighter_squadrons"
+revision: 15198288
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance to Restore the Republic military units]]"
+  - "[[Category - Starfighter squadrons by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Starfighter - Legends|starfighter]] [[Squadron - Legends|squadrons]] that served with the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] during the [[Galactic Civil War - Legends|Galactic Civil War]].
 
-# Alliance to Restore the Republic starfighter squadrons
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A6%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%90%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%9C%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%94%E1%83%A1%E1%83%99%E1%83%90%E1%83%93%E1%83%A0%E1%83%98%E1%83%9A%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (115)
+## Pages in this category (116)
 
 - [[88th Attack Squadron]]
 - [[94th Fighter - Attack Squadron|94th Fighter/Attack Squadron]]
@@ -26,6 +37,7 @@ tags:
 - [[Blue Squadron (Rebel Alliance)]]
 - [[Blue Squadron (Rebel Alliance) - Legends|Blue Squadron (Rebel Alliance)/Legends]]
 - [[Casper Squadron]]
+- [[Category - Harkov's starfighter squadrons|Category:Harkov's starfighter squadrons]]
 - [[Corona Squadron]]
 - [[Corsair Squadron]]
 - [[Cracken Flight Group]]
@@ -118,7 +130,7 @@ tags:
 - [[Tiger Squadron]]
 - [[Twilight Squadron (Imperial)]]
 - [[Ulan Squadron]]
-- [[Unidentified Dantooine squadron]]
+- [[Unidentified Rebel Alliance squadron]]
 - [[Viper Squadron (Rebel Alliance)]]
 - [[Vortex Squadron]]
 - [[Vortex Squadron (Arda I)]]

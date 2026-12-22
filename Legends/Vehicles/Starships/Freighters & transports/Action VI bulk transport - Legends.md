@@ -8,8 +8,8 @@ aliases:
   - "Action VI transport"
   - "Modified action transport"
 source: "https://starwars.fandom.com/wiki/Action_VI_bulk_transport/Legends"
-revision: 15754647
-archived: 2026-12-02
+revision: 15899588
+archived: 2026-12-21
 categories:
   - "[[Category - Action series models]]"
   - "[[Category - Legends articles]]"
@@ -122,4 +122,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82_%C2%AB%D0%94%D1%96%D1%8F_VI%C2%BB)
 
 - Related categories:
-- Action VI bulk transports
+- [[Category - Action VI bulk transports|Action VI bulk transports]]

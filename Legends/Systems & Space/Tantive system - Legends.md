@@ -3,8 +3,8 @@ title: "Tantive system/Legends"
 aliases:
   - "Tantive system/Legends"
 source: "https://starwars.fandom.com/wiki/Tantive_system/Legends"
-revision: 15114852
-archived: 2026-12-03
+revision: 15894369
+archived: 2026-12-21
 categories:
   - "[[Category - Kwymar sector locations]]"
   - "[[Category - Legends articles]]"
@@ -40,7 +40,7 @@ tags:
 > | Orbiting bodies | • [[Tantive IV (planet)\|Tantive IV]]<br>• [[Tantive V]] |
 > | Trade routes | [[Hydian Way - Legends\|Hydian Way]][^TEA-3] |
 
-The **Tantive system** (pronounced /[ˈtæntɪˌvi](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) contained the [[Planet - Legends|planets]] [[Tantive IV (planet)|Tantive IV]] and [[Tantive V]]. In honor of diplomats from Tantive IV who visited Alderaan, the [[Tantive IV - Legends|*Star of Alderaan*]] was renamed *Tantive IV*.
+The **Tantive system** contained the [[Planet - Legends|planets]] [[Tantive IV (planet)|Tantive IV]] and [[Tantive V]]. In honor of diplomats from Tantive IV who visited Alderaan, the [[Tantive IV - Legends|*Star of Alderaan*]] was renamed *Tantive IV*.
 
 ## Sources
 

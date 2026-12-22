@@ -1,8 +1,8 @@
 ---
 title: "Gary Haynes"
 source: "https://starwars.fandom.com/wiki/Gary_Haynes"
-revision: 14564092
-archived: 2026-12-02
+revision: 15898581
+archived: 2026-12-21
 categories:
   - "[[Category - Role-playing game authors]]"
 kind: "People"
@@ -27,3 +27,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Gary_Haynes)
+- [français](https://starwars.fandom.com/fr/wiki/Gary_Haynes)

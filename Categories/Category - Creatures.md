@@ -1,15 +1,30 @@
 ---
 title: "Category:Creatures"
+aliases:
+  - "Category:Creatures"
+source: "https://starwars.fandom.com/wiki/Category:Creatures"
+revision: 13862423
+archived: 2026-12-21
+categories:
+  - "[[Category - Species by biology]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for non-sentient creatures in [[The galaxy - Legends|the galaxy]].
 
-# Creatures
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Tiere)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Criaturas)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Cr%C3%A9atures)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%81%E3%83%A3%E3%83%BC)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yarat%C4%B1klar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (141)
+## Pages in this category (152)
 
 - [[Angroosh]]
 - [[Arachedron]]
@@ -29,6 +44,16 @@ tags:
 - [[Bravaisian precursor species]]
 - [[Caniphant - Legends|Caniphant/Legends]]
 - [[Carsung]]
+- [[Category - Creature subspecies|Category:Creature subspecies]]
+- [[Category - Creatures by biology|Category:Creatures by biology]]
+- [[Category - Creatures by diet|Category:Creatures by diet]]
+- [[Category - Creatures by habitat|Category:Creatures by habitat]]
+- [[Category - Creatures by location|Category:Creatures by location]]
+- [[Category - Creatures by status|Category:Creatures by status]]
+- [[Category - Faloen hoppers|Category:Faloen hoppers]]
+- [[Category - Individual creatures|Category:Individual creatures]]
+- [[Category - Ticks|Category:Ticks]]
+- [[Category - Yuuzhan Vong creatures|Category:Yuuzhan Vong creatures]]
 - [[Chimaera (creature)]]
 - [[Chomong]]
 - [[Coney]]
@@ -98,6 +123,7 @@ tags:
 - [[Skiddo]]
 - [[Slime-bug]]
 - [[Snitmouse]]
+- [[Spawn of the Nightlands]]
 - [[Specimen Nine]]
 - [[Spider-roach]]
 - [[Squawkin]]

@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 100"
 aliases:
   - "Star Wars - The Official Magazine 100"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_100"
-revision: 15254766
-archived: 2026-12-03
+revision: 15890616
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - Canon media]]"
@@ -118,3 +118,7 @@ Media
 ## Notes and references
 
 [^Date-1]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 100](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-100-ydoswm00420) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230128075716/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-100-ydoswm00420))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_100)

@@ -1,11 +1,17 @@
 ---
 title: "Category:Imperial Military branches"
+aliases:
+  - "Category:Imperial Military branches"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Military_branches"
+revision: 15623634
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Military organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Military branches
+This category is for branches of the [[Imperial Military]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

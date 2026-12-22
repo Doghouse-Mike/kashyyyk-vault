@@ -1,11 +1,16 @@
 ---
 title: "Category:Asylum residents"
+aliases:
+  - "Category:Asylum residents"
+source: "https://starwars.fandom.com/wiki/Category:Asylum_residents"
+revision: 14683739
+archived: 2026-12-21
+categories:
+  - "[[Category - Space station residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Asylum residents
+Residents of the [[Shadowport - Legends|shadowport]] [[Asylum]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

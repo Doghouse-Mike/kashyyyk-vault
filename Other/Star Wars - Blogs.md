@@ -3,8 +3,8 @@ title: "Star Wars: Blogs"
 aliases:
   - "Star Wars: Blogs"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Blogs"
-revision: 14002240
-archived: 2026-12-03
+revision: 15893846
+archived: 2026-12-21
 categories:
   - "[[Category - StarWars.com]]"
 tags:
@@ -42,7 +42,7 @@ It was superseded by one central blog named [[Star Wars Blog|*Star Wars* Blog]].
    [[Paul Ens]]'s [official blog](https://web.archive.org/web/20120308043448/https://blogs.starwars.com/ghent) on **StarWars.com**  ([original site](https://blogs.starwars.com/ghent) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   's [official blog](https://web.archive.org/web/20110421003022/https://blogs.starwars.com/Jessa) on **StarWars.com**  ([original site](https://blogs.starwars.com/Jessa) is defunct)
+   [[Mary Franklin]]'s [official blog](https://web.archive.org/web/20110421003022/https://blogs.starwars.com/jessa) on **StarWars.com**  ([original site](https://blogs.starwars.com/jessa) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [[Sterling Hershey]]'s [official blog](https://web.archive.org/web/20110725075950/https://blogs.starwars.com/silverforce) on **StarWars.com**  ([original site](https://blogs.starwars.com/silverforce) is defunct)
@@ -54,13 +54,13 @@ It was superseded by one central blog named [[Star Wars Blog|*Star Wars* Blog]].
    [[Tom Hodges]]'s [official blog](https://web.archive.org/web/20111223172047/https://blogs.starwars.com/tomhodges) on **StarWars.com**  ([original site](https://blogs.starwars.com/tomhodges) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   's [official blog](https://web.archive.org/web/20120504182014/https://blogs.starwars.com/DrewK) on **StarWars.com**  ([original site](https://blogs.starwars.com/DrewK) is defunct)
+   [[Drew Karpyshyn]]'s [official blog](https://web.archive.org/web/20120504182014/https://blogs.starwars.com/drewk) on **StarWars.com**  ([original site](https://blogs.starwars.com/drewk) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   's [official blog](https://web.archive.org/web/20051122161353/https://blogs.starwars.com/RyanKaufman) on **StarWars.com**  ([original site](https://blogs.starwars.com/RyanKaufman) is defunct)
+   [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://web.archive.org/web/20051122161353/https://blogs.starwars.com/ryankaufman) on **StarWars.com**  ([original site](https://blogs.starwars.com/ryankaufman) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   's [official blog](https://web.archive.org/web/20061115010552/https://blogs.starwars.com/HelenK) on **StarWars.com**  ([original site](https://blogs.starwars.com/HelenK) is defunct)
+   [[Helen Keier]]'s [official blog](https://web.archive.org/web/20061115010552/https://blogs.starwars.com/helenk) on **StarWars.com**  ([original site](https://blogs.starwars.com/helenk) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [[Daniel Logan]]'s [official blog](https://web.archive.org/web/20120416164914/https://blogs.starwars.com/daniellogan) on **StarWars.com**  ([original site](https://blogs.starwars.com/daniellogan) is defunct)
@@ -75,7 +75,7 @@ It was superseded by one central blog named [[Star Wars Blog|*Star Wars* Blog]].
    [[Abel G. Peña]]'s [official blog](https://web.archive.org/web/20120521031839/https://blogs.starwars.com/abelgpena) on **StarWars.com**  ([original site](https://blogs.starwars.com/abelgpena) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   's [official blog](https://web.archive.org/web/20111114143650/https://blogs.starwars.com/Mike_Quinn) on **StarWars.com**  ([original site](https://blogs.starwars.com/Mike_Quinn) is defunct)
+   [[Mike Quinn]]'s [official blog](https://web.archive.org/web/20111114143650/https://blogs.starwars.com/mike_quinn) on **StarWars.com**  ([original site](https://blogs.starwars.com/mike_quinn) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [[Sue Rostoni]]'s [official blog](https://web.archive.org/web/20120508025619/https://blogs.starwars.com/eeusuestornii) on **StarWars.com**  ([original site](https://blogs.starwars.com/eeusuestornii) is defunct)

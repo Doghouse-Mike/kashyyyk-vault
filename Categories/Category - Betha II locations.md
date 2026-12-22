@@ -1,11 +1,18 @@
 ---
 title: "Category:Betha II locations"
+aliases:
+  - "Category:Betha II locations"
+source: "https://starwars.fandom.com/wiki/Category:Betha_II_locations"
+revision: 14927655
+archived: 2026-12-21
+categories:
+  - "[[Category - Corva sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Betha II locations
+For all locations on [[Betha II]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

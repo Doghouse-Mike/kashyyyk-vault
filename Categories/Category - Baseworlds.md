@@ -1,11 +1,17 @@
 ---
 title: "Category:Baseworlds"
+aliases:
+  - "Category:Baseworlds"
+source: "https://starwars.fandom.com/wiki/Category:Baseworlds"
+revision: 15392317
+archived: 2026-12-21
+categories:
+  - "[[Category - Astronomical objects by designation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Baseworlds
+This category is for astronomical objects that served as [[Baseworld|baseworlds]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

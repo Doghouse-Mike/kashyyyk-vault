@@ -4,8 +4,8 @@ aliases:
   - "Taquito/Legends"
   - "Takido"
 source: "https://starwars.fandom.com/wiki/Taquito/Legends"
-revision: 14998301
-archived: 2026-12-03
+revision: 15894412
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
@@ -35,7 +35,7 @@ tags:
 > ―Jaybo Hood
 >
 
-**Taquito** ((pronounced /[ʈaqɪʈo](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/)) was a [[Rodian - Legends|Rodian]] [[Pilot - Legends|pilot]] who lived during the last years of the [[Galactic Republic - Legends|Galactic Republic]] on the [[Outer Rim Territories - Legends|Outer Rim]] [[Planet - Legends|planet]] [[Iego - Legends|Iego]]. At some point during the [[Clone Wars - Legends|Clone Wars]], Iego was captured by the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]. Before leaving, the Separatists left a [[LaserWeb Defense Station - Legends|laser grid system]] over Iego that destroyed all [[Starship - Legends|ships]] that attempted to leave the planet. Taquito was one of the many pilots who tried to break through the grid, but his ship was destroyed, resulting in his [[Death - Legends|death]].
+**Taquito** was a [[Rodian - Legends|Rodian]] [[Pilot - Legends|pilot]] who lived during the last years of the [[Galactic Republic - Legends|Galactic Republic]] on the [[Outer Rim Territories - Legends|Outer Rim]] [[Planet - Legends|planet]] [[Iego - Legends|Iego]]. At some point during the [[Clone Wars - Legends|Clone Wars]], Iego was captured by the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]. Before leaving, the Separatists left a [[LaserWeb Defense Station - Legends|laser grid system]] over Iego that destroyed all [[Starship - Legends|ships]] that attempted to leave the planet. Taquito was one of the many pilots who tried to break through the grid, but his ship was destroyed, resulting in his [[Death - Legends|death]].
 
 ## Biography
 

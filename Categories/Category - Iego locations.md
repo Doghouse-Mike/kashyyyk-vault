@@ -1,11 +1,24 @@
 ---
 title: "Category:Iego locations"
+aliases:
+  - "Category:Iego locations"
+source: "https://starwars.fandom.com/wiki/Category:Iego_locations"
+revision: 15106674
+archived: 2026-12-21
+categories:
+  - "[[Category - Iego system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Iego - Legends|Iego]].
 
-# Iego locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Orte_auf_Iego)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Iego)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Lugares_em_Iego)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

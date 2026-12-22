@@ -1,8 +1,8 @@
 ---
 title: "Entombed"
 source: "https://starwars.fandom.com/wiki/Entombed"
-revision: 15662064
-archived: 2026-12-02
+revision: 15885406
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -184,8 +184,8 @@ Miscellanea
 [^BB-S2-1]: [Clone Force 99 Is Back in New *Star Wars: The Bad Batch* Season 2 Trailer](https://www.starwars.com/news/star-wars-the-bad-batch-season-2-trailer-key-art) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20221207162347/https://www.starwars.com/news/star-wars-the-bad-batch-season-2-trailer-key-art))
 [^Entombed-2]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "**Entombed**"
 [^Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Kamino Lost]]" to [[19 BBY]]. "[[Truth and Consequences]]" features the official formation of the [[Stormtrooper Corps]], which *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]* dates to [[18 BBY]]. Since "**Entombed**" takes place between these two episodes, it must occur between 19 [['ABY-BBY' dating system|BBY]] and 18 BBY.
-[^Justin-Bruce-Lee-Twitter-1-4]: [[Justin Bruce Lee]] ([@justbleeve](https://twitter.com/justbleeve)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/justbleeve/status/1618818155736100864) on [[January 26]], [[2023]]): "ad a great time storyboarding Phee for the first time in Bad Batch Season 2! Who doesn't love @iamwandasykes in Star Wars!" ([backup link](https://archive.is/KBdpp)) ‡
-[^Justin-Bruce-Lee-Twitter-2-5]: [[Justin Bruce Lee]] ([@justbleeve](https://twitter.com/justbleeve)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/justbleeve/status/1621353845367668736) on [[February 2]], [[2023]]): "“Something ahead is interfering my scanner” -Tech. A shot from one of my sequences. Out of the three, comment below who's your favorite?" ([backup link](https://archive.is/r6gOb)) ‡
+[^Justin-Bruce-Lee-Twitter-1-4]: [[Justin Bruce Lee]] ([@justbleeve](https://twitter.com/justbleeve)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/justbleeve/status/1618818155736100864) on [[January 26]], [[2023]]): "ad a great time storyboarding Phee for the first time in Bad Batch Season 2! Who doesn't love @iamwandasykes in Star Wars!" ([backup link](https://megalodon.jp/2026-1130-2305-08/https://x.com:443/justbleeve/status/1618818155736100864))
+[^Justin-Bruce-Lee-Twitter-2-5]: [[Justin Bruce Lee]] ([@justbleeve](https://twitter.com/justbleeve)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/justbleeve/status/1621353845367668736) on [[February 2]], [[2023]]): "“Something ahead is interfering my scanner” -Tech. A shot from one of my sequences. Out of the three, comment below who's your favorite?" ([backup link](https://megalodon.jp/2026-1130-2305-10/https://x.com:443/justbleeve/status/1621353845367668736))
 
 ## External links
 

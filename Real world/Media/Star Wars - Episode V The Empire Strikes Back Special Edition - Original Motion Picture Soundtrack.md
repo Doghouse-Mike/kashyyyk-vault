@@ -3,8 +3,8 @@ title: "Star Wars: Episode V The Empire Strikes Back Special Edition: Original M
 aliases:
   - "Star Wars: Episode V The Empire Strikes Back Special Edition: Original Motion Picture Soundtrack"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back_Special_Edition:_Original_Motion_Picture_Soundtrack"
-revision: 15834258
-archived: 2026-12-03
+revision: 15898727
+archived: 2026-12-21
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Film soundtracks]]"
@@ -140,4 +140,4 @@ In 2004, Sony Classical re-pressed the 1997 RCA Victor release of the Special Ed
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_V:_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9E%E1%83%90%E1%83%A1%E1%83%A3%E1%83%AE%E1%83%9D_%E1%83%A8%E1%83%94%E1%83%A2%E1%83%94%E1%83%95%E1%83%90:_%E1%83%A1%E1%83%9E%E1%83%94%E1%83%AA%E1%83%98%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%94%E1%83%9B%E1%83%90_(%E1%83%A1%E1%83%90%E1%83%A3%E1%83%9C%E1%83%93%E1%83%A2%E1%83%A0%E1%83%94%E1%83%99%E1%83%98%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_V_%E2%80%94_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9E%E1%83%90%E1%83%A1%E1%83%A3%E1%83%AE%E1%83%9D_%E1%83%A8%E1%83%94%E1%83%A2%E1%83%94%E1%83%95%E1%83%90:_%E1%83%A1%E1%83%9E%E1%83%94%E1%83%AA%E1%83%98%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%94%E1%83%9B%E1%83%90_(%E1%83%A1%E1%83%90%E1%83%A3%E1%83%9C%E1%83%93%E1%83%A2%E1%83%A0%E1%83%94%E1%83%99%E1%83%98%29)

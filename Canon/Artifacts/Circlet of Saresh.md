@@ -1,8 +1,8 @@
 ---
 title: "Circlet of Saresh"
 source: "https://starwars.fandom.com/wiki/Circlet_of_Saresh"
-revision: 15393956
-archived: 2026-12-02
+revision: 15894069
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crowns]]"
@@ -43,7 +43,7 @@ After Junda collected the circlet and showed it to [[Jedi Knight]] [[Cal Kestis]
 
 The Legends version of the Circlet of Saresh
 
-In the *[[Star Wars]]* [[Canon|canon]] continuity, the Circlet of Saresh first appeared in the [[2023]] novel *[[Star Wars Jedi - Battle Scars|Star Wars Jedi: Battle Scars]]*, a novel written by [[Sam Maggs]] and a tie-in to the *[[Star Wars Jedi]]* video games.[^Battle-Scars-1] The item originated in [[Star Wars Legends|*Star Wars* Legends]] as the equippable [[Circlet of Saresh - Legends|Circlet of Saresh]] headband in the [[BioWare]] [[Star Wars video games|video game]] *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*.[^KOTOR-5] Maggs' briefly worked as a writer for the [[Star Wars - Knights of the Old Republic – Remake|remake]] of that game and her first job in video games was at BioWare, so she decided to include the Circlet of Saresh as a way to connect the old *[[Star Wars]]* video games with the new.[^Popverse-4]
+In the *[[Star Wars]]* [[Canon|canon]] continuity, the Circlet of Saresh first appeared in the [[2023]] novel *[[Star Wars Jedi - Battle Scars|Star Wars Jedi: Battle Scars]]*, a novel written by [[Sam Maggs]] and a tie-in to the *[[Star Wars Jedi]]* video games.[^Battle-Scars-1] The item originated in [[Star Wars Legends|*Star Wars* Legends]] as the equippable [[Circlet of Saresh - Legends|Circlet of Saresh]] headband in the [[BioWare]] [[Star Wars video games|video game]] *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*.[^KOTOR-5] Maggs' briefly worked as a writer for the [[Star Wars - Knights of the Old Republic Remake|remake]] of that game and her first job in video games was at BioWare, so she decided to include the Circlet of Saresh as a way to connect the old *[[Star Wars]]* video games with the new.[^Popverse-4]
 
 ## Appearances
 

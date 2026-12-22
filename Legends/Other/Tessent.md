@@ -1,8 +1,8 @@
 ---
 title: "Tessent"
 source: "https://starwars.fandom.com/wiki/Tessent"
-revision: 14999609
-archived: 2026-12-03
+revision: 15887733
+archived: 2026-12-21
 categories:
   - "[[Category - Artifacts]]"
   - "[[Category - Legends articles]]"

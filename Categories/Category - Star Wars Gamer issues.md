@@ -1,11 +1,15 @@
 ---
 title: "Category:Star Wars Gamer issues"
+aliases:
+  - "Category:Star Wars Gamer issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Gamer_issues"
+revision: 14227013
+archived: 2026-12-22
+categories:
+  - "[[Category - Roleplaying magazine issues]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Gamer issues
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

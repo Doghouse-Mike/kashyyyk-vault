@@ -1,11 +1,20 @@
 ---
 title: "Category:Freedom Flight"
+aliases:
+  - "Category:Freedom Flight"
+source: "https://starwars.fandom.com/wiki/Category:Freedom_Flight"
+revision: 12280300
+archived: 2026-12-21
+categories:
+  - "[[Category - Freedom fighters]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Freedom Flight]] organization.
 
-# Freedom Flight
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ba%C4%9F%C4%B1ms%C4%B1zl%C4%B1k_U%C3%A7u%C5%9Fu)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

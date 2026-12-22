@@ -1,11 +1,24 @@
 ---
 title: "Category:Clone trooper variants"
+aliases:
+  - "Category:Clone trooper variants"
+source: "https://starwars.fandom.com/wiki/Category:Clone_trooper_variants"
+revision: 15684086
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic soldiers]]"
+  - "[[Category - Grand Army of the Republic]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Clone trooper]] variants.
 
-# Clone trooper variants
+In other languages
+
+- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%9A%CE%B1%CF%84%CE%B7%CE%B3%CE%BF%CF%81%CE%AF%CE%B1:%CE%A0%CE%B1%CF%81%CE%B1%CE%BB%CE%BB%CE%B1%CE%B3%CE%AD%CF%82_%CE%BA%CE%BB%CF%8E%CE%BD%CF%89%CE%BD_%CF%83%CF%84%CF%81%CE%B1%CF%84%CE%B9%CF%89%CF%84%CF%8E%CE%BD)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Variantes_de_soldados_clon)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%98_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AE%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9C%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Klon_asker_varyantlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

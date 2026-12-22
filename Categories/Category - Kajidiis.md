@@ -1,11 +1,16 @@
 ---
 title: "Category:Kajidiis"
+aliases:
+  - "Category:Kajidiis"
+source: "https://starwars.fandom.com/wiki/Category:Kajidiis"
+revision: 13151537
+archived: 2026-12-22
+categories:
+  - "[[Category - Hutts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kajidiis
+For the [[Hutt - Legends|Hutts]] who held the title of [[Kajidii - Legends|Kajidii]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

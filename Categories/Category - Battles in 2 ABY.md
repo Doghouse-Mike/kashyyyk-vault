@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 2 ABY"
+aliases:
+  - "Category:Battles in 2 ABY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_2_ABY"
+revision: 13918000
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 2 ABY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 2 ABY
+Battles in 2 ABY.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

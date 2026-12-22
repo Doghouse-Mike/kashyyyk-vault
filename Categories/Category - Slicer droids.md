@@ -1,11 +1,22 @@
 ---
 title: "Category:Slicer droids"
+aliases:
+  - "Category:Slicer droids"
+source: "https://starwars.fandom.com/wiki/Category:Slicer_droids"
+revision: 14134659
+archived: 2026-12-22
+categories:
+  - "[[Category - Class two droids]]"
+  - "[[Category - Droids by purpose]]"
+  - "[[Category - Slicers]]"
+  - "[[Category - Spy droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Slicer droids
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dilimleyici_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

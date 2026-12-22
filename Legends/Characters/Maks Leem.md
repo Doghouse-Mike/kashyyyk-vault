@@ -1,8 +1,8 @@
 ---
 title: "Maks Leem"
 source: "https://starwars.fandom.com/wiki/Maks_Leem"
-revision: 15106154
-archived: 2026-12-02
+revision: 15890095
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Gran]]"
@@ -72,6 +72,7 @@ Maks Leem first appeared in *[[Yoda - Dark Rendezvous|Yoda: Dark Rendezvous]]*, 
 
 - *[[The New Essential Chronology]]*
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - *[[The Essential Reader's Companion]]*
 
 ## Notes and references

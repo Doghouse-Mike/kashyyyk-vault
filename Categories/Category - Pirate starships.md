@@ -1,15 +1,29 @@
 ---
 title: "Category:Pirate starships"
+aliases:
+  - "Category:Pirate starships"
+source: "https://starwars.fandom.com/wiki/Category:Pirate_starships"
+revision: 15103407
+archived: 2026-12-22
+categories:
+  - "[[Category - Piracy and privateering]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Starship - Legends|Starships]] used by [[Pirate - Legends|pirates]].
 
-# Pirate starships
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Naves_estelares_piratas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%94%E1%83%99%E1%83%9D%E1%83%91%E1%83%A0%E1%83%94%E1%83%97%E1%83%90_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Korsan_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (191)
+## Pages in this category (206)
 
 - [[Aggressor (Rishi)]]
 - [[Amber Star]]
@@ -29,6 +43,21 @@ tags:
 - [[Broken Jaw]]
 - [[Buzzzer (starship)]]
 - [[Caravel (starship)]]
+- [[Category - Mugaari starships|Category:Mugaari starships]]
+- [[Category - Starships of Drea Renthal's fleet|Category:Starships of Drea Renthal's fleet]]
+- [[Category - Starships of Marda Ro's pirate group|Category:Starships of Marda Ro's pirate group]]
+- [[Category - Starships of Silvo's pirates|Category:Starships of Silvo's pirates]]
+- [[Category - Starships of the Des'maric Pirates|Category:Starships of the Des'maric Pirates]]
+- [[Category - Starships of the Invids|Category:Starships of the Invids]]
+- [[Category - Starships of the Lok Revenant|Category:Starships of the Lok Revenant]]
+- [[Category - Starships of the Loose Cannon pirates|Category:Starships of the Loose Cannon pirates]]
+- [[Category - Starships of the Nihil|Category:Starships of the Nihil]]
+- [[Category - Starships of the Ohnaka Gang|Category:Starships of the Ohnaka Gang]]
+- [[Category - Starships of the Red Fury Brotherhood|Category:Starships of the Red Fury Brotherhood]]
+- [[Category - Starships of the Rneekii|Category:Starships of the Rneekii]]
+- [[Category - Starships of the Scourge|Category:Starships of the Scourge]]
+- [[Category - Starships of the Solar Terrors|Category:Starships of the Solar Terrors]]
+- [[Category - Starships of the Stark Commercial Combine|Category:Starships of the Stark Commercial Combine]]
 - [[Cavalcade]]
 - [[Censure]]
 - [[Childerly]]

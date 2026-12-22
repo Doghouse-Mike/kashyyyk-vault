@@ -3,8 +3,8 @@ title: "Republic Day/Legends"
 aliases:
   - "Republic Day/Legends"
 source: "https://starwars.fandom.com/wiki/Republic_Day/Legends"
-revision: 15790176
-archived: 2026-12-03
+revision: 15891317
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic holidays]]"
   - "[[Category - Legends articles]]"
@@ -17,7 +17,7 @@ tags:
 ---
 **Other version:** [[Republic Day|Canon]]
 
-**Republic Day** was a holiday celebrating the foundation of the [[Galactic Republic - Legends|Galactic Republic]][^TCSWE-1] characterized by many fireworks and parades, as well as many stores conducting half-price sales, especially on [[Coruscant - Legends|Coruscant]]. It was celebrated on the nineteenth day of the third month of the [[Galactic Standard Calendar]]. After the fall of the Republic, it became known as [[Remembrance Day]].
+**Republic Day** was a holiday celebrating the foundation of the [[Galactic Republic - Legends|Galactic Republic]][^TCSWE-1] characterized by many fireworks and parades, as well as many stores conducting half-price sales, especially on [[Coruscant - Legends|Coruscant]].[^NP-2] It was celebrated on the nineteenth day of the third month of the [[Galactic Standard Calendar]]. After the fall of the Republic, it became known as [[Remembrance Day]].
 
 ## Appearances
 
@@ -38,6 +38,7 @@ tags:
 ## Notes and references
 
 [^TCSWE-1]: *[[The Complete Star Wars Encyclopedia]]*
+[^NP-2]: *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]*
 
 In other languages
 

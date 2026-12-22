@@ -1,8 +1,8 @@
 ---
 title: "Bran Isken"
 source: "https://starwars.fandom.com/wiki/Bran_Isken"
-revision: 15573896
-archived: 2026-12-02
+revision: 15906333
+archived: 2026-12-21
 categories:
   - "[[Category - Almas residents]]"
   - "[[Category - Corellians]]"
@@ -23,12 +23,13 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Corellia - Legends\|Corellia]] |
+> | Homeworld | [[Corellia - Legends\|Corellia]][^LFCG-1] |
 > | **Descriptive information** | |
-> | Species | [[Human - Legends\|Human]] |
-> | Gender | [[Gender - Legends\|Male]] |
-> | Hair color | [[Color - Legends\|Dark]] |
-> | Cybernetics | [[Cybernetics - Legends\|Cybernetic]] [[Eye - Legends\|eye]] |
+> | Species | [[Human - Legends\|Human]][^LFCG-1] |
+> | Gender | [[Gender - Legends\|Male]][^LFCG-1] |
+> | Pronouns | He/him[^LFCG-1] |
+> | Hair color | [[Color - Legends\|Dark]][^LFCG-1] |
+> | Cybernetics | [[Cybernetics - Legends\|Cybernetic]] [[Eye - Legends\|eye]][^LFCG-1] |
 
 **Bran Isken** was a [[Human - Legends|Human]] [[Gender - Legends|male]] [[Corellian - Legends|Corellian]] [[Technician - Legends|mechanic]] who often worked as an [[Outlaw tech - Legends|outlaw tech]] during the waning [[Standard year - Legends|years]] of the [[Galactic Republic - Legends|Galactic Republic]].
 
@@ -46,3 +47,7 @@ Bran was considered a friendly man, but sometimes suspicious. He was tall and ra
 
 - *[[Living Force Campaign Guide]]* (First mentioned)
 - *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^LFCG-1]: *[[Living Force Campaign Guide]]*

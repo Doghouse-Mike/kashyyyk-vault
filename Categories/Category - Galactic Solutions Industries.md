@@ -1,11 +1,13 @@
 ---
 title: "Category:Galactic Solutions Industries"
+aliases:
+  - "Category:Galactic Solutions Industries"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Solutions_Industries"
+revision: 12043669
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Solutions Industries
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

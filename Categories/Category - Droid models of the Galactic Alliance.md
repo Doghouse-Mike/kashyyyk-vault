@@ -1,11 +1,18 @@
 ---
 title: "Category:Droid models of the Galactic Alliance"
+aliases:
+  - "Category:Droid models of the Galactic Alliance"
+source: "https://starwars.fandom.com/wiki/Category:Droid_models_of_the_Galactic_Alliance"
+revision: 14155625
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid models by affiliation]]"
+  - "[[Category - Galactic Alliance]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid models of the Galactic Alliance
+Droid models used in an official capacity by the [[Galactic Federation of Free Alliances]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

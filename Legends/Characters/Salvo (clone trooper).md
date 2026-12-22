@@ -1,8 +1,8 @@
 ---
 title: "Salvo (clone trooper)"
 source: "https://starwars.fandom.com/wiki/Salvo_(clone_trooper)"
-revision: 15782601
-archived: 2026-12-03
+revision: 15905968
+archived: 2026-12-21
 categories:
   - "[[Category - Clone stormtrooper officers of the Galactic Empire]]"
   - "[[Category - Clone trooper commanders]]"
@@ -38,7 +38,7 @@ tags:
 > ―Salvo
 >
 
-**Salvo** was a [[Clone Commander - Legends|clone trooper commander]] that served under [[Jedi General - Legends|Jedi General]] [[Roan Shryne]] as leader of the [[32nd Air Combat Wing]] during the [[Battle of Murkhana (Clone Wars)|Battle of Murkhana]]. His shrapnel-pitted armor featured the rust-brown markings of an unknown division.
+**Salvo** was a [[Clone Commander - Legends|clone trooper commander]] that served under [[Jedi General - Legends|Jedi General]] [[Roan Shryne - Legends|Roan Shryne]] as leader of the [[32nd Air Combat Wing]] during the [[Battle of Murkhana (Clone Wars)|Battle of Murkhana]]. His shrapnel-pitted armor featured the rust-brown markings of an unknown division.
 
 As was common with [[Clone trooper - Legends|clones]] of his stature, Salvo wore a command [[Kama - Legends|*kama*]] similar to those worn by the [[Advanced Recon Commando - Legends|Advanced Recon Commandos]]. He also carried a pair of [[DC-17 hand blaster - Legends|DC-17 hand blasters]] and had the motto "Live to serve!" etched into the side of his armored helmet.
 

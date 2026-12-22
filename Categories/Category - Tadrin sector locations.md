@@ -1,19 +1,27 @@
 ---
 title: "Category:Tadrin sector locations"
+aliases:
+  - "Category:Tadrin sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tadrin_sector_locations"
+revision: 14915175
+archived: 2026-12-22
+categories:
+  - "[[Category - Cassander sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tadrin sector locations
+Locations in the [[Tadrin sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (16)
+## Pages in this category (18)
 
 - [[Biitu]]
 - [[Biitu system]]
 - [[Biitu system - Legends|Biitu system/Legends]]
+- [[Category - Biitu locations|Category:Biitu locations]]
+- [[Category - Garqi system locations|Category:Garqi system locations]]
 - [[Garqi system]]
 - [[Garqi system - Legends|Garqi system/Legends]]
 - [[Minashee]]

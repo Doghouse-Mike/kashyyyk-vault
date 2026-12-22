@@ -1,11 +1,18 @@
 ---
 title: "Category:Stars in the Unknown Regions"
+aliases:
+  - "Category:Stars in the Unknown Regions"
+source: "https://starwars.fandom.com/wiki/Category:Stars_in_the_Unknown_Regions"
+revision: 15106745
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Unknown Regions]]"
+  - "[[Category - Stars by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stars in the Unknown Regions
+A category for stars located in the [[Unknown Regions - Legends|Unknown Regions]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

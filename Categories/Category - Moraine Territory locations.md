@@ -1,11 +1,17 @@
 ---
 title: "Category:Moraine Territory locations"
+aliases:
+  - "Category:Moraine Territory locations"
+source: "https://starwars.fandom.com/wiki/Category:Moraine_Territory_locations"
+revision: 5579118
+archived: 2026-12-22
+categories:
+  - "[[Category - Gorinth Canyon locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Moraine Territory locations
+Locations in [[Moraine Territory]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

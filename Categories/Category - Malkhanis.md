@@ -1,11 +1,17 @@
 ---
 title: "Category:Malkhanis"
+aliases:
+  - "Category:Malkhanis"
+source: "https://starwars.fandom.com/wiki/Category:Malkhanis"
+revision: 12602412
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Malkhanis
+This category is for members of the [[Malkhanis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

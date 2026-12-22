@@ -1,11 +1,17 @@
 ---
 title: "Category:Rendili residents"
+aliases:
+  - "Category:Rendili residents"
+source: "https://starwars.fandom.com/wiki/Category:Rendili_residents"
+revision: 7123003
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rendili residents
+This category is for residents and natives of the planet [[Rendili - Legends|Rendili]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

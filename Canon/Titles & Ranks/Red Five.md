@@ -1,8 +1,8 @@
 ---
 title: "Red Five"
 source: "https://starwars.fandom.com/wiki/Red_Five"
-revision: 15717177
-archived: 2026-12-02
+revision: 15887078
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Red Squadron personnel]]"
@@ -36,17 +36,17 @@ tags:
 
 ## History
 
-![Red Five became a famous callsign under its usage by Luke Skywalker (pictured).|250](https://static.wikia.nocookie.net/starwars/images/5/5a/LukeSkywalker-SWLP03.png/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> Red Five became a famous callsign under its usage by Luke Skywalker (pictured).
-
-Red Five became a famous callsign under its usage by Luke Skywalker (pictured).
-
 > "*Stay close, Red Five! Where are you going?*"*\*"*This is Red Five! I need help!*"
 >
 > ―[[Red Leader]] [[Garven Dreis]] to Red Five [[Pedrin Gaul]] during the Battle of Scarif
 >
+
+![Luke Skywalker first flew as Red Five at the Battle of Yavin.|350](https://static.wikia.nocookie.net/starwars/images/f/f1/Acme-BaptismbyFire.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Luke Skywalker first flew as Red Five at the Battle of Yavin.
+
+Luke Skywalker first flew as Red Five at the Battle of Yavin.
 
 The [[Callsign|callsign]] was used by [[Pedrin Gaul]] of the [[Massassi Group]] during the [[Battle of Scarif|battle]] over [[Scarif]]; however, Gaul was killed in the battle, leaving the position vacant.[^Visual-Guide-3] It was later taken up by [[Luke Skywalker]] when he joined the [[Alliance to Restore the Republic]] shortly before the [[Battle of Yavin]],[^Episode-IV-1] and he would use this callsign in that battle as well as in several subsequent missions.[^Weapon-4]
 
@@ -63,7 +63,7 @@ After Skywalker destroyed the first [[DS-1 Orbital Battle Station|Death Star]], 
 
 ## Sources
 
-| -     [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)\|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct) - *[[Ultimate Star Wars]]* - *[[Star Wars - Rogue One - The Ultimate Visual Guide\|Star Wars: Rogue One: The Ultimate Visual Guide]]* - [[Star Wars Helmet Collection 72\|*Star Wars Helmet Collection*: Blaster Training Helmet]] Helmets: Pilot/Training Helmet - *[[Star Wars - Geektionary - The Galaxy from A - Z\|Star Wars: Geektionary: The Galaxy from A - Z]]* - *[[Star Wars - The Rebel Files\|Star Wars: The Rebel Files]]* - *[[Star Wars - X-Wing Second Edition\|Star Wars: X-Wing Second Edition]]* [[X-Wing Second Edition Core Set\|Core Set]] Card: [Luke Skywalker — Red Five — T-65 X-Wing](https://xwing-miniatures-second-edition.fandom.com/wiki/Luke_Skywalker_(T-65_X-Wing%29) - [[Star Wars - Build Your Own X-Wing 1\|*Star Wars: Build Your Own X-Wing* 1]] [[Starfighter Aces\|Starfighter Aces: Luke Skywalker — Savior of the Rebel Alliance]] (Indirect mention only) - *[[Star Wars - The Complete Visual Dictionary, New Edition\|Star Wars: The Complete Visual Dictionary, New Edition]]* - *[[Ultimate Star Wars, New Edition]]* - ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Disney Gallery - The Mandalorian\|Disney Gallery: The Mandalorian]]* — "[[Directing (Disney Gallery - The Mandalorian)\|Directing]]" - ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Disney Gallery - The Mandalorian\|Disney Gallery: The Mandalorian]]* — "[[Legacy (Disney Gallery - The Mandalorian)\|Legacy]]" - ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Disney Gallery - The Mandalorian\|Disney Gallery: The Mandalorian]]* — "[[Practical (Disney Gallery - The Mandalorian)\|Practical]]" - *[[The Star Wars Book]]* - "[[Republic, Rebel, and Resistance Starfighters]]" — *[[Star Wars Encyclopedia (series)\|Star Wars Encyclopedia]]* (Picture only) - *[[Star Wars - Battles that Changed the Galaxy\|Star Wars: Battles that Changed the Galaxy]]* - [[LEGO Star Wars\|LEGO *Star Wars*]] (Set: [75327 Luke Skywalker (Red Five) Helmet](https://brickipedia.fandom.com/wiki/75327_Luke_Skywalker_(Red_Five%29_Helmet)) - "[[Pilots of the Rebel Alliance]]" — *[[Star Wars Encyclopedia (series)\|Star Wars Encyclopedia]]* - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy\|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Launchpad]]" — [[Star Wars Insider 231\|*Star Wars Insider* 231]] - [Rebel Pilots](https://www.starwars.com/databank/rebel-pilots) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200527024015/https://www.starwars.com/databank/rebel-pilots)) - [Wedge Antilles](https://www.starwars.com/databank/wedge-antilles) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200629111650/https://www.starwars.com/databank/wedge-antilles)) |
+| - [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)\|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct) - *[[Ultimate Star Wars]]* - *[[Star Wars - Rogue One - The Ultimate Visual Guide\|Star Wars: Rogue One: The Ultimate Visual Guide]]* - [[Star Wars Helmet Collection 72\|*Star Wars Helmet Collection*: Blaster Training Helmet]] Helmets: Pilot/Training Helmet - *[[Star Wars - Geektionary - The Galaxy from A - Z\|Star Wars: Geektionary: The Galaxy from A - Z]]* - *[[Star Wars - The Rebel Files\|Star Wars: The Rebel Files]]* - *[[Star Wars - X-Wing Second Edition\|Star Wars: X-Wing Second Edition]]* [[X-Wing Second Edition Core Set\|Core Set]] Card: [Luke Skywalker — Red Five — T-65 X-Wing](https://xwing-miniatures-second-edition.fandom.com/wiki/Luke_Skywalker_(T-65_X-Wing%29) - [[Star Wars - Build Your Own X-Wing 1\|*Star Wars: Build Your Own X-Wing* 1]] [[Starfighter Aces\|Starfighter Aces: Luke Skywalker — Savior of the Rebel Alliance]] (Indirect mention only) - *[[Star Wars - The Complete Visual Dictionary, New Edition\|Star Wars: The Complete Visual Dictionary, New Edition]]* - *[[Ultimate Star Wars, New Edition]]* - ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Disney Gallery - The Mandalorian\|Disney Gallery: The Mandalorian]]* — "[[Directing (Disney Gallery - The Mandalorian)\|Directing]]" - ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Disney Gallery - The Mandalorian\|Disney Gallery: The Mandalorian]]* — "[[Legacy (Disney Gallery - The Mandalorian)\|Legacy]]" - ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Disney Gallery - The Mandalorian\|Disney Gallery: The Mandalorian]]* — "[[Practical (Disney Gallery - The Mandalorian)\|Practical]]" - *[[The Star Wars Book]]* - "[[Republic, Rebel, and Resistance Starfighters]]" — *[[Star Wars Encyclopedia (series)\|Star Wars Encyclopedia]]* (Picture only) - *[[Star Wars - Battles that Changed the Galaxy\|Star Wars: Battles that Changed the Galaxy]]* - [[LEGO Star Wars\|LEGO *Star Wars*]] (Set: [75327 Luke Skywalker (Red Five) Helmet](https://brickipedia.fandom.com/wiki/75327_Luke_Skywalker_(Red_Five%29_Helmet)) - "[[Pilots of the Rebel Alliance]]" — *[[Star Wars Encyclopedia (series)\|Star Wars Encyclopedia]]* - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy\|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Launchpad]]" — [[Star Wars Insider 231\|*Star Wars Insider* 231]] - [Rebel Pilots](https://www.starwars.com/databank/rebel-pilots) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200527024015/https://www.starwars.com/databank/rebel-pilots)) - [Wedge Antilles](https://www.starwars.com/databank/wedge-antilles) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200629111650/https://www.starwars.com/databank/wedge-antilles)) |
 | --- |
 
 ### Non-canon sources

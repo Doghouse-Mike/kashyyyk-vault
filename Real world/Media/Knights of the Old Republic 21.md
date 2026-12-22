@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Knights of the Old Republic 21: Daze of Hate, Part 3"
   - "Star Wars: Knights of the Old Republic 21: Daze of Hate, Part 3"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_21"
-revision: 14826181
-archived: 2026-12-02
+revision: 15893561
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -144,7 +144,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic #21](https://www.darkhorse.com/Comics/13-723/Star-Wars-Knights-of-the-Old-Republic-21) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200628195215/https://www.darkhorse.com/Comics/13-723/Star-Wars-Knights-of-the-Old-Republic-21))
 - [Star Wars: Knights of the Old Republic (2006) #21](https://www.marvel.com/comics/issue/54340/star_wars_knights_of_the_old_republic_2006_21) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20230517053031/https://www.marvel.com/comics/issue/54340/star_wars_knights_of_the_old_republic_2006_21))
-- [*Star Wars: Knights of the Old Republic #21*](https://www.farawaypress.com/comics/swknights/swkotor21.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200805132634/https://www.farawaypress.com/comics/swknights/swkotor21.html))
+- [*Star Wars: Knights of the Old Republic #21*](https://www.farawaypress.com/comics/swknights/swkotor21.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141744/https://www.farawaypress.com/comics/swknights/swkotor21.html))
 
 In other languages
 

@@ -3,8 +3,8 @@ title: "Kathol Rift"
 aliases:
   - "Kathol Rift system"
 source: "https://starwars.fandom.com/wiki/Kathol_Rift"
-revision: 15712207
-archived: 2026-12-02
+revision: 15895694
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Kathol sector locations]]"
@@ -53,7 +53,7 @@ The Kathol Rift in *Star Wars* Legends continuity
 
 The Kathol Rift was first mentioned in the new *[[Star Wars]]* [[Canon|canon]] in the [[2015]] novel *[[Battlefront - Twilight Company|Battlefront: Twilight Company]]*, written by [[Alexander Freed]].[^BTC-3] It was originally introduced in the [[Star Wars Legends|*Star Wars* Legends]] continuity via [[The DarkStryder Campaign (series)|*The DarkStryder Campaign*]], a series of sourcebooks for use with [[West End Games]]' *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]*. The [[Kathol Rift - Legends|Kathol Rift]] was first mentioned in the debut boxed set *[[The DarkStryder Campaign]]*[^Dark-Stryder-8] on [[July 17]], [[1995]].[^BN-9] The region's first proper appearance was in the [[Roleplaying game|roleplaying game]] adventures "[[Little Empires]]," "[[Wildfire]]," "[[The Masters of Exocron]]," and "[[Galaxy's Edge]]," which were included in the series' second supplement *[[The Kathol Outback]]*,[^Kathol-Outback-10] released on [[January 15]], [[1996]].[^BN-2-11]
 
-The Kathol Rift was included in "[[Star Systems of the Galaxy]]," an appendix published with the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Systems-1] on [[June 24]], [[2025]]. Both works were authored by [[Jason Fry]].[^Substack-12] In the first iteration, it Kathol Rift was listed among the [[Star system|star systems]] while also being treated as a [[Sector|subsector]] of the Kathol sector containing the [[Demonsgate system|Demonsgate]], [[Kathol system|Kathol]], [[Q'Maere system|Q'Maere]], and [[Yvara system|Yvara systems]].[^AppendixOld-13] After this iteration's release, Fry worked with contributors from [[Wookieepedia]], an unofficial, free-to-edit, online *Star Wars* encyclopedia, to correct issues in the appendix for its next version. In the process of this collaboration, Fry indicated his intent to remove references to the Kathol Rift being a subsectors, with the idea being that it was only a geographic region instead of a subsector.[^Fry-14] The [[October 13]], 2025 update to the appendix[^Oct13-15] indeed removed the Kathol Rift as a subsector for any star system listings.[^Systems-1]
+The Kathol Rift was included in "[[Star Systems of the Galaxy]]," an appendix published with the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Systems-1] on [[June 24]], [[2025]]. Both works were authored by [[Jason Fry]].[^Substack-12] In the first iteration, it Kathol Rift was listed among the [[Star system|star systems]] while also being treated as a [[Sector|subsector]] of the Kathol sector containing the [[Demonsgate system|Demonsgate]], [[Kathol system|Kathol]], [[Q'Maere system|Q'Maere]], and [[Yvara system|Yvara systems]].[^AppendixOld-13] After this iteration's release, Fry worked with contributors from [[Wookieepedia]], an unofficial, free-to-edit, online *Star Wars* encyclopedia, to correct issues in the appendix for its next version. In the process of this collaboration, Fry indicated his intent to remove references to the Kathol Rift being a subsector, with the idea being that it was only a geographic region instead of a subsector.[^Fry-14] The [[October 13]], 2025 update to the appendix[^Oct13-15] indeed removed the Kathol Rift as a subsector for any star system listings.[^Systems-1]
 
 ## Appearances
 
@@ -89,4 +89,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Katholin_repe%C3%A4m%C3%A4)
 
 - Related categories:
-- Kathol Rift locations
+- [[Category - Kathol Rift locations|Kathol Rift locations]]

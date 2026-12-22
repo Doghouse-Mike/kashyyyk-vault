@@ -1,15 +1,15 @@
 ---
 title: "Unidentified Aqualish Jedi"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_Jedi"
-revision: 15595242
-archived: 2026-12-03
+revision: 15893361
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Pilots]]"
   - "[[Category - Post-Ruusan Jedi]]"
+  - "[[Category - Quara]]"
 skin_color:
   - "Brown"
 continuity: "Legends"

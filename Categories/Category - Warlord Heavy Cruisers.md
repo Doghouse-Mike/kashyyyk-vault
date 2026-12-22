@@ -1,11 +1,18 @@
 ---
 title: "Category:Warlord Heavy Cruisers"
+aliases:
+  - "Category:Warlord Heavy Cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Warlord_Heavy_Cruisers"
+revision: 5427986
+archived: 2026-12-22
+categories:
+  - "[[Category - Heavy cruisers]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Warlord Heavy Cruisers
+This category is for [[Warlord Heavy Cruiser|Warlord Heavy Cruisers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

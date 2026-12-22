@@ -1,8 +1,8 @@
 ---
 title: "Rescue of the Outlander"
 source: "https://starwars.fandom.com/wiki/Rescue_of_the_Outlander"
-revision: 15820917
-archived: 2026-12-03
+revision: 15897684
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 3631 BBY]]"
   - "[[Category - Battles of Zakuul]]"
@@ -27,7 +27,9 @@ tags:
 > | Place | [[Zakuul]]: [[Spire (Zakuul)\|Spire]][^Chapter-3-1] and [[Endless Swamp]][^Chapter-5-4] |
 > | Outcome | [[Alliance Commander\|The Commander]] and the team escape [[Zakuul]] on the *[[Gravestone]]*[^Chapter-5-4] |
 
-In [[3631 BBY]], a **rescue operation** was organized by [[Lana Beniko]] to free [[Alliance Commander|the Commander]] from [[Carbonite - Legends|carbonite]] imprisonment within the [[Spire (Zakuul)|Spire]] on the [[Planet - Legends|planet]] [[Zakuul]]. Beniko and [[Koth Vortena]], along with the [[Astromech droid - Legends|astromech droid]] [[T7-O1]] and [[Bodyguard droid - Legends|bodyguard droid]] [[HK-55]], were successful in infiltrating the Spire and freeing the Outlander, escaping the pursuit of [[High Justice]] [[Vaylin]]. The damage caused to their shuttle forced them to crash-land in the [[Endless Swamp]] surrounding the Spire, where the team found the *[[Gravestone]]*, an ancient warship that was capable of going up against [[Arcann]]'s [[Eternal Fleet]]. After repairing the ship to the best of their ability, the team was located and was forced to hold their position against a host of [[Skytrooper|Skytroopers]] and [[Knights of Zakuul]]. The arrival of rogue Knight [[Senya Tirall]] to their aid earned them a moment of respite, allowing the group to get the *Gravestone* airborne and leave the planet. In orbit, they were faced with the Eternal Fleet, but a single blast from the *Gravestone*'s [[Omnicannon|omnicannon]] destroyed more than two dozen [[Eternal Fleet warship|Eternal Fleet warships]] in a single shot, enabling the *Gravestone* to jump into the safety of the [[Hyperspace - Legends|hyperspace]].
+In [[3631 BBY]], a **rescue operation** was organized by [[Lana Beniko]] to free [[Alliance Commander|the Commander]] from [[Carbonite - Legends|carbonite]] imprisonment within the [[Spire (Zakuul)|Spire]] on the [[Planet - Legends|planet]] [[Zakuul]]. Beniko and [[Koth Vortena]], along with the [[Astromech droid - Legends|astromech droid]] [[T7-O1]] and [[Bodyguard droid - Legends|bodyguard droid]] [[HK-55]], were successful in infiltrating the Spire and freeing the Outlander, escaping the pursuit of [[High Justice]] [[Vaylin]]. The damage caused to their shuttle forced them to crash-land in the [[Endless Swamp]] surrounding the Spire, where the team found the *[[Gravestone]]*, an ancient warship that was capable of going up against [[Arcann]]'s [[Eternal Fleet]].
+
+After repairing the ship to the best of their ability, the team was located and was forced to hold their position against a host of [[Skytrooper|Skytroopers]] and [[Knights of Zakuul]]. The arrival of rogue Knight [[Senya Tirall]] to their aid earned them a moment of respite, allowing the group to get the *Gravestone* airborne and leave the planet. In orbit, they were faced with the Eternal Fleet, but a single blast from the *Gravestone*'s [[Omnicannon|omnicannon]] destroyed more than two dozen [[Eternal Fleet warship|Eternal Fleet warships]] in a single shot, enabling the *Gravestone* to jump into the safety of the [[Hyperspace - Legends|hyperspace]].
 
 ## Prelude
 
@@ -42,7 +44,7 @@ In the aftermath of the [[Eternal Empire conquest]], the [[Galactic Republic - L
 
 Lana Beniko located and freed her old ally.
 
-Five years after the [[Assassination of Valkorion|assassination of Valkorion]], Beniko was finally able to learn that her ally was frozen in [[Carbonite - Legends|carbonite]] and kept by Arcann in a secured vault that housed his most prized possessions. Beniko mounted a rescue mission and in [[3631 BBY]] she and T7-O1 infiltrated Zakuul's capital city of the [[Spire (Zakuul)|Spire]], while Vortena and HK-55 waited in the shuttle that served as their escape vehicle. Locating the Outlander inside Arcann's vault and unfreezing them, Beniko noted that the Outlander suffered from [[Carbonite poisoning|carbonite poisoning]] and quickly administered an antidote. Almost immediately they were attacked by [[Skytrooper]] guards and Beniko proceeded to escort the Outlander to the extraction point while T7-O1 went a separate route to generate false alarms in other sectors.
+Five years after the [[Assassination of Valkorion|assassination of Valkorion]], Beniko was finally able to learn that her ally was frozen in [[Carbonite - Legends|carbonite]] and kept by Arcann in a [[Carbonite Storage Facility|secured vault]] that housed his most prized possessions. Beniko mounted a rescue mission and in [[3631 BBY]] she and T7-O1 infiltrated Zakuul's capital city of the [[Spire (Zakuul)|Spire]], while Vortena and HK-55 waited in the shuttle that served as their escape vehicle. Locating the Outlander inside Arcann's vault and unfreezing them, Beniko noted that the Outlander suffered from [[Carbonite poisoning|carbonite poisoning]] and quickly administered an antidote. Almost immediately they were attacked by [[Skytrooper]] guards and Beniko proceeded to escort the Outlander to the extraction point while T7-O1 went a separate route to generate false alarms in other sectors. [^Chapter-3-1]
 
 ![Koth Vortena prepares to steal a replacement shuttle.|250](https://static.wikia.nocookie.net/starwars/images/4/4d/Koth_fire.png/revision/latest/scale-to-width-down/800)
 
@@ -51,7 +53,7 @@ Five years after the [[Assassination of Valkorion|assassination of Valkorion]], 
 
 Koth Vortena prepares to steal a replacement shuttle.
 
-Their escape discovered, the two here pursuited by [[High Justice]] [[Vaylin]], Arcann's sister and an extremely powerful Force user. Meanwhile, Vortena's shuttle was also spotted and he was forced to evade his pursuers, asking Beniko to move to another pickup spot. Attempting to cut off their escape route, Vaylin destabilized a [[Sun Generator]], forcing Beniko and the Outlander to make their way inside a Skytrooper droid factory, where they destroyed [[ZX-199]]. The generator threatened to overload and explode, risking innocent lives, and Vortena demanded that the Outlander take a detour to disable it before it went critical, despite Beniko's protests. Vortena's shuttle was eventually shot down, crashing on a shuttle pad, where Vortena and HK-55 were cornered by Zakuulan forces. The two managed to eliminate their attackers, after which Vortena stole a nearby shuttle and rushed to pick up Beniko and the Outlander.
+Their escape discovered, the two here pursuited by [[High Justice]] [[Vaylin]], Arcann's sister and an extremely powerful Force user. Meanwhile, Vortena's shuttle was also spotted and he was forced to evade his pursuers, asking Beniko to move to another pickup spot. Attempting to cut off their escape route, Vaylin destabilized a [[Sun Generator]], forcing Beniko and the Outlander to make their way inside a [[Skytrooper Factory|Skytrooper droid factory]], where they destroyed [[ZX-199]]. The generator threatened to overload and explode, risking innocent lives, and Vortena demanded that the Outlander take a detour to disable it before it went critical, despite Beniko's protests. Vortena's shuttle was eventually shot down, crashing on a shuttle pad, where Vortena and HK-55 were cornered by Zakuulan forces. The two managed to eliminate their attackers, after which Vortena stole a nearby shuttle and rushed to pick up Beniko and the Outlander.[^Chapter-3-1]
 
 ![Koth and HK-55 pick up Lana and the Outlander.|250](https://static.wikia.nocookie.net/starwars/images/b/bb/Koth_Vortena_and_HK55.jpg/revision/latest/scale-to-width-down/800)
 
@@ -90,7 +92,7 @@ The *Gravestone* suffered damage during the escape, with both the omnicannon and
 
 The Sun Generator explodes.
 
-During the escape from [[Zakuul]] in *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* the player is faced with three major choices. The first is to make a detour to disable the [[Sun Generator]] as a Light Side option or let it explode and take thousands of lives in a Dark Side option, which will permanently sour the player's relationship with [[Koth Vortena]]. The second is to led Zakuulan exiles from the [[Endless Swamp]] onboard the *[[Gravestone]]* as a Light Side option or deny them aid as a Dark Side option. The third is to decline [[Valkorion]]'s offer of power as a Light Side option, or use it to save [[Lana Beniko]] from a wound as a Dark Side option, which could potentially lead to Valkorion taking control of the player's body during a duel with [[Arcann]] on [[Asylum]].
+During the escape from [[Zakuul]] in *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* the player is faced with three major choices. The first is to make a detour to disable the [[Sun Generator]] as a Light Side option or let it explode and take thousands of lives in a Dark Side option, which will permanently sour the player's relationship with [[Koth Vortena]].[^Chapter-3-1] The second is to led Zakuulan exiles from the [[Endless Swamp]] onboard the *[[Gravestone]]* as a Light Side option or deny them aid as a Dark Side option. The third is to decline [[Valkorion]]'s offer of power as a Light Side option, or use it to save [[Lana Beniko]] from a wound as a Dark Side option, which could potentially lead to Valkorion taking control of the player's body during a duel with [[Arcann]] on [[Asylum]].[^Chapter-5-4]
 
 ## Appearances
 

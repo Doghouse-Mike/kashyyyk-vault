@@ -4,8 +4,8 @@ aliases:
   - "Knights of the Old Republic 2: Commencement, Part 2"
   - "Star Wars: Knights of the Old Republic 2: Commencement, Part 2"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_2"
-revision: 14809684
-archived: 2026-12-02
+revision: 15893489
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -136,7 +136,7 @@ Miscellanea
 ## External links
 
 - [Star Wars: Knights of the Old Republic #2](https://www.darkhorse.com/Comics/12-858/Star-Wars-Knights-of-the-Old-Republic-2) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20160103084017/https://www.darkhorse.com/Comics/12-858/Star-Wars-Knights-of-the-Old-Republic-2))
-- [*Star Wars: Knights of the Old Republic #2*](https://www.farawaypress.com/comics/swknights/swkotor02.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200319205134/https://www.farawaypress.com/comics/swknights/swkotor02.html))
+- [*Star Wars: Knights of the Old Republic #2*](https://www.farawaypress.com/comics/swknights/swkotor02.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200319205134/https://www.farawaypress.com/comics/swknights/swkotor02.html))
 
 In other languages
 

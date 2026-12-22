@@ -1,11 +1,18 @@
 ---
 title: "Category:Whistles"
+aliases:
+  - "Category:Whistles"
+source: "https://starwars.fandom.com/wiki/Category:Whistles"
+revision: 9908587
+archived: 2026-12-22
+categories:
+  - "[[Category - Tools]]"
+  - "[[Category - Wind musical instruments]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Whistles
+[[Whistle|Whistles]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

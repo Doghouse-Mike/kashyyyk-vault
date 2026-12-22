@@ -1,11 +1,17 @@
 ---
 title: "Category:Lullabies and nursery rhymes"
+aliases:
+  - "Category:Lullabies and nursery rhymes"
+source: "https://starwars.fandom.com/wiki/Category:Lullabies_and_nursery_rhymes"
+revision: 13541321
+archived: 2026-12-22
+categories:
+  - "[[Category - Songs]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lullabies and nursery rhymes
+This category is for lullabies and nursery rhymes.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

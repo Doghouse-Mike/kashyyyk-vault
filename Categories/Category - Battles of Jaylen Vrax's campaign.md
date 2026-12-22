@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Jaylen Vrax's campaign"
+aliases:
+  - "Category:Battles of Jaylen Vrax's campaign"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Jaylen_Vrax's_campaign"
+revision: 15474776
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by conflict]]"
+  - "[[Category - Battles of the Imperial Era]]"
+  - "[[Category - Events during the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Jaylen Vrax's campaign
+This category is for battles of [[Jaylen Vrax's campaign]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

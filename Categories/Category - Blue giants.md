@@ -1,11 +1,17 @@
 ---
 title: "Category:Blue giants"
+aliases:
+  - "Category:Blue giants"
+source: "https://starwars.fandom.com/wiki/Category:Blue_giants"
+revision: 14750663
+archived: 2026-12-21
+categories:
+  - "[[Category - Giant stars]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Blue giants
+This category is for [[Blue giant (2)|blue giants]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

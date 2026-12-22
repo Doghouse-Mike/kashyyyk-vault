@@ -1,11 +1,22 @@
 ---
 title: "Category:Plants of Belsavis"
+aliases:
+  - "Category:Plants of Belsavis"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Belsavis"
+revision: 14954966
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Outer Rim Territories]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Plant|plants]] of [[Belsavis]].
 
-# Plants of Belsavis
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Belsavis_bitkileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

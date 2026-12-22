@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Makem Te"
+aliases:
+  - "Category:Battles of Makem Te"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Makem_Te"
+revision: 15442495
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Nilgaard sector]]"
+  - "[[Category - Swokes Swokes culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Makem Te
+Battles, missions, conflicts, etc. on or around [[Makem Te - Legends|Makem Te]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

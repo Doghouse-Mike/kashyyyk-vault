@@ -6,8 +6,8 @@ aliases:
   - "Kad'ika"
   - "Venku"
 source: "https://starwars.fandom.com/wiki/Venku_Skirata"
-revision: 15778607
-archived: 2026-12-03
+revision: 15890000
+archived: 2026-12-21
 categories:
   - "[[Category - Clan Skirata]]"
   - "[[Category - Farmers]]"
@@ -88,6 +88,8 @@ A short time later on Mandalore, Venku introduced himself to his uncle and to Mi
 
 Venku and Gotab would later come across [[Jedi Knight - Legends|Jedi Knight]] [[Jaina Solo Fel|Jaina Solo]], who was on Mandalore to learn how to fight like a Mandalorian in order to kill her [[Sith Lord - Legends|Sith Lord]] brother, [[Darth Caedus]]. Gotab revealed to Jaina that he was not a Kiffar, but a former Jedi Knight named [[Bardan Jusik]], and that Venku was the son of a Jedi and a clone trooper. He admitted that Clan Skirata hid Venku for years because they were afraid that the Empire was either going to kill him for being Force-sensitive or capture and breed a whole new clone army from Venku's [[DNA - Legends|DNA]]. They also kept Venku's existence a secret from Fett, because they were afraid that Fett was going to sell him to the Kaminoans. After Gotab's confession to Jaina, and after hearing his advice on how to deal with her brother, Jaina engaged Venku in a lightsaber training duel, with Venku using both of his mother's lightsabers.[^Revelation-6]
 
+It is unknown if Venku was on Mandalore at the time the [[Nanovirus|nanovirus]] was dispersed by the Remnant Moffs to target Fett DNA, had he been on planet he would have most likely perished due to his shared genetic ancestry to Fett and would have been unable to return to the planet he strove so hard to become the center of his people's culture if he were offworld.[^7]
+
 ## Personality and traits
 
 > "*Kad'ika. Nearest we have to a political agitator. He's the one who's been pushing the Mandalore-First agenda for years. You know, let the galaxy find some other dumb mercenaries to die for it. We'll stay home, look after our own, strengthen the Mandalore sector, and laugh.*"
@@ -128,6 +130,7 @@ The name "Venku" derives from the [[Mando'a - Legends|Mando'a]] word *vencuyot*,
 [^Sacrifice-4]: *[[Legacy of the Force - Sacrifice|Legacy of the Force: Sacrifice]]*
 [^Bloodlines-5]: *[[Legacy of the Force - Bloodlines|Legacy of the Force: Bloodlines]]*
 [^Revelation-6]: *[[Legacy of the Force - Revelation|Legacy of the Force: Revelation]]*
+[^7]: [[Legacy of the Force - Invincible|Legacy of the Force: Invincible]]
 
 In other languages
 

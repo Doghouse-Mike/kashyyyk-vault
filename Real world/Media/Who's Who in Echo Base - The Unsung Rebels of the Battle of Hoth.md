@@ -4,8 +4,8 @@ aliases:
   - "Who's Who in Echo Base: The Unsung Rebels of the Battle of Hoth"
   - "Who's Who in Echo Base"
 source: "https://starwars.fandom.com/wiki/Who's_Who_in_Echo_Base:_The_Unsung_Rebels_of_the_Battle_of_Hoth"
-revision: 15869215
-archived: 2026-12-03
+revision: 15890210
+archived: 2026-12-21
 categories:
   - "[[Category - 2004 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -80,7 +80,7 @@ Organisms
 
 Droid models
 
-| - [[Medical droid - Legends\|Medical droid]]   - [[2-1B surgical droid - Legends\|2-1B surgical droid]]   - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]]     - [[FX-7 medical assistant droid - Legends\|FX-7 medical assistant droid]] - [[Probe droid - Legends\|Probe droid]]   - [[Viper probe droid - Legends\|Viper probe droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]   - [[LOM-series protocol droid - Legends\|LOM-series protocol droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]] |
+| - [[Medical droid - Legends\|Medical droid]]   - [[2-1B surgical droid - Legends\|2-1B surgical droid]]   - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]]     - [[FX-7 medical assistant droid - Legends\|FX-7 medical assistant droid]] - [[Probe droid - Legends\|Probe droid]]   - [[Viper probe droid - Legends\|Viper probe droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]   - [[LOM-series protocol droid - Legends\|LOM-series protocol droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]] |
 | --- |
 
 Events

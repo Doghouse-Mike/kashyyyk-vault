@@ -1,16 +1,33 @@
 ---
 title: "Category:Pilots"
+aliases:
+  - "Category:Pilots"
+source: "https://starwars.fandom.com/wiki/Category:Pilots"
+revision: 13582465
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for pilots.
 
-# Pilots
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Piloti)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Piloten)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Pilotos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Pilotes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%98%E1%83%9A%E1%83%9D%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Piloci)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Pilotlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,483)
+## Pages in this category (1,533)
 
+- [['Dark Curse'|"Dark Curse"]]
 - [[1729's co-pilot]]
 - [[A'kiian 'Maleficus' Bloodlight|A'kiian "Maleficus" Bloodlight]]
 - [[A'Lerris Verata]]
@@ -203,6 +220,55 @@ tags:
 - [[Carth Onasi]]
 - [[Cassian Jeron Andor]]
 - [[Castin Donn]]
+- [[Category - Aces|Category:Aces]]
+- [[Category - Adelphi Rangers personnel|Category:Adelphi Rangers personnel]]
+- [[Category - Alliance Starfighter Corps personnel|Category:Alliance Starfighter Corps personnel]]
+- [[Category - Alphabet Squadron personnel|Category:Alphabet Squadron personnel]]
+- [[Category - Black Squadron (Resistance) personnel|Category:Black Squadron (Resistance) personnel]]
+- [[Category - Blade Squadron personnel|Category:Blade Squadron personnel]]
+- [[Category - Blue Squadron (Resistance) personnel|Category:Blue Squadron (Resistance) personnel]]
+- [[Category - Blue Squadron personnel|Category:Blue Squadron personnel]]
+- [[Category - Cavern Angels personnel|Category:Cavern Angels personnel]]
+- [[Category - Clone trooper pilots|Category:Clone trooper pilots]]
+- [[Category - Cobalt Squadron personnel|Category:Cobalt Squadron personnel]]
+- [[Category - Corona Squadron personnel|Category:Corona Squadron personnel]]
+- [[Category - Crimson Squadron personnel|Category:Crimson Squadron personnel]]
+- [[Category - Cyan Squadron personnel|Category:Cyan Squadron personnel]]
+- [[Category - Dark Side Squadron members|Category:Dark Side Squadron members]]
+- [[Category - First Order pilots|Category:First Order pilots]]
+- [[Category - Flare Squadron personnel|Category:Flare Squadron personnel]]
+- [[Category - Flight instructors|Category:Flight instructors]]
+- [[Category - Galactic Alliance Starfighter Corps personnel|Category:Galactic Alliance Starfighter Corps personnel]]
+- [[Category - Galactic Republic Starfighter Corps personnel|Category:Galactic Republic Starfighter Corps personnel]]
+- [[Category - Gold Squadron personnel|Category:Gold Squadron personnel]]
+- [[Category - Gray Squadron personnel|Category:Gray Squadron personnel]]
+- [[Category - Green Squadron personnel|Category:Green Squadron personnel]]
+- [[Category - Helm officers|Category:Helm officers]]
+- [[Category - Hound Squadron personnel|Category:Hound Squadron personnel]]
+- [[Category - Imperial Army pilots|Category:Imperial Army pilots]]
+- [[Category - Imperial combat driver variants|Category:Imperial combat driver variants]]
+- [[Category - Imperial Navy pilots|Category:Imperial Navy pilots]]
+- [[Category - Jedi aces|Category:Jedi aces]]
+- [[Category - Meteor Squadron personnel|Category:Meteor Squadron personnel]]
+- [[Category - New Republic Starfighter Corps personnel|Category:New Republic Starfighter Corps personnel]]
+- [[Category - Phantom Squadron personnel|Category:Phantom Squadron personnel]]
+- [[Category - Phoenix Squadron personnel|Category:Phoenix Squadron personnel]]
+- [[Category - Pilot and navigation droids|Category:Pilot and navigation droids]]
+- [[Category - Precision air team personnel|Category:Precision air team personnel]]
+- [[Category - Rapier Squadron personnel|Category:Rapier Squadron personnel]]
+- [[Category - Red Flight personnel|Category:Red Flight personnel]]
+- [[Category - Red Squadron (Resistance) personnel|Category:Red Squadron (Resistance) personnel]]
+- [[Category - Red Squadron personnel|Category:Red Squadron personnel]]
+- [[Category - Republic Defense Coalition pilots|Category:Republic Defense Coalition pilots]]
+- [[Category - Resistance Starfighter Corps personnel|Category:Resistance Starfighter Corps personnel]]
+- [[Category - Riot Squadron personnel|Category:Riot Squadron personnel]]
+- [[Category - Rogue Squadron personnel|Category:Rogue Squadron personnel]]
+- [[Category - Shepherd Squadron personnel|Category:Shepherd Squadron personnel]]
+- [[Category - Starlight Squadron personnel|Category:Starlight Squadron personnel]]
+- [[Category - Swoop gang members|Category:Swoop gang members]]
+- [[Category - Thylefire Squadron personnel|Category:Thylefire Squadron personnel]]
+- [[Category - Tierfon Yellow Aces personnel|Category:Tierfon Yellow Aces personnel]]
+- [[Category - Yellow Squadron personnel|Category:Yellow Squadron personnel]]
 - [[Cavic]]
 - [[Cem Fel]]
 - [[Ceryl]]
@@ -961,55 +1027,5 @@ tags:
 - [[Qolruk Nal]]
 - [[Quelev Tapper]]
 - [[Quentin]]
-- [[Qui-Gon Jinn]]
-- [[Qui-Gon Jinn - Legends|Qui-Gon Jinn/Legends]]
-- [[Quinlan Vos - Legends|Quinlan Vos/Legends]]
-- [[Quinn Jast]]
-- [[Quip Fargil]]
-- [[Quixio]]
-- [[Raan Calrissian]]
-- [[Race Kartan]]
-- [[Rae'Lux]]
-- [[Raena Zess]]
-- [[Raenna D'maechio]]
-- [[Rafana]]
-- [[Rai-Kalei]]
-- [[Ram Jomaram]]
-- [[Ramna]]
-- [[Rancor Leader (pilot)]]
-- [[Rando M' Kabe]]
-- [[Rane Yarrow]]
-- [[Ranik Solusar]]
-- [[Rars Lefken]]
-- [[Rashh]]
-- [[Ratt]]
-- [[Rayar]]
-- [[Raymus Antilles]]
-- [[Raymus Antilles - Legends|Raymus Antilles/Legends]]
-- [[Razor Leader]]
-- [[Red Two (Batuu)]]
-- [[Red vin'Itl]]
-- [[Ree Duptom]]
-- [[Reede Somas]]
-- [[Reen (pilot)]]
-- [[Reeve Dallows]]
-- [[Reeze Duurmun]]
-- [[Refka Trell]]
-- [[Reg (pilot)]]
-- [[Regald Coll]]
-- [[Rel Keteris]]
-- [[Reldar Kandik]]
-- [[Relgar Carrae]]
-- [[Remart Sasyru]]
-- [[Remis Vehn]]
-- [[Remmik Kulavinar]]
-- [[Rendal Panzoro]]
-- [[Renn Tharen]]
-- [[Renna Strego]]
-- [[Rep Boy]]
-- [[Rescue Leader]]
-- [[Ress Batten]]
-- [[Rewen Porrot]]
-- [[Rex]]
 
-*…and 483 more — see this note's backlinks.*
+*…and 533 more — see this note's backlinks.*

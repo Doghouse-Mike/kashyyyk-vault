@@ -3,8 +3,8 @@ title: "Dark Mara"
 aliases:
   - "Dark mara jade"
 source: "https://starwars.fandom.com/wiki/Dark_Mara"
-revision: 15882533
-archived: 2026-12-02
+revision: 15895260
+archived: 2026-12-21
 categories:
   - "[[Category - Force entities]]"
   - "[[Category - Impersonators]]"
@@ -12,6 +12,7 @@ categories:
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Legends articles]]"
 homeworld:
+  - "[[Dark Tree]]"
   - "[[Dromund Kaas - Legends]]"
 skin_color:
   - "Light"
@@ -26,7 +27,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Dromund Kaas - Legends\|Dromund Kaas]][^MOTS-1] |
+> | Homeworld | [[Dark Tree]], [[Dromund Kaas - Legends\|Dromund Kaas]][^MOTS-1] |
 > | Born | [[10 ABY - Legends\|10 ABY]][^Date-2] |
 > | Died | 10 ABY[^Date-2] |
 > | **Descriptive information** | |
@@ -38,11 +39,11 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Dark side of the Force - Legends\|Dark side of the Force]][^MOTS-1] |
 
-**Dark Mara** was a [[The Force - Legends|Force]]-manifested doppelgänger that attacked [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] in the [[Dark Force Temple]] on the [[Planet - Legends|planet]] [[Dromund Kaas - Legends|Dromund Kaas]] during [[10 ABY - Legends|10 ABY]].
+**Dark Mara** was a [[The Force - Legends|Force]]-manifested doppelgänger that attacked [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] in the [[Dark Tree]] outpost of the [[Dark Force Temple]] on the [[Planet - Legends|planet]] [[Dromund Kaas - Legends|Dromund Kaas]] during [[10 ABY - Legends|10 ABY]].
 
 ## Biography
 
-In [[10 ABY - Legends|10 ABY]],[^Date-2] [[Mara Jade Skywalker|Mara Jade]], the former [[Emperor's Hand - Legends|Emperor's Hand]] turned [[Jedi - Legends|Jedi]], [[Mission to Dromund Kaas (New Republic)|searched]] for her missing fellow [[Reciprocal apprenticeship|Jedi learner]] [[Kyle Katarn]] on the remote [[Sith - Legends|Sith]] [[Planet - Legends|planet]] [[Dromund Kaas - Legends|Dromund Kaas]].[^DFS1-4] Inside an outpost of the [[Dark Force Temple]], Dark Mara appeared to Jade in a [[Stone - Legends|stone]] room. It suddenly attacked the fledgling Jedi with its [[Lightsaber - Legends|lightsaber]]. After a difficult [[Lightsaber duel - Legends|duel]], the manifestation [[Death - Legends|fell]] to Jade, and the [[Sith temple - Legends|temple]] revealed a path deeper into its passageways.[^MOTS-1]
+In [[10 ABY - Legends|10 ABY]],[^Date-2] [[Mara Jade Skywalker|Mara Jade]], the former [[Emperor's Hand - Legends|Emperor's Hand]] turned [[Jedi - Legends|Jedi]], [[Mission to Dromund Kaas (New Republic)|searched]] for her missing fellow [[Reciprocal apprenticeship|Jedi learner]] [[Kyle Katarn]] on the remote [[Sith - Legends|Sith]] [[Planet - Legends|planet]] [[Dromund Kaas - Legends|Dromund Kaas]].[^DFS1-4] Inside the [[Dark Tree]] outpost of the [[Dark Force Temple]], Dark Mara appeared to Jade in a [[Stone - Legends|stone]] room. It suddenly attacked the fledgling Jedi with its [[Lightsaber - Legends|lightsaber]]. After a difficult [[Lightsaber duel - Legends|duel]], the manifestation [[Death - Legends|fell]] to Jade, and the [[Sith temple - Legends|temple]] revealed a path deeper into its passageways.[^MOTS-1]
 
 ## Personality and traits
 
@@ -70,11 +71,17 @@ The spirit wore dark gray [[Clothing - Legends|clothing]] with red cuffs and bla
 
 Jade's duel against her shadow mirrored Skywalker's against the Dark Spirit.
 
-Dark Mara appeared in the [[1998]] [[LucasArts]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*, voiced by [[Heidi Shannon]]. Its duel with Jade referenced Jedi-in-training [[Luke Skywalker - Legends|Luke Skywalker's]] [[Duel on Dagobah (3 ABY)|duel]] against the [[Dark Spirit]] on the planet [[Dagobah - Legends|Dagobah]].[^BTS-blog-5] The character featured in the game's multiplayer mode as a "Jedi," and in the bonus level, it fought Skywalker in [[Cloud City - Legends|Cloud City's]] [[Carbon-freezing chamber - Legends|carbon-freezing chamber]],[^MOTS-1] again replacing [[Anakin Skywalker - Legends|Darth Vader]].[^V-6]
+Dark Mara first appeared in the [[1998]] [[LucasArts]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*, voiced by [[Heidi Shannon]]. Its duel with Jade referenced Jedi-in-training [[Luke Skywalker - Legends|Luke Skywalker's]] [[Duel on Dagobah (3 ABY)|duel]] against the [[Dark Spirit]] on the planet [[Dagobah - Legends|Dagobah]].[^BTS-blog-5] The character featured in the game's multiplayer mode as a "Jedi," and in the bonus level, it fought Skywalker in [[Cloud City - Legends|Cloud City's]] [[Carbon-freezing chamber - Legends|carbon-freezing chamber]],[^MOTS-1] again replacing [[Anakin Skywalker - Legends|Darth Vader]].[^V-6]
 
 ## Appearances
 
 - *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* (First appearance)
+
+## Sources
+
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/ryankaufman/4) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/4) is defunct)
 
 ## Notes and references
 
@@ -82,7 +89,7 @@ Dark Mara appeared in the [[1998]] [[LucasArts]] [[Star Wars video games|video g
 [^Date-2]: The events of *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* take place five [[Standard year - Legends|standard years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*, which *[[The New Essential Chronology]]* dates to [[5 ABY - Legends|5 ABY]]. Therefore, *Mysteries of the Sith*, including the apparition and [[Death - Legends|defeat]] of Dark Mara on the [[Planet - Legends|planet]] [[Dromund Kaas]], takes place in [[10 ABY - Legends|10 ABY]].
 [^databank-3]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Skywalker, Mara Jade](https://web.archive.org/web/20110707053858/http://starwars.com/databank/character/marajadeskywalker/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/marajadeskywalker/index.html) is defunct)
 [^DFS1-4]: [[The Dark Forces Saga]]: [Part 1](https://web.archive.org/web/20100430040726/http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) is defunct)
-[^BTS-blog-5]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/RyanKaufman/4) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/4) is defunct)"
+[^BTS-blog-5]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/ryankaufman/4) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/4) is defunct)"
 [^V-6]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
 
 In other languages

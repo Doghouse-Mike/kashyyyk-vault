@@ -3,10 +3,11 @@ title: "Egoreg"
 aliases:
   - "Captain Egoreg"
 source: "https://starwars.fandom.com/wiki/Egoreg"
-revision: 13354912
-archived: 2026-12-02
+revision: 15892041
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Tatooinians]]"
@@ -24,6 +25,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Human - Legends\|Human]][^Rebellious-Robot-1] |
 > | Gender | [[Gender - Legends\|Male]][^Rebellious-Robot-1] |
+> | Pronouns | He/him[^Rebellious-Robot-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Super-vaporator]] project[^Rebellious-Robot-1] |
 

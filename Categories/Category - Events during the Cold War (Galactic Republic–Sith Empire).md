@@ -1,11 +1,34 @@
 ---
 title: "Category:Events during the Cold War (Galactic Republic–Sith Empire)"
+aliases:
+  - "Category:Events during the Cold War (Galactic Republic–Sith Empire)"
+  - "Category:Events during the Cold War (Galactic Republic-Sith Empire)"
+source: "https://starwars.fandom.com/wiki/Category:Events_during_the_Cold_War_(Galactic_Republic–Sith_Empire)"
+revision: 15429797
+archived: 2026-12-21
+categories:
+  - "[[Category - Cold War (Galactic Republic–Sith Empire)]]"
+  - "[[Category - Events during the Sith Wars]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for events that took place during the time frame of the [[Cold War (Galactic Republic–Sith Empire)|Cold War]], but were either not military operations or were not specifically related to the overall conflict, either directly or by proxy.
 
-# Events during the Cold War (Galactic Republic–Sith Empire)
+> For battles, see [[Category - Battles of the Cold War (Galactic Republic–Sith Empire)|Category:Battles of the Cold War (Galactic Republic–Sith Empire)]].
+>
+> For campaigns, see [[Category - Campaigns of the Cold War (Galactic Republic–Sith Empire)|Category:Campaigns of the Cold War (Galactic Republic–Sith Empire)]].
+>
+> For proxy wars, see [[Category - Proxy wars of the Cold War (Galactic Republic–Sith Empire)|Category:Proxy wars of the Cold War (Galactic Republic–Sith Empire)]].
+>
+> For missions, see [[Category - Missions of the Cold War (Galactic Republic–Sith Empire)|Category:Missions of the Cold War (Galactic Republic–Sith Empire)]].
+>
+> For laws and acts, see [[Category - Cold War (Galactic Republic–Sith Empire) laws and acts|Category:Cold War (Galactic Republic–Sith Empire) laws and acts]].
+>
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:%C3%89v%C3%A9nements_de_la_Guerre_Froide)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,20 @@
 ---
 title: "Category:Members of Havoc Squad"
+aliases:
+  - "Category:Members of Havoc Squad"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_Havoc_Squad"
+revision: 13586357
+archived: 2026-12-22
+categories:
+  - "[[Category - Republic Special Forces personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Republic Special Forces Division]] unit [[Havoc Squad]]
 
-# Members of Havoc Squad
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_de_l%27escouade_du_Chaos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

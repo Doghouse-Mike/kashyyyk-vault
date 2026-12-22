@@ -3,8 +3,8 @@ title: "Twin Stars of Kira (sourcebook)"
 aliases:
   - "Twin Stars of Kira (West End Games)"
 source: "https://starwars.fandom.com/wiki/Twin_Stars_of_Kira_(sourcebook)"
-revision: 15643507
-archived: 2026-12-03
+revision: 15890179
+archived: 2026-12-21
 categories:
   - "[[Category - 1993 releases]]"
   - "[[Category - Legends media]]"
@@ -141,7 +141,7 @@ Organisms
 
 Droid models
 
-| - [[Droid - Legends\|Droid]]   - [[Assassin droid - Legends\|Assassin droid]] (as assassin Droid)     - [[Eradicator E8U]]   - [[B1-series worker droid]] (as B1 worker Droid)   - [[Espionage droid]] (as espionage Droid)     - [[Mer-9 Protocol Droid]]   - [[Interrogation droid - Legends\|Interrogation droid]] (as interrogator Droid)   - [[Maintenance droid - Legends\|Maintenance droid]] (as maintenance Droid)   - [[Protocol droid - Legends\|Protocol droid]] (as protocol unit)     - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] (as 3P0 Droid)   - [[Service droid - Legends\|Service droid]] (as serving Droid) |
+| - [[Droid - Legends\|Droid]]   - [[Assassin droid - Legends\|Assassin droid]] (as assassin Droid)     - [[Eradicator E8U]]   - [[B1-series worker droid]] (as B1 worker Droid)   - [[Espionage droid - Legends\|Espionage droid]] (as espionage Droid)     - [[Mer-9 Protocol Droid]]   - [[Interrogation droid - Legends\|Interrogation droid]] (as interrogator Droid)   - [[Maintenance droid - Legends\|Maintenance droid]] (as maintenance Droid)   - [[Protocol droid - Legends\|Protocol droid]] (as protocol unit)     - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] (as 3P0 Droid)   - [[Service droid - Legends\|Service droid]] (as serving Droid) |
 | --- |
 
 Events

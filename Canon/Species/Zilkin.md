@@ -1,8 +1,8 @@
 ---
 title: "Zilkin"
 source: "https://starwars.fandom.com/wiki/Zilkin"
-revision: 15822538
-archived: 2026-12-03
+revision: 15898156
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mid Rim sentient species]]"
@@ -60,8 +60,7 @@ tags:
 ## Sources
 
 - ["Missing in Action" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200202042439/https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide))
-
-   [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct) (First identified as Zilkin)
+- [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct) (First identified as Zilkin)
 - [Introducing *Star Wars Rebels: The Visual Guide*](https://web.archive.org/web/20200425020528/https://www.starwars.com/news/introducing-star-wars-rebels-the-visual-guide) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/introducing-star-wars-rebels-the-visual-guide) is obsolete)
 - [[Star Wars Helmet Collection 12|*Star Wars Helmet Collection*: Imperial Gunner]] Databank A-Z: Cosians–Dagobah (Picture only)
 - *[[Ultimate Star Wars]]*
@@ -74,6 +73,7 @@ tags:
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 - "[[BB-8 and Other Astromech Droids]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 - [Abafar](https://www.starwars.com/databank/abafar) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220714230003/https://www.starwars.com/databank/abafar))
 - [Colonel Meebur Gascon](https://www.starwars.com/databank/colonel-meebur-gascon) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170704172007/https://www.starwars.com/databank/colonel-meebur-gascon))
 - [Zilkin](https://www.starwars.com/databank/zilkin) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190924001004/https://www.starwars.com/databank/zilkin))
@@ -95,4 +95,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Zilkinowie)
 
 - Related categories:
-- Zilkins
+- [[Category - Zilkins|Zilkins]]

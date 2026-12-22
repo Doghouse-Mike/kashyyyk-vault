@@ -1,11 +1,18 @@
 ---
 title: "Category:Clone gunners"
+aliases:
+  - "Category:Clone gunners"
+source: "https://starwars.fandom.com/wiki/Category:Clone_gunners"
+revision: 13953291
+archived: 2026-12-21
+categories:
+  - "[[Category - Clone troopers]]"
+  - "[[Category - Gunners]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Clone gunners
+This is category for [[Clone gunner|Clone gunners]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

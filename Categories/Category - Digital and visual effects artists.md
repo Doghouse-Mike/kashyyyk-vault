@@ -1,11 +1,13 @@
 ---
 title: "Category:Digital and visual effects artists"
+aliases:
+  - "Category:Digital and visual effects artists"
+source: "https://starwars.fandom.com/wiki/Category:Digital_and_visual_effects_artists"
+revision: 15867155
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Digital and visual effects artists
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

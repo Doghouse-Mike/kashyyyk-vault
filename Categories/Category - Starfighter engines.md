@@ -1,15 +1,27 @@
 ---
 title: "Category:Starfighter engines"
+aliases:
+  - "Category:Starfighter engines"
+source: "https://starwars.fandom.com/wiki/Category:Starfighter_engines"
+revision: 13622812
+archived: 2026-12-22
+categories:
+  - "[[Category - Starfighter components]]"
+  - "[[Category - Starship engines by scale]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Engine - Legends|engines]] used on [[Starfighter - Legends|starfighters]].
 
-# Starfighter engines
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%9C%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%AB%E1%83%A0%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Y%C4%B1ld%C4%B1z_sava%C5%9F%C3%A7%C4%B1s%C4%B1_motorlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (89)
+## Pages in this category (91)
 
 - [[221 sublight engine]]
 - [[2a fission engine]]
@@ -26,6 +38,8 @@ tags:
 - [[A-9x thrust engine]]
 - [[Advanced SLAM]]
 - [[Boshaa-C'hi Ion Drive]]
+- [[Category - Hyperdrive docking rings|Category:Hyperdrive docking rings]]
+- [[Category - Starfighter engine components|Category:Starfighter engine components]]
 - [[Event Horizon (engine)]]
 - [[Firestorm 2 engine]]
 - [[Galaxy-15 ion engine - Legends|Galaxy-15 ion engine/Legends]]

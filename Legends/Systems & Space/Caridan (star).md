@@ -1,8 +1,8 @@
 ---
 title: "Caridan (star)"
 source: "https://starwars.fandom.com/wiki/Caridan_(star)"
-revision: 15791567
-archived: 2026-12-02
+revision: 15905100
+archived: 2026-12-21
 categories:
   - "[[Category - Carida system locations]]"
   - "[[Category - Destroyed stars]]"
@@ -29,7 +29,7 @@ tags:
 > | Space stations | [[Nova Station]] |
 > | Asteroids | • [[Carida's Blade]] [[Asteroid field - Legends\|asteroid belt]]<br>• [[Carida's Helm]] [[Asteroid field - Legends\|frozen debris belt]] |
 
-**Caridan** was the name of the primary [[Star - Legends|star]] in the [[Carida system - Legends|Carida system]].[^Wizards-2] When [[Kyp Durron]] was controlled by the [[Sith - Legends|Sith]] Lord [[Exar Kun - Legends|Exar Kun]] and took control of the [[Superweapon - Legends|superweapon]] [[Sun Crusher]], the star was shot with a [[Resonance torpedo|resonance torpedo]]. Upon impact, the torpedo burrowed into the star's core releasing dense packets of energy that rendered the star's core unstable, initiating a chain-reaction [[Supernova - Legends|supernova]]. The star ripped itself apart in the explosion, sending waves of energy and [[Radiation - Legends|radiation]] out across the system, destroying every [[Planet - Legends|planet]] in its path.
+**Caridan** was the name of the primary [[Star - Legends|star]] in the [[Carida system - Legends|Carida system]].[^Wizards-2] When [[Kyp Durron]] was controlled by the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Exar Kun - Legends|Exar Kun]] and took control of the [[Superweapon - Legends|superweapon]] [[Sun Crusher]], the star was shot with a [[Resonance torpedo|resonance torpedo]]. Upon impact, the torpedo burrowed into the star's core releasing dense packets of energy that rendered the star's core unstable, initiating a chain-reaction [[Supernova - Legends|supernova]]. The star ripped itself apart in the explosion, sending waves of energy and [[Radiation - Legends|radiation]] out across the system, destroying every [[Planet - Legends|planet]] in its path.[^CotF-3]
 
 ## Appearances
 
@@ -52,3 +52,4 @@ tags:
 
 [^Region-1]: *[[The Essential Atlas]]* — Client States and Miscellaneous Regions map
 [^Wizards-2]: [[Carida - Heavy Duty|Carida: Heavy Duty]]: [Part 1: Weight Training](https://web.archive.org/web/20090603072612/http://www.wizards.com/default.asp?x=starwars/article/sw20030904carida1) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030904carida1) is defunct)
+[^CotF-3]: *[[Champions of the Force]]*

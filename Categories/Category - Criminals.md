@@ -1,15 +1,31 @@
 ---
 title: "Category:Criminals"
+aliases:
+  - "Category:Criminals"
+  - "Criminal"
+source: "https://starwars.fandom.com/wiki/Category:Criminals"
+revision: 14792415
+archived: 2026-12-21
+categories:
+  - "[[Category - Crime]]"
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for criminals, outlaws, and scoundrels.
 
-# Criminals
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Gesetzlose)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Criminales)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Criminels)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%9B%E1%83%9C%E1%83%90%E1%83%A8%E1%83%90%E1%83%95%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Su%C3%A7lular)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,881)
+## Pages in this category (1,900)
 
 - [[8t88 - Legends|8t88/Legends]]
 - [[A'jidre Skrigatov]]
@@ -209,6 +225,22 @@ tags:
 - [[Carnor Jax's father]]
 - [[Carto Deeves]]
 - [[Casimir Everard]]
+- [[Category - Assassins|Category:Assassins]]
+- [[Category - Con artists|Category:Con artists]]
+- [[Category - Crime lords|Category:Crime lords]]
+- [[Category - Criminal occupations|Category:Criminal occupations]]
+- [[Category - Criminal organizations|Category:Criminal organizations]]
+- [[Category - Criminals by faction|Category:Criminals by faction]]
+- [[Category - Drug dealers|Category:Drug dealers]]
+- [[Category - Enforcers|Category:Enforcers]]
+- [[Category - Forgers|Category:Forgers]]
+- [[Category - Mercenaries|Category:Mercenaries]]
+- [[Category - Narkina 5 Imperial Prison Complex prisoners|Category:Narkina 5 Imperial Prison Complex prisoners]]
+- [[Category - Pirates|Category:Pirates]]
+- [[Category - Smugglers|Category:Smugglers]]
+- [[Category - Swoop gang members|Category:Swoop gang members]]
+- [[Category - Terrorists|Category:Terrorists]]
+- [[Category - Thieves|Category:Thieves]]
 - [[Cazzush]]
 - [[Cel N'ero]]
 - [[Ceore]]
@@ -300,6 +332,7 @@ tags:
 - [[Daynar Corsh]]
 - [[Deata Dau]]
 - [[Dedra Meero]]
+- [[Dedra Meero's parents]]
 - [[Dee Skaak]]
 - [[Deeng]]
 - [[Defiler]]
@@ -728,6 +761,7 @@ tags:
 - [[Karrst]]
 - [[Karsunn Nepto]]
 - [[Kateo]]
+- [[Katrull]]
 - [[Kavas Urdano]]
 - [[Kawal Tane]]
 - [[Kaydera Kay]]
@@ -751,6 +785,7 @@ tags:
 - [[Khalu]]
 - [[Khel Tanna]]
 - [[Khrask]]
+- [[Khro Bassic]]
 - [[Khundu]]
 - [[Ki'shai]]
 - [[Kiatha]]
@@ -992,24 +1027,5 @@ tags:
 - [[Naley Frifa]]
 - [[Namoi Kann]]
 - [[Nampi]]
-- [[Nan Mercador]]
-- [[Nancifer Sandsee]]
-- [[Nanno L'a]]
-- [[Nar'rayya]]
-- [[Narb]]
-- [[Nardakka]]
-- [[Narin]]
-- [[Naroon Cuthus]]
-- [[Nastyboy]]
-- [[Nateba Kerr]]
-- [[Nawara Blen]]
-- [[Ne'lear]]
-- [[Nee Tonna]]
-- [[Neeamesh Dym's murderer]]
-- [[Neechak]]
-- [[Neeko Payvees]]
-- [[Nerrik]]
-- [[Nethlek Vaa]]
-- [[Nevo]]
 
-*…and 881 more — see this note's backlinks.*
+*…and 900 more — see this note's backlinks.*

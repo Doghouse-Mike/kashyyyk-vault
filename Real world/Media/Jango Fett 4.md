@@ -1,8 +1,8 @@
 ---
 title: "Jango Fett 4"
 source: "https://starwars.fandom.com/wiki/Jango_Fett_4"
-revision: 15884912
-archived: 2026-12-02
+revision: 15885847
+archived: 2026-12-21
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Canon media]]"
@@ -91,6 +91,13 @@ Variant cover by Tony Daniel
 ![Pride variant cover by Javier Garrón|185](https://static.wikia.nocookie.net/starwars/images/d/df/JangoFett4-variant-Garron.jpg/revision/latest/scale-to-width-down/800)
 
 Pride variant cover by [[Javier Garrón]]
+
+![Textless Pride variant cover by Javier Garrón|185](https://static.wikia.nocookie.net/starwars/images/f/fa/JangoFett4-textlessSinjirvariant-Garron.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Textless Pride variant cover by Javier Garrón
+
+Textless Pride variant cover by Javier Garrón
 
 ![Colorless Pride variant cover by Javier Garrón|185](https://static.wikia.nocookie.net/starwars/images/c/c1/JangoFett4-colorlessvariant-Garron.jpg/revision/latest/scale-to-width-down/800)
 

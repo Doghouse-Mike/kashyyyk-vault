@@ -1,8 +1,8 @@
 ---
 title: "Jel-Novi"
 source: "https://starwars.fandom.com/wiki/Jel-Novi"
-revision: 15885318
-archived: 2026-12-02
+revision: 15890417
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire locations]]"
@@ -48,9 +48,9 @@ Jel-Novi was a location on [[Ghorman]], a [[Planet|planet]][^WAY-1] in the [[Ser
 
 An Imperial-aligned reporter (pictured) characterized an event in Jel-Novi as terrorism
 
-In [[2 BBY]], an [[Event in Jel-Novi|event]] occurred in Jel-Novi which the [[Galactic Empire]] characterized as [[Terrorist|terrorism]][^Messenger-2] as part of their [[Anti-Ghorman whispering campaign|anti-Ghorman whispering campaign]], aiming to reinforce control of Ghorman so as to [[Mining|mine]] the planet's [[Kalkite|kalkite]]. Such a [[Mineral|mineral]] was needed to coat the reactor lenses of the[^OYL-4] [[Hypermatter reactor|hypermatter reactor]][^AEYNTKUE-5] on the [[DS-1 Orbital Battle Station]] as part of [[Darth Sidious|the Emperor's]] "[[Project Celestial Power|Energy Project]]."[^OYL-4]
+In [[2 BBY]], an [[Event in Jel-Novi|event]] occurred in Jel-Novi which the [[Galactic Empire]] characterized as [[Terrorist|terrorism]][^Messenger-2] as part of their [[Anti-Ghorman whispering campaign|anti-Ghorman whispering campaign]], aiming to reinforce control of Ghorman so as to [[Mining|mine]] the planet's [[Kalkite|kalkite]]. Such a [[Mineral|mineral]] was needed to coat the [[Reactor|reactor]] lenses of[^OYL-4] the [[Hypermatter reactor|hypermatter reactor]] on the [[DS-1 Orbital Battle Station]][^AEYNTKUE-5] as part of the [[Darth Sidious|Emperor's]] "[[Project Celestial Power|Energy Project]]."[^OYL-4]
 
-Three [[Standard week|weeks]] after the event in Jel-Novi, following a [[Firebombing at the Imperial Naval Terminal|firebombing]] of the [[Imperial Naval Terminal]], an Imperial-aligned [[Unidentified reporter 1|reporter]] mentioned the event in Jel-Novi as an example of terrorism.[^Messenger-2] [[Standard day|Days]] later, Imperial [[Starship|ships]] began unloading [[Mining rig|mining equipment]] in Jel-Novi to [[Gouge mining|gouge mine]] Ghorman's kalkite deposits and provoke an [[Ghorman Massacre|uprising]] against the Empire to justify Imperial control of the planet. As protests broke out in Ghorman's [[Capital|capital]] [[City|city]] [[Palmo]] the next [[Local day|day]], [[Imperial Bureau of Standards]] employee [[Syril Karn]] mentioned the unloading of Imperial mining equipment in Jel-Novi to [[ISB Supervisor]] [[Dedra Meero]] when he confronted Meero on the true purpose of the Imperial presence on Ghorman.[^WAY-1]
+Three [[Standard week|weeks]] after the event in Jel-Novi, following a [[Firebombing at the Imperial Naval Terminal|firebombing]] of the [[Imperial Naval Terminal]], an Imperial-aligned [[Unidentified reporter 1|reporter]] mentioned the event in Jel-Novi as an example of terrorism.[^Messenger-2] [[Standard day|Days]] later, Imperial [[Starship|ships]] began unloading [[Mining rig|mining equipment]] in Jel-Novi to [[Gouge mining|gouge mine]] Ghorman's kalkite deposits and provoke an [[Ghorman Massacre|uprising]] against the Empire to justify Imperial control of the planet. As protests broke out in Ghorman's [[Capital|capital]] [[City|city]] [[Palmo]] the next [[Local day|day]], [[Imperial Bureau of Standards]] employee [[Syril Karn]] mentioned the unloading of Imperial mining equipment in Jel-Novi to [[ISB Supervisor]] [[Dedra Meero]] when he confronted Meero about the true purpose of the Imperial presence on Ghorman.[^WAY-1]
 
 ## Behind the scenes
 

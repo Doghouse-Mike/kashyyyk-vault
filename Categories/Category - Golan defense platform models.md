@@ -1,11 +1,16 @@
 ---
 title: "Category:Golan defense platform models"
+aliases:
+  - "Category:Golan defense platform models"
+source: "https://starwars.fandom.com/wiki/Category:Golan_defense_platform_models"
+revision: 14100588
+archived: 2026-12-21
+categories:
+  - "[[Category - Defense platform classes]]"
+  - "[[Category - Golan Arms products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Golan defense platform models
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

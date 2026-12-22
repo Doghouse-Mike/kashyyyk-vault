@@ -5,8 +5,8 @@ aliases:
   - "Hutt Grappa"
   - "Master Grappa"
 source: "https://starwars.fandom.com/wiki/Grappa_(Hutt)"
-revision: 14993210
-archived: 2026-12-02
+revision: 15891252
+archived: 2026-12-21
 categories:
   - "[[Category - Black Sun members]]"
   - "[[Category - Crime lords]]"
@@ -122,6 +122,7 @@ Grappa's facial [[Tattoo - Legends|tattoo]].
    "[[How the Other Half Hunts]]" — [[Star Wars Gamer 6|*Star Wars Gamer* 6]]
 - [[The Official Star Wars Fact File 51|*The Official Star Wars Fact File* 51]] GRA 1-2: Grappa the Hutt's Droid – 4/NG
 - [[The Official Star Wars Fact File 132|*The Official Star Wars Fact File* 132]] HUT 11-12: Grappa the Hutt
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - [[The Dark Forces Saga]]: [Part 1](https://web.archive.org/web/20100430040726/http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) is defunct)
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]* (Under *Crimson Empire II: Council of Blood*)
 - *[[The Complete Star Wars Encyclopedia]]*

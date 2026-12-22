@@ -1,11 +1,18 @@
 ---
 title: "Category:Lower City locations"
+aliases:
+  - "Category:Lower City locations"
+source: "https://starwars.fandom.com/wiki/Category:Lower_City_locations"
+revision: 15178352
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by planetary region]]"
+  - "[[Category - Taris locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lower City locations
+Locations in the [[Lower City]] on [[Taris - Legends|Taris]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

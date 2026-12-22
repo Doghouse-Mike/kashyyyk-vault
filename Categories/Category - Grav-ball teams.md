@@ -1,11 +1,16 @@
 ---
 title: "Category:Grav-ball teams"
+aliases:
+  - "Category:Grav-ball teams"
+source: "https://starwars.fandom.com/wiki/Category:Grav-ball_teams"
+revision: 6238652
+archived: 2026-12-21
+categories:
+  - "[[Category - Grav-ball]]"
+  - "[[Category - Sporting teams]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Grav-ball teams
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

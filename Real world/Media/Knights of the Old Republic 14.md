@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Knights of the Old Republic 14: Days of Fear, Part 2"
   - "Star Wars: Knights of the Old Republic 14: Days of Fear, Part 2"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_14"
-revision: 14755554
-archived: 2026-12-02
+revision: 15893537
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Legends media]]"
@@ -134,7 +134,7 @@ Miscellanea
 ## External links
 
 - [Star Wars: Knights of the Old Republic #14](https://www.darkhorse.com/Comics/14-395/Star-Wars-Knights-of-the-Old-Republic-14) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20160103084231/https://www.darkhorse.com/Comics/14-395/Star-Wars-Knights-of-the-Old-Republic-14))
-- [*Star Wars: Knights of the Old Republic #14*](https://www.farawaypress.com/comics/swknights/swkotor14.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211053723/https://www.farawaypress.com/comics/swknights/swkotor14.html))
+- [*Star Wars: Knights of the Old Republic #14*](https://www.farawaypress.com/comics/swknights/swkotor14.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211053723/https://www.farawaypress.com/comics/swknights/swkotor14.html))
 
 In other languages
 

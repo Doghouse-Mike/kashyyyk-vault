@@ -1,8 +1,8 @@
 ---
 title: "Deko Neimoidia system"
 source: "https://starwars.fandom.com/wiki/Deko_Neimoidia_system"
-revision: 15481453
-archived: 2026-12-02
+revision: 15893817
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square N-11]]"

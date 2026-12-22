@@ -1,8 +1,8 @@
 ---
 title: "Oligarchy"
 source: "https://starwars.fandom.com/wiki/Oligarchy"
-revision: 15631178
-archived: 2026-12-02
+revision: 15896561
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Systems of government]]"
@@ -17,6 +17,7 @@ An **oligarchy** was a system of government in which a typically small group of 
 - [[Cadinth Oligarchy]][^Hnn-Cadinth-Loyalty-Uncertain-After-Jedi-Death-1]
 - [[Chiss Ascendancy - Legends|Chiss Ascendancy]]
 - [[Imperial Remnant - Legends|Imperial Remnant]]
+- [[Utapaun Committee - Legends|Utapaun Committee]][^Wizards-Pau-ans-2]
 
 ## Appearances
 
@@ -29,10 +30,12 @@ An **oligarchy** was a system of government in which a typically small group of 
 ## Sources
 
 - *[[Tales of the Jedi Companion]]*
+- [Saga Edition Web Enhancement: The Pau'ans](https://web.archive.org/web/20071021083307/http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementpauans) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementpauans) is defunct)
 
 ## Notes and references
 
 [^Hnn-Cadinth-Loyalty-Uncertain-After-Jedi-Death-1]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Cadinth Loyalty Uncertain After Jedi Death](https://web.archive.org/web/20130728125020/http://www.holonetnews.com/55/jediwatch/1359_2.html) — [[HoloNet News Vol. 531 55|*HoloNet News Vol. 531* #55]]  ([original site](http://www.holonetnews.com/55/jediwatch/1359_2.html) is defunct)
+[^Wizards-Pau-ans-2]: [Saga Edition Web Enhancement: The Pau'ans](https://web.archive.org/web/20071021083307/http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementpauans) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementpauans) is defunct)
 
 ## External links
 

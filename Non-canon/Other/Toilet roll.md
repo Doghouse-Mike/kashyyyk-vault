@@ -1,8 +1,8 @@
 ---
 title: "Toilet roll"
 source: "https://starwars.fandom.com/wiki/Toilet_roll"
-revision: 15785813
-archived: 2026-12-03
+revision: 15894599
+archived: 2026-12-21
 categories:
   - "[[Category - In-universe articles]]"
   - "[[Category - Non-canon Legends articles]]"
@@ -21,7 +21,7 @@ Assumption ends here.
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

@@ -3,11 +3,12 @@ title: "Courtenay Taylor"
 aliases:
   - "Courtney Taylor"
 source: "https://starwars.fandom.com/wiki/Courtenay_Taylor"
-revision: 15692142
-archived: 2026-12-02
+revision: 15894678
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars Jedi - Fallen Order voice actors]]"
   - "[[Category - Star Wars Jedi - Survivor voice actors]]"
+  - "[[Category - Star Wars - Knights of the Old Republic Remake voice actors]]"
   - "[[Category - Star Wars - Knights of the Old Republic voice actors]]"
   - "[[Category - Star Wars - The Old Republic voice actors]]"
 kind: "People"
@@ -35,6 +36,7 @@ tags:
 | [[2021]] | *[[Star Wars Jedi - Fallen Order\|Star Wars Jedi: Fallen Order]]* | Additional Voices |
 | [[2023]] | *[[Star Wars Jedi - Survivor\|Star Wars Jedi: Survivor]]* | Additional Voices |
 | [[2026]] | *[[Star Wars Zero Company]]* | The Mentor |
+| TBD | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic Remake]]* | Juhani |
 
 ## Notes and references
 

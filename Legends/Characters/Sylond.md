@@ -1,10 +1,10 @@
 ---
 title: "Sylond"
 source: "https://starwars.fandom.com/wiki/Sylond"
-revision: 14997281
-archived: 2026-12-03
+revision: 15893352
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
+  - "[[Category - Aquala]]"
   - "[[Category - Business owners and executives]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
@@ -17,7 +17,7 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Aqualish - Legends\|Aqualish]][^Ando-1] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Aquala - Legends\|Aquala]])[^Ando-1] |
 > | Gender | [[Gender - Legends\|Male]][^Ando-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Sylond's Speeder Rentals]][^Ando-1] |

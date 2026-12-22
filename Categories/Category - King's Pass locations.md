@@ -1,11 +1,17 @@
 ---
 title: "Category:King's Pass locations"
+aliases:
+  - "Category:King's Pass locations"
+source: "https://starwars.fandom.com/wiki/Category:King's_Pass_locations"
+revision: 14597599
+archived: 2026-12-22
+categories:
+  - "[[Category - Alderaan locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# King's Pass locations
+Locations in [[King's Pass]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Droid models of the Alliance to Restore the Republic"
+aliases:
+  - "Category:Droid models of the Alliance to Restore the Republic"
+source: "https://starwars.fandom.com/wiki/Category:Droid_models_of_the_Alliance_to_Restore_the_Republic"
+revision: 15567393
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance to Restore the Republic]]"
+  - "[[Category - Droid models by affiliation]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid models of the Alliance to Restore the Republic
+Droid models used in an official capacity by the [[Alliance to Restore the Republic]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -49,8 +56,8 @@ tags:
 - [[R2-series astromech droid - Legends|R2-series astromech droid/Legends]]
 - [[R3-series astromech droid]]
 - [[R3-series astromech droid - Legends|R3-series astromech droid/Legends]]
-- [[R4 astromech droid]]
-- [[R4 astromech droid - Legends|R4 astromech droid/Legends]]
+- [[R4-series astromech droid]]
+- [[R4-series astromech droid - Legends|R4-series astromech droid/Legends]]
 - [[R5 series astromech droid]]
 - [[R5-series astromech droid]]
 - [[R7-series astromech droid]]

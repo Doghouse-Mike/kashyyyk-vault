@@ -1,11 +1,15 @@
 ---
 title: "Category:Verbobrains"
+aliases:
+  - "Category:Verbobrains"
+source: "https://starwars.fandom.com/wiki/Category:Verbobrains"
+revision: 15641669
+archived: 2026-12-22
+categories:
+  - "[[Category - Droid brains]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Verbobrains
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

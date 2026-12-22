@@ -1,8 +1,8 @@
 ---
 title: "Goran Kleut"
 source: "https://starwars.fandom.com/wiki/Goran_Kleut"
-revision: 14434592
-archived: 2026-12-02
+revision: 15895015
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Episode III Revenge of the Sith actors]]"
 kind: "People"
@@ -16,6 +16,10 @@ tags:
 > | Occupation | Actor[^Interview-1] |
 
 **Goran Kleut** was an actor who portrayed [[Lampay Fay]] in [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]].[^Interview-1]
+
+## Sources
+
+- [[Episode III Set Diary]] - [Wrapped Once Again](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20040903.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 
 ## Notes and references
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Nikto Sector locations"
+aliases:
+  - "Category:Nikto Sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Nikto_Sector_locations"
+revision: 5158404
+archived: 2026-12-22
+categories:
+  - "[[Category - Nar Shaddaa locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nikto Sector locations
+Locations in the [[Nikto Sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

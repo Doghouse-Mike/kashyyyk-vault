@@ -1,11 +1,17 @@
 ---
 title: "Category:Vashans"
+aliases:
+  - "Category:Vashans"
+source: "https://starwars.fandom.com/wiki/Category:Vashans"
+revision: 11437831
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vashans
+For members of the [[Vashan]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

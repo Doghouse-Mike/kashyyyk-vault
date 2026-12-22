@@ -1,11 +1,21 @@
 ---
 title: "Category:Kaamos Territory locations"
+aliases:
+  - "Category:Kaamos Territory locations"
+source: "https://starwars.fandom.com/wiki/Category:Kaamos_Territory_locations"
+revision: 14264952
+archived: 2026-12-22
+categories:
+  - "[[Category - Alderaan locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Kaamos Territory]].
 
-# Kaamos Territory locations
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_du_Territoire_Kaamos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

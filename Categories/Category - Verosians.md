@@ -1,11 +1,17 @@
 ---
 title: "Category:Verosians"
+aliases:
+  - "Category:Verosians"
+source: "https://starwars.fandom.com/wiki/Category:Verosians"
+revision: 12009439
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Verosians
+This category is for members of the [[Verosian]] [[Species|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

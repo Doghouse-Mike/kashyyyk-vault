@@ -1,15 +1,15 @@
 ---
 title: "Buck (tauntaun)"
 source: "https://starwars.fandom.com/wiki/Buck_(tauntaun)"
-revision: 13473278
-archived: 2026-12-02
+revision: 15906268
+archived: 2026-12-21
 categories:
   - "[[Category - Fictional individual creatures]]"
   - "[[Category - Named creatures]]"
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Tauntauns]]"
 homeworld:
-  - "[[Hoth]]"
+  - "[[Hoth - Legends]]"
 continuity: "Non-canon"
 kind: "Characters"
 tags:
@@ -21,9 +21,9 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Hoth]][^bully-1] |
+> | Homeworld | [[Hoth - Legends\|Hoth]][^bully-1] |
 > | **Descriptive information** | |
-> | Species | [[Tauntaun]][^bully-1] |
+> | Species | [[Tauntaun - Legends\|Tauntaun]][^bully-1] |
 > | **Chronological & political information** | |
 > | Owner(s) | • An abusive caretaker[^bully-1]<br>• Abusive owners[^bully-1]<br>• Jedi owner[^bully-1] |
 

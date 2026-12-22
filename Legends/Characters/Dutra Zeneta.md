@@ -1,8 +1,8 @@
 ---
 title: "Dutra Zeneta"
 source: "https://starwars.fandom.com/wiki/Dutra_Zeneta"
-revision: 15240190
-archived: 2026-12-02
+revision: 15890206
+archived: 2026-12-21
 categories:
   - "[[Category - Infiltrators]]"
   - "[[Category - Jin]]"
@@ -64,7 +64,7 @@ Sometime after [[0 ABY - Legends|0 ABY]],[^Dating-7] Zeneta completed his twenti
 
 Zeneta, holding the [[Military rank - Legends|rank]] of [[Lieutenant - Legends|lieutenant]], formed [[Shroud Team]], which was composed entirely of [[Alien - Legends|non-Humans]]. The [[Rodian - Legends|Rodian]] [[Dheendo]] served as the unit's primary contact Foster Agent and Zeneta's [[Executive officer - Legends|second-in-command]]. [[Thilis-Brin]], an [[Ishi Tib - Legends|Ishi Tib]], functioned as the team's [[Technician - Legends|technician]], while [[Tamo Lan]], a [[Carosite]], provided [[Medic - Legends|medical]] services. [[Gondara]], an [[Aqualish - Legends|Aqualish]] teenager, served as Lan's assistant. Shroud Team was inserted into [[Corint City]], the [[Capital - Legends|capital]] of the [[Planet - Legends|planet]] [[Pirik]] in the [[Divis Arm - Legends|Divis Arm]]. Corint [[City - Legends|City]] was a fertile recruiting ground for new Alliance operatives and sympathizers and was often used by Alliance operatives seeking refuge. In addition, the population of Corint City was largely alien, with [[Human - Legends|Humans]] only representing around 5 percent of the settlement's 10 million residents. This allowed the all-alien Shroud Team to blend in with the local population more easily. In the first seven [[Standard month - Legends|standard months]] of its deployment—equating to eleven local months—Shroud Team successfully returned sixteen agents, including [[Togorian - Legends|Togorian]] Agent [[Tynan Ryln Mei]], to the Alliance. Shroud Team's success rate earned it a great deal of respect from other Foster Agents. In addition to its primary mission, Shroud Team also acquired provisions and equipment for the Alliance. Some the team kept for its own operations, others were for the use of the operatives whom they returned to active duty, and the rest was distributed to other Alliance units operating in the Divis Arm.[^Shroud-2]
 
-Zeneta often conversed with an [[Espionage droid|espionage droid]] fitted with a modified [[TranLang III communications module - Legends|TranLang III communications module]] who used certain predetermined code phrases and words to relay information to a receiving agent. The information passed to Zeneta in this fashion led to the Alliance capturing two command [[Frigate - Legends|frigates]] along the [[Sisar Run - Legends|Sisar Run]].[^Field-4]
+Zeneta often conversed with an [[Espionage droid - Legends|espionage droid]] fitted with a modified [[TranLang III communications module - Legends|TranLang III communications module]] who used certain predetermined code phrases and words to relay information to a receiving agent. The information passed to Zeneta in this fashion led to the Alliance capturing two command [[Frigate - Legends|frigates]] along the [[Sisar Run - Legends|Sisar Run]].[^Field-4]
 
 ## Personality and traits
 

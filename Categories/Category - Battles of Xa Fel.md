@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Xa Fel"
+aliases:
+  - "Category:Battles of Xa Fel"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Xa_Fel"
+revision: 12285274
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Kanchen sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Xa Fel
+Battles, missions, conflicts, etc. on or around [[Xa Fel - Legends|Xa Fel]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,12 +4,13 @@ aliases:
   - "Korriban Sith zombie"
   - "Korriban Zombie"
 source: "https://starwars.fandom.com/wiki/Korriban_zombie"
-revision: 15775073
-archived: 2026-12-02
+revision: 15894980
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Semi-sentient species]]"
   - "[[Category - Sith magic]]"
+  - "[[Category - Zombies]]"
 counterpart: "[[Animated skeleton]]"
 designation: "Semi-sentient"
 homeworld:
@@ -167,6 +168,3 @@ A continuity inconsistency seems to exist concerning the origin of the Korriban 
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Zombi_de_Korriban)
-
-- Related categories:
-- Zombies

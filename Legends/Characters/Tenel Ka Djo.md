@@ -8,8 +8,8 @@ aliases:
   - "Tenel Ka"
   - "Tenel Ka Chume Ta' Djo"
 source: "https://starwars.fandom.com/wiki/Tenel_Ka_Djo"
-revision: 15831793
-archived: 2026-12-03
+revision: 15889011
+archived: 2026-12-21
 categories:
   - "[[Category - Djo family]]"
   - "[[Category - Females]]"
@@ -507,7 +507,7 @@ Tenel Ka's rancor tooth lightsaber
 
 While starting out in her Jedi training, Tenel Ka rarely called upon the Force, preferring to use her enhanced physical abilities; to heavily rely on such special abilities, to her, showed weakness. But when the need arose, she would generally not hold back.[^hotf-4] It was not until shortly after her accident that she would trust more in the Force.[^lightsabers-7] She was rather skilled at telekinesis, as seen when assisting the Solo twins and Lowbacca dislodge the [[Solar collector - Legends|solar panel]] of a TIE fighter;[^hotf-4] she proved capable of delivering Force Pushes and aiming thrown objects at targets.[^jus-9] Tenel Ka had been taught on Dathomir to [[Force speed - Legends|run relatively fast]] while evading [[Blaster - Legends|blasterfire]].[^hotf-4] Connecting with animals was no challenge for Tenel Ka, for she could ride a [[Rancor - Legends|rancor]] as well as any in the Singing Mountain Clan. Like her mother,[^TCoPL-35] she could [[Pyrokinesis|control fire]], making a lit [[Lantern - Legends|lantern]] shine brighter so as to touch the murkiest corners of Vonnda Ra's tent.[^sa-3]
 
-Tenel Ka's defenses were considerable. She brought up a [[Force barrier - Legends|shield]] during her first encounter with Tamith Kai, keeping the Nightsister's Force Push from knocking her down.[^sa-3] Her [[Force sense - Legends|senses]] were highly attuned when entering an area full of dangers, such as the Shadowlands of Kashyyyk.[^dk-10] [[Force empathy - Legends|Reading people's emotions]] would serve her well, especially while she was on Hapes, where treachery abounded.[^lightsabers-7]
+Tenel Ka's defenses were considerable. She brought up a [[Force barrier - Legends|shield]] during her first encounter with Tamith Kai, keeping the Nightsister's Force Push from knocking her down.[^sa-3] Her [[Force sense - Legends|senses]] were highly attuned when entering an area full of dangers, such as the Shadowlands of Kashyyyk.[^dk-10] [[Force empathy - Legends|Reading people's emotions]] would serve her well, especially while she was on Hapes, where treachery abounded.[^lightsabers-7] She was able to use the Force to prolong her pregnancy to last for a year to hide the origin of her child.[^tuq-5]
 
 Given her warrior background, a lightsaber was a suitable weapon for Tenel Ka. She seemed to be evenly matched Jacen Solo during their first sparring match, neither gaining nor losing ground. That he had severed her arm had only been an accident rather than superior skill on his part.[^lightsabers-7] Tenel Ka had to adjust her lightsaber technique with only one arm, substituting brute strength with accuracy. She was barely able to keep up with the likes of [[Tionne Solusar]].[^dk-10]
 

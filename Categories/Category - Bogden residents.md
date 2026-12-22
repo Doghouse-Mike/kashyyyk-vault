@@ -1,11 +1,17 @@
 ---
 title: "Category:Bogden residents"
+aliases:
+  - "Category:Bogden residents"
+source: "https://starwars.fandom.com/wiki/Category:Bogden_residents"
+revision: 12002925
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bogden residents
+This category is for residents of [[Bogden - Legends|Bogden]] and its numerous moons.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "The Mandalorian Armor"
 aliases:
   - "The Bounty Hunter Wars: The Mandalorian Armor"
 source: "https://starwars.fandom.com/wiki/The_Mandalorian_Armor"
-revision: 15695093
-archived: 2026-12-03
+revision: 15890164
+archived: 2026-12-21
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Legends media]]"
@@ -135,7 +135,7 @@ Organisms
 
 Droid models
 
-| - [[Assassin droid - Legends\|Assassin droid]] (In flashback(s))   - [[IG-series - Legends\|IG-series]] (In flashback(s))     - [[IG-88 assassin droid - Legends\|IG-88 assassin droid]] (In flashback(s)) - [[Cleaning droid - Legends\|Cleaning droid]] (First mentioned) - [[Customs droid - Legends\|Customs-inspection droid]] (First appearance) - [[Loader droid - Legends\|Loader droid]]   - [[Inert-screen load shifter]] (First appearance) - [[Medical droid - Legends\|Medical droid]]   - [[MD-3 medical droid]]   - [[MD-5 medical droid]] - [[Protocol droid - Legends\|Protocol droid]] (Mentioned only) - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]] |
+| - [[Assassin droid - Legends\|Assassin droid]] (In flashback(s))   - [[IG-series - Legends\|IG-series]] (In flashback(s))     - [[IG-88 assassin droid - Legends\|IG-88 assassin droid]] (In flashback(s)) - [[Cleaning droid - Legends\|Cleaning droid]] (First mentioned) - [[Customs droid - Legends\|Customs-inspection droid]] (First appearance) - [[Loader droid - Legends\|Loader droid]]   - [[Inert-screen load shifter]] (First appearance) - [[Medical droid - Legends\|Medical droid]]   - [[MD-3 medical droid]]   - [[MD-5 medical droid]] - [[Protocol droid - Legends\|Protocol droid]] (Mentioned only) - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]] |
 | --- |
 
 Events

@@ -1,8 +1,8 @@
 ---
 title: "Zanibar"
 source: "https://starwars.fandom.com/wiki/Zanibar"
-revision: 15781492
-archived: 2026-12-03
+revision: 15893950
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Outer Rim Territories sentient species]]"
@@ -75,6 +75,8 @@ The Zanibar first appeared in the [[November]] [[1998]] [[Dark Horse Comics]] is
 ## Sources
 
 - [[Star Wars Handbook 2 - Crimson Empire|*Star Wars Handbook* 2: *Crimson Empire*]]
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
@@ -100,4 +102,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Zanibarowie)
 
 - Related categories:
-- Zanibar
+- [[Category - Zanibar|Zanibar]]

@@ -1,8 +1,8 @@
 ---
 title: "Starbreaker 12"
 source: "https://starwars.fandom.com/wiki/Starbreaker_12"
-revision: 15871123
-archived: 2026-12-03
+revision: 15888437
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Scout starships]]"
@@ -134,6 +134,7 @@ The *Starbreaker 12* first appeared in [[Star Wars - Tales of the Jedi – The G
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[The Dark Side Sourcebook]]*
 - *[[The New Essential Guide to Characters]]*
+- [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
 - *[[The New Essential Chronology]]*
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*

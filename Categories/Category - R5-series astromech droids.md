@@ -1,11 +1,23 @@
 ---
 title: "Category:R5-series astromech droids"
+aliases:
+  - "Category:R5-series astromech droids"
+source: "https://starwars.fandom.com/wiki/Category:R5-series_astromech_droids"
+revision: 14124479
+archived: 2026-12-22
+categories:
+  - "[[Category - R-series astromech droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# R5-series astromech droids
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:R5-Astromechdroiden)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98%E1%83%90_R5-%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%94%E1%83%A5%E1%83%90%E1%83%9C%E1%83%98%E1%83%99%E1%83%9D%E1%83%A1%E1%83%98_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:R5_Astromechs)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Droidy_astromechaniczne_serii_R5)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:R5-serisi_astromekanik_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

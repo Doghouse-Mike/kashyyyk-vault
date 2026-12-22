@@ -1,15 +1,22 @@
 ---
 title: "Category:Cave systems"
+aliases:
+  - "Category:Cave systems"
+source: "https://starwars.fandom.com/wiki/Category:Cave_systems"
+revision: 15658025
+archived: 2026-12-21
+categories:
+  - "[[Category - Caves]]"
+  - "[[Category - Planetary regions and territories]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cave systems
+Cave systems, as opposed to singular caves.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (52)
+## Pages in this category (55)
 
 - [[Ansharii Caverns]]
 - [[Ansharii Caverns - Legends|Ansharii Caverns/Legends]]
@@ -17,6 +24,9 @@ tags:
 - [[Asonel Caves]]
 - [[Bone Pits]]
 - [[Bubble Cliffs]]
+- [[Catacomb of Eminents]]
+- [[Catacombs]]
+- [[Catacombs (Ossus)]]
 - [[Catacombs of Akiva]]
 - [[Caverns of Colla-Di]]
 - [[Caverns of Forever]]

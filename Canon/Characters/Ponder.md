@@ -3,8 +3,8 @@ title: "Ponder"
 aliases:
   - "Kuuto"
 source: "https://starwars.fandom.com/wiki/Ponder"
-revision: 15716485
-archived: 2026-12-02
+revision: 15887989
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chefs]]"
@@ -37,7 +37,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Republic]][^Sanctuary-1]<br>• [[Ponder's squad]][^Sanctuary-1] |
 
-**Ponder** was a [[Human|human]] [[Gender|male]] [[Cloning|clone]] who served the [[Galactic Republic]] during the [[Clone Wars]] against the [[Confederacy of Independent Systems]]. After his transport carrying his [[Ponder's squad|squad]] was [[Battle on Metalorn (Ponder)|shot down]] on [[Metalorn]], he was the sole survivor, though he lost his [[Limb|leg]] in the process and had to return to [[Kamino]], where he [[Chef|cooked]] meals in the [[Tipoca City cafeteria|mess]] for other [[Clone trooper|clone troopers]]. Unknown to him, a shrapnel injury damaged his [[Behavioral modification biochip|inhibitor chip]]. Eventually, he met the [[Keshiri]] woman [[Sohi]], who had been undercover in the [[Galactic Senate]] [[Spy|spying]] for the Separatists when he was making his case for the [[Wounded Clones Bill]] proposed by [[Senator]] [[Elem Tyzdel]] and backed by [[Padmé Amidala Naberrie|Padmé Amidala]].[^Sanctuary-1]
+**Ponder**, formerly designated **CT-804** and also known by the alias **Kuuto,** was a [[Human|human]] [[Gender|male]] [[Cloning|clone]] who served the [[Galactic Republic]] during the [[Clone Wars]] against the [[Confederacy of Independent Systems]]. After his transport carrying his [[Ponder's squad|squad]] was [[Battle on Metalorn (Ponder)|shot down]] on [[Metalorn]], he was the sole survivor, though he lost his [[Limb|leg]] in the process and had to return to [[Kamino]], where he [[Chef|cooked]] meals in the [[Tipoca City cafeteria|mess]] for other [[Clone trooper|clone troopers]]. Unknown to him, a shrapnel injury damaged his [[Behavioral modification biochip|inhibitor chip]]. Eventually, he met the [[Keshiri]] woman [[Sohi]], who had been undercover in the [[Galactic Senate]] [[Spy|spying]] for the Separatists when he was making his case for the [[Wounded Clones Bill]] proposed by [[Senator]] [[Elem Tyzdel]] and backed by [[Padmé Amidala Naberrie|Padmé Amidala]].[^Sanctuary-1]
 
 Despite being combatants from opposing sides, they fell in love. Around the time of the death of General [[Grievous]] at [[Jedi General]] [[Obi-Wan Kenobi]]'s hands during the [[Battle of Utapau]], he was about to make his case to the [[Jedi Order]] about forgiving Sohi for her part in serving the Separatists during the war, but [[Order 66]] went out, causing the Jedi Temple to be [[Operation - Knightfall|attacked]] by the [[501st Legion]] and Ponder's fellow brothers to kill the Jedi under their own inhibitor chips, forcing Ponder and Sohi to flee [[Coruscant]].[^Sanctuary-1]
 

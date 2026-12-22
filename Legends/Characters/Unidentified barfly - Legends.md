@@ -4,8 +4,8 @@ aliases:
   - "Unidentified barfly/Legends"
   - "Unidentified Human barfly"
 source: "https://starwars.fandom.com/wiki/Unidentified_barfly/Legends"
-revision: 15464795
-archived: 2026-12-03
+revision: 15888637
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"

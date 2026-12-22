@@ -1,8 +1,8 @@
 ---
 title: "Serpent Masters"
 source: "https://starwars.fandom.com/wiki/Serpent_Masters"
-revision: 14990139
-archived: 2026-12-03
+revision: 15905924
+archived: 2026-12-21
 categories:
   - "[[Category - Colonies organizations]]"
   - "[[Category - Legends articles]]"
@@ -27,7 +27,7 @@ tags:
 > ―[[Tanith Shire]]
 >
 
-The **Serpent Masters** were a group of scavengers led by [[Supreme Serpent Master]] [[Tyrann]] on [[Ophideraan]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. These scavengers were based in the [[Great Well]], and commonly wore salvaged [[Stormtrooper - Legends|stormtrooper]] armor. They carried [[Power lance|power lances]] that fired [[Disrupter ray|disrupter rays]].
+The **Serpent Masters** were a group of scavengers led by [[Supreme Serpent Master]] [[Tyrann]] on [[Ophideraan]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. These scavengers were based in the [[Great Well]], and commonly wore salvaged [[Stormtrooper - Legends|stormtrooper]] armor. They carried [[Power lance - Legends|power lances]] that fired [[Disrupter ray|disrupter rays]].
 
 The Serpent Masters were named as such for their control of the [[Flying serpent|flying serpents]] native to Ophideraan and found these beasts responded to certain ultrasonic tones and pulses. Tyrann used a transmitter held within his medallion to send special tones to the serpents, effectively controlling their movements.
 

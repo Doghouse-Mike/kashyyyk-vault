@@ -1,11 +1,18 @@
 ---
 title: "Category:Starship classes of the Sith Empire"
+aliases:
+  - "Category:Starship classes of the Sith Empire"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes_of_the_Sith_Empire"
+revision: 15220252
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes of the Sith]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starship classes of the Sith Empire
+[[Starship - Legends|Starship]] classes of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

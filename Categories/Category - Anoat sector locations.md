@@ -1,15 +1,27 @@
 ---
 title: "Category:Anoat sector locations"
+aliases:
+  - "Category:Anoat sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Anoat_sector_locations"
+revision: 15019959
+archived: 2026-12-21
+categories:
+  - "[[Category - Greater Javin locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Anoat sector]].
 
-# Anoat sector locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9C%E1%83%9D%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Anoat_sekt%C3%B6r%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (115)
+## Pages in this category (127)
 
 - [[Airtight Base]]
 - [[Allyuen]]
@@ -34,6 +46,18 @@ tags:
 - [[Big One]]
 - [[Burnin Konn system]]
 - [[Burnin Konn system - Legends|Burnin Konn system/Legends]]
+- [[Category - Anoat system locations|Category:Anoat system locations]]
+- [[Category - Bavva locations|Category:Bavva locations]]
+- [[Category - Bespin system locations|Category:Bespin system locations]]
+- [[Category - Burnin Konn system locations|Category:Burnin Konn system locations]]
+- [[Category - Darlyn Boda locations|Category:Darlyn Boda locations]]
+- [[Category - Delphon system locations|Category:Delphon system locations]]
+- [[Category - Gerrenthum system locations|Category:Gerrenthum system locations]]
+- [[Category - Hoth system locations|Category:Hoth system locations]]
+- [[Category - Ison system locations|Category:Ison system locations]]
+- [[Category - Mataou system locations|Category:Mataou system locations]]
+- [[Category - Tinoon system locations|Category:Tinoon system locations]]
+- [[Category - Varonat locations|Category:Varonat locations]]
 - [[Council (planet)]]
 - [[Council (planet) - Legends|Council (planet)/Legends]]
 - [[Council system]]

@@ -1,8 +1,8 @@
 ---
 title: "TT-8L-OT"
 source: "https://starwars.fandom.com/wiki/TT-8L-OT"
-revision: 15613788
-archived: 2026-12-03
+revision: 15888082
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids of the Jedi Order]]"
@@ -131,7 +131,7 @@ A one-foot hole was cut into the wall for the droid to extend through with an ei
 
 Junior animatronic designer[^Acolyte-EP2-3] [[Matthew Hart]] and[^Instagram-11] modeler[^Acolyte-EP2-3] [[Mitchell Chamberlain]] worked together to build the model around the droid's animatronic using model making and 3D printing, leaving access points to the mechanism in case anything went wrong. According to Chamberlain, the eyes were especially difficult to get right. Chamberlain applied some of the base coating to the model and believes that Szebesta then completed the rest of the painting and weathering.[^Instagram-11]
 
-Modeler[^Acolyte-EP2-3] [[Samuel Johnson]] created the disc on top of the model's head and the wall mount,[^Instagram-11] and animatronic designer[^Acolyte-EP2-3] [[Ashton McCarthy-Gould]] built the parts of the character's mechanism behind the set's wall, including the rail system it slid out of the wall on and the parts that created the ability for TT-8L-OT's head to move up and down.[^Instagram-11] Droid puppeteers[^Acolyte-EP2-3] [[Claire Roi Harvey]], [[Colin Purves]], and [[Mike Quinn]] did most of the puppeteering for the droid,[^Instagram-11] with Quinn controlling the droid's entrance and exit from the wall and the movements of its head during close-ups.[^Quinn-12] Chamberlain also did some puppeteering work for less important shots.[^Instagram-11] The Olega street scenes including TT-8L-OT were shot on the backlot at [[Shinfield Studios]], [England](https://en.wikipedia.org/wiki/England).[^ArtOf-6]
+Modeler[^Acolyte-EP2-3] [[Samuel Johnson]] created the disc on top of the model's head and the wall mount,[^Instagram-11] and animatronic designer[^Acolyte-EP2-3] [[Ashton McCarthy-Gould]] built the parts of the character's mechanism behind the set's wall, including the rail system it slid out of the wall on and the parts that created the ability for TT-8L-OT's head to move up and down.[^Instagram-11] Droid puppeteers[^Acolyte-EP2-3] [[Claire Roi Harvey]], [[Colin Purves]], and [[Mike Quinn]] did most of the puppeteering for the droid,[^Instagram-11] with Quinn controlling the droid's entrance and exit from the wall and the movements of its head during close-ups.[^Quinn-12] Harvey found working on the character for [[Paul Szebesta]]'s model making team fun, as she rarely got to puppeteer droids.[^Wookieepedia-13] Chamberlain also did some puppeteering work for less important shots.[^Instagram-11] The Olega street scenes including TT-8L-OT were shot on the backlot at [[Shinfield Studios]], [England](https://en.wikipedia.org/wiki/England).[^ArtOf-6]
 
 ## Appearances
 
@@ -159,6 +159,11 @@ Modeler[^Acolyte-EP2-3] [[Samuel Johnson]] created the disc on top of the model'
 [^ROTJ-10]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^Instagram-11]: [[Mitchell Chamberlain]] ([@theforge\_props](https://instagram.com/theforge_props)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/C8aNJZGuGa_) on [[June 19]], [[2024]]): "The first proper droid I ever built - and probably the first thing I've made for film/TV that has its own entry in a database! The TT-8L-OT Gatekeeper droid. I worked with @matt.hart87 to build the 3d model around his animatronics, and to have access points in case anything went wrong. There was some model making and some 3d printing - getting the eyes to look right and function properly took some working out (but we got there in the end!) I did a little bit of the base coating, but I believe @paulszebesta did most of the painting and weathering on this one, and @samijohnson123 built his little hat/wall plug. @ashflash\_26 built everything past the wall (the rail system for him to slide in and out seamlessly, and look up and down) The amazing @claireroiharvey, @mikequinnstudios, and I think it was Colin (can't find his Instagram!) were responsible for most of his puppeteering - I even got to play around with him a bit one cold Saturday for some of the less important shots! It was always a dream I thought would never come true to build droids for Star Wars - and I'm going to be saying this a lot over the coming months, but I'm always so grateful (and sometimes in utter disbelief) that I got the opportunity." ([backup link](https://megalodon.jp/2026-1031-1942-06/https://www.instagram.com:443/p/C8aNJZGuGa_)) (screenshot)
 [^Quinn-12]: [[Mike Quinn]] ([@MikeQuinnOfficial](https://www.facebook.com/MikeQuinnOfficial)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([post](https://www.facebook.com/photo/?fbid=997027082432427&set=a.120417703426707) on [[June 9]], [[2024]]): "👽 Other creatures from the first two episodes I performed on were non-speaking roles. Selkath’s face (eyes & mouth) in the Jedi Temple, costume performed by Liam Cook. The cart puller (face), costume performed by Nick Kellington, who exhibited superhuman strength 🤣. The third was TT-8L-0T the entry droid, performing the entrance, exit and head up/down on the closeups. All super fun and amazing builds from the entire CFX team. This stuff looks so good and is capable of much more scrutiny that is seen on screen. It’s that good! Even for the background creatures. Well done every single person involved! Also a shoutout to the amazing crew who supported and championed us, helped us look beautiful on camera (and encouraged me to say naughty things with my animatronics 😉)." ([backup link](https://archive.ph/7ecW5))
+[^Wookieepedia-13]: [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
+
+## External links
+
+- [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
 
 In other languages
 

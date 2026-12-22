@@ -1,18 +1,24 @@
 ---
 title: "Category:Destroyed star systems"
+aliases:
+  - "Category:Destroyed star systems"
+source: "https://starwars.fandom.com/wiki/Category:Destroyed_star_systems"
+revision: 14719858
+archived: 2026-12-21
+categories:
+  - "[[Category - Destroyed astronomical objects]]"
+  - "[[Category - Star systems by designation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Destroyed star systems
+This category is for [[Star system|star systems]] that were destroyed.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
 ## Pages in this category (23)
 
 - [[Ariarch system]]
-- [[Auril systems]]
 - [[Carida system - Legends|Carida system/Legends]]
 - [[Cron system]]
 - [[Demophon system - Legends|Demophon system/Legends]]
@@ -32,5 +38,6 @@ tags:
 - [[Thanta Zilbra system - Legends|Thanta Zilbra system/Legends]]
 - [[Til system - Legends|Til system/Legends]]
 - [[Unidentified dead star system - Legends|Unidentified dead star system/Legends]]
+- [[Urkupp system - Legends|Urkupp system/Legends]]
 - [[Varl system - Legends|Varl system/Legends]]
 - [[Vultar system - Legends|Vultar system/Legends]]

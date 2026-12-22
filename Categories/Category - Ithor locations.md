@@ -1,11 +1,23 @@
 ---
 title: "Category:Ithor locations"
+aliases:
+  - "Category:Ithor locations"
+source: "https://starwars.fandom.com/wiki/Category:Ithor_locations"
+revision: 14927923
+archived: 2026-12-22
+categories:
+  - "[[Category - Ithorian culture]]"
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Ottega system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the [[Planet - Legends|planet]] [[Ithor - Legends|Ithor]].
 
-# Ithor locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Ithor)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

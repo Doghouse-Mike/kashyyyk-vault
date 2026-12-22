@@ -3,8 +3,8 @@ title: "Grakchawwaa/Legends"
 aliases:
   - "Grakchawwaa/Legends"
 source: "https://starwars.fandom.com/wiki/Grakchawwaa/Legends"
-revision: 15643881
-archived: 2026-12-02
+revision: 15901297
+archived: 2026-12-21
 categories:
   - "[[Category - Kashyyyk residents]]"
   - "[[Category - Kings]]"
@@ -62,6 +62,9 @@ Despite being courted by both the Galactic Republic and the [[Confederacy of Ind
 
 ## Sources
 
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 77|*Star Wars Insider* 77]] (First pictured)
 - [[Star Wars - Revenge of the Sith (toy line)|*Star Wars: Revenge of the Sith* toy line]] (Pack: [Sneak Preview #3: Wookiee Warrior](https://www.rebelscum.com/ROTSsneakwookiee.asp))  ([backup link](https://web.archive.org/web/20120701041841/https://www.rebelscum.com/ROTSsneakwookiee.asp))
 - *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]* (Picture only)
 - *[[The Making of Star Wars Revenge of the Sith]]*
@@ -79,8 +82,7 @@ Despite being courted by both the Galactic Republic and the [[Confederacy of Ind
    "[[Rogues Gallery (department)|Rogues Gallery: Wookiee Warriors!]]" — [[Star Wars Insider 141|*Star Wars Insider* 141]]
 - [[Star Wars - The Clone Wars Comic 6.49|*Star Wars: The Clone Wars* Comic 6.49]]
 - [[Star Wars - The Clone Wars Magazine 20|*Star Wars: The Clone Wars Magazine* 20]]
-
-   [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
+- [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
 
 ## Notes and references
 

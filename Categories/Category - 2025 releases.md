@@ -1,15 +1,24 @@
 ---
 title: "Category:2025 releases"
+aliases:
+  - "Category:2025 releases"
+source: "https://starwars.fandom.com/wiki/Category:2025_releases"
+revision: 15809189
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 2025 releases
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:2025_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:2025_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (416)
+## Pages in this category (419)
 
 - [[2024 Topps Star Wars Chrome Black]]
 - [[2024 Topps Star Wars Hyperspace]]
@@ -58,6 +67,8 @@ tags:
 - [[Boba Fett — Black, White & Red 2]]
 - [[Boba Fett — Black, White & Red 3]]
 - [[Boba Fett — Black, White & Red 4]]
+- [[Category - 2025 articles and stories|Category:2025 articles and stories]]
+- [[Category - 2025 miscellaneous releases|Category:2025 miscellaneous releases]]
 - [[Chewbacca Challenge]]
 - [[Cinematic Classics - Star Wars - Attack of the Clones|Cinematic Classics: Star Wars: Attack of the Clones]]
 - [[Cinematic Classics - Star Wars - The Empire Strikes Back|Cinematic Classics: Star Wars: The Empire Strikes Back]]
@@ -81,10 +92,8 @@ tags:
 - [[Doctor Aphra – Chaos Agent 3]]
 - [[Doctor Aphra – Chaos Agent 4]]
 - [[Doctor Aphra – Chaos Agent 5]]
-- [[Doug Chiang - The Cinematic Legacy|Doug Chiang: The Cinematic Legacy]]
+- [[Doug Chiang - The Star Wars Legacy|Doug Chiang: The Star Wars Legacy]]
 - [[Episode 10 (Grogu Cutest In The Galaxy)]]
-- [[Episode 12 (Grogu Cutest In The Galaxy)]]
-- [[Episode 13 (Grogu Cutest In The Galaxy)]]
 - [[Episode 14 (Grogu Cutest In The Galaxy)]]
 - [[Essentials Kit (new edition)]]
 - [[Ever Been to Ghorman_|Ever Been to Ghorman?]]
@@ -103,11 +112,13 @@ tags:
 - [[Galaxy's Edge - A Batuu Adventure!|Galaxy's Edge: A Batuu Adventure!]]
 - [[Geonosian Warriors Unit Expansion (new edition)]]
 - [[Grievous' TSMEU-6 Wheel Bike Expansion]]
+- [[Grogu does repair work on the Razor Crest]]
 - [[Grogu gets a surprise in his soup]]
 - [[Grogu gets a tummy ache during a space chase]]
 - [[Grogu meets The Mandalorian]]
 - [[Grogu uses his new suit for snacks]]
 - [[Grogu uses the Force for fun]]
+- [[Grogu vs. a Jedi training remote]]
 - [[Grogu wants The Mandalorian to go faster]]
 - [[Grogu wants to play with the ball]]
 - [[Grogu's Big Dream]]
@@ -184,6 +195,7 @@ tags:
 - [[Master of Evil (audiobook)]]
 - [[Mercenary Card Pack]]
 - [[Messenger (episode)]]
+- [[Mind the Gap - Star Wars Edition|Mind the Gap: Star Wars Edition]]
 - [[Music Mayhem]]
 - [[Music Mayhem - The Night Lights of Tenoo|Music Mayhem / The Night Lights of Tenoo]]
 - [[Nubs and RJ Jam Out]]
@@ -425,5 +437,5 @@ tags:
 - [[Wisdom of the Council Squad Pack]]
 - [[Yoda Rescue]]
 - [[Yoda Rescue - Fossil Hunt|Yoda Rescue / Fossil Hunt]]
-- [[Young Jedi Adventures - The Young Jedi, Yoda's Mission; The Surprise Guest]]
+- [[Young Jedi Adventures - 3 Příběhy Z Předaleké Galaxie|Young Jedi Adventures: 3 Příběhy Z Předaleké Galaxie]]
 - [[Yuko's Treasure]]

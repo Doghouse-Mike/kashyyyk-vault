@@ -3,8 +3,8 @@ title: "October 26"
 aliases:
   - "Oct 26"
 source: "https://starwars.fandom.com/wiki/October_26"
-revision: 15616351
-archived: 2026-12-02
+revision: 15892214
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **October 26** is the 299th day of the year (300th in leap years), with 66 days remaining.
 
+- [[1940s#1949|1949]] – [[Glynis Oliver]] is born.[^Glynis-Oliver-1]
 - [[1983]] – [[Return of the Jedi Weekly 19|*Return of the Jedi Weekly* 19]] published
 - [[1985]] – "[[The Land of the Gupins]]" of [[Ewoks (television series)|*Ewoks*]] airx on [[ABC Television Network|ABC]].
 - 1985 – "[[The Revenge of Kybo Ren]]" of [[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|*Star Wars Droids*]] airx on ABC.
@@ -35,6 +36,10 @@ tags:
 - [[2022]] – [[Star Wars - Tales of the Jedi (television series)|*Star Wars: Tales of the Jedi*]] premiered all episodes on [[Disney+]].
 - 2022 – "[[Narkina 5 (episode)|Narkina 5]]" of *[[Star Wars - Andor|Star Wars: Andor]]* released.
 - 2022 – [[Doctor Aphra (2020) 25|*Doctor Aphra* (2020) 25]] published.
+
+## Notes and references
+
+[^Glynis-Oliver-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
 
 ## External links
 

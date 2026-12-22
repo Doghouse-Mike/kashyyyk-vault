@@ -3,13 +3,13 @@ title: "Tuba Ancho"
 aliases:
   - "Ancho"
 source: "https://starwars.fandom.com/wiki/Tuba_Ancho"
-revision: 15398299
-archived: 2026-12-03
+revision: 15893291
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Thieves]]"
+  - "[[Category - Ualaq]]"
 homeworld:
   - "[[Ando - Legends]]"
 continuity: "Legends"
@@ -25,11 +25,11 @@ tags:
 > | **Biographical information** | |
 > | Homeworld | [[Ando - Legends\|Ando]] |
 > | **Descriptive information** | |
-> | Species | [[Aqualish - Legends\|Aqualish]] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Ualaq - Legends\|Ualaq]]) |
 > | Gender | [[Gender - Legends\|Male]] |
 > | Eye color | [[Color - Legends\|Black]] |
 
-**Tuba Ancho** was a [[Gender - Legends|male]] [[Aqualish - Legends|Aqualish]] who stole [[Fuel - Legends|fuel]] cell shipments from [[Rozatta]]'s [[Outland Transit Station|Outland Station]], costing her hundreds of [[Galactic Credit Standard - Legends|credits]]. In [[32 BBY - Legends|32 BBY]], a [[Bounty - Legends|bounty]] worth 3,000 credits alive and 1,500 [[Death - Legends|dead]] was posted, which was then claimed by [[Mandalorian - Legends|Mandalorian]]-turned [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]].
+**Tuba Ancho** was a [[Gender - Legends|male]] [[Ualaq - Legends|Ualaq]] [[Aqualish - Legends|Aqualish]] who stole [[Fuel - Legends|fuel]] cell shipments from [[Rozatta]]'s [[Outland Transit Station|Outland Station]], costing her hundreds of [[Galactic Credit Standard - Legends|credits]]. In [[32 BBY - Legends|32 BBY]], a [[Bounty - Legends|bounty]] worth 3,000 credits alive and 1,500 [[Death - Legends|dead]] was posted, which was then claimed by [[Mandalorian - Legends|Mandalorian]]-turned [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]].
 
 ## Appearances
 

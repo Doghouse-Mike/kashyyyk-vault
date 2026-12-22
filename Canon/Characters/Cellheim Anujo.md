@@ -4,8 +4,8 @@ aliases:
   - "Anujo"
   - "Cellheim"
 source: "https://starwars.fandom.com/wiki/Cellheim_Anujo"
-revision: 15810427
-archived: 2026-12-02
+revision: 15898848
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clerical workers and assistants]]"
@@ -35,7 +35,7 @@ tags:
 
 Cellheim Anujo was an [[Aide|aide]] to [[Quarren]] [[Senator]] [[Tundra Dowmeia]],[^VE-1] who was one of the representatives of the [[Outer Rim Territories]] [[Planet|planet]] [[Mon Cala]] in the [[Galactic Republic]]'s [[Galactic Senate|Senate]][^Encyclopedia-2] toward the end of the [[Clone Wars]]. Dowmeia was a member of the [[Delegation of 2,000]], which meant the Quarren needed the aide to be loyal, willing to keep many secrets, and ready to protect the senator during such dark and dangerous [[Time|times]].[^VE-1]
 
-![Cellheim Anujo (center) was among the crowd who waited for the return of the rescued Sheev Palpatine after the Battle of Coruscant.|300](https://static.wikia.nocookie.net/starwars/images/0/0a/PalpatineWelcomingCommittee-ROTS.png/revision/latest/scale-to-width-down/800)
+![Cellheim Anujo (center) was among the crowd who waited for the return of the rescued Sheev Palpatine after the Battle of Coruscant.|300](https://static.wikia.nocookie.net/starwars/images/8/84/SenateGreetingParty.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Cellheim Anujo (center) was among the crowd who waited for the return of the rescued Sheev Palpatine after the Battle of Coruscant.

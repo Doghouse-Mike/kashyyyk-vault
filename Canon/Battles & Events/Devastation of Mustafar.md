@@ -1,12 +1,13 @@
 ---
 title: "Devastation of Mustafar"
 source: "https://starwars.fandom.com/wiki/Devastation_of_Mustafar"
-revision: 15431492
-archived: 2026-12-02
+revision: 15900766
+archived: 2026-12-21
 categories:
   - "[[Category - Artificial disasters]]"
   - "[[Category - Battles of Mustafar]]"
   - "[[Category - Canon articles]]"
+  - "[[Category - Events during the Old Republic-era]]"
 counterpart: "[[Devastation of Mustafar - Legends]]"
 continuity: "Canon"
 kind: "Battles & Events"

@@ -1,11 +1,18 @@
 ---
 title: "Category:Moon groups"
+aliases:
+  - "Category:Moon groups"
+source: "https://starwars.fandom.com/wiki/Category:Moon_groups"
+revision: 15537346
+archived: 2026-12-22
+categories:
+  - "[[Category - Location groups]]"
+  - "[[Category - Moons]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Moon groups
+This category is for groups of multiple [[Moon|moons]] under a single name.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

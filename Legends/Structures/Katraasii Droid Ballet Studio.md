@@ -1,8 +1,8 @@
 ---
 title: "Katraasii Droid Ballet Studio"
 source: "https://starwars.fandom.com/wiki/Katraasii_Droid_Ballet_Studio"
-revision: 15882027
-archived: 2026-12-02
+revision: 15904677
+archived: 2026-12-21
 categories:
   - "[[Category - Buildings]]"
   - "[[Category - Easter Egg articles]]"
@@ -36,7 +36,7 @@ tags:
 
 The **Katraasii Droid Ballet Studio** was located in the [[Katraasii Spaceport]] on the [[Planet - Legends|planet]] [[Katraasii]]. Catering solely to [[Droid - Legends|droids]], the studio's doors remained locked to [[Species - Legends|organics]], opening only at a droid's approach. Inside, the space opened to into a three level building. The main area was a large hall for dance performances on a lower level, accessible via ramp from the viewing platform at street-level. An unlit, ramped path traveled up from the viewing platform and around to open on an upper level balcony that overlooked the street.[^MOTS-1]
 
-In [[10 ABY - Legends|10 ABY]],[^TNEC-2] a slow-walking, [[Color - Legends|gold]] [[Protocol droid - Legends|protocol droid]] entered the studio. Within, eight [[GNK power droid - Legends|GNK]] droids and eight other protocol droids executed a well-timed, tightly choreographed dance.[^MOTS-1]
+In [[10 ABY - Legends|10 ABY]],[^Date-2] a slow-walking, [[Color - Legends|gold]] [[Protocol droid - Legends|protocol droid]] entered the studio. Within, eight [[GNK power droid - Legends|GNK]] droids and eight other protocol droids executed a well-timed, tightly choreographed dance.[^MOTS-1]
 
 The [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] sneaked into the studio behind the slow droid. Inside, she witnessed the performance.[^MOTS-1]
 
@@ -64,5 +64,5 @@ This building first appeared in the [[1998]] [[LucasArts]] [[Star Wars video gam
 ## Notes and references
 
 [^MOTS-1]: *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*
-[^TNEC-2]: The events of *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* take place five [[Standard year - Legends|years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*, which *[[The New Essential Chronology]]* dates to [[5 ABY - Legends|5 ABY]]. Therefore, *Mysteries of the Sith* must occur in [[10 ABY - Legends|10 ABY]].
+[^Date-2]: The opening crawl of *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* states that the [[Star Wars video games|game's]] events take place five [[Standard year - Legends|years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*, which *[[The New Essential Chronology]]* dates to [[5 ABY - Legends|5 ABY]]. Therefore, the events of *Mysteries of the Sith* must occur in [[10 ABY - Legends|10 ABY]].
 [^BTS-blog-3]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/RyanKaufman/4) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/4) is defunct)

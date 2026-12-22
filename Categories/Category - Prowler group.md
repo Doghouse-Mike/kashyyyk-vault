@@ -1,11 +1,18 @@
 ---
 title: "Category:Prowler group"
+aliases:
+  - "Category:Prowler group"
+source: "https://starwars.fandom.com/wiki/Category:Prowler_group"
+revision: 14098174
+archived: 2026-12-22
+categories:
+  - "[[Category - CR92a Assassin-class corvettes]]"
+  - "[[Category - Galactic Empire starship groups]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Prowler group
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Kilotowans"
+aliases:
+  - "Category:Kilotowans"
+source: "https://starwars.fandom.com/wiki/Category:Kilotowans"
+revision: 12938879
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kilotowans
+This category is for members of the [[Kilotowan]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

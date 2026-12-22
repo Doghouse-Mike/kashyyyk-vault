@@ -4,8 +4,8 @@ aliases:
   - "Deko Neimoidia/Legends"
   - "Deko"
 source: "https://starwars.fandom.com/wiki/Deko_Neimoidia/Legends"
-revision: 15764583
-archived: 2026-12-02
+revision: 15905972
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Galactic Republic planets]]"
@@ -97,7 +97,7 @@ Roan Shryne fought during the siege of Deko Neimoidia.
 
 In 19 [[Galactic Standard Calendar|BBY]],[^19-BBY-10] the Republic attempted to [[Siege of Cato Neimoidia|capture]] the Trade Federation [[Viceroy - Legends|Viceroy]] [[Nute Gunray - Legends|Nute Gunray]], who had traveled to the purse world [[Cato Neimoidia - Legends|Cato Neimoidia]] in order to loot his [[Nute Gunray's citadel|citadel]] there. At the time, Kenobi mused that, given the fate of both Deko Neimoidia and its fellow captured purse world [[Koru Neimoidia - Legends|Koru Neimoidia]] as well as the Republic threatening Neimoidia itself, it would have been more rational for Gunray to instead retreat to the [[Outer Rim Territories - Legends|Outer Rim Territories]] similarly to the actions of other Confederacy leaders. During a tactical discussion held between Kenobi, Skywalker, and Cody as part of the operation, Cody recalled the Republic's experiences on Deko Neimoidia when speculating about the layout of Gunray's citadel.[^Labyrinth-2]
 
-When [[Clone Captain - Legends|Captain]] [[Climber (clone)|Climber]] of the [[Clone commando - Legends|clone commando]] [[Ion Team]] of the Republic's[^DarkLord-6] [[22nd Air Combat Wing]][^CSWE-22nd-11] met [[Jedi General - Legends|Jedi General]] [[Roan Shryne]] during a [[Battle of Murkhana (Clone Wars)|battle]] on the Outer Rim planet [[Murkhana - Legends|Murkhana]][^DarkLord-6] no more than a [[Standard month - Legends|month]] later,[^Month-12] he reminded the [[Jedi Master - Legends|Jedi Master]] that they had served together during the fighting on Deko Neimoidia.[^DarkLord-6] The Republic offensive on that purse world was later also noted in the [[36 ABY]] [[The galaxy - Legends|galactic]] history [[The New Essential Chronology (in-universe)|chronicle]] by the [[Historical Council]] of the [[Galactic Federation of Free Alliances]].[^NEC-8]
+When [[Clone Captain - Legends|Captain]] [[Climber (clone)|Climber]] of the [[Clone commando - Legends|clone commando]] [[Ion Team]] of the Republic's[^DarkLord-6] [[22nd Air Combat Wing]][^CSWE-22nd-11] met [[Jedi General - Legends|Jedi General]] [[Roan Shryne - Legends|Roan Shryne]] during a [[Battle of Murkhana (Clone Wars)|battle]] on the Outer Rim planet [[Murkhana - Legends|Murkhana]][^DarkLord-6] no more than a [[Standard month - Legends|month]] later,[^Month-12] he reminded the [[Jedi Master - Legends|Jedi Master]] that they had served together during the fighting on Deko Neimoidia.[^DarkLord-6] The Republic offensive on that purse world was later also noted in the [[36 ABY]] [[The galaxy - Legends|galactic]] history [[The New Essential Chronology (in-universe)|chronicle]] by the [[Historical Council]] of the [[Galactic Federation of Free Alliances]].[^NEC-8]
 
 ## Inhabitants
 

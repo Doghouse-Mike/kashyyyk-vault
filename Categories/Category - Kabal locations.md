@@ -1,11 +1,18 @@
 ---
 title: "Category:Kabal locations"
+aliases:
+  - "Category:Kabal locations"
+source: "https://starwars.fandom.com/wiki/Category:Kabal_locations"
+revision: 15135755
+archived: 2026-12-22
+categories:
+  - "[[Category - Kabal system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kabal locations
+Locations on the planet [[Kabal - Legends|Kabal]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

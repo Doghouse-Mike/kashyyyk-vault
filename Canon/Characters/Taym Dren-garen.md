@@ -1,8 +1,8 @@
 ---
 title: "Taym Dren-garen"
 source: "https://starwars.fandom.com/wiki/Taym_Dren-garen"
-revision: 15867665
-archived: 2026-12-03
+revision: 15888403
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
@@ -31,7 +31,7 @@ tags:
 > | Species | [[Human]][^Hasbro-2] |
 > | Skin color | Light[^ROTJ-3] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Hutt Clan]][^ROTJ-3]<br>• [[Jabba's criminal empire]][^ROTJ-3] |
+> | Affiliation(s) | [[Jabba's criminal empire]][^ROTJ-3] |
 
 **Taym Dren-garen** was a guard of the [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]], spending [[Time|time]] in the [[Hutt]]'s [[Boba Fett's Palace|Palace]] on the [[Planet|planet]] [[Tatooine]] in [[4 ABY]]. In the palace, Dren-garen witnessed Jabba feed the dancer [[Oola]] to his [[Rancor|rancor]], [[Pateesa]] during a performance by the [[Max Rebo Band]] and was then present for the arrival of a disguised [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] and the [[Wookiee]] [[Chewbacca]].
 

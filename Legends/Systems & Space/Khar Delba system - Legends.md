@@ -3,8 +3,8 @@ title: "Khar Delba system/Legends"
 aliases:
   - "Khar Delba system/Legends"
 source: "https://starwars.fandom.com/wiki/Khar_Delba_system/Legends"
-revision: 15774500
-archived: 2026-12-02
+revision: 15898027
+archived: 2026-12-21
 categories:
   - "[[Category - Hyperlane nexuses]]"
   - "[[Category - Legends articles]]"
@@ -55,6 +55,7 @@ The **Khar Delba system** was a [[Star system - Legends|star system]] in [[Sith 
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
 
    [[Last Road to Khar Shian|"Last Road to Khar Shian"]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/%5Bnews-category%5D/20260528)) ([backup link](https://web.archive.org/web/20260528184505/https://www.swtor.com/info/news/%5Bnews-category%5D/20260528)) (Mentioned only)
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 

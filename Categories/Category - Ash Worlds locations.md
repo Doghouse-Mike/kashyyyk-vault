@@ -1,15 +1,23 @@
 ---
 title: "Category:Ash Worlds locations"
+aliases:
+  - "Category:Ash Worlds locations"
+source: "https://starwars.fandom.com/wiki/Category:Ash_Worlds_locations"
+revision: 14881595
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ash Worlds locations
+Locations in the [[Ash Worlds - Legends|Ash Worlds]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (80)
+## Pages in this category (83)
 
 - [[Abyss system]]
 - [[Abyss system - Legends|Abyss system/Legends]]
@@ -21,6 +29,9 @@ tags:
 - [[Altratonne system]]
 - [[Altratonne system - Legends|Altratonne system/Legends]]
 - [[Batonn sector]]
+- [[Category - Abyss system locations|Category:Abyss system locations]]
+- [[Category - Haashimut locations|Category:Haashimut locations]]
+- [[Category - Iego system locations|Category:Iego system locations]]
 - [[Chiron (planet)]]
 - [[Chiron system]]
 - [[Chiron system - Legends|Chiron system/Legends]]

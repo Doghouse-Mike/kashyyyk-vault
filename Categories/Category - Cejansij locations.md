@@ -1,11 +1,18 @@
 ---
 title: "Category:Cejansij locations"
+aliases:
+  - "Category:Cejansij locations"
+source: "https://starwars.fandom.com/wiki/Category:Cejansij_locations"
+revision: 14927697
+archived: 2026-12-21
+categories:
+  - "[[Category - Halla sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cejansij locations
+Locations on the planet [[Cejansij]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Insight Editions"
 source: "https://starwars.fandom.com/wiki/Insight_Editions"
-revision: 15878600
-archived: 2026-12-02
+revision: 15889582
+archived: 2026-12-21
 categories:
   - "[[Category - Publishing companies (real-world)]]"
 kind: "Companies"
@@ -140,6 +140,7 @@ tags:
 - *[[Star Wars - Knits for Younglings|Star Wars: Knits for Younglings]]* ([[January 5]], [[2027]])
 - *[[Star Wars - A New Hope - The Official Funko POP! Coloring Book|Star Wars: A New Hope Official Funko POP! Coloring Book]]* ([[April 13]], 2027)
 - *[[Star Wars - A New Hope - The Complete Screenplay|Star Wars: A New Hope: The Complete Screenplay]]* ([[April 27]], 2027)
+- *[[Star Wars - A New Hope - A Visual Archive|Star Wars: A New Hope: A Visual Archive]]* ([[July 27]], 2027)
 
 ## Canceled titles
 

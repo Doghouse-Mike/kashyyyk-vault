@@ -1,11 +1,23 @@
 ---
 title: "Category:Legends short stories from Star Wars Insider"
+aliases:
+  - "Category:Legends short stories from Star Wars Insider"
+source: "https://starwars.fandom.com/wiki/Category:Legends_short_stories_from_Star_Wars_Insider"
+revision: 13285215
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends short stories]]"
+  - "[[Category - Star Wars Insider fiction]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star Wars Legends|*Star Wars* Legends]] short fiction published in the *[[Star Wars Insider]]* magazine.
 
-# Legends short stories from Star Wars Insider
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Insider-%E1%83%A8%E1%83%98_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A5%E1%83%95%E1%83%94%E1%83%A7%E1%83%9C%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9A%E1%83%94%E1%83%92%E1%83%94%E1%83%9C%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%97%E1%83%AE%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars_Insider%27dan_Legends_k%C4%B1sa_hikayeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

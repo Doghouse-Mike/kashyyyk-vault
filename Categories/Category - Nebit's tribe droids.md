@@ -1,11 +1,22 @@
 ---
 title: "Category:Nebit's tribe droids"
+aliases:
+  - "Category:Nebit's tribe droids"
+source: "https://starwars.fandom.com/wiki/Category:Nebit's_tribe_droids"
+revision: 15624156
+archived: 2026-12-22
+categories:
+  - "[[Category - Droids by affiliation]]"
+  - "[[Category - Nebit's tribe]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Droid|droids]] that have been captured, or stolen by Nebit's tribe, in both [[Nebit's tribe|Canon]] and [[Nebit's tribe - Legends|Legends]].
 
-# Nebit's tribe droids
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A1_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

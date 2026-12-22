@@ -1,11 +1,19 @@
 ---
 title: "Category:TaggeCo subsidiaries"
+aliases:
+  - "Category:TaggeCo subsidiaries"
+source: "https://starwars.fandom.com/wiki/Category:TaggeCo_subsidiaries"
+revision: 14212669
+archived: 2026-12-22
+categories:
+  - "[[Category - Companies by affiliation]]"
+  - "[[Category - Conglomerates]]"
+  - "[[Category - Tagge Corporation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# TaggeCo subsidiaries
+Subsidiaries of the [[Tagge Company - Legends|Tagge Company]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

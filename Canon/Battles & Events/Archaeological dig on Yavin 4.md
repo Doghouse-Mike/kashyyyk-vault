@@ -3,17 +3,19 @@ title: "Archaeological dig on Yavin 4"
 aliases:
   - "Expedition to Yavin 4"
 source: "https://starwars.fandom.com/wiki/Archaeological_dig_on_Yavin_4"
-revision: 15349778
-archived: 2026-12-02
+revision: 15904831
+archived: 2026-12-21
 categories:
   - "[[Category - Archaeological expeditions]]"
   - "[[Category - Canon articles]]"
-  - "[[Category - Events during the Republic Era]]"
+counterpart: "[[Archaeological dig on Yavin 4 - Legends]]"
 continuity: "Canon"
 kind: "Battles & Events"
 tags:
   - fandom/starwars
 ---
+**Other version:** [[Archaeological dig on Yavin 4 - Legends|Legends]]
+
 > [!infobox|battle300] Archaeological dig on Yavin 4
 > | | |
 > |---|---|

@@ -3,8 +3,8 @@ title: "Vance Rego"
 aliases:
   - "Vance rego"
 source: "https://starwars.fandom.com/wiki/Vance_Rego"
-revision: 15009041
-archived: 2026-12-03
+revision: 15893983
+archived: 2026-12-21
 categories:
   - "[[Category - Agents of the Galactic Empire]]"
   - "[[Category - Cilpari Resistance members]]"
@@ -48,6 +48,7 @@ Cursing Loro the whole time Rego then tried to recover the spacetrooper armor, d
 
 ## Sources
 
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

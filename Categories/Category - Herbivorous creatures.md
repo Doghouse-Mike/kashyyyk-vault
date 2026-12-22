@@ -1,15 +1,26 @@
 ---
 title: "Category:Herbivorous creatures"
+aliases:
+  - "Category:Herbivorous creatures"
+source: "https://starwars.fandom.com/wiki/Category:Herbivorous_creatures"
+revision: 13607164
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by diet]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Herbivorous creatures. As with all creature categories, please only add **species**, not individual creatures.
 
-# Herbivorous creatures
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%90%E1%83%9A%E1%83%90%E1%83%AE%E1%83%98%E1%83%A1%E1%83%9B%E1%83%AD%E1%83%90%E1%83%9B%E1%83%94%E1%83%9A%E1%83%98_%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ot%C3%A7ul_yarat%C4%B1klar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (210)
+## Pages in this category (211)
 
 - [[Agamarian beast]]
 - [[Alderaan furry moth]]
@@ -31,6 +42,7 @@ tags:
 - [[Bormu]]
 - [[Burrowberry bird]]
 - [[Carrier butterfly - Legends|Carrier butterfly/Legends]]
+- [[Category - Nerf subspecies|Category:Nerf subspecies]]
 - [[Chando]]
 - [[Cheldu]]
 - [[Chollas]]

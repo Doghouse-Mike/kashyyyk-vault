@@ -1,11 +1,19 @@
 ---
 title: "Category:New Republic star systems"
+aliases:
+  - "Category:New Republic star systems"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_star_systems"
+revision: 14759815
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic astronomical objects]]"
+  - "[[Category - Star systems by affiliation]]"
+  - "[[Category - Underpopulated categories]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# New Republic star systems
+This category is for [[Star system|star systems]] affiliated with the [[New Republic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

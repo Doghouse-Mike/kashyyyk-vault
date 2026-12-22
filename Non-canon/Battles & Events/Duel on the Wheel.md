@@ -1,8 +1,8 @@
 ---
 title: "Duel on the Wheel"
 source: "https://starwars.fandom.com/wiki/Duel_on_the_Wheel"
-revision: 15685769
-archived: 2026-12-02
+revision: 15900826
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in the Besh Gorgon system]]"
   - "[[Category - Battles of the Quest for the Kyber Saber Crystals]]"
@@ -20,7 +20,7 @@ tags:
 > | | |
 > |---|---|
 > | Previous | [[Mission to Hoth (Kyber Saber)\|Mission to Hoth]][^SOH-1] |
-> | Next | [[Skirmish on Coruscant (Kyber Saber)\|Skirmish on Coruscant]][^ROTKS-2] |
+> | Next | [[Clash on Coruscant - LEGO\|Clash on Coruscant]][^ROTKS-2] |
 > | Conflict | [[Quest for the Kyber Saber Crystals]][^DOD-3] |
 > | Date | Between [[3 ABY]] and [[4 ABY]][^Date-4] |
 > | Place | [[The Wheel]][^DOD-3] |
@@ -48,7 +48,7 @@ Naare then realized that Roger knew the location of the seventh Kyber Saber crys
 
 ## Aftermath
 
-The Duel on the Wheel caused extensive damage to the Freemaker Garage and the Freemaker's starships including the *StarScavenger*. The Freemakers survived the duel but had to deal with the kidnapping Roger's head and the fact that Naare now knew the location of the seventh Kyber Saber crystal. While despondent, Rowan refused to give up. After repairing the Garage and their starships, Rowan embarked on a plan to steal the Kyber Saber from Naare. This set the stage for a [[Skirmish on Coruscant (Kyber Saber)|skirmish on Coruscant]].[^DOD-3]
+The Duel on the Wheel caused extensive damage to the Freemaker Garage and the Freemaker's starships including the *StarScavenger*. The Freemakers survived the duel but had to deal with the kidnapping Roger's head and the fact that Naare now knew the location of the seventh Kyber Saber crystal. While despondent, Rowan refused to give up. After repairing the Garage and their starships, Rowan embarked on a plan to steal the Kyber Saber from Naare. This set the stage for a [[Clash on Coruscant - LEGO|clash on Coruscant]].[^DOD-3]
 
 ## Behind the scenes
 

@@ -1,8 +1,8 @@
 ---
 title: "Fej"
 source: "https://starwars.fandom.com/wiki/Fej"
-revision: 14453404
-archived: 2026-12-02
+revision: 15888113
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -29,3 +29,7 @@ tags:
 ## Notes and references
 
 [^Tales-1]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%95%E3%82%A7%E3%82%B8)

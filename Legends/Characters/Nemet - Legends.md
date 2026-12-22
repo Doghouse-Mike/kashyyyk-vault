@@ -3,8 +3,8 @@ title: "Nemet/Legends"
 aliases:
   - "Nemet/Legends"
 source: "https://starwars.fandom.com/wiki/Nemet/Legends"
-revision: 15804820
-archived: 2026-12-02
+revision: 15891498
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Imperial Navy officers of the Galactic Empire]]"
@@ -123,8 +123,7 @@ In several adaptations of *The Empire Strikes Back*, Nemet's lines regarding the
 
 - *[[Star Wars Trading Card Game]]* — *[[Rogues and Scoundrels]]* Card: [Commander Nemet](https://swtcg.com/Content/Images/Cards/RAS/Commander_Nemet_A.webp?v=2)  ([backup link](https://web.archive.org/web/20220710003646/https://swtcg.com/Content/Images/Cards/RAS/Commander_Nemet_A.webp?v=2))
 - [[2013 Topps Star Wars Galactic Files Series 2|2013 Topps *Star Wars* Galactic Files Series 2]] Card: [Commander Nemet (Imperial Officer)](https://www.tcdb.com/ViewCard.cfm/sid/93283/cid/6569525/2013-Topps-Star-Wars-Galactic-Files-Series-2-499-Commander-Nemet)  ([backup link](https://web.archive.org/web/20220705125800/https://www.tcdb.com/ViewCard.cfm/sid/93283/cid/6569525/2013-Topps-Star-Wars-Galactic-Files-Series-2-499-Commander-Nemet))
-
-   [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Video clip only)
+- [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Video clip only)
 
 ## Notes and references
 

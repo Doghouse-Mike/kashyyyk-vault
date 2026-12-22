@@ -1,11 +1,18 @@
 ---
 title: "Category:Viscount-class Star Defenders"
+aliases:
+  - "Category:Viscount-class Star Defenders"
+source: "https://starwars.fandom.com/wiki/Category:Viscount-class_Star_Defenders"
+revision: 14098773
+archived: 2026-12-22
+categories:
+  - "[[Category - Mon Calamari cruisers]]"
+  - "[[Category - Star Destroyers]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Viscount-class Star Defenders
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

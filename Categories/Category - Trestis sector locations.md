@@ -1,11 +1,18 @@
 ---
 title: "Category:Trestis sector locations"
+aliases:
+  - "Category:Trestis sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Trestis_sector_locations"
+revision: 15145004
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trestis sector locations
+Locations in the [[Trestis sector - Legends|Trestis sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Sevastol sector locations"
+aliases:
+  - "Category:Sevastol sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Sevastol_sector_locations"
+revision: 15144360
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sevastol sector locations
+Locations in the [[Sevastol sector - Legends|Sevastol sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Rebels: The Might of the Empire"
   - "Star Wars: Rebels"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Rebels"
-revision: 15762028
-archived: 2026-12-03
+revision: 15893735
+archived: 2026-12-21
 categories:
   - "[[Category - Canon animated television series]]"
   - "[[Category - Canon media]]"
@@ -279,7 +279,7 @@ The series logo was redesigned in the style of *The Clone Wars* TV series for th
 [^99]: [Exclusive: Simon Kinberg Talks Star Wars Rebels](http://www.empireonline.com/movies/news/exclusive-simon-kinberg-talks-star-wars-rebels) by Kirby, Ben on [*Empire*](https://en.wikipedia.org/wiki/Empire_(magazine%29) ([[September 25]], [[2014]]) ([backup link](https://web.archive.org/web/20160310184018/http://www.empireonline.com/movies/news/exclusive-simon-kinberg-talks-star-wars-rebels))
 [^Back-from-the-Drawing-Board-100]: [[Back from the Drawing Board|Back from the Drawing Board: Recycled *Star Wars* Aliens]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170821032847/https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens)) ([original link](https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens) is obsolete)
 [^Insider-149-Launch-Pad-101]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad|Launch Pad]]" — [[Star Wars Insider 149|*Star Wars Insider* 149]]
-[^JJM-102]: [My new novel: STAR WARS: A NEW DAWN rises at Random House!](https://www.farawaypress.com/blog/2014/04/25/my-new-novel-star-wars-new-dawn-rises) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200804141909/https://www.farawaypress.com/blog/2014/04/25/my-new-novel-star-wars-new-dawn-rises))
+[^JJM-102]: [My new novel: STAR WARS: A NEW DAWN rises at Random House!](https://www.farawaypress.com/blog/2014/04/25/my-new-novel-star-wars-new-dawn-rises) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200804141909/https://www.farawaypress.com/blog/2014/04/25/my-new-novel-star-wars-new-dawn-rises))
 [^Insider-156-103]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Star Wars Rebels Recounted|*Star Wars Rebels* Recounted]]" — [[Star Wars Insider 156|*Star Wars Insider* 156]]
 [^Tracy-Cannobbio-Tweet-104]: [[Tracy Cannobbio]] ([@Tcann13](https://twitter.com/Tcann13)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/Tcann13/status/565990082432090112) on [[February 12]], [[2015]]): "So excited to finally share that the #StarWarsRebels S1 finale will be on March 2nd!! Not available on any platform prior to that date." ([backup link](https://web.archive.org/web/20190904233714/https://twitter.com/Tcann13/status/565990082432090112))
 [^Season-2-Premiere-Date-105]: [*Star Wars Rebels* Season Two Set to Premiere June 20](https://www.starwars.com/news/star-wars-rebels-season-two-set-to-premiere-june-20) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200313025007/https://www.starwars.com/news/star-wars-rebels-season-two-set-to-premiere-june-20))
@@ -337,4 +337,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%97%D0%BE%D1%80%D1%8F%D0%BD%D1%96_%D0%B2%D1%96%D0%B9%D0%BD%D0%B8:_%D0%9F%D0%BE%D0%B2%D1%81%D1%82%D0%B0%D0%BD%D1%86%D1%96)
 
 - Related categories:
-- Star Wars Rebels
+- [[Category - Star Wars Rebels|Star Wars Rebels]]

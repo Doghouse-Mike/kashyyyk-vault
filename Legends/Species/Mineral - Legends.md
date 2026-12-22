@@ -4,8 +4,8 @@ aliases:
   - "Mineral/Legends"
   - "Minerals"
 source: "https://starwars.fandom.com/wiki/Mineral/Legends"
-revision: 15779609
-archived: 2026-12-02
+revision: 15888047
+archived: 2026-12-21
 categories:
   - "[[Category - Biological classifications]]"
   - "[[Category - Legends articles]]"
@@ -47,6 +47,7 @@ A **mineral** was a natural compound with intricate structure formed through [[G
 - *[[Razor's Edge]]* (and [[Razor's Edge (audiobook)|audiobook]])
 - "[[Lost Destiny]]" — *[[Tapani Sector Instant Adventures]]*
 - [[Dark Forces - Jedi Knight (audio drama)|*Dark Forces: Jedi Knight* audio drama]]
+- *[[The Rise and Fall of Darth Vader]]* (Mentioned only)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Heroes Need Not Apply]]" — [[Star Wars Adventure Journal 12|*Star Wars Adventure Journal* 12]]
@@ -77,4 +78,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Mineral)
 
 - Related categories:
-- Minerals
+- [[Category - Minerals|Minerals]]

@@ -1,11 +1,17 @@
 ---
 title: "Category:Thakwaashi"
+aliases:
+  - "Category:Thakwaashi"
+source: "https://starwars.fandom.com/wiki/Category:Thakwaashi"
+revision: 12001363
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thakwaashi
+This category is for the [[Thakwaash|Thakwaashi]] of the planet [[Thakwaa - Legends|Thakwaa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

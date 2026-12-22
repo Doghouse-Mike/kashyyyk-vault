@@ -3,8 +3,8 @@ title: "X10-D Droid Brain"
 aliases:
   - "X-10D droid brain"
 source: "https://starwars.fandom.com/wiki/X10-D_Droid_Brain"
-revision: 13861484
-archived: 2026-12-03
+revision: 15901024
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid brains]]"
@@ -42,3 +42,7 @@ The X10-D Droid Brain was mentioned in the current *[[Star Wars]]* [[Canon|canon
 [^StarshipsAndSpeeders-1]: *[[Starships and Speeders]]*
 [^EGVV-2]: *[[The Essential Guide to Vehicles and Vessels]]*
 [^SisarRun-3]: "[[Running the Sisar]]" — *[[Secrets of the Sisar Run]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/X10-D%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E8%84%B3)

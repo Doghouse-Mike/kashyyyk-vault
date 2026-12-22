@@ -1,19 +1,38 @@
 ---
 title: "Category:Twi'lek culture"
+aliases:
+  - "Category:Twi'lek culture"
+source: "https://starwars.fandom.com/wiki/Category:Twi'lek_culture"
+revision: 13653826
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for elements of [[Twi'lek - Legends|Twi'lek]] culture.
 
-# Twi'lek culture
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Culture_Twi%27lek)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%95%E1%83%98%27%E1%83%9A%E1%83%94%E1%83%99%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Twi%27lek_k%C3%BClt%C3%BCr%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (70)
+## Pages in this category (80)
 
 - [[Annual lylek hunt]]
 - [[Boona (mythology)]]
 - [[Brightsick]]
+- [[Category - Apparel of Ryloth|Category:Apparel of Ryloth]]
+- [[Category - Archaeological artifacts of the Twi'leks|Category:Archaeological artifacts of the Twi'leks]]
+- [[Category - Battles of Ryloth|Category:Battles of Ryloth]]
+- [[Category - Fungi of Ryloth|Category:Fungi of Ryloth]]
+- [[Category - Ryloth residents|Category:Ryloth residents]]
+- [[Category - Twi'lek food|Category:Twi'lek food]]
+- [[Category - Twi'lek titles|Category:Twi'lek titles]]
+- [[Category - Twi'leks|Category:Twi'leks]]
 - [[Clan Assembly]]
 - [[Clan Chief]]
 - [[Daedala Family]]
@@ -24,6 +43,7 @@ tags:
 - [[Festival of Awakening]]
 - [[First family]]
 - [[Glekk]]
+- [[Grand Guzerre]]
 - [[Great Dance (Twi'lek)]]
 - [[Hayananeya]]
 - [[Head clan (Ryloth)]]
@@ -34,6 +54,7 @@ tags:
 - [[Kala'din (city)]]
 - [[Kala'uun's head-clan]]
 - [[Kalikori]]
+- [[Kalikori - Legends|Kalikori/Legends]]
 - [[Karinne]]
 - [[Keysshi]]
 - [[Ko'lek]]

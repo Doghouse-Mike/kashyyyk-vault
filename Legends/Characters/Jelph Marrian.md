@@ -4,8 +4,8 @@ aliases:
   - "Jelph"
   - "Marrian"
 source: "https://starwars.fandom.com/wiki/Jelph_Marrian"
-revision: 15772909
-archived: 2026-12-02
+revision: 15893593
+archived: 2026-12-21
 categories:
   - "[[Category - Enslaved individuals]]"
   - "[[Category - Farmers]]"
@@ -235,7 +235,7 @@ On his personal website at Faraway Press, Miller explained that he wanted to use
 [^Sentinel-6]: *[[Lost Tribe of the Sith - Sentinel|Lost Tribe of the Sith: Sentinel]]*
 [^Pantheon-7]: *[[Lost Tribe of the Sith - Pantheon|Lost Tribe of the Sith: Pantheon]]*
 [^Pandemonium-8]: [[Lost Tribe of the Sith - Pandemonium|*Lost Tribe of the Sith: Pandemonium*]] — *[[Star Wars - Lost Tribe of the Sith - The Collected Stories|Star Wars: Lost Tribe of the Sith: The Collected Stories]]*
-[^Farawaypress-9]: [*Star Wars: Lost Tribe of the Sith Part 5: Purgatory*](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith5.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922182136/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith5.html))
+[^Farawaypress-9]: [*Star Wars: Lost Tribe of the Sith Part 5: Purgatory*](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith5.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922182136/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith5.html))
 
 In other languages
 

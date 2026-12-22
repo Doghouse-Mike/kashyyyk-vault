@@ -1,8 +1,8 @@
 ---
 title: "Grenade droid"
 source: "https://starwars.fandom.com/wiki/Grenade_droid"
-revision: 15829438
-archived: 2026-12-02
+revision: 15904881
+archived: 2026-12-21
 categories:
   - "[[Category - B1-series battle droid models]]"
   - "[[Category - Canon articles]]"
@@ -64,9 +64,9 @@ Dawson discovered the Legends incarnation of the grenade droid via the free-to-e
 
 ## Notes and references
 
-[^Bluesky-1]: [[Delilah S. Dawson]] ([@delilahsdawson.bsky.social](https://bsky.app/profile/delilahsdawson.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/delilahsdawson.bsky.social/post/3krzet6hswk2t) on [[May 8]], [[2024]]): "I looked up 'grenade droid'/'grenadier' on Wookieepedia, confirmed there was one, which you have pictured, and wrote it into the book. If it survived edits without getting cut, then I have to assume that's the one!" (screenshot) (In response to: "Afternoon Miss Dawson! I have a really quick question about Rise, loving it as I go through it, and as a battle droid enthusiast I just need to keep track of units in my head :P. \[…\] The Grenade droids are a type of B1, right? Like how the command units mentioned are B1 Command droids (yellow B1s) \[…\] Prior depictions of Grenade Droids have depicted them as a B1 variant, just want to confirm that's what you were going for \[…\] Basically, asking if I assumed right and your intention was the grenade droid mentioned was one of the B1s they fight)
+[^Bluesky-1]: [[Delilah S. Dawson]] ([@delilahsdawson.bsky.social](https://bsky.app/profile/delilahsdawson.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/delilahsdawson.bsky.social/post/3krzet6hswk2t) on [[May 8]], [[2024]]): "I looked up 'grenade droid'/'grenadier' on Wookieepedia, confirmed there was one, which you have pictured, and wrote it into the book. If it survived edits without getting cut, then I have to assume that's the one!" (screenshot) (In response to: "Afternoon Miss Dawson! I have a really quick question about Rise, loving it as I go through it, and as a battle droid enthusiast I just need to keep track of units in my head :P. \[…\] The Grenade droids are a type of B1, right? Like how the command units mentioned are B1 Command droids (yellow B1s) \[…\] Prior depictions of Grenade Droids have depicted them as a B1 variant, just want to confirm that's what you were going for \[…\] Basically, asking if I assumed right and your intention was the grenade droid mentioned was one of the B1s they fight)
 [^Inquisitor-2]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
-[^Date-3]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]* establishes that the [[Mission to Thule|mission to Thule]] took place concurrent to [[Obi-Wan Kenobi]] and [[Anakin Skywalker]]'s [[Mission to Cato Neimoidia (Kenobi and Skywalker)|mission]] to [[Cato Neimoidia]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to \[\[22 BBY\].
+[^Date-3]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]* establishes that the [[Mission to Thule|mission to Thule]] took place concurrent to [[Obi-Wan Kenobi]] and [[Anakin Skywalker]]'s [[Mission to Cato Neimoidia (Kenobi and Skywalker)|mission]] to [[Cato Neimoidia]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[22 BBY]].
 [^SW-GB-4]: *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*
 [^GBDate-5]: [Star Wars: Galactic Battlegrounds](https://www.gamespot.com/games/star-wars-galactic-battlegrounds) on [GameSpot.com](https://en.wikipedia.org/wiki/GameSpot) ([backup link](https://web.archive.org/web/20201203224932/https://www.gamespot.com/games/star-wars-galactic-battlegrounds))
 [^SW-OWPOSG-6]: [[Star Wars - Obi-Wan - Prima's Official Strategy Guide|*Star Wars: Obi-Wan*: Prima's Official Strategy Guide]]

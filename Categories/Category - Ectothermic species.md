@@ -1,11 +1,17 @@
 ---
 title: "Category:Ectothermic species"
+aliases:
+  - "Category:Ectothermic species"
+source: "https://starwars.fandom.com/wiki/Category:Ectothermic_species"
+revision: 6072507
+archived: 2026-12-21
+categories:
+  - "[[Category - Species by biology]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ectothermic species
+This category is for [[Ectothermy|ectothermic]] creatures in [[The galaxy - Legends|the galaxy]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

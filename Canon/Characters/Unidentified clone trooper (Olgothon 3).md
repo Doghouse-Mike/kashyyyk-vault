@@ -1,13 +1,14 @@
 ---
 title: "Unidentified clone trooper (Olgothon 3)"
 source: "https://starwars.fandom.com/wiki/Unidentified_clone_trooper_(Olgothon_3)"
-revision: 15727310
-archived: 2026-12-03
+revision: 15904874
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone troopers]]"
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Males]]"
+  - "[[Category - Members of Spider's company]]"
 homeworld:
   - "[[Kamino]]"
 continuity: "Canon"

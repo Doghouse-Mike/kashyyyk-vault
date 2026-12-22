@@ -7,8 +7,8 @@ aliases:
   - "Captain Saul Karath"
   - "Karath"
 source: "https://starwars.fandom.com/wiki/Saul_Karath"
-revision: 15783303
-archived: 2026-12-03
+revision: 15893479
+archived: 2026-12-21
 categories:
   - "[[Category - Admirals and generals of Revan's Sith Empire]]"
   - "[[Category - Corellians]]"
@@ -402,7 +402,7 @@ The quote that is attributed to Karath in his entry in the *Knights of the Old R
 [^ToTJ-TSW-1-8]: [[Tales of the Jedi – The Sith War 1|*Tales of the Jedi – The Sith War* 1]]
 [^3996-BBY-9]: *[[The New Essential Chronology]]* dates the events of [[Tales of the Jedi – The Sith War 1|*Tales of the Jedi – The Sith War* 1]] to [[3996 BBY]].
 [^KotOR-49-10]: [[Knights of the Old Republic 49|*Knights of the Old Republic* 49]]
-[^JJM-s-notes-for-KotOR-War-4-11]: [*Star Wars: Knights of the Old Republic – War #4*](https://www.farawaypress.com/comics/swkotorwar/swkotorwar4.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922095445/https://www.farawaypress.com/comics/swkotorwar/swkotorwar4.html))
+[^JJM-s-notes-for-KotOR-War-4-11]: [*Star Wars: Knights of the Old Republic – War #4*](https://www.farawaypress.com/comics/swkotorwar/swkotorwar4.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922095445/https://www.farawaypress.com/comics/swkotorwar/swkotorwar4.html))
 [^KotOR-14-12]: [[Knights of the Old Republic 14|*Knights of the Old Republic* 14]]
 [^Taris-Holofeed-13]: "[[The Taris Holofeed - Prime Edition|The Taris Holofeed: Prime Edition]]" — [[Star Wars - Knights of the Old Republic - Rebellion flip-book|*Star Wars: Knights of the Old Republic/Rebellion* flip-book]]
 [^KotOR-2-14]: [[Knights of the Old Republic 2|*Knights of the Old Republic* 2]]
@@ -433,11 +433,11 @@ The quote that is attributed to Karath in his entry in the *Knights of the Old R
 [^Surik-note-39]: The character of the Jedi Exile, the protagonist of *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*, was later confirmed to have been known as [[Meetra Surik]] in the novel *[[The Old Republic - Revan|The Old Republic: Revan]]*.
 [^KotOR-49-DH-discussion-40]: [KOTOR #49 -- The penultimate is mightier than the sword](https://www.darkhorse.com/Help/Boards/viewtopic.php?p=237004#237004) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) (backup link not available)
 [^KotOR-CG-WE-2-41]: [KOTOR Campaign Guide Web Enhancement 2: Captain Dallan Morvis](https://web.archive.org/web/20090721155829/http://www.wizards.com/default.asp?x=starwars/article/KOTORweben2) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/KOTORweben2) is defunct)
-[^KotOR-49-notes-42]: [*Star Wars: Knights of the Old Republic #49*](https://www.farawaypress.com/comics/swknights/swkotor49.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20100419130146/https://www.farawaypress.com/comics/swknights/swkotor49.html))
+[^KotOR-49-notes-42]: [*Star Wars: Knights of the Old Republic #49*](https://www.farawaypress.com/comics/swknights/swkotor49.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20100419130146/https://www.farawaypress.com/comics/swknights/swkotor49.html))
 [^CSWE-Karath-Admiral-Saul-43]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 198 ("Karath, Admiral Saul")
 [^Remembering-Robin-Sachs-44]: [Remembering Robin Sachs](https://blog.bioware.com/2013/02/06/remembering-robin-sachs) by [[BioWare]] Community Team on [blog.bioware.com](https://blog.bioware.com) ([[February 6]], [[2013]]) ([backup link](https://web.archive.org/web/20210122214235/https://blog.bioware.com/2013/02/06/remembering-robin-sachs))
-[^KotOR-CG-discussion-45]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
-[^KOTOR-21-discussion-46]: [*Star Wars: Knights of the Old Republic #21*](https://www.farawaypress.com/comics/swknights/swkotor21.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200805132634/https://www.farawaypress.com/comics/swknights/swkotor21.html))
+[^KotOR-CG-discussion-45]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
+[^KOTOR-21-discussion-46]: [*Star Wars: Knights of the Old Republic #21*](https://www.farawaypress.com/comics/swknights/swkotor21.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141744/https://www.farawaypress.com/comics/swknights/swkotor21.html))
 [^KotOR-15-DH-discussion-47]: [KotOR #15 -- Do you smell something burning?](https://www.darkhorse.com/Help/Boards/viewtopic.php?p=152446#152446) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) (backup link not available) |
 | --- |
 

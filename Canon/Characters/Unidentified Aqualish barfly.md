@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish barfly"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_barfly"
-revision: 15722409
-archived: 2026-12-03
+revision: 15906471
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"

@@ -1,8 +1,8 @@
 ---
 title: "T2-26 Scout Walker"
 source: "https://starwars.fandom.com/wiki/T2-26_Scout_Walker"
-revision: 15771115
-archived: 2026-12-03
+revision: 15890031
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Vehicles]]"
@@ -17,7 +17,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|starship] T2-26 Scout Walker
-> ![T226|250](https://static.wikia.nocookie.net/starwars/images/8/8d/T226.png/revision/latest/scale-to-width-down/800)
+> ![T226ScoutWalker-LegacyOfTheSith|250](https://static.wikia.nocookie.net/starwars/images/e/ec/T226ScoutWalker-LegacyOfTheSith.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

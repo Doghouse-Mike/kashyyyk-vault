@@ -1,11 +1,16 @@
 ---
 title: "Category:Yutrane-Trackata products"
+aliases:
+  - "Category:Yutrane-Trackata products"
+source: "https://starwars.fandom.com/wiki/Category:Yutrane-Trackata_products"
+revision: 10744640
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yutrane-Trackata products
+This category is for products from [[Yutrane-Trackata - Legends|Yutrane-Trackata]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

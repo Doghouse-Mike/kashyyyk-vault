@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 110"
 aliases:
   - "Star Wars - The Official Magazine 110"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_110"
-revision: 15166601
-archived: 2026-12-03
+revision: 15890660
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -69,3 +69,7 @@ Newsstand cover
    [Star Wars - Das offizielle Magazin 110](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-110-ydoswm00223) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20231023022526/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-110-ydoswm00223))
 
 \
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_110)

@@ -1,11 +1,16 @@
 ---
 title: "Category:Selkath food"
+aliases:
+  - "Category:Selkath food"
+source: "https://starwars.fandom.com/wiki/Category:Selkath_food"
+revision: 3240462
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Selkath food
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

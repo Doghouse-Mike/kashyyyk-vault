@@ -3,8 +3,8 @@ title: "December 17"
 aliases:
   - "Dec 17"
 source: "https://starwars.fandom.com/wiki/December_17"
-revision: 15878638
-archived: 2026-12-02
+revision: 15900616
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -35,7 +35,7 @@ tags:
 - [[2024]] – "[[Can't Say I Remember No At Attin]]" aired on Disney+.
 - 2024 – *[[Star Wars Legends Epic Collection - The Empire Vol. 2|Star Wars Legends Epic Collection: The Empire Vol. 2]]* reprinted.
 - [[2025]] – [[Jedi Knights 10|*Jedi Knights* 10]] published.
-- [[2026]] – [[Young Jedi Adventures - Yoda's Mission (audiobook)|*Young Jedi Adventures: Yoda's Mission* audiobook]] to be released.
+- [[2026]] – [[Young Jedi Adventures - Yoda's Mission (audiobook)|*Young Jedi Adventures: Yoda's Mission* audiobook]] released.
 
 ## Notes and references
 

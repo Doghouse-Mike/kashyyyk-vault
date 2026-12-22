@@ -1,15 +1,29 @@
 ---
 title: "Category:Fruits and vegetables"
+aliases:
+  - "Category:Fruits and vegetables"
+source: "https://starwars.fandom.com/wiki/Category:Fruits_and_vegetables"
+revision: 15022634
+archived: 2026-12-21
+categories:
+  - "[[Category - Plants by type]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Fruit|fruits]] and [[Vegetable|vegetables]].
 
-# Fruits and vegetables
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Fr%C3%BCchte)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Frutas_y_verduras)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%98%E1%83%9A%E1%83%98_%E1%83%93%E1%83%90_%E1%83%91%E1%83%9D%E1%83%A1%E1%83%A2%E1%83%9C%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E9%87%8E%E8%8F%9C%E3%81%A8%E6%9E%9C%E7%89%A9)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Meyve_ve_sebzeler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (314)
+## Pages in this category (324)
 
 - [[Acid fruit]]
 - [[Agamarian soybean]]
@@ -38,6 +52,7 @@ tags:
 - [[Blicci]]
 - [[Bloatgourd]]
 - [[Bloddle]]
+- [[Bloodfruit]]
 - [[Bloom Fruit]]
 - [[Blue ice apple]]
 - [[Bluefruit]]
@@ -63,6 +78,15 @@ tags:
 - [[Candilin orange]]
 - [[Candleberry]]
 - [[Carrot - Legends|Carrot/Legends]]
+- [[Category - Berries|Category:Berries]]
+- [[Category - Cabbages|Category:Cabbages]]
+- [[Category - Corns|Category:Corns]]
+- [[Category - Lettuce|Category:Lettuce]]
+- [[Category - Melons|Category:Melons]]
+- [[Category - Onions|Category:Onions]]
+- [[Category - Peppers|Category:Peppers]]
+- [[Category - Potato|Category:Potato]]
+- [[Category - Protato|Category:Protato]]
 - [[Celonslay]]
 - [[Celto]]
 - [[Cenwick]]

@@ -1,8 +1,8 @@
 ---
 title: "Ghana Gleemort"
 source: "https://starwars.fandom.com/wiki/Ghana_Gleemort"
-revision: 15709437
-archived: 2026-12-02
+revision: 15898173
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gamorreans]]"
@@ -51,3 +51,4 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Ghana_Gleemort)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AC%E3%83%BC%E3%83%8A%E3%83%BB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%A2%E3%83%BC%E3%83%88)
+- [polski](https://www.ossus.pl/biblioteka/Ghana_Gleemort)

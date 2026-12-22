@@ -1,11 +1,18 @@
 ---
 title: "Category:Vulta locations"
+aliases:
+  - "Category:Vulta locations"
+source: "https://starwars.fandom.com/wiki/Category:Vulta_locations"
+revision: 14928415
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Trans-Vulta sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vulta locations
+Locations on [[Vulta]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

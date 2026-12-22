@@ -1,8 +1,8 @@
 ---
 title: "Daisy Ridley"
 source: "https://starwars.fandom.com/wiki/Daisy_Ridley"
-revision: 15340119
-archived: 2026-12-02
+revision: 15899451
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Rey Skywalker]]"
   - "[[Category - Disney Infinity 3.0 voice actors]]"
@@ -48,7 +48,7 @@ Ridley won [Best Breakthrough Performance](https://en.wikipedia.org/wiki/MTV_Mov
 
 In 2019, as [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]] opened in both [[Disneyland]] and [[Disney's Hollywood Studios]], Ridley reprised her role in the [[Star Wars - Rise of the Resistance|*Rise of the Resistance*]] attraction in the form of a holographic message played to guests before the mission portrayed in the ride.[^EW-Rise-10]
 
-At [[Celebration Europe (2023)|Celebration Europe 2023]], it was announced that Ridley would reprise her role as Rey in an [[Untitled Star Wars film (Sharmeen Obaid-Chinoy)|Untitled *Star Wars* film]] directed by [[Sharmeen Obaid-Chinoy]] set fifteen years after the events of [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]].[^New-movies-11]
+At [[Celebration Europe (2023)|Celebration Europe 2023]], it was announced that Ridley would reprise her role as Rey in an [[Untitled Star Wars film (Sharmeen Obaid-Chinoy)|untitled *Star Wars* film]] directed by [[Sharmeen Obaid-Chinoy]] set fifteen years after the events of [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]].[^New-movies-11]
 
 ## Works
 

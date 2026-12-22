@@ -1,21 +1,27 @@
 ---
 title: "Category:Medical organizations"
+aliases:
+  - "Category:Medical organizations"
+source: "https://starwars.fandom.com/wiki/Category:Medical_organizations"
+revision: 12003880
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by type]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Medical organizations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (26)
+## Pages in this category (27)
 
 - [[Aargau Medical Observer Corps]]
 - [[Aggregate Civil Liberties Organization]]
 - [[Alderaanian Medical Association]]
 - [[Applied Medical Sciences Division]]
 - [[Biological]]
+- [[Category - Medical companies|Category:Medical companies]]
 - [[Clone counselors]]
 - [[Colomus Institute of Health]]
 - [[Coruscant Health Office]]

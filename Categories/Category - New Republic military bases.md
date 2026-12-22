@@ -1,15 +1,29 @@
 ---
 title: "Category:New Republic military bases"
+aliases:
+  - "Category:New Republic military bases"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_military_bases"
+revision: 14267317
+archived: 2026-12-22
+categories:
+  - "[[Category - Military bases by affiliation]]"
+  - "[[Category - New Republic locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for military bases of the [[New Republic]].
 
-# New Republic military bases
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Bases_militares_de_la_Nueva_Rep%C3%BAblica)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Bases_militaires_de_la_Nouvelle_R%C3%A9publique)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AE%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D_%E1%83%91%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeni_Cumhuriyet_asker%C3%AE_%C3%BCsleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (43)
+## Pages in this category (44)
 
 - [[Adelphi Base]]
 - [[Alderaan Biotics facility]]
@@ -31,6 +45,7 @@ tags:
 - [[Glass Mountain (Fourth Moon of Nuhatu)]]
 - [[Hawk-bat Base]]
 - [[Kintoni garrison]]
+- [[Lothal base]]
 - [[Mirrin Prime Republic base]]
 - [[Morishim New Republic starfighter base]]
 - [[New Republic Defense Fleet headquarters]]

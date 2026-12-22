@@ -4,8 +4,8 @@ aliases:
   - "Jenkins"
   - "Merick"
 source: "https://starwars.fandom.com/wiki/Jinkins"
-revision: 15802192
-archived: 2026-12-02
+revision: 15886864
+archived: 2026-12-21
 categories:
   - "[[Category - Bith]]"
   - "[[Category - Legends articles]]"
@@ -116,6 +116,9 @@ Jinkins was a [Non-Player Character](https://en.wikipedia.org/wiki/Non-player_ch
 ## Sources
 
 - [[Star Wars - Starfighter - Prima's Official Strategy Guide|*Star Wars: Starfighter*: Prima's Official Strategy Guide]]
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]] (Indirect mention only)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[State of the Arts]]" — [[Star Wars Gamer 5|*Star Wars Gamer* 5]]

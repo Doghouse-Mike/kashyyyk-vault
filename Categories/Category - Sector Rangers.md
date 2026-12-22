@@ -1,11 +1,22 @@
 ---
 title: "Category:Sector Rangers"
+aliases:
+  - "Category:Sector Rangers"
+source: "https://starwars.fandom.com/wiki/Category:Sector_Rangers"
+revision: 12296591
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Office of Criminal Investigations officers]]"
+  - "[[Category - Judicial Department personnel]]"
+  - "[[Category - New Republic law enforcement]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sector Ranger - Legends|Sector Rangers]].
 
-# Sector Rangers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sekt%C3%B6r_Korucular%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

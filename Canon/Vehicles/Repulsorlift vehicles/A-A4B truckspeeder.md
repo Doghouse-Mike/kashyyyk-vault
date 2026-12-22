@@ -3,8 +3,8 @@ title: "A-A4B truckspeeder"
 aliases:
   - "A-A4B landspeeder"
 source: "https://starwars.fandom.com/wiki/A-A4B_truckspeeder"
-revision: 15687517
-archived: 2026-12-02
+revision: 15905017
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Speeder truck models]]"
@@ -129,5 +129,5 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Landspeeder_A-A4B)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9E%E1%83%9A%E1%83%90%E1%83%A2%E1%83%A4%E1%83%9D%E1%83%A0%E1%83%9B%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%9E%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%98_A-A4B)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/A-A4B_Truckspeeder)
-- [日本語](https://starwars.fandom.com/ja/wiki/A-A4B%E3%83%A9%E3%83%B3%E3%83%89%E3%82%B9%E3%83%94%E3%83%BC%E3%83%80%E3%83%BC)
+- [日本語](https://starwars.fandom.com/ja/wiki/A-A4B%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9%E3%83%94%E3%83%BC%E3%83%80%E3%83%BC)
 - [polski](https://www.ossus.pl/biblioteka/%C5%9Amigoci%C4%99%C5%BCar%C3%B3wka_A-A4B)

@@ -1,20 +1,33 @@
 ---
 title: "Category:Vehicle classes of the Confederacy of Independent Systems"
+aliases:
+  - "Category:Vehicle classes of the Confederacy of Independent Systems"
+source: "https://starwars.fandom.com/wiki/Category:Vehicle_classes_of_the_Confederacy_of_Independent_Systems"
+revision: 14131616
+archived: 2026-12-22
+categories:
+  - "[[Category - Confederacy of Independent Systems]]"
+  - "[[Category - Vehicle models and classes by affiliation]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Non-starship vehicle classes and models of the [[Confederacy of Independent Systems]].
 
-# Vehicle classes of the Confederacy of Independent Systems
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A3%E1%83%99%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A4%E1%83%94%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A5%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (75)
+## Pages in this category (78)
 
 - [[74-Z speeder bike - Legends|74-Z speeder bike/Legends]]
 - [[A-DSD advanced dwarf spider droid]]
 - [[Armored Assault Tank Mk I]]
 - [[Assassin droid speeder]]
+- [[Category - Starship classes of the Confederacy of Independent Systems|Category:Starship classes of the Confederacy of Independent Systems]]
+- [[Category - Umbaran vehicle classes|Category:Umbaran vehicle classes]]
+- [[Category - Vehicle classes of the Trade Federation|Category:Vehicle classes of the Trade Federation]]
 - [[Combat speeder]]
 - [[Combat speeder - Legends|Combat speeder/Legends]]
 - [[Confederacy freighter]]

@@ -1,11 +1,21 @@
 ---
 title: "Category:Locations in the Tomb"
+aliases:
+  - "Category:Locations in the Tomb"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_the_Tomb"
+revision: 13317611
+archived: 2026-12-22
+categories:
+  - "[[Category - Belsavis locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations and facilities in [[The Tomb|the Tomb]] on [[Belsavis - Legends|Belsavis]].
 
-# Locations in the Tomb
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Mezarl%C4%B1k_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

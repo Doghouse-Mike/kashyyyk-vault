@@ -1,11 +1,18 @@
 ---
 title: "Category:Coruscant hotels"
+aliases:
+  - "Category:Coruscant hotels"
+source: "https://starwars.fandom.com/wiki/Category:Coruscant_hotels"
+revision: 6072130
+archived: 2026-12-21
+categories:
+  - "[[Category - Coruscant commercial buildings]]"
+  - "[[Category - Hotels]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Coruscant hotels
+Hotels, inns, and resorts on [[Coruscant - Legends|Coruscant]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

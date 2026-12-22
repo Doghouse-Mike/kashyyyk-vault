@@ -1,11 +1,16 @@
 ---
 title: "Category:Living Force interactive adventures"
+aliases:
+  - "Category:Living Force interactive adventures"
+source: "https://starwars.fandom.com/wiki/Category:Living_Force_interactive_adventures"
+revision: 12522189
+archived: 2026-12-22
+categories:
+  - "[[Category - Living Force adventures]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Living Force interactive adventures
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

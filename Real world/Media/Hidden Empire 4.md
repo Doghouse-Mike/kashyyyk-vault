@@ -1,8 +1,8 @@
 ---
 title: "Hidden Empire 4"
 source: "https://starwars.fandom.com/wiki/Hidden_Empire_4"
-revision: 15810196
-archived: 2026-12-02
+revision: 15885565
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -164,7 +164,7 @@ Characters
 
 Events
 
-| - [[Imperial Era]]   - [[Great Jedi Purge]] (Indirect mention only)   - [[War against the Sith]]     - [[Battle against Crimson Dawn]] (Indirectly mentioned only; in the opening crawl)     - [[Battle at Amaxine Station]] (First appearance)     - [[Battle against the Orphans]] (Indirect mention only)     - [[Heist on Vader's Castle]] (Indirect mention only)     - [[Mission to a dark side hellscape]] (Indirect mention only) |
+| - [[Imperial Era]]   - [[Great Jedi Purge]] (Indirect mention only)   - [[War against the Sith]]     - [[Battle against Crimson Dawn]] (Indirectly mentioned only; in the opening crawl)     - [[Battle at Amaxine Station]] (First appearance)     - [[Battle against the Orphans]] (Indirect mention only)     - [[Heist on Vader's Castle]] (Indirect mention only)     - [[Mission to the Pit of Kerang]] (Indirect mention only) |
 | --- |
 
 Locations

@@ -1,8 +1,8 @@
 ---
 title: "Karsten Moon"
 source: "https://starwars.fandom.com/wiki/Karsten_Moon"
-revision: 15823094
-archived: 2026-12-02
+revision: 15893768
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire moons]]"
   - "[[Category - Legends articles]]"
@@ -67,6 +67,7 @@ The [[Star Wars Gamer 9|ninth issue]] of the *[[Star Wars Gamer]]* magazine,[^SW
 ## Sources
 
 - *[[Coruscant and the Core Worlds]]* (First mentioned)
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Force Unleashed Campaign Guide]]*
 - *[[Suns of Fortune]]*
 

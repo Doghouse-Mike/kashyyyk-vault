@@ -1,8 +1,8 @@
 ---
 title: "Revolutionary Purist Council"
 source: "https://starwars.fandom.com/wiki/Revolutionary_Purist_Council"
-revision: 15122864
-archived: 2026-12-03
+revision: 15904766
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Legislatures]]"
@@ -53,6 +53,10 @@ The victory of the Ootoolan purists seemed assured — until Vilmarh Grahrk, who
 
 Beneath the ruins of the destroyed palace — which had been designated as the new government’s main seat — lay leaders of the coup. The incident deeply shook Ootoola’s fledgling leadership and potentially threatened the very existence of the Purist Council.[^Deal-1]
 
+## Behind the scenes
+
+The Revolutionary Purist Council first appeared in the [[John Ostrander]]'s [[Star Wars comic books|comic]] story "[[Deal with a Demon]]," which was published by [[Dark Horse Comics]][^Deal-1] on [[March 29]], [[2000]][^Marvel-5] as part of the [[Star Wars Tales 3|third]] issue of the *[[Star Wars Tales]]* comic-book series.[^Deal-1]
+
 ## Appearances
 
 - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
@@ -69,6 +73,7 @@ Beneath the ruins of the destroyed palace — which had been designated as the n
 [^NEGC-2]: *[[The New Essential Guide to Characters]]*
 [^CEI-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 276 ("Fishfice")
 [^CEI2-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 285 ("Foolookoola")
+[^Marvel-5]: [Star Wars Tales (1999) #3](https://www.marvel.com/comics/issue/53981/star_wars_tales_1999_3) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20200809181346/https://www.marvel.com/comics/issue/53981/star_wars_tales_1999_3))
 
 In other languages
 

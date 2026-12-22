@@ -1,8 +1,8 @@
 ---
 title: "Destiny (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Destiny_(disambiguation)"
-revision: 15089043
-archived: 2026-12-02
+revision: 15901422
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -18,6 +18,7 @@ tags:
 
 ### Legends
 
+- **Destiny**, a predetermined course of events or fixed natural order of the universe.
 - The **[[Destiny (Imperial starship)|*Destiny*]]**, an [[Galactic Empire - Legends|Imperial]] [[Starship - Legends|starship]]
 - **[[Destiny (Zirtran's Anchor)|*Destiny*]]**, a starship docked at [[Zirtran's Anchor - Legends|Zirtran's Anchor]]
 - **[[Operation - Glorious Destiny|Operation: Glorious Destiny]]**

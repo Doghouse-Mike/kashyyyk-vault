@@ -4,8 +4,8 @@ aliases:
   - "Theed Royal Palace/Legends"
   - "Naboo Royal Palace"
 source: "https://starwars.fandom.com/wiki/Theed_Royal_Palace/Legends"
-revision: 15824844
-archived: 2026-12-03
+revision: 15890475
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Palaces]]"
@@ -153,7 +153,7 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Palacio_Real_de_Theed)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Theed_Royal_Palace)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B7%E3%83%BC%E3%83%89%E5%AE%AE%E6%AE%BF)
-- [polski](https://www.ossus.pl/biblioteka/Pa%C5%82ac_kr%C3%B3lewski_w_Theed)
+- [polski](https://www.ossus.pl/biblioteka/Pa%C5%82ac_kr%C3%B3lewski_w_Theed/Legendy)
 
 - Related categories:
-- Theed Royal Palace locations
+- [[Category - Theed Royal Palace locations|Theed Royal Palace locations]]

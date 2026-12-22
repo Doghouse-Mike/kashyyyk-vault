@@ -2,10 +2,12 @@
 title: "Dryden Vos's shuttle"
 aliases:
   - "Crimson Dawn shuttle"
+  - "Dryden Vos' ship"
   - "Dryden Vos's Shuttle"
+  - "Vos' shuttle"
 source: "https://starwars.fandom.com/wiki/Dryden_Vos's_shuttle"
-revision: 15811896
-archived: 2026-12-02
+revision: 15888714
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminal starships]]"
@@ -64,6 +66,7 @@ Dyden Vos arrives on Janix in a newly designed Crimson Dawn shuttle rather than 
 ## Sources
 
 - [Inside the Making of *Star Wars: Maul – Shadow Lord* - Update](https://www.starwars.com/news/star-wars-maul-shadow-lord-trivia) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260506155830/https://www.starwars.com/news/star-wars-maul-shadow-lord-trivia)) (First identified as Dryden Vos's shuttle)
+- [[Star Wars - Darth Vader 117|*Star Wars: Darth Vader* 117]] [[Galactic Villains|Galactic Villains: Looti Vario]] (First identified as Vos' shuttle and Dryden Vos' ship)
 
 ## Notes and references
 

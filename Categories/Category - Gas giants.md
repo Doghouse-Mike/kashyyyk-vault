@@ -1,15 +1,27 @@
 ---
 title: "Category:Gas giants"
+aliases:
+  - "Category:Gas giants"
+source: "https://starwars.fandom.com/wiki/Category:Gas_giants"
+revision: 14720952
+archived: 2026-12-21
+categories:
+  - "[[Category - Planets by surface feature]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Gas giant|gas giants]].
 
-# Gas giants
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_gigantes_gaseosos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%96%E1%83%98%E1%83%A1_%E1%83%92%E1%83%98%E1%83%92%E1%83%90%E1%83%9C%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Gaz_devleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (356)
+## Pages in this category (357)
 
 - [[Abatrang]]
 - [[Abregado-fus]]
@@ -64,6 +76,7 @@ tags:
 - [[Carosi XI]]
 - [[Casna Aure]]
 - [[Casna Besh]]
+- [[Category - Gas giant types|Category:Gas giant types]]
 - [[Cavas]]
 - [[Cavas - Legends|Cavas/Legends]]
 - [[Chanj]]

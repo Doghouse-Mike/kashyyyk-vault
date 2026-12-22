@@ -1,8 +1,8 @@
 ---
 title: "Jablogian (language)"
 source: "https://starwars.fandom.com/wiki/Jablogian_(language)"
-revision: 15041530
-archived: 2026-12-02
+revision: 15891151
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Languages]]"
@@ -17,7 +17,7 @@ tags:
 > | **Linguistic information** | |
 > | Users | [[Tasu Leech]][^SWKids-1] |
 
-**Jablogian**[^SWKids-1] was a [[Language|language]] that existed in [[The galaxy|the galaxy]]. It was spoken by the [[Human|human]] [[Tasu Leech]].[^TFA-2] The language shared it's name with the species of the [[Jablogian|Jablogians]].[^DB-3]
+**Jablogian**[^SWKids-1] was a [[Language|language]] that existed in [[The galaxy|the galaxy]]. It was spoken by the [[Human|human]] [[Tasu Leech]].[^TFA-2] The language shared its name with the species of the [[Jablogian|Jablogians]].[^DB-3]
 
 ## Appearances
 

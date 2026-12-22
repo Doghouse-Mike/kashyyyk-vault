@@ -1,11 +1,18 @@
 ---
 title: "Category:Simulator technology"
+aliases:
+  - "Category:Simulator technology"
+source: "https://starwars.fandom.com/wiki/Category:Simulator_technology"
+revision: 12537361
+archived: 2026-12-22
+categories:
+  - "[[Category - Data storage and processing]]"
+  - "[[Category - Training technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Simulator technology
+This category is for machines and other technology used to simulate reality for combat training and other purposes.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

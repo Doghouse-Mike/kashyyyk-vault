@@ -3,8 +3,8 @@ title: "Mission Vao"
 aliases:
   - "Mision Vao"
 source: "https://starwars.fandom.com/wiki/Mission_Vao"
-revision: 15780095
-archived: 2026-12-02
+revision: 15894499
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Hidden Beks]]"
@@ -48,7 +48,7 @@ tags:
 > ―Mission Vao
 >
 
-**Mission Vao** (pronounced /['mɪʃən 'veɪoʊ](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Gender - Legends|female]] [[Rutian - Legends|Rutian]] [[Twi'lek - Legends|Twi'lek]] who lived as a street urchin on the [[Ecumenopolis - Legends|ecumenopolis]] [[Planet - Legends|planet]] [[Taris - Legends|Taris]] during the [[Mandalorian Wars]] and the [[Jedi Civil War]], with her older brother, [[Griff Vao]]. In [[3963 BBY]], Mission helped out the [[Jedi - Legends|Jedi]] [[Zayne Carrick]] by disarming his attacker, [[Brejik]]. After Griff had left Taris with dancing girl [[Lena]], Mission became the closest friend of the exiled [[Wookiee - Legends|Wookiee]] [[Zaalbar]].
+**Mission Vao** was a [[Gender - Legends|female]] [[Rutian - Legends|Rutian]] [[Twi'lek - Legends|Twi'lek]] who lived as a street urchin on the [[Ecumenopolis - Legends|ecumenopolis]] [[Planet - Legends|planet]] [[Taris - Legends|Taris]] during the [[Mandalorian Wars]] and the [[Jedi Civil War]], with her older brother, [[Griff Vao]]. In [[3963 BBY]], Mission helped out the [[Jedi - Legends|Jedi]] [[Zayne Carrick]] by disarming his attacker, [[Brejik]]. After Griff had left Taris with dancing girl [[Lena]], Mission became the closest friend of the exiled [[Wookiee - Legends|Wookiee]] [[Zaalbar]].
 
 In [[3956 BBY]], Zaalbar was captured by [[Gamorrean - Legends|Gamorrean]] slavers in the [[Undercity sewers]] of Taris. Vao sought out the help of the amnesiac former [[Sith Lord - Legends|Sith Lord]] [[Revan - Legends|Revan]]. After Revan and Vao freed Zaalbar, she gave him access to the upper level of the sewers and joined him in his [[Rescue of Bastila Shan|quest]] to rescue Jedi [[Bastila Shan]]. Following the [[Destruction of Taris|destruction of Taris]], she joined the crew of the [[Ebon Hawk]] on its search for the automated shipyard [[Star Forge]].
 
@@ -248,6 +248,7 @@ It is also possible to attack Mission without convincing Zaalbar to kill her. In
 
 - [[Knights of the Old Republic 22|*Knights of the Old Republic* 22]]
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[The Old Republic - Revan|The Old Republic: Revan]]* (and [[The Old Republic - Revan (audiobook)|audiobook]]) (Mentioned only)
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Mentioned only)
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Appears in hologram)

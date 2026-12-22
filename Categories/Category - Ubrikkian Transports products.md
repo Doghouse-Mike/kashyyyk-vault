@@ -1,11 +1,16 @@
 ---
 title: "Category:Ubrikkian Transports products"
+aliases:
+  - "Category:Ubrikkian Transports products"
+source: "https://starwars.fandom.com/wiki/Category:Ubrikkian_Transports_products"
+revision: 8392948
+archived: 2026-12-22
+categories:
+  - "[[Category - Ubrikkian Industries products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ubrikkian Transports products
+Products by [[Ubrikkian Transports - Legends|Ubrikkian Transports]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

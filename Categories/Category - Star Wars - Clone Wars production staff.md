@@ -1,11 +1,23 @@
 ---
 title: "Category:Star Wars: Clone Wars production staff"
+aliases:
+  - "Category:Star Wars: Clone Wars production staff"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Clone_Wars_production_staff"
+revision: 12270517
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+  - "[[Category - Star Wars - Clone Wars]]"
+  - "[[Category - Underpopulated categories]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category includes people associated with the production of the animated series *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]*.
 
-# Star Wars: Clone Wars production staff
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars:_Clone_Wars_yap%C4%B1m_ekibi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

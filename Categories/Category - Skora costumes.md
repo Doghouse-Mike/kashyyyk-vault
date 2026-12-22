@@ -1,11 +1,16 @@
 ---
 title: "Category:Skora costumes"
+aliases:
+  - "Category:Skora costumes"
+source: "https://starwars.fandom.com/wiki/Category:Skora_costumes"
+revision: 15408077
+archived: 2026-12-22
+categories:
+  - "[[Category - Hunters of the Outer Rim costumes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Skora costumes
+This category is for [[Clothing|costumes]] worn by [[Skora]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

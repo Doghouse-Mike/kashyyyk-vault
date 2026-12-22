@@ -1,8 +1,8 @@
 ---
 title: "Ord Thabl system"
 source: "https://starwars.fandom.com/wiki/Ord_Thabl_system"
-revision: 15686054
-archived: 2026-12-02
+revision: 15906158
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Elochar sector locations]]"

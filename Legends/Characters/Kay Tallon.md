@@ -1,8 +1,8 @@
 ---
 title: "Kay Tallon"
 source: "https://starwars.fandom.com/wiki/Kay_Tallon"
-revision: 15774163
-archived: 2026-12-02
+revision: 15902566
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"

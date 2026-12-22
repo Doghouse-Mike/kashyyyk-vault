@@ -7,8 +7,8 @@ aliases:
   - "Arkayd"
   - "Arkayd Industries"
 source: "https://starwars.fandom.com/wiki/Arakyd_Industries/Legends"
-revision: 15794231
-archived: 2026-12-02
+revision: 15890170
+archived: 2026-12-21
 categories:
   - "[[Category - Arms manufacturing companies]]"
   - "[[Category - Droid manufacturers]]"
@@ -153,7 +153,7 @@ Arakyd's [[EI-9 network security droid]] was designed to protect [[Computer - Le
 
 An RA-7 protocol droid
 
-Arakyd also dabbled in the [[Espionage droid|espionage droid]] market, producing the diminutive [[Moon moth espionage droid|moon moth espionage droid]] designed after the [[Moon moth espionage droid|insect of the same name]]. Arakyd's biggest move into the market was the [[RA-7 protocol droid - Legends|RA-7 protocol droid]] which was used by the [[Imperial Security Bureau - Legends|Imperial Security Bureau]] to spy on the Imperial officer corps and high-ranking individuals within the Empire.[^EGTD-6]
+Arakyd also dabbled in the [[Espionage droid - Legends|espionage droid]] market, producing the diminutive [[Moon moth espionage droid|moon moth espionage droid]] designed after the [[Moon moth espionage droid|insect of the same name]]. Arakyd's biggest move into the market was the [[RA-7 protocol droid - Legends|RA-7 protocol droid]] which was used by the [[Imperial Security Bureau - Legends|Imperial Security Bureau]] to spy on the Imperial officer corps and high-ranking individuals within the Empire.[^EGTD-6]
 
 At least one [[Assassin droid - Legends|assassin droid]] model, the [[ACC-7 assassin droid]] was produced by Arakyd.[^UA-23] However, the company's [[ASN courier droid - Legends|ASN courier droid]] was often refitted into assassin droids by third parties due to their ubiquity.[^UA-23] The [[Seeker AS-M12 message droid|AS-M12-series messenger droid]] was another of the Arakyd's dedicated [[Courier droid - Legends|courier droids]].[^SotESB-36]
 
@@ -244,4 +244,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Ind%C3%BAstrias_Arakyd)
 
 - Related categories:
-- Arakyd Industries products
+- [[Category - Arakyd Industries products|Arakyd Industries products]]

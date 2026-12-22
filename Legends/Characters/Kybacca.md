@@ -1,8 +1,8 @@
 ---
 title: "Kybacca"
 source: "https://starwars.fandom.com/wiki/Kybacca"
-revision: 15005766
-archived: 2026-12-02
+revision: 15893244
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -27,7 +27,7 @@ tags:
 
 ## Behind the scenes
 
-Kybacca was first mentioned in the *[[Star Wars Encyclopedia]]*, authored by [[Stephen J. Sansweet]], and published by [[Del Rey]] in [[1998]]. The *Encyclopedia* sources the entry to [[Kristine Kathryn Rusch]]'s [[1996]] novel, *[[The New Rebellion]]*.[^SWE-1] However, the novel makes no mention of any Kybacca. Instead, it is [[Kerrithrarr - Legends|Kerrithrarr]] who is the senior Wookiee senator, and who is one of the few senators to oppose the election of former Imperial officials to New Republic positions.[^TNR-3]
+Kybacca was first mentioned in the *[[Star Wars Encyclopedia]]*, authored by [[Stephen J. Sansweet]], and published in [[1998]]. The *Encyclopedia* sources the entry to [[Kristine Kathryn Rusch]]'s [[1996]] novel, *[[The New Rebellion]]*.[^SWE-1] However, the novel makes no mention of any Kybacca. Instead, it is [[Kerrithrarr - Legends|Kerrithrarr]] who is the senior Wookiee senator, and who is one of the few senators to oppose the election of former Imperial officials to New Republic positions.[^TNR-3]
 
 ## Sources
 

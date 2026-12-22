@@ -1,11 +1,19 @@
 ---
 title: "Category:First-person shooters"
+aliases:
+  - "Category:First-person shooters"
+source: "https://starwars.fandom.com/wiki/Category:First-person_shooters"
+revision: 11958961
+archived: 2026-12-21
+categories:
+  - "[[Category - Computer and video games by genre]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# First-person shooters
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%98%E1%83%A0%E1%83%95%E1%83%94%E1%83%9A%E1%83%98_%E1%83%9E%E1%83%98%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%A1%E1%83%A0%E1%83%9D%E1%83%9A%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

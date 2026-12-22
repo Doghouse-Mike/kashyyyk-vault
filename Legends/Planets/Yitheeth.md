@@ -1,8 +1,8 @@
 ---
 title: "Yitheeth"
 source: "https://starwars.fandom.com/wiki/Yitheeth"
-revision: 15781129
-archived: 2026-12-02
+revision: 15894158
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square L-8]]"
@@ -55,7 +55,7 @@ tags:
 > | Major cities | At least 1 |
 > | Affiliation | • Yinchorri<br>• [[Galactic Republic - Legends\|Galactic Republic]]<br>• [[Galactic Empire - Legends\|Galactic Empire]]<br>• [[New Republic - Legends\|New Republic]]<br>• [[Galactic Federation of Free Alliances]] |
 
-**Yitheeth** was an [[Ocean - Legends|oceanic]] [[Planet - Legends|planet]] of the [[Yinchorri system]]. The [[Yinchorri - Legends|Yinchorri]] built at least one city on its surface. In [[33 BBY - Legends|33 BBY]] during the [[Yinchorri Uprising]], it was the site of the [[Ambush on Yitheeth]]. Shallow seas [[Waterworld - Legends|covered]] 93% of its surface.
+**Yitheeth** was an [[Ocean - Legends|oceanic]] [[Planet - Legends|planet]] of the [[Yinchorri system]]. The [[Yinchorri - Legends|Yinchorri]] built at least one city on its surface. In [[33 BBY - Legends|33 BBY]] during the [[Yinchorri Uprising]], it was the site of the [[Ambush on Yitheeth]].[^JC2-3] Yitheeth was one of the inhabited planets of the [[Yinchorri system]] and some 93 percent of its surface was covered by shallow [[Water - Legends|seas]].[^CE-4]
 
 ## Behind the scenes
 
@@ -70,7 +70,9 @@ tags:
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[The New Essential Chronology]]*
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 - [[The Official Star Wars Fact File Part 8|*The Official Star Wars Fact File Part* 8]] WIN 1-6: Mace Windu
@@ -79,6 +81,8 @@ tags:
 
 [^Atlas-1]: *[[The Essential Atlas]]*
 [^Region-2]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the portions of the [[Expansion Region - Legends|Expansion Region]] that fall in grid square L-8 in the [[Northern Dependencies - Legends|Northern Dependencies]].
+[^JC2-3]: [[Jedi Council - Acts of War 2|*Jedi Council: Acts of War* 2]]
+[^CE-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 354 ("Yitheeth")
 
 In other languages
 

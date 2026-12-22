@@ -1,15 +1,27 @@
 ---
 title: "Category:Nihil members"
+aliases:
+  - "Category:Nihil members"
+source: "https://starwars.fandom.com/wiki/Category:Nihil_members"
+revision: 12275786
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Nihil]]"
+  - "[[Category - Pirates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Nihil]].
 
-# Nihil members
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%98%E1%83%B0%E1%83%98%E1%83%9A%E1%83%97%E1%83%90_%E1%83%AC%E1%83%94%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Nihil_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (191)
+## Pages in this category (205)
 
 - [[Affanar]]
 - [[Alfkenda]]
@@ -24,6 +36,20 @@ tags:
 - [[Brezark]]
 - [[Bullgar]]
 - [[Cale]]
+- [[Category - Eyes of the Nihil|Category:Eyes of the Nihil]]
+- [[Category - Hurricanes|Category:Hurricanes]]
+- [[Category - Members of Kara Xoo's Tempest|Category:Members of Kara Xoo's Tempest]]
+- [[Category - Members of Kassav's Tempest|Category:Members of Kassav's Tempest]]
+- [[Category - Members of Krix Kamerat's cell|Category:Members of Krix Kamerat's cell]]
+- [[Category - Members of Lourna Dee's Tempest|Category:Members of Lourna Dee's Tempest]]
+- [[Category - Members of Pan Eyta's Tempest|Category:Members of Pan Eyta's Tempest]]
+- [[Category - Members of Zeetar's Tempest|Category:Members of Zeetar's Tempest]]
+- [[Category - Ministry of Advancement members|Category:Ministry of Advancement members]]
+- [[Category - Ministry of Information members|Category:Ministry of Information members]]
+- [[Category - Ministry of Protection members|Category:Ministry of Protection members]]
+- [[Category - She'ar members|Category:She'ar members]]
+- [[Category - Tempest Runners|Category:Tempest Runners]]
+- [[Category - Unidentified Nihil patrol members|Category:Unidentified Nihil patrol members]]
 - [[Chancey Yarrow]]
 - [[Cheriville]]
 - [[Corax Oreli]]

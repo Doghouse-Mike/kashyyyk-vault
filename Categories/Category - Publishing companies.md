@@ -1,11 +1,17 @@
 ---
 title: "Category:Publishing companies"
+aliases:
+  - "Category:Publishing companies"
+source: "https://starwars.fandom.com/wiki/Category:Publishing_companies"
+revision: 4770151
+archived: 2026-12-22
+categories:
+  - "[[Category - Media companies]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Publishing companies
+Publishing companies.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

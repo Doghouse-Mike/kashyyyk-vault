@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 109"
 aliases:
   - "Star Wars - The Official Magazine 109"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_109"
-revision: 15166600
-archived: 2026-12-03
+revision: 15890656
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -68,3 +68,7 @@ Newsstand cover
    [Star Wars - Das offizielle Magazin 109](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-109-ydoswm00123) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20231023022423/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-109-ydoswm00123))
 
 \
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_109)

@@ -1,11 +1,19 @@
 ---
 title: "Category:Creatures of Chandrila"
+aliases:
+  - "Category:Creatures of Chandrila"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Chandrila"
+revision: 13141888
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Bormea sector]]"
+  - "[[Category - Culture of Chandrila]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Chandrila
+Creatures native to [[Chandrila]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Walrus Guy"
   - "Walrus alien"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_Imperial_spy"
-revision: 15142295
-archived: 2026-12-03
+revision: 15906482
+archived: 2026-12-21
 categories:
   - "[[Category - Agents of the Galactic Empire]]"
   - "[[Category - Aqualish]]"

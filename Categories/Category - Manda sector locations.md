@@ -1,20 +1,30 @@
 ---
 title: "Category:Manda sector locations"
+aliases:
+  - "Category:Manda sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Manda_sector_locations"
+revision: 14906528
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Manda sector locations
+Locations in the [[Manda sector - Legends|Manda sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (37)
+## Pages in this category (39)
 
 - [[Boranda]]
 - [[Boranda system]]
 - [[Boranda system - Legends|Boranda system/Legends]]
 - [[Boranda - Legends|Boranda/Legends]]
+- [[Category - Krystar locations|Category:Krystar locations]]
+- [[Category - Manda system locations|Category:Manda system locations]]
 - [[Cornesia system]]
 - [[Cornesia system - Legends|Cornesia system/Legends]]
 - [[Dennaskar]]

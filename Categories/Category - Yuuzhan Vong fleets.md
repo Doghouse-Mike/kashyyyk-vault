@@ -1,11 +1,17 @@
 ---
 title: "Category:Yuuzhan Vong fleets"
+aliases:
+  - "Category:Yuuzhan Vong fleets"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_fleets"
+revision: 5452287
+archived: 2026-12-22
+categories:
+  - "[[Category - Fleets]]"
+  - "[[Category - Yuuzhan Vong military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yuuzhan Vong fleets
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

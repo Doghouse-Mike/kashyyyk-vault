@@ -9,8 +9,8 @@ aliases:
   - "Mandalore the Resurrector"
   - "Te Gayiyli Mand'alor"
 source: "https://starwars.fandom.com/wiki/Spar"
-revision: 15791539
-archived: 2026-12-03
+revision: 15905834
+archived: 2026-12-21
 categories:
   - "[[Category - Alpha-class Advanced Recon Commandos]]"
   - "[[Category - Galactic Republic defectors]]"
@@ -102,7 +102,7 @@ In the last half-year of the war, Spar met the discharged-dead clone, [[Fi Skira
 
 Spar reunited with Gilimar and met with Skirata a month later on Coruscant. The ex-Mandalore agreed to join with Skirata in exchange for a share of whatever treatment they found. Skirata informed them of [[Ovolot Qail Uthan]], a Separatist [[Scientist - Legends|scientist]] who had worked on the clone genome and could help them; at the time, she was in the Republic's custody. He also wanted to free his daughter, [[Ruusaan Skirata|Ruusaan]], [[Prison - Legends|imprisoned]] in the [[Republic Detention Center]] in [[Pols Anaxes]]. It was to this mission that Spar was assigned, alongside Sull, Fi, and Jusik. After almost two months of preparation, the trio of clones infiltrated the center on [[Anaxes - Legends|Anaxes]] disguised in [[Clone trooper armor - Legends|clone trooper armor]], with Jusik as their supposed [[Prisoner - Legends|prisoner]]. They claimed to the camp commander that Jusik was there to identify Ruusaan, presenting false credentials to move her to Coruscant. Upon removing Ruusaan from her cell, the girl proved recalcitrant; Spar had to restrain her until Jusik administered a [[Force Stasis - Legends|Force Stun]]. They were able to get her to their [[Starship - Legends|spacecraft]] and escape the planet. They rendezvoused with Skirata's adopted son, [[Ordo Skirata|Ordo]], on Coruscant, right in the middle of the [[Battle of Coruscant - Legends|Battle of Coruscant]]. Jusik was able to get Spar offworld in his [[Aggressor assault fighter - Legends|Aggressor assault fighter]], along with Sull; Ruusaan Skirata; ARC trooper [[Mereel Skirata|Mereel]]; Uthan; and Jango Fett's sister, [[Arla Fett|Arla]]—the latter two of whom had been sprung from custody on Coruscant in the days prior.[^O66-6]
 
-With Spar refusing to return, Fenn Shysa succeeded him as Mandalore.[^O66-6] Spar went to Skirata's stronghold at [[Kyrimorut - Legends|Kyrimorut]] a few months later to be immunized by Uthan against the [[FG36]] virus, a [[Bioweapon - Legends|bioweapon]] designed by Uthan and now in use by the new [[Galactic Empire - Legends|Galactic Empire]]. While there, Spar learned of Uthan's progress on her cure for rapid aging and volunteered to trial anything that she developed.[^501st-9] Spar eventually disappeared into the [[Extrictarium Nebula - Legends|Extrictarium Nebula]]. There, he succumbed to [[Clone madness|clone madness]] as his mind attempted to sort out the two sets of memories within it. Years later, [[Ailyn Vel]] found him within the nebula. By this point, Spar was unsure whether he was experiencing reality or hallucinating. Believing Spar to be her father, [[Boba Fett - Legends|Boba Fett]], Vel shot the man dead.[^HOTM-3]
+With Spar refusing to return, Fenn Shysa succeeded him as Mandalore.[^O66-6] Spar went to Skirata's stronghold at [[Kyrimorut - Legends|Kyrimorut]] a few months later to be immunized by Uthan against the [[FG36]] virus, a [[Bioweapon - Legends|bioweapon]] designed by Uthan and now in use by the new [[Galactic Empire - Legends|Galactic Empire]]. While there, Spar learned of Uthan's progress on her cure for rapid aging and volunteered to trial anything that she developed.[^501st-9] Spar eventually disappeared into the [[Extrictarium Nebula - Legends|Extrictarium Nebula]]. There, he succumbed to [[Clone madness - Legends|clone madness]] as his mind attempted to sort out the two sets of memories within it. Years later, [[Ailyn Vel]] found him within the nebula. By this point, Spar was unsure whether he was experiencing reality or hallucinating. Believing Spar to be her father, [[Boba Fett - Legends|Boba Fett]], Vel shot the man dead.[^HOTM-3]
 
 ### Legacy
 
@@ -137,8 +137,8 @@ New errors arrived with the release of the novel *[[Legacy of the Force - Revela
 ## Appearances
 
 - *[[SkyeWalkers - A Clone Wars Story|SkyeWalkers: A Clone Wars Story]]* (Indirect mention only)
-- *[[Republic Commando - True Colors|Republic Commando: True Colors]]* (Mentioned only)
-- *[[Republic Commando - Order 66|Republic Commando: Order 66]]*
+- *[[Republic Commando - True Colors|Republic Commando: True Colors]]* (Mentioned only) (First identified as Alpha-zero-two)
+- *[[Republic Commando - Order 66|Republic Commando: Order 66]]* (First identified as A-02 and ARC-02)
 - *[[Imperial Commando - 501st|Imperial Commando: 501st]]*
 - [[Star Wars (1977) 68|*Star Wars* (1977) 68]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 5 - Fool's Bounty|Star Wars: A Long Time Ago... Volume 5: Fool's Bounty]]*) (First appearance) (In flashback(s)) ([[Retroactive continuity|Retcon]])
 - *[[Legacy of the Force - Bloodlines|Legacy of the Force: Bloodlines]]* (Indirect mention only)
@@ -146,11 +146,11 @@ New errors arrived with the release of the novel *[[Legacy of the Force - Revela
 
 ## Sources
 
-- *[[Geonosis and the Outer Rim Worlds]]* (First mention before [[Retroactive continuity|retcon]])
+- *[[Geonosis and the Outer Rim Worlds]]* (First mention before [[Retroactive continuity|retcon]]) (First identified as Spar)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[The History of the Mandalorians - Exploring the Evolution of a Mighty Race of Warriors|The History of the Mandalorians: Exploring the Evolution of a Mighty Race of Warriors]]" — [[Star Wars Insider 80|*Star Wars Insider* 80]] (First identified as Alpha-Ø2) (First identified as Mandalore the Resurrector)
-- *[[The New Essential Chronology]]*
+   "[[The History of the Mandalorians - Exploring the Evolution of a Mighty Race of Warriors|The History of the Mandalorians: Exploring the Evolution of a Mighty Race of Warriors]]" — [[Star Wars Insider 80|*Star Wars Insider* 80]] (First identified as Alpha-Ø2 and Mandalore the Resurrector)
+- *[[The New Essential Chronology]]* (First identified as Alpha-02)
 - *[[The New Essential Guide to Droids]]*
 - *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]*
 - *[[The Complete Star Wars Encyclopedia]]*

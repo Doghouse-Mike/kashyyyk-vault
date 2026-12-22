@@ -1,11 +1,18 @@
 ---
 title: "Category:Assassin probes"
+aliases:
+  - "Category:Assassin probes"
+source: "https://starwars.fandom.com/wiki/Category:Assassin_probes"
+revision: 14128908
+archived: 2026-12-21
+categories:
+  - "[[Category - Assassin droids]]"
+  - "[[Category - Baktoid Combat Automata products]]"
+  - "[[Category - Droids by model]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Assassin probes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

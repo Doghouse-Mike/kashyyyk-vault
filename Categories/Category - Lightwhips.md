@@ -1,11 +1,18 @@
 ---
 title: "Category:Lightwhips"
+aliases:
+  - "Category:Lightwhips"
+source: "https://starwars.fandom.com/wiki/Category:Lightwhips"
+revision: 15629449
+archived: 2026-12-22
+categories:
+  - "[[Category - Lightsabers]]"
+  - "[[Category - Whips]]"
+kind: "Weapons"
+weapon_class: "Lightsabers"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lightwhips
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

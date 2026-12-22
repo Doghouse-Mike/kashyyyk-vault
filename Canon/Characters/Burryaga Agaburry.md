@@ -4,8 +4,8 @@ aliases:
   - "Burryaga"
   - "Tall Friend"
 source: "https://starwars.fandom.com/wiki/Burryaga_Agaburry"
-revision: 15810002
-archived: 2026-12-02
+revision: 15894683
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -68,15 +68,17 @@ Burryaga and Nib took part in the [[Battle of Galov]]. They helped disable the *
 
 Burryaga was present on [[Starlight Beacon]] while Jedi Master [[Torban Buck]] was baking [[Sweet story custard cake|sweet story custard cake]].[^Bake-Off-15]
 
+Along with Nib, Padawan [[Bell Zettifar]], and Jedi Knight [[Indeera Stokes]], Burryaga took part in a [[Battle in the Nefitifi system|battle]] against Nihil pirates in the [[Nefitifi system]], where they succeeded at taking prisoners.[^The-Fallen-Star-16]
+
 ![Burryaga as a Jedi Padawan|200](https://static.wikia.nocookie.net/starwars/images/4/4a/Burryaga-CGSWG.png/revision/latest/scale-to-width-down/800)
 
 Burryaga as a Jedi Padawan
 
-Burryaga was on Starlight Beacon when the [[Nihil]] sabotaged the station. He became trapped on the bottom half of [[Starlight Beacon]] and later discovered, with his friend, [[Bell Zettifar]], the body of Master Nib, who had been attacked by a [[Shrikarai|Nameless]]. During the evacuation of the lower half of Starlight, Burryaga went missing while fighting a [[Rathtar|rathtar]] and was proclaimed dead,[^The-Fallen-Star-16] though he had actually survived.[^THR-Show-17] Bell felt sure that his friend had survived and resolved to find him.[^The-Fallen-Star-16] Bell remained on the [[Planet|planet]] of [[Eiram]] and mounted a search for many weeks, eventually finding Burryaga trapped in an underwater cave.[^All-Jedi-18]
+Burryaga was on Starlight Beacon when the [[Nihil]] sabotaged the station. He became trapped on the bottom half of [[Starlight Beacon]] and later discovered, with his friend, Bell Zettifar, the body of Master Nib, who had been attacked by a [[Shrikarai|Nameless]]. During the evacuation of the lower half of Starlight, Burryaga went missing while fighting a [[Rathtar|rathtar]] and was proclaimed dead,[^The-Fallen-Star-16] though he had actually survived.[^THR-Show-17] Bell felt sure that his friend had survived and resolved to find him.[^The-Fallen-Star-16] Bell remained on the [[Planet|planet]] of [[Eiram]] and mounted a search for many weeks, eventually finding Burryaga trapped in an underwater cave.[^All-Jedi-18]
 
 ### Jedi Knight
 
-Two months after the [[Destruction of Starlight Beacon|fall of Starlight Beacon]], Burryaga and Bell arrived at the [[Imperial Palace|Jedi Temple]] on [[Coruscant]], where they were greeted by the [[Charhound|charhound]] [[Ember]] and Bell's master, [[Indeera Stokes]]. The two Padawans were then [[Knighting Ceremony|knighted]].[^Shadows-of-Starlight-3-19]
+Two months after the [[Destruction of Starlight Beacon|fall of Starlight Beacon]], Burryaga and Bell arrived at the [[Imperial Palace|Jedi Temple]] on [[Coruscant]], where they were greeted by the [[Charhound|charhound]] [[Ember]] and Bell's master, Indeera Stokes. The two Padawans were then [[Knighting Ceremony|knighted]].[^Shadows-of-Starlight-3-19]
 
 Four months after the fall, Burryaga checked in on Bell, who was looking into the leader of the Nihil, [[Marchion Ro]], whom Bell said was responsible for the deaths of both Jedi's masters. Five months after the fall, Burryaga spoke with [[Jedi Council]] member [[Pra-Tre Veter]] about Burryaga's concern for Bell. Veter believed that Bell needed a task to put his energy into. He would bring Bell into a [[Jedi-Republic task force|task force]] to fight the Nihil near the [[Stormwall]] on the borders of the [[Occlusion Zone]]. Veter invited Burryaga to join as well, but Burryaga did not accept. Six months after the fall, Burryaga was drawing along with some [[Jedi Initiate|Jedi younglings]]. He drew a picture of Bell looking angry. He went to a landing pad where Bell and Master Veter were leaving to join the task force, deciding to go with them.[^Shadows-of-Starlight-3-19]
 

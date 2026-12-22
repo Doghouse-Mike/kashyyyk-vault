@@ -3,8 +3,8 @@ title: "RepMed vita paste"
 aliases:
   - "RepMed vitapaste"
 source: "https://starwars.fandom.com/wiki/RepMed_vita_paste"
-revision: 14984360
-archived: 2026-12-03
+revision: 15891554
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Synthetic food]]"

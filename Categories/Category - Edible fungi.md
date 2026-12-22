@@ -1,11 +1,19 @@
 ---
 title: "Category:Edible fungi"
+aliases:
+  - "Category:Edible fungi"
+source: "https://starwars.fandom.com/wiki/Category:Edible_fungi"
+revision: 15000211
+archived: 2026-12-21
+categories:
+  - "[[Category - Food by ingredient]]"
+  - "[[Category - Fungi by designation]]"
+  - "[[Category - Vegetarian food]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Edible fungi
+This category is for [[Diet|edible]] [[Fungus|fungi]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

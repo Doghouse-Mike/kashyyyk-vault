@@ -1,11 +1,17 @@
 ---
 title: "Category:Fyodoi"
+aliases:
+  - "Category:Fyodoi"
+source: "https://starwars.fandom.com/wiki/Category:Fyodoi"
+revision: 5596092
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fyodoi
+For all members of the [[Fyodoi]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Republic Mobile Surgical Units"
+aliases:
+  - "Category:Republic Mobile Surgical Units"
+source: "https://starwars.fandom.com/wiki/Category:Republic_Mobile_Surgical_Units"
+revision: 9152600
+archived: 2026-12-22
+categories:
+  - "[[Category - Grand Army of the Republic units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Republic Mobile Surgical Units
+[[Republic Mobile Surgical Unit]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

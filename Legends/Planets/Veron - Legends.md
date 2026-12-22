@@ -3,8 +3,8 @@ title: "Veron/Legends"
 aliases:
   - "Veron/Legends"
 source: "https://starwars.fandom.com/wiki/Veron/Legends"
-revision: 15871554
-archived: 2026-12-02
+revision: 15904598
+archived: 2026-12-21
 categories:
   - "[[Category - Agriworlds]]"
   - "[[Category - Legends articles]]"

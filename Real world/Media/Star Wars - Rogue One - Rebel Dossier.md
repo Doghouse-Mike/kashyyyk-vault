@@ -9,8 +9,8 @@ aliases:
   - "Rogue One: Rebel Dossier"
   - "Star Wars Rogue One: Mission Files"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_Rebel_Dossier"
-revision: 15689670
-archived: 2026-12-03
+revision: 15901734
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Canon media]]"
@@ -37,7 +37,7 @@ tags:
 
 ## Publisher's summary
 
-*A Rebel Dossier for* Rogue One'**.**
+*A Rebel Dossier for* Rogue One**.**
 
 ## Continuity
 

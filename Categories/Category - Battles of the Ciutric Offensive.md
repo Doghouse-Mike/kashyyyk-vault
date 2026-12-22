@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Ciutric Offensive"
+aliases:
+  - "Category:Battles of the Ciutric Offensive"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Ciutric_Offensive"
+revision: 15513518
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Reconquest of the Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Ciutric Offensive
+This category is for battles of the [[Ciutric Offensive]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

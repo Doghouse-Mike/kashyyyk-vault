@@ -1,11 +1,17 @@
 ---
 title: "Category:Blue dwarfs"
+aliases:
+  - "Category:Blue dwarfs"
+source: "https://starwars.fandom.com/wiki/Category:Blue_dwarfs"
+revision: 8662431
+archived: 2026-12-21
+categories:
+  - "[[Category - Dwarf stars]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Blue dwarfs
+This category is for [[Blue dwarf (2)|blue dwarfs]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

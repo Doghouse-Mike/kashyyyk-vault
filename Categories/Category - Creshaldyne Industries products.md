@@ -1,11 +1,20 @@
 ---
 title: "Category:Creshaldyne Industries products"
+aliases:
+  - "Category:Creshaldyne Industries products"
+source: "https://starwars.fandom.com/wiki/Category:Creshaldyne_Industries_products"
+revision: 8640403
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Creshaldyne Industries - Legends|Creshaldyne Industries]].
 
-# Creshaldyne Industries products
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Productos_de_Industrias_Creshaldyne)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

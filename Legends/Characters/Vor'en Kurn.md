@@ -1,8 +1,8 @@
 ---
 title: "Vor'en Kurn"
 source: "https://starwars.fandom.com/wiki/Vor'en_Kurn"
-revision: 15424816
-archived: 2026-12-03
+revision: 15906358
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -51,7 +51,7 @@ While Vor'en Kurn was originally drawn with light skin, his image was reprinted 
 ## Sources
 
 - *[[Star Wars Roleplaying Game Core Rulebook]]* (First mentioned)
-- *[[Living Force Campaign Guide]]* [^Wizards-4] (Picture only)
+- *[[Living Force Campaign Guide]]* (Picture only)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[A Revised Rulebook Companion]]" — [[Star Wars Gamer 10|*Star Wars Gamer* 10]] (Picture only)
@@ -65,7 +65,6 @@ While Vor'en Kurn was originally drawn with light skin, his image was reprinted 
 [^CRB-1]: *[[Star Wars Roleplaying Game Core Rulebook]]*
 [^GOI-2]: *[[Galaxy of Intrigue]]*
 [^TCWCG-3]: *[[The Clone Wars Campaign Guide]]*
-[^Wizards-4]: [Living Force Art Gallery](https://web.archive.org/web/20021001233835/http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20010308c&c=swlf) on [[Wizards.com]]  ([original site](http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20010308c&c=swlf) is defunct)
 
 In other languages
 

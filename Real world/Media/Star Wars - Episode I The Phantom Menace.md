@@ -20,8 +20,8 @@ aliases:
   - "TPM"
   - "The Phantom Menace"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace"
-revision: 15882488
-archived: 2026-12-03
+revision: 15898004
+archived: 2026-12-21
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - 2012 releases]]"
@@ -644,7 +644,7 @@ In other languages
 - [한국어](https://starwars.fandom.com/ko/wiki/%EC%8A%A4%ED%83%80%EC%9B%8C%EC%A6%88:_%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C_1_%EB%B3%B4%EC%9D%B4%EC%A7%80_%EC%95%8A%EB%8A%94_%EC%9C%84%ED%97%98)
 - [italiano](https://starwars.fandom.com/it/wiki/Star_Wars:_Episodio_I_La_minaccia_fantasma)
 - [íslenska](https://starwars.fandom.com/is/wiki/Episode_I:_The_Phantom_Menace)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I:_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I_%E2%80%94_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90)
 - [magyar](https://starwars.fandom.com/hu/wiki/Csillagok_h%C3%A1bor%C3%BAja_I:_Balj%C3%B3s_%C3%A1rnyak)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Star_Wars_Episode_I:_The_Phantom_Menace)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA_%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%891%EF%BC%8F%E3%83%95%E3%82%A1%E3%83%B3%E3%83%88%E3%83%A0%E3%83%BB%E3%83%A1%E3%83%8A%E3%82%B9)

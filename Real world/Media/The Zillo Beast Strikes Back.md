@@ -3,8 +3,8 @@ title: "The Zillo Beast Strikes Back"
 aliases:
   - "Zillo Beast Strikes Back"
 source: "https://starwars.fandom.com/wiki/The_Zillo_Beast_Strikes_Back"
-revision: 15542236
-archived: 2026-12-03
+revision: 15904592
+archived: 2026-12-21
 categories:
   - "[[Category - 2010 releases]]"
   - "[[Category - Canon media]]"
@@ -226,7 +226,7 @@ Canon miscellanea
 
 Legends miscellanea
 
-| - [[Death - Legends\|Death]] - [[Electromagnetic pulse - Legends\|Electromagnetic pulse]] (In flashback(s)) - [[Fuel - Legends\|Fuel]] (Mentioned only) - [[Language - Legends\|Language]]   - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]]     - "[[I have a bad feeling about this\|I've got a bad feeling about this]]"   - [[Writing - Legends\|Writing]]     - [[Aurebesh - Legends\|Aurebesh]] - [[Infrared - Legends\|Infrared]] (Mentioned on [[Aurebesh - Legends\|Aurebesh]] [[Macrobinoculars - Legends\|binocular]] display) - [[Jaig eyes (2)\|Jaig eyes]] - [[Kama - Legends\|Kama]] - [[Pauldron - Legends\|Pauldron]] - [[Speaker's staff - Legends\|Speaker's staff]] - [[The Force - Legends\|The Force]]   - [[Force barrier - Legends\|Force barrier]]   - [[Telekinesis - Legends\|Telekinesis]] |
+| - [[Clothing - Legends\|Clothing]]   - [[Hat - Legends\|Hat]]     - [[Kuati turban]] - [[Death - Legends\|Death]] - [[Electromagnetic pulse - Legends\|Electromagnetic pulse]] (In flashback(s)) - [[Fuel - Legends\|Fuel]] (Mentioned only) - [[Language - Legends\|Language]]   - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]]     - "[[I have a bad feeling about this\|I've got a bad feeling about this]]"   - [[Writing - Legends\|Writing]]     - [[Aurebesh - Legends\|Aurebesh]] - [[Infrared - Legends\|Infrared]] (Mentioned on [[Aurebesh - Legends\|Aurebesh]] [[Macrobinoculars - Legends\|binocular]] display) - [[Jaig eyes (2)\|Jaig eyes]] - [[Kama - Legends\|Kama]] - [[Pauldron - Legends\|Pauldron]] - [[Speaker's staff - Legends\|Speaker's staff]] - [[The Force - Legends\|The Force]]   - [[Force barrier - Legends\|Force barrier]]   - [[Telekinesis - Legends\|Telekinesis]] |
 | --- |
 
 ## Sources

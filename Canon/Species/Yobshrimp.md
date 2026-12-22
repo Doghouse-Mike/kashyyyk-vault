@@ -1,8 +1,8 @@
 ---
 title: "Yobshrimp"
 source: "https://starwars.fandom.com/wiki/Yobshrimp"
-revision: 15822450
-archived: 2026-12-03
+revision: 15896325
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Naboo]]"
@@ -27,11 +27,18 @@ tags:
 > | **Sociocultural characteristics** | |
 > | Point of origin | [[Naboo]][^AEYNTK-1] |
 
-**Yobshrimp** were a [[Species|species]] of tiny creature native to the [[Planet|planet]] [[Naboo]]. They were eaten by the seven species of [[Scalefish|scalefish]] found in [[Lake Paonga]] and in the [[Naboo Abyss]]. Tiny yobshrimp lived in the gills of [[Tee|tee]] scalefish, and were then licked out and eaten by [[Laa|laa]] scalefish.[^AEYNTK-1] On the [[Planet|planet]] [[Batuu]], [[Fishing|fishing]] families cultivated the foreign yobshrimp for consumption,[^GEStaff-2] and [[Yobshrimp Noodle Salad]] was a dish available at [[Docking Bay 7 Food and Cargo]] in [[Black Spire Outpost]] on Batuu during the [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]].[^Food-3]
+> "*What about dinner? I know a lovely spot for a yobshrimp fritter. Native to Naboo, but we've taken to importing them to Glee Anselm. Nothing is better than yobshrimp with a side of seared scallop and spiced fungi glaze. Ohh. My mouth is watering just thinking of it.*"
+>
+> ―Lyren Shok
+>
+
+**Yobshrimp** were a [[Species|species]] of tiny creature native to the [[Planet|planet]] [[Naboo]]. They were eaten by the seven species of [[Scalefish|scalefish]] found in [[Lake Paonga]] and in the [[Naboo Abyss]]. Tiny yobshrimp lived in the gills of [[Tee|tee]] scalefish, and were then licked out and eaten by [[Laa|laa]] scalefish.[^AEYNTK-1] Yobshrimp were imported from Naboo to [[Glee Anselm]], homeworld of the [[Nautolan]] [[Species|species]].[^GalacticRacer-2]
+
+The Nautolan [[Lyren Shok]] invited the [[Pantoran]] [[Katja Mox]] for Yobshrimp fritters while the two were part of the [[Galactic League]], telling her about the imported yobshrimp and claiming there was nothing better than yobshrimp with seared [[Scallop|scallops]] and spiced fungi glaze on the side.[^GalacticRacer-2] On the [[Planet|planet]] [[Batuu]], [[Fishing|fishing]] families cultivated the foreign yobshrimp for consumption,[^GEStaff-3] and [[Yobshrimp Noodle Salad]] was a dish available at [[Docking Bay 7 Food and Cargo]] in [[Black Spire Outpost]] on Batuu during the [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]].[^Food-4]
 
 ## Behind the scenes
 
-In the new *[[Star Wars]]* [[Canon|canon]], yobshrimp were first mentioned in the [[2015]] reference book *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*[^AEYNTK-1] before appearing as food in [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]][^Food-3] a theme park land that opened at [Disneyland Park](https://en.wikipedia.org/wiki/Disneyland) on [[May 31]], 2019.[^D23-4] The species originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where it first appeared in the [[1999]] video game *[[Star Wars Episode I - The Gungan Frontier|Star Wars Episode I: The Gungan Frontier]]*.[^Frontier-5]
+In the new *[[Star Wars]]* [[Canon|canon]], yobshrimp were first mentioned in the [[2015]] reference book *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*[^AEYNTK-1] before appearing as food in [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]][^Food-4] a theme park land that opened at [Disneyland Park](https://en.wikipedia.org/wiki/Disneyland) on [[May 31]], 2019.[^D23-5] The species originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where it first appeared in the [[1999]] video game *[[Star Wars Episode I - The Gungan Frontier|Star Wars Episode I: The Gungan Frontier]]*.[^Frontier-6]
 
 ## Appearances
 
@@ -47,6 +54,7 @@ In the new *[[Star Wars]]* [[Canon|canon]], yobshrimp were first mentioned in th
 - ![GalaxysEdgeLogo icon|52](https://static.wikia.nocookie.net/starwars/images/b/b3/GalaxysEdgeLogo_icon.png/revision/latest/scale-to-width-down/800)
 
    [[Docking Bay 7 Food and Cargo]] at [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]] (First appearance) (as food)
+- *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]* (Mentioned only)
 
 ### Non-canon appearances
 
@@ -61,10 +69,11 @@ In the new *[[Star Wars]]* [[Canon|canon]], yobshrimp were first mentioned in th
 ## Notes and references
 
 [^AEYNTK-1]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
-[^GEStaff-2]: [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]] has official backstory elements that, though not directly published for the public, are officially canon details that can be obtained verbally from cast members working in the land.
-[^Food-3]: ![GalaxysEdgeLogo icon|52](https://static.wikia.nocookie.net/starwars/images/b/b3/GalaxysEdgeLogo_icon.png/revision/latest/scale-to-width-down/800) [[Docking Bay 7 Food and Cargo]] at [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]]
-[^D23-4]: [Creatures, Droids, and Aliens: Meet the Fantastical Figures of *Star Wars*: Galaxy's Edge](https://d23.com/creatures-droids-and-aliens-meet-the-fantastical-figures-of-star-wars-galaxys-edge) on [D23.com](https://d23.com) ([backup link](https://web.archive.org/web/20190716012535/https://d23.com/creatures-droids-and-aliens-meet-the-fantastical-figures-of-star-wars-galaxys-edge))
-[^Frontier-5]: [[Star Wars Episode I - The Gungan Frontier|*Star Wars* Episode I: *The Gungan Frontier*]]
+[^GalacticRacer-2]: *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
+[^GEStaff-3]: [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]] has official backstory elements that, though not directly published for the public, are officially canon details that can be obtained verbally from cast members working in the land.
+[^Food-4]: ![GalaxysEdgeLogo icon|52](https://static.wikia.nocookie.net/starwars/images/b/b3/GalaxysEdgeLogo_icon.png/revision/latest/scale-to-width-down/800) [[Docking Bay 7 Food and Cargo]] at [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]]
+[^D23-5]: [Creatures, Droids, and Aliens: Meet the Fantastical Figures of *Star Wars*: Galaxy's Edge](https://d23.com/creatures-droids-and-aliens-meet-the-fantastical-figures-of-star-wars-galaxys-edge) on [D23.com](https://d23.com) ([backup link](https://web.archive.org/web/20190716012535/https://d23.com/creatures-droids-and-aliens-meet-the-fantastical-figures-of-star-wars-galaxys-edge))
+[^Frontier-6]: [[Star Wars Episode I - The Gungan Frontier|*Star Wars* Episode I: *The Gungan Frontier*]]
 
 In other languages
 

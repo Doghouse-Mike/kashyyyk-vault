@@ -4,8 +4,8 @@ aliases:
   - "Pie/Legends"
   - "Patogga"
 source: "https://starwars.fandom.com/wiki/Pie/Legends"
-revision: 15787079
-archived: 2026-12-02
+revision: 15886155
+archived: 2026-12-21
 categories:
   - "[[Category - Baked goods]]"
   - "[[Category - Dulok food]]"
@@ -66,6 +66,9 @@ In [[1 ABY - Legends|1.5 ABY]], a [[Spacer - Legends|spacer]] on [[Tatooine - Le
 
 - *[[Luke Skywalker's Activity Book]]*
 - *[[Han Solo and the Corporate Sector Sourcebook]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [Trammel's Move](https://web.archive.org/web/20060512192746/http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20031204trammel) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20031204trammel) is defunct) (Mentioned only)
 
 ## Notes and references
@@ -82,4 +85,4 @@ In [[1 ABY - Legends|1.5 ABY]], a [[Spacer - Legends|spacer]] on [[Tatooine - Le
 - [Pie](https://en.wikipedia.org/wiki/Pie) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 - Related categories:
-- Pies
+- [[Category - Pies|Pies]]

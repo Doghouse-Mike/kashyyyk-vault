@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Boz Pity"
+aliases:
+  - "Category:Battles of Boz Pity"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Boz_Pity"
+revision: 12777980
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Halla sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Boz Pity
+Battles, missions, conflicts, etc. on or around [[Boz Pity - Legends|Boz Pity]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

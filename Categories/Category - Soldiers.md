@@ -1,15 +1,29 @@
 ---
 title: "Category:Soldiers"
+aliases:
+  - "Category:Soldiers"
+source: "https://starwars.fandom.com/wiki/Category:Soldiers"
+revision: 13586359
+archived: 2026-12-22
+categories:
+  - "[[Category - Military personnel by rank]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for various types of soldiers in *Star Wars*.
 
-# Soldiers
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Soldaten)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Soldados)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Soldats)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%E1%83%99%E1%83%90%E1%83%AA%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Askerler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (206)
+## Pages in this category (223)
 
 - [[Admiral (soldier)]]
 - [[Akk Guard]]
@@ -33,6 +47,23 @@ tags:
 - [[Bowcaster trooper]]
 - [[Brass Soldiers of Axum]]
 - [[Carr (Scyre)]]
+- [[Category - Battle droids|Category:Battle droids]]
+- [[Category - Child soldiers|Category:Child soldiers]]
+- [[Category - Enforcers|Category:Enforcers]]
+- [[Category - First Order military specializations|Category:First Order military specializations]]
+- [[Category - Galactic Alliance soldiers|Category:Galactic Alliance soldiers]]
+- [[Category - Galactic Republic soldiers|Category:Galactic Republic soldiers]]
+- [[Category - Imperial military specializations|Category:Imperial military specializations]]
+- [[Category - Kaleesh warriors|Category:Kaleesh warriors]]
+- [[Category - Mandalorian warrior variants|Category:Mandalorian warrior variants]]
+- [[Category - New Republic military specializations|Category:New Republic military specializations]]
+- [[Category - New Republic soldier variants|Category:New Republic soldier variants]]
+- [[Category - Power Guard models|Category:Power Guard models]]
+- [[Category - Republic Special Forces personnel|Category:Republic Special Forces personnel]]
+- [[Category - Sith trooper variants|Category:Sith trooper variants]]
+- [[Category - Void Jumpers|Category:Void Jumpers]]
+- [[Category - Voss commandos|Category:Voss commandos]]
+- [[Category - Wookiee warriors|Category:Wookiee warriors]]
 - [[Charger (Human)]]
 - [[Chosen (Nuso Esva)]]
 - [[Cia Ferisc]]

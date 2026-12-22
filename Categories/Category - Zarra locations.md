@@ -1,11 +1,17 @@
 ---
 title: "Category:Zarra locations"
+aliases:
+  - "Category:Zarra locations"
+source: "https://starwars.fandom.com/wiki/Category:Zarra_locations"
+revision: 11343975
+archived: 2026-12-22
+categories:
+  - "[[Category - Cato Neimoidia locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zarra locations
+Locations in the [[City|city]] of [[Zarra]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

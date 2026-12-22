@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of Balmorra"
+aliases:
+  - "Category:Organizations of Balmorra"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Balmorra"
+revision: 14943916
+archived: 2026-12-22
+categories:
+  - "[[Category - Colonies organizations]]"
+  - "[[Category - Organizations by planet]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Balmorra
+This category is for organizations of [[Balmorra]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Star Wars - Das offizielle Magazin 117"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_117"
-revision: 15166610
-archived: 2026-12-03
+revision: 15890672
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -60,3 +60,7 @@ Newsstand cover
 ## Notes and references
 
 [^Jedi-Bibliothek-1]: [Cover und Vorschauseiten zum *Offiziellen Star Wars Magazin* #117](https://jedi-bibliothek.de/2025/03/cover-vorschauseiten-offizielles-star-wars-magazin-117) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250314202456/https://jedi-bibliothek.de/2025/03/cover-vorschauseiten-offizielles-star-wars-magazin-117))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_117)

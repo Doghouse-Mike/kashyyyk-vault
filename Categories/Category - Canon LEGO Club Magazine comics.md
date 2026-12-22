@@ -1,11 +1,16 @@
 ---
 title: "Category:Canon LEGO Club Magazine comics"
+aliases:
+  - "Category:Canon LEGO Club Magazine comics"
+source: "https://starwars.fandom.com/wiki/Category:Canon_LEGO_Club_Magazine_comics"
+revision: 13661953
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon LEGO comics]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Canon LEGO Club Magazine comics
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

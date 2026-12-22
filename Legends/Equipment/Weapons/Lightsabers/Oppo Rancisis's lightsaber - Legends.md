@@ -3,8 +3,8 @@ title: "Oppo Rancisis's lightsaber/Legends"
 aliases:
   - "Oppo Rancisis's lightsaber/Legends"
 source: "https://starwars.fandom.com/wiki/Oppo_Rancisis's_lightsaber/Legends"
-revision: 14196792
-archived: 2026-12-02
+revision: 15893457
+archived: 2026-12-21
 categories:
   - "[[Category - Green lightsabers]]"
   - "[[Category - Legends articles]]"
@@ -67,6 +67,7 @@ Although Rancisis' lightsaber did not appear in *The Clone Wars*, it was picture
 ## Sources
 
 - *[[Power of the Jedi Sourcebook]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[Star Wars - 30th Anniversary Collection|Star Wars: 30th Anniversary Collection]]* (Commemorative Tin Collection: [Star Wars: Episode II – Attack of the Clones (Exclusive Edition) (Mace Windu, Sora Bulq, Oppo Rancisis, Zam Wesell)](https://www.rebelscum.com/tactinepisodeiiex.asp))  ([backup link](https://web.archive.org/web/20190825234112/https://www.rebelscum.com/tactinepisodeiiex.asp))
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

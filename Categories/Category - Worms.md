@@ -1,15 +1,25 @@
 ---
 title: "Category:Worms"
+aliases:
+  - "Category:Worms"
+source: "https://starwars.fandom.com/wiki/Category:Worms"
+revision: 14006361
+archived: 2026-12-22
+categories:
+  - "[[Category - Invertebrates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Annelid|Annelids]] and [[Worm - Legends|worms]]. As with all creature categories, please only add **species**, not individual creatures.
 
-# Worms
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Vers)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AD%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (142)
+## Pages in this category (143)
 
 - [[Aelid]]
 - [[Apilid worm]]
@@ -26,6 +36,7 @@ tags:
 - [[Brain crawler]]
 - [[Brain worm]]
 - [[Brain worm - Legends|Brain worm/Legends]]
+- [[Category - Joopas|Category:Joopas]]
 - [[Cave worm]]
 - [[Chom-Vrone]]
 - [[Cliff worm]]

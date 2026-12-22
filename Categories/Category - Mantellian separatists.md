@@ -1,11 +1,18 @@
 ---
 title: "Category:Mantellian separatists"
+aliases:
+  - "Category:Mantellian separatists"
+source: "https://starwars.fandom.com/wiki/Category:Mantellian_separatists"
+revision: 7679972
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - Resistance fighters]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mantellian separatists
+This category is for members of the [[Mantellian Separatist Movement]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

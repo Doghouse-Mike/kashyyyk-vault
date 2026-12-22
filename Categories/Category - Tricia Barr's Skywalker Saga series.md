@@ -1,11 +1,21 @@
 ---
 title: "Category:Tricia Barr's Skywalker Saga series"
+aliases:
+  - "Category:Tricia Barr's Skywalker Saga series"
+source: "https://starwars.fandom.com/wiki/Category:Tricia_Barr's_Skywalker_Saga_series"
+revision: 15626539
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider recurring features]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for articles in [[Tricia Barr]]'s "Skywalker Saga" series of *[[Star Wars Insider]]* articles.
 
-# Tricia Barr's Skywalker Saga series
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%A0%E1%83%98%E1%83%A8%E1%83%90_%E1%83%91%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%99%E1%83%90%E1%83%98%E1%83%A3%E1%83%9D%E1%83%99%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%92%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

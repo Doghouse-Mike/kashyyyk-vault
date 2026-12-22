@@ -3,10 +3,10 @@ title: "Third Galactic War"
 aliases:
   - "Second Great Galactic War"
 source: "https://starwars.fandom.com/wiki/Third_Galactic_War"
-revision: 15868814
-archived: 2026-12-03
+revision: 15905747
+archived: 2026-12-21
 categories:
-  - "[[Category - Conflicts of the Sith Wars]]"
+  - "[[Category - Conflicts of the Sith Wars (3600s BBY)]]"
   - "[[Category - Galactic-scale conflicts]]"
   - "[[Category - Legends articles]]"
 continuity: "Legends"
@@ -25,7 +25,7 @@ tags:
 > | Beginning | [[3628 BBY]][^UnderSiege-Date-13] |
 > | End | Prior to [[3522 BBY]][^TFU-databank-11] |
 > | Place | [[The galaxy - Legends\|The galaxy]][^Jedi-Under-Siege-14] |
-> | Major battles | • [[Invasion of Ossus]][^Jedi-Under-Siege-14]<br>• [[Dantooine Incursion]][^TDI-1]<br>• [[Mission to Onderon (3627 BBY)\|Mission to Onderon]][^Onslaught-2]<br>• [[Mission to Mek-Sha]][^Onslaught-2]<br>• [[Battle of the Meridian Complex]][^Onslaught-2]<br>• [[Invasion of Manaan]][^Legacy-of-the-Sith-15]<br>• [[Mission to Elom]][^Legacy-of-the-Sith-15]<br>• [[Hidden Chain raids]][^Legacy-of-the-Sith-15]<br>• [[Battle of Khar Shian]][^Legacy-of-the-Sith-15] |
+> | Major battles | • [[Invasion of Ossus]][^Jedi-Under-Siege-14]<br>• [[Dantooine Incursion]][^TDI-1]<br>• [[Mission to Onderon (3627 BBY)\|Mission to Onderon]][^Onslaught-2]<br>• [[Mission to Mek-Sha]][^Onslaught-2]<br>• [[Battle of the Meridian Complex]][^Onslaught-2]<br>• [[Invasion of Manaan]][^Legacy-of-the-Sith-15]<br>• [[Mission to Elom]][^Legacy-of-the-Sith-15]<br>• [[Hidden Chain raids]][^Legacy-of-the-Sith-15]<br>• [[Battle on Khar Shian\|Battle of Khar Shian]][^Legacy-of-the-Sith-15] |
 
 > "*Our people have seen that the Sith are vulnerable whenever we stand united. This war will be dark and brutal and vicious. But we will stand against that darkness together. And together, we will win.*"
 >
@@ -116,6 +116,7 @@ The Eternal Alliance set out to track down Darth Malgus after his release and st
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* (First appearance)
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* (First identified as Third Galactic War)
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 
@@ -220,4 +221,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/%C3%9C%C3%A7%C3%BCnc%C3%BC_Galaktik_Sava%C5%9F)
 
 - Related categories:
-- Third Galactic War
+- [[Category - Third Galactic War|Third Galactic War]]

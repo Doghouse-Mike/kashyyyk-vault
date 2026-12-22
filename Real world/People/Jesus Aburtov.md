@@ -1,8 +1,8 @@
 ---
 title: "Jesus Aburtov"
 source: "https://starwars.fandom.com/wiki/Jesus_Aburtov"
-revision: 15830609
-archived: 2026-12-02
+revision: 15893077
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book cover artists]]"
@@ -34,4 +34,5 @@ tags:
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Jesus_Aburtov)
 - [Türkçe](https://starwarsturkiye.com/wiki/Jesus_Aburtov)

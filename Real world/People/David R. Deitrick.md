@@ -3,15 +3,15 @@ title: "David R. Deitrick"
 aliases:
   - "David Deitrick"
 source: "https://starwars.fandom.com/wiki/David_R._Deitrick"
-revision: 15877655
-archived: 2026-12-02
+revision: 15903973
+archived: 2026-12-21
 categories:
   - "[[Category - Roleplaying game artists]]"
 kind: "People"
 tags:
   - fandom/starwars
 ---
-‡ **David Deitrick** was an illustrator for the following RPG sourcebooks and short stories from [[West End Games]]:
+**David R. Deitrick** was an illustrator for the following RPG sourcebooks and short stories from [[West End Games]]:
 
 ## Works
 

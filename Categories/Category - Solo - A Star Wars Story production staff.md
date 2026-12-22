@@ -1,11 +1,23 @@
 ---
 title: "Category:Solo: A Star Wars Story production staff"
+aliases:
+  - "Category:Solo: A Star Wars Story production staff"
+source: "https://starwars.fandom.com/wiki/Category:Solo:_A_Star_Wars_Story_production_staff"
+revision: 14479468
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+  - "[[Category - Underpopulated categories]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category includes people associated with the production of *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*.
 
-# Solo: A Star Wars Story production staff
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%9D%E1%83%9A%E1%83%9D:_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%9B%E1%83%91%E1%83%90%E1%83%95%E1%83%98_(%E1%83%9B%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%29)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Han_Solo:_Bir_Star_Wars_Hikayesi_yap%C4%B1m_ekibi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

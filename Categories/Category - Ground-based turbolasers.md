@@ -1,11 +1,17 @@
 ---
 title: "Category:Ground-based turbolasers"
+aliases:
+  - "Category:Ground-based turbolasers"
+source: "https://starwars.fandom.com/wiki/Category:Ground-based_turbolasers"
+revision: 12006174
+archived: 2026-12-21
+categories:
+  - "[[Category - Ground-based laser cannons]]"
+  - "[[Category - Turbolasers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ground-based turbolasers
+[[Turbolaser - Legends|Turbolasers]] that are based on the ground.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of Cantonica"
+aliases:
+  - "Category:Organizations of Cantonica"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Cantonica"
+revision: 14943897
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Organizations of the Corporate Sector]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Cantonica
+This category is for organizations of [[Cantonica]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Heist on Vader's Castle"
 aliases:
   - "Heist at Fortress Vader"
 source: "https://starwars.fandom.com/wiki/Heist_on_Vader's_Castle"
-revision: 15710973
-archived: 2026-12-02
+revision: 15885539
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 3 ABY]]"
   - "[[Category - Battles of Mustafar]]"

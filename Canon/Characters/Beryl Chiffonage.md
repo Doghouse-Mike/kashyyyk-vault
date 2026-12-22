@@ -3,8 +3,8 @@ title: "Beryl Chiffonage"
 aliases:
   - "Chiffonage"
 source: "https://starwars.fandom.com/wiki/Beryl_Chiffonage"
-revision: 15869265
-archived: 2026-12-02
+revision: 15905599
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Military officers]]"
   - "[[Category - Canon articles]]"

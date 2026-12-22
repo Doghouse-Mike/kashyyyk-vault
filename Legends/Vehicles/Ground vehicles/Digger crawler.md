@@ -3,8 +3,8 @@ title: "Digger crawler"
 aliases:
   - "Digger Crawler"
 source: "https://starwars.fandom.com/wiki/Digger_crawler"
-revision: 15764938
-archived: 2026-12-02
+revision: 15887723
+archived: 2026-12-21
 categories:
   - "[[Category - Corellia Mining Corporation products]]"
   - "[[Category - Legends articles]]"

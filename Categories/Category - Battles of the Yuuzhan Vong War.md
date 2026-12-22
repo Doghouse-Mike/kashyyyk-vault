@@ -1,15 +1,34 @@
 ---
 title: "Category:Battles of the Yuuzhan Vong War"
+aliases:
+  - "Category:Battles of the Yuuzhan Vong War"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Yuuzhan_Vong_War"
+revision: 15430241
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by conflict]]"
+  - "[[Category - Battles during the post-Imperial era]]"
+  - "[[Category - Yuuzhan Vong War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[Yuuzhan Vong War]].
 
-# Battles of the Yuuzhan Vong War
+> For campaigns, see [[Category - Campaigns of the Yuuzhan Vong War|Category:Campaigns of the Yuuzhan Vong War]].
+>
+> For events that took place during the same time frame, see [[Category - Events during the Yuuzhan Vong War|Category:Events during the Yuuzhan Vong War]].
+>
+> For laws and acts, see [[Category - Yuuzhan Vong War laws and acts|Category:Yuuzhan Vong War laws and acts]].
+>
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Batallas_de_la_Guerra_Yuuzhan_Vong)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (256)
+## Pages in this category (257)
 
 - [[Assassination attempt on Borsk Fey'lya]]
 - [[Assassination attempt on Cal Omas]]
@@ -216,6 +235,7 @@ tags:
 - [[Biological attack on Riflor]]
 - [[Capture of Barab I]]
 - [[Capture of the Talfaglio refugees]]
+- [[Category - Battles of the Hunt for Zonama Sekot|Category:Battles of the Hunt for Zonama Sekot]]
 - [[Conquest of Malastare]]
 - [[Defense of Gyndine]]
 - [[Defense of Mon Calamari (Yuuzhan Vong War)]]

@@ -1,15 +1,26 @@
 ---
 title: "Category:Space station classes"
+aliases:
+  - "Category:Space station classes"
+source: "https://starwars.fandom.com/wiki/Category:Space_station_classes"
+revision: 14829692
+archived: 2026-12-22
+categories:
+  - "[[Category - Space stations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for classes and types of space stations, rather than individual stations.
 
-# Space station classes
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A1%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Uzay_istasyonu_s%C4%B1n%C4%B1flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (64)
+## Pages in this category (68)
 
 - [[Alliance Space Station]]
 - [[Asteroid Fortress]]
@@ -22,6 +33,10 @@ tags:
 - [[Cardan-class space station]]
 - [[Cargo Facility 1]]
 - [[Cargo Facility 2]]
+- [[Category - Cardan-class space station models|Category:Cardan-class space station models]]
+- [[Category - Defense platform classes|Category:Defense platform classes]]
+- [[Category - Shipyard space station classes|Category:Shipyard space station classes]]
+- [[Category - XQ Platform models|Category:XQ Platform models]]
 - [[Class II space station]]
 - [[CMC-A14 mining facility]]
 - [[Communications relay - Legends|Communications relay/Legends]]

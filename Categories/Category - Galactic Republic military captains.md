@@ -1,11 +1,18 @@
 ---
 title: "Category:Galactic Republic military captains"
+aliases:
+  - "Category:Galactic Republic military captains"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_military_captains"
+revision: 15305002
+archived: 2026-12-21
+categories:
+  - "[[Category - Captains]]"
+  - "[[Category - Galactic Republic military officers]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Republic military captains
+[[Captain - Legends|Captains]] in the [[Republic Military - Legends|Galactic Republic military]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

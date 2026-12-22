@@ -4,8 +4,8 @@ aliases:
   - "Timeline of Star Wars Legends short stories"
   - "Timeline of short stories"
 source: "https://starwars.fandom.com/wiki/Timeline_of_Legends_short_stories"
-revision: 15626845
-archived: 2026-12-03
+revision: 15899158
+archived: 2026-12-21
 categories:
   - "[[Category - Legends short stories]]"
   - "[[Category - Media timelines]]"

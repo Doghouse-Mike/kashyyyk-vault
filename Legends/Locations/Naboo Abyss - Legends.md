@@ -5,8 +5,8 @@ aliases:
   - "Naboo: Abyss"
   - "World's Core"
 source: "https://starwars.fandom.com/wiki/Naboo_Abyss/Legends"
-revision: 15879140
-archived: 2026-12-02
+revision: 15901117
+archived: 2026-12-21
 categories:
   - "[[Category - Bodies of water]]"
   - "[[Category - Legends articles]]"
@@ -91,6 +91,7 @@ Many species had bioluminescent patterns or patches on their skin, which helped 
 - *[[Inside the Worlds of Star Wars - Episode I|Inside the Worlds of Star Wars: Episode I]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - *[[Secrets of Naboo]]*
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
 - *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*

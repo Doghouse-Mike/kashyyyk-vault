@@ -1,8 +1,8 @@
 ---
 title: "Dawson (Tynnan)"
 source: "https://starwars.fandom.com/wiki/Dawson_(Tynnan)"
-revision: 15877179
-archived: 2026-12-02
+revision: 15898566
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with disabilities]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -82,6 +82,13 @@ Dawson deduced that the lockbox was likely aboard Ritinki's [[Yacht - Legends|ya
 >
 > ―Dawson to Kels Turkhorn on Kabal
 >
+
+![Dawson assisted in rescuing Noone from hunter Tyro Viveca (pictured).|200](https://static.wikia.nocookie.net/starwars/images/3/3a/TyroViveca.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Dawson assisted in rescuing Noone from hunter Tyro Viveca (pictured).
+
+Dawson assisted in rescuing Noone from hunter Tyro Viveca (pictured).
 
 Following the heist on the *Song of the Clouds*, Noone attempted to sell the Gun of Command to agents of the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] and the [[Galactic Empire - Legends|Galactic Empire]]. After both deals fell through, the [[Krish - Legends|Krish]] business magnate [[Tyro Viveca - Legends|Tyro Viveca]] expressed interest in the item, and Noone's posse traveled on the *Asaari Wind*—by then known as the *Spiraling Shape*—to the coastal community of [[Palisade]] on the[^FP-7] Outer Rim[^TEA-Kabal-8] world [[Kabal - Legends|Kabal]] to meet with him. While in Palisade, Dawson squabbled with a [[Unidentified Squib trader (Kabal)|Squib trader]] over a [[Quay (totem)|Quay novelty toy]], aiming to acquire it and add it to a small collection he had been amassing. When Turkhorn vocally dismissed the Quay in an effort to surreptitiously secure several [[Power coupling - Legends|power couplings]] and inadvertently left the toy behind, Dawson was crestfallen and soothed himself with a bundle of [[Maraffa twig|maraffa twigs]]. He later returned to the [[Squib - Legends|Squib]]'s stall, and was eventually able to obtain the device in return for three [[Detonator - Legends|blasting caps]] and a [[Copper - Legends|copper]] spindle.[^FP-7]
 

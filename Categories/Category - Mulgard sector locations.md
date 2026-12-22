@@ -1,16 +1,25 @@
 ---
 title: "Category:Mulgard sector locations"
+aliases:
+  - "Category:Mulgard sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Mulgard_sector_locations"
+revision: 14906915
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mulgard sector locations
+Locations in the [[Mulgard sector - Legends|Mulgard sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (18)
+## Pages in this category (20)
 
+- [[Category - Seltos locations|Category:Seltos locations]]
+- [[Category - Umgul locations|Category:Umgul locations]]
 - [[Darglum system]]
 - [[Dargul]]
 - [[Hallu sector]]

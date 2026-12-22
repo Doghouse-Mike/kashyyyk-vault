@@ -1,11 +1,17 @@
 ---
 title: "Category:TransGalMeg Industries, Incorporated organizations"
+aliases:
+  - "Category:TransGalMeg Industries, Incorporated organizations"
+source: "https://starwars.fandom.com/wiki/Category:TransGalMeg_Industries,_Incorporated_organizations"
+revision: 5827626
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# TransGalMeg Industries, Incorporated organizations
+For all organizations operating under [[TransGalMeg Industries, Incorporated]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

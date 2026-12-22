@@ -1,11 +1,16 @@
 ---
 title: "Category:Canceled Young Readers"
+aliases:
+  - "Category:Canceled Young Readers"
+source: "https://starwars.fandom.com/wiki/Category:Canceled_Young_Readers"
+revision: 13384399
+archived: 2026-12-21
+categories:
+  - "[[Category - Canceled books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Canceled Young Readers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

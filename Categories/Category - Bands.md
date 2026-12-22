@@ -1,15 +1,24 @@
 ---
 title: "Category:Bands"
+aliases:
+  - "Category:Bands"
+source: "https://starwars.fandom.com/wiki/Category:Bands"
+revision: 12272187
+archived: 2026-12-21
+categories:
+  - "[[Category - Musical groups]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This contains articles on [[Music - Legends|musical]] [[Band - Legends|bands]].
 
-# Bands
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Gruplar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (134)
+## Pages in this category (141)
 
 - [['Smooth' Banjaxx Wab and the Scundereds|"Smooth" Banjaxx Wab and the Scundereds]]
 - [[Altin Lazer Blaster]]
@@ -25,6 +34,13 @@ tags:
 - [[Boba Fett and the Assassin Droids]]
 - [[BoSS Code]]
 - [[Calcified Lichens]]
+- [[Category - Gonkrock bands|Category:Gonkrock bands]]
+- [[Category - Jango bands|Category:Jango bands]]
+- [[Category - Jatz bands|Category:Jatz bands]]
+- [[Category - Jizz bands|Category:Jizz bands]]
+- [[Category - Jizz-wail bands|Category:Jizz-wail bands]]
+- [[Category - Marching bands|Category:Marching bands]]
+- [[Category - Swing-bop bands|Category:Swing-bop bands]]
 - [[Corellia's Not Dead]]
 - [[CU on Naboo]]
 - [[Cydi Lum and the Neurotransmitters]]

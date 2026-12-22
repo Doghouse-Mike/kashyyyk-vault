@@ -1,15 +1,27 @@
 ---
 title: "Category:Corellian culture"
+aliases:
+  - "Category:Corellian culture"
+source: "https://starwars.fandom.com/wiki/Category:Corellian_culture"
+revision: 12286294
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# Corellian culture
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Kultur_von_Corellia)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Cultura_corelliana)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98%E1%83%94%E1%83%9A%E1%83%97%E1%83%90_%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Corellia_k%C3%BClt%C3%BCr%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (87)
+## Pages in this category (105)
 
 - [[Absolutists]]
 - [[Adsila]]
@@ -20,6 +32,24 @@ tags:
 - [[Bel Iblis family]]
 - [[Big 'Lift]]
 - [[Big Corellian]]
+- [[Category - Apparel of Corellia|Category:Apparel of Corellia]]
+- [[Category - Battles in the Corellian system|Category:Battles in the Corellian system]]
+- [[Category - Battles of the Corellian Crisis|Category:Battles of the Corellian Crisis]]
+- [[Category - Battles of the Corellian - Aqualish war|Category:Battles of the Corellian/Aqualish war]]
+- [[Category - Battles of the Seventeenth Alsakan Conflict|Category:Battles of the Seventeenth Alsakan Conflict]]
+- [[Category - Corellian food|Category:Corellian food]]
+- [[Category - Corellian gods|Category:Corellian gods]]
+- [[Category - Corellian holidays|Category:Corellian holidays]]
+- [[Category - Corellian military personnel|Category:Corellian military personnel]]
+- [[Category - Corellian names|Category:Corellian names]]
+- [[Category - Corellian nationals|Category:Corellian nationals]]
+- [[Category - Corellian organizations|Category:Corellian organizations]]
+- [[Category - Corellian sector locations (2)|Category:Corellian sector locations]]
+- [[Category - Corellians|Category:Corellians]]
+- [[Category - Culture of Socorro|Category:Culture of Socorro]]
+- [[Category - Drall|Category:Drall]]
+- [[Category - Olys Corellisi dialects|Category:Olys Corellisi dialects]]
+- [[Category - Selonians|Category:Selonians]]
 - [[Confederation]]
 - [[Contemplanys Hermi]]
 - [[Core Founder]]

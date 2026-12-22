@@ -1,8 +1,8 @@
 ---
 title: "Lionel Newman"
 source: "https://starwars.fandom.com/wiki/Lionel_Newman"
-revision: 15360003
-archived: 2026-12-02
+revision: 15899569
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars production staff]]"
 kind: "People"
@@ -30,6 +30,7 @@ tags:
 
 ## Sources
 
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - *[[The Making of Star Wars - The Definitive Story Behind the Original Film|The Making of Star Wars: The Definitive Story Behind the Original Film]]*
 
 ## Notes and references

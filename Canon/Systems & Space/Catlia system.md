@@ -1,8 +1,8 @@
 ---
 title: "Catlia system"
 source: "https://starwars.fandom.com/wiki/Catlia_system"
-revision: 15276533
-archived: 2026-12-02
+revision: 15900540
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chiss Space locations]]"

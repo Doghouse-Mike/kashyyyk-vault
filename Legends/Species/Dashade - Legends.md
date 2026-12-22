@@ -3,8 +3,8 @@ title: "Dashade/Legends"
 aliases:
   - "Dashade/Legends"
 source: "https://starwars.fandom.com/wiki/Dashade/Legends"
-revision: 15764297
-archived: 2026-12-02
+revision: 15889346
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector sentient species]]"
   - "[[Category - Force-sensitive sentient species]]"
@@ -109,13 +109,13 @@ A Dashade
    [Desrini Plagued by Dianogas](https://web.archive.org/web/20130728121401/http://www.holonetnews.com/55/news/1359_3.html) — [[HoloNet News Vol. 531 55|*HoloNet News Vol. 531* #55]]  ([original site](http://www.holonetnews.com/55/news/1359_3.html) is defunct) (Picture only)
 - *[[The Clone Wars - The Fall of Falleen|The Clone Wars: The Fall of Falleen]]*
 - *[[The Star Wars Holiday Special]]* (First appearance)
+- "[[The Barani Conspiracy]]" — *[[Secrets of the Sisar Run]]*
 - [[Legacy (2006) 2|*Legacy* (2006) 2]]
 - [[Legacy (2006) 46|*Legacy* (2006) 46]]
 
 ## Sources
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Premiere Limited]]* Card: [Ket Maliss](https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Dark/large/ketmaliss.gif) ([backup link](https://web.archive.org/web/20220802103452/https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Dark/large/ketmaliss.gif))
-- *[[Secrets of the Sisar Run]]*
 - *[[Alien Anthology]]*
 - [[Alien Adventures]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20091016014842/http://www.wizards.com/default.asp?x=starwars/article/sw20011101c)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20011101c) is defunct)
 - *[[Ultimate Alien Anthology]]*
@@ -135,6 +135,7 @@ A Dashade
 - *[[The Art and Making of Star Wars - The Old Republic|The Art and Making of Star Wars: The Old Republic]]*
 - *[[Star Wars - The Old Republic Explorer's Guide|Star Wars: The Old Republic Explorer's Guide]]*
 - *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
+- [[The Star Wars Holiday Special Cantina - Who's Who|*The Star Wars Holiday Special* Cantina: Who's Who]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170707044749/https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend)) ([original link](https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend) is obsolete)
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
 
    [Ascension To Power](https://www.swtor.com/info/news/blog/20150924) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20150929180641/https://www.swtor.com/info/news/blog/20150924))
@@ -160,4 +161,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Dashade)
 
 - Related categories:
-- Dashade
+- [[Category - Dashade|Dashade]]

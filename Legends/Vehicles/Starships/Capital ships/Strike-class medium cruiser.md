@@ -12,8 +12,8 @@ aliases:
   - "Strike-class cruiser"
   - "Strike-cruiser"
 source: "https://starwars.fandom.com/wiki/Strike-class_medium_cruiser"
-revision: 15793230
-archived: 2026-12-03
+revision: 15886275
+archived: 2026-12-21
 categories:
   - "[[Category - Cruiser classes]]"
   - "[[Category - Legends articles]]"
@@ -124,7 +124,7 @@ tags:
 > | **Usage** | |
 > | Availability | • Military[^Starships-1]<br>• Not available for sale[^ImperialSourcebook2-2] |
 > | Role(s) | • Light starship[^XWA-3]<br>• [[Star Cruiser - Legends\|Star cruiser]][^Rebellion-5]<br>• Escort[^XWA-3]<br>• Prefab garrison deployer[^ImperialSourcebook2-2]<br>• [[Troop transport - Legends\|Troop transport]][^ImperialSourcebook2-2]<br>• [[Carrier - Legends\|Carrier]][^Starships-1]<br>• Heavy vehicle recovery[^ImperialSourcebook2-2]<br>• [[Planet - Legends\|Planetary]] [[Assault ship - Legends\|assault vessel]][^ImperialSourcebook2-2]<br>• [[Star system - Legends\|System]] garrison [[Flagship - Legends\|flagship]][^Starships-1] |
-> | Year introduced | By [[0 BBY - Legends\|0 BBY]][^ImperialHandbook-6] |
+> | Year introduced | Prior to [[1 BBY - Legends\|1 BBY]][^6] |
 > | Affiliation | • [[Galactic Empire - Legends\|Galactic Empire]][^XWA-3]<br>• [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^XWA-3]<br>• [[Zaarin coup forces]][^TF-4]<br>• [[Rneekii\|Rneekii pirates]][^TF-4]<br>• [[Nami]][^TF-4]<br>• [[New Republic - Legends\|New Republic]]<br>• [[Imperial Remnant - Legends\|Imperial Remnant]][^Starships-1]<br>• [[Zsinj's Empire]][^TKT-7]<br>• [[Galactic Federation of Free Alliances]]<br>• [[Confederation]]<br>• [[Doole's defense fleet\|Doole's Defense Fleet]] |
 
 The ***Strike*-class medium cruiser**, also known simply as the **Strike Cruiser**, was a medium [[Cruiser - Legends|star cruiser]] designed by the [[Loronar Corporation - Legends|Loronar Corporation]] during the [[Galactic Civil War - Legends|Galactic Civil War]] for the [[Imperial Navy - Legends|Imperial Navy]] as a general-purpose vessel capable of modular modifications to allow it to fit many mission profiles, yet cheap enough to be produced in large quantities.
@@ -185,7 +185,7 @@ One *Strike*-class cruiser, the *[[Termagant]]*, was used by [[Zsinj|Warlord Zsi
 [^XWA-3]: *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
 [^TF-4]: [[Star Wars - TIE Fighter (video game)|*Star Wars: TIE Fighter*]]
 [^Rebellion-5]: [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]]
-[^ImperialHandbook-6]: *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*
+[^6]: *[[Strongholds of Resistance]]* establishes on p.33, that while under Imperial control, the [[Mon Calamari Shipyards - Legends|Mon Calamari Shipyards]] where taken over by the [[Loronar Corporation - Legends|Loronar Corporation]] and forced to produce *Strike*-class medium cruisers and "perfected it's design". *[[The Essential Guide to Warfare]]* establishes on p.180 and 182 that the Dac and the shipyards where freed from Imperial control in [[1 BBY - Legends|1 BBY]]. So the *Strike*-class cruisers must have been introduced in the years before.
 [^TKT-7]: *[[X-Wing - The Krytos Trap|X-Wing: The Krytos Trap]]*
 
 In other languages
@@ -196,4 +196,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Kr%C4%85%C5%BCownik_uderzeniowy_Loronar)
 
 - Related categories:
-- Strike-class medium cruisers
+- [[Category - Strike-class medium cruisers|Strike-class medium cruisers]]

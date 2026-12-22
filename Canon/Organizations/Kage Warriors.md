@@ -1,8 +1,8 @@
 ---
 title: "Kage Warriors"
 source: "https://starwars.fandom.com/wiki/Kage_Warriors"
-revision: 15814042
-archived: 2026-12-02
+revision: 15900962
+archived: 2026-12-21
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Canon articles]]"
@@ -31,7 +31,7 @@ tags:
 > ―Rigosso to Boba Fett
 >
 
-**Kage Warriors** were members of the [[Kage]] species that battled against the [[Belugan|Belugans]][^Kage-Warriors-2] in the seemingly-never ending [[War on Quarzite|war on Quarzite]].[^Databank-46-3] They once [[Safe cargo objective|fought]] against [[Boba Fett]], [[Asajj Ventress]], and a [[Krayt's Claw|crew]] of [[Bounty hunter|bounty hunters]] to save [[Pluma Sodi]].[^Bounty-1] Two brothers also fought as officers in the [[Confederacy of Independent Systems]]' [[Separatist Droid Army|Droid Army]] under [[General|generals]] [[Grievous]] and [[Kleeve]].[^Kanan-8-4][^Kanan-9-5]
+**Kage Warriors** were members of the [[Kage]] species that battled against the [[Belugan|Belugans]][^Kage-Warriors-2] in the seemingly-never ending [[War on Quarzite|war on Quarzite]].[^Databank-46-3] They once [[Job on Quarzite|fought]] against [[Boba Fett]], [[Asajj Ventress]], and a [[Krayt's Claw|crew]] of [[Bounty hunter|bounty hunters]] to save [[Pluma Sodi]].[^Bounty-1] Two brothers also fought as officers in the [[Confederacy of Independent Systems]]' [[Separatist Droid Army|Droid Army]] under [[General|generals]] [[Grievous]] and [[Kleeve]].[^Kanan-8-4][^Kanan-9-5]
 
 ## Description
 
@@ -39,7 +39,7 @@ Kage Warriors were members of the [[Kage]] [[Species|species]][^Kage-Warriors-2]
 
 ## History
 
-During the [[War on Quarzite|civil war]] for the [[Planet|planet]] [[Quarzite]],[^Databank-46-3] the Kage warriors fought against the [[Belugan|Belugans]].[^Kage-Warriors-2] At the time of the [[Clone Wars]], the Kage Warriors were led by [[Krismo Sodi]],[^Databank-7] while the Belugans acted under [[Lord]] [[Otua Blank]] and [[Major]] [[Rigosso]]. When the Belugans kidnapped Sodi's sister [[Pluma Sodi|Pluma]], Krismo led his warriors against Rigosso's soldiers and the [[Krayt's Claw]]'s bounty hunters. Krismo and his fellow warrior rode [[Milodon|Milodons]] and [[Safe cargo objective|boarded]] the subtram. The warriors were able to defeat Rigosso's soldiers and all the bounty hunters except [[Boba Fett]] and [[Asajj Ventress]]. Ventress was able to subdue Krismo, but double-crossed Fett. After giving Lord Blank his "bride," Ventress gave Krismo his sister after he paid her.[^Bounty-1]
+During the [[War on Quarzite|civil war]] for the [[Planet|planet]] [[Quarzite]],[^Databank-46-3] the Kage warriors fought against the [[Belugan|Belugans]].[^Kage-Warriors-2] At the time of the [[Clone Wars]], the Kage Warriors were led by [[Krismo Sodi]],[^Databank-7] while the Belugans acted under [[Lord]] [[Otua Blank]] and [[Major]] [[Rigosso]]. When the Belugans kidnapped Sodi's sister [[Pluma Sodi|Pluma]], Krismo led his warriors against Rigosso's soldiers and the [[Krayt's Claw]]'s bounty hunters. Krismo and his fellow warrior rode [[Milodon|Milodons]] and [[Job on Quarzite|boarded]] the subtram. The warriors were able to defeat Rigosso's soldiers and all the bounty hunters except [[Boba Fett]] and [[Asajj Ventress]]. Ventress was able to subdue Krismo, but double-crossed Fett. After giving Lord Blank his "bride," Ventress gave Krismo his sister after he paid her.[^Bounty-1]
 
 ![A kneeling Kage Warrior|250](https://static.wikia.nocookie.net/starwars/images/7/7b/KageWarrior-Db.png/revision/latest/scale-to-width-down/800)
 
@@ -61,12 +61,9 @@ Two brothers, [[Coburn Sear|Coburn]] and [[Rackham Sear]] joined the [[Confedera
 
 ## Sources
 
-
-   [Bossk](https://web.archive.org/web/20140102124537/http://starwars.com/explore/encyclopedia/characters/bossk) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossk) is defunct)
-
-   [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-
-   [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
+- [Bossk](https://web.archive.org/web/20140102124537/http://starwars.com/explore/encyclopedia/characters/bossk) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossk) is defunct)
+- [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
+- [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 - [[No Disintegrations (Fantasy Flight Games)|*No Disintegrations*]]
 - [[Star Wars Helmet Collection 69|*Star Wars Helmet Collection*: Galactic Marine]] Helmets: Galactic Marine
@@ -101,4 +98,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Kage_Sava%C5%9F%C3%A7%C4%B1lar%C4%B1)
 
 - Related categories:
-- Kage Warriors
+- [[Category - Kage Warriors|Kage Warriors]]

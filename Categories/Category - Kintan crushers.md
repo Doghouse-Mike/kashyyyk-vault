@@ -1,11 +1,16 @@
 ---
 title: "Category:Kintan crushers"
+aliases:
+  - "Category:Kintan crushers"
+source: "https://starwars.fandom.com/wiki/Category:Kintan_crushers"
+revision: 12005768
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kintan crushers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

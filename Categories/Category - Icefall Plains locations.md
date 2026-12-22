@@ -1,11 +1,17 @@
 ---
 title: "Category:Icefall Plains locations"
+aliases:
+  - "Category:Icefall Plains locations"
+source: "https://starwars.fandom.com/wiki/Category:Icefall_Plains_locations"
+revision: 12006893
+archived: 2026-12-21
+categories:
+  - "[[Category - Hoth locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Icefall Plains locations
+Locations in the [[Icefall Plains - Legends|Icefall Plains]] of [[Hoth - Legends|Hoth]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

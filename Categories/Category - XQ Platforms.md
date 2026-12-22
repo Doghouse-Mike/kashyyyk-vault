@@ -1,11 +1,17 @@
 ---
 title: "Category:XQ Platforms"
+aliases:
+  - "Category:XQ Platforms"
+source: "https://starwars.fandom.com/wiki/Category:XQ_Platforms"
+revision: 15198795
+archived: 2026-12-22
+categories:
+  - "[[Category - Space stations by class]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# XQ Platforms
+This category is for known [[XQ Platform series|XQ Platforms]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

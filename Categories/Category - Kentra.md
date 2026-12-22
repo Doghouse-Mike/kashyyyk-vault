@@ -1,11 +1,17 @@
 ---
 title: "Category:Kentra"
+aliases:
+  - "Category:Kentra"
+source: "https://starwars.fandom.com/wiki/Category:Kentra"
+revision: 621094
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kentra
+This category is for [[Kentra]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

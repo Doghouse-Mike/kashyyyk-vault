@@ -3,8 +3,8 @@ title: "Sensor buoy/Legends"
 aliases:
   - "Sensor buoy/Legends"
 source: "https://starwars.fandom.com/wiki/Sensor_buoy/Legends"
-revision: 14989906
-archived: 2026-12-03
+revision: 15896262
+archived: 2026-12-21
 categories:
   - "[[Category - Buoys]]"
   - "[[Category - Legends articles]]"
@@ -21,6 +21,7 @@ tags:
 
 ## Appearances
 
+- "[[Almas, Sweet Almas - A Dark Fortress|Almas, Sweet Almas: A Dark Fortress]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - "[[Preparing for War]]" — *[[The Far Orbit Project]]* (Mentioned only)
 - "[[The Argovia Strike]]" — *[[Instant Adventures]]* (Mentioned only)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)

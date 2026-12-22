@@ -1,17 +1,25 @@
 ---
 title: "Category:Starship-mounted launchers"
+aliases:
+  - "Category:Starship-mounted launchers"
+source: "https://starwars.fandom.com/wiki/Category:Starship-mounted_launchers"
+revision: 4703522
+archived: 2026-12-22
+categories:
+  - "[[Category - Explosive projectile launchers]]"
+  - "[[Category - Starship weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starship-mounted launchers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (26)
+## Pages in this category (29)
 
 - [[Bio-plasmatic gel launcher]]
+- [[Category - Concussion missile launchers|Category:Concussion missile launchers]]
+- [[Category - Proton torpedo launchers|Category:Proton torpedo launchers]]
+- [[Category - Termite torpedo launchers|Category:Termite torpedo launchers]]
 - [[Concussion missile launcher]]
 - [[Concussion missile launcher - Legends|Concussion missile launcher/Legends]]
 - [[Concussion projectile launcher]]

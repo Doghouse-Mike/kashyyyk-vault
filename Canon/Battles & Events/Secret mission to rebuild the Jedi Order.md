@@ -4,8 +4,8 @@ aliases:
   - "Hunt for Cal Kestis"
   - "Quest to rebuild the Jedi Order"
 source: "https://starwars.fandom.com/wiki/Secret_mission_to_rebuild_the_Jedi_Order"
-revision: 15882481
-archived: 2026-12-03
+revision: 15887713
+archived: 2026-12-21
 categories:
   - "[[Category - Campaigns in the Mid Rim]]"
   - "[[Category - Campaigns in the Outer Rim Territories]]"
@@ -415,7 +415,7 @@ After the story level at Ordo Eris, *Jedi: Fallen Order* players are tasked with
 
 - [Databank](https://starwarsjedifallenorder.fandom.com/wiki/Databank) on the [*Jedi: Fallen Order* wiki](https://starwarsjedifallenorder.fandom.com/wiki/)
 
-| Great Jedi Purge · Galactic timeline · Previous: · Clone Wars · Concurrent: · Campaigns of Saw Gerrera's Partisans · · · Early rebellion against the Galactic Empire · · · Galactic Civil War · · · Ryloth Insurgency · Next: · Battles of the Great Jedi Purge · 19 BBY · Coruscant (I) · · · Mygeeto · · · Tribunal · · · Zeffo (I) · · · Albedo Brave · · · Felucia · · · Kashyyyk · · · Cato Neimoidia · · · Kaller (I) · · · Frong · · · Coruscant (II) · · · Coruscant (III) · · · Mountain fortress · · · Caleb Dume · ( · Coruscant (IV) · · · Kaller (I) · ) · Mustafar (I) · · · Coruscant (V) · · · Al'doleem · · · Coruscant (VI) · 18 BBY · Mon Cala (I) · · · Mon Cala (II) · · Caleb Dume · ( · Kaller (II) · ) · · · Raada · 14 BBY · Eeth Koth · · · Secret mission to rebuild the Jedi Order · ( · Bracca · · · Bogano (I) · · · Zeffo (II) · · · Kashyyyk · · · Zeffo (III) · · · Dathomir · · · Ilum · · · Bogano (II) · · · Nur (I) · ) · 9 BBY · Garel · · · Tatooine · · · Obi-Wan Kenobi · ( · Daiyu · · · Mapuzo · · · Nur (IIa) · · · Jabiim (a) · · · barren moon · ) · · · Hidden Path · ( · Nur (IIb) · · · Jabiim (b) · ) · · · Stinger Mantis crew's crusade against the Empire · ( · Coruscant (VII) · · · Jedha (I) · · · Koboh · · · Jedha (II) · · · Nova Garon · ) · 5 BBY · Stygeon Prime · · · Vyndal · 4 BBY · PM-1203 · · · Lothal (I) · · · Mustafar (II) · · · Lothal (II) · · · Republic medical station · 3 BBY · Takobo · · · Bilzen · · · Oosalon · · · Malachor · Unknown date · Farm village · · · Firrhana · Murkhana · · · Regis Kor · Related topics and articles · Order 66 · · · Jedi · · · Sith · · · Galactic Empire · · · Inquisitorius · · · Hidden Path | | |
+| Great Jedi Purge · Galactic timeline · Previous: · Clone Wars · Concurrent: · Campaigns of Saw Gerrera's Partisans · · · Early rebellion against the Galactic Empire · · · Galactic Civil War · · · Ryloth Insurgency · Next: · Battles of the Great Jedi Purge · 19 BBY · Coruscant (I) · · · Mygeeto · · · Tribunal · · · Zeffo (I) · · · Albedo Brave · · · Felucia · · · Kashyyyk · · · Cato Neimoidia · · · Kaller (I) · · · Frong · · · Coruscant (II) · · · Coruscant (III) · · · Mountain fortress · · · Caleb Dume · ( · Coruscant (IV) · · · Kaller (I) · ) · Mustafar (I) · · · Coruscant (V) · · · Al'doleem · · · Coruscant (VI) · 18 BBY · Mon Cala (I) · · · Mon Cala (II) · · Caleb Dume · ( · Kaller (II) · ) · · · Raada · 14 BBY · Eeth Koth · · · Secret mission to rebuild the Jedi Order · ( · Bracca · · · Bogano (I) · · · Zeffo (II) · · · Kashyyyk · · · Zeffo (III) · · · Dathomir · · · Ilum · · · Bogano (II) · · · Nur (I) · ) · 9 BBY · Garel · · · Tatooine · · · Obi-Wan Kenobi · ( · Daiyu · · · Mapuzo · · · Nur (IIa) · · · Jabiim (a) · · · barren moon · ) · · · Hidden Path · ( · Nur (IIb) · · · Jabiim (b) · ) · · · Stinger Mantis crew's crusade against the Empire · ( · Coruscant (VII) · · · Jedha (I) · · · Koboh · · · Jedha (II) · · · Nova Garon · ) · 5 BBY · Stygeon Prime · · · Vyndal · 4 BBY · PM-1203 · · · Lothal (I) · · · Mustafar (II) · · · Lothal (II) · · · Republic medical station · 3 BBY · Takobo · · · Bilzen · · · Oosalon · · · Malachor · Unknown date · Farm village · · · Firrhana · Kashyyyk (Appo) · · · Murkhana · · · Regis Kor · Related topics and articles · Order 66 · · · Jedi · · · Sith · · · Galactic Empire · · · Inquisitorius · · · Hidden Path | | |
 | --- | --- | --- |
 |  | \[Source\] |  |
 
@@ -427,4 +427,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B8%E3%82%A7%E3%83%80%E3%82%A4%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E5%86%8D%E5%BB%BA%E3%81%AE%E6%97%85)
 
 - Related categories:
-- Battles of the Secret mission to rebuild the Jedi Order
+- [[Category - Battles of the Secret mission to rebuild the Jedi Order|Battles of the Secret mission to rebuild the Jedi Order]]

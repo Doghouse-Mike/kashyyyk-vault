@@ -1,14 +1,21 @@
 ---
 title: "Category:Events in 3627 BBY"
+aliases:
+  - "Category:Events in 3627 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Events_in_3627_BBY"
+revision: 13925234
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by year]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Events in 3627 BBY
+Events in 3627 BBY‏‎.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1)
+## Pages in this category (2)
 
+- [[Category - Battles in 3627 BBY|Category:Battles in 3627 BBY]]
 - [[CI-004 Incident]]

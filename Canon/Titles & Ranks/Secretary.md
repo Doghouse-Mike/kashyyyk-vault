@@ -1,8 +1,8 @@
 ---
 title: "Secretary"
 source: "https://starwars.fandom.com/wiki/Secretary"
-revision: 15718072
-archived: 2026-12-03
+revision: 15892768
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Occupations]]"
@@ -27,7 +27,7 @@ tags:
 > | Government | • [[Galactic Republic]][^Queen-s-Shadow-1]<br>• [[Galactic Empire]][^Star-Wars-26-2] |
 > | Organization | [[Galactic Senate]][^Queen-s-Shadow-1] |
 
-**Secretary** was a title used by a type of assistant in the [[Galactic Republic]][^Queen-s-Shadow-1] and the [[Galactic Empire]].[^Star-Wars-26-2] [[Senator]] [[Mina Bonteri]] had a secretary during her [[Standard day|days]] in the [[Galactic Senate]] of the Republic.[^Queen-s-Shadow-1] [[Osrund]] held the title during the [[Galactic Civil War]].[^Star-Wars-26-2]
+**Secretary** was a title used by a type of assistant in the [[Galactic Republic]][^Queen-s-Shadow-1] and the [[Galactic Empire]].[^Star-Wars-26-2] When [[Supreme Chancellor|Chancellor]] [[Darth Sidious|Palpatine]] visited the [[Imperial Palace|Jedi Temple]] on [[Coruscant]], [[Jedi Knight]] [[Thirteenth Sister|Iskat Akaris]] was surprised to see that he came alone, without even a secretary.[^IRRB-3] [[Senator]] [[Mina Bonteri]] had a secretary during her [[Standard day|days]] in the [[Galactic Senate]] of the Republic.[^Queen-s-Shadow-1] [[Osrund]] held the title during the [[Galactic Civil War]].[^Star-Wars-26-2]
 
 ## Appearances
 
@@ -43,3 +43,4 @@ tags:
 
 [^Queen-s-Shadow-1]: *[[Queen's Shadow]]*
 [^Star-Wars-26-2]: [[Star Wars (2020) 26|*Star Wars* (2020) 26]]
+[^IRRB-3]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*

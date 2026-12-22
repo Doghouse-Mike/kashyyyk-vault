@@ -1,11 +1,18 @@
 ---
 title: "Category:Edible flowers"
+aliases:
+  - "Category:Edible flowers"
+source: "https://starwars.fandom.com/wiki/Category:Edible_flowers"
+revision: 15000728
+archived: 2026-12-21
+categories:
+  - "[[Category - Edible plants]]"
+  - "[[Category - Flowers]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Edible flowers
+This category is for [[Diet|edible]] [[Flower|flowers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

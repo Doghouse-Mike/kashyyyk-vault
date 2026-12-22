@@ -3,8 +3,8 @@ title: "Flashpoint Stellar Research Station"
 aliases:
   - "Flashpoint Station"
 source: "https://starwars.fandom.com/wiki/Flashpoint_Stellar_Research_Station"
-revision: 15830480
-archived: 2026-12-02
+revision: 15893518
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic scientific facilities]]"
   - "[[Category - Legends articles]]"
@@ -179,7 +179,7 @@ Flashpoint Stellar Research Station was first mentioned in *[[The Taris Holofeed
 [^SWI-80-7]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[The History of the Mandalorians - Exploring the Evolution of a Mighty Race of Warriors|The History of the Mandalorians: Exploring the Evolution of a Mighty Race of Warriors]]" — [[Star Wars Insider 80|*Star Wars Insider* 80]]
 [^kotor48-8]: [[Knights of the Old Republic 48|*Knights of the Old Republic* 48]]
 [^demagol-9]: [[The Secret Journal of Doctor Demagol (article)|"The Secret Journal of Doctor Demagol"]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110629023531/http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1)) ([original site](http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1) is defunct)
-[^KOTOR-0-release-date-10]: [*Star Wars: Knights of the Old Republic/Rebellion #0*](https://www.farawaypress.com/comics/swknights/swkotor0.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200221132303/https://www.farawaypress.com/comics/swknights/swkotor0.html))
+[^KOTOR-0-release-date-10]: [*Star Wars: Knights of the Old Republic/Rebellion #0*](https://www.farawaypress.com/comics/swknights/swkotor0.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200221132303/https://www.farawaypress.com/comics/swknights/swkotor0.html))
 [^KOTOR-8-release-date-11]: [Star Wars: Knights of the Old Republic #8](https://www.darkhorse.com/Comics/12-894/Star-Wars-Knights-of-the-Old-Republic-8) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629182833/https://www.darkhorse.com/Comics/12-894/Star-Wars-Knights-of-the-Old-Republic-8))
 
 In other languages

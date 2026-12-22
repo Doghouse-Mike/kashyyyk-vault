@@ -1,8 +1,8 @@
 ---
 title: "Cake"
 source: "https://starwars.fandom.com/wiki/Cake"
-revision: 15863323
-archived: 2026-12-02
+revision: 15906323
+archived: 2026-12-21
 categories:
   - "[[Category - Baked goods]]"
   - "[[Category - Canon articles]]"
@@ -81,6 +81,9 @@ After Anakin Skywalker joined with [[Darth Sidious]] and took up the mantle of D
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[Project Shockwave (comic story)|Project Shockwave]]" — [[LEGO Star Wars 132|*LEGO Star Wars* 132]]
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Legendary Lightsaber]]" — [[LEGO Star Wars 144|*LEGO Star Wars* 144]]
 
 ## Sources
 
@@ -112,4 +115,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Bolo)
 
 - Related categories:
-- Cakes
+- [[Category - Cakes|Cakes]]

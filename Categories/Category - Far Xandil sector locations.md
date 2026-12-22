@@ -1,11 +1,18 @@
 ---
 title: "Category:Far Xandil sector locations"
+aliases:
+  - "Category:Far Xandil sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Far_Xandil_sector_locations"
+revision: 14903549
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Far Xandil sector locations
+Locations in the [[Far Xandil sector - Legends|Far Xandil sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

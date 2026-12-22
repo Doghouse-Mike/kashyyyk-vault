@@ -1,8 +1,8 @@
 ---
 title: "Netula Pahn"
 source: "https://starwars.fandom.com/wiki/Netula_Pahn"
-revision: 13367302
-archived: 2026-12-02
+revision: 15889495
+archived: 2026-12-21
 categories:
   - "[[Category - Clerical workers and assistants]]"
   - "[[Category - Females]]"

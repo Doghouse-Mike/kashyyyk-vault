@@ -3,8 +3,8 @@ title: "Star Wars Insider 89"
 aliases:
   - "Insider 89"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Insider_89"
-revision: 14797219
-archived: 2026-12-03
+revision: 15893884
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Star Wars Insider issues]]"
@@ -85,7 +85,7 @@ tags:
 
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/RyanKaufman/42) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/42) is defunct)
+   [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/ryankaufman/42) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/42) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [Underworld Appendix: Swoops, Spice and Wretched Rogues](https://web.archive.org/web/20080704193554/https://blogs.starwars.com/abelgpena/70/comments) — [[Abel G. Peña]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/abelgpena/70/comments) is defunct)

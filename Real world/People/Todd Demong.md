@@ -1,8 +1,8 @@
 ---
 title: "Todd Demong"
 source: "https://starwars.fandom.com/wiki/Todd_Demong"
-revision: 15850012
-archived: 2026-12-03
+revision: 15889872
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book pencillers]]"
 kind: "People"
@@ -34,6 +34,7 @@ tags:
    "[[Number Two in the Galaxy]]" — [[Star Wars Tales 18|*Star Wars Tales* 18]]
 - *[[Star Wars Tales Volume 5]]*
 - *[[Star Wars Legends Epic Collection - The Empire Vol. 4|Star Wars Legends Epic Collection: The Empire Vol. 4]]*
+- *[[Star Wars Legends - The Empire Omnibus Vol. 3|Star Wars Legends: The Empire Omnibus Vol. 3]]*
 
 ## Notes and references
 

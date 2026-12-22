@@ -1,9 +1,10 @@
 ---
 title: "Navigational beacon"
 source: "https://starwars.fandom.com/wiki/Navigational_beacon"
-revision: 15642627
-archived: 2026-12-02
+revision: 15895966
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Navigational technology]]"
 counterpart: "[[Navigational beacon - Legends]]"

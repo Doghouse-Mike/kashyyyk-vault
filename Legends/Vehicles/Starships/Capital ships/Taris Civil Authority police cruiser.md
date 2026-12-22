@@ -1,8 +1,8 @@
 ---
 title: "Taris Civil Authority police cruiser"
 source: "https://starwars.fandom.com/wiki/Taris_Civil_Authority_police_cruiser"
-revision: 14998397
-archived: 2026-12-03
+revision: 15893617
+archived: 2026-12-21
 categories:
   - "[[Category - Law enforcement vehicle classes]]"
   - "[[Category - Legends articles]]"
@@ -85,6 +85,6 @@ The Taris Civil Authority police cruiser was first mentioned in the [[Knights of
 [^KotOR4-2]: [[Knights of the Old Republic 4|*Knights of the Old Republic* 4]]
 [^KotOR22-3]: [[Knights of the Old Republic 22|*Knights of the Old Republic* 22]]
 [^KotOR5-4]: [[Knights of the Old Republic 5|*Knights of the Old Republic* 5]]
-[^Faraway-5]: [*Star Wars: Knights of the Old Republic #5*](https://www.farawaypress.com/comics/swknights/swkotor05.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922095204/https://www.farawaypress.com/comics/swknights/swkotor05.html))
+[^Faraway-5]: [*Star Wars: Knights of the Old Republic #5*](https://www.farawaypress.com/comics/swknights/swkotor05.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922095204/https://www.farawaypress.com/comics/swknights/swkotor05.html))
 [^Dark-Horse-6]: [Star Wars: Knights of the Old Republic #3](https://www.darkhorse.com/Comics/12-878/Star-Wars-Knights-of-the-Old-Republic-3) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629171725/https://www.darkhorse.com/Comics/12-878/Star-Wars-Knights-of-the-Old-Republic-3))
 [^DH-7]: [Star Wars: Knights of the Old Republic #4](https://www.darkhorse.com/Comics/12-890/Star-Wars-Knights-of-the-Old-Republic-4) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629171727/https://www.darkhorse.com/Comics/12-890/Star-Wars-Knights-of-the-Old-Republic-4))

@@ -1,15 +1,26 @@
 ---
 title: "Category:Shields"
+aliases:
+  - "Category:Shields"
+source: "https://starwars.fandom.com/wiki/Category:Shields"
+revision: 11954044
+archived: 2026-12-22
+categories:
+  - "[[Category - Technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# Shields
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Escudos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (86)
+## Pages in this category (95)
 
 - [[99 Guardian System]]
 - [[Accelerator shield]]
@@ -19,6 +30,13 @@ tags:
 - [[Atmospheric-friction shield]]
 - [[Bounceback]]
 - [[Buckler]]
+- [[Category - Droid shields|Category:Droid shields]]
+- [[Category - Force field technology|Category:Force field technology]]
+- [[Category - K-A0S' grafted twin shields|Category:K-A0S' grafted twin shields]]
+- [[Category - Personal energy shields|Category:Personal energy shields]]
+- [[Category - Physical shields|Category:Physical shields]]
+- [[Category - Shield generators|Category:Shield generators]]
+- [[Category - Thermal shields|Category:Thermal shields]]
 - [[Combustion-shielding]]
 - [[Containment shield]]
 - [[Deflector shield generator]]
@@ -93,7 +111,9 @@ tags:
 - [[Thermal shield]]
 - [[Thermal shield - Legends|Thermal shield/Legends]]
 - [[Trans-binary deflector]]
+- [[Utapaun shield]]
 - [[Vernestra Rwoh's plasma shield]]
 - [[Xythan force shield]]
 - [[Zaly Shield]]
 - [[Zero-g plastic bubble]]
+- [[Zeta Magnus' Tlönian shield]]

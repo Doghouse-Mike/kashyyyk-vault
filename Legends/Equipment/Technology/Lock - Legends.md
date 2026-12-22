@@ -3,8 +3,8 @@ title: "Lock/Legends"
 aliases:
   - "Lock/Legends"
 source: "https://starwars.fandom.com/wiki/Lock/Legends"
-revision: 15423696
-archived: 2026-12-02
+revision: 15905109
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Security technology]]"
@@ -29,7 +29,13 @@ A **lock** was a device that could be used to seal doors, accessways, and window
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 - *[[Episode I Adventures 8 - Trouble on Tatooine|Episode I Adventures 8: Trouble on Tatooine]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Predators]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
+- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
+- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct)
+- [[Operation - Clodhopper|Operation: Clodhopper Part III: Accelerated Departure]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223014641/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3) is defunct)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[The Cure]]" — [[Star Wars Adventure Journal 6|*Star Wars Adventure Journal* 6]] (reprinted in *[[Classic Adventures - Volume Four — The Best of the Journal|Classic Adventures: Volume Four — The Best of the Journal]]*)
@@ -62,4 +68,4 @@ A **lock** was a device that could be used to seal doors, accessways, and window
 [^SFS-3]: *[[Strike Force - Shantipole|Strike Force: Shantipole]]*
 
 - Related categories:
-- Locking mechanisms
+- [[Category - Locking mechanisms|Locking mechanisms]]

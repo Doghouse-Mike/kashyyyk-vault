@@ -1,16 +1,26 @@
 ---
 title: "Category:Hadar sector locations"
+aliases:
+  - "Category:Hadar sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Hadar_sector_locations"
+revision: 14861829
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - Western Reaches locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hadar sector locations
+Locations in the [[Hadar sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (17)
+## Pages in this category (19)
 
+- [[Category - Cal system locations|Category:Cal system locations]]
+- [[Category - Tinn system locations|Category:Tinn system locations]]
 - [[Echnos system]]
 - [[Grizal]]
 - [[Grizal system]]

@@ -1,15 +1,24 @@
 ---
 title: "Category:Ores"
+aliases:
+  - "Category:Ores"
+source: "https://starwars.fandom.com/wiki/Category:Ores"
+revision: 15632361
+archived: 2026-12-22
+categories:
+  - "[[Category - Minerals]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Ores
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%93%E1%83%9C%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A0%D1%83%D0%B4%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (97)
+## Pages in this category (98)
 
 - [[Agrocite - Legends|Agrocite/Legends]]
 - [[Alantium]]
@@ -54,6 +63,7 @@ tags:
 - [[Hematite]]
 - [[Heret]]
 - [[Hibridium - Legends|Hibridium/Legends]]
+- [[High ore]]
 - [[Hollinium - Legends|Hollinium/Legends]]
 - [[Ilimium]]
 - [[Kadavo ore]]

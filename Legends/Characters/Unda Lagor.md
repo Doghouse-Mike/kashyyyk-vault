@@ -4,15 +4,15 @@ aliases:
   - "Lagor"
   - "Undra Lagor"
 source: "https://starwars.fandom.com/wiki/Unda_Lagor"
-revision: 15823896
-archived: 2026-12-03
+revision: 15893326
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Criminals]]"
   - "[[Category - FarStar crewmembers and personnel]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Mercenaries]]"
+  - "[[Category - Quara]]"
 skin_color:
   - "Tan"
 continuity: "Legends"
@@ -26,13 +26,13 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Quara - Legends\|Quara]][^Visual-1] [[Aqualish - Legends\|Aqualish]][^tdc-2] |
-> | Gender | [[Gender - Legends\|Male]][^tdc-2] |
-> | Hair color | [[Color - Legends\|White]][^tdc-2] |
-> | Eye color | Black[^tdc-2] |
-> | Skin color | Tan[^tdc-2] |
+> | Species | [[Aqualish - Legends\|Aqualish]][^tdc-1] ([[Quara - Legends\|Quara]])[^Visual-2] |
+> | Gender | [[Gender - Legends\|Male]][^tdc-1] |
+> | Hair color | [[Color - Legends\|White]][^tdc-1] |
+> | Eye color | Black[^tdc-1] |
+> | Skin color | Tan[^tdc-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Unidentified mercenary group\|Mercenary group]][^tdc-2]<br>• *[[FarStar]]*[^tdc-2] |
+> | Affiliation(s) | • [[Unidentified mercenary group\|Mercenary group]][^tdc-1]<br>• *[[FarStar]]*[^tdc-1] |
 
 > "*Gol toq!*"
 >
@@ -45,21 +45,21 @@ Freed during the [[New Republic - Legends|New Republic's]] [[Battle of Kal'Shebb
 
 ## Biography
 
-Unda Lagor, a [[Gender - Legends|male]] [[Aqualish - Legends|Aqualish]][^tdc-2] of the [[Quara - Legends|Quara]] [[Subspecies - Legends|subspecies]],[^Visual-1] served as a member of a renegade [[Unidentified mercenary group|mercenary group]], and, during his [[Time - Legends|time]] with them, he gained experience with [[Repeating blaster - Legends|repeating blasters]] and [[Blaster artillery|blaster artillery]]. He eventually left the [[Mercenary - Legends|mercenaries]] and found himself on the [[Planet - Legends|planet]] [[Kal'Shebbol - Legends|Kal'Shebbol]] in the [[Kathol sector - Legends|Kathol sector]] of the [[Outer Rim Territories - Legends|Outer Rim Territories]] around [[8 ABY - Legends|8 ABY]]. Kal'Shebbol was part of the dominion of [[Moff - Legends|Moff]] [[Kentor Sarne]], an [[Galactic Empire - Legends|Imperial]] [[Warlord - Legends|warlord]][^tdc-2] who had seceded from the Empire following the [[Battle of Endor - Legends|Battle of Endor]] in [[4 ABY - Legends|4 ABY]].[^tsb-3] Sometime prior to the [[New Republic - Legends|New Republic's]] [[Battle of Kal'Shebbol|liberation]] of the planet in 8 ABY, Lagor went on a [[Blaster - Legends|blaster]] rampage through one of the busiest sectors of Kal'Shebbol's [[Kal'Shebbol starport|starport]]. The Aqualish ransacked several buildings and [[Death - Legends|killed]] forty-three civilians and twenty-one Imperial [[Soldier - Legends|troops]] before he was finally captured and incarcerated in the [[Prison - Legends|dungeons]] of Sarne's [[Imperial Government Complex|headquarters]]. His excuse for his actions was that he was simply having a bad day.[^tdc-2]
+Unda Lagor, a [[Gender - Legends|male]] [[Aqualish - Legends|Aqualish]][^tdc-1] of the [[Quara - Legends|Quara]] [[Subspecies - Legends|subspecies]],[^Visual-2] served as a member of a renegade [[Unidentified mercenary group|mercenary group]], and, during his [[Time - Legends|time]] with them, he gained experience with [[Repeating blaster - Legends|repeating blasters]] and [[Blaster artillery|blaster artillery]]. He eventually left the [[Mercenary - Legends|mercenaries]] and found himself on the [[Planet - Legends|planet]] [[Kal'Shebbol - Legends|Kal'Shebbol]] in the [[Kathol sector - Legends|Kathol sector]] of the [[Outer Rim Territories - Legends|Outer Rim Territories]] around [[8 ABY - Legends|8 ABY]]. Kal'Shebbol was part of the dominion of [[Moff - Legends|Moff]] [[Kentor Sarne]], an [[Galactic Empire - Legends|Imperial]] [[Warlord - Legends|warlord]][^tdc-1] who had seceded from the Empire following the [[Battle of Endor - Legends|Battle of Endor]] in [[4 ABY - Legends|4 ABY]].[^tsb-3] Sometime prior to the [[New Republic - Legends|New Republic's]] [[Battle of Kal'Shebbol|liberation]] of the planet in 8 ABY, Lagor went on a [[Blaster - Legends|blaster]] rampage through one of the busiest sectors of Kal'Shebbol's [[Kal'Shebbol starport|starport]]. The Aqualish ransacked several buildings and [[Death - Legends|killed]] forty-three civilians and twenty-one Imperial [[Soldier - Legends|troops]] before he was finally captured and incarcerated in the [[Prison - Legends|dungeons]] of Sarne's [[Imperial Government Complex|headquarters]]. His excuse for his actions was that he was simply having a bad day.[^tdc-1]
 
-When the New Republic liberated Kal'Shebbol, elements of [[Katarn Commandos|Page's Commandos]] released [[Prisoner - Legends|prisoners]] from the dungeons during the battle while searching for a New Republic operative, a [[Wookiee - Legends|Wookiee]] by the name of [[Lofryyhn]].[^tsb-3] Freed from his cell, Lagor escaped the facility, pausing only to acquire the [[Blast helmet - Legends|blast helmet]] and [[Blast vest - Legends|vest]] from the dead body of an [[Unidentified Imperial soldier (Kal'Shebbol)|Imperial trooper]], one of many whom Sarne left behind to defend his palace while the Moff fled the planet.[^tdc-2] With Sarne ousted from Kal'Shebbol, the New Republic authorized the [[CR90 corvette - Legends|CR90 corvette]] *[[FarStar]]* to travel into the Kathol [[Sector - Legends|sector]] to [[DarkStryder Campaign|track down]] the rogue Moff.[^tsb-3] However, due to a lack of available manpower, the New Republic was forced to recruit from Kal'Shebbol's civilian population to crew the [[Starship - Legends|ship]]. Eager to get even with the warlord, Lagor signed up for the mission by claiming to have been one of the Moff's [[Politics - Legends|political]] prisoners. He was accepted and assigned as one of the [[Corvette - Legends|corvette's]] [[Heavy weapon specialist|heavy weapons specialists]]. During the [[Standard month - Legends|months]]-long mission, Lagor had the habit of trying to get himself assigned to ground missions as "firepower support" so that he could shoot at something.[^tdc-2]
+When the New Republic liberated Kal'Shebbol, elements of [[Katarn Commandos|Page's Commandos]] released [[Prisoner - Legends|prisoners]] from the dungeons during the battle while searching for a New Republic operative, a [[Wookiee - Legends|Wookiee]] by the name of [[Lofryyhn]].[^tsb-3] Freed from his cell, Lagor escaped the facility, pausing only to acquire the [[Blast helmet - Legends|blast helmet]] and [[Blast vest - Legends|vest]] from the dead body of an [[Unidentified Imperial soldier (Kal'Shebbol)|Imperial trooper]], one of many whom Sarne left behind to defend his palace while the Moff fled the planet.[^tdc-1] With Sarne ousted from Kal'Shebbol, the New Republic authorized the [[CR90 corvette - Legends|CR90 corvette]] *[[FarStar]]* to travel into the Kathol [[Sector - Legends|sector]] to [[DarkStryder Campaign|track down]] the rogue Moff.[^tsb-3] However, due to a lack of available manpower, the New Republic was forced to recruit from Kal'Shebbol's civilian population to crew the [[Starship - Legends|ship]]. Eager to get even with the warlord, Lagor signed up for the mission by claiming to have been one of the Moff's [[Politics - Legends|political]] prisoners. He was accepted and assigned as one of the [[Corvette - Legends|corvette's]] [[Heavy weapon specialist|heavy weapons specialists]]. During the [[Standard month - Legends|months]]-long mission, Lagor had the habit of trying to get himself assigned to ground missions as "firepower support" so that he could shoot at something.[^tdc-1]
 
-Due to his imprisonment, Lagor had developed a hatred for Sarne and, by extension, all Imperials. Many of the crew feared that he would focus his wrath on [[Jessa Dajus]], a former member of Sarne's [[Moff Sarne's forces|forces]] who was part of the corvette's command staff, as she openly wore her [[Imperial military uniforms - Legends|Imperial uniform]] while on duty. However, the Aqualish was afraid that Dajus knew the real reason he had been in the detention cells, and did not want that information spreading to the rest of the crew for fear that they would eject him from an [[Airlock - Legends|airlock]]. As a result, he deliberately avoided Dajus.[^tdc-2]
+Due to his imprisonment, Lagor had developed a hatred for Sarne and, by extension, all Imperials. Many of the crew feared that he would focus his wrath on [[Jessa Dajus]], a former member of Sarne's [[Moff Sarne's forces|forces]] who was part of the corvette's command staff, as she openly wore her [[Imperial military uniforms - Legends|Imperial uniform]] while on duty. However, the Aqualish was afraid that Dajus knew the real reason he had been in the detention cells, and did not want that information spreading to the rest of the crew for fear that they would eject him from an [[Airlock - Legends|airlock]]. As a result, he deliberately avoided Dajus.[^tdc-1]
 
 As the *FarStar* neared the end of its mission, the crew landed on the planet [[Kathol (disambiguation)|Kathol]]. While attempting to rally the native [[Yapi]] against the combined might of Sarne's Imperial forces and the [[DarkStryder]], a [[Bioengineering - Legends|bio-engineered]] lifeform ruling the planet, members of the crew were invited to take a [[Test]] to prove their worth. The Test consisted of six jars—five empty and one containing a captive [[Maoi]]—placed in a ten-[[Meter - Legends|meter]]-deep pit. The candidate, armed only with a [[Club - Legends|club]], had to smash at least two of the jars without releasing the Maoi, an amorphous lifeform that attacked prey by assaulting the face, then slithering down the assailant's [[Throat - Legends|throat]] to devour their internal organs. If the Maoi was released, then the candidate failed the Test and usually died from the Maoi's attack unless they were able to escape or subdue the creature. Lagor was one of several crew members who was considered as a potential candidate to take the Test to secure the assistance of the Yapi in the subsequent [[Battle of Kathol System|battle]] that saw the end of both Sarne and the DarkStryder.[^e-4]
 
 ## Personality and traits
 
-An Aqualish, Unda Lagor[^tdc-2] was a member of the Quara [[Species - Legends|subspecies]], possessing five-fingered [[Limb - Legends|hands]].[^Visual-1] Lagor had [[Color - Legends|tan]] skin, [[Color - Legends|black]] [[Eye - Legends|eyes]], and tufts of white facial [[Hair - Legends|hair]]. He was an antagonistic individual who took pleasure in inciting violence or murdering others and was often irritable if he had not "done good death." Following his imprisonment in Moff Sarne's dungeons, Lagor harbored a vengeance against Sarne and, by extension, any other Imperial he encountered. The Aqualish used bullying tactics to get his own way, although he was afraid that his targets would join forces and seek their revenge on him.[^tdc-2]
+An Aqualish, Unda Lagor[^tdc-1] was a member of the Quara [[Species - Legends|subspecies]], possessing five-fingered [[Limb - Legends|hands]].[^Visual-2] Lagor had [[Color - Legends|tan]] skin, [[Color - Legends|black]] [[Eye - Legends|eyes]], and tufts of white facial [[Hair - Legends|hair]]. He was an antagonistic individual who took pleasure in inciting violence or murdering others and was often irritable if he had not "done good death." Following his imprisonment in Moff Sarne's dungeons, Lagor harbored a vengeance against Sarne and, by extension, any other Imperial he encountered. The Aqualish used bullying tactics to get his own way, although he was afraid that his targets would join forces and seek their revenge on him.[^tdc-1]
 
 ## Equipment
 
-Lagor was never far away from his preferred weapon, a [[Light repeating blaster - Legends|light repeating blaster]], and often carried it slung over his shoulder. However, he was fond of turning around and whacking others with it, seemingly by accident. He was also trained in blaster [[Artillery - Legends|artillery]], vehicle-mounted weapons, and [[Melee weapon - Legends|melee combat]]. He could drive [[Repulsorlift - Legends|repulsorlift]] vehicles. During Lagor's assignment on the *FarStar*, he wore the blast [[Armor - Legends|helmet]] and vest that he had taken from the corpse of a dead Imperial soldier during his escape from the detention cells.[^tdc-2]
+Lagor was never far away from his preferred weapon, a [[Light repeating blaster - Legends|light repeating blaster]], and often carried it slung over his shoulder. However, he was fond of turning around and whacking others with it, seemingly by accident. He was also trained in blaster [[Artillery - Legends|artillery]], vehicle-mounted weapons, and [[Melee weapon - Legends|melee combat]]. He could drive [[Repulsorlift - Legends|repulsorlift]] vehicles. During Lagor's assignment on the *FarStar*, he wore the blast [[Armor - Legends|helmet]] and vest that he had taken from the corpse of a dead Imperial soldier during his escape from the detention cells.[^tdc-1]
 
 ## Behind the scenes
 
@@ -78,8 +78,8 @@ Unda Lagor was created for *[[The DarkStryder Campaign]]*, a multi-book adventur
 
 ## Notes and references
 
-[^Visual-1]: The image of Unda Lagor from *[[The DarkStryder Campaign]]* clearly shows that he possesses hands with five fingers, indicating that he is of the [[Quara - Legends|Quara]] subspecies, as established in the *[[Ultimate Alien Anthology]]*.
-[^tdc-2]: *[[The DarkStryder Campaign]]*
+[^tdc-1]: *[[The DarkStryder Campaign]]*
+[^Visual-2]: The image of Unda Lagor from *[[The DarkStryder Campaign]]* clearly shows that he possesses hands with five fingers, indicating that he is of the [[Quara - Legends|Quara]] subspecies, as established in the *[[Ultimate Alien Anthology]]*.
 [^tsb-3]: ![DSCheader|56](https://static.wikia.nocookie.net/starwars/images/0/03/DSCheader.png/revision/latest/scale-to-width-down/800) "[[The Saga Begins]]" — *[[The DarkStryder Campaign]]*
 [^e-4]: *[[Endgame]]*
 

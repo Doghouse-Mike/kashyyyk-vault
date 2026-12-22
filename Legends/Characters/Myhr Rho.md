@@ -4,8 +4,8 @@ aliases:
   - "Lion Man"
   - "Myhr"
 source: "https://starwars.fandom.com/wiki/Myhr_Rho"
-revision: 15872362
-archived: 2026-12-02
+revision: 15899234
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Cathar]]"
@@ -106,7 +106,7 @@ Giving the character the surname of "Rho," Dawe applied Myhr's name and story to
 - [What's the Story, Round 7](https://web.archive.org/web/20080608205917/https://www.starwars.com/databank/updates/news20060928.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20060928.html) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Myhr Rho - Behind the Scenes](https://web.archive.org/web/20081014181156/https://blogs.starwars.com/Yossarian/1) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/1) is defunct)
+   [Myhr Rho - Behind the Scenes](https://web.archive.org/web/20081014181156/https://blogs.starwars.com/yossarian/1) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/1) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 26|*Star Wars: The Official Starships & Vehicles Collection* 26]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: The Dune Sea]]
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
@@ -129,7 +129,7 @@ Giving the character the surname of "Rho," Dawe applied Myhr's name and story to
 [^nec-5]: *[[The New Essential Chronology]]*
 [^Vehicle-6]: [[Star Wars - The Official Starships & Vehicles Collection 26|*Star Wars: The Official Starships & Vehicles Collection* 26]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: The Dune Sea]]
 [^who-s-who-7]: [[The Star Wars Holiday Special Cantina - Who's Who|*The Star Wars Holiday Special* Cantina: Who's Who]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170707044749/https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend)) ([original link](https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend) is obsolete)
-[^blog-8]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Myhr Rho - Behind the Scenes](https://web.archive.org/web/20081014181156/https://blogs.starwars.com/Yossarian/1) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/1) is defunct)
+[^blog-8]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Myhr Rho - Behind the Scenes](https://web.archive.org/web/20081014181156/https://blogs.starwars.com/yossarian/1) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/1) is defunct)
 [^Starlog-9]: ![StarlogLogo|62](https://static.wikia.nocookie.net/starwars/images/d/db/StarlogLogo.png/revision/latest/scale-to-width-down/800) "[[Starlog (magazine)|'Star Wars' Invades TV]]" — [[Starlog (magazine)|*Starlog* 19]]
 [^ys-10]: *[[Star Wars - Yoda Stories|Star Wars: Yoda Stories]]*
 

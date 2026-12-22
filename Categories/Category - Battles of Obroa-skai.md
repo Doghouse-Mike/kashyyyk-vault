@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Obroa-skai"
+aliases:
+  - "Category:Battles of Obroa-skai"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Obroa-skai"
+revision: 8849296
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Inner Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Obroa-skai
+Battles, missions, conflicts, etc. on or around [[Obroa-skai - Legends|Obroa-skai]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

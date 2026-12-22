@@ -1,15 +1,27 @@
 ---
 title: "Category:Green lightsabers"
+aliases:
+  - "Category:Green lightsabers"
+source: "https://starwars.fandom.com/wiki/Category:Green_lightsabers"
+revision: 13252107
+archived: 2026-12-21
+categories:
+  - "[[Category - Personal lightsabers]]"
+kind: "Weapons"
+weapon_class: "Lightsabers"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Color|green]] [[Lightsaber|lightsabers]].
 
-# Green lightsabers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%AC%E1%83%95%E1%83%90%E1%83%9C%E1%83%94_%E1%83%A1%E1%83%98%E1%83%9C%E1%83%90%E1%83%97%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%AE%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ye%C5%9Fil_%C4%B1%C5%9F%C4%B1n_k%C4%B1l%C4%B1%C3%A7lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (120)
+## Pages in this category (124)
 
 - [[Adi Gallia's second lightsaber - Legends|Adi Gallia's second lightsaber/Legends]]
 - [[Agen Kolar's lightsaber]]
@@ -30,6 +42,8 @@ tags:
 - [[Bultar Swan's lightsaber]]
 - [[Bultar Swan's lightsaber - Legends|Bultar Swan's lightsaber/Legends]]
 - [[Cam's lightsaber]]
+- [[Category - Light green lightsabers|Category:Light green lightsabers]]
+- [[Category - Yellow-green lightsabers|Category:Yellow-green lightsabers]]
 - [[Cere Junda's lightsaber]]
 - [[Char-Ryl-Roy's lightsaber]]
 - [[Cin Drallig's lightsaber]]
@@ -45,6 +59,7 @@ tags:
 - [[Grandea's lightsaber]]
 - [[Gungi's lightsaber]]
 - [[Gungi's lightsaber - Legends|Gungi's lightsaber/Legends]]
+- [[Halagad Ventor's lightsaber]]
 - [[Halsey's lightsaber]]
 - [[Indara's lightsaber]]
 - [[Iskat Akaris' first lightsaber]]
@@ -70,6 +85,7 @@ tags:
 - [[Kit Fisto's lightsaber - Legends|Kit Fisto's lightsaber/Legends]]
 - [[Kith Kark's lightsaber]]
 - [[Klias Teradine's lightsaber]]
+- [[Klose Dall's lightsaber]]
 - [[Kol Skywalker's lightsaber]]
 - [[Kreel's lightsaber]]
 - [[Lah Kara's lightsaber]]

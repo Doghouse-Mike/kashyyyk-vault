@@ -3,8 +3,8 @@ title: "Centares system/Legends"
 aliases:
   - "Centares system/Legends"
 source: "https://starwars.fandom.com/wiki/Centares_system/Legends"
-revision: 15218082
-archived: 2026-12-02
+revision: 15895725
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems star systems]]"
   - "[[Category - Galactic Empire star systems]]"
@@ -45,17 +45,17 @@ tags:
 > | | |
 > |---|---|
 > | **Astrographical information** | |
-> | Region | • [[Mid Rim - Legends\|Mid Rim]]<br>• [[The Slice - Legends\|The Slice]][^Region-1] |
-> | Sector | [[Maldrood sector - Legends\|Maldrood sector]] |
-> | Grid square | R-7 |
-> | Suns | 1: [[Centares (star)\|Centares]] |
-> | Orbiting bodies | 1. [[Filo]]<br>• 1 moon<br>2. [[Ussuis]]<br>• 2 moons<br>3. [[Centares - Legends\|Centares]]<br>4. [[Qasqi]]<br>• 11 moons<br>5. [[Nizon]]<br>• 2 moons<br>6. [[Ithoon]]<br>• 3 moons<br>7. [[Far Qasqi]]<br>• 8 moons |
-> | Asteroids | [[Liotch]] [[Asteroid field - Legends\|asteroid belt]] |
-> | Trade routes | • [[Perlemian Trade Route - Legends\|Perlemian Trade Route]][^TEA-2]<br>• [[Triellus Trade Route - Legends\|Triellus Trade Route]][^TEA-2] |
+> | Region | • [[Mid Rim - Legends\|Mid Rim]][^TEA-1]<br>• [[The Slice - Legends\|The Slice]][^Region-2] |
+> | Sector | [[Maldrood sector - Legends\|Maldrood sector]][^tt-3] |
+> | Grid square | R-7[^TEA-1] |
+> | Suns | 1: [[Centares (star)\|Centares]][^tt-3] |
+> | Orbiting bodies | 1. [[Filo]][^tt-3]<br>• 1 moon[^tt-3]<br>2. [[Ussuis]][^tt-3]<br>• 2 moons[^tt-3]<br>3. [[Centares - Legends\|Centares]][^tt-3]<br>4. [[Qasqi]][^tt-3]<br>• 11 moons[^tt-3]<br>5. [[Nizon]][^tt-3]<br>• 2 moons[^tt-3]<br>6. [[Ithoon]][^tt-3]<br>• 3 moons[^tt-3]<br>7. [[Far Qasqi]][^tt-3]<br>• 8 moons[^tt-3] |
+> | Asteroids | [[Liotch]] [[Asteroid field - Legends\|asteroid belt]][^tt-3] |
+> | Trade routes | • [[Perlemian Trade Route - Legends\|Perlemian Trade Route]][^TEA-1]<br>• [[Triellus Trade Route - Legends\|Triellus Trade Route]][^TEA-1] |
 > | **Societal information** | |
-> | Affiliation | • [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^TEA-2]<br>• [[Galactic Empire - Legends\|Galactic Empire]] |
+> | Affiliation | • [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^TEA-1]<br>• [[Galactic Empire - Legends\|Galactic Empire]] |
 
-The **Centares system** was the last [[Star system - Legends|system]] on the [[Perlemian Trade Route - Legends|Perlemian Trade Route]] before entering the [[Outer Rim Territories - Legends|Outer Rim Territories]], and it contained the [[Planet - Legends|planet]] [[Centares - Legends|Centares]].[^TEA-2]
+The **Centares system** was the last [[Star system - Legends|system]] on the [[Perlemian Trade Route - Legends|Perlemian Trade Route]] before entering the [[Outer Rim Territories - Legends|Outer Rim Territories]], and it contained the [[Planet - Legends|planet]] [[Centares - Legends|Centares]].[^TEA-1]
 
 ## Appearances
 
@@ -69,8 +69,9 @@ The **Centares system** was the last [[Star system - Legends|system]] on the [[P
 
 ## Notes and references
 
-[^Region-1]: *[[The Essential Atlas]]* and its Client States and Miscellaneous Regions map define [[The Slice - Legends|the Slice]] as the portion of the galaxy between and including the [[Perlemian Trade Route - Legends|Perlemian Trade Route]] and [[Corellian Run - Legends|Corellian Run]].
-[^TEA-2]: *[[The Essential Atlas]]*
+[^TEA-1]: *[[The Essential Atlas]]*
+[^Region-2]: *[[The Essential Atlas]]* and its Client States and Miscellaneous Regions map define [[The Slice - Legends|the Slice]] as the portion of the galaxy between and including the [[Perlemian Trade Route - Legends|Perlemian Trade Route]] and [[Corellian Run - Legends|Corellian Run]].
+[^tt-3]: [[Triplet Threat]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20091223074847/http://www.wizards.com/default.asp?x=starwars/article/sw20040122threat)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20040122threat) is defunct)
 
 In other languages
 

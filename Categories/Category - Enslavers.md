@@ -1,15 +1,29 @@
 ---
 title: "Category:Enslavers"
+aliases:
+  - "Category:Enslavers"
+source: "https://starwars.fandom.com/wiki/Category:Enslavers"
+revision: 13384293
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+  - "[[Category - Slavery]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who engage in the [[Slavery|slave trade]].
 
-# Enslavers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Esclavistas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%90%E1%83%97%E1%83%9B%E1%83%A4%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:K%C3%B6le_tacirleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%86%D1%96)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (255)
+## Pages in this category (258)
 
 - [[Abrish]]
 - [[Acklay Chopper]]
@@ -40,6 +54,9 @@ tags:
 - [[Captain (individual)]]
 - [[Captain's stepfather]]
 - [[Cassius Nolath Rha]]
+- [[Category - Crucible members|Category:Crucible members]]
+- [[Category - Zygerrian Slave Empire members|Category:Zygerrian Slave Empire members]]
+- [[Charal]]
 - [[Chay Praysh]]
 - [[Chordak]]
 - [[Chrone]]

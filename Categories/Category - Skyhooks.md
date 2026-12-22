@@ -1,11 +1,20 @@
 ---
 title: "Category:Skyhooks"
+aliases:
+  - "Category:Skyhooks"
+source: "https://starwars.fandom.com/wiki/Category:Skyhooks"
+revision: 15623147
+archived: 2026-12-22
+categories:
+  - "[[Category - Orbital stations]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Skyhooks
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Ganchos_Celestiales)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Skyhooks)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Skyhooki)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

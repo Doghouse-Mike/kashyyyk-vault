@@ -1,11 +1,17 @@
 ---
 title: "Category:Tarro"
+aliases:
+  - "Category:Tarro"
+source: "https://starwars.fandom.com/wiki/Category:Tarro"
+revision: 5465056
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tarro
+This category is for [[Tarro]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

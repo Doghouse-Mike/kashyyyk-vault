@@ -1,8 +1,8 @@
 ---
 title: "BB-5"
 source: "https://starwars.fandom.com/wiki/BB-5"
-revision: 15685261
-archived: 2026-12-02
+revision: 15896032
+archived: 2026-12-21
 categories:
   - "[[Category - BB-wings]]"
   - "[[Category - Droids of the Alliance to Restore the Republic]]"
@@ -22,7 +22,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] BB-5
-> ![BB5|250](https://static.wikia.nocookie.net/starwars/images/5/54/BB5.png/revision/latest/scale-to-width-down/800)
+> ![BB5-PiecesOfThePast3|250](https://static.wikia.nocookie.net/starwars/images/3/31/BB5-PiecesOfThePast3.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

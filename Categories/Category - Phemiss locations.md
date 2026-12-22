@@ -1,11 +1,17 @@
 ---
 title: "Category:Phemiss locations"
+aliases:
+  - "Category:Phemiss locations"
+source: "https://starwars.fandom.com/wiki/Category:Phemiss_locations"
+revision: 9217185
+archived: 2026-12-22
+categories:
+  - "[[Category - New Plympto locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Phemiss locations
+This category is for all locations in the city of [[Phemiss]], the capital of [[New Plympto - Legends|New Plympto]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

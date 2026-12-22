@@ -1,8 +1,8 @@
 ---
 title: "Kuat (person)"
 source: "https://starwars.fandom.com/wiki/Kuat_(person)"
-revision: 15502580
-archived: 2026-12-02
+revision: 15899187
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Government figures]]"
@@ -79,6 +79,9 @@ Kuat often kept a pet [[Felinx - Legends|felinx]] as company. When he left the S
 - *[[The New Essential Guide to Characters]]*
 - [[The Official Star Wars Fact File 61|*The Official Star Wars Fact File* 61]] MES 1-2: Messenger Droids
 - *[[The New Essential Chronology]]*
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Onara Kuat - Behind the Scenes](https://web.archive.org/web/20061115052810/https://blogs.starwars.com/quentingeorge/1) — [[Darth NTM]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/quentingeorge/1) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

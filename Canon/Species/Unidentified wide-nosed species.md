@@ -1,8 +1,8 @@
 ---
 title: "Unidentified wide-nosed species"
 source: "https://starwars.fandom.com/wiki/Unidentified_wide-nosed_species"
-revision: 15197514
-archived: 2026-12-03
+revision: 15902717
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sentient species]]"
@@ -38,7 +38,7 @@ In [[2 BBY]], [[Unidentified senator 6|one member]] of this species served as a 
 
 ## Behind the scenes
 
-The species made their debut in the [[Welcome to the Rebellion|ninth episode]] of the [[Andor Season 2|second season]] of the television series *[[Star Wars - Andor|Star Wars: Andor]]*,[^Welcome-to-the-Rebellion-1] directed by [[Janus Metz]] and aired on [[May 6]], [[2025]][^Trailer-News-2]
+The species made their debut in the [[Welcome to the Rebellion|ninth episode]] of the [[Andor Season 2|second season]] of the television series *[[Star Wars - Andor|Star Wars: Andor]]*,[^Welcome-to-the-Rebellion-1] directed by [[Janus Metz]] and aired on [[May 6]], [[2025]].[^Trailer-News-2]
 
 ## Appearances
 

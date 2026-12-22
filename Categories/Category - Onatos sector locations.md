@@ -1,11 +1,18 @@
 ---
 title: "Category:Onatos sector locations"
+aliases:
+  - "Category:Onatos sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Onatos_sector_locations"
+revision: 15143842
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Onatos sector locations
+Locations in the [[Onatos sector - Legends|Onatos sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

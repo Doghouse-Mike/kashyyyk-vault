@@ -1,8 +1,8 @@
 ---
 title: "War on Quarzite"
 source: "https://starwars.fandom.com/wiki/War_on_Quarzite"
-revision: 15434807
-archived: 2026-12-03
+revision: 15900981
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Quarzite]]"
   - "[[Category - Canon articles]]"
@@ -21,7 +21,7 @@ tags:
 > |---|---|
 > | Concurrent | [[Clone Wars]][^Bounty-1] |
 > | Place | [[Quarzite]][^Galactic-Atlas-2] |
-> | Major battles | [[Safe cargo objective]][^Bounty-1] |
+> | Major battles | [[Job on Quarzite]][^Bounty-1] |
 
 The [[Kage Warriors]] waged constant,[^Inferno-Squad-3] nearly never-ending[^HC-46-4] **war** against the more dominant [[Belugan]] [[Species|species]] on their [[Homeworld|homeworld]] of [[Quarzite]][^Inferno-Squad-3] for control of the underground [[Crystal|crystal]] [[Cave|caverns]].[^Galactic-Atlas-2]
 
@@ -48,4 +48,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Guerra_en_Quarzite)
 
 - Related categories:
-- Battles of the War on Quarzite
+- [[Category - Battles of the War on Quarzite|Battles of the War on Quarzite]]

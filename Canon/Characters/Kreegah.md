@@ -1,8 +1,8 @@
 ---
 title: "Kreegah"
 source: "https://starwars.fandom.com/wiki/Kreegah"
-revision: 15679083
-archived: 2026-12-02
+revision: 15893760
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Fathiers]]"
@@ -41,7 +41,7 @@ Kreegah was mentioned in the novella "[[The Ride]]," written by [[John Jackson M
 
 [^Ride-1]: "[[The Ride]]" — *[[Canto Bight (novella collection)|Canto Bight]]*
 [^Date-2]: [4 Reasons *Canto Bight* Is an Essential Read](https://www.starwars.com/news/4-reasons-canto-bight-is-an-essential-read) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200217011936/https://www.starwars.com/news/4-reasons-canto-bight-is-an-essential-read)) states that the events of [[Canto Bight (novella collection)|*Canto Bight*]] take place a few [[Standard day|days]] before the events of [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[34 ABY]].
-[^Faraway-3]: [Star Wars: Canto Bight – "The Ride"](https://www.farawaypress.com/fiction/starwarscantobight) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20241229201002/https://www.farawaypress.com/fiction/starwarscantobight))
+[^Faraway-3]: [Star Wars: Canto Bight – "The Ride"](https://www.farawaypress.com/fiction/starwarscantobight) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20241229201002/https://www.farawaypress.com/fiction/starwarscantobight))
 
 In other languages
 

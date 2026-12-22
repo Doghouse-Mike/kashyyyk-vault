@@ -1,8 +1,8 @@
 ---
 title: "The Eye"
 source: "https://starwars.fandom.com/wiki/The_Eye"
-revision: 15796519
-archived: 2026-12-03
+revision: 15898775
+archived: 2026-12-21
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -169,7 +169,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - - [[Speeder]]     - [[Speeder bike]]       - [[74-Z speeder bike]] - [[Starship]]   - [[Freighter]]     - [[Box freighter]]       - [[Max-7 Rono box freighter]]   - [[Shuttle]]     - [[Abecederian line]]       - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]]   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]   - [[Transport]] (Mentioned only)   - [[Trawler]] |
+| - - [[Speeder]]     - [[Speeder bike]]       - 74-series speeder bike         - [[74-Z speeder bike]] - [[Starship]]   - [[Freighter]]     - [[Box freighter]]       - [[Max-7 Rono box freighter]]   - [[Shuttle]]     - [[Abecederian line]]       - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]]   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]   - [[Transport]] (Mentioned only)   - [[Trawler]] |
 | --- |
 
 Weapons and technology

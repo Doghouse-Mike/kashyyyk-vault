@@ -1,11 +1,16 @@
 ---
 title: "Category:Bryn & Gweith products"
+aliases:
+  - "Category:Bryn & Gweith products"
+source: "https://starwars.fandom.com/wiki/Category:Bryn_&_Gweith_products"
+revision: 10237053
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bryn & Gweith products
+This category is for products from [[Bryn & Gweith]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

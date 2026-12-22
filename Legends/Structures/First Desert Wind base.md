@@ -1,8 +1,8 @@
 ---
 title: "First Desert Wind base"
 source: "https://starwars.fandom.com/wiki/First_Desert_Wind_base"
-revision: 15878630
-archived: 2026-12-02
+revision: 15885423
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Military bases]]"
@@ -36,7 +36,7 @@ This **base** was located in the [[Dashta Mountains]] on the [[Planet - Legends|
 
 Fisto during the [[Clone Wars - Legends|Clone Wars]]
 
-Led by [[Jedi Master - Legends|Jedi Master]] [[Kit Fisto - Legends|Kit Fisto]], the squad first drove out the [[Cave spider|Cave spiders]] inhabating the cave. After [[Death - Legends|killing]] several of the spiders and driving the rest away, they claimed the cave as their own, reasoning that the other caves were just as likely to be infested. The following [[Standard day|day]], they welded together hundreds of preformed [[Durasteel - Legends|durasteel]] sections to create the nucleus of their command center.[^CD-2]
+Led by [[Jedi Master - Legends|Jedi Master]] [[Kit Fisto - Legends|Kit Fisto]], the squad first drove out the [[Cave spider|cave spiders]] inhabiting the cave. After [[Death - Legends|killing]] several of the spiders and driving the rest away, they claimed the cave as their own, reasoning that the other caves were just as likely to be infested. The following [[Standard day|day]], they welded together hundreds of preformed [[Durasteel - Legends|durasteel]] sections to create the nucleus of their command center.[^CD-2]
 
 Under the direction of [[Alpha-class Advanced Recon Commando|Alpha-class]] [[Advanced Recon Commando - Legends|Advanced Recon Commando]] [[Jangotat|Alpha-98]], the commandos used the base to train their new recruits of resistance fighters. The squad created obstacle courses for their training. Eventually, the remaining active members of the [[Terrorist - Legends|terrorist]] group [[Desert Wind]] arrived at the base, and the two groups merged after Fisto passed the test of [[The Guides]], which the Desert Wind considered holy.[^CD-2]
 

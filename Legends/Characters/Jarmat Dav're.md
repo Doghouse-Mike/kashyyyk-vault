@@ -3,14 +3,13 @@ title: "Jarmat Dav're"
 aliases:
   - "Renak Tivs"
 source: "https://starwars.fandom.com/wiki/Jarmat_Dav're"
-revision: 15349497
-archived: 2026-12-02
+revision: 15896938
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Shipwrights]]"
-  - "[[Category - Vehicle designers]]"
 continuity: "Legends"
 kind: "Characters"
 tags:

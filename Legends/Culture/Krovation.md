@@ -1,8 +1,10 @@
 ---
 title: "Krovation"
+aliases:
+  - "Krovatin"
 source: "https://starwars.fandom.com/wiki/Krovation"
-revision: 15884452
-archived: 2026-12-02
+revision: 15888069
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sports]]"
@@ -17,9 +19,13 @@ tags:
 > ―Astri Oddo and Obi-Wan Kenobi
 >
 
-**Krovation** was a type of sport that involved two teams vying with poles on a field.[^dg-1]
+**Krovation**, or **krovatin**, was a type of sport that involved two teams vying with poles on a field.[^dg-1]
 
 In [[27 BBY - Legends|27 BBY]], it was one of the sports included in the [[Galactic Games - Legends|Galactic Games]] held on the [[Planet - Legends|planet]] [[Euceron]].[^dg-1]
+
+## Behind the scenes
+
+The sport's name was spelled both "krovation" and "krovatin" in the novel *[[Jedi Quest - The Dangerous Games|Jedi Quest: The Dangerous Games]]*, with no clarification as to which spelling was correct.[^dg-1]
 
 ## Appearances
 

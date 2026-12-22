@@ -1,11 +1,24 @@
 ---
 title: "Category:Ho'Din"
+aliases:
+  - "Category:Ho'Din"
+source: "https://starwars.fandom.com/wiki/Category:Ho'Din"
+revision: 15355969
+archived: 2026-12-21
+categories:
+  - "[[Category - Ho'Din culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Ho'Din - Legends|Ho'Din]] species.
 
-# Ho'Din
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Ho%27Din)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%9D%27%E1%83%93%E1%83%98%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Ho%27Din)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Aurilia residents"
+aliases:
+  - "Category:Aurilia residents"
+source: "https://starwars.fandom.com/wiki/Category:Aurilia_residents"
+revision: 12045257
+archived: 2026-12-21
+categories:
+  - "[[Category - Dathomir residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Aurilia residents
+This category is for individuals who were living or present in [[Aurilia]] on [[Dathomir - Legends|Dathomir]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

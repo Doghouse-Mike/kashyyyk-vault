@@ -1,0 +1,14 @@
+---
+title: "Category:Screenshots of social media posts by Luke Fisher"
+aliases:
+  - "Category:Screenshots of social media posts by Luke Fisher"
+source: "https://starwars.fandom.com/wiki/Category:Screenshots_of_social_media_posts_by_Luke_Fisher"
+revision: 14083408
+archived: 2026-12-22
+categories:
+  - "[[Category - Screenshots of social media posts by author]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+This category is for screenshots of social media posts by [[Luke Fisher]].

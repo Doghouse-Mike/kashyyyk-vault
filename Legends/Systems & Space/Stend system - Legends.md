@@ -3,8 +3,8 @@ title: "Stend system/Legends"
 aliases:
   - "Stend system/Legends"
 source: "https://starwars.fandom.com/wiki/Stend_system/Legends"
-revision: 15788705
-archived: 2026-12-03
+revision: 15898020
+archived: 2026-12-21
 categories:
   - "[[Category - Juris sector locations]]"
   - "[[Category - Legends articles]]"
@@ -109,7 +109,8 @@ The Stend system was first depicted in illustrations of Stend VI's night skies i
 
 ## Appearances
 
-- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct) (First appearance) (First identified as Stend system)
+- [[Operation - Clodhopper|Operation: Clodhopper Part III: Accelerated Departure]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223014641/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3) is defunct) (First appearance) (First identified as Stend system)
+- [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct)
 
 ## Sources
 

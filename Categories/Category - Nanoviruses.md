@@ -1,11 +1,15 @@
 ---
 title: "Category:Nanoviruses"
+aliases:
+  - "Category:Nanoviruses"
+source: "https://starwars.fandom.com/wiki/Category:Nanoviruses"
+revision: 8800151
+archived: 2026-12-22
+categories:
+  - "[[Category - Viruses]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nanoviruses
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

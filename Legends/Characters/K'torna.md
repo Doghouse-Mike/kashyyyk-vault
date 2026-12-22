@@ -1,8 +1,8 @@
 ---
 title: "K'torna"
 source: "https://starwars.fandom.com/wiki/K'torna"
-revision: 15523924
-archived: 2026-12-02
+revision: 15891015
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -18,7 +18,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Ultrastellar Aesthetic Consultancy]][^Strongholds-1] |
 
-**K'torna** was an individual who held the position of Aeesthetic Consultant with [[Ultrastellar Aesthetic Consultancy]], a interior decorating company active during the [[Galactic War]].[^Strongholds-1]
+**K'torna** was an individual who held the position of Aesthetic Consultant with [[Ultrastellar Aesthetic Consultancy]], an interior decorating company active during the [[Galactic War]].[^Strongholds-1]
 
 ## Appearances
 

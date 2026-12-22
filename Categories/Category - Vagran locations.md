@@ -1,11 +1,18 @@
 ---
 title: "Category:Vagran locations"
+aliases:
+  - "Category:Vagran locations"
+source: "https://starwars.fandom.com/wiki/Category:Vagran_locations"
+revision: 14928378
+archived: 2026-12-22
+categories:
+  - "[[Category - Corellian sector locations (2)]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vagran locations
+Locations on [[Vagran]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

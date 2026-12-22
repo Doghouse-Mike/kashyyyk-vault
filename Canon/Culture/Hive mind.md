@@ -3,8 +3,8 @@ title: "Hive mind"
 aliases:
   - "Hive-mind"
 source: "https://starwars.fandom.com/wiki/Hive_mind"
-revision: 15813202
-archived: 2026-12-02
+revision: 15900862
+archived: 2026-12-21
 categories:
   - "[[Category - Biological phenomena]]"
   - "[[Category - Canon articles]]"
@@ -23,7 +23,7 @@ tags:
 > ―[[Bandit Billie]]
 >
 
-A **hive mind** was a unified consciousness formed by a number of individuals, the resulting consciousness exerting control over its constituent members. [[Species]] that naturally featured hive minds included the [[Taurill]][^Smuggler-s-Guide-1] and the [[T'zaki]].[^Master-Apprentice-2]
+A **hive mind** was a unified consciousness formed by a number of individuals, the resulting consciousness exerting control over its constituent members. [[Species]] that naturally featured hive minds included the [[Taurill]][^Smuggler-s-Guide-1] and the [[T'zaki]].[^Master-Apprentice-2] In [[22 BBY]],[^Geonosis-Date-3] a group of [[Jedi]] [[Padawan|Padawans]] and their masters [[First Battle of Geonosis|dispatched]] to the [[Planet|planet]] [[Geonosis]] were briefed on how the hive mind there worked.[^IRRB-4]
 
 ## Appearances
 
@@ -45,6 +45,7 @@ A **hive mind** was a unified consciousness formed by a number of individuals, t
 
 ## Sources
 
+- [[Star Wars - Build Your Own R2-D2 42|*Star Wars: Build Your Own R2-D2* 42]] [[Droid Directory|Droid Directory: DUM-series Pit Droids]] (First mentioned)
 - *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*
 - "[[Database]]" — [[Star Wars - Das offizielle Magazin 95|*Star Wars - Das offizielle Magazin* 95]]
 - *[[Star Wars - Timelines|Star Wars: Timelines]]*
@@ -55,6 +56,8 @@ A **hive mind** was a unified consciousness formed by a number of individuals, t
 
 [^Smuggler-s-Guide-1]: *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*
 [^Master-Apprentice-2]: *[[Master & Apprentice]]*
+[^Geonosis-Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[First Battle of Geonosis]] to [[22 BBY]].
+[^IRRB-4]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
 
 In other languages
 

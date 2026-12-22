@@ -4,10 +4,11 @@ aliases:
   - "Sensor beacon/Legends"
   - "Perimeter marker"
 source: "https://starwars.fandom.com/wiki/Sensor_beacon/Legends"
-revision: 15784707
-archived: 2026-12-03
+revision: 15895990
+archived: 2026-12-21
 categories:
   - "[[Category - Alarm systems]]"
+  - "[[Category - Beacon types]]"
   - "[[Category - Emplacement sensors]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Motion sensors]]"

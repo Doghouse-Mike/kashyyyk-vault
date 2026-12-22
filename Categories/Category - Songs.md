@@ -1,15 +1,26 @@
 ---
 title: "Category:Songs"
+aliases:
+  - "Category:Songs"
+source: "https://starwars.fandom.com/wiki/Category:Songs"
+revision: 13612906
+archived: 2026-12-22
+categories:
+  - "[[Category - Musical compositions]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **in-universe** songs and other lyrical musical compositions.
 
-# Songs
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Canciones)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%98%E1%83%9B%E1%83%A6%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E6%A5%BD%E6%9B%B2)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (198)
+## Pages in this category (204)
 
 - [[11011101 2]]
 - [[A Speeder Bike Built for Two]]
@@ -32,6 +43,12 @@ tags:
 - [[By the Banks of the Warm, Pink Z'gag]]
 - [[Carbines in the Wind]]
 - [[Carve Your Name in My Heart]]
+- [[Category - Ballads|Category:Ballads]]
+- [[Category - Lullabies and nursery rhymes|Category:Lullabies and nursery rhymes]]
+- [[Category - Mandalorian chants and songs|Category:Mandalorian chants and songs]]
+- [[Category - Patriotic and military songs|Category:Patriotic and military songs]]
+- [[Category - Religious songs|Category:Religious songs]]
+- [[Category - Songs by artist|Category:Songs by artist]]
 - [[Chandrilan Betrothal Song]]
 - [[Chicken in the Pot]]
 - [[Cold Midnight]]

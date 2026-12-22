@@ -1,11 +1,17 @@
 ---
 title: "Category:New Republic awards"
+aliases:
+  - "Category:New Republic awards"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_awards"
+revision: 12183554
+archived: 2026-12-22
+categories:
+  - "[[Category - Awards]]"
+  - "[[Category - Culture of the New Republic]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# New Republic awards
+These were decorations awarded by the [[New Republic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

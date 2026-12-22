@@ -1,13 +1,13 @@
 ---
 title: "Skia Ro"
 source: "https://starwars.fandom.com/wiki/Skia_Ro"
-revision: 15410472
-archived: 2026-12-03
+revision: 15906608
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with she - her pronouns]]"
   - "[[Category - Jedi Masters of the Jedi Order]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Rutian Twi'leks]]"
 skin_color:
   - "Blue"
@@ -22,14 +22,14 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Twi'lek]] ([[Rutian]])[^Revenge-1] |
+> | Species | [[Twi'lek - Legends\|Twi'Lek]] ([[Rutian - Legends\|Rutian]])[^Revenge-1] |
 > | Pronouns | She/her[^Revenge-1] |
 > | Skin color | Blue[^Revenge-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Jedi Order]][^Revenge-1] |
-> | Apprentices | • [[B'etoni]] ([[Padawan]])[^Revenge-1]<br>• Dan ([[Padawan]])[^Revenge-1]<br>• [[Noody Pu]] ([[Padawan]])[^Revenge-1]<br>• I'gork Faul ([[Padawan]])[^Revenge-1]<br>• [[Christina Starspeeder]] ([[Padawan]])[^Revenge-1] |
+> | Affiliation(s) | [[Jedi Order - Legends\|Jedi Order]][^Revenge-1] |
+> | Apprentices | • [[B'etoni]] ([[Padawan - Legends\|Padawan]])[^Revenge-1]<br>• Dan ([[Padawan - Legends\|Padawan]]\])[^Revenge-1]<br>• [[Noody Pu]] ([[Padawan - Legends\|Padawan]])[^Revenge-1]<br>• I'gork Faul ([[Padawan - Legends\|Padawan]])[^Revenge-1]<br>• [[Christina Starspeeder]] ([[Padawan - Legends\|Padawan]])[^Revenge-1] |
 
-**Skia Ro** was a [[Twi'lek]] [[Jedi Master]] of the [[Jedi Order]].[^Revenge-1]
+**Skia Ro** was a [[Twi'lek - Legends|Twi'lek]] [[Jedi Master - Legends|Jedi Master]] of the [[Jedi Order - Legends|Jedi Order]].[^Revenge-1]
 
 ## Appearances
 

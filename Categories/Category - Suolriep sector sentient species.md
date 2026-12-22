@@ -1,11 +1,17 @@
 ---
 title: "Category:Suolriep sector sentient species"
+aliases:
+  - "Category:Suolriep sector sentient species"
+source: "https://starwars.fandom.com/wiki/Category:Suolriep_sector_sentient_species"
+revision: 14795300
+archived: 2026-12-22
+categories:
+  - "[[Category - Outer Rim Territories sentient species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Suolriep sector sentient species
+This category is for [[Sentience|sentient]] [[Species|species]] from the [[Suolriep sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

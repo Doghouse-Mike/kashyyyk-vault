@@ -4,8 +4,8 @@ aliases:
   - "Betaplastoid"
   - "Composite Betaplast"
 source: "https://starwars.fandom.com/wiki/Betaplast"
-revision: 15809656
-archived: 2026-12-02
+revision: 15891364
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Substances]]"
@@ -35,6 +35,7 @@ Betaplast was also used in the neck guards and armored collars of the members of
 ### Non-canon appearances
 
 - *[[Roblox]]*
+- *[[Disney Infinity 3.0]]*
 - *[[Star Wars - Droid Tycoon|Star Wars: Droid Tycoon]]* in *[[Fortnite]]*
 
 ## Sources

@@ -1,11 +1,17 @@
 ---
 title: "Category:Muttani"
+aliases:
+  - "Category:Muttani"
+source: "https://starwars.fandom.com/wiki/Category:Muttani"
+revision: 7674878
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Muttani
+This category is for [[Muttani]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

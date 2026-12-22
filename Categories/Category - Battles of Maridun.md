@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Maridun"
+aliases:
+  - "Category:Battles of Maridun"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Maridun"
+revision: 12340711
+archived: 2026-12-21
+categories:
+  - "[[Category - Amani culture]]"
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Rolion sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Maridun
+Battles, missions, conflicts, etc. on or around [[Maridun - Legends|Maridun]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

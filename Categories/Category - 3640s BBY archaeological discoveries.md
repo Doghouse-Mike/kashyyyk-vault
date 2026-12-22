@@ -1,16 +1,24 @@
 ---
 title: "Category:3640s BBY archaeological discoveries"
+aliases:
+  - "Category:3640s BBY archaeological discoveries"
+source: "https://starwars.fandom.com/wiki/Category:3640s_BBY_archaeological_discoveries"
+revision: 13605535
+archived: 2026-12-21
+categories:
+  - "[[Category - 3600s BBY archaeological discoveries]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 3640s BBY archaeological discoveries
+This category is for **[[Archaeology - Legends|archaeological]] discoveries** of the 3640s [[Galactic Standard Calendar|BBY]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (22)
+## Pages in this category (25)
 
+- [[Category - 3640 BBY archaeological discoveries|Category:3640 BBY archaeological discoveries]]
+- [[Category - 3641 BBY archaeological discoveries|Category:3641 BBY archaeological discoveries]]
+- [[Category - 3643 BBY archaeological discoveries|Category:3643 BBY archaeological discoveries]]
 - [[Clak'dor V prison colony]]
 - [[Dathka Graush's fortress]]
 - [[Denbalen fleet]]

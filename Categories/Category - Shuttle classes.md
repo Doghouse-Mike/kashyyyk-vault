@@ -1,15 +1,26 @@
 ---
 title: "Category:Shuttle classes"
+aliases:
+  - "Category:Shuttle classes"
+source: "https://starwars.fandom.com/wiki/Category:Shuttle_classes"
+revision: 15651184
+archived: 2026-12-22
+categories:
+  - "[[Category - Transport classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Shuttle|shuttle]] classes.
 
-# Shuttle classes
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_lanzaderas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%A5%E1%83%9D%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Mekik_s%C4%B1n%C4%B1flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (165)
+## Pages in this category (168)
 
 - [['Quick Ship' Shuttle|"Quick Ship" Shuttle]]
 - [[3B]]
@@ -35,6 +46,9 @@ tags:
 - [[Builder shuttle]]
 - [[Bus pod]]
 - [[Cargo shuttle]]
+- [[Category - Abecederian line|Category:Abecederian line]]
+- [[Category - Assault shuttle classes|Category:Assault shuttle classes]]
+- [[Category - Cargo shuttle classes|Category:Cargo shuttle classes]]
 - [[Chiss long-range shuttle]]
 - [[Chiss shuttle]]
 - [[Class type B - Legends|Class type B/Legends]]

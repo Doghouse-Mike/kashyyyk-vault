@@ -1,11 +1,19 @@
 ---
 title: "Category:Media occupations"
+aliases:
+  - "Category:Media occupations"
+source: "https://starwars.fandom.com/wiki/Category:Media_occupations"
+revision: 14679343
+archived: 2026-12-22
+categories:
+  - "[[Category - Occupations by type]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Media occupations
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Medya_meslekleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

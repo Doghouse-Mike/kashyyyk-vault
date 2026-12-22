@@ -1,11 +1,24 @@
 ---
 title: "Category:Endor locations"
+aliases:
+  - "Category:Endor locations"
+source: "https://starwars.fandom.com/wiki/Category:Endor_locations"
+revision: 15571214
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture of Endor]]"
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Zuma sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Endor - Legends|Forest Moon of Endor]].
 
-# Endor locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Gegenden_auf_Endor)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%9C%E1%83%93%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

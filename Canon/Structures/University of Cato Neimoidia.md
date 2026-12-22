@@ -1,8 +1,8 @@
 ---
 title: "University of Cato Neimoidia"
 source: "https://starwars.fandom.com/wiki/University_of_Cato_Neimoidia"
-revision: 15322240
-archived: 2026-12-03
+revision: 15893814
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cato Neimoidia locations]]"

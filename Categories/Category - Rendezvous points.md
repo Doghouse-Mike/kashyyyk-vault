@@ -1,11 +1,17 @@
 ---
 title: "Category:Rendezvous points"
+aliases:
+  - "Category:Rendezvous points"
+source: "https://starwars.fandom.com/wiki/Category:Rendezvous_points"
+revision: 15162827
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by type]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rendezvous points
+This category is for **rendezvous points**, alternatively known as **Muster Points**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

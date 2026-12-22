@@ -1,11 +1,16 @@
 ---
 title: "Category:Jedi writings about the force"
+aliases:
+  - "Category:Jedi writings about the force"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_writings_about_the_force"
+revision: 13603834
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi writings]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jedi writings about the force
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

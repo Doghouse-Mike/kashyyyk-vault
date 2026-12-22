@@ -5,8 +5,8 @@ aliases:
   - "Quest of the Jedi"
   - "Star Wars: The High Republic: Quest of the Jedi"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures:_Quest_of_the_Jedi"
-revision: 15288865
-archived: 2026-12-03
+revision: 15906511
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -24,6 +24,7 @@ tags:
 > | **Attribution information** | |
 > | Writer | [[Claudia Gray]][^Dark-Horse-1] |
 > | Penciller | [[Fico Ossio]][^Dark-Horse-1] |
+> | Letterer | • [[Tyler Smith]]<br>• [[Jimmy Betancourt]] |
 > | Colorist | [[Sebastian Cheng]][^Dark-Horse-1] |
 > | Cover artist | [[Tom Fowler]][^Dark-Horse-1] |
 > | **Publication information** | |

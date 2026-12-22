@@ -1,8 +1,8 @@
 ---
 title: "Naare's lightsaber"
 source: "https://starwars.fandom.com/wiki/Naare's_lightsaber"
-revision: 15686853
-archived: 2026-12-02
+revision: 15900829
+archived: 2026-12-21
 categories:
   - "[[Category - LEGO content]]"
   - "[[Category - Non-canon articles]]"
@@ -67,7 +67,7 @@ Following a [[Mission to Hoth (Kyber Saber)|skirmish]] involving the Freemakers'
 
 Naare later brought the Sith lightsaber when she and Graballa's forces when to ambush Rowan's older brother Zander and older sister [[Kordi Freemaker - LEGO|Kordi Freemaker]] at the [[Freemaker Salvage and Repair|Freemaker Garage]] aboard [[The Wheel#Behind the scenes|the Wheel]]. She was about to torture Zander and Kordi with her lightsaber when Rowan returned with Roger and engaged her in a lightsaber duel. Despite Rowan's improved lightsaber skills, Naare still managed to steal Roger's head. After overpowering the Freemakers, she used her Force powers to drive out Graballa and his henchmen.[^DOD-8]
 
-Naare then reforged the Kyber Saber and [[Skirmish on Coruscant (Kyber Saber)|launched]] an attack on the galactic [[Capital|capital]] of [[Coruscant]] in a failed bid to overthrow Palpatine. After Rowan Freemaker used the Force to summon the Kyber Saber out of her hands, Naare ignited her Sith lightsaber. Rowan used the Kyber Saber to build several walls but Naare sliced through them with her Sith lightsaber. However, Rowan used the Kyber Saber to summon debris which enveloped Naare, causing her to drop her lightsaber. Ultimately, Rowan decided not to kill her and fled with the stolen Kyber Saber.[^ROTKS-9]
+Naare then reforged the Kyber Saber and [[Clash on Coruscant - LEGO|launched]] an attack on the galactic [[Capital|capital]] of [[Coruscant]] in a failed bid to overthrow Palpatine. After Rowan Freemaker used the Force to summon the Kyber Saber out of her hands, Naare ignited her Sith lightsaber. Rowan used the Kyber Saber to build several walls but Naare sliced through them with her Sith lightsaber. However, Rowan used the Kyber Saber to summon debris which enveloped Naare, causing her to drop her lightsaber. Ultimately, Rowan decided not to kill her and fled with the stolen Kyber Saber.[^ROTKS-9]
 
 ## Behind the scenes
 

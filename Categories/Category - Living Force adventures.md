@@ -1,15 +1,24 @@
 ---
 title: "Category:Living Force adventures"
+aliases:
+  - "Category:Living Force adventures"
+source: "https://starwars.fandom.com/wiki/Category:Living_Force_adventures"
+revision: 14241126
+archived: 2026-12-22
+categories:
+  - "[[Category - Wizards of the Coast adventures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Star Wars d20 adventures set during the [[Living Force (roleplaying campaign)|Living Force campaign]] which was run by the [[RPGA]].
 
-# Living Force adventures
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Living_Force-%E1%83%98%E1%83%A1_%E1%83%97%E1%83%90%E1%83%95%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%A1%E1%83%90%E1%83%95%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (104)
+## Pages in this category (105)
 
 - [[A Mon Alone]]
 - [[Alliance of Strangers]]
@@ -39,6 +48,7 @@ tags:
 - [[Broken Orbits - Depths of Dorumaa|Broken Orbits: Depths of Dorumaa]]
 - [[Broken Orbits - Something Uffel|Broken Orbits: Something Uffel]]
 - [[Broken Orbits - Tilnes Rising|Broken Orbits: Tilnes Rising]]
+- [[Category - Living Force interactive adventures|Category:Living Force interactive adventures]]
 - [[Clouds of Genarius trilogy]]
 - [[Clouds of Genarius - Clouded Paths|Clouds of Genarius: Clouded Paths]]
 - [[Clouds of Genarius - Head in the Clouds|Clouds of Genarius: Head in the Clouds]]

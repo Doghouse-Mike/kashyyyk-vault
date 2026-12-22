@@ -3,8 +3,8 @@ title: "Baronial-class yacht"
 aliases:
   - "Baronial-class Yacht"
 source: "https://starwars.fandom.com/wiki/Baronial-class_yacht"
-revision: 14970117
-archived: 2026-12-02
+revision: 15893605
+archived: 2026-12-21
 categories:
   - "[[Category - Eleaor Propulsion products]]"
   - "[[Category - Legends articles]]"
@@ -71,7 +71,7 @@ The ***Baronial*-class [[Yacht - Legends|yacht]]** was a craft commissioned by t
 ## Notes and references
 
 [^KOTORCG-1]: *[[Knights of the Old Republic Campaign Guide]]*
-[^Faraway-KOTOR-Countdown-2-Just-Asked-Questions-The-Finale--2]: [KOTOR Countdown #2: Just-Asked-Questions, The Finale!](https://www.farawaypress.com/blog/2010/02/16/kotor-countdown-2-just-asked-questions) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200805132619/https://www.farawaypress.com/blog/2010/02/16/kotor-countdown-2-just-asked-questions))
+[^Faraway-KOTOR-Countdown-2-Just-Asked-Questions-The-Finale--2]: [KOTOR Countdown #2: Just-Asked-Questions, The Finale!](https://www.farawaypress.com/blog/2010/02/16/kotor-countdown-2-just-asked-questions) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200805132619/https://www.farawaypress.com/blog/2010/02/16/kotor-countdown-2-just-asked-questions))
 
 In other languages
 

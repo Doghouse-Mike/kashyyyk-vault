@@ -1,11 +1,20 @@
 ---
 title: "Category:Play-a-Sound"
+aliases:
+  - "Category:Play-a-Sound"
+source: "https://starwars.fandom.com/wiki/Category:Play-a-Sound"
+revision: 15397751
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon Young Readers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+**Play-a-Sound** books are a series of books with recorded sounds, published by [[Phoenix International Publications|Phoenix International Publications, Inc.]].
 
-# Play-a-Sound
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Play-a-Sound)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

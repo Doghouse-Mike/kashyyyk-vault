@@ -1,15 +1,22 @@
 ---
 title: "Category:Talus locations"
+aliases:
+  - "Category:Talus locations"
+source: "https://starwars.fandom.com/wiki/Category:Talus_locations"
+revision: 14928309
+archived: 2026-12-22
+categories:
+  - "[[Category - Corellian system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Talus locations
+Locations on the planet [[Talus - Legends|Talus]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (68)
+## Pages in this category (71)
 
 - [[A.C.L.O. office]]
 - [[Aa'kuan Champion's Cave]]
@@ -19,6 +26,9 @@ tags:
 - [[Aximia]]
 - [[Aximia River]]
 - [[Binayre Pirate Bunker]]
+- [[Category - Dearic locations|Category:Dearic locations]]
+- [[Category - Nashal locations|Category:Nashal locations]]
+- [[Category - Qaestar Town locations|Category:Qaestar Town locations]]
 - [[Chunker Bunker]]
 - [[Corellia University research outpost]]
 - [[Corteone Ocean]]

@@ -3,8 +3,8 @@ title: "Tualon Yaluna"
 aliases:
   - "Tualon"
 source: "https://starwars.fandom.com/wiki/Tualon_Yaluna"
-revision: 15821130
-archived: 2026-12-03
+revision: 15901013
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -12,6 +12,7 @@ categories:
   - "[[Category - Jedi Knights of the Jedi Order]]"
   - "[[Category - Jedi assault team members]]"
   - "[[Category - Males]]"
+  - "[[Category - Officers of Spider's company]]"
   - "[[Category - Slicers]]"
   - "[[Category - Twi'leks]]"
 homeworld:
@@ -110,7 +111,7 @@ After landing in the canyon, the group hiked towards it for several hours, then 
 
 ##### Nivar's death
 
-The next morning, Spider's scouts had discovered four enemy cannons at the rim of the canyon overlooking the factory. Nivar decided that the weapons would need to be taken out before they would be able to approach the facility and soon after, the Jedi scaled the two sides of the canyon while their clones stayed on the ground and covered their climb. However, after destroying one of the cannons on his side, Yaluna learned via the comms that Nivar had fallen during the climb. Akaris warned him to look out for granite slugs and killer birds on the way back down, but insisted that they take out the last two cannons before descending to the canyon floor to check on Nivar, who was being tended by the clones.
+The next morning, Spider's scouts had discovered four enemy cannons at the rim of the canyon overlooking the factory. Nivar decided that the weapons would need to be taken out before they would be able to approach the facility and soon after, the Jedi scaled the two sides of the canyon while their clones stayed on the ground and covered their climb. However, after destroying one of the cannons on his side, Yaluna learned via the comms that Nivar had fallen during the climb. Akaris warned him to look out for granite slugs and killer birds on the way back down, but insisted that they take out the last two cannons before descending to the canyon floor to check on Nivar, who was being tended by the clones.[^Rise-of-the-Red-Blade-1]
 
 They did so, and by the time they returned, Nivar was dead. Akaris explained that Nivar had accidentally disturbed the birds, which had attacked him. Yaluna was incredulous at the idea that Nivar would've simply let go and fallen until the [[Clone medic|clone medic]] mentioned that the physical evidence indicated that the birds were venomous and Nivar likely was paralyzed as he fell. With their former leader dead, Yaluna and Akaris decided to share joint command to see the rest of the mission through.[^Rise-of-the-Red-Blade-1]
 

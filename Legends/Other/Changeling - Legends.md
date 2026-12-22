@@ -7,8 +7,8 @@ aliases:
   - "Shapeshifter"
   - "Shapeshifting"
 source: "https://starwars.fandom.com/wiki/Changeling/Legends"
-revision: 15760478
-archived: 2026-12-02
+revision: 15891388
+archived: 2026-12-21
 categories:
   - "[[Category - Biological phenomena]]"
   - "[[Category - Legends articles]]"
@@ -59,6 +59,9 @@ Some beings were also able to [[Metamorphosis|transform]] through [[The Force - 
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
 - [[Aargau - For All Your Banking Needs|Aargau: For All Your Banking Needs]]: [Part 4: Checks, Balances, and Overdrafts](https://web.archive.org/web/20100118104303/http://www.wizards.com/default.asp?x=starwars/article/sw20030828aargau4) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030828aargau4) is defunct)
 - ["Creatures of Endor"](https://web.archive.org/web/20071028163315/https://www.starwars.com/kids/explore/eu/f20041123) on [[StarWars.com]]  ([original site](https://www.starwars.com/kids/explore/eu/f20041123) is defunct)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Ask Lobot]]" — [[Star Wars Insider 101|*Star Wars Insider* 101]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Zam Wesell)
 - [[Hiding in Plain Sight - Star Wars Shapeshifters|Hiding in Plain Sight: *Star Wars* Shapeshifters]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170716063832/https://www.starwars.com/news/hiding-in-plain-sight-star-wars-shapeshifters)) ([original link](https://www.starwars.com/news/hiding-in-plain-sight-star-wars-shapeshifters) is obsolete)
@@ -76,4 +79,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Zmiennokszta%C5%82tno%C5%9B%C4%87)
 
 - Related categories:
-- Shape-shifting sentient species
+- [[Category - Shape-shifting sentient species|Shape-shifting sentient species]]

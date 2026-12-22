@@ -1,15 +1,24 @@
 ---
 title: "Category:Writing systems"
+aliases:
+  - "Category:Writing systems"
+source: "https://starwars.fandom.com/wiki/Category:Writing_systems"
+revision: 11998431
+archived: 2026-12-22
+categories:
+  - "[[Category - Writing]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+A [[Writing - Legends|writing system]] is a system of visual symbols recorded on [[Flimsiplast - Legends|flimsiplast]] or another medium, used to represent elements expressible in language.
 
-# Writing systems
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%9B%E1%83%AC%E1%83%94%E1%83%A0%E1%83%9A%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (53)
+## Pages in this category (57)
 
 - [[Abednedish script]]
 - [[Abjad of the Azure Imperium]]
@@ -21,6 +30,10 @@ tags:
 - [[Botha]]
 - [[Calamarian]]
 - [[Carioglyph]]
+- [[Category - Alphabets|Category:Alphabets]]
+- [[Category - Ewok glyphs|Category:Ewok glyphs]]
+- [[Category - Hieroglyphic scripts|Category:Hieroglyphic scripts]]
+- [[Category - Logographic scripts|Category:Logographic scripts]]
 - [[Cerezian]]
 - [[Cheunh script]]
 - [[Common Sith]]

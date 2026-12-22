@@ -1,15 +1,30 @@
 ---
 title: "Category:Battle droids"
+aliases:
+  - "Category:Battle droids"
+source: "https://starwars.fandom.com/wiki/Category:Battle_droids"
+revision: 15198252
+archived: 2026-12-21
+categories:
+  - "[[Category - Class four droids]]"
+  - "[[Category - Droids by purpose]]"
+  - "[[Category - Soldiers]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Battle droids
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Kampfdroiden)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Droides_de_combate)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%9D_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Battle_Droids)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%90%E3%83%88%E3%83%AB%E3%83%BB%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E3%81%AE%E5%80%8B%E4%BD%93)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sava%C5%9F_droidleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (161)
+## Pages in this category (191)
 
 - [[0-1B]]
 - [[2R-CH]]
@@ -47,6 +62,36 @@ tags:
 - [[C0-RA]]
 - [[C8-S3C]]
 - [[C86]]
+- [[Category - Aqua droids|Category:Aqua droids]]
+- [[Category - B1-series battle droids|Category:B1-series battle droids]]
+- [[Category - B2-series super battle droids|Category:B2-series super battle droids]]
+- [[Category - Basilisk war droids|Category:Basilisk war droids]]
+- [[Category - BL-series Battle Legionnaires|Category:BL-series Battle Legionnaires]]
+- [[Category - BX-series droid commandos|Category:BX-series droid commandos]]
+- [[Category - CWW8 Battle Droids|Category:CWW8 Battle Droids]]
+- [[Category - Dark Troopers|Category:Dark Troopers]]
+- [[Category - Droid starfighters|Category:Droid starfighters]]
+- [[Category - Droidekas|Category:Droidekas]]
+- [[Category - E-XD-series infiltrator droids|Category:E-XD-series infiltrator droids]]
+- [[Category - EG-5 Jedi Hunter droids|Category:EG-5 Jedi Hunter droids]]
+- [[Category - FLTCH-series battle droids|Category:FLTCH-series battle droids]]
+- [[Category - HMP droid gunships|Category:HMP droid gunships]]
+- [[Category - IG-100 MagnaGuards|Category:IG-100 MagnaGuards]]
+- [[Category - IG-97 battle droids|Category:IG-97 battle droids]]
+- [[Category - Isotope-5 droids|Category:Isotope-5 droids]]
+- [[Category - J8O soldier droids|Category:J8O soldier droids]]
+- [[Category - K droids|Category:K droids]]
+- [[Category - KLR series combat droids|Category:KLR series combat droids]]
+- [[Category - Megadroids|Category:Megadroids]]
+- [[Category - Miniature battle droids|Category:Miniature battle droids]]
+- [[Category - OG-9 homing spider droids|Category:OG-9 homing spider droids]]
+- [[Category - Purifier droids|Category:Purifier droids]]
+- [[Category - SD-X-series stealth battle droids|Category:SD-X-series stealth battle droids]]
+- [[Category - Skytroopers|Category:Skytroopers]]
+- [[Category - Tactical droids|Category:Tactical droids]]
+- [[Category - World Devastators|Category:World Devastators]]
+- [[Category - YVH-series battle droids|Category:YVH-series battle droids]]
+- [[Category - Z-X3 experimental droid troopers|Category:Z-X3 experimental droid troopers]]
 - [[CC-121]]
 - [[Corruptor Zero]]
 - [[CR-97]]

@@ -1,8 +1,8 @@
 ---
 title: "Torsten Michaelis"
 source: "https://starwars.fandom.com/wiki/Torsten_Michaelis"
-revision: 15495256
-archived: 2026-12-03
+revision: 15906070
+archived: 2026-12-21
 categories:
   - "[[Category - Non-English audiobook narrators]]"
 kind: "People"
@@ -15,7 +15,7 @@ tags:
 > | **Career** | |
 > | Occupation | [Voice artist](https://en.wikipedia.org/wiki/Voice_acting)[^Dark-Lord-1] |
 
-**Torsten Michaelis** was a [voice artist](https://en.wikipedia.org/wiki/Voice_acting) who voiced [[Roan Shryne]] in the audio drama [[Dark Lord (German audio drama)|*Dark Lord*]].[^Dark-Lord-1] Michaelis would later voice [[Alexsandr Kallus]] in the [[German Rebels audio dramas]].[^German-Rebels-2]
+**Torsten Michaelis** was a [voice artist](https://en.wikipedia.org/wiki/Voice_acting) who voiced [[Roan Shryne - Legends|Roan Shryne]] in the audio drama [[Dark Lord (German audio drama)|*Dark Lord*]].[^Dark-Lord-1] Michaelis would later voice [[Alexsandr Kallus]] in the [[German Rebels audio dramas]].[^German-Rebels-2]
 
 ## Filmography
 
@@ -28,7 +28,7 @@ tags:
 
 | Year | Title | Contribution |
 | --- | --- | --- |
-| [[2008]] | [[Dark Lord (German audio drama)\|*Dark Lord*]] | [[Roan Shryne]][^Dark-Lord-1] |
+| [[2008]] | [[Dark Lord (German audio drama)\|*Dark Lord*]] | [[Roan Shryne - Legends\|Roan Shryne]][^Dark-Lord-1] |
 | [[2014]] | *[[Star Wars Rebels - Spark of Rebellion (German audio drama)\|Star Wars Rebels: Spark of Rebellion]]* | [[Alexsandr Kallus]][^Spark-of-Rebellion-3] |
 | [[2015]] | *[[Star Wars Rebels Episode 1 - Droids in Distress - Fighter Flight\|Star Wars Rebels Episode 1 - Droids in Distress / Fighter Flight]]* | Alexsandr Kallus[^Rebels-Drama-1-4] |
 | 2015 | *[[Star Wars Rebels Episode 2 - Rise of the Old Masters - Breaking Ranks\|Star Wars Rebels Episode 2 - Rise of the Old Masters / Breaking Ranks]]* | Alexsandr Kallus[^Rebels-Drama-2-5] |

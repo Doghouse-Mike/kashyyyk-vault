@@ -3,8 +3,8 @@ title: "Star Wars: Clone Wars: Planetary Forces"
 aliases:
   - "Star Wars: Clone Wars: Planetary Forces"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Clone_Wars:_Planetary_Forces"
-revision: 14743633
-archived: 2026-12-03
+revision: 15905933
+archived: 2026-12-21
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Legends web-based games]]"
@@ -87,7 +87,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor - Legends\|Armor]]   - [[Phase I clone trooper armor - Legends\|Phase I clone trooper armor]] - [[Blaster - Legends\|Blaster]]   - [[Blaster rifle - Legends\|Blaster rifle]] - [[Cybernetics - Legends\|Cybernetics]]   - [[Mechno-arm - Legends\|Mechno-arm]] - [[Depth charge]] (First appearance) - [[Lightsaber - Legends\|Lightsaber]]   - [[Anakin Skywalker's second lightsaber - Legends\|Anakin Skywalker's second lightsaber]]   - [[Interlocking hilt\|Paired lightsabers]]     - [[Asajj Ventress's lightsabers - Legends\|Asajj Ventress's lightsabers]] - [[Power lance]] - [[Trident - Legends\|Trident]] |
+| - [[Armor - Legends\|Armor]]   - [[Phase I clone trooper armor - Legends\|Phase I clone trooper armor]] - [[Blaster - Legends\|Blaster]]   - [[Blaster rifle - Legends\|Blaster rifle]] - [[Cybernetics - Legends\|Cybernetics]]   - [[Mechno-arm - Legends\|Mechno-arm]] - [[Depth charge]] (First appearance) - [[Lightsaber - Legends\|Lightsaber]]   - [[Anakin Skywalker's second lightsaber - Legends\|Anakin Skywalker's second lightsaber]]   - [[Interlocking hilt\|Paired lightsabers]]     - [[Asajj Ventress's lightsabers - Legends\|Asajj Ventress's lightsabers]] - [[Power lance - Legends\|Power lance]] - [[Trident - Legends\|Trident]] |
 | --- |
 
 Miscellanea

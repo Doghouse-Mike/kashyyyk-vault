@@ -1,11 +1,23 @@
 ---
 title: "Category:Battles of the war against Zakuul"
+aliases:
+  - "Category:Battles of the war against Zakuul"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_war_against_Zakuul"
+revision: 15899035
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Sith Wars (3600s BBY)]]"
+  - "[[Category - War against Zakuul]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[War against Zakuul|war against Zakuul]].
 
-# Battles of the war against Zakuul
+> For missions, see [[Category - Missions of the war against Zakuul|Category:Missions of the war against Zakuul]].
+>
+> For events that took place during the same time frame, see [[Category - Events during the war against Zakuul|Category:Events during the war against Zakuul]].
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

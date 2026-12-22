@@ -1,11 +1,16 @@
 ---
 title: "Category:Assets of the Shroud"
+aliases:
+  - "Category:Assets of the Shroud"
+source: "https://starwars.fandom.com/wiki/Category:Assets_of_the_Shroud"
+revision: 13423255
+archived: 2026-12-21
+categories:
+  - "[[Category - Members of the Shroud's organization]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Assets of the Shroud
+Assets of [[The Shroud (Human)|the Shroud]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

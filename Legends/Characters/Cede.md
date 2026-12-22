@@ -3,8 +3,8 @@ title: "Cede"
 aliases:
   - "Admiral Cede"
 source: "https://starwars.fandom.com/wiki/Cede"
-revision: 14172372
-archived: 2026-12-02
+revision: 15894380
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -33,7 +33,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Republic - Legends\|Galactic Republic]]<br>• [[Republic Navy - Legends\|Republic Navy]] |
 
-**Cede** (pronounced /[seed](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was an [[Admiral - Legends|admiral]] of the [[Republic Navy - Legends|Republic Navy]] in the years following the [[Jedi Civil War]] until at least [[3951 BBY]]. He served in Carth Onasi's fleet during the [[Dark Wars]], participating in the [[Battle of Telos IV]].
+**Cede** was an [[Admiral - Legends|admiral]] of the [[Republic Navy - Legends|Republic Navy]] in the years following the [[Jedi Civil War]] until at least [[3951 BBY]]. He served in Carth Onasi's fleet during the [[Dark Wars]], participating in the [[Battle of Telos IV]].
 
 It was implied that Cede also served in the [[Mandalorian Wars]] and the Jedi Civil War.
 

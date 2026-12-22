@@ -1,8 +1,8 @@
 ---
 title: "Rakatan ruins (Dantooine)"
 source: "https://starwars.fandom.com/wiki/Rakatan_ruins_(Dantooine)"
-revision: 15314615
-archived: 2026-12-02
+revision: 15894104
+archived: 2026-12-21
 categories:
   - "[[Category - Dantooine locations]]"
   - "[[Category - Infinite Empire locations]]"
@@ -60,6 +60,7 @@ Near the close of the Jedi Civil War, a [[Sith - Legends|Sith]] battle group und
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Ruins only)
 
 ## Sources

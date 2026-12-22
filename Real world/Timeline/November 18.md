@@ -3,8 +3,8 @@ title: "November 18"
 aliases:
   - "Nov 18"
 source: "https://starwars.fandom.com/wiki/November_18"
-revision: 15870882
-archived: 2026-12-02
+revision: 15892126
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **November 18** is the 322nd day of the year (323rd in leap years). There are 43 days remaining.
 
+- [[1950s#1953|1953]] – [[Alan Moore]] is born.[^Alan-Moore-1]
 - [[1976]] – [[Dominic Armato]] is born.
 - [[1992]] – [[Nathan Kress]] is born.
 - [[1998]] – [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] trailer airs.
@@ -38,6 +39,10 @@ tags:
 - [[2025]] – *[[Star Wars - Hyperspace Stories - The Bad Batch—Ghost Agents (trade paperback)|Star Wars: Hyperspace Stories: The Bad Batch—Ghost Agents (trade paperback)]]* published.
 - 2025 – *[[Star Wars - The Sequel Trilogy Graphic Novel|Star Wars: The Sequel Trilogy Graphic Novel]]* published.
 - [[2026]] – [[The Fall of Kylo Ren 4|*The Fall of Kylo Ren* 4]] published.
+
+## Notes and references
+
+[^Alan-Moore-1]: [Alan Moore](https://www.britannica.com/biography/Alan-Moore) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260310014409/https://www.britannica.com/biography/Alan-Moore))
 
 ## External links
 

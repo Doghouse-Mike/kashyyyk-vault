@@ -1,11 +1,18 @@
 ---
 title: "Category:Planetoids in the Outer Rim Territories"
+aliases:
+  - "Category:Planetoids in the Outer Rim Territories"
+source: "https://starwars.fandom.com/wiki/Category:Planetoids_in_the_Outer_Rim_Territories"
+revision: 14888648
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Outer Rim Territories]]"
+  - "[[Category - Planetoids by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Planetoids in the Outer Rim Territories
+This category is for [[Planetoid|planetoids]] located in the [[Outer Rim Territories]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

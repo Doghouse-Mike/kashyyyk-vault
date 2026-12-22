@@ -1,9 +1,10 @@
 ---
 title: "Tom Fitzgerald"
 source: "https://starwars.fandom.com/wiki/Tom_Fitzgerald"
-revision: 15695499
-archived: 2026-12-03
+revision: 15894366
+archived: 2026-12-21
 categories:
+  - "[[Category - Star Tours production staff]]"
   - "[[Category - Star Tours voice actors]]"
   - "[[Category - Walt Disney Imagineers]]"
 kind: "People"

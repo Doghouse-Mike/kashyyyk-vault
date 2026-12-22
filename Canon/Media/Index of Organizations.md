@@ -1,8 +1,8 @@
 ---
 title: "Index of Organizations"
 source: "https://starwars.fandom.com/wiki/Index_of_Organizations"
-revision: 15138048
-archived: 2026-12-02
+revision: 15899367
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Culture of the New Republic]]"
@@ -20,6 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Author(s) | [[Carson Teva]] (Foreward)[^OSWM-1] |
 > | **Publication information** | |
+> | Publisher | [[New Republic Defense Force]][^OSWM-1] |
 > | Release date | [[New Republic Era]][^OSWM-1] |
 > | Type | Survival compendium[^OSWM-1] |
 > | **General information** | |

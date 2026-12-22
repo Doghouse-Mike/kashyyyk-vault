@@ -1,11 +1,17 @@
 ---
 title: "Category:Reithcas sector locations"
+aliases:
+  - "Category:Reithcas sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Reithcas_sector_locations"
+revision: 15153126
+archived: 2026-12-22
+categories:
+  - "[[Category - Brema sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Reithcas sector locations
+This category is for locations in the [[Reithcas sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

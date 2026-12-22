@@ -13,8 +13,8 @@ aliases:
   - "Star Wars: Jedi Knight"
   - "Star Wars:Jedi Knight: Dark Forces II"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Jedi_Knight:_Dark_Forces_II"
-revision: 15805236
-archived: 2026-12-03
+revision: 15890161
+archived: 2026-12-21
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Dark Forces - Jedi Knight games]]"
@@ -261,7 +261,7 @@ Organisms
 
 Droid models
 
-| - [[GNK power droid - Legends\|Gonk]] - [[Mark IV sentry droid - Legends\|Mark IV sentry droid]] - [[Medical droid - Legends\|Medical droid]] - [[MSE-series\|Mouse droid]] - [[R5-series astromech droid]] - [[Remote - Legends\|Remote]] - [[Spy droid - Legends\|Spy droid]] (head only)   - [[Espionage droid]] (head only)     - [[JMM assassin droid]] (head only) - [[Viper probe droid - Legends\|Viper probe droid]] |
+| - [[GNK power droid - Legends\|Gonk]] - [[Mark IV sentry droid - Legends\|Mark IV sentry droid]] - [[Medical droid - Legends\|Medical droid]] - [[MSE-series\|Mouse droid]] - [[R5-series astromech droid]] - [[Remote - Legends\|Remote]] - [[Spy droid - Legends\|Spy droid]] (head only)   - [[Espionage droid - Legends\|Espionage droid]] (head only)     - [[JMM assassin droid]] (head only) - [[Viper probe droid - Legends\|Viper probe droid]] |
 | --- |
 
 Events

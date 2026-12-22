@@ -6,8 +6,8 @@ aliases:
   - "TBB Season Three"
   - "The Bad Batch Season Three"
 source: "https://starwars.fandom.com/wiki/The_Bad_Batch_Season_3"
-revision: 15689679
-archived: 2026-12-03
+revision: 15906503
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Star Wars - The Bad Batch]]"
@@ -55,16 +55,16 @@ The trailer for Season 3 was released on [[January 22]], [[2024]], announcing th
 | 3 | ![ShadowsofTantissTBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/0/05/ShadowsofTantissTBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Shadows of Tantiss]]" | 303 |
 | 4 | ![ADifferentApproachTBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/5/5f/ADifferentApproachTBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[A Different Approach]]" | [[February 28]], 2024[^SW-com-Trailer-2] | 304 |
 | 5 | ![TheReturn-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/5/54/TheReturn-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[The Return]]" | [[March 6]], 2024[^SW-com-Trailer-2] | 305 |
-| 6 | ![Infiltration-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/4/49/Infiltration-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Infiltration (episode)\|Infiltration]]" | [[March 13]], 2024[^SW-com-Trailer-2] |  |
-| 7 | ![Extraction-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/f/fd/Extraction-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Extraction]]" |  |
-| 8 | ![BadTerritory-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/6/65/BadTerritory-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Bad Territory]]" | [[March 20]], 2024[^SW-com-Trailer-2] |  |
-| 9 | ![TheHarbingerTBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/7/7d/TheHarbingerTBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[The Harbinger]]" | [[March 27]], 2024[^SW-com-Trailer-2] |  |
-| 10 | ![IdentityCrisisTBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/9/94/IdentityCrisisTBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Identity Crisis]]" | [[April 3]], 2024[^SW-com-Trailer-2] |  |
-| 11 | ![PointofNoReturn-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/a/ab/PointofNoReturn-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Point of No Return (The Bad Batch)\|Point of No Return]]" |  |
-| 12 | ![JuggernautTBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/f/f3/JuggernautTBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Juggernaut (episode)\|Juggernaut]]" | [[April 10]], 2024[^SW-com-Trailer-2] |  |
-| 13 | ![IntotheBreachTBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/9/90/IntotheBreachTBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Into the Breach]]" | [[April 17]], 2024[^SW-com-Trailer-2] |  |
-| 14 | ![FlashStrikeTBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/5/5f/FlashStrikeTBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Flash Strike]]" | [[April 24]], 2024[^SW-com-Trailer-2] |  |
-| 15 | ![TCHA-TBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/a/a8/TCHA-TBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[The Cavalry Has Arrived]]" | [[May 1]], 2024[^SW-com-Trailer-2] |  |
+| 6 | ![Infiltration-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/4/49/Infiltration-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Infiltration (episode)\|Infiltration]]" | [[March 13]], 2024[^SW-com-Trailer-2] | 306 |
+| 7 | ![Extraction-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/f/fd/Extraction-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Extraction]]" | 307 |
+| 8 | ![BadTerritory-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/6/65/BadTerritory-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Bad Territory]]" | [[March 20]], 2024[^SW-com-Trailer-2] | 308 |
+| 9 | ![TheHarbingerTBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/7/7d/TheHarbingerTBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[The Harbinger]]" | [[March 27]], 2024[^SW-com-Trailer-2] | 309 |
+| 10 | ![IdentityCrisisTBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/9/94/IdentityCrisisTBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Identity Crisis]]" | [[April 3]], 2024[^SW-com-Trailer-2] | 310 |
+| 11 | ![PointofNoReturn-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/a/ab/PointofNoReturn-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Point of No Return (The Bad Batch)\|Point of No Return]]" | 311 |
+| 12 | ![JuggernautTBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/f/f3/JuggernautTBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Juggernaut (episode)\|Juggernaut]]" | [[April 10]], 2024[^SW-com-Trailer-2] | 312 |
+| 13 | ![IntotheBreachTBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/9/90/IntotheBreachTBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Into the Breach]]" | [[April 17]], 2024[^SW-com-Trailer-2] | 313 |
+| 14 | ![FlashStrikeTBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/5/5f/FlashStrikeTBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[Flash Strike]]" | [[April 24]], 2024[^SW-com-Trailer-2] | 314 |
+| 15 | ![TCHA-TBB-AltThumbnail|150](https://static.wikia.nocookie.net/starwars/images/a/a8/TCHA-TBB-AltThumbnail.png/revision/latest/scale-to-width-down/800) | "[[The Cavalry Has Arrived]]" | [[May 1]], 2024[^SW-com-Trailer-2] | 315 |
 
 ### Poster gallery
 

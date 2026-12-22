@@ -1,11 +1,18 @@
 ---
 title: "Category:Troxans"
+aliases:
+  - "Category:Troxans"
+source: "https://starwars.fandom.com/wiki/Category:Troxans"
+revision: 5068295
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Troxan culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Troxans
+This category is for members of the [[Troxan]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

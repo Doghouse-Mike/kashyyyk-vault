@@ -1,11 +1,20 @@
 ---
 title: "Category:Members of Green Company"
+aliases:
+  - "Category:Members of Green Company"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_Green_Company"
+revision: 12329721
+archived: 2026-12-22
+categories:
+  - "[[Category - 41st Elite Corps personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For members of [[Green Company]].
 
-# Members of Green Company
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ye%C5%9Fil_B%C3%B6l%C3%BCk_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

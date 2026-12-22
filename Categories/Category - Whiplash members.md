@@ -1,11 +1,18 @@
 ---
 title: "Category:Whiplash members"
+aliases:
+  - "Category:Whiplash members"
+source: "https://starwars.fandom.com/wiki/Category:Whiplash_members"
+revision: 15879873
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - Resistance fighters]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Whiplash members
+This category is for individuals associated with the [[Whiplash (organization)|Whiplash]] organization.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

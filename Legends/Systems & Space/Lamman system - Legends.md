@@ -3,8 +3,8 @@ title: "Lamman system/Legends"
 aliases:
   - "Lamman system/Legends"
 source: "https://starwars.fandom.com/wiki/Lamman_system/Legends"
-revision: 15775653
-archived: 2026-12-02
+revision: 15901138
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Star systems]]"

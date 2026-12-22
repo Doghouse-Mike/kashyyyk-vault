@@ -3,8 +3,8 @@ title: "Prisoner/Legends"
 aliases:
   - "Prisoner/Legends"
 source: "https://starwars.fandom.com/wiki/Prisoner/Legends"
-revision: 15879162
-archived: 2026-12-02
+revision: 15887730
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Society and culture]]"

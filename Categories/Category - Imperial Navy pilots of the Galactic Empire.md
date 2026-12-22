@@ -1,15 +1,29 @@
 ---
 title: "Category:Imperial Navy pilots of the Galactic Empire"
+aliases:
+  - "Category:Imperial Navy pilots of the Galactic Empire"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Navy_pilots_of_the_Galactic_Empire"
+revision: 12276332
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Navy personnel of the Galactic Empire]]"
+  - "[[Category - Imperial Navy pilots]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals serving as pilots in the [[Imperial Navy]] of the [[Galactic Empire]].
 
-# Imperial Navy pilots of the Galactic Empire
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Pilotos_de_la_Armada_Imperial_del_Imperio_Gal%C3%A1ctico)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A4%E1%83%9A%E1%83%9D%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%98%E1%83%9A%E1%83%9D%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk%27un_%C4%B0mparatorluk_Donanmas%C4%B1_pilotlar%C4%B1)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9F%D1%96%D0%BB%D0%BE%D1%82%D0%B8_%D0%86%D0%BC%D0%BF%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%84%D0%BB%D0%BE%D1%82%D1%83_%D0%93%D0%B0%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D1%97_%D0%86%D0%BC%D0%BF%D0%B5%D1%80%D1%96%D1%97)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (307)
+## Pages in this category (318)
 
 - [['Chaser'|"Chaser"]]
 - [['Deathfire'|"Deathfire"]]
@@ -48,6 +62,17 @@ tags:
 - [[Cadrath]]
 - [[Carib Devist]]
 - [[Carrix Felth]]
+- [[Category - Alpha Squadron members|Category:Alpha Squadron members]]
+- [[Category - Banshee Squadron pilots|Category:Banshee Squadron pilots]]
+- [[Category - Black Squadron members|Category:Black Squadron members]]
+- [[Category - Dark Squadron members|Category:Dark Squadron members]]
+- [[Category - Helix Squadron personnel|Category:Helix Squadron personnel]]
+- [[Category - Members of Defender Squadron One|Category:Members of Defender Squadron One]]
+- [[Category - Members of the 181st Imperial Fighter Wing|Category:Members of the 181st Imperial Fighter Wing]]
+- [[Category - Members of the 77th Air Wing|Category:Members of the 77th Air Wing]]
+- [[Category - Obsidian Squadron members|Category:Obsidian Squadron members]]
+- [[Category - Theta Squadron personnel|Category:Theta Squadron personnel]]
+- [[Category - Titan Squadron personnel|Category:Titan Squadron personnel]]
 - [[Chiraneau]]
 - [[Chiraneau - Legends|Chiraneau/Legends]]
 - [[Ciena Ree]]

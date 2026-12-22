@@ -1,8 +1,8 @@
 ---
 title: "Z'meer Bothu"
 source: "https://starwars.fandom.com/wiki/Z'meer_Bothu"
-revision: 15594776
-archived: 2026-12-03
+revision: 15893952
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -50,6 +50,7 @@ Bothu possessed distinctive facial markings, including a bow-shaped ribbon mark[
 
 ## Sources
 
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

@@ -1,15 +1,27 @@
 ---
 title: "Category:Blue lightsabers"
+aliases:
+  - "Category:Blue lightsabers"
+source: "https://starwars.fandom.com/wiki/Category:Blue_lightsabers"
+revision: 13280540
+archived: 2026-12-21
+categories:
+  - "[[Category - Personal lightsabers]]"
+kind: "Weapons"
+weapon_class: "Lightsabers"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Color|blue]] [[Lightsaber|lightsabers]].
 
-# Blue lightsabers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%AF%E1%83%98_%E1%83%A1%E1%83%98%E1%83%9C%E1%83%90%E1%83%97%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%AE%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Mavi_%C4%B1%C5%9F%C4%B1n_k%C4%B1l%C4%B1%C3%A7lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (158)
+## Pages in this category (162)
 
 - [[Aayla Secura's lightsaber]]
 - [[Aayla Secura's lightsaber - Legends|Aayla Secura's lightsaber/Legends]]
@@ -35,6 +47,10 @@ tags:
 - [[Burryaga's lightsaber]]
 - [[Cal Kestis' first lightsaber]]
 - [[Cal Kestis' second lightsaber]]
+- [[Category - Indigo lightsabers|Category:Indigo lightsabers]]
+- [[Category - J-3DI's lightsaber hilts|Category:J-3DI's lightsaber hilts]]
+- [[Category - Light blue lightsabers|Category:Light blue lightsabers]]
+- [[Category - Turquoise lightsabers|Category:Turquoise lightsabers]]
 - [[Celesta Kami's lightsaber]]
 - [[Cere Junda's second lightsaber]]
 - [[Char-Ryl-Roy's lightsaber]]
@@ -130,6 +146,7 @@ tags:
 - [[Qort's lightsaber]]
 - [[Rahm Kota's lightsaber]]
 - [[Redeemed Revan's Lightsaber]]
+- [[Roblio Darté's lightsaber]]
 - [[Rooper's lightsabers]]
 - [[Rowan Freemaker's lightsaber]]
 - [[Saesee Tiin's lightsaber - Legends|Saesee Tiin's lightsaber/Legends]]
@@ -161,7 +178,6 @@ tags:
 - [[Unidentified lightsaber (Gallimere)]]
 - [[Unidentified lightsaber (Lanupa)]]
 - [[Unidentified lightsaber (Morgest)]]
-- [[Unidentified triple-bladed lightsaber]]
 - [[Viv'Nia's training lightsaber]]
 - [[Xanatos's lightsaber]]
 - [[Yarael Poof's lightsaber]]

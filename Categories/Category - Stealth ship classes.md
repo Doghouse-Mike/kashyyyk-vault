@@ -1,11 +1,19 @@
 ---
 title: "Category:Stealth ship classes"
+aliases:
+  - "Category:Stealth ship classes"
+source: "https://starwars.fandom.com/wiki/Category:Stealth_ship_classes"
+revision: 14299977
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stealth ship classes
+- Related categories:
+- [[Category - Stealth ships|Stealth ships]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

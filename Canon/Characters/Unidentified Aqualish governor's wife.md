@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish governor's wife"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_governor's_wife"
-revision: 15582433
-archived: 2026-12-03
+revision: 15906473
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"

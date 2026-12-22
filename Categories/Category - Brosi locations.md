@@ -1,11 +1,22 @@
 ---
 title: "Category:Brosi locations"
+aliases:
+  - "Category:Brosi locations"
+source: "https://starwars.fandom.com/wiki/Category:Brosi_locations"
+revision: 15139262
+archived: 2026-12-21
+categories:
+  - "[[Category - Dostra system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Brosi]].
 
-# Brosi locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Brosi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

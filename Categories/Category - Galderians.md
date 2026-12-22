@@ -1,11 +1,17 @@
 ---
 title: "Category:Galderians"
+aliases:
+  - "Category:Galderians"
+source: "https://starwars.fandom.com/wiki/Category:Galderians"
+revision: 10592645
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galderians
+This category is for [[Galderian - Legends|Galderian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

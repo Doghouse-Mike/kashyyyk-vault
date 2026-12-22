@@ -3,8 +3,8 @@ title: "Yavid"
 aliases:
   - "General Yavid"
 source: "https://starwars.fandom.com/wiki/Yavid"
-revision: 15872403
-archived: 2026-12-03
+revision: 15899806
+archived: 2026-12-21
 categories:
   - "[[Category - Endorians]]"
   - "[[Category - Legends articles]]"
@@ -81,6 +81,7 @@ Yavid first appeared in the [[1984]] television movie *[[Ewoks - The Battle for 
 
 - [Hyperspace Presents: What's The Story, Round 2](https://web.archive.org/web/20080419071600/https://www.starwars.com/databank/updates/news20050930.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20050930.html) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 59|*Star Wars: The Official Starships & Vehicles Collection* 59]] [[Star Wars A–Z|Star Wars A-Z: TBD]]
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Yavid, General](https://web.archive.org/web/20100318124325/http://starwars.com/databank/character/generalyavid/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/generalyavid/index.html) is defunct) (First identified as Yavid)

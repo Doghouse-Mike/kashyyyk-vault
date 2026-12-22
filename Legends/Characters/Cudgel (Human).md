@@ -1,8 +1,8 @@
 ---
 title: "Cudgel (Human)"
 source: "https://starwars.fandom.com/wiki/Cudgel_(Human)"
-revision: 15597273
-archived: 2026-12-02
+revision: 15906008
+archived: 2026-12-21
 categories:
   - "[[Category - Businesspeople]]"
   - "[[Category - Humans]]"
@@ -44,7 +44,7 @@ tags:
 > ―[[Filli Bitters]]
 >
 
-Many beings who first met Cudgel remarked that, despite the fact that he was Human, he was nearly as hairy as a Wookiee. When [[Olee Starstone]] traveled to Kashyyyk with Filli Bitters, it was Bitters who put her in touch with Cudgel. Cudgel's contacts included [[Tarfful - Legends|Tarfful]] and the leaders of [[Kachirho - Legends|Kachirho]], who agreed to help the [[Jedi - Legends|Jedi]] with their search. This effort was cut short when [[Galactic Empire - Legends|Imperial]] forces descended on Kashyyyk, subduing entire cities in an effort to capture Wookiee slaves to work on the construction of the [[DS-1 Orbital Battle Station - Legends|first Death Star]]. The group might not have escaped the attacks, but [[Roan Shryne]] suddenly arrived on the planet and confronted [[Anakin Skywalker - Legends|Darth Vader]] himself. This allowed Starstone, the surviving Jedi, Cudgel, and [[Chewbacca - Legends|Chewbacca]] to escape aboard the *[[Drunk Dancer]]*. However, after seeing [[Rwookrrorro - Legends|Rwookrrorro]] in flames, Cudgel and Chewbacca both asked to join the crew of the *Drunk Dancer*, to ride out the trouble on Kashyyyk and plan an eventual return to the planet.
+Many beings who first met Cudgel remarked that, despite the fact that he was Human, he was nearly as hairy as a Wookiee. When [[Olee Starstone]] traveled to Kashyyyk with Filli Bitters, it was Bitters who put her in touch with Cudgel. Cudgel's contacts included [[Tarfful - Legends|Tarfful]] and the leaders of [[Kachirho - Legends|Kachirho]], who agreed to help the [[Jedi - Legends|Jedi]] with their search. This effort was cut short when [[Galactic Empire - Legends|Imperial]] forces descended on Kashyyyk, subduing entire cities in an effort to capture Wookiee slaves to work on the construction of the [[DS-1 Orbital Battle Station - Legends|first Death Star]]. The group might not have escaped the attacks, but [[Roan Shryne - Legends|Roan Shryne]] suddenly arrived on the planet and confronted [[Anakin Skywalker - Legends|Darth Vader]] himself. This allowed Starstone, the surviving Jedi, Cudgel, and [[Chewbacca - Legends|Chewbacca]] to escape aboard the *[[Drunk Dancer]]*. However, after seeing [[Rwookrrorro - Legends|Rwookrrorro]] in flames, Cudgel and Chewbacca both asked to join the crew of the *Drunk Dancer*, to ride out the trouble on Kashyyyk and plan an eventual return to the planet.
 
 ## Appearances
 

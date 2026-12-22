@@ -1,11 +1,17 @@
 ---
 title: "Category:The Clone Wars Animated Comics"
+aliases:
+  - "Category:The Clone Wars Animated Comics"
+source: "https://starwars.fandom.com/wiki/Category:The_Clone_Wars_Animated_Comics"
+revision: 12504314
+archived: 2026-12-22
+categories:
+  - "[[Category - LEGO media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Clone Wars Animated Comics
+This category is for the *[[The Clone Wars Animated Comics]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

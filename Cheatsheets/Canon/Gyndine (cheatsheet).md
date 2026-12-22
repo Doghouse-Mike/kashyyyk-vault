@@ -51,7 +51,7 @@ tags:
 > **Affiliation:** [[Galactic Republic]], [[Galactic Empire]], [[New Republic]]  
 
 > [!tip] Trade & places
-> **Points of interest:** [[Bin Essada's offices]], [[Gyndine shipyards]]  
+> **Points of interest:** [[Bin Essada's offices]], [[Gyndine shipyards (2)]]  
 
 ## Through the eras
 

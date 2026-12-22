@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Drearia"
+aliases:
+  - "Category:Battles of Drearia"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Drearia"
+revision: 10365927
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Inner Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Drearia
+Battles, missions, conflicts, etc. on or around [[Drearia - Legends|Drearia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

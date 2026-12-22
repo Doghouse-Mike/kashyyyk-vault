@@ -1,8 +1,8 @@
 ---
 title: "Ithorian crawler"
 source: "https://starwars.fandom.com/wiki/Ithorian_crawler"
-revision: 15771979
-archived: 2026-12-02
+revision: 15893907
+archived: 2026-12-21
 categories:
   - "[[Category - Biological weaponry]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -90,6 +90,10 @@ When Boba Fett appeared, he scanned the area and detected numerous organic life-
 Boba Fett raised the gaze of his dark-visored helmet toward the cliff face. What had seemed still and lifeless moments before now shimmered in the harsh sunlight with intertwining motion, like maggots in rotting flesh. The blaster shot had roused entire nests of the many-legged creatures, which began pouring from holes bored into the stone. The sonic impact had also startled the creatures on the far side of the trench. For a moment, the walls on either side of Bossk and Boba Fett writhed with coiling insectoid forms and glinting hungry yellow [[Eye - Legends|eyes]].[^SS-1]
 
 Fett revealed to Bossk the origin of these creatures, but he felt only irritation at the thought that anyone would deliberately create such an unpalatable life-form.[^SS-1]
+
+## Behind the scenes
+
+The first appearance of Ithorian crawlers was in the second novel of [[Star Wars - The Bounty Hunter Wars|*The Bounty Hunter Wars*]] trilogy, *[[Slave Ship]]*, written by [[K. W. Jeter]] and published in [[October]] [[1998]] by [[Bantam Spectra]].[^SS-1]
 
 ## Appearances
 

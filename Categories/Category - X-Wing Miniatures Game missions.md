@@ -1,11 +1,16 @@
 ---
 title: "Category:X-Wing Miniatures Game missions"
+aliases:
+  - "Category:X-Wing Miniatures Game missions"
+source: "https://starwars.fandom.com/wiki/Category:X-Wing_Miniatures_Game_missions"
+revision: 8036843
+archived: 2026-12-22
+categories:
+  - "[[Category - X-Wing Miniatures Game]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# X-Wing Miniatures Game missions
+Missions for the *[[Star Wars - X-Wing Miniatures Game|Star Wars: X-Wing Miniatures Game]]*
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

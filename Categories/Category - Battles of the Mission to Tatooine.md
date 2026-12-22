@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of the Mission to Tatooine"
+aliases:
+  - "Category:Battles of the Mission to Tatooine"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Mission_to_Tatooine"
+revision: 11559038
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Desolator crisis]]"
+  - "[[Category - Missions to Tatooine]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Mission to Tatooine
+This category is for battles of the [[Mission to Tatooine (Desolator crisis)|Mission to Tatooine]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

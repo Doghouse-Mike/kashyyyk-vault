@@ -1,8 +1,8 @@
 ---
 title: "Khar Delba"
 source: "https://starwars.fandom.com/wiki/Khar_Delba"
-revision: 15774499
-archived: 2026-12-02
+revision: 15904851
+archived: 2026-12-21
 categories:
   - "[[Category - Darth Krayt's Galactic Empire planets]]"
   - "[[Category - Ice planets]]"
@@ -118,7 +118,7 @@ By [[5000 BBY - Legends|5000 BBY]],[^JvS-9] [[Dark Lord of the Sith - Legends|Da
 
 Ludo Kressh's forces attack the citadel on Khar Delba.
 
-Soon, however, Sadow's rival [[Ludo Kressh]], along with two of his [[Sith Lord - Legends|Sith Lord]] allies, [[Horak-mul]] and [[Dor Gal-ram]], gathered a [[Fleet - Legends|fleet]] with the intention of [[Battle of Khar Delba|attacking]] Sadow's fortress on Khar Delba. Kressh's force commenced an [[Orbital bombardment - Legends|orbital bombardment]] of Sadow's fortress, but Sadow had a plan. Sadow ordered his [[Massassi - Legends|Massassi]] [[Warrior|warriors]] to man the defense [[Autoturret - Legends|turrets]] of his fortress. While Kressh was distracted with the fortress, Sadow called his secret fleet in from the far side of Khar Shian, which struck at Kressh's flank. In addition, Sadow commanded the subordinates of Horak-mul and Dor Gal-ram, who were actually [[Spy - Legends|double agents]], to betray and [[Death - Legends|murder]] their masters. This tactic worked to perfection, and the two Sith Lords were killed; Kressh found himself with no backup and fled. The Battle of Khar Delba had been won by Sadow. In the midst of the battle, Sadow allowed Jori Daragon to slip away in her [[Starship - Legends|ship]], the *[[Starbreaker 12]]*, and return to Republic space. However, Sadow placed a [[Homing beacon - Legends|tracking device]] on the ship's [[Hull - Legends|hull]], which later led Sadow to the Republic to fulfill his expansionist ambitions. On Khar Delba, Sadow slowly rebuilt his fortress, while using the planet as a base to gather his invasion fleet.[^flight-8]
+Soon, however, Sadow's rival [[Ludo Kressh]], along with two of his [[Sith Lord - Legends|Sith Lord]] allies, [[Horak-mul]] and [[Dor Gal-ram]], gathered a [[Fleet - Legends|fleet]] with the intention of [[Battle of Khar Delba|attacking]] Sadow's fortress on Khar Delba. Kressh's force commenced an [[Orbital bombardment - Legends|orbital bombardment]] of Sadow's fortress, but Sadow had a plan. Sadow ordered his [[Massassi - Legends|Massassi]] [[Warrior (disambiguation)|warriors]] to man the defense [[Autoturret - Legends|turrets]] of his fortress. While Kressh was distracted with the fortress, Sadow called his secret fleet in from the far side of Khar Shian, which struck at Kressh's flank. In addition, Sadow commanded the subordinates of Horak-mul and Dor Gal-ram, who were actually [[Spy - Legends|double agents]], to betray and [[Death - Legends|murder]] their masters. This tactic worked to perfection, and the two Sith Lords were killed; Kressh found himself with no backup and fled. The Battle of Khar Delba had been won by Sadow. In the midst of the battle, Sadow allowed Jori Daragon to slip away in her [[Starship - Legends|ship]], the *[[Starbreaker 12]]*, and return to Republic space. However, Sadow placed a [[Homing beacon - Legends|tracking device]] on the ship's [[Hull - Legends|hull]], which later led Sadow to the Republic to fulfill his expansionist ambitions. On Khar Delba, Sadow slowly rebuilt his fortress, while using the planet as a base to gather his invasion fleet.[^flight-8]
 
 In the ensuing [[Standard month - Legends|months]], Sadow put together a [[Sith invasion fleet|fleet]] with which he planned to invade and conquer the Galactic Republic. At a meeting on Khar Delba, where he finally announced that his forces were ready to move out, Sadow received unexpected news; Ludo Kressh had returned to Khar Delba. Kressh's lone [[Ludo Kressh's flagship|flagship]] had arrived in the planet's [[Atmosphere - Legends|atmosphere]], and after Kressh transmitted a message denouncing Sadow, Sadow ordered Gav Daragon, now his [[Sith apprentice - Legends|Sith apprentice]], to activate the controls to block the transmission. Unbeknownst to Daragon, however, Sadow tricked him into pressing a button that destroyed the ship, seemingly killing Kressh. Although Daragon was enraged by this deception, Sadow convinced him it was necessary.[^desperate-14] The Sith fleet was soon completed and ready for battle, and Sadow set out to conquer the Republic. However, Sadow's Sith were eventually defeated in the ensuing [[Great Hyperspace War - Legends|Great Hyperspace War]], and Sadow was forced to fake his death and flee to the faraway moon of [[Yavin 4 - Legends|Yavin 4]].[^nec-15]
 
@@ -163,6 +163,7 @@ The planet Khar Delba first appeared in [[Tales of the Jedi – The Golden Age o
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* (Mentioned only)
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 - *[[Fate of the Jedi - Ascension|Fate of the Jedi: Ascension]]* (and [[Fate of the Jedi - Ascension (audiobook)|audiobook]]) (Mentioned only)
 
 ## Sources
@@ -210,4 +211,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Khar_Delba)
 
 - Related categories:
-- Khar Delba locations
+- [[Category - Khar Delba locations|Khar Delba locations]]

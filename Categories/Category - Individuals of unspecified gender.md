@@ -1,20 +1,43 @@
 ---
 title: "Category:Individuals of unspecified gender"
+aliases:
+  - "Category:Individuals of unspecified gender"
+source: "https://starwars.fandom.com/wiki/Category:Individuals_of_unspecified_gender"
+revision: 13584761
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by gender]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals whose [[Gender|gender]] was not specified.
 
-# Individuals of unspecified gender
+Related categories:
+
+- [[Category - Individuals by pronouns|Category:Individuals by pronouns]]
+  - [[Category - Individuals with he - him pronouns|Category:Individuals with he/him pronouns]]
+  - [[Category - Individuals with it - its pronouns|Category:Individuals with it/its pronouns]]
+  - [[Category - Individuals with she - her pronouns|Category:Individuals with she/her pronouns]]
+  - [[Category - Individuals with they - them pronouns|Category:Individuals with they/them pronouns]]
+  - [[Category - Individuals with unspecified pronouns|Category:Individuals with unspecified pronouns]]
+  - [[Category - Individuals with zhe - zher pronouns|Category:Individuals with zhe/zher pronouns]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Personnages_de_genre_ind%C3%A9termin%C3%A9)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A3%E1%83%AA%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_%E1%83%A1%E1%83%A5%E1%83%94%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cinsiyeti_belirtilmemi%C5%9F_bireyler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (11,990)
+## Pages in this category (12,041)
 
 - [['Avenger'|"Avenger"]]
 - [['Blackout'|"Blackout"]]
 - [['Breach'|"Breach"]]
 - [['Chaser'|"Chaser"]]
+- [['Dark Curse'|"Dark Curse"]]
 - [['Deathfire'|"Deathfire"]]
 - [['Deathfire' - Legends|"Deathfire"/Legends]]
 - [['Deathrain'|"Deathrain"]]
@@ -290,6 +313,7 @@ tags:
 - [[Andeddu]]
 - [[Andel Tanner]]
 - [[Ander Rendrake]]
+- [[Anders (captain)]]
 - [[Anderun]]
 - [[Andevor Javin]]
 - [[Andimor Gray]]
@@ -344,6 +368,7 @@ tags:
 - [[Antilles (Agarrees Shipyard Township)]]
 - [[Antilles (sniper)]]
 - [[Antilles (soldier)]]
+- [[Anto Kreegyr's lover]]
 - [[Anton Brunwin]]
 - [[Anton Markox]]
 - [[Anton Saar]]
@@ -436,7 +461,6 @@ tags:
 - [[Artar Mothma]]
 - [[Artel]]
 - [[Arteles Kol]]
-- [[Artuo Pratuhr]]
 - [[Arty-Ba]]
 - [[Aruden Kej]]
 - [[Arundel]]
@@ -623,6 +647,7 @@ tags:
 - [[Bar-Kooda]]
 - [[Barabbula]]
 - [[Barabo]]
+- [[Baradis (Republic)]]
 - [[Barash Silvain's parents]]
 - [[Barash Silvain's siblings]]
 - [[Barath]]
@@ -1008,8 +1033,5 @@ tags:
 - [[Brantis Mo Fresk]]
 - [[Brantis Mo Fresk's barker]]
 - [[Brashan]]
-- [[Bratt]]
-- [[Bravara]]
-- [[Brave stormtrooper]]
 
-*…and 10,990 more — see this note's backlinks.*
+*…and 11,041 more — see this note's backlinks.*

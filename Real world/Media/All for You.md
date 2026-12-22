@@ -3,8 +3,8 @@ title: "All for You"
 aliases:
   - "All For You"
 source: "https://starwars.fandom.com/wiki/All_for_You"
-revision: 15611406
-archived: 2026-12-02
+revision: 15899075
+archived: 2026-12-21
 categories:
   - "[[Category - 2003 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -30,7 +30,7 @@ tags:
 > | Published in | [[Star Wars Tales 17\|*Star Wars Tales* 17]] |
 > | Pages | 10 |
 > | **General information** | |
-> | Timeline | c. [[1000 BBY - Legends\|1000 BBY]][^BEDate-2] |
+> | Timeline | c. [[1000 BBY - Legends\|1000 BBY]][^AllforYou-Date-2] |
 
 "**All for You**" is a comic in [[Star Wars Tales 17|*Star Wars Tales* 17]] and collected in *[[Star Wars Tales Volume 5]]*.
 
@@ -107,7 +107,7 @@ Miscellanea
 ## Notes and references
 
 [^Marvel-1]: [Star Wars Tales (1999) #17](https://www.marvel.com/comics/issue/53995/star_wars_tales_1999_17) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220525220300/https://www.marvel.com/comics/issue/53995/star_wars_tales_1999_17))
-[^BEDate-2]: The date of this story is established internally in relation to the [[Battle of Endor - Legends|Battle of Endor]], which *[[The New Essential Chronology]]* dates to [[4 ABY - Legends|4 ABY]].
+[^AllforYou-Date-2]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "**All for You**" — [[Star Wars Tales 17|*Star Wars Tales* 17]] dates itself to 1000 [[Standard year - Legends|years]] before the [[Battle of Endor - Legends|Battle of Endor]], which corresponds to [[1004 BBY]] per *[[The New Essential Chronology]]*. However *The New Essential Chronology* establishes that the [[Sith - Legends|Sith]], whose contemporary existence is depicted as public knowledge in "All for You," entered a [[Millennium - Legends|millennium]]-long period of hiding in [[1000 BBY - Legends|1000 BBY]]. Therefore the events of "All for You" must be set at some point by that year.
 
 \
 

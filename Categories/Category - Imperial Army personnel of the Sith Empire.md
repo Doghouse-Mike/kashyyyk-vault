@@ -1,21 +1,29 @@
 ---
 title: "Category:Imperial Army personnel of the Sith Empire"
+aliases:
+  - "Category:Imperial Army personnel of the Sith Empire"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Army_personnel_of_the_Sith_Empire"
+revision: 15304464
+archived: 2026-12-22
+categories:
+  - "[[Category - Military personnel of the Sith Empire]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Army personnel of the Sith Empire
+This category is for personnel of the [[Imperial Army (Sith Empire)|Imperial Army]] of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (57)
+## Pages in this category (59)
 
 - [[Aleksei Dorne]]
 - [[Azabi]]
 - [[Bladedust]]
 - [[Boibole]]
 - [[Camm (Sith Empire)]]
+- [[Category - Imperial Army officers of the Sith Empire|Category:Imperial Army officers of the Sith Empire]]
+- [[Category - Imperial Reclamation Service personnel|Category:Imperial Reclamation Service personnel]]
 - [[Cote]]
 - [[Deepenbroke]]
 - [[Edease]]

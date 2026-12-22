@@ -1,11 +1,17 @@
 ---
 title: "Category:Individuals from Excarga"
+aliases:
+  - "Category:Individuals from Excarga"
+source: "https://starwars.fandom.com/wiki/Category:Individuals_from_Excarga"
+revision: 10452485
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Individuals from Excarga
+This category covers individuals who are from [[Excarga - Legends|Excarga]] and includes both [[Excargan|Excargans]] and members of other species who live on the planet.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

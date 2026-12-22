@@ -1,15 +1,27 @@
 ---
 title: "Category:Coruscant buildings"
+aliases:
+  - "Category:Coruscant buildings"
+source: "https://starwars.fandom.com/wiki/Category:Coruscant_buildings"
+revision: 15554291
+archived: 2026-12-21
+categories:
+  - "[[Category - Buildings]]"
+  - "[[Category - Core Worlds structures]]"
+  - "[[Category - Coruscant locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for buildings on [[Coruscant]].
 
-# Coruscant buildings
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%A3%E1%83%A1%E1%83%90%E1%83%9C%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%9C%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (79)
+## Pages in this category (84)
 
 - [[Agrunan Spire]]
 - [[Air Traffic Control]]
@@ -23,6 +35,11 @@ tags:
 - [[Bror Tower Four]]
 - [[Bror Tower Three]]
 - [[Bror Towers]]
+- [[Category - Coruscant commercial buildings|Category:Coruscant commercial buildings]]
+- [[Category - Coruscant government buildings|Category:Coruscant government buildings]]
+- [[Category - Coruscant medical facilities|Category:Coruscant medical facilities]]
+- [[Category - Coruscant places of learning|Category:Coruscant places of learning]]
+- [[Category - Coruscant residential buildings|Category:Coruscant residential buildings]]
 - [[Cenevax's den]]
 - [[Central Gathering Hall]]
 - [[Chancellor Soh's home]]

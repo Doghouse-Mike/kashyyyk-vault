@@ -4,8 +4,8 @@ aliases:
   - "Darth Wyyrlok III"
   - "Wyyrlok"
 source: "https://starwars.fandom.com/wiki/Darth_Wyyrlok_(III)"
-revision: 15881489
-archived: 2026-12-02
+revision: 15895941
+archived: 2026-12-21
 categories:
   - "[[Category - Chagrians]]"
   - "[[Category - Darths]]"
@@ -45,7 +45,6 @@ tags:
 > | Children | [[Saarai (Chagrian)\|Saarai]][^leg34-5] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[One Sith]][^leg1-2]<br>• [[Darth Krayt's Galactic Empire]][^leg1-2] |
-> | Masters | [[Darth Krayt]] |
 
 > "*For generations, the Wyyrloks served you, kept you alive, served as your voice when your physical frailties forced you into stasis! We hid your weakness! What do you know of me? Of my own desires and plans? Nothing! I kept my own counsel and waited!*"
 >

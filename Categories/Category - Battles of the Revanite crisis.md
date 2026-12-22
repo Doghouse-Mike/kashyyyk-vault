@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Revanite crisis"
+aliases:
+  - "Category:Battles of the Revanite crisis"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Revanite_crisis"
+revision: 11161056
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Revanite crisis
+This category is for battles of the [[Revanite crisis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

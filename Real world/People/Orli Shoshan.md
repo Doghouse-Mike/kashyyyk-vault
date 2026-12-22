@@ -1,8 +1,8 @@
 ---
 title: "Orli Shoshan"
 source: "https://starwars.fandom.com/wiki/Orli_Shoshan"
-revision: 15153942
-archived: 2026-12-02
+revision: 15895017
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Episode II Attack of the Clones actors]]"
   - "[[Category - Star Wars - Episode III Revenge of the Sith actors]]"
@@ -27,6 +27,7 @@ In 2006, Orli joined [[Jeremy Bulloch]], [[Michael Sheard]], and [[David Prowse]
 
 ## Sources
 
+- [[Episode III Set Diary]] - [Wrapped Once Again](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20040903.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 - [[Star Wars - Build Your Own R2-D2 95|*Star Wars: Build Your Own R2-D2* 95]] [[Building the Galaxy|Building the Galaxy: Creature Design]]
 - *[[Star Wars - The Lightsaber Collection|Star Wars: The Lightsaber Collection]]*
 

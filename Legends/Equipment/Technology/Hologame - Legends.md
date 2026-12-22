@@ -8,8 +8,8 @@ aliases:
   - "Holographic game"
   - "Vid-game"
 source: "https://starwars.fandom.com/wiki/Hologame/Legends"
-revision: 15836325
-archived: 2026-12-02
+revision: 15905009
+archived: 2026-12-21
 categories:
   - "[[Category - Games]]"
   - "[[Category - Holographic technology]]"
@@ -26,6 +26,7 @@ tags:
 
 ## Appearances
 
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
 - *[[Jedi Trial]]* (Mentioned only)
 - *[[Planet of the Mists]]* (First mentioned) (as holo-vid game)
 - "[[Side Trip]]" (reprinted in [[Hyperspace - The Official Star Wars Fan Club|Hyperspace: The Official *Star Wars* Fan Club]])
@@ -81,4 +82,4 @@ tags:
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 
 - Related categories:
-- Hologames
+- [[Category - Hologames|Hologames]]

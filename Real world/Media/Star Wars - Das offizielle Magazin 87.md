@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 87"
 aliases:
   - "Star Wars - The Official Magazine 87"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_87"
-revision: 14833396
-archived: 2026-12-03
+revision: 15890407
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Canon media]]"
@@ -72,3 +72,7 @@ Newsstand cover
    [Star Wars - Das offizielle Magazin 87](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-87-ydoswm00317) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230611011038/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-87-ydoswm00317))
 
 \
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_87)

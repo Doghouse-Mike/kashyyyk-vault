@@ -1,15 +1,25 @@
 ---
 title: "Category:Gemstones"
+aliases:
+  - "Category:Gemstones"
+source: "https://starwars.fandom.com/wiki/Category:Gemstones"
+revision: 15632350
+archived: 2026-12-21
+categories:
+  - "[[Category - Minerals]]"
+  - "[[Category - Substances]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Gemstones
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Edelsteine)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AB%E1%83%95%E1%83%98%E1%83%A0%E1%83%A4%E1%83%90%E1%83%A1%E1%83%98_%E1%83%A5%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (117)
+## Pages in this category (123)
 
 - [[Alderaanian crown jewels]]
 - [[Amaralite]]
@@ -21,6 +31,12 @@ tags:
 - [[B'omarr regeneration gem]]
 - [[Bosph StarCrystal]]
 - [[Byrothsis]]
+- [[Category - Diamonds|Category:Diamonds]]
+- [[Category - Firegems|Category:Firegems]]
+- [[Category - Opals|Category:Opals]]
+- [[Category - Pearls|Category:Pearls]]
+- [[Category - Rubies|Category:Rubies]]
+- [[Category - Sapphires|Category:Sapphires]]
 - [[Cerulean gemstone]]
 - [[Cerulean gemstone - Legends|Cerulean gemstone/Legends]]
 - [[Chrysopaz]]

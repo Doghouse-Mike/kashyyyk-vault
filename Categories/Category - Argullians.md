@@ -1,11 +1,17 @@
 ---
 title: "Category:Argullians"
+aliases:
+  - "Category:Argullians"
+source: "https://starwars.fandom.com/wiki/Category:Argullians"
+revision: 12003035
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Argullians
+This category is for [[Argullian|Argullians]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

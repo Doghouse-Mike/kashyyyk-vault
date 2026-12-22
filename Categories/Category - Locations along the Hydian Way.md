@@ -1,15 +1,25 @@
 ---
 title: "Category:Locations along the Hydian Way"
+aliases:
+  - "Category:Locations along the Hydian Way"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Hydian_Way"
+revision: 15085642
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Systems, stars, planets, and other locations along the [[Hydian Way]].
 
-# Locations along the Hydian Way
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%90%E1%83%98%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%92%E1%83%96%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (290)
+## Pages in this category (314)
 
 - [[Adin]]
 - [[Adin system - Legends|Adin system/Legends]]
@@ -63,6 +73,30 @@ tags:
 - [[Cadomai system - Legends|Cadomai system/Legends]]
 - [[Candovant]]
 - [[Candovant system]]
+- [[Category - Bandomeer system locations|Category:Bandomeer system locations]]
+- [[Category - Bellassa system locations|Category:Bellassa system locations]]
+- [[Category - Bogden system locations|Category:Bogden system locations]]
+- [[Category - Bonadan system locations|Category:Bonadan system locations]]
+- [[Category - Brentaal system locations|Category:Brentaal system locations]]
+- [[Category - Celanon system locations|Category:Celanon system locations]]
+- [[Category - Chardaan system locations|Category:Chardaan system locations]]
+- [[Category - Darkknell system locations|Category:Darkknell system locations]]
+- [[Category - Demophon system locations|Category:Demophon system locations]]
+- [[Category - Eriadu system locations|Category:Eriadu system locations]]
+- [[Category - Gacerian system locations|Category:Gacerian system locations]]
+- [[Category - Junction system locations|Category:Junction system locations]]
+- [[Category - Listehol system locations|Category:Listehol system locations]]
+- [[Category - Lythos system locations|Category:Lythos system locations]]
+- [[Category - Malastare system locations|Category:Malastare system locations]]
+- [[Category - Morlani system locations|Category:Morlani system locations]]
+- [[Category - Pax system locations|Category:Pax system locations]]
+- [[Category - Rutan system locations|Category:Rutan system locations]]
+- [[Category - Salient system locations|Category:Salient system locations]]
+- [[Category - Segments of the Hydian Way|Category:Segments of the Hydian Way]]
+- [[Category - Serenno system locations|Category:Serenno system locations]]
+- [[Category - Skako system locations|Category:Skako system locations]]
+- [[Category - Tantive system locations|Category:Tantive system locations]]
+- [[Category - Telos system locations|Category:Telos system locations]]
 - [[Celanon system]]
 - [[Celanon system - Legends|Celanon system/Legends]]
 - [[Chagri system]]

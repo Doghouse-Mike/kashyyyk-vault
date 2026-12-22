@@ -1,11 +1,17 @@
 ---
 title: "Category:Mek-Sha locations"
+aliases:
+  - "Category:Mek-Sha locations"
+source: "https://starwars.fandom.com/wiki/Category:Mek-Sha_locations"
+revision: 8762542
+archived: 2026-12-22
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mek-Sha locations
+Locations of [[Mek-Sha]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

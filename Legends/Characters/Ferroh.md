@@ -1,8 +1,8 @@
 ---
 title: "Ferroh"
 source: "https://starwars.fandom.com/wiki/Ferroh"
-revision: 15766697
-archived: 2026-12-02
+revision: 15893644
+archived: 2026-12-21
 categories:
   - "[[Category - Cathar]]"
   - "[[Category - Legends articles]]"
@@ -174,7 +174,7 @@ In *Masks*, Ferroh tells Zayne Carrick that he returned to Cathar "a dozen years
 [^KotOR-48-16]: [[Knights of the Old Republic 48|*Knights of the Old Republic* 48]]
 [^KotOR-50-17]: [[Knights of the Old Republic 50|*Knights of the Old Republic* 50]]
 [^DHBoards-18]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KNIGHTS OF THE OLD REPUBLIC #50 -- My only friend, the end!](http://boards.darkhorse.com/viewtopic.php?p=238483) by John Jackson Miller on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[February 17]], [[2010]]) (content obsolete and backup link not available)
-[^Notes-on-KotOR-42-19]: [*Star Wars: Knights of the Old Republic #42*](https://www.farawaypress.com/comics/swknights/swkotor42.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211074051/https://www.farawaypress.com/comics/swknights/swkotor42.html))
+[^Notes-on-KotOR-42-19]: [*Star Wars: Knights of the Old Republic #42*](https://www.farawaypress.com/comics/swknights/swkotor42.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211074051/https://www.farawaypress.com/comics/swknights/swkotor42.html))
 
 ## External links
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Quesh locations"
+aliases:
+  - "Category:Quesh locations"
+source: "https://starwars.fandom.com/wiki/Category:Quesh_locations"
+revision: 14888880
+archived: 2026-12-22
+categories:
+  - "[[Category - Hutt Space locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Quesh locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

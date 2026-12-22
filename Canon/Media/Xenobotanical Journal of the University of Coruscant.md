@@ -1,8 +1,8 @@
 ---
 title: "Xenobotanical Journal of the University of Coruscant"
 source: "https://starwars.fandom.com/wiki/Xenobotanical_Journal_of_the_University_of_Coruscant"
-revision: 15725146
-archived: 2026-12-03
+revision: 15899361
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Journals and memoirs]]"
@@ -19,6 +19,7 @@ tags:
 > | **Publication information** | |
 > | Publisher | [[University of Coruscant]][^OSWM-1] |
 > | Type | [[Book\|Journal]][^OSWM-1] |
+> | Published in | "[[The One With the Green Thumb]]" (excerpt)[^OSWM-1] |
 > | **General information** | |
 > | Genre | [[Botanist\|Xenobotany]][^OSWM-1] |
 

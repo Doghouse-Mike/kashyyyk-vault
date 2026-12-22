@@ -1,11 +1,17 @@
 ---
 title: "Category:Jundland Chasm locations"
+aliases:
+  - "Category:Jundland Chasm locations"
+source: "https://starwars.fandom.com/wiki/Category:Jundland_Chasm_locations"
+revision: 15389649
+archived: 2026-12-22
+categories:
+  - "[[Category - Jundland Wastes locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jundland Chasm locations
+Locations in the [[Jundland Chasm - Legends|Jundland Chasm]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

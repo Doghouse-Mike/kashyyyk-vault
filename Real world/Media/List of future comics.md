@@ -4,8 +4,8 @@ aliases:
   - "Future comics"
   - "Upcoming comics"
 source: "https://starwars.fandom.com/wiki/List_of_future_comics"
-revision: 15884727
-archived: 2026-12-02
+revision: 15898904
+archived: 2026-12-21
 categories:
   - "[[Category - Future comics]]"
   - "[[Category - Future hardcover collections]]"
@@ -19,9 +19,7 @@ This is a **list of future *[[Star Wars]]* [[Star Wars comic books|comics]]**.
 
 | Title | Type | Publish date |
 | --- | --- | --- |
-| [[The Book of Boba Fett 7\|*The Book of Boba Fett* 7]] | Comic book | [[December 9]], [[2026]] |
-| [[Star Wars (1977) 42\|*Star Wars* (1977) 42 *Facsimile Edition*]] | Comic book | [[December 16]], 2026 |
-| *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1\|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]* | Hardcover | [[December 22]], 2026 |
+| *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1\|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]* | Hardcover | [[December 22]], [[2026]] |
 | [[Star Wars - The High Republic Adventures — Pathfinders (trade paperback)\|*Star Wars: The High Republic Adventures — Pathfinders*]] | Trade paperback | December 22, 2026 |
 | [[Star Wars - Marvel - Hope Assembles 1\|*Star Wars/Marvel: Hope Assembles* 1]] | Comic book | [[January 13]], [[2027]] |
 | *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1\|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]* | Hardcover | [[January 19]], 2027 |

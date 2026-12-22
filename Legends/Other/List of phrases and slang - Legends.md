@@ -177,8 +177,8 @@ aliases:
   - "Yahoo"
   - "Zot"
 source: "https://starwars.fandom.com/wiki/List_of_phrases_and_slang/Legends"
-revision: 15777284
-archived: 2026-12-02
+revision: 15895818
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lists]]"
@@ -871,11 +871,12 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **Kiss my [[Asteroid - Legends|asteroid]]**: Non-canon phrase used to show disagreement.[^Skreej-413] A parody of the vulgar real-world slang phrase "kiss my ass."
 - **Kiss my [[Wookiee - Legends|Wookiee]]**: Used to show a lack of respect for someone.[^Courtship-414] Similar to the vulgar real-world slang phrase "kiss my ass."
 - **Klick**: Slang term for [[Kilometer - Legends|kilometer]].[^XIR-367] Real-world slang.[^415]
+- **Klunks:** A slang term for droids.[^RNS-416]
 - **Koochoo** or **koochu**: [[Huttese - Legends|Huttese]] for "idiot."[^GPBTG-156]
-- **Knocked a few bolts loose in your [[Brain - Legends|brain]]-case**: To be out of one's mind.[^Legacy-26-416]
+- **Knocked a few bolts loose in your [[Brain - Legends|brain]]-case**: To be out of one's mind.[^Legacy-26-417]
 - **Knocking on the Roof**: [[Orbital bombardment - Legends|Orbital bombardment]] on [[Planetary shield - Legends|planetary shields]].[^RB-41]
-- **[[Koovy]]**: [[Squib - Legends|Squib]] term for something cool and groovy.[^R-R-417]
-- **Krazsch**: An expletive used by the [[Riileb (species)|Riileb]] people.[^Rendezvous-with-Destiny-418]
+- **[[Koovy]]**: [[Squib - Legends|Squib]] term for something cool and groovy.[^R-R-418]
+- **Krazsch**: An expletive used by the [[Riileb (species)|Riileb]] people.[^Rendezvous-with-Destiny-419]
 - **[[Kreetle]]**: An insult.[^Tempest-60]
 - **[[Kriff - Legends|Kriff]]**: An expletive.[^Wild-Space-154] Since "kriffing" is believed to be the *Star Wars* version of "f\*cking,"[^SW-com-362] "kriff" would be the *Star Wars* equivalent of the swear word "f\*ck."
 - **Kriffing**: A derogatory modifier version of "kriff".[^VOTF-74] It is believed that [[Timothy Zahn]] created the word by reversing the "f" and the "k" from the term "fricking," which is a synonym of real-world swear-word f\*cking.[^SW-com-362]
@@ -884,10 +885,10 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **Krop**: Exclamation.[^SWL2-331]
 - **Krozit**: A [[Nikto - Legends|Nikto]] expletive.[^SW44-396]
 - **KSA**: Kinky Silver Armor. A SpecOps term for an Imperial [[Radiation zone assault trooper|radtrooper]].[^GG9-2]
-- **Ktah**: A rare [[Cheunh - Legends|Cheunh]] curse.[^FH2-419] Reserved for intense or unusual situations due to the [[Chiss - Legends|Chiss]]' non-emotional nature.
+- **Ktah**: A rare [[Cheunh - Legends|Cheunh]] curse.[^FH2-420] Reserved for intense or unusual situations due to the [[Chiss - Legends|Chiss]]' non-emotional nature.
 - **Kung**: A [[Huttese - Legends|Huttese]] insult (or compliment) translating as "scum," as in "U kulle rah doe kankee kung," meaning "You are my kind of scum."[^ROTJ-50]
-- **Kvark**: An [[Ewok - Legends|Ewok]] expletive.[^Asha-420]
-- **Kwagg**: Expletive used by [[Morag]].[^Ewoks-8-421]
+- **Kvark**: An [[Ewok - Legends|Ewok]] expletive.[^Asha-421]
+- **Kwagg**: Expletive used by [[Morag]].[^Ewoks-8-422]
 - **Kwee-kunee**: [[King - Legends|Queen]].[^Legacy-glossary-3-150]
 
 ## L
@@ -896,163 +897,163 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **LA-LAs**: [[Gallisport]] [[Swoop gang - Legends|swoop gang]] slang. Nickname for the [[Legally Authorized Law Authorities]] that policed the [[City - Legends|city]].[^SG-34]
 - **Larty**: [[Grand Army of the Republic - Legends|GAR]] slang for [[Low Altitude Assault Transport - infantry - Legends|LAAT/i]] gunships.[^RC-TZ-7]
 - **[[Laserbrain - Legends|Laserbrain]]**: An insult, e.g. "I don't know where you get your delusions, laserbrain."[^ESB-9] Similar to the real-world noun "birdbrain."[^Birdbrain-44]
-- **Last trip home**: [[Alderaan - Legends|Alderaanian]] slang for dying, following the [[Destruction of Alderaan - Legends|destruction of Alderaan]].[^Rogue-Squadron-31-422]
-- **Leaping [[Lizard - Legends|lizard]]**: An admirative exclamation.[^ELAC-423]
-- **Leaping Luterian Lizard-lickers**: An admirative exclamation.[^YCAC-424]
-- **LED**: Acronym for "light-emitting diode."[^GTSWU1-155] Real-world terminology.[^425]
+- **Last trip home**: [[Alderaan - Legends|Alderaanian]] slang for dying, following the [[Destruction of Alderaan - Legends|destruction of Alderaan]].[^Rogue-Squadron-31-423]
+- **Leaping [[Lizard - Legends|lizard]]**: An admirative exclamation.[^ELAC-424]
+- **Leaping Luterian Lizard-lickers**: An admirative exclamation.[^YCAC-425]
+- **LED**: Acronym for "light-emitting diode."[^GTSWU1-155] Real-world terminology.[^426]
 - **[[Lightfight]]**: Slang term for a fight involving blasters.[^XRS-110]
-- **Lies like a [[Gran - Legends|Gran]]**: Phrase implying the subject lies numerously and terribly.[^Tale-Crumb-426] Similar to the real-world [American English](https://en.wikipedia.org/wiki/American_English) idiom "lie like a rug," meaning to lie constantly.[^427]
-- **Life's a [[Bith - Legends|Bith]]**: [[Bithuband]] tagline.[^Bithu-428] A pun on the real-world idiom "life's a bitch (and then you die)."[^429]
+- **Lies like a [[Gran - Legends|Gran]]**: Phrase implying the subject lies numerously and terribly.[^Tale-Crumb-427] Similar to the real-world [American English](https://en.wikipedia.org/wiki/American_English) idiom "lie like a rug," meaning to lie constantly.[^428]
+- **Life's a [[Bith - Legends|Bith]]**: [[Bithuband]] tagline.[^Bithu-429] A pun on the real-world idiom "life's a bitch (and then you die)."[^430]
 - **Lift vector**: Vector force exerted by a vehicle to counteract [[Gravity - Legends|gravity]].[^GTSWU1-155]
 - **Lighter**: [[Gallisport]] [[Swoop gang - Legends|swoop gang]] slang. A [[Flamethrower - Legends|flamethrower]].[^SG-34]
 - **Lightfoot**: Armor crew term for infantry attached to tank units.[^RB-41]
-- **Like a [[Stormtrooper - Legends|stormtrooper]] at an [[Ewok - Legends|Ewok]] roast**: A phrase used by [[Moranda Savich]], referring to something visibly appearing out of place.[^VOTF-74] Similar to the real-world idioms "like a fish out of water"[^Fish-out-of-water-430] and "stand/stick out like a sore thumb."[^Sore-thumb-431]
-- **Like a [[Wookiee - Legends|Wookiee]] at a [[Noghri - Legends|Noghri]] family reunion**: Something visibly appearing out of place; alternate version of the phrase "like a stormtrooper at an Ewok roast."[^VOTF-74] Similar to the real-world idioms "like a fish out of water"[^Fish-out-of-water-430] and "stand/stick out like a sore thumb."[^Sore-thumb-431]
+- **Like a [[Stormtrooper - Legends|stormtrooper]] at an [[Ewok - Legends|Ewok]] roast**: A phrase used by [[Moranda Savich]], referring to something visibly appearing out of place.[^VOTF-74] Similar to the real-world idioms "like a fish out of water"[^Fish-out-of-water-431] and "stand/stick out like a sore thumb."[^Sore-thumb-432]
+- **Like a [[Wookiee - Legends|Wookiee]] at a [[Noghri - Legends|Noghri]] family reunion**: Something visibly appearing out of place; alternate version of the phrase "like a stormtrooper at an Ewok roast."[^VOTF-74] Similar to the real-world idioms "like a fish out of water"[^Fish-out-of-water-431] and "stand/stick out like a sore thumb."[^Sore-thumb-432]
 - **Like [[Chubba|chubba]]**: Certainly not.[^Omen-54] Similar to the real-world phrase "like hell."
-- **Like [[Herglic - Legends|Herglic]] on [[Mrlssi|Mrlssti]]**: An old [[Tapani sector - Legends|Tapani]] saying that highlights the comical size comparison between the two [[Species - Legends|species]]; referring to something visibly out of place.[^Lords-of-the-Expanse-432] Similar to the real-world idioms "like a fish out of water"[^Fish-out-of-water-430] and "stand/stick out like a sore thumb."[^Sore-thumb-431]
-- **Like shooting [[Mon Calamari - Legends|Mon Cals]] in a [[Fish - Legends|fish]] bowl**: [[Deal-slang]] for making many easy big deals from less than intelligent clients.[^Gambler-s-Life-6] Similar to the real-world phrase "like shooting fish in a barrell," meaning "extremely easy."[^Fish-barrel-433]
+- **Like [[Herglic - Legends|Herglic]] on [[Mrlssi|Mrlssti]]**: An old [[Tapani sector - Legends|Tapani]] saying that highlights the comical size comparison between the two [[Species - Legends|species]]; referring to something visibly out of place.[^Lords-of-the-Expanse-433] Similar to the real-world idioms "like a fish out of water"[^Fish-out-of-water-431] and "stand/stick out like a sore thumb."[^Sore-thumb-432]
+- **Like shooting [[Mon Calamari - Legends|Mon Cals]] in a [[Fish - Legends|fish]] bowl**: [[Deal-slang]] for making many easy big deals from less than intelligent clients.[^Gambler-s-Life-6] Similar to the real-world phrase "like shooting fish in a barrell," meaning "extremely easy."[^Fish-barrel-434]
 - **[[The Link]]**: Elrood sector slang for an informal sector-wide network of gossipers that passed secrets and rumors throughout the sector.[^Planets-Three-12]
 - **Lint-[[Nerf - Legends|Nerf]]**: Slang term for a large dust-ball, used around [[7 ABY - Legends|7 ABY]].[^XKT-206]
-- **Little [[Gemstone - Legends|gem]]**: [[Nomi Sunrider|Nomi Sunrider's]] nickname for her little daughter, [[Vima Sunrider|Vima]].[^Tales-audio-434]
-- **Little [[Poodoo - Legends|poodoo]]**: An insult.[^Stealth-380] Similar to the rude real-world slang term "little shit."[^435]
-- **A load of [[Drutash grub|drutash]] castings**: [[Sullustan - Legends|Sullustan]] expression for something that is not true.[^Crucible-343] Similar to the real-world idiom "a load of crap, nonsense, rubbish, etc."[^436]
-- **A load of poodoo**: Referring to something that is not true.[^Apocalypse-437] Similar to the real-world rude slang phrase "a load of shit."[^438]
+- **Little [[Gemstone - Legends|gem]]**: [[Nomi Sunrider|Nomi Sunrider's]] nickname for her little daughter, [[Vima Sunrider|Vima]].[^Tales-audio-435]
+- **Little [[Poodoo - Legends|poodoo]]**: An insult.[^Stealth-380] Similar to the rude real-world slang term "little shit."[^436]
+- **A load of [[Drutash grub|drutash]] castings**: [[Sullustan - Legends|Sullustan]] expression for something that is not true.[^Crucible-343] Similar to the real-world idiom "a load of crap, nonsense, rubbish, etc."[^437]
+- **A load of poodoo**: Referring to something that is not true.[^Apocalypse-438] Similar to the real-world rude slang phrase "a load of shit."[^439]
 - **Loca murishani!**: Crazy [[Bounty hunter - Legends|bounty hunters]]![^Legacy-41-47][^Legacy-glossary-2-337]
-- **Local Rocket-Fuel**: Slang for any home-brewed [[Alcohol - Legends|alcoholic beverage]].[^LOE-439]
-- **LOL**: Acronym for "laugh out loud," used in [[E-mail|e-mail]] to express that something is amusing.[^XWA-56] Real-world abbreviation.[^440]
+- **Local Rocket-Fuel**: Slang for any home-brewed [[Alcohol - Legends|alcoholic beverage]].[^LOE-440]
+- **LOL**: Acronym for "laugh out loud," used in [[E-mail|e-mail]] to express that something is amusing.[^XWA-56] Real-world abbreviation.[^441]
 - **Long [[Limb - Legends|Arm]] of the [[Galactic Empire - Legends|Empire]]**: [[Artillery - Legends|Artillery]] fire.[^RB-41]
-- **Look like something the [[Scurrier - Legends|scurrier]] dragged in**: To look very dirty.[^Sandstorm-80] Similar to the real-world idiom "look like something the cat dragged in."[^441]
+- **Look like something the [[Scurrier - Legends|scurrier]] dragged in**: To look very dirty.[^Sandstorm-80] Similar to the real-world idiom "look like something the cat dragged in."[^442]
 - **Loot**: [[Galactic Empire - Legends|Imperial]] slang for [[Lieutenant - Legends|lieutenant]].[^DS-21]
 - **Lorda**: [[Huttese - Legends|Huttese]] for "boss." "Ma lorda" was the Huttese equivalent of "my lord."[^GPBTG-156]
-- **[[Lords of Atron]]!**: An exclamation.[^BoG-442] Similar to real-world exclamations like "good lord", "oh lord" etc.[^443]
+- **[[Lords of Atron]]!**: An exclamation.[^BoG-443] Similar to real-world exclamations like "good lord", "oh lord" etc.[^444]
 - **Lost in the Wastes**: [[Mos Eisley - Legends|Mos Eisley]] phrase for being totally unprepared for a given situation. Refers to getting lost in the [[Jundland Wastes - Legends|Jundland Wastes]].[^Galaxy-Guide-7-51]
 - **Loz noy jitat**: A curse.[^Legacy-glossary-3-150]
 - **Lullaby**: [[Alliance Intelligence - Legends|Alliance Intelligence]] slang for [[Suicide pill - Legends|suicide pill]].[^Rebel-Alliance-Sourcebook-5]
-- **Lurdo**: An [[Ewokese - Legends|Ewokese]] term meaning jerk, dummy, etc.[^COC-237][^Warrior-Lurdo-444][^Called-Me-445]
+- **Lurdo**: An [[Ewokese - Legends|Ewokese]] term meaning jerk, dummy, etc.[^COC-237][^Warrior-Lurdo-445][^Called-Me-446]
 - **Lubed**: An exclamation used by [[Ben Skywalker]], meaning cool.[^LOTF-B-315]
-- **[[Lum - Legends|Lum]] run**: A task or assignment that has become common or routine, or an endeavor that involves little to no risks.[^Lumrunners-446] Similar to the real-world noun "milk run."[^Milk-run-99]
-- **Lumrunner**: Term given to [[Smuggler - Legends|smugglers]] who made difficult or even impossible runs look common or routine. It was also a term to describe individuals who gained a reputation for doing easy work or handling low-risk assignments.[^Lumrunners-446] Similar to the real-world noun "milk run."[^Milk-run-99]
+- **[[Lum - Legends|Lum]] run**: A task or assignment that has become common or routine, or an endeavor that involves little to no risks.[^Lumrunners-447] Similar to the real-world noun "milk run."[^Milk-run-99]
+- **Lumrunner**: Term given to [[Smuggler - Legends|smugglers]] who made difficult or even impossible runs look common or routine. It was also a term to describe individuals who gained a reputation for doing easy work or handling low-risk assignments.[^Lumrunners-447] Similar to the real-world noun "milk run."[^Milk-run-99]
 - **[[Lylek - Legends|Lylek]]-dung-grubber**: An insult used by the [[Twi'lek - Legends|Twi'lek]] [[Swilja Fenn]], referring to the lylek, a [[Ryloth - Legends|Ryloth]] predator.[^Conquest-52]
 
 ## M
 
 - **[[Madclaw]]**: Term for a [[Wookiee - Legends|Wookiee]] who has lashed out against another Wookiee with their claws, which is considered dishonorable and/or a sign of insanity in Wookiee culture.[^KOTOR-40]
-- **Make-work**: Work intended to keep a being occupied rather than produce anything of value.[^The-Hive-447] Similar to the real-world expression "busy work".
+- **Make-work**: Work intended to keep a being occupied rather than produce anything of value.[^The-Hive-448] Similar to the real-world expression "busy work".
 - **Mandie**: A derogatory term for [[Mandalorian shock trooper|Mandalorian shock troopers]], used by [[Galactic Republic - Legends|Old Republic]] troops.[^CSWE-125]
 - **Manding**: A juvenile slang term with the implied meaning of very or totally, used in the [[Tapani sector - Legends|Tapani sector]] of the galaxy.[^GNN6-235]
-- **Man-of-the-galaxy**: A being with a wide range of experience.[^SOTEn-448] Similar to the real-world expression "man of the world".
+- **Man-of-the-galaxy**: A being with a wide range of experience.[^SOTEn-449] Similar to the real-world expression "man of the world".
 - **[[May the Force be with you - Legends|May the Force be with you]]**: Used to wish an individual good luck[^ANH-32] or good will.[^ROTS-386]
-- **May your tribe find joy**: [[Eickarie]] version of greetings with reply **may your tribe find wealth**.[^Fool-s-Bargain-449]
-- **May warrior's fortune smile on our efforts**: A phrase used by [[Syndic - Legends|Syndic]] [[Mitth'ras'safis - Legends|Mitth'ras'safis]] before his death aboard *[[Outbound Flight]]* and [[Captain of the Line - Legends|Senior Captain]] [[Mitth'raw'nuruodo - Legends|Mitth'raw'nuruodo]] during his campaign prior to the [[Battle for Outbound Flight|Battle of Outbound Flight]].[^Outbound-Flight-450]
+- **May your tribe find joy**: [[Eickarie]] version of greetings with reply **may your tribe find wealth**.[^Fool-s-Bargain-450]
+- **May warrior's fortune smile on our efforts**: A phrase used by [[Syndic - Legends|Syndic]] [[Mitth'ras'safis - Legends|Mitth'ras'safis]] before his death aboard *[[Outbound Flight]]* and [[Captain of the Line - Legends|Senior Captain]] [[Mitth'raw'nuruodo - Legends|Mitth'raw'nuruodo]] during his campaign prior to the [[Battle for Outbound Flight|Battle of Outbound Flight]].[^Outbound-Flight-451]
 - **Max-mag** or **maxmag**: Maximum magnification,[^MBS-85] like in "maxmag that," which means "magnify that."[^Star-by-Star-23]
 - **[[Meatbag - Legends|Meatbag]]**: A derogatory term coined by [[HK-47]] to describe any organic being; HK-47 first used this term in reference to [[Darth Malak|Malak]].[^KOTOR-40][^KOTOR2-123]
 - **Meat can**: Slang for [[Soldier - Legends|soldier]], referring to [[Armor - Legends|armor]].[^RC-TZ-7] The term was also used to reference [[Clone commando - Legends|clone commandos]].[^CSWE-125]
 - **Meat droid**: A derogatory term for [[Clone trooper - Legends|clone troopers]].[^CSWE-125]
 - **Mechanical(s)**: Slang for [[Droid - Legends|droids]] and other self-operating machinery.[^GTSWU1-155]
 - **Medilab**: A medical laboratory. Alternately, **medlab**.[^KOTOR2-123]
-- **Meet one's destiny**: A euphemism for [[Death - Legends|death]], in particular during a duel or other conflict. Can be used directly towards the opponent (using the second person possessive for the subject of the phrase)[^ROTJ-50] or in reference to someone having been killed in a duel.[^Barely-Tolerable-2-451]
+- **Meet one's destiny**: A euphemism for [[Death - Legends|death]], in particular during a duel or other conflict. Can be used directly towards the opponent (using the second person possessive for the subject of the phrase)[^ROTJ-50] or in reference to someone having been killed in a duel.[^Barely-Tolerable-2-452]
 - **Mesh'la**: Beautiful.[^Legacy-glossary-3-150]
-- **A microcircuit in a stack of electronic scraps**: Something that is considered extremely hard to find, mainly due to the size of the area you'd need to search.[^GG3-452] Similar to the real-world phrase "a needle in a haystack".[^453]
+- **A microcircuit in a stack of electronic scraps**: Something that is considered extremely hard to find, mainly due to the size of the area you'd need to search.[^GG3-453] Similar to the real-world phrase "a needle in a haystack".[^454]
 - **Milking**: A mild expletive.[^DS-21]
 - **Milking [[Mopak|mopak]]**: Exclamation.[^DS-21] Similar to the real-world phrase "holy shit"; see **mopak**.
 - **Mineral grubber**: An underground miner.[^SME-325]
-- **[[Minions of Xendor]]!**: An exclamation.[^tps-454] This also refers to the followers of the [[Darksider|darksider]] [[Xendor]] during the [[Jedi - Legends|Jedi]] conflict known as the [[First Great Schism]].[^Heritage-of-the-Sith-455]
+- **[[Minions of Xendor]]!**: An exclamation.[^tps-455] This also refers to the followers of the [[Darksider|darksider]] [[Xendor]] during the [[Jedi - Legends|Jedi]] conflict known as the [[First Great Schism]].[^Heritage-of-the-Sith-456]
 - **Moactan teel**: A rare [[Cheunh - Legends|Cheunh]] expletive, roughly translated to "fair-[[Hair - Legends|haired]]," implying that something about the person was non-[[Chiss - Legends|Chiss]].[^FH1-225]
 - **Moisture boy**: Young [[Moisture farmer - Legends|moisture farmers]] who come to Mos Eisley headstrong and lacking common sense. Refers to anyone who doesn't know their way around. Highly offensive in [[Moisture farm - Legends|farming]] communities.[^Galaxy-Guide-7-51]
-- **[[Mon Calamari - Legends|Mon Cals]] in a [[Fish - Legends|fish]] bowl**: [[Deal-slang]] for many easy big deals from less than intelligent clients.[^Gambler-s-Life-6] Similar to the real-world phrase "like shooting fish in a barrell," meaning "extremely easy."[^Fish-barrel-433]
-- **[[Monkey-lizard]] chase**: A futile search.[^Fury-456] Similar to the real-world phrase wild goose chase.[^Goosey-288]
+- **[[Mon Calamari - Legends|Mon Cals]] in a [[Fish - Legends|fish]] bowl**: [[Deal-slang]] for many easy big deals from less than intelligent clients.[^Gambler-s-Life-6] Similar to the real-world phrase "like shooting fish in a barrell," meaning "extremely easy."[^Fish-barrel-434]
+- **[[Monkey-lizard]] chase**: A futile search.[^Fury-457] Similar to the real-world phrase wild goose chase.[^Goosey-288]
 - **Moojpuck**: An [[Ansionian]] expletive, often used by the [[Gwurran]].[^TAS-59]
-- **Mopak**: An expletive. It could refer to nonsense, e.g. "pure mopak";[^DS-21] trouble, e.g. "**in deep mopak**";[^TAS-59] a bad situation, e.g. "all the mopak [[Jax Pavan|Jax]] had been through";[^Jedi-Twilight-457] or something of bad quality, e.g. "He's a mopak [[Bodyguard - Legends|bodyguard]]."[^Leebo-458] It could also be used as an insult, such as "the stupid mopak";[^DS-21] or as an exclamation, e.g. "**milking mopak**."[^DS-21] The phrase "**scare the mopak out of**" meant to terrify someone.[^The-Last-Jedi-271] The use of the word is similar to the real-world swear word "shit."
-- **Moron**: A stupid or foolish individual.[^AFM-459]
-- **Mos**: Element of [[Tatooine - Legends|Tatooine]] cities (e.g. [[Mos Eisley - Legends|Mos Eisley]]).[^Worlds-Episode-I-460]
+- **Mopak**: An expletive. It could refer to nonsense, e.g. "pure mopak";[^DS-21] trouble, e.g. "**in deep mopak**";[^TAS-59] a bad situation, e.g. "all the mopak [[Jax Pavan|Jax]] had been through";[^Jedi-Twilight-458] or something of bad quality, e.g. "He's a mopak [[Bodyguard - Legends|bodyguard]]."[^Leebo-459] It could also be used as an insult, such as "the stupid mopak";[^DS-21] or as an exclamation, e.g. "**milking mopak**."[^DS-21] The phrase "**scare the mopak out of**" meant to terrify someone.[^The-Last-Jedi-271] The use of the word is similar to the real-world swear word "shit."
+- **Moron**: A stupid or foolish individual.[^AFM-460]
+- **Mos**: Element of [[Tatooine - Legends|Tatooine]] cities (e.g. [[Mos Eisley - Legends|Mos Eisley]]).[^Worlds-Episode-I-461]
 - **[[Mosquito - Legends|Mosquitos]]**: Used by [[Treve]] to refer to a group of [[Confederacy of Independent Systems - Legends|Separatist]] [[Remote droid|remote droids]].[^Stealth-380]
 - **[[Parent - Legends|Mother]]**: [[Alliance Intelligence - Legends|Alliance Intelligence]] slang for [[Case officer - Legends|case officer]].[^Rebel-Alliance-Sourcebook-5]
-- **Mother of [[Kurkuoth|Kwath]]!**: An exclamation.[^PoNR-461] Similar to the real-world interjection "mother of God."[^Holy-mother-353]
+- **Mother of [[Kurkuoth|Kwath]]!**: An exclamation.[^PoNR-462] Similar to the real-world interjection "mother of God."[^Holy-mother-353]
 - **Mradhe Muck**: A curse, as in "What the blinkin' mradhe muck is going on here?"[^Specter-of-the-Past-33]
-- **MRR**: An abbreviation of "Meals ready to regurgitate," the name given by Rebel Alliance fighter pilots to food provided by Imperial forces after capture[^MRR-462]
+- **MRR**: An abbreviation of "Meals ready to regurgitate," the name given by Rebel Alliance fighter pilots to food provided by Imperial forces after capture[^MRR-463]
 - **[[Much Regret Unable|MRU]]**: Much regret, unable.[^RC-TZ-7]
-- **[[Mudcrutch]]**: An insult.[^Republic-57-463] Also **mudcrutch whelp**.[^Path-of-Destruction-210]
+- **[[Mudcrutch]]**: An insult.[^Republic-57-464] Also **mudcrutch whelp**.[^Path-of-Destruction-210]
 - **Mudfoot**: Armor crew term for infantry attached to walker units.[^RB-41]
 - **Mudlicker**: An insult meaning unskilled or incompetent.[^KOTOR2-123]
-- **Mulligrubs**: An expression of unease, as in "gave her the mulligrubs."[^TFAD-464] Similar to the real-world phrase "give someone the creeps."[^465]
+- **Mulligrubs**: An expression of unease, as in "gave her the mulligrubs."[^TFAD-465] Similar to the real-world phrase "give someone the creeps."[^466]
 - **Munk**: A [[Stassian]] expletive, indicating a form of excrement.[^Ringers-255]
-- **[[Murglak - Legends|Murglak]]**: An insult;[^Star-Wars-20-466] derogatory [[Spacer - Legends|spacer]] term.[^Legacy-glossary-3-150] See also **son of a Murglak**.
+- **[[Murglak - Legends|Murglak]]**: An insult;[^Star-Wars-20-467] derogatory [[Spacer - Legends|spacer]] term.[^Legacy-glossary-3-150] See also **son of a Murglak**.
 - **[[Mynock - Legends|Mynock]]**: (v) To scavenge or steal from another, to profit from another's accomplishment or loot from another's kill (e.g., "someone comes along and mynocks your kill").[^KOTOR2-123] Also a non-[[Canon|canon]] insult, e.g. "crazy old mynock."[^Ghost-131]
 - **Mynock [[Muffin - Legends|muffins]]!**: An expletive similar to **[[Bantha fodder - Legends|bantha fodder]]**.[^LCSTB-132]
 - **Mynock with his tail on fire**: Slang for an irresistible attraction.[^Specter-of-the-Past-33] Similar to the real-world phrase "moth to a light".
 - **Myra's tentacles**: An exclamation.[^Stock-290]
-- **My [[Star - Legends|stars]]**: Exclamation of shock[^Legacy-War-2-467] or surprise.[^Tyrant-231] A real-world exclamation that is now regarded as archaic.[^468] Also similar to another, real-world exclamation, "oh my God!"[^469]
+- **My [[Star - Legends|stars]]**: Exclamation of shock[^Legacy-War-2-468] or surprise.[^Tyrant-231] A real-world exclamation that is now regarded as archaic.[^469] Also similar to another, real-world exclamation, "oh my God!"[^470]
 
 ## N
 
 - **Nebbie**: A [[Alliance to Restore the Republic - Legends|Rebel Alliance]] term for the [[EF76 Nebulon-B escort frigate - Legends|EF76 Nebulon-B escort frigate]].[^Galaxy-at-War-4]
-- **Needle match**: A phrase used by [[Grand Army of the Republic - Legends|Grand Army of the Republic]] leaders to refer to a personal disagreement between men[^NeedleMatch-470]
+- **Needle match**: A phrase used by [[Grand Army of the Republic - Legends|Grand Army of the Republic]] leaders to refer to a personal disagreement between men[^NeedleMatch-471]
 - **Neep**: A slang term for a person that installs computer systems.[^CSWE-125]
 - **Neg that**: Expression used by [[Jaina Solo Fel|Jaina Solo]] and [[Tahiri Veila]] to mean "that's negative" or "false."[^Star-by-Star-23]
 - **Negatron**: A negative interjection essentially meaning "no."[^HSLL-165]
 - **Neimie**: [[Clone Wars - Legends|Clone Wars]]-era slang for [[Neimoidian - Legends|Neimoidians]].[^CSWE-125]
-- **[[Nerf - Legends|Nerf]] and [[Wookiee - Legends|Wookiee]] Show**: An overstaged presentation.[^Traitor-471] Similar to the real-world "dog and pony show."[^472]
+- **[[Nerf - Legends|Nerf]] and [[Wookiee - Legends|Wookiee]] Show**: An overstaged presentation.[^Traitor-472] Similar to the real-world "dog and pony show."[^473]
 - **Nerf-[[Brain - Legends|brain]]**: An insult, referring to a stupid person.[^Renegade-183] Similar to the real-world insult "birdbrain."[^Birdbrain-44]
-- **Nerf dung**: An insult.[^Eaten-Alive-473] Similar to the real-world noun "piece of shit."[^Piece-of-shit-474]
-- **[[Nerf herder - Legends|Nerf herder]]**: Individuals who herded members of the nerf [[Species - Legends|species]]; used as an insult.[^ESB-9][^SWL2-331] The corresponding adjective for the insult "nerf herder" was "**nerf-herding**"; when [[Salla Zend]] was reunited with her former lover [[Han Solo - Legends|Han Solo]], she referred to him as a "nerf-herdin' son of a —."[^Dark-Empire-3-475]
-- **Nerf-rider**: An insult.[^Dark-Empire-II-1-476]
-- **[[Nek - Legends|Nek]] take it**: A curse used on [[Nar Shaddaa - Legends|Nar Shaddaa]].[^SW-1998-20-477]
+- **Nerf dung**: An insult.[^Eaten-Alive-474] Similar to the real-world noun "piece of shit."[^Piece-of-shit-475]
+- **[[Nerf herder - Legends|Nerf herder]]**: Individuals who herded members of the nerf [[Species - Legends|species]]; used as an insult.[^ESB-9][^SWL2-331] The corresponding adjective for the insult "nerf herder" was "**nerf-herding**"; when [[Salla Zend]] was reunited with her former lover [[Han Solo - Legends|Han Solo]], she referred to him as a "nerf-herdin' son of a —."[^Dark-Empire-3-476]
+- **Nerf-rider**: An insult.[^Dark-Empire-II-1-477]
+- **[[Nek - Legends|Nek]] take it**: A curse used on [[Nar Shaddaa - Legends|Nar Shaddaa]].[^SW-1998-20-478]
 - **Nekouda**: A [[Ysannan - Legends|Ysannan]] curse.[^Empire-s-End-1-196]
 - **Nerve Burner**: An insult referring to mental stability.[^ESB-9]
-- **[[Nessie]]**: Slang for a native of the [[Stenness Node]].[^TOTJ-3-478]
+- **[[Nessie]]**: Slang for a native of the [[Stenness Node]].[^TOTJ-3-479]
 - **Nest-fellow**: A Basic term for anyone from the same hive or colony.[^CSWE-125]
 - **Never let me see his traitorous [[Mouth - Legends|beak]] again**: Spoken by the [[Targonnian]] [[Craw]] while firing a [[Craw's chief advisor|fellow Targonnian]];[^Droids-6-128] similar to the way a non-[[Bird - Legends|avian]] might say "never let me see his traitorous face again."
-- **Newsblink**: A small piece of news that was delivered quickly[^Newsblink-479]
+- **Newsblink**: A small piece of news that was delivered quickly[^Newsblink-480]
 - **NFQ**: Normal For [[Qiilura - Legends|Qiilura]]. Slang used by clone commandos during a mission on Qiilura.[^RC-HC-160]
 - **Nicely dressed**: Gambler slang for any being very obviously carrying weapons, such as bounty hunters. The opposite of **stylishly dressed.**[^CSWE-125]
 - **Nightcrawler**: Term used by inhabitants of Tatooine for small insects active during the night.[^GTSWU1-155]
-- **[[No-being's-land]]**: An area separating two or more opposing ground forces, but unclaimed by none. Often reduced to a wasteland, and virtually always dangerous.[^JT-178] Similar to the real-world noun "no-man's land."[^480]
-- **No [[Poodoo - Legends|poodoo]]**: Used as an expression of surprise.[^DS-21] Similar to the real-world offensive idiom "no shit."[^481]
-- **Noob**: A new addition to a military unit; often pejorative. Can also refer to a veteran making a rookie mistake. The corresponding adjective was **noobish**.[^Legacy-4-184][^Vortex-27][^Legacy-14-482]"Noob" is a real-world noun for an inexperienced person.[^483]
+- **[[No-being's-land]]**: An area separating two or more opposing ground forces, but unclaimed by none. Often reduced to a wasteland, and virtually always dangerous.[^JT-178] Similar to the real-world noun "no-man's land."[^481]
+- **No [[Poodoo - Legends|poodoo]]**: Used as an expression of surprise.[^DS-21] Similar to the real-world offensive idiom "no shit."[^482]
+- **Noob**: A new addition to a military unit; often pejorative. Can also refer to a veteran making a rookie mistake. The corresponding adjective was **noobish**.[^Legacy-4-184][^Vortex-27][^Legacy-14-483]"Noob" is a real-world noun for an inexperienced person.[^484]
 - **Noodlefishing**: A term [[Leia Organa Solo - Legends|Leia Organa Solo]] used to describe the mindless activities of most politicians' lives.[^CSWE-125]
-- **Not firing on all thrusters**: Not entirely sane.[^Traitor-471]
-- **Not give a bucket of [[Tusker|tusker]] poop**: A [[Korun - Legends|Korun]] phrase, meaning not to care about something at all.[^SP-142] Similar to the real-world offensive idiom "not give a shit."[^484]
-- **Not the brightest [[Lightsaber - Legends|lightsaber]] in sheath**: Unintelligent,[^Outgunned-485] similar to the real world idiom "not the sharpest knife in the drawer."[^Look-sharp-486]
-- **Not \[their\] cup of elba**: Something a person doesn't particularly like.[^VOTF-74] Similar to the real-world phrase, "not \[their\] cup of tea".[^Cup-of-tea-487]
+- **Not firing on all thrusters**: Not entirely sane.[^Traitor-472]
+- **Not give a bucket of [[Tusker|tusker]] poop**: A [[Korun - Legends|Korun]] phrase, meaning not to care about something at all.[^SP-142] Similar to the real-world offensive idiom "not give a shit."[^485]
+- **Not the brightest [[Lightsaber - Legends|lightsaber]] in sheath**: Unintelligent,[^Outgunned-486] similar to the real world idiom "not the sharpest knife in the drawer."[^Look-sharp-487]
+- **Not \[their\] cup of elba**: Something a person doesn't particularly like.[^VOTF-74] Similar to the real-world phrase, "not \[their\] cup of tea".[^Cup-of-tea-488]
 - **Nova-happy**: An insult used by [[Jolli]] to describe [[Han Solo - Legends|Han Solo]] in response to his insulting her; exact meaning uncertain; compare **[[Realspace - Legends|space]]-happy**.[^SW7-102]
 - **Noxious**: An [[Alliance Intelligence - Legends|Alliance Intelligence]] term for [[Imperial Security (disambiguation)|Imperial Security]][^Rebel-Alliance-Sourcebook-5] and [[Imperial Security Bureau - Legends|ISB]] personnel.[^CSWE-125]
 - **NRU**: Nice Red Uniform. [[Alliance Special Operations - Legends|SpecOps]] slang for [[Emperor's Royal Guard - Legends|Imperial Royal Guardsmen]].[^GG9-2]
-- **Nut**: Slang noun for a crazy person.[^Underworld-488] Real-world noun.[^489]
+- **Nut**: Slang noun for a crazy person.[^Underworld-489] Real-world noun.[^490]
 - **Nuts**: Slang adjective for crazy.[^SW8-39][^KOTOR-40] Real-world word.
 
 ## O
 
-- **Off your [[Repulsorlift - Legends|repulsors]]**: Crazy.[^SWV-490] Similar to the real-world idiom "off your rocker."[^491]
-- **Oh crap**: Expression of dismay, usually used in anger or frustration.[^SWV-490] Offensive real-world interjection.[^492]
-- **Oh [[God - Legends|gods]]!**: Exclamation of relief.[^Rebel-Heist-3-493] Extension of the real-world exclamation "oh god."
-- **Oh mooie-mooie**: [[Gungan - Legends|Gungan]] exclamation.[^TPM-100] Phonetically similar to the real-world idiom "my oh my."[^494]
-- **Oh my**: Exclamation of surprise or incredulity[^TPM-100] from the real world.[^495]
+- **Off your [[Repulsorlift - Legends|repulsors]]**: Crazy.[^SWV-491] Similar to the real-world idiom "off your rocker."[^492]
+- **Oh crap**: Expression of dismay, usually used in anger or frustration.[^SWV-491] Offensive real-world interjection.[^493]
+- **Oh [[God - Legends|gods]]!**: Exclamation of relief.[^Rebel-Heist-3-494] Extension of the real-world exclamation "oh god."
+- **Oh mooie-mooie**: [[Gungan - Legends|Gungan]] exclamation.[^TPM-100] Phonetically similar to the real-world idiom "my oh my."[^495]
+- **Oh my**: Exclamation of surprise or incredulity[^TPM-100] from the real world.[^496]
 - **Oh my goodness**: Exclamation of surprise[^AOTC-91] from the real world.
-- **Oh my skies**: Exclamation,[^RFC-496] similar to the real-world phase "oh my God/goodness."
-- **Oh, my [[Star - Legends|stars]]**: An exclamation.[^SOL-270][^SW-99-497][^Empire-17-498] Real-world [American English](https://en.wikipedia.org/wiki/American_English) interjection.[^499]
-- **Old Order**: A term used to describe the [[Galactic Republic - Legends|Galactic Republic]] as far back as the [[Mandalorian Wars]], when it was used by [[Cassus Fett]].[^The-Taris-Holofeed-Special-Proclamation-500] It was also used to refer to the original [[Jedi Order - Legends|Jedi Order]] after the establishment of the [[New Jedi Order]].[^DT1-361]
+- **Oh my skies**: Exclamation,[^RFC-497] similar to the real-world phase "oh my God/goodness."
+- **Oh, my [[Star - Legends|stars]]**: An exclamation.[^SOL-270][^SW-99-498][^Empire-17-499] Real-world [American English](https://en.wikipedia.org/wiki/American_English) interjection.[^500]
+- **Old Order**: A term used to describe the [[Galactic Republic - Legends|Galactic Republic]] as far back as the [[Mandalorian Wars]], when it was used by [[Cassus Fett]].[^The-Taris-Holofeed-Special-Proclamation-501] It was also used to refer to the original [[Jedi Order - Legends|Jedi Order]] after the establishment of the [[New Jedi Order]].[^DT1-361]
 - **Old Spaceman's Home**: Retirement; to a [[Spacer - Legends|spacer]].[^HSSE-69]
 - **Old Spacer's Home**: Retirement for spacers.[^TFO-318]
-- **Old timer**: A term used by [[Han Solo - Legends|Han Solo]] to describe or address old men such as [[Don-Wan Kihotay]] and [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]].[^SW11-61] Real-world noun.[^501]
+- **Old timer**: A term used by [[Han Solo - Legends|Han Solo]] to describe or address old men such as [[Don-Wan Kihotay]] and [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]].[^SW11-61] Real-world noun.[^502]
 - **OmegaAxl**: Expression of awesomeness.[^DL-277]
-- **One-[[Eye - Legends|eyed]] [[Egg - Legends|egg]]-sucking sons of slime-devils**: An insult.[^The-Last-One-Standing-TTOBF-502] "Egg-sucking" is similar to the real-world noun "suck-egg," referring to someone who is young, stupid, or despicable.[^Suck-egg-158] "Sons of slime-devils" is similar to the real-world idiom "sons of bitches," the plural form of "son of a bitch."[^Son-of-a-503]
-- **One [[Mynock - Legends|mynock]] does not an infestation make**: Proverb used by [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]]; one instance of an event does not necessarily indicate a trend.[^Wild-Space-154] Similar to the real-world phrase "one swallow does not make a summer."[^504]
-- **Only [[Human - Legends|human]]**: Meaning that humans can't be expected to be perfect, and it is normal for them to do wrong things.[^XKT-206] Real-world phrase.[^505]
-- **On someone's [[Afterburner - Legends|afterburners]]**: Following someone closely.[^S-C2-111] Similar to the real-world phrase "(hot) on someone's heels."[^506]
-- **One [[Stang - Legends|Stang]] of a [[Time - Legends|time]]**: Used to describe something difficult, e.g., "We'll have one Stang of a time getting them to surface again."[^SME-325] Similar to the real-world phrase "one hell of a time."[^507]
-- **Ootman**: Huttese for "outlander."[^Kenobi-508]
-- **Open [[Mouth - Legends|mouth]], insert [[Boot - Legends|boot]]**: Meaning someone has said something inappropriate.[^SW8-39] Similar to the real-world idiom "put your foot in your mouth."[^509]
+- **One-[[Eye - Legends|eyed]] [[Egg - Legends|egg]]-sucking sons of slime-devils**: An insult.[^The-Last-One-Standing-TTOBF-503] "Egg-sucking" is similar to the real-world noun "suck-egg," referring to someone who is young, stupid, or despicable.[^Suck-egg-158] "Sons of slime-devils" is similar to the real-world idiom "sons of bitches," the plural form of "son of a bitch."[^Son-of-a-504]
+- **One [[Mynock - Legends|mynock]] does not an infestation make**: Proverb used by [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]]; one instance of an event does not necessarily indicate a trend.[^Wild-Space-154] Similar to the real-world phrase "one swallow does not make a summer."[^505]
+- **Only [[Human - Legends|human]]**: Meaning that humans can't be expected to be perfect, and it is normal for them to do wrong things.[^XKT-206] Real-world phrase.[^506]
+- **On someone's [[Afterburner - Legends|afterburners]]**: Following someone closely.[^S-C2-111] Similar to the real-world phrase "(hot) on someone's heels."[^507]
+- **One [[Stang - Legends|Stang]] of a [[Time - Legends|time]]**: Used to describe something difficult, e.g., "We'll have one Stang of a time getting them to surface again."[^SME-325] Similar to the real-world phrase "one hell of a time."[^508]
+- **Ootman**: Huttese for "outlander."[^Kenobi-509]
+- **Open [[Mouth - Legends|mouth]], insert [[Boot - Legends|boot]]**: Meaning someone has said something inappropriate.[^SW8-39] Similar to the real-world idiom "put your foot in your mouth."[^510]
 - **[[Ord (disambiguation)|Ord]]**: Acronym for [[Ordnance - Regional Depot - Legends|Ordnance/Regional Depot]]. Often an element in place names, for instance [[Ord Mantell - Legends|Ord Mantell]], [[Ord Cestus - Legends|Ord Cestus]], or [[Ord Pardron - Legends|Ord Pardron]].
 - **Organics**: A derogatory term coined by [[HK-50 series assassin droid|HK-50s]] to describe any organic being. This term made [[HK-47]] very upset, prompting him to say, *"'Anger' would be an understatement for the heat that builds up in my behavior core when these cheap imitations make their presence felt throughout the galaxy."*[^KOTOR2-123]
 - **Orphan**: [[Alliance Intelligence - Legends|Alliance Intelligence]] slang for disbanding an intelligence network, thereby "orphaning" the agents in the field.[^Rebel-Alliance-Sourcebook-5]
-- **Osik**: Mandalorian expletive, referring to excrement.[^RC-TZ-7][^Odds-510] Similar to the real-world swear word "shit."
-- **[[Ossus Day]]**: A day of reflection, coined by Jedi but also observed in many parts of [[The galaxy - Legends|the galaxy]].[^GatORW-511]
+- **Osik**: Mandalorian expletive, referring to excrement.[^RC-TZ-7][^Odds-511] Similar to the real-world swear word "shit."
+- **[[Ossus Day]]**: A day of reflection, coined by Jedi but also observed in many parts of [[The galaxy - Legends|the galaxy]].[^GatORW-512]
 - **Ou**: Apparently, the [[Alwari]] term for "oh."[^TAS-59]
 - **Outboard**: A term used to describe the outer hull of a [[Starship - Legends|starship]], something mounted on the hull of a ship, or something outside the ship entirely.[^GTSWU1-155]
-- **Out of the woods**: A phrase meaning "escaped from danger" used by Han Solo.[^SW5-171] Real-world idiom.[^512]
-- **[[Outlander]]**: A term used to describe or address someone from a different [[Planet - Legends|planet]].[^AOTC-91] Real-world noun for someone who hails from another country or area.[^513]
+- **Out of the woods**: A phrase meaning "escaped from danger" used by Han Solo.[^SW5-171] Real-world idiom.[^513]
+- **[[Outlander]]**: A term used to describe or address someone from a different [[Planet - Legends|planet]].[^AOTC-91] Real-world noun for someone who hails from another country or area.[^514]
 - **Out of deep [[Ronto - Legends|ronto]] [[Poodoo - Legends|poodoo]]**: To stay out of trouble.[^Patterns-381]
-- **Out of your [[Midi-chlorian - Legends|midi-chlorian]] mind**: Non-[[Canon|canon]] phrase meaning crazy, inzane; spoken to a [[Mace Windu - Legends|Jedi]].[^Force-Fiction-514] Extension of the real-world idiom "out of your mind."
+- **Out of your [[Midi-chlorian - Legends|midi-chlorian]] mind**: Non-[[Canon|canon]] phrase meaning crazy, inzane; spoken to a [[Mace Windu - Legends|Jedi]].[^Force-Fiction-515] Extension of the real-world idiom "out of your mind."
 - **Outworlder**: Another term used to describe or address someone from a different planet.[^SW7-102]
 
 ## P
@@ -1060,42 +1061,42 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **Pacify**: [[Alliance Intelligence - Legends|Alliance Intelligence]] slang for to [[Death - Legends|kill]].[^Rebel-Alliance-Sourcebook-5]
 - **P for Plenty**: A phrase used by [[Kal Skirata|Kal Skirata's]] trained group of [[Null-class Advanced Recon Commando|Null ARCs]] to describe the amount of explosives needed in any given situation.[^RC-HC-160]
 - **Pagh**: A dismissive or derisive [[Ansionian (language)|Ansionian]] term.[^TAS-59]
-- **Pain in the [[Choobies - Legends|choobies]]**: An expression used for something that caused discomfort or was otherwise troublesome.[^Dark-Forces-4-515] Similar to the real-world offensive idiom "pain in the ass/butt."[^516]
-- **[[Palpatine - Legends|Palpatine's]] advocate**: Challenging the popular opinion by voicing an opposing view in order to encourage discussion and thought on the topic.[^rev-321] Similar to the real-world noun "devil's advocate."[^517]
+- **Pain in the [[Choobies - Legends|choobies]]**: An expression used for something that caused discomfort or was otherwise troublesome.[^Dark-Forces-4-516] Similar to the real-world offensive idiom "pain in the ass/butt."[^517]
+- **[[Palpatine - Legends|Palpatine's]] advocate**: Challenging the popular opinion by voicing an opposing view in order to encourage discussion and thought on the topic.[^rev-321] Similar to the real-world noun "devil's advocate."[^518]
 - **Palpatine's got a [[Darth Sidious' lightsabers|lightsaber]]**: An expression used when a person doubted someone else.[^DS-21] A reference to Palpatine's deception.
 - **Palps**: A term commonly used for Chancellor/Emperor [[Palpatine - Legends|Palpatine]] by [[Omega Squad|Omega]] and [[Delta Squad - Legends|Delta]] squads.[^O66-363]
 - **Parking slip**: A defined space to park surface vehicles.[^GTSWU1-155]
 - **[[Pateesa (phrase) - Legends|Pateesa]]**: Friend, sweetie, darling.[^Legacy-glossary-3-150]
 - **Pazaak shark**: A term used for a very good [[Pazaak - Legends|pazaak]] player; usually indicating that the player in question is posing as a novice in order to sucker large amounts of money from their victims.[^KOTOR2-123]
-- **Peachy**: Great.[^SW8-39] Real-world adjective.[^518]
+- **Peachy**: Great.[^SW8-39] Real-world adjective.[^519]
 - **Peedunky**: A Huttese insult, translating loosely as punk.[^TPM-100]
-- **Peel open like a can of [[Nerf - Legends|nerf]] gizzards**: To forcefully peel open; often used by starfighter pilots in reference to an enemy ship.[^TotJA-519]
+- **Peel open like a can of [[Nerf - Legends|nerf]] gizzards**: To forcefully peel open; often used by starfighter pilots in reference to an enemy ship.[^TotJA-520]
 - **Peewo**: Pronunciation of the acronym for "principal weapons officer"; in use aboard Republic naval ships during the Clone Wars.[^RC-TZ-7]
-- **Penniless**: An adjective used by [[Crimson Jack - Legends|Crimson Jack]] to describe [[Han Solo - Legends|Han Solo]] after robbing him of treasure, meaning "without money."[^SW11-61] Real-world adjective.[^520]
+- **Penniless**: An adjective used by [[Crimson Jack - Legends|Crimson Jack]] to describe [[Han Solo - Legends|Han Solo]] after robbing him of treasure, meaning "without money."[^SW11-61] Real-world adjective.[^521]
 - **Permes**: Term for a person from the [[Corellian system - Legends|Corellian system]], that was thereby eligble for marriage to a member of the [[Ensterite]], a [[Corellia - Legends|Corellian]] sect which forbade [[Marriage - Legends|marriage]] with anyone from outside the [[Star system - Legends|system]].[^MBS-85]
 - **Phwoar**: A [[Mandalorian - Legends|Mandalorian]] expletive.[^RC-HC-160]
 - **Picking between One and Fourteen**: Slang for a choice between equally bad outcomes. Originates from miners in the [[Lythos system - Legends|Lythos system]] which had to choose whether to work on fiery [[Lythos I]] or frigid Lythos XIV.[^TEA-339]
-- **A piece of [[Cake - Legends|cake]]** or merely **piece of cake**: Very easy.[^SOTEn-448] Real-world idiom.[^521]
-- **Piece of [[Poodoo - Legends|poodoo]]**: Something utterly worthless.[^Stealth-380] Similar to the real-world slang phrase "piece of shit."[^Piece-of-shit-474]
+- **A piece of [[Cake - Legends|cake]]** or merely **piece of cake**: Very easy.[^SOTEn-449] Real-world idiom.[^522]
+- **Piece of [[Poodoo - Legends|poodoo]]**: Something utterly worthless.[^Stealth-380] Similar to the real-world slang phrase "piece of shit."[^Piece-of-shit-475]
 - **Piffer**: Slang for an attractive woman.[^Mara-Jade-4-153]
 - **Pifgah**: A [[Gwurran]] expletive, used when one was frustrated.[^TAS-59]
 - **Pifgot**: A Gwurran expletive, used when one was frustrated.[^TAS-59]
 - **Piglet-Mommy**: A derogatory statement used by [[Gamorrean - Legends|Gamorreans]].[^COTJ-387]
-- **Pile of poodoo**: A bunch of lies.[^Star-Wars-40-522] Similar to the real-world idiom "pile of shit."[^523]
-- **Pinkie** or **pinky**: Slang term used by [[Alien - Legends|aliens]] such as [[Kerlo]][^Incident-at-Horn-Station-524] and [[Warto]] to address humans.[^SW8-39]
-- **Piston-head**: Derogatory term used to describe the [[IG-86 sentinel droid - Legends|IG-86 sentinel droid]] series, as [[Ahsoka Tano - Legends|Ahsoka Tano]] referred to them.[^Downfall-of-a-Droid-525]
-- **Plan B**: A term used by [[Pilot - Legends|pilots]],[^tps-454] [[Jedi - Legends|Jedi]],[^ROTS-386] Mandalorians—Mandalorians always had a plan B "just in case"—[^apm-526] and [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Darth Caedus]].[^rev-321] It referred to a backup plan; when used in the context of a [[Mercenary - Legends|mercenary]] or [[Soldier - Legends|soldier]], it could refer to additional soldiers ready to support a soldier even if that soldier felt he or she would not need help.[^apm-526] Some beings, such as [[Han Solo - Legends|Han Solo]], sometimes didn't prepare any "plan B," sticking with just the primary "plan A" (B being the second letter in the [[High Galactic - Legends|High Galactic alphabet]] and A the first).[^tps-454] During the [[Clone Wars - Legends|Clone Wars]], [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] asked [[Anakin Skywalker - Legends|Anakin Skywalker]], "Do you have a plan B?" when they were trapped in ray shields aboard The Invisible Hand.[^ROTS-386] Real-world noun.[^527]
-- **Planetfall**: A term to describe the act of landing on a [[Planet - Legends|planet]].[^HSSE-69][^HSLL-165][^HSRevenge-249] Adapted from the real-world noun "landfall."[^528]
+- **Pile of poodoo**: A bunch of lies.[^Star-Wars-40-523] Similar to the real-world idiom "pile of shit."[^524]
+- **Pinkie** or **pinky**: Slang term used by [[Alien - Legends|aliens]] such as [[Kerlo]][^Incident-at-Horn-Station-525] and [[Warto]] to address humans.[^SW8-39]
+- **Piston-head**: Derogatory term used to describe the [[IG-86 sentinel droid - Legends|IG-86 sentinel droid]] series, as [[Ahsoka Tano - Legends|Ahsoka Tano]] referred to them.[^Downfall-of-a-Droid-526]
+- **Plan B**: A term used by [[Pilot - Legends|pilots]],[^tps-455] [[Jedi - Legends|Jedi]],[^ROTS-386] Mandalorians—Mandalorians always had a plan B "just in case"—[^apm-527] and [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Darth Caedus]].[^rev-321] It referred to a backup plan; when used in the context of a [[Mercenary - Legends|mercenary]] or [[Soldier - Legends|soldier]], it could refer to additional soldiers ready to support a soldier even if that soldier felt he or she would not need help.[^apm-527] Some beings, such as [[Han Solo - Legends|Han Solo]], sometimes didn't prepare any "plan B," sticking with just the primary "plan A" (B being the second letter in the [[High Galactic - Legends|High Galactic alphabet]] and A the first).[^tps-455] During the [[Clone Wars - Legends|Clone Wars]], [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] asked [[Anakin Skywalker - Legends|Anakin Skywalker]], "Do you have a plan B?" when they were trapped in ray shields aboard The Invisible Hand.[^ROTS-386] Real-world noun.[^528]
+- **Planetfall**: A term to describe the act of landing on a [[Planet - Legends|planet]].[^HSSE-69][^HSLL-165][^HSRevenge-249] Adapted from the real-world noun "landfall."[^529]
 - **Plastic boy**: Rebel slang for stormtrooper or any Imperial in armor.[^SWBF2-119]
 - **Plastic soldier**: SpecOps term for a stormtrooper.[^GG9-2]
-- **Pleasure Planet in the Purple Systems**: A phrase used to describe a euphoric place[^MiS-529]
+- **Pleasure Planet in the Purple Systems**: A phrase used to describe a euphoric place[^MiS-530]
 - **[[Poison - Legends|Poison]]**: Alliance Intelligence slang for [[Imperial Intelligence - Legends|Imperial Intelligence]].[^Rebel-Alliance-Sourcebook-5]
 - **Pointer**: Slang term commonly used by [[Invids|Invid]] pilots, in reference to the [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighter]].[^IJ-101]
 - **[[Poodoo - Legends|Podoo]]**: A [[Huttese - Legends|Huttese]] term meaning "fodder," a coarse type of food for livestock.[^ROTJ-50] Used as a swear word,[^TPM-100] and also as a term for nonsense,[^MF-301] or someone[^Stealth-380] or something that a person disliked.[^Tempest-60] The word and its various meanings are similar to the real-world impolite word "shit."
 - **Popper**: [[Gallisport]] [[Swoop gang - Legends|swoop gang]] slang. A riot suppression gun. So-called because of the distinctive popping sound the weapon made.[^SG-34]
 - **Pound Ground**: To disembark from a vehicle.[^HSSE-69]
-- **[[Poundies|Poundie]]**: A term used by [[Miner - Legends|miners]] of the [[Mestra system - Legends|Mestra system]] when referring to a [[Smelting ship|smelting ship]]'s crewmember.[^GG6-530]
-- **Predsill**: A insult.[^GFT-531]
+- **[[Poundies|Poundie]]**: A term used by [[Miner - Legends|miners]] of the [[Mestra system - Legends|Mestra system]] when referring to a [[Smelting ship|smelting ship]]'s crewmember.[^GG6-531]
+- **Predsill**: A insult.[^GFT-532]
 - **Preflight rundown**: The series of instrumentation and mechanical checks made aboard a starship prior to takeoff.[^GTSWU1-155]
 - **Pretzel-bender**: A colloquial term for someone who makes pretzels.[^LCFO-133]
 - **Prime**: Juvenile equivalent to "cool." Similar to "wizard."[^GOF-246]
@@ -1106,87 +1107,88 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **Puck-Heads**: Walker crew term for repulsortank crews.[^RB-41]
 - **Pulling a Bindo**: A term used to describe a Jedi who had disobeyed the [[Jedi Code - Legends|Jedi Code]] by marrying. The term originated from the exploits of the rogue [[Padawan - Legends|Padawan]] [[Jolee Bindo]].[^KOTOR2-123]
 - **Punching up a jump**: The act of entering coordinates into a [[Navigation computer - Legends|navigation computer]] prior to making the jump to lightspeed.[^GTSWU1-155]
-- **Pure [[Pazaak - Legends|pazaak]]** or **[[Pure Sabacc - Legends|pure sabacc]]**: A slang term indicating perfect, derived from a winning pazaak/[[Sabacc - Legends|sabacc]] hand.[^KOTOR2-123] Similar to the real-world exclamation "bingo."[^532]
-- **[[Pustina]]**: A [[Drach'nam]] expletive.[^Jade-Solitaire-533]
+- **Pure [[Pazaak - Legends|pazaak]]** or **[[Pure Sabacc - Legends|pure sabacc]]**: A slang term indicating perfect, derived from a winning pazaak/[[Sabacc - Legends|sabacc]] hand.[^KOTOR2-123] Similar to the real-world exclamation "bingo."[^533]
+- **[[Pustina]]**: A [[Drach'nam]] expletive.[^Jade-Solitaire-534]
 - **Put on your retro-rockets**: Used to tell someone to wait, slow down.[^SW8-39]
-- **Puul**: A [[Yuuzhan Vong]] expletive.[^EOV-C-534]
+- **Puul**: A [[Yuuzhan Vong]] expletive.[^EOV-C-535]
 
 ## R
 
 - **Race the run**: [[Elrood sector - Legends|Elrood sector]] slang for going for one end of the [[Elrood-Derilyn Trade Route]] to the other.[^Planets-Three-12]
 - **Race the run adrift**: Elrood sector slang for going for one end of the Elrood-Derilyn Trade Route to the other, and making it to [[Derilyn]].[^Planets-Three-12]
-- **Raim**: A curse word.[^DF-535]
-- **Raising ship**: Leaving a [[Planet - Legends|planet]] in a [[Starship - Legends|starship]] or the act of lifting off.[^GTSWU1-155] Similar to the real-world phrase "raise sail", meaning to begin a journey, especially on water.[^536]
-- **Rake**: Slang term for a [[Swoop - Legends|swoop]].[^SOTEn-448]
-- **[[Rancor - Legends|Rancor]]-roll**: To overwhelm, crush.[^VOTF-74] Similar to the real-world verb "steamroll."[^537]
-- **[[Rankweed - Legends|Rankweed]] sucker**: An insult.[^MBS-85][^DM-SH-538] Similar to the real-world noun "suck-egg," referring to someone who is young, stupid, or despicable.[^Suck-egg-158]
-- **Ratch**: An insult.[^Heir-to-the-Empire-539]
+- **Raim**: A curse word.[^DF-536]
+- **Raising ship**: Leaving a [[Planet - Legends|planet]] in a [[Starship - Legends|starship]] or the act of lifting off.[^GTSWU1-155] Similar to the real-world phrase "raise sail", meaning to begin a journey, especially on water.[^537]
+- **Rake**: Slang term for a [[Swoop - Legends|swoop]].[^SOTEn-449]
+- **[[Rancor - Legends|Rancor]]-roll**: To overwhelm, crush.[^VOTF-74] Similar to the real-world verb "steamroll."[^538]
+- **[[Rankweed - Legends|Rankweed]] sucker**: An insult.[^MBS-85][^DM-SH-539] Similar to the real-world noun "suck-egg," referring to someone who is young, stupid, or despicable.[^Suck-egg-158]
+- **Ratch**: An insult.[^Heir-to-the-Empire-540]
 - **[[Ratitan whisperfly]]**: Slang for a rule or order that one stubbornly sticks by. Named as such after an insect known for its low, insistent buzzing.[^Specter-of-the-Past-33]
-- **RawMat** or **rawmat**: Corporate slang for "raw materials."[^GNN-7-540][^GNN-8-541][^Hnn-Baktoid-Closes-Down-Five-More-Plants-542]
-- **Raygun**: A term used by inhabitants of backwater planets to describe [[Blaster - Legends|blaster]] technology.[^TRG-Native-543]
+- **RawMat** or **rawmat**: Corporate slang for "raw materials."[^GNN-7-541][^GNN-8-542][^Hnn-Baktoid-Closes-Down-Five-More-Plants-543]
+- **Raygun**: A term used by inhabitants of backwater planets to describe [[Blaster - Legends|blaster]] technology.[^TRG-Native-544]
 - **RC**: Acronym for "[[Clone commando - Legends|Republic commando]]."[^RC-HC-160]
 - **RPC**: Acronym for "Request the Pleasure of your Company."[^RC-TZ-7]
-- **Reading the g's**: Term used by fighter pilots in reference to dialing down an [[Acceleration compensator - Legends|inertial compensator]] to get a tactile feel for the movements of their ships.[^VP-544]
+- **Reading the g's**: Term used by fighter pilots in reference to dialing down an [[Acceleration compensator - Legends|inertial compensator]] to get a tactile feel for the movements of their ships.[^VP-545]
 - **Readout**: Term for data produced by a data bank or electronic measuring instrument; a video monitor linked to a data storage and retrieval system.[^GTSWU1-155]
-- **Rear echelon [[Bantha fodder - Legends|bantha fodder]]**: Slang term for support personnel, usually not fit for combat or heavy duty, in the military.[^Fury-456]
+- **Rear echelon [[Bantha fodder - Legends|bantha fodder]]**: Slang term for support personnel, usually not fit for combat or heavy duty, in the military.[^Fury-457]
 - **Rebel scum**: Disdainful term for a member of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]], used almost exclusively by Imperials.[^ROTJ-50][^SWBF2-119]
 - **"Rebel scum this!"**: Rebel trooper response to the above insult.[^SWBF2-119]
 - **REBJ**: Acronym for "Rapid Entry By Jedi," used by [[Galactic Alliance Guard]].[^LOTF-B-315]
 - **Redrobes**: Slang for the [[Red Guard|Red Guards]] who protected the Supreme Chancellor and later the Emperor.[^ROTSn-166]
 - **Red Zero**: Military term for requesting immediate extraction.[^RC-TZ-7]
-- **Recce**: Short for "reconnaissance."[^RC-TZ-7] Real-world [British English](https://en.wikipedia.org/wiki/British_English) noun.[^545]
-- **Rep**: Associate of the Republic; used during the [[Clone Wars - Legends|Clone Wars]].[^Republic-74-364] Also used about associates of the [[New Republic - Legends|New Republic]].[^Heir-to-the-Empire-539]
+- **Recce**: Short for "reconnaissance."[^RC-TZ-7] Real-world [British English](https://en.wikipedia.org/wiki/British_English) noun.[^546]
+- **Rep**: Associate of the Republic; used during the [[Clone Wars - Legends|Clone Wars]].[^Republic-74-364] Also used about associates of the [[New Republic - Legends|New Republic]].[^Heir-to-the-Empire-540]
 - **[[Replonza]]**: An expletive used by [[Leia Organa Solo - Legends|Leia Organa]] when she crashed on the planet [[Mimban - Legends|Mimban]].[^SME-325]
-- **Ridge-head parachute**: "Ridge-head" is slang for [[Rodian - Legends|Rodians]], but the meaning of "parachute" here is unknown.[^VP-544]
-- **Riding the mirrors**: A term given to piloting the orbital climate control mirrors on Coruscant.[^The-Illustrated-Star-Wars-Universe-546]
-- **Rimkin**: Slur referring to the inhabitants of the systems in the [[Outer Rim Territories - Legends|Outer Rim]].[^IAD-547] During the [[Pius Dea Era]], it was used by [[Pius Dea]] [[Pius Dea|Faithful]] to refer to alien converts.[^EGW-548]
+- **Ridge-head parachute**: "Ridge-head" is slang for [[Rodian - Legends|Rodians]], but the meaning of "parachute" here is unknown.[^VP-545]
+- **Riding the mirrors**: A term given to piloting the orbital climate control mirrors on Coruscant.[^The-Illustrated-Star-Wars-Universe-547]
+- **Rimkin**: Slur referring to the inhabitants of the systems in the [[Outer Rim Territories - Legends|Outer Rim]].[^IAD-548] During the [[Pius Dea Era]], it was used by [[Pius Dea]] [[Pius Dea|Faithful]] to refer to alien converts.[^EGW-549]
 - **Rimmer**: Slang for a being hailing from the Outer Rim.[^DF-SFTE-187]
 - **Rock**: Slang for "planet." Sometimes used degradingly to refer to barren worlds like [[Tatooine - Legends|Tatooine]].[^ANH-32]
 - **Rock chewers**: Elrood sector slang for [[Miner - Legends|miners]].[^Planets-Three-12]
 - **Rocketjock**: Slang for a [[Starfighter - Legends|starfighter]] [[Pilot - Legends|pilot]].[^DS-21]
 - **Rocket-rabbit**: A slang term [[Jaxxon - Legends|Jaxxon]] applies to himself, perhaps meaning a [[Lepi - Legends|Lepi]] [[Spacer - Legends|spacer]].[^SW10-152]
 - **Rocket Riders**: [[Speeder bike - Legends|Speeder bike]]-mounted [[Scout - Legends|scouts]].[^RB-41]
-- **[[Rodder]]**: A swear word;[^The-Unseen-Queen-292] could also be used as an insult.[^The-Swarm-War-368] Similar to the rude real-world [British English](https://en.wikipedia.org/wiki/British_English) noun/exclamation "bugger."[^549]
-- **Rodie**: Short for Rodian.[^AHF-GT-550]
+- **[[Rodder]]**: A swear word;[^The-Unseen-Queen-292] could also be used as an insult.[^The-Swarm-War-368] Similar to the rude real-world [British English](https://en.wikipedia.org/wiki/British_English) noun/exclamation "bugger."[^550]
+- **Rodie**: Short for Rodian.[^AHF-GT-551]
 - **Roller**: [[Clone trooper - Legends|Clone trooper]] slang for a [[IG-227 Hailfire-class droid tank - Legends|Hailfire droid]].[^SWBF2-119] Also slang for a [[Droideka - Legends|droideka]], used amongst the [[Clone commando - Legends|clone commandos]].[^SWRC-19]
-- **Rollies**: Clone trooper slang for [[Droideka - Legends|droidekas]].[^Ambush-551]
-- **Rolling deathballs**: Another slang for droidekas, as [[Ahsoka Tano - Legends|Ahsoka Tano]] referred to them.[^The-Clone-Wars-film-552]
+- **Rollies**: Clone trooper slang for [[Droideka - Legends|droidekas]].[^Ambush-552]
+- **Rolling deathballs**: Another slang for droidekas, as [[Ahsoka Tano - Legends|Ahsoka Tano]] referred to them.[^The-Clone-Wars-film-553]
 - **Roods**: Elrood sector slang for anyone born or having spent most of their life in the sector.[^Planets-Three-12]
-- **Rookie**: Slang name given to new recruits of the [[Grand Army of the Republic - Legends|GAR]] by older, more battle-worn clones. Same as "[[Shiny - Legends|shinie]]."[^Rookies-553] Real-world noun for someone who has just begun a career and lacks expertise, particularly someone who has just joined the armed forces or police.[^554]
-- **Rot you**: Expletive[^Boba-Fett-Enemy-of-the-Empire-1-555] similar to the real-world phrase "damn you."
+- **Rookie**: Slang name given to new recruits of the [[Grand Army of the Republic - Legends|GAR]] by older, more battle-worn clones. Same as "[[Shiny - Legends|shinie]]."[^Rookies-554] Real-world noun for someone who has just begun a career and lacks expertise, particularly someone who has just joined the armed forces or police.[^555]
+- **Rot you**: Expletive[^Boba-Fett-Enemy-of-the-Empire-1-556] similar to the real-world phrase "damn you."
 - **RTs**: [[Gallisport]] [[Swoop gang - Legends|swoop gang]] slang. Standing for "Real Things" – actual [[Law enforcement agency - Legends|law enforcement officials]] who remain safe behind the walled sections of Gallisport.[^SG-34]
 - **Rulebook**: Elrood sector slang for [[Blaster - Legends|blaster]], referring to people who take the law into their own hands by using it. Also **law book**.[^Planets-Three-12]
 - **The Run**: Elrood sector nickname for the Elrood-Derilyn Trade Route.[^Planets-Three-12]
 - **Running like [[Hopskip (creature)|hopskips]]**: Slang for running away, comparing the subject to hopskips; a creature known to run.[^VOTF-74]
-- **Rust bucket**: A run-down vehicle.[^The-White-Witch-313] Real-world [British English](https://en.wikipedia.org/wiki/British_English) slang.[^556]
+- **Rust bucket**: A run-down vehicle.[^The-White-Witch-313] Real-world [British English](https://en.wikipedia.org/wiki/British_English) slang.[^557]
 - **RV**: Short for rendezvous, either the noun or the verb. Can also refer to the location of a rendezvous.[^RC-TZ-7]
 
 ## S
 
-- **[[Sabacc - Legends|Sabacc]] face**: An expression to hide one's true emotions.[^Star-by-Star-23] Similar to the real-world term "poker face."[^557]
+- **[[Sabacc - Legends|Sabacc]] face**: An expression to hide one's true emotions.[^Star-by-Star-23] Similar to the real-world term "poker face."[^558]
 - **[[Sand Banthas]]**: Term used by [[Alliance Special Forces - Legends|Alliance Special Forces]] personnel in reference to [[Alliance Special Forces - Legends#4th Regiment - SpecForce Wilderness Fighters|Desert Wilderness Fighters]].[^Engagement-289]
 - **Sand mine**: [[Mos Eisley - Legends|Mos Eisley]] slang for something worthless; something that anyone with common sense should know better than to get involved with.[^Galaxy-Guide-7-51]
 - **Sandman**: [[Alliance Special Operations - Legends|SpecOps]] term for a [[Desert stormtrooper - Legends|sandtrooper]].[^GG9-2]
-- **Saving your choobics**: To rescue someone, e.g. "saving your choobics from someone with a [[Tractor beam - Legends|tractor beam]]."[^Luke-s-Freighter-558] Similar to the real-world idiom "save someone's ass."[^559]
+- **Saving your choobics**: To rescue someone, e.g. "saving your choobics from someone with a [[Tractor beam - Legends|tractor beam]]."[^Luke-s-Freighter-559] Similar to the real-world idiom "save someone's ass."[^560]
 - **SBD**: Abbreviation for [[B2-series super battle droid - Legends|Super Battle Droid]].[^RC-TZ-7][^RC-HC-160]
 - **Scamp**: An expletive or exclamation used by [[Leia Organa Solo - Legends|Leia Organa Solo]].[^BTS-140]
-- **Scare the [[Mopak|mopak]] out of**: To terrify someone.[^The-Last-Jedi-271] Similar to the real-world rude slang phrase "scare the shit out of."[^Scare-the-shit-560]
-- **Scare the [[Stang - Legends|stang]] out of**: To terrify someone.[^SOL-270] Similar to the real-world rude slang phrase "scare the shit out of."[^Scare-the-shit-560]
+- **Scare the [[Mopak|mopak]] out of**: To terrify someone.[^The-Last-Jedi-271] Similar to the real-world rude slang phrase "scare the shit out of."[^Scare-the-shit-561]
+- **Scare the [[Stang - Legends|stang]] out of**: To terrify someone.[^SOL-270] Similar to the real-world rude slang phrase "scare the shit out of."[^Scare-the-shit-561]
 - **Scarhead**: A derogatory term for a [[Yuuzhan Vong]].[^Star-by-Star-23]
-- **[[Schutta - Legends|Schutta]]**: Insult specific to [[Twi'lek - Legends|Twi'lek]] [[Gender - Legends|females]],[^Legacy-glossary-3-150] derived from the name of a [[Weasel - Legends|weasel]]-like creature native to [[Ryloth - Legends|Ryloth]].[^Quest-Path-561]
-- **Schutta-spawn**: An insult.[^Rule-of-Two-404] Similar to the real-world noun phrase "son of a bitch."[^Son-of-a-503]
-- **Scrag-end**: Used by a drunken [[Weequay - Legends|Weequay]] to address [[Etain Tur-Mukan]].[^RC-HC-160] "Scrag" is a real-world noun for a rawboned or scrawny person or animal.[^562]
+- **[[Schutta - Legends|Schutta]]**: Insult specific to [[Twi'lek - Legends|Twi'lek]] [[Gender - Legends|females]],[^Legacy-glossary-3-150] derived from the name of a [[Weasel - Legends|weasel]]-like creature native to [[Ryloth - Legends|Ryloth]].[^Quest-Path-562]
+- **Schutta-spawn**: An insult.[^Rule-of-Two-404] Similar to the real-world noun phrase "son of a bitch."[^Son-of-a-504]
+- **Scrag-end**: Used by a drunken [[Weequay - Legends|Weequay]] to address [[Etain Tur-Mukan]].[^RC-HC-160] "Scrag" is a real-world noun for a rawboned or scrawny person or animal.[^563]
 - **Scrap City**: Slang for where [[Droid - Legends|droids]] go when outmoded.[^HSSE-69]
-- **Scraphead**: A derogatory term for [[Battle droid - Legends|CIS battle droids]]. [[Officer - Legends|Officers]] were known to use the term when they were frustrated at having incompetent [[Troop - Legends|troops]].[^Headgames-563]
-- **Scratch gravel!**: A phrase meaning "go away!"[^SWGMSR-67][^SWRPG2-68][^HSLL-165] Similar to the real-world [American English](https://en.wikipedia.org/wiki/American_English) expression "go pound sand."[^564]
-- **Screaming like a stuck [[Mynock - Legends|mynock]]**: To scream or shriek in pain, loudly.[^KOTOR2-123] Similar to the real-world idiom "squeal like a stuck pig."[^565]
+- **Scraphead**: A derogatory term for [[Battle droid - Legends|CIS battle droids]]. [[Officer - Legends|Officers]] were known to use the term when they were frustrated at having incompetent [[Troop - Legends|troops]].[^Headgames-564]
+- **Scratch gravel!**: A phrase meaning "go away!"[^SWGMSR-67][^SWRPG2-68][^HSLL-165] Similar to the real-world [American English](https://en.wikipedia.org/wiki/American_English) expression "go pound sand."[^565]
+- **Screaming kroobles:** A phrase meaning an uneasy feeling. Similar to the real-world expression "giving me the creeps".[^RNS-416]
+- **Screaming like a stuck [[Mynock - Legends|mynock]]**: To scream or shriek in pain, loudly.[^KOTOR2-123] Similar to the real-world idiom "squeal like a stuck pig."[^566]
 - **Scruffy-looking**: A derogatory modifier.[^ESB-9]
 - **Scroll-gun**: A small, two-shot weapon disguised to appear as a document.[^HSLL-165]
 - **Scum**: An insult, used to refer to [[Bounty hunter - Legends|bounty hunters]],[^ESB-9] [[Alliance to Restore the Republic - Legends|rebels]] or any other undesirable individuals.[^ROTJ-50] Real-world term.
-- **Scut** or **scuttlebutt**: Gossip, usually among military forces, that pertains to concurrent or forthcoming events; the rumor mill.[^Scut-566][^CSW1-567] "Scuttlebutt" is a real-world [American English](https://en.wikipedia.org/wiki/American_English) noun.[^568]
+- **Scut** or **scuttlebutt**: Gossip, usually among military forces, that pertains to concurrent or forthcoming events; the rumor mill.[^Scut-567][^CSW1-568] "Scuttlebutt" is a real-world [American English](https://en.wikipedia.org/wiki/American_English) noun.[^569]
 - **[[Seccer]]**: [[The galaxy - Legends|Galaxy]]-wide slang for a [[Police officer - Legends|public security officer]]. See also: **Cop**.[^Invincible-114]
-- **A [[Seed - Legends|seed]] in a field of [[Bantha dung - Legends|bantha droppings]]**: Used to describe something that was hard to find.[^Rogue-Squadron-17-569] Similar to the real-world idiom "a needle in a haystack."[^570]
-- **See you on the [[Dark side of the Force - Legends|dark side]]**: An exclamation.[^DF-535] Similar to the real-world phrase "I'll see you in hell."[^571]
+- **A [[Seed - Legends|seed]] in a field of [[Bantha dung - Legends|bantha droppings]]**: Used to describe something that was hard to find.[^Rogue-Squadron-17-570] Similar to the real-world idiom "a needle in a haystack."[^571]
+- **See you on the [[Dark side of the Force - Legends|dark side]]**: An exclamation.[^DF-536] Similar to the real-world phrase "I'll see you in hell."[^572]
 - **Self service**: [[Elrood sector - Legends|Elrood sector]] slang for [[Pirate - Legends|pirates]].[^Planets-Three-12]
 - **Sensor frisk**: Electronic search technique used by security services to locate concealed objects.[^GTSWU1-155]
 - **Sepper**: Slang for a [[Confederacy of Independent Systems - Legends|Separatist]]. See also: **Seppie** or **seps**[^ROTSn-166]
@@ -1204,32 +1206,32 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **Shavit**: An expletive used by the farmers of [[Pakrik Minor]]. Translates roughly as feces.[^Specter-of-the-Past-33]
 - **Shebs**: Mando'a for backside or rear.[^RC-TZ-7]
 - **Shee**: A [[Haruun Kal - Legends|Haruun Kal]] curse.[^LSSM-26][^SP-142]
-- **[[Shik]]**: A vulgar term to describe one who someone despises.[^Aurorient-1-572] Near-identical to real-world noun "shit."
-- **[[Shiny - Legends|Shinie]]**: Slang for a rookie [[Clone trooper - Legends|clone trooper]].[^Rookies-553]
+- **[[Shik]]**: A vulgar term to describe one who someone despises.[^Aurorient-1-573] Near-identical to real-world noun "shit."
+- **[[Shiny - Legends|Shinie]]**: Slang for a rookie [[Clone trooper - Legends|clone trooper]].[^Rookies-554]
 - **Shiny boy**: Slang for [[Clone commando - Legends|clone commando]].[^RC-TZ-7]
 - **Shiny stick**: Slang for [[Lightsaber - Legends|lightsaber]].[^RC-TZ-7]
 - **Shock**: Slang term commonly used by [[Invids|Invid]] [[Pilot - Legends|pilots]], in reference to disabling a target with [[Ion cannon - Legends|ion cannons]].[^IJ-101]
-- **Shoe's on the other side of your mouth**: Do something you should not have.[^SWL2-331] Similar to the real-world idiom "put your foot in your mouth."[^573]
+- **Shoe's on the other side of your mouth**: Do something you should not have.[^SWL2-331] Similar to the real-world idiom "put your foot in your mouth."[^574]
 - **Shoot like a [[Moisture farmer - Legends|moisture farmer]] militia**: Derogatory remark referring to the accuracy of military and criminal forces or droids.[^KOTOR2-123]
 - **Shoot the [[Star - Legends|stars]]**: Elrood sector slang for engaging the [[Hyperdrive - Legends|hyperdrive]].[^Planets-Three-12]
 - **The Show**: A phrase referring to [[Starfighter - Legends|starfighter]] combat.[^SWRPG2-68][^HSSE-69]
-- **Shrew**: Insult used by [[Aurra Sing - Legends|Aurra Sing]] about [[Allana Djo Solo|Allana]].[^Tempest-60] Real-world insult for an ill-tempered woman .[^574]
+- **Shrew**: Insult used by [[Aurra Sing - Legends|Aurra Sing]] about [[Allana Djo Solo|Allana]].[^Tempest-60] Real-world insult for an ill-tempered woman .[^575]
 - **Shunfa**: A curse.[^Allegiance-182]
-- **Simmer down**: Phrase meaning to calm down or relax.[^VOTF-74] Real-world phrase.[^575]
+- **Simmer down**: Phrase meaning to calm down or relax.[^VOTF-74] Real-world phrase.[^576]
 - **Sissy Strap**: [[Gallisport]] [[Swoop gang - Legends|swoop gang]] slang for a seatbelt.[^SG-34]
 - **[[Sith - Legends|Sith's]] [[Blood - Legends|Blood]]!**: A Mandalorian exclamation.[^KOTOR2-123]
-- **Sithling**: A slang term for a Sith.[^SWKE12-576]
+- **Sithling**: A slang term for a Sith.[^SWKE12-577]
 - **Sith me**: An expletive used when shocked.[^Legacy-4-184] Similar to the real-world rude [British English](https://en.wikipedia.org/wiki/British_English) exclamation "bugger me."[^Bugger-me-239]
-- **[[Sithspawn - Legends|Sithspawn]]**: An expletive.[^XRS-110] Could also be used as a metaphor for a contemptible person, e.g. "He's the Sithspawn who gave us up to the [[Galactic Empire - Legends|Imps]]";[^Wedge-s-Gamble-303] or to emphasize a statement, e.g. "nervous as Sithspawn."[^XRS-110] Could also refer to a specific kind of creature mutated or created by [[Sith alchemy - Legends|Sith alchemy]].[^Tales-Companion-577] Similar to the real-world noun hellspawn, used in fiction about creatures from Hell. In real life, it is used to refer to any monster or vicious person.[^578]
+- **[[Sithspawn - Legends|Sithspawn]]**: An expletive.[^XRS-110] Could also be used as a metaphor for a contemptible person, e.g. "He's the Sithspawn who gave us up to the [[Galactic Empire - Legends|Imps]]";[^Wedge-s-Gamble-303] or to emphasize a statement, e.g. "nervous as Sithspawn."[^XRS-110] Could also refer to a specific kind of creature mutated or created by [[Sith alchemy - Legends|Sith alchemy]].[^Tales-Companion-578] Similar to the real-world noun hellspawn, used in fiction about creatures from Hell. In real life, it is used to refer to any monster or vicious person.[^579]
 - **[[Sithspit - Legends|Sithspit]]**: An expletive used throughout the galaxy.[^JO-53][^JK-JA-328] Similar to the real-world vulgar noun "bullshit."
-- **Sitting [[Duck - Legends|duck]]**: An open target that can easily picked off.[^TPM-100] Real-world noun.[^Quack-quack-579]
-- **Sitting [[Mynock - Legends|mynock]]**: A vulnerable target.[^TFU-II-novel-580] Similar to the real-world noun "sitting duck."[^Quack-quack-579]
+- **Sitting [[Duck - Legends|duck]]**: An open target that can easily picked off.[^TPM-100] Real-world noun.[^Quack-quack-580]
+- **Sitting [[Mynock - Legends|mynock]]**: A vulnerable target.[^TFU-II-novel-581] Similar to the real-world noun "sitting duck."[^Quack-quack-580]
 - **The Six Ps**: [[Grand Army of the Republic - Legends|Grand Army of the Republic]] slang for an acronym meant to encourage proper mission planning. Tactfully translated by [[Niner Skirata|RC-1309]] to [[Padawan - Legends|Jedi Padawan]] [[Bardan Jusik]] as "Proper Planning Prevents Pi...*Inadequate* Performance."[^RC-HC-160]
 - **Skefta**: A [[Spice - Legends|narcotic]]. Skefta dens, controlled by the [[Hutt - Legends|Huttese syndicate]], were popular in the [[Outer Rim Territories - Legends|Outer Rim Territories]] around [[1 ABY - Legends|1 ABY]].[^TMA-372]
-- **Skel**: A prisoner/bounty.[^Republic-65-581]
-- **[[Skifflin]] is out of the sack**: A phrase meaning that a secret has been revealed.[^GG3-452] Similar to the real-world phrase "let the cat out of the bag."[^582]
-- **[[Skifter - Legends|Skifter]]**: An illegal face-changing [[Sabacc - Legends|sabacc]] card often employed by cheaters.[^Heir-to-the-Empire-539][^THG-583]
-- **Skip**: [[New Republic - Legends|New Republic]]/[[Galactic Federation of Free Alliances|Galactic Alliance]] fighter pilot slang for a [[Yorik-et|coralskipper]].[^Ylesia-584]
+- **Skel**: A prisoner/bounty.[^Republic-65-582]
+- **[[Skifflin]] is out of the sack**: A phrase meaning that a secret has been revealed.[^GG3-453] Similar to the real-world phrase "let the cat out of the bag."[^583]
+- **[[Skifter - Legends|Skifter]]**: An illegal face-changing [[Sabacc - Legends|sabacc]] card often employed by cheaters.[^Heir-to-the-Empire-540][^THG-584]
+- **Skip**: [[New Republic - Legends|New Republic]]/[[Galactic Federation of Free Alliances|Galactic Alliance]] fighter pilot slang for a [[Yorik-et|coralskipper]].[^Ylesia-585]
 - **Skrag**: An expletive; variant **skrag it**.[^Side-Trip-4-278] Similar to the real-world swear word "damn" and the exclamation "damn it."
 - **Skroggin'**: Derogatory modifier used by [[Jariah Syn]].[^SWL3-157] Similar to the real-world swear word "f\*cking."
 - **[[Skug - Legends|Skug]]**: An insult.[^Sand-Blasted-233] Also used in the exclamation **vench my skug**.[^Nampi-232]
@@ -1240,168 +1242,169 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **Slap**: An [[Artillery - Legends|artillery]] barrage. "**Light slap**" indicated a light barrage, while "**hard slap**" meant a heavy barrage.[^RB-41]
 - **Slatt**: A [[Hutt - Legends|Hutt]] exclamation.[^TAS-59]
 - **[[Slicer - Legends|Slicer]]**: One who is highly skilled in the technical aspects of computers. Also **slicing**, etc.[^KOTOR2-123] A pun on the real-world nouns "hacker" and "hacking."
-- **[[Sleemo - Legends|Sleemo]]**: A [[Huttese - Legends|Huttese]] insult, pronounced *slay-mo*, and translating as "slimeball."[^TPM-100] "Slimeball" is a real-world noun for an unpleasant person.[^585]
+- **[[Sleemo - Legends|Sleemo]]**: A [[Huttese - Legends|Huttese]] insult, pronounced *slay-mo*, and translating as "slimeball."[^TPM-100] "Slimeball" is a real-world noun for an unpleasant person.[^586]
 - **Slim**: Slang term commonly used by [[Invids|Invid]] pilots, in reference to the [[RZ-1 A-wing interceptor - Legends|RZ-1 A-wing interceptor]].[^IJ-101]
 - **Slime sap**: Derogatory term used by [[Mama - Legends|Mama the Hutt]].[^Hunt-for-Ziro-31]
-- **Slime sucker** or **slimesucker**: Derogatory term used by [[Han Solo - Legends|Han Solo]].[^Dark-Empire-4-586][^Firefight-42] Similar to the real-world noun "suck-egg," referring to someone who is young, stupid, or despicable.[^Suck-egg-158]
+- **Slime sucker** or **slimesucker**: Derogatory term used by [[Han Solo - Legends|Han Solo]].[^Dark-Empire-4-587][^Firefight-42] Similar to the real-world noun "suck-egg," referring to someone who is young, stupid, or despicable.[^Suck-egg-158]
 - **Slipping the beam**: A metaphor implying precision or excellence.[^GNN6-235]
 - **Slug rifle**: Slang term for [[Slugthrower - Legends|slugthrower]].[^SP-142]
 - **Slugthrower**: Term for any projectile-based weapon.[^SP-142]
-- **Smack the snot out of**: To beat up severely.[^SP-142] Similar to the real-world idiom "beat the shit out of."[^587]
+- **Smack the snot out of**: To beat up severely.[^SP-142] Similar to the real-world idiom "beat the shit out of."[^588]
 - **Smelly**: [[Alliance Intelligence - Legends|Alliance Intelligence]] slang for [[Imperial Security (disambiguation)|Imperial Security]].[^Rebel-Alliance-Sourcebook-5]
 - **Smokecover**: A fib or deceit meant to mislead.[^VOTF-74] Real-world term.
 - **Smooth as lake ice**: Expression for something having occurred with little to no trouble.[^VOTF-74]
-- **Smooth as [[Ottegan silk - Legends|Ottegan silk]]**: Go very smoothly.[^Bushford-Databank-588] Similar to the real-world idiom "smooth as silk," meaning "very smooth."[^589]
-- **[[Snake - Legends|Snake]]**: A derogatory term used for [[Tiss'shar - Legends|Tiss'shar]].[^POP-252] Real-world derogatory word for a treacherous person.[^590]
-- **Snarkin'**: A derogatory modifier.[^SWR59-591]
-- **Snark it**: An expletive.[^SW43-592]
+- **Smooth as [[Ottegan silk - Legends|Ottegan silk]]**: Go very smoothly.[^Bushford-Databank-589] Similar to the real-world idiom "smooth as silk," meaning "very smooth."[^590]
+- **[[Snake - Legends|Snake]]**: A derogatory term used for [[Tiss'shar - Legends|Tiss'shar]].[^POP-252] Real-world derogatory word for a treacherous person.[^591]
+- **Snarkin'**: A derogatory modifier.[^SWR59-592]
+- **Snark it**: An expletive.[^SW43-593]
 - **Snigvold**: A derisive [[Ansionian]] term, used by the [[Alwari]] nomads, to describe another individual, particularly one from a different tribal clan, in a rude way.[^TAS-59]
-- **[[Snogwash - Legends|Snogwash]]**: An expletive used for disbelief in a statement made by someone else.[^PoNR-461] A pun on the real-world noun "hogwash."[^Hogwash-369]
-- **Snot**: A contemptible person.[^KE5-593][^Knight-Errant-novel-594] Real-world noun.[^595]
+- **[[Snogwash - Legends|Snogwash]]**: An expletive used for disbelief in a statement made by someone else.[^PoNR-462] A pun on the real-world noun "hogwash."[^Hogwash-369]
+- **Snot**: A contemptible person.[^KE5-594][^Knight-Errant-novel-595] Real-world noun.[^596]
 - **Snowmen**: Slang for [[Stormtrooper - Legends|Imperial stormtroopers]].[^HSLL-165]
 - **[[Snubfighter - Legends|Snubfighter]]**: Small [[Starship - Legends|spacecraft]] like [[X-wing starfighter - Legends|X-wings]] or [[TIE - ln space superiority starfighter - Legends|TIE Fighters]] that are seen as expendable.
-- **Sod**, **sodder**: Slang for unfortunate beings.[^DS-21][^BTS-140] "Sod" is an offensive real-world [British English](https://en.wikipedia.org/wiki/British_English) word for a person, or someone or something considered difficult or unpleasant.[^596]
+- **Sod**, **sodder**: Slang for unfortunate beings.[^DS-21][^BTS-140] "Sod" is an offensive real-world [British English](https://en.wikipedia.org/wiki/British_English) word for a person, or someone or something considered difficult or unpleasant.[^597]
 - **[[Eclipse - Legends|Solar ecliptic]]**: Imaginary circular plane emanating from a [[Star - Legends|star]]. The ecliptic's orientation was defined by the average of the majority of the system's orbital bodies.[^GTSWU1-155]
-- **So many cocoons in one hutch**: Many efforts invested in one enterprise.[^TCD-3] Similar to the real-world idiom "put all your eggs in one basket."[^597]
-- **Son of a—**: Exclamation used by [[Lando Calrissian - Legends|Lando Calrissian]].[^SOL-270] Similar to the real-world exclamation "son of a bitch."[^Son-of-a-503]
-- **[[Son of a bantha - Legends|Son of a bantha]]** or **son-of-a-bantha**: Phrase serving both as an exclamation[^MBS-85][^Honor-Among-Thieves-598] and an insult.[^A-Tangled-Web-599] Similar to the real-world vulgar slang phrase "son of a bitch" and the variant "son-of-a-bitch."[^Son-of-a-503]
-- **Son of a [[Barve - Legends|barve]]**: An insult.[^Legacy-4-184] Similar to the real-world vulgar slang phrase "son of a bitch."[^Son-of-a-503]
-- **Son of a bitch**: An insult.[^Tyrant-231] Real-world vulgar slang phrase.[^Son-of-a-503]
-- **Son-of-a-drabble**: An exclamation.[^Allegiance-182] Similar to the real-world vulgar slang phrase "son-of-a-bitch."[^Son-of-a-503]
+- **So many cocoons in one hutch**: Many efforts invested in one enterprise.[^TCD-3] Similar to the real-world idiom "put all your eggs in one basket."[^598]
+- **Son of a—**: Exclamation used by [[Lando Calrissian - Legends|Lando Calrissian]].[^SOL-270] Similar to the real-world exclamation "son of a bitch."[^Son-of-a-504]
+- **[[Son of a bantha - Legends|Son of a bantha]]** or **son-of-a-bantha**: Phrase serving both as an exclamation[^MBS-85][^Honor-Among-Thieves-599] and an insult.[^A-Tangled-Web-600] Similar to the real-world vulgar slang phrase "son of a bitch" and the variant "son-of-a-bitch."[^Son-of-a-504]
+- **Son of a [[Barve - Legends|barve]]**: An insult.[^Legacy-4-184] Similar to the real-world vulgar slang phrase "son of a bitch."[^Son-of-a-504]
+- **Son of a bitch**: An insult.[^Tyrant-231] Real-world vulgar slang phrase.[^Son-of-a-504]
+- **Son-of-a-drabble**: An exclamation.[^Allegiance-182] Similar to the real-world vulgar slang phrase "son-of-a-bitch."[^Son-of-a-504]
 - **Son of a [[Durkii|durkii]]**: An insult; see **son of a barve**.[^JQTDG-45]
-- **Son of a gun**: A mild insult.[^THG-583] Real-world slang for a rogue or rascal.[^600]
+- **Son of a gun**: A mild insult.[^THG-584] Real-world slang for a rogue or rascal.[^601]
 - **Son-of-an-[[Ibbot|ibbot]]**: Exclamation of surprise; see **son-of-a-drabble**.[^MBS-85]
 - **Son of a jumpin'...**: An insult; see **son of a barve**.[^ESB-novel-202]
 - **Son-of-a-[[Kath hound - Legends|kath-hound]]**: An insult; see **son-of-a-drabble**.[^Path-of-Destruction-210]
-- **Son of a [[Lizard - Legends|lizard]]**: An insult; see **son of a barve**.[^Fool-s-Bargain-449]
+- **Son of a [[Lizard - Legends|lizard]]**: An insult; see **son of a barve**.[^Fool-s-Bargain-450]
 - **Son of a [[Monkey-lizard|monkey-lizard]]**: An insult; **son of a barve**.[^JQTDG-45]
-- **[[Son of a murglak]]**: Phrase serving both as an exclamation[^Republic-46-601] and an insult.[^Republic-21-602] Similar to the real-world vulgar slang phrase "son of a bitch."[^Son-of-a-503]
-- **Son-of-a-[[Mynock - Legends|mynock]]** (plural: **sons of mynocks**): An insult.[^LCSTB-132][^Legacy-of-the-Sith-603] Similar to the real-world vulgar slang phrase "son-of-a-bitch" and the plural form "sons of bitches."[^Son-of-a-503]
-- **Son of a [[Nerf herder - Legends|nerfherder]]**: Exclamation,[^Sandstorm-80] similar to the real-world vulgar slang phrase "son of a bitch."[^Son-of-a-503]
+- **[[Son of a murglak]]**: Phrase serving both as an exclamation[^Republic-46-602] and an insult.[^Republic-21-603] Similar to the real-world vulgar slang phrase "son of a bitch."[^Son-of-a-504]
+- **Son-of-a-[[Mynock - Legends|mynock]]** (plural: **sons of mynocks**): An insult.[^LCSTB-132][^Legacy-of-the-Sith-604] Similar to the real-world vulgar slang phrase "son-of-a-bitch" and the plural form "sons of bitches."[^Son-of-a-504]
+- **Son of a [[Nerf herder - Legends|nerfherder]]**: Exclamation,[^Sandstorm-80] similar to the real-world vulgar slang phrase "son of a bitch."[^Son-of-a-504]
 - **Son of a [[Pervickian dung camel]]**: An insult; see **son of a barve**.[^LSSM-26]
-- **Son of a [[Rancor - Legends|rancor]]** or **son-of-a-rancor**: An insult.[^Side-Trip-3-604][^Contraband-adventure-605] Similar to the real-world phrase "son of a bitch" and the variant "son-of-a-bitch."[^Son-of-a-503]
+- **Son of a [[Rancor - Legends|rancor]]** or **son-of-a-rancor**: An insult.[^Side-Trip-3-605][^Contraband-adventure-606] Similar to the real-world phrase "son of a bitch" and the variant "son-of-a-bitch."[^Son-of-a-504]
 - **Son of a [[Ratt|ratt]]**: An insult; see **son of a barve**.[^JQTDG-45]
-- **Son of a [[Ruskakk|ruskakk]]**: An insult; see **son of a barve**.[^LSSM-26] Similar to the real-world vulgar slang phrase "son of a bitch."[^Son-of-a-503]
+- **Son of a [[Ruskakk|ruskakk]]**: An insult; see **son of a barve**.[^LSSM-26] Similar to the real-world vulgar slang phrase "son of a bitch."[^Son-of-a-504]
 - **Son-of-a-schutta**: An insult; see **son-of-a-drabble**.[^Abyss-24]
 - **Son of a Sith harlot**: An exclamation used to express disappointment; see **song of a nerfherder**.[^The-Swarm-War-368]
-- **Son of a slorth**: An insult; see **son of a barve**.[^The-Last-One-Standing-TTOBF-502]
+- **Son of a slorth**: An insult; see **son of a barve**.[^The-Last-One-Standing-TTOBF-503]
 - **Son of a sow**: A [[Gamorrese|Gamorrean]] curse; see **song of a nerfherder**.[^POT-66]
-- **Son of a [[Exogorth - Legends|space slug]]**: An insult; see **son of a barve**.[^Crisis-of-Faith-606]
+- **Son of a [[Exogorth - Legends|space slug]]**: An insult; see **son of a barve**.[^Crisis-of-Faith-607]
 - **Son of a [[Realspace - Legends|space]] viper**: An insult; see **son of a barve**.[^SWS-257]
 - **Son of a tairn**: An insult; see **son of a barve**.[^DS-21]
-- **Sons of [[Slime - Legends|slime]]-[[Demon - Legends|devils]]**: An insult.[^The-Last-One-Standing-TTOBF-502] Similar to the real-world vulgar slang phrase "sons of bitches," the plural form of "son of a bitch."[^Son-of-a-503]
+- **Sons of [[Slime - Legends|slime]]-[[Demon - Legends|devils]]**: An insult.[^The-Last-One-Standing-TTOBF-503] Similar to the real-world vulgar slang phrase "sons of bitches," the plural form of "son of a bitch."[^Son-of-a-504]
 - **Sorcerer**: Slang for a [[Force-sensitive - Legends|Force-sensitive]], used by Admiral [[Conan Antonio Motti - Legends|Motti]] to refer to [[Anakin Skywalker - Legends|Darth Vader]].[^ANH-32]
 - **Space**: Slang term for killing a person by exposing them to the vacuum of space, usually by launching them out of an airlock.[^LCFO-133]
-- **Space ape**: Slang for a lascivious male, used by [[Jolli]] to insult her fellow [[Pirate - Legends|pirates]] when they tried to kiss her.[^SW12-607]
+- **Space ape**: Slang for a lascivious male, used by [[Jolli]] to insult her fellow [[Pirate - Legends|pirates]] when they tried to kiss her.[^SW12-608]
 - **Space freak**: An insult [[Han Solo - Legends|Han Solo]] uses to refer to the [[Star-Hoppers of Aduba-3]].[^SW10-152]
 - **Space gas**: A phrase used by [[Jolli]], apparently meaning "empty talk."[^SW11-61] Similar to the real-world noun "hot air."
 - **Space-happy**: An insult used by Han Solo to describe [[Spacer - Legends|spacers]] who attacked him on [[Aduba-3 - Legends|Aduba-3]], perhaps meaning "insane"; compare "nova-happy."[^SW7-102]
 - **Space it**: Forget it.[^DS-21]
 - **[[Spacer - Legends|Spacer]]**: Slang term used to describe individuals who live most of their lives in space.
 - **Space-ugly**: Slang for an ugly spacer, used by [[Amaiza Foxtrain - Legends|Amaiza Foxtrain]] to insult the [[Cloud-Riders - Legends|Cloud-Riders]].[^SW9-167]
-- **[[Spast]]!**: An interjection.[^JK2-JO-608]
-- **Spawn of a space slug**: An insult.[^Domain-of-Evil-609] Similar to the real-world noun phrase "son of a bitch."[^Son-of-a-503]
-- **Spawn of [[Nilgarian worm]]**: An insult.[^Goatgrass-43] Similar to the real-world noun phrase "son of a bitch."[^Son-of-a-503]
-- **Spear two [[Fleek eel - Legends|fleek-eels]] with one trident**: Proverbial expression denoting achieving multiple goals with little effort.[^SOTEn-448] Similar to the real-world idiom "kill two birds with one stone."[^Birds-stone-410]
+- **[[Spast]]!**: An interjection.[^JK2-JO-609]
+- **Spawn of a space slug**: An insult.[^Domain-of-Evil-610] Similar to the real-world noun phrase "son of a bitch."[^Son-of-a-504]
+- **Spawn of [[Nilgarian worm]]**: An insult.[^Goatgrass-43] Similar to the real-world noun phrase "son of a bitch."[^Son-of-a-504]
+- **Spear two [[Fleek eel - Legends|fleek-eels]] with one trident**: Proverbial expression denoting achieving multiple goals with little effort.[^SOTEn-449] Similar to the real-world idiom "kill two birds with one stone."[^Birds-stone-410]
 - **[[Spice - Legends|Spice]]**: Slang for any narcotic or otherwise intoxicating substance that is not ingested through drinking.
-- **Spiritwave**: The technique Obi-Wan used to defeat Darth Maul.[^DM-SH-538]
+- **Spiritwave**: The technique Obi-Wan used to defeat Darth Maul.[^DM-SH-539]
 - **Spit blaster bolts**: A term meaning to explode in fierce anger.[^Specter-of-the-Past-33] Similar to the real-world phrase "spit fire".
 - **Sprinkle**: Gallisport swoop gang slang for [[Spice - Legends|spice]].[^SG-34]
 - **Spun a [[Loop pastry|loop pastry]]**: Made something sound more dramatic than it is.[^OF-16]
-- **Squark that**: Expletive used by the [[Dug - Legends|Dug]] [[Keluda]].[^Republic-47-610] Phonetically similar to the real-world offensive phrase "f\*ck that."
-- **Squid Head**: A nickname for the [[Quarren - Legends|Quarren]] [[Species - Legends|species]].[^SOTEn-448]
+- **Squark that**: Expletive used by the [[Dug - Legends|Dug]] [[Keluda]].[^Republic-47-611] Phonetically similar to the real-world offensive phrase "f\*ck that."
+- **Squid Head**: A nickname for the [[Quarren - Legends|Quarren]] [[Species - Legends|species]].[^SOTEn-449]
 - **Squint**: Slang term commonly used by [[Alliance to Restore the Republic - Legends|Rebel]]/[[New Republic - Legends|Republic]] pilots, in reference to the [[TIE - IN interceptor - Legends|TIE/IN interceptor]].[^XRS-110]
 - **SSD**: Abbreviation for [[Super Star Destroyer - Legends|Super Star Destroyer]].
 - **[[Stalbringion hells]]**: An expletive, e.g. "Where in eight [[Stalbringion hells]] did that come from?"[^LSSM-26]
 - **Stand-Back**: General term for [[Artillery - Legends|artillery]] crewers.[^RB-41]
-- **[[Stang - Legends|Stang]]**: An [[Alderaan - Legends|Alderaanian]] swear word.[^GTSWU1-155] Could also be used as an idiom to show that a person did not care about someone, such as, "Stang the kid anyway,"[^BP-370] or as an adjective, e.g. "the stang thing."[^Rogue-Squadron-2-611] Similar to the real-world swear word "damn."
+- **[[Stang - Legends|Stang]]**: An [[Alderaan - Legends|Alderaanian]] swear word.[^GTSWU1-155] Could also be used as an idiom to show that a person did not care about someone, such as, "Stang the kid anyway,"[^BP-370] or as an adjective, e.g. "the stang thing."[^Rogue-Squadron-2-612] Similar to the real-world swear word "damn."
 - **Stanging**: Derogatory modifier, such as, "[[King - Legends|Queen]] of the stanging [[Sith - Legends|Sith]]."[^Sacrifice-267] Similar to the real-world swear word "f\*cking."
 - **[[Alliance Starbird|Starbirds]] in the Rafters**: [[Starfighter - Legends|Starfighters]] operating inside the [[Planetary shield - Legends|planetary shield]].[^RB-41]
 - **Star-forsaken**: An expression for an unideal location devoid of stars.[^MJH-89] Similar to the real-world adjective "godforsaken."[^1-268]
-- **Star-[[Gas - Legends|gas]]**: A curse apparently expressing doubt.[^Hard-Targets-4-612]
+- **Star-[[Gas - Legends|gas]]**: A curse apparently expressing doubt.[^Hard-Targets-4-613]
 - **Star-hopper**: Term for a spacer.[^SW7-102]
 - **Star jockey**: Term for a spacer.[^ESB-novel-202]
 - **Star kitty**: According to [[Skids]], if you put too much ordnance on a [[BTL-S8 K-wing assault starfighter|K-wing]], you got a "mean-looking, chip-on-a-shoulder, fixing-for-trouble star kitty."[^BTS-140]
-- **Stars and [[Galaxy - Legends|galaxies]]!**: An exclamation.[^Death-of-Hope-613]
-- **Stars at night!**: An exclamation.[^TBH-KK-614]
-- **Stars and [[Planet - Legends|planets]]!**: An exclamation.[^LOFJ-615]
-- **[[Stars' End - Legends|Stars' End]]**: A curse, referring to the penal colony located at one of the farthest ends of [[The galaxy - Legends|the galaxy]] in the [[Corporate Sector - Legends|Corporate Sector]].[^LOE-439]
-- **Starshine**: Used as a way of addressing someone.[^Mara-Jade-2-616] Similar to the real-world [British English](https://en.wikipedia.org/wiki/British_English) form of address "sunshine."[^617]
+- **Stars and [[Galaxy - Legends|galaxies]]!**: An exclamation.[^Death-of-Hope-614]
+- **Stars at night!**: An exclamation.[^TBH-KK-615]
+- **Stars and [[Planet - Legends|planets]]!**: An exclamation.[^LOFJ-616]
+- **[[Stars' End - Legends|Stars' End]]**: A curse, referring to the penal colony located at one of the farthest ends of [[The galaxy - Legends|the galaxy]] in the [[Corporate Sector - Legends|Corporate Sector]].[^LOE-440]
+- **Starshine**: Used as a way of addressing someone.[^Mara-Jade-2-617] Similar to the real-world [British English](https://en.wikipedia.org/wiki/British_English) form of address "sunshine."[^618]
 - **Stars of Alderaan**: An exclamation.[^VOTF-74]
-- **Stars take your [[Color - Legends|black]] [[Bone - Legends|bones]]**: An expression of contempt toward another person.[^Legacy-26-416]
-- **[[Steel - Legends|Steel]]-[[Cat - Legends|kitten]]**: Narrator's description of [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia's]] tone of voice when she tries to convince [[Luke Skywalker - Legends|Luke Skywalker]] to kill her instead of allowing her to be taken alive by [[Anakin Skywalker - Legends|Darth Vader]], as seen in the novel *[[Splinter of the Mind's Eye]]*.[^SME-325] In the [[Star Wars - Splinter of the Mind's Eye (comic series)|comic adaptation]], Vader calls Leia a "steel kitten" during their [[Duel on Mimban|duel on Mimban]].[^Splinter-4-618]
-- **Step on the wrong Hutt's tail**: Non-[[Canon|canon]] term for doing something stupid.[^Ghost-131] Similar to the real-world idiom "step on someone's toes," meaning to upset someone.[^619]
-- **Stick-in-the-[[Swamp - Legends|swamp]]**: A dull person who avoids trying new things.[^Changing-620] Similar to the real-world noun "stick-in-the-mud."[^621]
-- **Stinkweed**: An insult.[^Life-Below-622]
-- **Stir up a [[Mynock - Legends|mynocks]]' nest**: To do something that causes trouble.[^KOTOR2-123] Similar to the real-world idiom "stir up a hornet's nest."[^623]
-- **Stitch**: Slang for someone humorous, e.g. "You CorSec people are a stitch."[^VOTF-74] Real world phrase.[^Stitch-624]
-- **Stop on a [[Decicred - Legends|dime]]**: To stop suddenly.[^Star-Wars-Starfighter-625] Real-world idiom.[^626]
+- **Stars take your [[Color - Legends|black]] [[Bone - Legends|bones]]**: An expression of contempt toward another person.[^Legacy-26-417]
+- **[[Steel - Legends|Steel]]-[[Cat - Legends|kitten]]**: Narrator's description of [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia's]] tone of voice when she tries to convince [[Luke Skywalker - Legends|Luke Skywalker]] to kill her instead of allowing her to be taken alive by [[Anakin Skywalker - Legends|Darth Vader]], as seen in the novel *[[Splinter of the Mind's Eye]]*.[^SME-325] In the [[Star Wars - Splinter of the Mind's Eye (comic series)|comic adaptation]], Vader calls Leia a "steel kitten" during their [[Duel on Mimban|duel on Mimban]].[^Splinter-4-619]
+- **Step on the wrong Hutt's tail**: Non-[[Canon|canon]] term for doing something stupid.[^Ghost-131] Similar to the real-world idiom "step on someone's toes," meaning to upset someone.[^620]
+- **Stick-in-the-[[Swamp - Legends|swamp]]**: A dull person who avoids trying new things.[^Changing-621] Similar to the real-world noun "stick-in-the-mud."[^622]
+- **Stinkweed**: An insult.[^Life-Below-623]
+- **Stir up a [[Mynock - Legends|mynocks]]' nest**: To do something that causes trouble.[^KOTOR2-123] Similar to the real-world idiom "stir up a hornet's nest."[^624]
+- **Stitch**: Slang for someone humorous, e.g. "You CorSec people are a stitch."[^VOTF-74] Real world phrase.[^Stitch-625]
+- **Stop on a [[Decicred - Legends|dime]]**: To stop suddenly.[^Star-Wars-Starfighter-626] Real-world idiom.[^627]
 - **Stonemen**: Gallisport swoop gang slang for Imperial [[Stormtrooper - Legends|stormtroopers]].[^SG-34]
 - **Stoopa**: [[Huttese - Legends|Huttese]] for "fool."[^GPBTG-156]
 - **Stopshort**: Elrood sector slang for the planet [[Torina]], which is one stop short of the end of the [[Elrood-Derilyn Trade Route]].[^Planets-Three-12]
 - **Stormies**: A slang term for stormtroopers.[^SWG-AED-103]
 - **Street Cleaners**: Gallisport swoop gang slang for [[Imperial Army trooper - Legends|Imperial Army troopers]].[^SG-34]
-- **Strekkin'**: Used to express annoyance with someone, i.e. "strekkin' son of a [[Murglak - Legends|murglak]]…!" said by [[Gunn Yage]] about [[Cade Skywalker]].[^Legacy-2006-39-627] Similar to the vulgar real-world swear word "f\*cking."
+- **Strekkin'**: Used to express annoyance with someone, i.e. "strekkin' son of a [[Murglak - Legends|murglak]]…!" said by [[Gunn Yage]] about [[Cade Skywalker]].[^Legacy-2006-39-628] Similar to the vulgar real-world swear word "f\*cking."
 - **Stylishly dressed**: [[Gambler - Legends|Gambler]] slang for any being who appears to be unarmed. The opposite of **nicely dressed**.[^CSWE-125]
 - **SUBAR**: Gallisport swoop gang slang acronym for "Slagged Up Beyond All Repair."[^SG-34]
-- **Sucker**: Insult referring to someone easily deceived.[^Coffin-in-the-Clouds-628] Real-world noun.[^629]
+- **Sucker**: Insult referring to someone easily deceived.[^Coffin-in-the-Clouds-629] Real-world noun.[^630]
 - **Sucks void**: Expression describing circumstances as welcome as a pressure leak.[^Legacy-4-184]
-- **Suffering satellites**: An exclamation of anger.[^D-TLP-630]
+- **Suffering satellites**: An exclamation of anger.[^D-TLP-631]
 - **Suffering Sullorians**: An exclamation of impatience.[^TBH-SW-319]
 - **Suicide Sled**: A colloquial term used by [[Starfighter - Legends|fighter]] [[Pilot - Legends|pilots]] to describe the [[Z-95 Headhunter - Legends|Z-95 Headhunter]].[^HSSE-69]
 - **Sunbather**: Alliance SpecOp term for an [[Imperial Security Bureau - Legends|Imperial Security Bureau]] agent.[^CSWE-125]
-- **Sun bonnet**: Clone trooper helmet.[^Rookies-553]
+- **Sun bonnet**: Clone trooper helmet.[^Rookies-554]
 - **Sun-scorched ball**: Mos Eisley slang for Tatooine.[^Galaxy-Guide-7-51]
 - **Superior Model**: Clone trooper for Clone Commando.
-- **Super Star Destroyer**: A warship larger and/or more powerful than a Star Destroyer but similar in shape.[^ITW-SWT-631]
+- **Super Star Destroyer**: A warship larger and/or more powerful than a Star Destroyer but similar in shape.[^ITW-SWT-632]
 - **Swarm of [[Gnat - Legends|gnats]]**: Elrood sector slang for [[TIE - ln space superiority starfighter|TIE fighters]].[^Planets-Three-12]
-- **Sweet mother of [[Chaos - Legends|chaos]]**: An exclamation[^BTS-140] similar to the real-world exclamation "sweet Mary, mother of God/Jesus."[^Sweet-Mary-632][^633]
-- **Sweet Queen Quinella**: An exclamation.[^DS-21] Similar to the real-world exclamation "sweet Mary."[^Sweet-Mary-632]
-- **Sweet Sookie**: An exclamation.[^MBS-85][^Coruscant-Nights-II-634] Similar to the real-world exclamation "sweet Mary."[^Sweet-Mary-632]
-- **Sweet soalie!**: An exclamation.[^MBS-85] Similar to the real-world exclamation "sweet Mary."[^Sweet-Mary-632]
+- **Sweet mother of [[Chaos - Legends|chaos]]**: An exclamation[^BTS-140] similar to the real-world exclamation "sweet Mary, mother of God/Jesus."[^Sweet-Mary-633][^634]
+- **Sweet Queen Quinella**: An exclamation.[^DS-21] Similar to the real-world exclamation "sweet Mary."[^Sweet-Mary-633]
+- **Sweet Sookie**: An exclamation.[^MBS-85][^Coruscant-Nights-II-635] Similar to the real-world exclamation "sweet Mary."[^Sweet-Mary-633]
+- **Sweet soalie!**: An exclamation.[^MBS-85] Similar to the real-world exclamation "sweet Mary."[^Sweet-Mary-633]
 - **Switch off!**: An exclamation used among droids corresponding to "sod off!" or "shut up!"[^ESB-9]
 - **Swooper**: Gallisport swoop gang slang for a swoop gang member.[^SG-34]
-- **Swoopie**: A member of a [[Swoop|swoop]]-bike gang.[^Union-2-635]
+- **Swoopie**: A member of a [[Swoop|swoop]]-bike gang.[^Union-2-636]
 
 ## T
 
-- **[[Tabaga-and-Vrelt]]**: A type of game.[^THG-583] Similar to the real-world noun "cat and mouse," a type of behavior akin to that of a cat playing with its prey, such as toying with or tormenting someone before killing them, or an intricate game involving endless pursuit, almost getting caught and narrowly escaping.[^Catnap-241]
-- **Tailhead**: Slang for [[Twi'lek - Legends|Twi'leks]].[^Innocents-636]
-- **Tall-dark-and-ugly-as-sin**: Used by [[Han Solo - Legends|Han Solo]] to address [[Warto]].[^SW8-39] A parody of the real-world phrase "tall, dark and handsome", a cliché used to describe the archetypal attributes of an attractive man, often embodied in the protagonists of romance books and movies.[^637]
+- **[[Tabaga-and-Vrelt]]**: A type of game.[^THG-584] Similar to the real-world noun "cat and mouse," a type of behavior akin to that of a cat playing with its prey, such as toying with or tormenting someone before killing them, or an intricate game involving endless pursuit, almost getting caught and narrowly escaping.[^Catnap-241]
+- **Tailhead**: Slang for [[Twi'lek - Legends|Twi'leks]].[^Innocents-637]
+- **Tall-dark-and-ugly-as-sin**: Used by [[Han Solo - Legends|Han Solo]] to address [[Warto]].[^SW8-39] A parody of the real-world phrase "tall, dark and handsome", a cliché used to describe the archetypal attributes of an attractive man, often embodied in the protagonists of romance books and movies.[^638]
 - **Taken up [[Mining - Legends|mining]]**: [[Elrood sector - Legends|Elrood sector]] slang for an unlucky person who was caught by the Empire while trying to complete the [[Elrood-Derilyn Trade Route]].[^Planets-Three-12]
 - **TAM**: Threatening Armored Man. SpecOps term for an armored [[Storm commando - Legends|Imperial Storm Commando]].[^GG9-2]
 - **Target**: [[Pilot - Legends|Pilot]] and [[Gunner - Legends|gunner]] term for armored vehicles. Heavy [[Tank - Legends|tank]] are "slow targets," [[All Terrain Armored Transport|AT-ATs]] are "slow easy targets," [[Speeder - Legends|speeders]] or light tanks are "fast targets."[^RB-41]
 - **[[Tarhead]]**: An insectoid addicted to [[Membrosia - Legends|black membrosia]].[^The-Swarm-War-368]
 - **[[Wilhuff Tarkin - Legends|Tarkin's]] [[Tooth - Legends|Teeth]]**: An [[Galactic Empire - Legends|Imperial]] exclamation, after [[Grand Moff - Legends|Grand Moff]] [[Wilhuff Tarkin - Legends|Tarkin's]] death.[^VOTF-74]
-- **[[Tarrek's eyes!]]**: Exclamatory phrase used by the [[Velabri (species)|Velabri]] [[Quillin Arkell]].[^SF-638]
+- **[[Tarrek's eyes!]]**: Exclamatory phrase used by the [[Velabri (species)|Velabri]] [[Quillin Arkell]].[^SF-639]
 - **Tatoo**: In [[Mos Eisley]], the Imperial reference for [[Tatooine - Legends|Tatooine's]] [[Binary star system - Legends|twin suns]], [[Tatoo I - Legends|Tatoo I]] and [[Tatoo II - Legends|Tatoo II]].[^Galaxy-Guide-7-51]
 - **TCTL**: Elrood sector acronym for "too cute to live."[^Planets-Three-12]
 - **Tee-my** or **TMAI**: "Throw [[Currency - Legends|Money]] At It"; slang used by builders and [[Technician - Legends|mechanics]].[^DS-21]
-- **Thank the [[Maker - Legends|Maker]]!**: An expression of relief. Used by [[C-3PO - Legends|C-3PO]] to refer to his creator, rather than an organic referring to a deity.[^ANH-32] Similar to the real-world idiom "thank God."[^639]
-- **Thank the [[Star - Legends|stars]]**: An expression of relief.[^Crimson-Empire-II-3-640][^Showdown-at-Centerpoint-641] Real-world interjection.[^642]
+- **[[Thank the Force - Legends|Thank the Force]]**: Expression of relief.[^SME-325] Similar to the real-world idiom "thank God/goodness."[^Thank-God-640]
+- **Thank the [[Maker - Legends|Maker]]!**: An expression of relief. Used by [[C-3PO - Legends|C-3PO]] to refer to his creator, rather than an organic referring to a deity.[^ANH-32] Similar to the real-world idiom "thank God."[^Thank-God-640]
+- **Thank the [[Star - Legends|stars]]**: An expression of relief.[^Crimson-Empire-II-3-641][^Showdown-at-Centerpoint-642] Real-world interjection.[^643]
 - **The Big Isn't**: A phrase used by [[Boba Fett - Legends|Boba Fett]] in reference to space.[^BFTFTS-295]
 - **The Entropy I can't**: An expletive.[^LCMS-70]
-- **There'll be [[Chaos - Legends|hell]] to pay**: Used to emphasize that there will be serious trouble.[^ANH-32] Real world idiom.[^643]
-- **There's more than one way to skin a [[Womp rat - Legends|womp rat]]**: Meaning that there is more than one way to achieve an aim.[^Mystery-644] Similar to the real world saying "there's more than one way to skin a cat."[^645]
+- **There'll be [[Chaos - Legends|hell]] to pay**: Used to emphasize that there will be serious trouble.[^ANH-32] Real world idiom.[^644]
+- **There's more than one way to skin a [[Womp rat - Legends|womp rat]]**: Meaning that there is more than one way to achieve an aim.[^Mystery-645] Similar to the real world saying "there's more than one way to skin a cat."[^646]
 - **Those who wish to rid themselves of [[Fleeg|fleegs]] must clean the hair of their neighbors**: [[Askajian - Legends|Askajian]] saying.[^TG-97]
-- **Throw a huge [[Hydrospanner - Legends|hydrospanner]] in the works**: To do something that keeps a plan or activity from succeeding.[^RC-TC-310] Similar to the real-world British phrase "put/throw a spanner in the works."[^Spanner-646]
-- **Throw a hydrospanner into someone's plans**: To do something that keeps someone's plans from succeeding.[^Tempest-60] Similar to the real-world British phrase "put/throw a spanner in the works."[^Spanner-646]
-- **Throwing a bent hydrospanner into someone's talks**: To do something to keep someone's talks from succeeding.[^Darksaber-647] Similar to the real-world British phrase "put/throw a spanner in the works."[^Spanner-646]
+- **Throw a huge [[Hydrospanner - Legends|hydrospanner]] in the works**: To do something that keeps a plan or activity from succeeding.[^RC-TC-310] Similar to the real-world British phrase "put/throw a spanner in the works."[^Spanner-647]
+- **Throw a hydrospanner into someone's plans**: To do something that keeps someone's plans from succeeding.[^Tempest-60] Similar to the real-world British phrase "put/throw a spanner in the works."[^Spanner-647]
+- **Throwing a bent hydrospanner into someone's talks**: To do something to keep someone's talks from succeeding.[^Darksaber-648] Similar to the real-world British phrase "put/throw a spanner in the works."[^Spanner-647]
 - **Ticktils**: Elrood sector slang for cute species such as [[Bilar|Bilars]]. A pronunciation of **TCTL**, an acronym for "too cute to live."[^Planets-Three-12]
-- **Tie a [[Rope - Legends|noose]] around someone's neck**: To trap someone in a difficult situation.[^Star-Wars-1977-30-648] "A noose around someone's neck" is a real-world metaphor.[^649]
+- **Tie a [[Rope - Legends|noose]] around someone's neck**: To trap someone in a difficult situation.[^Star-Wars-1977-30-649] "A noose around someone's neck" is a real-world metaphor.[^650]
 - **Tinfish Bucket**: [[Alliance Special Operations - Legends|SpecOps]] term for an Imperial [[Aquatic Terrain Armored Transport|AT-AT swimmer]].[^GG9-2]
 - **[[Tinnie - Legends|Tinnies]]: Slang for droids. Commonly used by the [[Omega Squad]] members and [[Clone commando - Legends|clone commandos]] trained by [[Walon Vau]].[^RC-HC-160]**
 - **Tiny Tanks**: Tanker crew term for [[Stormtrooper - Legends|stormtroopers]].[^RB-41]
 - **TK**: Short for telekinesis.[^DT1-361]
 - **TLA**: Three-Letter Acronym. An **ETLA** is an Extended Three-Letter Acronym; that is, a four-letter acronym.[^GG9-2]
-- **To Tatooine with**: Used to say that the speaker not care about something, e.g. "To Tatooine with the economic conoditions here!"[^GG6-530] Similar to the real-world idiom "to hell with someone/something."[^650]
+- **To Tatooine with**: Used to say that the speaker not care about something, e.g. "To Tatooine with the economic conoditions here!"[^GG6-531] Similar to the real-world idiom "to hell with someone/something."[^651]
 - **To Vader with**: A phrase followed by a subject the speaker does not particularly care for, e.g. "...to Vader with these preliminaries."[^Specter-of-the-Past-33] Its meaning was similar to the real-world phrase "to hell with".
 - **Toaster**: [[Gallisport]] [[Swoop gang - Legends|swoop gang]] slang. A [[Thermal detonator - Legends|thermal detonator]].[^SG-34]
 - **Toots**: A slang term [[Jaxxon - Legends|Jaxxon]] used to address women such as [[Amaiza Foxtrain - Legends|Amaiza Foxtrain]].[^SW10-152]
 - **Torch**: [[Gallisport]] [[Swoop gang - Legends|swoop gang]] slang. A [[Blaster - Legends|blaster]].[^SG-34]
 - **Torp**: Slang for a torpedo, usually [[Proton torpedo - Legends|proton torpedoes]] or [[Flechette torpedo|flechette torpedoes]].[^LSSM-26]
-- **Touch a circuit**: To upset someone, more specifically a [[Droid - Legends|droid]].[^Medstar-II-651] Similar to the real-world idiom "touch a nerve."[^652]
-- **Tough as a septoid**: Very resilient, hard to kill, like the seven-legged [[Septoid - Legends|septoid]] ([[Eriadu - Legends|Eriaduan]] phrase).[^GatORW-511]
+- **Touch a circuit**: To upset someone, more specifically a [[Droid - Legends|droid]].[^Medstar-II-652] Similar to the real-world idiom "touch a nerve."[^653]
+- **Tough as a septoid**: Very resilient, hard to kill, like the seven-legged [[Septoid - Legends|septoid]] ([[Eriadu - Legends|Eriaduan]] phrase).[^GatORW-512]
 - **Tourist**: Mos Eisley slang for a person unable to get anything done. Name actually refers to [[Governor - Legends|Governor]] [[Tour Aryon|Tour Aryon's]] widely regarded inability to accomplish anything, i.e., "Tour-ist." Deliberately confusing to visitors.[^Galaxy-Guide-7-51]
 - **Toxic**: [[Alliance Intelligence - Legends|Alliance Intelligence]] slang for infiltrated by [[Imperial Intelligence - Legends|Imperial Intelligence]] [[Agent - Legends|agents]].[^Rebel-Alliance-Sourcebook-5]
 - **[[Toz]]**: Elrood sector word for a grain plant grown on [[Merisee - Legends|Merisee]].[^Planets-Three-12]
@@ -1414,24 +1417,24 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **Triple-A**: Slang term used by [[Clone trooper - Legends|clone troopers]] to refer to anti-aircraft artillery.[^CSWE-125]
 - **Triple tap**: Military term for the firing of three blaster bolts in quick succession.[^CSWE-125]
 - **Triple Zero**: Military slang for [[Coruscant - Legends|Coruscant]], due to its hyperspace coordinates.[^Galaxy-at-War-4][^RC-TZ-7]
-- **Trollop**: An insult.[^Tempest-60] Real-world [British English](https://en.wikipedia.org/wiki/British_English) derogatory word for a promiscuous or untidy woman.[^653]
+- **Trollop**: An insult.[^Tempest-60] Real-world [British English](https://en.wikipedia.org/wiki/British_English) derogatory word for a promiscuous or untidy woman.[^654]
 - **Tron**: SpecOps term for causing an opposing vehicle to crash spectacularly. ("That's tronned it.")[^GG9-2]
 - **Tub of [[Bantha - Legends|bantha]] fat**: A fat being.[^JQTDG-45]
 - **Tsan murra**: A [[Ysannan - Legends|Ysannan]] curse.[^Empire-s-End-1-196]
-- **Tsup**: A [[Yuuzhan Vong]] insult, translating loosely as "wicked slave."[^EOV2-R-654]
+- **Tsup**: A [[Yuuzhan Vong]] insult, translating loosely as "wicked slave."[^EOV2-R-655]
 - **Tumble**: To trace back to someone or something, e.g., "...tumbling to you means they've also tumbled to me..."[^VOTF-74]
 - **[[Tusker]] poop**: A [[Korun - Legends|Korun]] term for nonsense, or something of bad quality. See also **not give a bucket of tusker poop**.[^SP-142] Similar to the real-world vulgar noun "bullshit."
-- **Tweezer**: A reference to the [[BX-series droid commando - Legends|BX-series droid commando]] made by either Captain Rex or Commander Cody.[^Rookies-553]
-- **Twit**: An insult.[^ROTJ-50] Real-world word, meaning a stupid person.[^655]
-- **Two-[[Limb - Legends|toed]] [[Swamp - Legends|swamp]]-sucker**: An insult.[^The-White-Witch-313] Similar to the real-world noun "egg-sucker."[^656]
+- **Tweezer**: A reference to the [[BX-series droid commando - Legends|BX-series droid commando]] made by either Captain Rex or Commander Cody.[^Rookies-554]
+- **Twit**: An insult.[^ROTJ-50] Real-world word, meaning a stupid person.[^656]
+- **Two-[[Limb - Legends|toed]] [[Swamp - Legends|swamp]]-sucker**: An insult.[^The-White-Witch-313] Similar to the real-world noun "egg-sucker."[^657]
 
 ## U
 
 - **U.C.T.** or **universal Cutting Tool**: [[Lightsaber - Legends|Lightsaber]].[^GG9-2][^SQ-198]
 - **[[Ugly - Legends|Ugly]]**: Term for a [[Starfighter - Legends|starfighter]] made from parts of varying origins.[^AAC-124]
-- **Ugnor's Thumbs**: A mild expletive used by the [[Ugnaught - Legends|Ugnaughts]] who lived and worked on [[Cloud City - Legends|Cloud City]].[^Bespin-Action-657]
+- **Ugnor's Thumbs**: A mild expletive used by the [[Ugnaught - Legends|Ugnaughts]] who lived and worked on [[Cloud City - Legends|Cloud City]].[^Bespin-Action-658]
 - **[[Unluckies]]**: [[Elrood sector - Legends|Elrood sector]] slang for visitors to the sector.[^Planets-Three-12]
-- **Uptown**: Citizen of the [[Upper City]] of [[Taris - Legends|Taris]].[^kotor3-658]
+- **Uptown**: Citizen of the [[Upper City]] of [[Taris - Legends|Taris]].[^kotor3-659]
 - **Utinni**: Exclamation made by various [[Jawa - Legends|Jawas]].[^ANH-32]
 - **[[Utoz]]**: Elrood sector name of a popular drink brewed from [[Toz|toz]] grain.[^Planets-Three-12]
 - **[[Utozz]]**: Elrood sector name of a brand of **Utoz**.[^Planets-Three-12]
@@ -1444,19 +1447,19 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **Vader-ripped**: A modifier.[^VOTF-74]
 - **Vader knows**: Emphasis that the speaker does not know something.[^VOTF-74] Similar to the real-world phrase "God knows".
 - **Vader take**: See **to Vader with**.[^VOTF-74]
-- **[[Vader's eyes]]**: An exclamation.[^TTAS-659]
+- **[[Vader's eyes]]**: An exclamation.[^TTAS-660]
 - **Vair's eyelids**: An exclamation.[^Stock-290]
 - **Vape** or **vap**: Short for "vaporize." [[Starfighter - Legends|Starfighter]] pilot slang for destroying a target, especially in a dogfight.[^XRS-110]
-- **Vapebait**: An unskilled pilot who makes an easy target.[^XW-660]
+- **Vapebait**: An unskilled pilot who makes an easy target.[^XW-661]
 - **Vapin'**: A modifier.[^DJ-366]
-- **Vaping Moffs!**: An exclamation.[^EOV2-R-654]
-- **Vench my skug**: Exclamation of surprise,[^Nampi-232][^Podracing-Tales-661] most likely [[Huttese - Legends|Huttese]] in origin.[^Cuss-35]
-- **Verre d'n Nocka!**: A [[Kerestian - Legends|Kerestian]] curse.[^SSR-662]
-- **Verre!**: A short version of **Verre d'n Nocka**![^SSR-662]
-- **[[Vhlor]]**: [[Yuuzhan Vong]] word used as an insult, it is the name of a filthy Yuuzhan Vong animal.[^EOV2-R-654]
+- **Vaping Moffs!**: An exclamation.[^EOV2-R-655]
+- **Vench my skug**: Exclamation of surprise,[^Nampi-232][^Podracing-Tales-662] most likely [[Huttese - Legends|Huttese]] in origin.[^Cuss-35]
+- **Verre d'n Nocka!**: A [[Kerestian - Legends|Kerestian]] curse.[^SSR-663]
+- **Verre!**: A short version of **Verre d'n Nocka**![^SSR-663]
+- **[[Vhlor]]**: [[Yuuzhan Vong]] word used as an insult, it is the name of a filthy Yuuzhan Vong animal.[^EOV2-R-655]
 - **Victim**: A slang word that [[Pilot - Legends|pilots]] of the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] used in reference to a [[Victory-class Star Destroyer - Legends|*Victory*-class Star Destroyer]].[^CSWE-125]
-- **Vidlink**: A short version of "video link."[^TIA-663]
-- **Viper**: A treacherous person.[^Rogue-Squadron-29-115] Real-world literary noun.[^664]
+- **Vidlink**: A short version of "video link."[^TIA-664]
+- **Viper**: A treacherous person.[^Rogue-Squadron-29-115] Real-world literary noun.[^665]
 - **Vong**: Incorrect abbreviation for the Yuuzhan Vong which implied sacrilege and insult.[^Conquest-52]
 - **Vos**: Expletive used by [[Tycho Celchu - Legends|Tycho Celchu]].[^Rogue-Squadron-3-266]
 
@@ -1466,12 +1469,12 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **Walking carpet**: Derogatory term [[Leia Organa Solo - Legends|Leia Organa]] once applied to [[Chewbacca - Legends|Chewbacca]], referring to his shaggy coat.[^ANH-32]
 - **Wake-up call**: [[Alliance Special Operations - Legends|SpecOps]] term for a [[Grenade - Legends|grenade]].[^GG9-2]
 - **Wannabies**: Repulsor-crew term for [[Hovercraft|hovercraft]].[^RB-41]
-- **War ain't a talent show**: A phrase attributed to [[Garbelian]], who spoke it at [[Averam - Legends|Averam]]. [[Sith - Legends|Sith]] [[Mercenary - Legends|mercenary]] [[Jarrow Rusher]] said this to encourage a [[Beadle Lubboon|clumsy recruit]] in the [[Rusher's Brigade]].[^Knight-Errant-novel-594]
-- **Warp-lagged**: A phrase referring to a feeling of tiredness after traveling in [[Hyperspace - Legends|hyperspace]].[^BFTFTS-295] Similar to the real-world adjective "jet-lagged."[^665]
+- **War ain't a talent show**: A phrase attributed to [[Garbelian]], who spoke it at [[Averam - Legends|Averam]]. [[Sith - Legends|Sith]] [[Mercenary - Legends|mercenary]] [[Jarrow Rusher]] said this to encourage a [[Beadle Lubboon|clumsy recruit]] in the [[Rusher's Brigade]].[^Knight-Errant-novel-595]
+- **Warp-lagged**: A phrase referring to a feeling of tiredness after traveling in [[Hyperspace - Legends|hyperspace]].[^BFTFTS-295] Similar to the real-world adjective "jet-lagged."[^666]
 - **Wash out**: Term for a person who failed to make a certain cut. Jedi [[Padawan - Legends|Padawan]] [[Tyzen Xebec]] used the term for [[Agricultural Corps - Legends|Agricultural Corps]] member [[Sanya]] when the pair met on first met on [[Ukio - Legends|Ukio]].
 - **Waste of good genes**: A phrase among the [[Cloning - Legends|clones]] of the [[Grand Army of the Republic - Legends|Grand Army of the Republic]] referring to incompetence of a fellow clone.[^SWRC-19]
-- **[[Water - Legends|Water]] mixes with water**: A [[Dantari]] saying referring to a problem that can't be solved.[^GOF-C-666]
-- **Well, I'll be!**: Exclamation used to express astonishment.[^CWMIA-169] Real-world expression.[^667]
+- **[[Water - Legends|Water]] mixes with water**: A [[Dantari]] saying referring to a problem that can't be solved.[^GOF-C-667]
+- **Well, I'll be!**: Exclamation used to express astonishment.[^CWMIA-169] Real-world expression.[^668]
 - **Wet**: A term used by [[Star Wars - Republic Commando (novel series)|Republic Commandos]] to designate non-[[Droid|droid]] targets.[^RC-HC-160]
 - **Wet-dock**: [[Elrood sector - Legends|Elrood sector]] slang term for a [[Cantina - Legends|bar]].[^Planets-Three-12]
 - **[[Wet Droids]]**: A derogatory term for [[Clone trooper - Legends|clone troopers]] and [[Clone commando - Legends|clone commandos]].[^RC-HC-160]
@@ -1479,42 +1482,42 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **Whatever the [[Kriff - Legends|kriff]]**: Used as an intensifier, e.g. "whatever the kriff was happening to him."[^Wild-Space-154] Since "kriff" is believed to be the *Star Wars* version of the swear word "f\*ck,"[^SW-com-362] "whatever the kriff" would be similar to the real-world offensive phrases "whatever the f\*ck."
 - **Whatever the [[Stang - Legends|stang]]**: Used as an intensifier, e.g. "Whatever the stang her paymaster called itself."[^Sacrifice-267] Similar to the real-world phrase "whatever the hell."
 - **What in all [[The galaxy - Legends|the galaxy]]…**: Expression used to express shock or surprise.[^Jedi-Search-307] Similar to the real-world phrase "what in the world…"
-- **What in blazes…** or **what in the blue blazes…**: Both an exclamation[^DJ-366] and an intensifier[^Specter-of-the-Past-33] from the real world.[^Blue-blazes-668]
-- **What in the…**: Exclamation of surprise.[^TFP-95][^Heist-669] Similar to the real-world phrase "what in the world…"
-- **What in [[Galactic Empire - Legends|the Empire]]…**: Both an exclamation and an intensifier,[^Specter-of-the-Past-33][^Heir-to-the-Empire-539] e.g. "What in the Empire are [[Vilim Disra|you]] so afraid of, anyway?"[^Specter-of-the-Past-33] Similar to the real-world phrase "what in the world…"
-- **What in the eternal blue blazes…**: An exclamation.[^LCMS-70] Variant of the real-world exclamation "what in the blue blazes."[^Blue-blazes-668]
-- **What in the [[Galaxy - Legends|galaxy]]…**: Expression used to express shock or surprise.[^The-Last-Command-670] Similar to the real-world phrase "what in the world…"
-- **What in the name of [[Alderaan - Legends|Alderaan]] dust**: Used to add emphasis to a question.[^VOTF-74] Similar to the real-world phrase "what in the name of heaven."[^In-the-name-of-heaven-671]
-- **What in the name of blazes…**: Used to express shock or surprise.[^The-Hutt-Gambit-672] Similar to the real-world exclamations "what in the blue blazes"[^Blue-blazes-668] and "what in the name of heaven."[^In-the-name-of-heaven-671]
-- **What in the name of the Edge, the Core, and everything in between…**: Used to express shock or surprise.[^LCSTB-132] Similar to the real-world phrase "what in the name of heaven."[^In-the-name-of-heaven-671]
-- **What in the name of [[The Force - Legends|the Force]]**: Used to add emphasis to a question.[^VOTF-74] Similar to the real-world phrase "what in the name of heaven."[^In-the-name-of-heaven-671]
-- **What in the name of the Original Light**: Used as a mild oath, perhaps pertaining to creation.[^HSSE-69][^HSRevenge-249] Similar to the real-world phrase "what in the name of heaven."[^In-the-name-of-heaven-671]
+- **What in blazes…** or **what in the blue blazes…**: Both an exclamation[^DJ-366] and an intensifier[^Specter-of-the-Past-33] from the real world.[^Blue-blazes-669]
+- **What in the…**: Exclamation of surprise.[^TFP-95][^Heist-670] Similar to the real-world phrase "what in the world…"
+- **What in [[Galactic Empire - Legends|the Empire]]…**: Both an exclamation and an intensifier,[^Specter-of-the-Past-33][^Heir-to-the-Empire-540] e.g. "What in the Empire are [[Vilim Disra|you]] so afraid of, anyway?"[^Specter-of-the-Past-33] Similar to the real-world phrase "what in the world…"
+- **What in the eternal blue blazes…**: An exclamation.[^LCMS-70] Variant of the real-world exclamation "what in the blue blazes."[^Blue-blazes-669]
+- **What in the [[Galaxy - Legends|galaxy]]…**: Expression used to express shock or surprise.[^The-Last-Command-671] Similar to the real-world phrase "what in the world…"
+- **What in the name of [[Alderaan - Legends|Alderaan]] dust**: Used to add emphasis to a question.[^VOTF-74] Similar to the real-world phrase "what in the name of heaven."[^In-the-name-of-heaven-672]
+- **What in the name of blazes…**: Used to express shock or surprise.[^The-Hutt-Gambit-673] Similar to the real-world exclamations "what in the blue blazes"[^Blue-blazes-669] and "what in the name of heaven."[^In-the-name-of-heaven-672]
+- **What in the name of the Edge, the Core, and everything in between…**: Used to express shock or surprise.[^LCSTB-132] Similar to the real-world phrase "what in the name of heaven."[^In-the-name-of-heaven-672]
+- **What in the name of [[The Force - Legends|the Force]]**: Used to add emphasis to a question.[^VOTF-74] Similar to the real-world phrase "what in the name of heaven."[^In-the-name-of-heaven-672]
+- **What in the name of the Original Light**: Used as a mild oath, perhaps pertaining to creation.[^HSSE-69][^HSRevenge-249] Similar to the real-world phrase "what in the name of heaven."[^In-the-name-of-heaven-672]
 - **What in the [[Universe - Legends|universe]]…**: Expression used to express shock or surprise, e.g. "What in the universe was that?"[^Overlords-13] Similar to the real-world phrase "what in the world…"
 - **What in the [[Planet - Legends|worlds]]…** Expression used to express shock or surprise.[^SQ-198] Similar to the real-world phrase "what in the world…"
 - **What in space…**: An exclamation of surprise.[^Specter-of-the-Past-33] Similar to the real-world phrase "what in the world…".
-- **What on nine ice worlds…**: An exclamation.[^Mercy-Kill-673] Similar to the real-world idiom "what on earth."[^674]
+- **What on nine ice worlds…**: An exclamation.[^Mercy-Kill-674] Similar to the real-world idiom "what on earth."[^675]
 - **What's the trouble?**: Elrood sector slang term, meaning "What's the price?".[^Planets-Three-12]
-- **What's your beef?**: Used by [[Han Solo - Legends|Han Solo]] when being threatened by [[Warto]].[^SW8-39] Real-world phrase.[^675]
+- **What's your beef?**: Used by [[Han Solo - Legends|Han Solo]] when being threatened by [[Warto]].[^SW8-39] Real-world phrase.[^676]
 - **What the…**: Exclamation[^AOTC-91] from the real world.
 - **What the [[Bloah|bloah]]**: An interjection, e.g. "What the bloah is that?"[^The-Joiner-King-1] Similar to the real-world phrase "what the hell."
 - **What the [[Chubba|chubba]]**: An interjection, e.g. "What the chubba is going on!".[^The-Unseen-Queen-292] Similar to the real-world phrase "what the hell."
-- **What the deuce**: An exclamation[^LCMS-70] from the real world, with "deuce" being a minced oath for "devil".[^676]
+- **What the deuce**: An exclamation[^LCMS-70] from the real world, with "deuce" being a minced oath for "devil".[^677]
 - **What the fracas**: An interjection, e.g. "What the fracas are you doing?"[^VOTF-74] Similar to the real-world phrase "what the f\*ck."
 - **What the frotz**: Exclamation used to express anger.[^Hapes-2-283] Similar to the real-world vulgar slang phrase "what the f\*ck."
-- **What the [[Chaos - Legends|hell]]**: Phrase used to express anger.[^ANH-32][^Rookies-553] Real-world exclamation.
-- **What the kriff**: Used as an intensifier, e.g. "What the kriff are you--"[^KE1-677] Since "kriff" is believed to be the *Star Wars* version of the swear word "f\*ck,"[^SW-com-362] "what the kriff" would be similar to the real-world offensive phrase "what the f\*ck."
+- **What the [[Chaos - Legends|hell]]**: Phrase used to express anger.[^ANH-32][^Rookies-554] Real-world exclamation.
+- **What the kriff**: Used as an intensifier, e.g. "What the kriff are you--"[^KE1-678] Since "kriff" is believed to be the *Star Wars* version of the swear word "f\*ck,"[^SW-com-362] "what the kriff" would be similar to the real-world offensive phrase "what the f\*ck."
 - **What the stang**: Used as an intensifier, e.g. "What the stang have you *done* to me?".[^Sacrifice-267] Similar to the real-world phrase "what the hell."
 - **What the stinkin' stang**: Used as an intensifier, e.g. "What the stinkin' stang's goin' on."[^POT-66] Similar to the real-world phrase "what the bloody hell."
 - **What the varp**: Used as an intensifier, e.g. "*Perhaps?* What the varp do [[Obi-Wan Kenobi - Legends|you]] mean, *perhaps*?"[^Wild-Space-154] Similar to the real-world phrase "what the hell."
-- **What/where in the blazes…**: An exclamation of surprise at a spectacle or event.[^SW8-39][^AOTC-91] Real-world exclamation.[^678]
+- **What/where in the blazes…**: An exclamation of surprise at a spectacle or event.[^SW8-39][^AOTC-91] Real-world exclamation.[^679]
 - **What/why the frizz**: Used as an intensifier.[^DL-277] "Frizz" is similar to the real-world slang word "frick," a euphemism for the offensive swear word "f\*ck."[^Frick-279]
-- **When [[Bantha - Legends|banthas]] fly**: Non-[[Canon|canon]] phrase meaning "extremely unlikely."[^Force-Fiction-514] Similar to the real-world phrase "when pigs fly."[^Fly-little-piggy-679]
-- **When [[Hutt - Legends|Hutts]] ride [[Swoop - Legends|swoops]]!**: Extremely unlikely.[^The-Unseen-Queen-292] Similar to the real-world phrase "when pigs fly."[^Fly-little-piggy-679]
-- **When [[Geonosis - Legends|Geonosis]] freezes over**: Extremely unlikely.[^RC-HC-160] Similar to the real-world idiom "when hell freezes over."[^Hell-freeze-680]
-- **When it snows on [[Tatooine - Legends|Tatooine]]!**: Extremely unlikely to happen.[^ROTS-Jr--681] Similar to the real-world idiom "when hell freezes over."[^Hell-freeze-680]
-- **When [[Jawa - Legends|Jawas]] swim!**: Extremely unlikely.[^Star-by-Star-23] Similar to the real-world phrase "when pigs fly."[^Fly-little-piggy-679]
-- **When plebos fly out of my hump**: Phrase used by [[Mama - Legends|Mama the Hutt]] to indicate that something would never happen.[^Hunt-for-Ziro-31] Similar to the real-world phrase "when pigs fly."[^Fly-little-piggy-679]
-- **When [[Sarlacc - Legends|sarlaccs]] fly!**: Extremely unlikely.[^The-Unseen-Queen-292] Similar to the real-world phrase "when pigs fly."[^Fly-little-piggy-679]
+- **When [[Bantha - Legends|banthas]] fly**: Non-[[Canon|canon]] phrase meaning "extremely unlikely."[^Force-Fiction-515] Similar to the real-world phrase "when pigs fly."[^Fly-little-piggy-680]
+- **When [[Hutt - Legends|Hutts]] ride [[Swoop - Legends|swoops]]!**: Extremely unlikely.[^The-Unseen-Queen-292] Similar to the real-world phrase "when pigs fly."[^Fly-little-piggy-680]
+- **When [[Geonosis - Legends|Geonosis]] freezes over**: Extremely unlikely.[^RC-HC-160] Similar to the real-world idiom "when hell freezes over."[^Hell-freeze-681]
+- **When it snows on [[Tatooine - Legends|Tatooine]]!**: Extremely unlikely to happen.[^ROTS-Jr--682] Similar to the real-world idiom "when hell freezes over."[^Hell-freeze-681]
+- **When [[Jawa - Legends|Jawas]] swim!**: Extremely unlikely.[^Star-by-Star-23] Similar to the real-world phrase "when pigs fly."[^Fly-little-piggy-680]
+- **When plebos fly out of my hump**: Phrase used by [[Mama - Legends|Mama the Hutt]] to indicate that something would never happen.[^Hunt-for-Ziro-31] Similar to the real-world phrase "when pigs fly."[^Fly-little-piggy-680]
+- **When [[Sarlacc - Legends|sarlaccs]] fly!**: Extremely unlikely.[^The-Unseen-Queen-292] Similar to the real-world phrase "when pigs fly."[^Fly-little-piggy-680]
 - **Where the stang**: Used as an intensifier, e.g. "Where the stang was [[Obi-Wan Kenobi - Legends|Kenobi]]?"[^TCW-novel-406]
 - **[[Color - Legends|White]] [[Armor]]**: Armor crew slang for [[Stormtrooper - Legends|stormtroopers]].[^RB-41]
 - **White-hats**: Slang for Imperial stormtroopers.[^HSLL-165]
@@ -1522,28 +1525,28 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **White [[Elephant - Legends|elephant]]**: A term for something that costs more to maintain than it's worth.[^LCMS-70]
 - **White job**: Slang for [[Clone trooper - Legends|clone trooper]].[^RC-TZ-7]
 - **White wonders**: Elrood sector derisive slang term for stormtroopers.[^Planets-Three-12]
-- **Who in blazes...**: Both an explanation and an intensifier[^VOTF-74] from the real world.[^Blue-blazes-668]
-- **Who pissed in *your* power supply?**: Roughly translates to "Who pissed *you* off?" Said mainly to droids.[^DM-SH-538] Similar to real-world rude slang terms such as "piss in (one's) cereal," "piss on (someone's) chips" etc.[^682]
+- **Who in blazes...**: Both an explanation and an intensifier[^VOTF-74] from the real world.[^Blue-blazes-669]
+- **Who pissed in *your* power supply?**: Roughly translates to "Who pissed *you* off?" Said mainly to droids.[^DM-SH-539] Similar to real-world rude slang terms such as "piss in (one's) cereal," "piss on (someone's) chips" etc.[^683]
 - **Who the stang**: Used as an intensifier, e.g. "Who the stang are you?"[^O66-363] Similar to the real-world phrase "who the hell."
-- **[[Wild bantha chase - Legends|Wild bantha chase]]** or **wild bantha hunt**: A futile search.[^ROTS-386][^Ruins-of-Dantooine-683] Similar to the real-world phrase "wild goose chase."[^Goosey-288]
+- **[[Wild bantha chase - Legends|Wild bantha chase]]** or **wild bantha hunt**: A futile search.[^ROTS-386][^Ruins-of-Dantooine-684] Similar to the real-world phrase "wild goose chase."[^Goosey-288]
 - **Wild [[Caranak - Legends|caranak]] chase**: See **wild bantha chase**.[^Ascension-349]
 - **[[Wild goose]]**: When [[Javis Tyrr]] was sent on a fruitless search at the [[Indigo Tower]], [[Tahiri Veila]] referred to the operation as a "wild goose."[^Omen-54] An abbreviated version of the real-world idiom "wild goose chase."[^Goosey-288]
-- **Wild [[Goose|goose]] chase** or **wild-goose chase**: A futile search.[^Star-Wars-1977-30-648][^Trapped-684] "Wild goose chase" is a real-world idiom.[^Goosey-288]
-- **[[Wild gundark chase]]**: See **wild bantha chase**.[^DL-277][^Honor-Among-Thieves-598]
-- **Wild [[Mynock - Legends|mynock]] chase**: See **wild bantha chase**.[^Game-Chambers-685][^The-Right-Place-686]
-- **Wild [[Yunax - Legends|yunax]] chase**: See **wild bantha chase**.[^Hero-s-Trial-687]
+- **Wild [[Goose|goose]] chase** or **wild-goose chase**: A futile search.[^Star-Wars-1977-30-649][^Trapped-685] "Wild goose chase" is a real-world idiom.[^Goosey-288]
+- **[[Wild gundark chase]]**: See **wild bantha chase**.[^DL-277][^Honor-Among-Thieves-599]
+- **Wild [[Mynock - Legends|mynock]] chase**: See **wild bantha chase**.[^Game-Chambers-686][^The-Right-Place-687]
+- **Wild [[Yunax - Legends|yunax]] chase**: See **wild bantha chase**.[^Hero-s-Trial-688]
 - **Wise-mouthed**: A term used by [[Jolli]] to describe [[Han Solo - Legends|Han Solo]], apparently referring to his tendency to make sarcastic remarks.[^SW11-61]
 - **Wishbone**: Slang term commonly used by [[Invids|Invid]] pilots, in reference to the [[BTL Y-wing starfighter - Legends|BTL Y-wing starfighter]].[^IJ-101]
-- **With your tail in a sling**: A phrase used by [[Crimson Jack - Legends|Crimson Jack]], apparently meaning "being at a disadvantage" or "being in a bad situation."[^SW11-61] Similar to the rude real-world idiom "(to have/get one's) ass in a sling," meaning (among other things) to be in deep trouble.[^688]
-- **Wizard**: Juvenile equivalent to "cool" (i.e. "that's so wizard, [[Anakin Skywalker - Legends|Ani]]").[^TPM-100] Also used as a derogatory term for [[Jedi Knight - Legends|Jedi Knights]] by individuals such as [[Owen Lars - Legends|Owen Lars]].[^ANH-32] Real-world word for a man who practices sorcery; and informal adjective (mainly British) meaning "superb, outstanding."[^689]
+- **With your tail in a sling**: A phrase used by [[Crimson Jack - Legends|Crimson Jack]], apparently meaning "being at a disadvantage" or "being in a bad situation."[^SW11-61] Similar to the rude real-world idiom "(to have/get one's) ass in a sling," meaning (among other things) to be in deep trouble.[^689]
+- **Wizard**: Juvenile equivalent to "cool" (i.e. "that's so wizard, [[Anakin Skywalker - Legends|Ani]]").[^TPM-100] Also used as a derogatory term for [[Jedi Knight - Legends|Jedi Knights]] by individuals such as [[Owen Lars - Legends|Owen Lars]].[^ANH-32] Real-world word for a man who practices sorcery; and informal adjective (mainly British) meaning "superb, outstanding."[^690]
 - **Wobbly kneed**: Scared, afraid; used by [[Deliah Blue]].[^SWL2-331]
-- **Woke up on the wrong side of the [[Starship - Legends|starship]]**: Having a bad [[Standard day - Legends|day]].[^KOTOR-40] Similar to the real-world idiom "get up on the wrong side of the bed."[^690]
-- **Wokling**: A term for a baby [[Ewok - Legends|Ewok]].[^EOV-C-534]
-- **Won't be worth a pinch of [[Moon dust|moon dust]]**: Worthless.[^The-White-Witch-313] Similar to the real-world idiom "not worth a hill of beans."[^691]
-- **Wook**: Short for [[Wookiee - Legends|Wookiee]].[^AHF-GT-550]
+- **Woke up on the wrong side of the [[Starship - Legends|starship]]**: Having a bad [[Standard day - Legends|day]].[^KOTOR-40] Similar to the real-world idiom "get up on the wrong side of the bed."[^691]
+- **Wokling**: A term for a baby [[Ewok - Legends|Ewok]].[^EOV-C-535]
+- **Won't be worth a pinch of [[Moon dust|moon dust]]**: Worthless.[^The-White-Witch-313] Similar to the real-world idiom "not worth a hill of beans."[^692]
+- **Wook**: Short for [[Wookiee - Legends|Wookiee]].[^AHF-GT-551]
 - **Wookinate**: [[Deal-slang]] for rendering an enemy harmless by use of excessive force, like a Wookiee would do.[^Gambler-s-Life-6]
 - **Woosh**: Expletive used on [[Simpla-12]].[^JA-TEE-298]
-- **[[Worm - Legends|Worm]]**: A contemptible person.[^Rogue-Squadron-29-115][^Empire-5-692] Real-world noun.[^693]
+- **[[Worm - Legends|Worm]]**: A contemptible person.[^Rogue-Squadron-29-115][^Empire-5-693] Real-world noun.[^694]
 - **Word port**: Slang for mouth, e.g. "Seal [[Booster Terrik|your]] word port, will you?"[^Specter-of-the-Past-33]
 - **Worry-droid**: Slang term for a droid that worried too much.[^SW9-167]
 
@@ -1555,19 +1558,19 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 - **Yadaj dakl, ignot!**: A venomous [[Yuuzhan Vong]] curse.[^NJOSB-234]
 - **Yazbo**: A [[Gamorrean - Legends|Gamorrean]] derogatory word.[^COTJ-387]
 - **Yahoo!**: A battle cry used by [[Han Solo - Legends|Han Solo]].[^SW4-106]
-- **You'll find my boot up your exhaust port**: Equivalent to "You'll find my boot up your rear end" or "I'll kick your ass."[^SWL14-694]
-- **You're thermal**: A negative evaluation of a person's sanity. (The reply: "All musicians are thermal.")[^We-Don-t-Do-Weddings-The-Band-s-Tale-695]
+- **You'll find my boot up your exhaust port**: Equivalent to "You'll find my boot up your rear end" or "I'll kick your ass."[^SWL14-695]
+- **You're thermal**: A negative evaluation of a person's sanity. (The reply: "All musicians are thermal.")[^We-Don-t-Do-Weddings-The-Band-s-Tale-696]
 - **You-buh** or **UABH**: "Use a Bigger Hammer"; slang used by builders and mechanics.[^DS-21]
 - **[[Youngling - Legends|Youngling]]**: Another term for child, often used by the [[Jedi Order - Legends|Jedi]].[^TPM-100][^AOTC-91][^ROTS-386]
-- **Yum-yum**: Slang term for lover or girlfriend.[^Republic-81-696] Also used as an adjective to refer to someone physically attractive.[^SW-20-697][^SW43-592]
+- **Yum-yum**: Slang term for lover or girlfriend.[^Republic-81-697] Also used as an adjective to refer to someone physically attractive.[^SW-20-698][^SW43-593]
 
 ## Z
 
-- **Zero Zero Zero**: Street slang for the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]],[^RC-TZ-7] due to its [[Galactic coordinates - Legends|galactic coordinates]] being 0,0,0.[^Zero-Zero-Zero-698]
+- **Zero Zero Zero**: Street slang for the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]],[^RC-TZ-7] due to its [[Galactic coordinates - Legends|galactic coordinates]] being 0,0,0.[^Zero-Zero-Zero-699]
 - **Zones**: [[Gallisport]] [[Swoop gang - Legends|swoop gang]] slang. Territorial districts in Gallisport.[^SG-34]
 - **Zoomies**: Gallisport [[Swoop - Legends|swoop]] gang slang. Professional [[Swoop racing - Legends|swoop racers]].[^SG-34]
 - **Zot**: A curse word.[^Rogue-Squadron-3-266]
-- **Zyom**: A [[Human - Legends|Human]] expletive used by [[Debret Nightmoon]].[^Buyer-s-Guide-699]
+- **Zyom**: A [[Human - Legends|Human]] expletive used by [[Debret Nightmoon]].[^Buyer-s-Guide-700]
 
 ## Sources
 
@@ -1681,7 +1684,7 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 [^SW7-102]: [[Star Wars (1977) 7|*Star Wars* (1977) 7]]
 [^SWG-AED-103]: *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]
 [^Bloodlines-104]: *[[Legacy of the Force - Bloodlines|Legacy of the Force: Bloodlines]]*
-[^SenateGuardencyc-105]:  [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
+[^SenateGuardencyc-105]: [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
 [^SW4-106]: [[Star Wars (1977) 4|*Star Wars* (1977) 4]]
 [^107]: [brainless](https://dictionary.cambridge.org/dictionary/english/brainless) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "stupid" ([backup link](https://web.archive.org/web/20220503213643/https://dictionary.cambridge.org/dictionary/english/brainless))
 [^Rebel-Dream-108]: *[[The New Jedi Order - Enemy Lines I - Rebel Dream|The New Jedi Order: Enemy Lines I: Rebel Dream]]*
@@ -1992,291 +1995,292 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 [^Skreej-413]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Skreej]]" — [[Star Wars Tales 10|*Star Wars Tales* 10]]
 [^Courtship-414]: *[[The Courtship of Princess Leia]]*
 [^415]: [klick](https://www.merriam-webster.com/dictionary/klick) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "**slang** kilometer" ([backup link](https://web.archive.org/web/20230624221021/https://www.merriam-webster.com/dictionary/klick))
-[^Legacy-26-416]: [[Legacy (2006) 26|*Legacy* (2006) 26]]
-[^R-R-417]: *[[Rookies - Rendezvous|Rookies: Rendezvous]]*
-[^Rendezvous-with-Destiny-418]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Rendezvous with Destiny]]" — [[Star Wars Adventure Journal 6|*Star Wars Adventure Journal* 6]]
-[^FH2-419]: *[[The New Jedi Order - Force Heretic II - Refugee|The New Jedi Order: Force Heretic II: Refugee]]*
-[^Asha-420]: ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800) *[[Ewoks (television series)|Ewoks]]* — "[[Asha (episode)|Asha]]"
-[^Ewoks-8-421]: [[Ewoks (1985) 8|*Ewoks* (1985) 8]]
-[^Rogue-Squadron-31-422]: [[X-Wing Rogue Squadron 31|*X-Wing Rogue Squadron* 31]]
-[^ELAC-423]: *[[Star Wars - Early Learning Activity Center|Star Wars: Early Learning Activity Center]]*
-[^YCAC-424]: *[[Star Wars - Yoda's Challenge Activity Center|Star Wars: Yoda's Challenge Activity Center]]*
-[^425]: [LED](https://www.britannica.com/dictionary/LED) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica): "a device that lights up and displays information when electricity passes through it ◊ LEDs are often used to show numbers and words on electronic devices such as digital clocks. LED is an abbreviation of "light-emitting diode."" ([backup link](https://web.archive.org/web/20230624150345/https://www.britannica.com/dictionary/LED))
-[^Tale-Crumb-426]: "[[That's Entertainment - The Tale of Salacious Crumb|That's Entertainment: The Tale of Salacious Crumb]]" — *[[Tales from Jabba's Palace]]*
-[^427]: [lie like a rug](https://www.merriam-webster.com/dictionary/lie%20like%20a%20rug) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "**US, informal**: to lie constantly: to be dishonest" ([backup link](https://web.archive.org/web/20230519045753/https://www.merriam-webster.com/dictionary/lie%20like%20a%20rug))
-[^Bithu-428]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Life's a Bith](https://web.archive.org/web/20031115114652/http://www.holonetnews.com/meta/img/ads/468_10.gif) — [[HoloNet News (original website)|HoloNet News]] advertisements  ([original site](http://www.holonetnews.com/meta/img/ads/468_10.gif) is defunct)
-[^429]: [life's a bitch (and then you die)](https://dictionary.cambridge.org/dictionary/english/life-s-a-bitch-and-then-you-die) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "said when you find a situation difficult or have had a bad experience" ([backup link](https://web.archive.org/web/20230624151539/https://dictionary.cambridge.org/dictionary/english/life-s-a-bitch-and-then-you-die))
-[^Fish-out-of-water-430]: [like a fish out of water](https://www.collinsdictionary.com/dictionary/english/like-a-fish-out-of-water) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "If you feel like a fish out of water, you do not feel comfortable or relaxed because you are in an unusual or unfamiliar situation." ([backup link](https://archive.ph/gb4Ki))
-[^Sore-thumb-431]: [stand/stick out like a sore thumb](https://dictionary.cambridge.org/dictionary/english/stand-stick-out-like-a-sore-thumb) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "If someone or something stands/sticks out like a sore thumb, everyone notices them because they are very different from the people or things around them" ([backup link](https://web.archive.org/web/20250715215726/https://dictionary.cambridge.org/dictionary/english/stand-stick-out-like-a-sore-thumb))
-[^Lords-of-the-Expanse-432]: *[[Lords of the Expanse]]*
-[^Fish-barrel-433]: [barrel](https://www.oxfordlearnersdictionaries.com/definition/american_english/barrel_1) on [*Oxford Learner's Dictionary*](https://en.wikipedia.org/wiki/Oxford_Learner%27s_Dictionary): "**be like shooting fish in a barrel** *(informal)* used to emphasize how easy it is to do something" ([backup link](https://web.archive.org/web/20230422221917/https://www.oxfordlearnersdictionaries.com/definition/american_english/barrel_1))
-[^Tales-audio-434]: [[Tales of the Jedi (audio drama)|*Tales of the Jedi* audio drama]]
-[^435]: [little shit](https://idioms.thefreedictionary.com/little+shit) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "*rude slang* An impudent, trifling person or child." ([backup link](https://web.archive.org/web/20221004100630/https://idioms.thefreedictionary.com/little+shit))
-[^436]: [a load of crap, nonsense, rubbish, etc.](https://dictionary.cambridge.org/dictionary/english/load-of-crap-nonsense-rubbish-etc) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "something that is not true, or something of very bad quality" ([backup link](https://web.archive.org/web/20230518175504/https://dictionary.cambridge.org/dictionary/english/load-of-crap-nonsense-rubbish-etc))
-[^Apocalypse-437]: *[[Fate of the Jedi - Apocalypse|Fate of the Jedi: Apocalypse]]*
-[^438]: [a load of shit](https://idioms.thefreedictionary.com/a+load+of+shit) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "*rude slang* A bunch of nonsense." ([backup link](https://web.archive.org/web/20230624151051/https://idioms.thefreedictionary.com/a+load+of+shit))
-[^LOE-439]: *[[Labyrinth of Evil]]*
-[^440]: [LOL](https://www.merriam-webster.com/dictionary/LOL) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "**abbreviation** laugh out loud; laughing out loud" ([backup link](https://web.archive.org/web/20230507191316/https://www.merriam-webster.com/dictionary/LOL))
-[^441]: [look like something the cat brought/dragged in](https://dictionary.cambridge.org/dictionary/english/look-like-something-the-cat-brought-dragged-in) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to look very untidy and dirty" ([backup link](https://web.archive.org/web/20230624151836/https://dictionary.cambridge.org/dictionary/english/look-like-something-the-cat-brought-dragged-in))
-[^BoG-442]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Blaze of Glory (short story)|Blaze of Glory]]" — [[Star Wars Adventure Journal 8|*Star Wars Adventure Journal* 8]]
-[^443]: [good lord oh lord; etc](https://www.collinsdictionary.com/dictionary/english/good-lord) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "Lord is used in exclamations such as 'good Lord!' and 'oh Lord!' to express surprise, shock, frustration, or annoyance about something." ([backup link](https://web.archive.org/web/20230624152318/https://www.collinsdictionary.com/dictionary/english/good-lord))
-[^Warrior-Lurdo-444]: ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800) *[[Ewoks (television series)|Ewoks]]* — "[[A Warrior and a Lurdo]]"
-[^Called-Me-445]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[What They Called Me]]" — [[Star Wars Tales 5|*Star Wars Tales* 5]]
-[^Lumrunners-446]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Lumrunners]]" — [[Star Wars Adventure Journal 9|*Star Wars Adventure Journal* 9]]
-[^The-Hive-447]: *[[The Hive]]*
-[^SOTEn-448]: [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]]
-[^Fool-s-Bargain-449]: *[[Fool's Bargain]]*
-[^Outbound-Flight-450]: [[Outbound Flight (novel)|*Outbound Flight*]]
-[^Barely-Tolerable-2-451]: [[Barely Tolerable - Alien Henchmen of the Empire|Barely Tolerable: Alien Henchmen of the Empire, Part 2]] on [[StarWars.com]] ([[August 22]], [[2013]]): "The last that was heard of Hoar, he had resumed his hunt for both his old chieftain A'Sharad Hett and the raven-masked Darth Vader, taking his quest as far as the ravaged Outer Rim planet Shumari — a place much like his old haunt on Tython, littered with the bones, graves and even ghosts of Jedi. There, Hoar felt certain he would at last find Hett, slay the Demon Outlander…or meet his destiny." ([backup link](https://web.archive.org/web/20170129091354/https://www.starwars.com/news/barely-tolerable-alien-henchmen-of-the-empire-part-2)) ([original link](https://www.starwars.com/news/barely-tolerable-alien-henchmen-of-the-empire-part-2) is obsolete)
-[^GG3-452]: *[[Galaxy Guide 3 - The Empire Strikes Back|Galaxy Guide 3: The Empire Strikes Back]]*
-[^453]: [a needle in a haystack](https://dictionary.cambridge.org/dictionary/english/needle-in-a-haystack) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "something that is impossible or extremely difficult to find, especially because the area you have to search is too large" ([backup link](https://web.archive.org/web/20251126193736/https://dictionary.cambridge.org/dictionary/english/needle-in-a-haystack))
-[^tps-454]: *[[The Paradise Snare]]*
-[^Heritage-of-the-Sith-455]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Heritage of the Sith]]" — [[Star Wars Insider 88|*Star Wars Insider* 88]]
-[^Fury-456]: *[[Legacy of the Force - Fury|Legacy of the Force: Fury]]*
-[^Jedi-Twilight-457]: *[[Coruscant Nights I - Jedi Twilight|Coruscant Nights I: Jedi Twilight]]*
-[^Leebo-458]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[And Leebo Makes Three]]" — [[Star Wars Insider 128|*Star Wars Insider* 128]]
-[^AFM-459]: ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800) "[[Another Fine Mess]]" — [[Star Wars - Clone Wars Adventures Volume 4|*Star Wars: Clone Wars Adventures* Volume 4]]
-[^Worlds-Episode-I-460]: *[[Inside the Worlds of Star Wars - Episode I|Inside the Worlds of Star Wars: Episode I]]*
-[^PoNR-461]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Point of No Return (The Clone Wars)|Point of No Return]]"
-[^MRR-462]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 339 ("MRR")
-[^Republic-57-463]: [[Republic 57|*Republic* 57]]
-[^TFAD-464]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[To Fight Another Day]]" — [[Star Wars Adventure Journal 6|*Star Wars Adventure Journal* 6]]
-[^465]: [give someone the creeps](https://dictionary.cambridge.org/dictionary/english/give-the-creeps) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to cause someone to have uncomfortable feelings of nervousness or fear" ([backup link](https://web.archive.org/web/20230623071523/https://dictionary.cambridge.org/dictionary/english/give-the-creeps))
-[^Star-Wars-20-466]: [[Star Wars (1998) 20|*Star Wars* (1998) 20]]
-[^Legacy-War-2-467]: [[Legacy — War 2|*Legacy — War* 2]]
-[^468]: [star](https://www.oed.com/dictionary/star_n1?tl=true#1183963070) on [*Oxford English Dictionary*](https://en.wikipedia.org/wiki/Oxford_English_Dictionary): "**P.4.** In *plural*. In exclamations expressing surprise, exasperation, excitement, etc. **P.4.a. my stars!** and variants. Now **archaic**." ([backup link](https://web.archive.org/web/20250704234100/https://www.oed.com/dictionary/star_n1?tl=true#1183963070))
-[^469]: [(oh) (my) God!](https://idioms.thefreedictionary.com/(oh%29+(my%29+God!) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An exclamation of surprise, alarm, dismay, annoyance, or exasperation." ([backup link](https://web.archive.org/web/20250705002821/https://idioms.thefreedictionary.com/(oh%29+(my%29+God!))
-[^NeedleMatch-470]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 367 ("needle match")
-[^Traitor-471]: *[[The New Jedi Order - Traitor|The New Jedi Order: Traitor]]*
-[^472]: [dog and pony show](https://dictionary.cambridge.org/dictionary/english/dog-and-pony-show) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an event that is designed to impress people in order to make them buy something or invest money" ([backup link](https://web.archive.org/web/20230307060715/https://dictionary.cambridge.org/dictionary/english/dog-and-pony-show))
-[^Eaten-Alive-473]: *[[Galaxy of Fear - Eaten Alive|Galaxy of Fear: Eaten Alive]]*
-[^Piece-of-shit-474]: [piece of shit](https://idioms.thefreedictionary.com/piece+of+shit) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "1. *rude slang* A derisive term for something that one considers utterly worthless or inferior. (...) 2. *rude slang* A derisive term for someone whom one considers contemptible or deplorable." ([backup link](https://web.archive.org/web/20250711002749/https://idioms.thefreedictionary.com/piece+of+shit))
-[^Dark-Empire-3-475]: [[Dark Empire 3|*Dark Empire* 3]]
-[^Dark-Empire-II-1-476]: [[Dark Empire II 1|*Dark Empire II* 1]]
-[^SW-1998-20-477]: [[Star Wars (1998) 20|*Star Wars* (1998) 20]]
-[^TOTJ-3-478]: [[Tales of the Jedi 3|*Tales of the Jedi* 3]]
-[^Newsblink-479]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 376 ("newsblink")
-[^480]: [no-man's-land](https://dictionary.cambridge.org/dictionary/english/no-man-s-land?q=no-man%27s-land) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an area or strip of land that no one owns or controls, such as a strip of land between two countries' borders, especially in a war" ([backup link](https://web.archive.org/web/20230621213332/https://dictionary.cambridge.org/dictionary/english/no-man-s-land?q=no-man%27s-land))
-[^481]: [no shit!](https://dictionary.cambridge.org/dictionary/english/no-shit) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an expression of surprise, often used as a joke when someone has told you something that is very obvious" ([backup link](https://web.archive.org/web/20230621213531/https://dictionary.cambridge.org/dictionary/english/no-shit))
-[^Legacy-14-482]: [[Legacy (2006) 14|*Legacy* (2006) 14]]
-[^483]: [noob](https://dictionary.cambridge.org/dictionary/english/noob) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "someone who has just started doing something, especially playing a computer game or using a type of software, and so does not know much about it" ([backup link](https://web.archive.org/web/20230621213806/https://dictionary.cambridge.org/dictionary/english/noob))
-[^484]: [not give a shit](https://dictionary.cambridge.org/dictionary/english/not-give-a-shit) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to not be interested in or worried about something or someone" ([backup link](https://web.archive.org/web/20230621214016/https://dictionary.cambridge.org/dictionary/english/not-give-a-shit))
-[^Outgunned-485]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Outbid But Never Outgunned]]" — [[Star Wars Tales 7|*Star Wars Tales* 7]]
-[^Look-sharp-486]: [sharp](https://www.oxfordlearnersdictionaries.com/definition/american_english/sharp_1) on [*Oxford Learner's Dictionary*](https://en.wikipedia.org/wiki/Oxford_Learner%27s_Dictionary): "Idioms **not the sharpest knife in the drawer, not the sharpest tool in the shed** *(informal) (humorous)* not intelligent" ([backup link](https://web.archive.org/web/20230418194825/https://www.oxfordlearnersdictionaries.com/definition/american_english/sharp_1))
-[^Cup-of-tea-487]: [not be someone's cup of tea](https://dictionary.cambridge.org/us/dictionary/english/not-be-cup-of-tea) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "If something is not your cup of tea, it is not the type of thing that you like" ([backup link](https://web.archive.org/web/20250424031532/https://dictionary.cambridge.org/us/dictionary/english/not-be-cup-of-tea))
-[^Underworld-488]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Underworld - A Galaxy of Scum and Villainy|Underworld: A Galaxy of Scum and Villainy]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
-[^489]: [nut](https://dictionary.cambridge.org/dictionary/english/nut) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "a person who behaves in a very silly, stupid, or strange way" ([backup link](https://web.archive.org/web/20230621214230/https://dictionary.cambridge.org/dictionary/english/nut))
-[^SWV-490]: *[[Republic Commando - Hard Contact|Republic Commando: Hard Contact]]*
-[^491]: [off your rocker](https://dictionary.cambridge.org/dictionary/english/off-rocker) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "If you say that someone is off their rocker, you mean that that person is behaving in a very strange or silly way." ([backup link](https://web.archive.org/web/20230617195016/https://dictionary.cambridge.org/dictionary/english/off-rocker))
-[^492]: [crap](https://idioms.thefreedictionary.com/crap) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "10. *interjection, rude slang* Used to express sudden panic, anger, irritation, or exasperation. '*A: "I think the boss found out about the missing money." B: "Crap. What am I going to do?" Oh, crap—the motor has burnt out on this mower again!*" ([backup link](https://web.archive.org/web/20230617194524/https://idioms.thefreedictionary.com/crap))
-[^Rebel-Heist-3-493]: [[Rebel Heist 3|*Rebel Heist* 3]]
-[^494]: [my, (oh, my)](https://dictionary.cambridge.org/dictionary/english/my-oh-my) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "used to express surprise or pleasure" ([backup link](https://web.archive.org/web/20230617192840/https://dictionary.cambridge.org/dictionary/english/my-oh-my))
-[^495]: [oh my](https://idioms.thefreedictionary.com/oh+my) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An expression of concern, surprise, or incredulity." ([backup link](https://web.archive.org/web/20230513082102/https://idioms.thefreedictionary.com/oh+my))
-[^RFC-496]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Retreat from Coruscant]]" — [[Star Wars Adventure Journal 7|*Star Wars Adventure Journal* 7]]
-[^SW-99-497]: [[Star Wars (1977) 99|*Star Wars* (1977) 99]]
-[^Empire-17-498]: [[Empire 17|*Empire* 17]]
-[^499]: [oh my stars](https://dictionary.reverso.net/english-definition/oh+my+stars) on [*Reverso English Dictionary*](https://en.wikipedia.org/wiki/Reverso_(language_tools%29): "US (…) **1.** *(emotion)* expression of surprise or amazement (…) **2.** *(expression)* expression of frustration or annoyance" ([backup link](https://archive.ph/5X7RD))
-[^The-Taris-Holofeed-Special-Proclamation-500]: "[[The Taris Holofeed Special Proclamation]]" — [[Knights of the Old Republic 21|*Knights of the Old Republic* 21]]
-[^501]: [old-timer](https://dictionary.cambridge.org/dictionary/english/old-timer) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an old man, or someone who has been or worked in a place for a long time" ([backup link](https://web.archive.org/web/20230617192038/https://dictionary.cambridge.org/dictionary/english/old-timer))
-[^The-Last-One-Standing-TTOBF-502]: "[[The Last One Standing - The Tale of Boba Fett|The Last One Standing: The Tale of Boba Fett]]" — *[[Tales of the Bounty Hunters]]*
-[^Son-of-a-503]: [son of a bitch](https://www.collinsdictionary.com/dictionary/english/son-of-a-bitch) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "**Word forms:** *plural* **sons of bitches** • *vulgar slang* • **1.** a contemptible or thoroughly disagreeable person; scoundrel **2.** a disagreeable matter; a chore **3.** (used as an exclamation of impatience, irritation, astonishment, etc.) • Also: son-of-a-bitch" ([backup link](https://archive.is/ZuHS2))
-[^504]: [one swallow does not make a summer](https://idioms.thefreedictionary.com/one+swallow+does+not+make+a+summer) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "One piece of evidence does not mean that something is definitely the case or is going to happen. A reference to the migration of swallows that happens in the spring or early summer." ([backup link](https://web.archive.org/web/20230619163453/https://idioms.thefreedictionary.com/one+swallow+does+not+make+a+summer))
-[^505]: [The meaning of "I'm only human!"](https://www.linkedin.com/pulse/meaning-im-only-human-dr-bridget-kirsop) by Dr Bridget Kirsop on [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) ([[May 10]], [[2021]]): "It's the sort of thing we say when we feel we are not perfect and we are justifying some sort of behaviour." ([backup link](https://archive.is/Isdi7))
-[^506]: [(hot) on someone's heels](https://dictionary.cambridge.org/dictionary/english/hot-on-heels) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "following closely behind someone" ([backup link](https://web.archive.org/web/20230521173944/https://dictionary.cambridge.org/dictionary/english/hot-on-heels))
-[^507]: [hell of a time](https://idioms.thefreedictionary.com/one+hell+of+a+time) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "Describing something (often a task or chore) that is, was, or will be very difficult or unpleasant." ([backup link](https://web.archive.org/web/20230617190251/https://idioms.thefreedictionary.com/one+hell+of+a+time))
-[^Kenobi-508]: [[Kenobi (novel)|*Kenobi*]]
-[^509]: [to say or do something that you should not have, esp. something that embarrasses someone else](https://dictionary.cambridge.org/dictionary/english/put-foot-in-mouth) on [Cambridge Dictionary](https://www.dictionary.cambridge.org) ([backup link](https://web.archive.org/web/20230329225403/https://dictionary.cambridge.org/dictionary/english/put-foot-in-mouth))
-[^Odds-510]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Odds]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]]
-[^GatORW-511]: *[[Geonosis and the Outer Rim Worlds]]*
-[^512]: [out of the woods](https://dictionary.cambridge.org/dictionary/english/out-of-the-woods) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "not having a problem or difficulty any longer" ([backup link](https://web.archive.org/web/20220503090216/https://dictionary.cambridge.org/dictionary/english/out-of-the-woods))
-[^513]: [outlander](https://dictionary.cambridge.org/dictionary/english/outlander) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "a person who is not from your country or area" ([backup link](https://web.archive.org/web/20230617191038/https://dictionary.cambridge.org/dictionary/english/outlander))
-[^Force-Fiction-514]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Force Fiction]]" — [[Star Wars Tales 7|*Star Wars Tales* 7]]
-[^Dark-Forces-4-515]: [[The Dark Forces Saga|The Dark Forces Saga, Part 4]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100430201940/http://www.wizards.com/default.asp?x=starwars/article/sw20050526a)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050526a) is defunct)
-[^516]: [a pain in the ass/butt](https://dictionary.cambridge.org/dictionary/english/pain-in-the-ass-butt) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "*idiom* US offensive (UK **pain in the arse/backside**) someone or something that is very annoying" ([backup link](https://web.archive.org/web/20230216013148/https://dictionary.cambridge.org/dictionary/english/pain-in-the-ass-butt))
-[^517]: [devil's advocate](https://dictionary.cambridge.org/dictionary/english/devil-s-advocate) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "someone who pretends, in an argument or discussion, to be against an idea or plan that a lot of people support, in order to make people discuss and consider it in more detail" ([backup link](https://web.archive.org/web/20221118001512/https://dictionary.cambridge.org/dictionary/english/devil-s-advocate))
-[^518]: [peachy](https://dictionary.cambridge.org/dictionary/english/peachy) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "very good" ([backup link](https://web.archive.org/web/20230603190906/https://dictionary.cambridge.org/dictionary/english/peachy))
-[^TotJA-519]: [[Tales of the Jedi (audio drama)|*Tales of the Jedi* audio drama]]
-[^520]: [penniless](https://dictionary.cambridge.org/dictionary/english/penniless) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "having no money" ([backup link](https://web.archive.org/web/20230603191112/https://dictionary.cambridge.org/dictionary/english/penniless))
-[^521]: [a piece of cake](https://dictionary.cambridge.org/dictionary/english/piece-of-cake) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "something that is very easy to do" ([backup link](https://web.archive.org/web/20230508181725/https://dictionary.cambridge.org/dictionary/english/piece-of-cake))
-[^Star-Wars-40-522]: [[Star Wars (1998) 40|*Star Wars* (1998) 40]]
-[^523]: [pile of shit](https://idioms.thefreedictionary.com/pile+of+shit) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "1. *vulgar slang* A lot of malicious or ignorant lies." ([backup link](https://web.archive.org/web/20211020110333/https://idioms.thefreedictionary.com/pile+of+shit))
-[^Incident-at-Horn-Station-524]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Incident at Horn Station]]" — [[Star Wars Tales 2|*Star Wars Tales* 2]]
-[^Downfall-of-a-Droid-525]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Downfall of a Droid]]"
-[^apm-526]: *[[Boba Fett - A Practical Man|Boba Fett: A Practical Man]]*
-[^527]: [Plan B](https://dictionary.cambridge.org/dictionary/english/plan-b) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "a plan or method that you use if another one fails, or is likely to fail" ([backup link](https://web.archive.org/web/20220503215259/https://dictionary.cambridge.org/dictionary/english/plan-b))
-[^528]: [landfall](https://dictionary.cambridge.org/dictionary/english/landfall) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "the first land that is reached or seen at the end of a journey across the sea or through the air, or the fact of arriving there" ([backup link](https://web.archive.org/web/20230510192232/https://dictionary.cambridge.org/dictionary/english/landfall))
-[^MiS-529]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Murder in Slushtime]]" — [[Star Wars Adventure Journal 14|*Star Wars Adventure Journal* 14]]
-[^GG6-530]: *[[Galaxy Guide 6 - Tramp Freighters|Galaxy Guide 6: Tramp Freighters]]*
-[^GFT-531]: *[[Galladinium's Fantastic Technology]]*
-[^532]: [bingo](https://dictionary.cambridge.org/dictionary/english/bingo) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an expression of surprise and, usually, pleasure, for example when something happens successfully" ([backup link](https://web.archive.org/web/20230313212805/https://dictionary.cambridge.org/dictionary/english/bingo))
-[^Jade-Solitaire-533]: "[[Jade Solitaire]]" — *[[Tales from the New Republic]]*
-[^EOV-C-534]: *[[The New Jedi Order - Edge of Victory I - Conquest|The New Jedi Order: Edge of Victory I: Conquest]]*
-[^DF-535]: *[[Star Wars - Dark Forces|Star Wars: Dark Forces]]*
-[^536]: [What is another word for raise sail](https://www.wordhippo.com/what-is/another-word-for/raise_sail.html) on WordHippo: "To begin a voyage, especially on water" ([backup link](https://web.archive.org/web/20230526153913/https://www.wordhippo.com/what-is/another-word-for/raise_sail.html))
-[^537]: [steamroll](https://www.oxfordlearnersdictionaries.com/definition/american_english/steamroll) on [*Oxford Learner's Dictionary*](https://en.wikipedia.org/wiki/Oxford_Advanced_Learner%27s_Dictionary): "to defeat someone or force them to do something, using your power or authority" ([backup link](https://web.archive.org/web/20250122123710/https://www.oxfordlearnersdictionaries.com/definition/american_english/steamroll))
-[^DM-SH-538]: *[[Darth Maul - Shadow Hunter|Darth Maul: Shadow Hunter]]*
-[^Heir-to-the-Empire-539]: *[[Heir to the Empire]]*
-[^GNN-7-540]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 7|*Star Wars Adventure Journal* 7]]
-[^GNN-8-541]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 8|*Star Wars Adventure Journal* 8]]
-[^Hnn-Baktoid-Closes-Down-Five-More-Plants-542]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Baktoid Closes Down Five More Plants](https://web.archive.org/web/20041205061627/http://www.holonetnews.com/46/business/1337_1.html) — [[HoloNet News Vol. 531 46|*HoloNet News Vol. 531* #46]]  ([original site](http://www.holonetnews.com/46/business/1337_1.html) is defunct)
-[^TRG-Native-543]: [[Star Wars - The Roleplaying Game (first edition)|*Star Wars: The Roleplaying Game*]]—Tough Native template
-[^VP-544]: *[[The New Jedi Order - Vector Prime|The New Jedi Order: Vector Prime]]*
-[^545]: [recce](https://dictionary.cambridge.org/dictionary/english/recce) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "*noun* \[ C \] UK informal the process of getting information about enemy forces or positions by sending out small groups of soldiers or by using aircraft, etc." ([backup link](https://web.archive.org/web/20230526153636/https://dictionary.cambridge.org/dictionary/english/recce))
-[^The-Illustrated-Star-Wars-Universe-546]: *[[The Illustrated Star Wars Universe]]*
-[^IAD-547]: "[[Interlude at Darkknell]]" — *[[Tales from the New Republic]]*
-[^EGW-548]: *[[The Essential Guide to Warfare]]*
-[^549]: [bugger](https://dictionary.cambridge.org/dictionary/english/bugger) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "UK offensive a rude word for a silly or annoying person (...) UK offensive a rude word used to express anger" ([backup link](https://web.archive.org/web/20230705130535/https://dictionary.cambridge.org/dictionary/english/bugger))
-[^AHF-GT-550]: "[[A Hunter's Fate - Greedo's Tale|A Hunter's Fate: Greedo's Tale]]" — *[[Tales from the Mos Eisley Cantina]]*
-[^Ambush-551]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
-[^The-Clone-Wars-film-552]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
-[^Rookies-553]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Rookies (episode)|Rookies]]"
-[^554]: [rookie](https://www.collinsdictionary.com/dictionary/english/rookie) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "A rookie is someone who has just started doing a job and does not have much experience, especially someone who has just joined the army or police force." ([backup link](https://web.archive.org/web/20230526151850/https://www.collinsdictionary.com/dictionary/english/rookie))
-[^Boba-Fett-Enemy-of-the-Empire-1-555]: [[Boba Fett - Enemy of the Empire 1|*Boba Fett: Enemy of the Empire* 1]]
-[^556]: [rust bucket](https://www.collinsdictionary.com/dictionary/english/rust-bucket) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "**in British English** NOUN 1. *slang* something that is run-down or dilapidated, esp a very badly rusted car" ([backup link](https://archive.ph/1cCTi))
-[^557]: [poker face](https://dictionary.cambridge.org/dictionary/english/poker-face) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an expression on someone's face that does not show what they are thinking or feeling" ([backup link](https://web.archive.org/web/20230429003314/https://dictionary.cambridge.org/dictionary/english/poker-face))
-[^Luke-s-Freighter-558]: "[[Luke's Freighter]]" — *[[The Last Command Sourcebook]]* (reprinted in *[[The Thrawn Trilogy Sourcebook]]*)
-[^559]: [save one's/someone's ass](https://www.merriam-webster.com/dictionary/save%20one%27s%2Fsomeone%27s%20ass) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "to help oneself/someone else in an important way" ([backup link](https://web.archive.org/web/20240625002748/https://www.merriam-webster.com/dictionary/save%20one%27s%2Fsomeone%27s%20ass))
-[^Scare-the-shit-560]: [scare the shit out of (one)](https://idioms.thefreedictionary.com/scare+the+shit+out+of) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "*rude slang* To shock or frighten one very suddenly or severely." ([backup link](https://web.archive.org/web/20230617202712/https://idioms.thefreedictionary.com/scare+the+shit+out+of))
-[^Quest-Path-561]: *[[Jedi Quest - Path to Truth|Jedi Quest: Path to Truth]]*
-[^562]: [scrag](https://www.merriam-webster.com/dictionary/scrag) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "**1 :** a rawboned or scrawny person or animal" ([backup link](https://web.archive.org/web/20240719054612/https://www.merriam-webster.com/dictionary/scrag))
-[^Headgames-563]: *[[The Clone Wars - Headgames|The Clone Wars: Headgames]]*
-[^564]: [Go pound sand](https://www.phrases.org.uk/meanings/go-pound-sand.html) on The Phrase Finder: "'Go pound sand' is an American expression of disdain, along the same lines as 'get lost', 'go and play in the traffic', etc." ([backup link](https://web.archive.org/web/20221211102339/https://www.phrases.org.uk/meanings/go-pound-sand.html))
-[^565]: [squeal like a stuck pig](https://www.collinsdictionary.com/dictionary/english/squeal-like-a-stuck-pig) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "to scream very loudly, as though you are in a lot of pain" ([backup link](https://web.archive.org/web/20221221114739/https://www.collinsdictionary.com/dictionary/english/squeal-like-a-stuck-pig))
-[^Scut-566]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 131 ("scut")
-[^CSW1-567]: [[Classic Star Wars 1|*Classic Star Wars* 1]]
-[^568]: [scuttlebutt](https://dictionary.cambridge.org/dictionary/english/scuttlebutt) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "news or information that may or may not be true" ([backup link](https://web.archive.org/web/20220503084649/https://dictionary.cambridge.org/dictionary/english/scuttlebutt))
-[^Rogue-Squadron-17-569]: [[X-Wing Rogue Squadron 17|*X-Wing Rogue Squadron* 17]]
-[^570]: [a needle in a haystack](https://dictionary.cambridge.org/dictionary/english/needle-in-a-haystack) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "something that is impossible or extremely difficult to find, especially because the area you have to search is too large" ([backup link](https://web.archive.org/web/20250710231559/https://dictionary.cambridge.org/dictionary/english/needle-in-a-haystack))
-[^571]: [(I'll) see you in hell!](https://idioms.thefreedictionary.com/I%27ll+see+you+in+hell) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "A curse laid upon someone, especially when parting." ([backup link](https://web.archive.org/web/20230423204804/https://idioms.thefreedictionary.com/I%27ll+see+you+in+hell))
-[^Aurorient-1-572]: [[Qui-Gon and Obi-Wan - The Aurorient Express 1|*Qui-Gon and Obi-Wan: The Aurorient Express* 1]]
-[^573]: [put your foot in your mouth](https://dictionary.cambridge.org/dictionary/english/put-foot-in-mouth) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to say or do something that you should not have, esp. something that embarrasses someone else" ([backup link](https://web.archive.org/web/20230329225403/https://dictionary.cambridge.org/dictionary/english/put-foot-in-mouth))
-[^574]: [shrew](https://dictionary.cambridge.org/dictionary/english/shrew) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an offensive word for a woman who is considered to be unpleasant and easily annoyed, and who argues a lot" ([backup link](https://web.archive.org/web/20220504001509/https://dictionary.cambridge.org/dictionary/english/shrew))
-[^575]: [simmer down](https://dictionary.cambridge.org/us/dictionary/english/simmer-down) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to become less angry or excited about something" ([backup link](https://web.archive.org/web/20170824225847/https://dictionary.cambridge.org/us/dictionary/english/simmer-down))
-[^SWKE12-576]: [[Knight Errant - Escape 2|*Knight Errant: Escape* 2]]
-[^Tales-Companion-577]: *[[Tales of the Jedi Companion]]*
-[^578]: [hellspawn](https://www.wordsense.eu/hellspawn) on WordSense: "*fantasy* - A creature or creatures from Hell. *by extension* - Any monster; a vicious fiend or villain." ([backup link](https://web.archive.org/web/20230501043354/https://www.wordsense.eu/hellspawn))
-[^Quack-quack-579]: [sitting duck](https://dictionary.cambridge.org/dictionary/english/sitting-duck) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "someone or something that is very easy for an enemy to shoot or attack" ([backup link](https://web.archive.org/web/20220308190743/https://dictionary.cambridge.org/dictionary/english/sitting-duck))
-[^TFU-II-novel-580]: [[Star Wars - The Force Unleashed II (novelization)|*Star Wars: The Force Unleashed II* novelization]]
-[^Republic-65-581]: [[Republic 65|*Republic* 65]]
-[^582]: [let the cat out of the bag](https://dictionary.cambridge.org/dictionary/english/let-the-cat-out-of-the-bag) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to allow a secret to be known, usually without intending to" ([backup link](https://web.archive.org/web/20210506132818/https://dictionary.cambridge.org/dictionary/english/let-the-cat-out-of-the-bag))
-[^THG-583]: *[[The Hutt Gambit]]*
-[^Ylesia-584]: *[[The New Jedi Order - Ylesia|The New Jedi Order: Ylesia]]*
-[^585]: [slimeball](https://www.oxfordlearnersdictionaries.com/definition/english/slimeball) on [*Oxford Learner's Dictionary*](https://en.wikipedia.org/wiki/Oxford_Learner%27s_Dictionary): "an extremely unpleasant or horrible person" ([backup link](https://web.archive.org/web/20230423211157/https://www.oxfordlearnersdictionaries.com/definition/english/slimeball))
-[^Dark-Empire-4-586]: [[Dark Empire 4|*Dark Empire* 4]]
-[^587]: [beat the shit out of](https://www.collinsdictionary.com/dictionary/english/beat-the-shit-out-of) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "to give a severe beating to" ([backup link](https://web.archive.org/web/20230603234806/https://www.collinsdictionary.com/dictionary/english/beat-the-shit-out-of))
-[^Bushford-Databank-588]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Bushforb, Slyther](https://web.archive.org/web/20100731032728/http://starwars.com/databank/character/slytherbushforb/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/slytherbushforb/index.html) is defunct)
-[^589]: [(as) smooth as silk](https://www.merriam-webster.com/dictionary/%28as%29%20smooth%20as%20silk) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "very smooth" ([backup link](https://web.archive.org/web/20240615110214/https://www.merriam-webster.com/dictionary/%28as%29%20smooth%20as%20silk))
-[^590]: [snake](https://www.collinsdictionary.com/dictionary/english/snake) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "2. a treacherous or deceitful person" ([backup link](https://web.archive.org/web/20230423211157/https://www.collinsdictionary.com/dictionary/english/snake))
-[^SWR59-591]: [[Republic 59|*Republic* 59]]
-[^SW43-592]: [[Star Wars (1998) 43|*Star Wars* (1998) 43]]
-[^KE5-593]: [[Knight Errant 5|*Knight Errant: Aflame* 5]]
-[^Knight-Errant-novel-594]: [[Knight Errant (novel)|*Knight Errant*]]
-[^595]: [snot](https://www.britannica.com/dictionary/snot) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica): "**2** \[count\] disapproving: a rude and annoying person" ([backup link](https://web.archive.org/web/20221004100630/https://www.britannica.com/dictionary/snot))
-[^596]: [sod](https://dictionary.cambridge.org/dictionary/english/sod) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "\[ C \] UK offensive **something or someone considered unpleasant or difficult** (...) \[ C \] UK offensive **a person**" ([backup link](https://web.archive.org/web/20230621211545/https://dictionary.cambridge.org/dictionary/english/sod))
-[^597]: [put all your eggs in one basket](https://dictionary.cambridge.org/dictionary/english/put-all-eggs-in-one-basket#google_vignette) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to depend for your success on a single person or plan of action" ([backup link](https://web.archive.org/web/20241225185522/https://dictionary.cambridge.org/dictionary/english/put-all-eggs-in-one-basket#google_vignette))
-[^Honor-Among-Thieves-598]: *[[Honor Among Thieves]]*
-[^A-Tangled-Web-599]: *[[The Last of the Jedi - A Tangled Web|The Last of the Jedi: A Tangled Web]]*
-[^600]: [son of a gun](https://www.collinsdictionary.com/dictionary/english/son-of-a-gun) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "*slang, mainly US and Canadian* a rogue or rascal: used as a jocular form of address" ([backup link](https://web.archive.org/web/20230501041250/https://www.collinsdictionary.com/dictionary/english/son-of-a-gun))
-[^Republic-46-601]: [[Republic 46|*Republic* 46]]
-[^Republic-21-602]: [[Star Wars (1998) 21|*Star Wars* (1998) 21]]
-[^Legacy-of-the-Sith-603]: *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
-[^Side-Trip-3-604]: "[[Side Trip]]"
-[^Contraband-adventure-605]: "[[The Politics of Contraband (adventure)|The Politics of Contraband]]" — *[[The Politics of Contraband]]* (reprinted in *[[Classic Adventures]]*)
-[^Crisis-of-Faith-606]: "[[Crisis of Faith]]" — *[[Heir to the Empire - The 20th Anniversary Edition|Heir to the Empire: The 20th Anniversary Edition]]*
-[^SW12-607]: [[Star Wars (1977) 12|*Star Wars* (1977) 12]]
-[^JK2-JO-608]: *[[Star Wars - Jedi Knight II - Jedi Outcast|Star Wars: Jedi Knight II: Jedi Outcast]]*
-[^Domain-of-Evil-609]: *[[Domain of Evil]]*
-[^Republic-47-610]: [[Republic 47|*Republic* 47]]
-[^Rogue-Squadron-2-611]: [[X-Wing Rogue Squadron 2|*X-Wing Rogue Squadron* 2]]
-[^Hard-Targets-4-612]: [[Agent of the Empire – Hard Targets 4|*Agent of the Empire – Hard Targets* 4]]
-[^Death-of-Hope-613]: *[[Jedi Apprentice - The Death of Hope|Jedi Apprentice: The Death of Hope]]* series
-[^TBH-KK-614]: *[[The Bounty Hunters - Kenix Kil|The Bounty Hunters: Kenix Kil]]*
-[^LOFJ-615]: *[[Legacy of the Jedi]]*
-[^Mara-Jade-2-616]: [[Mara Jade – By the Emperor's Hand 2|*Mara Jade – By the Emperor's Hand* 2]]
-[^617]: [starshine](https://www.britannica.com/dictionary/sunshine) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica): "**3** *British, informal* — used as a form of address that can be either friendly or rude" ([backup link](https://web.archive.org/web/20230705004526/https://www.britannica.com/dictionary/sunshine))
-[^Splinter-4-618]: [[Splinter of the Mind's Eye 4|*Splinter of the Mind's Eye* 4]]
-[^619]: [step on someone's toes](https://dictionary.cambridge.org/dictionary/english/step-on-toes) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to upset someone, esp. by getting involved in something that is that person's responsibility" ([backup link](https://web.archive.org/web/20230702202615/https://dictionary.cambridge.org/dictionary/english/step-on-toes))
-[^Changing-620]: *[[Jedi Quest - The Changing of the Guard|Jedi Quest: The Changing of the Guard]]*
-[^621]: [stick-in-the-mud](https://dictionary.cambridge.org/dictionary/english/stick-in-the-mud) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "someone who is old-fashioned and too serious and avoids enjoyable activities" ([backup link](https://web.archive.org/web/20221209041621/https://dictionary.cambridge.org/dictionary/english/stick-in-the-mud))
-[^Life-Below-622]: ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800) "[[Life Below]]" — [[Star Wars - Clone Wars Adventures Volume 9|*Star Wars: Clone Wars Adventures* Volume 9]]
-[^623]: [stir up a hornet's nest](https://www.collinsdictionary.com/dictionary/english/stir-up-a-hornets-nest) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "to do something which causes a lot of controversy or produces a situation which is extremely difficult to deal with" ([backup link](https://web.archive.org/web/20230420165416/https://www.collinsdictionary.com/dictionary/english/stir-up-a-hornets-nest))
-[^Stitch-624]: [a stitch](https://idioms.thefreedictionary.com/a+stitch) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "Someone who is very humorous or amusing." ([backup link](https://web.archive.org/web/20210916183742/https://idioms.thefreedictionary.com/a+stitch))
-[^Star-Wars-Starfighter-625]: [[Star Wars - Starfighter (video game)|*Star Wars: Starfighter*]]
-[^626]: [stop on a dime](https://dictionary.cambridge.org/dictionary/english/stop-on-a-dime) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to be able to stop almost immediately, even when moving very quickly" ([backup link](https://web.archive.org/web/20230603195121/https://dictionary.cambridge.org/dictionary/english/stop-on-a-dime))
-[^Legacy-2006-39-627]: [[Legacy (2006) 39|*Legacy* (2006) 39]]
-[^Coffin-in-the-Clouds-628]: [[Star Wars (1977) 56|*Star Wars* (1977) 56]]
-[^629]: [sucker](https://dictionary.cambridge.org/dictionary/english/sucker) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "a person who believes everything they are told and is therefore easy to deceive" ([backup link](https://web.archive.org/web/20230617183833/https://dictionary.cambridge.org/dictionary/english/sucker))
-[^D-TLP-630]: ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Lost Prince]]"
-[^ITW-SWT-631]: *[[Inside the Worlds of Star Wars Trilogy]]*
-[^Sweet-Mary-632]: [sweet Mary(, *\[sic*](https://idioms.thefreedictionary.com/sweet+Mary(%2c+mother+of+God%29) mother of God)\] on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An exclamation of alarm, amazement, or exasperation." ([backup link](https://web.archive.org/web/20250307201418/https://idioms.thefreedictionary.com/sweet+Mary(%2c+mother+of+God%29))
-[^633]: [sweet Mary, mother of Jesus](https://idioms.thefreedictionary.com/sweet+Mary%2c+mother+of+Jesus) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An exclamation of alarm, amazement, or exasperation." ([backup link](https://web.archive.org/web/20250313232133/https://idioms.thefreedictionary.com/sweet+Mary%2c+mother+of+Jesus))
-[^Coruscant-Nights-II-634]: *[[Coruscant Nights II - Street of Shadows|Coruscant Nights II: Street of Shadows]]*
-[^Union-2-635]: [[Union 2|*Union* 2]]
-[^Innocents-636]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Innocents of Ryloth]]"
-[^637]: [tall, dark, and handsome](https://idioms.thefreedictionary.com/tall%2C+dark+and+handsome) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "*cliché* The stereotypical traits of an attractive man, as are often found in the heroes of romance novels and films." ([backup link](https://web.archive.org/web/20230509103836/https://idioms.thefreedictionary.com/tall%2C+dark+and+handsome))
-[^SF-638]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Small Favors]]" — [[Star Wars Adventure Journal 12|*Star Wars Adventure Journal* 12]]
-[^639]: [thank God](https://dictionary.cambridge.org/dictionary/english/thank-god) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "something you say when you are happy because something bad did not happen:" ([backup link](https://web.archive.org/web/20210725073717/https://dictionary.cambridge.org/dictionary/english/thank-god))
-[^Crimson-Empire-II-3-640]: [[Crimson Empire II - Council of Blood 3|*Crimson Empire II: Council of Blood* 3]]
-[^Showdown-at-Centerpoint-641]: *[[Showdown at Centerpoint]]*
-[^642]: [thank the stars](https://www.wordhippo.com/what-is/another-word-for/thank_the_stars.html) on WordHippo: "**Interjection** Used to express gratitude or relief that something is the case **Adverb** In a fortunate manner" ([backup link](https://web.archive.org/web/20250707224257/https://www.wordhippo.com/what-is/another-word-for/thank_the_stars.html))
-[^643]: [there'll be hell to pay](https://dictionary.cambridge.org/dictionary/english/there-ll-be-hell-to-pay) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "something you say that means someone will be very angry if something happens" ([backup link](https://web.archive.org/web/20201102112754/https://dictionary.cambridge.org/dictionary/english/there-ll-be-hell-to-pay))
-[^Mystery-644]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mystery of a Thousand Moons]]"
-[^645]: [there's more than one way to skin a cat](https://www.collinsdictionary.com/dictionary/english/theres-more-than-one-way-to-skin-a-cat) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "there are several ways to achieve something" ([backup link](https://web.archive.org/web/20221221060252/https://www.collinsdictionary.com/dictionary/english/theres-more-than-one-way-to-skin-a-cat))
-[^Spanner-646]: [put/throw a spanner in the works](https://dictionary.cambridge.org/dictionary/english/put-throw-a-spanner-in-the-works) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "***idiom*** UK (US **throw a (monkey) wrench in the works**) to do something that prevents a plan or activity from succeedings" ([backup link](https://web.archive.org/web/20230307055508/https://dictionary.cambridge.org/dictionary/english/put-throw-a-spanner-in-the-works))
-[^Darksaber-647]: [[Darksaber (novel)|*Darksaber*]]
-[^Star-Wars-1977-30-648]: [[Star Wars (1977) 30|*Star Wars* (1977) 30]]
-[^649]: [noose](https://www.collinsdictionary.com/dictionary/english/noose) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "You can refer to something that traps people in a difficult situation as a noose around their neck." ([backup link](https://web.archive.org/web/20230303171453/https://www.collinsdictionary.com/dictionary/english/noose))
-[^650]: [to hell with someone/something](https://dictionary.cambridge.org/dictionary/english/to-hell-with) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "used to say that you do not care about someone or something" ([backup link](https://web.archive.org/web/20230625165110/https://dictionary.cambridge.org/dictionary/english/to-hell-with))
-[^Medstar-II-651]: *[[MedStar II - Jedi Healer|MedStar II: Jedi Healer]]*
-[^652]: [hit/touch a (raw) nerve](https://dictionary.cambridge.org/dictionary/english/hit-touch-a-raw-nerve) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to upset someone" ([backup link](https://web.archive.org/web/20241208071000/https://dictionary.cambridge.org/dictionary/english/hit-touch-a-raw-nerve))
-[^653]: [Trollop](https://www.collinsdictionary.com/dictionary/english/trollop) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "**in British English** *NOUN derogatory* **1.** a promiscuous woman **2.** an untidy woman; slattern" ([backup link](https://web.archive.org/web/20230427212822/https://www.collinsdictionary.com/dictionary/english/trollop))
-[^EOV2-R-654]: *[[The New Jedi Order - Edge of Victory II - Rebirth|The New Jedi Order: Edge of Victory II: Rebirth]]*
-[^655]: [twit](https://dictionary.cambridge.org/us/dictionary/english/twit) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "a stupid person" ([backup link](https://web.archive.org/web/20221025184728/https://dictionary.cambridge.org/us/dictionary/english/twit))
-[^656]: [egg-sucker](https://idioms.thefreedictionary.com/egg-sucker) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "Someone who seeks out the approval, attention, and/or support of others, especially superiors, through abject subservience, flattery, or fawning." ([backup link](https://web.archive.org/web/20230208233523/https://idioms.thefreedictionary.com/egg-sucker))
-[^Bespin-Action-657]: [Bespin: Action Tidings, Part 4: The Empire's Ugly Nose](https://web.archive.org/web/20090603070459/http://www.wizards.com/default.asp?x=starwars/article/sw20041021bespin4) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20041021bespin4) is defunct)
-[^kotor3-658]: [[Knights of the Old Republic 3|*Knights of the Old Republic* 3]]
-[^TTAS-659]: "[[Tilotny Throws a Shape]]" — [[The Empire Strikes Back Monthly 154|*The Empire Strikes Back Monthly* 154]]
-[^XW-660]: [[Star Wars - X-Wing (novel series)|*X-Wing*]]
-[^Podracing-Tales-661]: "[[Podracing Tales]]"
-[^SSR-662]: *[[Secrets of the Sisar Run]]*
-[^TIA-663]: "[[Therefore I Am - The Tale of IG-88|Therefore I Am: The Tale of IG-88]]" — *[[Tales of the Bounty Hunters]]*
-[^664]: [viper](https://dictionary.cambridge.org/dictionary/english/viper) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "*literary* *a very unpleasant person who you cannot trust" ([backup link](https://web.archive.org/web/20230624164511/https://dictionary.cambridge.org/dictionary/english/viper))*
-[^665]: [jet-lagged](https://dictionary.cambridge.org/dictionary/english/jet-lagged) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "tired and confused because you have made a long trip by plane from a place where the time is different" ([backup link](https://web.archive.org/web/20230424005248/https://dictionary.cambridge.org/dictionary/english/jet-lagged))
-[^GOF-C-666]: *[[Galaxy of Fear - Clones|Galaxy of Fear: Clones]]*
-[^667]: [(well,) I'll be!](https://idioms.thefreedictionary.com/well+I%27ll+be) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An expression of surprise or astonishment, especially regarding some recent revelation." ([backup link](https://web.archive.org/web/20230526133539/https://idioms.thefreedictionary.com/well+I%27ll+be))
-[^Blue-blazes-668]: [what the (blue) blazes](https://idioms.thefreedictionary.com/what+the+blue+blazes) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An exclamation used to emphasize surprise, shock, anger, disgust, etc. In this phrase, "the blazes" is used as an intensifier. The phrase can also be used with other question words (e.g. "who," "why," "how," etc.)." ([backup link](https://web.archive.org/web/20230424205659/https://idioms.thefreedictionary.com/what+the+blue+blazes))
-[^Heist-669]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Heist]]" — [[Star Wars Insider 138|*Star Wars Insider* 138]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 2|Star Wars Insider: The Fiction Collection Volume 2]]*)
-[^The-Last-Command-670]: *[[The Last Command]]*
-[^In-the-name-of-heaven-671]: [in the name of sb/in the name of sth](https://www.collinsdictionary.com/dictionary/english/in-the-name-of-someone-in-the-name-of-something) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "People sometimes use expressions such as 'in the name of heaven' or 'in the name of humanity' to add emphasis to a question or request. *\[emphasis\] What in the name of heaven's going on?*" ([backup link](https://archive.ph/GcRxJ))
-[^The-Hutt-Gambit-672]: *[[The Hutt Gambit]]*
-[^Mercy-Kill-673]: *[[X-Wing - Mercy Kill|X-Wing: Mercy Kill]]*
-[^674]: [what on earth](https://dictionary.cambridge.org/dictionary/english/what-on-earth) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "used for showing surprise" ([backup link](https://web.archive.org/web/20230525225059/https://dictionary.cambridge.org/dictionary/english/what-on-earth))
-[^675]: [What's (one's) beef (with someone or something)?](https://idioms.thefreedictionary.com/what%27s+your+beef) on [idioms.thefreedictionary.com](https://idioms.thefreedictionary.com): "Why is one upset (with someone or something)? What is one's problem (with someone or something)?" ([backup link](https://web.archive.org/web/20230603185301/https://idioms.thefreedictionary.com/what%27s+your+beef))
-[^676]: [what the deuce?](https://idioms.thefreedictionary.com/What+the+deuce%3F) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An exclamation used to emphasize surprise, shock, or bafflement. ("Deuce" is a minced oath used instead of the word "devil.")" ([backup link](https://web.archive.org/web/20230525223518/https://idioms.thefreedictionary.com/What+the+deuce%3F))
-[^KE1-677]: [[Knight Errant 1|*Knight Errant: Aflame* 1]]
-[^678]: [in (the) blazes?](https://idioms.thefreedictionary.com/what+in+the+blazes) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "Used as an intensifier after a question word (who, what, where, when, why, and how) to express extreme confusion, surprise, or aggravation. Primarily heard in US." ([backup link](https://web.archive.org/web/20230423195022/https://idioms.thefreedictionary.com/what+in+the+blazes))
-[^Fly-little-piggy-679]: [when pigs fly](https://www.collinsdictionary.com/dictionary/english/when-pigs-fly) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "If you say `when pigs fly' after someone has said that something might happen, you are emphasizing that you think it is very unlikely." ([backup link](https://web.archive.org/web/20210507001157/https://www.collinsdictionary.com/dictionary/english/when-pigs-fly))
-[^Hell-freeze-680]: [when hell freezes over](https://dictionary.cambridge.org/dictionary/english/when-hell-freezes-over) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "If you say that something will happen when hell freezes over, you mean that it will never happen." ([backup link](https://web.archive.org/web/20210506215355/https://dictionary.cambridge.org/dictionary/english/when-hell-freezes-over))
-[^ROTS-Jr--681]: [[Star Wars - Episode III Revenge of the Sith (junior novelization)|*Star Wars Episode III: Revenge of the Sith* junior novelization]]
-[^682]: [piss in (one's) cereal](https://idioms.thefreedictionary.com/piss+in+your+cereal) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "*rude slang* To upset, irritate, or disappoint one, especially to an extreme or excessive degree. (…) See also: piss in (one's) food • piss in (one's) soup • piss on (someone's) chips • piss on (someone's) bonfire • piss in (someone's) Corn Flakes • piss in (someone's) Cheerios (…) shit in (one's) Cheerios" ([backup link](https://archive.is/oarHK))
-[^Ruins-of-Dantooine-683]: *[[Star Wars Galaxies - The Ruins of Dantooine|Star Wars Galaxies: The Ruins of Dantooine]]*
-[^Trapped-684]: *[[Rebel Force - Trapped|Rebel Force: Trapped]]*
-[^Game-Chambers-685]: *[[The Game Chambers of Questal]]*
-[^The-Right-Place-686]: "[[The Right Place|The Right Place ...]]" — *[[The Politics of Contraband]]*
-[^Hero-s-Trial-687]: *[[The New Jedi Order - Agents of Chaos I - Hero's Trial|The New Jedi Order: Agents of Chaos I: Hero's Trial]]*
-[^688]: [get (one's) ass in a sling](https://idioms.thefreedictionary.com/get+(one%27s%29+ass+in+a+sling) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "*rude slang* (...) **ass in a sling, to have/get one's** To be in deep trouble." ([backup link](https://web.archive.org/web/20250417214839/https://idioms.thefreedictionary.com/get+(one%27s%29+ass+in+a+sling))
-[^689]: [wizard](https://www.collinsdictionary.com/dictionary/english/wizard) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "NOUN 1. a male witch or a man who practises or professes to practise magic or sorcery (...) ADJECTIVE 5. *informal, mainly British* superb; outstanding" ([backup link](https://web.archive.org/web/20210507035200/https://www.collinsdictionary.com/dictionary/english/wizard))
-[^690]: [get up on the wrong side of the bed](https://dictionary.cambridge.org/dictionary/english/get-up-on-the-wrong-side-of-the-bed) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to be in a bad mood and to be easily annoyed all day" ([backup link](https://web.archive.org/web/20220503093702/https://dictionary.cambridge.org/dictionary/english/get-up-on-the-wrong-side-of-the-bed))
-[^691]: [not worth a hill of beans](https://idioms.thefreedictionary.com/not+worth+a+hill+of+beans) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "Of little or no importance, value, or worth." ([backup link](https://web.archive.org/web/20250417220322/https://idioms.thefreedictionary.com/not+worth+a+hill+of+beans))
-[^Empire-5-692]: [[Empire 5|*Empire* 5]]
-[^693]: [worm](https://www.merriam-webster.com/dictionary/worm) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "2 a: a human being who is an object of contempt, loathing, or pity" ([backup link](https://web.archive.org/web/20230606235552/https://www.merriam-webster.com/dictionary/worm))
-[^SWL14-694]: [[Legacy (2006) 14|*Legacy* (2006) 14]]
-[^We-Don-t-Do-Weddings-The-Band-s-Tale-695]: "[[We Don't Do Weddings - The Band's Tale|We Don't Do Weddings: The Band's Tale]]" — *[[Tales from the Mos Eisley Cantina]]*
-[^Republic-81-696]: [[Republic 81|*Republic* 81]]
-[^SW-20-697]: [[Star Wars (1998) 20|*Star Wars* (1998) 20]]
-[^Zero-Zero-Zero-698]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 371 ("Zero Zero Zero")
-[^Buyer-s-Guide-699]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[A Buyer's Guide to Alternative Starships]]" — [[Star Wars Adventure Journal 5|*Star Wars Adventure Journal* 5]] |
+[^RNS-416]: "[[Rust Never Sleeps]]" — [[The Empire Strikes Back Monthly 156|*The Empire Strikes Back Monthly* 156]]
+[^Legacy-26-417]: [[Legacy (2006) 26|*Legacy* (2006) 26]]
+[^R-R-418]: *[[Rookies - Rendezvous|Rookies: Rendezvous]]*
+[^Rendezvous-with-Destiny-419]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Rendezvous with Destiny]]" — [[Star Wars Adventure Journal 6|*Star Wars Adventure Journal* 6]]
+[^FH2-420]: *[[The New Jedi Order - Force Heretic II - Refugee|The New Jedi Order: Force Heretic II: Refugee]]*
+[^Asha-421]: ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800) *[[Ewoks (television series)|Ewoks]]* — "[[Asha (episode)|Asha]]"
+[^Ewoks-8-422]: [[Ewoks (1985) 8|*Ewoks* (1985) 8]]
+[^Rogue-Squadron-31-423]: [[X-Wing Rogue Squadron 31|*X-Wing Rogue Squadron* 31]]
+[^ELAC-424]: *[[Star Wars - Early Learning Activity Center|Star Wars: Early Learning Activity Center]]*
+[^YCAC-425]: *[[Star Wars - Yoda's Challenge Activity Center|Star Wars: Yoda's Challenge Activity Center]]*
+[^426]: [LED](https://www.britannica.com/dictionary/LED) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica): "a device that lights up and displays information when electricity passes through it ◊ LEDs are often used to show numbers and words on electronic devices such as digital clocks. LED is an abbreviation of "light-emitting diode."" ([backup link](https://web.archive.org/web/20230624150345/https://www.britannica.com/dictionary/LED))
+[^Tale-Crumb-427]: "[[That's Entertainment - The Tale of Salacious Crumb|That's Entertainment: The Tale of Salacious Crumb]]" — *[[Tales from Jabba's Palace]]*
+[^428]: [lie like a rug](https://www.merriam-webster.com/dictionary/lie%20like%20a%20rug) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "**US, informal**: to lie constantly: to be dishonest" ([backup link](https://web.archive.org/web/20230519045753/https://www.merriam-webster.com/dictionary/lie%20like%20a%20rug))
+[^Bithu-429]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Life's a Bith](https://web.archive.org/web/20031115114652/http://www.holonetnews.com/meta/img/ads/468_10.gif) — [[HoloNet News (original website)|HoloNet News]] advertisements  ([original site](http://www.holonetnews.com/meta/img/ads/468_10.gif) is defunct)
+[^430]: [life's a bitch (and then you die)](https://dictionary.cambridge.org/dictionary/english/life-s-a-bitch-and-then-you-die) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "said when you find a situation difficult or have had a bad experience" ([backup link](https://web.archive.org/web/20230624151539/https://dictionary.cambridge.org/dictionary/english/life-s-a-bitch-and-then-you-die))
+[^Fish-out-of-water-431]: [like a fish out of water](https://www.collinsdictionary.com/dictionary/english/like-a-fish-out-of-water) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "If you feel like a fish out of water, you do not feel comfortable or relaxed because you are in an unusual or unfamiliar situation." ([backup link](https://archive.ph/gb4Ki))
+[^Sore-thumb-432]: [stand/stick out like a sore thumb](https://dictionary.cambridge.org/dictionary/english/stand-stick-out-like-a-sore-thumb) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "If someone or something stands/sticks out like a sore thumb, everyone notices them because they are very different from the people or things around them" ([backup link](https://web.archive.org/web/20250715215726/https://dictionary.cambridge.org/dictionary/english/stand-stick-out-like-a-sore-thumb))
+[^Lords-of-the-Expanse-433]: *[[Lords of the Expanse]]*
+[^Fish-barrel-434]: [barrel](https://www.oxfordlearnersdictionaries.com/definition/american_english/barrel_1) on [*Oxford Learner's Dictionary*](https://en.wikipedia.org/wiki/Oxford_Learner%27s_Dictionary): "**be like shooting fish in a barrel** *(informal)* used to emphasize how easy it is to do something" ([backup link](https://web.archive.org/web/20230422221917/https://www.oxfordlearnersdictionaries.com/definition/american_english/barrel_1))
+[^Tales-audio-435]: [[Tales of the Jedi (audio drama)|*Tales of the Jedi* audio drama]]
+[^436]: [little shit](https://idioms.thefreedictionary.com/little+shit) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "*rude slang* An impudent, trifling person or child." ([backup link](https://web.archive.org/web/20221004100630/https://idioms.thefreedictionary.com/little+shit))
+[^437]: [a load of crap, nonsense, rubbish, etc.](https://dictionary.cambridge.org/dictionary/english/load-of-crap-nonsense-rubbish-etc) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "something that is not true, or something of very bad quality" ([backup link](https://web.archive.org/web/20230518175504/https://dictionary.cambridge.org/dictionary/english/load-of-crap-nonsense-rubbish-etc))
+[^Apocalypse-438]: *[[Fate of the Jedi - Apocalypse|Fate of the Jedi: Apocalypse]]*
+[^439]: [a load of shit](https://idioms.thefreedictionary.com/a+load+of+shit) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "*rude slang* A bunch of nonsense." ([backup link](https://web.archive.org/web/20230624151051/https://idioms.thefreedictionary.com/a+load+of+shit))
+[^LOE-440]: *[[Labyrinth of Evil]]*
+[^441]: [LOL](https://www.merriam-webster.com/dictionary/LOL) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "**abbreviation** laugh out loud; laughing out loud" ([backup link](https://web.archive.org/web/20230507191316/https://www.merriam-webster.com/dictionary/LOL))
+[^442]: [look like something the cat brought/dragged in](https://dictionary.cambridge.org/dictionary/english/look-like-something-the-cat-brought-dragged-in) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to look very untidy and dirty" ([backup link](https://web.archive.org/web/20230624151836/https://dictionary.cambridge.org/dictionary/english/look-like-something-the-cat-brought-dragged-in))
+[^BoG-443]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Blaze of Glory (short story)|Blaze of Glory]]" — [[Star Wars Adventure Journal 8|*Star Wars Adventure Journal* 8]]
+[^444]: [good lord oh lord; etc](https://www.collinsdictionary.com/dictionary/english/good-lord) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "Lord is used in exclamations such as 'good Lord!' and 'oh Lord!' to express surprise, shock, frustration, or annoyance about something." ([backup link](https://web.archive.org/web/20230624152318/https://www.collinsdictionary.com/dictionary/english/good-lord))
+[^Warrior-Lurdo-445]: ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800) *[[Ewoks (television series)|Ewoks]]* — "[[A Warrior and a Lurdo]]"
+[^Called-Me-446]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[What They Called Me]]" — [[Star Wars Tales 5|*Star Wars Tales* 5]]
+[^Lumrunners-447]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Lumrunners]]" — [[Star Wars Adventure Journal 9|*Star Wars Adventure Journal* 9]]
+[^The-Hive-448]: *[[The Hive]]*
+[^SOTEn-449]: [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]]
+[^Fool-s-Bargain-450]: *[[Fool's Bargain]]*
+[^Outbound-Flight-451]: [[Outbound Flight (novel)|*Outbound Flight*]]
+[^Barely-Tolerable-2-452]: [[Barely Tolerable - Alien Henchmen of the Empire|Barely Tolerable: Alien Henchmen of the Empire, Part 2]] on [[StarWars.com]] ([[August 22]], [[2013]]): "The last that was heard of Hoar, he had resumed his hunt for both his old chieftain A'Sharad Hett and the raven-masked Darth Vader, taking his quest as far as the ravaged Outer Rim planet Shumari — a place much like his old haunt on Tython, littered with the bones, graves and even ghosts of Jedi. There, Hoar felt certain he would at last find Hett, slay the Demon Outlander…or meet his destiny." ([backup link](https://web.archive.org/web/20170129091354/https://www.starwars.com/news/barely-tolerable-alien-henchmen-of-the-empire-part-2)) ([original link](https://www.starwars.com/news/barely-tolerable-alien-henchmen-of-the-empire-part-2) is obsolete)
+[^GG3-453]: *[[Galaxy Guide 3 - The Empire Strikes Back|Galaxy Guide 3: The Empire Strikes Back]]*
+[^454]: [a needle in a haystack](https://dictionary.cambridge.org/dictionary/english/needle-in-a-haystack) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "something that is impossible or extremely difficult to find, especially because the area you have to search is too large" ([backup link](https://web.archive.org/web/20251126193736/https://dictionary.cambridge.org/dictionary/english/needle-in-a-haystack))
+[^tps-455]: *[[The Paradise Snare]]*
+[^Heritage-of-the-Sith-456]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Heritage of the Sith]]" — [[Star Wars Insider 88|*Star Wars Insider* 88]]
+[^Fury-457]: *[[Legacy of the Force - Fury|Legacy of the Force: Fury]]*
+[^Jedi-Twilight-458]: *[[Coruscant Nights I - Jedi Twilight|Coruscant Nights I: Jedi Twilight]]*
+[^Leebo-459]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[And Leebo Makes Three]]" — [[Star Wars Insider 128|*Star Wars Insider* 128]]
+[^AFM-460]: ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800) "[[Another Fine Mess]]" — [[Star Wars - Clone Wars Adventures Volume 4|*Star Wars: Clone Wars Adventures* Volume 4]]
+[^Worlds-Episode-I-461]: *[[Inside the Worlds of Star Wars - Episode I|Inside the Worlds of Star Wars: Episode I]]*
+[^PoNR-462]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Point of No Return (The Clone Wars)|Point of No Return]]"
+[^MRR-463]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 339 ("MRR")
+[^Republic-57-464]: [[Republic 57|*Republic* 57]]
+[^TFAD-465]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[To Fight Another Day]]" — [[Star Wars Adventure Journal 6|*Star Wars Adventure Journal* 6]]
+[^466]: [give someone the creeps](https://dictionary.cambridge.org/dictionary/english/give-the-creeps) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to cause someone to have uncomfortable feelings of nervousness or fear" ([backup link](https://web.archive.org/web/20230623071523/https://dictionary.cambridge.org/dictionary/english/give-the-creeps))
+[^Star-Wars-20-467]: [[Star Wars (1998) 20|*Star Wars* (1998) 20]]
+[^Legacy-War-2-468]: [[Legacy — War 2|*Legacy — War* 2]]
+[^469]: [star](https://www.oed.com/dictionary/star_n1?tl=true#1183963070) on [*Oxford English Dictionary*](https://en.wikipedia.org/wiki/Oxford_English_Dictionary): "**P.4.** In *plural*. In exclamations expressing surprise, exasperation, excitement, etc. **P.4.a. my stars!** and variants. Now **archaic**." ([backup link](https://web.archive.org/web/20250704234100/https://www.oed.com/dictionary/star_n1?tl=true#1183963070))
+[^470]: [(oh) (my) God!](https://idioms.thefreedictionary.com/(oh%29+(my%29+God!) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An exclamation of surprise, alarm, dismay, annoyance, or exasperation." ([backup link](https://web.archive.org/web/20250705002821/https://idioms.thefreedictionary.com/(oh%29+(my%29+God!))
+[^NeedleMatch-471]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 367 ("needle match")
+[^Traitor-472]: *[[The New Jedi Order - Traitor|The New Jedi Order: Traitor]]*
+[^473]: [dog and pony show](https://dictionary.cambridge.org/dictionary/english/dog-and-pony-show) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an event that is designed to impress people in order to make them buy something or invest money" ([backup link](https://web.archive.org/web/20230307060715/https://dictionary.cambridge.org/dictionary/english/dog-and-pony-show))
+[^Eaten-Alive-474]: *[[Galaxy of Fear - Eaten Alive|Galaxy of Fear: Eaten Alive]]*
+[^Piece-of-shit-475]: [piece of shit](https://idioms.thefreedictionary.com/piece+of+shit) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "1. *rude slang* A derisive term for something that one considers utterly worthless or inferior. (...) 2. *rude slang* A derisive term for someone whom one considers contemptible or deplorable." ([backup link](https://web.archive.org/web/20250711002749/https://idioms.thefreedictionary.com/piece+of+shit))
+[^Dark-Empire-3-476]: [[Dark Empire 3|*Dark Empire* 3]]
+[^Dark-Empire-II-1-477]: [[Dark Empire II 1|*Dark Empire II* 1]]
+[^SW-1998-20-478]: [[Star Wars (1998) 20|*Star Wars* (1998) 20]]
+[^TOTJ-3-479]: [[Tales of the Jedi 3|*Tales of the Jedi* 3]]
+[^Newsblink-480]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 376 ("newsblink")
+[^481]: [no-man's-land](https://dictionary.cambridge.org/dictionary/english/no-man-s-land?q=no-man%27s-land) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an area or strip of land that no one owns or controls, such as a strip of land between two countries' borders, especially in a war" ([backup link](https://web.archive.org/web/20230621213332/https://dictionary.cambridge.org/dictionary/english/no-man-s-land?q=no-man%27s-land))
+[^482]: [no shit!](https://dictionary.cambridge.org/dictionary/english/no-shit) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an expression of surprise, often used as a joke when someone has told you something that is very obvious" ([backup link](https://web.archive.org/web/20230621213531/https://dictionary.cambridge.org/dictionary/english/no-shit))
+[^Legacy-14-483]: [[Legacy (2006) 14|*Legacy* (2006) 14]]
+[^484]: [noob](https://dictionary.cambridge.org/dictionary/english/noob) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "someone who has just started doing something, especially playing a computer game or using a type of software, and so does not know much about it" ([backup link](https://web.archive.org/web/20230621213806/https://dictionary.cambridge.org/dictionary/english/noob))
+[^485]: [not give a shit](https://dictionary.cambridge.org/dictionary/english/not-give-a-shit) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to not be interested in or worried about something or someone" ([backup link](https://web.archive.org/web/20230621214016/https://dictionary.cambridge.org/dictionary/english/not-give-a-shit))
+[^Outgunned-486]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Outbid But Never Outgunned]]" — [[Star Wars Tales 7|*Star Wars Tales* 7]]
+[^Look-sharp-487]: [sharp](https://www.oxfordlearnersdictionaries.com/definition/american_english/sharp_1) on [*Oxford Learner's Dictionary*](https://en.wikipedia.org/wiki/Oxford_Learner%27s_Dictionary): "Idioms **not the sharpest knife in the drawer, not the sharpest tool in the shed** *(informal) (humorous)* not intelligent" ([backup link](https://web.archive.org/web/20230418194825/https://www.oxfordlearnersdictionaries.com/definition/american_english/sharp_1))
+[^Cup-of-tea-488]: [not be someone's cup of tea](https://dictionary.cambridge.org/us/dictionary/english/not-be-cup-of-tea) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "If something is not your cup of tea, it is not the type of thing that you like" ([backup link](https://web.archive.org/web/20250424031532/https://dictionary.cambridge.org/us/dictionary/english/not-be-cup-of-tea))
+[^Underworld-489]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Underworld - A Galaxy of Scum and Villainy|Underworld: A Galaxy of Scum and Villainy]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
+[^490]: [nut](https://dictionary.cambridge.org/dictionary/english/nut) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "a person who behaves in a very silly, stupid, or strange way" ([backup link](https://web.archive.org/web/20230621214230/https://dictionary.cambridge.org/dictionary/english/nut))
+[^SWV-491]: *[[Republic Commando - Hard Contact|Republic Commando: Hard Contact]]*
+[^492]: [off your rocker](https://dictionary.cambridge.org/dictionary/english/off-rocker) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "If you say that someone is off their rocker, you mean that that person is behaving in a very strange or silly way." ([backup link](https://web.archive.org/web/20230617195016/https://dictionary.cambridge.org/dictionary/english/off-rocker))
+[^493]: [crap](https://idioms.thefreedictionary.com/crap) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "10. *interjection, rude slang* Used to express sudden panic, anger, irritation, or exasperation. '*A: "I think the boss found out about the missing money." B: "Crap. What am I going to do?" Oh, crap—the motor has burnt out on this mower again!*" ([backup link](https://web.archive.org/web/20230617194524/https://idioms.thefreedictionary.com/crap))
+[^Rebel-Heist-3-494]: [[Rebel Heist 3|*Rebel Heist* 3]]
+[^495]: [my, (oh, my)](https://dictionary.cambridge.org/dictionary/english/my-oh-my) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "used to express surprise or pleasure" ([backup link](https://web.archive.org/web/20230617192840/https://dictionary.cambridge.org/dictionary/english/my-oh-my))
+[^496]: [oh my](https://idioms.thefreedictionary.com/oh+my) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An expression of concern, surprise, or incredulity." ([backup link](https://web.archive.org/web/20230513082102/https://idioms.thefreedictionary.com/oh+my))
+[^RFC-497]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Retreat from Coruscant]]" — [[Star Wars Adventure Journal 7|*Star Wars Adventure Journal* 7]]
+[^SW-99-498]: [[Star Wars (1977) 99|*Star Wars* (1977) 99]]
+[^Empire-17-499]: [[Empire 17|*Empire* 17]]
+[^500]: [oh my stars](https://dictionary.reverso.net/english-definition/oh+my+stars) on [*Reverso English Dictionary*](https://en.wikipedia.org/wiki/Reverso_(language_tools%29): "US (…) **1.** *(emotion)* expression of surprise or amazement (…) **2.** *(expression)* expression of frustration or annoyance" ([backup link](https://archive.ph/5X7RD))
+[^The-Taris-Holofeed-Special-Proclamation-501]: "[[The Taris Holofeed Special Proclamation]]" — [[Knights of the Old Republic 21|*Knights of the Old Republic* 21]]
+[^502]: [old-timer](https://dictionary.cambridge.org/dictionary/english/old-timer) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an old man, or someone who has been or worked in a place for a long time" ([backup link](https://web.archive.org/web/20230617192038/https://dictionary.cambridge.org/dictionary/english/old-timer))
+[^The-Last-One-Standing-TTOBF-503]: "[[The Last One Standing - The Tale of Boba Fett|The Last One Standing: The Tale of Boba Fett]]" — *[[Tales of the Bounty Hunters]]*
+[^Son-of-a-504]: [son of a bitch](https://www.collinsdictionary.com/dictionary/english/son-of-a-bitch) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "**Word forms:** *plural* **sons of bitches** • *vulgar slang* • **1.** a contemptible or thoroughly disagreeable person; scoundrel **2.** a disagreeable matter; a chore **3.** (used as an exclamation of impatience, irritation, astonishment, etc.) • Also: son-of-a-bitch" ([backup link](https://archive.is/ZuHS2))
+[^505]: [one swallow does not make a summer](https://idioms.thefreedictionary.com/one+swallow+does+not+make+a+summer) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "One piece of evidence does not mean that something is definitely the case or is going to happen. A reference to the migration of swallows that happens in the spring or early summer." ([backup link](https://web.archive.org/web/20230619163453/https://idioms.thefreedictionary.com/one+swallow+does+not+make+a+summer))
+[^506]: [The meaning of "I'm only human!"](https://www.linkedin.com/pulse/meaning-im-only-human-dr-bridget-kirsop) by Dr Bridget Kirsop on [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) ([[May 10]], [[2021]]): "It's the sort of thing we say when we feel we are not perfect and we are justifying some sort of behaviour." ([backup link](https://archive.is/Isdi7))
+[^507]: [(hot) on someone's heels](https://dictionary.cambridge.org/dictionary/english/hot-on-heels) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "following closely behind someone" ([backup link](https://web.archive.org/web/20230521173944/https://dictionary.cambridge.org/dictionary/english/hot-on-heels))
+[^508]: [hell of a time](https://idioms.thefreedictionary.com/one+hell+of+a+time) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "Describing something (often a task or chore) that is, was, or will be very difficult or unpleasant." ([backup link](https://web.archive.org/web/20230617190251/https://idioms.thefreedictionary.com/one+hell+of+a+time))
+[^Kenobi-509]: [[Kenobi (novel)|*Kenobi*]]
+[^510]: [to say or do something that you should not have, esp. something that embarrasses someone else](https://dictionary.cambridge.org/dictionary/english/put-foot-in-mouth) on [Cambridge Dictionary](https://www.dictionary.cambridge.org) ([backup link](https://web.archive.org/web/20230329225403/https://dictionary.cambridge.org/dictionary/english/put-foot-in-mouth))
+[^Odds-511]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Odds]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]]
+[^GatORW-512]: *[[Geonosis and the Outer Rim Worlds]]*
+[^513]: [out of the woods](https://dictionary.cambridge.org/dictionary/english/out-of-the-woods) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "not having a problem or difficulty any longer" ([backup link](https://web.archive.org/web/20220503090216/https://dictionary.cambridge.org/dictionary/english/out-of-the-woods))
+[^514]: [outlander](https://dictionary.cambridge.org/dictionary/english/outlander) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "a person who is not from your country or area" ([backup link](https://web.archive.org/web/20230617191038/https://dictionary.cambridge.org/dictionary/english/outlander))
+[^Force-Fiction-515]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Force Fiction]]" — [[Star Wars Tales 7|*Star Wars Tales* 7]]
+[^Dark-Forces-4-516]: [[The Dark Forces Saga|The Dark Forces Saga, Part 4]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100430201940/http://www.wizards.com/default.asp?x=starwars/article/sw20050526a)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050526a) is defunct)
+[^517]: [a pain in the ass/butt](https://dictionary.cambridge.org/dictionary/english/pain-in-the-ass-butt) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "*idiom* US offensive (UK **pain in the arse/backside**) someone or something that is very annoying" ([backup link](https://web.archive.org/web/20230216013148/https://dictionary.cambridge.org/dictionary/english/pain-in-the-ass-butt))
+[^518]: [devil's advocate](https://dictionary.cambridge.org/dictionary/english/devil-s-advocate) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "someone who pretends, in an argument or discussion, to be against an idea or plan that a lot of people support, in order to make people discuss and consider it in more detail" ([backup link](https://web.archive.org/web/20221118001512/https://dictionary.cambridge.org/dictionary/english/devil-s-advocate))
+[^519]: [peachy](https://dictionary.cambridge.org/dictionary/english/peachy) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "very good" ([backup link](https://web.archive.org/web/20230603190906/https://dictionary.cambridge.org/dictionary/english/peachy))
+[^TotJA-520]: [[Tales of the Jedi (audio drama)|*Tales of the Jedi* audio drama]]
+[^521]: [penniless](https://dictionary.cambridge.org/dictionary/english/penniless) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "having no money" ([backup link](https://web.archive.org/web/20230603191112/https://dictionary.cambridge.org/dictionary/english/penniless))
+[^522]: [a piece of cake](https://dictionary.cambridge.org/dictionary/english/piece-of-cake) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "something that is very easy to do" ([backup link](https://web.archive.org/web/20230508181725/https://dictionary.cambridge.org/dictionary/english/piece-of-cake))
+[^Star-Wars-40-523]: [[Star Wars (1998) 40|*Star Wars* (1998) 40]]
+[^524]: [pile of shit](https://idioms.thefreedictionary.com/pile+of+shit) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "1. *vulgar slang* A lot of malicious or ignorant lies." ([backup link](https://web.archive.org/web/20211020110333/https://idioms.thefreedictionary.com/pile+of+shit))
+[^Incident-at-Horn-Station-525]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Incident at Horn Station]]" — [[Star Wars Tales 2|*Star Wars Tales* 2]]
+[^Downfall-of-a-Droid-526]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Downfall of a Droid]]"
+[^apm-527]: *[[Boba Fett - A Practical Man|Boba Fett: A Practical Man]]*
+[^528]: [Plan B](https://dictionary.cambridge.org/dictionary/english/plan-b) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "a plan or method that you use if another one fails, or is likely to fail" ([backup link](https://web.archive.org/web/20220503215259/https://dictionary.cambridge.org/dictionary/english/plan-b))
+[^529]: [landfall](https://dictionary.cambridge.org/dictionary/english/landfall) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "the first land that is reached or seen at the end of a journey across the sea or through the air, or the fact of arriving there" ([backup link](https://web.archive.org/web/20230510192232/https://dictionary.cambridge.org/dictionary/english/landfall))
+[^MiS-530]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Murder in Slushtime]]" — [[Star Wars Adventure Journal 14|*Star Wars Adventure Journal* 14]]
+[^GG6-531]: *[[Galaxy Guide 6 - Tramp Freighters|Galaxy Guide 6: Tramp Freighters]]*
+[^GFT-532]: *[[Galladinium's Fantastic Technology]]*
+[^533]: [bingo](https://dictionary.cambridge.org/dictionary/english/bingo) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an expression of surprise and, usually, pleasure, for example when something happens successfully" ([backup link](https://web.archive.org/web/20230313212805/https://dictionary.cambridge.org/dictionary/english/bingo))
+[^Jade-Solitaire-534]: "[[Jade Solitaire]]" — *[[Tales from the New Republic]]*
+[^EOV-C-535]: *[[The New Jedi Order - Edge of Victory I - Conquest|The New Jedi Order: Edge of Victory I: Conquest]]*
+[^DF-536]: *[[Star Wars - Dark Forces|Star Wars: Dark Forces]]*
+[^537]: [What is another word for raise sail](https://www.wordhippo.com/what-is/another-word-for/raise_sail.html) on WordHippo: "To begin a voyage, especially on water" ([backup link](https://web.archive.org/web/20230526153913/https://www.wordhippo.com/what-is/another-word-for/raise_sail.html))
+[^538]: [steamroll](https://www.oxfordlearnersdictionaries.com/definition/american_english/steamroll) on [*Oxford Learner's Dictionary*](https://en.wikipedia.org/wiki/Oxford_Advanced_Learner%27s_Dictionary): "to defeat someone or force them to do something, using your power or authority" ([backup link](https://web.archive.org/web/20250122123710/https://www.oxfordlearnersdictionaries.com/definition/american_english/steamroll))
+[^DM-SH-539]: *[[Darth Maul - Shadow Hunter|Darth Maul: Shadow Hunter]]*
+[^Heir-to-the-Empire-540]: *[[Heir to the Empire]]*
+[^GNN-7-541]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 7|*Star Wars Adventure Journal* 7]]
+[^GNN-8-542]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 8|*Star Wars Adventure Journal* 8]]
+[^Hnn-Baktoid-Closes-Down-Five-More-Plants-543]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Baktoid Closes Down Five More Plants](https://web.archive.org/web/20041205061627/http://www.holonetnews.com/46/business/1337_1.html) — [[HoloNet News Vol. 531 46|*HoloNet News Vol. 531* #46]]  ([original site](http://www.holonetnews.com/46/business/1337_1.html) is defunct)
+[^TRG-Native-544]: [[Star Wars - The Roleplaying Game (first edition)|*Star Wars: The Roleplaying Game*]]—Tough Native template
+[^VP-545]: *[[The New Jedi Order - Vector Prime|The New Jedi Order: Vector Prime]]*
+[^546]: [recce](https://dictionary.cambridge.org/dictionary/english/recce) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "*noun* \[ C \] UK informal the process of getting information about enemy forces or positions by sending out small groups of soldiers or by using aircraft, etc." ([backup link](https://web.archive.org/web/20230526153636/https://dictionary.cambridge.org/dictionary/english/recce))
+[^The-Illustrated-Star-Wars-Universe-547]: *[[The Illustrated Star Wars Universe]]*
+[^IAD-548]: "[[Interlude at Darkknell]]" — *[[Tales from the New Republic]]*
+[^EGW-549]: *[[The Essential Guide to Warfare]]*
+[^550]: [bugger](https://dictionary.cambridge.org/dictionary/english/bugger) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "UK offensive a rude word for a silly or annoying person (...) UK offensive a rude word used to express anger" ([backup link](https://web.archive.org/web/20230705130535/https://dictionary.cambridge.org/dictionary/english/bugger))
+[^AHF-GT-551]: "[[A Hunter's Fate - Greedo's Tale|A Hunter's Fate: Greedo's Tale]]" — *[[Tales from the Mos Eisley Cantina]]*
+[^Ambush-552]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
+[^The-Clone-Wars-film-553]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
+[^Rookies-554]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Rookies (episode)|Rookies]]"
+[^555]: [rookie](https://www.collinsdictionary.com/dictionary/english/rookie) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "A rookie is someone who has just started doing a job and does not have much experience, especially someone who has just joined the army or police force." ([backup link](https://web.archive.org/web/20230526151850/https://www.collinsdictionary.com/dictionary/english/rookie))
+[^Boba-Fett-Enemy-of-the-Empire-1-556]: [[Boba Fett - Enemy of the Empire 1|*Boba Fett: Enemy of the Empire* 1]]
+[^557]: [rust bucket](https://www.collinsdictionary.com/dictionary/english/rust-bucket) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "**in British English** NOUN 1. *slang* something that is run-down or dilapidated, esp a very badly rusted car" ([backup link](https://archive.ph/1cCTi))
+[^558]: [poker face](https://dictionary.cambridge.org/dictionary/english/poker-face) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an expression on someone's face that does not show what they are thinking or feeling" ([backup link](https://web.archive.org/web/20230429003314/https://dictionary.cambridge.org/dictionary/english/poker-face))
+[^Luke-s-Freighter-559]: "[[Luke's Freighter]]" — *[[The Last Command Sourcebook]]* (reprinted in *[[The Thrawn Trilogy Sourcebook]]*)
+[^560]: [save one's/someone's ass](https://www.merriam-webster.com/dictionary/save%20one%27s%2Fsomeone%27s%20ass) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "to help oneself/someone else in an important way" ([backup link](https://web.archive.org/web/20240625002748/https://www.merriam-webster.com/dictionary/save%20one%27s%2Fsomeone%27s%20ass))
+[^Scare-the-shit-561]: [scare the shit out of (one)](https://idioms.thefreedictionary.com/scare+the+shit+out+of) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "*rude slang* To shock or frighten one very suddenly or severely." ([backup link](https://web.archive.org/web/20230617202712/https://idioms.thefreedictionary.com/scare+the+shit+out+of))
+[^Quest-Path-562]: *[[Jedi Quest - Path to Truth|Jedi Quest: Path to Truth]]*
+[^563]: [scrag](https://www.merriam-webster.com/dictionary/scrag) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "**1 :** a rawboned or scrawny person or animal" ([backup link](https://web.archive.org/web/20240719054612/https://www.merriam-webster.com/dictionary/scrag))
+[^Headgames-564]: *[[The Clone Wars - Headgames|The Clone Wars: Headgames]]*
+[^565]: [Go pound sand](https://www.phrases.org.uk/meanings/go-pound-sand.html) on The Phrase Finder: "'Go pound sand' is an American expression of disdain, along the same lines as 'get lost', 'go and play in the traffic', etc." ([backup link](https://web.archive.org/web/20221211102339/https://www.phrases.org.uk/meanings/go-pound-sand.html))
+[^566]: [squeal like a stuck pig](https://www.collinsdictionary.com/dictionary/english/squeal-like-a-stuck-pig) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "to scream very loudly, as though you are in a lot of pain" ([backup link](https://web.archive.org/web/20221221114739/https://www.collinsdictionary.com/dictionary/english/squeal-like-a-stuck-pig))
+[^Scut-567]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 131 ("scut")
+[^CSW1-568]: [[Classic Star Wars 1|*Classic Star Wars* 1]]
+[^569]: [scuttlebutt](https://dictionary.cambridge.org/dictionary/english/scuttlebutt) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "news or information that may or may not be true" ([backup link](https://web.archive.org/web/20220503084649/https://dictionary.cambridge.org/dictionary/english/scuttlebutt))
+[^Rogue-Squadron-17-570]: [[X-Wing Rogue Squadron 17|*X-Wing Rogue Squadron* 17]]
+[^571]: [a needle in a haystack](https://dictionary.cambridge.org/dictionary/english/needle-in-a-haystack) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "something that is impossible or extremely difficult to find, especially because the area you have to search is too large" ([backup link](https://web.archive.org/web/20250710231559/https://dictionary.cambridge.org/dictionary/english/needle-in-a-haystack))
+[^572]: [(I'll) see you in hell!](https://idioms.thefreedictionary.com/I%27ll+see+you+in+hell) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "A curse laid upon someone, especially when parting." ([backup link](https://web.archive.org/web/20230423204804/https://idioms.thefreedictionary.com/I%27ll+see+you+in+hell))
+[^Aurorient-1-573]: [[Qui-Gon and Obi-Wan - The Aurorient Express 1|*Qui-Gon and Obi-Wan: The Aurorient Express* 1]]
+[^574]: [put your foot in your mouth](https://dictionary.cambridge.org/dictionary/english/put-foot-in-mouth) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to say or do something that you should not have, esp. something that embarrasses someone else" ([backup link](https://web.archive.org/web/20230329225403/https://dictionary.cambridge.org/dictionary/english/put-foot-in-mouth))
+[^575]: [shrew](https://dictionary.cambridge.org/dictionary/english/shrew) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "an offensive word for a woman who is considered to be unpleasant and easily annoyed, and who argues a lot" ([backup link](https://web.archive.org/web/20220504001509/https://dictionary.cambridge.org/dictionary/english/shrew))
+[^576]: [simmer down](https://dictionary.cambridge.org/us/dictionary/english/simmer-down) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to become less angry or excited about something" ([backup link](https://web.archive.org/web/20170824225847/https://dictionary.cambridge.org/us/dictionary/english/simmer-down))
+[^SWKE12-577]: [[Knight Errant - Escape 2|*Knight Errant: Escape* 2]]
+[^Tales-Companion-578]: *[[Tales of the Jedi Companion]]*
+[^579]: [hellspawn](https://www.wordsense.eu/hellspawn) on WordSense: "*fantasy* - A creature or creatures from Hell. *by extension* - Any monster; a vicious fiend or villain." ([backup link](https://web.archive.org/web/20230501043354/https://www.wordsense.eu/hellspawn))
+[^Quack-quack-580]: [sitting duck](https://dictionary.cambridge.org/dictionary/english/sitting-duck) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "someone or something that is very easy for an enemy to shoot or attack" ([backup link](https://web.archive.org/web/20220308190743/https://dictionary.cambridge.org/dictionary/english/sitting-duck))
+[^TFU-II-novel-581]: [[Star Wars - The Force Unleashed II (novelization)|*Star Wars: The Force Unleashed II* novelization]]
+[^Republic-65-582]: [[Republic 65|*Republic* 65]]
+[^583]: [let the cat out of the bag](https://dictionary.cambridge.org/dictionary/english/let-the-cat-out-of-the-bag) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to allow a secret to be known, usually without intending to" ([backup link](https://web.archive.org/web/20210506132818/https://dictionary.cambridge.org/dictionary/english/let-the-cat-out-of-the-bag))
+[^THG-584]: *[[The Hutt Gambit]]*
+[^Ylesia-585]: *[[The New Jedi Order - Ylesia|The New Jedi Order: Ylesia]]*
+[^586]: [slimeball](https://www.oxfordlearnersdictionaries.com/definition/english/slimeball) on [*Oxford Learner's Dictionary*](https://en.wikipedia.org/wiki/Oxford_Learner%27s_Dictionary): "an extremely unpleasant or horrible person" ([backup link](https://web.archive.org/web/20230423211157/https://www.oxfordlearnersdictionaries.com/definition/english/slimeball))
+[^Dark-Empire-4-587]: [[Dark Empire 4|*Dark Empire* 4]]
+[^588]: [beat the shit out of](https://www.collinsdictionary.com/dictionary/english/beat-the-shit-out-of) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "to give a severe beating to" ([backup link](https://web.archive.org/web/20230603234806/https://www.collinsdictionary.com/dictionary/english/beat-the-shit-out-of))
+[^Bushford-Databank-589]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Bushforb, Slyther](https://web.archive.org/web/20100731032728/http://starwars.com/databank/character/slytherbushforb/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/slytherbushforb/index.html) is defunct)
+[^590]: [(as) smooth as silk](https://www.merriam-webster.com/dictionary/%28as%29%20smooth%20as%20silk) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "very smooth" ([backup link](https://web.archive.org/web/20240615110214/https://www.merriam-webster.com/dictionary/%28as%29%20smooth%20as%20silk))
+[^591]: [snake](https://www.collinsdictionary.com/dictionary/english/snake) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "2. a treacherous or deceitful person" ([backup link](https://web.archive.org/web/20230423211157/https://www.collinsdictionary.com/dictionary/english/snake))
+[^SWR59-592]: [[Republic 59|*Republic* 59]]
+[^SW43-593]: [[Star Wars (1998) 43|*Star Wars* (1998) 43]]
+[^KE5-594]: [[Knight Errant 5|*Knight Errant: Aflame* 5]]
+[^Knight-Errant-novel-595]: [[Knight Errant (novel)|*Knight Errant*]]
+[^596]: [snot](https://www.britannica.com/dictionary/snot) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica): "**2** \[count\] disapproving: a rude and annoying person" ([backup link](https://web.archive.org/web/20221004100630/https://www.britannica.com/dictionary/snot))
+[^597]: [sod](https://dictionary.cambridge.org/dictionary/english/sod) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "\[ C \] UK offensive **something or someone considered unpleasant or difficult** (...) \[ C \] UK offensive **a person**" ([backup link](https://web.archive.org/web/20230621211545/https://dictionary.cambridge.org/dictionary/english/sod))
+[^598]: [put all your eggs in one basket](https://dictionary.cambridge.org/dictionary/english/put-all-eggs-in-one-basket#google_vignette) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to depend for your success on a single person or plan of action" ([backup link](https://web.archive.org/web/20241225185522/https://dictionary.cambridge.org/dictionary/english/put-all-eggs-in-one-basket#google_vignette))
+[^Honor-Among-Thieves-599]: *[[Honor Among Thieves]]*
+[^A-Tangled-Web-600]: *[[The Last of the Jedi - A Tangled Web|The Last of the Jedi: A Tangled Web]]*
+[^601]: [son of a gun](https://www.collinsdictionary.com/dictionary/english/son-of-a-gun) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "*slang, mainly US and Canadian* a rogue or rascal: used as a jocular form of address" ([backup link](https://web.archive.org/web/20230501041250/https://www.collinsdictionary.com/dictionary/english/son-of-a-gun))
+[^Republic-46-602]: [[Republic 46|*Republic* 46]]
+[^Republic-21-603]: [[Star Wars (1998) 21|*Star Wars* (1998) 21]]
+[^Legacy-of-the-Sith-604]: *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+[^Side-Trip-3-605]: "[[Side Trip]]"
+[^Contraband-adventure-606]: "[[The Politics of Contraband (adventure)|The Politics of Contraband]]" — *[[The Politics of Contraband]]* (reprinted in *[[Classic Adventures]]*)
+[^Crisis-of-Faith-607]: "[[Crisis of Faith]]" — *[[Heir to the Empire - The 20th Anniversary Edition|Heir to the Empire: The 20th Anniversary Edition]]*
+[^SW12-608]: [[Star Wars (1977) 12|*Star Wars* (1977) 12]]
+[^JK2-JO-609]: *[[Star Wars - Jedi Knight II - Jedi Outcast|Star Wars: Jedi Knight II: Jedi Outcast]]*
+[^Domain-of-Evil-610]: *[[Domain of Evil]]*
+[^Republic-47-611]: [[Republic 47|*Republic* 47]]
+[^Rogue-Squadron-2-612]: [[X-Wing Rogue Squadron 2|*X-Wing Rogue Squadron* 2]]
+[^Hard-Targets-4-613]: [[Agent of the Empire – Hard Targets 4|*Agent of the Empire – Hard Targets* 4]]
+[^Death-of-Hope-614]: *[[Jedi Apprentice - The Death of Hope|Jedi Apprentice: The Death of Hope]]* series
+[^TBH-KK-615]: *[[The Bounty Hunters - Kenix Kil|The Bounty Hunters: Kenix Kil]]*
+[^LOFJ-616]: *[[Legacy of the Jedi]]*
+[^Mara-Jade-2-617]: [[Mara Jade – By the Emperor's Hand 2|*Mara Jade – By the Emperor's Hand* 2]]
+[^618]: [starshine](https://www.britannica.com/dictionary/sunshine) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica): "**3** *British, informal* — used as a form of address that can be either friendly or rude" ([backup link](https://web.archive.org/web/20230705004526/https://www.britannica.com/dictionary/sunshine))
+[^Splinter-4-619]: [[Splinter of the Mind's Eye 4|*Splinter of the Mind's Eye* 4]]
+[^620]: [step on someone's toes](https://dictionary.cambridge.org/dictionary/english/step-on-toes) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to upset someone, esp. by getting involved in something that is that person's responsibility" ([backup link](https://web.archive.org/web/20230702202615/https://dictionary.cambridge.org/dictionary/english/step-on-toes))
+[^Changing-621]: *[[Jedi Quest - The Changing of the Guard|Jedi Quest: The Changing of the Guard]]*
+[^622]: [stick-in-the-mud](https://dictionary.cambridge.org/dictionary/english/stick-in-the-mud) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "someone who is old-fashioned and too serious and avoids enjoyable activities" ([backup link](https://web.archive.org/web/20221209041621/https://dictionary.cambridge.org/dictionary/english/stick-in-the-mud))
+[^Life-Below-623]: ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800) "[[Life Below]]" — [[Star Wars - Clone Wars Adventures Volume 9|*Star Wars: Clone Wars Adventures* Volume 9]]
+[^624]: [stir up a hornet's nest](https://www.collinsdictionary.com/dictionary/english/stir-up-a-hornets-nest) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "to do something which causes a lot of controversy or produces a situation which is extremely difficult to deal with" ([backup link](https://web.archive.org/web/20230420165416/https://www.collinsdictionary.com/dictionary/english/stir-up-a-hornets-nest))
+[^Stitch-625]: [a stitch](https://idioms.thefreedictionary.com/a+stitch) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "Someone who is very humorous or amusing." ([backup link](https://web.archive.org/web/20210916183742/https://idioms.thefreedictionary.com/a+stitch))
+[^Star-Wars-Starfighter-626]: [[Star Wars - Starfighter (video game)|*Star Wars: Starfighter*]]
+[^627]: [stop on a dime](https://dictionary.cambridge.org/dictionary/english/stop-on-a-dime) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to be able to stop almost immediately, even when moving very quickly" ([backup link](https://web.archive.org/web/20230603195121/https://dictionary.cambridge.org/dictionary/english/stop-on-a-dime))
+[^Legacy-2006-39-628]: [[Legacy (2006) 39|*Legacy* (2006) 39]]
+[^Coffin-in-the-Clouds-629]: [[Star Wars (1977) 56|*Star Wars* (1977) 56]]
+[^630]: [sucker](https://dictionary.cambridge.org/dictionary/english/sucker) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "a person who believes everything they are told and is therefore easy to deceive" ([backup link](https://web.archive.org/web/20230617183833/https://dictionary.cambridge.org/dictionary/english/sucker))
+[^D-TLP-631]: ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Lost Prince]]"
+[^ITW-SWT-632]: *[[Inside the Worlds of Star Wars Trilogy]]*
+[^Sweet-Mary-633]: [sweet Mary(, *\[sic*](https://idioms.thefreedictionary.com/sweet+Mary(%2c+mother+of+God%29) mother of God)\] on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An exclamation of alarm, amazement, or exasperation." ([backup link](https://web.archive.org/web/20250307201418/https://idioms.thefreedictionary.com/sweet+Mary(%2c+mother+of+God%29))
+[^634]: [sweet Mary, mother of Jesus](https://idioms.thefreedictionary.com/sweet+Mary%2c+mother+of+Jesus) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An exclamation of alarm, amazement, or exasperation." ([backup link](https://web.archive.org/web/20250313232133/https://idioms.thefreedictionary.com/sweet+Mary%2c+mother+of+Jesus))
+[^Coruscant-Nights-II-635]: *[[Coruscant Nights II - Street of Shadows|Coruscant Nights II: Street of Shadows]]*
+[^Union-2-636]: [[Union 2|*Union* 2]]
+[^Innocents-637]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Innocents of Ryloth]]"
+[^638]: [tall, dark, and handsome](https://idioms.thefreedictionary.com/tall%2C+dark+and+handsome) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "*cliché* The stereotypical traits of an attractive man, as are often found in the heroes of romance novels and films." ([backup link](https://web.archive.org/web/20230509103836/https://idioms.thefreedictionary.com/tall%2C+dark+and+handsome))
+[^SF-639]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Small Favors]]" — [[Star Wars Adventure Journal 12|*Star Wars Adventure Journal* 12]]
+[^Thank-God-640]: [thank God](https://dictionary.cambridge.org/dictionary/english/thank-god) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "something you say when you are happy because something bad did not happen (…) (also **thank goodness**)" ([backup link](https://web.archive.org/web/20210725073717/https://dictionary.cambridge.org/dictionary/english/thank-god))
+[^Crimson-Empire-II-3-641]: [[Crimson Empire II - Council of Blood 3|*Crimson Empire II: Council of Blood* 3]]
+[^Showdown-at-Centerpoint-642]: *[[Showdown at Centerpoint]]*
+[^643]: [thank the stars](https://www.wordhippo.com/what-is/another-word-for/thank_the_stars.html) on WordHippo: "**Interjection** Used to express gratitude or relief that something is the case **Adverb** In a fortunate manner" ([backup link](https://web.archive.org/web/20250707224257/https://www.wordhippo.com/what-is/another-word-for/thank_the_stars.html))
+[^644]: [there'll be hell to pay](https://dictionary.cambridge.org/dictionary/english/there-ll-be-hell-to-pay) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "something you say that means someone will be very angry if something happens" ([backup link](https://web.archive.org/web/20201102112754/https://dictionary.cambridge.org/dictionary/english/there-ll-be-hell-to-pay))
+[^Mystery-645]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mystery of a Thousand Moons]]"
+[^646]: [there's more than one way to skin a cat](https://www.collinsdictionary.com/dictionary/english/theres-more-than-one-way-to-skin-a-cat) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "there are several ways to achieve something" ([backup link](https://web.archive.org/web/20221221060252/https://www.collinsdictionary.com/dictionary/english/theres-more-than-one-way-to-skin-a-cat))
+[^Spanner-647]: [put/throw a spanner in the works](https://dictionary.cambridge.org/dictionary/english/put-throw-a-spanner-in-the-works) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "***idiom*** UK (US **throw a (monkey) wrench in the works**) to do something that prevents a plan or activity from succeedings" ([backup link](https://web.archive.org/web/20230307055508/https://dictionary.cambridge.org/dictionary/english/put-throw-a-spanner-in-the-works))
+[^Darksaber-648]: [[Darksaber (novel)|*Darksaber*]]
+[^Star-Wars-1977-30-649]: [[Star Wars (1977) 30|*Star Wars* (1977) 30]]
+[^650]: [noose](https://www.collinsdictionary.com/dictionary/english/noose) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "You can refer to something that traps people in a difficult situation as a noose around their neck." ([backup link](https://web.archive.org/web/20230303171453/https://www.collinsdictionary.com/dictionary/english/noose))
+[^651]: [to hell with someone/something](https://dictionary.cambridge.org/dictionary/english/to-hell-with) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "used to say that you do not care about someone or something" ([backup link](https://web.archive.org/web/20230625165110/https://dictionary.cambridge.org/dictionary/english/to-hell-with))
+[^Medstar-II-652]: *[[MedStar II - Jedi Healer|MedStar II: Jedi Healer]]*
+[^653]: [hit/touch a (raw) nerve](https://dictionary.cambridge.org/dictionary/english/hit-touch-a-raw-nerve) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to upset someone" ([backup link](https://web.archive.org/web/20241208071000/https://dictionary.cambridge.org/dictionary/english/hit-touch-a-raw-nerve))
+[^654]: [Trollop](https://www.collinsdictionary.com/dictionary/english/trollop) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "**in British English** *NOUN derogatory* **1.** a promiscuous woman **2.** an untidy woman; slattern" ([backup link](https://web.archive.org/web/20230427212822/https://www.collinsdictionary.com/dictionary/english/trollop))
+[^EOV2-R-655]: *[[The New Jedi Order - Edge of Victory II - Rebirth|The New Jedi Order: Edge of Victory II: Rebirth]]*
+[^656]: [twit](https://dictionary.cambridge.org/us/dictionary/english/twit) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "a stupid person" ([backup link](https://web.archive.org/web/20221025184728/https://dictionary.cambridge.org/us/dictionary/english/twit))
+[^657]: [egg-sucker](https://idioms.thefreedictionary.com/egg-sucker) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "Someone who seeks out the approval, attention, and/or support of others, especially superiors, through abject subservience, flattery, or fawning." ([backup link](https://web.archive.org/web/20230208233523/https://idioms.thefreedictionary.com/egg-sucker))
+[^Bespin-Action-658]: [Bespin: Action Tidings, Part 4: The Empire's Ugly Nose](https://web.archive.org/web/20090603070459/http://www.wizards.com/default.asp?x=starwars/article/sw20041021bespin4) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20041021bespin4) is defunct)
+[^kotor3-659]: [[Knights of the Old Republic 3|*Knights of the Old Republic* 3]]
+[^TTAS-660]: "[[Tilotny Throws a Shape]]" — [[The Empire Strikes Back Monthly 154|*The Empire Strikes Back Monthly* 154]]
+[^XW-661]: [[Star Wars - X-Wing (novel series)|*X-Wing*]]
+[^Podracing-Tales-662]: "[[Podracing Tales]]"
+[^SSR-663]: *[[Secrets of the Sisar Run]]*
+[^TIA-664]: "[[Therefore I Am - The Tale of IG-88|Therefore I Am: The Tale of IG-88]]" — *[[Tales of the Bounty Hunters]]*
+[^665]: [viper](https://dictionary.cambridge.org/dictionary/english/viper) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "*literary* *a very unpleasant person who you cannot trust" ([backup link](https://web.archive.org/web/20230624164511/https://dictionary.cambridge.org/dictionary/english/viper))*
+[^666]: [jet-lagged](https://dictionary.cambridge.org/dictionary/english/jet-lagged) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "tired and confused because you have made a long trip by plane from a place where the time is different" ([backup link](https://web.archive.org/web/20230424005248/https://dictionary.cambridge.org/dictionary/english/jet-lagged))
+[^GOF-C-667]: *[[Galaxy of Fear - Clones|Galaxy of Fear: Clones]]*
+[^668]: [(well,) I'll be!](https://idioms.thefreedictionary.com/well+I%27ll+be) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An expression of surprise or astonishment, especially regarding some recent revelation." ([backup link](https://web.archive.org/web/20230526133539/https://idioms.thefreedictionary.com/well+I%27ll+be))
+[^Blue-blazes-669]: [what the (blue) blazes](https://idioms.thefreedictionary.com/what+the+blue+blazes) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An exclamation used to emphasize surprise, shock, anger, disgust, etc. In this phrase, "the blazes" is used as an intensifier. The phrase can also be used with other question words (e.g. "who," "why," "how," etc.)." ([backup link](https://web.archive.org/web/20230424205659/https://idioms.thefreedictionary.com/what+the+blue+blazes))
+[^Heist-670]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Heist]]" — [[Star Wars Insider 138|*Star Wars Insider* 138]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 2|Star Wars Insider: The Fiction Collection Volume 2]]*)
+[^The-Last-Command-671]: *[[The Last Command]]*
+[^In-the-name-of-heaven-672]: [in the name of sb/in the name of sth](https://www.collinsdictionary.com/dictionary/english/in-the-name-of-someone-in-the-name-of-something) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "People sometimes use expressions such as 'in the name of heaven' or 'in the name of humanity' to add emphasis to a question or request. *\[emphasis\] What in the name of heaven's going on?*" ([backup link](https://archive.ph/GcRxJ))
+[^The-Hutt-Gambit-673]: *[[The Hutt Gambit]]*
+[^Mercy-Kill-674]: *[[X-Wing - Mercy Kill|X-Wing: Mercy Kill]]*
+[^675]: [what on earth](https://dictionary.cambridge.org/dictionary/english/what-on-earth) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "used for showing surprise" ([backup link](https://web.archive.org/web/20230525225059/https://dictionary.cambridge.org/dictionary/english/what-on-earth))
+[^676]: [What's (one's) beef (with someone or something)?](https://idioms.thefreedictionary.com/what%27s+your+beef) on [idioms.thefreedictionary.com](https://idioms.thefreedictionary.com): "Why is one upset (with someone or something)? What is one's problem (with someone or something)?" ([backup link](https://web.archive.org/web/20230603185301/https://idioms.thefreedictionary.com/what%27s+your+beef))
+[^677]: [what the deuce?](https://idioms.thefreedictionary.com/What+the+deuce%3F) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "An exclamation used to emphasize surprise, shock, or bafflement. ("Deuce" is a minced oath used instead of the word "devil.")" ([backup link](https://web.archive.org/web/20230525223518/https://idioms.thefreedictionary.com/What+the+deuce%3F))
+[^KE1-678]: [[Knight Errant 1|*Knight Errant: Aflame* 1]]
+[^679]: [in (the) blazes?](https://idioms.thefreedictionary.com/what+in+the+blazes) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "Used as an intensifier after a question word (who, what, where, when, why, and how) to express extreme confusion, surprise, or aggravation. Primarily heard in US." ([backup link](https://web.archive.org/web/20230423195022/https://idioms.thefreedictionary.com/what+in+the+blazes))
+[^Fly-little-piggy-680]: [when pigs fly](https://www.collinsdictionary.com/dictionary/english/when-pigs-fly) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "If you say `when pigs fly' after someone has said that something might happen, you are emphasizing that you think it is very unlikely." ([backup link](https://web.archive.org/web/20210507001157/https://www.collinsdictionary.com/dictionary/english/when-pigs-fly))
+[^Hell-freeze-681]: [when hell freezes over](https://dictionary.cambridge.org/dictionary/english/when-hell-freezes-over) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "If you say that something will happen when hell freezes over, you mean that it will never happen." ([backup link](https://web.archive.org/web/20210506215355/https://dictionary.cambridge.org/dictionary/english/when-hell-freezes-over))
+[^ROTS-Jr--682]: [[Star Wars - Episode III Revenge of the Sith (junior novelization)|*Star Wars Episode III: Revenge of the Sith* junior novelization]]
+[^683]: [piss in (one's) cereal](https://idioms.thefreedictionary.com/piss+in+your+cereal) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "*rude slang* To upset, irritate, or disappoint one, especially to an extreme or excessive degree. (…) See also: piss in (one's) food • piss in (one's) soup • piss on (someone's) chips • piss on (someone's) bonfire • piss in (someone's) Corn Flakes • piss in (someone's) Cheerios (…) shit in (one's) Cheerios" ([backup link](https://archive.is/oarHK))
+[^Ruins-of-Dantooine-684]: *[[Star Wars Galaxies - The Ruins of Dantooine|Star Wars Galaxies: The Ruins of Dantooine]]*
+[^Trapped-685]: *[[Rebel Force - Trapped|Rebel Force: Trapped]]*
+[^Game-Chambers-686]: *[[The Game Chambers of Questal]]*
+[^The-Right-Place-687]: "[[The Right Place|The Right Place ...]]" — *[[The Politics of Contraband]]*
+[^Hero-s-Trial-688]: *[[The New Jedi Order - Agents of Chaos I - Hero's Trial|The New Jedi Order: Agents of Chaos I: Hero's Trial]]*
+[^689]: [get (one's) ass in a sling](https://idioms.thefreedictionary.com/get+(one%27s%29+ass+in+a+sling) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "*rude slang* (...) **ass in a sling, to have/get one's** To be in deep trouble." ([backup link](https://web.archive.org/web/20250417214839/https://idioms.thefreedictionary.com/get+(one%27s%29+ass+in+a+sling))
+[^690]: [wizard](https://www.collinsdictionary.com/dictionary/english/wizard) on [*Collins English Dictionary*](https://en.wikipedia.org/wiki/Collins_English_Dictionary): "NOUN 1. a male witch or a man who practises or professes to practise magic or sorcery (...) ADJECTIVE 5. *informal, mainly British* superb; outstanding" ([backup link](https://web.archive.org/web/20210507035200/https://www.collinsdictionary.com/dictionary/english/wizard))
+[^691]: [get up on the wrong side of the bed](https://dictionary.cambridge.org/dictionary/english/get-up-on-the-wrong-side-of-the-bed) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "to be in a bad mood and to be easily annoyed all day" ([backup link](https://web.archive.org/web/20220503093702/https://dictionary.cambridge.org/dictionary/english/get-up-on-the-wrong-side-of-the-bed))
+[^692]: [not worth a hill of beans](https://idioms.thefreedictionary.com/not+worth+a+hill+of+beans) on [*The Free Dictionary*](https://en.wikipedia.org/wiki/The_Free_Dictionary): "Of little or no importance, value, or worth." ([backup link](https://web.archive.org/web/20250417220322/https://idioms.thefreedictionary.com/not+worth+a+hill+of+beans))
+[^Empire-5-693]: [[Empire 5|*Empire* 5]]
+[^694]: [worm](https://www.merriam-webster.com/dictionary/worm) on [Merriam-Webster](https://en.wikipedia.org/wiki/Merriam-Webster): "2 a: a human being who is an object of contempt, loathing, or pity" ([backup link](https://web.archive.org/web/20230606235552/https://www.merriam-webster.com/dictionary/worm))
+[^SWL14-695]: [[Legacy (2006) 14|*Legacy* (2006) 14]]
+[^We-Don-t-Do-Weddings-The-Band-s-Tale-696]: "[[We Don't Do Weddings - The Band's Tale|We Don't Do Weddings: The Band's Tale]]" — *[[Tales from the Mos Eisley Cantina]]*
+[^Republic-81-697]: [[Republic 81|*Republic* 81]]
+[^SW-20-698]: [[Star Wars (1998) 20|*Star Wars* (1998) 20]]
+[^Zero-Zero-Zero-699]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 371 ("Zero Zero Zero")
+[^Buyer-s-Guide-700]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[A Buyer's Guide to Alternative Starships]]" — [[Star Wars Adventure Journal 5|*Star Wars Adventure Journal* 5]] |
 | --- |
 
 - Related categories:
-- Slang
+- [[Category - Slang|Slang]]

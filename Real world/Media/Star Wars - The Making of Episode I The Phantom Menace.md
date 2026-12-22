@@ -6,8 +6,8 @@ aliases:
   - "Star Wars: The Making of Episode I: The Phantom Menace"
   - "The Making of Episode I The Phantom Menace"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Making_of_Episode_I_The_Phantom_Menace"
-revision: 15679711
-archived: 2026-12-03
+revision: 15898623
+archived: 2026-12-21
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Legends media]]"
@@ -109,6 +109,6 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/The_Making_of_Episode_I_%E2%80%93_Die_dunkle_Bedrohung)
 - [français](https://starwars.fandom.com/fr/wiki/Star_Wars_:_Le_Making_%C3%89pisode_I_:_La_Menace_Fant%C3%B4me)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I:_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90:_%E1%83%A8%E1%83%94%E1%83%A5%E1%83%9B%E1%83%9C%E1%83%90)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I_%E2%80%94_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90:_%E1%83%A8%E1%83%94%E1%83%A5%E1%83%9B%E1%83%9C%E1%83%90)
 - [polski](https://www.ossus.pl/biblioteka/Mroczne_widmo:_Jak_powstawa%C5%82_film)
 - [српски / srpski](https://starwars.fandom.com/sr/wiki/Star_Wars:_The_Making_of_Episode_I:_The_Phantom_Menace)

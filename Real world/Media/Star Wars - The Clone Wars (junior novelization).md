@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: The Clone Wars (junior novelization)"
   - "Star Wars: The Clone Wars (junior novel)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_(junior_novelization)"
-revision: 15244257
-archived: 2026-12-03
+revision: 15890224
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 releases]]"
   - "[[Category - Junior film novelizations]]"
@@ -80,7 +80,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[R4-P astromech droid\|R4-P]] - [[Battle droid - Legends\|Battle droid]]   - [[B-series battle droid - Legends\|B-series battle droid]]     - [[B1-series battle droid - Legends\|B1-Series battle droid]]     - [[B2-series super battle droid - Legends\|B2 super battle droid]]   - [[Droideka - Legends\|Droideka]]   - [[DSD1 dwarf spider droid - Legends\|DSD1 dwarf spider droid]]   - [[Octuptarra combat tri-droid - Legends\|Octuptarra combat tri-droid]]   - [[LR-57 combat - retail droid\|Retail Caucus Battle Droid]] - [[Caretaker droid - Legends\|Caretaker droid]] (First mentioned, simultaneous with [[Star Wars - The Clone Wars (novelization)\|*Star Wars: The Clone Wars* novelization]]) - [[IG-86 sentinel droid - Legends\|Sentinel droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[TC-series protocol droid - Legends\|TC-series protocol droid]] - [[Espionage droid\|Spy droid]] |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[R4-P astromech droid\|R4-P]] - [[Battle droid - Legends\|Battle droid]]   - [[B-series battle droid - Legends\|B-series battle droid]]     - [[B1-series battle droid - Legends\|B1-Series battle droid]]     - [[B2-series super battle droid - Legends\|B2 super battle droid]]   - [[Droideka - Legends\|Droideka]]   - [[DSD1 dwarf spider droid - Legends\|DSD1 dwarf spider droid]]   - [[Octuptarra combat tri-droid - Legends\|Octuptarra combat tri-droid]]   - [[LR-57 combat - retail droid\|Retail Caucus Battle Droid]] - [[Caretaker droid - Legends\|Caretaker droid]] (First mentioned, simultaneous with [[Star Wars - The Clone Wars (novelization)\|*Star Wars: The Clone Wars* novelization]]) - [[IG-86 sentinel droid - Legends\|Sentinel droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[TC-series protocol droid - Legends\|TC-series protocol droid]] - [[Espionage droid - Legends\|Spy droid]] |
 | --- |
 
 Events

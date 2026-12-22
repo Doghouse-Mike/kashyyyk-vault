@@ -1,11 +1,19 @@
 ---
 title: "Category:Extradimensional transports"
+aliases:
+  - "Category:Extradimensional transports"
+source: "https://starwars.fandom.com/wiki/Category:Extradimensional_transports"
+revision: 14931841
+archived: 2026-12-21
+categories:
+  - "[[Category - Extradimensional locations]]"
+  - "[[Category - Transports]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Extradimensional transports
+This category is for transports capable of traveling to other dimensions.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

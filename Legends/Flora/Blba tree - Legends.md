@@ -6,8 +6,8 @@ aliases:
   - "Bilba tree"
   - "Blba"
 source: "https://starwars.fandom.com/wiki/Blba_tree/Legends"
-revision: 15795872
-archived: 2026-12-02
+revision: 15894096
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Plants of Dantooine]]"
@@ -48,6 +48,7 @@ In *[[Star Wars Galaxies - The Ruins of Dantooine|Star Wars Galaxies: The Ruins 
 Blba tree
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)

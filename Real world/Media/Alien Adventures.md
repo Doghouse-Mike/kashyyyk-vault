@@ -1,12 +1,12 @@
 ---
 title: "Alien Adventures"
 source: "https://starwars.fandom.com/wiki/Alien_Adventures"
-revision: 15588608
-archived: 2026-12-02
+revision: 15898282
+archived: 2026-12-21
 categories:
   - "[[Category - 2001 miscellaneous releases]]"
   - "[[Category - Legends media]]"
-  - "[[Category - Wizards of the Coast articles]]"
+  - "[[Category - Wizards.com web supplements]]"
 kind: "Media"
 tags:
   - fandom/starwars

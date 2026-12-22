@@ -1,11 +1,18 @@
 ---
 title: "Category:Seven Dark Jedi"
+aliases:
+  - "Category:Seven Dark Jedi"
+source: "https://starwars.fandom.com/wiki/Category:Seven_Dark_Jedi"
+revision: 12002358
+archived: 2026-12-22
+categories:
+  - "[[Category - Dark Jedi]]"
+  - "[[Category - Jerec's personnel]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Seven Dark Jedi
+Members of the [[Seven Dark Jedi]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

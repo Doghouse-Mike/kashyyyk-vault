@@ -4,8 +4,8 @@ aliases:
   - "Jedi Academy: At Last, Jedi"
   - "Jedi Academy 9"
 source: "https://starwars.fandom.com/wiki/Jedi_Academy:_At_Last,_Jedi"
-revision: 15557022
-archived: 2026-12-02
+revision: 15906232
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - Non-canon Legends media]]"
@@ -68,32 +68,32 @@ Placeholder cover
 
 Characters
 
-| - Elara Ayres - [[Kyt Borksmit]] - [[Xel Chardin]] - [[Cor (Jedi master)\|Cor]] - Daemul (First mentioned) - [[Goonga]] - Googa (First appearance) - Iyawa (First mentioned) - J'eri (First mentioned) - [[Frk Khr Drn]] - [[Mar (principal)\|Mar]] - [[Mun]] - [[Roan Novachez]] - [[Ojiee]] - P-10 - [[Yarael Poof]] - [[Q-13]] - [[Skia Ro]] - [[Sammeh]] - [[Christina Starspeeder]] - [[Victor Starspeeder]] - [[Lyndar Syrush]] - [[Unidentified human youngling]] (First appearance) - [[Edward Starspeeder\|Krio Vin]] - [[Yoda]] - Zefyr |
+| - Elara Ayres - [[Kyt Borksmit]] - [[Xel Chardin]] - [[Cor (Jedi master)\|Cor]] - Daemul (First mentioned) - [[Goonga]] - Googa (First appearance) - Iyawa (First mentioned) - J'eri (First mentioned) - [[Frk Khr Drn]] - [[Mar (principal)\|Mar]] - [[Mun]] - [[Roan Novachez]] - [[Ojiee]] - P-10 - [[Yarael Poof - Legends\|Yarael Poof]] - [[Q-13]] - [[Skia Ro]] - [[Sammeh]] - [[Christina Starspeeder]] - [[Victor Starspeeder]] - [[Lyndar Syrush]] - [[Unidentified human youngling]] (First appearance) - [[Edward Starspeeder\|Krio Vin]] - [[Yoda - Legends\|Yoda]] - Zefyr |
 | --- |
 
 Organisms
 
-| - [[Gornt]] (Mentioned only) - [[Insectoid]]   - [[Gutkurr]] - [[Loth-wolf]] (Picture only) - [[Lylek]] (Mentioned only) - [[The Sleeper]] |
+| - [[Gornt - Legends\|Gornt]] (Mentioned only) - [[Insectoid - Legends\|Insectoid]]   - [[Gutkurr - Legends\|Gutkurr]] - [[Loth-wolf]] (Picture only) - [[Lylek - Legends\|Lylek]] (Mentioned only) - [[The Sleeper]] |
 | --- |
 
 Droid models
 
-| - [[DUM-series pit droid]] |
+| - [[DUM-series pit droid - Legends\|DUM-series pit droid]] |
 | --- |
 
 Locations
 
-| - [[Coruscant]]   - [[Jedi academy]]     - Hall of Lightsabers (First appearance) (Picture only)     - Jedi academy's tranquil herbarium (First appearance) (Picture only)   - [[Jedi Temple - Legends\|Jedi Temple]] (Picture only) - [[Dathomir]] - [[Devaron]] (Mentioned only) - [[Jedha]] - [[Naboo]] (Mentioned only) - [[Onderon]] (Mentioned only) - [[Oovo 4]] (Mentioned only)   - [[Oovo Four detention center]] (Mentioned only) - [[Ossus]] (Mentioned only) - [[Ryloth]] (Mentioned only) |
+| - [[Coruscant - Legends\|Coruscant]]   - [[Jedi academy]]     - Hall of Lightsabers (First appearance) (Picture only)     - Jedi academy's tranquil herbarium (First appearance) (Picture only)   - [[Jedi Temple - Legends\|Jedi Temple]] (Picture only) - [[Dathomir - Legends\|Dathomir]] - [[Devaron - Legends\|Devaron]] (Mentioned only) - [[Jedha]] - [[Naboo - Legends\|Naboo]] (Mentioned only) - [[Onderon - Legends\|Onderon¦]] (Mentioned only) - Oovo 4 (Mentioned only)   - [[Desolation Alley\|Oovo Four detention centre]] (Mentioned only) - [[Ossus - Legends\|Ossus]] (Mentioned only) - [[Ryloth - Legends\|Ryloth]] (Mentioned only) |
 | --- |
 
 Organizations and titles
 
-| - [[Bespin Beldons]] (First mentioned) - [[Jedi]]   - [[Jedi Order]]     - [[Grand Master]]     - [[Padawan]] - [[Sith]]   - [[Darth]]   - [[Sith Lord]] - [[Starspeeder family]] |
+| - [[Bespin Beldons]] (First mentioned) - [[Jedi - Legends\|Jedi]]   - [[Jedi Order - Legends\|Jedi Order]]     - [[Grand Master - Legends\|Grand Master]]     - [[Padawan - Legends\|Padawan]] - [[Sith - Legends\|Sith]]   - [[Darth - Legends\|Darth]]   - [[Sith Lord - Legends\|Sith Lord]] - [[Starspeeder family]] |
 | --- |
 
 Sentient species
 
-| - [[Gungan]]   - [[Otolla]] - [[Human]] - [[Hutt]] - [[Iktotchi]] - [[Kel Dor]] - [[Mon Calamari]] - [[Onderonian]] (Mentioned only) - [[Quermian]] - [[Togruta]] - [[Wookiee]] - [[Yoda's species]] |
+| - [[Gungan - Legends\|Gungan]]   - [[Otolla - Legends\|Otolla]] - [[Human - Legends\|Human]] - [[Hutt - Legends\|Hutt]] - [[Iktotchi - Legends\|Iktotchi]] - [[Kel Dor - Legends\|Kel Dor]] - [[Mon Calamari - Legends\|Mon Calamari]] - [[Onderonian - Legends\|Onderonian]] (Mentioned only) - [[Quermian - Legends\|Quermian]] - [[Togruta - Legends\|Togruta]] - [[Wookiee - Legends\|Wookiee]] - [[Yoda's species - Legends\|Yoda's species]] |
 | --- |
 
 Vehicles and vessels
@@ -103,12 +103,12 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Blaster]] (Mentioned only) - [[Lightsaber]]   - [[Darth Sidious' lightsabers]]   - [[Yoda's lightsaber]] |
+| - [[Blaster]] (Mentioned only) - [[Lightsaber - Legends\|Lightsaber]]   - [[Darth Sidious' lightsabers - Legends\|Darth Sidious' lightsabers]]   - [[Yoda's lightsaber - Legends\|Yoda's lightsaber]] |
 | --- |
 
 Miscellanea
 
-| - [[Clothing - Legends\|Clothing]]   - [[Cannom collar - Legends\|Cannom collar]] - [[Ecumenopolis]] - [[Foodstuff]] - [[Grav-ball]] - [[Heptaday]] (First appearance) - [[Language]]   - [[Shyriiwook]] - [[Limb]] - [[Nanosecond]] - [[Plant]]   - [[Algae]] (Mentioned only) - [[Star\|Sun]] - [[Swamp]] (Mentioned only) - [[The Force]] |
+| - [[Clothing - Legends\|Clothing]]   - [[Cannom collar - Legends\|Cannom collar]] - [[Ecumenopolis - Legends\|Ecumenopolis]] - [[Foodstuff - Legends\|Foodstuff]] - [[Grav-ball - Legends\|Grav-Ball]] - [[Heptaday]] (First appearance) - [[Language - Legends\|Language]]   - [[Galactic Basic Standard - Legends\|Basic]]   - [[Shyriiwook - Legends\|Shyriiwook]] - [[Limb - Legends\|Limb]] - [[Nanosecond - Legends\|nANOSECOND]] - [[Plant - Legends\|Plant]]   - [[Algae - Legends\|Algaue]] (Mentioned only) - [[Star - Legends\|Sun]] - [[Swamp - Legends\|Swamp]] (Mentioned only) - [[The Force - Legends\|The Force]] |
 | --- |
 
 ## Notes and references

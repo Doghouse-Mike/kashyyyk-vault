@@ -1,15 +1,27 @@
 ---
 title: "Category:Raioballo sector locations"
+aliases:
+  - "Category:Raioballo sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Raioballo_sector_locations"
+revision: 14882076
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - New Territories locations]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Raioballo sector]].
 
-# Raioballo sector locations
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Raioballo_sekt%C3%B6r%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (36)
+## Pages in this category (38)
 
 - [[Alurion]]
 - [[Alurion system]]
@@ -20,6 +32,8 @@ tags:
 - [[Anx Minor - Legends|Anx Minor/Legends]]
 - [[Anx Space]]
 - [[Awalia system]]
+- [[Category - Dantooine system locations|Category:Dantooine system locations]]
+- [[Category - Lah'mu locations|Category:Lah'mu locations]]
 - [[Dantooine system]]
 - [[Dantooine system - Legends|Dantooine system/Legends]]
 - [[Gravlex Med]]

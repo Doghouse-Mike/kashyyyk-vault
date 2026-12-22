@@ -4,8 +4,8 @@ aliases:
   - "Koru Neimoidia/Legends"
   - "Koru"
 source: "https://starwars.fandom.com/wiki/Koru_Neimoidia/Legends"
-revision: 15775094
-archived: 2026-12-02
+revision: 15893820
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Galactic Republic planets]]"

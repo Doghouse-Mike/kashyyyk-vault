@@ -3,8 +3,8 @@ title: "Observatory (Metellos 3)"
 aliases:
   - "Negotiating Room"
 source: "https://starwars.fandom.com/wiki/Observatory_(Metellos_3)"
-revision: 14412894
-archived: 2026-12-02
+revision: 15893630
+archived: 2026-12-21
 categories:
   - "[[Category - Core Worlds structures]]"
   - "[[Category - Legends articles]]"
@@ -39,4 +39,4 @@ With the co-operation of the [[Galactic Republic - Legends|Galactic Republic]], 
 
 ## Notes and references
 
-[^Faraway--Star-Wars-Knights-of-the-Old-Republic-37--1]: [*Star Wars: Knights of the Old Republic #37*](https://www.farawaypress.com/comics/swknights/swkotor37.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160315161520/https://www.farawaypress.com/comics/swknights/swkotor37.html))
+[^Faraway--Star-Wars-Knights-of-the-Old-Republic-37--1]: [*Star Wars: Knights of the Old Republic #37*](https://www.farawaypress.com/comics/swknights/swkotor37.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160315161520/https://www.farawaypress.com/comics/swknights/swkotor37.html))

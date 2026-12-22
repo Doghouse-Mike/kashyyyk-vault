@@ -3,8 +3,8 @@ title: "Imperial Aquatic Garrison"
 aliases:
   - "Sedri aquatic Imperial garrison"
 source: "https://starwars.fandom.com/wiki/Imperial_Aquatic_Garrison"
-revision: 15770899
-archived: 2026-12-02
+revision: 15896193
+archived: 2026-12-21
 categories:
   - "[[Category - Imperial garrisons]]"
   - "[[Category - Legends articles]]"
@@ -29,7 +29,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Galactic Empire - Legends\|Galactic Empire]][^BGS-2] |
 
-The **Imperial Aquatic Garrison** was an [[Galactic Empire - Legends|Imperial]] [[IM-A-761 Oceanic Garrison]] 200 [[Kilometer - Legends|kilometers]] southeast of [[Fitsay]], on the [[Waterworld - Legends|waterworld]] [[Planet - Legends|planet]] of [[Sedri - Legends|Sedri]].
+The **Imperial Aquatic Garrison**, also known as the **Imperial Aquatic Base** or **Imperial Sea Garrison**, was an [[Galactic Empire - Legends|Imperial]] [[IM-A-761 Oceanic Garrison]] 200 [[Kilometer - Legends|kilometers]] southeast of [[Fitsay]], on the [[Waterworld - Legends|waterworld]] [[Planet - Legends|planet]] of [[Sedri - Legends|Sedri]].
 
 ## Characteristics
 
@@ -43,13 +43,9 @@ The structure itself was the typical water-world base, but the [[Sedri - Legends
 
 The Empire lost interest in the planet months after the vanishing of the Golden Sun, abandoning the garrison. Due to the lack of maintenance, the garrison was expected to sink within a year.[^SOTSR-3]
 
-## Behind the scenes
-
-The backcover of [[Battle for the Golden Sun]] names it Imperial Sea Garrison, but it is called Imperial Aquatic Garrison elsewhere.
-
 ## Appearances
 
-- *[[Battle for the Golden Sun]]* (First appearance)
+- *[[Battle for the Golden Sun]]* (First appearance) (First identified as Imperial Aquatic Garrison, Imperial Aquatic Base, Imperial Sea Garrison)
 - "[[The Barani Conspiracy]]" — *[[Secrets of the Sisar Run]]*
 
 ## Sources

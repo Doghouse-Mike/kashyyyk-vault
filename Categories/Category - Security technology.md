@@ -1,15 +1,26 @@
 ---
 title: "Category:Security technology"
+aliases:
+  - "Category:Security technology"
+source: "https://starwars.fandom.com/wiki/Category:Security_technology"
+revision: 12202366
+archived: 2026-12-22
+categories:
+  - "[[Category - Technology by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for technology used for security purposes.
 
-# Security technology
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A3%E1%83%A1%E1%83%90%E1%83%A4%E1%83%A0%E1%83%97%E1%83%AE%E1%83%9D%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:G%C3%BCvenlik_teknolojisi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (178)
+## Pages in this category (192)
 
 - [['Honest stone'|"Honest stone"]]
 - [[15-R]]
@@ -32,6 +43,20 @@ tags:
 - [[Bypass card]]
 - [[Card key]]
 - [[Cardset System]]
+- [[Category - Alarm systems|Category:Alarm systems]]
+- [[Category - Codes|Category:Codes]]
+- [[Category - Encryption technology|Category:Encryption technology]]
+- [[Category - Identification devices|Category:Identification devices]]
+- [[Category - Locking mechanisms|Category:Locking mechanisms]]
+- [[Category - Restraining devices|Category:Restraining devices]]
+- [[Category - Security countermeasures|Category:Security countermeasures]]
+- [[Category - Security droids|Category:Security droids]]
+- [[Category - Security scanners|Category:Security scanners]]
+- [[Category - Security weaponry|Category:Security weaponry]]
+- [[Category - Self-destruct systems|Category:Self-destruct systems]]
+- [[Category - Stunners|Category:Stunners]]
+- [[Category - Surveillance equipment|Category:Surveillance equipment]]
+- [[Category - Weapon sensors|Category:Weapon sensors]]
 - [[Checkpoint gate]]
 - [[Chemical tracer]]
 - [[Chip encoder]]

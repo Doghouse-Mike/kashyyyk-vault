@@ -3,8 +3,8 @@ title: "Observation droid (Clone Wars)/Legends"
 aliases:
   - "Observation droid (Clone Wars)/Legends"
 source: "https://starwars.fandom.com/wiki/Observation_droid_(Clone_Wars)/Legends"
-revision: 15557283
-archived: 2026-12-02
+revision: 15891293
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Probe droid models]]"
@@ -56,6 +56,7 @@ These droids were also used as security by the [[Pyke Syndicate - Legends|Pyke S
 
 ## Appearances
 
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Slaves of the Republic]]" (First appearance)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Deception]]"
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[To Catch a Jedi]]"

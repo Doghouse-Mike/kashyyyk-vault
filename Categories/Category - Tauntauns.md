@@ -1,11 +1,18 @@
 ---
 title: "Category:Tauntauns"
+aliases:
+  - "Category:Tauntauns"
+source: "https://starwars.fandom.com/wiki/Category:Tauntauns"
+revision: 15672914
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual creatures by species]]"
+  - "[[Category - Named creatures]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tauntauns
+For individual [[Tauntaun|tauntauns]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

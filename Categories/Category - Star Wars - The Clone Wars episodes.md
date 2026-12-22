@@ -1,11 +1,27 @@
 ---
 title: "Category:Star Wars: The Clone Wars episodes"
+aliases:
+  - "Category:Star Wars: The Clone Wars episodes"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_The_Clone_Wars_episodes"
+revision: 15569371
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon television episodes]]"
+  - "[[Category - Star Wars - The Clone Wars]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for episodes in *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*. Episodes are listed under the number of the season in which they aired, and in the order that they aired within each season.
 
-# Star Wars: The Clone Wars episodes
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:The_Clone_Wars_(Fernsehserie%29)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Episodios_de_Star_Wars:_The_Clone_Wars)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:%C3%89pisode_de_The_Clone_Wars)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98_(2008%29_(%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%94%E1%83%91%E1%83%98%29)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Epis%C3%B3dios_de_The_Clone_Wars)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars:_Klon_Sava%C5%9Flar%C4%B1_b%C3%B6l%C3%BCmleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

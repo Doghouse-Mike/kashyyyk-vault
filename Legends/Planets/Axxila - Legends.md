@@ -3,8 +3,8 @@ title: "Axxila/Legends"
 aliases:
   - "Axxila/Legends"
 source: "https://starwars.fandom.com/wiki/Axxila/Legends"
-revision: 15794782
-archived: 2026-12-02
+revision: 15890054
+archived: 2026-12-21
 categories:
   - "[[Category - Axxila system locations]]"
   - "[[Category - Ciutric Hegemony planets]]"
@@ -168,7 +168,7 @@ Axxila first appeared in the [[1998]] comic *[[Star Wars - X-Wing Rogue Squadron
 - *[[Star Wars Fandex Deluxe Edition]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 5|*Star Wars: The Official Starships & Vehicles Collection* 5]] [[Welcome On Board|Welcome On Board: Admiral Firmus Piett]]
 - *[[The Complete Star Wars Encyclopedia]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]]
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Welcome On Board|Welcome On Board: General Crix Madine]]
 - *[[The Essential Atlas]]*
 - *[[The Essential Guide to Warfare]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]

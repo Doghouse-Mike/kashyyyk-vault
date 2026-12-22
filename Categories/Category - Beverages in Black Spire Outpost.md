@@ -1,15 +1,31 @@
 ---
 title: "Category:Beverages in Black Spire Outpost"
+aliases:
+  - "Category:Beverages in Black Spire Outpost"
+source: "https://starwars.fandom.com/wiki/Category:Beverages_in_Black_Spire_Outpost"
+revision: 15651647
+archived: 2026-12-21
+categories:
+  - "[[Category - Beverages by location]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Beverages from a variety of cultures that have been available in [[Black Spire Outpost]].
 
-# Beverages in Black Spire Outpost
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%9D%E1%83%A0%E1%83%9E%E1%83%9D%E1%83%A1%E1%83%A2_%E1%83%A8%E1%83%90%E1%83%95%E1%83%98_%E1%83%A8%E1%83%9E%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A1%E1%83%9B%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+
+- Related categories:
+- [[Category - Batuu dining establishments|Batuu dining establishments]]
+- [[Category - Batuuan food|Batuuan food]]
+- [[Category - Food in Black Spire Outpost|Food in Black Spire Outpost]]
+- [[Category - The Official Black Spire Outpost Cookbook recipes|The Official Black Spire Outpost Cookbook recipes]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (102)
+## Pages in this category (103)
 
 - [[Akivan Tea]]
 - [[Alderaanian Fizz]]
@@ -35,6 +51,7 @@ tags:
 - [[Broadberry Meadow (beverage)]]
 - [[Caf]]
 - [[Carbon Freeze]]
+- [[Category - Beverages at Jat Kaa's Coolers|Category:Beverages at Jat Kaa's Coolers]]
 - [[Celto Slush]]
 - [[Cliff Dweller]]
 - [[Cold Brew Black Caf]]

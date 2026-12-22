@@ -5,8 +5,8 @@ aliases:
   - "Star Wars The Clone Wars Magazine"
   - "Star Wars: The Clone Wars Comic UK"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Comic"
-revision: 15634573
-archived: 2026-12-03
+revision: 15901360
+archived: 2026-12-21
 categories:
   - "[[Category - Comic reprint magazines]]"
   - "[[Category - Titan Magazines products]]"
@@ -532,12 +532,12 @@ Issue #20\
 Issue #21\
 [[January]] [[2007]]
 
-![Issue #22 February 2007|185](https://static.wikia.nocookie.net/starwars/images/4/47/Placeholder.png/revision/latest/scale-to-width-down/800)
+![Issue #22 February 2007|185](https://static.wikia.nocookie.net/starwars/images/5/50/SWComic_422.jpg/revision/latest/scale-to-width-down/800)
 
 Issue #22\
 [[February]] [[2007]]
 
-![Issue #23 March 2007|185](https://static.wikia.nocookie.net/starwars/images/4/47/Placeholder.png/revision/latest/scale-to-width-down/800)
+![Issue #23 March 2007|185](https://static.wikia.nocookie.net/starwars/images/d/df/SWComic_423.png/revision/latest/scale-to-width-down/800)
 
 Issue #23\
 [[March]] [[2007]]
@@ -911,22 +911,22 @@ Issue #44\
 Issue #45\
 [[April 4]], [[2013]]
 
-![Issue #46 May 2, 2013|185](https://static.wikia.nocookie.net/starwars/images/4/47/Placeholder.png/revision/latest/scale-to-width-down/800)
+[SWtCW Comic 46.png](https://starwars.fandom.com/wiki/Special:Upload?wpDestFile=SWtCW+Comic+46.png)
 
 Issue #46\
 [[May 2]], [[2013]]
 
-![Issue #47 May 30, 2013|100](https://static.wikia.nocookie.net/starwars/images/e/ee/SWtCW_Comic_47.jpg/revision/latest/scale-to-width-down/800)
+![Issue #47 May 30, 2013|185](https://static.wikia.nocookie.net/starwars/images/e/ee/SWtCW_Comic_47.jpg/revision/latest/scale-to-width-down/800)
 
 Issue #47\
 [[May 30]], [[2013]]
 
-![Issue #48 June 27, 2013|100](https://static.wikia.nocookie.net/starwars/images/8/8a/SWtCW_Comic_48.jpg/revision/latest/scale-to-width-down/800)
+![Issue #48 June 27, 2013|185](https://static.wikia.nocookie.net/starwars/images/8/8a/SWtCW_Comic_48.jpg/revision/latest/scale-to-width-down/800)
 
 Issue #48\
 [[June 27]], [[2013]]
 
-![Issue #49 July 25, 2013|100](https://static.wikia.nocookie.net/starwars/images/d/d1/SWtCW_Comic_49.jpg/revision/latest/scale-to-width-down/800)
+![Issue #49 July 25, 2013|185](https://static.wikia.nocookie.net/starwars/images/d/d1/SWtCW_Comic_49.jpg/revision/latest/scale-to-width-down/800)
 
 Issue #49\
 [[July 25]], [[2013]]
@@ -1062,4 +1062,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Star_Wars_Comic_UK)
 
 - Related categories:
-- Star Wars Comic issues
+- [[Category - Star Wars Comic issues|Star Wars Comic issues]]

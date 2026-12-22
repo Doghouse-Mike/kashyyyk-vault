@@ -1,11 +1,17 @@
 ---
 title: "Category:Novachez family"
+aliases:
+  - "Category:Novachez family"
+source: "https://starwars.fandom.com/wiki/Category:Novachez_family"
+revision: 10200582
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Novachez family
+Category for the [[Novachez family]] members.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

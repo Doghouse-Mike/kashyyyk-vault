@@ -3,8 +3,8 @@ title: "Nightsister Sith witch"
 aliases:
   - "Nightsister Sith Witch"
 source: "https://starwars.fandom.com/wiki/Nightsister_Sith_witch"
-revision: 15782439
-archived: 2026-12-02
+revision: 15891956
+archived: 2026-12-21
 categories:
   - "[[Category - Dark side adepts]]"
   - "[[Category - Legends articles]]"
@@ -44,6 +44,7 @@ This character from [[Universe (Star Wars Miniatures)|*Star Wars Miniatures: Uni
 ## Sources
 
 - *[[The Art of Star Wars Episode I - The Phantom Menace|The Art of Star Wars Episode I: The Phantom Menace]]*
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - ![Swminatures-mini|75](https://static.wikia.nocookie.net/starwars/images/a/aa/Swminatures-mini.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars Miniatures]]* — [[Universe (Star Wars Miniatures)|*Universe*]] Pack: [Nightsister Sith Witch](https://www.rebelscum.com/SWminiUH39witch.asp)

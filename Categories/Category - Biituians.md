@@ -1,11 +1,21 @@
 ---
 title: "Category:Biituians"
+aliases:
+  - "Category:Biituians"
+source: "https://starwars.fandom.com/wiki/Category:Biituians"
+revision: 11966857
+archived: 2026-12-21
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Biituian]] individuals.
 
-# Biituians
+In other languages
+
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Biituians)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

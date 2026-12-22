@@ -1,11 +1,19 @@
 ---
 title: "Category:Nharwaak military units"
+aliases:
+  - "Category:Nharwaak military units"
+source: "https://starwars.fandom.com/wiki/Category:Nharwaak_military_units"
+revision: 14106475
+archived: 2026-12-22
+categories:
+  - "[[Category - Military units by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Nharwaak military units
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Nharwaak_askeri_birimleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

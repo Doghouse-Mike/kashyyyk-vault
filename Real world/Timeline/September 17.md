@@ -3,8 +3,8 @@ title: "September 17"
 aliases:
   - "Sep 17"
 source: "https://starwars.fandom.com/wiki/September_17"
-revision: 15696790
-archived: 2026-12-03
+revision: 15901195
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -16,7 +16,7 @@ tags:
 - [[1940s#1945|1945]] – [[Bruce Spence]] is born.[^Bruce-Spence-1]
 - [[1950s#1955|1955]][^Charles-Martinet-year-2] – [[Charles Martinet]] is born.[^Charles-Martinet-day-3]
 - [[1985]] – [[Star Wars (1977) 102|*Star Wars* 102]] published.
-- [[1997]] – [[Tales of the Jedi – The Fall of the Sith Empire 4|*Tales of the Jedi – The Fall of the Sith Empire* 4]] published.
+- [[1997]] – [[Tales of the Jedi – The Fall of the Sith Empire 4|*Tales of the Jedi – The Fall of the Sith Empire* 4]] published.[^Dark-Horse-4]
 - [[2003]] – Filming for [[Star Wars - Episode III Revenge of the Sith|*Revenge of the Sith*]] finishes.
 - [[2008]] – *[[Star Wars - Luke Skywalker, Last Hope for the Galaxy|Star Wars: Luke Skywalker, Last Hope for the Galaxy]]* published.
 - 2008 – [[Knights of the Old Republic 33|*Knights of the Old Republic* 33]] published.
@@ -34,6 +34,7 @@ tags:
 [^Bruce-Spence-1]: *[[This Week! in Star Wars]]* [The Mandalorian Trailer, Tales from the Galaxy's Edge Updates, and More!](https://www.youtube.com/watch?v=aiAduF3PI8E) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200918095113/https://www.youtube.com/watch?v=aiAduF3PI8E))
 [^Charles-Martinet-year-2]: Charles Martinet ([@CharlesMartinet](https://twitter.com/CharlesMartinet)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/CharlesMartinet/status/1309426909621649408)) ([backup link](https://web.archive.org/web/20200925095356/https://twitter.com/CharlesMartinet/status/1309426909621649408))
 [^Charles-Martinet-day-3]: Charles Martinet ([@CharlesMartinet](https://twitter.com/CharlesMartinet)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/CharlesMartinet/status/1306890610910154759)) ([backup link](https://web.archive.org/web/20200918093951/https://twitter.com/CharlesMartinet/status/1306890610910154759))
+[^Dark-Horse-4]: [Dark Horse Comics: *The Fall of the Sith Empire* #4](https://www.darkhorse.com/Comics/95-302/Star-Wars-Tales-of-the-Jedi---The-Fall-of-the-Sith-Empire-4-of-5) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102113038/https://www.darkhorse.com/Comics/95-302/Star-Wars-Tales-of-the-Jedi---The-Fall-of-the-Sith-Empire-4-of-5))
 
 ## External links
 

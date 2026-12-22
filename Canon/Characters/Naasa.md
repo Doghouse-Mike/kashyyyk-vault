@@ -1,8 +1,8 @@
 ---
 title: "Naasa"
 source: "https://starwars.fandom.com/wiki/Naasa"
-revision: 15816925
-archived: 2026-12-02
+revision: 15888076
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -141,13 +141,13 @@ Naasa's costume was designed by Jennifer Bryan.
 
 Naasa first appeared and was identified in "[[Destiny (The Acolyte)|Destiny]],"[^Destiny-4] the third episode of the live-action television series *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]*, which aired on [[Disney+]] on [[June 11]], [[2024]].[^Announcement-11] Prior to the release of the episode, the character was first revealed in a trailer for the show released on [[May 18]], 2024.[^Trailer-12]
 
-[[Jake Lunt Davies]] designed the character,[^Cordioli-13] producing a concept art sketch titled "Coven Elder,"[^ArtOf-14] and [[Nicolas Ferrard]] built[^Cordioli-13] and mechanised the animatronic mask, which was then sculpted by [[Stefano Cordioli]], molded by [[Kenny Wilson]] and his crew, and painted by [[Henrik Svensson]]. [[Sherri Hazzard]] carried out the fabrication, and [[Jodi Corpe]] and her crew were responsible for the character's hair. Naasa's mask was puppeteered by [[Matt Denton]] and [[Claire Roi Harvey]] with [[Derek Arnold]] as CFX coordinator and [[Colin Purves]] as dep. Harvey also provided the character's dialogue on set.[^Harvey-15]
+[[Jake Lunt Davies]] designed the character,[^Cordioli-13] producing a concept art sketch titled "Coven Elder,"[^ArtOf-14] and [[Nicolas Ferrard]] built[^Cordioli-13] and mechanised the animatronic mask, which was then sculpted by [[Stefano Cordioli]], molded by [[Kenny Wilson]] and his crew, and painted by [[Henrik Svensson]].[^Harvey-15] The mask was Ferrard's first featured build.[^Wookieepedia-16] [[Sherri Hazzard]] carried out the fabrication, and [[Jodi Corpe]] and her crew were responsible for the character's hair. Naasa's mask was puppeteered by [[Matt Denton]] and [[Claire Roi Harvey]] with [[Derek Arnold]] as CFX coordinator and [[Colin Purves]] as dep. Harvey also provided the character's dialogue on set.[^Harvey-15]
 
-The character was physically portrayed by [[Barbara Fadden]][^Destiny-4] and voiced by [[Shelby Young]].[^Twitter-16] Ferrard described her as one of the most fun and challenging creatures he had worked on,[^Ferrard-10] and Harvey claimed that she had been a joy to puppeteer and was especially pleased to puppeteer a witch.[^Harvey-15]
+The character was physically portrayed by [[Barbara Fadden]][^Destiny-4] and voiced by [[Shelby Young]].[^Twitter-17] Ferrard described her as one of the most fun and challenging creatures he had worked on,[^Ferrard-10] and Harvey claimed that she had been a joy to puppeteer and was especially pleased to puppeteer a witch.[^Harvey-15] Arnold had asked Harvey to puppeteer the character, which was her first time delivering dialogue and lip sync on set for a female creature and her first time working with Fadden.[^Wookieepedia-16]
 
 ### Costume
 
-Naasa's outfit was designed by costume designer [[Jennifer Bryan]], and three separate costume design concepts were produced by [[Eleanor Barlow]] in [[2022]]: one showing her in her full purple and gold robes, one showing her in simpler mauve garments, and one showing her with her arm in a sling.[^Artstation-17] The coven's outfits were made from nine hundred meters of raw fabric that was initially more of a bright fuchsia before being meticulously dyed to a royal purple according to Bryan.[^Trivia-18] The interior scenes on Brendok were filmed at [[Shinfield Studios]],[^Location-19] [England](https://en.wikipedia.org/wiki/England).[^Julian-Foddy-20]
+Naasa's outfit was designed by costume designer [[Jennifer Bryan]], and three separate costume design concepts were produced by [[Eleanor Barlow]] in [[2022]]: one showing her in her full purple and gold robes, one showing her in simpler mauve garments, and one showing her with her arm in a sling.[^Artstation-18] The coven's outfits were made from nine hundred meters of raw fabric that was initially more of a bright fuchsia before being meticulously dyed to a royal purple according to Bryan.[^Trivia-19] The interior scenes on Brendok were filmed at [[Shinfield Studios]],[^Location-20] [England](https://en.wikipedia.org/wiki/England).[^Julian-Foddy-21]
 
 ### Concept art galleries
 
@@ -158,17 +158,17 @@ Naasa's outfit was designed by costume designer [[Jennifer Bryan]], and three se
 
 Concept art
 
-![Costume concept by Eleanor Barlow[17|185](https://static.wikia.nocookie.net/starwars/images/e/e2/Naasa-RobeConcept-ArtStation.jpg/revision/latest/scale-to-width-down/800)
+![Costume concept by Eleanor Barlow[18|185](https://static.wikia.nocookie.net/starwars/images/e/e2/Naasa-RobeConcept-ArtStation.jpg/revision/latest/scale-to-width-down/800)
 
-Costume concept by [[Eleanor Barlow]][^Artstation-17]
+Costume concept by [[Eleanor Barlow]][^Artstation-18]
 
-![Costume concept, Eleanor Barlow[17|185](https://static.wikia.nocookie.net/starwars/images/3/34/Naasa-SimpleConcept-ArtStation.jpg/revision/latest/scale-to-width-down/800)
+![Costume concept, Eleanor Barlow[18|185](https://static.wikia.nocookie.net/starwars/images/3/34/Naasa-SimpleConcept-ArtStation.jpg/revision/latest/scale-to-width-down/800)
 
-Costume concept, Eleanor Barlow[^Artstation-17]
+Costume concept, Eleanor Barlow[^Artstation-18]
 
-![Costume concept, Eleanor Barlow[17|185](https://static.wikia.nocookie.net/starwars/images/e/e1/Naasa-SlingConcept-Artstation.jpg/revision/latest/scale-to-width-down/800)
+![Costume concept, Eleanor Barlow[18|185](https://static.wikia.nocookie.net/starwars/images/e/e1/Naasa-SlingConcept-Artstation.jpg/revision/latest/scale-to-width-down/800)
 
-Costume concept, Eleanor Barlow[^Artstation-17]
+Costume concept, Eleanor Barlow[^Artstation-18]
 
 ![Coven Elder Concept Art, Jake Lunt Davies[14|185](https://static.wikia.nocookie.net/starwars/images/5/54/JakeLuntDavies-CovenElder-ArtOfTheAcolyte.png/revision/latest/scale-to-width-down/800)
 
@@ -179,26 +179,26 @@ Coven Elder Concept Art, [[Jake Lunt Davies]][^ArtOf-14]
 
 In-progress artwork
 
-![In-progress sculpt by Stefano Cordioli[21|185](https://static.wikia.nocookie.net/starwars/images/0/01/NaasaScuplt1-StefanoCordioli-Instagram.png/revision/latest/scale-to-width-down/800)
+![In-progress sculpt by Stefano Cordioli[22|185](https://static.wikia.nocookie.net/starwars/images/0/01/NaasaScuplt1-StefanoCordioli-Instagram.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> In-progress sculpt by Stefano Cordioli[21
+> In-progress sculpt by Stefano Cordioli[22
 
-In-progress sculpt by [[Stefano Cordioli]][^Sculpt-21]
+In-progress sculpt by [[Stefano Cordioli]][^Sculpt-22]
 
-![In-progress sculpt by Stefano Cordioli[21|185](https://static.wikia.nocookie.net/starwars/images/0/00/NaasaScuplt2-StefanoCordioli-Instagram.png/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> In-progress sculpt by Stefano Cordioli[21
-
-In-progress sculpt by Stefano Cordioli[^Sculpt-21]
-
-![In-progress sculpt by Stefano Cordioli[21|185](https://static.wikia.nocookie.net/starwars/images/7/7b/NaasaScuplt3-StefanoCordioli-Instagram.png/revision/latest/scale-to-width-down/800)
+![In-progress sculpt by Stefano Cordioli[22|185](https://static.wikia.nocookie.net/starwars/images/0/00/NaasaScuplt2-StefanoCordioli-Instagram.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> In-progress sculpt by Stefano Cordioli[21
+> In-progress sculpt by Stefano Cordioli[22
 
-In-progress sculpt by Stefano Cordioli[^Sculpt-21]
+In-progress sculpt by Stefano Cordioli[^Sculpt-22]
+
+![In-progress sculpt by Stefano Cordioli[22|185](https://static.wikia.nocookie.net/starwars/images/7/7b/NaasaScuplt3-StefanoCordioli-Instagram.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> In-progress sculpt by Stefano Cordioli[22
+
+In-progress sculpt by Stefano Cordioli[^Sculpt-22]
 
 ![In-progress sculpt by Stefano Cordioli[14|185](https://static.wikia.nocookie.net/starwars/images/9/92/StefanoCordioli-CovenElderFront-ArtOfTheAcolyte.png/revision/latest/scale-to-width-down/800)
 
@@ -207,12 +207,12 @@ In-progress sculpt by Stefano Cordioli[^Sculpt-21]
 
 In-progress sculpt by Stefano Cordioli[^ArtOf-14]
 
-![In-progress sculpt by Stefano Cordioli[21|185](https://static.wikia.nocookie.net/starwars/images/7/76/NaasaScuplt4-StefanoCordioli-Instagram.png/revision/latest/scale-to-width-down/800)
+![In-progress sculpt by Stefano Cordioli[22|185](https://static.wikia.nocookie.net/starwars/images/7/76/NaasaScuplt4-StefanoCordioli-Instagram.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> In-progress sculpt by Stefano Cordioli[21
+> In-progress sculpt by Stefano Cordioli[22
 
-In-progress sculpt by Stefano Cordioli[^Sculpt-21]
+In-progress sculpt by Stefano Cordioli[^Sculpt-22]
 
 ![In-progress sculpt by Stefano Cordioli[14|185](https://static.wikia.nocookie.net/starwars/images/8/86/StefanoCordioli-CovenElderSide-ArtOfTheAcolyte.png/revision/latest/scale-to-width-down/800)
 
@@ -221,12 +221,12 @@ In-progress sculpt by Stefano Cordioli[^Sculpt-21]
 
 In-progress sculpt by Stefano Cordioli[^ArtOf-14]
 
-![In-progress sculpt by Stefano Cordioli[21|185](https://static.wikia.nocookie.net/starwars/images/b/bf/NaasaScuplt5-StefanoCordioli-Instagram.png/revision/latest/scale-to-width-down/800)
+![In-progress sculpt by Stefano Cordioli[22|185](https://static.wikia.nocookie.net/starwars/images/b/bf/NaasaScuplt5-StefanoCordioli-Instagram.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> In-progress sculpt by Stefano Cordioli[21
+> In-progress sculpt by Stefano Cordioli[22
 
-In-progress sculpt by Stefano Cordioli[^Sculpt-21]
+In-progress sculpt by Stefano Cordioli[^Sculpt-22]
 
 |  |
 | --- |
@@ -275,12 +275,17 @@ In-progress sculpt by Stefano Cordioli[^Sculpt-21]
 [^Cordioli-13]: [[Stefano Cordioli]] ([@stef\_cordioli](https://instagram.com/stef_cordioli)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/C85LaPZKt81) on [[July 1]], [[2024]]): "Another character I had the pleasure to sculpt for #theacolyte. Designed by @jakeluntdavies. The head is fully animatronic, built by @obviouslycookies that crushed it as always. Animatronic Supervisor @hoegengustav. The animatronic head was Worn by Barbara Fadden, on set dialogue puppeteered by @claireroiharvey and Matt D on eyes and brow :). Thanks so much 🙏 Hopefully in the future ill be able to post the work in progress. #disney #disneyplus #starwarsitalia #starwars #theacolyte #creatures #creaturecantina #osha #andor #conceptdesign #scifi" ([backup link](https://megalodon.jp/2026-1031-1942-02/https://www.instagram.com:443/p/C85LaPZKt81)) (screenshot)
 [^ArtOf-14]: *[[The Art of Star Wars - The Acolyte|The Art of Star Wars: The Acolyte]]*
 [^Harvey-15]: [[Claire Roi Harvey]] ([@claireroiharvey](https://instagram.com/claireroiharvey)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/C_U5ZqMoze9) on [[August 31]], [[2024]]): "Had to give this beautiful creature from #theacolyte a spot on the grid… A joy to puppeteer her on set with @mantisrobot (with @nimloc being the best dep ever) and of COURSE epic suit performer and golden human Barbara Fadden absolutely nailing Elder Naasa from the inside. Not an easy feat! I was stoked to have been asked to puppeteer a witch 🧹(as I’m sure you can imagine 😉 @canadianderek ) \*flies off into the night\*Shout out to all of the epic Witches of Brendok for the on set compliments, curiousity about animatronics/puppetry, and the big supportive sister vibes on set ✌️ special mention: our brilliant director Kogonada for having such trust in the performance team for this creature. All of these characters take big teams of folks from Neal Scanlans team to bring to the screen 🧹 ✨ FOLLOW THEM ALL ✨ 🧹 Practical animatronic suit performance by THE Barbara Fadden Puppeteered by @claireroiharvey and @mantisrobot ( & @nimloc) Mechanised by the brilliant @obviouslycookies On set dialogue @claireroiharvey CFX coordinator @canadianderek sculpted by @stef\_cordioli painted by @hensvensson Moulded by Kenny Wilson and his crew Fabrication by Sherri Hazzard Hair by @jodicorpe and her crew ADR @shelbyhyoung #cfx #animatronics #practicaleffects #animatronic #creature #theacolyte #puppetry #puppeteer #starwarscreatures #mtfbwy #creatureeffects #witchesofbrendok" ([backup link](https://megalodon.jp/2026-1021-0010-27/https://www.instagram.com:443/p/C_U5ZqMoze9)) (screenshots 1, 2, 3)
-[^Twitter-16]: [[Shelby Young]] ([@shelby\_young](https://twitter.com/shelby_young)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/shelby_young/status/1801405642273603858)): "so grateful to have lent my voice to elder naasa #theacolyte" ([backup link](https://web.archive.org/web/20240614000548/https://twitter.com/shelby_young/status/1801405642273603858))
-[^Artstation-17]: [[Eleanor Barlow]] ([@ebarlow](https://www.artstation.com/ebarlow)) on [ArtStation](https://www.artstation.com): [Force Witch Elder Illustrations for Acolyte, S1. Costume Design by Jennifer Bryan](https://ebarlow.artstation.com/projects/XJe9nY) ([backup link](https://web.archive.org/web/20250508143513/https://ebarlow.artstation.com/projects/XJe9nY))
-[^Trivia-18]: ["Destiny" Trivia Gallery | The Acolyte](https://www.starwars.com/destiny-trivia-gallery-the-acolyte) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240612162955/https://www.starwars.com/destiny-trivia-gallery-the-acolyte)) (Slide 2)
-[^Location-19]: ![Lucasfilm|50](https://static.wikia.nocookie.net/starwars/images/a/a8/Lucasfilm.svg/revision/latest) [Lucasfilm on Location: *The Acolyte*](https://www.lucasfilm.com/news/lucasfilm-on-location-the-acolyte) on [[Lucasfilm]]'s [official website](https://www.lucasfilm.com) ([backup link](https://web.archive.org/web/20240815235950/https://www.lucasfilm.com/news/lucasfilm-on-location-the-acolyte))
-[^Julian-Foddy-20]: ![Lucasfilm|50](https://static.wikia.nocookie.net/starwars/images/a/a8/Lucasfilm.svg/revision/latest) [*The Acolyte* Visual Effects Supervisor Julian Foddy](https://www.lucasfilm.com/news/julian-foddy-acolyte) on [[Lucasfilm]]'s [official website](https://www.lucasfilm.com) ([backup link](https://web.archive.org/web/20240801033110/https://www.lucasfilm.com/news/julian-foddy-acolyte))
-[^Sculpt-21]: [[Stefano Cordioli]] ([@stef\_cordioli](https://instagram.com/stef_cordioli)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/C_iRGM7KvXi) on [[September 5]], [[2024]]): "Clay sculpting for the Witch in the Acolyte. Based on a sketch by @jakeluntdavies. The sculpt was for a pull over Animatronic mask made by @obviouslycookies" ([backup link](https://megalodon.jp/2026-1020-2008-55/https://www.instagram.com:443/p/C_iRGM7KvXi)) (screenshot)
+[^Wookieepedia-16]: [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
+[^Twitter-17]: [[Shelby Young]] ([@shelby\_young](https://twitter.com/shelby_young)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/shelby_young/status/1801405642273603858)): "so grateful to have lent my voice to elder naasa #theacolyte" ([backup link](https://web.archive.org/web/20240614000548/https://twitter.com/shelby_young/status/1801405642273603858))
+[^Artstation-18]: [[Eleanor Barlow]] ([@ebarlow](https://www.artstation.com/ebarlow)) on [ArtStation](https://www.artstation.com): [Force Witch Elder Illustrations for Acolyte, S1. Costume Design by Jennifer Bryan](https://ebarlow.artstation.com/projects/XJe9nY) ([backup link](https://web.archive.org/web/20250508143513/https://ebarlow.artstation.com/projects/XJe9nY))
+[^Trivia-19]: ["Destiny" Trivia Gallery | The Acolyte](https://www.starwars.com/destiny-trivia-gallery-the-acolyte) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240612162955/https://www.starwars.com/destiny-trivia-gallery-the-acolyte)) (Slide 2)
+[^Location-20]: ![Lucasfilm|50](https://static.wikia.nocookie.net/starwars/images/a/a8/Lucasfilm.svg/revision/latest) [Lucasfilm on Location: *The Acolyte*](https://www.lucasfilm.com/news/lucasfilm-on-location-the-acolyte) on [[Lucasfilm]]'s [official website](https://www.lucasfilm.com) ([backup link](https://web.archive.org/web/20240815235950/https://www.lucasfilm.com/news/lucasfilm-on-location-the-acolyte))
+[^Julian-Foddy-21]: ![Lucasfilm|50](https://static.wikia.nocookie.net/starwars/images/a/a8/Lucasfilm.svg/revision/latest) [*The Acolyte* Visual Effects Supervisor Julian Foddy](https://www.lucasfilm.com/news/julian-foddy-acolyte) on [[Lucasfilm]]'s [official website](https://www.lucasfilm.com) ([backup link](https://web.archive.org/web/20240801033110/https://www.lucasfilm.com/news/julian-foddy-acolyte))
+[^Sculpt-22]: [[Stefano Cordioli]] ([@stef\_cordioli](https://instagram.com/stef_cordioli)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/C_iRGM7KvXi) on [[September 5]], [[2024]]): "Clay sculpting for the Witch in the Acolyte. Based on a sketch by @jakeluntdavies. The sculpt was for a pull over Animatronic mask made by @obviouslycookies" ([backup link](https://megalodon.jp/2026-1020-2008-55/https://www.instagram.com:443/p/C_iRGM7KvXi)) (screenshot)
+
+## External links
+
+- [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
 
 In other languages
 

@@ -3,8 +3,8 @@ title: "Alternative Aurebesh numerals"
 aliases:
   - "Tech numbers"
 source: "https://starwars.fandom.com/wiki/Alternative_Aurebesh_numerals"
-revision: 15799973
-archived: 2026-12-02
+revision: 15895703
+archived: 2026-12-21
 categories:
   - "[[Category - Aurebesh]]"
   - "[[Category - Canon articles]]"
@@ -203,7 +203,7 @@ Alternative numerals were used on the cockpit monitor of an [[All Terrain Reconn
 
 An [[Ace of Staves]] card that [[Colonel]] [[Ward]] gave to Din Djarin, featuring a representation of [[Commanding officer|Commander]] [[Janu Coin]], a wanted [[Galactic Empire|Imperial]] war criminal; said "ISB-624," using alternative numerals.[^MaG-2]
 
-When Djarin powdered up a droid gunrunner's [[TR-TL3 Terrapin-class bulk tanker|Turtle Tanker]] on [[Nal Hutta]], random alternative numerals appeared on the the cockpit monitor.[^MaG-2]
+When Djarin powdered up a droid gunrunner's [[TR-TL3 Terrapin-class bulk tanker|Turtle Tanker]] on [[Nal Hutta]], alternative numerals appeared on two of the cockpit monitors, one of which contained the numbers "3092793910."[^MaG-2]
 
 The meny listed on the sign atop [[Hugo's Grubs]], a [[Food pod|food truck]] run by [[Hugo Durant]] on the [[Shakari|moon of Shakari]], used alternative numerals. It read:[^MaG-2]
 
@@ -271,7 +271,7 @@ Costume concept art by [[Glyn Dillon]] in the behind-the-scenes book *[[The Art 
 ## Notes and references
 
 | [^TLJ-1]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
-[^MaG-2]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
+[^MaG-2]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]* (Note that while the numerals on the second monitor in the [[TR-TL3 Terrapin-class bulk tanker|Turtle Tanker]] [[Cockpit|cockpit]] are provided, most of the numerals on the *first* monitor are too blurry to read.)
 [^VD-3]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
 [^Kenobi4-4]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part IV]]"
 [^Welcome-to-the-Rebellion-5]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Welcome to the Rebellion]]"

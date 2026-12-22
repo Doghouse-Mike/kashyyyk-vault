@@ -1,11 +1,16 @@
 ---
 title: "Category:Rieve costumes"
+aliases:
+  - "Category:Rieve costumes"
+source: "https://starwars.fandom.com/wiki/Category:Rieve_costumes"
+revision: 14555982
+archived: 2026-12-22
+categories:
+  - "[[Category - Hunters of the Outer Rim costumes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rieve costumes
+This category is for [[Clothing|costumes]] worn by [[Rieve]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "SuperNova II power core"
 source: "https://starwars.fandom.com/wiki/SuperNova_II_power_core"
-revision: 15054528
-archived: 2026-12-03
+revision: 15901618
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Quadex products]]"
@@ -40,3 +40,7 @@ The SuperNova II power core was first mentioned in [[No Disintegrations (Fantasy
 
 [^NoDisintegrations-1]: [[No Disintegrations (Fantasy Flight Games)|*No Disintegrations*]]
 [^A-Fistful-of-Credits-2]: [A Fistful of Credits](https://web.archive.org/web/20180828203010/https://www.fantasyflightgames.com/en/news/2017/2/2/a-fistful-of-credits) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com)  ([original link](https://www.fantasyflightgames.com/en/news/2017/2/2/a-fistful-of-credits) is obsolete)
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%8E%E3%83%B4%E3%82%A1II%E3%83%91%E3%83%AF%E3%83%BC%E3%83%BB%E3%82%B3%E3%82%A2)

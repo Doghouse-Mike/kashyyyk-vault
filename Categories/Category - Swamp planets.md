@@ -1,15 +1,27 @@
 ---
 title: "Category:Swamp planets"
+aliases:
+  - "Category:Swamp planets"
+source: "https://starwars.fandom.com/wiki/Category:Swamp_planets"
+revision: 14719617
+archived: 2026-12-22
+categories:
+  - "[[Category - Swamp astronomical objects]]"
+  - "[[Category - Terrestrial planets]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] predominantly covered by [[Swamp|swamps]].
 
-# Swamp planets
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AD%E1%83%90%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Batakl%C4%B1k_gezegenler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (113)
+## Pages in this category (114)
 
 - [[Ab Dalis]]
 - [[Abraxin]]
@@ -85,6 +97,7 @@ tags:
 - [[Nettani]]
 - [[Nim Drovis]]
 - [[Numidian Prime]]
+- [[Ooo-sek]]
 - [[Oshetti IV]]
 - [[Ossel II]]
 - [[Parcelus Minor - Legends|Parcelus Minor/Legends]]

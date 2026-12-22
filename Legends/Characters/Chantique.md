@@ -3,8 +3,8 @@ title: "Chantique"
 aliases:
   - "Kessarah"
 source: "https://starwars.fandom.com/wiki/Chantique"
-revision: 15647751
-archived: 2026-12-02
+revision: 15893546
+archived: 2026-12-21
 categories:
   - "[[Category - Crucible members]]"
   - "[[Category - Enslaved individuals]]"
@@ -342,13 +342,13 @@ In the original print of [[Knights of the Old Republic 44|*Knights of the Old Re
 [^KOTOR-16-10]: [[Knights of the Old Republic 16|*Knights of the Old Republic* 16]]
 [^KOTOR-40-11]: [[Knights of the Old Republic 40|*Knights of the Old Republic* 40]]
 [^Reaping1-12]: [[Knights of the Old Republic 43|*Knights of the Old Republic* 43]]
-[^JJM-50-13]: [*Star Wars: Knights of the Old Republic #50*](https://www.farawaypress.com/comics/swknights/swkotor50.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211014324/https://www.farawaypress.com/comics/swknights/swkotor50.html))
+[^JJM-50-13]: [*Star Wars: Knights of the Old Republic #50*](https://www.farawaypress.com/comics/swknights/swkotor50.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211014324/https://www.farawaypress.com/comics/swknights/swkotor50.html))
 [^KOTOR-42-14]: [[Knights of the Old Republic 42|*Knights of the Old Republic* 42]]
 [^KOTOR-49-15]: [[Knights of the Old Republic 49|*Knights of the Old Republic* 49]]
 [^KOTOR-11-16]: [[Knights of the Old Republic 11|*Knights of the Old Republic* 11]]
-[^JJM-46-17]: [*Star Wars: Knights of the Old Republic #46*](https://www.farawaypress.com/comics/swknights/swkotor46.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211193525/https://www.farawaypress.com/comics/swknights/swkotor46.html))
-[^JJM-41-18]: [*Star Wars: Knights of the Old Republic #41*](https://www.farawaypress.com/comics/swknights/swkotor41.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150222132757/https://www.farawaypress.com/comics/swknights/swkotor41.html))
-[^JJM-44-19]: [*Star Wars: Knights of the Old Republic #44*](https://www.farawaypress.com/comics/swknights/swkotor44.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922103012/https://www.farawaypress.com/comics/swknights/swkotor44.html))
+[^JJM-46-17]: [*Star Wars: Knights of the Old Republic #46*](https://www.farawaypress.com/comics/swknights/swkotor46.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211193525/https://www.farawaypress.com/comics/swknights/swkotor46.html))
+[^JJM-41-18]: [*Star Wars: Knights of the Old Republic #41*](https://www.farawaypress.com/comics/swknights/swkotor41.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150222132757/https://www.farawaypress.com/comics/swknights/swkotor41.html))
+[^JJM-44-19]: [*Star Wars: Knights of the Old Republic #44*](https://www.farawaypress.com/comics/swknights/swkotor44.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922103012/https://www.farawaypress.com/comics/swknights/swkotor44.html))
 
 In other languages
 

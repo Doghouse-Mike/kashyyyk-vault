@@ -1,8 +1,8 @@
 ---
 title: "Nida Korsin"
 source: "https://starwars.fandom.com/wiki/Nida_Korsin"
-revision: 15782359
-archived: 2026-12-02
+revision: 15893660
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Grand Lords]]"
@@ -150,7 +150,7 @@ Nida Korsin was first mentioned in *[[Lost Tribe of the Sith - Paragon|Lost Trib
 [^purgatory-5]: *[[Lost Tribe of the Sith - Purgatory|Lost Tribe of the Sith: Purgatory]]*
 [^pantheon-6]: *[[Lost Tribe of the Sith - Pantheon|Lost Tribe of the Sith: Pantheon]]*
 [^secrets-7]: *[[Lost Tribe of the Sith - Secrets|Lost Tribe of the Sith: Secrets]]*
-[^Farawaypress-8]: [*Star Wars: Lost Tribe of the Sith Part 5: Purgatory*](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith5.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922182136/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith5.html))
+[^Farawaypress-8]: [*Star Wars: Lost Tribe of the Sith Part 5: Purgatory*](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith5.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922182136/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith5.html))
 [^skyborn-9]: *[[Lost Tribe of the Sith - Skyborn|Lost Tribe of the Sith: Skyborn]]*
 [^sentinel-10]: *[[Lost Tribe of the Sith - Sentinel|Lost Tribe of the Sith: Sentinel]]*
 

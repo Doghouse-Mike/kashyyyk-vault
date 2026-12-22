@@ -1,8 +1,8 @@
 ---
 title: "Dark Horse Comics 8"
 source: "https://starwars.fandom.com/wiki/Dark_Horse_Comics_8"
-revision: 15259796
-archived: 2026-12-02
+revision: 15899499
+archived: 2026-12-21
 categories:
   - "[[Category - 1993 miscellaneous releases]]"
   - "[[Category - Dark Horse Comics issues]]"
@@ -12,7 +12,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|media] Dark Horse Comics 8
-> ![Dhc8|250](https://static.wikia.nocookie.net/starwars/images/9/92/Dhc8.jpg/revision/latest/scale-to-width-down/800)
+> ![DarkHorseComics8|250](https://static.wikia.nocookie.net/starwars/images/b/b0/DarkHorseComics8.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

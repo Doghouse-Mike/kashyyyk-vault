@@ -7,8 +7,8 @@ aliases:
   - "Communication Officer"
   - "Communications expert"
 source: "https://starwars.fandom.com/wiki/Communications_officer/Legends"
-revision: 15603675
-archived: 2026-12-02
+revision: 15894885
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Military ranks]]"
@@ -49,6 +49,7 @@ During the [[Battle of Hoth - Legends|Battle of Hoth]], [[Toryn Farr - Legends|T
 - *[[The Far Orbit Project]]* (as comm operator)
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Death Star II Limited]]* Card: [Major Olander Brit](https://res.starwarsccg.org/cardlists/images/starwars/DeathStarII-Light/large/majorolanderbrit.gif) ([backup link](https://web.archive.org/web/20220801180955/https://res.starwarsccg.org/cardlists/images/starwars/DeathStarII-Light/large/majorolanderbrit.gif)) (as communications expert)
 - *[[Secrets of Naboo]]*
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Coruscant Limited]]* Card: [Tey How](https://res.starwarsccg.org/cardlists/images/starwars/Coruscant-Dark/large/teyhow.gif) ([backup link](https://web.archive.org/web/20210825204259/https://res.starwarsccg.org/cardlists/images/starwars/Coruscant-Dark/large/teyhow.gif))
 - [[The Official Star Wars Fact File 12|*The Official Star Wars Fact File* 12]] REG 1-2: The Alliance Regroups
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[The Price of Victory]]* Card: [Com-Control Officer](https://swg.fandom.com/wiki/Special:Redirect/file/Com-Control_Officer_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Com-Control_Officer_(card%29.JPG))
@@ -64,4 +65,4 @@ During the [[Battle of Hoth - Legends|Battle of Hoth]], [[Toryn Farr - Legends|T
 [^Bakura-Sourcebook-3]: *[[The Truce at Bakura Sourcebook]]*
 
 - Related categories:
-- Communications officers
+- [[Category - Communications officers|Communications officers]]

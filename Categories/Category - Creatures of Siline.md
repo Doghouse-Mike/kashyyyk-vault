@@ -1,11 +1,17 @@
 ---
 title: "Category:Creatures of Siline"
+aliases:
+  - "Category:Creatures of Siline"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Siline"
+revision: 15201424
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Siline
+This category is for creatures of [[Siline]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

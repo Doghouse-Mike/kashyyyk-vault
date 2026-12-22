@@ -1,11 +1,17 @@
 ---
 title: "Category:Mrlssi"
+aliases:
+  - "Category:Mrlssi"
+source: "https://starwars.fandom.com/wiki/Category:Mrlssi"
+revision: 12001198
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mrlssi
+This category is for [[Mrlssi]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

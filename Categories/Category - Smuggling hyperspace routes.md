@@ -1,11 +1,16 @@
 ---
 title: "Category:Smuggling hyperspace routes"
+aliases:
+  - "Category:Smuggling hyperspace routes"
+source: "https://starwars.fandom.com/wiki/Category:Smuggling_hyperspace_routes"
+revision: 15129763
+archived: 2026-12-22
+categories:
+  - "[[Category - Hyperlanes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Smuggling hyperspace routes
+Hyperspace routes that are not commercial or publicly-used hyperlanes, but rather ones used primarily for smuggling.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

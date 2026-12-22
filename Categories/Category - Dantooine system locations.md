@@ -1,15 +1,28 @@
 ---
 title: "Category:Dantooine system locations"
+aliases:
+  - "Category:Dantooine system locations"
+source: "https://starwars.fandom.com/wiki/Category:Dantooine_system_locations"
+revision: 15116056
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations along Myto's Arrow]]"
+  - "[[Category - Locations along the Veragi Trade Route]]"
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Raioballo sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations in the [[Dantooine system - Legends|Dantooine system]].
 
-# Dantooine system locations
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dantooine_sistemi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (37)
+## Pages in this category (38)
 
 - [[Alliance Station I (Dantooine system)]]
 - [[Alliance Station II (Dantooine system)]]
@@ -22,6 +35,7 @@ tags:
 - [[Blacklight Territory]]
 - [[Camillo]]
 - [[Camooine]]
+- [[Category - Dantooine locations|Category:Dantooine locations]]
 - [[Dantooine]]
 - [[Dantooine Space Station]]
 - [[Dantooine's Second Star]]

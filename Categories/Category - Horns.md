@@ -1,11 +1,20 @@
 ---
 title: "Category:Horns"
+aliases:
+  - "Category:Horns"
+source: "https://starwars.fandom.com/wiki/Category:Horns"
+revision: 15241452
+archived: 2026-12-21
+categories:
+  - "[[Category - Wind musical instruments]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for classes of [[Horn|horns]] used in the galaxy.
 
-# Horns
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%A3%E1%83%99%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

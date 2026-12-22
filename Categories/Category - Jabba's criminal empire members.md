@@ -1,15 +1,27 @@
 ---
 title: "Category:Jabba's criminal empire members"
+aliases:
+  - "Category:Jabba's criminal empire members"
+source: "https://starwars.fandom.com/wiki/Category:Jabba's_criminal_empire_members"
+revision: 15758870
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Hutt Clan individuals]]"
+  - "[[Category - Jabba's criminal empire]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals associated with [[Jabba's criminal empire]].
 
-# Jabba's criminal empire members
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%90%E1%83%91%E1%83%90%E1%83%A1_%E1%83%99%E1%83%A0%E1%83%98%E1%83%9B%E1%83%98%E1%83%9C%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%94%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (305)
+## Pages in this category (310)
 
 - [[2X-7KPR]]
 - [[8-LOM]]
@@ -52,6 +64,11 @@ tags:
 - [[C-3PO]]
 - [[Cane Adiss]]
 - [[Captain of the Nikto Guard]]
+- [[Category - Fromm Gang members|Category:Fromm Gang members]]
+- [[Category - Jabba's dancers|Category:Jabba's dancers]]
+- [[Category - Jabba's swoop gang|Category:Jabba's swoop gang]]
+- [[Category - Max Rebo Band members|Category:Max Rebo Band members]]
+- [[Category - Members of Khel Tanna's crew|Category:Members of Khel Tanna's crew]]
 - [[Chachi De Maal - Legends|Chachi De Maal/Legends]]
 - [[Charn Roondha]]
 - [[Chewbacca]]

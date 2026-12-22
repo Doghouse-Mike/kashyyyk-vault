@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Boonta"
+aliases:
+  - "Category:Battles of Boonta"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Boonta"
+revision: 15442325
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Suolriep sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Boonta
+Battles, missions, conflicts, etc. on or around [[Boonta - Legends|Boonta]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

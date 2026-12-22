@@ -1,11 +1,21 @@
 ---
 title: "Category:Exoboars"
+aliases:
+  - "Category:Exoboars"
+source: "https://starwars.fandom.com/wiki/Category:Exoboars"
+revision: 7383807
+archived: 2026-12-21
+categories:
+  - "[[Category - Individual creatures by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Exoboar|Exoboars]]
 
-# Exoboars
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Exoschweine)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

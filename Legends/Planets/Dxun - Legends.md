@@ -5,8 +5,8 @@ aliases:
   - "Demon Moon"
   - "Dxun jungle"
 source: "https://starwars.fandom.com/wiki/Dxun/Legends"
-revision: 15791734
-archived: 2026-12-02
+revision: 15894458
+archived: 2026-12-21
 categories:
   - "[[Category - Darth Revan's Sith Empire moons]]"
   - "[[Category - Galactic Empire moons]]"
@@ -117,7 +117,7 @@ tags:
 > ―[[Atton Rand]] and [[Kreia]]
 >
 
-**Dxun** (pronounced /['dʌ.ksɪn](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/), also known as the **Demon Moon**, was the largest of four [[Moon - Legends|moons]] that orbited the [[Inner Rim - Legends|Inner Rim]] [[Planet - Legends|world]] of [[Onderon - Legends|Onderon]]. Like its parent planet, it was covered almost entirely by dense jungles that were populated by many [[Species - Legends|species]] of fierce, predatory animals.
+**Dxun**, also known as the **Demon Moon**, was the largest of four [[Moon - Legends|moons]] that orbited the [[Inner Rim - Legends|Inner Rim]] [[Planet - Legends|world]] of [[Onderon - Legends|Onderon]]. Like its parent planet, it was covered almost entirely by dense jungles that were populated by many [[Species - Legends|species]] of fierce, predatory animals.
 
 ## Description
 
@@ -288,4 +288,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Dxun)
 
 - Related categories:
-- Dxun locations
+- [[Category - Dxun locations|Dxun locations]]

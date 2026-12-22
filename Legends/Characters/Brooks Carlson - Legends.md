@@ -3,8 +3,8 @@ title: "Brooks Carlson/Legends"
 aliases:
   - "Brooks Carlson/Legends"
 source: "https://starwars.fandom.com/wiki/Brooks_Carlson/Legends"
-revision: 15867564
-archived: 2026-12-02
+revision: 15903419
+archived: 2026-12-21
 categories:
   - "[[Category - Endor strike team personnel]]"
   - "[[Category - Humans]]"
@@ -53,7 +53,7 @@ Carlson[^FF-5] and the rest of the strike team traveled to the [[Endor system - 
 
 Carlson[^FF-5] and the rest of the squad waited until only Skywalker returned. When it became evident that Organa was missing, Solo took the rest of the command crew to search for her, ordering the squad to continue on and to rendezvous at the [[Deflector shield generator - Legends|deflector shield generator]] at 0300 [[Standard hour - Legends|hours]].[^RotJ-6] [[Major - Legends|Major]] [[Bren Derlin - Legends|Bren Derlin]], the strike team's [[Commanding officer - Legends|commanding officer]], led the squad toward the [[Deflector shield - Legends|shield]] generator. Several times along the way, the squad encountered Imperial patrols and managed to hide. However, Corporal [[Delevar]], the team's [[Medic - Legends|medic]], almost compromised their position by preparing to take a potshot at a [[Speeder bike - Legends|speeder bike]]; he was consequently stopped and reprimanded by Derlin.[^Night-Attack-8]
 
-When night fell,[^Night-Attack-8] Carlson[^CCG-1] and the squad made camp in a camouflaged shallow ravine, posting two sentries and setting up a [[Blanket grid|blanket grid]] with their [[Scanner (disambiguation)|scanning equipment]]. Shortly after their first [[Sleep - Legends|sleeping]] shift, the scanners detected an [[All Terrain Scout Transport - Legends|All Terrain Scout Transport]] [[Walker - Legends|walker]] moving toward their location. Corporal Beezer and another member of the squad, [[Lieutenant - Legends|Lieutenant]] [[Greeve (Human)|Greeve]], [[Jammer - Legends|jammed]] the walker's transmissions and destroyed its spotlights with a [[Sniper rifle - Legends|sniper rifle]], respectively, and the squad circled the walker in order to keep it off balance. Delevar fired a [[Smoke canister - Legends|smoke canister]] into the AT-ST's [[Cockpit - Legends|cockpit]] [[Window - Legends|window]] when it began firing randomly into the [[Tree - Legends|trees]] and foliage. The resulting smoke explosion forced the walker's crew to abandon the vehicle and surrender to the strike team. The squad captured the Imperials and forced the walker pilot to make a comm check-in at [[Blaster - Legends|blasterpoint]]. The squad continued on to the rendezvous point, forcing the walker pilot to make several more check-ins on the way to explain the scout walker's absence.[^Night-Attack-8]
+When night fell,[^Night-Attack-8] Carlson[^CCG-1] and the squad made camp in a camouflaged shallow ravine, posting two sentries and setting up a [[Blanket grid|blanket grid]] with their scanning equipment. Shortly after their first [[Sleep - Legends|sleeping]] shift, the scanners detected an [[All Terrain Scout Transport - Legends|All Terrain Scout Transport]] [[Walker - Legends|walker]] moving toward their location. Corporal Beezer and another member of the squad, [[Lieutenant - Legends|Lieutenant]] [[Greeve (Human)|Greeve]], [[Jammer - Legends|jammed]] the walker's transmissions and destroyed its spotlights with a [[Sniper rifle - Legends|sniper rifle]], respectively, and the squad circled the walker in order to keep it off balance. Delevar fired a [[Smoke canister - Legends|smoke canister]] into the AT-ST's [[Cockpit - Legends|cockpit]] [[Window - Legends|window]] when it began firing randomly into the [[Tree - Legends|trees]] and foliage. The resulting smoke explosion forced the walker's crew to abandon the vehicle and surrender to the strike team. The squad captured the Imperials and forced the walker pilot to make a comm check-in at [[Blaster - Legends|blasterpoint]]. The squad continued on to the rendezvous point, forcing the walker pilot to make several more check-ins on the way to explain the scout walker's absence.[^Night-Attack-8]
 
 ![The strike team's destruction of the deflector shield enabled Rebel starfighters to destroy the second Death Star itself.|250](https://static.wikia.nocookie.net/starwars/images/5/55/Ds2destroyed.png/revision/latest/scale-to-width-down/800)
 
@@ -62,7 +62,7 @@ When night fell,[^Night-Attack-8] Carlson[^CCG-1] and the squad made camp in a c
 
 The strike team's destruction of the deflector shield enabled Rebel starfighters to destroy the second Death Star itself.
 
-Solo and the others then rejoined the rest of their group, having allied themselves with the [[Ewok - Legends|Ewok]] tribe of [[Bright Tree Village - Legends|Bright Tree Village]], who showed the Rebel commandos a route to the [[Endor shield generator bunker|shield generator bunker's]] backdoor.[^RotJ-6] Carlson[^CCG-1] and the rest of the commandos proceeded into the bunker; however, they were soon ambushed by [[Tempest Force - Legends|Tempest Force]], the [[Imperial Military - Legends|Imperial Military]] [[Legion - Legends|legion]] stationed on the moon, and the entire strike team was captured and led outside the bunker. Their capture proved to be brief, however, as the Ewoks attacked the Imperial [[Troop - Legends|troops]], turning the tide of the battle in favor of the Rebel Alliance. The Rebel commandos successfully destroyed the shield generator[^RotJ-6] with the use of [[7-PrG proton grenade - Legends|7-PrG proton grenades]].[^EG-9] With the Death Star's [[Deflector shield - Legends|deflector shield]] destroyed, Alliance [[Starfighter - Legends|starfighters]] were able to destroy the Imperial [[Superweapon - Legends|superweapon]].[^RotJ-6]
+Solo and the others then rejoined the rest of their group, having allied themselves with the [[Ewok - Legends|Ewok]] tribe of [[Bright Tree Village - Legends|Bright Tree Village]], who showed the Rebel commandos a route to the [[Endor shield generator bunker|shield generator bunker's]] backdoor.[^RotJ-6] Carlson[^CCG-1] and the rest of the commandos proceeded into the bunker; however, they were soon ambushed by [[Tempest Force - Legends|Tempest Force]], the [[Imperial Military - Legends|Imperial Military]] [[Legion - Legends|legion]] stationed on the moon, and the entire strike team was captured and led outside the bunker. Their capture proved to be brief, however, as the Ewoks attacked the Imperial [[Troop - Legends|troops]], turning the tide of the battle in favor of the Rebel Alliance. The Rebel commandos successfully destroyed the shield generator[^RotJ-6] with the use of [[7-PrG proton grenade - Legends|7-PrG proton grenades]].[^EG-9] With the Death Star's deflector shield destroyed, Alliance [[Starfighter - Legends|starfighters]] were able to destroy the Imperial superweapon.[^RotJ-6]
 
 ## Personality and traits
 
@@ -70,7 +70,7 @@ Brooks Carlson had fair skin. His [[Hair - Legends|hair]] was gray[^CCG-1] in 4 
 
 ## Equipment
 
-During his service with the Endor strike team, Carlson wore the forest camouflage [[Uniform (disambiguation)|gear]] of the team's members.[^CCG-1] He was armed with an [[A280 blaster rifle - Legends|A280 blaster rifle]].[^Starships-image-10]
+During his service with the Endor strike team, Carlson wore the forest camouflage [[Clothing - Legends|gear]] of the team's members.[^CCG-1] He was armed with an [[A280 blaster rifle - Legends|A280 blaster rifle]].[^Starships-image-10]
 
 ## Behind the scenes
 
@@ -106,8 +106,7 @@ In [[2001]], the [[Star Wars video games|video game]] *[[Star Wars - Galactic Ba
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Beezer, Dansra](https://web.archive.org/web/20100326070814/http://starwars.com/databank/character/beezer/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/beezer/index.html) is defunct)
-
-   [Rebel Troopers](https://web.archive.org/web/20131201084432/http://starwars.com/explore/encyclopedia/groups/rebel-troopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-troopers) is defunct) (Picture only)
+- [Rebel Troopers](https://web.archive.org/web/20131201084432/http://starwars.com/explore/encyclopedia/groups/rebel-troopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-troopers) is defunct) (Picture only)
 - [[The Official Star Wars Fact File Part 29|*The Official Star Wars Fact File Part* 29]] 4 ABY 33-40: The Battle of Endor
 
 ## Notes and references

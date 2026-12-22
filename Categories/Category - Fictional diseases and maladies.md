@@ -1,11 +1,18 @@
 ---
 title: "Category:Fictional diseases and maladies"
+aliases:
+  - "Category:Fictional diseases and maladies"
+source: "https://starwars.fandom.com/wiki/Category:Fictional_diseases_and_maladies"
+revision: 14776986
+archived: 2026-12-21
+categories:
+  - "[[Category - Diseases and maladies]]"
+  - "[[Category - Fiction]]"
+kind: "Medicine"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fictional diseases and maladies
+This category is for [[In-universe|in-universe]] fictional diseases and maladies.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

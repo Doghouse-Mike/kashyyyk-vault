@@ -1,11 +1,18 @@
 ---
 title: "Category:Pop-Up Books"
+aliases:
+  - "Category:Pop-Up Books"
+source: "https://starwars.fandom.com/wiki/Category:Pop-Up_Books"
+revision: 15340987
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends Young Readers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Pop-Up Books
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A1%E1%83%90%E1%83%A8%E1%83%9A%E1%83%94%E1%83%9A%E1%83%98_%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

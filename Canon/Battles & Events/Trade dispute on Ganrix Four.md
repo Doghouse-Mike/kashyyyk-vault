@@ -1,8 +1,8 @@
 ---
 title: "Trade dispute on Ganrix Four"
 source: "https://starwars.fandom.com/wiki/Trade_dispute_on_Ganrix_Four"
-revision: 15881910
-archived: 2026-12-03
+revision: 15891627
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Events during the High Republic Era]]"
@@ -14,7 +14,7 @@ tags:
 > [!infobox|event] Trade dispute on Ganrix Four
 > | | |
 > |---|---|
-> | Date | By c. [[362 BBY]],[^Date-1] |
+> | Date | By c. [[362 BBY]][^Date-1] |
 > | Place | [[Ganrix Four]][^Pathfinders-5-2] |
 
 > "*…trade dispute on Ganrix Four…*"

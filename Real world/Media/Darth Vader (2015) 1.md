@@ -6,8 +6,8 @@ aliases:
   - "Star Wars: Darth Vader 1: Vader"
   - "True Believers: Darth Vader 1"
 source: "https://starwars.fandom.com/wiki/Darth_Vader_(2015)_1"
-revision: 15804907
-archived: 2026-12-02
+revision: 15901066
+archived: 2026-12-21
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Canon media]]"
@@ -156,7 +156,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Core Worlds]] (In flashback(s))     - [[Corusca sector]] (In flashback(s))       - [[Coruscant subsector]] (In flashback(s))         - [[Coruscant system]] (In flashback(s))           - [[Coruscant]] (In flashback(s))             - [[Imperial City\|Galactic City]] (In flashback(s))               - [[Federal District]] (In flashback(s))                 - [[Imperial Palace]] (In flashback(s))                   - [[Council Towers]] (In flashback(s))                     - [[High Council Tower]] (In flashback(s))                       - [[Jedi Council Chamber]] (In flashback(s))   - [[Expansion Region]] (In flashback(s))     - [[Corellian Industrial Cluster]] (In flashback(s))       - [[Bes Ber Bikade sector]] (In flashback(s))         - [[Cymoon system]] (In flashback(s))           - [[Cymoon 1]] (In flashback(s))             - [[Weapons Factory Alpha]] (In flashback(s)) | - - [[Outer Rim Territories]]     - [[Arkanis sector]]       - [[Tatoo system]]         - [[Tatoo I]]         - [[Tatoo II]]         - [[Tatooine]]           - [[Dune Sea]]             - [[Northern Dune Sea]]               - [[Boba Fett's Palace\|Jabba's Palace]]           - [[Unidentified Tusken Raider village]] (First appearance)     - [[Gordian Reach]] (In flashback(s))       - [[Yavin system]] (In flashback(s))         - [[Yavin Prime]] (Mentioned only)         - [[Yavin 4]] (Indirect mention only)           - [[Great Temple]] (Indirect mention only)     - [[Mustafar]] (Mentioned only; in the opening crawl)     - [[Spice Triangle]] |
+| - [[The galaxy]]   - [[Core Worlds]] (In flashback(s))     - [[Corusca sector]] (In flashback(s))       - [[Coruscant subsector]] (In flashback(s))         - [[Coruscant system]] (In flashback(s))           - [[Coruscant]] (In flashback(s))             - [[Imperial City\|Galactic City]] (In flashback(s))               - [[Federal District]] (In flashback(s))                 - [[Imperial Palace]] (In flashback(s))                   - [[Council Towers]] (In flashback(s))                     - [[High Council Tower]] (In flashback(s))                       - [[Jedi Council Chamber]] (In flashback(s))   - [[Expansion Region]] (In flashback(s))     - [[Corellian Industrial Cluster]] (In flashback(s))       - [[Bes Ber Bikade sector]] (In flashback(s))         - [[Cymoon system]] (In flashback(s))           - [[Cymoon 1]] (In flashback(s))             - [[Weapons Factory Alpha]] (In flashback(s)) | - - [[Outer Rim Territories]]     - [[Arkanis sector]]       - [[Tatoo system]]         - [[Tatoo I]]         - [[Tatoo II]]         - [[Tatooine]]           - [[Dune Sea]]             - [[Northern Dune Sea]]               - [[Boba Fett's Palace\|Jabba's Palace]]           - [[Unidentified Tusken Raider village (Darth Vader)\|Unidentified Tusken Raider village]] (First appearance)     - [[Gordian Reach]] (In flashback(s))       - [[Yavin system]] (In flashback(s))         - [[Yavin Prime]] (Mentioned only)         - [[Yavin 4]] (Indirect mention only)           - [[Great Temple]] (Indirect mention only)     - [[Mustafar]] (Mentioned only; in the opening crawl)     - [[Spice Triangle]] |
 | --- | --- |
 
 Organizations and titles

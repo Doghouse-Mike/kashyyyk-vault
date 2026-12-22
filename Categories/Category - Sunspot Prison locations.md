@@ -1,11 +1,18 @@
 ---
 title: "Category:Sunspot Prison locations"
+aliases:
+  - "Category:Sunspot Prison locations"
+source: "https://starwars.fandom.com/wiki/Category:Sunspot_Prison_locations"
+revision: 9208832
+archived: 2026-12-22
+categories:
+  - "[[Category - Alliance to Restore the Republic locations]]"
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sunspot Prison locations
+This category is for locations on [[Sunspot Prison]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

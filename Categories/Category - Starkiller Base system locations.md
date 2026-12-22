@@ -1,11 +1,18 @@
 ---
 title: "Category:Starkiller Base system locations"
+aliases:
+  - "Category:Starkiller Base system locations"
+source: "https://starwars.fandom.com/wiki/Category:Starkiller_Base_system_locations"
+revision: 14852050
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Unknown Regions locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starkiller Base system locations
+Locations in the [[Starkiller Base system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

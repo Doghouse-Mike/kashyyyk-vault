@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of the Vorzyd sector"
+aliases:
+  - "Category:Creatures of the Vorzyd sector"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_the_Vorzyd_sector"
+revision: 7004017
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by sector]]"
+  - "[[Category - Creatures of the Outer Rim Territories]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of the Vorzyd sector
+Creatures native to the [[Vorzyd sector - Legends|Vorzyd sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

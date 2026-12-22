@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations along \"The Loop\""
+aliases:
+  - "Category:Locations along \"The Loop\""
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_\"The_Loop\""
+revision: 15088108
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along "The Loop"
+This category is for locations on the [['The Loop' (hyperlane)|"The Loop"]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

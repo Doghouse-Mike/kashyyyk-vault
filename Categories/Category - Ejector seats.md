@@ -1,11 +1,18 @@
 ---
 title: "Category:Ejector seats"
+aliases:
+  - "Category:Ejector seats"
+source: "https://starwars.fandom.com/wiki/Category:Ejector_seats"
+revision: 15629437
+archived: 2026-12-21
+categories:
+  - "[[Category - Furniture]]"
+  - "[[Category - Safety devices]]"
+  - "[[Category - Starship components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ejector seats
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

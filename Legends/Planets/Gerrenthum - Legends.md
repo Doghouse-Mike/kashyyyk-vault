@@ -3,10 +3,9 @@ title: "Gerrenthum/Legends"
 aliases:
   - "Gerrenthum/Legends"
 source: "https://starwars.fandom.com/wiki/Gerrenthum/Legends"
-revision: 15400058
-archived: 2026-12-02
+revision: 15892574
+archived: 2026-12-21
 categories:
-  - "[[Category - Ecumenopolises]]"
   - "[[Category - Factory worlds]]"
   - "[[Category - Galactic Empire planets]]"
   - "[[Category - Galactic Republic planets]]"

@@ -1,8 +1,8 @@
 ---
 title: "Darksaber (novel)"
 source: "https://starwars.fandom.com/wiki/Darksaber_(novel)"
-revision: 15663539
-archived: 2026-12-02
+revision: 15890172
+archived: 2026-12-21
 categories:
   - "[[Category - 1995 releases]]"
   - "[[Category - Legends media]]"
@@ -102,7 +102,7 @@ Organisms
 
 Droid models
 
-| - [[Assassin droid - Legends\|Assassin droid]] - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]] - [[Maintenance droid - Legends\|Maintenance droid]] - [[Porter droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[TT-8L gatekeeper droid - Legends\|TT-8L gatekeeper droid]] - [[Labor droid - Legends\|Worker droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]]     - [[Moon moth espionage droid]] (First appearance) |
+| - [[Assassin droid - Legends\|Assassin droid]] - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]] - [[Maintenance droid - Legends\|Maintenance droid]] - [[Porter droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[TT-8L gatekeeper droid - Legends\|TT-8L gatekeeper droid]] - [[Labor droid - Legends\|Worker droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]]     - [[Moon moth espionage droid]] (First appearance) |
 | --- |
 
 Events

@@ -1,8 +1,8 @@
 ---
 title: "Zolan"
 source: "https://starwars.fandom.com/wiki/Zolan"
-revision: 15870827
-archived: 2026-12-02
+revision: 15885664
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lambda sector locations]]"
@@ -67,26 +67,26 @@ Zolan was a [[Temperature|warm]] and dry [[Planet|planet]][^No-Disintegrations-2
 
 ### Solar activity spike
 
-During the evolutionary development the [[Sentience|sentient]] [[Clawdite]] species, a [[Zolan solar activity spike|sudden spike in solar activity]] exposed Zolan to intense [[Radiation|radiation]], triggering the mass [[Death|extinction]] of most lifeforms on the planet. Much of the surface became desolate wastelands, leading to resource scarcity for the Clawdites. Eventually, [[Plant|plants]] and animals reclaimed the most devastated regions.[^No-Disintegrations-2]
+During the evolutionary development of the [[Sentience|sentient]] [[Clawdite]] [[Species|species]], a [[Zolan solar activity spike|sudden spike in solar activity]] exposed Zolan to intense [[Radiation|radiation]], triggering the mass [[Death|extinction]] of most lifeforms on the planet. Much of the surface became desolate wastelands, leading to resource scarcity for the Clawdites. Eventually, [[Plant|plants]] and animals reclaimed the most devastated regions.[^No-Disintegrations-2]
 
-Surviving life was forced to develop new traits to survive the radiation. Many species, including the Clawdites and the predatory [[Monzu|monzu]], adapted the ability to [[Changeling|change]] their skin color and [[Morph|modify]] their body shape, while others developed [[Bone|bony]] plating. After the [[Star|star]]'s emission cycle concluded, radiation subsided to survivable levels,[^No-Disintegrations-2] though Zolan was considered a quarantined world.[^Helmet-Collection-10-5]
+Surviving life was forced to develop new traits to survive the radiation. Many species, including the Clawdites and the [[Monzu|monzu]], adapted the ability to [[Changeling|change]] their skin color and [[Morph|modify]] their body shape, while others developed [[Bone|bony]] plating. After the [[Star|star]]'s emission cycle concluded, radiation subsided to survivable levels,[^No-Disintegrations-2] though Zolan was considered a quarantined world.[^Helmet-Collection-10-5]
 
 ### Later history
 
-Virtually all Clawdites were fluent in [[Galactic Basic Standard]],[^No-Disintegrations-2] the most widely spoken language in [[The galaxy|the galaxy]].[^Aliens-of-the-Galaxy-6] As a result, [[Zolanese]], the native language of Zolan, was rarely heard offworld and was primarily spoken in the planet's rural regions.[^No-Disintegrations-2]
+Virtually all Clawdites were fluent in [[Galactic Basic Standard]],[^No-Disintegrations-2] the most widely spoken [[Language|language]] in [[The galaxy|the galaxy]].[^Aliens-of-the-Galaxy-6] As a result, [[Zolanese]], the native language of Zolan, was rarely heard offworld and was primarily spoken in the planet's rural regions.[^No-Disintegrations-2]
 
-![Cato Parasitti, a famous native of Zolan.|230](https://static.wikia.nocookie.net/starwars/images/7/72/CatoParasitti-TCWCEJtB.png/revision/latest/scale-to-width-down/800)
+![Cato Parasitti was a famous native of Zolan.|230](https://static.wikia.nocookie.net/starwars/images/7/72/CatoParasitti-TCWCEJtB.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Cato Parasitti, a famous native of Zolan.
+> Cato Parasitti was a famous native of Zolan.
 
-Cato Parasitti, a famous native of Zolan.
+Cato Parasitti was a famous native of Zolan.
 
 As a society comprised entirely by changelings, Clawdites on Zolan developed systems to verify identity. [[Politics|Political]] and social groups maintained open records so that individuals could freely cross-check one another's work. Many Clawdites felt that because they were primarily known throughout the galaxy for their changeling abilities, the planet's technological and cultural exports were ignored.[^No-Disintegrations-2]
 
 The [[Mabari]] were an ancient [[Monk|monastic]] order of [[Soldier|warrior-knights]] that originated on Zolan.[^Helmet-Collection-39-7]
 
-Zolan was the homeworld of [[Zam Wesell]], a Clawdite [[Assassin|assassin]] active during the [[Republic Era|waning years]] of the [[Galactic Republic]].[^Ultimate-SW-8] After years of training with the Mabari, Wesell left the order due to disagreements with their rigid principles.[^Helmet-Collection-39-7] [[Cato Parasitti]] was another Clawdite from Zolan who gained a reputation as a [[Bounty hunter|bounty hunter]] and operated during the [[Clone Wars]] between the Republic and the [[Confederacy of Independent Systems]].[^HC-39-highlights-9]
+Zolan was the [[Homeworld|homeworld]] of [[Zam Wesell]], a Clawdite [[Assassin|assassin]] active during the [[Republic Era|waning years]] of the [[Galactic Republic]].[^Ultimate-SW-8] After years of training with the Mabari, Wesell left the order due to disagreements with their rigid principles.[^Helmet-Collection-39-7] [[Cato Parasitti]] was another Clawdite from Zolan who gained a reputation as a [[Bounty hunter|bounty hunter]] and operated during the [[Clone Wars]] between the Republic and the [[Confederacy of Independent Systems]].[^HC-39-highlights-9]
 
 ## Behind the scenes
 

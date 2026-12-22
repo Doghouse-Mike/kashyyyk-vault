@@ -3,8 +3,8 @@ title: "Karoly D'ulin"
 aliases:
   - "Karoly"
 source: "https://starwars.fandom.com/wiki/Karoly_D'ulin"
-revision: 15719922
-archived: 2026-12-02
+revision: 15889604
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -87,7 +87,7 @@ Karoly was probably related to [[Team Prime]] [[Manda D'ulin]], gunned down in t
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Star Wars Q&A|*Star Wars* Q&A]]" — [[Star Wars Insider 95|*Star Wars Insider* 95]]
-- [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] (Picture only)
+- [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Tatooine – Mos Eisley Cantina]] (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Art - Visions|Star Wars Art: Visions]]* (Picture only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

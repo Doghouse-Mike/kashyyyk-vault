@@ -1,11 +1,21 @@
 ---
 title: "Category:Vodran locations"
+aliases:
+  - "Category:Vodran locations"
+source: "https://starwars.fandom.com/wiki/Category:Vodran_locations"
+revision: 14888884
+archived: 2026-12-22
+categories:
+  - "[[Category - Hutt Space locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category contains locations on the [[Planet|planet]] [[Vodran]].
 
-# Vodran locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Vodran)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

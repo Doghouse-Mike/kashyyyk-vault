@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Dac"
+aliases:
+  - "Category:Creatures of Dac"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Dac"
+revision: 12006613
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Outer Rim Territories]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Dac
+Creatures **native** to the [[Planet - Legends|planet]] [[Mon Cala|Dac]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

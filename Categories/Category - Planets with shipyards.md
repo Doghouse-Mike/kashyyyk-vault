@@ -1,15 +1,28 @@
 ---
 title: "Category:Planets with shipyards"
+aliases:
+  - "Category:Planets with shipyards"
+source: "https://starwars.fandom.com/wiki/Category:Planets_with_shipyards"
+revision: 14719273
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects with shipyards]]"
+  - "[[Category - Planets by designation]]"
+  - "[[Category - Underpopulated categories]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] with [[Shipyard|shipyards]].
 
-# Planets with shipyards
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98_%E1%83%9C%E1%83%90%E1%83%95%E1%83%A1%E1%83%90%E1%83%A8%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%97)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Tersaneye_sahip_gezegenler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (79)
+## Pages in this category (80)
 
 - [[Abhean - Legends|Abhean/Legends]]
 - [[Abridon - Legends|Abridon/Legends]]
@@ -26,6 +39,7 @@ tags:
 - [[Botajef - Legends|Botajef/Legends]]
 - [[Byss - Legends|Byss/Legends]]
 - [[Carida]]
+- [[Category - Planets with salvage yards|Category:Planets with salvage yards]]
 - [[Chardaan - Legends|Chardaan/Legends]]
 - [[Ciutric IV]]
 - [[Clariv]]

@@ -3,8 +3,8 @@ title: "Court-martial/Legends"
 aliases:
   - "Court-martial/Legends"
 source: "https://starwars.fandom.com/wiki/Court-martial/Legends"
-revision: 15763027
-archived: 2026-12-02
+revision: 15886186
+archived: 2026-12-21
 categories:
   - "[[Category - Ceremonies]]"
   - "[[Category - Legends articles]]"
@@ -48,6 +48,7 @@ During the onset of the [[Second Galactic Civil War]] in [[40 ABY - Legends|40 A
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* (Mentioned only)
+- *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]* (and [[Darth Bane - Path of Destruction (audiobook)|audiobook]]) (Mentioned only)
 - *[[The Clone Wars - The Enemy Within|The Clone Wars: The Enemy Within]]*
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]" (Mentioned only)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Carnage of Krell]]" (Mentioned only)

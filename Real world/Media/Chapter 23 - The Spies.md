@@ -5,8 +5,8 @@ aliases:
   - "Chapter 23"
   - "The Spies"
 source: "https://starwars.fandom.com/wiki/Chapter_23:_The_Spies"
-revision: 15873501
-archived: 2026-12-02
+revision: 15896896
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"

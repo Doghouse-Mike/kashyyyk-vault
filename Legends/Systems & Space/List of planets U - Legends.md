@@ -3,8 +3,8 @@ title: "List of planets U/Legends"
 aliases:
   - "List of planets U/Legends"
 source: "https://starwars.fandom.com/wiki/List_of_planets_U/Legends"
-revision: 15240352
-archived: 2026-12-02
+revision: 15891544
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lists of planets]]"
@@ -62,4 +62,4 @@ tags:
 | **[[Uvena III]]** | [[Outer Rim Territories - Legends\|Outer Rim Territories]] | [[Seswenna sector - Legends\|Seswenna sector]] | [[Uvena system - Legends\|Uvena system]] | [[Shistavanen - Legends\|Shistavanen]] | Unknown | M-18 |
 | **[[Uvena Prime - Legends\|Uvena Prime]]** | [[Outer Rim Territories - Legends\|Outer Rim Territories]] | [[Seswenna sector - Legends\|Seswenna sector]] | [[Uvena system - Legends\|Uvena system]] | [[Shistavanen - Legends\|Shistavanen]] | Unknown | M-18 |
 | **[[Uviuy Exen - Legends\|Uviuy Exen]]** | [[Colonies - Legends\|Colonies]] | [[Shwuy sector - Legends\|Shwuy sector]] | [[Uviuy Exen system - Legends\|Uviuy Exen system]] | Unknown | Unknown | L-9 |
-| **[[Uyter - Legends\|Uyter]]** | [[Mid Rim - Legends\|Mid Rim]] | [[Lantillian sector - Legends\|Lantillian sector]] | [[Uyter system - Legends\|Uyter system]] | [[Human - Legends\|Humans]] | [[Visdic]] | P-9 |
+| **[[Uyter - Legends\|Uyter]]** | [[Mid Rim - Legends\|Mid Rim]] | [[Lantillian sector - Legends\|Lantillian sector]] | [[Uyter system - Legends\|Uyter system]] | [[Human - Legends\|Humans]] | Unknown | P-9 |

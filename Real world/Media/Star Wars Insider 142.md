@@ -3,8 +3,8 @@ title: "Star Wars Insider 142"
 aliases:
   - "Insider 142"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Insider_142"
-revision: 15314105
-archived: 2026-12-03
+revision: 15902104
+archived: 2026-12-21
 categories:
   - "[[Category - 2013 releases]]"
   - "[[Category - Star Wars Insider issues]]"
@@ -19,7 +19,7 @@ tags:
 > |---|---|
 > | **Attribution information** | |
 > | Editor(s) | [[Jonathan Wilkins]] |
-> | Contributor(s) | • [[Tricia Barr]]<br>• [[James Burns]]<br>• [[Leland Chee]]<br>• [[David W. Collins]]<br>• [[Neil Edwards]]<br>• [[Mary Franklin]]<br>• Eric Geller<br>• Patrice Girod<br>• [[Michael Kogge]]<br>• [[Mark Newbold]]<br>• [[Jonathan W. Rinzler]]<br>• [[Thomas G. Smith]]<br>• Jonathan Wilkins |
+> | Contributor(s) | • [[Tricia Barr]]<br>• [[James Burns]]<br>• [[Leland Chee]]<br>• [[David W. Collins]]<br>• [[Neil Edwards]]<br>• [[Mary Franklin]]<br>• Eric Geller<br>• [[Patrice Girod]]<br>• [[Michael Kogge]]<br>• [[Mark Newbold]]<br>• [[Jonathan W. Rinzler]]<br>• [[Thomas G. Smith]]<br>• [[Jonathan Wilkins]] |
 > | **Publication information** | |
 > | Publisher | [[Titan Magazines]] |
 > | Release date | [[June 11]], [[2013]][^Date-1] |
@@ -50,7 +50,7 @@ tags:
   - Incoming – [[Topps]] all-new card series, *[[2013 Topps Star Wars Jedi Legacy]]*, heads up this issue's collection of collectibles!
   - [[Bounty Hunters (department)|Bounty Hunters]] – The fans who have met the stars of *Star Wars* share their experiences!
   - [[Bantha Tracks (department)|Bantha Tracks]] – *Insider* celebrates the saga's most dedicated fans!
-- [[Red Five (department)|Red Five]] – Museum curator and collector Arnaud Grunberg picks five great objects from his collection.
+- [[Red Five (department)|Red Five]] – Museum curator and collector [[Arnaud Grunberg]] picks five great objects from his collection.
 
 ### Features
 
@@ -60,7 +60,7 @@ tags:
   >
 - "[[Industrial Beginnings]]"
 
-  > [[John Dykstra]] on the early [[Standard day - Legends|days]] of Industrial Light & Magic!
+  > [[John Dykstra]] on the early [[Standard day - Legends|days]] of [[Industrial Light & Magic]]!
   >
 - "[[Ruminations on Padmé]]"
 
@@ -70,7 +70,7 @@ tags:
 
   > Part 3: Amazing behind-the-scenes art and photos from Episode VI.
   >
-- "[[Authors of the Expanded Universe]]: Roy Thomas and Howard Chaykin"
+- "[[Authors of the Expanded Universe]]: [[Roy Thomas]] and [[Howard Chaykin]]"
 
   > How the adventure continued in [[Star Wars comic books|comic book]] form!
   >
@@ -107,4 +107,4 @@ In other languages
 ## Notes and references
 
 - Related categories:
-- Star Wars Insider 142 articles
+- [[Category - Star Wars Insider 142 articles|Star Wars Insider 142 articles]]

@@ -1,8 +1,8 @@
 ---
 title: "Ambush in the Cron Drift"
 source: "https://starwars.fandom.com/wiki/Ambush_in_the_Cron_Drift"
-revision: 14372090
-archived: 2026-12-02
+revision: 15888310
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 1 BBY]]"
   - "[[Category - Battles of Operation Skyhook]]"
@@ -29,19 +29,19 @@ The **Ambush in the Cron Drift** took place during the [[Operation Skyhook]] in 
 
 ## Prelude
 
-In [[1 BBY - Legends|1 BBY]],[^1BBY-3] the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] [[Ambush of the Phoenix|stole]] [[Galactic Empire - Legends|Imperial]] [[Communications satellite|communications satellites]] in the hopes of tapping into the Imperial communications network. The satellites were to be deployed near [[AX-235]], a Rebel outpost hidden in the asteroids of [[Cron Drift - Legends|Cron Drift]] to monitor Imperial transmissions.
+In [[1 BBY - Legends|1 BBY]],[^1BBY-3] the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] [[Ambush of the Phoenix|stole]] [[Galactic Empire - Legends|Imperial]] [[Communications satellite|communications satellites]] in the hopes of tapping into the Imperial communications network. The satellites were to be deployed near [[Ax-235]], a Rebel outpost hidden in the asteroids of [[Cron Drift - Legends|Cron Drift]] to monitor Imperial transmissions.
 
 ## The battle
 
 ![Rebel outpost .|200](https://static.wikia.nocookie.net/starwars/images/6/68/AX-235_1.jpg/revision/latest/scale-to-width-down/800)
 
-Rebel outpost [[AX-235]].
+Rebel outpost [[Ax-235]].
 
 The [[CR90 corvette - Legends|CR90 corvette]] *[[Jeffrey]]* and the [[BFF-1 bulk freighter - Legends|BFF-1 bulk freighter]] *[[Ojai]]* were tasked to deliver the stolen satellites to the Rebel outpost. During their rendezvous with the [[Delta-class DX-9 stormtrooper transport|transport]] [[Magnus (starship)|*Magnus*]] in the Cron Drift, they were attacked by Imperial [[Alpha-class Xg-1 Star Wing - Legends|Assault Gunboats]] and stormtrooper transports. Imperial forces were defeated thanks to the intervention of [[T-65 X-wing starfighter - Legends|X-wing starfighters]] from the [[MC80 Star Cruiser - Legends|Calamari Cruiser]] [[Independence - Legends|*Independence*]].
 
 ## Aftermath
 
-AX-235 was the very outpost that then intercepted an Imperial transmission with the [[Death Star plans - Legends|schematics]] of the [[DS-1 Orbital Battle Station - Legends|Death Star]].[^X-wing-1] Due to the importance of the information, the Alliance dispatched [[Biggs Darklighter - Legends|Biggs Darklighter]] in an [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighter]] to retrieve it.[^XWOSG-4]
+Ax-235 was the very outpost that then intercepted an Imperial transmission with the [[Death Star plans - Legends|schematics]] of the [[DS-1 Orbital Battle Station - Legends|Death Star]].[^X-wing-1] Due to the importance of the information, the Alliance dispatched [[Biggs Darklighter - Legends|Biggs Darklighter]] in an [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighter]] to retrieve it.[^XWOSG-4]
 
 ## Appearances
 

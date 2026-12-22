@@ -5,8 +5,8 @@ aliases:
   - "Endar Spire Starboard Section"
   - "Endar Spire command module"
 source: "https://starwars.fandom.com/wiki/Endar_Spire"
-revision: 15766039
-archived: 2026-12-02
+revision: 15894481
+archived: 2026-12-21
 categories:
   - "[[Category - Hammerhead-class cruisers]]"
   - "[[Category - Legends articles]]"
@@ -125,6 +125,7 @@ The cutscene of the *Endar Spire*'s destruction in *Knights of the Old Republic*
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Mentioned only)
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Wreckage only)
 - [[Knight Errant (novel)|*Knight Errant*]] (Mentioned only)

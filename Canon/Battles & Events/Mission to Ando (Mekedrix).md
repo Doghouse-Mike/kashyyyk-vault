@@ -1,8 +1,8 @@
 ---
 title: "Mission to Ando (Mekedrix)"
 source: "https://starwars.fandom.com/wiki/Mission_to_Ando_(Mekedrix)"
-revision: 14218073
-archived: 2026-12-02
+revision: 15898396
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Ando]]"
   - "[[Category - Canon articles]]"
@@ -19,12 +19,12 @@ tags:
 > | | |
 > |---|---|
 > | Previous | Eventually the [[Raid on Minntooine]][^OW4-1] |
-> | Concurrent | [[Clone Wars]][^OW4-1] |
+> | Concurrent | • [[Clone Wars]][^OW4-1]<br>• [[Blockade at Herdessa]][^OW4-1] |
 > | Objective | Capture or [[Death\|kill]] [[Mekedrix]][^OW4-1] |
 > | Place | [[Ando]][^OW4-1] |
 > | Outcome | Mekedrix killed[^OW4-1] |
 
-During the [[Clone Wars]], the [[Jedi]] [[Obi-Wan Kenobi]] and [[Anakin Skywalker]] were pulled from the ongoing blockade at Herdessa for a **mission** to locate the rogue [[Roonian]] [[Commander]] [[Mekedrix]] and either capture or [[Death|kill]] him. They discovered Mekedrix in an [[Ando Sith temple|ancient temple]] on the [[Planet|planet]] [[Ando]] and ultimately were forced to kill him.[^OW4-1]
+During the [[Clone Wars]], the [[Jedi]] [[Obi-Wan Kenobi]] and [[Anakin Skywalker]] were pulled from the ongoing [[Blockade at Herdessa|blockade at Herdessa]] for a **mission** to locate the rogue [[Roonian]] [[Commander]] [[Mekedrix]] and either capture or [[Death|kill]] him. They discovered Mekedrix in an [[Ando Sith temple|ancient temple]] on the [[Planet|planet]] [[Ando]] and ultimately were forced to kill him.[^OW4-1]
 
 ## Appearances
 

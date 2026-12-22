@@ -1,15 +1,26 @@
 ---
 title: "Category:Combat tactics"
+aliases:
+  - "Category:Combat tactics"
+source: "https://starwars.fandom.com/wiki/Category:Combat_tactics"
+revision: 13181992
+archived: 2026-12-21
+categories:
+  - "[[Category - Tactics]]"
+kind: "Tactics"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for various combat tactics employed throughout [[The galaxy|the galaxy]].
 
-# Combat tactics
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%9D_%E1%83%A2%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Muharebe_taktikleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (49)
+## Pages in this category (56)
 
 - [[Anti-laser aerosol]]
 - [[Attack plan Vozburk]]
@@ -18,6 +29,13 @@ tags:
 - [[Blockade - Legends|Blockade/Legends]]
 - [[Bombing run]]
 - [[Carigan defense]]
+- [[Category - Airspeeder tactics|Category:Airspeeder tactics]]
+- [[Category - Chiss Ascendancy military tactics|Category:Chiss Ascendancy military tactics]]
+- [[Category - Ground vehicle tactics|Category:Ground vehicle tactics]]
+- [[Category - Infantry tactics|Category:Infantry tactics]]
+- [[Category - Naval tactics|Category:Naval tactics]]
+- [[Category - Separatist tactics|Category:Separatist tactics]]
+- [[Category - Starfighter tactics|Category:Starfighter tactics]]
 - [[Combined arms]]
 - [[Core Overload]]
 - [[Covert Shroud Maneuver]]

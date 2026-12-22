@@ -3,8 +3,8 @@ title: "Korsin Bentado"
 aliases:
   - "Bentado"
 source: "https://starwars.fandom.com/wiki/Korsin_Bentado"
-revision: 15775085
-archived: 2026-12-02
+revision: 15893773
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -274,8 +274,8 @@ Bentado also appeared in its sequel *[[Lost Tribe of the Sith - Secrets|Lost Tri
 [^Pandemonium-2]: [[Lost Tribe of the Sith - Pandemonium|*Lost Tribe of the Sith: Pandemonium*]] — *[[Star Wars - Lost Tribe of the Sith - The Collected Stories|Star Wars: Lost Tribe of the Sith: The Collected Stories]]*
 [^Secrets-3]: *[[Lost Tribe of the Sith - Secrets|Lost Tribe of the Sith: Secrets]]*
 [^JJM-Email-4]: Email from [[John Jackson Miller]] on [[January 22]], [[2014]] — Used with permission
-[^Farawaypress-Pantheon-5]: [Lost Tribe of the Sith Part 7: Pantheon](https://www.farawaypress.com/ebooks/sw-losttribeofthesith7.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) (backup link not available)
-[^Farawaypress-The-Collected-Stories-6]: [Lost Tribe of the Sith: The Collected Stories](https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120704032111/https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html))
+[^Farawaypress-Pantheon-5]: [Lost Tribe of the Sith Part 7: Pantheon](https://www.farawaypress.com/fiction/starwars-losttribeofthesith7) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20260218030027/https://www.farawaypress.com/fiction/starwars-losttribeofthesith7))
+[^Farawaypress-The-Collected-Stories-6]: [Lost Tribe of the Sith: The Collected Stories](https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120704032111/https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html))
 
 In other languages
 

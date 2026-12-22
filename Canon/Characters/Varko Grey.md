@@ -1,8 +1,8 @@
 ---
 title: "Varko Grey"
 source: "https://starwars.fandom.com/wiki/Varko_Grey"
-revision: 15830954
-archived: 2026-12-03
+revision: 15890996
+archived: 2026-12-21
 categories:
   - "[[Category - Aces]]"
   - "[[Category - Canon articles]]"
@@ -114,6 +114,7 @@ Varko Grey is a character created for the [[2020]] [[Star Wars video games|video
 - [With the *Star Wars: Squadrons* CG Short "Hunted," EA, Motive Studios, and ILM Tell a New Kind of *Star Wars* Story](https://www.starwars.com/news/star-wars-squadrons-hunted) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200914151201/https://www.starwars.com/news/star-wars-squadrons-hunted)) (First identified as Varko)
 - [8 *Star Wars* Characters to Celebrate Pride Month](https://www.starwars.com/news/8-star-wars-characters-to-celebrate-pride-month) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210624131404/https://www.starwars.com/news/8-star-wars-characters-to-celebrate-pride-month))
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 - [The Overseer](https://www.starwars.com/databank/the-overseer) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200619000000/https://www.starwars.com/databank/the-overseer)) (Indirect mention only)
 - [Titan Squadron](https://www.starwars.com/databank/titan-squadron) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200619000856/https://www.starwars.com/databank/titan-squadron)) (Picture only)
 - [Varko Grey](https://www.starwars.com/databank/varko-grey) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200914161402/https://www.starwars.com/databank/varko-grey))

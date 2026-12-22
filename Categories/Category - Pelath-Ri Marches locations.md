@@ -1,11 +1,17 @@
 ---
 title: "Category:Pelath-Ri Marches locations"
+aliases:
+  - "Category:Pelath-Ri Marches locations"
+source: "https://starwars.fandom.com/wiki/Category:Pelath-Ri_Marches_locations"
+revision: 5190079
+archived: 2026-12-22
+categories:
+  - "[[Category - Voss locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pelath-Ri Marches locations
+Locations in the [[Pelath-Ri Marches]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

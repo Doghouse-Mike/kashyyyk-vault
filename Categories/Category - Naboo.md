@@ -1,11 +1,23 @@
 ---
 title: "Category:Naboo"
+aliases:
+  - "Category:Naboo"
+source: "https://starwars.fandom.com/wiki/Category:Naboo"
+revision: 14844980
+archived: 2026-12-22
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Naboo culture]]"
+  - "[[Category - Naboo residents]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Naboo (people)|Naboo]], a [[Human|human]] cultural group from the [[Planet|planet]] [[Naboo]].
 
-# Naboo
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%91%E1%83%A3%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

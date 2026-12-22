@@ -1,15 +1,27 @@
 ---
 title: "Category:Flying insects"
+aliases:
+  - "Category:Flying insects"
+source: "https://starwars.fandom.com/wiki/Category:Flying_insects"
+revision: 13542762
+archived: 2026-12-21
+categories:
+  - "[[Category - Flying creatures]]"
+  - "[[Category - Insects]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Flying [[Insect|insects]].
 
-# Flying insects
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Insectos_voladores)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%A4%E1%83%A0%E1%83%98%E1%83%9C%E1%83%90%E1%83%95%E1%83%98_%E1%83%9B%E1%83%AC%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (54)
+## Pages in this category (57)
 
 - [[Alderaanian flare-wing]]
 - [[Bee - Legends|Bee/Legends]]
@@ -20,6 +32,9 @@ tags:
 - [[Brendoki flutterby]]
 - [[Can-cell]]
 - [[Can-cell - Legends|Can-cell/Legends]]
+- [[Category - Butterflies|Category:Butterflies]]
+- [[Category - Flies|Category:Flies]]
+- [[Category - Moths|Category:Moths]]
 - [[Challat eater]]
 - [[Chiru]]
 - [[Cidwen]]

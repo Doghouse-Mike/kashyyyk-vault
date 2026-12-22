@@ -1,8 +1,8 @@
 ---
 title: "Booton Piton"
 source: "https://starwars.fandom.com/wiki/Booton_Piton"
-revision: 15881077
-archived: 2026-12-02
+revision: 15905616
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -23,7 +23,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Human - Legends\|Human]][^AOTC-1] |
 > | Gender | [[Gender - Legends\|Female]][^SWI75-2] |
-> | Skin color | [[Color - Legends\|Light]][^AOTC-1] |
+> | Skin color | Light[^AOTC-1] |
 
 **Booton Piton** was a [[Human - Legends|Human]] [[Gender - Legends|female]] who, in [[22 BBY - Legends|22 BBY]], visited the [[Uscru Entertainment District - Legends|Uscru Entertainment District]] of the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]]. While walking in the district, the Human witnessed [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell's]] [[Koro-2 all-environment exodrive airspeeder (2)|airspeeder]] descending down into the district and eventually approached the vehicle after it crashed. Piton shortly thereafter visited the [[Outlander Club - Legends|Outlander Club]] with the [[Rodian - Legends|Rodian]] [[Nardi Shodu]] on an errand.
 
@@ -50,7 +50,7 @@ During the Outlander visit,[^AOTC-1] Piton wore a form-fitting hunters [[Clothin
 
 ## Behind the scenes
 
-Booton Piton appeared in [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^AOTC-1] for which the Outlander Club scenes including the character were shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-8] The uncredited extra[^AOTC-1] playing Piton had to guide around the masked extra playing Nardi Shodu.[^SWI75-2] Prior to the film's release, Piton was first revealed in the web documentary "[[Making Episode II Webdocs|A Twinkle Beyond Pluto]],"[^ATBP-9] released on [[July 31]], [[2001]].[^ATBP-Date-10] The character then first appeared the film and in a cutscene in its [[Star Wars - Episode II Attack of the Clones (video game)|video game adaptation]],[^AOTC-1][^GBA-11] both of which released on [[May 16]], [[2002]].[^Year-12][^GBADate-13] Piton was named through the web article "[[Cantina Roll-Call - Shedding Light on Some Alien Aliases|Cantina Roll-Call: Shedding Light on Some Alien Aliases]]," published on [[May 2]], [[2003]]. The character's name appeared on a production sheet documenting Outlander Club patrons included in the article.[^crc-14]
+Booton Piton appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^AOTC-1] for which the Outlander Club scenes including the character were shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-8] The uncredited extra[^AOTC-1] playing Piton had to guide around the masked extra playing Nardi Shodu.[^SWI75-2] Prior to the film's release, Piton was first revealed in the web documentary "[[Making Episode II Webdocs|A Twinkle Beyond Pluto]],"[^ATBP-9] released on [[July 31]], [[2001]].[^ATBP-Date-10] The character then first appeared in the film and in a cutscene in its [[Star Wars - Episode II Attack of the Clones (video game)|video game adaptation]],[^AOTC-1][^GBA-11] both of which released on [[May 16]], [[2002]].[^Year-12][^GBADate-13] Piton was named through the web article "[[Cantina Roll-Call - Shedding Light on Some Alien Aliases|Cantina Roll-Call: Shedding Light on Some Alien Aliases]]," published on [[May 2]], [[2003]]. The character's name appeared on a production sheet documenting Outlander Club patrons included in the article.[^crc-14]
 
 ## Appearances
 
@@ -69,6 +69,9 @@ Booton Piton appeared in [[Prequel trilogy|prequel trilogy]] film [[Star Wars - 
 - [[The Official Star Wars Fact File 47|*The Official Star Wars Fact File* 47]] ASS 1-4: The Search for Amidala's Assassin (Picture only)
 - [[Star Wars Adventures Magazine 2|*Star Wars Adventures Magazine* 2]] (Picture only)
 - [[Cantina Roll-Call - Shedding Light on Some Alien Aliases|Cantina Roll-Call: Shedding Light on Some Alien Aliases]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20060529045036/https://www.starwars.com/episode-iv/bts/article/f20030502/index.html)) ([original site](https://www.starwars.com/episode-iv/bts/article/f20030502/index.html) is defunct) (First identified as Booton Piton)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Star Wars Q&A|*Star Wars* Q&A]]" — [[Star Wars Insider 73|*Star Wars Insider* 73]] (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]]

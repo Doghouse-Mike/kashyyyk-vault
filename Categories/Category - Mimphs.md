@@ -1,11 +1,18 @@
 ---
 title: "Category:Mimphs"
+aliases:
+  - "Category:Mimphs"
+source: "https://starwars.fandom.com/wiki/Category:Mimphs"
+revision: 10966673
+archived: 2026-12-22
+categories:
+  - "[[Category - Endorians]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mimphs
+[[Mimph|Mimphs]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

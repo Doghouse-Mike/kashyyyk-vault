@@ -1,11 +1,16 @@
 ---
 title: "Category:RPG adventures that need plot summary"
+aliases:
+  - "Category:RPG adventures that need plot summary"
+source: "https://starwars.fandom.com/wiki/Category:RPG_adventures_that_need_plot_summary"
+revision: 15360530
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for articles on roleplaying adventures that lack plot summaries.
 
-# RPG adventures that need plot summary
+To place an article in this category, please use the template {{Plot|adventure}}.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

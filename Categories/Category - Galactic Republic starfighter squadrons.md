@@ -1,11 +1,22 @@
 ---
 title: "Category:Galactic Republic starfighter squadrons"
+aliases:
+  - "Category:Galactic Republic starfighter squadrons"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_starfighter_squadrons"
+revision: 14443181
+archived: 2026-12-21
+categories:
+  - "[[Category - Military units and formations of the Republic Navy by size]]"
+  - "[[Category - Starfighter squadrons by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **[[Starfighter|starfighter]] [[Squadron|squadrons]]** that served with the [[Galactic Republic]] throughout its history.
 
-# Galactic Republic starfighter squadrons
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Cumhuriyet_y%C4%B1ld%C4%B1z_sava%C5%9F%C3%A7%C4%B1s%C4%B1_filolar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: Empire: In the Shadows of Their Fathers (TPB)"
   - "Star Wars: Empire: Volume Six: In the Shadows of Their Fathers"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Empire_Volume_6:_In_the_Shadows_of_Their_Fathers"
-revision: 14743929
-archived: 2026-12-03
+revision: 15887514
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -78,4 +78,5 @@ Full cover art
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%90:_%E1%83%9B%E1%83%94%E1%83%94%E1%83%A5%E1%83%95%E1%83%A1%E1%83%94_%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%98:_%E1%83%9B%E1%83%90%E1%83%97%E1%83%98_%E1%83%9B%E1%83%90%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A9%E1%83%A0%E1%83%93%E1%83%98%E1%83%9A%E1%83%A8%E1%83%98)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%90:_%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%98_6:_%E1%83%9B%E1%83%90%E1%83%97%E1%83%98_%E1%83%9B%E1%83%90%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A9%E1%83%A0%E1%83%93%E1%83%98%E1%83%9A%E1%83%A8%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/W_cieniu_ojc%C3%B3w_(wydanie_zbiorcze%29)

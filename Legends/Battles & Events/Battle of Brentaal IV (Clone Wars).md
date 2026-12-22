@@ -1,8 +1,8 @@
 ---
 title: "Battle of Brentaal IV (Clone Wars)"
 source: "https://starwars.fandom.com/wiki/Battle_of_Brentaal_IV_(Clone_Wars)"
-revision: 15873760
-archived: 2026-12-02
+revision: 15893454
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 22 BBY]]"
   - "[[Category - Battles of Brentaal IV]]"
@@ -78,6 +78,7 @@ A clone trooper who had been present during the battle later participated in an 
 - [[The Official Star Wars Fact File 116|*The Official Star Wars Fact File* 116]] SHA 7-8: Shaak Ti
 - [[The Official Star Wars Fact File 118|*The Official Star Wars Fact File* 118]] MAC 17-18: Mace Windu
 - *[[The New Essential Chronology]]* (First identified as Battle of Brentaal)
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[Star Wars Fandex Deluxe Edition]]*
 - *[[The Essential Atlas]]*
 - *[[Galaxy at War]]*

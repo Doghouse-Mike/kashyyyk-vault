@@ -1,11 +1,17 @@
 ---
 title: "Category:Mandallian Giants"
+aliases:
+  - "Category:Mandallian Giants"
+source: "https://starwars.fandom.com/wiki/Category:Mandallian_Giants"
+revision: 3285468
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mandallian Giants
+This category is for [[Mandallian Giant|Mandallian Giants]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

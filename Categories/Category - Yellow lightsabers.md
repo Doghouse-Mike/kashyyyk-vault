@@ -1,15 +1,26 @@
 ---
 title: "Category:Yellow lightsabers"
+aliases:
+  - "Category:Yellow lightsabers"
+source: "https://starwars.fandom.com/wiki/Category:Yellow_lightsabers"
+revision: 13578092
+archived: 2026-12-22
+categories:
+  - "[[Category - Personal lightsabers]]"
+kind: "Weapons"
+weapon_class: "Lightsabers"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Color|yellow]] [[Lightsaber|lightsabers]].
 
-# Yellow lightsabers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A7%E1%83%95%E1%83%98%E1%83%97%E1%83%94%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%98%E1%83%9C%E1%83%90%E1%83%97%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%AE%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (42)
+## Pages in this category (44)
 
 - [[Arcann's lightsaber]]
 - [[Asajj Ventress's lightsaber]]
@@ -17,6 +28,8 @@ tags:
 - [[Bastila Shan's single-bladed lightsaber]]
 - [[Callista Ming's lightsaber]]
 - [[Carver Drow's lightsaber]]
+- [[Category - Images of Yun's lightsaber|Category:Images of Yun's lightsaber]]
+- [[Category - Yellow-green lightsabers|Category:Yellow-green lightsabers]]
 - [[Dagan Gera's lightsaber]]
 - [[Djovi Resmia's lightsaber]]
 - [[Don-Wan Kihotay's lightsaber]]

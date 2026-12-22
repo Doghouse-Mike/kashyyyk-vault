@@ -1,8 +1,8 @@
 ---
 title: "Sop"
 source: "https://starwars.fandom.com/wiki/Sop"
-revision: 15819804
-archived: 2026-12-03
+revision: 15895828
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Paintings and posters]]"
@@ -69,7 +69,7 @@ According to [[Pat Presley]], who designed Garazeb Orrelios and Ezra Bridger's c
 [^Legacy-2]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Legacy (episode)|Legacy]]"
 [^Presley-3]: [[Pat Presley]] ([@phattro](https://instagram.com/phattro)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/CvFtTd5RP0i) on [[July 24]], [[2023]]): "Star Wars Rebels - The Ghost Living Quarters. Now rooms for the boys of The Ghost, Kanan and Zeb/Ezra. For Kanan, an ascetic space that reflects his Jedi past. As for Zeb + Ezra room, that's just straight up "smelly boys bedroom" 🙃" ([backup link](https://megalodon.jp/2026-1102-1923-06/https://www.instagram.com:443/p/CvFtTd5RP0i)) (screenshot) (Comment by Presley: "indeed. And that pin-up is a long running inside joke among the Clone Wars + Rebels design team."; in response to: "I love that (as an artist) we always go for the pin-ups anytime we’re asked to design male quarters,…well typical male quarters.")
 [^Nichols-BlogSpot-4]: [VEHICLES](https://willnicholsportfolio.blogspot.com/2018/04/vehicles.html) — [WILL NICHOLS PORTFOLIO](https://willnicholsportfolio.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([[April 2]], [[2018]]) ([backup link](https://web.archive.org/web/20251219110853/https://willnicholsportfolio.blogspot.com/2018/04/vehicles.html))
-[^NicholsArtStation-5]: [[Will Nichols|William Nichols]] ([@songjong](https://www.artstation.com/songjong)) on [ArtStation](https://www.artstation.com): [Star Wars Clone Wars Revenge 4x22 ship](https://songjong.artstation.com/projects/w9OyZ) ([[October 3]], [[2016]]): "This was a ship (space truck) I designed for Clone Wars. It was stolen and piloted by Savage and Maul. Ventress and Kenobi would team up to fight them in the ship. There were a lot of little details in the ship (posters, twi'lek hula girl) that I designed that didnt make it into the ship but would be used later in other episodes." ([backup link](https://web.archive.org/web/20201228223904/https://songjong.artstation.com/projects/w9OyZ))
+[^NicholsArtStation-5]: [[Will Nichols|William Nichols]] ([@songjong](https://www.artstation.com/songjong)) on [ArtStation](https://www.artstation.com): [Star Wars Clone Wars Revenge 4x22 ship](https://web.archive.org/web/20201228223904/https://songjong.artstation.com/projects/w9OyZ) ([[October 3]], [[2016]]): "This was a ship (space truck) I designed for Clone Wars. It was stolen and piloted by Savage and Maul. Ventress and Kenobi would team up to fight them in the ship. There were a lot of little details in the ship (posters, twi'lek hula girl) that I designed that didnt make it into the ship but would be used later in other episodes."  ([original link](https://songjong.artstation.com/projects/w9OyZ) is obsolete)
 [^Explore-Brothers-6]: ["Brothers" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120306003606/https://www.starwars.com/explore/the-clone-wars/ep421) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep421) is obsolete)
 [^Brothers-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Brothers (episode)|Brothers]]"
 [^RoTJ-8]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]

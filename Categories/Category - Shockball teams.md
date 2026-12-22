@@ -1,11 +1,15 @@
 ---
 title: "Category:Shockball teams"
+aliases:
+  - "Category:Shockball teams"
+source: "https://starwars.fandom.com/wiki/Category:Shockball_teams"
+revision: 6212410
+archived: 2026-12-22
+categories:
+  - "[[Category - Sporting teams]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shockball teams
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

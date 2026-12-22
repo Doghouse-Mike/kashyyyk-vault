@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 101"
 aliases:
   - "Star Wars - The Official Magazine 101"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_101"
-revision: 15849992
-archived: 2026-12-03
+revision: 15890621
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -125,3 +125,7 @@ Miscellanea
    [Star Wars - Das offizielle Magazin 101](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-101-ydoswm00121) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230326210135/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-101-ydoswm00121))
 
 \
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_101)

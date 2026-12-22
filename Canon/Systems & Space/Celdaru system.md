@@ -3,8 +3,8 @@ title: "Celdaru system"
 aliases:
   - "Celdaru"
 source: "https://starwars.fandom.com/wiki/Celdaru_system"
-revision: 15188292
-archived: 2026-12-02
+revision: 15900718
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square I-8]]"

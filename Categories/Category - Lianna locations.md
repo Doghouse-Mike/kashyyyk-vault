@@ -1,11 +1,22 @@
 ---
 title: "Category:Lianna locations"
+aliases:
+  - "Category:Lianna locations"
+source: "https://starwars.fandom.com/wiki/Category:Lianna_locations"
+revision: 14928020
+archived: 2026-12-22
+categories:
+  - "[[Category - Lianna system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on [[Lianna - Legends|Lianna]].
 
-# Lianna locations
+In other languages
+
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Miejsca_na_Liannie)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars: Legion: Mandalorian Expansions"
+aliases:
+  - "Category:Star Wars: Legion: Mandalorian Expansions"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Legion:_Mandalorian_Expansions"
+revision: 15547534
+archived: 2026-12-22
+categories:
+  - "[[Category - Miniatures game expansion packs]]"
+  - "[[Category - Star Wars - Legion]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Legion: Mandalorian Expansions
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

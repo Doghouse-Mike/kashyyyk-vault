@@ -1,8 +1,8 @@
 ---
 title: "Republicana"
 source: "https://starwars.fandom.com/wiki/Republicana"
-revision: 13891895
-archived: 2026-12-03
+revision: 15889194
+archived: 2026-12-21
 categories:
   - "[[Category - Art]]"
   - "[[Category - Culture of the Galactic Republic]]"
@@ -17,7 +17,7 @@ tags:
 > ―Lestra Oxic, to Koi Quire
 >
 
-**Republicana** was a term for art and antiques from the period of the [[Galactic Republic - Legends|Galactic Republic's]] rule. [[Natasi Daala]]'s election as [[Chief of State (Galactic Alliance)|Chief of State]] of the [[Galactic Federation of Free Alliances]] led to an upswing in interest in Republicana by collectors and speculators, though devoted collectors such as [[Lord - Legends|Lord]] [[Lestra Oxic]] had been pursuing such items well before.
+**Republicana** was a term for art and antiques from the period of the [[Galactic Republic - Legends|Galactic Republic's]] rule. [[Natasi Daala]]'s election as [[Chief of State (Galactic Alliance)|Chief of State]] of the [[Galactic Federation of Free Alliances]] led to an upswing in interest in Republicana by collectors and speculators, though devoted collectors such as [[Lord - Legends|Lord]] [[Lestra Oxic]] had been pursuing such items well before.[^Millennium-Falcon-novel--1]
 
 ## Appearances
 

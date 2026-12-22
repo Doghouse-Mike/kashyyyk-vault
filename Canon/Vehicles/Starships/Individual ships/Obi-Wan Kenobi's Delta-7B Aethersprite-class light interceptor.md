@@ -3,8 +3,8 @@ title: "Obi-Wan Kenobi's Delta-7B Aethersprite-class light interceptor"
 aliases:
   - "Obi-Wan Kenobi's Delta-7B Aethersprite-class interceptor"
 source: "https://starwars.fandom.com/wiki/Obi-Wan_Kenobi's_Delta-7B_Aethersprite-class_light_interceptor"
-revision: 15447496
-archived: 2026-12-02
+revision: 15896993
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Delta-7B Aethersprite-class light interceptors]]"

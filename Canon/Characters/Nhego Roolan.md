@@ -1,13 +1,14 @@
 ---
 title: "Nhego Roolan"
 source: "https://starwars.fandom.com/wiki/Nhego_Roolan"
-revision: 15588375
-archived: 2026-12-02
+revision: 15893349
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Crime lords]]"
   - "[[Category - Males]]"
+  - "[[Category - Ualaq]]"
 skin_color:
   - "Green"
 continuity: "Canon"
@@ -21,11 +22,11 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Aqualish]][^DB-1] |
+> | Species | [[Aqualish]] ([[Ualaq]])[^DB-1] |
 > | Gender | [[Gender\|Male]][^DB-1] |
 > | Skin color | [[Green]][^DB-1] |
 
-**Nhego Roolan** was an [[Aqualish]] [[Gender|male]] [[Crime lord|crime lord]] who was active during the [[Galactic Civil War]]. At some point after [[Battle of Yavin]], he bribed [[Tusken Raider|Tusken Raiders]] to steal contraband from Jabba. He was opposed by [[Tatooine rebel cell|Saponza's Gang]] acting on behalf of [[Kada Jahr|Kada]], the head of security of [[Jabba Desilijic Tiure|Jabba]] the [[Hutt]] .[^Star-Wars-Commander-2]
+**Nhego Roolan** was an [[Ualaq]] [[Aqualish]] [[Gender|male]] [[Crime lord|crime lord]] who was active during the [[Galactic Civil War]]. At some point after [[Battle of Yavin]], he bribed [[Tusken Raider|Tusken Raiders]] to steal contraband from Jabba. He was opposed by [[Tatooine rebel cell|Saponza's Gang]] acting on behalf of [[Kada Jahr|Kada]], the head of security of [[Jabba Desilijic Tiure|Jabba]] the [[Hutt]] .[^Star-Wars-Commander-2]
 
 ## Personality and traits
 

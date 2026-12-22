@@ -1,8 +1,8 @@
 ---
 title: "Zolander"
 source: "https://starwars.fandom.com/wiki/Zolander"
-revision: 15561947
-archived: 2026-12-03
+revision: 15894905
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mid Rim sentient species]]"
@@ -41,7 +41,7 @@ tags:
 - *[[Ultimate Alien Anthology]]*
 - *[[The New Essential Guide to Alien Species]]*
 - [[Scum and Villainy (sourcebook)|*Scum and Villainy*]]
-- [[Star Wars - The Official Starships & Vehicles Collection 9|*Star Wars: The Official Starships & Vehicles Collection* 9]]
+- [[Star Wars - The Official Starships & Vehicles Collection 9|*Star Wars: The Official Starships & Vehicles Collection* 9]] [[Star Wars A–Z|Star Wars A–Z: Clawdite–Commerce Guild]]
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Clawdite](https://web.archive.org/web/20110711104924/http://starwars.com/databank/species/clawdite/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/species/clawdite/index.html) is defunct)

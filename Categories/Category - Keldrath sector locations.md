@@ -1,11 +1,17 @@
 ---
 title: "Category:Keldrath sector locations"
+aliases:
+  - "Category:Keldrath sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Keldrath_sector_locations"
+revision: 14961837
+archived: 2026-12-22
+categories:
+  - "[[Category - Tion Cluster locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Keldrath sector locations
+Locations in the [[Keldrath sector - Legends|Keldrath sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

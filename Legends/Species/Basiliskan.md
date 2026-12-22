@@ -5,8 +5,8 @@ aliases:
   - "Basiliskans"
   - "Lagartoz War Dragon"
 source: "https://starwars.fandom.com/wiki/Basiliskan"
-revision: 15800722
-archived: 2026-12-02
+revision: 15888513
+archived: 2026-12-21
 categories:
   - "[[Category - Core Worlds sentient species]]"
   - "[[Category - Dragons]]"
@@ -59,7 +59,7 @@ The Basiliskans were an intelligent, technologically advanced lizard [[Species -
 
 Lagartoz War Dragons and Mandalorian troops during a campaign in the [[New Sith Wars]] against one of the [[Dark Underlord]]'s [[Unidentified Zeltron Sith general|Sith Generals]].
 
-After the war, the Mandalorians [[Slavery - Legends|enslaved]] the Basiliskans and imported them to [[Mandalore - Legends|Mandalore]] just prior to the Mandalorians' campaign against the [[Mandallian Giant|Mandallian Giants]]. Over the millennia, these Basiliskans degenerated, losing their intellectual and technological prowess, becoming little more than beasts and coming to be known as Lagartoz War Dragons. With their tough hides, large claws, comparative intelligence, and ease of training, the Lagartoz War Dragons proved devastating in both aerial and ground fighting during later wars, such as during the [[Battle of Malrev IV|battle]] with the forces of the [[Dark Underlord]] during the [[New Sith Wars]]. They also became popular among Mandalorians as pets.[^Insider80-1]
+After the war, the Mandalorians [[Slavery - Legends|enslaved]] the Basiliskans and imported them to [[Mandalore - Legends|Mandalore]] just prior to the Mandalorians' campaign against the [[Mandallian Giant|Mandallian Giants]]. Over the millennia, these Basiliskans degenerated, losing their intellectual and technological prowess, becoming little more than beasts and coming to be known as Lagartoz War Dragons. With their tough hides, large claws, comparative intelligence, and ease of training, the Lagartoz War Dragons proved devastating in both aerial and ground fighting during later wars, such as during the [[Battle of Malrev IV|battle]] with the forces of the [[Dark Underlord]] during the [[New Sith Wars]]. With the pass of time they recovered their intellect, and even became popular among Mandalorians as pets.[^Insider80-1]
 
 During the first days of the [[Galactic Empire - Legends|Galactic Empire]], a pair of Lagartoz War Dragons swiftly flew between [[Skyhopper - Legends|skyhoppers]] in the skies of [[Nar Shaddaa - Legends|Nar Shaddaa]] when [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] spoke with the [[Jedi - Legends|Jedi]]-turned-beggar [[Vima-Da-Boda]].[^SkyeWalkers-4]
 

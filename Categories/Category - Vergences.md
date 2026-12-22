@@ -1,15 +1,25 @@
 ---
 title: "Category:Vergences"
+aliases:
+  - "Category:Vergences"
+source: "https://starwars.fandom.com/wiki/Category:Vergences"
+revision: 15896365
+archived: 2026-12-22
+categories:
+  - "[[Category - The Force]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Vergences
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Vergencias)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AB%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%A7%E1%83%90%E1%83%A0%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Verjanslar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (75)
+## Pages in this category (77)
 
 - [[Abeloth's planet]]
 - [[Abyss of Ruh]]
@@ -24,6 +34,8 @@ tags:
 - [[Bast Castle]]
 - [[Byss - Legends|Byss/Legends]]
 - [[Caleb's hut]]
+- [[Category - Je'daii Temples|Category:Je'daii Temples]]
+- [[Category - Locations on Abeloth's planet|Category:Locations on Abeloth's planet]]
 - [[Cave of Evil]]
 - [[Cave of Evil - Legends|Cave of Evil/Legends]]
 - [[Caves of Light and Shadow]]

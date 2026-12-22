@@ -1,16 +1,25 @@
 ---
 title: "Category:Trymant system locations"
+aliases:
+  - "Category:Trymant system locations"
+source: "https://starwars.fandom.com/wiki/Category:Trymant_system_locations"
+revision: 14889039
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Subterrel sector locations]]"
+  - "[[Category - Western Reaches locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trymant system locations
+Locations in the [[Trymant system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (11)
+## Pages in this category (12)
 
+- [[Category - Trymant IV locations|Category:Trymant IV locations]]
 - [[Korbatal]]
 - [[Ost Molkar]]
 - [[Praknat 3]]

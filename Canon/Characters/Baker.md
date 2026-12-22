@@ -3,8 +3,8 @@ title: "Baker"
 aliases:
   - "Baker (clone trooper)"
 source: "https://starwars.fandom.com/wiki/Baker"
-revision: 15878328
-archived: 2026-12-02
+revision: 15892916
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone Underground members]]"
@@ -68,7 +68,7 @@ Baker was careful and slow to trust, as he was uneasy about sharing information 
 
 ## Equipment
 
-As a commando, Baker was equipped in a full set of white [[Katarn-class commando armor]] and utilized a [[DC-15A blaster carbine]].[^SWZC-2]
+As a commando, Baker was equipped in a full set of white [[Katarn-class commando armor]] and utilized a [[DC-17m Interchangeable Weapon System]].[^SWZC-2]
 
 ## Behind the scenes
 

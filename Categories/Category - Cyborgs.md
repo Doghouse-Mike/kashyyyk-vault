@@ -1,15 +1,32 @@
 ---
 title: "Category:Cyborgs"
+aliases:
+  - "Category:Cyborgs"
+source: "https://starwars.fandom.com/wiki/Category:Cyborgs"
+revision: 13586460
+archived: 2026-12-21
+categories:
+  - "[[Category - Cybernetics]]"
+  - "[[Category - Individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who, at some point in their lives, were [[Cyborg - Legends|cyborgs]].
 
-# Cyborgs
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Cyborgs)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:C%C3%ADborgs)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Cyborg)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%98%E1%83%91%E1%83%9D%E1%83%A0%E1%83%92%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Cyborgi)
+- [svenska](https://starwars.fandom.com/sv/wiki/Kategori:Cyborg)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Siborglar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (293)
+## Pages in this category (300)
 
 - [[Abal Karda]]
 - [[Abav Ghart]]
@@ -44,6 +61,13 @@ tags:
 - [[Canderous Ordo]]
 - [[Carapod]]
 - [[Carter Escalon]]
+- [[Category - AJ_6 cyborg construct individuals|Category:AJ^6 cyborg construct individuals]]
+- [[Category - Cyborgs with prosthetics|Category:Cyborgs with prosthetics]]
+- [[Category - Dark Trooper models|Category:Dark Trooper models]]
+- [[Category - Iron Knights|Category:Iron Knights]]
+- [[Category - M.A.R. Corps members|Category:M.A.R. Corps members]]
+- [[Category - Members of Eclipse Squad|Category:Members of Eclipse Squad]]
+- [[Category - Power Guard models|Category:Power Guard models]]
 - [[Chemish Or]]
 - [[Colnor]]
 - [[Cragus 12]]

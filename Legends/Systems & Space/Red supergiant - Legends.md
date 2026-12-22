@@ -3,8 +3,8 @@ title: "Red supergiant/Legends"
 aliases:
   - "Red supergiant/Legends"
 source: "https://starwars.fandom.com/wiki/Red_supergiant/Legends"
-revision: 15884421
-archived: 2026-12-02
+revision: 15888453
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Supergiant types]]"
@@ -32,6 +32,7 @@ A **red supergiant** was a [[Supergiant|supergiant]] [[Star - Legends|star]] tha
 ## Appearances
 
 - [[Tales of the Jedi – The Golden Age of the Sith 1|*Tales of the Jedi – The Golden Age of the Sith* 1]] (First appearance)
+- [[Tales of the Jedi – The Fall of the Sith Empire 1|*Tales of the Jedi – The Fall of the Sith Empire* 1]] (Indirect mention only) (as flare star)
 - [[Tales of the Jedi – The Fall of the Sith Empire 4|*Tales of the Jedi – The Fall of the Sith Empire* 4]]
 - [[Tales of the Jedi – The Fall of the Sith Empire 5|*Tales of the Jedi – The Fall of the Sith Empire* 5]] (Mentioned only; in the opening crawl) (as red giant star)
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Codex entry) (as red giant)
@@ -47,7 +48,8 @@ A **red supergiant** was a [[Supergiant|supergiant]] [[Star - Legends|star]] tha
 - [[The Official Star Wars Fact File 79|*The Official Star Wars Fact File* 79]] HYP 5-6: The Great Hyperspace War (as giant star)
 - [[The Official Star Wars Fact File 97|*The Official Star Wars Fact File* 97]] SAD 1-4: Naga Sadow (Picture only)
 - [[The Official Star Wars Fact File 98|*The Official Star Wars Fact File* 98]] SAD 1-2: Naga Sadow's Meditation Sphere Ship (Picture only)
-- *[[The New Essential Chronology]]* (as giant star)
+- [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct) (as red-giant star)
+- *[[The New Essential Chronology]]* (as red giant star)
 - *[[Star Wars - Where Science Meets Imagination|Star Wars: Where Science Meets Imagination]]*
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]* (as red giant star)
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]] (Picture only)
@@ -73,4 +75,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Supergigante_roja)
 
 - Related categories:
-- Red supergiants
+- [[Category - Red supergiants|Red supergiants]]

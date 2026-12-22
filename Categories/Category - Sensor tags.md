@@ -1,11 +1,19 @@
 ---
 title: "Category:Sensor tags"
+aliases:
+  - "Category:Sensor tags"
+source: "https://starwars.fandom.com/wiki/Category:Sensor_tags"
+revision: 5423089
+archived: 2026-12-22
+categories:
+  - "[[Category - Personal sensors]]"
+  - "[[Category - Surveillance equipment]]"
+  - "[[Category - Tracking sensors]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sensor tags
+This category is for [[Surveillance tagger - Legends|sensor tags]] and related technology.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

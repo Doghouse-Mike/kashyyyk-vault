@@ -1,11 +1,10 @@
 ---
 title: "Tim Hildebrandt"
 source: "https://starwars.fandom.com/wiki/Tim_Hildebrandt"
-revision: 14014881
-archived: 2026-12-03
+revision: 15903260
+archived: 2026-12-21
 categories:
   - "[[Category - Card game artists]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
   - "[[Category - Poster artists]]"
 kind: "People"
 tags:

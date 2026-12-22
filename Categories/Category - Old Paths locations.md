@@ -1,11 +1,17 @@
 ---
 title: "Category:Old Paths locations"
+aliases:
+  - "Category:Old Paths locations"
+source: "https://starwars.fandom.com/wiki/Category:Old_Paths_locations"
+revision: 12023494
+archived: 2026-12-22
+categories:
+  - "[[Category - Voss locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Old Paths locations
+Locations in the [[Old Paths]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

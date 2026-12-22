@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Dark Times 9: Parallels, Part 4"
   - "Star Wars: Dark Times 9: Parallels, Part 4"
 source: "https://starwars.fandom.com/wiki/Dark_Times_9"
-revision: 15662910
-archived: 2026-12-02
+revision: 15905243
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -93,12 +93,12 @@ Organisms
 
 Events
 
-| - [[Clone Wars - Legends\|Clone Wars]] (Indirect mention only) - [[Skirmish on Mimban]] - [[Skirmish on unidentified jungle moon]] |
+| - [[Clone Wars - Legends\|Clone Wars]] (Indirect mention only) - [[Imperial Era - Legends\|Imperial Era]]   - [[Skirmish on Mimban]]   - [[Skirmish on unidentified jungle moon]] |
 | --- |
 
 Locations
 
-| - [[The galaxy - Legends\|The galaxy]]   - [[Mimban - Legends\|Mimban]]     - [[Haka Hai's compound]]   - [[Unidentified jungle moon (K'Kruhk)]]     - [[K'Kruhk's camp]] |
+| - [[The galaxy - Legends\|The galaxy]]   - [[Expansion Region - Legends\|Expansion Region]]     - [[Circarpous sector - Legends\|Circarpous sector]]       - [[Circarpous system - Legends\|Circarpous system]]         - [[Mimban - Legends\|Mimban]]           - [[Haka Hai's compound]]   - [[Unidentified jungle moon (K'Kruhk)]]     - [[K'Kruhk's camp]] |
 | --- |
 
 Organizations and titles
@@ -108,7 +108,7 @@ Organizations and titles
 
 Sentient species
 
-| - [[Blood Carver]] - [[Devaronian - Legends\|Devaronian]] - [[Duros - Legends\|Duros]] - [[Gotal - Legends\|Gotal]] - [[Human - Legends\|Human]] - [[Nosaurian - Legends\|Nosaurian]] - [[Twi'lek - Legends\|Twi'lek]] - [[Whiphid - Legends\|Whiphid]] - [[Tintinna - Legends\|Tintinna]] - [[Togorian - Legends\|Togorian]] - [[Zabrak - Legends\|Zabrak]] - [[Yarkora - Legends\|Yarkora]] |
+| - [[Blood Carver]] - [[Devaronian - Legends\|Devaronian]] - [[Duros - Legends\|Duros]] - [[Gotal - Legends\|Gotal]] - [[Human - Legends\|Human]] - [[Mon Calamari - Legends\|Mon Calamari]] - [[Nosaurian - Legends\|Nosaurian]] - [[Twi'lek - Legends\|Twi'lek]]   - [[Rutian - Legends\|Rutian]] - [[Tintinna - Legends\|Tintinna]] - [[Togorian - Legends\|Togorian]] - [[Whiphid - Legends\|Whiphid]] - [[Yarkora - Legends\|Yarkora]] - [[Zabrak - Legends\|Zabrak]] |
 | --- |
 
 Vehicles and vessels
@@ -118,12 +118,12 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor - Legends\|Armor]] - [[Blaster - Legends\|Blaster]] - [[Bow - Legends\|Bow]] - [[Comlink - Legends\|Comlink]] - [[Grenade - Legends\|Grenade]] - [[Hyperdrive - Legends\|Hyperdrive]] - [[Laser scalpel]] (as Laser cutter) - [[Lightsaber - Legends\|Lightsaber]] |
+| - [[Armor - Legends\|Armor]] - [[Blaster - Legends\|Blaster]]   - [[Blaster carbine - Legends\|Blaster carbine]]     - [[DC-15S - Legends\|DC-15S]] - [[Bow - Legends\|Bow]] - [[Comlink - Legends\|Comlink]] - [[Grenade - Legends\|Grenade]] - [[Hyperdrive - Legends\|Hyperdrive]] - [[Knife - Legends\|Knife]] - [[Laser scalpel]] (as Laser cutter) - [[Lightsaber - Legends\|Lightsaber]] |
 | --- |
 
 Miscellanea
 
-| - [[Blood - Legends\|Blood]] - [[Bounty - Legends\|Bounty]] (Mentioned only) - [[The Force - Legends\|The Force]]   - [[Force power - Legends\|Force power]]     - [[Force healing - Legends\|Force healing]]   - [[Force-sensitive - Legends\|Force-sensitive]] - [[May the Force be with you - Legends\|May the Force be with you]] - [[Telekinesis - Legends\|Force push]] - [[Torture - Legends\|Torture]] - [[Piercing - Legends\|Piercing]] - [[Plant - Legends\|Plant]]   - [[Tree - Legends\|Tree]] - [[Plasma - Legends\|Plasma]] - [[Plastoid - Legends\|Plastoid]] - [[Swamp - Legends\|Swamp]] - [[Torture - Legends\|Torture]] |
+| - [[Blood - Legends\|Blood]] - [[Bounty - Legends\|Bounty]] (Mentioned only) - [[The Force - Legends\|The Force]]   - [[Force power - Legends\|Force power]]     - [[Force healing - Legends\|Force healing]]     - [[Telekinesis - Legends\|Force push]]   - [[Force-sensitive - Legends\|Force-sensitive]] - [[Jungle - Legends\|Jungle]] - [[Lekku - Legends\|Lekku]] - [[May the Force be with you - Legends\|May the Force be with you]] - [[Millimeter - Legends\|Millimeter]] (Mentioned only) - [[Moon - Legends\|Moon]] - [[Torture - Legends\|Torture]] - [[Piercing - Legends\|Piercing]] - [[Plant - Legends\|Plant]]   - [[Tree - Legends\|Tree]] - [[Plasma - Legends\|Plasma]] - [[Plastoid - Legends\|Plastoid]] - [[Swamp - Legends\|Swamp]] - [[Torture - Legends\|Torture]] |
 | --- |
 
 ## Notes and references

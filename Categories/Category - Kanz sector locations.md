@@ -1,15 +1,23 @@
 ---
 title: "Category:Kanz sector locations"
+aliases:
+  - "Category:Kanz sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Kanz_sector_locations"
+revision: 14882701
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - New Territories locations]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kanz sector locations
+Locations in the [[Kanz sector - Legends|Kanz sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (56)
+## Pages in this category (64)
 
 - [[Alpinn]]
 - [[Alpinn system]]
@@ -26,6 +34,14 @@ tags:
 - [[Ayceezee system]]
 - [[Ayceezee system - Legends|Ayceezee system/Legends]]
 - [[Bimmiel system]]
+- [[Category - Atterra system locations|Category:Atterra system locations]]
+- [[Category - Bimmiel system locations|Category:Bimmiel system locations]]
+- [[Category - Ereesus locations|Category:Ereesus locations]]
+- [[Category - Kol Huro system locations|Category:Kol Huro system locations]]
+- [[Category - Lorrd system locations|Category:Lorrd system locations]]
+- [[Category - MZX32905 system locations|Category:MZX32905 system locations]]
+- [[Category - Vernid locations|Category:Vernid locations]]
+- [[Category - Zeffo locations|Category:Zeffo locations]]
 - [[Chanceuxi]]
 - [[Chanceuxi system]]
 - [[Darnaburny system]]

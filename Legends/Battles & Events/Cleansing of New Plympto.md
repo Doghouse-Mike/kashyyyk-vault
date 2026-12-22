@@ -1,8 +1,8 @@
 ---
 title: "Cleansing of New Plympto"
 source: "https://starwars.fandom.com/wiki/Cleansing_of_New_Plympto"
-revision: 15797395
-archived: 2026-12-02
+revision: 15893841
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of New Plympto]]"
   - "[[Category - Campaigns in the Core Worlds]]"
@@ -18,7 +18,7 @@ tags:
 >
 > | | |
 > |---|---|
-> | Previous | [[Order 66 - Legends\|Order 66]][^ItU-1] |
+> | Previous | [[Order 66 - Legends\|Order 66]][^Republic-79-1] |
 > | Concurrent | [[Conclave on Kessel]][^DT1-2] |
 > | Next | [[Mission to Orvax IV]][^DT3-3] |
 > | Conflict | [[Great Jedi Purge - Legends\|Great Jedi Purge]]/[[Imperial Era - Legends\|Imperial Period]] conflicts |
@@ -89,6 +89,7 @@ Top-side, the surviving Nosaurian fighters attempted to surrender to the Imperia
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[Star Wars - The Ultimate Visual Guide - Special Edition|Star Wars: The Ultimate Visual Guide: Special Edition]]*
 - *[[The Force Unleashed Campaign Guide]]*
 - *[[The Complete Star Wars Encyclopedia]]* (See *Half-Axe Pass*)
@@ -100,12 +101,11 @@ Top-side, the surviving Nosaurian fighters attempted to surrender to the Imperia
 
 ## Notes and references
 
-[^ItU-1]: ° *[[Star Wars - Republic - Into the Unknown|Star Wars: Republic: Into the Unknown]]*
+[^Republic-79-1]: [[Republic 79|*Republic* 79]]
 [^DT1-2]: [[Dark Times 1|*Dark Times* 1]]
 [^DT3-3]: [[Dark Times 3|*Dark Times* 3]]
 [^Republic-HoloNet-News-Special-Inaugural-Edition-16-5-241-4]: "[[Republic HoloNet News Special Inaugural Edition 16 - 5 - 241|Republic HoloNet News Special Inaugural Edition 16:5:241]]" establishes the [[Declaration of a New Order]] as occurring the 16:5:23, while *Republic: Into the Unknown* states that the Cleansing of New Plympto begins with the formation of the Empire.
 [^Purge-comic-book-5]: [[Purge (comic book)|*Purge*]] establishes the [[Conclave on Kessel]] as occurring one month after the Declaration of a New Order, while *Dark Times 1: The Path to Nowhere, Part 1* states that the Cleansing of New Plympto ends shortly after the conclave.
-[^Republic-79-6]: [[Republic 79|*Republic* 79]]
 
 In other languages
 
@@ -116,4 +116,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Batalha_de_Nova_Plympto_(Guerras_Cl%C3%B4nicas%29)
 
 - Related categories:
-- Battles of the Cleansing of New Plympto
+- [[Category - Battles of the Cleansing of New Plympto|Battles of the Cleansing of New Plympto]]

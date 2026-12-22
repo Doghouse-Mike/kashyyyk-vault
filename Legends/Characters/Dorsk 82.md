@@ -1,8 +1,8 @@
 ---
 title: "Dorsk 82"
 source: "https://starwars.fandom.com/wiki/Dorsk_82"
-revision: 15799337
-archived: 2026-12-02
+revision: 15892139
+archived: 2026-12-21
 categories:
   - "[[Category - Force-sensitive clones]]"
   - "[[Category - Genderless individuals]]"
@@ -115,6 +115,7 @@ In *[[The New Essential Chronology]]* Dorsk 81 is mistakenly said to have been k
 
    "[[Who's Who in the New Jedi Order]]" — [[Star Wars Insider 57|*Star Wars Insider* 57]]
 - [[The Official Star Wars Fact File 102|*The Official Star Wars Fact File* 102]] JED 11-12: Jedi Field Equipment (Picture only)
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
 - *[[The New Essential Chronology]]*
 - *[[The Complete Star Wars Encyclopedia]]*

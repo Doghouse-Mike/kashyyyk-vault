@@ -1,11 +1,17 @@
 ---
 title: "Category:Peacemaker-class cruisers"
+aliases:
+  - "Category:Peacemaker-class cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Peacemaker-class_cruisers"
+revision: 14095288
+archived: 2026-12-22
+categories:
+  - "[[Category - Personal cruisers]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Peacemaker-class cruisers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

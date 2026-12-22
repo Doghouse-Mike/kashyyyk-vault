@@ -1,11 +1,17 @@
 ---
 title: "Category:Questal locations"
+aliases:
+  - "Category:Questal locations"
+source: "https://starwars.fandom.com/wiki/Category:Questal_locations"
+revision: 14928188
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Questal sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Questal locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

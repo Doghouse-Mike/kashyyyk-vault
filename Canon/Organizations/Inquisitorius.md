@@ -5,8 +5,8 @@ aliases:
   - "Inquisitorius Program"
   - "Order of Inquisitors"
 source: "https://starwars.fandom.com/wiki/Inquisitorius"
-revision: 15876259
-archived: 2026-12-02
+revision: 15896988
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dark side organizations]]"
@@ -215,7 +215,7 @@ During the hunt for the Jedi Nari on Tatooine, the Grand Inquisitor, Fifth Broth
 > ―Darth Sidious
 >
 
-![The double-bladed lightsaber of the Grand Inquisitor.|400](https://static.wikia.nocookie.net/starwars/images/e/e8/GrandInquisitorsLightsaber-DisneyXD.png/revision/latest/scale-to-width-down/800)
+![The double-bladed lightsaber of the Grand Inquisitor.|250](https://static.wikia.nocookie.net/starwars/images/e/e8/GrandInquisitorsLightsaber-DisneyXD.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > The double-bladed lightsaber of the Grand Inquisitor.
@@ -1036,4 +1036,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%86%D0%BD%D0%BA%D0%B2%D1%96%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D1%96%D0%B9)
 
 - Related categories:
-- Members of the Inquisitorius
+- [[Category - Members of the Inquisitorius|Members of the Inquisitorius]]

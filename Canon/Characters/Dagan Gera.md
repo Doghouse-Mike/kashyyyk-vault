@@ -1,8 +1,8 @@
 ---
 title: "Dagan Gera"
 source: "https://starwars.fandom.com/wiki/Dagan_Gera"
-revision: 15878871
-archived: 2026-12-02
+revision: 15889139
+archived: 2026-12-21
 categories:
   - "[[Category - Arkanians]]"
   - "[[Category - Bedlam Raiders members]]"
@@ -19,7 +19,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Dagan Gera
-> ![Dagan Gera|250](https://static.wikia.nocookie.net/starwars/images/6/62/Dagan_Gera.png/revision/latest/scale-to-width-down/800)
+> ![Dagan Gera JediSurvivor pic|250](https://static.wikia.nocookie.net/starwars/images/1/11/Dagan_Gera_JediSurvivor_pic.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -177,7 +177,7 @@ With Gera dead, Kestis and Bode retrieved the compass, while the latter also sec
 > ―Santari Khri and Dagan Gera
 >
 
-![Dagan Gera|185](https://static.wikia.nocookie.net/starwars/images/1/11/Dagan_Gera_JediSurvivor_pic.png/revision/latest/scale-to-width-down/800)
+![Dagan Gera|185](https://static.wikia.nocookie.net/starwars/images/6/62/Dagan_Gera.png/revision/latest/scale-to-width-down/800)
 
 Dagan Gera
 

@@ -1,11 +1,15 @@
 ---
 title: "Category:Shatter-class WarMasters"
+aliases:
+  - "Category:Shatter-class WarMasters"
+source: "https://starwars.fandom.com/wiki/Category:Shatter-class_WarMasters"
+revision: 14098356
+archived: 2026-12-22
+categories:
+  - "[[Category - Dreadnoughts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shatter-class WarMasters
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Atallo"
 source: "https://starwars.fandom.com/wiki/Atallo"
-revision: 15784002
-archived: 2026-12-02
+revision: 15891566
+archived: 2026-12-21
 categories:
   - "[[Category - Cut content from Star Wars - Knights of the Old Republic II - The Sith Lords]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -33,7 +33,7 @@ tags:
 
 ## Behind the scenes
 
-Atallo was originally part of a subquest in *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* entitled "Yima's Suspicion", in which the player character—Meetra Surik—could help Yima uncover Atallo's crimes and either persuade him to confess or blackmail him. Regardless of which path Surik took, Atallo would be killed by the Czerka Security Division after the player met with him.
+Atallo was originally part of a sidequest in *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* entitled "Yima's Suspicion", in which the player character—Meetra Surik—could help Lieutenant Yima uncover Atallo's crimes and either persuade him to confess or blackmail him. Regardless of which path Surik took, Atallo would be killed by the Czerka Security Division after the player met with him.
 
 Like many other aspects of *Star Wars: Knights of the Old Republic II: The Sith Lords*, this sidequest was eventually cut from the final product, and Surik meets neither Yima nor Atallo in the game—although the former is mentioned by TSF Lieutenant [[Dol Grenn]]. However, the contents of the journal entries for the sidequest, and the conversation with Yima in which she mentions Atallo, are still accessible in the game's dialog files.
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of Vespaara"
+aliases:
+  - "Category:Organizations of Vespaara"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Vespaara"
+revision: 15641127
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Vespaara
+This category is for organizations of [[Vespaara]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

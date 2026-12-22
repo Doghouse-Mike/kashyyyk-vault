@@ -3,8 +3,8 @@ title: "Wim Magwit"
 aliases:
   - "Magwit"
 source: "https://starwars.fandom.com/wiki/Wim_Magwit"
-revision: 15646393
-archived: 2026-12-03
+revision: 15893968
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unidentified species]]"
   - "[[Category - Legends articles]]"
@@ -49,6 +49,7 @@ Magwit was always accompanied by a green [[Rabbit - Legends|rabbit]] that he wou
 - *[[The Essential Guide to Weapons and Technology]]*
 - *[[Star Wars - Boba Fett|Star Wars: Boba Fett]]*
 - [[The Official Star Wars Fact File 130|*The Official Star Wars Fact File* 130]] MAG 1-2: Magwit's Mystifying Hoop
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

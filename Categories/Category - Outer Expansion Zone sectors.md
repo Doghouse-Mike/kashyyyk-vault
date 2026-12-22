@@ -1,11 +1,17 @@
 ---
 title: "Category:Outer Expansion Zone sectors"
+aliases:
+  - "Category:Outer Expansion Zone sectors"
+source: "https://starwars.fandom.com/wiki/Category:Outer_Expansion_Zone_sectors"
+revision: 14913615
+archived: 2026-12-22
+categories:
+  - "[[Category - Sectors of the Expansion Region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Outer Expansion Zone sectors
+This category is for [[Sector|sectors]] located in the [[Outer Expansion Zone]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Bylluran system"
 aliases:
   - "Byllura system/Legends"
 source: "https://starwars.fandom.com/wiki/Bylluran_system"
-revision: 15796553
-archived: 2026-12-02
+revision: 15900038
+archived: 2026-12-21
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"
@@ -40,7 +40,7 @@ tags:
 > | **Societal information** | |
 > | Affiliation | • [[Sith - Legends\|Sith]]<br>• [[Dyarchy]]<br>• [[Arkadianate]] |
 
-The **Bylluran system** was a [[Star system - Legends|star system]] that was located in the [[Grumani sector - Legends|Grumani sector]], in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. The [[Planet - Legends|planet]] [[Byllura]] was located in the system, and during the [[Republic Dark Age]], it served as the [[Capital - Legends|capital]] world of the [[Dyarchy]], a [[Sith - Legends|Sith]] state that was led by the child [[Sith Lord - Legends|Sith Lords]] [[Dromika]] and [[Quillan (Sith)|Sith]]. In c. [[1032 BBY - Legends|1032 BBY]], forces of the [[Arkadianate]] Sith state [[Battle of Byllura|clashed]] with the [[Dyarchy Fleet]] over Byllura, and control of the planet fell to the Arkadianites.
+The **Bylluran system** was a [[Star system - Legends|star system]] that was located in the [[Grumani sector - Legends|Grumani sector]], in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. The [[Planet - Legends|planet]] [[Byllura]] was located in the system, and during the [[Republic Dark Age]], it served as the [[Capital - Legends|capital]] world of the [[Dyarchy]], a [[Sith - Legends|Sith]] state that was led by the child [[Sith Lord - Legends|Sith Lords]] [[Dromika]] and [[Quillan (Sith)|Quillan]]. In c. [[1032 BBY - Legends|1032 BBY]], forces of the [[Arkadianate]] Sith state [[Battle of Byllura|clashed]] with the [[Dyarchy Fleet]] over Byllura, and control of the planet fell to the Arkadianites.
 
 ## Behind the scenes
 

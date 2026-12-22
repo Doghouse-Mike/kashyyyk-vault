@@ -1,11 +1,17 @@
 ---
 title: "Category:Cloud City districts"
+aliases:
+  - "Category:Cloud City districts"
+source: "https://starwars.fandom.com/wiki/Category:Cloud_City_districts"
+revision: 10869396
+archived: 2026-12-21
+categories:
+  - "[[Category - Cloud City locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cloud City districts
+For quarters and districts in [[Cloud City]], [[Bespin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

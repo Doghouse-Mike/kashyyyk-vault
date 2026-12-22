@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Trilogy Scrapbook"
+aliases:
+  - "Category:Star Wars Trilogy Scrapbook"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Trilogy_Scrapbook"
+revision: 15491752
+archived: 2026-12-22
+categories:
+  - "[[Category - Scrapbooks]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Trilogy Scrapbook
+This category is for Star Wars Trilogy Scrapbook, a series of scrapbooks published by [[Scholastic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

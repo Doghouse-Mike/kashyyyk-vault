@@ -1,8 +1,8 @@
 ---
 title: "Civ Sila"
 source: "https://starwars.fandom.com/wiki/Civ_Sila"
-revision: 15878297
-archived: 2026-12-02
+revision: 15905751
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -86,6 +86,7 @@ Civ Sila appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Set Piece|Set Piece: The Outlander Club]]" — [[Star Wars Insider 65|*Star Wars Insider* 65]] (Picture only)
+- [[Star Wars (Hasbro toy line)|Hasbro's *Star Wars* toy line]] ('03 Basic Figure: [#38: Ayy Vida (Outlander Nightclub Patron)](https://www.rebelscum.com/sw0338ayyvida.asp))  ([backup link](https://web.archive.org/web/20210126032252/https://www.rebelscum.com/sw0338ayyvida.asp)) (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]] (First identified as Civ Sila)

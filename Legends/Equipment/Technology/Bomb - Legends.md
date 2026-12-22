@@ -4,8 +4,8 @@ aliases:
   - "Bomb/Legends"
   - "Sundar bomb"
 source: "https://starwars.fandom.com/wiki/Bomb/Legends"
-revision: 15879204
-archived: 2026-12-02
+revision: 15886900
+archived: 2026-12-21
 categories:
   - "[[Category - Demolition technology]]"
   - "[[Category - Legends articles]]"
@@ -70,6 +70,9 @@ A **bomb** was an explosive device. Types of bomb included: [[Ammonia bomb|ammon
 - *[[Star Wars - Rogue Squadron - The Official Nintendo Player's Guide|Star Wars: Rogue Squadron: The Official Nintendo Player's Guide]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
 - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
 - *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
@@ -89,4 +92,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Bomba)
 
 - Related categories:
-- Bombs
+- [[Category - Bombs|Bombs]]

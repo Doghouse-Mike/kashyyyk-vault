@@ -1,8 +1,8 @@
 ---
 title: "Mission to investigate Mygeeto"
 source: "https://starwars.fandom.com/wiki/Mission_to_investigate_Mygeeto"
-revision: 14793505
-archived: 2026-12-02
+revision: 15900830
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 4 ABY]]"
   - "[[Category - Battles of Mygeeto]]"
@@ -20,7 +20,7 @@ tags:
 > | | |
 > |---|---|
 > | Previous | [[Duel on the Wheel]][^DOD-1] |
-> | Concurrent | [[Skirmish on Coruscant (Kyber Saber)\|Skirmish on Coruscant]][^ROTKS-2] |
+> | Concurrent | [[Clash on Coruscant - LEGO\|Clash on Coruscant]][^ROTKS-2] |
 > | Next | [[Mission to obtain a Type A vector coil]][^Home-One-3] |
 > | Conflict | [[Galactic Civil War]][^ROTKS-2] |
 > | Objective | Investigate the reports that the [[Alliance to Restore the Republic\|Rebel Alliance]] were gathering near [[Mygeeto]].[^ROTKS-2] |
@@ -32,7 +32,7 @@ tags:
 > ―Emperor Sheev Palpatine to [[Anakin Skywalker|Darth Vader]]
 >
 
-During the twenty-third celebration of [[Empire Day]], [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] received a report that the [[Alliance to Restore the Republic|Rebel Alliance]] was gathering near the [[Planet|planet]] [[Mygeeto]], Palpatine had his [[Sith apprentice|apprentice]] [[Anakin Skywalker|Darth Vader]] **investigate** to see if the report were true. Vader found the [[Rebel Alliance Navy|rebel fleet]] around Mygeeto. Before he could deal with them, Palpatine called him back to deal with [[Naare]]'s [[Skirmish on Coruscant (Kyber Saber)|attack]] on [[Coruscant]].[^ROTKS-2]
+During the twenty-third celebration of [[Empire Day]], [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] received a report that the [[Alliance to Restore the Republic|Rebel Alliance]] was gathering near the [[Planet|planet]] [[Mygeeto]], Palpatine had his [[Sith apprentice|apprentice]] [[Anakin Skywalker|Darth Vader]] **investigate** to see if the report were true. Vader found the [[Rebel Alliance Navy|rebel fleet]] around Mygeeto. Before he could deal with them, Palpatine called him back to deal with [[Naare]]'s [[Clash on Coruscant - LEGO|attack]] on [[Coruscant]].[^ROTKS-2]
 
 ## Appearances
 

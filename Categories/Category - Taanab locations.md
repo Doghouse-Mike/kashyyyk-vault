@@ -1,11 +1,22 @@
 ---
 title: "Category:Taanab locations"
+aliases:
+  - "Category:Taanab locations"
+source: "https://starwars.fandom.com/wiki/Category:Taanab_locations"
+revision: 14928305
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Taanab system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the [[Planet - Legends|planet]] [[Taanab - Legends|Taanab]].
 
-# Taanab locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Taanab)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

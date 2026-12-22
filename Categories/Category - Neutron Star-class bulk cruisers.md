@@ -1,11 +1,19 @@
 ---
 title: "Category:Neutron Star-class bulk cruisers"
+aliases:
+  - "Category:Neutron Star-class bulk cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Neutron_Star-class_bulk_cruisers"
+revision: 8393716
+archived: 2026-12-22
+categories:
+  - "[[Category - Bulk cruisers]]"
+  - "[[Category - Rendili StarDrive products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Neutron Star-class bulk cruisers
+This category is for [[Neutron Star-class bulk cruiser - Legends|*Neutron Star*-class bulk cruisers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

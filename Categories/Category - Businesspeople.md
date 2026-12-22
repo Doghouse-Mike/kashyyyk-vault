@@ -1,15 +1,28 @@
 ---
 title: "Category:Businesspeople"
+aliases:
+  - "Category:Businesspeople"
+source: "https://starwars.fandom.com/wiki/Category:Businesspeople"
+revision: 13986299
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for businesspeople and associates.
 
-# Businesspeople
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Gente_de_negocios)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Hommes_d%27affaires)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%98%E1%83%96%E1%83%9C%E1%83%94%E1%83%A1%E1%83%9B%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0%C5%9F_insanlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (413)
+## Pages in this category (423)
 
 - [[Aarno Dering]]
 - [[Abagga Creel]]
@@ -66,7 +79,6 @@ tags:
 - [[Brevis Taug]]
 - [[Brogan Ley]]
 - [[Bruckner]]
-- [[Bufon Taire - Legends|Bufon Taire/Legends]]
 - [[Burdek Masst]]
 - [[Byll Shotaleve]]
 - [[Caba'Zan]]
@@ -74,6 +86,17 @@ tags:
 - [[Calina Colman]]
 - [[Carmilla Vandangante]]
 - [[Cas Ennyl Yllek]]
+- [[Category - Arms dealers|Category:Arms dealers]]
+- [[Category - Business owners and executives|Category:Business owners and executives]]
+- [[Category - Commerce Guild members|Category:Commerce Guild members]]
+- [[Category - Corporate Alliance personnel|Category:Corporate Alliance personnel]]
+- [[Category - Corporate Sector Authority employees|Category:Corporate Sector Authority employees]]
+- [[Category - Czerka employees|Category:Czerka employees]]
+- [[Category - Entrepreneurs|Category:Entrepreneurs]]
+- [[Category - InterGalactic Banking Clan members|Category:InterGalactic Banking Clan members]]
+- [[Category - Merchants|Category:Merchants]]
+- [[Category - Techno Union members|Category:Techno Union members]]
+- [[Category - Trade Federation members|Category:Trade Federation members]]
 - [[Ceezee]]
 - [[Cellia Moten]]
 - [[Cha'ba]]

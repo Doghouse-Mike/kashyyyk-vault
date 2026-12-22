@@ -1,11 +1,17 @@
 ---
 title: "Category:Guter Wade system locations"
+aliases:
+  - "Category:Guter Wade system locations"
+source: "https://starwars.fandom.com/wiki/Category:Guter_Wade_system_locations"
+revision: 15123289
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Trilon sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Guter Wade system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

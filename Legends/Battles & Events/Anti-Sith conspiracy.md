@@ -3,8 +3,8 @@ title: "Anti-Sith conspiracy"
 aliases:
   - "Anti-Sith coup attempt"
 source: "https://starwars.fandom.com/wiki/Anti-Sith_conspiracy"
-revision: 15794152
-archived: 2026-12-02
+revision: 15893909
+archived: 2026-12-21
 categories:
   - "[[Category - Campaigns during the Imperial Period]]"
   - "[[Category - Campaigns in the Core Worlds]]"
@@ -192,6 +192,7 @@ As explained by writer [[Scott Allie]], in the original drafts of *[[Star Wars -
 - [[The Official Star Wars Fact File 135|*The Official Star Wars Fact File* 135]] BET 5-6: Imperial Betrayal
 - [[The Official Star Wars Fact File 137|*The Official Star Wars Fact File* 137]] BET 7-8: Imperial Betrayal
 - *[[The New Essential Chronology]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 - *[[Rebellion Era Campaign Guide]]*
 
 ## Notes and references

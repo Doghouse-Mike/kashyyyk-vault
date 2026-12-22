@@ -3,8 +3,8 @@ title: "M-3VO"
 aliases:
   - "Meevo"
 source: "https://starwars.fandom.com/wiki/M-3VO"
-revision: 15878201
-archived: 2026-12-02
+revision: 15897937
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids of the Galactic Republic]]"

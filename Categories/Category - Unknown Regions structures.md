@@ -1,11 +1,18 @@
 ---
 title: "Category:Unknown Regions structures"
+aliases:
+  - "Category:Unknown Regions structures"
+source: "https://starwars.fandom.com/wiki/Category:Unknown_Regions_structures"
+revision: 15137345
+archived: 2026-12-22
+categories:
+  - "[[Category - Structures by region]]"
+  - "[[Category - Unknown Regions locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Unknown Regions structures
+This category is for structures located in the [[Unknown Regions]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

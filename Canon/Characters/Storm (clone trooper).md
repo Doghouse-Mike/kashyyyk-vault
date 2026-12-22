@@ -1,13 +1,14 @@
 ---
 title: "Storm (clone trooper)"
 source: "https://starwars.fandom.com/wiki/Storm_(clone_trooper)"
-revision: 15727322
-archived: 2026-12-03
+revision: 15900652
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone troopers]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Members of Spider's company]]"
 homeworld:
   - "[[Kamino]]"
 continuity: "Canon"

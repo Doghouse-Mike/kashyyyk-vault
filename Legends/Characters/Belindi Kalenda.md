@@ -3,8 +3,8 @@ title: "Belindi Kalenda"
 aliases:
   - "Belindi"
 source: "https://starwars.fandom.com/wiki/Belindi_Kalenda"
-revision: 15758577
-archived: 2026-12-02
+revision: 15894798
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Females]]"
@@ -14,6 +14,8 @@ categories:
   - "[[Category - New Republic Intelligence personnel]]"
 homeworld:
   - "[[Coruscant - Legends]]"
+skin_color:
+  - "Dark"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -31,6 +33,7 @@ tags:
 > | Species | [[Human - Legends\|Human]][^Ambush-at-Corellia-2] |
 > | Gender | [[Gender - Legends\|Female]][^Ambush-at-Corellia-2] |
 > | Hair color | [[Color - Legends\|Black]][^CTD-1] |
+> | Skin color | Dark |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[New Republic - Legends\|New Republic]][^Ambush-at-Corellia-2]<br>• [[New Republic Intelligence - Legends\|New Republic Intelligence Service]][^Ambush-at-Corellia-2]<br>• [[Galactic Federation of Free Alliances]][^Exile-3]<br>• [[Galactic Alliance Intelligence Service]][^Exile-3] |
 

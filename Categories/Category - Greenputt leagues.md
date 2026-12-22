@@ -1,11 +1,17 @@
 ---
 title: "Category:Greenputt leagues"
+aliases:
+  - "Category:Greenputt leagues"
+source: "https://starwars.fandom.com/wiki/Category:Greenputt_leagues"
+revision: 11126050
+archived: 2026-12-21
+categories:
+  - "[[Category - Sporting organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Greenputt leagues
+This category is for the various [[Greenputt|greenputt]] leagues.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

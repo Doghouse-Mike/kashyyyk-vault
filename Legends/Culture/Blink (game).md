@@ -1,8 +1,8 @@
 ---
 title: "Blink (game)"
 source: "https://starwars.fandom.com/wiki/Blink_(game)"
-revision: 15319310
-archived: 2026-12-02
+revision: 15892944
+archived: 2026-12-21
 categories:
   - "[[Category - Games]]"
   - "[[Category - Legends articles]]"
@@ -17,7 +17,8 @@ Every culture had its own version of Blink. The game followed the same basic rul
 
 ## Appearances
 
-- *[[Fate of the Jedi - Conviction|Fate of the Jedi: Conviction]]* (and [[Fate of the Jedi - Conviction (audiobook)|audiobook]]) (First appearance)
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (First appearance)
+- *[[Fate of the Jedi - Conviction|Fate of the Jedi: Conviction]]* (and [[Fate of the Jedi - Conviction (audiobook)|audiobook]])
 
 ## Notes and references
 

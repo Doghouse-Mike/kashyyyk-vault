@@ -1,11 +1,18 @@
 ---
 title: "Category:The Life Day Cookbook recipes"
+aliases:
+  - "Category:The Life Day Cookbook recipes"
+source: "https://starwars.fandom.com/wiki/Category:The_Life_Day_Cookbook_recipes"
+revision: 13587598
+archived: 2026-12-22
+categories:
+  - "[[Category - Beverages]]"
+  - "[[Category - Food]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Life Day Cookbook recipes
+[[Foodstuff|Foods]] and beverages with recipes in *[[The Life Day Cookbook]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

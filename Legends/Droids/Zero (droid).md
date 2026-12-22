@@ -1,8 +1,8 @@
 ---
 title: "Zero (droid)"
 source: "https://starwars.fandom.com/wiki/Zero_(droid)"
-revision: 15513448
-archived: 2026-12-03
+revision: 15890247
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Slicers]]"
@@ -25,7 +25,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Date destroyed | c. [[3642 BBY]],[^TOR-dates-1] [[Nar Shaddaa - Legends\|Nar Shaddaa]][^TOR-ZP-2] |
-> | Class | [[Espionage droid]] |
+> | Class | [[Espionage droid - Legends\|Espionage droid]] |
 > | **Technical specifications** | |
 > | Gender | [[Gender - Legends\|Male]][^TOR-ZP-2] |
 > | Sensor color | Blue[^TOR-ZP-2] |

@@ -1,13 +1,13 @@
 ---
 title: "Sobo Leeda"
 source: "https://starwars.fandom.com/wiki/Sobo_Leeda"
-revision: 15398296
-archived: 2026-12-03
+revision: 15893330
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Criminals]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
+  - "[[Category - Ualaq]]"
 homeworld:
   - "[[Ando - Legends]]"
 continuity: "Legends"
@@ -23,7 +23,7 @@ tags:
 > | **Biographical information** | |
 > | Homeworld | [[Ando - Legends\|Ando]] |
 > | **Descriptive information** | |
-> | Species | [[Aqualish - Legends\|Aqualish]] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Ualaq - Legends\|Ualaq]]) |
 > | Gender | [[Gender - Legends\|Male]] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Meeko Ghintee]] |

@@ -1,11 +1,17 @@
 ---
 title: "Category:C-series protocol droid models"
+aliases:
+  - "Category:C-series protocol droid models"
+source: "https://starwars.fandom.com/wiki/Category:C-series_protocol_droid_models"
+revision: 14127106
+archived: 2026-12-21
+categories:
+  - "[[Category - Cybot Galactica products]]"
+  - "[[Category - Protocol droid models]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# C-series protocol droid models
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

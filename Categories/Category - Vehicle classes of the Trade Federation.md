@@ -1,15 +1,25 @@
 ---
 title: "Category:Vehicle classes of the Trade Federation"
+aliases:
+  - "Category:Vehicle classes of the Trade Federation"
+source: "https://starwars.fandom.com/wiki/Category:Vehicle_classes_of_the_Trade_Federation"
+revision: 15617478
+archived: 2026-12-22
+categories:
+  - "[[Category - Vehicle classes of the Confederacy of Independent Systems]]"
+  - "[[Category - Vehicle models and classes by affiliation]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Classes of vehicle commissioned for or used in an official capacity for the [[Trade Federation]]—*not* for any class of vehicle ever used by a affiliated individual.
 
-# Vehicle classes of the Trade Federation
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%9D_%E1%83%A4%E1%83%94%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A5%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (38)
+## Pages in this category (40)
 
 - [[AML]]
 - [[AMT]]
@@ -17,7 +27,9 @@ tags:
 - [[Armored Assault Tank - Legends|Armored Assault Tank/Legends]]
 - [[Armored Scout Platform]]
 - [[Armored Scout Tank]]
+- [[Battle Droid Skimmer]]
 - [[Bio cannon]]
+- [[Category - Starship classes of the Trade Federation|Category:Starship classes of the Trade Federation]]
 - [[Crab Submarine]]
 - [[Driller machine]]
 - [[Energy pummel - Legends|Energy pummel/Legends]]

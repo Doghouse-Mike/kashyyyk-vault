@@ -1,15 +1,28 @@
 ---
 title: "Category:Starfighter classes"
+aliases:
+  - "Category:Starfighter classes"
+source: "https://starwars.fandom.com/wiki/Category:Starfighter_classes"
+revision: 11960529
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes]]"
+kind: "Starships"
+ship_class: "Starfighters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for models of [[Starfighter - Legends|starfighters]].
 
-# Starfighter classes
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_cazas_estelares)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%9C%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Y%C4%B1ld%C4%B1z_sava%C5%9F%C3%A7%C4%B1s%C4%B1_s%C4%B1n%C4%B1flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (335)
+## Pages in this category (346)
 
 - [[2 Warpod]]
 - [[A-type Stiletto]]
@@ -62,6 +75,17 @@ tags:
 - [[Cabur-class starfighter]]
 - [[Can-Cell class]]
 - [[Carreras starfighter]]
+- [[Category - A-series interceptor models|Category:A-series interceptor models]]
+- [[Category - A-wing starfighter models|Category:A-wing starfighter models]]
+- [[Category - Blade series models|Category:Blade series models]]
+- [[Category - Bomber classes|Category:Bomber classes]]
+- [[Category - Delta-series|Category:Delta-series]]
+- [[Category - Droid starfighter classes|Category:Droid starfighter classes]]
+- [[Category - FT-series models|Category:FT-series models]]
+- [[Category - Heavy assault starfighter classes|Category:Heavy assault starfighter classes]]
+- [[Category - TIE series models|Category:TIE series models]]
+- [[Category - X-wing starfighter models|Category:X-wing starfighter models]]
+- [[Category - Z-95 Headhunter models|Category:Z-95 Headhunter models]]
 - [[CF9 Crossfire starfighter]]
 - [[Chiss fighter]]
 - [[Chryya-class very fast courier]]
@@ -120,7 +144,7 @@ tags:
 - [[Fury-class Imperial interceptor]]
 - [[Fury-class starfighter]]
 - [[G-1 starfighter]]
-- [[G-1A starfighter]]
+- [[G-1A heavy starfighter]]
 - [[G-1A starfighter - Legends|G-1A starfighter/Legends]]
 - [[G-400]]
 - [[G-59 Cannibalizer]]

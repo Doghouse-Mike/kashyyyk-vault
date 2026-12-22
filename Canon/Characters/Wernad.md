@@ -1,12 +1,13 @@
 ---
 title: "Wernad"
 source: "https://starwars.fandom.com/wiki/Wernad"
-revision: 15057731
-archived: 2026-12-03
+revision: 15888424
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedi impostors]]"
   - "[[Category - Males]]"
+  - "[[Category - Partisan members]]"
   - "[[Category - Trandoshans]]"
 continuity: "Canon"
 kind: "Characters"

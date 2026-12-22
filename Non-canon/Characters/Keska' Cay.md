@@ -1,14 +1,14 @@
 ---
 title: "Keska' Cay"
 source: "https://starwars.fandom.com/wiki/Keska'_Cay"
-revision: 15786466
-archived: 2026-12-02
+revision: 15893304
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Assassins]]"
   - "[[Category - Cut content from Star Wars Galaxies]]"
   - "[[Category - Males]]"
   - "[[Category - Non-canon Legends articles]]"
+  - "[[Category - Ualaq]]"
 skin_color:
   - "Blue"
 continuity: "Non-canon"

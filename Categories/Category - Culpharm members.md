@@ -1,11 +1,21 @@
 ---
 title: "Category:Culpharm members"
+aliases:
+  - "Category:Culpharm members"
+source: "https://starwars.fandom.com/wiki/Category:Culpharm_members"
+revision: 12314484
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by company]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who worked for [[Culpharm]].
 
-# Culpharm members
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Culeczan_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

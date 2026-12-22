@@ -4,8 +4,8 @@ aliases:
   - "Galaxy of Fear: Ghost of the Jedi"
   - "Ghost of the Jedi"
 source: "https://starwars.fandom.com/wiki/Galaxy_of_Fear:_Ghost_of_the_Jedi"
-revision: 15828835
-archived: 2026-12-02
+revision: 15888802
+archived: 2026-12-21
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Legends media]]"
@@ -111,7 +111,7 @@ Events
 
 Locations
 
-| - [[Alderaan - Legends\|Alderaan]] (Mentioned only) - [[Clak'dor VII - Legends\|Clak'dor VII]] (Mentioned only) (as "planet Bith") - [[Corellia - Legends\|Corellia]] (Mentioned only) - [[Coruscant - Legends\|Coruscant]] (Mentioned only) - [[D'vouran]] (Mentioned only) - [[Hologram Fun World]] (Mentioned only)   - [[Nightmare Machine]] (Mentioned only) - [[Necropolis (Core Worlds)\|Necropolis]] (Mentioned only) - [[No-ad system - Legends\|No-ad system]] (Mentioned only) - [[Outer Rim Territories - Legends\|Outer Rim]]   - [[Auril systems\|Auril system]]     - [[Nespis VIII]]       - [[Nespis VIII\|Space City]]         - Solarium       - [[Jedi library (2)\|Jedi library]]   - [[Tatooine - Legends\|Tatooine]]     - [[Jabba's Palace - Legends\|Jabba's Palace]]     - [[Mos Eisley - Legends\|Mos Eisley]]       - [[Spaceport Speeders - Legends\|Spaceport Speeders]] |
+| - [[Alderaan - Legends\|Alderaan]] (Mentioned only) - [[Clak'dor VII - Legends\|Clak'dor VII]] (Mentioned only) (as "planet Bith") - [[Corellia - Legends\|Corellia]] (Mentioned only) - [[Coruscant - Legends\|Coruscant]] (Mentioned only) - [[D'vouran]] (Mentioned only) - [[Hologram Fun World]] (Mentioned only)   - [[Nightmare Machine]] (Mentioned only) - [[Necropolis (Core Worlds)\|Necropolis]] (Mentioned only) - [[No-ad system - Legends\|No-ad system]] (Mentioned only) - [[Outer Rim Territories - Legends\|Outer Rim]]   - [[Auril system - Legends\|Auril system]]     - [[Nespis VIII]]       - [[Nespis VIII\|Space City]]         - Solarium       - [[Jedi library (2)\|Jedi library]]   - [[Tatooine - Legends\|Tatooine]]     - [[Jabba's Palace - Legends\|Jabba's Palace]]     - [[Mos Eisley - Legends\|Mos Eisley]]       - [[Spaceport Speeders - Legends\|Spaceport Speeders]] |
 | --- |
 
 Organizations and titles

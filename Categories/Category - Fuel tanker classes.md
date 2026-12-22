@@ -1,11 +1,16 @@
 ---
 title: "Category:Fuel tanker classes"
+aliases:
+  - "Category:Fuel tanker classes"
+source: "https://starwars.fandom.com/wiki/Category:Fuel_tanker_classes"
+revision: 15651193
+archived: 2026-12-21
+categories:
+  - "[[Category - Tanker classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fuel tanker classes
+This category is for [[Refueling tanker|fuel tanker]] classes.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

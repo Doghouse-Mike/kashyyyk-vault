@@ -1,11 +1,16 @@
 ---
 title: "Category:Doughnuts"
+aliases:
+  - "Category:Doughnuts"
+source: "https://starwars.fandom.com/wiki/Category:Doughnuts"
+revision: 14419600
+archived: 2026-12-21
+categories:
+  - "[[Category - Breakfast foods]]"
+  - "[[Category - Pastries]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Doughnuts
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

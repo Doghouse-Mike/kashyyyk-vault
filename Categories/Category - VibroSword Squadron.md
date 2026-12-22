@@ -1,11 +1,16 @@
 ---
 title: "Category:VibroSword Squadron"
+aliases:
+  - "Category:VibroSword Squadron"
+source: "https://starwars.fandom.com/wiki/Category:VibroSword_Squadron"
+revision: 10461122
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Alliance starfighter squadrons]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# VibroSword Squadron
+For articles related to [[VibroSword Squadron]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

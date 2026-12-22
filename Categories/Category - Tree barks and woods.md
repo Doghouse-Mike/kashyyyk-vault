@@ -1,15 +1,27 @@
 ---
 title: "Category:Tree barks and woods"
+aliases:
+  - "Category:Tree barks and woods"
+source: "https://starwars.fandom.com/wiki/Category:Tree_barks_and_woods"
+revision: 15017080
+archived: 2026-12-22
+categories:
+  - "[[Category - Materials and textiles]]"
+  - "[[Category - Plants by type]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Tree|tree]] barks and [[Wood|woods]].
 
-# Tree barks and woods
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:H%C3%B6lzer)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%98%E1%83%A1_%E1%83%A5%E1%83%94%E1%83%A0%E1%83%A5%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%9C%E1%83%90%E1%83%A4%E1%83%9D%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (88)
+## Pages in this category (90)
 
 - [[Alderaanian rainbow wood]]
 - [[Apokan silveroak]]
@@ -21,6 +33,8 @@ tags:
 - [[Body-wood]]
 - [[Borl wood]]
 - [[Byrlewood]]
+- [[Category - Edible tree barks and woods|Category:Edible tree barks and woods]]
+- [[Category - Hardwoods|Category:Hardwoods]]
 - [[Cosian wood]]
 - [[Cosian wood - Legends|Cosian wood/Legends]]
 - [[Creshik wood]]

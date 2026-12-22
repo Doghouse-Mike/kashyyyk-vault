@@ -1,11 +1,18 @@
 ---
 title: "Category:Ziost locations"
+aliases:
+  - "Category:Ziost locations"
+source: "https://starwars.fandom.com/wiki/Category:Ziost_locations"
+revision: 15139426
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Ziost system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ziost locations
+This category is for locations on the [[Planet - Legends|planet]] [[Ziost - Legends|Ziost]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

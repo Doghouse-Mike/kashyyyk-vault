@@ -1,11 +1,17 @@
 ---
 title: "Category:Nashal locations"
+aliases:
+  - "Category:Nashal locations"
+source: "https://starwars.fandom.com/wiki/Category:Nashal_locations"
+revision: 9633526
+archived: 2026-12-22
+categories:
+  - "[[Category - Talus locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nashal locations
+For locations in [[Nashal]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

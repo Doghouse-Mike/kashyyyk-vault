@@ -1,8 +1,8 @@
 ---
 title: "The Fall of Kylo Ren 4"
 source: "https://starwars.fandom.com/wiki/The_Fall_of_Kylo_Ren_4"
-revision: 15885880
-archived: 2026-12-03
+revision: 15905700
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -117,7 +117,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's helmet]] - [[Breathing tube]] - [[Cannon]]   - [[Arm cannon]]     - [[Cardo's arm cannon]] - [[Comlink]] - [[Droid]] - [[Grenade]]   - [[Concussion grenade]] - [[Hologram]] - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]] - [[Melee weapon]]   - [[Axe]]     - [[Vibro-ax]]       - [[Munit'kad halberd]]         - [[Ap'lek's Mandalorian executioner vibro-ax]]   - [[Club]]     - [[War club]]       - [[Ushar's war club]]   - [[Vibro-weapon]]     - [[Vibrocleaver]]       - [[Trudgen's vibrocleaver]]     - [[Vibro-scythe]]       - [[Vicrul's scythe]] - [[Sensor]] (Mentioned only) - Tightbeam signal (First mentioned) |
+| - [[Armor]]   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's second helmet]] - [[Breathing tube]] - [[Cannon]]   - [[Arm cannon]]     - [[Cardo's arm cannon]] - [[Comlink]] - [[Droid]] - [[Grenade]]   - [[Concussion grenade]] - [[Hologram]] - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]] - [[Melee weapon]]   - [[Axe]]     - [[Vibro-ax]]       - [[Munit'kad halberd]]         - [[Ap'lek's Mandalorian executioner vibro-ax]]   - [[Club]]     - [[War club]]       - [[Ushar's war club]]   - [[Vibro-weapon]]     - [[Vibrocleaver]]       - [[Trudgen's vibrocleaver]]     - [[Vibro-scythe]]       - [[Vicrul's scythe]] - [[Sensor]] (Mentioned only) - Tightbeam signal (First mentioned) |
 | --- |
 
 Miscellanea

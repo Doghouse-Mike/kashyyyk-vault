@@ -1,15 +1,26 @@
 ---
 title: "Category:Droids with unspecified pronouns"
+aliases:
+  - "Category:Droids with unspecified pronouns"
+source: "https://starwars.fandom.com/wiki/Category:Droids_with_unspecified_pronouns"
+revision: 14618960
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by pronouns]]"
+  - "[[Category - Individuals with unspecified pronouns]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Droid|droids]] with unspecified pronouns.
 
-# Droids with unspecified pronouns
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Belirtilmemi%C5%9F_zamirlere_sahip_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (534)
+## Pages in this category (538)
 
 - [['Honky Tonk' Gonk|"Honky Tonk" Gonk]]
 - [[0-1B]]
@@ -67,6 +78,7 @@ tags:
 - [[7824]]
 - [[81]]
 - [[81-X]]
+- [[84-F5]]
 - [[84-SH]]
 - [[88-Z]]
 - [[8t88]]
@@ -162,6 +174,7 @@ tags:
 - [[Exoh]]
 - [[Eye-Oh-Ninety-Eight-Dee]]
 - [[F-4RO]]
+- [[FA-26]]
 - [[Fixer (mouse droid)]]
 - [[For-Eighteen]]
 - [[Fourdee]]
@@ -246,6 +259,7 @@ tags:
 - [[NX-88]]
 - [[O.M.5]]
 - [[OC-JK14]]
+- [[Oil Spiller]]
 - [[OM-5]]
 - [[OM-5 - Legends|OM-5/Legends]]
 - [[OM-7]]
@@ -542,6 +556,7 @@ tags:
 - [[Y3-99]]
 - [[Y6-T0]]
 - [[YIN-762]]
+- [[YS-5755]]
 - [[Yuko's triangle droid]]
 - [[Z-3OR]]
 - [[Z23-Y75]]

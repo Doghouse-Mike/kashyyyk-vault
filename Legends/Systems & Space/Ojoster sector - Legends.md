@@ -3,8 +3,8 @@ title: "Ojoster sector/Legends"
 aliases:
   - "Ojoster sector/Legends"
 source: "https://starwars.fandom.com/wiki/Ojoster_sector/Legends"
-revision: 15805408
-archived: 2026-12-02
+revision: 15894058
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square N-7]]"
@@ -66,6 +66,7 @@ The **Ojoster sector** was a [[Sector - Legends|sector]] located within the [[Ou
 - [[Knights of the Old Republic 0|*Knights of the Old Republic* 0]]
 - [[Knights of the Old Republic 8|*Knights of the Old Republic* 8]] (Mentioned only)
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]*
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
@@ -95,4 +96,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Sector_Ojoster)
 
 - Related categories:
-- Ojoster sector locations
+- [[Category - Ojoster sector locations|Ojoster sector locations]]

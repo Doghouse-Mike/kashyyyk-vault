@@ -1,16 +1,27 @@
 ---
 title: "Category:Coruscant docking facilities"
+aliases:
+  - "Category:Coruscant docking facilities"
+source: "https://starwars.fandom.com/wiki/Category:Coruscant_docking_facilities"
+revision: 12395963
+archived: 2026-12-21
+categories:
+  - "[[Category - Coruscant infrastructure]]"
+  - "[[Category - Docking bays]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Docking bays, hangars, landing pads, and landing platforms on [[Coruscant - Legends|Coruscant]].
 
-# Coruscant docking facilities
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Coruscant_r%C4%B1ht%C4%B1m_tesisleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (29)
 
+- [[Category - Coruscant Spaceport docking bays|Category:Coruscant Spaceport docking bays]]
 - [[Central Senatorial Hangar]]
 - [[DN6-4435]]
 - [[Docking Bay 3732]]

@@ -1,11 +1,21 @@
 ---
 title: "Category:Who's Who"
+aliases:
+  - "Category:Who's Who"
+source: "https://starwars.fandom.com/wiki/Category:Who's_Who"
+revision: 15585747
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for *[[Star Wars Insider]]* "Who's Who" articles.
 
-# Who's Who
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%98%E1%83%9C_%E1%83%95%E1%83%98%E1%83%9C_%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Who%27s_Who)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

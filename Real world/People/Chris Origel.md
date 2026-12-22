@@ -1,15 +1,15 @@
 ---
 title: "Chris Origel"
 source: "https://starwars.fandom.com/wiki/Chris_Origel"
-revision: 15843339
-archived: 2026-12-02
+revision: 15898126
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - The Mandalorian production staff]]"
 kind: "People"
 tags:
   - fandom/starwars
 ---
-**Chris Origel** worked as a Unit Production Assistant on the television series *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*.
+**Christopher Origel** worked as a Unit Production Assistant on the television series *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*.
 
 ## Works
 

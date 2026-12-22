@@ -1,8 +1,8 @@
 ---
 title: "Kal Lup"
 source: "https://starwars.fandom.com/wiki/Kal_Lup"
-revision: 15641003
-archived: 2026-12-02
+revision: 15896945
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Females]]"
@@ -23,8 +23,6 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Shistavanen - Legends\|Shistavanen]][^GG7-1] |
 > | Gender | [[Gender - Legends\|Female]][^TM-2] |
-> | **Family information** | |
-> | Partner(s) | [[Tar Lup]] (husband) |
 
 **Kal Lup** was a [[Gender - Legends|female]] [[Shistavanen - Legends|Shistavanen]] who owned [[Lup's Wares and Supplies]] with her husband [[Tar Lup]]. Kal was nice and friendly to customers, but she didn't like anybody poking into her business.
 

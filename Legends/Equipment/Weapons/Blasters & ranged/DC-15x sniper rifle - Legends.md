@@ -4,8 +4,8 @@ aliases:
   - "DC-15x sniper rifle/Legends"
   - "Dc-15x"
 source: "https://starwars.fandom.com/wiki/DC-15x_sniper_rifle/Legends"
-revision: 15798788
-archived: 2026-12-02
+revision: 15886426
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster sniper rifles]]"
   - "[[Category - Legends articles]]"
@@ -91,9 +91,10 @@ The DC-15x sniper rifle first appeared, albeit unnamed, in *[[Star Wars - Battle
 
 - *[[Star Wars - Battlefront|Star Wars: Battlefront]]* (First appearance)
 - *[[Star Wars - Battlefront II|Star Wars: Battlefront II]]*
-- *[[Star Wars Battlefront]]*
 - *[[The Clone Wars - The Enemy Within|The Clone Wars: The Enemy Within]]*
 - *[[Star Wars Battlefront - Elite Squadron|Star Wars Battlefront: Elite Squadron]]*
+
+\
 
 ## Sources
 

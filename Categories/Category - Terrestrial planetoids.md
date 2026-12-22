@@ -1,11 +1,18 @@
 ---
 title: "Category:Terrestrial planetoids"
+aliases:
+  - "Category:Terrestrial planetoids"
+source: "https://starwars.fandom.com/wiki/Category:Terrestrial_planetoids"
+revision: 14719521
+archived: 2026-12-22
+categories:
+  - "[[Category - Planetoids by surface feature]]"
+  - "[[Category - Terrestrial astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Terrestrial planetoids
+This category is for terrestrial [[Planetoid|planetoids]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

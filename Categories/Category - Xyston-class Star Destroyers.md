@@ -1,11 +1,22 @@
 ---
 title: "Category:Xyston-class Star Destroyers"
+aliases:
+  - "Category:Xyston-class Star Destroyers"
+source: "https://starwars.fandom.com/wiki/Category:Xyston-class_Star_Destroyers"
+revision: 14107372
+archived: 2026-12-22
+categories:
+  - "[[Category - Kuat-Entralla Engineering products]]"
+  - "[[Category - Star Destroyers]]"
+  - "[[Category - Starship superweapons]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Xyston-class Star Destroyers
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Destructores_Estelares_clase_Xyston)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

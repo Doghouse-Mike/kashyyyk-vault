@@ -1,15 +1,30 @@
 ---
 title: "Category:Musicians"
+aliases:
+  - "Category:Musicians"
+source: "https://starwars.fandom.com/wiki/Category:Musicians"
+revision: 13425895
+archived: 2026-12-22
+categories:
+  - "[[Category - Music]]"
+  - "[[Category - Performing artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Musician|musicians]] that played around [[The galaxy|the galaxy]].
 
-# Musicians
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Musiker)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:M%C3%BAsicos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%A3%E1%83%A1%E1%83%98%E1%83%99%E1%83%9D%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:M%C3%BAsicos)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:M%C3%BCzisyenler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (290)
+## Pages in this category (297)
 
 - [['Fugitive' Fod|"Fugitive" Fod]]
 - [[A-3DO]]
@@ -50,6 +65,13 @@ tags:
 - [[Cadrin Awel]]
 - [[Cair San Tekka]]
 - [[Cassus Yissik]]
+- [[Category - Feb Rozo and the Sap Tap Trio members|Category:Feb Rozo and the Sap Tap Trio members]]
+- [[Category - Figrin D'an and the Modal Nodes members|Category:Figrin D'an and the Modal Nodes members]]
+- [[Category - Ku-Bops members|Category:Ku-Bops members]]
+- [[Category - Max Rebo Band members|Category:Max Rebo Band members]]
+- [[Category - Musician droids|Category:Musician droids]]
+- [[Category - Star Waver members|Category:Star Waver members]]
+- [[Category - The Twisted Rancor Trio members|Category:The Twisted Rancor Trio members]]
 - [[Chaka Mater Laka]]
 - [[Chermig Malada]]
 - [[Corix Venne]]

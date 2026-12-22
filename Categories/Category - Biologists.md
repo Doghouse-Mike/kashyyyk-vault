@@ -1,15 +1,26 @@
 ---
 title: "Category:Biologists"
+aliases:
+  - "Category:Biologists"
+source: "https://starwars.fandom.com/wiki/Category:Biologists"
+revision: 15658586
+archived: 2026-12-21
+categories:
+  - "[[Category - Scientists by field]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for scientists that specialize in biology and botany.
 
-# Biologists
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Bi%C3%B3logos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%98%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Biyologlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (111)
+## Pages in this category (116)
 
 - [[Ajoha Jeh]]
 - [[Anyel]]
@@ -20,6 +31,11 @@ tags:
 - [[Bathoz]]
 - [[Bera Jeza]]
 - [[Burbu]]
+- [[Category - Geneticists|Category:Geneticists]]
+- [[Category - Identity slicers|Category:Identity slicers]]
+- [[Category - Members of the Galactic Society of Creature Enthusiasts|Category:Members of the Galactic Society of Creature Enthusiasts]]
+- [[Category - Xenobiologists|Category:Xenobiologists]]
+- [[Category - Yuuzhan Vong shapers|Category:Yuuzhan Vong shapers]]
 - [[Chanya Medaal]]
 - [[Cheva]]
 - [[Cheyerooto]]

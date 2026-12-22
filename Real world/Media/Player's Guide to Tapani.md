@@ -4,8 +4,8 @@ aliases:
   - "Player's Guide to the Tapani Sector"
   - "Players Guide to Tapani"
 source: "https://starwars.fandom.com/wiki/Player's_Guide_to_Tapani"
-revision: 15738488
-archived: 2026-12-02
+revision: 15899238
+archived: 2026-12-21
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Legends media]]"
@@ -25,7 +25,7 @@ tags:
 > | Editor(s) | [[Jen Seiden]] |
 > | **Publication information** | |
 > | Publisher | [[West End Games]] |
-> | Release date | [[June]] [[1997]][^Cargo-1] |
+> | Release date | [[July]] [[1997]][^BN-1] |
 > | Media type | Paperback |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 0874315050 |
 
@@ -145,4 +145,4 @@ Miscellanea
 
 ## Notes and references
 
-[^Cargo-1]: ![Cargo Bay|90](https://static.wikia.nocookie.net/starwars/images/6/6f/CargoBay.svg/revision/latest) [Player's Guide to Tapani](https://web.archive.org/web/20041110011436/https://cargobay.starwars.com/webapps/cargobay/item-detail/7801) in the [[StarWars.com]] [Cargo Bay](https://web.archive.org/web/20040822011049/http://cargobay.starwars.com)  ([original site](https://cargobay.starwars.com/webapps/cargobay/item-detail/7801) is defunct)
+[^BN-1]: Published as a supplement to *[[Lords of the Expanse]]*, which was published on [[July 28]], [[1997]] according to  [Star Wars the Roleplaying Game: Lords of the Expanse](https://www.barnesandnoble.com/w/star-wars-the-roleplaying-game-set-box/1018175982) on [Barnes & Noble's](https://en.wikipedia.org/wiki/Barnes_%26_Noble) [official website](https://www.barnesandnoble.com) ([backup link](https://web.archive.org/web/20191119161611/https://webcache.googleusercontent.com/search?q=cache:dyybizmkni4j:https://www.barnesandnoble.com/w/star-wars-the-roleplaying-game-set-box/1018175982+&cd=1&hl=en&ct=clnk&gl=us))

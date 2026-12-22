@@ -1,11 +1,18 @@
 ---
 title: "Category:Slingshot's droideka configurations"
+aliases:
+  - "Category:Slingshot's droideka configurations"
+source: "https://starwars.fandom.com/wiki/Category:Slingshot's_droideka_configurations"
+revision: 15437804
+archived: 2026-12-22
+categories:
+  - "[[Category - Droid parts]]"
+  - "[[Category - Hunters of the Outer Rim weapons]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Slingshot's droideka configurations
+This category is for [[Droid|droid]] configurations owned by the [[Droideka|droideka]] [[Team Slingshot droideka|member]] of the [[Hunter (Grand Arena)|Hunter]] team known as [[Slingshot (team)|Slingshot]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

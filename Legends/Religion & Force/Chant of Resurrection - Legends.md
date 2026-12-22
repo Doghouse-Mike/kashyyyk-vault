@@ -3,8 +3,8 @@ title: "Chant of Resurrection/Legends"
 aliases:
   - "Chant of Resurrection/Legends"
 source: "https://starwars.fandom.com/wiki/Chant_of_Resurrection/Legends"
-revision: 14974527
-archived: 2026-12-02
+revision: 15901373
+archived: 2026-12-21
 categories:
   - "[[Category - Dathomir Magic]]"
   - "[[Category - Legends articles]]"
@@ -37,7 +37,7 @@ tags:
 > ―Old Daka
 >
 
-The **Chant of Resurrection** was a powerful [[Dark side of the Force - Legends|dark]] spell of [[Dathomir Magic]] that could temporarily resurrect the [[Death - Legends|dead]], so long as the caster remained active. [[Daka - Legends|Old Daka]], the oldest of the [[Nightsisters - Legends|Nightsisters]], used this spell to reanimate the mummified corpses of deceased Nightsisters to bolster [[Asajj Ventress - Legends|Asajj Ventress's]] army during the [[Battle of Dathomir - Legends|Battle of Dathomir]]. Once Daka was killed by [[General - Legends|General]] [[Grievous - Legends|Grievous]], the spell wore off immediately, and the dead returned to their natural state.
+The **Chant of Resurrection** was a powerful [[Dark side of the Force - Legends|dark]] spell of [[Dathomir Magic]] that could temporarily resurrect the [[Death - Legends|dead]], so long as the caster remained active. [[Daka - Legends|Old Daka]], the oldest of the [[Nightsisters - Legends|Nightsisters]], used this spell to [[Zombie - Legends|reanimate]] the mummified corpses of deceased Nightsisters to bolster [[Asajj Ventress - Legends|Asajj Ventress's]] army during the [[Battle of Dathomir - Legends|Battle of Dathomir]]. Once Daka was killed by [[General - Legends|General]] [[Grievous - Legends|Grievous]], the spell wore off immediately, and the dead returned to their natural state.
 
 Like all Nightsister magicks, the spell appeared as a green mist.
 

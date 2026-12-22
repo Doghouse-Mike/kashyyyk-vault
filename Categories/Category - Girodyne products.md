@@ -1,11 +1,16 @@
 ---
 title: "Category:Girodyne products"
+aliases:
+  - "Category:Girodyne products"
+source: "https://starwars.fandom.com/wiki/Category:Girodyne_products"
+revision: 7048329
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Girodyne products
+This category is for products made by [[Girodyne - Legends|Girodyne]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

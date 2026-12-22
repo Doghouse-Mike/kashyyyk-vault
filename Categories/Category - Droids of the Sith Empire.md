@@ -1,15 +1,21 @@
 ---
 title: "Category:Droids of the Sith Empire"
+aliases:
+  - "Category:Droids of the Sith Empire"
+source: "https://starwars.fandom.com/wiki/Category:Droids_of_the_Sith_Empire"
+revision: 14128084
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by affiliation]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droids of the Sith Empire
+Droids of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (86)
+## Pages in this category (87)
 
 - [[2V-R8 (Cipher Nine)]]
 - [[2V-R8 (Darth Nox)]]
@@ -27,6 +33,7 @@ tags:
 - [[C-06X]]
 - [[C-RD4]]
 - [[C86]]
+- [[Category - X2-C3 Imperial astromechs|Category:X2-C3 Imperial astromechs]]
 - [[CR-97]]
 - [[D0-5K]]
 - [[D2-0A]]

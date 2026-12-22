@@ -1,11 +1,23 @@
 ---
 title: "Category:Fictional sentient species"
+aliases:
+  - "Category:Fictional sentient species"
+source: "https://starwars.fandom.com/wiki/Category:Fictional_sentient_species"
+revision: 15171902
+archived: 2026-12-21
+categories:
+  - "[[Category - Fiction]]"
+  - "[[Category - Sentient species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[In-universe|in-universe]] fictional [[Sentience|sentient]] [[Species|species]].
 
-# Fictional sentient species
+> See also, [[Category - Extragalactic sentient species|Category:Extragalactic sentient species]].
+>
+> See also, [[Category - Inter-dimensional sentient species|Category:Inter-dimensional sentient species]].
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

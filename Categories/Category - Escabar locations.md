@@ -1,11 +1,18 @@
 ---
 title: "Category:Escabar locations"
+aliases:
+  - "Category:Escabar locations"
+source: "https://starwars.fandom.com/wiki/Category:Escabar_locations"
+revision: 15139325
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Escabar locations
+Locations on [[Escabar]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

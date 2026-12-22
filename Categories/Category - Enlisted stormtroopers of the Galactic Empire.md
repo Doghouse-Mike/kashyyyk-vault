@@ -1,15 +1,23 @@
 ---
 title: "Category:Enlisted stormtroopers of the Galactic Empire"
+aliases:
+  - "Category:Enlisted stormtroopers of the Galactic Empire"
+source: "https://starwars.fandom.com/wiki/Category:Enlisted_stormtroopers_of_the_Galactic_Empire"
+revision: 6072548
+archived: 2026-12-21
+categories:
+  - "[[Category - Enlisted personnel of the Galactic Empire]]"
+  - "[[Category - Enlisted stormtroopers]]"
+  - "[[Category - Stormtroopers of the Galactic Empire]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Enlisted stormtroopers of the Galactic Empire
+Individuals serving in the [[Stormtrooper Corps - Legends|Stormtrooper Corps]] of the [[Galactic Empire - Legends|Galactic Empire]] at the enlisted level.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (64)
+## Pages in this category (65)
 
 - [[1047]]
 - [[Alix]]
@@ -27,6 +35,7 @@ tags:
 - [[Bursk]]
 - [[Carli]]
 - [[Carnor Jax]]
+- [[Category - Elite Squad Troopers|Category:Elite Squad Troopers]]
 - [[Cy]]
 - [[Daric LaRone]]
 - [[Dash]]

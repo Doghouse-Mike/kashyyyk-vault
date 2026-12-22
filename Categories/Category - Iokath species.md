@@ -1,11 +1,17 @@
 ---
 title: "Category:Iokath species"
+aliases:
+  - "Category:Iokath species"
+source: "https://starwars.fandom.com/wiki/Category:Iokath_species"
+revision: 14449460
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Iokath species
+For individuals of the [[Unidentified Iokath species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

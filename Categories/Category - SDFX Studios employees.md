@@ -1,11 +1,13 @@
 ---
 title: "Category:SDFX Studios employees"
+aliases:
+  - "Category:SDFX Studios employees"
+source: "https://starwars.fandom.com/wiki/Category:SDFX_Studios_employees"
+revision: 15864100
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# SDFX Studios employees
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

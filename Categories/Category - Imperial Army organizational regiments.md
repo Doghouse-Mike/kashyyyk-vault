@@ -1,11 +1,18 @@
 ---
 title: "Category:Imperial Army organizational regiments"
+aliases:
+  - "Category:Imperial Army organizational regiments"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Army_organizational_regiments"
+revision: 11595501
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Army regiments]]"
+  - "[[Category - Organizational military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Army organizational regiments
+This category is for the types of [[Regiment|regiments]] within the [[Galactic Empire]]'s [[Imperial Army]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

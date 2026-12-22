@@ -1,11 +1,17 @@
 ---
 title: "Category:Projectile shotguns"
+aliases:
+  - "Category:Projectile shotguns"
+source: "https://starwars.fandom.com/wiki/Category:Projectile_shotguns"
+revision: 7003444
+archived: 2026-12-22
+categories:
+  - "[[Category - Projectile weaponry by type]]"
+  - "[[Category - Shotguns]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Projectile shotguns
+[[Shotgun - Legends|Shotguns]] that fire physical projectiles.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

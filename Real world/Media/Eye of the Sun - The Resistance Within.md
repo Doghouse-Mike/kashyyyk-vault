@@ -5,8 +5,8 @@ aliases:
   - "A Resistance Within"
   - "The Resistance Within"
 source: "https://starwars.fandom.com/wiki/Eye_of_the_Sun:_The_Resistance_Within"
-revision: 14783908
-archived: 2026-12-02
+revision: 15890657
+archived: 2026-12-21
 categories:
   - "[[Category - 2001 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -34,7 +34,7 @@ tags:
 
 ## Plot summary
 
-Shortly after the [[Metatheran Cartel]] revealed the existence of their [[Metatheran Cartel jungle base|jungle base]], people started disappearing from [[Gadrin and Hedrett]]. [[Jedi Master - Legends|Master]] [[Lanius Qel-Bertuk]] of the [[Almas Academy]] became aware of these disappearances at the same time he felt a disturbance coming from [[Cularin - Legends|Cularin]], and sent his administrative droid [[E1-6RA]] to Cularin to find somebody to look into the matter.
+Shortly after the [[Metatheran Cartel]] revealed the existence of their [[Metatheran Cartel jungle base|jungle base]], people started disappearing from [[Gadrin]] and [[Hedrett]]. [[Jedi Master - Legends|Master]] [[Lanius Qel-Bertuk]] of the [[Almas Academy]] became aware of these disappearances at the same time he felt a disturbance coming from [[Cularin - Legends|Cularin]], and sent his administrative droid [[E1-6RA]] to Cularin to find somebody to look into the matter.
 
 E1 contacted the group of citizens who had recently been hailed as heroes for taking down a [[Pirate - Legends|pirate]] ring, and they agreed to find the missing people. In the course of their investigation, they found a datapad in [[Shayne Gerrare]]'s [[Gerrare household|home]] and a piece of paper in [[Nim'Ri]]'s office which both said Hiironi. Traveling to the [[Hiironi irstat]], Mother [[Dariana]] let them know that a friend had approached her for a place where a sanctuary could be established, and she had pointed them to [[Cloud Mountain]]. Sensing a disturbance to the balance of nature to the mountain, she was willing to pass the same information along to the heroes.
 

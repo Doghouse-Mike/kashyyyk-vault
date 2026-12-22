@@ -1,8 +1,8 @@
 ---
 title: "Christina Starspeeder"
 source: "https://starwars.fandom.com/wiki/Christina_Starspeeder"
-revision: 15783918
-archived: 2026-12-02
+revision: 15906245
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -50,7 +50,7 @@ Christina Starspeeder was born on [[Obroa-skai - Legends|Obroa-skai]], a couple 
 
 Christina attended the [[Jedi academy]] based at the [[Jedi Temple - Legends|Jedi Temple]] on [[Coruscant - Legends|Coruscant]] and became one of its top-performing [[Padawan - Legends|students]]. A student named [[Zachary O'Halleran]] had romantic feelings for her and asked her out, but she disapproved of his antagonistic and cunning nature and refused him.[^newclass-1]
 
-Eventually, Victor began attending in a later [[Standard year|year]] than her. Though outwardly she seemed embarrassed by her brother, she helped and trained him in private and tried to give him advice to succeed in fitting into the academy and doing well academically. For his part, Victor acted sometimes as if he couldn't stand her, but secretly hero-worshipped her. She was appalled that Zachary was using Victor to get closer to her, but when Victor realized the truth, she saved him from Zachary's wrath by shoving him against a locker.[^newclass-1]
+Eventually, Victor began attending in a later [[Standard year - Legends|year]] than her. Though outwardly she seemed embarrassed by her brother, she helped and trained him in private and tried to give him advice to succeed in fitting into the academy and doing well academically. For his part, Victor acted sometimes as if he couldn't stand her, but secretly hero-worshipped her. She was appalled that Zachary was using Victor to get closer to her, but when Victor realized the truth, she saved him from Zachary's wrath by shoving him against a locker.[^newclass-1]
 
 The following year, Christina encountered her father [[Edward Starspeeder|Krio Vin]] on Coruscant. She gave evidence against him, assisting the Jedi while pretending to serve him with loyalty and faith. On one occasion, Victor saw her speaking with Vin, but she sensed him coming and Force-pushed him away. She joined Victor when he attacked the academy outright, where Mr. Zefyr revealed her duplicity to the enemy. She was awarded a medal for her bravery and intellect.[^forceoversleeps-2]
 

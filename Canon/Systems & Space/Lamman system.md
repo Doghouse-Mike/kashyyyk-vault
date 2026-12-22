@@ -1,8 +1,8 @@
 ---
 title: "Lamman system"
 source: "https://starwars.fandom.com/wiki/Lamman_system"
-revision: 15157383
-archived: 2026-12-02
+revision: 15900281
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square M-11]]"

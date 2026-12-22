@@ -1,11 +1,17 @@
 ---
 title: "Category:Operas"
+aliases:
+  - "Category:Operas"
+source: "https://starwars.fandom.com/wiki/Category:Operas"
+revision: 10749489
+archived: 2026-12-22
+categories:
+  - "[[Category - Musical compositions]]"
+  - "[[Category - Theatrical productions]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Operas
+This category is for individual [[Opera|operas]] and types of opera.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

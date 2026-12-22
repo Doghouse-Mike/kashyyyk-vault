@@ -3,8 +3,8 @@ title: "Nubia/Legends"
 aliases:
   - "Nubia/Legends"
 source: "https://starwars.fandom.com/wiki/Nubia/Legends"
-revision: 15783089
-archived: 2026-12-02
+revision: 15886814
+archived: 2026-12-21
 categories:
   - "[[Category - Agriworlds]]"
   - "[[Category - Confederation planets]]"
@@ -185,6 +185,9 @@ Nubians, mostly [[Human - Legends|Human]], were hardworking, like their colonist
 Nubia's landmasses from space
 
 - *[[Inside the Worlds of Star Wars - Episode I|Inside the Worlds of Star Wars: Episode I]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[Coruscant and the Core Worlds]]*
 - [Genetic Potential](https://web.archive.org/web/20061119061852/http://starwarsgalaxies.station.sony.com/players/content.vm?id=66911&resource=features) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/players/content.vm?id=66911&resource=features) is defunct) (Mentioned only)
 - [[Starships of the Galaxy (Saga Edition)|*Starships of the Galaxy*, Saga Edition]]
@@ -215,4 +218,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Nubia)
 
 - Related categories:
-- Nubia locations
+- [[Category - Nubia locations|Nubia locations]]

@@ -1,8 +1,8 @@
 ---
 title: "Freyyr"
 source: "https://starwars.fandom.com/wiki/Freyyr"
-revision: 14989817
-archived: 2026-12-02
+revision: 15894378
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Kashyyyk residents]]"
@@ -41,7 +41,7 @@ tags:
 > ―Freyyr to [[Revan - Legends|Revan]] and [[Jolee Bindo]]
 >
 
-**Freyyr** (pronounced /[fɹeɹ](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Wookiee Chieftain]], the father of [[Zaalbar]] and [[Chuundar]], from the village of [[Rwookrrorro - Legends|Rwookrrorro]] on [[Kashyyyk - Legends|Kashyyyk]].
+**Freyyr** was a [[Wookiee Chieftain]], the father of [[Zaalbar]] and [[Chuundar]], from the village of [[Rwookrrorro - Legends|Rwookrrorro]] on [[Kashyyyk - Legends|Kashyyyk]].
 
 ## Biography
 

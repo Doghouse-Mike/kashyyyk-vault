@@ -1,16 +1,24 @@
 ---
 title: "Category:Holographic media"
+aliases:
+  - "Category:Holographic media"
+source: "https://starwars.fandom.com/wiki/Category:Holographic_media"
+revision: 15064403
+archived: 2026-12-21
+categories:
+  - "[[Category - Entertainment]]"
+  - "[[Category - Holographic technology]]"
+  - "[[Category - Media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Holographic media
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (13)
+## Pages in this category (14)
 
+- [[Category - Holofilms|Category:Holofilms]]
 - [[Holo-serial]]
 - [[Holo-thriller]]
 - [[Holobio]]

@@ -1,8 +1,8 @@
 ---
 title: "A Speeder Bike Built for Two"
 source: "https://starwars.fandom.com/wiki/A_Speeder_Bike_Built_for_Two"
-revision: 15691401
-archived: 2026-12-02
+revision: 15894713
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Songs]]"
@@ -18,7 +18,7 @@ tags:
 > | **Publication information** | |
 > | Type | [[Music - Legends\|Song]][^VSV-1] |
 
-**"A Speeder Bike Built for Two"** was a [[Music - Legends|song]] which had been written and released into the [[The galaxy - Legends|the galaxy]] prior to, or during, the [[Time - Legends|time]] in which the [[Droid - Legends|droid]] known as [[Master-Com]] was [[Administrator - Legends|administrator]] of [[The Wheel - Legends|The Wheel]] [[Space station - Legends|space station]]. Associates who worked with Master-Com during his time as administrator claimed he could often be found whistling the song's tune.[^VSV-1]
+**"A Speeder Bike Built for Two"** was a [[Music - Legends|song]] which had been written and released into [[The galaxy - Legends|the galaxy]] prior to, or during, the [[Time - Legends|time]] in which the [[Droid - Legends|droid]] known as [[Master-Com]] was [[Administrator - Legends|administrator]] of [[The Wheel - Legends|The Wheel]] [[Space station - Legends|space station]]. Associates who worked with Master-Com during his time as administrator claimed he could often be found whistling the song's tune.[^VSV-1]
 
 ## Behind the scenes
 

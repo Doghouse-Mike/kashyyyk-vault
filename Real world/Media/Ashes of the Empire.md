@@ -3,8 +3,8 @@ title: "Ashes of the Empire"
 aliases:
   - "Asmodee Star Wars Unlimited Gift Box"
 source: "https://starwars.fandom.com/wiki/Ashes_of_the_Empire"
-revision: 15752949
-archived: 2026-12-02
+revision: 15905695
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -29,7 +29,13 @@ tags:
 
 ***Ashes of the Empire*** (**SWH08**) is the eighth expansion to the [[Star Wars - Unlimited|*Star Wars*: Unlimited]] trading card game by [[Fantasy Flight Games]]. It was released on [[July 17]], [[2026]].[^SWU-1]
 
-## Cover gallery
+## Media
+
+### Cover gallery
+
+![Logo|185](https://static.wikia.nocookie.net/starwars/images/c/c3/AshesoftheEmpireLogo.png/revision/latest/scale-to-width-down/800)
+
+Logo
 
 ![Key art|185](https://static.wikia.nocookie.net/starwars/images/9/99/SWH08-AshesoftheEmpire-KeyArt.png/revision/latest/scale-to-width-down/800)
 
@@ -39,9 +45,63 @@ Key art
 
 Key art alternate layout
 
-![Gift box set|185](https://static.wikia.nocookie.net/starwars/images/c/c1/Costco-StarWarsUnlimitedSet.png/revision/latest/scale-to-width-down/800)
+![Banner|185](https://static.wikia.nocookie.net/starwars/images/4/4d/SWH08-AshesoftheEmpire-banner.png/revision/latest/scale-to-width-down/800)
 
-Gift box set
+Banner
+
+![Poster|185](https://static.wikia.nocookie.net/starwars/images/6/6c/SWH08-AshesoftheEmpire-poster.png/revision/latest/scale-to-width-down/800)
+
+Poster
+
+### Content gallery
+
+![Prerelease kit|185](https://static.wikia.nocookie.net/starwars/images/3/39/SWH08-PrereleaseKit.png/revision/latest/scale-to-width-down/800)
+
+Prerelease kit
+
+![Prerelease kit back|185](https://static.wikia.nocookie.net/starwars/images/b/be/SWH08-PrereleaseKit-back.png/revision/latest/scale-to-width-down/800)
+
+Prerelease kit back
+
+![Leader cards|185](https://static.wikia.nocookie.net/starwars/images/5/51/SWH08-LeaderCards.png/revision/latest/scale-to-width-down/800)
+
+Leader cards
+
+![Costco gift box set|185](https://static.wikia.nocookie.net/starwars/images/c/c1/Costco-StarWarsUnlimitedSet.png/revision/latest/scale-to-width-down/800)
+
+Costco gift box set
+
+![Booster packs|185](https://static.wikia.nocookie.net/starwars/images/c/c4/SWH08-BoosterPacks.png/revision/latest/scale-to-width-down/800)
+
+Booster packs
+
+![Carbonite Edition booster pack|185](https://static.wikia.nocookie.net/starwars/images/9/9c/SWH08-CarboniteBoosterPack.png/revision/latest/scale-to-width-down/800)
+
+Carbonite Edition booster pack
+
+![Hero Spotlight Deck|185](https://static.wikia.nocookie.net/starwars/images/3/3b/SWH08-SpotlightDeck-Hero.png/revision/latest/scale-to-width-down/800)
+
+Hero Spotlight Deck
+
+![Hero Spotlight Deck back|185](https://static.wikia.nocookie.net/starwars/images/d/dd/SWH08-SpotlightDeck-Hero-back.png/revision/latest/scale-to-width-down/800)
+
+Hero Spotlight Deck back
+
+![Hero Spotlight Deck card sample|185](https://static.wikia.nocookie.net/starwars/images/c/c4/SWH08-SpotlightDeck-HeroCards.png/revision/latest/scale-to-width-down/800)
+
+Hero Spotlight Deck card sample
+
+![Villain Spotlight Deck|185](https://static.wikia.nocookie.net/starwars/images/c/ce/SWH08-SpotlightDeck-Villain.png/revision/latest/scale-to-width-down/800)
+
+Villain Spotlight Deck
+
+![Villain Spotlight Deck back|185](https://static.wikia.nocookie.net/starwars/images/9/9d/SWH08-SpotlightDeck-Villain-back.png/revision/latest/scale-to-width-down/800)
+
+Villain Spotlight Deck back
+
+![Villain Spotlight Deck card sample|185](https://static.wikia.nocookie.net/starwars/images/1/10/SWH08-SpotlightDeck-VillainCards.png/revision/latest/scale-to-width-down/800)
+
+Villain Spotlight Deck card sample
 
 ## Appearances
 

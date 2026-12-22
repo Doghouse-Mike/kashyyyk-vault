@@ -1,15 +1,31 @@
 ---
 title: "Category:Organizations"
+aliases:
+  - "Category:Organizations"
+source: "https://starwars.fandom.com/wiki/Category:Organizations"
+revision: 11946328
+archived: 2026-12-22
+categories:
+  - "[[Category - Overpopulated categories]]"
+  - "[[Category - Social institutions]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[In-universe|in-universe]] organizations.
 
-# Organizations
+In other languages
+
+- [български](https://starwars.fandom.com/bg/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Organisationen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Organizaciones)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Organisations)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Organizacje)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Organizasyonlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (135)
+## Pages in this category (142)
 
 - [[Ace Kallisto's crew]]
 - [[Adelhard coalition]]
@@ -28,6 +44,12 @@ tags:
 - [[Caamasi Remnant]]
 - [[Cabarka Union]]
 - [[Calamasthon Defiance]]
+- [[Category - Organizations by affiliation|Category:Organizations by affiliation]]
+- [[Category - Organizations by location|Category:Organizations by location]]
+- [[Category - Organizations by species|Category:Organizations by species]]
+- [[Category - Organizations by type|Category:Organizations by type]]
+- [[Category - Oviedo Engineering|Category:Oviedo Engineering]]
+- [[Category - Types of organizations|Category:Types of organizations]]
 - [[Celestial]]
 - [[Chokee & Chokee]]
 - [[Chrysalis Party]]
@@ -47,6 +69,7 @@ tags:
 - [[Ekiya's crew]]
 - [[Emperor's Boosters]]
 - [[Esseles Space Control]]
+- [[Executive Committee]]
 - [[Fatalists of Plootark IX]]
 - [[Fett Club]]
 - [[Flaxum Group]]

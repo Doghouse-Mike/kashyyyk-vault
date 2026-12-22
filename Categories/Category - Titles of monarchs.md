@@ -1,15 +1,29 @@
 ---
 title: "Category:Titles of monarchs"
+aliases:
+  - "Category:Titles of monarchs"
+source: "https://starwars.fandom.com/wiki/Category:Titles_of_monarchs"
+revision: 12282358
+archived: 2026-12-22
+categories:
+  - "[[Category - Heads of government and state]]"
+  - "[[Category - Monarchs]]"
+  - "[[Category - Political titles]]"
+  - "[[Category - Titles of nobility]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Titles held by ruling monarchs.
 
-# Titles of monarchs
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%90%E1%83%A0%E1%83%A5%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%9D%E1%83%93%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:H%C3%BCk%C3%BCmdar_unvanlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (68)
+## Pages in this category (69)
 
 - [[Atrisian Emperor]]
 - [[Atrisian Emperor - Legends|Atrisian Emperor/Legends]]
@@ -19,6 +33,7 @@ tags:
 - [[Blood Prince of Thalassia]]
 - [[Blood Prince of Thassalia]]
 - [[Caleisk]]
+- [[Category - Xim's empire titles|Category:Xim's empire titles]]
 - [[Crown Prince of Hapuntep]]
 - [[Despot (title)]]
 - [[Despot Queen]]

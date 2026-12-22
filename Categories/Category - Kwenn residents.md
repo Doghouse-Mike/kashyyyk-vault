@@ -1,11 +1,17 @@
 ---
 title: "Category:Kwenn residents"
+aliases:
+  - "Category:Kwenn residents"
+source: "https://starwars.fandom.com/wiki/Category:Kwenn_residents"
+revision: 13300260
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kwenn residents
+This category is for residents of [[Kwenn]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

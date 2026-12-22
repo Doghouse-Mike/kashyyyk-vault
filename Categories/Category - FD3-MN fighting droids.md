@@ -1,11 +1,17 @@
 ---
 title: "Category:FD3-MN fighting droids"
+aliases:
+  - "Category:FD3-MN fighting droids"
+source: "https://starwars.fandom.com/wiki/Category:FD3-MN_fighting_droids"
+revision: 14128572
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - Gladiator droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# FD3-MN fighting droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Galactic Solutions Industries products"
+aliases:
+  - "Category:Galactic Solutions Industries products"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Solutions_Industries_products"
+revision: 10236920
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Solutions Industries products
+This category is for products from [[Galactic Solutions Industries]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

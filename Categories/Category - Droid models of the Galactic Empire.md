@@ -1,15 +1,22 @@
 ---
 title: "Category:Droid models of the Galactic Empire"
+aliases:
+  - "Category:Droid models of the Galactic Empire"
+source: "https://starwars.fandom.com/wiki/Category:Droid_models_of_the_Galactic_Empire"
+revision: 14249465
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid models by affiliation]]"
+  - "[[Category - Galactic Empire]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid models of the Galactic Empire
+Droid models used in an official capacity by the [[Galactic Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (229)
+## Pages in this category (230)
 
 - [[11-3K viper probe droid]]
 - [[2-1C medical droid]]
@@ -50,6 +57,7 @@ tags:
 - [[C-10-L Rapid Response Droid]]
 - [[C4LR litigation droid]]
 - [[Carbonite war droid]]
+- [[Category - Dark Trooper models|Category:Dark Trooper models]]
 - [[CD-2 Harvester]]
 - [[Chiba DR-10 protocol droid]]
 - [[CLL-8 binary load lifter]]
@@ -108,7 +116,6 @@ tags:
 - [[Imperial loader droid]]
 - [[Imperial nanny droid]]
 - [[Imperial Police Droid]]
-- [[Imperial Reconnaissance Droid]]
 - [[Imperial Sentry Droid]]
 - [[Imperial spider droid]]
 - [[Imperial super hauler]]
@@ -168,13 +175,14 @@ tags:
 - [[R2-series astromech droid]]
 - [[R2-series astromech droid - Legends|R2-series astromech droid/Legends]]
 - [[R3-series astromech droid - Legends|R3-series astromech droid/Legends]]
-- [[R4 astromech droid]]
-- [[R4 astromech droid - Legends|R4 astromech droid/Legends]]
 - [[R4 courier droid]]
+- [[R4-series astromech droid]]
+- [[R4-series astromech droid - Legends|R4-series astromech droid/Legends]]
 - [[R5 series astromech droid]]
 - [[R5-series astromech droid]]
 - [[RA-7 protocol droid]]
 - [[RA-7 protocol droid - Legends|RA-7 protocol droid/Legends]]
+- [[Raygar's droid model]]
 - [[Razor droid]]
 - [[Ringneck recon droid]]
 - [[Roving Eye observation droid]]

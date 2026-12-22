@@ -1,8 +1,8 @@
 ---
 title: "Bane Statue"
 source: "https://starwars.fandom.com/wiki/Bane_Statue"
-revision: 15881383
-archived: 2026-12-02
+revision: 15897059
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith statues and sculptures]]"
@@ -59,6 +59,7 @@ The Bane Statue was first pictured by the [[1999]] reference book *[[Star Wars -
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (Picture only)
 - *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]* (Picture only)
 - *[[Star Wars - Beware the Sith|Star Wars: Beware the Sith]]* (First identified as Bane Statue)
+- *[[Star Wars - Sith Wars|Star Wars: Sith Wars]]* (Picture only)
 
 ## Notes and references
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Governments during the New Sith Wars"
+aliases:
+  - "Category:Governments during the New Sith Wars"
+source: "https://starwars.fandom.com/wiki/Category:Governments_during_the_New_Sith_Wars"
+revision: 13627568
+archived: 2026-12-21
+categories:
+  - "[[Category - Sith states and governments]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Governments during the New Sith Wars
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

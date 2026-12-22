@@ -1,8 +1,8 @@
 ---
 title: "Nawaam"
 source: "https://starwars.fandom.com/wiki/Nawaam"
-revision: 15885593
-archived: 2026-12-02
+revision: 15885615
+archived: 2026-12-21
 categories:
   - "[[Category - Admirals and generals]]"
   - "[[Category - Humans]]"
@@ -35,7 +35,6 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Nawaam's army]][^A-New-Threat-2] |
 > | Masters | [[Lah Zhima]] (self proclaimed)[^A-Hidden-Weapon-5] |
-> | Apprentices | [[Gennoh Ikagi]] |
 
 > "*Good and evil are no different in the end. They're two halves of the same whole. Unless you accept both, you will be lost.*"
 >

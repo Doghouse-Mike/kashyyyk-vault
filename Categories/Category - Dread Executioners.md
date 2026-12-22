@@ -1,11 +1,17 @@
 ---
 title: "Category:Dread Executioners"
+aliases:
+  - "Category:Dread Executioners"
+source: "https://starwars.fandom.com/wiki/Category:Dread_Executioners"
+revision: 9521427
+archived: 2026-12-21
+categories:
+  - "[[Category - Sith Empire individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dread Executioners
+Category for [[Dread Executioners]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

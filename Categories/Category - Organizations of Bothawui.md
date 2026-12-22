@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of Bothawui"
+aliases:
+  - "Category:Organizations of Bothawui"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Bothawui"
+revision: 14943920
+archived: 2026-12-22
+categories:
+  - "[[Category - Mid Rim organizations]]"
+  - "[[Category - Organizations by planet]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Bothawui
+This category is for organizations of [[Bothawui]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

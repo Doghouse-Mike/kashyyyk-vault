@@ -6,8 +6,8 @@ aliases:
   - "Sesswenna sector"
   - "Seswanna Sector"
 source: "https://starwars.fandom.com/wiki/Seswenna_sector/Legends"
-revision: 15785067
-archived: 2026-12-03
+revision: 15894351
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square M-17]]"
@@ -78,7 +78,7 @@ tags:
 > ―[[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]], to [[Senator - Legends|Senator]] [[Shayla Paige-Tarkin]]
 >
 
-The **Seswenna sector** (pronounced /[sɪs.wɪnˌnɑ](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Sector - Legends|sector]] located in the [[Outer Rim Territories - Legends|Outer Rim Territories]] at the intersection of the [[Rimma Trade Route - Legends|Rimma Trade Route]] and the [[Hydian Way - Legends|Hydian Way]]. It contained the [[Planet - Legends|planets]] of [[Eriadu - Legends|Eriadu]], [[Seswenna - Legends|Seswenna]] itself, [[Adras]], [[Agomar]], [[Brintooin]], [[Dzass IV]], [[Eczar]], [[Luptoom]], [[Mirnic system - Legends|Mirnic]], [[Orryxia]], [[Parwa - Legends|Parwa]], [[Hockaleg]], [[Phelarion - Legends|Phelarion]], [[Spuma]], [[Uvena Prime - Legends|Uvena Prime]], and [[Uvena III]]; it also contained the [[Moshaw Dark Star]]. The [[Galactic Empire - Legends|Galactic Empire's]] [[Tarkin (superweapon)|*Tarkin*]] [[Superweapon - Legends|superweapon]] was built in the sector.
+The **Seswenna sector** was a [[Sector - Legends|sector]] located in the [[Outer Rim Territories - Legends|Outer Rim Territories]] at the intersection of the [[Rimma Trade Route - Legends|Rimma Trade Route]] and the [[Hydian Way - Legends|Hydian Way]]. It contained the [[Planet - Legends|planets]] of [[Eriadu - Legends|Eriadu]], [[Seswenna - Legends|Seswenna]] itself, [[Adras]], [[Agomar]], [[Brintooin]], [[Dzass IV]], [[Eczar]], [[Luptoom]], [[Mirnic system - Legends|Mirnic]], [[Orryxia]], [[Parwa - Legends|Parwa]], [[Hockaleg]], [[Phelarion - Legends|Phelarion]], [[Spuma]], [[Uvena Prime - Legends|Uvena Prime]], and [[Uvena III]]; it also contained the [[Moshaw Dark Star]]. The [[Galactic Empire - Legends|Galactic Empire's]] [[Tarkin (superweapon)|*Tarkin*]] [[Superweapon - Legends|superweapon]] was built in the sector.
 
 ## History
 
@@ -189,4 +189,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Sektor_Seswenna)
 
 - Related categories:
-- Seswenna sector locations
+- [[Category - Seswenna sector locations|Seswenna sector locations]]

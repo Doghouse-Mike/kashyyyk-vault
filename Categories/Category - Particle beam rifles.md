@@ -1,11 +1,17 @@
 ---
 title: "Category:Particle beam rifles"
+aliases:
+  - "Category:Particle beam rifles"
+source: "https://starwars.fandom.com/wiki/Category:Particle_beam_rifles"
+revision: 4732473
+archived: 2026-12-22
+categories:
+  - "[[Category - Energy rifles]]"
+  - "[[Category - Particle beam weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Particle beam rifles
+Particle beam rifles
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

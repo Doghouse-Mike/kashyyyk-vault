@@ -4,8 +4,8 @@ aliases:
   - "Brynder Zebb"
   - "Bynder"
 source: "https://starwars.fandom.com/wiki/Bynder_Zebb"
-revision: 15651628
-archived: 2026-12-02
+revision: 15904735
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
@@ -67,7 +67,7 @@ Zebb followed the logic that what one did not know could [[Death - Legends|kill]
 
 ## Equipment
 
-Zebb wore a loose cream [[Clothing - Legends|shirt]], gray pants, and black [[Boot - Legends|boots]]. The Twi'lek additionally added to the outfit a black jacket, a brown [[Holster - Legends|holster]], fingerless black [[Glove - Legends|gloves]], and black wrappings around his head,[^SE-1] [[Lekku - Legends|lekku]],[^TEGtAS-6] and upper [[Limb - Legends|arms]]. Zebb used a gray backpack, a [[Blaster - Legends|blaster]], and [[Binoculars - Legends|binoculars]].[^SE-1]
+Zebb wore a loose cream [[Clothing - Legends|shirt]], gray pants, and black [[Boot - Legends|boots]]. The Twi'lek added to the ensemble a black jacket, a brown [[Holster - Legends|holster]], fingerless black [[Glove - Legends|gloves]], and black wrappings around his head,[^SE-1] [[Lekku - Legends|lekku]],[^TEGtAS-6] and upper [[Limb - Legends|arms]]. Zebb used a gray backpack, a [[Blaster - Legends|blaster]], and [[Binoculars - Legends|binoculars]].[^SE-1]
 
 ## Behind the scenes
 

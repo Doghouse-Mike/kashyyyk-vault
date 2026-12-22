@@ -1,8 +1,8 @@
 ---
 title: "Trevura"
 source: "https://starwars.fandom.com/wiki/Trevura"
-revision: 15774487
-archived: 2026-12-02
+revision: 15890174
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire planets]]"
   - "[[Category - Legends articles]]"
@@ -66,7 +66,7 @@ On Trevura, Imperial stormtroopers field-tested experimental blaster rifles.
 
 At some point between [[0 BBY - Legends|0 BBY]] and [[5 ABY - Legends|5 ABY]],[^Date-3] an [[Trevura droid resistance|underground droid enclave]] on Trevura hired the off-world [[Assassin droid - Legends|assassin droid]] [[S-R6]] to [[Death - Legends|kill]] the local [[Galactic Empire - Legends|Imperial]] [[Governor - Legends|governor]], [[Merno Blask]]. When Blask learned that an [[Assassin - Legends|assassin]] [[Droid - Legends|droid]] would make an attempt on his life, he arranged for an Imperial research-and-development team to carry out a field test of the [[Inhibit setting|inhibit setting]], a recently developed [[Blaster - Legends|blaster]] mode of operation designed to disable droids, in Trevura's [[Capital - Legends|capital]] [[City - Legends|city]], [[Voma]].[^Wizards-1]
 
-As part of the test, Imperial [[Stormtrooper - Legends|stormtroopers]] were equipped with [[DLT-19 heavy blaster rifle - Legends|blaster rifles]] outfitted with the inhibitor setting. The stormtroopers then patrolled the city's streets, [[Ion blaster - Legends|ionizing]] any nearby droids under the pretense of the latter having gone rogue. The [[Trooper - Legends|troopers']] actions were discreetly observed by a small group of Imperial [[Technician - Legends|technicians]] who were taking notes on the performance of the experimental [[Blaster rifle - Legends|weapons]]. In addition, S-R6, an avid collector of various firearms whose interest had been drawn by the appearance of the modified [[Rifle - Legends|rifles]], utilized a [[Repulsorlift - Legends|hovering]] [[Espionage droid|spy eye droid]] to monitor the Imperial activities.[^Wizards-1]
+As part of the test, Imperial [[Stormtrooper - Legends|stormtroopers]] were equipped with [[DLT-19 heavy blaster rifle - Legends|blaster rifles]] outfitted with the inhibitor setting. The stormtroopers then patrolled the city's streets, [[Ion blaster - Legends|ionizing]] any nearby droids under the pretense of the latter having gone rogue. The [[Trooper - Legends|troopers']] actions were discreetly observed by a small group of Imperial [[Technician - Legends|technicians]] who were taking notes on the performance of the experimental [[Blaster rifle - Legends|weapons]]. In addition, S-R6, an avid collector of various firearms whose interest had been drawn by the appearance of the modified [[Rifle - Legends|rifles]], utilized a [[Repulsorlift - Legends|hovering]] [[Espionage droid - Legends|spy eye droid]] to monitor the Imperial activities.[^Wizards-1]
 
 ### The "inhibitor incident"
 

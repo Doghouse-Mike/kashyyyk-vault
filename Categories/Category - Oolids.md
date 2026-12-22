@@ -1,11 +1,17 @@
 ---
 title: "Category:Oolids"
+aliases:
+  - "Category:Oolids"
+source: "https://starwars.fandom.com/wiki/Category:Oolids"
+revision: 7700785
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Oolids
+This category is for [[Oolid]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

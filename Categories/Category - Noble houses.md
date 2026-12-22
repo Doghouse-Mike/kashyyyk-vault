@@ -1,22 +1,48 @@
 ---
 title: "Category:Noble houses"
+aliases:
+  - "Category:Noble houses"
+source: "https://starwars.fandom.com/wiki/Category:Noble_houses"
+revision: 11983444
+archived: 2026-12-22
+categories:
+  - "[[Category - Families]]"
+  - "[[Category - Nobility]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for families that constitute nobility.
 
-# Noble houses
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%98%E1%83%93%E1%83%92%E1%83%95%E1%83%90%E1%83%A0%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%97%E1%83%90_%E1%83%93%E1%83%98%E1%83%9C%E1%83%90%E1%83%A1%E1%83%A2%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (68)
+## Pages in this category (83)
 
 - [[Altaca family]]
 - [[Ancient Houses]]
 - [[Ancient Order of Independent Regencies]]
 - [[Bakarn family]]
 - [[Balfed family]]
+- [[Blankuna family]]
 - [[Brentaal Houses]]
+- [[Category - Ancient Houses|Category:Ancient Houses]]
+- [[Category - Beju-Tallah dynasty|Category:Beju-Tallah dynasty]]
+- [[Category - Brentaal Houses|Category:Brentaal Houses]]
+- [[Category - Doan Royal House|Category:Doan Royal House]]
+- [[Category - Fel family|Category:Fel family]]
+- [[Category - Geharran royal family|Category:Geharran royal family]]
+- [[Category - Great Houses of Alderaan|Category:Great Houses of Alderaan]]
+- [[Category - Great Houses of Serenno|Category:Great Houses of Serenno]]
+- [[Category - House Korden|Category:House Korden]]
+- [[Category - House Praji|Category:House Praji]]
+- [[Category - K'ntarr family|Category:K'ntarr family]]
+- [[Category - Kuati noble houses|Category:Kuati noble houses]]
+- [[Category - Sienar family|Category:Sienar family]]
+- [[Category - Tapani Noble Houses|Category:Tapani Noble Houses]]
 - [[Chiss aristocracy]]
 - [[D'Asta family]]
 - [[Doan Royal House]]

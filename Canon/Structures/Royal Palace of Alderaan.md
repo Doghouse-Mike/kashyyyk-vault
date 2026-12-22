@@ -3,8 +3,8 @@ title: "Royal Palace of Alderaan"
 aliases:
   - "Mountain palace"
 source: "https://starwars.fandom.com/wiki/Royal_Palace_of_Alderaan"
-revision: 15717661
-archived: 2026-12-03
+revision: 15890473
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Palaces]]"
@@ -374,7 +374,8 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Palais_Royal_d%27Alderaan)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%94%E1%83%A4%E1%83%9D_%E1%83%A1%E1%83%90%E1%83%A1%E1%83%90%E1%83%AE%E1%83%9A%E1%83%94)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AA%E3%83%AB%E3%83%87%E3%83%A9%E3%83%B3%E7%8E%8B%E5%AE%AE)
+- [polski](https://www.ossus.pl/biblioteka/Pa%C5%82ac_kr%C3%B3lewski_na_Alderaanie)
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_(%D0%90%D0%BB%D1%8C%D0%B4%D0%B5%D1%80%D0%B0%D0%B0%D0%BD%29)
 
 - Related categories:
-- Aldera Royal Palace locations
+- [[Category - Aldera Royal Palace locations|Aldera Royal Palace locations]]

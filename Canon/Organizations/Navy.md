@@ -4,8 +4,8 @@ aliases:
   - "Navies"
   - "Starfleet"
 source: "https://starwars.fandom.com/wiki/Navy"
-revision: 15816973
-archived: 2026-12-02
+revision: 15895824
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Organizational military units]]"
@@ -21,9 +21,9 @@ tags:
 
 Vessels of the Imperial Navy
 
-A **navy** was a division of armed forces that was comprised of various [[Starship|starships]] and vessels. Several navies existed throughout [[The galaxy|galactic]] history, including the [[Trade Federation fleet]],[^Cargo-of-Doom-1] the [[Republic Navy]],[^Dawn-2] the [[Confederacy of Independent Systems Navy|Confederacy navy]],[^Episode-III-3] the [[Imperial Navy]],[^Dawn-2] the [[Rebel Alliance Navy]],[^Rogue-One-novelization-4] the [[New Republic Defense Fleet|New Republic Navy]], the [[Resistance navy]], the [[First Order Navy]],[^TFA-Visual-Dictionary-5] the [[Final Order]],[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-6] the [[Citizens' Fleet]],[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-6] and the [[Chiss Expansionary Defense Fleet]].[^Thrawn-Ascendancy-Chaos-Rising-7]
+A **navy** was a division of armed forces that was comprised of various [[Starship|starships]] and vessels.[^Episode-IX-1] Several navies existed throughout [[The galaxy|galactic]] history, including the [[Trade Federation fleet]],[^Cargo-of-Doom-2] the [[Republic Navy]],[^Dawn-3] the [[Confederacy of Independent Systems Navy|Confederacy navy]],[^Episode-III-4] the [[Chiss Expansionary Defense Fleet]].[^Thrawn-Ascendancy-Chaos-Rising-5] the [[Imperial Navy]],[^Dawn-3] the [[Rebel Alliance Navy]],[^Rogue-One-novelization-6] the [[New Republic Defense Fleet|New Republic Navy]], the [[Resistance navy]], the [[First Order Navy]],[^TFA-Visual-Dictionary-7] the [[Final Order]], and the [[Citizens' Fleet]].[^Episode-IX-1]
 
-During the [[Battle of Exegol]], [[Allegiant General]] [[Enric Pryde]], serving as the [[Commanding officer|commanding officer]] of the [[Sith Eternal]]'s fleet of [[Xyston-class Star Destroyer|*Xyston*-class Star Destroyers]], was caught off guard by the arrival of the citizens' fleet. When he voiced his confusion by stating the [[Resistance]] had no naval force, [[Admiral]] [[Frantis Griss]] responded with his realization that the fleet was actually the combined forces of the citizens of [[The galaxy|the galaxy]], who had banded together to reject subjugation under [[Darth Sidious]].[^Episode-IX-8]
+[[Allegiant General]] [[Enric Pryde]] of the [[First Order]] did not consider the gathered naval forces of the [[Resistance|Resistance to]] be true navy. During the [[Battle of Exegol]], Pryde, serving as the [[Commanding officer|commanding officer]] of the [[Sith Eternal]]'s fleet of [[Xyston-class Star Destroyer|*Xyston*-class Star Destroyers]], was caught off guard by the arrival of the citizens' fleet. When he voiced his confusion by stating the Resistance had no navy, [[Admiral]] [[Frantis Griss]] responded with his realization that the fleet was actually the combined forces of the citizens of [[The galaxy|the galaxy]], who had banded together to reject subjugation under [[Darth Sidious]].[^Episode-IX-1]
 
 ## Appearances
 
@@ -42,14 +42,13 @@ During the [[Battle of Exegol]], [[Allegiant General]] [[Enric Pryde]], serving 
 
 ## Notes and references
 
-[^Cargo-of-Doom-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cargo of Doom]]"
-[^Dawn-2]: *[[Dawn of Rebellion]]*
-[^Episode-III-3]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^Rogue-One-novelization-4]: [[Rogue One - A Star Wars Story (novelization)|*Rogue One: A Star Wars Story* novelization]]
-[^TFA-Visual-Dictionary-5]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
-[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-6]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
-[^Thrawn-Ascendancy-Chaos-Rising-7]: *[[Thrawn Ascendancy - Chaos Rising|Thrawn Ascendancy: Chaos Rising]]*
-[^Episode-IX-8]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^Episode-IX-1]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^Cargo-of-Doom-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cargo of Doom]]"
+[^Dawn-3]: *[[Dawn of Rebellion]]*
+[^Episode-III-4]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^Thrawn-Ascendancy-Chaos-Rising-5]: *[[Thrawn Ascendancy - Chaos Rising|Thrawn Ascendancy: Chaos Rising]]*
+[^Rogue-One-novelization-6]: [[Rogue One - A Star Wars Story (novelization)|*Rogue One: A Star Wars Story* novelization]]
+[^TFA-Visual-Dictionary-7]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
 
 ## External links
 
@@ -62,4 +61,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E5%AE%87%E5%AE%99%E8%BB%8D)
 
 - Related categories:
-- Navies
+- [[Category - Navies|Navies]]

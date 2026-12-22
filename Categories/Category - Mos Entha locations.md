@@ -1,11 +1,17 @@
 ---
 title: "Category:Mos Entha locations"
+aliases:
+  - "Category:Mos Entha locations"
+source: "https://starwars.fandom.com/wiki/Category:Mos_Entha_locations"
+revision: 15178333
+archived: 2026-12-22
+categories:
+  - "[[Category - Tatooine locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mos Entha locations
+For buildings and locations located in [[Mos Entha - Legends|Mos Entha]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

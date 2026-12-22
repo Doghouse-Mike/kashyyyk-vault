@@ -1,8 +1,8 @@
 ---
 title: "Battle of Duro (Yuuzhan Vong War)"
 source: "https://starwars.fandom.com/wiki/Battle_of_Duro_(Yuuzhan_Vong_War)"
-revision: 15276330
-archived: 2026-12-02
+revision: 15886000
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 26 ABY]]"
   - "[[Category - Battles of Duro]]"
@@ -70,6 +70,9 @@ In the aftermath of his defeat, Lah offered to halt the invasion at Duro, and le
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the New Jedi Order]]" — [[Star Wars Insider 57|*Star Wars Insider* 57]]

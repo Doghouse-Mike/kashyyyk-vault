@@ -1,18 +1,31 @@
 ---
 title: "Category:Space-borne creatures"
+aliases:
+  - "Category:Space-borne creatures"
+source: "https://starwars.fandom.com/wiki/Category:Space-borne_creatures"
+revision: 15393293
+archived: 2026-12-22
+categories:
+  - "[[Category - Creatures by habitat]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+The category is for creatures which naturally inhabited the vacuum of interplanetary or interstellar space.
 
-# Space-borne creatures
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A1%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Uzayda_ya%C5%9Fayan_yarat%C4%B1klar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (46)
 
 - [[Arakurth]]
+- [[Astrolouse]]
 - [[Barri]]
+- [[Category - Purrgil|Category:Purrgil]]
 - [[Colossus wasp - Legends|Colossus wasp/Legends]]
 - [[Crimson slug]]
 - [[Cularin space slug]]

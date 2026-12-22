@@ -1,8 +1,8 @@
 ---
 title: "Zeff Grav Cargo Transport"
 source: "https://starwars.fandom.com/wiki/Zeff_Grav_Cargo_Transport"
-revision: 15637303
-archived: 2026-12-03
+revision: 15894580
+archived: 2026-12-21
 categories:
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Shuttle classes]]"
@@ -26,7 +26,7 @@ tags:
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

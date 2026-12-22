@@ -1,15 +1,25 @@
 ---
 title: "Category:Venomous and poisonous creatures"
+aliases:
+  - "Category:Venomous and poisonous creatures"
+source: "https://starwars.fandom.com/wiki/Category:Venomous_and_poisonous_creatures"
+revision: 15424625
+archived: 2026-12-22
+categories:
+  - "[[Category - Creatures by trait]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Creatures that possess venom, [[Poison - Legends|poisons]], or other natural toxins.
 
-# Venomous and poisonous creatures
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%AE%E1%83%90%E1%83%9B%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (128)
+## Pages in this category (129)
 
 - [[Adegan eel]]
 - [[Antarean butterfly]]
@@ -76,6 +86,7 @@ tags:
 - [[Netcaster]]
 - [[Nexufish]]
 - [[Nightspider]]
+- [[Octuptarra]]
 - [[Orlax]]
 - [[Pantol]]
 - [[Pelko bug]]

@@ -1,8 +1,8 @@
 ---
 title: "Mission to Blenjeel"
 source: "https://starwars.fandom.com/wiki/Mission_to_Blenjeel"
-revision: 15528287
-archived: 2026-12-02
+revision: 15899583
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 14 ABY]]"
   - "[[Category - Battles of Blenjeel]]"
@@ -37,7 +37,7 @@ The **Mission to Blenjeel** took place in [[14 ABY - Legends|14 ABY]]. When a me
 
 A [[Sand burrower|sand burrower]] attacking [[Unidentified Blenjeel shipwreck survivor|the last surviving merchant]].
 
-Korr decided to scavenge the wreck of the [[0-811E|crashed merchant vessel]] to see if he could retrieve any parts that he could use to repair his own ship. He was able to avoid the sand burrowers long enough to find the parts necessary to repair his ship. These parts were a [[Power converter - Legends|power converter]], an [[Energy cell - Legends|energy cell]] for the [[Cooling unit - Legends|cooling unit]], a [[Power coupling - Legends|power coupling]] for the [[Acceleration compensator - Legends|inertial compensator]], and a [[Alluvial damper - Legends|damper]].[^Academy-1]
+Korr decided to scavenge the wreck of the crashed merchant vessel [[0-811E]] to see if he could retrieve any parts that he could use to repair his own ship. He was able to avoid the sand burrowers long enough to find the parts necessary to repair his ship. These parts were a [[Power converter - Legends|power converter]], an [[Energy cell - Legends|energy cell]] for the [[Cooling unit - Legends|cooling unit]], a [[Power coupling - Legends|power coupling]] for the [[Acceleration compensator - Legends|inertial compensator]], and a [[Alluvial damper - Legends|damper]].[^Academy-1]
 
 Korr may have used [[Thermal detonator - Legends|thermal detonators]] to kill some sand burrowers. The detonators produced sufficient vibrations in the sand to trick the sand burrowers into believing it was prey for them.[^Academy-1] Korr may have also used a blaster to fire on the sand and distract the creatures with the same method.
 

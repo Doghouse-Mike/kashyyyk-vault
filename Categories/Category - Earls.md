@@ -1,11 +1,16 @@
 ---
 title: "Category:Earls"
+aliases:
+  - "Category:Earls"
+source: "https://starwars.fandom.com/wiki/Category:Earls"
+revision: 6203240
+archived: 2026-12-21
+categories:
+  - "[[Category - Nobility]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Earls
+This category is for earls ([[Earl|canon]] and [[Earl - Legends|Legends]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

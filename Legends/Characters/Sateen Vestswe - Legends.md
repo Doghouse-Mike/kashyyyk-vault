@@ -5,8 +5,8 @@ aliases:
   - "Sateen Veste"
   - "Sateen Vestwe"
 source: "https://starwars.fandom.com/wiki/Sateen_Vestswe/Legends"
-revision: 15806163
-archived: 2026-12-03
+revision: 15896435
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaanians]]"
   - "[[Category - Bodyguards]]"
@@ -64,7 +64,7 @@ The character of [[Zinn Paulness - Legends|Zinn Paulness]], who appeared in "[[H
 ## Appearances
 
 - [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] (First appearance)
-- [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]] (and [[Star Wars - Revenge of the Sith (unabridged audiobook)|unabridged audiobook]]) (Unnamed)
+- [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]] (and [[Star Wars - Revenge of the Sith (unabridged audiobook)|unabridged audiobook]])
 
 ## Sources
 

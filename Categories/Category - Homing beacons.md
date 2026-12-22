@@ -1,15 +1,25 @@
 ---
 title: "Category:Homing beacons"
+aliases:
+  - "Category:Homing beacons"
+source: "https://starwars.fandom.com/wiki/Category:Homing_beacons"
+revision: 15633086
+archived: 2026-12-21
+categories:
+  - "[[Category - Beacon types]]"
+  - "[[Category - Tracking sensors]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Homing beacons
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%97%E1%83%95%E1%83%90%E1%83%9A%E1%83%97%E1%83%95%E1%83%90%E1%83%9A%E1%83%9D_%E1%83%9B%E1%83%9D%E1%83%AC%E1%83%A7%E1%83%9D%E1%83%91%E1%83%98%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Radyo_par%C4%B1ldaklar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (34)
+## Pages in this category (35)
 
 - [[Base-homing device]]
 - [[Chiss homing beacon]]
@@ -38,6 +48,7 @@ tags:
 - [[S-thread transmitter beacon bracelet]]
 - [[ShipFinder]]
 - [[Surveillance tagger]]
+- [[Tracer chip]]
 - [[Tracking device (Sith Empire)]]
 - [[Transpond marker]]
 - [[Transponder beacon]]

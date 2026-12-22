@@ -3,8 +3,8 @@ title: "Star Wars: Knights of the Old Republic Volume 6: Vindication"
 aliases:
   - "Star Wars: Knights of the Old Republic Volume 6: Vindication"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic_Volume_6:_Vindication"
-revision: 14744340
-archived: 2026-12-03
+revision: 15893616
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Legends media]]"
@@ -72,7 +72,7 @@ Full cover art
 ## External links
 
 - [Star Wars: Knights of the Old Republic Volume 6--Vindication TPB](https://www.darkhorse.com/Books/16-017/Star-Wars-Knights-of-the-Old-Republic-Volume-6--Vindication-TPB) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20210311010605/https://www.darkhorse.com/Books/16-017/Star-Wars-Knights-of-the-Old-Republic-Volume-6--Vindication-TPB))
-- [*Star Wars: Knights of the Old Republic Vol. 6: Vindication*](https://www.farawaypress.com/fiction/books/swkotortpb06.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921042823/https://www.farawaypress.com/fiction/books/swkotortpb06.html))
+- [*Star Wars: Knights of the Old Republic Vol. 6: Vindication*](https://www.farawaypress.com/fiction/books/swkotortpb06.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921042823/https://www.farawaypress.com/fiction/books/swkotortpb06.html))
 
 In other languages
 

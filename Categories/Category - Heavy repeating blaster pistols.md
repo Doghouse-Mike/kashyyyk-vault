@@ -1,11 +1,17 @@
 ---
 title: "Category:Heavy repeating blaster pistols"
+aliases:
+  - "Category:Heavy repeating blaster pistols"
+source: "https://starwars.fandom.com/wiki/Category:Heavy_repeating_blaster_pistols"
+revision: 15644141
+archived: 2026-12-21
+categories:
+  - "[[Category - Heavy blaster pistols]]"
+  - "[[Category - Repeating blaster pistols]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Heavy repeating blaster pistols
+[[Heavy repeating blaster|Heavy]] [[Repeating blaster|repeating blaster]] [[Blaster pistol|pistol]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

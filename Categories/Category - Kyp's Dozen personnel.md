@@ -1,11 +1,17 @@
 ---
 title: "Category:Kyp's Dozen personnel"
+aliases:
+  - "Category:Kyp's Dozen personnel"
+source: "https://starwars.fandom.com/wiki/Category:Kyp's_Dozen_personnel"
+revision: 12003126
+archived: 2026-12-22
+categories:
+  - "[[Category - Military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kyp's Dozen personnel
+For members of [[Kyp's Dozen]], and its predecessor incarnation, the Dozen-and-Two Avengers.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

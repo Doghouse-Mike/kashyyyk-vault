@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of S'krrr"
+aliases:
+  - "Category:Creatures of S'krrr"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_S'krrr"
+revision: 5048162
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Circarpous sector]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of S'krrr
+Creatures native to [[S'krrr]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

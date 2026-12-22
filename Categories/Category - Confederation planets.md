@@ -1,11 +1,22 @@
 ---
 title: "Category:Confederation planets"
+aliases:
+  - "Category:Confederation planets"
+source: "https://starwars.fandom.com/wiki/Category:Confederation_planets"
+revision: 11998801
+archived: 2026-12-21
+categories:
+  - "[[Category - Confederation]]"
+  - "[[Category - Planets by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category for [[Planet - Legends|planets]] affiliated with the [[Confederation]] in the [[Star Wars Legends|Legends]] continuity.
 
-# Confederation planets
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_de_la_Confederaci%C3%B3n)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

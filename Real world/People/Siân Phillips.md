@@ -3,8 +3,8 @@ title: "Siân Phillips"
 aliases:
   - "Sian Phillips"
 source: "https://starwars.fandom.com/wiki/Siân_Phillips"
-revision: 15857893
-archived: 2026-12-03
+revision: 15888887
+archived: 2026-12-21
 categories:
   - "[[Category - Ewoks - The Battle for Endor actors]]"
 kind: "People"
@@ -16,10 +16,13 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[May 14]], [[1930s#1933\|1933]], [Betws, Carmarthenshire](https://en.wikipedia.org/wiki/Betws,_Carmarthenshire), [Wales](https://en.wikipedia.org/wiki/Wales)[^BBC-1] |
+> | Nationality | [Welsh](https://en.wikipedia.org/wiki/Welsh_people)[^BBC-1] |
 > | **Career** | |
-> | Occupation | Actress |
+> | Occupation | Actress[^BBC-1] |
 
-**Siân Phillips** is an actress. She played [[Charal]] in the [[1985]] made-for-TV film *[[Ewoks - The Battle for Endor|Ewoks: The Battle for Endor]]*.
+**Siân Phillips** (born [[May 14]], [[1930s#1933|1933]], in [Betws, Carmarthenshire](https://en.wikipedia.org/wiki/Betws,_Carmarthenshire), [Wales](https://en.wikipedia.org/wiki/Wales)) is a [Welsh](https://en.wikipedia.org/wiki/Welsh_people) actress.[^BBC-1] She played [[Charal]] in the [[1985]] made-for-TV film *[[Ewoks - The Battle for Endor|Ewoks: The Battle for Endor]]*.
 
 ## Works
 
@@ -34,6 +37,10 @@ tags:
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Return to Endor - The Stars of the Ewok Films Remember Their Adventure|Return to Endor: The Stars of the Ewok Films Remember Their Adventure]]" — [[Star Wars Insider 62|*Star Wars Insider* 62]]
+
+## Notes and references
+
+[^BBC-1]: [Siân Phillips](https://www.bbc.co.uk/wales/arts/sites/sian-phillips/) on the [BBC](https://en.wikipedia.org/wiki/BBC) ([[March 2]], [[2010]]) ([backup link](https://web.archive.org/web/20260829105612/https://www.bbc.co.uk/wales/arts/sites/sian-phillips/))
 
 ## External links
 

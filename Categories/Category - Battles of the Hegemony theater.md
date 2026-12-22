@@ -1,11 +1,22 @@
 ---
 title: "Category:Battles of the Hegemony theater"
+aliases:
+  - "Category:Battles of the Hegemony theater"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Hegemony_theater"
+revision: 13784663
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+  - "[[Category - Ciutric Hegemony]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[Hegemony theater]].
 
-# Battles of the Hegemony theater
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Batallas_del_Teatro_de_la_Hegemon%C3%ADa)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

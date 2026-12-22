@@ -1,11 +1,16 @@
 ---
 title: "Category:Galactic Republic awards"
+aliases:
+  - "Category:Galactic Republic awards"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_awards"
+revision: 15340686
+archived: 2026-12-21
+categories:
+  - "[[Category - Awards]]"
+  - "[[Category - Culture of the Galactic Republic]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Republic awards
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

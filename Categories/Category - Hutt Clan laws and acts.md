@@ -1,11 +1,18 @@
 ---
 title: "Category:Hutt Clan laws and acts"
+aliases:
+  - "Category:Hutt Clan laws and acts"
+source: "https://starwars.fandom.com/wiki/Category:Hutt_Clan_laws_and_acts"
+revision: 14192129
+archived: 2026-12-21
+categories:
+  - "[[Category - Hutt Clan]]"
+  - "[[Category - Laws by faction]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hutt Clan laws and acts
+This category is for laws, acts, proclamations, ordinances and treaties made by the [[Hutt Clan]], known in [[Star Wars Legends|*Star Wars* Legends]] as the [[Hutt Cartel - Legends|Hutt Cartel]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

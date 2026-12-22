@@ -1,18 +1,31 @@
 ---
 title: "Category:Personal starships"
+aliases:
+  - "Category:Personal starships"
+source: "https://starwars.fandom.com/wiki/Category:Personal_starships"
+revision: 15103767
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships]]"
+  - "[[Category - Underpopulated categories]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Starship|starships]] that belonged to a specific individual or individuals.
 
-# Personal starships
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%98%E1%83%A0%E1%83%90%E1%83%93%E1%83%98_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (136)
+## Pages in this category (142)
 
 - [[Aayla Secura's Eta-2 Actis-class interceptor]]
 - [[Aayla Secura's Eta-2 Actis-class interceptor - Legends|Aayla Secura's Eta-2 Actis-class interceptor/Legends]]
+- [[Abron Mar's R-41 Starchaser]]
 - [[Abubaka II]]
 - [[Adela]]
 - [[Ahsoka Tano's Eta-2 Actis-class interceptor]]
@@ -37,6 +50,9 @@ tags:
 - [[Bode's Z-95 Headhunter]]
 - [[Bror Jace's T-65 X-wing]]
 - [[Caisson]]
+- [[Category - Bounty hunter starships|Category:Bounty hunter starships]]
+- [[Category - Jedi starfighters|Category:Jedi starfighters]]
+- [[Category - Starships of the Smugglers' Alliance|Category:Starships of the Smugglers' Alliance]]
 - [[Cobra]]
 - [[Corvus (Raider II-class)]]
 - [[Curiosity]]
@@ -77,6 +93,7 @@ tags:
 - [[Last Call (Ginivex-class)]]
 - [[Leema Kai's N-1 starfighter]]
 - [[Leilana's Dagger]]
+- [[Linna's A-wing]]
 - [[Lola's starship]]
 - [[Lonely Five (starfighter)]]
 - [[Longshot (Tri-Mark VII Interceptor)]]
@@ -113,6 +130,7 @@ tags:
 - [[Rev Ferrol's drill ship]]
 - [[Rex's BTL-B Y-wing fighter-bomber]]
 - [[Rogue Shadow]]
+- [[Rose Yeleké]]
 - [[Ryntail]]
 - [[Saesee Tiin's Eta-2 Actis-class interceptor]]
 - [[Salvan]]

@@ -10,8 +10,8 @@ aliases:
   - "The Last of the Jedi 7: Secret Weapon"
   - "The Last of the Jedi VII"
 source: "https://starwars.fandom.com/wiki/The_Last_of_the_Jedi:_Secret_Weapon"
-revision: 15391773
-archived: 2026-12-03
+revision: 15892983
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Legends media]]"
@@ -76,6 +76,10 @@ With Ferus and Amie in prison, Lune enrolled in a naval academy, and Roan killed
 ![Scholastic edition|185](https://static.wikia.nocookie.net/starwars/images/d/dd/LotJSW.jpg/revision/latest/scale-to-width-down/800)
 
 Scholastic edition
+
+![Textless|185](https://static.wikia.nocookie.net/starwars/images/e/e2/Secret_Weapon_textless.png/revision/latest/scale-to-width-down/800)
+
+Textless
 
 ![German edition|185](https://static.wikia.nocookie.net/starwars/images/7/7b/LotJSWDE.jpg/revision/latest/scale-to-width-down/800)
 

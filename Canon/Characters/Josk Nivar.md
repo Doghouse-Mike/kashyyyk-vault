@@ -1,8 +1,8 @@
 ---
 title: "Josk Nivar"
 source: "https://starwars.fandom.com/wiki/Josk_Nivar"
-revision: 15727319
-archived: 2026-12-02
+revision: 15900658
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -10,6 +10,7 @@ categories:
   - "[[Category - Jedi Knights of the Jedi Order]]"
   - "[[Category - Jedi assault team members]]"
   - "[[Category - Males]]"
+  - "[[Category - Officers of Spider's company]]"
 skin_color:
   - "Light"
 continuity: "Canon"
@@ -51,7 +52,7 @@ As a Knight, Nivar began training a young female [[Sullustan]] as his [[Padawan]
 
 Nivar later commanded the [[Mission to Thule]], leading a [[Spider's company|company]] of [[Clone trooper|clone troopers]] led by [[Captain]] [[Spider (Clone Captain)|Spider]], alongside fellow Jedi Knights [[Thirteenth Sister|Iskat Akaris]] and [[Tualon Yaluna]]. The mission objective was to sabotage the [[Thule droid factory]]'s power grid to prevent it from coming online and producing [[Battle droid|battle droids]], as well as [[Slicer|slicing]] into the factory to obtain locations and plans for other [[Confederacy of Independent Systems|Separatist]] factories. Nivar was tasked by [[Jedi High Council|High Council]] member [[Jedi Master]] [[Mace Windu]] to monitor Akaris, as the Council had grown wary of her behavior and wanted to monitor her performance in the field. Nivar thus kept a log of his thoughts and recommendations in regards to Akaris' activities during the mission, planning to turn in a report to Windu upon their return to [[Coruscant]].[^Red-Blade-2]
 
-After arriving on the [[Thule|planet]] and descending into the canyon from which they would approach the factory on foot, the Jedi and troopers discovered a cavern where they set up camp as dawn began to approach. The three Jedi scouted the rest of the grotto using their [[Lightsaber|lightsabers]], and deep in the rear they came across an ancient, carved structure. Unbeknownst to the Jedi, this was a [[Sith]] altar. After confirming the rest of the cave was empty, the Jedi and troopers ate ration bars before laying down to rest. During the night, Akaris and Yaluna conversed, which disturbed Nivar, who commanded them to be quiet and go to sleep.[^Red-Blade-2]
+After arriving on the [[Thule|planet]] and descending into the canyon from which they would approach the factory on foot, the Jedi and troopers discovered a cavern where they set up camp as dawn began to approach. The three Jedi scouted the rest of the grotto using their [[Lightsaber|lightsabers]], and deep in the rear they came across an ancient, carved structure. Unbeknownst to the Jedi, this was a [[Sith]] altar. After confirming the rest of the cave was empty, the Jedi and troopers ate [[Ration bar|ration bars]] before laying down to rest. During the night, Akaris and Yaluna conversed, which disturbed Nivar, who commanded them to be quiet and go to sleep.[^Red-Blade-2]
 
 ![Josk led a mission to Thule alongside fellow Knights Iskat Akaris and Tualon Yaluna.|250](https://static.wikia.nocookie.net/starwars/images/2/2d/RiseofRedBlade-Jedi.png/revision/latest/scale-to-width-down/800)
 

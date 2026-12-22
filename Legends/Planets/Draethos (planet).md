@@ -1,8 +1,8 @@
 ---
 title: "Draethos (planet)"
 source: "https://starwars.fandom.com/wiki/Draethos_(planet)"
-revision: 15799357
-archived: 2026-12-02
+revision: 15893206
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square R-4]]"
@@ -82,11 +82,13 @@ tags:
 > | Major exports | None[^KOTORCG-1] |
 > | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]][^BOS-4]<br>• [[Darth Revan's Sith Empire\|Sith Empire]][^TEA-5] |
 
-**Thosa**, known to the rest of the galaxy as **Draethos**, was the home [[Planet - Legends|planet]] of the [[Draethos - Legends|Draethos]] [[Species - Legends|species]], located in the [[Wyl sector - Legends|Wyl sector]] of the [[Outer Rim Territories - Legends|Outer Rim Territories]]. It had jagged, windswept [[Mountain - Legends|mountains]] and deep caves. It was an isolated world of [[Speciesism - Legends|xenophobic]] people.
+**Thosa**, known to the rest of the galaxy as **Draethos**, was the home [[Planet - Legends|planet]] of the highly pensive [[Draethos - Legends|Draethos]] [[Species - Legends|species]], located in the [[Wyl sector - Legends|Wyl sector]] of the [[Outer Rim Territories - Legends|Outer Rim Territories]], close to [[Zygerria - Legends|Zygerria]] and [[Bonadan - Legends|Bonadan.]] Its climate was arid, with jagged, windswept [[Mountain - Legends|mountains]] and deep caves. It was an isolated world which had little contact with the outside galaxy, with outsiders not knowing its precise location or even name. Thosa was ruled by feudal aristocrats who had a class of warriors in their service.[^UAA-6]
 
 With the recovery of the [[Holocron of King Nakgru]], [[Sorzus Syn]] discovered that the [[Sith Empire (Pre-Republic)|Sith Empire]] had [[Attack on Draethos|struck]] the [[Galactic Republic - Legends|Republic]] world of Draethos at some point after the [[Sith - Legends|Sith]] colonized the [[Stygian Caldera]].[^BOS-4]
 
-During the [[Jedi Civil War]], Thosa was located within the [[Realspace - Legends|space]] controlled by the [[Darth Revan's Sith Empire|Sith Empire]], returning to its isolation after [[Darth Malak]]'s [[Death - Legends|death]].
+By the time of the [[Great Hyperspace War - Legends|Great Hyperspace War]] it was affiliated with the Republic. During the [[Jedi Civil War]], Thosa was located within the [[Realspace - Legends|space]] controlled by the [[Darth Revan's Sith Empire|Sith Empire]], returning to its isolation after [[Darth Malak]]'s [[Death - Legends|death]]. During the [[Clone Wars - Legends|Clone Wars]], it was located within Republic space.
+
+Thosa was home to a mysterious native force tradition.[^UAA-6]
 
 ## Appearances
 
@@ -110,6 +112,7 @@ During the [[Jedi Civil War]], Thosa was located within the [[Realspace - Legend
 [^TEAOC-3]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^BOS-4]: *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 [^TEA-5]: *[[The Essential Atlas]]*
+[^UAA-6]: *[[Ultimate Alien Anthology]]*
 
 ## External links
 

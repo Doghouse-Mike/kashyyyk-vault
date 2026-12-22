@@ -5,8 +5,8 @@ aliases:
   - "Delta 07"
   - "Delta-07"
 source: "https://starwars.fandom.com/wiki/Sev/Legends"
-revision: 15785110
-archived: 2026-12-03
+revision: 15905631
+archived: 2026-12-21
 categories:
   - "[[Category - Clone commandos]]"
   - "[[Category - Legends articles]]"

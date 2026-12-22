@@ -1,11 +1,17 @@
 ---
 title: "Category:Abregado-rae"
+aliases:
+  - "Category:Abregado-rae"
+source: "https://starwars.fandom.com/wiki/Category:Abregado-rae"
+revision: 9607897
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Abregado-rae
+This category is for natives or residents of [[Abregado-rae - Legends|Abregado-rae]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

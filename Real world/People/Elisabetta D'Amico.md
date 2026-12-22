@@ -1,15 +1,15 @@
 ---
 title: "Elisabetta D'Amico"
 source: "https://starwars.fandom.com/wiki/Elisabetta_D'Amico"
-revision: 15876444
-archived: 2026-12-02
+revision: 15904017
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book inkers]]"
 kind: "People"
 tags:
   - fandom/starwars
 ---
-‡ **Elisabetta D'Amico** is an artist who inked all five issues of the [[Star Wars - Hyperspace Stories - The Bad Batch—Ghost Agents|*Star Wars: Hyperspace Stories: The Bad Batch: Ghost Agents*]] comic series.
+**Elisabetta D'Amico** is an artist who inked all five issues of the [[Star Wars - Hyperspace Stories - The Bad Batch—Ghost Agents|*Star Wars: Hyperspace Stories: The Bad Batch: Ghost Agents*]] comic series.
 
 ## Works
 

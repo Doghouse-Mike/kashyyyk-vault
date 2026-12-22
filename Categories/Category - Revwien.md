@@ -1,11 +1,17 @@
 ---
 title: "Category:Revwien"
+aliases:
+  - "Category:Revwien"
+source: "https://starwars.fandom.com/wiki/Category:Revwien"
+revision: 8511038
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Revwien
+This category is for members of the **[[Revwien - Legends|Revwien]]** species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

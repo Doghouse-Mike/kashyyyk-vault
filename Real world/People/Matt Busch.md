@@ -1,8 +1,8 @@
 ---
 title: "Matt Busch"
 source: "https://starwars.fandom.com/wiki/Matt_Busch"
-revision: 15861677
-archived: 2026-12-02
+revision: 15904041
+archived: 2026-12-21
 categories:
   - "[[Category - Card game artists]]"
   - "[[Category - Cover artists]]"
@@ -21,7 +21,7 @@ tags:
 > | Companies | [[West End Games]] |
 > | Official website | [mattbusch.com](http://www.mattbusch.com) |
 
-‡ **Matthew Busch** is an artist who illustrated several [[West End Games]] publications as well as sketch cards for *Star Wars: 30th Anniversary Trading Card Set*. He was also one of two artists for the book *[[You Can Draw - Star Wars|You Can Draw: Star Wars]]* along with [[Tom Hodges|Thomas Hodges]].
+**Matt Busch** is an artist who illustrated several [[West End Games]] publications as well as sketch cards for *Star Wars: 30th Anniversary Trading Card Set*. He was also one of two artists for the book *[[You Can Draw - Star Wars|You Can Draw: Star Wars]]* along with [[Tom Hodges|Thomas Hodges]].
 
 Busch can be credited with the creation of the droid [[MB-RA-7]], which he featured in [[Star Wars Kids (1997)|*Star Wars Kids*]] from [[1998]] to [[2000]]. The droid would later be recreated by Hasbro as part of its 2008 "Build-a-Droid" figures.[^Hasbro-1]
 

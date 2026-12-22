@@ -3,8 +3,8 @@ title: "Star Wars: The Mandalorian and Grogu Official Podcast"
 aliases:
   - "Star Wars: The Mandalorian and Grogu Official Podcast"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_and_Grogu_Official_Podcast"
-revision: 15763227
-archived: 2026-12-03
+revision: 15900283
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Disney+ Originals]]"
@@ -20,7 +20,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Format | [Podcast](https://en.wikipedia.org/wiki/Podcast)[^YouTube-1] |
-> | No. of seasons | 2[^Disney--2] |
+> | Episode count | 2[^Disney--2] |
 > | Network(s) | [[Disney+]][^YouTube-1] |
 > | First aired | [[September 2]], [[2026]][^YouTube-1] |
 

@@ -7,8 +7,8 @@ aliases:
   - "Star Wars: Lost Tribe of the Sith: Spiral"
   - "Star Wars: Lost Tribe of the Sith—Spiral (TPB)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Lost_Tribe_of_the_Sith_—_Spiral_(trade_paperback)"
-revision: 14744448
-archived: 2026-12-03
+revision: 15893736
+archived: 2026-12-21
 categories:
   - "[[Category - 2013 releases]]"
   - "[[Category - Dark Horse Comics trade paperbacks]]"
@@ -65,7 +65,7 @@ tags:
 ## Notes and references
 
 [^DH-1]: [Star Wars: Lost Tribe of the Sith — Spiral TPB](https://www.darkhorse.com/Books/21-326/Star-Wars-Lost-Tribe-of-the-Sith-Spiral-TPB) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20181010201031/https://www.darkhorse.com/Books/21-326/Star-Wars-Lost-Tribe-of-the-Sith-Spiral-TPB))
-[^Date-2]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
+[^Date-2]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
 
 ## External links
 

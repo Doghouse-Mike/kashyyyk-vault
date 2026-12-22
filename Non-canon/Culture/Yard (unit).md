@@ -1,8 +1,8 @@
 ---
 title: "Yard (unit)"
 source: "https://starwars.fandom.com/wiki/Yard_(unit)"
-revision: 15639981
-archived: 2026-12-03
+revision: 15894601
+archived: 2026-12-21
 categories:
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Stubs]]"
@@ -16,7 +16,7 @@ A **yard** was a measurement of length. On the [[Water - Legends|ice]] [[Planet 
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

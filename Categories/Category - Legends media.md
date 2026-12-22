@@ -1,15 +1,27 @@
 ---
 title: "Category:Legends media"
+aliases:
+  - "Category:Legends media"
+source: "https://starwars.fandom.com/wiki/Category:Legends_media"
+revision: 13654443
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars media by canonicity]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Legends media.
 
-# Legends media
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Medios_de_las_Leyendas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%94%E1%83%92%E1%83%94%E1%83%9C%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Legends_medya)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (5,994)
+## Pages in this category (6,014)
 
 - [['AT-AT' SpecPlate|"AT-AT" SpecPlate]]
 - [['I'd Just As Soon Kiss a Wookiee!' - The Quotable Star Wars|"I'd Just As Soon Kiss a Wookiee!": The Quotable Star Wars]]
@@ -415,6 +427,18 @@ tags:
 - [[Casting Shadows]]
 - [[Cat and Mouse (adventure)]]
 - [[Catch That Pit Droid!]]
+- [[Category - Legends adaptations of other works|Category:Legends adaptations of other works]]
+- [[Category - Legends audio dramas|Category:Legends audio dramas]]
+- [[Category - Legends books|Category:Legends books]]
+- [[Category - Legends comic media|Category:Legends comic media]]
+- [[Category - Legends eBooks|Category:Legends eBooks]]
+- [[Category - Legends films|Category:Legends films]]
+- [[Category - Legends games|Category:Legends games]]
+- [[Category - Legends reference works|Category:Legends reference works]]
+- [[Category - Legends short stories|Category:Legends short stories]]
+- [[Category - Legends television media|Category:Legends television media]]
+- [[Category - Publishing eras|Category:Publishing eras]]
+- [[Category - West End Games|Category:West End Games]]
 - [[Cause of the Month]]
 - [[Caverns of Mystery!]]
 - [[Celebrate SoroSuub]]
@@ -677,6 +701,9 @@ tags:
 - [[Dangerous Covenants]]
 - [[Dangers of the Core]]
 - [[Dantooine Tactical Report]]
+- [[Dané, Assassin]]
+- [[Dané, Customs Security Agent]]
+- [[Dané, Soldier of Fortune]]
 - [[Dark Apprentice (abridged audiobook)]]
 - [[Dark Apprentice (novel)]]
 - [[Dark Empire (audio drama)]]
@@ -996,20 +1023,5 @@ tags:
 - [[Empire 25]]
 - [[Empire 26]]
 - [[Empire 27]]
-- [[Empire 28]]
-- [[Empire 29]]
-- [[Empire 3]]
-- [[Empire 30]]
-- [[Empire 31]]
-- [[Empire 32]]
-- [[Empire 33]]
-- [[Empire 34]]
-- [[Empire 35]]
-- [[Empire 36]]
-- [[Empire 37]]
-- [[Empire 38]]
-- [[Empire 39]]
-- [[Empire 4]]
-- [[Empire 40]]
 
-*…and 4,994 more — see this note's backlinks.*
+*…and 5,014 more — see this note's backlinks.*

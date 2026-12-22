@@ -1,11 +1,17 @@
 ---
 title: "Category:Wyrd locations"
+aliases:
+  - "Category:Wyrd locations"
+source: "https://starwars.fandom.com/wiki/Category:Wyrd_locations"
+revision: 11385422
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wyrd locations
+This category is for locations affiliated with the [[Wyrd]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

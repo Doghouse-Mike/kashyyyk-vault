@@ -1,22 +1,35 @@
 ---
 title: "Category:Mining facilities"
+aliases:
+  - "Category:Mining facilities"
+source: "https://starwars.fandom.com/wiki/Category:Mining_facilities"
+revision: 13568439
+archived: 2026-12-22
+categories:
+  - "[[Category - Industrial facilities]]"
+  - "[[Category - Mining]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for ore refineries and other [[Mining|mining]] facilities, not necessarily mining areas.
 
-# Mining facilities
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Instalaciones_mineras)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%93%E1%83%9C%E1%83%9D_%E1%83%9C%E1%83%90%E1%83%92%E1%83%94%E1%83%91%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (32)
+## Pages in this category (35)
 
 - [[Abandoned Spice Mine]]
 - [[Agrocite processing facility]]
 - [[Brendok fortress]]
+- [[Category - Bespin mining colonies|Category:Bespin mining colonies]]
 - [[CMC-22 mining facility]]
 - [[Fantanine mining colony]]
 - [[Gas mining operations center]]
+- [[Glydus Drilling Platform]]
 - [[Graf mining facility]]
 - [[Imperial Kolto Mining Facility]]
 - [[Inyusu Tor mineral processing facility]]
@@ -30,6 +43,7 @@ tags:
 - [[Mining Facility 81-B]]
 - [[Mon Gazza Spice Mines]]
 - [[ORO Mining Station LM0228]]
+- [[Raw Cadmium Dump Garrison]]
 - [[Reclaimed Mining Site]]
 - [[Refinery 435]]
 - [[Rhydonium mining installation]]

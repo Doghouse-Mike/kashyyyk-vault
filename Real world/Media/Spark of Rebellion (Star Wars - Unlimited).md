@@ -3,8 +3,8 @@ title: "Spark of Rebellion (Star Wars: Unlimited)"
 aliases:
   - "Spark of Rebellion (Star Wars: Unlimited)"
 source: "https://starwars.fandom.com/wiki/Spark_of_Rebellion_(Star_Wars:_Unlimited)"
-revision: 15825728
-archived: 2026-12-03
+revision: 15888822
+archived: 2026-12-21
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Canon media]]"
@@ -28,19 +28,43 @@ tags:
 
 **Spark of Rebellion** (**SWH01**) is the first set of [[Star Wars - Unlimited|*Star Wars: Unlimited*]]. It contains 252 mechanically unique cards.[^Livestream-3] As the first set, it primarily focuses on the [[Original trilogy|original trilogy]], but further sets will explore other parts of the saga.[^Interview-4]
 
-## Cover gallery
+## Media
+
+### Cover gallery
+
+![Logo|185](https://static.wikia.nocookie.net/starwars/images/d/d0/SparkofRebellionlogo.png/revision/latest/scale-to-width-down/800)
+
+Logo
 
 ![Key art by David M. Buisán|185](https://static.wikia.nocookie.net/starwars/images/1/1b/SWU-SparkofRebellion-KeyArt.png/revision/latest/scale-to-width-down/800)
 
 Key art by [[David M. Buisán]]
 
-![Prerelease box|185](https://static.wikia.nocookie.net/starwars/images/b/bb/SWH01-PrereleaseBox.png/revision/latest/scale-to-width-down/800)
+![Social media poster|185](https://static.wikia.nocookie.net/starwars/images/e/ee/SWH01-SocialMediaPoster.png/revision/latest/scale-to-width-down/800)
 
-Prerelease box
+Social media poster
 
-![Two-Player Starter box|185](https://static.wikia.nocookie.net/starwars/images/f/f4/SWH01-TwoPlayerStarterBox.png/revision/latest/scale-to-width-down/800)
+![Prerlease poster|185](https://static.wikia.nocookie.net/starwars/images/b/b8/SWH01-OP-PrereleasePoster.png/revision/latest/scale-to-width-down/800)
 
-Two-Player Starter box
+Prerlease poster
+
+![Weekly Play poster|185](https://static.wikia.nocookie.net/starwars/images/f/f2/SWH01-OP-WeeklyPlayPoster.png/revision/latest/scale-to-width-down/800)
+
+Weekly Play poster
+
+![Store Showdown poster|185](https://static.wikia.nocookie.net/starwars/images/e/e9/SWH01-OP-StoreShowdownPoster.png/revision/latest/scale-to-width-down/800)
+
+Store Showdown poster
+
+### Content gallery
+
+![Prerelease box and contents|185](https://static.wikia.nocookie.net/starwars/images/b/bb/SWH01-PrereleaseBox.png/revision/latest/scale-to-width-down/800)
+
+Prerelease box and contents
+
+![Two-Player Starter box and contents|185](https://static.wikia.nocookie.net/starwars/images/f/f4/SWH01-TwoPlayerStarterBox.png/revision/latest/scale-to-width-down/800)
+
+Two-Player Starter box and contents
 
 ![Card sample|185](https://static.wikia.nocookie.net/starwars/images/f/f8/SWH01-CardSample.png/revision/latest/scale-to-width-down/800)
 

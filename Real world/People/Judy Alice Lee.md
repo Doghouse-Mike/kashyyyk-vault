@@ -1,8 +1,8 @@
 ---
 title: "Judy Alice Lee"
 source: "https://starwars.fandom.com/wiki/Judy_Alice_Lee"
-revision: 15620665
-archived: 2026-12-02
+revision: 15892276
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars Zero Company voice actors]]"
   - "[[Category - Star Wars - Visions voice actors]]"
@@ -11,6 +11,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|person] Judy Alice Lee
+> ![Judy Alice Lee|250](https://static.wikia.nocookie.net/starwars/images/1/14/Judy_Alice_Lee.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Career** | |

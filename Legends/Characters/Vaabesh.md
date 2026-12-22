@@ -1,8 +1,8 @@
 ---
 title: "Vaabesh"
 source: "https://starwars.fandom.com/wiki/Vaabesh"
-revision: 15808919
-archived: 2026-12-03
+revision: 15893986
+archived: 2026-12-21
 categories:
   - "[[Category - Gand]]"
   - "[[Category - Jedi Commanders]]"
@@ -64,6 +64,7 @@ When the fighting finally concluded, Vaabesh's death would be memorialized in th
 
 ## Sources
 
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

@@ -1,8 +1,8 @@
 ---
 title: "Streen"
 source: "https://starwars.fandom.com/wiki/Streen"
-revision: 15806623
-archived: 2026-12-03
+revision: 15892140
+archived: 2026-12-21
 categories:
   - "[[Category - Bespinites]]"
   - "[[Category - Galactic Alliance individuals]]"
@@ -260,6 +260,7 @@ Although Streen is not mentioned in the novel *[[Legacy of the Force - Inferno|L
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the New Jedi Order]]" — [[Star Wars Insider 57|*Star Wars Insider* 57]]
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
 - *[[The New Essential Chronology]]*
 - *[[Star Wars - The Ultimate Visual Guide - Special Edition|Star Wars: The Ultimate Visual Guide: Special Edition]]*

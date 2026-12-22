@@ -1,8 +1,8 @@
 ---
 title: "Wroosha fabric"
 source: "https://starwars.fandom.com/wiki/Wroosha_fabric"
-revision: 15614392
-archived: 2026-12-03
+revision: 15891688
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Materials and textiles]]"
@@ -11,7 +11,7 @@ kind: "Substances"
 tags:
   - fandom/starwars
 ---
-**Wroosha fabric** was a type of fabric used in the creation of [[Clothing - Legends|dresses]].[^Who-s-Who-1] In [[22 BBY - Legends|22 BBY]],[^Date-2] the [[Human - Legends|Human]] [[Gender - Legends|woman]][^DB-3] [[Di Mantid]] wore a [[Color - Legends|gray]], sleeveless dress made from wroosha fabric[^Who-s-Who-1] while at the [[Outlander Club - Legends|Outlander Club]],[^Jango-Fett-Bounty-Hunter-4] a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]][^CSWE2-5] of the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^Complete-Locations-6] [[Coruscant - Legends|Coruscant]].[^Jango-Fett-Bounty-Hunter-4]
+**Wroosha fabric** was a textile used in the creation of [[Clothing - Legends|dresses]].[^Who-s-Who-1] In [[22 BBY - Legends|22 BBY]],[^Date-2] the [[Human - Legends|Human]] [[Gender - Legends|woman]][^DB-3] [[Di Mantid]] wore a [[Color - Legends|gray]], sleeveless dress made from wroosha fabric[^Who-s-Who-1] while at the [[Outlander Club - Legends|Outlander Club]],[^Jango-Fett-Bounty-Hunter-4] a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]][^CSWE2-5] of the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^Complete-Locations-6] [[Coruscant - Legends|Coruscant]].[^Jango-Fett-Bounty-Hunter-4]
 
 ## Appearances
 

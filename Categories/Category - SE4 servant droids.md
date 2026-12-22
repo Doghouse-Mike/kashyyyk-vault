@@ -1,11 +1,21 @@
 ---
 title: "Category:SE4 servant droids"
+aliases:
+  - "Category:SE4 servant droids"
+source: "https://starwars.fandom.com/wiki/Category:SE4_servant_droids"
+revision: 14126292
+archived: 2026-12-22
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - Industrial Automaton products]]"
+  - "[[Category - Service droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# SE4 servant droids
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:SE4_hizmet%C3%A7i_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

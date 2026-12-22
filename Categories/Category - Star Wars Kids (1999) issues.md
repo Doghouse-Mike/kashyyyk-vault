@@ -1,11 +1,22 @@
 ---
 title: "Category:Star Wars Kids (1999) issues"
+aliases:
+  - "Category:Star Wars Kids (1999) issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Kids_(1999)_issues"
+revision: 15491754
+archived: 2026-12-22
+categories:
+  - "[[Category - Fan magazine issues]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Star Wars Kids (1999)|*Star Wars Kids*]] magazine, published by [[Scholastic]] from [[1999]] to [[2000]].
 
-# Star Wars Kids (1999) issues
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars_Kids_(1999%29)
+
+|
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

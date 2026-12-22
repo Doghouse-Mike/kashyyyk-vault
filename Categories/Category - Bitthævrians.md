@@ -1,11 +1,18 @@
 ---
 title: "Category:Bitthævrians"
+aliases:
+  - "Category:Bitthævrians"
+source: "https://starwars.fandom.com/wiki/Category:Bitthævrians"
+revision: 12340959
+archived: 2026-12-21
+categories:
+  - "[[Category - Bitthævrian culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bitthævrians
+This category is for members of the **[[Bitthævrian - Legends|Bitthævrian]]** species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

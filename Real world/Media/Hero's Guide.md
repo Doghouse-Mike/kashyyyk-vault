@@ -1,8 +1,8 @@
 ---
 title: "Hero's Guide"
 source: "https://starwars.fandom.com/wiki/Hero's_Guide"
-revision: 15322884
-archived: 2026-12-02
+revision: 15890193
+archived: 2026-12-21
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Legends media]]"
@@ -75,7 +75,7 @@ Characters
 
 Droid models
 
-| - [[Berserker droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[TC-series protocol droid - Legends\|TC-series protocol droid]] (Picture only) - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]] |
+| - [[Berserker droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[TC-series protocol droid - Legends\|TC-series protocol droid]] (Picture only) - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]] |
 | --- |
 
 Locations

@@ -3,8 +3,8 @@ title: "Kessel encounter"
 aliases:
   - "Battle of Kessel (Clone Wars)"
 source: "https://starwars.fandom.com/wiki/Kessel_encounter"
-revision: 15884564
-archived: 2026-12-02
+revision: 15892317
+archived: 2026-12-21
 categories:
   - "[[Category - Events during the Clone Wars]]"
   - "[[Category - Legends articles]]"
@@ -32,7 +32,7 @@ tags:
 
 The **Kessel encounter** was an event[^Stealth-1] that occurred during the [[Clone Wars - Legends|Clone Wars]] between [[22 BBY - Legends|22 BBY]] and [[21 BBY - Legends|21 BBY]][^Date-2] and shared its named with the [[Planet - Legends|planet]] [[Kessel - Legends|Kessel]][^Planets-Collection-3] and its [[Kessel system - Legends|system]] and [[Kessel sector - Legends|sector]].[^EAOC-4] The Kessel encounter included [[Jedi General - Legends|Jedi General]] [[Kit Fisto - Legends|Kit Fisto]] and [[Laser Company]], a [[Galactic Republic - Legends|Republic]] [[Clone trooper - Legends|clone trooper]] [[Company - Legends|unit]]. The incident resulted in the [[Death - Legends|death]] of all [[Cloning - Legends|clones]] involved except for [[Checkers]], a [[Trooper - Legends|trooper]] who sustained injuries during the encounter.[^Stealth-1]
 
-After Checkers was treated at a [[Medcenter - Legends|clone medfacility]], he was offered a posting of his choice. Rather than rejoin the reformed Laser Company, Checkers instead choose to join [[Torrent Company - Legends|Torrent Company]] under [[Jedi - Legends|Jedi]] [[Anakin Skywalker - Legends|Anakin Skywalker]] and his [[Padawan - Legends|Padawn]] [[Ahsoka Tano - Legends|Ahsoka]]. When Ahsoka asked Checkers about their decision to join Torrent Company, Checkers was quick to say that he did not blame Fisto for the death of his fellow troopers, but instead that he simply wanted to survive the war and thought that serving under the best [[Officer - Legends|officer]] he could find would give him the best chance.[^Stealth-1]
+After Checkers was treated at a [[Medcenter - Legends|clone medfacility]], he was offered a posting of his choice. Rather than rejoin the reformed Laser Company, Checkers instead choose to join [[Torrent Company - Legends|Torrent Company]] under [[Jedi - Legends|Jedi]] [[Anakin Skywalker - Legends|Anakin Skywalker]] and his [[Padawan - Legends|Padawan]] [[Ahsoka Tano - Legends|Ahsoka]]. When Tano asked Checkers about his decision to join Torrent Company, Checkers was quick to say that he did not blame Fisto for the death of his fellow troopers, but instead that he simply wanted to survive the war and thought that serving under the best [[Officer - Legends|officer]] he could find would give him the best chance.[^Stealth-1]
 
 ## Behind the scenes
 
@@ -45,9 +45,9 @@ The Kessel encounter was mentioned in *[[Clone Wars Gambit - Stealth|Clone Wars 
 ## Notes and references
 
 [^Stealth-1]: *[[Clone Wars Gambit - Stealth|Clone Wars Gambit: Stealth]]*
-[^Date-2]: The event occurred sometime after the beginning of the [[Clone Wars - Legends|Clone Wars]] and before the events of *[[Clone Wars Gambit - Stealth|Clone Wars Gambit: Stealth]]*. Since *[[The Essential Reader's Companion]]* dates the beginning of the war to [[22 BBY - Legends|22 BBY]] and events of *Clone Wars Gambit: Stealth* to [[21 BBY - Legends|21 BBY]], the Kessel encounter must have occured between those [[Standard year - Legends|years]].
+[^Date-2]: *[[Clone Wars Gambit - Stealth|Clone Wars Gambit: Stealth]]* establishes the Kessel encounter occurred between the [[First Battle of Geonosis - Legends|beginning]] of the [[Clone Wars - Legends|Clone Wars]] and the novel's events. As *[[The Essential Reader's Companion]]* dates the beginning of the war to [[22 BBY - Legends|22 BBY]] and the events of *Clone Wars Gambit: Stealth* to [[21 BBY - Legends|21 BBY]], the Kessel encounter must have taken place between those [[Standard year - Legends|years]].
 [^Planets-Collection-3]: *[[The Star Wars Planets Collection]]*
-[^EAOC-4]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+[^EAOC-4]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) — Based on corresponding data for the [[Kessel system - Legends|Kessel system]]
 
 In other languages
 

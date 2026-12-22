@@ -1,11 +1,19 @@
 ---
 title: "Category:Mustafarian clans"
+aliases:
+  - "Category:Mustafarian clans"
+source: "https://starwars.fandom.com/wiki/Category:Mustafarian_clans"
+revision: 14447291
+archived: 2026-12-22
+categories:
+  - "[[Category - Clans]]"
+  - "[[Category - Mustafarian culture]]"
+  - "[[Category - Organizations of Mustafar]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mustafarian clans
+This category is for clans of the [[Mustafarian]] culture.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

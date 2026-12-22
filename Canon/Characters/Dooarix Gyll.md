@@ -1,8 +1,8 @@
 ---
 title: "Dooarix Gyll"
 source: "https://starwars.fandom.com/wiki/Dooarix_Gyll"
-revision: 15464978
-archived: 2026-12-02
+revision: 15906448
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Force-sensitives]]"
@@ -25,7 +25,7 @@ tags:
 > | Species | [[Gand]][^EV-1] |
 > | Gender | [[Gender\|Male]][^EV-1] |
 
-**Dooarix Gyll** was a [[Gender|male]] [[Gand]] [[Podracer]] active during the [[Galactic Civil War]].
+**Dooarix Gyll** was a [[Gender|male]] [[Gand]] [[Podracer]] active during the [[Galactic Civil War]].[^EV-1]
 
 ## Sources
 

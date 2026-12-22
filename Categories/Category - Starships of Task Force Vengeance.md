@@ -1,11 +1,19 @@
 ---
 title: "Category:Starships of Task Force Vengeance"
+aliases:
+  - "Category:Starships of Task Force Vengeance"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_Task_Force_Vengeance"
+revision: 15734073
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships of the Galactic Empire by group]]"
+  - "[[Category - Task Force Vengeance]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of Task Force Vengeance
+For [[Starship - Legends|starships]] of [[Task Force Vengeance - Legends|Task Force *Vengeance*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

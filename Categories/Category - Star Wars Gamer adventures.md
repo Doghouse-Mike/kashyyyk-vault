@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Gamer adventures"
+aliases:
+  - "Category:Star Wars Gamer adventures"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Gamer_adventures"
+revision: 14227008
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Gamer articles]]"
+  - "[[Category - Wizards of the Coast adventures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Gamer adventures
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

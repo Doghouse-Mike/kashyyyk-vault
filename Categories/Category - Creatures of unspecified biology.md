@@ -1,15 +1,26 @@
 ---
 title: "Category:Creatures of unspecified biology"
+aliases:
+  - "Category:Creatures of unspecified biology"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_unspecified_biology"
+revision: 13605854
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by biology]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Creatures whose biological classification is unclear or has not been established. As with all creature categories, it includes only *species*, not individual creatures.
 
-# Creatures of unspecified biology
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98_%E1%83%A3%E1%83%AA%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_%E1%83%91%E1%83%98%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%98%E1%83%97)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Belirtilmemi%C5%9F_biyolojiye_sahip_yarat%C4%B1klar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,321)
+## Pages in this category (1,330)
 
 - [[Abednedo precursor species]]
 - [[Achtnak]]
@@ -178,8 +189,16 @@ tags:
 - [[Caranak]]
 - [[Carax]]
 - [[Carchar]]
+- [[Carnivorous creeping creature]]
 - [[Carp]]
 - [[Carrion eater]]
+- [[Category - Cows|Category:Cows]]
+- [[Category - Deers|Category:Deers]]
+- [[Category - Elks|Category:Elks]]
+- [[Category - Goats|Category:Goats]]
+- [[Category - Trolls|Category:Trolls]]
+- [[Category - Weasels|Category:Weasels]]
+- [[Category - Whales|Category:Whales]]
 - [[Cattail deer]]
 - [[Cattle]]
 - [[Cattle - Legends|Cattle/Legends]]
@@ -276,6 +295,7 @@ tags:
 - [[Dha'eh]]
 - [[Dhillith]]
 - [[Dhuna]]
+- [[Dinko (creature) - Canon|Dinko (creature)/Canon]]
 - [[Diredeer]]
 - [[Divvik]]
 - [[Dlarnic grazer]]
@@ -1002,14 +1022,5 @@ tags:
 - [[Slimesnipe]]
 - [[Slinker (creature)]]
 - [[Slivilith]]
-- [[Slopewing]]
-- [[Slothkin]]
-- [[Slottt]]
-- [[Slovar]]
-- [[Sludge salamander]]
-- [[Slungerhound]]
-- [[Smarl]]
-- [[Smurg]]
-- [[Snack-donkey]]
 
-*…and 321 more — see this note's backlinks.*
+*…and 330 more — see this note's backlinks.*

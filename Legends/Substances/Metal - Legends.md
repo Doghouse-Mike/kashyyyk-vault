@@ -4,8 +4,8 @@ aliases:
   - "Metal/Legends"
   - "Erkinite"
 source: "https://starwars.fandom.com/wiki/Metal/Legends"
-revision: 15882405
-archived: 2026-12-02
+revision: 15905145
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Substances]]"
@@ -33,8 +33,13 @@ tags:
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The Predators]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
+- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
+- [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct)
 - "[[The Promotion of Lieutenant Veers]]" — *[[The Star Wars Sourcebook]]* (reprinted in [[The Star Wars Sourcebook (Second Edition)|Second Edition]])
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Snow Job]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - "[[The Farlander Papers]]" — *[[Star Wars - X-Wing (video game)|Star Wars: X-Wing]]*
 - [[Star Wars - A New Hope (novelization)|*Star Wars: A New Hope* novelization]] (and [[Star Wars - A New Hope (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
@@ -80,4 +85,4 @@ tags:
 - [Metal](https://en.wikipedia.org/wiki/Metal) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 - Related categories:
-- Metals
+- [[Category - Metals|Metals]]

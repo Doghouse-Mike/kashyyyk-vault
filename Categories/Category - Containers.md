@@ -1,15 +1,24 @@
 ---
 title: "Category:Containers"
+aliases:
+  - "Category:Containers"
+source: "https://starwars.fandom.com/wiki/Category:Containers"
+revision: 12086680
+archived: 2026-12-21
+categories:
+  - "[[Category - Products]]"
+  - "[[Category - Tools]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Containers
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%97%E1%83%90%E1%83%95%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (66)
+## Pages in this category (70)
 
 - [['Sleepsafe' shift coffer|"Sleepsafe" shift coffer]]
 - [[Air tank]]
@@ -18,6 +27,10 @@ tags:
 - [[Bacta canister]]
 - [[Bubo Wamba Family Farms Novelty Drink Vessel]]
 - [[Camtono]]
+- [[Category - Apparel for storage|Category:Apparel for storage]]
+- [[Category - Bags and backpacks|Category:Bags and backpacks]]
+- [[Category - Cargo containers|Category:Cargo containers]]
+- [[Category - Miyuki smuggler caches|Category:Miyuki smuggler caches]]
 - [[CLD-50 Cryo-Case]]
 - [[Cold crate]]
 - [[Collector's case]]

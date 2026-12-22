@@ -1,11 +1,18 @@
 ---
 title: "Category:Galactic Republic academies"
+aliases:
+  - "Category:Galactic Republic academies"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_academies"
+revision: 13668852
+archived: 2026-12-21
+categories:
+  - "[[Category - Academies]]"
+  - "[[Category - Galactic Republic locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Republic academies
+This category is for [[Academy (disambiguation)|academies]] of the [[Galactic Republic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

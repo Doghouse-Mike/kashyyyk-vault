@@ -1,8 +1,8 @@
 ---
 title: "Industrial Automaton"
 source: "https://starwars.fandom.com/wiki/Industrial_Automaton"
-revision: 15813525
-archived: 2026-12-02
+revision: 15887239
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid manufacturers]]"
@@ -79,7 +79,7 @@ Despite these attempts, none of the models succeeding the R2 had the same succes
 
 An unmodified ASP-19 labor droid
 
-Industrial Automaton produced several models of labor droids for purposes including [[Reclamation plant|starfighter reclamation]], [[Salvage yard (2)|salvaging]] as well as general manual labor. Most notable of these was the ASP series of labor droids, which included twenty different models-[^Build-R2-D2-22-3] among them the agile and capable [[ASP-7 labor droid]],[^Geektrionary-28] the less agile but popular [[ASP-2]][^Build-R2-D2-22-3] and the [[ASP-19 Battle Droid|ASP-19]] which was repurposed into a [[Battle droid|battle droid]] and used for [[Lightsaber|lightsaber]] sparring by [[Jedi]] during the last years of the [[Galactic Republic]].[^KoF-29] ASP droids were favorably regarded by many first time droid buyers due to their low cost and simple structure which allowed for easy modifications for specific tasks, ultimately becoming one of IA's most profitable droid series along with the R2s.[^Build-R2-D2-22-3]
+Industrial Automaton produced several models of labor droids for purposes including [[Reclamation plant|starfighter reclamation]], [[Salvage yard (2)|salvaging]] as well as general manual labor. Most notable of these was the ASP series of labor droids, which included twenty different models-[^Build-R2-D2-22-3] among them the agile and capable [[ASP-7 labor droid]],[^Geektrionary-28] the less agile but popular [[ASP-2 droid|ASP-2]][^Build-R2-D2-22-3] and the [[ASP-19 Battle Droid|ASP-19]] which was repurposed into a [[Battle droid|battle droid]] and used for [[Lightsaber|lightsaber]] sparring by [[Jedi]] during the last years of the [[Galactic Republic]].[^KoF-29] ASP droids were favorably regarded by many first time droid buyers due to their low cost and simple structure which allowed for easy modifications for specific tasks, ultimately becoming one of IA's most profitable droid series along with the R2s.[^Build-R2-D2-22-3]
 
 Another notable line of IA labor droids were the DTS-series, a class of heavy-duty armed dismantler droids used by the [[Galactic Empire]] to disassemble old Republic starfighters in [[Reklam Station]]. These droids differed from their ASP counterparts as they were designed to also be used in combat, being heavily armored and equipped with [[Blaster|blasters]].[^Steps-Into-Shadow-30]
 
@@ -152,7 +152,7 @@ In addition to their production of droids, IA also specialized in the production
 [^BR2D2-16]: [[Star Wars - Build Your Own R2-D2 23|*Star Wars: Build Your Own R2-D2* 23]] [[Droid Directory|Droid Directory: LIN Demolitionmech & Lothal Logistics]]
 [^Victory-and-Death-17]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Victory and Death]]"
 [^DiD-book-18]: [[Droids in Distress (book)|*Droids in Distress* chapter book]]
-[^Encyclopedia-19]:  [R3-S6](https://web.archive.org/web/20131101063816/http://starwars.com/explore/encyclopedia/characters/r3s6) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r3s6) is defunct)
+[^Encyclopedia-19]: [R3-S6](https://web.archive.org/web/20131101063816/http://starwars.com/explore/encyclopedia/characters/r3s6) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r3s6) is defunct)
 [^Rogue-One-Visual-Guide-20]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
 [^Rise-of-the-Separatists-21]: *[[Rise of the Separatists]]*
 [^Updated-and-Expanded-22]: *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]*
@@ -189,4 +189,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/End%C3%BCstriyel_Otomaton)
 
 - Related categories:
-- Industrial Automaton products
+- [[Category - Industrial Automaton products|Industrial Automaton products]]

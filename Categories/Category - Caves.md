@@ -1,11 +1,23 @@
 ---
 title: "Category:Caves"
+aliases:
+  - "Category:Caves"
+source: "https://starwars.fandom.com/wiki/Category:Caves"
+revision: 14001064
+archived: 2026-12-21
+categories:
+  - "[[Category - Natural formations]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Caves.
 
-# Caves
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Cuevas)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Cavernes_et_grottes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A5%E1%83%95%E1%83%90%E1%83%91%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ma%C4%9Faralar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -27,7 +39,7 @@ tags:
 - [[Bohhuah Mutdah's personal library]]
 - [[Borgle Bat Cave]]
 - [[Breeding Cave]]
-- [[Catacombs (Ossus)]]
+- [[Category - Cave systems|Category:Cave systems]]
 - [[Cave of Evil]]
 - [[Cave of Evil - Legends|Cave of Evil/Legends]]
 - [[Cave of Memory]]

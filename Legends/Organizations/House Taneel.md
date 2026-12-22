@@ -1,8 +1,8 @@
 ---
 title: "House Taneel"
 source: "https://starwars.fandom.com/wiki/House_Taneel"
-revision: 15867042
-archived: 2026-12-02
+revision: 15900911
+archived: 2026-12-21
 categories:
   - "[[Category - Ancient Houses]]"
   - "[[Category - Legends articles]]"
@@ -24,6 +24,10 @@ tags:
 
 **House Taneel** was a [[Noble - Legends|noble]] house in [[The galaxy - Legends|the galaxy]], one of the [[Ancient Houses]] of the [[Senex-Juvex - Legends|Senex-Juvex]] region. House Taneel hailed from the [[Planet - Legends|planet]] [[Neelanon - Legends|Neelanon]], the [[Sector - Legends|sector]] [[Capital - Legends|capital]] of the [[Senex sector - Legends|Senex sector]], and possessed the worlds of [[Crovna]] and [[Adoris]]. A scion of the house, the [[Human - Legends|Human]] [[Terr Taneel - Legends|Terr Taneel]], represented the Senex sector in the [[Galactic Senate - Legends|Galactic Senate]] during the last [[Standard day - Legends|days]] of the [[Galactic Republic - Legends|Galactic Republic]].
 
+## Description
+
+House Taneel was a [[Currency - Legends|wealthy]] [[Core Worlds - Legends|Core Worlds]] family which migrated to the [[Senex-Juvex - Legends|Senex-Juvex]] region in the [[Mid Rim - Legends|Mid Rim]], taking [[Neelanon - Legends|Neelanon]] as their [[Homeworld - Legends|homeworld]]. The family had a reputation of progressiveness, and was often picked to negotiate with outsiders.[^TEA-2] The [[Human - Legends|Human]] [[Terr Taneel - Legends|Terr Taneel]] was a member of the family.[^DB-1]
+
 ## History
 
 ### Founding and early history
@@ -35,13 +39,13 @@ tags:
 
 House Taneel, alongside sixteen other families from the Core, colonized the Senex-Juvex region soon after the Ruusan Reformations.
 
-House Taneel originated as a [[Currency - Legends|wealthy]] family within the [[Core Worlds - Legends|Core Worlds]] region of [[The galaxy - Legends|the galaxy]], existing as of [[1000 BBY - Legends|1000 BBY]]. House Taneel was one of seventeen families who joined the [[Starship - Legends|shipping]] magnate [[Thull Vandron]] in eschewing the [[Galactic Republic - Legends|Galactic Republic]] following the [[Ruusan Reformations - Legends|Ruusan Reformations]] of 1000 BBY. Vandron opposed the centralization of power, and when his ideas for the Reformations were denied he gathered the seventeen families to travel via secret [[Hyperspace route - Legends|hyperlanes]] to a cluster of worlds at the bright [[Nebula - Legends|nebula]] which became known as [[Thull's Shroud - Legends|Thull's Shroud]].[^TEA-2]
+House Taneel originated as a family from the Core Worlds region of [[The galaxy - Legends|the galaxy]], existing as of [[1000 BBY - Legends|1000 BBY]]. House Taneel was one of seventeen families who joined the [[Starship - Legends|shipping]] magnate [[Thull Vandron]] in eschewing the [[Galactic Republic - Legends|Galactic Republic]] following the [[Ruusan Reformations - Legends|Ruusan Reformations]] of 1000 BBY. Vandron opposed the centralization of power, and when his ideas for the Reformations were denied he gathered the seventeen families to travel via secret [[Hyperspace route - Legends|hyperlanes]] to a cluster of worlds at the bright [[Nebula - Legends|nebula]] which became known as [[Thull's Shroud - Legends|Thull's Shroud]].[^TEA-2]
 
-This region became known as the [[Senex-Juvex - Legends|Senex-Juvex]], and the seventeen [[Ancient Houses]] which followed Vandron began to [[Colonist - Legends|colonize]] the region, subjugating native [[Species - Legends|species]] in the process. House Taneel became one of the nine houses to colonize the [[Senex sector - Legends|Senex sector]], claiming[^TEA-2] the [[Planet - Legends|planet]][^CSWE-Neelanon-3] [[Neelanon - Legends|Neelanon]] as their [[Homeworld - Legends|homeworld]]. The house also possessed the urban world [[Crovna]], known for its [[Museum - Legends|museums]] and auction houses, as well as the world [[Adoris]], home of the famous [[Tooka - Legends|tooka]]. Taneel [[Noble - Legends|nobles]] were often picked to negotiate with outsiders, which was seen as more of an insult than an honor.[^TEA-2]
+This region became known as the Senex-Juvex, and the seventeen [[Ancient Houses]] which followed Vandron began to [[Colonist - Legends|colonize]] the region, subjugating native [[Species - Legends|species]] in the process. House Taneel became one of the nine houses to colonize the [[Senex sector - Legends|Senex sector]], claiming[^TEA-2] the [[Planet - Legends|planet]][^CSWE-Neelanon-3] Neelanon as their homeworld. The house also possessed the urban world [[Crovna]], known for its [[Museum - Legends|museums]] and auction houses, as well as the world [[Adoris]], home of the famous [[Tooka - Legends|tooka]]. Taneel [[Noble - Legends|nobles]] were often picked to negotiate with outsiders, which was seen as more of an insult than an honor.[^TEA-2]
 
 ### Late Republic
 
-For [[Standard century - Legends|centuries]] the houses existed in relative isolation until the [[Fourth Nantama Synod]], when the Ancient Houses opened up [[Diplomat - Legends|diplomatic]] relations with the Republic. Neelanon was named the [[Sector - Legends|sector]] [[Capital - Legends|capital]] of the Senex sector, though that status was purely for Republic administrative matters and meant little to the sector's internal affairs. The Senex and [[Juvex sector - Legends|Juvex sectors]] also began to send [[Senator - Legends|Senators]] to the [[Galactic Senate - Legends|Galactic Senate]], with the house's[^TEA-2] [[Terr Taneel - Legends|Terr Taneel]] serving in that role for the Senex sector[^DB-1] in [[19 BBY - Legends|19 BBY]].[^ROTS-date-4]
+For [[Standard century - Legends|centuries]] the houses existed in relative isolation until the [[Fourth Nantama Synod]], when the Ancient Houses opened up [[Diplomat - Legends|diplomatic]] relations with the Republic. Neelanon was named the [[Sector - Legends|sector]] [[Capital - Legends|capital]] of the Senex sector, though that status was purely for Republic administrative matters and meant little to the sector's internal affairs. The Senex and [[Juvex sector - Legends|Juvex sectors]] also began to send [[Senator - Legends|Senators]] to the [[Galactic Senate - Legends|Galactic Senate]], with the house's[^TEA-2] Terr Taneel serving in that role for the Senex sector[^DB-1] in [[19 BBY - Legends|19 BBY]].[^ROTS-date-4]
 
 ![Terr Taneel, a member of House Taneel, represented the Senex sector in the Galactic Senate.|200](https://static.wikia.nocookie.net/starwars/images/0/0c/TerrTaneel.jpg/revision/latest/scale-to-width-down/800)
 
@@ -52,7 +56,7 @@ Terr Taneel, a member of House Taneel, represented the Senex sector in the Galac
 
 By the last centuries of the Republic' existence, House Taneel was considered one of the more progressive houses of the sector,[^TEA-2] with Terr Taneel being remarkably progressive[^DB-1] and an idealist who believed she was above the squabbling of the Senex [[Lord - Legends|Lords]].[^Who-s-Who-5] Taneel served on the [[Loyalist Committee - Legends|Loyalist Committee]], a handpicked group of Senators close to [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] during the [[Clone Wars - Legends|Clone Wars]],[^LoE-6] and was a member of the [[Delegation of 2000]], a group concerned with Palpatine's reforms of centralization.[^DB-1]
 
-Around this same [[Time - Legends|time]], Terr Taneel was being courted by [[Són Halliikeenovich]], a member of the lesser[^SWCTP-7] noble [[House Halliikeenovich]] of [[Dramassia]]—a family derisively called "peddler princes" by some individuals on the Taneel homeworld Neelanon.[^TEA-2] Halliikeenovich hoped to strengthen both of their houses[^SWCTP-7] and establish a stronger connection between his[^CSWE-Halliikeenovich-8] lesser[^SWCTP-7] noble house and those of the Senex sector.[^CSWE-Halliikeenovich-8] To this end, Halliikeenovich attended a showing of the [[Opera - Legends|opera]] *[[Squid Lake - Legends|Squid Lake]]* with Taneel at [[Coruscant]]'s [[Galaxies Opera House - Legends|Galaxies Opera House]] not long after the [[Battle of Coruscant - Legends|Battle of Coruscant]][^ROTS-9] in 19 BBY.[^ROTS-date-4]
+Around this same [[Time - Legends|time]], Terr Taneel was being courted by [[Són Halliikeenovich]], a member of the lesser[^SWCTP-7] noble [[House Halliikeenovich]] of [[Dramassia]]—a family derisively called "peddler princes" by some individuals on the Taneel homeworld Neelanon.[^TEA-2] Halliikeenovich hoped to strengthen both of their houses[^SWCTP-7] and establish a stronger connection between his noble house and those of the Senex sector.[^CSWE-Halliikeenovich-8] To this end, Halliikeenovich attended a showing of the [[Opera - Legends|opera]] *[[Squid Lake - Legends|Squid Lake]]* with Taneel at [[Coruscant]]'s [[Galaxies Opera House - Legends|Galaxies Opera House]] not long after the [[Battle of Coruscant - Legends|Battle of Coruscant]][^ROTS-9] in 19 BBY.[^ROTS-date-4]
 
 ## Behind the scenes
 

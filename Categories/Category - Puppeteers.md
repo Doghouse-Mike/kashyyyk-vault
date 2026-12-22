@@ -1,11 +1,21 @@
 ---
 title: "Category:Puppeteers"
+aliases:
+  - "Category:Puppeteers"
+source: "https://starwars.fandom.com/wiki/Category:Puppeteers"
+revision: 14479358
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars actors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is a category of puppeteers from the *[[Star Wars]]* movies.
 
-# Puppeteers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%94%E1%83%97%E1%83%9D%E1%83%AF%E1%83%98%E1%83%9C%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

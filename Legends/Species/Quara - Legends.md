@@ -3,8 +3,8 @@ title: "Quara/Legends"
 aliases:
   - "Quara/Legends"
 source: "https://starwars.fandom.com/wiki/Quara/Legends"
-revision: 15683759
-archived: 2026-12-02
+revision: 15889639
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish subspecies]]"
   - "[[Category - Legends articles]]"
@@ -59,6 +59,7 @@ tags:
 - *[[Alien Anthology]]*
 - [[Ando - Planet of the Walrus Men|Ando: Planet of the Walrus Men]]: [Part 1: Any Port in a Storm](https://web.archive.org/web/20090603071720/http://www.wizards.com/default.asp?x=starwars/article/sw20030703ando1) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030703ando1) is defunct)
 - *[[The New Essential Guide to Alien Species]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] [[Star Wars A–Z|Star Wars A–Z: AA-9 Cargo Transporter–Aqualish]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Threat of the Conqueror]]* Card: [Ponda Baba](https://swg.fandom.com/wiki/Special:Redirect/file/Ponda_Baba_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Ponda_Baba_(card%29.JPG)) (Picture only)
 - *[[The Essential Reader's Companion]]*

@@ -1,8 +1,8 @@
 ---
 title: "Mucous salamander"
 source: "https://starwars.fandom.com/wiki/Mucous_salamander"
-revision: 14953828
-archived: 2026-12-02
+revision: 15894559
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Yavin 4]]"
@@ -36,16 +36,17 @@ tags:
 
 ## Behind the scenes
 
-In the current *[[Star Wars]]* [[Canon|canon]], mucous salamanders were mentioned in the reference booklet "[[Scarif and Other Planets in the Outer Rim]]," published by [[De Agostini]] as part of their [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]][^SaOORP-1] on [[July 20]], [[2021]].[^De-Agostini-2] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Mucous salamander - Legends|mucous salamanders]] first appeared in the [[1995]] novel *[[Young Jedi Knights - Heirs of the Force|Young Jedi Knights: Heirs of the Force]]*, the first installment of the *[[Star Wars - Young Jedi Knights|Star Wars: Young Jedi Knights]]* series, written by [[Kevin J. Anderson]] and [[Rebecca Moesta]].[^HOTF-3] They were first pictured in the [[2001]] reference book *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*, written by [[Terryl Whitlatch]] and [[Bob Carrau]].[^TWSWAFG-4]
+In the current *[[Star Wars]]* [[Canon|canon]], mucous salamanders were mentioned in the reference booklet "[[Scarif and Other Planets in the Outer Rim]]," published by [[DeAgostini|De Agostini]] as part of their [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]][^SaOORP-1] on [[July 20]], [[2021]].[^De-Agostini-2] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Mucous salamander - Legends|mucous salamanders]] first appeared in the [[1995]] novel *[[Young Jedi Knights - Heirs of the Force|Young Jedi Knights: Heirs of the Force]]*, the first installment of the *[[Star Wars - Young Jedi Knights|Star Wars: Young Jedi Knights]]* series, written by [[Kevin J. Anderson]] and [[Rebecca Moesta]].[^HOTF-3] They were first pictured in the [[2001]] reference book *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*, written by [[Terryl Whitlatch]] and [[Bob Carrau]].[^TWSWAFG-4]
 
 ## Sources
 
 - "[[Scarif and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* (First mentioned)
+- [[Star Wars - Darth Vader 6 (magazine)|*Star Wars: Darth Vader* 6]] [[Planets (department)|Planets: Yavin 4]]
 
 ## Notes and references
 
 [^SaOORP-1]: "[[Scarif and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
-[^De-Agostini-2]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+[^De-Agostini-2]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[DeAgostini|De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 [^HOTF-3]: *[[Young Jedi Knights - Heirs of the Force|Young Jedi Knights: Heirs of the Force]]*
 [^TWSWAFG-4]: *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*
 

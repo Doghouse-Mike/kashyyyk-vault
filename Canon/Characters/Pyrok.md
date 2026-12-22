@@ -1,13 +1,13 @@
 ---
 title: "Pyrok"
 source: "https://starwars.fandom.com/wiki/Pyrok"
-revision: 15603789
-archived: 2026-12-02
+revision: 15893287
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
+  - "[[Category - Ualaq]]"
 skin_color:
   - "Green"
 continuity: "Canon"

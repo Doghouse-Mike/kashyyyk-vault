@@ -1,16 +1,23 @@
 ---
 title: "Category:Orus sector locations"
+aliases:
+  - "Category:Orus sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Orus_sector_locations"
+revision: 14886307
+archived: 2026-12-22
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Orus sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (17)
+## Pages in this category (18)
 
+- [[Category - Chazwa system locations|Category:Chazwa system locations]]
 - [[Chazwa system]]
 - [[Chazwa system - Legends|Chazwa system/Legends]]
 - [[Hijarna]]

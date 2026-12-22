@@ -9,8 +9,8 @@ aliases:
   - "The Last of the Jedi 6"
   - "The Last of the Jedi 6: Return of the Dark Side"
 source: "https://starwars.fandom.com/wiki/The_Last_of_the_Jedi:_Return_of_the_Dark_Side"
-revision: 15502503
-archived: 2026-12-03
+revision: 15892980
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -67,6 +67,10 @@ Ferus Olin remains on the planet [[Samaria - Legends|Samaria]] as a double-agent
 ![Scholastic edition|185](https://static.wikia.nocookie.net/starwars/images/d/d8/LastoftheJedi-ReturntotheDarkSide.jpg/revision/latest/scale-to-width-down/800)
 
 Scholastic edition
+
+![Textless|185](https://static.wikia.nocookie.net/starwars/images/7/78/Return_of_the_Dark_Side_Textless.png/revision/latest/scale-to-width-down/800)
+
+Textless
 
 ![German edition|185](https://static.wikia.nocookie.net/starwars/images/c/cc/LastoftheJedi-ReturntotheDarkSideDE.jpg/revision/latest/scale-to-width-down/800)
 

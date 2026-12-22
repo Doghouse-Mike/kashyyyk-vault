@@ -1,11 +1,17 @@
 ---
 title: "Category:Centrans"
+aliases:
+  - "Category:Centrans"
+source: "https://starwars.fandom.com/wiki/Category:Centrans"
+revision: 14880688
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Centrans
+For people from or living in the [[Centrality - Legends|Centrality]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

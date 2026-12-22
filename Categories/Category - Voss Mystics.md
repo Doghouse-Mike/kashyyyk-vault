@@ -1,11 +1,22 @@
 ---
 title: "Category:Voss Mystics"
+aliases:
+  - "Category:Voss Mystics"
+source: "https://starwars.fandom.com/wiki/Category:Voss_Mystics"
+revision: 14074940
+archived: 2026-12-22
+categories:
+  - "[[Category - Force Adepts]]"
+  - "[[Category - Voss]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Voss Mystics]]
 
-# Voss Mystics
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Voss_Mistikleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

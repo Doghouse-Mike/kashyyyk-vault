@@ -1,8 +1,8 @@
 ---
 title: "Pyt'r Stevar"
 source: "https://starwars.fandom.com/wiki/Pyt'r_Stevar"
-revision: 14893911
-archived: 2026-12-02
+revision: 15905727
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -20,7 +20,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Jedi Order]][^Survivor-1] |
 
-**Pyt'r Stevar** was a [[Jedi Master]] from the [[High Republic Era]]. They were stationed on [[Koboh]], and were [[Planet|planetside]] during the [[Great Hyperspace Disaster]], in which an [[Emergences|Emergence]] destroyed Koboh's [[Shattered Moon|moon]], causing catastrophic damage to [[Galactic Republic|Republic]] installations on the planet. Master Stevar wrote that the [[Atmosphere|sky]] on Koboh was [[Fire|aflame]] after the Emergence, and that they and [[Padawan|Padawans]] were trapped, unable to get to a [[Shuttle|shuttle]]. Stevar entrusted their fate to [[The Force|the Force]].[^Survivor-1]
+**Pyt'r Stevar** was a [[Jedi Master]] from the [[High Republic Era]]. He was stationed on [[Koboh]], and was [[Planet|planetside]] during the [[Great Hyperspace Disaster]], in which an [[Emergences|Emergence]] destroyed Koboh's [[Shattered Moon|moon]], causing catastrophic damage to [[Galactic Republic|Republic]] installations on the planet. Master Stevar wrote that the [[Atmosphere|sky]] on Koboh was [[Fire|aflame]] after the Emergence, and that he and [[Padawan|Padawans]] were trapped, unable to get to a [[Shuttle|shuttle]]. Stevar entrusted their fate to [[The Force|the Force]].[^Survivor-1]
 
 ## Appearances
 

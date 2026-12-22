@@ -1,15 +1,22 @@
 ---
 title: "Category:Sensor jammers"
+aliases:
+  - "Category:Sensor jammers"
+source: "https://starwars.fandom.com/wiki/Category:Sensor_jammers"
+revision: 6469387
+archived: 2026-12-22
+categories:
+  - "[[Category - Countermeasures]]"
+  - "[[Category - Stealth technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sensor jammers
+This category is for devices used to jam [[Sensor - Legends|sensors]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (41)
+## Pages in this category (42)
 
 - [['Blinder' 4B2 jamming array|"Blinder" 4B2 jamming array]]
 - [['Double-Blind' Jammer System|"Double-Blind" Jammer System]]
@@ -24,6 +31,7 @@ tags:
 - [[Baffleweave]]
 - [[BlindSide Sensor Jammer]]
 - [[Blue witch]]
+- [[Category - Bafflers|Category:Bafflers]]
 - [[CC-Y Antiradar Defense Unit]]
 - [[CloakEye sensor jammer]]
 - [[Com-Repeater]]

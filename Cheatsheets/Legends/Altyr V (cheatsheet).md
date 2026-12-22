@@ -56,7 +56,7 @@ tags:
 > **Affiliation:** [[Confederacy of Independent Systems - Legends]], [[Galactic Republic - Legends]], [[New Republic - Legends]], [[Galactic Federation of Free Alliances]], [[Confederation]]  
 
 > [!tip] Trade & places
-> **Points of interest:** [[Altyr V base]], [[Ops]], [[Communications room]]  
+> **Points of interest:** [[Altyr V base]], [[Ops]], [[Communications room]], [[Blue Sector (Altyr V)]]  
 
 ## Through the eras
 

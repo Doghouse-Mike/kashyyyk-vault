@@ -1,8 +1,8 @@
 ---
 title: "Rescue of Tarfful"
 source: "https://starwars.fandom.com/wiki/Rescue_of_Tarfful"
-revision: 15461359
-archived: 2026-12-03
+revision: 15895424
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Events during the Clone Wars]]"
@@ -47,3 +47,7 @@ All Wawaatt settlements were quickly captured, except the [[City|city]] of [[Kac
 [^CVD-3]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
 [^The-End-of-the-Clone-Wars-4]: "[[The End of the Clone Wars]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^Kashyyyk-5]: "[[Kashyyyk and Other Planets in the Mid Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Rescate_de_Tarfful)

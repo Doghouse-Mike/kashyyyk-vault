@@ -1,11 +1,26 @@
 ---
 title: "Category:Libraries"
+aliases:
+  - "Category:Libraries"
+source: "https://starwars.fandom.com/wiki/Category:Libraries"
+revision: 13995252
+archived: 2026-12-22
+categories:
+  - "[[Category - Data storage and processing]]"
+  - "[[Category - Places of learning]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Notable libraries of the [[Galaxy - Legends|Galaxy]].
 
-# Libraries
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Bibliotheken)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Biblioth%C3%A8ques)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%98%E1%83%91%E1%83%9A%E1%83%98%E1%83%9D%E1%83%97%E1%83%94%E1%83%99%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Bibliotecas)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:K%C3%BCt%C3%BCphaneler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

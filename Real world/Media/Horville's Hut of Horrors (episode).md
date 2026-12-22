@@ -1,8 +1,8 @@
 ---
 title: "Horville's Hut of Horrors (episode)"
 source: "https://starwars.fandom.com/wiki/Horville's_Hut_of_Horrors_(episode)"
-revision: 15739065
-archived: 2026-12-02
+revision: 15887597
+archived: 2026-12-21
 categories:
   - "[[Category - 1986 releases]]"
   - "[[Category - Ewoks episodes]]"
@@ -36,7 +36,7 @@ tags:
 
 ### Babysitting the woklings
 
-It was [[Wicket Wystri Warrick - Legends|Wicket Warrick's]] favorite season: the time of the [[Bright Tree Fête]] had arrived and the warriors' overnight trip was not far off. Wicket and [[Kneesaa a Jari Kintaka - Legends|Kneesaa]] gathered [[Sunberry - Legends|sunberries]] for [[Shodu Warrick|Shodu]], which Wicket hoped was the last thing he had to do before he could enjoy the carnival. But Wicket was let down; his mother asked him to take his sister [[Winda Warrick]] to the [[Tumble Bunny]] show. As an incentive for the reluctant Wicket, Shodu offered to let her son go on the overnight trip with the warriors.
+It was [[Wicket Wystri Warrick - Legends|Wicket Warrick's]] favorite season: the time of the [[Unidentified Ewok carnival|carnival]] had arrived and the warriors' overnight trip was not far off. Wicket and [[Kneesaa a Jari Kintaka - Legends|Kneesaa]] gathered [[Sunberry - Legends|sunberries]] for [[Shodu Warrick|Shodu]], which Wicket hoped was the last thing he had to do before he could enjoy the carnival. But Wicket was let down; his mother asked him to take his sister [[Winda Warrick]] to the [[Tumble Bunny]] show. As an incentive for the reluctant Wicket, Shodu offered to let her son go on the overnight trip with the warriors.
 
 So Wicket begrudgingly took Winda to the show, and there ran into [[Teebo - Legends|Teebo]] and [[Latara - Legends|Latara]], both of whom were forced to take their younger siblings too. They were also joined by Kneesaa, who was happy to bring her younger siblings along. But Wicket backed away from the [[Wokling|woklings]]' show, and was instead interested in another attraction: [[Horville's Hut of Horrors]]. Kneesaa reminded Wicket of the agreement he had made with his mother.
 
@@ -103,7 +103,7 @@ Organisms
 
 Events
 
-| - [[Bright Tree Fête]] (First appearance) |
+| - [[Unidentified Ewok carnival]] (First appearance) |
 | --- |
 
 Locations

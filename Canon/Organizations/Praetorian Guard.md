@@ -7,8 +7,8 @@ aliases:
   - "Praetorian Guard (title)"
   - "Third Imperial Praetorian Guard"
 source: "https://starwars.fandom.com/wiki/Praetorian_Guard"
-revision: 15817751
-archived: 2026-12-02
+revision: 15892786
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - First Order military specializations]]"
@@ -52,7 +52,7 @@ The **Praetorian Guard**, also known as the **Imperial Praetorian Guard** and la
 
 During the [[New Republic Era]], the Praetorian Guard were part of the [[Unknown Regions Imperial remnant|remnant force]] in the [[Unknown Regions]] and were deployed to the [[Planet|planet]] [[Mandalore]] from a [[Unidentified Imperial Remnant bastion|bastion]] by [[Commandant]] [[Brendol Hux]] at the request of [[Moff]] [[Gideon]], a member of the [[Shadow Council (Imperial Remnant)|Shadow Council]], to assist the [[Imperial Remnant]] in preventing the [[Mandalorian|Mandalorians]] from [[Liberation of Mandalore|retaking]] their [[Homeworld|homeworld]].
 
-Two [[Standard decade|decades]] later, the Praetorian Guard consisted of eight highly trained elite personal [[Bodyguard|bodyguards]] to protect its [[Supreme Leader]], [[Snoke]] and wwere stationed aboard his [[Flagship|flagship]], the *[[Supremacy]]*, during the [[First Order-Resistance War|conflict]] between the First Order and the [[Resistance]]. It was in [[Snoke's throne room]] where the guards witnessed their master's [[Death|death]] at the hand of his apprentice, the First Order [[Warlord|warlord]] [[Ben Solo|Kylo Ren]]. In response, the Praetorians attacked Ren in an attempt to avenge the fallen Supreme Leader. Despite their efforts, the entire Praetorian Guard—including the [[First Guard]], [[Third Guard]], [[Seventh Guard]], and [[Eighth Guard]] —was destroyed by both Ren and [[Rey Skywalker|Rey]], a former [[Scavenger|scavenger]]-turned-aspiring [[Jedi]]. In the aftermath of Ren's [[Battle of Oetchi|battle]] with the Praetorians, the [[Dark side of the Force|dark side]] warrior claimed the mantle of Supreme Leader for himself.
+Two [[Standard decade|decades]] later, the Praetorian Guard consisted of eight highly trained elite personal [[Bodyguard|bodyguards]] to protect its [[Supreme Leader]], [[Snoke]] and were stationed aboard his [[Flagship|flagship]], the *[[Supremacy]]*, during the [[First Order-Resistance War|conflict]] between the First Order and the [[Resistance]]. It was in [[Snoke's throne room]] where the guards witnessed their master's [[Death|death]] at the hand of his apprentice, the First Order [[Warlord|warlord]] [[Ben Solo|Kylo Ren]]. In response, the Praetorians attacked Ren in an attempt to avenge the fallen Supreme Leader. Despite their efforts, the entire Praetorian Guard—including the [[First Guard]], [[Third Guard]], [[Seventh Guard]], and [[Eighth Guard]] —was destroyed by both Ren and [[Rey Skywalker|Rey]], a former [[Scavenger|scavenger]]-turned-aspiring [[Jedi]]. In the aftermath of Ren's [[Battle of Oetchi|battle]] with the Praetorians, the [[Dark side of the Force|dark side]] warrior claimed the mantle of Supreme Leader for himself.
 
 ## History
 
@@ -233,4 +233,4 @@ In other languages
 - [中文](https://starwars.fandom.com/zh/wiki/%E8%8F%81%E8%8B%B1%E7%A6%81%E8%A1%9B%E5%85%B5)
 
 - Related categories:
-- Elite Praetorian Guards
+- [[Category - Elite Praetorian Guards|Elite Praetorian Guards]]

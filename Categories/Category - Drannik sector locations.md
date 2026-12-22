@@ -1,11 +1,18 @@
 ---
 title: "Category:Drannik sector locations"
+aliases:
+  - "Category:Drannik sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Drannik_sector_locations"
+revision: 14902930
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Drannik sector locations
+Locations in the [[Drannik sector - Legends|Drannik sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

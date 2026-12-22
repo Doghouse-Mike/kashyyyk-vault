@@ -1,8 +1,8 @@
 ---
 title: "Repulsor Darts"
 source: "https://starwars.fandom.com/wiki/Repulsor_Darts"
-revision: 15717317
-archived: 2026-12-03
+revision: 15888108
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Games]]"
@@ -29,3 +29,7 @@ A [[Unidentified droid repair technician|droid repair technician]] playing Repul
 ## Notes and references
 
 [^GE-1]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%AA%E3%83%91%E3%83%AB%E3%82%B5%E3%83%BC%E3%83%BB%E3%83%80%E3%83%BC%E3%83%84)

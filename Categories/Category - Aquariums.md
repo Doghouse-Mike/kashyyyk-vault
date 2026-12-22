@@ -1,11 +1,16 @@
 ---
 title: "Category:Aquariums"
+aliases:
+  - "Category:Aquariums"
+source: "https://starwars.fandom.com/wiki/Category:Aquariums"
+revision: 13100366
+archived: 2026-12-21
+categories:
+  - "[[Category - Life exhibition areas]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Aquariums
+This category is for [[Aquarium|aquariums]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

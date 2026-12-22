@@ -3,8 +3,8 @@ title: "August 28"
 aliases:
   - "Aug 28"
 source: "https://starwars.fandom.com/wiki/August_28"
-revision: 15750375
-archived: 2026-12-02
+revision: 15894193
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -14,7 +14,8 @@ tags:
 **August 28** is the 240th day of the year (241st in leap years), with 125 days remaining.
 
 - [[1940s|1941]] – [[Nick Joseph]] is born.[^Nick-Joseph-1]
-- [[1960s#1969|1969]] – [[Jack Black]] is born.[^Jack-Black-2]
+- [[1940s#1948|1948]] – [[Vonda N. McIntyre]] is born.[^Vonda-N-McIntyre-2]
+- [[1960s#1969|1969]] – [[Jack Black]] is born.[^Jack-Black-3]
 - [[1975]] – [[Eugene Byrd]] is born.
 - 1975 – [[Jade Raymond]] is born.
 - [[1979]] – [[Star Wars (1977) 29|*Star Wars* (1977) 29]] is published.
@@ -32,7 +33,8 @@ tags:
 ## Notes and references
 
 [^Nick-Joseph-1]: Rick Stanley ([@TheUndertaker57](https://www.facebook.com/TheUndertaker57)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([post](https://www.facebook.com/JediNewsNetwork/posts/pfbid02td4ENFHp9Ls68UTJuhJnypXp3mo6xCqFX7LbbFXRSYp9axV3JWfj7JycQPmV9PoQl?comment_id=3091223177739271) on [[August 17]], [[2026]]) (screenshot)
-[^Jack-Black-2]: [Jack Black: Facts & Related Content](https://www.britannica.com/facts/Jack-Black) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20230330225558/https://www.britannica.com/facts/Jack-Black))
+[^Vonda-N-McIntyre-2]: [Vonda N McIntyre obituary](https://www.theguardian.com/books/2019/apr/04/vonda-mcintyre-obituary) by Steve Holland on [*The Guardian*](https://en.wikipedia.org/wiki/The_Guardian) ([[April 4]], [[2019]]) ([backup link](https://web.archive.org/web/20260308041411/https://www.theguardian.com/books/2019/apr/04/vonda-mcintyre-obituary))
+[^Jack-Black-3]: [Jack Black: Facts & Related Content](https://www.britannica.com/facts/Jack-Black) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20230330225558/https://www.britannica.com/facts/Jack-Black))
 
 ## External links
 

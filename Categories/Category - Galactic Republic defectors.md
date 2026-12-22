@@ -1,11 +1,16 @@
 ---
 title: "Category:Galactic Republic defectors"
+aliases:
+  - "Category:Galactic Republic defectors"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_defectors"
+revision: 10222894
+archived: 2026-12-21
+categories:
+  - "[[Category - Defectors]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Republic defectors
+Individuals who defected from serving the [[Galactic Republic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

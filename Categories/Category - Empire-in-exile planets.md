@@ -1,11 +1,17 @@
 ---
 title: "Category:Empire-in-exile planets"
+aliases:
+  - "Category:Empire-in-exile planets"
+source: "https://starwars.fandom.com/wiki/Category:Empire-in-exile_planets"
+revision: 10197916
+archived: 2026-12-21
+categories:
+  - "[[Category - Fel Empire planets]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Empire-in-exile planets
+This category is for [[Planet|planets]] of the the [[Empire-in-exile]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

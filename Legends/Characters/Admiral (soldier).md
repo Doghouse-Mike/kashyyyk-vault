@@ -1,8 +1,8 @@
 ---
 title: "Admiral (soldier)"
 source: "https://starwars.fandom.com/wiki/Admiral_(soldier)"
-revision: 15408818
-archived: 2026-12-02
+revision: 15904661
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -44,4 +44,4 @@ Admiral was introduced in the [[1997]] [[Star Wars video games|video game]] *[[S
 
 [^Jedi-1]: *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*
 [^Sith-2]: *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*
-[^Date-3]: The opening crawl of *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* states that the [[Star Wars video games|game's]] events take place five [[Standard year - Legends|years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*, which *[[The New Essential Chronology]]* dates to [[5 ABY - Legends|5 ABY]]. Therefore, *Mysteries of the Sith* takes place in [[10 ABY - Legends|10 ABY]].
+[^Date-3]: The opening crawl of *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* states that the [[Star Wars video games|game's]] events take place five [[Standard year - Legends|years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*, which *[[The New Essential Chronology]]* dates to [[5 ABY - Legends|5 ABY]]. Therefore, the events of *Mysteries of the Sith* must occur in [[10 ABY - Legends|10 ABY]].

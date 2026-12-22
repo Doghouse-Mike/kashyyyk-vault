@@ -1,15 +1,22 @@
 ---
 title: "Category:Lucasfilm employees"
+aliases:
+  - "Category:Lucasfilm employees"
+source: "https://starwars.fandom.com/wiki/Category:Lucasfilm_employees"
+revision: 15148737
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Here is a supercategory for people who worked for [[Lucasfilm]], and its subsidiaries.
 
-# Lucasfilm employees
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Lucasfilm-%E1%83%98%E1%83%A1_%E1%83%97%E1%83%90%E1%83%9C%E1%83%90%E1%83%9B%E1%83%A8%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (96)
+## Pages in this category (100)
 
 - [[Akash Kumar]]
 - [[Akira Hiyama]]
@@ -26,6 +33,10 @@ tags:
 - [[Billy Ray Chubbs]]
 - [[Bruce Marchant]]
 - [[Carol Titelman]]
+- [[Category - LucasArts employees|Category:LucasArts employees]]
+- [[Category - Lucasfilm management|Category:Lucasfilm management]]
+- [[Category - Other Lucasfilm employees|Category:Other Lucasfilm employees]]
+- [[Category - Star Wars production staff|Category:Star Wars production staff]]
 - [[Chris Gollaher]]
 - [[Christine Beebe]]
 - [[Christine Talarides]]

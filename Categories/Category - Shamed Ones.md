@@ -1,11 +1,16 @@
 ---
 title: "Category:Shamed Ones"
+aliases:
+  - "Category:Shamed Ones"
+source: "https://starwars.fandom.com/wiki/Category:Shamed_Ones"
+revision: 12000733
+archived: 2026-12-22
+categories:
+  - "[[Category - Yuuzhan Vong]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shamed Ones
+This category is for members of the [[Yuuzhan Vong]] underclass known as the [[Shamed Ones]], and later the [[Extolled]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

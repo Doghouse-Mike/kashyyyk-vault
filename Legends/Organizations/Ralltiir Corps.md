@@ -1,8 +1,8 @@
 ---
 title: "Ralltiir Corps"
 source: "https://starwars.fandom.com/wiki/Ralltiir_Corps"
-revision: 15049449
-archived: 2026-12-02
+revision: 15893618
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Military units and formations of the Republic Army]]"
@@ -37,7 +37,7 @@ The Ralltiir Corps was mentioned in the *[[Knights of the Old Republic Campaign 
 
 [^KOTOR-guide-1]: *[[Knights of the Old Republic Campaign Guide]]*
 [^Core-Worlds-2]: *[[Coruscant and the Core Worlds]]*
-[^Miller-Campaign-3]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
+[^Miller-Campaign-3]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
 
 - Related categories:
-- Ralltiir Corps units
+- [[Category - Ralltiir Corps units|Ralltiir Corps units]]

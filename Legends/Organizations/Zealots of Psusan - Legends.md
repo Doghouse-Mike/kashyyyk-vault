@@ -6,8 +6,8 @@ aliases:
   - "Psusan"
   - "Zealot of Psusan"
 source: "https://starwars.fandom.com/wiki/Zealots_of_Psusan/Legends"
-revision: 15783274
-archived: 2026-12-03
+revision: 15898892
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Religious organizations]]"
@@ -86,7 +86,7 @@ The Zealots of Psusan were first indirectly mentioned in the reference book *[[S
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]* (Indirect mention only)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/Yossarian/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/3) is defunct)
+   [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/yossarian/3) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/3) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

@@ -3,8 +3,8 @@ title: "Legacy (novel)"
 aliases:
   - "Star Wars: Legacy (Novel)"
 source: "https://starwars.fandom.com/wiki/Legacy_(novel)"
-revision: 15831994
-archived: 2026-12-02
+revision: 15903482
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon adult novels]]"
@@ -27,7 +27,7 @@ tags:
 > | Release date | [[July 28]], 2026[^RHW-3] |
 > | Rerelease date(s) | TBA[^Edelweiss-Paperback-5] |
 > | Media type | • Hardcover[^RHW-3]<br>• ebook[^RHW-3] |
-> | Pages | 304[^RHW-3] |
+> | Pages | 416[^RHW-3] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9780593982662 |
 > | ISBN2 | 9780593982679 |
 > | Audiobook(s) | [[Legacy (audiobook)\|Audiobook]] |

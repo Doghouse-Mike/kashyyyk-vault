@@ -2,9 +2,10 @@
 title: "Star Wars Art: Ralph McQuarrie"
 aliases:
   - "Star Wars Art: Ralph McQuarrie"
+  - "Art: Ralph McQuarrie"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Art:_Ralph_McQuarrie"
-revision: 14746274
-archived: 2026-12-03
+revision: 15897003
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Star Wars Art]]"

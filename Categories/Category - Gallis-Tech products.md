@@ -1,11 +1,16 @@
 ---
 title: "Category:Gallis-Tech products"
+aliases:
+  - "Category:Gallis-Tech products"
+source: "https://starwars.fandom.com/wiki/Category:Gallis-Tech_products"
+revision: 10236996
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gallis-Tech products
+This category is for products from [[Gallis-Tech]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

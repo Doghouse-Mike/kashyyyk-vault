@@ -3,8 +3,8 @@ title: "Offshoot question"
 aliases:
   - "Offshoot Question"
 source: "https://starwars.fandom.com/wiki/Offshoot_question"
-revision: 15546387
-archived: 2026-12-02
+revision: 15893568
+archived: 2026-12-21
 categories:
   - "[[Category - Arkanian culture]]"
   - "[[Category - Legends articles]]"
@@ -37,11 +37,11 @@ Author [[John Jackson Miller]] based it on such historical ethnic/religious noti
 [^Knights-of-the-Old-Republic-20-1]: [[Knights of the Old Republic 20|*Knights of the Old Republic* 20]]
 [^Knights-of-the-Old-Republic-17-2]: [[Knights of the Old Republic 17|*Knights of the Old Republic* 17]]
 [^Knights-of-the-Old-Republic-18-3]: [[Knights of the Old Republic 18|*Knights of the Old Republic* 18]]
-[^Faraway-17-4]: [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
+[^Faraway-17-4]: [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
 
 ## External links
 
-- [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
+- [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
 
 In other languages
 

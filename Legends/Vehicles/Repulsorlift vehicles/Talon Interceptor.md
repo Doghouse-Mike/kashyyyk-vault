@@ -1,12 +1,13 @@
 ---
 title: "Talon Interceptor"
 source: "https://starwars.fandom.com/wiki/Talon_Interceptor"
-revision: 15806731
-archived: 2026-12-03
+revision: 15886353
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Speeder models]]"
   - "[[Category - Stubs]]"
+  - "[[Category - Vehicle classes of the Chiss Ascendancy]]"
 affiliation:
   - "[[Chiss Ascendancy]]"
   - "[[Inrokini family]]"

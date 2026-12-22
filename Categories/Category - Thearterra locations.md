@@ -1,11 +1,18 @@
 ---
 title: "Category:Thearterra locations"
+aliases:
+  - "Category:Thearterra locations"
+source: "https://starwars.fandom.com/wiki/Category:Thearterra_locations"
+revision: 15135999
+archived: 2026-12-22
+categories:
+  - "[[Category - Chiss Space locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thearterra locations
+Locations on [[Thearterra]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

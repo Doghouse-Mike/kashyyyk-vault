@@ -1,15 +1,26 @@
 ---
 title: "Category:Carnivorous creatures"
+aliases:
+  - "Category:Carnivorous creatures"
+source: "https://starwars.fandom.com/wiki/Category:Carnivorous_creatures"
+revision: 12331644
+archived: 2026-12-21
+categories:
+  - "[[Category - Predatory creatures]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Carnivorous creatures. As with all creature categories, please only add **species**, not individual creatures.
 
-# Carnivorous creatures
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%A2%E1%83%90%E1%83%AA%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Et%C3%A7il_yarat%C4%B1klar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (410)
+## Pages in this category (413)
 
 - [[Acklay]]
 - [[Acklay - Legends|Acklay/Legends]]
@@ -63,6 +74,7 @@ tags:
 - [[Carnivorous mold]]
 - [[Carnivorous snail]]
 - [[Carnivorous snail - Legends|Carnivorous snail/Legends]]
+- [[Category - Joopas|Category:Joopas]]
 - [[Cave jurgoran]]
 - [[Challat eater]]
 - [[Charhound]]
@@ -71,6 +83,7 @@ tags:
 - [[Chomper]]
 - [[Colo claw fish - Legends|Colo claw fish/Legends]]
 - [[Condor dragon - Legends|Condor dragon/Legends]]
+- [[Convor]]
 - [[Corellian sand panther - Legends|Corellian sand panther/Legends]]
 - [[Corellian slice hound]]
 - [[Corpse-leech]]
@@ -261,6 +274,7 @@ tags:
 - [[Pikobi - Legends|Pikobi/Legends]]
 - [[Piranha]]
 - [[Piranha beetle - Legends|Piranha beetle/Legends]]
+- [[Pisto (2)|Pisto]]
 - [[Pocket orlax]]
 - [[Posenaur]]
 - [[Predator lizard]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:Training remote models"
+aliases:
+  - "Category:Training remote models"
+source: "https://starwars.fandom.com/wiki/Category:Training_remote_models"
+revision: 14131471
+archived: 2026-12-22
+categories:
+  - "[[Category - Training droid models]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Training remote models
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

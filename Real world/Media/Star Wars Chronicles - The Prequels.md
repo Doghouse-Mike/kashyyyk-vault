@@ -4,8 +4,8 @@ aliases:
   - "Star Wars Chronicles: The Prequels"
   - "Star Wars: Chronicles: The Prequels"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Chronicles:_The_Prequels"
-revision: 15756848
-archived: 2026-12-03
+revision: 15904836
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Legends media]]"
@@ -51,7 +51,7 @@ The book features a black, die-cut slipcase outlining [[Anakin Skywalker|Darth V
 - Chapter 3 - The animated Star Wars: Clone Wars (p. 234)
 - Chapter 4 - Episode III: Revenge of the Sith (p. 236)
 - Chapter 5
-  - The [[Star Wars Legends|Expanded Universe]]: *Star Wars* novels and comics (p. 332)
+  - The [[Star Wars Legends|Expanded Universe]]: *Star Wars* [[Category - Novels|novels]] and [[Category - Comics|comics]] (p. 332)
   - Index (p. 335)
 
 ## Media
@@ -96,7 +96,7 @@ Sentient species
 
 Miscellanea
 
-| - [[Clothing - Legends\|Clothing]]   - [[Cannom collar - Legends\|Cannom collar]] (Picture only) - [[Solloops hairstyles - Legends\|Sollops hairstyles]] (Picture only) - [[Zoosha fabric]] (Picture only) |
+| - [[Clothing - Legends\|Clothing]]   - [[Cannom collar - Legends\|Cannom collar]] (Picture only)   - [[Hat - Legends\|Hat]]     - [[Kuati turban]] (Picture only) - [[Solloops hairstyles - Legends\|Sollops hairstyles]] (Picture only) - [[Zoosha fabric]] (Picture only) |
 | --- |
 
 ## Sources

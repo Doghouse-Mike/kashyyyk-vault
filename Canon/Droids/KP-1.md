@@ -1,8 +1,8 @@
 ---
 title: "KP-1"
 source: "https://starwars.fandom.com/wiki/KP-1"
-revision: 15815472
-archived: 2026-12-02
+revision: 15891985
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids with he - him pronouns]]"
@@ -48,7 +48,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Hidden Path]][^Kenobi-V-3] |
 
-**KP-1** was a [[Gender|masculine]] [[K-series]] [[Astromech droid|astromech droid]][^Build-My-Droid-article-1] associated with the [[Hidden Path]].[^Kenobi-V-3] In [[9 BBY]],[^DroidFactory-2] the [[Droid|droid]] was found on the [[Planet|planet]] [[Jabiim]].[^Kenobi-V-3]
+**KP-1** was a [[Gender|masculine]][^DroidFactory-2] [[K-series]] [[Astromech droid|astromech droid]][^Build-My-Droid-article-1] associated with the [[Hidden Path]].[^Kenobi-V-3] In [[9 BBY]],[^DroidFactory-2] the [[Droid|droid]] was found on the [[Planet|planet]] [[Jabiim]].[^Kenobi-V-3]
 
 ## Behind the scenes
 
@@ -87,13 +87,13 @@ Manet was later named the grand prize winner of the Build My Droid contest.[^Bui
 - *[[This Week! in Star Wars]]* [Obi-Wan Kenobi Props, LEGO Star Wars Summer Vacation, and More!](https://www.youtube.com/watch?v=5dYCIFU5q6Y) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220630190509/https://www.youtube.com/watch?v=5dYCIFU5q6Y)) ([Posted on StarWars.com](https://web.archive.org/web/20220701175137/https://www.starwars.com/video/obi-wan-kenobi-props-lego-star-wars-summer-vacation-and-more))
 - [Part V Episode Guide | Obi-Wan Kenobi](https://www.starwars.com/series/obi-wan-kenobi/part-v-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220805052516/https://www.starwars.com/series/obi-wan-kenobi/part-v-guide))
 - [[Obi-Wan Kenobi - The Complete Series|*Obi-Wan Kenobi*: The Complete Series]] — "[[Designing the Galaxy]]" Featurette
-- [[Star Wars - Droid Factory (toy line)|*Star Wars: Droid Factory* toy line]] (Build-A-Droid Series 2: KP-1)
+- [[Star Wars - Droid Factory (toy line)|*Star Wars: Droid Factory* toy line]] (Build-A-Droid Series 2: [KP-1](https://www.disneystore.com/kp-1--droid-factory-figure-build-a-droid-series-star-wars-418141281675.html))  (content now obsolete; [backup link](https://web.archive.org/web/20261008103318/https://www.disneystore.com/kp-1--droid-factory-figure-build-a-droid-series-star-wars-418141281675.html))
 - [Jabiim Hidden Path safehouse](https://www.starwars.com/databank/jabiim-hidden-path-safehouse) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805130950/https://www.starwars.com/databank/jabiim-hidden-path-safehouse)) (Picture only)
 
 ## Notes and references
 
 [^Build-My-Droid-article-1]: [How a *Star Wars* Fan Created a New Droid for Disney+'s *Obi-Wan Kenobi*](https://www.starwars.com/news/kp-1-obi-wan-kenobi) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220627170430/https://www.starwars.com/news/kp-1-obi-wan-kenobi))
-[^DroidFactory-2]: [[Star Wars - Droid Factory (toy line)|*Star Wars: Droid Factory* toy line]] (Build-A-Droid Series 2: KP-1)
+[^DroidFactory-2]: [[Star Wars - Droid Factory (toy line)|*Star Wars: Droid Factory* toy line]] (Build-A-Droid Series 2: [KP-1](https://www.disneystore.com/kp-1--droid-factory-figure-build-a-droid-series-star-wars-418141281675.html))  (content now obsolete; [backup link](https://web.archive.org/web/20261008103318/https://www.disneystore.com/kp-1--droid-factory-figure-build-a-droid-series-star-wars-418141281675.html))
 [^Kenobi-V-3]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part V]]"
 [^D23-4]: [Everything New You Can Stream on Disney+ in June 2022](https://d23.com/everything-new-you-can-stream-on-disney-in-june-2022) on [D23.com](https://d23.com) ([backup link](https://web.archive.org/web/20220524193230/https://d23.com/everything-new-you-can-stream-on-disney-in-june-2022))
 [^Contest-winner-5]: [Meet KP-1, Winner of the *Star Wars* 'Build My Droid' Contest](https://www.starwars.com/news/star-wars-build-my-droid-contest-winner) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210824155155/https://www.starwars.com/news/star-wars-build-my-droid-contest-winner))

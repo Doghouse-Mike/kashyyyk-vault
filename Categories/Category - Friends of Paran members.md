@@ -1,11 +1,17 @@
 ---
 title: "Category:Friends of Paran members"
+aliases:
+  - "Category:Friends of Paran members"
+source: "https://starwars.fandom.com/wiki/Category:Friends_of_Paran_members"
+revision: 15191900
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Friends of Paran members
+This category is for all members of the [[Friends of Paran]] resistance group.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

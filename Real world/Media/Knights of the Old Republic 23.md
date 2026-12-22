@@ -4,8 +4,8 @@ aliases:
   - "Knights of the Old Republic 23: Knights of Suffering, Part 2"
   - "Star Wars: Knights of the Old Republic 23: Knights of Suffering, Part 2"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_23"
-revision: 15367350
-archived: 2026-12-02
+revision: 15893563
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -136,7 +136,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic #23—Knights of Suffering part 2](https://www.darkhorse.com/Comics/14-776/Star-Wars-Knights-of-the-Old-Republic-23--Knights-of-Suffering-part-2) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20160103084211/https://www.darkhorse.com/Comics/14-776/Star-Wars-Knights-of-the-Old-Republic-23--Knights-of-Suffering-part-2))
 - [Star Wars: Knights of the Old Republic (2006) #23](https://www.marvel.com/comics/issue/54342/star_wars_knights_of_the_old_republic_2006_23) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20201128045705/https://www.marvel.com/comics/issue/54342/star_wars_knights_of_the_old_republic_2006_23))
-- [*Star Wars: Knights of the Old Republic #23*](https://www.farawaypress.com/comics/swknights/swkotor23.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160314120433/https://www.farawaypress.com/comics/swknights/swkotor23.html))
+- [*Star Wars: Knights of the Old Republic #23*](https://www.farawaypress.com/comics/swknights/swkotor23.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160314120433/https://www.farawaypress.com/comics/swknights/swkotor23.html))
 
 In other languages
 

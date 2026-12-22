@@ -1,15 +1,28 @@
 ---
 title: "Category:Coruscant commercial buildings"
+aliases:
+  - "Category:Coruscant commercial buildings"
+source: "https://starwars.fandom.com/wiki/Category:Coruscant_commercial_buildings"
+revision: 12227045
+archived: 2026-12-21
+categories:
+  - "[[Category - Commercial buildings]]"
+  - "[[Category - Coruscant buildings]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Commercial buildings and businesses on [[Coruscant - Legends|Coruscant]].
 
-# Coruscant commercial buildings
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Edificios_comerciales_de_Coruscant)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%A3%E1%83%A1%E1%83%90%E1%83%9C%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9B%E1%83%94%E1%83%A0%E1%83%AA%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A8%E1%83%94%E1%83%9C%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Coruscant_ticari_binalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (71)
+## Pages in this category (74)
 
 - [[All Planets Market]]
 - [[Antiques by Dumas]]
@@ -19,6 +32,9 @@ tags:
 - [[Bank of the Core - Legends|Bank of the Core/Legends]]
 - [[BG-RT's Tavern and Spirits]]
 - [[Capital Reclamation and Sanitation Company Headquarters]]
+- [[Category - Coruscant dining establishments|Category:Coruscant dining establishments]]
+- [[Category - Coruscant entertainment buildings|Category:Coruscant entertainment buildings]]
+- [[Category - Coruscant hotels|Category:Coruscant hotels]]
 - [[Catier Walkway]]
 - [[Chemish's favorite corner store]]
 - [[Chunte's]]

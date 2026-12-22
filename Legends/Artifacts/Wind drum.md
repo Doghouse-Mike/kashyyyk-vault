@@ -3,8 +3,8 @@ title: "Wind drum"
 aliases:
   - "Wind-drum"
 source: "https://starwars.fandom.com/wiki/Wind_drum"
-revision: 15884781
-archived: 2026-12-03
+revision: 15886248
+archived: 2026-12-21
 categories:
   - "[[Category - Artifacts]]"
   - "[[Category - Gran culture]]"
@@ -49,7 +49,7 @@ In 33 [['ABY-BBY' dating system - Legends|BBY]],[^DP-Date-6] [[Supreme Chancello
 
 ## Behind the scenes
 
-A wind drum first appeared in the [[1999]] movie [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]], the first installment of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]].[^TPM-2] Its name was first used in the [[The Official Star Wars Fact File 32|thirty-second issue]] of *[[The Official Star Wars Fact File]]*, published by [[De Agostini]][^FF-1] around [[August 12]], [[2002]].[^FF-release-date-9] The [[2013]] non-canon [[Video game|video game]] *[[Star Wars - Tiny Death Star|Star Wars: Tiny Death Star]]* by [[Disney Mobile]] mentioned the drum with the spelling "wind-drum" as part of one of its "Find the Bitizen" tasks.[^Tiny-10]
+A wind drum first appeared in the [[1999]] movie [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]], the first installment of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]].[^TPM-2] Its name was first used in the [[The Official Star Wars Fact File 32|thirty-second issue]] of *[[The Official Star Wars Fact File]]*, published by [[DeAgostini|De Agostini]][^FF-1] around [[August 12]], [[2002]].[^FF-release-date-9] The [[2013]] non-canon [[Video game|video game]] *[[Star Wars - Tiny Death Star|Star Wars: Tiny Death Star]]* by [[Disney Mobile]] mentioned the drum with the spelling "wind-drum" as part of one of its "Find the Bitizen" tasks.[^Tiny-10]
 
 ## Appearances
 
@@ -73,8 +73,8 @@ A wind drum first appeared in the [[1999]] movie [[Star Wars - Episode I The Pha
 [^Insiders-Guide-3]: [[Star Wars - Episode I Insider's Guide|*Star Wars*: Episode I *Insider's Guide*]]
 [^DP-4]: [[Darth Plagueis (novel)|*Darth Plagueis*]]
 [^Ultimate-Alien-Anthology-5]: *[[Ultimate Alien Anthology]]*
-[^DP-Date-6]: The twenty-second chapter of [[Darth Plagueis (novel)|*Darth Plagueis*]], during which the Triffian carving is located in [[Palpatine's apartment - Legends|Palpatine's apartment]], is set during the [[Yinchorri Uprising]]. The uprising occurs during the *[[Star Wars - Jedi Council - Acts of War|Star Wars: Jedi Council: Acts of War]]* [[Star Wars comic books|comic series]], which  [Comics Timeline](https://www.darkhorse.com/Zones/StarWars/Timeline) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20120323175815/https://www.darkhorse.com/Zones/StarWars/Timeline)) dates to [[33 BBY - Legends|33 BBY]].
+[^DP-Date-6]: The twenty-second chapter of [[Darth Plagueis (novel)|*Darth Plagueis*]], during which the wind [[Drum - Legends|drum]] is located in [[Palpatine's apartment - Legends|Palpatine's apartment]], is set during the [[Yinchorri Uprising]]. The uprising occurs during the *[[Star Wars - Jedi Council - Acts of War|Star Wars: Jedi Council: Acts of War]]* [[Star Wars comic books|comic series]], which  [Comics Timeline](https://www.darkhorse.com/Zones/StarWars/Timeline) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20120323175815/https://www.darkhorse.com/Zones/StarWars/Timeline)) dates to [[33 BBY - Legends|33 BBY]].
 [^TEA-7]: *[[The Essential Atlas]]*
 [^TPM-Date-8]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] to [[32 BBY - Legends|32 BBY]].
-[^FF-release-date-9]: The [[The Official Star Wars Fact File 2|second issue]] of the [[De Agostini]] magazine *[[The Official Star Wars Fact File]]* was set to be published on [[January 9]], [[2002]], according to  [Star Wars Fact Files Available in UK](http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp) by Thomas on [[TheForce.net]] ([[December 27]], [[2001]]) ([backup link](https://web.archive.org/web/20220604071457/http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp)). Additionally, the series announcement on  [First Look: DeAgostini *Star Wars* Fact Files](https://web.archive.org/web/20050209010448/https://www.starwars.com/eu/lit/ref/news20010317.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/news20010317.html) is defunct) states that the magazine was to be published weekly. Therefore, it can be calculated that [[The Official Star Wars Fact File 32|*The Official Star Wars Fact File* 32]] was published around [[August 7]], 2002.
+[^FF-release-date-9]: The [[The Official Star Wars Fact File 2|second issue]] of the [[DeAgostini|De Agostini]] magazine *[[The Official Star Wars Fact File]]* was set to be published on [[January 9]], [[2002]], according to  [Star Wars Fact Files Available in UK](http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp) by Thomas on [[TheForce.net]] ([[December 27]], [[2001]]) ([backup link](https://web.archive.org/web/20220604071457/http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp)). Additionally, the series announcement on  [First Look: DeAgostini *Star Wars* Fact Files](https://web.archive.org/web/20050209010448/https://www.starwars.com/eu/lit/ref/news20010317.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/news20010317.html) is defunct) states that the magazine was to be published weekly. Therefore, it can be calculated that [[The Official Star Wars Fact File 32|*The Official Star Wars Fact File* 32]] was published around [[August 7]], 2002.
 [^Tiny-10]: *[[Star Wars - Tiny Death Star|Star Wars: Tiny Death Star]]*

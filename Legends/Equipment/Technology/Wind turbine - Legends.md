@@ -7,8 +7,8 @@ aliases:
   - "Wind power generator"
   - "Wind-power turbine"
 source: "https://starwars.fandom.com/wiki/Wind_turbine/Legends"
-revision: 15684192
-archived: 2026-12-03
+revision: 15902426
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Reactors and power generators]]"

@@ -1,15 +1,23 @@
 ---
 title: "Category:Brevost sector locations"
+aliases:
+  - "Category:Brevost sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Brevost_sector_locations"
+revision: 14900940
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Trailing Sectors locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Brevost sector locations
+Locations in the [[Brevost sector - Legends|Brevost sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (34)
 
 - [[Archae Teuthis]]
 - [[Archae Teuthis system]]
@@ -17,6 +25,7 @@ tags:
 - [[Brevost]]
 - [[Brevost system]]
 - [[Brevost system - Legends|Brevost system/Legends]]
+- [[Category - Sarrelon system locations|Category:Sarrelon system locations]]
 - [[Cheku system]]
 - [[Cheku system - Legends|Cheku system/Legends]]
 - [[Coonee]]

@@ -8,8 +8,8 @@ aliases:
   - "Moro Kehn Tunnels"
   - "The Pyroducts"
 source: "https://starwars.fandom.com/wiki/Lantaana_Galactic_League_race_course"
-revision: 15829109
-archived: 2026-12-02
+revision: 15891380
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic League race courses]]"
@@ -50,7 +50,7 @@ Like all of the Galactic League courses, the course could be adjusted into sever
 - **Geothermal Tour**: A point-to-point race through the entirety of the course, passing through the volcanic caverns of Moro Kehn and the Imperial facility, as well as the Dhunkri River's canyons.[^Racer-1]
 - **Moro Kehn Tunnels**: A longer circuit through the volcanic tunnels of Moro Kehn.[^Racer-1]
 - **The Pyroducts**: A short closed-loop circuit through the Imperial processing plant infrastructure in the shape of a figure-eight.[^Racer-1]
-- When reliving tales of his glory days as a [[Podracer (profession)|Podracer]], the [[Dug]] [[Sebulba]] told stories of a race on Lantaana that he described as "**[[Clegg Holdfast|Holdfast's]] Folly**", though the veracity of his stories were of some doubt.[^Racer-1]
+- **Holdfast's Folly**, a racing track[^Racer-1] named in honor of the [[Podracer (profession)|podracer]] [[Clegg Holdfast]].[^Speed-Legends-Update-2]
 
 ## Behind the scenes
 
@@ -68,3 +68,4 @@ The planet Lantaana and its various race tracks were created for the [[2026]] vi
 ## Notes and references
 
 [^Racer-1]: *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
+[^Speed-Legends-Update-2]: [New Racing Icons and Vehicles Arrive in First *Star Wars: Galactic Racer* Expansion](https://www.starwars.com/news/star-wars-galactic-racer-dlc) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261207104815/https://www.starwars.com/news/star-wars-galactic-racer-dlc))

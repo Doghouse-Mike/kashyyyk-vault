@@ -1,8 +1,8 @@
 ---
 title: "Infiltrator demolition droid"
 source: "https://starwars.fandom.com/wiki/Infiltrator_demolition_droid"
-revision: 15711394
-archived: 2026-12-02
+revision: 15891706
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid models of the Alliance to Restore the Republic]]"
@@ -62,7 +62,7 @@ tags:
 
 A demolition droid disguised as a sweeper droid
 
-Infiltrator demolition [[Droid|droids]], also known as just infiltrator droids or infiltrators, were a type of [[Demolition droid|demolition droid]][^BuildR277-2] created in at least two models. A [[Color|green]] model possessed a featuring vertical head with two [[Photoreceptor|photoreceptors]] while in combat mode, while an orange model possessed a horizontal head had three photoreceptors while in combat mode. The middle photoreceptor could also be used as a [[Holoprojector|holoprojector]].[^Heroes-on-Both-Sides-3] The transforming droids had "CSD" stenciled onto their domes which stood for "Coruscant Sanitation Department."[^Heroes-trivia-gallery-6]
+Infiltrator demolition [[Droid|droids]], also known as just infiltrator droids or infiltrators, were a type of [[Demolition droid|demolition droid]][^BuildR277-2] created in at least two models. A [[Color|green]] model possessed a featuring vertical head with two [[Photoreceptor|photoreceptors]] while in combat mode, while an orange model possessed a horizontal head had three photoreceptors while in combat mode. The middle photoreceptor could also be used as a [[Holoprojector|holoprojector]].[^Heroes-on-Both-Sides-3] The transforming droids had "CSD" stenciled onto their domes which stood for "[[Coruscant Sanitation Department]]."[^Heroes-trivia-gallery-6]
 
 During the opening infiltration and "high security infiltration" phases of their missions, infiltrator demolition droids would disguise themselves as common [[Sweeper droid|sweeper droids]], which were recognized by [[Galactic Republic|Republic]] [[Officer|officers]]. Once these phases were completed and the droids had infiltrated their target, they would transform into another mode, which was heavily [[Blaster|armed]] and [[Armor|armored]]. The final of the droid's modes was when two of the droids would combine into a [[Bomb|bomb]] to destroy their intended target.[^Heroes-on-Both-Sides-3] Asides from infiltrations, they also excelled in combat and sabotage.[^Join-the-Battle-1]
 

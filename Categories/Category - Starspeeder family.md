@@ -1,11 +1,17 @@
 ---
 title: "Category:Starspeeder family"
+aliases:
+  - "Category:Starspeeder family"
+source: "https://starwars.fandom.com/wiki/Category:Starspeeder_family"
+revision: 10200583
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starspeeder family
+Category for the [[Starspeeder family]] members.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

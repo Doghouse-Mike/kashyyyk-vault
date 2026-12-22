@@ -4,8 +4,8 @@ aliases:
   - "Teacher/Legends"
   - "Tutor"
 source: "https://starwars.fandom.com/wiki/Teacher/Legends"
-revision: 15875231
-archived: 2026-12-03
+revision: 15886858
+archived: 2026-12-21
 categories:
   - "[[Category - Education and training occupations]]"
   - "[[Category - Legends articles]]"
@@ -66,6 +66,9 @@ The [[Koth Melan's father|father]] of the [[Bothan - Legends|Bothan]] [[Koth Mel
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Tasariq - The Crystal Planet|Tasariq: The Crystal Planet]]" — [[Star Wars Adventure Journal 15|*Star Wars Adventure Journal* 15]]
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - *[[Keeping the Peace]]*
 

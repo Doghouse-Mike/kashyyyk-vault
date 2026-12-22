@@ -1,11 +1,18 @@
 ---
 title: "Category:Subsectors of the New Territories"
+aliases:
+  - "Category:Subsectors of the New Territories"
+source: "https://starwars.fandom.com/wiki/Category:Subsectors_of_the_New_Territories"
+revision: 15109789
+archived: 2026-12-22
+categories:
+  - "[[Category - Sectors of the New Territories]]"
+  - "[[Category - Subsectors]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Subsectors of the New Territories
+This category is for subsectors located in the [[New Territories]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,20 +1,32 @@
 ---
 title: "Category:Magnetic technology"
+aliases:
+  - "Category:Magnetic technology"
+source: "https://starwars.fandom.com/wiki/Category:Magnetic_technology"
+revision: 11974059
+archived: 2026-12-22
+categories:
+  - "[[Category - Electromagnetism]]"
+  - "[[Category - Technology by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for devices and technology related to [[Magnet - Legends|magnets]].
 
-# Magnetic technology
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%92%E1%83%9C%E1%83%98%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (89)
+## Pages in this category (90)
 
 - [[Alternating polarizer]]
 - [[Anti-Magnet-Antennae V2.0]]
 - [[Anti-magnetic polarization ray gun]]
 - [[Boot (technology)]]
+- [[Category - Magnetic acceleration weaponry|Category:Magnetic acceleration weaponry]]
 - [[Electromagnet]]
 - [[Electromagnet - Legends|Electromagnet/Legends]]
 - [[Electromagnetic gripper]]

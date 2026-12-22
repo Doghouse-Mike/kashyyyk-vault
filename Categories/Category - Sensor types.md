@@ -1,15 +1,25 @@
 ---
 title: "Category:Sensor types"
+aliases:
+  - "Category:Sensor types"
+source: "https://starwars.fandom.com/wiki/Category:Sensor_types"
+revision: 11265920
+archived: 2026-12-22
+categories:
+  - "[[Category - Sensors]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for general [[Sensor - Legends|sensor]] types, not for specific models.
 
-# Sensor types
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%94%E1%83%9C%E1%83%A1%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%98%E1%83%9E%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (162)
+## Pages in this category (165)
 
 - [[Activation reader]]
 - [[Aerial sensor]]
@@ -31,6 +41,9 @@ tags:
 - [[Blood scanner]]
 - [[Blood scanner - Legends|Blood scanner/Legends]]
 - [[Broadband transceiver]]
+- [[Category - EnhanceScan sensors|Category:EnhanceScan sensors]]
+- [[Category - Impulse detectors|Category:Impulse detectors]]
+- [[Category - Security scanners|Category:Security scanners]]
 - [[Chem-sniffer]]
 - [[Chemical sensor]]
 - [[Color sensor]]

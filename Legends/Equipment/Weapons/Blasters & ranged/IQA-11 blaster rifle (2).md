@@ -3,8 +3,8 @@ title: "IQA-11 blaster rifle"
 aliases:
   - "IQA-11 blaster rifle"
 source: "https://starwars.fandom.com/wiki/IQA-11_blaster_rifle"
-revision: 15633621
-archived: 2026-12-02
+revision: 15902766
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster sniper rifles]]"
   - "[[Category - Legends articles]]"

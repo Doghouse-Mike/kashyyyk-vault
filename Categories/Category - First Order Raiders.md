@@ -1,11 +1,17 @@
 ---
 title: "Category:First Order Raiders"
+aliases:
+  - "Category:First Order Raiders"
+source: "https://starwars.fandom.com/wiki/Category:First_Order_Raiders"
+revision: 13042658
+archived: 2026-12-21
+categories:
+  - "[[Category - First Order stormtroopers]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# First Order Raiders
+This category is for [[First Order Raider|First Order Raiders]] of the [[First Order]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,10 +1,11 @@
 ---
 title: "Sarmuk"
 source: "https://starwars.fandom.com/wiki/Sarmuk"
-revision: 14673106
-archived: 2026-12-03
+revision: 15886359
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic military captains]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Togruta]]"
@@ -23,6 +24,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Togruta - Legends\|Togruta]][^SWTOR-1] |
 > | Gender | [[Gender - Legends\|Male]][^SWTOR-1] |
+> | Pronouns | He/him[^SWTOR-1] |
 > | Eye color | [[Color - Legends\|Red]][^SWTOR-1] |
 > | Skin color | Red[^SWTOR-1] |
 > | **Chronological & political information** | |

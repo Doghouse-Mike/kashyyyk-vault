@@ -3,10 +3,10 @@ title: "Teak Sidbam/Legends"
 aliases:
   - "Teak Sidbam/Legends"
 source: "https://starwars.fandom.com/wiki/Teak_Sidbam/Legends"
-revision: 15806820
-archived: 2026-12-03
+revision: 15893295
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
+  - "[[Category - Aquala]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"

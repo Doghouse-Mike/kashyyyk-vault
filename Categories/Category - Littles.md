@@ -1,11 +1,16 @@
 ---
 title: "Category:Littles"
+aliases:
+  - "Category:Littles"
+source: "https://starwars.fandom.com/wiki/Category:Littles"
+revision: 12187888
+archived: 2026-12-22
+categories:
+  - "[[Category - Path of the Open Hand members]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Littles
+This category is for [[Littles]] of the [[Path of the Open Hand]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

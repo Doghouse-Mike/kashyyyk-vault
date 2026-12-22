@@ -1,15 +1,23 @@
 ---
 title: "Category:2015 releases"
+aliases:
+  - "Category:2015 releases"
+source: "https://starwars.fandom.com/wiki/Category:2015_releases"
+revision: 15809177
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 2015 releases
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:2015_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (431)
+## Pages in this category (433)
 
 - [[2015 Topps Journey to Star Wars - The Force Awakens|2015 Topps Journey to Star Wars: The Force Awakens]]
 - [[2015 Topps Star Wars Chrome Perspectives]]
@@ -43,6 +51,8 @@ tags:
 - [[Brothers of the Broken Horn]]
 - [[Call to Action]]
 - [[Carcassonne - Star Wars|Carcassonne: Star Wars]]
+- [[Category - 2015 articles and stories|Category:2015 articles and stories]]
+- [[Category - 2015 miscellaneous releases|Category:2015 miscellaneous releases]]
 - [[Chain of Command (Star Wars - The Card Game)|Chain of Command (Star Wars: The Card Game)]]
 - [[Chewbacca (2015) 1]]
 - [[Chewbacca (2015) 2]]

@@ -1,11 +1,15 @@
 ---
 title: "Category:Concussion grenade launchers"
+aliases:
+  - "Category:Concussion grenade launchers"
+source: "https://starwars.fandom.com/wiki/Category:Concussion_grenade_launchers"
+revision: 15640639
+archived: 2026-12-21
+categories:
+  - "[[Category - Grenade launchers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Concussion grenade launchers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

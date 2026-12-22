@@ -3,8 +3,8 @@ title: "Nurse/Legends"
 aliases:
   - "Nurse/Legends"
 source: "https://starwars.fandom.com/wiki/Nurse/Legends"
-revision: 15783159
-archived: 2026-12-02
+revision: 15893139
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Medical occupations]]"
@@ -28,6 +28,7 @@ A **nurse** was a person who assisted [[Doctor - Legends|doctors]] on various me
 - *[[The Old Republic - Deceived|The Old Republic: Deceived]]* (and [[The Old Republic - Deceived (audiobook)|audiobook]])
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[Cloak of Deception]]* (and [[Cloak of Deception (unabridged audiobook)|unabridged audiobook]])
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - *[[MedStar I - Battle Surgeons|MedStar I: Battle Surgeons]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
@@ -73,4 +74,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Hem%C5%9Fire/Legends)
 
 - Related categories:
-- Nurses
+- [[Category - Nurses|Nurses]]

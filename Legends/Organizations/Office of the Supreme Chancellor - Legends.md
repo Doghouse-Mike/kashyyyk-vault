@@ -5,8 +5,8 @@ aliases:
   - "Chancellor's Office"
   - "Supreme Chancellor's Office"
 source: "https://starwars.fandom.com/wiki/Office_of_the_Supreme_Chancellor/Legends"
-revision: 15823717
-archived: 2026-12-02
+revision: 15905982
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Senate organizations]]"
   - "[[Category - Legends articles]]"
@@ -39,7 +39,7 @@ tags:
 > "*Salvo implied that the order came from high up.*"\
 > "*That can only mean the Office of the Supreme Chancellor.*"
 >
-> ―[[Roan Shryne]] and [[Bol Chatak]]
+> ―[[Roan Shryne - Legends|Roan Shryne]] and [[Bol Chatak]]
 >
 
 The **Office of the Supreme Chancellor**[^Dark-Lord-6] or **Supreme Chancellor's Office** had two meanings. The first referred to the institution and position of the [[Supreme Chancellor - Legends|Supreme Chancellor]] itself.

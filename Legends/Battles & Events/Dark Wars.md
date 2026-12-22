@@ -1,8 +1,8 @@
 ---
 title: "Dark Wars"
 source: "https://starwars.fandom.com/wiki/Dark_Wars"
-revision: 15452642
-archived: 2026-12-02
+revision: 15897191
+archived: 2026-12-21
 categories:
   - "[[Category - Conflicts of the Old Sith Wars]]"
   - "[[Category - Galactic-scale conflicts]]"
@@ -17,9 +17,9 @@ tags:
 >
 > | | |
 > |---|---|
-> | Previous | [[Jedi Civil War]][^nec-3][^Knights-of-the-Old-Republic-Campaign-Guide-2] |
-> | Concurrent | • [[Sith Civil War]][^Knights-of-the-Old-Republic-Campaign-Guide-2]<br>• [[First Jedi Purge]][^Star-Wars-Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• [[Kanz Disorders - Legends\|Kanz Disorders]] (early years)[^nec-3] |
-> | Next | [[Kanz Disorders - Legends\|Kanz Disorders]][^nec-3] |
+> | Previous | [[Jedi Civil War]][^Star-Wars-Knights-of-the-Old-Republic-II-The-Sith-Lords-1] |
+> | Concurrent | • [[Sith Civil War]][^Star-Wars-Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• [[First Jedi Purge]][^Star-Wars-Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• [[Kanz Disorders - Legends\|Kanz Disorders]] (early years)[^TEA-3] |
+> | Next | [[Kanz Disorders - Legends\|Kanz Disorders]][^TEA-3] |
 > | Beginning | [[3955 BBY]][^Knights-of-the-Old-Republic-Campaign-Guide-2] |
 > | End | [[3951 BBY]][^Knights-of-the-Old-Republic-Campaign-Guide-2] |
 > | Place | [[The galaxy - Legends\|The galaxy]][^Knights-of-the-Old-Republic-Campaign-Guide-2] |
@@ -65,7 +65,7 @@ The Dark Wars began after the defeat of the [[Dark Lord of the Sith - Legends|Da
 
 [^Star-Wars-Knights-of-the-Old-Republic-II-The-Sith-Lords-1]: *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 [^Knights-of-the-Old-Republic-Campaign-Guide-2]: *[[Knights of the Old Republic Campaign Guide]]*
-[^nec-3]: *[[The New Essential Chronology]]*
+[^TEA-3]: *[[The Essential Atlas]]*
 [^KotOR-game-4]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 
 In other languages
@@ -75,4 +75,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Karanl%C4%B1k_Sava%C5%9Flar)
 
 - Related categories:
-- Dark Wars
+- [[Category - Dark Wars|Dark Wars]]

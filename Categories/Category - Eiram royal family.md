@@ -1,11 +1,17 @@
 ---
 title: "Category:Eiram royal family"
+aliases:
+  - "Category:Eiram royal family"
+source: "https://starwars.fandom.com/wiki/Category:Eiram_royal_family"
+revision: 15167518
+archived: 2026-12-21
+categories:
+  - "[[Category - Eirami]]"
+  - "[[Category - Royalty]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Eiram royal family
+This category is for members of the [[Eirami royalty]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

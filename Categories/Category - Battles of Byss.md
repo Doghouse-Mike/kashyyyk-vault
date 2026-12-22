@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Byss"
+aliases:
+  - "Category:Battles of Byss"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Byss"
+revision: 8777933
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Deep Core]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Byss
+Battles, missions, conflicts, etc. on or around [[Byss - Legends|Byss]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

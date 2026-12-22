@@ -1,11 +1,18 @@
 ---
 title: "Category:Zoos"
+aliases:
+  - "Category:Zoos"
+source: "https://starwars.fandom.com/wiki/Category:Zoos"
+revision: 12023517
+archived: 2026-12-22
+categories:
+  - "[[Category - Entertainment]]"
+  - "[[Category - Life exhibition areas]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zoos
+This category is for [[Zoo|zoos]]/[[Zoo - Legends|zoos]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

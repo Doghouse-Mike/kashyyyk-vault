@@ -3,8 +3,8 @@ title: "John Hazlett"
 aliases:
   - "JSarek"
 source: "https://starwars.fandom.com/wiki/John_Hazlett"
-revision: 14454225
-archived: 2026-12-02
+revision: 15899205
+archived: 2026-12-21
 categories:
   - "[[Category - What's The Story_ authors]]"
 kind: "People"
@@ -37,7 +37,7 @@ Hazlett's alias is *jSarek* on [[StarWars.com]], [[TheForce.net]]'s [[Jedi Counc
 
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   's [official blog](https://web.archive.org/web/20110105032651/https://blogs.starwars.com/jSarek) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jSarek) is defunct)
+   **jSarek**'s [official blog](https://web.archive.org/web/20110105032651/https://blogs.starwars.com/jsarek) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek) is defunct)
 
 In other languages
 

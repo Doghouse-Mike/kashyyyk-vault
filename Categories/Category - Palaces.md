@@ -1,11 +1,22 @@
 ---
 title: "Category:Palaces"
+aliases:
+  - "Category:Palaces"
+source: "https://starwars.fandom.com/wiki/Category:Palaces"
+revision: 15623298
+archived: 2026-12-22
+categories:
+  - "[[Category - Buildings]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Palaces
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Palacios)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Palais)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%A1%E1%83%90%E1%83%AE%E1%83%9A%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Saraylar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

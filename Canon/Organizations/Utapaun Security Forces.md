@@ -3,8 +3,8 @@ title: "Utapaun Security Forces"
 aliases:
   - "Pau'an military"
 source: "https://starwars.fandom.com/wiki/Utapaun_Security_Forces"
-revision: 15533162
-archived: 2026-12-03
+revision: 15905055
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Military units]]"
@@ -48,8 +48,7 @@ As the Utapaun resistance to the [[Confederacy of Independent Systems]]'s ongoin
 
 ## Sources
 
-
-   [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct) (First identified as Utapaun resistance)
+- [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct) (First identified as Utapaun resistance)
 - [[Star Wars Helmet Collection 25|*Star Wars Helmet Collection*: Commander Cody]] Weapons & Uniforms: The Utapauns (First identified as Utapaun Security Forces)
 - [[Star Wars Helmet Collection 35|*Star Wars Helmet Collection*: Utapau Clone Trooper]] Helmets: 212th Attack Battalion
 - [[Star Wars Helmet Collection 45|*Star Wars Helmet Collection*: Odd Ball]] Weapons & Uniforms: Republic Pilots
@@ -58,6 +57,10 @@ As the Utapaun resistance to the [[Confederacy of Independent Systems]]'s ongoin
 ## Notes and references
 
 [^Force-Collection-1]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Pau'an Warrior](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★))
-[^Tion-Medon-SWE-2]:  [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
+[^Tion-Medon-SWE-2]: [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
 [^Episode-III-3]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Helmet-Collection-25-4]: [[Star Wars Helmet Collection 25|*Star Wars Helmet Collection*: Commander Cody]] Weapons & Uniforms: The Utapauns
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Fuerzas_de_Seguridad_Utapauanas)

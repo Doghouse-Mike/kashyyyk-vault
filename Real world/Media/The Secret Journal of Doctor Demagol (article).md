@@ -1,8 +1,8 @@
 ---
 title: "The Secret Journal of Doctor Demagol (article)"
 source: "https://starwars.fandom.com/wiki/The_Secret_Journal_of_Doctor_Demagol_(article)"
-revision: 15241114
-archived: 2026-12-03
+revision: 15893664
+archived: 2026-12-21
 categories:
   - "[[Category - 2010 articles and stories]]"
   - "[[Category - Hyperspace-exclusive short stories]]"
@@ -92,7 +92,7 @@ Miscellanea
 
 ## External links
 
-- [Star Wars: "The Secret Journal of Doctor Demagol"](https://www.farawaypress.com/fiction/starwars-secretjournalofdoctordemagol) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20210124210242/https://www.farawaypress.com/fiction/starwars-secretjournalofdoctordemagol))
+- [Star Wars: "The Secret Journal of Doctor Demagol"](https://www.farawaypress.com/fiction/starwars-secretjournalofdoctordemagol) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20210124210242/https://www.farawaypress.com/fiction/starwars-secretjournalofdoctordemagol))
 - ["The Secret Journal of Doctor Demagol"](https://web.archive.org/web/20110629023531/http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]]  ([original site](http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1) is defunct)
 - [Star Wars Shorts: The Secret Journal of Doctor Demagol](https://web.archive.org/web/20180115003351/https://www.unboundworlds.com/2012/10/star-wars-shorts-the-secret-journal-of-doctor-demagol) on [[Unbound Worlds|UnboundWorlds.com]]  ([original site](https://www.unboundworlds.com/2012/10/star-wars-shorts-the-secret-journal-of-doctor-demagol) is defunct)
 

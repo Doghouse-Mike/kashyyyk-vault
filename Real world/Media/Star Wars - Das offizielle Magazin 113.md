@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 113"
 aliases:
   - "Star Wars - The Official Magazine 113"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_113"
-revision: 15166604
-archived: 2026-12-03
+revision: 15890665
+archived: 2026-12-21
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Canon media]]"
@@ -69,3 +69,7 @@ Newsstand cover
    [Star Wars - Das offizielle Magazin 113](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-113-ydoswm00124) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20240324212829/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-113-ydoswm00124))
 
 \
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_113)

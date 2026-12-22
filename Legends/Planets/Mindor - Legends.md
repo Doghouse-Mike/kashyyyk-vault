@@ -5,8 +5,8 @@ aliases:
   - "Mindar"
   - "Taspan I"
 source: "https://starwars.fandom.com/wiki/Mindor/Legends"
-revision: 15779589
-archived: 2026-12-02
+revision: 15885947
+archived: 2026-12-21
 categories:
   - "[[Category - Devastated planets]]"
   - "[[Category - Imperial splinter factions planets]]"
@@ -145,4 +145,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Mindor)
 
 - Related categories:
-- Mindor locations
+- [[Category - Mindor locations|Mindor locations]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:Nssis-class Clawcraft"
+aliases:
+  - "Category:Nssis-class Clawcraft"
+source: "https://starwars.fandom.com/wiki/Category:Nssis-class_Clawcraft"
+revision: 14082870
+archived: 2026-12-22
+categories:
+  - "[[Category - TIE fighters]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nssis-class Clawcraft
+This category is for [[Nssis-class Clawcraft|*Nssis*-class Clawcraft]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

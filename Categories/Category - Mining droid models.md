@@ -1,19 +1,31 @@
 ---
 title: "Category:Mining droid models"
+aliases:
+  - "Category:Mining droid models"
+source: "https://starwars.fandom.com/wiki/Category:Mining_droid_models"
+revision: 15830957
+archived: 2026-12-22
+categories:
+  - "[[Category - Droid models by purpose]]"
+  - "[[Category - Mining technology]]"
+  - "[[Category - Specialized labor droid models]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Mining droid models
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%93%E1%83%9C%E1%83%9D_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E6%8E%A1%E9%89%B1%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E3%81%AE%E6%A9%9F%E7%A8%AE)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (41)
+## Pages in this category (42)
 
 - [[11-17-series mining droid]]
 - [[4D-9ER mining droid]]
 - [[Boss miner droid]]
+- [[Category - Sifter droid models|Category:Sifter droid models]]
 - [[Cryodroid]]
 - [[Delving droid]]
 - [[Digger series sixwunthree]]

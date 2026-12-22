@@ -1,8 +1,8 @@
 ---
 title: "Skilla"
 source: "https://starwars.fandom.com/wiki/Skilla"
-revision: 15053453
-archived: 2026-12-03
+revision: 15901004
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sentient species]]"
@@ -33,7 +33,7 @@ The **Skilla** were a [[Sentience|sentient]] [[Species|species]]. Their vital or
 
 Skilla concept art by Ivan Manzella
 
-The Skilla first appeared in the [[2019]] film [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], the final installment of the *[[Star Wars]]* [[Sequel trilogy|sequel trilogy]].[^TROS-3] The species was designed by concept artist [[Ivan Manzella]] under the title "Wizard 41".[^Art-4] The names of the Skilla and the first depicted member, Carib Diss, are tuckerizations of [Scylla](https://en.wikipedia.org/wiki/Scylla) and [Charybdis](https://en.wikipedia.org/wiki/Charybdis), a duo of sea monsters from Greek mythology.
+The Skilla first appeared in the [[2019]] film [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], the final installment of the *[[Star Wars]]* [[Sequel trilogy|sequel trilogy]].[^TROS-3] The species was designed by concept artist [[Ivan Manzella]] under the title "Wizard 41".[^Art-4] The names of the Skilla and the first depicted member, Carib Diss, are tuckerizations of [Scylla](https://en.wikipedia.org/wiki/Scylla) and [Charybdis](https://en.wikipedia.org/wiki/Charybdis), a duo of sea monsters from Greek mythology.[^Britannica-5]
 
 ## Appearances
 
@@ -63,3 +63,4 @@ The Skilla first appeared in the [[2019]] film [[Star Wars - Episode IX The Rise
 [^TROS-VD-2]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
 [^TROS-3]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
 [^Art-4]: *[[The Art of Star Wars - The Rise of Skywalker|The Art of Star Wars: The Rise of Skywalker]]*
+[^Britannica-5]: [Scylla and Charybdis](https://www.britannica.com/topic/Scylla-and-Charybdis) by The Editors of Encyclopædia Britannica on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([[July 20]], [[1998]]) ([backup link](https://web.archive.org/web/20250516105041/https://www.britannica.com/topic/Scylla-and-Charybdis))

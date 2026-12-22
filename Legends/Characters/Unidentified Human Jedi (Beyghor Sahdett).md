@@ -3,8 +3,8 @@ title: "Unidentified Human Jedi (Beyghor Sahdett)"
 aliases:
   - "Unidentified Human female Jedi"
 source: "https://starwars.fandom.com/wiki/Unidentified_Human_Jedi_(Beyghor_Sahdett)"
-revision: 15006878
-archived: 2026-12-03
+revision: 15893010
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -84,6 +84,10 @@ She later reappeared in [[Dark Times—A Spark Remains 3|*Dark Times—A Spark R
 
 - [[Republic 79|*Republic* 79]] (First appearance) (In flashback(s))
 - [[Dark Times—A Spark Remains 3|*Dark Times—A Spark Remains* 3]] (In flashback(s))
+
+## Sources
+
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 
 ## Notes and references
 

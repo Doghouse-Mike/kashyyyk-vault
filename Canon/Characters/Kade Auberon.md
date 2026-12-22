@@ -4,8 +4,8 @@ aliases:
   - "Auberon"
   - "Rock Pirate of Kaneen"
 source: "https://starwars.fandom.com/wiki/Kade_Auberon"
-revision: 15885383
-archived: 2026-12-02
+revision: 15905358
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -35,14 +35,15 @@ tags:
 
 **Kade Auberon**, the self-styled "**Rock Pirate of Kaneen**," was a [[Human|human]][^Databank-3] [[Gender|male]][^Kade-2] [[Fuel|fuel]] [[Thief|thief]][^Databank-3] and [[Pilot|pilot]] who was sought out by [[Rone Acroline]][^Teaser-1] during the [[New Jedi Order Era]].[^Eras-4] Earning a living as a [[Scoundrel|scoundrel]] scouring [[Asteroid|asteroids]] for deposits of the volatile [[Mineral|mineral]] [[Barcite|barcite]] aboard the [[Starship|starship]] *[[Makytis]]*,[^Databank-3] Kade had a [[Bounty|bounty]] placed on his head by the local Sector Patrol.[^Teaser-1]
 
-This series of events[^Teaser-1] in [[40 ABY]][^Date-5] sent Kade on an adventure on the "wrong side" of [[The galaxy|the galaxy]],[^Kade-2] forcing Auberon to confront his past.[^Kade-2] Kade's [[Starfighter|starfighter]], a decommissioned [[G17 Imperial reaper]]— considered the fastest starfighter ever built— also played a role in this journey.[^D23-6] Kade owned a rock drill for asteroid mining[^Databank-3] and wore a jacket that depicted a skull-and-crossbones with a stylized [[Rebel Alliance starbird]].[^TrailerArticle-7]
+This series of events[^Teaser-1] in [[40 ABY]][^Date-5] sent Kade on an adventure on the "wrong side" of [[The galaxy|the galaxy]],[^Kade-2] forcing Auberon to confront his past.[^Kade-2] Kade's [[Starfighter|starfighter]], a decommissioned [[G17 Imperial reaper]]— considered the fastest starfighter ever built— also played a role in this journey.[^D23-6] Kade owned a rock drill for asteroid mining[^Databank-3] and wore a [[Jacket|jacket]] that depicted a skull-and-crossbones with a stylized [[Rebel Alliance starbird]].[^TrailerArticle-7]
 
 ## Behind the scenes
 
-Kade Auberon will be portrayed by [[Ryan Gosling]] in the [[2027]] film *[[Star Wars - Starfighter|Star Wars: Starfighter]]*.[^Kade-2]
+Kade Auberon will be portrayed by [[Ryan Gosling]] in the [[2027]] film *[[Star Wars - Starfighter|Star Wars: Starfighter]]*.[^Kade-2] Auberon was teased by director [[Shawn Levy]] in a [[September 17]], [[2025]], Instagram post, wherein Levy posted an image of Gosling in-character as Auberon with his co-star [[Flynn Gray]], who was in-character as [[Rone Acroline]], during filming in the Mediterranean Sea.[^Somewhere-8]
 
 ## Appearances
 
+- [[Starfighter - The Rock Pirate of Kaneen 1|*Starfighter: The Rock Pirate of Kaneen* 1]]
 - *[[Star Wars - Starfighter|Star Wars: Starfighter]]*
 
 ## Sources
@@ -64,6 +65,7 @@ Kade Auberon will be portrayed by [[Ryan Gosling]] in the [[2027]] film *[[Star 
 [^Date-5]: [[Star Wars|スター・ウォーズ]]公式 ([@starwarsjapan](https://twitter.com/starwarsjapan)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/starwarsjapan/status/2127459799134810453) on [[November 30]], [[2026]]) ([backup link](https://megalodon.jp/2026-1201-1022-39/https://x.com:443/starwarsjapan/status/2127459799134810453)) establishes that the events of *[[Star Wars - Starfighter|Star Wars: Starfighter]]* take place five [[Standard year|years]] after the events of [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[35 ABY]]. Therefore, *Star Wars: Starfighter* must take place in [[40 ABY]].
 [^D23-6]: *[[Star Wars - Starfighter|Star Wars: Starfighter]]* — [*D23: The Ultimate Disney Fan Event*](https://en.wikipedia.org/wiki/D23_(Disney%29) exclusive trailer
 [^TrailerArticle-7]: [*Star Wars: Starfighter* Teaser Trailer and Poster Art](https://www.starwars.com/news/star-wars-starfighter-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261130171011/https://www.starwars.com/news/star-wars-starfighter-trailer))
+[^Somewhere-8]: [[Shawn Levy]] ([@slevydirect](https://instagram.com/slevydirect)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/DOtlyDdDxnw) on [[September 17]], [[2025]]): "Somewhere in the Mediterranean Sea #Starfighter" ([backup link](https://megalodon.jp/2026-1003-1616-34/https://instagram.com:443/p/DOtlyDdDxnw))
 
 In other languages
 

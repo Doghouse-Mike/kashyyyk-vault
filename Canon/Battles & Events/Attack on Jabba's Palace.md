@@ -1,8 +1,8 @@
 ---
 title: "Attack on Jabba's Palace"
 source: "https://starwars.fandom.com/wiki/Attack_on_Jabba's_Palace"
-revision: 15499723
-archived: 2026-12-02
+revision: 15889397
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Tatooine]]"
@@ -43,6 +43,7 @@ The **Attack on Jabba's Palace** was a skirmish carried out by the [[Shadow Coll
 
 ## Sources
 
+- [[Clone Wars Download]]: [Shadows of the Sith](https://www.starwars.com/video/shadows-of-the-sith) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200220140037/https://www.starwars.com/video/shadows-of-the-sith))
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide))
 - [[Star Wars Helmet Collection 36|*Star Wars Helmet Collection*: Boushh]] Highlights of the Saga: Attack on Jabba's Palace (First identified as Attack on Jabba's Palace)
 - [[Star Wars Helmet Collection 19|*Star Wars Helmet Collection*: Lando Calrissian]] Highlights of the Saga: The Death of Jabba the Hutt

@@ -1,11 +1,23 @@
 ---
 title: "Category:The Clone Wars webcomics"
+aliases:
+  - "Category:The Clone Wars webcomics"
+source: "https://starwars.fandom.com/wiki/Category:The_Clone_Wars_webcomics"
+revision: 14226075
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends webcomics]]"
+  - "[[Category - Star Wars - The Clone Wars comics]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category lists all [[Star Wars - The Clone Wars (webcomics)|Star Wars: The Clone Wars (webcomics)]].
 
-# The Clone Wars webcomics
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:The_Clone_Wars_(Online-Comics%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98_(%E1%83%95%E1%83%94%E1%83%91%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

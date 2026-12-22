@@ -1,8 +1,8 @@
 ---
 title: "Battle of Yavin Scenario Pack"
 source: "https://starwars.fandom.com/wiki/Battle_of_Yavin_Scenario_Pack"
-revision: 14730581
-archived: 2026-12-02
+revision: 15889179
+archived: 2026-12-21
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Star Wars - X-Wing Second Edition expansion packs]]"
@@ -52,7 +52,7 @@ Back cover
 
 Characters
 
-| - [[Wedge Antilles]] - "[['Backstabber'\|Backstabber]]" - "Dark Curse" - [[Biggs Darklighter]] - [[Garven Dreis]] - [[Davish Krail]] - [[Mithel]] - [[Hol Okand\|Hol Okland]] - [[Jek Tono Porkins]] - [[Luke Skywalker]] - [[Han Solo]] - [[Dex Tiree]] - [[Anakin Skywalker\|Darth Vader]] - [[Jon Vander]] - [[Iden Versio]] - [['Wampa'\|Wampa]] |
+| - [[Wedge Antilles]] - [['Backstabber'\|"Backstabber"]] - [['Dark Curse'\|"Dark Curse"]] - [[Biggs Darklighter]] - [[Garven Dreis]] - [[Davish Krail]] - [[Mithel]] - [[Hol Okand\|Hol Okland]] - [[Jek Tono Porkins]] - [[Luke Skywalker]] - [[Han Solo]] - [[Dex Tiree]] - [[Anakin Skywalker\|Darth Vader]] - [[Jon Vander]] - [[Iden Versio]] - [['Wampa'\|"Wampa"]] |
 | --- |
 
 Events

@@ -3,8 +3,8 @@ title: "Wayland/Legends"
 aliases:
   - "Wayland/Legends"
 source: "https://starwars.fandom.com/wiki/Wayland/Legends"
-revision: 15882675
-archived: 2026-12-02
+revision: 15905833
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Darth Krayt's Galactic Empire planets]]"
@@ -154,7 +154,7 @@ In [[3 BBY - Legends|3 BBY]], the Empire built a [[Imperial Research Station 61|
 > ―[[Mara Jade Skywalker|Mara Jade]]
 >
 
-In [[9 ABY - Legends|9 ABY]],[^Five-Years-17] after five [[Standard year - Legends|years]] without Imperial contact in the wake of [[Battle of Endor - Legends|Palpatine's death]], the Guardian established a [[Mount Tantiss city|city]] he populated with Wayland's three native populations: [[Human - Legends|Humans]], [[Myneyrsh|Myneyrshi]], and the [[Psadan]]. [[Joruus C'baoth]], an insane [[Cloning - Legends|clone]] of the [[Jedi Master - Legends|Jedi Master]] [[Jorus C'baoth]] who had [[Clone madness|clone madness]], dueled with the Guardian later that year. The clone killed the Guardian and maintained the settlement himself.[^TTS-14][^Tantiss-18]
+In [[9 ABY - Legends|9 ABY]],[^Five-Years-17] after five [[Standard year - Legends|years]] without Imperial contact in the wake of [[Battle of Endor - Legends|Palpatine's death]], the Guardian established a [[Mount Tantiss city|city]] he populated with Wayland's three native populations: [[Human - Legends|Humans]], [[Myneyrsh|Myneyrshi]], and the [[Psadan]]. [[Joruus C'baoth]], an insane [[Cloning - Legends|clone]] of the [[Jedi Master - Legends|Jedi Master]] [[Jorus C'baoth]] who had [[Clone madness - Legends|clone madness]], dueled with the Guardian later that year. The clone killed the Guardian and maintained the settlement himself.[^TTS-14][^Tantiss-18]
 
 ![Imperial forces on Wayland.|180](https://static.wikia.nocookie.net/starwars/images/7/79/Wayland-TLC5.jpg/revision/latest/scale-to-width-down/800)
 
@@ -256,8 +256,8 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Wayland/Legends)
 
 - Related categories:
-- Battles of Wayland
-- Creatures of Wayland
-- Plants of Wayland
-- Wayland locations
-- Wayland residents
+- [[Category - Battles of Wayland|Battles of Wayland]]
+- [[Category - Creatures of Wayland|Creatures of Wayland]]
+- [[Category - Plants of Wayland|Plants of Wayland]]
+- [[Category - Wayland locations|Wayland locations]]
+- [[Category - Wayland residents|Wayland residents]]

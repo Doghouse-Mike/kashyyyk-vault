@@ -1,11 +1,21 @@
 ---
 title: "Category:Keren locations"
+aliases:
+  - "Category:Keren locations"
+source: "https://starwars.fandom.com/wiki/Category:Keren_locations"
+revision: 8424350
+archived: 2026-12-22
+categories:
+  - "[[Category - Naboo locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category for locations on [[Keren - Legends|Keren]], [[Naboo - Legends|Naboo]].
 
-# Keren locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Keren)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,18 +1,34 @@
 ---
 title: "Category:West End Games sourcebooks"
+aliases:
+  - "Category:West End Games sourcebooks"
+source: "https://starwars.fandom.com/wiki/Category:West_End_Games_sourcebooks"
+revision: 14929067
+archived: 2026-12-22
+categories:
+  - "[[Category - Roleplaying game reference books]]"
+  - "[[Category - West End Games]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individual books published by [[West End Games]] for use in *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]*.
 
-# West End Games sourcebooks
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Quellenb%C3%BCcher_von_West_End_Games)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:West_End_Games-%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%94%E1%83%92%E1%83%96%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (74)
+## Pages in this category (78)
 
 - [[Alien Encounters]]
 - [[Alliance Intelligence Reports]]
+- [[Category - Canceled West End Games sourcebooks|Category:Canceled West End Games sourcebooks]]
+- [[Category - Galaxy Guides|Category:Galaxy Guides]]
+- [[Category - Star Wars Miniatures Battles rulebooks|Category:Star Wars Miniatures Battles rulebooks]]
+- [[Category - West End Games adventure supplements|Category:West End Games adventure supplements]]
 - [[Classic Campaigns]]
 - [[Cracken's Rebel Field Guide (sourcebook)]]
 - [[Cracken's Rebel Operatives]]

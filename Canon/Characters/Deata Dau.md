@@ -1,8 +1,8 @@
 ---
 title: "Deata Dau"
 source: "https://starwars.fandom.com/wiki/Deata_Dau"
-revision: 15846570
-archived: 2026-12-02
+revision: 15896888
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
@@ -22,6 +22,8 @@ tags:
 > | Species | [[Human]][^EOA-1] |
 > | Gender | [[Gender\|Female]][^EOA-1] |
 > | Pronouns | She/her[^EOA-1] |
+> | **Family information** | |
+> | Partner(s) | [[Deata Dau's ex-lover\|An ex-lover]][^EOA-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Student Action Alliance]][^EOA-1] |
 
@@ -30,7 +32,7 @@ tags:
 > ―Deata Dau
 >
 
-**Deata Dau** was a [[Gender|woman]] who led the [[Student Action Alliance]] (SAA), a group of [[Palmo University]] students who opposed the [[Galactic Empire]].[^EOA-1] Between [[6 BBY]] and [[5 BBY]],[^EOAdate-2] [[Imperial Security Bureau]] operative [[Chemish Runazha]] was sent by her superior [[Tavia Tarow]], on [[Major]] [[Lio Partagaz]]'s orders, on an [[Infiltration of the Student Action Alliance|undercover mission]] to learn more about Dau's seditious movement. Dau led the SAA to join forces with [[Neo-Separatist Coalition|Neo-Separatist]] [[Anto Kreegyr]] on a [[Concert in Canto Bight|heist]] to steal [[Galactic Credit Standard|credits]] from [[Core pop]] singer [[Quanaliko]]. In the thwarted theft, Dau killed Quanaliko, and escaped with Kreegyr.[^EOA-1]
+**Deata Dau** was a [[Gender|woman]] who led the [[Student Action Alliance]] (SAA), a group of [[Palmo University]] students who opposed the [[Galactic Empire]].[^EOA-1] Between [[6 BBY]] and [[5 BBY]],[^EOAdate-2] [[Imperial Security Bureau]] operative [[Chemish Runazha]] was sent by their superior [[Tavia Tarow]], on [[Major]] [[Lio Partagaz]]'s orders, on an [[Infiltration of the Student Action Alliance|undercover mission]] to learn more about Dau's seditious movement. Dau led the SAA to join forces with [[Neo-Separatist Coalition|Neo-Separatist]] [[Anto Kreegyr]] on a [[Concert in Canto Bight|heist]] to steal [[Galactic Credit Standard|credits]] from [[Core pop]] singer [[Quanaliko]]. In the thwarted theft, Dau killed Quanaliko, and escaped with Kreegyr.[^EOA-1]
 
 ## Behind the scenes
 

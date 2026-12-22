@@ -3,8 +3,8 @@ title: "Dream"
 aliases:
   - "Nightmare"
 source: "https://starwars.fandom.com/wiki/Dream"
-revision: 15811849
-archived: 2026-12-02
+revision: 15904360
+archived: 2026-12-21
 categories:
   - "[[Category - Biological phenomena]]"
   - "[[Category - Canon articles]]"

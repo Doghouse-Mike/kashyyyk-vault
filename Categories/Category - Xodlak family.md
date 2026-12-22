@@ -1,11 +1,16 @@
 ---
 title: "Category:Xodlak family"
+aliases:
+  - "Category:Xodlak family"
+source: "https://starwars.fandom.com/wiki/Category:Xodlak_family"
+revision: 15048880
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by Chiss family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Xodlak family
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

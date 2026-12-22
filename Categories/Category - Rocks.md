@@ -1,15 +1,25 @@
 ---
 title: "Category:Rocks"
+aliases:
+  - "Category:Rocks"
+source: "https://starwars.fandom.com/wiki/Category:Rocks"
+revision: 14581197
+archived: 2026-12-22
+categories:
+  - "[[Category - Substances]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for rocks, which are composed of minerals.
 
-# Rocks
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A5%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (72)
+## Pages in this category (75)
 
 - [[Alasl]]
 - [[Andurite]]
@@ -22,6 +32,8 @@ tags:
 - [[Bodrite]]
 - [[Borlestone]]
 - [[Burnberry stone]]
+- [[Category - Basalts|Category:Basalts]]
+- [[Category - Marbles|Category:Marbles]]
 - [[Corellian love stone]]
 - [[Earth-rock]]
 - [[Exastone]]
@@ -79,6 +91,7 @@ tags:
 - [[Sandstone]]
 - [[Sandstone - Legends|Sandstone/Legends]]
 - [[Serpentine]]
+- [[Skull stone]]
 - [[Tektite]]
 - [[Therangen]]
 - [[Touranian jumping-stone]]

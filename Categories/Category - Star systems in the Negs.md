@@ -1,11 +1,17 @@
 ---
 title: "Category:Star systems in the Negs"
+aliases:
+  - "Category:Star systems in the Negs"
+source: "https://starwars.fandom.com/wiki/Category:Star_systems_in_the_Negs"
+revision: 15106804
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Negs]]"
+  - "[[Category - Star systems by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star systems in the Negs
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

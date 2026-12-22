@@ -1,11 +1,18 @@
 ---
 title: "Category:Xan sector locations"
+aliases:
+  - "Category:Xan sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Xan_sector_locations"
+revision: 14910338
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Xan sector locations
+Locations in the [[Xan sector - Legends|Xan sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

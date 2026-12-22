@@ -1,15 +1,24 @@
 ---
 title: "Category:Crawler and wheeled vehicle models"
+aliases:
+  - "Category:Crawler and wheeled vehicle models"
+source: "https://starwars.fandom.com/wiki/Category:Crawler_and_wheeled_vehicle_models"
+revision: 14131596
+archived: 2026-12-21
+categories:
+  - "[[Category - Ground vehicle models]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Distinct models of [[Crawler (vehicle)|crawlers]] and [[Treadable|treadables]]—vehicles that move via wheels or treads.
 
-# Crawler and wheeled vehicle models
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%A0%E1%83%9D%E1%83%9A%E1%83%94%E1%83%A0%E1%83%98_%E1%83%93%E1%83%90_%E1%83%91%E1%83%9D%E1%83%A0%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A5%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (75)
+## Pages in this category (78)
 
 - [[Agricombine]]
 - [[All-Terrain Roller]]
@@ -22,6 +31,9 @@ tags:
 - [[Autocar]]
 - [[Blaster Cannon]]
 - [[Cargo crawler]]
+- [[Category - Juggernaut variants|Category:Juggernaut variants]]
+- [[Category - Sandcrawler models|Category:Sandcrawler models]]
+- [[Category - Wheelbike models|Category:Wheelbike models]]
 - [[Cold-weather Hailfire Droid]]
 - [[Compact Assault Vehicle - Wheeled PX-10|Compact Assault Vehicle/Wheeled PX-10]]
 - [[Death Watch tank]]

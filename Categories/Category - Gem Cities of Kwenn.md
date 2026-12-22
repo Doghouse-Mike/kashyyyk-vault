@@ -1,11 +1,18 @@
 ---
 title: "Category:Gem Cities of Kwenn"
+aliases:
+  - "Category:Gem Cities of Kwenn"
+source: "https://starwars.fandom.com/wiki/Category:Gem_Cities_of_Kwenn"
+revision: 13228678
+archived: 2026-12-21
+categories:
+  - "[[Category - Islands]]"
+  - "[[Category - Kwenn locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gem Cities of Kwenn
+This category is for the [[Gem Cities of Kwenn]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

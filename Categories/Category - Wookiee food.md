@@ -1,11 +1,22 @@
 ---
 title: "Category:Wookiee food"
+aliases:
+  - "Category:Wookiee food"
+source: "https://starwars.fandom.com/wiki/Category:Wookiee_food"
+revision: 11958530
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by culture]]"
+  - "[[Category - Wookiee culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Wookiee - Legends|Wookiee]] food and beverages.
 
-# Wookiee food
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Comida_wookiee)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

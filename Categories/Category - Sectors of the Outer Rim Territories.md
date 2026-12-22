@@ -1,15 +1,68 @@
 ---
 title: "Category:Sectors of the Outer Rim Territories"
+aliases:
+  - "Category:Sectors of the Outer Rim Territories"
+source: "https://starwars.fandom.com/wiki/Category:Sectors_of_the_Outer_Rim_Territories"
+revision: 15538551
+archived: 2026-12-22
+categories:
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - Sectors by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sector|sectors]] located in the [[Outer Rim Territories]].
 
-# Sectors of the Outer Rim Territories
+\
+Sectors without secondary region = 33
+
+- [[Astal sector - Legends|Astal sector/Legends]]
+- [[Bajic sector - Legends|Bajic sector/Legends]]
+- [[Bakura sector - Legends|Bakura sector/Legends]]
+- [[Bri'ahl sector - Legends|Bri'ahl sector/Legends]]
+- [[Corporate Sector - Legends|Corporate Sector/Legends]]
+- [[Dail sector - Legends|Dail sector/Legends]]
+- [[Elrood sector - Legends|Elrood sector/Legends]]
+- [[Gardaji sector - Legends|Gardaji sector/Legends]]
+- [[Kathol sector - Legends|Kathol sector/Legends]]
+- [[Khuiumin sector - Legends|Khuiumin sector/Legends]]
+- [[Koradin sector - Legends|Koradin sector/Legends]]
+- [[Lol sector - Legends|Lol sector/Legends]]
+- [[Merel sector - Legends|Merel sector/Legends]]
+- [[Minos Cluster - Legends|Minos Cluster/Legends]]
+- [[Pacanth Reach - Legends|Pacanth Reach/Legends]]
+- [[Portmoak sector - Legends|Portmoak sector/Legends]]
+- [[Quence sector - Legends|Quence sector/Legends]]
+- [[Rayter sector - Legends|Rayter sector/Legends]]
+- [[Rseik sector - Legends|Rseik sector/Legends]]
+- [[Samix sector - Legends|Samix sector/Legends]]
+- [[Sarin sector - Legends|Sarin sector/Legends]]
+- [[Skine sector - Legends|Skine sector/Legends]]
+- [[Stensen sector - Legends|Stensen sector/Legends]]
+- [[Sujimis sector - Legends|Sujimis sector/Legends]]
+- [[Tarabba sector - Legends|Tarabba sector/Legends]]
+- [[Thuris sector - Legends|Thuris sector/Legends]]
+- [[Tolonda sector - Legends|Tolonda sector/Legends]]
+- [[Torch Nebula - Legends|Torch Nebula/Legends]]
+- [[Trilon sector - Legends|Trilon sector/Legends]]
+- [[Tunka sector - Legends|Tunka sector/Legends]]
+- [[Varada sector - Legends|Varada sector/Legends]]
+- [[Wazta sector - Legends|Wazta sector/Legends]]
+- [[Zuma sector - Legends|Zuma sector/Legends]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Sektoren_des_%C3%84u%C3%9Feren_Randes)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Sectores_de_los_Territorios_del_Borde_Exterior)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [magyar](https://starwars.fandom.com/hu/wiki/Kateg%C3%B3ria:A_K%C3%BCls%C5%91_Perem_szektorai)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Setores_da_Orla_Exterior)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C4%B1%C5%9F_Halka_B%C3%B6lgeleri_sekt%C3%B6rleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (373)
+## Pages in this category (375)
 
 - [[Abrion sector]]
 - [[Abrion sector - Legends|Abrion sector/Legends]]
@@ -81,6 +134,8 @@ tags:
 - [[Carrion sector - Legends|Carrion sector/Legends]]
 - [[Cassander sector]]
 - [[Cassander sector - Legends|Cassander sector/Legends]]
+- [[Category - Galactic Frontier sectors|Category:Galactic Frontier sectors]]
+- [[Category - Subsectors of the Outer Rim Territories|Category:Subsectors of the Outer Rim Territories]]
 - [[Cegul sector]]
 - [[Cegul sector - Legends|Cegul sector/Legends]]
 - [[Centrality]]

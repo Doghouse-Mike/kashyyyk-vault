@@ -1,11 +1,15 @@
 ---
 title: "Category:Spread barrels"
+aliases:
+  - "Category:Spread barrels"
+source: "https://starwars.fandom.com/wiki/Category:Spread_barrels"
+revision: 15627978
+archived: 2026-12-22
+categories:
+  - "[[Category - Weapon attachments]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Spread barrels
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

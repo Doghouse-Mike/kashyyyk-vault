@@ -1,20 +1,31 @@
 ---
 title: "Category:Bothan Space locations"
+aliases:
+  - "Category:Bothan Space locations"
+source: "https://starwars.fandom.com/wiki/Category:Bothan_Space_locations"
+revision: 14881615
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bothan Space locations
+Locations in [[Bothan Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (46)
+## Pages in this category (49)
 
 - [[Antakaria system]]
 - [[Antakaria system - Legends|Antakaria system/Legends]]
 - [[Both system]]
 - [[Bothawui system]]
+- [[Category - Bothawui system locations|Category:Bothawui system locations]]
+- [[Category - Kothlis system locations|Category:Kothlis system locations]]
+- [[Category - Krant system locations|Category:Krant system locations]]
 - [[Di'tai'ni]]
 - [[Di'tai'ni system]]
 - [[Di'tai'ni system - Legends|Di'tai'ni system/Legends]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Insider 215 articles"
+aliases:
+  - "Category:Star Wars Insider 215 articles"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_215_articles"
+revision: 11894534
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider articles by issue]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Insider 215 articles
+For articles from [[Star Wars Insider 215|*Star Wars Insider* 215]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,23 @@
 ---
 title: "Category:Trandosha locations"
+aliases:
+  - "Category:Trandosha locations"
+source: "https://starwars.fandom.com/wiki/Category:Trandosha_locations"
+revision: 14928349
+archived: 2026-12-22
+categories:
+  - "[[Category - Kashyyyk system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on [[Trandosha - Legends|Trandosha]].
 
-# Trandosha locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Trandosha)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Miejsca_na_Trandoshy)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

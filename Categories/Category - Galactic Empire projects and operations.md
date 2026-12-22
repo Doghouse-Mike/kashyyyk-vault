@@ -1,15 +1,28 @@
 ---
 title: "Category:Galactic Empire projects and operations"
+aliases:
+  - "Category:Galactic Empire projects and operations"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Empire_projects_and_operations"
+revision: 13528809
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Empire]]"
+  - "[[Category - Projects and operations by affiliation]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for projects and programs orchestrated by the [[Galactic Empire]].
 
-# Galactic Empire projects and operations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Proyectos_y_operaciones_del_Imperio_Gal%C3%A1ctico)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%94%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk_proje_ve_operasyonlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (100)
+## Pages in this category (103)
 
 - [[401K]]
 - [[Acolyte Program]]
@@ -19,6 +32,9 @@ tags:
 - [[Bio-hound]]
 - [[Black-Saber]]
 - [[Calamari Project]]
+- [[Category - Imperial Department of Military Research products|Category:Imperial Department of Military Research products]]
+- [[Category - Imperial Security Bureau projects and operations|Category:Imperial Security Bureau projects and operations]]
+- [[Category - Project Starscream|Category:Project Starscream]]
 - [[Class 546 program]]
 - [[Climate disruption array]]
 - [[Cluster-Prism]]

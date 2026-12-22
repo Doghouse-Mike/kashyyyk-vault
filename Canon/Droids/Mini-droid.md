@@ -1,8 +1,8 @@
 ---
 title: "Mini-droid"
 source: "https://starwars.fandom.com/wiki/Mini-droid"
-revision: 15044868
-archived: 2026-12-02
+revision: 15887182
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid classifications]]"
@@ -35,3 +35,7 @@ Mini-droids first appeared in *[[Star Wars - Tales from the Galaxy's Edge|Star W
 ## Notes and references
 
 [^GE-1]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9F%E3%83%8B%EF%BC%9D%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89)

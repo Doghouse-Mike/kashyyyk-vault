@@ -1,17 +1,30 @@
 ---
 title: "Category:Eriaduans"
+aliases:
+  - "Category:Eriaduans"
+source: "https://starwars.fandom.com/wiki/Category:Eriaduans"
+revision: 15568242
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+People living on or native to [[Eriadu - Legends|Eriadu]].
 
-# Eriaduans
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Eriaduanos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%A0%E1%83%98%E1%83%90%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%A8%E3%83%AA%E3%82%A2%E3%83%89%E3%82%A5%E3%82%A2%E3%83%B3)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (49)
+## Pages in this category (50)
 
 - [[Byno Doubton]]
+- [[Category - Tarkin family|Category:Tarkin family]]
 - [[Deppo]]
 - [[Drost Elegin]]
 - [[Eris Harro - Legends|Eris Harro/Legends]]

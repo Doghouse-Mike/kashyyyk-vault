@@ -3,8 +3,8 @@ title: "December 16"
 aliases:
   - "Dec 16"
 source: "https://starwars.fandom.com/wiki/December_16"
-revision: 15693512
-archived: 2026-12-02
+revision: 15898903
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -38,7 +38,7 @@ tags:
 - [[2021]] – [[Doug Robinson]] dies.
 - [[2023]] – *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* wins two Emmy Awards for "Outstanding Editing for a Preschool Animated Program" and "Outstanding Sound Mixing and Sound Editing for a Preschool Animated Program."
 - [[2026]] – 10th anniversary of *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*.
-- 2026 – [[Star Wars (1977) 42|*Star Wars* (1977) 42 *Facsimile Edition*]] to be published.
+- 2026 – [[Star Wars (1977) 42|*Star Wars* (1977) 42 *Facsimile Edition*]] published.
 
 ## Notes and references
 

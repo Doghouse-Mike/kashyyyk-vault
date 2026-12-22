@@ -1,11 +1,24 @@
 ---
 title: "Category:Swokes Swokes"
+aliases:
+  - "Category:Swokes Swokes"
+source: "https://starwars.fandom.com/wiki/Category:Swokes_Swokes"
+revision: 15273230
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Swokes Swokes culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Swokes Swokes - Legends|Swokes Swokes]].
 
-# Swokes Swokes
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Swokes_Swokes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%A3%E1%83%9D%E1%83%99%E1%83%A1_%E1%83%A1%E1%83%A3%E1%83%9D%E1%83%99%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Swokes_Swokes)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

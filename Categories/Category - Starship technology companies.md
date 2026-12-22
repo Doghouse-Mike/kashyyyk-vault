@@ -1,11 +1,17 @@
 ---
 title: "Category:Starship technology companies"
+aliases:
+  - "Category:Starship technology companies"
+source: "https://starwars.fandom.com/wiki/Category:Starship_technology_companies"
+revision: 6076690
+archived: 2026-12-22
+categories:
+  - "[[Category - Technology companies]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starship technology companies
+This category is for companies that produce [[Starship - Legends|starship]] technology or components.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

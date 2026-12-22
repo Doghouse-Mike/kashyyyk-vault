@@ -1,8 +1,8 @@
 ---
 title: "Queluhan Nebula Imperial remnant"
 source: "https://starwars.fandom.com/wiki/Queluhan_Nebula_Imperial_remnant"
-revision: 15716795
-archived: 2026-12-02
+revision: 15897262
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial holdouts]]"
@@ -26,7 +26,7 @@ tags:
 > | Location(s) | [[Queluhan Nebula]][^Lost-Stars-1] |
 > | **Historical information** | |
 > | Formed from | [[Galactic Empire]][^Lost-Stars-1] |
-> | Date founded | Sometime after [[5 ABY]][^GA-2] |
+> | Date founded | Sometime after [[5 ABY]] |
 
 > "*You will be avenged—when the Empire rises again.*"
 >
@@ -44,9 +44,9 @@ In the aftermath of the [[Galactic Civil War]], an organized **[[Imperial holdou
 > ―A news holo a month following the Battle of Jakku
 >
 
-Following the [[Galactic Empire]]'s fragmentation in the aftermath of the [[Battle of Endor]] in [[4 ABY]], brought upon by [[Galactic Emperor]] [[Darth Sidious]]'s [[Death|death]], the Empire became leaderless. This imbalance resulted in a massive power vacuum, leading to a number of [[Warlord|warlords]] seizing control of territories for themselves within a few [[Standard week|weeks]].[^Aftermath-3] [[Grand Vizier]] [[Mas Amedda]] acted as proxy Emperor, but in reality, he held little influence beyond the throneworld of [[Coruscant]]. His reign was troubled from the beginning, with his powers and influence fading as [[Grand Admiral]] [[Rae Sloane]], bestowed unto her by the mysterious [[Fleet Admiral]] [[Gallius Rax]], served as the public face of the Empire while he ruled from behind the scenes. Rax soon did away with her and declared himself *de facto* emperor.[^Life-Debt-4]
+Following the [[Galactic Empire]]'s fragmentation in the aftermath of the [[Battle of Endor]] in [[4 ABY]], brought upon by [[Galactic Emperor]] [[Darth Sidious]]'s [[Death|death]], the Empire became leaderless. This imbalance resulted in a massive power vacuum, leading to a number of [[Warlord|warlords]] seizing control of territories for themselves within a few [[Standard week|weeks]].[^Aftermath-2] [[Grand Vizier]] [[Mas Amedda]] acted as proxy Emperor, but in reality, he held little influence beyond the throneworld of [[Coruscant]]. His reign was troubled from the beginning, with his powers and influence fading as [[Grand Admiral]] [[Rae Sloane]], bestowed unto her by the mysterious [[Fleet Admiral]] [[Gallius Rax]], served as the public face of the Empire while he ruled from behind the scenes. Rax soon did away with her and declared himself *de facto* emperor.[^Life-Debt-3]
 
-Within a [[Standard year|year]] of Endor, Rax had proclaimed himself as [[Counselor to the Empire]] and oversaw the Empire which was decisively defeated by the [[New Republic]] after his death at the [[Battle of Jakku]] in [[5 ABY]], resulting in the end of the war and the Empire signing an armistice called the [[Galactic Concordance|Imperial Instruments of Surrender]], setting the stage to a formal end to hostilities.[^On-the-Front-Lines-5] This was followed by the peace treaty signing of the [[Galactic Concordance]] with the Republic that called for the disbanding of the Galactic Empire, leading to its collapsed, with scattered [[Imperial holdouts|Imperial remnants]] emerging to fill the void in it place.[^Empire-s-End-6]
+Within a [[Standard year|year]] of Endor, Rax had proclaimed himself as [[Counselor to the Empire]] and oversaw the Empire which was decisively defeated by the [[New Republic]] after his death at the [[Battle of Jakku]] in [[5 ABY]], resulting in the end of the war and the Empire signing an armistice called the [[Galactic Concordance|Imperial Instruments of Surrender]], setting the stage to a formal end to hostilities.[^On-the-Front-Lines-4] This was followed by the peace treaty signing of the [[Galactic Concordance]] with the Republic that called for the disbanding of the Galactic Empire, leading to its collapsed, with scattered [[Imperial holdouts|Imperial remnants]] emerging to fill the void in it place.[^Empire-s-End-5]
 
 ### Regrouping
 
@@ -74,11 +74,10 @@ A month after the Battle of Jakku, Randd and several other Imperial officers, in
 ## Notes and references
 
 [^Lost-Stars-1]: *[[Lost Stars]]*
-[^GA-2]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^Aftermath-3]: [[Aftermath (novel)|*Aftermath*]]
-[^Life-Debt-4]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*
-[^On-the-Front-Lines-5]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
-[^Empire-s-End-6]: *[[Aftermath - Empire's End|Aftermath: Empire's End]]*
+[^Aftermath-2]: [[Aftermath (novel)|*Aftermath*]]
+[^Life-Debt-3]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*
+[^On-the-Front-Lines-4]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
+[^Empire-s-End-5]: *[[Aftermath - Empire's End|Aftermath: Empire's End]]*
 
 In other languages
 
@@ -86,4 +85,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Vestige_de_l%27Empire_de_la_N%C3%A9buleuse_Queluhan)
 
 - Related categories:
-- Members of Queluhan Nebula Imperial remnant
+- [[Category - Members of Queluhan Nebula Imperial remnant|Members of Queluhan Nebula Imperial remnant]]

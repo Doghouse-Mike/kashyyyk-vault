@@ -1,8 +1,8 @@
 ---
 title: "Oma Prumba"
 source: "https://starwars.fandom.com/wiki/Oma_Prumba"
-revision: 15046550
-archived: 2026-12-02
+revision: 15897276
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gungans of unspecified race]]"
@@ -27,7 +27,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Gungan Grand Army]][^On-the-Front-Lines-1]<br>• [[Binks' forces]][^On-the-Front-Lines-1] |
 
-**Oma Prumba** was [[Gungan]] who participated in the ground portion of the [[Battle of Naboo]] as a [[Militiagung]] of the [[Gungan Grand Army]].[^On-the-Front-Lines-1] She[^Daniel-Wallace-2] later recounted her memories of the battle using [[Galactic Basic Standard|Basic]]-[[Gunganese]] pidgin.[^On-the-Front-Lines-1]
+**Oma Prumba** was a [[Gungan]] who participated in the ground portion of the [[Battle of Naboo]] as a [[Militiagung]] of the [[Gungan Grand Army]].[^On-the-Front-Lines-1] She[^Daniel-Wallace-2] later recounted her memories of the battle using [[Galactic Basic Standard|Basic]]-[[Gunganese]] pidgin.[^On-the-Front-Lines-1]
 
 ## Sources
 

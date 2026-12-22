@@ -3,9 +3,10 @@ title: "Sensor beacon"
 aliases:
   - "Sensor marker"
 source: "https://starwars.fandom.com/wiki/Sensor_beacon"
-revision: 15818813
-archived: 2026-12-03
+revision: 15895989
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Emplacement sensors]]"
 counterpart: "[[Sensor beacon - Legends]]"

@@ -1,15 +1,26 @@
 ---
 title: "Category:Laser weaponry"
+aliases:
+  - "Category:Laser weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Laser_weaponry"
+revision: 12352048
+archived: 2026-12-22
+categories:
+  - "[[Category - Blaster weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for any weapon that utilizes light amplification
 
-# Laser weaponry
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Armas_l%C3%A1ser)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%90%E1%83%96%E1%83%94%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Lazer_silahlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (60)
+## Pages in this category (62)
 
 - [[Advanced blasters]]
 - [[Asteroid Laser Battery]]
@@ -17,6 +28,8 @@ tags:
 - [[Automatic laser]]
 - [[BL-155 Laser ax]]
 - [[Boring-laser]]
+- [[Category - Laser cannons|Category:Laser cannons]]
+- [[Category - MK 1 superlaser components|Category:MK 1 superlaser components]]
 - [[Class VI automated laser projector]]
 - [[Collimator shaft]]
 - [[Composite beam proton superlaser]]

@@ -1,15 +1,26 @@
 ---
 title: "Category:Battles in 19 BBY"
+aliases:
+  - "Category:Battles in 19 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_19_BBY"
+revision: 14351784
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 19 BBY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles in 19 BBY.
 
-# Battles in 19 BBY
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:19_%E1%83%98%E1%83%91-%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (289)
+## Pages in this category (292)
 
 - [[Ambush at Kestavel]]
 - [[Ambush in the Coruscant system]]
@@ -130,6 +141,7 @@ tags:
 - [[Cleansing of Serenno]]
 - [[Comet Run Day Battle]]
 - [[Conclave on Kessel]]
+- [[Conquest of Skako]]
 - [[Defense of Cato Neimoidia]]
 - [[Defense of Murkhana City]]
 - [[Destruction]]
@@ -179,6 +191,7 @@ tags:
 - [[Invasion of Scipio]]
 - [[Invasion of Tatooine]]
 - [[Invasion of Utapau]]
+- [[Invasion of Utapau - Legends|Invasion of Utapau/Legends]]
 - [[Investigation into the framing of the Jedi]]
 - [[Jedi survivors' last stand]]
 - [[Lioaoin skirmish]]
@@ -250,6 +263,7 @@ tags:
 - [[Rescue of Marg Krim's family]]
 - [[Rescue of Omega]]
 - [[Rescue of Quinlan Vos]]
+- [[Rescue of Sawtooth]]
 - [[Rescue on Arkinnea]]
 - [[Rescue on Ryloth]]
 - [[Rix Road Protest]]

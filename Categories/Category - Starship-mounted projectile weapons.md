@@ -1,11 +1,17 @@
 ---
 title: "Category:Starship-mounted projectile weapons"
+aliases:
+  - "Category:Starship-mounted projectile weapons"
+source: "https://starwars.fandom.com/wiki/Category:Starship-mounted_projectile_weapons"
+revision: 5189783
+archived: 2026-12-22
+categories:
+  - "[[Category - Projectile weaponry by type]]"
+  - "[[Category - Starship weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starship-mounted projectile weapons
+Projectile weaponry, such as [[Railgun - Legends|rail guns]], mounted on starships.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

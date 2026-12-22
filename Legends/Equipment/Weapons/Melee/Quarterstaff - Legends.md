@@ -3,8 +3,8 @@ title: "Quarterstaff/Legends"
 aliases:
   - "Quarterstaff/Legends"
 source: "https://starwars.fandom.com/wiki/Quarterstaff/Legends"
-revision: 15871608
-archived: 2026-12-02
+revision: 15891136
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Staffs]]"
@@ -65,6 +65,7 @@ The quarterstaff was possibly used by an amnesiac [[Revan - Legends|Revan]] on [
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 
 ### Non-canon appearances
 

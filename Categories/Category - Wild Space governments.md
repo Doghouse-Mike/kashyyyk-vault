@@ -1,11 +1,18 @@
 ---
 title: "Category:Wild Space governments"
+aliases:
+  - "Category:Wild Space governments"
+source: "https://starwars.fandom.com/wiki/Category:Wild_Space_governments"
+revision: 14932969
+archived: 2026-12-22
+categories:
+  - "[[Category - Governments by region]]"
+  - "[[Category - Wild Space organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wild Space governments
+This category is for governments in [[Wild Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

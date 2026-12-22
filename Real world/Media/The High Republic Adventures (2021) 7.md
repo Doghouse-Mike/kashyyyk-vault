@@ -1,8 +1,8 @@
 ---
 title: "The High Republic Adventures (2021) 7"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2021)_7"
-revision: 15870300
-archived: 2026-12-03
+revision: 15892243
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -54,7 +54,7 @@ tags:
 
 ### Captivity
 
-[[Farzala Tarabal]] reminisces about how his favourite hero of old, [[Jedi Master]] [[Tal Bota]], faced down entire [[Army|armies]] by himself — at least according to the [[Hologram|holos]] he, [[Lula Mrala-Talisola|Lula Talisola]] and [[Qort]] watched as [[Jedi Initiate|younglings]] when their real-life Masters said they should be studying. According to the stories, Tal Bota was never afraid, not even of [[Death|death]], and when the children imagined their futures as [[Jedi]], they had no fear either. But Farzala now knows that back then, they understood little of [[The galaxy|the galaxy]]. He and [[Pilot|pilot]] [[Leox Gyasi]] have been locked in a dungeon in [[Bilbousa]] on [[Nal Hutta]] for at least a [[Standard day|day]], Farzala having lost track of [[Time|time]]. Qort and the others were onboard their [[Starship|starship]], but something must have gone wrong since it attacked the [[Hutt]] [[Skarabda the Hutt's palace|palace]] while Farzala and Leox were in the middle of [[Mission to Bilbousa|peace talks]]. Farzala's Master, [[Obratuk Glii]], is with them, but in some kind of hibernation, leaving Farzala alone.
+[[Farzala Tarabal]] reminisces about how his favourite hero of old, [[Jedi Master]] [[Tal Bota]], faced down entire [[Army|armies]] by himself — at least according to the [[Holodrama|holos]] he, [[Lula Mrala-Talisola|Lula Talisola]] and [[Qort]] watched as [[Jedi Initiate|younglings]] when their real-life Masters said they should be studying. According to the stories, Tal Bota was never afraid, not even of [[Death|death]], and when the children imagined their futures as [[Jedi]], they had no fear either. But Farzala now knows that back then, they understood little of [[The galaxy|the galaxy]]. He and [[Pilot|pilot]] [[Leox Gyasi]] have been locked in a dungeon in [[Bilbousa]] on [[Nal Hutta]] for at least a [[Standard day|day]], Farzala having lost track of [[Time|time]]. Qort and the others were onboard their [[Starship|starship]], but something must have gone wrong since it attacked the [[Hutt]] [[Skarabda the Hutt's palace|palace]] while Farzala and Leox were in the middle of [[Mission to Bilbousa|peace talks]]. Farzala's Master, [[Obratuk Glii]], is with them, but in some kind of hibernation, leaving Farzala alone.
 
 Below the cage he's locked inside, Farzala can sense something, several somethings, lurking in the dark, and he feels their hunger and viciousness. Sometimes he hears them rustling and gnashing their [[Tooth|teeth]], and he is afraid. And this troubles him, because Jedi are not supposed to be afraid. Over the past [[Standard month|months]], many Jedi have gone missing or been killed fighting the [[Nihil]] and [[Drengir]]: [[Jora Malli]] and [[Rah Barocci]] dead, [[Grand Master]] [[Yoda]] and Master [[Loden Greatstorm]] both vanished without a trace. Loden is thought to be dead, but no one knows what's happened to Yoda. All Farzala knows is that he misses them, especially Yoda. He realizes he should be turning to his memories of the Masters for guidance, not a [[Holodrama|holodrama]], and remembers that he once asked his own master about fear. Elsewhere and elsewhen, the [[Parwan]] Jedi Master Obratuk Glii notes that his apprentice has told him he is afraid, and tells Farzala that fear is not the enemy, leaving Farzala confused.
 

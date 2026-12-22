@@ -3,8 +3,8 @@ title: "April"
 aliases:
   - "Apr"
 source: "https://starwars.fandom.com/wiki/April"
-revision: 15874358
-archived: 2026-12-02
+revision: 15901720
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -18,6 +18,7 @@ tags:
 - **[[April 1|Apr 1]]** – [[Troy Baker]] is born in 1976.
 - **Apr 1** – [[David Oyelowo]] is born in 1976.
 - **Apr 1** – [[Matt Lanter]] is born in 1983.
+- **Apr 1** – [[Vonda N. McIntyre]] dies in 2019.[^Vonda-N-McIntyre-1]
 - **[[April 2|Apr 2]]** – [[Alec Guinness]] is born in 1914.
 - **Apr 2** – [[Linda Hunt]] is born in 1945.
 - **Apr 2** – [[Simon Farnaby]] is born in 1973.
@@ -26,7 +27,7 @@ tags:
 - **[[April 3|Apr 3]]** – [[Ben Mendelsohn]] is born in 1969.
 - **Apr 3** – [[Erik Bauersfeld]] dies in 2016.
 - **Apr 3** – [[Don Francks]] dies in 2016.
-- **[[April 4|Apr 4]]** – [[Carmine Infantino]] dies in 2013.[^Carmine-Infantino-1]
+- **[[April 4|Apr 4]]** – [[Carmine Infantino]] dies in 2013.[^Carmine-Infantino-2]
 - **[[April 5|Apr 5]]** – [[A. C. Crispin]] is born in 1950.
 - **Apr 5** – [[Tasia Valenza]] is born in 1967.
 - **Apr 5** – [[Tom Hodges|Thomas Hodges]] is born in 1972.
@@ -37,16 +38,17 @@ tags:
 - **[[April 7|Apr 7]]** – [[Stan Winston]] is born in 1946.
 - **Apr 7** – [[Don Bies]] is born in 1961.
 - **Apr 7** – [[Lesleh Donaldson]] is born in 1964.
-- **[[April 8|Apr 8]]** – [[John Madden]] is born in 1949.
+- **[[April 8|Apr 8]]** – [[John Madden]] is born in 1949.[^John-Madden-3]
 - **Apr 8** – [[Katee Sackhoff]] is born in 1980.
 - **Apr 8** – [[Shelby Young]] is born in 1992.
 - **Apr 8** – [[Alfredo Alcala]] dies in 2000.
+- **Apr 8** – [[Nicky Katt]] dies in 2025.[^Nicky-Katt-4]
 - **[[April 10|Apr 10]]** – [[Max von Sydow]] is born in 1929.
 - **Apr 10** – [[Peter Bernstein]] is born in 1951.
 - **Apr 10** – [[Peter MacNicol]] is born in 1954.
 - **Apr 10** – [[Jamie Chung]] is born in 1983.
 - **Apr 10** – [[Daisy Ridley]] is born in 1992.
-- **[[April 11|Apr 11]]** – [[Greg Keyes]] is born in 1963.
+- **[[April 11|Apr 11]]** – [[Greg Keyes]] is born in 1963.[^Greg-Keyes-5]
 - **[[April 12|Apr 12]]** – [[Gilbert Taylor]] is born in 1914.
 - **Apr 12** – [[Benton Jew]] is born in 1964.
 - **[[April 13|Apr 13]]** – [[Ron Perlman]] is born in 1950.
@@ -67,7 +69,7 @@ tags:
 - **[[April 19|Apr 19]]** – [[Tim Curry]] is born in 1946.
 - **Apr 19** – [[Hayden Christensen]] is born in 1981.
 - **[[April 20|Apr 20]]** – [[George Takei]] is born in 1937.
-- **Apr 20** – [[John Ostrander]] is born in 1949.
+- **Apr 20** – [[John Ostrander]] is born in 1949.[^John-Ostrander-6]
 - **Apr 20** – [[Andy Serkis]] is born in 1964.
 - **Apr 20** – [[Eric Lopez]] is born in 1978.
 - **Apr 20** – [[Alex McCrindle]] dies in 1990.
@@ -90,6 +92,7 @@ tags:
 - **Apr 26** – [[Andrew Secombe]] is born in 1953.
 - **Apr 26** – [[Koo Stark]] is born in 1956.
 - **[[April 27|Apr 27]]** – [[Rob Coleman]] is born in 1964.
+- **Apr 27** – [[Lizzo]] is born in 1988.[^Lizzo-7]
 - **Apr 27** – [[George Alec Effinger]] dies in 2002.
 - **Apr 27** – [[Kyriana Kratter]] is born in 2010.
 - **[[April 28|Apr 28]]** – [[Steve Blum|Steven Jay Blum]] is born in 1965.
@@ -97,6 +100,7 @@ tags:
 - **Apr 29** – [[Fares Fares]] is born in 1973.
 - **Apr 29** – [[John Berkey]] dies in 2008.
 - **[[April 30|Apr 30]]** – [[Phil Brown]] is born in 1916.
+- **Apr 30** – [[Perry King]] is born in 1948.[^Perry-King-8]
 - **April ??** – [[Garfield Reeves-Stevens]] is born in 1953.
 - **April ??** – [[Jim Novak]] dies in 2018.
 
@@ -235,7 +239,14 @@ tags:
 
 ## Notes and references
 
-[^Carmine-Infantino-1]: [IN MEMORIAM: Carmine Infantino](https://bigshinyrobot.com/comics/in-memoriam-carmine-infantino/) by Josh Mayfield on Big Shiny Robot ([[April 4]], [[2013]]) ([backup link](https://ghostarchive.org/archive/ZJc25))
+[^Vonda-N-McIntyre-1]: [Vonda N McIntyre obituary](https://www.theguardian.com/books/2019/apr/04/vonda-mcintyre-obituary) by Steve Holland on [*The Guardian*](https://en.wikipedia.org/wiki/The_Guardian) ([[April 4]], [[2019]]) ([backup link](https://web.archive.org/web/20260308041411/https://www.theguardian.com/books/2019/apr/04/vonda-mcintyre-obituary))
+[^Carmine-Infantino-2]: [IN MEMORIAM: Carmine Infantino](https://bigshinyrobot.com/comics/in-memoriam-carmine-infantino/) by Josh Mayfield on Big Shiny Robot ([[April 4]], [[2013]]) ([backup link](https://ghostarchive.org/archive/ZJc25))
+[^John-Madden-3]: [John Madden Biography](https://web.archive.org/web/20140406152815/http://www.biography.com/people/john-madden-9542139#awesm=~oGAMXlh0vx3lJR) on [*Biography*](https://en.wikipedia.org/wiki/Biography_(TV_program%29#Biography.com) ([original page](http://www.biography.com/people/john-madden-9542139#awesm=~oGAMXlh0vx3lJR) now obsolete)
+[^Nicky-Katt-4]: [Nicky Katt, Actor in 'Boston Public,' 'Dazed and Confused,' Dies at 54](https://variety.com/2025/film/news/nicky-katt-dead-boston-public-1236368189) by Pat Saperstein on [*Variety*](https://en.wikipedia.org/wiki/Variety_(magazine%29) ([[April 12]], [[2025]]) ([backup link](https://web.archive.org/web/20250725184204/https://variety.com/2025/film/news/nicky-katt-dead-boston-public-1236368189))
+[^Greg-Keyes-5]: [Keyes, Greg 1963—](https://www.encyclopedia.com/arts/educational-magazines/keyes-greg-1963) on [Encyclopedia.com](https://en.wikipedia.org/wiki/Encyclopedia.com) ([backup link](https://web.archive.org/web/20251117162445/https://www.encyclopedia.com/arts/educational-magazines/keyes-greg-1963))
+[^John-Ostrander-6]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^Lizzo-7]: [Lizzo: All I knew was mainstream and 'hood](https://web.archive.org/web/20140301040210/http://blogs.citypages.com/gimmenoise/2013/12/lizzo_interview.php) by Reed Fischer on *[City Pages](https://en.wikipedia.org/wiki/City_Pages)* ([[December 27]], [[2013]]) ([original page](http://blogs.citypages.com/gimmenoise/2013/12/lizzo_interview.php) now obsolete)
+[^Perry-King-8]: [Perry King](https://classes.stellaadler.com/profiles/perry-king/) on [Stella Adler Studio of Acting](https://en.wikipedia.org/wiki/Stella_Adler_Studio_of_Acting) ([backup link](https://web.archive.org/web/20250208101723/https://classes.stellaadler.com/profiles/perry-king/))
 
 In other languages
 

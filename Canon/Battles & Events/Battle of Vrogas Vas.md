@@ -1,8 +1,8 @@
 ---
 title: "Battle of Vrogas Vas"
 source: "https://starwars.fandom.com/wiki/Battle_of_Vrogas_Vas"
-revision: 15815494
-archived: 2026-12-02
+revision: 15904698
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 0 ABY]]"
   - "[[Category - Battles in the Sujimis sector]]"
@@ -173,9 +173,9 @@ Following the battle, Princess Leia transferred Dr Aphra aboard the rebel ally [
 > ―Poe Dameron, in *The Rebel Files*
 >
 
-In [[28 ABY]],[^Bloodline-date-15] Organa's bravery at the battle was mentioned by [[New Republic]] [[Senator|senator]] [[Varish Vicly]] in a [[New Republic Senate]] session during Organa's campaign to become [[First Senator]].[^Bloodline-16]
+Thanks to the damage Vader dealt to Blue Squadron during the battle, the Alliance needed to take time to build the unit back up, leading to surviving Blue Squadron pilots, such as [[Barion Raner]], making use of [[RZ-1 A-wing interceptor|RZ-1 A-wing interceptors]] until the squadron's more usual starfighters were available again. Raner, for example, normally flew an X-wing but had to make due with an A-wing for the time being as part of the rebuild. Raner himself had not been present at Vrogas Vas and believed he would not have survived if he had been. It was in the post-Vogras Vas rebuilding period that Blue Squadron carried out the attack on the Elliirad system platform.[^StarPilots-15]
 
-At some point after the battle, [[Resistance pilot]] [[Poe Dameron]] read reports of the battle and noted in *[[The Rebel Files]]* that no pilot, including himself, should ever be as skilled as Vader had been during the battle.[^Rebel-Files-14]
+In [[28 ABY]],[^Bloodline-date-16] Organa's bravery at the battle was mentioned by [[New Republic]] [[Senator|senator]] [[Varish Vicly]] in a [[New Republic Senate]] session during Organa's campaign to become [[First Senator]].[^Bloodline-17] [[Resistance pilot]] [[Poe Dameron]] read reports of the battle and noted in *[[The Rebel Files]]* that no pilot, including himself, should ever be as skilled as Vader had been during the battle.[^Rebel-Files-14]
 
 ## Appearances
 
@@ -241,6 +241,7 @@ At some point after the battle, [[Resistance pilot]] [[Poe Dameron]] read report
 - *[[Star Wars - The Secrets of the Bounty Hunters|Star Wars: The Secrets of the Bounty Hunters]]* (Indirect mention only)
 - *[[Star Wars - Timelines|Star Wars: Timelines]]*
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 
 ## Notes and references
 
@@ -258,8 +259,9 @@ At some point after the battle, [[Resistance pilot]] [[Poe Dameron]] read report
 [^Star-Wars-2-12]: [[Star Wars (2015) 2|*Star Wars* (2015) 2]]
 [^Star-Wars-20-13]: [[Star Wars (2015) 19|*Star Wars* (2015) 19]]
 [^Rebel-Files-14]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
-[^Bloodline-date-15]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/652893780236988420)): "So excited to have @claudiagray writing a #StarWars novel with us. SW: New Republic: Bloodline coming 2016. Set 6 years before TFA." (screenshot) establishes that the events of [[Bloodline (novel)|*Bloodline*]] take place six [[Standard year|years]] before the events of [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the events of *The Force Awakens* to [[34 ABY]], so *Bloodline* must take place in [[28 ABY]].
-[^Bloodline-16]: [[Bloodline (novel)|*Bloodline*]]
+[^StarPilots-15]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^Bloodline-date-16]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/652893780236988420)): "So excited to have @claudiagray writing a #StarWars novel with us. SW: New Republic: Bloodline coming 2016. Set 6 years before TFA." (screenshot) establishes that the events of [[Bloodline (novel)|*Bloodline*]] take place six [[Standard year|years]] before the events of [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the events of *The Force Awakens* to [[34 ABY]], so *Bloodline* must take place in [[28 ABY]].
+[^Bloodline-17]: [[Bloodline (novel)|*Bloodline*]]
 
 \
 

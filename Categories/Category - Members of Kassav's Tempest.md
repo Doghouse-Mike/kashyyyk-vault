@@ -1,11 +1,16 @@
 ---
 title: "Category:Members of Kassav's Tempest"
+aliases:
+  - "Category:Members of Kassav's Tempest"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_Kassav's_Tempest"
+revision: 13512021
+archived: 2026-12-22
+categories:
+  - "[[Category - Nihil members]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of Kassav's Tempest
+This category is for members of [[Kassav's Tempest]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

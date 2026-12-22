@@ -4,8 +4,8 @@ aliases:
   - "Grogu and Dust Bunnies"
   - "Zen - Grogu and Dust Bunnies"
 source: "https://starwars.fandom.com/wiki/Zen_–_Grogu_and_Dust_Bunnies"
-revision: 15869965
-archived: 2026-12-03
+revision: 15889318
+archived: 2026-12-21
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -95,14 +95,14 @@ Miscellanea
 
 ## Notes and references
 
-[^Twitter-1]: [[Star Wars]] ([@StarWars](https://twitter.com/StarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/StarWars/status/1591219227033313285)): "Zen - Grogu and Dust Bunnies, a hand-drawn animated Original short by Studio Ghibli. Streaming tomorrow on @DisneyPlus." (**[backup link](https://web.archive.org/web/20221112001843/https://twitter.com/StarWars/status/1591219227033313285)**)
+[^Twitter-1]: [[Star Wars]] ([@StarWars](https://twitter.com/StarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/StarWars/status/1591219227033313285)): "Zen - Grogu and Dust Bunnies, a hand-drawn animated Original short by Studio Ghibli. Streaming tomorrow on @DisneyPlus." ([backup link](https://web.archive.org/web/20221112001843/https://twitter.com/StarWars/status/1591219227033313285))
 [^Date-2]: "Zen – Grogu and Dust Bunnies" features [[Din Grogu|Grogu]], who is fifty during "[[Chapter 1 - The Mandalorian|Chapter 1: The Mandalorian]]," which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[9 ABY]]. Therefore, Grogu must have been born around [[41 BBY]], and "Zen – Grogu and Dust Bunnies" must take place during or after 41 [['ABY-BBY' dating system|BBY]].
-[^Italy-3]: [[Disney+]] IT ([@DisneyPlusIT](https://twitter.com/DisneyPlusIT)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DisneyPlusIT/status/1587822260865343488)) (screenshot) (content now obsolete)
+[^Italy-3]: [[Disney+]] IT ([@DisneyPlusIT](https://twitter.com/DisneyPlusIT)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DisneyPlusIT/status/1587822260865343488)) (content obsolete and backup link not available)
 
 ## External links
 
 - [Zen – Grogu and Dust Bunnies](https://www.disneyplus.com/movies/zen-grogu-and-dust-bunnies/60dQ5gjIKzUB) on [[Disney+]] ([backup link](https://web.archive.org/web/20221112213432/https://www.disneyplus.com/movies/zen-grogu-and-dust-bunnies/60dQ5gjIKzUB))
-- [[Star Wars]] ([@StarWars](https://twitter.com/StarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/StarWars/status/1591219227033313285)): "Zen - Grogu and Dust Bunnies, a hand-drawn animated Original short by Studio Ghibli. Streaming tomorrow on @DisneyPlus." (**[backup link](https://web.archive.org/web/20221112001843/https://twitter.com/StarWars/status/1591219227033313285)**)
+- [[Star Wars]] ([@StarWars](https://twitter.com/StarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/StarWars/status/1591219227033313285)): "Zen - Grogu and Dust Bunnies, a hand-drawn animated Original short by Studio Ghibli. Streaming tomorrow on @DisneyPlus." ([backup link](https://web.archive.org/web/20221112001843/https://twitter.com/StarWars/status/1591219227033313285))
 
 In other languages
 

@@ -1,15 +1,28 @@
 ---
 title: "Category:Casinos"
+aliases:
+  - "Category:Casinos"
+source: "https://starwars.fandom.com/wiki/Category:Casinos"
+revision: 11951335
+archived: 2026-12-21
+categories:
+  - "[[Category - Commercial buildings]]"
+  - "[[Category - Companies by type]]"
+  - "[[Category - Gaming]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Casino - Legends|casinos]] and other [[Gambling - Legends|gambling]] establishments.
 
-# Casinos
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Kasinos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A0%E1%83%98%E1%83%9C%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (181)
+## Pages in this category (183)
 
 - [[Ace of Sabres]]
 - [[Aerie Casino]]
@@ -29,6 +42,8 @@ tags:
 - [[Casino Line]]
 - [[Casino Royale]]
 - [[Castle Bocce]]
+- [[Category - Casino ships|Category:Casino ships]]
+- [[Category - Sabacc parlors|Category:Sabacc parlors]]
 - [[Chabak's]]
 - [[Chance Castle]]
 - [[Chance Cube]]

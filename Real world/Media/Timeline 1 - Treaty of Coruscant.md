@@ -4,8 +4,8 @@ aliases:
   - "Timeline 1: Treaty of Coruscant"
   - "Timeline 1"
 source: "https://starwars.fandom.com/wiki/Timeline_1:_Treaty_of_Coruscant"
-revision: 14748319
-archived: 2026-12-03
+revision: 15904953
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 miscellaneous releases]]"
   - "[[Category - Galactic Timeline]]"
@@ -80,7 +80,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Jedi apparel - Legends\|Jedi apparel]] (Appears in hologram) - [[Sith apparel]] (Appears in hologram) - [[Standard decade - Legends\|Standard decade]] - [[Star system - Legends\|Star system]] - [[The Force - Legends\|The Force]] (Mentioned only) |
+| - [[Jedi apparel - Legends\|Jedi apparel]] (Appears in hologram) - [[Old Republic symbol - Legends\|Old Republic symbol]] (First appearance) - [[Sith apparel]] (Appears in hologram) - [[Standard decade - Legends\|Standard decade]] - [[Star system - Legends\|Star system]] - [[The Force - Legends\|The Force]] (Mentioned only) |
 | --- |
 
 ## Sources

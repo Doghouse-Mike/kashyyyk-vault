@@ -1,21 +1,32 @@
 ---
 title: "Category:Mobquet Swoops and Speeders products"
+aliases:
+  - "Category:Mobquet Swoops and Speeders products"
+source: "https://starwars.fandom.com/wiki/Category:Mobquet_Swoops_and_Speeders_products"
+revision: 14538523
+archived: 2026-12-22
+categories:
+  - "[[Category - Tagge Company products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Mobquet Swoops and Speeders - Legends|Mobquet Swoops and Speeders]].
 
-# Mobquet Swoops and Speeders products
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Productos_de_Swoops_y_Speeders_Mobquet)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%91%E1%83%99%E1%83%94%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%95%E1%83%A3%E1%83%9E%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%93%E1%83%90_%E1%83%A1%E1%83%9E%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (46)
+## Pages in this category (47)
 
 - [[A-1 Deluxe Floater - Legends|A-1 Deluxe Floater/Legends]]
 - [[Asteroid-3 Swoop Racer]]
 - [[AV-21 Landspeeder]]
 - [[C - L-22 Karozzin|C/L-22 Karozzin]]
 - [[C - L-82 landspeeder|C/L-82 landspeeder]]
+- [[Category - MB-C1 medium transports|Category:MB-C1 medium transports]]
 - [[Corona Limited]]
 - [[CS-1 cargo sled]]
 - [[Flare-P swoop]]
@@ -23,7 +34,7 @@ tags:
 - [[Flare-S swoop - Legends|Flare-S swoop/Legends]]
 - [[G-12 repulsortaxi]]
 - [[L-22AVA power core engine]]
-- [[M-335]]
+- [[M-335 landspeeder]]
 - [[M-350 landspeeder]]
 - [[M-68 landspeeder]]
 - [[Mb-C1 class]]

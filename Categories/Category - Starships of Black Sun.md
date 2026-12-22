@@ -1,11 +1,23 @@
 ---
 title: "Category:Starships of Black Sun"
+aliases:
+  - "Category:Starships of Black Sun"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_Black_Sun"
+revision: 14119624
+archived: 2026-12-22
+categories:
+  - "[[Category - Black Sun]]"
+  - "[[Category - Criminal starships]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starships used by the criminal organization [[Black Sun - Legends|Black Sun]].
 
-# Starships of Black Sun
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kara_G%C3%BCne%C5%9F_uzay_ara%C3%A7lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

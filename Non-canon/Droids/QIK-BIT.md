@@ -1,8 +1,8 @@
 ---
 title: "QIK-BIT"
 source: "https://starwars.fandom.com/wiki/QIK-BIT"
-revision: 15826162
-archived: 2026-12-02
+revision: 15901682
+archived: 2026-12-21
 categories:
   - "[[Category - Astromech droid models]]"
   - "[[Category - Junk droids]]"
@@ -15,6 +15,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] QIK-BIT
+> ![QIK-BIT-DroidTycoon|250](https://static.wikia.nocookie.net/starwars/images/a/a4/QIK-BIT-DroidTycoon.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |

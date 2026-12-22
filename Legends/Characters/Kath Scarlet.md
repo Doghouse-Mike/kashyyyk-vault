@@ -1,8 +1,8 @@
 ---
 title: "Kath Scarlet"
 source: "https://starwars.fandom.com/wiki/Kath_Scarlet"
-revision: 15774118
-archived: 2026-12-02
+revision: 15890281
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -69,7 +69,7 @@ Around the same [[Time - Legends|time]], the Binayre Pirates learned of a [[Spac
 
 Scarlet's *Firespray* ambushing a lone Z-95 Headhunter
 
-Kath Scarlet was a cunning pirate whose favorite trick was to hide her vessel among asteroids to take ships unaware[^SOC-PT-7] and who did not hesitate to attack an unarmed vessel.[^TNR-KS-4] Most pilots preferred to trail targets at a short distance, allowing them to fire while staying out of their target's own firing arc. Scarlet, however, to overshoot her opponents in an opening tilt and use a series of unpredictable, low-speed maneuvers to get into firing position and catch them off-guard. She was sometimes known to use a [[Koiogran turn]] to move directly in front of her adversary and rely on her own skills to fire before her enemy.[^FFG-9] After disabling a target she would board it and give the crew one chance to surrender their cargo to her, but was willing to kill if necessary.[^DS-2] She would also pursue targets of a personal interest, seeking to capture the Z-95 Headhunter *Dire Hound* after taking a liking to its uprated [[2b fission engine|2b fission engines]] and bubble canopy.[^LS-3] Under her leadership, the Binayre Pirates were well-armed and organized. However, Scarlet put her own wellbeing ahead of her crew's, fleeing a fight with Imperial forces while leaving several of her crew behind to be captured. She was often sarcastic when addressing her victims and even winked at the Imperials when fleeing their shuttle.[^DS-2] Scarlet was typically clad in a [[Flight suit - Legends|flight suit]] and carried a heavy blaster pistol.[^LS-3]
+Kath Scarlet was a cunning pirate whose favorite trick was to hide her vessel among asteroids to take ships unaware[^SOC-PT-7] and who did not hesitate to attack an unarmed vessel.[^TNR-KS-4] Most pilots preferred to trail targets at a short distance, allowing them to fire while staying out of their target's own firing arc. Scarlet, however, to overshoot her opponents in an opening tilt and use a series of unpredictable, low-speed maneuvers to get into firing position and catch them off-guard. She was sometimes known to use a [[Koiogran turn - Legends|Koiogran turn]] to move directly in front of her adversary and rely on her own skills to fire before her enemy.[^FFG-9] After disabling a target she would board it and give the crew one chance to surrender their cargo to her, but was willing to kill if necessary.[^DS-2] She would also pursue targets of a personal interest, seeking to capture the Z-95 Headhunter *Dire Hound* after taking a liking to its uprated [[2b fission engine|2b fission engines]] and bubble canopy.[^LS-3] Under her leadership, the Binayre Pirates were well-armed and organized. However, Scarlet put her own wellbeing ahead of her crew's, fleeing a fight with Imperial forces while leaving several of her crew behind to be captured. She was often sarcastic when addressing her victims and even winked at the Imperials when fleeing their shuttle.[^DS-2] Scarlet was typically clad in a [[Flight suit - Legends|flight suit]] and carried a heavy blaster pistol.[^LS-3]
 
 ## Behind the scenes
 

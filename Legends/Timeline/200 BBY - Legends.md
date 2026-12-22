@@ -3,8 +3,8 @@ title: "200 BBY/Legends"
 aliases:
   - "200 BBY/Legends"
 source: "https://starwars.fandom.com/wiki/200_BBY/Legends"
-revision: 15755232
-archived: 2026-12-02
+revision: 15886641
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Years in the Great Peace of the Republic era]]"
@@ -38,7 +38,7 @@ The following events took place in **200 [[Galactic Standard Calendar|BBY]]**.
 - The star [[Carosi]] dies, destroying the innermost five planets in the [[Carosus system]].
 - [[Yperio Baobab]] creates [[Bab-Prime]], precursor to [[Bab-Neo]] and modern-day [[Binary - Legends|droidspeak]].
 - [[Memory wipe - Legends|Memory wipes]] become common [[Droid - Legends|droid]] maintenance following a personality virus unleashed by a member of the [[Baobab Merchant Fleet]].
-- The [[Tiercam Dam]] is built on [[Duro - Legends|Duro]].
+- The [[Tiercan Dam]] is built on [[Duro - Legends|Duro]].
 - [[Dressel - Legends|Dressel]] is discovered by [[Bothan - Legends|Bothan]] scouts of the [[Clan Askar]].
 - The [[Jedi - Legends|Jedi]] noticed that [[The Force - Legends|the Force]] had begun to "flux", and feared that the [[Dark side of the Force - Legends|dark side]] was growing again.[^NEC-7][^Labyrinth-of-Evil-8]
 - The [[Tagge Company - Legends|Tagge Company]] is founded when [[Crime lord - Legends|crime lord]] [[Tarzen Tagge]] uses his fleet of [[Freighter - Legends|freighters]] to provide aid to a part of [[Tepasi - Legends|Tepasi]] devastated by a series of [[Groundquake - Legends|groundquakes]].[^GoI120-1]

@@ -5,8 +5,8 @@ aliases:
   - "BTL-S3 Y-wing"
   - "Y-wing double-seat"
 source: "https://starwars.fandom.com/wiki/BTL-S3_Y-wing_starfighter/Legends"
-revision: 15796490
-archived: 2026-12-02
+revision: 15892419
+archived: 2026-12-21
 categories:
   - "[[Category - BTL Y-wing starfighter models]]"
   - "[[Category - Heavy assault starfighter classes]]"
@@ -29,7 +29,7 @@ affiliation:
 type: "Assault starfighter"
 manufacturer:
   - "[[Koensayr Manufacturing - Legends]]"
-cost: "135,000 credits (new), 65,000 (used)"
+cost: "135,000 credits (new); 80,000 credits; 65,000 (used)"
 length: "16 meters"
 acceleration: "2,700 G"
 atmo_speed: "1000 km/h"
@@ -71,9 +71,9 @@ tags:
 > | Line | [[BTL Y-wing starfighter - Legends\|BTL Y-wing starfighter]] |
 > | Model | BTL-S3 Y-wing starfighter |
 > | Type | Assault [[Starfighter - Legends\|starfighter]] |
-> | Cost | 135,000 [[Galactic Credit Standard - Legends\|credits]] (new), 65,000 (used)[^RAS-1] |
+> | Cost | • 135,000 [[Galactic Credit Standard - Legends\|credits]] (new)[^RAS-1]<br>• 80,000 credits[^FDCR-2]<br>• 65,000 (used)[^RAS-1] |
 > | **Technical specifications** | |
-> | Length | 16 meters[^RAS-1][^DB-2] |
+> | Length | 16 meters[^RAS-1][^DB-3] |
 > | Maximum acceleration | 2,700 G |
 > | Maximum atmospheric speed | 1000 km/h[^RAS-1] |
 > | Engine unit(s) | 2 Koensayr [[R200 Ion Jet engine\|R200 ion jet engines]] (rated 250 KTU) |
@@ -93,8 +93,8 @@ tags:
 > | Consumables | 1 week[^RAS-1] |
 > | Other systems | • Koensayr ballistic [[Ejector seat - Legends\|ejection seat]]<br>• Detachable cockpit |
 > | **Usage** | |
-> | Role(s) | • Starfighter<br>• [[Bomber - Legends\|Bomber]][^BFI-guide-3]<br>• Escort<br>• Scout<br>• Courier<br>• [[Shuttle - Legends\|Shuttle]] |
-> | Affiliation | • [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^SWG-JtL-4][^BFI-5]<br>• [[Alliance of Free Planets]]<br>• [[Cloak (pirates)\|Cloak]][^SWG-DCFD-6]<br>• [[Hidden Daggers]][^SWG-HDPQP-7]<br>• [[Lok Revenants - Legends\|Lok Revenants]][^SWG-JtL-4]<br>• [[New Republic - Legends\|New Republic]][^X-Empire-8]<br>• [[Ni'lyahin Smugglers]][^SWG-YS-9]<br>• [[Galactic Federation of Free Alliances]]<br>• [[Pirate - Legends\|Pirates]]<br>• [[Polard Manfred]]'s [[Mercenary - Legends\|mercenaries]][^SWG-CPM-10]<br>• [[Kota's Militia]] |
+> | Role(s) | • Starfighter<br>• [[Bomber - Legends\|Bomber]][^BFI-guide-4]<br>• Escort<br>• Scout<br>• Courier<br>• [[Shuttle - Legends\|Shuttle]] |
+> | Affiliation | • [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^SWG-JtL-5][^BFI-6]<br>• [[Alliance of Free Planets]]<br>• [[Cloak (pirates)\|Cloak]][^SWG-DCFD-7]<br>• [[Hidden Daggers]][^SWG-HDPQP-8]<br>• [[Lok Revenants - Legends\|Lok Revenants]][^SWG-JtL-5]<br>• [[New Republic - Legends\|New Republic]][^X-Empire-9]<br>• [[Ni'lyahin Smugglers]][^SWG-YS-10]<br>• [[Galactic Federation of Free Alliances]]<br>• [[Pirate - Legends\|Pirates]]<br>• [[Polard Manfred]]'s [[Mercenary - Legends\|mercenaries]][^SWG-CPM-11]<br>• [[Kota's Militia]] |
 
 > "*The Koensayr BTL-S3 Y-wing attack starfighter, long the staple of the Alliance Fighter Corps. The all-purpose craft has proved its worth as a fighter and \[...\] a bomber noted for its precision.*"
 >
@@ -110,9 +110,9 @@ The **BTL-S3 Y-wing starfighter** was a variant configuration of the [[BTL Y-win
 > ―Soontir Fel
 >
 
-The BTL-S3 was the most common Y-wing configuration.[^The-Essential-Guide-to-Vehicles-and-Vessels-11] A two-man strike [[Starfighter - Legends|starfighter]], the first crew member [[Pilot - Legends|piloted]] the craft, while the second acted as a [[Gunner - Legends|gunner]] and controlled the two swivel-mounted [[Ion cannon - Legends|ion cannons]], located right on top of the cockpit.[^Star-Wars-Sourcebook-12][^RAS-1]
+The BTL-S3 was the most common Y-wing configuration.[^The-Essential-Guide-to-Vehicles-and-Vessels-12] A two-man strike [[Starfighter - Legends|starfighter]], the first crew member [[Pilot - Legends|piloted]] the craft, while the second acted as a [[Gunner - Legends|gunner]] and controlled the two swivel-mounted [[Ion cannon - Legends|ion cannons]], located right on top of the cockpit.[^Star-Wars-Sourcebook-13][^RAS-1]
 
-Many Y-wings of this variant were [[BTL-S3B Y-wing starfighter|modified]] with defensive rapid-fire [[Blaster - Legends|blaster]] turrets replacing the ion cannon turret, and [[Particle beam cannon|particle cannons]] instead of the dual [[Laser cannon - Legends|laser cannons]] on the nose.[^BFII-13] These Y-wings were used as heavy [[Capital ship - Legends|capital ship]] destroyers, and were eventually phased out by the new [[A - SF-01 B-wing starfighter - Legends|B-wing starfighters]].
+Many Y-wings of this variant were [[BTL-S3B Y-wing starfighter|modified]] with defensive rapid-fire [[Blaster - Legends|blaster]] turrets replacing the ion cannon turret, and [[Particle beam cannon|particle cannons]] instead of the dual [[Laser cannon - Legends|laser cannons]] on the nose.[^BFII-14] These Y-wings were used as heavy [[Capital ship - Legends|capital ship]] destroyers, and were eventually phased out by the new [[A - SF-01 B-wing starfighter - Legends|B-wing starfighters]].
 
 ## History
 
@@ -123,17 +123,17 @@ Many Y-wings of this variant were [[BTL-S3B Y-wing starfighter|modified]] with d
 
 An S3 cockpit module detaches from the main body.
 
-[[Luke Skywalker - Legends|Luke Skywalker]] used this variant on his mission to [[Panna - Legends|Panna]] in [[0 ABY - Legends|0 ABY]],[^Star-Wars-Holiday-Special-14] as did [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia Organa]] and [[C-3PO - Legends|C-3PO]] on their journey to the [[Circarpous system - Legends|Circarpous system]].[^Splinter-of-the-Mind-s-Eye-15]
+[[Luke Skywalker - Legends|Luke Skywalker]] used this variant on his mission to [[Panna - Legends|Panna]] in [[0 ABY - Legends|0 ABY]],[^Star-Wars-Holiday-Special-15] as did [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia Organa]] and [[C-3PO - Legends|C-3PO]] on their journey to the [[Circarpous system - Legends|Circarpous system]].[^Splinter-of-the-Mind-s-Eye-16]
 
-The [[Deretta Destroyers]], a mixed starfighter [[Squadron - Legends|squadron]] of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]], consisted of several BTL-S3s. Rebel pilot [[Tenk Lenso]] proved his skill as a gunner in the rear of a BTL-S3 while serving with the Destroyers.[^GG3-16]
+The [[Deretta Destroyers]], a mixed starfighter [[Squadron - Legends|squadron]] of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]], consisted of several BTL-S3s. Rebel pilot [[Tenk Lenso]] proved his skill as a gunner in the rear of a BTL-S3 while serving with the Destroyers.[^GG3-17]
 
-The Rebel Alliance also used two-person Y-wings at numerous battles during the [[Galactic Civil War - Legends|Galactic Civil War]][^BFII-13] and at the [[Battle of Bespin (Galactic Civil War)|Battle of]] [[Bespin - Legends|Bespin]].[^BFI-5]
+The Rebel Alliance also used two-person Y-wings at numerous battles during the [[Galactic Civil War - Legends|Galactic Civil War]][^BFII-14] and at the [[Battle of Bespin (Galactic Civil War)|Battle of]] [[Bespin - Legends|Bespin]].[^BFI-6]
 
-Several of the BTL-S3s were stationed at [[Echo Base - Legends|Echo Base]] on the [[Planet - Legends|planet]] [[Hoth - Legends|Hoth]] in [[3 ABY - Legends|3 ABY]]. They assisted the base's [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighters]] in the evacuation of numerous [[GR-75 medium transport - Legends|GR-75 medium transports]] through the [[Galactic Empire - Legends|Imperial]] blockade of the planet. [[Rogue Squadron - Legends|Rogue Squadron]] members [[Derek Klivian - Legends|Derek Klivian]] and [[Wes Janson - Legends|Wes Janson]] escorted the [[Transport - Legends|transport]] [[Thon's Orchard - Legends|*Thon's Orchard*]] to safety using a BTL-S3.[^GG3-16]
+Several of the BTL-S3s were stationed at [[Echo Base - Legends|Echo Base]] on the [[Planet - Legends|planet]] [[Hoth - Legends|Hoth]] in [[3 ABY - Legends|3 ABY]]. They assisted the base's [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighters]] in the evacuation of numerous [[GR-75 medium transport - Legends|GR-75 medium transports]] through the [[Galactic Empire - Legends|Imperial]] blockade of the planet. [[Rogue Squadron - Legends|Rogue Squadron]] members [[Derek Klivian - Legends|Derek Klivian]] and [[Wes Janson - Legends|Wes Janson]] escorted the [[Transport - Legends|transport]] [[Thon's Orchard - Legends|*Thon's Orchard*]] to safety using a BTL-S3.[^GG3-17]
 
-The Rebel Alliance-affiliated [[Bothan - Legends|Bothan]] [[Blue Squadron (Bothan)|Blue Squadron]] used 12 Y-wings. Half of them were destroyed on the [[Raid on the Suprosa|Raid]] on the *[[Suprosa]]*.[^SOTE-17]
+The Rebel Alliance-affiliated [[Bothan - Legends|Bothan]] [[Blue Squadron (Bothan)|Blue Squadron]] used 12 Y-wings. Half of them were destroyed on the [[Raid on the Suprosa|Raid]] on the *[[Suprosa]]*.[^SOTE-18]
 
-During the period after the [[Battle of Endor - Legends|Battle of Endor]], [[Aggressor Wing]]'s New Republic BTL-S3 Y-wing starfighters commanded by Colonel [[Horton Salm - Legends|Horton Salm]] participated in the [[Battle of Brentaal IV (Galactic Civil War)|Battle of Brentaal IV]],[^X-Empire-8] and later rescued Rogue Squadron during the [[Evacuation of Ciutric|evacuation of Ciutric]].[^Mandatory-Retirement-18]
+During the period after the [[Battle of Endor - Legends|Battle of Endor]], [[Aggressor Wing]]'s New Republic BTL-S3 Y-wing starfighters commanded by Colonel [[Horton Salm - Legends|Horton Salm]] participated in the [[Battle of Brentaal IV (Galactic Civil War)|Battle of Brentaal IV]],[^X-Empire-9] and later rescued Rogue Squadron during the [[Evacuation of Ciutric|evacuation of Ciutric]].[^Mandatory-Retirement-19]
 
 ![A BTL-S3 as seen in the Star Wars Holiday Special|180](https://static.wikia.nocookie.net/starwars/images/a/a6/Y-wing_canopy-th.jpg/revision/latest/scale-to-width-down/800)
 
@@ -161,23 +161,24 @@ Both *[[Star Wars - Rogue Squadron - The Official Nintendo Player's Guide|Star W
 ## Notes and references
 
 [^RAS-1]: *[[The Rebel Alliance Sourcebook]]*
-[^DB-2]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Y-wing starfighter](https://web.archive.org/web/20110910112256/http://starwars.com/databank/starship/ywingstarfighter/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/starship/ywingstarfighter/index.html) is defunct)
-[^BFI-guide-3]: [[Star Wars Battlefront - Prima Official Game Guide|*Star Wars Battlefront*: Prima Official Game Guide]]
-[^SWG-JtL-4]: *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]*
-[^BFI-5]: *[[Star Wars - Battlefront|Star Wars: Battlefront]]*
-[^SWG-DCFD-6]: *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]* — Space Quest: "Destroy Cloak Fighters Duty" in the Corellian system
-[^SWG-HDPQP-7]: *[[Star Wars Galaxies]]* (post-[[Star Wars Galaxies#New Game Enhancements|NGE]]) — Collection: "Hidden Daggers Pilot Quota Progress"
-[^X-Empire-8]: ° *[[Star Wars - X-Wing Rogue Squadron - In the Empire's Service|Star Wars: X-Wing Rogue Squadron: In the Empire's Service]]*
-[^SWG-YS-9]: *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]* — Yavin system
-[^SWG-CPM-10]: *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]* — Space Quest: "Capture Polard Manfred" in the Corellian system
-[^The-Essential-Guide-to-Vehicles-and-Vessels-11]: *[[The Essential Guide to Vehicles and Vessels]]*
-[^Star-Wars-Sourcebook-12]: *[[The Star Wars Sourcebook]]*
-[^BFII-13]: *[[Star Wars - Battlefront II|Star Wars: Battlefront II]]*
-[^Star-Wars-Holiday-Special-14]: *[[The Star Wars Holiday Special]]*
-[^Splinter-of-the-Mind-s-Eye-15]: *[[Splinter of the Mind's Eye]]*
-[^GG3-16]: *[[Galaxy Guide 3 - The Empire Strikes Back|Galaxy Guide 3: The Empire Strikes Back]]*
-[^SOTE-17]: [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]]
-[^Mandatory-Retirement-18]: ° *[[Star Wars - X-Wing Rogue Squadron - Mandatory Retirement|Star Wars: X-Wing Rogue Squadron: Mandatory Retirement]]*
+[^FDCR-2]: *[[Star Wars - Force and Destiny Core Rulebook|Star Wars: Force and Destiny Core Rulebook]]*
+[^DB-3]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Y-wing starfighter](https://web.archive.org/web/20110910112256/http://starwars.com/databank/starship/ywingstarfighter/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/starship/ywingstarfighter/index.html) is defunct)
+[^BFI-guide-4]: [[Star Wars Battlefront - Prima Official Game Guide|*Star Wars Battlefront*: Prima Official Game Guide]]
+[^SWG-JtL-5]: *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]*
+[^BFI-6]: *[[Star Wars - Battlefront|Star Wars: Battlefront]]*
+[^SWG-DCFD-7]: *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]* — Space Quest: "Destroy Cloak Fighters Duty" in the Corellian system
+[^SWG-HDPQP-8]: *[[Star Wars Galaxies]]* (post-[[Star Wars Galaxies#New Game Enhancements|NGE]]) — Collection: "Hidden Daggers Pilot Quota Progress"
+[^X-Empire-9]: ° *[[Star Wars - X-Wing Rogue Squadron - In the Empire's Service|Star Wars: X-Wing Rogue Squadron: In the Empire's Service]]*
+[^SWG-YS-10]: *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]* — Yavin system
+[^SWG-CPM-11]: *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]* — Space Quest: "Capture Polard Manfred" in the Corellian system
+[^The-Essential-Guide-to-Vehicles-and-Vessels-12]: *[[The Essential Guide to Vehicles and Vessels]]*
+[^Star-Wars-Sourcebook-13]: *[[The Star Wars Sourcebook]]*
+[^BFII-14]: *[[Star Wars - Battlefront II|Star Wars: Battlefront II]]*
+[^Star-Wars-Holiday-Special-15]: *[[The Star Wars Holiday Special]]*
+[^Splinter-of-the-Mind-s-Eye-16]: *[[Splinter of the Mind's Eye]]*
+[^GG3-17]: *[[Galaxy Guide 3 - The Empire Strikes Back|Galaxy Guide 3: The Empire Strikes Back]]*
+[^SOTE-18]: [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]]
+[^Mandatory-Retirement-19]: ° *[[Star Wars - X-Wing Rogue Squadron - Mandatory Retirement|Star Wars: X-Wing Rogue Squadron: Mandatory Retirement]]*
 
 In other languages
 
@@ -187,4 +188,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Ca%C3%A7a_estelar_Y-wing_BTL)
 
 - Related categories:
-- BTL-S3 Y-wing starfighters
+- [[Category - BTL-S3 Y-wing starfighters|BTL-S3 Y-wing starfighters]]

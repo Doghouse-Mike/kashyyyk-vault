@@ -1,11 +1,18 @@
 ---
 title: "Category:Comet types"
+aliases:
+  - "Category:Comet types"
+source: "https://starwars.fandom.com/wiki/Category:Comet_types"
+revision: 14931474
+archived: 2026-12-21
+categories:
+  - "[[Category - Comets]]"
+  - "[[Category - Types of astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Comet types
+This category is for the various types and classifications of [[Comet|comets]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

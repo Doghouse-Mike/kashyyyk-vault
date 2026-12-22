@@ -1,8 +1,8 @@
 ---
 title: "Renown"
 source: "https://starwars.fandom.com/wiki/Renown"
-revision: 15818196
-archived: 2026-12-03
+revision: 15898148
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Captured starships]]"
@@ -89,7 +89,9 @@ At some point during the war, the *Renown* was stolen and appropriated by the [[
 
 The *Renown* destroyed in a massive rhydonium-fueled explosion
 
-Towards the [[Escape from Abafar|end]] of the loading mission on Abafar, the Republic special unit, designated [[D-Squad]], boarded the *Renown*. Unaware of its capture by the Separatists and their plot, the [[Squad|squad]] eventually discovered its current crew of [[Battle droid|battle droids]], [[Commanding officer|commanded]] by an [[Unidentified super tactical droid (Carida)|ST-series super tactical droid]]. However, shortly after the Venator arrived in the Carida [[Star system|system]], the Republic [[Droid|droid]] squad managed to prevent its destruction of the space station, detonating the *Renown* at a distance.
+Towards the [[Mission on Abafar|end]] of the loading mission on Abafar, the Republic special unit, designated [[D-Squad]], boarded the *Renown*. Unaware of its capture by the Separatists and their plot, the [[Squad|squad]] eventually discovered its current crew of [[Battle droid|battle droids]], [[Commanding officer|commanded]] by an [[Unidentified super tactical droid (Carida)|ST-series super tactical droid]]. However, shortly after the Venator arrived in the Carida [[Star system|system]], the Republic [[Droid|droid]] squad managed to prevent its destruction of the space station, detonating the *Renown* at a distance.
+
+D-Squad's mission on the *Renown* was later mentioned by [[WAC-47]] in the survival compendium "[[Clankers from A to Z and where to find them]]."[^OSWM-124-9]
 
 ## Appearances
 
@@ -109,6 +111,7 @@ Towards the [[Escape from Abafar|end]] of the loading mission on Abafar, the Rep
 - "[[R2-D2 (reference book)|R2-D2]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - "[[Imperial Officers and Agents]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* (First identified as *Renown*)
 - *[[Star Wars - Timelines|Star Wars: Timelines]]*
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 
 ## Notes and references
 
@@ -120,3 +123,4 @@ Towards the [[Escape from Abafar|end]] of the loading mission on Abafar, the Rep
 [^Comm-6]: "[[Point of No Return (The Clone Wars)|Point of No Return]]" depicts the *Renown* as a [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]] with two of what *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]* identifies as [[Hyperwave comm scanner|hyperwave comm scanners]].
 [^Timelines-7]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Date-8]: [[Star Wars Helmet Collection 33|*Star Wars Helmet Collection*: Commander Neyo]] Highlights of the Saga: The Unlikely Heroes dates the [[Mission to steal a Separatist encryption module|mission to steal a Separatist encryption module]] to [[20 BBY]]. As "[[Point of No Return (The Clone Wars)|Point of No Return]]" establishes that the [[Carida incident (2)|Carida incident]] and the destruction of the [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]] in the [[Carida system]] take place in the immediate aftermath of the mission, the incident must have occurred in that [[Standard year|year]].
+[^OSWM-124-9]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Droid shields"
+aliases:
+  - "Category:Droid shields"
+source: "https://starwars.fandom.com/wiki/Category:Droid_shields"
+revision: 12007076
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid parts]]"
+  - "[[Category - Shields]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid shields
+This category is for [[Deflector shield generator - Legends|shield generators]] that could be installed on [[Droid - Legends|droids]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

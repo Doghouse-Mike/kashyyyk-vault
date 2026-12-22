@@ -5,8 +5,8 @@ aliases:
   - "Motee"
   - "Motée"
 source: "https://starwars.fandom.com/wiki/Moteé/Legends"
-revision: 15880724
-archived: 2026-12-02
+revision: 15900523
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Galactic Republic individuals]]"
@@ -78,15 +78,20 @@ Ultimately, the Delegation of 2000's planning did not result in the [[Chancellor
 
 ## Personality and traits
 
-A [[Human - Legends|Human]] [[Gender - Legends|female]] of the [[Naboo (people) - Legends|Naboo]] culture, Moteé possessed [[Color - Legends|brown]] [[Eye - Legends|eyes]], tan skin, and brown [[Hair - Legends|hair]][^DB-1] which she wore in a bun in the Senate.[^ROTS-3] Alongside Ellé, Moteé was helpful during Amidala's pregnancy, tending to her needs and keeping her secrets.[^SWCTP-12]
+A [[Human - Legends|Human]] [[Gender - Legends|female]] of the [[Naboo (people) - Legends|Naboo]] culture, Moteé possessed [[Color - Legends|brown]] [[Eye - Legends|eyes]], tan skin, and brown [[Hair - Legends|hair]][^DB-1] which she wore in a bun in the Senate.[^ROTS-3] Moteé was loyal[^Loyal-Handmaiden-12] and helpful during Amidala's pregnancy, and alongside Ellé the two handmaidens tended to Amidala's needs and kept her secrets.[^SWCTP-13]
 
 ## Equipment
 
-While outside the Senate Building[^Republic-71-4] and on Senator Amidala's apartment veranda, Moteé wore a gray-purple hooded [[Robe - Legends|robe]]. The handmaiden's Senate outfit consisted of a purple [[Clothing - Legends|dress]] with lavender sleeves[^DaG-13] and a flowery [[Brooch - Legends|brooch]] on the back.[^SWCTP-12] She also carried a [[Blaster pistol - Legends|blaster pistol]].[^DB-1]
+While outside the Senate Building[^Republic-71-4] and on Senator Amidala's apartment veranda, Moteé wore a gray-purple hooded [[Robe - Legends|robe]]. The handmaiden's Senate outfit consisted of a purple [[Clothing - Legends|dress]] with lavender sleeves[^DaG-14] and a flowery [[Brooch - Legends|brooch]] on the back.[^SWCTP-13] She also carried a [[Blaster pistol - Legends|blaster pistol]].[^DB-1]
 
 ## Behind the scenes
 
-Moteé was first alluded to by "The King of Casting," an entry in the [[Episode III Set Diary]] written by [[Pablo Hidalgo]],[^King-of-Casting-14] and "Episode III Casting Updates," a production update posted on [[StarWars.com]],[^Casting-Updates-15] both released on [[June 26]], [[2003]].[^King-of-Casting-14][^Casting-Updates-15] There, it was revealed that [[Kristy Wright]] would be portraying a handmaiden in the upcoming final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]].[^King-of-Casting-14] The name of Wright's character was first used in[^SWI-71-16] [[October]] later that year,[^SWI-71-release-date-17] when the "[[Prequel Update]]" portion of the [[Star Wars Insider 71|seventy-first]] issue of *[[Star Wars Insider]]* assigned the name Moteé to Wright's handmaiden.[^SWI-71-16] Moteé appeared as a character first in that film's [[Star Wars - Revenge of the Sith (novelization)|novelization]],[^ROTS-N-10] released on [[April 2]], [[2005]].[^ROTS-N-release-18] Scenes featuring Moteé alongside Ellé in the Senator's apartment[^ROTS-3] filmed on [[July 7]], 2003 at [[Fox Studios, Sydney]][^MakingOf-19] were ultimately cut from the final film, though Moteé did appear in the scene featuring the Galactic Empire's formation[^ROTS-3] which was filmed on [[July 29]].[^MakingOf-19]
+> "*Kristy has a pretty extensive bio, despite the fact that she's young. She's really beautiful. In the past, the handmaidens had always had to have a strong resemblance to Natalie, because of the fact they're used as decoys. This time, we decided that we would cast one that looks like Natalie.*"
+>
+> ―Casting director Christine King on Kristy Wright's portrayal of Moteé
+>
+
+Moteé was first alluded to by "Episode III Casting Updates," a production update posted on [[StarWars.com]] on [[June 26]], [[2003]]. There, it was revealed that [[Kristy Wright]] would be portraying a handmaiden in the upcoming final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]].[^Casting-Updates-16] Wright had been picked by casting director [[Christine King]] due to her resemblance to Padmé Amidala's actress [[Natalie Portman]].[^King-of-Casting-15] The name of Wright's character was first used in[^SWI-71-17] [[October]] later that year,[^SWI-71-release-date-18] when the "[[Prequel Update]]" portion of the [[Star Wars Insider 71|seventy-first]] issue of *[[Star Wars Insider]]* assigned the name Moteé to Wright's handmaiden.[^SWI-71-17] Moteé appeared as a character first in that film's [[Star Wars - Revenge of the Sith (novelization)|novelization]],[^ROTS-N-10] released on [[April 2]], [[2005]].[^ROTS-N-release-19] Scenes featuring Moteé alongside Ellé in the Senator's apartment[^ROTS-3] filmed on [[July 7]], 2003 at [[Fox Studios, Sydney]][^MakingOf-20] were ultimately cut from the final film, though Moteé did appear in the scene featuring the Galactic Empire's formation[^ROTS-3] which was filmed on [[July 29]].[^MakingOf-20]
 
 ## Appearances
 
@@ -98,8 +103,8 @@ Moteé was first alluded to by "The King of Casting," an entry in the [[Episode 
 
 ## Sources
 
-- [[Episode III Set Diary]] - [The King of Casting](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030626.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (First mentioned, simultaneous with  [Episode III Casting Updates](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/news20030626.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/news20030626.html) is defunct)) (Indirect mention only)
-- [Episode III Casting Updates](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/news20030626.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/news20030626.html) is defunct) (Indirect mention only)
+- [Episode III Casting Updates](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/news20030626.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/news20030626.html) is defunct) (First mentioned) (Indirect mention only)
+- [[Episode III Set Diary]] - [The King of Casting](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030626.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (Indirect mention only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Prequel Update]]" — [[Star Wars Insider 71|*Star Wars Insider* 71]] (First identified as Moteé)
@@ -109,6 +114,8 @@ Moteé was first alluded to by "The King of Casting," an entry in the [[Episode 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Prequel Update]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]]
+- [[Making Episode III Webdocs]] - [Video Village](http://www.starwars.com/hyperspace/member/me3/6.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (Video clip only)
+- *[[The Cinema of George Lucas]]*
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 - *[[The Making of Star Wars Revenge of the Sith]]*
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
@@ -140,14 +147,15 @@ Moteé was first alluded to by "The King of Casting," an entry in the [[Episode 
 [^Battle-of-Rendili-date-9]: [[The Official Star Wars Fact File Part 23|*The Official Star Wars Fact File Part* 23]] PLO 1-6: Plo Koon puts the Battle of Rendili prior to "[[Shadow of Malevolence]]," as part of the compression and rearranging of the pre-*[[Star Wars - Clone Wars|Star Wars: Clone Wars]]* timeline of the [[Clone Wars - Legends|Clone Wars]]. As "Shadow of Malevolence" is dated to [[22 BBY - Legends|22 BBY]] by [[The Official Star Wars Fact File Part 24|*The Official Star Wars Fact File Part* 24]] 22 BBY 87-88: The *Malevolence* Campaign, the Battle of Rendili must also occur in that year.
 [^ROTS-N-10]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
 [^ROTS-date-11]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] to [[19 BBY - Legends|19 BBY]].
-[^SWCTP-12]: *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
-[^DaG-13]: *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
-[^King-of-Casting-14]: [[Episode III Set Diary]] - [The King of Casting](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030626.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
-[^Casting-Updates-15]: [Episode III Casting Updates](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/news20030626.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/news20030626.html) is defunct)
-[^SWI-71-16]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Prequel Update]]" — [[Star Wars Insider 71|*Star Wars Insider* 71]]
-[^SWI-71-release-date-17]: [Collectors Extravaganza in *Insider* #71](https://web.archive.org/web/20050402023113/https://www.starwars.com/community/news/2003/09/news20030924.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2003/09/news20030924.html) is defunct)
-[^ROTS-N-release-18]: [Matthew Woodring Stover](https://web.archive.org/web/20070701172926/https://www.randomhouse.com/author/results.pperl?authorid=30059) on [Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://web.archive.org/web/20060812111353/http://www.randomhouse.com)  ([original site](https://www.randomhouse.com/author/results.pperl?authorid=30059) is defunct)
-[^MakingOf-19]: *[[The Making of Star Wars Revenge of the Sith]]*
+[^Loyal-Handmaiden-12]: [*Sith* Snapshots: Loyal Handmaiden](https://web.archive.org/web/20051029055928/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051024.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051024.html) is defunct)
+[^SWCTP-13]: *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+[^DaG-14]: *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
+[^King-of-Casting-15]: [[Episode III Set Diary]] - [The King of Casting](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030626.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
+[^Casting-Updates-16]: [Episode III Casting Updates](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/news20030626.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/news20030626.html) is defunct)
+[^SWI-71-17]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Prequel Update]]" — [[Star Wars Insider 71|*Star Wars Insider* 71]]
+[^SWI-71-release-date-18]: [Collectors Extravaganza in *Insider* #71](https://web.archive.org/web/20050402023113/https://www.starwars.com/community/news/2003/09/news20030924.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2003/09/news20030924.html) is defunct)
+[^ROTS-N-release-19]: [Matthew Woodring Stover](https://web.archive.org/web/20070701172926/https://www.randomhouse.com/author/results.pperl?authorid=30059) on [Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://web.archive.org/web/20060812111353/http://www.randomhouse.com)  ([original site](https://www.randomhouse.com/author/results.pperl?authorid=30059) is defunct)
+[^MakingOf-20]: *[[The Making of Star Wars Revenge of the Sith]]*
 
 ## External links
 

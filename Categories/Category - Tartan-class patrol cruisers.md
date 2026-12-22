@@ -1,11 +1,20 @@
 ---
 title: "Category:Tartan-class patrol cruisers"
+aliases:
+  - "Category:Tartan-class patrol cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Tartan-class_patrol_cruisers"
+revision: 10054866
+archived: 2026-12-22
+categories:
+  - "[[Category - Cruisers]]"
+  - "[[Category - Damorian Manufacturing Corporation products]]"
+  - "[[Category - Patrol craft]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tartan-class patrol cruisers
+This category is for [[Tartan-class patrol cruiser|*Tartan*-class patrol cruisers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

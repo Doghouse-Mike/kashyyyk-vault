@@ -1,8 +1,8 @@
 ---
 title: "Immelman turn"
 source: "https://starwars.fandom.com/wiki/Immelman_turn"
-revision: 15819234
-archived: 2026-12-02
+revision: 15890283
+archived: 2026-12-21
 categories:
   - "[[Category - Airspeeder tactics]]"
   - "[[Category - Legends articles]]"

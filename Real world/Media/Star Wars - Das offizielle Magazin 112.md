@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 112"
 aliases:
   - "Star Wars - The Official Magazine 112"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_112"
-revision: 15166603
-archived: 2026-12-03
+revision: 15890663
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Star Wars - Das offizielle Magazin issues]]"
@@ -66,3 +66,7 @@ Newsstand cover
    [Star Wars - Das offizielle Magazin 112](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-112-ydoswm00423) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20231227134149/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-112-ydoswm00423))
 
 \
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_112)

@@ -8,8 +8,8 @@ aliases:
   - "Speciestic"
   - "Xenophobist"
 source: "https://starwars.fandom.com/wiki/Speciesism/Legends"
-revision: 15885759
-archived: 2026-12-03
+revision: 15895002
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Prejudice]]"
@@ -81,6 +81,7 @@ In [[The Secret Journal of Doctor Demagol (article)|*The Secret Journal of Docto
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
+- [[Save the Mantaris!|Save the *Mantaris!*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010620103059/http://www.wizards.com/starwars/article2.asp?x=sw20010215a)) ([original site](http://www.wizards.com/starwars/article2.asp?x=sw20010215a) is defunct)
 - ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800)
 
    [Judicial Fired for Complaints of Species-Bias](https://web.archive.org/web/20130728124736/http://www.holonetnews.com/55/news/1359_2.html) — [[HoloNet News Vol. 531 55|*HoloNet News Vol. 531* #55]]  ([original site](http://www.holonetnews.com/55/news/1359_2.html) is defunct)

@@ -4,8 +4,8 @@ aliases:
   - "Hetzal"
   - "Primeworld"
 source: "https://starwars.fandom.com/wiki/Hetzal_Prime"
-revision: 15710237
-archived: 2026-12-02
+revision: 15885894
+archived: 2026-12-21
 categories:
   - "[[Category - Agriworlds]]"
   - "[[Category - Canon articles]]"
@@ -95,6 +95,8 @@ Home to billions inhabitants, Hetzal Prime was filled with rivers, lakes, and go
 
 ## History
 
+### Great Disaster
+
 ![The Great Hyperspace Disaster which affected Hetzal Prime was instigated by Marchion Ro.|250](https://static.wikia.nocookie.net/starwars/images/7/77/MarchionRo-THRSOS4.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
@@ -108,15 +110,19 @@ In [[232 BBY]], the [[Great Hyperspace Disaster]] occurred,[^Timelines-7] in whi
 
 Several ships from the Republic and the [[Jedi Order]] lent assistance in the evacuation and in destroying a number of pieces of the *Legacy Run*'s debris, saving many lives. However despite the best efforts of the rescue party a small hyperspace fragment hit Hetzal Prime's surface. The fragment, which impacted the sea, destroyed thousands of square kilometers of algae farms and sent huge amounts of water vapor into the atmosphere and a huge tsunami toward the coast, killing hundreds in the process. The [[Jedi Master]] [[Avar Kriss]], who was in charge of the combined Galactic Republic and Jedi Order effort to save the system,[^Light-of-the-Jedi-1] later became known as the "Hero of Hetzal."[^Eye-of-Darkness-5]
 
+### Throneworld of the Nine
+
 In [[230 BBY]],[^Timelines-7] with the creation of the [[Stormwall]], Hetzal was caught in the [[Occlusion Zone]]. This caused the Republic to have to redistribute the harvests of other worlds, to avoid a water and food supply crisis througout the [[Mid Rim Territories]].[^Eye-of-Darkness-5]
 
 Due to the symbolism Hetzal had gained to the Republic in the aftermath of the [[Great Hyperspace Disaster|Great Disaster]], [[Marchion Ro]] decided to occupy the planet and make it the main base of operations of the Nihil. For this, a large fortress was built on the ruins of the former parliamentary building. The fortress was built out of wreckage, with its walls and chambers made out of the parts from destroyed spacecrafts. Atop the fortress, laid a huge metallic figure in the shape of the [[Eye of the Nihil]]. The metal used on the forging of the Eye figure was taken from the remains of the *[[Legacy Run]]*, the ship used to create the Great Disaster.[^Eye-of-Darkness-5]
 
 The [[Nihil]] occupation of Hetzal significantly transformed its agricultural operations, crucial for sustaining control over the [[Occlusion Zone]]. The agricultural workforce on Hetzal was coerced into increased productivity: workers, constantly monitored by Nihil guards, toiled in the fields alongside menial droids, harvesting crops and loading them into large metallic containers. The presence of the Nihil guards ensured that every grain of produce was accounted for, with harsh consequences for those who failed to meet their quotas. At one point the local workforce rose up standing against the [[Nihil]] opression. However the uprising was brutally quelled, reducing the available workforce by almost twenty percent. With the tight control of Hetzal's agriculture, the Nihil were able to control the distribution of [[Grain|grain]] shipments all across the Occlusion Zone, starving planets who decided to not pledge themselves to Nihil control, or to pay the tributes demanded.[^Eye-of-Darkness-5]
 
-In [[229 BBY]],[^Eye-of-Darkness-date-8] Some time after the creation of the Nihil fortress on Hetzal, Avar Kriss returned to the planet, and with the help of her pilot, [[Belin]], and Jedi Master [[Porter Engle]], rescued [[Rhil Dairo]], a journalist who had been forced to work as the spokesperson of the Nihil while imprisoned on Marchion Ro's fortress.[^Eye-of-Darkness-5]
+### Liberation from the Nihil
 
-In [[228 BBY]],[^Trials-date-9] Marchion Ro brought down the Stormwall, freeing Hetzal Prime from the Occlusion Zone. Shortly after, Republic forces defeated the Nihil's forces at the [[Battle of Eriadu]], effectively ending the threat of the Nihil. Immediately afterward, Republic [[Admiral]] [[Pevel Kronara]] made a fleet-wide announcement that he still needed the entire armada's assistance at Hetzal, which he called the place where the entire conflict with the Nihil had began. Intending to prove once and for all that the Republic had not forgotten the worlds trapped in the Occlusion Zone, Kronara gathered [[Jedi Master]] and [[Marshal]] of the [[Stormwall Defense Fleet]] [[Keeve Trennis]] and her forces to drive through the Occlusion Zone, take back Hetzal for the Republic, and eliminate all Nihil resistance on the planet.[^Trials-of-the-Jedi-10]
+In [[229 BBY]],[^Eye-of-Darkness-date-8] some time after the creation of the Nihil fortress on Hetzal, Avar Kriss returned to the planet, and with the help of her pilot, [[Belin]], and Jedi Master [[Porter Engle]], rescued [[Rhil Dairo]], a journalist who had been forced to work as the spokesperson of the Nihil while imprisoned on Marchion Ro's fortress.[^Eye-of-Darkness-5]
+
+In [[228 BBY]],[^Trials-date-9] Marchion Ro brought down the Stormwall, effectively freeing Hetzal Prime from the Occlusion Zone. Shortly after, Republic forces defeated the Nihil's forces at the [[Battle of Eriadu]], effectively ending the threat of the Nihil. Immediately afterward, Republic [[Admiral]] [[Pevel Kronara]] made a fleet-wide announcement that he still needed the entire armada's assistance at Hetzal, which he called the place where the entire conflict with the Nihil had began. Intending to prove once and for all that the Republic had not forgotten the worlds trapped in the Occlusion Zone, Kronara gathered [[Jedi Master]] and [[Marshal]] of the [[Stormwall Defense Fleet]] [[Keeve Trennis]] and her forces to drive through the Occlusion Zone, take back Hetzal for the Republic, and eliminate all Nihil resistance on the planet.[^Trials-of-the-Jedi-10]
 
 ## Locations
 
@@ -157,7 +163,7 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Hetzal_Prime)
 
 - Related categories:
-- Battles of Hetzal Prime
-- Hetzal Prime locations
-- Hetzalians
-- Plants of Hetzal Prime
+- [[Category - Battles of Hetzal Prime|Battles of Hetzal Prime]]
+- [[Category - Hetzal Prime locations|Hetzal Prime locations]]
+- [[Category - Hetzalians|Hetzalians]]
+- [[Category - Plants of Hetzal Prime|Plants of Hetzal Prime]]

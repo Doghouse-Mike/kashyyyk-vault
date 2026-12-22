@@ -1,11 +1,17 @@
 ---
 title: "Category:Figurine box sets"
+aliases:
+  - "Category:Figurine box sets"
+source: "https://starwars.fandom.com/wiki/Category:Figurine_box_sets"
+revision: 7331197
+archived: 2026-12-21
+categories:
+  - "[[Category - Legends reference books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Figurine box sets
+[[Chronicle Books]]' figurine box sets
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

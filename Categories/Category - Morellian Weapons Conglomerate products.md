@@ -1,11 +1,16 @@
 ---
 title: "Category:Morellian Weapons Conglomerate products"
+aliases:
+  - "Category:Morellian Weapons Conglomerate products"
+source: "https://starwars.fandom.com/wiki/Category:Morellian_Weapons_Conglomerate_products"
+revision: 9338626
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Morellian Weapons Conglomerate products
+This category is for products from the [[Morellian Weapons Conglomerate]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

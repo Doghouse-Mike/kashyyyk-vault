@@ -1,11 +1,18 @@
 ---
 title: "Category:Republic Army sergeants"
+aliases:
+  - "Category:Republic Army sergeants"
+source: "https://starwars.fandom.com/wiki/Category:Republic_Army_sergeants"
+revision: 13247374
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Republic military sergeants]]"
+  - "[[Category - Republic Army personnel]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Republic Army sergeants
+[[Sergeant - Legends|Sergeants]] in the [[Republic Army]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

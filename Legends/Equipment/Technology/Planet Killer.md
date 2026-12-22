@@ -3,8 +3,8 @@ title: "Planet Killer"
 aliases:
   - "Planet killer"
 source: "https://starwars.fandom.com/wiki/Planet_Killer"
-revision: 14416243
-archived: 2026-12-02
+revision: 15894860
+archived: 2026-12-21
 categories:
   - "[[Category - Demolitions]]"
   - "[[Category - Legends articles]]"
@@ -84,6 +84,10 @@ The Planet Killer's first and only appearance in [[Star Wars Legends|*Star Wars*
 - ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800)
 
    "[[Run Mace Run]]" — [[Star Wars - Clone Wars Adventures Volume 2|*Star Wars: Clone Wars Adventures* Volume 2]] (First appearance)
+
+## Sources
+
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]* (Indirect mention only)
 
 ## Notes and references
 

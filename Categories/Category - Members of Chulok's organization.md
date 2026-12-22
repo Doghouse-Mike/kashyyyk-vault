@@ -1,11 +1,16 @@
 ---
 title: "Category:Members of Chulok's organization"
+aliases:
+  - "Category:Members of Chulok's organization"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_Chulok's_organization"
+revision: 13807866
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals by faction]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of Chulok's organization
+This category is for members of [[Chulok's organization]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

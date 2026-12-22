@@ -1,15 +1,25 @@
 ---
 title: "Category:Sporting equipment"
+aliases:
+  - "Category:Sporting equipment"
+source: "https://starwars.fandom.com/wiki/Category:Sporting_equipment"
+revision: 13615177
+archived: 2026-12-22
+categories:
+  - "[[Category - Sports]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the various sporting equipment in the galaxy.
 
-# Sporting equipment
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Spor_ekipmanlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (71)
+## Pages in this category (72)
 
 - [[Ace ring]]
 - [[Anti-grav ball]]
@@ -19,6 +29,7 @@ tags:
 - [[Bank (swoopchasing)]]
 - [[Bootlegger's Slide]]
 - [[Cantina Hangover]]
+- [[Category - Training weights|Category:Training weights]]
 - [[Complex]]
 - [[Crash vest]]
 - [[Death Maze]]

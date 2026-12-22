@@ -1,15 +1,31 @@
 ---
 title: "Category:Smugglers"
+aliases:
+  - "Category:Smugglers"
+source: "https://starwars.fandom.com/wiki/Category:Smugglers"
+revision: 13562094
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals]]"
+  - "[[Category - Spacers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Smuggler|smugglers]].
 
-# Smugglers
+> See also [[Category - Smuggling organizations|Category:Smuggling organizations]].
+>
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Schmuggler)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Contrebandiers)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A2%E1%83%A0%E1%83%90%E1%83%91%E1%83%90%E1%83%9C%E1%83%93%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ka%C3%A7ak%C3%A7%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (940)
+## Pages in this category (947)
 
 - [['Shady' Pers|"Shady" Pers]]
 - [[Aabatar]]
@@ -118,6 +134,13 @@ tags:
 - [[Carter (fence)]]
 - [[Caryn]]
 - [[Caryn - Legends|Caryn/Legends]]
+- [[Category - Ana Tolla's crew members|Category:Ana Tolla's crew members]]
+- [[Category - Black Curs|Category:Black Curs]]
+- [[Category - Car'das members|Category:Car'das members]]
+- [[Category - Huxlings|Category:Huxlings]]
+- [[Category - Smugglers' Alliance members|Category:Smugglers' Alliance members]]
+- [[Category - Spicerunners|Category:Spicerunners]]
+- [[Category - Trade Spine League members|Category:Trade Spine League members]]
 - [[Celia Durasha]]
 - [[Celot Ratua Dil]]
 - [[Cev Malanx]]
@@ -397,7 +420,6 @@ tags:
 - [[Karrison Lee]]
 - [[Karu Nelbin]]
 - [[Kath Scarlet]]
-- [[Katrull]]
 - [[Katya M'Buele]]
 - [[Kawlan Roken]]
 - [[Kaya]]
@@ -823,6 +845,7 @@ tags:
 - [[Ul'ligan]]
 - [[Ulla Drelliad]]
 - [[Unidentified Battrach gunrunner]]
+- [[Unidentified big-eared alien]]
 - [[Unidentified black market merchant]]
 - [[Unidentified black market merchant (Dubrillion)]]
 - [[Unidentified Black Sun smuggler]]

@@ -3,8 +3,8 @@ title: "Jolee Bindo"
 aliases:
   - "Jolie bindo"
 source: "https://starwars.fandom.com/wiki/Jolee_Bindo"
-revision: 15773190
-archived: 2026-12-02
+revision: 15894493
+archived: 2026-12-21
 categories:
   - "[[Category - Former Jedi]]"
   - "[[Category - Gray Jedi]]"
@@ -186,6 +186,7 @@ In the non-canonical dark side story, Revan embraced the dark side at the [[Temp
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[The Old Republic - Revan|The Old Republic: Revan]]* (and [[The Old Republic - Revan (audiobook)|audiobook]]) (Mentioned only)
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Mentioned only)
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Appears in hologram)

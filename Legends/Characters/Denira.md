@@ -1,8 +1,8 @@
 ---
 title: "Denira"
 source: "https://starwars.fandom.com/wiki/Denira"
-revision: 14980954
-archived: 2026-12-02
+revision: 15901314
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -37,7 +37,6 @@ Lorac's platform staunchly opposed the oppression of the [[Galactic Empire - Leg
 
 ## Appearances
 
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - [[Star Wars (1977) 49|*Star Wars* (1977) 49]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 3 - Resurrection of Evil|Star Wars: A Long Time Ago... Volume 3: Resurrection of Evil]]*) (First mentioned) (Indirect mention only)
 
 ## Sources

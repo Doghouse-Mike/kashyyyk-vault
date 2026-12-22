@@ -1,11 +1,16 @@
 ---
 title: "Category:Midli"
+aliases:
+  - "Category:Midli"
+source: "https://starwars.fandom.com/wiki/Category:Midli"
+revision: 11700010
+archived: 2026-12-22
+categories:
+  - "[[Category - Castes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Midli
+This category is for the [[Midli]] and related subjects.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

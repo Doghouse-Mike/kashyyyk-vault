@@ -1,11 +1,18 @@
 ---
 title: "Category:G2 repair droids"
+aliases:
+  - "Category:G2 repair droids"
+source: "https://starwars.fandom.com/wiki/Category:G2_repair_droids"
+revision: 14123596
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - Maintenance droids (class two)]]"
+  - "[[Category - SoroSuub Corporation products]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# G2 repair droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Crozo Industrial Products products"
+aliases:
+  - "Category:Crozo Industrial Products products"
+source: "https://starwars.fandom.com/wiki/Category:Crozo_Industrial_Products_products"
+revision: 10592914
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Crozo Industrial Products products
+This category is for products from [[Crozo Industrial Products - Legends|Crozo Industrial Products]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

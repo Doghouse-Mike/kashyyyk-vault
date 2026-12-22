@@ -1,11 +1,19 @@
 ---
 title: "Category:Plants of Ansion"
+aliases:
+  - "Category:Plants of Ansion"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Ansion"
+revision: 14945272
+archived: 2026-12-22
+categories:
+  - "[[Category - Ansionian culture]]"
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Mid Rim]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Ansion
+This category is for [[Plant|plants]] of [[Ansion]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

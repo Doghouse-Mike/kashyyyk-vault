@@ -1,8 +1,8 @@
 ---
 title: "Ice cream"
 source: "https://starwars.fandom.com/wiki/Ice_cream"
-revision: 15813381
-archived: 2026-12-02
+revision: 15899972
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dairy products]]"
@@ -77,6 +77,9 @@ Members of the [[Chiss]] [[Species|species]] could eat ice cream. Chiss could bu
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[An Urgent Matter]]" — [[LEGO Star Wars 138|*LEGO Star Wars* 138]] (Mentioned only)
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Best Empire Day Ever!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 
@@ -111,4 +114,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0)
 
 - Related categories:
-- Ice cream
+- [[Category - Ice cream|Ice cream]]

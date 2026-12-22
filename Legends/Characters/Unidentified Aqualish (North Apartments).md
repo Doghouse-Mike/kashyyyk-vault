@@ -3,8 +3,8 @@ title: "Unidentified Aqualish (North Apartments)"
 aliases:
   - "Alien Prisoner"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_(North_Apartments)"
-revision: 15775429
-archived: 2026-12-03
+revision: 15906477
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Hidden Beks]]"

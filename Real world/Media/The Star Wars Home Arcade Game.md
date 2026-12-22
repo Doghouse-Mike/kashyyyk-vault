@@ -1,11 +1,12 @@
 ---
 title: "The Star Wars Home Arcade Game"
 source: "https://starwars.fandom.com/wiki/The_Star_Wars_Home_Arcade_Game"
-revision: 14747989
-archived: 2026-12-03
+revision: 15894426
+archived: 2026-12-21
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Legends media]]"
+  - "[[Category - Video game compilations]]"
 kind: "Media"
 tags:
   - fandom/starwars

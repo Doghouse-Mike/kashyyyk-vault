@@ -1,15 +1,25 @@
 ---
 title: "Category:Droid classifications"
+aliases:
+  - "Category:Droid classifications"
+source: "https://starwars.fandom.com/wiki/Category:Droid_classifications"
+revision: 14408723
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Generalized classifications of [[Droid|droids]], usually by purpose. Classifications that are direct subgroups of one of the five classes of droids are sorted together under that number, while classifications without a direct association (or association with more than one class) are not.
 
-# Droid classifications
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%98%E1%83%A4%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (300)
+## Pages in this category (302)
 
 - [[Acrobat droid]]
 - [[Administrative droid]]
@@ -101,7 +111,8 @@ tags:
 - [[Entertainment droid]]
 - [[Entertainment droid - Legends|Entertainment droid/Legends]]
 - [[Environmental droid]]
-- [[Espionage droid]]
+- [[Espionage droid (2)|Espionage droid]]
+- [[Espionage droid - Legends|Espionage droid/Legends]]
 - [[Excavation droid]]
 - [[Excavation droid - Legends|Excavation droid/Legends]]
 - [[Explorer droid]]
@@ -307,6 +318,7 @@ tags:
 - [[Vet droid]]
 - [[Veterinary droid]]
 - [[Void-droid]]
+- [[Warden droid]]
 - [[Warden droid - Legends|Warden droid/Legends]]
 - [[Warrior-priest droid]]
 - [[Welding droid]]

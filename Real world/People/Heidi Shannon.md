@@ -1,8 +1,8 @@
 ---
 title: "Heidi Shannon"
 source: "https://starwars.fandom.com/wiki/Heidi_Shannon"
-revision: 14286677
-archived: 2026-12-02
+revision: 15888428
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars Episode I - The Phantom Menace video game voice actors]]"
   - "[[Category - Star Wars - Force Commander voice actors]]"

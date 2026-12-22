@@ -1,8 +1,8 @@
 ---
 title: "Army of Life"
 source: "https://starwars.fandom.com/wiki/Army_of_Life"
-revision: 14968608
-archived: 2026-12-02
+revision: 15898041
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Terrorist groups]]"
@@ -18,8 +18,7 @@ In [[32 BBY - Legends|32 BBY]], the Army of Life staged a dangerous plan to ille
 
 ## Appearances
 
-- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct)
-
-## Sources
-
-- *[[Secrets of Naboo]]*
+- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct) (First appearance)
+- [[Operation - Clodhopper|Operation: Clodhopper Part II: Docking Fees]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151415/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2) is defunct)
+- [[Operation - Clodhopper|Operation: Clodhopper Part III: Accelerated Departure]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223014641/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3) is defunct) (Mentioned only)
+- [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct) (Mentioned only)

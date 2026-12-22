@@ -1,11 +1,16 @@
 ---
 title: "Category:Desert stormtrooper units"
+aliases:
+  - "Category:Desert stormtrooper units"
+source: "https://starwars.fandom.com/wiki/Category:Desert_stormtrooper_units"
+revision: 11234636
+archived: 2026-12-21
+categories:
+  - "[[Category - Stormtrooper units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Desert stormtrooper units
+For all [[Desert stormtrooper - Legends|desert stormtrooper]] units.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

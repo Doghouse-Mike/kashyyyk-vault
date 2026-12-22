@@ -1,8 +1,8 @@
 ---
 title: "Crusade of Krath"
 source: "https://starwars.fandom.com/wiki/Crusade_of_Krath"
-revision: 15868796
-archived: 2026-12-02
+revision: 15900686
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Conflicts during the Old Republic-era]]"
@@ -21,9 +21,10 @@ tags:
 > | | |
 > |---|---|
 > | Previous | [[Great Hyperspace War]][^NoP-1] |
-> | Next | Eventually the [[Jedi-Sith War]][^Propaganda-2] |
+> | Concurrent | [[Great Sith War]][^Encyclopedia-2] |
+> | Next | Eventually the [[Jedi-Sith War]][^Propaganda-3] |
 > | Beginning | [[Conquest of the Empress Teta system\|Military coup in the Empress Teta system]][^NoP-1] |
-> | Date | A [[Millennium\|millennium]] after the [[Great Hyperspace War]][^NoP-1] |
+> | Date | c. [[4,000 BBY]][^NoP-1] |
 > | Outcome | • Thousands of [[Jedi]] [[Death\|casualties]][^NoP-1]<br>• Formation of a [[Sith Empire (Exar Kun)\|new Sith Empire]][^NoP-1]<br>• Redemption of [[Ulic Qel-Droma]][^NoP-1] |
 
 The **Crusade of Krath** was a conflict featured in the quasi-historical [[Qel-Droma Epics]]. Taking place a [[Millennium|millennium]] after the [[Great Hyperspace War]], the epics said the crusade was led by the [[Krath]], a [[Dark side of the Force|dark side]] [[Religion|cult]], against the [[Jedi Order]] from the Krath's command center in the [[Iron Citadel]] following a prior [[Conquest of the Empress Teta system|military coup]] by corrupt [[Tetan nobility|noble descendants]] in the [[Empress Teta system]].[^NoP-1]
@@ -32,7 +33,7 @@ At some point during the conflict, they slaughtered thousands of [[Jedi]], inclu
 
 ## Behind the scenes
 
-The Crusade of Krath was first [[Canon|canonically]] mentioned in the [[2016]] *[[Star Wars Roleplaying]]* sourcebook *[[Nexus of Power]]*.[^NoP-1] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, this conflict was known as the [[Krath Holy Crusade]] where it was fought from [[3997 BBY|3997]] to [[3996 BBY]] between a [[Krath - Legends|Krath]] headed by [[Satal Keto - Legends|Satal]] and [[Aleema Keto]] and an alliance of the [[Galactic Republic - Legends|Galactic Republic]] and [[Jedi Order - Legends|Jedi Order]].[^DLS-1-3]
+The Crusade of Krath was first [[Canon|canonically]] mentioned in the [[2016]] *[[Star Wars Roleplaying]]* sourcebook *[[Nexus of Power]]*.[^NoP-1] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, this conflict was known as the [[Krath Holy Crusade]] where it was fought from [[3997 BBY|3997]] to [[3996 BBY]] between a [[Krath - Legends|Krath]] headed by [[Satal Keto - Legends|Satal]] and [[Aleema Keto]] and an alliance of the [[Galactic Republic - Legends|Galactic Republic]] and [[Jedi Order - Legends|Jedi Order]].[^DLS-1-4]
 
 ## Sources
 
@@ -41,8 +42,9 @@ The Crusade of Krath was first [[Canon|canonically]] mentioned in the [[2016]] *
 ## Notes and references
 
 [^NoP-1]: *[[Nexus of Power]]*
-[^Propaganda-2]: *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]*
-[^DLS-1-3]: [[Tales of the Jedi – Dark Lords of the Sith 1|*Tales of the Jedi – Dark Lords of the Sith* 1]]
+[^Encyclopedia-2]: "[[Mustafar and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* establishes the Battle in the Mustafar system, which [[Star Wars - Build the Millennium Falcon 33|*Star Wars: Build the Millennium Falcon* 33]] [[Guide to the Galaxy|Guide to the Galaxy: Wildlife of Mustafar]] establishes to have occurred around [[4,000 BBY|4000 BBY]], to have been part of the Great Sith War. Therefore the Great Sith War must have occurred around that date
+[^Propaganda-3]: *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]*
+[^DLS-1-4]: [[Tales of the Jedi – Dark Lords of the Sith 1|*Tales of the Jedi – Dark Lords of the Sith* 1]]
 
 - Related categories:
-- Krath Holy Crusade
+- [[Category - Krath Holy Crusade|Krath Holy Crusade]]

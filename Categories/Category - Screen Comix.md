@@ -1,11 +1,22 @@
 ---
 title: "Category:Screen Comix"
+aliases:
+  - "Category:Screen Comix"
+source: "https://starwars.fandom.com/wiki/Category:Screen_Comix"
+revision: 11280043
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon graphic novels]]"
+  - "[[Category - Screenshot comics]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Screen Comix]]
 
-# Screen Comix
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Screen_Comix)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Frundle's Cantina"
 source: "https://starwars.fandom.com/wiki/Frundle's_Cantina"
-revision: 14989923
-archived: 2026-12-02
+revision: 15898010
+archived: 2026-12-21
 categories:
   - "[[Category - Cantinas]]"
   - "[[Category - Keren locations]]"
@@ -24,7 +24,8 @@ On [[31 BBY - Legends|31 BBY]], local [[Kubaz - Legends|Kubaz]] informer [[Talbr
 
 ## Appearances
 
-- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct)
+- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct) (First appearance)
+- [[Operation - Clodhopper|Operation: Clodhopper Part II: Docking Fees]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151415/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2) is defunct) (Mentioned only)
 
 ## Sources
 

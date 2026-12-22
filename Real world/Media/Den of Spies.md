@@ -1,8 +1,8 @@
 ---
 title: "Den of Spies"
 source: "https://starwars.fandom.com/wiki/Den_of_Spies"
-revision: 15360583
-archived: 2026-12-02
+revision: 15890243
+archived: 2026-12-21
 categories:
   - "[[Category - 1993 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -46,7 +46,7 @@ Characters
 
 Droid models
 
-| - [[Droid - Legends\|Droid]]   - [[Spy droid - Legends\|Spy droid]]     - [[Espionage droid]] (as espionage Droid)       - [[Mer-9 Protocol Droid]]   - [[Interrogation droid - Legends\|Interrogation droid]] (as interrogator Droid) |
+| - [[Droid - Legends\|Droid]]   - [[Spy droid - Legends\|Spy droid]]     - [[Espionage droid - Legends\|Espionage droid]] (as espionage Droid)       - [[Mer-9 Protocol Droid]]   - [[Interrogation droid - Legends\|Interrogation droid]] (as interrogator Droid) |
 | --- |
 
 Events

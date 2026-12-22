@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Ikkrukk"
+aliases:
+  - "Category:Battles of Ikkrukk"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Ikkrukk"
+revision: 15431325
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Ryndellian sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Ikkrukk
+Battles, missions, conflicts, etc. on or around [[Ikkrukk]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "19 BBY/Legends"
   - "19.5 BBY"
 source: "https://starwars.fandom.com/wiki/19_BBY/Legends"
-revision: 15799417
-archived: 2026-12-02
+revision: 15905969
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Years in the Clone Wars]]"
@@ -203,7 +203,7 @@ This [[Standard year - Legends|year]] was known as **Year 981** after the [[Ruus
 
 ### 16:5 (36 months ABG)
 
-- [[Techno Union scientist]] in the Battle of [[Nelvaan - Legends|Nelvaan]][^CW-55]
+- [[Unidentified Techno Union scientist|Techno Union scientist]] in the Battle of [[Nelvaan - Legends|Nelvaan]][^CW-55]
 
 - In the Siege of [[Saleucami - Legends|Saleucami]]
   - [[T'Bolton]][^TSOS-56]
@@ -379,7 +379,7 @@ This [[Standard year - Legends|year]] was known as **Year 981** after the [[Ruus
   - [[Siadem Forte]][^DL-10]
   - [[Iwo Kulka]][^DL-10]
   - [[Nullip]][^DL-10]
-  - [[Roan Shryne]][^DL-10]
+  - [[Roan Shryne - Legends|Roan Shryne]][^DL-10]
   - [[Ugan]][^DL-10]
 
 ### 16:8
@@ -618,4 +618,4 @@ In other languages
 - [svenska](https://starwars.fandom.com/sv/wiki/19_BBY)
 
 - Related categories:
-- Events in 19 BBY
+- [[Category - Events in 19 BBY|Events in 19 BBY]]

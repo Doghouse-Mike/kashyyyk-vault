@@ -1,8 +1,8 @@
 ---
 title: "Mishko"
 source: "https://starwars.fandom.com/wiki/Mishko"
-revision: 15714007
-archived: 2026-12-02
+revision: 15894999
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -71,4 +71,5 @@ Mishko was portrayed by [[Mia Soteriou]] and appeared in the [[Andor Season 2|se
 In other languages
 
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%98%E1%83%A8%E1%83%99%E1%83%9D)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Mishko)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9F%E3%82%B7%E3%83%A5%E3%82%B3)

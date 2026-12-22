@@ -1,8 +1,8 @@
 ---
 title: "First battle of Korriban"
 source: "https://starwars.fandom.com/wiki/First_battle_of_Korriban"
-revision: 15805455
-archived: 2026-12-02
+revision: 15888449
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 5000 BBY]]"
   - "[[Category - Battles of Korriban]]"
@@ -80,6 +80,7 @@ The First Battle of Korriban was an event that initially appeared in [[Star Wars
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[The Dark Side Sourcebook]]*
 - *[[The New Essential Guide to Characters]]*
+- [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
 - *[[The New Essential Chronology]]*
 - *[[The Essential Atlas]]*
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)

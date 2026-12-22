@@ -7,8 +7,8 @@ aliases:
   - "Nir Kento"
   - "Sin Shai"
 source: "https://starwars.fandom.com/wiki/Nagai/Legends"
-revision: 15789495
-archived: 2026-12-02
+revision: 15894397
+archived: 2026-12-21
 categories:
   - "[[Category - Firefist sentient species]]"
   - "[[Category - Human and Near-Human species]]"
@@ -54,7 +54,7 @@ tags:
 > ―[[Han Solo - Legends|Han Solo]] to [[Commander - Legends|Commander]] [[Ozrei N'takkilomandrife]]
 >
 
-The **Nagai**, (pronounced /[nɑ'gɑi](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/), also called the **N'Gai** and the **Knives**, were a [[Near-Human|near-human]] [[Sentience - Legends|sentient]] [[Species - Legends|species]] from [[Nagi - Legends|Nagi]], a [[Planet - Legends|planet]] located in the dwarf [[Satellite - Legends|satellite]] [[Galaxy - Legends|galaxy]] called [[Firefist]] orbiting the [[The galaxy - Legends|galactic disk]] in the [[Unknown Regions - Legends|Unknown Regions]].
+The **Nagai**, also called the **N'Gai** and the **Knives**, were a [[Near-Human|near-human]] [[Sentience - Legends|sentient]] [[Species - Legends|species]] from [[Nagi - Legends|Nagi]], a [[Planet - Legends|planet]] located in the dwarf [[Satellite - Legends|satellite]] [[Galaxy - Legends|galaxy]] called [[Firefist]] orbiting the [[The galaxy - Legends|galactic disk]] in the [[Unknown Regions - Legends|Unknown Regions]].
 
 ## Biology and appearance
 
@@ -141,4 +141,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Nagait)
 
 - Related categories:
-- Nagai
+- [[Category - Nagai|Nagai]]

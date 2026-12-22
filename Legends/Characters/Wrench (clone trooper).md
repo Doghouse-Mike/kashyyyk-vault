@@ -1,8 +1,8 @@
 ---
 title: "Wrench (clone trooper)"
 source: "https://starwars.fandom.com/wiki/Wrench_(clone_trooper)"
-revision: 15877604
-archived: 2026-12-03
+revision: 15905180
+archived: 2026-12-21
 categories:
   - "[[Category - Clone troopers]]"
   - "[[Category - Individuals with he - him pronouns]]"

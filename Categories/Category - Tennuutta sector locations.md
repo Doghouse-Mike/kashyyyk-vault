@@ -1,21 +1,29 @@
 ---
 title: "Category:Tennuutta sector locations"
+aliases:
+  - "Category:Tennuutta sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tennuutta_sector_locations"
+revision: 14865198
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tennuutta sector locations
+Locations in the [[Tennuutta sector - Legends|Tennuutta sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (23)
+## Pages in this category (24)
 
 - [[Alagon system]]
 - [[Alagon system - Legends|Alagon system/Legends]]
 - [[Casfield 6]]
 - [[Casfield system]]
 - [[Casfield system - Legends|Casfield system/Legends]]
+- [[Category - Ord Tiddell system locations|Category:Ord Tiddell system locations]]
 - [[Gestron]]
 - [[Gestron system]]
 - [[Gestron system - Legends|Gestron system/Legends]]

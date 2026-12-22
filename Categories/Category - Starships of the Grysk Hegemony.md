@@ -1,11 +1,23 @@
 ---
 title: "Category:Starships of the Grysk Hegemony"
+aliases:
+  - "Category:Starships of the Grysk Hegemony"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Grysk_Hegemony"
+revision: 14106894
+archived: 2026-12-22
+categories:
+  - "[[Category - Grysk Hegemony]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Starship|starships]] that served the [[Grysk Hegemony]] during the [[Grysk conquests]].
 
-# Starships of the Grysk Hegemony
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Grysk_Hegemonyas%C4%B1_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Ground support wing"
 aliases:
   - "Ground wing"
 source: "https://starwars.fandom.com/wiki/Ground_support_wing"
-revision: 15865249
-archived: 2026-12-02
+revision: 15888752
+archived: 2026-12-21
 categories:
   - "[[Category - Imperial Army organizational regiments]]"
   - "[[Category - Legends articles]]"
@@ -48,6 +48,9 @@ Although its formation was closer to a regiment, it operated under the auspices 
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Imperial Garrisons]]" — [[Star Wars Adventure Journal 12|*Star Wars Adventure Journal* 12]]
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
+
+   "[[Special Military Unit Intelligence Update]]" — [[Star Wars Adventure Journal 15|*Star Wars Adventure Journal* 15]] (as Army wings)
 - [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 10: The Rise of the Empire](https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-part-10-the-rise-of-the-empire) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200307234252/https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-part-10-the-rise-of-the-empire)) (Indirect mention only)
 - *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*
 

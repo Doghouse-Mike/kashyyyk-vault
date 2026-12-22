@@ -1,11 +1,17 @@
 ---
 title: "Category:Cuy'val Dar"
+aliases:
+  - "Category:Cuy'val Dar"
+source: "https://starwars.fandom.com/wiki/Category:Cuy'val_Dar"
+revision: 12760858
+archived: 2026-12-21
+categories:
+  - "[[Category - Grand Army of the Republic personnel]]"
+  - "[[Category - Kamino residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cuy'val Dar
+This category is for the one hundred training [[Sergeant - Legends|sergeants]] recruited by [[Jango Fett - Legends|Jango Fett]], known as the [[Cuy'val Dar]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

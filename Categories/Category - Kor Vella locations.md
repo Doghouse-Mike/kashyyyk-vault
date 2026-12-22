@@ -1,11 +1,17 @@
 ---
 title: "Category:Kor Vella locations"
+aliases:
+  - "Category:Kor Vella locations"
+source: "https://starwars.fandom.com/wiki/Category:Kor_Vella_locations"
+revision: 7500007
+archived: 2026-12-22
+categories:
+  - "[[Category - Corellia locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kor Vella locations
+This category contains locations in [[Kor Vella - Legends|Kor Vella]] on [[Corellia - Legends|Corellia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

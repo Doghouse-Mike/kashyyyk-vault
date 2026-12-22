@@ -1,8 +1,8 @@
 ---
 title: "Mon Cala Opera"
 source: "https://starwars.fandom.com/wiki/Mon_Cala_Opera"
-revision: 15816763
-archived: 2026-12-02
+revision: 15905668
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Operas]]"
@@ -34,7 +34,7 @@ At one point, the [[Karkarodon]] [[Rufork Tamson]] joined the opera players and 
 
 ## Behind the scenes
 
-Mon Cala Opera was mentioned in *[[Dawn of Rebellion]]*, a [[2018]] roleplaying sourcebook published by [[Fantasy Flight Games]] for the *[[Star Wars Roleplaying]]* game.[^Dawn-1] [[Mon Cal Opera]] originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, being first mentioned in the [[2006]] novel *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*, the second in the [[Star Wars - Republic Commando (novel series)|*Star Wars: Repbulic Commando*]] series, written by [[Karen Traviss]].[^Origin-5]
+Mon Cala Opera was first mentioned in *[[Dawn of Rebellion]]*, a [[2018]] roleplaying sourcebook published by [[Fantasy Flight Games]] for the *[[Star Wars Roleplaying]]* game.[^Dawn-1] [[Mon Cal Opera]] originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, being first mentioned in the [[2006]] novel *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*, the second in the [[Star Wars - Republic Commando (novel series)|*Star Wars: Repbulic Commando*]] series, written by [[Karen Traviss]].[^Origin-5]
 
 ## Sources
 

@@ -1,15 +1,22 @@
 ---
 title: "Category:Morshdine sector locations"
+aliases:
+  - "Category:Morshdine sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Morshdine_sector_locations"
+revision: 14906792
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Morshdine sector locations
+Locations in the [[Morshdine sector - Legends|Morshdine sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (41)
+## Pages in this category (42)
 
 - [[Altyr system]]
 - [[Altyr system - Legends|Altyr system/Legends]]
@@ -17,6 +24,7 @@ tags:
 - [[Camden]]
 - [[Camden system]]
 - [[Camden system - Legends|Camden system/Legends]]
+- [[Category - Camden locations|Category:Camden locations]]
 - [[Desinta]]
 - [[Desinta system]]
 - [[Di'wor]]

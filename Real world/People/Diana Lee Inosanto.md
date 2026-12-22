@@ -1,8 +1,8 @@
 ---
 title: "Diana Lee Inosanto"
 source: "https://starwars.fandom.com/wiki/Diana_Lee_Inosanto"
-revision: 15089017
-archived: 2026-12-02
+revision: 15889313
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Ahsoka actors]]"
   - "[[Category - Star Wars - Tales of the Empire voice actors]]"
@@ -95,7 +95,7 @@ The initial fight choreography in *The Mandalorian* involves complex moves by Mo
 [^Chapter-13-2]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 13 - The Jedi|Chapter 13: The Jedi]]"
 [^Part-One-3]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part One - Master and Apprentice|Part One: Master and Apprentice]]"
 [^TOTE-4]: [*Star Wars: Tales of the Empire* Trailer Revealed](https://www.starwars.com/news/tales-of-the-empire-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240404172224/https://www.starwars.com/news/tales-of-the-empire-trailer))
-[^Lifetime-Role-5]: [[Phil Szostak]] ([@TheRealDLI](https://twitter.com/TheRealDLI)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/TheRealDLI/status/1722883018740940955)): "Read Full Letter on Instagram "For Dathomir" or "For Ahsoka". Professionally, I'm a late bloomer in my career as an actress, who for years was a struggling mother of a son with Autism, who was finally given the role of a lifetime. A miracle. Thank you @ahsokaofficial @starwars" (**[backup link](https://archive.ph/dUK2T)**)
+[^Lifetime-Role-5]: [[Phil Szostak]] ([@TheRealDLI](https://twitter.com/TheRealDLI)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/TheRealDLI/status/1722883018740940955)): "Read Full Letter on Instagram "For Dathomir" or "For Ahsoka". Professionally, I'm a late bloomer in my career as an actress, who for years was a struggling mother of a son with Autism, who was finally given the role of a lifetime. A miracle. Thank you @ahsokaofficial @starwars" ([backup link](https://megalodon.jp/2026-1201-2342-44/https://x.com:443/TheRealDLI/status/1722883018740940955))
 [^Wook-6]: [The WookieeCast Episode 10 - Sitting down with Diana Lee Inosanto](https://www.youtube.com/watch?v=JhfZ2yhlkGE) on the old official [[Wookieepedia]] [YouTube channel](https://www.youtube.com/@WookieepediaOfficial) ([[March 27]], [[2024]]) ([backup link](https://web.archive.org/web/20240402014604/https://www.youtube.com/watch?v=JhfZ2yhlkGE))
 [^Part-Two-7]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Two - Toil and Trouble|Part Two: Toil and Trouble]]"
 [^Part-Three-8]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Three - Time to Fly|Part Three: Time to Fly]]"
@@ -110,11 +110,9 @@ The initial fight choreography in *The Mandalorian* involves complex moves by Mo
 ## External links
 
 - [Official website](http://dianaleeinosanto.com) ([backup link](https://web.archive.org/web/20020324173047/http://dianaleeinosanto.com))
-- [The WookieeCast Episode 10 - Sitting down with Diana Lee Inosanto](https://www.youtube.com/watch?v=JhfZ2yhlkGE) on the old official [[Wookieepedia]] [YouTube channel](https://www.youtube.com/@WookieepediaOfficial) ([backup link](https://web.archive.org/web/20240402014604/https://www.youtube.com/watch?v=JhfZ2yhlkGE))
 - [Diana Lee Inosanto](https://en.wikipedia.org/wiki/Diana_Lee_Inosanto) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Diana Lee Inosanto](https://www.imdb.com/name/nm0409262) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
-
-\
+- [The WookieeCast Episode 10 - Sitting down with Diana Lee Inosanto](https://www.youtube.com/watch?v=JhfZ2yhlkGE) on the old official [[Wookieepedia]] [YouTube channel](https://www.youtube.com/@WookieepediaOfficial) ([backup link](https://web.archive.org/web/20240402014604/https://www.youtube.com/watch?v=JhfZ2yhlkGE))
 
 In other languages
 

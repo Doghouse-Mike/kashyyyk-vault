@@ -1,11 +1,17 @@
 ---
 title: "Category:Makebians"
+aliases:
+  - "Category:Makebians"
+source: "https://starwars.fandom.com/wiki/Category:Makebians"
+revision: 14388031
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Makebians
+This page is for residents of the [[Planet - Legends|planet]] [[Makeb]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

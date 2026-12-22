@@ -1,11 +1,14 @@
 ---
 title: "Category:Cut content from The Epic Continues"
+aliases:
+  - "Category:Cut content from The Epic Continues"
+source: "https://starwars.fandom.com/wiki/Category:Cut_content_from_The_Epic_Continues"
+revision: 15335453
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cut content from The Epic Continues
+Content from the cancelled *[[The Epic Continues]]*
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

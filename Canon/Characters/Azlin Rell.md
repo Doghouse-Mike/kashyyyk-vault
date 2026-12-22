@@ -1,8 +1,8 @@
 ---
 title: "Azlin Rell"
 source: "https://starwars.fandom.com/wiki/Azlin_Rell"
-revision: 15870667
-archived: 2026-12-02
+revision: 15896562
+archived: 2026-12-21
 categories:
   - "[[Category - Blind individuals]]"
   - "[[Category - Canon articles]]"
@@ -261,6 +261,14 @@ Rell and Arkoff regrouped with the other Jedi, and a Drengir emerged from the gr
 
 After the Nihil and Nameless were defeated, Jedi Master [[Savina Besatrix Malagán|Sav Malagán]] arrived on the planet, telling the other Jedi that her allies [[Shosho]] and [[Zimtok]] had been captured by the Nihil. Arkoff volunteered to help her rescue them, and Rell bid him goodbye.[^Edge-of-Balance-3-17]
 
+Later, Rell, Silas, and Tora-Asi spoke with the Drengir, who was afraid of the blight and wished to return to [[Eiram]], where the [[Great Progenitor]] was. Allets and Nia'Viv showed up, saying that Yoda had left and not returned; Rell assured them that Yoda was strong in the Force and would be fine. A ship arrived bearing settlers, who wanted to help rebuild Banchii.[^0-18]
+
+At night, Rell was at a gathering with the settlers and the Jedi. Allets and Nia'Viv asked him questions about how he could see and what Master Arkoff was like in the past. Silas told him to stay away from the younglings, who didn't know his past.[^0-18]
+
+Baron [[Boolan]], the Nihil [[Minister of Advancement]], arrived on Banchii with a Nihil escort. Rell stood with the Jedi as Boolan asked the Jedi to come with him. They denied the request, and the Jedi and Nihil began to fight. Rell intercepted Boolan as he tried to flee. Boolan said that he had heard of Rell and that they were both seeking knowledge. The baron asked Rell to join him, abandoning both Jedi and Nihil. Rell began to hear the [[Shrii ka rai ka rai]] song in his head, but it was interrupted by Allets and Nia'Viv approaching and calling his name. Rell hesitated as he saw himself and Boolan as younger versions of themselves. Boolan tried to abduct Nia'Viv, but Rell used the Force to break Boolan's leg. As Rell held Nia'Viv protectively, Boolan ran away, warning Rell that the Shrii-Ka-Rai would come for Rell.[^0-18]
+
+After the Nihil were driven away, Rell departed from Banchii with Silas and Arkoff.[^0-18]
+
 ## Personality and traits
 
 > "*None of you understand. I am not your enemy. I am not* Sith*. I walk this path because* I have no choice*.* \[…\]Shrii Ka Rai*… I still hear the song. For years, it was all I heard. Master Yoda has calmed my mind. Things are… clearer. What I know, what I have always known, is that I made the sacrifce none of you could.* I embraced the dark side*. I did it for* us*.* \[…\] *I do not need your help. You need* mine*.*"
@@ -313,9 +321,9 @@ Azlin Rell first appeared by name in the [[2022]] young-adult novel *[[The High 
 
 Concept art
 
-![Azlin Rell[18|185](https://static.wikia.nocookie.net/starwars/images/6/61/AzlinRell-NYCC2024.png/revision/latest/scale-to-width-down/800)
+![Azlin Rell[19|185](https://static.wikia.nocookie.net/starwars/images/6/61/AzlinRell-NYCC2024.png/revision/latest/scale-to-width-down/800)
 
-Azlin Rell[^NYCC2024-18]
+Azlin Rell[^NYCC2024-19]
 
 |  |
 | --- |
@@ -374,7 +382,8 @@ Azlin Rell[^NYCC2024-18]
 [^The-High-Republic-Defy-the-Storm-15]: *[[The High Republic - Defy the Storm|The High Republic: Defy the Storm]]*
 [^The-High-Republic-Tears-of-the-Nameless-16]: *[[The High Republic - Tears of the Nameless|The High Republic: Tears of the Nameless]]*
 [^Edge-of-Balance-3-17]: [[The High Republic - The Edge of Balance, Vol. 3|*The High Republic: The Edge of Balance*, Vol. 3]]
-[^NYCC2024-18]: [NYCC 2024: All the *Star Wars* News and Reveals from New York Comic-Con](https://www.starwars.com/news/nycc-2024-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20241105103405/https://www.starwars.com/news/nycc-2024-lucasfilm-publishing-reveals))
+[^0-18]: [[The High Republic - The Edge of Balance, Vol. 4|*The High Republic: The Edge of Balance*, Vol. 4]]
+[^NYCC2024-19]: [NYCC 2024: All the *Star Wars* News and Reveals from New York Comic-Con](https://www.starwars.com/news/nycc-2024-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20241105103405/https://www.starwars.com/news/nycc-2024-lucasfilm-publishing-reveals))
 
 ## External links
 

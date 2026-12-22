@@ -1,11 +1,23 @@
 ---
 title: "Category:Vratix"
+aliases:
+  - "Category:Vratix"
+source: "https://starwars.fandom.com/wiki/Category:Vratix"
+revision: 11959118
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Thyferrans]]"
+  - "[[Category - Vratix culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Vratix - Legends|Vratix]] species.
 
-# Vratix
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Vratix)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

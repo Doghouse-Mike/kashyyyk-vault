@@ -1,11 +1,20 @@
 ---
 title: "Category:Choirs"
+aliases:
+  - "Category:Choirs"
+source: "https://starwars.fandom.com/wiki/Category:Choirs"
+revision: 12272238
+archived: 2026-12-21
+categories:
+  - "[[Category - Musical groups]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This contains all articles on choirs.
 
-# Choirs
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Korolar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

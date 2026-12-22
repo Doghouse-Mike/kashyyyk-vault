@@ -1,11 +1,19 @@
 ---
 title: "Category:Fungi of Gamorr"
+aliases:
+  - "Category:Fungi of Gamorr"
+source: "https://starwars.fandom.com/wiki/Category:Fungi_of_Gamorr"
+revision: 15021991
+archived: 2026-12-21
+categories:
+  - "[[Category - Fungi by astronomical object]]"
+  - "[[Category - Fungi of the Outer Rim Territories]]"
+  - "[[Category - Gamorrean culture]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fungi of Gamorr
+This category is for [[Fungus|fungi]] of [[Gamorr]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

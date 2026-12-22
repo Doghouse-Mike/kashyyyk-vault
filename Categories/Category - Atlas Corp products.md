@@ -1,11 +1,16 @@
 ---
 title: "Category:Atlas Corp products"
+aliases:
+  - "Category:Atlas Corp products"
+source: "https://starwars.fandom.com/wiki/Category:Atlas_Corp_products"
+revision: 5183927
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Atlas Corp products
+This category is for products from [[Atlas Corp]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

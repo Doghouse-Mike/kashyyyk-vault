@@ -1,11 +1,29 @@
 ---
 title: "Category:Battles of the Jedi Civil War"
+aliases:
+  - "Category:Battles of the Jedi Civil War"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Jedi_Civil_War"
+revision: 13323720
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Old Sith Wars]]"
+  - "[[Category - Jedi Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[Jedi Civil War]].
 
-# Battles of the Jedi Civil War
+> For missions, see [[Category - Missions of the Jedi Civil War|Category:Missions of the Jedi Civil War]].
+>
+> For events that took place during the same time frame, see [[Category - Events during the Jedi Civil War|Category:Events during the Jedi Civil War]].
+>
+> For laws and acts, see [[Category - Jedi Civil War laws and acts|Category:Jedi Civil War laws and acts]].
+>
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Batallas_de_la_Guerra_Civil_Jedi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

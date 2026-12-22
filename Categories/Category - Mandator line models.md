@@ -1,11 +1,17 @@
 ---
 title: "Category:Mandator line models"
+aliases:
+  - "Category:Mandator line models"
+source: "https://starwars.fandom.com/wiki/Category:Mandator_line_models"
+revision: 15651404
+archived: 2026-12-22
+categories:
+  - "[[Category - Dreadnought classes]]"
+  - "[[Category - Starship class variants and subclasses]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mandator line models
+This category is for vessels that are part of the **[[Mandator line|*Mandator* line]]**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

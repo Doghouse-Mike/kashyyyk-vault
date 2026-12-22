@@ -1,10 +1,11 @@
 ---
 title: "Battle of Takodana (Jedi versus Sith)"
 source: "https://starwars.fandom.com/wiki/Battle_of_Takodana_(Jedi_versus_Sith)"
-revision: 15059565
-archived: 2026-12-02
+revision: 15900767
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Takodana]]"
+  - "[[Category - Battles of the Sith Wars]]"
   - "[[Category - Canon articles]]"
 continuity: "Canon"
 kind: "Battles & Events"

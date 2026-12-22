@@ -6,8 +6,8 @@ aliases:
   - "Jedi Apprentice 10: The Shattered Peace"
   - "The Shattered Peace"
 source: "https://starwars.fandom.com/wiki/Jedi_Apprentice:_The_Shattered_Peace"
-revision: 15367454
-archived: 2026-12-02
+revision: 15892546
+archived: 2026-12-21
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends media]]"
@@ -39,9 +39,11 @@ tags:
 
 ## Publisher's summary
 
-**Peace over Anger\
-Honor over Hate\
-Strength over Fear**
+*Peace over Anger*
+
+*Honor over Hate*
+
+*Strength over Fear*
 
 *For generations, the firstborn children of the rulers of the planet Rutan and the moon Senali have been exchanged at the age of seven. This was meant to promote peace and understanding between the societies. Now it has led them to the brink of war.*
 

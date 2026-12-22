@@ -1,8 +1,8 @@
 ---
 title: "Glie"
 source: "https://starwars.fandom.com/wiki/Glie"
-revision: 15879129
-archived: 2026-12-02
+revision: 15895767
+archived: 2026-12-21
 categories:
   - "[[Category - Algae classifications]]"
   - "[[Category - Aquatic plants]]"
@@ -24,6 +24,7 @@ tags:
 ## Sources
 
 - *[[Secrets of Naboo]]*
+- [[Dané, Customs Security Agent]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508211330/http://www.wizards.com/starwars/article.asp?x=sw20010215c2)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c2) is defunct)
 
 ## Notes and references
 
@@ -34,4 +35,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Glie)
 
 - Related categories:
-- Glie
+- [[Category - Glie|Glie]]

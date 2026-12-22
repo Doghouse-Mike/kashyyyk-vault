@@ -1,11 +1,17 @@
 ---
 title: "Category:Songs by Starburst"
+aliases:
+  - "Category:Songs by Starburst"
+source: "https://starwars.fandom.com/wiki/Category:Songs_by_Starburst"
+revision: 2073424
+archived: 2026-12-22
+categories:
+  - "[[Category - Songs by artist]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Songs by Starburst
+Category of songs by the band [[Starburst]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

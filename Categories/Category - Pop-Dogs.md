@@ -1,11 +1,18 @@
 ---
 title: "Category:Pop-Dogs"
+aliases:
+  - "Category:Pop-Dogs"
+source: "https://starwars.fandom.com/wiki/Category:Pop-Dogs"
+revision: 15631723
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Alliance soldiers]]"
+  - "[[Category - New Republic individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pop-Dogs
+This category is for members of [[Pop-Dogs]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

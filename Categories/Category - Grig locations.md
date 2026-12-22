@@ -1,11 +1,17 @@
 ---
 title: "Category:Grig locations"
+aliases:
+  - "Category:Grig locations"
+source: "https://starwars.fandom.com/wiki/Category:Grig_locations"
+revision: 5587825
+archived: 2026-12-21
+categories:
+  - "[[Category - Narg locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Grig locations
+For all location within [[Grig]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

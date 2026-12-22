@@ -1,11 +1,18 @@
 ---
 title: "Category:Star systems in the Western Reaches"
+aliases:
+  - "Category:Star systems in the Western Reaches"
+source: "https://starwars.fandom.com/wiki/Category:Star_systems_in_the_Western_Reaches"
+revision: 14925579
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Western Reaches]]"
+  - "[[Category - Star systems by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star systems in the Western Reaches
+This category is for [[Star system|star systems]] located in the [[Western Reaches]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

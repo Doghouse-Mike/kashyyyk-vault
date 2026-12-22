@@ -1,8 +1,8 @@
 ---
 title: "Sly Moore's guard"
 source: "https://starwars.fandom.com/wiki/Sly_Moore's_guard"
-revision: 15533634
-archived: 2026-12-03
+revision: 15896798
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Death trooper units]]"
@@ -15,7 +15,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|group] Sly Moore's guard
-> ![SlyMooresGuard-2020DarthVader8|250](https://static.wikia.nocookie.net/starwars/images/c/c3/SlyMooresGuard-2020DarthVader8.png/revision/latest/scale-to-width-down/800)
+> ![SlyMooreLeaderShowcase-SoP|250](https://static.wikia.nocookie.net/starwars/images/7/7d/SlyMooreLeaderShowcase-SoP.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

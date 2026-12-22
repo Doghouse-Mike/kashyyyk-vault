@@ -1,11 +1,25 @@
 ---
 title: "Category:Tenooans"
+aliases:
+  - "Category:Tenooans"
+  - "Category:Tenoo residents"
+source: "https://starwars.fandom.com/wiki/Category:Tenooans"
+revision: 15568283
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Tenoo]]"
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for residents of the [[Planet|planet]] [[Tenoo]].
 
-# Tenooans
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%94%E1%83%9C%E1%83%A3%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%86%E3%83%8C%E3%83%BC%E3%81%AE%E4%BD%8F%E6%B0%91)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Tenoo_sakinleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

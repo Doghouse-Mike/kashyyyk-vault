@@ -1,11 +1,18 @@
 ---
 title: "Category:Missions to Lothal"
+aliases:
+  - "Category:Missions to Lothal"
+source: "https://starwars.fandom.com/wiki/Category:Missions_to_Lothal"
+revision: 12917290
+archived: 2026-12-22
+categories:
+  - "[[Category - Battles of Lothal]]"
+  - "[[Category - Missions by planet]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Missions to Lothal
+This category is for missions to [[Lothal]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

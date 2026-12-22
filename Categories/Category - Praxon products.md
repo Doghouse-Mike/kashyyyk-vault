@@ -1,11 +1,16 @@
 ---
 title: "Category:Praxon products"
+aliases:
+  - "Category:Praxon products"
+source: "https://starwars.fandom.com/wiki/Category:Praxon_products"
+revision: 15342849
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Praxon products
+This category is for products from [[Praxon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

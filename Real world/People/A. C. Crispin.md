@@ -6,8 +6,8 @@ aliases:
   - "Ann Carol Crispin"
   - "Ann Crispin"
 source: "https://starwars.fandom.com/wiki/A._C._Crispin"
-revision: 15879494
-archived: 2026-12-02
+revision: 15904106
+archived: 2026-12-21
 categories:
   - "[[Category - Novel authors]]"
   - "[[Category - Short story authors]]"
@@ -28,7 +28,7 @@ tags:
 > | Occupation | Novelist |
 > | Official website | [accrispin.com](http://www.accrispin.com) |
 
-‡ **Ann Carol Crispin** ([[April 5]], [[1950s|1950]] — [[September 6]], [[2013]])[^Washington-Post-1] was a [science fiction](https://en.wikipedia.org/wiki/Science_fiction) [fantasy](https://en.wikipedia.org/wiki/Fantasy) writer and the author of 23 published novels. For *[[Star Wars]]*, she wrote the bestselling *[[Star Wars - The Han Solo Trilogy|Star Wars: The Han Solo Trilogy]]* as well as two short stories—"[[Play It Again, Figrin D'an - The Tale of Muftak and Kabe|Play It Again, Figrin D'an: The Tale of Muftak and Kabe]]" for *[[Tales from the Mos Eisley Cantina]]* and "[[Skin Deep - The Fat Dancer's Tale|Skin Deep: The Fat Dancer's Tale]]" for *[[Tales from Jabba's Palace]]*. She had also written several [*Star Trek*](https://en.wikipedia.org/wiki/Star_Trek) novels, created her own original science-fiction series called *StarBridge*, and was contracted by [[The Walt Disney Company|Disney]] to write *[Pirates of the Caribbean: The Price of Freedom](https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Price_of_Freedom)*.
+**Ann Carol Crispin**, credited as **A. C. Crispin** ([[April 5]], [[1950s|1950]] — [[September 6]], [[2013]])[^Washington-Post-1] was a [science fiction](https://en.wikipedia.org/wiki/Science_fiction) [fantasy](https://en.wikipedia.org/wiki/Fantasy) writer and the author of 23 published novels. For *[[Star Wars]]*, she wrote the bestselling *[[Star Wars - The Han Solo Trilogy|Star Wars: The Han Solo Trilogy]]* as well as two short stories—"[[Play It Again, Figrin D'an - The Tale of Muftak and Kabe|Play It Again, Figrin D'an: The Tale of Muftak and Kabe]]" for *[[Tales from the Mos Eisley Cantina]]* and "[[Skin Deep - The Fat Dancer's Tale|Skin Deep: The Fat Dancer's Tale]]" for *[[Tales from Jabba's Palace]]*. She had also written several [*Star Trek*](https://en.wikipedia.org/wiki/Star_Trek) novels, created her own original science-fiction series called *StarBridge*, and was contracted by [[The Walt Disney Company|Disney]] to write *[Pirates of the Caribbean: The Price of Freedom](https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Price_of_Freedom)*.
 
 ## Biography
 

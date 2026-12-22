@@ -4,8 +4,8 @@ aliases:
   - "Hawks"
   - "Tesh Hawks"
 source: "https://starwars.fandom.com/wiki/Tesh_Keff_Hawks"
-revision: 15885676
-archived: 2026-12-03
+revision: 15891254
+archived: 2026-12-21
 categories:
   - "[[Category - 100th Clone Company personnel]]"
   - "[[Category - Canon articles]]"

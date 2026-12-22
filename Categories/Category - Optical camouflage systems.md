@@ -1,11 +1,16 @@
 ---
 title: "Category:Optical camouflage systems"
+aliases:
+  - "Category:Optical camouflage systems"
+source: "https://starwars.fandom.com/wiki/Category:Optical_camouflage_systems"
+revision: 15625879
+archived: 2026-12-22
+categories:
+  - "[[Category - Armor enhancements]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Optical camouflage systems
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

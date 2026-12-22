@@ -1,15 +1,27 @@
 ---
 title: "Category:Bureaucrats of the Galactic Empire"
+aliases:
+  - "Category:Bureaucrats of the Galactic Empire"
+source: "https://starwars.fandom.com/wiki/Category:Bureaucrats_of_the_Galactic_Empire"
+revision: 15344538
+archived: 2026-12-21
+categories:
+  - "[[Category - Imperial bureaucrats]]"
+  - "[[Category - Personnel of the Galactic Empire]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals serving in the bureaucracy of the [[Galactic Empire]].
 
-# Bureaucrats of the Galactic Empire
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Bur%C3%B3cratas_del_Imperio_Gal%C3%A1ctico)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%94%E1%83%9A%E1%83%98_%E1%83%91%E1%83%98%E1%83%A3%E1%83%A0%E1%83%9D%E1%83%99%E1%83%A0%E1%83%90%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0mparatorluk_b%C3%BCrokratlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (134)
+## Pages in this category (141)
 
 - [[Aaz'del Hutrick]]
 - [[Adana Vermor]]
@@ -29,6 +41,13 @@ tags:
 - [[Bog Divinian]]
 - [[Brago]]
 - [[Bregless]]
+- [[Category - Galactic Empire senators|Category:Galactic Empire senators]]
+- [[Category - Governors of the Galactic Empire|Category:Governors of the Galactic Empire]]
+- [[Category - Heads of state of the Galactic Empire|Category:Heads of state of the Galactic Empire]]
+- [[Category - Imperial Advisors|Category:Imperial Advisors]]
+- [[Category - Imperial consul-generals|Category:Imperial consul-generals]]
+- [[Category - Imperial Prefects|Category:Imperial Prefects]]
+- [[Category - Members of the Imperial Ruling Council|Category:Members of the Imperial Ruling Council]]
 - [[Celana Aldrete]]
 - [[Chawkroft]]
 - [[Chivolney]]

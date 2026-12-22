@@ -4,8 +4,8 @@ aliases:
   - "Earth Words and Their Star Wars Equivalents"
   - "List of Star Wars equivalents to real world objects"
 source: "https://starwars.fandom.com/wiki/List_of_Star_Wars_equivalents_to_real-world_objects"
-revision: 15877181
-archived: 2026-12-02
+revision: 15895428
+archived: 2026-12-21
 tags:
   - fandom/starwars
 ---
@@ -45,6 +45,7 @@ This is a **list of *Star Wars* equivalents to real-world objects**. Real-world 
 | --- | --- |
 | Beer | [[Beer]], Lum ([[Lum\|Canon]], [[Lum - Legends\|Legends]]) |
 | Chewing gum | [[Chewstim]] |
+| Chili | [[Joppa stew]] |
 | Cigarette, Cigar | Cigarra ([[Cigarra\|Canon]], [[Cigarra - Legends\|Legends]]), [[Cigarette]] |
 | Coffee | Caf ([[Caf\|Canon]], [[Caf - Legends\|Legends]]), [[Coffee]], [[Coffeine]], [[Stimcaf]] |
 | Cookie | Cookie ([[Cookie\|Canon]], [[Cookie - Legends\|Legends]]), [[Wookiee Cookie]], Wookiee-Ookiee ([[Wookiee-Ookiee\|Canon]], [[Wookiee-ookiee (2)\|Legends]]) |

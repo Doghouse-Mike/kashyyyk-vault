@@ -1,8 +1,8 @@
 ---
 title: "Xanaven"
 source: "https://starwars.fandom.com/wiki/Xanaven"
-revision: 15822370
-archived: 2026-12-03
+revision: 15902710
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Frong]]"
@@ -18,7 +18,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Died | c. [[247 BBY]][^KillDate-1] [[No-Space]][^EotS1-2], [[Great Hall of the Nihil]][^Tempest-Runner-3] |
+> | Died | c. [[247 BBY]][^KillDate-1] [[No-Space]],[^EotS1-2] [[Great Hall of the Nihil]][^Tempest-Runner-3] |
 > | **Descriptive information** | |
 > | Species | [[Frong (species)\|Frong]][^Tempest-Runner-3] |
 > | Pronouns | He/him[^Tempest-Runner-3] |

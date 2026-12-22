@@ -2,9 +2,10 @@
 title: "Stun rifle/Legends"
 aliases:
   - "Stun rifle/Legends"
+  - "Stun blaster rifle"
 source: "https://starwars.fandom.com/wiki/Stun_rifle/Legends"
-revision: 15384394
-archived: 2026-12-03
+revision: 15901156
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stun weaponry]]"
@@ -28,8 +29,9 @@ tags:
 
 ## Sources
 
-- [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Special Edition Limited]]* Card: [Feltipern Trevagg's Stun Rifle](https://res.starwarsccg.org/cardlists/images/starwars/SpecialEdition-Dark/large/feltiperntrevaggsstunrifle.gif) ([backup link](https://web.archive.org/web/20210826000544/https://res.starwarsccg.org/cardlists/images/starwars/SpecialEdition-Dark/large/feltiperntrevaggsstunrifle.gif))
-- *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]* (First mentioned)
+- [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Special Edition Limited]]* Card: [Feltipern Trevagg's Stun Rifle](https://res.starwarsccg.org/cardlists/images/starwars/SpecialEdition-Dark/large/feltiperntrevaggsstunrifle.gif) ([backup link](https://web.archive.org/web/20210826000544/https://res.starwarsccg.org/cardlists/images/starwars/SpecialEdition-Dark/large/feltiperntrevaggsstunrifle.gif)) (First mentioned)
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
+- *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[Strongholds of Resistance]]*
 

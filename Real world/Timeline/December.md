@@ -1,8 +1,8 @@
 ---
 title: "December"
 source: "https://starwars.fandom.com/wiki/December"
-revision: 15814512
-archived: 2026-12-02
+revision: 15900915
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -27,6 +27,7 @@ tags:
 - **Dec 6** – [[Declan Mulholland]] is born in [[1930s|1933]].
 - **Dec 6** – [[Richard Edlund]] is born in [[1940s|1940]].
 - **Dec 6** – [[Lewis MacLeod]] is born in [[1970]].
+- **Dec 6** – [[Frank Miller]] dies in [[2026]].[^Frank-Miller-1]
 - **[[December 7|Dec 7]]** – [[Leigh Brackett]] is born in [[1910s#1915|1915]].
 - **Dec 7** – [[Kenneth Colley]] is born in [[1940s|1947]].
 - **Dec 7** – [[Rick Baker]] is born in [[1950s#1950|1950]].
@@ -56,9 +57,10 @@ tags:
 - **Dec 18** – [[Emily Swallow]] is born in 1979.
 - **[[December 19|Dec 19]]** – [[Hermione Corfield]] is born in [[1993]].
 - **[[December 20|Dec 20]]** – [[Joe Cornish]] is born in [[1960s#1968|1968]].
-- **[[December 21|Dec 21]]** – [[Samuel L. Jackson]] is born in [[1940s#1948|1948]].
+- **[[December 21|Dec 21]]** – [[Samuel L. Jackson]] is born in [[1940s#1948|1948]].[^Sam-Jackson-2]
 - **[[December 22|Dec 22]]** – [[Brian Daley]] is born in [[1940s#1947|1947]].
-- **[[December 23|Dec 23]]** – [[Jess Harnell]] is born in [[1960s#1963|1963]].
+- **[[December 23|Dec 23]]** – [[Harry Shearer]] is born in 1943.[^Harry-Shearer-3]
+- **Dec 23** – [[Jess Harnell]] is born in [[1960s#1963|1963]].
 - **Dec 23** – [[Sebastian Shaw]] dies in [[1994]].
 - **[[December 25|Dec 25]]** – [[Jason Wingreen]] dies in [[2015]]
 - **[[December 26|Dec 26]]** – [[Temuera Morrison]] born in [[1960s#1960|1960]].
@@ -196,9 +198,11 @@ tags:
 - **Dec 9** – The [Field Museum](https://en.wikipedia.org/wiki/Field_Museum_of_Natural_History) in [Chicago](https://en.wikipedia.org/wiki/Chicago) holds a symposium titled "The Stories Behind *Star Wars* and *Sue*: Envisioning Environments in Film and at The Field" in 2000.
 - **Dec 13** – *[[LEGO Star Wars II - The Original Trilogy|LEGO Star Wars II: The Original Trilogy]]* received the "best video game based on a TV show or movie" at the [Spike TV](https://en.wikipedia.org/wiki/Spike_(TV_channel%29) Video Game Awards in 2006.
 
-\
-
 ## Notes and references
+
+[^Frank-Miller-1]: [Frank Miller, comics visionary behind 'The Dark Knight Returns' and '300,' dies](https://edition.cnn.com/2026/12/08/entertainment/frank-miller-death-cec) by Radhika Marya on [CNN](https://en.wikipedia.org/wiki/CNN) ([[December 8]], [[2026]]) ([backup link](https://web.archive.org/web/20261209102847/https://edition.cnn.com/2026/12/08/entertainment/frank-miller-death-cec))
+[^Sam-Jackson-2]: [Samuel L. Jackson](https://www.britannica.com/biography/Samuel-L-Jackson) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260107225257/https://www.britannica.com/biography/Samuel-L-Jackson))
+[^Harry-Shearer-3]: [Interview: Harry Shearer](http://www.thejc.com/arts/arts-interviews/interview-harry-shearer) by Simon Round on *[The Jewish Chronicle](https://en.wikipedia.org/wiki/The_Jewish_Chronicle)* ([[October 10]], [[2008]]) ([backup link](https://web.archive.org/web/20131013070111/http://www.thejc.com/arts/arts-interviews/interview-harry-shearer))
 
 In other languages
 

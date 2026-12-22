@@ -4,8 +4,8 @@ aliases:
   - "Otoh Gunga Bongameken Cooperative/Legends"
   - "Otoh Gunga Bongowerks"
 source: "https://starwars.fandom.com/wiki/Otoh_Gunga_Bongameken_Cooperative/Legends"
-revision: 15826635
-archived: 2026-12-02
+revision: 15894890
+archived: 2026-12-21
 categories:
   - "[[Category - Gungan organizations]]"
   - "[[Category - Legends articles]]"
@@ -45,6 +45,7 @@ The Cooperative survived the events of the [[Battle of Naboo - Legends|Battle of
 - *[[Star Wars Episode I - The Data File|Star Wars Episode I: The Data File]]*
 - [[Star Wars Kids (1999) 6|*Star Wars Kids* (1999) 6]]
 - *[[Secrets of Naboo]]* (as Otoh Gunga Bonmeken Cooperative)
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct) (as Otoh Gunga Bonmeken Cooperative)
 - *[[The New Essential Guide to Vehicles and Vessels]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
@@ -56,4 +57,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Otoh_Gunga_Bongameken_Cooperative)
 
 - Related categories:
-- Otoh Gunga Bongameken Cooperative products
+- [[Category - Otoh Gunga Bongameken Cooperative products|Otoh Gunga Bongameken Cooperative products]]

@@ -1,11 +1,17 @@
 ---
 title: "Category:Cloth simulation artists"
+aliases:
+  - "Category:Cloth simulation artists"
+source: "https://starwars.fandom.com/wiki/Category:Cloth_simulation_artists"
+revision: 14083147
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cloth simulation artists
+For individuals who worked as cloth simulation artists on various *[[Star Wars]]* products.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

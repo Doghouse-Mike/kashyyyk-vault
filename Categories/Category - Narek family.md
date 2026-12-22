@@ -1,11 +1,17 @@
 ---
 title: "Category:Narek family"
+aliases:
+  - "Category:Narek family"
+source: "https://starwars.fandom.com/wiki/Category:Narek_family"
+revision: 9356129
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Narek family
+For members of the [[Narek family]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

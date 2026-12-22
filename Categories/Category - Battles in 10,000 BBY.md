@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles in 10,000 BBY"
+aliases:
+  - "Category:Battles in 10,000 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_10,000_BBY"
+revision: 13952066
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 10,000 BBY
+This category is for battles in [[10,000 BBY]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

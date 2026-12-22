@@ -1,11 +1,17 @@
 ---
 title: "Category:Kattellyn system locations"
+aliases:
+  - "Category:Kattellyn system locations"
+source: "https://starwars.fandom.com/wiki/Category:Kattellyn_system_locations"
+revision: 14867590
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Rolion sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kattellyn system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

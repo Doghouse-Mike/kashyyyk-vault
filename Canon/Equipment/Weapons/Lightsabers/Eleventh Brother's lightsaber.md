@@ -1,8 +1,8 @@
 ---
 title: "Eleventh Brother's lightsaber"
 source: "https://starwars.fandom.com/wiki/Eleventh_Brother's_lightsaber"
-revision: 15812057
-archived: 2026-12-02
+revision: 15900475
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Double-bladed spinning lightsabers]]"
@@ -25,7 +25,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|lightsaber] Eleventh Brother's lightsaber
-> ![EleventhBrothersLightsaber-Resolve|250](https://static.wikia.nocookie.net/starwars/images/9/98/EleventhBrothersLightsaber-Resolve.png/revision/latest/scale-to-width-down/800)
+> ![EleventhBrothersLightsaber-MSL10|250](https://static.wikia.nocookie.net/starwars/images/6/6b/EleventhBrothersLightsaber-MSL10.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -62,6 +62,13 @@ The [[Double-bladed spinning lightsaber|double-bladed spinning lightsaber]] was 
 ## History
 
 ### Hunting Maul
+
+![The Eleventh ignites his lightsaber alongside the First Brother while confronting Maul.|300](https://static.wikia.nocookie.net/starwars/images/8/80/EleventhBrotherMarrok-MSL7.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Eleventh ignites his lightsaber alongside the First Brother while confronting Maul.
+
+The Eleventh ignites his lightsaber alongside the First Brother while confronting Maul.
 
 Sometime between [[17 BBY]] and [[13 BBY]],[^ShadowLordDate-3] the Eleventh [[Brother (Inquisitorius)|Brother]] journeyed to the [[Planet|planet]] [[Janix]] to assist the [[Marrok|First Brother]] in the [[Hunt for Maul|hunt]] for the [[Zabrak]] [[Maul]], a former [[Sith]]. The two Inquisitors traveled aboard an Imperial [[Low Altitude Assault Transport]] to locate Maul. Upon cutting the former Sith's path off on a facility bridge, the Eleventh Brother leaped from the [[Transport|transport]], alongside[^Oblivion-1] his[^Companion-4] comrade, with his lightsaber in [[Limb|hand]]. Maul ignited his [[Maul's lightsaber|lightsaber]] and charged the two Inquisitors, and the Eleventh Brother responded in kind with the ignition of both his blades. After the Inquisitors [[Lightsaber duel|deflected]] Maul's strikes, the Zabrak jumped to a broken bridge below with the First Brother and Eleventh Brother following suit, while Maul's [[Shadow Collective|associates]] engaged in battle against Imperial [[Stormtrooper|Stormtroopers]].[^Oblivion-1]
 

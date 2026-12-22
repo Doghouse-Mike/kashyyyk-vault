@@ -1,8 +1,8 @@
 ---
 title: "Unidentified barfly"
 source: "https://starwars.fandom.com/wiki/Unidentified_barfly"
-revision: 15313884
-archived: 2026-12-03
+revision: 15888639
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"

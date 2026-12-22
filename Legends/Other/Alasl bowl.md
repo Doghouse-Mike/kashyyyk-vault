@@ -1,8 +1,8 @@
 ---
 title: "Alasl bowl"
 source: "https://starwars.fandom.com/wiki/Alasl_bowl"
-revision: 13873396
-archived: 2026-12-02
+revision: 15894206
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"
@@ -11,7 +11,7 @@ continuity: "Legends"
 tags:
   - fandom/starwars
 ---
-**Alasl** was a rare craft created from an unusual stone, created by the [[Tusken Raider - Legends|Sand People]].
+**Alasl bowl** was a rare craft made from an unusual [[Alasl|alasl]] stone by the [[Tusken Raider - Legends|Sand People]].
 
 ## Appearances
 

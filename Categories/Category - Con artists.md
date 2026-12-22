@@ -1,15 +1,26 @@
 ---
 title: "Category:Con artists"
+aliases:
+  - "Category:Con artists"
+source: "https://starwars.fandom.com/wiki/Category:Con_artists"
+revision: 12272160
+archived: 2026-12-21
+categories:
+  - "[[Category - Criminals]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Con artist|con artists]] (or "confidence men").
 
-# Con artists
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Estafadores)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%97%E1%83%90%E1%83%A6%E1%83%9A%E1%83%98%E1%83%97%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C3%BCzenbazlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (90)
+## Pages in this category (91)
 
 - [['Mouse' Temple|"Mouse" Temple]]
 - [[Achk Med-Beq - Legends|Achk Med-Beq/Legends]]
@@ -17,6 +28,7 @@ tags:
 - [[Baydo Chasdy]]
 - [[Bennbus Polag]]
 - [[Billal Batross]]
+- [[Category - Impersonators|Category:Impersonators]]
 - [[Catrinna]]
 - [[Ceezva]]
 - [[Chelli Lona Aphra]]

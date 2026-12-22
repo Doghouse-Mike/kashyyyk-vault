@@ -1,14 +1,14 @@
 ---
 title: "Unidentified Aqualish bouncer"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_bouncer"
-revision: 15586119
-archived: 2026-12-03
+revision: 15893278
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Guards]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Ualaq]]"
 skin_color:
   - "Brown"
 continuity: "Canon"

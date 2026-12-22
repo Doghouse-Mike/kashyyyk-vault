@@ -1,11 +1,16 @@
 ---
 title: "Category:Musical instrument components"
+aliases:
+  - "Category:Musical instrument components"
+source: "https://starwars.fandom.com/wiki/Category:Musical_instrument_components"
+revision: 9095869
+archived: 2026-12-22
+categories:
+  - "[[Category - Musical instruments]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Musical instrument components
+This category contains musical instrument components.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

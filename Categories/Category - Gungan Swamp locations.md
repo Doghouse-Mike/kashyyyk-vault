@@ -1,11 +1,17 @@
 ---
 title: "Category:Gungan Swamp locations"
+aliases:
+  - "Category:Gungan Swamp locations"
+source: "https://starwars.fandom.com/wiki/Category:Gungan_Swamp_locations"
+revision: 9024175
+archived: 2026-12-21
+categories:
+  - "[[Category - Naboo locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gungan Swamp locations
+Locations in the [[Gungan Swamp]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

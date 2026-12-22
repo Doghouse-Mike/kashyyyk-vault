@@ -3,8 +3,8 @@ title: "Porcellus/Legends"
 aliases:
   - "Porcellus/Legends"
 source: "https://starwars.fandom.com/wiki/Porcellus/Legends"
-revision: 15787646
-archived: 2026-12-02
+revision: 15890011
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Chefs]]"
@@ -117,7 +117,7 @@ The name "Porcellus" is [Latin](https://en.wikipedia.org/wiki/Latin) for "piglet
    "[[Who's Who in Jabba's Palace]]" — [[Star Wars Insider 60|*Star Wars Insider* 60]]
 - *[[Inside the Worlds of Star Wars Trilogy]]*
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
-- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]]
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[Legendary Craft|Legendary Craft: Jabba's Sail Barge]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

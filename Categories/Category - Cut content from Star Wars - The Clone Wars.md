@@ -1,11 +1,16 @@
 ---
 title: "Category:Cut content from Star Wars: The Clone Wars"
+aliases:
+  - "Category:Cut content from Star Wars: The Clone Wars"
+source: "https://starwars.fandom.com/wiki/Category:Cut_content_from_Star_Wars:_The_Clone_Wars"
+revision: 14586127
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon cut content]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cut content from Star Wars: The Clone Wars
+These articles are cut content from *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

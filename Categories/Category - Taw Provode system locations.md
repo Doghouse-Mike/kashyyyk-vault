@@ -1,11 +1,17 @@
 ---
 title: "Category:Taw Provode system locations"
+aliases:
+  - "Category:Taw Provode system locations"
+source: "https://starwars.fandom.com/wiki/Category:Taw_Provode_system_locations"
+revision: 15123245
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Nuiri sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Taw Provode system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

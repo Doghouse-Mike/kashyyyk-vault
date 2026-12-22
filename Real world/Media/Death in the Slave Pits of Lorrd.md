@@ -1,8 +1,8 @@
 ---
 title: "Death in the Slave Pits of Lorrd"
 source: "https://starwars.fandom.com/wiki/Death_in_the_Slave_Pits_of_Lorrd"
-revision: 15712034
-archived: 2026-12-02
+revision: 15897592
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 articles and stories]]"
   - "[[Category - Hyperspace-exclusive short stories]]"
@@ -23,9 +23,9 @@ tags:
 > | Published in | [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace]] |
 > | Pages | 10 |
 > | **Chronology** | |
-> | Timeline | [[0 ABY - Legends\|0 ABY]] (35:11:27 GrS)[^2] |
+> | Timeline | [[0 ABY - Legends\|0 ABY]] (35:9:27 GrS)[^IU-Date-2] |
 
-"**Death in the Slave Pits of Lorrd**" is a [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] in-universe story written by [[Adrick Tolliver]].
+"**Death in the Slave Pits of Lorrd**" is a [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] story written by [[Adrick Tolliver]], presented as the in-universe essay "[[Death in the Slave Pits of Lorrd, Or - What I Did On My Inter-Term Break|Death in the Slave Pits of Lorrd, Or: What I Did On My Inter-Term Break]]" by [[Tash Arranda - Legends|Tash Arranda]].
 
 ## Plot summary
 
@@ -39,7 +39,7 @@ tags:
 
 Characters
 
-| - [[Nee Alavar - Legends\|Nee Alavar]] - [[Facet Anamor]] - [[Henrietya Antilles\|Corellia Antilles]] (Mentioned only) - [[Kalf Arranda]] (Mentioned only) (First identified as Kalf Arranda) - [[Milessa Arranda]] (Mentioned only) (First identified as Milessa Arranda) - [[Tash Arranda - Legends\|Tash Arranda]] - [[Zak Arranda - Legends\|Zak Arranda]] - [[Ebenn Q3 Baobab - Legends\|Ebenn Q3 Baobab]] (Quote) - [[Pordi zet Chatc]] (First mentioned) - [[DV-9]] - [[Janu Godalhi - Legends\|Janu Godalhi]] (Mentioned only) - [[Borborygmus Gog]] (Indirect mention only) - [[Hart-and-Parn Gorra-Fiolla]] - [[Mammon Hoole]] - [[Zenobia le Ingiana]] (First appearance) - [[Salis Kabor]] (First mentioned) - [[Garik Loran]] / "[[Garik Loran\|Kal zet Berri]]" - [[Moloch Hoole]] (First appearance) (First identified as Moloch Hoole) - [[Myrial]] (Mentioned only) - [[Mari-Elan Nora]] (First appearance) (Appears in hologram) - [[Palpatine - Legends\|Palpatine]] (Indirect mention only) - [[Raygar]] - [[Heilan Rotham]] (Mentioned only) - [[Han Solo - Legends\|Han Solo]] - [[Torphceris]] (First mentioned) - [[Unidentified female Yuuzhan Vong Shaper]] (First mentioned) - [[Anakin Skywalker - Legends\|Darth Vader]] (Mentioned only) - [[Ualp Xathan]] (Mentioned only) (First identified as Ualp) |
+| - [[Nee Alavar - Legends\|Nee Alavar]] - [[Facet Anamor]] - [[Henrietya Antilles\|Corellia Antilles]] (Mentioned only) - [[Kalf Arranda]] (Mentioned only) (First identified as Kalf Arranda) - [[Milessa Arranda]] (Mentioned only) (First identified as Milessa Arranda) - [[Tash Arranda - Legends\|Tash Arranda]] - [[Zak Arranda - Legends\|Zak Arranda]] - [[Ebenn Q3 Baobab - Legends\|Ebenn Q3 Baobab]] (Quote) - [[Pordi zet Chatc]] (First mentioned) - [[DV-9]] - [[Janu Godalhi - Legends\|Janu Godalhi]] (Mentioned only) - [[Borborygmus Gog]] (Indirect mention only) - [[Hart-and-Parn Gorra-Fiolla]] - [[Mammon Hoole]] - [[Zenobia le Ingiana]] (First appearance) - [[Sebs Jemas]] (First mentioned) (in "Sebs Jemas Flight School") - [[Salis Kabor]] (First mentioned) - [[Garik Loran]] / "[[Garik Loran\|Kal zet Berri]]" - [[Moloch Hoole]] (First appearance) (First identified as Moloch Hoole) - [[Myrial]] (Mentioned only) - [[Mari-Elan Nora]] (First appearance) (Appears in hologram) - [[Palpatine - Legends\|Palpatine]] (Indirect mention only) - [[Raygar]] - [[Heilan Rotham]] (Mentioned only) - [[Han Solo - Legends\|Han Solo]] - [[Torphceris]] (First mentioned) - [[Unidentified female Yuuzhan Vong Shaper]] (First mentioned) - [[Anakin Skywalker - Legends\|Darth Vader]] (Mentioned only) - [[Ualp Xathan]] (Mentioned only) (First identified as Ualp) |
 | --- |
 
 Organisms
@@ -59,12 +59,12 @@ Events
 
 Locations
 
-| - [[Core Worlds - Legends\|Core Worlds]] (Mentioned only)   - [[Alderaan - Legends\|Alderaan]] (Mentioned only)   - [[Coruscant - Legends\|Coruscant]] (Mentioned only)   - [[Delaya - Legends\|Delaya]] (Mentioned only)   - [[Necropolis (Core Worlds)\|Necropolis]] (Mentioned only)     - [[Meego's Starship Emporium]] (Mentioned only) - [[Corporate Sector - Legends\|Corporate Sector]] (Mentioned only)   - [[Daermor]] (First mentioned) - [[Kiva]] (Indirect mention only) - [[Koaan]] (Mentioned only) - [[Manda - Legends\|Manda]] (Mentioned only) - [[Outer Rim Territories - Legends\|Outer Rim Territories]]   - [[Adarlon - Legends\|Adarlon]] (Mentioned only)   - [[Beshka]] (First mentioned)   - [[Felucia - Legends\|Felucia]] (Mentioned only)     - [[Ancient Abyss]] (Mentioned only)   - [[Kanz sector - Legends\|Kanz sector]] / [[Argazdan Redoubt]]     - [[Argazda - Legends\|Argazda]] (Mentioned only)     - [[Lorrd - Legends\|Lorrd]]       - [[Frezen]] (First mentioned)       - [[Kinyov]] (First mentioned)         - [[Qatamer]] (First appearance)           - [[Hart and Parn Starships]] (First appearance)           - [[Crypt of Martyrs]] (First appearance)       - [[Lorrd City]] (Mentioned only)         - [[Sebs Jemas Flight School]] (First mentioned)       - [[New Shallos]] (First mentioned)       - [[Performance Square\|Peformance Square]] (First appearance)       - [[Slave Pits of Lorrd]] (First appearance)       - Temple of Glorious Radiance (First appearance)     - [[Lorrd II]] (First mentioned)     - [[Noremac]] (First mentioned)   - [[Melida - Daan - Legends\|Melida/Daan]] (Mentioned only)     - [[Hall of Evidence]] (Mentioned only)   - [[Yavin Prime - Legends\|Yavin Prime]] (Mentioned only) - [[Per Lupelo]] (Mentioned only) |
+| - [[Core Worlds - Legends\|Core Worlds]] (Mentioned only)   - [[Alderaan - Legends\|Alderaan]] (Mentioned only)   - [[Coruscant - Legends\|Coruscant]] (Mentioned only)   - [[Delaya - Legends\|Delaya]] (Mentioned only)   - [[Necropolis (Core Worlds)\|Necropolis]] (Mentioned only)     - [[Meego's Starship Emporium]] (Mentioned only) - [[Corporate Sector - Legends\|Corporate Sector]] (Mentioned only)   - [[Daermor]] (First mentioned) - [[Kiva]] (Indirect mention only) - [[Koaan]] (Mentioned only) - [[Manda - Legends\|Manda]] (Mentioned only) - [[Outer Rim Territories - Legends\|Outer Rim Territories]]   - [[Adarlon - Legends\|Adarlon]] (Mentioned only)   - [[Beshka]] (First mentioned)   - [[Felucia - Legends\|Felucia]] (Mentioned only)     - [[Ancient Abyss]] (Mentioned only)   - [[Kanz sector - Legends\|Kanz sector]] / [[Argazdan Redoubt]]     - [[Argazda - Legends\|Argazda]] (Mentioned only)     - [[Lorrd - Legends\|Lorrd]]       - [[Frezen]] (First mentioned)       - [[Kinyov]] (First mentioned)         - [[Qatamer]] (First appearance)           - [[Hart and Parn Starships]] (First appearance)           - [[Crypt of Martyrs]] (First appearance)       - [[Lorrd City]] (Mentioned only)         - [[Sebs Jemas Memorial Flight School]] (First mentioned)       - [[New Shallos]] (First mentioned)       - [[Performance Square\|Peformance Square]] (First appearance)       - [[Slave Pits of Lorrd]] (First appearance)       - Temple of Glorious Radiance (First appearance)     - [[Lorrd II]] (First mentioned)     - [[Noremac]] (First mentioned)   - [[Melida - Daan - Legends\|Melida/Daan]] (Mentioned only)     - [[Hall of Evidence]] (Mentioned only)   - [[Yavin Prime - Legends\|Yavin Prime]] (Mentioned only) - [[Per Lupelo]] (Mentioned only) |
 | --- |
 
 Organizations and titles
 
-| - [[Amaltannan resistance]] (First mentioned) - [[Xenoanthropologist - Legends\|Anthropologist]] (Mentioned only) - [[Captain - Legends\|Captain]] - [[Corporate Sector Authority - Legends\|Corporate Sector Authority]] (Mentioned only)   - [[Auditor-General]] - [[Galactic Empire - Legends\|Galactic Empire]]   - [[Galactic Emperor - Legends\|Galactic Emperor]] (Mentioned only) - [[Galactic Republic - Legends\|Galactic Republic]] (Mentioned only)   - [[Galactic Senate - Legends\|Galactic Senate]] (Mentioned only)     - [[Senator - Legends\|Senator]] - [[Governor - Legends\|Governor]] - [[Jedi Order - Legends\|Jedi Order]] (Mentioned only)   - [[Jedi Knight - Legends\|Jedi Knight]] (Mentioned only)   - [[Jedi Watchman - Legends\|Jedi Watchman]] (Mentioned only)   - [[Revanchist]] (Mentioned only) - Jemas brothers (First mentioned) - [[Myrialites]] (First mentioned) - [[Nee Alavar's family]] (First mentioned) - [[Alliance to Restore the Republic - Legends\|Rebel Alliance]] - [[Sisterhood of the Glorious Radiance]] (First appearance)   - Sister - [[Sith - Legends\|Sith]] (Mentioned only) - [[Slave lord]] (Mentioned only) - [[Vianism]] (First appearance) - [[Wolhanian expedition\|Wolhanian]] (Mentioned only) |
+| - [[Amaltannan resistance]] (First mentioned) - [[Xenoanthropologist - Legends\|Anthropologist]] (Mentioned only) - [[Captain - Legends\|Captain]] - [[Corporate Sector Authority - Legends\|Corporate Sector Authority]] (Mentioned only)   - [[Auditor-General]] - [[Galactic Empire - Legends\|Galactic Empire]]   - [[Galactic Emperor - Legends\|Galactic Emperor]] (Mentioned only) - [[Galactic Republic - Legends\|Galactic Republic]] (Mentioned only)   - [[Galactic Senate - Legends\|Galactic Senate]] (Mentioned only)     - [[Senator - Legends\|Senator]] - [[Governor - Legends\|Governor]] - [[Jedi Order - Legends\|Jedi Order]] (Mentioned only)   - [[Jedi Knight - Legends\|Jedi Knight]] (Mentioned only)   - [[Jedi Watchman - Legends\|Jedi Watchman]] (Mentioned only)   - [[Revanchist]] (Mentioned only) - [[Jemas brothers]] (First mentioned) - [[Myrialites]] (First mentioned) - [[Nee Alavar's family]] (First mentioned) - [[Alliance to Restore the Republic - Legends\|Rebel Alliance]] - [[Sisterhood of the Glorious Radiance]] (First appearance)   - Sister - [[Sith - Legends\|Sith]] (Mentioned only) - [[Slave lord]] (Mentioned only) - [[Vianism]] (First appearance) - [[Wolhanian expedition\|Wolhanian]] (Mentioned only) |
 | --- |
 
 Sentient species
@@ -96,7 +96,7 @@ Miscellanea
 ## Notes and references
 
 [^Date-1]: [Death in the Slave Pits of Lorrd: A Hyperspace Exclusive](http://www.starwars.com/hyperspace/fiction/feature20090531/index.html?page=1) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
-[^2]: The story is set between *Galaxy of Fear #6* and *#7*, eight months after the Battle of Yavin (35:3 GrS). Its introduction erroneously places it two months earlier, in 35:9:27 GrS.
+[^IU-Date-2]: "Death in the Slave Pits of Lorrd" is internally dated to 35:9:27 [[Great ReSynchronization|GrS]], which corresponds to [[0 ABY - Legends|0 ABY]] per the reasoning here.
 
 ## External links
 

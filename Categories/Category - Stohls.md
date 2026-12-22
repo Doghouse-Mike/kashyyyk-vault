@@ -1,11 +1,17 @@
 ---
 title: "Category:Stohls"
+aliases:
+  - "Category:Stohls"
+source: "https://starwars.fandom.com/wiki/Category:Stohls"
+revision: 10405090
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual creatures by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stohls
+[[Stohl|Stohls]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

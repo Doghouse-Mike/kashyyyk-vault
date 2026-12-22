@@ -1,8 +1,8 @@
 ---
 title: "Jennifer Hale"
 source: "https://starwars.fandom.com/wiki/Jennifer_Hale"
-revision: 15680667
-archived: 2026-12-02
+revision: 15894674
+archived: 2026-12-21
 categories:
   - "[[Category - Kinect Star Wars voice actors]]"
   - "[[Category - LEGO Star Wars - Rebuild the Galaxy voice actors]]"
@@ -14,6 +14,7 @@ categories:
   - "[[Category - Star Wars - Force Commander voice actors]]"
   - "[[Category - Star Wars - Jedi Knight - Jedi Academy voice actors]]"
   - "[[Category - Star Wars - Knights of the Old Republic II - The Sith Lords voice actors]]"
+  - "[[Category - Star Wars - Knights of the Old Republic Remake voice actors]]"
   - "[[Category - Star Wars - Knights of the Old Republic voice actors]]"
   - "[[Category - Star Wars - The Bad Batch voice actors]]"
   - "[[Category - Star Wars - The Clone Wars voice actors]]"
@@ -59,18 +60,19 @@ tags:
 | [[2015]] | *[[Star Wars - The Old Republic - Knights of the Fallen Empire\|Star Wars: The Old Republic: Knights of the Fallen Empire]]* | Female Trooper, Satele Shan, Shopkeep[^Star-Wars-The-Old-Republic-Knights-of-the-Fallen-Empire-16] |
 | [[2016]] | *[[Star Wars - The Old Republic - Knights of the Eternal Throne\|Star Wars: The Old Republic: Knights of the Eternal Throne]]* | Female Trooper[^Star-Wars-The-Old-Republic-Knights-of-the-Eternal-Throne-17] |
 | [[2019]] | *[[Star Wars - The Old Republic - Onslaught\|Star Wars: The Old Republic: Onslaught]]* | Female Trooper, Satele Shan[^Star-Wars-The-Old-Republic-Onslaught-18] |
+| TBD | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic Remake]]* | Bastila Shan[^TGA-Interview-19] |
 
 ### Filmography
 
 | Year | Title | Series | Contribution(s) |
 | --- | --- | --- | --- |
-| [[2009]] | "[[Jedi Crash]]" | *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* | [[Aayla Secura]][^Jedi-Crash-19] |
-| 2009 | "[[Defenders of Peace]]" | *Star Wars: The Clone Wars* | Aayla Secura[^Defenders-of-Peace-20] |
-| 2009 | "[[Trespass]]" | *Star Wars: The Clone Wars* | [[Riyo Chuchi]][^Trespass-21] |
-| [[2010]] | "[[Senate Murders]]" | *Star Wars: The Clone Wars* | [[Lolo Purs]][^Senate-Murders-22] |
-| 2010 | "[[The Zillo Beast Strikes Back]]" | *Star Wars: The Clone Wars* | Aayla Secura[^The-Zillo-Beast-Strikes-Back-23] |
-| 2010 | "[[Sphere of Influence]]" | *Star Wars: The Clone Wars* | Riyo Chuchi, [[Trella Bare'Ah]][^Sphere-of-Influence-24] |
-| Canceled | *[[Star Wars Detours]]* |  | Major Steele[^Star-Wars-Detours-25] |
+| [[2009]] | "[[Jedi Crash]]" | *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* | [[Aayla Secura]][^Jedi-Crash-20] |
+| 2009 | "[[Defenders of Peace]]" | *Star Wars: The Clone Wars* | Aayla Secura[^Defenders-of-Peace-21] |
+| 2009 | "[[Trespass]]" | *Star Wars: The Clone Wars* | [[Riyo Chuchi]][^Trespass-22] |
+| [[2010]] | "[[Senate Murders]]" | *Star Wars: The Clone Wars* | [[Lolo Purs]][^Senate-Murders-23] |
+| 2010 | "[[The Zillo Beast Strikes Back]]" | *Star Wars: The Clone Wars* | Aayla Secura[^The-Zillo-Beast-Strikes-Back-24] |
+| 2010 | "[[Sphere of Influence]]" | *Star Wars: The Clone Wars* | Riyo Chuchi, [[Trella Bare'Ah]][^Sphere-of-Influence-25] |
+| Canceled | *[[Star Wars Detours]]* |  | Major Steele[^Star-Wars-Detours-26] |
 
 - *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]*
   - *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[A Perilous Rescue]]" ([[Mon Mothma]], Cadet)
@@ -127,13 +129,14 @@ tags:
 [^Star-Wars-The-Old-Republic-Knights-of-the-Fallen-Empire-16]: *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]*
 [^Star-Wars-The-Old-Republic-Knights-of-the-Eternal-Throne-17]: *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
 [^Star-Wars-The-Old-Republic-Onslaught-18]: *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
-[^Jedi-Crash-19]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Jedi Crash]]"
-[^Defenders-of-Peace-20]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Defenders of Peace]]"
-[^Trespass-21]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Trespass]]"
-[^Senate-Murders-22]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Murders]]"
-[^The-Zillo-Beast-Strikes-Back-23]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast Strikes Back]]"
-[^Sphere-of-Influence-24]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sphere of Influence]]"
-[^Star-Wars-Detours-25]: *[[Star Wars Detours]]*
+[^TGA-Interview-19]: [*Star Wars: Knights of the Old Republic Remake* Revealed with First Trailer - Exclusive Interview](https://www.starwars.com/news/star-wars-knights-of-the-old-republic-remake-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261211040913/https://www.starwars.com/news/star-wars-knights-of-the-old-republic-remake-trailer))
+[^Jedi-Crash-20]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Jedi Crash]]"
+[^Defenders-of-Peace-21]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Defenders of Peace]]"
+[^Trespass-22]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Trespass]]"
+[^Senate-Murders-23]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Murders]]"
+[^The-Zillo-Beast-Strikes-Back-24]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast Strikes Back]]"
+[^Sphere-of-Influence-25]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sphere of Influence]]"
+[^Star-Wars-Detours-26]: *[[Star Wars Detours]]*
 
 ## External links
 

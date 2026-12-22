@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 93"
 aliases:
   - "Star Wars - The Official Magazine 93"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_93"
-revision: 14833484
-archived: 2026-12-03
+revision: 15890512
+archived: 2026-12-21
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Canon media]]"
@@ -53,3 +53,7 @@ Newsstand cover
 ## Notes and references
 
 [^Date-1]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 93](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-93-ydoswm00119) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20220628094945/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-93-ydoswm00119))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_93)

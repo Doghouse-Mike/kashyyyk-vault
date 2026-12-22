@@ -1,15 +1,25 @@
 ---
 title: "Category:Edged weaponry"
+aliases:
+  - "Category:Edged weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Edged_weaponry"
+revision: 12328925
+archived: 2026-12-21
+categories:
+  - "[[Category - Melee weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Weapons that have edges.
 
-# Edged weaponry
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%AD%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kesici_silahlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (71)
+## Pages in this category (82)
 
 - [[Ar'gor]]
 - [[Armsaw blade]]
@@ -22,6 +32,17 @@ tags:
 - [[Bloodletting blade]]
 - [[Bloodletting blade - Legends|Bloodletting blade/Legends]]
 - [[Buzz-Knuck]]
+- [[Category - Axes|Category:Axes]]
+- [[Category - Disc weaponry|Category:Disc weaponry]]
+- [[Category - Gaderffii|Category:Gaderffii]]
+- [[Category - Glaives|Category:Glaives]]
+- [[Category - Knives|Category:Knives]]
+- [[Category - Polearm weaponry|Category:Polearm weaponry]]
+- [[Category - Poniards|Category:Poniards]]
+- [[Category - Spears|Category:Spears]]
+- [[Category - Swords|Category:Swords]]
+- [[Category - Techblades|Category:Techblades]]
+- [[Category - Vibroblades|Category:Vibroblades]]
 - [[Chakram]]
 - [[Darkstick]]
 - [[Darstai'is Sickle]]

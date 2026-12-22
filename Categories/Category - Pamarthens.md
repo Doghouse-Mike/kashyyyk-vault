@@ -1,11 +1,17 @@
 ---
 title: "Category:Pamarthens"
+aliases:
+  - "Category:Pamarthens"
+source: "https://starwars.fandom.com/wiki/Category:Pamarthens"
+revision: 12009578
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pamarthens
+This category is for residents of or people from the planet of [[Pamarthe]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

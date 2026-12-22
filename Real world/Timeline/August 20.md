@@ -3,8 +3,8 @@ title: "August 20"
 aliases:
   - "Aug 20"
 source: "https://starwars.fandom.com/wiki/August_20"
-revision: 15666181
-archived: 2026-12-02
+revision: 15887171
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -16,6 +16,7 @@ tags:
 - [[1950s#1951|1951]] – [[Greg Bear]] is born.[^Greg-Bear-1]
 - [[1960s#1962|1962]] – [[James Marsters]] is born.[^James-Marsters-2]
 - [[1960s#1964|1964]] – [[Mark Haigh-Hutchinson]] is born.
+- [[1974]] – [[Amy Adams]] is born.[^Amy-Adams-3]
 - [[1988]] – [[Nikki SooHoo]] is born.
 - [[1997]] – [[Tales of the Jedi – The Fall of the Sith Empire 3|*Tales of the Jedi – The Fall of the Sith Empire* 3]] published.
 - [[2003]] – *[[Jedi - Aayla Secura|Jedi: Aayla Secura]]* published.
@@ -32,6 +33,7 @@ tags:
 
 [^Greg-Bear-1]: [Greg Bear: News](https://www.gregbear.com/news.php#420) on [[Greg Bear]]'s [official website](https://www.gregbear.com) ([backup link](https://web.archive.org/web/20221120162401/https://www.gregbear.com/news.php#420))
 [^James-Marsters-2]: *[[This Week! in Star Wars]]* [The Child Gets Even Cuter, Luke and Darth Vader Duel in LEGO, and More!](https://www.youtube.com/watch?v=DgWbImzjUKU) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200820190713/https://www.youtube.com/watch?v=DgWbImzjUKU))
+[^Amy-Adams-3]: [Amy Adams](https://www.britannica.com/biography/Amy-Adams) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260312152713/https://www.britannica.com/biography/Amy-Adams))
 
 ## External links
 

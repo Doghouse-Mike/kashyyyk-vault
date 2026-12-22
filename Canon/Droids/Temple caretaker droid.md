@@ -3,11 +3,11 @@ title: "Temple caretaker droid"
 aliases:
   - "Unidentified droid model"
 source: "https://starwars.fandom.com/wiki/Temple_caretaker_droid"
-revision: 15720822
-archived: 2026-12-03
+revision: 15892911
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Droid models]]"
+  - "[[Category - Droid models of the Jedi Order]]"
 affiliation:
   - "[[Jedi Order]]"
 model:

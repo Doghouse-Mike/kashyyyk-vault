@@ -1,15 +1,27 @@
 ---
 title: "Category:Thieves"
+aliases:
+  - "Category:Thieves"
+source: "https://starwars.fandom.com/wiki/Category:Thieves"
+revision: 13580287
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Thief|thieves]].
 
-# Thieves
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Ladrones)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Voleurs)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A5%E1%83%A3%E1%83%A0%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:H%C4%B1rs%C4%B1zlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (318)
+## Pages in this category (323)
 
 - [[4-LOM]]
 - [[4-LOM - Legends|4-LOM/Legends]]
@@ -64,6 +76,11 @@ tags:
 - [[Cassian Jeron Andor]]
 - [[Cassie Cryar - Legends|Cassie Cryar/Legends]]
 - [[Cassilyda Cryar]]
+- [[Category - Children of the Open Hand|Category:Children of the Open Hand]]
+- [[Category - Members of Dunn's crew|Category:Members of Dunn's crew]]
+- [[Category - Members of Elecia Zeveron's crew|Category:Members of Elecia Zeveron's crew]]
+- [[Category - Scrumrats|Category:Scrumrats]]
+- [[Category - Zendiat Collective members|Category:Zendiat Collective members]]
 - [[Catrinna]]
 - [[Cecil Noone]]
 - [[Chelli Lona Aphra]]

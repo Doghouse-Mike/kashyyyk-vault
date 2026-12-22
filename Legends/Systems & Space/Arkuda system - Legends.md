@@ -3,8 +3,8 @@ title: "Arkuda system/Legends"
 aliases:
   - "Arkuda system/Legends"
 source: "https://starwars.fandom.com/wiki/Arkuda_system/Legends"
-revision: 15124992
-archived: 2026-12-02
+revision: 15905812
+archived: 2026-12-21
 categories:
   - "[[Category - Gordian Reach locations]]"
   - "[[Category - Hyperlane nexuses]]"
@@ -43,9 +43,9 @@ tags:
 > | Orbiting bodies | [[Arkuda]] |
 > | Trade routes | • [[Junction-Tierell Loop - Legends\|Junction-Tierell Loop]][^TEA-3]<br>• [[Korphir Trace]][^TEA-3] |
 > | **Societal information** | |
-> | Native species | [[Arkudan]] |
+> | Native species | [[Arkudan - Legends\|Arkudan]] |
 
-The **Arkuda system** was a [[Star system - Legends|star system]] located within the [[Gordian Reach - Legends|Gordian Reach]] sector in the [[Outer Rim Territories - Legends|Outer Rim]] region of [[The galaxy - Legends|the galaxy]] that contained the planet [[Arkuda]], the [[Arkudan]] homeworld.
+The **Arkuda system** was a [[Star system - Legends|star system]] located within the [[Gordian Reach - Legends|Gordian Reach]] sector in the [[Outer Rim Territories - Legends|Outer Rim]] region of [[The galaxy - Legends|the galaxy]] that contained the planet [[Arkuda]], the [[Arkudan - Legends|Arkudan]] homeworld.
 
 ## Sources
 

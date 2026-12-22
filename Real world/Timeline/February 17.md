@@ -3,8 +3,8 @@ title: "February 17"
 aliases:
   - "Feb 17"
 source: "https://starwars.fandom.com/wiki/February_17"
-revision: 15872453
-archived: 2026-12-02
+revision: 15900700
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -15,6 +15,7 @@ tags:
 
 - [[1981]] – [[Joseph Gordon-Levitt]] is born.
 - [[1991]] – [[Ed Sheeran]] is born.
+- 1991 – [[Jeremy Allen White]] is born.[^Jeremy-Allen-White-1]
 - [[1993]] – [[Jett Lucas]] is born.
 - [[1998]] – *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* released.
 - [[1999]] – [[Vader's Quest 1|*Vader's Quest* 1]] published.
@@ -30,6 +31,10 @@ tags:
 - [[2026]] – *[[Star Wars - Hidden Empire Omnibus|Star Wars: Hidden Empire Omnibus]]* published.
 - [[2027]] – [[Marvel Special Edition Featuring Star Wars 1|*Marvel Special Edition Featuring Star Wars 1* Facsimile Edition]] to be published.
 - 2027 – [[Star Wars - Marvel - Hope Assembles 2|*Star Wars/Marvel: Hope Assembles* 2]] to be published.
+
+## Notes and references
+
+[^Jeremy-Allen-White-1]: [Jeremy Allen White](https://www.britannica.com/biography/Jeremy-Allen-White) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260326201518/https://www.britannica.com/biography/Jeremy-Allen-White))
 
 ## External links
 

@@ -3,8 +3,8 @@ title: "Bant Eerin/Legends"
 aliases:
   - "Bant Eerin/Legends"
 source: "https://starwars.fandom.com/wiki/Bant_Eerin/Legends"
-revision: 15783662
-archived: 2026-12-02
+revision: 15890104
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Jedi Generals]]"
@@ -101,6 +101,7 @@ The Clone Wars concluded in [[19 BBY - Legends|19 BBY]] due to [[Supreme Chancel
    "[[Who's Who in the Jedi Order]]" — [[Star Wars Insider 62|*Star Wars Insider* 62]]
 - [[The Official Star Wars Fact File 63|*The Official Star Wars Fact File* 63]] FIS 1-4: Kit Fisto
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - *[[Star Wars - The Clone Wars - Heroes and Villains Flip Book|Star Wars: The Clone Wars: Heroes and Villains Flip Book]]*
 - [[Star Wars - The Clone Wars Magazine 1|*Star Wars: The Clone Wars Magazine* 1]]
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

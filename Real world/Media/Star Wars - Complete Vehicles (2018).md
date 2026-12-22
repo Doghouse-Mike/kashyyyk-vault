@@ -3,8 +3,8 @@ title: "Star Wars: Complete Vehicles (2018)"
 aliases:
   - "Star Wars: Complete Vehicles (2018)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Complete_Vehicles_(2018)"
-revision: 15820728
-archived: 2026-12-03
+revision: 15904923
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -68,7 +68,7 @@ Droid models
 
 Events
 
-| - [[Republic Era]]   - [[Battle of Naboo]]   - [[Boonta Eve Classic]]   - [[Clone Wars]]     - [[Battle of Felucia (disambiguation)\|Battle of Felucia]]     - [[First Battle of Geonosis]]     - [[Battle of Coruscant]]     - [[Battle of Crombach Nebula]] (First mentioned)     - [[Battle of Kashyyyk]] (First identified as invasion of Kashyyyk)     - [[Battle of Utapau]]     - [[Duel on Mustafar]]   - [[Eriadu Conference]]   - [[Separatist Crisis]]     - [[Military Creation Act]]     - [[Plot to assassinate Senator Amidala]] - [[Imperial Era]]   - [[Destruction of Jedha City]]   - [[Galactic Civil War]]     - [[Battle of Endor]]     - [[Battle of Hoth]]     - [[Battle of Scarif]]     - [[Battle of Yavin]]     - [[Destruction of Alderaan]]     - [[Rescue of Princess Leia]]   - [[Raid on Kessel]] |
+| - [[Republic Era]]   - [[Battle of Naboo]]   - [[Boonta Eve Classic]]   - [[Clone Wars]]     - [[Battle of Felucia (disambiguation)\|Battle of Felucia]]     - [[First Battle of Geonosis]]     - [[Battle of Coruscant]]     - [[Battle of Crombach Nebula]] (First mentioned)     - [[Battle of Kashyyyk]] (First identified as invasion of Kashyyyk)     - [[Battle of Utapau]]     - [[Duel on Mustafar]]     - [[Invasion of Utapau]]   - [[Eriadu Conference]]   - [[Separatist Crisis]]     - [[Military Creation Act]]     - [[Plot to assassinate Senator Amidala]] - [[Imperial Era]]   - [[Destruction of Jedha City]]   - [[Galactic Civil War]]     - [[Battle of Endor]]     - [[Battle of Hoth]]     - [[Battle of Scarif]]     - [[Battle of Yavin]]     - [[Destruction of Alderaan]]     - [[Rescue of Princess Leia]]   - [[Raid on Kessel]] |
 | --- |
 
 Locations

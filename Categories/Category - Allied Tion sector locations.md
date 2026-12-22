@@ -1,15 +1,21 @@
 ---
 title: "Category:Allied Tion sector locations"
+aliases:
+  - "Category:Allied Tion sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Allied_Tion_sector_locations"
+revision: 14895187
+archived: 2026-12-21
+categories:
+  - "[[Category - Tion Cluster locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Allied Tion sector locations
+Locations in the [[Allied Tion sector - Legends|Allied Tion sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (50)
+## Pages in this category (51)
 
 - [[Absanz]]
 - [[Absanz system]]
@@ -22,6 +28,7 @@ tags:
 - [[Cadinth]]
 - [[Cadinth system]]
 - [[Cadinth system - Legends|Cadinth system/Legends]]
+- [[Category - Voss locations|Category:Voss locations]]
 - [[Corlax 4]]
 - [[Corlax system]]
 - [[Corlax system - Legends|Corlax system/Legends]]

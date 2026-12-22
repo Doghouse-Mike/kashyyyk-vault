@@ -1,11 +1,16 @@
 ---
 title: "Category:Hybrid musical instruments"
+aliases:
+  - "Category:Hybrid musical instruments"
+source: "https://starwars.fandom.com/wiki/Category:Hybrid_musical_instruments"
+revision: 9095867
+archived: 2026-12-21
+categories:
+  - "[[Category - Musical instruments]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hybrid musical instruments
+This category contains musical instruments of the hybrid variety.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

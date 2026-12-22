@@ -1,11 +1,18 @@
 ---
 title: "Category:Refugee camps"
+aliases:
+  - "Category:Refugee camps"
+source: "https://starwars.fandom.com/wiki/Category:Refugee_camps"
+revision: 11696669
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by type]]"
+  - "[[Category - Settlements]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Refugee camps
+For refugee camps located in [[The galaxy|the galaxy]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

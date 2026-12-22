@@ -1,8 +1,8 @@
 ---
 title: "Jerne"
 source: "https://starwars.fandom.com/wiki/Jerne"
-revision: 15084059
-archived: 2026-12-02
+revision: 15890941
+archived: 2026-12-21
 categories:
   - "[[Category - Desert planets]]"
   - "[[Category - Galactic Empire planets]]"
@@ -154,7 +154,7 @@ Meeka Reen and her pirates were headquartered in a [[Cave - Legends|cave]]-like 
 
 ## Behind the scenes
 
-Jerne first appeared in the [[Star Wars comic books|comic story]] "[[Dark Knight's Devilry]]," which was written by [[Steve Moore]], illustrated by [[Alan Davis]], and first published by [[Marvel Comics]] in the [[The Empire Strikes Back Monthly 153|153th issue]] of *[[The Empire Strikes Back Monthly]]*[^Dark-Knight-s-Devilry-3] in [[January]] [[1982]].[^Epic-7] The [[2009]] reference book *[[The Essential Atlas]]* placed the Jerne system, and therefore the planet itself, in grid square N-4.[^TEA-1]
+Jerne first appeared in the [[Star Wars comic books|comic story]] "[[Dark Knight's Devilry]]," which was written by [[Steve Moore]], illustrated by [[Alan Davis]], and first published by [[Marvel Comics]] in the [[The Empire Strikes Back Monthly 153|153rd issue]] of *[[The Empire Strikes Back Monthly]]*[^Dark-Knight-s-Devilry-3] in [[January]] [[1982]].[^Epic-7] The [[2009]] reference book *[[The Essential Atlas]]* placed the Jerne system, and therefore the planet itself, in grid square N-4.[^TEA-1]
 
 ## Appearances
 

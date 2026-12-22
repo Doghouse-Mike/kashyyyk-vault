@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 1042 BBY"
+aliases:
+  - "Category:Battles in 1042 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_1042_BBY"
+revision: 13952161
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 1042 BBY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 1042 BBY
+This category is for battles in [[1042 BBY]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

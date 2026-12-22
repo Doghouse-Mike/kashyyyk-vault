@@ -4,8 +4,8 @@ aliases:
   - "First Crusade"
   - "Hutt Crusade"
 source: "https://starwars.fandom.com/wiki/First_Pius_Dea_Crusade"
-revision: 15831834
-archived: 2026-12-02
+revision: 15892093
+archived: 2026-12-21
 categories:
   - "[[Category - Conflicts of the Mid Rim]]"
   - "[[Category - Legends articles]]"

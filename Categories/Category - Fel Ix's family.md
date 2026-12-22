@@ -1,11 +1,18 @@
 ---
 title: "Category:Fel Ix's family"
+aliases:
+  - "Category:Fel Ix's family"
+source: "https://starwars.fandom.com/wiki/Category:Fel_Ix's_family"
+revision: 15191928
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+  - "[[Category - Kessarine]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fel Ix's family
+This category is for members of [[Fel Ix's family]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

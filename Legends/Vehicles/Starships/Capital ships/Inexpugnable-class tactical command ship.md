@@ -1,8 +1,8 @@
 ---
 title: "Inexpugnable-class tactical command ship"
 source: "https://starwars.fandom.com/wiki/Inexpugnable-class_tactical_command_ship"
-revision: 15193988
-archived: 2026-12-02
+revision: 15893567
+archived: 2026-12-21
 categories:
   - "[[Category - Cruiser classes]]"
   - "[[Category - Legends articles]]"
@@ -190,7 +190,7 @@ The names of *Inexpugnable*-class vessels were derived from real-world naval shi
 [^DoH2-11]: [[Knights of the Old Republic 20|*Knights of the Old Republic* 20]]
 [^Remember-12]: "[[The Admiral's List - Remember Serroco! Edition|The Admiral's List: Remember Serroco! Edition]]" — [[Knights of the Old Republic 16|*Knights of the Old Republic* 16]]
 [^Knight-Errant-13]: [[Knight Errant (novel)|*Knight Errant*]]
-[^Faraway--Star-Wars-Knights-of-the-Old-Republic-31--14]: [*Star Wars: Knights of the Old Republic #31*](https://www.farawaypress.com/comics/swknights/swkotor31.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211073430/https://www.farawaypress.com/comics/swknights/swkotor31.html)) John Jackson Miller's production notes for issue #31 confirm that the Vanjervalis system was not on the *Courageous*.
+[^Faraway--Star-Wars-Knights-of-the-Old-Republic-31--14]: [*Star Wars: Knights of the Old Republic #31*](https://www.farawaypress.com/comics/swknights/swkotor31.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211073430/https://www.farawaypress.com/comics/swknights/swkotor31.html)) John Jackson Miller's production notes for issue #31 confirm that the Vanjervalis system was not on the *Courageous*.
 [^KOTOR32-15]: [[Knights of the Old Republic 32|*Knights of the Old Republic* 32]]
 [^KOTOR35-16]: [[Knights of the Old Republic 35|*Knights of the Old Republic* 35]]
 [^KOTOR49-17]: [[Knights of the Old Republic 49|*Knights of the Old Republic* 49]]
@@ -200,17 +200,17 @@ The names of *Inexpugnable*-class vessels were derived from real-world naval shi
 [^DoF-21]: *[[Star Wars - Knights of the Old Republic - Days of Fear|Star Wars: Knights of the Old Republic: Days of Fear]]*
 [^NoA-22]: *[[Star Wars - Knights of the Old Republic - Nights of Anger|Star Wars: Knights of the Old Republic: Nights of Anger]]*
 [^Penciler-23]: [[Alan Robinson]] was the penciller for *KOTOR 31*, whereas *KOTOR 13-15* were penciled by [[Dustin Weaver]] and [[Brian Ching]].
-[^Faraway-24]: [KOTOR Countdown #3: Just-Asked Questions, Part Four](https://www.farawaypress.com/blog/2010/02/16/kotor-countdown-3-just-asked-questions) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200805132644/https://www.farawaypress.com/blog/2010/02/16/kotor-countdown-3-just-asked-questions))
-[^Faraway--Star-Wars-Knights-of-the-Old-Republic-8--25]: [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
-[^Faraway--Star-Wars-Knights-of-the-Old-Republic-16--26]: [*Star Wars: Knights of the Old Republic #16*](https://www.farawaypress.com/comics/swknights/swkotor16.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211141748/https://www.farawaypress.com/comics/swknights/swkotor16.html))
+[^Faraway-24]: [KOTOR Countdown #3: Just-Asked Questions, Part Four](https://www.farawaypress.com/blog/2010/02/16/kotor-countdown-3-just-asked-questions) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200805132644/https://www.farawaypress.com/blog/2010/02/16/kotor-countdown-3-just-asked-questions))
+[^Faraway--Star-Wars-Knights-of-the-Old-Republic-8--25]: [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
+[^Faraway--Star-Wars-Knights-of-the-Old-Republic-16--26]: [*Star Wars: Knights of the Old Republic #16*](https://www.farawaypress.com/comics/swknights/swkotor16.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141748/https://www.farawaypress.com/comics/swknights/swkotor16.html))
 [^Indef-27]: [INDEFATIGABLE(44)\[1784](http://www.ageofnelson.org/MichaelPhillips/info.php?ref=1207)\] on [www.ageofnelson.org](http://www.ageofnelson.org) ([backup link](https://web.archive.org/web/20161129025008/http://www.ageofnelson.org/MichaelPhillips/info.php?ref=1207)), though the origin of the name has not been confirmed by John Jackson Miller
 [^Swift-28]: [SWIFTSURE(74)\[1784](http://www.ageofnelson.org/MichaelPhillips/info.php?ref=2161)\] on [www.ageofnelson.org](http://www.ageofnelson.org) ([backup link](https://web.archive.org/web/20100703133155/http://www.ageofnelson.org/MichaelPhillips/info.php?ref=2161)), though the origin of the name has not been confirmed by John Jackson Miller
 
 ## External links
 
 - [Inexpugnable-class tactical command ship](https://swtor.fandom.com/wiki/Inexpugnable-class_tactical_command_ship) on [Star Wars: The Old Republic Wiki](https://swtor.fandom.com/wiki/)
-- [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
-- [*Star Wars: Knights of the Old Republic #13*](https://www.farawaypress.com/comics/swknights/swkotor13.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211132500/https://www.farawaypress.com/comics/swknights/swkotor13.html))
+- [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
+- [*Star Wars: Knights of the Old Republic #13*](https://www.farawaypress.com/comics/swknights/swkotor13.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211132500/https://www.farawaypress.com/comics/swknights/swkotor13.html))
 - ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800)
 
    [KotOR #16 -- We don't negotiate with dead Padawans!](https://web.archive.org/web/20080110111049/http://www.darkhorse.com/boards/viewtopic.php?t=11396) by John Jackson Miller on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[May 2]], [[2007]])  ([original site](http://www.darkhorse.com/boards/viewtopic.php?t=11396) is defunct)
@@ -223,4 +223,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Okr%C4%99t_dowodzenia_typu_Inexpugnable)
 
 - Related categories:
-- Inexpugnable-class ships
+- [[Category - Inexpugnable-class ships|Inexpugnable-class ships]]

@@ -1,11 +1,19 @@
 ---
 title: "Category:Missile Boats"
+aliases:
+  - "Category:Missile Boats"
+source: "https://starwars.fandom.com/wiki/Category:Missile_Boats"
+revision: 5565882
+archived: 2026-12-22
+categories:
+  - "[[Category - Cygnus Spaceworks products]]"
+  - "[[Category - Starfighters]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Missile Boats
+This category is for [[Missile Boat|Missile Boats]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

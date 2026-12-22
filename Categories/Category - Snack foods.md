@@ -1,15 +1,25 @@
 ---
 title: "Category:Snack foods"
+aliases:
+  - "Category:Snack foods"
+source: "https://starwars.fandom.com/wiki/Category:Snack_foods"
+revision: 13228136
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by meal]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Snack foods.
 
-# Snack foods
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AC%E1%83%90%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9B%E1%83%A1%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (74)
+## Pages in this category (75)
 
 - [[Andoan Fruit with Muja Sauce]]
 - [[Batuu Bits]]
@@ -20,6 +30,7 @@ tags:
 - [[Braboli]]
 - [[Brightgum]]
 - [[Caramel Apple Popped Grains]]
+- [[Category - Chips|Category:Chips]]
 - [[Chandad]]
 - [[Chips]]
 - [[Chocolate Popcorn with Crait Red Salt]]

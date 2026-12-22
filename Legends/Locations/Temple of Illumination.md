@@ -3,9 +3,10 @@ title: "Temple of Illumination"
 aliases:
   - "Chalactan Temple of Illumination"
 source: "https://starwars.fandom.com/wiki/Temple_of_Illumination"
-revision: 14999205
-archived: 2026-12-03
+revision: 15901010
+archived: 2026-12-21
 categories:
+  - "[[Category - Chalacta locations]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Temples]]"
 continuity: "Legends"

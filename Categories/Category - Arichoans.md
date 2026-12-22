@@ -1,11 +1,17 @@
 ---
 title: "Category:Arichoans"
+aliases:
+  - "Category:Arichoans"
+source: "https://starwars.fandom.com/wiki/Category:Arichoans"
+revision: 14693489
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Arichoans
+This category is for residents of [[Aricho]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

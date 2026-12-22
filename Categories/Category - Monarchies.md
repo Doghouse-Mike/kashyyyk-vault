@@ -1,11 +1,17 @@
 ---
 title: "Category:Monarchies"
+aliases:
+  - "Category:Monarchies"
+source: "https://starwars.fandom.com/wiki/Category:Monarchies"
+revision: 15823620
+archived: 2026-12-22
+categories:
+  - "[[Category - Governments by form of government]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Monarchies
+This category is for [[Monarchy|Monarchies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

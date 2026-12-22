@@ -6,8 +6,8 @@ aliases:
   - "T-7 disruptor rifle"
   - "T-7 ion disruptor"
 source: "https://starwars.fandom.com/wiki/T-7_ion_disruptor_rifle"
-revision: 15820270
-archived: 2026-12-03
+revision: 15905396
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Disruptor rifles]]"
@@ -135,6 +135,7 @@ The T-7 ion disruptor rifle made its first appearance in "[[Droids in Distress]]
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/T-7-Ionendisruptor)
+- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%99%CE%BF%CE%BD%CF%84%CE%B9%CE%BA%CF%8C_%CF%80%CE%B1%CF%81%CE%B5%CE%BC%CF%80%CE%BF%CE%B4%CE%B9%CF%83%CF%84%CE%B9%CE%BA%CF%8C_%CF%84%CE%BF%CF%85%CF%86%CE%AD%CE%BA%CE%B9_T-7)
 - [español](https://starwars.fandom.com/es/wiki/Rifle_disruptor_de_iones_T-7)
 - [français](https://starwars.fandom.com/fr/wiki/Perturbateur_Ionique_T-7)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/T-7_Ion_Disruptor)

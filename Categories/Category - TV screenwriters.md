@@ -1,15 +1,27 @@
 ---
 title: "Category:TV screenwriters"
+aliases:
+  - "Category:TV screenwriters"
+source: "https://starwars.fandom.com/wiki/Category:TV_screenwriters"
+revision: 11476035
+archived: 2026-12-22
+categories:
+  - "[[Category - Screenwriters]]"
+  - "[[Category - Television]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Screenwriters for the various *[[Star Wars]]* television series and films.
 
-# TV screenwriters
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%94%E1%83%9A%E1%83%94%E1%83%A1%E1%83%AA%E1%83%94%E1%83%9C%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dizi_senaristleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (121)
+## Pages in this category (123)
 
 - [[Amanda Rose Muñoz]]
 - [[Andrew Kreisberg]]
@@ -34,6 +46,7 @@ tags:
 - [[Bryan Andrews]]
 - [[Cameron Litvack]]
 - [[Carl Ellsworth]]
+- [[Category - Star Wars - Visions writers|Category:Star Wars: Visions writers]]
 - [[Charles Murray]]
 - [[Charley Feldman]]
 - [[Chris 'Doc' Wyatt|Chris "Doc" Wyatt]]
@@ -42,6 +55,7 @@ tags:
 - [[Christian Taylor]]
 - [[Christopher Ford]]
 - [[Christopher Yost]]
+- [[Claire Roi Harvey]]
 - [[Craig Titley]]
 - [[Craig Van Sickle]]
 - [[Damani Johnson]]

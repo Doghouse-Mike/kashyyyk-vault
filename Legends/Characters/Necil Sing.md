@@ -3,8 +3,8 @@ title: "Necil Sing"
 aliases:
   - "Necil"
 source: "https://starwars.fandom.com/wiki/Necil_Sing"
-revision: 15830041
-archived: 2026-12-02
+revision: 15892612
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Females]]"
@@ -35,13 +35,13 @@ tags:
 > | Eye color | Brown[^DB-1] |
 > | Skin color | Dark[^DB-1] |
 
-**Necil Sing** was a [[Human - Legends|Human]] [[Gender - Legends|female]] from the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]]. In [[22 BBY - Legends|22 BBY]], she visited the [[Outlander Club - Legends|Outlander Club]] in on that planet. During her visit, the [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] hid in the club from the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]]. Sing walked by Skywalker while he searched for Wesell, who was eventually found and apprehended.
+**Necil Sing** was a [[Human - Legends|Human]] [[Gender - Legends|female]] [[Coruscanti - Legends|from]] the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]]. In [[22 BBY - Legends|22 BBY]], she visited the [[Outlander Club - Legends|Outlander Club]] on her [[Homeworld - Legends|homeworld]]. During her visit, the [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] hid in the club from the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]]. Sing walked by Skywalker while he searched for Wesell, who was eventually found and apprehended.
 
 ## Biography
 
-The [[Human - Legends|Human]] [[Gender - Legends|female]] Necil Sing was a native of[^DB-1] the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^Complete-Locations-3] [[Coruscant - Legends|Coruscant]].[^DB-1] In [[22 BBY - Legends|22 BBY]],[^NEC-4] she[^Insider-2] was a patron of the [[Outlander Club - Legends|Outlander Club]],[^DB-1] a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]] of Coruscant,[^CSWE-5] during the [[Local day - Legends|night]] of the [[Plot to assassinate Senator Amidala - Legends|attempted assassination]] of [[Senator - Legends|Senator]] [[Padmé Amidala - Legends|Padmé Amidala]].[^AOTC-6]
+The [[Human - Legends|Human]] [[Gender - Legends|female]] Necil Sing was a [[Coruscanti - Legends|native]] [[Homeworld - Legends|of]][^DB-1] the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^Complete-Locations-3] [[Coruscant - Legends|Coruscant]].[^DB-1] In [[22 BBY - Legends|22 BBY]],[^NEC-4] she[^Insider-2] was a patron of the [[Outlander Club - Legends|Outlander Club]],[^DB-1] a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]] of Coruscant,[^CSWE-5] on the [[Local day - Legends|night]] of the [[Plot to assassinate Senator Amidala - Legends|attempted assassination]] of [[Senator - Legends|Senator]] [[Padmé Amidala - Legends|Padmé Amidala]].[^AOTC-6]
 
-After the [[Assassin - Legends|assassin]], [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]], ran into the club, Sing talked with a Human next to[^AOTC-6] a [[Turbolift - Legends|turbolift]][^Complete-Locations-3] when the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] entered searching for Wesell. She continued to stay close to the Human as Kenobi drank at the club's bar. The woman later walked alone through the club, eventually making her way past Skywalker as he surveyed the crowd. After Kenobi [[Dismemberment - Legends|slashed]] Wesell with his [[Lightsaber - Legends|lightsaber]], Sing was stood with another Human near the entrance while the Jedi escorted the apprehended bounty hunter out of the nightclub.[^AOTC-6]
+After the [[Assassin - Legends|assassin]], [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]], ran into the club, Sing talked with a Human next to[^AOTC-6] a [[Turbolift - Legends|turbolift]][^Complete-Locations-3] when the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] entered searching for Wesell. She continued to stay close to the Human as Kenobi drank at the club's bar. The woman later walked alone through the club, eventually crossing in front of Skywalker as he surveyed the crowd for the bounty hunter. After Kenobi [[Dismemberment - Legends|slashed]] Wesell with his [[Lightsaber - Legends|lightsaber]], Sing stood with another Human near the entrance while the Jedi escorted the apprehended bounty hunter out of the nightclub.[^AOTC-6]
 
 ## Personality and traits
 
@@ -65,9 +65,7 @@ During her visit to the Outlander, she wore a dark, sleaveless [[Clothing - Lege
 
 Necil Sing was first revealed when the extra portraying the character introduced the ninth episode of *on location*.
 
-Necil Sing first appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^AOTC-6] which released on [[May 16]], [[2002]].[^Year-8] The Outlander Club scenes including Sing, who was portrayed by uncredited extra,[^AOTC-6] were shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-9] The extra playing the character, in costume, introduced the ninth episode of the Episode II behind-the-scenes video series [[On location|*on location*]].[^On-location-10] The episode, "In The Money," released on [[September 9]], [[2000]].[^Archive-11]
-
-Sing was first identified in an Episode II [[Depth Commentary]] available on [[StarWars.com]] that could be accessed through the DVD-ROM home release of Attack of the Clones[^DepthCommentary-12] on [[November 12]], 2002.[^DVD-13] The character's name is anagram for "licensing."[^Insider-2]
+Necil Sing first appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^AOTC-6] which released on [[May 16]], [[2002]].[^Year-8] The Outlander Club scenes including Sing, who was portrayed by uncredited extra,[^AOTC-6] were shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-9] The extra playing the character, in costume, introduced the ninth episode of the Episode II behind-the-scenes video series [[On location|*on location*]].[^On-location-10] The episode, "In The Money," released on [[September 9]], [[2000]].[^Archive-11] Sing was first identified in an Episode II [[Depth Commentary]] available on [[StarWars.com]] that could be accessed through the DVD-ROM home release of Attack of the Clones[^DepthCommentary-12] on [[November 12]], 2002.[^DVD-13] The character's name is anagram for "licensing."[^Insider-2]
 
 ## Appearances
 

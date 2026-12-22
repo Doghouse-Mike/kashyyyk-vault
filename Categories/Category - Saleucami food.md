@@ -1,11 +1,18 @@
 ---
 title: "Category:Saleucami food"
+aliases:
+  - "Category:Saleucami food"
+source: "https://starwars.fandom.com/wiki/Category:Saleucami_food"
+revision: 8172273
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Saleucami]]"
+  - "[[Category - Food by culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Saleucami food
+Food and beverages from the [[Planet|planet]] [[Saleucami]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

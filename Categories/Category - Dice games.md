@@ -1,11 +1,16 @@
 ---
 title: "Category:Dice games"
+aliases:
+  - "Category:Dice games"
+source: "https://starwars.fandom.com/wiki/Category:Dice_games"
+revision: 12006242
+archived: 2026-12-21
+categories:
+  - "[[Category - Games]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dice games
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

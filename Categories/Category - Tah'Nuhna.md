@@ -1,11 +1,17 @@
 ---
 title: "Category:Tah'Nuhna"
+aliases:
+  - "Category:Tah'Nuhna"
+source: "https://starwars.fandom.com/wiki/Category:Tah'Nuhna"
+revision: 10361209
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tah'Nuhna
+This category is for [[Tah'Nuhna (species)|Tah'Nuhna]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

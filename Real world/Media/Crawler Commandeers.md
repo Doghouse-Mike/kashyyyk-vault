@@ -3,8 +3,8 @@ title: "Crawler Commandeers"
 aliases:
   - "Crawler Commanders"
 source: "https://starwars.fandom.com/wiki/Crawler_Commandeers"
-revision: 15878697
-archived: 2026-12-02
+revision: 15904849
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Canon media]]"
@@ -171,7 +171,7 @@ Locations
 
 Organizations and titles
 
-| - [[Alliance to Restore the Republic]]   - [[Alliance High Command]]   - [[Alliance Military]]     - [[Rebel Alliance Navy]] (Mentioned only)     - [[Massassi Group]]       - [[Spectres]]     - [[Alliance Army]]       - [[Rebel trooper]]     - [[Alliance officer\|Rebel officer]]     - [[Rebel technician]]   - [[Lothal resistance group]] - [[Bridger family]] - [[Broken Horn Syndicate]] - [[Crime lord]] - [[Enslaver]] - [[Galactic Empire]]   - [[Imperial High Command]] (Mentioned only in aurebesh)   - [[Imperial Military]]     - [[Imperial Army]]       - [[Stormtrooper Corps]]         - [[Squad 2 (Crawler 413-24)\|Squad two]] (First appearance)         - [[Stormtrooper]]           - [[Heavy Weapons Stormtrooper]]           - [[Stormtrooper Commander]]     - [[Lothal garrison]]   - [[Senator]] (Mentioned only) | - [[House of Organa]] (Appears in hologram)   - [[First Chairman]] (Appears in hologram)   - [[Viceroy]] (Appears in hologram) - [[Jedi]]   - [[Jedi Knight]]   - [[Padawan]] - [[Mandalorian]]   - [[House Vizsla]]     - [[Clan Wren]] - [[Mining Guild]]   - [[Foreman]]   - [[Miner]] - [[Mothma family]] - [[Officer]]   - [[Admiral]] (Mentioned only)   - [[Captain]]   - [[Commander]]   - [[General]]   - [[Lieutenant Commander]] - [[Pirate]] (Mentioned only) - [[Syndulla clan]] - [[Technician]] |
+| - [[Alliance to Restore the Republic]]   - [[Alliance High Command]]   - [[Alliance Military]]     - [[Rebel Alliance Navy]] (Mentioned only)     - [[Massassi Group]]       - [[Spectres]]     - [[Alliance Army]]       - [[Rebel trooper]]     - [[Alliance officer\|Rebel officer]]     - [[Rebel technician]]   - [[Lothal resistance group]] - [[Bridger family]] - [[Broken Horn Syndicate]] - [[Crime lord]] - [[Enslaver]] - [[Galactic Empire]]   - [[Imperial High Command]] (Mentioned only in aurebesh)   - [[Imperial Military]]     - [[Imperial Army]]       - [[Stormtrooper Corps]]         - [[Squad 2 (Crawler 413-24)\|Squad two]] (First appearance)         - [[Stormtrooper]]           - [[Heavy Weapons Stormtrooper]]           - [[Stormtrooper Commander]]     - [[Lothal garrison]]   - [[Senator]] (Mentioned only) | - [[House of Organa]] (Appears in hologram)   - [[First Chairman]] (Appears in hologram)   - [[Viceroy]] (Appears in hologram) - [[Jedi]]   - [[Jedi Knight]]   - [[Padawan]] - [[Mandalorian]]   - [[House Vizsla]]     - [[Clan Wren]] - [[Mining Guild]]   - [[Foreman]]   - [[Miner]] - [[Mothma family]] - [[Officer]]   - [[Admiral]] (Mentioned only)   - [[Captain]]   - [[Commander]]   - [[General]]   - [[Lieutenant Commander]] - [[Pirate]] (Mentioned only) - [[Semaj family]] - [[Syndulla clan]] - [[Technician]] |
 | --- | --- |
 
 Sentient species

@@ -3,8 +3,8 @@ title: "Brother/Legends"
 aliases:
   - "Brother/Legends"
 source: "https://starwars.fandom.com/wiki/Brother/Legends"
-revision: 15759810
-archived: 2026-12-02
+revision: 15887687
+archived: 2026-12-21
 categories:
   - "[[Category - Dathomirian titles]]"
   - "[[Category - Legends articles]]"

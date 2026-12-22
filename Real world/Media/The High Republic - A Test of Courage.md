@@ -4,8 +4,8 @@ aliases:
   - "The High Republic: A Test of Courage"
   - "A Test of Courage"
 source: "https://starwars.fandom.com/wiki/The_High_Republic:_A_Test_of_Courage"
-revision: 15874209
-archived: 2026-12-03
+revision: 15895403
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -69,7 +69,7 @@ While fleeing through the ship's passenger hallway, Imri and the others discover
 
 Inside the hangar, the group discover the remains of three disintegrated [[Service droid|service droids]]. Vern realizes that the [[Attack on the Steady Wing|accident]] that struck the ship was no "Emergence" but was the result of sabotage. With the *Steady Wing* disintegrating, the youngsters escape aboard the shuttle. They escape before the *Steady Wing* explodes, killing Master Douglas, the Dalnan delegation, and numerous crew and passengers. Through the Force, Imri senses the [[Death|death]] of Master Douglas.
 
-While Avon pilots the unshielded shuttle, Vernestra and Imri uses the Force to shield the ship from debris. During the escape flight, Avon tells the others that she learned to fly through a [[Flight simulator - Legends|simulator]] and had been "borrowing" real ships since the age of six. J-6 adds that she meant stealing. Meanwhile, a grieving Honesty experiences regret for arguing with his father and not making up prior with him prior to his death. Honesty finds a kindred spirit in the older boy Imri, who is also coming to terms with the untimely death of his Master Douglas, whom he regards as a father figure.
+While Avon pilots the unshielded shuttle, Vernestra and Imri uses the Force to shield the ship from debris. During the escape flight, Avon tells the others that she learned to fly through a [[Flight simulator|simulator]] and had been "borrowing" real ships since the age of six. J-6 adds that she meant stealing. Meanwhile, a grieving Honesty experiences regret for arguing with his father and not making up with him prior to his death. Honesty finds a kindred spirit in the older boy Imri, who is also coming to terms with the untimely death of his Master Douglas, whom he regards as a father figure.
 
 Though grieving the death of Master Douglas, Vernestra does her best to comfort the grieving Imri and Honesty Weft. Avon informs Vernestra that she and J-6 have been unable to activate the comms since clearing the debris field. While observing the shuttle's [[Hyperdrive|hyperdrive]] unit, J-6 discovers that the hyperdrive was deliberately sabotaged. Discussing the destruction of the *Steady Wing*, the trio deduce that the ship was destroyed by a series of explosives rigged to explode in a sequence.
 

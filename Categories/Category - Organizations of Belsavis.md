@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of Belsavis"
+aliases:
+  - "Category:Organizations of Belsavis"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Belsavis"
+revision: 14943919
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Belsavis
+This category is for organizations of [[Belsavis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

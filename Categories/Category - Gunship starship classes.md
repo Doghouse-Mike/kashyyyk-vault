@@ -1,15 +1,29 @@
 ---
 title: "Category:Gunship starship classes"
+aliases:
+  - "Category:Gunship starship classes"
+source: "https://starwars.fandom.com/wiki/Category:Gunship_starship_classes"
+revision: 15560596
+archived: 2026-12-21
+categories:
+  - "[[Category - Starship classes]]"
+kind: "Starships"
+ship_class: "Shuttles & small craft"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Gunboat - Legends|Gunboat/Legends]] and [[Gunship - Legends|gunship]] classes.
 
-# Gunship starship classes
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_ca%C3%B1oneras)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Canonni%C3%A8re)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A5%E1%83%95%E1%83%94%E1%83%9B%E1%83%94%E1%83%AE%E1%83%94%E1%83%91%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%9C%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Silah_gemisi_s%C4%B1n%C4%B1flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (60)
+## Pages in this category (62)
 
 - [[AEG-77 Vigo]]
 - [[Alderaanian gunship]]
@@ -21,6 +35,8 @@ tags:
 - [[Batil]]
 - [[Braha'tok-class gunship]]
 - [[Braha'tok-class gunship - Legends|Braha'tok-class gunship/Legends]]
+- [[Category - Assault gunship classes|Category:Assault gunship classes]]
+- [[Category - Low Altitude Assault Transport variants|Category:Low Altitude Assault Transport variants]]
 - [[Corporate Sector gunship]]
 - [[DP20 gunship]]
 - [[DP20 gunship - Legends|DP20 gunship/Legends]]

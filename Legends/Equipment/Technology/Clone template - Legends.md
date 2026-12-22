@@ -5,8 +5,8 @@ aliases:
   - "Prime Clone"
   - "Prime clone"
 source: "https://starwars.fandom.com/wiki/Clone_template/Legends"
-revision: 15797420
-archived: 2026-12-02
+revision: 15905843
+archived: 2026-12-21
 categories:
   - "[[Category - Cloning technology]]"
   - "[[Category - Legends articles]]"
@@ -50,7 +50,7 @@ A clone observing the corpse of his template alongside his creator
 
 A prime [[Cloning - Legends|clone]] was the designation[^OpenSeasons-3] of an [[Species - Legends|organic]] subject—the original host—whose [[DNA - Legends|genetic code]] provided the basis for single or multiple clones. Despite the name, the primes were themselves not necessarily clones.[^EpisodeII-4] The first step in the process of cloning was the extraction of cells from the prime clone.[^DES-5] The cells could then be artificially manipulated to grow either an exact or modified version of the original subject. Under a stable and unmodified cloning process, a clone was physically identical to the prime clone.[^EpisodeII-4] Unstable procedures, however, resulted in physically deformed copies, which were generally termed as genetic failures.[^TFUIIvg-2]
 
-A prime clone's psychological traits could also be copied and implanted—in the form of [[Memory flash|memory flashes]]—into a clone subject.[^TFUIIvg-2] By scanning and duplicating the original host's brain patterns,[^TFUIIc-6] a clone could essentially inherit the identity of its template, although some personality traits could be more dominant than others. According to [[Ni-Ke-Vanz]], an expert on [[Khommite - Legends|Khommite]] cloning processes, clones were psychologically different versions of their genetic donor.[^TFUIIn-7] However, the use of memory flashes could also produce mental instability, ranging from confusion to [[Clone madness|insanity]], thus causing the clone subject to suffer from an identity crisis. A clone could only successfully absorb the memory flashes if it was able to compartmentalize them, thus allowing it to distinguish its own experiences from the genetic template's memories.[^TFUIIdb-8]
+A prime clone's psychological traits could also be copied and implanted—in the form of [[Memory flash|memory flashes]]—into a clone subject.[^TFUIIvg-2] By scanning and duplicating the original host's brain patterns,[^TFUIIc-6] a clone could essentially inherit the identity of its template, although some personality traits could be more dominant than others. According to [[Ni-Ke-Vanz]], an expert on [[Khommite - Legends|Khommite]] cloning processes, clones were psychologically different versions of their genetic donor.[^TFUIIn-7] However, the use of memory flashes could also produce mental instability, ranging from confusion to [[Clone madness - Legends|insanity]], thus causing the clone subject to suffer from an identity crisis. A clone could only successfully absorb the memory flashes if it was able to compartmentalize them, thus allowing it to distinguish its own experiences from the genetic template's memories.[^TFUIIdb-8]
 
 ## History
 

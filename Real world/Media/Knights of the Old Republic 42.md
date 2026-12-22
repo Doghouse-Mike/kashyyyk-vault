@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Knights of the Old Republic 42: Masks"
   - "Star Wars: Knights of the Old Republic 42: Masks"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_42"
-revision: 14804372
-archived: 2026-12-02
+revision: 15893624
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -140,7 +140,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic #42--Masks](https://www.darkhorse.com/Comics/15-954/Star-Wars-Knights-of-the-Old-Republic-42--Masks) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102134057/https://www.darkhorse.com/Comics/15-954/Star-Wars-Knights-of-the-Old-Republic-42--Masks))
 - [Star Wars: Knights of the Old Republic (2006) #42](https://www.marvel.com/comics/issue/54361/star_wars_knights_of_the_old_republic_2006_42) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20230103184119/https://www.marvel.com/comics/issue/54361/star_wars_knights_of_the_old_republic_2006_42))
-- [*Star Wars: Knights of the Old Republic #42*](https://www.farawaypress.com/comics/swknights/swkotor42.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211074051/https://www.farawaypress.com/comics/swknights/swkotor42.html))
+- [*Star Wars: Knights of the Old Republic #42*](https://www.farawaypress.com/comics/swknights/swkotor42.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211074051/https://www.farawaypress.com/comics/swknights/swkotor42.html))
 
 In other languages
 

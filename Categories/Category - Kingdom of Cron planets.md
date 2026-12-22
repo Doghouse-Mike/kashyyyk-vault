@@ -1,15 +1,22 @@
 ---
 title: "Category:Kingdom of Cron planets"
+aliases:
+  - "Category:Kingdom of Cron planets"
+source: "https://starwars.fandom.com/wiki/Category:Kingdom_of_Cron_planets"
+revision: 14759846
+archived: 2026-12-22
+categories:
+  - "[[Category - Kingdom of Cron astronomical objects]]"
+  - "[[Category - Planets by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kingdom of Cron planets
+This category is for [[Planet - Legends|planets]] affiliated with the [[Kingdom of Cron]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (25)
 
 - [[Algor]]
 - [[Arcan IV]]
@@ -18,6 +25,7 @@ tags:
 - [[Barseg]]
 - [[Brigia - Legends|Brigia/Legends]]
 - [[Caluula - Legends|Caluula/Legends]]
+- [[Category - Four Thrones of Cron|Category:Four Thrones of Cron]]
 - [[Corlass]]
 - [[Corlax 4]]
 - [[Derellium]]

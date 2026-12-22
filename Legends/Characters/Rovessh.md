@@ -1,9 +1,10 @@
 ---
 title: "Rovessh"
 source: "https://starwars.fandom.com/wiki/Rovessh"
-revision: 15791277
-archived: 2026-12-03
+revision: 15891393
+archived: 2026-12-21
 categories:
+  - "[[Category - Bounty Hunters' Guild]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Trandoshans]]"

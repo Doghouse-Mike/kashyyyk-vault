@@ -1,15 +1,30 @@
 ---
 title: "Category:Yacht classes"
+aliases:
+  - "Category:Yacht classes"
+source: "https://starwars.fandom.com/wiki/Category:Yacht_classes"
+revision: 14077032
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes]]"
+kind: "Starships"
+ship_class: "Shuttles & small craft"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for classes of [[Yacht - Legends|yacht]].
 
-# Yacht classes
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_yates)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%90%E1%83%AE%E1%83%A2%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+
+- Related categories:
+- [[Category - Yachts|Yachts]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (63)
+## Pages in this category (65)
 
 - [[121-B]]
 - [[1550-LEX space yacht]]
@@ -18,6 +33,8 @@ tags:
 - [[Ambassador-class shuttle]]
 - [[Averis Starburst]]
 - [[Baudo-class star yacht]]
+- [[Category - Caravel classes|Category:Caravel classes]]
+- [[Category - Star skiff classes|Category:Star skiff classes]]
 - [[Courier-class yacht]]
 - [[DPx yacht]]
 - [[FX-77 Star Yacht]]

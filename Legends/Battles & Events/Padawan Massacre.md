@@ -4,8 +4,8 @@ aliases:
   - "Padawan Massacre of Taris"
   - "Padawan Massacres of Taris"
 source: "https://starwars.fandom.com/wiki/Padawan_Massacre"
-revision: 15790768
-archived: 2026-12-02
+revision: 15893497
+archived: 2026-12-21
 categories:
   - "[[Category - Battles during the Old Sith Wars]]"
   - "[[Category - Battles of Taris]]"
@@ -243,7 +243,7 @@ The Padawan Massacre occurred in [[Knights of the Old Republic 1|*Knights of the
 [^EGTW-23]: *[[The Essential Guide to Warfare]]*
 [^prime-24]: "[[The Taris Holofeed - Prime Edition|The Taris Holofeed: Prime Edition]]" — [[Star Wars - Knights of the Old Republic - Rebellion flip-book|*Star Wars: Knights of the Old Republic/Rebellion* flip-book]]
 [^Wookieepedia-25]: [Padawan Massacres of Taris](https://starwars.fandom.com/wiki/Padawan_Massacre?oldid=263881) on [[Wookieepedia]], as it appeared when it was created on [[January 26]], [[2006]]
-[^kotor6jjm-26]: [*Star Wars: Knights of the Old Republic #6*](https://www.farawaypress.com/comics/swknights/swkotor06.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211073441/https://www.farawaypress.com/comics/swknights/swkotor06.html))
+[^kotor6jjm-26]: [*Star Wars: Knights of the Old Republic #6*](https://www.farawaypress.com/comics/swknights/swkotor06.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211073441/https://www.farawaypress.com/comics/swknights/swkotor06.html))
 [^kotor11-27]: [[Knights of the Old Republic 11|*Knights of the Old Republic* 11]] |
 | --- |
 

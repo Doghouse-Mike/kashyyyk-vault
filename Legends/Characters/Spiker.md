@@ -1,8 +1,8 @@
 ---
 title: "Spiker"
 source: "https://starwars.fandom.com/wiki/Spiker"
-revision: 15806559
-archived: 2026-12-03
+revision: 15892086
+archived: 2026-12-21
 categories:
   - "[[Category - Chiss]]"
   - "[[Category - Criminals]]"
@@ -203,7 +203,7 @@ At [[Celebration VI]], author [[Ryder Windham]] suggested to [[Leland Chee]], ke
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Unusual Suspects]]" — [[Star Wars Gamer 6|*Star Wars Gamer* 6]] (Picture only)
-- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]*
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*

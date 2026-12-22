@@ -6,8 +6,8 @@ aliases:
   - "Neo-Crusader Assault armor"
   - "Neo-Crusader shock armor"
 source: "https://starwars.fandom.com/wiki/Neo-Crusader_assault_armor"
-revision: 14667141
-archived: 2026-12-02
+revision: 15893521
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mandalorian armor]]"
@@ -99,4 +99,4 @@ The Mandalorian assault armor first appeared in the [[2004]] [[Star Wars video g
 
 ## External links
 
-- [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
+- [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))

@@ -1,11 +1,19 @@
 ---
 title: "Category:Dumplings"
+aliases:
+  - "Category:Dumplings"
+source: "https://starwars.fandom.com/wiki/Category:Dumplings"
+revision: 14419574
+archived: 2026-12-21
+categories:
+  - "[[Category - Food by type]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Dumplings
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:B%C3%B6rekler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

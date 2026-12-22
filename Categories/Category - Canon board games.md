@@ -1,15 +1,23 @@
 ---
 title: "Category:Canon board games"
+aliases:
+  - "Category:Canon board games"
+source: "https://starwars.fandom.com/wiki/Category:Canon_board_games"
+revision: 14556192
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon games]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Canon board games
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%92%E1%83%98%E1%83%93%E1%83%9D_%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (34)
+## Pages in this category (35)
 
 - [[Carcassonne - Star Wars|Carcassonne: Star Wars]]
 - [[Carcassonne - Star Wars – Erweiterung 1|Carcassonne: Star Wars – Erweiterung 1]]
@@ -17,6 +25,7 @@ tags:
 - [[Clue - Star Wars|Clue: Star Wars]]
 - [[Escape Game Star Wars]]
 - [[Loopin' Chewie]]
+- [[Mind the Gap - Star Wars Edition|Mind the Gap: Star Wars Edition]]
 - [[Monopoly - Star Wars|Monopoly: Star Wars]]
 - [[Monopoly - Star Wars (Open & Play)|Monopoly: Star Wars (Open & Play)]]
 - [[Monopoly - Star Wars 40th Anniversary Edition|Monopoly: Star Wars 40th Anniversary Edition]]

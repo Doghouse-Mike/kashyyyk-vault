@@ -1,8 +1,8 @@
 ---
 title: "Siniteen"
 source: "https://starwars.fandom.com/wiki/Siniteen"
-revision: 15819378
-archived: 2026-12-03
+revision: 15894727
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mid Rim sentient species]]"
@@ -133,7 +133,7 @@ The Siniteen Patron Pons Limbic
 
 [[Pons Limbic]] was a Siniteen who was nicknamed "Brainiac" for his ability to mentally calculate hyperspace jumps.[^AEYNTK-34] He frequented[^Alien-Archive-1] Chalmun's Spaceport Cantina at the [[Mos Eisley]] [[Spaceport|spaceport]] on the planet Tatooine,[^CL-35] and in 1 BBY,[^IVDate-36] sat at a table within the establishment alongside patrons [[Hem Dazon]], [[Bom Vimdin]], [[Arleil Schous]], and [[Braconnor Bakiska]].[^AEYNTK-34] The group were refreshing themselves[^GalacticFiles-37] when Jedi-in-exile [[Obi-Wan Kenobi]] and a young [[Luke Skywalker]] entered the cantina seeking a [[Pilot|pilot]] to take them to [[Alderaan]].[^ANH-4]
 
-Both Limbic and Vimdin were present in the cantina again after the [[Battle of Yavin]][^SW5-38], in [[0 ABY]][^ComicDate-39] when the bounty hunter [[Boba Fett]] arrived seeking information on Luke Skywalke, remaining silent following his inquiry.[^SW5-38]
+Both Limbic and Vimdin were present in the cantina again after the [[Battle of Yavin]][^SW5-38], in [[0 ABY]][^ComicDate-39] when the bounty hunter [[Boba Fett]] arrived seeking information on Luke Skywalker, remaining silent following his inquiry.[^SW5-38]
 
 Shortly after the [[Battle of Yavin]], a Siniteen sat in a [[Unidentified bar (Nar Shaddaa)|bar]] on [[Nar Shaddaa]] next to an [[Abyssin]] when Luke Skywalker entered. The [[Unidentified Zabrak bartender|Zabrak bartender]] ordered the patrons to attack and rob Skywalker, and the Siniteen followed the command alongside the others, only to be punched in the face by Skywalker.[^Star-Wars-8-40] Later, a Siniteen sat in a [[Unidentified casino (Han Solo)|casino]] gambling with [[Han Solo]]. Solo was using the [[Alliance to Restore the Republic|Rebellion]]’s [[Credit chip|money]], claiming he was merely doubling it, when in actuality he was cheating. When the other patrons discovered his deceit, they ran him out of the cantina without recovering the stolen funds.[^SW16-41] In [[3 ABY]],[^WOTBFHA-Date-42] when Boba Fett entered a [[Gladiator|gladiatorial]] championship on Nar Shaddaa, a Siniteen cheered on the fighters from the stands of the [[Garkata Fighting Arena]].[^War-of-the-Bounty-Hunters-1-43]
 
@@ -246,4 +246,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Siniteen)
 
 - Related categories:
-- Siniteen
+- [[Category - Siniteen|Siniteen]]

@@ -1,11 +1,28 @@
 ---
 title: "Category:Green Squadron personnel"
+aliases:
+  - "Category:Green Squadron personnel"
+source: "https://starwars.fandom.com/wiki/Category:Green_Squadron_personnel"
+revision: 12279979
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance Starfighter Corps personnel]]"
+  - "[[Category - Massassi Group personnel]]"
+  - "[[Category - New Republic Starfighter Corps personnel]]"
+  - "[[Category - Pilots]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category contains the personnel of [[Green Squadron (Rebel Alliance)|Green Squadron]].
 
-# Green Squadron personnel
+It also covers personnel that served in [[Green Squadron (Rebel Alliance) - Legends|Green Squadron]] in [[Star Wars Legends|*Star Wars* Legends]].
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Personal_del_Escuadr%C3%B3n_Verde)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%AC%E1%83%95%E1%83%90%E1%83%9C%E1%83%94_%E1%83%94%E1%83%A1%E1%83%99%E1%83%90%E1%83%93%E1%83%A0%E1%83%98%E1%83%9A%E1%83%98%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ye%C5%9Fil_Filo_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

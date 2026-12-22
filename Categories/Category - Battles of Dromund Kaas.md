@@ -1,11 +1,22 @@
 ---
 title: "Category:Battles of Dromund Kaas"
+aliases:
+  - "Category:Battles of Dromund Kaas"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Dromund_Kaas"
+revision: 13551203
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Dromund system]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles, missions, conflicts, etc. on or around [[Dromund Kaas - Legends|Dromund Kaas]].
 
-# Battles of Dromund Kaas
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dromund_Kaas_sava%C5%9Flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

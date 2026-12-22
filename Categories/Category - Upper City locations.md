@@ -1,11 +1,18 @@
 ---
 title: "Category:Upper City locations"
+aliases:
+  - "Category:Upper City locations"
+source: "https://starwars.fandom.com/wiki/Category:Upper_City_locations"
+revision: 15178348
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by planetary region]]"
+  - "[[Category - Taris locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Upper City locations
+Locations in the [[Upper City]] on [[Taris - Legends|Taris]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

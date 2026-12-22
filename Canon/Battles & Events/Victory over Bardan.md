@@ -3,8 +3,8 @@ title: "Victory over Bardan"
 aliases:
   - "Assault on Cindermoor Station"
 source: "https://starwars.fandom.com/wiki/Victory_over_Bardan"
-revision: 15867237
-archived: 2026-12-03
+revision: 15904873
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 18 BBY]]"
   - "[[Category - Battles in the Mid Rim]]"
@@ -25,7 +25,7 @@ tags:
 > | Conflict | [[Hunt for Kundri Fathom]][^ZC-1] |
 > | Date | [[18 BBY]][^Date-2] |
 > | Place | Bardan's star system[^ZC-1] |
-> | Outcome | • [[Zero Company]] victory[^ZC-1]<br>• [[Death]] of [[Kundri Fathom]][^ZC-1]<br>• [[Shadow Plague]] subsides in its victims[^ZC-1] |
+> | Outcome | • [[Zero Company]] victory[^ZC-1]<br>• [[Death]] of [[Kundri Fathom]][^ZC-1]<br>• [[Shadow Plague]] subsides in its victims[^ZC-1]<br>• A [[Venator-class Star Destroyer\|*Venator*-class Star Destroyer]] is hijacked by Fathom's followers, jumping into [[Hyperspace\|hyperspace]] and remaining at large after the battle[^ZC-1] |
 
 > "*I knew you wouldn't forget me Hawks. Even you, in your willful ignorance, can't resist the call of the Infinite.*"\
 > "*I'm here to put an end to this Fathom! Simple as that!*"\
@@ -134,7 +134,7 @@ The cycle after the battle, the news report was heard by Hawks at the Den. Even 
 
 Assumption ends here.
 
-Following the battle, Hawks checked in with Halloren— now Zero Company's [[Intelligence officer|intelligence officer]]— at the Den's operations table, when the former ISB supervisor reported that Infinite Coil strongholds across the galaxy were being abandoned, but there still had not yet been any sign of the Coil's stolen Star Destroyer from the battle. Despite Hawks attempts to cheer Halloren up, the intelligence officer remained saddened despite their victory as the fragmentation of the Coil meant there was one less obstacle in the way of [[Imperial expansion]], especially with the role he played in the Empire's regime. Soon after Hawk's conversation with Halloren, Zero Company took on a mission to the Chommell sector, in which they were to smuggle a Rodian client past an Imperial checkpoint by going through a nearby asteroid belt.[^ZC-1]
+Following the battle, Hawks checked in with Halloren— now Zero Company's [[Intelligence officer|intelligence officer]]— at the Den's operations table, where the former ISB supervisor reported that Infinite Coil strongholds across the galaxy were being abandoned, but there still had not yet been any sign of the Coil's stolen Star Destroyer from the battle. Despite Hawks attempts to cheer Halloren up, the intelligence officer remained saddened despite their victory as the fragmentation of the Coil meant there was one less obstacle in the way of [[Imperial expansion]], especially with the role he played in the Empire's regime. Soon after Hawk's conversation with Halloren, Zero Company took on a mission to the Chommell sector, in which they were to smuggle a Rodian client past an Imperial checkpoint by going through a nearby asteroid belt.[^ZC-1]
 
 ## Behind the scenes
 

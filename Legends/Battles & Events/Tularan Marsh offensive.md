@@ -1,8 +1,8 @@
 ---
 title: "Tularan Marsh offensive"
 source: "https://starwars.fandom.com/wiki/Tularan_Marsh_offensive"
-revision: 15005021
-archived: 2026-12-03
+revision: 15905606
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 3641 BBY]]"
   - "[[Category - Battles in 3642 BBY]]"
@@ -25,7 +25,7 @@ tags:
 > | Conflict | [[Cold War (Galactic Republic–Sith Empire)\|Cold War]]<br>• [[Invasion of Taris]][^Dominating-Taris-2] |
 > | Date | c. [[3642 BBY\|3642]]—[[3641 BBY]][^TOR-dates-4] |
 > | Place | [[Taris - Legends\|Taris]][^Dominating-Taris-2]<br>• [[Tularan Marsh]][^TOR-Bonus-5] |
-> | Outcome | Decisive Imperial Victory<br>• Destruction of the secret Republic hangar[^TOR-Bonus4-6] |
+> | Outcome | Imperial Victory<br>• Destruction of the secret Republic hangar[^TOR-Bonus4-6] |
 
 The **Tularan Marsh offensive** was one of the last battles fought in the aftermath of the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]]'s [[Invasion of Taris]] and was considered the final push which drove the [[Galactic Republic - Legends|Galactic Republic]] off the [[Planet - Legends|planet]]. It concluded in the destruction of a secret Republic [[Hangar - Legends|hangar]] on the edges of the [[Tularan Marsh]], which threatened the Empire's [[Navy - Legends|naval]] dominance above [[Taris - Legends|Taris]], through an [[Orbital bombardment|orbital bombardment]].
 

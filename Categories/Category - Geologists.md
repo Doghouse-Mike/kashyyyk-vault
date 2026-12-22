@@ -1,11 +1,20 @@
 ---
 title: "Category:Geologists"
+aliases:
+  - "Category:Geologists"
+source: "https://starwars.fandom.com/wiki/Category:Geologists"
+revision: 13594008
+archived: 2026-12-21
+categories:
+  - "[[Category - Scientists by field]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **[[Geologist - Legends|geologists]]**.
 
-# Geologists
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jeologlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

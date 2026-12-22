@@ -1,11 +1,18 @@
 ---
 title: "Category:Moff Sarne's fleets"
+aliases:
+  - "Category:Moff Sarne's fleets"
+source: "https://starwars.fandom.com/wiki/Category:Moff_Sarne's_fleets"
+revision: 14764565
+archived: 2026-12-22
+categories:
+  - "[[Category - Fleets]]"
+  - "[[Category - Moff Sarne's forces]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Moff Sarne's fleets
+This category is for fleets serving the [[Moff Sarne's forces|forces]] of [[Moff - Legends|Moff]] [[Kentor Sarne]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

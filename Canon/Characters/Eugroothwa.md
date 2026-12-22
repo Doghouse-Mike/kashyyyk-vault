@@ -3,8 +3,8 @@ title: "Eugroothwa"
 aliases:
   - "Eugroothwa/Canon"
 source: "https://starwars.fandom.com/wiki/Eugroothwa"
-revision: 14806778
-archived: 2026-12-02
+revision: 15898185
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Kashyyyk residents]]"
@@ -47,8 +47,7 @@ Eugroothwa first appeared in the film [[Star Wars - Episode III Revenge of the S
 
 ## Sources
 
-
-   [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
+- [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]* (First identified as Eugroothwa)
 
 ## Notes and references
@@ -63,3 +62,4 @@ Eugroothwa first appeared in the film [[Star Wars - Episode III Revenge of the S
 In other languages
 
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%A6%E3%83%BC%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%B9%E3%83%AF)
+- [polski](https://www.ossus.pl/biblioteka/Eugroothwa)

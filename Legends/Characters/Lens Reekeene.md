@@ -1,8 +1,8 @@
 ---
 title: "Lens Reekeene"
 source: "https://starwars.fandom.com/wiki/Lens_Reekeene"
-revision: 15006643
-archived: 2026-12-02
+revision: 15889906
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance admirals and generals]]"
   - "[[Category - Females]]"
@@ -131,7 +131,7 @@ Lens Reekeene's eyes were described as blue in "The Long Shot Campaign," but the
 
 ## Notes and references
 
-[^LensAge-1]: The *[[Star Wars Campaign Pack]]* states Lens Reekeene as being "55 [[Standard year - Legends|standard years]] old." The events of "[[The Long Shot Campaign]]" as described in the *Star Wars Campaign Pack* take place "shortly after the [[Battle of Yavin - Legends|destruction]] of the first Death Star" which *[[The Essential Chronology (real-world book)|The Essential Chronology]] establishes to have taken place in [[0 ABY - Legends|0 ABY]].*
+[^LensAge-1]: The *[[Star Wars Campaign Pack]]* states Lens Reekeene as being "55 [[Standard year - Legends|standard years]] old." The events of "[[The Long Shot Campaign]]" as described in the *Star Wars Campaign Pack* take place "shortly after the [[Battle of Yavin - Legends|destruction]] of the first Death Star" which [[The Essential Chronology (real-world book)|*The Essential Chronology*]] establishes to have taken place in [[0 ABY - Legends|0 ABY]].
 [^CP-2]: *[[Star Wars Campaign Pack]]*
 [^RR-3]: *[[Rookies - Rendezvous|Rookies: Rendezvous]]*
 [^LensPrison-4]: The *[[Star Wars Campaign Pack]]* states Lens Reekeene was imprisoned "fifteen years ago." The events of "[[The Long Shot Campaign]]" as described in the *Star Wars Campaign Pack* take place "shortly after the [[Battle of Yavin - Legends|destruction]] of the first Death Star" which *[[The Essential Chronology (real-world book)|The Essential Chronology]] establishes to have taken place in [[0 ABY - Legends|0 ABY]].*

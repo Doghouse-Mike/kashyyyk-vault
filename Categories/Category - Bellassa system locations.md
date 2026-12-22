@@ -1,11 +1,18 @@
 ---
 title: "Category:Bellassa system locations"
+aliases:
+  - "Category:Bellassa system locations"
+source: "https://starwars.fandom.com/wiki/Category:Bellassa_system_locations"
+revision: 15133614
+archived: 2026-12-21
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations along the Hydian Way]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bellassa system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

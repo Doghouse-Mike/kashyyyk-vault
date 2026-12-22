@@ -3,8 +3,8 @@ title: "July 27"
 aliases:
   - "Jul 27"
 source: "https://starwars.fandom.com/wiki/July_27"
-revision: 15706508
-archived: 2026-12-02
+revision: 15889584
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -29,6 +29,7 @@ tags:
 - 2021 – [[The High Republic - Out of the Shadows (audiobook)|*The High Republic: Out of the Shadows* audiobook]] released.
 - [[2022]] – [[Doctor Aphra (2020) 22|*Doctor Aphra* (2020) 22]] published.
 - 2022 – [[Obi-Wan 3|*Obi-Wan* 3]] published.
+- [[2027]] – *[[Star Wars - A New Hope - A Visual Archive|Star Wars: A New Hope: A Visual Archive]]* to be published.
 
 ## Notes and references
 

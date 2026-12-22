@@ -1,15 +1,27 @@
 ---
 title: "Category:Outer Rim Territories organizations"
+aliases:
+  - "Category:Outer Rim Territories organizations"
+source: "https://starwars.fandom.com/wiki/Category:Outer_Rim_Territories_organizations"
+revision: 15538497
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by region]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for organizations operating in the [[Outer Rim Territories]].
 
-# Outer Rim Territories organizations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Organizaciones_de_los_Territorios_del_Borde_Exterior)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C4%B1%C5%9F_Halka_B%C3%B6lgeleri_organizasyonlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (177)
+## Pages in this category (212)
 
 - [[Aii`tkian Anthropologists]]
 - [[Amaxine warriors]]
@@ -24,6 +36,41 @@ tags:
 - [[Blue Stars]]
 - [[Boroklif's crew]]
 - [[Brigand]]
+- [[Category - Atrakenite Guild of Miners|Category:Atrakenite Guild of Miners]]
+- [[Category - Cloud City organizations|Category:Cloud City organizations]]
+- [[Category - Mek-Sha organizations|Category:Mek-Sha organizations]]
+- [[Category - Nal Hutta organizations|Category:Nal Hutta organizations]]
+- [[Category - Nar Shaddaa organizations|Category:Nar Shaddaa organizations]]
+- [[Category - Organizations of Akiva|Category:Organizations of Akiva]]
+- [[Category - Organizations of Begamor|Category:Organizations of Begamor]]
+- [[Category - Organizations of Belsavis|Category:Organizations of Belsavis]]
+- [[Category - Organizations of Celanon|Category:Organizations of Celanon]]
+- [[Category - Organizations of Dac|Category:Organizations of Dac]]
+- [[Category - Organizations of Dathomir|Category:Organizations of Dathomir]]
+- [[Category - Organizations of Eriadu|Category:Organizations of Eriadu]]
+- [[Category - Organizations of Lothal|Category:Organizations of Lothal]]
+- [[Category - Organizations of Melida - Daan|Category:Organizations of Melida/Daan]]
+- [[Category - Organizations of Mustafar|Category:Organizations of Mustafar]]
+- [[Category - Organizations of Ord Ryla|Category:Organizations of Ord Ryla]]
+- [[Category - Organizations of Ryloth|Category:Organizations of Ryloth]]
+- [[Category - Organizations of Stend VI|Category:Organizations of Stend VI]]
+- [[Category - Organizations of Sullust|Category:Organizations of Sullust]]
+- [[Category - Organizations of the Aakaash system|Category:Organizations of the Aakaash system]]
+- [[Category - Organizations of the Airam sector|Category:Organizations of the Airam sector]]
+- [[Category - Organizations of the Arkanis sector|Category:Organizations of the Arkanis sector]]
+- [[Category - Organizations of the Corporate Sector|Category:Organizations of the Corporate Sector]]
+- [[Category - Organizations of the Dalnan sector|Category:Organizations of the Dalnan sector]]
+- [[Category - Organizations of the Dantooine system|Category:Organizations of the Dantooine system]]
+- [[Category - Organizations of the Endor system|Category:Organizations of the Endor system]]
+- [[Category - Organizations of the Morlani system|Category:Organizations of the Morlani system]]
+- [[Category - Organizations of the Telos system|Category:Organizations of the Telos system]]
+- [[Category - Organizations of the Tion Cluster|Category:Organizations of the Tion Cluster]]
+- [[Category - Organizations of the Virgillia system|Category:Organizations of the Virgillia system]]
+- [[Category - Organizations of Utapau|Category:Organizations of Utapau]]
+- [[Category - Organizations of Valo|Category:Organizations of Valo]]
+- [[Category - Organizations of Vespaara|Category:Organizations of Vespaara]]
+- [[Category - Outer Rim Territories governments|Category:Outer Rim Territories governments]]
+- [[Category - Taris organizations|Category:Taris organizations]]
 - [[Cavrilhu Pirates]]
 - [[Ccalras Corporation]]
 - [[Cherishite]]

@@ -3,8 +3,8 @@ title: "Barro"
 aliases:
   - "Unidentified Imperial warlord 2"
 source: "https://starwars.fandom.com/wiki/Barro"
-revision: 15808797
-archived: 2026-12-02
+revision: 15897472
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -37,7 +37,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Empire]][^MandalorianandGrogu-2]<br>• [[Imperial Remnant]][^Chapter-23-The-Spies-3]<br>• [[Barro's Imperial remnant]][^MandalorianandGrogu-2]<br>• [[Shadow Council (Imperial Remnant)\|Shadow Council]][^Chapter-23-The-Spies-3] |
 
-> "*I think we can all agree that things were better under the Empire. Fortunately I am still here to protect you. Your communities can thrive under my protection. You are the lucky few. But that which I provide is expensive, and now I must maintain it all without the Empire's support until the galaxy realises what they've lost and demand our return.*"
+> "*I think we can all agree that things were better under the Empire. Fortunately I am still here to protect you. Your communities can thrive under my protection. You are the lucky few. But that which I provide is expensive, and now I must maintain all of it without the Empire's support until the galaxy realises what they've lost and demand our return.*"
 >
 > ―Barro
 >

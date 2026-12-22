@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of Melida/Daan"
+aliases:
+  - "Category:Organizations of Melida/Daan"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Melida/Daan"
+revision: 14943948
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Melida/Daan
+This category is for organizations of [[Melida - Daan|Melida/Daan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

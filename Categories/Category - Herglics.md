@@ -1,11 +1,17 @@
 ---
 title: "Category:Herglics"
+aliases:
+  - "Category:Herglics"
+source: "https://starwars.fandom.com/wiki/Category:Herglics"
+revision: 12000642
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Herglics
+Members of the [[Herglic - Legends|Herglic]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

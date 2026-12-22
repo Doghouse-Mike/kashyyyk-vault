@@ -7,8 +7,8 @@ aliases:
   - "Siri Tachii"
   - "Tachi"
 source: "https://starwars.fandom.com/wiki/Siri_Tachi/Legends"
-revision: 15869552
-archived: 2026-12-03
+revision: 15890110
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -211,6 +211,7 @@ Siri Tachi was created by author [[Jude Watson]] and made her first appearance i
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]* (Mentioned only)
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Ask Lobot]]" — [[Star Wars Insider 121|*Star Wars Insider* 121]]

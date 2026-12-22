@@ -1,8 +1,8 @@
 ---
 title: "Roan (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Roan_(disambiguation)"
-revision: 8014441
-archived: 2026-12-03
+revision: 15906034
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -14,7 +14,7 @@ tags:
 - **[[Roan Fel]]**, third Emperor of the [[Fel dynasty]] to rule the [[Fel Empire|Galactic Empire]]
 - **[[Roan Lands]]**, co-founder of [[Olin and Lands]]
 - **[[Roan Novachez]]**, [[Jedi - Legends|Jedi]] [[Youngling - Legends|youngling]]
-- **[[Roan Shryne]]**, [[Jedi Master - Legends|Jedi Master]]
+- **[[Roan Shryne - Legends|Roan Shryne]]**, [[Jedi Master - Legends|Jedi Master]]
 
 ---
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Adhesive grenades"
+aliases:
+  - "Category:Adhesive grenades"
+source: "https://starwars.fandom.com/wiki/Category:Adhesive_grenades"
+revision: 15629330
+archived: 2026-12-21
+categories:
+  - "[[Category - Adhesive demolitions]]"
+  - "[[Category - Grenades]]"
+kind: "Weapons"
+weapon_class: "Explosives"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Adhesive grenades
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

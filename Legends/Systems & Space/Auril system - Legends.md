@@ -4,8 +4,8 @@ aliases:
   - "Auril system/Legends"
   - "Nespis system"
 source: "https://starwars.fandom.com/wiki/Auril_system/Legends"
-revision: 15794733
-archived: 2026-12-02
+revision: 15888818
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Legends articles]]"
@@ -18,6 +18,7 @@ region:
   - "[[The Slice - Legends]]"
 sector:
   - "[[Auril sector - Legends]]"
+  - "[[Auril systems]]"
 grid_square: "R-6"
 continuity: "Legends"
 kind: "Systems & Space"
@@ -33,9 +34,9 @@ tags:
 > |---|---|
 > | **Astrographical information** | |
 > | Region | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^EAOC-1]<br>• [[The Slice - Legends\|The Slice]][^Region-2] |
-> | Sector | [[Auril sector - Legends\|Auril sector]][^EAOC-1] |
+> | Sector | • [[Auril sector - Legends\|Auril sector]][^EAOC-1]<br>• [[Auril systems]][^DE-II-6-3] |
 > | Grid square | R-6[^EAOC-1] |
-> | Space stations | [[Nespis VIII]][^GotJ-3][^TERC-4] |
+> | Space stations | [[Nespis VIII]][^GotJ-4][^TERC-5] |
 
 The **Auril system** was a [[Star system - Legends|star system]] located within the [[Auril sector - Legends|Auril sector]] in the [[Outer Rim Territories - Legends|Outer Rim]] region of [[The galaxy - Legends|the galaxy]].
 
@@ -49,7 +50,7 @@ The **Auril system** was a [[Star system - Legends|star system]] located within 
 
 ### Non-canon appearances
 
-- [[Lightsider (story)|*Lightsider*]] (Unpublished) (canceled)
+- [[Lightsider (story)|*Lightsider*]] (Canceled)
 
 ## Sources
 
@@ -72,8 +73,9 @@ The **Auril system** was a [[Star system - Legends|star system]] located within 
 
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Region-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) places the [[Auril sector - Legends|Auril sector]] in [[The Slice - Legends|the Slice]] as defined by the Client States and Miscellaneous Regions map in *[[The Essential Atlas]]*.
-[^GotJ-3]: *[[Galaxy of Fear - Ghost of the Jedi|Galaxy of Fear: Ghost of the Jedi]]*
-[^TERC-4]: *[[The Essential Reader's Companion]]*
+[^DE-II-6-3]: [[Dark Empire II 6|*Dark Empire II* 6]]
+[^GotJ-4]: *[[Galaxy of Fear - Ghost of the Jedi|Galaxy of Fear: Ghost of the Jedi]]*
+[^TERC-5]: *[[The Essential Reader's Companion]]*
 
 In other languages
 

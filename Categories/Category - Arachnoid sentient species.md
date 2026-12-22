@@ -1,11 +1,17 @@
 ---
 title: "Category:Arachnoid sentient species"
+aliases:
+  - "Category:Arachnoid sentient species"
+source: "https://starwars.fandom.com/wiki/Category:Arachnoid_sentient_species"
+revision: 14477106
+archived: 2026-12-21
+categories:
+  - "[[Category - Sentient species by biology]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Arachnoid sentient species
+This category is for arachnoid sentient species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

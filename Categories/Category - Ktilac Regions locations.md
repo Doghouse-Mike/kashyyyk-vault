@@ -1,11 +1,18 @@
 ---
 title: "Category:Ktilac Regions locations"
+aliases:
+  - "Category:Ktilac Regions locations"
+source: "https://starwars.fandom.com/wiki/Category:Ktilac_Regions_locations"
+revision: 15022265
+archived: 2026-12-22
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ktilac Regions locations
+Locations in [[Ktilac Regions - Legends|Ktilac Regions]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

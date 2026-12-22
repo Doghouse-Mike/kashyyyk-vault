@@ -3,8 +3,8 @@ title: "Zao"
 aliases:
   - "Master Zao"
 source: "https://starwars.fandom.com/wiki/Zao"
-revision: 15809583
-archived: 2026-12-03
+revision: 15893946
+archived: 2026-12-21
 categories:
   - "[[Category - Blind individuals]]"
   - "[[Category - Chefs]]"
@@ -109,6 +109,7 @@ Zao was originally going to die in *Darkness*, but according to artist [[Jan Duu
 ## Sources
 
 - [[The Official Star Wars Fact File 137|*The Official Star Wars Fact File* 137]] VOL 1-4: Volfe Karkko
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 

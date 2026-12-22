@@ -7,8 +7,8 @@ aliases:
   - "Reconquest of Mandalore"
   - "Retaking of Mandalore"
 source: "https://starwars.fandom.com/wiki/Liberation_of_Mandalore"
-revision: 15744475
-archived: 2026-12-02
+revision: 15901832
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 9 ABY]]"
   - "[[Category - Battles of Mandalore]]"
@@ -201,4 +201,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Conflicto_en_Mandalore)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%9A%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%92%E1%83%90%E1%83%97%E1%83%90%E1%83%95%E1%83%98%E1%83%A1%E1%83%A3%E1%83%A4%E1%83%9A%E1%83%94%E1%83%91%E1%83%90)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9E%E3%83%B3%E3%83%80%E3%83%AD%E3%82%A2%E3%81%AE%E8%A7%A3%E6%94%BE)
-- [polski](https://www.ossus.pl/biblioteka/Odzyskanie_Mandalory)
+- [polski](https://www.ossus.pl/biblioteka/Wyzwolenie_Mandalory)

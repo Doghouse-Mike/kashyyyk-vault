@@ -3,8 +3,8 @@ title: "Out Runner"
 aliases:
   - "Shantipole Outrunner"
 source: "https://starwars.fandom.com/wiki/Out_Runner"
-revision: 15448137
-archived: 2026-12-02
+revision: 15898781
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starships of the Alliance to Restore the Republic]]"
@@ -71,7 +71,7 @@ The ***Out Runner*** was an [[Alliance to Restore the Republic - Legends|Allianc
 
 ## Sources
 
-- *[[The Star Wars Rules Companion]]*
+- *[[The Star Wars Rules Companion]]* (as Outrunner)
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "Sol Mon"
 source: "https://starwars.fandom.com/wiki/Sol_Mon"
-revision: 15602732
-archived: 2026-12-03
+revision: 15892080
+archived: 2026-12-21
 categories:
   - "[[Category - Black Sun members]]"
   - "[[Category - Humans]]"

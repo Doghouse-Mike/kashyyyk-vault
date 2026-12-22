@@ -1,11 +1,18 @@
 ---
 title: "Category:Romintine sector locations"
+aliases:
+  - "Category:Romintine sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Romintine_sector_locations"
+revision: 15144216
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Romintine sector locations
+Locations in the [[Romintine sector - Legends|Romintine sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

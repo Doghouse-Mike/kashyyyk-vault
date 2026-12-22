@@ -1,8 +1,8 @@
 ---
 title: "Membibi"
 source: "https://starwars.fandom.com/wiki/Membibi"
-revision: 15880666
-archived: 2026-12-02
+revision: 15897970
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Ansion]]"
   - "[[Category - Creatures of unspecified biology]]"
@@ -39,13 +39,13 @@ tags:
 > ―Luminara Unduli and Bulgan
 >
 
-A **membibi** was a four-[[Limb - Legends|legged]] [[Diet - Legends|insectivore]][^Approaching-Storm-1] [[Homeworld - Legends|native]] to the rocky outcroppings[^Complete-Encyclopedia-2] on the [[Planet - Legends|planet]] [[Ansion - Legends|Ansion]]. Membibis had a low-slung snout protruding from the face with a splotchy pale [[Color - Legends|white]] body, which ended in a long whip–like tail.[^Approaching-Storm-1]
+A **membibi** was a four-[[Limb - Legends|legged]] [[Diet - Legends|insectivore]][^Approaching-Storm-1] [[Homeworld - Legends|native]] to the rocky outcroppings[^Complete-Encyclopedia-2] on the [[Planet - Legends|planet]] [[Ansion - Legends|Ansion]]. They had a low-slung snout protruding from the face with a splotchy pale [[Color - Legends|white]] body, which ended in a long whip–like tail.[^Approaching-Storm-1]
 
-In [[22 BBY - Legends|22 BBY]],[^Approaching-Storm-Date-3] the [[Jedi Council - Legends|Jedi Council]] [[Border dispute on Ansion - Legends|dispatched]] [[Jedi Master - Legends|Jedi Master]] [[Luminara Unduli - Legends|Luminara Unduli]] and her [[Padawan - Legends|Padawan]], [[Barriss Offee - Legends|Barriss Offee]], along with [[Jedi Knight - Legends|Jedi Knight]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and his apprentice [[Anakin Skywalker - Legends|Anakin Skywalker]] traveled to Ansion on a [[Border dispute on Ansion|mission]]. While there, the group witnessed a carnivorous [[Chawix|chawix]] [[Plant - Legends|plant]] [[Death - Legends|kill]] a membibi as the animal was running from its den to a nearby burrow. When Unduli expressed surprise at how quickly the membibi seemed to have died, [[Bulgan]], a [[Ansionian]] traveling with the group, explained that the membibi succumb to the [[Nervous system|nerve]] [[Poison - Legends|poison]] in the chawix's feeding thorns.[^Approaching-Storm-1]
+In [[22 BBY - Legends|22 BBY]],[^Approaching-Storm-Date-3] the [[Jedi High Council - Legends|Jedi Council]] dispatched [[Jedi Master - Legends|Jedi Master]] [[Luminara Unduli - Legends|Luminara Unduli]] and her [[Padawan - Legends|Padawan]], [[Barriss Offee - Legends|Barriss Offee]], along with [[Jedi Knight - Legends|Jedi Knight]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and his apprentice [[Anakin Skywalker - Legends|Anakin Skywalker]] to Ansion on a [[Border dispute on Ansion - Legends|mission]]. While there, the group witnessed a carnivorous [[Chawix|chawix]] [[Plant - Legends|plant]] [[Death - Legends|kill]] a membibi as the animal was running from its den to a nearby burrow. When Unduli expressed surprise at how quickly the membibi seemed to have died, [[Bulgan]], a [[Ansionian]] traveling with the group, explained that the membibi succumb to the [[Nervous system|nerve]] [[Poison - Legends|poison]] in the chawix's feeding thorns.[^Approaching-Storm-1]
 
 ## Behind the scenes
 
-Membibi appeared in the [[2002]] novel *[[The Approaching Storm]]* written by [[Alan Dean Foster]].[^Approaching-Storm-1]
+A membibi appeared in the [[2002]] novel *[[The Approaching Storm]]* written by [[Alan Dean Foster]].[^Approaching-Storm-1]
 
 ## Appearances
 

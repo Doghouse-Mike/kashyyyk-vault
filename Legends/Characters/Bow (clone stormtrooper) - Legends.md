@@ -2,12 +2,11 @@
 title: "Bow (clone stormtrooper)/Legends"
 aliases:
   - "Bow (clone stormtrooper)/Legends"
-  - "Bow (clone)"
   - "CC-2201"
   - "Commander Bow"
 source: "https://starwars.fandom.com/wiki/Bow_(clone_stormtrooper)/Legends"
-revision: 15759560
-archived: 2026-12-02
+revision: 15906032
+archived: 2026-12-21
 categories:
   - "[[Category - Clone stormtrooper officers of the Galactic Empire]]"
   - "[[Category - Clone trooper commanders]]"
@@ -65,7 +64,7 @@ One [[Standard month - Legends|month]] after the [[Declaration of a New Order|fo
 
 By the [[Time - Legends|time]] Bow and his comrades arrived at the [[Unidentified Kessel spice mine|abandoned spice mine]] on Kessel where the Jedi renegades had [[Conclave on Kessel|gathered]], Vader was severely injured and at the mercy of the three surviving Jedi. From their position on a platform overlooking the [[Spice mines of Kessel - Legends|mine]], Bow and the other [[Trooper - Legends|troopers]] drew their [[DC-15S - Legends|DC-15Ss]] and gunned down [[Jedi Master - Legends|Jedi Masters]] [[Jastus Farr]], [[Tsui Choi - Legends|Tsui Choi]], and [[Roblio Darté]], [[Death - Legends|executing]] all three before they could further harm Vader. With the standoff concluded, Appo informed Vader that the [[Emperor - Legends|Emperor]] had requested his presence. Vader subsequently returned to the [[The galaxy - Legends|galactic]] [[Capital - Legends|capital]], [[Coruscant - Legends|Imperial Center]], to report to Palpatine.[^Purge-5]
 
-After the Kessel incident, Bow filed reports on the termination of Choi and two of the other Jedi victims, [[Koffi Arana]] and [[Bultar Swan - Legends|Bultar Swan]], who had fallen prior to the 501st's arrival.[^O66-4] Later,[^Hasbro-Appo-9] when Vader killed Jedi Master [[Roan Shryne]]—who had decapitated Appo before being murdered—at the [[Battle of Kashyyyk (19 BBY)|Battle of Kashyyyk]],[^Dark-Lord-10] Bow also filed the report on Shryne's execution. Imperial [[Moff - Legends|Moff]] [[Marcellin Wessel]] incorporated Bow's official documentations into a [[Casualty Report - Order 66|compilation of incident reports]] on the success of Order 66 and the continuing Jedi Purge.[^O66-4]
+After the Kessel incident, Bow filed reports on the termination of Choi and two of the other Jedi victims, [[Koffi Arana]] and [[Bultar Swan - Legends|Bultar Swan]], who had fallen prior to the 501st's arrival.[^O66-4] Later,[^Hasbro-Appo-9] when Vader killed Jedi Master [[Roan Shryne - Legends|Roan Shryne]]—who had decapitated Appo before being murdered—at the [[Battle of Kashyyyk (19 BBY)|Battle of Kashyyyk]],[^Dark-Lord-10] Bow also filed the report on Shryne's execution. Imperial [[Moff - Legends|Moff]] [[Marcellin Wessel]] incorporated Bow's official documentations into a [[Casualty Report - Order 66|compilation of incident reports]] on the success of Order 66 and the continuing Jedi Purge.[^O66-4]
 
 ## Personality and traits
 
@@ -112,7 +111,7 @@ In December [[2008]], Bow received a short entry in *[[The Complete Star Wars En
 
 ## Notes and references
 
-[^Encyclopedia-Clones-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^Encyclopedia-Clones-1]: [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^Action-Figure-Collection-2]: *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
 [^Skin-3]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct) states that [[Clone trooper - Legends|clone troopers]] have identical faces, which are depicted as having a [[Color - Legends|tan]] complexion in the film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]].
 [^O66-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Order 66 - Destroy All Jedi|Order 66: Destroy All Jedi]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:GFBS products"
+aliases:
+  - "Category:GFBS products"
+source: "https://starwars.fandom.com/wiki/Category:GFBS_products"
+revision: 9401253
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# GFBS products
+For all products manufactured by [[GFBS]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

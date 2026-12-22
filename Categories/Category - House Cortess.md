@@ -1,11 +1,16 @@
 ---
 title: "Category:House Cortess"
+aliases:
+  - "Category:House Cortess"
+source: "https://starwars.fandom.com/wiki/Category:House_Cortess"
+revision: 4599574
+archived: 2026-12-21
+categories:
+  - "[[Category - Great Houses of Alderaan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# House Cortess
+Members, locations, etc. for the [[House Cortess]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

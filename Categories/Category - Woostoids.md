@@ -1,11 +1,17 @@
 ---
 title: "Category:Woostoids"
+aliases:
+  - "Category:Woostoids"
+source: "https://starwars.fandom.com/wiki/Category:Woostoids"
+revision: 4091920
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Woostoids
+This category is for [[Woostoid|Woostoids]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

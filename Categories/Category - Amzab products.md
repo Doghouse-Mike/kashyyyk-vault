@@ -1,11 +1,16 @@
 ---
 title: "Category:Amzab products"
+aliases:
+  - "Category:Amzab products"
+source: "https://starwars.fandom.com/wiki/Category:Amzab_products"
+revision: 5128738
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Amzab products
+Products produced by [[Amzab]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

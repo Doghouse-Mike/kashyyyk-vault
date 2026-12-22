@@ -1,11 +1,16 @@
 ---
 title: "Category:Pulse-wave rifles"
+aliases:
+  - "Category:Pulse-wave rifles"
+source: "https://starwars.fandom.com/wiki/Category:Pulse-wave_rifles"
+revision: 15644221
+archived: 2026-12-22
+categories:
+  - "[[Category - Energy rifles]]"
+  - "[[Category - Pulse-wave weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pulse-wave rifles
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Imperial Army organizational companies"
+aliases:
+  - "Category:Imperial Army organizational companies"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Army_organizational_companies"
+revision: 11595496
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Army companies]]"
+  - "[[Category - Organizational military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Army organizational companies
+This category is for the types of [[Company|companies]] within the [[Galactic Empire]]'s [[Imperial Army]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

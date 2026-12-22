@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Tirahnn"
+aliases:
+  - "Category:Battles of Tirahnn"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Tirahnn"
+revision: 12346243
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Zeemacht Cluster]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Tirahnn
+Battles, missions, conflicts, etc. on or around [[Tirahnn - Legends|Tirahnn]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

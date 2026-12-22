@@ -1,11 +1,17 @@
 ---
 title: "Category:Concord Dawn residents"
+aliases:
+  - "Category:Concord Dawn residents"
+source: "https://starwars.fandom.com/wiki/Category:Concord_Dawn_residents"
+revision: 10706268
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Concord Dawn residents
+This category is for the residents of the [[Mandalorian - Legends|Mandalorian]] planet [[Concord Dawn - Legends|Concord Dawn]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

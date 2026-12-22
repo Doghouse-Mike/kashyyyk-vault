@@ -1,8 +1,8 @@
 ---
 title: "Aggressive Negotiation"
 source: "https://starwars.fandom.com/wiki/Aggressive_Negotiation"
-revision: 15445178
-archived: 2026-12-02
+revision: 15887685
+archived: 2026-12-21
 categories:
   - "[[Category - Barloz-class medium freighters]]"
   - "[[Category - Legends articles]]"

@@ -1,8 +1,8 @@
 ---
 title: "Yoda's Hut"
 source: "https://starwars.fandom.com/wiki/Yoda's_Hut"
-revision: 15869130
-archived: 2026-12-03
+revision: 15891942
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dagobah locations]]"
@@ -29,13 +29,17 @@ tags:
 > | **Physical specifications** | |
 > | Height | 1.2 [[Meter\|meters]] /3 feet 11 inches (ceiling)[^SW-AEYNTK-3] |
 
-**Yoda's Hut** was the last residence of [[Yoda]], [[Grand Master]] of the [[Jedi Order]], during his [[Standard year|years]] of self-imposed exile on [[Dagobah]]. Initially, Yoda used the [[E3-standard starship lifeboat]] that had brought him to Dagobah as a temporary shelter. However, the [[Escape pod|lifeboat]] started to degrade within a year due to the planet's [[Swamp|swampy]] environment, which forced the Jedi to construct a small house for himself.[^USW-1] He chose to build it on a knoll at the base of a great [[Gnarltree|gnarltree]] between a sweet water lagoon and an area where he could gather [[Yarum seed|yarum seeds]].[^USW-1][^JTS-4] He also built a garden to grow food in.[^The-Light-That-Falls-5]
+**Yoda's Hut** was the last residence of [[Yoda]], [[Grand Master]] of the [[Jedi Order]], during his [[Standard year|years]] of self-imposed exile on [[Dagobah]].
+
+## History
+
+Initially, Yoda used the [[E3-standard starship lifeboat]] that had brought him to Dagobah as a temporary shelter. However, the [[Escape pod|lifeboat]] started to degrade within a year due to the planet's [[Swamp|swampy]] environment, which forced the Jedi to construct a small house for himself.[^USW-1] He chose to build it on a knoll at the base of a great [[Gnarltree|gnarltree]] between a sweet water lagoon and an area where he could gather [[Yarum seed|yarum seeds]].[^USW-1][^JTS-4] He also built a garden to grow food in.[^The-Light-That-Falls-5]
 
 ![Cutaway of Yoda's Hut|250](https://static.wikia.nocookie.net/starwars/images/9/97/ITW_Yoda_hut.jpg/revision/latest/scale-to-width-down/800)
 
 Cutaway of Yoda's Hut
 
-Yoda used pieces of his lifeboat[^SW-AEYNTK-3] and crafted [[Gnarltree wattle|wattles]] from gnarltree roots to create his hut, along with mud, stones, and bark.[^USW-1][^SW-AEYNTK-3] With several open windows and two circular entries, he surfaced the interior with smooth, white adobe clay, which made for a clean, attractive, and, most importantly, dry home.[^USW-1] He also incorporated the backup power supply from the lifeboat.[^SW-AEYNTK-3] Yoda actually needed to construct two huts: one in lowlands and, for the wet season, one in the highlands.[^FACPOV-6]
+Yoda used pieces of his lifeboat[^SW-AEYNTK-3] and crafted [[Gnarltree wattle|wattles]] from gnarltree roots to create his hut, along with mud, stones, and bark.[^USW-1][^SW-AEYNTK-3] With several open windows and two circular entries, he surfaced the interior with smooth, white adobe clay, which made for a clean, attractive, and, most importantly, dry home.[^USW-1] He also incorporated the backup power supply from the lifeboat.[^SW-AEYNTK-3] However, he actually needed to build two huts, one in Dagobah's lowlands and one in its uplands, for the two seasons Dagobah experienced. When his lowlands hut was submerged beneath water, he would be living within his uplands, whereas he would be living in his lowlands hut when it was too hot to stay in the uphands.[^FACPOV-6]
 
 The humble hut included a sitting room with a wooden stump for a table and a kitchen area. In the middle of his home, Yoda cooked at a small stove. Behind the stove was a storage area with windowsills covered in drying seeds, berries, and herbs. In the back of the shelter was a sink with running water and Yoda's spice collection, along with a few clay pots and bowls. A sleeping loft hung above with sleeping mats and blankets, though in his final years Yoda slept on the ground level. Tools and keepsakes were kept stored away in a nook. The sitting area made up the rest of the building.[^USW-1]
 

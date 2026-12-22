@@ -1,11 +1,17 @@
 ---
 title: "Category:Atrakenite Guild of Miners"
+aliases:
+  - "Category:Atrakenite Guild of Miners"
+source: "https://starwars.fandom.com/wiki/Category:Atrakenite_Guild_of_Miners"
+revision: 13276763
+archived: 2026-12-21
+categories:
+  - "[[Category - Mining companies]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Atrakenite Guild of Miners
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

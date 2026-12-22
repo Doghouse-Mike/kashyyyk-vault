@@ -1,11 +1,17 @@
 ---
 title: "Category:Starburst albums"
+aliases:
+  - "Category:Starburst albums"
+source: "https://starwars.fandom.com/wiki/Category:Starburst_albums"
+revision: 11717852
+archived: 2026-12-22
+categories:
+  - "[[Category - Albums]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starburst albums
+This category is for albums by [[Starburst]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

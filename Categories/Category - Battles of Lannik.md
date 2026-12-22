@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Lannik"
+aliases:
+  - "Category:Battles of Lannik"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Lannik"
+revision: 15442472
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in Lannik Space]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Lannik
+Battles, missions, conflicts, etc. on or around [[Lannik - Legends|Lannik]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

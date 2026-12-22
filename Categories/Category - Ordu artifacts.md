@@ -1,11 +1,16 @@
 ---
 title: "Category:Ordu artifacts"
+aliases:
+  - "Category:Ordu artifacts"
+source: "https://starwars.fandom.com/wiki/Category:Ordu_artifacts"
+revision: 13586694
+archived: 2026-12-22
+categories:
+  - "[[Category - Archaeological artifacts by culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ordu artifacts
+This category is for artifacts of the [[Ordu Aspectu]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

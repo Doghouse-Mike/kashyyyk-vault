@@ -1,8 +1,10 @@
 ---
 title: "Steven Barnes"
+aliases:
+  - "Steven E. Barnes"
 source: "https://starwars.fandom.com/wiki/Steven_Barnes"
-revision: 15834772
-archived: 2026-12-03
+revision: 15900694
+archived: 2026-12-21
 categories:
   - "[[Category - Novel authors]]"
   - "[[Category - Short story authors]]"
@@ -15,10 +17,12 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[March 1]], [[1950s#1952\|1952]]\<br>[Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles), [California](https://en.wikipedia.org/wiki/California)[^The-History-Makers-1] |
 > | **Career** | |
 > | Occupation | Writer |
 
-**Steven Barnes** is a writer, who wrote the [[Clone Wars - Legends|Clone Wars]] novel *[[The Cestus Deception]]* and accompanying e-book *[[The Hive]]*. He also wrote the book *[[Mace Windu - The Glass Abyss|Mace Windu: The Glass Abyss]]*.
+**Steven E. Barnes** (born [[March 1]], [[1950s#1952|1952]] in [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles), [California](https://en.wikipedia.org/wiki/California))[^The-History-Makers-1] is a writer, who wrote the [[Clone Wars - Legends|Clone Wars]] novel *[[The Cestus Deception]]* and accompanying e-book *[[The Hive]]*. He also wrote the book *[[Mace Windu - The Glass Abyss|Mace Windu: The Glass Abyss]]*.
 
 ## Works
 
@@ -40,6 +44,10 @@ tags:
 - [In *Star Wars: Mace Windu: The Glass Abyss*, the Jedi Master has a Crisis of Conscience](https://www.starwars.com/news/star-wars-the-glass-abyss-excerpt-and-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20241002134211/https://www.starwars.com/news/star-wars-the-glass-abyss-excerpt-and-interview))
 - [Our *Star Wars* Reads Picks For Every Type of Reader in Your Life](https://www.starwars.com/news/star-wars-reads-recommendations) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20241021040655/https://www.starwars.com/news/star-wars-reads-recommendations))
 - [NYCC 2024: All the *Star Wars* News and Reveals from New York Comic-Con](https://www.starwars.com/news/nycc-2024-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20241105103405/https://www.starwars.com/news/nycc-2024-lucasfilm-publishing-reveals))
+
+## Notes and references
+
+[^The-History-Makers-1]: [Steven E. Barnes](https://www.thehistorymakers.org/biography/steven-e-barnes) on *[The HistoryMakers](https://thehistorymakers.org/)* ([backup link](https://web.archive.org/web/20261218090314/https://www.thehistorymakers.org/biography/steven-e-barnes))
 
 ## External links
 

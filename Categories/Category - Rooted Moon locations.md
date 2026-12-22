@@ -1,11 +1,18 @@
 ---
 title: "Category:Rooted Moon locations"
+aliases:
+  - "Category:Rooted Moon locations"
+source: "https://starwars.fandom.com/wiki/Category:Rooted_Moon_locations"
+revision: 14928221
+archived: 2026-12-22
+categories:
+  - "[[Category - Hetzal system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rooted Moon locations
+Locations on the [[Rooted Moon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

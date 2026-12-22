@@ -103,7 +103,7 @@ tags:
 > **Imports:** Technology, Foodstuffs  
 > **Exports:** Ore  
 > **Major cities:** [[Olmondo]], [[Capital - Legends]], [[Fort Nowhere]]  
-> **Points of interest:** [[Katarn's Hill]], [[Valley of the Jedi]]  
+> **Points of interest:** [[Katarn's Hill]], [[Valley of the Jedi]], [[Sith encampment]]  
 
 ## Through the eras
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Refueling stations"
+aliases:
+  - "Category:Refueling stations"
+source: "https://starwars.fandom.com/wiki/Category:Refueling_stations"
+revision: 14833003
+archived: 2026-12-22
+categories:
+  - "[[Category - Fueling locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Refueling stations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

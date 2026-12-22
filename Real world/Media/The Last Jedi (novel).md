@@ -4,8 +4,8 @@ aliases:
   - "Coruscant Nights IV: Jedi Dawn"
   - "Coruscant Nights IV: The Last Jedi"
 source: "https://starwars.fandom.com/wiki/The_Last_Jedi_(novel)"
-revision: 15879886
-archived: 2026-12-03
+revision: 15896766
+archived: 2026-12-21
 categories:
   - "[[Category - 2013 releases]]"
   - "[[Category - Legends media]]"
@@ -132,7 +132,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Blaster - Legends\|Blaster]]   - [[DH-17 blaster pistol - Legends\|DH-17 blaster pistol]] - Blast Cage - [[Escape pod - Legends\|Escape pod]] - [[Holocron - Legends\|Holocron]]   - [[Sith holocron - Legends\|Sith holocron]]     - [[SD41263.I]] - [[Infinity Gate]] (Mentioned only) - [[LBE flight control computer]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Darth Vader's lightsaber - Legends\|Darth Vader's lightsaber]]   - [[Lightfoil - Legends\|Lightfoil]] - [[Photonic charge - Legends\|Photonic charge]] (First mentioned) - [[Stasis field - Legends\|Stasis field]] - [[Tractor beam - Legends\|Tractor beam]] - [[Vocal analyzer]] |
+| - [[Blaster - Legends\|Blaster]]   - [[DH-17 blaster pistol - Legends\|DH-17 blaster pistol]] - Blast Cage - [[Escape pod - Legends\|Escape pod]] - [[Holocron - Legends\|Holocron]]   - [[Sith holocron - Legends\|Sith holocron]]     - [[SD41263.I]] - [[Infinity Gate]] (Mentioned only) - [[LBE flight control computer]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Darth Vader's lightsaber - Legends\|Darth Vader's lightsaber]]   - [[Lightfoil - Legends\|Lightfoil]] - [[Photonic charge - Legends\|Photonic charge]] (First mentioned) - [[Stasis field - Legends\|Stasis field]] - Surveillance buoy (First mentioned) - [[Tractor beam - Legends\|Tractor beam]] - [[Vocal analyzer]] |
 | --- |
 
 Miscellanea

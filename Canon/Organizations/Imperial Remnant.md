@@ -6,8 +6,8 @@ aliases:
   - "Neo-Imperial forces"
   - "Remnant Empire"
 source: "https://starwars.fandom.com/wiki/Imperial_Remnant"
-revision: 15873504
-archived: 2026-12-02
+revision: 15906204
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Governments in exile]]"
@@ -44,7 +44,7 @@ tags:
 
 The **Imperial Remnant**,[^TSWB-10][^ScenetoStats-11] alternatively capitalized as the **Imperial remnant**[^Rise-and-Fall-1][^VG-2] and also identified as the **Remnant Empire**[^Bo-katan-swct-12] or the **neo-Imperial forces**—was a large [[Neo-Imperialism|neo-Imperialist]][^Rise-and-Fall-1] polity[^VG-2] made up of several [[Imperial holdouts|holdouts]] of the fallen [[Galactic Empire]].[^Chapter-23-3] These holdouts had each refused to comply with the terms of the [[Galactic Concordance]] that effectively dissolved the Empire in [[5 ABY]].[^TSWB-10] Believed by [[New Republic Intelligence]] to be nothing more than diffuse patchwork of stalward Imperial [[Warlord|warlords]] unable to pose a threat to the [[New Republic]], debates raged over whether the Imperial Remnant should be considered a singular polity or a number of unrelated factions. Secretly however, the Imperial Remnant was far more cohesive then the New Republic believed, with the various surviving Imperial warlords and potentates transmitting into a [[Shadow Council (Imperial Remnant)|Shadow Council]] to coordinate their efforts[^VG-2] while maintaining the illusion of being unorganized Imperial warlords, thereby hiding their strength.[^Chapter-23-3]
 
-Upon [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]]'s return from his [[Exile (punishment)|exile]] in the [[Far galaxy|far galaxy]],[^Warlord-13] Thrawn waged a [[Campaign against Thrawn's forces|campaign]] against [[New Republic]] with Imperial Remnant forces, but was eventually defeated by the [[New Republic Defense Force]]. Later, [[Chalm Plesk]], a historian from the [[University of Coruscant]], wrote the highly anticipated book "*[[The Last War Against the Galactic Empire - On Deployment with the New Republic Fleet|The Last War Against the Galactic Empire: On Deployment with the New Republic Fleet]]*" which covered Thrawn's campaign, but its publication was blocked by military figures in the New Republic until the [[Hosnian Cataclysm]]. [[Beaumont Kin]] would later mention the book as well as Thrawn's Campaign in his own book "*[[The Rise and Fall of the Galactic Empire]]*"[^Rise-and-Fall-1]
+Upon [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]]'s [[Battle of Peridea|return]] from his [[Exile (punishment)|exile]] in the [[Far galaxy|far galaxy]],[^Warlord-13] Thrawn waged a [[Campaign against Thrawn's forces|campaign]] against [[New Republic]] with Imperial Remnant forces, but was eventually defeated by the [[New Republic Defense Force]]. Later, [[Chalm Plesk]], a historian from the [[University of Coruscant]], wrote the highly anticipated book "*[[The Last War Against the Galactic Empire - On Deployment with the New Republic Fleet|The Last War Against the Galactic Empire: On Deployment with the New Republic Fleet]]*" which covered Thrawn's campaign, but its publication was blocked by military figures in the New Republic until the [[Hosnian Cataclysm]]. [[Beaumont Kin]] would later mention the book as well as Thrawn's Campaign in his own book "*[[The Rise and Fall of the Galactic Empire]]*"[^Rise-and-Fall-1]
 
 ## Behind the scenes
 
@@ -61,7 +61,7 @@ The Imperial Remnant[^TSWB-10] first appeared in the current *[[Star Wars]]* [[C
 
 Previously, the term "Imperial remnant" (notably lowercase) had been used in [[Chuck Wendig]]'s [[2017]] novel *[[Aftermath - Empire's End|Aftermath: Empire's End]]*, where the term was used to refer to the forces of the Galactic Empire following the [[Battle of Endor]] unified under the command of the [[Shadow Council]] and self-proclaimed [[Counselor to the Empire]] [[Gallius Rax]], all of which was dissolved after the Empire's last stand at the Battle of [[Jakku]].[^Empire-s-End-17] Doctor [[Chris Kempshall]]'s [[2024]] reference book *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]* later used this non-capitalized version of the name when referring to the Imperial Remnant seen in *Star Wars: The Mandalorian*.[^Rise-and-Fall-1]
 
-In the [[2026]] reference book *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]* written by [[Pablo Hidalgo]], the description for the Imperial remnant includes mentions of Imperial warlords seizing territory in the wake of the Battle of Endor requiring New Republic's [[Galactic Civil War|concerted efforts]] to quash and liberate such world, suggesting— though not confirming— that the polity considered to be Imperial remnant may now include the Galactic Empire under the command of Rax and the various other pre-Jakku Imperial holdouts, contradicting The Star Wars Book's earlier definition.[^VG-2] Preliminary preview spread pages of the Visual Guide capitalized the name "Imperial Remnant,"[^NYCC-2025-18] while the final version of the book decapitalized the word "remnant."[^VG-2] This article currently considers the definition given in the *The Star Wars Book* to be accurate.
+In the [[2026]] reference book *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]* written by [[Pablo Hidalgo]], the description for the Imperial remnant includes mentions of Imperial warlords seizing territory in the wake of the Battle of Endor requiring New Republic's [[Galactic Civil War|concerted efforts]] to quash and liberate such worlds, suggesting— though not confirming— that the polity considered to be Imperial remnant may now include the Galactic Empire under the command of Rax and the various other pre-Jakku Imperial holdouts, contradicting The Star Wars Book's earlier definition.[^VG-2] Preliminary preview spread pages of the Visual Guide capitalized the name "Imperial Remnant,"[^NYCC-2025-18] while the final version of the book decapitalized the word "remnant."[^VG-2] This article currently considers the definition given in the *The Star Wars Book* to be accurate.
 
 ![The Imperial Remnant in Star Wars Legends|350](https://static.wikia.nocookie.net/starwars/images/e/eb/Moffsonorinda.jpg/revision/latest/scale-to-width-down/800)
 
@@ -126,8 +126,9 @@ In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the [[Imperial Remn
 
 In other languages
 
+- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%91%CF%85%CF%84%CE%BF%CE%BA%CF%81%CE%B1%CF%84%CE%BF%CF%81%CE%B9%CE%BA%CF%8C_%CE%A5%CF%80%CF%8C%CE%BB%CE%B5%CE%B9%CE%BC%CE%BC%CE%B1)
 - [español](https://starwars.fandom.com/es/wiki/Fuerzas_neo-Imperiales)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9C%E1%83%90%E1%83%A0%E1%83%A9%E1%83%94%E1%83%9C%E1%83%98)
 
 - Related categories:
-- Imperial Remnant
+- [[Category - Imperial Remnant|Imperial Remnant]]

@@ -1,11 +1,17 @@
 ---
 title: "Category:Winter sports"
+aliases:
+  - "Category:Winter sports"
+source: "https://starwars.fandom.com/wiki/Category:Winter_sports"
+revision: 15426943
+archived: 2026-12-22
+categories:
+  - "[[Category - Sports]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Winter sports
+This category is for [[Winter - Legends|winter]] sports.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

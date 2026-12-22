@@ -1,15 +1,28 @@
 ---
 title: "Category:Battles of Naboo"
+aliases:
+  - "Category:Battles of Naboo"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Naboo"
+revision: 14683712
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Naboo system]]"
+  - "[[Category - Culture of Naboo]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles, missions, conflicts, etc. on or around [[Naboo - Legends|Naboo]].
 
-# Battles of Naboo
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Batailles_de_Naboo)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%91%E1%83%A3%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (55)
+## Pages in this category (59)
 
 - [[Assault on Commodex Tahn's villa]]
 - [[Assault on Naboo (First Order)]]
@@ -26,6 +39,10 @@ tags:
 - [[Bombing on Naboo]]
 - [[Bursa–Gungan war]]
 - [[Capture of Doogal Belstar]]
+- [[Category - Battles of the Invasion of Naboo|Category:Battles of the Invasion of Naboo]]
+- [[Category - Battles of the Occupation of Naboo|Category:Battles of the Occupation of Naboo]]
+- [[Category - Battles of the Second occupation of Naboo|Category:Battles of the Second occupation of Naboo]]
+- [[Category - Battles of the War of the Gungan Tribes|Category:Battles of the War of the Gungan Tribes]]
 - [[Confiscation of Skaak Tipper weapons crates]]
 - [[Dogfight over Naboo]]
 - [[Foraging mission to Naboo]]

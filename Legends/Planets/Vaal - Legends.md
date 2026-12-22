@@ -3,8 +3,8 @@ title: "Vaal/Legends"
 aliases:
   - "Vaal/Legends"
 source: "https://starwars.fandom.com/wiki/Vaal/Legends"
-revision: 15604656
-archived: 2026-12-02
+revision: 15893985
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire planets]]"
   - "[[Category - Legends articles]]"
@@ -94,6 +94,7 @@ When his [[Darth Vader's TIE Advanced - Legends|modified]] [[TIE Advanced x1 - L
 - *[[Vader - The Ultimate Guide|Vader: The Ultimate Guide]]*
 - *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
 - *[[The New Essential Chronology]]*
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*

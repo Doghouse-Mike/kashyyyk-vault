@@ -3,8 +3,8 @@ title: "Barely Tolerable: Alien Henchmen of the Empire"
 aliases:
   - "Barely Tolerable: Alien Henchmen of the Empire"
 source: "https://starwars.fandom.com/wiki/Barely_Tolerable:_Alien_Henchmen_of_the_Empire"
-revision: 14753270
-archived: 2026-12-02
+revision: 15890244
+archived: 2026-12-21
 categories:
   - "[[Category - 2013 miscellaneous releases]]"
   - "[[Category - Star Wars Blog]]"
@@ -45,7 +45,7 @@ Organisms
 
 Droid models
 
-| - [[Human replica droid]] - [[JMM assassin droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]] |
+| - [[Human replica droid]] - [[JMM assassin droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]] |
 | --- |
 
 Events

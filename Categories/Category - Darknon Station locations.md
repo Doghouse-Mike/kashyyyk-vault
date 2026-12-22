@@ -1,11 +1,17 @@
 ---
 title: "Category:Darknon Station locations"
+aliases:
+  - "Category:Darknon Station locations"
+source: "https://starwars.fandom.com/wiki/Category:Darknon_Station_locations"
+revision: 7660317
+archived: 2026-12-21
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Darknon Station locations
+This category is for all locations on [[Darknon Station]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Children of the Storm members"
+aliases:
+  - "Category:Children of the Storm members"
+source: "https://starwars.fandom.com/wiki/Category:Children_of_the_Storm_members"
+revision: 13511968
+archived: 2026-12-21
+categories:
+  - "[[Category - Force-sensitives]]"
+  - "[[Category - Jedi hunters]]"
+  - "[[Category - Ministry of Advancement members]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Children of the Storm members
+This category is for members of the [[Children of the Storm]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

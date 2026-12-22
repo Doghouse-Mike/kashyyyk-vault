@@ -3,14 +3,14 @@ title: "Cervil the Uncanny"
 aliases:
   - "Cervil"
 source: "https://starwars.fandom.com/wiki/Cervil_the_Uncanny"
-revision: 14317518
-archived: 2026-12-02
+revision: 15890313
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Individuals with she - her pronouns]]"
-  - "[[Category - Jedi of the Jedi Order]]"
+  - "[[Category - Jedi during the Old Republic-era]]"
 continuity: "Canon"
 kind: "Characters"
 tags:
@@ -29,7 +29,7 @@ tags:
 > ―Vernestra Rwoh, to Imri Cantaros
 >
 
-**Cervil the Uncanny** was a [[Jedi]] who fought in the [[Sith Wars]]. She left behind testimonies about the use of [[Lightwhip|lightwhips]]—a [[Lightsaber|lightsaber]] variant with a flexible blade—to defend against [[Sith Lord|Sith Lords]] using the [[Forbidden Forms]].[^Test-of-Courage-1] In [[232 BBY]],[^Date-2] during the [[High Republic Era]][^Test-of-Courage-1] when the [[Sith]] were believed to be extinct,[^Sith-extinction-3] [[Jedi Knight]] [[Vernestra Rwoh]] researched Jedi usages of lightwhips and uncovered[^LC-4] Cervil's testimonies. Rwoh later cited the testimonies to [[Padawan]] [[Imri Cantaros]] as proof that the [[Jedi Order]] had historically used lightwhips, in defense of the lightwhip mode she had added to her own [[Vernestra Rwoh's purple-bladed lightsaber|lightsaber]].[^Test-of-Courage-1]
+**Cervil the Uncanny** was a [[Jedi]] who fought in the [[Sith Wars]] during the [[Age of the Old Republic|Old Republic-era]]. She left behind testimonies about the use of [[Lightwhip|lightwhips]]—a [[Lightsaber|lightsaber]] variant with a flexible blade—to defend against [[Sith Lord|Sith Lords]] using the [[Forbidden Forms]].[^Test-of-Courage-1] In [[232 BBY]],[^Date-2] during the [[High Republic Era]][^Test-of-Courage-1] when the [[Sith]] were believed to be extinct,[^Sith-extinction-3] [[Jedi Knight]] [[Vernestra Rwoh]] researched Jedi usages of lightwhips and uncovered[^LC-4] Cervil's testimonies. Rwoh later cited the testimonies to [[Padawan]] [[Imri Cantaros]] as proof that the [[Jedi Order]] had historically used lightwhips, in defense of the lightwhip mode she had added to her own [[Vernestra Rwoh's purple-bladed lightsaber|lightsaber]].[^Test-of-Courage-1]
 
 ## Behind the scenes
 

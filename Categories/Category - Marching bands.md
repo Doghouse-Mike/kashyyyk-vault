@@ -1,11 +1,18 @@
 ---
 title: "Category:Marching bands"
+aliases:
+  - "Category:Marching bands"
+source: "https://starwars.fandom.com/wiki/Category:Marching_bands"
+revision: 12272231
+archived: 2026-12-22
+categories:
+  - "[[Category - Bands]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Marching bands
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bando_gruplar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

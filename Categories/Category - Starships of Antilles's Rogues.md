@@ -1,11 +1,19 @@
 ---
 title: "Category:Starships of Antilles's Rogues"
+aliases:
+  - "Category:Starships of Antilles's Rogues"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_Antilles's_Rogues"
+revision: 15553218
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of Antilles's Rogues
+This category is for starships that belonged to [[Antilles's Rogues]] during the [[Bacta War]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

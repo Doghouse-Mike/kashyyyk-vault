@@ -1,8 +1,8 @@
 ---
 title: "Vetch"
 source: "https://starwars.fandom.com/wiki/Vetch"
-revision: 15724413
-archived: 2026-12-03
+revision: 15888079
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Ferrixians]]"
@@ -77,7 +77,7 @@ Vetch wore a brown [[Clothing|jacket]] over a yellow and gray shirt with a brown
 
 Ian Whyte portrayed Vetch in *Andor*.
 
-Vetch was portrayed by [[Ian Whyte]] in "[[Kassa (episode)|Kassa]]," the first episode of the [[Disney+]] television series *[[Star Wars - Andor|Star Wars: Andor]]*'s [[Andor Season 1|first season]],[^Andor1-3] which aired on [[September 21]], [[2022]].[^Trailer-6] Among other roles in *[[Star Wars]]*, Whyte previously portrayed [[Bollie Prindel]], the first Urodel character introduced in the [[2015]] [[Sequel trilogy|sequel trilogy]] film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]].[^Celebration-7] Concept art of Vetch was produced by [[Michael Wilkinson]] and [[Andrei Riabovitchev]].[^ArtOf-8] Vetch was revealed prior to the release of the episode in the official promotional assets linked to the show released by [[The Walt Disney Company|Walt Disney Studios]] via [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) on [[August 19]], 2022.[^Getty-9]
+Vetch was portrayed by [[Ian Whyte]] in "[[Kassa (episode)|Kassa]]," the first episode of the [[Disney+]] television series *[[Star Wars - Andor|Star Wars: Andor]]*'s [[Andor Season 1|first season]],[^Andor1-3] which aired on [[September 21]], [[2022]].[^Trailer-6] Among other roles in *[[Star Wars]]*, Whyte previously portrayed [[Bollie Prindel]], the first Urodel character introduced in the [[2015]] [[Sequel trilogy|sequel trilogy]] film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]].[^Celebration-7] Concept art of Vetch was produced by [[Michael Wilkinson]] and [[Andrei Riabovitchev]][^ArtOf-8] and puppeteer [[Claire Roi Harvey]] controled the character's eyes and upper face.[^Wookieepedia-9] Vetch was revealed prior to the release of the episode in the official promotional assets linked to the show released by [[The Walt Disney Company|Walt Disney Studios]] via [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) on [[August 19]], 2022.[^Getty-10]
 
 ### Concept art gallery
 
@@ -122,7 +122,12 @@ Vetch, [[Michael Wilkinson]] and [[Andrei Riabovitchev]][^ArtOf-8]
 [^Trailer-6]: [Andor | Official Trailer | Disney+ (2:25)](https://www.youtube.com/watch?v=cKOegEuCcfw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220801124245/https://www.youtube.com/watch?v=cKOegEuCcfw)) ([Posted on StarWars.com](https://web.archive.org/web/20220802001114/https://www.starwars.com/video/andor-official-trailer))
 [^Celebration-7]: [The Creatures, Droids and Aliens of Star Wars: The Force Awakens | Star Wars Celebration Europe 2016](https://www.youtube.com/watch?v=qV_dg8Citm4) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20190806103607/https://www.youtube.com/watch?v=qV_dg8Citm4))
 [^ArtOf-8]: *[[The Art of Star Wars - Andor|The Art of Star Wars: Andor]]*
-[^Getty-9]: [The Walt Disney Studios All Access - PGM-FF-000276](https://dam.gettyimages.com/thewaltdisneystudios/allaccess#!asset/bgmfkwr42xhtqs4fpxw86v7r) by [[The Walt Disney Company|The Walt Disney Studios]] on [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) ([[August 19]], [[2022]]) ([backup link](https://ghostarchive.org/archive/YLVIt))
+[^Wookieepedia-9]: [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
+[^Getty-10]: [The Walt Disney Studios All Access - PGM-FF-000276](https://dam.gettyimages.com/thewaltdisneystudios/allaccess#!asset/bgmfkwr42xhtqs4fpxw86v7r) by [[The Walt Disney Company|The Walt Disney Studios]] on [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) ([[August 19]], [[2022]]) ([backup link](https://ghostarchive.org/archive/YLVIt))
+
+## External links
+
+- [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
 
 In other languages
 

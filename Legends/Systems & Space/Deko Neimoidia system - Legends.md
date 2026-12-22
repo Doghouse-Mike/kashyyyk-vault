@@ -3,8 +3,8 @@ title: "Deko Neimoidia system/Legends"
 aliases:
   - "Deko Neimoidia system/Legends"
 source: "https://starwars.fandom.com/wiki/Deko_Neimoidia_system/Legends"
-revision: 15141426
-archived: 2026-12-02
+revision: 15893818
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square N-11]]"

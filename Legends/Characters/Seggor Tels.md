@@ -1,8 +1,8 @@
 ---
 title: "Seggor Tels"
 source: "https://starwars.fandom.com/wiki/Seggor_Tels"
-revision: 15679856
-archived: 2026-12-03
+revision: 15886686
+archived: 2026-12-21
 categories:
   - "[[Category - Government figures]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -53,6 +53,7 @@ Blaming the Mon Calamari for forcing the Quarren to become involved in [[The gal
 - "[[The Farlander Papers]]" — *[[Star Wars - X-Wing (video game)|Star Wars: X-Wing]]* (Indirect mention only)
 - "[[The Shame of Seggor Tels]]" — *[[The Star Wars Sourcebook]]* (reprinted in [[The Star Wars Sourcebook (Second Edition)|Second Edition]]) (First appearance)
 - "[[A Free Quarren in the Palace - Tessek's Tale|A Free Quarren in the Palace: Tessek's Tale]]" — *[[Tales from Jabba's Palace]]* (Indirect mention only)
+- [[Dark Apprentice (novel)|*Dark Apprentice*]] (Indirect mention only)
 
 ## Sources
 

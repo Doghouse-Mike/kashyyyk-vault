@@ -1,8 +1,8 @@
 ---
 title: "Emily Woo Zeller"
 source: "https://starwars.fandom.com/wiki/Emily_Woo_Zeller"
-revision: 14366289
-archived: 2026-12-02
+revision: 15899274
+archived: 2026-12-21
 categories:
   - "[[Category - Audiobook narrators]]"
   - "[[Category - Doctor Aphra - An Audiobook Original voice actors]]"
@@ -32,6 +32,7 @@ tags:
 | 2020 | "[[Beyond the Clouds]]" | Narrator[^FaCPoV-Empire-2] | Included in the *From a Certain Point of View: The Empire Strikes Back* audiobook |
 | 2020 | "[[Faith in an Old Friend]]" | Narrator[^FaCPoV-Empire-2] (with [[January LaVoy]] and [[Soneela Nankani]]) | Included in the *From a Certain Point of View: The Empire Strikes Back* audiobook |
 | 2020 | "[[The Witness]]" | Narrator[^FaCPoV-Empire-2] | Included in the *From a Certain Point of View: The Empire Strikes Back* audiobook |
+| [[2027]] | [[Ahsoka - A Novelization of Season One (audiobook)\|*Ahsoka: A Novelization of Season One*]] | Narrator[^Ahsoka-Season-One-3] |  |
 
 ## Sources
 
@@ -46,6 +47,7 @@ tags:
 
 [^Aphra-Excerpt-1]: [It's a Showdown with Maz Kanata in *Doctor Aphra: An Audiobook Original* – Exclusive Excerpt](https://www.starwars.com/news/doctor-aphra-an-audiobook-original-exclusive-excerpt) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200713170052/https://www.starwars.com/news/doctor-aphra-an-audiobook-original-exclusive-excerpt))
 [^FaCPoV-Empire-2]: [*Empire* at 40 | *From a Certain Point of View: The Empire Strikes Back* Audiobook Cast Revealed – Exclusive](https://www.starwars.com/news/empire-at-40-from-a-certain-point-of-view-the-empire-strikes-back-audiobook-cast-revealed-exclusive) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20201022175541/https://www.starwars.com/news/empire-at-40-from-a-certain-point-of-view-the-empire-strikes-back-audiobook-cast-revealed-exclusive))
+[^Ahsoka-Season-One-3]: [[Ahsoka - A Novelization of Season One (audiobook)|*Ahsoka: A Novelization of Season One* audiobook]]
 
 ## External links
 

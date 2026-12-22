@@ -1,11 +1,16 @@
 ---
 title: "Category:Palandrix Personal Protection Gear products"
+aliases:
+  - "Category:Palandrix Personal Protection Gear products"
+source: "https://starwars.fandom.com/wiki/Category:Palandrix_Personal_Protection_Gear_products"
+revision: 7710202
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Palandrix Personal Protection Gear products
+For all products manufactured by [[Palandrix Personal Protection Gear]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

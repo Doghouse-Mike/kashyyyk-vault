@@ -1,11 +1,11 @@
 ---
-title: "Category:Corellian Sector locations"
+title: "Category:Corellian sector locations"
 tags:
   - fandom/starwars
   - fandom/starwars/category
 ---
 
-# Corellian Sector locations
+# Corellian sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

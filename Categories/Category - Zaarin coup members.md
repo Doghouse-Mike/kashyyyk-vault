@@ -1,11 +1,16 @@
 ---
 title: "Category:Zaarin coup members"
+aliases:
+  - "Category:Zaarin coup members"
+source: "https://starwars.fandom.com/wiki/Category:Zaarin_coup_members"
+revision: 11510817
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial warlord personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zaarin coup members
+Members of [[Zaarin coup forces]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

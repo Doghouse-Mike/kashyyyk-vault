@@ -1,11 +1,20 @@
 ---
 title: "Category:Xenobiologists"
+aliases:
+  - "Category:Xenobiologists"
+source: "https://starwars.fandom.com/wiki/Category:Xenobiologists"
+revision: 12299759
+archived: 2026-12-22
+categories:
+  - "[[Category - Biologists]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for all [[Xenobiologist - Legends|xenobiologists]].
 
-# Xenobiologists
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Zenobiyologlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

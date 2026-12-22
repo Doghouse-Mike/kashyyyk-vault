@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Nelvaan"
+aliases:
+  - "Category:Creatures of Nelvaan"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Nelvaan"
+revision: 12006659
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Savareen sector]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Nelvaan
+Creatures native to [[Nelvaan - Legends|Nelvaan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

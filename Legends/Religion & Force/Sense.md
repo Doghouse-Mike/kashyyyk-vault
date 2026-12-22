@@ -1,8 +1,8 @@
 ---
 title: "Sense"
 source: "https://starwars.fandom.com/wiki/Sense"
-revision: 15784683
-archived: 2026-12-03
+revision: 15900250
+archived: 2026-12-21
 categories:
   - "[[Category - Force powers by area]]"
   - "[[Category - Legends articles]]"
@@ -23,12 +23,14 @@ The Jedi Order divided Sense abilities into four main groups: [[Life Detection|*
 ## Appearances
 
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
+- [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct)
 - *[[Battle for the Golden Sun]]*
 
 ## Sources
 
 - [[Star Wars - The Roleplaying Game (first edition)|*Star Wars: The Roleplaying Game*]] (First mentioned)
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- [[Tresk Im'nel, Bothan Noble]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090926082841/http://www.wizards.com/starwars/article.asp?x=npc_tresk)) ([original site](http://www.wizards.com/starwars/article.asp?x=npc_tresk) is defunct)
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]*
 
@@ -49,4 +51,4 @@ The Jedi Order divided Sense abilities into four main groups: [[Life Detection|*
 [^The-Jedi-Path-2]: *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
 
 - Related categories:
-- Sense powers
+- [[Category - Sense powers|Sense powers]]

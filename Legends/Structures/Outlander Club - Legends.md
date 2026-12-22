@@ -4,8 +4,8 @@ aliases:
   - "Outlander Club/Legends"
   - "Digisee Gaming Floor"
 source: "https://starwars.fandom.com/wiki/Outlander_Club/Legends"
-revision: 15881056
-archived: 2026-12-02
+revision: 15889763
+archived: 2026-12-21
 categories:
   - "[[Category - Bars and clubs]]"
   - "[[Category - Casinos]]"
@@ -147,4 +147,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Outlander-Nachtclub)
 - [español](https://starwars.fandom.com/es/wiki/Club_Outlander/Leyendas)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Outlander_Club)
-- [polski](https://www.ossus.pl/biblioteka/Klub_Outlander)
+- [polski](https://www.ossus.pl/biblioteka/Klub_Outlander/Legendy)

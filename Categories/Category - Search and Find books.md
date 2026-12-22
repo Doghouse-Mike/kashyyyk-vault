@@ -1,11 +1,19 @@
 ---
 title: "Category:Search and Find books"
+aliases:
+  - "Category:Search and Find books"
+source: "https://starwars.fandom.com/wiki/Category:Search_and_Find_books"
+revision: 15403115
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon coloring and activity books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Search and Find books
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%AB%E1%83%94%E1%83%91%E1%83%94_%E1%83%93%E1%83%90_%E1%83%98%E1%83%9E%E1%83%9D%E1%83%95%E1%83%94)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

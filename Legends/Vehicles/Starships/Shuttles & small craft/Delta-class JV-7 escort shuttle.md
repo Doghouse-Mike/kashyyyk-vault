@@ -4,8 +4,8 @@ aliases:
   - "Delta-class JV-7 escort shuttles"
   - "Escort shuttle"
 source: "https://starwars.fandom.com/wiki/Delta-class_JV-7_escort_shuttle"
-revision: 15764637
-archived: 2026-12-02
+revision: 15890137
+archived: 2026-12-21
 categories:
   - "[[Category - Cygnus Spaceworks products]]"
   - "[[Category - Legends articles]]"
@@ -131,9 +131,9 @@ Kir Kanos uses a *Delta*-class JV-7 escort shuttle in [[Crimson Empire III - Emp
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/Delta_JV-7_Eskortf%C3%A4hre)
+- [Deutsch](https://www.jedipedia.net/wiki/Delta-Klasse_JV-7_Eskortf%C3%A4hre)
 - [español](https://starwars.fandom.com/es/wiki/Lanzadera_de_escolta_JV-7_clase_Delta)
 - [polski](https://www.ossus.pl/biblioteka/Prom_typu_JV-7)
 
 - Related categories:
-- Delta-class JV-7 escort shuttles
+- [[Category - Delta-class JV-7 escort shuttles|Delta-class JV-7 escort shuttles]]

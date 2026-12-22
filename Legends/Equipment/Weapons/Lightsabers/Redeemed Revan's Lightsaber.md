@@ -3,8 +3,8 @@ title: "Redeemed Revan's Lightsaber"
 aliases:
   - "Revan's lightsaber"
 source: "https://starwars.fandom.com/wiki/Redeemed_Revan's_Lightsaber"
-revision: 15789862
-archived: 2026-12-02
+revision: 15893054
+archived: 2026-12-21
 categories:
   - "[[Category - Blue lightsabers]]"
   - "[[Category - Bronze lightsabers]]"

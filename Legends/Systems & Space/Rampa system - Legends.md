@@ -3,8 +3,8 @@ title: "Rampa system/Legends"
 aliases:
   - "Rampa system/Legends"
 source: "https://starwars.fandom.com/wiki/Rampa_system/Legends"
-revision: 15789249
-archived: 2026-12-02
+revision: 15905943
+archived: 2026-12-21
 categories:
   - "[[Category - Corporate Sector locations]]"
   - "[[Category - Legends articles]]"
@@ -18,7 +18,7 @@ sector:
   - "[[Corporate Sector - Legends]]"
 grid_square: "S-4"
 trade_routes:
-  - "[[Rampa Rapids]]"
+  - "[[Rampa Rapids - Legends]]"
 continuity: "Legends"
 kind: "Systems & Space"
 tags:
@@ -36,7 +36,7 @@ tags:
 > | Sector | [[Corporate Sector - Legends\|Corporate Sector]][^EAOC-1] |
 > | Grid square | S-4[^EAOC-1] |
 > | Orbiting bodies | [[Rampa III]][^TEA-2] |
-> | Trade routes | [[Rampa Rapids]][^TEA-2] |
+> | Trade routes | [[Rampa Rapids - Legends\|Rampa Rapids]][^TEA-2] |
 
 The **Rampa system** was a [[Star system - Legends|star system]] located in the [[Corporate Sector - Legends|Corporate Sector]] of the [[Outer Rim Territories - Legends|Outer Rim Territories]].[^EAOC-1] It contained the [[Planet - Legends|planet]] [[Rampa III]].[^TEA-2]
 

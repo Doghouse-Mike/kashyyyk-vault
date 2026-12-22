@@ -1,15 +1,27 @@
 ---
 title: "Category:Non-canon Legends articles"
+aliases:
+  - "Category:Non-canon Legends articles"
+source: "https://starwars.fandom.com/wiki/Category:Non-canon_Legends_articles"
+revision: 14529040
+archived: 2026-12-22
+categories:
+  - "[[Category - C4-DE traversal]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star Wars Legends|*Star Wars* Legends]] subjects published under the [[Infinities]] label and other subjects that [[Lucasfilm]] and/or the *[[Star Wars]]* licensees declared to be [[Canon|non-canon]] within the Legends continuity.
 
-# Non-canon Legends articles
+To place an article in this category, add {{Noncanon|legends=1}} to the top of the article.
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%94%E1%83%91%E1%83%98_%E1%83%9A%E1%83%94%E1%83%92%E1%83%94%E1%83%9C%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A0%E1%83%90%E1%83%99%E1%83%90%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0_%E1%83%A1%E1%83%90%E1%83%99%E1%83%98%E1%83%97%E1%83%AE%E1%83%94%E1%83%91%E1%83%96%E1%83%94)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Canon_d%C4%B1%C5%9F%C4%B1_Legends_makaleler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,541)
+## Pages in this category (2,568)
 
 - [['Mouse' Temple|"Mouse" Temple]]
 - [[1125 BBY]]
@@ -129,6 +141,7 @@ tags:
 - [[Anmor-Anmor]]
 - [[Annah Dublavviane]]
 - [[Annie]]
+- [[Annihilator (starship)]]
 - [[Annikin Starkiller]]
 - [[Anselme Miclyne]]
 - [[Antar sector]]
@@ -342,6 +355,7 @@ tags:
 - [[Carrier (speedball)]]
 - [[Carter (Human)]]
 - [[Cassie Ries]]
+- [[Category - Andowyne|Category:Andowyne]]
 - [[Ceela]]
 - [[Ceiling ash]]
 - [[Celestial Dancer]]
@@ -407,6 +421,7 @@ tags:
 - [[Conception Day]]
 - [[Consolidations Unlimited]]
 - [[Consul to the Supreme Tribunal]]
+- [[Consular-Class Coupe 215]]
 - [[Contingency sphere]]
 - [[Contract of the Common Ownership Agreement]]
 - [[Cooking with Jabba]]
@@ -599,6 +614,7 @@ tags:
 - [[Dran]]
 - [[Dren Feelu]]
 - [[Drenn Zebber]]
+- [[Drobot]]
 - [[Drogon]]
 - [[Droid Lab]]
 - [[Droid Store]]
@@ -732,6 +748,7 @@ tags:
 - [[Friar]]
 - [[Fribulation tank]]
 - [[Fringe Territories]]
+- [[Frk Khr Drn]]
 - [[Frommon longhaul all-purpose transport]]
 - [[Frost]]
 - [[Frozen Plains]]
@@ -758,6 +775,7 @@ tags:
 - [[Galactic traders]]
 - [[Galaxy Dragon]]
 - [[Galaxy Droid]]
+- [[Galaxy Feed]]
 - [[Galaxy of Flavor]]
 - [[Galaxy Rumors]]
 - [[Galdar]]
@@ -809,6 +827,7 @@ tags:
 - [[Gnool Noob]]
 - [[God (extra-galactic)]]
 - [[Gold super battle droid]]
+- [[Goonga]]
 - [[Goorth]]
 - [[Gordon]]
 - [[Gordunga]]
@@ -897,6 +916,7 @@ tags:
 - [[Henshin]]
 - [[Heptaday]]
 - [[Herbs de Lunar Eclipse]]
+- [[Herkum Bjort]]
 - [[Hermès Archipelago]]
 - [[Hes Jor-Sharu]]
 - [[Heterkus sector]]
@@ -1003,13 +1023,5 @@ tags:
 - [[Irrational echo]]
 - [[Isorpian Raiders]]
 - [[Isshala Daprovan]]
-- [[Istix]]
-- [[Ithorian Food]]
-- [[Itkal]]
-- [[ITP]]
-- [[Itto Bipsmik]]
-- [[J'rek de Mahdav]]
-- [[J-45]]
-- [[J-47 (starfighter)]]
 
-*…and 1,541 more — see this note's backlinks.*
+*…and 1,568 more — see this note's backlinks.*

@@ -1,11 +1,17 @@
 ---
 title: "Category:Near Perlemian locations"
+aliases:
+  - "Category:Near Perlemian locations"
+source: "https://starwars.fandom.com/wiki/Category:Near_Perlemian_locations"
+revision: 14932766
+archived: 2026-12-22
+categories:
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Near Perlemian locations
+This category is for locations in the [[Near Perlemian]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

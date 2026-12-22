@@ -3,8 +3,8 @@ title: "December 23"
 aliases:
   - "Dec 23"
 source: "https://starwars.fandom.com/wiki/December_23"
-revision: 15669722
-archived: 2026-12-02
+revision: 15900914
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **December 23** is the 357th day (358th in leap years) of the year. There are 8 days remaining.
 
+- [[1940s#1943|1943]] – [[Harry Shearer]] is born.[^Harry-Shearer-1]
 - [[1977]] – [[Louisa Rawlins]] is born.
 - [[1980]] – [[Star Wars (1977) 45|*Star Wars* (1977) 45]] published.
 - [[1994]] – [[Sebastian Shaw]] dies.
@@ -32,6 +33,10 @@ tags:
 - [[2023]] – [[Barrie Holland]] dies.
 - [[2024]] – [[Angus MacInnes]] dies.
 - [[2025]]– *[[Star Wars - The Official Funko POP! Coloring Book|Star Wars: The Official Funko POP! Coloring Book]]* published.
+
+## Notes and references
+
+[^Harry-Shearer-1]: [Interview: Harry Shearer](http://www.thejc.com/arts/arts-interviews/interview-harry-shearer) by Simon Round on *[The Jewish Chronicle](https://en.wikipedia.org/wiki/The_Jewish_Chronicle)* ([[October 10]], [[2008]]) ([backup link](https://web.archive.org/web/20131013070111/http://www.thejc.com/arts/arts-interviews/interview-harry-shearer))
 
 ## External links
 

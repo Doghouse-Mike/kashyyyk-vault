@@ -1,11 +1,17 @@
 ---
 title: "Category:H'drachi"
+aliases:
+  - "Category:H'drachi"
+source: "https://starwars.fandom.com/wiki/Category:H'drachi"
+revision: 1140190
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# H'drachi
+This category is for **[[H'drachi]]**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

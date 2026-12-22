@@ -4,8 +4,8 @@ aliases:
   - "Force-sensitive stormtrooper"
   - "Stormtrooper Knights"
 source: "https://starwars.fandom.com/wiki/Cuis_clone"
-revision: 15468795
-archived: 2026-12-02
+revision: 15905848
+archived: 2026-12-21
 categories:
   - "[[Category - Dark side adepts]]"
   - "[[Category - Force-sensitive clones]]"
@@ -106,7 +106,7 @@ Because of the Cuis clones' part in Sheyvan's treachery, Darth Vader became stau
 
 Though Vader had long since abandoned the concept of "Force-sensitive stormtroopers,"[^2EdgedSword-2] he was forced to reconsider his position against cloning a Forceful template after the untimely death of his former [[Sith apprentice - Legends|apprentice]], the pseudo Sith-turned-[[Jedi - Legends|Jedi]] [[Galen Marek]].[^TFU2n-4] Using the apprentice's preserved corpse as a template in the [[Timira City]] Cloning Facility on [[Kamino - Legends|Kamino]],[^DT-5] Vader conducted an experiment to create the perfect clone of his fallen disciple—a more powerful and obedient version of the original Starkiller.[^TFU2vg-6] Unlike the success Vader had enjoyed with creating stable clones from the Cuis line,[^2EdgedSword-2] the Marek template proved almost impossible to replicate without encountering a myriad of setbacks, forcing Vader to repeat the procedure numerous times in an attempt to gradually correct the errors in the experiment.[^Databank-7] Scientists were perplexed in trying to understand why there was such an inherent difficulty in cloning a Forceful being, although a few experts—such as [[Ni-Ke-Vanz]], a [[Alliance to Restore the Republic - Legends|Rebel]] [[Medic - Legends|medic]]—speculated that the Force was somehow responsible for undermining the stability of clones created from genetic donors with high concentrations of [[Midi-chlorian - Legends|midi-chlorians]] in their cells.[^TFU2n-4]
 
-The genetic flaws aside, the [[Aberrant clone|Marek clones]][^Databank-7] differed from their Cuis precursors[^2EdgedSword-2] in another way—they were all trained by [[Memory flash|memory flashes]], enabling them to inherit their donor's skills, but also Marek's emotional attachments that Vader held responsible for weakening his former apprentice.[^TFU2n-4] With the exception of a [[Dark Apprentice|lone test subject]], every clone of Marek was unable to differentiate his own thoughts and memories from those that belonged to their progenitor, leading to cases of identity crises and ultimately [[Clone madness|insanity]].[^Databank-7]
+The genetic flaws aside, the [[Aberrant clone|Marek clones]][^Databank-7] differed from their Cuis precursors[^2EdgedSword-2] in another way—they were all trained by [[Memory flash|memory flashes]], enabling them to inherit their donor's skills, but also Marek's emotional attachments that Vader held responsible for weakening his former apprentice.[^TFU2n-4] With the exception of a [[Dark Apprentice|lone test subject]], every clone of Marek was unable to differentiate his own thoughts and memories from those that belonged to their progenitor, leading to cases of identity crises and ultimately [[Clone madness - Legends|insanity]].[^Databank-7]
 
 ## Behind the scenes
 

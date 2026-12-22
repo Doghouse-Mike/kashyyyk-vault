@@ -3,8 +3,8 @@ title: "Wolhanian expedition"
 aliases:
   - "Wolhanian"
 source: "https://starwars.fandom.com/wiki/Wolhanian_expedition"
-revision: 15871227
-archived: 2026-12-03
+revision: 15897102
+archived: 2026-12-21
 categories:
   - "[[Category - Archaeological expeditions]]"
   - "[[Category - Legends articles]]"
@@ -39,6 +39,7 @@ The Wolhanian expedition was first mentioned by the [[2005]] reference work [[St
 ## Sources
 
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]] (First mentioned)
+- [[The Official Star Wars Fact File Part 13|*The Official Star Wars Fact File Part* 13]] COR 13-14: Palpatine's Private Offices (Indirect mention only)
 
 ## Notes and references
 

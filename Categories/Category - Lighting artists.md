@@ -1,11 +1,21 @@
 ---
 title: "Category:Lighting artists"
+aliases:
+  - "Category:Lighting artists"
+source: "https://starwars.fandom.com/wiki/Category:Lighting_artists"
+revision: 12270662
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who worked as lighting artists on various *[[Star Wars]]* works.
 
-# Lighting artists
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:I%C5%9F%C4%B1kland%C4%B1rma_sanat%C3%A7%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

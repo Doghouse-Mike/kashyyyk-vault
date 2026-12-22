@@ -1,11 +1,17 @@
 ---
 title: "Category:Lightsaber emitters"
+aliases:
+  - "Category:Lightsaber emitters"
+source: "https://starwars.fandom.com/wiki/Category:Lightsaber_emitters"
+revision: 11009486
+archived: 2026-12-22
+categories:
+  - "[[Category - Lightsaber components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lightsaber emitters
+This category is for [[Lightsaber|lightsaber]] emitters.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

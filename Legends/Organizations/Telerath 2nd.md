@@ -3,8 +3,8 @@ title: "Telerath 2nd"
 aliases:
   - "Telerath 2nd Group"
 source: "https://starwars.fandom.com/wiki/Telerath_2nd"
-revision: 15532376
-archived: 2026-12-03
+revision: 15893619
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Ralltiir Corps units]]"
@@ -37,4 +37,4 @@ The Telerath 2nd was mentioned in the *[[Knights of the Old Republic Campaign Gu
 ## Notes and references
 
 [^KOTOR-guide-1]: *[[Knights of the Old Republic Campaign Guide]]*
-[^Miller-Campaign-2]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
+[^Miller-Campaign-2]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))

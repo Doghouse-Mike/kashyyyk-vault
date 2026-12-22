@@ -1,8 +1,8 @@
 ---
 title: "Doshian jellyfish"
 source: "https://starwars.fandom.com/wiki/Doshian_jellyfish"
-revision: 15671813
-archived: 2026-12-02
+revision: 15892506
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Trandosha]]"
@@ -42,6 +42,7 @@ In the current *[[Star Wars]]* [[Canon|canon]], Doshian jellyfish were first men
 ## Sources
 
 - "[[Kashyyyk and Other Planets in the Mid Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+- [[Star Wars - Darth Vader 61|*Star Wars: Darth Vader* 61]] [[Planets (department)|Planets: Trandosha]]
 
 ## Notes and references
 

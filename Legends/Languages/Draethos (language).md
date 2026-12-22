@@ -1,8 +1,8 @@
 ---
 title: "Draethos (language)"
 source: "https://starwars.fandom.com/wiki/Draethos_(language)"
-revision: 15222771
-archived: 2026-12-02
+revision: 15893203
+archived: 2026-12-21
 categories:
   - "[[Category - Draethos culture]]"
   - "[[Category - Languages]]"
@@ -16,10 +16,10 @@ tags:
 > | | |
 > |---|---|
 > | **Linguistic information** | |
-> | Locations | [[Draethos (planet)\|Draethos]][^Ultimate-Alien-Anthology-1] |
+> | Locations | [[Draethos (planet)\|Thosa]][^Ultimate-Alien-Anthology-1] |
 > | Characteristics | Cacophonous sighs and clicks[^Ultimate-Alien-Anthology-1] |
 
-**Draethos** was the official language of [[Draethos (planet)|Draethos]], used by its native [[Species - Legends|species]], the [[Draethos - Legends|Draethos]]. It was described as a flurry of cacophonous sighs and clicks.[^Ultimate-Alien-Anthology-1]
+**Draethos** was the official language of [[Draethos (planet)|Draethos]], used by its native [[Species - Legends|species]], the [[Draethos - Legends|Draethos]]. It was described as a flurry of cacophonous sighs and clicks.[^Ultimate-Alien-Anthology-1] Examples of names in the language are as follows: Odan-Urr, Omal-Zan, Uval-Nor, Shal-Orl, Tyan-Ruu.[^KOTORCG-2]
 
 ## Appearances
 
@@ -35,6 +35,7 @@ tags:
 ## Notes and references
 
 [^Ultimate-Alien-Anthology-1]: *[[Ultimate Alien Anthology]]*
+[^KOTORCG-2]: *[[Knights of the Old Republic Campaign Guide]]*
 
 In other languages
 

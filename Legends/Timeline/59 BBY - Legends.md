@@ -3,8 +3,8 @@ title: "59 BBY/Legends"
 aliases:
   - "59 BBY/Legends"
 source: "https://starwars.fandom.com/wiki/59_BBY/Legends"
-revision: 15740294
-archived: 2026-12-02
+revision: 15905975
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Years in the Great Peace of the Republic era]]"
@@ -38,7 +38,7 @@ The following events took place in **59 [[Galactic Standard Calendar|BBY]]**.
 - [[Sheeka Tull]] on [[Atrivis 7]][^Cestus-Deception-11]
 - [[Gregar Typho - Legends|Gregar Typho]] on [[Naboo - Legends|Naboo]]
 - [[Mikka Reekeene]][^CP-12]
-- [[Roan Shryne]] on [[Weytta]][^Dark-Lord-13]
+- [[Roan Shryne - Legends|Roan Shryne]] on [[Weytta]][^Dark-Lord-13]
 - [[Karl Mathieu Ancher]] on [[Corellia - Legends|Corellia]][^SWAJ-14]
 
 ## Appearances

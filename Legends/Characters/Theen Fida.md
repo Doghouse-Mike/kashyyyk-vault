@@ -1,8 +1,8 @@
 ---
 title: "Theen Fida"
 source: "https://starwars.fandom.com/wiki/Theen_Fida"
-revision: 15299277
-archived: 2026-12-03
+revision: 15891245
+archived: 2026-12-21
 categories:
   - "[[Category - Anx]]"
   - "[[Category - Jedi trainees of the Jedi Order]]"
@@ -59,6 +59,7 @@ Alongside his master and [[Jedi High Council - Legends|Jedi High Council]] membe
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The University of Sanbra Guide to Intelligent Life - The Anx|The University of Sanbra Guide to Intelligent Life: The Anx]]" — [[Star Wars Gamer 7|*Star Wars Gamer* 7]]
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Order 66 - Destroy All Jedi|Order 66: Destroy All Jedi]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]]

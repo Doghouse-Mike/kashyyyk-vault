@@ -4,8 +4,8 @@ aliases:
   - "Preventive Measures"
   - "Tying up loose ends"
 source: "https://starwars.fandom.com/wiki/Battle_of_Mustafar_(Imperial_Period)"
-revision: 15758197
-archived: 2026-12-02
+revision: 15888087
+archived: 2026-12-21
 categories:
   - "[[Category - Battles during the Imperial Period]]"
   - "[[Category - Battles of Mustafar]]"

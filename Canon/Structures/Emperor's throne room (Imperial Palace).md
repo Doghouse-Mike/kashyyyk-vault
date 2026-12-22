@@ -3,8 +3,8 @@ title: "Emperor's throne room (Imperial Palace)"
 aliases:
   - "Emperor's Imperial Palace throne room"
 source: "https://starwars.fandom.com/wiki/Emperor's_throne_room_(Imperial_Palace)"
-revision: 15737310
-archived: 2026-12-02
+revision: 15889281
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscant rooms]]"
@@ -13,6 +13,7 @@ categories:
 counterpart: "[[Emperor's throne room (Imperial Palace) - Legends]]"
 affiliation:
   - "[[Galactic Empire]]"
+type: "Throne room"
 continuity: "Canon"
 kind: "Structures"
 tags:
@@ -26,11 +27,12 @@ tags:
 > | | |
 > |---|---|
 > | **General information** | |
+> | Type | [[Throne]] room[^Thrawn-1] |
 > | Location | [[Imperial Palace]], [[Coruscant]][^Thrawn-1] |
 > | **Chronological and political information** | |
 > | Affiliation | [[Galactic Empire]][^Thrawn-1] |
 
-The **Emperor's throne room** was a formal room in the [[Imperial Palace]] of [[Coruscant]] that contained the [[Throne|throne]] of the [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]]. The throne itself was raised four steps above the floor and, while massive, was solid [[Color|black]] and unadorned. At the side of the chamber, there was a [[Garden|garden]] area that the Emperor had designed [[Gender|himself]]. While small, the garden contained a variety of [[Plant|plants]], most of which grew in pots or in floor trenches lining curved flagstone walkways. Small [[Tree|trees]] that stood at its periphery and the distance from garden to throne ensured a degree of privacy.[^Thrawn-1]
+The **Emperor's throne room**, also known as the **Imperial throne room**, was a formal room in the [[Imperial Palace]] of [[Coruscant]] that contained the [[Throne|throne]] of the [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]]. The throne itself was raised four steps above the floor and, while massive, was solid [[Color|black]] and unadorned. At the side of the chamber, there was a [[Garden|garden]] area that the Emperor had designed [[Gender|himself]]. While small, the garden contained a variety of [[Plant|plants]], most of which grew in pots or in floor trenches lining curved flagstone walkways. Small [[Tree|trees]] that stood at its periphery and the distance from garden to throne ensured a degree of privacy.[^Thrawn-1]
 
 ## History
 
@@ -127,7 +129,7 @@ The [[Emperor's throne room (Imperial Palace) - Legends|Emperor's throne room]] 
 
 ## Appearances
 
-| - [[Darth Vader (2017) 13\|*Darth Vader* (2017) 13]] - [[Thrawn (novel)\|*Thrawn*]] (and [[Thrawn (audiobook)\|audiobook]]) (First appearance) - [[Thrawn 1\|*Thrawn* 1]] (First pictured) - [[Thrawn 6\|*Thrawn* 6]] - [[Darth Vader (2017) 20\|*Darth Vader* (2017) 20]] - [[Darth Vader (2017) 25\|*Darth Vader* (2017) 25]] - [[Han Solo & Chewbacca 8\|*Han Solo & Chewbacca* 8]] (Mentioned only) - [[Age of Rebellion - Darth Vader 1\|*Age of Rebellion - Darth Vader* 1]] - [[Thrawn - Alliances 1\|*Thrawn: Alliances* 1]] - "[[Contingency Plan]]" — *[[From a Certain Point of View]]* (and [[From a Certain Point of View (audiobook)\|audiobook]]) (Mentioned only) - [[Doctor Aphra (2016) 31\|*Doctor Aphra* (2016) 31]] - [[Doctor Aphra (2016) 33\|*Doctor Aphra* (2016) 33]] - [[Doctor Aphra (2016) 36\|*Doctor Aphra* (2016) 36]] - [[Darth Vader (2020) 1\|*Darth Vader* (2020) 1]] - [[Darth Vader (2020) 5\|*Darth Vader* (2020) 5]] - [[Darth Vader (2020) 6\|*Darth Vader* (2020) 6]] - [[Darth Vader (2020) 8\|*Darth Vader* (2020) 8]] - [[Star Wars (2020) 8\|*Star Wars* (2020) 8]] (In flashback(s)) - [[Darth Vader (2020) 13\|*Darth Vader* (2020) 13]] (In flashback(s)) - [[Crimson Reign 1\|*Crimson Reign* 1]] - [[Crimson Reign 2\|*Crimson Reign* 2]] - [[Darth Vader (2020) 18\|*Darth Vader* (2020) 18]] (In flashback(s)) - [[Darth Vader (2020) 20\|*Darth Vader* (2020) 20]] - [[Darth Vader (2020) 26\|*Darth Vader* (2020) 26]] - [[Darth Vader (2020) 28\|*Darth Vader* (2020) 28]] - [[Crimson Reign 5\|*Crimson Reign* 5]] - [[Hidden Empire 1\|*Hidden Empire* 1]] - [[Revelations (2022) 1\|*Revelations* (2022) 1]] (Vision to Darth Vader) - [[Hidden Empire 2\|*Hidden Empire* 2]] - [[Darth Vader (2020) 33\|*Darth Vader* (2020) 33]] - [[Darth Vader (2020) 35\|*Darth Vader* (2020) 35]] - [[Darth Vader (2020) 39\|*Darth Vader* (2020) 39]] - [[Darth Vader (2020) 40\|*Darth Vader* (2020) 40]] - [[Darth Vader (2020) 42\|*Darth Vader* (2020) 42]] - [[Darth Vader (2020) 44\|*Darth Vader* (2020) 44]] - [[Age of Rebellion - Luke Skywalker 1\|*Age of Rebellion - Luke Skywalker* 1]] - "[[Consolidation]]" — [[Battle of Jakku — Republic Under Siege 1\|*Battle of Jakku — Republic Under Siege* 1]] (In flashback(s)) |
+| - [[Darth Vader (2017) 13\|*Darth Vader* (2017) 13]] - [[Thrawn (novel)\|*Thrawn*]] (and [[Thrawn (audiobook)\|audiobook]]) (First appearance) - [[Thrawn 1\|*Thrawn* 1]] (First pictured) - [[Thrawn 6\|*Thrawn* 6]] - [[Darth Vader (2017) 20\|*Darth Vader* (2017) 20]] - [[Darth Vader (2017) 25\|*Darth Vader* (2017) 25]] - [[Han Solo & Chewbacca 8\|*Han Solo & Chewbacca* 8]] (Mentioned only) - [[Age of Rebellion - Darth Vader 1\|*Age of Rebellion - Darth Vader* 1]] - [[Thrawn - Alliances 1\|*Thrawn: Alliances* 1]] - "[[Contingency Plan]]" — *[[From a Certain Point of View]]* (and [[From a Certain Point of View (audiobook)\|audiobook]]) (Mentioned only) - [[Doctor Aphra (2016) 31\|*Doctor Aphra* (2016) 31]] - [[Doctor Aphra (2016) 33\|*Doctor Aphra* (2016) 33]] - [[Doctor Aphra (2016) 36\|*Doctor Aphra* (2016) 36]] - [[Darth Vader (2020) 1\|*Darth Vader* (2020) 1]] - [[Darth Vader (2020) 5\|*Darth Vader* (2020) 5]] - [[Darth Vader (2020) 6\|*Darth Vader* (2020) 6]] - [[Darth Vader (2020) 8\|*Darth Vader* (2020) 8]] - [[Star Wars (2020) 8\|*Star Wars* (2020) 8]] (In flashback(s)) - [[Darth Vader (2020) 13\|*Darth Vader* (2020) 13]] (In flashback(s)) - [[Crimson Reign 1\|*Crimson Reign* 1]] - [[Crimson Reign 2\|*Crimson Reign* 2]] - [[Darth Vader (2020) 18\|*Darth Vader* (2020) 18]] (In flashback(s)) - [[Darth Vader (2020) 20\|*Darth Vader* (2020) 20]] (First identified as Imperial throne room) - [[Darth Vader (2020) 26\|*Darth Vader* (2020) 26]] - [[Darth Vader (2020) 28\|*Darth Vader* (2020) 28]] - [[Crimson Reign 5\|*Crimson Reign* 5]] - [[Hidden Empire 1\|*Hidden Empire* 1]] - [[Revelations (2022) 1\|*Revelations* (2022) 1]] (Vision to Darth Vader) - [[Hidden Empire 2\|*Hidden Empire* 2]] - [[Darth Vader (2020) 33\|*Darth Vader* (2020) 33]] - [[Darth Vader (2020) 35\|*Darth Vader* (2020) 35]] - [[Darth Vader (2020) 39\|*Darth Vader* (2020) 39]] - [[Darth Vader (2020) 40\|*Darth Vader* (2020) 40]] - [[Darth Vader (2020) 42\|*Darth Vader* (2020) 42]] - [[Darth Vader (2020) 44\|*Darth Vader* (2020) 44]] - [[Age of Rebellion - Luke Skywalker 1\|*Age of Rebellion - Luke Skywalker* 1]] - "[[Consolidation]]" — [[Battle of Jakku — Republic Under Siege 1\|*Battle of Jakku — Republic Under Siege* 1]] (In flashback(s)) |
 | --- |
 
 ### Non-canon appearances

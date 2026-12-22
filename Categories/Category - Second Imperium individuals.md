@@ -1,11 +1,20 @@
 ---
 title: "Category:Second Imperium individuals"
+aliases:
+  - "Category:Second Imperium individuals"
+source: "https://starwars.fandom.com/wiki/Category:Second_Imperium_individuals"
+revision: 11960013
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial warlord personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Second Imperium]].
 
-# Second Imperium individuals
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie%3DPersonen_des_Zweiten_Imperiums)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

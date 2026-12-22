@@ -1,11 +1,18 @@
 ---
 title: "Category:Galactic Alliance Senate organizations"
+aliases:
+  - "Category:Galactic Alliance Senate organizations"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Alliance_Senate_organizations"
+revision: 4528780
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Alliance organizations]]"
+  - "[[Category - Legislatures]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Alliance Senate organizations
+Various councils, committees, and other organizations of the [[Galactic Alliance Senate]]:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

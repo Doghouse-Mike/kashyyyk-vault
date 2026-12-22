@@ -3,8 +3,8 @@ title: "98th Elite Mechanized"
 aliases:
   - "98th Elite Mechanized Assault Group"
 source: "https://starwars.fandom.com/wiki/98th_Elite_Mechanized"
-revision: 15591164
-archived: 2026-12-02
+revision: 15904151
+archived: 2026-12-21
 categories:
   - "[[Category - Imperial Army units]]"
   - "[[Category - Legends articles]]"
@@ -22,17 +22,17 @@ tags:
 > | | |
 > |---|---|
 > | **General information** | |
-> | Military unit type | [[Tank\|Mechanized]][^Pocket-1] |
+> | Military unit type | [[Tank - Legends\|Mechanized]][^Model-1] |
 > | **Organizational information** | |
-> | Vehicles | [[TIE crawler - Legends\|Century tanks]][^Pocket-1] |
+> | Vehicles | [[TIE crawler - Legends\|TIE crawler]][^Model-1] |
 > | **Other information** | |
-> | Affiliation | • [[Galactic Empire - Legends\|Galactic Empire]][^Pocket-1]<br>• [[Imperial Army - Legends\|Imperial Army]][^Pocket-1] |
+> | Affiliation | • [[Galactic Empire - Legends\|Galactic Empire]][^Model-1]<br>• [[Imperial Army - Legends\|Imperial Army]][^Model-1] |
 
-The **98th Elite Mechanized** was a unit of the [[Galactic Empire - Legends|Galactic Empire's]] [[Imperial Army - Legends|ground forces]]. The 98th used [[TIE series - Legends|TIE Series]] [[TIE crawler - Legends|century tanks]] with [[Color - Legends|blue]] livery, and were considered elite.[^Pocket-1]
+The **98th Elite Mechanized** was an elite unit in the [[Imperial Army - Legends|army]] of the [[Galactic Empire - Legends|Galactic Empire]] that utilized [[TIE crawler - Legends|TIE crawlers]], a type of treaded [[Tank - Legends|vehicle]]. The 98th's TIE crawlers featured a [[Color - Legends|blue]] and gray paint scheme.[^Model-1]
 
 ## Behind the scenes
 
-A 98th Elite Mechanized century tank miniature labeled as a "TIE Crawler"—another name for the compact assault vehicle—was featured in the *[[Ground Assault]]* expansion of the *[[Star Wars PocketModel TCG]]*, released [[November 14]], [[2007]].[^Game-Site-2]
+The 98th Elite Mechanized was introduced as a miniature in the *[[Ground Assault]]* expansion of the *[[Star Wars PocketModel TCG]]*,[^Model-1] which released [[November 14]], [[2007]].[^Release-Date-2]
 
 ## Sources
 
@@ -40,5 +40,5 @@ A 98th Elite Mechanized century tank miniature labeled as a "TIE Crawler"—anot
 
 ## Notes and references
 
-[^Pocket-1]: [[Star Wars PocketModel TCG|*Star Wars* PocketModel TCG]] — *[[Ground Assault]]* Card: [98th Elite Mechanized TIE crawler](http://www.swpocketmodels.com/images/shipga15c.jpg)  (content now obsolete; [backup link](https://web.archive.org/web/20210823222840/http://www.swpocketmodels.com/images/shipga15c.jpg))
-[^Game-Site-2]: ![Wizkids logo|64](https://static.wikia.nocookie.net/starwars/images/9/93/Wizkids_logo.svg/revision/latest) [GROUND ASSAULT AVAILABLE IN STORES NOW!](https://web.archive.org/web/20080316083645/http://www.wizkidsgames.com/StarWars/newsandextras/newstemplate.aspx?id=4044) on [[WizKids Games]]' [official site](https://web.archive.org/web/20080312015512/http://www.wizkidsgames.com/StarWars/)  ([original site](http://www.wizkidsgames.com/StarWars/newsandextras/newstemplate.aspx?id=4044) is defunct)
+[^Model-1]: [[Star Wars PocketModel TCG|*Star Wars* PocketModel TCG]] — *[[Ground Assault]]* Card: [98th Elite Mechanized TIE crawler](http://www.swpocketmodels.com/images/shipga15c.jpg)  (content now obsolete; [backup link](https://web.archive.org/web/20210823222840/http://www.swpocketmodels.com/images/shipga15c.jpg))
+[^Release-Date-2]: ![Wizkids logo|64](https://static.wikia.nocookie.net/starwars/images/9/93/Wizkids_logo.svg/revision/latest) [GROUND ASSAULT AVAILABLE IN STORES NOW!](https://web.archive.org/web/20080316083645/http://www.wizkidsgames.com/StarWars/newsandextras/newstemplate.aspx?id=4044) on [[WizKids Games]]' [official site](https://web.archive.org/web/20080312015512/http://www.wizkidsgames.com/StarWars/)  ([original site](http://www.wizkidsgames.com/StarWars/newsandextras/newstemplate.aspx?id=4044) is defunct)

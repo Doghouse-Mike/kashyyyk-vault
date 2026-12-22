@@ -4,8 +4,8 @@ aliases:
   - "Romeo"
   - "Treblanc"
 source: "https://starwars.fandom.com/wiki/Romeo_Treblanc"
-revision: 15872405
-archived: 2026-12-03
+revision: 15899242
+archived: 2026-12-21
 categories:
   - "[[Category - Businesspeople]]"
   - "[[Category - Coruscanti]]"
@@ -112,7 +112,7 @@ Romeo Treblanc first appeared in [[George Lucas]]' [[Star Wars - Episode III Rev
    [The Gambler and the Bounty Hunter](https://web.archive.org/web/20061115052903/https://blogs.starwars.com/kiaaron/2) — [[Master Ki-Aaron-Mundi]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/kiaaron/2) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/Yossarian/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/3) is defunct)
+   [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/yossarian/3) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/3) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 25|*Star Wars: The Official Starships & Vehicles Collection* 25]] [[A Revolution In Film|A Revolution In Film: Rob Coleman]]
 - [[Star Wars - The Complete Saga|*Star Wars: The Complete Saga*]] — "[[Episode III - Coruscant|Episode III: Coruscant]]" Featurette (Video clip only)
@@ -136,7 +136,7 @@ Romeo Treblanc first appeared in [[George Lucas]]' [[Star Wars - Episode III Rev
 [^dbds-5]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Shaliqua, Diva](https://web.archive.org/web/20100209202058/http://starwars.com/databank/character/divashaliqua/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/divashaliqua/index.html) is defunct)
 [^dbog-6]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Grey, Ottegru](https://web.archive.org/web/20101116014529/http://starwars.com/databank/character/ottegrugrey/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/ottegrugrey/index.html) is defunct)
 [^blog-7]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [The Gambler and the Bounty Hunter](https://web.archive.org/web/20061115052903/https://blogs.starwars.com/kiaaron/2) — [[Master Ki-Aaron-Mundi]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/kiaaron/2) is defunct)
-[^blog2-8]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/Yossarian/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/3) is defunct)
+[^blog2-8]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/yossarian/3) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/3) is defunct)
 
 In other languages
 

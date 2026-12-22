@@ -4,8 +4,8 @@ aliases:
   - "Deltic"
   - "Lieutenant Strangechild"
 source: "https://starwars.fandom.com/wiki/Kanna_Deltic"
-revision: 15807564
-archived: 2026-12-02
+revision: 15893749
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -168,7 +168,7 @@ Kanna Deltic first appeared in the novel [[A New Dawn (novel)|*A New Dawn*]], wh
 [^TimelinesDate-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[A New Dawn (novel)|*A New Dawn*]] to [[11 BBY]].
 [^AEE-4]: *[[Aftermath - Empire's End|Aftermath: Empire's End]]*
 [^ESBDate-5]: The events of "[[Lord Vader Will See You Now]]" occur in parallel to the events of [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[3 ABY]].
-[^dawnproduction-6]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
+[^dawnproduction-6]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
 
 In other languages
 

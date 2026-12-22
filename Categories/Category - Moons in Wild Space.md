@@ -1,11 +1,23 @@
 ---
 title: "Category:Moons in Wild Space"
+aliases:
+  - "Category:Moons in Wild Space"
+source: "https://starwars.fandom.com/wiki/Category:Moons_in_Wild_Space"
+revision: 15106697
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in Wild Space]]"
+  - "[[Category - Moons by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Moons located within [[Wild Space]].
 
-# Moons in Wild Space
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Monde_des_Wilden_Raumes)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lunas_del_Espacio_Salvaje)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Yuuzhan Vong plants"
+aliases:
+  - "Category:Yuuzhan Vong plants"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_plants"
+revision: 14984532
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by designation]]"
+  - "[[Category - Yuuzhan Vong culture]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yuuzhan Vong plants
+This category is for [[Plant - Legends|plants]] used by the [[Yuuzhan Vong]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

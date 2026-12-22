@@ -1,18 +1,25 @@
 ---
 title: "Category:Locations along the Senex Trace"
+aliases:
+  - "Category:Locations along the Senex Trace"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Senex_Trace"
+revision: 15088101
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Senex Trace
+This category is for locations on the [[Senex Trace]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (17)
+## Pages in this category (18)
 
 - [[Bortras system - Legends|Bortras system/Legends]]
 - [[Bortras - Legends|Bortras/Legends]]
+- [[Category - Eriadu system locations|Category:Eriadu system locations]]
 - [[Eriadu system - Legends|Eriadu system/Legends]]
 - [[Fengrine system - Legends|Fengrine system/Legends]]
 - [[Fengrine - Legends|Fengrine/Legends]]

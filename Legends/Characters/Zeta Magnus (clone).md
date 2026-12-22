@@ -1,8 +1,8 @@
 ---
 title: "Zeta Magnus (clone)"
 source: "https://starwars.fandom.com/wiki/Zeta_Magnus_(clone)"
-revision: 15828867
-archived: 2026-12-03
+revision: 15893850
+archived: 2026-12-21
 categories:
   - "[[Category - Clones]]"
   - "[[Category - Confederacy of Independent Systems individuals]]"
@@ -23,7 +23,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Arkanian - Legends\|Arkanian]]; [[Accelerated Transgenic Heuristic Abhorer]][^swcw-1] |
 > | Gender | [[Gender - Legends\|Male]][^swcw-1] |
-> | Height | Nearly 4 [[Meter - Legends\|meters]][^swcw-1] |
+> | Height | 3 1/2 [[Meter - Legends\|meters]][^swcw-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Dark Worlds\|Zeta Magnus's kingdom]][^swcw-1]<br>• [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^swcw-1] |
 

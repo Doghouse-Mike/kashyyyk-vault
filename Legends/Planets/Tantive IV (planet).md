@@ -1,8 +1,8 @@
 ---
 title: "Tantive IV (planet)"
 source: "https://starwars.fandom.com/wiki/Tantive_IV_(planet)"
-revision: 15627414
-archived: 2026-12-02
+revision: 15894367
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire planets]]"
   - "[[Category - Galactic Republic planets]]"
@@ -51,7 +51,7 @@ tags:
 > | **Societal information** | |
 > | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]]<br>• [[Galactic Empire - Legends\|Galactic Empire]] |
 
-**Tantive IV** (pronounced /[ˈtæntɪˌvi 'fɔ:r](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was the fourth planet in the [[Tantive system - Legends|Tantive system]] of [[Kwymar sector - Legends|Kwymar sector]].
+**Tantive IV** was the fourth planet in the [[Tantive system - Legends|Tantive system]] of [[Kwymar sector - Legends|Kwymar sector]].
 
 The planet was home to the [[Tantive Gallery of Progressive Art]], the sister project to [[Alderaan - Legends|Alderaan's]] [[Aldera Museum of Modern Expression]]. At some point during the [[Galactic Republic - Legends|Galactic Republic's]] decline, there was a cultural exchange of art and artist between the two worlds.
 

@@ -5,8 +5,8 @@ aliases:
   - "Mandalorian Protectors/Legends"
   - "Mando Cabure"
 source: "https://starwars.fandom.com/wiki/Mandalorian_Protectors_(Spar)"
-revision: 15803576
-archived: 2026-12-02
+revision: 15905839
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mandalorian organizations]]"
@@ -255,7 +255,7 @@ Spar, the founder of the Mandalorian Protectors
 
 An [[Alpha-class Advanced Recon Commando]] originally known by the designation Alpha-Ø2, Spar deserted the clone trooper homeworld of Kamino before the start of the Clone Wars. Unique among his clone brethren due to the [[DNA - Legends|genetic]] memories of Jango Fett he possessed, Spar traveled to Mandalore following the death of Fett at the start of the Clone Wars,[^HotM-2] where, with the support of clan chieftain Fenn Shysa,[^O66-5] he claimed the title of *Mand'alor* and set out to create a new army of Mandalorian supercommandos. As the newly christened Mandalore the Resurrector, Spar recruited two hundred and twelve Mandalorian soldiers to his army known as the Mandalorian Protectors,[^HotM-2] and won out over the pacifist New Mandalorian faction,[^TEA-12] leading the Mandalorians into an alliance with the Confederacy of Independent Systems during the Clone Wars.[^GaW-1]
 
-Under Spar, the Mandalorian Protectors became a devastating force for the Confederacy, often doing in days what their army of droids could not accomplish in months.[^GaW-1] However, the Protectors eventually fell victim to the machinations of Darth Sidious,[^HotM-2] the Dark Lord of the Sith manipulating both sides of the war for his own gain. As the secret leader of the Confederacy,[^AOTC-22] Sidious ordered the Mandalorian Protectors to capture [[Galactic Senate - Legends|Senator]] Padmé Amidala at Norval II, while ordering Republic troops to ambush the Protectors there,[^HotM-2] as the Republic's Supreme Chancellor Palpatine.[^ROTS-23] The Mandalorian Protectors were decimated in the resulting battle, with only Spar and two others—Fenn Shysa and Tobbi Dala—emerging from the conflict with their lives. The shell-shocked Spar abandoned his place as *Mand'alor*, and refused Shysa's attempts to get him to reclaim the title once they had returned to Mandalore. Spar eventually left to wander the galaxy, finally coming to the [[Extrictarium Nebula - Legends|Extrictarium Nebula]], where, suffering from [[Clone madness|clone madness]], he was shot and killed by the vengeful daughter of Boba Fett, who mistook the clone for her father.[^HotM-2]
+Under Spar, the Mandalorian Protectors became a devastating force for the Confederacy, often doing in days what their army of droids could not accomplish in months.[^GaW-1] However, the Protectors eventually fell victim to the machinations of Darth Sidious,[^HotM-2] the Dark Lord of the Sith manipulating both sides of the war for his own gain. As the secret leader of the Confederacy,[^AOTC-22] Sidious ordered the Mandalorian Protectors to capture [[Galactic Senate - Legends|Senator]] Padmé Amidala at Norval II, while ordering Republic troops to ambush the Protectors there,[^HotM-2] as the Republic's Supreme Chancellor Palpatine.[^ROTS-23] The Mandalorian Protectors were decimated in the resulting battle, with only Spar and two others—Fenn Shysa and Tobbi Dala—emerging from the conflict with their lives. The shell-shocked Spar abandoned his place as *Mand'alor*, and refused Shysa's attempts to get him to reclaim the title once they had returned to Mandalore. Spar eventually left to wander the galaxy, finally coming to the [[Extrictarium Nebula - Legends|Extrictarium Nebula]], where, suffering from [[Clone madness - Legends|clone madness]], he was shot and killed by the vengeful daughter of Boba Fett, who mistook the clone for her father.[^HotM-2]
 
 ### Fenn Shysa
 
@@ -416,4 +416,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Mandalorialaiset_suojelijat/Legends)
 
 - Related categories:
-- Mandalorian Protectors
+- [[Category - Mandalorian Protectors|Mandalorian Protectors]]

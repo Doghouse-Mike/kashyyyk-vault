@@ -1,8 +1,8 @@
 ---
 title: "Ali-Vor"
 source: "https://starwars.fandom.com/wiki/Ali-Vor"
-revision: 15882336
-archived: 2026-12-02
+revision: 15901735
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Legends articles]]"
@@ -35,6 +35,7 @@ In [[32 BBY - Legends|32 BBY]], Ali-Vor sent I-Kanu to the [[Planet - Legends|pl
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The Predators]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]] (First appearance)
+- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]] (First mentioned)
 
 ## Sources

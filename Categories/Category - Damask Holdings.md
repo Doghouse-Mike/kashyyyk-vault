@@ -1,11 +1,14 @@
 ---
 title: "Category:Damask Holdings"
+aliases:
+  - "Category:Damask Holdings"
+source: "https://starwars.fandom.com/wiki/Category:Damask_Holdings"
+revision: 12080807
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Damask Holdings
+This category is for articles related with [[Damask Holdings]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

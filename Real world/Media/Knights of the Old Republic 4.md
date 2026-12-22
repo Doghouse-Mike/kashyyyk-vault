@@ -5,8 +5,8 @@ aliases:
   - "Knights of the Old Republic 4: Commencement, Part 4"
   - "Star Wars: Knights of the Old Republic 4: Commencement, Part 4"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_4"
-revision: 14809701
-archived: 2026-12-02
+revision: 15893494
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -136,7 +136,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic #4](https://www.darkhorse.com/Comics/12-890/Star-Wars-Knights-of-the-Old-Republic-4) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629171727/https://www.darkhorse.com/Comics/12-890/Star-Wars-Knights-of-the-Old-Republic-4))
 - [Star Wars: Knights Of The Old Republic (2006) #4](https://www.marvel.com/comics/issue/54323/star_wars_knights_of_the_old_republic_2006_4) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20200814104923/https://www.marvel.com/comics/issue/54323/star_wars_knights_of_the_old_republic_2006_4))
-- [*Star Wars: Knights of the Old Republic #4*](https://www.farawaypress.com/comics/swknights/swkotor04.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211134520/https://www.farawaypress.com/comics/swknights/swkotor04.html))
+- [*Star Wars: Knights of the Old Republic #4*](https://www.farawaypress.com/comics/swknights/swkotor04.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211134520/https://www.farawaypress.com/comics/swknights/swkotor04.html))
 
 In other languages
 

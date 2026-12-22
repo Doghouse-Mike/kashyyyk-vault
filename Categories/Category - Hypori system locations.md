@@ -1,11 +1,17 @@
 ---
 title: "Category:Hypori system locations"
+aliases:
+  - "Category:Hypori system locations"
+source: "https://starwars.fandom.com/wiki/Category:Hypori_system_locations"
+revision: 15143056
+archived: 2026-12-21
+categories:
+  - "[[Category - Ferra sector locations]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hypori system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

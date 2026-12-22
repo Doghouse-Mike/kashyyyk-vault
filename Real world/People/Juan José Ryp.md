@@ -1,13 +1,12 @@
 ---
 title: "Juan José Ryp"
 source: "https://starwars.fandom.com/wiki/Juan_José_Ryp"
-revision: 15313905
-archived: 2026-12-02
+revision: 15903243
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book inkers]]"
   - "[[Category - Comic book pencillers]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
 kind: "People"
 tags:
   - fandom/starwars

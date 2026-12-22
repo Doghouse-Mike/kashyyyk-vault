@@ -1,16 +1,23 @@
 ---
 title: "Category:Locations along the Nothoiin Route"
+aliases:
+  - "Category:Locations along the Nothoiin Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Nothoiin_Route"
+revision: 15116074
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Nothoiin Route
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (9)
+## Pages in this category (11)
 
+- [[Category - Delphon system locations|Category:Delphon system locations]]
+- [[Category - Tinoon system locations|Category:Tinoon system locations]]
 - [[Delphon system - Legends|Delphon system/Legends]]
 - [[Mev system - Legends|Mev system/Legends]]
 - [[Nothoiin system - Legends|Nothoiin system/Legends]]

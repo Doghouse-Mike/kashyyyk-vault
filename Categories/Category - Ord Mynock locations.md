@@ -1,11 +1,18 @@
 ---
 title: "Category:Ord Mynock locations"
+aliases:
+  - "Category:Ord Mynock locations"
+source: "https://starwars.fandom.com/wiki/Category:Ord_Mynock_locations"
+revision: 14928137
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Prefsbelt sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ord Mynock locations
+This category is for locations on [[Ord Mynock - Legends|Ord Mynock]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

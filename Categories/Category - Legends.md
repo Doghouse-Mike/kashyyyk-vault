@@ -1,11 +1,17 @@
 ---
 title: "Category:Legends"
+aliases:
+  - "Category:Legends"
+source: "https://starwars.fandom.com/wiki/Category:Legends"
+revision: 11687737
+archived: 2026-12-22
+categories:
+  - "[[Category - Literature]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Legends
+This category is for legends.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

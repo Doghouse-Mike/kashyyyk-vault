@@ -1,8 +1,8 @@
 ---
 title: "Celestia Galactica Photografica"
 source: "https://starwars.fandom.com/wiki/Celestia_Galactica_Photografica"
-revision: 15685576
-archived: 2026-12-02
+revision: 15896636
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -151,7 +151,7 @@ Droid models
 
 Events
 
-| - [[Clone Wars - Legends\|Clone Wars]]   - [[Battle of Mygeeto]] - [[Imperial Era - Legends\|Imperial Era]] |
+| - [[Clone Wars - Legends\|Clone Wars]]   - [[Battle of Mygeeto]] - [[Imperial Era - Legends\|Imperial Era]] - [[Invasion of Utapau - Legends\|Invasion of Utapau]] (First appearance) |
 | --- |
 
 Locations

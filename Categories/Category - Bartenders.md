@@ -1,15 +1,27 @@
 ---
 title: "Category:Bartenders"
+aliases:
+  - "Category:Bartenders"
+source: "https://starwars.fandom.com/wiki/Category:Bartenders"
+revision: 14501754
+archived: 2026-12-21
+categories:
+  - "[[Category - Chefs]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for bartenders.
 
-# Bartenders
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:B%C3%A1rmanes)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Barmans)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%90%E1%83%A0%E1%83%9B%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Barmenler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (272)
+## Pages in this category (274)
 
 - [[Ackmena]]
 - [[Ackmena - Legends|Ackmena/Legends]]
@@ -37,6 +49,8 @@ tags:
 - [[Bômlas]]
 - [[Cabuck]]
 - [[Calathi]]
+- [[Category - Bartender droid models|Category:Bartender droid models]]
+- [[Category - Bartender droids|Category:Bartender droids]]
 - [[Celia]]
 - [[Ceoloe]]
 - [[Chalmun]]

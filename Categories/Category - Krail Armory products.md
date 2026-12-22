@@ -1,11 +1,16 @@
 ---
 title: "Category:Krail Armory products"
+aliases:
+  - "Category:Krail Armory products"
+source: "https://starwars.fandom.com/wiki/Category:Krail_Armory_products"
+revision: 4836435
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Krail Armory products
+This category is for products from [[Krail Armory]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

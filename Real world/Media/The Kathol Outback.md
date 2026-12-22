@@ -3,8 +3,8 @@ title: "The Kathol Outback"
 aliases:
   - "Darkstryder: Kathol Outback"
 source: "https://starwars.fandom.com/wiki/The_Kathol_Outback"
-revision: 15727849
-archived: 2026-12-03
+revision: 15890204
+archived: 2026-12-21
 categories:
   - "[[Category - 1996 releases]]"
   - "[[Category - Legends media]]"
@@ -90,7 +90,7 @@ Organisms
 
 Droid models
 
-| - [[Droid - Legends\|Droid]]   - [[Agrirobot - Legends\|Agrirobot]] (as agricultural droid)   - [[Assassin droid - Legends\|Assassin droid]]   - [[Astromech droid - Legends\|Astromech droid]]     - [[R-series - Legends\|R-series]]       - [[R2-series astromech droid - Legends\|R2-series astromech droid]]       - [[R3-series astromech droid - Legends\|R3-series astromech droid]]   - [[Courier droid - Legends\|Courier droid]]   - [[Guard droid - Legends\|Guard droid]]     - [[G-2RD series guard droid]] (as G-2RD Guard Droid)   - [[J9 worker drone - Legends\|J9 worker drone]] (as J9 Roche droid)   - [[Mining droid - Legends\|Mining droid]] (Also as "digging droid")   - [[Mining drone - Legends\|Mining drone]]   - [[MSE-6 series repair droid - Legends\|MSE-6-series repair droid]]   - [[Probe droid - Legends\|Probe droid]]   - [[Repulsor-droid]]   - [[Rug-cleaning droid]]   - [[Security droid - Legends\|Security droid]]   - [[SE4 servant droid]] (as SE-4 droid)   - [[Spy droid - Legends\|Spy droid]]     - [[Espionage droid]]   - [[Supervisor droid - Legends\|Supervisor droid]] (as overseer droid) |
+| - [[Droid - Legends\|Droid]]   - [[Agrirobot - Legends\|Agrirobot]] (as agricultural droid)   - [[Assassin droid - Legends\|Assassin droid]]   - [[Astromech droid - Legends\|Astromech droid]]     - [[R-series - Legends\|R-series]]       - [[R2-series astromech droid - Legends\|R2-series astromech droid]]       - [[R3-series astromech droid - Legends\|R3-series astromech droid]]   - [[Courier droid - Legends\|Courier droid]]   - [[Guard droid - Legends\|Guard droid]]     - [[G-2RD series guard droid]] (as G-2RD Guard Droid)   - [[J9 worker drone - Legends\|J9 worker drone]] (as J9 Roche droid)   - [[Mining droid - Legends\|Mining droid]] (Also as "digging droid")   - [[Mining drone - Legends\|Mining drone]]   - [[MSE-6 series repair droid - Legends\|MSE-6-series repair droid]]   - [[Probe droid - Legends\|Probe droid]]   - [[Repulsor-droid]]   - [[Rug-cleaning droid]]   - [[Security droid - Legends\|Security droid]]   - [[SE4 servant droid]] (as SE-4 droid)   - [[Spy droid - Legends\|Spy droid]]     - [[Espionage droid - Legends\|Espionage droid]]   - [[Supervisor droid - Legends\|Supervisor droid]] (as overseer droid) |
 | --- |
 
 Events

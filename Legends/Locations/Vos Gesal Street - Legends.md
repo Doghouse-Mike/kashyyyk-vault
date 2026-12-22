@@ -3,8 +3,8 @@ title: "Vos Gesal Street/Legends"
 aliases:
   - "Vos Gesal Street/Legends"
 source: "https://starwars.fandom.com/wiki/Vos_Gesal_Street/Legends"
-revision: 15779437
-archived: 2026-12-03
+revision: 15905218
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscant roadways]]"
   - "[[Category - Legends articles]]"
@@ -47,6 +47,7 @@ The [[Vos Gesal Hotel - Legends|Vos Gesal Hotel]] and the [[Snapping Septoid - L
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[Obsessed With Star Wars]]*
 - *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
+- [[Star Wars - The Official Starships & Vehicles Collection 57|*Star Wars: The Official Starships & Vehicles Collection* 57]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Coruscant – The Outlander Club]]
 - [[The Official Star Wars Fact File Part 20|*The Official Star Wars Fact File Part* 20]] COR 21-24: The Outlander Club
 
 In other languages

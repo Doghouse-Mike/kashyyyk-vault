@@ -1,11 +1,17 @@
 ---
 title: "Category:Subsectors of the Trans-Hydian Borderlands"
+aliases:
+  - "Category:Subsectors of the Trans-Hydian Borderlands"
+source: "https://starwars.fandom.com/wiki/Category:Subsectors_of_the_Trans-Hydian_Borderlands"
+revision: 15117216
+archived: 2026-12-22
+categories:
+  - "[[Category - Sectors of the Trans-Hydian Borderlands]]"
+  - "[[Category - Subsectors]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Subsectors of the Trans-Hydian Borderlands
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

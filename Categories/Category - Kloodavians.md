@@ -1,11 +1,17 @@
 ---
 title: "Category:Kloodavians"
+aliases:
+  - "Category:Kloodavians"
+source: "https://starwars.fandom.com/wiki/Category:Kloodavians"
+revision: 7683740
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kloodavians
+This category is for [[Kloodavian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

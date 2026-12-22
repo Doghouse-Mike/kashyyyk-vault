@@ -1,11 +1,16 @@
 ---
 title: "Category:Airbrushes"
+aliases:
+  - "Category:Airbrushes"
+source: "https://starwars.fandom.com/wiki/Category:Airbrushes"
+revision: 14553510
+archived: 2026-12-21
+categories:
+  - "[[Category - Tools]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Airbrushes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

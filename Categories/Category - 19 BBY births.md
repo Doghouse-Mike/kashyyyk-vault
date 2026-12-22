@@ -1,11 +1,22 @@
 ---
 title: "Category:19 BBY births"
+aliases:
+  - "Category:19 BBY births"
+source: "https://starwars.fandom.com/wiki/Category:19_BBY_births"
+revision: 15526770
+archived: 2026-12-21
+categories:
+  - "[[Category - Births by year]]"
+  - "[[Category - Events in 19 BBY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals [[Reproduction|born]] in [[19 BBY]].
 
-# 19 BBY births
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%91%E1%83%90%E1%83%93%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_19_%E1%83%98%E1%83%91)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

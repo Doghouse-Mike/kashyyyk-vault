@@ -1,8 +1,8 @@
 ---
 title: "Naare"
 source: "https://starwars.fandom.com/wiki/Naare"
-revision: 15689560
-archived: 2026-12-02
+revision: 15900841
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Force-sensitives]]"
@@ -192,7 +192,7 @@ Naare wielding the Kyber Saber
 
 Using the information store in Roger's head, Naare traveled to the unknown planet where Rowan had hidden the seventh Kyber Saber crystal. The droid tried to reason with her but Naare was determined to reforge the Kyber Saber. After assembling the Kyber Saber, Naare was contacted by Darth Sidious, who was celebrating Empire Day and was annoyed that Naare was touching his prized weapon. However, she revealed to the Dark Lord that she was determined to supplant him and become [[Empress]], and vowed to shatter him into a thousand pieces. Meanwhile, Rowan came up with a plan to trick Naare into handing the Kyber Saber to him by posing as Sidious.[^Return-of-the-Kyber-Saber-13]
 
-Forewarned, Emperor Palpatine [[Skirmish on Coruscant (Kyber Saber)|assembled]] a fleet of TIE fighters, [[Gozanti-class cruiser|*Gozanti* cruisers]], and two *Imperial*-class Star Destroyers to intercept Naare. However, the Sith used her Kyber Saber to destroy the Imperial fleet. After smashing through the Imperial defenses, Naare landed at the Imperial Palace, which had once been the [[Imperial Palace|Jedi Temple]]. She marched into the [[Galactic Emperor|Emperor's]] office only to encounter a cloaked Rowan. Before Naare could kill Rowan, Sidious returned with reinforcements in the form of two AT-AT walkers, which he used to blast the palace.[^Return-of-the-Kyber-Saber-13]
+Forewarned, Emperor Palpatine [[Clash on Coruscant - LEGO|assembled]] a fleet of TIE fighters, [[Gozanti-class cruiser|*Gozanti* cruisers]], and two *Imperial*-class Star Destroyers to intercept Naare. However, the Sith used her Kyber Saber to destroy the Imperial fleet. After smashing through the Imperial defenses, Naare landed at the Imperial Palace, which had once been the [[Imperial Palace|Jedi Temple]]. She marched into the [[Galactic Emperor|Emperor's]] office only to encounter a cloaked Rowan. Before Naare could kill Rowan, Sidious returned with reinforcements in the form of two AT-AT walkers, which he used to blast the palace.[^Return-of-the-Kyber-Saber-13]
 
 Using the Kyber Saber, Naare quickly disabled the two AT-AT walkers. She then climbed to the spire of the Imperial Palace and proclaimed herself Empress. Naare was met with boos and jeers from an assembled crowd of Imperial citizens that included Wick Cooper. Enraged, Naare used the Force to levitate their platform and to shatter it in midair. Fortunately for the citizens, they were saved by Kordi and Zander, who were flying the *StarScavenger*. At the height of her power, Naare was challenged by Rowan, who used the Force to summon the kyber crystals to him. As a result, the Kyber Saber shattered and reformed in Rowan's hands.[^Return-of-the-Kyber-Saber-13]
 

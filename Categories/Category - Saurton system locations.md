@@ -1,11 +1,17 @@
 ---
 title: "Category:Saurton system locations"
+aliases:
+  - "Category:Saurton system locations"
+source: "https://starwars.fandom.com/wiki/Category:Saurton_system_locations"
+revision: 15120933
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Trax sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Saurton system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Terminus-class destroyers"
+aliases:
+  - "Category:Terminus-class destroyers"
+source: "https://starwars.fandom.com/wiki/Category:Terminus-class_destroyers"
+revision: 12007168
+archived: 2026-12-22
+categories:
+  - "[[Category - Destroyers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Terminus-class destroyers
+This category is for [[Terminus-class destroyer|*Terminus*-class destroyers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Tonnis sector"
+aliases:
+  - "Category:Battles in the Tonnis sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Tonnis_sector"
+revision: 15453972
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Inner Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Tonnis sector
+Battles in the [[Tonnis sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

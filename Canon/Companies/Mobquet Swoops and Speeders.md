@@ -3,8 +3,8 @@ title: "Mobquet Swoops and Speeders"
 aliases:
   - "Mobquet"
 source: "https://starwars.fandom.com/wiki/Mobquet_Swoops_and_Speeders"
-revision: 15816732
-archived: 2026-12-02
+revision: 15891279
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - TaggeCo subsidiaries]]"
@@ -18,6 +18,8 @@ tags:
 **Other version:** [[Mobquet Swoops and Speeders - Legends|Legends]]
 
 > [!infobox|company] Mobquet Swoops and Speeders
+> ![Mobquet|250](https://static.wikia.nocookie.net/starwars/images/5/5e/Mobquet.svg/revision/latest)
+>
 > | | |
 > |---|---|
 > | **Organizational information** | |
@@ -26,6 +28,10 @@ tags:
 > | Major product(s) | • [[M-350 landspeeder]][^2024-Encyclopedia-3]<br>• [[M-68 landspeeder]][^Official-Guide-4]<br>• [[Ripper (speeder bike)\|Ripper]][^Collapse-5]<br>• [[SX-14 Field Hover-Ute]][^CL-2016-2]<br>• [[Zambi-35 speeder chariot]][^DRVG-6]<br>• [[Zephyr-G swoop]][^CV-NE-7]<br>• [[Zephyr-J speeder bike\|Zephyr-J]][^Young-Twitter-8]<br>• Zeta-150B[^SecondEdition-9] |
 
 **Mobquet Swoops and Speeders**[^Official-Guide-4] was a manufacturing company and a division of [[Tagge Corporation|TaggeCo]][^Speeders-Encyclopedia-1] that notably produced the [[SX-14 Field Hover-Ute]] utility vehicle[^CL-2016-2] and the [[M-68 landspeeder]],[^Official-Guide-4] as well as the [[Ripper (speeder bike)|Ripper]] [[Speeder bike|speeder bike]].[^Collapse-5]
+
+## Appearances
+
+- *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]* (logo only)
 
 ## Sources
 
@@ -68,4 +74,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Mobquet_Swoops_and_Speeders)
 
 - Related categories:
-- Mobquet Swoops and Speeders products
+- [[Category - Mobquet Swoops and Speeders products|Mobquet Swoops and Speeders products]]

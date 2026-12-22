@@ -3,8 +3,8 @@ title: "April 11"
 aliases:
   - "Apr 11"
 source: "https://starwars.fandom.com/wiki/April_11"
-revision: 15680687
-archived: 2026-12-02
+revision: 15900780
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -14,6 +14,7 @@ tags:
 **April 11** is the 101st day of the year (102nd in leap years). There are 264 days remaining.
 
 - [[1950s#1957|1957]] – [[Marina Fitch]] is born.[^Marina-Fitch-1]
+- [[1960s#1963|1963]] – [[Greg Keyes]] is born.[^Greg-Keyes-2]
 - [[1978]] – [[Star Wars (1977) 13|*Star Wars* (1977) 13]] published. The cover date is July.
 - [[1979]] – [[Star Wars Weekly 59|*Star Wars Weekly* 59]] published.
 - [[1983]] – *[[The Empire Strikes Back (radio)|The Empire Strikes Back:]]* "[[Gambler's Choice]]" aired on [[National Public Radio]].
@@ -33,6 +34,7 @@ tags:
 ## Notes and references
 
 [^Marina-Fitch-1]: "MARINA FITCH: Life As Fiction". *[*Locus*](https://en.wikipedia.org/wiki/Locus_(magazine%29)*, Locus Publications, 1999-04. ISSN 0047-4959. ([web archive](https://web.archive.org/web/20000411191143/https://www.locusmag.com/1999/Issues/04/Fitch.html))
+[^Greg-Keyes-2]: [Keyes, Greg 1963—](https://www.encyclopedia.com/arts/educational-magazines/keyes-greg-1963) on [Encyclopedia.com](https://en.wikipedia.org/wiki/Encyclopedia.com) ([backup link](https://web.archive.org/web/20251117162445/https://www.encyclopedia.com/arts/educational-magazines/keyes-greg-1963))
 
 ## External links
 

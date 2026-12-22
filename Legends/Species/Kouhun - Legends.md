@@ -6,8 +6,8 @@ aliases:
   - "Kouhun worm"
   - "Kouhuns"
 source: "https://starwars.fandom.com/wiki/Kouhun/Legends"
-revision: 15802637
-archived: 2026-12-02
+revision: 15898168
+archived: 2026-12-21
 categories:
   - "[[Category - Arthropods]]"
   - "[[Category - Creatures of Wild Space]]"
@@ -160,4 +160,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Kouhun/Leyendas)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Kouhun)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B3%E3%82%A6%E3%83%8F%E3%83%B3)
-- [polski](https://www.ossus.pl/biblioteka/Kouhun)
+- [polski](https://www.ossus.pl/biblioteka/Kouhun/Legendy)

@@ -3,8 +3,8 @@ title: "Black Eight Squadron"
 aliases:
   - "Black eight"
 source: "https://starwars.fandom.com/wiki/Black_Eight_Squadron"
-revision: 15758917
-archived: 2026-12-02
+revision: 15888054
+archived: 2026-12-21
 categories:
   - "[[Category - Imperial Special Forces units]]"
   - "[[Category - Imperial starfighter squadrons]]"
@@ -170,5 +170,5 @@ There is a discrepancy regarding which squadron [[Juno Eclipse - Legends|Juno Ec
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/Black-Eight-Staffel)
+- [Deutsch](https://www.jedipedia.net/wiki/Schwarze-Acht-Staffel)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Black_Squadron)

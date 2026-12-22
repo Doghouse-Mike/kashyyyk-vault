@@ -4,8 +4,8 @@ aliases:
   - "Drend Nevatt"
   - "Navett"
 source: "https://starwars.fandom.com/wiki/Drend_Navett"
-revision: 15630813
-archived: 2026-12-02
+revision: 15886376
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Imperial Intelligence personnel of the Imperial Remnant]]"
@@ -35,7 +35,7 @@ tags:
 
 **Drend Navett** was a [[Human - Legends|Human]] [[Gender - Legends|male]] who was a specialized covert operative working with the "[[Vengeance (organization)|Vengeance]]" unit of the [[Imperial Remnant - Legends|Imperial Remnant]]. In [[9 ABY - Legends|9 ABY]], he was [[Occupation of Myomar|stationed]] on the [[Homeworld - Legends|homeworld]] of the [[Myomaran|Myomarans]], during [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn's]] return.
 
-In [[19 ABY - Legends|19 ABY]], he was sent with "[[Vengeance (organization)|Vengeance]]" cell, an elite strike team of Imperial [[Agent - Legends|agents]]. His unit instigated several anti-[[Bothan - Legends|Bothan]] operations, including acts of sabotage and causing havoc in the protests. His cell was able to increase tensions, which would allow the [[Battle of Bothawui (Galactic Civil War)|Battle of]] [[Bothawui - Legends|Bothawui]] to commence, part of [[Moff - Legends|Moff]] [[Vilim Disra]]'s plan to [[Caamas Document Crisis|destabilize]] the [[New Republic - Legends|New Republic]] by implanting evidence that the Bothans assisted in the [[Caamas Firestorm]]– the largest Imperial genocide in history. However, during the unit's final task to sabotage the planetary shield generators, Navett died after a baby [[Mawkren|mawkren]], which had a bomb, blew up Navett. Despite his death, the battle was able to commence.
+In [[19 ABY - Legends|19 ABY]], he was sent with "[[Vengeance (organization)|Vengeance]]" cell, an elite strike team of Imperial [[Agent - Legends|agents]]. His unit instigated several anti-[[Bothan - Legends|Bothan]] operations, including acts of sabotage and causing havoc in the protests. His cell was able to increase tensions, which would allow the [[Battle of Bothawui (Galactic Civil War)|Battle of]] [[Bothawui - Legends|Bothawui]] to commence, part of [[Moff - Legends|Moff]] [[Vilim Disra]]'s plan to [[Caamas Document Crisis|destabilize]] the [[New Republic - Legends|New Republic]] by implanting evidence that the Bothans assisted in the [[Caamas Firestorm]]– the largest Imperial genocide in history. However, during the unit's final task to sabotage the planetary shield generators, Navett died after a baby [[Mawkren|mawkren]], which had a bomb, exploded. Despite his death, the battle was able to commence.
 
 ## Biography
 

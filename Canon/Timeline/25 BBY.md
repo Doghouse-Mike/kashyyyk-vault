@@ -1,8 +1,8 @@
 ---
 title: "25 BBY"
 source: "https://starwars.fandom.com/wiki/25_BBY"
-revision: 15752821
-archived: 2026-12-02
+revision: 15899280
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Years in the Republic Era]]"
@@ -53,7 +53,7 @@ tags:
 
 ## Notes and references
 
-[^Chancellor-1]: Palpatine was elected [[Supreme Chancellor]] as the result of a Vote of No Confidence due to the [[Invasion of Naboo]], as shown in [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]. Since the invasion is dated to [[32 BBY]], two years prior, by *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*, and Palpatine is still Chancellor 8 years later in [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], then Palpatine is obviously still the chancellor in 25 BBY.
+[^Chancellor-1]: Palpatine was elected [[Supreme Chancellor]] as the result of a Vote of No Confidence due to the [[Invasion of Naboo]], as shown in [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]. Since the invasion is dated to [[32 BBY]], seven years prior, by *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*, and Palpatine is still Chancellor three years later in [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], he remained in office during 25 BBY.
 [^Rebel-Dossier-2]: *[[Star Wars - Rogue One - Rebel Dossier|Star Wars: Rogue One: Rebel Dossier]]*
 [^Bloodline-3]: [[Bloodline (novel)|*Bloodline*]]
 [^Timelines-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]*

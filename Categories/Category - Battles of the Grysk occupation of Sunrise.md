@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of the Grysk occupation of Sunrise"
+aliases:
+  - "Category:Battles of the Grysk occupation of Sunrise"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Grysk_occupation_of_Sunrise"
+revision: 12951144
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of Jixtus's plan]]"
+  - "[[Category - Battles of Sunrise]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Grysk occupation of Sunrise
+This category is for battles of the [[Grysk occupation of Sunrise]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

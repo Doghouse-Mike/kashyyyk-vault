@@ -1,11 +1,16 @@
 ---
 title: "Category:Kloperians"
+aliases:
+  - "Category:Kloperians"
+source: "https://starwars.fandom.com/wiki/Category:Kloperians"
+revision: 3207502
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kloperians
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

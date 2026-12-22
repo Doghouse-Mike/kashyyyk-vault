@@ -1,11 +1,19 @@
 ---
 title: "Category:Starship classes of the Hapan Consortium"
+aliases:
+  - "Category:Starship classes of the Hapan Consortium"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes_of_the_Hapan_Consortium"
+revision: 14103960
+archived: 2026-12-22
+categories:
+  - "[[Category - Hapes Consortium]]"
+  - "[[Category - Starship classes by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starship classes of the Hapan Consortium
+This category is for [[Starship - Legends|starship]] classes of the [[Hapes Consortium - Legends|Hapes Consortium]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

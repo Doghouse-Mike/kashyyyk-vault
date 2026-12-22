@@ -3,8 +3,8 @@ title: "Star Tours (real-world)"
 aliases:
   - "Star Tours (real world)"
 source: "https://starwars.fandom.com/wiki/Star_Tours_(real-world)"
-revision: 15876231
-archived: 2026-12-03
+revision: 15897791
+archived: 2026-12-21
 categories:
   - "[[Category - 1987 releases]]"
   - "[[Category - 1989 releases]]"
@@ -70,7 +70,7 @@ Technical specifications for the StarSpeeder 3000 (from the [Disney's Hollywood 
 
 The ride that became *Star Tours* first saw light as a proposal for an attraction based on the [[1979]] Disney live-action flop [*The Black Hole*](https://en.wikipedia.org/wiki/The_Black_Hole). It was planned as an interactive ride simulator attraction, where guests would have had the ability to choose the ride car's route. After preliminary planning, the *Black Hole* attraction was shelved due to its enormous cost (approximately $50 million US) as well as the unpopularity of the film itself.[^EE-Creating-11]
 
-With his approval, [Disney Imagineers](https://en.wikipedia.org/wiki/Walt_Disney_Imagineering) purchased four large military flight simulators at a cost of $500,000 each and designed the ride structure. Meanwhile, Lucas and his team of special-effects technicians at [[Industrial Light & Magic]] (ILM) worked on the first-person-perspective film that would be projected inside the simulators. When both simulator and film were completed, a programmer then sat inside and, with the aid of a joystick, manually synchronized the movement of the simulator with the apparent movement on the film. On January 9, 1987, at a final cost of $32 million (almost twice the cost of building the entire park in 1955), the ride finally opened to throngs of patrons, many of whom dressed as *Star Wars* characters for the occasion. In celebration, Disneyland remained open for a special 60-hour marathon from 10:00am on January 9, 1987 to 10:00pm on January 11, 1987.[^SWI-104-1]
+Instead of completely dismissing the idea of a simulator, the company decided to make use of a partnership between Disney and [[George Lucas]] that began in [[1986]] with the opening of [*Captain EO*](https://en.wikipedia.org/wiki/Captain_EO) (a 3D musical film starring Michael Jackson) at the California park. With his approval, [Disney Imagineers](https://en.wikipedia.org/wiki/Walt_Disney_Imagineering) purchased four large military flight simulators at a cost of $500,000 each and designed the ride structure. Meanwhile, Lucas and his team of special-effects technicians at [[Industrial Light & Magic]] (ILM) worked on the first-person-perspective film that would be projected inside the simulators. When both simulator and film were completed, a programmer then sat inside and, with the aid of a joystick, manually synchronized the movement of the simulator with the apparent movement on the film. On January 9, 1987, at a final cost of $32 million (almost twice the cost of building the entire park in 1955), the ride finally opened to throngs of patrons, many of whom dressed as *Star Wars* characters for the occasion. In celebration, Disneyland remained open for a special 60-hour marathon from 10:00am on January 9, 1987 to 10:00pm on January 11, 1987.[^SWI-104-1]
 
 ### Sequel
 
@@ -250,7 +250,7 @@ Organisms
 
 Droid models
 
-| ![RX-24, pilot of the StarSpeeder 3000|200](https://static.wikia.nocookie.net/starwars/images/b/b8/RX24-StarTours.jpg/revision/latest/scale-to-width-down/800)   RX-24, pilot of the StarSpeeder 3000   - [[Astromech droid - Legends\|Astromech droid]]   - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[R3-series astromech droid - Legends\|R3-series astromech droid]]   - [[R4 astromech droid - Legends\|R4 astromech droid]]   - [[R5-series astromech droid]] - [[BDM spydroid]] (possible appearance) - [[Bird Droid]] - [[Maintenance droid - Legends\|Maintenance droid]]   - [[F series repair droid]] (First appearance) (Tokyo only)   - [[G2 repair droid - Legends\|G2 repair droid]] (First appearance) - [[Unidentified MSE droid series]] (First appearance) - [[Pilot droid - Legends\|Pilot droid]]   - [[RX-series pilot droid - Legends\|RX-Series pilot droid]] (First appearance) - [[PanaRobo]] (First appearance) (Tokyo only) - [[Power droid - Legends\|Power droid]]   - [[GNK power droid - Legends\|GNK power droid]] - [[Public relations droid\|PR droid]] (First appearance) (Tokyo only) - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[Security droid - Legends\|Security droid]]   - [[DL-series]] (First appearance) (California only) - [[Spacecap Droid]] (First appearance) (Tokyo only) |
+| ![RX-24, pilot of the StarSpeeder 3000|200](https://static.wikia.nocookie.net/starwars/images/b/b8/RX24-StarTours.jpg/revision/latest/scale-to-width-down/800)   RX-24, pilot of the StarSpeeder 3000   - [[Astromech droid - Legends\|Astromech droid]]   - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[R3-series astromech droid - Legends\|R3-series astromech droid]]   - [[R4-series astromech droid - Legends\|R4-series astromech droid]]   - [[R5-series astromech droid]] - [[BDM spydroid]] (possible appearance) - [[Bird Droid]] - [[Maintenance droid - Legends\|Maintenance droid]]   - [[F series repair droid]] (First appearance) (Tokyo only)   - [[G2 repair droid - Legends\|G2 repair droid]] (First appearance) - [[Unidentified MSE droid series]] (First appearance) - [[Pilot droid - Legends\|Pilot droid]]   - [[RX-series pilot droid - Legends\|RX-Series pilot droid]] (First appearance) - [[PanaRobo]] (First appearance) (Tokyo only) - [[Power droid - Legends\|Power droid]]   - [[GNK power droid - Legends\|GNK power droid]] - [[Public relations droid\|PR droid]] (First appearance) (Tokyo only) - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] - [[Security droid - Legends\|Security droid]]   - [[DL-series]] (First appearance) (California only) - [[Spacecap Droid]] (First appearance) (Tokyo only) |
 | --- |
 
 Events
@@ -356,13 +356,13 @@ Miscellanea
 - [Tokyo Disneyland: Star Tours](https://web.archive.org/web/20100722135108/http://www.tokyodisneyresort.co.jp/tdl/tl/atr_tours.html) on Tokyo Disneyland ([original page](http://www.tokyodisneyresort.co.jp/tdl/tl/atr_tours.html) now obsolete)
 - [Star Tours Video Press Kit (1987)](https://www.youtube.com/watch?v=nypYMw5qSO8) on the [Disneyland Experience](https://www.youtube.com/@DisneylandExperience) [YouTube channel](https://www.youtube.com/@DisneylandExperience) ([backup link](https://web.archive.org/web/20230423033042/https://www.youtube.com/watch?v=nypYMw5qSO8))
 - [George Lucas' STAR TOURS TV Special](https://www.youtube.com/watch?v=Wf0TMMIpUw0) on the [DisFanReview](https://www.youtube.com/UCzEilb-fQycg-2GPLc4ysJw) [YouTube channel](https://www.youtube.com/UCzEilb-fQycg-2GPLc4ysJw) ([backup link](https://web.archive.org/web/20201223182112/https://www.youtube.com/watch?v=Wf0TMMIpUw0))
-- [*Star Tours* fan website](https://web.archive.org/web/20200120144643/http://www.lucasfan.com/swtv/startours.html) on work=[LucasFan.com](https://web.archive.org/web/19981212015351/http://lucasfan.com) ([original page](http://www.lucasfan.com/swtv/startours.html) now obsolete)
+- [*Star Tours* fan website](https://web.archive.org/web/20200120144643/http://www.lucasfan.com/swtv/startours.html) on [LucasFan.com](https://web.archive.org/web/19981212015351/http://lucasfan.com) ([original page](http://www.lucasfan.com/swtv/startours.html) now obsolete)
 - [35 Years Of Star Tours Adventures D23 Panel FULL - Star Wars Celebration 2022](https://www.youtube.com/watch?v=ebbZS8Likqw) on the [Disneyland Experience](https://www.youtube.com/@DisneylandExperience) [YouTube channel](https://www.youtube.com/@DisneylandExperience) ([[May 29]], [[2022]]) ([backup link](https://web.archive.org/web/20220703175709/https://www.youtube.com/watch?v=ebbZS8Likqw))
 
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Star_Tours_(Attraktion%29)
 - [español](https://starwars.fandom.com/es/wiki/Star_Tours_(mundo_real%29)
-- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Tours_(%E1%83%90%E1%83%A2%E1%83%A0%E1%83%90%E1%83%A5%E1%83%AA%E1%83%98%E1%83%9D%E1%83%9C%E1%83%98%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Tours_(%E1%83%9C%E1%83%90%E1%83%9B%E1%83%93%E1%83%95%E1%83%98%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%A7%E1%83%90%E1%83%A0%E1%83%9D%29)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Star_Tours_(Disney%29)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%83%84%E3%82%A2%E3%83%BC%E3%82%BA)

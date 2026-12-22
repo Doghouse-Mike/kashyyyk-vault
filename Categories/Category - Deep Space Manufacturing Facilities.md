@@ -1,11 +1,19 @@
 ---
 title: "Category:Deep Space Manufacturing Facilities"
+aliases:
+  - "Category:Deep Space Manufacturing Facilities"
+source: "https://starwars.fandom.com/wiki/Category:Deep_Space_Manufacturing_Facilities"
+revision: 15198801
+archived: 2026-12-21
+categories:
+  - "[[Category - Deep space stations]]"
+  - "[[Category - Shipyard space stations]]"
+  - "[[Category - Space stations by class]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Deep Space Manufacturing Facilities
+This category is for locations for [[Deep Space Manufacturing Facility|Deep Space Manufacturing Facilities]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

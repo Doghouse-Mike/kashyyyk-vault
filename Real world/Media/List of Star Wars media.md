@@ -6,8 +6,8 @@ aliases:
   - "List of all canon Star Wars media"
   - "List of media"
 source: "https://starwars.fandom.com/wiki/List_of_Star_Wars_media"
-revision: 15861159
-archived: 2026-12-02
+revision: 15894121
+archived: 2026-12-21
 categories:
   - "[[Category - Media timelines]]"
   - "[[Category - Star Wars media]]"
@@ -53,7 +53,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - *[[Pizzazz 3]]* ― November 17, 1977
 - *[[Marvel Special Edition Featuring Star Wars 2]]* — December 1977
 - *[[Star Wars Official Poster Monthly 3]]* ― December 1977
-- *[[The Star Wars Portfolio]]* — December 1,1977
+- *[[The Star Wars Portfolio]]* — December 1, 1977
 - [[Star Wars (1977) 9|*Star Wars* (1977) 9]] ― December 13, 1977
 - *[[Pizzazz 4]]* ― December 22, 1977
 
@@ -8815,7 +8815,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - *[[The Art of Star Wars - Outlaws|The Art of Star Wars: Outlaws]]* — August 19, 2025
 - *[[The Art of Star Wars - The High Republic - Volume II|The Art of Star Wars: The High Republic: Volume II]]* — August 19, 2025
 - [[Star Wars (2025) 4|*Star Wars* (2025) 4]] — August 20, 2025
-- *[[Grogu Cutest In The Galaxy]]* — "[[Episode 12 (Grogu Cutest In The Galaxy)|Episode 12]]" — August 26, 2025
+- *[[Grogu Cutest In The Galaxy]]* — "[[Grogu vs. a Jedi training remote]]" — August 26, 2025
 - [[Doctor Aphra – Chaos Agent 3|*Doctor Aphra – Chaos Agent* 3]] — August 27, 2025
 - [[Hyperspace Stories—Codebreaker 3|*Hyperspace Stories—Codebreaker* 3]] — August 27, 2025
 - *[[Star Wars - Battle of Hoth|Star Wars: Battle of Hoth]]* — August 29, 2025
@@ -8846,7 +8846,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - [[LEGO Star Wars 127|*LEGO Star Wars* 127]] — September 24, 2025
 - [[Star Wars - Das offizielle Magazin 119|*Star Wars - Das offizielle Magazin* 119]] — September 26, 2025
 - *[[Star Wars - Droid Diaries|Star Wars: Droid Diaries]]* — "[[Helping Chewbacca Save The Millennium Falcon!]]" — September 26, 2025
-- *[[Grogu Cutest In The Galaxy]]* — "[[Episode 13 (Grogu Cutest In The Galaxy)|Episode 13]]" — September 30, 2025
+- *[[Grogu Cutest In The Galaxy]]* — "[[Grogu does repair work on the Razor Crest]]" — September 30, 2025
 - [[Star Wars - Darth Vader 51|*Star Wars: Darth Vader* 51]] — October, 2025
 - [[Star Wars - Darth Vader 52|*Star Wars: Darth Vader* 52]] — October, 2025
 - [[Star Wars - Darth Vader 53|*Star Wars: Darth Vader* 53]] — October, 2025
@@ -8929,7 +8929,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - [[Star Wars - Darth Vader 66|*Star Wars: Darth Vader* 66]] — December, 2025
 - [[Star Wars - Darth Vader 67|*Star Wars: Darth Vader* 67]] — December, 2025
 - [[Star Wars - Darth Vader 68|*Star Wars: Darth Vader* 68]] — December, 2025
-- *[[Doug Chiang - The Cinematic Legacy|Doug Chiang: The Cinematic Legacy]]* — December 2, 2025
+- *[[Doug Chiang - The Star Wars Legacy|Doug Chiang: The Cinematic Legacy]]* — December 2, 2025
 - [[Legacy of Vader 11|*Legacy of Vader* 11]] — December 3, 2025
 - *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[The New Droid Friends]]" — December 8, 2025
 - *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Batuu Bonanza]]" — December 8, 2025
@@ -9099,11 +9099,12 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - [[The Fall of Kylo Ren 1]] — August 12, 2026
 - [[Galaxy's Edge – Echoes of the Empire 5]] — August 19, 2026
 - [[Star Wars Zero Company|*Star Wars* Zero Company]] — September, 2026
-- *Star Wars: Darth Vader* 117 — September, 2026
-- *Star Wars: Darth Vader* 118 — September, 2026
-- *Star Wars: Darth Vader* 119 — September, 2026
-- *Star Wars: Darth Vader* 120 — September, 2026
+- [[Star Wars - Darth Vader 117|*Star Wars: Darth Vader* 117]] — September, 2026
+- [[Star Wars - Darth Vader 118|*Star Wars: Darth Vader* 118]] — September, 2026
+- [[Star Wars - Darth Vader 119|*Star Wars: Darth Vader* 119]] — September, 2026
+- [[Star Wars - Darth Vader 120|*Star Wars: Darth Vader* 120]] — September, 2026
 - *[[Hiding from the Dark]]* — September 1, 2026
+- [[LEGO Star Wars - The Mandalorian|LEGO Star Wars: The Mandalorian]] — September 2, 2026
 - *[[Star Wars Grogu PaperPOP]]* — September 8, 2026
 - [[The High Republic Adventures – Pathfinders 5]] — September 9, 2026
 - [[The Book of Boba Fett 1]] — September 9, 2026
@@ -9114,10 +9115,28 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]* — October 6, 2026
 - *[[The World of Funko - Star Wars|The World of Funko: Star Wars]]* — October 6, 2026
 - [[Smugglers and Scoundrels - The Race for Jabba's Bounty|Smugglers and Scoundrels: The Race for Jabba's Bounty]] — October 6, 2026
+- [[Star Wars - Star Pilots|Star Pilots]] — October 6, 2026
+- [[Star Wars - The Phantom Menace - A Visual Archive|The Phantom Menace: A Visual Archive]] — October 13, 2026
 - [[Rogue One – Chirrut & Baze 1]] — October 14, 2026
-- [[Hyperspace Stories - Mace|Hyperspace Stories: Mace]] — October 20, 2026
+- [[The Book of Boba Fett 3]] — October 14, 2026
+- [[Star Wars Icons - Darth Vader|Star Wars Icons: Darth Vader]] — October 20, 2026
+- [[William Shakespeare's Star Wars - Ahsoka's Tale - Part the First|William Shakespeare's Star Wars: Ahsoka's Tale - Part the First]] — October 20, 2026
 - [[The High Republic Adventures – Pathfinders 6]] — October 21, 2026
+- [[The Fall of Kylo Ren 3]] — October 21, 2026
+- [[The Mandalorian and Grogu - Nightmare on Nevarro|The Mandalorian and Grogu: Nightmare on Nevarro]] — October 21, 2026
+- [[Star Wars - The Mandalorian Cookbook|The Mandalorian Cookbook]] — October 27, 2026
 - [[Rogue One – Darth Vader 1]] — October 28, 2026
+- [[The Book of Boba Fett 4]] — October 28, 2026
+- *[[LEGO Star Wars - Han Solo and Chewie in Action|LEGO Star Wars: Han Solo and Chewie in Action]] —* November 3, 2026
+- [[LEGO Star Wars - Secrets of the Dark Side (activity book)|*LEGO Star Wars: Secrets of the Dark Side*]] *—* November 3, 2026
+- [[The Book of Boba Fett 5]] — November 11, 2026
+- [[Smugglers and Scoundrels - The Race for Jabba's Bounty|Smugglers and Scoundrels: The Race for Jabba's Bounty]] — November 17, 2026
+- *[[Star Wars - So You Think You Know Star Wars|So You Think You Know Star Wars]] —* November 17, 2026
+- [[The Fall of Kylo Ren 4]] — November 18, 2026
+- *[[The Mandalorian - Adventures with Grogu|The Mandalorian: Adventures with Grogu]] —* November 24, 2026
+- [[The Book of Boba Fett 6]] — November 25, 2026
+- [[The Fall of Kylo Ren 5]] — December 2, 2026
+- [[The Book of Boba Fett 7|*The Book of Boba Fett* 7]] — December 9, 2026
 
 ## [[2027]]
 
@@ -9134,16 +9153,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 ### Unknown date
 
 - [[Maul - Shadow Lord Season 2]]
-- *[[The Art of Star Wars - Visions Volume 2|The Art of Star Wars: Visions Volume 2]]*
 - [[The Mandalorian - The Manga, Vol. 5|*The Mandalorian: The Manga*, Vol. 5]]
-- [[The Fall of Kylo Ren 3]]
-- [[The Fall of Kylo Ren 4]]
-- [[The Fall of Kylo Ren 5]]
-- [[The Book of Boba Fett 3]]
-- [[The Book of Boba Fett 4]]
-- [[The Book of Boba Fett 5]]
-- [[The Book of Boba Fett 6]]
-- [[The Book of Boba Fett 7]]
 - *[[Hyperspace Stories - Darth Vader|Hyperspace Stories: Darth Vader]]*
 - *[[Hyperspace Stories - Kylo Ren|Hyperspace Stories: Kylo Ren]]*
 - *[[Hyperspace Stories - Luke Skywalker|Hyperspace Stories: Luke Skywalker]]*
@@ -9151,7 +9161,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - *[[Hyperspace Stories - Princess Leia|Hyperspace Stories: Princess Leia]]*
 - *[[Hyperspace Stories - Rey|Hyperspace Stories: Rey]]*
 - *[[Star Wars Eclipse]]*
-- *[[Star Wars - Knights of the Old Republic – Remake|Star Wars: Knights of the Old Republic – Remake]]*
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - [[Untitled Star Wars Jedi video game|Untitled *Star Wars Jedi* video game]]
 - [[Untitled Paramount video game]]
 - *[[Star Wars - Rise to Power|Star Wars: Rise to Power]]*
@@ -9171,7 +9181,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 
 Dates provided are known times of last intended release unless otherwise stated.
 
-- *Untitled [[Old Republic-era]] novel by [[Elizabeth Hand]]* — unknown date
+- *Untitled [[Age of the Old Republic|Old Republic-era]] novel by [[Elizabeth Hand]]* — unknown date
 - *[[Star Wars - Project Hestia|Star Wars: Project Hestia]]* — unknown date
 - [[Gambler's World|*Canceled Gambler's World strips*]] — 1979
 - [[Tatooine Sojourn|*Canceled Tatooine Sojourn strips*]] — 1979
@@ -9217,7 +9227,7 @@ Dates provided are known times of last intended release unless otherwise stated.
 - *[[The Official Star Wars Cookbook - May the Fork Be With You|The Official Star Wars Cookbook: May the Fork Be With You: 128 Recipes Inspired by the Star Wars Universe]]* — September, 2016
 - *[[The Making of Star Wars - The Force Awakens|The Making of Star Wars: The Force Awakens]]* — October 25, 2016
 - *[[Star Wars - A New Hope - The Official Collector's Edition|Star Wars: A New Hope - The Official Collector's Edition]]* — July 25, 2017
-- *[[Star Wars - Padawans, Pirates and Princesses – A Chronological Guide|Star Wars: Padawans, Pirates and Princesses – A Chronological Guide]]' — September 19, 2017*
+- *[[Star Wars - Padawans, Pirates and Princesses – A Chronological Guide|Star Wars: Padawans, Pirates and Princesses – A Chronological Guide]] —* September 19, 2017
 - *[[Making Rogue One - A Star Wars Story - A Behind-the-scenes Photo Journal|Making Rogue One: A Star Wars Story: A Behind-the-scenes Photo Journal]]* — October 3, 2017
 - *[[Star Wars - Rise to Power|Star Wars: Rise to Power]]* — after February 16, 2018
 - [[Untitled Star Wars film (Tatooine)]] — confirmed cancelled August 16, 2018
@@ -9268,7 +9278,9 @@ Dates provided are known times of last intended release unless otherwise stated.
 - [[Star Wars - Attack of the Clones (Disney Die-Cut Classics)|*Star Wars: Attack of the Clones* die-cut children's book]] — confirmed cancelled July, 2024
 - [[Star Wars - Revenge of the Sith (Disney Die-Cut Classics)|*Star Wars: Revenge of the Sith* die-cut children's book]] — confirmed cancelled July, 2024
 - *[[Star Wars - Galactic Conflict|Star Wars: Galactic Conflict]]* — cancelled by October 23, 2024
+- *[[The Art of Star Wars - Visions Volume 2|The Art of Star Wars: Visions Volume 2]] —* indefinitely delayed since July 1, 2025
 - [[Untitled Star Wars trilogy (Rian Johnson)|Untitled *Star Wars* trilogy (Rian Johnson)]] — confirmed cancelled July 12, 2025
+- [[Hyperspace Stories - Mace|Hyperspace Stories: Mace]] — October 20, 2026
 - [[Untitled Star Wars film (December 2026)|Untitled *Star Wars* film (December 2026)]] — December 18, 2026
 
 In other languages

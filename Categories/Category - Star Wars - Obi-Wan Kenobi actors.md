@@ -1,11 +1,24 @@
 ---
 title: "Category:Star Wars: Obi-Wan Kenobi actors"
+aliases:
+  - "Category:Star Wars: Obi-Wan Kenobi actors"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Obi-Wan_Kenobi_actors"
+revision: 14774751
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars television actors]]"
+  - "[[Category - Star Wars - Obi-Wan Kenobi]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Actors and actresses from *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]*.
 
-# Star Wars: Obi-Wan Kenobi actors
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Actores_de_Obi-Wan_Kenobi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9D%E1%83%91%E1%83%98-%E1%83%95%E1%83%90%E1%83%9C_%E1%83%99%E1%83%94%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_(%E1%83%9B%E1%83%A1%E1%83%90%E1%83%AE%E1%83%98%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Obi-Wan_Kenobi_oyuncular%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

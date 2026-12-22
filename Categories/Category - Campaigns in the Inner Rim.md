@@ -1,11 +1,18 @@
 ---
 title: "Category:Campaigns in the Inner Rim"
+aliases:
+  - "Category:Campaigns in the Inner Rim"
+source: "https://starwars.fandom.com/wiki/Category:Campaigns_in_the_Inner_Rim"
+revision: 15528000
+archived: 2026-12-21
+categories:
+  - "[[Category - Campaigns by location]]"
+  - "[[Category - Conflicts of the Inner Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Campaigns in the Inner Rim
+This category is for military campaigns that took place in the [[Inner Rim Territories|Inner Rim]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Korrealis Systems products"
+aliases:
+  - "Category:Korrealis Systems products"
+source: "https://starwars.fandom.com/wiki/Category:Korrealis_Systems_products"
+revision: 8569482
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Korrealis Systems products
+Products manufactured by [[Korrealis Systems]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

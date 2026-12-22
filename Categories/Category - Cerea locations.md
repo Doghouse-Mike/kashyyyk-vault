@@ -1,11 +1,24 @@
 ---
 title: "Category:Cerea locations"
+aliases:
+  - "Category:Cerea locations"
+source: "https://starwars.fandom.com/wiki/Category:Cerea_locations"
+revision: 14927700
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Semagi sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Cerea - Legends|Cerea]].
 
-# Cerea locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Orte_auf_Cerea)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Cerea)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Lugares_em_Cerea)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,22 @@
 ---
 title: "Category:Alwari tribes"
+aliases:
+  - "Category:Alwari tribes"
+source: "https://starwars.fandom.com/wiki/Category:Alwari_tribes"
+revision: 13276572
+archived: 2026-12-21
+categories:
+  - "[[Category - Ansionian organizations]]"
+  - "[[Category - Tribes]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Alwari]] tribes.
 
-# Alwari tribes
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category:St%C3%A4mme_der_Alwari-Nomaden)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

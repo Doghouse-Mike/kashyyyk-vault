@@ -1,11 +1,16 @@
 ---
 title: "Category:Radiation"
+aliases:
+  - "Category:Radiation"
+source: "https://starwars.fandom.com/wiki/Category:Radiation"
+revision: 13271168
+archived: 2026-12-22
+categories:
+  - "[[Category - Physics]]"
+kind: "Science & Nature"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Radiation
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

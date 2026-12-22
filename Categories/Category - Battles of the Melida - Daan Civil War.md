@@ -1,11 +1,23 @@
 ---
 title: "Category:Battles of the Melida/Daan Civil War"
+aliases:
+  - "Category:Battles of the Melida/Daan Civil War"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Melida/Daan_Civil_War"
+revision: 15434838
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by conflict]]"
+  - "[[Category - Battles during the Great Peace of the Republic]]"
+  - "[[Category - Battles of Melida - Daan]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[Melida - Daan Civil War|Melida/Daan Civil War]].
 
-# Battles of the Melida/Daan Civil War
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Batallas_de_la_Guerra_Civil_Melida/Daan)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Hostage Crisis"
 source: "https://starwars.fandom.com/wiki/Hostage_Crisis"
-revision: 15692659
-archived: 2026-12-02
+revision: 15904820
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Canon media]]"
@@ -221,7 +221,7 @@ Canon miscellanea
 
 Legends miscellanea
 
-| - [[Aurebesh - Legends\|Aurebesh]] - [[Galactic Basic Standard - Legends\|Basic]] - [[Binary - Legends\|Binary]] - [[Enhanced Privacy Invasion Bill - Legends\|Enhanced Privacy Invasion Bill]] (First mentioned) - [[Eye patch - Legends\|Eye patch]] - [[The Force - Legends\|The Force]]   - [[Mind trick - Legends\|Mind trick]]   - [[Telekinesis - Legends\|Telekinesis]] - [[Gauntlet - Legends\|Gauntlet]] - [[Hat - Legends\|Hat]] - [[Kama - Legends\|Kama]] - [[Podracing - Legends\|Podrace]] (Mentioned only in [[Star Wars - The Clone Wars#Star Wars: The Clone Wars: Decoded\|*Decoded*]] episode) - [[Quickdraw holster]] |
+| - [[Aurebesh - Legends\|Aurebesh]] - [[Galactic Basic Standard - Legends\|Basic]] - [[Binary - Legends\|Binary]] - [[Clothing - Legends\|Clothing]]   - [[Eye patch - Legends\|Eye patch]]   - [[Hat - Legends\|Hat]]     - [[Kuati turban]] - [[Enhanced Privacy Invasion Bill - Legends\|Enhanced Privacy Invasion Bill]] (First mentioned) - [[Eye patch - Legends\|Eye patch]] - [[The Force - Legends\|The Force]]   - [[Mind trick - Legends\|Mind trick]]   - [[Telekinesis - Legends\|Telekinesis]] - [[Gauntlet - Legends\|Gauntlet]] - [[Kama - Legends\|Kama]] - [[Podracing - Legends\|Podrace]] (Mentioned only in [[Star Wars - The Clone Wars#Star Wars: The Clone Wars: Decoded\|*Decoded*]] episode) - [[Quickdraw holster]] |
 | --- |
 
 ## Sources

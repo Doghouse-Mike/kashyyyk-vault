@@ -1,11 +1,11 @@
 ---
 title: "Warden droid"
 source: "https://starwars.fandom.com/wiki/Warden_droid"
-revision: 15724735
-archived: 2026-12-03
+revision: 15892914
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Droid models]]"
+  - "[[Category - Droid classifications]]"
 counterpart: "[[Warden droid - Legends]]"
 continuity: "Canon"
 kind: "Droids"
@@ -14,9 +14,9 @@ tags:
 ---
 **Other version:** [[Warden droid - Legends|Legends]]
 
-![An|250](https://static.wikia.nocookie.net/starwars/images/0/08/DroidWarden-LostFound.png/revision/latest/scale-to-width-down/800)
+![An FO-4 warden droid|250](https://static.wikia.nocookie.net/starwars/images/0/08/DroidWarden-LostFound.png/revision/latest/scale-to-width-down/800)
 
-An [[FO-4 warden droid]]
+An FO-4 warden droid
 
 **Warden droids** were a type of [[Droid|droid]] that existed in [[The galaxy|the galaxy]]. The [[FO-4 warden droid]] was a type of warden droid, being utilized by the [[Corporate Sector Authority]][^TAVG-1] and [[Galactic Republic]][^Lost-Found-2] during the [[High Republic Era]].[^TAVG-1]
 

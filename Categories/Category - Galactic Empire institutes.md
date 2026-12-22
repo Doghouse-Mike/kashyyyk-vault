@@ -1,11 +1,18 @@
 ---
 title: "Category:Galactic Empire institutes"
+aliases:
+  - "Category:Galactic Empire institutes"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Empire_institutes"
+revision: 13309847
+archived: 2026-12-21
+categories:
+  - "[[Category - Educational and scientific institutes]]"
+  - "[[Category - Galactic Empire organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Empire institutes
+This category is for institutes of the [[Galactic Empire - Legends|Galactic Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

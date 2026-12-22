@@ -1,15 +1,29 @@
 ---
 title: "Category:Religions"
+aliases:
+  - "Category:Religions"
+source: "https://starwars.fandom.com/wiki/Category:Religions"
+revision: 13640125
+archived: 2026-12-22
+categories:
+  - "[[Category - Social institutions]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the various religions and belief systems of [[The galaxy|the galaxy]] and the universe.
 
-# Religions
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Religion)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Religiones)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Religions)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98%E1%83%92%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Religi%C3%B5es)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dinler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (106)
+## Pages in this category (124)
 
 - [[Akol]]
 - [[Art Beyond Dying]]
@@ -17,6 +31,24 @@ tags:
 - [[Atheism]]
 - [[Brotherhood of Wire and Bone]]
 - [[Caretakers' religion]]
+- [[Category - Deities|Category:Deities]]
+- [[Category - Fellowship of Kooroo|Category:Fellowship of Kooroo]]
+- [[Category - Keshiri religion|Category:Keshiri religion]]
+- [[Category - Mythology|Category:Mythology]]
+- [[Category - Order of the Sacred Circle|Category:Order of the Sacred Circle]]
+- [[Category - Pijali religion|Category:Pijali religion]]
+- [[Category - Prophecies|Category:Prophecies]]
+- [[Category - Religious codes and documents|Category:Religious codes and documents]]
+- [[Category - Religious objects|Category:Religious objects]]
+- [[Category - Religious organizations|Category:Religious organizations]]
+- [[Category - Religious songs|Category:Religious songs]]
+- [[Category - Religious titles|Category:Religious titles]]
+- [[Category - Religious workers|Category:Religious workers]]
+- [[Category - Sacred Way|Category:Sacred Way]]
+- [[Category - Skakoan religion|Category:Skakoan religion]]
+- [[Category - Ssi-ruuvi religion|Category:Ssi-ruuvi religion]]
+- [[Category - Temples|Category:Temples]]
+- [[Category - True Way|Category:True Way]]
 - [[Cathar religion]]
 - [[Chadra-Fan religion]]
 - [[Chalactan Enlightenment]]

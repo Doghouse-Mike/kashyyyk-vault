@@ -1,8 +1,8 @@
 ---
 title: "Shadow of Maul 2"
 source: "https://starwars.fandom.com/wiki/Shadow_of_Maul_2"
-revision: 15804825
-archived: 2026-12-03
+revision: 15889852
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -148,7 +148,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Cina system]] (Mentioned only; in the opening crawl)   - [[Mid Rim Territories]]     - [[Janix's star system]]       - [[Janix]]         - [[Janix city]]           - [[Janix Spaceport]] (First appearance)           - [[Metal yards]] (First appearance)           - [[Nico Deemis' headquarters]] (First identified as Nico Deemis' headquarters)           - Unidentified high-end restaurant (First mentioned)   - [[Tatooine]] (Variant cover only) |
+| - [[The galaxy]]   - [[Cina system]] (Mentioned only; in the opening crawl)   - [[Mid Rim Territories]]     - [[Janix star system]]       - [[Janix]]         - [[Janix city]]           - [[Janix Spaceport]] (First appearance)           - [[Metal yards]] (First appearance)           - [[Nico Deemis' headquarters]] (First identified as Nico Deemis' headquarters)           - Unidentified high-end restaurant (First mentioned)   - [[Tatooine]] (Variant cover only) |
 | --- |
 
 Organizations and titles

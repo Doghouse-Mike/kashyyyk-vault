@@ -1,15 +1,27 @@
 ---
 title: "Category:Weapon types"
+aliases:
+  - "Category:Weapon types"
+source: "https://starwars.fandom.com/wiki/Category:Weapon_types"
+revision: 13182090
+archived: 2026-12-22
+categories:
+  - "[[Category - Weapons]]"
+kind: "Weapons"
+weapon_class: "Other"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+A category for articles on various weapon archetypes, **not** individual models.
 
-# Weapon types
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%98%E1%83%9E%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Silah_t%C3%BCrleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (113)
+## Pages in this category (116)
 
 - [[Autoblaster - Legends|Autoblaster/Legends]]
 - [[Autocannon]]
@@ -29,6 +41,9 @@ tags:
 - [[Cannon]]
 - [[Cannon - Legends|Cannon/Legends]]
 - [[Carbine]]
+- [[Category - Disintegrators|Category:Disintegrators]]
+- [[Category - Disruptor weaponry|Category:Disruptor weaponry]]
+- [[Category - Electrical weaponry|Category:Electrical weaponry]]
 - [[Chaingun]]
 - [[Charric]]
 - [[Charric - Legends|Charric/Legends]]

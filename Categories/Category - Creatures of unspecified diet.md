@@ -1,15 +1,26 @@
 ---
 title: "Category:Creatures of unspecified diet"
+aliases:
+  - "Category:Creatures of unspecified diet"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_unspecified_diet"
+revision: 11978623
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by diet]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Creatures whose dietary habits have not been specified.
 
-# Creatures of unspecified diet
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98_%E1%83%99%E1%83%95%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A3%E1%83%AA%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%9D%E1%83%9C%E1%83%98%E1%83%97)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Diyeti_belirtilmemi%C5%9F_yarat%C4%B1klar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,778)
+## Pages in this category (2,781)
 
 - [[Abekdodo]]
 - [[Abektofah]]
@@ -341,6 +352,7 @@ tags:
 - [[Carrion spat]]
 - [[Cartusion whale]]
 - [[Catchhawk]]
+- [[Category - Whales|Category:Whales]]
 - [[Catfish]]
 - [[Cathorn]]
 - [[Cattail deer]]
@@ -426,7 +438,6 @@ tags:
 - [[Combat arachnid - Legends|Combat arachnid/Legends]]
 - [[Common ibbot]]
 - [[Condor dragon]]
-- [[Convor]]
 - [[Convor - Legends|Convor/Legends]]
 - [[Coosta mouse]]
 - [[Cophrigin monkey]]
@@ -544,6 +555,7 @@ tags:
 - [[Dhuru fly]]
 - [[Didelum rodent]]
 - [[Din (lizard)]]
+- [[Dinko (creature) - Canon|Dinko (creature)/Canon]]
 - [[Dinosaur - Legends|Dinosaur/Legends]]
 - [[Diplura]]
 - [[Diredeer]]
@@ -1010,6 +1022,5 @@ tags:
 - [[Harpercod]]
 - [[Harvester beetle - Legends|Harvester beetle/Legends]]
 - [[Harvorisk]]
-- [[Haver flea]]
 
-*…and 1,778 more — see this note's backlinks.*
+*…and 1,781 more — see this note's backlinks.*

@@ -3,10 +3,11 @@ title: "Skystrike Academy"
 aliases:
   - "Montross Academy"
 source: "https://starwars.fandom.com/wiki/Skystrike_Academy"
-revision: 15819663
-archived: 2026-12-03
+revision: 15897558
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
+  - "[[Category - Flight schools]]"
   - "[[Category - Imperial Academies]]"
   - "[[Category - Imperial Navy organizations]]"
 affiliation:

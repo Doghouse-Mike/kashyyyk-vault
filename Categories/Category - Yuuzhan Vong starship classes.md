@@ -1,11 +1,20 @@
 ---
 title: "Category:Yuuzhan Vong starship classes"
+aliases:
+  - "Category:Yuuzhan Vong starship classes"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_starship_classes"
+revision: 14655106
+archived: 2026-12-22
+categories:
+  - "[[Category - Biological starship classes]]"
+  - "[[Category - Starship classes by affiliation]]"
+  - "[[Category - Yuuzhan Vong technology]]"
+  - "[[Category - Yuuzhan Vong vehicle classes]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yuuzhan Vong starship classes
+[[Starship - Legends|Starship]] classes used by the [[Yuuzhan Vong]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

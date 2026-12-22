@@ -3,8 +3,8 @@ title: "Hard Merchandise"
 aliases:
   - "The Bounty Hunter Wars: Hard Merchandise"
 source: "https://starwars.fandom.com/wiki/Hard_Merchandise"
-revision: 15738442
-archived: 2026-12-02
+revision: 15890166
+archived: 2026-12-21
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Legends media]]"
@@ -101,7 +101,7 @@ Organisms
 
 Droid models
 
-| - [[Micro-probe]] (First appearance) - [[Protocol droid - Legends\|Protocol droid]]   - [[LOM-series protocol droid - Legends\|LOM-series protocol droid]] - [[Service droid - Legends\|Service droid]] (Mentioned only) - [[Spy droid - Legends\|Spy droid]] (Mentioned only)   - [[Espionage droid]] (Mentioned only) |
+| - [[Micro-probe]] (First appearance) - [[Protocol droid - Legends\|Protocol droid]]   - [[LOM-series protocol droid - Legends\|LOM-series protocol droid]] - [[Service droid - Legends\|Service droid]] (Mentioned only) - [[Spy droid - Legends\|Spy droid]] (Mentioned only)   - [[Espionage droid - Legends\|Espionage droid]] (Mentioned only) |
 | --- |
 
 Events

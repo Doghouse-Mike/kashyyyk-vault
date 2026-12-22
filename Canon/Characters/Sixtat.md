@@ -1,13 +1,14 @@
 ---
 title: "Sixtat"
 source: "https://starwars.fandom.com/wiki/Sixtat"
-revision: 15869804
-archived: 2026-12-03
+revision: 15888429
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Males]]"
   - "[[Category - Sakiyans]]"
+  - "[[Category - Sharpshooters and snipers]]"
 counterpart: "[[Sixtat - Legends]]"
 homeworld:
   - "[[Saki]]"
@@ -79,10 +80,8 @@ Sixtat was created for the TV series *[[Star Wars - The Clone Wars|Star Wars: Th
 ## Sources
 
 - ["The Box" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-box-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211917/https://www.starwars.com/series/clone-wars/the-box-episode-guide))
-
-   [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-
-   [Sixtat](https://web.archive.org/web/20140222204734/http://starwars.com/explore/encyclopedia/characters/sixtat) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sixtat) is defunct)
+- [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
+- [Sixtat](https://web.archive.org/web/20140222204734/http://starwars.com/explore/encyclopedia/characters/sixtat) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sixtat) is defunct)
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 - [Sixtat](https://www.starwars.com/databank/sixtat) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190719003623/https://www.starwars.com/databank/sixtat))
 

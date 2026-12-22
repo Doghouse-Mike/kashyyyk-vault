@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Oathkeeper"
 source: "https://starwars.fandom.com/wiki/Unidentified_Oathkeeper"
-revision: 15723378
-archived: 2026-12-03
+revision: 15905586
+archived: 2026-12-21
 categories:
   - "[[Category - Bureaucrats of the Galactic Empire]]"
   - "[[Category - Canon articles]]"
@@ -22,7 +22,7 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Unidentified wattled species\|Unidentified species]][^Festive-1] |
+> | Species | A [[Unidentified wattled species\|species]][^Festive-1] |
 > | Eye color | [[Color\|Brown]][^Festive-1] |
 > | Skin color | Brown[^Festive-1] |
 > | **Chronological & political information** | |

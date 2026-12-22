@@ -1,11 +1,18 @@
 ---
 title: "Category:Pitann locations"
+aliases:
+  - "Category:Pitann locations"
+source: "https://starwars.fandom.com/wiki/Category:Pitann_locations"
+revision: 15139963
+archived: 2026-12-22
+categories:
+  - "[[Category - Kathol Outback locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pitann locations
+For all locations on the [[Planet - Legends|planet]] [[Pitann]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,20 @@
 ---
 title: "Category:Makeb officials"
+aliases:
+  - "Category:Makeb officials"
+source: "https://starwars.fandom.com/wiki/Category:Makeb_officials"
+revision: 12286376
+archived: 2026-12-22
+categories:
+  - "[[Category - Government figures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category of officials and organizations of [[Makeb]].
 
-# Makeb officials
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Makeb_memurlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

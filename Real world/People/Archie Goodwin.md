@@ -1,8 +1,8 @@
 ---
 title: "Archie Goodwin"
 source: "https://starwars.fandom.com/wiki/Archie_Goodwin"
-revision: 15363887
-archived: 2026-12-02
+revision: 15891306
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Editors]]"
@@ -16,12 +16,13 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Died | [[March 1]], [[1998]][^SWGC2-1] |
+> | Born | [[September 8]], [[1930s#1937\|1937]][^John-Jackson-Miller-1] |
+> | Died | [[March 1]], [[1998]][^SWGC2-2] |
 > | **Career** | |
 > | Occupation | Writer, editor |
 > | Companies | [[Marvel Comics]] |
 
-**Archie Goodwin** (died [[March 1]], [[1998]]) was a [[Star Wars comic books|comic-book]] writer and editor for nearly forty years. Goodwin was one of the first to contribute to the [[Star Wars Legends|Expanded Universe]] and created many characters for its rich history. Among the more notable characters and concepts Goodwin created were [[Beilert Valance - Legends|Beilert Valance]], the [[House of Tagge - Legends|House of Tagge]] and [[The Wheel - Legends|The Wheel]].
+**Archie Goodwin** ([[September 8]], [[1930s#1937|1937]][^John-Jackson-Miller-1]—[[March 1]], [[1998]][^SWGC2-2]) was a [[Star Wars comic books|comic-book]] writer and editor for nearly forty years. Goodwin was one of the first to contribute to the [[Star Wars Legends|Expanded Universe]] and created many characters for its rich history. Among the more notable characters and concepts Goodwin created were [[Beilert Valance - Legends|Beilert Valance]], the [[House of Tagge - Legends|House of Tagge]] and [[The Wheel - Legends|The Wheel]].
 
 Goodwin begin in the comics industry in the early 1960s writing stories for [Harvey Comics](https://en.wikipedia.org/wiki/Harvey_Comics) and [Warren Publishing](https://en.wikipedia.org/wiki/Warren_Publishing). He then started writing scripts on the [*Secret Agent X-9*](https://en.wikipedia.org/wiki/Secret_Agent_X-9) syndicated strip drawn by [[Al Williamson]], as well as projects at [[Marvel Comics]] and [DC Comics](https://en.wikipedia.org/wiki/DC_Comics). In [[1975]] he became the editor-in-chief at Marvel, a position he held at the time that they acquired the comic-book rights to *Star Wars*.
 
@@ -31,7 +32,7 @@ Goodwin had a long stint on [[Star Wars (1977)|Marvel's *Star Wars* series]], ta
 
 After the passing of [[Russ Manning]], and based on his work on the Marvel Comics series, Goodwin and longtime friend Al Williamson took over Manning's [[Star Wars (comic strip)|*Star Wars* syndicated newspaper strip]]. It was on this strip that Goodwin and Williamson began story arcs bridging the gap between [[Star Wars - Episode IV A New Hope|*A New Hope*]] and *The Empire Strikes Back*.
 
-Goodwin died on March 1, 1998 due to cancer.[^SWGC2-1]
+Goodwin died on March 1, 1998 due to cancer.[^SWGC2-2]
 
 ## Works
 
@@ -181,7 +182,8 @@ Cover of [[Star Wars (1977) 11|*Star Wars* (1977) 11]], the first issue written 
 
 ## Notes and references
 
-[^SWGC2-1]: ![GalaxyCollector|46](https://static.wikia.nocookie.net/starwars/images/6/6e/GalaxyCollector.png/revision/latest/scale-to-width-down/800) "[[Around the Galaxy]]" — [[Star Wars Galaxy Collector 2|*Star Wars Galaxy Collector* 2]]
+[^John-Jackson-Miller-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^SWGC2-2]: ![GalaxyCollector|46](https://static.wikia.nocookie.net/starwars/images/6/6e/GalaxyCollector.png/revision/latest/scale-to-width-down/800) "[[Around the Galaxy]]" — [[Star Wars Galaxy Collector 2|*Star Wars Galaxy Collector* 2]]
 
 ## External links
 

@@ -3,8 +3,8 @@ title: "Piggie and the Orbiting Nasties"
 aliases:
   - "Piggy and the Orbting Nasties"
 source: "https://starwars.fandom.com/wiki/Piggie_and_the_Orbiting_Nasties"
-revision: 14979358
-archived: 2026-12-02
+revision: 15901327
+archived: 2026-12-21
 categories:
   - "[[Category - Bands]]"
   - "[[Category - Legends articles]]"
@@ -18,5 +18,4 @@ The band played Tarasin-style music, which was popular with their own species, b
 
 ## Appearances
 
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - "[[Paarty On!]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)

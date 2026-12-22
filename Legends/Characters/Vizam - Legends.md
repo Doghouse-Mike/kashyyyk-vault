@@ -3,8 +3,8 @@ title: "Vizam/Legends"
 aliases:
   - "Vizam/Legends"
 source: "https://starwars.fandom.com/wiki/Vizam/Legends"
-revision: 15809066
-archived: 2026-12-03
+revision: 15890047
+archived: 2026-12-21
 categories:
   - "[[Category - Guards]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -82,6 +82,8 @@ In 1999, Hasbro produced an action figure based on Vizam (simply named "Nikto").
 - [[Star Wars (Hasbro toy line)|Hasbro's *Star Wars* toy line]] (Pack: [Skirmish at Carkoon](https://www.rebelscum.com/sw04skirmishatcarkoon.asp))  ([backup link](https://web.archive.org/web/20190827182932/https://www.rebelscum.com/sw04skirmishatcarkoon.asp))
 - *[[Inside the Worlds of Star Wars Trilogy]]* (Picture only)
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]] (Picture only)
+- [[Star Wars - The Official Starships & Vehicles Collection 2|*Star Wars: The Official Starships & Vehicles Collection* 2]] [[Welcome On Board|Welcome On Board: Luke Skywalker]] (Picture only)
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Tatooine – Jabba the Hutt's Palace]] (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Ask Cad Bane]]" — [[Star Wars Insider 114|*Star Wars Insider* 114]]

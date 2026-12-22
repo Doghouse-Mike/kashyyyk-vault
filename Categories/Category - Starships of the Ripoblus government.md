@@ -1,11 +1,19 @@
 ---
 title: "Category:Starships of the Ripoblus government"
+aliases:
+  - "Category:Starships of the Ripoblus government"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Ripoblus_government"
+revision: 14113421
+archived: 2026-12-22
+categories:
+  - "[[Category - Ripoblus government]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of the Ripoblus government
+This category is for [[Starship - Legends|starships]] operated by the [[Ripoblus government]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

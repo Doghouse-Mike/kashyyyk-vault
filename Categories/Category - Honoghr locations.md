@@ -1,11 +1,23 @@
 ---
 title: "Category:Honoghr locations"
+aliases:
+  - "Category:Honoghr locations"
+source: "https://starwars.fandom.com/wiki/Category:Honoghr_locations"
+revision: 15119331
+archived: 2026-12-21
+categories:
+  - "[[Category - Honoghr system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Noghri culture]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Honoghr - Legends|Honoghr]].
 
-# Honoghr locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Honoghr)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

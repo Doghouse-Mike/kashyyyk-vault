@@ -1,8 +1,8 @@
 ---
 title: "Teek (Teek)"
 source: "https://starwars.fandom.com/wiki/Teek_(Teek)"
-revision: 15772091
-archived: 2026-12-03
+revision: 15890514
+archived: 2026-12-21
 categories:
   - "[[Category - Endorians]]"
   - "[[Category - Individuals with he - him pronouns]]"

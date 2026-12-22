@@ -1,11 +1,17 @@
 ---
 title: "Category:Thrawn's army units"
+aliases:
+  - "Category:Thrawn's army units"
+source: "https://starwars.fandom.com/wiki/Category:Thrawn's_army_units"
+revision: 12947154
+archived: 2026-12-22
+categories:
+  - "[[Category - Thrawn's army]]"
+  - "[[Category - Thrawn's confederation units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thrawn's army units
+For units in [[Thrawn's army]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

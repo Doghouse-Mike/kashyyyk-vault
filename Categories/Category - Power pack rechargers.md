@@ -1,11 +1,16 @@
 ---
 title: "Category:Power pack rechargers"
+aliases:
+  - "Category:Power pack rechargers"
+source: "https://starwars.fandom.com/wiki/Category:Power_pack_rechargers"
+revision: 15618692
+archived: 2026-12-22
+categories:
+  - "[[Category - Energy technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Power pack rechargers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

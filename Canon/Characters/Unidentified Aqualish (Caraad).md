@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish (Caraad)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_(Caraad)"
-revision: 15586710
-archived: 2026-12-03
+revision: 15906469
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"

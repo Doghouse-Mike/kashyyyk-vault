@@ -3,8 +3,8 @@ title: "Yuralla Vega"
 aliases:
   - "Yura"
 source: "https://starwars.fandom.com/wiki/Yuralla_Vega"
-revision: 15805080
-archived: 2026-12-03
+revision: 15905459
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -54,7 +54,7 @@ Later, Valance would visit her for help in hiding the heir to the [[Unbroken Cla
 > ―Yuralla Vega, to Beilert Valance
 >
 
-The [[Gender|female]] [[Human|human]][^Bounty-Hunters-7-2] Yuralla Vega[^Bounty-Hunters-3-3] was a resident on the [[Planet|planet]] [[Chorin]] during the [[Imperial Era]].[^Target-Vader-5-1] By circa [[13 BBY]],[^Date-1-4] she was in love with the [[Miner|miner]] [[Beilert Valance]].[^Target-Vader-5-1] On one [[Star|stary]] night, they shared a moment that Vega declared she wished could last forever, but Valance promised they would have a lifetime of memories.[^Bounty-Hunters-37-5] However, Valance later decided to leave Chorin. As the two looked at the stars in the [[Itani Nebula]] near the [[Hydian Way]], Valance explained his decision to leave Chorin[^Bounty-Hunters-6-6] to join the [[Galactic Empire]] as a [[Pilot|pilot]]. Before he departed, Vega gave him a [[Gemstone|gem]],[^Target-Vader-5-1] a [[Fire ruby|fire ruby]],[^Bounty-Hunters-6-6] to remember her by.[^Bounty-Hunters-7-2]
+The [[Gender|female]] [[Human|human]][^Bounty-Hunters-7-2] Yuralla Vega[^Bounty-Hunters-3-3] was a resident on the [[Planet|planet]] [[Chorin]] during the [[Imperial Era]].[^Target-Vader-5-1] By circa [[13 BBY]],[^Date-1-4] she was in love with the [[Miner|miner]] [[Beilert Valance]].[^Target-Vader-5-1] On one [[Star|starry]] night, they shared a moment that Vega declared she wished could last forever, but Valance promised they would have a lifetime of memories.[^Bounty-Hunters-37-5] However, Valance later decided to leave Chorin. As the two looked at the stars in the [[Itani Nebula]] near the [[Hydian Way]], Valance explained his decision to leave Chorin[^Bounty-Hunters-6-6] to join the [[Galactic Empire]] as a [[Pilot|pilot]]. Before he departed, Vega gave him a [[Gemstone|gem]],[^Target-Vader-5-1] a [[Fire ruby|fire ruby]],[^Bounty-Hunters-6-6] to remember her by.[^Bounty-Hunters-7-2]
 
 ![Yura begs Valance not to leave.|250](https://static.wikia.nocookie.net/starwars/images/3/3b/ValanceRevenge-TargetVader5.jpg/revision/latest/scale-to-width-down/800)
 

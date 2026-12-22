@@ -1,8 +1,8 @@
 ---
 title: "Vidar Kim"
 source: "https://starwars.fandom.com/wiki/Vidar_Kim"
-revision: 15684824
-archived: 2026-12-03
+revision: 15894251
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Humans]]"
@@ -85,6 +85,7 @@ The funeral service for Senator Kim was held at the [[Naboo Embassy]] on Corusca
 
 ## Sources
 
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Reader's Companion]]*
 

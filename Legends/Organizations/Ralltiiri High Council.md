@@ -4,8 +4,8 @@ aliases:
   - "High Council of Ralltiir"
   - "Ralltiir High Council"
 source: "https://starwars.fandom.com/wiki/Ralltiiri_High_Council"
-revision: 15122831
-archived: 2026-12-02
+revision: 15887432
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Legislatures]]"
@@ -37,6 +37,7 @@ The High Council was reestablished after the Empire was driven off Ralltiir.
 - [[Empire 5|*Empire* 5]] (Mentioned only)
 - [[Star Wars (radio)|*Star Wars* radio drama]] — "[[Points of Origin]]" (First mentioned)
 - *[[Star Wars Journal - Captive to Evil|Star Wars Journal: Captive to Evil]]* (Mentioned only)
+- *[[The Rise and Fall of Darth Vader]]* (Mentioned only)
 
 ## Sources
 

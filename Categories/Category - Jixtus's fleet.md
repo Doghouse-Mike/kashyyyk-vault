@@ -1,11 +1,17 @@
 ---
 title: "Category:Jixtus's fleet"
+aliases:
+  - "Category:Jixtus's fleet"
+source: "https://starwars.fandom.com/wiki/Category:Jixtus's_fleet"
+revision: 11720064
+archived: 2026-12-22
+categories:
+  - "[[Category - Grysk organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jixtus's fleet
+This category is for [[Jixtus's fleet]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

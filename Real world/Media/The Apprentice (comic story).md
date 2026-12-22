@@ -3,8 +3,8 @@ title: "The Apprentice (comic story)"
 aliases:
   - "The Apprentice (comic)"
 source: "https://starwars.fandom.com/wiki/The_Apprentice_(comic_story)"
-revision: 15597086
-archived: 2026-12-03
+revision: 15899071
+archived: 2026-12-21
 categories:
   - "[[Category - 2003 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -29,6 +29,8 @@ tags:
 > | Publication date | [[October 1]], [[2003]][^Marvel-1] |
 > | Published in | [[Star Wars Tales 17\|*Star Wars Tales* 17]] |
 > | Pages | 6 |
+> | **General information** | |
+> | Timeline | c. [[1000 BBY - Legends\|1000 BBY]][^The-Apprentice-2] |
 
 "**The Apprentice**" is a comic appearing in *[[Star Wars Tales 17]]* and collected in *[[Star Wars Tales Volume 5]]*.
 
@@ -106,6 +108,7 @@ Miscellanea
 ## Notes and references
 
 [^Marvel-1]: [Star Wars Tales (1999) #17](https://www.marvel.com/comics/issue/53995/star_wars_tales_1999_17) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220525220300/https://www.marvel.com/comics/issue/53995/star_wars_tales_1999_17))
+[^The-Apprentice-2]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 273 ("Finn (3)") dates "**The Apprentice**" to the final years before the [[Battle of Ruusan (disambiguation)|Battle of Ruusan]], which *[[The Essential Atlas]]* dates to [[1000 BBY - Legends|1000 BBY]].
 
 \
 

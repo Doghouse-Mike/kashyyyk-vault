@@ -1,11 +1,18 @@
 ---
 title: "Category:Grooming tools"
+aliases:
+  - "Category:Grooming tools"
+source: "https://starwars.fandom.com/wiki/Category:Grooming_tools"
+revision: 3727156
+archived: 2026-12-21
+categories:
+  - "[[Category - Hygiene]]"
+  - "[[Category - Tools]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Grooming tools
+This category is for items used for personal grooming.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

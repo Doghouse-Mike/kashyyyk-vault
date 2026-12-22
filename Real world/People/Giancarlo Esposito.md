@@ -1,8 +1,8 @@
 ---
 title: "Giancarlo Esposito"
 source: "https://starwars.fandom.com/wiki/Giancarlo_Esposito"
-revision: 15663675
-archived: 2026-12-02
+revision: 15896270
+archived: 2026-12-21
 categories:
   - "[[Category - LEGO Star Wars - The Mandalorian voice actors]]"
   - "[[Category - Star Wars - The Mandalorian actors]]"
@@ -33,7 +33,7 @@ Giancarlo Esposito was born on [[April 26]], [[1950s#1958|1958]][^New-Cassian-An
 
 He was strongly affected by [[Peter Cushing|Peter Cushing's]] performance[^Twitter-Esposito-4] as [[Grand Moff]] [[Wilhuff Tarkin]] in [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].[^Episode-IV-7] He tried to do research because he knew the fans knew more about *Star Wars* than him. On Esposito's first day of shooting, he landed in a [[Outland TIE fighter|TIE fighter]] and was ushered into a standoff with around 300 [[Stormtrooper|stormtroopers]]. He thought about how Gideon does not need to do or say much to get what he wants because he knows he will get it. This scene helped Esposito find the balance of who Gideon is.[^Twitter-Esposito-4] For his role in *The Mandalorian*, Esposito was nominated for a [Primetime Emmy Award for Outstanding Guest Actor in a Drama Series](https://en.wikipedia.org/wiki/Primetime_Emmy_Award_for_Outstanding_Guest_Actor_in_a_Drama_Series).[^Emmy-8]
 
-During filming for "[[Chapter 16 - The Rescue|Chapter 16: The Rescue]]", Esposito saw his stunt double and thought that his body was too different for the fight scene. He then told Favreau he was doing the fight scene. He worked with[^Kelly-Clarkson-2] stunt double[^Chapter-1-5] [[Lateef Crowder]] to prepare for the fight scene between Gideon[^Kelly-Clarkson-2] and the [[Mandalorian]] [[Din Djarin]],[^Chapter-16-9] which he thought went phenomenal. Esposito worked with different kinds of lightsaber props of varying sizes. He broke six lightsaber props when the fight scene was being filmed. After the fifth lightsaber broke, the prop guy told him to be careful because there was only one more.[^Kelly-Clarkson-2]
+During filming for "[[Chapter 16 - The Rescue|Chapter 16: The Rescue]]", Esposito saw his stunt double and thought that his body was too different for the fight scene. He then told Favreau he was doing the fight scene. He worked with[^Kelly-Clarkson-2] stunt double[^Chapter-1-5] [[Lateef Crowder]] to prepare for the fight scene between Gideon[^Kelly-Clarkson-2] and the [[Mandalorian]] [[Din Djarin]],[^Chapter-16-9] which he thought went phenomenal. Esposito worked with different kinds of [[Lightsaber|lightsaber]] props of varying sizes. He broke six lightsaber props when the fight scene was being filmed. After the fifth lightsaber broke, the prop guy told him to be careful because there was only one more.[^Kelly-Clarkson-2]
 
 ## Works
 

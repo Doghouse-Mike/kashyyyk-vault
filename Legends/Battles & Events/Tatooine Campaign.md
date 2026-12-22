@@ -1,8 +1,8 @@
 ---
 title: "Tatooine Campaign"
 source: "https://starwars.fandom.com/wiki/Tatooine_Campaign"
-revision: 15528279
-archived: 2026-12-03
+revision: 15896827
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 4 ABY]]"
   - "[[Category - Battles of Tatooine]]"
@@ -64,6 +64,7 @@ Upon returning to [[Jabba's Palace - Legends|Jabba's Palace]], Firith Olan's bra
 
 ## Sources
 
+- "Chasseur Lourd Sol/Espace "Starcrasher" Mod. STC 003" — [[Casus Belli 44|*Casus Belli* 44]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
 - *[[Star Wars Encyclopedia]]* (Indirect mention only)
 - [[Star Wars Handbook 1 - X-Wing Rogue Squadron|*Star Wars Handbook* 1: *X-Wing Rogue Squadron*]] (First identified as Tatooine Campaign)
 - ![GalaxyCollector|46](https://static.wikia.nocookie.net/starwars/images/6/6e/GalaxyCollector.png/revision/latest/scale-to-width-down/800)

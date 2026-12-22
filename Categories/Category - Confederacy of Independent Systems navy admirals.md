@@ -1,11 +1,17 @@
 ---
 title: "Category:Confederacy of Independent Systems navy admirals"
+aliases:
+  - "Category:Confederacy of Independent Systems navy admirals"
+source: "https://starwars.fandom.com/wiki/Category:Confederacy_of_Independent_Systems_navy_admirals"
+revision: 12877892
+archived: 2026-12-21
+categories:
+  - "[[Category - Confederacy of Independent Systems admirals and generals]]"
+  - "[[Category - Confederacy of Independent Systems navy officers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Confederacy of Independent Systems navy admirals
+This category is for [[Admiral|admirals]] of the [[Confederacy of Independent Systems Navy]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Mission to Dromund Kaas (New Republic)"
 source: "https://starwars.fandom.com/wiki/Mission_to_Dromund_Kaas_(New_Republic)"
-revision: 15805168
-archived: 2026-12-02
+revision: 15895302
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 10 ABY]]"
   - "[[Category - Battles of Dromund Kaas]]"
@@ -63,9 +63,9 @@ Following the [[Battle of Altyr V (Galactic Civil War)|Battle of Altyr V]], Kata
 
 Sith Jedi statue guardians fed on an intruder's Force connection.
 
-Landing in a [[Swamp - Legends|swamp]] clearing near the Dark Force Temple, Jade found all of her weapons except her [[Lightsaber - Legends|lightsaber]] rendered unusable as she ventured toward the Dark Force Temple. She used a [[Mind trick - Legends|mind trick]] to move past the [[Unidentified Sith statues|Sith statues]] and fought her way through deadly local wildlife, including [[Dart flower|dart flowers]], [[Mailoc|Mailocs]], [[Swamp wampa|swamp wampas]], and mutant [[Water cyc|water cycs]] before encountering a Force-manifested dark side [[Dark Mara|doppelgänger]] of herself. After defeating the apparition, Jade reached the Temple, where she battled [[Sithspawn - Legends|mutated]] [[Noghri - Legends|Noghri]], lightsaber-wielding [[Sith Jedi Statue|Sith Jedi Statues]], and [[Vornskr|vornskrs]] that guarded the ruins.[^MOTS-1]
+Landing in a [[Swamp - Legends|swamp]] clearing near the Dark Force Temple, Jade found all of her weapons except her [[Lightsaber - Legends|lightsaber]] rendered unusable as she ventured toward the Dark Force Temple. She used a [[Mind trick - Legends|mind trick]] to move past the [[Unidentified Sith statues|Sith statues]] and fought her way through deadly local wildlife, including [[Dart flower|dart flowers]], [[Mailoc|Mailocs]], [[Swamp wampa|swamp wampas]], and mutant [[Water cyc|water cycs]]. In the [[Dark Tree]], a temple outpost, a Force-manifested dark side [[Dark Mara|doppelgänger]] of herself [[Lightsaber duel - Legends|attacked]]. After defeating the apparition, Jade reached the Temple, where she battled [[Sithspawn - Legends|mutated]] [[Noghri - Legends|Noghri]], lightsaber-wielding [[Sith Jedi Statue|Sith Jedi Statues]], and [[Vornskr|vornskrs]] that guarded the ruins.[^MOTS-1]
 
-Eventually, she found Katarn meditating on a floating dais, above a chasm suffused with the Temple's power. [[Dark Jedi - Legends|Corrupted by the dark side]], Katarn rejected Jade's offer of rescue and attacked her with [[Force Destruction|Dark force energy]] as he retreated deeper into the catacombs. Jade pursued Katarn into the Sith burial chambers, where she fought reanimated [[Sith undead]] warriors. Katarn lured Jade down into the heart of the Temple before he attacked,[^MOTS-1] fueled by the [[Vergence - Legends|dark side nexus]] of the Temple.[^FotJ-4] Rather than engage him in a duel, she put down her weapon and surrendered to Katarn's mercy. Unable to [[Death - Legends|kill]] his friend, Katarn deactivated his [[Yun's lightsaber|lightsaber]] and returned to the [[Light side of the Force - Legends|light side of the Force]]. Together again, Jade and Katarn left Dromund Kaas aboard her [[Alpha-52 starfighter|starfighter]], the [[Shrike (Alpha-52 starfighter)|Shrike]].[^MOTS-1]
+Eventually, she found Katarn meditating on a floating dais, above a chasm suffused with the Temple's power. [[Dark Jedi - Legends|Corrupted by the dark side]], Katarn rejected Jade's offer of rescue and attacked her with [[Force Destruction|Dark force energy]] as he retreated deeper into the [[Catacombs (Dromund Kaas)|Catacombs]]. Jade pursued Katarn into the Sith burial chambers, where she fought reanimated [[Sith undead]] warriors. Katarn lured Jade down into the heart of the Temple before he attacked,[^MOTS-1] fueled by the [[Vergence - Legends|dark side nexus]] of the Temple.[^FotJ-4] Rather than engage him in a duel, she put down her weapon and surrendered to Katarn's mercy. Unable to [[Death - Legends|kill]] his friend, Katarn deactivated his [[Yun's lightsaber|lightsaber]] and returned to the [[Light side of the Force - Legends|light side of the Force]]. Together again, Jade and Katarn left Dromund Kaas aboard her [[Alpha-52 starfighter|starfighter]], the [[Shrike (Alpha-52 starfighter)|Shrike]].[^MOTS-1]
 
 ## Aftermath
 

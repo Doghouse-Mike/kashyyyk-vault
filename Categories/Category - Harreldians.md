@@ -1,11 +1,17 @@
 ---
 title: "Category:Harreldians"
+aliases:
+  - "Category:Harreldians"
+source: "https://starwars.fandom.com/wiki/Category:Harreldians"
+revision: 15833041
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Harreldians
+This category is for [[Harreldian|Harreldians]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

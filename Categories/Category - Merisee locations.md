@@ -1,11 +1,18 @@
 ---
 title: "Category:Merisee locations"
+aliases:
+  - "Category:Merisee locations"
+source: "https://starwars.fandom.com/wiki/Category:Merisee_locations"
+revision: 15118801
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Meris system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Merisee locations
+For all locations on the [[Planet - Legends|planet]] [[Merisee - Legends|Merisee]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Dargulli/Legends"
 aliases:
   - "Dargulli/Legends"
 source: "https://starwars.fandom.com/wiki/Dargulli/Legends"
-revision: 15798235
-archived: 2026-12-02
+revision: 15891230
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square N-14]]"
@@ -74,6 +74,7 @@ In [[1 BBY - Legends|1 BBY]], [[Anakin Skywalker - Legends|Darth Vader]] was lur
 - [[The Official Star Wars Fact File 124|*The Official Star Wars Fact File* 124]] BET 3-4: Imperial Betrayal
 - [[The Official Star Wars Fact File 135|*The Official Star Wars Fact File* 135]] BET 5-6: Imperial Betrayal
 - [[The Official Star Wars Fact File 137|*The Official Star Wars Fact File* 137]] BET 7-8: Imperial Betrayal
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]

@@ -1,8 +1,8 @@
 ---
 title: "Outlander Club"
 source: "https://starwars.fandom.com/wiki/Outlander_Club"
-revision: 15715311
-archived: 2026-12-02
+revision: 15889761
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscant entertainment buildings]]"
@@ -84,3 +84,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Club_Outlander)
 - [français](https://starwars.fandom.com/fr/wiki/Club_Outlander)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%82%A6%E3%83%88%E3%83%A9%E3%83%B3%E3%83%80%E3%83%BC%E3%83%BB%E3%82%AF%E3%83%A9%E3%83%96)
+- [polski](https://www.ossus.pl/biblioteka/Klub_Outlander)

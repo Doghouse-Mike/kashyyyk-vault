@@ -4,8 +4,8 @@ aliases:
   - "James Swallow"
   - "James swallow"
 source: "https://starwars.fandom.com/wiki/Jim_Swallow"
-revision: 14458215
-archived: 2026-12-02
+revision: 15899560
+archived: 2026-12-21
 categories:
   - "[[Category - Non-fiction authors]]"
   - "[[Category - Reference work authors]]"
@@ -119,4 +119,5 @@ He worked on the [[Disney Infinity 3.0]] videogame, writing the script for the *
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Jim_Swallow)
+- [français](https://starwars.fandom.com/fr/wiki/Jim_Swallow)
 - [Türkçe](https://starwarsturkiye.com/wiki/Jim_Swallow)

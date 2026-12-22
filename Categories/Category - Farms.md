@@ -1,15 +1,28 @@
 ---
 title: "Category:Farms"
+aliases:
+  - "Category:Farms"
+source: "https://starwars.fandom.com/wiki/Category:Farms"
+revision: 14001099
+archived: 2026-12-21
+categories:
+  - "[[Category - Agriculture]]"
+  - "[[Category - Structures]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Farm - Legends|Farms]]
 
-# Farms
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Fermes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%94%E1%83%A0%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%87iftlikler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (104)
+## Pages in this category (108)
 
 - [[Abediah Viess' alflacow ranch]]
 - [[Agricultural Complex]]
@@ -24,6 +37,9 @@ tags:
 - [[Beviin-Vasur farm]]
 - [[Boo Boo barn]]
 - [[Bubo Wamba Family Farms]]
+- [[Category - Moisture farms|Category:Moisture farms]]
+- [[Category - Vineyards|Category:Vineyards]]
+- [[Category - Windfarms|Category:Windfarms]]
 - [[Clan Bralor's farm]]
 - [[Comark Orchards]]
 - [[Dalna farm village]]
@@ -96,6 +112,7 @@ tags:
 - [[Tanner Ranch]]
 - [[Tarriq farm]]
 - [[The Ranch]]
+- [[The Small Holdings]]
 - [[Tibidon Station]]
 - [[Trune family farm]]
 - [[Unidentified Agamarian farming community]]

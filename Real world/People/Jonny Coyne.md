@@ -1,8 +1,8 @@
 ---
 title: "Jonny Coyne"
 source: "https://starwars.fandom.com/wiki/Jonny_Coyne"
-revision: 15871971
-archived: 2026-12-02
+revision: 15900729
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - The Mandalorian actors]]"
   - "[[Category - The Mandalorian and Grogu actors]]"

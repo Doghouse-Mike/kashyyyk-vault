@@ -1,11 +1,16 @@
 ---
 title: "Category:Adaptations that need plot summary"
+aliases:
+  - "Category:Adaptations that need plot summary"
+source: "https://starwars.fandom.com/wiki/Category:Adaptations_that_need_plot_summary"
+revision: 15360477
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for articles on media that adapt other works that lack plot summaries.
 
-# Adaptations that need plot summary
+To place an article in this category, please use the template {{Plot|adaptation}}.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

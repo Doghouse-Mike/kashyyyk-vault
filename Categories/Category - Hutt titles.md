@@ -1,11 +1,18 @@
 ---
 title: "Category:Hutt titles"
+aliases:
+  - "Category:Hutt titles"
+source: "https://starwars.fandom.com/wiki/Category:Hutt_titles"
+revision: 15551732
+archived: 2026-12-21
+categories:
+  - "[[Category - Hutt culture]]"
+  - "[[Category - Titles by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hutt titles
+This category is for title associated with the [[Hutt - Legends|Hutt]] [[Species - Legends|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "David Michelinie"
 source: "https://starwars.fandom.com/wiki/David_Michelinie"
-revision: 15542112
-archived: 2026-12-02
+revision: 15891298
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
 kind: "People"
@@ -14,11 +14,13 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[May 6]], [[1940s#1948\|1948]][^John-Jackson-Miller-1] |
 > | **Career** | |
 > | Occupation | Writer |
 > | Companies | [[Marvel Comics]] |
 
-**David Michelinie** is an comic book writer who was the regular writer on the [[Star Wars (1977)|*Marvel Star Wars*]] comic series from [[1981]] to [[1983]].
+**David Michelinie** (born [[May 6]], [[1940s#1948|1948]])[^John-Jackson-Miller-1] is a comic book writer who was the regular writer on the [[Star Wars (1977)|*Marvel Star Wars*]] comic series from [[1981]] to [[1983]].
 
 Michelinie co-created several Star Wars characters including [[Plif - Legends|Plif]], [[Lumiya|Shira Brie]], and [[Fenn Shysa]].
 
@@ -61,6 +63,10 @@ Cover of [[Star Wars (1977) 51|*Star Wars* (1977) 51]], Michelinie's first Star 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The Mighty Walt]]" — [[Star Wars Insider 220|*Star Wars Insider* 220]]
+
+## Notes and references
+
+[^John-Jackson-Miller-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
 
 ## External links
 

@@ -1,8 +1,8 @@
 ---
 title: "Durant"
 source: "https://starwars.fandom.com/wiki/Durant"
-revision: 15765587
-archived: 2026-12-02
+revision: 15895469
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -32,7 +32,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Republic - Legends\|Galactic Republic]][^Durant-2]<br>• [[War Trust]][^Durant-2]<br>• [[Durant's battalion]][^Durant-2] |
 
-**Durant** was a [[Gender - Legends|male]] [[Human - Legends|Human]] [[General - Legends|General]] who served the [[Galactic Republic - Legends|Galactic Republic]] during the [[Galactic War]] against the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]].
+**Durant** was a [[Gender - Legends|male]] [[Human - Legends|Human]] [[General - Legends|General]] who served the [[Galactic Republic - Legends|Galactic Republic]] during the [[Galactic War]] against the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
 ## Biography
 

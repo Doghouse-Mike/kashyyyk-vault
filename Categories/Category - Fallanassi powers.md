@@ -1,11 +1,17 @@
 ---
 title: "Category:Fallanassi powers"
+aliases:
+  - "Category:Fallanassi powers"
+source: "https://starwars.fandom.com/wiki/Category:Fallanassi_powers"
+revision: 12371616
+archived: 2026-12-21
+categories:
+  - "[[Category - Force powers]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fallanassi powers
+For all [[White Current - Legends|Fallanassi powers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

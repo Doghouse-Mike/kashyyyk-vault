@@ -1,11 +1,22 @@
 ---
 title: "Category:Neti"
+aliases:
+  - "Category:Neti"
+source: "https://starwars.fandom.com/wiki/Category:Neti"
+revision: 11956655
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Neti - Legends|Neti]].
 
-# Neti
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Neti)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Neti)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

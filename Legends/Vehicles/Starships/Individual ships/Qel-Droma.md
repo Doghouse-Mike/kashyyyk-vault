@@ -1,8 +1,8 @@
 ---
 title: "Qel-Droma"
 source: "https://starwars.fandom.com/wiki/Qel-Droma"
-revision: 15448353
-archived: 2026-12-02
+revision: 15899199
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaanian starships]]"
   - "[[Category - Frigates]]"
@@ -32,6 +32,9 @@ According to *[[What's The Story_|What's The Story?]]* author [[Darth NTM|Aidan 
 
 ## Sources
 
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/quentingeorge/3) — [[Darth NTM]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/quentingeorge/3) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
@@ -39,7 +42,7 @@ According to *[[What's The Story_|What's The Story?]]* author [[Darth NTM|Aidan 
 
 ## Notes and references
 
-[^Blog-QuentinGeorge-3-1]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/QuentinGeorge/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/QuentinGeorge/3) is defunct)
+[^Blog-QuentinGeorge-3-1]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/quentingeorge/3) — [[Darth NTM]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/quentingeorge/3) is defunct)
 
 In other languages
 

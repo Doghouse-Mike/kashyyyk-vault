@@ -3,8 +3,8 @@ title: "Slyssk"
 aliases:
   - "Commander True"
 source: "https://starwars.fandom.com/wiki/Slyssk"
-revision: 15810909
-archived: 2026-12-03
+revision: 15893550
+archived: 2026-12-21
 categories:
   - "[[Category - Chefs]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -125,7 +125,7 @@ In an attempt to track down the Crucible's [[Dueling Pits|base]], Carrick posed 
 [^KOTOR37-PM2-6]: [[Knights of the Old Republic 37|*Knights of the Old Republic* 37]]
 [^KOTOR15-DoF3-7]: [[Knights of the Old Republic 15|*Knights of the Old Republic* 15]]
 [^KOTOR14-DoF2-8]: [[Knights of the Old Republic 14|*Knights of the Old Republic* 14]]
-[^47notes-9]: [*Star Wars: Knights of the Old Republic #47*](https://www.farawaypress.com/comics/swknights/swkotor47.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921055952/https://www.farawaypress.com/comics/swknights/swkotor47.html))
+[^47notes-9]: [*Star Wars: Knights of the Old Republic #47*](https://www.farawaypress.com/comics/swknights/swkotor47.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921055952/https://www.farawaypress.com/comics/swknights/swkotor47.html))
 [^KOTOR40-DA2-10]: [[Knights of the Old Republic 40|*Knights of the Old Republic* 40]]
 [^KOTOR21-DoH3-11]: [[Knights of the Old Republic 21|*Knights of the Old Republic* 21]]
 [^KOTOR22-KoS1-12]: [[Knights of the Old Republic 22|*Knights of the Old Republic* 22]]

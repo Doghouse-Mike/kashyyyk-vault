@@ -1,8 +1,8 @@
 ---
 title: "Force blast"
 source: "https://starwars.fandom.com/wiki/Force_blast"
-revision: 15800657
-archived: 2026-12-02
+revision: 15888377
+archived: 2026-12-21
 categories:
   - "[[Category - Alter powers]]"
   - "[[Category - Dark side powers]]"
@@ -75,6 +75,9 @@ Later [[Luke Skywalker - Legends|Luke Skywalker]] and [[Vestara Khai]] were user
 
 - *[[The Essential Guide to Characters]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[The Dark Side Sourcebook]]*
 - *[[Power of the Jedi Sourcebook]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]

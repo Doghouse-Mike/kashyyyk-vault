@@ -4,10 +4,9 @@ aliases:
   - "The Topps Company, Inc."
   - "Topps Publishing"
 source: "https://starwars.fandom.com/wiki/Topps"
-revision: 15503381
-archived: 2026-12-03
+revision: 15893591
+archived: 2026-12-21
 categories:
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
   - "[[Category - Publishing companies (real-world)]]"
 kind: "Companies"
 tags:

@@ -1,11 +1,18 @@
 ---
 title: "Category:Sinking City locations"
+aliases:
+  - "Category:Sinking City locations"
+source: "https://starwars.fandom.com/wiki/Category:Sinking_City_locations"
+revision: 15178350
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by planetary region]]"
+  - "[[Category - Taris locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sinking City locations
+Locations in the [[Sinking City]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

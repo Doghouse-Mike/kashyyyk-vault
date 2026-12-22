@@ -8,8 +8,8 @@ aliases:
   - "U-8D8"
   - "U8-D8"
 source: "https://starwars.fandom.com/wiki/EV-9D9"
-revision: 15879621
-archived: 2026-12-02
+revision: 15895515
+archived: 2026-12-21
 categories:
   - "[[Category - Bartender droids]]"
   - "[[Category - Canon articles]]"
@@ -482,6 +482,7 @@ The [[Star Wars (2020) 38|thirty-eighth issue]] of [[Marvel Comics]]' [[Star War
 - *[[Disney Infinity 3.0]]*
 - *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]*
 - *[[LEGO Star Wars - The Mandalorian|LEGO Star Wars: The Mandalorian]]*
+- *[[Star Wars - Escape Vader|Star Wars: Escape Vader]]* in *[[Fortnite]]*
 
 ## Sources
 

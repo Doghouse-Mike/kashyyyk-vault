@@ -1,11 +1,18 @@
 ---
 title: "Category:Jedi Chambers"
+aliases:
+  - "Category:Jedi Chambers"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_Chambers"
+revision: 12135421
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi temples]]"
+  - "[[Category - Koboh locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jedi Chambers
+This category is for [[Jedi Chamber|Jedi Chambers]] on [[Koboh]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Waks Trode"
 source: "https://starwars.fandom.com/wiki/Waks_Trode"
-revision: 15822172
-archived: 2026-12-03
+revision: 15898144
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -62,3 +62,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Waks_Trode%23kanon)
 - [français](https://starwars.fandom.com/fr/wiki/Waks_Trode)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%AF%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%88%E3%83%AD%E3%83%BC%E3%83%89)
+- [polski](https://www.ossus.pl/biblioteka/Waks_Trode)

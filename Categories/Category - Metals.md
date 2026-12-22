@@ -1,15 +1,28 @@
 ---
 title: "Category:Metals"
+aliases:
+  - "Category:Metals"
+source: "https://starwars.fandom.com/wiki/Category:Metals"
+revision: 15632408
+archived: 2026-12-22
+categories:
+  - "[[Category - Substances]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Metal|metals]] and [[Metal - Legends|metallic]] substances.
 
-# Metals
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Metalle)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%98%E1%83%97%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Metaller)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (124)
+## Pages in this category (126)
 
 - [[Agrinium]]
 - [[Alum]]
@@ -34,6 +47,8 @@ tags:
 - [[Calcium - Legends|Calcium/Legends]]
 - [[Carbonite]]
 - [[Carbonite - Legends|Carbonite/Legends]]
+- [[Category - Silvers|Category:Silvers]]
+- [[Category - Steels|Category:Steels]]
 - [[Charubah steel]]
 - [[Chromium]]
 - [[Ciridium]]

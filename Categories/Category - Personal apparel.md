@@ -1,20 +1,26 @@
 ---
 title: "Category:Personal apparel"
+aliases:
+  - "Category:Personal apparel"
+source: "https://starwars.fandom.com/wiki/Category:Personal_apparel"
+revision: 15288672
+archived: 2026-12-22
+categories:
+  - "[[Category - Apparel and fashion]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Personal apparel
+This category is for [[Clothing|clothing]] and [[Armor|armor]] that belonged to a specific individual or individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (49)
+## Pages in this category (52)
 
 - [[Atton's ribbed jacket]]
 - [[Avar Kriss' first diadem]]
 - [[Avar Kriss' second diadem]]
 - [[Bindo's band]]
+- [[Category - Padmé Amidala's wardrobe|Category:Padmé Amidala's wardrobe]]
 - [[Chewbacca's bandolier]]
 - [[Codebreaker's platinum ring]]
 - [[Darth Vader's armor]]
@@ -26,6 +32,7 @@ tags:
 - [[Gorak's ring]]
 - [[Grievous's masks]]
 - [[Grievous's masks - Legends|Grievous's masks/Legends]]
+- [[Jod Na Nawood's pirate helmet]]
 - [[Kallig's Countenance]]
 - [[Kay's belt]]
 - [[Kay's jacket]]
@@ -34,6 +41,7 @@ tags:
 - [[Kho Phon Farrus' cape]]
 - [[Kleya's brooch]]
 - [[Kylo Ren's helmet]]
+- [[Kylo Ren's second helmet]]
 - [[Leia Organa's signet ring]]
 - [[Leia Organa's silver headband]]
 - [[Leia Organa's wedding dress]]

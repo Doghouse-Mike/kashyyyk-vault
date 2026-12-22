@@ -3,8 +3,8 @@ title: "Duro Defense Force"
 aliases:
   - "DDF"
 source: "https://starwars.fandom.com/wiki/Duro_Defense_Force"
-revision: 15532211
-archived: 2026-12-02
+revision: 15886071
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - New Republic planetary defense forces]]"
@@ -36,6 +36,9 @@ It included four squadrons of [[E-7 E-wing multi-role starfighter|E-wings]], [[A
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[The New Jedi Order Sourcebook]]*
 - *[[Coruscant and the Core Worlds]]*
 - *[[The Complete Star Wars Encyclopedia]]*

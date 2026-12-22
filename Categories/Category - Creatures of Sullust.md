@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Sullust"
+aliases:
+  - "Category:Creatures of Sullust"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Sullust"
+revision: 12006662
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Sullust system]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Sullust
+Creatures native to [[Sullust - Legends|Sullust]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

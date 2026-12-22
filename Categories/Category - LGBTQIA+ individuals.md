@@ -1,15 +1,38 @@
 ---
 title: "Category:LGBTQIA+ individuals"
+aliases:
+  - "Category:LGBTQIA+ individuals"
+  - "Category:LGBTQ+ individuals"
+  - "LGBT"
+  - "LGBT+"
+  - "LGBTQ"
+  - "LGBTQ+"
+  - "LGBTQIA"
+  - "LGBTQIA+"
+source: "https://starwars.fandom.com/wiki/Category:LGBTQIA+_individuals"
+revision: 15521691
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals]]"
+  - "[[Category - Semi-protected pages]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for characters who have been confirmed to be **LGBTQIA+ individuals**. This umbrella category may include characters with one or more of the following traits: their [[Gender|gender identity]] was not defined within a binary gender model, their gender identity did not align with their assigned gender at birth, they experienced attraction towards other beings of their own gender or multiple genders, and/or they are organic beings who did not experience attraction towards or have interest in [[Reproduction|sex]] with other beings.
 
-# LGBTQIA+ individuals
+Some characters may qualify for inclusion in one or more subcategories with more specific terminology, and some of those may also remain listed in this umbrella category to account for potentially being part of wider spectrums of gender or romantic and sexual orientations. Please also see [[Category - Individuals by pronouns|Category:Individuals by pronouns]] and Wookieepedia:WookieeProject Pride/Project Scope for additional listings of LGBTQIA+ characters, including those who may not have been explicitly confirmed to be queer by either official sources or authorial intent but nevertheless fall within the project's interest.
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Individuos_LGBTQ%2B)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%92%E1%83%91%E1%83%A2%E1%83%A5%E1%83%98%E1%83%90%2B_%E1%83%9E%E1%83%98%E1%83%A0%E1%83%9D%E1%83%95%E1%83%9C%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:LGBTQ-henkil%C3%B6t)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:LGBTQ%2B_bireyler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (234)
+## Pages in this category (240)
 
 - [[Ackmena]]
 - [[Adrialla]]
@@ -39,6 +62,12 @@ tags:
 - [[Cassie Cryar - Legends|Cassie Cryar/Legends]]
 - [[Cassilyda Cryar]]
 - [[Casul Seedol]]
+- [[Category - Aromantic individuals|Category:Aromantic individuals]]
+- [[Category - Asexual individuals|Category:Asexual individuals]]
+- [[Category - Genderfluid individuals|Category:Genderfluid individuals]]
+- [[Category - Individuals with they - them pronouns|Category:Individuals with they/them pronouns]]
+- [[Category - Non-binary individuals|Category:Non-binary individuals]]
+- [[Category - Trans individuals|Category:Trans individuals]]
 - [[Caya]]
 - [[Caysin Bog]]
 - [[Ceeli Durango]]

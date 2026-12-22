@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars: The Force Unleashed actors"
+aliases:
+  - "Category:Star Wars: The Force Unleashed actors"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_The_Force_Unleashed_actors"
+revision: 10237996
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars video game actors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: The Force Unleashed actors
+Actors who appeared in [[Star Wars - The Force Unleashed|*Star Wars: The Force Unleashed*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Asteroid fields in the Southern Core"
+aliases:
+  - "Category:Asteroid fields in the Southern Core"
+source: "https://starwars.fandom.com/wiki/Category:Asteroid_fields_in_the_Southern_Core"
+revision: 15106795
+archived: 2026-12-21
+categories:
+  - "[[Category - Asteroid fields by region]]"
+  - "[[Category - Astronomical objects in the Southern Core]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Asteroid fields in the Southern Core
+Asteroid fields in the [[Southern Core]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

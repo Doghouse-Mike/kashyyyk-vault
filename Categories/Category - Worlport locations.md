@@ -1,11 +1,17 @@
 ---
 title: "Category:Worlport locations"
+aliases:
+  - "Category:Worlport locations"
+source: "https://starwars.fandom.com/wiki/Category:Worlport_locations"
+revision: 10440273
+archived: 2026-12-22
+categories:
+  - "[[Category - Ord Mantell locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Worlport locations
+This category is for [[Worlport - Legends|Worlport]] locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

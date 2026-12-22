@@ -1,15 +1,23 @@
 ---
 title: "Category:2013 releases"
+aliases:
+  - "Category:2013 releases"
+source: "https://starwars.fandom.com/wiki/Category:2013_releases"
+revision: 12456580
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 2013 releases
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:2013_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (236)
+## Pages in this category (238)
 
 - [['Landspeeder' TechPlate|"Landspeeder" TechPlate]]
 - [['Millennium Falcon' TechPlate|"Millennium Falcon" TechPlate]]
@@ -35,6 +43,8 @@ tags:
 - [[Attack of the Jedi]]
 - [[B-Wing Expansion Pack]]
 - [[Balance of the Force]]
+- [[Category - 2013 articles and stories|Category:2013 articles and stories]]
+- [[Category - 2013 miscellaneous releases|Category:2013 miscellaneous releases]]
 - [[Club Penguin]]
 - [[Club Penguin Star Wars Takeover]]
 - [[Crucible (audiobook)]]

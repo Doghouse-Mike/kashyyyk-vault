@@ -1,15 +1,36 @@
 ---
 title: "Category:Individuals with he/him pronouns"
+aliases:
+  - "Category:Individuals with he/him pronouns"
+source: "https://starwars.fandom.com/wiki/Category:Individuals_with_he/him_pronouns"
+revision: 14006195
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by pronouns]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category contains individuals that use he/him pronouns and creatures referred to with he/him pronouns.
 
-# Individuals with he/him pronouns
+Related categories:
+
+- [[Category - Individuals by gender|Category:Individuals by gender]]
+  - [[Category - Females|Category:Females]]
+  - [[Category - Genderless individuals|Category:Genderless individuals]]
+  - [[Category - Males|Category:Males]]
+  - [[Category - Non-binary individuals|Category:Non-binary individuals]]
+  - [[Category - Trans individuals|Category:Trans individuals]]
+  - [[Category - Individuals of unidentified gender|Category:Individuals of unidentified gender]]
+  - [[Category - Individuals of unspecified gender|Category:Individuals of unspecified gender]]
+
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:He/him_zamirleri_kullanan_bireyler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (7,868)
+## Pages in this category (7,915)
 
 - [['Backdraft'|"Backdraft"]]
 - [['Deathfire'|"Deathfire"]]
@@ -279,6 +300,7 @@ tags:
 - [[Arglos]]
 - [[Argor]]
 - [[Argus Panox]]
+- [[Arhul Hextrophon - Legends|Arhul Hextrophon/Legends]]
 - [[Arhul Nemo]]
 - [[Ariavos]]
 - [[Arik Uvis]]
@@ -856,6 +878,7 @@ tags:
 - [[Boushh]]
 - [[Boushh - Legends|Boushh/Legends]]
 - [[Bouyardy]]
+- [[Bovit Leebo]]
 - [[Bow (clone stormtrooper)]]
 - [[Bow (clone stormtrooper) - Legends|Bow (clone stormtrooper)/Legends]]
 - [[Bowspritz]]
@@ -1009,7 +1032,5 @@ tags:
 - [[By't Distombe]]
 - [[Byph]]
 - [[Byrco Hansid]]
-- [[Byrom]]
-- [[Byzal]]
 
-*…and 6,868 more — see this note's backlinks.*
+*…and 6,915 more — see this note's backlinks.*

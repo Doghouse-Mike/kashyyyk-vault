@@ -1,11 +1,17 @@
 ---
 title: "Category:Akwin"
+aliases:
+  - "Category:Akwin"
+source: "https://starwars.fandom.com/wiki/Category:Akwin"
+revision: 12001398
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Akwin
+This category is for member of the **[[Akwin]]** alien species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

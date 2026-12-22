@@ -1,19 +1,28 @@
 ---
 title: "Category:Videnda sector locations"
+aliases:
+  - "Category:Videnda sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Videnda_sector_locations"
+revision: 14910139
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Videnda sector locations
+Locations in the [[Videnda sector - Legends|Videnda sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (45)
+## Pages in this category (47)
 
 - [[Boden]]
 - [[Boden system]]
 - [[Boden system - Legends|Boden system/Legends]]
+- [[Category - Dorvalla system locations|Category:Dorvalla system locations]]
+- [[Category - Pipada locations|Category:Pipada locations]]
 - [[Dolla system]]
 - [[Dolla system - Legends|Dolla system/Legends]]
 - [[Dolla - Legends|Dolla/Legends]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:TholCorp products"
+aliases:
+  - "Category:TholCorp products"
+source: "https://starwars.fandom.com/wiki/Category:TholCorp_products"
+revision: 9493894
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# TholCorp products
+For all products manufactured by [[TholCorp]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

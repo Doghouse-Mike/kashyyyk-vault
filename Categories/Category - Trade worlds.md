@@ -1,11 +1,17 @@
 ---
 title: "Category:Trade worlds"
+aliases:
+  - "Category:Trade worlds"
+source: "https://starwars.fandom.com/wiki/Category:Trade_worlds"
+revision: 15388306
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects by designation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trade worlds
+This category is for astronomical objects that served as [[Merchant|trade]] worlds.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

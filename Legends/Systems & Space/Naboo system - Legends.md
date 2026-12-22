@@ -34,8 +34,8 @@ aliases:
   - "Storm 9"
   - "Storm two"
 source: "https://starwars.fandom.com/wiki/Naboo_system/Legends"
-revision: 15884358
-archived: 2026-12-02
+revision: 15894983
+archived: 2026-12-21
 categories:
   - "[[Category - Chommell sector locations]]"
   - "[[Category - Galactic Republic star systems]]"
@@ -111,6 +111,7 @@ The **Naboo system** was a large [[Star system - Legends|star system]] located w
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Peril in the Ionosphere]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
+- [[Save the Mantaris!|Save the *Mantaris!*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010620103059/http://www.wizards.com/starwars/article2.asp?x=sw20010215a)) ([original site](http://www.wizards.com/starwars/article2.asp?x=sw20010215a) is defunct)
 - *[[Star Wars Adventures 3 - The Hostage Princess|Star Wars Adventures 3: The Hostage Princess]]* (Mentioned only)
 - *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]*
 - [[Republic 52|*Republic* 52]]
@@ -127,6 +128,9 @@ The **Naboo system** was a large [[Star system - Legends|star system]] located w
 ## Sources
 
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - *[[Secrets of Naboo]]*
 - *[[Living Force Campaign Guide]]*
 - [The Naboo Royal Starship of Queen Amidala](https://web.archive.org/web/20010410050044/http://www.wizards.com/starwars/article.asp?x=sw20010405a_naboo&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010405a_naboo&c=rpg) is defunct) (Mentioned only)
@@ -174,7 +178,7 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Naboon_aurinkokunta)
 
 - Related categories:
-- Battles in the Naboo system
-- Creatures of the Naboo system
-- Naboo system locations
-- Organizations of the Naboo system
+- [[Category - Battles in the Naboo system|Battles in the Naboo system]]
+- [[Category - Creatures of the Naboo system|Creatures of the Naboo system]]
+- [[Category - Naboo system locations|Naboo system locations]]
+- [[Category - Organizations of the Naboo system|Organizations of the Naboo system]]

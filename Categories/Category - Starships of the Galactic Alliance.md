@@ -1,11 +1,24 @@
 ---
 title: "Category:Starships of the Galactic Alliance"
+aliases:
+  - "Category:Starships of the Galactic Alliance"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Galactic_Alliance"
+revision: 14119573
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Alliance]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# Starships of the Galactic Alliance
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Naves_estelares_de_la_Alianza_Gal%C3%A1ctica)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0ttifak_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

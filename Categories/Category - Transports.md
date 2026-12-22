@@ -1,15 +1,27 @@
 ---
 title: "Category:Transports"
+aliases:
+  - "Category:Transports"
+source: "https://starwars.fandom.com/wiki/Category:Transports"
+revision: 14567184
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships by type]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Transport - Legends|transports]].
 
-# Transports
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%9B%E1%83%A7%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Nakliyeler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (187)
+## Pages in this category (280)
 
 - [[1-138]]
 - [[1729]]
@@ -35,6 +47,100 @@ tags:
 - [[Carbon-scored troop transport]]
 - [[Cargo vessel TR-141]]
 - [[Cargo X]]
+- [[Category - 578-R space transports|Category:578-R space transports]]
+- [[Category - Alpha-class heavy transports|Category:Alpha-class heavy transports]]
+- [[Category - Assault transports|Category:Assault transports]]
+- [[Category - B'zabuu-class transports|Category:B'zabuu-class transports]]
+- [[Category - B-12 Bacta Transports|Category:B-12 Bacta Transports]]
+- [[Category - BD-27 transports|Category:BD-27 transports]]
+- [[Category - Bellicose-class heavy lifters|Category:Bellicose-class heavy lifters]]
+- [[Category - Bulk transports|Category:Bulk transports]]
+- [[Category - Cargolift vessels|Category:Cargolift vessels]]
+- [[Category - Class A modular freight transports|Category:Class A modular freight transports]]
+- [[Category - Class-7 Repair Vessels|Category:Class-7 Repair Vessels]]
+- [[Category - Clusterships|Category:Clusterships]]
+- [[Category - Colony ships|Category:Colony ships]]
+- [[Category - Combat utility vehicles|Category:Combat utility vehicles]]
+- [[Category - Conqueror-class assault ships|Category:Conqueror-class assault ships]]
+- [[Category - Container transports|Category:Container transports]]
+- [[Category - Corona-class transports|Category:Corona-class transports]]
+- [[Category - Courier starships|Category:Courier starships]]
+- [[Category - Crop sprayers|Category:Crop sprayers]]
+- [[Category - CSS-1 Corellian Star Shuttles|Category:CSS-1 Corellian Star Shuttles]]
+- [[Category - DH-Omni Support Vessels|Category:DH-Omni Support Vessels]]
+- [[Category - Dray-class transports|Category:Dray-class transports]]
+- [[Category - Drone barges|Category:Drone barges]]
+- [[Category - Dropships|Category:Dropships]]
+- [[Category - Extradimensional transports|Category:Extradimensional transports]]
+- [[Category - FA-504s transports|Category:FA-504s transports]]
+- [[Category - Field Secured Container Vessels|Category:Field Secured Container Vessels]]
+- [[Category - FR-193D haulers|Category:FR-193D haulers]]
+- [[Category - Freighters|Category:Freighters]]
+- [[Category - Gage-class transports|Category:Gage-class transports]]
+- [[Category - Garbage barges|Category:Garbage barges]]
+- [[Category - Giga-class transports|Category:Giga-class transports]]
+- [[Category - GPE-7300 space transports|Category:GPE-7300 space transports]]
+- [[Category - GR-75 medium transports|Category:GR-75 medium transports]]
+- [[Category - Hajen-class fleet tenders|Category:Hajen-class fleet tenders]]
+- [[Category - Hardcell-class interstellar transports|Category:Hardcell-class interstellar transports]]
+- [[Category - Helot-class medium space transports|Category:Helot-class medium space transports]]
+- [[Category - Heraklon-class transports|Category:Heraklon-class transports]]
+- [[Category - ILH-KK Citadel-class civilian cruisers|Category:ILH-KK Citadel-class civilian cruisers]]
+- [[Category - Imperial science vessels|Category:Imperial science vessels]]
+- [[Category - Ithullan ore haulers|Category:Ithullan ore haulers]]
+- [[Category - Kubrai-class S4 transports|Category:Kubrai-class S4 transports]]
+- [[Category - Light haulers|Category:Light haulers]]
+- [[Category - Loronar medium transports|Category:Loronar medium transports]]
+- [[Category - Maintenance Carriers|Category:Maintenance Carriers]]
+- [[Category - Maka-Eekai L4000 transports|Category:Maka-Eekai L4000 transports]]
+- [[Category - MaKing-class transports|Category:MaKing-class transports]]
+- [[Category - MB-C1 medium transports|Category:MB-C1 medium transports]]
+- [[Category - Mere troop transports|Category:Mere troop transports]]
+- [[Category - Modular conveyors|Category:Modular conveyors]]
+- [[Category - Monarch-class cargo ships|Category:Monarch-class cargo ships]]
+- [[Category - Multi-environment Space Boats|Category:Multi-environment Space Boats]]
+- [[Category - Needle ships|Category:Needle ships]]
+- [[Category - Oubliette-class transports|Category:Oubliette-class transports]]
+- [[Category - Personal cruisers|Category:Personal cruisers]]
+- [[Category - Prison ships|Category:Prison ships]]
+- [[Category - Quartermaster-class supply carriers|Category:Quartermaster-class supply carriers]]
+- [[Category - Rainhawk-class transports|Category:Rainhawk-class transports]]
+- [[Category - Republic transport ships|Category:Republic transport ships]]
+- [[Category - Ronto-class transports|Category:Ronto-class transports]]
+- [[Category - Sailfish|Category:Sailfish]]
+- [[Category - Shuttles|Category:Shuttles]]
+- [[Category - Sienar-Chall Utilipede Transports|Category:Sienar-Chall Utilipede Transports]]
+- [[Category - Slaveships|Category:Slaveships]]
+- [[Category - Sleeper ships|Category:Sleeper ships]]
+- [[Category - Space Master medium transports|Category:Space Master medium transports]]
+- [[Category - SS-19 cargo transports|Category:SS-19 cargo transports]]
+- [[Category - Starhunter menagerie arks|Category:Starhunter menagerie arks]]
+- [[Category - Starrunner-class starships|Category:Starrunner-class starships]]
+- [[Category - Subla Ransom Medium Cargo Haulers|Category:Subla Ransom Medium Cargo Haulers]]
+- [[Category - Super Transports VI|Category:Super Transports VI]]
+- [[Category - Super Transports VII|Category:Super Transports VII]]
+- [[Category - Supply carriers|Category:Supply carriers]]
+- [[Category - Tallaan Clippers|Category:Tallaan Clippers]]
+- [[Category - Tankers|Category:Tankers]]
+- [[Category - TR-286 transports|Category:TR-286 transports]]
+- [[Category - Trade Federation cargo haulers|Category:Trade Federation cargo haulers]]
+- [[Category - Treasure ships|Category:Treasure ships]]
+- [[Category - Troop transport starships|Category:Troop transport starships]]
+- [[Category - UT-60D U-wing starfighter - support crafts|Category:UT-60D U-wing starfighter/support crafts]]
+- [[Category - V-21.1 Chevlex light haulcraft|Category:V-21.1 Chevlex light haulcraft]]
+- [[Category - Vee-Kir 4 Bulk Transports|Category:Vee-Kir 4 Bulk Transports]]
+- [[Category - VR-10 Cuirilla-Rayl Xylines-class spacetugs|Category:VR-10 Cuirilla-Rayl Xylines-class spacetugs]]
+- [[Category - VT-49 Decimators|Category:VT-49 Decimators]]
+- [[Category - Wanderer-class transports|Category:Wanderer-class transports]]
+- [[Category - Wayfarer-class medium freighters|Category:Wayfarer-class medium freighters]]
+- [[Category - WTK-85A interstellar transports|Category:WTK-85A interstellar transports]]
+- [[Category - X46-7-Class Ore Carriers|Category:X46-7-Class Ore Carriers]]
+- [[Category - Xiytiar-class heavy transports|Category:Xiytiar-class heavy transports]]
+- [[Category - Y164 slave transports|Category:Y164 slave transports]]
+- [[Category - YC-123B transport haulers|Category:YC-123B transport haulers]]
+- [[Category - YKL-37R Nova Couriers|Category:YKL-37R Nova Couriers]]
+- [[Category - YX-1980 space transports|Category:YX-1980 space transports]]
+- [[Category - Zuraco Cargo Haulers|Category:Zuraco Cargo Haulers]]
 - [[Celestial (starship)]]
 - [[Chubby Gundark]]
 - [[Civilian craft (Fondor)]]
@@ -158,7 +264,6 @@ tags:
 - [[Switchback]]
 - [[Tellivar Lady]]
 - [[Thalmussen]]
-- [[Tig Fromm's starship]]
 - [[Timespan]]
 - [[Tomra]]
 - [[Torr Snapit's starship]]

@@ -1,11 +1,20 @@
 ---
 title: "Category:White Maw members"
+aliases:
+  - "Category:White Maw members"
+source: "https://starwars.fandom.com/wiki/Category:White_Maw_members"
+revision: 13657269
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Pirates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# White Maw members
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_de_la_Griffe_Blanche)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Beyaz_Maw_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

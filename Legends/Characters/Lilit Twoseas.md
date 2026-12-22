@@ -3,8 +3,8 @@ title: "Lilit Twoseas"
 aliases:
   - "Lillit Twoseas"
 source: "https://starwars.fandom.com/wiki/Lilit_Twoseas"
-revision: 15883053
-archived: 2026-12-02
+revision: 15893556
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -25,7 +25,7 @@ tags:
 > | **Biographical information** | |
 > | Died | [[33 BBY - Legends\|33 BBY]] (2), [[Yinchorr - Legends\|Yinchorr]][^AOW-1] |
 > | **Descriptive information** | |
-> | Species | [[Human - Legends\|Human]][^AOW-1] |
+> | Species | [[Human - Legends\|Human]][^AOW-1][^CE-2] |
 > | Gender | [[Gender - Legends\|Female]][^AOW-1] |
 > | Hair color | [[Color - Legends\|Blonde]][^AOW-1] |
 > | Eye color | Blue[^AOW-1] |
@@ -64,6 +64,7 @@ After the [[Republic Navy - Legends|Republic Navy]] destroyed the control center
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
@@ -73,6 +74,7 @@ After the [[Republic Navy - Legends|Republic Navy]] destroyed the control center
 ## Notes and references
 
 [^AOW-1]: ° *[[Star Wars - Jedi Council - Acts of War|Star Wars: Jedi Council: Acts of War]]*
+[^CE-2]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 271 ("Twoseas, Lilit")
 
 In other languages
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:First Order propaganda"
+aliases:
+  - "Category:First Order propaganda"
+source: "https://starwars.fandom.com/wiki/Category:First_Order_propaganda"
+revision: 14470974
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture of the First Order]]"
+  - "[[Category - Propaganda]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# First Order propaganda
+[[Propaganda]] created by the [[First Order]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

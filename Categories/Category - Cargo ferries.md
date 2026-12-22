@@ -1,21 +1,29 @@
 ---
 title: "Category:Cargo ferries"
+aliases:
+  - "Category:Cargo ferries"
+source: "https://starwars.fandom.com/wiki/Category:Cargo_ferries"
+revision: 14089698
+archived: 2026-12-21
+categories:
+  - "[[Category - Kiara Cargo Corporation products]]"
+  - "[[Category - Shuttles]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cargo ferries
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (39)
+## Pages in this category (40)
 
 - [[Athega (cargo ferry group)]]
 - [[Atrivis (cargo ferry group)]]
 - [[Badger (cargo ferry)]]
 - [[Bujiboi]]
 - [[Can Giouc]]
+- [[Category - Nobu group|Category:Nobu group]]
 - [[Charlie (cargo ferry)]]
 - [[Delphine (cargo ferry)]]
 - [[Fanir]]

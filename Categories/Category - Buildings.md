@@ -1,15 +1,28 @@
 ---
 title: "Category:Buildings"
+aliases:
+  - "Category:Buildings"
+source: "https://starwars.fandom.com/wiki/Category:Buildings"
+revision: 15109307
+archived: 2026-12-21
+categories:
+  - "[[Category - Structures]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for usable structures on planetary surfaces.
 
-# Buildings
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Geb%C3%A4ude)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Edificios)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%B2%A8%E1%83%94%E1%83%9C%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Binalar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (289)
+## Pages in this category (316)
 
 - [[1044 Chapel]]
 - [[113 Kantal Boulevard]]
@@ -46,6 +59,32 @@ tags:
 - [[Bounty 239's compound]]
 - [[Building 9819]]
 - [[Buoy-building]]
+- [[Category - Architecture|Category:Architecture]]
+- [[Category - Auction houses|Category:Auction houses]]
+- [[Category - Building types|Category:Building types]]
+- [[Category - Castles|Category:Castles]]
+- [[Category - Commercial buildings|Category:Commercial buildings]]
+- [[Category - Coruscant buildings|Category:Coruscant buildings]]
+- [[Category - Entertainment buildings|Category:Entertainment buildings]]
+- [[Category - Fortresses|Category:Fortresses]]
+- [[Category - Government facilities|Category:Government facilities]]
+- [[Category - Guildhalls|Category:Guildhalls]]
+- [[Category - Industrial facilities|Category:Industrial facilities]]
+- [[Category - Monasteries|Category:Monasteries]]
+- [[Category - Orphanages|Category:Orphanages]]
+- [[Category - Palaces|Category:Palaces]]
+- [[Category - Places of learning|Category:Places of learning]]
+- [[Category - Powerplants|Category:Powerplants]]
+- [[Category - Residential buildings|Category:Residential buildings]]
+- [[Category - Scientific facilities|Category:Scientific facilities]]
+- [[Category - Shrines of Kooroo|Category:Shrines of Kooroo]]
+- [[Category - Skyscrapers|Category:Skyscrapers]]
+- [[Category - Spas and bathhouses|Category:Spas and bathhouses]]
+- [[Category - Stables|Category:Stables]]
+- [[Category - Strongholds|Category:Strongholds]]
+- [[Category - Temples|Category:Temples]]
+- [[Category - Tombs|Category:Tombs]]
+- [[Category - Warehouses|Category:Warehouses]]
 - [[Cathedral of Winds - Legends|Cathedral of Winds/Legends]]
 - [[Central Government Tower Number One]]
 - [[Chambers of the Grand Council]]
@@ -268,6 +307,7 @@ tags:
 - [[Ugboat Building]]
 - [[Ulta Center]]
 - [[Unidentified Argullian apartment complex]]
+- [[Unidentified building (Charity)]]
 - [[Unidentified building (Coronet City)]]
 - [[Unidentified building (Haja Estree)]]
 - [[Unidentified building (Vadran)]]

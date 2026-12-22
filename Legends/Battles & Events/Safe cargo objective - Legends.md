@@ -2,23 +2,24 @@
 title: "Safe cargo objective/Legends"
 aliases:
   - "Safe cargo objective/Legends"
+  - "Job on Quarzite/Legends"
   - "Safe Cargo Objective"
   - "Safe Cargo objective"
 source: "https://starwars.fandom.com/wiki/Safe_cargo_objective/Legends"
-revision: 14987921
-archived: 2026-12-03
+revision: 15900951
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 20 BBY]]"
   - "[[Category - Battles of Quarzite]]"
   - "[[Category - Events during the Clone Wars]]"
   - "[[Category - Legends articles]]"
-counterpart: "[[Safe cargo objective]]"
+counterpart: "[[Job on Quarzite]]"
 continuity: "Legends"
 kind: "Battles & Events"
 tags:
   - fandom/starwars
 ---
-**Other version:** [[Safe cargo objective|Canon]]
+**Other version:** [[Job on Quarzite|Canon]]
 
 > [!infobox|battle300] Safe cargo objective
 > ![DengarKageFight-Bounty|250](https://static.wikia.nocookie.net/starwars/images/7/73/DengarKageFight-Bounty.jpg/revision/latest/scale-to-width-down/800)

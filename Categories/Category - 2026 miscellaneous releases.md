@@ -1,15 +1,21 @@
 ---
 title: "Category:2026 miscellaneous releases"
+aliases:
+  - "Category:2026 miscellaneous releases"
+source: "https://starwars.fandom.com/wiki/Category:2026_miscellaneous_releases"
+revision: 15395477
+archived: 2026-12-21
+categories:
+  - "[[Category - 2026 releases]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 2026 miscellaneous releases
+Comic reprint magazines, reference magazines, unlicensed content, and other miscellaneous media released in [[2026]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (66)
+## Pages in this category (73)
 
 - [[LEGO Star Wars 123]]
 - [[LEGO Star Wars 131]]
@@ -24,11 +30,14 @@ tags:
 - [[LEGO Star Wars 140]]
 - [[LEGO Star Wars 141]]
 - [[LEGO Star Wars 142]]
+- [[LEGO Star Wars 143]]
+- [[LEGO Star Wars 144]]
 - [[LEGO Star Wars Comic 28 - Galaktische Action!|LEGO Star Wars Comic 28: Galaktische Action!]]
 - [[LEGO Star Wars Comic 29 - Spannende Action!|LEGO Star Wars Comic 29: Spannende Action!]]
 - [[LEGO Star Wars Comic 30 - Geballte Action!|LEGO Star Wars Comic 30: Geballte Action!]]
 - [[LEGO Star Wars Comic 31 - Krasse Action!|LEGO Star Wars Comic 31: Krasse Action!]]
 - [[LEGO Star Wars Comic 32 - Spannende Action!|LEGO Star Wars Comic 32: Spannende Action!]]
+- [[LEGO Star Wars Comic 33 - Eiskalte Action!|LEGO Star Wars Comic 33: Eiskalte Action!]]
 - [[Star Wars - Darth Vader 100|Star Wars: Darth Vader 100]]
 - [[Star Wars - Darth Vader 101|Star Wars: Darth Vader 101]]
 - [[Star Wars - Darth Vader 102|Star Wars: Darth Vader 102]]
@@ -46,6 +55,10 @@ tags:
 - [[Star Wars - Darth Vader 114|Star Wars: Darth Vader 114]]
 - [[Star Wars - Darth Vader 115|Star Wars: Darth Vader 115]]
 - [[Star Wars - Darth Vader 116|Star Wars: Darth Vader 116]]
+- [[Star Wars - Darth Vader 117|Star Wars: Darth Vader 117]]
+- [[Star Wars - Darth Vader 118|Star Wars: Darth Vader 118]]
+- [[Star Wars - Darth Vader 119|Star Wars: Darth Vader 119]]
+- [[Star Wars - Darth Vader 120|Star Wars: Darth Vader 120]]
 - [[Star Wars - Darth Vader 69|Star Wars: Darth Vader 69]]
 - [[Star Wars - Darth Vader 70|Star Wars: Darth Vader 70]]
 - [[Star Wars - Darth Vader 71|Star Wars: Darth Vader 71]]

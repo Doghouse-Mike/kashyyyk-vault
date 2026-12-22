@@ -1,11 +1,24 @@
 ---
 title: "Category:Jabba's Palace locations"
+aliases:
+  - "Category:Jabba's Palace locations"
+source: "https://starwars.fandom.com/wiki/Category:Jabba's_Palace_locations"
+revision: 15697678
+archived: 2026-12-22
+categories:
+  - "[[Category - Dune Sea locations]]"
+  - "[[Category - Jabba's criminal empire locations]]"
+  - "[[Category - Mos Espa locations]]"
+  - "[[Category - Outer Rim Territories structures]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Rooms and other locations in [[Boba Fett's Palace|Jabba's Palace]] on [[Tatooine]].
 
-# Jabba's Palace locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%90%E1%83%91%E1%83%90%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A1%E1%83%90%E1%83%AE%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

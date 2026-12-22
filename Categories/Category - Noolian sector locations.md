@@ -1,17 +1,25 @@
 ---
 title: "Category:Noolian sector locations"
+aliases:
+  - "Category:Noolian sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Noolian_sector_locations"
+revision: 15143807
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Noolian sector locations
+Locations in the [[Noolian sector - Legends|Noolian sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (12)
+## Pages in this category (13)
 
 - [[Abecederia system]]
+- [[Category - Dressel system locations|Category:Dressel system locations]]
 - [[Dressel system]]
 - [[Dressel system - Legends|Dressel system/Legends]]
 - [[Feraleech system]]

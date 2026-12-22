@@ -1,11 +1,21 @@
 ---
 title: "Category:Stromma"
+aliases:
+  - "Category:Stromma"
+source: "https://starwars.fandom.com/wiki/Category:Stromma"
+revision: 6076747
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Stromma]] [[Species - Legends|species]].
 
-# Stromma
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Stromma)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

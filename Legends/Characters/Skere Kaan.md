@@ -6,8 +6,8 @@ aliases:
   - "Lord of Darkness"
   - "Skere kaan"
 source: "https://starwars.fandom.com/wiki/Skere_Kaan"
-revision: 15806448
-archived: 2026-12-03
+revision: 15901876
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Dark Lords of the Sith of the New Sith Wars]]"
@@ -146,7 +146,7 @@ Kann and the Brotherhood's soul was trapped in the Valley of the Jedi until Kata
 
 The caves where Kaan and his Brotherhood had died would eventually be known as the [[Valley of the Jedi]]. [[Darth Bane - Legends|Darth Bane]], his apprentice [[Darth Zannah - Legends|Darth Zannah]], and her cousin [[Darovit]] were those that survived the bomb, being distant from its effects and suffering little damage. Bane's callous assessment of his rival and former leader was that Kaan's "suicide" was his "smartest decision."[^rot-10]
 
-Kaan's soul remained trapped along with the other souls for over a thousand years until a Jedi named [[Kyle Katarn]] traveled to the Valley of the Jedi and freed them.[^JKA-11]
+Kaan's soul remained trapped along with the other souls for over a thousand years[^nec-9] until a Jedi named [[Kyle Katarn]] traveled to the Valley of the Jedi and freed them.[^jk-6]
 
 ### Legacy
 
@@ -157,9 +157,9 @@ Kaan's soul remained trapped along with the other souls for over a thousand year
 
 Although the souls of all the Jedi and the Sith killed by the thought bomb were trapped in the Valley of the Jedi, what appeared to be the ghost of Kaan appeared to Bane after the battle, along with what appeared to be the ghost of Qordis, who had died before the detonation of the thought bomb. Bane concluded that the ghosts were hallucinations resulting from the thought bomb damaging his brain. Bane continued to see the ghosts of Kaan and Qordis until he used the power of his [[Orbalisk armor]] to unleash a burst of energy at them, reassuring himself that he didn't need to fear the spirits of Kaan or Qordis.[^rot-10]
 
-[[Darth Millennial]] considered Kaan's philosophy of "Rule by the Strong" superior to Bane's "Rule of Two," leading him to leave his master, [[Darth Cognus]], and found the [[Prophets of the Dark Side]].[^END-12]
+[[Darth Millennial]] considered Kaan's philosophy of "Rule by the Strong" superior to Bane's "Rule of Two," leading him to leave his master, [[Darth Cognus]], and found the [[Prophets of the Dark Side]].[^END-11]
 
-Centuries later, [[Anakin Skywalker - Legends|Darth Vader]], one of the last Dark Lords of Bane's order, used one of Kaan's indestructible [[Sith talisman - Legends|Sith amulets]] in the construction of one of his own [[Glove of Darth Vader|gloves]].[^END-12]
+Centuries later, [[Anakin Skywalker - Legends|Darth Vader]], one of the last Dark Lords of Bane's order, used one of Kaan's indestructible [[Sith talisman - Legends|Sith amulets]] in the construction of one of his own [[Glove of Darth Vader|gloves]].[^END-11]
 
 ## Personality and traits
 
@@ -184,7 +184,7 @@ During the [[Ruusan campaign]] Kaan had a cavernous hideout in the valley that w
 
 Kaan was exceptionally skilled in the use of [[Mind trick - Legends|mind tricks]], which he used in an attempt to ensure the loyalty of his followers. He bent the minds of his followers, so his army remained pliant. He used this power also to pull the other Sith out of the ritual Bane led to rain lightning in a massive storm that almost lasted long enough to wipe out the Army of Light. Certain members of the Brotherhood of Darkness were able to resist him, notably Bane and Kopecz, though Kopecz had to use more effort than Bane. When he put out [[Force call|his call to all the Sith]], even Bane could not refuse to follow the summons to Russan forever. In addition to his mastery of mind tricks, Kaan was a master of battle meditation who could use it to change the course of wars, which he used both in fleet and land war to guide his allies and bring despair to those who he fought unless they were covered by a Jedi using the same power; He also could [[Force sense - Legends|sense]] space battles around himself while meditating and [[Precognition - Legends|sometimes even knew how ships would act before they did]].[^pod-3]
 
-He was a skilled military strategist,[^pod-3] though he was fixated too much on the Force and spiritual themes of war, as opposed to just leaving the Jedi and winning with ships and logistics,[^Star-Wars-Book-of-Sith-13] the Sith was a skilled rider of fliers[^Jedi-vs-Sith-4-14] and a powerful warrior with a grip like durasteel. When Lord Hoth forced him to either give up, die, or use his last and most dread weapon, the Sith was quick enough to trigger his thought bomb just before the Jedi Lord could take his life.[^pod-3]
+He was a skilled military strategist,[^pod-3] though he was fixated too much on the Force and spiritual themes of war, as opposed to just leaving the Jedi and winning with ships and logistics,[^Star-Wars-Book-of-Sith-12] the Sith was a skilled rider of fliers[^Jedi-vs-Sith-4-13] and a powerful warrior with a grip like durasteel. When Lord Hoth forced him to either give up, die, or use his last and most dread weapon, the Sith was quick enough to trigger his thought bomb just before the Jedi Lord could take his life.[^pod-3]
 
 Although Darth Bane thought he was a fool, when asked by his newly acquired apprentice, Darth Zannah, if he was weak, he thought to himself that Kaan was many things, but weak was not one of them.[^rot-10]
 
@@ -197,9 +197,9 @@ In the hours before his "surrender", Kaan was full of hatred; Force energy cause
 > ―[[Paul R. Urquhart|Paul Urquhart]]
 >
 
-Kaan's birth date is unknown, but author [[John Jackson Miller]] briefly joked that Kaan would be in "high school" during the events of [[Knight Errant (novel)|*Knight Errant*]].[^Knight-Errant-panel-16] If this is true, Kaan would have been born around 1,045 BBY.
+Kaan's birth date is unknown, but author [[John Jackson Miller]] briefly joked that Kaan would be in "high school" during the events of [[Knight Errant (novel)|*Knight Errant*]].[^Knight-Errant-panel-15] If this is true, Kaan would have been born around 1,045 BBY.
 
-Skere Kaan's name was first revealed in the [[2012]] *[[The Essential Guide to Warfare]]*.[^EGTW-1] It was chosen as a reference to [Shere Khan](https://en.wikipedia.org/wiki/Shere_Khan), the tiger antagonist from [Rudyard Kipling's](https://en.wikipedia.org/wiki/Rudyard_Kipling) [*The Jungle Book*](https://en.wikipedia.org/wiki/The_Jungle_Book).[^Q-A-17]
+Skere Kaan's name was first revealed in the [[2012]] *[[The Essential Guide to Warfare]]*.[^EGTW-1] It was chosen as a reference to [Shere Khan](https://en.wikipedia.org/wiki/Shere_Khan), the tiger antagonist from [Rudyard Kipling's](https://en.wikipedia.org/wiki/Rudyard_Kipling) [*The Jungle Book*](https://en.wikipedia.org/wiki/The_Jungle_Book).[^Q-A-16]
 
 ## Appearances
 
@@ -243,13 +243,12 @@ Skere Kaan's name was first revealed in the [[2012]] *[[The Essential Guide to W
 [^dfsaga-8]: [[The Dark Forces Saga]]: [Part 1](https://web.archive.org/web/20100430040726/http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) is defunct)
 [^nec-9]: *[[The New Essential Chronology]]*
 [^rot-10]: *[[Darth Bane - Rule of Two|Darth Bane: Rule of Two]]*
-[^JKA-11]: [[Dark Forces - Jedi Knight (audio drama)|*Dark Forces: Jedi Knight* audio drama]]
-[^END-12]: [[Evil Never Dies - The Sith Dynasties|*Evil Never Dies: The Sith Dynasties*]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110604035610/http://www.starwars.com/hyperspace/member/insideronline/88/indexp2.html)) ([original site](http://www.starwars.com/hyperspace/member/insideronline/88/indexp2.html) is defunct)
-[^Star-Wars-Book-of-Sith-13]: *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
-[^Jedi-vs-Sith-4-14]: [[Jedi vs. Sith 4|*Jedi vs. Sith* 4]]
-[^Warfare-Endnotes-15]: [EG to Warfare: Endnotes Pt. 4](https://jasonfry.tumblr.com/post/21728447315/eg-to-warfare-endnotes-pt-4) — [Jason Fry's Dorkery](https://jasonfry.tumblr.com) on [Tumblr](https://en.wikipedia.org/wiki/Tumblr) ([[April 24]], [[2012]]) ([backup link](https://web.archive.org/web/20120427232319/https://jasonfry.tumblr.com/post/21728447315/eg-to-warfare-endnotes-pt-4))
-[^Knight-Errant-panel-16]: [Knight Errant panel with John Jackson Miller](http://www.2bitgeek.com/article/knight-errant-panel-with-john-jackson-miller-celebration-v.html) on [www.2bitgeek.com](http://www.2bitgeek.com) ([backup link](https://web.archive.org/web/20250404181910/http://www.2bitgeek.com/article/knight-errant-panel-with-john-jackson-miller-celebration-v.html))
-[^Q-A-17]: [Jason Fry Facebook Q&A Recap](http://www.theforce.net/latestnews/story/Jason_Fry_Facebook_QA_Recap_144784.asp) on [[TheForce.net]] ([[April 11]], [[2012]]) ([backup link](https://web.archive.org/web/20190829210801/http://www.theforce.net/latestnews/story/Jason_Fry_Facebook_QA_Recap_144784.asp))
+[^END-11]: [[Evil Never Dies - The Sith Dynasties|*Evil Never Dies: The Sith Dynasties*]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110604035610/http://www.starwars.com/hyperspace/member/insideronline/88/indexp2.html)) ([original site](http://www.starwars.com/hyperspace/member/insideronline/88/indexp2.html) is defunct)
+[^Star-Wars-Book-of-Sith-12]: *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
+[^Jedi-vs-Sith-4-13]: [[Jedi vs. Sith 4|*Jedi vs. Sith* 4]]
+[^Warfare-Endnotes-14]: [EG to Warfare: Endnotes Pt. 4](https://jasonfry.tumblr.com/post/21728447315/eg-to-warfare-endnotes-pt-4) — [Jason Fry's Dorkery](https://jasonfry.tumblr.com) on [Tumblr](https://en.wikipedia.org/wiki/Tumblr) ([[April 24]], [[2012]]) ([backup link](https://web.archive.org/web/20120427232319/https://jasonfry.tumblr.com/post/21728447315/eg-to-warfare-endnotes-pt-4))
+[^Knight-Errant-panel-15]: [Knight Errant panel with John Jackson Miller](http://www.2bitgeek.com/article/knight-errant-panel-with-john-jackson-miller-celebration-v.html) on [www.2bitgeek.com](http://www.2bitgeek.com) ([backup link](https://web.archive.org/web/20250404181910/http://www.2bitgeek.com/article/knight-errant-panel-with-john-jackson-miller-celebration-v.html))
+[^Q-A-16]: [Jason Fry Facebook Q&A Recap](http://www.theforce.net/latestnews/story/Jason_Fry_Facebook_QA_Recap_144784.asp) on [[TheForce.net]] ([[April 11]], [[2012]]) ([backup link](https://web.archive.org/web/20190829210801/http://www.theforce.net/latestnews/story/Jason_Fry_Facebook_QA_Recap_144784.asp))
 
 In other languages
 

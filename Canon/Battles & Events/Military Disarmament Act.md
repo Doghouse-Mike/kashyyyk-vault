@@ -1,8 +1,8 @@
 ---
 title: "Military Disarmament Act"
 source: "https://starwars.fandom.com/wiki/Military_Disarmament_Act"
-revision: 15713909
-archived: 2026-12-02
+revision: 15896357
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - New Republic laws and acts]]"
@@ -119,6 +119,8 @@ During the twenty-nine years of disarmament, it became apparent that the Imperia
 
 ### Support
 
+#### Initial support
+
 > "*It is vital we demilitarize our government so that a galactic war cannot happen like this again.*"
 >
 > ―Chancellor Mon Mothma
@@ -135,7 +137,16 @@ The decision to disarm the New Republic originated with Mon Mothma,[^Aftermath-2
 
 Eager as she was to see victory over the Empire, Mothma remained a stern anti-war leader[^Aftermath-2] and hoped to prevent another galactic conflict, with Mothma seeing the disarmament legislation as a way to bring about a longer lasting peace.[^Who-s-Boss-4] Per her ideals, she insisted that the Galactic Civil War be brought to an end as early as possible. She felt the Rebellion was as responsible for the bloodshed as their Imperial counterparts and insisted to her advisors that the soldiers of the Alliance must be allowed to return to their previous lives and not asked to serve indefinitely. She was supported by her aide, [[Auxi Kray Korbin]],[^Aftermath-2] and was ultimately able to convince the newly established Galactic Senate on her [[Homeworld|homeworld]] of Chandrila to agree as well.[^TFA-VD-1]
 
+#### Passage and legacy of support
+
+> "*All the capital ships and starfighters in the galaxy are useless if nobody in power is willing to utilize them. Would Chancellor Villecham ever have sent the fleet out to do battle with the First Order, even if it had been bigger? It would have given the Resistance more options to draw upon after Hosnian Prime was destroyed, but I can't say for certain that a larger, more active fleet would by itself have changed anything. And what would the consequences have been to the New Republic of trying to free a galaxy while also maintaining a large military for undefined reasons? How many worlds would have seen the echoes of the Empire or the Separatists? Would the New Republic's democratic project have collapsed in the post-war years simply because planets and star systems didn't trust the new government to operate peacefully?*"
+>
+> ―Wedge Antilles, reflecting on the Military Disarmament Act
+>
+
 When the war ended with the signing of the Galactic Concordance,[^TFA-VD-1] the chancellor advised that the New Republic Starfleet remain on war footing for at least a month,[^Lost-Stars-14] but the disarmament process began in earnest soon after.[^Before-3] The Military Disarmament Act saw wide support at the time of its passage[^BattlesGalaxy-16] even if it was, arguably, the most controversial policy pursued by Mothma.[^RiseFall-17] Over the next three decades, the issue of disarmament continued to be debated but the Senate largely ignored calls for a restoration of the military and instead focused on the political concerns of the fledgling democracy. At least one supporter of continued disarmament, Senator [[Erudo Ro-Kiintor]] of [[Hevurion]], had close ties to the First Order and worked to ensure the Republic would remain militarily unprepared for the threat posed by the Imperial successor state.[^Before-3] In the end, Mothma's government was unable to snuff out the First Order before it became a problem too large to handle.[^Who-s-Boss-4]
+
+Rebel veteran [[Wedge Antilles]], reflecting on the military disarmament, admitted that he was unsure whether to support it or not even decades later, even if he admitted a larger fleet would have benefited the Resistance in its campaign against the First Order once renewed war broke out and the Hosnian system was destroyed. As he noted, the likes of Chancellor Villecham would likely have been unwilling to make active use of a larger fleet, which would hamper whatever effectiveness its existence would have initially provided. Further, in regards to the act at the time of its passage, he pondered if the existence of the New Republic Military might have compromised its outreach in the post-Jakku period where the government was establishing itself.[^Star-Pilots-27]
 
 ### Opposition
 
@@ -158,9 +169,9 @@ Ij pushed Mothma to abandon relinquishment and disarmament, as the galaxy still 
 > ―Lando Calrissian and Han Solo, both veteran generals of the Rebel Alliance
 >
 
-Ij's protestations failed to sway Mothma,[^Aftermath-2] but the chancellor later found opposition to disarmament from [[Princess]] Leia Organa, adopted daughter of the late demilitarization activist Bail Organa and a hero of the Rebel Alliance. Although Organa hailed from the famously pacifistic world of Alderaan,[^Ultimate-11] her planet's [[Destruction of Alderaan|destruction]] and other losses endured throughout the war hardened the princess against the idea of peacetime disarmament. Leia campaigned against the disarmament efforts, insisting that the Galactic Concordance would not keep the Imperial remnant from seeking power and threatening the New Republic.[^Leia-27][^New-Republic-28]
+Ij's protestations failed to sway Mothma,[^Aftermath-2] but the chancellor later found opposition to disarmament from [[Princess]] Leia Organa, adopted daughter of the late demilitarization activist Bail Organa and a hero of the Rebel Alliance. Although Organa hailed from the famously pacifistic world of Alderaan,[^Ultimate-11] her planet's [[Destruction of Alderaan|destruction]] and other losses endured throughout the war hardened the princess against the idea of peacetime disarmament. Leia campaigned against the disarmament efforts, insisting that the Galactic Concordance would not keep the Imperial remnant from seeking power and threatening the New Republic.[^Leia-28][^New-Republic-29]
 
-As of 7 ABY,[^Timelines-20] the results of Mothma's disarmament had, in the opinion of Organa, resulted in "horror stories." Organa's beliefs were shared by her husband and fellow rebel veteran Han Solo, as well as their mutual friend Lando Calrissian, himself also a veteran of the rebellion. Further, both Calrissian and Solo had served as generals for the New Republic,[^Last-Shot-15] although Solo had resigned his commission to take part of the [[Liberation of Kashyyyk]].[^LifeDebt-29] Both regarded Mothma's efforts as a mistake, with Calrissian in particular blasting the "decommissioning rampage" she had begun after the Battle of Jakku.[^Last-Shot-15]
+As of 7 ABY,[^Timelines-20] the results of Mothma's disarmament had, in the opinion of Organa, resulted in "horror stories." Organa's beliefs were shared by her husband and fellow rebel veteran Han Solo, as well as their mutual friend Lando Calrissian, himself also a veteran of the rebellion. Further, both Calrissian and Solo had served as generals for the New Republic,[^Last-Shot-15] although Solo had resigned his commission to take part of the [[Liberation of Kashyyyk]].[^LifeDebt-30] Both regarded Mothma's efforts as a mistake, with Calrissian in particular blasting the "decommissioning rampage" she had begun after the Battle of Jakku.[^Last-Shot-15]
 
 #### Continued opposition
 
@@ -171,7 +182,7 @@ As of 7 ABY,[^Timelines-20] the results of Mothma's disarmament had, in the opin
 
 General Leia Organa, sentinel of the Republic, during her days as general of the Resistance
 
-As what was left of the Empire transformed into the First Order, Leia continued to be the leading voice for rearmament of the Republic—an unpopular political stance that soured her previously pristine reputation.[^TFA-VD-1] Above all, however, her reputation had been destroyed[^Bloodline-30] in [[28 ABY]][^Timelines-20] by the revelation that she was the daughter of the hated Imperial enforcer Darth Vader.[^Bloodline-30] During her push for rearmament, many in the new Senate accused Organa of being an alarmist or warmonger and sidelined the princess from the political processes of the democracy she had helped found.[^TFA-VD-1]
+As what was left of the Empire transformed into the First Order, Leia continued to be the leading voice for rearmament of the Republic—an unpopular political stance that soured her previously pristine reputation.[^TFA-VD-1] Above all, however, her reputation had been destroyed[^Bloodline-31] in [[28 ABY]][^Timelines-20] by the revelation that she was the daughter of the hated Imperial enforcer Darth Vader.[^Bloodline-31] During her push for rearmament, many in the new Senate accused Organa of being an alarmist or warmonger and sidelined the princess from the political processes of the democracy she had helped found.[^TFA-VD-1]
 
 In the decades following the enactment of the Military Disarmament Act, the ostracized Organa began the work of setting up the Resistance—an independent militarized movement that would do the work of protecting the New Republic in an unofficial capacity. In her role as [[General|general]] of the Resistance, Organa built a small but formidable military comprised of New Republic defectors and Galactic Civil War veterans who agreed that the First Order's encroachments should be met with martial force.[^TFA-VD-1] Many of her pilots were recruited directly from what remained of the New Republic Starfleet; they had become disillusioned with the Republic and its insistence on disarmament, resulting in a growing desire to take part in more direct action against the enemies of the state.[^Before-3] Although the Military Disarmament Act made it difficult for the Resistance to obtain military wares, Republic senators who secretly agreed with General Organa donated starfighters to her cause. Organa's efforts to circumvent the Military Disarmament Act were ultimately vindicated when the New Republic Senate and remaining starfleet were destroyed by the First Order in the Hosnian system.[^TFA-VD-1]
 
@@ -222,10 +233,11 @@ The Military Disarmament Act was first mentioned in [[Chuck Wendig]]'s [[2015]] 
 [^EmpireEnd-24]: *[[Aftermath - Empire's End|Aftermath: Empire's End]]*
 [^TFA-novel-25]: [[Star Wars - The Force Awakens (novelization)|*Star Wars: The Force Awakens* novelization]]
 [^Shattered-2-26]: [[Shattered Empire 2|*Shattered Empire* 2]]
-[^Leia-27]: [Princess Leia Organa](https://www.starwars.com/databank/leia-organa) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805042627/https://www.starwars.com/databank/leia-organa))
-[^New-Republic-28]: [The New Republic](https://www.starwars.com/databank/the-new-republic) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190204015644/https://www.starwars.com/databank/the-new-republic))
-[^LifeDebt-29]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*
-[^Bloodline-30]: [[Bloodline (novel)|*Bloodline*]]
+[^Star-Pilots-27]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^Leia-28]: [Princess Leia Organa](https://www.starwars.com/databank/leia-organa) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805042627/https://www.starwars.com/databank/leia-organa))
+[^New-Republic-29]: [The New Republic](https://www.starwars.com/databank/the-new-republic) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190204015644/https://www.starwars.com/databank/the-new-republic))
+[^LifeDebt-30]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*
+[^Bloodline-31]: [[Bloodline (novel)|*Bloodline*]]
 
 In other languages
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Galactic Alliance Remnant planets"
+aliases:
+  - "Category:Galactic Alliance Remnant planets"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Alliance_Remnant_planets"
+revision: 14762353
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Alliance Remnant astronomical objects]]"
+  - "[[Category - Planets by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Alliance Remnant planets
+This category is for [[Planet - Legends|planets]] affiliated with the [[Galactic Alliance Remnant]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

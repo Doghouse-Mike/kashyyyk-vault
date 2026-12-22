@@ -1,15 +1,27 @@
 ---
 title: "Category:Weather"
+aliases:
+  - "Category:Weather"
+source: "https://starwars.fandom.com/wiki/Category:Weather"
+revision: 15130370
+archived: 2026-12-22
+categories:
+  - "[[Category - Phenomena]]"
+  - "[[Category - Science]]"
+kind: "Science & Nature"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for various occurrences of weather on planets.
 
-# Weather
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clima)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (55)
+## Pages in this category (58)
 
 - [[Acid rain]]
 - [[Acid rain - Legends|Acid rain/Legends]]
@@ -19,6 +31,9 @@ tags:
 - [[Aurora]]
 - [[Aurora - Legends|Aurora/Legends]]
 - [[Braze]]
+- [[Category - Atmosphere and weather technology|Category:Atmosphere and weather technology]]
+- [[Category - Seasons|Category:Seasons]]
+- [[Category - Storms|Category:Storms]]
 - [[Cirrifog]]
 - [[Cloud]]
 - [[Cloud - Legends|Cloud/Legends]]

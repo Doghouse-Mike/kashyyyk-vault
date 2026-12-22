@@ -1,8 +1,8 @@
 ---
 title: "Tauk"
 source: "https://starwars.fandom.com/wiki/Tauk"
-revision: 15820407
-archived: 2026-12-03
+revision: 15897860
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -30,7 +30,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Empire]][^FACPOV-2]<br>• [[Emperor's Royal Guard]][^FACPOV-2] |
 
-**Tauk** was a [[Emperor's Royal Guard|Royal Guard]] who served [[Darth Sidious]] and was stationed with another [[Unidentified Red Guard (Death Star II)|Royal Guard]]. Tauk perished when his other guard shot at him after the guard betrayed the [[Galactic Empire]] after learning that their leader, Sidious, had been [[Death|killed]].[^FACPOV-2]
+**Tauk** was a [[Emperor's Royal Guard|Royal Guard]] who served [[Darth Sidious]] and was stationed with another [[Unidentified Red Guard (Death Star II)|Royal Guard]]. Tauk perished when his [[Unidentified Red Guard (Death Star II)|other guard]] shot at him after the guard betrayed the [[Galactic Empire]] after learning that their leader, Sidious, had been [[Death|killed]].[^FACPOV-2]
 
 ## Behind the scenes
 

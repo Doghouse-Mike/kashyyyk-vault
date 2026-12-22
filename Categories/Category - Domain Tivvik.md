@@ -1,11 +1,16 @@
 ---
 title: "Category:Domain Tivvik"
+aliases:
+  - "Category:Domain Tivvik"
+source: "https://starwars.fandom.com/wiki/Category:Domain_Tivvik"
+revision: 15046707
+archived: 2026-12-21
+categories:
+  - "[[Category - Yuuzhan Vong]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Domain Tivvik
+This category is for members of [[Domain Tivvik]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

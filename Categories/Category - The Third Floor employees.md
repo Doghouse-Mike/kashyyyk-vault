@@ -1,11 +1,13 @@
 ---
 title: "Category:The Third Floor employees"
+aliases:
+  - "Category:The Third Floor employees"
+source: "https://starwars.fandom.com/wiki/Category:The_Third_Floor_employees"
+revision: 15874979
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Third Floor employees
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

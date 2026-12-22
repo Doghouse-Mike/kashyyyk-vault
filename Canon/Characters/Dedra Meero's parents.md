@@ -1,10 +1,11 @@
 ---
 title: "Dedra Meero's parents"
 source: "https://starwars.fandom.com/wiki/Dedra_Meero's_parents"
-revision: 15811588
-archived: 2026-12-02
+revision: 15889551
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
+  - "[[Category - Criminals]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Individuals with unspecified pronouns]]"

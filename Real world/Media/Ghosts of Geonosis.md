@@ -4,8 +4,8 @@ aliases:
   - "Ghosts of Geonosis, Pt. 1"
   - "Ghosts of Geonosis, Pt. 2"
 source: "https://starwars.fandom.com/wiki/Ghosts_of_Geonosis"
-revision: 15402850
-archived: 2026-12-02
+revision: 15896275
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Canon media]]"
@@ -81,7 +81,7 @@ Back underground, Saw tells the rebels that his team found an operational shield
 
 Ezra and his comrades agree to help Saw. However, Kanan convinces them to warn Hera about the droid presence as well. Saw says that he can help with that and leads them to an air shaft that is bisected by several bridges. Saw explains that he had tracked the "bug" here, and points out that it's a long way down to the bottom. He was unable to follow the Geonosian across the shaft as it severed the bridge to get across. Saw does not know how deep the shaft is, but points out that it leads directly to the surface. Kanan realizes they can contact the *Ghost* using the shaft.
 
-Kanan contacts Hera and tells her that he found Saw and warns that there are operational battle droids on Geonosis. Hera relays the warning to Sabine and Zeb, who are extracting the [[Deflector core|deflector core]] from the shield generator. The sandstorm has begun to clear, and Zeb reports that he does not see battle droids, only a bunch of rocks. Sabine quickly discovers that the rocks are hibernating [[Droideka|droidekas]]. Zeb suggests blasting the "tin cans," but Sabine warns him that that would only activate more droids. When Sabine inquires about using the *Ghost*'s cannons, Hera replies that the sandstorm has clogged up the barrels. When Zeb suggests abandoning the mission, Sabine responds that they can't abandon the deflector core. After some discussion, the two agree to push the deflector core back to the *Ghost* carefully. The two navigate their way past the inactive droidekas.
+Kanan contacts Hera and tells her that he found Saw and warns that there are operational battle droids on Geonosis. Hera relays the warning to Sabine and Zeb, who are extracting the [[Deflector core|deflector core]] from the shield generator. The sandstorm has begun to clear, and Zeb reports that he does not see battle droids, only a bunch of rocks. Sabine quickly discovers that the rocks are hibernating [[Droideka|droidekas]]. Zeb suggests blasting the "tin cans," but Hera warns him that that would only activate more droids. When Sabine inquires about using the *Ghost*'s cannons, Hera replies that the sandstorm has clogged up the barrels. When Zeb suggests abandoning the mission, Sabine responds that they can't abandon the deflector core. After some discussion, the two agree to push the deflector core back to the *Ghost* carefully. The two navigate their way past the inactive droidekas.
 
 #### Hide and seek
 

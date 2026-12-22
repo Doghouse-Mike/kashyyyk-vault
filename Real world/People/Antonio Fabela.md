@@ -1,8 +1,8 @@
 ---
 title: "Antonio Fabela"
 source: "https://starwars.fandom.com/wiki/Antonio_Fabela"
-revision: 14225516
-archived: 2026-12-02
+revision: 15894181
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book cover artists]]"
@@ -19,3 +19,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Antonio_Fabela)
+- [français](https://starwars.fandom.com/fr/wiki/Antonio_Fabela)

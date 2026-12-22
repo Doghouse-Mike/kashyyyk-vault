@@ -4,8 +4,8 @@ aliases:
   - "Gungan-Naboo War"
   - "Naboo-Gungan War"
 source: "https://starwars.fandom.com/wiki/Gungan–Naboo_War"
-revision: 15824757
-archived: 2026-12-02
+revision: 15896362
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Naboo]]"
   - "[[Category - Civil wars]]"
@@ -29,7 +29,7 @@ The **Gungan–Naboo War** was fought between the [[Human - Legends|Human]] [[Na
 
 ## History
 
-Prior to the war, conflict between the Gungans and Naboo was rare, if not nonexistent. It is unknown how the war began, but the then-current dynasty expired at the height of the war (c. [[150 BBY - Legends|150 BBY]]), when the last heir was killed in the fighting. Without a ruler, the Naboo elected a Queen to lead them in the war,[^EGtAS-1]
+Prior to the war, conflict between the Gungans and Naboo was rare, if not nonexistent. It is unknown how the war began, but the then-current dynasty expired at the height of the war (c. [[150 BBY - Legends|150 BBY]]), when the last heir was killed in the fighting. Without a ruler, the Naboo elected a Queen to lead them in the war.[^EGtAS-1]
 
 In an effort to turn the tide of the war in their favor, a coalition of Naboo noble houses struck a secret deal with an offworld [[Mercenary - Legends|mercenary]] group, though the war was resolved without the need for external intervention.[^DPN-2]
 

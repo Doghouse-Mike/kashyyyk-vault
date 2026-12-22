@@ -3,8 +3,8 @@ title: "Seelah Korsin"
 aliases:
   - "Seelah"
 source: "https://starwars.fandom.com/wiki/Seelah_Korsin"
-revision: 15784272
-archived: 2026-12-03
+revision: 15893642
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -243,8 +243,8 @@ Seelah Korsin first appeared in [[John Jackson Miller]]'s [[2009]] eBook *[[Lost
 [^savior-6]: *[[Lost Tribe of the Sith - Savior|Lost Tribe of the Sith: Savior]]*
 [^pantheon-7]: *[[Lost Tribe of the Sith - Pantheon|Lost Tribe of the Sith: Pantheon]]*
 [^pandemonium-8]: [[Lost Tribe of the Sith - Pandemonium|*Lost Tribe of the Sith: Pandemonium*]] — *[[Star Wars - Lost Tribe of the Sith - The Collected Stories|Star Wars: Lost Tribe of the Sith: The Collected Stories]]*
-[^paragonend-9]: [Star Wars: Lost Tribe of the Sith Part 3: Paragon](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith3.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211132442/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith3.html))
-[^saviorend-10]: [Star Wars: Lost Tribe of the Sith Part 4: Savior"](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith4.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922093240/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith4.html))
+[^paragonend-9]: [Star Wars: Lost Tribe of the Sith Part 3: Paragon](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith3.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211132442/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith3.html))
+[^saviorend-10]: [Star Wars: Lost Tribe of the Sith Part 4: Savior"](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith4.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922093240/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith4.html))
 
 In other languages
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Canceled video series"
+aliases:
+  - "Category:Canceled video series"
+source: "https://starwars.fandom.com/wiki/Category:Canceled_video_series"
+revision: 12471978
+archived: 2026-12-21
+categories:
+  - "[[Category - Canceled content]]"
+  - "[[Category - Internet video series]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Canceled video series
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0ptal_edilmi%C5%9F_video_serileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,18 +1,30 @@
 ---
 title: "Category:Rishi locations"
+aliases:
+  - "Category:Rishi locations"
+source: "https://starwars.fandom.com/wiki/Category:Rishi_locations"
+revision: 14928216
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Rishi system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on [[Rishi - Legends|Rishi]]
 
-# Rishi locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Gegenden_auf_Rishi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (21)
+## Pages in this category (22)
 
 - [[Bunker 1-Z7]]
 - [[Bunker 2-T5]]
+- [[Category - Horizon Island locations|Category:Horizon Island locations]]
 - [[Command Bunker 0-Y2]]
 - [[Coratanni Town]]
 - [[Crater plain]]

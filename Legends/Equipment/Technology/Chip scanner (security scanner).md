@@ -1,8 +1,8 @@
 ---
 title: "Chip scanner (security scanner)"
 source: "https://starwars.fandom.com/wiki/Chip_scanner_(security_scanner)"
-revision: 14975101
-archived: 2026-12-02
+revision: 15893173
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Security scanners]]"
@@ -19,6 +19,10 @@ tags:
 > | Type | [[Security scanner - Legends\|Security scanner]][^EGWT-1] |
 
 A **chip scanner** was a type of [[Security scanner - Legends|security scanner]]. Chip scanners provided authorized clearance to individuals bearing the correct credentials at security checkpoints.[^EGWT-1]
+
+## Appearances
+
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (as chip reader)
 
 ## Sources
 

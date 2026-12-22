@@ -1,8 +1,8 @@
 ---
 title: "Ku-Bops"
 source: "https://starwars.fandom.com/wiki/Ku-Bops"
-revision: 15815556
-archived: 2026-12-02
+revision: 15905476
+archived: 2026-12-21
 categories:
   - "[[Category - Bands]]"
   - "[[Category - Canon articles]]"
@@ -30,7 +30,7 @@ The **Ku-Bops** were a [[Band|musical trio]] based out of the town of [[Kublop S
 
 ## Description
 
-The Ku-Bops was a band popular amongst the residents of the [[Planet|planet]] [[Tenoo]]. The [[Youngling|young]] [[Human|human]] [[Pilot|pilot]] [[Nash Durango]] was a massive fan of the band. The [[RJ unit]] [[RJ-83]] was a massive fan of the [[Droid|droid]] [[DJ (occupation)|DJ]] [[K1-T]] "Kit".[^The-Show-Must-Go-On-1]
+The Ku-Bops was a band popular amongst the residents of the [[Planet|planet]] [[Tenoo]]. The [[Youngling|young]] [[Human|human]] [[Pilot|pilot]] [[Nash Durango]] was a massive fan of the band, with her [[RJ unit]] [[RJ-83]] being an admirer of the [[Droid|droid]] [[DJ (occupation)|DJ]] [[K1-T]] "Kit".[^The-Show-Must-Go-On-1]
 
 ## History
 
@@ -88,4 +88,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AF%E3%83%BC%EF%BC%9D%E3%83%9C%E3%83%83%E3%83%97%E3%82%B9)
 
 - Related categories:
-- Ku-Bops members
+- [[Category - Ku-Bops members|Ku-Bops members]]

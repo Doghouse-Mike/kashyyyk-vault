@@ -1,11 +1,17 @@
 ---
 title: "Category:Oligarchies"
+aliases:
+  - "Category:Oligarchies"
+source: "https://starwars.fandom.com/wiki/Category:Oligarchies"
+revision: 15823692
+archived: 2026-12-22
+categories:
+  - "[[Category - Governments by form of government]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Oligarchies
+This category is for [[Oligarchy|Oligachies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

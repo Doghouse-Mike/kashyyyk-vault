@@ -3,8 +3,8 @@ title: "Battle of Kashyyyk (19 BBY)"
 aliases:
   - "Subjugation of Kashyyyk"
 source: "https://starwars.fandom.com/wiki/Battle_of_Kashyyyk_(19_BBY)"
-revision: 15795405
-archived: 2026-12-02
+revision: 15906011
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Kashyyyk]]"
@@ -13,13 +13,13 @@ categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lightsaber duels]]"
   - "[[Category - Orbital bombardments]]"
-counterpart: "[[Pacification of Kashyyyk]]"
+counterpart: "[[Mission to Kashyyyk (Appo)]]"
 continuity: "Legends"
 kind: "Battles & Events"
 tags:
   - fandom/starwars
 ---
-**Other version:** [[Pacification of Kashyyyk|Canon]]
+**Other version:** [[Mission to Kashyyyk (Appo)|Canon]]
 
 > [!infobox|battle350] Battle of Kashyyyk
 > ![VaderBadasseryOnKashyyyk-ERC|250](https://static.wikia.nocookie.net/starwars/images/9/91/VaderBadasseryOnKashyyyk-ERC.jpg/revision/latest/scale-to-width-down/800)

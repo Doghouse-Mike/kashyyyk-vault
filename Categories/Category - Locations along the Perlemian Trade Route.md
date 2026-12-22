@@ -1,15 +1,25 @@
 ---
 title: "Category:Locations along the Perlemian Trade Route"
+aliases:
+  - "Category:Locations along the Perlemian Trade Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Perlemian_Trade_Route"
+revision: 15037931
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Perlemian Trade Route]].
 
-# Locations along the Perlemian Trade Route
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%94%E1%83%A0%E1%83%9A%E1%83%94%E1%83%9B%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%90%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%9D_%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A8%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (148)
+## Pages in this category (165)
 
 - [[Abhean]]
 - [[Abhean system]]
@@ -45,6 +55,23 @@ tags:
 - [[Castell system]]
 - [[Castell system - Legends|Castell system/Legends]]
 - [[Castell - Legends|Castell/Legends]]
+- [[Category - Axum system locations|Category:Axum system locations]]
+- [[Category - Azure system locations|Category:Azure system locations]]
+- [[Category - Besh Gorgon system locations|Category:Besh Gorgon system locations]]
+- [[Category - Brentaal system locations|Category:Brentaal system locations]]
+- [[Category - Centares system locations|Category:Centares system locations]]
+- [[Category - Chandrila system locations|Category:Chandrila system locations]]
+- [[Category - Chazwa system locations|Category:Chazwa system locations]]
+- [[Category - Corulus system locations|Category:Corulus system locations]]
+- [[Category - Coruscant system locations|Category:Coruscant system locations]]
+- [[Category - Esseles system locations|Category:Esseles system locations]]
+- [[Category - Lianna system locations|Category:Lianna system locations]]
+- [[Category - Makem system locations|Category:Makem system locations]]
+- [[Category - Ralltiir system locations|Category:Ralltiir system locations]]
+- [[Category - Rhinnal system locations|Category:Rhinnal system locations]]
+- [[Category - Roche system locations|Category:Roche system locations]]
+- [[Category - Taanab system locations|Category:Taanab system locations]]
+- [[Category - Tirahnn system locations|Category:Tirahnn system locations]]
 - [[Centares system]]
 - [[Centares system - Legends|Centares system/Legends]]
 - [[Chandrila system]]

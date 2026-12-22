@@ -1,15 +1,29 @@
 ---
 title: "Category:Galactic Empire science and engineering personnel"
+aliases:
+  - "Category:Galactic Empire science and engineering personnel"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Empire_science_and_engineering_personnel"
+revision: 13250821
+archived: 2026-12-21
+categories:
+  - "[[Category - Engineers]]"
+  - "[[Category - Personnel of the Galactic Empire]]"
+  - "[[Category - Scientists]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals working in the [[Galactic Empire - Legends|Galactic Empire's]] research and development programs.
 
-# Galactic Empire science and engineering personnel
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Personal_de_ciencia_e_ingenier%C3%ADa_del_Imperio_Gal%C3%A1ctico)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%94%E1%83%AA%E1%83%9C%E1%83%98%E1%83%94%E1%83%A0%E1%83%9D_%E1%83%93%E1%83%90_%E1%83%A1%E1%83%90%E1%83%98%E1%83%9C%E1%83%9F%E1%83%98%E1%83%9C%E1%83%A0%E1%83%9D_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk_bilim_ve_m%C3%BChendislik_personeli)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%92%D1%87%D0%B5%D0%BD%D1%96_%D1%82%D0%B0_%D1%96%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%B8_%D0%93%D0%B0%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D1%97_%D0%86%D0%BC%D0%BF%D0%B5%D1%80%D1%96%D1%97)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (159)
+## Pages in this category (163)
 
 - [[Aakhel Vaahn Deehn]]
 - [[Alessi Quon]]
@@ -23,6 +37,9 @@ tags:
 - [[Bolton Kek]]
 - [[Borborygmus Gog]]
 - [[Bors Teraud]]
+- [[Category - Advanced Weapons Research personnel|Category:Advanced Weapons Research personnel]]
+- [[Category - Tarkin Initiative personnel|Category:Tarkin Initiative personnel]]
+- [[Category - Technicians of the Galactic Empire|Category:Technicians of the Galactic Empire]]
 - [[Cornelius Evazan - Legends|Cornelius Evazan/Legends]]
 - [[CT-4646]]
 - [[Cuata]]
@@ -141,6 +158,7 @@ tags:
 - [[Tag Rogaren]]
 - [[Tare Sal]]
 - [[Tendau Nandon]]
+- [[Tiercan]]
 - [[Tol Sivron]]
 - [[Toss]]
 - [[Treun Lorn]]

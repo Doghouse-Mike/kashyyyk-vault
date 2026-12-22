@@ -1,11 +1,16 @@
 ---
 title: "Category:Ghelrar Consortium products"
+aliases:
+  - "Category:Ghelrar Consortium products"
+source: "https://starwars.fandom.com/wiki/Category:Ghelrar_Consortium_products"
+revision: 10732391
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ghelrar Consortium products
+This category is for products by the [[Ghelrar Consortium]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

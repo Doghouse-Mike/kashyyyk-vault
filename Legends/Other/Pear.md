@@ -3,8 +3,8 @@ title: "Pear"
 aliases:
   - "Pear-fruit"
 source: "https://starwars.fandom.com/wiki/Pear"
-revision: 15786571
-archived: 2026-12-02
+revision: 15904866
+archived: 2026-12-21
 categories:
   - "[[Category - Fruit classifications]]"
   - "[[Category - Legends articles]]"
@@ -16,6 +16,7 @@ A **pear**, or **pear-fruit**, was a type of [[Fruit - Legends|fruit]]. Variatio
 
 ## Appearances
 
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]* (Mentioned only)
 - *[[Scoundrel's Luck]]* (as pear-fruit)
 - [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]] (and [[Star Wars - Shadows of the Empire (unabridged audiobook)|unabridged audiobook]]) (Mentioned only)
 

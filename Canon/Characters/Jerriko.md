@@ -1,8 +1,8 @@
 ---
 title: "Jerriko"
 source: "https://starwars.fandom.com/wiki/Jerriko"
-revision: 15813890
-archived: 2026-12-02
+revision: 15902800
+archived: 2026-12-21
 categories:
   - "[[Category - Bureaucrats]]"
   - "[[Category - Canon articles]]"

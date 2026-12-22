@@ -1,8 +1,8 @@
 ---
 title: "Eho"
 source: "https://starwars.fandom.com/wiki/Eho"
-revision: 15322246
-archived: 2026-12-02
+revision: 15887418
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire senators]]"

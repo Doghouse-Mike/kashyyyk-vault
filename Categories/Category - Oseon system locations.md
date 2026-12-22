@@ -1,11 +1,22 @@
 ---
 title: "Category:Oseon system locations"
+aliases:
+  - "Category:Oseon system locations"
+source: "https://starwars.fandom.com/wiki/Category:Oseon_system_locations"
+revision: 15206040
+archived: 2026-12-22
+categories:
+  - "[[Category - Centrality locations]]"
+  - "[[Category - Locations along the Cadma Conduit]]"
+  - "[[Category - Locations along the Falko Run]]"
+  - "[[Category - Locations along the Oseon–Junkfort Station hyperlane]]"
+  - "[[Category - Locations along the Sanity Skip]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Oseon system locations
+[[Oseon system - Legends|Oseon system]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

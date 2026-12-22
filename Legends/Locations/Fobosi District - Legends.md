@@ -4,8 +4,8 @@ aliases:
   - "Fobosi District/Legends"
   - "Fobosi district"
 source: "https://starwars.fandom.com/wiki/Fobosi_District/Legends"
-revision: 15767181
-archived: 2026-12-02
+revision: 15889118
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscant districts]]"
   - "[[Category - Legends articles]]"
@@ -33,7 +33,7 @@ tags:
 > | Location | [[Coruscant - Legends\|Coruscant]][^HNN-49-1] |
 > | Points of interest | • [[Fobosi District Medcenter]][^HNN-54-2]<br>• [[Lodge of the Canted Circle]][^DP-3]<br>• [[University of Coruscant main campus]][^CatCW-4] |
 > | **Chronological and political information** | |
-> | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]]<br>• [[University of Coruscant - Legends\|University of Coruscant]][^CatCW-4]<br>• [[Order of the Canted Circle]] |
+> | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]]<br>• [[University of Coruscant - Legends\|University of Coruscant]][^CatCW-4]<br>• [[Order of the Canted Circle]][^DP-3] |
 
 The **Fobosi District** was a district on the planet [[Coruscant - Legends|Coruscant]] adjacent to [[The Works - Legends|The Works]].
 

@@ -3,10 +3,12 @@ title: "Battle of Coruscant (Sith war)"
 aliases:
   - "Battle of Coruscant (Great Hyperspace War)/Canon"
 source: "https://starwars.fandom.com/wiki/Battle_of_Coruscant_(Sith_war)"
-revision: 15873189
-archived: 2026-12-02
+revision: 15899078
+archived: 2026-12-21
 categories:
+  - "[[Category - Battles in 5000 BBY]]"
   - "[[Category - Battles of Coruscant]]"
+  - "[[Category - Battles of the Sith Wars]]"
   - "[[Category - Canon articles]]"
 counterpart: "[[Battle of Coruscant (Great Hyperspace War)]]"
 continuity: "Canon"
@@ -19,7 +21,7 @@ tags:
 > [!infobox|battle300] Battle of Coruscant
 > | | |
 > |---|---|
-> | Date | Between c. [[5000 BBY]][^GermanFanCite-1] |
+> | Date | c. [[5000 BBY]][^GermanFanCite-1] |
 > | Place | [[Coruscant]][^NoP-2] |
 > | Outcome | • [[Jedi]]/[[Galactic Republic]] victory[^NoP-2]<br>• The [[Sith]] are driven off Coruscant.[^NoP-2]<br>• The Jedi destroy the Sith [[Shrine in the Depths\|shrine]] on Coruscant.[^NoP-2] |
 

@@ -1,11 +1,29 @@
 ---
 title: "Category:Planets in the Inner Rim"
+aliases:
+  - "Category:Planets in the Inner Rim"
+source: "https://starwars.fandom.com/wiki/Category:Planets_in_the_Inner_Rim"
+revision: 15539612
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Inner Rim]]"
+  - "[[Category - Planets by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] located in the [[Inner Rim Territories|Inner Rim]].
 
-# Planets in the Inner Rim
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Planety_Vn%C4%9Bj%C5%A1%C3%ADho_okraje)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Planeten_des_Inneren_Randes)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_del_Borde_Interior)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Plan%C3%A8tes_de_la_Bordure_Int%C3%A9rieure)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Pianeti_dell%27Orlo_Esterno)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%98%E1%83%93%E1%83%90_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Planety_Wewn%C4%99trznych_Rubie%C5%BCy)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0%C3%A7_Halka_gezegenleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -38,7 +56,7 @@ tags:
 - [[Aria Prime]]
 - [[Arreyel]]
 - [[Asrat]]
-- [[Atapap I]]
+- [[Atapap One]]
 - [[Atzerri - Legends|Atzerri/Legends]]
 - [[Babbadod]]
 - [[Balith]]

@@ -1,11 +1,22 @@
 ---
 title: "Category:Nyriaan locations"
+aliases:
+  - "Category:Nyriaan locations"
+source: "https://starwars.fandom.com/wiki/Category:Nyriaan_locations"
+revision: 14928116
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Trans-Vulta sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Planet - Legends|planet]] [[Nyriaan - Legends|Nyriaan]].
 
-# Nyriaan locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Nyriaan)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

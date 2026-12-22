@@ -3,8 +3,8 @@ title: "Zak Arranda/Legends"
 aliases:
   - "Zak Arranda/Legends"
 source: "https://starwars.fandom.com/wiki/Zak_Arranda/Legends"
-revision: 15879318
-archived: 2026-12-03
+revision: 15886655
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaanians]]"
   - "[[Category - Force-sensitive clones]]"
@@ -93,6 +93,8 @@ While traveling through [[Hyperspace - Legends|hyperspace]] to [[S'krrr]], Zak m
 
 During a visit to the [[Tafanda Bay]] above [[Ithor - Legends|Ithor]], Tash talked Zak into sneaking onto the planet below for a game of [[Speed globe|speed globe]], only to have him ensnared by a [[Vesuvague tree|vesuvague tree]]; it took persuasion from [[Fandomar Nadon]] to free him from its vines. As the Arrandas, Hoole and Fandomar traveled to [[Mining Station Alpha]] field in search of [[Ethromite|ethromite]] for the *Shroud*, they were captured by [[High Inquisitor]] [[Jerec (Inquisitor)|Jerec]], who planned to release and use the monster [[Spore]] in his bid for the Imperial throne. Fandomar secretly sabotaged the station by blowing a whole in the station's [[Airlock - Legends|airlock]], causing Zak to be thrown into space. Tash was able to rescue him via [[Tractor beam - Legends|tractor beam]] of a [[Starfly]]. After crashing onto Ithor, Zak and Hoole's minds were hijacked by Spore, and Tash and Fandomar worked together to free them from the rogue organism's influence.[^Spore-10]
 
+Zak did not take too kindly at the idea of taking a cruise on the *[[Star of Empire]]* after meeting too many untrustworthy people. He was soon pacified when [[Captain - Legends|Captain]] [[Hajj]] allowed him access to the ship's new computer, [[Systems Infiltration Manager|SIM]]. Then both Arrandas were placed into a storage closet and left behind when someone sabotaged the *Star of Empire*, causing almost everyone to abandon ship and droids to turn on the stranded. Zak first suspected [[Dash Rendar - Legends|Dash Rendar]], having never liked him upon their meeting, but after the [[Mercenary - Legends|mercenary]] saved the siblings, [[Technician - Legends|technician]] [[Malik (Human)|Malik]] became the likelier suspect. That turned out to be only partly true, for when Zak "repaired" SIM, he had unwittingly unleashed the full power of an Imperial artificial intelligence, a monster that Malik tried to control. Borrowing [[Dejarik - Legends|dejarik]] wisdom from Hoole and a Jedi lesson Tash had found—"action through inaction"—Zak and the others decided to do nothing. This provoked SIM into opening the doors to the docking bay, thus giving Hoole a chance to reach the *Shroud* and cut a hole in the doors. Rendar crippled the *Star of Empire* with [[Proton torpedo - Legends|proton torpedoes]], and the *[[Outlander]]* and the *Shroud* parted ways.[^The-Doomsday-Ship-11]
+
 Both children turned out to be Force-sensitive and briefly encountered [[Jedi Master - Legends|Jedi Master]] [[Yoda - Legends|Yoda]] shortly before the [[Battle of Hoth - Legends|Battle of Hoth]].
 
 ### Later life
@@ -139,6 +141,7 @@ Both of the Arrandas received university training after the threat of the Empire
 [^The-Swarm-8]: *[[Galaxy of Fear - The Swarm|Galaxy of Fear: The Swarm]]*
 [^The-Brain-Spiders-9]: *[[Galaxy of Fear - The Brain Spiders|Galaxy of Fear: The Brain Spiders]]*
 [^Spore-10]: *[[Galaxy of Fear - Spore|Galaxy of Fear: Spore]]*
+[^The-Doomsday-Ship-11]: *[[Galaxy of Fear - The Doomsday Ship|Galaxy of Fear: The Doomsday Ship]]*
 
 In other languages
 

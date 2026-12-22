@@ -1,8 +1,8 @@
 ---
 title: "The Luck of Lando"
 source: "https://starwars.fandom.com/wiki/The_Luck_of_Lando"
-revision: 15706183
-archived: 2026-12-03
+revision: 15895902
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Comics that need plot summary]]"
@@ -69,7 +69,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Starship]]   - [[Cruiser]]     - [[Star Cruiser]]       - [[Heavy Star Cruiser]]       - [[MC-series star cruiser]]         - [[MC80 Star Cruiser]]           - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]]             - *[[Home One]]*   - [[Freighter]]     - [[Light freighter]]       - [[YT-series]]         - [[YT-1300 light freighter]]           - *[[Millennium Falcon]]*   - [[Starfighter]]     - [[G-1A starfighter]]       - *[[Mist Hunter]]* |
+| - [[Starship]]   - [[Cruiser]]     - [[Star Cruiser]]       - [[Heavy Star Cruiser]]       - [[MC-series star cruiser]]         - [[MC80 Star Cruiser]]           - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]]             - *[[Home One]]*   - [[Freighter]]     - [[Light freighter]]       - [[YT-series]]         - [[YT-1300 light freighter]]           - *[[Millennium Falcon]]*   - [[Starfighter]]     - [[G-1A heavy starfighter]]       - *[[Mist Hunter]]* |
 | --- |
 
 Weapons and technology

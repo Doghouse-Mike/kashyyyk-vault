@@ -1,8 +1,8 @@
 ---
 title: "Jaizen Suel"
 source: "https://starwars.fandom.com/wiki/Jaizen_Suel"
-revision: 14195333
-archived: 2026-12-02
+revision: 15890109
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Individuals of unidentified species]]"
@@ -42,6 +42,7 @@ Taking up the rank of [[Jedi General - Legends|General]] within the army, Suel s
 
 - *[[Starships of the Galaxy]]* (First mentioned)
 - *[[The New Essential Guide to Vehicles and Vessels]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 
 ## Notes and references
 

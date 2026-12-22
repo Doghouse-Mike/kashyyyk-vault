@@ -1,11 +1,15 @@
 ---
 title: "Category:Foils"
+aliases:
+  - "Category:Foils"
+source: "https://starwars.fandom.com/wiki/Category:Foils"
+revision: 15660406
+archived: 2026-12-21
+categories:
+  - "[[Category - Swords]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Foils
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

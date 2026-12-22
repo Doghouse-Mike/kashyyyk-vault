@@ -1,11 +1,17 @@
 ---
 title: "Category:Red Light Sector locations"
+aliases:
+  - "Category:Red Light Sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Red_Light_Sector_locations"
+revision: 6076180
+archived: 2026-12-22
+categories:
+  - "[[Category - Nar Shaddaa locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Red Light Sector locations
+Locations in the [[Red Light Sector (Nar Shaddaa)|Red Light Sector]] on [[Nar Shaddaa - Legends|Nar Shaddaa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

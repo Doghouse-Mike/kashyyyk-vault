@@ -1,8 +1,8 @@
 ---
 title: "Denjax Teppler's body double"
 source: "https://starwars.fandom.com/wiki/Denjax_Teppler's_body_double"
-revision: 14623301
-archived: 2026-12-02
+revision: 15892375
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -29,7 +29,7 @@ In [[40 ABY - Legends|40 ABY]],[^TERC-2] an individual served as a look-alike[^E
 
 ## Behind the scenes
 
-Denjax Teppler's body double was mentioned in [[Aaron Allston]]'s [[2007]] novel [[Legacy of the Force - Exile|*Exile*]], published as the fourth entry in the *[[Star Wars - Legacy of the Force|Star Wars: Legacy of the Force]]* series.[^Exile-1]
+Denjax Teppler's body double was first mentioned in [[Aaron Allston]]'s [[2007]] novel [[Legacy of the Force - Exile|*Exile*]], published as the fourth entry in the *[[Star Wars - Legacy of the Force|Star Wars: Legacy of the Force]]* series.[^Exile-1]
 
 ## Appearances
 

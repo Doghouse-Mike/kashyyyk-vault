@@ -1,8 +1,8 @@
 ---
 title: "Ryad"
 source: "https://starwars.fandom.com/wiki/Ryad"
-revision: 14054024
-archived: 2026-12-03
+revision: 15889195
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -37,6 +37,10 @@ tags:
 ## Appearances
 
 - *[[Star Wars - Starfighter Missions|Star Wars: Starfighter Missions]]* (First appearance)
+
+## Sources
+
+- *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[Galactic Empire Conversion Kit]] Card: ["Countess Ryad" — Cutthroat Politico — TIE/D Defender](https://xwing-miniatures-second-edition.fandom.com/wiki/Countess_Ryad) (First mentioned)
 
 ## Notes and references
 

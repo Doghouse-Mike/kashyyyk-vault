@@ -1,8 +1,8 @@
 ---
 title: "Swoop gang"
 source: "https://starwars.fandom.com/wiki/Swoop_gang"
-revision: 15219386
-archived: 2026-12-03
+revision: 15899763
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Stubs]]"
@@ -59,6 +59,7 @@ A **swoop gang** was a type of gang of individuals that presumably rode around o
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Pandilla_swoop)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%A6%E3%83%BC%E3%83%97%E3%83%BB%E3%82%AE%E3%83%A3%E3%83%B3%E3%82%B0)
 
 - Related categories:
-- Swoop gangs
+- [[Category - Swoop gangs|Swoop gangs]]

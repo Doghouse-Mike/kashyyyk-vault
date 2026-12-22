@@ -1,15 +1,28 @@
 ---
 title: "Category:Docking bays"
+aliases:
+  - "Category:Docking bays"
+source: "https://starwars.fandom.com/wiki/Category:Docking_bays"
+revision: 15491505
+archived: 2026-12-21
+categories:
+  - "[[Category - Structures]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is the category for [[Hangar|docking bays]].
 
-# Docking bays
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Dockbuchten)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Muelles_de_embarque)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%94%E1%83%9E%E1%83%98%E1%83%A0%E1%83%90%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:R%C4%B1ht%C4%B1m_peronlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (270)
+## Pages in this category (273)
 
 - [[567 East]]
 - [[A-13]]
@@ -42,6 +55,9 @@ tags:
 - [[Berth Two]]
 - [[Berth Y-27]]
 - [[Cargo Pad 119-Grek]]
+- [[Category - Coruscant docking facilities|Category:Coruscant docking facilities]]
+- [[Category - DS-1 Orbital Battle Station hangars and docking bays|Category:DS-1 Orbital Battle Station hangars and docking bays]]
+- [[Category - Mos Eisley hangars and docking bays|Category:Mos Eisley hangars and docking bays]]
 - [[Circumtore terminal and diplomatic reception area]]
 - [[Corporate Alliance landing field]]
 - [[Coruscant tower secret hangar]]

@@ -3,8 +3,8 @@ title: "Mon Mothma's Senate office"
 aliases:
   - "Mon Mothma's office"
 source: "https://starwars.fandom.com/wiki/Mon_Mothma's_Senate_office"
-revision: 15184052
-archived: 2026-12-02
+revision: 15890609
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscant rooms]]"
@@ -48,7 +48,7 @@ In [[22 BBY]],[^Queens-Hope-Date-4] Mothma spent hours in her office studying th
 
 In [[3 BBY]], [[Apprentice Legislator]], [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] of [[Alderaan]], visited Mothma's office with proof she had collected proof of the [[Galactic Empire]]'s cruelty against the planet of [[Chasmeene]].[^Princess-of-Alderaan-2] During the same year, Mothma met with the Senator [[Dasi Oran]], who represented the [[Planet|planet]] [[Ghorman]], in an effort to get support to to challenge the [[Emperor]] [[Darth Sidious|Palpatine's]] extension of the [[Public Order Resentencing Directive]]. Despite Mothma's previous support for the [[Ghorman (people)|Ghorman people]] Oran ultimately decided not to vote against the Emperor's extension fearing a backlash against his people.[^Ever-Been-to-Ghorman-5]
 
-However during the following year the Empire proceeded with a [[Suppression of Ghorman|campaign]] against the Ghormans, ultimately resulting in the [[Ghorman Massacre]] and the arrest of Senator Oran in [[2 BBY]]. Applaud by the genocide Mothma began work on a speech denouncing the massacre in her office. While she was writing the speech her aid, [[Erskin Semaj]] scanned the room for [[Listening device|listening devices]] and ultimately finding one planted by the [[Imperial Security Bureau]]. After smashing the device, Mothma left her office to practice her speech outside in the Imeperial Plaza while Semaj continued to scan for more devices. When she returned she had discovered that Semaj had been acting as an operative for [[Luthen Rael]] and rebel associate of Mothma's. After Semaj confirmed that he had finished sweeping for bugs, Mothma confronted him about his betrayal and dismissed him from her service. She later left the office to [[Escape from the Senate|deliver the speech]] and ultimately join the [[Alliance to Restore the Republic]] as it's public leader.[^Welcome-To-The-Rebellion-6]
+However during the following year the Empire proceeded with a [[Suppression of Ghorman|campaign]] against the Ghormans, ultimately resulting in the [[Ghorman Massacre]] and the arrest of Senator Oran in [[2 BBY]]. Appalled by the genocide, Mothma begins work on a speech denouncing the massacre, in her office. While she was writing the speech her aid, [[Erskin Semaj|Erskin Semaj ,]] scanned the room for [[Listening device|listening devices]] and ultimately found one, planted by the [[Imperial Security Bureau]]. After smashing the device, Mothma left her office to practice her speech outside in the Imperial Plaza while Semaj continued to scan for more devices. When she returned she had discovered that Semaj had been acting as an operative for [[Luthen Rael]] and rebel associate of Mothma's. After Semaj confirmed that he had finished sweeping for bugs, Mothma confronted him about his betrayal and dismissed him from her service. She later left the office to [[Escape from the Senate|deliver the speech]] and ultimately join the [[Alliance to Restore the Republic]] as it's public leader.[^Welcome-To-The-Rebellion-6]
 
 ## Behind the scenes
 

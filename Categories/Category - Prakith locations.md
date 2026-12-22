@@ -1,11 +1,22 @@
 ---
 title: "Category:Prakith locations"
+aliases:
+  - "Category:Prakith locations"
+source: "https://starwars.fandom.com/wiki/Category:Prakith_locations"
+revision: 14928179
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Prakith system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on [[Prakith - Legends|Prakith]].
 
-# Prakith locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Prakith)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

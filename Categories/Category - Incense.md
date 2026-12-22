@@ -1,11 +1,17 @@
 ---
 title: "Category:Incense"
+aliases:
+  - "Category:Incense"
+source: "https://starwars.fandom.com/wiki/Category:Incense"
+revision: 15619734
+archived: 2026-12-22
+categories:
+  - "[[Category - Drugs and medicine]]"
+  - "[[Category - Perfumes]]"
+kind: "Medicine"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Incense
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

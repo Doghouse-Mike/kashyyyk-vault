@@ -1,8 +1,8 @@
 ---
 title: "Colandrus"
 source: "https://starwars.fandom.com/wiki/Colandrus"
-revision: 15811091
-archived: 2026-12-02
+revision: 15897805
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic senators]]"
@@ -39,7 +39,7 @@ Hearing Palpatine—whom he did not recognize under the hood he was wearing—la
 
 ## Behind the scenes
 
-Colandrus first appeared in the comic [[Obi-Wan and Anakin 3|*Obi-Wan and Anakin* 3]] during a flashback.
+Colandrus first appeared in a flashback in the [[Obi-Wan and Anakin 3|third issue]] of *[[Star Wars - Obi-Wan and Anakin|Star Wars: Obi-Wan and Anakin]]*. The issue was written by [[Charles Soule]], illustrated by [[Marco Checchetto]], and published by [[Marvel Comics]][^Part-III-1] on [[March 23]], [[2016]].[^Marvel-3]
 
 ## Appearances
 
@@ -50,6 +50,7 @@ Colandrus first appeared in the comic [[Obi-Wan and Anakin 3|*Obi-Wan and Anakin
 
 [^Part-III-1]: [[Obi-Wan and Anakin 3|*Obi-Wan and Anakin* 3]]
 [^Comic-Announced-2]: [Exclusive: Jedi get spotlight in 'Star Wars: Obi-Wan & Anakin'](https://www.usatoday.com/story/life/movies/2015/10/10/exclusive-star-wars-obi-wan-anakin-comic-book/73726522) by Truitt, Brian on [*USA Today*](https://en.wikipedia.org/wiki/USA_Today) ([[October 10]], [[2015]]) ([backup link](https://web.archive.org/web/20200819065457/https://www.usatoday.com/story/life/movies/2015/10/10/exclusive-star-wars-obi-wan-anakin-comic-book/73726522))
+[^Marvel-3]: [Obi-Wan and Anakin (2016) #3](https://www.marvel.com/comics/issue/57732/obi-wan_and_anakin_2016_3) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20190213003441/https://www.marvel.com/comics/issue/57732/obi-wan_and_anakin_2016_3))
 
 In other languages
 

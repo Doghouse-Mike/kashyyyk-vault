@@ -1,11 +1,18 @@
 ---
 title: "Category:Fictional organizations"
+aliases:
+  - "Category:Fictional organizations"
+source: "https://starwars.fandom.com/wiki/Category:Fictional_organizations"
+revision: 14766742
+archived: 2026-12-21
+categories:
+  - "[[Category - Fiction]]"
+  - "[[Category - Organizations by type]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fictional organizations
+This category is for [[In-universe|in-universe]] fictional organizations.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

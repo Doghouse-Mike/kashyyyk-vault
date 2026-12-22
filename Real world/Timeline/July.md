@@ -3,8 +3,8 @@ title: "July"
 aliases:
   - "Jul"
 source: "https://starwars.fandom.com/wiki/July"
-revision: 15597831
-archived: 2026-12-02
+revision: 15895859
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -19,7 +19,7 @@ tags:
 - **Jul 1** – [[Brian George]] is born in 1962.
 - **Jul 1** – [[Adam Howden]] is born in 1983.
 - **Jul 1** – [[Kyle Soller]] is born in 1983.
-- **[[July 2|Jul 2]]** – [[Brock Peters]] is born in 1927.
+- **[[July 2|Jul 2]]** – [[Brock Peters]] is born in 1927.[^Brock-Peters-1]
 - **Jul 2** – [[Jasper Jacob]] is born in 1958
 - **[[July 3|Jul 3]]** – [[Anne Gerety]] is born in 1926.
 - **Jul 3** – [[Yeardley Smith]] is born in 1964.
@@ -45,13 +45,14 @@ tags:
 - **Jul 11** – [[Dhruv Chanchani]] is born in 1988.
 - **[[July 12|Jul 12]]** – [[Walter Murch]] is born in 1943.
 - **Jul 12** – [[Ben Burtt]] is born in 1948.
-- **Jul 12** – [[Phil Lord]] is born in 1975.
+- **Jul 12** – [[Phil Lord]] is born in 1975.[^Phil-Lord-2]
 - **Jul 12** – [[Omid Abtahi]] is born in 1979.
 - **[[July 13|Jul 13]]** – [[Jack Purvis]] is born in 1937.
 - **Jul 13** – [[Harrison Ford]] is born in 1942.
 - **Jul 13** – [[Roger Jackson]] is born in 1956.
 - **Jul 13** – [[Tom Kenny]] is born in 1962.
 - **Jul 13** – [[R.J. Palacio]] is born in 1963.
+- **Jul 13** – [[Ken Hiller]] dies in 2016.[^Ken-Hiller-3]
 - **Jul 13** – [[Grant Imahara]] dies in 2020.
 - **[[July 14|Jul 14]]** – [[Kristy Wright]] is born in 1978.
 - **Jul 14** – [[Phoebe Waller-Bridge]] is born in 1985.
@@ -217,6 +218,12 @@ tags:
 
 - **Jul 13** – [[Celebration Europe (2007)|Celebration Europe]] in 2007.
 - **Jul 22** – [[Polygon Pictures|Polygon Pictures, Inc.]] is founded in 1983.
+
+## Notes and references
+
+[^Brock-Peters-1]: [Brock Peters](https://www.britannica.com/biography/Brock-Peters) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260901015420/https://www.britannica.com/biography/Brock-Peters))
+[^Phil-Lord-2]: [Phil Lord Biography](https://www.tribute.ca/people/biography/phil-lord/31951/) on *[Tribute](https://en.wikipedia.org/wiki/Tribute_(magazine%29)* ([backup link](https://web.archive.org/web/20221228161216/https://www.tribute.ca/people/biography/phil-lord/31951/))
+[^Ken-Hiller-3]: [Ken Hiller](https://web.archive.org/web/20240220053029/https://www.harpermorrismemorialchapel.com/obituary/4240298) on Harper-Morris Memorial Chapel ([original page](https://www.harpermorrismemorialchapel.com/obituary/4240298) now obsolete)
 
 \
 

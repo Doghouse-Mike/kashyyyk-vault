@@ -1,16 +1,29 @@
 ---
 title: "Category:Star Wars Weekly issues"
+aliases:
+  - "Category:Star Wars Weekly issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Weekly_issues"
+revision: 14491643
+archived: 2026-12-22
+categories:
+  - "[[Category - Comic reprint magazine issues]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for issues of [[Star Wars (Marvel UK)|Marvel UK *Star Wars'*]] *[[Star Wars Weekly]]* series.
 
-# Star Wars Weekly issues
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Weekly_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (117)
+## Pages in this category (120)
 
+- [[Category - Star Wars Monthly issues|Category:Star Wars Monthly issues]]
+- [[Category - The Empire Strikes Back Monthly issues|Category:The Empire Strikes Back Monthly issues]]
+- [[Category - The Empire Strikes Back Weekly issues|Category:The Empire Strikes Back Weekly issues]]
 - [[Star Wars Weekly 1]]
 - [[Star Wars Weekly 10]]
 - [[Star Wars Weekly 100]]

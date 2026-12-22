@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of Imperial Task Force Vengeance"
+aliases:
+  - "Category:Battles of Imperial Task Force Vengeance"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Imperial_Task_Force_Vengeance"
+revision: 12233187
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Imperial Task Force Vengeance
+This category is for battles of [[Imperial Task Force Vengeance]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

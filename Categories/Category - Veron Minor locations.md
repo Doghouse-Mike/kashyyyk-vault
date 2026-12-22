@@ -1,11 +1,18 @@
 ---
 title: "Category:Veron Minor locations"
+aliases:
+  - "Category:Veron Minor locations"
+source: "https://starwars.fandom.com/wiki/Category:Veron_Minor_locations"
+revision: 15660266
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Veron Minor system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Veron Minor locations
+This category is for locations on the [[Planet - Legends|planet]] [[Veron Minor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,10 +1,11 @@
 ---
 title: "Larry Sheldon"
 source: "https://starwars.fandom.com/wiki/Larry_Sheldon"
-revision: 14235097
-archived: 2026-12-02
+revision: 15894284
+archived: 2026-12-21
 categories:
   - "[[Category - Star Tours production staff]]"
+  - "[[Category - Walt Disney Imagineers]]"
 kind: "People"
 tags:
   - fandom/starwars
@@ -16,7 +17,7 @@ tags:
 > | Occupation | Imagineer |
 > | Companies | [[The Walt Disney Company]] |
 
-**Larry Sheldon** was a [[The Walt Disney Company|Disney]] imagineer who worked on the original [[Star Tours - Legends|*Star Tours*]] ride at [[Disneyland]]. Sheldon joined fellow imagineer [[Lance Updyke]] in machining aluminum animatronic puppets of [[Captain - Legends|Captain]] [[RX-24 - Legends|Rex]], the [[Pilot droid - Legends|pilot droid]] and main character of the attraction, based on a foam sculpt created by [[Chris Runco]].[^SWI104-58-1]
+**Larry Sheldon** was a [[The Walt Disney Company|Disney]] Imagineer who worked on the original [[Star Tours - Legends|*Star Tours*]] ride at [[Disneyland]]. Sheldon joined fellow Imagineer [[Lance Updyke]] in machining aluminum animatronic puppets of [[Captain - Legends|Captain]] [[RX-24 - Legends|Rex]], the [[Pilot droid - Legends|pilot droid]] and main character of the attraction, based on a foam sculpt created by [[Chris Runco]].[^SWI104-58-1]
 
 ## Sources
 

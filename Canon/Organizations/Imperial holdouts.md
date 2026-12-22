@@ -3,8 +3,8 @@ title: "Imperial holdouts"
 aliases:
   - "Imperial remnants"
 source: "https://starwars.fandom.com/wiki/Imperial_holdouts"
-revision: 15813457
-archived: 2026-12-02
+revision: 15905411
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire]]"
@@ -236,7 +236,7 @@ On board the starship, Elsbeth and her rescuers [[Baylan Skoll]], [[Shin Hati]] 
 
 Thrawn's return sparked another bloody [[Campaign against Thrawn's forces|conflict]] in which his forces waged open warfare with the New Republic. The details of this campaign remained classified for decades, with historian Captain [[Beaumont Kin]] noting in his book *[[The Rise and Fall of the Galactic Empire]]* that many publications about it were actively suppressed. Fellow [[University of Coruscant]] historian [[Chalm Plesk]], embedded within the [[New Republic Defense Fleet]] at the time, wrote about the conflict in his book *[[The Last War Against the Galactic Empire - On Deployment with the New Republic Fleet|The Last War Against the Galactic Empire: On Deployment with the New Republic Fleet]]*, which was heavily censored.[^Rise-and-Fall-8]
 
-Despite the defeat of Thrawn, the conflict represented the tipping point in the balance of galactic power between neo-Republicanism and neo-Imperialism. Nonetheless, the conflict would be remembered as the "last" war against the Empire, as seen in Plesk's title.[^Rise-and-Fall-8] The New Republic pushed forward in a complacent manner. Leia Organa cautioned against complacency[^Free-Fall-45] in [[19 ABY]][^Timelines-2] by urging the New Republic to oppose "evil" wherever it appeared, no matter what damage they had suffered in past wars.[^Free-Fall-45]
+Despite the defeat of Thrawn, the conflict represented the tipping point in the balance of galactic power between neo-Republicanism and neo-Imperialism. The Imperial Remnant was not entirely defeated, and the Imperial idealogy remained alive. Nonetheless, the conflict would be remembered as the "last" war against the Empire, as seen in Plesk's title.[^Rise-and-Fall-8] The New Republic pushed forward in a complacent manner[^Free-Fall-45] and entered into a period of peace that, seemingly, was unmarried by Imperial warlords nor Imperial remnants.[^StarPilots-46] Leia Organa cautioned against complacency[^Free-Fall-45] in [[19 ABY]][^Timelines-2] by urging the New Republic to oppose "evil" wherever it appeared, no matter what damage they had suffered in past wars.[^Free-Fall-45]
 
 ### First Order's origins
 
@@ -252,9 +252,9 @@ Despite the defeat of Thrawn, the conflict represented the tipping point in the 
 
 The First Order origins laid in the once fractured Imperial holdouts in the Unknown Regions.
 
-While Imperial forces were in tatters and had fled across deep space[^211-Launchpad-47] by [[21 ABY]],[^21-ABY-Date-48] an [[Unknown Regions Imperial remnant|Imperial remnant]] persisted in the Unknown Regions and had formed a new command structure by that year. However, at that time, that new command was still forming, existing in a skeletal and obscure state. Indeed, the remnant forces in the Unknown Regions existed as scattered hideouts at that moment. The [[Corporate Sector Authority]] also secretly entered into an alliance with this remnant and funded it, but [[Enric Pryde]]—who would be dispatched to the CSA under the codename "Steadfast"—knew the CSA would be willing to abandon the remnant in the name of its bottom line.[^Shadow-of-the-Sith-49]
+While Imperial forces were in tatters and had fled across deep space[^211-Launchpad-48] by [[21 ABY]],[^21-ABY-Date-49] an [[Unknown Regions Imperial remnant|Imperial remnant]] persisted in the Unknown Regions and had formed a new command structure by that year. However, at that time, that new command was still forming, existing in a skeletal and obscure state. Indeed, the remnant forces in the Unknown Regions existed as scattered hideouts at that moment. The [[Corporate Sector Authority]] also secretly entered into an alliance with this remnant and funded it, but [[Enric Pryde]]—who would be dispatched to the CSA under the codename "Steadfast"—knew the CSA would be willing to abandon the remnant in the name of its bottom line.[^Shadow-of-the-Sith-50]
 
-The [[First Order]] origins were laid in 21 ABY[^Timelines-2] by the Unknown Regions remnant,[^Battles-10] with Pryde becoming one of the regime's members. Pryde also became a servant for the resurrected Emperor Palpatine and the [[Sith Eternal]] within the First Order again.[^TROS-Expanded-50] Festering Imperial holdouts were also brought into the First Order, blooming as part of the new regime.[^231History-51]
+The [[First Order]] origins were laid in 21 ABY[^Timelines-2] by the Unknown Regions remnant,[^Battles-10] with Pryde becoming one of the regime's members. Pryde also became a servant for the resurrected Emperor Palpatine and the [[Sith Eternal]] within the First Order again.[^TROS-Expanded-51] Festering Imperial holdouts were also brought into the First Order, blooming as part of the new regime.[^231History-52] The New Republic slowly but surely became aware of the growing First Order but regarded it with disinterest[^Rise-and-Fall-8] and underestimated its power.[^BTA-53] Indeed, various [[Senator|senators]] were uneager to begin a new galactic war and, thus, allowed the build up of the First Order without intervening.[^Rise-and-Fall-8]
 
 ## Behind the scenes
 
@@ -263,9 +263,9 @@ The [[First Order]] origins were laid in 21 ABY[^Timelines-2] by the Unknown Reg
 > ―[[Dave Filoni]] in an interview with Vanity fair
 >
 
-The Imperial Remnant first appeared in the [[2015]] novel "[[Lost Stars]]" that was released on [[September 15]], 2015.[^Disney-53] However the term "Imperial remnant" didn't officially enter *[[Star Wars]]* [[Canon|canon]] until the [[Shattered Empire 3|third issue]] of the four-issue comic miniseries *[[Star Wars - Shattered Empire|Star Wars: Shattered Empire]]* that was released on [[October 14]], 2015.[^Marvel-54]
+The Imperial Remnant first appeared in the [[2015]] novel "[[Lost Stars]]" that was released on [[September 15]], 2015.[^Disney-55] However the term "Imperial remnant" didn't officially enter *[[Star Wars]]* [[Canon|canon]] until the [[Shattered Empire 3|third issue]] of the four-issue comic miniseries *[[Star Wars - Shattered Empire|Star Wars: Shattered Empire]]* that was released on [[October 14]], 2015.[^Marvel-56]
 
-In *[[Star Wars Legends]]* the [[Imperial Remnant]] first appearance in the [[1996]] novel *[[Before the Storm]]*, the first book in [[Star Wars - The Black Fleet Crisis|*the Black Fleet Crisis*]] trilogy.[^BTS-55] Eventually the Imperial Remnant would be led by [[Gilad Pellaeon - Legends|Gilad Pellaeon]] until he was [[Death|killed]] by [[Tahiri Veila]] in the [[Second Battle of Fondor]].[^Revelation-56]
+In *[[Star Wars Legends]]* the [[Imperial Remnant]] first appearance in the [[1996]] novel *[[Before the Storm]]*, the first book in [[Star Wars - The Black Fleet Crisis|*the Black Fleet Crisis*]] trilogy.[^BTS-57] Eventually the Imperial Remnant would be led by [[Gilad Pellaeon - Legends|Gilad Pellaeon]] until he was [[Death|killed]] by [[Tahiri Veila]] in the [[Second Battle of Fondor]].[^Revelation-58]
 
 ## Appearances
 
@@ -349,17 +349,19 @@ In *[[Star Wars Legends]]* the [[Imperial Remnant]] first appearance in the [[19
 [^Part-2-43]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Two - Toil and Trouble|Part Two: Toil and Trouble]]"
 [^Part-1-44]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part One - Master and Apprentice|Part One: Master and Apprentice]]"
 [^Free-Fall-45]: *[[Poe Dameron - Free Fall|Poe Dameron: Free Fall]]*
-[^Poe-2-46]: [[Poe Dameron 2|*Poe Dameron* 2]]
-[^211-Launchpad-47]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 211|*Star Wars Insider* 211]]
-[^21-ABY-Date-48]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Shadow of the Sith]]* to [[21 ABY]].
-[^Shadow-of-the-Sith-49]: *[[Shadow of the Sith]]*
-[^TROS-Expanded-50]: *[[Star Wars - The Rise of Skywalker - Expanded Edition|Star Wars: The Rise of Skywalker: Expanded Edition]]*
-[^231History-51]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Writing History]]" — [[Star Wars Insider 231|*Star Wars Insider* 231]]
-[^VF-Interview-52]: ['Star Wars': The Rebellion Will Be Televised](https://www.vanityfair.com/hollywood/2022/05/star-wars-cover-the-rebellion-will-be-televised) by Anthony Breznican on [*Vanity Fair*](https://en.wikipedia.org/wiki/Vanity_Fair_(magazine%29) ([[November 21]], [[2023]]) ([backup link](https://web.archive.org/web/20231121203428/https://www.vanityfair.com/hollywood/2022/05/star-wars-cover-the-rebellion-will-be-televised))
-[^Disney-53]: [Lost Stars](https://books.disney.com/book/lost-stars) on [Disney Publishing Worldwide](https://en.wikipedia.org/wiki/Disney_Publishing_Worldwide)'s [official website](https://books.disney.com) ([backup link](https://web.archive.org/web/20170510192603/https://books.disney.com/book/lost-stars))
-[^Marvel-54]: [Journey To Star Wars: The Force Awakens - Shattered Empire (2015) #3](https://www.marvel.com/comics/issue/52681/journey_to_star_wars_the_force_awakens_-_shattered_empire_2015_3) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180308063453/https://www.marvel.com/comics/issue/52681/journey_to_star_wars_the_force_awakens_-_shattered_empire_2015_3))
-[^BTS-55]: *[[Before the Storm]]*
-[^Revelation-56]: *[[Legacy of the Force - Revelation|Legacy of the Force: Revelation]]* |
+[^StarPilots-46]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^Poe-2-47]: [[Poe Dameron 2|*Poe Dameron* 2]]
+[^211-Launchpad-48]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 211|*Star Wars Insider* 211]]
+[^21-ABY-Date-49]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Shadow of the Sith]]* to [[21 ABY]].
+[^Shadow-of-the-Sith-50]: *[[Shadow of the Sith]]*
+[^TROS-Expanded-51]: *[[Star Wars - The Rise of Skywalker - Expanded Edition|Star Wars: The Rise of Skywalker: Expanded Edition]]*
+[^231History-52]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Writing History]]" — [[Star Wars Insider 231|*Star Wars Insider* 231]]
+[^BTA-53]: *[[Before the Awakening]]*
+[^VF-Interview-54]: ['Star Wars': The Rebellion Will Be Televised](https://www.vanityfair.com/hollywood/2022/05/star-wars-cover-the-rebellion-will-be-televised) by Anthony Breznican on [*Vanity Fair*](https://en.wikipedia.org/wiki/Vanity_Fair_(magazine%29) ([[November 21]], [[2023]]) ([backup link](https://web.archive.org/web/20231121203428/https://www.vanityfair.com/hollywood/2022/05/star-wars-cover-the-rebellion-will-be-televised))
+[^Disney-55]: [Lost Stars](https://books.disney.com/book/lost-stars) on [Disney Publishing Worldwide](https://en.wikipedia.org/wiki/Disney_Publishing_Worldwide)'s [official website](https://books.disney.com) ([backup link](https://web.archive.org/web/20170510192603/https://books.disney.com/book/lost-stars))
+[^Marvel-56]: [Journey To Star Wars: The Force Awakens - Shattered Empire (2015) #3](https://www.marvel.com/comics/issue/52681/journey_to_star_wars_the_force_awakens_-_shattered_empire_2015_3) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180308063453/https://www.marvel.com/comics/issue/52681/journey_to_star_wars_the_force_awakens_-_shattered_empire_2015_3))
+[^BTS-57]: *[[Before the Storm]]*
+[^Revelation-58]: *[[Legacy of the Force - Revelation|Legacy of the Force: Revelation]]* |
 | --- |
 
 In other languages
@@ -370,4 +372,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/%C4%B0mparatorluk_Kal%C4%B1nt%C4%B1lar%C4%B1)
 
 - Related categories:
-- Imperial holdouts
+- [[Category - Imperial holdouts|Imperial holdouts]]

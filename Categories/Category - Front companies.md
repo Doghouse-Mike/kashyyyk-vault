@@ -1,15 +1,25 @@
 ---
 title: "Category:Front companies"
+aliases:
+  - "Category:Front companies"
+source: "https://starwars.fandom.com/wiki/Category:Front_companies"
+revision: 12275892
+archived: 2026-12-21
+categories:
+  - "[[Category - Companies by type]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is a category for **front companies**.
 
-# Front companies
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Paravan_%C5%9Firketler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (52)
+## Pages in this category (54)
 
 - [[Aqualis Food Conglomerate]]
 - [[B. J. Rordan's Collectables]]
@@ -21,6 +31,8 @@ tags:
 - [[Bumani Exchange Corporation]]
 - [[Callia's]]
 - [[Caravan (organization)]]
+- [[Category - Black Sun companies|Category:Black Sun companies]]
+- [[Category - Tenloss Syndicate companies|Category:Tenloss Syndicate companies]]
 - [[Ccalras Corporation]]
 - [[Celanon Finance]]
 - [[ConJob's Trifles]]

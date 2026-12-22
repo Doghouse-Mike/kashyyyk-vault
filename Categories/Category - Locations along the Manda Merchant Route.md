@@ -1,20 +1,33 @@
 ---
 title: "Category:Locations along the Manda Merchant Route"
+aliases:
+  - "Category:Locations along the Manda Merchant Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Manda_Merchant_Route"
+revision: 15496498
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Locations along the Manda Merchant Route
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%9D_%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A8%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (38)
 
 - [[Boranda system - Legends|Boranda system/Legends]]
 - [[Boranda - Legends|Boranda/Legends]]
 - [[Both system]]
 - [[Bothawui system]]
+- [[Category - Bothawui system locations|Category:Bothawui system locations]]
+- [[Category - Kothlis system locations|Category:Kothlis system locations]]
+- [[Category - Manda system locations|Category:Manda system locations]]
+- [[Category - Scarif system locations|Category:Scarif system locations]]
+- [[Category - Ukio system locations|Category:Ukio system locations]]
 - [[Dennaskar]]
 - [[Dennaskar system - Legends|Dennaskar system/Legends]]
 - [[Hishyim]]

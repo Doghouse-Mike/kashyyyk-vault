@@ -1,11 +1,16 @@
 ---
 title: "Category:Weapon stores"
+aliases:
+  - "Category:Weapon stores"
+source: "https://starwars.fandom.com/wiki/Category:Weapon_stores"
+revision: 9342570
+archived: 2026-12-22
+categories:
+  - "[[Category - Businesses]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Weapon stores
+Weapon stores.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

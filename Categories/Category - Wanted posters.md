@@ -1,11 +1,15 @@
 ---
 title: "Category:Wanted posters"
+aliases:
+  - "Category:Wanted posters"
+source: "https://starwars.fandom.com/wiki/Category:Wanted_posters"
+revision: 12064138
+archived: 2026-12-22
+categories:
+  - "[[Category - Paintings and posters]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wanted posters
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,26 @@
 ---
 title: "Category:Redeemed Jedi"
+aliases:
+  - "Category:Redeemed Jedi"
+source: "https://starwars.fandom.com/wiki/Category:Redeemed_Jedi"
+revision: 15836093
+archived: 2026-12-22
+categories:
+  - "[[Category - Fallen Jedi]]"
+  - "[[Category - Jedi individuals]]"
+  - "[[Category - Redeemed Force-sensitives]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jedi]] who fell into the [[Dark side of the Force|dark side of the Force]] but later returned to the [[Light side of the Force|light side]].
 
-# Redeemed Jedi
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Erl%C3%B6ste_Jedi)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Jedi_repentis)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%90%E1%83%9C%E1%83%98%E1%83%94_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Islah_edilmi%C5%9F_Jedi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,11 @@
 ---
 title: "Bal-Cobor Sampurn"
 source: "https://starwars.fandom.com/wiki/Bal-Cobor_Sampurn"
-revision: 15260139
-archived: 2026-12-02
+revision: 15897821
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Galactic Republic senators]]"
+  - "[[Category - Galactic Republic senators during the High Republic Era]]"
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"

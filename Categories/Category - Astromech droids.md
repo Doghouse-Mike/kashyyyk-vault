@@ -1,15 +1,30 @@
 ---
 title: "Category:Astromech droids"
+aliases:
+  - "Category:Astromech droids"
+source: "https://starwars.fandom.com/wiki/Category:Astromech_droids"
+revision: 14125633
+archived: 2026-12-21
+categories:
+  - "[[Category - Maintenance droids (class two)]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Astromech droids
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Astromechdroiden)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Droides_astromec%C3%A1nicos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%94%E1%83%A5%E1%83%90%E1%83%9C%E1%83%98%E1%83%99%E1%83%9D%E1%83%A1%E1%83%98_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Astromech_Droids)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%A2%E3%82%B9%E3%83%88%E3%83%AD%E3%83%A1%E3%82%AF%E3%83%BB%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E3%81%AE%E5%80%8B%E4%BD%93)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Dr%C3%B3ides_astromec%C3%A2nicos)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Astromekaniikkadroidit)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Astromekanik_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (174)
+## Pages in this category (191)
 
 - [[08-RD]]
 - [[2J-4DPR]]
@@ -45,6 +60,22 @@ tags:
 - [[C-9]]
 - [[C2-B5]]
 - [[C6R-R3]]
+- [[Category - A-LT Utility Droids|Category:A-LT Utility Droids]]
+- [[Category - BB-series astromech droids|Category:BB-series astromech droids]]
+- [[Category - C-series astromech droids|Category:C-series astromech droids]]
+- [[Category - GT astromech droids|Category:GT astromech droids]]
+- [[Category - K-series droids|Category:K-series droids]]
+- [[Category - LE-series droids|Category:LE-series droids]]
+- [[Category - Lothal astromech droids|Category:Lothal astromech droids]]
+- [[Category - Miniature astromech droids|Category:Miniature astromech droids]]
+- [[Category - P2-series astromech droids|Category:P2-series astromech droids]]
+- [[Category - Q9-series astromech droids|Category:Q9-series astromech droids]]
+- [[Category - R-series astromech droids|Category:R-series astromech droids]]
+- [[Category - SK series droids|Category:SK series droids]]
+- [[Category - T7-series astromech droids|Category:T7-series astromech droids]]
+- [[Category - U5 astromech droids|Category:U5 astromech droids]]
+- [[Category - V6-series pilot droids|Category:V6-series pilot droids]]
+- [[Category - X2-C3 Imperial astromechs|Category:X2-C3 Imperial astromechs]]
 - [[CB-9]]
 - [[CT-R3C]]
 - [[Cutie]]
@@ -176,6 +207,7 @@ tags:
 - [[Unidentified astromech droid (Shogun)]]
 - [[Unidentified astromech droid (Trevura)]]
 - [[Unidentified droid (Branth)]]
+- [[Unidentified maintenance droid (Odessen)]]
 - [[UV-002]]
 - [[V8-R]]
 - [[VT-211]]

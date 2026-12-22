@@ -3,8 +3,8 @@ title: "Hays Minor"
 aliases:
   - "Haysian"
 source: "https://starwars.fandom.com/wiki/Hays_Minor"
-revision: 15814464
-archived: 2026-12-02
+revision: 15892150
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - First Order planets]]"
@@ -65,7 +65,7 @@ tags:
 > | Other species | [[Human\|Humans]][^Age-of-Resistance-5] |
 > | Demonym | Haysian[^Cobalt-Squadron-3] |
 > | Major cities | • [[Orwan Port]][^Bomber-Command-1]<br>• [[Sebris Alpha]][^Bomber-Command-1]<br>• [[Sebris Beta]][^Bomber-Command-1]<br>• [[Sebris Gamma]][^Bomber-Command-1] |
-> | Major exports | [[Crystal\|Crystalline]] [[Ore\|ore]][^Bomber-Command-1]<br>[[Haysian smelt]] |
+> | Major exports | • [[Crystal\|Crystalline]] [[Ore\|ore]][^Bomber-Command-1]<br>• [[Haysian smelt]] |
 > | Affiliation | [[First Order]][^Cobalt-Squadron-3] |
 
 **Hays Minor** was a [[Planet|planet]] in the [[Otomok system]] that was the [[Homeworld|homeworld]] of [[Rose Tico|Rose]] and [[Paige Tico]].[^Cobalt-Squadron-3] Prior to the pair joining the [[Resistance]], the [[First Order]] used the world to test weapons after stripping it of its [[Haysian smelt]] and also stole [[Youngling|children]] to become [[First Order stormtrooper|stormtroopers]].[^TLJVD-6] After the First Order's arrival, the once quiet and unspoiled planet became dark and polluted.[^Age-of-Resistance-5]
@@ -126,4 +126,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Hays_Minor)
 
 - Related categories:
-- Hays Minor locations
+- [[Category - Hays Minor locations|Hays Minor locations]]

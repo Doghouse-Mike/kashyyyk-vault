@@ -3,8 +3,8 @@ title: "Ea/Legends"
 aliases:
   - "Ea/Legends"
 source: "https://starwars.fandom.com/wiki/Ea/Legends"
-revision: 15765691
-archived: 2026-12-02
+revision: 15904993
+archived: 2026-12-21
 categories:
   - "[[Category - Geonosis system locations]]"
   - "[[Category - Legends articles]]"
@@ -39,6 +39,7 @@ tags:
 ## Appearances
 
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] (First appearance)
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
 
 ## Sources
 

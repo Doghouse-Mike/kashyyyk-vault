@@ -1,11 +1,22 @@
 ---
 title: "Category:Battles of Ziost"
+aliases:
+  - "Category:Battles of Ziost"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Ziost"
+revision: 11559479
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Sith Worlds]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles, missions, conflicts, etc. on or around [[Ziost - Legends|Ziost]].
 
-# Battles of Ziost
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ziost_sava%C5%9Flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

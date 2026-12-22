@@ -1,11 +1,22 @@
 ---
 title: "Category:Grassland and plains creatures"
+aliases:
+  - "Category:Grassland and plains creatures"
+source: "https://starwars.fandom.com/wiki/Category:Grassland_and_plains_creatures"
+revision: 12800160
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by habitat]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Creatures native to grasslands and plains.
 
-# Grassland and plains creatures
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Category:Criaturas_de_praderas_y_llanuras)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%93%E1%83%94%E1%83%9A%E1%83%9D%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%93%E1%83%90_%E1%83%93%E1%83%90%E1%83%91%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

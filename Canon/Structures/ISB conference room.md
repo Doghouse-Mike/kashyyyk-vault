@@ -4,8 +4,8 @@ aliases:
   - "ISB conference chamber"
   - "ISB meeting chamber"
 source: "https://starwars.fandom.com/wiki/ISB_conference_room"
-revision: 15711580
-archived: 2026-12-02
+revision: 15906114
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscant rooms]]"
@@ -47,7 +47,7 @@ In [[5 BBY]],[^Date-6] [[Major]] [[Lio Partagaz|Partagaz]] used this chamber to 
 
 Major Partagaz leads an Imperial Security Bureau meeting
 
-Following the [[Ferrix]] [[Ambush on Ferrix|incident]], Supervisor [[Blevin]] reported the disaster to the forum and was instructed to investigate, annexing the [[Consolidated Holdings of Preox-Morlana Corporation|Preox-Morlana]] sector to the [[Galactic Empire]].[^Aldhani-2] Similarly, after the [[Aldhani heist|heist]] on the [[Aldhani dam]], Colonel [[Wullf Yularen|Yularen]] reported the implementation of the [[Public Order Resentencing Directive]] to the supervisors' forum, making a speech regarding the Bureau's intention to strengthen Imperial security around all sectors.[^Announcement-5]
+Following the [[Ambush on Ferrix|Incident on]] [[Ferrix]], Supervisor [[Blevin]] reported the disastrous ambush to the forum and was instructed to investigate, annexing the [[Consolidated Holdings of Preox-Morlana Corporation|Preox-Morlana]] sector to the [[Galactic Empire]].[^Aldhani-2] Similarly, after the [[Aldhani heist|heist]] on the [[Aldhani dam]], Colonel [[Wullf Yularen|Yularen]] reported the implementation of the [[Public Order Resentencing Directive]] to the supervisors' forum, making a speech regarding the Bureau's intention to strengthen Imperial security around all sectors.[^Announcement-5]
 
 Following [[Syril Karn]]'s persistent reports regarding Cassian Andor and the subsequent discovery of his involvement in the Aldhani heist by supervisor Meero, a board of officers including Colonel Yularen was again assembled in the chamber. There, the Colonel was presented with the recovered [[Imperial N-S9 Starpath Unit|Starpath]] unit from [[Ferrix]] and briefed on the intelligence collected on Andor and his rebel connection, the [[Luthen Rael|Axis]].[^Narkina-5-episode--7]
 

@@ -1,8 +1,8 @@
 ---
 title: "Chemish Runazha"
 source: "https://starwars.fandom.com/wiki/Chemish_Runazha"
-revision: 15754319
-archived: 2026-12-02
+revision: 15904924
+archived: 2026-12-21
 categories:
   - "[[Category - 4040s members]]"
   - "[[Category - Canon articles]]"
@@ -28,7 +28,7 @@ tags:
 > | **Biographical information** | |
 > | Homeworld | [[Coruscant]][^MOF-1] |
 > | **Descriptive information** | |
-> | Species | [[Human]][^MOF-1] |
+> | Species | [[Human]] ([[Coruscanti]])[^MOF-1] |
 > | Gender | [[Gender\|Non-binary]][^Freed-2] |
 > | Pronouns | They/them[^MOF-1] |
 > | Eye color | [[Color\|Green]][^MOF-1] |
@@ -39,10 +39,16 @@ tags:
 > | Partner(s) | • Chemish Runazha's girlfriend[^Edge-of-the-Abyss-3]<br>• [[Fennro Drogan]][^Edge-of-the-Abyss-3] |
 > | Sibling(s) | [[Homish]][^MOF-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Galactic Empire]][^MOF-1]<br>• [[Imperial Intelligence]][^MOF-1]<br>• [[Imperial Security Bureau]][^Edge-of-the-Abyss-3]<br>• "[[4040s]]"[^MOF-1] |
+> | Affiliation(s) | • [[Galactic Empire]][^MOF-1]<br>• [[Imperial Intelligence]][^MOF-1]<br>• [[Imperial Security Bureau]][^Edge-of-the-Abyss-3]<br>• "[[4040s]]"[^MOF-1]<br>• [[Bail Organa's resistance movement]][^Edge-of-the-Abyss-3] |
 > | Masters | [[Haki Zeophrine]][^MOF-1] |
 
 **Chemish Runazha** was a[^MOF-1] [[Gender|non-binary]][^Freed-2] individual who served within the [[Galactic Empire]]'s [[Imperial Intelligence]] during the early [[Imperial Era|reign]] of the Empire. They were apprenticed to the [[Heptooinian]] [[Gender|woman]] [[Haki Zeophrine]].[^MOF-1]
+
+## Biography
+
+### Early life
+
+Chemish was born on [[Coruscant]] to a [[Chemish Runazha's mother|mother]] and a father. They also had an older brother [[Homish]].
 
 ## Behind the scenes
 

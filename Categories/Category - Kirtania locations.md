@@ -1,11 +1,18 @@
 ---
 title: "Category:Kirtania locations"
+aliases:
+  - "Category:Kirtania locations"
+source: "https://starwars.fandom.com/wiki/Category:Kirtania_locations"
+revision: 14927978
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Nembus sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kirtania locations
+For all locations on the [[Planet - Legends|planet]] [[Kirtania]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Voss commandos"
+aliases:
+  - "Category:Voss commandos"
+source: "https://starwars.fandom.com/wiki/Category:Voss_commandos"
+revision: 5324190
+archived: 2026-12-22
+categories:
+  - "[[Category - Soldiers]]"
+  - "[[Category - Voss]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Voss commandos
+Members of the [[Voss commandos]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

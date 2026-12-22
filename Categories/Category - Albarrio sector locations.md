@@ -1,15 +1,28 @@
 ---
 title: "Category:Albarrio sector locations"
+aliases:
+  - "Category:Albarrio sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Albarrio_sector_locations"
+revision: 15019958
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - New Territories locations]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Albarrio sector]].
 
-# Albarrio sector locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9A%E1%83%91%E1%83%90%E1%83%A0%E1%83%98%E1%83%9D%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Albarrio_sekt%C3%B6r%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (52)
+## Pages in this category (57)
 
 - [[Albarrio system]]
 - [[Albarrio system - Legends|Albarrio system/Legends]]
@@ -25,6 +38,11 @@ tags:
 - [[Bar Neth system]]
 - [[Bar Neth system - Legends|Bar Neth system/Legends]]
 - [[Carl Hodgesville Dude Ranch]]
+- [[Category - Anthan system locations|Category:Anthan system locations]]
+- [[Category - Morishim locations|Category:Morishim locations]]
+- [[Category - Mygeeto system locations|Category:Mygeeto system locations]]
+- [[Category - Scipio locations|Category:Scipio locations]]
+- [[Category - Son-tuul locations|Category:Son-tuul locations]]
 - [[Dibrook]]
 - [[Dibrook Space Station]]
 - [[Dibrook system]]

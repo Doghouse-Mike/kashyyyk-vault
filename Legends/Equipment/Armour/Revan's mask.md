@@ -3,8 +3,8 @@ title: "Revan's mask"
 aliases:
   - "Revan's helmet"
 source: "https://starwars.fandom.com/wiki/Revan's_mask"
-revision: 15790467
-archived: 2026-12-03
+revision: 15894103
+archived: 2026-12-21
 categories:
   - "[[Category - Jedi artifacts]]"
   - "[[Category - Legends articles]]"
@@ -117,7 +117,7 @@ Revan's mask was featured on [[Hasbro]]'s action figure of Darth Revan in the th
 
 - [[Knights of the Old Republic 42|*Knights of the Old Republic* 42]]
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance) (In flashback(s))
-- *[[Star Wars - Knights of the Old Republic – Remake|Star Wars: Knights of the Old Republic – Remake]]*
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[The Old Republic - Revan|The Old Republic: Revan]]* (and [[The Old Republic - Revan (audiobook)|audiobook]])
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Vision to Meetra Surik)
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*

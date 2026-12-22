@@ -1,8 +1,8 @@
 ---
 title: "Wullffwarro's Auzituck anti-slaver gunship"
 source: "https://starwars.fandom.com/wiki/Wullffwarro's_Auzituck_anti-slaver_gunship"
-revision: 15725092
-archived: 2026-12-03
+revision: 15896050
+archived: 2026-12-21
 categories:
   - "[[Category - Auzituck anti-slaver gunships]]"
   - "[[Category - Canon articles]]"
@@ -71,9 +71,13 @@ In [[3 BBY]], Wullffwarro used the gunship to help [[Mission to Oliu|rescue]] hi
 
 ## Appearances
 
+- ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars Rebels]]* — "[[Star Wars Rebels - Spark of Rebellion|Spark of Rebellion]]" (First appearance)
+- *[[The Rebellion Begins]]*
 - ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800)
 
-   "[[A Time to Survive]]" — [[Star Wars Rebels Magazine 27|*Star Wars Rebels Magazine* 27]] (First appearance)
+   "[[A Time to Survive]]" — [[Star Wars Rebels Magazine 27|*Star Wars Rebels Magazine* 27]]
 
 ## Sources
 

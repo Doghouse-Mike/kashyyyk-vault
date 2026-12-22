@@ -1,8 +1,8 @@
 ---
 title: "No Disintegrations (Fantasy Flight Games)"
 source: "https://starwars.fandom.com/wiki/No_Disintegrations_(Fantasy_Flight_Games)"
-revision: 15561948
-archived: 2026-12-02
+revision: 15895906
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Canon media]]"
@@ -119,7 +119,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Speeder]]   - [[Airspeeder]]     - [[XL-3c Guardsman Patrol Airspeeder]] (First mentioned)     - [[XL-5 Guardian force reconnaissance ship]] (First mentioned)   - [[Landspeeder]]     - [[Model 90 Ranger]] (First mentioned) - [[Starship]]   - [[Capital ship]]     - [[Gozanti-class cruiser\|*Gozanti*-class cruiser]]     - [[C-ROC Gozanti-class light cruiser\|C-ROC *Gozanti*-class light cruiser]]     - [[Star Destroyer]]     - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]       - *[[Executor]]*   - [[Cruiser]]     - [[CR90 corvette]]     - [[GR-75 medium transport]]       - *[[Gundark's Back]]* (First mentioned)       - *Preparer*   - [[Freighter]] (Picture only)     - [[HWK-290 light freighter]] (Picture only)     - [[Lancer-class pursuit craft\|*Lancer*-class pursuit craft]]     - [[YT-series]]     - [[YT-1300 light freighter]]     - [[YV-666 light freighter]]       - *[[Hound's Tooth]]*   - *Head Tail* (First mentioned)   - [[Imperial Planetary Occupation Facility]]   - [[Mb-C1 class]] (First appearance) (as MB-C1 Medium Cargo Hauler)   - [[Starfighter]]     - [[Aggressor-class Assault Fighter\|*Aggressor*-class Assault Fighter]]     - [[Fang-class Protectorate fighter\|Fang fighter]]     - [[G-1A starfighter\|G1-A Heavy Starfighter]] (First mentioned)     - [[Kihraxz Light Starfighter]] (First mentioned)     - [[Kom'rk-class fighter - transport\|*Kom'rk*-class fighter/transport]]     - [[Scurrg H-6 Bomber]] (First pictured)     - [[Z-95 Headhunter]] |
+| - [[Speeder]]   - [[Airspeeder]]     - [[XL-3c Guardsman Patrol Airspeeder]] (First mentioned)     - [[XL-5 Guardian force reconnaissance ship]] (First mentioned)   - [[Landspeeder]]     - [[Model 90 Ranger]] (First mentioned) - [[Starship]]   - [[Capital ship]]     - [[Gozanti-class cruiser\|*Gozanti*-class cruiser]]     - [[C-ROC Gozanti-class light cruiser\|C-ROC *Gozanti*-class light cruiser]]     - [[Star Destroyer]]     - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]       - *[[Executor]]*   - [[Cruiser]]     - [[CR90 corvette]]     - [[GR-75 medium transport]]       - *[[Gundark's Back]]* (First mentioned)       - *Preparer*   - [[Freighter]] (Picture only)     - [[HWK-290 light freighter]] (Picture only)     - [[Lancer-class pursuit craft\|*Lancer*-class pursuit craft]]     - [[YT-series]]     - [[YT-1300 light freighter]]     - [[YV-666 light freighter]]       - *[[Hound's Tooth]]*   - *Head Tail* (First mentioned)   - [[Imperial Planetary Occupation Facility]]   - [[Mb-C1 class]] (First appearance) (as MB-C1 Medium Cargo Hauler)   - [[Starfighter]]     - [[Aggressor-class Assault Fighter\|*Aggressor*-class Assault Fighter]]     - [[Fang-class Protectorate fighter\|Fang fighter]]     - [[G-1A heavy starfighter\|G1-A Heavy Starfighter]] (First mentioned)     - [[Kihraxz Light Starfighter]] (First mentioned)     - [[Kom'rk-class fighter - transport\|*Kom'rk*-class fighter/transport]]     - [[Scurrg H-6 Bomber]] (First pictured)     - [[Z-95 Headhunter]] |
 | --- |
 
 Weapons and technology

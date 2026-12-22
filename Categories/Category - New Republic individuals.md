@@ -1,15 +1,29 @@
 ---
 title: "Category:New Republic individuals"
+aliases:
+  - "Category:New Republic individuals"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_individuals"
+revision: 13970893
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - New Republic]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals and citizens that lived in the [[New Republic]].
 
-# New Republic individuals
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Individuos_de_la_Nueva_Rep%C3%BAblica)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_de_la_Nouvelle_R%C3%A9publique)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeni_Cumhuriyet_bireyleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (321)
+## Pages in this category (332)
 
 - [[Abbela Oldsong]]
 - [[Agnon]]
@@ -49,6 +63,16 @@ tags:
 - [[Carib Devist]]
 - [[Carise Sindian's chief of staff]]
 - [[Carter (sentry)]]
+- [[Category - Agents of the New Republic|Category:Agents of the New Republic]]
+- [[Category - New Republic bureaucrats|Category:New Republic bureaucrats]]
+- [[Category - New Republic Correctional Corps personnel|Category:New Republic Correctional Corps personnel]]
+- [[Category - New Republic Defense Force personnel|Category:New Republic Defense Force personnel]]
+- [[Category - New Republic High Command personnel|Category:New Republic High Command personnel]]
+- [[Category - New Republic Intelligence personnel|Category:New Republic Intelligence personnel]]
+- [[Category - New Republic Security Force agents|Category:New Republic Security Force agents]]
+- [[Category - New Republic Senators|Category:New Republic Senators]]
+- [[Category - Pop-Dogs|Category:Pop-Dogs]]
+- [[Category - Space Rescue Corps personnel|Category:Space Rescue Corps personnel]]
 - [[Chewbacca]]
 - [[Chewbacca - Legends|Chewbacca/Legends]]
 - [[Cith Sninif]]
@@ -224,6 +248,7 @@ tags:
 - [[Sinjir Rath Velus]]
 - [[Skritt]]
 - [[Slikartha]]
+- [[Smydge]]
 - [[Stornvein]]
 - [[Streen]]
 - [[Swilja Fenn]]

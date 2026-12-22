@@ -1,11 +1,16 @@
 ---
 title: "Category:CoMar Combat Systems products"
+aliases:
+  - "Category:CoMar Combat Systems products"
+source: "https://starwars.fandom.com/wiki/Category:CoMar_Combat_Systems_products"
+revision: 10237052
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# CoMar Combat Systems products
+This category is for products from [[CoMar Combat Systems - Legends|CoMar Combat Systems]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

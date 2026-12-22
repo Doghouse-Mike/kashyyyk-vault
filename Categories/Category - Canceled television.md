@@ -1,11 +1,17 @@
 ---
 title: "Category:Canceled television"
+aliases:
+  - "Category:Canceled television"
+source: "https://starwars.fandom.com/wiki/Category:Canceled_television"
+revision: 12323336
+archived: 2026-12-21
+categories:
+  - "[[Category - Canceled content]]"
+  - "[[Category - Television media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Canceled television
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

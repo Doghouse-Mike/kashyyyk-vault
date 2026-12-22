@@ -9,8 +9,8 @@ aliases:
   - "Lieutenant Onasi"
   - "Onasi Blaster"
 source: "https://starwars.fandom.com/wiki/Carth_Onasi"
-revision: 15796834
-archived: 2026-12-02
+revision: 15894498
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -283,6 +283,7 @@ Miller has also said that, of the secondary characters originating in the two *K
 - [[Knights of the Old Republic 31|*Knights of the Old Republic* 31]]
 - [[Knights of the Old Republic 49|*Knights of the Old Republic* 49]]
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Appears in hologram)
 - [[Cartel Market|*Star Wars: The Old Republic* Cartel Market]]
@@ -360,8 +361,8 @@ Miller has also said that, of the secondary characters originating in the two *K
 [^Blog-Shipment-44]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Cartel Market Shipment Two: The Contraband Packs](https://www.swtor.com/info/news/blog/20130313-0) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20191118030046/https://www.swtor.com/info/news/blog/20130313-0))
 [^Insider-45]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Gaming the Expanded Universe - Ten Years of Knights of the Old Republic|Gaming the Expanded Universe: Ten Years of *Knights of the Old Republic*]]" — [[Star Wars Insider 144|*Star Wars Insider* 144]]
 [^DLG-46]: Found in the *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* .dlg files
-[^Faraway-Star-Wars-Knights-of-the-Old-Republic-14-47]: [*Star Wars: Knights of the Old Republic #14*](https://www.farawaypress.com/comics/swknights/swkotor14.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211053723/https://www.farawaypress.com/comics/swknights/swkotor14.html))
-[^Faraway-48]: [KOTOR Countdown #2: Just-Asked-Questions, The Finale!](https://www.farawaypress.com/blog/2010/02/16/kotor-countdown-2-just-asked-questions) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200805132619/https://www.farawaypress.com/blog/2010/02/16/kotor-countdown-2-just-asked-questions))
+[^Faraway-Star-Wars-Knights-of-the-Old-Republic-14-47]: [*Star Wars: Knights of the Old Republic #14*](https://www.farawaypress.com/comics/swknights/swkotor14.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211053723/https://www.farawaypress.com/comics/swknights/swkotor14.html))
+[^Faraway-48]: [KOTOR Countdown #2: Just-Asked-Questions, The Finale!](https://www.farawaypress.com/blog/2010/02/16/kotor-countdown-2-just-asked-questions) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200805132619/https://www.farawaypress.com/blog/2010/02/16/kotor-countdown-2-just-asked-questions))
 [^NEC-49]: *[[The New Essential Chronology]]*
 [^JVS-50]: [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]] |
 | --- |

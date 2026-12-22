@@ -1,0 +1,133 @@
+---
+title: "Category:Corellian sector locations"
+aliases:
+  - "Category:Corellian sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Corellian_sector_locations"
+revision: 15089702
+archived: 2026-12-21
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Corellian culture]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+Locations in the [[Corellian sector]].
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (108)
+
+- [[Alliance Exclusionary Zone]]
+- [[Altawar]]
+- [[Altawar system]]
+- [[Altawar system - Legends|Altawar system/Legends]]
+- [[Altooni system]]
+- [[Aurea system]]
+- [[Aurea system - Legends|Aurea system/Legends]]
+- [[Bolbotarp system]]
+- [[Cardekkia system]]
+- [[Category - Aurea system locations|Category:Aurea system locations]]
+- [[Category - Corellian system locations|Category:Corellian system locations]]
+- [[Category - Corfai locations|Category:Corfai locations]]
+- [[Category - New Plympto system locations|Category:New Plympto system locations]]
+- [[Category - Nubus system locations|Category:Nubus system locations]]
+- [[Category - Sacorrian system locations|Category:Sacorrian system locations]]
+- [[Category - Vagran locations|Category:Vagran locations]]
+- [[Category - Xyquine II locations|Category:Xyquine II locations]]
+- [[Cinnabar Moon]]
+- [[Cinnabar system]]
+- [[Clyne system]]
+- [[Corellian Exclusion Zone]]
+- [[Corellian system]]
+- [[Corellian system - Legends|Corellian system/Legends]]
+- [[Corfai system]]
+- [[Corfai system - Legends|Corfai system/Legends]]
+- [[Corfai - Legends|Corfai/Legends]]
+- [[Craeen]]
+- [[Craeen system]]
+- [[Crash's Drift]]
+- [[Dorsis]]
+- [[Dorsis system]]
+- [[Dorsis system - Legends|Dorsis system/Legends]]
+- [[Forvand Station]]
+- [[Forvand system]]
+- [[Forvand system - Legends|Forvand system/Legends]]
+- [[Froz]]
+- [[Froz system]]
+- [[Froz system - Legends|Froz system/Legends]]
+- [[Goorla]]
+- [[Goorla system]]
+- [[Goorla system - Legends|Goorla system/Legends]]
+- [[Govia]]
+- [[Govia system]]
+- [[Govia system - Legends|Govia system/Legends]]
+- [[Graland system]]
+- [[Graland system - Legends|Graland system/Legends]]
+- [[Illmuth system]]
+- [[Jumus]]
+- [[Jumus system]]
+- [[Jumus system - Legends|Jumus system/Legends]]
+- [[Keral system]]
+- [[Keral system - Legends|Keral system/Legends]]
+- [[Keral's star]]
+- [[Khomr]]
+- [[Khomr system]]
+- [[Khomr system - Legends|Khomr system/Legends]]
+- [[Mollo Tanka]]
+- [[Mollo Tanka system]]
+- [[Montalsia system]]
+- [[Neral]]
+- [[Neral system]]
+- [[Neral's moon]]
+- [[New Plympto system]]
+- [[New Plympto system - Legends|New Plympto system/Legends]]
+- [[Nubus system]]
+- [[Nubus system - Legends|Nubus system/Legends]]
+- [[Outlier systems]]
+- [[Phemis]]
+- [[Phemis system]]
+- [[Phemis system - Legends|Phemis system/Legends]]
+- [[Plympto]]
+- [[Plympto system]]
+- [[Plympto system - Legends|Plympto system/Legends]]
+- [[Plympto - Legends|Plympto/Legends]]
+- [[Polanis]]
+- [[Polanis system]]
+- [[Polanis system - Legends|Polanis system/Legends]]
+- [[Raider's Point]]
+- [[Saberhing]]
+- [[Saberhing system]]
+- [[Saberhing system - Legends|Saberhing system/Legends]]
+- [[Saberhing - Legends|Saberhing/Legends]]
+- [[Sacor]]
+- [[Sacorria system]]
+- [[Sacorrian system]]
+- [[Sileria system]]
+- [[Sileria system - Legends|Sileria system/Legends]]
+- [[Talfaglio]]
+- [[Talfaglio system]]
+- [[Talfaglio system - Legends|Talfaglio system/Legends]]
+- [[Tanthior]]
+- [[Tanthior system]]
+- [[Tanthior system - Legends|Tanthior system/Legends]]
+- [[Truuzdann]]
+- [[Truuzdann system]]
+- [[Truuzdann system - Legends|Truuzdann system/Legends]]
+- [[Undescanatain Falls]]
+- [[Vagran]]
+- [[Vagran system]]
+- [[Vagran system - Legends|Vagran system/Legends]]
+- [[Vasar system]]
+- [[Vasar system - Legends|Vasar system/Legends]]
+- [[Velx-Shel]]
+- [[Velx-Shel system]]
+- [[Velx-Shel system - Legends|Velx-Shel system/Legends]]
+- [[Xyquine II]]
+- [[Xyquine system]]
+- [[Xyquine system - Legends|Xyquine system/Legends]]

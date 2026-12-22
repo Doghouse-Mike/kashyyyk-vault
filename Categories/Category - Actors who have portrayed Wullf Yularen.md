@@ -1,11 +1,17 @@
 ---
 title: "Category:Actors who have portrayed Wullf Yularen"
+aliases:
+  - "Category:Actors who have portrayed Wullf Yularen"
+source: "https://starwars.fandom.com/wiki/Category:Actors_who_have_portrayed_Wullf_Yularen"
+revision: 14829590
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars actors by role]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Actors who have portrayed Wullf Yularen
+This category is for the performers in any film, video game, television series, or audio production who can be seen or heard in the role of [[Wullf Yularen]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

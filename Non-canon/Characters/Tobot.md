@@ -1,17 +1,17 @@
 ---
 title: "Tobot"
 source: "https://starwars.fandom.com/wiki/Tobot"
-revision: 15223570
-archived: 2026-12-03
+revision: 15906302
+archived: 2026-12-21
 categories:
   - "[[Category - AJ_6 cyborg construct individuals]]"
   - "[[Category - Bespinites]]"
   - "[[Category - Humans]]"
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Males]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
 homeworld:
-  - "[[Bespin]]"
+  - "[[Bespin - Legends]]"
 continuity: "Non-canon"
 kind: "Characters"
 tags:
@@ -23,15 +23,15 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Bespin]][^Furball-1] |
+> | Homeworld | [[Bespin - Legends\|Bespin]][^Furball-1] |
 > | **Descriptive information** | |
-> | Species | [[Human]][^Furball-1] |
-> | Gender | [[Gender\|Male]][^Furball-1] |
-> | Cybernetics | [[AJ_6 cyborg construct\|AJ^6 cyborg construct]][^Furball-1] |
+> | Species | [[Human - Legends\|Human]][^Furball-1] |
+> | Gender | [[Gender - Legends\|Male]][^Furball-1] |
+> | Cybernetics | [[AJ_6 cyborg construct - Legends\|AJ^6 cyborg construct]][^Furball-1] |
 > | **Family information** | |
 > | Sibling(s) | • [[Cobot]][^Furball-1]<br>• [[Drobot]][^Furball-1]<br>• [[Jobot]][^Furball-1]<br>• [[Mobot]][^Furball-1]<br>• 3 unidentified brothers[^Furball-1] |
 
-**Tobot** was a [[Gender|male]] [[Human|human]] who lived in [[Cloud City]] on [[Bespin]].[^Furball-1]
+**Tobot** was a [[Gender - Legends|male]] [[Human - Legends|human]] who lived in [[Cloud City - Legends|Cloud City]] on [[Bespin - Legends|Bespin]].[^Furball-1]
 
 ## Appearances
 

@@ -5,8 +5,8 @@ aliases:
   - "Garindan"
   - "Long Snoot"
 source: "https://starwars.fandom.com/wiki/Garindan_ezz_Zavor"
-revision: 15812690
-archived: 2026-12-02
+revision: 15890714
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Information brokers]]"
@@ -86,8 +86,6 @@ During the early stages of the [[Galactic Civil War]], Garindan was stationed in
 
 Garindan listening in on a target in a cantina.
 
-\]\]
-
 Around the [[Time|time]] of [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa's]] [[Secret mission to Tatooine|secret mission]] to Tatooine,[^Episode-IV-4] Garindan received a garbled comm message from Kubindi. Having not heard his [[Kubazian|own language]] for years, Garindan paid the robed female [[Emissary|emissary]] all the money in his account. Garindan learned from his daughter that his [[Marriage|wife]] was [[Death|dead]] and that the family was in trouble. With his family in danger, Garindan resolved to take on a job and earn enough money to hire a ship to return to Kubindi.[^Secrets-3]
 
 Using his spy network, Garindan arranged for his human [[Information broker|informant]] to supply the codes that he needed to return home. The informant told Garindan that the codes would last for a few [[Standard day|days]] and advised him not to hire a [[Alliance to Restore the Republic|rebel]] ship. Embarking on his mission to get home, Garindan accepted a job from the Empire to search for two [[Droid|droids]],[^Secrets-3] [[C-3PO]] and [[R2-D2]], who had escaped from [[Imperial Military|Imperial forces]] during a battle in orbit. The search was primarily to find the [[Death Star plans|stolen plans]] for the [[DS-1 Orbital Battle Station|Death Star]], which R2-D2 was carrying for the Rebel Alliance. The droids were under the protection of [[Obi-Wan Kenobi]] and [[Luke Skywalker]].[^Episode-IV-4]
@@ -99,7 +97,7 @@ Using his spy network, Garindan arranged for his human [[Information broker|info
 
 Garindan informing a stormtrooper of his sightings
 
-Garindan waited in [[Chalmun's Spaceport Cantina]] listening for any chatter related to the fugitive droids. He smelled the scent of Skywalker's [[X-34 landspeeder]]. Garindan overheard [[Ponda Baba]] and [[Cornelius Evazan]] fighting with Kenobi with the former [[Dismemberment|losing]] his [[Limb|arm]] to [[Obi-Wan Kenobi's third lightsaber|Kenobi's lightsaber]]. Garindan also overheard Kenobi and Skywalker negotiating passage to [[Alderaan]] with the ship's [[Captain|captain]], [[Han Solo]], and its co-[[Pilot|pilot]], [[Chewbacca]].[^Secrets-3] While waiting in the dark corner between the [[Cantina (2)|cantina]] and Solo's starship, the *[[Millennium Falcon]]*, in [[Docking Bay 94]], Garindan caught sight of the men walking with the two fugitive droids.[^Episode-IV-4]
+Garindan waited in [[Chalmun's Spaceport Cantina]] listening for any chatter related to the fugitive droids. He smelled the scent of Skywalker's [[X-34 landspeeder]]. Garindan overheard [[Ponda Baba]] and [[Cornelius Evazan]] fighting with Kenobi with the former [[Dismemberment|losing]] his [[Limb|arm]] to [[Obi-Wan Kenobi's third lightsaber|Kenobi's lightsaber]]. Garindan also overheard Kenobi and Skywalker negotiating passage to [[Alderaan]] with [[Han Solo]], [[Captain|captain]] of the *[[Millennium Falcon]]*, and Solo's co-[[Pilot|pilot]], [[Chewbacca]].[^Secrets-3] While waiting in the dark corner between the [[Cantina (2)|cantina]] and the *Millennium Falcon*, in [[Docking Bay 94]], Garindan caught sight of the men walking with the two fugitive droids.[^Episode-IV-4]
 
 The Kubaz promptly informed Imperial [[Stormtrooper|stormtroopers]] that the droids were at Docking Bay 94 in Mos Eisley's [[Spaceport|spaceport]]. Confident that he would be paid for his work, Garindan ordered a second drink at Chalmn's Cantina and conversed with the [[Devaronian]] [[Kardue'sai'Malloc|Labria]]. Garindan was dismayed when he received a message on his datapad that the [[Bounty|bounty]] had been forfeited since the droids had escaped. However, Labria then offered Garindan a job on behalf of [[Derrida]] the [[Ketton]], who needed a companion for a job that night. Labria explained that this job was against the Alliance. Determined to help his family and liberate the Kubaz from Imperial rule, Garindan accepted the job. When Labria complimented Garindan's skills as a spy and asked about his motives, Garindan merely replied that he was "very far from home."[^Secrets-3]
 

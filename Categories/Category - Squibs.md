@@ -1,11 +1,18 @@
 ---
 title: "Category:Squibs"
+aliases:
+  - "Category:Squibs"
+source: "https://starwars.fandom.com/wiki/Category:Squibs"
+revision: 8932470
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Squib culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Squibs
+This category is for [[Squib - Legends|Squibs]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

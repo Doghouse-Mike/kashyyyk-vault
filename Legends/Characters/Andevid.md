@@ -1,10 +1,10 @@
 ---
 title: "Andevid"
 source: "https://starwars.fandom.com/wiki/Andevid"
-revision: 15265286
-archived: 2026-12-02
+revision: 15893294
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
+  - "[[Category - Aquala]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Pirates]]"
@@ -25,7 +25,7 @@ tags:
 > ―Andevid, to [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia Organa]]
 >
 
-**Andevid** was a [[Gender - Legends|male]] [[Aqualish - Legends|Aqualish]] [[Pirate - Legends|pirate]] who lived during the [[Galactic Civil War - Legends|Galactic Civil War]].
+**Andevid** was a [[Gender - Legends|male]] [[Aquala - Legends|Aquala]] [[Aqualish - Legends|Aqualish]] [[Pirate - Legends|pirate]] who lived during the [[Galactic Civil War - Legends|Galactic Civil War]].
 
 ## Biography
 

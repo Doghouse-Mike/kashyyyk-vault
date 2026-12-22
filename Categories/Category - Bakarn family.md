@@ -1,11 +1,19 @@
 ---
 title: "Category:Bakarn family"
+aliases:
+  - "Category:Bakarn family"
+source: "https://starwars.fandom.com/wiki/Category:Bakarn_family"
+revision: 5153089
+archived: 2026-12-21
+categories:
+  - "[[Category - Corellians]]"
+  - "[[Category - Individuals by family]]"
+  - "[[Category - Nobility]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bakarn family
+Members of the [[Bakarn family]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

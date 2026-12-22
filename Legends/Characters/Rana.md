@@ -1,8 +1,8 @@
 ---
 title: "Rana"
 source: "https://starwars.fandom.com/wiki/Rana"
-revision: 14756759
-archived: 2026-12-02
+revision: 15890107
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -40,6 +40,7 @@ In [[41 BBY - Legends|41 BBY]], Rana was still flying out of the Coruscant Templ
 ## Sources
 
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 
 ## Notes and references
 

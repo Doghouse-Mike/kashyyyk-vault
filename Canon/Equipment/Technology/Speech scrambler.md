@@ -3,8 +3,8 @@ title: "Speech scrambler"
 aliases:
   - "Voice modulator"
 source: "https://starwars.fandom.com/wiki/Speech_scrambler"
-revision: 15719902
-archived: 2026-12-03
+revision: 15887690
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Stealth technology]]"

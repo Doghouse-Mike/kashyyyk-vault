@@ -1,11 +1,69 @@
 ---
 title: "Category:Star systems in the Outer Rim Territories"
+aliases:
+  - "Category:Star systems in the Outer Rim Territories"
+source: "https://starwars.fandom.com/wiki/Category:Star_systems_in_the_Outer_Rim_Territories"
+revision: 15538492
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Outer Rim Territories]]"
+  - "[[Category - Star systems by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star system|star systems]] in the [[Outer Rim Territories|Outer Rim]].
 
-# Star systems in the Outer Rim Territories
+\
+Missing secondary region = 38
+
+- [[Anto's Star system - Legends|Anto's Star system/Legends]]
+- [[Arboo system]]
+- [[Asation system - Legends|Asation system/Legends]]
+- [[Cantros system - Legends|Cantros system/Legends]]
+- [[Chagaria system - Legends|Chagaria system/Legends]]
+- [[Dravin system - Legends|Dravin system/Legends]]
+- [[Drup's Star system - Legends|Drup's Star system/Legends]]
+- [[Duhma system - Legends|Duhma system/Legends]]
+- [[Engebo system - Legends|Engebo system/Legends]]
+- [[Entoo system]]
+- [[Hydra system - Legends|Hydra system/Legends]]
+- [[Inner Moddell systems]]
+- [[Katchan system - Legends|Katchan system/Legends]]
+- [[Kolaador system - Legends|Kolaador system/Legends]]
+- [[Lonatro system - Legends|Lonatro system/Legends]]
+- [[Lonjair Prime system - Legends|Lonjair Prime system/Legends]]
+- [[Nathema system - Legends|Nathema system/Legends]]
+- [[Olabria system - Legends|Olabria system/Legends]]
+- [[Pandori system - Legends|Pandori system/Legends]]
+- [[Plavonia system - Legends|Plavonia system/Legends]]
+- [[Poln system - Legends|Poln system/Legends]]
+- [[Polordio system - Legends|Polordio system/Legends]]
+- [[Qexis system - Legends|Qexis system/Legends]]
+- [[Relkass system - Legends|Relkass system/Legends]]
+- [[Rhamsis Callo system - Legends|Rhamsis Callo system/Legends]]
+- [[Rhilithan system - Legends|Rhilithan system/Legends]]
+- [[Sevari system - Legends|Sevari system/Legends]]
+- [[Spee system - Legends|Spee system/Legends]]
+- [[Spillwater system - Legends|Spillwater system/Legends]]
+- [[Syboona system - Legends|Syboona system/Legends]]
+- [[The Edge of the Galaxy]]
+- [[Tooma system - Legends|Tooma system/Legends]]
+- [[Troika system - Legends|Troika system/Legends]]
+- [[Tureen system - Legends|Tureen system/Legends]]
+- [[Unidentified star system (Outer Rim)]]
+- [[Varic system - Legends|Varic system/Legends]]
+- [[Warchigade system - Legends|Warchigade system/Legends]]
+- [[Zi'Dek system - Legends|Zi'Dek system/Legends]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Sternensysteme_des_%C3%84u%C3%9Feren_Randes)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Sistemas_estelares_de_los_Territorios_del_Borde_Exterior)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+- [magyar](https://starwars.fandom.com/hu/wiki/Kateg%C3%B3ria:A_K%C3%BCls%C5%91_Perem_rendszerei)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Uk%C5%82ady_planetarne_Zewn%C4%99trznych_Rubie%C5%BCy)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C4%B1%C5%9F_Halka_B%C3%B6lgeleri_y%C4%B1ld%C4%B1z_sistemleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,27 @@
 ---
 title: "Category:Centrality locations"
+aliases:
+  - "Category:Centrality locations"
+source: "https://starwars.fandom.com/wiki/Category:Centrality_locations"
+revision: 14881597
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations in the [[Centrality]].
 
-# Centrality locations
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Merkeziyet)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (57)
+## Pages in this category (66)
 
 - [[Antipose system]]
 - [[Antipose system - Legends|Antipose system/Legends]]
@@ -17,6 +29,15 @@ tags:
 - [[Arleen system - Legends|Arleen system/Legends]]
 - [[Cadma system]]
 - [[Cadma system - Legends|Cadma system/Legends]]
+- [[Category - Antipose system locations|Category:Antipose system locations]]
+- [[Category - Dilonexa system locations|Category:Dilonexa system locations]]
+- [[Category - Oseon system locations|Category:Oseon system locations]]
+- [[Category - Rafa system locations|Category:Rafa system locations]]
+- [[Category - Renatasia system locations|Category:Renatasia system locations]]
+- [[Category - Trammis system locations|Category:Trammis system locations]]
+- [[Category - Tund system locations|Category:Tund system locations]]
+- [[Category - Uaua locations|Category:Uaua locations]]
+- [[Category - Zebitrope system locations|Category:Zebitrope system locations]]
 - [[Dela III]]
 - [[Dela system]]
 - [[Dela system - Legends|Dela system/Legends]]

@@ -1,11 +1,19 @@
 ---
 title: "Category:Besadii kajidic"
+aliases:
+  - "Category:Besadii kajidic"
+source: "https://starwars.fandom.com/wiki/Category:Besadii_kajidic"
+revision: 15048570
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Besadii kajidic
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Besadii_kajidic)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

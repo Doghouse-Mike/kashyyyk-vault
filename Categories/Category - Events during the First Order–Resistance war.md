@@ -1,15 +1,33 @@
 ---
 title: "Category:Events during the First Order–Resistance war"
+aliases:
+  - "Category:Events during the First Order–Resistance war"
+  - "Category:Events during the First Order-Resistance war"
+source: "https://starwars.fandom.com/wiki/Category:Events_during_the_First_Order–Resistance_war"
+revision: 15640863
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by conflict]]"
+  - "[[Category - Events during the New Republic Era]]"
+  - "[[Category - First Order–Resistance war]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for events that took place during the time frame of the [[First Order-Resistance War]], but were not specifically related to the overall conflict, either directly or by proxy.
 
-# Events during the First Order–Resistance war
+> For battles, see [[Category - Battles of the First Order–Resistance war|Category:Battles of the First Order–Resistance war]].
+>
+> For campaigns, see [[Category - Campaigns of the First Order–Resistance war|Category:Campaigns of the First Order–Resistance war]].
+>
+> For missions, see [[Category - Missions of the First Order–Resistance war|Category:Missions of the First Order–Resistance war‎]].
+>
+> For events that were related to the conflict, but not specifically military operations, see [[Category - Events of the First Order–Resistance war|Category:Events of the First Order–Resistance war]].
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (36)
+## Pages in this category (37)
 
 - [[Assault on Naboo (First Order)]]
 - [[Attack on Aeos Prime]]
@@ -17,6 +35,7 @@ tags:
 - [[Attack on the Steadfast]]
 - [[Ax Tagrin's takeover of the Colossus]]
 - [[Bombardment of Didyma V]]
+- [[Category - Battles of the Search for Exegol|Category:Battles of the Search for Exegol]]
 - [[Conquest of Corellia]]
 - [[Coruscant Deployment]]
 - [[Destruction of Tah'Nuhna]]

@@ -1,11 +1,19 @@
 ---
 title: "Category:AA-9 Coruscant freighters"
+aliases:
+  - "Category:AA-9 Coruscant freighters"
+source: "https://starwars.fandom.com/wiki/Category:AA-9_Coruscant_freighters"
+revision: 12005890
+archived: 2026-12-21
+categories:
+  - "[[Category - Botajef Shipyards products]]"
+  - "[[Category - Freighters]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# AA-9 Coruscant freighters
+This category is for [[AA-9 Freighter-Liner|AA-9 Freighter-Liners]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -7,8 +7,8 @@ aliases:
   - "Star Wars Republic: Blast Radius"
   - "Star Wars: Republic 53: Blast Radius"
 source: "https://starwars.fandom.com/wiki/Republic_53"
-revision: 14856381
-archived: 2026-12-03
+revision: 15905018
+archived: 2026-12-21
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -89,7 +89,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R4 astromech droid - Legends\|R4 astromech droid]]       - [[R4-P astromech droid\|R4-P]] - [[Medical droid - Legends\|Medical droid]] (First appearance) |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R4-series astromech droid - Legends\|R4 astromech droid]]       - [[R4-P astromech droid\|R4-P]] - [[Medical droid - Legends\|Medical droid]] (First appearance) |
 | --- |
 
 Events
@@ -124,7 +124,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Clothing - Legends\|Clothing]]   - [[Cannom collar - Legends\|Cannom collar]] |
+| - [[Clothing - Legends\|Clothing]]   - [[Cannom collar - Legends\|Cannom collar]] - [[Thank the Force - Legends\|Thank the Force]] |
 | --- |
 
 ## Notes and references

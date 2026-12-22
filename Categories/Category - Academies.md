@@ -1,15 +1,28 @@
 ---
 title: "Category:Academies"
+aliases:
+  - "Category:Academies"
+source: "https://starwars.fandom.com/wiki/Category:Academies"
+revision: 14134302
+archived: 2026-12-21
+categories:
+  - "[[Category - Schools]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# Academies
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Akademien)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Academias)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Acad%C3%A9mies)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%99%E1%83%90%E1%83%93%E1%83%94%E1%83%9B%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Akademiler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (89)
+## Pages in this category (94)
 
 - [[Academy (disambiguation)]]
 - [[Academy at Sab Rufo]]
@@ -28,6 +41,11 @@ tags:
 - [[Brionelle Memorial Military Academy]]
 - [[Byblos Academy of Medicine]]
 - [[Carosi XII Academy of Medicine]]
+- [[Category - Galactic Republic academies|Category:Galactic Republic academies]]
+- [[Category - Imperial Academies|Category:Imperial Academies]]
+- [[Category - Jedi academies|Category:Jedi academies]]
+- [[Category - New Republic Academies|Category:New Republic Academies]]
+- [[Category - Sith academies|Category:Sith academies]]
 - [[Chandrilan Academy of Sciences]]
 - [[Chatos Academy]]
 - [[Chiss Academy]]

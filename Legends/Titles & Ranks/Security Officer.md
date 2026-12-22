@@ -3,8 +3,8 @@ title: "Security Officer"
 aliases:
   - "Security Officer Corps"
 source: "https://starwars.fandom.com/wiki/Security_Officer"
-revision: 15879164
-archived: 2026-12-03
+revision: 15888159
+archived: 2026-12-21
 categories:
   - "[[Category - Law enforcement ranks]]"
   - "[[Category - Legends articles]]"
@@ -38,6 +38,9 @@ The **Security Officer** or **Security Guard** was the highest ranking group wit
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - *[[Secrets of Naboo]]*
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Coruscant Limited]]* Card: [Naboo Security Officer Blaster](https://res.starwarsccg.org/cardlists/images/starwars/Coruscant-Light/large/naboosecurityofficerblaster.gif) ([backup link](https://web.archive.org/web/20220731140355/https://res.starwarsccg.org/cardlists/images/starwars/Coruscant-Light/large/naboosecurityofficerblaster.gif))
 
@@ -47,5 +50,4 @@ The **Security Officer** or **Security Guard** was the highest ranking group wit
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Theed Palace Limited]]* Card: [Royal Naboo Security Officer](https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Light/large/royalnaboosecurityofficer.gif) ([backup link](https://web.archive.org/web/20220801110928/https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Light/large/royalnaboosecurityofficer.gif))
 
 - [Soldiers of Fortune](https://web.archive.org/web/20091016032904/http://www.wizards.com/default.asp?x=starwars/article/sw20050303a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050303a) is defunct)
-
-   [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct) (First identified as Security Guard)
+- [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct) (First identified as Security Guard)

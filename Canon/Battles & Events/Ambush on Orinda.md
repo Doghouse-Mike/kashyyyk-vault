@@ -1,12 +1,12 @@
 ---
 title: "Ambush on Orinda"
 source: "https://starwars.fandom.com/wiki/Ambush_on_Orinda"
-revision: 15818128
-archived: 2026-12-02
+revision: 15891052
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Orinda]]"
-  - "[[Category - Battles of the Clone Wars]]"
+  - "[[Category - Battles of the hunt for Kundri Fathom]]"
   - "[[Category - Canon articles]]"
 continuity: "Canon"
 kind: "Battles & Events"

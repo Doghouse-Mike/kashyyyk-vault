@@ -1,8 +1,8 @@
 ---
 title: "Reciprocal apprenticeship"
 source: "https://starwars.fandom.com/wiki/Reciprocal_apprenticeship"
-revision: 15872419
-archived: 2026-12-02
+revision: 15887743
+archived: 2026-12-21
 categories:
   - "[[Category - Jedi training]]"
   - "[[Category - Legends articles]]"
@@ -39,7 +39,7 @@ A reciprocal apprenticeship first appeared in the [[1998]] [[LucasArts]] [[Star 
 ## Sources
 
 - *[[The New Essential Guide to Characters]]* (Indirect mention only)
-- [[The Dark Forces Saga]]: [Part 1](https://web.archive.org/web/20100430040726/http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) is defunct) (First identified as Reciprocal apprenticeship) (First identified as Reciprocal apprenticeship)
+- [[The Dark Forces Saga]]: [Part 1](https://web.archive.org/web/20100430040726/http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) is defunct) (First identified as Reciprocal apprenticeship)
 
 ## Notes and references
 

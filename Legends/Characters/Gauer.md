@@ -1,8 +1,8 @@
 ---
 title: "Gauer"
 source: "https://starwars.fandom.com/wiki/Gauer"
-revision: 14816133
-archived: 2026-12-02
+revision: 15893911
+archived: 2026-12-21
 categories:
   - "[[Category - Agents of the Galactic Empire]]"
   - "[[Category - Assassins]]"
@@ -59,6 +59,7 @@ Gauer was the only member of the conspiracy to escape alive.
 
 - [[The Official Star Wars Fact File 122|*The Official Star Wars Fact File* 122]] BET 1-2: Imperial Betrayal
 - [[The Official Star Wars Fact File 135|*The Official Star Wars Fact File* 135]] BET 5-6: Imperial Betrayal
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 - *[[Rebellion Era Campaign Guide]]*
 
 ## Notes and references

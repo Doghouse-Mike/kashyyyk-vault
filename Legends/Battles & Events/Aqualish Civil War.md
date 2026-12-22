@@ -1,8 +1,8 @@
 ---
 title: "Aqualish Civil War"
 source: "https://starwars.fandom.com/wiki/Aqualish_Civil_War"
-revision: 15659056
-archived: 2026-12-02
+revision: 15889641
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish culture]]"
   - "[[Category - Battles of Ando]]"
@@ -38,6 +38,7 @@ The **Aqualish Civil War** was fought between the three [[Aqualish - Legends|Aqu
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - [[Ando - Planet of the Walrus Men|Ando: Planet of the Walrus Men]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20030714131538/http://www.wizards.com/default.asp?x=starwars/article/sw20030703ando)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030703ando) is defunct) (Indirect mention only)
 - *[[The New Essential Guide to Alien Species]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] [[Star Wars A–Z|Star Wars A–Z: AA-9 Cargo Transporter–Aqualish]] (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Aqualish")
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

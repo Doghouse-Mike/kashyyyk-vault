@@ -1,15 +1,14 @@
 ---
 title: "Tee Riffle"
 source: "https://starwars.fandom.com/wiki/Tee_Riffle"
-revision: 15349505
-archived: 2026-12-03
+revision: 15896933
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Corellian Engineering Corporation employees]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Individuals with unspecified pronouns]]"
-  - "[[Category - Vehicle designers]]"
 counterpart: "[[Tem Riffle]]"
 continuity: "Canon"
 kind: "Characters"

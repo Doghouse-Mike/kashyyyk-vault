@@ -1,11 +1,17 @@
 ---
 title: "Category:Biravians"
+aliases:
+  - "Category:Biravians"
+source: "https://starwars.fandom.com/wiki/Category:Biravians"
+revision: 12009979
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Biravians
+This category is for [[Biravian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

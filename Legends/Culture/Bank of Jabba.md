@@ -1,8 +1,8 @@
 ---
 title: "Bank of Jabba"
 source: "https://starwars.fandom.com/wiki/Bank_of_Jabba"
-revision: 15333779
-archived: 2026-12-02
+revision: 15892094
+archived: 2026-12-21
 categories:
   - "[[Category - Art]]"
   - "[[Category - Legends articles]]"
@@ -25,6 +25,7 @@ The **Bank of Jabba** was a novelty coin bank in the shape of [[Jabba Desilijic 
 ## Sources
 
 - [[The Official Star Wars Fact File 140|*The Official Star Wars Fact File* 140]] HUT 15-18: The Hutts
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 
 ## Notes and references
 

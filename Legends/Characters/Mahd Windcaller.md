@@ -4,8 +4,8 @@ aliases:
   - "Mahd"
   - "Windcaller"
 source: "https://starwars.fandom.com/wiki/Mahd_Windcaller"
-revision: 15008386
-archived: 2026-12-02
+revision: 15893935
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -55,7 +55,8 @@ The appearance of Mahd Windcaller was based on that of [[Lucy Autrey Wilson]], D
 
 - [[Star Wars Insider 43|*Star Wars Insider* 43]]
 - [[Star Wars Handbook 2 - Crimson Empire|*Star Wars Handbook* 2: *Crimson Empire*]]
-- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]*
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Ask Lobot]]" — [[Star Wars Insider 118|*Star Wars Insider* 118]]

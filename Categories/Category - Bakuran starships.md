@@ -1,11 +1,20 @@
 ---
 title: "Category:Bakuran starships"
+aliases:
+  - "Category:Bakuran starships"
+source: "https://starwars.fandom.com/wiki/Category:Bakuran_starships"
+revision: 14117398
+archived: 2026-12-21
+categories:
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Bakuran starships
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bakura_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

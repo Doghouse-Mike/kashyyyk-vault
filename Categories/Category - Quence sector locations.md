@@ -1,15 +1,22 @@
 ---
 title: "Category:Quence sector locations"
+aliases:
+  - "Category:Quence sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Quence_sector_locations"
+revision: 14964072
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Quence sector locations
+Locations in the [[Quence sector - Legends|Quence sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (43)
+## Pages in this category (44)
 
 - [[5251977]]
 - [[5251977 system]]
@@ -18,6 +25,7 @@ tags:
 - [[Baes Logia system - Legends|Baes Logia system/Legends]]
 - [[Berullia system]]
 - [[Berullian Checkpoint]]
+- [[Category - Ribento system locations|Category:Ribento system locations]]
 - [[Eirrauus]]
 - [[Eirrauus system]]
 - [[Eirrauus system - Legends|Eirrauus system/Legends]]

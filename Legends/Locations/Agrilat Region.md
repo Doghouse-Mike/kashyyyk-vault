@@ -5,8 +5,8 @@ aliases:
   - "Agrilat Swamps"
   - "Crystal swamps of Agrilat"
 source: "https://starwars.fandom.com/wiki/Agrilat_Region"
-revision: 15793404
-archived: 2026-12-02
+revision: 15887715
+archived: 2026-12-21
 categories:
   - "[[Category - Corellia locations]]"
   - "[[Category - Legends articles]]"
@@ -121,4 +121,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Agrilat)
 
 - Related categories:
-- Agrilat locations
+- [[Category - Agrilat locations|Agrilat locations]]

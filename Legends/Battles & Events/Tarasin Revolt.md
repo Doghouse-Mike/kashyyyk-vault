@@ -1,8 +1,8 @@
 ---
 title: "Tarasin Revolt"
 source: "https://starwars.fandom.com/wiki/Tarasin_Revolt"
-revision: 14994183
-archived: 2026-12-03
+revision: 15890648
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Cularin]]"
   - "[[Category - Conflicts during the Great Peace of the Republic]]"
@@ -32,7 +32,7 @@ The **Tarasin Revolt** was a conflict between the native [[Tarasin]] of [[Culari
 
 The Revolt began in [[161 BBY - Legends|161 BBY]], when the Tarasin tried to prevent certain off-world companies from entering the jungles to harvest rare trees, especially the [[Ch'hala tree|ch'hala tree]], which was sacred to the Tarasin. Violence erupted from this confrontation, and the situation escalated after that.
 
-Other reasons included the quick expansions of the twin urban cities [[Gadrin and Hedrett]] towards the surrounding jungle, which led to a deforestation the Tarasin were unable to accept.
+Other reasons included the quick expansions of the twin urban cities [[Gadrin]] and [[Hedrett]] towards the surrounding jungle, which led to a deforestation the Tarasin were unable to accept.
 
 The companies hired armed guards, and eventually the Trade Federation sent in [[Battle droid - Legends|war droids]] to protect their assets on-planet. Eventually, the Tarasin wanted to remove all aliens from their world and launched a series of counter-attacks, using off-world weaponry and their own natural [[The Force - Legends|Force]] talent. Even after this use of the Force, the Jedi refused to take part in the conflict. However, the Federation droids took an aggressive stance and raided a Tarasin settlement (or "irstat"), killing a number of Tarasin.
 
@@ -44,7 +44,7 @@ After years of not getting involved in the conflict, two [[Jedi - Legends|Jedi]]
 
 The Tarasin helped the aliens to obtain profit while at the same time not harming the planet. However, the rise of trade and prosperity attracted pirates, smugglers and other criminals in the following years.
 
-Although the Tarasins sold their military remnants in [[Gadrin]] or off-planet, rumors remained about old pieces still hiding in the Ishkik caverns.
+Although the Tarasins sold their military remnants in Gadrin or off-planet, rumors remained about old pieces still hiding in the Ishkik caverns.
 
 ## Sources
 

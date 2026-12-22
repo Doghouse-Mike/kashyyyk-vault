@@ -1,11 +1,21 @@
 ---
 title: "Category:Members of the Sphere of Technology"
+aliases:
+  - "Category:Members of the Sphere of Technology"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_the_Sphere_of_Technology"
+revision: 14303593
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith of the resurgent Sith Empire]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Sith - Legends|Sith]] members of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Empire's]] [[Sphere of Technology]].
 
-# Members of the Sphere of Technology
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_de_la_Sph%C3%A8re_de_la_Technologie)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Lixal sector locations"
+aliases:
+  - "Category:Lixal sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Lixal_sector_locations"
+revision: 14923863
+archived: 2026-12-22
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lixal sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

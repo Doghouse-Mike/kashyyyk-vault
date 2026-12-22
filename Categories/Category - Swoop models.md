@@ -1,11 +1,15 @@
 ---
 title: "Category:Swoop models"
+aliases:
+  - "Category:Swoop models"
+source: "https://starwars.fandom.com/wiki/Category:Swoop_models"
+revision: 14116606
+archived: 2026-12-22
+categories:
+  - "[[Category - Speeder models]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Swoop models
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

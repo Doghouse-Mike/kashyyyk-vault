@@ -1,11 +1,17 @@
 ---
 title: "Category:Exodeenians"
+aliases:
+  - "Category:Exodeenians"
+source: "https://starwars.fandom.com/wiki/Category:Exodeenians"
+revision: 470651
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Exodeenians
+This category is for [[Exodeenian|Exodeenians]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

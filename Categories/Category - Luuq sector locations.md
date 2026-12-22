@@ -1,11 +1,18 @@
 ---
 title: "Category:Luuq sector locations"
+aliases:
+  - "Category:Luuq sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Luuq_sector_locations"
+revision: 15022403
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Luuq sector locations
+Locations in the [[Luuq sector - Legends|Luuq sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Sith Council"
 aliases:
   - "Sith council"
 source: "https://starwars.fandom.com/wiki/Sith_Council"
-revision: 15786755
-archived: 2026-12-03
+revision: 15893390
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Legislatures]]"
@@ -99,8 +99,9 @@ In a scene in [[Tales of the Jedi – The Golden Age of the Sith 3|*Tales of the
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Consejo_Sith)
+- [français](https://starwars.fandom.com/fr/wiki/Conseil_Sith)
 - [magyar](https://starwars.fandom.com/hu/wiki/Sith_Tan%C3%A1cs)
 - [Türkçe](https://starwarsturkiye.com/wiki/Sith_Konseyi)
 
 - Related categories:
-- Sith Councilors
+- [[Category - Sith Councilors|Sith Councilors]]

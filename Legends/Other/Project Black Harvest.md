@@ -5,8 +5,8 @@ aliases:
   - "Project Black Ha"
   - "Project Black Ha..."
 source: "https://starwars.fandom.com/wiki/Project_Black_Harvest"
-revision: 15788059
-archived: 2026-12-02
+revision: 15893576
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Scientific projects and programs]]"
@@ -32,7 +32,7 @@ Curiously, in the *[[Knights of the Old Republic Campaign Guide]]* it is referre
 
 ## Notes and references
 
-[^Faraway-KotOR-20-1]: [*Star Wars: Knights of the Old Republic #20*](https://www.farawaypress.com/comics/swknights/swkotor20.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20151105033148/https://www.farawaypress.com/comics/swknights/swkotor20.html))
+[^Faraway-KotOR-20-1]: [*Star Wars: Knights of the Old Republic #20*](https://www.farawaypress.com/comics/swknights/swkotor20.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20151105033148/https://www.farawaypress.com/comics/swknights/swkotor20.html))
 
 In other languages
 

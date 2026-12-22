@@ -3,8 +3,8 @@ title: "Ulfor Bombaasa/Legends"
 aliases:
   - "Ulfor Bombaasa/Legends"
 source: "https://starwars.fandom.com/wiki/Ulfor_Bombaasa/Legends"
-revision: 15866180
-archived: 2026-12-03
+revision: 15895600
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -34,7 +34,7 @@ tags:
 
 ## Behind the scenes
 
-Ulfor Bombaasa first appeared, portrayed by an uncredited extra, in the final [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROTS-6] which premiered on [[May 19]], [[2005]].[^Year-by-year-10] The opera house scenes featuring the character were filmed at [[Shepperton Studios]] as part of additional photography on [[August 23]], [[2004]].[^MakingOf-11] Bombaasa was identified by name in the reference book *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*, written by [[Trisha Biggar]][^DaG-1] and released on [[October 11]], 2005.[^DressingDate-12]
+Ulfor Bombaasa first appeared, portrayed by an uncredited extra, in the final [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROTS-6] which premiered on [[May 19]], [[2005]].[^Year-by-year-10] The character had previously been pictured in the "Pick-ups & Re-shoots" episode of [[Making Episode III Webdocs]], released on [[StarWars.com]] on [[October 6]], [[2004]].[^Pick-ups-11] The opera house scenes featuring the character were filmed at [[Shepperton Studios]] as part of additional photography on [[August 23]], 2004.[^MakingOf-12] Bombaasa was identified by name in the reference book *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*, written by [[Trisha Biggar]][^DaG-1] and released on [[October 11]], 2005.[^DressingDate-13]
 
 ## Appearances
 
@@ -42,6 +42,7 @@ Ulfor Bombaasa first appeared, portrayed by an uncredited extra, in the final [[
 
 ## Sources
 
+- [[Making Episode III Webdocs]] - [Pick-ups & Re-shoots](http://www.starwars.com/hyperspace/member/me3/10.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (Video clip only) (First pictured)
 - [Episode III Easter Egg Hunt](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) is defunct) (Picture only)
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (First identified as Ulfor Bombaasa)
 - *[[The Complete Star Wars Encyclopedia]]*
@@ -59,8 +60,9 @@ Ulfor Bombaasa first appeared, portrayed by an uncredited extra, in the final [[
 [^Starship-8]: [[Star Wars - The Official Starships & Vehicles Collection 11|*Star Wars: The Official Starships & Vehicles Collection* 11]] [[Star Wars A–Z|Star Wars A–Z: Dactillion–Deget, Opula]]
 [^GCG-9]: *[[Galactic Campaign Guide]]*
 [^Year-by-year-10]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
-[^MakingOf-11]: *[[The Making of Star Wars Revenge of the Sith]]*
-[^DressingDate-12]: [Dressing a Galaxy: Part 1: The Costumes of Star Wars (Hardback)](https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644) on [Waterstones](https://en.wikipedia.org/wiki/Waterstones) ([backup link](https://web.archive.org/web/20260701041521/https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644))
+[^Pick-ups-11]: [[Making Episode III Webdocs]] - [Pick-ups & Re-shoots](http://www.starwars.com/hyperspace/member/me3/10.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
+[^MakingOf-12]: *[[The Making of Star Wars Revenge of the Sith]]*
+[^DressingDate-13]: [Dressing a Galaxy: Part 1: The Costumes of Star Wars (Hardback)](https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644) on [Waterstones](https://en.wikipedia.org/wiki/Waterstones) ([backup link](https://web.archive.org/web/20260701041521/https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644))
 
 In other languages
 

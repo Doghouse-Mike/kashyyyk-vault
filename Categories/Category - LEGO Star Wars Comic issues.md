@@ -1,15 +1,21 @@
 ---
 title: "Category:LEGO Star Wars Comic issues"
+aliases:
+  - "Category:LEGO Star Wars Comic issues"
+source: "https://starwars.fandom.com/wiki/Category:LEGO_Star_Wars_Comic_issues"
+revision: 15016077
+archived: 2026-12-22
+categories:
+  - "[[Category - LEGO Star Wars issues]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# LEGO Star Wars Comic issues
+This category is for issues of the [[LEGO Star Wars (magazine)|*LEGO Star Wars Comic*]] series collecting previously published comic stories.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (40)
+## Pages in this category (41)
 
 - [[LEGO Star Wars Comic 10 - Poe auf der Flucht!|LEGO Star Wars Comic 10: Poe auf der Flucht!]]
 - [[LEGO Star Wars Comic 11 - Vader geht zu weit|LEGO Star Wars Comic 11: Vader geht zu weit]]
@@ -37,6 +43,7 @@ tags:
 - [[LEGO Star Wars Comic 30 - Geballte Action!|LEGO Star Wars Comic 30: Geballte Action!]]
 - [[LEGO Star Wars Comic 31 - Krasse Action!|LEGO Star Wars Comic 31: Krasse Action!]]
 - [[LEGO Star Wars Comic 32 - Spannende Action!|LEGO Star Wars Comic 32: Spannende Action!]]
+- [[LEGO Star Wars Comic 33 - Eiskalte Action!|LEGO Star Wars Comic 33: Eiskalte Action!]]
 - [[LEGO Star Wars Comic 3 - Rebellen gegen das Imperium!|LEGO Star Wars Comic 3: Rebellen gegen das Imperium!]]
 - [[LEGO Star Wars Comic 4 - Die Rückkehr der Jedi Ritter|LEGO Star Wars Comic 4: Die Rückkehr der Jedi Ritter]]
 - [[LEGO Star Wars Comic 5 - Abenteuer auf Tatooine|LEGO Star Wars Comic 5: Abenteuer auf Tatooine]]

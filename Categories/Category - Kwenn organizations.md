@@ -1,11 +1,18 @@
 ---
 title: "Category:Kwenn organizations"
+aliases:
+  - "Category:Kwenn organizations"
+source: "https://starwars.fandom.com/wiki/Category:Kwenn_organizations"
+revision: 14943619
+archived: 2026-12-22
+categories:
+  - "[[Category - Mid Rim organizations]]"
+  - "[[Category - Organizations by planet]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kwenn organizations
+This category is for organizations of [[Kwenn]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

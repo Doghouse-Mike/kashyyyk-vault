@@ -1,11 +1,17 @@
 ---
 title: "Category:Jeux Descartes Plus"
+aliases:
+  - "Category:Jeux Descartes Plus"
+source: "https://starwars.fandom.com/wiki/Category:Jeux_Descartes_Plus"
+revision: 14569339
+archived: 2026-12-22
+categories:
+  - "[[Category - Unlicensed roleplaying magazines]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jeux Descartes Plus
+This category is for articles related to [[Jeux Descartes Plus]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -8,8 +8,8 @@ aliases:
   - "Star Wars: Knights of the Old Republic 26: Vector, Part 2"
   - "Vector 2"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_26"
-revision: 14738410
-archived: 2026-12-02
+revision: 15893579
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -137,7 +137,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic #26-Vector part 2](https://www.darkhorse.com/Comics/14-913/Star-Wars-Knights-of-the-Old-Republic-26-Vector-part-2) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20211231203153/https://www.darkhorse.com/Comics/14-913/Star-Wars-Knights-of-the-Old-Republic-26-Vector-part-2))
 - [Star Wars: Knights of the Old Republic (2006) #26](https://www.marvel.com/comics/issue/54345/star_wars_knights_of_the_old_republic_2006_26) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220525031930/https://www.marvel.com/comics/issue/54345/star_wars_knights_of_the_old_republic_2006_26))
-- [*Star Wars: Knights of the Old Republic #26*](https://www.farawaypress.com/comics/swknights/swkotor26.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211071425/https://www.farawaypress.com/comics/swknights/swkotor26.html))
+- [*Star Wars: Knights of the Old Republic #26*](https://www.farawaypress.com/comics/swknights/swkotor26.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211071425/https://www.farawaypress.com/comics/swknights/swkotor26.html))
 
 In other languages
 

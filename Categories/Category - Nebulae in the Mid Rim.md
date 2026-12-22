@@ -1,11 +1,18 @@
 ---
 title: "Category:Nebulae in the Mid Rim"
+aliases:
+  - "Category:Nebulae in the Mid Rim"
+source: "https://starwars.fandom.com/wiki/Category:Nebulae_in_the_Mid_Rim"
+revision: 15106712
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Mid Rim]]"
+  - "[[Category - Nebulae by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nebulae in the Mid Rim
+This category is for [[Nebula|nebulae]] located in the [[Mid Rim Territories|Mid Rim]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

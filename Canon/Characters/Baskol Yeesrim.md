@@ -1,8 +1,8 @@
 ---
 title: "Baskol Yeesrim"
 source: "https://starwars.fandom.com/wiki/Baskol_Yeesrim"
-revision: 15459387
-archived: 2026-12-02
+revision: 15897817
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic senators]]"
@@ -41,7 +41,7 @@ Senator [[Lott Dod]] of the Trade Federation demanded proof of these accusations
 
 ## Behind the scenes
 
-Baskol Yeesrim appeared in the [[1999]] [[Prequel trilogy|prequel trilogy]] film, [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]. The character was first identified in the new *[[Star Wars]]* [[Canon|canon]] in the [[2017]] reference book *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*.[^Geektionary-1] The name was first used in the 1999 [[Star Wars Legends|*Star Wars* Legends]] reference book [[Star Wars - Episode I - The Visual Dictionary|*Star Wars: Episode I The Visual Dictionary*]], although the book incorrectly associated it with an image of Aks Moe.[^TPMVD-3] The name was then first associated with a separate Gran on a card in the [[2001]] "[[Coruscant Limited]]" set of the *[[Star Wars Customizable Card Game]]* produced by [[Decipher]][^CCG-4]
+Baskol Yeesrim appeared in the [[1999]] [[Prequel trilogy|prequel trilogy]] film, [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]. The character was first identified in the new *[[Star Wars]]* [[Canon|canon]] in the [[2017]] reference book *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*.[^Geektionary-1] The name was first used in the 1999 [[Star Wars Legends|*Star Wars* Legends]] reference book [[Star Wars - Episode I - The Visual Dictionary|*Star Wars: Episode I The Visual Dictionary*]], although the book incorrectly associated it with an image of Aks Moe.[^TPMVD-3] The name was then first associated with a separate Gran on a card in the [[2001]] "[[Coruscant Limited]]" set of the *[[Star Wars Customizable Card Game]]* produced by [[Decipher]].[^CCG-4]
 
 ## Appearances
 

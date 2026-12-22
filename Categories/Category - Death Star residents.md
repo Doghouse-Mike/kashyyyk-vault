@@ -1,11 +1,23 @@
 ---
 title: "Category:Death Star residents"
+aliases:
+  - "Category:Death Star residents"
+source: "https://starwars.fandom.com/wiki/Category:Death_Star_residents"
+revision: 15568233
+archived: 2026-12-21
+categories:
+  - "[[Category - Space station residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Residents aboard the [[DS-1 Orbital Battle Station - Legends|DS-1 Orbital Battle Station]].
 
-# Death Star residents
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%98%E1%83%99%E1%83%95%E1%83%93%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%87%E3%82%B9%E3%83%BB%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%AE%E4%B9%97%E5%93%A1)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%96l%C3%BCm_Y%C4%B1ld%C4%B1z%C4%B1_sakinleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB_%D0%97%D1%96%D1%80%D0%BA%D0%B8_%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%96)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

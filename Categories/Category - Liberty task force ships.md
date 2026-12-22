@@ -1,11 +1,22 @@
 ---
 title: "Category:Liberty task force ships"
+aliases:
+  - "Category:Liberty task force ships"
+source: "https://starwars.fandom.com/wiki/Category:Liberty_task_force_ships"
+revision: 14105747
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships of the Alliance to Restore the Republic]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Starship - Legends|starships]] of the [[Liberty Task Force]].
 
-# Liberty task force ships
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Liberty_g%C3%B6rev_g%C3%BCc%C3%BC_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

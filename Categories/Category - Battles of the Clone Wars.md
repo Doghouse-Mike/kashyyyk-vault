@@ -1,20 +1,52 @@
 ---
 title: "Category:Battles of the Clone Wars"
+aliases:
+  - "Category:Battles of the Clone Wars"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Clone_Wars"
+revision: 15515589
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by conflict]]"
+  - "[[Category - Battles of the Republic Era]]"
+  - "[[Category - Clone Wars]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[Clone Wars]].
 
-# Battles of the Clone Wars
+> For campaigns, see [[Category - Campaigns of the Clone Wars|Category:Campaigns of the Clone Wars]].
+>
+> For missions, see [[Category - Missions of the Clone Wars|Category:Missions of the Clone Wars]].
+>
+> For events that took place during the same time frame, see [[Category - Events during the Clone Wars|Category:Events during the Clone Wars]].
+>
+> For laws and acts, see [[Category - Clone Wars laws and acts|Category:Clone Wars laws and acts]].
+>
+
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Bitvy_Klonov%C3%BDch_v%C3%A1lek)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Klonkriege)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Batallas_de_las_Guerras_Clon)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Batailles_de_la_Guerre_des_Clones)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [magyar](https://starwars.fandom.com/hu/wiki/Kateg%C3%B3ria:A_kl%C3%B3nok_h%C3%A1bor%C3%BAj%C3%A1nak_csat%C3%A1i)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Clone_Wars)
+- [norsk](https://starwars.fandom.com/no/wiki/Kategori:Klonekrigen)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Bitwy_wojen_klon%C3%B3w)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Batalhas_das_Guerras_Cl%C3%B4nicas)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Kloonisotien_taistelut)
+- [svenska](https://starwars.fandom.com/sv/wiki/Kategori:Slag_under_Klonkrigen)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Klon_Sava%C5%9Flar%C4%B1_sava%C5%9Flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (443)
+## Pages in this category (463)
 
 - [[Ambush at Ilum]]
 - [[Ambush of the Nova Defiant]]
 - [[Ambush on Ilum]]
-- [[Ambush on Orinda]]
 - [[Ambush over Ord Mantell]]
 - [[Annexation of the Qiilura system]]
 - [[Annexation of the Qiilura system - Legends|Annexation of the Qiilura system/Legends]]
@@ -33,7 +65,6 @@ tags:
 - [[Attack on a Republic troop transport - Legends|Attack on a Republic troop transport/Legends]]
 - [[Attack on a Venator-class Star Destroyer]]
 - [[Attack on Aargonar]]
-- [[Attack on Atraken]]
 - [[Attack on Bandomeer]]
 - [[Attack on Cartao]]
 - [[Attack on Chandrila (Clone Wars)]]
@@ -304,6 +335,7 @@ tags:
 - [[Battle over Coruscant (Clone Wars)]]
 - [[Battle over Kothlis]]
 - [[Battles on a rocky planet]]
+- [[Blockade at Herdessa]]
 - [[Blockade of Pantora]]
 - [[Blockade of Pantora - Legends|Blockade of Pantora/Legends]]
 - [[Blockade of Quermia]]
@@ -324,6 +356,26 @@ tags:
 - [[Capture of the Mon Calamari ship]]
 - [[Carida Incident]]
 - [[Carida incident (2)|Carida incident]]
+- [[Category - Battles of Operation Durge's Lance|Category:Battles of Operation Durge's Lance]]
+- [[Category - Battles of the Battle of Atraken|Category:Battles of the Battle of Atraken]]
+- [[Category - Battles of the Battle of Haruun Kal|Category:Battles of the Battle of Haruun Kal]]
+- [[Category - Battles of the Battle of Jabiim|Category:Battles of the Battle of Jabiim]]
+- [[Category - Battles of the Battle of Ryloth|Category:Battles of the Battle of Ryloth]]
+- [[Category - Battles of the Dark Reaper crisis|Category:Battles of the Dark Reaper crisis]]
+- [[Category - Battles of the Foerost campaign|Category:Battles of the Foerost campaign]]
+- [[Category - Battles of the hunt for a Jedi artifact|Category:Battles of the hunt for a Jedi artifact]]
+- [[Category - Battles of the hunt for Kundri Fathom|Category:Battles of the hunt for Kundri Fathom]]
+- [[Category - Battles of the Hunt for the Decimator|Category:Battles of the Hunt for the Decimator]]
+- [[Category - Battles of the Malevolence Campaign|Category:Battles of the Malevolence Campaign]]
+- [[Category - Battles of the Mission to Ord Cestus|Category:Battles of the Mission to Ord Cestus]]
+- [[Category - Battles of the Mygeeto Campaign|Category:Battles of the Mygeeto Campaign]]
+- [[Category - Battles of the Onderonian Civil War|Category:Battles of the Onderonian Civil War]]
+- [[Category - Battles of the Outer Rim Sieges|Category:Battles of the Outer Rim Sieges]]
+- [[Category - Battles of the Plan to kidnap Chancellor Palpatine|Category:Battles of the Plan to kidnap Chancellor Palpatine]]
+- [[Category - Battles of the Rise of the Cortosis Battle Droids|Category:Battles of the Rise of the Cortosis Battle Droids]]
+- [[Category - Battles of the Skytop Station campaign|Category:Battles of the Skytop Station campaign]]
+- [[Category - Battles of the Tenuutta Skirmishes|Category:Battles of the Tenuutta Skirmishes]]
+- [[Category - Battles of the Thaereian War|Category:Battles of the Thaereian War]]
 - [[Confrontation on Alzoc III]]
 - [[Conquest of Cato Neimoidia]]
 - [[Coruscant Administrative Sector terrorist attack]]
@@ -357,12 +409,12 @@ tags:
 - [[Duel on Yavin 4]]
 - [[Duel over Duro]]
 - [[Engagement near Dorin]]
-- [[Escape from Abafar]]
 - [[Escape from Abafar - Legends|Escape from Abafar/Legends]]
 - [[Escape from Rattatak]]
 - [[Evacuation of Andran]]
 - [[Evacuation of Excarga]]
 - [[Evacuation of Mirak Major]]
+- [[Fall of Atraken]]
 - [[Fall of Falleen]]
 - [[First Battle of Felucia]]
 - [[First Battle of Felucia - Legends|First Battle of Felucia/Legends]]
@@ -386,6 +438,7 @@ tags:
 - [[Kidnapping of the Papanoida daughters - Legends|Kidnapping of the Papanoida daughters/Legends]]
 - [[Liberation of Nothoiin]]
 - [[Liberation of Thaere]]
+- [[Mission on Abafar]]
 - [[Outer Rim blockades - Legends|Outer Rim blockades/Legends]]
 - [[Raid on a Separatist factory]]
 - [[Raid on Hadde]]

@@ -1,8 +1,8 @@
 ---
 title: "Jaguada's moon"
 source: "https://starwars.fandom.com/wiki/Jaguada's_moon"
-revision: 15139431
-archived: 2026-12-02
+revision: 15906031
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems moons]]"
   - "[[Category - Jaguada system locations]]"
@@ -87,7 +87,7 @@ Jaguada's moon was the sole [[Moon - Legends|moon]] of the [[Planet - Legends|pl
 
 Jaguada's moon was once a part of the [[Sith Empire - Legends|Sith Empire]],[^TEA-2] and the ancient [[Sith - Legends|Sith]] built large geometric structures that formed a complex on the moon's surface.[^DL-3] In [[25 BBY - Legends|25 BBY]],[^Date-4] [[Dooku - Legends|Dooku]] turned the complex into the [[Separatist communications facility]], using equipment for the [[Hyperwave transceiver - Legends|hyperwave transceiver]] that had been hauled there by [[Jula Shryne]]. Shortly after the [[First Battle of Geonosis - Legends|First Battle of Geonosis]] the Confederacy abandoned the facility. Near the end of the [[Clone Wars - Legends|Clone Wars]], the [[Galactic Empire - Legends|Galactic Empire]] apparently left the moon alone, although they occupied Jaguada itself.[^DL-3]
 
-A month after the war's end, [[Roan Shryne]], [[Olee Starstone]], and several other [[Great Jedi Purge - Legends|Jedi Purge]] survivors arrived aboard the the [[Corellian Engineering Corporation - Legends|Corellian]] [[Freighter - Legends|freighter]] *[[Drunk Dancer]]* into the stationary orbit on the moon's far side without being detected by the Imperial [[Jaguada garrison|troops]] on Jaguada. Using a [[Dropship - Legends|drop ship]], they slipped into the moon's thin atmosphere to the landing platform of the [[Confederacy of Independent Systems - Legends|Separatist]] communications facility.[^DL-3]
+A month after the war's end, [[Roan Shryne - Legends|Roan Shryne]], [[Olee Starstone]], and several other [[Great Jedi Purge - Legends|Jedi Purge]] survivors arrived aboard the the [[Corellian Engineering Corporation - Legends|Corellian]] [[Freighter - Legends|freighter]] *[[Drunk Dancer]]* into the stationary orbit on the moon's far side without being detected by the Imperial [[Jaguada garrison|troops]] on Jaguada. Using a [[Dropship - Legends|drop ship]], they slipped into the moon's thin atmosphere to the landing platform of the [[Confederacy of Independent Systems - Legends|Separatist]] communications facility.[^DL-3]
 
 Inside the facility, they used equipment to access the [[Jedi Temple - Legends|Jedi Temple]] [[Memory bank - Legends|databanks]] on the [[The galaxy - Legends|galactic]] [[Capital - Legends|capital]] world, [[Coruscant - Legends|Coruscant]], which inadvertently woke the early-generation [[Trade Federation - Legends|Trade Federation]] [[B1-series battle droid - Legends|B1-Series battle droids]] and [[Droideka - Legends|droidekas]] within the temple that had been shut down following the war's end.[^DL-3]
 

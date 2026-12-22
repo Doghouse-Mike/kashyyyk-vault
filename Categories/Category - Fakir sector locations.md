@@ -1,15 +1,22 @@
 ---
 title: "Category:Fakir sector locations"
+aliases:
+  - "Category:Fakir sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Fakir_sector_locations"
+revision: 14861428
+archived: 2026-12-21
+categories:
+  - "[[Category - Colonies locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fakir sector locations
+Locations in the [[Fakir sector - Legends|Fakir sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (55)
+## Pages in this category (57)
 
 - [[Abonshee]]
 - [[Abonshee system]]
@@ -20,6 +27,8 @@ tags:
 - [[Callonia]]
 - [[Callonia system]]
 - [[Callonia system - Legends|Callonia system/Legends]]
+- [[Category - Abonshee locations|Category:Abonshee locations]]
+- [[Category - Iyuta locations|Category:Iyuta locations]]
 - [[Doneer'so]]
 - [[Doneer'so system]]
 - [[Doneer'so system - Legends|Doneer'so system/Legends]]

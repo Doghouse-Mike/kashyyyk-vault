@@ -1,15 +1,25 @@
 ---
 title: "Category:Rats"
+aliases:
+  - "Category:Rats"
+source: "https://starwars.fandom.com/wiki/Category:Rats"
+revision: 15724139
+archived: 2026-12-22
+categories:
+  - "[[Category - Rodents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Rat|rats]].
 
-# Rats
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Ratten)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%98%E1%83%A0%E1%83%97%E1%83%90%E1%83%92%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (52)
+## Pages in this category (53)
 
 - [[Acid rat]]
 - [[Armored rat]]
@@ -41,6 +51,7 @@ tags:
 - [[Mine rat]]
 - [[Mole rat]]
 - [[Muckrat]]
+- [[Muckrat - Legends|Muckrat/Legends]]
 - [[Mudrat]]
 - [[Otomok wharf rat]]
 - [[Premlis rat]]

@@ -5,8 +5,8 @@ aliases:
   - "Hyperspace Navigators Guild"
   - "Hyperspace Navigators' Guild"
 source: "https://starwars.fandom.com/wiki/Hyperspace_Navigator's_Guild"
-revision: 14998269
-archived: 2026-12-02
+revision: 15891391
+archived: 2026-12-21
 categories:
   - "[[Category - Commerce and labor guilds and unions]]"
   - "[[Category - Legends articles]]"
@@ -54,10 +54,12 @@ Although the need for the Guild diminished with time, it was still operating dur
 - [[Starships of the Galaxy (Saga Edition)|*Starships of the Galaxy*, Saga Edition]]
 - *[[Knights of the Old Republic Campaign Guide]]*
 - *[[The Complete Star Wars Encyclopedia]]*
+- *[[Jedi Academy Training Manual]]*
 - *[[Galaxy of Intrigue]]*
 - *[[The Unknown Regions]]*
 - *[[Enter the Unknown]]*
 - *[[Fly Casual]]*
+- *[[Nexus of Power]]*
 
 ## Notes and references
 

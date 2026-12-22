@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: Vader's Quest (TPB)"
   - "Vader's Quest (TPB)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Vader's_Quest_(trade_paperback)"
-revision: 15288011
-archived: 2026-12-03
+revision: 15891600
+archived: 2026-12-21
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Dark Horse Comics trade paperbacks]]"
@@ -75,5 +75,5 @@ Cover art
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Vaders_Rache)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%95%E1%83%94%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%98%E1%83%A1%E1%83%98%E1%83%90_(%E1%83%A0%E1%83%91%E1%83%98%E1%83%9A%E1%83%A7%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%99%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%95%E1%83%94%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%AB%E1%83%98%E1%83%94%E1%83%91%E1%83%90_(%E1%83%A0%E1%83%91%E1%83%98%E1%83%9A%E1%83%A7%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%99%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98%29)
 - [polski](https://www.ossus.pl/biblioteka/Misja_Lorda_Vadera_(wydanie_zbiorcze%29)

@@ -1,11 +1,18 @@
 ---
 title: "Category:Naboo holidays"
+aliases:
+  - "Category:Naboo holidays"
+source: "https://starwars.fandom.com/wiki/Category:Naboo_holidays"
+revision: 12950667
+archived: 2026-12-22
+categories:
+  - "[[Category - Holidays]]"
+  - "[[Category - Naboo culture]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Naboo holidays
+This category is for [[Holiday (disambiguation)|holidays]] celebrated by the [[Naboo (people)|Naboo]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

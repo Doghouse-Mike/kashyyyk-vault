@@ -1,11 +1,16 @@
 ---
 title: "Category:ChandrilTech products"
+aliases:
+  - "Category:ChandrilTech products"
+source: "https://starwars.fandom.com/wiki/Category:ChandrilTech_products"
+revision: 7697178
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# ChandrilTech products
+For all products manufactured by [[ChandrilTech]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

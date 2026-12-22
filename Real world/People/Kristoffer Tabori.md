@@ -1,11 +1,12 @@
 ---
 title: "Kristoffer Tabori"
 source: "https://starwars.fandom.com/wiki/Kristoffer_Tabori"
-revision: 15859544
-archived: 2026-12-02
+revision: 15894677
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Empire at War - Forces of Corruption voice actors]]"
   - "[[Category - Star Wars - Knights of the Old Republic II - The Sith Lords voice actors]]"
+  - "[[Category - Star Wars - Knights of the Old Republic Remake voice actors]]"
   - "[[Category - Star Wars - Knights of the Old Republic voice actors]]"
   - "[[Category - Star Wars - The Force Unleashed voice actors]]"
   - "[[Category - Star Wars - The Old Republic voice actors]]"
@@ -36,6 +37,7 @@ tags:
 | [[2011]] | *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]* | HK-47, [[HK-51]] |
 | [[2015]] | *[[Star Wars - The Old Republic - Knights of the Fallen Empire\|Star Wars: The Old Republic: Knights of the Fallen Empire]]* | HK-47, HK-51, [[HK-55]] |
 | [[2022]] | *[[Star Wars - The Old Republic - Legacy of the Sith\|Star Wars: The Old Republic: Legacy of the Sith]]* | [[Shebs\|Shebs/HK-24]] |
+| TBD | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic Remake]]* | HK-47 |
 
 ## Sources
 

@@ -1,8 +1,8 @@
 ---
 title: "K79-H20 Imperial Troop Transport"
 source: "https://starwars.fandom.com/wiki/K79-H20_Imperial_Troop_Transport"
-revision: 15814030
-archived: 2026-12-02
+revision: 15903582
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Repulsorcraft troop transport classes]]"

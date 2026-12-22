@@ -1,15 +1,26 @@
 ---
 title: "Category:Roadways"
+aliases:
+  - "Category:Roadways"
+source: "https://starwars.fandom.com/wiki/Category:Roadways"
+revision: 13217830
+archived: 2026-12-22
+categories:
+  - "[[Category - Structures]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for roadways and routes on planetary surfaces.
 
-# Roadways
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%95%E1%83%90%E1%83%9A%E1%83%98_%E1%83%92%E1%83%96%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yollar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (153)
+## Pages in this category (157)
 
 - [[Acadi]]
 - [[Administrative Way]]
@@ -24,6 +35,9 @@ tags:
 - [[Bronzan Concourse]]
 - [[Cadaman Royal Highway]]
 - [[Capital Way]]
+- [[Category - Coronet roadways|Category:Coronet roadways]]
+- [[Category - Coruscant roadways|Category:Coruscant roadways]]
+- [[Category - Mos Eisley roadways|Category:Mos Eisley roadways]]
 - [[Celestial Way]]
 - [[Center Street]]
 - [[Central Avenue]]
@@ -39,6 +53,7 @@ tags:
 - [[Crossroads (Mustafar)]]
 - [[Crown Pass Road]]
 - [[Currahen Crossroad]]
+- [[Dodds Street]]
 - [[Dreamwalk Path]]
 - [[Drepplin Street]]
 - [[East District Trail]]

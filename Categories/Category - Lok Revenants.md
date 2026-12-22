@@ -1,11 +1,21 @@
 ---
 title: "Category:Lok Revenants"
+aliases:
+  - "Category:Lok Revenants"
+source: "https://starwars.fandom.com/wiki/Category:Lok_Revenants"
+revision: 14650288
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Pirates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Lok Revenants - Legends|Lok Revenants]].
 
-# Lok Revenants
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Lok_Hayaletleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

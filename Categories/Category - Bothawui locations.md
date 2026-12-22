@@ -1,20 +1,28 @@
 ---
 title: "Category:Bothawui locations"
+aliases:
+  - "Category:Bothawui locations"
+source: "https://starwars.fandom.com/wiki/Category:Bothawui_locations"
+revision: 15118170
+archived: 2026-12-21
+categories:
+  - "[[Category - Bothawui system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bothawui locations
+This category is for locations on [[Bothawui]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (43)
+## Pages in this category (44)
 
 - [[Blee'starn]]
 - [[Bothan relay station]]
 - [[Bothawui planetary shield]]
 - [[Breil]]
+- [[Category - Drev'starn locations|Category:Drev'starn locations]]
 - [[Cedrian Terrace]]
 - [[Consul-General Pring's diplomatic estate]]
 - [[Covepi'starn]]

@@ -3,8 +3,8 @@ title: "Police speeder"
 aliases:
   - "Police cruiser"
 source: "https://starwars.fandom.com/wiki/Police_speeder"
-revision: 15787538
-archived: 2026-12-02
+revision: 15894175
+archived: 2026-12-21
 categories:
   - "[[Category - Airspeeder models]]"
   - "[[Category - Law enforcement vehicle classes]]"
@@ -26,6 +26,7 @@ The [[Coruscant Security Force - Legends|Coruscant Security Force]] utilized a v
 ## Appearances
 
 - *[[Darth Maul - Shadow Hunter|Darth Maul: Shadow Hunter]]* (and [[Darth Maul - Shadow Hunter (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]])
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Omega Squad - Targets|Omega Squad: Targets]]" — [[Star Wars Insider 81|*Star Wars Insider* 81]]
@@ -52,6 +53,5 @@ The [[Coruscant Security Force - Legends|Coruscant Security Force]] utilized a v
 - [*The Clone Wars* Episode Guide: Pursuit of Peace](https://web.archive.org/web/20110712013027/https://www.starwars.com/theclonewars/guide/episode311.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode311.html) is defunct)
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 - *[[Star Wars Art - Concept|Star Wars Art: Concept]]*
-
-   [BARC speeder](https://web.archive.org/web/20131213012456/http://starwars.com/explore/encyclopedia/technology/barcspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/barcspeeder) is defunct)
+- [BARC speeder](https://web.archive.org/web/20131213012456/http://starwars.com/explore/encyclopedia/technology/barcspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/barcspeeder) is defunct)
 - ["Pursuit of Peace" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160917/https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide))

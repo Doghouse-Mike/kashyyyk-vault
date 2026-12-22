@@ -5,8 +5,8 @@ aliases:
   - "Josall"
   - "Sephjet"
 source: "https://starwars.fandom.com/wiki/Sephjet_Josall/Legends"
-revision: 15878254
-archived: 2026-12-03
+revision: 15905983
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -57,7 +57,7 @@ In [[22 BBY - Legends|22 BBY]], Jedi Josall was stationed at the Temple when [[M
 
 Sephjet Josall in action figure form.
 
-Sephjet Josall is played by [[Joseph Jett Sally]], a film editor of the [[Prequel trilogy]]. An action figure of Josall was released by *[[Hasbro]]* in [[2013]], along with the likes of fellow Jedi [[Sarrissa Jeng - Legends|Sarrissa Jeng]], [[Roan Shryne]], [[Khaat Qiyn - Legends|Khaat Qyin]], [[Que-Mars Redath-Gom - Legends|Que-Mars Redath-Gom]], and [[Selig Kenjenn]].
+Sephjet Josall is played by [[Joseph Jett Sally]], a film editor of the [[Prequel trilogy]]. An action figure of Josall was released by *[[Hasbro]]* in [[2013]], along with the likes of fellow Jedi [[Sarrissa Jeng - Legends|Sarrissa Jeng]], [[Roan Shryne - Legends|Roan Shryne]], [[Khaat Qiyn - Legends|Khaat Qyin]], [[Que-Mars Redath-Gom - Legends|Que-Mars Redath-Gom]], and [[Selig Kenjenn]].
 
 Although his [[Death - Legends|death]] in the Battle of Geonosis was not officially confirmed, Holocron Keeper [[Leland Chee]] listed him among Jedi who fought in the Battle who fates were unknown but likely dead in a [[2005]] [[Star Wars - Blogs|Star Wars: Blogs]] post.[^Chee-4]
 

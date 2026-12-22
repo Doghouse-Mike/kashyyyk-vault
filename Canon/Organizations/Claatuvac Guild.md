@@ -4,8 +4,8 @@ aliases:
   - "Claatuvac Guild/Canon"
   - "Claatuvac guild"
 source: "https://starwars.fandom.com/wiki/Claatuvac_Guild"
-revision: 14440334
-archived: 2026-12-02
+revision: 15897711
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Organizations of Kashyyyk]]"
@@ -27,7 +27,12 @@ tags:
 > | Leader(s) | [[Claatuvac Guildmaster]][^CL-1] |
 > | Headquarters | [[Tree Vikkilynn]], [[Kachirho]], [[Kashyyyk]][^CL-1] |
 
-The **Claatuvac Guild** was an ancient organization of [[Wookiee]] [[Cartographer|cartographers]] and [[Navigator|navigators]] reputed for their knowledge of secret [[Hyperspace|hyperspace]] [[Hyperspace route|routes]]. The Guild's headquarters were located in the [[Tree Vikkilynn]], in the settlement of [[Kachirho]], [[Kashyyyk]].[^CL-1]
+> "*and, of course, the main archive of the Claatuvac Guild in Kachirho, whose HoloGrids store countless secret hyperspace routes. Most of these are supposedly not even known to the Jedi Archives on Coruscant.*"
+>
+> ―[[Clone Marshal Commander|Commander]] [[Neyo]]
+>
+
+The **Claatuvac Guild** was an ancient organization of [[Wookiee]] [[Cartographer|cartographers]] and [[Navigator|navigators]] reputed for their knowledge of secret [[Hyperspace|hyperspace]] [[Hyperspace route|routes]]. The Guild's headquarters were located in the [[Tree Vikkilynn]], in the settlement of [[Kachirho]], [[Kashyyyk]].[^CL-1] It was said that their knowlege of hyperspace routes, which they stored on [[HoloGrid|HoloGrids]], surpassed even the [[Jedi Archives]]. The [[Galactic Republic]] helped to defend the Claatuvac Guild during the [[Battle of Kashyyyk]]. They were mentioned in the survival compendium "[[Clankers from A to Z and where to find them]]."[^OSWM-124-2]
 
 ## Sources
 
@@ -35,10 +40,12 @@ The **Claatuvac Guild** was an ancient organization of [[Wookiee]] [[Cartographe
 - *[[Allies and Adversaries]]*
 - *[[Collapse of the Republic]]*
 - *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 
 ## Notes and references
 
 [^CL-1]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
+[^OSWM-124-2]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 
 In other languages
 

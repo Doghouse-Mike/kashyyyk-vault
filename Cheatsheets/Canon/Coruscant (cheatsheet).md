@@ -138,7 +138,7 @@ tags:
 > [!tip] Trade & places
 > **Imports:** Foodstuffs, Medical goods  
 > **Exports:** Culture, Paperwork  
-> **Major cities:** [[Imperial City]], [[Abbo-Suer District]], [[Arts District]], [[B'ankor Refuge]], [[Bindai district]], [[Central District]], [[CoCo Town]], [[Federal District]], [[Capital]], [[Palace Court]] and 15 more  
+> **Major cities:** [[Imperial City]], [[Abbo-Suer District]], [[Arts District]], [[B'ankor Refuge]], [[Bindai district (2)]], [[Central District]], [[CoCo Town]], [[Federal District]], [[Capital]], [[Palace Court]] and 15 more  
 > **Points of interest:** [[Great Western Sea]], [[Manarai range]], [[Umate]]  
 
 ## Through the eras

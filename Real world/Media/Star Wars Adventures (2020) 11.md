@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Adventures (2020) 11"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_11"
-revision: 15409002
-archived: 2026-12-03
+revision: 15900078
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -20,6 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Writer | • [[Cavan Scott]]<br>• [[Anne Toole]] |
 > | Penciller | • [[Manuel Bracchi]]<br>• [[Nick Brokenshire]] |
+> | Letterer | [[Johanna Nattalie]] |
 > | Cover artist | [[Francesco Francavilla]] |
 > | **Publication information** | |
 > | Publisher | [[IDW Publishing]] |

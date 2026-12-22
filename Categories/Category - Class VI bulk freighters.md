@@ -1,11 +1,18 @@
 ---
 title: "Category:Class VI bulk freighters"
+aliases:
+  - "Category:Class VI bulk freighters"
+source: "https://starwars.fandom.com/wiki/Category:Class_VI_bulk_freighters"
+revision: 14076998
+archived: 2026-12-21
+categories:
+  - "[[Category - Bulk freighters]]"
+  - "[[Category - Corellian Engineering Corporation products]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Class VI bulk freighters
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

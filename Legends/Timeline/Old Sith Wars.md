@@ -3,8 +3,8 @@ title: "Old Sith Wars"
 aliases:
   - "Old Sith War"
 source: "https://starwars.fandom.com/wiki/Old_Sith_Wars"
-revision: 15873260
-archived: 2026-12-02
+revision: 15895279
+archived: 2026-12-21
 categories:
   - "[[Category - Conflicts during the Old Sith Wars]]"
   - "[[Category - Galactic-scale conflicts]]"
@@ -73,8 +73,8 @@ A major technological advance of the Old Sith Wars period was the [[Navigation c
   - 3996 BBY: [[Duel on Kuar]][^Atlas-1]
   - 3996 BBY: [[Battle of Foerost (Great Sith War)|Battle of Foerost]][^Atlas-1]
   - 3996 BBY: [[Battle of Coruscant (Great Sith War)|Battle of Coruscant]][^Atlas-1]
-  - 3996 BBY: [[Sith uprising]][^New-Essential-Chronology-10]
-  - 3996 BBY: [[Duel in the Senate]][^New-Essential-Chronology-10]
+  - 3996 BBY: [[Sith uprising]][^The-New-Essential-Chronology-10]
+  - 3996 BBY: [[Duel in the Senate]][^The-New-Essential-Chronology-10]
   - 3996 BBY: [[Battle of Ko Vari (Boonta)|Battle of Ko Vari]][^Atlas-1]
   - 3996 BBY: [[Battle of Kemplex Nine]][^Atlas-1]
   - 3996 BBY: [[First Battle of Iridonia]][^Knights-of-the-Old-Republic-Campaign-Guide-2]
@@ -87,22 +87,22 @@ A major technological advance of the Old Sith Wars period was the [[Navigation c
     - [[Great Sith War - Legends|Great Sith War]] ends (3996 BBY)[^Atlas-1]
 
 - [[Restoration Period]] ([[3995 BBY|3995]] - 3966 BBY)[^Knights-of-the-Old-Republic-Campaign-Guide-2]
-- [[Great Hunt (Jedi)|Great Hunt]] begins (3995 BBY)[^Shadows-and-Light-13][^The-New-Essential-Chronology-14]
-  - c. 3995 BBY: [[Cleansing of Onderon]][^Shadows-and-Light-13][^The-New-Essential-Chronology-14]
-  - c. 3995 BBY: [[Cleansing of Yavin 4]][^Shadows-and-Light-13][^The-New-Essential-Chronology-14]
-  - c. [[3994 BBY]]: [[Cleansing of Tython]][^Shadows-and-Light-13][^The-New-Essential-Chronology-14]
-  - [[3993 BBY]]: [[Cleansing of Tatooine]][^Shadows-and-Light-13][^The-New-Essential-Chronology-14]
-  - 3993 BBY: [[Cleansing of Kashyyyk]][^Shadows-and-Light-13][^The-New-Essential-Chronology-14]
-  - 3993 BBY: [[Cleansing of Korriban]][^Shadows-and-Light-13][^The-New-Essential-Chronology-14]
+- [[Great Hunt (Jedi)|Great Hunt]] begins (3995 BBY)[^Shadows-and-Light-13][^The-New-Essential-Chronology-10]
+  - c. 3995 BBY: [[Cleansing of Onderon]][^Shadows-and-Light-13][^The-New-Essential-Chronology-10]
+  - c. 3995 BBY: [[Cleansing of Yavin 4]][^Shadows-and-Light-13][^The-New-Essential-Chronology-10]
+  - c. [[3994 BBY]]: [[Cleansing of Tython]][^Shadows-and-Light-13][^The-New-Essential-Chronology-10]
+  - [[3993 BBY]]: [[Cleansing of Tatooine]][^Shadows-and-Light-13][^The-New-Essential-Chronology-10]
+  - 3993 BBY: [[Cleansing of Kashyyyk]][^Shadows-and-Light-13][^The-New-Essential-Chronology-10]
+  - 3993 BBY: [[Cleansing of Korriban]][^Shadows-and-Light-13][^The-New-Essential-Chronology-10]
   - [[Cleansing of the Nine Houses]]
-    - Great Hunt ends ([[3993 BBY]])[^Shadows-and-Light-13][^The-New-Essential-Chronology-14]
+    - Great Hunt ends ([[3993 BBY]])[^Shadows-and-Light-13][^The-New-Essential-Chronology-10]
 - [[Conclave on Exis Station]] ([[3986 BBY]])
 - [[Kanz Disorders - Legends|Kanz Disorders]] ([[3970 BBY|3970]]–[[3670 BBY]])
 
-- The [[Mandalorian Wars]] begin in [[3976 BBY]]–:[^Star-Wars-Knights-of-the-Old-Republic-15][^Jedi-vs-Sith-The-Essential-Guide-to-the-Force-16][^Chronicles-of-the-Old-Republic-17][^Knights-of-the-Old-Republic-Campaign-Guide-2]
-  - [[3976 BBY]] – [[Battle of Althir (first)|Battle of Althir]][^Warfare-18]
-  - [[3973 BBY]] – [[Battle of Cathar]][^Warfare-18]
-  - 3973–[[3965 BBY]]:[^Warfare-18]
+- The [[Mandalorian Wars]] begin in [[3976 BBY]]–:[^Star-Wars-Knights-of-the-Old-Republic-14][^Jedi-vs-Sith-The-Essential-Guide-to-the-Force-15][^Chronicles-of-the-Old-Republic-16][^Knights-of-the-Old-Republic-Campaign-Guide-2]
+  - [[3976 BBY]] – [[Battle of Althir (first)|Battle of Althir]][^Warfare-17]
+  - [[3973 BBY]] – [[Battle of Cathar]][^Warfare-17]
+  - 3973–[[3965 BBY]]:[^Warfare-17]
     - [[First battle of the Lianna system|First Battle of the Lianna system]][^Atlas-1]
     - [[Battle of the Makem system (Mandalorian Wars)|Battle of the Makem system]][^Atlas-1]
     - [[Battle of the Quermia system]][^Atlas-1]
@@ -113,14 +113,14 @@ A major technological advance of the Old Sith Wars period was the [[Navigation c
     - [[Battle of the Taskeed system]][^Atlas-1]
     - [[Battle of the Dennogra system]][^Atlas-1]
     - [[Battle of the Dernatine system (Mandalorian Wars)|Battle of the Dernatine system]][^Atlas-1]
-    - [[Raid on Corsin]][^Warfare-18]
-    - [[Raid on Azure]][^Warfare-18]
+    - [[Raid on Corsin]][^Warfare-17]
+    - [[Raid on Azure]][^Warfare-17]
   - [[3964 BBY]]:
-    - [[Battle of Flashpoint Station]][^Prime-Edition-19]
-    - [[First battle of Suurja]][^Prime-Edition-19]
-    - [[Second battle of Suurja]][^Prime-Edition-19]
-    - [[Third battle of Suurja]][^Prime-Edition-19]
-    - [[Fourth battle of Suurja]][^Prime-Edition-19]
+    - [[Battle of Flashpoint Station]][^Prime-Edition-18]
+    - [[First battle of Suurja]][^Prime-Edition-18]
+    - [[Second battle of Suurja]][^Prime-Edition-18]
+    - [[Third battle of Suurja]][^Prime-Edition-18]
+    - [[Fourth battle of Suurja]][^Prime-Edition-18]
     - [[Battle of Vanquo]][^Atlas-1]
   - [[3963 BBY]]:
     - [[Taris Siege]][^Atlas-1]
@@ -136,11 +136,11 @@ A major technological advance of the Old Sith Wars period was the [[Navigation c
     - [[Battle of Nouane]][^Atlas-1]
     - [[Battle of Dagary Minor]][^Atlas-1]
     - [[First Battle of Omonoth]][^Atlas-1]
-    - [[Battle of Myrkr (Mandalorian Wars)|Battle of Myrkr]][^Defense-20]
-    - [[Second Battle of Omonoth]][^Defense-20]
+    - [[Battle of Myrkr (Mandalorian Wars)|Battle of Myrkr]][^Defense-19]
+    - [[Second Battle of Omonoth]][^Defense-19]
     - [[Disaster on Jebble|Battle of Jebble]][^Atlas-1]
   - [[3962 BBY]]:
-    - [[Essien landing|Battle of Essien]][^War-1-21]
+    - [[Essien landing|Battle of Essien]][^War-1-20]
     - [[Battle of Halthor]]
     - [[Skirmish on Phaedacomm]]
     - [[Raid on Dantooine]]
@@ -171,25 +171,25 @@ A major technological advance of the Old Sith Wars period was the [[Navigation c
   - [[3960 BBY]]
     - [[Second battle of the Lianna system|Second Battle of the Lianna system]][^Atlas-1]
     - [[Battle of Malachor V]][^Atlas-1]
-    - The [[Mandalorian Wars]] end (3960 BBY)–:[^Star-Wars-Knights-of-the-Old-Republic-15][^Jedi-vs-Sith-The-Essential-Guide-to-the-Force-16][^Chronicles-of-the-Old-Republic-17][^Knights-of-the-Old-Republic-Campaign-Guide-2]
+    - The [[Mandalorian Wars]] end (3960 BBY)–:[^Star-Wars-Knights-of-the-Old-Republic-14][^Jedi-vs-Sith-The-Essential-Guide-to-the-Force-15][^Chronicles-of-the-Old-Republic-16][^Knights-of-the-Old-Republic-Campaign-Guide-2]
 
-- The [[Jedi Civil War]] begins ([[3959 BBY]])–:[^Star-Wars-Knights-of-the-Old-Republic-15][^The-New-Essential-Chronology-14]
+- The [[Jedi Civil War]] begins ([[3959 BBY]])–:[^Star-Wars-Knights-of-the-Old-Republic-14][^The-New-Essential-Chronology-10]
   - Unknown: [[Battle of Rodia]][^Knights-of-the-Old-Republic-Campaign-Guide-2]
   - Unknown: [[Battle of Mon Gazza (Jedi Civil War)|Battle of Mon Gazza]][^Atlas-1]
   - Unknown: [[Battle of the Lannik system (Jedi Civil War)|Battle of the Lannik system]][^Atlas-1]
-  - [[3958 BBY]]: [[Battle of Foerost (Jedi Civil War)|Battle of Foerost]][^The-New-Essential-Chronology-14]
+  - [[3958 BBY]]: [[Battle of Foerost (Jedi Civil War)|Battle of Foerost]][^The-New-Essential-Chronology-10]
   - 3958 BBY: [[Bombing of Telos IV]][^Knights-of-the-Old-Republic-Campaign-Guide-2]
-  - [[3957 BBY]]: [[Capture of Darth Revan]][^Star-Wars-Knights-of-the-Old-Republic-15]
-  - [[3956 BBY]]: [[Attack on the Endar Spire]][^Star-Wars-Knights-of-the-Old-Republic-15]
-  - 3956 BBY: [[Rescue of Bastila Shan]][^Star-Wars-Knights-of-the-Old-Republic-15]
-  - 3956 BBY: [[Destruction of Taris]][^Star-Wars-Knights-of-the-Old-Republic-15]
-  - 3956 BBY: [[Rebellion on Kashyyyk - Legends|Rebellion on Kashyyyk]][^Star-Wars-Knights-of-the-Old-Republic-15]
-  - 3956 BBY: [[Raid on the Sith Embassy]][^Star-Wars-Knights-of-the-Old-Republic-15]
-  - 3956 BBY: [[Attack on Dantooine (Jedi Civil War)|Attack on Dantooine]][^Star-Wars-Knights-of-the-Old-Republic-15]
-  - 3956 BBY: [[Skirmish aboard the Leviathan]][^Star-Wars-Knights-of-the-Old-Republic-15]
-  - 3956 BBY: [[Skirmish on Korriban]][^Star-Wars-Knights-of-the-Old-Republic-15]
-  - 3956 BBY: [[Battle of Rakata Prime]][^Star-Wars-Knights-of-the-Old-Republic-15]
-    - The [[Jedi Civil War]] ends (3956 BBY)–:[^Star-Wars-Knights-of-the-Old-Republic-15][^The-New-Essential-Chronology-14]
+  - [[3957 BBY]]: [[Capture of Darth Revan]][^Star-Wars-Knights-of-the-Old-Republic-14]
+  - [[3956 BBY]]: [[Attack on the Endar Spire]][^Star-Wars-Knights-of-the-Old-Republic-14]
+  - 3956 BBY: [[Rescue of Bastila Shan]][^Star-Wars-Knights-of-the-Old-Republic-14]
+  - 3956 BBY: [[Destruction of Taris]][^Star-Wars-Knights-of-the-Old-Republic-14]
+  - 3956 BBY: [[Rebellion on Kashyyyk - Legends|Rebellion on Kashyyyk]][^Star-Wars-Knights-of-the-Old-Republic-14]
+  - 3956 BBY: [[Raid on the Sith Embassy]][^Star-Wars-Knights-of-the-Old-Republic-14]
+  - 3956 BBY: [[Attack on Dantooine (Jedi Civil War)|Attack on Dantooine]][^Star-Wars-Knights-of-the-Old-Republic-14]
+  - 3956 BBY: [[Skirmish aboard the Leviathan]][^Star-Wars-Knights-of-the-Old-Republic-14]
+  - 3956 BBY: [[Skirmish on Korriban]][^Star-Wars-Knights-of-the-Old-Republic-14]
+  - 3956 BBY: [[Battle of Rakata Prime]][^Star-Wars-Knights-of-the-Old-Republic-14]
+    - The [[Jedi Civil War]] ends (3956 BBY)–:[^Star-Wars-Knights-of-the-Old-Republic-14][^The-New-Essential-Chronology-10]
 - The [[Sith Civil War]] begins (3956 BBY)[^Star-Wars-Knights-of-the-Old-Republic-II-The-Sith-Lords-8][^Knights-of-the-Old-Republic-Campaign-Guide-2]
 - The [[Dark Wars]] begin ([[3955 BBY]]:[^Knights-of-the-Old-Republic-Campaign-Guide-2]
   - [[Expedition to Korriban]] ([[3955 BBY|c. 3955]])[^Star-Wars-Knights-of-the-Old-Republic-II-The-Sith-Lords-8]
@@ -225,25 +225,24 @@ A major technological advance of the Old Sith Wars period was the [[Navigation c
 
 [^Atlas-1]: *[[The Essential Atlas]]*
 [^Knights-of-the-Old-Republic-Campaign-Guide-2]: *[[Knights of the Old Republic Campaign Guide]]*
-[^CSWE-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II ("Old Sith Wars")
+[^CSWE-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 407 ("Old Sith Wars")
 [^YearTYA-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Galactic Timeline|Galactic History]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history)) dates the [[Tho Yor Arrival]], as described in *[[Star Wars - Dawn of the Jedi 0|Star Wars: Dawn of the Jedi 0]]*, to the [[Standard year - Legends|year]] [[36,453 BBY|BTC 32,800]] of the [[Unidentified calendar (Treaty of Coruscant)|calendar]] based on the date of the signing of the [[Treaty of Coruscant]]. Since the difference between that calendar and the [[Galactic Standard Calendar]]—based on the date of the [[Battle of Yavin - Legends|Battle of Yavin]]—was 3,653 years per the reasoning here, the Tho Yor Arrival must have taken place in the year 36,453 BBY of the latter dating system. Therefore, the difference between the Galactic Standard Calendar and the dating system based on the Tho Yor Arrival that is featured in *[[Dawn of the Jedi - Into the Void|Dawn of the Jedi: Into the Void]]* must be 36,453 years.
 [^YearTC-5]: *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]* places the [[Treaty of Coruscant]], which served as the zero point of a [[Unidentified calendar (Treaty of Coruscant)|calendar]] adopted by the [[Galactic Senate - Legends|Galactic Senate]] following the conclusion of the [[Great Galactic War]] per ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Galactic Timeline|Galactic History]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history)), in the [[Standard year - Legends|year]] [[3653 BBY]] of the [[Galactic Standard Calendar]], which was based around the date of the [[Battle of Yavin - Legends|Battle of Yavin]]. Thus, the difference between the two dating systems is 3,653 years.
 [^Tales-of-the-Jedi-Companion-6]: "[[A Tale from the Dark Side]]" — *[[Tales of the Jedi Companion]]*
 [^Tales-of-the-Jedi-The-Freedon-Nadd-Uprising-2-7]: [[Tales of the Jedi – The Freedon Nadd Uprising 2|*Tales of the Jedi – The Freedon Nadd Uprising* 2]]
 [^Star-Wars-Knights-of-the-Old-Republic-II-The-Sith-Lords-8]: *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 [^DLotSaudio-9]: [[Tales of the Jedi - Dark Lords of the Sith (audio drama)|*Tales of the Jedi: Dark Lords of the Sith* audio drama]]
-[^New-Essential-Chronology-10]: *[[The New Essential Chronology]]*
+[^The-New-Essential-Chronology-10]: *[[The New Essential Chronology]]*
 [^Star-Wars-Knights-of-the-Old-Republic-Vindication-11]: ° *[[Star Wars - Knights of the Old Republic - Vindication|Star Wars: Knights of the Old Republic: Vindication]]*
 [^Star-Wars-Knights-of-the-Old-Republic-Homecoming-12]: [[Knights of the Old Republic 9|*Knights of the Old Republic* 9]]
 [^Shadows-and-Light-13]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Shadows and Light]]" — [[Star Wars Tales 23|*Star Wars Tales* 23]]
-[^The-New-Essential-Chronology-14]: *[[The New Essential Chronology]]*
-[^Star-Wars-Knights-of-the-Old-Republic-15]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
-[^Jedi-vs-Sith-The-Essential-Guide-to-the-Force-16]: [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
-[^Chronicles-of-the-Old-Republic-17]: [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
-[^Warfare-18]: *[[The Essential Guide to Warfare]]*
-[^Prime-Edition-19]: "[[The Taris Holofeed - Prime Edition|The Taris Holofeed: Prime Edition]]" — [[Star Wars - Knights of the Old Republic - Rebellion flip-book|*Star Wars: Knights of the Old Republic/Rebellion* flip-book]]
-[^Defense-20]: "[[Galactic Republic Defense Ministry Daily Brief KD0092|Galactic Republic Defense Ministry Daily Brief #KD0092]]" — [[Knights of the Old Republic 24|*Knights of the Old Republic* 24]]
-[^War-1-21]: [[Knights of the Old Republic - War 1|*Knights of the Old Republic: War* 1]]
+[^Star-Wars-Knights-of-the-Old-Republic-14]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+[^Jedi-vs-Sith-The-Essential-Guide-to-the-Force-15]: [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
+[^Chronicles-of-the-Old-Republic-16]: [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
+[^Warfare-17]: *[[The Essential Guide to Warfare]]*
+[^Prime-Edition-18]: "[[The Taris Holofeed - Prime Edition|The Taris Holofeed: Prime Edition]]" — [[Star Wars - Knights of the Old Republic - Rebellion flip-book|*Star Wars: Knights of the Old Republic/Rebellion* flip-book]]
+[^Defense-19]: "[[Galactic Republic Defense Ministry Daily Brief KD0092|Galactic Republic Defense Ministry Daily Brief #KD0092]]" — [[Knights of the Old Republic 24|*Knights of the Old Republic* 24]]
+[^War-1-20]: [[Knights of the Old Republic - War 1|*Knights of the Old Republic: War* 1]]
 
 | Old Sith Wars · ( · 4000 BBY · – · 3950 BBY · ) · Galactic timeline · Previous: · Post-Manderon period · ( · 5000 · – · 4000 BBY · ) · Next: · Inter-Sith Wars period · ( · 3950 · – · 2000 BBY · ) · Years of the Old Sith Wars · Beast Wars · 4000 BBY · 3999 BBY · Freedon Nadd Uprising · 3998 BBY · Krath Holy Crusade · 3997 BBY · · · 3996 BBY · Great Sith War · 3996 BBY · Cleansing of the Nine Houses · 3996 BBY · · · 3995 BBY · Great Hunt · 3995 BBY · · · 3994 BBY · · · 3993 BBY · 3990 BBY · · · 3988 BBY · · · 3986 BBY · · · 3985 BBY · · · 3984 BBY · · · 3982 BBY · 3980 BBY · · · 3978 BBY · · · 3977 BBY · · · 3976 BBY · Mandalorian Wars · 3976 BBY · · · 3974 BBY · · · 3973 BBY · · · 3970 BBY · · · 3969 BBY · · · 3968 BBY · 3967 BBY · · · 3966 BBY · · · 3965 BBY · · · 3964 BBY · · · 3963 BBY · · · 3962 BBY · 3961 BBY · · · 3960 BBY · Jedi Civil War · 3959 BBY · · · 3958 BBY · · · 3957 BBY · · · 3956 BBY · Dark Wars · 3955 BBY · · · 3954 BBY · · · 3952 BBY · · · 3951 BBY · 3950 BBY | |
 | --- | --- |
@@ -258,6 +257,6 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Eski_Sith_Sava%C5%9Flar%C4%B1)
 
 - Related categories:
-- Events during the Old Sith Wars
-- Years in the Old Sith Wars
-- Old Sith Wars
+- [[Category - Events during the Old Sith Wars|Events during the Old Sith Wars]]
+- [[Category - Years in the Old Sith Wars|Years in the Old Sith Wars]]
+- [[Category - Old Sith Wars|Old Sith Wars]]

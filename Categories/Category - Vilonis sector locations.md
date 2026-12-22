@@ -1,15 +1,22 @@
 ---
 title: "Category:Vilonis sector locations"
+aliases:
+  - "Category:Vilonis sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Vilonis_sector_locations"
+revision: 14965476
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vilonis sector locations
+Locations in the [[Vilonis sector - Legends|Vilonis sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (32)
+## Pages in this category (34)
 
 - [[Alassa Major]]
 - [[Alassa Major system]]
@@ -17,6 +24,8 @@ tags:
 - [[Belat system]]
 - [[Belat system - Legends|Belat system/Legends]]
 - [[Bretie Facility]]
+- [[Category - Kalinda system locations|Category:Kalinda system locations]]
+- [[Category - Kirima locations|Category:Kirima locations]]
 - [[Golus]]
 - [[Golus Station]]
 - [[Hyell system]]

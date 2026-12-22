@@ -3,8 +3,8 @@ title: "Red One (Resistance)"
 aliases:
   - "R1 (Resistance Pilot)"
 source: "https://starwars.fandom.com/wiki/Red_One_(Resistance)"
-revision: 15818139
-archived: 2026-12-02
+revision: 15887993
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -30,8 +30,9 @@ tags:
 > ―BB-8, recounting the Battle of Starkiller Base
 >
 
-"**Red One**," also designated "**R-1**," was a [[Pilot|pilot]] in the [[Resistance Starfighter Corps]] stationed at the [[Resistance base|base]] on [[D'Qar]] during the [[Cold War]] with the [[First Order]].[^Episode-VII-2] After the [[Hosnian Cataclysm]] in [[34 ABY]],[^Date-1] they joined eleven fellow [[Resistance pilot|Resistance pilots]] in the [[Battle of Starkiller Base|assault]] on [[Starkiller Base]] under [[Poe Dameron]]'s command as [[Flight leader|flight leader]] of [[Red Squadron (Resistance)|Red Squadron]],[^Episode-VII-2] one of the [[Resistance]]'s [[T-70 X-wing starfighter|X-wing]] squadrons.[^TFA-VD-4] During the battle, the pilot participated in multiple [[Bombing run|bombing runs]] on the [[Superweapon|superweapon]]'s oscillator before an enemy [[TIE - fo space superiority fighter|TIE fighter]] shot down Red One's [[X-wing starfighter|X-wing]]. Although Red One was killed during the attack, the remaining Resistance pilots successfully destroyed the [[Superweapon|superweapon]].[^Episode-VII-2]
+"**Red One**," also designated "**R-1**," was a [[Pilot|pilot]] in the [[Resistance Starfighter Corps]] stationed at the [[Resistance base|base]] on [[D'Qar]] during the [[Cold War]] with the [[First Order]].[^Episode-VII-2] After the [[Hosnian Cataclysm]] in [[34 ABY]],[^Date-1] they joined eleven fellow [[Resistance pilot|Resistance pilots]] in the [[Battle of Starkiller Base|assault]] on [[Starkiller Base]] under [[Poe Dameron]]'s command as [[Flight leader|flight leader]] of [[Red Squadron (Resistance)|Red Squadron]],[^Episode-VII-2] one of the [[Resistance]]'s [[T-70 X-wing starfighter|X-wing]] squadrons.[^TFA-VD-4] During the battle, the pilot participated in multiple [[Bombing run|bombing runs]] on the [[Superweapon|superweapon]]'s oscillator before an enemy [[TIE - fo space superiority fighter|TIE fighter]] shot down Red One's [[X-wing starfighter|X-wing]].[^Episode-VII-2]
 
+Although Red One was killed during the attack, the remaining Resistance pilots successfully destroyed the [[Superweapon|superweapon]].[^Episode-VII-2]
 Following the [[Battle of Crait]], [[BB-8]] informed fellow [[Astromech droid|astromech droid]] [[R2-D2]] about Red One's sacrifice.[^Poe-Dameron-28-3]
 
 ## Behind the scenes
@@ -45,7 +46,7 @@ Following the [[Battle of Crait]], [[BB-8]] informed fellow [[Astromech droid|as
 
 Red One in Lego form
 
-Red One's X-wing appears in the [[2015]] [[Sequel trilogy]] film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. The film's original subtitles incorrectly identified the character as "Star-1"; for the [[Disney+]] release, this error was corrected to "R-1."[^Episode-VII-2]
+Red One's first appeared in the [[2015]] [[Sequel trilogy]] film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. The film's original subtitles incorrectly identified the character as "Star-1"; for the [[Disney+]] release, this error was corrected to "R-1."[^Episode-VII-2]
 The character also appears as a generic Resistance pilot during a Starkiller Base battle cutscene in *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]* [[Star Wars video games|video game]].[^LEGO-5]
 
 ## Appearances

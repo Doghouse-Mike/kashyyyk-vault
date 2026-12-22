@@ -1,11 +1,16 @@
 ---
 title: "Category:Corellian Arms products"
+aliases:
+  - "Category:Corellian Arms products"
+source: "https://starwars.fandom.com/wiki/Category:Corellian_Arms_products"
+revision: 10236906
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corellian Arms products
+This category is for products from [[Corellian Arms - Legends|Corellian Arms]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

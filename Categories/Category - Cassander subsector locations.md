@@ -1,11 +1,17 @@
 ---
 title: "Category:Cassander subsector locations"
+aliases:
+  - "Category:Cassander subsector locations"
+source: "https://starwars.fandom.com/wiki/Category:Cassander_subsector_locations"
+revision: 14880177
+archived: 2026-12-21
+categories:
+  - "[[Category - Cassander sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cassander subsector locations
+This category is for locations in the [[Cassander subsector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,11 +4,12 @@ aliases:
   - "Kessel Guard"
   - "Pyke Sentinel"
 source: "https://starwars.fandom.com/wiki/Pyke_sentinel"
-revision: 15716697
-archived: 2026-12-02
+revision: 15888884
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Military units]]"
+  - "[[Category - Pyke Syndicate]]"
 affiliation:
   - "[[Pyke Syndicate]]"
 continuity: "Canon"
@@ -75,4 +76,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9E%E1%83%90%E1%83%98%E1%83%99%E1%83%98_%E1%83%93%E1%83%90%E1%83%A0%E1%83%90%E1%83%AF%E1%83%98)
 
 - Related categories:
-- Pyke Syndicate members
+- [[Category - Pyke Syndicate members|Pyke Syndicate members]]

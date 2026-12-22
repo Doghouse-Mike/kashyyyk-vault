@@ -1,8 +1,8 @@
 ---
 title: "Drill ship"
 source: "https://starwars.fandom.com/wiki/Drill_ship"
-revision: 15221680
-archived: 2026-12-02
+revision: 15906422
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Starship classes]]"
@@ -22,7 +22,7 @@ tags:
 > | **Usage** | |
 > | Affiliation | [[E'ronoh's military]][^Convergence-1] |
 
-**Drill ships** were a type of [[Starship|starship]] with long, sharp noses on the prow of their ship used for ramming into other ships, and were even capable of splitting small [[Asteroid|asteroids]]. They were used during the [[Eiram and E'ronoh War]] as part of [[E'ronoh's fleet]].[^Convergence-1] in [[382 BBY]].[^Date-2] The [[Spiral-class Viz-Core Eviscerator|*Spiral*-class Viz-Core Eviscerator]] was a model of drill ship.[^EFV-3]
+**Drill ships** were a type of [[Starship|starship]] with long, sharp noses on the prow of their ship used for ramming into other ships, and were even capable of splitting small [[Asteroid|asteroids]]. They were used during the [[Eiram and E'ronoh War]] as part of [[E'ronoh's fleet]].[^Convergence-1] in [[382 BBY]].[^Date-2] The [[Spiral-class Viz-Core Eviscerator|*Spiral*-class Viz-Core Eviscerator]] was a model of drill ship.[^EFV-3] Drill ships were originally used to mine [[Marble|marble]] and [[Gemstone|gemstones]] on [[E'ronoh]] before being retrofitted for war.[^Convergence-1]
 
 ## Appearances
 

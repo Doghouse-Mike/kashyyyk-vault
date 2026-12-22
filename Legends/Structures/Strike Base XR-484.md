@@ -1,8 +1,8 @@
 ---
 title: "Strike Base XR-484"
 source: "https://starwars.fandom.com/wiki/Strike_Base_XR-484"
-revision: 14996329
-archived: 2026-12-03
+revision: 15900031
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Ossus locations]]"
@@ -38,7 +38,7 @@ The members of the [[Raven Squad]] consistently referred to the base as "the Nes
 
 ## History
 
-The majority of the ship wreckage around XR-484 was the result of crashes caused by the [[Cron Supernova - Legends|Cron Supernova]] [[3996 BBY|centuries ago]]. However, the remains of newer vessels were also present at the time of the [[Third Galactic War|third Galactic War]]. This lead to suggestions that atmospheric or gravitational conditions somehow resulted in a higher-than-average distribution of crashed ships in this specific area.[^Codex-1]
+The majority of the ship wreckage around XR-484 was the result of crashes caused by the [[Cron Supernova - Legends|Cron Supernova]] [[3996 BBY|centuries ago]]. However, the remains of newer vessels were also present at the time of the [[Third Galactic War|third Galactic War]]. This led to suggestions that atmospheric or gravitational conditions somehow resulted in a higher-than-average distribution of crashed ships in this specific area.[^Codex-1]
 
 ## Appearances
 

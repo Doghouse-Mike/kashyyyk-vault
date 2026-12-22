@@ -1,11 +1,17 @@
 ---
 title: "Category:Communications satellites"
+aliases:
+  - "Category:Communications satellites"
+source: "https://starwars.fandom.com/wiki/Category:Communications_satellites"
+revision: 15633102
+archived: 2026-12-21
+categories:
+  - "[[Category - Communications]]"
+  - "[[Category - Satellites]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Communications satellites
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

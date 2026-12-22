@@ -1,15 +1,27 @@
 ---
 title: "Category:Battles of Mustafar"
+aliases:
+  - "Category:Battles of Mustafar"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Mustafar"
+revision: 11975831
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Mustafar system]]"
+  - "[[Category - Mustafarian culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles, missions, conflicts, etc. on or around [[Mustafar - Legends|Mustafar]].
 
-# Battles of Mustafar
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%A3%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A4%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (34)
 
 - [[Action at Mustafar]]
 - [[Attack on Mustafar]]
@@ -19,6 +31,7 @@ tags:
 - [[Battle of Mustafar (disambiguation)]]
 - [[Battle of Mustafar (Galactic Civil War)]]
 - [[Battle of Mustafar (Imperial Period)]]
+- [[Category - Battles of the Imperial-Mustafarian conflict|Category:Battles of the Imperial-Mustafarian conflict]]
 - [[Devastation of Mustafar]]
 - [[Devastation of Mustafar - Legends|Devastation of Mustafar/Legends]]
 - [[Duel on Mustafar]]

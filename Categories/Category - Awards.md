@@ -1,15 +1,28 @@
 ---
 title: "Category:Awards"
+aliases:
+  - "Category:Awards"
+source: "https://starwars.fandom.com/wiki/Category:Awards"
+revision: 13968535
+archived: 2026-12-21
+categories:
+  - "[[Category - Society and culture]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Awards, medals, and honors granted by various governments and organizations in the galaxy.
 
-# Awards
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Auszeichnungen)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:R%C3%A9compenses)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%98%E1%83%9A%E1%83%93%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%96d%C3%BCller)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (90)
+## Pages in this category (95)
 
 - [[Artom's Cluster]]
 - [[Artom's Wings]]
@@ -23,6 +36,11 @@ tags:
 - [[Black Sun Token of Heroism]]
 - [[Boonta Cup]]
 - [[Bothan Friendship Award]]
+- [[Category - Alliance to Restore the Republic awards|Category:Alliance to Restore the Republic awards]]
+- [[Category - Awards and decorations of the Imperial Military (Sith Empire)|Category:Awards and decorations of the Imperial Military (Sith Empire)]]
+- [[Category - Galactic Empire awards|Category:Galactic Empire awards]]
+- [[Category - Galactic Republic awards|Category:Galactic Republic awards]]
+- [[Category - New Republic awards|Category:New Republic awards]]
 - [[Ceremonial shoulder cord]]
 - [[Chandrillian Freedom Medal]]
 - [[Chandrillian Freedom Medal - Legends|Chandrillian Freedom Medal/Legends]]

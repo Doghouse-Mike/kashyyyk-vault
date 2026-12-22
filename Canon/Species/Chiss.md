@@ -4,8 +4,8 @@ aliases:
   - "Blueskin"
   - "Chiss path"
 source: "https://starwars.fandom.com/wiki/Chiss"
-revision: 15705464
-archived: 2026-12-02
+revision: 15885431
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Human and Near-Human species]]"
@@ -13,7 +13,7 @@ categories:
 counterpart: "[[Chiss - Legends]]"
 designation: "Sentient"
 classification:
-  - "Near-human"
+  - "Alien"
 homeworld:
   - "[[Csilla]]"
 diet:
@@ -37,7 +37,7 @@ tags:
 > |---|---|
 > | **Biological classification** | |
 > | Designation | [[Sentience\|Sentient]][^Thrawn-1] |
-> | Classification | [[Near-human (2)\|Near-human]][^Thrawn-1] |
+> | Classification | [[Alien]][^Thrawn-1] |
 > | **Physical characteristics** | |
 > | Average height | Much smaller than a [[Kilji]][^LE-2] |
 > | Skin color | [[Color\|Blue]][^Thrawn-1] |
@@ -184,4 +184,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A7%D0%B8%D1%81%D0%B8)
 
 - Related categories:
-- Chiss
+- [[Category - Chiss|Chiss]]

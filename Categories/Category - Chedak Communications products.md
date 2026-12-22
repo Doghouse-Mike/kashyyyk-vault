@@ -1,11 +1,16 @@
 ---
 title: "Category:Chedak Communications products"
+aliases:
+  - "Category:Chedak Communications products"
+source: "https://starwars.fandom.com/wiki/Category:Chedak_Communications_products"
+revision: 6302027
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chedak Communications products
+For all products manufactured by [[Chedak Communications]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,0 +1,15 @@
+---
+title: "Category:Images from Choice"
+aliases:
+  - "Category:Images from Choice"
+source: "https://starwars.fandom.com/wiki/Category:Images_from_Choice"
+revision: 14770384
+archived: 2026-12-21
+tags:
+  - fandom/starwars
+---
+Images from ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Choice]]"
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Im%C3%A1genes_de_Elecci%C3%B3n)

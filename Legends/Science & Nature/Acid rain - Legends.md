@@ -3,8 +3,8 @@ title: "Acid rain/Legends"
 aliases:
   - "Acid rain/Legends"
 source: "https://starwars.fandom.com/wiki/Acid_rain/Legends"
-revision: 15793134
-archived: 2026-12-02
+revision: 15887484
+archived: 2026-12-21
 categories:
   - "[[Category - Acids]]"
   - "[[Category - Legends articles]]"
@@ -42,6 +42,7 @@ Acid rain was a common phenomenon on [[Factory world - Legends|factory worlds]],
 - *[[Yoda - Dark Rendezvous|Yoda: Dark Rendezvous]]* (and [[Yoda - Dark Rendezvous (unabridged audiobook)|unabridged audiobook]])
 - [[Yoda - Dark Rendezvous (abridged audiobook)|*Yoda: Dark Rendezvous* abridged audiobook]]
 - "[[Debts to Pay]]" — [[Star Wars - Edge of the Empire Game Master's Kit|*Star Wars: Edge of the Empire* Game Master's Kit]]
+- *[[The Rise and Fall of Darth Vader]]* (Mentioned only)
 - *[[Star Wars - Jedi Knight - Jedi Academy|Star Wars: Jedi Knight: Jedi Academy]]* (First appearance)
 - [[Legacy (2013) 14|*Legacy* (2013) 14]]
 - [[Legacy (2013) 15|*Legacy* (2013) 15]]

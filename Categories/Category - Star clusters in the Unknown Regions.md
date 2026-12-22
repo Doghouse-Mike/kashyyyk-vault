@@ -1,11 +1,18 @@
 ---
 title: "Category:Star clusters in the Unknown Regions"
+aliases:
+  - "Category:Star clusters in the Unknown Regions"
+source: "https://starwars.fandom.com/wiki/Category:Star_clusters_in_the_Unknown_Regions"
+revision: 15106772
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Unknown Regions]]"
+  - "[[Category - Star clusters by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star clusters in the Unknown Regions
+This category is for [[Star cluster|star clusters]] located in the [[Unknown Regions]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

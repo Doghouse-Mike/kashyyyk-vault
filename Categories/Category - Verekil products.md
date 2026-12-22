@@ -1,11 +1,16 @@
 ---
 title: "Category:Verekil products"
+aliases:
+  - "Category:Verekil products"
+source: "https://starwars.fandom.com/wiki/Category:Verekil_products"
+revision: 7705837
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Verekil products
+For all products manufactured by [[Verekil]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

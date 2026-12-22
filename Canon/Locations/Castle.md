@@ -1,8 +1,8 @@
 ---
 title: "Castle"
 source: "https://starwars.fandom.com/wiki/Castle"
-revision: 15810386
-archived: 2026-12-02
+revision: 15887717
+archived: 2026-12-21
 categories:
   - "[[Category - Building types]]"
   - "[[Category - Canon articles]]"
@@ -88,4 +88,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AA%E1%83%98%E1%83%AE%E1%83%94-%E1%83%93%E1%83%90%E1%83%A0%E1%83%91%E1%83%90%E1%83%96%E1%83%98)
 
 - Related categories:
-- Castles
+- [[Category - Castles|Castles]]

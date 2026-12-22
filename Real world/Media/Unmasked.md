@@ -1,8 +1,8 @@
 ---
 title: "Unmasked"
 source: "https://starwars.fandom.com/wiki/Unmasked"
-revision: 15631655
-archived: 2026-12-03
+revision: 15886027
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -145,7 +145,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid]]   - [[LE-series droid]] - [[RJ unit]] - [[Security droid]]   - Palace security droid (First identified as Palace security droid) - [[Training droid]]   - [[Marksman-H training remote]] |
+| - [[Astromech droid]]   - [[LE-series droid]] - [[RJ unit]] - [[Security droid]]   - Palace security droid (First identified as Palace security droid) - [[Training droid]]   - [[Marksman-series Remote]]     - [[Marksman-H training remote]] |
 | --- |
 
 Events

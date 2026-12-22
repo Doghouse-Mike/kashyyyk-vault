@@ -1,11 +1,17 @@
 ---
 title: "Category:Isotope-5 droids"
+aliases:
+  - "Category:Isotope-5 droids"
+source: "https://starwars.fandom.com/wiki/Category:Isotope-5_droids"
+revision: 14131214
+archived: 2026-12-22
+categories:
+  - "[[Category - Battle droids]]"
+  - "[[Category - Droids by model]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Isotope-5 droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

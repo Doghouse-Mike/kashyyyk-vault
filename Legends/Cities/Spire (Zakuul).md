@@ -1,8 +1,8 @@
 ---
 title: "Spire (Zakuul)"
 source: "https://starwars.fandom.com/wiki/Spire_(Zakuul)"
-revision: 15466146
-archived: 2026-12-03
+revision: 15897688
+archived: 2026-12-21
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Legends articles]]"
@@ -11,9 +11,11 @@ points_of_interest:
   - "[[District 1]]"
   - "[[District 36]]"
   - "[[District 52]]"
+  - "[[Office Complex Skybridge]]"
   - "[[Palace of the Eternal Dragon]]"
   - "[[Skytrooper Factory]]"
   - "[[Vankaysar Bridge]]"
+  - "[[Zakuul Office Complex]]"
 affiliation:
   - "[[Eternal Empire]]"
 continuity: "Legends"
@@ -28,11 +30,13 @@ tags:
 > |---|---|
 > | **Location information** | |
 > | Celestial body | [[Zakuul]][^TOR-TS-1] |
-> | Points of interest | • [[District 1]][^TOR-TS-1]<br>• [[District 36]][^TOR-Firebrand-2]<br>• [[District 52]][^TOR-TS-1]<br>• [[Palace of the Eternal Dragon]][^KotET-6-3]<br>• [[Skytrooper Factory]][^KotFE-3-4]<br>• [[Vankaysar Bridge]][^KotFE-10-5] |
+> | Points of interest | • [[District 1]][^TOR-TS-1]<br>• [[District 36]][^TOR-Firebrand-2]<br>• [[District 52]][^TOR-TS-1]<br>• Maintenance Catwalks[^KotFE-3-3]<br>• [[Office Complex Skybridge]][^KotFE-3-3]<br>• [[Palace of the Eternal Dragon]][^KotET-6-4]<br>• [[Skytrooper Factory]][^KotFE-3-3]<br>• [[Vankaysar Bridge]][^KotFE-10-5]<br>• [[Zakuul Office Complex]][^KotFE-3-3] |
 > | **Societal information** | |
 > | Affiliation | [[Eternal Empire]][^TOR-TS-1] |
 
-The **Spire**, also known as **Zakuul City**, was the [[Capital - Legends|capital]] [[City - Legends|city]] of the [[Planet - Legends|planet]] [[Zakuul]]. A shining golden metropolis that sprawled outwards from the central tower, the Spire was a vertical city, with skyscrapers and pyramid-shaped buildings suspended above each other in a climb nearly to the [[Atmosphere - Legends|atmosphere]]. All roads on Zakuul eventually led to the Spire, which was built atop the [[Old World]]—[[Emperor - Legends|Emperor]] [[Tenebrae|Valkorion's]] first attempt at building a city, which had not been grand enough for him. The very peak of the Spire reached out past the planet's atmosphere and contained the Emperor's throne room, where the [[Eternal Throne]] was located.
+The **Spire**, also known as **Zakuul City**, was the [[Capital - Legends|capital]] [[City - Legends|city]] of the [[Planet - Legends|planet]] [[Zakuul]]. A shining golden metropolis that sprawled outwards from the central tower, the Spire was a vertical city, with skyscrapers and pyramid-shaped buildings suspended above each other in a climb nearly to the [[Atmosphere - Legends|atmosphere]].
+
+All roads on Zakuul eventually led to the Spire, which was built atop the [[Old World]]—[[Emperor - Legends|Emperor]] [[Tenebrae|Valkorion's]] first attempt at building a city, which had not been grand enough for him. The very peak of the Spire reached out past the planet's atmosphere and contained the Emperor's throne room, where the [[Eternal Throne]] was located.
 
 ## Appearances
 
@@ -48,8 +52,8 @@ Zakuul City at night
 
 [^TOR-TS-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* — Codex: "The Spire"
 [^TOR-Firebrand-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* — Codex: "Firebrand"
-[^KotET-6-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* — Chapter VI: The Dragon's Maw
-[^KotFE-3-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* — Chapter III: Outlander
+[^KotFE-3-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* — Chapter III: Outlander
+[^KotET-6-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* — Chapter VI: The Dragon's Maw
 [^KotFE-10-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* — Chapter X: Anarchy In Paradise
 
 ## External links

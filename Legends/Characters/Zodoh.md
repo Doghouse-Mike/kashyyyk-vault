@@ -1,8 +1,8 @@
 ---
 title: "Zodoh"
 source: "https://starwars.fandom.com/wiki/Zodoh"
-revision: 15391881
-archived: 2026-12-03
+revision: 15893682
+archived: 2026-12-21
 categories:
   - "[[Category - Crime lords]]"
   - "[[Category - Enslavers]]"
@@ -170,9 +170,9 @@ Zodoh was created by author [[John Jackson Miller]] and artist [[Ivan Rodriguez]
 [^EAO1-5]: [[Star Wars - The Essential Atlas Online Companion|The Essential Atlas Extra: Outer Rim Sectors]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-outer-rim-sectors)) ([backup link](https://web.archive.org/web/20180325111127/https://www.starwars.com/news/essential-atlas-outer-rim-sectors))
 [^EAO2-6]: [[The Knight Errant Gazetteer|Essential Atlas Extra: The Knight Errant Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter))
 [^KE-7]: [[Knight Errant (novel)|*Knight Errant*]]
-[^JJM5-8]: [*Star Wars: Knight Errant—Deluge #5*](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge5.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170106220225/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge5.html))
+[^JJM5-8]: [*Star Wars: Knight Errant—Deluge #5*](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge5.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170106220225/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge5.html))
 [^SWKE9-9]: [[Knight Errant - Deluge 4|*Knight Errant: Deluge* 4]]
 [^SWKE10-10]: [[Knight Errant - Deluge 5|*Knight Errant: Deluge* 5]]
-[^JJM2-11]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
-[^JJM1-12]: [*Star Wars: Knight Errant—Deluge #1*](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094854/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge1.html))
+[^JJM2-11]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
+[^JJM1-12]: [*Star Wars: Knight Errant—Deluge #1*](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094854/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge1.html))
 [^DH-13]: [2011: The Year of Star Wars](https://web.archive.org/web/20160411004417/https://www.darkhorse.com/Blog/321/2011-year-star-wars) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com)  ([original link](https://www.darkhorse.com/Blog/321/2011-year-star-wars) is obsolete)

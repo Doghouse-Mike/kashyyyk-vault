@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish bounty hunter (Tatooine)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_bounty_hunter_(Tatooine)"
-revision: 15466454
-archived: 2026-12-03
+revision: 15906492
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Bounty hunters]]"

@@ -1,15 +1,15 @@
 ---
 title: "Dojarat"
 source: "https://starwars.fandom.com/wiki/Dojarat"
-revision: 15765106
-archived: 2026-12-02
+revision: 15893309
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Bounty Hunters' Guild bounty hunters]]"
   - "[[Category - Bounty hunters]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Nobility]]"
+  - "[[Category - Ualaq]]"
 homeworld:
   - "[[Prospera Jang]]"
 skin_color:
@@ -27,7 +27,7 @@ tags:
 > | **Biographical information** | |
 > | Homeworld | [[Prospera Jang]][^The-Bounty-Hunter-Code-From-the-Files-of-Boba-Fett-1] |
 > | **Descriptive information** | |
-> | Species | [[Ualaq - Legends\|Ualaq]] [[Aqualish - Legends\|Aqualish]][^The-Bounty-Hunter-Code-From-the-Files-of-Boba-Fett-1] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Ualaq - Legends\|Ualaq]])[^The-Bounty-Hunter-Code-From-the-Files-of-Boba-Fett-1] |
 > | Gender | [[Gender - Legends\|Male]][^The-Bounty-Hunter-Code-From-the-Files-of-Boba-Fett-1] |
 > | Eye color | [[Color - Legends\|Black]][^The-Bounty-Hunter-Code-From-the-Files-of-Boba-Fett-1] |
 > | Skin color | Gray[^The-Bounty-Hunter-Code-From-the-Files-of-Boba-Fett-1] |

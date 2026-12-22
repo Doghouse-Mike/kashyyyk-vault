@@ -1,11 +1,17 @@
 ---
 title: "Category:Assemblers"
+aliases:
+  - "Category:Assemblers"
+source: "https://starwars.fandom.com/wiki/Category:Assemblers"
+revision: 12001054
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Assemblers
+This category is for **[[Assembler|Assemblers]]**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

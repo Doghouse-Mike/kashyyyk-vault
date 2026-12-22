@@ -1,11 +1,18 @@
 ---
 title: "Category:Almak sector locations"
+aliases:
+  - "Category:Almak sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Almak_sector_locations"
+revision: 14895218
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Almak sector locations
+Locations in the [[Almak sector - Legends|Almak sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

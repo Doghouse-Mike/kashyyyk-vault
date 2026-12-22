@@ -1,8 +1,8 @@
 ---
 title: "Tarrin Datch's father"
 source: "https://starwars.fandom.com/wiki/Tarrin_Datch's_father"
-revision: 15142738
-archived: 2026-12-03
+revision: 15890282
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Humans]]"
@@ -24,7 +24,7 @@ tags:
 
 The **father** of [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Starfighter - Legends|starfighter]] [[Pilot - Legends|pilot]] [[Tarrin Datch - Legends|Tarrin Datch]] was a [[Human - Legends|Human]] [[Gender - Legends|male]]. Datch also had brothers, one [[Tarrin Datch's sister|sister]], and a [[Tarrin Datch's mother|mother]]. The Datch [[Parent - Legends|parents]] were the proprietors of [[Pellezara station]], in the [[Duro system - Legends|Duro system]].[^Galaxy-Guide-1]
 
-Tarrin's father once grounded his son for three weeks, literally, assigning him to work in traffic control and resupply, after attempting a miniature [[Koiogran turn]] in a [[Bulk freighter - Legends|bulk freighter]] that destroyed a dozen [[Beacon pod|beacon pods]] in the process.[^Galaxy-Guide-1]
+Tarrin's father once grounded his son for three weeks, literally, assigning him to work in traffic control and resupply, after attempting a miniature [[Koiogran turn - Legends|Koiogran turn]] in a [[Bulk freighter - Legends|bulk freighter]] that destroyed a dozen [[Beacon pod|beacon pods]] in the process.[^Galaxy-Guide-1]
 
 In [[1 ABY - Legends|1 ABY]], Tarrin joined the Rebel Alliance. Although he missed his family, he knew better than to involve them in the [[Galactic Civil War - Legends|Galactic Civil War]], for their safety.[^Galaxy-Guide-1]
 

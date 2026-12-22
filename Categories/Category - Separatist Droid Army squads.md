@@ -1,11 +1,16 @@
 ---
 title: "Category:Separatist Droid Army squads"
+aliases:
+  - "Category:Separatist Droid Army squads"
+source: "https://starwars.fandom.com/wiki/Category:Separatist_Droid_Army_squads"
+revision: 10674906
+archived: 2026-12-22
+categories:
+  - "[[Category - Separatist Droid Army units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Separatist Droid Army squads
+This category is for [[Squad|squads]] of the [[Separatist Droid Army]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

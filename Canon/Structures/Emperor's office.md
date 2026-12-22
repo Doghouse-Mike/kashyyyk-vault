@@ -5,8 +5,8 @@ aliases:
   - "Chancellor's office"
   - "Palpatine's chambers"
 source: "https://starwars.fandom.com/wiki/Emperor's_office"
-revision: 15708281
-archived: 2026-12-02
+revision: 15904289
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscant rooms]]"

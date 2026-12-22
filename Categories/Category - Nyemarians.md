@@ -1,11 +1,17 @@
 ---
 title: "Category:Nyemarians"
+aliases:
+  - "Category:Nyemarians"
+source: "https://starwars.fandom.com/wiki/Category:Nyemarians"
+revision: 7706085
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nyemarians
+This category is for [[Nyemarian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

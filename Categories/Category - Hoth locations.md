@@ -1,18 +1,39 @@
 ---
 title: "Category:Hoth locations"
+aliases:
+  - "Category:Hoth locations"
+source: "https://starwars.fandom.com/wiki/Category:Hoth_locations"
+revision: 15089282
+archived: 2026-12-21
+categories:
+  - "[[Category - Hoth system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the ice world of [[Hoth]].
 
-# Hoth locations
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_de_Hoth)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%9D%E1%83%97%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hoth_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (60)
+## Pages in this category (68)
 
 - [[Adamas Space Station]]
 - [[Bay 3]]
+- [[Category - Clabburn Tundra locations|Category:Clabburn Tundra locations]]
+- [[Category - Echo Base locations|Category:Echo Base locations]]
+- [[Category - Echo Stations|Category:Echo Stations]]
+- [[Category - Glacial Fissure locations|Category:Glacial Fissure locations]]
+- [[Category - Highmount Ridge locations|Category:Highmount Ridge locations]]
+- [[Category - Icefall Plains locations|Category:Icefall Plains locations]]
+- [[Category - Starship Graveyard locations|Category:Starship Graveyard locations]]
+- [[Category - Whiterock Wastes locations|Category:Whiterock Wastes locations]]
 - [[Ceyan Range]]
 - [[Ceyan Range Raceway]]
 - [[Ceyan Range - Legends|Ceyan Range/Legends]]

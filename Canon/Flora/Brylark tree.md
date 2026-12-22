@@ -1,8 +1,8 @@
 ---
 title: "Brylark tree"
 source: "https://starwars.fandom.com/wiki/Brylark_tree"
-revision: 15366948
-archived: 2026-12-02
+revision: 15892194
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Trees]]"
@@ -54,6 +54,7 @@ The **Brylark tree** was a type of [[Tree|tree]] whose wood was as strong as met
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/%C3%81rbol_Brylark)
+- [français](https://starwars.fandom.com/fr/wiki/Arbre_Brylark)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%91%E1%83%A0%E1%83%90%E1%83%98%E1%83%9A%E1%83%90%E1%83%A0%E1%83%99%E1%83%98%E1%83%A1_%E1%83%AE%E1%83%94)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%96%E3%83%A9%E3%82%A4%E3%83%A9%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%84%E3%83%AA%E3%83%BC)
 - [polski](https://www.ossus.pl/biblioteka/Drzewo_brylark)

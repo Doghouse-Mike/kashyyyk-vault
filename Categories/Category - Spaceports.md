@@ -1,15 +1,27 @@
 ---
 title: "Category:Spaceports"
+aliases:
+  - "Category:Spaceports"
+source: "https://starwars.fandom.com/wiki/Category:Spaceports"
+revision: 14274946
+archived: 2026-12-22
+categories:
+  - "[[Category - Structures]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category for [[Spaceport|spaceports]].
 
-# Spaceports
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Espaciopuertos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Spatioports)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A1%E1%83%9B%E1%83%9D%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (501)
+## Pages in this category (504)
 
 - [['Snakes' Den'|"Snakes' Den"]]
 - [[A'Lenba starport]]
@@ -76,6 +88,9 @@ tags:
 - [[Capra Spaceport]]
 - [[Carannia Spaceport]]
 - [[Carannia Spaceport - Legends|Carannia Spaceport/Legends]]
+- [[Category - Coruscant spaceports|Category:Coruscant spaceports]]
+- [[Category - Kuat Passenger Port locations|Category:Kuat Passenger Port locations]]
+- [[Category - Shadowports|Category:Shadowports]]
 - [[Celanon Spaceport]]
 - [[Chafflock]]
 - [[Charbi City Spaceport]]

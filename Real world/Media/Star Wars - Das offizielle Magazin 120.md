@@ -1,8 +1,8 @@
 ---
 title: "Star Wars - Das offizielle Magazin 120"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_120"
-revision: 15432159
-archived: 2026-12-03
+revision: 15890698
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -61,3 +61,7 @@ Newsstand cover
 ## Notes and references
 
 [^Jedi-Bibliothek-1]: [Cover und Inhalt zum *Offiziellen Star Wars Magazin* und *JOTW* #120](https://jedi-bibliothek.de/2025/11/cover-inhalt-offizielles-star-wars-magazin-120/) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20251220194443/https://jedi-bibliothek.de/2025/11/cover-inhalt-offizielles-star-wars-magazin-120/))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_120)

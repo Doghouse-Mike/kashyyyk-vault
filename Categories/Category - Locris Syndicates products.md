@@ -1,11 +1,16 @@
 ---
 title: "Category:Locris Syndicates products"
+aliases:
+  - "Category:Locris Syndicates products"
+source: "https://starwars.fandom.com/wiki/Category:Locris_Syndicates_products"
+revision: 8510970
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locris Syndicates products
+This category is for products from [[Locris Syndicates - Legends|Locris Syndicates]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

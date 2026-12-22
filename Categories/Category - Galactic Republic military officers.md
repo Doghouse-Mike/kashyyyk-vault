@@ -1,15 +1,28 @@
 ---
 title: "Category:Galactic Republic military officers"
+aliases:
+  - "Category:Galactic Republic military officers"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_military_officers"
+revision: 15304938
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic military personnel]]"
+  - "[[Category - Military officers by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for officers who served in the military of the [[Galactic Republic - Legends|Galactic Republic]].
 
-# Galactic Republic military officers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Oficiales_militares_de_la_Rep%C3%BAblica_Gal%C3%A1ctica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%AB%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A4%E1%83%98%E1%83%AA%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Cumhuriyet_askeri_subaylar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (186)
+## Pages in this category (191)
 
 - [[Aliss]]
 - [[Alliance I Captain]]
@@ -44,6 +57,11 @@ tags:
 - [[Carness]]
 - [[Caroowar]]
 - [[Cassius Madine]]
+- [[Category - Galactic Republic admirals and generals|Category:Galactic Republic admirals and generals]]
+- [[Category - Galactic Republic military captains|Category:Galactic Republic military captains]]
+- [[Category - Judicial Forces officers|Category:Judicial Forces officers]]
+- [[Category - Republic Army officers|Category:Republic Army officers]]
+- [[Category - Republic Navy officers|Category:Republic Navy officers]]
 - [[Ceryss]]
 - [[Cha]]
 - [[Chalik]]

@@ -1,15 +1,24 @@
 ---
 title: "Category:2011 releases"
+aliases:
+  - "Category:2011 releases"
+source: "https://starwars.fandom.com/wiki/Category:2011_releases"
+revision: 12548614
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 2011 releases
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:2011_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:2011_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (200)
+## Pages in this category (203)
 
 - [[2011 Topps Star Wars Dog Tags Inserts]]
 - [[2011 Topps Star Wars Galaxy Series 6]]
@@ -19,6 +28,8 @@ tags:
 - [[Altar of Mortis (episode)]]
 - [[Aquatic Adventure]]
 - [[Carnage of Krell]]
+- [[Category - 2011 articles and stories|Category:2011 articles and stories]]
+- [[Category - 2011 miscellaneous releases|Category:2011 miscellaneous releases]]
 - [[Chewbacca Returns]]
 - [[Choices of One]]
 - [[Citadel Rescue]]
@@ -40,6 +51,7 @@ tags:
 - [[Darth Vader and the Lost Command 5]]
 - [[Episode II - Coruscant|Episode II: Coruscant]]
 - [[Episode III - Coruscant|Episode III: Coruscant]]
+- [[Episode III - Utapau|Episode III: Utapau]]
 - [[Fate of the Jedi - Ascension|Fate of the Jedi: Ascension]]
 - [[Fate of the Jedi - Ascension (audiobook)|Fate of the Jedi: Ascension (audiobook)]]
 - [[Fate of the Jedi - Conviction|Fate of the Jedi: Conviction]]

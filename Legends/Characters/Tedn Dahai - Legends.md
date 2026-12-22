@@ -3,8 +3,8 @@ title: "Tedn Dahai/Legends"
 aliases:
   - "Tedn Dahai/Legends"
 source: "https://starwars.fandom.com/wiki/Tedn_Dahai/Legends"
-revision: 15806831
-archived: 2026-12-03
+revision: 15889595
+archived: 2026-12-21
 categories:
   - "[[Category - Bith]]"
   - "[[Category - Figrin D'an and the Modal Nodes members]]"
@@ -113,6 +113,7 @@ In 2007, the Kenner mold was reissued as part of an exclusive Wal-Mart Commemora
 - *[[Star Wars Encyclopedia]]*
 - [[The Official Star Wars Fact File 38|*The Official Star Wars Fact File* 38]] DAN 1-2: Figrin D'an and the Modal Nodes
 - *[[Ultimate Alien Anthology]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Tatooine – Mos Eisley Cantina]] (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
@@ -123,8 +124,7 @@ In 2007, the Kenner mold was reissued as part of an exclusive Wal-Mart Commemora
    "[[Rogues Gallery (department)|Rogues Gallery: You're Barred!]]" — [[Star Wars Insider 144|*Star Wars Insider* 144]]
 - [[The Star Wars Holiday Special Cantina - Who's Who|*The Star Wars Holiday Special* Cantina: Who's Who]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170707044749/https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend)) ([original link](https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend) is obsolete)
 - [[Slugthrowers - An Overview of Popular Music and Musicians in a Galaxy Far, Far Away|Slugthrowers: An Overview of Popular Music and Musicians in a Galaxy Far, Far Away]]: [Part 2](https://web.archive.org/web/20180414233101/https://www.starwars.com/news/slugthrowers-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/slugthrowers-part-2) is obsolete)
-
-   [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
+- [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Life Size"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Life_Size"
-revision: 15772265
-archived: 2026-12-03
+revision: 15887250
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -48,32 +48,32 @@ tags:
 
 Characters
 
-| - [[Anakin Skywalker]][^Edelweiss-1] - [[Luke Skywalker]][^Edelweiss-1] - [[Maul]][^Edelweiss-1] - [[R2-D2]][^Edelweiss-1] - [[Yoda]][^Edelweiss-1] |
+| - [[Anakin Skywalker]] - [[Luke Skywalker]] - [[Maul]] - [[R2-D2]] - [[Yoda]] |
 | --- |
 
 Locations
 
-| - [[The galaxy]][^Edelweiss-1] |
+| - [[The galaxy]] |
 | --- |
 
 Organizations and titles
 
-| - [[Darth]][^Edelweiss-1] |
+| - [[Darth]] |
 | --- |
 
 Sentient species
 
-| - [[Porg]][^Edelweiss-1] - [[Wampa]][^Edelweiss-1] - [[Wookiee]][^Edelweiss-1] |
+| - [[Porg]] - [[Wampa]] - [[Wookiee]] |
 | --- |
 
 Weapons and technology
 
-| - [[Lightsaber]][^Edelweiss-1]   - [[Darth Maul's double-bladed lightsaber]][^Edelweiss-1]   - [[Skywalker lightsaber]][^Edelweiss-1]   - [[Yoda's lightsaber]][^Edelweiss-1] |
+| - [[Lightsaber]]   - [[Darth Maul's double-bladed lightsaber]]   - [[Skywalker lightsaber]]   - [[Yoda's lightsaber]] |
 | --- |
 
 Miscellanea
 
-| - [[Claw]][^Edelweiss-1] |
+| - [[Claw]] |
 | --- |
 
 ## Sources

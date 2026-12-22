@@ -4,8 +4,8 @@ aliases:
   - "Fluttercraft"
   - "Wookiee fluttercraft"
 source: "https://starwars.fandom.com/wiki/Raddaugh_Gnasp_fluttercraft"
-revision: 15817998
-archived: 2026-12-02
+revision: 15895415
+archived: 2026-12-21
 categories:
   - "[[Category - Appazanna Engineering Works products]]"
   - "[[Category - Canon articles]]"
@@ -88,4 +88,5 @@ The ***Raddaugh Gnasp* fluttercraft**,[^rebelsvisual-1] also known as **Wookiee 
 
 In other languages
 
+- [español](https://starwars.fandom.com/es/wiki/Nave_ligera_Raddaugh_Gnasp)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%A9%E3%83%89%E3%83%BC%E3%83%BB%E3%83%8A%E3%82%B9%E3%83%97%E3%83%BB%E3%83%95%E3%83%A9%E3%83%83%E3%82%BF%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88)

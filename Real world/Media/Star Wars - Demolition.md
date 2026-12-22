@@ -5,8 +5,8 @@ aliases:
   - "Demolition"
   - "Star Wars Demolition"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Demolition"
-revision: 15883308
-archived: 2026-12-03
+revision: 15899910
+archived: 2026-12-21
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends console and computer games]]"
@@ -161,6 +161,16 @@ The games ravaged a number of areas, with Jabba pulling strings to make each hap
 Cast
 
 | - [[Aurra Sing - Legends\|Aurra Sing]]: [[Tasia Valenza]] - [[Boba Fett - Legends\|Boba Fett]] / [[Bib Fortuna - Legends\|Bib Fortuna]] / [[General - Legends\|General]] [[Otto]] / [[Lobot - Legends\|Lobot]]: [[Tom Kane]] - [[Wade Vox]]: Holt McCallany - [[Pugwis]] / [[Lando Calrissian - Legends\|Tamtel Skreej]]: [[Kevin Michael Richardson]] - [[Darth Maul - Legends\|Darth Maul]] / [[Malakili - Legends\|Malakili]]: [[Jess Harnell]] - [[Lyn Me - Legends\|Lyn Me]]/[[Ghia]]/[[Tia (pilot)\|Tia]]: [[Grey Griffin\|Grey DeLisle]] - [[Jabba Desilijic Tiure - Legends\|Jabba the Hutt]] / [[Boushh - Legends\|Boushh]] / [[Battle droid - Legends\|Battle droid]]: [[Clint Bajakian]] |
+| --- |
+
+Crew
+
+| **Designed and Developed by Luxoflux Corp.**   - [[Adrian Stephens]], Peter Morawiec, Cary Hara, [[Edvard Toth]], David Goodrich, Justin Rasch, Micah Linton, Khang Pham - Dreamcast Art Update: Jeremy Engleman   **LucasArts Entertainment**   - Production Manager: Mike Galio - Project Writer/Researcher: [[W. Haden Blackman]] - Lead Testers/Gameplay Consultants: [[Alex Neuse]], Andy Alamano - Testers/Gameplay Consultants: [[Bryan Finoki]], Maximilian Alexander Roghi, David Felton - Original Star Wars music composed by [[John Williams]] - Additional Music Composition and Arrangements: David Levison - Sound Designers: [[Jory K. Prum]], Michael Frayne, David Levison, [[Clint Bajakian]] - Voice Effects Processing: David Wayne Collins - Sound Department Manager: Jeff Kliment - Sound Department Coordinator: Malena Slettom - Original Star Wars Sound Effects: [[Ben Burtt]] - Producer/Director: Voice: [[Darragh O'Farrell]] - Associate Voice Director: [[W. Haden Blackman]] - Voice Production Supervisor: Peggy Bartlett - Voice Editors: [[Cindy F. Wong\|Cindy Wong]], Hans Larson - Voices Recorded at:   - ScreenMusic Studios, Studio City, CA   - LucasArts Entertainment Company, LLC, San Rafael, CA - Director of Product Marketing: [[Tom Byron]] - Public Relations Director: [[Tom Sarris]] - Public Relations Manager: Heather Twist Phillips - Public Relations Coordinator: Thea Crosby-Levine - Public Relations Assistant: [[Alexis Mervin]] - Internet Manager: Jim Passalacqua - Web Master: [[Scott Barrett]] - Marketing Coordinator: Karina Hallum - Manual Writing: [[Michael Gallo\|Mike Gallo]], [[Mollie Boero]], W. Haden Blackman - Graphic Designers: Christopher Inclenrock, [[Patty Hill]] - Product Support Manager: Paul Purdy - Hint Line Supervisor: Tabitha Tosti - Quality Assurance Manager: Dan Pettit - Archivists: [[Wendy Kaplan]], [[Kellie Walker]] - Additional Cutscene Models: Patrick Sirk, Mai Lea Nguyen, Kristen Russell - Special Thanks: [[Stacy Cheregotis]], [[Chris Gollaher]], Dan Riha, [[Allan Kausch]], [[Sean O'Connor]], Simon Jeffery, Camela B. Martin, [[Garry M. Gaber\|Garry Gaber]]   **Activision, Inc.**   - Producer: Bryant Bustamante - Associate Producer: Gene Bahng - Executive Producer: Mugali Tegulapalle - Senior VP/GM of North America Studios: [[Stephen Crane]] - EVP, Worldwide Studios: Michael Pole - Creative Director: Graham Fuchs - Production Coordinator: Dan Atkins - Production Tester: Joe Shackelford   **Cutscenes by Dream Theater, Inc**   - Producers: Kevin Susman, Larry Paolicelli - Directors: Ali Davoudian, Larry Paolicelli - Art Director & Digital Effects Supervisor: Mohammed Davoudian - Editorial: Patrick Williams - Animation Leads: Daniel Herrera, Hyon Kim - Digital Artists: Gary Abrahamian, Elisabeth Arko, EM, Deana Conley, Eric Ehemann, B. Fletcher, David Hickey, Vincent Wenshen Kuo, [[Scott May]], Chris Severin, Suzanne Smith, Chantell N. Stapp, Anthony Vasquez, John Wissle   **Activision Quality Assurance**   - Console QA Manager: Joe Favazza - Senior Project Lead: Ben DeGuzman - Project Lead: Jason Potter - Floor Lead: Bruce Campbell - QA Testers: Jared Kitchens, Daniel Lee, Joseph Luna, Rodrigo Reyes, Jim Robles, Trey Smith, Jimmy Sun, [[Ken Tsang]] |
+| --- |
+
+Special thanks
+
+| - Bill Anker, Maria Bustamante, Chris Archer, Michael Hand, Brian Bright, Brian Clarke, Paula Cuneo, Stacey Drellishak, Adam Goldberg, Todd Q. Jefferson, Madlena Morini, Talmadge Morning, Jeff Poffenbarger, George Rose, Brian Simkin, Stacy Sooter, Dave Stohl, Marc Turndorf, Nicole Willick - Very Special Thanks: [[George Lucas]] |
 | --- |
 
 ## Appearances

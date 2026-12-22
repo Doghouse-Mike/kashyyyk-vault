@@ -1,11 +1,12 @@
 ---
 title: "Dumerin"
 source: "https://starwars.fandom.com/wiki/Dumerin"
-revision: 15209443
-archived: 2026-12-02
+revision: 15886360
+archived: 2026-12-21
 categories:
   - "[[Category - Chagrians]]"
   - "[[Category - Galactic Republic military officers]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Majors]]"
   - "[[Category - Males]]"
@@ -24,6 +25,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Chagrian - Legends\|Chagrian]][^SWTOR-1] |
 > | Gender | [[Gender - Legends\|Male]][^SWTOR-1] |
+> | Pronouns | He/him[^SWTOR-1] |
 > | Eye color | [[Color - Legends\|Blue]][^SWTOR-1] |
 > | Skin color | Blue[^SWTOR-1] |
 > | **Chronological & political information** | |

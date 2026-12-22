@@ -1,11 +1,18 @@
 ---
 title: "Category:Korvix Vorn locations"
+aliases:
+  - "Category:Korvix Vorn locations"
+source: "https://starwars.fandom.com/wiki/Category:Korvix_Vorn_locations"
+revision: 13611690
+archived: 2026-12-22
+categories:
+  - "[[Category - Nihil locations]]"
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Korvix Vorn locations
+Locations on the *[[Korvix Vorn]]*
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,33 @@
 ---
 title: "Category:Dining establishments"
+aliases:
+  - "Category:Dining establishments"
+  - "Dining establishment"
+source: "https://starwars.fandom.com/wiki/Category:Dining_establishments"
+revision: 12227069
+archived: 2026-12-21
+categories:
+  - "[[Category - Businesses]]"
+  - "[[Category - Commercial buildings]]"
+  - "[[Category - Companies by type]]"
+  - "[[Category - Entertainment]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Restaurants, clubs, diners, and similar establishments throughout [[The galaxy|the galaxy]].
 
-# Dining establishments
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Gastst%C3%A4tten)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Establecimientos_de_comida)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%99%E1%83%95%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90%E1%83%AC%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Estabelecimentos_de_refei%C3%A7%C3%B5es)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yemek_i%C5%9Fletmeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (200)
+## Pages in this category (207)
 
 - [[12 Tavern]]
 - [[27th Hour Social Club]]
@@ -41,6 +59,13 @@ tags:
 - [[Calamari Cafe]]
 - [[Calliandro's]]
 - [[Canto Bites]]
+- [[Category - Bars and clubs|Category:Bars and clubs]]
+- [[Category - Batuu dining establishments|Category:Batuu dining establishments]]
+- [[Category - Cafes|Category:Cafes]]
+- [[Category - Cantinas|Category:Cantinas]]
+- [[Category - Coruscant dining establishments|Category:Coruscant dining establishments]]
+- [[Category - Fast food establishments|Category:Fast food establishments]]
+- [[Category - Tapcafes|Category:Tapcafes]]
 - [[Cedrian Terrace]]
 - [[Chandler's Royale]]
 - [[Chow room]]

@@ -1,8 +1,8 @@
 ---
 title: "Shydopp"
 source: "https://starwars.fandom.com/wiki/Shydopp"
-revision: 15568033
-archived: 2026-12-03
+revision: 15898465
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Outer Rim Territories sentient species]]"
@@ -30,7 +30,12 @@ tags:
 > | **Sociocultural characteristics** | |
 > | Point of origin | [[Morak]][^MVG-2] |
 
-**Shydopps** were a [[Sentience|sentient]] [[Species|species]] from the [[Planet|planet]] [[Morak]].[^MVG-2] After the fall of the [[Galactic Empire|Empire]], [[Shydopp pirates]] attacked shipments of [[Rhydonium|rhydonium]] being delivered to an [[Morak Imperial remnants|Imperial remnant]], as well as [[Din Djarin]] and [[Migs Mayfeld]], who were disguised as members of the remnant.[^Chapter-15-The-Believer-1] The Shydopp [[Vorg Alsum]] was a [[Prisoner|prisoner]] of the [[New Republic]].[^Chapter-14-3] Another Shydopp served as a [[Starfighter|fighter]] [[Pilot|pilot]] in [[Gorian Shard]]'s [[Gorian Shard's pirate crew|crew]].[^Chapter-17-4]
+> "*Like this one time, a crew of Shydopp pirates came to my stand and ordered a big batch of this cheesy, golden roasted veg. They loved it so much that they left me a treasure map as a tip! Now I just gotta figure out how to get to Morak.*"
+>
+> ―[[Hugo Durant]]
+>
+
+**Shydopps** were a [[Sentience|sentient]] [[Species|species]] from the [[Planet|planet]] [[Morak]].[^MVG-2] After the fall of the [[Galactic Empire|Empire]], [[Shydopp pirates]] attacked shipments of [[Rhydonium|rhydonium]] being delivered to an [[Morak Imperial remnants|Imperial remnant]], as well as [[Din Djarin]] and [[Migs Mayfeld]], who were disguised as members of the remnant.[^Chapter-15-The-Believer-1] The Shydopp [[Vorg Alsum]] was a [[Prisoner|prisoner]] of the [[New Republic]].[^Chapter-14-4] Another Shydopp served as a [[Starfighter|fighter]] [[Pilot|pilot]] in [[Gorian Shard]]'s [[Gorian Shard's pirate crew|crew]].[^Chapter-17-5]
 
 ## Appearances
 
@@ -75,13 +80,15 @@ tags:
 - *[[Star Wars - The Mandalorian Handbook|Star Wars: The Mandalorian Handbook]]* (First identified as Shydopp)
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 - *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
+- *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
 
 ## Notes and references
 
 [^Chapter-15-The-Believer-1]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 15 - The Believer|Chapter 15: The Believer]]"
 [^MVG-2]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
-[^Chapter-14-3]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 14 - The Tragedy|Chapter 14: The Tragedy]]"
-[^Chapter-17-4]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 17 - The Apostate|Chapter 17: The Apostate]]"
+[^Cookbook-3]: *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
+[^Chapter-14-4]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 14 - The Tragedy|Chapter 14: The Tragedy]]"
+[^Chapter-17-5]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 17 - The Apostate|Chapter 17: The Apostate]]"
 
 In other languages
 
@@ -92,4 +99,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%89%E3%83%83%E3%83%97)
 
 - Related categories:
-- Shydopps
+- [[Category - Shydopps|Shydopps]]

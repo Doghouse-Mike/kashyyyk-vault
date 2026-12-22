@@ -1,11 +1,16 @@
 ---
 title: "Category:Suits"
+aliases:
+  - "Category:Suits"
+source: "https://starwars.fandom.com/wiki/Category:Suits"
+revision: 15289069
+archived: 2026-12-22
+categories:
+  - "[[Category - Apparel by type]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Suits
+This category is for various types of [[Suit|suits]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

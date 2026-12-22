@@ -1,11 +1,19 @@
 ---
 title: "Category:Star Temples"
+aliases:
+  - "Category:Star Temples"
+source: "https://starwars.fandom.com/wiki/Category:Star_Temples"
+revision: 13078829
+archived: 2026-12-22
+categories:
+  - "[[Category - Kwa culture]]"
+  - "[[Category - Pre-Republic]]"
+  - "[[Category - Transportation technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Temples
+[[Star Temple|Star Temples]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

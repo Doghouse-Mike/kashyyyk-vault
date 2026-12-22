@@ -1,17 +1,26 @@
 ---
 title: "Category:Droid armor"
+aliases:
+  - "Category:Droid armor"
+source: "https://starwars.fandom.com/wiki/Category:Droid_armor"
+revision: 12007075
+archived: 2026-12-21
+categories:
+  - "[[Category - Armor]]"
+  - "[[Category - Droid parts]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid armor
+This category is for different types of [[Armor - Legends|armor]] that was installed on [[Droid - Legends|droids]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (26)
 
 - [[Blayne's liquid metal]]
+- [[Category - J-3DI costumes|Category:J-3DI costumes]]
+- [[Category - K-A0S costumes|Category:K-A0S costumes]]
 - [[Composite heavy plating]]
 - [[Droid capacitor armor]]
 - [[Droid diatium plating]]

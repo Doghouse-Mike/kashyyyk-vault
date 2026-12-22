@@ -1,15 +1,26 @@
 ---
 title: "Category:Belsavis locations"
+aliases:
+  - "Category:Belsavis locations"
+source: "https://starwars.fandom.com/wiki/Category:Belsavis_locations"
+revision: 15135739
+archived: 2026-12-21
+categories:
+  - "[[Category - Belsavis system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Belsavis]].
 
-# Belsavis locations
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_de_Belsavis)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (39)
 
 - [[Ancient Prison Caverns]]
 - [[Belsavis prison]]
@@ -18,6 +29,12 @@ tags:
 - [[Brathflen Corporation's Medcenter]]
 - [[Bubbling Mud]]
 - [[Burning Wound]]
+- [[Category - Ancient Prison Caverns locations|Category:Ancient Prison Caverns locations]]
+- [[Category - High Security Section locations|Category:High Security Section locations]]
+- [[Category - Locations in the Tomb|Category:Locations in the Tomb]]
+- [[Category - Maximum Security Section locations|Category:Maximum Security Section locations]]
+- [[Category - Minimum Security Section locations|Category:Minimum Security Section locations]]
+- [[Category - Section X locations|Category:Section X locations]]
 - [[Corridor]]
 - [[Eternity Vault]]
 - [[High Security Section]]

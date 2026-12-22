@@ -1,8 +1,8 @@
 ---
 title: "Altyr V"
 source: "https://starwars.fandom.com/wiki/Altyr_V"
-revision: 15803844
-archived: 2026-12-02
+revision: 15892861
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Confederation planets]]"
@@ -34,6 +34,7 @@ points_of_interest:
   - "[[Altyr V base]]"
   - "[[Ops]]"
   - "[[Communications room]]"
+  - "[[Blue Sector (Altyr V)]]"
 other_species:
   - "Humans"
 languages:
@@ -64,7 +65,7 @@ tags:
 > | Class | Terrestrial[^MOS-3] |
 > | Atmosphere | [[Atmosphere - Legends\|Type I]] [[Oxygen - Legends\|oxygen]] mix[^MOS-3] |
 > | Terrain | Rocky[^MOS-3] |
-> | Points of interest | • [[Altyr V base]][^MOS-3]<br>• [[Ops]][^MOS-3]<br>• [[Communications room]][^MOS-3] |
+> | Points of interest | • [[Altyr V base]][^MOS-3]<br>• [[Ops]][^MOS-3]<br>• [[Communications room]][^MOS-3]<br>• [[Blue Sector (Altyr V)\|Blue Sector]] |
 > | **Societal information** | |
 > | Other species | [[Human - Legends\|Humans]][^MOS-3] |
 > | Primary language(s) | [[Galactic Basic Standard - Legends\|Galactic Basic Standard]][^MOS-3] |
@@ -107,7 +108,7 @@ As the Empire became more destabilized at the close of the [[Galactic Civil War 
 
 Katarn returns from an Imperial asteroid moments before its implosion.
 
-During [[Lightsaber - Legends|lightsaber]] training, the [[Dark Empire]] began an [[Battle of Altyr V (Galactic Civil War)|assault]] on the planet. The Republic leadership discovered two [[Imperial artificial asteroids]] in orbit, bombarding the base's shield and pinning the Republic forces down until a large-scale assault could be staged. After the ground force landed, Katarn stole one of their [[Lambda-class T-4a shuttle - Legends|Imperial shuttles]] and infiltrated one of the asteroids. Onboard, he redirected its weapon to the other [[Asteroid - Legends|astreroid]], destroying it. He then forced the implosion of the other, barely escaping himself. Katarn left for the Dromund Kaas, feeling it call to him, while Jade and other New Republic forces evacuated the base.[^MOS-3]
+During [[Lightsaber - Legends|lightsaber]] training, the [[Dark Empire]] began an [[Battle of Altyr V (Galactic Civil War)|assault]] on the planet. The Republic leadership discovered two [[Imperial artificial asteroids]] in orbit, bombarding the base's shield and pinning the Republic forces down until a large-scale assault could be staged. After the ground force landed, the [[Unidentified New Republic commander|base's commander]] diverted [[Squad 2 (Altyr V)|squads 2]] and [[Squad 5 (Altyr V)|5]] to the [[Blue Sector (Altyr V)|Blue Sector]] area and rallied the [[Troop - Legends|troops]] against the invading [[Galactic Empire - Legends|Imperials]]. While Jade and other New Republic forces staged a diversion, Katarn stole one of their [[Lambda-class T-4a shuttle - Legends|Imperial shuttles]] and infiltrated one of the asteroids. Onboard, he redirected its weapon to the other [[Asteroid - Legends|astreroid]], destroying it. He then forced the implosion of the other, barely escaping himself. Katarn left for the Dromund Kaas, feeling it call to him, while Jade and other New Republic forces evacuated the base.[^MOS-3]
 
 ### Second Galactic Civil War
 

@@ -1,11 +1,22 @@
 ---
 title: "Category:Sith Empire fleets"
+aliases:
+  - "Category:Sith Empire fleets"
+source: "https://starwars.fandom.com/wiki/Category:Sith_Empire_fleets"
+revision: 13424172
+archived: 2026-12-22
+categories:
+  - "[[Category - Fleets]]"
+  - "[[Category - Military units and formations of the Imperial Navy (Sith Empire)]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Fleets of the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]].
 
-# Sith Empire fleets
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sith_%C4%B0mparatorlu%C4%9Fu_filolar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

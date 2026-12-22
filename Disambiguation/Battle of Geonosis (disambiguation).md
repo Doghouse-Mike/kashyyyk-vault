@@ -4,8 +4,8 @@ aliases:
   - "Battle on Geonosis"
   - "Mission to Geonosis"
 source: "https://starwars.fandom.com/wiki/Battle_of_Geonosis_(disambiguation)"
-revision: 14246717
-archived: 2026-12-02
+revision: 15886782
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Geonosis]]"
   - "[[Category - Disambiguation pages]]"

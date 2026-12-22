@@ -3,8 +3,8 @@ title: "Liberation of Gerrard V"
 aliases:
   - "Battle of Gerrard V"
 source: "https://starwars.fandom.com/wiki/Liberation_of_Gerrard_V"
-revision: 15824151
-archived: 2026-12-02
+revision: 15905291
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 1 ABY]]"
   - "[[Category - Battles of Gerrard V]]"

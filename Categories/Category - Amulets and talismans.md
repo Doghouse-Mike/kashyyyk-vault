@@ -1,11 +1,16 @@
 ---
 title: "Category:Amulets and talismans"
+aliases:
+  - "Category:Amulets and talismans"
+source: "https://starwars.fandom.com/wiki/Category:Amulets_and_talismans"
+revision: 13185801
+archived: 2026-12-21
+categories:
+  - "[[Category - Archaeological artifacts by type]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Amulets and talismans
+This category is for **amulets and talismans**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

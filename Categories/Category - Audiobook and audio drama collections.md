@@ -1,11 +1,15 @@
 ---
 title: "Category:Audiobook and audio drama collections"
+aliases:
+  - "Category:Audiobook and audio drama collections"
+source: "https://starwars.fandom.com/wiki/Category:Audiobook_and_audio_drama_collections"
+revision: 15684576
+archived: 2026-12-21
+categories:
+  - "[[Category - Book collections]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Audiobook and audio drama collections
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

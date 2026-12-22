@@ -4,8 +4,8 @@ aliases:
   - "Delta Twelve Skysprite"
   - "Delta-12"
 source: "https://starwars.fandom.com/wiki/Delta-12_Skysprite-class"
-revision: 15459077
-archived: 2026-12-02
+revision: 15895348
+archived: 2026-12-21
 categories:
   - "[[Category - Delta-series]]"
   - "[[Category - Legends articles]]"
@@ -76,7 +76,7 @@ The **Delta-12 *Skysprite*** was a two-being [[Starfighter - Legends|starfighter
 
 A *Skysprite* in a hyperspace docking ring
 
-Designed by [[Kuat Systems Engineering - Legends|Kuat Systems Engineering]] using the same hull as the [[Delta-7 Aethersprite-class light interceptor - Legends|Delta-7 *Aethersprite*-class starfighter]], the Delta-12 was a long-range reconnaissance fighter developed with an elongated cockpit to fit two individuals. The *Skysprite* was a wedge-shaped starfighter like the Delta-7 model. The Delta-12 featured no onboard [[Hyperdrive - Legends|hyperdrive]], though the *Skysprite* could link up with a [[Syliure-31 hyperspace docking ring - Legends|Syliure-31 long-range hyperdrive module]] to reach lightspeed. The model featured no weaponry so that it could be more easily marketed for civilian sales. Because of the storage space and limited amenities, the [[Jedi Order - Legends|Jedi Order]] made use of the model as VIP couriers. With more advanced shield technology, strong armor, and a powerful sensor suite, the starfighter was an upgrade from the original Delta-7. Despite not being equipped with weapons, the internal systems built into the Delta-7 remained in the Delta-12 and could easily be utilized to weaponize the ship.[^FAD-1]
+Designed by [[Kuat Systems Engineering - Legends|Kuat Systems Engineering]] using the same hull as the [[Delta-7 Aethersprite-class light interceptor - Legends|Delta-7 *Aethersprite*-class starfighter]], the Delta-12 was conceived for both [[Pilot - Legends|pilot]] training and long-range scouting, its lengthened [[Cockpit - Legends|cockpit]] placing the two occupants one behind the other. The *Skysprite* was a wedge-shaped starfighter like the Delta-7 model. The Delta-12 featured no onboard [[Hyperdrive - Legends|hyperdrive]], though the *Skysprite* could link up with a [[Syliure-31 hyperspace docking ring - Legends|Syliure-31 long-range hyperdrive module]] to reach lightspeed. The model featured no weaponry so that it could be more easily marketed for civilian sales. Its speed, cargo capacity and spartan comfort made it attractive to the [[Jedi Order - Legends|Jedi Order]], which often employed it to carry VIPs. With more advanced shield technology, strong armor, and a powerful sensor suite, the starfighter was an upgrade from the original Delta-7. Despite not being equipped with weapons, the internal systems built into the Delta-7 remained in the Delta-12 and could easily be utilized to weaponize the ship. A modest refit and a computer upgrade would allow it to mount light, or even medium, [[Laser cannon - Legends|laser cannons]].[^FAD-1]
 
 ## History
 

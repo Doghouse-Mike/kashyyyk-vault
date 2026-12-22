@@ -1,11 +1,18 @@
 ---
 title: "Category:Campaigns in Hutt Space"
+aliases:
+  - "Category:Campaigns in Hutt Space"
+source: "https://starwars.fandom.com/wiki/Category:Campaigns_in_Hutt_Space"
+revision: 15528316
+archived: 2026-12-21
+categories:
+  - "[[Category - Campaigns by location]]"
+  - "[[Category - Conflicts of Hutt Space]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Campaigns in Hutt Space
+This category is for military campaigns that took place in [[Hutt Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

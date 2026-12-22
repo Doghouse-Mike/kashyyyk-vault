@@ -1,20 +1,29 @@
 ---
 title: "Category:Hyperdrive parts"
+aliases:
+  - "Category:Hyperdrive parts"
+source: "https://starwars.fandom.com/wiki/Category:Hyperdrive_parts"
+revision: 6073023
+archived: 2026-12-21
+categories:
+  - "[[Category - Hyperdrive units]]"
+  - "[[Category - Starship engine components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hyperdrive parts
+This category is for [[Hyperdrive - Legends|hyperdrive]] parts.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (46)
 
 - [[7300 hyperdrive regulator]]
 - [[Alluvial damper]]
 - [[Alluvial damper - Legends|Alluvial damper/Legends]]
 - [[Carbonite insert]]
+- [[Category - Hyperdrive motivator parts|Category:Hyperdrive motivator parts]]
+- [[Category - Hyperdrive motivators|Category:Hyperdrive motivators]]
 - [[Flux capacitor connector - Legends|Flux capacitor connector/Legends]]
 - [[Fulstar plate]]
 - [[Gravitic sensor]]

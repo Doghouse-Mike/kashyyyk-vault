@@ -1,15 +1,29 @@
 ---
 title: "Category:Hapans"
+aliases:
+  - "Category:Hapans"
+source: "https://starwars.fandom.com/wiki/Category:Hapans"
+revision: 12285678
+archived: 2026-12-21
+categories:
+  - "[[Category - Hapes Consortium]]"
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Hapan|Hapans]].
 
-# Hapans
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Hapan%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Hapaner)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Hapanos)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hapanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (55)
+## Pages in this category (56)
 
 - [[Aleson Gray]]
 - [[AlGray]]
@@ -20,6 +34,7 @@ tags:
 - [[Benwick Chell]]
 - [[Beyele]]
 - [[Brak]]
+- [[Category - Hapan royals|Category:Hapan royals]]
 - [[Chelik]]
 - [[Chelik's daughter]]
 - [[DeDeToo]]

@@ -1,11 +1,23 @@
 ---
 title: "Category:Type II atmosphere planets"
+aliases:
+  - "Category:Type II atmosphere planets"
+source: "https://starwars.fandom.com/wiki/Category:Type_II_atmosphere_planets"
+revision: 14719107
+archived: 2026-12-22
+categories:
+  - "[[Category - Planets by atmospheric type]]"
+  - "[[Category - Type II atmosphere astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] with a Type II [[Atmosphere|atmosphere]]—one in which most [[Species|species]] were advised to wear [[Breath mask|breath masks]].
 
-# Type II atmosphere planets
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:II_%E1%83%A2%E1%83%98%E1%83%9E%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A2%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%A4%E1%83%94%E1%83%A0%E1%83%9D%E1%83%A1_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:T%C3%BCr_II_atmosfer_gezegenler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations in grid square T-14"
+aliases:
+  - "Category:Locations in grid square T-14"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_T-14"
+revision: 12413362
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations in grid square T-14
+This category is for astronomical locations or objects located in [[Standard Galactic Grid|grid]] square T-14.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

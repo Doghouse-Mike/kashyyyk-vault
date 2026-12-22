@@ -1,15 +1,31 @@
 ---
 title: "Category:Starships"
+aliases:
+  - "Category:Starships"
+source: "https://starwars.fandom.com/wiki/Category:Starships"
+revision: 15223245
+archived: 2026-12-22
+categories:
+  - "[[Category - Spacecraft]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for a [[Starship|spacecraft]] designed for interstellar travel, specifically between [[Star system|star systems]]. Where possible, starships are sorted by their type and affiliation.
 
-# Starships
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Raumschiffe)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Naves_estelares)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Vaisseaux)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Statki_kosmiczne)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Naves)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Y%C4%B1ld%C4%B1z_gemileri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%97%D0%BE%D1%80%D0%B5%D0%BB%D1%8C%D0%BE%D1%82%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (207)
+## Pages in this category (221)
 
 - [['Changeling' Mark 71NB|"Changeling" Mark 71NB]]
 - [[Abubaka II]]
@@ -37,6 +53,17 @@ tags:
 - [[Brightfox]]
 - [[Buck Vancto's starship]]
 - [[Cantonican Dream]]
+- [[Category - Captured starships|Category:Captured starships]]
+- [[Category - Fictional starships|Category:Fictional starships]]
+- [[Category - Flagships|Category:Flagships]]
+- [[Category - Personal starships|Category:Personal starships]]
+- [[Category - Prototype starships|Category:Prototype starships]]
+- [[Category - Starship aliases and nicknames|Category:Starship aliases and nicknames]]
+- [[Category - Starship lines|Category:Starship lines]]
+- [[Category - Starship types|Category:Starship types]]
+- [[Category - Starships by affiliation|Category:Starships by affiliation]]
+- [[Category - Starships by type|Category:Starships by type]]
+- [[Category - Starships of Antilles's Rogues|Category:Starships of Antilles's Rogues]]
 - [[Celestine]]
 - [[Centennial Peregrine]]
 - [[Chardri Tage's starship]]
@@ -98,6 +125,7 @@ tags:
 - [[Juro's ship]]
 - [[Kenna's starship]]
 - [[Kintan Comet]]
+- [[Kwarzel Maw]]
 - [[Last Call (Malbo and Tyri)]]
 - [[Last Light]]
 - [[Legacy Horizon]]
@@ -135,6 +163,7 @@ tags:
 - [[Rancor's Fist]]
 - [[Rapscallion's Heart]]
 - [[Ravenstar]]
+- [[Raygar's ship]]
 - [[Red apricot]]
 - [[Red Moon Revenge]]
 - [[Red-Sin Valon]]
@@ -188,6 +217,7 @@ tags:
 - [[Unidentified gold spacecraft]]
 - [[Unidentified hauler (Cair San Tekka)]]
 - [[Unidentified Jedi Hunter ship]]
+- [[Unidentified Jerni ship]]
 - [[Unidentified Lesser Space starship]]
 - [[Unidentified mercenary starship]]
 - [[Unidentified pre-hyperdrive vessel]]

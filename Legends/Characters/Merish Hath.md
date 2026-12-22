@@ -1,8 +1,8 @@
 ---
 title: "Merish Hath"
 source: "https://starwars.fandom.com/wiki/Merish_Hath"
-revision: 13942153
-archived: 2026-12-02
+revision: 15902584
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems individuals]]"
   - "[[Category - Females]]"

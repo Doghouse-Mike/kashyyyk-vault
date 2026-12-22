@@ -1,8 +1,8 @@
 ---
 title: "Sa'har Kateen's lightsaber"
 source: "https://starwars.fandom.com/wiki/Sa'har_Kateen's_lightsaber"
-revision: 15644368
-archived: 2026-12-03
+revision: 15899710
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Purple lightsabers]]"
@@ -63,10 +63,11 @@ Sa'har Kateen's lightsaber first appeared in *[[Disorder]]*, the sixth cinematic
 ## Appearances
 
 - [[Cartel Market|*Star Wars: The Old Republic* Cartel Market]]
-- *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
 
    [[Disorder|"Disorder"]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/article/20220215-0)) ([backup link](https://web.archive.org/web/20220215190809/https://www.swtor.com/info/news/article/20220215-0)) (First appearance)
+- *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 

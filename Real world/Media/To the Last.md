@@ -1,8 +1,8 @@
 ---
 title: "To the Last"
 source: "https://starwars.fandom.com/wiki/To_the_Last"
-revision: 15831974
-archived: 2026-12-03
+revision: 15892191
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -93,14 +93,14 @@ Miscellanea
 
 ## Notes and references
 
-[^Tweet-1]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686394444113727488)): "Failure: when your best just isn’t good enough. #FromaCertainPOVReturns" ([backup link](https://archive.ph/fFhwm)) ‡
-[^Release-date-2]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1656314638089306114)): "UPDATE: #FromACertainPointOfView: #ReturnOfTheJedi is coming out a bit earlier and will now hit shelves on August 29. Preorder your copy here: [https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/](https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/)" (**[backup link](https://web.archive.org/web/20230510152918/https://twitter.com/DelReyStarWars/status/1656314638089306114)**)
+[^Tweet-1]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686394444113727488)): "Failure: when your best just isn’t good enough. #FromaCertainPOVReturns" ([backup link](https://megalodon.jp/2026-1129-2203-07/https://x.com:443/StarWarsByRHW/status/1686394444113727488))
+[^Release-date-2]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1656314638089306114)): "UPDATE: #FromACertainPointOfView: #ReturnOfTheJedi is coming out a bit earlier and will now hit shelves on August 29. Preorder your copy here: [https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/](https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/)" ([backup link](https://web.archive.org/web/20230510152918/https://twitter.com/DelReyStarWars/status/1656314638089306114))
 [^Date-3]: The events of "To the Last" take place concurrently with the events of [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[4 ABY]].
 [^FACPOV-4]: *[[From a Certain Point of View - Return of the Jedi|From a Certain Point of View: Return of the Jedi]]*
 
 ## External links
 
-- [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686394444113727488)): "Failure: when your best just isn’t good enough. #FromaCertainPOVReturns" ([backup link](https://archive.ph/fFhwm)) ‡
+- [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686394444113727488)): "Failure: when your best just isn’t good enough. #FromaCertainPOVReturns" ([backup link](https://megalodon.jp/2026-1129-2203-07/https://x.com:443/StarWarsByRHW/status/1686394444113727488))
 
 In other languages
 

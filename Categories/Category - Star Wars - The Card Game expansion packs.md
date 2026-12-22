@@ -1,11 +1,22 @@
 ---
 title: "Category:Star Wars: The Card Game expansion packs"
+aliases:
+  - "Category:Star Wars: The Card Game expansion packs"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_The_Card_Game_expansion_packs"
+revision: 15547299
+archived: 2026-12-22
+categories:
+  - "[[Category - Fantasy Flight Games products]]"
+  - "[[Category - Legends card game sets and expansion packs]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For all sets and expansions relating to [[Star Wars - The Card Game|Star Wars: The Card Game]] by [[Fantasy Flight Games]].
 
-# Star Wars: The Card Game expansion packs
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars:_The_Card_Game-%E1%83%98%E1%83%A1_%E1%83%92%E1%83%90%E1%83%A4%E1%83%90%E1%83%A0%E1%83%97%E1%83%9D%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%90%E1%83%99%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

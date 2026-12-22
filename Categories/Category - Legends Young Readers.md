@@ -1,21 +1,47 @@
 ---
 title: "Category:Legends Young Readers"
+aliases:
+  - "Category:Legends Young Readers"
+source: "https://starwars.fandom.com/wiki/Category:Legends_Young_Readers"
+revision: 14551857
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends books]]"
+  - "[[Category - Young Readers]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Legends Young Readers
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%94%E1%83%92%E1%83%94%E1%83%9C%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A7%E1%83%9B%E1%83%90%E1%83%AC%E1%83%95%E1%83%98%E1%83%9A%E1%83%9D_%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%AC%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%BA%E3%81%AE%E3%83%A4%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%82%BA%E6%9B%B8%E7%B1%8D)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Legends_Gen%C3%A7_Okuyucular)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (59)
+## Pages in this category (74)
 
 - [[A New Hope (Shimmer Book)]]
 - [[Anakin Skywalker (book)]]
 - [[Anakin Skywalker - A Jedi's Journal|Anakin Skywalker: A Jedi's Journal]]
 - [[Anakin's Race for Freedom]]
 - [[Battle in the Arena]]
+- [[Category - Book-and-Record|Category:Book-and-Record]]
+- [[Category - Droids books|Category:Droids books]]
+- [[Category - Ewoks books|Category:Ewoks books]]
+- [[Category - Jedi Readers|Category:Jedi Readers]]
+- [[Category - Legends arts and crafts books|Category:Legends arts and crafts books]]
+- [[Category - Legends DK Readers|Category:Legends DK Readers]]
+- [[Category - Legends Golden Books|Category:Legends Golden Books]]
+- [[Category - Legends storybook film adaptations|Category:Legends storybook film adaptations]]
+- [[Category - Legends young-reader novels|Category:Legends young-reader novels]]
+- [[Category - Mighty Chronicles|Category:Mighty Chronicles]]
+- [[Category - Pop-Up Books|Category:Pop-Up Books]]
+- [[Category - Scrapbooks|Category:Scrapbooks]]
+- [[Category - Star Wars Junior books|Category:Star Wars Junior books]]
+- [[Category - Star Wars - I Am a... storybooks|Category:Star Wars: I Am a... storybooks]]
+- [[Category - The Clone Wars young readers|Category:The Clone Wars young readers]]
 - [[Classic Star Wars - A New Hope (flap book)|Classic Star Wars: A New Hope (flap book)]]
 - [[Classic Star Wars - A New Hope (Random House)|Classic Star Wars: A New Hope (Random House)]]
 - [[Classic Star Wars - Return of the Jedi (Random House)|Classic Star Wars: Return of the Jedi (Random House)]]

@@ -1,8 +1,8 @@
 ---
 title: "Home One (episode)"
 source: "https://starwars.fandom.com/wiki/Home_One_(episode)"
-revision: 15237868
-archived: 2026-12-02
+revision: 15900831
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - LEGO Star Wars - The Freemaker Adventures]]"
@@ -70,7 +70,7 @@ Droid models
 
 Events
 
-| - [[Imperial Era]]   - [[Galactic Civil War]]     - [[Quest for the Kyber Saber Crystals]] (Mentioned only)       - [[Skirmish on Coruscant (Kyber Saber)\|Skirmish on Coruscant]] (Mentioned only)     - [[Mission to obtain a Type A vector coil]] (First appearance) |
+| - [[Imperial Era]]   - [[Galactic Civil War]]     - [[Quest for the Kyber Saber Crystals]] (Mentioned only)       - [[Clash on Coruscant - LEGO\|Clash on Coruscant]] (Mentioned only)     - [[Mission to obtain a Type A vector coil]] (First appearance) |
 | --- |
 
 Locations

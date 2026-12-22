@@ -1,15 +1,22 @@
 ---
 title: "Category:Yushan sector locations"
+aliases:
+  - "Category:Yushan sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Yushan_sector_locations"
+revision: 14865304
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yushan sector locations
+Locations in the [[Yushan sector - Legends|Yushan sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (35)
 
 - [[Abelor]]
 - [[Abelor system]]
@@ -20,6 +27,8 @@ tags:
 - [[Bhuna Sound system]]
 - [[Bhuna Sound system - Legends|Bhuna Sound system/Legends]]
 - [[Bhuna Sound - Legends|Bhuna Sound/Legends]]
+- [[Category - Abelor locations|Category:Abelor locations]]
+- [[Category - Jiroch system locations|Category:Jiroch system locations]]
 - [[Dalisor system]]
 - [[Dalisor system - Legends|Dalisor system/Legends]]
 - [[Geptish]]

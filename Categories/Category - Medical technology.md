@@ -1,15 +1,29 @@
 ---
 title: "Category:Medical technology"
+aliases:
+  - "Category:Medical technology"
+source: "https://starwars.fandom.com/wiki/Category:Medical_technology"
+revision: 13586464
+archived: 2026-12-22
+categories:
+  - "[[Category - Medicine]]"
+  - "[[Category - Technology by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for technology used for medical treatment and diagnosis.
 
-# Medical technology
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Tecnolog%C3%ADa_m%C3%A9dica)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Technologies_m%C3%A9dicales)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%AA%E1%83%98%E1%83%9C%E1%83%9D_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:T%C4%B1bbi_teknoloji)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (146)
+## Pages in this category (155)
 
 - [[Adhesive defib strip]]
 - [[Adrenaline patch]]
@@ -41,6 +55,15 @@ tags:
 - [[Brainwave probe]]
 - [[Breathing regulator]]
 - [[BT-16 Bacta Tray]]
+- [[Category - Apparel for health and survival|Category:Apparel for health and survival]]
+- [[Category - Bandages|Category:Bandages]]
+- [[Category - Cybernetics|Category:Cybernetics]]
+- [[Category - Drugs and medicine|Category:Drugs and medicine]]
+- [[Category - Medical capsules|Category:Medical capsules]]
+- [[Category - Medical sensors|Category:Medical sensors]]
+- [[Category - Medical tools|Category:Medical tools]]
+- [[Category - Medkits|Category:Medkits]]
+- [[Category - Skora's dart guns|Category:Skora's dart guns]]
 - [[Chill pac]]
 - [[Containment unit]]
 - [[Cybernetics]]

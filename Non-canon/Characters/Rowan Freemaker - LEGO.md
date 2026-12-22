@@ -3,8 +3,8 @@ title: "Rowan Freemaker/LEGO"
 aliases:
   - "Rowan Freemaker/LEGO"
 source: "https://starwars.fandom.com/wiki/Rowan_Freemaker/LEGO"
-revision: 15689558
-archived: 2026-12-03
+revision: 15900839
+archived: 2026-12-21
 categories:
   - "[[Category - Freemaker family]]"
   - "[[Category - Humans]]"
@@ -294,7 +294,7 @@ After subduing the Freemakers, Naare turned on Graballa and his henchmen. Using 
 
 Rowan summoning the Kyber Saber
 
-Following the events on the Wheel, Rowan used his Force powers to repair the Freemaker Garage and the *StarScavenger*. Instead of pursuing Naare, Rowan devised a plot to trick Naare into giving the Kyber Saber to him by impersonating Emperor Palpatine. While Kordi and Zander were sceptical that his plan would work, they agreed to try it out. After the [[Skirmish on Coruscant (Kyber Saber)|traveling]] to the galactic capital [[Coruscant]], the Freemakers managed to infiltrate the [[Imperial Palace]] through the sewers. Rowan made his way into the Imperial Palace where he ran into the Emperor himself. However, the Emperor had just learned that Naare had taken possession of the Kyber Saber and rebelled. With Naare coming to destroy him, the Emperor decided to evacuate the Palace. He mistook Rowan for a decoy and allowed him to enter the throne room.[^Return-of-the-Kyber-Saber-4]
+Following the events on the Wheel, Rowan used his Force powers to repair the Freemaker Garage and the *StarScavenger*. Instead of pursuing Naare, Rowan devised a plot to trick Naare into giving the Kyber Saber to him by impersonating Emperor Palpatine. While Kordi and Zander were sceptical that his plan would work, they agreed to try it out. After the [[Clash on Coruscant - LEGO|traveling]] to the galactic capital [[Coruscant]], the Freemakers managed to infiltrate the [[Imperial Palace]] through the sewers. Rowan made his way into the Imperial Palace where he ran into the Emperor himself. However, the Emperor had just learned that Naare had taken possession of the Kyber Saber and rebelled. With Naare coming to destroy him, the Emperor decided to evacuate the Palace. He mistook Rowan for a decoy and allowed him to enter the throne room.[^Return-of-the-Kyber-Saber-4]
 
 Meanwhile, Naare arrived in Coruscant on the *Eclipse Fighter* and used the Kyber Saber to destroy much of the orbiting Imperial fleet. Naare managed to land outside the Palace and fought her way into the throne room. Naare then attacked Rowan and mistaken thought he was working with the Emperor; prompting an angry rebuttal from the boy. Naare eventually gained the upper hand over Rowan and was about to strike him down with the Kyber Saber. However, the Emperor returned with two AT-AT walkers and bombarded the Palace. However, Naare tossed them aside with the Kyber Saber and then announced herself as the new Empress of the galaxy.[^Return-of-the-Kyber-Saber-4]
 

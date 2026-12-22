@@ -1,11 +1,15 @@
 ---
 title: "Category:Filming locations"
+aliases:
+  - "Category:Filming locations"
+  - "The Star Wars filming locations"
+source: "https://starwars.fandom.com/wiki/Category:Filming_locations"
+revision: 11455900
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Filming locations
+Even though the *[[Star Wars]]* movies are science fiction, there is still a lot of filming done outside a studio on **filming locations** around the world, most notably in [[Tunisia]]. This category is for these locations, including studios.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

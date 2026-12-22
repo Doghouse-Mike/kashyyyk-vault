@@ -1,11 +1,17 @@
 ---
 title: "Category:Bootana Hutta locations"
+aliases:
+  - "Category:Bootana Hutta locations"
+source: "https://starwars.fandom.com/wiki/Category:Bootana_Hutta_locations"
+revision: 15733544
+archived: 2026-12-21
+categories:
+  - "[[Category - Hutt Space locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bootana Hutta locations
+This category is for [[Star system - Legends|star systems]] that were located within the *[[Bootana Hutta - Legends|Bootana Hutta]]* region of the [[Hutt Space - Legends|Hutt Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

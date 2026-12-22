@@ -1,11 +1,16 @@
 ---
 title: "Category:Celextrian products"
+aliases:
+  - "Category:Celextrian products"
+source: "https://starwars.fandom.com/wiki/Category:Celextrian_products"
+revision: 7707991
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Celextrian products
+For all products manufactured by [[Celextrian]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,8 +5,8 @@ aliases:
   - "PROXY droid"
   - "PROXY holodroid"
 source: "https://starwars.fandom.com/wiki/Holodroid/Legends"
-revision: 15441883
-archived: 2026-12-02
+revision: 15887248
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Training droid models]]"
@@ -44,5 +44,5 @@ In other languages
 - [svenska](https://starwars.fandom.com/sv/wiki/Holodroid)
 
 - Related categories:
-- Holodroid models
-- Holodroids
+- [[Category - Holodroid models|Holodroid models]]
+- [[Category - Holodroids|Holodroids]]

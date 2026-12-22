@@ -1,11 +1,22 @@
 ---
 title: "Category:Clone scout troopers"
+aliases:
+  - "Category:Clone scout troopers"
+source: "https://starwars.fandom.com/wiki/Category:Clone_scout_troopers"
+revision: 13675576
+archived: 2026-12-21
+categories:
+  - "[[Category - Clone troopers]]"
+  - "[[Category - Scouts]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for clone troopers who served as [[Clone scout trooper|clone scout troopers]].
 
-# Clone scout troopers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Klon_izci_askerler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

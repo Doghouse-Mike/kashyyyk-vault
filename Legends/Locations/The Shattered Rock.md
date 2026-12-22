@@ -3,8 +3,8 @@ title: "The Shattered Rock"
 aliases:
   - "The Rock"
 source: "https://starwars.fandom.com/wiki/The_Shattered_Rock"
-revision: 15773042
-archived: 2026-12-03
+revision: 15890364
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic military bases]]"
   - "[[Category - Asteroid bases]]"

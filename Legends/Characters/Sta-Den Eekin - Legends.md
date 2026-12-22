@@ -4,8 +4,8 @@ aliases:
   - "Sta-Den Eekin/Legends"
   - "Sta-Den-Eekin"
 source: "https://starwars.fandom.com/wiki/Sta-Den_Eekin/Legends"
-revision: 14995381
-archived: 2026-12-03
+revision: 15890117
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -60,6 +60,7 @@ Sta-Den Eekin was first mentioned in *[[Inside the Worlds of Star Wars - Attack 
    [Jedi Casualties: Battle of Geonosis](https://web.archive.org/web/20100227232547/https://blogs.starwars.com/holocron/10) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/10) is defunct)
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 
 ## Notes and references
 

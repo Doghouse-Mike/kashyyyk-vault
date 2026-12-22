@@ -1,11 +1,16 @@
 ---
 title: "Category:Years in the Subterra Period"
+aliases:
+  - "Category:Years in the Subterra Period"
+source: "https://starwars.fandom.com/wiki/Category:Years_in_the_Subterra_Period"
+revision: 15463325
+archived: 2026-12-22
+categories:
+  - "[[Category - Years by chronological era - Legends]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Years in the Subterra Period
+This category is for years in the [[Subterra Period]] ([[8000 BBY]]–[[7000 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

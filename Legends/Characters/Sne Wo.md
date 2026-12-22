@@ -1,8 +1,8 @@
 ---
 title: "Sne Wo"
 source: "https://starwars.fandom.com/wiki/Sne_Wo"
-revision: 15787455
-archived: 2026-12-03
+revision: 15905756
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -30,9 +30,9 @@ tags:
 
 ## Biography
 
-Sne Wo was a [[Human - Legends|Human]] [[Gender - Legends|female]] who,[^Insider-1] on one [[Local day - Legends|night]][^AOTC-2] in [[22 BBY - Legends|22 BBY]],[^NEC-3] attended the [[Outlander Club - Legends|Outlander Club]], a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]] of[^CSWE-4] the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^Complete-Locations-5] [[Coruscant - Legends|Coruscant]].[^CSWE-4] During the woman's visit, the [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] ran into the club to hide after her [[Plot to assassinate Senator Amidala - Legends|assassination attempt]] on [[Senator - Legends|Senator]] [[Padmé Amidala - Legends|Padmé Amidala]].[^AOTC-2]
+Sne Wo was a [[Human - Legends|Human]] [[Gender - Legends|female]] who,[^Insider-1] on one [[Local day - Legends|night]][^AOTC-2] in [[22 BBY - Legends|22 BBY]],[^NEC-3] attended the [[Outlander Club - Legends|Outlander Club]], a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]] of[^CSWE-4] the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^Complete-Locations-5] [[Coruscant - Legends|Coruscant]].[^CSWE-4] During the woman's visit, the [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] fled into the club to hide after her [[Plot to assassinate Senator Amidala - Legends|assassination attempt]] on [[Senator - Legends|Senator]] [[Padmé Amidala - Legends|Padmé Amidala]].[^AOTC-2]
 
-Wo, with a cup in hand, walked with the[^AOTC-2] fellow Human woman [[Hayde Gofai]][^Insider-1] past the club's bar, just as the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] entered in their search for Wesell. The women's path led them behind the Jedi and near the entrance of the club, where they stood together. Wo later talked with Gofai closer to the bar while Skywalker surveyed the club for Wesell. When the Jedi walked by, Wo looked over her shoulder and noticed him, just before Gofai[^AOTC-2] unsuccessfully[^Insider-1] tried her [[Luck|luck]] with him.[^FF96-6]
+Wo, with a cup in hand, walked with the[^AOTC-2] fellow Human woman [[Hayde Gofai]][^Insider-1] past the club's bar, just as the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] entered in their search for Wesell. The women's path led them behind the Jedi and near the entrance of the club, where they stood together. Wo later talked with Gofai closer to the bar while Skywalker surveyed the club for Wesell. When the Jedi walked by, Wo looked over their shoulder and noticed him, just before Gofai[^AOTC-2] unsuccessfully[^Insider-1] tried her [[Luck|luck]] with him.[^FF96-6] Skywalker later apprehended Wesell with Kenobi and removed her from the club.[^AOTC-2]
 
 ## Personality and traits
 
@@ -46,12 +46,21 @@ At the club, Wo wore a dark colored [[Clothing - Legends|top]] and skirt, a dark
 
 > "*For what it's worth, the name is a backwards reshuffling of "Owens."*"
 >
-> ―Daniel Wallace
+> ―Daniel Wallace, on Sne Wo's name
 >
 
-Sne Wo first appeared in the [[2002]] [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]. The Outlander Club scenes including Wo, who was portrayed by an uncredited extra[^AOTC-2] were shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-8] The extra playing Sne Wo, in costume, introduced the eighth episode of the Episode II behind-the-scenes video series [[On location|*on location*]] alongside the extra playing Hayde Gofai and another extra,[^On-location-8-9] as well as introducing episode ten by themselves.[^On-location-10-10] The eighth episode, "George Lucas in Lunch", was released on [[September 19]], [[2000]].[^Archive-11] Wo was first named[^Insider-1] on [[April 6]], [[2004]],[^SW-com-12] with the release of the [[Daniel Wallace]] written "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]", an article released in the [[Star Wars Insider 75|seventy-fifth]] issue of *[[Star Wars Insider]]*. The name is a backwards reshuffling of "Owens."[^Insider-1]
+![Sne Wo was portrayed by an uncredited extra (right).|350](https://static.wikia.nocookie.net/starwars/images/6/61/IntriguedExtras-IA.jpg/revision/latest/scale-to-width-down/800)
 
-A picture of Wo at the Outlander from Episode II[^AOTC-2] was used in the background of the webcomic *[[Rookies - Rendezvous|Rookies: Rendezous]]*, written by [[Pablo Hidalgo]][^rookies-13] and published from [[February 6|Feburary 6]], [[2006]],[^WeekOne-14] to [[May 10]], 2006.[^Week13-15] As the pictures are repurposed and represent a gambling establishment on[^rookies-13] the planet[^ff-16] [[Ord Mantell - Legends|Ord Mantell]][^rookies-13] around the year [[0 ABY - Legends|0 ABY]],[^rookiesdate-17] this article assumes the pictures do not constitute an appearance of Wo.
+> [!quote] Image text
+> Sne Wo was portrayed by an uncredited extra (right).
+
+Sne Wo was portrayed by an uncredited extra (right).
+
+Sne Wo first appeared in the [[2002]] [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]. The Outlander Club scenes including Wo, who was portrayed by an uncredited extra,[^AOTC-2] were shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-8] The extra playing Sne Wo, in costume, introduced the eighth episode of the Episode II behind-the-scenes video series [[On location|*on location*]] alongside the extra playing Hayde Gofai and another extra,[^On-location-8-9] and introduced episode ten by themselves.[^On-location-10-10] The episodes, "George Lucas in Lunch" and "Talkin' (Photo) Shop," released on [[September 19]], 2000, and [[October 3]], 2000, respectively.[^Archive-11]
+
+Wo was first named[^Insider-1] on [[April 6]], [[2004]],[^SW-com-12] with the release of the [[Daniel Wallace]]-written "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]," an article released in the [[Star Wars Insider 75|seventy-fifth]] issue of *[[Star Wars Insider]]*. The name is a backward reshuffling of "Owens." The article additionally states Wo is seen talking with the character [[Ame Llom]],[^Insider-1] which conflicts with the film, as Wo is seen solely with Hayde Gofai.[^AOTC-2]
+
+A picture of Wo at the Outlander from Episode II[^AOTC-2] was used in the background of the webcomic *[[Rookies - Rendezvous|Rookies: Rendezous]]*, written by [[Pablo Hidalgo]][^rookies-13] and published from [[February 6]], [[2006]],[^WeekOne-14] to [[May 10]], 2006.[^Week13-15] As the pictures are repurposed and represent a gambling establishment on[^rookies-13] the planet[^ff-16] [[Ord Mantell - Legends|Ord Mantell]][^rookies-13] around the year [[0 ABY - Legends|0 ABY]],[^rookiesdate-17] this article assumes the pictures do not constitute an appearance of Wo.
 
 ## Appearances
 
@@ -65,6 +74,7 @@ A picture of Wo at the Outlander from Episode II[^AOTC-2] was used in the backgr
 - [[Making Episode II Webdocs]]: [Part 5: A Twinkle Beyond Pluto](https://www.starwars.com/video/a-twinkle-beyond-pluto) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191214132902/https://www.starwars.com/video/a-twinkle-beyond-pluto)) (Video clip only)
 - [[Making Episode II Webdocs]]: [Part 10: Good to G.O.](https://www.starwars.com/video/good-to-g-o) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220125041359/https://www.starwars.com/video/good-to-g-o)) (Video clip only)
 - [[Image Attack]]: [Intrigued Extras](https://web.archive.org/web/20041209150624/https://www.starwars.com/episode-ii/explore/attack/2003/05/imageattack20030529.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/explore/attack/2003/05/imageattack20030529.html) is defunct) (Picture only)
+- [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] OUT 1-2: Outlander Nightclub Patrons (Picture only)
 - [[The Official Star Wars Fact File 98|*The Official Star Wars Fact File* 98]] (Cover only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

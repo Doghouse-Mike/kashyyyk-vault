@@ -1,15 +1,27 @@
 ---
 title: "Category:Republic Army officers"
+aliases:
+  - "Category:Republic Army officers"
+source: "https://starwars.fandom.com/wiki/Category:Republic_Army_officers"
+revision: 15305004
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Republic military officers]]"
+  - "[[Category - Republic Army personnel]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals having held commissions as officers in the [[Republic Army]].
 
-# Republic Army officers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A4%E1%83%98%E1%83%AA%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cumhuriyet_Ordusu_subaylar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (126)
+## Pages in this category (130)
 
 - [[Alavai]]
 - [[Alvena]]
@@ -27,6 +39,10 @@ tags:
 - [[Brom]]
 - [[Bru'hmanhe]]
 - [[Camren]]
+- [[Category - Clone Marshal Commanders|Category:Clone Marshal Commanders]]
+- [[Category - Clone trooper commanders|Category:Clone trooper commanders]]
+- [[Category - Grand Army of the Republic officers|Category:Grand Army of the Republic officers]]
+- [[Category - Republic Army generals|Category:Republic Army generals]]
 - [[Cav (ensign)]]
 - [[Chellemi Gunn]]
 - [[Childar]]

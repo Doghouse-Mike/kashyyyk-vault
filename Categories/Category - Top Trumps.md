@@ -1,11 +1,16 @@
 ---
 title: "Category:Top Trumps"
+aliases:
+  - "Category:Top Trumps"
+source: "https://starwars.fandom.com/wiki/Category:Top_Trumps"
+revision: 13048089
+archived: 2026-12-22
+categories:
+  - "[[Category - Trading cards]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Top Trumps
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

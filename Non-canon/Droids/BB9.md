@@ -1,8 +1,8 @@
 ---
 title: "BB9"
 source: "https://starwars.fandom.com/wiki/BB9"
-revision: 15685262
-archived: 2026-12-02
+revision: 15901757
+archived: 2026-12-21
 categories:
   - "[[Category - Astromech droid models]]"
   - "[[Category - BB-series astromech droids]]"
@@ -17,8 +17,6 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] BB9
-> ![BB-9E Fathead|250](https://static.wikia.nocookie.net/starwars/images/0/05/BB-9E_Fathead.png/revision/latest/scale-to-width-down/800)
->
 > | | |
 > |---|---|
 > | **Production information** | |
@@ -42,4 +40,4 @@ According to Senior *[[Star Wars]]* Lore Advisor [[Leland Chee]],[^Leland-Chee-4
 [^Leland-BBs-1]: [[Leland Chee]] ([@holocronkeeper](https://instagram.com/holocronkeeper)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/DYZDnCRI2J3) on [[May 16]], [[2026]]): "Soon Mister Bones. Soon. #fortnite #droidtycoon #misterbones #droidevent #spreadsheets" ([backup link](https://megalodon.jp/2026-1107-1911-37/https://www.instagram.com:443/p/DYZDnCRI2J3)) (screenshot)
 [^SWDT-2]: *[[Star Wars - Droid Tycoon|Star Wars: Droid Tycoon]]* in *[[Fortnite]]*
 [^Announcement-3]: [Step Inside the *Star Wars* Galaxy in Fortnite This May](https://www.starwars.com/news/fortnite-star-wars-may) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260505050658/https://www.starwars.com/news/fortnite-star-wars-may))
-[^Leland-Chee-4]: Keeper of the Holocron ([@holocronkeeper.bsky.social](https://bsky.app/profile/holocronkeeper.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([backup link](https://ghostarchive.org/archive/7r2h9)) (screenshot)
+[^Leland-Chee-4]: Keeper of the Holocron ([@holocronkeeper.bsky.social](https://bsky.app/profile/holocronkeeper.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([backup link](https://ghostarchive.org/archive/7r2h9)) (screenshot)

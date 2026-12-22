@@ -1,11 +1,26 @@
 ---
 title: "Category:Low Altitude Assault Transports"
+aliases:
+  - "Category:Low Altitude Assault Transports"
+source: "https://starwars.fandom.com/wiki/Category:Low_Altitude_Assault_Transports"
+revision: 15653164
+archived: 2026-12-22
+categories:
+  - "[[Category - Assault transports]]"
+  - "[[Category - Gunship starships]]"
+  - "[[Category - Rothana Heavy Engineering products]]"
+  - "[[Category - Starships of the Galactic Republic]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Low Altitude Assault Transport|Low Altitude Assault Transports]].
 
-# Low Altitude Assault Transports
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:TFAT/i-Kanonenboote)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%91%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A4%E1%83%A0%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%93%E1%83%94%E1%83%A1%E1%83%90%E1%83%9C%E1%83%A2%E1%83%9D_%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%9B%E1%83%A7%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

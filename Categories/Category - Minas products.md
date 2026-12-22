@@ -1,11 +1,16 @@
 ---
 title: "Category:Minas products"
+aliases:
+  - "Category:Minas products"
+source: "https://starwars.fandom.com/wiki/Category:Minas_products"
+revision: 8813943
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Minas products
+This category is for products from [[Minas]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

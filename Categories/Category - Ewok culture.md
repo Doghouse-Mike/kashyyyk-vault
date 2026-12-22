@@ -1,22 +1,41 @@
 ---
 title: "Category:Ewok culture"
+aliases:
+  - "Category:Ewok culture"
+source: "https://starwars.fandom.com/wiki/Category:Ewok_culture"
+revision: 14571885
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture by people]]"
+  - "[[Category - Culture of Endor]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for elements of [[Ewok - Legends|Ewok]] culture.
 
-# Ewok culture
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%95%E1%83%9D%E1%83%99%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (77)
+## Pages in this category (87)
 
 - [[Ankle bracelet]]
 - [[Bordok feathers]]
 - [[Bow]]
-- [[Bright Tree Fête]]
 - [[Bright Tree Village]]
 - [[Bright Tree Village - Legends|Bright Tree Village/Legends]]
+- [[Category - Ewok books|Category:Ewok books]]
+- [[Category - Ewok deities|Category:Ewok deities]]
+- [[Category - Ewok food|Category:Ewok food]]
+- [[Category - Ewok glyphs|Category:Ewok glyphs]]
+- [[Category - Ewok holidays|Category:Ewok holidays]]
+- [[Category - Ewok tribes|Category:Ewok tribes]]
+- [[Category - Ewok vehicle classes|Category:Ewok vehicle classes]]
+- [[Category - Ewok weapons|Category:Ewok weapons]]
+- [[Category - Ewoks|Category:Ewoks]]
+- [[Category - Sacred Ewok items|Category:Sacred Ewok items]]
 - [[Chak heart]]
 - [[Charm talisman]]
 - [[Chief]]
@@ -78,6 +97,7 @@ tags:
 - [[Storykeeper]]
 - [[The Ballad of Logray's Fearsome Fight Against a Particularly Poisonous Knettleberry]]
 - [[Three Lessons]]
+- [[Unidentified Ewok carnival]]
 - [[Village drum]]
 - [[Vine swinging]]
 - [[Warriors' overnight trip]]

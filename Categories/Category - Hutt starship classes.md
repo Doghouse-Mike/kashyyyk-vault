@@ -1,11 +1,24 @@
 ---
 title: "Category:Hutt starship classes"
+aliases:
+  - "Category:Hutt starship classes"
+source: "https://starwars.fandom.com/wiki/Category:Hutt_starship_classes"
+revision: 15587738
+archived: 2026-12-21
+categories:
+  - "[[Category - Starship classes by affiliation]]"
+  - "[[Category - Vehicle classes of the Hutt Cartel]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starship classes that explicitly commissioned for and/or used in an official capacity by the [[Hutt Clan]]/[[Hutt Cartel - Legends|Hutt Cartel]]. It is **not** for any ship every used by any Hutt-affiliated party.
 
-# Hutt starship classes
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%90%E1%83%A2%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A2%D0%B8%D0%BF%D0%B8_%D0%B7%D0%BE%D1%80%D0%B5%D0%BB%D1%8C%D0%BE%D1%82%D1%96%D0%B2_%D0%9A%D0%B0%D1%80%D1%82%D0%B5%D0%BB%D1%8E_%D0%B3%D0%B0%D1%82%D1%82%D1%96%D0%B2)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

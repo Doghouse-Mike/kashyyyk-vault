@@ -1,11 +1,19 @@
 ---
 title: "Category:Imperial Remnant star systems"
+aliases:
+  - "Category:Imperial Remnant star systems"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Remnant_star_systems"
+revision: 15631617
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Remnant astronomical objects]]"
+  - "[[Category - Star systems by affiliation]]"
+  - "[[Category - Underpopulated categories]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Remnant star systems
+This category is for [[Star system - Legends|star systems]] affiliated with the [[Imperial Remnant - Legends|Imperial Remnant]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

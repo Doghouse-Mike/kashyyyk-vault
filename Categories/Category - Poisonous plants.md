@@ -1,11 +1,18 @@
 ---
 title: "Category:Poisonous plants"
+aliases:
+  - "Category:Poisonous plants"
+source: "https://starwars.fandom.com/wiki/Category:Poisonous_plants"
+revision: 15007703
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by designation]]"
+  - "[[Category - Poisons]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Poisonous plants
+This category is for [[Poison|poisonous]] [[Plant|plants]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

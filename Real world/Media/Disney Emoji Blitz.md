@@ -3,8 +3,8 @@ title: "Disney Emoji Blitz"
 aliases:
   - "Emoji Blitz"
 source: "https://starwars.fandom.com/wiki/Disney_Emoji_Blitz"
-revision: 15519302
-archived: 2026-12-02
+revision: 15891288
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Non-canon media]]"

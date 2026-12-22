@@ -1,11 +1,18 @@
 ---
 title: "Category:Droid weaponry"
+aliases:
+  - "Category:Droid weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Droid_weaponry"
+revision: 12007077
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid parts]]"
+  - "[[Category - Personal weaponry]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid weaponry
+This category is for [[Droid - Legends|droid]]-mounted weaponry.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -6,8 +6,8 @@ aliases:
   - "Carbon freezing"
   - "Carbon-freeze"
 source: "https://starwars.fandom.com/wiki/Carbon-freezing/Legends"
-revision: 15793705
-archived: 2026-12-02
+revision: 15887716
+archived: 2026-12-21
 categories:
   - "[[Category - Carbon freezing technology]]"
   - "[[Category - Legends articles]]"

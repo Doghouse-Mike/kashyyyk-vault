@@ -1,11 +1,17 @@
 ---
 title: "Category:Bloxians"
+aliases:
+  - "Category:Bloxians"
+source: "https://starwars.fandom.com/wiki/Category:Bloxians"
+revision: 10237566
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bloxians
+This category is for [[Bloxian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

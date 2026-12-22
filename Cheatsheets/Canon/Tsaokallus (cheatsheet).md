@@ -9,6 +9,8 @@ sector:
 system:
   - "[[Tsaokallus system]]"
 grid_square: "R-8"
+trade_routes:
+  - "[[Perlemian Trade Route]]"
 affiliation:
   - "[[Galactic Republic]]"
 species_names:
@@ -18,6 +20,8 @@ place_names:
   - "The Slice"
   - "Talcene sector"
   - "Tsaokallus system"
+route_names:
+  - "Perlemian Trade Route"
 ruler_names:
   - "Galactic Republic"
 eras_covered: 0
@@ -32,6 +36,7 @@ tags:
 > **Region:** [[Mid Rim Territories]], [[The Slice]]  
 > **Sector:** [[Talcene sector]]  
 > **System:** [[Tsaokallus system]]  
+> **Trade routes:** [[Perlemian Trade Route]]  
 
 > [!note] World
 > **Class:** Terrestrial  

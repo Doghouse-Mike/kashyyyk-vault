@@ -1,11 +1,20 @@
 ---
 title: "Category:Members of Tango Company"
+aliases:
+  - "Category:Members of Tango Company"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_Tango_Company"
+revision: 12760878
+archived: 2026-12-22
+categories:
+  - "[[Category - Grand Army of the Republic personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For members of [[Tango Company]].
 
-# Members of Tango Company
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Tango_B%C3%B6l%C3%BC%C4%9F%C3%BC_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

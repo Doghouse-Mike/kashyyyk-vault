@@ -3,8 +3,8 @@ title: "December 15"
 aliases:
   - "Dec 15"
 source: "https://starwars.fandom.com/wiki/December_15"
-revision: 15706661
-archived: 2026-12-02
+revision: 15897725
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -57,6 +57,7 @@ tags:
 - 2020 – [[Star Wars Insider 199|*Star Wars Insider* 199]] published.
 - [[2021]] – [[The High Republic (2021) 12|*The High Republic* (2021) 12]] published.
 - 2021 – *[[The High Republic Adventures Annual 2021]]* published.
+- [[2026]] – *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*, the ninth expansion for *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*, released.
 
 ## Notes and references
 

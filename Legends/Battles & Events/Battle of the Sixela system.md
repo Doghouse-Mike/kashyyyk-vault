@@ -1,8 +1,8 @@
 ---
 title: "Battle of the Sixela system"
 source: "https://starwars.fandom.com/wiki/Battle_of_the_Sixela_system"
-revision: 15216778
-archived: 2026-12-02
+revision: 15905315
+archived: 2026-12-21
 categories:
   - "[[Category - Artificial disasters]]"
   - "[[Category - Battles in 0 ABY]]"
@@ -121,7 +121,7 @@ The *Millennium Falcon* reverted to [[Realspace - Legends|realspace]] after the 
 
 ## Behind the scenes
 
-This battle takes place during the final installment of [[Alex Wheeler]]'s *[[Star Wars - Rebel Force|Star Wars: Rebel Force]]* series. It is the first chronological use of resonance torpedoes in [[Canon|canon]]. The battle saw the end of the series and the deaths of several characters: Soresh, Divinian, and Olin, the latter two who played prominent roles in *[[Star Wars - The Last of the Jedi|Star Wars: The Last of the Jedi]]* series. The book contains a number of errors relating to the identity of the hostages, the placement of Soresh's moon, and the final disposition of Olin's body. The TIE fighters in the battle are erroneously equipped with proton torpedoes.
+This battle takes place during the final installment of [[Alex Wheeler]]'s *[[Star Wars - Rebel Force|Star Wars: Rebel Force]]* series. It is the first chronological use of resonance torpedoes in the [[Star Wars Legends|*Star Wars* Legends]] continuity. The battle saw the end of the series and the deaths of several characters: Soresh, Divinian, and Olin, the latter two who played prominent roles in *[[Star Wars - The Last of the Jedi|Star Wars: The Last of the Jedi]]* series. The book contains a number of errors relating to the identity of the hostages, the placement of Soresh's moon, and the final disposition of Olin's body. The TIE fighters in the battle are erroneously equipped with proton torpedoes.
 
 ## Appearances
 

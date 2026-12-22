@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Ambria"
+aliases:
+  - "Category:Battles of Ambria"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Ambria"
+revision: 15442245
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Stenness Node]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Ambria
+Battles, missions, conflicts, etc. on or around [[Ambria - Legends|Ambria]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

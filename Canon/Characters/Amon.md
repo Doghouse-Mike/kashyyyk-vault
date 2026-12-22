@@ -1,8 +1,8 @@
 ---
 title: "Amon"
 source: "https://starwars.fandom.com/wiki/Amon"
-revision: 15803429
-archived: 2026-12-02
+revision: 15893225
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -24,7 +24,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Human]][^Doctor-Aphra-2-3] |
 > | Gender | [[Gender\|Male]][^Doctor-Aphra-2-3] |
-> | Pronouns | Hr/him[^Doctor-Aphra-6-2] |
+> | Pronouns | He/him[^Doctor-Aphra-6-2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Ordu Aspectu]][^Doctor-Aphra-2-3] |
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Cathedral ships"
+aliases:
+  - "Category:Cathedral ships"
+source: "https://starwars.fandom.com/wiki/Category:Cathedral_ships"
+revision: 15519705
+archived: 2026-12-21
+categories:
+  - "[[Category - Capital ship classes]]"
+  - "[[Category - Pius Dea]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cathedral ships
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

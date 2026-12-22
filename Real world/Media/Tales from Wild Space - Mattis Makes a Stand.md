@@ -4,8 +4,8 @@ aliases:
   - "Tales from Wild Space: Mattis Makes a Stand"
   - "Mattis Makes a Stand"
 source: "https://starwars.fandom.com/wiki/Tales_from_Wild_Space:_Mattis_Makes_a_Stand"
-revision: 15443106
-archived: 2026-12-03
+revision: 15899495
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -123,8 +123,8 @@ Miscellanea
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/Mattis_Makes_a_Stand%23kanon)
+- [Deutsch](https://www.jedipedia.net/wiki/Mattis_leistet_Widerstand)
 - [français](https://starwars.fandom.com/fr/wiki/Histoires_de_l%27Espace_Sauvage_:_%22Le_Bon,_la_Brute_et_le_Rebelle%22)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%98%E1%83%A1%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98_%E1%83%95%E1%83%94%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%98%E1%83%95%E1%83%A0%E1%83%AA%E1%83%98%E1%83%93%E1%83%90%E1%83%9C:_%E1%83%9B%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%98_%E1%83%9E%E1%83%9D%E1%83%96%E1%83%98%E1%83%AA%E1%83%98%E1%83%90%E1%83%A1_%E1%83%98%E1%83%99%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%A1)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%98%E1%83%A1%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98_%E1%83%95%E1%83%94%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%98%E1%83%95%E1%83%A0%E1%83%AA%E1%83%98%E1%83%93%E1%83%90%E1%83%9C:_%E1%83%9B%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%98%E1%83%9C%E1%83%90%E1%83%90%E1%83%A6%E1%83%9B%E1%83%93%E1%83%94%E1%83%92%E1%83%9D%E1%83%91%E1%83%90)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%AF%E3%82%A4%E3%83%AB%E3%83%89%E3%83%BB%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E3%81%8B%E3%82%89%E3%81%AE%E7%89%A9%E8%AA%9E%EF%BC%9A%E3%83%9E%E3%83%86%E3%82%A3%E3%82%B9%E7%AB%8B%E3%81%A1%E5%90%91%E3%81%8B%E3%81%86)
 - [polski](https://www.ossus.pl/biblioteka/Tales_from_Wild_Space:_Mattis_Makes_a_Stand)

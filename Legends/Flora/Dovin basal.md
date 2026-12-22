@@ -3,8 +3,8 @@ title: "Dovin basal"
 aliases:
   - "Dovin Basal"
 source: "https://starwars.fandom.com/wiki/Dovin_basal"
-revision: 15619096
-archived: 2026-12-02
+revision: 15886137
+archived: 2026-12-21
 categories:
   - "[[Category - Gravitational technology]]"
   - "[[Category - Invertebrates]]"
@@ -81,6 +81,9 @@ After the Yuuzhan Vong War, all surviving dovin basals reverted to their pre-eng
 ## Sources
 
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - [[The Official Star Wars Fact File 9|*The Official Star Wars Fact File* 9]] CHE 9-12: Chewbacca
 - *[[The New Jedi Order Sourcebook]]*

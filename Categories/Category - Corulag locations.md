@@ -1,11 +1,18 @@
 ---
 title: "Category:Corulag locations"
+aliases:
+  - "Category:Corulag locations"
+source: "https://starwars.fandom.com/wiki/Category:Corulag_locations"
+revision: 14927722
+archived: 2026-12-21
+categories:
+  - "[[Category - Corulus system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corulag locations
+This category is for locations on [[Corulag - Legends|Corulag]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

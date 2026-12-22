@@ -3,8 +3,8 @@ title: "Unidentified Aqualish Sith hopeful"
 aliases:
   - "Prospective Aqualish Sith Student"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_Sith_hopeful"
-revision: 15810944
-archived: 2026-12-03
+revision: 15906488
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Former Sith]]"

@@ -1,8 +1,8 @@
 ---
 title: "LoLell"
 source: "https://starwars.fandom.com/wiki/LoLell"
-revision: 15322237
-archived: 2026-12-02
+revision: 15887414
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire senators]]"

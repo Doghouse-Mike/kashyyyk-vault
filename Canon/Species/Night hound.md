@@ -4,9 +4,10 @@ aliases:
   - "Feral hound"
   - "Wild dog"
 source: "https://starwars.fandom.com/wiki/Night_hound"
-revision: 15714777
-archived: 2026-12-02
+revision: 15896283
+archived: 2026-12-21
 categories:
+  - "[[Category - Bioluminescent creatures]]"
   - "[[Category - Canines]]"
   - "[[Category - Canon articles]]"
 homeworld:
@@ -32,7 +33,7 @@ tags:
 > | Habitat | Abandoned industrial areas[^Chapter-9-1] |
 > | Diet | Meat[^Chapter-9-1] |
 
-**Night hounds**, also known as **feral hounds**[^MandoVG-3] and **wild dogs**, were a [[Species|species]] of [[Dog|dog]][^Art-of-Mando-4] that were native to[^Mando-Mayhem-210-2] the [[Planet|planet]] [[RTK111]], living within the streets of a [[Warehouse district (Carnita arena)|warehouse district]][^Art-of-Mando-4] at some point during the [[New Republic Era|reign]] of the [[New Republic]]. The street lights repelled them, so they tended to stay in the shadows.[^Chapter-9-1]
+**Night hounds**, also known as **feral hounds**[^MandoVG-3] and **wild dogs**, were a [[Species|species]] of [[Dog|dog]][^Art-of-Mando-4] with [[Bioluminescence|glowing]] red [[Eye|eyes]] that were native to[^Mando-Mayhem-210-2] the [[Planet|planet]] [[RTK111]], living within the streets of a [[Warehouse district (Carnita arena)|warehouse district]][^Art-of-Mando-4] at some point during the [[New Republic Era|reign]] of the [[New Republic]]. The street lights repelled them, so they tended to stay in the shadows.[^Chapter-9-1]
 
 After an altercation stemming from a disagreement in a fighting arena around [[9 ABY]], the [[Mandalorian]] [[Din Djarin]] brought [[Gor Koresh]] outside and subdued him, hanging him upside-down from a streetlight pole and forcing information out of him. Djarin then shot the bulb out, leaving Koresh at the mercy of the night hounds.[^Chapter-9-1]
 

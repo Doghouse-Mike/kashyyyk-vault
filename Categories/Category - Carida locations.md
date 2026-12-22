@@ -1,11 +1,22 @@
 ---
 title: "Category:Carida locations"
+aliases:
+  - "Category:Carida locations"
+source: "https://starwars.fandom.com/wiki/Category:Carida_locations"
+revision: 14927688
+archived: 2026-12-21
+categories:
+  - "[[Category - Carida system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Carida - Legends|Carida]].
 
-# Carida locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Carida)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,18 +1,50 @@
 ---
 title: "Category:Music"
+aliases:
+  - "Category:Music"
+source: "https://starwars.fandom.com/wiki/Category:Music"
+revision: 12270834
+archived: 2026-12-22
+categories:
+  - "[[Category - Art]]"
+  - "[[Category - Entertainment]]"
+  - "[[Category - Performing arts]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[In-universe|in-universe]] [[Music|music]].
 
-# Music
+### See also
+
+- [[Category - Real-world music|Category:Real-world music]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Musik_der_Galaxis)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:M%C3%BAsica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%A3%E1%83%A1%E1%83%98%E1%83%99%E1%83%90)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Muziek)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Muzyka)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:M%C3%BCzik)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (53)
+## Pages in this category (63)
 
 - [[Astral Love]]
 - [[Audio disc]]
+- [[Category - Albums|Category:Albums]]
+- [[Category - Audio players|Category:Audio players]]
+- [[Category - Gamorrean music|Category:Gamorrean music]]
+- [[Category - Gungan music|Category:Gungan music]]
+- [[Category - Music genres|Category:Music genres]]
+- [[Category - Music venues|Category:Music venues]]
+- [[Category - Musical compositions|Category:Musical compositions]]
+- [[Category - Musical events|Category:Musical events]]
+- [[Category - Musical groups|Category:Musical groups]]
+- [[Category - Musical instruments|Category:Musical instruments]]
+- [[Category - Musicians|Category:Musicians]]
 - [[Climb the Mountain]]
 - [[Coruscant University School of Music]]
 - [[DJ (occupation)]]
@@ -37,7 +69,6 @@ tags:
 - [[Madness in Mos Eisley]]
 - [[Meet Me at the Sabacc Table]]
 - [[Memory Core Is Dead, Let's Dance]]
-- [[Museum of Contemporary Music]]
 - [[Music of the winds]]
 - [[My Speeder Will Find You]]
 - [[Nightmares and Daydreams]]

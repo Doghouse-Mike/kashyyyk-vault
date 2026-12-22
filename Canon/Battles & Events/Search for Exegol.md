@@ -1,8 +1,10 @@
 ---
 title: "Search for Exegol"
+aliases:
+  - "Mission to Al'doleem (Kylo Ren)"
 source: "https://starwars.fandom.com/wiki/Search_for_Exegol"
-revision: 15885807
-archived: 2026-12-03
+revision: 15889147
+archived: 2026-12-21
 categories:
   - "[[Category - Campaigns during the New Republic Era]]"
   - "[[Category - Campaigns in the Outer Rim Territories]]"
@@ -20,11 +22,13 @@ tags:
 >
 > | | |
 > |---|---|
+> | Previous | [[Exegol Broadcast]][^The-Fall-of-Kylo-Ren-5-2] |
 > | Concurrent | [[First Order-Resistance War]][^TROS-EE-3] |
+> | Next | [[Mission to Sinta Glacier Colony]][^Episode-IX-1] |
 > | Date | [[35 ABY]][^Date-4] |
 > | Place | • [[Jakku]][^The-Fall-of-Kylo-Ren-5-2]<br>• [[Al'doleem]][^The-Fall-of-Kylo-Ren-5-2]<br>• [[Byss]][^The-Fall-of-Kylo-Ren-5-2]<br>• [[Pit of Kerang]][^The-Fall-of-Kylo-Ren-5-2]<br>• [[Pillio]][^The-Fall-of-Kylo-Ren-5-2]<br>• [[Mustafar]][^Episode-IX-1]<br>• [[Unknown Regions]][^Episode-IX-1]<br>• [[Exegol]][^Episode-IX-1] |
 > | Outcome | [[Ben Solo\|Kylo Ren]] finds the way to Exegol, meets [[Darth Sidious]] and his [[Sith cultist\|followers]], and forges an alliance with the [[Dark Lord of the Sith\|Dark Lord]][^Episode-IX-1] and the [[Sith Eternal]][^TROS-VD-5] |
-> | Battles | • [[Mission to Jakku (Kylo Ren)\|Mission to Jakku]][^The-Fall-of-Kylo-Ren-5-2]<br>• [[Mission to Al'doleem (Kylo Ren)\|Mission to Al'doleem]][^The-Fall-of-Kylo-Ren-5-2]<br>• Mission to Byss[^The-Fall-of-Kylo-Ren-5-2]<br>• Mission to the Pit of Kerana[^The-Fall-of-Kylo-Ren-5-2]<br>• Mission to Pillio[^The-Fall-of-Kylo-Ren-5-2]<br>• [[Mission to Mustafar (First Order)\|Mission to Mustafar]][^Episode-IX-1] |
+> | Battles | • [[Mission to Jakku (Kylo Ren)\|Mission to Jakku]][^The-Fall-of-Kylo-Ren-5-2]<br>• [[Mission to Mustafar (First Order)\|Mission to Mustafar]][^Episode-IX-1] |
 
 > "*He's gone mad. Flames of rebellion burn across the galaxy, and Ren chases a* ghost*.*"\
 > "*No.* Someone *was behind that transmission. And Leader Ren will answer to no one.*"
@@ -157,4 +161,4 @@ After Ren [[Mission to Kef Bir|renounced]] the First Order and the dark side, th
 - [Pride of Mandalore](https://www.atomicmassgames.com/character/pride-of-mandalore) on [[Atomic Mass Games]]' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20240209022327/https://www.atomicmassgames.com/character/pride-of-mandalore)) (Picture only)
 
 - Related categories:
-- Battles of the Search for Exegol
+- [[Category - Battles of the Search for Exegol|Battles of the Search for Exegol]]

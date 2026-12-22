@@ -5,8 +5,8 @@ aliases:
   - "Nihilus mask"
   - "Nihilus' mask"
 source: "https://starwars.fandom.com/wiki/Mask_of_Darth_Nihilus"
-revision: 15778288
-archived: 2026-12-02
+revision: 15905904
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Personal apparel]]"
@@ -72,7 +72,7 @@ For the next four thousand [[Standard year - Legends|years]],[^TURdate-9] rumors
 
 In the game *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*, the player character has an option to receive the Nihilus mask after his death through character dialog with Visas Marr. The player will then gain a bonus to their maximum Force points. The player cannot wear the mask, although it does show up in their inventory under "miscellaneous".
 
-The mask of Nihilus (complete with accompanying hood) also appears in the MMO *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* as a headpiece that can be worn by any class. It can be found randomly in Crime Lord's Cartel Packs, purchased for Cartel Coins from the in-game market, or bought by player-created auction on the [[Galactic Trade Network]].
+The mask of Nihilus (complete with accompanying hood) also appears in the MMO *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* as a headpiece that can be worn by any class. It can be found randomly in Crime Lord's Cartel Packs, purchased for Cartel Coins from the in-game market, or bought by player-created auction on the [[Galactic Trade Network - Legends|Galactic Trade Network]].
 
 When working on the *[[Knights of the Old Republic Campaign Guide]]*, *Star Wars* author [[Abel G. Peña]] wrote a whole passage devoted to Nihilus' mask that was ultimately cut. It would have made up the last paragraph of Nihilus' section and mentioned that the mask may have been a [[Hendanyn death mask|death mask]] of [[Hendanyn]] make.[^tfn-10] Those masks first appeared in *[[The New Rebellion]]*, a [[1996]] novel written by [[Kristine Kathryn Rusch]].[^TNR-11]
 

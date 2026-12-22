@@ -1,21 +1,37 @@
 ---
 title: "Category:Naboo system locations"
+aliases:
+  - "Category:Naboo system locations"
+source: "https://starwars.fandom.com/wiki/Category:Naboo_system_locations"
+revision: 15116231
+archived: 2026-12-22
+categories:
+  - "[[Category - Chommell sector locations]]"
+  - "[[Category - Locations along the Enarc Run]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations in the [[Naboo system]].
 
-# Naboo system locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%91%E1%83%A3%E1%83%A1_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (46)
+## Pages in this category (50)
 
 - [[Adamant Mass]]
 - [[Area D-512]]
 - [[Arrissa's Field]]
 - [[Behpour]]
 - [[Behpour - Legends|Behpour/Legends]]
+- [[Category - Naboo locations|Category:Naboo locations]]
+- [[Category - Ohma-D'un locations|Category:Ohma-D'un locations]]
+- [[Category - Onoam locations|Category:Onoam locations]]
+- [[Category - Rori locations|Category:Rori locations]]
 - [[Emperor's Way]]
 - [[Empire's Station I (Naboo system)]]
 - [[Enmaekeda Nebula]]

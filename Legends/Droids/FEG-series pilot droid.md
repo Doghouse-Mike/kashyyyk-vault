@@ -1,8 +1,8 @@
 ---
 title: "FEG-series pilot droid"
 source: "https://starwars.fandom.com/wiki/FEG-series_pilot_droid"
-revision: 14987904
-archived: 2026-12-02
+revision: 15894688
+archived: 2026-12-21
 categories:
   - "[[Category - Cybot Galactica products]]"
   - "[[Category - Legends articles]]"
@@ -61,11 +61,11 @@ The FEG-series [[Pilot droid - Legends|pilot droid]] resembled a basic [[Humanoi
 
 FEG-series droids had shown extremely good performance and an exceptional ability to adapt to rapidly changing circumstances. There were known cases where they had outflown living pilots during test runs. The customers were satisfied with the model and many of them deliberately did not perform [[Memory wipe - Legends|memory wipes]] on the FEG-series, allowing the droids to develop personalities that would make them capable of even more creative piloting. Some owners even developed long-standing relationships with their droids, treating them like partners rather than property. As a result, many of those droids became aware of Cybot Galactica's marketing campaign of their model and developed a certain arrogance regarding their piloting skills.[^LECG-1]
 
-One FEG-series droid, known as [[FEG-13]] or FeeJee-13, was owned by the [[Feeorin - Legends|Feeorin]] [[Pirate - Legends|pirate]] [[Rav]]. FeeJee-13 piloted [[Rav's starship]] when he [[Skirmish on Roon|ran into a trouble]] with a [[Rasi Tuum|Jedi]] on [[Roon - Legends|Roon]], and the droid's quick actions allowed Rav and the young [[Jariah Syn]] to escape the site of engagement.[^Legacy26-2]
+One FEG-series droid, known as [[FEG-13]] or FeeJee-13, was owned by the [[Feeorin - Legends|Feeorin]] [[Pirate - Legends|pirate]] [[Rav]]. FeeJee-13 piloted [[Rav's starship]] when he [[Skirmish on Roon|ran into trouble]] with a [[Rasi Tuum|Jedi]] on [[Roon - Legends|Roon]], and the droid's quick actions allowed Rav and the young [[Jariah Syn]] to escape the site of engagement.[^Legacy26-2]
 
 ## Behind the scenes
 
-A FEG-series pilot droid first appeared in flashbacks in the [[Legacy (2006) 26|twenty-sixth issue]] of the *[[Star Wars - Legacy|Star Wars: Legacy]]* [[Star Wars comic books|comic]] series. The issue waa written by [[John Ostrander]], penciled by [[Jan Duursema]], and published by [[Dark Horse Comics]][^Legacy26-2] on [[July 23]], [[2008]].[^Marvel-3] It was later identified by name in the [[2009]] *[[Legacy Era Campaign Guide]]* supplement to the *[[Star Wars Roleplaying Game]]* by [[Wizards of the Coast]].[^LECG-1]
+A FEG-series pilot droid first appeared in flashbacks in the [[Legacy (2006) 26|twenty-sixth issue]] of the *[[Star Wars - Legacy|Star Wars: Legacy]]* [[Star Wars comic books|comic]] series. The issue was written by [[John Ostrander]], penciled by [[Jan Duursema]], and published by [[Dark Horse Comics]][^Legacy26-2] on [[July 23]], [[2008]].[^Marvel-3] It was later identified by name in the [[2009]] *[[Legacy Era Campaign Guide]]* supplement to the *[[Star Wars Roleplaying Game]]* by [[Wizards of the Coast]].[^LECG-1]
 
 ## Appearances
 

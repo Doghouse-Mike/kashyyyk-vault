@@ -1,11 +1,16 @@
 ---
 title: "Category:Galactic Arms products"
+aliases:
+  - "Category:Galactic Arms products"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Arms_products"
+revision: 5629696
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Arms products
+Products made by [[Galactic Arms]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

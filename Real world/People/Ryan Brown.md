@@ -1,8 +1,8 @@
 ---
 title: "Ryan Brown"
 source: "https://starwars.fandom.com/wiki/Ryan_Brown"
-revision: 15861222
-archived: 2026-12-03
+revision: 15894184
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book cover artists]]"
 kind: "People"
@@ -31,3 +31,7 @@ tags:
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Charles Soule - Luminous Legacy|Charles Soule: Luminous Legacy]]" — [[Star Wars Insider 231|*Star Wars Insider* 231]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Ryan_Brown)

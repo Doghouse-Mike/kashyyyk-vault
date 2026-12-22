@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish (Panky's)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_(Panky's)"
-revision: 15807810
-archived: 2026-12-03
+revision: 15906479
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Legends articles]]"

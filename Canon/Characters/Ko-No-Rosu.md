@@ -1,8 +1,8 @@
 ---
 title: "Ko-No-Rosu"
 source: "https://starwars.fandom.com/wiki/Ko-No-Rosu"
-revision: 15322230
-archived: 2026-12-02
+revision: 15887412
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire senators]]"

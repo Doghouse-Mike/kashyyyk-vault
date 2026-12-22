@@ -1,11 +1,15 @@
 ---
 title: "Category:Scientific and medical publications"
+aliases:
+  - "Category:Scientific and medical publications"
+source: "https://starwars.fandom.com/wiki/Category:Scientific_and_medical_publications"
+revision: 4384026
+archived: 2026-12-22
+categories:
+  - "[[Category - Publications and journals]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Scientific and medical publications
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

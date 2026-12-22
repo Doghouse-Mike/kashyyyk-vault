@@ -1,11 +1,24 @@
 ---
 title: "Category:Force ghosts"
+aliases:
+  - "Category:Force ghosts"
+source: "https://starwars.fandom.com/wiki/Category:Force_ghosts"
+revision: 15632236
+archived: 2026-12-21
+categories:
+  - "[[Category - Force-sensitives]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who have, at some point, returned from [[Death - Legends|death]] as a [[Force ghost - Legends|Force ghost]] in one form or another.
 
-# Force ghosts
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Fantasmas_de_la_Fuerza)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Spectres_de_Force)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AB%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A9%E1%83%A0%E1%83%93%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:G%C3%BC%C3%A7_hayaletleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

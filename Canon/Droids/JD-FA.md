@@ -1,8 +1,8 @@
 ---
 title: "JD-FA"
 source: "https://starwars.fandom.com/wiki/JD-FA"
-revision: 13424604
-archived: 2026-12-02
+revision: 15888336
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chandrila Star Lines personnel]]"

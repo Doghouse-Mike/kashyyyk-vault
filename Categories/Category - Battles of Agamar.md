@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Agamar"
+aliases:
+  - "Category:Battles of Agamar"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Agamar"
+revision: 11596821
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Lahara sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Agamar
+Battles, missions, conflicts, etc. on or around [[Agamar - Legends|Agamar]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

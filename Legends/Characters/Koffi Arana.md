@@ -1,8 +1,8 @@
 ---
 title: "Koffi Arana"
 source: "https://starwars.fandom.com/wiki/Koffi_Arana"
-revision: 15738374
-archived: 2026-12-02
+revision: 15897312
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -143,9 +143,12 @@ In [[2007]], [[Hasbro]] released a comic pack that included an action figure of 
 
 ## Sources
 
+- [[Episode III Set Diary]] - [The Jedi Trials](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030805.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (First mentioned) (Indirect mention only)
+- [[Homing Beacon (newsletter)|Homing Beacon]] [#91 - Day in a Set Diary](http://www.starwars.com/episode-iii/bts/production/beacon91.html) on [[StarWars.com]] (content now obsolete; [backup link](https://web.archive.org/web/20060323042648/http://www.starwars.com/episode-iii/bts/production/beacon91.html)) (Indirect mention only)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [Mr. Hammond, HoloNet News is back online! (sort of…)](https://web.archive.org/web/20090108090431/https://blogs.starwars.com/joecorroney/22) — [[Joe Corroney]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/joecorroney/22) is defunct) (First identified as Koffi Arana)
+- [*Sith* Snapshots: Briefing Dismissed](https://web.archive.org/web/20080419071600/https://www.starwars.com/episode-iii/explore/sithsnap/2005/09/sithsnap20050930.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/09/sithsnap20050930.html) is defunct)
 - *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]* (Indirect mention only)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

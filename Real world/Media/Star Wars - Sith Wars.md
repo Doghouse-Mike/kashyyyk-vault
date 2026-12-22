@@ -3,8 +3,8 @@ title: "Star Wars: Sith Wars"
 aliases:
   - "Star Wars: Sith Wars"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Sith_Wars"
-revision: 15738788
-archived: 2026-12-03
+revision: 15905897
+archived: 2026-12-21
 categories:
   - "[[Category - 2013 releases]]"
   - "[[Category - Legends DK Readers]]"
@@ -58,7 +58,7 @@ tags:
 
 Characters
 
-| - [[Stass Allie - Legends\|Stass Allie]] - [[Padmé Amidala - Legends\|Padmé Amidala]] (Picture only) - [[Bacara - Legends\|Bacara]] - [[Bly - Legends\|Bly]] - [[Cody - Legends\|Cody]] - [[CT-3423]] - [[Darth Maul - Legends\|Darth Maul]] - [[Dooku - Legends\|Dooku]] - [[Lando Calrissian - Legends\|Lando Calrissian]] - [[Boba Fett - Legends\|Boba Fett]] - [[Jango Fett - Legends\|Jango Fett]] - [[Grievous - Legends\|Grievous]] - [[Gree (clone trooper) - Legends\|Gree]] - [[Jabba Desilijic Tiure - Legends\|Jabba Desilijic Tiure]] - [[Jai'galaar (clone)\|Jai'galaar]] "Jag" - [[Qui-Gon Jinn - Legends\|Qui-Gon Jinn]] - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] - [[Plo Koon - Legends\|Plo Koon]] - [[Bail Prestor Organa - Legends\|Bail Organa]] - [[Breha Organa - Legends\|Breha]] - [[Beru Whitesun Lars - Legends\|Beru Lars]] - [[Owen Lars - Legends\|Owen Lars]] - [[Ki-Adi-Mundi - Legends\|Ki-Adi-Mundi]] - [[Oola - Legends\|Oola]] (Picture only) - [[R2-D2 - Legends\|R2-D2]] - [[Aayla Secura - Legends\|Aayla Secura]] - [[Neyo - Legends\|Neyo]] - [[Palpatine - Legends\|Palpatine]]/Darth Sidious - [[Darth Plagueis - Legends\|Darth Plagueis]] - [[Anakin Skywalker - Legends\|Anakin Skywalker]]/Darth Vader - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Shmi Skywalker Lars - Legends\|Shmi Skywalker]] - [[Han Solo - Legends\|Han Solo]] - [[Leia Organa Solo - Legends\|Leia Organa Solo]] - [[Watto - Legends\|Watto]] - [[Zam Wesell - Legends\|Zam Wesel]] - [[Mace Windu - Legends\|Mace Windu]] - [[Yoda - Legends\|Yoda]] |
+| - [[Stass Allie - Legends\|Stass Allie]] - [[Padmé Amidala - Legends\|Padmé Amidala]] (Picture only) - [[Bacara - Legends\|Bacara]] - [[Bly - Legends\|Bly]] - [[Cody - Legends\|Cody]] - [[CT-3423 - Legends\|CT-3423]] - [[Darth Maul - Legends\|Darth Maul]] - [[Dooku - Legends\|Dooku]] - [[Lando Calrissian - Legends\|Lando Calrissian]] - [[Boba Fett - Legends\|Boba Fett]] - [[Jango Fett - Legends\|Jango Fett]] - [[Grievous - Legends\|Grievous]] - [[Gree (clone trooper) - Legends\|Gree]] - [[Jabba Desilijic Tiure - Legends\|Jabba Desilijic Tiure]] - [[Jai'galaar (clone)\|Jai'galaar]] "Jag" - [[Qui-Gon Jinn - Legends\|Qui-Gon Jinn]] - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] - [[Plo Koon - Legends\|Plo Koon]] - [[Bail Prestor Organa - Legends\|Bail Organa]] - [[Breha Organa - Legends\|Breha]] - [[Beru Whitesun Lars - Legends\|Beru Lars]] - [[Owen Lars - Legends\|Owen Lars]] - [[Ki-Adi-Mundi - Legends\|Ki-Adi-Mundi]] - [[Oola - Legends\|Oola]] (Picture only) - [[R2-D2 - Legends\|R2-D2]] - [[Aayla Secura - Legends\|Aayla Secura]] - [[Neyo - Legends\|Neyo]] - [[Palpatine - Legends\|Palpatine]]/Darth Sidious - [[Darth Plagueis - Legends\|Darth Plagueis]] - [[Anakin Skywalker - Legends\|Anakin Skywalker]]/Darth Vader - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Shmi Skywalker Lars - Legends\|Shmi Skywalker]] - [[Han Solo - Legends\|Han Solo]] - [[Leia Organa Solo - Legends\|Leia Organa Solo]] - [[Watto - Legends\|Watto]] - [[Zam Wesell - Legends\|Zam Wesel]] - [[Mace Windu - Legends\|Mace Windu]] - [[Yoda - Legends\|Yoda]] |
 | --- |
 
 Organisms

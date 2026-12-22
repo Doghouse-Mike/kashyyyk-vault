@@ -1,11 +1,18 @@
 ---
 title: "Category:Moff Sarne's planets"
+aliases:
+  - "Category:Moff Sarne's planets"
+source: "https://starwars.fandom.com/wiki/Category:Moff_Sarne's_planets"
+revision: 14764568
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial splinter factions planets]]"
+  - "[[Category - Moff Sarne's astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Moff Sarne's planets
+This category is for [[Planet - Legends|planets]] affiliated with [[Moff - Legends|Moff]] [[Kentor Sarne]]'s [[Moff Sarne's forces|forces]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

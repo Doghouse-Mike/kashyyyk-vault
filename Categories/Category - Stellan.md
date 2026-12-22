@@ -1,11 +1,17 @@
 ---
 title: "Category:Stellan"
+aliases:
+  - "Category:Stellan"
+source: "https://starwars.fandom.com/wiki/Category:Stellan"
+revision: 7680914
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stellan
+This category is for [[Stellan (species)|Stellan]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

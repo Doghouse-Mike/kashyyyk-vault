@@ -1,18 +1,32 @@
 ---
 title: "Category:Junior film novelizations"
+aliases:
+  - "Category:Junior film novelizations"
+source: "https://starwars.fandom.com/wiki/Category:Junior_film_novelizations"
+revision: 14551865
+archived: 2026-12-22
+categories:
+  - "[[Category - Film novelizations]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the junior novelizations of the *[[Star Wars]]* films.
 
-# Junior film novelizations
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Nov%C3%A9lisations_jeunesses_des_films)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%98%E1%83%9A%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%93%E1%83%90%E1%83%9C_%E1%83%90%E1%83%93%E1%83%90%E1%83%9E%E1%83%A2%E1%83%98%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%90%E1%83%A7%E1%83%9B%E1%83%90%E1%83%AC%E1%83%95%E1%83%98%E1%83%9A%E1%83%9D_%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E6%98%A0%E7%94%BB%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A2%E3%83%8E%E3%83%99%E3%83%AB%E7%89%88)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Gen%C3%A7_film_romanla%C5%9Ft%C4%B1rmalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (31)
+## Pages in this category (33)
 
 - [[A New Hope - The Princess, the Scoundrel, and the Farm Boy|A New Hope: The Princess, the Scoundrel, and the Farm Boy]]
 - [[A New Hope - The Princess, the Scoundrel, and the Farm Boy (audiobook)|A New Hope: The Princess, the Scoundrel, and the Farm Boy (audiobook)]]
+- [[Category - French junior film novelizations|Category:French junior film novelizations]]
+- [[Category - Japanese junior film novelizations|Category:Japanese junior film novelizations]]
 - [[Return of the Jedi - Beware the Power of the Dark Side!|Return of the Jedi: Beware the Power of the Dark Side!]]
 - [[Return of the Jedi - Beware the Power of the Dark Side! (audiobook)|Return of the Jedi: Beware the Power of the Dark Side! (audiobook)]]
 - [[Solo - A Star Wars Story - A Junior Novel|Solo: A Star Wars Story: A Junior Novel]]

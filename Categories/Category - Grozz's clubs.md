@@ -1,11 +1,19 @@
 ---
 title: "Category:Grozz's clubs"
+aliases:
+  - "Category:Grozz's clubs"
+source: "https://starwars.fandom.com/wiki/Category:Grozz's_clubs"
+revision: 15438804
+archived: 2026-12-21
+categories:
+  - "[[Category - Hunters of the Outer Rim weapons]]"
+  - "[[Category - Melee weaponry]]"
+kind: "Weapons"
+weapon_class: "Melee"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Grozz's clubs
+This category is for [[Club|clubs]] owned by the [[Wookiee]] [[Hunter (Grand Arena)|Hunter]] [[Grozz]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

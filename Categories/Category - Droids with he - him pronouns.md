@@ -1,15 +1,27 @@
 ---
 title: "Category:Droids with he/him pronouns"
+aliases:
+  - "Category:Droids with he/him pronouns"
+source: "https://starwars.fandom.com/wiki/Category:Droids_with_he/him_pronouns"
+revision: 15483174
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by pronouns]]"
+  - "[[Category - Individuals with he - him pronouns]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is for [[Droid|droids]] with he/him pronouns.
 
-# Droids with he/him pronouns
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E4%BB%A3%E5%90%8D%E8%A9%9E%E3%81%8CHe/him%E3%81%AE%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:He/him_zamirleri_kullanan_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (401)
+## Pages in this category (403)
 
 - [[0-0-0]]
 - [[0G-LC]]
@@ -291,6 +303,7 @@ tags:
 - [[R3-S6]]
 - [[R3-S6 - Legends|R3-S6/Legends]]
 - [[R3-T7]]
+- [[R3-T7 - Legends|R3-T7/Legends]]
 - [[R4-B0018]]
 - [[R4-D23]]
 - [[R4-G77]]
@@ -325,6 +338,7 @@ tags:
 - [[Rod (droid)]]
 - [[RST-29]]
 - [[RT-56 - X|RT-56/X]]
+- [[RT-CH8]]
 - [[Russo-ISC]]
 - [[Russo-ISC - Legends|Russo-ISC/Legends]]
 - [[RX-01]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Echani weaponry"
+aliases:
+  - "Category:Echani weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Echani_weaponry"
+revision: 14455800
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture-specific weapons]]"
+  - "[[Category - Echani culture]]"
+kind: "Weapons"
+weapon_class: "Other"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Echani weaponry
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

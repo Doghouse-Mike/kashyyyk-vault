@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: X-Wing Collector Series"
   - "X-Wing Collector Series"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_X-Wing_Collector_Series"
-revision: 15826438
-archived: 2026-12-03
+revision: 15897610
+archived: 2026-12-21
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Legends media]]"
@@ -29,6 +29,23 @@ tags:
 > | Platform(s) | Windows, CD-ROM[^Company-Store-1] |
 
 The ***Star Wars: X-Wing Collector Series*** is a collection of revamped versions of the [[Star Wars - X-Wing Collector's CD-ROM|*Star Wars: X-Wing* Collector's CD-ROM]] and [[Star Wars - TIE Fighter Collector's CD-ROM|*Star Wars: TIE Fighter* Collector's CD-ROM]] using the [[Star Wars - X-Wing vs. TIE Fighter|*X-Wing vs. TIE Fighter*]] game engine.[^LA-3] It also included a limited version of that game under the title *X-Wing vs. TIE Fighter: Flight School*, which featured 14 playable missions from the original game.[^Company-Store-1]
+
+## Credits
+
+**By type**
+
+| Cast | Uncredited cast | Crew | Uncredited crew | Special thanks |
+| --- | --- | --- | --- | --- |
+
+Crew
+
+| - Project Leader: [[Lawrence Holland]] - Programming: Albert Mack, Dave Litwin, [[Peter Lincroft]], Brad Post - Additional Programming: Tim Ramsay, Alberto Fonseca - Additional Artwork: James Dollar, James McLeod, Armand Cabrera, Mark Wilson, [[Steve Moore]] - Installer/Launcher Programming: Nolan Erk - Production Manager: Wayne Cline - Product Marketing Manager: Joel Dreskin - Manual Editor: [[Mollie Boero]] - Manual Design: Shepard Associates - Packaging Design: [[Soo Hoo Design]] - Music Editor: [[Peter McConnell]] - Additional Sound Design: [[Julian Kwasneski]] - Public Relations: [[Tom Sarris]], Heather Twist, Josh Moore - Lead Quality Assurance Tester: John Drake - Testers: [[Brent Jay Andaya Jalipa II]], [[Geoff Jones]], [[John Buzolich]], Leyton Chew, Mike Dillon, Derek Flippo, Greg Land, Stephen McManus, [[Alex Neuse]], [[Jeff Sanders]], Chris Snyder, [[Todd Stritter]], [[Scott Tingley]] - Additional Testers: Evan Birkby, Bill Morrison, Dave Wessman - QA Manager: [[Mark Cartwright]] - QA Supervisors: [[Dan Connors]], Dan Pettit - Senior Compatibility Technician: [[Chip Hinnenberg]] - Technical Writing: [[Chip Hinnenberg]], [[Lynn Taylor]] - Compatibility Technicians: Darren Brown, [[Jim Davison]], [[Jason Lauborough]], [[Dan Mihoerck]], [[Charlie W. Smith\|Charlie Smith]] - Product Support Manager: [[Dan Gossett]] - Product Support Supervisor: [[Dave Harris]] |
+| --- |
+
+Special thanks
+
+| - Very Special Thanks: [[George Lucas]] |
+| --- |
 
 ## Sources
 

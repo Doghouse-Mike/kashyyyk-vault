@@ -1,8 +1,8 @@
 ---
 title: "Begamor system"
 source: "https://starwars.fandom.com/wiki/Begamor_system"
-revision: 15809571
-archived: 2026-12-02
+revision: 15901677
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lahara sector locations]]"
@@ -56,3 +56,7 @@ The Begamor system was first mentioned in "[[Star Systems of the Galaxy]]," an a
 [^Origin-2]: *[[The Vow of Silver Dawn]]*
 [^Galaxy-Map-3]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
 [^Substack-4]: [About That New Star Wars Galaxy Map…](https://jasonfry.substack.com/p/about-that-new-star-wars-galaxy-map) by [[Jason Fry]] ([@jasonfry](https://substack.com/@jasonfry)) on [Substack](https://jasonfry.substack.com) ([[June 24]], [[2025]]) ([backup link](https://web.archive.org/web/20250624194316/https://jasonfry.substack.com/p/about-that-new-star-wars-galaxy-map))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Syst%C3%A8me_Begamor)

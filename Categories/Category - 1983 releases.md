@@ -1,15 +1,24 @@
 ---
 title: "Category:1983 releases"
+aliases:
+  - "Category:1983 releases"
+source: "https://starwars.fandom.com/wiki/Category:1983_releases"
+revision: 12549053
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 1983 releases
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:1983_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:1983_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (102)
+## Pages in this category (104)
 
 - [['Lapti Nek' - The Music Video from Jabba's Palace|"Lapti Nek": The Music Video from Jabba's Palace]]
 - [[1983 Topps Star Wars - Return of the Jedi Series 1|1983 Topps Star Wars: Return of the Jedi Series 1]]
@@ -21,6 +30,8 @@ tags:
 - [[Bantha Tracks 21]]
 - [[Bantha Tracks 22]]
 - [[Battle at Sarlacc's Pit]]
+- [[Category - 1983 articles and stories|Category:1983 articles and stories]]
+- [[Category - 1983 miscellaneous releases|Category:1983 miscellaneous releases]]
 - [[Cave Droids]]
 - [[Classic Creatures - Return of the Jedi|Classic Creatures: Return of the Jedi]]
 - [[Classic Star Wars - A New Hope (Random House)|Classic Star Wars: A New Hope (Random House)]]

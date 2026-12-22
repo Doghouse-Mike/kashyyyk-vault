@@ -1,8 +1,8 @@
 ---
 title: "Spy Girls"
 source: "https://starwars.fandom.com/wiki/Spy_Girls"
-revision: 15657441
-archived: 2026-12-03
+revision: 15894234
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -109,7 +109,7 @@ Miscellanea
 
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [CWA7: Spy Girls explained](https://web.archive.org/web/20081004013252/https://blogs.starwars.com/RyanKaufman/44) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/44) is defunct)
+   [CWA7: Spy Girls explained](https://web.archive.org/web/20081004013252/https://blogs.starwars.com/ryankaufman/44) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/44) is defunct)
 
 ## Notes and references
 

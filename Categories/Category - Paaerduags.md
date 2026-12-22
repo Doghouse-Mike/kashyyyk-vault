@@ -1,11 +1,21 @@
 ---
 title: "Category:Paaerduags"
+aliases:
+  - "Category:Paaerduags"
+source: "https://starwars.fandom.com/wiki/Category:Paaerduags"
+revision: 11966461
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Paaerduag|Paaerduags]].
 
-# Paaerduags
+In other languages
+
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie%3DPaaerduags)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

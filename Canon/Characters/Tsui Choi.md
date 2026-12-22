@@ -1,8 +1,8 @@
 ---
 title: "Tsui Choi"
 source: "https://starwars.fandom.com/wiki/Tsui_Choi"
-revision: 15722000
-archived: 2026-12-03
+revision: 15895366
+archived: 2026-12-21
 categories:
   - "[[Category - Aleena]]"
   - "[[Category - Canon articles]]"
@@ -57,3 +57,7 @@ Tsui Choi first appeared in the current *[[Star Wars]]* [[Canon|canon]] within t
 [^Trivia-3]: ["Mercy Mission" Trivia Gallery](https://www.starwars.com/series/clone-wars/mercy-mission-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200423030139/https://www.starwars.com/series/clone-wars/mercy-mission-trivia-gallery)) (slide 4)
 [^Date-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] to [[19 BBY]].
 [^Encyclopedia-5]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Tsui_Choi)

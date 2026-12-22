@@ -1,15 +1,29 @@
 ---
 title: "Category:Merchants"
+aliases:
+  - "Category:Merchants"
+source: "https://starwars.fandom.com/wiki/Category:Merchants"
+revision: 13589668
+archived: 2026-12-22
+categories:
+  - "[[Category - Businesspeople]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Merchant - Legends|Individuals]] whose main occupation consisted of buying and selling various items.
 
-# Merchants
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:H%C3%A4ndler)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Comerciantes)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Marchands)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Mercadorias)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:T%C3%BCccarlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,124)
+## Pages in this category (1,130)
 
 - [[3-SN4]]
 - [[Aarsix]]
@@ -121,6 +135,11 @@ tags:
 - [[Caibbest Obarel]]
 - [[Cal Majjer]]
 - [[Calagott]]
+- [[Category - Antiques dealers|Category:Antiques dealers]]
+- [[Category - Drug dealers|Category:Drug dealers]]
+- [[Category - Junk dealers|Category:Junk dealers]]
+- [[Category - Shopkeeper and vendor droids|Category:Shopkeeper and vendor droids]]
+- [[Category - Synthweavers|Category:Synthweavers]]
 - [[Cela Len]]
 - [[Ch'hedt]]
 - [[Chancey Yarrow]]
@@ -336,6 +355,7 @@ tags:
 - [[Hurdoc]]
 - [[Hurwell]]
 - [[Hyde]]
+- [[Hyobu Sulloran]]
 - [[Idonia]]
 - [[Igear]]
 - [[Igpek Droon]]
@@ -1005,11 +1025,5 @@ tags:
 - [[Unidentified trader (Lazerian IV)]]
 - [[Unidentified trader (Rooted Moon)]]
 - [[Unidentified trader (Tatooine)]]
-- [[Unidentified Twi'lek merchant]]
-- [[Unidentified Twi'lek part supplier]]
-- [[Unidentified Ugnaught salesman]]
-- [[Unidentified Ugnaught scrap merchant]]
-- [[Unidentified Ugnaught vendor]]
-- [[Unidentified used starship salesman]]
 
-*…and 124 more — see this note's backlinks.*
+*…and 130 more — see this note's backlinks.*

@@ -1,13 +1,13 @@
 ---
 title: "Janix's government"
 source: "https://starwars.fandom.com/wiki/Janix's_government"
-revision: 15711725
-archived: 2026-12-02
+revision: 15889373
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Planetary governments]]"
 system:
-  - "[[Janix's star system]]"
+  - "[[Janix star system]]"
 affiliation:
   - "[[Galactic Empire]]"
 continuity: "Canon"
@@ -23,7 +23,7 @@ tags:
 > | Head of state | A [[Unidentified governor (Janix)\|governor]] |
 > | Military branch | [[Janix Civil Defense]] |
 > | **Societal information** | |
-> | System | [[Janix's star system]][^MSL1-1] |
+> | System | [[Janix star system]][^MSL1-1] |
 > | Capital | [[Janix city]] |
 > | Official language | [[Galactic Basic Standard]] |
 > | Currency | [[Galactic Credit Standard\|Imperial Credit]] |

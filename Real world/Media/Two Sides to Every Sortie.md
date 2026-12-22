@@ -1,8 +1,8 @@
 ---
 title: "Two Sides to Every Sortie"
 source: "https://starwars.fandom.com/wiki/Two_Sides_to_Every_Sortie"
-revision: 15375932
-archived: 2026-12-03
+revision: 15891242
+archived: 2026-12-21
 categories:
   - "[[Category - 2019 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -120,4 +120,4 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Toda_Misi%C3%B3n_Tiene_Dos_Caras)
 - [français](https://starwars.fandom.com/fr/wiki/Les_Deux_Versions_de_l%27Histoire)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A7%E1%83%9D%E1%83%95%E1%83%94%E1%83%9A%E1%83%98_%E1%83%A8%E1%83%94%E1%83%95%E1%83%90%E1%83%A0%E1%83%93%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%98_%E1%83%93%E1%83%90%E1%83%A1%E1%83%90%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A7%E1%83%9D%E1%83%95%E1%83%94%E1%83%9A%E1%83%98_%E1%83%92%E1%83%90%E1%83%A1%E1%83%95%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%98_%E1%83%93%E1%83%90%E1%83%A1%E1%83%90%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98)

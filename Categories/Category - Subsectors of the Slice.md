@@ -1,11 +1,18 @@
 ---
 title: "Category:Subsectors of the Slice"
+aliases:
+  - "Category:Subsectors of the Slice"
+source: "https://starwars.fandom.com/wiki/Category:Subsectors_of_the_Slice"
+revision: 15103246
+archived: 2026-12-22
+categories:
+  - "[[Category - Sectors of the Slice]]"
+  - "[[Category - Subsectors]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Subsectors of the Slice
+This category is for subsectors located in [[The Slice|the Slice]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

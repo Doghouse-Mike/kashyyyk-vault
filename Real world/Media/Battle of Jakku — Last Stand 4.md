@@ -4,8 +4,8 @@ aliases:
   - "Battle of Jakku - Last Stand 4"
   - "Last Stand 4"
 source: "https://starwars.fandom.com/wiki/Battle_of_Jakku_—_Last_Stand_4"
-revision: 15652184
-archived: 2026-12-02
+revision: 15886433
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -135,7 +135,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Core Worlds]]     - [[Bormea sector]]       - [[Chandrila system]]         - [[Chandrila]]           - [[Hanna City]]   - [[Fenril sector]] (First appearance)     - [[Pirros]] (First mentioned)     - Unidentified cantina (First appearance)   - [[Inner Rim Territories]]     - [[Jakku's sector]]       - [[Jakku system]]         - [[Jakku]]           - [[Plaintive Hand plateau]]             - [[Jakku Observatory]]         - [[Jakku's sun]]   - [[Kijimi]]     - [[Kijimi City]]   - [[Outer Rim Territories]]     - [[Anoat sector]]     - [[Endor]] (Mentioned only) |
+| - [[The galaxy]]   - [[Core Worlds]]     - [[Bormea sector]]       - [[Chandrila system]]         - [[Chandrila]]           - [[Hanna City]]   - [[Fenril sector]] (First appearance)     - [[Pirros]] (First mentioned)     - Unidentified cantina (First appearance)   - [[Inner Rim Territories]]     - [[Jakku's sector]]       - [[Jakku system]]         - [[Jakku]]           - [[Plaintive Hand plateau]]             - [[Jakku Observatory]] (First identified as Imperial Observatory)         - [[Jakku's sun]]   - [[Kijimi]]     - [[Kijimi City]]   - [[Outer Rim Territories]]     - [[Anoat sector]]     - [[Endor]] (Mentioned only) |
 | --- |
 
 Organizations and titles

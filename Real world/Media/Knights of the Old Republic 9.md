@@ -6,8 +6,8 @@ aliases:
   - "Knights of the Old Republic: Flashpoint Interlude: Homecoming"
   - "Star Wars: Knights of the Old Republic 9: Flashpoint Interlude: Homecoming"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_9"
-revision: 14755531
-archived: 2026-12-02
+revision: 15893758
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -74,9 +74,9 @@ When Lucien demands to know where his mother is, Haazen ignores him and reiterat
 
 ## Continuity
 
-Originally Issue #10 of Knights of the Old Republic Comic series, Issue 10 was bumped up to issue 9 to allow [[Dustin Weaver]] more time to complete the finale of *Flashpoint*.[^Kotor-9-5] The originally intended order was restored for the English trade paperback, but not the German one.[^TPB-Faraway-6]
+Originally Issue #10 of Knights of the Old Republic Comic series, Issue 10 was bumped up to issue 9 to allow [[Dustin Weaver]] more time to complete the finale of *Flashpoint*.[^Kotor-9-4] The originally intended order was restored for the English trade paperback, but not the German one.[^TPB-Faraway-5]
 
-According to John Jackson Miller, this issue is set the same day as #10.[^JJM-Day-7]
+According to John Jackson Miller, this issue is set the same day as #10.[^JJM-Day-6]
 
 ## Media
 
@@ -154,16 +154,15 @@ Miscellanea
 
 [^Issue-1]: *Knights of the Old Republic 9: Flashpoint Interlude: Homecoming*
 [^DH-2]: [Star Wars: Knights of the Old Republic #9](https://www.darkhorse.com/Comics/12-895/Star-Wars-Knights-of-the-Old-Republic-9) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629145205/https://www.darkhorse.com/Comics/12-895/Star-Wars-Knights-of-the-Old-Republic-9))
-[^Miller-3]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
-[^Faraway-Comments-4]: [Unknown thread](https://www.farawaypress.com/Home/tabid/58/EntryID/36/Default.aspx#Comments) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) (backup link not available)
-[^Kotor-9-5]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KotOR #9 was once issue #10](https://archive.ph/glpfC) by Jeremy Barlow on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php)  ([original site](http://boards.darkhorse.com/viewtopic.php?t=10267) is defunct)
-[^TPB-Faraway-6]: [*Star Wars: Knights of the Old Republic Vol. 2: Flashpoint*](https://www.farawaypress.com/fiction/books/swkotortpb02.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20180517145104/https://www.farawaypress.com/fiction/books/swkotortpb02.html))
-[^JJM-Day-7]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KOTOR story arcs from Insider 91](https://archive.ph/Gc7nb) by [[John Jackson Miller]] on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php)  ([original site](http://boards.darkhorse.com/viewtopic.php?t=10614&postdays=0&postorder=asc&start=15) is defunct)
+[^Miller-3]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
+[^Kotor-9-4]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KotOR #9 was once issue #10](https://archive.ph/glpfC) by Jeremy Barlow on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php)  ([original site](http://boards.darkhorse.com/viewtopic.php?t=10267) is defunct)
+[^TPB-Faraway-5]: [*Star Wars: Knights of the Old Republic Vol. 2: Flashpoint*](https://www.farawaypress.com/fiction/books/swkotortpb02.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20180517145104/https://www.farawaypress.com/fiction/books/swkotortpb02.html))
+[^JJM-Day-6]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KOTOR story arcs from Insider 91](https://archive.ph/Gc7nb) by [[John Jackson Miller]] on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php)  ([original site](http://boards.darkhorse.com/viewtopic.php?t=10614&postdays=0&postorder=asc&start=15) is defunct)
 
 ## External links
 
 - [Star Wars: Knights of the Old Republic #9](https://www.darkhorse.com/Comics/12-895/Star-Wars-Knights-of-the-Old-Republic-9) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629145205/https://www.darkhorse.com/Comics/12-895/Star-Wars-Knights-of-the-Old-Republic-9))
-- [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
+- [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
 
 In other languages
 

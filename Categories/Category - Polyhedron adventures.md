@@ -1,11 +1,17 @@
 ---
 title: "Category:Polyhedron adventures"
+aliases:
+  - "Category:Polyhedron adventures"
+source: "https://starwars.fandom.com/wiki/Category:Polyhedron_adventures"
+revision: 13970666
+archived: 2026-12-22
+categories:
+  - "[[Category - Polyhedron]]"
+  - "[[Category - Unlicensed roleplaying game adventures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Polyhedron adventures
+This category is for [[Roleplaying game|roleplaying]] adventures published in *[[Polyhedron]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

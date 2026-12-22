@@ -1,17 +1,24 @@
 ---
 title: "Category:Perfumes"
+aliases:
+  - "Category:Perfumes"
+source: "https://starwars.fandom.com/wiki/Category:Perfumes"
+revision: 15632373
+archived: 2026-12-22
+categories:
+  - "[[Category - Compounds]]"
+  - "[[Category - Toiletries]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Perfumes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (25)
+## Pages in this category (26)
 
 - [[Algoraspice cologne]]
+- [[Category - Incense|Category:Incense]]
 - [[Cavryion]]
 - [[Chandrilan cologne]]
 - [[Cologne]]

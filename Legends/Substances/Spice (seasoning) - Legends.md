@@ -3,8 +3,8 @@ title: "Spice (seasoning)/Legends"
 aliases:
   - "Spice (seasoning)/Legends"
 source: "https://starwars.fandom.com/wiki/Spice_(seasoning)/Legends"
-revision: 15696841
-archived: 2026-12-03
+revision: 15893133
+archived: 2026-12-21
 categories:
   - "[[Category - Food additives]]"
   - "[[Category - Legends articles]]"
@@ -25,6 +25,10 @@ tags:
 > | Use(s) | Season [[Foodstuff - Legends\|food]][^Menu-1] |
 
 **Spices** were a substance used to season [[Foodstuff - Legends|foodstuff]]. [[Black hole pepper]], [[Boontaspice - Legends|boontaspice]], [[Kessinnamon|kessinnamon]], [[Negamo|negamo]], [[Punctil|punctil]], and [[Tigmary - Legends|tigmary]] were all varieties of spices uses at the [[Restaurant - Legends|eatery]] [[Dex's Diner - Legends|Dex's Diner]] on the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]][^Menu-1]
+
+## Appearances
+
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 
 ## Sources
 

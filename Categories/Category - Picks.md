@@ -1,11 +1,17 @@
 ---
 title: "Category:Picks"
+aliases:
+  - "Category:Picks"
+source: "https://starwars.fandom.com/wiki/Category:Picks"
+revision: 6576957
+archived: 2026-12-22
+categories:
+  - "[[Category - Tools]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Picks
+This category is for [[Pick (tool)|picks]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

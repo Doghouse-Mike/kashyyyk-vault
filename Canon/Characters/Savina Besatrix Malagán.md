@@ -5,8 +5,8 @@ aliases:
   - "Sav Malagan"
   - "Sav Malagán"
 source: "https://starwars.fandom.com/wiki/Savina_Besatrix_Malagán"
-revision: 15870675
-archived: 2026-12-03
+revision: 15896434
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dank Graks]]"
@@ -117,6 +117,20 @@ Malagán tried and failed to send a message to Banchii, and then detonated the e
 
 Malagán stole a Nihil ship and followed Apruk to Banchii. When she arrived, Tora-Asi informed her that most of the Nihil had already fled. Malagán and ZeeZee told Tora-Asi about Shosho and Zimtok's capture, and Tora-Asi asked Malagán to rescue them. Arkoff volunteered to come with her, and they departed.[^0-14]
 
+### Rescue mission
+
+Malagán, Arkoff, and [[DD-1A]] flew their captured Nihil shuttle towards [[Occlusion Zone|Nihil space]] along with the captive Nihil pilot [[Maktan Plynt]]. Plynt, not committed to the Nihil, offered to help the Jedi, and flew them through the Stormwall. Once in Nihil space, the ship was attacked by [[Scav droid|scav droids]]. Malagán and Arkoff used [[Telekinesis|telekinesis]] to repel the droids, but they returned. Malagán took control of the ship and scraped it against an asteroid to get rid of the droids. With the shuttle damaged, Malagán contacted her old friend [[Dexter Jettster]], asking him for a new ship and to be on the look-out for Niv Drendow Apruk.[^1-15]
+
+Jettster met up with Malagán and the others, telling them that [[Dexter Jettster's contact|his contact]] had spotted a ship belong to Apruk and that it was turning back from the Occlusion Zone. They received a transmission from Shosho, who told them that he and Zimtok were safe aboard Apruk's ship, which was heading back to Banchii with reinforcements. Malagán told the others, including Jettster, that they were heading back to Banchii, and she tasked Plynt with getting them through the Stormwall again.[^1-15]
+
+Malagán's team arrived back on Banchii, followed immediately by Apruk's ship. Malagán, Arkoff, and Jettster boarded the ship and took Apruk hostage. Malagán located Shosho and Zimtok in the cargo hold.[^1-15]
+
+### Showdown with Boolan
+
+As Shosho reunited with Tora-Asi, more Nihil ships arrived, and Baron [[Boolan]] disembarked. Boolan greeted the Jedi and asked them to come with him. Malagán expressed distrust, and Tora-Asi left, claiming to need time to consider the offer. Malagán told Boolan that they knew his forces were about to attack, and she told them to surrender. The Nihil instead attacked, and Boolan fled while the Jedi were occupied. The group joined back up with Tora-Asi, but then a Nameless lunged at them. Plynt tackled the Nameless but was knocked away. The Jedi were helpless against the Nameless, but then a group of Banchiians and armed settlers arrived to help fight the Nameless and the Nihil. Another Nameless appeared, but the non-Jedi were able to kill both of them with traps. Malagán thanked Plynt for saving the Jedi's lives, and they resumed fighting the Nihil until the pirates retreated.[^1-15]
+
+Malagán joined the community in a celebratory meal. Later, she said her goodbyes to Jettster and Plynt before they left Banchii. Malagán offered to help Tora-Asi rebuild Banchii, along with Zimtok, who decided to stay on the planet.[^1-15]
+
 ## Personality and traits
 
 ![Malagán and Kanata welcome the Padawans into the temple|210](https://static.wikia.nocookie.net/starwars/images/e/e2/MazSavQortTemple-2021THRA9.png/revision/latest/scale-to-width-down/800)
@@ -142,7 +156,7 @@ Sav Malagán wore cream-and-brown [[Jedi apparel|Jedi robes]] and a grey Kyuzo w
 
 ## Behind the scenes
 
-Sav Malagán was first shown in a preview for [[The High Republic Adventures (2021) 8|*The High Republic Adventures* (2021) 8]] released on Cinelinx shortly before the comic's publication on [[September 1]], [[2021]].[^Cinelinx-15] Comic author [[Daniel José Older]] identified her in response to a question on Twitter asking if that was a Kyuzo Jedi, revealing she was the "most badass" Jedi he had ever written and that he had been able to design her lightsaber, which he said was a first for him.[^Tweet-1-16][^Tweet-2-17]
+Sav Malagán was first shown in a preview for [[The High Republic Adventures (2021) 8|*The High Republic Adventures* (2021) 8]] released on Cinelinx shortly before the comic's publication on [[September 1]], [[2021]].[^Cinelinx-16] Comic author [[Daniel José Older]] identified her in response to a question on Twitter asking if that was a Kyuzo Jedi, revealing she was the "most badass" Jedi he had ever written and that he had been able to design her lightsaber, which he said was a first for him.[^Tweet-1-17][^Tweet-2-18]
 
 ## Appearances
 
@@ -170,9 +184,10 @@ Sav Malagán was first shown in a preview for [[The High Republic Adventures (20
 [^HRA-6-12]: [[The High Republic Adventures (2021) 6|*The High Republic Adventures* (2021) 6]]
 [^The-Edge-of-Balance-V2-13]: [[The High Republic - The Edge of Balance, Vol. 2|*The High Republic: The Edge of Balance*, Vol. 2]]
 [^0-14]: [[The High Republic - The Edge of Balance, Vol. 3|*The High Republic: The Edge of Balance*, Vol. 3]]
-[^Cinelinx-15]: [Exclusive First Look At IDW's Star Wars: The High Republic Adventures #8](https://www.cinelinx.com/off-beat/exclusive-first-look-at-idws-star-wars-the-high-republic-adventures-8) by SteveDunk on [www.cinelinx.com](https://www.cinelinx.com) ([[August 30]], [[2021]]) ([backup link](https://web.archive.org/web/20210830190730/https://www.cinelinx.com/off-beat/exclusive-first-look-at-idws-star-wars-the-high-republic-adventures-8))
-[^Tweet-1-16]: [[Daniel José Older]] ([@djolder](https://twitter.com/djolder)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/djolder/status/1432506138436767744)): "Oh you mean Sav Malagán? Yes. Yes you did..." ([backup link](https://web.archive.org/web/20210831005105/https://twitter.com/djolder/status/1432506138436767744))
-[^Tweet-2-17]: [[Daniel José Older]] ([@djolder](https://twitter.com/djolder)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/djolder/status/1432530346420101123)): "She is the most badass Jedi I've ever written AND i got to design her lightsaber! My first time!" ([backup link](https://web.archive.org/web/20210831022723/https://twitter.com/djolder/status/1432530346420101123))
+[^1-15]: [[The High Republic - The Edge of Balance, Vol. 4|*The High Republic: The Edge of Balance*, Vol. 4]]
+[^Cinelinx-16]: [Exclusive First Look At IDW's Star Wars: The High Republic Adventures #8](https://www.cinelinx.com/off-beat/exclusive-first-look-at-idws-star-wars-the-high-republic-adventures-8) by SteveDunk on [www.cinelinx.com](https://www.cinelinx.com) ([[August 30]], [[2021]]) ([backup link](https://web.archive.org/web/20210830190730/https://www.cinelinx.com/off-beat/exclusive-first-look-at-idws-star-wars-the-high-republic-adventures-8))
+[^Tweet-1-17]: [[Daniel José Older]] ([@djolder](https://twitter.com/djolder)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/djolder/status/1432506138436767744)): "Oh you mean Sav Malagán? Yes. Yes you did..." ([backup link](https://web.archive.org/web/20210831005105/https://twitter.com/djolder/status/1432506138436767744))
+[^Tweet-2-18]: [[Daniel José Older]] ([@djolder](https://twitter.com/djolder)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/djolder/status/1432530346420101123)): "She is the most badass Jedi I've ever written AND i got to design her lightsaber! My first time!" ([backup link](https://web.archive.org/web/20210831022723/https://twitter.com/djolder/status/1432530346420101123))
 
 ## External links
 

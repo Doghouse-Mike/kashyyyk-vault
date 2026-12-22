@@ -1,11 +1,18 @@
 ---
 title: "Category:Crystalline moons"
+aliases:
+  - "Category:Crystalline moons"
+source: "https://starwars.fandom.com/wiki/Category:Crystalline_moons"
+revision: 14719614
+archived: 2026-12-21
+categories:
+  - "[[Category - Crystalline astronomical objects]]"
+  - "[[Category - Terrestrial moons]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Crystalline moons
+This category is for [[Crystal|crystalline]] [[Moon|moons]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

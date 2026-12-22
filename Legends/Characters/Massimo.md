@@ -3,8 +3,8 @@ title: "Massimo"
 aliases:
   - "Lieutenant Massimo"
 source: "https://starwars.fandom.com/wiki/Massimo"
-revision: 14404636
-archived: 2026-12-02
+revision: 15894841
+archived: 2026-12-21
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -83,6 +83,7 @@ He was voiced by [[Peter Thoemke]] in the [[Crimson Empire (audio drama)|audio d
 
 - [[Star Wars Handbook 2 - Crimson Empire|*Star Wars Handbook* 2: *Crimson Empire*]]
 - [[The Official Star Wars Fact File 94|*The Official Star Wars Fact File* 94]] MIR 5-8: Mirith Sinn
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 
 In other languages
 

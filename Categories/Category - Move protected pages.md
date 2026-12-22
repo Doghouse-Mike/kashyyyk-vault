@@ -1,15 +1,22 @@
 ---
 title: "Category:Move protected pages"
+aliases:
+  - "Category:Move protected pages"
+source: "https://starwars.fandom.com/wiki/Category:Move_protected_pages"
+revision: 15306248
+archived: 2026-12-22
+categories:
+  - "[[Category - Protected pages]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category of articles which are move protected due to unwanted article moving and/or high traffic page.
 
-# Move protected pages
+To place an article in this category, please use the template {{Top`|`mprot}}.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (77)
+## Pages in this category (78)
 
 - [[Ahsoka Tano - Legends|Ahsoka Tano/Legends]]
 - [[Allana Djo Solo]]
@@ -18,6 +25,7 @@ tags:
 - [[BB-8]]
 - [[Beru Whitesun Lars - Legends|Beru Whitesun Lars/Legends]]
 - [[Breast - Legends|Breast/Legends]]
+- [[Category - Images of Palpatine|Category:Images of Palpatine]]
 - [[Celebration Anaheim (2015)]]
 - [[Charity settler group]]
 - [[Conan Antonio Motti - Legends|Conan Antonio Motti/Legends]]

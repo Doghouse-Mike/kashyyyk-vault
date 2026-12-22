@@ -1,8 +1,8 @@
 ---
 title: "Battle of Murkhana (Clone Wars)"
 source: "https://starwars.fandom.com/wiki/Battle_of_Murkhana_(Clone_Wars)"
-revision: 15871006
-archived: 2026-12-02
+revision: 15906014
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Murkhana]]"
@@ -32,7 +32,7 @@ tags:
 
 > "*The mission is to capture the city, not level it.*"
 >
-> ―[[Roan Shryne]]
+> ―[[Roan Shryne - Legends|Roan Shryne]]
 >
 
 A **battle** on [[Murkhana - Legends|Murkhana]] took place during the final days of the [[Clone Wars - Legends|Clone Wars]]. The [[Grand Army of the Republic - Legends|Grand Army of the Republic]] staged an assault of Murkhana, headquarters of the [[Corporate Alliance - Legends|Corporate Alliance]] and residence of [[Magistrate - Legends|Magistrate]] [[Passel Argente - Legends|Passel Argente]].
@@ -45,7 +45,7 @@ With the [[Confederacy of Independent Systems - Legends|Confederacy of Independe
 
 ## The battle
 
-[[Jedi General - Legends|Jedi General]] [[Roan Shryne]] and [[Clone Commander - Legends|Clone Commander]] [[Salvo (clone trooper)|Salvo]], accompanied by [[Bol Chatak]] and her [[Padawan - Legends|Padawan]] [[Olee Starstone]], led an assault on an Alliance [[Murkhana Landing|landing platform]] in [[Murkhana City - Legends|Murkhana City]], leading a wing of [[Low Altitude Assault Transport - infantry - Legends|LAAT/i gunships]] from the [[Victory I-class Star Destroyer - Legends|Star Destroyer]] [[Gallant (Victory I-class)|*Gallant*]]. The clone forces fought against [[B1-series battle droid - Legends|battle droids]] and [[NR-N99 Persuader-class droid enforcer - Legends|tank droids]] across the city. General Shryne, aided by the [[Clone commando - Legends|clone commando]] [[Climber (clone)|Climber]] and his [[Ion Team|Ion Squad]], succeeded in destroying the [[Deflector shield generator - Legends|deflector shield generator]] that protected the landing platform.[^DLTRoDV-1]
+[[Jedi General - Legends|Jedi General]] [[Roan Shryne - Legends|Roan Shryne]] and [[Clone Commander - Legends|Clone Commander]] [[Salvo (clone trooper)|Salvo]], accompanied by [[Bol Chatak]] and her [[Padawan - Legends|Padawan]] [[Olee Starstone]], led an assault on an Alliance [[Murkhana Landing|landing platform]] in [[Murkhana City - Legends|Murkhana City]], leading a wing of [[Low Altitude Assault Transport - infantry - Legends|LAAT/i gunships]] from the [[Victory I-class Star Destroyer - Legends|Star Destroyer]] [[Gallant (Victory I-class)|*Gallant*]]. The clone forces fought against [[B1-series battle droid - Legends|battle droids]] and [[NR-N99 Persuader-class droid enforcer - Legends|tank droids]] across the city. General Shryne, aided by the [[Clone commando - Legends|clone commando]] [[Climber (clone)|Climber]] and his [[Ion Team|Ion Squad]], succeeded in destroying the [[Deflector shield generator - Legends|deflector shield generator]] that protected the landing platform.[^DLTRoDV-1]
 
 However, the fall of the platform coincided with the execution of [[Order 66 - Legends|Order 66]], which saw the deaths of three [[Jedi - Legends|Jedi]] on Murkhana. However, Climber and his squad refused to carry out the order on Roan, Bol and Olee, allowing them time to flee.[^DLTRoDV-1]
 

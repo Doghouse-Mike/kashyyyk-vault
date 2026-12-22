@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Lost Tribe of the Sith: The Collected Stories"
   - "Lost Tribe of the Sith: The Collected Stories"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Lost_Tribe_of_the_Sith:_The_Collected_Stories"
-revision: 15588058
-archived: 2026-12-03
+revision: 15893688
+archived: 2026-12-21
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - Legends media]]"
@@ -98,7 +98,7 @@ Russian Legends hardcover - *Затерянное племя ситхов: По�
 ## External links
 
 - [Lost Tribe of the Sith: Star Wars Legends: The Collected Stories](https://www.penguinrandomhouse.com/books/7867/lost-tribe-of-the-sith-star-wars-legends-the-collected-stories-by-john-jackson-miller) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20180201231735/https://www.penguinrandomhouse.com/books/7867/lost-tribe-of-the-sith-star-wars-legends-the-collected-stories-by-john-jackson-miller))
-- [The world of Kesh gets bigger – and maps!](https://www.farawaypress.com/blog/2012/04/13/world-of-kesh-gets-bigger-and-maps) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200829084701/https://www.farawaypress.com/blog/2012/04/13/world-of-kesh-gets-bigger-and-maps))
+- [The world of Kesh gets bigger – and maps!](https://www.farawaypress.com/blog/2012/04/13/world-of-kesh-gets-bigger-and-maps) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200829084701/https://www.farawaypress.com/blog/2012/04/13/world-of-kesh-gets-bigger-and-maps))
 
 \
 

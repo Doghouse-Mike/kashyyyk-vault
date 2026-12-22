@@ -4,8 +4,8 @@ aliases:
   - "Ahsoka: A Novelization of Season One"
   - "Ahsoka Season One: The Junior Novelization"
 source: "https://starwars.fandom.com/wiki/Ahsoka:_A_Novelization_of_Season_One"
-revision: 15880767
-archived: 2026-12-02
+revision: 15899264
+archived: 2026-12-21
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon adaptations of other works]]"
@@ -31,7 +31,7 @@ tags:
 > | Pages | 320[^Penguin-1] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9780736452847 |
 > | ISBN2 | 9788025262726 |
-> | Audiobook(s) | Audiobook[^Penguin-1] |
+> | Audiobook(s) | [[Ahsoka - A Novelization of Season One (audiobook)\|Audiobook]][^Penguin-1] |
 > | **Chronology** | |
 > | Timeline | [[9 ABY]][^Ahsoka-Date-3] |
 
@@ -62,6 +62,8 @@ Characters
 
 | - [[Ahsoka Tano]] |
 | --- |
+
+\
 
 ## Notes and references
 

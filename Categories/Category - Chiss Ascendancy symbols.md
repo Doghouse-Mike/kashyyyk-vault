@@ -1,11 +1,18 @@
 ---
 title: "Category:Chiss Ascendancy symbols"
+aliases:
+  - "Category:Chiss Ascendancy symbols"
+source: "https://starwars.fandom.com/wiki/Category:Chiss_Ascendancy_symbols"
+revision: 12950478
+archived: 2026-12-21
+categories:
+  - "[[Category - Chiss Ascendancy]]"
+  - "[[Category - Symbols]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chiss Ascendancy symbols
+Symbols used by the [[Chiss Ascendancy]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

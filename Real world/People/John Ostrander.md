@@ -1,8 +1,8 @@
 ---
 title: "John Ostrander"
 source: "https://starwars.fandom.com/wiki/John_Ostrander"
-revision: 15671153
-archived: 2026-12-02
+revision: 15888124
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Short story authors]]"
@@ -15,6 +15,8 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[April 20]], [[1940s#1949\|1949]][^John-Jackson-Miller-1] |
 > | **Career** | |
 > | Occupation | Writer |
 > | Companies | [[Dark Horse Comics]] |
@@ -24,9 +26,9 @@ tags:
 > ―John Ostrander on *Star Wars*
 >
 
-**John Ostrander** is a prolific comic book author who has written several titles set in the *[[Star Wars]]* universe, often with [[Jan Duursema]] as his artist.
+**John Ostrander** (born [[April 20]], [[1940s#1949|1949]])[^John-Jackson-Miller-1] is a prolific comic book author who has written several titles set in the *[[Star Wars]]* universe, often with [[Jan Duursema]] as his artist.
 
-Ostrander has been the writer of many popular [[Dark Horse Comics]], including *[[Star Wars - Legacy|Star Wars: Legacy]]*, *[[Star Wars - Dawn of the Jedi|Star Wars: Dawn of the Jedi]]* and has also contributed greatly to *[[Star Wars - Republic|Star Wars: Republic]]*, along with many other series. Many of his story arcs, such as "[[Star Wars - Twilight|Twilight]]," "[[Star Wars - Darkness|Darkness]]," and "The Clone Wars" stories, are available in trade paperbacks. He also worked on *[[Star Wars - Vector|Star Wars: Vector]]*. He was even considered as a writer for *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*, but not hired because the producer wanted writers with experience in TV animation. Ostrander would have written an episode involving [[Quinlan Vos - Legends|Quinlan Vos]].[^DarkHorse-2]
+Ostrander has been the writer of many popular [[Dark Horse Comics]], including *[[Star Wars - Legacy|Star Wars: Legacy]]*, *[[Star Wars - Dawn of the Jedi|Star Wars: Dawn of the Jedi]]* and has also contributed greatly to *[[Star Wars - Republic|Star Wars: Republic]]*, along with many other series. Many of his story arcs, such as "[[Star Wars - Twilight|Twilight]]," "[[Star Wars - Darkness|Darkness]]," and "The Clone Wars" stories, are available in trade paperbacks. He also worked on *[[Star Wars - Vector|Star Wars: Vector]]*. He was even considered as a writer for *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*, but not hired because the producer wanted writers with experience in TV animation. Ostrander would have written an episode involving [[Quinlan Vos - Legends|Quinlan Vos]].[^DarkHorse-3]
 
 ## Works
 
@@ -186,12 +188,14 @@ Ostrander has been the writer of many popular [[Dark Horse Comics]], including *
 
 ## Notes and references
 
-[^New-Force-Rising-1]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[New Force Rising]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]]
-[^DarkHorse-2]: [Dark Horse Forums - The Clone Wars TV SHOW on Cartoon Network: WOWOWOW](https://web.archive.org/web/20170718225400/https://www.darkhorse.com/Help/Boards/viewtopic.php?t=14536&postdays=0&postorder=asc&start=255) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com)  ([original link](https://www.darkhorse.com/Help/Boards/viewtopic.php?t=14536&postdays=0&postorder=asc&start=255) is obsolete)
+[^John-Jackson-Miller-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^New-Force-Rising-2]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[New Force Rising]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]]
+[^DarkHorse-3]: [Dark Horse Forums - The Clone Wars TV SHOW on Cartoon Network: WOWOWOW](https://web.archive.org/web/20170718225400/https://www.darkhorse.com/Help/Boards/viewtopic.php?t=14536&postdays=0&postorder=asc&start=255) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com)  ([original link](https://www.darkhorse.com/Help/Boards/viewtopic.php?t=14536&postdays=0&postorder=asc&start=255) is obsolete)
 
 ## External links
 
 - [The Official John Ostrander Discussion Thread](http://boards.theforce.net/threads/5863919) on the [[Jedi Council Forums]]' Literature board ([backup link](https://web.archive.org/web/20171102154950/http://boards.theforce.net/threads/the-official-john-ostrander-discussion-thread.5863919))
+- [John Ostrander](https://en.wikipedia.org/wiki/John_Ostrander) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 In other languages
 

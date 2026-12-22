@@ -3,8 +3,8 @@ title: "Gennoh Ikagi"
 aliases:
   - "Gennoh"
 source: "https://starwars.fandom.com/wiki/Gennoh_Ikagi"
-revision: 15869081
-archived: 2026-12-02
+revision: 15885592
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -34,6 +34,7 @@ tags:
 > | Skin color | Light[^CharGuide-2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Sith]][^CharGuide-2]<br>• [[Nawaam's army]][^A-New-Threat-5] |
+> | Masters | [[Nawaam]] |
 
 > "*I am Gennoh Ikagi. The commander of Nawaam's army. Now you would do well to go to your death with honor and at my hand.*"
 >

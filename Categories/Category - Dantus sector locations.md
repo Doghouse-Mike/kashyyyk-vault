@@ -1,20 +1,28 @@
 ---
 title: "Category:Dantus sector locations"
+aliases:
+  - "Category:Dantus sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Dantus_sector_locations"
+revision: 14866016
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dantus sector locations
+Locations in the [[Dantus sector - Legends|Dantus sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (53)
+## Pages in this category (54)
 
 - [[Arah asteroid belt]]
 - [[Arah mining facility]]
 - [[Arah system]]
 - [[Arah system - Legends|Arah system/Legends]]
+- [[Category - Imdaar system locations|Category:Imdaar system locations]]
 - [[Cirrus]]
 - [[Cirrus system]]
 - [[Cirrus system - Legends|Cirrus system/Legends]]

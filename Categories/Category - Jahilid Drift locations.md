@@ -1,11 +1,18 @@
 ---
 title: "Category:Jahilid Drift locations"
+aliases:
+  - "Category:Jahilid Drift locations"
+source: "https://starwars.fandom.com/wiki/Category:Jahilid_Drift_locations"
+revision: 14862619
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Wild Space locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jahilid Drift locations
+Locations in the [[Jahilid Drift]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

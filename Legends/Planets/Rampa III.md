@@ -3,8 +3,8 @@ title: "Rampa III"
 aliases:
   - "Rampa"
 source: "https://starwars.fandom.com/wiki/Rampa_III"
-revision: 15396313
-archived: 2026-12-02
+revision: 15905941
+archived: 2026-12-21
 categories:
   - "[[Category - Corporate Sector Authority planets]]"
   - "[[Category - Corporate Sector locations]]"
@@ -23,7 +23,7 @@ system:
   - "[[Rampa system - Legends]]"
 grid_square: "S-4"
 trade_routes:
-  - "[[Rampa Rapids]]"
+  - "[[Rampa Rapids - Legends]]"
 climate:
   - "Arid"
 terrain:
@@ -45,7 +45,7 @@ tags:
 > | Sector | [[Corporate Sector - Legends\|Corporate Sector]][^TEA-1] |
 > | System | [[Rampa system - Legends\|Rampa system]][^TEA-1] |
 > | Grid square | S-4[^TEA-1] |
-> | Trade routes | [[Rampa Rapids]][^TEA-1] |
+> | Trade routes | [[Rampa Rapids - Legends\|Rampa Rapids]][^TEA-1] |
 > | **Physical information** | |
 > | Climate | [[Temperature - Legends\|Arid]][^TEA-1] |
 > | Terrain | Barren[^TEA-1] |
@@ -53,11 +53,11 @@ tags:
 > | Major imports | [[Water - Legends\|Water]][^TEA-1] |
 > | Affiliation | [[Corporate Sector Authority - Legends\|Corporate Sector Authority]][^TEA-1] |
 
-**Rampa III**, commonly known as **Rampa**, was a heavily industrialized [[Planet - Legends|planet]] in the [[Corporate Sector - Legends|Corporate Sector]], which had a landscape so barren and polluted that drinkable [[Water - Legends|water]] was an extremely precious resource. The need for water set up a thriving [[Smuggler - Legends|smuggling]] route known as the [[Rampa Rapids]] between Rampa III and nearby [[R'alla]], which had an abundance of clear, refreshing water.
+**Rampa III**, commonly known as **Rampa**, was a heavily industrialized [[Planet - Legends|planet]] in the [[Corporate Sector - Legends|Corporate Sector]], which had a landscape so barren and polluted that drinkable [[Water - Legends|water]] was an extremely precious resource. The need for water set up a thriving [[Smuggler - Legends|smuggling]] route known as the [[Rampa Rapids - Legends|Rampa Rapids]] between Rampa III and nearby [[R'alla]], which had an abundance of clear, refreshing water.
 
 ## Description
 
-Located in the [[Outer Rim Territories - Legends|Outer Rim]] [[Corporate Sector - Legends|Corporate Sector]], Rampa III was located a short jump off the [[Solenbaran Merchant Route]], connected to [[R'alla]] by a [[Hyperspace route - Legends|route]] called the [[Rampa Rapids]]. By the era of the [[Galactic Civil War - Legends|Galactic Civil War]], Rampa III was arid and polluted, and was constantly riddled by drought.[^TEA-1]
+Located in the [[Outer Rim Territories - Legends|Outer Rim]] [[Corporate Sector - Legends|Corporate Sector]], Rampa III was located a short jump off the [[Solenbaran Merchant Route]], connected to [[R'alla]] by a [[Hyperspace route - Legends|route]] called the [[Rampa Rapids - Legends|Rampa Rapids]]. By the era of the [[Galactic Civil War - Legends|Galactic Civil War]], Rampa III was arid and polluted, and was constantly riddled by drought.[^TEA-1]
 
 ## History
 

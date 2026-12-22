@@ -1,11 +1,21 @@
 ---
 title: "Category:P2-series astromech droids"
+aliases:
+  - "Category:P2-series astromech droids"
+source: "https://starwars.fandom.com/wiki/Category:P2-series_astromech_droids"
+revision: 14123634
+archived: 2026-12-22
+categories:
+  - "[[Category - Astromech droids]]"
+  - "[[Category - Droids by model]]"
+  - "[[Category - Industrial Automaton products]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# P2-series astromech droids
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:P2-serisi_astromekanik_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

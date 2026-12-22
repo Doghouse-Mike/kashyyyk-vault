@@ -3,8 +3,8 @@ title: "Toola/Legends"
 aliases:
   - "Toola/Legends"
 source: "https://starwars.fandom.com/wiki/Toola/Legends"
-revision: 15773943
-archived: 2026-12-02
+revision: 15898210
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Darth Krayt's Galactic Empire planets]]"
@@ -205,7 +205,7 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Toola/Leyendas)
 - [magyar](https://starwars.fandom.com/hu/wiki/Toola)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Toola)
-- [polski](https://www.ossus.pl/biblioteka/Toola)
+- [polski](https://www.ossus.pl/biblioteka/Toola/Legendy)
 
 - Related categories:
-- Toola locations
+- [[Category - Toola locations|Toola locations]]

@@ -2,7 +2,6 @@
 title: "Star Wars: Knights of the Old Republic"
 aliases:
   - "Star Wars: Knights of the Old Republic"
-  - "KOTOR"
   - "Knights Of The Old Republic"
   - "Knights of the Old Republic I"
   - "Knights of the Old Republic: Video Game"
@@ -16,8 +15,8 @@ aliases:
   - "Star wars knights of the old republic"
   - "Star wars kotor"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic"
-revision: 15846724
-archived: 2026-12-03
+revision: 15894120
+archived: 2026-12-21
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - 2013 releases]]"
@@ -65,7 +64,7 @@ tags:
 
 *KotOR* is the first computer [RPG](https://en.wikipedia.org/wiki/Role-playing_game) set in the *[[Star Wars]]* universe. It uses the [d20 System](https://en.wikipedia.org/wiki/D20_System), from the [[Wizards of the Coast]] *[[Star Wars Roleplaying Game]]* rules. The game also allows the player to either be a servant to the [[Light side of the Force - Legends|light side of the Force]] or the [[Dark side of the Force - Legends|dark side]], using an alignment system that tracks actions, from simple dialogue choices to major plot decisions. Combat is turn-based. Time is divided into discrete rounds, and combatants attack/react simultaneously. However, the number of actions a combatant may perform each round is limited. While the round's duration is a fixed short interval of real time (around six seconds), the player can configure the combat system to pause at specific events or at the end of each round.
 
-A sequel - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* - was developed by a different studio, [[Obsidian Entertainment]], using an updated version of the Odyssey Engine from the first game. Bioware was occupied with producing [*Jade Empire*](https://en.wikipedia.org/wiki/Jade_Empire) and wanted to focus more on their original productions than licensed games, but they recommended Obsidian for *KotOR*'s sequel and retained limited oversight on Obsidian's development of *The Sith Lords*. It was released for Xbox a year later, in [[December]] of 2004, and PC in [[February]] of [[2005]]. On [[September 9]], [[2021]], Sony announced *[[Star Wars - Knights of the Old Republic – Remake|Star Wars: Knights of the Old Republic – Remake]]*, a remake of the original game being developed by Aspyr Media for [PlayStation 5](https://en.wikipedia.org/wiki/PlayStation_5) and PC.
+A sequel - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* - was developed by a different studio, [[Obsidian Entertainment]], using an updated version of the Odyssey Engine from the first game. Bioware was occupied with producing [*Jade Empire*](https://en.wikipedia.org/wiki/Jade_Empire) and wanted to focus more on their original productions than licensed games, but they recommended Obsidian for *KotOR*'s sequel and retained limited oversight on Obsidian's development of *The Sith Lords*. It was released for Xbox a year later, in [[December]] of 2004, and PC in [[February]] of [[2005]]. On [[September 9]], [[2021]], Sony announced *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*, a remake of the original game being developed by Aspyr Media for [PlayStation 5](https://en.wikipedia.org/wiki/PlayStation_5), Xbox, and PC.
 
 ## Opening crawl
 
@@ -605,7 +604,7 @@ Miscellanea
 [^AU-rating-8]: [Star Wars Knights Of The Old Republic for PC CD-ROM](https://gamesportal.com.au/star_wars_knights_of_the_old_republic_pc_1984.html) on GamesPortal ([backup link](https://web.archive.org/web/20081001230708/https://gamesportal.com.au/star_wars_knights_of_the_old_republic_pc_1984.html))
 [^TEA-9]: *[[The Essential Atlas]]*
 [^KOTOR-10]: *Star Wars: Knights of the Old Republic*
-[^Blog-DrewK-5-11]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Mass Effect, Robot Chicken, Plagueis...](https://web.archive.org/web/20070914194818/https://blogs.starwars.com/DrewK/5) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DrewK/5) is defunct)
+[^Blog-DrewK-5-11]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Mass Effect, Robot Chicken, Plagueis...](https://web.archive.org/web/20070914194818/https://blogs.starwars.com/drewk/5) — [[Drew Karpyshyn]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/drewk/5) is defunct)
 [^Article1-12]: [Interview: Bump in the Old Republic Knights](http://www.computerandvideogames.com/article.php?id=83466) by Stuart Bishop on [Computer and Video Games](https://en.wikipedia.org/wiki/Computer_and_Video_Games) ([[November 14]], [[2002]]) ([backup link](https://web.archive.org/web/20070428231655/http://www.computerandvideogames.com/article.php?id=83466))
 [^BioWare-13]: Gelinas, Ben. *BioWare: Stories and Secrets from 25 Years of Game Development*, [[2020]]. ISBN 978-1-50671-879-8.
 [^Knight-fever-14]: [Interview: Knights fever](https://web.archive.org/web/20081220135522/http://www.computerandvideogames.com/article.php?id=90074) by Stuart Bishop on [Computer and Video Games](https://en.wikipedia.org/wiki/Computer_and_Video_Games) ([[April 25]], [[2003]]) ([original page](http://www.computerandvideogames.com/article.php?id=90074) now obsolete)

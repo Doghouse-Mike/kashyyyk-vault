@@ -1,11 +1,17 @@
 ---
 title: "Category:Apparel of Alderaan"
+aliases:
+  - "Category:Apparel of Alderaan"
+source: "https://starwars.fandom.com/wiki/Category:Apparel_of_Alderaan"
+revision: 15289152
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by culture]]"
+  - "[[Category - Culture of Alderaan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Apparel of Alderaan
+[[Clothing]] and [[Armor]] worn by [[Alderaanian|Alderaanians]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

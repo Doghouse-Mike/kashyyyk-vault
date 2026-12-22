@@ -1,8 +1,8 @@
 ---
 title: "Karbin"
 source: "https://starwars.fandom.com/wiki/Karbin"
-revision: 15880327
-archived: 2026-12-02
+revision: 15905746
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -62,7 +62,7 @@ After the [[Battle of Yavin]], Karbin participated in a brutal trial arranged by
 
 Karbin's cybernetic enhancements
 
-Karbin[^Darth-Vader-6-4] was a [[Mon Calamari]][^Darth-Vader-5-3] [[General|general]][^Darth-Vader-8-7] [[Reproduction|hailed]] on[^The-Comprehensive-Guide-to-the-Star-Wars-Galaxy-1] the [[Planet|planet]][^Planet-8] [[Mon Cala]][^The-Comprehensive-Guide-to-the-Star-Wars-Galaxy-1] in the [[Outer Rim Territories|Outer Rim]][^Ultimate-Star-Wars-9] and a member of the [[Galactic Republic]][^The-Comprehensive-Guide-to-the-Star-Wars-Galaxy-1] and fought during the [[Clone Wars]] until his [[Starship|ship]][^Darth-Vader-6-4] crashed[^HC-31-10] and was lost around [[20 BBY]], which resulted in him receiving considerable[^Darth-Vader-6-4] and terrible[^HC-31-10] injuries that were considered to be untreatable. He spent the next eighteen[^Darth-Vader-6-4] miserable[^HC-31-10] [[Standard year|years]] on [[Life support|life support]] in a [[Medcenter|medical center]],[^Darth-Vader-8-7] and during the final two of which he was[^Darth-Vader-6-4] operated on[^HC-31-10] and given a [[Cybernetics|cybernetic]] body inspired by that of the [[Death|late]] [[General]] [[Grievous]][^Darth-Vader-6-4] by famous [[Cyberneticist|cyberneticist]][^HC-31-10] [[Doctor]] [[Cylo]] and trained to replace [[Darth]] [[Anakin Skywalker|Vader]],[^Darth-Vader-6-4] [[Darth Sidious]]' [[Sith apprentice]].[^Episode-III-11] Assigned the lesser rank of [[Commander|commander]],[^Darth-Vader-8-7] Karbin served the [[Galactic Empire]].[^The-Comprehensive-Guide-to-the-Star-Wars-Galaxy-1]
+Karbin was a [[Mon Calamari]][^Darth-Vader-6-4] [[General|general]][^Darth-Vader-8-7] who [[Reproduction|hailed]] from [[Mon Cala]], a [[Planet|planet]] in the [[Outer Rim Territories|Outer Rim]]. As part of the [[Galactic Republic]],[^The-Comprehensive-Guide-to-the-Star-Wars-Galaxy-1] Karbin fought in the [[Clone Wars]] until his [[Starship|ship]][^Darth-Vader-6-4] crashed[^HC-31-8] and was lost around [[20 BBY]], which resulted in him receiving considerable[^Darth-Vader-6-4] and terrible[^HC-31-8] injuries that were considered to be untreatable. He spent the next eighteen[^Darth-Vader-6-4] miserable[^HC-31-8] [[Standard year|years]] on [[Life support|life support]] in a [[Medcenter|medical center]],[^Darth-Vader-8-7] and during the final two of which he was[^Darth-Vader-6-4] operated on[^HC-31-8] and given a [[Cybernetics|cybernetic]] body inspired by that of the [[Death|late]] [[General]] [[Grievous]][^Darth-Vader-6-4] by famous [[Cyberneticist|cyberneticist]][^HC-31-8] [[Doctor]] [[Cylo]] and trained to replace [[Darth]] [[Anakin Skywalker|Vader]],[^Darth-Vader-6-4] [[Darth Sidious]]' [[Sith apprentice]].[^Episode-III-9] Assigned the lesser rank of [[Commander|commander]],[^Darth-Vader-8-7] Karbin served the [[Galactic Empire]].[^The-Comprehensive-Guide-to-the-Star-Wars-Galaxy-1]
 
 ### Meeting Vader
 
@@ -77,7 +77,7 @@ Shortly after the [[Battle of Yavin]], the [[Sith Lord]] Darth Vader discovered 
 
 ### Tracking Luke Skywalker
 
-Not long after, [[Grand General]] [[Cassio Tagge]] dispatched Commander Karbin to track down the Rebel pilot who had destroyed the [[DS-1 Orbital Battle Station|Death Star]].[^Darth-Vader-8-7] While Lord Vader was assigned another mission, he was personally pursuing the same target for his own reason: the young man was in fact his son, [[Jedi training (2)|Jedi trainee]] [[Luke Skywalker]]. He learned that the latter was on the planet [[Vrogas Vas]]. However, Karbin planned an ambush to eliminate Vader.[^Darth-Vader-12-12]
+Not long after, [[Grand General]] [[Cassio Tagge]] dispatched Commander Karbin to track down the Rebel pilot who had destroyed the [[DS-1 Orbital Battle Station|Death Star]].[^Darth-Vader-8-7] While Lord Vader was assigned another mission, he was personally pursuing the same target for his own reason: the young man was in fact his son, [[Jedi training (2)|Jedi trainee]] [[Luke Skywalker]]. He learned that the latter was on the planet [[Vrogas Vas]]. However, Karbin planned an ambush to eliminate Vader.[^Darth-Vader-12-10]
 
 ### Battle of Vrogas Vas
 
@@ -88,11 +88,11 @@ Not long after, [[Grand General]] [[Cassio Tagge]] dispatched Commander Karbin t
 
 Vader delivered Karbin's remains to Palpatine after his death.
 
-The Sith Lord crashed on Vrogas Vas and fought the insurgents there. In the middle of the [[Battle of Vrogas Vas|battle]], the Rebel leader [[Leia Skywalker Organa Solo|Leia Organa]] sent a [[Amber Wing|squadron]] of bombers to eliminate Darth Vader, however they were shot down by Karbin's forces as he landed on the planet.[^Vader-Down-4-13] While the Imperial and Rebel [[Soldier|soldiery]] clashed, the commander personally engaged the Sith Lord in a [[Lightsaber duel|duel]], believing that with four [[Lightsaber|lightsabers]] against his rival's one, he would be victorious. Using [[The Force|the Force]], Vader got the upper hand on Karbin and [[Dismemberment|severed]] one of his [[Limb|arms]] that had his [[Karbin's lightsabers|green lightsaber]].[^Vader-Down-5-6] Eventually, the cyborg lured the Mon Calamari onto a natural bridge made of rock and had his minion Doctor [[Chelli Lona Aphra|Aphra]] crash her ship, the [[Ark Angel II|*Ark Angel*]], into him. The commander barely survived the impact, and was executed shortly after by the Sith Lord. In his last moments of life, Karbin realized that Vader had a personal reason for pursuing Luke, but would never know what it was.[^Vader-Down-6-14]
+The Sith Lord crashed on Vrogas Vas and fought the insurgents there. In the middle of the [[Battle of Vrogas Vas|battle]], the Rebel leader [[Leia Skywalker Organa Solo|Leia Organa]] sent a [[Amber Wing|squadron]] of bombers to eliminate Darth Vader, however they were shot down by Karbin's forces as he landed on the planet.[^Vader-Down-4-11] While the Imperial and Rebel [[Soldier|soldiery]] clashed, the commander personally engaged the Sith Lord in a [[Lightsaber duel|duel]], believing that with four [[Lightsaber|lightsabers]] against his rival's one, he would be victorious. Using [[The Force|the Force]], Vader got the upper hand on Karbin and [[Dismemberment|severed]] one of his [[Limb|arms]] that had his [[Karbin's lightsabers|green lightsaber]].[^Vader-Down-5-6] Eventually, the cyborg lured the Mon Calamari onto a natural bridge made of rock and had his minion Doctor [[Chelli Lona Aphra|Aphra]] crash her ship, the [[Ark Angel II|*Ark Angel*]], into him. The commander barely survived the impact, and was executed shortly after by the Sith Lord. In his last moments of life, Karbin realized that Vader had a personal reason for pursuing Luke, but would never know what it was.[^Vader-Down-6-12]
 
-Following their [[Cylo Hijacking|confrontation]], Vader hauled the upper half of Karbin's body into Sidious' office at the [[Imperial Palace]], mockingly answering the Emperor's question as to the commander's whereabouts.[^Darth-Vader-16-15]
+Following their [[Cylo Hijacking|confrontation]], Vader hauled the upper half of Karbin's body into Sidious' office at the [[Imperial Palace]], mockingly answering the Emperor's question as to the commander's whereabouts.[^Darth-Vader-16-13]
 
-When Vader confronted [[Tulon Voidgazer]] aboard [[Cylo's whale fleet|Cylo's Whale-ship fleet]], he knew Karbin was a soldier and the [[Astarte line|Astarte]] [[Twin|twins]] were delusional, whereas Tulon was simply a scientist. He asked Voidgazer if she believes she can defeat a [[Dark Lord of the Sith]].[^End-of-Games-2-16] In her dying words, Tulon recalled that General Tagge sent Karbin after the Rebel pilot.[^End-of-Games-3-17]
+During his confrontation with [[Tulon Voidgazer]] aboard [[Cylo's whale fleet|Cylo's flagship]], Vader distinguished her from Karbin, remarking that he understood Karbin to be a soldier, whereas Voidgazer was a scientist. He questioned whether she believed her scientific expertise could allow her to stand against a [[Dark Lord of the Sith]].[^End-of-Games-2-14] In her dying words, Tulon recalled that General Tagge sent Karbin after the Rebel pilot.[^End-of-Games-3-15]
 
 ## Personality and traits
 
@@ -103,9 +103,9 @@ When Vader confronted [[Tulon Voidgazer]] aboard [[Cylo's whale fleet|Cylo's Wha
 
 Karbin's arrival on the planet Vrogas Vas
 
-A Mon Calamari male[^Darth-Vader-6-4] who stood taller than 1.83 [[Meter|meters]],[^Height-5] Karbin had [[Color|yellow]] [[Eye|eyes]] and mottled brown skin.[^Darth-Vader-5-3] As a cyborg, he had two arms that could be split into four, with each having three fingers, and three-clawed feet,[^Darth-Vader-6-4] and Karbin's [[Skeleton|skeletal]] cybernetic body[^HC-31-10] was inspired by[^Darth-Vader-6-4] and paid tribute to that of [[Kaleesh]] Separatist General Grievous,[^HC-31-10] while also having [[Jetpack|propulsors]] equipped to his back. Karbin wore a short [[Cape|cape]] with a circular gold clasp, hanging halfway over his body, and a [[Clothing|waist cape]] around his waist.[^Darth-Vader-6-4]
+A Mon Calamari male[^Darth-Vader-6-4] who stood taller than 1.83 [[Meter|meters]],[^Height-5] Karbin had [[Color|yellow]] [[Eye|eyes]] and mottled brown skin. As a cyborg, he possessed two arms that could split into four, each ending in three fingers, as well as three-clawed feet. Karbin wore a short [[Cape|cape]] fastened with a circular gold clasp, and a [[Clothing|loincloth]] hanging between his legs. His [[Skeleton|skeletal]] cybernetic body was inspired by that of General Grievous, whom Doctor Cylo greatly admired. Cylo regarded Grievous's design as an initial step toward his own cybernetic creations, considering Karbin its successor.[^Darth-Vader-6-4]
 
-Karbin was outraged that the [[Mission to the Anthan system|mission to eliminate]] the [[Plasma Devils]] was assigned to the two [[Twin|twins]], [[Aiolin Astarte|Aiolin]] and [[Morit Astarte]], and would fit him more, considering his rank as general.[^Darth-Vader-12-12] He was disdainful of Darth Vader and insulted him, even referring to him as a withered old relic.[^Vader-Down-5-6]
+Karbin was ambitious and believed his military experience and former rank made him better suited to command than the [[Astarte line|Astarte twins]], [[Aiolin Astarte|Aiolin]] and [[Morit Astarte|Morit]], whom he considered inexperienced in leading a military campaign. He openly questioned Grand General Cassio Tagge's decision to entrust them with the [[Mission to the Anthan system|campaign]] against the [[Plasma Devils]], insisting that he should have been given command instead. However, Tagge rebuked Karbin for challenging his authority, reminding him that he was his superior and that the Emperor regarded Karbin merely as a useful tool. Tagge further emphasized that Karbin had yet to prove himself worthy of being considered his equal.[^Darth-Vader-12-10] Despite his confidence in his ability to challenge Vader, the Sith Lord distinguished Karbin from Cylo's other creations on account of his military background. When confronting Tulon Voidgazer, Vader questioned her ability to stand against a Dark Lord of the Sith, emphasizing that, unlike Karbin, she was a scientist rather than a soldier.[^End-of-Games-2-14] Karbin was also arrogant and vindictive, taking satisfaction in the prospect of Darth Vader's death at his hands. He openly proclaimed that he had engineered Vader's downfall and intended to rise to greater prominence following his demise. Karbin was similarly overconfident in his ability to defeat the Sith Lord, believing that Vader was outmatched when confronted by multiple opponents.[^Vader-Down-5-6]
 
 ## Skills and abilities
 
@@ -115,9 +115,9 @@ Karbin was outraged that the [[Mission to the Anthan system|mission to eliminate
 > ―Karbin and Tagge
 >
 
-With the ability to split his two arms into four, he was able to wield four lightsabers at once and could even rotate his wrists to spin all four blades,[^Darth-Vader-6-4] rendering him as dangerous as, if not more than, the former Separatist leader Grievous.[^HC-31-10] His clawed limbs enabled him to climb walls and ceilings; for instance, he crawled from the ceiling to sneak up on Vader and slash him behind with one of his two lightsabers.[^Vader-Down-6-14]
+With the ability to split his two arms into four, he was able to wield four lightsabers at once and could even rotate his wrists to spin all four blades,[^Darth-Vader-6-4] rendering him as dangerous as, if not more than, the former Separatist leader Grievous.[^HC-31-8] His clawed limbs enabled him to climb walls and ceilings; for instance, he crawled from the ceiling to sneak up on Vader and slash him behind with one of his two lightsabers.[^Vader-Down-6-12]
 
-Karbin was one of Cylo's first creations that Vader killed, yet he had the longest fight with the Sith Lord, despite fleeing briefly after losing one of his arms. Vader even asks for Aphra's help in fighting him, although it was more to save time than fear.[^Vader-Down-6-14]
+Karbin was one of Cylo's first creations that Vader killed, yet he had the longest fight with the Sith Lord, despite fleeing briefly after losing one of his arms. Vader even asks for Aphra's help in fighting him, although it was more to save time than fear.[^Vader-Down-6-12]
 
 ## Equipment
 
@@ -126,7 +126,7 @@ Karbin was one of Cylo's first creations that Vader killed, yet he had the longe
 > ―Karbin, to Vader
 >
 
-Karbin's cybernetic body had two arms, which could split to reveal another pair, giving him four arms, each with an articulated three-fingered hand, and thus Commander Karbin could wield up to four lightsabers at once,[^Darth-Vader-6-4] just as his predecessor General Grievous did,[^Episode-III-11] and legs that had three [[Claw|claws]] on each foot. In addition, propulsors attached to his back give him an advantage in combat. Only his head were clearly visible.[^Darth-Vader-6-4]
+Karbin's cybernetic body had two arms, which could split to reveal another pair, giving him four arms, each with an articulated three-fingered hand, and thus Commander Karbin could wield up to four lightsabers at once,[^Darth-Vader-6-4] just as his predecessor General Grievous did,[^Episode-III-9] and legs that had three [[Claw|claws]] on each foot. In addition, propulsors attached to his back give him an advantage in combat. Only his head were clearly visible.[^Darth-Vader-6-4]
 
 ## Behind the scenes
 
@@ -171,16 +171,14 @@ Karbin appeared in the [[Darth Vader (2015) 5|fifth issue]] of the [[2015]] [[St
 [^Height-5]: [[Star Wars (2015) 14|*Star Wars* (2015) 14]] depicts Karbin as being taller than a [[Stormtrooper]], whose height is established as 1.83 [[Meter|meters]] by *[[Databank (2014-)|Databank]]*.
 [^Vader-Down-5-6]: [[Star Wars (2015) 14|*Star Wars* (2015) 14]]
 [^Darth-Vader-8-7]: [[Darth Vader (2015) 8|*Darth Vader* (2015) 8]]
-[^Planet-8]: [Mon Cala](https://www.starwars.com/databank/mon-cala) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190117231134/https://www.starwars.com/databank/mon-cala))
-[^Ultimate-Star-Wars-9]: *[[Ultimate Star Wars]]*
-[^HC-31-10]: [[Star Wars Helmet Collection 31|*Star Wars Helmet Collection*: Poe Dameron]] Databank A-Z: Kaminoans–King Katuunko
-[^Episode-III-11]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^Darth-Vader-12-12]: [[Darth Vader (2015) 12|*Darth Vader* (2015) 12]]
-[^Vader-Down-4-13]: [[Darth Vader (2015) 14|*Darth Vader* (2015) 14]]
-[^Vader-Down-6-14]: [[Darth Vader (2015) 15|*Darth Vader* (2015) 15]]
-[^Darth-Vader-16-15]: [[Darth Vader (2015) 16|*Darth Vader* (2015) 16]]
-[^End-of-Games-2-16]: [[Darth Vader (2015) 21|*Darth Vader* (2015) 21]]
-[^End-of-Games-3-17]: [[Darth Vader (2015) 22|*Darth Vader* (2015) 22]]
+[^HC-31-8]: [[Star Wars Helmet Collection 31|*Star Wars Helmet Collection*: Poe Dameron]] Databank A-Z: Kaminoans–King Katuunko
+[^Episode-III-9]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^Darth-Vader-12-10]: [[Darth Vader (2015) 12|*Darth Vader* (2015) 12]]
+[^Vader-Down-4-11]: [[Darth Vader (2015) 14|*Darth Vader* (2015) 14]]
+[^Vader-Down-6-12]: [[Darth Vader (2015) 15|*Darth Vader* (2015) 15]]
+[^Darth-Vader-16-13]: [[Darth Vader (2015) 16|*Darth Vader* (2015) 16]]
+[^End-of-Games-2-14]: [[Darth Vader (2015) 21|*Darth Vader* (2015) 21]]
+[^End-of-Games-3-15]: [[Darth Vader (2015) 22|*Darth Vader* (2015) 22]]
 
 In other languages
 

@@ -1,15 +1,27 @@
 ---
 title: "Category:DS-1 Orbital Battle Station locations"
+aliases:
+  - "Category:DS-1 Orbital Battle Station locations"
+source: "https://starwars.fandom.com/wiki/Category:DS-1_Orbital_Battle_Station_locations"
+revision: 15710887
+archived: 2026-12-21
+categories:
+  - "[[Category - Death Star locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations aboard the [[DS-1 Orbital Battle Station]].
 
-# DS-1 Orbital Battle Station locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_la_Estaci%C3%B3n_de_Combate_Orbital_EM-1)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9D%E1%83%A0%E1%83%91%E1%83%98%E1%83%A2%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%90%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%9D_%E1%83%A1%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0_%E1%83%A1%E1%83%95-1-%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%96Y-1_Y%C3%B6r%C3%BCngesel_Sava%C5%9F_%C4%B0stasyonu_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (266)
+## Pages in this category (275)
 
 - [[A68 Market]]
 - [[Abandoned recycling compartment]]
@@ -19,6 +31,15 @@ tags:
 - [[Blast Control]]
 - [[Bongo Sandwiches]]
 - [[Cantina (DS-1 Orbital Battle Station)]]
+- [[Category - Detention Level locations|Category:Detention Level locations]]
+- [[Category - DS-1 Orbital Battle Station corridors|Category:DS-1 Orbital Battle Station corridors]]
+- [[Category - DS-1 Orbital Battle Station decks|Category:DS-1 Orbital Battle Station decks]]
+- [[Category - DS-1 Orbital Battle Station hangars and docking bays|Category:DS-1 Orbital Battle Station hangars and docking bays]]
+- [[Category - DS-1 Orbital Battle Station rooms|Category:DS-1 Orbital Battle Station rooms]]
+- [[Category - DS-1 Orbital Battle Station sectors|Category:DS-1 Orbital Battle Station sectors]]
+- [[Category - DS-1 Orbital Battle Station sprawls|Category:DS-1 Orbital Battle Station sprawls]]
+- [[Category - DS-1 Orbital Battle Station trenches|Category:DS-1 Orbital Battle Station trenches]]
+- [[Category - DS-1 Orbital Battle Station zones|Category:DS-1 Orbital Battle Station zones]]
 - [[Cell Block 1138]]
 - [[Cell Block 1138 - Legends|Cell Block 1138/Legends]]
 - [[Center theater]]

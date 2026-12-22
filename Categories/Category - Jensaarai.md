@@ -1,11 +1,17 @@
 ---
 title: "Category:Jensaarai"
+aliases:
+  - "Category:Jensaarai"
+source: "https://starwars.fandom.com/wiki/Category:Jensaarai"
+revision: 11040056
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jensaarai
+This category is for members of the **[[Jensaarai - Legends|Jensaarai]]**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

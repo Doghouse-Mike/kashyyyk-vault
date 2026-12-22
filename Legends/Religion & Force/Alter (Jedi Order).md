@@ -1,8 +1,8 @@
 ---
 title: "Alter (Jedi Order)"
 source: "https://starwars.fandom.com/wiki/Alter_(Jedi_Order)"
-revision: 15755883
-archived: 2026-12-02
+revision: 15900243
+archived: 2026-12-21
 categories:
   - "[[Category - Force powers by area]]"
   - "[[Category - Legends articles]]"
@@ -27,6 +27,7 @@ The fundamental Alter techniques were [[Telekinesis - Legends|telekinesis]], [[M
 ## Appearances
 
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
+- [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct)
 - *[[Battle for the Golden Sun]]*
 
 ## Sources
@@ -40,6 +41,7 @@ The fundamental Alter techniques were [[Telekinesis - Legends|telekinesis]], [[M
 
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]* Card: [Alter & Collateral Damage](https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Dark/large/alter&collateraldamage.gif) ([backup link](https://web.archive.org/web/20220802170958/https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Dark/large/alter&collateraldamage.gif))
+- [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]* Card: [Alter & Friendly Fire](https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/alter&friendlyfire.gif) ([backup link](https://web.archive.org/web/20220802171106/https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/alter&friendlyfire.gif))
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Coruscant Limited]]*
 
@@ -49,12 +51,10 @@ The fundamental Alter techniques were [[Telekinesis - Legends|telekinesis]], [[M
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
 
- [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]* Card: [Alter & Friendly Fire](https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/alter&friendlyfire.gif) ([backup link](https://web.archive.org/web/20220802171106/https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/alter&friendlyfire.gif))
-
 ## Notes and references
 
 [^Jedi-vs-Sith-1]: [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 [^The-Jedi-Path-2]: *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
 
 - Related categories:
-- Alter powers
+- [[Category - Alter powers|Alter powers]]

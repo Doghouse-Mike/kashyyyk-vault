@@ -1,8 +1,8 @@
 ---
 title: "Bastinade"
 source: "https://starwars.fandom.com/wiki/Bastinade"
-revision: 15445452
-archived: 2026-12-02
+revision: 15893776
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lambda-class T-4a shuttles]]"
@@ -79,7 +79,7 @@ The *Bastinade* first appeared in the novel [[A New Dawn (novel)|*A New Dawn*]],
 [^ROVG-2]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
 [^AND-3]: [[A New Dawn (novel)|*A New Dawn*]]
 [^DB-4]: [Imperial Shuttle](https://www.starwars.com/databank/imperial-shuttle) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20171205205128/https://www.starwars.com/databank/imperial-shuttle))
-[^blog-5]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
+[^blog-5]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
 
 In other languages
 

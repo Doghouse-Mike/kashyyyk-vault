@@ -1,11 +1,17 @@
 ---
 title: "Category:Uncharted astronomical objects"
+aliases:
+  - "Category:Uncharted astronomical objects"
+source: "https://starwars.fandom.com/wiki/Category:Uncharted_astronomical_objects"
+revision: 15392389
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects by designation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Uncharted astronomical objects
+This category is for astronomical objects that were explicitly uncharted.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -6,8 +6,8 @@ aliases:
   - "Corellian Security"
   - "Corsec"
 source: "https://starwars.fandom.com/wiki/Corellian_Security_Force"
-revision: 15797625
-archived: 2026-12-02
+revision: 15902428
+archived: 2026-12-21
 categories:
   - "[[Category - Corellian organizations]]"
   - "[[Category - Legends articles]]"
@@ -317,4 +317,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Fuerza_de_Seguridad_de_Corellia)
 
 - Related categories:
-- Corellian Security Force
+- [[Category - Corellian Security Force|Corellian Security Force]]

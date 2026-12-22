@@ -3,8 +3,8 @@ title: "March 1"
 aliases:
   - "Mar 1"
 source: "https://starwars.fandom.com/wiki/March_1"
-revision: 15798414
-archived: 2026-12-02
+revision: 15900695
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,7 +13,8 @@ tags:
 ---
 **March 1** is the 60th day of the year (61st in leap years). There are 305 days remaining.
 
-- [[1950s#1954|1954]] – [[Ron Howard]] is born.[^Ron-Howard-1]
+- [[1950s#1952|1952]] – [[Steven Barnes]] is born.[^Steven-Barnes-1]
+- [[1950s#1954|1954]] – [[Ron Howard]] is born.[^Ron-Howard-2]
 - [[1983]] – [[Lupita Nyong'o]] is born.
 - [[1986]] – [[Return of the Jedi Weekly 141|*Return of the Jedi Weekly* 141]] published.
 - [[1993]] – *[[Queen of the Empire]]* published.
@@ -61,7 +62,8 @@ tags:
 
 ## Notes and references
 
-[^Ron-Howard-1]: *[[This Week! in Star Wars]]* [Ben Solo Turns to the Dark Side, The Rise of Skywalker Expands, and More!](https://www.youtube.com/watch?v=GgnODdf3L3Y) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200501235405/https://www.youtube.com/watch?v=GgnODdf3L3Y)) ([Posted on StarWars.com](https://web.archive.org/web/20200323171134/https://www.starwars.com/video/ben-solo-turns-to-the-dark-side-the-rise-of-skywalker-expands-and-more))
+[^Steven-Barnes-1]: [Steven E. Barnes](https://www.thehistorymakers.org/biography/steven-e-barnes) on *[The HistoryMakers](https://thehistorymakers.org/)* ([backup link](https://web.archive.org/web/20261218090314/https://www.thehistorymakers.org/biography/steven-e-barnes))
+[^Ron-Howard-2]: *[[This Week! in Star Wars]]* [Ben Solo Turns to the Dark Side, The Rise of Skywalker Expands, and More!](https://www.youtube.com/watch?v=GgnODdf3L3Y) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200501235405/https://www.youtube.com/watch?v=GgnODdf3L3Y)) ([Posted on StarWars.com](https://web.archive.org/web/20200323171134/https://www.starwars.com/video/ben-solo-turns-to-the-dark-side-the-rise-of-skywalker-expands-and-more))
 
 ## External links
 

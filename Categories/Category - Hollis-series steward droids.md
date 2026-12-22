@@ -1,11 +1,20 @@
 ---
 title: "Category:Hollis-series steward droids"
+aliases:
+  - "Category:Hollis-series steward droids"
+source: "https://starwars.fandom.com/wiki/Category:Hollis-series_steward_droids"
+revision: 12314188
+archived: 2026-12-21
+categories:
+  - "[[Category - Automata Galactica products]]"
+  - "[[Category - Service droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Hollis-series steward droids
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hollis-serisi_kahya_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

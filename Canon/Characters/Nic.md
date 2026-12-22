@@ -1,13 +1,14 @@
 ---
 title: "Nic"
 source: "https://starwars.fandom.com/wiki/Nic"
-revision: 15727297
-archived: 2026-12-02
+revision: 15900647
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone troopers]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
+  - "[[Category - Members of Spider's company]]"
 homeworld:
   - "[[Kamino]]"
 continuity: "Canon"

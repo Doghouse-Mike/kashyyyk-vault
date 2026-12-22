@@ -1,8 +1,8 @@
 ---
 title: "Functional constituency"
 source: "https://starwars.fandom.com/wiki/Functional_constituency"
-revision: 15767547
-archived: 2026-12-02
+revision: 15885725
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic laws and acts]]"
   - "[[Category - Galactic Senate organizations]]"
@@ -25,6 +25,7 @@ Over the course of the [[Great Peace of the Republic]], [[Megacorporation - Lege
 
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
+- *[[The Essential Guide to Warfare]]*
 - *[[Enter the Unknown]]*
 
 ## Notes and references

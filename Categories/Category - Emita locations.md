@@ -1,11 +1,17 @@
 ---
 title: "Category:Emita locations"
+aliases:
+  - "Category:Emita locations"
+source: "https://starwars.fandom.com/wiki/Category:Emita_locations"
+revision: 11005447
+archived: 2026-12-21
+categories:
+  - "[[Category - Chandrila locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Emita locations
+Locations in [[Emita - Legends|Emita]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

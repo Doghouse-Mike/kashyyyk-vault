@@ -1,8 +1,8 @@
 ---
 title: "Track Talk"
 source: "https://starwars.fandom.com/wiki/Track_Talk"
-revision: 15824409
-archived: 2026-12-03
+revision: 15897280
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - News networks and companies]]"
@@ -12,6 +12,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|group] Track Talk
+> ![TrackTalk|250](https://static.wikia.nocookie.net/starwars/images/d/dc/TrackTalk.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **General information** | |
@@ -33,6 +35,10 @@ tags:
 
 [^Beyond-Victory-1]: [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]]
 [^Date-2]: [*Star Wars: Beyond Victory - A Mixed Reality Playset* from ILM – Exclusive Reveal](https://www.starwars.com/news/star-wars-beyond-victory-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250327153130/https://www.starwars.com/news/star-wars-beyond-victory-announce)) establishes that [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]] takes place around the time of the events of *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[10 BBY]]. Therefore, *Star Wars: Beyond Victory* must take place around 10 [['ABY-BBY' dating system|BBY]].
+
+## Sources
+
+- [Podracer Talk Radio | ILM](https://www.youtube.com/watch?v=n1z6x1HRbPU) on the official [[Industrial Light & Magic]] [YouTube channel](https://www.youtube.com/c/ILMVFX) ([backup link](https://web.archive.org/web/20260429174724/https://www.youtube.com/watch?v=n1z6x1HRbPU))
 
 ## External links
 

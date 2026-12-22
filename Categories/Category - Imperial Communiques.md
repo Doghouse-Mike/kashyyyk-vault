@@ -1,11 +1,17 @@
 ---
 title: "Category:Imperial Communiques"
+aliases:
+  - "Category:Imperial Communiques"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Communiques"
+revision: 4801491
+archived: 2026-12-22
+categories:
+  - "[[Category - Documents]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Communiques
+For all Imperial Communiques.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

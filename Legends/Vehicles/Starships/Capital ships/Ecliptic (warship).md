@@ -1,8 +1,8 @@
 ---
 title: "Ecliptic (warship)"
 source: "https://starwars.fandom.com/wiki/Ecliptic_(warship)"
-revision: 14984390
-archived: 2026-12-02
+revision: 15893629
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starships of the Galactic Republic]]"
@@ -37,10 +37,9 @@ The *Ecliptic* was first mentioned in [[Knights of the Old Republic 15|*Knights 
 ## Notes and references
 
 [^TCSWE-1]: *[[The Complete Star Wars Encyclopedia]]*
-[^KOTOR15notes-2]: [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
+[^KOTOR15notes-2]: [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
 
 ## External links
 
-- [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
-- [*Star Wars: Knights of the Old Republic Vol. 3: Days of Fear, Nights of Anger*](https://www.farawaypress.com/fiction/books/swkotortpb03.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170212032452/https://www.farawaypress.com/fiction/books/swkotortpb03.html))
-- ["Zayne's luck gets worse"](https://www.farawaypress.com/Home/tabid/58/EntryID/73/Default.aspx) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20071101101152/https://www.farawaypress.com/Home/tabid/58/EntryID/73/Default.aspx))
+- [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
+- [*Star Wars: Knights of the Old Republic Vol. 3: Days of Fear, Nights of Anger*](https://www.farawaypress.com/fiction/books/swkotortpb03.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170212032452/https://www.farawaypress.com/fiction/books/swkotortpb03.html))

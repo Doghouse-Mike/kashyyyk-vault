@@ -1,8 +1,8 @@
 ---
 title: "Tilli"
 source: "https://starwars.fandom.com/wiki/Tilli"
-revision: 15803970
-archived: 2026-12-03
+revision: 15902925
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Healers and doctors]]"

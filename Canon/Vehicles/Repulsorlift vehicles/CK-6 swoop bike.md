@@ -1,8 +1,8 @@
 ---
 title: "CK-6 swoop bike"
 source: "https://starwars.fandom.com/wiki/CK-6_swoop_bike"
-revision: 15619335
-archived: 2026-12-02
+revision: 15889120
+archived: 2026-12-21
 categories:
   - "[[Category - Bespin Motors products]]"
   - "[[Category - Canon articles]]"
@@ -80,6 +80,7 @@ Freeco bikes were designed for "[[Trespass]]," the fifteenth episode in [[The Cl
 ## Appearances
 
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Trespass]]" (First appearance)
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sphere of Influence]]" (In flashback(s))
 
 ### Non-canon appearances
 
@@ -91,8 +92,7 @@ Freeco bikes were designed for "[[Trespass]]," the fifteenth episode in [[The Cl
 
 - [*The Clone Wars* Episode Guide: Trespass](https://web.archive.org/web/20110629042347/https://www.starwars.com/theclonewars/guide/episode015.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode015.html) is defunct)
 - ["Trespass" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/trespass-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310024951/https://www.starwars.com/series/clone-wars/trespass-episode-guide))
-
-   [Freeco Bike](https://web.archive.org/web/20140105215318/http://starwars.com/explore/encyclopedia/technology/freeco-bike) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/freeco-bike) is defunct)
+- [Freeco Bike](https://web.archive.org/web/20140105215318/http://starwars.com/explore/encyclopedia/technology/freeco-bike) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/freeco-bike) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 - *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
@@ -104,7 +104,7 @@ Freeco bikes were designed for "[[Trespass]]," the fifteenth episode in [[The Cl
 [^ESOV-1]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^Databank-Freeco-2]: [Freeco Bike](https://www.starwars.com/databank/freeco-bike) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170825165045/https://www.starwars.com/databank/freeco-bike))
 [^Rise-3]: *[[Rise of the Separatists]]*
-[^SWE-Freeco-4]:  [Freeco Bike](https://web.archive.org/web/20140105215318/http://starwars.com/explore/encyclopedia/technology/freeco-bike) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/freeco-bike) is defunct)
+[^SWE-Freeco-4]: [Freeco Bike](https://web.archive.org/web/20140105215318/http://starwars.com/explore/encyclopedia/technology/freeco-bike) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/freeco-bike) is defunct)
 [^Trespass-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Trespass]]"
 
 In other languages

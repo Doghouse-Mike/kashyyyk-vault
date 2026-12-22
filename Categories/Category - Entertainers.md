@@ -1,15 +1,25 @@
 ---
 title: "Category:Entertainers"
+aliases:
+  - "Category:Entertainers"
+source: "https://starwars.fandom.com/wiki/Category:Entertainers"
+revision: 13485738
+archived: 2026-12-21
+categories:
+  - "[[Category - Performing artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Entertainer|entertainers]].
 
-# Entertainers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:E%C4%9Flendiriciler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (79)
+## Pages in this category (78)
 
 - [[Allura]]
 - [[Alonzo]]
@@ -63,7 +73,6 @@ tags:
 - [[Max Rebo - Legends|Max Rebo/Legends]]
 - [[Mira T'rani]]
 - [[Palob Godalhi]]
-- [[Pordi zet Chatc]]
 - [[Preigo]]
 - [[Preigo - Legends|Preigo/Legends]]
 - [[R-3X]]

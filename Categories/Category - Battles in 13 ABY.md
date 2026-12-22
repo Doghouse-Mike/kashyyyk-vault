@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 13 ABY"
+aliases:
+  - "Category:Battles in 13 ABY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_13_ABY"
+revision: 13918109
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 13 ABY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 13 ABY
+Battles in 13 ABY.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

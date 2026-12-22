@@ -1,11 +1,21 @@
 ---
 title: "Category:Rokkna"
+aliases:
+  - "Category:Rokkna"
+source: "https://starwars.fandom.com/wiki/Category:Rokkna"
+revision: 11994628
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual creatures by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Rokkna|rokkna]].
 
-# Rokkna
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%9D%E1%83%99%E1%83%99%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

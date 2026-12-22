@@ -1,11 +1,18 @@
 ---
 title: "Category:Republic Resettlement Zone locations"
+aliases:
+  - "Category:Republic Resettlement Zone locations"
+source: "https://starwars.fandom.com/wiki/Category:Republic_Resettlement_Zone_locations"
+revision: 15178351
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by planetary region]]"
+  - "[[Category - Taris locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Republic Resettlement Zone locations
+Locations in the [[Republic Resettlement Zone]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

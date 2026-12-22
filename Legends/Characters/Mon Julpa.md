@@ -5,8 +5,8 @@ aliases:
   - "Kez-Iban"
   - "Mon julpa"
 source: "https://starwars.fandom.com/wiki/Mon_Julpa"
-revision: 15780408
-archived: 2026-12-02
+revision: 15894405
+archived: 2026-12-21
 categories:
   - "[[Category - Kings]]"
   - "[[Category - Legends articles]]"
@@ -35,7 +35,7 @@ tags:
 > | Eye color | Black |
 > | Skin color | Purple |
 
-**Mon Julpa** (pronounced /[mɑn 'dʒul-pʌ](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was the rightful Crown [[Prince - Legends|Prince]], later [[King - Legends|King]] of [[Tammuz-an - Legends|Tammuz-an]] during the reign of the [[Galactic Empire - Legends|Galactic Empire]].
+**Mon Julpa** was the rightful Crown [[Prince - Legends|Prince]], later [[King - Legends|King]] of [[Tammuz-an - Legends|Tammuz-an]] during the reign of the [[Galactic Empire - Legends|Galactic Empire]].
 
 ## Biography
 

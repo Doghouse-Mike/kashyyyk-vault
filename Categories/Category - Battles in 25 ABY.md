@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 25 ABY"
+aliases:
+  - "Category:Battles in 25 ABY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_25_ABY"
+revision: 13918235
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 25 ABY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 25 ABY
+Battles in 25 ABY.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

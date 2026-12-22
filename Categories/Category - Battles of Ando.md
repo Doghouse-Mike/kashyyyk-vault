@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Ando"
+aliases:
+  - "Category:Battles of Ando"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Ando"
+revision: 11606340
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Ando system]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Ando
+Battles, missions, conflicts, etc. on or around [[Ando - Legends|Ando]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

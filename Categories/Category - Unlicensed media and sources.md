@@ -1,15 +1,20 @@
 ---
 title: "Category:Unlicensed media and sources"
+aliases:
+  - "Category:Unlicensed media and sources"
+source: "https://starwars.fandom.com/wiki/Category:Unlicensed_media_and_sources"
+revision: 13983606
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Unlicensed media and sources
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%A0%E1%83%90%E1%83%9A%E1%83%98%E1%83%AA%E1%83%94%E1%83%9C%E1%83%96%E1%83%98%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90_%E1%83%93%E1%83%90_%E1%83%AC%E1%83%A7%E1%83%90%E1%83%A0%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (363)
+## Pages in this category (365)
 
 - [['Well, When I Blew Up the Death Star...' - 3 Alternative Campaigns|"Well, When I Blew Up the Death Star...": 3 Alternative Campaigns]]
 - [[A Family Thing]]
@@ -69,6 +74,7 @@ tags:
 - [[Casus Belli HS24]]
 - [[Casus Belli HS6]]
 - [[Casus Belli Volume 4 Issue 22]]
+- [[Category - Unlicensed roleplaying magazines|Category:Unlicensed roleplaying magazines]]
 - [[Centripetal Drive]]
 - [[Challenge 32]]
 - [[Challenge 35]]
@@ -326,6 +332,7 @@ tags:
 - [[The Doom on Razir]]
 - [[The Felin]]
 - [[The Galaxy Dragon and crew]]
+- [[The H-Wing Strike Fighter]]
 - [[The InQuest World Guide to Tatooine]]
 - [[The Living Galaxy - Flawed Gems Shine The Brightest|The Living Galaxy: Flawed Gems Shine The Brightest]]
 - [[The Luminous Bantha - Adventures for the Star Wars - New Republic Campaign|The Luminous Bantha: Adventures for the Star Wars: New Republic Campaign]]

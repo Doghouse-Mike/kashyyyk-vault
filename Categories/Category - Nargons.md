@@ -1,11 +1,17 @@
 ---
 title: "Category:Nargons"
+aliases:
+  - "Category:Nargons"
+source: "https://starwars.fandom.com/wiki/Category:Nargons"
+revision: 7697252
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nargons
+This category is for [[Nargon]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

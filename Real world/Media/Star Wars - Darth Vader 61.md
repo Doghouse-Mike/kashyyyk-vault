@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Darth Vader 61"
   - "Star Wars: Darth Vader 61 (magazine)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_61"
-revision: 15524702
-archived: 2026-12-03
+revision: 15900996
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 miscellaneous releases]]"
   - "[[Category - Star Wars - Darth Vader (magazine) issues]]"
@@ -19,7 +19,7 @@ tags:
 > | **Attribution information** | |
 > | Contributor(s) | [[Dan Zehr]] (author)[^Credit-1] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]][^Fanhome-2] |
+> | Publisher | [[DeAgostini\|De Agostini]][^Fanhome-2] |
 > | First released | [[November]] [[2025]][^Issue-Date-3] |
 > | **General information** | |
 > | Issue # | 61 |
@@ -27,7 +27,7 @@ tags:
 > | Previous | [[Star Wars - Darth Vader 60\|Issue 60]] |
 > | Next | [[Star Wars - Darth Vader 62\|Issue 62]] |
 
-***Star Wars: Darth Vader* 61** is an issue of the [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] partwork magazine published by [[De Agostini]] and its Altaya and Fanhome brands, first published around [[November]] [[2025]]. The French and Spanish editions included the "[[Starships and Equipment]]" and "[[Planets (department)|Planets]]" sections, as well as the "[[Galactic Villains]]" and "[[The Dark Side (department)|The Dark Side]]" sections included in all other language versions.
+***Star Wars: Darth Vader* 61** is an issue of the [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] partwork magazine published by [[DeAgostini|De Agostini]] and its Altaya and Fanhome brands, first published around [[November]] [[2025]]. The French and Spanish editions included the "[[Starships and Equipment]]" and "[[Planets (department)|Planets]]" sections, as well as the "[[Galactic Villains]]" and "[[The Dark Side (department)|The Dark Side]]" sections included in all other language versions.
 
 ## Contents
 
@@ -61,7 +61,7 @@ Droid models
 
 Events
 
-| - [[Clone Wars]] - [[Galactic Civil War]]   - [[Battle of Endor]] - [[Safe cargo objective]] |
+| - [[Clone Wars]] - [[Galactic Civil War]]   - [[Battle of Endor]] - [[Job on Quarzite]] |
 | --- |
 
 Locations
@@ -94,8 +94,51 @@ Miscellanea
 | - [[Battalion]] - [[Bounty]] - [[Color]] - [[Death]] - [[The Force]]   - [[Dark side of the Force]]   - [[Force-sensitive]] - [[Limb]] - [[Planet]] - [[Prisoner]] - [[Realspace]] - [[Time]]   - [[Standard day]] - [[Unarmed combat]] |
 | --- |
 
+### Planets appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[Bossk'wassak'Cradossk]] |
+| --- |
+
+Organisms
+
+| - [[Doshian jellyfish]] - [[Frist wolf]] - [[Trandoshan hunting hound]] - [[Tree]] |
+| --- |
+
+Locations
+
+| - [[The galaxy]]   - [[Kashyyyk system]] (Indirect mention only)     - [[Trandosha]]       - [[The Scorch]] |
+| --- |
+
+Organizations and titles
+
+| - [[Bounty hunter]] |
+| --- |
+
+Sentient species
+
+| - [[Trandoshan]] |
+| --- |
+
+Vehicles and vessels
+
+| - [[Starship]]   - [[YV-666 light freighter]]     - *[[Hound's Tooth]]* |
+| --- |
+
+Miscellanea
+
+| - [[Forest]] - [[Jungle]] - [[Limb]] - [[Planet]] - [[Reptile]] - [[Species]] - [[Star]] - [[Water]] |
+| --- |
+
 ## Notes and references
 
 [^Credit-1]: Email from [[Dan Zehr]] on [[August 3]], [[2025]] — Used with permission
-[^Fanhome-2]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[De Agostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader))
-[^Issue-Date-3]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[De Agostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader)) indicates that [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] is shipped monthly starting in [[December]] [[2024]], and shipments include six issues, aside from the first three shipments of issues 1-2, issues 3-5, and issues 6-8.
+[^Fanhome-2]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[DeAgostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader))
+[^Issue-Date-3]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[DeAgostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader)) indicates that [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] is shipped monthly starting in [[December]] [[2024]], and shipments include six issues, aside from the first three shipments of issues 1-2, issues 3-5, and issues 6-8.

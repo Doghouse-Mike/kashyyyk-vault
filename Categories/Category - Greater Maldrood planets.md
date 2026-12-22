@@ -1,11 +1,18 @@
 ---
 title: "Category:Greater Maldrood planets"
+aliases:
+  - "Category:Greater Maldrood planets"
+source: "https://starwars.fandom.com/wiki/Category:Greater_Maldrood_planets"
+revision: 14762591
+archived: 2026-12-21
+categories:
+  - "[[Category - Greater Maldrood astronomical objects]]"
+  - "[[Category - Imperial splinter factions planets]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Greater Maldrood planets
+This category is for [[Planet - Legends|planets]] affiliated with the [[Greater Maldrood]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

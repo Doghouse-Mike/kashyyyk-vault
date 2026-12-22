@@ -1,11 +1,17 @@
 ---
 title: "Category:Imperial Navy officers of Ysanne Isard's Thyferran regime"
+aliases:
+  - "Category:Imperial Navy officers of Ysanne Isard's Thyferran regime"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Navy_officers_of_Ysanne_Isard's_Thyferran_regime"
+revision: 6075054
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Navy officers]]"
+  - "[[Category - Personnel of Ysanne Isard's Thyferran regime]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Navy officers of Ysanne Isard's Thyferran regime
+Individuals serving in the [[Imperial Navy - Legends|Imperial Navy]] elements of [[Ysanne Isard]]'s Thyferran regime.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

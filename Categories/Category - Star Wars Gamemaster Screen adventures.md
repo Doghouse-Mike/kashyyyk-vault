@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars Gamemaster Screen adventures"
+aliases:
+  - "Category:Star Wars Gamemaster Screen adventures"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Gamemaster_Screen_adventures"
+revision: 8042223
+archived: 2026-12-22
+categories:
+  - "[[Category - West End Games adventures]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Gamemaster Screen adventures
+This category is for [[Roleplaying game|roleplaying game]] adventures included within the *[[Star Wars Gamemaster Screen]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

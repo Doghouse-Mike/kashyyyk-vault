@@ -1,11 +1,17 @@
 ---
 title: "Category:Centerpoint Station locations"
+aliases:
+  - "Category:Centerpoint Station locations"
+source: "https://starwars.fandom.com/wiki/Category:Centerpoint_Station_locations"
+revision: 14849773
+archived: 2026-12-21
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Centerpoint Station locations
+Locations on [[Centerpoint Station]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

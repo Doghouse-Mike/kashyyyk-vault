@@ -1,9 +1,10 @@
 ---
 title: "Transponder micro-beacon"
 source: "https://starwars.fandom.com/wiki/Transponder_micro-beacon"
-revision: 15004089
-archived: 2026-12-03
+revision: 15895992
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Sensor tags]]"
 continuity: "Legends"

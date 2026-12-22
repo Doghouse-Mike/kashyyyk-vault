@@ -3,8 +3,8 @@ title: "Hit it, Max!"
 aliases:
   - "Hit it, Max"
 source: "https://starwars.fandom.com/wiki/Hit_it,_Max!"
-revision: 15377933
-archived: 2026-12-02
+revision: 15892154
+archived: 2026-12-21
 categories:
   - "[[Category - 2024 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -117,7 +117,7 @@ Media
 
 [^Insider-1]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "**Hit it, Max!**" — [[Star Wars Insider 224|*Star Wars Insider* 224]]
 [^Titan-2]: [Star Wars Insider #224](https://www.titan-comics.com/m/151-star-wars-insider-224) on [[Titan Magazines|Titan Comics]]' [official website](https://titan-comics.com) ([backup link](https://web.archive.org/web/20240305132212/https://www.titan-comics.com/m/151-star-wars-insider-224))
-[^Twitter-3]: [[Star Wars Insider]] ([@SW\_Insider](https://twitter.com/SW_Insider)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/SW_Insider/status/1770116771896557804)): "Hit it, Max! Meet the performers behind Max Rebo's musical menagerie in Insider #224!" ([backup link](https://archive.ph/ZcNAy)) ‡
+[^Twitter-3]: [[Star Wars Insider]] ([@SW\_Insider](https://twitter.com/SW_Insider)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/SW_Insider/status/1770116771896557804)): "Hit it, Max! Meet the performers behind Max Rebo's musical menagerie in Insider #224!" ([backup link](https://megalodon.jp/2026-1201-2339-13/https://x.com:443/SW_Insider/status/1770116771896557804))
 
 In other languages
 

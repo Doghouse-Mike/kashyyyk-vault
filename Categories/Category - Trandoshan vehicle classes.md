@@ -1,11 +1,17 @@
 ---
 title: "Category:Trandoshan vehicle classes"
+aliases:
+  - "Category:Trandoshan vehicle classes"
+source: "https://starwars.fandom.com/wiki/Category:Trandoshan_vehicle_classes"
+revision: 15585151
+archived: 2026-12-22
+categories:
+  - "[[Category - Trandoshan culture]]"
+  - "[[Category - Vehicle models and classes by affiliation]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trandoshan vehicle classes
+This is a category for vehicles designed or used exclusively by the [[Trandoshan|Trandoshans]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Plants of Dagobah"
+aliases:
+  - "Category:Plants of Dagobah"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Dagobah"
+revision: 14955002
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Outer Rim Territories]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Dagobah
+This category is for [[Plant|plants]] of [[Dagobah]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

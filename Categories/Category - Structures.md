@@ -1,21 +1,37 @@
 ---
 title: "Category:Structures"
+aliases:
+  - "Category:Structures"
+source: "https://starwars.fandom.com/wiki/Category:Structures"
+revision: 13578666
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by type]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for various structures.
 
-# Structures
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Stavby)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Bauwerke)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Estructuras)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:B%C3%A2timent_et_infrastructure)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%92%E1%83%94%E1%83%91%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yap%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (152)
+## Pages in this category (179)
 
 - [[Aau and Abat's dwelling]]
 - [[Alloy Depot]]
 - [[Alloy Refinery]]
 - [[Amboo Square]]
 - [[Annex of Kespan]]
+- [[Antolus Base]]
 - [[Armory]]
 - [[Armory - Legends|Armory/Legends]]
 - [[Astenban camp]]
@@ -29,6 +45,29 @@ tags:
 - [[Bounty Hunters' Guild complex]]
 - [[Bowling alley]]
 - [[Caltrop field]]
+- [[Category - Amusement parks|Category:Amusement parks]]
+- [[Category - Bridges|Category:Bridges]]
+- [[Category - Buildings|Category:Buildings]]
+- [[Category - Communications towers|Category:Communications towers]]
+- [[Category - Dams|Category:Dams]]
+- [[Category - Debris fields|Category:Debris fields]]
+- [[Category - Docking bays|Category:Docking bays]]
+- [[Category - Farms|Category:Farms]]
+- [[Category - Fountains|Category:Fountains]]
+- [[Category - Military structures|Category:Military structures]]
+- [[Category - Monuments and memorials|Category:Monuments and memorials]]
+- [[Category - Plazas|Category:Plazas]]
+- [[Category - Posting agencies|Category:Posting agencies]]
+- [[Category - Railways|Category:Railways]]
+- [[Category - Roadways|Category:Roadways]]
+- [[Category - Rooms|Category:Rooms]]
+- [[Category - Sewers|Category:Sewers]]
+- [[Category - Space stations|Category:Space stations]]
+- [[Category - Space structures|Category:Space structures]]
+- [[Category - Spacecraft locations|Category:Spacecraft locations]]
+- [[Category - Spaceports|Category:Spaceports]]
+- [[Category - Sporting venues|Category:Sporting venues]]
+- [[Category - Structures by region|Category:Structures by region]]
 - [[Cave of the Crèche]]
 - [[Central ruin of Rhand]]
 - [[Chasm of Forever]]
@@ -88,6 +127,7 @@ tags:
 - [[Monument]]
 - [[Nash's garage]]
 - [[Nixus Hub 218]]
+- [[North Gate]]
 - [[Observatory (The Island)]]
 - [[Observatory HoloSimulator]]
 - [[Oobalah den]]
@@ -97,6 +137,7 @@ tags:
 - [[Panos Lecture Hall]]
 - [[Pashda's stronghold]]
 - [[Pirin Station]]
+- [[Portal Desolate]]
 - [[Prefabricated shelter]]
 - [[ProfitSmasher]]
 - [[Puzzle Gate]]
@@ -123,6 +164,7 @@ tags:
 - [[Slums]]
 - [[Solitary Hutt]]
 - [[SoroSuub Arms Factory]]
+- [[South Gate]]
 - [[Spa]]
 - [[Space station]]
 - [[Space station - Legends|Space station/Legends]]

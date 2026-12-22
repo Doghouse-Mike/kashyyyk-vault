@@ -1,11 +1,17 @@
 ---
 title: "Category:Ootoolans"
+aliases:
+  - "Category:Ootoolans"
+source: "https://starwars.fandom.com/wiki/Category:Ootoolans"
+revision: 7683791
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ootoolans
+This category is for [[Ootoolan]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

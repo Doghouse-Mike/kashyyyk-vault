@@ -4,8 +4,8 @@ aliases:
   - "DH-17"
   - "DH-17 blaster"
 source: "https://starwars.fandom.com/wiki/DH-17_blaster_pistol"
-revision: 15802882
-archived: 2026-12-02
+revision: 15900084
+archived: 2026-12-21
 categories:
   - "[[Category - BlasTech Industries products]]"
   - "[[Category - Blaster pistols]]"
@@ -61,7 +61,7 @@ The **DH-17 blaster pistol** was a close-combat [[Blaster pistol|blaster pistol]
 
 > "*It's a DH-17. Leave the settings the way they are and don't even think of switching it to automatic.*"
 >
-> ―First Sergeant Namir during the [[Mid Rim Retreat]]
+> ―First Sergeant [[Hazram Namir]] during the [[Mid Rim Retreat]]
 >
 
 ![Rebel troopers commonly used DH-17 blaster pistols.|200](https://static.wikia.nocookie.net/starwars/images/7/77/RebelSoldier1-SWBC38.png/revision/latest/scale-to-width-down/800)

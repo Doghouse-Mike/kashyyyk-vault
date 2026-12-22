@@ -1,11 +1,21 @@
 ---
 title: "Category:Beetles"
+aliases:
+  - "Category:Beetles"
+source: "https://starwars.fandom.com/wiki/Category:Beetles"
+revision: 14587120
+archived: 2026-12-21
+categories:
+  - "[[Category - Insects]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Beetle - Legends|Beetles]]. As with all creature categories, please only add **species**, not individual creatures.
 
-# Beetles
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%9D%E1%83%AD%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

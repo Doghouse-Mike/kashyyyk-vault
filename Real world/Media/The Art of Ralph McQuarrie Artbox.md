@@ -1,8 +1,8 @@
 ---
 title: "The Art of Ralph McQuarrie Artbox"
 source: "https://starwars.fandom.com/wiki/The_Art_of_Ralph_McQuarrie_Artbox"
-revision: 15772440
-archived: 2026-12-03
+revision: 15897001
+archived: 2026-12-21
 categories:
   - "[[Category - 1996 releases]]"
   - "[[Category - Legends media]]"

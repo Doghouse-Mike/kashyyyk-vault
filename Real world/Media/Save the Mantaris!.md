@@ -1,12 +1,12 @@
 ---
 title: "Save the Mantaris!"
 source: "https://starwars.fandom.com/wiki/Save_the_Mantaris!"
-revision: 14757356
-archived: 2026-12-03
+revision: 15899703
+archived: 2026-12-21
 categories:
   - "[[Category - 2001 articles and stories]]"
   - "[[Category - Legends media]]"
-  - "[[Category - Wizards of the Coast articles]]"
+  - "[[Category - Wizards.com web supplements]]"
 kind: "Media"
 tags:
   - fandom/starwars
@@ -17,10 +17,10 @@ tags:
 > | **Attribution information** | |
 > | Author(s) | [[Steve Miller]] |
 > | **Publication information** | |
-> | Publisher | [[Wizards of the Coast]] |
-> | Game | *[[Star Wars Roleplaying Game]]* |
-> | Published in | [[Wizards.com]] |
-> | Release date | [[February 15]], [[2001]][^Web-1] |
+> | Publisher | [[Wizards of the Coast]][^Wizards-1] |
+> | Game | *[[Star Wars Roleplaying Game]]*[^Wizards-1] |
+> | Published in | [[Wizards.com]][^Wizards-1] |
+> | Release date | [[February 15]], [[2001]][^Wizards-1] |
 
 "**Save the *Mantaris!***" is a [[Wizards of the Coast]] web supplement written by [[Steve Miller]]. It is a side adventure based on the sourcebook *[[Secrets of Naboo]]*, where the players investigate sabotage on the [[Mantaris-class amphibious medium transport|*Mantaris*]] voyage.
 
@@ -48,12 +48,12 @@ Events
 
 Locations
 
-| - [[Naboo system - Legends\|Naboo system]]   - [[Naboo - Legends\|Naboo]]     - [[Theed - Legends\|Theed]]       - [[Naboo Civic Spaceport]] |
+| - [[Naboo system - Legends\|Naboo system]]   - [[Naboo - Legends\|Naboo]]     - [[Ohma-D'un - Legends\|Ohma-D'un]] (Indirect mention only)     - [[Theed - Legends\|Theed]]       - [[Naboo Civic Spaceport]] |
 | --- |
 
 Organizations and titles
 
-| - [[Boss - Legends\|Boss]] - [[Engineer - Legends\|Engineer]] - [[Monarch of Naboo - Legends\|Queen of Naboo]] - Anti-Gungan terrorists (First appearance) |
+| - [[Boss - Legends\|Boss]] - [[Engineer - Legends\|Engineer]] - [[Galactic Republic - Legends\|Galactic Republic]] - [[Queen - Legends\|Queen]] - [[Technician - Legends\|Technician]] - [[Terrorist - Legends\|Terrorist]] |
 | --- |
 
 Sentient species
@@ -63,12 +63,17 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Mantaris-class amphibious medium transport]] |
+| - [[Starship - Legends\|Starship]]   - [[Mantaris-class amphibious medium transport\|*Mantaris*-class amphibious medium transport]] |
+| --- |
+
+Miscellanea
+
+| - [[Moon - Legends\|Moon]] - [[Spaceport - Legends\|Spaceport]] - [[Speciesism - Legends\|Speciesism]] |
 | --- |
 
 ## Notes and references
 
-[^Web-1]: [Save the *Mantaris!*](https://web.archive.org/web/20010620103059/http://www.wizards.com/starwars/article2.asp?x=sw20010215a) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article2.asp?x=sw20010215a) is defunct)
+[^Wizards-1]: [Save the *Mantaris!*](https://web.archive.org/web/20010620103059/http://www.wizards.com/starwars/article2.asp?x=sw20010215a) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article2.asp?x=sw20010215a) is defunct)
 
 ## External links
 

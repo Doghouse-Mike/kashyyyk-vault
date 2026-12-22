@@ -1,8 +1,8 @@
 ---
 title: "Bravo Squad (clone commandos)"
 source: "https://starwars.fandom.com/wiki/Bravo_Squad_(clone_commandos)"
-revision: 15759651
-archived: 2026-12-02
+revision: 15904966
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic commando squads]]"
   - "[[Category - Legends articles]]"
@@ -18,17 +18,19 @@ tags:
 > | | |
 > |---|---|
 > | **General information** | |
-> | Location(s) | [[Kamino - Legends\|Kamino]][^TZ-1] |
+> | Military unit type | [[Clone commando - Legends\|Clone commando]] [[Squad - Legends\|squad]][^Triple-Zero-1] |
 > | **Historical information** | |
-> | Date fragmented | [[22 BBY - Legends\|22 BBY]],[^TNEC-2][^TZ-1][^CSWE-3] following the [[First Battle of Geonosis - Legends\|Battle of Geonosis]][^TZ-1][^CSWE-3] |
+> | Date fragmented | [[22 BBY - Legends\|22 BBY]], following the [[First Battle of Geonosis - Legends\|Battle of Geonosis]][^Fragmented-Date-2] |
 > | **Other information** | |
-> | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]][^TZ-1]<br>• [[Special Operations Brigade - Legends\|Special Operations Brigade]][^TZ-1] |
+> | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]][^Triple-Zero-1]<br>• [[Special Operations Brigade - Legends\|Special Operations Brigade]][^Triple-Zero-1] |
 
-**Bravo Squad** was a [[Squad - Legends|squad]] of [[Clone commando - Legends|clone commandos]] trained by the [[Mandalorian - Legends|Mandalorian]] [[Sergeant - Legends|sergeant]] [[Kal Skirata]] on the [[Planet - Legends|planet]] [[Kamino - Legends|Kamino]] to serve in the [[Special Operations Brigade - Legends|Special Operations Brigade]] of the [[Grand Army of the Republic - Legends|Grand Army of the Republic]]. Comprised of four [[Cloning - Legends|clones]] of the [[Mandalorian - Legends|Mandalorian]] [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]], Bravo Squad fought in the [[First Battle of Geonosis - Legends|opening battle]] of the [[Clone Wars - Legends|Clone Wars]] on the [[Planet - Legends|planet]] [[Geonosis - Legends|Geonosis]][^TZ-1] in [[22 BBY - Legends|22 BBY]].[^TNEC-2] There, they sustained heavy casualties[^TZ-1] and only one member of the squad, [[Ram (2)|Ram]], survived.[^TZ-1][^CSWE-3] He was redeployed to the [[Galactic Republic - Legends|Republic's]] [[Capital - Legends|capital]] world [[Coruscant - Legends|Coruscant]] five [[Galactic Standard Calendar|days]] later. There, Ram took part in a stand-off at the [[Arca Company Barracks]] when the six [[Null-class Advanced Recon Commando|Null-class Advanced Recon Commandos]]—a cadre of elite [[Clone trooper - Legends|clone troopers]]—took it over. However, the stand-off was peacefully solved by Bravo Squad's training sergeant, Kal Skirata. Bravo Squad, like all of their fellow Republic commando squads, was equipped with [[Katarn-class commando armor - Legends|*Katarn*-class commando]] [[Armor - Legends|armor]] in customized [[Color - Legends|colors]].[^TZ-1]
+**Bravo Squad**,[^Complete-Encyclopedia-3] also referred to as simply **Bravo**, was a [[Squad - Legends|squad]] of [[Clone commando - Legends|clone commandos]] trained by the [[Mandalorian - Legends|Mandalorian]] [[Sergeant - Legends|sergeant]] [[Kal Skirata]] on the [[Planet - Legends|planet]] [[Kamino - Legends|Kamino]] to serve in the [[Special Operations Brigade - Legends|Special Operations Brigade]] for the [[Grand Army of the Republic - Legends|army]] of [[Galactic Republic - Legends|Galactic Republic]]. The squad was comprised of [[Cloning - Legends|clones]] of the [[Mandalorian - Legends|Mandalorian]] [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]].[^Triple-Zero-1]
+
+In [[22 BBY - Legends|22 BBY]],[^Fragmented-Date-2] Bravo fought in the [[First Battle of Geonosis - Legends|opening battle]] of the [[Clone Wars - Legends|Clone Wars]] between the Republic and the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] on[^Triple-Zero-1] the [[Planet - Legends|planet]][^Atlas-4] [[Geonosis - Legends|Geonosis]]. Bravo sustained heavy casualties[^Triple-Zero-1] with only one member of the squad, [[Ram (2)|Ram]], surviving the battle.[^Complete-Encyclopedia-3] Five [[Galactic Standard Calendar|days]] later, Skirata recognized Ram by the Bravo Squad [[Painting - Legends|paint]] scheme on the clone's [[Katarn-class commando armor - Legends|*Katarn*-class commando]] [[Armor - Legends|armor]] while both were station on [[Coruscant - Legends|Coruscant]],[^Triple-Zero-1] the [[Capital - Legends|capital]] world of the Republic.[^Atlas-4]
 
 ## Behind the scenes
 
-Bravo Squad was first mentioned in the novel, *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*, which was released in [[February]] [[2006]]. *Triple Zero* was the second entry in the [[Star Wars - Republic Commando (novel series)|*Republic Commando* novel series]] by author [[Karen Traviss]].
+Bravo Squad was first mentioned as simply "Bravo" in the [[2006]] novel *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*, written by [[Karen Traviss]] as the second entry in the [[Star Wars - Republic Commando (novel series)|*Republic Commando* book series]].[^Triple-Zero-1] The unit was identified as "Bravo Squad" in the [[2008]] reference book *[[The Complete Star Wars Encyclopedia]]*.[^Complete-Encyclopedia-3]
 
 ## Appearances
 
@@ -36,13 +38,14 @@ Bravo Squad was first mentioned in the novel, *[[Republic Commando - Triple Zero
 
 ## Sources
 
-- *[[The Complete Star Wars Encyclopedia]]*, Vol. III ("Ram")
+- *[[The Complete Star Wars Encyclopedia]]*, Vol. III ("Ram") (First identified as Bravo Squad)
 
 ## Notes and references
 
-[^TZ-1]: *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*
-[^TNEC-2]: *[[The New Essential Chronology]]*
-[^CSWE-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 77 ("Ram")
+[^Triple-Zero-1]: *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*
+[^Fragmented-Date-2]: *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]* describes Bravo as an incomplete [[Squad - Legends|squad]] following the [[First Battle of Geonosis - Legends|Battle of Geonosis]], which *[[The New Essential Chronology]]* dates to [[22 BBY - Legends|22 BBY]].
+[^Complete-Encyclopedia-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 77 ("Ram")
+[^Atlas-4]: *[[The Essential Atlas]]*
 
 In other languages
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Locations along the Murgo Choke"
+aliases:
+  - "Category:Locations along the Murgo Choke"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Murgo_Choke"
+revision: 15121116
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Murgo Choke
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

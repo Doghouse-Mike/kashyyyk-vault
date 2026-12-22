@@ -1,8 +1,8 @@
 ---
 title: "Safety"
 source: "https://starwars.fandom.com/wiki/Safety"
-revision: 15717812
-archived: 2026-12-03
+revision: 15894209
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Weapon components]]"
@@ -19,12 +19,12 @@ tags:
 > ―Rey realizes the safety of her blaster is still on while trying to fire it
 >
 
-![The NN-14 blaster pistol was equiped with a saftey switch.|258](https://static.wikia.nocookie.net/starwars/images/8/83/LPA_NN-14_blaster_pistol.png/revision/latest/scale-to-width-down/800)
+![The NN-14 blaster pistol was equipped with a safety switch.|258](https://static.wikia.nocookie.net/starwars/images/8/83/LPA_NN-14_blaster_pistol.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> The NN-14 blaster pistol was equiped with a saftey switch.
+> The NN-14 blaster pistol was equipped with a safety switch.
 
-The NN-14 blaster pistol was equiped with a saftey switch.
+The NN-14 blaster pistol was equipped with a safety switch.
 
 A **safety** was a device present on some weapons that prevented them from being fired accidentally.
 

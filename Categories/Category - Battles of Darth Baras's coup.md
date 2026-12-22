@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of Darth Baras's coup"
+aliases:
+  - "Category:Battles of Darth Baras's coup"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Darth_Baras's_coup"
+revision: 11610087
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Darth Baras's coup
+This category is for battles of [[Darth Baras's coup]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

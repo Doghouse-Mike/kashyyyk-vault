@@ -4,8 +4,8 @@ aliases:
   - "Tionese (group)/Legends"
   - "Tionese (people)"
 source: "https://starwars.fandom.com/wiki/Tionese_(group)/Legends"
-revision: 15831778
-archived: 2026-12-03
+revision: 15901202
+archived: 2026-12-21
 categories:
   - "[[Category - Human races]]"
   - "[[Category - Legends articles]]"
@@ -42,7 +42,7 @@ Tionese Task Force above [[Felucia - Legends|Galuch]]
 
 The Tionese began circa [[27,000 BBY - Legends|27,000 BBY]], when a [[Coruscanti - Legends|Coruscanti]] "[[Sleeper ship - Legends|sleeper ship]]" reached the [[Tion Cluster - Legends|Tion Cluster]]. The Tionese wasted no time, establishing a new society, including technological advancements like [[Beam tube - Legends|beam tubes]] and their own version of the [[Hyperdrive - Legends|hyperdrive]]. This local hyperdrive variety fused bits of ancient [[Rakata - Legends|Rakatan]] technology with fixed-position [[Hyperspace beacon - Legends|hyperspace beacons]], which allowed travel within a defined area but was dangerous when venturing outside the "lighthouse" network. This kept the Tionese isolated from the rest of the galaxy for millennia, though they occasionally encountered the growing [[Hutt Empire - Legends|Hutt Empire]].
 
-From [[25,130 BBY]] to [[25,100 BBY]], [[Xim - Legends|Xim the Despot]] (the son of a pirate whom in the [[Cronese Sweeps]] had carved for himself his own domain: the [[Kingdom of Cron]]), attempted to vanquish the rival [[Hutt - Legends|Hutts]] and become the master of the entire [[Si'Klaata Cluster - Legends|Si'Klaata Cluster]] during the [[Xim Wars]]. This campaign included the devastation of the once-lush Hutt world of [[Boonta - Legends|Ko Vari]] in [[25,102 BBY]]. However, at the [[Third Battle of Vontor]], the Hutts unleashed their newly-found army of [[Klatooinian - Legends|Klatooinian]], [[Vodran (species) - Legends|Vodran]], and [[Nikto - Legends|Nikto]] mercenaries on Xim's [[War-robot|war-robots]].
+From [[25,130 BBY]] to [[25,100 BBY]], [[Xim - Legends|Xim the Despot]] (the son of the pirate [[Xer VIII|Xer\_VIII]] who carved out the [[Kingdom of Cron]] in the [[Cronese Sweeps]]), attempted to vanquish the rival [[Hutt - Legends|Hutts]] and become the master of the entire [[Si'Klaata Cluster - Legends|Si'Klaata Cluster]] during the [[Xim Wars]]. This campaign included the devastation of the once-lush Hutt world of [[Boonta - Legends|Ko Vari]] in [[25,102 BBY]]. However, at the [[Third Battle of Vontor]], the Hutts unleashed their newly-found army of [[Klatooinian - Legends|Klatooinian]], [[Vodran (species) - Legends|Vodran]], and [[Nikto - Legends|Nikto]] mercenaries on Xim's [[War-robot|war-robots]].
 
 According to Tionese lore, Xim was killed in combat, though he had actually been captured by the Hutts and would die as a slave at the palace of [[Kossak Inijic Ar'durv|Kossak the Hutt]] on [[Varl - Legends|Varl]]. However, his treasure ship - the [[Queen of Ranroon - Legends|*Queen of Ranroon*]] -escaped to the planet [[Dellalt - Legends|Dellalt]], where it would remain hidden for millennia. Following the battle, the [[Treaty of Vontor]] was signed by the Hutts, Klatooinians, Vodrans, and Nikto. This treaty set the Hutts up as eternal overlords of the three other species and of the Si'Klaata Cluster.
 
@@ -88,4 +88,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Tion%C3%A9s_(gente%29)
 
 - Related categories:
-- Tionese
+- [[Category - Tionese|Tionese]]

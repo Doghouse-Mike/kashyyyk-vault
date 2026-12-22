@@ -5,8 +5,8 @@ aliases:
   - "Security Droid"
   - "Security droids"
 source: "https://starwars.fandom.com/wiki/Security_droid"
-revision: 15818765
-archived: 2026-12-03
+revision: 15899982
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Class four droid models]]"
@@ -59,6 +59,9 @@ The [[KX-series security droid|KX-series]] was a security droid model used by th
    *[[LEGO Star Wars - All-Stars|LEGO Star Wars: All-Stars]]* — "[[From Trenches to Wrenches - The Roger Story (episode)|From Trenches to Wrenches: The Roger Story]]" (In flashback(s))
 - *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]*
 - *[[LEGO STAR WARS - Celebrate the Season|LEGO STAR WARS: Celebrate the Season]]* — "[[Vader's Vacation]]"
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Trust Exercise!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 
@@ -96,5 +99,5 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Droide_de_seguran%C3%A7a)
 
 - Related categories:
-- Security droids
-- Security droid models
+- [[Category - Security droids|Security droids]]
+- [[Category - Security droid models|Security droid models]]

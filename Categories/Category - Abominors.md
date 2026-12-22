@@ -1,11 +1,17 @@
 ---
 title: "Category:Abominors"
+aliases:
+  - "Category:Abominors"
+source: "https://starwars.fandom.com/wiki/Category:Abominors"
+revision: 15171860
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Abominors
+This category is for [[Abominor]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

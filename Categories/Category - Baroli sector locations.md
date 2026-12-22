@@ -1,15 +1,22 @@
 ---
 title: "Category:Baroli sector locations"
+aliases:
+  - "Category:Baroli sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Baroli_sector_locations"
+revision: 14896159
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Baroli sector locations
+Locations in the [[Baroli sector - Legends|Baroli sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (30)
+## Pages in this category (32)
 
 - [[Baroli]]
 - [[Baroli system]]
@@ -17,6 +24,8 @@ tags:
 - [[Baroli - Legends|Baroli/Legends]]
 - [[Beroq 4]]
 - [[Beroq system]]
+- [[Category - Gacerian system locations|Category:Gacerian system locations]]
+- [[Category - Vernet system locations|Category:Vernet system locations]]
 - [[Cridark II]]
 - [[Cridark system]]
 - [[Cridark system - Legends|Cridark system/Legends]]

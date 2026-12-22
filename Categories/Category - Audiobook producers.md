@@ -1,11 +1,17 @@
 ---
 title: "Category:Audiobook producers"
+aliases:
+  - "Category:Audiobook producers"
+source: "https://starwars.fandom.com/wiki/Category:Audiobook_producers"
+revision: 13969875
+archived: 2026-12-21
+categories:
+  - "[[Category - Producers]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Audiobook producers
+This category is for producers and executive producers of audiobooks
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

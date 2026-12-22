@@ -1,11 +1,22 @@
 ---
 title: "Category:Corellian alcohols"
+aliases:
+  - "Category:Corellian alcohols"
+source: "https://starwars.fandom.com/wiki/Category:Corellian_alcohols"
+revision: 15502852
+archived: 2026-12-21
+categories:
+  - "[[Category - Alcoholic beverages]]"
+  - "[[Category - Corellian food]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Corellian - Legends|Corellian]] [[Alcohol - Legends|alcohols]]
 
-# Corellian alcohols
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%9A%E1%83%99%E1%83%9D%E1%83%B0%E1%83%9D%E1%83%9A%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

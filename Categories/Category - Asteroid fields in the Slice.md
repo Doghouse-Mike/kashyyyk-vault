@@ -1,22 +1,31 @@
 ---
 title: "Category:Asteroid fields in the Slice"
+aliases:
+  - "Category:Asteroid fields in the Slice"
+source: "https://starwars.fandom.com/wiki/Category:Asteroid_fields_in_the_Slice"
+revision: 14925598
+archived: 2026-12-21
+categories:
+  - "[[Category - Asteroid fields by region]]"
+  - "[[Category - Astronomical objects in the Slice]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Asteroid fields in the Slice
+This category is for [[Asteroid field|asteroid fields]] located in [[The Slice|the Slice]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (51)
+## Pages in this category (53)
 
 - [[Algunnis asteroid belt]]
 - [[Archenar asteroid field]]
 - [[Austan Asteroid Cluster]]
 - [[Carba Asteroid Belt]]
 - [[Carto Asteroid Belt]]
+- [[Category - Asteroid fields in Hutt Space|Category:Asteroid fields in Hutt Space]]
 - [[Children of Najiba]]
+- [[Cron Drift - Legends|Cron Drift/Legends]]
 - [[Cularin asteroid belt]]
 - [[Dragon's Spine (asteroid field)]]
 - [[Dressellian Asteroid Belt]]

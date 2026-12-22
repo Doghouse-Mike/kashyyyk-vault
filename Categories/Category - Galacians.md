@@ -1,11 +1,17 @@
 ---
 title: "Category:Galacians"
+aliases:
+  - "Category:Galacians"
+source: "https://starwars.fandom.com/wiki/Category:Galacians"
+revision: 12001279
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galacians
+This category is for **[[Galacian|Galacians]]**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

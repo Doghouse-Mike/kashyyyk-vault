@@ -1,8 +1,8 @@
 ---
 title: "Hija"
 source: "https://starwars.fandom.com/wiki/Hija"
-revision: 15813193
-archived: 2026-12-02
+revision: 15900874
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chief gunnery officers]]"

@@ -1,11 +1,21 @@
 ---
 title: "Category:Reekeene's Roughnecks personnel"
+aliases:
+  - "Category:Reekeene's Roughnecks personnel"
+source: "https://starwars.fandom.com/wiki/Category:Reekeene's_Roughnecks_personnel"
+revision: 12280162
+archived: 2026-12-22
+categories:
+  - "[[Category - Alliance Military members]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For all members of [[Reekeene's Roughnecks]].
 
-# Reekeene's Roughnecks personnel
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Reekeene%27nin_Kabaday%C4%B1lar%C4%B1_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

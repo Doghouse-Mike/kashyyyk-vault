@@ -1,17 +1,24 @@
 ---
 title: "Category:Canceled reference books"
+aliases:
+  - "Category:Canceled reference books"
+source: "https://starwars.fandom.com/wiki/Category:Canceled_reference_books"
+revision: 13122235
+archived: 2026-12-21
+categories:
+  - "[[Category - Canceled books]]"
+  - "[[Category - Reference books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Canceled reference books
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (16)
+## Pages in this category (17)
 
 - [[Backstories - Luke Skywalker|Backstories: Luke Skywalker]]
+- [[Category - Canceled West End Games sourcebooks|Category:Canceled West End Games sourcebooks]]
 - [[History of the Old Republic]]
 - [[Making Rogue One - A Star Wars Story - A Behind-the-scenes Photo Journal|Making Rogue One: A Star Wars Story: A Behind-the-scenes Photo Journal]]
 - [[Star Wars - Grand Army of the Republic A Complete Visual Reference Guide to Clone Troopers|Star Wars: Grand Army of the Republic A Complete Visual Reference Guide to Clone Troopers]]

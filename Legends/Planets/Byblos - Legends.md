@@ -3,8 +3,8 @@ title: "Byblos/Legends"
 aliases:
   - "Byblos/Legends"
 source: "https://starwars.fandom.com/wiki/Byblos/Legends"
-revision: 15759925
-archived: 2026-12-02
+revision: 15890823
+archived: 2026-12-21
 categories:
   - "[[Category - Factory worlds]]"
   - "[[Category - Fortress worlds]]"
@@ -126,15 +126,15 @@ By [[4 ABY - Legends|4 ABY]], the planet had become an [[Galactic Empire - Legen
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* (Mentioned only)
-- ![SWAJsmall|47](https://static.wikia.nocookie.net/starwars/images/e/ee/SWAJsmall.jpg/revision/latest/scale-to-width-down/800)
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Crimson Jailbreak]]" — [[Star Wars Adventure Journal 5|*Star Wars Adventure Journal* 5]]
 - "[[All the Extras]]" — *[[Shadows of the Empire Sourcebook]]* (First appearance)
 - *[[Shadow Games]]* (Mentioned only)
-- ![SWAJsmall|47](https://static.wikia.nocookie.net/starwars/images/e/ee/SWAJsmall.jpg/revision/latest/scale-to-width-down/800)
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[The Great Herdship Heist]]" — [[Star Wars Adventure Journal 15|*Star Wars Adventure Journal* 15]]
-- ![SWAJsmall|47](https://static.wikia.nocookie.net/starwars/images/e/ee/SWAJsmall.jpg/revision/latest/scale-to-width-down/800)
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 14|*Star Wars Adventure Journal* 14]]
 - "[[Dead End Drop]]" — *[[Shadows of the Empire Sourcebook]]* (Mentioned only)
@@ -144,7 +144,7 @@ By [[4 ABY - Legends|4 ABY]], the planet had become an [[Galactic Empire - Legen
 
 ## Sources
 
-| - *[[Cracken's Rebel Operatives]]* - ![SWAJsmall|47](https://static.wikia.nocookie.net/starwars/images/e/ee/SWAJsmall.jpg/revision/latest/scale-to-width-down/800)     "[[Smuggler's Log]]" — [[Star Wars Adventure Journal 5\|*Star Wars Adventure Journal* 5]] - *[[Platt's Starport Guide]]* - *[[The DarkStryder Campaign]]* - [[Star Wars Customizable Card Game\|*Star Wars* Customizable Card Game]] — *[[Premiere Limited]]* Card: [Ellorrs Madak](https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Light/large/ellorrsmadak.gif) ([backup link](https://web.archive.org/web/20220802102206/https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Light/large/ellorrsmadak.gif)) - ![SWAJsmall|47](https://static.wikia.nocookie.net/starwars/images/e/ee/SWAJsmall.jpg/revision/latest/scale-to-width-down/800)     "[[ISB Intercepts]]" — [[Star Wars Adventure Journal 9\|*Star Wars Adventure Journal* 9]] - *[[Shadows of the Empire Sourcebook]]* - *[[Star Wars - The Roleplaying Game, Second Edition, Revised and Expanded\|Star Wars: The Roleplaying Game, Second Edition, Revised and Expanded]]* - *[[Tales of the Jedi Companion]]* - [[No Disintegrations (West End Games)\|*No Disintegrations*]] - *[[Star Wars Trilogy Sourcebook, Special Edition]]* - *[[Platt's Smugglers Guide]]* - *[[Star Wars Encyclopedia]]* - *[[The Essential Guide to Droids]]* - *[[The New Essential Guide to Droids]]* - *[[The Complete Star Wars Encyclopedia]]* - [[Tinker, Tailor, Soldier, Praji]] on [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace]] ([backup link](https://web.archive.org/web/20110130211518/http://www.starwars.com/hyperspace/source/praji/20090205.html)) ([original site](http://www.starwars.com/hyperspace/source/praji/20090205.html) is defunct) - *[[The Essential Atlas]]* - *[[Galaxy of Intrigue]]* - *[[The Essential Guide to Warfare]]* - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - *[[Star Wars - The Bounty Hunter Code\|Star Wars: The Bounty Hunter Code]]* - [[Star Wars - The Essential Guide to Warfare Author's Cut\|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 8: Tales of the Clone Wars](https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20211202193211/https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut)) - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] |
+| - *[[Cracken's Rebel Operatives]]* - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Smuggler's Log]]" — [[Star Wars Adventure Journal 5\|*Star Wars Adventure Journal* 5]] - *[[Platt's Starport Guide]]* - *[[The DarkStryder Campaign]]* - [[Star Wars Customizable Card Game\|*Star Wars* Customizable Card Game]] — *[[Premiere Limited]]* Card: [Ellorrs Madak](https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Light/large/ellorrsmadak.gif) ([backup link](https://web.archive.org/web/20220802102206/https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Light/large/ellorrsmadak.gif)) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[ISB Intercepts]]" — [[Star Wars Adventure Journal 9\|*Star Wars Adventure Journal* 9]] - *[[Shadows of the Empire Sourcebook]]* - *[[Star Wars - The Roleplaying Game, Second Edition, Revised and Expanded\|Star Wars: The Roleplaying Game, Second Edition, Revised and Expanded]]* - *[[Tales of the Jedi Companion]]* - [[No Disintegrations (West End Games)\|*No Disintegrations*]] - *[[Star Wars Trilogy Sourcebook, Special Edition]]* - *[[Platt's Smugglers Guide]]* - *[[Star Wars Encyclopedia]]* - *[[The Essential Guide to Droids]]* - *[[The New Essential Guide to Droids]]* - *[[The Complete Star Wars Encyclopedia]]* - [[Star Wars - The Official Starships & Vehicles Collection 8\|*Star Wars: The Official Starships & Vehicles Collection* 8]] [[Starship & Vehicle Directory\|Starship & Vehicle Directory: The *Mist Hunter*]] - [[Tinker, Tailor, Soldier, Praji]] on [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace]] ([backup link](https://web.archive.org/web/20110130211518/http://www.starwars.com/hyperspace/source/praji/20090205.html)) ([original site](http://www.starwars.com/hyperspace/source/praji/20090205.html) is defunct) - *[[The Essential Atlas]]* - *[[Galaxy of Intrigue]]* - *[[The Essential Guide to Warfare]]* - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - *[[Star Wars - The Bounty Hunter Code\|Star Wars: The Bounty Hunter Code]]* - [[Star Wars - The Essential Guide to Warfare Author's Cut\|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 8: Tales of the Clone Wars](https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20211202193211/https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut)) - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] |
 | --- |
 
 ## Notes and references
@@ -164,4 +164,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Byblos/Leyendas)
 
 - Related categories:
-- Byblos locations
+- [[Category - Byblos locations|Byblos locations]]

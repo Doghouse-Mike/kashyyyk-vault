@@ -1,8 +1,8 @@
 ---
 title: "Neer"
 source: "https://starwars.fandom.com/wiki/Neer"
-revision: 15882108
-archived: 2026-12-02
+revision: 15887876
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -25,7 +25,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Sith]] Order[^NoP-2] |
 
-**Neer** was a [[Sith Lord]] who was active some [[Time|time]] prior to the [[Cron Supernova]]. Neer crafted a [[Neer's Gauntlet|gauntlet]] as an anonymous gift for a powerful [[Unidentified Jedi Watchman|Jedi]] who served as the [[Jedi Watchman]] of the [[Corbos system]]. Having lost friends during conflicts with the [[Sith]], the Watchman appreciated the power of the [[Gauntlet|gauntlet]] upon receiving it.[^NoP-2]
+**Neer** was a [[Sith Lord]] who was active some [[Time|time]] prior to the [[Cron Supernova]]. Neer crafted a [[Neer's Gauntlet|gauntlet]] as an anonymous gift for a powerful [[Unidentified Jedi Watchman|Jedi]] who served as the [[Unidentified Jedi Watchman|Jedi Watchman]] of the [[Corbos system]]. Having lost friends during conflicts with the [[Sith]], the Watchman appreciated the power of the [[Gauntlet|gauntlet]] upon receiving it.[^NoP-2]
 
 The power contained within the gauntlet eventually corrupted the Watchman, who began murdering individuals he suspected of even the slightest infractions. His fellow [[Jedi]] were eventually forced to [[Death|kill]] him and transported Neer's gauntlet to [[Ossus]] for safekeeping, where it was lost following the Cron Supernova.[^NoP-2]
 

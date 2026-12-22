@@ -1,11 +1,21 @@
 ---
 title: "Category:Grand Army of the Republic squads"
+aliases:
+  - "Category:Grand Army of the Republic squads"
+source: "https://starwars.fandom.com/wiki/Category:Grand_Army_of_the_Republic_squads"
+revision: 14553667
+archived: 2026-12-21
+categories:
+  - "[[Category - Grand Army of the Republic units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Squad|Squads]] in the [[Grand Army of the Republic]].
 
-# Grand Army of the Republic squads
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%93%E1%83%98%E1%83%90%E1%83%93%E1%83%98_%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%90%E1%83%96%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:B%C3%BCy%C3%BCk_Cumhuriyet_Ordusu_mangalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

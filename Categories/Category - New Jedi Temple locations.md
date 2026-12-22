@@ -1,11 +1,19 @@
 ---
 title: "Category:New Jedi Temple locations"
+aliases:
+  - "Category:New Jedi Temple locations"
+source: "https://starwars.fandom.com/wiki/Category:New_Jedi_Temple_locations"
+revision: 12002222
+archived: 2026-12-22
+categories:
+  - "[[Category - Coruscant locations by region]]"
+  - "[[Category - Jedi temples]]"
+  - "[[Category - New Jedi Order locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# New Jedi Temple locations
+This category is for locations within the [[New Jedi Temple|new Jedi Temple]] on [[Coruscant - Legends|Coruscant]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

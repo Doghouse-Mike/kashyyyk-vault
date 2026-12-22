@@ -1,15 +1,28 @@
 ---
 title: "Category:Battle droid models"
+aliases:
+  - "Category:Battle droid models"
+source: "https://starwars.fandom.com/wiki/Category:Battle_droid_models"
+revision: 14533367
+archived: 2026-12-21
+categories:
+  - "[[Category - Class four droid models]]"
+  - "[[Category - Droid models by purpose]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Models of [[Battle droid|battle droids]].
 
-# Battle droid models
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%9D_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%90%E3%83%88%E3%83%AB%E3%83%BB%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E3%81%AE%E6%A9%9F%E7%A8%AE)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sava%C5%9F_droidi_modelleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (292)
+## Pages in this category (309)
 
 - [[1M-G Battle Droid]]
 - [[AAD-4 assault droid]]
@@ -64,6 +77,20 @@ tags:
 - [[Buzz-droid]]
 - [[C2-N Dominator Droid]]
 - [[Carbonite war droid]]
+- [[Category - B-series battle droid models|Category:B-series battle droid models]]
+- [[Category - Combat probe droid models|Category:Combat probe droid models]]
+- [[Category - Corruption droid models|Category:Corruption droid models]]
+- [[Category - Dark Trooper models|Category:Dark Trooper models]]
+- [[Category - Droid starfighter classes|Category:Droid starfighter classes]]
+- [[Category - Droid tank models|Category:Droid tank models]]
+- [[Category - Droid walker models|Category:Droid walker models]]
+- [[Category - Droideka models|Category:Droideka models]]
+- [[Category - OOM-series battle droid models|Category:OOM-series battle droid models]]
+- [[Category - Sabotage droid models|Category:Sabotage droid models]]
+- [[Category - SD-series battle droid models|Category:SD-series battle droid models]]
+- [[Category - Skytrooper models|Category:Skytrooper models]]
+- [[Category - Tactical droid models|Category:Tactical droid models]]
+- [[Category - YVH-series battle droid models|Category:YVH-series battle droid models]]
 - [[Chirq Council Mechanized Guardian]]
 - [[CI-09 Peacekeeper]]
 - [[Command Droid Mark V]]
@@ -202,7 +229,9 @@ tags:
 - [[OD-1M Assault Droid]]
 - [[OHK-99]]
 - [[Okara Battle Droid Ax R2]]
+- [[OPT-AR]]
 - [[Opti-STRK]]
+- [[Orb-XL]]
 - [[Orbot Droid]]
 - [[OT-09 Defender Droid]]
 - [[OT-12 Centurion Droid]]
@@ -258,6 +287,7 @@ tags:
 - [[Space Battle Droid]]
 - [[Spotter droid]]
 - [[SR-78 Bulwark Defense Droid]]
+- [[SRV-O]]
 - [[Stage VI Bio-Desolator Droid]]
 - [[Stealth droid]]
 - [[Stormtrooper droid]]

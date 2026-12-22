@@ -1,11 +1,22 @@
 ---
 title: "Category:Khommites"
+aliases:
+  - "Category:Khommites"
+source: "https://starwars.fandom.com/wiki/Category:Khommites"
+revision: 12314249
+archived: 2026-12-22
+categories:
+  - "[[Category - Clones]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Khommite - Legends|Khommites]].
 
-# Khommites
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Khommiteler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

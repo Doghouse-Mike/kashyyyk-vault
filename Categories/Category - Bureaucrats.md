@@ -1,15 +1,26 @@
 ---
 title: "Category:Bureaucrats"
+aliases:
+  - "Category:Bureaucrats"
+source: "https://starwars.fandom.com/wiki/Category:Bureaucrats"
+revision: 13369290
+archived: 2026-12-21
+categories:
+  - "[[Category - Government figures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[In-universe|in-universe]] [[Bureaucrat|bureaucrats]] and [[Administrator|administrators]] in [[Politics|government]]. *For bureaucrats of [[Wookieepedia]], the* [[Star Wars]] *encyclopedia, see [[Category - Wookieepedia bureaucrats|Category:Wookieepedia bureaucrats]]*.
 
-# Bureaucrats
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Bur%C3%B3cratas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%98%E1%83%A3%E1%83%A0%E1%83%9D%E1%83%99%E1%83%A0%E1%83%90%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:B%C3%BCrokratlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (132)
+## Pages in this category (142)
 
 - [[Amarent Loren]]
 - [[Aminar]]
@@ -21,6 +32,16 @@ tags:
 - [[Brantlee Spondoon]]
 - [[Burns (Rebel Alliance)]]
 - [[Carlist Rieekan - Legends|Carlist Rieekan/Legends]]
+- [[Category - Administrators|Category:Administrators]]
+- [[Category - Chancellors|Category:Chancellors]]
+- [[Category - Confederacy of Independent Systems bureaucrats|Category:Confederacy of Independent Systems bureaucrats]]
+- [[Category - Confederation officials|Category:Confederation officials]]
+- [[Category - Galactic Alliance bureaucrats|Category:Galactic Alliance bureaucrats]]
+- [[Category - Galactic Republic bureaucrats|Category:Galactic Republic bureaucrats]]
+- [[Category - Imperial bureaucrats|Category:Imperial bureaucrats]]
+- [[Category - New Republic bureaucrats|Category:New Republic bureaucrats]]
+- [[Category - Permitors|Category:Permitors]]
+- [[Category - Rift Alliance members|Category:Rift Alliance members]]
 - [[Chadkol Gee]]
 - [[Chaf'orm'bintrano]]
 - [[Cosinga Palpatine]]

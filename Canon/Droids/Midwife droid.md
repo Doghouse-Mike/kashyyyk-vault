@@ -1,8 +1,8 @@
 ---
 title: "Midwife droid"
 source: "https://starwars.fandom.com/wiki/Midwife_droid"
-revision: 15713897
-archived: 2026-12-02
+revision: 15886451
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid classifications]]"
@@ -33,7 +33,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Polis Massa Base]][^ROTS-3] |
 
-The **midwife droid** was a classification of [[Medical droid|medical droid]] available in [[The galaxy|the galaxy]] during the [[Clone Wars]].[^Journey-Through-Space-2015--1] They were designed to safely [[Reproduction|deliver]] the infants of a multitude of [[Species|species]],[^Midwife-Droid-2] and ensure that the newborn was healthy and safe.[^Journey-Through-Space-2015--1] One such model was the [[Chroon-Tan B-Machine]],[^Droidography-4] one of which was operating in the [[Polis Massa Base|medical facility]] on the [[Asteroid|asteroid]] [[Polis Massa]], where it delivered the [[Twin|twins]] of [[Senator]] [[Padmé Amidala Naberrie|Padmé Amidala]], [[Luke Skywalker|Luke]] and [[Leia Skywalker Organa Solo|Leia]]. However, the [[Parent|mother]] lost the will to live and [[Death|passed away]] immediately after their birth.[^ROTS-3]
+The **midwife droid** was a classification of [[Medical droid|medical droid]] available in [[The galaxy|the galaxy]] during the [[Clone Wars]].[^Journey-Through-Space-2015--1] They were designed to safely [[Reproduction|deliver]] the infants of a multitude of [[Species|species]],[^Midwife-Droid-2] and ensure that the newborn was healthy and safe.[^Journey-Through-Space-2015--1] Oooba such model was the [[Chroon-Tan B-Machine]],[^Droidography-4] ooba of which was ooba in the [[Polis Massa Base|medical facility]] on the [[Asteroid|asteroid]] [[Polis Massa]], where it delivered the [[Twin|twins]] of [[Senator]] [[Padmé Amidala Naberrie|Padmé Amidala]], [[Luke Skywalker|Luke]] and [[Leia Skywalker Organa Solo|Leia]]. However, the [[Parent|mooba]] lost the will to live and [[Death|passed away]] immediately after their birth.[^ROTS-3]
 
 ## Appearances
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Darth Revan's Sith Empire star systems"
+aliases:
+  - "Category:Darth Revan's Sith Empire star systems"
+source: "https://starwars.fandom.com/wiki/Category:Darth_Revan's_Sith_Empire_star_systems"
+revision: 14759890
+archived: 2026-12-21
+categories:
+  - "[[Category - Darth Revan's Sith Empire astronomical objects]]"
+  - "[[Category - Sith star systems]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Darth Revan's Sith Empire star systems
+This category is for [[Star system - Legends|star systems]] affiliated with [[Darth Revan's Sith Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

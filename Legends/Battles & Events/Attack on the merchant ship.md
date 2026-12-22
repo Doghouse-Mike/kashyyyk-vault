@@ -1,8 +1,8 @@
 ---
 title: "Attack on the merchant ship"
 source: "https://starwars.fandom.com/wiki/Attack_on_the_merchant_ship"
-revision: 15626488
-archived: 2026-12-02
+revision: 15899585
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 14 ABY]]"
   - "[[Category - Battles of Blenjeel]]"
@@ -22,7 +22,7 @@ tags:
 > | Place | Near [[Blenjeel]][^Academy-1] |
 > | Outcome | [[Disciples of Ragnos]] victory[^Academy-1] |
 
-During the [[Disciples of Ragnos crisis]], an [[Disciples of Ragnos]] [[Immobilizer 418 Interdictor-class Heavy Cruiser|Immobilizer 418 cruiser]] **attacked** a [[0-811E|merchant ship]] near [[Blenjeel]], forcing it to crash-land on the [[Planet - Legends|planet]]. Jedi trainee [[Jaden Korr]] later [[Mission to Blenjeel|arrived]] to find any survivors.
+During the [[Disciples of Ragnos crisis]], an [[Disciples of Ragnos]] [[Immobilizer 418 Interdictor-class Heavy Cruiser|Immobilizer 418 cruiser]] **attacked** the merchant ship [[0-811E]] near [[Blenjeel]], forcing it to crash-land on the [[Planet - Legends|planet]]. Jedi trainee [[Jaden Korr]] later [[Mission to Blenjeel|arrived]] to find any survivors.
 
 ## Appearances
 

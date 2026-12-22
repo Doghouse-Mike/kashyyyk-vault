@@ -1,8 +1,8 @@
 ---
 title: "Unidentified WED-15 Treadwell (Lars homestead)"
 source: "https://starwars.fandom.com/wiki/Unidentified_WED-15_Treadwell_(Lars_homestead)"
-revision: 15507759
-archived: 2026-12-03
+revision: 15901994
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - WED-15 Treadwell droids]]"
@@ -46,7 +46,7 @@ A **WED-15 Treadwell** [[Maintenance droid - Legends|repair droid]], produced by
 
 ## Biography
 
-A [[WED-15 Treadwell droid - Legends|WED-15 Treadwell]] [[Maintenance droid - Legends|repair droid]] was produced by[^DB-1] [[Cybot Galactica - Legends|Cybot Galactica]], one of the two largest [[Droid - Legends|droid]]-manufacturing companies in [[The galaxy - Legends|the galaxy]],[^TEGTTD-2] prior to the [[Battle of Yavin - Legends|Battle of Yavin]].[^ANH-3] During the [[Galactic Civil War - Legends|Galactic Civil War]], the droid became one of several [[WED Treadwell repair droid - Legends|Treadwells]] working for [[Moisture farmer - Legends|moisture farmer]] [[Owen Lars - Legends|Owen Lars's]] [[Lars family - Legends|family]] on the [[Planet - Legends|planet]] [[Tatooine - Legends|Tatooine]], alongside the droid [[WED-15-77 - Legends|WED-15-77]], which served on the [[Lars homestead - Legends|farm]] for more than twenty [[Standard year - Legends|years]].[^DB-1]
+A [[WED-15 Treadwell droid - Legends|WED-15 Treadwell]] [[Maintenance droid - Legends|repair droid]] was produced by[^DB-1] [[Cybot Galactica - Legends|Cybot Galactica]], one of the two largest [[Droid - Legends|droid]]-manufacturing companies in [[The galaxy - Legends|the galaxy]],[^TEGTTD-2] prior to the [[Battle of Yavin - Legends|Battle of Yavin]].[^ANH-3] During the [[Galactic Civil War - Legends|Galactic Civil War]], the droid was acquired by the [[Moisture farmer - Legends|moisture farmer]] [[Owen Lars - Legends|Owen Lars's]] [[Lars family - Legends|family]] on the [[Planet - Legends|planet]] [[Tatooine - Legends|Tatooine]], alongside at least one other [[WED Treadwell repair droid - Legends|Treadwell]], [[WED-15-77 - Legends|WED-15-77]]. They served on the [[Lars homestead - Legends|Lars farm]] for more than twenty [[Standard year - Legends|years]].[^DB-1]
 
 ## Characteristics
 
@@ -65,7 +65,7 @@ The model used for the as-yet unnamed WED-15 Treadwell was designed in [[1975]] 
 
 The Treadwell droid first appeared in *Star Wars Episode IV: A New Hope*, written and directed by [[George Lucas]] and released on [[May 25]], [[1977]]. [[Dorling Kindersley]]'s *[[Inside the Worlds of Star Wars Trilogy]]* incorrectly identified this droid as "[[WED 15 Septoid 2]],"[^locations-4] which is another type of Treadwell droid.[^VD-6]
 
-The meltdown scene of WED-15-77, a similarly-appearing Treadwell, occurred before the appearance of the unidentified Treadwell in the film.[^DB-1] In the film's [[Star Wars (radio)|radio drama]], however, WED-15-77 merely stopped moving rather than melting down, and Owen Lars mentioned at a later [[Jawa - Legends|Jawa]] auction that he had "already got a Treadwell \[and didn't\] need [[WED-15-ST68 - Legends|another]]." This suggested that the unidentified droid was intended to be WED-15-77[^radio-drama-7] and not another droid of the same line. However, the [[StarWars.com]] [[Databank (original)|Databank]] confirmed WED-15-77's meltdown to be final and the droids to be separate characters.[^DB-1]
+The meltdown of WED-15-77, a Treadwell similar to this droid, is depicted in a [[Content cut from Star Wars|deleted scene]] occurring before the appearance of the unidentified Treadwell in the film.[^DB-1] In the film's [[Star Wars (radio)|radio adaptation]], the same scene implies that WED-15-77 has malfunctioned but not melted down completely. Owen Lars then tells [[Jawa - Legends|Jawa]] traders in a later scene that "I've already got a Treadwell... don't need [[WED-15-ST68 - Legends|another]]." This suggests that the unidentified droid was intended to be WED-15-77[^radio-drama-7] and not another droid of the same line. However, the [[StarWars.com]] [[Databank (original)|Databank]] that WED-15-77's meltdown was final and the two droids are separate characters; therefore, Owen's remark must be referring to this unidentified Treadwell droid.[^DB-1]
 
 ## Appearances
 

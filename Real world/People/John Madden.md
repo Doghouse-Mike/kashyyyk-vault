@@ -1,8 +1,8 @@
 ---
 title: "John Madden"
 source: "https://starwars.fandom.com/wiki/John_Madden"
-revision: 15543137
-archived: 2026-12-02
+revision: 15901718
+archived: 2026-12-21
 categories:
   - "[[Category - Directors]]"
   - "[[Category - Star Wars radio drama production staff]]"
@@ -15,10 +15,12 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[April 8]], [[1940s#1949\|1949]], [Portsmouth](https://en.wikipedia.org/wiki/Portsmouth), [Hampshire](https://en.wikipedia.org/wiki/Hampshire), [England](https://en.wikipedia.org/wiki/England)[^Biography-1] |
 > | **Career** | |
 > | Occupation | Director |
 
-**John Madden** directed the radio adaptations of [[Star Wars (radio)|*A New Hope*]], [[The Empire Strikes Back (radio)|*The Empire Strikes Back*]], and [[Return of the Jedi (radio)|*Return of the Jedi*]].
+**John Madden** (born [[April 8]], [[1940s#1949|1949]], in [Portsmouth](https://en.wikipedia.org/wiki/Portsmouth), [Hampshire](https://en.wikipedia.org/wiki/Hampshire), [England](https://en.wikipedia.org/wiki/England))[^Biography-1] directed the radio adaptations of [[Star Wars (radio)|*A New Hope*]], [[The Empire Strikes Back (radio)|*The Empire Strikes Back*]], and [[Return of the Jedi (radio)|*Return of the Jedi*]].
 
 ## Sources
 
@@ -26,6 +28,10 @@ tags:
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Adventures in the Audiosphere]]" — [[Star Wars Insider 201|*Star Wars Insider* 201]]
+
+## Notes and references
+
+[^Biography-1]: [John Madden Biography](https://web.archive.org/web/20140406152815/http://www.biography.com/people/john-madden-9542139#awesm=~oGAMXlh0vx3lJR) on [*Biography*](https://en.wikipedia.org/wiki/Biography_(TV_program%29#Biography.com) ([original page](http://www.biography.com/people/john-madden-9542139#awesm=~oGAMXlh0vx3lJR) now obsolete)
 
 ## External links
 

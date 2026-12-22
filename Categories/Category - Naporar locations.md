@@ -1,11 +1,18 @@
 ---
 title: "Category:Naporar locations"
+aliases:
+  - "Category:Naporar locations"
+source: "https://starwars.fandom.com/wiki/Category:Naporar_locations"
+revision: 15137343
+archived: 2026-12-22
+categories:
+  - "[[Category - Chiss Space locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Naporar locations
+This category is for locations on [[Naporar]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

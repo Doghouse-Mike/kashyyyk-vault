@@ -1,8 +1,8 @@
 ---
 title: "Battle of Galitan"
 source: "https://starwars.fandom.com/wiki/Battle_of_Galitan"
-revision: 15725780
-archived: 2026-12-02
+revision: 15896658
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 4 ABY]]"
   - "[[Category - Battles in the Bormea sector]]"
@@ -134,7 +134,7 @@ Despite sacrificing one Starhawk, the New Republic was able to build a fleet to 
 
 Although the *Starhawk* was destroyed, [[Project Starhawk]] continued due to the survival of its engineers, enabling the New Republic to build more [[Starhawk-class battleship|*Starhawk*-class battleships]]. It was a massive blow to the [[Imperial Navy|Imperial fleet]] and with Terisa Kerrill unaware of Lindon Javes' survival, Commander Javes would guide the Republic's best and brightest from Nadiri.[^Squadrons-1]
 
-At the side of the Titan Squadron, because of Titan Three's heroics including damaging the *StarHawk*, they were awarded as Flight Baron with Full Honors.[^Squadrons-1]
+At the side of the Titan Squadron, because of Titan Three's heroics including damaging the *StarHawk*, they were awarded as [[Baron of the Empire|Flight Baron]] with Full Honors.[^Squadrons-1]
 
 ## Behind the scenes
 

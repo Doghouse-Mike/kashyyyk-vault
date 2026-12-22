@@ -1,15 +1,30 @@
 ---
 title: "Category:Bounty hunters"
+aliases:
+  - "Category:Bounty hunters"
+source: "https://starwars.fandom.com/wiki/Category:Bounty_hunters"
+revision: 13658347
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Bounty hunter - Legends|bounty hunters]].
 
-# Bounty hunters
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category:Kopfgeldj%C3%A4ger)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Chasseurs_de_primes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%98%E1%83%9A%E1%83%93%E1%83%9D%E1%83%96%E1%83%94_%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%90%E1%83%93%E1%83%98%E1%83%A0%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E8%B3%9E%E9%87%91%E7%A8%BC%E3%81%8E)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Palkkionmets%C3%A4st%C3%A4j%C3%A4t)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%96d%C3%BCl_avc%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (977)
+## Pages in this category (1,000)
 
 - [['One Eye'|"One Eye"]]
 - [[1-JAC]]
@@ -113,6 +128,26 @@ tags:
 - [[Cassilyda Cryar]]
 - [[Castas]]
 - [[Castas - Legends|Castas/Legends]]
+- [[Category - Assassins|Category:Assassins]]
+- [[Category - Bounty hunter guilds|Category:Bounty hunter guilds]]
+- [[Category - Bounty hunter permits|Category:Bounty hunter permits]]
+- [[Category - Bounty Hunters' Guild bounty hunters|Category:Bounty Hunters' Guild bounty hunters]]
+- [[Category - Bounty Hunters' Guild members|Category:Bounty Hunters' Guild members]]
+- [[Category - Cad Bane's group|Category:Cad Bane's group]]
+- [[Category - GenoHaradan members|Category:GenoHaradan members]]
+- [[Category - Grand Champions|Category:Grand Champions]]
+- [[Category - Granse Confederacy members|Category:Granse Confederacy members]]
+- [[Category - Haxion Brood Bounty Droids|Category:Haxion Brood Bounty Droids]]
+- [[Category - Haxion Brood members|Category:Haxion Brood members]]
+- [[Category - Members of Boushh's crew|Category:Members of Boushh's crew]]
+- [[Category - Members of Krayt's Claw|Category:Members of Krayt's Claw]]
+- [[Category - Members of Nakano Lash's crew|Category:Members of Nakano Lash's crew]]
+- [[Category - Members of T'onga's crew|Category:Members of T'onga's crew]]
+- [[Category - Members of the Jedi Hunters|Category:Members of the Jedi Hunters]]
+- [[Category - Mercenaries|Category:Mercenaries]]
+- [[Category - Qulok's Fist|Category:Qulok's Fist]]
+- [[Category - Remainders|Category:Remainders]]
+- [[Category - Tempest Breakers|Category:Tempest Breakers]]
 - [[Cato Parasitti]]
 - [[Cato Parasitti - Legends|Cato Parasitti/Legends]]
 - [[Cavic]]
@@ -840,6 +875,7 @@ tags:
 - [[Unidentified Clawdite bounty hunter (Imperial era)]]
 - [[Unidentified Defel bounty hunter]]
 - [[Unidentified Dim-U bounty hunter]]
+- [[Unidentified Diollan bounty hunter]]
 - [[Unidentified droid bounty hunter]]
 - [[Unidentified droid bounty hunter (desert)]]
 - [[Unidentified Dug guard]]
@@ -890,6 +926,7 @@ tags:
 - [[Unidentified Ranat bounty hunter]]
 - [[Unidentified Rodian (Baruk's bar)]]
 - [[Unidentified Rodian (Bryar pistol)]]
+- [[Unidentified Rodian bounty hunter (Bogg 4)]]
 - [[Unidentified Rodian bounty hunter (Nar Shaddaa)]]
 - [[Unidentified rogue B1-series battle droid]]
 - [[Unidentified rookie bounty hunter]]
@@ -959,6 +996,7 @@ tags:
 - [[Xo'ru]]
 - [[Xufal D'uat]]
 - [[Yagaran Four]]
+- [[Yanip Zole]]
 - [[Yarr Gatonne]]
 - [[Yarttar]]
 - [[Yaya Shram]]

@@ -1,15 +1,26 @@
 ---
 title: "Category:Post-Ruusan Jedi"
+aliases:
+  - "Category:Post-Ruusan Jedi"
+source: "https://starwars.fandom.com/wiki/Category:Post-Ruusan_Jedi"
+revision: 13333381
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi by era]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Jedi - Legends|Jedi]] who served in the [[Jedi Order - Legends|Jedi Order]] from the [[Ruusan Reformations - Legends|Ruusan Reformation]] to the [[Great Jedi Purge - Legends|Great Jedi Purge]].
 
-# Post-Ruusan Jedi
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%A3%E1%83%A3%E1%83%A1%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%9B%E1%83%93%E1%83%92%E1%83%9D%E1%83%9B%E1%83%98_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ruusan_sonras%C4%B1_Jedi%27lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (210)
+## Pages in this category (218)
 
 - [[Aalto]]
 - [[Ahsoka Tano - Legends|Ahsoka Tano/Legends]]
@@ -36,6 +47,13 @@ tags:
 - [[Bruck Chun]]
 - [[Byph - Legends|Byph/Legends]]
 - [[Casieck Akinslesh]]
+- [[Category - Altisian Jedi|Category:Altisian Jedi]]
+- [[Category - Iron Knights|Category:Iron Knights]]
+- [[Category - Jedi Purge survivors|Category:Jedi Purge survivors]]
+- [[Category - Jedi Purge victims|Category:Jedi Purge victims]]
+- [[Category - Post-Ruusan Jedi High Council members|Category:Post-Ruusan Jedi High Council members]]
+- [[Category - Post-Ruusan Jedi Knights|Category:Post-Ruusan Jedi Knights]]
+- [[Category - Post-Ruusan Jedi Masters|Category:Post-Ruusan Jedi Masters]]
 - [[Chase Piru]]
 - [[Chian - Legends|Chian/Legends]]
 - [[Chivas]]
@@ -49,6 +67,7 @@ tags:
 - [[Deran Nalual]]
 - [[Dorf]]
 - [[Drakka Judarrl]]
+- [[Dree-Tekes]]
 - [[Ebor Taulk]]
 - [[Eekar Oki - Legends|Eekar Oki/Legends]]
 - [[Elaiza]]

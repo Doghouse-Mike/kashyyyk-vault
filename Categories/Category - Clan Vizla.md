@@ -1,11 +1,16 @@
 ---
 title: "Category:Clan Vizla"
+aliases:
+  - "Category:Clan Vizla"
+source: "https://starwars.fandom.com/wiki/Category:Clan_Vizla"
+revision: 7667759
+archived: 2026-12-21
+categories:
+  - "[[Category - Mandalorians by clan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Clan Vizla
+This category is for members of [[Clan Vizla]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

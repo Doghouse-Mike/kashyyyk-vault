@@ -10,8 +10,8 @@ aliases:
   - "The Jedi Exile"
   - "The exile"
 source: "https://starwars.fandom.com/wiki/Meetra_Surik"
-revision: 15803833
-archived: 2026-12-02
+revision: 15889295
+archived: 2026-12-21
 categories:
   - "[[Category - Exiled Jedi]]"
   - "[[Category - Females]]"
@@ -594,7 +594,7 @@ If Surik was male, it was strongly implied that Atris held feelings for him prio
    *[[Star Wars Miniatures]]* — [[Jedi Academy (Star Wars Miniatures)|*Jedi Academy*]] Pack: [Jedi Exile](https://www.rebelscum.com/SWminiJA03jediexile.asp)
 - *[[The Essential Atlas]]*
 - [Miraluka](https://web.archive.org/web/20101229215824/http://www.swtor.com/info/holonet/inhabitants/miraluka) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](http://www.swtor.com/info/holonet/inhabitants/miraluka) is defunct)
-- [Taral V](https://www.swtor.com/holonet/flashpoints/taral-v) on [[The Holonet|*The Old Republic* Holonet]] ([backup link](https://web.archive.org/web/20190930002107/https://www.swtor.com/holonet/flashpoints/taral-v))
+- [Taral V](https://web.archive.org/web/20190930002107/https://www.swtor.com/holonet/flashpoints/taral-v) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](https://www.swtor.com/holonet/flashpoints/taral-v) is defunct)
 - *[[The Art and Making of Star Wars - The Old Republic|The Art and Making of Star Wars: The Old Republic]]*
 - *[[The Essential Reader's Companion]]*
 - *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*

@@ -1,11 +1,17 @@
 ---
 title: "Category:Stores at Star Wars: Galaxy's Edge"
+aliases:
+  - "Category:Stores at Star Wars: Galaxy's Edge"
+source: "https://starwars.fandom.com/wiki/Category:Stores_at_Star_Wars:_Galaxy's_Edge"
+revision: 15719329
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations at Star Wars - Galaxy's Edge]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stores at Star Wars: Galaxy's Edge
+Stores at [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

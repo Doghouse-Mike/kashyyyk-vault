@@ -1,11 +1,18 @@
 ---
 title: "Category:Bardottan locations"
+aliases:
+  - "Category:Bardottan locations"
+source: "https://starwars.fandom.com/wiki/Category:Bardottan_locations"
+revision: 15117263
+archived: 2026-12-21
+categories:
+  - "[[Category - Bardotta system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bardottan locations
+This category is for locations on the [[Planet|planet]] [[Bardotta]], the home of the [[Dagoyan Order]] and [[Frangawl Cult]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

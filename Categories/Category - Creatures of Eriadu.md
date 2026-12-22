@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Eriadu"
+aliases:
+  - "Category:Creatures of Eriadu"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Eriadu"
+revision: 12006631
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Seswenna sector]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Eriadu
+Creatures native to [[Eriadu - Legends|Eriadu]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

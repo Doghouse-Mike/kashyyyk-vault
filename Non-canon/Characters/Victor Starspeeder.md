@@ -3,8 +3,8 @@ title: "Victor Starspeeder"
 aliases:
   - "Kaa Vhin"
 source: "https://starwars.fandom.com/wiki/Victor_Starspeeder"
-revision: 15786020
-archived: 2026-12-03
+revision: 15906603
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Jedi trainees of the Jedi Order]]"
@@ -36,7 +36,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Jedi Order - Legends\|Jedi Order]][^newclass-1] |
 
-**Victor Starspeeder**, also known briefly as **Kaa Vhin**,[^At-Last-Jedi-2] was a [[Human - Legends|Human]] [[Gender - Legends|boy]] from [[Naboo]]. Starspeeder had a [[Jedi - Legends|Jedi]] father named [[Edward Starspeeder]] who went to the dark side, taking the identity of Krio Vin and skyhopper racing. His older sister, [[Christina Starspeeder]], attended the [[Coruscant Jedi Academy]], a [[Jedi academy]] based at the [[Jedi Temple - Legends|Jedi Temple]] on [[Coruscant - Legends|Coruscant]]. He attended an [[Agricultural Corps - Legends|agricultural]]-based Jedi academy on Obroa-skai, prior to being invited to also attend the Jedi academy on Coruscant. There, he hoped for more excitement than at his previous academy, but his excess of energy often landed him detentions overseen by [[Yoda - Legends|Yoda]], leading Yoda to enroll him in the academy's drama club to channel his energy.[^newclass-1] He hero-worshiped his sister, but would never admit so in public.[^krosoczka-3]
+**Victor Starspeeder**, also known briefly as **Kaa Vhin**,[^At-Last-Jedi-2] was a [[Human - Legends|Human]] [[Gender - Legends|boy]] from [[Naboo - Legends|Naboo]]. Starspeeder had a [[Jedi - Legends|Jedi]] father named [[Edward Starspeeder]] who went to the dark side, taking the identity of Krio Vin and skyhopper racing. His older sister, [[Christina Starspeeder]], attended the [[Coruscant Jedi Academy]], a [[Jedi academy]] based at the [[Jedi Temple - Legends|Jedi Temple]] on [[Coruscant - Legends|Coruscant]]. He attended an [[Agricultural Corps - Legends|agricultural]]-based Jedi academy on Obroa-skai, prior to being invited to also attend the Jedi academy on Coruscant. There, he hoped for more excitement than at his previous academy, but his excess of energy often landed him detentions overseen by [[Yoda - Legends|Yoda]], leading Yoda to enroll him in the academy's drama club to channel his energy.[^newclass-1] He hero-worshiped his sister, but would never admit so in public.[^krosoczka-3]
 
 ## Biography
 

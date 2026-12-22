@@ -1,8 +1,8 @@
 ---
 title: "Easy Money"
 source: "https://starwars.fandom.com/wiki/Easy_Money"
-revision: 15587305
-archived: 2026-12-02
+revision: 15897562
+archived: 2026-12-21
 categories:
   - "[[Category - 1992 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -98,3 +98,7 @@ Miscellanea
 
 [^Cargo-1]: ![Cargo Bay|90](https://static.wikia.nocookie.net/starwars/images/6/6f/CargoBay.svg/revision/latest) [Sourcebooks](https://web.archive.org/web/20041110011436/https://cargobay.starwars.com/webapps/cargobay/browse/305/90-10) in the [[StarWars.com]] [Cargo Bay](https://web.archive.org/web/20040822011049/http://cargobay.starwars.com)  ([original site](https://cargobay.starwars.com/webapps/cargobay/browse/305/90-10) is defunct)
 [^Date-2]: The [[Roleplaying game|roleplaying]] adventures published in *[[The Politics of Contraband]]*, including "**Easy Money**," are set in the [[New Republic era (2)|New Republic era]] and before the events of *[[Heir to the Empire]]*. ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Star Wars Eras](https://web.archive.org/web/20081002061953/https://blogs.starwars.com/holocron/24) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/24) is defunct) and the *Star Wars* Legends Novels Timeline date the beginning of the [[New Republic - Legends|New Republic]] era to [[5 ABY - Legends|5 ABY]], and *[[The Essential Reader's Companion]]* sets the events of *Heir to the Empire* in [[9 ABY - Legends|9 ABY]].
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Easy_Money)

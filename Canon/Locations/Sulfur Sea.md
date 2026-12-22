@@ -1,8 +1,8 @@
 ---
 title: "Sulfur Sea"
 source: "https://starwars.fandom.com/wiki/Sulfur_Sea"
-revision: 15655795
-archived: 2026-12-03
+revision: 15889751
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lola Sayu locations]]"
@@ -30,4 +30,5 @@ The **sulfur sea** was a lava [[Water|sea]] on the [[Planet|planet]] [[Lola Sayu
 
 In other languages
 
+- [polski](https://www.ossus.pl/biblioteka/Morze_Siarkowe)
 - [Türkçe](https://starwarsturkiye.com/wiki/S%C3%BClf%C3%BCr_Denizi)

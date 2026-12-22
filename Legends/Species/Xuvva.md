@@ -1,11 +1,12 @@
 ---
 title: "Xuvva"
 source: "https://starwars.fandom.com/wiki/Xuvva"
-revision: 15678445
-archived: 2026-12-03
+revision: 15890138
+archived: 2026-12-21
 categories:
   - "[[Category - Carnivorous creatures]]"
   - "[[Category - Creatures of Dantooine]]"
+  - "[[Category - Creatures of Nal Hutta]]"
   - "[[Category - Ergovorous creatures]]"
   - "[[Category - Flying creatures]]"
   - "[[Category - Legends articles]]"

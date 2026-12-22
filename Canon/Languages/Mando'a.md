@@ -3,8 +3,8 @@ title: "Mando'a"
 aliases:
   - "Mandoa"
 source: "https://starwars.fandom.com/wiki/Mando'a"
-revision: 15713545
-archived: 2026-12-02
+revision: 15900042
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Languages]]"
@@ -66,6 +66,8 @@ In "[[Legacy of Mandalore]]," [[Sabine Wren]] speaks in Mando'a. She says "Su'cu
 Though the official translation was provided with subtitles,[^LoM-11] the direct translation is closer to "Hello, Clan Wren. This is Sabine Wren, approaching. Please (tell me) what's new with you." The response is directly translated as "Yes, Sabine Wren. Wait."[^Traviss-page-20]
 
 Other Mando'a can be heard throughout the episode, the most notable being the phrase "sha'kajir," which was spoken by [[Tristan Wren]].[^LoM-11] This translates roughly as "Cease Fire."[^Traviss-page-20]
+
+"[[Database]]," a department in [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]], introduces the term "Jetiise" for [[Jedi]].[^OSWM-124-21] In the Legends continuity, this word was in Mando'a.[^Mando-a-22] However, no [[Canon|canon]] source has confirmed this connection.
 
 ## Appearances
 
@@ -140,6 +142,8 @@ Other Mando'a can be heard throughout the episode, the most notable being the ph
 [^The-Foundling-18]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 20 - The Foundling|Chapter 20: The Foundling]]"
 [^Legacy-Trivia-Gallery-19]: ["Legacy of Mandalore" Trivia Gallery](https://www.starwars.com/series/star-wars-rebels/legacy-of-mandalore-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191116084751/https://www.starwars.com/series/star-wars-rebels/legacy-of-mandalore-trivia-gallery))
 [^Traviss-page-20]: As can be concluded by reading [[Karen Traviss]]'s [notes and vocabulary list](https://web.archive.org/web/20130617082501/http://www.karentraviss.com:80/page20/page26).
+[^OSWM-124-21]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
+[^Mando-a-22]: [Mando'a](https://web.archive.org/web/20110925083955/http://www.karentraviss.com/page20/page26/index.html) on [[Karen Traviss]]'s [official website](https://karentraviss.com) ([original page](http://www.karentraviss.com/page20/page26/index.html) now obsolete)
 
 In other languages
 

@@ -5,8 +5,8 @@ aliases:
   - "Q'anilia"
   - "Qanilia"
 source: "https://starwars.fandom.com/wiki/Q'Anilia"
-revision: 15355971
-archived: 2026-12-02
+revision: 15893495
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Jedi Seers]]"
@@ -255,7 +255,7 @@ The character of Q'Anilia first appeared in [[Knights of the Old Republic 1|*Kni
 [^kotor28-18]: [[Knights of the Old Republic 28|*Knights of the Old Republic* 28]]
 [^kotor30-19]: [[Knights of the Old Republic 30|*Knights of the Old Republic* 30]]
 [^kotor32-20]: [[Knights of the Old Republic 32|*Knights of the Old Republic* 32]]
-[^miller9-21]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
+[^miller9-21]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
 
 In other languages
 

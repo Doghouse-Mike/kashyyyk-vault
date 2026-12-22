@@ -1,15 +1,26 @@
 ---
 title: "Category:Technicians"
+aliases:
+  - "Category:Technicians"
+source: "https://starwars.fandom.com/wiki/Category:Technicians"
+revision: 12215567
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who lived in [[The galaxy - Legends|the galaxy]] and made their living working as technicians.
 
-# Technicians
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%98%E1%83%99%E1%83%9D%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Teknisyenler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (324)
+## Pages in this category (331)
 
 - [[A-OIC]]
 - [[Aarrba]]
@@ -45,6 +56,11 @@ tags:
 - [[Carid Tamb]]
 - [[Carl Norn]]
 - [[Cartariun]]
+- [[Category - Engineers|Category:Engineers]]
+- [[Category - Junker Jott's crew|Category:Junker Jott's crew]]
+- [[Category - Mechanics|Category:Mechanics]]
+- [[Category - Slicers|Category:Slicers]]
+- [[Category - Technicians of the Galactic Empire|Category:Technicians of the Galactic Empire]]
 - [[Celis Bol]]
 - [[Celor Teon]]
 - [[Cho'pa'ailor]]
@@ -61,6 +77,7 @@ tags:
 - [[Dean and Lorana Jinzler's mother]]
 - [[Dean Jinzler]]
 - [[Deen Voorson]]
+- [[Del Binjitt]]
 - [[Del Goren - Legends|Del Goren/Legends]]
 - [[Den]]
 - [[Denis Rygelli]]
@@ -281,6 +298,7 @@ tags:
 - [[Unidentified Ishi Tib technician]]
 - [[Unidentified Ithorian (Freighter 2716)]]
 - [[Unidentified lab tech (Plazir-15)]]
+- [[Unidentified maintenance technician]]
 - [[Unidentified male Imperial technician (Darth Marr's flagship)]]
 - [[Unidentified male rebel technician]]
 - [[Unidentified Mon Calamari technician]]

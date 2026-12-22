@@ -1,11 +1,27 @@
 ---
 title: "Category:Planets in the Expansion Region"
+aliases:
+  - "Category:Planets in the Expansion Region"
+source: "https://starwars.fandom.com/wiki/Category:Planets_in_the_Expansion_Region"
+revision: 14888599
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Expansion Region]]"
+  - "[[Category - Planets by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] in the [[Expansion Region]].
 
-# Planets in the Expansion Region
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Planeten_der_Expansionsregion)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_de_la_Regi%C3%B3n_de_Expansi%C3%B3n)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Plan%C3%A8tes_de_la_Zone_d%27Expansion)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%90%E1%83%9C%E1%83%A1%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%94%E1%83%92%E1%83%98%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Planety_Obszaru_Ekspansji)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yay%C4%B1l%C4%B1m_B%C3%B6lgesi_gezegenleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

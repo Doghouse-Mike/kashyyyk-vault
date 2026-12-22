@@ -1,15 +1,29 @@
 ---
 title: "Category:Building types"
+aliases:
+  - "Category:Building types"
+source: "https://starwars.fandom.com/wiki/Category:Building_types"
+revision: 12369365
+archived: 2026-12-21
+categories:
+  - "[[Category - Buildings]]"
+  - "[[Category - Society and culture]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Specific types of buildings.
 
-# Building types
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Geb%C3%A4udetypen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Tipos_de_edificios)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%94%E1%83%9C%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%98%E1%83%9E%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bina_t%C3%BCrleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (99)
+## Pages in this category (101)
 
 - [[Acceleration facility]]
 - [[Alien quarter]]
@@ -31,6 +45,8 @@ tags:
 - [[Cantina - Legends|Cantina/Legends]]
 - [[Castle]]
 - [[Castle - Legends|Castle/Legends]]
+- [[Category - Gungan buildings|Category:Gungan buildings]]
+- [[Category - Prefabricated building types|Category:Prefabricated building types]]
 - [[Celestial Watchtower]]
 - [[Comfort Unit]]
 - [[Concert hall (2)|Concert hall]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Varl system"
+aliases:
+  - "Category:Battles in the Varl system"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Varl_system"
+revision: 15433050
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by system]]"
+  - "[[Category - Battles in Hutt Space]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Varl system
+Battles, missions, conflicts, etc. in the [[Varl system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

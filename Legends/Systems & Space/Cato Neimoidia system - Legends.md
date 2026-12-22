@@ -3,8 +3,8 @@ title: "Cato Neimoidia system/Legends"
 aliases:
   - "Cato Neimoidia system/Legends"
 source: "https://starwars.fandom.com/wiki/Cato_Neimoidia_system/Legends"
-revision: 15760294
-archived: 2026-12-02
+revision: 15893813
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems star systems]]"
   - "[[Category - Galactic Empire star systems]]"

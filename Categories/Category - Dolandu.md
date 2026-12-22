@@ -1,11 +1,17 @@
 ---
 title: "Category:Dolandu"
+aliases:
+  - "Category:Dolandu"
+source: "https://starwars.fandom.com/wiki/Category:Dolandu"
+revision: 741548
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dolandu
+This is the category for members of the [[Dolandu]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

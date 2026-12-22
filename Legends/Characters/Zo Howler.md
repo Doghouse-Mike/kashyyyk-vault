@@ -3,8 +3,8 @@ title: "Zo Howler"
 aliases:
   - "Zo"
 source: "https://starwars.fandom.com/wiki/Zo_Howler"
-revision: 15880730
-archived: 2026-12-03
+revision: 15897135
+archived: 2026-12-21
 categories:
   - "[[Category - Anx]]"
   - "[[Category - Galactic Republic senators]]"
@@ -44,9 +44,9 @@ tags:
 
 ## Biography
 
-Zo Howler was an [[Anx - Legends|Anx]] [[Homeworld - Legends|hailing]] from [[Gravlex Med - Legends|Gravlex Med]],[^CSWE-1] a [[Planet - Legends|planet]][^FF86-5] in the [[Mid Rim - Legends|Mid Rim's]][^HN-Loyalist-3] [[Raioballo sector - Legends|Raioballo sector]].[^FF86-5] He was at one point the [[President - Legends|president]] of his homeworld, serving alongside his Secondary [[Fo Kuna]],[^HN-Ryyder-4] but no longer held the position[^HN-Ryyder-4] during the [[Separatist Crisis - Legends|Separatist Crisis]][^FF86-5] in [[22 BBY - Legends|22 BBY]]. That [[Standard year - Legends|year]],[^Dates-6] [[Horox Ryyder - Legends|Horox Ryyder]], Gravlex Med's [[Senator - Legends|senator]] in the [[Galactic Senate - Legends|Galactic Senate]] of the [[Galactic Republic - Legends|Galactic Republic]], stepped down from his position. Entrusting fresh talent to contuinue his work, Ryyder appointed Howler and Kuna to succeed him during a gathering at his family compound on the planet. The two were to begin their duties—among them continuing Ryyder's campaign against the [[Military Creation Act - Legends|Military Creation Act]]—nine [[Standard day - Legends|days]] later. The [[HoloNet News CoCo District Edition|CoCo District edition]] of [[HoloNet News - Legends|HoloNet News]] reported on the appointment on the [[Great ReSynchronization|date]] 13:3:21.[^HN-Ryyder-4]
+Zo Howler was an [[Anx - Legends|Anx]] [[Homeworld - Legends|hailing]] from [[Gravlex Med - Legends|Gravlex Med]],[^CSWE-1] a [[Planet - Legends|planet]][^FF86-5] in the [[Mid Rim - Legends|Mid Rim's]][^HN-Loyalist-3] [[Raioballo sector - Legends|Raioballo sector]].[^FF86-5] He was at one point the [[President - Legends|president]] of his homeworld, serving alongside his Secondary [[Fo Kuna]],[^HN-Ryyder-4] but no longer held the position[^HN-Ryyder-4] during the [[Separatist Crisis - Legends|Separatist Crisis]][^FF86-5] in [[22 BBY - Legends|22 BBY]]. That [[Standard year - Legends|year]],[^Dates-6] [[Horox Ryyder - Legends|Horox Ryyder]], Gravlex Med's [[Senator - Legends|senator]] in the [[Galactic Senate - Legends|Galactic Senate]] of the [[Galactic Republic - Legends|Galactic Republic]], stepped down from his position. Entrusting fresh talent to contuinue his work, Ryyder appointed Howler and Kuna to succeed him during a gathering at his family compound on the planet. The two were to begin their duties—among them continuing Ryyder's campaign against the [[Military Creation Act - Legends|Military Creation Act]]—nine [[Standard day - Legends|days]] later. On the [[Great ReSynchronization|date]] 13:3:21, the [[HoloNet News CoCo District Edition|CoCo District edition]] of [[HoloNet News - Legends|HoloNet News]] reported on the appointment in "Senator Horox Ryyder Retires," a story in the [[HoloNet News Vol. 531 48|fourty-eighth issue]] of its [[HoloNet News Vol. 531|531st volume]].[^HN-Ryyder-4]
 
-Seven days after Ryyder's gathering, [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] created the [[Loyalist Committee - Legends|Loyalist Committee]], of which Howler—now acting senator of[^HN-Loyalist-3] the Raioballo sector[^FF86-5]—was a member. The committee's purpose was to assist in upcoming negotiations with the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]. The CoCo District edition of HoloNet News reported on the creation and Howler's involvement in the group that day.[^HN-Loyalist-3]
+Seven days after Ryyder's gathering, [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] created the [[Loyalist Committee - Legends|Loyalist Committee]], of which Howler—now acting senator of[^HN-Loyalist-3] the Raioballo sector[^FF86-5]—was a member. The committee's purpose was to assist in upcoming negotiations with the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]. The CoCo District edition of HoloNet News reported on the creation and Howler's involvement in the group that day in the story "Palpatine forms Loyalist Committee," published in its [[HoloNet News Vol. 531 49|fourty-ninth issue]].[^HN-Loyalist-3]
 
 ## Personality and traits
 

@@ -4,8 +4,8 @@ aliases:
   - "Star Tours Spaceport"
   - "Star Tours spaceport"
 source: "https://starwars.fandom.com/wiki/Tomorrowland_Starport"
-revision: 15002541
-archived: 2026-12-03
+revision: 15892316
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Star Tours]]"
@@ -99,7 +99,7 @@ Schematics of Tokyo's Tomorrowland Starport
 
 The term "Tomorrowland Starport" was only used in the queues of [[Star Tours (real-world)|*Star Tours*]] attractions in California's [[Disneyland]] and [[Tokyo Disneyland]], since they are in those parks' Tomorrowland areas, with the Tokyo version being part of an expansion called the Tomorrowland Astrozone.[^DNM-2-5] It was not used at [[Disney's Hollywood Studios]] or [[Disneyland Paris]].
 
-Though purportedly the same starport, the attraction's physical location at each park varies. Both the Hangar and Baggage Claim sections are only part of the queue and offloading areas at Tokyo Disneyland. Before entering the Maintenance Bay area, visitors of the Disneyland ride in California pass by a security booth occupied by a Mon Calamari. At that same park, the [PeopleMover](https://en.wikipedia.org/wiki/PeopleMover) ride that took guests on a tour around Tomorrowland included a segment that drove through the ride building with a view of the queue, until that ride closed in [[1995]]. An announcement by C-3PO on that ride used the term Tomorrowland "Spaceport" instead of "Starport."[^PeopleMover-6]
+Though purportedly the same starport, the attraction's physical location at each park varies. Both the Hangar and Baggage Claim sections are only part of the queue and offloading areas at Tokyo Disneyland. Before entering the Maintenance Bay area, visitors of the Disneyland ride in California pass by a security booth occupied by a Mon Calamari. At that same park, the [PeopleMover](https://en.wikipedia.org/wiki/PeopleMover) ride that took guests on a tour around Tomorrowland included a segment that drove through the ride building with a view of the queue, until that ride closed in [[1995]]. An announcement by C-3PO on that ride used the term Tomorrowland "Spaceport" instead of "Starport."[^PeopleMover-6] The exterior of the ride buildings vary at every park.[^SWI-104-7]
 
 ## Appearances
 
@@ -129,6 +129,7 @@ Though purportedly the same starport, the attraction's physical location at each
 [^Complete-Guide-4]: *[[Complete Guide to Star Tours]]*
 [^DNM-2-5]: "Crafting a Cast of Characters: The Art of Sculpture at Imagineering". *Disney News Magazine*, vol. 28, no. 2, Spring 1993. ([web archive](https://archive.org/details/DisneyNewsMagazine_Vol28.2_1993.Spring/mode/2up))
 [^PeopleMover-6]: [DISNEYLAND PEOPLEMOVER 1989](https://www.youtube.com/watch?v=uEpHsJCjNXg) on the [Douglas Moore](https://www.youtube.com/UCUbL1rNWyuWqGJ01hFun7fg) [YouTube channel](https://www.youtube.com/UCUbL1rNWyuWqGJ01hFun7fg) ([backup link](https://web.archive.org/web/20181211040947/https://www.youtube.com/watch?v=uEpHsJCjNXg))
+[^SWI-104-7]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Star Tours - Taking Off on a Star Tour|*Star Tours*: Taking Off on a Star Tour]]" — [[Star Wars Insider 104|*Star Wars Insider* 104]]
 
 - Related categories:
-- Tomorrowland Starport locations
+- [[Category - Tomorrowland Starport locations|Tomorrowland Starport locations]]

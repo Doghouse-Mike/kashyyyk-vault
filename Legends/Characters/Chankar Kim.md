@@ -1,8 +1,8 @@
 ---
 title: "Chankar Kim"
 source: "https://starwars.fandom.com/wiki/Chankar_Kim"
-revision: 15405348
-archived: 2026-12-02
+revision: 15890118
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -73,6 +73,7 @@ Chankar Kim was first mentioned in *[[Yoda - Dark Rendezvous|Yoda: Dark Rendezvo
 ## Sources
 
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 
 ## Notes and references
 

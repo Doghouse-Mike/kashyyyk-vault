@@ -7,8 +7,8 @@ aliases:
   - "Comm array receiver"
   - "Communication relay"
 source: "https://starwars.fandom.com/wiki/Communications_array/Legends"
-revision: 15873125
-archived: 2026-12-02
+revision: 15886135
+archived: 2026-12-21
 categories:
   - "[[Category - Communications]]"
   - "[[Category - Legends articles]]"
@@ -68,6 +68,9 @@ In combat, ground-based communications arrays were capable of transmitting all r
 - *[[The Far Orbit Project]]*
 - *[[Star Wars - Incredible Cross-Sections|Star Wars: Incredible Cross-Sections]]*
 - *[[Hideouts & Strongholds]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
 - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

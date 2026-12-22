@@ -1,15 +1,26 @@
 ---
 title: "Category:Amphibians"
+aliases:
+  - "Category:Amphibians"
+source: "https://starwars.fandom.com/wiki/Category:Amphibians"
+revision: 12331656
+archived: 2026-12-21
+categories:
+  - "[[Category - Vertebrates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Amphibian|Amphibians]]. As with all creature categories, it includes only *species*, not individual creatures.
 
-# Amphibians
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Amphibien)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9B%E1%83%A4%E1%83%98%E1%83%91%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Amfibikler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (68)
+## Pages in this category (71)
 
 - [[Amphibious wolf]]
 - [[Awalian newt]]
@@ -18,6 +29,9 @@ tags:
 - [[Big String]]
 - [[Blarth]]
 - [[Castilon gorg]]
+- [[Category - Frogs|Category:Frogs]]
+- [[Category - Salamanders|Category:Salamanders]]
+- [[Category - Toads|Category:Toads]]
 - [[Cavehopper]]
 - [[Chlovi cat]]
 - [[Corsit]]

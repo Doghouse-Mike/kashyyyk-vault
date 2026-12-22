@@ -1,11 +1,16 @@
 ---
 title: "Category:ComTech products"
+aliases:
+  - "Category:ComTech products"
+source: "https://starwars.fandom.com/wiki/Category:ComTech_products"
+revision: 8789199
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# ComTech products
+This category contains products manufactured by [[ComTech]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

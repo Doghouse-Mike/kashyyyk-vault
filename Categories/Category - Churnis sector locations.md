@@ -1,15 +1,23 @@
 ---
 title: "Category:Churnis sector locations"
+aliases:
+  - "Category:Churnis sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Churnis_sector_locations"
+revision: 14901716
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - New Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Churnis sector locations
+Locations in the [[Churnis sector - Legends|Churnis sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (35)
+## Pages in this category (36)
 
 - [[Alderbathe Monastery]]
 - [[Alderbathe system]]
@@ -18,6 +26,7 @@ tags:
 - [[Ansion system - Legends|Ansion system/Legends]]
 - [[Bardelberan 7]]
 - [[Bardelberan system]]
+- [[Category - Ansion system locations|Category:Ansion system locations]]
 - [[Dbari system]]
 - [[Dbari system - Legends|Dbari system/Legends]]
 - [[Gilatter]]

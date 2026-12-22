@@ -1,11 +1,18 @@
 ---
 title: "Category:Poln Major locations"
+aliases:
+  - "Category:Poln Major locations"
+source: "https://starwars.fandom.com/wiki/Category:Poln_Major_locations"
+revision: 15139163
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Poln system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Poln Major locations
+Locations on [[Poln Major]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

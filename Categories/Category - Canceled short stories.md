@@ -1,11 +1,18 @@
 ---
 title: "Category:Canceled short stories"
+aliases:
+  - "Category:Canceled short stories"
+source: "https://starwars.fandom.com/wiki/Category:Canceled_short_stories"
+revision: 13122236
+archived: 2026-12-21
+categories:
+  - "[[Category - Canceled content]]"
+  - "[[Category - Short stories]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Canceled short stories
+Canceled short stories.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,28 @@
 ---
 title: "Category:Canon media"
+aliases:
+  - "Category:Canon media"
+source: "https://starwars.fandom.com/wiki/Category:Canon_media"
+revision: 15594216
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars media by canonicity]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Canon media.
 
-# Canon media
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Medios_Canon)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E6%AD%A3%E5%8F%B2%E3%81%AE%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kanon_medya)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,063)
+## Pages in this category (6,081)
 
 - [[1.4 FD Laser Cannon Team Unit Expansion]]
 - [[10 Star Wars Greatest Tabletop Games]]
@@ -245,6 +258,7 @@ tags:
 - [[Ahsoka 8]]
 - [[Ahsoka Season 1]]
 - [[Ahsoka Season 2]]
+- [[Ahsoka Season 2 - A Special Look|Ahsoka Season 2: A Special Look]]
 - [[Ahsoka So Far]]
 - [[Ahsoka Tano Ally Pack]]
 - [[Ahsoka Tano and Other Users of the Force]]
@@ -572,6 +586,17 @@ tags:
 - [[Cat and Mouse]]
 - [[Catalyst - A Rogue One Novel|Catalyst: A Rogue One Novel]]
 - [[Catalyst - A Rogue One Novel (audiobook)|Catalyst: A Rogue One Novel (audiobook)]]
+- [[Category - Canon adaptations of other works|Category:Canon adaptations of other works]]
+- [[Category - Canon audio dramas|Category:Canon audio dramas]]
+- [[Category - Canon books|Category:Canon books]]
+- [[Category - Canon comic media|Category:Canon comic media]]
+- [[Category - Canon eBooks|Category:Canon eBooks]]
+- [[Category - Canon films|Category:Canon films]]
+- [[Category - Canon games|Category:Canon games]]
+- [[Category - Canon reference works|Category:Canon reference works]]
+- [[Category - Canon short stories|Category:Canon short stories]]
+- [[Category - Canon television media|Category:Canon television media]]
+- [[Category - Canon toy lines|Category:Canon toy lines]]
 - [[Cavan Scott's Wild Adventure]]
 - [[Celebrate the Love]]
 - [[Certified Guild Squad Pack]]
@@ -999,17 +1024,5 @@ tags:
 - [[Doctor Aphra (2016) 9]]
 - [[Doctor Aphra (2020) 1]]
 - [[Doctor Aphra (2020) 10]]
-- [[Doctor Aphra (2020) 11]]
-- [[Doctor Aphra (2020) 12]]
-- [[Doctor Aphra (2020) 13]]
-- [[Doctor Aphra (2020) 14]]
-- [[Doctor Aphra (2020) 15]]
-- [[Doctor Aphra (2020) 16]]
-- [[Doctor Aphra (2020) 17]]
-- [[Doctor Aphra (2020) 18]]
-- [[Doctor Aphra (2020) 19]]
-- [[Doctor Aphra (2020) 2]]
-- [[Doctor Aphra (2020) 20]]
-- [[Doctor Aphra (2020) 21]]
 
-*…and 5,063 more — see this note's backlinks.*
+*…and 5,081 more — see this note's backlinks.*

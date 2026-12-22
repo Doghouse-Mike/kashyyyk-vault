@@ -1,11 +1,18 @@
 ---
 title: "Category:Roxuli locations"
+aliases:
+  - "Category:Roxuli locations"
+source: "https://starwars.fandom.com/wiki/Category:Roxuli_locations"
+revision: 15148227
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Roxuli locations
+This category is for locations on [[Roxuli]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

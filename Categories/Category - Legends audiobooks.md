@@ -1,21 +1,42 @@
 ---
 title: "Category:Legends audiobooks"
+aliases:
+  - "Category:Legends audiobooks"
+source: "https://starwars.fandom.com/wiki/Category:Legends_audiobooks"
+revision: 12388601
+archived: 2026-12-22
+categories:
+  - "[[Category - Audiobooks]]"
+  - "[[Category - Legends books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Star Wars Legends|*Star Wars* Legends]] audiobooks
 
-# Legends audiobooks
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%94%E1%83%92%E1%83%94%E1%83%9C%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A3%E1%83%93%E1%83%98%E1%83%9D%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Legends_sesli_kitaplar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (91)
+## Pages in this category (100)
 
 - [[A New Hope - The Life of Luke Skywalker (audiobook)|A New Hope: The Life of Luke Skywalker (audiobook)]]
 - [[Allegiance (audiobook)]]
 - [[Ambush at Corellia (abridged audiobook)]]
 - [[Assault at Selonia (abridged audiobook)]]
 - [[Before the Storm (abridged audiobook)]]
+- [[Category - Clone Wars audiobooks|Category:Clone Wars audiobooks]]
+- [[Category - Legends audiobook collections|Category:Legends audiobook collections]]
+- [[Category - Old Republic audiobooks|Category:Old Republic audiobooks]]
+- [[Category - Star Wars - Fate of the Jedi audiobooks|Category:Star Wars: Fate of the Jedi audiobooks]]
+- [[Category - Star Wars - Jedi Quest audiobooks|Category:Star Wars: Jedi Quest audiobooks]]
+- [[Category - Star Wars - Legacy of the Force audiobooks|Category:Star Wars: Legacy of the Force audiobooks]]
+- [[Category - Star Wars - The New Jedi Order audiobooks|Category:Star Wars: The New Jedi Order audiobooks]]
+- [[Category - Star Wars - X-Wing audiobooks|Category:Star Wars: X-Wing audiobooks]]
+- [[Category - The Essential Legends Collection audiobooks|Category:The Essential Legends Collection audiobooks]]
 - [[Champions of the Force (abridged audiobook)]]
 - [[Children of the Jedi (abridged audiobook)]]
 - [[Cloak of Deception (abridged audiobook)]]

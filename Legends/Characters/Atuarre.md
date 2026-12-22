@@ -1,8 +1,8 @@
 ---
 title: "Atuarre"
 source: "https://starwars.fandom.com/wiki/Atuarre"
-revision: 15794711
-archived: 2026-12-02
+revision: 15894506
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -35,7 +35,7 @@ tags:
 > ―Atuarre, to Han Solo
 >
 
-**Atuarre** ((pronounced /[ɑtʊ'ɑreɪ](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/))[^A-Guide-to-the-Star-Wars-Universe-1-Atuarre--4] was a [[Gender - Legends|female]] [[Trianii - Legends|Trianii]] who served in the elite [[Trianii Rangers]] during the era of the [[Galactic Civil War - Legends|Galactic Civil War]]. Atuarre joined the elite law enforcement squad after [[Marriage - Legends|marrying]] a Ranger, [[Keeheen]], with whom she had a cub, [[Pakka]]. Although she had a sheltered, higher-class upbringing, Atuarre took quickly to the life of a Ranger, which eventually took her and her mate to a posting on the Trianii frontier [[Planet - Legends|world]] of [[Fibuli]]. Her life changed significantly when the [[Corporate Sector Authority - Legends|Corporate Sector Authority]] violently [[Annexation of Fibuli|annexed]] Fibuli around [[2 BBY - Legends|2 BBY]]: the Authority captured and [[Prison - Legends|imprisoned]] Keeheen and Pakka, and while Atuarre managed to rescue her cub, he was so traumatized that he was unable to speak.
+**Atuarre** was a [[Gender - Legends|female]] [[Trianii - Legends|Trianii]] who served in the elite [[Trianii Rangers]] during the era of the [[Galactic Civil War - Legends|Galactic Civil War]]. Atuarre joined the elite law enforcement squad after [[Marriage - Legends|marrying]] a Ranger, [[Keeheen]], with whom she had a cub, [[Pakka]]. Although she had a sheltered, higher-class upbringing, Atuarre took quickly to the life of a Ranger, which eventually took her and her mate to a posting on the Trianii frontier [[Planet - Legends|world]] of [[Fibuli]]. Her life changed significantly when the [[Corporate Sector Authority - Legends|Corporate Sector Authority]] violently [[Annexation of Fibuli|annexed]] Fibuli around [[2 BBY - Legends|2 BBY]]: the Authority captured and [[Prison - Legends|imprisoned]] Keeheen and Pakka, and while Atuarre managed to rescue her cub, he was so traumatized that he was unable to speak.
 
 As she searched for Keeheen, Atuarre linked up with [[Rekkon]], an academic leading a group of concerned citizens who were also looking for family members kidnapped by the CSA. In the coming months, Atuarre was part of a crew who infiltrated a [[Authority Data Center]] on [[Orron III]], and with the help of notorious [[Smuggler - Legends|smugglers]] [[Han Solo - Legends|Han Solo]] and [[Chewbacca - Legends|Chewbacca]], they managed to uncover the location of the prisoners: [[Stars' End - Legends|Stars' End]], a secret prison on [[Mytus VII - Legends|Mytus VII]]. Atuarre and Pakka subsequently joined Solo and Chewbacca in breaking into Stars' End and [[Liberation of Stars' End|freeing]] those held within, and ultimately reunited with Keeheen.
 
@@ -93,11 +93,11 @@ Atuarre with Han Solo and Pakka.
 
 Haughty in her youth,[^css-1] Atuarre grew into a devoted mate and mother, Atuarre was willing to take great risks to protect her family, and carried with her no fear of death as she openly resisted the Corporate Sector Authority.[^starsend-2] It was a radical change from her youth: the Trianii grew up in an upper-class family, in a life of comfort, and was initially amused by the seriousness of the Rangers. However, after falling in love with Keeheen, her life took a completely different direction. Although never comfortable with a blaster, Atuarre took quickly to her training, and found that she had the inner desire for justice that was required for all Rangers. She even forwent her initial misgivings about living on a frontier world like Fibuli, joining Keeheen in patrolling the planet. But after her mate and cub were kidnapped by the Corporate Sector Authority, Atuarre became consumed by vengeance, and fully intended to either save her family or die trying.[^css-1]
 
-During her time searching for her mate, Atuarre kept her circle of trust small: while she was initially leery of Han Solo, she soon grew to respect the smuggler during their adventure in the Corporate Sector. Atuarre's training as a Trianii Ranger served her well throughout the ordeal, not only in terms of her fighting skills but in her discipline and ability to stay cool in stressful situations. The Trianii also proved to be a talented freighter [[Pilot - Legends|pilot]] while at Stars' End. Standing about a head shorter than Han Solo—[^starsend-2]who himself stood about 1.8 [[Meter - Legends|meters]] tall—[^hanheight-5] Atuarre was a slim, athletic Trianii with a light, cream-colored pelt characterized by a striped pattern on her back. Like most of her species, Atuarre typically wore no clothes outside of a utility belt around her waist.[^starsend-2]
+During her time searching for her mate, Atuarre kept her circle of trust small: while she was initially leery of Han Solo, she soon grew to respect the smuggler during their adventure in the Corporate Sector. Atuarre's training as a Trianii Ranger served her well throughout the ordeal, not only in terms of her fighting skills but in her discipline and ability to stay cool in stressful situations. The Trianii also proved to be a talented freighter [[Pilot - Legends|pilot]] while at Stars' End. Standing about a head shorter than Han Solo—[^starsend-2]who himself stood about 1.8 [[Meter - Legends|meters]] tall—[^hanheight-4] Atuarre was a slim, athletic Trianii with a light, cream-colored pelt characterized by a striped pattern on her back. Like most of her species, Atuarre typically wore no clothes outside of a utility belt around her waist.[^starsend-2]
 
 ## Behind the scenes
 
-Atuarre first appeared in the novel *[[Han Solo at Stars' End]]*, written by [[Brian Daley]] and released in [[1979]],[^starsend-2] and was pictured in the story's [[Han Solo at Stars' End (comic strip)|comic adaptation]], where she was illustrated by [[Alfredo Alcala]].[^comic-6] Atuarre's entry in *[[The Complete Star Wars Encyclopedia]]*,[^cswe-7] and her entry in the original *[[Star Wars]]* [[Databank (original)|Databank]], incorrectly identify her as an apprentice agronomist,[^db-8] which was only her cover during her group's infiltration of Orron III.[^starsend-2]
+Atuarre first appeared in the novel *[[Han Solo at Stars' End]]*, written by [[Brian Daley]] and released in [[1979]],[^starsend-2] and was pictured in the story's [[Han Solo at Stars' End (comic strip)|comic adaptation]], where she was illustrated by [[Alfredo Alcala]].[^comic-5] Atuarre's entry in *[[The Complete Star Wars Encyclopedia]]*,[^cswe-6] and her entry in the original *[[Star Wars]]* [[Databank (original)|Databank]], incorrectly identify her as an apprentice agronomist,[^db-7] which was only her cover during her group's infiltration of Orron III.[^starsend-2]
 
 ## Appearances
 
@@ -122,11 +122,10 @@ Atuarre first appeared in the novel *[[Han Solo at Stars' End]]*, written by [[B
 [^css-1]: *[[Han Solo and the Corporate Sector Sourcebook]]*
 [^starsend-2]: *[[Han Solo at Stars' End]]*
 [^CSWE-Atuarre-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 47 ("Atuarre")
-[^A-Guide-to-the-Star-Wars-Universe-1-Atuarre--4]: "Atuarre," [[A Guide to the Star Wars Universe|*A Guide to the Star Wars Universe, First Edition*]]
-[^hanheight-5]:  [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct)
-[^comic-6]: [[Han Solo at Stars' End (comic strip)|*Han Solo at Stars' End* comic]]
-[^cswe-7]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 47 ("Atuarre")
-[^db-8]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Atuarre](https://web.archive.org/web/20101126071814/http://starwars.com/databank/character/atuarre/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/atuarre/index.html) is defunct)
+[^hanheight-4]: [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct)
+[^comic-5]: [[Han Solo at Stars' End (comic strip)|*Han Solo at Stars' End* comic]]
+[^cswe-6]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 47 ("Atuarre")
+[^db-7]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Atuarre](https://web.archive.org/web/20101126071814/http://starwars.com/databank/character/atuarre/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/atuarre/index.html) is defunct)
 
 In other languages
 

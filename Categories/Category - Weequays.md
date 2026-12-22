@@ -1,11 +1,30 @@
 ---
 title: "Category:Weequays"
+aliases:
+  - "Category:Weequays"
+source: "https://starwars.fandom.com/wiki/Category:Weequays"
+revision: 11953376
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Weequay culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Weequay - Legends|Weequay]] species.
 
-# Weequays
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Weequayov%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Weequays)
+- [español](https://starwars.fandom.com/es/wiki/Weequay)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Weequay)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%98%E1%83%99%E1%83%A3%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Weequay)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%82%A6%E3%82%A7%E3%82%A4)
+- [polski](https://www.ossus.pl/biblioteka/Weequayowie)
+- [português](https://starwars.fandom.com/pt/wiki/Weequay)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

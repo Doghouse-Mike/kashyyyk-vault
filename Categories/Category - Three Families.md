@@ -1,11 +1,16 @@
 ---
 title: "Category:Three Families"
+aliases:
+  - "Category:Three Families"
+source: "https://starwars.fandom.com/wiki/Category:Three_Families"
+revision: 6469572
+archived: 2026-12-22
+categories:
+  - "[[Category - Hutts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Three Families
+Lists the [[Hutt - Legends|Hutts]] of the [[Three Families]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

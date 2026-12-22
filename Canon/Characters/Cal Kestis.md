@@ -5,8 +5,8 @@ aliases:
   - "Cal Ketsis"
   - "Kal Cestis"
 source: "https://starwars.fandom.com/wiki/Cal_Kestis"
-revision: 15868909
-archived: 2026-12-02
+revision: 15901830
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -478,6 +478,13 @@ As the *Stinger Mantis* arrived in the [[Koboh system]], Cal observed a [[Koboh 
 
 #### The Bedlam Raiders
 
+![Kestis faced multiple attacks from the Bedlam Raiders.|300](https://static.wikia.nocookie.net/starwars/images/6/6c/ShienFlurry-LotFArtFeature.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Kestis faced multiple attacks from the Bedlam Raiders.
+
+Kestis faced multiple attacks from the Bedlam Raiders.
+
 The Gorge had been claimed by a paramilitary group known as the [[Bedlam Raiders]]. Well-organized, dedicated, and supported by an army of [[Battle droid|battle droids]] recovered from the wreck of a [[Clone Wars]]-era [[Lucrehulk-class battleship|Lucrehulk battleship]], the Raiders were the dominant power on the planet, strong enough to keep even the Empire at bay. Journeying through the Gorge, Cal first encountered the Raiders when one of their number ordered his [[B1-series battle droid|B-1 battle droids]] to seize the wreck of the *Mantis* and kill any survivors. While traversing the Gorge, Cal fended off several attacks from the raiders and their droids and witnessed how the raiders terrorized and exploited the local population of [[Priorite|priorite]] prospectors.[^Jedi-Survivor-6]
 
 Exiting the Gorge, Cal was approached by a local hunter and animal tamer, [[Mosey Cimmaron]]. Cal said he was searching for Dritus, and Mosey confirmed that she knew him, stating he owned [[Pyloon's Saloon]] in the nearby town of [[Rambler's Reach Valley|Rambler's Reach]]. Arriving at the saloon, Cal witnessed a local civilian, [[Turgle]], being violently assaulted by the Bedlam Raider [[Zeik]]. Cal demanded that Zeik leave Turgle alone, but the leader of the Bedlam Raiders, [[Rayvis]], approached and stated the Raiders could not do this. Rayvis declared that Turgle had sold the Raiders an ancient relic, a "key" that the Raiders had long been searching for, only for the artifact to be fake. Turgle begged for mercy, claiming to be unaware of the forgery; Rayvis said he believed Turgle, but could not tolerate such mistakes, ordering Zeik to kill Turgle. Cal intervened with a [[Force push]], saving Turgle but revealing his nature as a Jedi to the Raiders. Rayvis ordered Zeik to kill Cal, but Cal instead slew Zeik. Rayvis expressed joy at seeing a Jedi in action after so many years, and offered to withdraw peacefully if Cal backed down from further fighting. Cal accepted, and Rayvis left the town as agreed. A grateful Turgle then introduced Cal to [[Doma Dendra]], an influential local business owner who acted as a *de facto* [[Mayor|mayor]] for Rambler's Reach. Doma thanked Cal for intervening, and promised to keep his Jedi nature a secret.[^Jedi-Survivor-6]
@@ -489,6 +496,13 @@ Cal was greeted inside the Saloon by an overjoyed Dritus, who asked Cal to rest 
 Landing deep within the cave network, Cal found a crumbling structure. Recognizing the architecture and technology as being of [[High Republic Era|High Republic]] vintage, Cal decided to explore the ruin. Inside, he found a stuck, deactivated droid clutching a [[Republic tuner device|device]] identical to the fake "key" Turgle had given the Raiders. Touching the device, Cal witnessed a memory via psychometry of the droid holding it. Two centuries earlier, the droid, [[ZN-A4]] or "Zee", was with High Republic Jedi [[Santari Khri]] as [[Shattered Moon|Koboh's moon]] exploded above. Khri wiped the droid's memory of the route to a "[[Tanalorr]]" under orders from the [[Jedi Council]]. She then asked Zee to use the device, called a [[Republic tuner device|tuner]], to travel underground and retrieve the "key to Tanalorr" from the nearby [[Forest Array]].[^Jedi-Survivor-6]
 
 Zee awakened from sleep mode, and Cal freed her from the piece of machinery she was stuck under. Returning to the Pyloon's Saloon, Cal found Dritus and the newly arrived Bode Akuna, who had followed the locator beacon given to him on Coruscant. Zee told the three of her mission to find the key to Tanalorr, a planet she called "a bastion of the Order's light on the Galactic frontier". Dritus recognized the name of the world from an old legend about a hidden planet filled with treasure. Acknowledging that her age made her unable to complete her mission, Zee asked Cal to [[Mission to the Forest Array|retrieve]] the "key" from the Forest Array, to which Cal agreed.[^Jedi-Survivor-6]
+
+![Kestis discovers Dagan Gera locked in statis.|300](https://static.wikia.nocookie.net/starwars/images/5/5c/CalKestis-LoS.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Kestis discovers Dagan Gera locked in statis.
+
+Kestis discovers Dagan Gera locked in statis.
 
 Traveling to the Array, Cal found it occupied by a small Imperial force, made up of several stormtroopers, several scout troopers, And a trooper armed with a [[Z-6 rotary blaster cannon|Z-6 rotary cannon]]. Kestis found the array flooded with a toxic substance, [[Koboh Matter|Koboh matter]]. Fighting the Imperials and navigating the noxious hazard, Cal discovered a [[Bacta|bacta]] chamber containing a man in [[Stasis chamber|stasis]]. Touching the chamber, Cal experienced memories of the trapped individual, a Jedi named [[Dagan Gera]]. Gera had explored the planet of Tanalorr with Santari Khri, with whom he shared a close bond. Tanalorr was a beautiful world, strong in the Force, and Gera wished to establish a Jedi temple there. Khri and Gera petitioned the Jedi Council to visit the planet and examine its potential. Because the planet was located in the [[Koboh Abyss]], an almost unnavigable nebula that blocked communications, the Council would need to visit in person. During the Council's examination, Gera became frustrated with their slow pace of deliberation, but the planet was soon attacked by a [[Nihil]] fleet. Gera held off the invaders as Khri warned the Council.[^Jedi-Survivor-6]
 

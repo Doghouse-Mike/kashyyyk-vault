@@ -1,8 +1,8 @@
 ---
 title: "Quadpaw"
 source: "https://starwars.fandom.com/wiki/Quadpaw"
-revision: 15716752
-archived: 2026-12-02
+revision: 15895007
+archived: 2026-12-21
 categories:
   - "[[Category - Aldhani rebel infiltration team members]]"
   - "[[Category - Canon articles]]"
@@ -163,5 +163,6 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Quadpaw)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9D%E1%83%97%E1%83%AE%E1%83%97%E1%83%90%E1%83%97%E1%83%90)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Quadpaw)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AF%E3%83%AF%E3%83%83%E3%83%89%E3%83%9D%E3%83%BC)
 - [polski](https://www.ossus.pl/biblioteka/Quadpaw)

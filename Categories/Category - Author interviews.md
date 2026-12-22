@@ -1,11 +1,18 @@
 ---
 title: "Category:Author interviews"
+aliases:
+  - "Category:Author interviews"
+source: "https://starwars.fandom.com/wiki/Category:Author_interviews"
+revision: 15552695
+archived: 2026-12-21
+categories:
+  - "[[Category - Interviews]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Author interviews
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%AC%E1%83%94%E1%83%A0%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%95%E1%83%98%E1%83%A3%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

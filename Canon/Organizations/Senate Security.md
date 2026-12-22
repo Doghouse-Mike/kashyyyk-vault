@@ -3,8 +3,8 @@ title: "Senate Security"
 aliases:
   - "Senate Police"
 source: "https://starwars.fandom.com/wiki/Senate_Security"
-revision: 15818797
-archived: 2026-12-03
+revision: 15906360
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire law enforcement agencies]]"
@@ -50,4 +50,5 @@ tags:
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/S%C3%A9curit%C3%A9_du_S%C3%A9nat)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%94%E1%83%9C%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%93%E1%83%90%E1%83%AA%E1%83%95%E1%83%90)

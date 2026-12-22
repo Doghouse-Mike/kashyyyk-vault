@@ -1,8 +1,8 @@
 ---
 title: "Ejro"
 source: "https://starwars.fandom.com/wiki/Ejro"
-revision: 13354939
-archived: 2026-12-02
+revision: 15889292
+archived: 2026-12-21
 categories:
   - "[[Category - Arms dealers]]"
   - "[[Category - Hutts]]"

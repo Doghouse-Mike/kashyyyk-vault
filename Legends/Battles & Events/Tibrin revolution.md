@@ -1,8 +1,8 @@
 ---
 title: "Tibrin revolution"
 source: "https://starwars.fandom.com/wiki/Tibrin_revolution"
-revision: 15517099
-archived: 2026-12-03
+revision: 15895220
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Tibrin]]"
   - "[[Category - Events during the Clone Wars]]"

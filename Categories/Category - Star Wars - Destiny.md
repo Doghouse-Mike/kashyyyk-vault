@@ -1,11 +1,22 @@
 ---
 title: "Category:Star Wars: Destiny"
+aliases:
+  - "Category:Star Wars: Destiny"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Destiny"
+revision: 12628532
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon card games]]"
+  - "[[Category - Fantasy Flight Games products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Star Wars - Destiny|*Star Wars*: Destiny]]
 
-# Star Wars: Destiny
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars:_Destiny)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

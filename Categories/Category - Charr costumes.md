@@ -1,11 +1,16 @@
 ---
 title: "Category:Charr costumes"
+aliases:
+  - "Category:Charr costumes"
+source: "https://starwars.fandom.com/wiki/Category:Charr_costumes"
+revision: 15137021
+archived: 2026-12-21
+categories:
+  - "[[Category - Hunters of the Outer Rim costumes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Charr costumes
+This category is for [[Clothing|costumes]] worn by [[Charr]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

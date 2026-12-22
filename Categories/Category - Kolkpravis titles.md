@@ -1,11 +1,17 @@
 ---
 title: "Category:Kolkpravis titles"
+aliases:
+  - "Category:Kolkpravis titles"
+source: "https://starwars.fandom.com/wiki/Category:Kolkpravis_titles"
+revision: 12368734
+archived: 2026-12-22
+categories:
+  - "[[Category - Titles by affiliation]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kolkpravis titles
+This category is for [[Kolkpravis|kolkpravis]] titles.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

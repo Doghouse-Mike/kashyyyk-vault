@@ -1,11 +1,17 @@
 ---
 title: "Category:Droid models of the New Republic"
+aliases:
+  - "Category:Droid models of the New Republic"
+source: "https://starwars.fandom.com/wiki/Category:Droid_models_of_the_New_Republic"
+revision: 14126548
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid models by affiliation]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid models of the New Republic
+Droid models used in an official capacity by the [[New Republic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -40,7 +46,7 @@ tags:
 - [[R2-series astromech droid - Legends|R2-series astromech droid/Legends]]
 - [[R2-Series5 astromech droid]]
 - [[R3-series astromech droid - Legends|R3-series astromech droid/Legends]]
-- [[R4 astromech droid]]
+- [[R4-series astromech droid]]
 - [[R5 series astromech droid]]
 - [[R5-series astromech droid]]
 - [[R6 astromech droid]]

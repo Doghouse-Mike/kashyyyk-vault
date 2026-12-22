@@ -3,8 +3,8 @@ title: "Astri Oddo"
 aliases:
   - "Astri Oddo Divinian"
 source: "https://starwars.fandom.com/wiki/Astri_Oddo"
-revision: 15274335
-archived: 2026-12-02
+revision: 15889972
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Coruscanti]]"
@@ -85,7 +85,7 @@ Astri was killed along with Clive and Trever in their attempt to destroy an Impe
 
 - [[The Official Star Wars Fact File 54|*The Official Star Wars Fact File* 54]] COR 23-26: Coruscant – Dex's Diner
 - *[[Coruscant and the Core Worlds]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]]
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Coruscant – Dex's Diner]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

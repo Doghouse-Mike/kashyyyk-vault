@@ -3,13 +3,14 @@ title: "Spider (Clone Captain)"
 aliases:
   - "CT-1123"
 source: "https://starwars.fandom.com/wiki/Spider_(Clone_Captain)"
-revision: 15727288
-archived: 2026-12-03
+revision: 15901219
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone trooper captains]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
+  - "[[Category - Officers of Spider's company]]"
 homeworld:
   - "[[Kamino]]"
 continuity: "Canon"

@@ -1,8 +1,8 @@
 ---
 title: "J'ber P'Tel"
 source: "https://starwars.fandom.com/wiki/J'ber_P'Tel"
-revision: 13925885
-archived: 2026-12-02
+revision: 15896792
+archived: 2026-12-21
 categories:
   - "[[Category - Gorothite j'bers]]"
   - "[[Category - Legends articles]]"

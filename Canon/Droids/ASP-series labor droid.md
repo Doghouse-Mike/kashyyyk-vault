@@ -6,8 +6,8 @@ aliases:
   - "ASP general purpose droid"
   - "ASP-Series Droid"
 source: "https://starwars.fandom.com/wiki/ASP-series_labor_droid"
-revision: 15885277
-archived: 2026-12-02
+revision: 15887238
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid lines]]"
@@ -48,7 +48,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | • [[Galactic Republic]][^Deception-3]<br>• [[Confederacy of Independent Systems]][^A-Necessary-Bond-4]<br>• [[Galactic Empire]][^Hare-Brained-Heist-5]<br>• [[Second Revelation]][^The-Book-of-Ajax-6]<br>• [[Visler Korda's faction]][^Hare-Brained-Heist-5] |
 
-The **ASP-series labor droid**, also known as the **ASP general-purpose droid** or simply the **ASP droid**, was a series of [[Labor droid|labor droids]] manufactured by [[Industrial Automaton]] and used to perform manual tasks throughout [[The galaxy|the galaxy]]. There were 20 different models of ASP [[Droid|droid]] available from the outset, including the [[ASP-2]], [[ASP-7 labor droid|ASP-7]], and [[ASP-19 Battle Droid|ASP-19]].
+The **ASP-series labor droid**, also known as the **ASP general-purpose droid** or simply the **ASP droid**, was a series of [[Labor droid|labor droids]] manufactured by [[Industrial Automaton]] and used to perform manual tasks throughout [[The galaxy|the galaxy]]. There were 20 different models of ASP [[Droid|droid]] available from the outset, including the [[ASP-2 droid|ASP2]], [[ASP-7 labor droid|ASP-7]], and [[ASP-19 Battle Droid|ASP-19]].
 
 An ASP droid known as [[K0-5D]] was extensively modified for [[Droid boxing|gladitorial combat]].
 
@@ -97,8 +97,7 @@ The ASP-series labor droid first appeared in *[[Star Wars - Shadows of the Empir
 ## Sources
 
 - ["Nomad Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422170015/https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide))
-
-   [K0-5D](https://web.archive.org/web/20131213081350/http://starwars.com/explore/encyclopedia/technology/ko5d) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ko5d) is defunct) (First identified as ASP general purpose droid and ASP droid)
+- [K0-5D](https://web.archive.org/web/20131213081350/http://starwars.com/explore/encyclopedia/technology/ko5d) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ko5d) is defunct) (First identified as ASP general purpose droid and ASP droid)
 - [[Star Wars - Build the Millennium Falcon 20|*Star Wars: Build the Millennium Falcon* 20]] [[Secrets of Spaceflight|Secrets of Spaceflight: Cargo Handling]] (First identified as ASP-series)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Droids Series 1](https://starwarscardtrader.fandom.com/wiki/Droids_Series_1), Card: [ASP-Series Droid](https://starwarscardtrader.fandom.com/wiki/ASP-Series_Droid_-_Droids_Series_1) (First identified as ASP-Series Droid)
 - [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
@@ -138,5 +137,5 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Droid_serii_ASP)
 
 - Related categories:
-- ASP-series labor droids
-- ASP-series models
+- [[Category - ASP-series labor droids|ASP-series labor droids]]
+- [[Category - ASP-series models|ASP-series models]]

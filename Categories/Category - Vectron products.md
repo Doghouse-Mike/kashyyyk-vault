@@ -1,11 +1,20 @@
 ---
 title: "Category:Vectron products"
+aliases:
+  - "Category:Vectron products"
+source: "https://starwars.fandom.com/wiki/Category:Vectron_products"
+revision: 7715923
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Vectron]].
 
-# Vectron products
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Produkte_von_Vectron)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

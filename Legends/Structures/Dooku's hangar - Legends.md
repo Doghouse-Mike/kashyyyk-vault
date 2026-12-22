@@ -3,8 +3,8 @@ title: "Dooku's hangar/Legends"
 aliases:
   - "Dooku's hangar/Legends"
 source: "https://starwars.fandom.com/wiki/Dooku's_hangar/Legends"
-revision: 15765156
-archived: 2026-12-02
+revision: 15900898
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems locations]]"
   - "[[Category - Docking bays]]"
@@ -72,6 +72,9 @@ After the planetary battle ended, [[Republic Intelligence - Legends|Republic Int
 - *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*
 - [[The Official Star Wars Fact File 101|*The Official Star Wars Fact File* 101]] GEO 19-20: Geonosis – Hangar
 - *[[Geonosis and the Outer Rim Worlds]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Set Piece]]" — [[Star Wars Insider 74|*Star Wars Insider* 74]]
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - [[Star Wars - The Official Starships & Vehicles Collection 34|*Star Wars: The Official Starships & Vehicles Collection* 34]]
 - *[[Star Wars - Obi-Wan Kenobi, Jedi Knight|Star Wars: Obi-Wan Kenobi, Jedi Knight]]*

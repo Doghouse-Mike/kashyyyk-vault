@@ -1,14 +1,14 @@
 ---
 title: "Herkum Bjort"
 source: "https://starwars.fandom.com/wiki/Herkum_Bjort"
-revision: 15627257
-archived: 2026-12-02
+revision: 15906258
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Individuals with unspecified pronouns]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
 continuity: "Non-canon"
 kind: "Characters"
 tags:
@@ -20,7 +20,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Coruscant Zoo\|Coruscant Intergalactic Zoo]][^Furball-1] |
 
-**Herkum Bjort** was the [[Director|director]] of the [[Coruscant Zoo|Coruscant Intergalactic Zoo]].[^Furball-1] In [[179 BBY]],[^Date-2] after two [[Acklay|Acklays]] from the zoo, [[Mr. Growls]] and [[Tkaczuk]], had disappeared, Bjort insisted to reporters from *[[The Daily Millennium]]* that they had not gone missing.[^Furball-1]
+**Herkum Bjort** was the [[Director - Legends|director]] of the [[Coruscant Zoo|Coruscant Intergalactic Zoo]].[^Furball-1] In 179 BBY,[^Date-2] after two [[Acklay - Legends|acklays]] from the zoo, [[Mr. Growls]] and [[Tkaczuk]], had disappeared, Bjort insisted to reporters from *[[The Daily Millennium]]* that they had not gone missing.[^Furball-1]
 
 ## Behind the scenes
 

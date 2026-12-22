@@ -3,8 +3,8 @@ title: "Invasion of Taris"
 aliases:
   - "Occupation of Taris"
 source: "https://starwars.fandom.com/wiki/Invasion_of_Taris"
-revision: 15771624
-archived: 2026-12-02
+revision: 15905600
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Taris]]"
   - "[[Category - Battles of the Cold War (Galactic Republic–Sith Empire)]]"
@@ -26,7 +26,7 @@ tags:
 > | Conflict | [[Cold War (Galactic Republic–Sith Empire)\|Cold War]][^TOR-DT-3] |
 > | Date | c. [[3642 BBY\|3642]]—[[3641 BBY]][^TOR-dates-4] |
 > | Place | [[Taris - Legends\|Taris]][^TOR-DT-3] |
-> | Outcome | Decisive Imperial victory[^TOR-NE-5][^TOR-THH-6] |
+> | Outcome | Imperial victory[^TOR-NE-5][^TOR-THH-6] |
 > | Battles | • Assault on Olaris[^TOR-NE-5]<br>• [[Tularan Marsh offensive]][^TOR-TBS-7]<br>• [[Destruction of the War Trust]][^TOR-Frelka-8][^TOR-Minst-9][^TOR-Durant-10][^TOR-Faraire-11] |
 
 The **invasion of Taris** occurred around the [[Standard year - Legends|year]] [[3642 BBY]], when the [[Planet - Legends|planet]] [[Taris - Legends|Taris]] was invaded by the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]]. Led by [[Darth Gravus]], the Imperial forces razed the [[Taris Resettlement Initiative|Republic restoration project]] and destroyed much of the Republic's progress.

@@ -1,11 +1,24 @@
 ---
 title: "Category:Republic Navy admirals"
+aliases:
+  - "Category:Republic Navy admirals"
+source: "https://starwars.fandom.com/wiki/Category:Republic_Navy_admirals"
+revision: 15296756
+archived: 2026-12-22
+categories:
+  - "[[Category - Admirals]]"
+  - "[[Category - Galactic Republic admirals and generals]]"
+  - "[[Category - Republic Navy officers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals having held commissions as [[Admiral - Legends|admirals]] or [[General - Legends|generals]] within the [[Republic Navy - Legends|Republic Navy]], including [[Jedi General - Legends|Jedi Generals]] who were known to command fleet actions.
 
-# Republic Navy admirals
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Almirantes_de_la_Armada_de_la_Rep%C3%BAblica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%A4%E1%83%9A%E1%83%9D%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%9B%E1%83%98%E1%83%A0%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cumhuriyet_Donanmas%C4%B1_amiralleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

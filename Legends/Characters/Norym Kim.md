@@ -1,8 +1,8 @@
 ---
 title: "Norym Kim"
 source: "https://starwars.fandom.com/wiki/Norym_Kim"
-revision: 15767939
-archived: 2026-12-02
+revision: 15893928
+archived: 2026-12-21
 categories:
   - "[[Category - Interim Ruling Council members]]"
   - "[[Category - Legends articles]]"
@@ -47,6 +47,8 @@ This plan backfired when Carivus expelled and imprisoned the nonhuman members of
 
 - [[Star Wars Handbook 2 - Crimson Empire|*Star Wars Handbook* 2: *Crimson Empire*]]
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]] (Indirect mention only)
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 In other languages

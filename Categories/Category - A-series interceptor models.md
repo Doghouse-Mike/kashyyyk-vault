@@ -1,11 +1,18 @@
 ---
 title: "Category:A-series interceptor models"
+aliases:
+  - "Category:A-series interceptor models"
+source: "https://starwars.fandom.com/wiki/Category:A-series_interceptor_models"
+revision: 15512208
+archived: 2026-12-21
+categories:
+  - "[[Category - Kuat Drive Yards products]]"
+  - "[[Category - Starfighter classes]]"
+  - "[[Category - Starship class variants and subclasses]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# A-series interceptor models
+This category is for models of [[A-series interceptors]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

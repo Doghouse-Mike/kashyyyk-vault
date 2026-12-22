@@ -1,11 +1,19 @@
 ---
 title: "Category:Starships of the Dark Empire"
+aliases:
+  - "Category:Starships of the Dark Empire"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Dark_Empire"
+revision: 14311975
+archived: 2026-12-22
+categories:
+  - "[[Category - Dark Empire]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of the Dark Empire
+This category is for [[Starship - Legends|starships]] of the [[Dark Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

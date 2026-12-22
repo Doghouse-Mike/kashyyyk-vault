@@ -3,8 +3,8 @@ title: "Trohlu"
 aliases:
   - "Alethea"
 source: "https://starwars.fandom.com/wiki/Trohlu"
-revision: 15118276
-archived: 2026-12-02
+revision: 15889747
+archived: 2026-12-21
 categories:
   - "[[Category - Aleen system locations]]"
   - "[[Category - Canon articles]]"
@@ -75,5 +75,9 @@ tags:
 [^BTM-2]: [[Star Wars - Build the Millennium Falcon 56|*Star Wars: Build the Millennium Falcon* 56]] [[Guide to the Galaxy|Guide to the Galaxy: The Dual Worlds of Aleen]]
 [^VE-3]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 
+In other languages
+
+- [polski](https://www.ossus.pl/biblioteka/Alethea)
+
 - Related categories:
-- Trohlu locations
+- [[Category - Trohlu locations|Trohlu locations]]

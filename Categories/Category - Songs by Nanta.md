@@ -1,11 +1,17 @@
 ---
 title: "Category:Songs by Nanta"
+aliases:
+  - "Category:Songs by Nanta"
+source: "https://starwars.fandom.com/wiki/Category:Songs_by_Nanta"
+revision: 13217072
+archived: 2026-12-22
+categories:
+  - "[[Category - Songs by artist]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Songs by Nanta
+This category is for songs by [[Nanta]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

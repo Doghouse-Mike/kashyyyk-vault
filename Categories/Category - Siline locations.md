@@ -1,11 +1,17 @@
 ---
 title: "Category:Siline locations"
+aliases:
+  - "Category:Siline locations"
+source: "https://starwars.fandom.com/wiki/Category:Siline_locations"
+revision: 15229917
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Siline locations
+This category is for locations on [[Siline]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Beet"
 source: "https://starwars.fandom.com/wiki/Beet"
-revision: 15637328
-archived: 2026-12-02
+revision: 15894603
+archived: 2026-12-21
 categories:
   - "[[Category - Breads]]"
   - "[[Category - Non-canon Legends articles]]"
@@ -23,7 +23,7 @@ tags:
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

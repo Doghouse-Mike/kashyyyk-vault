@@ -1,8 +1,8 @@
 ---
 title: "A'roFilter"
 source: "https://starwars.fandom.com/wiki/A'roFilter"
-revision: 14956741
-archived: 2026-12-02
+revision: 15899236
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mining companies]]"
@@ -26,10 +26,13 @@ tags:
 
 ## Behind the scenes
 
-A'roFilter was introduced by [[Captain Yossarian|Benjamin Christopher Norton Dawe]] in his [[Willrow Hood - Legends|Willrow Hood]] *[[What's The Story_|What's The Story?]]* entry. He had originally called the company **AëroFilter**, though the name was changed in editing.[^Blog-Yossarian-2-1]
+A'roFilter was introduced by [[Captain Yossarian|Benjamin Christopher Norton Dawe]] in his [[Willrow Hood - Legends|Willrow Hood]] *[[What's The Story_|What's The Story?]]* entry. He had originally called the company "AëroFilter," though the name was changed in editing.[^Blog-Yossarian-2-1]
 
 ## Sources
 
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/yossarian/2) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/2) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
@@ -40,4 +43,4 @@ A'roFilter was introduced by [[Captain Yossarian|Benjamin Christopher Norton Daw
 
 ## Notes and references
 
-[^Blog-Yossarian-2-1]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/Yossarian/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/2) is defunct)
+[^Blog-Yossarian-2-1]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/yossarian/2) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/2) is defunct)

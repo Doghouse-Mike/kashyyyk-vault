@@ -1,19 +1,32 @@
 ---
 title: "Category:Torture technology"
+aliases:
+  - "Category:Torture technology"
+source: "https://starwars.fandom.com/wiki/Category:Torture_technology"
+revision: 13616968
+archived: 2026-12-22
+categories:
+  - "[[Category - Technology by type]]"
+  - "[[Category - Torture]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Technology used for [[Torture - Legends|torture]].
 
-# Torture technology
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AC%E1%83%90%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0%C5%9Fkence_teknolojileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (52)
+## Pages in this category (53)
 
 - [[Analysis grid]]
 - [[Atmosphere modification unit]]
 - [[Brain-stem jack]]
+- [[Category - IT-O Interrogator armaments|Category:IT-O Interrogator armaments]]
 - [[Eel cage]]
 - [[Eel cage - Legends|Eel cage/Legends]]
 - [[Electric chair]]

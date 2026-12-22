@@ -3,8 +3,8 @@ title: "Jendirian Valley/Legends"
 aliases:
   - "Jendirian Valley/Legends"
 source: "https://starwars.fandom.com/wiki/Jendirian_Valley/Legends"
-revision: 15802152
-archived: 2026-12-02
+revision: 15889622
+archived: 2026-12-21
 categories:
   - "[[Category - AA-9 Coruscant freighters]]"
   - "[[Category - Legends articles]]"
@@ -62,6 +62,7 @@ A refugee family in the *Jendirian Valley*
 - [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[The New Essential Guide to Droids]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] [[Star Wars A–Z|Star Wars A–Z: AA-9 Cargo Transporter–Aqualish]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

@@ -1,11 +1,17 @@
 ---
 title: "Category:Songs by Red Shift Limit"
+aliases:
+  - "Category:Songs by Red Shift Limit"
+source: "https://starwars.fandom.com/wiki/Category:Songs_by_Red_Shift_Limit"
+revision: 13551938
+archived: 2026-12-22
+categories:
+  - "[[Category - Songs by artist]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Songs by Red Shift Limit
+This category is for songs by the band [[Red Shift Limit - Legends|Red Shift Limit]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

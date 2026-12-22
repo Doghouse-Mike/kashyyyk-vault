@@ -1,15 +1,26 @@
 ---
 title: "Category:Outer Rim Territories structures"
+aliases:
+  - "Category:Outer Rim Territories structures"
+source: "https://starwars.fandom.com/wiki/Category:Outer_Rim_Territories_structures"
+revision: 15538495
+archived: 2026-12-22
+categories:
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - Structures by region]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for structures located in the [[Outer Rim Territories]].
 
-# Outer Rim Territories structures
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%92%E1%83%94%E1%83%91%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (296)
+## Pages in this category (300)
 
 - [[A deck]]
 - [[Abandoned military relay tower]]
@@ -42,6 +53,10 @@ tags:
 - [[Cargo-transfer station]]
 - [[Cassidode VI rebel outpost]]
 - [[Castle Serenno]]
+- [[Category - Batuu dining establishments|Category:Batuu dining establishments]]
+- [[Category - Jabba's Palace locations|Category:Jabba's Palace locations]]
+- [[Category - Space stations in the Outer Rim Territories|Category:Space stations in the Outer Rim Territories]]
+- [[Category - Zeffo tombs|Category:Zeffo tombs]]
 - [[Cave of Elders]]
 - [[Cedraa's palace]]
 - [[Chief's fortress]]

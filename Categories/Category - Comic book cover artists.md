@@ -1,15 +1,28 @@
 ---
 title: "Category:Comic book cover artists"
+aliases:
+  - "Category:Comic book cover artists"
+source: "https://starwars.fandom.com/wiki/Category:Comic_book_cover_artists"
+revision: 13547921
+archived: 2026-12-21
+categories:
+  - "[[Category - Comic book artists]]"
+  - "[[Category - Cover artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Artists who worked as cover artists for [[Star Wars comic books|comic books]].
 
-# Comic book cover artists
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Artistas_de_cubiertas_de_c%C3%B3mics)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%92%E1%83%90%E1%83%A0%E1%83%94%E1%83%99%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%AE%E1%83%90%E1%83%A2%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%87izgi_roman_kapa%C4%9F%C4%B1_sanat%C3%A7%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (551)
+## Pages in this category (553)
 
 - [[Aaron Kuder]]
 - [[ACO]]
@@ -106,6 +119,7 @@ tags:
 - [[Chris Warner]]
 - [[Chrissie Zullo]]
 - [[Christian Alzmann]]
+- [[Christian Colbert]]
 - [[Christopher Moeller]]
 - [[Christopher Uminga]]
 - [[Claudio Castellini]]
@@ -409,6 +423,7 @@ tags:
 - [[Nicola Righi]]
 - [[Nicoletta Baldari]]
 - [[Nilo Rodis-Jamero]]
+- [[Nogi San]]
 - [[Olivier Coipel]]
 - [[Omar Francia]]
 - [[Ornella Savarese]]

@@ -1,8 +1,8 @@
 ---
 title: "Matthew Sloan"
 source: "https://starwars.fandom.com/wiki/Matthew_Sloan"
-revision: 15735135
-archived: 2026-12-02
+revision: 15894901
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Anakin Skywalker]]"
   - "[[Category - Kinect Star Wars voice actors]]"
@@ -55,6 +55,8 @@ tags:
 | [[2013]] | *[[LEGO Star Wars - The Yoda Chronicles\|LEGO Star Wars: The Yoda Chronicles]]* |  |
 | [[2016]] | *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* |  |
 | [[2020]] | *[[The LEGO Star Wars Holiday Special]]* |  |
+| [[2024]] | *[[LEGO Star Wars - Rebuild the Galaxy\|LEGO Star Wars: Rebuild the Galaxy]]* |  |
+| [[2025]] | *[[LEGO Star Wars - Rebuild the Galaxy - Pieces of the Past\|LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past]]* |  |
 
 ## Sources
 

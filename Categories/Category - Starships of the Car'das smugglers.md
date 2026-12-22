@@ -1,11 +1,18 @@
 ---
 title: "Category:Starships of the Car'das smugglers"
+aliases:
+  - "Category:Starships of the Car'das smugglers"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Car'das_smugglers"
+revision: 14105947
+archived: 2026-12-22
+categories:
+  - "[[Category - Smuggler starships]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of the Car'das smugglers
+This category is for starships operated by the [[Car'das - Legends|Car'das smugglers]], also known as [[Talon Karrde]]'s organization.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

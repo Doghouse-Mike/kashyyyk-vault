@@ -1,15 +1,22 @@
 ---
 title: "Category:Iskin sector locations"
+aliases:
+  - "Category:Iskin sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Iskin_sector_locations"
+revision: 14905362
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Iskin sector locations
+Locations in the [[Iskin sector - Legends|Iskin sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (27)
+## Pages in this category (28)
 
 - [[Ansarra system]]
 - [[Ansarra system - Legends|Ansarra system/Legends]]
@@ -17,6 +24,7 @@ tags:
 - [[Centori system]]
 - [[Deersheba system]]
 - [[Deersheba system - Legends|Deersheba system/Legends]]
+- [[Geister belt]]
 - [[Geister system]]
 - [[Iskin system]]
 - [[Iskin system - Legends|Iskin system/Legends]]

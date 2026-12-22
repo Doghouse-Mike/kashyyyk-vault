@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Nite"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Nite"
-revision: 15762340
-archived: 2026-12-03
+revision: 15890999
+archived: 2026-12-21
 categories:
   - "[[Category - Disney Parks events]]"
 kind: "Battles & Events"
@@ -21,7 +21,7 @@ The event was first held on [[May 3|May 3rd]], [[2018]], the night before "[[May
 
 *Star Wars* Nite returned on [[May 3|May 3rd]], [[May 4|4th]], and [[May 27|27th]], [[2022]],[^DPB-2022-4] and then in again in [[2023]] for [[May 2|May 2nd]], 4th, [[May 8|8th]], and [[May 11|11th]] as part of a month-long celebration of *Star Wars* Day.[^SW-2023-5] The [[2024]] event expended further, being held on [[April 16|April 16th]], [[April 18|18th]], [[April 23|April 23rd]], [[April 25|25th]] and [[April 30|30th]], with more scheduled for May 2nd, [[May 7|7th]] and [[May 9|9th]].[^Disneyland-SW-Nite-6]
 
-### *Star Wars* Nites 2022
+### *Star Wars* Nites in 2022
 
 *Star Wars* Nites in 2022 had several entertainment events. The earliest entertainment of the night was the "Celebrate the Nite Fireworks Show" in the skies above Disneyland Park. At three points in the evening was the March of the [[First Order]] presentation in [Tomorrowland](https://en.wikipedia.org/wiki/Tomorrowland_(Disney_Parks%29). Here, [[Captain]] [[Phasma]] led a demonstration of a group of [[First Order stormtrooper|stormtroopers]]. Also three times during the event was the [[Lightsaber]] Masters show in [Fantasyland](https://en.wikipedia.org/wiki/Fantasyland). This show allowed guests to practice lightsaber techniques in a guided class. Twice in the night there was a costume showcase in [Main Street, U.S.A.](https://en.wikipedia.org/wiki/Main_Street,_U.S.A.), as well as a continuous Galactic DJ Party Zone event. The evening also held a Lightsaber Meet-up event near the *[[Millennium Falcon]]* in [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]].[^2022-brochure-7]
 
@@ -35,7 +35,7 @@ The evening had tons of character meet-and-greets. On Main Street, U.S.A. guests
 
 Across the park, guests could enjoy exclusive *Star Wars*-themed food offerings. Those in Galaxy's Edge, and thus [[Canon|canon]], included the [[Crispy Kaadu Cutlet Sandwich]] at [[Docking Bay 7 Food and Cargo]], the [[Crispy Kajaka Wrap]] at [[Kat Saka's Kettle]], the [[Glazed Tip-Yip Legs]] at [[Ronto Roasters]], and the [[Gungan Gooberfish Dip]] and [[Sith Scorcher]] at [[Oga's Cantina]].[^2022-brochure-7]
 
-### *Star Wars* Nites 2023
+### *Star Wars* Nites in 2023
 
 *Star Wars* Nites in 2023 built upon the framework of the previous year, bringing back many of the events and experiences while adding a few new opportunities. For one, the "Celebrate the Nite Fireworks Show" returned over the skies of Disneyland Park. Lightsaber Meetups were expanded from once per night in 2022 to three times in 2023.[^2023-brochure-8] The Lightsaber Meetups became a short interactive show where a member of the [[Resistance]] led the assembled crowd, teaching them the Resistance motto of "Ignite the Spark. Light the Fire" and introducing a small cadre of [[Scout|scouts]] and special guests Chewbacca and Vi Moradi. The Resistance member was soon apprehended by First Order stormtroopers, as the scouts were held up by stormtroopers [[FN-3188]] and [[FN-2627]] and a [[First Order officer]]. Soon, Rey came to the rescue, using [[The Force|the Force]] to disarm the troopers. In defiance of the officer's threats, Rey instructed the assembled crowd to simultaneously ignite their lightsabers with her. Their collective strength allowed the Resistance to overtake the First Order forces, and the attendees rose their sabers once again in celebration of their victory.[^Ordinary-Adventures-2023-9] Also returning were the Lightsaber Masters class, the March of the First Order demonstration, and the continuous Galactic DJ Party Zone on Main Street, U.S.A. The costume showcase was replaced by the Fleet of Fandom parade,[^2023-brochure-8] which featured [[Mickey Mouse]] and [Minnie Mouse](https://en.wikipedia.org/wiki/Minnie_Mouse) bounding as R2-D2 and BB-8, respectively.[^Dougall-2023-10]
 
@@ -61,7 +61,7 @@ In 2024, Magic Key holders could receive a special patch featuring the key art f
 
 Food served at Galaxy's Edge during *Star Wars* Nites in 2024, and therefore canon, included the [[Tatooine Sun-scorched Tip-Yip with Golden Lichen Grains and Yavin IV Papaya Salad]] at Docking Bay 7 Food and Cargo, the [[Caramel-filled Éclair]] at Kat Saka's Kettle, [[Blue Milk with Gorg Eggs]] at the Milk Stand, and [[Batuu Sea Harvest with Crait Salt Sprinkle]], Blue Milk with Rum, and Rancor Teeth Flight at Oga's Cantina.[^2024-Program-13]
 
-### *Star Wars* Nites 2025
+### *Star Wars* Nites in 2025
 
 *Star Wars* Nites returned in [[2025]] for the [[Season of the Force]] festivities at Disneyland. For 2025, *Star Wars* Nite occurred on [[April 8]], [[April 10|10]], [[April 22|22]], [[April 24|24]], and [[April 29|29]], as well as [[May 1]], [[May 4|4]], and [[May 6|6]].[^DPB-2025-20]
 
@@ -95,6 +95,12 @@ New photo opportunities were available in 2026, including postcards of Naboo and
 Two near artist signings were available on certain nights in the Disneyana shop on Mainstreet, U.S.A. Art Brand Studios is set to be present on May 4, and Shane Grammer is set to be present on both May 4 and May 6. Limited offering jewelry from Girls Crew Jewelry and Crislu was available on certain nights, as were *Star Wars* charms from [Pandora](https://en.wikipedia.org/wiki/Pandora_(jewelry%29) and watches from [Citizen](https://en.wikipedia.org/wiki/Citizen_Watch). The only new food item available in Galaxy's Edge, and therefore canon, was [[Pizza five-blossom bread|pizza five-blossom bread]], available at Oga's Cantina. The other two in-universe food items were the [[Loomas Wrap]] at Ronto Roasters, returning from 2025, and the [[Dewback Chili Noodles]] at Docking Bay 7 Food and Cargo, a previously retired item.[^2026-SWNite-Program-23]
 
 Character experiences in 2026 included Din Djarin, Grogu, Hera Syndulla, and Chopper in the Adelphi area; Queen Amidala and Anakin Skywalker in Naboo; Jawas, R2-D2, and R5-D4 in Tatooine; Ewoks in Endor; Emperor Palpatine and his Royal Guards in Shadows of the Dark Side; and Leia Organa, Han Solo, Darth Vader, Imperial Stormtroopers, C-3PO, Chewbacca, Boba Fett, and Fennec Shand in Batuu. Previous character-themed shows returned, such as the March of the First Order, Figrin D'an and the Modal Nodes in the Rivers of America, and the encounter with Darth Maul.[^2026-SWNite-Program-23] The latter, on the event's first night on April 28, 2026, included a surprise appearance from [[Sam Witwer]], the voice of Maul in various animated projects.[^2026-Wiwter-24]
+
+### *Star Wars* Nites in 2027
+
+*Star Wars* Nite is set to return in [[2027]] on [[April 27]], April 29, May 4, and May 6. It is set to include special offerings honoring the 50th anniversary of the franchise.[^2027-Announcement-25]
+
+\
 
 ## Sources
 
@@ -147,6 +153,9 @@ Character experiences in 2026 included Din Djarin, Grogu, Hera Syndulla, and Cho
 - ![DPB-Logo|116](https://static.wikia.nocookie.net/starwars/images/e/e4/DPB-Logo.svg/revision/latest)
 
    [Disney Eats: May the 4th Foodie Guide 2026](https://www.disneyparksblog.com/disney-experiences/disney-eats-may-the-4th-foodie-guide) on the [Disney Parks Blog](https://disneyparksblog.com) ([backup link](https://web.archive.org/web/20260423141042/https://www.disneyparksblog.com/disney-experiences/disney-eats-may-the-4th-foodie-guide))
+- ![DPB-Logo|116](https://static.wikia.nocookie.net/starwars/images/e/e4/DPB-Logo.svg/revision/latest)
+
+   [Dates and Details for 2027 Disneyland After Dark Events](https://www.disneyparksblog.com/dlr/dates-and-details-for-disneyland-after-dark-events) on the [Disney Parks Blog](https://disneyparksblog.com) ([backup link](https://web.archive.org/web/20260115140930/https://www.disneyparksblog.com/dlr/dates-and-details-for-disneyland-after-dark-events))
 
 ## Notes and references
 
@@ -174,3 +183,4 @@ Character experiences in 2026 included Din Djarin, Grogu, Hera Syndulla, and Cho
 [^2026-SWNite-Announcement-22]: ![DPB-Logo|116](https://static.wikia.nocookie.net/starwars/images/e/e4/DPB-Logo.svg/revision/latest) [Dates and Details for 2026 Disneyland After Dark Events](https://www.disneyparksblog.com/dlr/dates-and-details-for-disneyland-after-dark-events/#StarWarsNite) on the [Disney Parks Blog](https://disneyparksblog.com) ([backup link](https://web.archive.org/web/20251122212753/https://www.disneyparksblog.com/dlr/dates-and-details-for-disneyland-after-dark-events/#StarWarsNite))
 [^2026-SWNite-Program-23]: [Photos/Video – Disneyland After Dark: Star Wars Nite 2026 Characters, Atmosphere, Entertainment, Merchandise and More](https://www.laughingplace.com/disney-parks/star-wars-nite-2026-recap) on LaughingPlace.com ([backup link](https://web.archive.org/web/20260429211701/https://www.laughingplace.com/disney-parks/star-wars-nite-2026-recap))
 [^2026-Wiwter-24]: [Photos/Video: "Star Wars: Maul – Shadow Lord" Star Sam Witwer Appears at Disneyland After Dark: Star Wars Nite](https://www.laughingplace.com/disney-parks/sam-witwer-star-wars-nite) on LaughingPlace.com ([backup link](https://web.archive.org/web/20260429211836/https://www.laughingplace.com/disney-parks/sam-witwer-star-wars-nite))
+[^2027-Announcement-25]: ![DPB-Logo|116](https://static.wikia.nocookie.net/starwars/images/e/e4/DPB-Logo.svg/revision/latest) [Dates and Details for 2027 Disneyland After Dark Events](https://www.disneyparksblog.com/dlr/dates-and-details-for-disneyland-after-dark-events) on the [Disney Parks Blog](https://disneyparksblog.com) ([backup link](https://web.archive.org/web/20260115140930/https://www.disneyparksblog.com/dlr/dates-and-details-for-disneyland-after-dark-events))

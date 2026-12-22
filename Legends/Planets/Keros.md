@@ -1,8 +1,8 @@
 ---
 title: "Keros"
 source: "https://starwars.fandom.com/wiki/Keros"
-revision: 15106901
-archived: 2026-12-02
+revision: 15899718
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square P-6]]"
@@ -35,7 +35,7 @@ tags:
 > | **Physical information** | |
 > | Fauna | [[Cidwen]] |
 
-**Keros** was the [[Planet - Legends|homeworld]] of the predatory species [[Cidwen|cidwen]].
+**Keros** was the [[Planet - Legends|homeworld]] of the predatory [[Cidwen|cidwen]] species.
 
 ## Sources
 

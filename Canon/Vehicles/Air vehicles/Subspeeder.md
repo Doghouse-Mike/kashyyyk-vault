@@ -1,8 +1,8 @@
 ---
 title: "Subspeeder"
 source: "https://starwars.fandom.com/wiki/Subspeeder"
-revision: 15829473
-archived: 2026-12-03
+revision: 15888934
+archived: 2026-12-21
 categories:
   - "[[Category - Airspeeder models]]"
   - "[[Category - Aquatic vehicle models]]"
@@ -30,7 +30,7 @@ tags:
 > | **Usage** | |
 > | Affiliation | [[Alliance to Restore the Republic]][^3D-1] |
 
-The **subspeeder** was a rare [[Submarine|submarine]] variant of the [[T-47 airspeeder]], a type of [[Airspeeder|airspeeder]] produced by the [[Incom Corporation]]. It was able to submerge in [[Water|water]] and achieve flight from beneath the surface. During the [[Galactic Civil War]] between the [[Galactic Empire]] and the rebellious [[Alliance to Restore the Republic]], rebel [[Technician|technicians]] modified T-47 airspeeders into subspeeders. However, the variant required extensive modifications to be created and was generally considered best to simply acquire an aquacraft.[^3D-1]
+The **subspeeder** was a rare [[Submarine|submarine]] variant of the [[T-47 airspeeder]], a type of [[Airspeeder|airspeeder]] produced by the [[Incom Corporation]]. It was able to submerge in [[Water|water]] and achieve flight from beneath the surface. During the [[Galactic Civil War]] between the [[Galactic Empire]] and the [[Alliance to Restore the Republic]], [[Rebel technician|rebel technicians]] modified T-47 airspeeders into subspeeders. However, the variant extensive modifications to be created and was generally considered best to simply acquire an aquacraft.[^3D-1]
 
 ## Behind the scenes
 

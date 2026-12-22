@@ -1,15 +1,31 @@
 ---
 title: "Category:Authors"
+aliases:
+  - "Category:Authors"
+source: "https://starwars.fandom.com/wiki/Category:Authors"
+revision: 12270884
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+  - "[[Category - Media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for authors of various books and other documents in [[The galaxy - Legends|the galaxy]].
 
-# Authors
+### See also
+
+- [[Category - Star Wars authors|Category:Star Wars authors]] (real-world)
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%AC%E1%83%94%E1%83%A0%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yazarlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (194)
+## Pages in this category (199)
 
 - [[2T-DS]]
 - [[A. Nepã]]
@@ -33,6 +49,8 @@ tags:
 - [[Bur Veujarij]]
 - [[Carl (engineer)]]
 - [[Carson Teva]]
+- [[Category - Journalists|Category:Journalists]]
+- [[Category - Poets|Category:Poets]]
 - [[Chal Haan]]
 - [[Chalm Plesk]]
 - [[Chir Ugille]]
@@ -144,6 +162,7 @@ tags:
 - [[Plaristes]]
 - [[Plevitz]]
 - [[Pollo Tipn]]
+- [[Pordi zet Chatc]]
 - [[Qui-Ko]]
 - [[R0-GR]]
 - [[R0-GR - LEGO|R0-GR/LEGO]]
@@ -166,6 +185,7 @@ tags:
 - [[Shaeeah Lawquane - Legends|Shaeeah Lawquane/Legends]]
 - [[Shall Mar]]
 - [[Simikarty]]
+- [[Sionver Boll]]
 - [[Skarch Vaunk]]
 - [[Skarten]]
 - [[Skreen]]
@@ -178,6 +198,7 @@ tags:
 - [[Talon Karrde]]
 - [[Tam Azur-Jamin]]
 - [[Tasiele Shan]]
+- [[Tech]]
 - [[Teckla Minnau's spouse]]
 - [[Tem Eliss]]
 - [[Terag Liman]]

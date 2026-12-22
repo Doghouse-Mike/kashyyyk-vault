@@ -1,11 +1,17 @@
 ---
 title: "Category:Retrofitted Consular-class cruisers"
+aliases:
+  - "Category:Retrofitted Consular-class cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Retrofitted_Consular-class_cruisers"
+revision: 14094045
+archived: 2026-12-22
+categories:
+  - "[[Category - Consular-class light cruisers]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Retrofitted Consular-class cruisers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

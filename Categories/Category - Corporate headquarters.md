@@ -1,11 +1,17 @@
 ---
 title: "Category:Corporate headquarters"
+aliases:
+  - "Category:Corporate headquarters"
+source: "https://starwars.fandom.com/wiki/Category:Corporate_headquarters"
+revision: 11845414
+archived: 2026-12-21
+categories:
+  - "[[Category - Commercial buildings]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corporate headquarters
+For the headquarters of corporations in the galaxy.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

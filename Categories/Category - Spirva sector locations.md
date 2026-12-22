@@ -1,16 +1,27 @@
 ---
 title: "Category:Spirva sector locations"
+aliases:
+  - "Category:Spirva sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Spirva_sector_locations"
+revision: 14865162
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Spirva sector locations
+Locations in the [[Spirva sector - Legends|Spirva sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (36)
+## Pages in this category (40)
 
+- [[Category - Cyphar locations|Category:Cyphar locations]]
+- [[Category - Haurgab locations|Category:Haurgab locations]]
+- [[Category - Lenthalis locations|Category:Lenthalis locations]]
+- [[Category - Naalol locations|Category:Naalol locations]]
 - [[Commerce Concourse]]
 - [[Cyphar]]
 - [[Cyphar system]]

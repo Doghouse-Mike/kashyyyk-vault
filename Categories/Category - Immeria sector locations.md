@@ -1,11 +1,18 @@
 ---
 title: "Category:Immeria sector locations"
+aliases:
+  - "Category:Immeria sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Immeria_sector_locations"
+revision: 14961536
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Immeria sector locations
+Locations in the [[Immeria sector - Legends|Immeria sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

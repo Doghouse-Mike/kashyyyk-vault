@@ -1,11 +1,22 @@
 ---
 title: "Category:Ceremonial weapons"
+aliases:
+  - "Category:Ceremonial weapons"
+source: "https://starwars.fandom.com/wiki/Category:Ceremonial_weapons"
+revision: 12328901
+archived: 2026-12-21
+categories:
+  - "[[Category - Weapons by weapon type]]"
+kind: "Weapons"
+weapon_class: "Other"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for any weapon that is used for ceremonial purposes.
 
-# Ceremonial weapons
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:T%C3%B6ren_silahlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

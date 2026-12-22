@@ -1,11 +1,17 @@
 ---
 title: "Category:Vorlaggn"
+aliases:
+  - "Category:Vorlaggn"
+source: "https://starwars.fandom.com/wiki/Category:Vorlaggn"
+revision: 7696174
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vorlaggn
+This category is for [[Vorlaggn]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

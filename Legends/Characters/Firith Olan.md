@@ -1,8 +1,8 @@
 ---
 title: "Firith Olan"
 source: "https://starwars.fandom.com/wiki/Firith_Olan"
-revision: 15376804
-archived: 2026-12-02
+revision: 15891249
+archived: 2026-12-21
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Cyborgs]]"
@@ -69,8 +69,9 @@ Olan was forced to spend the rest of his conscious existence in the brain walker
 - [[The Official Star Wars Fact File 82|*The Official Star Wars Fact File* 82]] TWI 11-14: Twi'leks
 - [[The Official Star Wars Fact File 105|*The Official Star Wars Fact File* 105]] WIN 1-4: Winter
 - [[The Official Star Wars Fact File 130|*The Official Star Wars Fact File* 130]] RYL 1-2: Ryloth
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]]
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[Droids, Aliens & Creatures|Droids, Aliens & Creatures: Bib Fortuna]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Rebellion Era Campaign Guide]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

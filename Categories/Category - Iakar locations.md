@@ -1,11 +1,18 @@
 ---
 title: "Category:Iakar locations"
+aliases:
+  - "Category:Iakar locations"
+source: "https://starwars.fandom.com/wiki/Category:Iakar_locations"
+revision: 15135936
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Rseik sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Iakar locations
+This category is for locations on the [[Planet|planet]] [[Iakar]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

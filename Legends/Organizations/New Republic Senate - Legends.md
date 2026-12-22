@@ -8,8 +8,8 @@ aliases:
   - "Republic Assembly"
   - "Senate of the New Republic"
 source: "https://starwars.fandom.com/wiki/New_Republic_Senate/Legends"
-revision: 15825655
-archived: 2026-12-02
+revision: 15886089
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Legislatures]]"
@@ -152,6 +152,9 @@ The senior members of the Senate were seated at the lower levels, with the newer
 - *[[The Essential Guide to Droids]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*
 - *[[The New Jedi Order Sourcebook]]*
@@ -187,4 +190,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Senado_de_la_Nueva_Rep%C3%BAblica/Leyendas)
 
 - Related categories:
-- New Republic Senate organizations
+- [[Category - New Republic Senate organizations|New Republic Senate organizations]]

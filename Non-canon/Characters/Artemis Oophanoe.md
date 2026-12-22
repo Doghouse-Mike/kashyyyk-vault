@@ -1,15 +1,15 @@
 ---
 title: "Artemis Oophanoe"
 source: "https://starwars.fandom.com/wiki/Artemis_Oophanoe"
-revision: 15783997
-archived: 2026-12-02
+revision: 15906255
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Jedi trainees of the Jedi Order]]"
   - "[[Category - Males]]"
   - "[[Category - Non-canon Legends articles]]"
 homeworld:
-  - "[[Bespin]]"
+  - "[[Bespin - Legends]]"
 skin_color:
   - "Fair"
 continuity: "Non-canon"
@@ -23,7 +23,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Bespin]] |
+> | Homeworld | [[Bespin - Legends\|Bespin]] |
 > | **Descriptive information** | |
 > | Species | [[Human - Legends\|Human]][^newclass-1] |
 > | Gender | [[Gender - Legends\|Male]][^newclass-1] |

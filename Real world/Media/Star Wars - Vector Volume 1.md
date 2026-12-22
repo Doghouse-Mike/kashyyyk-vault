@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Vector: Volume 1"
   - "Star Wars: Vector Volume 1, Chapters 1 & 2"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Vector_Volume_1"
-revision: 14759158
-archived: 2026-12-03
+revision: 15893594
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Legends media]]"
@@ -94,7 +94,7 @@ Polish - *Wektor: Tom 1*
 ## External links
 
 - [Star Wars: Vector Volume 1 (of 2)](https://www.darkhorse.com/Books/15-828/Star-Wars-Vector-Volume-1-of-2) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200628052422/https://www.darkhorse.com/Books/15-828/Star-Wars-Vector-Volume-1-of-2))
-- [*Star Wars: Vector Vol. 1 (a.k.a. Knights of the Old Republic Vol. 5: Vector Part 1*](https://www.farawaypress.com/fiction/books/swkotortpb05.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20180517144930/https://www.farawaypress.com/fiction/books/swkotortpb05.html))
+- [*Star Wars: Vector Vol. 1 (a.k.a. Knights of the Old Republic Vol. 5: Vector Part 1*](https://www.farawaypress.com/fiction/books/swkotortpb05.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20180517144930/https://www.farawaypress.com/fiction/books/swkotortpb05.html))
 
 In other languages
 

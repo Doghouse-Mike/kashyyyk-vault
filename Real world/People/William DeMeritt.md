@@ -1,8 +1,8 @@
 ---
 title: "William DeMeritt"
 source: "https://starwars.fandom.com/wiki/William_DeMeritt"
-revision: 15877688
-archived: 2026-12-03
+revision: 15904088
+archived: 2026-12-21
 categories:
   - "[[Category - Audiobook narrators]]"
 kind: "People"
@@ -21,7 +21,7 @@ tags:
 > | Occupation | • [Actor](https://en.wikipedia.org/wiki/Actor)[^NYU-Bio-2]<br>• [Voice artist](https://en.wikipedia.org/wiki/Voice_artist)[^NYU-Bio-2]<br>• [Dialect coach](https://en.wikipedia.org/wiki/Dialect_coach)[^NYU-Bio-2] |
 > | Official website | [williamdemeritt.com](https://williamdemeritt.com) |
 
-‡ **William Demeritt** (born in [New York City](https://en.wikipedia.org/wiki/New_York_City)) is an [actor](https://en.wikipedia.org/wiki/Actor), [voice artist](https://en.wikipedia.org/wiki/Voice_artist) and [dialect coach](https://en.wikipedia.org/wiki/Dialect_coach).[^Website-bio-1] Demeritt has narrated several audiobooks including the [The Sunlit Man](https://en.wikipedia.org/wiki/The_Sunlit_Man).[^Interview-with-Brandon-Sanderson-3]
+**William DeMeritt** (born in [New York City](https://en.wikipedia.org/wiki/New_York_City)) is an [actor](https://en.wikipedia.org/wiki/Actor), [voice artist](https://en.wikipedia.org/wiki/Voice_artist) and [dialect coach](https://en.wikipedia.org/wiki/Dialect_coach).[^Website-bio-1] Demeritt has narrated several audiobooks including the [The Sunlit Man](https://en.wikipedia.org/wiki/The_Sunlit_Man).[^Interview-with-Brandon-Sanderson-3]
 
 Demeritt first contributed to *[[Star Wars]]* in [[2023]] by narrating the [[Shadow of the Sith (audiobook)|audiobook]] for *[[Shadow of the Sith]]* by [[Adam Christopher]].[^Shadow-of-the-Sith-4] The following year, Demeritt narrated the [[Mace Windu - The Glass Abyss|Mace Windu: The Glass Abyss]] [[Mace Windu - The Glass Abyss (audiobook)|audiobook]] by [[Steven Barnes]].[^The-Glass-Abyss-5]
 

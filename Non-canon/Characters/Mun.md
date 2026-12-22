@@ -1,14 +1,14 @@
 ---
 title: "Mun"
 source: "https://starwars.fandom.com/wiki/Mun"
-revision: 15196098
-archived: 2026-12-02
+revision: 15906248
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with she - her pronouns]]"
   - "[[Category - Jedi Masters of the Jedi Order]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
 continuity: "Non-canon"
 kind: "Characters"
 tags:
@@ -20,13 +20,13 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Human]][^Revenge-1] |
+> | Species | [[Human - Legends\|Human]][^Revenge-1] |
 > | Pronouns | She/her[^Revenge-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Jedi Order]][^Revenge-1] |
-> | Apprentices | [[Lyndar Syrush]] ([[Padawan]])[^Revenge-1] |
+> | Affiliation(s) | [[Jedi Order - Legends\|Jedi Order]][^Revenge-1] |
+> | Apprentices | [[Lyndar Syrush]] ([[Padawan - Legends\|Padawan]])[^Revenge-1] |
 
-**Mun** was a [[Human|human]] [[Jedi Master]] of the [[Jedi Order]].[^Revenge-1]
+**Mun** was a [[Human - Legends|human]] [[Jedi Master - Legends|Jedi Master]] of the [[Jedi Order - Legends|Jedi Order]].[^Revenge-1]
 
 ## Appearances
 

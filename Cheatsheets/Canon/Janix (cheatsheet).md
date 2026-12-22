@@ -4,7 +4,7 @@ continuity: "Canon"
 region:
   - "[[Mid Rim Territories]]"
 system:
-  - "[[Janix's star system]]"
+  - "[[Janix star system]]"
 terrain:
   - "Mountains"
   - "Jungles"
@@ -34,7 +34,7 @@ species_names:
   - "Zabrak"
 place_names:
   - "Mid Rim Territories"
-  - "Janix's star system"
+  - "Janix star system"
 ruler_names:
   - "Galactic Empire"
 eras_covered: 0
@@ -46,7 +46,7 @@ tags:
 
 > [!abstract] Location
 > **Region:** [[Mid Rim Territories]]  
-> **System:** [[Janix's star system]]  
+> **System:** [[Janix star system]]  
 > **Moons:** At least 2, A moon, A moon  
 
 > [!note] World

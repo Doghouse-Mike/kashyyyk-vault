@@ -1,15 +1,29 @@
 ---
 title: "Category:Society and culture"
+aliases:
+  - "Category:Society and culture"
+source: "https://starwars.fandom.com/wiki/Category:Society_and_culture"
+revision: 11952809
+archived: 2026-12-22
+categories:
+  - "[[Category - Overpopulated categories]]"
+  - "[[Category - Society]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Articles relating to various cultures and societal factors throughout [[The galaxy - Legends|the galaxy]].
 
-# Society and culture
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category:Kulturen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Sociedad_y_cultura)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Soci%C3%A9t%C3%A9_et_Culture)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%96%E1%83%9D%E1%83%92%E1%83%90%E1%83%93%E1%83%9D%E1%83%94%E1%83%91%E1%83%90_%E1%83%93%E1%83%90_%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Toplum_ve_k%C3%BClt%C3%BCr)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (112)
+## Pages in this category (147)
 
 - [[Alien]]
 - [[Alien - Legends|Alien/Legends]]
@@ -18,6 +32,41 @@ tags:
 - [[Astrology]]
 - [[Autograph]]
 - [[Cannibalism]]
+- [[Category - Agriculture|Category:Agriculture]]
+- [[Category - Apparel and fashion|Category:Apparel and fashion]]
+- [[Category - Archaeology|Category:Archaeology]]
+- [[Category - Astrology|Category:Astrology]]
+- [[Category - Awards|Category:Awards]]
+- [[Category - Building types|Category:Building types]]
+- [[Category - Constellations|Category:Constellations]]
+- [[Category - Cultural groups|Category:Cultural groups]]
+- [[Category - Culture by affiliation|Category:Culture by affiliation]]
+- [[Category - Culture by people|Category:Culture by people]]
+- [[Category - Culture by region|Category:Culture by region]]
+- [[Category - Culture-specific weapons|Category:Culture-specific weapons]]
+- [[Category - Death|Category:Death]]
+- [[Category - Entertainment|Category:Entertainment]]
+- [[Category - Events|Category:Events]]
+- [[Category - Fiction|Category:Fiction]]
+- [[Category - Food by culture|Category:Food by culture]]
+- [[Category - Generations|Category:Generations]]
+- [[Category - Hygiene|Category:Hygiene]]
+- [[Category - Languages|Category:Languages]]
+- [[Category - Media|Category:Media]]
+- [[Category - Mythology|Category:Mythology]]
+- [[Category - Names|Category:Names]]
+- [[Category - Phrases|Category:Phrases]]
+- [[Category - Politics|Category:Politics]]
+- [[Category - Prejudice|Category:Prejudice]]
+- [[Category - Slavery|Category:Slavery]]
+- [[Category - Symbols|Category:Symbols]]
+- [[Category - Tactics|Category:Tactics]]
+- [[Category - Tattoos|Category:Tattoos]]
+- [[Category - Time periods|Category:Time periods]]
+- [[Category - Travel|Category:Travel]]
+- [[Category - Units of measurement|Category:Units of measurement]]
+- [[Category - Wonders of the Galaxy|Category:Wonders of the Galaxy]]
+- [[Category - Writing|Category:Writing]]
 - [[Chrysalis]]
 - [[Civilized]]
 - [[Claqa]]

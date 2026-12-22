@@ -3,8 +3,8 @@ title: "Clankers from A to Z and where to find them"
 aliases:
   - "Neyo's Almanac of Clankers"
 source: "https://starwars.fandom.com/wiki/Clankers_from_A_to_Z_and_where_to_find_them"
-revision: 15793101
-archived: 2026-12-02
+revision: 15899363
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Culture of the Galactic Republic]]"
@@ -21,12 +21,13 @@ tags:
 > | **Attribution information** | |
 > | Author(s) | • [[Neyo]] (Foreward)[^OSWM-1]<br>• [[Monnk]][^OSWM-1]<br>• [[Bly]][^OSWM-1]<br>• [[Wolffe]][^OSWM-1]<br>• [[WAC-47]][^OSWM-1]<br>• [[Jikesh Valia]][^OSWM-1]<br>• [[Pell Baylo]][^OSWM-121-2]<br>• [[Edmon Rampart]][^OSWM-121-2]<br>• [[Verd]][^OSWM-121-2]<br>• [[Muzzle]][^OSWM-122-3] |
 > | **Publication information** | |
+> | Publisher | [[Republic Military]][^OSWM-1] |
 > | Release date | [[19 BBY]][^Date-4] |
 > | Type | Survival compendium[^OSWM-1] |
 > | **General information** | |
 > | Genre | Guide[^OSWM-1] |
 
-"**Clankers from A to Z and where to find them**" was a survival compendium compiled by the [[Grand Army of the Republic]], and was sent by [[Clone Commander]] [[Neyo]] to the [[Clone Youth Brigade]]. It described various [[Battle droid|battle droids]] used by the [[Confederacy of Independent Systems]].[^OSWM-1] Due to its success, Neyo later published an expansion with the help of [[WAC-47]],[^OSWM-121-2] another with [[Muzzle]],[^OSWM-122-3] and yet more expansions.[^OSWM-123-5]
+"**Clankers from A to Z and where to find them**" was a survival compendium compiled by the [[Grand Army of the Republic]], and was sent by [[Clone Commander]] [[Neyo]] to the [[Clone Youth Brigade]]. It described various [[Battle droid|battle droids]] used by the [[Confederacy of Independent Systems]].[^OSWM-1] Due to its success, Neyo later published an expansion with the help of [[WAC-47]],[^OSWM-121-2] another with [[Muzzle]],[^OSWM-122-3] and yet more expansions.[^OSWM-123-5][^OSWM-124-6]
 
 ## Description
 
@@ -44,7 +45,7 @@ tags:
 - [[Advanced Recon Commando]] [[Muzzle]]— Organic [[Confederacy of Independent Systems|Separatist]] [[Soldier|soldiers]][^OSWM-122-3]
 - [[Boil]], [[Ghost Company]], [[212th Attack Battalion]]— [[J-1 proton cannon]][^OSWM-123-5]
 - [[CT-1996]], [[Mud Jumpers|Mud Jumper]], [[224th Imperial Armored Division|224th Clone Division]]— [[LM-432 crab droid]].[^OSWM-123-5]
-- Unidentified author, [[Clone Intelligence]]— [[Megadroid]][^OSWM-123-5]
+- [[Clone Intelligence]]— [[Megadroid]][^OSWM-123-5]
 
 ## Behind the scenes
 
@@ -58,6 +59,7 @@ Out of universe, the pieces are titled "Neyo's Almanac of Clankers." However, th
 - "[[Database]]" — [[Star Wars - Das offizielle Magazin 121|*Star Wars - Das offizielle Magazin* 121]]
 - "[[Database]]" — [[Star Wars - Das offizielle Magazin 122|*Star Wars - Das offizielle Magazin* 122]]
 - "[[Database]]" — [[Star Wars - Das offizielle Magazin 123|*Star Wars - Das offizielle Magazin* 123]]
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 
 ## Notes and references
 
@@ -66,3 +68,4 @@ Out of universe, the pieces are titled "Neyo's Almanac of Clankers." However, th
 [^OSWM-122-3]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 122|*Star Wars - Das offizielle Magazin* 122]]
 [^Date-4]: "Neyo's Almanac of Clankers" was written after the [[Mission to Mokivj|mission to Mokivj]], but while the [[Clone Wars]] was ongoing, which places it in [[19 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
 [^OSWM-123-5]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 123|*Star Wars - Das offizielle Magazin* 123]]
+[^OSWM-124-6]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]

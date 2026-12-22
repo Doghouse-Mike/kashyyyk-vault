@@ -1,8 +1,8 @@
 ---
 title: "Borjak's granddaughter"
 source: "https://starwars.fandom.com/wiki/Borjak's_granddaughter"
-revision: 14972450
-archived: 2026-12-02
+revision: 15893603
+archived: 2026-12-21
 categories:
   - "[[Category - Feeorin]]"
   - "[[Category - Females]]"
@@ -38,4 +38,4 @@ In his notes, [[John Jackson Miller]] confirmed that Borjak's granddaughter has 
 
 ## Notes and references
 
-[^Faraway-Star-Wars-Knights-of-the-Old-Republic-30-1]: [*Star Wars: Knights of the Old Republic #30*](https://www.farawaypress.com/comics/swknights/swkotor30.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200722112946/https://www.farawaypress.com/comics/swknights/swkotor30.html))
+[^Faraway-Star-Wars-Knights-of-the-Old-Republic-30-1]: [*Star Wars: Knights of the Old Republic #30*](https://www.farawaypress.com/comics/swknights/swkotor30.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200722112946/https://www.farawaypress.com/comics/swknights/swkotor30.html))

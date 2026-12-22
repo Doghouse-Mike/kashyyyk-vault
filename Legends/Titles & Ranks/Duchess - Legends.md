@@ -3,8 +3,8 @@ title: "Duchess/Legends"
 aliases:
   - "Duchess/Legends"
 source: "https://starwars.fandom.com/wiki/Duchess/Legends"
-revision: 15728773
-archived: 2026-12-02
+revision: 15886070
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Political titles]]"
@@ -58,12 +58,13 @@ Duchess Satine Kryze
 - *[[The Jedi Academy Sourcebook]]*
 - *[[Alien Encounters]]*
 - *[[The Essential Guide to Planets and Moons]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - [[2012 Topps Star Wars Galactic Files Series 1|2012 Topps *Star Wars* Galactic Files Series 1]] Card: Satine Kryze (Duchess of Mandalore)
-
-   [Duchess Satine Kryze](https://web.archive.org/web/20131218181805/http://starwars.com/explore/encyclopedia/characters/duchesssatine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/duchesssatine) is defunct)
-
-   [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
+- [Duchess Satine Kryze](https://web.archive.org/web/20131218181805/http://starwars.com/explore/encyclopedia/characters/duchesssatine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/duchesssatine) is defunct)
+- [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
 
 ## Notes and references
 
@@ -73,4 +74,4 @@ Duchess Satine Kryze
 [^Rebel-Force-Uprising-4]: *[[Rebel Force - Uprising|Rebel Force: Uprising]]*
 
 - Related categories:
-- Duchesses
+- [[Category - Duchesses|Duchesses]]

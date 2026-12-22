@@ -1,11 +1,22 @@
 ---
 title: "Category:Zaloriis locations"
+aliases:
+  - "Category:Zaloriis locations"
+source: "https://starwars.fandom.com/wiki/Category:Zaloriis_locations"
+revision: 14928436
+archived: 2026-12-22
+categories:
+  - "[[Category - Askarian sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Zaloriis - Legends|Zaloriis]].
 
-# Zaloriis locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Zaloriis)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

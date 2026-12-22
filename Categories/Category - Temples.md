@@ -1,15 +1,29 @@
 ---
 title: "Category:Temples"
+aliases:
+  - "Category:Temples"
+source: "https://starwars.fandom.com/wiki/Category:Temples"
+revision: 11950640
+archived: 2026-12-22
+categories:
+  - "[[Category - Buildings]]"
+  - "[[Category - Places of learning]]"
+  - "[[Category - Religions]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for temples, theological places of learning.
 
-# Temples
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Templos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%90%E1%83%AB%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Tap%C4%B1naklar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (147)
+## Pages in this category (151)
 
 - [[Abandoned Kessel temple]]
 - [[Alderbathe Monastery]]
@@ -23,6 +37,10 @@ tags:
 - [[Beatific Razor Temple]]
 - [[Bright Tree temple]]
 - [[Brotherhood of the Ninth Door temple]]
+- [[Category - B'omarr monasteries|Category:B'omarr monasteries]]
+- [[Category - Je'daii Temples|Category:Je'daii Temples]]
+- [[Category - Jedi temples|Category:Jedi temples]]
+- [[Category - Sith temples|Category:Sith temples]]
 - [[Cathedral of Shade]]
 - [[Celestial Chalice]]
 - [[Central Palace]]

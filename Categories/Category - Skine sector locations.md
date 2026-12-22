@@ -1,11 +1,18 @@
 ---
 title: "Category:Skine sector locations"
+aliases:
+  - "Category:Skine sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Skine_sector_locations"
+revision: 14866646
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Skine sector locations
+Locations in the [[Skine sector - Legends|Skine sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

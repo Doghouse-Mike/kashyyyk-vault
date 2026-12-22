@@ -1,11 +1,22 @@
 ---
 title: "Category:Shalyvane locations"
+aliases:
+  - "Category:Shalyvane locations"
+source: "https://starwars.fandom.com/wiki/Category:Shalyvane_locations"
+revision: 14928268
+archived: 2026-12-22
+categories:
+  - "[[Category - Indrexu sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Shalyvane]].
 
-# Shalyvane locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Shalyvane)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

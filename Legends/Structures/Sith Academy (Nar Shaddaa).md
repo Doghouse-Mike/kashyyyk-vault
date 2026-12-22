@@ -1,8 +1,8 @@
 ---
 title: "Sith Academy (Nar Shaddaa)"
 source: "https://starwars.fandom.com/wiki/Sith_Academy_(Nar_Shaddaa)"
-revision: 13903033
-archived: 2026-12-03
+revision: 15886273
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Nar Shaddaa locations]]"
@@ -20,9 +20,14 @@ tags:
 > | | |
 > |---|---|
 > | **General information** | |
-> | Location | [[Nar Shaddaa - Legends\|Nar Shaddaa]] |
+> | Location | [[Nar Shaddaa - Legends\|Nar Shaddaa]][^DBPOD-1] |
 > | **Chronological and political information** | |
-> | Affiliation | [[Brotherhood of Darkness - Legends\|Brotherhood of Darkness]] |
+> | Affiliation | [[Brotherhood of Darkness - Legends\|Brotherhood of Darkness]][^DBPOD-1] |
+
+> "*Those with greater ability are sent to worlds that have allied with our cause to destroy the Republic: Ryloth, Umbara, Nar Shadaa* \[sic\]*. These students become creatures of shadow, learning to use the dark side for secrecy, deception, and manipulation. Those who survive the training became unstoppable assassins, capable of drawing on the dark side to kill their targets without ever moving a muscle.*"
+>
+> ―Qordis
+>
 
 The **[[Sith academy]] of [[Nar Shaddaa - Legends|Nar Shaddaa]]** was established by the [[Brotherhood of Darkness - Legends|Brotherhood of Darkness]] near the end of the [[New Sith Wars]]. They used it to [[Sith training|train]] [[Sith assassin - Legends|Sith assassins]] and [[Sith spy|spies]]. These initiates had a greater aptitude in [[The Force - Legends|the Force]] than their brethren in the [[Sith academy|academies]] on [[Sith Academy (Honoghr)|Honoghr]], [[Sith Academy (Gentes)|Gentes]], and [[Sith Academy (Gamorr)|Gamorr]]. Here recruits learned to use the dark side for secrecy, deception, and manipulation. Those who survived the rigorous training became deadly assassins, preferring use of the dark side to kill rather than with physical force.
 
@@ -34,6 +39,10 @@ The **[[Sith academy]] of [[Nar Shaddaa - Legends|Nar Shaddaa]]** was establishe
 
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[The Essential Atlas]]*
+
+## Notes and references
+
+[^DBPOD-1]: *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]*
 
 In other languages
 

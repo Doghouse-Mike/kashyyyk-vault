@@ -1,8 +1,8 @@
 ---
 title: "Kantiema"
 source: "https://starwars.fandom.com/wiki/Kantiema"
-revision: 15831429
-archived: 2026-12-02
+revision: 15891762
+archived: 2026-12-21
 categories:
   - "[[Category - Brentaal IV locations]]"
   - "[[Category - Canon articles]]"

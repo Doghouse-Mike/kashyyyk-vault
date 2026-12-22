@@ -1,11 +1,17 @@
 ---
 title: "Category:Space stations in the Southern Core"
+aliases:
+  - "Category:Space stations in the Southern Core"
+source: "https://starwars.fandom.com/wiki/Category:Space_stations_in_the_Southern_Core"
+revision: 15106684
+archived: 2026-12-22
+categories:
+  - "[[Category - Southern Core locations]]"
+  - "[[Category - Space stations by region]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Space stations in the Southern Core
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

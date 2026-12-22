@@ -1,11 +1,17 @@
 ---
 title: "Category:Soundtrack collections"
+aliases:
+  - "Category:Soundtrack collections"
+source: "https://starwars.fandom.com/wiki/Category:Soundtrack_collections"
+revision: 14749951
+archived: 2026-12-22
+categories:
+  - "[[Category - Soundtracks]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Soundtrack collections
+This category is for soundtrack collections.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

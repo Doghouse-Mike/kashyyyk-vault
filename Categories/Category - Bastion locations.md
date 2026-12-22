@@ -1,11 +1,18 @@
 ---
 title: "Category:Bastion locations"
+aliases:
+  - "Category:Bastion locations"
+source: "https://starwars.fandom.com/wiki/Category:Bastion_locations"
+revision: 15123722
+archived: 2026-12-21
+categories:
+  - "[[Category - Bastion system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bastion locations
+This category is for locations on the Imperial stronghold of [[Bastion - Legends|Bastion]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Zilka"
+aliases:
+  - "Category:Zilka"
+source: "https://starwars.fandom.com/wiki/Category:Zilka"
+revision: 13731438
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zilka
+This category is for members of the [[Zilka]] [[Species|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

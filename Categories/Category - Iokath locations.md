@@ -1,11 +1,18 @@
 ---
 title: "Category:Iokath locations"
+aliases:
+  - "Category:Iokath locations"
+source: "https://starwars.fandom.com/wiki/Category:Iokath_locations"
+revision: 15148184
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Unknown Regions locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Iokath locations
+Locations at the [[Unknown Regions - Legends|Unknown Regions]] [[Planet - Legends|planet]] [[Iokath]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

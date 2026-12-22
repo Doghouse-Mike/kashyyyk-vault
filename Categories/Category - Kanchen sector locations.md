@@ -1,11 +1,18 @@
 ---
 title: "Category:Kanchen sector locations"
+aliases:
+  - "Category:Kanchen sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Kanchen_sector_locations"
+revision: 14961786
+archived: 2026-12-22
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kanchen sector locations
+Locations in the [[Kanchen sector - Legends|Kanchen sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

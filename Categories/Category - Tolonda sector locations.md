@@ -1,11 +1,18 @@
 ---
 title: "Category:Tolonda sector locations"
+aliases:
+  - "Category:Tolonda sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tolonda_sector_locations"
+revision: 14866679
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tolonda sector locations
+Locations in the [[Tolonda sector - Legends|Tolonda sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

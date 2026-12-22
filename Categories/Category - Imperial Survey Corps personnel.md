@@ -1,11 +1,17 @@
 ---
 title: "Category:Imperial Survey Corps personnel"
+aliases:
+  - "Category:Imperial Survey Corps personnel"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Survey_Corps_personnel"
+revision: 15597369
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Empire military personnel]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Survey Corps personnel
+For all personnel working for the [[Imperial Survey Corps - Legends|Imperial Survey Corps]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

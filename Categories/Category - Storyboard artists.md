@@ -1,11 +1,21 @@
 ---
 title: "Category:Storyboard artists"
+aliases:
+  - "Category:Storyboard artists"
+source: "https://starwars.fandom.com/wiki/Category:Storyboard_artists"
+revision: 14083157
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Artists who created storyboards for *[[Star Wars]]* products.
 
-# Storyboard artists
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hikaye_%C3%A7izimi_sanat%C3%A7%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

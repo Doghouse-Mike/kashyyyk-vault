@@ -7,8 +7,8 @@ aliases:
   - "Tr'a Saa"
   - "Tra Saa"
 source: "https://starwars.fandom.com/wiki/T'ra_Saa/Legends"
-revision: 15875773
-archived: 2026-12-03
+revision: 15890097
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -241,6 +241,7 @@ In [[Star Wars - Darkness|*Darkness*]] Saa has a golden [[Lightsaber - Legends|l
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Toy Wars]]" — [[Star Wars Insider 107|*Star Wars Insider* 107]] (reprinted in [[The Best of Star Wars Insider Volume 3|*The Best of Star Wars Insider* Volume 3]])

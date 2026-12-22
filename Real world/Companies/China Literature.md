@@ -1,8 +1,8 @@
 ---
 title: "China Literature"
 source: "https://starwars.fandom.com/wiki/China_Literature"
-revision: 15777178
-archived: 2026-12-02
+revision: 15901859
+archived: 2026-12-21
 categories:
   - "[[Category - Publishing companies (real-world)]]"
 kind: "Companies"
@@ -28,3 +28,7 @@ tags:
 ## External links
 
 - [Official website](https://yuewen.com) ([backup link](https://web.archive.org/web/20110208220420/https://yuewen.com))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/China_Literature)

@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Helmet Collection 78"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_78"
-revision: 15115382
-archived: 2026-12-03
+revision: 15895898
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -20,7 +20,7 @@ tags:
 > | Editor(s) | [[Andrew Kemp]][^HC-Credits-1] |
 > | Contributor(s) | • [[Iain Lowson]] (author)[^HC-Credits-1]<br>• [[Graham Miller]] (designer)[^HC-Credits-1] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[July 12]], [[2016]] (France)[^France-2] |
 > | International releases | [[December 26]], [[2018]] (UK)[^Date-3] |
 > | Pages | 20 |
@@ -30,7 +30,7 @@ tags:
 > | Previous | [[Star Wars Helmet Collection 77\|Issue 77]] |
 > | Next | [[Star Wars Helmet Collection 79\|Issue 79]] |
 
-***Star Wars Helmet Collection* 78** is the seventy-eighth issue of *[[Star Wars Helmet Collection]]*, published by [[De Agostini]]. The issue includes a 1:5 scale replica of a [[Zuckuss]]' [[Helmet|helmet]]. It was published on [[July 12]], [[2016]] in France by the Altaya brand as issue #48 and on [[December 26]], [[2018]] in the United Kingdom.
+***Star Wars Helmet Collection* 78** is the seventy-eighth issue of *[[Star Wars Helmet Collection]]*, published by [[DeAgostini|De Agostini]]. The issue includes a 1:5 scale replica of a [[Zuckuss]]' [[Helmet|helmet]]. It was published on [[July 12]], [[2016]] in France by the Altaya brand as issue #48 and on [[December 26]], [[2018]] in the United Kingdom.
 
 ## Contents
 
@@ -114,7 +114,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Space station]]   - [[Death Star]]     - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]]       - [[Death Star conference room]] (Picture only) - [[Starship]]   - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]     - *[[Executor]]*   - [[G-1A starfighter]]     - *[[Mist Hunter]]*   - [[IPV-2C Stealth Corvette]] (Indirect mention only)     - *[[Carrion Spike]]* (Indirect mention only)     - [[Stealth ship (Galactic Republic)\|Stealth ship]] (Indirect mention only)   - [[Lucrehulk-class battleship\|*Lucrehulk*-class Battleship]] (Indirect mention only)     - [[Unidentified Lucrehulk-class battleship (Ryloth)\|Unidentified *Lucrehulk*-class Battleship]]   - *[[Malevolence]]*   - [[Star Destroyer]]     - [[Venator-class Star Destroyer\|*Venator*-class Star Destroyer]]       - *[[Defender]]*       - *[[Resolute]]*       - [[Unidentified Venator-class Star Destroyer (Teth)\|Unidentified *Venator*-class Star Destroyer]]   - [[Starfighter]]   - [[Trench's flagship]]   - *[[Twilight]]* (Indirect mention only)   - [[YT-1300 light freighter]]     - *[[Millennium Falcon]]* - [[Transport]] |
+| - [[Space station]]   - [[Death Star]]     - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]]       - [[Death Star conference room]] (Picture only) - [[Starship]]   - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]     - *[[Executor]]*   - [[G-1A heavy starfighter]]     - *[[Mist Hunter]]*   - [[IPV-2C Stealth Corvette]] (Indirect mention only)     - *[[Carrion Spike]]* (Indirect mention only)     - [[Stealth ship (Galactic Republic)\|Stealth ship]] (Indirect mention only)   - [[Lucrehulk-class battleship\|*Lucrehulk*-class Battleship]] (Indirect mention only)     - [[Unidentified Lucrehulk-class battleship (Ryloth)\|Unidentified *Lucrehulk*-class Battleship]]   - *[[Malevolence]]*   - [[Star Destroyer]]     - [[Venator-class Star Destroyer\|*Venator*-class Star Destroyer]]       - *[[Defender]]*       - *[[Resolute]]*       - [[Unidentified Venator-class Star Destroyer (Teth)\|Unidentified *Venator*-class Star Destroyer]]   - [[Starfighter]]   - [[Trench's flagship]]   - *[[Twilight]]* (Indirect mention only)   - [[YT-1300 light freighter]]     - *[[Millennium Falcon]]* - [[Transport]] |
 | --- |
 
 Weapons and technology
@@ -130,8 +130,8 @@ Miscellanea
 ## Notes and references
 
 [^HC-Credits-1]: Email from on [[July 26]], [[2025]] — Used with permission
-[^France-2]: [Star Wars Casques de Collection](https://web.archive.org/web/20160910224729/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on September 10, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956))
-[^Date-3]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[De Agostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that ***Star Wars Helmet Collection* 78** was published on [[December 26]], [[2018]].
+[^France-2]: [Star Wars Casques de Collection](https://web.archive.org/web/20160910224729/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on September 10, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956))
+[^Date-3]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[DeAgostini|De Agostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that ***Star Wars Helmet Collection* 78** was published on [[December 26]], [[2018]].
 
 \
 

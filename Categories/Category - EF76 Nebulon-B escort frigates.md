@@ -1,15 +1,32 @@
 ---
 title: "Category:EF76 Nebulon-B escort frigates"
+aliases:
+  - "Category:EF76 Nebulon-B escort frigates"
+source: "https://starwars.fandom.com/wiki/Category:EF76_Nebulon-B_escort_frigates"
+revision: 13601040
+archived: 2026-12-21
+categories:
+  - "[[Category - Frigates]]"
+  - "[[Category - Kuat Drive Yards products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[EF76 Nebulon-B escort frigate|EF76 Nebulon-B escort frigates]].
 
-# EF76 Nebulon-B escort frigates
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Nebulon-B_Fregatten)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Fragatas_de_escolta_Nebul%C3%B3n-B)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A_EF76-%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%9D%E1%83%9C-B_%E1%83%A1%E1%83%90%E1%83%94%E1%83%A1%E1%83%99%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%9D_%E1%83%A4%E1%83%A0%E1%83%94%E1%83%92%E1%83%90%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Nebulon-B_Frigates)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Fragatas_de_escolta_Nebulon-B)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:EF76_Nebulon-B_eskort_f%C4%B1rkateynleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (149)
+## Pages in this category (150)
 
 - [[Abolisher (EF76 Nebulon-B escort frigate)]]
 - [[Akaga]]
@@ -23,6 +40,7 @@ tags:
 - [[Blue Fox]]
 - [[Boash'ua]]
 - [[Boltthrower]]
+- [[Category - Imperial Patrol Frigates|Category:Imperial Patrol Frigates]]
 - [[Chancellor (frigate)]]
 - [[Childerly]]
 - [[Compton]]

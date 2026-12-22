@@ -1,11 +1,16 @@
 ---
 title: "Category:Drach'nam"
+aliases:
+  - "Category:Drach'nam"
+source: "https://starwars.fandom.com/wiki/Category:Drach'nam"
+revision: 3420557
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Drach'nam
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

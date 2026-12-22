@@ -3,8 +3,8 @@ title: "Braata/Legends"
 aliases:
   - "Braata/Legends"
 source: "https://starwars.fandom.com/wiki/Braata/Legends"
-revision: 15796293
-archived: 2026-12-02
+revision: 15885982
+archived: 2026-12-21
 categories:
   - "[[Category - Four Sages of Dwartii]]"
   - "[[Category - Government figures]]"
@@ -43,6 +43,7 @@ In the now defunct MMORPG *[[Star Wars Galaxies]]*, all four statues of the Sage
 ## Appearances
 
 - [[Darth Plagueis (novel)|*Darth Plagueis*]] (and [[Darth Plagueis (audiobook)|audiobook]]) (Indirect mention only)
+- [[Republic 61|*Republic* 61]] (Statue only)
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] (First appearance) (Statue only)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast Strikes Back]]" (Statue only)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Friends and Enemies]]" (Statue only)

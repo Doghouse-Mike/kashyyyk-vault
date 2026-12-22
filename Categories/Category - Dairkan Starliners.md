@@ -1,11 +1,15 @@
 ---
 title: "Category:Dairkan Starliners"
+aliases:
+  - "Category:Dairkan Starliners"
+source: "https://starwars.fandom.com/wiki/Category:Dairkan_Starliners"
+revision: 14091893
+archived: 2026-12-21
+categories:
+  - "[[Category - Luxury liners]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dairkan Starliners
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

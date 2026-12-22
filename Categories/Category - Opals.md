@@ -1,11 +1,16 @@
 ---
 title: "Category:Opals"
+aliases:
+  - "Category:Opals"
+source: "https://starwars.fandom.com/wiki/Category:Opals"
+revision: 15632356
+archived: 2026-12-22
+categories:
+  - "[[Category - Gemstones]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Opals
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

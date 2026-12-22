@@ -1,11 +1,21 @@
 ---
 title: "Category:Twin Stars of Kira adventures"
+aliases:
+  - "Category:Twin Stars of Kira adventures"
+source: "https://starwars.fandom.com/wiki/Category:Twin_Stars_of_Kira_adventures"
+revision: 11568139
+archived: 2026-12-22
+categories:
+  - "[[Category - West End Games adventures]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Adventures included in [[Twin Stars of Kira (sourcebook)|*Twin Stars of Kira*]].
 
-# Twin Stars of Kira adventures
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Twin_Stars_of_Kira_maceralar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

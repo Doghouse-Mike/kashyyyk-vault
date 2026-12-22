@@ -1,11 +1,18 @@
 ---
 title: "Category:Halm sector locations"
+aliases:
+  - "Category:Halm sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Halm_sector_locations"
+revision: 14904609
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Halm sector locations
+Locations in the [[Halm sector - Legends|Halm sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

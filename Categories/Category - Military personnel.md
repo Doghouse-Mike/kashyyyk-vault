@@ -1,15 +1,29 @@
 ---
 title: "Category:Military personnel"
+aliases:
+  - "Category:Military personnel"
+source: "https://starwars.fandom.com/wiki/Category:Military_personnel"
+revision: 13849341
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who served in militaries as [[Soldier|soldiers]], [[Pilot|pilots]], strategists, [[Commando|commandos]], [[Officer|officers]], etc.
 
-# Military personnel
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%AB%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Cz%C5%82onkowie_si%C5%82_zbrojnych)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Pessoal_militar)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Askeri_personel_resimleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%92%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B2%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D0%BE%D0%B2%D1%86%D1%96)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (176)
+## Pages in this category (212)
 
 - [[Abediah Viess' sergeant]]
 - [[Areilla Nastascha]]
@@ -25,6 +39,42 @@ tags:
 - [[Blark]]
 - [[Briggs (Cularin Militia)]]
 - [[Broof Yurdel]]
+- [[Category - Alderaan military personnel|Category:Alderaan military personnel]]
+- [[Category - Alliance Military members|Category:Alliance Military members]]
+- [[Category - Antarian Rangers|Category:Antarian Rangers]]
+- [[Category - Antilles's Rogues|Category:Antilles's Rogues]]
+- [[Category - Beast Riders|Category:Beast Riders]]
+- [[Category - Bespin Wing Guards|Category:Bespin Wing Guards]]
+- [[Category - Chiss Ascendancy military personal|Category:Chiss Ascendancy military personal]]
+- [[Category - Combat instructors and training officers|Category:Combat instructors and training officers]]
+- [[Category - Confederation military personnel|Category:Confederation military personnel]]
+- [[Category - Corellian military personnel|Category:Corellian military personnel]]
+- [[Category - Cularin Militia members|Category:Cularin Militia members]]
+- [[Category - Defectors and deserters|Category:Defectors and deserters]]
+- [[Category - E'ronoh's military personnel|Category:E'ronoh's military personnel]]
+- [[Category - Eiram's military personnel|Category:Eiram's military personnel]]
+- [[Category - Eternal Empire military|Category:Eternal Empire military]]
+- [[Category - Galactic Alliance Defense Force members|Category:Galactic Alliance Defense Force members]]
+- [[Category - Galactic Alliance Security members|Category:Galactic Alliance Security members]]
+- [[Category - Galactic Republic military personnel|Category:Galactic Republic military personnel]]
+- [[Category - Imperial military personnel|Category:Imperial military personnel]]
+- [[Category - Justicars|Category:Justicars]]
+- [[Category - Khoonda Militiamen|Category:Khoonda Militiamen]]
+- [[Category - Kiffu Guardians|Category:Kiffu Guardians]]
+- [[Category - Mercenaries|Category:Mercenaries]]
+- [[Category - Military personnel by rank|Category:Military personnel by rank]]
+- [[Category - Navy of Thaere members|Category:Navy of Thaere members]]
+- [[Category - New Republic Defense Force personnel|Category:New Republic Defense Force personnel]]
+- [[Category - Onderon military personnel|Category:Onderon military personnel]]
+- [[Category - Peace Brigaders|Category:Peace Brigaders]]
+- [[Category - Personnel of Ranulph Tarkin's paramilitary|Category:Personnel of Ranulph Tarkin's paramilitary]]
+- [[Category - Pijali security forces personnel|Category:Pijali security forces personnel]]
+- [[Category - Resistance fighters|Category:Resistance fighters]]
+- [[Category - Sith military personnel|Category:Sith military personnel]]
+- [[Category - Sons and Daughters of Freedom|Category:Sons and Daughters of Freedom]]
+- [[Category - Trade Federation military members|Category:Trade Federation military members]]
+- [[Category - Warlords|Category:Warlords]]
+- [[Category - Yuuzhan Vong warriors|Category:Yuuzhan Vong warriors]]
 - [[Chosen (Nuso Esva)]]
 - [[Clieg Whitsun]]
 - [[Cort Davin]]

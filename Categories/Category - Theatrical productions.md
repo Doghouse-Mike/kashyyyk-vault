@@ -1,19 +1,25 @@
 ---
 title: "Category:Theatrical productions"
+aliases:
+  - "Category:Theatrical productions"
+source: "https://starwars.fandom.com/wiki/Category:Theatrical_productions"
+revision: 2070942
+archived: 2026-12-22
+categories:
+  - "[[Category - Performing arts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Theatrical productions
+Category containing various live-action productions, including theatrical plays, ballets, space operas and musicals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (35)
+## Pages in this category (36)
 
 - [[An Evening with Gaya]]
 - [[Annie]]
 - [[Avenue Q]]
+- [[Category - Operas|Category:Operas]]
 - [[Coruscani and I]]
 - [[CSL Starshow]]
 - [[Evocar (play)]]

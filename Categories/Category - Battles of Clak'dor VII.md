@@ -1,11 +1,22 @@
 ---
 title: "Category:Battles of Clak'dor VII"
+aliases:
+  - "Category:Battles of Clak'dor VII"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Clak'dor_VII"
+revision: 14185357
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Mayagil sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles, missions, conflicts, etc. on or around [[Clak'dor VII - Legends|Clak'dor VII]].
 
-# Battles of Clak'dor VII
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Clak%27dor_VII_sava%C5%9Flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Toprawans"
+aliases:
+  - "Category:Toprawans"
+source: "https://starwars.fandom.com/wiki/Category:Toprawans"
+revision: 13055921
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Toprawans
+This category is for individuals living on or native to [[Toprawa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -9,8 +9,8 @@ aliases:
   - "Model J1 Palm Blaster"
   - "Model J1 palm blaster"
 source: "https://starwars.fandom.com/wiki/Model_J1_\"Happy_Surprise\"_Palm_Blaster"
-revision: 15465587
-archived: 2026-12-02
+revision: 15902083
+archived: 2026-12-21
 categories:
   - "[[Category - Hold-out blasters]]"
   - "[[Category - Legends articles]]"
@@ -51,7 +51,7 @@ The weapon's name was actually the weapon's name in [[Rodese - Legends|Rodese]]â
 - *[[Galaxy Guide 9 - Fragments from the Rim|Galaxy Guide 9: Fragments from the Rim]]* (as Happy Surprise hold-out blaster)
 - *[[Galladinium's Fantastic Technology]]* (as Happy Surprise)
 - *[[Arms & Equipment Guide]]* (First identified as Model J1 "Happy Surprise" Palm Blaster)
-- *[[The Complete Star Wars Encyclopedia]]* (as happy surprise," "J1)
+- *[[The Complete Star Wars Encyclopedia]]* (as "Happy surprise," J1)
 
 ## Notes and references
 

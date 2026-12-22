@@ -1,15 +1,27 @@
 ---
 title: "Category:Starship weaponry"
+aliases:
+  - "Category:Starship weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Starship_weaponry"
+revision: 15103399
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship components]]"
+  - "[[Category - Weapons by scale]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Weapons that are used on/by starships.
 
-# Starship weaponry
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Y%C4%B1ld%C4%B1z_gemisi_silahlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (61)
+## Pages in this category (68)
 
 - [[1D servo turret]]
 - [[Anti-matter pod]]
@@ -23,6 +35,13 @@ tags:
 - [[Breacher One]]
 - [[Breacher Two (Springhawk)]]
 - [[Breacher Two (Vigilant)]]
+- [[Category - Air-to-air missiles|Category:Air-to-air missiles]]
+- [[Category - Starship weapon components|Category:Starship weapon components]]
+- [[Category - Starship-mounted blaster cannons|Category:Starship-mounted blaster cannons]]
+- [[Category - Starship-mounted ion cannons|Category:Starship-mounted ion cannons]]
+- [[Category - Starship-mounted laser cannons|Category:Starship-mounted laser cannons]]
+- [[Category - Starship-mounted launchers|Category:Starship-mounted launchers]]
+- [[Category - Starship-mounted projectile weapons|Category:Starship-mounted projectile weapons]]
 - [[Cluster bomb launcher]]
 - [[Concussion sphere]]
 - [[Disruptor cannon]]

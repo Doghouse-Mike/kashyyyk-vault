@@ -1,11 +1,19 @@
 ---
 title: "Category:Couronne sector locations"
+aliases:
+  - "Category:Couronne sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Couronne_sector_locations"
+revision: 14902002
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Couronne sector locations
+Locations in the [[Couronne sector - Legends|Couronne sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

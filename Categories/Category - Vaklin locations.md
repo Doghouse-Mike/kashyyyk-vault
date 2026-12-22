@@ -1,11 +1,18 @@
 ---
 title: "Category:Vaklin locations"
+aliases:
+  - "Category:Vaklin locations"
+source: "https://starwars.fandom.com/wiki/Category:Vaklin_locations"
+revision: 15148249
+archived: 2026-12-22
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vaklin locations
+Locations on the planet [[Vaklin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

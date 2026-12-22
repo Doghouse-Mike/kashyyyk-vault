@@ -1,15 +1,24 @@
 ---
 title: "Category:2005 releases"
+aliases:
+  - "Category:2005 releases"
+source: "https://starwars.fandom.com/wiki/Category:2005_releases"
+revision: 12548602
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 2005 releases
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:2005_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:2005_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (176)
+## Pages in this category (178)
 
 - [[2005 Topps Star Wars - Revenge of the Sith|2005 Topps Star Wars: Revenge of the Sith]]
 - [[2005 Topps Star Wars - Revenge of the Sith Widevision|2005 Topps Star Wars: Revenge of the Sith Widevision]]
@@ -17,6 +26,8 @@ tags:
 - [[A Hunter's Fate - Greedo's Tale (webstrip)|A Hunter's Fate: Greedo's Tale (webstrip)]]
 - [[AT-AT Imperial Walker Colossal Pack]]
 - [[Attack of the Clones (German audio drama)]]
+- [[Category - 2005 articles and stories|Category:2005 articles and stories]]
+- [[Category - 2005 miscellaneous releases|Category:2005 miscellaneous releases]]
 - [[Chapter 21 (Star Wars - Clone Wars)|Chapter 21 (Star Wars: Clone Wars)]]
 - [[Chapter 22 (Star Wars - Clone Wars)|Chapter 22 (Star Wars: Clone Wars)]]
 - [[Chapter 23 (Star Wars - Clone Wars)|Chapter 23 (Star Wars: Clone Wars)]]

@@ -1,11 +1,14 @@
 ---
 title: "Category:Cut content from Star Wars: Empire at War"
+aliases:
+  - "Category:Cut content from Star Wars: Empire at War"
+source: "https://starwars.fandom.com/wiki/Category:Cut_content_from_Star_Wars:_Empire_at_War"
+revision: 14074045
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cut content from Star Wars: Empire at War
+Cut content from *[[Star Wars - Empire at War|Star Wars: Empire at War]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

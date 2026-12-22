@@ -1,8 +1,8 @@
 ---
 title: "Aurek-Bacta"
 source: "https://starwars.fandom.com/wiki/Aurek-Bacta"
-revision: 15286201
-archived: 2026-12-02
+revision: 15906045
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Murkhana locations]]"
@@ -11,7 +11,7 @@ kind: "Locations"
 tags:
   - fandom/starwars
 ---
-**Aurek-Bacta** was the designation of a [[Galactic Republic - Legends|Republic]] rally point in [[Murkhana City - Legends|Murkhana City]] during the [[Battle of Murkhana (Clone Wars)|Battle]] of [[Murkhana - Legends|Murkhana]]. At this point, [[Clone Commander - Legends|Clone Commander]] [[Salvo (clone trooper)|Salvo]] ordered [[Climber (clone)|Climber]] and [[Ion Team]] to set an ambush for [[Roan Shryne]] at the rally point. Climber, disbelieving [[Order 66 - Legends|Order 66]], instead ambushed Salvo and incapacitated him while Shryne escaped.[^Rise-of-Darth-Vader-1]
+**Aurek-Bacta** was the designation of a [[Galactic Republic - Legends|Republic]] rally point in [[Murkhana City - Legends|Murkhana City]] during the [[Battle of Murkhana (Clone Wars)|Battle]] of [[Murkhana - Legends|Murkhana]]. At this point, [[Clone Commander - Legends|Clone Commander]] [[Salvo (clone trooper)|Salvo]] ordered [[Climber (clone)|Climber]] and [[Ion Team]] to set an ambush for [[Roan Shryne - Legends|Roan Shryne]] at the rally point. Climber, disbelieving [[Order 66 - Legends|Order 66]], instead ambushed Salvo and incapacitated him while Shryne escaped.[^Rise-of-Darth-Vader-1]
 
 ## Appearances
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Ividal sector"
+aliases:
+  - "Category:Battles in the Ividal sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Ividal_sector"
+revision: 15021956
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Mid Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Ividal sector
+Battles in the [[Ividal sector - Legends|Ividal sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

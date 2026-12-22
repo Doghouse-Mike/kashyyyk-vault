@@ -1,11 +1,17 @@
 ---
 title: "Category:Seasons of Socorro"
+aliases:
+  - "Category:Seasons of Socorro"
+source: "https://starwars.fandom.com/wiki/Category:Seasons_of_Socorro"
+revision: 15426642
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Socorro]]"
+  - "[[Category - Seasons]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Seasons of Socorro
+This category is for seasons of [[Socorro - Legends|Socorro]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

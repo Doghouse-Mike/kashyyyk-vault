@@ -1,8 +1,8 @@
 ---
 title: "Ekim Ryelli"
 source: "https://starwars.fandom.com/wiki/Ekim_Ryelli"
-revision: 15765853
-archived: 2026-12-02
+revision: 15890090
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -59,6 +59,10 @@ Four years later, in the final days of the Clone Wars, the Jedi Master was sent 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Hammer (short story)|Hammer]]" — [[Star Wars Insider 147|*Star Wars Insider* 147]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 2|Star Wars Insider: The Fiction Collection Volume 2]]*)
+
+## Sources
+
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 
 ## Notes and references
 

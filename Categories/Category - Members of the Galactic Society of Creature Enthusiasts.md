@@ -1,11 +1,23 @@
 ---
 title: "Category:Members of the Galactic Society of Creature Enthusiasts"
+aliases:
+  - "Category:Members of the Galactic Society of Creature Enthusiasts"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_the_Galactic_Society_of_Creature_Enthusiasts"
+revision: 13607074
+archived: 2026-12-22
+categories:
+  - "[[Category - Biologists]]"
+  - "[[Category - Galactic Society of Creature Enthusiasts]]"
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Galactic Society of Creature Enthusiasts]].
 
-# Members of the Galactic Society of Creature Enthusiasts
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Yarat%C4%B1k_Severler_Toplulu%C4%9Fu_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

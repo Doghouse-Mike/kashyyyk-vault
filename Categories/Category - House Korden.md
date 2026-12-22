@@ -1,11 +1,18 @@
 ---
 title: "Category:House Korden"
+aliases:
+  - "Category:House Korden"
+source: "https://starwars.fandom.com/wiki/Category:House_Korden"
+revision: 15629574
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+  - "[[Category - Noble houses]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# House Korden
+Members of [[House Korden]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

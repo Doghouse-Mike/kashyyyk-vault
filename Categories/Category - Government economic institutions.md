@@ -1,11 +1,17 @@
 ---
 title: "Category:Government economic institutions"
+aliases:
+  - "Category:Government economic institutions"
+source: "https://starwars.fandom.com/wiki/Category:Government_economic_institutions"
+revision: 8759283
+archived: 2026-12-21
+categories:
+  - "[[Category - Bureaucratic and government organizations]]"
+  - "[[Category - Economic institutions]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Government economic institutions
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Merj"
 aliases:
   - "Morseerian homeworld"
 source: "https://starwars.fandom.com/wiki/Merj"
-revision: 15478148
-archived: 2026-12-02
+revision: 15897964
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems planets]]"
@@ -58,7 +58,7 @@ tags:
 > ―[[Orson Callan Krennic]] to [[Has Obitt]]
 >
 
-**Merj** was a [[Planet|planet]][^Catalyst-2] in the [[Outer Rim Territories]][^Appendix-1] that was the [[Homeworld|homeworld]] of the [[Methane|methane]]-breathing [[Morseerian]] [[Species|species]]. During the [[Clone Wars]], it was a member world of the [[Confederacy of Independent Systems]]. Around this [[Time|time]], it clandestinely received equipment and supplies from [[Smuggler|smugglers]], including [[Has Obitt]]. As part of the war effort against the [[Galactic Republic]], Morseerian [[Scientist|scientists]] on the planet worked to develop a [[Biological warfare|biological warfare]] agent against the [[Grand Army of the Republic]]'s [[Clone trooper|clone troopers]], prompting a [[Mission to Merj|mission]] to put an end to the research as well as abduct the scientists as bargaining chips for a planned [[Vallt Rescue Operation|prisoner exchange]].[^Catalyst-2]
+**Merj** was a [[Planet|planet]][^Catalyst-2] in the [[Outer Rim Territories]][^Appendix-1] that was the [[Homeworld|homeworld]] of the [[Methane|methane]]-breathing [[Morseerian]] [[Species|species]]. During the [[Clone Wars]], it was a member world of the [[Confederacy of Independent Systems]]. Around this [[Time|time]], it clandestinely received equipment and supplies from [[Smuggler|smugglers]], including [[Has Obitt]]. As part of the war effort against the [[Galactic Republic]], Morseerian [[Scientist|scientists]] on the planet worked to develop a [[Biological warfare|biological warfare]] [[Anti-clone virus|agent]] against the [[Grand Army of the Republic]]'s [[Clone trooper|clone troopers]], prompting a [[Mission to Merj|mission]] to put an end to the research as well as abduct the scientists as bargaining chips for a planned [[Vallt Rescue Operation|prisoner exchange]].[^Catalyst-2]
 
 ## Appearances
 
@@ -70,6 +70,7 @@ tags:
 - *[[Star Wars - Alien Archive|Star Wars: Alien Archive]]*
 - [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) (Appears as point(s) on [[The galaxy|galactic]] map(s))
 - *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]* (Appears as point(s) on [[The galaxy|galactic]] map(s))
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 - [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]] ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map)) (Appears as point(s) on [[The galaxy|galactic]] map(s))
 
 ## Notes and references

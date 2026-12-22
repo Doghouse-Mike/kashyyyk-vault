@@ -1,8 +1,8 @@
 ---
 title: "Mission to obtain a Type A vector coil"
 source: "https://starwars.fandom.com/wiki/Mission_to_obtain_a_Type_A_vector_coil"
-revision: 15475194
-archived: 2026-12-02
+revision: 15900832
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 4 ABY]]"
   - "[[Category - Battles of Kashyyyk]]"
@@ -22,7 +22,7 @@ tags:
 >
 > | | |
 > |---|---|
-> | Previous | • [[Skirmish on Coruscant (Kyber Saber)\|Skirmish on Coruscant]][^ROTKS-1]<br>• [[Mission to investigate Mygeeto]][^ROTKS-1] |
+> | Previous | • [[Clash on Coruscant - LEGO\|Clash on Coruscant]][^ROTKS-1]<br>• [[Mission to investigate Mygeeto]][^ROTKS-1] |
 > | Next | [[Skirmish with an Imperial Star Destroyer]][^TIB-2] |
 > | Conflict | [[Galactic Civil War]][^Home-One-3] |
 > | Objective | Obtain a Type A vector coil[^Home-One-3] |

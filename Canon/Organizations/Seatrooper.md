@@ -1,8 +1,8 @@
 ---
 title: "Seatrooper"
 source: "https://starwars.fandom.com/wiki/Seatrooper"
-revision: 15818733
-archived: 2026-12-03
+revision: 15889731
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire stormtrooper variants]]"
@@ -51,14 +51,16 @@ At one point, several [[Standard year|years]] prior to the [[Battle of Yavin]], 
 
 ## Behind the scenes
 
-![The original seatroopers as depicted in Star Wars 74: The Iskalon Effect|200](https://static.wikia.nocookie.net/starwars/images/1/1f/Seatroopers_Iskalon_Effect.jpg/revision/latest/scale-to-width-down/800)
+![The original seatroopers as depicted in Star Wars 74: The Iskalon Effect|300](https://static.wikia.nocookie.net/starwars/images/1/1f/Seatroopers_Iskalon_Effect.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > The original seatroopers as depicted in Star Wars 74: The Iskalon Effect
 
 The original seatroopers as depicted in *Star Wars 74: The Iskalon Effect*
 
-Seatroopers originally appeared in the [[1983]] [[Star Wars Legends|*Star Wars* Legends]] [[Marvel Comics|comic issue]] [[Star Wars (1977) 74|*Star Wars* (1977) 74]].[^The-Iskalon-Effect-5] They later reappeared in [[Canon|canon]] in [[Jason Fry]]'s [[2015]] junior novel *[[Servants of the Empire - Rebel in the Ranks|Servants of the Empire: Rebel in the Ranks]]*.[^RitR-1] The seatrooper was first pictured in canon in [[Darth Vader (2017) 15|*Darth Vader* (2017) 15]], a [[2018]] comic authored by [[Charles Soule]] and penciled by [[Giuseppe Camuncoli]].[^Dark-Lord-15-2]
+Seatroopers first appeared in [[Canon|canon]] in [[Jason Fry]]'s [[2015]] junior novel *[[Servants of the Empire - Rebel in the Ranks|Servants of the Empire: Rebel in the Ranks]]*.[^RitR-1] The seatrooper was first pictured in canon[^Dark-Lord-15-2] on [[April 25]], [[2018]][^Marvel-5] through their appearance within [[Darth Vader (2017) 15|issue fifteen]] of the canon comic book series *[[Star Wars - Darth Vader (2017)|Star Wars: Darth Vader]]* by writer [[Charles Soule]] and illustrator [[Giuseppe Camuncoli]].[^Dark-Lord-15-2]
+
+Seatroopers originated in the [[Star Wars Legends|*Star Wars* Legends]] contiunity, wherein they debuted within the [[1983]] comic issue [[Star Wars (1977) 74|*Star Wars* (1977) 74]].[^The-Iskalon-Effect-6]
 
 ## Appearances
 
@@ -80,4 +82,5 @@ Seatroopers originally appeared in the [[1983]] [[Star Wars Legends|*Star Wars* 
 [^Dark-Lord-15-2]: [[Darth Vader (2017) 15|*Darth Vader* (2017) 15]]
 [^Imperial-Cadet-2-3]: [[Han Solo - Imperial Cadet 2|*Han Solo - Imperial Cadet* 2]]
 [^The-Princess-and-the-Scoundrel-4]: *[[The Princess and the Scoundrel]]*
-[^The-Iskalon-Effect-5]: [[Star Wars (1977) 74|*Star Wars* (1977) 74]]
+[^Marvel-5]: [Darth Vader (2017) #15](https://www.marvel.com/comics/issue/66907/darth_vader_2017_15) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180423025603/https://www.marvel.com/comics/issue/66907/darth_vader_2017_15))
+[^The-Iskalon-Effect-6]: [[Star Wars (1977) 74|*Star Wars* (1977) 74]]

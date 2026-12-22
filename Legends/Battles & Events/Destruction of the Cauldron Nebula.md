@@ -1,8 +1,8 @@
 ---
 title: "Destruction of the Cauldron Nebula"
 source: "https://starwars.fandom.com/wiki/Destruction_of_the_Cauldron_Nebula"
-revision: 15764796
-archived: 2026-12-02
+revision: 15886968
+archived: 2026-12-21
 categories:
   - "[[Category - Artificial disasters]]"
   - "[[Category - Battles in 11 ABY]]"
@@ -35,7 +35,7 @@ Meanwhile, under the influence of the spirit of the [[Sith Lord - Legends|Sith L
 
 ## The destruction of the nebula
 
-Kyp arrived in the nebula and used [[The Force - Legends|the Force]] to find the exact location of Daala's ships. He fired off seven [[Resonance torpedo|resonance torpedos]], one for each star in the nebula, and pulled away to wait until the stars exploded a few hours later. However, as he waited, the [[Star Destroyer - Legends|Star Destroyers]] began powering up their [[Sublight engine - Legends|sublight drives]], to leave for Coruscant. Kyp became angry and decided to try and make Daala stay there. As the Star Destroyers prepared to engage their [[Hyperdrive - Legends|hyperdrives]], he opened fire on the *Gorgon* with the Sun Crusher's [[Laser cannon - Legends|laser cannons]]. [[Captain - Legends|Captain]] [[Mullinore]] informed Daala that he had identified the attacker as the Sun Crusher and she ordered two [[TIE - ln space superiority starfighter - Legends|TIE/LN starfighter]] squadrons to launch to try and capture it.[^DA-1]
+Kyp arrived in the nebula and used [[The Force - Legends|the Force]] to find the exact location of Daala's ships. He fired off seven [[Resonance torpedo|resonance torpedos]], one for each [[Blue supergiant|blue supergiant]] [[Star - Legends|star]] in the nebula, and pulled away to wait until the stars exploded a few hours later. However, as he waited, the [[Star Destroyer - Legends|Star Destroyers]] began powering up their [[Sublight engine - Legends|sublight drives]], to leave for Coruscant. Kyp became angry and decided to try and make Daala stay there. As the Star Destroyers prepared to engage their [[Hyperdrive - Legends|hyperdrives]], he opened fire on the *Gorgon* with the Sun Crusher's [[Laser cannon - Legends|laser cannons]]. [[Captain - Legends|Captain]] [[Mullinore]] informed Daala that he had identified the attacker as the Sun Crusher and she ordered two [[TIE - ln space superiority starfighter - Legends|TIE/LN starfighter]] squadrons to launch to try and capture it.[^DA-1]
 
 The Sun Crusher began to fly away and Daala wondered why it was no longer attacking them, as she ordered her ships to move about, so as to lock their [[Tractor beam - Legends|tractor beams]] onto the Sun Crusher. [[Commander - Legends|Commander]] [[Kratas]] told her that this would be difficult, due to the Sun Crusher's high speed, but she ordered him to try anyway. Kyp then commed the *Gorgon* with a voice-only transmission and revealed to Daala his identity. She told him that, if he surrendered the Sun Crusher to them intact, she would take him to any planet of his choice. He refused and ended the conversation.[^DA-1]
 

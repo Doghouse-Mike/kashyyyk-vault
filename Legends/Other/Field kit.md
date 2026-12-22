@@ -3,8 +3,8 @@ title: "Field kit"
 aliases:
   - "Field Kit"
 source: "https://starwars.fandom.com/wiki/Field_kit"
-revision: 15766777
-archived: 2026-12-02
+revision: 15891822
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Survival kits]]"
@@ -24,6 +24,7 @@ A field kit that contained the standard collection of supplies weighed between s
 ## Sources
 
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- [[Kira Lar, Human Rebel Soldier]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429051722/http://www.wizards.com/starwars/article.asp?x=npc_kira)) ([original site](http://www.wizards.com/starwars/article.asp?x=npc_kira) is defunct)
 - *[[Star Wars Roleplaying Game Revised Core Rulebook]]*
 - [Fringe Benefits](https://web.archive.org/web/20090603070442/http://www.wizards.com/default.asp?x=starwars/article/sw20050106a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050106a) is defunct)
 - *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]*

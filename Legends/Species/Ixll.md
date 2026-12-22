@@ -1,8 +1,8 @@
 ---
 title: "Ixll"
 source: "https://starwars.fandom.com/wiki/Ixll"
-revision: 15000851
-archived: 2026-12-02
+revision: 15891247
+archived: 2026-12-21
 categories:
   - "[[Category - Avian and airborne sentient species]]"
   - "[[Category - Hutt Space sentient species]]"
@@ -68,6 +68,7 @@ When the New Republic evacuated the world in advance of the [[Galaxy Gun]]'s pro
 - *[[Star Wars Encyclopedia]]*
 - *[[The Essential Guide to Planets and Moons]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

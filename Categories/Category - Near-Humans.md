@@ -1,15 +1,27 @@
 ---
 title: "Category:Near-Humans"
+aliases:
+  - "Category:Near-Humans"
+source: "https://starwars.fandom.com/wiki/Category:Near-Humans"
+revision: 11165928
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Near-Human|Near-Humans]].
 
-# Near-Humans
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Casi-humanos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%97%E1%83%98%E1%83%97%E1%83%A5%E1%83%9B%E1%83%98%E1%83%A1-%E1%83%90%E1%83%93%E1%83%90%E1%83%9B%E1%83%98%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0nsanvariler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (95)
+## Pages in this category (175)
 
 - [[Aeradin]]
 - [[Aga Culpa]]
@@ -24,6 +36,86 @@ tags:
 - [[Boog]]
 - [[Bruce Mercy]]
 - [[Cabrool Nuum]]
+- [[Category - Anarrians|Category:Anarrians]]
+- [[Category - Aquar|Category:Aquar]]
+- [[Category - Argazdans|Category:Argazdans]]
+- [[Category - Arhan|Category:Arhan]]
+- [[Category - Biituians|Category:Biituians]]
+- [[Category - Bimms|Category:Bimms]]
+- [[Category - Blubreen|Category:Blubreen]]
+- [[Category - Boltrunians|Category:Boltrunians]]
+- [[Category - Bpfasshi|Category:Bpfasshi]]
+- [[Category - Brosins|Category:Brosins]]
+- [[Category - Chiss|Category:Chiss]]
+- [[Category - Dantari|Category:Dantari]]
+- [[Category - Dargas|Category:Dargas]]
+- [[Category - Echani|Category:Echani]]
+- [[Category - Ensos|Category:Ensos]]
+- [[Category - Enu|Category:Enu]]
+- [[Category - Epicanthix|Category:Epicanthix]]
+- [[Category - Etti|Category:Etti]]
+- [[Category - Excargans|Category:Excargans]]
+- [[Category - Ferroans|Category:Ferroans]]
+- [[Category - Firrerreo|Category:Firrerreo]]
+- [[Category - Fondorians|Category:Fondorians]]
+- [[Category - Galandans|Category:Galandans]]
+- [[Category - Ganathans|Category:Ganathans]]
+- [[Category - Geranites|Category:Geranites]]
+- [[Category - Grannan|Category:Grannan]]
+- [[Category - Hamadryas|Category:Hamadryas]]
+- [[Category - Hrakians|Category:Hrakians]]
+- [[Category - Icarii|Category:Icarii]]
+- [[Category - Imzig|Category:Imzig]]
+- [[Category - Kages|Category:Kages]]
+- [[Category - Kalzerians|Category:Kalzerians]]
+- [[Category - Keed|Category:Keed]]
+- [[Category - Keshians|Category:Keshians]]
+- [[Category - Keshiri|Category:Keshiri]]
+- [[Category - Kiffar|Category:Kiffar]]
+- [[Category - Locans|Category:Locans]]
+- [[Category - Lowen|Category:Lowen]]
+- [[Category - Meerians|Category:Meerians]]
+- [[Category - Mirialans|Category:Mirialans]]
+- [[Category - Morellians|Category:Morellians]]
+- [[Category - Mosciives|Category:Mosciives]]
+- [[Category - Mykes|Category:Mykes]]
+- [[Category - Nagai|Category:Nagai]]
+- [[Category - Near-Human Hybrids|Category:Near-Human Hybrids]]
+- [[Category - Nelwyn|Category:Nelwyn]]
+- [[Category - Niordi|Category:Niordi]]
+- [[Category - Nulls|Category:Nulls]]
+- [[Category - Nyriaanans|Category:Nyriaanans]]
+- [[Category - O'reenians|Category:O'reenians]]
+- [[Category - Ogemites|Category:Ogemites]]
+- [[Category - Pantorans|Category:Pantorans]]
+- [[Category - Petrusians|Category:Petrusians]]
+- [[Category - Pyn'gani|Category:Pyn'gani]]
+- [[Category - Qiraash|Category:Qiraash]]
+- [[Category - Ragithian Humans|Category:Ragithian Humans]]
+- [[Category - Rattataki|Category:Rattataki]]
+- [[Category - Reussi|Category:Reussi]]
+- [[Category - Ropagu|Category:Ropagu]]
+- [[Category - S'kytri|Category:S'kytri]]
+- [[Category - Samuac|Category:Samuac]]
+- [[Category - Sarkhai|Category:Sarkhai]]
+- [[Category - Shownarri|Category:Shownarri]]
+- [[Category - Sorrusians|Category:Sorrusians]]
+- [[Category - Stennes Shifters|Category:Stennes Shifters]]
+- [[Category - Teevans|Category:Teevans]]
+- [[Category - Theelins|Category:Theelins]]
+- [[Category - Themians|Category:Themians]]
+- [[Category - Tholothians|Category:Tholothians]]
+- [[Category - Tofs|Category:Tofs]]
+- [[Category - Turians|Category:Turians]]
+- [[Category - Ubese|Category:Ubese]]
+- [[Category - Umbarans|Category:Umbarans]]
+- [[Category - Vorzydiaks|Category:Vorzydiaks]]
+- [[Category - Vultans|Category:Vultans]]
+- [[Category - Wroonians|Category:Wroonians]]
+- [[Category - Yaka|Category:Yaka]]
+- [[Category - Zabrak|Category:Zabrak]]
+- [[Category - Zeltrons|Category:Zeltrons]]
+- [[Category - Zisians|Category:Zisians]]
 - [[Cene Gilvent]]
 - [[Chizz Major]]
 - [[Dafi (criminal)]]

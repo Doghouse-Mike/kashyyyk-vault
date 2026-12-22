@@ -1,8 +1,8 @@
 ---
 title: "Kakra system"
 source: "https://starwars.fandom.com/wiki/Kakra_system"
-revision: 15199902
-archived: 2026-12-02
+revision: 15887691
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square I-14]]"

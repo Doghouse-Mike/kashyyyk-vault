@@ -1,11 +1,19 @@
 ---
 title: "Category:Ships of the Maw fleet"
+aliases:
+  - "Category:Ships of the Maw fleet"
+source: "https://starwars.fandom.com/wiki/Category:Ships_of_the_Maw_fleet"
+revision: 13023055
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships of the Galactic Empire by group]]"
+  - "[[Category - Starships of the Imperial splinter factions]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ships of the Maw fleet
+This category is for the starships of the [[Maw fleet]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

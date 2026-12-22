@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of Eriadu"
+aliases:
+  - "Category:Organizations of Eriadu"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Eriadu"
+revision: 14943908
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Eriadu
+This category is for organizations of [[Eriadu]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

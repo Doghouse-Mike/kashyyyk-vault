@@ -3,8 +3,8 @@ title: "Benzi"
 aliases:
   - "Bezni"
 source: "https://starwars.fandom.com/wiki/Benzi"
-revision: 15703969
-archived: 2026-12-02
+revision: 15894962
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -73,4 +73,5 @@ Benzi was portrayed by [[Louis Martin (actor)|Louis Martin]] in the live-action 
 In other languages
 
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%91%E1%83%94%E1%83%9C%E1%83%96%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Benzi)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%99%E3%83%B3%E3%82%B8)

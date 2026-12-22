@@ -5,8 +5,8 @@ aliases:
   - "A-66"
   - "Alpha-66"
 source: "https://starwars.fandom.com/wiki/Muzzle/Legends"
-revision: 15781060
-archived: 2026-12-02
+revision: 15894237
+archived: 2026-12-21
 categories:
   - "[[Category - Alpha-class Advanced Recon Commandos]]"
   - "[[Category - Bodyguards]]"
@@ -95,7 +95,7 @@ The character of Muzzle was conceived by [[Ryan Kaufman (real person)|Ryan Kaufm
    "[[Underworld - A Galaxy of Scum and Villainy|Underworld: A Galaxy of Scum and Villainy]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First mentioned)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/RyanKaufman/42) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/42) is defunct)
+   [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/ryankaufman/42) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/42) is defunct)
 - [[Underworld Appendix - Swoops, Spice, and Wretched Rogues|Underworld Appendix: Swoops, Spice, and Wretched Rogues]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/member/insideronline/89/indexp3.html)) (content obsolete and backup link not available)
 - *[[The Complete Star Wars Encyclopedia]]*
 
@@ -105,7 +105,7 @@ The character of Muzzle was conceived by [[Ryan Kaufman (real person)|Ryan Kaufm
 [^Underworld-2]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Underworld - A Galaxy of Scum and Villainy|Underworld: A Galaxy of Scum and Villainy]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
 [^Guide-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Guide to the Grand Army of the Republic]]" — [[Star Wars Insider 84|*Star Wars Insider* 84]]
 [^CSWE-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 346 ("Muzzle")
-[^Blog-5]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/RyanKaufman/42) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/42) is defunct)
+[^Blog-5]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/ryankaufman/42) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/42) is defunct)
 [^Appendix-6]: [[Underworld Appendix - Swoops, Spice, and Wretched Rogues|Underworld Appendix: Swoops, Spice, and Wretched Rogues]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/member/insideronline/89/indexp3.html)) (content obsolete and backup link not available)
 
 In other languages

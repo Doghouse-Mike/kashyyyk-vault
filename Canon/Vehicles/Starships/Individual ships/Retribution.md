@@ -1,8 +1,8 @@
 ---
 title: "Retribution"
 source: "https://starwars.fandom.com/wiki/Retribution"
-revision: 15542371
-archived: 2026-12-03
+revision: 15889757
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Resurgent-class Star Destroyers]]"
@@ -74,7 +74,12 @@ tags:
 > | Navy | [[First Order Navy]][^Battlefront-II-3] |
 > | Owner(s) | [[Gideon Hask]][^Battlefront-II-3] |
 
-The ***Retribution*** was a [[First Order]] [[Resurgent-class Star Destroyer|*Resurgent*-class Star Destroyer]] that was present during the [[Cold War]] and the [[First Order-Resistance War|war]] between the First Order and the [[Resistance]]. In [[34 ABY]], it was under the ownership of [[Gideon Hask]] during the [[Battle of Kestro City]], it used to destroy the [[Corvus (Raider II-class)|*Corvus*]] while it was above [[Vardos]]. Later on during the conflict, the ship jumped to hyperspace with its destination being crucial to the First Order's plot to claim control over [[The galaxy|the galaxy]]. At the same time, it was [[Skirmish on the Retribution|infiltrated]] by [[Iden Versio]], [[Zay Versio]], [[Dio]], and [[Shriv Suurgav]] in an attempt to find out more about [[Project Resurrection]]. During the skirmish, it was damaged and pulled out of [[Hyperspace|hyperspace]] when Iden and Zay [[Skirmish on the Retribution|destroyed]] the [[Hyperdrive|hyperdrive]] core.[^Battlefront-II-3]
+> "*Alert! We have rouge TIE's advancing on the* Retribution*! Take them down!*"
+>
+> ―A First Order member
+>
+
+The ***Retribution*** was a [[First Order]] [[Resurgent-class Star Destroyer|*Resurgent*-class Star Destroyer]] that was present during the [[Cold War]] and the [[First Order-Resistance War|war]] between the First Order and the [[Resistance]]. In [[34 ABY]], it was under the ownership of [[Gideon Hask]] during the [[Battle of Kestro City]]. On Hask's command, the battleship opened fire on the [[Corvus (Raider II-class)|*Corvus*]] while it was above [[Vardos]], destroying the raider with ease. Later on during the conflict, the ship jumped to hyperspace with its destination being crucial to the First Order's plot to claim control over [[The galaxy|the galaxy]]. At the same time, it was [[Skirmish on the Retribution|infiltrated]] by [[Iden Versio]], [[Zay Versio]], [[Dio]], and [[Shriv Suurgav]] in an attempt to find out more about [[Project Resurrection]]. During the skirmish, it was damaged and pulled out of [[Hyperspace|hyperspace]] when Iden and Zay [[Skirmish on the Retribution|destroyed]] the [[Hyperdrive|hyperdrive]] core.[^Battlefront-II-3]
 
 ## Appearances
 

@@ -9,8 +9,8 @@ aliases:
   - "Westar-34 blaster"
   - "Westar-34 twin Dallorian blaster"
 source: "https://starwars.fandom.com/wiki/WESTAR-34_blaster_pistol"
-revision: 15822243
-archived: 2026-12-03
+revision: 15901161
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster pistols]]"
   - "[[Category - Canon articles]]"
@@ -81,7 +81,7 @@ During the [[Separatist Crisis]] in [[22 BBY]],[^Timelines-11] Jango Fett used h
 
 A young Boba Fett using the same blaster model as his father
 
-Jango's son [[Boba Fett]] would also make use of a custom set of WESTAR-34s during the early stages of his bounty hunting career in the [[Clone Wars]], wielding a WESTAR-34 throughout his mission to enact revenge on Windu[^R2-Come-Home-5] in [[21 BBY]][^Timelines-11] and using two WESTAR-34s against [[Kage Warriors]] during an [[Safe cargo objective|operation]] on the planet [[Quarzite]][^Bounty-7] in [[20 BBY]]. During the [[Imperial Era]] around [[10 BBY]],[^Timelines-11] Boba was still using a WESTAR-34, which he used during the [[Mission to Corellia (Nakano Lash's crew)|skirmish on Corellia]].[^BH-1-12] Ultimately, however, Boba would chose to take on the [[EE-3 carbine rifle]] as his preferred model of [[Blaster|blaster]].[^EncyclopediaComp-13]
+Jango's son [[Boba Fett]] would also make use of a custom set of WESTAR-34s during the early stages of his bounty hunting career in the [[Clone Wars]], wielding a WESTAR-34 throughout his mission to enact revenge on Windu[^R2-Come-Home-5] in [[21 BBY]][^Timelines-11] and using two WESTAR-34s against [[Kage Warriors]] during an [[Job on Quarzite|operation]] on the planet [[Quarzite]][^Bounty-7] in [[20 BBY]]. During the [[Imperial Era]] around [[10 BBY]],[^Timelines-11] Boba was still using a WESTAR-34, which he used during the [[Mission to Corellia (Nakano Lash's crew)|skirmish on Corellia]].[^BH-1-12] Ultimately, however, Boba would chose to take on the [[EE-3 carbine rifle]] as his preferred model of [[Blaster|blaster]].[^EncyclopediaComp-13]
 
 ### New Republic Era
 
@@ -93,7 +93,7 @@ Around the same time [[9 ABY]],[^Hunters-Date-15] during the competitive sportin
 
 WESTAR-34 blaster pistol, albeit unidentified, first appeared in the theatrical film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^Episode-II-4] which was released on [[May 16]], [[2002]].[^Season-2-Directors-16] The blaster pistol was later identified in the [[2015]] [[Dorling Kindersley]] reference book *[[Ultimate Star Wars]]*.[^USW-2]
 
-In the scenes where [[Zam Wesell]] is talking to Jango Fett and when she loads the kouhuns in the droid ASN-121 from *Star Wars*: Episode II *Attack of the Clones* Zam can be seen sporting a WESTAR-34 blaster pistol in her holster instead of the usual [[KYD-21 blaster pistol]] she uses in later scenes and keeps in the same holster.[^Episode-II-4] The first two scenes (with the WESTAR) were done during [pick-ups](https://en.wikipedia.org/wiki/Pick-up_(filmmaking%29) shooting in [[March]] [[2001]] in the [United Kingdom](https://en.wikipedia.org/wiki/United_Kingdom), while the others scenes were from [principal photography](https://en.wikipedia.org/wiki/Principal_photography) in [[July]] [[2000]] in [Australia](https://en.wikipedia.org/wiki/Australia). [[Pablo Hidalgo]] hypothesized that the [prop](https://en.wikipedia.org/wiki/Prop) of the KDY might hav not been sent to the United Kingdom for the pick-ups.[^Blusky-17]
+In the scenes where [[Zam Wesell]] is talking to Jango Fett and when she loads the kouhuns in the droid ASN-121 from *Star Wars*: Episode II *Attack of the Clones* Zam can be seen sporting a WESTAR-34 blaster pistol in her holster instead of the usual [[KYD-21 blaster pistol]] she uses in later scenes and keeps in the same holster.[^Episode-II-4] The first two scenes (with the WESTAR) were done during [pick-ups](https://en.wikipedia.org/wiki/Pick-up_(filmmaking%29) shooting in [[March]] [[2001]] in the [United Kingdom](https://en.wikipedia.org/wiki/United_Kingdom), while the others scenes were from [principal photography](https://en.wikipedia.org/wiki/Principal_photography) in [[July]] [[2000]] in [Australia](https://en.wikipedia.org/wiki/Australia). [[Pablo Hidalgo]] hypothesized that the [prop](https://en.wikipedia.org/wiki/Prop) of the KDY might have not been sent to the United Kingdom for the pick-ups.[^Blusky-17]
 
 ## Appearances
 
@@ -157,7 +157,7 @@ In the scenes where [[Zam Wesell]] is talking to Jango Fett and when she loads t
 [^The-Pirate-14]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 21 - The Pirate|Chapter 21: The Pirate]]"
 [^Hunters-Date-15]: [Hunters Goes Galactic!](https://web.archive.org/web/20241202054735/https://starwarshunters.com/arena-news/11218a292ab549cda65e6cd727f37919-en-gb) on [[Arena News]]  ([original site](https://starwarshunters.com/arena-news/11218a292ab549cda65e6cd727f37919-en-gb) is defunct) establishes that *[[Star Wars - Hunters|Star Wars: Hunters]]* begins when the [[Grand Arena]] partners with the [[Outer Rim Sports Network]], dated to [[9 ABY]] in *[[Star Wars - Timelines|Star Wars: Timelines]]*.
 [^Season-2-Directors-16]: *[[This Week! in Star Wars]]* [Mandalorian Season 2 Directors, We Celebrate a Birthday, and More!](https://www.youtube.com/watch?v=u0Z7i0LnXOg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200515034925/https://www.youtube.com/watch?v=u0Z7i0LnXOg)) ([Posted on StarWars.com](https://web.archive.org/web/20200519095423/https://www.starwars.com/video/mandalorian-season-2-directors-we-celebrate-a-birthday-and-more))
-[^Blusky-17]: [[Pablo Hidalgo]] ([@infinata.bsky.social](https://bsky.app/profile/infinata.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/infinata.bsky.social/post/3mmkkoqklf22k) on [[May 24]], [[2026]]) ([backup link](https://web.archive.org/web/20260524161354/https://bsky.app/profile/infinata.bsky.social/post/3mmkkoqklf22k))
+[^Blusky-17]: [[Pablo Hidalgo]] ([@infinata.bsky.social](https://bsky.app/profile/infinata.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/infinata.bsky.social/post/3mmkkoqklf22k) on [[May 24]], [[2026]]) ([backup link](https://web.archive.org/web/20260524161354/https://bsky.app/profile/infinata.bsky.social/post/3mmkkoqklf22k))
 
 In other languages
 

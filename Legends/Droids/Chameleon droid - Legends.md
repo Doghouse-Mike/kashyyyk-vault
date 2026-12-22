@@ -6,8 +6,8 @@ aliases:
   - "Chameleon Droids"
   - "Chameleon droids"
 source: "https://starwars.fandom.com/wiki/Chameleon_droid/Legends"
-revision: 15635774
-archived: 2026-12-02
+revision: 15887719
+archived: 2026-12-21
 categories:
   - "[[Category - Arakyd Industries products]]"
   - "[[Category - Combat probe droid models]]"

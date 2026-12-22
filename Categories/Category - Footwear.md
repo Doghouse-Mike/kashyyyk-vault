@@ -1,21 +1,32 @@
 ---
 title: "Category:Footwear"
+aliases:
+  - "Category:Footwear"
+source: "https://starwars.fandom.com/wiki/Category:Footwear"
+revision: 15288843
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by type]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for specialized footwear.
 
-# Footwear
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Calzado)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%94%E1%83%AE%E1%83%A1%E1%83%90%E1%83%AA%E1%83%9B%E1%83%94%E1%83%9A%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (27)
+## Pages in this category (28)
 
 - [[Adarian traveler's sandals]]
 - [[Aleemas]]
 - [[AT-AT snowshoe]]
 - [[Boot]]
 - [[Boot - Legends|Boot/Legends]]
+- [[Category - Boots|Category:Boots]]
 - [[Darth Vader's armor]]
 - [[Darth Vader's armor - Legends|Darth Vader's armor/Legends]]
 - [[Gamorrean tracker's footgear]]

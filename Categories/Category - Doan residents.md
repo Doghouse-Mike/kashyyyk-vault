@@ -1,11 +1,17 @@
 ---
 title: "Category:Doan residents"
+aliases:
+  - "Category:Doan residents"
+source: "https://starwars.fandom.com/wiki/Category:Doan_residents"
+revision: 12496859
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Doan residents
+This category is for residents of the [[Planet - Legends|planet]] [[Doan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

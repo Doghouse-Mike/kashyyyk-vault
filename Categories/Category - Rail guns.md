@@ -1,11 +1,16 @@
 ---
 title: "Category:Rail guns"
+aliases:
+  - "Category:Rail guns"
+source: "https://starwars.fandom.com/wiki/Category:Rail_guns"
+revision: 15629427
+archived: 2026-12-22
+categories:
+  - "[[Category - Magnetic acceleration weaponry]]"
+  - "[[Category - Projectile weaponry by type]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rail guns
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

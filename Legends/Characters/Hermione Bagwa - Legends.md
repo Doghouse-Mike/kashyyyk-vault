@@ -4,8 +4,8 @@ aliases:
   - "Hermione Bagwa/Legends"
   - "Bagwa"
 source: "https://starwars.fandom.com/wiki/Hermione_Bagwa/Legends"
-revision: 15874504
-archived: 2026-12-02
+revision: 15889669
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Coruscanti]]"
@@ -39,6 +39,8 @@ tags:
 > | Height | 1.57 [[Meter - Legends\|meters]][^DB-2] |
 > | Hair color | [[Color - Legends\|Blonde]][^DB-2] |
 > | Eye color | Blue |
+> | **Family information** | |
+> | Family | A father[^SVC2-3] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Dex's Diner - Legends\|Dex's Diner]]<br>• [[Galactic Republic - Legends\|Galactic Republic]] (Secretly) |
 
@@ -53,33 +55,33 @@ tags:
 
 ### Early life in poverty
 
-Hermione was born into desperate poverty in the filthy lower levels of Coruscant. Her childhood years were lonesome, full of squalor and misery. It was not until her teenage years that [[Dexter Jettster - Legends|Dexter Jettster]] stumbled across her. He felt sorry for the young woman. At the time, he was in need of a waitress for his diner, and offered Hermione the job. This was nothing short of salvation for the young teenager. From that point on, she was deeply loyal to Dexter.[^FF60-1] When asked, Dexter sometimes said that Hermione's father was an old friend, and that he had promised to look after her.[^Interview-3]
+Hermione was born into desperate poverty in the filthy lower levels of Coruscant. Her childhood years were lonesome, full of squalor and misery. It was not until her teenage years that [[Dexter Jettster - Legends|Dexter Jettster]] stumbled across her. He felt sorry for the young woman. At the time, he was in need of a waitress for his diner, and offered Hermione the job. This was nothing short of salvation for the young teenager. From that point on, she was deeply loyal to Dexter.[^FF60-1] When asked, Dexter sometimes said that Hermione's father was an old friend, and that he had promised to look after her.[^Interview-4]
 
 ### Head waitress
 
-As the head waitress, Hermione was in charge of Dex's motley crew of assistant droids.[^FF54-4] She took customers' orders by dictating them into a stylus which she stored in a garter on her thigh. The stylus was attached to an [[Order comm|order comm]] worn on her belt, which transmitted the orders to the kitchen.[^FF60-1] She also brought customers their meals.
+As the head waitress, Hermione was in charge of Dex's motley crew of assistant droids.[^FF54-5] She took customers' orders by dictating them into a stylus which she stored in a garter on her thigh. The stylus was attached to an [[Order comm|order comm]] worn on her belt, which transmitted the orders to the kitchen.[^FF60-1] She also brought customers their meals.
 
-Although she loved working at the diner, it was not without its troubles. Even though Hermione was head waitress, her fellow [[FLO - Legends|WA-7]] waitress droid disliked having to work under an inexperienced organic waitress. The jealous droid did everything it could to undermine Hermione's position.[^FF60-1] WA-7 would often try to run over Hermione's toes, forcing her to wear very durable leather boots. In response, Hermione would sometimes set up traps around the diner to trip WA-7 up.[^FF64-5]
+Although she loved working at the diner, it was not without its troubles. Even though Hermione was head waitress, her fellow [[FLO - Legends|WA-7]] waitress droid disliked having to work under an inexperienced organic waitress. The jealous droid did everything it could to undermine Hermione's position.[^FF60-1] WA-7 would often try to run over Hermione's toes, forcing her to wear very durable leather boots. In response, Hermione would sometimes set up traps around the diner to trip WA-7 up.[^FF64-6]
 
 ![Bagwa&mdash;the customers' favorite|200](https://static.wikia.nocookie.net/starwars/images/2/27/Hermioneface.jpg/revision/latest/scale-to-width-down/800)
 
 Bagwa—the customers' favorite
 
-Hermione was a favorite among the working-class patrons. She usually wore an old-fashioned light-blue dress at the diner. She presented herself in a way that always gained the customers' attention, and was soon known to be one of [[CoCo Town - Legends|CoCo Town's]] beauties. Many of the diner's regulars kept coming back just for Hermione's good company.[^FF60-1] Her employer believed her to be "wild after hours."[^Interview-3]
+Hermione was a favorite among the working-class patrons. She usually wore an old-fashioned light-blue dress at the diner. She presented herself in a way that always gained the customers' attention, and was soon known to be one of [[CoCo Town - Legends|CoCo Town's]] beauties. Many of the diner's regulars kept coming back just for Hermione's good company.[^FF60-1] Her employer believed her to be "wild after hours."[^Interview-4]
 
 With her tough upbringing, Hermione was also very capable of dealing with troublesome customers. Her large black leather boots reminded customers that she was not one to be trifled with. She also had the option of calling Dex out of the kitchen with her order comm if the going got too rough.[^FF60-1]
 
 ### Brushes with glory
 
-Hermione was working in the diner at the time that [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] visited Dexter in [[22 BBY - Legends|22 BBY]] regarding a mysterious [[Mk I Saberdart - Legends|saberdart]], though it was WA-7 that served him a cup of [[Ardees - Legends|Jawa juice]].[^AoTC-6]
+Hermione was working in the diner at the time that [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] visited Dexter in [[22 BBY - Legends|22 BBY]] regarding a mysterious [[Mk I Saberdart - Legends|saberdart]], though it was WA-7 that served him a cup of [[Ardees - Legends|Jawa juice]].[^AoTC-7]
 
-When [[Quinlan Vos - Legends|Quinlan Vos]] and [[Khaleen Hentz - Legends|Khaleen Hentz]] visited the diner in [[20 BBY - Legends|20 BBY]] for information on a female [[Anzat (species)|Anzati]] assassin, Hermione was serving [[Slider|sliders]], [[Ardees - Legends|ardees]] and [[Slider garnish|slider garnish]] to some customers.[^Trackdown-7]
+When [[Quinlan Vos - Legends|Quinlan Vos]] and [[Khaleen Hentz - Legends|Khaleen Hentz]] visited the diner in [[20 BBY - Legends|20 BBY]] for information on a female [[Anzat (species)|Anzati]] assassin, Hermione was serving [[Slider|sliders]], [[Ardees - Legends|ardees]] and [[Slider garnish|slider garnish]] to some customers.[^Trackdown-8]
 
-At some point, presumably after the diner was destroyed by the [[Galactic Empire - Legends|Galactic Empire]][^LastoftheJedi-8] and later rebuilt, an aging but friendly Hermione owned and operated the diner after Dexter presumably retired throughout most of the [[Galactic Civil War - Legends|Galactic Civil War]].[^CatCW-9]
+At some point, presumably after the diner was destroyed by the [[Galactic Empire - Legends|Galactic Empire]][^LastoftheJedi-9] and later rebuilt, an aging but friendly Hermione owned and operated the diner after Dexter presumably retired throughout most of the [[Galactic Civil War - Legends|Galactic Civil War]].[^CatCW-10]
 
 ## Equipment
 
-Hermione Bagwa wore a light blue [[Clothing - Legends|dress]] with the logo of Dex's Diner. The dresses style harked back to an earlier [[Time - Legends|time]]. Alongside the dress, she wore black [[Boot - Legends|boots]] which protected her from toxic kitchen slops, and a [[Belt - Legends|belt]]. An order comm, which was attached to her belt, featured a voice reader, a retaining cord, and a record stylus strapped to her leg with a sliver band. She also wore silver [[Bracelet - Legends|bracelets]] and a silver hair tie.[^VD-10]
+Hermione Bagwa wore a light blue [[Clothing - Legends|dress]] with the logo of Dex's Diner. The dresses style harked back to an earlier [[Time - Legends|time]]. Alongside the dress, she wore black [[Boot - Legends|boots]] which protected her from toxic kitchen slops, and a [[Belt - Legends|belt]]. An order comm, which was attached to her belt, featured a voice reader, a retaining cord, and a record stylus strapped to her leg with a sliver band. She also wore silver [[Bracelet - Legends|bracelets]] and a silver hair tie.[^VD-11]
 
 ## Behind the scenes
 
@@ -110,14 +112,15 @@ Earlier drafts of the screenplay had Bagwa being Dexter's wife, but this notion 
 
 [^FF60-1]: [[The Official Star Wars Fact File 60|*The Official Star Wars Fact File* 60]] BAG 1-4: Hermione Bagwa
 [^DB-2]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Bagwa, Hermione](https://web.archive.org/web/20110517075520/http://starwars.com/databank/character/hermionebagwa/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/hermionebagwa/index.html) is defunct)
-[^Interview-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Insider Interview|*Insider* Interview: Dexter Jettster]]" — [[Star Wars Insider 65|*Star Wars Insider* 65]]
-[^FF54-4]: [[The Official Star Wars Fact File 54|*The Official Star Wars Fact File* 54]] COR 23-26: Coruscant – Dex's Diner
-[^FF64-5]: [[The Official Star Wars Fact File 64|*The Official Star Wars Fact File* 64]] WAI 1-2: WA-7 Waitress Droid
-[^AoTC-6]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^Trackdown-7]: ° *[[Star Wars - Republic - Trackdown|Star Wars: Republic: Trackdown]]*
-[^LastoftheJedi-8]: *[[The Last of the Jedi - Underworld|The Last of the Jedi: Underworld]]*
-[^CatCW-9]: *[[Coruscant and the Core Worlds]]*
-[^VD-10]: *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
+[^SVC2-3]: [[Star Wars - The Official Starships & Vehicles Collection 2|*Star Wars: The Official Starships & Vehicles Collection* 2]] [[Star Wars A–Z|Star Wars A–Z: Bacara, Commander–Bantha]]
+[^Interview-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Insider Interview|*Insider* Interview: Dexter Jettster]]" — [[Star Wars Insider 65|*Star Wars Insider* 65]]
+[^FF54-5]: [[The Official Star Wars Fact File 54|*The Official Star Wars Fact File* 54]] COR 23-26: Coruscant – Dex's Diner
+[^FF64-6]: [[The Official Star Wars Fact File 64|*The Official Star Wars Fact File* 64]] WAI 1-2: WA-7 Waitress Droid
+[^AoTC-7]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+[^Trackdown-8]: ° *[[Star Wars - Republic - Trackdown|Star Wars: Republic: Trackdown]]*
+[^LastoftheJedi-9]: *[[The Last of the Jedi - Underworld|The Last of the Jedi: Underworld]]*
+[^CatCW-10]: *[[Coruscant and the Core Worlds]]*
+[^VD-11]: *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
 
 In other languages
 

@@ -1,15 +1,26 @@
 ---
 title: "Category:Scouts"
+aliases:
+  - "Category:Scouts"
+source: "https://starwars.fandom.com/wiki/Category:Scouts"
+revision: 12294053
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for scouts and explorers.
 
-# Scouts
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%96%E1%83%95%E1%83%94%E1%83%A0%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ka%C5%9Fifler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (253)
+## Pages in this category (261)
 
 - [[Adazian Liebke]]
 - [[Airen Cracken - Legends|Airen Cracken/Legends]]
@@ -43,6 +54,14 @@ tags:
 - [[Cal Alder - Legends|Cal Alder/Legends]]
 - [[Casitine Loscar]]
 - [[Casti Tholon]]
+- [[Category - Advanced Recon Force Scout Troopers|Category:Advanced Recon Force Scout Troopers]]
+- [[Category - Clone scout troopers|Category:Clone scout troopers]]
+- [[Category - Jedi scouts|Category:Jedi scouts]]
+- [[Category - Prospectors|Category:Prospectors]]
+- [[Category - Scout organizations|Category:Scout organizations]]
+- [[Category - Scout troopers|Category:Scout troopers]]
+- [[Category - Shrikes|Category:Shrikes]]
+- [[Category - Space explorers|Category:Space explorers]]
 - [[Cavaaks]]
 - [[Cavrolo Sys]]
 - [[Clenna]]

@@ -6,8 +6,8 @@ aliases:
   - "Teek species"
   - "Teeks"
 source: "https://starwars.fandom.com/wiki/Teek/Legends"
-revision: 15772094
-archived: 2026-12-03
+revision: 15890515
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Non-native Endorian species]]"
@@ -174,4 +174,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Teek_(Species%29)
 
 - Related categories:
-- Teeks
+- [[Category - Teeks|Teeks]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:Non-English audiobook narrators"
+aliases:
+  - "Category:Non-English audiobook narrators"
+source: "https://starwars.fandom.com/wiki/Category:Non-English_audiobook_narrators"
+revision: 14303429
+archived: 2026-12-22
+categories:
+  - "[[Category - Audiobook narrators]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Non-English audiobook narrators
+This category is for narrators of non-English audiobooks and audio dramas.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

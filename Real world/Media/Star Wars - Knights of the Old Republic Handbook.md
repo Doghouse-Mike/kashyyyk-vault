@@ -6,8 +6,8 @@ aliases:
   - "Knights of the Old Republic Handbook"
   - "Kotor handbook"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic_Handbook"
-revision: 15685926
-archived: 2026-12-03
+revision: 15893573
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Legends media]]"
@@ -135,7 +135,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic Handbook (one-shot)](https://www.darkhorse.com/Comics/14-932/Star-Wars-Knights-of-the-Old-Republic-Handbook-one-shot) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629145201/https://www.darkhorse.com/Comics/14-932/Star-Wars-Knights-of-the-Old-Republic-Handbook-one-shot))
 - [Dustin Weaver's alternate covers](http://dustinweaver.livejournal.com/1594.html) on [dustinweaver.livejournal.com](http://dustinweaver.livejournal.com) ([backup link](https://web.archive.org/web/20250404194657/http://dustinweaver.livejournal.com/1594.html))
-- [*Star Wars: Knights of the Old Republic Handbook #1*](https://www.farawaypress.com/comics/swkotorhb1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20151101151917/https://www.farawaypress.com/comics/swkotorhb1.html))
+- [*Star Wars: Knights of the Old Republic Handbook #1*](https://www.farawaypress.com/comics/swkotorhb1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20151101151917/https://www.farawaypress.com/comics/swkotorhb1.html))
 
 In other languages
 

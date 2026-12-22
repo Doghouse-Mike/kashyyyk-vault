@@ -1,8 +1,8 @@
 ---
 title: "Ion Team's spec-one"
 source: "https://starwars.fandom.com/wiki/Ion_Team's_spec-one"
-revision: 15225287
-archived: 2026-12-02
+revision: 15906038
+archived: 2026-12-21
 categories:
   - "[[Category - Clone commandos]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -28,7 +28,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Republic - Legends\|Galactic Republic]][^Rise-of-Vader-2]<br>• [[Ion Team]][^Rise-of-Vader-2] |
 
-**Ion Team's spec-one** was a [[Clone commando - Legends|clone commando]] who served in [[Ion Team]] as the group's [[Comlink - Legends|comlink]] specialist. When [[Clone Commander - Legends|Commander]] [[Salvo (clone trooper)|Salvo]] issued [[Order 66 - Legends|Order 66]], the spec-one, along with the rest of Ion Team, questioned and disobeyed the order, allowing [[Jedi - Legends|Jedi]] [[Jedi Master - Legends|Masters]] [[Roan Shryne]], [[Bol Chatak]], and her [[Padawan - Legends|Padawan]] [[Olee Starstone]] to escape. The spec-one was later captured along with the rest of his squad and taken to [[Anakin Skywalker - Legends|Darth Vader]].[^Rise-of-Vader-2]
+**Ion Team's spec-one** was a [[Clone commando - Legends|clone commando]] who served in [[Ion Team]] as the group's [[Comlink - Legends|comlink]] specialist. When [[Clone Commander - Legends|Commander]] [[Salvo (clone trooper)|Salvo]] issued [[Order 66 - Legends|Order 66]], the spec-one, along with the rest of Ion Team, questioned and disobeyed the order, allowing [[Jedi - Legends|Jedi]] [[Jedi Master - Legends|Masters]] [[Roan Shryne - Legends|Roan Shryne]], [[Bol Chatak]], and her [[Padawan - Legends|Padawan]] [[Olee Starstone]] to escape. The spec-one was later captured along with the rest of his squad and taken to [[Anakin Skywalker - Legends|Darth Vader]].[^Rise-of-Vader-2]
 
 ## Behind the scenes
 

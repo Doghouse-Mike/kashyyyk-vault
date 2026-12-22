@@ -78,6 +78,7 @@ tags:
 > **Terrain:** Barren rocky wastes, Magma pits, Underground industrial factories, Formerly: Rain forests  
 
 > [!info] People & power
+> **Population:** 100–500 million (c. 25 ABY)  
 > **Native species:** None  
 > **Other species:** Humans, Skakoans, Yuuzhan Vong  
 > **Languages:** [[Galactic Basic Standard - Legends]], [[Skakoverbal - Legends]], [[Binary - Legends]]  

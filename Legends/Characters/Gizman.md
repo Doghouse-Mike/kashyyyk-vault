@@ -4,8 +4,8 @@ aliases:
   - "Big Gizz"
   - "Gizz"
 source: "https://starwars.fandom.com/wiki/Gizman"
-revision: 15801059
-archived: 2026-12-02
+revision: 15892085
+archived: 2026-12-21
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Humans]]"
@@ -164,6 +164,7 @@ The *[[Rebellion Era Sourcebook]]* states that Big Gizz is a [[Human - Legends|H
 
    "[[Unusual Suspects]]" — [[Star Wars Gamer 6|*Star Wars Gamer* 6]] (Picture only)
 - *[[Rebellion Era Sourcebook]]*
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]*
 - *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Reader's Companion]]*

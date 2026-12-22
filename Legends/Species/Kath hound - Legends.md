@@ -10,8 +10,8 @@ aliases:
   - "Kath-hound"
   - "Kath-mutt"
 source: "https://starwars.fandom.com/wiki/Kath_hound/Legends"
-revision: 15324701
-archived: 2026-12-02
+revision: 15894141
+archived: 2026-12-21
 categories:
   - "[[Category - Carnivorous creatures]]"
   - "[[Category - Creatures of Dantooine]]"
@@ -89,6 +89,7 @@ The kath hound first appeared in *[[Star Wars - Knights of the Old Republic|Star
 
    "[[Shadows and Light]]" — [[Star Wars Tales 23|*Star Wars Tales* 23]]
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - [[Cartel Market|*Star Wars: The Old Republic* Cartel Market]]

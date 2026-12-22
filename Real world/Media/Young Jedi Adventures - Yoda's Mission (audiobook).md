@@ -3,13 +3,12 @@ title: "Young Jedi Adventures: Yoda's Mission (audiobook)"
 aliases:
   - "Young Jedi Adventures: Yoda's Mission (audiobook)"
 source: "https://starwars.fandom.com/wiki/Young_Jedi_Adventures:_Yoda's_Mission_(audiobook)"
-revision: 15876368
-archived: 2026-12-03
+revision: 15899837
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
   - "[[Category - Canon young-reader audiobooks]]"
-  - "[[Category - Future audiobooks]]"
 kind: "Media"
 tags:
   - fandom/starwars
@@ -31,7 +30,7 @@ tags:
 > | Timeline | c. [[233 BBY]][^Date-2] |
 > | Preceded by | [[Young Jedi Adventures - The Young Jedi (audiobook)\|*The Young Jedi* audiobook]] |
 
-***Young Jedi Adventures: Yoda's Mission*** is an upcoming audiobook adaptation of the *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* episode "[[Yoda's Mission]]." Written by Emeli Juhlin, [[Lamont Magee]], and [[Michael Olson]], and narrated by Joshua Galvan Evans, it will be published on [[December 17]], [[2026]], exclusively on Audible.[^Audible-1]
+***Young Jedi Adventures: Yoda's Mission*** is an audiobook adaptation of the *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* episode "[[Yoda's Mission]]." Written by Emeli Juhlin, [[Lamont Magee]], and [[Michael Olson]], and narrated by Joshua Galvan Evans, it was published on [[December 17]], [[2026]], exclusively on Audible.[^Audible-1]
 
 ## Publisher's summary
 

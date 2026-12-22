@@ -1,11 +1,18 @@
 ---
 title: "Category:Coruscanti food"
+aliases:
+  - "Category:Coruscanti food"
+source: "https://starwars.fandom.com/wiki/Category:Coruscanti_food"
+revision: 8705076
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture of Coruscant]]"
+  - "[[Category - Food by culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Coruscanti food
+[[Coruscanti]] food and beverages.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

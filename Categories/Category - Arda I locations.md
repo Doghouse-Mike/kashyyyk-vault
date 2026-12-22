@@ -1,11 +1,18 @@
 ---
 title: "Category:Arda I locations"
+aliases:
+  - "Category:Arda I locations"
+source: "https://starwars.fandom.com/wiki/Category:Arda_I_locations"
+revision: 15409867
+archived: 2026-12-21
+categories:
+  - "[[Category - Arda system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Arda I locations
+This category is for locations on [[Arda I]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

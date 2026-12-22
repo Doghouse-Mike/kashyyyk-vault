@@ -1,8 +1,8 @@
 ---
 title: "Grappling turret"
 source: "https://starwars.fandom.com/wiki/Grappling_turret"
-revision: 14325318
-archived: 2026-12-02
+revision: 15901617
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Vehicle weaponry]]"
@@ -44,3 +44,7 @@ Grappling turrets were first mentioned in *[[Friends Like These]]*, a [[2016]] a
 
 [^StarshipsAndSpeeders-1]: *[[Starships and Speeders]]*
 [^FriendsLikeThese-2]: *[[Friends Like These]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B0%E3%83%A9%E3%83%83%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%BF%E3%83%AC%E3%83%83%E3%83%88)

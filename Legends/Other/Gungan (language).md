@@ -5,8 +5,8 @@ aliases:
   - "Gungan language"
   - "Okeyday"
 source: "https://starwars.fandom.com/wiki/Gungan_(language)"
-revision: 15823468
-archived: 2026-12-02
+revision: 15900210
+archived: 2026-12-21
 categories:
   - "[[Category - Dialects of Galactic Basic]]"
   - "[[Category - Gungan culture]]"
@@ -154,6 +154,7 @@ Numerous commentators noted similarities with the so-called "[Ebonics](https://e
 - *[[Gungan Trouble!]]*
 - *[[General Jar Jar]]*
 - "[[Peril on Naboo]]" — *[[Secrets of Naboo]]*
+- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct)
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 - [[Star Wars - Episode II Attack of the Clones (novelization)|*Star Wars*: Episode II *Attack of the Clones* novelization]] (and [[Star Wars - Episode II Attack of the Clones (unabridged audiobook)|unabridged audiobook]])
 - *[[Star Wars - Attack of the Clones Movie Storybook|Star Wars: Attack of the Clones Movie Storybook]]*

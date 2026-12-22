@@ -3,8 +3,8 @@ title: "Raid on Cato Neimoidia"
 aliases:
   - "Skirmish on Cato Neimoidia"
 source: "https://starwars.fandom.com/wiki/Raid_on_Cato_Neimoidia"
-revision: 15789039
-archived: 2026-12-02
+revision: 15905863
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 1 BBY]]"
   - "[[Category - Battles of Cato Neimoidia]]"
@@ -112,7 +112,7 @@ Contrary to Eclipse's belief, Rahm Kota and the *Rogue Shadow* survived the Impe
 
 Starkiller, a renegade clone of Galen Marek.
 
-When Kota's capture on Cato Neimoidia reached the attention of the [[Sith Lord - Legends|Sith Lord]] [[Anakin Skywalker - Legends|Darth Vader]], he traveled to [[Kamino - Legends|Kamino's]] [[Timira City]] Cloning Facility where, for the past six months, he unsuccessfully labored to [[Cloning - Legends|create]] a more powerful and loyal version of his [[Sith apprentice - Legends|late apprentice]], Galen Marek. After a series of [[Aberrant clone|failures and disappointments]], Vader was in the process of [[Sith training|training]] a [[Subject 1138|highly stable clone]] of Galen Marek. The clone's development, however, was undermined by the [[Memory flash|imprinted memories and emotions]] that he inherited from his [[Clone template - Legends|genetic donor]]—a side effect that drove all of the clones to develop identity crises, and ultimately [[Clone madness|utter madness]].[^TFU2n-1]
+When Kota's capture on Cato Neimoidia reached the attention of the [[Sith Lord - Legends|Sith Lord]] [[Anakin Skywalker - Legends|Darth Vader]], he traveled to [[Kamino - Legends|Kamino's]] [[Timira City]] Cloning Facility where, for the past six months, he unsuccessfully labored to [[Cloning - Legends|create]] a more powerful and loyal version of his [[Sith apprentice - Legends|late apprentice]], Galen Marek. After a series of [[Aberrant clone|failures and disappointments]], Vader was in the process of [[Sith training|training]] a [[Subject 1138|highly stable clone]] of Galen Marek. The clone's development, however, was undermined by the [[Memory flash|imprinted memories and emotions]] that he inherited from his [[Clone template - Legends|genetic donor]]—a side effect that drove all of the clones to develop identity crises, and ultimately [[Clone madness - Legends|utter madness]].[^TFU2n-1]
 
 Although Darth Vader originally intended to send the clone to Cato Neimoidia in order to kill General Kota, he was forced to deem him as yet another disappointing failure. Anticipating his creator's intention to liquidate him, the clone turned on Vader and ultimately [[Escape from Kamino (1 BBY)|escaped from Kamino]]. Having developed the same feelings for Juno Eclipse that Marek had prior to his death, the clone decided to [[Rescue of Rahm Kota|rescue]] Kota from Cato Neimoidia, but only to discover where Eclipse was located.[^TFU2n-1]
 

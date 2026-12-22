@@ -3,8 +3,8 @@ title: "Battle of Cerea"
 aliases:
   - "Battle of cerea"
 source: "https://starwars.fandom.com/wiki/Battle_of_Cerea"
-revision: 15431364
-archived: 2026-12-02
+revision: 15888100
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 21 BBY]]"
   - "[[Category - Battles of Cerea]]"
@@ -43,6 +43,7 @@ The **Battle of Cerea** was a month-long battle that took place on the [[Galacti
 
 - *[[The New Essential Chronology]]*
 - *[[The New Essential Guide to Alien Species]]*
+- *[[The Force Unleashed Campaign Guide]]*
 - *[[The Essential Atlas]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

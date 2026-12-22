@@ -1,8 +1,8 @@
 ---
 title: "A Wind to Shake the Stars"
 source: "https://starwars.fandom.com/wiki/A_Wind_to_Shake_the_Stars"
-revision: 15600776
-archived: 2026-12-02
+revision: 15901947
+archived: 2026-12-21
 categories:
   - "[[Category - 1981 releases]]"
   - "[[Category - Legends media]]"
@@ -53,7 +53,7 @@ Some time later, Luke is having breakfast with his uncle [[Owen Lars - Legends|O
 
 Later, Luke is on the south ridge with the repair droid [[WED-15-77 - Legends|Treadwell]], working to repair a vaporator. The droid is clumsy and malfunctioning and damages itself while trying to perform the repair. At that point Luke sees flashes in the sky. He looks through his [[Macrobinoculars - Legends|macrobinoculars]] to see two starships that appear to be shooting at each other in the upper atmosphere. He leaves Treadwell and hurries to Tosche Station to tell his friends.
 
-At the station, Luke is surprised to see Biggs hanging with the group, just like he used to do before leaving for the Academy. He explains that his graduation has been accelerated by imperial order and that this will be his last visit home before reporting to his new ship, a [[Freighter - Legends|freighter]] called the *[[Rand Ecliptic - Legends|Rand Ecliptic]]*. Luke tells the group about the battle that he witnessed. Most of them ridicule him, while Biggs tells him more gently that it was unlikely that there would be a battle over [[Tatooine - Legends|Tatooine]] and that the two ships were probably refueling, not fighting.
+At the station, Luke is surprised to see Biggs hanging with the group, just like he used to do before leaving for the Academy. He explains that his graduation has been accelerated by imperial order and that this will be his last visit home before reporting to his new ship, a [[Freighter - Legends|freighter]] called the *[[Rand Ecliptic - Legends|Rand Ecliptic]]*. Luke tells the group about the battle that he witnessed, rushing them outside to have them look in the sky. By then, there is nothing left to see. Most of the friends ridicule Luke, while Biggs tells him more gently that it was unlikely that there would be a battle over [[Tatooine - Legends|Tatooine]] and that the two ships were probably refueling, not fighting.
 
 Fixer, Camie, and the others go back inside, and Biggs asks Luke to drive out to Beggar's Canyon in the [[Landspeeder - Legends|landspeeder]]. Once they arrive, Biggs confides his secret plans: that he and a [[Ecliptic Evaders|group of fellow graduates]] plan to jump ship and join the [[Alliance to Restore the Republic - Legends|Rebel Alliance]]. He also criticizes Luke for giving in to his uncle's pressure to stay on the farm rather than go to the Academy himself. This angers Luke, who does not want to abandon his family when they need him. Biggs apologizes. Their parting is bittersweet and emotional. Luke still wants to follow Biggs to the Academy and then, maybe, the Rebellion. Luke comments that the wind is picking up, and Biggs replies that it's rising all across [[The galaxy - Legends|the Galaxy]] and even Tatooine will feel it soon. He also tells Luke that he believes him that there could have been a battle in the sky.
 

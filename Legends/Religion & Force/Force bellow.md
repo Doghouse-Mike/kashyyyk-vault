@@ -3,8 +3,8 @@ title: "Force bellow"
 aliases:
   - "Force Bellow"
 source: "https://starwars.fandom.com/wiki/Force_bellow"
-revision: 15767225
-archived: 2026-12-02
+revision: 15905847
+archived: 2026-12-21
 categories:
   - "[[Category - Alter powers]]"
   - "[[Category - Legends articles]]"
@@ -27,7 +27,7 @@ tags:
 
 **Force bellow** was a [[Force power - Legends|power]] in which the [[Force-sensitive - Legends|user]] would amplify their voice using [[The Force - Legends|the Force]], to communicate better,[^Darth-Plagueis-novel-1] or to attack.[^Chapter-24-Star-Wars-Clone-Wars-2]
 
-The [[Clone madness|mentally unstable]] [[Cloning - Legends|clone]] of a [[Jedi Master - Legends|Jedi Master]] [[Joruus C'baoth]] used this power while on board [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn's]] [[Flagship - Legends|command ship]], the [[Chimaera - Legends|*Chimaera*]]. C'baoth usually startled [[Gilad Pellaeon - Legends|Gilad Pellaeon]], the [[Captain - Legends|captain]] of the [[Starship - Legends|ship]], as he entered the bridge bellowing Thrawn's name.
+The [[Clone madness - Legends|mentally unstable]] [[Cloning - Legends|clone]] of a [[Jedi Master - Legends|Jedi Master]] [[Joruus C'baoth]] used this power while on board [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn's]] [[Flagship - Legends|command ship]], the [[Chimaera - Legends|*Chimaera*]]. C'baoth usually startled [[Gilad Pellaeon - Legends|Gilad Pellaeon]], the [[Captain - Legends|captain]] of the [[Starship - Legends|ship]], as he entered the bridge bellowing Thrawn's name.
 
 [[Ithorian - Legends|Ithorian]] [[Jedi - Legends|Jedi]] were capable of using this power as well, amplifying their voices to immense proportions to destroy obstructions. The Ithorian Jedi [[Roron Corobb - Legends|Roron Corobb]] was one who used this technique in combat during the [[Clone Wars - Legends|Clone Wars]]. He used it against [[General - Legends|General]] [[Grievous - Legends|Grievous]] while protecting [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]].
 

@@ -1,15 +1,25 @@
 ---
 title: "Category:Missiles"
+aliases:
+  - "Category:Missiles"
+source: "https://starwars.fandom.com/wiki/Category:Missiles"
+revision: 15632437
+archived: 2026-12-22
+categories:
+  - "[[Category - Explosive projectiles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Missile - Legends|missiles]], rockets and torpedoes.
 
-# Missiles
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%90%E1%83%99%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A0%D0%B0%D0%BA%D0%B5%D1%82%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (73)
+## Pages in this category (81)
 
 - [['Bunker Buster' shell|"Bunker Buster" shell]]
 - [[AA4 Light Anti-Armor Missile]]
@@ -18,6 +28,14 @@ tags:
 - [[Barrage Rocket - Legends|Barrage Rocket/Legends]]
 - [[Breacher]]
 - [[Breaching torpedo]]
+- [[Category - Air-to-air missiles|Category:Air-to-air missiles]]
+- [[Category - Concussion missiles|Category:Concussion missiles]]
+- [[Category - Fragmentation missiles|Category:Fragmentation missiles]]
+- [[Category - Incendiary missiles|Category:Incendiary missiles]]
+- [[Category - Ion torpedos|Category:Ion torpedos]]
+- [[Category - Micro-rockets|Category:Micro-rockets]]
+- [[Category - Mini-torpedoes|Category:Mini-torpedoes]]
+- [[Category - Surface-to-air missiles|Category:Surface-to-air missiles]]
 - [[Chriscorrpedo]]
 - [[Cluster-resonance shell]]
 - [[Concussion missile]]

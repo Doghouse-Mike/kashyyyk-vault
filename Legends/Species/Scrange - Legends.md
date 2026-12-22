@@ -4,8 +4,8 @@ aliases:
   - "Scrange/Legends"
   - "Wormsnake"
 source: "https://starwars.fandom.com/wiki/Scrange/Legends"
-revision: 15431111
-archived: 2026-12-03
+revision: 15891923
+archived: 2026-12-21
 categories:
   - "[[Category - Amphibians]]"
   - "[[Category - Creatures of Dagobah]]"
@@ -81,6 +81,7 @@ A scrange attacking [[Shaak Ti - Legends|Shaak Ti]], [[Quinlan Vos - Legends|Qui
 - *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*
 - [[The Official Star Wars Fact File 91|*The Official Star Wars Fact File* 91]] DAG 9-12: Dagobah – Animals
 - *[[Inside the Worlds of Star Wars Trilogy]]*
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[Obsessed With Star Wars]]*
 - *[[The Complete Star Wars Encyclopedia]]*

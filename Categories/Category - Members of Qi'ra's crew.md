@@ -1,11 +1,16 @@
 ---
 title: "Category:Members of Qi'ra's crew"
+aliases:
+  - "Category:Members of Qi'ra's crew"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_Qi'ra's_crew"
+revision: 13565957
+archived: 2026-12-22
+categories:
+  - "[[Category - Crimson Dawn personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of Qi'ra's crew
+This category is for members of [[Qi'ra's crew]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

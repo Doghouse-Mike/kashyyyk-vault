@@ -3,8 +3,8 @@ title: "Bear Clan/Legends"
 aliases:
   - "Bear Clan/Legends"
 source: "https://starwars.fandom.com/wiki/Bear_Clan/Legends"
-revision: 15796221
-archived: 2026-12-02
+revision: 15889973
+archived: 2026-12-21
 categories:
   - "[[Category - Jedi clans]]"
   - "[[Category - Legends articles]]"
@@ -85,7 +85,8 @@ Fourteen members of the Bear Clan.
 - *[[Star Wars - I Am a Jedi Apprentice|Star Wars: I Am a Jedi Apprentice]]*
 - [[The Official Star Wars Fact File 30|*The Official Star Wars Fact File* 30]] YOD 7-10: Yoda
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]]
+- [[Star Wars - The Official Starships & Vehicles Collection 2|*Star Wars: The Official Starships & Vehicles Collection* 2]] [[Droids, Aliens & Creatures|Droids, Aliens & Creatures: Training Remote]] (Picture only)
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[Star Wars A–Z|Star Wars A–Z: Barc speeder–Bespin]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 13|*Star Wars: The Official Starships & Vehicles Collection* 13]]
 - *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
@@ -111,4 +112,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Cl%C3%A3_Urso)
 
 - Related categories:
-- Bear Clan
+- [[Category - Bear Clan|Bear Clan]]

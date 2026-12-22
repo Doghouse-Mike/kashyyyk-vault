@@ -3,8 +3,8 @@ title: "Sentinel (Contingency)"
 aliases:
   - "Sentinel (The Contingency)"
 source: "https://starwars.fandom.com/wiki/Sentinel_(Contingency)"
-revision: 15884881
-archived: 2026-12-03
+revision: 15890334
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid models of the Galactic Empire]]"
@@ -13,6 +13,7 @@ categories:
 affiliation:
   - "[[Galactic Empire]]"
   - "[[Sith]]"
+  - "[[Sith Eternal]]"
 equipment:
   - "Glass face mask viewscreen"
   - "Syringe for blood testing"
@@ -35,8 +36,8 @@ tags:
 > | Plating color | [[Color\|Red]][^Shattered-Empire-4-1] |
 > | Equipment | • [[Glass]] face mask [[Viewscreen\|viewscreen]][^Shattered-Empire-2-3]<br>• Syringe for [[Blood\|blood]] testing[^Shattered-Empire-2-3]<br>• Palm [[Holoprojector\|holoprojector]][^Empire-s-End-4]<br>• Computer systems capable of interfacing with The Resource[^Victory-s-Price-5] |
 > | **Chronological and political information** | |
-> | Affiliation | • [[Galactic Empire]][^Shattered-Empire-2-3]<br>• [[Sith]][^Empire-s-End-4] |
-> | Date introduced | In or prior to [[20 BBY]][^Date-introduced-6] |
+> | Affiliation | • [[Galactic Empire]][^Shattered-Empire-2-3]<br>• [[Sith]][^Empire-s-End-4]<br>• [[Sith Eternal]][^Fall-of-Kylo-Ren-5-6] |
+> | Date introduced | In or prior to [[20 BBY]][^Date-introduced-7] |
 
 > "*Operation: Cinder is to begin at once. Resistance. Rebellion. Defiance. These are concepts that cannot be allowed to persist. You are but one of many tools by which these ideas shall be burned away.* "
 >
@@ -56,7 +57,7 @@ tags:
 
 Sentinels were humanoid droids.
 
-Sentinels were [[Humanoid|humanoid]] in shape, and their bodies greatly resembled[^Shattered-Empire-4-1] the [[B1-series battle droid|B1-series battle droids]] once used by the [[Trade Federation]][^Star-Wars-Episode-I-The-Phantom-Menace-7] and the [[Confederacy of Independent Systems]].[^AOTC-8] However, contrary to those [[Battle droid|battle droids]], sentinels were [[Clothing|clothed]] in bright [[Color|red]] [[Robe|robes]] that resembled[^Shattered-Empire-2-3] those once worn by the [[Emperor's Royal Guard]].[^RotJ-9] Over those robes, some of them wore red [[Jacket|jackets]] that had [[Glove|gloves]] built in.[^Shattered-Empire-2-3] Others, however, had no such hand coverings.[^Empire-s-End-4]
+Sentinels were [[Humanoid|humanoid]] in shape, and their bodies greatly resembled[^Shattered-Empire-4-1] the [[B1-series battle droid|B1-series battle droids]] once used by the [[Trade Federation]][^Star-Wars-Episode-I-The-Phantom-Menace-8] and the [[Confederacy of Independent Systems]].[^AOTC-9] However, contrary to those [[Battle droid|battle droids]], sentinels were [[Clothing|clothed]] in bright [[Color|red]] [[Robe|robes]] that resembled[^Shattered-Empire-2-3] those once worn by the [[Emperor's Royal Guard]].[^RotJ-10] Over those robes, some of them wore red [[Jacket|jackets]] that had [[Glove|gloves]] built in.[^Shattered-Empire-2-3] Others, however, had no such hand coverings.[^Empire-s-End-4]
 
 Also unlike battle [[Droid|droids]], sentinels had heads that resembled a helmet with a smooth [[Glass|glass]] dome. Their glass masks were in fact [[Viewscreen|screens]] used to display lifelike images of the late Palpatine's face. Finally, sentinels had [[Human|human]]-like five-fingered [[Limb|hands]][^Shattered-Empire-2-3] with a [[Holoprojector|holoprojector]] built at the center of their palms,[^Empire-s-End-4] and a retractable needle that allowed them to verify the identity of a message's recipient by analyzing their [[Blood|blood]].[^Shattered-Empire-2-3]
 
@@ -74,7 +75,7 @@ The sentinels were also uniquely designed, with a core directive to express a pa
 > ―Palpatine and Gallius Rax
 >
 
-The sentinels were first made in or prior to [[20 BBY]],[^Date-introduced-6] when Palpatine was still the [[Supreme Chancellor]] of the [[Galactic Republic]] engulfed in the pan-[[The galaxy|galactic]] [[Clone Wars]] against the Confederacy of Independent Systems.[^Deception-10] At the time, many were assigned to the protection of the recently built [[Jakku Observatory|Observatory]] on [[Jakku]], one of many similar [[Observatory|buildings]] scattered across the galaxy. These sentinels were used to guard the Observatory and the various ancient [[Sith]] artifacts stored inside. The sentinels played an important role as transmitters of the Emperor's [[Contingency]] plan, which involved destroying the Empire in the event of his death and sending a few worthy Imperials into the [[Unknown Regions]] to rebuild the Empire.[^Empire-s-End-4]
+The sentinels were first made in or prior to [[20 BBY]],[^Date-introduced-7] when Palpatine was still the [[Supreme Chancellor]] of the [[Galactic Republic]] engulfed in the pan-[[The galaxy|galactic]] [[Clone Wars]] against the Confederacy of Independent Systems.[^Deception-11] At the time, many were assigned to the protection of the recently built [[Jakku Observatory|Observatory]] on [[Jakku]], one of many similar [[Observatory|buildings]] scattered across the galaxy. These sentinels were used to guard the Observatory and the various ancient [[Sith]] artifacts stored inside. The sentinels played an important role as transmitters of the Emperor's [[Contingency]] plan, which involved destroying the Empire in the event of his death and sending a few worthy Imperials into the [[Unknown Regions]] to rebuild the Empire.[^Empire-s-End-4]
 
 ### Operation: Cinder
 
@@ -91,9 +92,9 @@ In the [[Standard day|days]] following the Emperor's death at the Battle of [[En
 
 Another sentinel droid was dispatched to [[Admiral]] [[Garrick Versio]] and met him on the bridge of his Star Destroyer, the *[[Eviscerator]]*, above the admiral's homeworld of [[Vardos]]. Versio elected to share the Messenger's presence with his daughter, [[Iden Versio]], who was a commander and head of the elite [[Inferno Squad]]. The droid delivered the first part of the message, to commence Operation: Cinder, to the pair; when Iden asked about the target the droid suddenly lunged aggressively at her declaring that she was not a verified recipient, startling both Versios. Unbeknownst to Iden, the target was in fact their own homeworld of Vardos, though Garrick did not share this information with his daughter.[^Battlefront-2-2]
 
-One of the Messengers arrived in the hands of the [[204th Imperial Fighter Wing]], and it ordered them to commence Operation: Cinder.[^Alphabet-Squadron-11] It then ceased to provide updates. After weeks, it served as a centerpiece of a shrine aboard the *[[Aerie]]* to what the Imperials had lost. After the *Aerie* was stripped of parts and served as a decoy during the [[Troithe operation]], the Messenger survived the ship's destruction and was found by the wreckage of the *[[Edict]]*.[^Shadow-Fall-12] It later had the misfortune of wandering upon [[Yrica Quell]] when she was in the midst of sending a signal to the [[New Republic]], resulting it in being fatally shot and deactivated. It was then dismantled by both her and her commanding officer, [[Soran Keize]] before it's core parts were brought to a droid known as The Surgeon. It dissected the Messenger and gave crucial intelligence to Yrica Quell, who shortly afterward, shared the information with the New Republic and Soran Keize.[^Victory-s-Price-5]
+One of the Messengers arrived in the hands of the [[204th Imperial Fighter Wing]], and it ordered them to commence Operation: Cinder.[^Alphabet-Squadron-12] It then ceased to provide updates. After weeks, it served as a centerpiece of a shrine aboard the *[[Aerie]]* to what the Imperials had lost. After the *Aerie* was stripped of parts and served as a decoy during the [[Troithe operation]], the Messenger survived the ship's destruction and was found by the wreckage of the *[[Edict]]*.[^Shadow-Fall-13] It later had the misfortune of wandering upon [[Yrica Quell]] when she was in the midst of sending a signal to the [[New Republic]], resulting it in being fatally shot and deactivated. It was then dismantled by both her and her commanding officer, [[Soran Keize]] before it's core parts were brought to a droid known as The Surgeon. It dissected the Messenger and gave crucial intelligence to Yrica Quell, who shortly afterward, shared the information with the New Republic and Soran Keize.[^Victory-s-Price-5]
 
-In [[5 ABY]],[^Chronology-Note-3-13] three months after Endor, the [[Alliance to Restore the Republic|Rebel]] heroes [[Luke Skywalker]] and [[Shara Bey]] discovered a manufacturing line of sentinels while carrying out a [[Mission to Vetine|mission]] to retrieve fragments of a [[Great Tree (Coruscant)|Force-sensitive tree]] from an [[Imperial base (Vetine)|Imperial base]] on [[Vetine]]. The assembly line was destroyed during the confrontation between the Rebels and [[Commandant]] [[Hurron]]'s troops.[^Shattered-Empire-4-1]
+In [[5 ABY]],[^Chronology-Note-3-14] three months after Endor, the [[Alliance to Restore the Republic|Rebel]] heroes [[Luke Skywalker]] and [[Shara Bey]] discovered a manufacturing line of sentinels while carrying out a [[Mission to Vetine|mission]] to retrieve fragments of a [[Great Tree (Coruscant)|Force-sensitive tree]] from an [[Imperial base (Vetine)|Imperial base]] on [[Vetine]]. The assembly line was destroyed during the confrontation between the Rebels and [[Commandant]] [[Hurron]]'s troops.[^Shattered-Empire-4-1]
 
 ### Battle of Jakku
 
@@ -103,7 +104,7 @@ The sentinel pilot later piloted a [[Imperialis (Jakku)|replica]] of the Emperor
 
 ### Legacy
 
-[[Standard year|Years]] later, the B1 battle droid [[R0-GR]] wrote the droid guide "[[Droidography|droidography]]." In the section describing the increasingly blurred line between [[Species|organics]] and droids, he recounted that it was rumored Palpatine used sentinel droids bearing his image to deliver direct messages to officers. R0-GR felt this made the Emperor even more horrifying and included an image of a sentinel droid.[^Droidography-14]
+[[Standard year|Years]] later, the B1 battle droid [[R0-GR]] wrote the droid guide "[[Droidography|droidography]]." In the section describing the increasingly blurred line between [[Species|organics]] and droids, he recounted that it was rumored Palpatine used sentinel droids bearing his image to deliver direct messages to officers. R0-GR felt this made the Emperor even more horrifying and included an image of a sentinel droid.[^Droidography-15]
 
 ## Behind the scenes
 
@@ -142,15 +143,16 @@ Sentinel droids first appeared in [[Shattered Empire 2|*Shattered Empire* 2]], t
 [^Shattered-Empire-2-3]: [[Shattered Empire 2|*Shattered Empire* 2]]
 [^Empire-s-End-4]: *[[Aftermath - Empire's End|Aftermath: Empire's End]]*
 [^Victory-s-Price-5]: *[[Victory's Price - An Alphabet Squadron Novel|Victory's Price: An Alphabet Squadron Novel]]*
-[^Date-introduced-6]: *[[Aftermath - Empire's End|Aftermath: Empire's End]]* shows the sentinels to exist at least twenty-five [[Standard year|years]] prior to the novel's present time. As *Empire's End* features the [[Battle of Jakku]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[5 ABY]], the date of [[20 BBY]] can be deduced using simple math.
-[^Star-Wars-Episode-I-The-Phantom-Menace-7]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^AOTC-8]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^RotJ-9]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
-[^Deception-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Deception]]"
-[^Alphabet-Squadron-11]: [[Alphabet Squadron (novel)|*Alphabet Squadron*]]
-[^Shadow-Fall-12]: *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]*
-[^Chronology-Note-3-13]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* says that [[Shara Bey]] and [[Kes Dameron]] moved to [[Yavin 4]] in [[5 ABY]]. They moved shortly after the mission to [[Vetine]], placing this event in 5 ABY.
-[^Droidography-14]: *[[Star Wars - Droidography|Star Wars: Droidography]]*
+[^Fall-of-Kylo-Ren-5-6]: [[The Fall of Kylo Ren 5|*The Fall of Kylo Ren* 5]]
+[^Date-introduced-7]: *[[Aftermath - Empire's End|Aftermath: Empire's End]]* shows the sentinels to exist at least twenty-five [[Standard year|years]] prior to the novel's present time. As *Empire's End* features the [[Battle of Jakku]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[5 ABY]], the date of [[20 BBY]] can be deduced using simple math.
+[^Star-Wars-Episode-I-The-Phantom-Menace-8]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
+[^AOTC-9]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+[^RotJ-10]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+[^Deception-11]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Deception]]"
+[^Alphabet-Squadron-12]: [[Alphabet Squadron (novel)|*Alphabet Squadron*]]
+[^Shadow-Fall-13]: *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]*
+[^Chronology-Note-3-14]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* says that [[Shara Bey]] and [[Kes Dameron]] moved to [[Yavin 4]] in [[5 ABY]]. They moved shortly after the mission to [[Vetine]], placing this event in 5 ABY.
+[^Droidography-15]: *[[Star Wars - Droidography|Star Wars: Droidography]]*
 
 ## External links
 

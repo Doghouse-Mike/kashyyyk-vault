@@ -1,11 +1,16 @@
 ---
 title: "Category:Holodrama characters"
+aliases:
+  - "Category:Holodrama characters"
+source: "https://starwars.fandom.com/wiki/Category:Holodrama_characters"
+revision: 15255997
+archived: 2026-12-21
+categories:
+  - "[[Category - Fictional characters]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Holodrama characters
+This category is for [[In-universe|in-universe]] fictional characters in [[Holodrama|Holodramas]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Devaronian/Legends"
 aliases:
   - "Devaronian/Legends"
 source: "https://starwars.fandom.com/wiki/Devaronian/Legends"
-revision: 15793011
-archived: 2026-12-02
+revision: 15898182
+archived: 2026-12-21
 categories:
   - "[[Category - Colonies sentient species]]"
   - "[[Category - Legends articles]]"
@@ -169,9 +169,9 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Devaroniano/Leyendas)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Devaronian)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%87%E3%83%B4%E3%82%A1%E3%83%AD%E3%83%8B%E3%82%A2%E3%83%B3)
-- [polski](https://www.ossus.pl/biblioteka/Devaronianie)
+- [polski](https://www.ossus.pl/biblioteka/Devaronianie/Legendy)
 - [português](https://starwars.fandom.com/pt/wiki/Devaroniano)
 - [suomi](https://www.jedipedia.fi/wiki/Devaronialaiset)
 
 - Related categories:
-- Devaronians
+- [[Category - Devaronians|Devaronians]]

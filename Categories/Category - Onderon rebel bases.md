@@ -1,11 +1,22 @@
 ---
 title: "Category:Onderon rebel bases"
+aliases:
+  - "Category:Onderon rebel bases"
+source: "https://starwars.fandom.com/wiki/Category:Onderon_rebel_bases"
+revision: 13627188
+archived: 2026-12-22
+categories:
+  - "[[Category - Military bases by affiliation]]"
+  - "[[Category - Onderon locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for bases of the [[Onderon rebels]].
 
-# Onderon rebel bases
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Onderon_asi_%C3%BCsleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

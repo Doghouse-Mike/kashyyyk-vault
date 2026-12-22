@@ -1,8 +1,8 @@
 ---
 title: "Labor Pains"
 source: "https://starwars.fandom.com/wiki/Labor_Pains"
-revision: 14902392
-archived: 2026-12-02
+revision: 15893597
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 articles and stories]]"
   - "[[Category - Hyperspace-exclusive short stories]]"
@@ -107,7 +107,7 @@ Miscellanea
 
 ## External links
 
-- [*Star Wars: "Labor Pains"*](https://www.farawaypress.com/fiction/shortstories/sw-laborpains.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20180303143551/https://www.farawaypress.com/fiction/shortstories/sw-laborpains.html))
+- [*Star Wars: "Labor Pains"*](https://www.farawaypress.com/fiction/shortstories/sw-laborpains.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20180303143551/https://www.farawaypress.com/fiction/shortstories/sw-laborpains.html))
 - ["Labor Pains"](http://www.starwars.com/hyperspace/member/fiction/f20080409/index.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 - [Star Wars Shorts: *Labor Pains*](https://web.archive.org/web/20170917005745/https://www.unboundworlds.com/2012/10/star-wars-shorts-labor-pains) on [[Unbound Worlds|UnboundWorlds.com]]  ([original site](https://www.unboundworlds.com/2012/10/star-wars-shorts-labor-pains) is defunct)
 

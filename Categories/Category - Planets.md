@@ -1,15 +1,43 @@
 ---
 title: "Category:Planets"
+aliases:
+  - "Category:Planets"
+source: "https://starwars.fandom.com/wiki/Category:Planets"
+revision: 15682276
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects by type]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]].
 
-# Planets
+- # — [[Category - LEGO content|Category:LEGO content]]
+- \* — canceled/cut content
+- Ć — [[Category - Cut content from Star Wars drafts|Category:Cut content from Star Wars drafts]]
+- Ĺ — [[Category - Legends locations with canon-only grid coordinates|Category:Legends locations with canon-only grid coordinates]]
+- Ú — [[Category - Locations unlisted in the Appendix|Category:Locations unlisted in the Appendix]]
+- Ý — [[Category - Articles from unlicensed sources|Category:Articles from unlicensed sources]]
+- Ź — *[[Star Wars - Visions|Star Wars: Visions]]*
+
+In other languages
+
+- [български](https://starwars.fandom.com/bg/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9F%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B8)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Planeten)
+- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%9A%CE%B1%CF%84%CE%B7%CE%B3%CE%BF%CF%81%CE%AF%CE%B1:%CE%A0%CE%BB%CE%B1%CE%BD%CE%AE%CF%84%CE%B5%CF%82)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Plan%C3%A8tes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E6%83%91%E6%98%9F)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Planety)
+- [română](https://starwars.fandom.com/ro/wiki/Categorie:Planete)
+- [svenska](https://starwars.fandom.com/sv/wiki/Kategori:Planeter)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Gezegenler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (165)
+## Pages in this category (174)
 
 - [[Aaricetri]]
 - [[Aquilae (The Star Wars)]]
@@ -19,6 +47,15 @@ tags:
 - [[Bantek IV]]
 - [[Bartool]]
 - [[Bassadiir]]
+- [[Category - Lists of planets|Category:Lists of planets]]
+- [[Category - Planet groups|Category:Planet groups]]
+- [[Category - Planetary types|Category:Planetary types]]
+- [[Category - Planets by affiliation|Category:Planets by affiliation]]
+- [[Category - Planets by atmospheric type|Category:Planets by atmospheric type]]
+- [[Category - Planets by designation|Category:Planets by designation]]
+- [[Category - Planets by gravity|Category:Planets by gravity]]
+- [[Category - Planets by region|Category:Planets by region]]
+- [[Category - Planets by surface feature|Category:Planets by surface feature]]
 - [[Chita's homeworld]]
 - [[Chryselia]]
 - [[Coh Veshiv's homeworld]]

@@ -3,8 +3,8 @@ title: "Fall Guys"
 aliases:
   - "Fall Guys: Ultimate Knockout"
 source: "https://starwars.fandom.com/wiki/Fall_Guys"
-revision: 15826980
-archived: 2026-12-02
+revision: 15906191
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - 2022 releases]]"
@@ -94,7 +94,7 @@ In [[January]] [[2018]], the conception of what became *Fall Guys: Ultimate Knoc
 
 *Fall Guys* offers a variety of courses to play through.
 
-During the gaming exhibition[^n][^Name-2-23] On the publishing front, the game was delisted on Steam, switching exclusively to the [Epic Games Store](https://en.wikipedia.org/wiki/Epic_Games_Store) instead; however, *Fall Guys* remained available to players who bought the game on Steam prior. Along with the change, the game was also released on the gaming platforms [Xbox One](https://en.wikipedia.org/wiki/Xbox_One), [Xbox Series X/S](https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S), [Nintendo Switch](https://en.wikipedia.org/wiki/Nintendo_Switch), and [PlayStation 5](https://en.wikipedia.org/wiki/PlayStation_5).[^Free-4]
+During the gaming exhibition[^CBS-22] [E3 2019](https://en.wikipedia.org/wiki/E3_2019), *Fall Guys: Ultimate Knockout* was first announced in Devolver Digital's annual pre-recorded game showcase "Devolver Direct."[^Direct-2019-7] On [[August 4]], [[2020]], *Fall Guys: Ultimate Knockout* was released on the [PlayStation 4](https://en.wikipedia.org/wiki/PlayStation_4) and [Steam](https://en.wikipedia.org/wiki/Steam_(service%29) for [Microsoft Windows](https://en.wikipedia.org/wiki/Microsoft_Windows) and [Mac OS](https://en.wikipedia.org/wiki/Mac_OS).[^Direct-2020-3] It was rated "Everyone" by the [ESRB](https://en.wikipedia.org/wiki/Entertainment_Software_Rating_Board).[^ESRB-6] Following [[Epic Games]]' purchase of Tonic Games Group—which included Mediatonic—on [[March 2]], [[2021]], *Fall Guys: Ultimate Knockout* was no longer published and distributed by Devolver Digital.[^Tonic-Epic-2] On [[June 21]], [[2022]], massive changes and adjustments were made to the game,[^Free-4] including currencies, costumes, and seasonal passes.[^Currency-Change-17] The game became free-to-play for all pre-existing platforms[^Free-4] and rebranded itself to *Fall Guys*, removing its subtitle.[^Name-Change-23] On the publishing front, the game was delisted on Steam, switching exclusively to the [Epic Games Store](https://en.wikipedia.org/wiki/Epic_Games_Store) instead; however, *Fall Guys* remained available to players who bought the game on Steam prior. Along with the change, the game was also released on the gaming platforms [Xbox One](https://en.wikipedia.org/wiki/Xbox_One), [Xbox Series X/S](https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S), [Nintendo Switch](https://en.wikipedia.org/wiki/Nintendo_Switch), and [PlayStation 5](https://en.wikipedia.org/wiki/PlayStation_5).[^Free-4]
 
 ![Star Wars cosmetic items were available for a limited time in Fall Guys.|275](https://static.wikia.nocookie.net/starwars/images/d/d4/SpaceSmugglers-FallGuys.png/revision/latest/scale-to-width-down/800)
 
@@ -199,8 +199,8 @@ Miscellanea
 [^Year-by-Year-19]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
 [^SWE-20]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^Yoda-21]: [Yoda, R2-D2, Padme Amidala and Darth Maul land in Fall Guys!](https://www.youtube.com/watch?v=Z-_tfogwUsU) on the [Fall Guys](https://www.youtube.com/@FallGuys) [YouTube channel](https://www.youtube.com/@FallGuys) ([[July 26]], [[2024]]) ([backup link](https://web.archive.org/web/20240727144807/https://www.youtube.com/watch?v=Z-_tfogwUsU))
-[^0-22]: [Fall Guys: Ultimate Knockout](https://store.steampowered.com/app/1097150/Fall_Guys_Ultimate_Knockout) on [Steam](https://en.wikipedia.org/wiki/Steam_(service%29)'s [official website](https://store.steampowered.com) ([backup link](https://web.archive.org/web/20220528202640/https://store.steampowered.com/app/1097150/Fall_Guys_Ultimate_Knockout))
-[^Name-2-23]: [Fall Guys](https://store.steampowered.com/app/1097150/Fall_Guys) on [Steam](https://en.wikipedia.org/wiki/Steam_(service%29)'s [official website](https://store.steampowered.com) ([backup link](https://web.archive.org/web/20220623094104/https://store.steampowered.com/app/1097150/Fall_Guys))
+[^CBS-22]: [E3 2019: Video game industry readies for major annual showcase](https://www.cbsnews.com/news/e3-2019-video-game-industry-readies-for-major-annual-showcase) by Steve Watts on [*CBS News*](https://en.wikipedia.org/wiki/CBS_News) ([[June 11]], [[2019]]) ([backup link](https://web.archive.org/web/20241218012657/https://www.cbsnews.com/news/e3-2019-video-game-industry-readies-for-major-annual-showcase))
+[^Name-Change-23]: [Changelist #15186108](https://steamdb.info/changelist/15186108) on [SteamDB](https://steamdb.info) (screenshot)
 [^News-24]: *Fall Guys* news feed states that the *[[Star Wars]]* campaign would last until [[May 14]], [[2024]]. (screenshot)
 [^May-14-25]: [14 May 2024 — Fall Guys Store](https://fallguysstore.com/14-may-2024-fall-guys-store) on [FallGuysStore.com](https://fallguysstore.com) ([backup link](https://web.archive.org/web/20240523104124/https://fallguysstore.com/14-may-2024-fall-guys-store))
 [^May-15-26]: [15 May 2024 — Fall Guys Store](https://fallguysstore.com/15-may-2024-fall-guys-store) on [FallGuysStore.com](https://fallguysstore.com) ([backup link](https://web.archive.org/web/20240523104131/https://fallguysstore.com/15-may-2024-fall-guys-store))

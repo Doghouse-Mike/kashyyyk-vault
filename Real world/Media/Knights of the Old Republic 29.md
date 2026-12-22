@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Knights of the Old Republic 29: Exalted, Part 1"
   - "Star Wars: Knights of the Old Republic 29: Exalted, Part 1"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_29"
-revision: 15548031
-archived: 2026-12-02
+revision: 15893589
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -139,7 +139,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic #29--Exalted part 1](https://www.darkhorse.com/Comics/15-003/Star-Wars-Knights-of-the-Old-Republic-29--Exalted-part-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102142402/https://www.darkhorse.com/Comics/15-003/Star-Wars-Knights-of-the-Old-Republic-29--Exalted-part-1))
 - [Star Wars: Knights of the Old Republic (2006) #29](https://www.marvel.com/comics/issue/54348/star_wars_knights_of_the_old_republic_2006_29) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220525030539/https://www.marvel.com/comics/issue/54348/star_wars_knights_of_the_old_republic_2006_29))
-- [*Star Wars: Knights of the Old Republic #29*](https://www.farawaypress.com/comics/swknights/swkotor29.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922104427/https://www.farawaypress.com/comics/swknights/swkotor29.html))
+- [*Star Wars: Knights of the Old Republic #29*](https://www.farawaypress.com/comics/swknights/swkotor29.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922104427/https://www.farawaypress.com/comics/swknights/swkotor29.html))
 
 In other languages
 

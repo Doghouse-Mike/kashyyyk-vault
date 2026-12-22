@@ -1,8 +1,8 @@
 ---
 title: "Denal"
 source: "https://starwars.fandom.com/wiki/Denal"
-revision: 15707503
-archived: 2026-12-02
+revision: 15896387
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone troopers]]"
@@ -118,8 +118,7 @@ Denal first appeared in the *[[Star Wars - The Clone Wars|Star Wars: The Clone W
 - ["Duel of the Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232304/https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide))
 - ["Cargo of Doom" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429035513/https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide))
 - ["Children of the Force" Episode Guide - The Clone Wars](https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310033132/https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide))
-
-   [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
+- [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 152|*Star Wars Insider* 152]]
@@ -144,4 +143,5 @@ Denal first appeared in the *[[Star Wars - The Clone Wars|Star Wars: The Clone W
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Denal)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%94%E1%83%9C%E1%83%90%E1%83%9A%E1%83%98)
 - [polski](https://www.ossus.pl/biblioteka/Denal)

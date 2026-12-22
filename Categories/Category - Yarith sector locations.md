@@ -1,11 +1,18 @@
 ---
 title: "Category:Yarith sector locations"
+aliases:
+  - "Category:Yarith sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Yarith_sector_locations"
+revision: 14889045
+archived: 2026-12-22
+categories:
+  - "[[Category - Greater Javin locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yarith sector locations
+Locations in the [[Yarith sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

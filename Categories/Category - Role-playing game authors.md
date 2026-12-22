@@ -1,11 +1,23 @@
 ---
 title: "Category:Role-playing game authors"
+aliases:
+  - "Category:Role-playing game authors"
+source: "https://starwars.fandom.com/wiki/Category:Role-playing_game_authors"
+revision: 13568771
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars authors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for authors of articles, adventures, and sourcebooks for [[West End Games]]' *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]*, [[Wizards of the Coast]]'s *[[Star Wars Roleplaying Game]]*, and [[Fantasy Flight Games]]' *[[Star Wars - Edge of the Empire|Star Wars: Edge of the Empire]]*, *[[Star Wars - Age of Rebellion (disambiguation)|Star Wars: Age of Rebellion]]* and *[[Star Wars - Force and Destiny|Star Wars: Force and Destiny]]*.
 
-# Role-playing game authors
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Auteurs_de_livres_de_jeu_de_r%C3%B4le)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%9D%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%AC%E1%83%94%E1%83%A0%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Autorzy_podr%C4%99cznik%C3%B3w_RPG)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

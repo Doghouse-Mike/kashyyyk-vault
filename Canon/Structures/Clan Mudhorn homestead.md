@@ -3,8 +3,8 @@ title: "Clan Mudhorn homestead"
 aliases:
   - "Clan Mudhorn cabin"
 source: "https://starwars.fandom.com/wiki/Clan_Mudhorn_homestead"
-revision: 15795903
-archived: 2026-12-02
+revision: 15897415
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Nevarro locations]]"
@@ -37,7 +37,9 @@ The **Clan Mudhorn homestead**[^Danger-in-the-Dark-1] was a cabin that was [[Cla
 
 ## History
 
-After the [[Liberation of Mandalore|Reconquest of Mandalore]], Din Djarin and Din Grogu went back to Nevarro to meet High Magistrate Greef Karga, and Djarin received a deed to the cabin, right before gifting the newly rebuilt [[IG-11]] for Karga to use as the new Marshal of Nevarro. Some time after, Djarin relaxed on the porch as Grogu levitated a frog out of the pond located in front of the cabin.
+After the [[Liberation of Mandalore|Reconquest of Mandalore]], Din Djarin and Din Grogu went back to Nevarro to meet High Magistrate Greef Karga, and Djarin received a deed to the cabin, right before gifting the newly rebuilt [[IG-11]] for Karga to use as the new Marshal of Nevarro. Some time after, Djarin relaxed on the porch as Grogu levitated a frog out of the pond located in front of the cabin.[^Danger-in-the-Dark-1]
+
+After hunting down the [[Galactic Empire|Imperial]] [[Warlord]], [[Janu Coin]], Djarin and Grogu returned to the homestead with a New [[Razor Crest|Razor Crest 2.0]] along with [[Rotta|Rotta the Hutt]]. After sending the Hutt away with a gunrunner, the homestead was attacked by the [[Bounty hunter|bounty hunter]] [[Embo]] who was sent by the [[The Twins (2)|The Twins]] to capture Djarin. After Embo succeeded in capturing Djarin and the [[Anzellan Droidsmiths|Anzellan Droidsmith]] [[Minch]], Grogu and the other [[Anzellan|Anzellans]] departed the homestead to rescue their friends.[^Mando-Grogu-4]
 
 ## Appearances
 
@@ -64,6 +66,7 @@ After the [[Liberation of Mandalore|Reconquest of Mandalore]], Din Djarin and Di
 [^Danger-in-the-Dark-1]: *[[The Mandalorian and Grogu - Danger in the Dark|The Mandalorian and Grogu: Danger in the Dark]]*
 [^Mandalorian-VisualGuide-2]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
 [^Chapter-24-3]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 24 - The Return|Chapter 24: The Return]]"
+[^Mando-Grogu-4]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
 
 In other languages
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Senate"
+aliases:
+  - "Category:Battles of the Senate"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Senate"
+revision: 14211931
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of Coruscant]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Senate
+This category is for battles that occurred at the [[Senate Hall]] or the [[Senate Building - Legends|Senate Building]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

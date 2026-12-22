@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars: Legion expansion rereleases"
+aliases:
+  - "Category:Star Wars: Legion expansion rereleases"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Legion_expansion_rereleases"
+revision: 15451548
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars - Legion (new edition) expansions]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Legion expansion rereleases
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

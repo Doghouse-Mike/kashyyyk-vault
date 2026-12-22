@@ -1,11 +1,16 @@
 ---
 title: "Category:Tapcafes"
+aliases:
+  - "Category:Tapcafes"
+source: "https://starwars.fandom.com/wiki/Category:Tapcafes"
+revision: 7003467
+archived: 2026-12-22
+categories:
+  - "[[Category - Dining establishments]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tapcafes
+A category for [[Tapcafe - Legends|tapcafes]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

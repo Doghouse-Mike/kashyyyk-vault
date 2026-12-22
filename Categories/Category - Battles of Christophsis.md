@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Christophsis"
+aliases:
+  - "Category:Battles of Christophsis"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Christophsis"
+revision: 15544013
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Savareen sector]]"
+  - "[[Category - Culture of Christophsis]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Christophsis
+Battles, missions, conflicts, etc. on or around [[Christophsis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,15 @@
 ---
 title: "Category:Ithorian SkyYards products"
+aliases:
+  - "Category:Ithorian SkyYards products"
+source: "https://starwars.fandom.com/wiki/Category:Ithorian_SkyYards_products"
+revision: 14093844
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ithorian SkyYards products
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

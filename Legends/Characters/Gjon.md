@@ -3,12 +3,13 @@ title: "Gjon"
 aliases:
   - "Honest Gjon"
 source: "https://starwars.fandom.com/wiki/Gjon"
-revision: 14192870
-archived: 2026-12-02
+revision: 15905034
+archived: 2026-12-21
 categories:
   - "[[Category - Bogden residents]]"
   - "[[Category - Criminals]]"
   - "[[Category - H'drachi]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
 homeworld:
@@ -26,6 +27,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[H'drachi]][^Fett-2] |
 > | Gender | [[Gender - Legends\|Male]][^Fett-2] |
+> | Pronouns | He/him[^Fett-2] |
 > | Cybernetics | Right [[Limb - Legends\|arm]] equipped with tool extension[^Fett-2] |
 
 > "*That Honest Gjon is a crook, yes.*"
@@ -44,11 +46,24 @@ However, Gjon was planning to melt Fett's ship down, and so he took *Slave I* to
 > ―Gjon
 >
 
-The [[Gender - Legends|male]] [[H'drachi]] Gjon, or Honest Gjon as he liked to call himself, ran a repair shop on the [[Moon - Legends|moon]] known as [[Bogg 11]], and also owned a landing pad on [[Bogg 4]], another nearby moon of [[Bogden - Legends|Bogden]], in the [[Inner Rim - Legends|Inner Rim]] Territories.[^Fett-2] He had a [[Cybernetics - Legends|cybernetic]] tool implant in place of his right [[Limb - Legends|arm]] to aid with repairs.[^CSWE-1] In [[22 BBY - Legends|22 BBY]], the young [[Human - Legends|Human]] [[Boba Fett - Legends|Boba Fett]], an aspiring [[Bounty hunter - Legends|bounty hunter]], landed on Gjon's pad on Bogg 4 in his [[Starship - Legends|ship]], [[Slave I - Legends|*Slave I*]]. Gjon was prepared to charge Fett a landing fee, but when Gjon pointed out that *Slave I* needed a landing strut repaired, Fett agreed to let him fix it for 200 [[Galactic Credit Standard - Legends|credits]] and Gjon waived the landing fee, ostensibly as a show of his generosity. Fett then walked off to town along with a [[Humanoid - Legends|Humanoid]] native named [[Aia]], who led the boy to the [[The Bonny Bounty|Bonny Bounty]] [[Cantina - Legends|cantina]].[^Fett-2]
+![Slave I, the ship Gjon tried to steal|200](https://static.wikia.nocookie.net/starwars/images/6/6e/Slave_I_Fathead.png/revision/latest/scale-to-width-down/800)
+
+*Slave I*, the ship Gjon tried to steal
+
+The [[Gender - Legends|male]] [[H'drachi]] Gjon, or Honest Gjon as he liked to call himself, ran a repair shop on the [[Moon - Legends|moon]] known as [[Bogg 11]], and also owned a landing pad on [[Bogg 4]], another nearby moon of [[Bogden - Legends|Bogden]], in the [[Inner Rim - Legends|Inner Rim]] Territories.[^Fett-2] He had a [[Cybernetics - Legends|cybernetic]] tool implant in place of his right [[Limb - Legends|arm]] to aid with repairs.[^CSWE-1]
+
+In [[22 BBY - Legends|22 BBY]],[^ERC-3] the young [[Human - Legends|Human]] [[Boba Fett - Legends|Boba Fett]], an aspiring [[Bounty hunter - Legends|bounty hunter]], landed on Gjon's pad on Bogg 4 in his [[Starship - Legends|ship]], [[Slave I - Legends|*Slave I*]]. Gjon was prepared to charge Fett a landing fee, but when Gjon pointed out that *Slave I* needed a landing strut repaired, Fett agreed to let him fix it for two hundred [[Galactic Credit Standard - Legends|credits]] and Gjon waived the landing fee, ostensibly as a show of his generosity. Fett then walked off to town along with a [[Humanoid - Legends|Humanoid]] native named [[Aia]], who led the boy to the [[The Bonny Bounty|Bonny Bounty]] [[Cantina - Legends|cantina]].[^Fett-2]
 
 However, Gjon had no intention of fixing *Slave I*. He started the ship and flew to Bogg 11, preparing to melt the ship down for parts. Fett discovered that his ship was missing but knew of no way to get it back. Aia, a native of the moons, knew of a method to cross from one moon to another when the [[Atmosphere - Legends|atmospheres]] overlapped. When this happened, [[Gravity - Legends|gravity]] was substantially weakened in certain places on the moons, enabling one to travel up through one moon's atmosphere and into the other if they could successfully ride the gravity-weakened patches. Aia was able to carry Fett as he glided up through the sky, using the decreased gravity to jump from Bogg 4 to Bogg 11 as the moons' exospheres briefly crossed. Aia and Fett then caught up with Gjon at his shop before he could tear the ship down. Having been caught, Gjon relented, returning *Slave I* to Fett.[^Fett-2]
 
-Gjon then decided to team up with Fett and Aia to make some money, with Gjon insisting that if Fett intended to travel to [[Coruscant - Legends|Coruscant]] as he wished to, the boy would need more money. Gjon claimed that he knew of a [[Smuggler - Legends|smuggling]] operation delivering counterfeit money from [[Bogg 2]] to [[Bogg 9]], and that with a good ship, they could likely intercept some of the hot air balloons carrying the credits. Fett flew *Slave I* into space just above Bogg 2, where he sat and waited along with Gjon and Aia. The trio grabbed the second balloon that floated by, bringing it into *Slave I*, and found it full of counterfeit credits. On Gjon's advice, the group decided to snatch another balloon in hopes of gaining even more money.[^Fett-2]
+![Young Boba Fett, with whom Gjon teamed up to steal credits.|200](https://static.wikia.nocookie.net/starwars/images/f/f9/Boba_on_Kamino.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Young Boba Fett, with whom Gjon teamed up to steal credits.
+
+Young Boba Fett, with whom Gjon teamed up to steal credits.
+
+Gjon then decided to team up with Fett and Aia to make some money, with Gjon insisting that if Fett intended to travel to the galactic [[Capital - Legends|capital]] [[Coruscant - Legends|Coruscant]] as he wished to, the boy would need more money. Gjon claimed that he knew of a [[Smuggler - Legends|smuggling]] operation delivering counterfeit money from [[Bogg 2]] to [[Bogg 9]], and that with a good ship, they could likely intercept some of the hot air balloons carrying the credits. Fett flew *Slave I* into space just above Bogg 2, where he sat and waited along with Gjon and Aia. The trio grabbed the second balloon that floated by, bringing it into *Slave I*, and found it full of counterfeit credits. On Gjon's advice, the group decided to snatch another balloon in hopes of gaining even more money.[^Fett-2]
 
 However, the next balloon they grabbed contained a security officer, armed with a [[Blaster - Legends|blaster]]. The officer demanded that the three give up the ship and jump out the open hatch. With some quick thinking, Fett set *Slave I* to accelerate suddenly in four seconds, which threw everyone off-balance. Gjon and Aia recovered first and [[Firefight on Bogden's moons|threw]] the officer out the ship before he could react. Though Fett was worried over the possible penalties he might face for murdering a security officer, Gjon revealed that the officer had been just a regular criminal, attempting to con them into giving up their ship.[^Fett-2]
 
@@ -79,6 +94,7 @@ Gjon was created for the [[2002]] young reader novel *[[Boba Fett - The Fight to
 
 [^CSWE-1]: *[[The Complete Star Wars Encyclopedia]]*
 [^Fett-2]: *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
+[^ERC-3]: *[[The Essential Reader's Companion]]*
 
 In other languages
 

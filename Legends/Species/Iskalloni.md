@@ -4,8 +4,8 @@ aliases:
   - "Iskallon"
   - "Iskallons"
 source: "https://starwars.fandom.com/wiki/Iskalloni"
-revision: 15515150
-archived: 2026-12-02
+revision: 15893487
+archived: 2026-12-21
 categories:
   - "[[Category - Cyborg and droid sentient species]]"
   - "[[Category - Legends articles]]"
@@ -137,11 +137,11 @@ The appearance and overall behavior of the Iskalloni are similar to those of the
 [^Date-6]: [[The Secret Journal of Doctor Demagol (article)|"The Secret Journal of Doctor Demagol"]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110629023531/http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1)) ([original site](http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1) is defunct) establishes that [[Demagol|Antos Wyrick]] was captured at some point before the [[Great Sith War - Legends|Great Sith War]], which began in [[4000 BBY - Legends|4000 BBY]], according to *[[The New Essential Chronology]]*
 [^Star-Trek-7]: [*Star Trek: First Contact*](https://en.wikipedia.org/wiki/Star_Trek:_First_Contact). [Jonathan Frakes](https://en.wikipedia.org/wiki/Jonathan_Frakes), [Paramount Pictures](https://en.wikipedia.org/wiki/Paramount_Pictures), [[1996]].
 [^GG-12-8]: *[[Galaxy Guide 12 - Aliens — Enemies and Allies|Galaxy Guide 12: Aliens — Enemies and Allies]]*
-[^Endnotes-9]: [*Star Wars: Knights of the Old Republic #48*](https://www.farawaypress.com/comics/swknights/swkotor48.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200306022126/https://www.farawaypress.com/comics/swknights/swkotor48.html))
+[^Endnotes-9]: [*Star Wars: Knights of the Old Republic #48*](https://www.farawaypress.com/comics/swknights/swkotor48.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200306022126/https://www.farawaypress.com/comics/swknights/swkotor48.html))
 
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Iskalloni)
 
 - Related categories:
-- Iskalloni culture
+- [[Category - Iskalloni culture|Iskalloni culture]]

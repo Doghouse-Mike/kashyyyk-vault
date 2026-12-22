@@ -1,11 +1,16 @@
 ---
 title: "Category:Disney toy lines"
+aliases:
+  - "Category:Disney toy lines"
+source: "https://starwars.fandom.com/wiki/Category:Disney_toy_lines"
+revision: 10250668
+archived: 2026-12-21
+categories:
+  - "[[Category - Toy lines]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Disney toy lines
+The category is for toy lines released by [[The Walt Disney Company]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Belaya"
 source: "https://starwars.fandom.com/wiki/Belaya"
-revision: 15758555
-archived: 2026-12-02
+revision: 15894065
+archived: 2026-12-21
 categories:
   - "[[Category - Dantooinians]]"
   - "[[Category - Females]]"
@@ -216,7 +216,7 @@ Juhani was the first character in the *[[Star Wars]]* universe to be portrayed a
 
 In [[2013]], Gaider further addressed the subject of how the writing team's assumptions about the player base's response to LGBTQ+ representation led to self-censoring Juhani's dialogue.[^GDC-2013-13] At the first [GaymerX](https://en.wikipedia.org/wiki/GaymerX) convention, he said that Juhani had mentioned she had a female lover by saying they were very close.[^GaymerX-2] Although the dialogue is inexact, the description matches Belaya's character.[^KOTOR-1]
 
-After the [[2021]] announcement of *[[Star Wars - Knights of the Old Republic – Remake|Star Wars: Knights of the Old Republic – Remake]]*, Gaider commented via [Twitter](https://en.wikipedia.org/wiki/Twitter) on LGBTQ+ representation in the original game, saying that Juhani's past relationships could not be referred to as anything other than "friends."[^Twitter-14] *Knights of the Old Republic*: Prima's Official Strategy Guide[^Prima-8] and Belaya's entry in the [[2008]] reference book *[[The Complete Star Wars Encyclopedia]]* described Belaya as "friends" with Juhani,[^CSWE-Belaya-3][^Prima-8] while the game itself used the euphemistic phrase "dear companion."[^KOTOR-1]
+After the [[2021]] announcement of *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*, Gaider commented via [Twitter](https://en.wikipedia.org/wiki/Twitter) on LGBTQ+ representation in the original game, saying that Juhani's past relationships could not be referred to as anything other than "friends."[^Twitter-14] *Knights of the Old Republic*: Prima's Official Strategy Guide[^Prima-8] and Belaya's entry in the [[2008]] reference book *[[The Complete Star Wars Encyclopedia]]* described Belaya as "friends" with Juhani,[^CSWE-Belaya-3][^Prima-8] while the game itself used the euphemistic phrase "dear companion."[^KOTOR-1]
 
 ## Appearances
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Plants of Gala"
+aliases:
+  - "Category:Plants of Gala"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Gala"
+revision: 15008005
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Outer Rim Territories]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Gala
+This category is for [[Plant - Legends|plants]] of [[Gala]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

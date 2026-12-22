@@ -1,11 +1,17 @@
 ---
 title: "Category:Creatures of Dowut"
+aliases:
+  - "Category:Creatures of Dowut"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Dowut"
+revision: 6421465
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures of the Core Worlds]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Dowut
+This category contains creatures that inhabit the [[Planet|planet]] [[Dowut]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

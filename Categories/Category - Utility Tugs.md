@@ -1,11 +1,18 @@
 ---
 title: "Category:Utility Tugs"
+aliases:
+  - "Category:Utility Tugs"
+source: "https://starwars.fandom.com/wiki/Category:Utility_Tugs"
+revision: 13395819
+archived: 2026-12-22
+categories:
+  - "[[Category - Nicholas - Gordon Spacewerks products]]"
+  - "[[Category - Tugs]]"
+  - "[[Category - Underpopulated categories]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Utility Tugs
+This category is for [[Utility Tug - Legends|Utility Tugs]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

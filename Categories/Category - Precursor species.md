@@ -1,15 +1,21 @@
 ---
 title: "Category:Precursor species"
+aliases:
+  - "Category:Precursor species"
+source: "https://starwars.fandom.com/wiki/Category:Precursor_species"
+revision: 8041885
+archived: 2026-12-22
+categories:
+  - "[[Category - Species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Precursor species
+This category is for [[Species|species]] that eventually evolved into another or several other species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (25)
 
 - [[Abednedo precursor species]]
 - [[Adnerem precursor species]]
@@ -29,6 +35,7 @@ tags:
 - [[Narquois precursor species]]
 - [[Nimbanel precursor species]]
 - [[Pau'an and Utai precursor species]]
+- [[Pau'an and Utai precursor species - Legends|Pau'an and Utai precursor species/Legends]]
 - [[Quarren precursor species]]
 - [[Riileb precursor species]]
 - [[Tarc precursor species]]

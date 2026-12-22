@@ -3,8 +3,8 @@ title: "Neelanon/Legends"
 aliases:
   - "Neelanon/Legends"
 source: "https://starwars.fandom.com/wiki/Neelanon/Legends"
-revision: 15781712
-archived: 2026-12-02
+revision: 15891673
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic planets]]"
   - "[[Category - Legends articles]]"
@@ -66,6 +66,7 @@ Neelanon was first mentioned[^DB-2] on [[May 11]], [[2005]],[^UITSDB-4] in the o
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
+- *[[Star Wars - The Saga Collection|Star Wars: The Saga Collection]]* (Pack: [Lucas Collector's Set](https://www.rebelscum.com/TSClucascollectorset.asp))  ([backup link](https://web.archive.org/web/20190926190418/https://www.rebelscum.com/TSClucascollectorset.asp))
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

@@ -4,8 +4,8 @@ aliases:
   - "Malavander"
   - "Malvander"
 source: "https://starwars.fandom.com/wiki/Malvander_Bren"
-revision: 15594822
-archived: 2026-12-02
+revision: 15892144
+archived: 2026-12-21
 categories:
   - "[[Category - Governors of the Galactic Empire]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -56,6 +56,7 @@ Rather than have his brother killed, Yolan spared Malvander, if only to ensure t
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

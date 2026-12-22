@@ -1,11 +1,22 @@
 ---
 title: "Category:DS-1 Orbital Battle Station hangars and docking bays"
+aliases:
+  - "Category:DS-1 Orbital Battle Station hangars and docking bays"
+source: "https://starwars.fandom.com/wiki/Category:DS-1_Orbital_Battle_Station_hangars_and_docking_bays"
+revision: 15711403
+archived: 2026-12-21
+categories:
+  - "[[Category - DS-1 Orbital Battle Station locations]]"
+  - "[[Category - Docking bays]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Hangar|hangars]] and docking bays on the [[DS-1 Orbital Battle Station]].
 
-# DS-1 Orbital Battle Station hangars and docking bays
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%96Y-1_Y%C3%B6r%C3%BCngesel_Sava%C5%9F_%C4%B0stasyonu_hangar_ve_r%C4%B1ht%C4%B1m_peronlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

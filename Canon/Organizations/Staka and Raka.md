@@ -9,8 +9,8 @@ aliases:
   - "Terror of Tatooine"
   - "Twins of Treachery"
 source: "https://starwars.fandom.com/wiki/Staka_and_Raka"
-revision: 15720053
-archived: 2026-12-03
+revision: 15895837
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jabba's criminal empire organizations]]"
@@ -47,3 +47,7 @@ tags:
 
 [^Beyond-Victory-1]: [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]]
 [^Beyond-Victory-1-2]: [[Beyond Victory 1|*Beyond Victory* 1]]
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%82%AB%E3%81%A8%E3%83%A9%E3%82%AB)

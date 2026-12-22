@@ -1,11 +1,25 @@
 ---
 title: "Category:Bespinites"
+aliases:
+  - "Category:Bespinites"
+source: "https://starwars.fandom.com/wiki/Category:Bespinites"
+revision: 15568300
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture of Bespin]]"
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for people from or residents of [[Bespin - Legends|Bespin]].
 
-# Bespinites
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Bespinitas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%94%E1%83%A1%E1%83%9E%E1%83%98%E1%83%9C%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%99%E3%82%B9%E3%83%94%E3%83%8A%E3%82%A4%E3%83%88)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bespinliler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -30,6 +44,7 @@ tags:
 - [[Brann Lo-Farr]]
 - [[Bree]]
 - [[C3-B8]]
+- [[Category - Bespin Wing Guards|Category:Bespin Wing Guards]]
 - [[Chando Tondra]]
 - [[Choran Les]]
 - [[Cidri]]
@@ -72,7 +87,6 @@ tags:
 - [[Lobot]]
 - [[Lobot - Legends|Lobot/Legends]]
 - [[M'kim]]
-- [[Margani Altis]]
 - [[Melch]]
 - [[Merl Terll]]
 - [[Mil Mikkir]]

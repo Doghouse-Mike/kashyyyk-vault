@@ -5,8 +5,8 @@ aliases:
   - "Information recording and coded retrieval/broadcast system"
   - "Information recording/coded broadcast system"
 source: "https://starwars.fandom.com/wiki/Information_recording_and_code-keyed_retrieval/broadcast_system"
-revision: 15771406
-archived: 2026-12-02
+revision: 15890253
+archived: 2026-12-21
 categories:
   - "[[Category - Communications]]"
   - "[[Category - Droid parts]]"
@@ -17,7 +17,7 @@ kind: "Technology"
 tags:
   - fandom/starwars
 ---
-An **information recording and code-keyed retrieval/broadcast system** was an integral part of [[MerenData - Legends|MerenData's]] [[Espionage droid|espionage droid]].
+An **information recording and code-keyed retrieval/broadcast system** was an integral part of [[MerenData - Legends|MerenData's]] [[Espionage droid - Legends|espionage droid]].
 
 ## Appearances
 

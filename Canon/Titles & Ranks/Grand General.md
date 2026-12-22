@@ -3,8 +3,8 @@ title: "Grand General"
 aliases:
   - "Grand general"
 source: "https://starwars.fandom.com/wiki/Grand_General"
-revision: 15666543
-archived: 2026-12-02
+revision: 15897079
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Army ranks]]"
@@ -52,6 +52,13 @@ Imperial officers who served as Grand Generals included:
 
 ### Establishment and political maneuvering
 
+![The rank of Grand General was created following the establishment of the Grand Admiral rank (Thrawn, an Imperial Grand Admiral, pictured).|300](https://static.wikia.nocookie.net/starwars/images/c/cf/FineArtPrints-GrandAdmiralThrawn.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The rank of Grand General was created following the establishment of the Grand Admiral rank (Thrawn, an Imperial Grand Admiral, pictured).
+
+The rank of Grand General was created following the establishment of the Grand Admiral rank (Thrawn, an Imperial Grand Admiral, pictured).
+
 The Grand General rank existed as the highest position attainable within the Imperial Army, acting as a counterpart to the [[Imperial Navy]]'s high [[Grand Admiral]] position. In fact, evidence existed that the Grand General position came into being thanks to heavy lobbying from army officers, who wanted to a similar level of recognition as that garnered by naval [[Commander|commanders]]. Upon its creation, the rank was received by a mixture of those who seemed to have legitimately earned it through effective military command and those who had sufficient political connections.[^Rise-4] By 10 BBY,[^SoloDate-7] an [[Imperial officer]] named Ormeddon had become a Grand General.[^Tales-from-Vandor-6] Ormeddon had a reputation as a "fixer," seeing deployment by the Imperial Military command or [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] himself when supply lines were disrupted. As such, he was regarded by later [[Historian|historian]] [[Beaumont Kin]] as a tactician who had made sense to be named a Grand General.[^Rise-4]
 
 Meanwhile, an Imperial officer named Levinous would arise to the position of Grand General despite his poor reputation amongst military circles. He was regarded as a "[[Holotable|holotable]] officer" because he never actually left the Imperial [[Capital|capital]] world of [[Coruscant]], instead commanding campaigns without physically entering the [[Sector|sector]] the fighting occurred within. However, Levinous had close ties to Grand Vizier Mas Amedda because he was a major shareholder within the [[Champalan Imperial Mineral Extraction Initiative]], with Kin later theorizing that Levinous was only able to get the rank because of his connection with Amedda.[^Rise-4]
@@ -64,7 +71,16 @@ Following the [[Battle of Yavin]], [[General]] [[Cassio Tagge]] was promoted to 
 
 ### Imperial collapse
 
+![Grand General Kenner Loring in the time during the collapse of the Empire.|250](https://static.wikia.nocookie.net/starwars/images/3/33/KennerLoring-BattleOfJakkuRepublicUnderSiege1.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Grand General Kenner Loring in the time during the collapse of the Empire.
+
+Grand General Kenner Loring in the time during the collapse of the Empire.
+
 Levinous declared himself Galactic Emperor after Palpatine's apparent [[Death|death]] only to be arrested by his own forces.[^Rise-4] By the tail end of the [[Galactic Civil War]], [[Kenner Loring]] held the rank, though [[Grand Admiral]] [[Rae Sloane]] was among several who always had wondered why Loring was made grand general instead of [[Hodnar Borrum]].[^ALD-3]
+
+Loring held command over his [[Kenner Loring's faction|own remnant]] of the fractured Empire and [[Entrenchment on Malastare|entrenched his forces]] on[^RUS-1-9] the Outer Rim planet[^CompEncyclopedia-10] [[Malastare]]. Unenthused with Sloane's command over the remnants of the Empire, Loring carried out the entrenchment against her wishes and elected to ally himself with another rogue Imperial, [[Grand Moff]] [[Ubrik Adelhard]],[^Consolidation-11] although he would eventually chose to side with Sloane and [[Fleet Admiral]] [[Gallius Rax]] anyway.[^RUS-2-12]
 
 ### Legacy
 
@@ -77,7 +93,7 @@ Historian Beaumont Kin reflected on the rank of Grand General and how its holder
 
 ## Behind the scenes
 
-The rank of Grand General was first introduced into current *[[Star Wars]]* [[Canon|canon]] in [[Darth Vader (2015) 2|*Darth Vader* (2015) 2]], a [[Star Wars comic books|comic book]] written by [[Kieron Gillen]] and published in [[2015]].[^V2-2] In [[Star Wars Legends|*Star Wars* Legends]], the rank of Grand General first appeared in *[[Star Wars - Force Commander|Star Wars: Force Commander]]*, a [[2000]] [[Star Wars Legends|*Star Wars* Legends]] [[Star Wars video games|video game]].[^SW-FC-9] [[Holocron continuity database]] keeper [[Leland Chee]] was the one who came up with giving the Grand General rank to [[Cassio Tagge]] in Gillen's comic.[^Who-Gave-Tagge-His-Rank-10]
+The rank of Grand General was first introduced into current *[[Star Wars]]* [[Canon|canon]] in [[Darth Vader (2015) 2|*Darth Vader* (2015) 2]], a [[Star Wars comic books|comic book]] written by [[Kieron Gillen]] and published in [[2015]].[^V2-2] In [[Star Wars Legends|*Star Wars* Legends]], the rank of Grand General first appeared in *[[Star Wars - Force Commander|Star Wars: Force Commander]]*, a [[2000]] [[Star Wars Legends|*Star Wars* Legends]] [[Star Wars video games|video game]].[^SW-FC-13] [[Holocron continuity database]] keeper [[Leland Chee]] was the one who came up with giving the Grand General rank to [[Cassio Tagge]] in Gillen's comic.[^Who-Gave-Tagge-His-Rank-14]
 
 ## Appearances
 
@@ -125,8 +141,12 @@ The rank of Grand General was first introduced into current *[[Star Wars]]* [[Ca
 [^Tales-from-Vandor-6]: *[[Solo - A Star Wars Story - Tales from Vandor|Solo: A Star Wars Story: Tales from Vandor]]*
 [^SoloDate-7]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Death|death]] of [[Tobias Beckett]] to [[10 BBY]]. As *[[Solo - A Star Wars Story - Tales from Vandor|Solo: A Star Wars Story: Tales from Vandor]]* establishes Beckett took part in the [[Operation at the Berullian Checkpoint|operation at the Berullian Checkpoint]], it must have occurred by 10 [['ABY-BBY' dating system|BBY]].
 [^V25-8]: [[Darth Vader (2015) 25|*Darth Vader* (2015) 25]]
-[^SW-FC-9]: *[[Star Wars - Force Commander|Star Wars: Force Commander]]*
-[^Who-Gave-Tagge-His-Rank-10]: [Pablo Hidalgo and Leland Chee Interview with StarWars.com | Star Wars Celebration Anaheim](https://www.youtube.com/watch?v=lNVfsIkLm0M) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221017160120/https://www.youtube.com/watch?v=lNVfsIkLm0M)) ([Posted on StarWars.com](https://web.archive.org/web/20171210225154/https://www.starwars.com/video/pablo-hidalgo-and-leland-chee-interview-star-wars-celebration-anaheim))
+[^RUS-1-9]: [[Battle of Jakku — Republic Under Siege 1|*Battle of Jakku — Republic Under Siege* 1]]
+[^CompEncyclopedia-10]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+[^Consolidation-11]: "[[Consolidation]]" — [[Battle of Jakku — Republic Under Siege 1|*Battle of Jakku — Republic Under Siege* 1]]
+[^RUS-2-12]: [[Battle of Jakku — Republic Under Siege 2|*Battle of Jakku — Republic Under Siege* 2]]
+[^SW-FC-13]: *[[Star Wars - Force Commander|Star Wars: Force Commander]]*
+[^Who-Gave-Tagge-His-Rank-14]: [Pablo Hidalgo and Leland Chee Interview with StarWars.com | Star Wars Celebration Anaheim](https://www.youtube.com/watch?v=lNVfsIkLm0M) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221017160120/https://www.youtube.com/watch?v=lNVfsIkLm0M)) ([Posted on StarWars.com](https://web.archive.org/web/20171210225154/https://www.starwars.com/video/pablo-hidalgo-and-leland-chee-interview-star-wars-celebration-anaheim))
 
 In other languages
 

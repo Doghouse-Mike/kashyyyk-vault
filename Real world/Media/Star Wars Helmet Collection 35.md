@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Helmet Collection 35"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_35"
-revision: 15115324
-archived: 2026-12-03
+revision: 15904912
+archived: 2026-12-21
 categories:
   - "[[Category - 2015 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -20,7 +20,7 @@ tags:
 > | Editor(s) | [[Andrew Kemp]][^HC-Credits-1] |
 > | Contributor(s) | • [[Iain Lowson]] (author)[^HC-Credits-1]<br>• [[Graham Miller]] (designer)[^HC-Credits-1] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[November 12]], [[2015]] (France)[^France-2] |
 > | International releases | [[May 3]], [[2017]] (UK)[^Date-3] |
 > | Pages | 20 |
@@ -30,7 +30,7 @@ tags:
 > | Previous | [[Star Wars Helmet Collection 34\|Issue 34]] |
 > | Next | [[Star Wars Helmet Collection 36\|Issue 36]] |
 
-***Star Wars Helmet Collection* 35** is the thirty-fifth issue of *[[Star Wars Helmet Collection]]*, published by [[De Agostini]]. The issue includes a 1:5 scale replica of a [[Clone paratrooper|clone paratrooper]] [[Helmet|helmet]]. It was published on [[November 12]], [[2015]] in France by the Altaya brand as issue #32 and on [[May 3]], [[2017]] in the United Kingdom.
+***Star Wars Helmet Collection* 35** is the thirty-fifth issue of *[[Star Wars Helmet Collection]]*, published by [[DeAgostini|De Agostini]]. The issue includes a 1:5 scale replica of a [[Clone paratrooper|clone paratrooper]] [[Helmet|helmet]]. It was published on [[November 12]], [[2015]] in France by the Altaya brand as issue #32 and on [[May 3]], [[2017]] in the United Kingdom.
 
 ## Contents
 
@@ -70,7 +70,7 @@ Droid models
 
 Events
 
-| - [[Clone Wars]]   - Anaxes campaign     - [[Battle of Anaxes]]   - [[Battle of Christophsis]]   - [[Battle of Lola Sayu]]   - [[Battle of Ryloth]]   - [[Battle of Saleucami]]   - [[Defense of Rishi Station]]   - [[Battle of Umbara]]   - [[Battle of Utapau]]   - [[First Battle of Geonosis]]   - [[Mission to Utapau]]   - [[Second Battle of Geonosis]] - [[Galactic Civil War]]   - [[Battle of Endor]]   - [[Battle of Hoth]]   - [[Battle of Jakku]] - [[Great Jedi Purge]] - [[Mission to destroy a kyber crystal]] - [[Mission to rescue Shmi Skywalker Lars]] - [[Enslavement of Kashyyyk\|Occupation of Kashyyyk]] - [[Occupation of Utapau]] (First mentioned) - [[Siege of Lasan]] - [[Destruction of Alderaan]] - [[Gathering\|The Gathering]] (Indirect mention only) |
+| - [[Clone Wars]]   - Anaxes campaign     - [[Battle of Anaxes]]   - [[Battle of Christophsis]]   - [[Battle of Lola Sayu]]   - [[Battle of Ryloth]]   - [[Battle of Saleucami]]   - [[Defense of Rishi Station]]   - [[Battle of Umbara]]   - [[Battle of Utapau]]   - [[First Battle of Geonosis]]   - [[Invasion of Utapau]]   - [[Mission to Utapau]]   - [[Second Battle of Geonosis]] - [[Galactic Civil War]]   - [[Battle of Endor]]   - [[Battle of Hoth]]   - [[Battle of Jakku]] - [[Great Jedi Purge]] - [[Mission to destroy a kyber crystal]] - [[Mission to rescue Shmi Skywalker Lars]] - [[Enslavement of Kashyyyk\|Occupation of Kashyyyk]] - [[Occupation of Utapau]] (First mentioned) - [[Siege of Lasan]] - [[Destruction of Alderaan]] - [[Gathering\|The Gathering]] (Indirect mention only) |
 | --- |
 
 Locations
@@ -106,8 +106,8 @@ Miscellanea
 ## Notes and references
 
 [^HC-Credits-1]: Email from on [[July 26]], [[2025]] — Used with permission
-[^France-2]: [Star Wars Casques de Collection](https://web.archive.org/web/20160709111739/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956/p3) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on July 9, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956/p3))
-[^Date-3]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[De Agostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that ***Star Wars Helmet Collection* 35** was published on [[May 3]], [[2017]].
+[^France-2]: [Star Wars Casques de Collection](https://web.archive.org/web/20160709111739/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956/p3) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on July 9, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956/p3))
+[^Date-3]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[DeAgostini|De Agostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that ***Star Wars Helmet Collection* 35** was published on [[May 3]], [[2017]].
 
 \
 

@@ -3,8 +3,8 @@ title: "Desolation Station/Legends"
 aliases:
   - "Desolation Station/Legends"
 source: "https://starwars.fandom.com/wiki/Desolation_Station/Legends"
-revision: 15568407
-archived: 2026-12-02
+revision: 15891609
+archived: 2026-12-21
 categories:
   - "[[Category - Asteroid bases]]"
   - "[[Category - Atrivis sector locations]]"
@@ -35,7 +35,7 @@ complement:
 roles:
   - "Construction facility"
   - "Penal colony"
-destroyed: "Between 2 BBY and 0 BBY"
+destroyed: "Between 1 BBY and 0 BBY"
 commanders:
   - "[[Desolation Station's commander]]"
 continuity: "Legends"
@@ -66,7 +66,7 @@ tags:
 > | **Usage** | |
 > | Role(s) | • Construction facility[^BF-ES-1]<br>• [[Prison - Legends\|Penal colony]][^BF-ES-1] |
 > | Affiliation | [[Galactic Empire - Legends\|Galactic Empire]][^BF-ES-1] |
-> | Destroyed | Between [[2 BBY - Legends\|2 BBY]] and [[0 BBY - Legends\|0 BBY]][^Dates-5] |
+> | Destroyed | Between [[1 BBY - Legends\|1 BBY]] and [[0 BBY - Legends\|0 BBY]][^Dates-5] |
 > | Present for battles/events | [[Mission to Desolation Station]][^BF-ES-1] |
 > | Commander(s) | [[Desolation Station's commander]][^BF-ES-1] |
 > | Population | [[Wookiee - Legends\|Wookiee]] [[Prisoner - Legends\|prisoners]][^BF-ES-1] |
@@ -77,7 +77,7 @@ tags:
 > ―Rahm Kota
 >
 
-**Desolation Station** was an [[Asteroid - Legends|asteroid]]-based [[Galactic Empire - Legends|Imperial]] facility that was used to assemble and transport [[Superlaser - Legends|superlaser]] components to the [[DS-1 Orbital Battle Station - Legends|first Death Star]] [[Battle station - Legends|battle station]]. Commanded by an Imperial [[Desolation Station's commander|captain]] and overseen by the [[Force-sensitive - Legends|Force-sensitive]] [[Cloning - Legends|clone]] [[X1]], the facility became the target of a [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Mission to Desolation Station|raid]] at some point between [[2 BBY - Legends|2 BBY]] and [[0 BBY - Legends|0 BBY]]. Alliance agent [[X2]], assisted by a small group of Rebels, infiltrated the facility, rescued [[Wookiee - Legends|Wookiee]] [[Prisoner - Legends|prisoners]] being held there, and deactivated the [[Shield corridor|shield corridor]] protecting a [[Transport - Legends|transport]] carrying the last of the superlaser components, the [[Tributary beam|tributary beam]]. After securing the transport itself, X2 used the tributary beam to destroy Desolation Station.
+**Desolation Station** was an [[Asteroid - Legends|asteroid]]-based [[Galactic Empire - Legends|Imperial]] facility that was used to assemble and transport [[Superlaser - Legends|superlaser]] components to the [[DS-1 Orbital Battle Station - Legends|first Death Star]] [[Battle station - Legends|battle station]]. Commanded by an Imperial [[Desolation Station's commander|captain]] and overseen by the [[Force-sensitive - Legends|Force-sensitive]] [[Cloning - Legends|clone]] [[X1]], the facility became the target of a [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Mission to Desolation Station|raid]] at some point between [[1 BBY - Legends|1 BBY]] and [[0 BBY - Legends|0 BBY]]. Alliance agent [[X2]], assisted by a small group of Rebels, infiltrated the facility, rescued [[Wookiee - Legends|Wookiee]] [[Prisoner - Legends|prisoners]] being held there, and deactivated the [[Shield corridor|shield corridor]] protecting a [[Transport - Legends|transport]] carrying the last of the superlaser components, the [[Tributary beam|tributary beam]]. After securing the transport itself, X2 used the tributary beam to destroy Desolation Station.
 
 ## Description
 
@@ -101,7 +101,7 @@ The facility also doubled as a [[Prison - Legends|penal colony]], possessing an 
 
 Desolation Station's destruction
 
-Desolation Station had been in operation by the [[Time - Legends|time]] of the latter stages of the construction of the first Death Star.[^BF-ES-1] At some point between [[2 BBY - Legends|2 BBY]] and [[0 BBY - Legends|0 BBY]],[^Dates-5] the final component of the Death Star's superlaser, the [[Tributary beam|tributary beam]], was assembled at the facility and prepared for transport to the Death Star's construction site in the Horuz [[Star system - Legends|system]]. During that time, the facility was commanded by an Imperial [[Desolation Station's commander|captain]], who in turn answered to [[X1]], a high-ranking [[Force-sensitive - Legends|Force-sensitive]] [[Cloning - Legends|clone]] who was overseeing the project away from the facility. In its [[Operation Skyhook|effort]] to destroy the Death Star, the Rebel Alliance learned about the existence of the facility and the transportation of the tributary beam that was supposed to take place. A lone Rebel agent named [[X2]], X1's brother and a recent recruit into the Alliance by way of [[Jedi Master - Legends|Jedi Master]] [[Rahm Kota - Legends|Rahm Kota]], was dispatched to stop the Imperial operation. Following a plan developed by Kota, X2 [[Mission to Desolation Station|infiltrated]] the facility itself, landing in one of its hangars. [[Gender - Legends|He]] was then informed of a number of Wookiee prisoners being held there, awaiting transportation to Despayre.[^BF-ES-1]
+Desolation Station had been in operation by the [[Time - Legends|time]] of the latter stages of the construction of the first Death Star.[^BF-ES-1] At some point between [[1 BBY - Legends|1 BBY]] and [[0 BBY - Legends|0 BBY]],[^Dates-5] the final component of the Death Star's superlaser, the [[Tributary beam|tributary beam]], was assembled at the facility and prepared for transport to the Death Star's construction site in the Horuz [[Star system - Legends|system]]. During that time, the facility was commanded by an Imperial [[Desolation Station's commander|captain]], who in turn answered to [[X1]], a high-ranking [[Force-sensitive - Legends|Force-sensitive]] [[Cloning - Legends|clone]] who was overseeing the project away from the facility. In its [[Operation Skyhook|effort]] to destroy the Death Star, the Rebel Alliance learned about the existence of the facility and the transportation of the tributary beam that was supposed to take place. A lone Rebel agent named [[X2]], X1's brother and a recent recruit into the Alliance by way of [[Jedi Master - Legends|Jedi Master]] [[Rahm Kota - Legends|Rahm Kota]], was dispatched to stop the Imperial operation. Following a plan developed by Kota, X2 [[Mission to Desolation Station|infiltrated]] the facility itself, landing in one of its hangars. [[Gender - Legends|He]] was then informed of a number of Wookiee prisoners being held there, awaiting transportation to Despayre.[^BF-ES-1]
 
 After liberating the Wookiees, X2 reached the shield control center and deactivated the defensive corridor protecting the transport carrying the tributary beam. Assisted by a number of Rebel agents sent as his reinforcements, X2 reached the TIE fighter combat station and stole one of the [[Starfighter - Legends|starfighters]] to escape the facility. At that point, a number of Rebel [[T-65 X-wing starfighter - Legends|X-wing fighters]] dispatched by Kota arrived to assist X2. Fighting through the [[TIE series - Legends|TIE]] fighters launched from the station to intercept him, X2 flew to the transport, destroyed its [[Turbolaser - Legends|turbolaser]] defenses, infiltrated it, and defeated all Imperial opposition aboard. Reaching the tributary beam controls aboard the transport, he then used the beam to destroy Desolation Station itself, although some personnel, including the station's commander, had been able to escape prior to its destruction. The surviving commander was subsequently brought before X1, who [[Death - Legends|executed]] him for his incompetence. The destruction of Desolation Station served as a major setback in the construction of the Death Star and bought the Rebellion more time in its campaign to stop the [[Superweapon - Legends|superweapon]]. The Death Star was eventually finished nonetheless but was later destroyed by the Alliance at the [[Battle of Yavin - Legends|Battle of Yavin]].[^BF-ES-1]
 
@@ -135,7 +135,7 @@ Desolation Station first appeared in the [[2009]] [[Star Wars video games|video 
 [^Life-support-2]: Although not directly featured in *[[Star Wars Battlefront - Elite Squadron|Star Wars Battlefront: Elite Squadron]]*, the existence of some sort of [[Life support - Legends|life support]] can be evidenced given that [[X2]] can freely move around the [[Space station - Legends|station]] without any sort of [[Breath mask - Legends|breathing apparatus]].
 [^EAOC-3]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Region-4]: *[[The Essential Atlas]]*
-[^Dates-5]: Desolation Station was destroyed at some point between the [[Corellian Treaty|formation]] of the [[Alliance to Restore the Republic - Legends|Rebel Alliance]], which the *[[The Essential Guide to Warfare]]* dates to [[2 BBY - Legends|2 BBY]], and the [[Battle of Yavin - Legends|destruction]] of the [[DS-1 Orbital Battle Station - Legends|first Death Star]], which *[[The New Essential Chronology]]* dates to [[0 BBY - Legends|0 BBY]].
+[^Dates-5]: Desolation Station was destroyed at some point between the [[Alliance to Restore the Republic - Legends|Rebel Alliance's]] [[Battle of Fresia|acquisition]] of [[X-wing starfighter - Legends|X-wing starfighters]], which the *[[The Essential Guide to Warfare]]* dates to [[1 BBY - Legends|1 BBY]], and the [[Battle of Yavin - Legends|destruction]] of the [[DS-1 Orbital Battle Station - Legends|first Death Star]], which *[[The New Essential Chronology]]* dates to [[0 BBY - Legends|0 BBY]].
 [^Star-Wars-Battlefront-Elite-Squadron-6]: *[[Star Wars Battlefront - Elite Squadron|Star Wars Battlefront: Elite Squadron]]*
 
 In other languages

@@ -1,11 +1,18 @@
 ---
 title: "Category:Coruscant terrorist attacks"
+aliases:
+  - "Category:Coruscant terrorist attacks"
+source: "https://starwars.fandom.com/wiki/Category:Coruscant_terrorist_attacks"
+revision: 15452336
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of Coruscant]]"
+  - "[[Category - Terrorist attacks]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Coruscant terrorist attacks
+This category is for terrorist attacks on [[Coruscant]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

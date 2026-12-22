@@ -3,8 +3,8 @@ title: "Eejee Vamm"
 aliases:
   - "Ejee Vamm"
 source: "https://starwars.fandom.com/wiki/Eejee_Vamm"
-revision: 15765810
-archived: 2026-12-02
+revision: 15893551
+archived: 2026-12-21
 categories:
   - "[[Category - Cyborgs]]"
   - "[[Category - Duros]]"
@@ -107,7 +107,7 @@ Eejee Vamm first appeared briefly in [[Knights of the Old Republic 13|*Knights o
 [^demagol-8]: [[The Secret Journal of Doctor Demagol (article)|"The Secret Journal of Doctor Demagol"]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110629023531/http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1)) ([original site](http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1) is defunct)
 [^handbook-9]: *[[Star Wars - Knights of the Old Republic Handbook|Star Wars: Knights of the Old Republic Handbook]]*
 [^kotor47-10]: [[Knights of the Old Republic 47|*Knights of the Old Republic* 47]]
-[^jjm2-11]: [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
+[^jjm2-11]: [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
 
 In other languages
 

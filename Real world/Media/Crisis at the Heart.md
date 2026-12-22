@@ -1,8 +1,8 @@
 ---
 title: "Crisis at the Heart"
 source: "https://starwars.fandom.com/wiki/Crisis_at_the_Heart"
-revision: 15684591
-archived: 2026-12-02
+revision: 15904826
+archived: 2026-12-21
 categories:
   - "[[Category - 2014 releases]]"
   - "[[Category - Canon media]]"
@@ -231,7 +231,7 @@ Canon miscellanea
 
 Legends miscellanea
 
-| - [[Death - Legends\|Death]] - [[The Force - Legends\|The Force]]   - [[Force power - Legends\|Force power]]     - [[Telekinesis - Legends\|Telekinesis]]   - [[Force-sensitive - Legends\|Force-sensitive]] - [[Speaker's staff - Legends\|Speaker's staff]] - [[Zeyd-cloth - Legends\|Zeyd-cloth]] (Appears in hologram) |
+| - [[Clothing - Legends\|Clothing]]   - [[Hat - Legends\|Hat]]     - [[Kuati turban]] - [[Death - Legends\|Death]] - [[The Force - Legends\|The Force]]   - [[Force power - Legends\|Force power]]     - [[Telekinesis - Legends\|Telekinesis]]   - [[Force-sensitive - Legends\|Force-sensitive]] - [[Speaker's staff - Legends\|Speaker's staff]] - [[Zeyd-cloth - Legends\|Zeyd-cloth]] (Appears in hologram) |
 | --- |
 
 ## Sources

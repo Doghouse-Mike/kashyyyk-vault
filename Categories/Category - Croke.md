@@ -1,11 +1,18 @@
 ---
 title: "Category:Croke"
+aliases:
+  - "Category:Croke"
+source: "https://starwars.fandom.com/wiki/Category:Croke"
+revision: 14626600
+archived: 2026-12-21
+categories:
+  - "[[Category - Croke culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Croke
+This category is for members of the [[Croke]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

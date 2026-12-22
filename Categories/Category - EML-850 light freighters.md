@@ -1,11 +1,17 @@
 ---
 title: "Category:EML-850 light freighters"
+aliases:
+  - "Category:EML-850 light freighters"
+source: "https://starwars.fandom.com/wiki/Category:EML-850_light_freighters"
+revision: 14076113
+archived: 2026-12-21
+categories:
+  - "[[Category - Light freighters]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# EML-850 light freighters
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

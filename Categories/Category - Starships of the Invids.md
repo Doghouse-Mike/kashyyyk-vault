@@ -1,11 +1,22 @@
 ---
 title: "Category:Starships of the Invids"
+aliases:
+  - "Category:Starships of the Invids"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Invids"
+revision: 14104050
+archived: 2026-12-22
+categories:
+  - "[[Category - Pirate starships]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starships operated by the [[Invids]].
 
-# Starships of the Invids
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Invid_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

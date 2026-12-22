@@ -1,8 +1,8 @@
 ---
 title: "B'dard Tone"
 source: "https://starwars.fandom.com/wiki/B'dard_Tone"
-revision: 15794813
-archived: 2026-12-02
+revision: 15890098
+archived: 2026-12-21
 categories:
   - "[[Category - Coway]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -150,6 +150,7 @@ Though the explosion covered their escape, and Codi Ty was able to return all th
 
    "[[Unknown Soldier - The Story of General Grievous|Unknown Soldier: The Story of General Grievous]]" — [[Star Wars Insider 86|*Star Wars Insider* 86]]
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 
 ## Notes and references
 

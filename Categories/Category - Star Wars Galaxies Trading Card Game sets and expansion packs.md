@@ -1,11 +1,18 @@
 ---
 title: "Category:Star Wars Galaxies Trading Card Game sets and expansion packs"
+aliases:
+  - "Category:Star Wars Galaxies Trading Card Game sets and expansion packs"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Galaxies_Trading_Card_Game_sets_and_expansion_packs"
+revision: 15443543
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends card game sets and expansion packs]]"
+  - "[[Category - Star Wars Galaxies]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Galaxies Trading Card Game sets and expansion packs
+This is the category for [[Star Wars Galaxies Trading Card Game]] sets and related products.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

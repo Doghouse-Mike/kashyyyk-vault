@@ -3,8 +3,8 @@ title: "Kurkuoth"
 aliases:
   - "Kwath"
 source: "https://starwars.fandom.com/wiki/Kurkuoth"
-revision: 15005691
-archived: 2026-12-02
+revision: 15901321
+archived: 2026-12-21
 categories:
   - "[[Category - Arthropods]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -31,7 +31,6 @@ Kwath could be used as an expletive. During the [[Clone Wars - Legends|Clone War
 
 ## Appearances
 
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - [[High Alert!]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20091016073909/http://www.wizards.com/default.asp?x=starwars/article/sw20030123highalert)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030123highalert) is defunct)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Point of No Return (The Clone Wars)|Point of No Return]]" (Mentioned as expletive)
 

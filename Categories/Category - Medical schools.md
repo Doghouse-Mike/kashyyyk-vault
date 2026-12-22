@@ -1,11 +1,16 @@
 ---
 title: "Category:Medical schools"
+aliases:
+  - "Category:Medical schools"
+source: "https://starwars.fandom.com/wiki/Category:Medical_schools"
+revision: 4698642
+archived: 2026-12-22
+categories:
+  - "[[Category - Medical facilities]]"
+  - "[[Category - Schools]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Medical schools
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

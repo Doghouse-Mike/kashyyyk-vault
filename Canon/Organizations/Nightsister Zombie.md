@@ -4,12 +4,13 @@ aliases:
   - "Undead Dathomirians"
   - "Zombie Nightsister"
 source: "https://starwars.fandom.com/wiki/Nightsister_Zombie"
-revision: 15817068
-archived: 2026-12-02
+revision: 15894975
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Nightsister culture]]"
   - "[[Category - Stubs]]"
+  - "[[Category - Zombies]]"
 affiliation:
   - "[[Nightsisters]]"
 continuity: "Canon"
@@ -93,6 +94,3 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Hermana_de_la_Noche_zombie)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%96%E1%83%9D%E1%83%9B%E1%83%91%E1%83%98_%E1%83%A6%E1%83%90%E1%83%9B%E1%83%98%E1%83%A1_%E1%83%93%E1%83%90)
 - [Türkçe](https://starwarsturkiye.com/wiki/Nightsister_Zombi)
-
-- Related categories:
-- Zombies

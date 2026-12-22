@@ -1,11 +1,17 @@
 ---
 title: "Category:Reindeer"
+aliases:
+  - "Category:Reindeer"
+source: "https://starwars.fandom.com/wiki/Category:Reindeer"
+revision: 13179081
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual creatures by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Reindeer
+This category is for members of the [[Reindeer - Legends|reindeer]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

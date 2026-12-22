@@ -10,8 +10,8 @@ aliases:
   - "War-Mount"
   - "War-mount"
 source: "https://starwars.fandom.com/wiki/Basilisk_war_droid/Legends"
-revision: 15829245
-archived: 2026-12-02
+revision: 15893476
+archived: 2026-12-21
 categories:
   - "[[Category - Battle droid models]]"
   - "[[Category - Droid walker models]]"
@@ -213,7 +213,7 @@ The first *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the O
 
 ![Basilisk from|200](https://static.wikia.nocookie.net/starwars/images/2/27/BasiliskWarDroid_egtd.png/revision/latest/scale-to-width-down/800)
 
-Basilisk schematics from *[[The Essential Guide to Droids]]*
+Basilisk [[Category - Technical drawing images|schematics]] from *[[The Essential Guide to Droids]]*
 
 [[Dustin Weaver]], the artist for *[[Star Wars - Knights of the Old Republic - Flashpoint|Star Wars: Knights of the Old Republic: Flashpoint]]* seems to have made an effort to reconcile the design variations, depicting Basilisks with both the body of the traditional mount-type droid and the wings and details of the *Virago*-like design from *Knights of the Old Republic II*.[^Flashpoint2-12] Basilisk war droids made a number[^Masks-19] of appearances[^KoS-20] throughout the [[Star Wars - Knights of the Old Republic (comic series)|*Knights of the Old Republic*]] [[Star Wars comic books|comic series]],[^Vector4-21] and into the subsequent mini-series, *[[Star Wars - Knights of the Old Republic - War|Star Wars: Knights of the Old Republic: War]]*.[^KotOR-War2-22] Several Basilisk droids featured in [[Drew Karpyshyn]]'s *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* tie-in novel, *[[The Old Republic - Revan|The Old Republic: Revan]]*,[^Revan-4] and the [PlayStation 2](https://en.wikipedia.org/wiki/PlayStation_2), [PlayStation Portable](https://en.wikipedia.org/wiki/PlayStation_Portable), and [Wii](https://en.wikipedia.org/wiki/Wii) versions of *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]* included a Basilisk war droid as part of a boss fight on Bespin.[^TFU-10] Two of [[Karen Traviss]]' *[[Star Wars - Legacy of the Force|Star Wars: Legacy of the Force]]* novels, *[[Legacy of the Force - Sacrifice|Legacy of the Force: Sacrifice]]*[^Sacrifice-27] and *[[Legacy of the Force - Revelation|Legacy of the Force: Revelation]]*, mention the Basilisk war droid,[^Revelation-13] and Basilisk replicas can be found in the massively-multiplayer online game, *[[Star Wars Galaxies]]*.[^Galaxies-26]
 
@@ -265,7 +265,7 @@ The capitalized name **Basilisk War Droid** was once used by John Jackson Miller
 [^TCSWE-28]: *[[The Complete Star Wars Encyclopedia]]*
 [^FoC-29]: *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]*
 [^Obsidian-Forum-30]: [The List of Continuity Mistakes, don't hate me, just having some fun](https://web.archive.org/web/20070301232217/http://forums.obsidianent.com/index.php?showtopic=28328&st=30) by [[Chris Avellone|Avellone, Chris]] on [Invision Power Board](http://forums.obsidianent.com/index.php) ([[February 23]], [[2005]]) ([original page](http://forums.obsidianent.com/index.php?showtopic=28328&st=30) now obsolete)
-[^Faraway-Press-31]: [*Star Wars: Knights of the Old Republic #22*](https://www.farawaypress.com/comics/swknights/swkotor22.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211132453/https://www.farawaypress.com/comics/swknights/swkotor22.html)) |
+[^Faraway-Press-31]: [*Star Wars: Knights of the Old Republic #22*](https://www.farawaypress.com/comics/swknights/swkotor22.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211132453/https://www.farawaypress.com/comics/swknights/swkotor22.html)) |
 | --- |
 
 ## External links
@@ -282,4 +282,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Droid_bojowy_typu_Bazyliszek)
 
 - Related categories:
-- Basilisk war droids
+- [[Category - Basilisk war droids|Basilisk war droids]]

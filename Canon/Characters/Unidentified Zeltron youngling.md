@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Zeltron youngling"
 source: "https://starwars.fandom.com/wiki/Unidentified_Zeltron_youngling"
-revision: 14499603
-archived: 2026-12-03
+revision: 15893752
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedi trainees of the Jedi Order]]"
@@ -47,7 +47,7 @@ The youngling first appeared, but not named. in [[A New Dawn (novel)|*A New Dawn
 
 ## Notes and references
 
-[^blog-1]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
+[^blog-1]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
 [^AND-2]: [[A New Dawn (novel)|*A New Dawn*]]
 
 In other languages

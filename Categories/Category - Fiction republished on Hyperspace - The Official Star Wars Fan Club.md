@@ -1,11 +1,19 @@
 ---
 title: "Category:Fiction republished on Hyperspace: The Official Star Wars Fan Club"
+aliases:
+  - "Category:Fiction republished on Hyperspace: The Official Star Wars Fan Club"
+source: "https://starwars.fandom.com/wiki/Category:Fiction_republished_on_Hyperspace:_The_Official_Star_Wars_Fan_Club"
+revision: 14915769
+archived: 2026-12-21
+categories:
+  - "[[Category - Hyperspace - The Official Star Wars Fan Club]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Fiction republished on Hyperspace: The Official Star Wars Fan Club
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Hyperspace:_The_Official_Star_Wars_Fan_Club-%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%97%E1%83%AE%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,8 +5,8 @@ aliases:
   - "Balance of Power"
   - "Star Wars: X-Wing vs. TIE Fighter: Balance of Power Campaigns"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_X-Wing_vs._TIE_Fighter:_Balance_of_Power"
-revision: 15833879
-archived: 2026-12-03
+revision: 15897571
+archived: 2026-12-21
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Legends media]]"
@@ -179,6 +179,23 @@ However, this approach creates a problem in the last mission ([[Battle of Nocto 
 - The line of [[Modified Strike Cruiser|Modified Strike Cruisers]] manufactured at the Rebel shipyard is discontinued.
 
 The ultimate canonical outcome of the Airam campaigns remains arguable, however.
+
+## Credits
+
+**By type**
+
+| Cast | Uncredited cast | Crew | Uncredited crew | Special thanks |
+| --- | --- | --- | --- | --- |
+
+Crew
+
+| - Executive Director: [[Lawrence Holland]] - Project Leader & Programming: Brad Post - 3D Graphics and Network Programming: [[Peter Lincroft]] - Interface and Network Programming: Albert Mack - Cockpit and Cutscene Programming: David Litwin - Mission Design Lead: [[David Wessman]] - Mission Design: Bill Morrison, Morgan Gray - Art Lead: James McLeod - Artists: Mark Wilson, James Dollar, [[Martin Cameron]], Armand Cabrera - Lead Tester: Randy "Flagg" Tudor - Assistant Leads (*Bantha Leaders*): [[Aaron Young\|Aaron "Dr. Giggles" Young]], John "Gone" Drake, Dan "Exterminator" Pettit (Still the King) - Senior Compatibility Technician: [[Chip Hinnenberg]] - Lead Network Compatibility: [[Doyle Gilstrap]] - Hardware Guru: John Barba - 3D Tools Programming: Steve Lady - Marketing Liaison: Robin Holland - Office Manager: Bernie Baguio - Production Manager: Wayne Cline - Installer Programming and Testing: [[Darren Johnson]] - Music Editor: [[Peter McConnell]] - Sound Designer: Jeff Kliment - Voice Director and Producer: [[Darragh O'Farrell]] - Package Design: SooHoo Design - Manual Design: Mark Shepard - Manual Writers: Everybody! - Manual Editor: [[Mollie Boero]] - Manager of Quality Assurance: [[Mark Cartwright]] - Product Support Manager: [[Dan Gossett]] - Original Theme Music: [[John Williams]] - Original Theme Music Recorded By: The [[London Symphony Orchestra]] |
+| --- |
+
+Special thanks
+
+| - Special Totally Games Thanks: Robin Holland, Yali Lincroft, [[Cindy F. Wong\|Cindy Wong]], Wendy and Stephanie Post, Maria Venezia, Debbie McLeod, Laurie Cameron, Bill Britt, Beth Gatchalian - Very Special Thanks: [[George Lucas]] |
+| --- |
 
 ## Appearances
 

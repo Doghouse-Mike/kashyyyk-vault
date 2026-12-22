@@ -1,11 +1,22 @@
 ---
 title: "Category:Sibensko locations"
+aliases:
+  - "Category:Sibensko locations"
+source: "https://starwars.fandom.com/wiki/Category:Sibensko_locations"
+revision: 15135990
+archived: 2026-12-22
+categories:
+  - "[[Category - Bes Ber Bikade sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Sibensko]]
 
-# Sibensko locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Sibensko)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Tarrin Datch/Legends"
   - "Tarrub Datch"
 source: "https://starwars.fandom.com/wiki/Tarrin_Datch/Legends"
-revision: 15806785
-archived: 2026-12-03
+revision: 15890279
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -51,7 +51,7 @@ tags:
 
 The [[Human - Legends|Human]] [[Gender - Legends|male]][^RS-3] Tarrin Datch was a native of the [[Planet - Legends|planet]] [[Duro - Legends|Duro]].[^Warfare-1] He was born in [[18 BBY - Legends|18 BBY]] on [[Pellezara station]], a floating [[Realspace - Legends|space]] [[City - Legends|city]] in the [[Duro system - Legends|Duro system]] owned by his [[Tarrin Datch's mother|mother]] and [[Tarrin Datch's father|father]] that serviced large [[Freighter - Legends|freighters]] delivering supplies to Duro. Growing up, his siblings included at least two brothers and one [[Tarrin Datch's sister|sister]]. In addition to servicing [[Starship - Legends|starships]], Datch's parents frequently put on stunt shows for the waiting freighter [[Captain - Legends|captains]] to alleviate boredom. Datch, already a gifted [[Pilot - Legends|pilot]] by the age of twelve [[Galactic Standard Calendar|standard years]], assisted in these flight shows along with his siblings. These performances involved daring maneuvers with modified [[Cargo tug - Legends|cargo tugs]] and [[Cargo-flitter|cargo-flitters]] in crowded areas with free-floating [[Service bay|service bays]] and [[Cargo container - Legends|cargo containers]], which created a visually spectacular show.[^GG3-2]
 
-When he wasn't performing complex loops and rolls in between [[Container ring|container rings]] and [[Repair grid|repair grids]], Datch was typically tasked with helping to move freighters into parking slots while their captains relaxed. He was once grounded for three [[Standard week - Legends|standard weeks]] by his father, literally, being assigned to handle traffic control and resupply, after he attempted a miniature [[Koiogran turn]] in a [[Bulk freighter - Legends|bulk freighter]], taking out a dozen [[Beacon pod|beacon pods]] in the process—though the freighter captain never found out.[^GG3-2]
+When he wasn't performing complex loops and rolls in between [[Container ring|container rings]] and [[Repair grid|repair grids]], Datch was typically tasked with helping to move freighters into parking slots while their captains relaxed. He was once grounded for three [[Standard week - Legends|standard weeks]] by his father, literally, being assigned to handle traffic control and resupply, after he attempted a miniature [[Koiogran turn - Legends|Koiogran turn]] in a [[Bulk freighter - Legends|bulk freighter]], taking out a dozen [[Beacon pod|beacon pods]] in the process—though the freighter captain never found out.[^GG3-2]
 
 ### Joining the Rebellion
 

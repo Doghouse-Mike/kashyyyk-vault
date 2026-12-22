@@ -1,20 +1,28 @@
 ---
 title: "Category:Garis sector locations"
+aliases:
+  - "Category:Garis sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Garis_sector_locations"
+revision: 14882056
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Garis sector locations
+Locations in the [[Garis sector - Legends|Garis sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (25)
 
 - [[Azzameen Station]]
 - [[Azzameen Station system]]
 - [[Azzameen Station system - Legends|Azzameen Station system/Legends]]
 - [[Azzameen Station - Legends|Azzameen Station/Legends]]
+- [[Category - Gaaten locations|Category:Gaaten locations]]
 - [[Chal Hudda]]
 - [[Chal Hudda system]]
 - [[Font-Alor system]]

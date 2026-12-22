@@ -1,8 +1,8 @@
 ---
 title: "Borus Ferthyn"
 source: "https://starwars.fandom.com/wiki/Borus_Ferthyn"
-revision: 13355867
-archived: 2026-12-02
+revision: 15890654
+archived: 2026-12-21
 categories:
   - "[[Category - Cularin residents]]"
   - "[[Category - Force-sensitives]]"
@@ -26,7 +26,7 @@ tags:
 > | Species | [[Human - Legends\|Human]] |
 > | Gender | [[Gender - Legends\|Male]] |
 
-**Borus Ferthyn** was a local homeless [[Gender - Legends|man]] in [[Gadrin and Hedrett]]. He was grizzled in appearance, with a thick beard, and one wandering eye. He was considered to be crazy and was usually seen in crowds whenever anything interesting was going on. He thus knew quite a bit of what was going on, though he had lost the ability to discern rumor and lies from the truth, so he believed everything he heard. He knew quite a few conspiracy theories. He was [[Force-sensitive - Legends|Force-sensitive]], but never received any training.[^ACP-2]
+**Borus Ferthyn** was a local homeless [[Gender - Legends|man]] in [[Gadrin]] and [[Hedrett]]. He was grizzled in appearance, with a thick beard, and one wandering eye. He was considered to be crazy and was usually seen in crowds whenever anything interesting was going on. He thus knew quite a bit of what was going on, though he had lost the ability to discern rumor and lies from the truth, so he believed everything he heard. He knew quite a few conspiracy theories. He was [[Force-sensitive - Legends|Force-sensitive]], but never received any training.[^ACP-2]
 
 Nobody had heard Borus speak for over a decade, until [[Darin]] was kidnapped and a group of people were looking for him. Borus came up to them and told them a number of wild stories, many of them having to do with the [[Metatheran Cartel]]. One thing of interest the group gleaned was that he said that there was a hidden base in the jungle west of Gadrin, as that was the direction that the [[Pirate - Legends|pirates]] who hit [[Renna's Transport Service]] fled after the attack.[^ACP-2] Borus turned up again several months later. The group of people he had talked to before were working with the [[Cularin resistance]]. He saw them enter the Cartel's offices in Gadrin and wandered up to the window to see what they were up to, but eventually wandered away.[^ARv-3]
 

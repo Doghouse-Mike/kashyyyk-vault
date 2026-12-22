@@ -3,8 +3,8 @@ title: "World of Fire!"
 aliases:
   - "World of Fire"
 source: "https://starwars.fandom.com/wiki/World_of_Fire!"
-revision: 14894927
-archived: 2026-12-03
+revision: 15888981
+archived: 2026-12-21
 categories:
   - "[[Category - 1980 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -38,9 +38,9 @@ tags:
 
 ## Plot summary
 
-Two Rebels, [[Wadie Firestone]] and [[Arlo Tyre]], arrive on [[Alashan]] to investigate a Rebel archeological research site that had lost contact. Upon searching, they found dead bodies and proceeded to enter a cave. Arlo was immediately cut in two by a laser. Wadie got in his [[BTL Y-wing starfighter - Legends|Y-Wing]] and attempted to leave. However, he was blown out of the sky.
+Two Rebels, [[Wadie Firestone]] and [[Arlo Tyre]], arrive on [[Alashan]] to investigate a Rebel archeological research site that had lost contact. Upon searching, they found dead bodies and proceeded to enter the central habitat dome erected over the dig site. Arlo was immediately cut in two by a laser. Wadie took flight in his modified [[BTL Y-wing starfighter - Legends|Y-Wing]] and attempted to leave. However, he was blown out of the sky.
 
-Meanwhile, [[Leia Organa Solo - Legends|Leia Organa Solo]], [[Luke Skywalker - Legends|Luke Skywalker]], [[R2-D2 - Legends|R2-D2]], [[C-3PO - Legends|C-3PO]], and [[Mici Shabandar]] had gone to the planet [[Foundry - Legends|Foundry]] to steal the [[Staraker]]. However, they were discovered and a firefight broke out with [[Stormtrooper - Legends|stormtrooper]]. They managed to make it to the Staraker, but Leia was wounded when she was shot. With Luke piloting, Mici carried Leia aboard and they took off.
+Meanwhile, [[Leia Organa Solo - Legends|Leia Organa Solo]], [[Luke Skywalker - Legends|Luke Skywalker]], [[R2-D2 - Legends|R2-D2]], [[C-3PO - Legends|C-3PO]], and [[Mici Shabandar]] had gone to the planet [[Foundry - Legends|Foundry]] to steal the [[Staraker]]. However, they were discovered and a firefight broke out with [[Stormtrooper - Legends|stormtroopers]]. They managed to make it to the Staraker, but Leia was wounded when she was shot. With Luke piloting, Mici carried Leia aboard and they took off.
 
 Leia has time to recover, and they head to [[Yavin 4 - Legends|Yavin 4]]. On route, [[General - Legends|General]] [[Jan Dodonna - Legends|Jan Dodonna]] contacts them and asks them to head to Alashan. He informs them that both the archeological team and the Rebel scouts had lost contact. Upon arriving in the system, they are attacked by a squadron of [[TIE - ln space superiority starfighter - Legends|TIE fighters]]. They manage to destroy the TIEs but an [[Cruiser (Galactic Empire)|Imperial cruiser]] is between them and a quick getaway. Just then a beam of energy lances upwards from Alashan, completely destroying the cruiser.
 

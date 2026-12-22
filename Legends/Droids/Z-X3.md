@@ -3,8 +3,8 @@ title: "Z-X3"
 aliases:
   - "Zee-Exthree"
 source: "https://starwars.fandom.com/wiki/Z-X3"
-revision: 15540253
-archived: 2026-12-03
+revision: 15891499
+archived: 2026-12-21
 categories:
   - "[[Category - Droids of the Galactic Empire]]"
   - "[[Category - Droids with he - him pronouns]]"
@@ -82,7 +82,7 @@ Although outwardly loyal to Kligson and grateful for the opportunities the cybor
 
 ## Behind the scenes
 
-![Z-X3, as he appears in The Further Adventures: Droid World|180](https://static.wikia.nocookie.net/starwars/images/e/e5/Zx3.jpg/revision/latest/scale-to-width-down/800)
+![Z-X3, as he appears in The Further Adventures: Droid World|180](https://static.wikia.nocookie.net/starwars/images/e/ee/Z-X3-TheFurtherAdventure.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Z-X3, as he appears in The Further Adventures: Droid World

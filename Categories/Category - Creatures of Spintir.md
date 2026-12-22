@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Spintir"
+aliases:
+  - "Category:Creatures of Spintir"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Spintir"
+revision: 11468233
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Outer Rim Territories]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Spintir
+This category is for creatures from the planet [[Spintir - Legends|Spintir]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Cauldron Nebula/Legends"
   - "Cauldron Nebula system/Legends"
 source: "https://starwars.fandom.com/wiki/Cauldron_Nebula/Legends"
-revision: 15794563
-archived: 2026-12-02
+revision: 15886950
+archived: 2026-12-21
 categories:
   - "[[Category - Corva sector locations]]"
   - "[[Category - Destroyed nebulae]]"
@@ -17,6 +17,9 @@ counterpart: "[[Cauldron Nebula]]"
 sector:
   - "[[Corva sector - Legends]]"
 grid_square: "P-3"
+suns:
+  - "[[Blue supergiant]]"
+  - "[[Star - Legends]]"
 exports:
   - "Nebula gases"
 continuity: "Legends"
@@ -34,12 +37,12 @@ tags:
 > | Sector | [[Corva sector - Legends\|Corva sector]][^EAOC-1] |
 > | Grid square | P-3[^EAOC-1] |
 > | System(s) | [[Eol Sha system - Legends\|Eol Sha system]] |
-> | Suns | Seven unnamed supergiant blue stars |
+> | Suns | Seven [[Blue supergiant\|blue supergiant]] [[Star - Legends\|stars]] |
 > | Distinctions | [[Destruction of the Cauldron Nebula\|Destroyed]] in [[11 ABY - Legends\|11 ABY]] by the [[Sun Crusher]] |
 > | **Societal information** | |
 > | Major exports | [[Nebula - Legends\|Nebula]] gases |
 
-The **Cauldron Nebula** was a [[Nebula - Legends|nebula]] located within the [[Corva sector - Legends|Corva sector]] in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. Consisting of seven supergiant blue stars,[^The-Complete-Star-Wars-Encyclopedia-3] the nebula was home to the [[Eol Sha system - Legends|Eol Sha system]],[^JASB-4] where a colony was set up in preparation for a [[Mining - Legends|mining]] operation intended to harvest valuable gases from the nebula through the use of [[Ramjet mining ship|ramjet mining ships]].[^Jedi-Search-5]
+The **Cauldron Nebula** was a [[Nebula - Legends|nebula]] located within the [[Corva sector - Legends|Corva sector]] in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. Consisting of seven [[Blue supergiant|blue supergiant]] [[Star - Legends|stars]][^The-Complete-Star-Wars-Encyclopedia-3] the nebula was home to the [[Eol Sha system - Legends|Eol Sha system]],[^JASB-4] where a colony was set up in preparation for a [[Mining - Legends|mining]] operation intended to harvest valuable gases from the nebula through the use of [[Ramjet mining ship|ramjet mining ships]].[^Jedi-Search-5]
 
 ## History
 
@@ -58,15 +61,19 @@ In the book *Champions of the Force*, the Cauldron Nebula is mistakenly said to 
 - *[[Champions of the Force]]* (Mentioned only)
 - [[Darksaber (novel)|*Darksaber*]] (Mentioned only)
 - *[[Young Jedi Knights - Shadow Academy|Young Jedi Knights: Shadow Academy]]* (Appears in hologram)
-- *[[Young Jedi Knights - The Lost Ones|Young Jedi Knights: The Lost Ones]]* (Appears in hologram) (as collapsing stars)
+- *[[Young Jedi Knights - The Lost Ones|Young Jedi Knights: The Lost Ones]]* (Appears in hologram) (as "collapsing stars")
 
 ## Sources
 
-- *[[The Essential Guide to Characters]]* (Under *Daala*)
+- *[[The Essential Guide to Characters]]*
 - *[[The Illustrated Star Wars Universe]]*
 - *[[The Jedi Academy Sourcebook]]*
 - *[[The Essential Guide to Weapons and Technology]]*
+- *[[Star Wars Encyclopedia]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+- *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
+- [[The Official Star Wars Fact File 79|*The Official Star Wars Fact File* 79]] DAA 1-4: Admiral Daala
+- [[The Official Star Wars Fact File 85|*The Official Star Wars Fact File* 85]] ACA 1-4: Founding the New Jedi Academy
 - *[[The New Essential Chronology]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*

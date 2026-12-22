@@ -1,19 +1,29 @@
 ---
 title: "Category:Teraab sector locations"
+aliases:
+  - "Category:Teraab sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Teraab_sector_locations"
+revision: 14865204
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Teraab sector locations
+Locations in the [[Teraab sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (27)
 
 - [[Averill]]
 - [[Averill system]]
 - [[Averill system - Legends|Averill system/Legends]]
+- [[Category - Drogheda locations|Category:Drogheda locations]]
+- [[Category - Ruusan system locations|Category:Ruusan system locations]]
+- [[Category - Tyne's Horky locations|Category:Tyne's Horky locations]]
 - [[Danalbeth]]
 - [[Danalbeth system]]
 - [[Danalbeth system - Legends|Danalbeth system/Legends]]

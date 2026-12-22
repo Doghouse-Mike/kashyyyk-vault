@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Knights of the Old Republic: Flashpoint"
   - "Knights of the Old Republic: Flashpoint"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic:_Flashpoint"
-revision: 15366679
-archived: 2026-12-03
+revision: 15893513
+archived: 2026-12-21
 categories:
   - "[[Category - Legends media]]"
   - "[[Category - Star Wars - Knights of the Old Republic story arcs]]"
@@ -75,7 +75,7 @@ With Rohlan's help, Zayne infiltrates Flashpoint and disguises himself as scient
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [KOTOR #4 — and some personal experience notes](https://web.archive.org/web/20090108102302/https://blogs.starwars.com/johnjacksonmiller/17) — [[John Jackson Miller]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/johnjacksonmiller/17) is defunct)
-- [*Star Wars: Knights of the Old Republic Vol. 2: Flashpoint*](https://www.farawaypress.com/fiction/books/swkotortpb02.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20180517145104/https://www.farawaypress.com/fiction/books/swkotortpb02.html))
+- [*Star Wars: Knights of the Old Republic Vol. 2: Flashpoint*](https://www.farawaypress.com/fiction/books/swkotortpb02.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20180517145104/https://www.farawaypress.com/fiction/books/swkotortpb02.html))
 
 In other languages
 

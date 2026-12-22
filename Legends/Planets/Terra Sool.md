@@ -1,8 +1,8 @@
 ---
 title: "Terra Sool"
 source: "https://starwars.fandom.com/wiki/Terra_Sool"
-revision: 15388812
-archived: 2026-12-02
+revision: 15894856
+archived: 2026-12-21
 categories:
   - "[[Category - Agriworlds]]"
   - "[[Category - Confederacy of Independent Systems planets]]"
@@ -73,6 +73,7 @@ In [[22 BBY - Legends|22 BBY]], Terra Sool was under Separatist occupation. Jedi
 
 ## Sources
 
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

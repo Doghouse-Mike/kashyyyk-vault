@@ -6,8 +6,8 @@ aliases:
   - "Lord Janu"
   - "Unidentified Imperial warlord (commander)"
 source: "https://starwars.fandom.com/wiki/Janu_Coin"
-revision: 15883436
-archived: 2026-12-02
+revision: 15896910
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crime lords]]"
@@ -164,7 +164,7 @@ Janu Coin, portrayed by [[Jonny Coyne]], appeared in hologram form in "[[Chapter
    "[[Who's the Boss_|Who's the Boss?]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]] (Indirect mention only)
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* (Indirect mention only)
 - [Shifting Seasons](https://www.starwarsunlimited.com/articles/shifting-seasons) on [[Star Wars - Unlimited|*Star Wars*: Unlimited's]] [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20260617231816/https://www.starwarsunlimited.com/articles/shifting-seasons)) (Picture only)
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Long Live the Empire (Hyperspace)](https://starwarsunlimited.com/cards?cid=5314474436)  ([backup link](https://megalodon.jp/2026-1006-1828-29/https://starwarsunlimited.com:443/cards?cid=5314474436)) (Picture only)
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Long Live the Empire (Hyperspace)](https://starwarsunlimited.com/cards?cid=5314474436)  (content now obsolete; [backup link](https://megalodon.jp/2026-1006-1828-29/https://starwarsunlimited.com:443/cards?cid=5314474436)) (Picture only)
 
 ## Notes and references
 

@@ -1,10 +1,10 @@
 ---
 title: "Charity Cadmium Corporation"
 source: "https://starwars.fandom.com/wiki/Charity_Cadmium_Corporation"
-revision: 15637297
-archived: 2026-12-02
+revision: 15895526
+archived: 2026-12-21
 categories:
-  - "[[Category - Companies]]"
+  - "[[Category - Mining companies]]"
   - "[[Category - Non-canon Legends articles]]"
 continuity: "Non-canon"
 kind: "Companies"
@@ -21,7 +21,7 @@ The **Charity Cadmium Corporation** was a company which controlled the land on t
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

@@ -3,8 +3,8 @@ title: "Darth Ruyn"
 aliases:
   - "Ruyn"
 source: "https://starwars.fandom.com/wiki/Darth_Ruyn"
-revision: 15377581
-archived: 2026-12-02
+revision: 15885586
+archived: 2026-12-21
 categories:
   - "[[Category - Darths]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -34,6 +34,7 @@ tags:
 > | Skin color | Red and black [[Sith tattoo\|Sith tattoos]][^leg2-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[One Sith]][^leg2-1]<br>• [[Darth Krayt's Galactic Empire]][^leg2-1] |
+> | Masters | [[Darth Krayt]][^leg2-1] |
 > | Apprentices | [[Darth Talon]][^leg2-1] |
 
 > **Darth Ruyn**: "*She is the best I have ever trained, master.*"

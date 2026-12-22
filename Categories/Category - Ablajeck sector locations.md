@@ -1,11 +1,18 @@
 ---
 title: "Category:Ablajeck sector locations"
+aliases:
+  - "Category:Ablajeck sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Ablajeck_sector_locations"
+revision: 15020837
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Zuma sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ablajeck sector locations
+Locations in the [[Ablajeck sector - Legends|Ablajeck sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

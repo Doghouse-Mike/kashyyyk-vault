@@ -1,11 +1,18 @@
 ---
 title: "Category:Bunduki locations"
+aliases:
+  - "Category:Bunduki locations"
+source: "https://starwars.fandom.com/wiki/Category:Bunduki_locations"
+revision: 15534500
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Pacanth Reach locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bunduki locations
+This category is for locations on [[Bunduki]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

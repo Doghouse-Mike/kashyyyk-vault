@@ -1,11 +1,16 @@
 ---
 title: "Category:Nal Raka Criminal Empire"
+aliases:
+  - "Category:Nal Raka Criminal Empire"
+source: "https://starwars.fandom.com/wiki/Category:Nal_Raka_Criminal_Empire"
+revision: 11873195
+archived: 2026-12-22
+categories:
+  - "[[Category - Hutt organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nal Raka Criminal Empire
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

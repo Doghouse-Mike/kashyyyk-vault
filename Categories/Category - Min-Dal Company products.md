@@ -1,11 +1,16 @@
 ---
 title: "Category:Min-Dal Company products"
+aliases:
+  - "Category:Min-Dal Company products"
+source: "https://starwars.fandom.com/wiki/Category:Min-Dal_Company_products"
+revision: 5183926
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Min-Dal Company products
+This category is for products from [[Min-Dal Company]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

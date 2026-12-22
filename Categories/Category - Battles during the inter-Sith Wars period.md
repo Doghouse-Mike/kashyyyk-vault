@@ -1,15 +1,22 @@
 ---
 title: "Category:Battles during the inter-Sith Wars period"
+aliases:
+  - "Category:Battles during the inter-Sith Wars period"
+source: "https://starwars.fandom.com/wiki/Category:Battles_during_the_inter-Sith_Wars_period"
+revision: 15428555
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by era]]"
+  - "[[Category - Conflicts during the inter-Sith Wars period]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles during the inter-Sith Wars period
+This category is for battles that took place during the [[Inter-Sith Wars period|inter-Sith Wars period]] ([[3950 BBY]]–[[2000 BBY - Legends|2000 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (87)
+## Pages in this category (94)
 
 - [[Ambush on Dromund Kaas]]
 - [[Annexation of the Vyron system]]
@@ -30,6 +37,13 @@ tags:
 - [[Battle on the Ash Plains of Lenico IV]]
 - [[Bombardment of Skine]]
 - [[Bombardment of Zygerria Four]]
+- [[Category - Battles of Dreypa's rebellion|Category:Battles of Dreypa's rebellion]]
+- [[Category - Battles of the Darth Desolous conflict|Category:Battles of the Darth Desolous conflict]]
+- [[Category - Battles of the G0-T0 rebellion|Category:Battles of the G0-T0 rebellion]]
+- [[Category - Battles of the Mandalorian civil war (Third Galactic War)|Category:Battles of the Mandalorian civil war (Third Galactic War)]]
+- [[Category - Battles of the Seventeenth Alsakan Conflict|Category:Battles of the Seventeenth Alsakan Conflict]]
+- [[Category - Battles of the Sith Wars (3600s BBY)|Category:Battles of the Sith Wars (3600s BBY)]]
+- [[Category - Battles of the War of the Gungan Tribes|Category:Battles of the War of the Gungan Tribes]]
 - [[Celanon rakghoul outbreak]]
 - [[CI-004 Incident]]
 - [[Coruscant riots (3653 BBY)]]

@@ -1,11 +1,17 @@
 ---
 title: "Category:Godoans"
+aliases:
+  - "Category:Godoans"
+source: "https://starwars.fandom.com/wiki/Category:Godoans"
+revision: 8934972
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Godoans
+This category is for [[Godoan - Legends|Godoan]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

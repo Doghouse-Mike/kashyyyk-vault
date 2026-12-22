@@ -4,8 +4,8 @@ aliases:
   - "Supreme Commander"
   - "Supreme commander"
 source: "https://starwars.fandom.com/wiki/Supreme_Commander_(disambiguation)"
-revision: 15222365
-archived: 2026-12-03
+revision: 15887630
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
   - "[[Category - Military ranks]]"
@@ -43,7 +43,7 @@ tags:
 - [[Supreme Commander of the Droid Armies - Legends|**Supreme Commander of the Droid Armies**]] — used by [[Confederacy of Independent Systems - Legends|Separatist Alliance]] [[General - Legends|General]] [[Grievous - Legends|Grievous]] during the [[Clone Wars - Legends|Clone Wars]].
 - **[[Supreme Commander (Vagaari)|Supreme Commander]]** — used by the leader of the [[Vagaari - Legends|Vagaari]] armed forces.
 - **[[Supreme Commander (Galactic Empire) - Legends|Supreme Commander]]** — used by the [[Galactic Empire - Legends|Galactic Empire]].
-- **[[Supreme Commander (Republic)|Supreme Commander of the Republic Military]]** — the title given to the leader of the [[Republic Military - Legends|Republic Military]].
+- **[[Supreme Commander (Galactic Republic)|Supreme Commander of the Republic Military]]** — the title given to the leader of the [[Republic Military - Legends|Republic Military]].
 
 ## See also
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars Galaxy Comic issues"
+aliases:
+  - "Category:Star Wars Galaxy Comic issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Galaxy_Comic_issues"
+revision: 14490088
+archived: 2026-12-22
+categories:
+  - "[[Category - Comic reprint magazine issues]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Galaxy Comic issues
+Issues of the UK version of [[Star Wars Galaxy Comic|*Star Wars Galaxy* Comic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

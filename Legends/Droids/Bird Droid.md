@@ -1,11 +1,12 @@
 ---
 title: "Bird Droid"
 source: "https://starwars.fandom.com/wiki/Bird_Droid"
-revision: 14971708
-archived: 2026-12-02
+revision: 15891758
+archived: 2026-12-21
 categories:
   - "[[Category - Droid models]]"
   - "[[Category - Legends articles]]"
+counterpart: "[[Bird droid (2)]]"
 affiliation:
   - "[[Star Tours - Legends]]"
 continuity: "Legends"
@@ -13,6 +14,8 @@ kind: "Droids"
 tags:
   - fandom/starwars
 ---
+**Other version:** [[Bird droid (2)|Canon]]
+
 > [!infobox|droid] Bird Droid
 > ![SK-Z38|250](https://static.wikia.nocookie.net/starwars/images/8/8f/SK-Z38.jpg/revision/latest/scale-to-width-down/800)
 >

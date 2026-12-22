@@ -1,11 +1,20 @@
 ---
 title: "Category:Ralltiir locations"
+aliases:
+  - "Category:Ralltiir locations"
+source: "https://starwars.fandom.com/wiki/Category:Ralltiir_locations"
+revision: 14928193
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Ralltiir system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Ralltiir locations
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Ralltiir)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

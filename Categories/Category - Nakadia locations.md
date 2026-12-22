@@ -1,11 +1,22 @@
 ---
 title: "Category:Nakadia locations"
+aliases:
+  - "Category:Nakadia locations"
+source: "https://starwars.fandom.com/wiki/Category:Nakadia_locations"
+revision: 15135966
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Tregillis sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for location on the [[Planet|planet]] [[Nakadia]].
 
-# Nakadia locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Nakadia)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

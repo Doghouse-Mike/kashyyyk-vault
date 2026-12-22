@@ -5,8 +5,8 @@ aliases:
   - "Canyon Krayt"
   - "Canyon krayt"
 source: "https://starwars.fandom.com/wiki/Canyon_krayt_dragon/Legends"
-revision: 15760109
-archived: 2026-12-02
+revision: 15894473
+archived: 2026-12-21
 categories:
   - "[[Category - Carnivorous creatures]]"
   - "[[Category - Creatures of Tatooine]]"
@@ -77,6 +77,7 @@ There existed a variant of the canyon krayt that differed so much in appearance 
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*
 - [[Star Wars (1998) 9|*Star Wars* (1998) 9]] (First appearance)
 - [[Star Wars (1998) 10|*Star Wars* (1998) 10]]
@@ -87,6 +88,7 @@ There existed a variant of the canyon krayt that differed so much in appearance 
 
    "[[Pearls in the Sand]]" — [[Star Wars Insider 74|*Star Wars Insider* 74]] (reprinted in [[Hyperspace - The Official Star Wars Fan Club|Hyperspace: The Official *Star Wars* Fan Club]])
 - *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]
+- *[[The Rise and Fall of Darth Vader]]* (Mentioned only)
 
 ## Sources
 

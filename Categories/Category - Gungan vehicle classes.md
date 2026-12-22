@@ -1,15 +1,25 @@
 ---
 title: "Category:Gungan vehicle classes"
+aliases:
+  - "Category:Gungan vehicle classes"
+source: "https://starwars.fandom.com/wiki/Category:Gungan_vehicle_classes"
+revision: 14120287
+archived: 2026-12-21
+categories:
+  - "[[Category - Gungan culture]]"
+  - "[[Category - Vehicle models and classes by affiliation]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for vehicles or mounts used by the [[Gungan - Legends|Gungans]].
 
-# Gungan vehicle classes
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Gungan_ta%C5%9F%C4%B1tlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (23)
+## Pages in this category (24)
 
 - [[Battle Wagon Mark I]]
 - [[Battle Wagon Mark II]]
@@ -17,6 +27,7 @@ tags:
 - [[Bongo Laser]]
 - [[Bongo Missile]]
 - [[Bongo Scout]]
+- [[Category - BullbaBong products|Category:BullbaBong products]]
 - [[Dunsenn FlopCarrier]]
 - [[Gungan battle wagon]]
 - [[Gungan battle wagon - Legends|Gungan battle wagon/Legends]]

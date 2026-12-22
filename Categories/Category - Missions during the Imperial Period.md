@@ -1,18 +1,31 @@
 ---
 title: "Category:Missions during the Imperial Period"
+aliases:
+  - "Category:Missions during the Imperial Period"
+source: "https://starwars.fandom.com/wiki/Category:Missions_during_the_Imperial_Period"
+revision: 15615215
+archived: 2026-12-22
+categories:
+  - "[[Category - Conflicts during the Imperial Period]]"
+  - "[[Category - Missions by era]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for missions that took place during the [[Imperial Era - Legends|Imperial Period]] ([[19 BBY - Legends|19 BBY]]–[[4 ABY - Legends|4 ABY]]).
 
-# Missions during the Imperial Period
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%9D%E1%83%93%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%98%E1%83%A1%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (67)
+## Pages in this category (69)
 
 - [[Assassination attempt on Darth Vader]]
 - [[Assassination attempt on K'Armyn Viraxo]]
+- [[Category - Missions of the Galactic Civil War|Category:Missions of the Galactic Civil War]]
+- [[Category - Missions of the Great Jedi Purge|Category:Missions of the Great Jedi Purge]]
 - [[Confiscation of Skaak Tipper weapons crates]]
 - [[Diplomatic mission to Dathomir]]
 - [[Heist on Gargon]]

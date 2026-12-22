@@ -3,8 +3,8 @@ title: "Unidentified Hutt brother"
 aliases:
   - "Brother Hutt"
 source: "https://starwars.fandom.com/wiki/Unidentified_Hutt_brother"
-revision: 15821513
-archived: 2026-12-03
+revision: 15904786
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Desilijic kajidic]]"
@@ -12,6 +12,7 @@ categories:
   - "[[Category - Hutts]]"
   - "[[Category - Males]]"
   - "[[Category - Nal Hutta residents]]"
+  - "[[Category - Royalty]]"
   - "[[Category - Tatooinians]]"
 homeworld:
   - "[[Nal Hutta]]"
@@ -69,7 +70,7 @@ Accompanied by their servants and the [[Wookiee]] [[Gladiator|gladiator]] [[Krrs
 
 Afterwards they sent Krrsantan to [[Assassination attempt on Boba Fett|kill]] Boba Fett, although they failed. The following day, the Twins arrived in [[Boba Fett's Palace]] to apologize for the assassination attempt and they gave him a [[Boba's rancor|rancor]]. Eventually he and his sister left Tatooine after they learned Jabba's territory was promised to the [[Pyke Syndicate]] by [[Mayor of Mos Espa|Mayor]] [[Mok Shaiz]] and they had no interest in starting a war over a "worthless rock."[^Chapter-3-8]
 
-Soon after, he and his sister had returned to [[Nal Hutta]] to take to rule over the Hutt Cartel. They assumed leadership of the cartel's dealings in Jabba's demise, though their claim to the throne was illegitimate due to Jabba's son and sole surviving heir, [[Rotta]]. The Twins conspired to kill Rotta to end any debate about their claim to the throne. When the [[Mandalorian]] [[Din Djarin]] betrays them and helps Rotta to escape, the Twins hire another bounty hunter, [[Embo]] to capture Din Djarin and bring him to Nal Hutta to pay for his betrayal and he succeeded in capturing Rotta too. They remove Djarin's [[Helmet|helmet]] and give him to [[Hutt's dragonsnake|their Dragonsnake]]. Djarin says as they saw his face he will kill them. During the [[Battle of Nal Hutta (Din Djarin)|Battle of Nal Hutta]], Din Djarin fights Embo while [[Din Grogu|Grogu]] faces Embo's [[Anooba|anooba]] [[Keibu]] and Rotta fights the Twins. Rotta managed to break the trap door to the [[Dragonsnake]]'s lair, and the Twins fell into the waters below with Embo and Keibu. The male Hutt pleads Embo to save them but the bounty hunter abandoned them and fled with Keibu. The female Hutt pushed her brother who was eaten by the Dragonsnake to try to escape but she is devoured soon after.[^MandalorianandGrogu-4]
+Soon after, he and his sister had returned to [[Nal Hutta]] to rule over the Hutt Cartel. They assumed leadership of the cartel's dealings in Jabba's demise, though their claim to the throne was illegitimate due to Jabba's son and sole surviving heir, [[Rotta]]. The Twins conspired to kill Rotta to end any debate about their claim to the throne. When the [[Mandalorian]] [[Din Djarin]] betrays them and helps Rotta to escape, the Twins hire another bounty hunter, [[Embo]] to capture Din Djarin and bring him to Nal Hutta to pay for his betrayal and he succeeded in capturing Rotta too. They remove Djarin's [[Helmet|helmet]] and give him to [[Hutt's dragonsnake|their Dragonsnake]]. Djarin says as they saw his face he will kill them. During the [[Battle of Nal Hutta (Din Djarin)|Battle of Nal Hutta]], Din Djarin fights Embo while [[Din Grogu|Grogu]] faces Embo's [[Anooba|anooba]] [[Keibu]] and Rotta fights the Twins. Rotta managed to break the trap door to the [[Dragonsnake]]'s lair, and the Twins fell into the waters below with Embo and Keibu. The male Hutt pleads Embo to save them but the bounty hunter abandoned them and fled with Keibu. The female Hutt pushed her brother who was eaten by the Dragonsnake to try to escape but she is devoured soon after.[^MandalorianandGrogu-4]
 
 ## Personality and traits
 
@@ -138,6 +139,7 @@ According to [[Ming-Na Wen]], cardboard cutouts were used on set to represent th
 - [The Mandalorian and Grogu First Teaser Trailer Revealed](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trailer-key-art-1) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250922164039/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trailer-key-art-1))
 - [The Mandalorian and Grogu | Official Trailer | In Theaters May 22](https://www.youtube.com/watch?v=IHWlvwu8t1w) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260217140303/https://www.youtube.com/watch?v=IHWlvwu8t1w))
 - [History of the Hutts](https://www.starwars.com/news/hutt-history) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260923130155/https://www.starwars.com/news/hutt-history))
+- [[2026 Topps Star Wars Chrome]] Card: [Hutt Brother](https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405128/2026-Topps-Chrome-Star-Wars-112-Hutt-Brother)  ([backup link](https://web.archive.org/web/https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405128/2026-Topps-Chrome-Star-Wars-112-Hutt-Brother) **not verified!** ([https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405128/2026-Topps-Chrome-Star-Wars-112-Hutt-Brother](https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405128/2026-Topps-Chrome-Star-Wars-112-Hutt-Brother))) (as Hutt Brother and Brother Hutt)
 - [Rancor Keeper](https://www.starwars.com/databank/rancor-keeper) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220807071800/https://www.starwars.com/databank/rancor-keeper))
 - [The Twins](https://www.starwars.com/databank/the-twins) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220205061502/https://www.starwars.com/databank/the-twins))
 

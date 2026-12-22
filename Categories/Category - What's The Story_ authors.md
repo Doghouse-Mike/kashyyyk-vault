@@ -1,11 +1,18 @@
 ---
 title: "Category:What's The Story? authors"
+aliases:
+  - "Category:What's The Story? authors"
+source: "https://starwars.fandom.com/wiki/Category:What's_The_Story?_authors"
+revision: 14249067
+archived: 2026-12-22
+categories:
+  - "[[Category - Notable fans]]"
+  - "[[Category - Star Wars authors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# What's The Story? authors
+This category is for people involved in writing *[[What's The Story_|What's The Story?]]* [[Databank (original)|Databank]] entries.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

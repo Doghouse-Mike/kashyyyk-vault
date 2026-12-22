@@ -3,8 +3,8 @@ title: "Wirutid/Legends"
 aliases:
   - "Wirutid/Legends"
 source: "https://starwars.fandom.com/wiki/Wirutid/Legends"
-revision: 15876485
-archived: 2026-12-03
+revision: 15904696
+archived: 2026-12-21
 categories:
   - "[[Category - Fungus sentient species]]"
   - "[[Category - Legends articles]]"
@@ -69,4 +69,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Wirutid)
 
 - Related categories:
-- Wirutids
+- [[Category - Wirutids|Wirutids]]

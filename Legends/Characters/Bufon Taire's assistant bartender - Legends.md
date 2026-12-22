@@ -3,8 +3,8 @@ title: "Bufon Taire's assistant bartender/Legends"
 aliases:
   - "Bufon Taire's assistant bartender/Legends"
 source: "https://starwars.fandom.com/wiki/Bufon_Taire's_assistant_bartender/Legends"
-revision: 15759857
-archived: 2026-12-02
+revision: 15898879
+archived: 2026-12-21
 categories:
   - "[[Category - Bartenders]]"
   - "[[Category - Humans]]"
@@ -31,7 +31,11 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Outlander Club - Legends\|Outlander Club]][^Starships-1] |
 
-A light-skinned[^Inside-2] [[Human - Legends|Human]] [[Gender - Legends|male]][^Starships-1] had been fired from some of the most respectable bars on the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]].[^Inside-2] At some point by [[22 BBY - Legends|22 BBY]],[^Date-3] the man began working as an **assistant bartender** to fellow [[Bartender - Legends|bartender]] [[Bufon Taire - Legends|Bufon Taire]] at the [[Outlander Club - Legends|Outlander Club]],[^Inside-2] a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]] of Coruscant.[^CSWE-4]
+A light-skinned[^Inside-2] [[Human - Legends|Human]] [[Gender - Legends|male]][^Starships-1] had been fired from some of the most respectable bars on the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]][^Inside-2] by [[22 BBY - Legends|22 BBY]]. That [[Standard year - Legends|year]],[^Date-3] the man worked as an **assistant bartender** to fellow [[Bartender - Legends|bartender]] [[Bufon Taire - Legends|Bufon Taire]] at the [[Outlander Club - Legends|Outlander Club]],[^Inside-2] a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]] of Coruscant.[^CSWE-4]
+
+## Behind the scenes
+
+Bufon Taire's assistant bartender was first mentioned in the [[2003]] reference book *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*, which was written by [[Simon Beecroft]] and [[Curtis Saxton]].[^Inside-2] The bartender was illustrated by [[Hans Jenssen]].[^Artist-5]
 
 ## Sources
 
@@ -45,3 +49,4 @@ A light-skinned[^Inside-2] [[Human - Legends|Human]] [[Gender - Legends|male]][^
 [^Inside-2]: *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*
 [^Date-3]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], as depicted in *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*, to [[22 BBY - Legends|22 BBY]].
 [^CSWE-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 431 ("Outlander Club")
+[^Artist-5]: [*Star Wars Locations*](https://www.hansjenssen.co.uk/star-wars-locations) by [[Hans Jenssen]] on [www.hansjenssen.co.uk](https://www.hansjenssen.co.uk) ([backup link](https://web.archive.org/web/20190517022701/https://www.hansjenssen.co.uk/star-wars-locations))

@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 73"
 aliases:
   - "Star Wars - The Official Magazine 73"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_73"
-revision: 14741599
-archived: 2026-12-03
+revision: 15889498
+archived: 2026-12-21
 categories:
   - "[[Category - 2014 releases]]"
   - "[[Category - Legends media]]"
@@ -54,3 +54,7 @@ Newsstand cover
 ## Notes and references
 
 [^Date-1]: [Exklusive Vorschau: *Offizielles Star Wars Magazin* #74](https://jedi-bibliothek.de/2014/03/vorschau-offizielles-star-wars-magazin-73-april-2014) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241102202356/https://jedi-bibliothek.de/2014/03/vorschau-offizielles-star-wars-magazin-73-april-2014))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_73)

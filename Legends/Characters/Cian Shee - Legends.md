@@ -3,8 +3,8 @@ title: "Cian Shee/Legends"
 aliases:
   - "Cian Shee/Legends"
 source: "https://starwars.fandom.com/wiki/Cian_Shee/Legends"
-revision: 15870228
-archived: 2026-12-02
+revision: 15899239
+archived: 2026-12-21
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Females]]"
@@ -101,7 +101,7 @@ In [[2007]], Dawe reflected on his writing on his StarWars.com blog. Dawe stated
    "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]]
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/Yossarian/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/3) is defunct)
+   [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/yossarian/3) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/3) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
 - [[Star Wars - The Complete Saga|*Star Wars: The Complete Saga*]] — "[[Episode II - Coruscant|Episode II: Coruscant]]" Featurette (Video clip only)
@@ -120,7 +120,7 @@ In [[2007]], Dawe reflected on his writing on his StarWars.com blog. Dawe stated
 [^CATCW-4]: *[[Coruscant and the Core Worlds]]*
 [^Attack-of-the-Clones-5]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^ImageAttack-6]: [[Image Attack]]: [Cian Shee](https://web.archive.org/web/20041209150948/https://www.starwars.com/episode-ii/explore/attack/2003/11/imageattack20031111.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/explore/attack/2003/11/imageattack20031111.html) is defunct)
-[^YossarianBlog-7]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/Yossarian/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/3) is defunct)
+[^YossarianBlog-7]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/yossarian/3) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/3) is defunct)
 [^AOTC-8]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^365Days-9]: *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]*
 [^Insider75-10]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]]

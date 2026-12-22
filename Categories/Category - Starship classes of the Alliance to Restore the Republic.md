@@ -1,11 +1,27 @@
 ---
 title: "Category:Starship classes of the Alliance to Restore the Republic"
+aliases:
+  - "Category:Starship classes of the Alliance to Restore the Republic"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes_of_the_Alliance_to_Restore_the_Republic"
+revision: 15407018
+archived: 2026-12-22
+categories:
+  - "[[Category - Alliance to Restore the Republic]]"
+  - "[[Category - Starship classes by affiliation]]"
+  - "[[Category - Vehicle classes of the Alliance to Restore the Republic]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the [[Starship|starships]] of the [[Alliance to Restore the Republic]] [[Rebel Alliance Navy|Fleet]].
 
-# Starship classes of the Alliance to Restore the Republic
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Raumschiffsklassen_der_Rebellen-Allianz)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_naves_estelares_de_la_Alianza_para_Restaurar_la_Rep%C3%BAblica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A6%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%90%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cumhuriyet%27i_Yeniden_Kurma_Birli%C4%9Fi_y%C4%B1ld%C4%B1z_gemisi_s%C4%B1n%C4%B1flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "RM-2020 espionage droid"
 aliases:
   - "RM-2020 Espionage Droid"
 source: "https://starwars.fandom.com/wiki/RM-2020_espionage_droid"
-revision: 14985816
-archived: 2026-12-02
+revision: 15890232
+archived: 2026-12-21
 categories:
   - "[[Category - Espionage and infiltration droid models]]"
   - "[[Category - Legends articles]]"
@@ -38,7 +38,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Manufacturer | [[MerenData - Legends\|MerenData]][^CFTD-1] |
-> | Class | [[Espionage droid]][^CFTD-1] |
+> | Class | [[Espionage droid - Legends\|Espionage droid]][^CFTD-1] |
 > | Degree | [[Class four droid - Legends\|Class four droid]][^CFTD-1] |
 > | Cost | • 160,000 [[Galactic Credit Standard - Legends\|credits]] (new)[^CFTD-1]<br>• 100,000 credits (used) ([[Black market - Legends\|black market]] only)[^CFTD-1] |
 > | **Technical specifications** | |
@@ -79,4 +79,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/RM-2020_Spionagedroide)
 
 - Related categories:
-- RM-2020 espionage droids
+- [[Category - RM-2020 espionage droids|RM-2020 espionage droids]]

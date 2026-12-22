@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Triffian carving"
 source: "https://starwars.fandom.com/wiki/Unidentified_Triffian_carving"
-revision: 15881362
-archived: 2026-12-03
+revision: 15889025
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Statues]]"
@@ -51,7 +51,7 @@ In 33 [['ABY-BBY' dating system|BBY]],[^Date-7] Palpatine held an informal gathe
 
 ## Behind the scenes
 
-The carving first appeared in the [[1999]] first film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]].[^TPM-3] The piece's Triffian origins were later elaborated upon by the [[The Official Star Wars Fact File 32|thirty-second]] issue of *[[The Official Star Wars Fact File]]*, published by [[De Agostini]] in [[2002]].[^FF-1]
+The carving first appeared in the [[1999]] first film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]].[^TPM-3]
 
 ## Appearances
 

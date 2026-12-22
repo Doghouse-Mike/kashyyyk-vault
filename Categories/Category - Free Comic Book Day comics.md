@@ -1,11 +1,23 @@
 ---
 title: "Category:Free Comic Book Day comics"
+aliases:
+  - "Category:Free Comic Book Day comics"
+source: "https://starwars.fandom.com/wiki/Category:Free_Comic_Book_Day_comics"
+revision: 14455936
+archived: 2026-12-21
+categories:
+  - "[[Category - One-shot comics]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Star Wars comic books|Comics]] released as a part of [[Free Comic Book Day]].
 
-# Free Comic Book Day comics
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:C%C3%B3mics_del_Free_Comic_Book_Day)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Bandes_dessin%C3%A9es_du_Free_Comic_Book_Day)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A3%E1%83%A4%E1%83%90%E1%83%A1%E1%83%9D_%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%93%E1%83%A6%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Empires"
+aliases:
+  - "Category:Empires"
+source: "https://starwars.fandom.com/wiki/Category:Empires"
+revision: 15823608
+archived: 2026-12-21
+categories:
+  - "[[Category - Governments by form of government]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Empires
+This category is for [[Politics#Empire|Empires]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,21 @@
 ---
 title: "Category:Battles of the Invid crisis"
+aliases:
+  - "Category:Battles of the Invid crisis"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Invid_crisis"
+revision: 11221024
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[Invids|Invid]] crisis.
 
-# Battles of the Invid crisis
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Batallas_de_la_crisis_Invid)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

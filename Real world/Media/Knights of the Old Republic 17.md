@@ -4,8 +4,8 @@ aliases:
   - "Knights of the Old Republic 17: Nights of Anger, Part 2"
   - "Star Wars: Knights of the Old Republic 17: Nights of Anger, Part 2"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_17"
-revision: 14755557
-archived: 2026-12-02
+revision: 15893555
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Legends media]]"
@@ -139,12 +139,12 @@ Miscellanea
 
 [^Issue-1]: ***Knights of the Old Republic* 17**
 [^DH-2]: [Star Wars: Knights of the Old Republic #17](https://www.darkhorse.com/Comics/14-399/Star-Wars-Knights-of-the-Old-Republic-17) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200628172643/https://www.darkhorse.com/Comics/14-399/Star-Wars-Knights-of-the-Old-Republic-17))
-[^Date-3]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
+[^Date-3]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
 
 ## External links
 
 - [Star Wars: Knights of the Old Republic #17](https://www.darkhorse.com/Comics/14-399/Star-Wars-Knights-of-the-Old-Republic-17) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200628172643/https://www.darkhorse.com/Comics/14-399/Star-Wars-Knights-of-the-Old-Republic-17))
-- [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
+- [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
 
 In other languages
 

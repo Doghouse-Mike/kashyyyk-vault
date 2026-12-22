@@ -1,8 +1,8 @@
 ---
 title: "Port Administrator"
 source: "https://starwars.fandom.com/wiki/Port_Administrator"
-revision: 15062909
-archived: 2026-12-02
+revision: 15905063
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Pau'an culture]]"
@@ -46,5 +46,6 @@ Tion Medon, Port Administrator of Utapau
 In other languages
 
 - [čeština](https://starwars.fandom.com/cs/wiki/Spr%C3%A1vce_p%C5%99%C3%ADstavu)
+- [español](https://starwars.fandom.com/es/wiki/Administrador_Portuario)
 - [français](https://starwars.fandom.com/fr/wiki/Administrateur_du_Port)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E6%B8%AF%E6%B9%BE%E7%AE%A1%E7%90%86%E4%BA%BA)

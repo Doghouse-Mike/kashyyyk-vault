@@ -1,8 +1,8 @@
 ---
 title: "KSE-H44 A-wing pilot helmet"
 source: "https://starwars.fandom.com/wiki/KSE-H44_A-wing_pilot_helmet"
-revision: 15815550
-archived: 2026-12-02
+revision: 15900262
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Flight helmets]]"
@@ -29,7 +29,15 @@ tags:
 > | Purpose | [[Jedi training (2)\|Jedi training]][^TROS-VD-1] |
 > | Affiliation | • [[Alliance to Restore the Republic]][^TROS-VD-1]<br>• [[Jedi Order]][^TROS-VD-1] |
 
-The **KSE-H44 A-wing pilot helmet** was a model of [[Flight helmet|flight helmet]] that was used by [[Alliance to Restore the Republic|Rebel Alliance]] [[RZ-1 A-wing interceptor|A-wing]] [[Rebel pilot|pilots]]. After the [[Battle of Endor]], at least two of these [[Helmet|helmets]] were deemed surplus and were repurposed as a [[Blast helmet|blast helmet]] for use by [[Leia Skywalker Organa Solo|Leia Organa]] and [[Luke Skywalker]], during Skywalker's [[Jedi training (2)|Jedi training]] of his [[Skywalker family|sister]] on [[Ajan Kloss]]. During her own training of the [[Scavenger|scavenger]] [[Rey Skywalker|Rey]], Organa uncovered the helmets for use, after they had laid unused for [[Standard year|years]].[^TROS-VD-1] Some Resistance pilots like [[Seftin Vanik]] wore them.[^CE-Expanded-2]
+The **KSE-H44 A-wing pilot helmet**, also known as **A-wing flight helmet**, was a model of [[Flight helmet|flight helmet]] that was used by [[Alliance to Restore the Republic|Rebel Alliance]] [[RZ-1 A-wing interceptor|A-wing]] [[Rebel pilot|pilots]]. After the [[Battle of Endor]], at least two of these [[Helmet|helmets]] were deemed surplus and were repurposed as a [[Blast helmet|blast helmet]] for use by [[Leia Skywalker Organa Solo|Leia Organa]] and [[Luke Skywalker]], during Skywalker's [[Jedi training (2)|Jedi training]] of his [[Skywalker family|sister]] on [[Ajan Kloss]]. During her own training of the [[Scavenger|scavenger]] [[Rey Skywalker|Rey]], Organa uncovered the helmets for use, after they had laid unused for [[Standard year|years]].[^TROS-VD-1] Some Resistance pilots like [[Seftin Vanik]] wore them.[^CE-Expanded-2]
+
+## Description
+
+![A-wing flight helmet|180](https://static.wikia.nocookie.net/starwars/images/3/3f/A-wing-helmet-SWHC75.png/revision/latest/scale-to-width-down/800)
+
+A-wing flight helmet
+
+The KSE-H44 A-wing pilot helmet has a retractable visor that can be lifted up and pulled down. A-wing pilots often had the visor lifted up during dogfights. Jedi apprentices often have the visor pulled down during training.
 
 ## Appearances
 

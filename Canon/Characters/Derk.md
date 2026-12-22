@@ -1,8 +1,8 @@
 ---
 title: "Derk"
 source: "https://starwars.fandom.com/wiki/Derk"
-revision: 15884505
-archived: 2026-12-02
+revision: 15887472
+archived: 2026-12-21
 categories:
   - "[[Category - Bartenders]]"
   - "[[Category - Canon articles]]"
@@ -22,8 +22,8 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Derk's species\|Unidentified species]][^Teaser-1] |
-> | Hair color | Light-grey[^Teaser-1] |
+> | Species | [[Derk's species]][^Teaser-1] |
+> | Hair color | Light gray[^Teaser-1] |
 > | Skin color | White[^Teaser-1] |
 
 > "*Give me good news, Derk*"
@@ -35,7 +35,7 @@ tags:
 
 ## Behind the scenes
 
-Derk will appear in the upcoming [[2027]] live-action film *[[Star Wars - Starfighter|Star Wars: Starfighter]]*, portrayed by Dave Bautista.[^Bautista-3] The character was first revealed in the film's first public teaser trailer on [[November 30]], [[2026]],[^Teaser-1] Afterwards, Bautista confirmed his previously unannounced role by updating his [Instagram](https://en.wikipedia.org/wiki/Instagram) profile picture to an image of Derk from the teaser.[^Bautista-3]
+Derk will appear in the upcoming [[2027]] live-action film *[[Star Wars - Starfighter|Star Wars: Starfighter]]*, portrayed by [[Dave Bautista]].[^Bautista-3] The character was first revealed in the film's first public teaser trailer on [[November 30]], [[2026]],[^Teaser-1] Afterwards, Bautista confirmed his previously unannounced role by updating his [Instagram](https://en.wikipedia.org/wiki/Instagram) profile picture to an image of Derk from the teaser.[^Bautista-3]
 
 ## Appearances
 

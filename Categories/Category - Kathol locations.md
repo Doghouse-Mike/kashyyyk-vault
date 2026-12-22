@@ -1,11 +1,18 @@
 ---
 title: "Category:Kathol locations"
+aliases:
+  - "Category:Kathol locations"
+source: "https://starwars.fandom.com/wiki/Category:Kathol_locations"
+revision: 15139952
+archived: 2026-12-22
+categories:
+  - "[[Category - Kathol Rift locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kathol locations
+For all locations on the [[Planet - Legends|planet]] [[Kathol (planet)|Kathol]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

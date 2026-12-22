@@ -1,11 +1,21 @@
 ---
 title: "Category:Enlightenment staff"
+aliases:
+  - "Category:Enlightenment staff"
+source: "https://starwars.fandom.com/wiki/Category:Enlightenment_staff"
+revision: 12314519
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by company]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Staff of [[Enlightenment]].
 
-# Enlightenment staff
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ayd%C4%B1nlanma_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

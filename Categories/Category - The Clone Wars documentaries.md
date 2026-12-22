@@ -1,11 +1,18 @@
 ---
 title: "Category:The Clone Wars documentaries"
+aliases:
+  - "Category:The Clone Wars documentaries"
+source: "https://starwars.fandom.com/wiki/Category:The_Clone_Wars_documentaries"
+revision: 13333883
+archived: 2026-12-22
+categories:
+  - "[[Category - Home video featurettes]]"
+  - "[[Category - Star Wars - The Clone Wars]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Clone Wars documentaries
+This category is for documentaries related to [[Star Wars - The Clone Wars|*Star Wars: The Clone Wars* TV series]] and [[Star Wars - The Clone Wars (film)|film]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

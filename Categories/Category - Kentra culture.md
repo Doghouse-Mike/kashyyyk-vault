@@ -1,11 +1,16 @@
 ---
 title: "Category:Kentra culture"
+aliases:
+  - "Category:Kentra culture"
+source: "https://starwars.fandom.com/wiki/Category:Kentra_culture"
+revision: 6286671
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kentra culture
+For all articles related to the culture of the [[Kentra]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Fire Lotus-class starfighter"
 source: "https://starwars.fandom.com/wiki/Fire_Lotus-class_starfighter"
-revision: 15339604
-archived: 2026-12-02
+revision: 15893683
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starfighter classes]]"
@@ -64,7 +64,7 @@ The ships were donated by [[Baron - Legends|Baron]] [[Lemayne]] and operated out
 
 [^Deluge-1-1]: [[Knight Errant - Deluge 1|*Knight Errant: Deluge* 1]]
 [^Deluge-2-2]: [[Knight Errant - Deluge 2|*Knight Errant: Deluge* 2]]
-[^Faraway-Star-Wars-Knight-Errant-Deluge-2-3]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
+[^Faraway-Star-Wars-Knight-Errant-Deluge-2-3]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
 
 - Related categories:
-- Fire Lotus-class starfighters
+- [[Category - Fire Lotus-class starfighters|Fire Lotus-class starfighters]]

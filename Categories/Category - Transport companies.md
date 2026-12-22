@@ -1,15 +1,27 @@
 ---
 title: "Category:Transport companies"
+aliases:
+  - "Category:Transport companies"
+source: "https://starwars.fandom.com/wiki/Category:Transport_companies"
+revision: 13615181
+archived: 2026-12-22
+categories:
+  - "[[Category - Companies by industry]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is a category for **transport companies**.
 
-# Transport companies
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Compa%C3%B1%C3%ADas_de_transporte)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%A2%E1%83%A0%E1%83%90%E1%83%9C%E1%83%A1%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%9D_%E1%83%99%E1%83%9D%E1%83%9B%E1%83%9E%E1%83%90%E1%83%9C%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Nakliye_%C5%9Firketleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (158)
+## Pages in this category (159)
 
 - [[Amethyst Shipping & Storage]]
 - [[Antemeridian Freight Lines]]
@@ -24,6 +36,7 @@ tags:
 - [[Brother-In-Law Shipping Company]]
 - [[Camura Lines]]
 - [[Cargo Consolidated, Inc|Cargo Consolidated, Inc.]]
+- [[Category - Spaceport companies|Category:Spaceport companies]]
 - [[Cloburi Freight]]
 - [[Comet Broom Service]]
 - [[Comet Busters]]

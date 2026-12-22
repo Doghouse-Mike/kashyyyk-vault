@@ -3,8 +3,8 @@ title: "Koru Neimoidia system/Legends"
 aliases:
   - "Koru Neimoidia system/Legends"
 source: "https://starwars.fandom.com/wiki/Koru_Neimoidia_system/Legends"
-revision: 15141528
-archived: 2026-12-02
+revision: 15893821
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square N-11]]"

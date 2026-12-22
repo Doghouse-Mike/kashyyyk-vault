@@ -1,15 +1,30 @@
 ---
 title: "Category:Biology"
+aliases:
+  - "Category:Biology"
+source: "https://starwars.fandom.com/wiki/Category:Biology"
+revision: 11952116
+archived: 2026-12-21
+categories:
+  - "[[Category - Scientific specialties]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for articles related to [[Biologist|biology]].
 
-# Biology
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Biologie)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Biolog%C3%ADa)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Biologie)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Biologia)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%98%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Biologia)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Biyoloji)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (62)
+## Pages in this category (75)
 
 - [[Adrenaline]]
 - [[Adrenaline - Legends|Adrenaline/Legends]]
@@ -23,6 +38,19 @@ tags:
 - [[Bollen pattern]]
 - [[Bothan stun spore]]
 - [[Carbon-based life form]]
+- [[Category - Anatomy|Category:Anatomy]]
+- [[Category - Biological classifications|Category:Biological classifications]]
+- [[Category - Biological identification|Category:Biological identification]]
+- [[Category - Biological phenomena|Category:Biological phenomena]]
+- [[Category - Biology subfields|Category:Biology subfields]]
+- [[Category - Biotechnology|Category:Biotechnology]]
+- [[Category - Diseases and maladies|Category:Diseases and maladies]]
+- [[Category - Hormones|Category:Hormones]]
+- [[Category - Medicine|Category:Medicine]]
+- [[Category - Memory|Category:Memory]]
+- [[Category - Organisms of undefined sentience|Category:Organisms of undefined sentience]]
+- [[Category - Reproduction|Category:Reproduction]]
+- [[Category - Species|Category:Species]]
 - [[Chitin]]
 - [[Chitin - Legends|Chitin/Legends]]
 - [[Chroma-wing]]

@@ -1,20 +1,44 @@
 ---
 title: "Category:Individuals with unspecified pronouns"
+aliases:
+  - "Category:Individuals with unspecified pronouns"
+source: "https://starwars.fandom.com/wiki/Category:Individuals_with_unspecified_pronouns"
+revision: 12094500
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by pronouns]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category contains individuals with unspecified pronouns.
 
-# Individuals with unspecified pronouns
+Related categories:
+
+- [[Category - Individuals by gender|Category:Individuals by gender]]
+  - [[Category - Females|Category:Females]]
+  - [[Category - Genderless individuals|Category:Genderless individuals]]
+  - [[Category - Males|Category:Males]]
+  - [[Category - Non-binary individuals|Category:Non-binary individuals]]
+  - [[Category - Trans individuals|Category:Trans individuals]]
+  - [[Category - Individuals of unidentified gender|Category:Individuals of unidentified gender]]
+  - [[Category - Individuals of unspecified gender|Category:Individuals of unspecified gender]]
+
+\
+
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Zamirleri_belirtilmemi%C5%9F_bireyler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,784)
+## Pages in this category (6,814)
 
 - [['Avenger'|"Avenger"]]
 - [['Blackout'|"Blackout"]]
 - [['Breach'|"Breach"]]
 - [['Chaser'|"Chaser"]]
+- [['Dark Curse'|"Dark Curse"]]
 - [['Dread'|"Dread"]]
 - [['Grudge'|"Grudge"]]
 - [['Longshot'|"Longshot"]]
@@ -229,6 +253,7 @@ tags:
 - [[Anta]]
 - [[Anti]]
 - [[Antilles (sniper)]]
+- [[Anto Kreegyr's lover]]
 - [[Anton Markox]]
 - [[Anula]]
 - [[Anvil Leader (pilot)]]
@@ -724,6 +749,7 @@ tags:
 - [[Castor]]
 - [[Casual Retort]]
 - [[Cat Miin]]
+- [[Category - Droids with unspecified pronouns|Category:Droids with unspecified pronouns]]
 - [[Catta Dionize]]
 - [[Cav]]
 - [[Caviness Thorn]]
@@ -867,6 +893,7 @@ tags:
 - [[Cordé's sister]]
 - [[Corellian Surprise]]
 - [[Corla Metonae]]
+- [[Cormen A'Lanti]]
 - [[Corrin]]
 - [[Corvis]]
 - [[Cost Niktur's father]]
@@ -1007,9 +1034,5 @@ tags:
 - [[Darth Tenebrous's Sith Master]]
 - [[Darth Tigran]]
 - [[Darth VaGhal]]
-- [[Darth Victun]]
-- [[Darth Wrend]]
-- [[Darth Zannah]]
-- [[Darvel]]
 
-*…and 5,784 more — see this note's backlinks.*
+*…and 5,814 more — see this note's backlinks.*

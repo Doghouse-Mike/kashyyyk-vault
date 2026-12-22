@@ -1,11 +1,18 @@
 ---
 title: "Category:V-19 Torrent starfighters"
+aliases:
+  - "Category:V-19 Torrent starfighters"
+source: "https://starwars.fandom.com/wiki/Category:V-19_Torrent_starfighters"
+revision: 14085243
+archived: 2026-12-22
+categories:
+  - "[[Category - Slayn & Korpil products]]"
+  - "[[Category - Starfighters]]"
+kind: "Starships"
+ship_class: "Starfighters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# V-19 Torrent starfighters
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

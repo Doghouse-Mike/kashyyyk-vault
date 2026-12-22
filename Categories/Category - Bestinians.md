@@ -1,11 +1,17 @@
 ---
 title: "Category:Bestinians"
+aliases:
+  - "Category:Bestinians"
+source: "https://starwars.fandom.com/wiki/Category:Bestinians"
+revision: 10419056
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bestinians
+This category is for the natives of [[Bestine IV - Legends|Bestine IV]] or part of the [[Bestine system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

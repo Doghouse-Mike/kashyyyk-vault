@@ -3,8 +3,8 @@ title: "The Mystery of the Rebellious Robot"
 aliases:
   - "Star Wars: The Mystery of the Rebellious Robot"
 source: "https://starwars.fandom.com/wiki/The_Mystery_of_the_Rebellious_Robot"
-revision: 15791123
-archived: 2026-12-03
+revision: 15892043
+archived: 2026-12-21
 categories:
   - "[[Category - 1979 releases]]"
   - "[[Category - Legends Young Readers]]"
@@ -68,6 +68,11 @@ Locations
 | - [[Tatooine - Legends\|Tatooine]] |
 | --- |
 
+Organizations and titles
+
+| - [[Captain - Legends\|Captain]] |
+| --- |
+
 Sentient species
 
 | - [[Human - Legends\|Human]] - [[Jawa - Legends\|Jawa]] - [[Wookiee - Legends\|Wookiee]] |
@@ -78,9 +83,14 @@ Vehicles and vessels
 | - [[Millennium Falcon - Legends\|*Millennium Falcon*]] - [[T-65 X-wing starfighter - Legends\|T-65 X-wing starfighter]] |
 | --- |
 
+Weapons and technology
+
+| - [[Super-vaporator]] (First appearance) |
+| --- |
+
 Miscellanea
 
-| - [[The Force - Legends\|The Force]] - [[Oil - Legends\|Oil]] - [[Planetary Poker]] (First appearance) - [[Super-vaporator]] (First appearance) |
+| - [[The Force - Legends\|The Force]] - [[Oil - Legends\|Oil]] - [[Planetary Poker]] (First appearance) |
 | --- |
 
 ## Sources

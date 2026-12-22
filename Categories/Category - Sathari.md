@@ -1,11 +1,17 @@
 ---
 title: "Category:Sathari"
+aliases:
+  - "Category:Sathari"
+source: "https://starwars.fandom.com/wiki/Category:Sathari"
+revision: 9615193
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sathari
+This category is for [[Sathari - Legends|Sathari]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,22 @@
 ---
 title: "Category:Yarrum locations"
+aliases:
+  - "Category:Yarrum locations"
+source: "https://starwars.fandom.com/wiki/Category:Yarrum_locations"
+revision: 15136018
+archived: 2026-12-22
+categories:
+  - "[[Category - Bri'ahl sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For locations on [[Yarrum]].
 
-# Yarrum locations
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yarrum_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

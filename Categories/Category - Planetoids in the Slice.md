@@ -1,11 +1,18 @@
 ---
 title: "Category:Planetoids in the Slice"
+aliases:
+  - "Category:Planetoids in the Slice"
+source: "https://starwars.fandom.com/wiki/Category:Planetoids_in_the_Slice"
+revision: 14925517
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Slice]]"
+  - "[[Category - Planetoids by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Planetoids in the Slice
+This category is for [[Planetoid|planetoids]] located in [[The Slice|the Slice]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

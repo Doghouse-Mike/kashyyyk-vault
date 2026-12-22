@@ -1,8 +1,8 @@
 ---
 title: "Strix (Sith Empire)"
 source: "https://starwars.fandom.com/wiki/Strix_(Sith_Empire)"
-revision: 15210899
-archived: 2026-12-03
+revision: 15906462
+archived: 2026-12-21
 categories:
   - "[[Category - Dread Executioners]]"
   - "[[Category - Imperial Army officers of the Sith Empire]]"

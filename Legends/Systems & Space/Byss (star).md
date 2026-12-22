@@ -1,8 +1,8 @@
 ---
 title: "Byss (star)"
 source: "https://starwars.fandom.com/wiki/Byss_(star)"
-revision: 15759932
-archived: 2026-12-02
+revision: 15890127
+archived: 2026-12-21
 categories:
   - "[[Category - Abyss system locations]]"
   - "[[Category - Binary stars]]"
@@ -42,7 +42,7 @@ The planet Byss had a hot and arid climate with unbearable temperatures that rea
 
 - *[[Galaxy Guide 4 - Alien Races|Galaxy Guide 4: Alien Races]]*
 - [[Galaxy Guide 4 - Alien Races (Second Edition)|*Galaxy Guide 4: Alien Races*, Second Edition]]
-- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]]
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]]
 - *[[The Essential Atlas]]*
 
 ## Notes and references

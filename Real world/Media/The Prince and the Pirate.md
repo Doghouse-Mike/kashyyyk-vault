@@ -3,8 +3,8 @@ title: "The Prince and the Pirate"
 aliases:
   - "The Prince And The Pirate"
 source: "https://starwars.fandom.com/wiki/The_Prince_and_the_Pirate"
-revision: 15542302
-archived: 2026-12-03
+revision: 15886401
+archived: 2026-12-21
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Canon media]]"
@@ -169,7 +169,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Cane]] - [[Clothing]]   - [[Robe]]     - [[Jedi apparel\|Jedi robes]] - [[Dedication plaque]] (First appearance) - [[The Force]] - [[Force-sensitive]] - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]]     - "[[For Light and Life]]"   - [[Gamorrean (language)\|Gamorrean language]]   - [[Writing]]     - [[Aurebesh]]   - [[Poobian]] - [[Plasma]] |
+| - [[Cane]] - [[Clothing]]   - [[Robe]]     - [[Jedi apparel\|Jedi robes]] - [[Dedication plaque]] (First appearance) - [[The Force]] - [[Force-sensitive]] - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]]     - "[[For Light and Life]]"     - "[[Thank the Force]]"   - [[Gamorrean (language)\|Gamorrean language]]   - [[Writing]]     - [[Aurebesh]]   - [[Poobian]] - [[Plasma]] |
 | --- |
 
 ## Notes and references

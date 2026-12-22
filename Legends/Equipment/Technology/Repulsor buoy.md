@@ -1,8 +1,8 @@
 ---
 title: "Repulsor buoy"
 source: "https://starwars.fandom.com/wiki/Repulsor_buoy"
-revision: 13891911
-archived: 2026-12-03
+revision: 15896547
+archived: 2026-12-21
 categories:
   - "[[Category - Buoys]]"
   - "[[Category - Legends articles]]"
@@ -16,7 +16,7 @@ tags:
 
 ## Appearances
 
-- "[[A Day at the Races]]" — *[[Dark Force Rising Sourcebook]]* (reprinted in *[[The Thrawn Trilogy Sourcebook]]*)
+- "[[A Day at the Races]]" — *[[Dark Force Rising Sourcebook]]* (reprinted in *[[The Thrawn Trilogy Sourcebook]]*) (First mentioned)
 
 ## Sources
 

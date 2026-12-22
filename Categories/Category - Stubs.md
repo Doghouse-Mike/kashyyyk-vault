@@ -1,15 +1,29 @@
 ---
 title: "Category:Stubs"
+aliases:
+  - "Category:Stubs"
+source: "https://starwars.fandom.com/wiki/Category:Stubs"
+revision: 15520344
+archived: 2026-12-22
+categories:
+  - "[[Category - Auto-generated category roots]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **stub articles**. You can help [[Wookieepedia]] by expanding them.
 
-# Stubs
+To add an article to this category, please read Wookieepedia:Stub.
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Esbozos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:%C3%89bauches)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%94%E1%83%A1%E1%83%99%E1%83%98%E1%83%96%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:K%C4%B1sa)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,158)
+## Pages in this category (6,242)
 
 - [['Carrion eaters'|"Carrion eaters"]]
 - [['Feng'aa chicken'|"Feng'aa chicken"]]
@@ -157,6 +171,7 @@ tags:
 - [[Aldhani crystal belt]]
 - [[Aldraig underground]]
 - [[Aleena monarchy]]
+- [[Alemawa'ran's resistance]]
 - [[Algara Board of Off-Worlder Affairs]]
 - [[Algoraspice cologne]]
 - [[Alkasaners Tribe]]
@@ -238,6 +253,7 @@ tags:
 - [[Ann Morrow Johnson]]
 - [[Anna Inkyung Lee]]
 - [[Anno Tribe]]
+- [[Anointing (Brotherhood of Darkness)]]
 - [[Another Idiot's Array 2]]
 - [[Ansata hair stick - Legends|Ansata hair stick/Legends]]
 - [[Ansata pattern]]
@@ -750,6 +766,7 @@ tags:
 - [[Brander Lawson's squad]]
 - [[Brandon Kenney]]
 - [[Brass]]
+- [[Bravis Sith Lightsaber Crystal]]
 - [[Bravo Two]]
 - [[Brayan elders]]
 - [[Brazanite]]
@@ -884,6 +901,57 @@ tags:
 - [[Castaways (The Island)]]
 - [[Castilon asteroid field]]
 - [[Castle Creep]]
+- [[Category - Aliases, nicknames, and pseudonyms stubs|Category:Aliases, nicknames, and pseudonyms stubs]]
+- [[Category - Asteroid stubs|Category:Asteroid stubs]]
+- [[Category - Battle stubs|Category:Battle stubs]]
+- [[Category - Character stubs|Category:Character stubs]]
+- [[Category - Chiss stubs|Category:Chiss stubs]]
+- [[Category - City stubs|Category:City stubs]]
+- [[Category - Clothing stubs|Category:Clothing stubs]]
+- [[Category - Comet stubs|Category:Comet stubs]]
+- [[Category - Company stubs|Category:Company stubs]]
+- [[Category - Creature stubs|Category:Creature stubs]]
+- [[Category - Deity stubs|Category:Deity stubs]]
+- [[Category - Droid stubs|Category:Droid stubs]]
+- [[Category - Education stubs|Category:Education stubs]]
+- [[Category - Event stubs|Category:Event stubs]]
+- [[Category - Family stubs|Category:Family stubs]]
+- [[Category - Food and beverage stubs|Category:Food and beverage stubs]]
+- [[Category - Force stubs|Category:Force stubs]]
+- [[Category - Galactic Empire stubs|Category:Galactic Empire stubs]]
+- [[Category - Galactic Republic stubs|Category:Galactic Republic stubs]]
+- [[Category - General location stubs|Category:General location stubs]]
+- [[Category - Language stubs|Category:Language stubs]]
+- [[Category - Mandalorian stubs|Category:Mandalorian stubs]]
+- [[Category - Media stubs|Category:Media stubs]]
+- [[Category - Military stubs|Category:Military stubs]]
+- [[Category - Mission stubs|Category:Mission stubs]]
+- [[Category - Moon stubs|Category:Moon stubs]]
+- [[Category - Music stubs|Category:Music stubs]]
+- [[Category - Nature stubs|Category:Nature stubs]]
+- [[Category - Nebula stubs|Category:Nebula stubs]]
+- [[Category - New Republic stubs|Category:New Republic stubs]]
+- [[Category - Nihil stubs|Category:Nihil stubs]]
+- [[Category - Planet stubs|Category:Planet stubs]]
+- [[Category - Plant stubs|Category:Plant stubs]]
+- [[Category - Races and species stubs|Category:Races and species stubs]]
+- [[Category - Real-world stubs|Category:Real-world stubs]]
+- [[Category - Rebel Alliance stubs|Category:Rebel Alliance stubs]]
+- [[Category - Route stubs|Category:Route stubs]]
+- [[Category - Science stubs|Category:Science stubs]]
+- [[Category - Sector stubs|Category:Sector stubs]]
+- [[Category - Ship stubs|Category:Ship stubs]]
+- [[Category - Soldier stubs|Category:Soldier stubs]]
+- [[Category - Space station stubs|Category:Space station stubs]]
+- [[Category - Star stubs|Category:Star stubs]]
+- [[Category - Structure stubs|Category:Structure stubs]]
+- [[Category - Stub templates|Category:Stub templates]]
+- [[Category - Stubs by media of origin|Category:Stubs by media of origin]]
+- [[Category - Substance stubs|Category:Substance stubs]]
+- [[Category - System stubs|Category:System stubs]]
+- [[Category - Technology stubs|Category:Technology stubs]]
+- [[Category - Vehicle stubs|Category:Vehicle stubs]]
+- [[Category - Weapon stubs|Category:Weapon stubs]]
 - [[Cathor Fever]]
 - [[Cato Neimoidian government]]
 - [[Cauldron]]
@@ -957,59 +1025,5 @@ tags:
 - [[Chief Aide - Legends|Chief Aide/Legends]]
 - [[Chief Architect]]
 - [[Chief Architect - Legends|Chief Architect/Legends]]
-- [[Chief archivist]]
-- [[Chief communications officer]]
-- [[Chief Editor Droid]]
-- [[Chief engineer - Legends|Chief engineer/Legends]]
-- [[Chief Executive Officer]]
-- [[Chief Executive Officer - Legends|Chief Executive Officer/Legends]]
-- [[Chief financial officer]]
-- [[Chief gunnery officer]]
-- [[Chief Inspector]]
-- [[Chief Librarian]]
-- [[Chief Magistrate]]
-- [[Chief Medic]]
-- [[Chief medical officer]]
-- [[Chief Medical Scientist]]
-- [[Chief of Medical Operations]]
-- [[Chief of Security]]
-- [[Chief of Staff]]
-- [[Chief Operating Officer]]
-- [[Chief Protector]]
-- [[Chief Scientist]]
-- [[Chief steward]]
-- [[Chief Surgeon]]
-- [[Chief - Legends|Chief/Legends]]
-- [[Chigg's fruit stall (Tenoo)]]
-- [[Chigg's fruit stall (Yarrum)]]
-- [[Children of the Open Hand]]
-- [[Chin-bret]]
-- [[Chirgotta]]
-- [[Chiss family hostage]]
-- [[Chiss—Urchiv-ki treaty]]
-- [[Chlorine]]
-- [[Chlorophyll]]
-- [[Cho mai]]
-- [[Cho mok]]
-- [[Choal]]
-- [[Choobies]]
-- [[Choobies - Legends|Choobies/Legends]]
-- [[Chopstick]]
-- [[Chordwool]]
-- [[Chorran shipjacker]]
-- [[Chorssk's organization]]
-- [[Christiaan Jones]]
-- [[Christine Adams]]
-- [[Christophsis oligarchy]]
-- [[Chroma-wing]]
-- [[Chromarimba]]
-- [[Chromium chip]]
-- [[Chromostring]]
-- [[Chronicles of the Jedi]]
-- [[Chrysalis]]
-- [[Chuba fungus]]
-- [[Chubbit resistance]]
-- [[Chunah]]
-- [[Churnis sector]]
 
-*…and 5,158 more — see this note's backlinks.*
+*…and 5,242 more — see this note's backlinks.*

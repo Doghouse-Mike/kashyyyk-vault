@@ -1,11 +1,16 @@
 ---
 title: "Category:Watith culture"
+aliases:
+  - "Category:Watith culture"
+source: "https://starwars.fandom.com/wiki/Category:Watith_culture"
+revision: 11581178
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Watith culture
+This category is for the culture of the [[Watith]] [[Sentience|sentient]] [[Species|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

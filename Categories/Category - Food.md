@@ -1,15 +1,37 @@
 ---
 title: "Category:Food"
+aliases:
+  - "Category:Food"
+source: "https://starwars.fandom.com/wiki/Category:Food"
+revision: 13660745
+archived: 2026-12-21
+categories:
+  - "[[Category - Consumables]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Food is categorized in several ways:
 
-# Food
+1. By culture — here, food is organized by the species or culture who created the food or dish;
+2. By ingredient — here, food is organized by its constituent parts: bean, fungi, fruit, vegetable, meat, etc;
+3. By type — here, food is organized by its preparation or meal: breakfast and dessert, breads, dairy products, pastries, sauces, spreads, etc;
+4. By food creature — here, creatures that are used for food are placed;
+
+This is a parent category. Please try to place foods within the correct sub-category if possible. Ideally, food could be categorized by each of the first three: culture, ingredient *and* type.
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Lebensmittel)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Comida)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%99%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Eten)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E6%96%99%E7%90%86)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yiyecekler)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%87%D0%B6%D0%B0)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (312)
+## Pages in this category (325)
 
 - [[Arena Treats]]
 - [[Baked dru'un slices in fish sauce]]
@@ -25,6 +47,7 @@ tags:
 - [[Bhudde]]
 - [[Big Hutt]]
 - [[Biscuit - Legends|Biscuit/Legends]]
+- [[Bloodfruit brine]]
 - [[Blue milk pancake]]
 - [[Blue Puff Cube]]
 - [[Blue sprout]]
@@ -48,6 +71,16 @@ tags:
 - [[Cardogian honey]]
 - [[Casserole]]
 - [[Casserole - Legends|Casserole/Legends]]
+- [[Category - Food at Dex's Diner|Category:Food at Dex's Diner]]
+- [[Category - Food by culture|Category:Food by culture]]
+- [[Category - Food by ingredient|Category:Food by ingredient]]
+- [[Category - Food by type|Category:Food by type]]
+- [[Category - Food creatures|Category:Food creatures]]
+- [[Category - Food in Black Spire Outpost|Category:Food in Black Spire Outpost]]
+- [[Category - Food on the Halcyon|Category:Food on the Halcyon]]
+- [[Category - The Life Day Cookbook recipes|Category:The Life Day Cookbook recipes]]
+- [[Category - The Official Black Spire Outpost Cookbook recipes|Category:The Official Black Spire Outpost Cookbook recipes]]
+- [[Category - The Ultimate Cookbook recipes|Category:The Ultimate Cookbook recipes]]
 - [[Caviar]]
 - [[Channelfish sandwich]]
 - [[Charhound treat]]
@@ -65,6 +98,7 @@ tags:
 - [[Corn-cluster]]
 - [[Crab rotoven]]
 - [[Cracker]]
+- [[Cracker - Legends|Cracker/Legends]]
 - [[Cream of womprat]]
 - [[Crelnut]]
 - [[Crimplecress slice]]
@@ -155,6 +189,7 @@ tags:
 - [[Insta-Meal]]
 - [[Iodized Ghaant Roast]]
 - [[Ishi Tib-cracked coconut]]
+- [[Jellied Panna frog]]
 - [[Jelly - Legends|Jelly/Legends]]
 - [[Jogan puff]]
 - [[Jorgan]]

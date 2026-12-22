@@ -4,8 +4,8 @@ aliases:
   - "Mandalore Plot"
   - "Mandalorian Plot"
 source: "https://starwars.fandom.com/wiki/The_Mandalore_Plot"
-revision: 15751591
-archived: 2026-12-03
+revision: 15904596
+archived: 2026-12-21
 categories:
   - "[[Category - 2010 releases]]"
   - "[[Category - Canon media]]"
@@ -158,12 +158,12 @@ Droid models
 
 Canon droids
 
-| - [[Astromech droid]]   - [[R-series]]     - [[R4 astromech droid]]       - [[R4-P Astromech]] - [[Power droid]]   - [[PLNK-series power droid]] - [[Protocol droid]] (In flashback(s))   - [[3PO-series protocol droid]] (In flashback(s)) |
+| - [[Astromech droid]]   - [[R-series]]     - [[R4-series astromech droid\|R4 astromech droid]]       - [[R4-P Astromech]] - [[Power droid]]   - [[PLNK-series power droid]] - [[Protocol droid]] (In flashback(s))   - [[3PO-series protocol droid]] (In flashback(s)) |
 | --- |
 
 Legends droids
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R4 astromech droid - Legends\|R4 astromech droid]]       - [[R4-P astromech droid\|R4-P]] - [[Power droid - Legends\|Power droid]]   - [[PLNK-series power droid - Legends\|PLNK-series power droid]] - [[Protocol droid - Legends\|Protocol droid]] (In flashback(s))   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] (In flashback(s)) |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R4-series astromech droid - Legends\|R4 astromech droid]]       - [[R4-P astromech droid\|R4-P]] - [[Power droid - Legends\|Power droid]]   - [[PLNK-series power droid - Legends\|PLNK-series power droid]] - [[Protocol droid - Legends\|Protocol droid]] (In flashback(s))   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] (In flashback(s)) |
 | --- |
 
 Events
@@ -247,7 +247,7 @@ Canon miscellanea
 
 Legends miscellanea
 
-| - [[Aurebesh - Legends\|Aurebesh]] - [[Bio-cube - Legends\|Bio-cube]] (First appearance) - [[Concordian]] - [[Death - Legends\|Death]] - [[The Force - Legends\|The Force]]   - [[Force jump - Legends\|Force jump]]   - [[Meditation - Legends\|Meditation]] (Mentioned only)   - [[Telekinesis - Legends\|Telekinesis]] - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] - [[Handshake]] - [[Jaig eyes (2)\|Jaig eyes]] - [[Kama - Legends\|Kama]] - [[Mandalorian mural - Legends\|Mandalorian mural]] (First appearance) - [[Mandalorian (writing system) - Legends\|Mandalorian (writing system)]] - [[Mining - Legends\|Mining]] - [[Pauldron - Legends\|Pauldron]] |
+| - [[Aurebesh - Legends\|Aurebesh]] - [[Bio-cube - Legends\|Bio-cube]] (First appearance) - [[Clothing - Legends\|Clothing]]   - [[Hat - Legends\|Hat]]     - [[Kuati turban]] (In flashback(s)) - [[Concordian]] - [[Death - Legends\|Death]] - [[The Force - Legends\|The Force]]   - [[Force jump - Legends\|Force jump]]   - [[Meditation - Legends\|Meditation]] (Mentioned only)   - [[Telekinesis - Legends\|Telekinesis]] - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] - [[Handshake]] - [[Jaig eyes (2)\|Jaig eyes]] - [[Kama - Legends\|Kama]] - [[Mandalorian mural - Legends\|Mandalorian mural]] (First appearance) - [[Mandalorian (writing system) - Legends\|Mandalorian (writing system)]] - [[Mining - Legends\|Mining]] - [[Pauldron - Legends\|Pauldron]] |
 | --- |
 
 ## Sources

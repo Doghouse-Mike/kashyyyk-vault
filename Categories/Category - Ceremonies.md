@@ -1,18 +1,31 @@
 ---
 title: "Category:Ceremonies"
+aliases:
+  - "Category:Ceremonies"
+source: "https://starwars.fandom.com/wiki/Category:Ceremonies"
+revision: 12394842
+archived: 2026-12-21
+categories:
+  - "[[Category - Cultural events]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for ceremonies.
 
-# Ceremonies
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Ceremonias)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AA%E1%83%94%E1%83%A0%E1%83%94%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:T%C3%B6renler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (130)
+## Pages in this category (137)
 
 - [[Ailon Military Ceremonies]]
 - [[Annual CorSec Awards Ball]]
+- [[Anointing (Brotherhood of Darkness)]]
 - [[Atiang]]
 - [[Atiang - Legends|Atiang/Legends]]
 - [[Bail Organa statue-dedication ceremony]]
@@ -26,6 +39,12 @@ tags:
 - [[Blood Hunt - Legends|Blood Hunt/Legends]]
 - [[Blooding]]
 - [[Bloodrite]]
+- [[Category - Anniversary celebrations|Category:Anniversary celebrations]]
+- [[Category - Coronations|Category:Coronations]]
+- [[Category - Crowning Convocations|Category:Crowning Convocations]]
+- [[Category - Funerals|Category:Funerals]]
+- [[Category - Jedi ceremonies|Category:Jedi ceremonies]]
+- [[Category - Weddings|Category:Weddings]]
 - [[Celebration marking the eradication of the Jedi Order]]
 - [[Celebration on Serenno]]
 - [[Ceremonial Mushroom Cutting]]

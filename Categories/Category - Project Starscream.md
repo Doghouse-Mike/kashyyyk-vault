@@ -1,11 +1,17 @@
 ---
 title: "Category:Project Starscream"
+aliases:
+  - "Category:Project Starscream"
+source: "https://starwars.fandom.com/wiki/Category:Project_Starscream"
+revision: 12156791
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Empire projects and operations]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Project Starscream
+Category of [[Project Starscream]] locations, individuals and creations.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Jedi convocations"
+aliases:
+  - "Category:Jedi convocations"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_convocations"
+revision: 12001039
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi ceremonies]]"
+  - "[[Category - Meetings]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jedi convocations
+This category is for [[Jedi Convocation|Jedi convocations]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

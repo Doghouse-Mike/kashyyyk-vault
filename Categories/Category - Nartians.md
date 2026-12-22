@@ -1,11 +1,17 @@
 ---
 title: "Category:Nartians"
+aliases:
+  - "Category:Nartians"
+source: "https://starwars.fandom.com/wiki/Category:Nartians"
+revision: 7683752
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nartians
+This category is for [[Nartian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

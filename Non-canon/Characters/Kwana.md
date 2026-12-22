@@ -3,8 +3,8 @@ title: "Kwana"
 aliases:
   - "Kawana"
 source: "https://starwars.fandom.com/wiki/Kwana"
-revision: 15869058
-archived: 2026-12-02
+revision: 15885596
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with unspecified pronouns]]"
@@ -33,6 +33,7 @@ tags:
 > | Skin color | Fair[^A-Hidden-Weapon-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Juro's army]][^A-Hidden-Weapon-1]<br>• [[New Jedi Order (Hy Izlan)\|New Jedi Order]][^TNJ-E--2] |
+> | Masters | [[Reno Tsutara]] |
 
 > "*From the looks of things, this Kwana is quite popular.*"
 >

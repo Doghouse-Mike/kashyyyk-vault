@@ -3,8 +3,8 @@ title: "Plasma Refinery Complex"
 aliases:
   - "Theed power generator"
 source: "https://starwars.fandom.com/wiki/Plasma_Refinery_Complex"
-revision: 15783696
-archived: 2026-12-02
+revision: 15902718
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Plasma mining technology]]"

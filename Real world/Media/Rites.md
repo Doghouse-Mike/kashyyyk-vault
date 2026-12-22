@@ -1,8 +1,8 @@
 ---
 title: "Rites"
 source: "https://starwars.fandom.com/wiki/Rites"
-revision: 15580994
-archived: 2026-12-03
+revision: 15893756
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -115,7 +115,7 @@ Miscellanea
 
 [^Announcement-1]: [*Star Wars: From a Certain Point of View* Anthology Book Celebrates 40 Years of A Galaxy Far, Far Away](https://www.starwars.com/news/star-wars-from-a-certain-point-of-view-anthology-book-celebrates-40-years-of-a-galaxy-far-far-away) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200220162045/https://www.starwars.com/news/star-wars-from-a-certain-point-of-view-anthology-book-celebrates-40-years-of-a-galaxy-far-far-away))
 [^FACPOV-2]: "**Rites**" — *[[From a Certain Point of View]]*
-[^Faraway-Press-Kenobi-3]: [The Story Behind the Stories - Star Wars: Kenobi](https://www.farawaypress.com/fiction/starwarskenobi) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20220705213519/https://www.farawaypress.com/fiction/starwarskenobi))
+[^Faraway-Press-Kenobi-3]: [The Story Behind the Stories - Star Wars: Kenobi](https://www.farawaypress.com/fiction/starwarskenobi) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20220705213519/https://www.farawaypress.com/fiction/starwarskenobi))
 
 In other languages
 

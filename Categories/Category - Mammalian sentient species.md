@@ -1,15 +1,27 @@
 ---
 title: "Category:Mammalian sentient species"
+aliases:
+  - "Category:Mammalian sentient species"
+source: "https://starwars.fandom.com/wiki/Category:Mammalian_sentient_species"
+revision: 14477103
+archived: 2026-12-22
+categories:
+  - "[[Category - Sentient species by biology]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for mammalian sentient species.
 
-# Mammalian sentient species
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Especies_inteligentes_mam%C3%ADferas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AB%E1%83%A3%E1%83%AB%E1%83%A3%E1%83%9B%E1%83%AC%E1%83%9D%E1%83%95%E1%83%90%E1%83%A0%E1%83%98_%E1%83%92%E1%83%9D%E1%83%9C%E1%83%98%E1%83%94%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Memeli_duyarl%C4%B1_t%C3%BCrler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (165)
+## Pages in this category (172)
 
 - [[Abednedo]]
 - [[Abyssin - Legends|Abyssin/Legends]]
@@ -43,6 +55,13 @@ tags:
 - [[Caarite]]
 - [[Caridan (species)]]
 - [[Carosite]]
+- [[Category - Canine sentient species|Category:Canine sentient species]]
+- [[Category - Cetacean sentient species|Category:Cetacean sentient species]]
+- [[Category - Equine sentient species|Category:Equine sentient species]]
+- [[Category - Feline sentient species|Category:Feline sentient species]]
+- [[Category - Primate sentient species|Category:Primate sentient species]]
+- [[Category - Rodent sentient species|Category:Rodent sentient species]]
+- [[Category - Ungulate sentient species|Category:Ungulate sentient species]]
 - [[Cerean]]
 - [[Cerean - Legends|Cerean/Legends]]
 - [[Chortose (species) - Legends|Chortose (species)/Legends]]

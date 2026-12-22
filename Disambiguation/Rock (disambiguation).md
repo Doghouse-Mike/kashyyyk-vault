@@ -3,8 +3,8 @@ title: "Rock (disambiguation)"
 aliases:
   - "Rock"
 source: "https://starwars.fandom.com/wiki/Rock_(disambiguation)"
-revision: 15262531
-archived: 2026-12-03
+revision: 15890363
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -95,6 +95,10 @@ Media:
 
 - [[Baka rock]], a type of [[Music - Legends|music]] popular with [[Gamorrean - Legends|Gamorreans]].
 - [[Jedi Rocks - Legends|Jedi Rocks]], a [[Jizz - Legends|jizz]] song performed by the [[Max Rebo Band - Legends|Max Rebo Band]].
+
+Out-of-universe:
+
+- [[Dwayne Johnson]], also known by his wrestling moniker of "The Rock."
 
 ---
 

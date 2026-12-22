@@ -1,15 +1,23 @@
 ---
 title: "Category:Ciutric sector locations"
+aliases:
+  - "Category:Ciutric sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Ciutric_sector_locations"
+revision: 14901798
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - New Territories locations]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ciutric sector locations
+Locations in the [[Ciutric sector - Legends|Ciutric sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (32)
+## Pages in this category (34)
 
 - [[Ammon IV]]
 - [[Ammon system]]
@@ -17,6 +25,8 @@ tags:
 - [[Binquaros]]
 - [[Binquaros system]]
 - [[Binquaros system - Legends|Binquaros system/Legends]]
+- [[Category - Ciutric IV locations|Category:Ciutric IV locations]]
+- [[Category - Corvis Minor system locations|Category:Corvis Minor system locations]]
 - [[Ciutric IV]]
 - [[Ciutric system]]
 - [[Ciutric system - Legends|Ciutric system/Legends]]

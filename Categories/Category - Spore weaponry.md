@@ -1,11 +1,16 @@
 ---
 title: "Category:Spore weaponry"
+aliases:
+  - "Category:Spore weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Spore_weaponry"
+revision: 4712845
+archived: 2026-12-22
+categories:
+  - "[[Category - Biological weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Spore weaponry
+Weapons that use spores.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

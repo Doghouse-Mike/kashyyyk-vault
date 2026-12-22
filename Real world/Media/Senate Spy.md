@@ -1,8 +1,8 @@
 ---
 title: "Senate Spy"
 source: "https://starwars.fandom.com/wiki/Senate_Spy"
-revision: 15641607
-archived: 2026-12-03
+revision: 15904593
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Canon media]]"
@@ -224,7 +224,7 @@ Canon miscellanea
 
 Legends miscellanea
 
-| - [[Antidote - Legends\|Antidote]]   - [[Manax-root poison antidote]] (First appearance) - [[Aurebesh - Legends\|Aurebesh]] - [[Geonosis droid factories - Legends\|Droid factory]] (Appears in hologram) - [[Eye patch - Legends\|Eye patch]] - [[Five-blossom bread - Legends\|Five-blossom bread]] (First mentioned) - [[The Force - Legends\|The Force]]   - [[Telekinesis - Legends\|Telekinesis]] - [[Geonosian (language) - Legends\|Geonosian]] - [[Heart - Legends\|Heart]] (Mentioned only) - [[HoloNet - Legends\|HoloNet]] (Mentioned only) - [[Manax-root poison]] (First appearance) - [[Sushi - Legends\|Sushi]] (First appearance) - [[Time - Legends\|Time]]   - [[Click - Legends\|Click]] (First mentioned) - [[Water - Legends\|Water]] |
+| - [[Antidote - Legends\|Antidote]]   - [[Manax-root poison antidote]] (First appearance) - [[Aurebesh - Legends\|Aurebesh]] - [[Clothing - Legends\|Clothing]]   - [[Eye patch - Legends\|Eye patch]]   - [[Hat - Legends\|Hat]]     - [[Kuati turban]] - [[Geonosis droid factories - Legends\|Droid factory]] (Appears in hologram) - [[Five-blossom bread - Legends\|Five-blossom bread]] (First mentioned) - [[The Force - Legends\|The Force]]   - [[Telekinesis - Legends\|Telekinesis]] - [[Geonosian (language) - Legends\|Geonosian]] - [[Heart - Legends\|Heart]] (Mentioned only) - [[HoloNet - Legends\|HoloNet]] (Mentioned only) - [[Manax-root poison]] (First appearance) - [[Sushi - Legends\|Sushi]] (First appearance) - [[Time - Legends\|Time]]   - [[Click - Legends\|Click]] (First mentioned) - [[Water - Legends\|Water]] |
 | --- |
 
 ## Sources

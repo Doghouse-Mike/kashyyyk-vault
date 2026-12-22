@@ -1,11 +1,16 @@
 ---
 title: "Category:Thalaxxian products"
+aliases:
+  - "Category:Thalaxxian products"
+source: "https://starwars.fandom.com/wiki/Category:Thalaxxian_products"
+revision: 7723027
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thalaxxian products
+For all products manufactured by [[Thalaxxian]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

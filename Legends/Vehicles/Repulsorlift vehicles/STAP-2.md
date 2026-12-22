@@ -1,8 +1,8 @@
 ---
 title: "STAP-2"
 source: "https://starwars.fandom.com/wiki/STAP-2"
-revision: 14995468
-archived: 2026-12-03
+revision: 15888173
+archived: 2026-12-21
 categories:
   - "[[Category - Atmospheric repulsorcraft models]]"
   - "[[Category - Baktoid Armor Workshop products]]"
@@ -83,6 +83,9 @@ A different model of [[Heavy Single Trooper Aerial Platform|Heavy STAP]], more c
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]] (as Heavy STAP)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[State of the Arts]]" — [[Star Wars Gamer 4|*Star Wars Gamer* 4]]

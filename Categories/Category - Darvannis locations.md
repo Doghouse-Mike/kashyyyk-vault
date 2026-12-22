@@ -1,11 +1,17 @@
 ---
 title: "Category:Darvannis locations"
+aliases:
+  - "Category:Darvannis locations"
+source: "https://starwars.fandom.com/wiki/Category:Darvannis_locations"
+revision: 14927749
+archived: 2026-12-21
+categories:
+  - "[[Category - Calaron sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Darvannis locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

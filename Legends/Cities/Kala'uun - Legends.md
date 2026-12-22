@@ -4,8 +4,8 @@ aliases:
   - "Kala'uun/Legends"
   - "Kala'unn"
 source: "https://starwars.fandom.com/wiki/Kala'uun/Legends"
-revision: 15773768
-archived: 2026-12-02
+revision: 15898018
+archived: 2026-12-21
 categories:
   - "[[Category - Capital cities]]"
   - "[[Category - Legends articles]]"
@@ -62,7 +62,7 @@ One hundred thousand [[Twi'lek - Legends|Twi'leks]] lived in Kala'unn during the
 [[Twi'lek - Legends|Twi'lek]] guards prevent strangers from entering Kala'uun clan warrens.
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only) (as Kala'unn)
-- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct)
+- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct) (Mentioned only)
 - [[Republic 66|*Republic* 66]] (Mentioned only)
 - [[X-Wing Rogue Squadron 11|*X-Wing Rogue Squadron* 11]] (First appearance)
 - *[[X-Wing - The Krytos Trap|X-Wing: The Krytos Trap]]* (and [[X-Wing - The Krytos Trap (unabridged audiobook)|unabridged audiobook]])

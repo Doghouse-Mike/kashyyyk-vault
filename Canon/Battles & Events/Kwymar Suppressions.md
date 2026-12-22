@@ -1,11 +1,10 @@
 ---
 title: "Kwymar Suppressions"
 source: "https://starwars.fandom.com/wiki/Kwymar_Suppressions"
-revision: 15529179
-archived: 2026-12-02
+revision: 15886703
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in the Kwymar sector]]"
-  - "[[Category - Campaigns during the Imperial Era]]"
   - "[[Category - Campaigns in the Outer Rim Territories]]"
   - "[[Category - Canon articles]]"
 counterpart: "[[Kwymar Suppressions - Legends]]"
@@ -21,7 +20,7 @@ tags:
 > |---|---|
 > | Place | [[Kwymar sector]][^Smuggler-s-Guide-1] |
 
-The **Kwymar Suppressions** were a series of attacks during the [[Imperial Era|reign]] of the [[Galactic Empire]] that took place somewhere in the [[Kwymar sector]]. The [[Human|human]] [[Mercenary|mercenary]] [[Saponza]] stated he was involved in the events.[^Smuggler-s-Guide-1]
+The **Kwymar Suppressions** were a series of attacks that took place somewhere in the [[Kwymar sector]]. The [[Human|human]] [[Mercenary|mercenary]] [[Saponza]] stated he was involved in the events.[^Smuggler-s-Guide-1]
 
 ## Sources
 

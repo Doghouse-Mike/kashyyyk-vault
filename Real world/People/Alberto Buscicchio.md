@@ -1,8 +1,8 @@
 ---
 title: "Alberto Buscicchio"
 source: "https://starwars.fandom.com/wiki/Alberto_Buscicchio"
-revision: 15861681
-archived: 2026-12-02
+revision: 15894224
+archived: 2026-12-21
 categories:
   - "[[Category - Reference work artists]]"
 kind: "People"
@@ -41,3 +41,7 @@ tags:
 [^Instagram-3]: Alberto Buscicchio ([@albert\_buscio](https://instagram.com/albert_buscio)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/Cr0ZkLEsEYo) on [[May 4]], [[2023]]) ([backup link](https://megalodon.jp/2026-1020-1816-43/https://www.instagram.com:443/p/Cr0ZkLEsEYo))
 [^Chronicles-of-the-Jedi-4]: *[[Star Wars - The High Republic - Chronicles of the Jedi|Star Wars: The High Republic: Chronicles of the Jedi]]*
 [^Edelweiss-5]: [Star Wars: The Secrets of the Clone Troopers](https://www.insighteditions.com/products/star-wars-the-secrets-of-the-clone-troopers) on [[Insight Editions]]' [official website](https://insighteditions.com) ([backup link](https://web.archive.org/web/20250320043103/https://www.insighteditions.com/products/star-wars-the-secrets-of-the-clone-troopers))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Alberto_Buscicchio)

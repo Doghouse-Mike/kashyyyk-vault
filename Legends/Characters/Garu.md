@@ -1,8 +1,8 @@
 ---
 title: "Garu"
 source: "https://starwars.fandom.com/wiki/Garu"
-revision: 15767999
-archived: 2026-12-02
+revision: 15889845
+archived: 2026-12-21
 categories:
   - "[[Category - Humanoids]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -50,7 +50,7 @@ Garu was first mentioned in the [[2001]] [[Star Wars Roleplaying Game|roleplayin
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
-- *[[SkyeWalkers - A Clone Wars Story|SkyeWalkers: A Clone Wars Story]]*
+- *[[SkyeWalkers - A Clone Wars Story|SkyeWalkers: A Clone Wars Story]]* (Mentioned only)
 
 ## Sources
 

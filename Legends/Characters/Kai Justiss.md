@@ -1,8 +1,8 @@
 ---
 title: "Kai Justiss"
 source: "https://starwars.fandom.com/wiki/Kai_Justiss"
-revision: 15875772
-archived: 2026-12-02
+revision: 15890082
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Jedi Generals]]"
@@ -145,6 +145,7 @@ Corroney and Chung would later expand upon the known [[Canon|canonical]] details
    "[[Underworld - A Galaxy of Scum and Villainy|Underworld: A Galaxy of Scum and Villainy]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]] (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Blood Feud!]]" — [[Star Wars Insider 124|*Star Wars Insider* 124]] (reprinted in [[Star Wars Insider Special Edition 2017|Special Edition 2017]])

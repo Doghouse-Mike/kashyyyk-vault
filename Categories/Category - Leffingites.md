@@ -1,11 +1,17 @@
 ---
 title: "Category:Leffingites"
+aliases:
+  - "Category:Leffingites"
+source: "https://starwars.fandom.com/wiki/Category:Leffingites"
+revision: 12009908
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Leffingites
+This category is for [[Leffingite|Leffingites]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

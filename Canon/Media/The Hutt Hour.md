@@ -1,8 +1,8 @@
 ---
 title: "The Hutt Hour"
 source: "https://starwars.fandom.com/wiki/The_Hutt_Hour"
-revision: 11070338
-archived: 2026-12-03
+revision: 15888083
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Media]]"
@@ -20,6 +20,7 @@ The Hutt Hour was first created for [[Star Wars - Galaxy's Edge|*Star Wars*: Gal
 ## Appearances
 
 - [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]] (First appearance)
+- *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]* (Indirect mention only)
 
 ## Notes and references
 

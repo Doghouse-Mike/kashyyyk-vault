@@ -1,11 +1,17 @@
 ---
 title: "Category:PZ protocol droids"
+aliases:
+  - "Category:PZ protocol droids"
+source: "https://starwars.fandom.com/wiki/Category:PZ_protocol_droids"
+revision: 14120474
+archived: 2026-12-22
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - Protocol droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# PZ protocol droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Barons Hed locations"
+aliases:
+  - "Category:Barons Hed locations"
+source: "https://starwars.fandom.com/wiki/Category:Barons_Hed_locations"
+revision: 12808490
+archived: 2026-12-21
+categories:
+  - "[[Category - Sulon locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Barons Hed locations
+This category is for locations in [[Barons Hed]] on [[Sulon - Legends|Sulon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

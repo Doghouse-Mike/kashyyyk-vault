@@ -1,8 +1,8 @@
 ---
 title: "The Rebel Files"
 source: "https://starwars.fandom.com/wiki/The_Rebel_Files"
-revision: 15461891
-archived: 2026-12-03
+revision: 15897714
+archived: 2026-12-21
 categories:
   - "[[Category - Artifacts]]"
   - "[[Category - Canon articles]]"
@@ -41,7 +41,7 @@ tags:
 
 > "*Hendri, I am entrusting you with maintaining a central data repository containing the most sensitive information on the formation of the rebellion and related operations.*"\
 > "*Senator, I'm honored.*"\
-> "*One copy, nonelectronic, to be stored in a code-locked case armed with destructive safegaurds.*"
+> "*One copy, nonelectronic, to be stored in a code-locked case armed with destructive safeguards.*"
 >
 > ―[[Mon Mothma]] and Hendri Underholt
 >

@@ -1,11 +1,16 @@
 ---
 title: "Category:Drever Corporation products"
+aliases:
+  - "Category:Drever Corporation products"
+source: "https://starwars.fandom.com/wiki/Category:Drever_Corporation_products"
+revision: 6285962
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Drever Corporation products
+For all products manufactured by the [[Drever Corporation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

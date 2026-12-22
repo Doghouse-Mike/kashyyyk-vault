@@ -1,8 +1,8 @@
 ---
 title: "Nera Kase"
 source: "https://starwars.fandom.com/wiki/Nera_Kase"
-revision: 15392003
-archived: 2026-12-02
+revision: 15899333
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Military officers]]"
   - "[[Category - Canon articles]]"
@@ -21,7 +21,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Born | [[27 BBY]][^Kase-Birth-Date-1] |
+> | Born | c. [[27 BBY]][^Kase-Birth-Date-1] |
 > | **Descriptive information** | |
 > | Gender | [[Gender\|Female]][^Grounded-2] |
 > | Pronouns | She/her[^Grounded-2] |
@@ -34,7 +34,7 @@ tags:
 
 ### Early life
 
-Nera Kase was a [[Gender|female]] who was the daughter of [[Phirmism|Phirmist]] [[Spacer|spacers]]. She was born on her parents' ship[^Grounded-2] in [[27 BBY]].[^Kase-Birth-Date-1] When she was a child, in the early years of the [[Galactic Empire]], her parents' ship was impounded and they were [[Death|killed]], resulting in a lifelong enmity with the Empire. She shaved her head, after an incident when she was seven years old where her hair got caught on something while she was crawling around the bowels of her parents' ship.[^Grounded-2]
+Nera Kase was a [[Gender|female]] who was the daughter of [[Phirmism|Phirmist]] [[Spacer|spacers]]. She was born on her parents' ship[^Grounded-2] around [[27 BBY]].[^Kase-Birth-Date-1] When she was a child, in the early years of the [[Galactic Empire]], her parents' ship was impounded and they were [[Death|killed]], resulting in a lifelong enmity with the Empire. She shaved her head, after an incident when she was seven years old where her hair got caught on something while she was crawling around the bowels of her parents' ship.[^Grounded-2]
 
 ### Rebel chief
 
@@ -54,7 +54,7 @@ Nera Kase was a smaller woman who had a youthful face. Due to her features and h
 
 ## Notes and references
 
-[^Kase-Birth-Date-1]: The events of "[[Grounded]]" occur parallel to the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[0 ABY]]. In "Grounded," Kase is said to be "three years shy of thirty," which places her birth in 27 BBY.
+[^Kase-Birth-Date-1]: In "[[Grounded]]," Nera Kase is said to be "three [[Standard year|years]] shy of thirty." The events of "Grounded" occur in the [[Battle of Yavin]], which corresponds to she must have been [[Reproduction|born]] around [[27 BBY]] per *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]*.
 [^Grounded-2]: "[[Grounded]]" — *[[From a Certain Point of View]]*
 [^Date-3]: *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]* dates the events set prior to the [[Battle of Yavin]] in [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] to [[1 BBY]].
 

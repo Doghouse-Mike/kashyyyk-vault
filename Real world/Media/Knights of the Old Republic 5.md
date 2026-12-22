@@ -5,8 +5,8 @@ aliases:
   - "Knights of the Old Republic 5: Commencement, Part 5"
   - "Star Wars: Knights of the Old Republic 5: Commencement, Part 5"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_5"
-revision: 14773477
-archived: 2026-12-02
+revision: 15893500
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -142,7 +142,7 @@ Miscellanea
 ## External links
 
 - [Star Wars: Knights of the Old Republic #5](https://www.darkhorse.com/Comics/12-891/Star-Wars-Knights-of-the-Old-Republic-5) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629171721/https://www.darkhorse.com/Comics/12-891/Star-Wars-Knights-of-the-Old-Republic-5))
-- [*Star Wars: Knights of the Old Republic #5*](https://www.farawaypress.com/comics/swknights/swkotor05.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922095204/https://www.farawaypress.com/comics/swknights/swkotor05.html))
+- [*Star Wars: Knights of the Old Republic #5*](https://www.farawaypress.com/comics/swknights/swkotor05.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922095204/https://www.farawaypress.com/comics/swknights/swkotor05.html))
 
 In other languages
 

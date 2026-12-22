@@ -3,8 +3,8 @@ title: "Councillor/Legends"
 aliases:
   - "Councillor/Legends"
 source: "https://starwars.fandom.com/wiki/Councillor/Legends"
-revision: 15826566
-archived: 2026-12-02
+revision: 15892671
+archived: 2026-12-21
 categories:
   - "[[Category - Government occupations]]"
   - "[[Category - Legends articles]]"
@@ -62,7 +62,7 @@ A **councillor** was an individual who was part of a [[Council (disambiguation)|
 
 ## Sources
 
-| - *[[Galaxy Guide 4 - Alien Races\|Galaxy Guide 4: Alien Races]]* - *[[Heir to the Empire Sourcebook]]* - *[[Dark Force Rising Sourcebook]]* - *[[Dark Empire Sourcebook]]* - [[Wanted by Cracken (sourcebook)\|*Wanted by Cracken*]] - *[[Planets of the Galaxy, Volume Three]]* - *[[Han Solo and the Corporate Sector Sourcebook]]* - *[[The Last Command Sourcebook]]* - [[Galaxy Guide 4 - Alien Races (Second Edition)\|*Galaxy Guide 4: Alien Races*, Second Edition]] - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Recon & Report - The Journey to Coruscant\|Recon & Report: The Journey to Coruscant]]" — [[Star Wars Adventure Journal 2\|*Star Wars Adventure Journal* 2]] (reprinted in [[The Best of the Star Wars Adventure Journal, Issues 1-4\|*The Best of the Star Wars Adventure Journal*, Issues 1-4]]) - *[[The Star Wars Planets Collection]]* - *[[Galaxy Guide 12 - Aliens — Enemies and Allies\|Galaxy Guide 12: Aliens — Enemies and Allies]]* - *[[The Essential Guide to Characters]]* - *[[Shadows of the Empire Sourcebook]]* - *[[The Thrawn Trilogy Sourcebook]]* - *[[Cracken's Threat Dossier]]* - *[[Alien Encounters]]* - *[[The Essential Guide to Planets and Moons]]* - [[The Essential Chronology (real-world book)\|*The Essential Chronology*]] - *[[Star Wars Roleplaying Game Core Rulebook]]* - *[[Secrets of Naboo]]* - [[The Essential Guide to Alien Species (real-world book)\|*The Essential Guide to Alien Species*]] |
+| - *[[Galaxy Guide 4 - Alien Races\|Galaxy Guide 4: Alien Races]]* - *[[Heir to the Empire Sourcebook]]* - *[[Dark Force Rising Sourcebook]]* - *[[Dark Empire Sourcebook]]* - [[Wanted by Cracken (sourcebook)\|*Wanted by Cracken*]] - *[[Planets of the Galaxy, Volume Three]]* - *[[Han Solo and the Corporate Sector Sourcebook]]* - *[[The Last Command Sourcebook]]* - [[Galaxy Guide 4 - Alien Races (Second Edition)\|*Galaxy Guide 4: Alien Races*, Second Edition]] - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Recon & Report - The Journey to Coruscant\|Recon & Report: The Journey to Coruscant]]" — [[Star Wars Adventure Journal 2\|*Star Wars Adventure Journal* 2]] (reprinted in [[The Best of the Star Wars Adventure Journal, Issues 1-4\|*The Best of the Star Wars Adventure Journal*, Issues 1-4]]) - *[[The Star Wars Planets Collection]]* - *[[Galaxy Guide 12 - Aliens — Enemies and Allies\|Galaxy Guide 12: Aliens — Enemies and Allies]]* - *[[The Essential Guide to Characters]]* - *[[Shadows of the Empire Sourcebook]]* - *[[The Thrawn Trilogy Sourcebook]]* - *[[Cracken's Threat Dossier]]* - *[[Alien Encounters]]* - *[[The Essential Guide to Planets and Moons]]* - [[The Essential Chronology (real-world book)\|*The Essential Chronology*]] - *[[Star Wars Roleplaying Game Core Rulebook]]* - [[Tresk Im'nel, Bothan Noble]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090926082841/http://www.wizards.com/starwars/article.asp?x=npc_tresk)) ([original site](http://www.wizards.com/starwars/article.asp?x=npc_tresk) is defunct) - *[[Secrets of Naboo]]* - [[The Essential Guide to Alien Species (real-world book)\|*The Essential Guide to Alien Species*]] |
 | --- |
 
 ## Notes and references

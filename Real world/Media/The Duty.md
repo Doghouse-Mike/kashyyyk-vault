@@ -3,8 +3,8 @@ title: "The Duty"
 aliases:
   - "Duty"
 source: "https://starwars.fandom.com/wiki/The_Duty"
-revision: 15429520
-archived: 2026-12-03
+revision: 15894876
+archived: 2026-12-21
 categories:
   - "[[Category - 2002 articles and stories]]"
   - "[[Category - Comics that need plot summary]]"
@@ -39,7 +39,7 @@ tags:
 
 ## Plot summary
 
-It is the time of the [[Great Jedi Purge - Legends|Great Jedi Purge]]. One [[Jedi - Legends|Jedi]] by the name of [[Gira]] is the last man standing in defending a group of [[Padawan - Legends|Padawans]] from an [[Galactic Empire - Legends|Imperial]] attack. As the Padawans make their way safely to an escape ship, Gira dispatches the last of the [[Stormtrooper - Legends|stormtroopers]]. His success is cut short when he encounters [[Anakin Skywalker - Legends|Darth Vader]] who forces him towards the [[Dark side of the Force - Legends|dark side]]. Gira defiantly refuses to give in until the safety of the padawans is jejeopardisedHowever, Vader kills the Padawans anyway, and Gira commits suicide.
+It is the time of the [[Great Jedi Purge - Legends|Great Jedi Purge]]. One [[Jedi - Legends|Jedi]] by the name of [[Gira]] is the last man standing in defending a group of [[Padawan - Legends|Padawans]] from an [[Galactic Empire - Legends|Imperial]] attack. As the Padawans make their way safely to an escape ship, Gira dispatches the last of the [[Stormtrooper - Legends|stormtroopers]]. His success is cut short when he encounters [[Anakin Skywalker - Legends|Darth Vader]] who forces him towards the [[Dark side of the Force - Legends|dark side]]. Gira defiantly refuses to give in until the safety of the padawans is jeopardized however, Vader kills the Padawans anyway, and Gira commits suicide.
 
 ## Media
 

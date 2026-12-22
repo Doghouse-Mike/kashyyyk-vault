@@ -1,15 +1,23 @@
 ---
 title: "Category:Kastolar sector locations"
+aliases:
+  - "Category:Kastolar sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Kastolar_sector_locations"
+revision: 14881617
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kastolar sector locations
+Locations in the [[Kastolar sector - Legends|Kastolar sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (59)
+## Pages in this category (62)
 
 - [[Aklasian Nebula]]
 - [[Archenar asteroid field]]
@@ -19,6 +27,9 @@ tags:
 - [[Blimph]]
 - [[Blimph system]]
 - [[Blimph system - Legends|Blimph system/Legends]]
+- [[Category - Durkteel locations|Category:Durkteel locations]]
+- [[Category - Haidoral Prime locations|Category:Haidoral Prime locations]]
+- [[Category - Kwenn system locations|Category:Kwenn system locations]]
 - [[Chalacta system - Legends|Chalacta system/Legends]]
 - [[Chalacta - Legends|Chalacta/Legends]]
 - [[Cols]]

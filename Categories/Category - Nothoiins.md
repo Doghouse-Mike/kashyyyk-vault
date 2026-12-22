@@ -1,11 +1,17 @@
 ---
 title: "Category:Nothoiins"
+aliases:
+  - "Category:Nothoiins"
+source: "https://starwars.fandom.com/wiki/Category:Nothoiins"
+revision: 15737308
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nothoiins
+This category is for members of the [[Nothoiin (species)|Nothoiin]] [[Species|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

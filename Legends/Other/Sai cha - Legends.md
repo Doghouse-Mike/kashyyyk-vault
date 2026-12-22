@@ -5,8 +5,8 @@ aliases:
   - "Beheading"
   - "Decapitation"
 source: "https://starwars.fandom.com/wiki/Sai_cha/Legends"
-revision: 15872833
-archived: 2026-12-03
+revision: 15906019
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lightsaber combat]]"
@@ -69,7 +69,7 @@ A [[Rachi Sitra|Jedi]] beheading a [[B1-series battle droid - Legends|battle dro
 
 - On [[Kashyyyk - Legends|Kashyyyk]], Master [[Yoda - Legends|Yoda]] performed *sai cha* on [[Clone Commander - Legends|Clone Commander]] [[Gree (clone trooper) - Legends|Gree]] and a fellow trooper after [[Order 66 - Legends|Order 66]] was initiated.[^SWROTS-5]
 - During the [[Great Jedi Purge - Legends|Great Jedi Purge]], Darth Vader was infamous for beheading his opponents with his lightsaber.[^SWROTS-5] [[Bol Chatak]], [[Iwo Kulka]] and [[Siadem Forte]] were among his more well-known victims.[^DWTRODV-12]
-- Several Jedi were also forced to employ *sai cha* during the Great Jedi Purge. These include [[Roan Shryne]], who performed *sai cha* upon Commander [[Appo - Legends|Appo]] in the [[Battle of Kashyyyk (19 BBY)|Imperial invasion of Kashyyyk]],[^DWTRODV-12] and [[Jedi Master - Legends|Jedi Master]] [[Tsui Choi - Legends|Tsui Choi]], who applied it against a clone commander in [[19 BBY - Legends|19 BBY]].
+- Several Jedi were also forced to employ *sai cha* during the Great Jedi Purge. These include [[Roan Shryne - Legends|Roan Shryne]], who performed *sai cha* upon Commander [[Appo - Legends|Appo]] in the [[Battle of Kashyyyk (19 BBY)|Imperial invasion of Kashyyyk]],[^DWTRODV-12] and [[Jedi Master - Legends|Jedi Master]] [[Tsui Choi - Legends|Tsui Choi]], who applied it against a clone commander in [[19 BBY - Legends|19 BBY]].
 - [[Darth Krayt|A'Sharad Hett]] decapitated [[Resk]] during his time as a bounty hunter.
 - [[Inquisitorius - Legends|Inquisitor]] [[Jerec (Inquisitor)|Jerec]] performed two brutal *sai cha* marks: first on a helpless [[Morgan Katarn]], and later on Jedi Master [[Qu Rahn - Legends|Qu Rahn]].[^DFSFE-13][^DFRE-14][^JKDF-15]
 - In [[8 ABY - Legends|8 ABY]], [[Luke Skywalker - Legends|Luke Skywalker]] used a swift *sai cha* on [[Nightsisters - Legends|Nightsister]] [[Ocheron]] to save [[Singing Mountain Clan]] member [[Teneniel Djo]].[^TCOPL-16]

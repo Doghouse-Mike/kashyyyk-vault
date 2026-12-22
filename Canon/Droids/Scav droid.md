@@ -3,12 +3,12 @@ title: "Scav droid"
 aliases:
   - "Scav-droid"
 source: "https://starwars.fandom.com/wiki/Scav_droid"
-revision: 15818692
-archived: 2026-12-03
+revision: 15900149
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Droid models]]"
   - "[[Category - Nihil droid models]]"
+  - "[[Category - Sabotage droid models]]"
 affiliation:
   - "[[Nihil]]"
 equipment:

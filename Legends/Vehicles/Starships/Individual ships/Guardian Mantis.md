@@ -1,8 +1,8 @@
 ---
 title: "Guardian Mantis"
 source: "https://starwars.fandom.com/wiki/Guardian_Mantis"
-revision: 15881667
-archived: 2026-12-02
+revision: 15888183
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Naboo starships]]"
@@ -89,6 +89,9 @@ Vana Sage used this ship as early as[^SW-SF-3] [[32 BBY - Legends|32 BBY]][^NEC-
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - [[Star Wars - Starfighter - Prima's Official Strategy Guide|*Star Wars: Starfighter*: Prima's Official Strategy Guide]]
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 

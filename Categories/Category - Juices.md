@@ -1,11 +1,21 @@
 ---
 title: "Category:Juices"
+aliases:
+  - "Category:Juices"
+source: "https://starwars.fandom.com/wiki/Category:Juices"
+revision: 13587616
+archived: 2026-12-22
+categories:
+  - "[[Category - Beverages by type]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for juices.
 
-# Juices
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category:S%C3%A4fte)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

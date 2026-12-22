@@ -1,11 +1,15 @@
 ---
 title: "Category:Holodramas"
+aliases:
+  - "Category:Holodramas"
+source: "https://starwars.fandom.com/wiki/Category:Holodramas"
+revision: 13635151
+archived: 2026-12-21
+categories:
+  - "[[Category - Holofilms]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Holodramas
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

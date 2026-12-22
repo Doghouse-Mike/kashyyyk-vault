@@ -4,8 +4,8 @@ aliases:
   - "Knighted"
   - "Knighting ceremony"
 source: "https://starwars.fandom.com/wiki/Knighting_Ceremony"
-revision: 15770269
-archived: 2026-12-02
+revision: 15902781
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedi ceremonies]]"

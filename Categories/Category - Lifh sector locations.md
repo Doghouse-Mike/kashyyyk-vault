@@ -1,11 +1,18 @@
 ---
 title: "Category:Lifh sector locations"
+aliases:
+  - "Category:Lifh sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Lifh_sector_locations"
+revision: 14962247
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lifh sector locations
+Locations in the [[Lifh sector - Legends|Lifh sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

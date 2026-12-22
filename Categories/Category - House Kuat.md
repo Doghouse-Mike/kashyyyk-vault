@@ -1,11 +1,16 @@
 ---
 title: "Category:House Kuat"
+aliases:
+  - "Category:House Kuat"
+source: "https://starwars.fandom.com/wiki/Category:House_Kuat"
+revision: 15629575
+archived: 2026-12-21
+categories:
+  - "[[Category - Kuati noble houses]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# House Kuat
+Members of [[House Kuat]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

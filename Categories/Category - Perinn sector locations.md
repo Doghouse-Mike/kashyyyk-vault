@@ -1,11 +1,18 @@
 ---
 title: "Category:Perinn sector locations"
+aliases:
+  - "Category:Perinn sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Perinn_sector_locations"
+revision: 14866616
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Perinn sector locations
+Locations in the [[Perinn sector - Legends|Perinn sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

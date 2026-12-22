@@ -7,8 +7,8 @@ aliases:
   - "IPG-X1131 Longtail"
   - "Teemto Pagalies' IPG-X1131 Longtail"
 source: "https://starwars.fandom.com/wiki/IPG-X1131_LongTail/Legends"
-revision: 15828153
-archived: 2026-12-02
+revision: 15887654
+archived: 2026-12-21
 categories:
   - "[[Category - Irdani Performance Group products]]"
   - "[[Category - Legends articles]]"
@@ -70,6 +70,7 @@ Its power was roughly equal to the total power of the [[StarSpeeder 1000]]'s sub
 - [[Star Wars - Episode I Insider's Guide|*Star Wars*: Episode I *Insider's Guide*]]
 - *[[Star Wars - Episode I Podracer Punch-Outs|Star Wars: Episode I Podracer Punch-Outs]]*
 - [[Star Wars - Episode I Racer Official Nintendo Player's Guide|*Star Wars*: Episode I *Racer* Official Nintendo Player's Guide]]
+- [[Episode I Snapshot]]: [Dashed Apart](https://web.archive.org/web/20011210141926/https://www.starwars.com/episode-i/snapshot/2001/01/snapshot20010101.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-i/snapshot/2001/01/snapshot20010101.html) is defunct) (Picture only)
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Tatooine Limited]]* Card: [Teemto Pagalies' Podracer](https://res.starwarsccg.org/cardlists/images/starwars/Tatooine-Dark/large/teemtopagaliespodracer.gif) ([backup link](https://web.archive.org/web/20220801104827/https://res.starwarsccg.org/cardlists/images/starwars/Tatooine-Dark/large/teemtopagaliespodracer.gif))
 - *[[The New Essential Guide to Characters]]*
 - [[The Official Star Wars Fact File 62|*The Official Star Wars Fact File* 62]] POD 11-12: Teemto Pagalies' Podracer

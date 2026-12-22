@@ -3,8 +3,8 @@ title: "Cularin Central Broadcasting"
 aliases:
   - "CCB"
 source: "https://starwars.fandom.com/wiki/Cularin_Central_Broadcasting"
-revision: 14978517
-archived: 2026-12-02
+revision: 15890910
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - News networks and companies]]"
@@ -24,7 +24,6 @@ tags:
 
 ## Sources
 
-- *[[Living Force Campaign Guide]]*
 - [The Creaking Gate](https://web.archive.org/web/20091016063737/http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20021010gate) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20021010gate) is defunct)
 - [Cularin's Militia: Exposed!](https://web.archive.org/web/20090603045620/http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20030109exposed) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20030109exposed) is defunct)
 - [Stories of Caarimon](https://web.archive.org/web/20060314171517/http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20030501caarimon) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20030501caarimon) is defunct)

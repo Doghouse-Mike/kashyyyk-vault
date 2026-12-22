@@ -1,11 +1,20 @@
 ---
 title: "Category:Beverages on the Halcyon"
+aliases:
+  - "Category:Beverages on the Halcyon"
+source: "https://starwars.fandom.com/wiki/Category:Beverages_on_the_Halcyon"
+revision: 13587604
+archived: 2026-12-21
+categories:
+  - "[[Category - Beverages by location]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Beverages served during cruises on the *[[Halcyon]]*.
 
-# Beverages on the Halcyon
+- Related categories:
+- [[Category - Food on the Halcyon|Food on the Halcyon]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

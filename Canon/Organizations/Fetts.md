@@ -3,8 +3,8 @@ title: "Fetts"
 aliases:
   - "Fett family"
 source: "https://starwars.fandom.com/wiki/Fetts"
-revision: 15708693
-archived: 2026-12-02
+revision: 15900990
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Families]]"
@@ -260,7 +260,7 @@ With Windu and Skywalker still incapacitated due to their injuries, Ahsoka Tano 
 
 Boba was betrayed by Asajj Ventress, who rejected the authority of a teenaged bounty hunter.
 
-[[Krayt's Claw]], a syndicate of bounty hunters based on [[Tatooine]], was formed by Boba after his time in [[Prison|prison]]. In addition to Boba, the group consisted of Bossk, [[Dengar]], [[C-21 Highsinger]], [[Latts Razzi]], and [[Asajj Ventress]].[^Boba-Fett-DB-32] Unlike the other hunters who deferred to Boba's leadership, Ventress was unenthusiastic about following a child's orders.[^Bounty-Ep-Guide-43] Boba led the syndicate during an [[Safe cargo objective|operation]] on [[Quarzite]]. They were hired by the [[Belugan|Belugans]] to deliver [[Pluma Sodi]] to [[Otua Blank]], who intended to make Sodi his [[Marriage|bride]]. The [[Kage Warriors]] fought against the members of Krayt's Claw while attempting to rescue Sodi before she could be taken to the Belugan [[Dictatorship|dictator]], leaving only Boba and Ventress to complete the mission.[^Bounty-42] However, Ventress sympathized with Sodi and allowed her to rejoin the [[Kage]], betraying Boba in the process.[^Asajj-Ventress-DB-44]
+[[Krayt's Claw]], a syndicate of bounty hunters based on [[Tatooine]], was formed by Boba after his time in [[Prison|prison]]. In addition to Boba, the group consisted of Bossk, [[Dengar]], [[C-21 Highsinger]], [[Latts Razzi]], and [[Asajj Ventress]].[^Boba-Fett-DB-32] Unlike the other hunters who deferred to Boba's leadership, Ventress was unenthusiastic about following a child's orders.[^Bounty-Ep-Guide-43] Boba led the syndicate during an [[Job on Quarzite|operation]] on [[Quarzite]]. They were hired by the [[Belugan|Belugans]] to deliver [[Pluma Sodi]] to [[Otua Blank]], who intended to make Sodi his [[Marriage|bride]]. The [[Kage Warriors]] fought against the members of Krayt's Claw while attempting to rescue Sodi before she could be taken to the Belugan [[Dictatorship|dictator]], leaving only Boba and Ventress to complete the mission.[^Bounty-42] However, Ventress sympathized with Sodi and allowed her to rejoin the [[Kage]], betraying Boba in the process.[^Asajj-Ventress-DB-44]
 
 ### Imperial Era
 
@@ -563,8 +563,8 @@ Aside from the clone troopers, the legacy of Jango Fett—reputedly the "best bo
 ## Notes and references
 
 | [^Jango-Fett-DB-1]: [Jango Fett](https://www.starwars.com/databank/jango-fett) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200220172406/https://www.starwars.com/databank/jango-fett))
-[^SWEJangoFett-2]:  [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
-[^SWECloneTroopers-3]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^SWEJangoFett-2]: [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
+[^SWECloneTroopers-3]: [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^Episode-II-4]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^The-Deserter-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Deserter]]"
 [^Helmet-Collection-17-6]: [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection*: Anakin Skywalker]] Databank A-Z: Ewoks–Finn

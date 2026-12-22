@@ -3,8 +3,8 @@ title: "Delta-T-3"
 aliases:
   - "Spartan"
 source: "https://starwars.fandom.com/wiki/Delta-T-3"
-revision: 15811626
-archived: 2026-12-02
+revision: 15901388
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Enslaver starships]]"
@@ -58,8 +58,7 @@ Delta-T-3 first appeared in "[[Slaves of the Republic]]" and its designation is 
 
 ## Sources
 
-
-   [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct)
+- [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct)
 
 ## Notes and references
 
@@ -68,5 +67,5 @@ Delta-T-3 first appeared in "[[Slaves of the Republic]]" and its designation is 
 
 In other languages
 
-- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%83%91%E3%83%BC%E3%82%BF%E3%83%B3)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%87%E3%83%AB%E3%82%BFT-3)
 - [polski](https://www.ossus.pl/biblioteka/Delta-T-3)

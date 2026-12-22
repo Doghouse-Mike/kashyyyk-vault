@@ -1,8 +1,8 @@
 ---
 title: "128th Fighter Group"
 source: "https://starwars.fandom.com/wiki/128th_Fighter_Group"
-revision: 15830727
-archived: 2026-12-02
+revision: 15891199
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial starfighter squadrons]]"
@@ -67,7 +67,7 @@ The Imperial Starfighter Corps kept the 128th away from Lord Vader, though they 
 
 Under the leadership of Kasan Moor, she tried to keep the pilots of her unit well balanced and restricted the use of [[Stimulant|stimulants]] or [[Spice|spice]] before battles, believing that such use would inevitably get her pilots killed. As part of their post-mission process, the 128th docked back into their [[Star Destroyer]] and debriefed usually with members of the [[Naval Intelligence Agency]] and any [[Commanding officer|commanding officers]] from the Starfighter Corps that were present. After each mission there were always repercussions, with Imperial commanders comparing Moor's advanced skills in combat to other recently recruited pilots in her unit who failed the same shot and given a punishment detail. Commanders had no acknowledgement that Moor was simply a better skilled pilot and that missing a shot was a failure of dedication and not a difference of skill.[^Star-Pilots-2]
 
-Following the [[Destruction of Alderaan|destruction of Alderaan]][^Star-Pilots-2] in [[1 BBY]][^Timelines-4] by the [[DS-1 Orbital Battle Station]], Moor– an [[Alderaanian]]– struggled with the overwhelming loss and that she had supported such a regime. Due to her limited options, Moor continued her service in the Empire before eventually being able to defect on [[Gerrard V]] after being shot down by the [[Alliance to Restore the Republic]]. She then served in the [[Rebel Alliance Starfighter Corps]], serving with [[Astromech droid|astromech droids]] for the first time and noting how much more open [[Rebel pilot|Rebel pilots]] were about having relationships with each other compared to her time in the Imperial Military. Moor survived the [[Galactic Civil War]] after it ended at the [[Battle of Jakku]][^Star-Pilots-2] in [[5 ABY]].[^Timelines-4]
+Following the [[Destruction of Alderaan|destruction of Alderaan]][^Star-Pilots-2] in [[1 BBY]][^Galactic-Atlas-Updated-Edition-4] by the [[DS-1 Orbital Battle Station]], Moor– an [[Alderaanian]]– struggled with the overwhelming loss and that she had supported such a regime. Due to her limited options, Moor continued her service in the Empire before eventually being able to defect on [[Gerrard V]] after being shot down by the [[Alliance to Restore the Republic]]. She then served in the [[Rebel Alliance Starfighter Corps]], serving with [[Astromech droid|astromech droids]] for the first time and noting how much more open [[Rebel pilot|Rebel pilots]] were about having relationships with each other compared to her time in the Imperial Military. Moor survived the [[Galactic Civil War]] after it ended at the [[Battle of Jakku]][^Star-Pilots-2] in [[5 ABY]].[^Timelines-5]
 
 ### Legacy
 
@@ -88,11 +88,11 @@ Wedge Antilles compiled and included Moor's interviews with Hextrophon in *Star 
 
 Around this time, Moor was one of several [[Pilot|pilots]] interviewed for the planned exhibition [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] at the [[Museum for Galactic Conflict]] on [[Coruscant]] by New Republic [[Historian|historian]] [[Arhul Hextrophon]]. Hextrophon asked Moor about whether different Imperial starfighters encouraged different flying styles. Moor believed that to an extent it did, but that it was more accurate that it encouraged difference personalities since Imperial pilots that flew [[Interceptor|interceptors]] were hyper-aggressive, and that they tried to keep their pilots in the 128th well-balanced as they flew interceptors. Moor added that in same cases it was also the exuberance of being the fastest ship, but in others it was enhanced by stims and spices, but that it wasn't allowed in the 128th as pilots ultimately got themselves killed.[^Star-Pilots-2]
 
-In another part of the interview, Hextrophon spoke to Moor about the 128th's prestigious status and the benefits that it brought. Moor answered that there were benefits to a certain extent, but especially as the Imperial Starfighter Corps was overly protective of them from Vader, as the 128th's pilots were too valuable. Moor also spoke about her defection from Imperial service, as well as her experiences with former members of the 128th after the end of the war. Eventually, rebel pilot [[Wedge Antilles]] received the interview in a [[Data-tape|data-tape]] from the [[New Republic Heritage Division]] after funding for the exhibition was removed and used it as part of his [[Book|book]], [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]], which was released on the [[HoloNet]] in the immediate aftermath of the [[Battle of Exegol]][^Star-Pilots-2] in [[35 ABY]].[^Timelines-4]
+In another part of the interview, Hextrophon spoke to Moor about the 128th's prestigious status and the benefits that it brought. Moor answered that there were benefits to a certain extent, but especially as the Imperial Starfighter Corps was overly protective of them from Vader, as the 128th's pilots were too valuable. Moor also spoke about her defection from Imperial service, as well as her experiences with former members of the 128th after the end of the war. Eventually, rebel pilot [[Wedge Antilles]] received the interview in a [[Data-tape|data-tape]] from the [[New Republic Heritage Division]] after funding for the exhibition was removed and used it as part of his [[Book|book]], [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]], which was released on the [[HoloNet]] in the immediate aftermath of the [[Battle of Exegol]][^Star-Pilots-2] in [[35 ABY]].[^Timelines-5]
 
 ## Behind the scenes
 
-The 128th Fighter Group was first mentioned in the current *[[Star Wars]]* [[Canon|canon]] in the [[Star Wars - Build the Millennium Falcon 33|thirty-third issue]] of the [[De Agostini]] magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]*, published in [[2015]].[^BMF-33-1] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the unit first appeared as the [[128th TIE Interceptor Squadron]] in the [[1998]] [[LucasArts]] [[Star Wars video games|video game]] [[Star Wars - Rogue Squadron (video game)|*Star Wars: Rogue Squadron*]].[^Rogue-5]
+The 128th Fighter Group was first mentioned in the current *[[Star Wars]]* [[Canon|canon]] in the [[Star Wars - Build the Millennium Falcon 33|thirty-third issue]] of the [[DeAgostini|De Agostini]] magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]*, published in [[2015]].[^BMF-33-1] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the unit first appeared as the [[128th TIE Interceptor Squadron]] in the [[1998]] [[LucasArts]] [[Star Wars video games|video game]] [[Star Wars - Rogue Squadron (video game)|*Star Wars: Rogue Squadron*]].[^Rogue-6]
 
 ## Sources
 
@@ -105,5 +105,6 @@ The 128th Fighter Group was first mentioned in the current *[[Star Wars]]* [[Can
 [^BMF-33-1]: [[Star Wars - Build the Millennium Falcon 33|*Star Wars: Build the Millennium Falcon* 33]] [[Starship Fact File|Starship Fact File: Imperial TIE/in Interceptor]]
 [^Star-Pilots-2]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 [^Rise-3]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
-[^Timelines-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
-[^Rogue-5]: [[Star Wars - Rogue Squadron (video game)|*Star Wars: Rogue Squadron*]]
+[^Galactic-Atlas-Updated-Edition-4]: *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]*
+[^Timelines-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^Rogue-6]: [[Star Wars - Rogue Squadron (video game)|*Star Wars: Rogue Squadron*]]

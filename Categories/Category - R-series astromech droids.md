@@ -1,15 +1,29 @@
 ---
 title: "Category:R-series astromech droids"
+aliases:
+  - "Category:R-series astromech droids"
+source: "https://starwars.fandom.com/wiki/Category:R-series_astromech_droids"
+revision: 14133333
+archived: 2026-12-22
+categories:
+  - "[[Category - Astromech droids]]"
+  - "[[Category - Droids by model]]"
+  - "[[Category - Industrial Automaton products]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# R-series astromech droids
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:R-Serie)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98%E1%83%90_R-%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%94%E1%83%A5%E1%83%90%E1%83%9C%E1%83%98%E1%83%99%E1%83%9D%E1%83%A1%E1%83%98_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Droidy_astromechaniczne_serii_R)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:S%C3%A9rie_R)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:R-serisi_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (73)
+## Pages in this category (82)
 
 - [[225]]
 - [[261]]
@@ -26,6 +40,15 @@ tags:
 - [[BL-R4]]
 - [[BR-BA]]
 - [[C4-R4C]]
+- [[Category - R0-series astromech droids|Category:R0-series astromech droids]]
+- [[Category - R1-series astromech droids|Category:R1-series astromech droids]]
+- [[Category - R2-series astromech droids|Category:R2-series astromech droids]]
+- [[Category - R3-series astromech droids|Category:R3-series astromech droids]]
+- [[Category - R4 astromech droids|Category:R4 astromech droids]]
+- [[Category - R5-series astromech droids|Category:R5-series astromech droids]]
+- [[Category - R6 astromech droids|Category:R6 astromech droids]]
+- [[Category - R7-series astromech droids|Category:R7-series astromech droids]]
+- [[Category - R9-series astromech droids|Category:R9-series astromech droids]]
 - [[CB-3D]]
 - [[D-1G]]
 - [[D6-L]]

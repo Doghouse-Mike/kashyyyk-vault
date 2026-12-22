@@ -3,14 +3,15 @@ title: "Plaintive Hand plateau"
 aliases:
   - "Plaintive Hand"
 source: "https://starwars.fandom.com/wiki/Plaintive_Hand_plateau"
-revision: 15884902
-archived: 2026-12-02
+revision: 15886128
+archived: 2026-12-21
 categories:
   - "[[Category - Anchorite sect]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Jakku locations]]"
   - "[[Category - Mesas]]"
 points_of_interest:
+  - "[[Imperial-class Star Destroyer]]"
   - "[[Jakku Observatory]]"
 affiliation:
   - "[[Anchorite sect]]"
@@ -20,11 +21,13 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|location] Plaintive Hand plateau
+> ![PlaintiveHandPlateau-FallofKyloRen5|250](https://static.wikia.nocookie.net/starwars/images/0/05/PlaintiveHandPlateau-FallofKyloRen5.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **General information** | |
 > | Location | [[Jakku]][^ALD-1] |
-> | Points of interest | [[Jakku Observatory]][^Empire-s-End-2] |
+> | Points of interest | • A crashed [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]<br>• [[Jakku Observatory]][^Empire-s-End-2] |
 > | **Chronological and political information** | |
 > | Affiliation | [[Anchorite sect]][^ALD-1] |
 

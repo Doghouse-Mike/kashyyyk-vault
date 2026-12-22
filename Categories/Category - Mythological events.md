@@ -1,11 +1,21 @@
 ---
 title: "Category:Mythological events"
+aliases:
+  - "Category:Mythological events"
+source: "https://starwars.fandom.com/wiki/Category:Mythological_events"
+revision: 13179063
+archived: 2026-12-22
+categories:
+  - "[[Category - Events]]"
+  - "[[Category - Mythology]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for mythological events.
 
-# Mythological events
+> See also, [[Category - Fictional events|Category:Fictional events]].
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,9 +1,10 @@
 ---
 title: "Identification beacon"
 source: "https://starwars.fandom.com/wiki/Identification_beacon"
-revision: 14998481
-archived: 2026-12-02
+revision: 15895974
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Targeting systems]]"
 continuity: "Legends"

@@ -1,13 +1,14 @@
 ---
 title: "Flip (clone trooper)"
 source: "https://starwars.fandom.com/wiki/Flip_(clone_trooper)"
-revision: 15727294
-archived: 2026-12-02
+revision: 15900650
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone troopers]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
+  - "[[Category - Members of Spider's company]]"
 homeworld:
   - "[[Kamino]]"
 continuity: "Canon"

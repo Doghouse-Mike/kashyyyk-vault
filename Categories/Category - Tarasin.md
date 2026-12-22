@@ -1,20 +1,28 @@
 ---
 title: "Category:Tarasin"
+aliases:
+  - "Category:Tarasin"
+source: "https://starwars.fandom.com/wiki/Category:Tarasin"
+revision: 4711952
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Tarasin culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tarasin
+This category is for members of the [[Tarasin]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (67)
+## Pages in this category (68)
 
 - [[Amasi]]
 - [[Ba'Ols]]
 - [[Baeshana]]
 - [[Besaama]]
+- [[Category - Tarasin irstats|Category:Tarasin irstats]]
 - [[Cheelru]]
 - [[Chrethbac]]
 - [[Constanten (Tarasin)]]
@@ -25,7 +33,7 @@ tags:
 - [[Es'Loma]]
 - [[Essara]]
 - [[First Witch of the Wyrd]]
-- [[Fisonna]]
+- [[Fissona (2)|Fissona]]
 - [[Fissona]]
 - [[Gila Yarg]]
 - [[Honna]]

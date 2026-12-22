@@ -1,11 +1,18 @@
 ---
 title: "Category:Galactic Republic scientific facilities"
+aliases:
+  - "Category:Galactic Republic scientific facilities"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_scientific_facilities"
+revision: 13336711
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic locations]]"
+  - "[[Category - Scientific facilities]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Republic scientific facilities
+This category is for scientific and research facilities of the [[Galactic Republic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

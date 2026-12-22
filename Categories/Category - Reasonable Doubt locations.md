@@ -1,11 +1,17 @@
 ---
 title: "Category:Reasonable Doubt locations"
+aliases:
+  - "Category:Reasonable Doubt locations"
+source: "https://starwars.fandom.com/wiki/Category:Reasonable_Doubt_locations"
+revision: 2167022
+archived: 2026-12-22
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Reasonable Doubt locations
+Locations onboard the *[[Reasonable Doubt]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

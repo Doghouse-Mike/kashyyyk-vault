@@ -1,11 +1,20 @@
 ---
 title: "Category:Habeen starships"
+aliases:
+  - "Category:Habeen starships"
+source: "https://starwars.fandom.com/wiki/Category:Habeen_starships"
+revision: 14100820
+archived: 2026-12-21
+categories:
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Habeen starships
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Habeen_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,8 +5,8 @@ aliases:
   - "Feeorins"
   - "Freeorin"
 source: "https://starwars.fandom.com/wiki/Feeorin/Legends"
-revision: 14987892
-archived: 2026-12-02
+revision: 15887165
+archived: 2026-12-21
 categories:
   - "[[Category - Endothermic species]]"
   - "[[Category - Legends articles]]"
@@ -83,6 +83,9 @@ The most famous members of the Feeorin species were the [[Pirate - Legends|pirat
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - [[Star Wars - Starfighter - Prima's Official Strategy Guide|*Star Wars: Starfighter*: Prima's Official Strategy Guide]]
 - *[[The New Essential Guide to Characters]]*
 - [[Star Wars Insider 65|*Star Wars Insider* 65]]
@@ -122,4 +125,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Feeorinanie)
 
 - Related categories:
-- Feeorin
+- [[Category - Feeorin|Feeorin]]

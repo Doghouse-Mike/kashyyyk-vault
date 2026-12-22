@@ -1,8 +1,8 @@
 ---
 title: "Battle of JanFathal"
 source: "https://starwars.fandom.com/wiki/Battle_of_JanFathal"
-revision: 15758130
-archived: 2026-12-02
+revision: 15894190
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 22 BBY]]"
   - "[[Category - Battles in the Fath sector]]"
@@ -23,7 +23,7 @@ tags:
 > | Conflict | [[Clone Wars - Legends\|Clone Wars]][^NP-3] |
 > | Date | [[22 BBY - Legends\|22 BBY]][^ERC-4] |
 > | Place | [[JanFathal]][^NP-3] |
-> | Outcome | • [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] victory[^NP-3]<br>• [[Regent - Legends\|Regent]] overthrown by a workers' strike[^NP-3]<br>• CIS succeeded in taking control of JanFathal[^NP-3]<br>• [[Hallena Devis]] rescued by [[Galactic Republic - Legends\|Republic]] forces[^NP-3] |
+> | Outcome | • [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] victory[^NP-3]<br>• [[Unidentified JanFathal regent\|Regent]] overthrown by a workers' strike[^NP-3]<br>• CIS succeeded in taking control of JanFathal[^NP-3]<br>• [[Hallena Devis]] rescued by [[Galactic Republic - Legends\|Republic]] forces[^NP-3] |
 
 A **battle** took place in [[22 BBY - Legends|22 BBY]] on [[JanFathal]]. It started when a workers' strike overthrew the local [[Regent - Legends|Regent]]. Then the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] began an invasion of [[Athar]]. [[Acclamator-class transgalactic military assault ship - Legends|Acclamator-class assault ship]] *[[Leveler]]* was present tasked with extracting [[Republic Intelligence - Legends|Agent]] [[Hallena Devis]]. *[[Leveler]]* sent new [[Clone trooper - Legends|clone troopers]] from [[Torrent Company - Legends|Torrent Company]] in along with [[Jedi Master - Legends|Master]] [[Djinn Altis - Legends|Altis's]] group of [[Jedi - Legends|Jedi]]. [[Anakin Skywalker - Legends|General Skywalker]] arrived and extracted the group with a [[Confederacy of Independent Systems - Legends|CIS]] [[CR20 troop carrier - Legends|CR-20 troop carrier]]. The battle ended when [[Confederacy of Independent Systems - Legends|Separatist]] [[Battle droid - Legends|Battle droids]] claimed control of [[Athar]].
 

@@ -1,15 +1,29 @@
 ---
 title: "Category:Jedi Guardians"
+aliases:
+  - "Category:Jedi Guardians"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_Guardians"
+revision: 11961143
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is about [[Jedi - Legends|Jedi]] [[Jedi Guardian - Legends|Guardians]].
 
-# Jedi Guardians
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Jedi-H%C3%BCter)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Guardianes_Jedi)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Guardiani_Jedi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%9B%E1%83%AA%E1%83%95%E1%83%94%E1%83%9A%E1%83%98_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jedi_Gardiyanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (102)
+## Pages in this category (105)
 
 - [[Aayla Secura - Legends|Aayla Secura/Legends]]
 - [[Alec (Jedi)]]
@@ -28,6 +42,8 @@ tags:
 - [[Brianna]]
 - [[Briqui]]
 - [[Cassa Hun]]
+- [[Category - Jedi aces|Category:Jedi aces]]
+- [[Category - Jedi Weapon Masters|Category:Jedi Weapon Masters]]
 - [[Cay Qel-Droma]]
 - [[Clee Rhara]]
 - [[Constanten (Tarasin)]]
@@ -39,6 +55,7 @@ tags:
 - [[Darth Malak]]
 - [[Dooku - Legends|Dooku/Legends]]
 - [[Dorn Tavers]]
+- [[Dree-Tekes]]
 - [[Drevveka Hoctu]]
 - [[Eeth Koth - Legends|Eeth Koth/Legends]]
 - [[Even Piell - Legends|Even Piell/Legends]]

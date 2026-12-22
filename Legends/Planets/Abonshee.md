@@ -3,8 +3,8 @@ title: "Abonshee"
 aliases:
   - "Masterhome"
 source: "https://starwars.fandom.com/wiki/Abonshee"
-revision: 15083350
-archived: 2026-12-02
+revision: 15886527
+archived: 2026-12-21
 categories:
   - "[[Category - Fakir sector locations]]"
   - "[[Category - Legends articles]]"
@@ -20,6 +20,12 @@ system:
 grid_square: "K-9"
 class:
   - "Terrestrial"
+atmosphere:
+  - "Type I (Breathable)"
+climate:
+  - "Temperate"
+terrain:
+  - "Forest"
 points_of_interest:
   - "[[Godking's castle]]"
 fauna:
@@ -29,7 +35,10 @@ fauna:
 native_species:
   - "Anointed People"
 government:
+  - "Primitive feudal hierarchy:"
   - "Godking"
+population:
+  - "Over 20,000"
 affiliation:
   - "[[Alliance to Restore the Republic - Legends]]"
 continuity: "Legends"
@@ -47,11 +56,15 @@ tags:
 > | Grid square | K-9[^TEA-OC-1] |
 > | **Physical information** | |
 > | Class | Terrestrial[^Godking-2] |
+> | Atmosphere | [[Atmosphere - Legends\|Type I]] (Breathable)[^Godking-2] |
+> | Climate | Temperate[^Godking-2] |
+> | Terrain | [[Forest - Legends\|Forest]][^Godking-2] |
 > | Points of interest | [[Godking's castle]][^Godking-2] |
 > | Fauna | • [[Eater]][^Godking-2]<br>• [[Griff (creature)\|Griff]][^Godking-2]<br>• [[Likka]][^Godking-2] |
 > | **Societal information** | |
 > | Native species | [[Anointed People]][^Godking-2] |
-> | Government | [[Godking]][^Godking-2] |
+> | Government | Primitive feudal hierarchy:[^Godking-2]<br>• [[Godking]][^Godking-2] |
+> | Population | Over 20,000[^Godking-2] |
 > | Affiliation | [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^Godking-2] |
 
 **Abonshee**—literally, **Masterhome**—was a [[Planet - Legends|planet]] in the [[Abonshee system - Legends|Abonshee system]] of [[Fakir sector - Legends|Fakir sector]] in the [[Bakchou arm]]. It was a temperate world with hardy flora and reptilian fauna. It was home to the reptilian [[Anointed People]], and was located in the [[Northern Dependencies - Legends|Northern Dependencies]]. The name "Masterhome" was given by the Anointed People. Abonshee was discovered by the [[Galactic Republic - Legends|Galactic Republic]] some ninety years before the [[Battle of Yavin - Legends|Battle of Yavin]].
@@ -88,4 +101,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Abonshee)
 
 - Related categories:
-- Abonshee locations
+- [[Category - Abonshee locations|Abonshee locations]]

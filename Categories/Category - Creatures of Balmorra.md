@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Balmorra"
+aliases:
+  - "Category:Creatures of Balmorra"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Balmorra"
+revision: 12006619
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Colonies]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Balmorra
+Creatures native to [[Balmorra - Legends|Balmorra]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

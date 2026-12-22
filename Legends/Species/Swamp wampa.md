@@ -1,8 +1,8 @@
 ---
 title: "Swamp wampa"
 source: "https://starwars.fandom.com/wiki/Swamp_wampa"
-revision: 15877249
-archived: 2026-12-03
+revision: 15904702
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Dromund Kaas]]"
   - "[[Category - Legends articles]]"
@@ -45,7 +45,7 @@ tags:
 
 **Swamp wampas** were a [[Humanoid - Legends|humanoid]], [[Sentience - Legends|semi-sentient]] [[Species - Legends|species]], naturalized to the [[Planet - Legends|planet]] [[Dromund Kaas - Legends|Dromund Kaas]]. These predatory creatures,[^Alien-1] a kind of [[Reptomammal - Legends|reptomammal]],[^Wildlife-2] were a [[Subspecies - Legends|subspecies]] of the [[Wampa - Legends|ice wampas]] of the planet [[Hoth - Legends|Hoth]], and the two shared the same traits aside from their coats.[^Alien-1] The [[Temperature - Legends|cold]]-adapted wampa grew a shaggy, [[Color - Legends|white]] fur, while the [[Swamp - Legends|swamp]] variety had thinner, dark brown coats to camouflage in the swamps,[^Alien-1] bogs,[^DF5-4] and marshes of Dromund Kaas. Their similarities led [[Zoologist - Legends|zoologists]] to believe swamp wampas directly descended from ice wampas.[^Alien-1] Asides from their dark fur, the swamp wampas had curved horns on their heads, gray [[Eye - Legends|eyes]], and large, sharp [[Tooth - Legends|teeth]].[^MOTS-3] Standing two and a half [[Meter - Legends|meters]] tall, the [[Diet - Legends|carnivores]] instinctively built cave-like hovels from bog moss to live in and store prey.[^Alien-1]
 
-In [[10 ABY - Legends|10 ABY]],[^TNEC-5] the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] visited the wampa-infested swamps surrounding the [[Dark Force Temple]] on Dromund Kaas.[^Story-6] During her [[Mission to Dromund Kaas (New Republic)|trek]] through the swamps to find her lost friend, Jedi [[Kyle Katarn]],[^MOTS-3] Jade encountered the predators.[^CSWESwamp-7]
+In [[10 ABY - Legends|10 ABY]],[^Date-5] the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] visited the wampa-infested swamps surrounding the [[Dark Force Temple]] on Dromund Kaas.[^Story-6] During her [[Mission to Dromund Kaas (New Republic)|trek]] through the swamps to find her lost friend, Jedi [[Kyle Katarn]],[^MOTS-3] Jade encountered the predators.[^CSWESwamp-7]
 
 ## Behind the scenes
 
@@ -78,7 +78,7 @@ Swamp wampas first appeared in the [[1998]] [[LucasArts]] [[Star Wars video game
 [^Wildlife-2]: *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*
 [^MOTS-3]: *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*
 [^DF5-4]: [[The Dark Forces Saga]]: [Part 5: Two Peas in a Pod](https://web.archive.org/web/20100217120457/http://www.wizards.com/default.asp?x=starwars/article/sw20050609a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050609a) is defunct)
-[^TNEC-5]: The events of *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* take place five [[Standard year - Legends|years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*, which *[[The New Essential Chronology]]* dates to [[5 ABY - Legends|5 ABY]]. Therefore, *Mysteries of the Sith* must occur in [[10 ABY - Legends|10 ABY]].
+[^Date-5]: The opening crawl of *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* states that the [[Star Wars video games|game's]] events take place five [[Standard year - Legends|years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*, which *[[The New Essential Chronology]]* dates to [[5 ABY - Legends|5 ABY]]. Therefore, the events of *Mysteries of the Sith* must occur in [[10 ABY - Legends|10 ABY]].
 [^Story-6]: [Star Wars: Jedi Knight: Mysteries of the Sith - Story](https://web.archive.org/web/20000304184536/http://www.lucasarts.com/products/sith/sith_story.htm) on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com)  ([original site](http://www.lucasarts.com/products/sith/sith_story.htm) is defunct)
 [^CSWESwamp-7]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 201 ("Swamp wampa")
 [^Insider-102-8]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[The Toughest Ever Creatures]]" — [[Star Wars Insider 102|*Star Wars Insider* 102]] (reprinted in [[Star Wars Insider - Digital Sampler Edition|Digital Sampler Edition]] and [[Star Wars Insider Special Edition 2012|Special Edition 2012]])

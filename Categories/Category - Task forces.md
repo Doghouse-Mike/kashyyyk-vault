@@ -1,18 +1,30 @@
 ---
 title: "Category:Task forces"
+aliases:
+  - "Category:Task forces"
+source: "https://starwars.fandom.com/wiki/Category:Task_forces"
+revision: 15205937
+archived: 2026-12-22
+categories:
+  - "[[Category - Military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Task forces
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%A2%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%AF%E1%83%92%E1%83%A3%E1%83%A4%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:G%C3%B6rev_g%C3%BC%C3%A7leri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (38)
+## Pages in this category (41)
 
 - [[Alema Rar Task Force]]
 - [[Ar'alani's force]]
+- [[Category - Galactic Republic task forces|Category:Galactic Republic task forces]]
+- [[Category - Imperial task forces|Category:Imperial task forces]]
+- [[Category - Task Force Aster ships|Category:Task Force Aster ships]]
 - [[Crofyp's task force]]
 - [[Darth Marr's task force]]
 - [[Emergences task force]]

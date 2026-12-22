@@ -1,15 +1,26 @@
 ---
 title: "Category:Guards"
+aliases:
+  - "Category:Guards"
+source: "https://starwars.fandom.com/wiki/Category:Guards"
+revision: 15424672
+archived: 2026-12-21
+categories:
+  - "[[Category - Security personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals employed as bodyguards or security guards.
 
-# Guards
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Gardes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%AA%E1%83%95%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Muhaf%C4%B1zlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (462)
+## Pages in this category (471)
 
 - [[8123]]
 - [[Aitro Koornacht]]
@@ -50,6 +61,12 @@ tags:
 - [[Candra Tymon's father]]
 - [[Carrier (guard)]]
 - [[Carter (sentry)]]
+- [[Category - Bodyguards|Category:Bodyguards]]
+- [[Category - Correction officers|Category:Correction officers]]
+- [[Category - Death trooper units|Category:Death trooper units]]
+- [[Category - Hutt enforcers|Category:Hutt enforcers]]
+- [[Category - Jedi Temple Guards|Category:Jedi Temple Guards]]
+- [[Category - Naboo Palace Guards|Category:Naboo Palace Guards]]
 - [[Ceoloe]]
 - [[Charpp]]
 - [[Chong]]
@@ -333,6 +350,7 @@ tags:
 - [[Unidentified Dorun guard]]
 - [[Unidentified droid bouncer]]
 - [[Unidentified Dulok (X)]]
+- [[Unidentified Duros man]]
 - [[Unidentified Gamorrean guard]]
 - [[Unidentified Gamorrean guard (employee of the month)]]
 - [[Unidentified Gamorrean palace guard]]
@@ -358,7 +376,9 @@ tags:
 - [[Unidentified human guard (Dalna)]]
 - [[Unidentified Human guard (dark skin)]]
 - [[Unidentified Human guard (Uda-Khalid)]]
+- [[Unidentified human man (Thelj)]]
 - [[Unidentified human spice den guard]]
+- [[Unidentified human woman (Thelj)]]
 - [[Unidentified Hutt guard]]
 - [[Unidentified Imperial guard]]
 - [[Unidentified Imperial guard (Quiggold)]]

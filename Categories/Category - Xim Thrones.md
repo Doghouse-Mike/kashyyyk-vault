@@ -1,11 +1,18 @@
 ---
 title: "Category:Xim Thrones"
+aliases:
+  - "Category:Xim Thrones"
+source: "https://starwars.fandom.com/wiki/Category:Xim_Thrones"
+revision: 13238248
+archived: 2026-12-22
+categories:
+  - "[[Category - Throneworlds]]"
+  - "[[Category - Xim's empire planets]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Xim Thrones
+This category is for the [[Xim Thrones]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

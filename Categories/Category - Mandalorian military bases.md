@@ -1,11 +1,20 @@
 ---
 title: "Category:Mandalorian military bases"
+aliases:
+  - "Category:Mandalorian military bases"
+source: "https://starwars.fandom.com/wiki/Category:Mandalorian_military_bases"
+revision: 13627184
+archived: 2026-12-22
+categories:
+  - "[[Category - Mandalorian culture]]"
+  - "[[Category - Military bases by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Mandalorian military bases
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Obiekty_wojskowe_Mandalorian)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

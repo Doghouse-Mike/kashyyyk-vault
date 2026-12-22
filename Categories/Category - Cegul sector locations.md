@@ -1,21 +1,29 @@
 ---
 title: "Category:Cegul sector locations"
+aliases:
+  - "Category:Cegul sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Cegul_sector_locations"
+revision: 14901477
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cegul sector locations
+Locations in the [[Cegul sector - Legends|Cegul sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (36)
+## Pages in this category (37)
 
 - [[Askaj system]]
 - [[Askaj system - Legends|Askaj system/Legends]]
 - [[Besberra]]
 - [[Besberra system]]
 - [[Besberra system - Legends|Besberra system/Legends]]
+- [[Category - Askaj system locations|Category:Askaj system locations]]
 - [[Cegul system]]
 - [[Cegul system - Legends|Cegul system/Legends]]
 - [[Chundu system]]

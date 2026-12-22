@@ -3,8 +3,8 @@ title: "HK-24 series assassin droid"
 aliases:
   - "HK-24"
 source: "https://starwars.fandom.com/wiki/HK-24_series_assassin_droid"
-revision: 15356864
-archived: 2026-12-02
+revision: 15893549
+archived: 2026-12-21
 categories:
   - "[[Category - Czerka Arms products]]"
   - "[[Category - Droids with masculine programming]]"
@@ -153,7 +153,7 @@ The HK-24 assassin droid first appeared in [[Knights of the Old Republic 13|*Kni
 [^EyesPrize-12]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Eyes on the Prize" on Ord Mantell
 [^Modifications-13]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "A Few Modifications" on Ord Mantell
 [^MessageShebs-14]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — The message *Updates on our little friend* from Lane Vizla
-[^jjm-15]: [*Star Wars: Knights of the Old Republic #14*](https://www.farawaypress.com/comics/swknights/swkotor14.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211053723/https://www.farawaypress.com/comics/swknights/swkotor14.html))
+[^jjm-15]: [*Star Wars: Knights of the Old Republic #14*](https://www.farawaypress.com/comics/swknights/swkotor14.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211053723/https://www.farawaypress.com/comics/swknights/swkotor14.html))
 
 In other languages
 

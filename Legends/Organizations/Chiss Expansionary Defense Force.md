@@ -8,8 +8,8 @@ aliases:
   - "Expansionary Defense Force"
   - "Expansionary Fleet"
 source: "https://starwars.fandom.com/wiki/Chiss_Expansionary_Defense_Force"
-revision: 15797236
-archived: 2026-12-02
+revision: 15899563
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Militaries]]"
@@ -75,7 +75,7 @@ Standard CEDF officers wore black uniforms with patches colored to relate to the
 
 Chiss Clawcraft
 
-The fleet used [[Starfighter - Legends|starfighter]] [[Carrier - Legends|carriers]], [[Armored personnel carrier - Legends|armored personnel carriers]], [[Gunboat - Legends|heavy gunboats]], and [[Cruiser - Legends|assault cruisers]]. [[Chiss Star Destroyer|Chiss Star Destroyers]], and [[AirStraeker|AirStraekers]] were used by the force, later on, [[Nssis-class Clawcraft|*Nssis*-class Clawcraft]] would be used later on, since they would inherit them from [[Empire of the Hand]]. Transports included [[Dropship - Legends|drop ships]] and [[Assault shuttle - Legends|assault shuttles]].
+The fleet used [[Starfighter - Legends|starfighter]] [[Carrier - Legends|carriers]], [[Armored personnel carrier - Legends|armored personnel carriers]], [[Gunboat - Legends|heavy gunboats]], [[Light corvette - Legends|light corvettes]], [[Frigate - Legends|frigates]] and [[Cruiser - Legends|assault cruisers]]. [[Chiss Star Destroyer|Chiss Star Destroyers]], and [[AirStraeker|AirStraekers]] were used by the force, later on, [[Nssis-class Clawcraft|*Nssis*-class Clawcraft]] would be used later on, since they would inherit them from [[Empire of the Hand]]. Transports included [[Dropship - Legends|drop ships]] and [[Assault shuttle - Legends|assault shuttles]].
 
 [[Chiss commando|Chiss commandos]] wore camouflaged color-shifting, [[Fractal-pattern armor|fractal-pattern armor]] that allowed them to sneak across battlefields with ease, and carried [[Demolition satchel|demolition satchels]] and [[Charric - Legends|charric]] guns. They were deployed on specialist tasks such as the placement of [[Vape charge|vape charges]] on selected locations. Other variants include [[Sniper - Legends|sharpshooters]], pilots, and [[Chiss warrior - Legends|soldiers]].
 
@@ -150,4 +150,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Chiss_Yay%C4%B1l%C4%B1mc%C4%B1_Savunma_G%C3%BCc%C3%BC)
 
 - Related categories:
-- Chiss Ascendancy military
+- [[Category - Chiss Ascendancy military|Chiss Ascendancy military]]

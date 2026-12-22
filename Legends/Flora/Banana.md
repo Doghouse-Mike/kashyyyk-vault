@@ -1,8 +1,8 @@
 ---
 title: "Banana"
 source: "https://starwars.fandom.com/wiki/Banana"
-revision: 15794945
-archived: 2026-12-02
+revision: 15894546
+archived: 2026-12-21
 categories:
   - "[[Category - Fruits and vegetables]]"
   - "[[Category - Legends articles]]"
@@ -14,7 +14,7 @@ tags:
 ---
 **Other version:** [[Long fruit|Canon]]
 
-**Bananas** were a [[Color - Legends|yellowish-green]] [[Fruit - Legends|fruit]] found in [[The galaxy - Legends|the galaxy]]. They sometimes had brown spots after growing too ripe. Bananas were typically the shape of a crescent.
+**Bananas** were a [[Color - Legends|yellowish-green]] [[Fruit - Legends|fruit]] found in [[The galaxy - Legends|the galaxy]].[^JJJ-1] They were typically shaped like a crescent and sometimes developed brown spots after growing too ripe.
 
 ## Appearances
 
@@ -30,6 +30,10 @@ tags:
 ### Non-canon sources
 
 - *[[Monsters and Aliens from George Lucas]]*
+
+## Notes and references
+
+[^JJJ-1]: *[[Star Wars - Jar Jar's Journey Adventure Book|Star Wars: Jar Jar's Journey Adventure Book]]*
 
 ## External links
 

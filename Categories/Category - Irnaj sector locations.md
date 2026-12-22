@@ -1,11 +1,19 @@
 ---
 title: "Category:Irnaj sector locations"
+aliases:
+  - "Category:Irnaj sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Irnaj_sector_locations"
+revision: 15021887
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - Western Reaches locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Irnaj sector locations
+Locations in the [[Irnaj sector - Legends|Irnaj sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

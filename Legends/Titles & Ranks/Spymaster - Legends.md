@@ -3,8 +3,8 @@ title: "Spymaster/Legends"
 aliases:
   - "Spymaster/Legends"
 source: "https://starwars.fandom.com/wiki/Spymaster/Legends"
-revision: 14425393
-archived: 2026-12-03
+revision: 15892941
+archived: 2026-12-21
 categories:
   - "[[Category - Bothan titles]]"
   - "[[Category - Legends articles]]"
@@ -23,10 +23,11 @@ tags:
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - [[Cartel Market|*Star Wars: The Old Republic* Cartel Market]]
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]*
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 
 ## Sources
 
 - *[[Shadows of the Empire Sourcebook]]*
 
 - Related categories:
-- Spies
+- [[Category - Spies|Spies]]

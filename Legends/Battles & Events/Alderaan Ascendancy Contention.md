@@ -3,8 +3,8 @@ title: "Alderaan Ascendancy Contention"
 aliases:
   - "Alderaanian Ascendancy Contention"
 source: "https://starwars.fandom.com/wiki/Alderaan_Ascendancy_Contention"
-revision: 15755698
-archived: 2026-12-02
+revision: 15899198
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Alderaan]]"
   - "[[Category - Conflicts during the Great Peace of the Republic]]"
@@ -108,7 +108,7 @@ According to Aidan Hennessy, his Pello Scrambas entry was supposed to indicate t
 - [[The Official Star Wars Fact File 86|*The Official Star Wars Fact File* 86]] CBA 1-4: Joruus C'Baoth (Indirect mention only)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/QuentinGeorge/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/QuentinGeorge/3) is defunct)
+   [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/quentingeorge/3) — [[Darth NTM]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/quentingeorge/3) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. I, II ("C'baoth, Jorus and Joruus," "House of Antilles")
 - [[Star Wars - The Official Starships & Vehicles Collection 29|*Star Wars: The Official Starships & Vehicles Collection* 29]]
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
@@ -141,7 +141,7 @@ According to Aidan Hennessy, his Pello Scrambas entry was supposed to indicate t
 [^RCR-15]: *[[Star Wars Roleplaying Game Revised Core Rulebook]]*
 [^OF-16]: [[Outbound Flight (novel)|*Outbound Flight*]]
 [^Wording-17]: The wording of *[[Dark Force Rising]]* can be seen in the article's opening quote; in *[[Dark Force Rising Sourcebook]]*, the following is stated: "\[...\] *[[High Council of Alderaan|Alderaan's ruling council]] had deadlocked three times trying to decide which family line should receive the [[Viceroy - Legends|Viceroy]] title* \[...\]."
-[^Blog-18]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/QuentinGeorge/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/QuentinGeorge/3) is defunct)
+[^Blog-18]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/quentingeorge/3) — [[Darth NTM]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/quentingeorge/3) is defunct)
 
 In other languages
 

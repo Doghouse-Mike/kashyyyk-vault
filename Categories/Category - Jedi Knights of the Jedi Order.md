@@ -1,15 +1,28 @@
 ---
 title: "Category:Jedi Knights of the Jedi Order"
+aliases:
+  - "Category:Jedi Knights of the Jedi Order"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_Knights_of_the_Jedi_Order"
+revision: 13605302
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi Knights]]"
+  - "[[Category - Jedi of the Jedi Order]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jedi Knight|Jedi Knights]] of the [[Jedi Order]].
 
-# Jedi Knights of the Jedi Order
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Caballeros_Jedi_de_la_Orden_Jedi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%93%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%90%E1%83%98%E1%83%9C%E1%83%93%E1%83%98_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jedi_D%C3%BCzeni%27nin_Jedi_%C5%9E%C3%B6valyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (116)
+## Pages in this category (120)
 
 - [[Akar-Deshu]]
 - [[Aldren Dayos]]
@@ -27,6 +40,10 @@ tags:
 - [[Cal Kestis]]
 - [[Cale Berkona]]
 - [[Cardiff Baye]]
+- [[Category - Jedi Knights during the High Republic Era|Category:Jedi Knights during the High Republic Era]]
+- [[Category - Jedi Temple Guards|Category:Jedi Temple Guards]]
+- [[Category - Post-Ruusan Jedi Knights|Category:Post-Ruusan Jedi Knights]]
+- [[Category - Pre-Ruusan Jedi Knights|Category:Pre-Ruusan Jedi Knights]]
 - [[Charlin Plaka]]
 - [[Crian Maru]]
 - [[Cyruss Okent]]

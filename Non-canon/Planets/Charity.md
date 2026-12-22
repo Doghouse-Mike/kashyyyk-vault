@@ -1,10 +1,11 @@
 ---
 title: "Charity"
 source: "https://starwars.fandom.com/wiki/Charity"
-revision: 15643871
-archived: 2026-12-02
+revision: 15895520
+archived: 2026-12-21
 categories:
   - "[[Category - Ice planets]]"
+  - "[[Category - Mining planets]]"
   - "[[Category - Non-canon Legends articles]]"
 system:
   - "[[Unidentified star system (Charity)]]"
@@ -26,6 +27,8 @@ other_species:
 major_cities:
   - "[[Starport (Charity)]]"
   - "[[Vehrdampat]]"
+exports:
+  - "Cadmium"
 affiliation:
   - "[[Charity Cadmium Corporation]]"
 continuity: "Non-canon"
@@ -50,15 +53,19 @@ tags:
 > | Fauna | [[Cadmium elk]][^ACAC-1] |
 > | **Societal information** | |
 > | Other species | [[Human - Legends\|Human]][^ACAC-1] |
-> | Major cities | [[Starport (Charity)\|Starport]][^ACAC-1]<br>• [[Vehrdampat]][^ACAC-1] |
+> | Major cities | • [[Starport (Charity)\|Starport]][^ACAC-1]<br>• [[Vehrdampat]][^ACAC-1] |
+> | Major exports | [[Cadmium]][^ACAC-1] |
 > | Affiliation | [[Charity Cadmium Corporation]][^ACAC-1] |
 
 **Charity** was an [[Water - Legends|ice]] [[Planet - Legends|planet]] which was located in a [[Unidentified star system (Charity)|star system]] in [[The galaxy - Legends|the galaxy]].[^ACAC-1]
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 
 [^ACAC-1]: "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]]
+
+- Related categories:
+- [[Category - Charity locations|Charity locations]]

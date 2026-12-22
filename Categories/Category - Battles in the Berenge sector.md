@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles in the Berenge sector"
+aliases:
+  - "Category:Battles in the Berenge sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Berenge_sector"
+revision: 15433270
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles in the Rayter sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Berenge sector
+Battles in the [[Berenge sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

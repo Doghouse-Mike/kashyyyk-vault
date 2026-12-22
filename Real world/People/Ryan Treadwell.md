@@ -1,8 +1,8 @@
 ---
 title: "Ryan Treadwell"
 source: "https://starwars.fandom.com/wiki/Ryan_Treadwell"
-revision: 15833136
-archived: 2026-12-03
+revision: 15894112
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars game developers]]"
 kind: "People"
@@ -21,13 +21,15 @@ tags:
 > ―Ryan Treadwell
 >
 
-**Ryan Treadwell** was lead producer at [[Aspyr Media]] on their *[[Star Wars - Knights of the Old Republic – Remake|Star Wars: Knights of the Old Republic – Remake]]*.[^SW-1]
+**Ryan Treadwell** was lead producer at [[Aspyr Media]] on their *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*.[^SW-1]
 
-## Gameography
+## Works
+
+### Gameography
 
 | Year | Title | Contribution |
 | --- | --- | --- |
-| TBA | *[[Star Wars - Knights of the Old Republic – Remake\|Star Wars: Knights of the Old Republic – Remake]]* | Lead producer[^SW-1] |
+| TBA | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic Remake]]* | Lead producer[^SW-1] |
 
 ## Sources
 

@@ -1,16 +1,28 @@
 ---
 title: "Category:Star Wars Galaxy of Creatures"
+aliases:
+  - "Category:Star Wars Galaxy of Creatures"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Galaxy_of_Creatures"
+revision: 11999528
+archived: 2026-12-22
+categories:
+  - "[[Category - StarWarsKids.com]]"
+  - "[[Category - YouTube series]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+*[[Star Wars Galaxy of Creatures]]*.
 
-# Star Wars Galaxy of Creatures
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Star_Wars_Galaxy_of_Creatures)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (4)
+## Pages in this category (5)
 
+- [[Category - Star Wars Galaxy of Creatures episodes|Category:Star Wars Galaxy of Creatures episodes]]
 - [[Galactic Society of Creature Enthusiasts Activity Journal]]
 - [[Galaxy of Creatures Season 1]]
 - [[Galaxy of Creatures Season 2]]

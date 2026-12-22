@@ -4,8 +4,8 @@ aliases:
   - "Grizmallti-Gungan wars"
   - "Grizmallti–Gungan wars"
 source: "https://starwars.fandom.com/wiki/Human-Gungan_conflicts"
-revision: 15882238
-archived: 2026-12-02
+revision: 15895316
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Naboo]]"
   - "[[Category - Canon articles]]"

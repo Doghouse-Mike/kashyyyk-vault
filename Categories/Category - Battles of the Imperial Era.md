@@ -1,15 +1,27 @@
 ---
 title: "Category:Battles of the Imperial Era"
+aliases:
+  - "Category:Battles of the Imperial Era"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Imperial_Era"
+revision: 15435788
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by era]]"
+  - "[[Category - Conflicts during the Imperial Era]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles that took place during the [[Imperial Era]] ([[19 BBY]]–[[5 ABY]]).
 
-# Battles of the Imperial Era
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%94%E1%83%9E%E1%83%9D%E1%83%A5%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0mparatorluk_Devri_sava%C5%9Flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (207)
+## Pages in this category (243)
 
 - [[Ambush in the Halthor sector]]
 - [[Ambush of the Maya Pei Brigade]]
@@ -87,8 +99,45 @@ tags:
 - [[Capture of Omega]]
 - [[Capture of the King's Ransom]]
 - [[Cargo Dock Clash]]
+- [[Category - Battles of Jaylen Vrax's campaign|Category:Battles of Jaylen Vrax's campaign]]
+- [[Category - Battles of Nightswan's campaign|Category:Battles of Nightswan's campaign]]
+- [[Category - Battles of the Bandit purges|Category:Battles of the Bandit purges]]
+- [[Category - Battles of the Berch Teller campaign|Category:Battles of the Berch Teller campaign]]
+- [[Category - Battles of the campaign to rebuild the Shadow Collective|Category:Battles of the campaign to rebuild the Shadow Collective]]
+- [[Category - Battles of the campaigns of Saw Gerrera's Partisans|Category:Battles of the campaigns of Saw Gerrera's Partisans]]
+- [[Category - Battles of the campaigns of the Cloud-Riders|Category:Battles of the campaigns of the Cloud-Riders]]
+- [[Category - Battles of the early rebellion against the Galactic Empire|Category:Battles of the early rebellion against the Galactic Empire]]
+- [[Category - Battles of the Galactic Civil War|Category:Battles of the Galactic Civil War]]
+- [[Category - Battles of the Great Jedi Purge|Category:Battles of the Great Jedi Purge]]
+- [[Category - Battles of the Great Purge of Mandalore|Category:Battles of the Great Purge of Mandalore]]
+- [[Category - Battles of the hunt for Kundri Fathom|Category:Battles of the hunt for Kundri Fathom]]
+- [[Category - Battles of the hunt for Maul|Category:Battles of the hunt for Maul]]
+- [[Category - Battles of the Hunt for Valance|Category:Battles of the Hunt for Valance]]
+- [[Category - Battles of the Imperial-Mustafarian conflict|Category:Battles of the Imperial-Mustafarian conflict]]
+- [[Category - Battles of the Imperial–Grysk conflict|Category:Battles of the Imperial–Grysk conflict]]
+- [[Category - Battles of the Liberation of Chorin|Category:Battles of the Liberation of Chorin]]
+- [[Category - Battles of the Mandalorian Civil War (Imperial Era)|Category:Battles of the Mandalorian Civil War (Imperial Era)]]
+- [[Category - Battles of the Mimban Campaign|Category:Battles of the Mimban Campaign]]
+- [[Category - Battles of the Mourner's Wail Syndicate-Unbroken Clan war|Category:Battles of the Mourner's Wail Syndicate-Unbroken Clan war]]
+- [[Category - Battles of the Nikardun campaigns|Category:Battles of the Nikardun campaigns]]
+- [[Category - Battles of the occupation of Kashyyyk|Category:Battles of the occupation of Kashyyyk]]
+- [[Category - Battles of the Occupation of Serenno|Category:Battles of the Occupation of Serenno]]
+- [[Category - Battles of the Pacification of the Esuain sector|Category:Battles of the Pacification of the Esuain sector]]
+- [[Category - Battles of the Purge of Alderaanians|Category:Battles of the Purge of Alderaanians]]
+- [[Category - Battles of the Quest for Tanalorr|Category:Battles of the Quest for Tanalorr]]
+- [[Category - Battles of the Quest for the Kyber Saber Crystals|Category:Battles of the Quest for the Kyber Saber Crystals]]
+- [[Category - Battles of the Rebellion on Tao|Category:Battles of the Rebellion on Tao]]
+- [[Category - Battles of the Ryloth Insurgency|Category:Battles of the Ryloth Insurgency]]
+- [[Category - Battles of the Scourge crisis|Category:Battles of the Scourge crisis]]
+- [[Category - Battles of the Shu-Torun War|Category:Battles of the Shu-Torun War]]
+- [[Category - Battles of the Trade wars|Category:Battles of the Trade wars]]
+- [[Category - Battles of the Uprising on Skako Minor|Category:Battles of the Uprising on Skako Minor]]
+- [[Category - Battles of the uprisings against the Galactic Empire|Category:Battles of the uprisings against the Galactic Empire]]
+- [[Category - Battles of the War against the Sith|Category:Battles of the War against the Sith]]
+- [[Category - Battles of the War of the Bounty Hunters|Category:Battles of the War of the Bounty Hunters]]
 - [[Chase on Milvayne]]
 - [[Circle Bay mayor's office protest]]
+- [[Clash on Coruscant]]
 - [[Conflict over agriworlds]]
 - [[Confrontation at Zyzek]]
 - [[Conquest of Yar Togna]]
@@ -163,7 +212,6 @@ tags:
 - [[Reinforcement of Thila]]
 - [[Rescue of Edmon Rampart]]
 - [[Retreat from Gaulus]]
-- [[Retreat from Parcelus Minor]]
 - [[Revolt in an Imperial prison]]
 - [[Riots on Ingo]]
 - [[Second attack on the Son-tuul Pride]]

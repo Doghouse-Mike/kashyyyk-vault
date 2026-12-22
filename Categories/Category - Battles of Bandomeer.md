@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Bandomeer"
+aliases:
+  - "Category:Battles of Bandomeer"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Bandomeer"
+revision: 12359269
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Meerian sector]]"
+  - "[[Category - Meerian culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Bandomeer
+Battles, missions, conflicts, etc. on or around [[Bandomeer - Legends|Bandomeer]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

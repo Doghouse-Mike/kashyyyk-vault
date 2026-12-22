@@ -1,11 +1,17 @@
 ---
 title: "Category:Behebothians"
+aliases:
+  - "Category:Behebothians"
+source: "https://starwars.fandom.com/wiki/Category:Behebothians"
+revision: 961040
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Behebothians
+People living on [[Beheboth]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

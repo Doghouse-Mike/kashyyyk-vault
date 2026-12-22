@@ -1,15 +1,26 @@
 ---
 title: "Category:Incom Corporation products"
+aliases:
+  - "Category:Incom Corporation products"
+source: "https://starwars.fandom.com/wiki/Category:Incom_Corporation_products"
+revision: 13207089
+archived: 2026-12-22
+categories:
+  - "[[Category - Incom Corporation]]"
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Incom Corporation]].
 
-# Incom Corporation products
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/:Categor%C3%ADa:Productos_de_la_Corporaci%C3%B3n_Incom)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%90_%E1%83%98%E1%83%9C%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (140)
+## Pages in this category (152)
 
 - [['Explorer' Scout Ship|"Explorer" Scout Ship]]
 - [[1L10 drive]]
@@ -39,6 +50,18 @@ tags:
 - [[B7Y plasma phase coil]]
 - [[Bror Jace's T-65 X-wing]]
 - [[BT-45D U-wing]]
+- [[Category - A-24 Sleuth-class scout ships|Category:A-24 Sleuth-class scout ships]]
+- [[Category - Alpha-52 starfighters|Category:Alpha-52 starfighters]]
+- [[Category - Explorer Scout Ships|Category:Explorer Scout Ships]]
+- [[Category - I-7 Howlrunners|Category:I-7 Howlrunners]]
+- [[Category - Shock Hauler 33s|Category:Shock Hauler 33s]]
+- [[Category - Snowspeeders|Category:Snowspeeders]]
+- [[Category - UT-60D U-wing starfighter - support crafts|Category:UT-60D U-wing starfighter/support crafts]]
+- [[Category - X-wing starfighter models|Category:X-wing starfighter models]]
+- [[Category - X-wing starfighters|Category:X-wing starfighters]]
+- [[Category - X4 Gunships|Category:X4 Gunships]]
+- [[Category - Z-95 Headhunter models|Category:Z-95 Headhunter models]]
+- [[Category - Z-95 Headhunters|Category:Z-95 Headhunters]]
 - [[CF9 Crossfire starfighter]]
 - [[Corsair - Legends|Corsair/Legends]]
 - [[CX-5011 PeopleMover]]

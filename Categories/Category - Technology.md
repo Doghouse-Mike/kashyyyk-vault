@@ -1,15 +1,35 @@
 ---
 title: "Category:Technology"
+aliases:
+  - "Category:Technology"
+source: "https://starwars.fandom.com/wiki/Category:Technology"
+revision: 13514858
+archived: 2026-12-22
+categories:
+  - "[[Category - Overpopulated categories]]"
+  - "[[Category - Science]]"
+kind: "Science & Nature"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for technology in [[The galaxy - Legends|the galaxy]].
 
-# Technology
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Technologie)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Tecnolog%C3%ADa)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Technologie)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Technologie)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Technika)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Tecnologia)
+- [svenska](https://starwars.fandom.com/sv/wiki/Kategori:Teknologi)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Teknoloji)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (409)
+## Pages in this category (433)
 
 - [['Longshot' fire-control system|"Longshot" fire-control system]]
 - [['Pheromone Zone' Generator|"Pheromone Zone" Generator]]
@@ -70,6 +90,30 @@ tags:
 - [[Carbon scoring]]
 - [[Carbon scoring - Legends|Carbon scoring/Legends]]
 - [[Catalyst reactant cradle]]
+- [[Category - Animal equipment|Category:Animal equipment]]
+- [[Category - Armor|Category:Armor]]
+- [[Category - Communications|Category:Communications]]
+- [[Category - Components|Category:Components]]
+- [[Category - Consumables storage and processing|Category:Consumables storage and processing]]
+- [[Category - Countermeasures|Category:Countermeasures]]
+- [[Category - Data storage and processing|Category:Data storage and processing]]
+- [[Category - Droid technology|Category:Droid technology]]
+- [[Category - Hypothetical technology|Category:Hypothetical technology]]
+- [[Category - Ion technology|Category:Ion technology]]
+- [[Category - Nanotechnology|Category:Nanotechnology]]
+- [[Category - Nasan Godera's projects|Category:Nasan Godera's projects]]
+- [[Category - Safety devices|Category:Safety devices]]
+- [[Category - Satellites|Category:Satellites]]
+- [[Category - Self-service terminals|Category:Self-service terminals]]
+- [[Category - Sensors|Category:Sensors]]
+- [[Category - Shields|Category:Shields]]
+- [[Category - Survival gear|Category:Survival gear]]
+- [[Category - Technology by faction|Category:Technology by faction]]
+- [[Category - Technology by type|Category:Technology by type]]
+- [[Category - Technology companies|Category:Technology companies]]
+- [[Category - Tools|Category:Tools]]
+- [[Category - Waste disposal|Category:Waste disposal]]
+- [[Category - Weapons|Category:Weapons]]
 - [[Central poise steering system]]
 - [[Centrifuge]]
 - [[Charge looper]]
@@ -97,6 +141,7 @@ tags:
 - [[Creature Caretakers Activation Scan Point]]
 - [[Credit changer]]
 - [[Cross-converter]]
+- [[Crystal array]]
 - [[Crystal growth tray]]
 - [[Crystal matrix]]
 - [[Crystal modulator]]
@@ -124,6 +169,7 @@ tags:
 - [[Dream sucking device]]
 - [[Droid deactivator]]
 - [[Droid vision phoropter]]
+- [[DX-300 traffic package]]
 - [[EAU chip]]
 - [[Electrochemical cell]]
 - [[Electrostatic dome]]
@@ -193,7 +239,6 @@ tags:
 - [[Hypermatter generator]]
 - [[Hypersonic oven]]
 - [[Hypno-imprinting]]
-- [[Identi-beacon]]
 - [[Identikit]]
 - [[Immobilizer beam]]
 - [[Impeller field]]
@@ -308,7 +353,6 @@ tags:
 - [[Reactor tub]]
 - [[Reader]]
 - [[Record cube]]
-- [[Relay beacon]]
 - [[Relay module]]
 - [[Remote DVI Activator - Legends|Remote DVI Activator/Legends]]
 - [[Remote text data scanner]]

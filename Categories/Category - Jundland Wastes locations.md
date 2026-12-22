@@ -1,15 +1,25 @@
 ---
 title: "Category:Jundland Wastes locations"
+aliases:
+  - "Category:Jundland Wastes locations"
+source: "https://starwars.fandom.com/wiki/Category:Jundland_Wastes_locations"
+revision: 11978013
+archived: 2026-12-22
+categories:
+  - "[[Category - Tatooine locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations in the [[Jundland Wastes - Legends|Jundland Wastes]] on the planet of [[Tatooine - Legends|Tatooine]].
 
-# Jundland Wastes locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%90%E1%83%9C%E1%83%93%E1%83%9A%E1%83%94%E1%83%9C%E1%83%93%E1%83%98%E1%83%A1_%E1%83%95%E1%83%94%E1%83%A0%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (111)
+## Pages in this category (112)
 
 - [[Abandoned Czerka Mining Complex]]
 - [[Abandoned Mine]]
@@ -26,6 +36,7 @@ tags:
 - [[Bloodgouge's Lair]]
 - [[Breezefield Farms]]
 - [[Camp Karnori]]
+- [[Category - Jundland Chasm locations|Category:Jundland Chasm locations]]
 - [[Cheenee Rift]]
 - [[Chieftain's Cave]]
 - [[Chuaro Farmstead]]

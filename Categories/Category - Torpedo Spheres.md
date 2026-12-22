@@ -1,11 +1,17 @@
 ---
 title: "Category:Torpedo Spheres"
+aliases:
+  - "Category:Torpedo Spheres"
+source: "https://starwars.fandom.com/wiki/Category:Torpedo_Spheres"
+revision: 7442050
+archived: 2026-12-22
+categories:
+  - "[[Category - Loronar Corporation products]]"
+  - "[[Category - Starship superweapons]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Torpedo Spheres
+This category is for [[Torpedo Sphere - Legends|Torpedo Spheres]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

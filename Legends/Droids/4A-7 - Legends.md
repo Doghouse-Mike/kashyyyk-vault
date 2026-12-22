@@ -4,8 +4,8 @@ aliases:
   - "4A-7/Legends"
   - "4a7"
 source: "https://starwars.fandom.com/wiki/4A-7/Legends"
-revision: 15591147
-archived: 2026-12-02
+revision: 15890225
+archived: 2026-12-21
 categories:
   - "[[Category - Droids of the Confederacy of Independent Systems]]"
   - "[[Category - Droids with he - him pronouns]]"
@@ -44,7 +44,7 @@ tags:
 > | Date destroyed | [[22 BBY - Legends\|22 BBY]],[^TERC-2] [[Teth - Legends\|Teth]][^TCW-novel-3] |
 > | Manufacturer | [[Arakyd Industries - Legends\|Arakyd Industries]][^tcwce-4] |
 > | Model | Early [[RA-7 protocol droid - Legends\|RA-7 protocol droid]] prototype |
-> | Class | [[Espionage droid]][^tcwce-4] |
+> | Class | [[Espionage droid - Legends\|Espionage droid]][^tcwce-4] |
 > | **Technical specifications** | |
 > | Height | 1.7 [[Meter - Legends\|meters]][^tcwce-4] |
 > | Gender | [[Gender - Legends\|Masculine programming]][^tcwce-4] |

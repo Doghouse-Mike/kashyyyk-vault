@@ -1,8 +1,8 @@
 ---
 title: "Crimson Reign 5"
 source: "https://starwars.fandom.com/wiki/Crimson_Reign_5"
-revision: 15834163
-archived: 2026-12-02
+revision: 15885563
+archived: 2026-12-21
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -148,12 +148,12 @@ Characters
 
 Events
 
-| - [[Imperial Era]]   - [[Attack on the Executor\|Attack on the *Executor*]] (Mentioned only)   - [[Auction for Han Solo]] (Indirect mention only)   - [[Battle of Panisia]] (Indirect mention only)   - [[Duel on the Vermillion\|Duel on the *Vermillion*]] (In flashback(s))   - [[Great Jedi Purge]] (Mentioned only)   - [[Showdown on Savareen]] (In flashback(s))   - [[War against the Sith]]     - [[Assassination of the Emperor's Royal Guard]] (Mentioned only)     - [[Heist on Vader's Castle]] (Mentioned only)     - [[Mission to a dark side hellscape]] (First appearance)     - [[Syndicate War]] (Mentioned only) |
+| - [[Imperial Era]]   - [[Attack on the Executor\|Attack on the *Executor*]] (Mentioned only)   - [[Auction for Han Solo]] (Indirect mention only)   - [[Battle of Panisia]] (Indirect mention only)   - [[Duel on the Vermillion\|Duel on the *Vermillion*]] (In flashback(s))   - [[Great Jedi Purge]] (Mentioned only)   - [[Showdown on Savareen]] (In flashback(s))   - [[War against the Sith]]     - [[Assassination of the Emperor's Royal Guard]] (Mentioned only)     - [[Heist on Vader's Castle]] (Mentioned only)     - [[Mission to the Pit of Kerang]] (First appearance)     - [[Syndicate War]] (Mentioned only) |
 | --- |
 
 Locations
 
-| - [[The galaxy]]   - [[Core Worlds]]     - [[Corellian sector]] (In flashback(s))       - [[Corellian system\|Corellia system]] (In flashback(s))         - [[Corellia]] (In flashback(s))           - [[Coronet City]] (In flashback(s))             - [[Den of the White Worms]] (In flashback(s))               - [[The Sinkhole]] (In flashback(s))     - [[Corusca sector]]       - [[Coruscant subsector]]         - [[Coruscant system]]           - [[Coruscant]]             - [[Imperial City]]               - [[Federal District]]                 - [[Imperial Palace]]                   - [[Palace spire]]                     - [[Emperor's throne room (Imperial Palace)\|Emperor's throne room]]   - [[Pit of Kerang\|Dark side hellscape]] (First identified as dark side hellscape)   - [[Jekara]] (In flashback(s))   - [[Outer Rim Territories]] (In flashback(s))     - [[Mustafar]] (Mentioned only)       - [[Fortress Vader]] (Mentioned only)     - [[Savareen sector]] (In flashback(s))       - [[Savareen system]] (In flashback(s))         - [[Savareen]] (In flashback(s)) |
+| - [[The galaxy]]   - [[Core Worlds]]     - [[Corellian sector]] (In flashback(s))       - [[Corellian system\|Corellia system]] (In flashback(s))         - [[Corellia]] (In flashback(s))           - [[Coronet City]] (In flashback(s))             - [[Den of the White Worms]] (In flashback(s))               - [[The Sinkhole]] (In flashback(s))     - [[Corusca sector]]       - [[Coruscant subsector]]         - [[Coruscant system]]           - [[Coruscant]]             - [[Imperial City]]               - [[Federal District]]                 - [[Imperial Palace]]                   - [[Palace spire]]                     - [[Emperor's throne room (Imperial Palace)\|Emperor's throne room]]   - [[Jekara]] (In flashback(s))   - [[Outer Rim Territories]] (In flashback(s))     - [[Mustafar]] (Mentioned only)       - [[Fortress Vader]] (Mentioned only)     - [[Savareen sector]] (In flashback(s))       - [[Savareen system]] (In flashback(s))         - [[Savareen]] (In flashback(s))   - [[Pit of Kerang]] (First identified as dark side hellscape) |
 | --- |
 
 Organizations and titles

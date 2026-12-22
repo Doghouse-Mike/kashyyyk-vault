@@ -1,11 +1,22 @@
 ---
 title: "Category:Kalimahr locations"
+aliases:
+  - "Category:Kalimahr locations"
+source: "https://starwars.fandom.com/wiki/Category:Kalimahr_locations"
+revision: 14927947
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Tython system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the planet of [[Kalimahr - Legends|Kalimahr]].
 
-# Kalimahr locations
+In other languages
+
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Miejsca_na_Kalimahrze%E2%80%8E)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

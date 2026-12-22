@@ -1,15 +1,26 @@
 ---
 title: "Category:Campaigns during the Imperial Era"
+aliases:
+  - "Category:Campaigns during the Imperial Era"
+source: "https://starwars.fandom.com/wiki/Category:Campaigns_during_the_Imperial_Era"
+revision: 15518065
+archived: 2026-12-21
+categories:
+  - "[[Category - Campaigns by era]]"
+  - "[[Category - Conflicts during the Imperial Era]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for military campaigns that took place during the [[Imperial Era]] ([[19 BBY]]–[[5 ABY]]).
 
-# Campaigns during the Imperial Era
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%94%E1%83%9E%E1%83%9D%E1%83%A5%E1%83%98%E1%83%A1_%E1%83%99%E1%83%90%E1%83%9B%E1%83%9E%E1%83%90%E1%83%9C%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (49)
+## Pages in this category (54)
 
 - [[Anti-piracy campaign in the Esaga sector]]
 - [[Assassination attempts on Darth Vader]]
@@ -21,6 +32,12 @@ tags:
 - [[Campaign to rebuild the Shadow Collective]]
 - [[Campaigns of Saw Gerrera's Partisans]]
 - [[Campaigns of the Cloud-Riders]]
+- [[Category - Campaigns of Nightswan's campaign|Category:Campaigns of Nightswan's campaign]]
+- [[Category - Campaigns of the campaigns of Saw Gerrera's Partisans|Category:Campaigns of the campaigns of Saw Gerrera's Partisans]]
+- [[Category - Campaigns of the early rebellion against the Galactic Empire|Category:Campaigns of the early rebellion against the Galactic Empire]]
+- [[Category - Campaigns of the Great Jedi Purge|Category:Campaigns of the Great Jedi Purge]]
+- [[Category - Campaigns of the Nikardun campaigns|Category:Campaigns of the Nikardun campaigns]]
+- [[Category - Galactic Civil War campaigns|Category:Galactic Civil War campaigns]]
 - [[Chargona campaign]]
 - [[Culroon III campaign]]
 - [[Enslavement of Kashyyyk]]
@@ -31,7 +48,6 @@ tags:
 - [[Hunt for Valance]]
 - [[Jaylen Vrax's campaign]]
 - [[Khepi campaign]]
-- [[Kwymar Suppressions]]
 - [[Liberation of Chorin]]
 - [[Mimban Campaign]]
 - [[Nightswan's campaign]]

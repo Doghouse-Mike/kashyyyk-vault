@@ -3,8 +3,8 @@ title: "Monk/Legends"
 aliases:
   - "Monk/Legends"
 source: "https://starwars.fandom.com/wiki/Monk/Legends"
-revision: 15780455
-archived: 2026-12-02
+revision: 15893153
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Religious occupations]]"
@@ -29,6 +29,7 @@ A **monk** was a religious worker. The [[Qieg religion|religion]] of the [[Insec
 - *[[Dawn of the Jedi - Into the Void|Dawn of the Jedi: Into the Void]]* (and [[Dawn of the Jedi - Into the Void (audiobook)|audiobook]])
 - [[Dawn of the Jedi - Force Storm 1|*Dawn of the Jedi: Force Storm* 1]]
 - [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]] (Mentioned only)
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[The Final Exit]]" — [[Star Wars Adventure Journal 4|*Star Wars Adventure Journal* 4]] (reprinted in [[The Best of the Star Wars Adventure Journal, Issues 1-4|*The Best of the Star Wars Adventure Journal*, Issues 1-4]]; *[[Tales from the Empire]]*; *[[Classic Adventures - Volume Four — The Best of the Journal|Classic Adventures: Volume Four — The Best of the Journal]]*; [[Hyperspace - The Official Star Wars Fan Club|Hyperspace: The Official *Star Wars* Fan Club]]; and *[[Setkání v mlze]]*) (Mentioned only)

@@ -3,8 +3,8 @@ title: "Kadas'sa'Nikto"
 aliases:
   - "Green Nikto"
 source: "https://starwars.fandom.com/wiki/Kadas'sa'Nikto"
-revision: 15712058
-archived: 2026-12-02
+revision: 15897092
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Nikto subspecies]]"
@@ -78,6 +78,9 @@ Kadas'sa'Nikto first appeared in the [[1983]] [[Original trilogy|original trilog
 - *[[Star Wars Resistance Racer]]*
 - *[[A Vader Family Sithmas]]*
 - *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Bounty on Boba]]" — [[LEGO Star Wars 142|*LEGO Star Wars* 142]]
 
 ## Sources
 
@@ -114,4 +117,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%80%E3%83%83%E3%82%B5%E3%83%8B%E3%82%AF%E3%83%88)
 
 - Related categories:
-- Kadas'sa'Nikto
+- [[Category - Kadas'sa'Nikto|Kadas'sa'Nikto]]

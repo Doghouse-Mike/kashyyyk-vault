@@ -3,8 +3,8 @@ title: "Civic Level/Legends"
 aliases:
   - "Civic Level/Legends"
 source: "https://starwars.fandom.com/wiki/Civic_Level/Legends"
-revision: 14975460
-archived: 2026-12-02
+revision: 15901839
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Pau City locations]]"
@@ -30,3 +30,4 @@ The **Civic Level** on [[Utapau - Legends|Utapau]] was where [[Pau City - Legend
 
 - *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]] (First identified as Civic Level)
+- [[Star Wars - The Official Starships & Vehicles Collection 27|*Star Wars: The Official Starships & Vehicles Collection* 27]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Pau City]]

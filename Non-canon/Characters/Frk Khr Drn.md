@@ -1,14 +1,14 @@
 ---
 title: "Frk Khr Drn"
 source: "https://starwars.fandom.com/wiki/Frk_Khr_Drn"
-revision: 15196077
-archived: 2026-12-02
+revision: 15906243
+archived: 2026-12-21
 categories:
   - "[[Category - Duros]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with she - her pronouns]]"
   - "[[Category - Jedi trainees of the Jedi Order]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
 skin_color:
   - "Green"
 continuity: "Non-canon"
@@ -22,15 +22,15 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Duros]][^Revenge-1] |
+> | Species | [[Duros - Legends\|Duros]][^Revenge-1] |
 > | Pronouns | She/her[^Revenge-1] |
-> | Eye color | [[Color\|Red]][^Furball-2] |
+> | Eye color | [[Color - Legends\|Red]][^Furball-2] |
 > | Skin color | Green[^Furball-2] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Jedi Order]][^Revenge-1] |
-> | Masters | [[Cor (Jedi master)\|Cor]] ([[Jedi Master]])[^Revenge-1] |
+> | Affiliation(s) | [[Jedi Order - Legends\|Jedi Order]][^Revenge-1] |
+> | Masters | [[Cor (Jedi master)\|Cor]] ([[Jedi Master - Legends\|Jedi Master]])[^Revenge-1] |
 
-**Frk Khr Drn** was a [[Duros]] [[Padawan|Jedi apprentice]], who [[Jedi training (2)|trained]] under the [[Zabrak]] [[Jedi Master]] [[Cor (Jedi master)|Cor]].[^Revenge-1]
+**Frk Khr Drn** was a [[Duros - Legends|Duros]] [[Padawan - Legends|Padawan¦Jedi apprentice]], who [[Jedi training - Legends|trained]] under the [[Zabrak - Legends|Zabrak]] [[Jedi Master - Legends|Jedi Master]] [[Cor (Jedi master)|Cor]].[^Revenge-1]
 
 ## Appearances
 

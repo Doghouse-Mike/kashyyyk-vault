@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 45: Rite of Passage, Part 4"
   - "Star Wars: Republic 45: Rite of Passage, Part 4"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_45"
-revision: 14741325
-archived: 2026-12-03
+revision: 15890177
+archived: 2026-12-21
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -85,7 +85,7 @@ Characters
 
 Droid models
 
-| - [[Astronavigation droid]] - [[DZ-70 fugitive tracker droid]] - [[MD-series medical droid - Legends\|MD-series medical droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]]     - [[RM-2020 espionage droid]] |
+| - [[Astronavigation droid]] - [[DZ-70 fugitive tracker droid]] - [[MD-series medical droid - Legends\|MD-series medical droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]]     - [[RM-2020 espionage droid]] |
 | --- |
 
 Events

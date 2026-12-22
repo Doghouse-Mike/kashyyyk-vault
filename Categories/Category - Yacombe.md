@@ -1,11 +1,18 @@
 ---
 title: "Category:Yacombe"
+aliases:
+  - "Category:Yacombe"
+source: "https://starwars.fandom.com/wiki/Category:Yacombe"
+revision: 12478392
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - Religious workers]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yacombe
+This category is for members of the [[Yacombe]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

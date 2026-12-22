@@ -3,8 +3,8 @@ title: "The Final"
 aliases:
   - "Seezelslak's Cantina"
 source: "https://starwars.fandom.com/wiki/The_Final"
-revision: 15820599
-archived: 2026-12-03
+revision: 15888106
+archived: 2026-12-21
 categories:
   - "[[Category - Batuu dining establishments]]"
   - "[[Category - Canon articles]]"
@@ -73,3 +73,7 @@ Seezelslak ran radio advertisements for *The Final* that aired during [[Track Ta
 ## External links
 
 - [Behind the Creation of ‘Podracer Talk Radio’ with the Skywalker Sound Team](https://medium.com/@SkywalkerSound/behind-the-creation-of-podracer-talk-radio-with-the-skywalker-sound-team-66c605238480) by [[Lucas O. Seastrom]] on [medium.com](https://medium.com) ([backup link](https://web.archive.org/web/20260429172626/https://medium.com/@SkywalkerSound/behind-the-creation-of-podracer-talk-radio-with-the-skywalker-sound-team-66c605238480))
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B6%E3%83%BB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%AB)

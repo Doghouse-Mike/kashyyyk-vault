@@ -7,8 +7,8 @@ aliases:
   - "Star Wars: The Dawn of Defiance"
   - "The Dawn of Defiance"
 source: "https://starwars.fandom.com/wiki/Dawn_of_Defiance"
-revision: 15761580
-archived: 2026-12-02
+revision: 15893582
+archived: 2026-12-21
 categories:
   - "[[Category - Dawn of Defiance]]"
   - "[[Category - Legends media]]"
@@ -56,7 +56,7 @@ The overarching plot is about learning and then causing the failure of the Imper
 [^Date6-7]: [The Dawn of Defiance Campaign](https://web.archive.org/web/20100118064618/http://www.wizards.com/default.asp?x=starwars/article/dodcampaign) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/dodcampaign) is defunct)
 [^Date7-8]: [The Dawn of Defiance Campaign](https://web.archive.org/web/20100118064618/http://www.wizards.com/default.asp?x=starwars/article/dodcampaign) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/dodcampaign) is defunct)
 [^Date8-9]: [The Dawn of Defiance Campaign](https://web.archive.org/web/20100118064618/http://www.wizards.com/default.asp?x=starwars/article/dodcampaign) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/dodcampaign) is defunct)
-[^10]: [John Jackson Millier's notes for chapter 9](https://www.farawaypress.com/games/swrpgdod9.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20091002140358/https://www.farawaypress.com/games/swrpgdod9.html))
+[^10]: [John Jackson Millier's notes for chapter 9](https://www.farawaypress.com/games/swrpgdod9.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20091002140358/https://www.farawaypress.com/games/swrpgdod9.html))
 [^Date9-11]: [The Dawn of Defiance Campaign](https://web.archive.org/web/20100118064618/http://www.wizards.com/default.asp?x=starwars/article/dodcampaign) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/dodcampaign) is defunct)
 [^Date10-12]: [The Dawn of Defiance Campaign](https://web.archive.org/web/20100118064618/http://www.wizards.com/default.asp?x=starwars/article/dodcampaign) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/dodcampaign) is defunct)
 

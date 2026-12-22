@@ -1,11 +1,18 @@
 ---
 title: "Category:Ro Mira locations"
+aliases:
+  - "Category:Ro Mira locations"
+source: "https://starwars.fandom.com/wiki/Category:Ro_Mira_locations"
+revision: 15275406
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Vergara system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ro Mira locations
+This category is for locations on [[Ro Mira]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

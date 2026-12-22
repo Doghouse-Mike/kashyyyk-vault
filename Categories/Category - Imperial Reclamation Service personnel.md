@@ -1,11 +1,22 @@
 ---
 title: "Category:Imperial Reclamation Service personnel"
+aliases:
+  - "Category:Imperial Reclamation Service personnel"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Reclamation_Service_personnel"
+revision: 15304473
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Army personnel of the Sith Empire]]"
+  - "[[Category - Imperial Reclamation Service]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **personnel** of the [[Imperial Reclamation Service]] of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
-# Imperial Reclamation Service personnel
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_du_Service_de_R%C3%A9cup%C3%A9ration_Imp%C3%A9rial)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

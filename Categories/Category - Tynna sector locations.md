@@ -1,20 +1,28 @@
 ---
 title: "Category:Tynna sector locations"
+aliases:
+  - "Category:Tynna sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tynna_sector_locations"
+revision: 14965209
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tynna sector locations
+Locations in the [[Tynna sector - Legends|Tynna sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (20)
+## Pages in this category (21)
 
 - [[Allanteen system]]
 - [[Allanteen system - Legends|Allanteen system/Legends]]
 - [[Allanteen VI]]
 - [[Allanteen VI - Legends|Allanteen VI/Legends]]
+- [[Category - Tynna locations|Category:Tynna locations]]
 - [[Grandeel fish farm]]
 - [[Grandeel system]]
 - [[Grandeel system - Legends|Grandeel system/Legends]]

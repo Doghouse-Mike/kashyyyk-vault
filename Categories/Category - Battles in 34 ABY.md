@@ -1,15 +1,26 @@
 ---
 title: "Category:Battles in 34 ABY"
+aliases:
+  - "Category:Battles in 34 ABY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_34_ABY"
+revision: 14351887
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 34 ABY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles in 34 ABY‏‎
 
-# Battles in 34 ABY
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:34_%E1%83%98%E1%83%91%E1%83%A8-%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (93)
+## Pages in this category (96)
 
 - [[Abduction of Vi Moradi]]
 - [[Assault on Naboo (First Order)]]
@@ -19,6 +30,7 @@ tags:
 - [[Attack on Tehar]]
 - [[Attack on the Colossus]]
 - [[Attack on the Halcyon]]
+- [[Attack on the Steadfast]]
 - [[Attack on Tuanul]]
 - [[Atterra campaign]]
 - [[Battle in the Fjor system]]
@@ -38,6 +50,7 @@ tags:
 - [[Battle on Pastoria]]
 - [[Blockade of Dantooine]]
 - [[Blockade of Kashyyyk]]
+- [[Bombardment of Didyma V]]
 - [[Conquest of Corellia]]
 - [[Destruction of Tah'Nuhna]]
 - [[Duel on the Finalizer]]
@@ -81,6 +94,7 @@ tags:
 - [[Mission to the moon of Avedot]]
 - [[Mission to Varkana]]
 - [[Mission to Vodran]]
+- [[Mission to Zagrya]]
 - [[Mutiny on the Colossus]]
 - [[Ottegan Assault]]
 - [[Raid on the Colossus]]

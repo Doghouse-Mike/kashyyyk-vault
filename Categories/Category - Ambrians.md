@@ -1,11 +1,17 @@
 ---
 title: "Category:Ambrians"
+aliases:
+  - "Category:Ambrians"
+source: "https://starwars.fandom.com/wiki/Category:Ambrians"
+revision: 11252142
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ambrians
+This category is for the residents of the planet [[Ambria - Legends|Ambria]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

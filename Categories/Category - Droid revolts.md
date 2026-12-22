@@ -1,21 +1,29 @@
 ---
 title: "Category:Droid revolts"
+aliases:
+  - "Category:Droid revolts"
+source: "https://starwars.fandom.com/wiki/Category:Droid_revolts"
+revision: 12037209
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid culture]]"
+  - "[[Category - Rebellions and uprisings]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid revolts
+This category is for insurgencies, insurrections, mutinies, protests, rebellions, revolts, revolutions, riots, uprisings, etc. organized by [[Droid|droids]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (26)
 
 - [[12-4C-41's droid revolt]]
 - [[Battle in a volcano crater]]
 - [[Battle of Koseyet]]
 - [[Battle of Vactooine]]
 - [[Battle with the droid uprising]]
+- [[Category - Battles of IG-88's Droid Revolution|Category:Battles of IG-88's Droid Revolution]]
+- [[Category - Battles of the Scourge crisis|Category:Battles of the Scourge crisis]]
 - [[Directive 7]]
 - [[Droid mutiny on Zoh]]
 - [[Droid rebellion]]

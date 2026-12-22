@@ -1,11 +1,20 @@
 ---
 title: "Category:Starships of the Cularin Militia"
+aliases:
+  - "Category:Starships of the Cularin Militia"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Cularin_Militia"
+revision: 14106196
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Starships of the Cularin Militia
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cularin_Milisi_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

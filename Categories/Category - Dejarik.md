@@ -1,17 +1,28 @@
 ---
 title: "Category:Dejarik"
+aliases:
+  - "Category:Dejarik"
+source: "https://starwars.fandom.com/wiki/Category:Dejarik"
+revision: 11977455
+archived: 2026-12-21
+categories:
+  - "[[Category - Hologames]]"
+  - "[[Category - Shah-tezh]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Dejarik - Legends|Dejarik]] and related stuff.
 
-# Dejarik
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%94%E1%83%9F%E1%83%90%E1%83%A0%E1%83%98%E1%83%99%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (30)
+## Pages in this category (31)
 
 - [[Bulbous]]
+- [[Category - Dejarik clubs|Category:Dejarik clubs]]
 - [[Galactic Dejarik Association Championship Tournament]]
 - [[Ghhhk]]
 - [[Ghhhk - Legends|Ghhhk/Legends]]

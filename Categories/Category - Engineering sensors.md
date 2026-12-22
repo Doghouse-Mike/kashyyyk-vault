@@ -1,16 +1,23 @@
 ---
 title: "Category:Engineering sensors"
+aliases:
+  - "Category:Engineering sensors"
+source: "https://starwars.fandom.com/wiki/Category:Engineering_sensors"
+revision: 6468565
+archived: 2026-12-21
+categories:
+  - "[[Category - Sensors by sensor type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Engineering sensors
+This category is for [[Sensor - Legends|sensors]] used to operate, repair, or maintain technology.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (14)
+## Pages in this category (15)
 
+- [[Category - Impulse detectors|Category:Impulse detectors]]
 - [[Circuit scanner]]
 - [[Computer interface visor]]
 - [[Impulse detector]]

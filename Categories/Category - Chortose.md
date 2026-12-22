@@ -1,11 +1,17 @@
 ---
 title: "Category:Chortose"
+aliases:
+  - "Category:Chortose"
+source: "https://starwars.fandom.com/wiki/Category:Chortose"
+revision: 10739286
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chortose
+This category is for members of the **[[Chortose - Legends|Chortose]]** sentient species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

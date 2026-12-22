@@ -1,11 +1,12 @@
 ---
 title: "Slaughter of the Ascendant"
 source: "https://starwars.fandom.com/wiki/Slaughter_of_the_Ascendant"
-revision: 15461638
-archived: 2026-12-03
+revision: 15899150
+archived: 2026-12-21
 categories:
   - "[[Category - Ascendant]]"
   - "[[Category - Battles of Bar'leth]]"
+  - "[[Category - Battles of the Old Republic-era]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Genocides and massacres]]"
 continuity: "Canon"

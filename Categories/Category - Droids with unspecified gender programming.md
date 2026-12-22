@@ -1,15 +1,35 @@
 ---
 title: "Category:Droids with unspecified gender programming"
+aliases:
+  - "Category:Droids with unspecified gender programming"
+source: "https://starwars.fandom.com/wiki/Category:Droids_with_unspecified_gender_programming"
+revision: 13605912
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by programming gender]]"
+  - "[[Category - Individuals of unspecified gender]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Droid - Legends|droids]] with no specified gender-specific programming.
 
-# Droids with unspecified gender programming
+- [[Category - Individuals by pronouns|Category:Individuals by pronouns]]
+  - [[Category - Individuals with he - him pronouns|Category:Individuals with he/him pronouns]]
+  - [[Category - Individuals with it - its pronouns|Category:Individuals with it/its pronouns]]
+  - [[Category - Individuals with she - her pronouns|Category:Individuals with she/her pronouns]]
+  - [[Category - Individuals with they - them pronouns|Category:Individuals with they/them pronouns]]
+  - [[Category - Individuals with unspecified pronouns|Category:Individuals with unspecified pronouns]]
+  - [[Category - Individuals with zhe - zher pronouns|Category:Individuals with zhe/zher pronouns]]
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98_%E1%83%A1%E1%83%A5%E1%83%94%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%A3%E1%83%AA%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_%E1%83%93%E1%83%90%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%92%E1%83%A0%E1%83%90%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%97)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Belirtilmemi%C5%9F_cinsiyet_programlamas%C4%B1na_sahip_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (854)
+## Pages in this category (859)
 
 - [['Honky Tonk' Gonk|"Honky Tonk" Gonk]]
 - [[0-1B]]
@@ -75,6 +95,7 @@ tags:
 - [[80-M]]
 - [[81]]
 - [[81-X]]
+- [[84-F5]]
 - [[84-SH]]
 - [[88-Z]]
 - [[8D-8D]]
@@ -255,6 +276,7 @@ tags:
 - [[EY-E9]]
 - [[Eye-Oh-Ninety-Eight-Dee]]
 - [[F-4RO]]
+- [[FA-26]]
 - [[Fillik's PIP droid]]
 - [[First Elthree Assault Team droid]]
 - [[Fixer (mouse droid)]]
@@ -411,6 +433,7 @@ tags:
 - [[O.M.5]]
 - [[OC-JK14]]
 - [[ODX-9]]
+- [[Oil Spiller]]
 - [[Olly]]
 - [[OM-5]]
 - [[OM-7]]
@@ -497,6 +520,7 @@ tags:
 - [[R3-T2 - Legends|R3-T2/Legends]]
 - [[R3-T6]]
 - [[R3-T7]]
+- [[R3-T7 - Legends|R3-T7/Legends]]
 - [[R3-Y2]]
 - [[R4 (Rokana Raiders)]]
 - [[R4-6D0]]
@@ -860,6 +884,7 @@ tags:
 - [[Y-O]]
 - [[Y3-99]]
 - [[Y6-T0]]
+- [[YS-5755]]
 - [[Yuhong]]
 - [[Yuko's triangle droid]]
 - [[Z-3PO]]

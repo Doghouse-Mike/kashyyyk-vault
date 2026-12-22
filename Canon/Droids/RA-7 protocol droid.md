@@ -12,8 +12,8 @@ aliases:
   - "RA-7 servant droid"
   - "RA7 protocol droid"
 source: "https://starwars.fandom.com/wiki/RA-7_protocol_droid"
-revision: 15817989
-archived: 2026-12-02
+revision: 15899937
+archived: 2026-12-21
 categories:
   - "[[Category - Arakyd Industries products]]"
   - "[[Category - Canon articles]]"
@@ -141,11 +141,13 @@ Created by Arakyd Industries as a low-budget droid,[^Build-Your-Own-R2-D2-11-25]
 
 One RA-7 served under [[Senator]] [[Dagonet]][^Justice-31] between [[68 BBY]] and circa [[58 BBY]].[^Justice-Date-32] Around [[33 BBY]],[^33-BBY-33] one [[Unidentified RA-7 protocol droid (Renzoh Silliac)|RA-7 unit]] served [[Renzoh Silliac]] of the [[Blood Oath Syndicate]].[^Jango-Fett-2-34]
 
+In part because the RA-7's droid brain was not as advanced as that of the 3PO-series, Cybot did not believe the RA-7 posed a threat to their profits.[^Build-Your-Own-R2-D2-11-25] Nevertheless, during the Clone Wars between the Republic and [[Confederacy of Independent Systems]], the RA-7 unit saw use by both factions,[^The-Clone-Wars-12][^The-Jedi-Who-Knew-Too-Much-15] as well as third parties like the [[Ohnaka Gang]][^Dooku-Captured-13] and [[InterGalactic Banking Clan]].[^The-Rise-of-Clovis-16] During the conflict, RA-7s proved to be effective strategists and were used by the Republic as tactical assistants aboard [[Capital ship|capital ships]], helping their superiors plan out their next movements. Finding the RA-7 very useful in this analyst role or as [[Administrator|administrators]], the Republic elected to use a large number of RA-7 droids. The exact number was in the thousands,[^Build-Your-Own-R2-D2-11-25] with RA-7s working everywhere from the Republic [[Capital|capital]] of [[Coruscant]][^The-Jedi-Who-Knew-Too-Much-15] to [[Republic Military|military]] [[Starship|craft]] like the [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]]. A RA-7 designated [[4-A7]] was used as a spy droid by the Confederacy during the Clone Wars. He had been created by Separatist sympathizers in Arakyd Industries but was destroyed by [[Jedi]] [[Padawan]] [[Ahsoka Tano]] during the [[Battle of Teth]]. RA-7 droid [[4A-2R]] was part of the Ohnaka Gang, becoming a valued part of its operations because of his surveillance equipment.[^Build-Your-Own-R2-D2-11-25]
+
 ![A RA-7 unit on Coruscant|240](https://static.wikia.nocookie.net/starwars/images/c/cc/RA7ProtocolDroid-EvilPlans.png/revision/latest/scale-to-width-down/800)
 
 A RA-7 unit on Coruscant
 
-In part because the RA-7's droid brain was not as advanced as that of the 3PO-series, Cybot did not believe the RA-7 posed a threat to their profits.[^Build-Your-Own-R2-D2-11-25] Nevertheless, during the Clone Wars between the Republic and [[Confederacy of Independent Systems]], the RA-7 unit saw use by both factions,[^The-Clone-Wars-12][^The-Jedi-Who-Knew-Too-Much-15] as well as third parties like the [[Ohnaka Gang]][^Dooku-Captured-13] and [[InterGalactic Banking Clan]].[^The-Rise-of-Clovis-16] During the conflict, RA-7s proved to be effective strategists and were used by the Republic as tactical assistants aboard [[Capital ship|capital ships]], helping their superiors plan out their next movements. Finding the RA-7 very useful in this analyst role or as [[Administrator|administrators]], the Republic elected to use a large number of RA-7 droids. The exact number was in the thousands,[^Build-Your-Own-R2-D2-11-25] with RA-7s working everywhere from the Republic [[Capital|capital]] of [[Coruscant]][^The-Jedi-Who-Knew-Too-Much-15] to [[Republic Military|military]] [[Starship|craft]] like the [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]]. A RA-7 designated [[4-A7]] was used as a spy droid by the Confederacy during the Clone Wars. He had been created by Separatist sympathizers in Arakyd Industries but was destroyed by [[Jedi]] [[Padawan]] [[Ahsoka Tano]] during the [[Battle of Teth]]. RA-7 droid [[4A-2R]] was part of the Ohnaka Gang, becoming a valued part of its operations because of his surveillance equipment.[^Build-Your-Own-R2-D2-11-25] An RA-7 designated AP-5 served as an analyst droid for the Republic[^The-Forgotten-Droid-2] aboard a *Venator*-class [[Star Destroyer]] during the [[Battle of Ryloth|Ryloth campaign]]. Though the Venator's [[Captain|captain]] was killed,[^Build-Your-Own-R2-D2-11-25] the Republic managed to win the battle after the fall of the planetary capital of [[Lessu City|Lessu]].[^Liberty-35] [[Unidentified RA-7 protocol droid (Coruscant)|Another RA-7 droid]] was with an [[R4 astromech droid]] in the [[Lower market districts|lower market districts]] of Coruscant, though the RA-7 unit was scared off when he believed the astromech to be killed by [[Assassin droid|assassin droid]] [[HELIOS-3E]].[^EP-36] An RA-7 was on [[Mandalore]] working at the [[Sundari shipping docks]], when detecting life-forms in one of the containers. The droid was trapped in the container with the [[Mandalorian Guard|Mandalorian Guards]], until they were all "rescued" by the [[Death Watch]], who defeated the [[Pyke Syndicate]] and [[Black Sun]].[^Shades-of-Reason-14] Unit [[R-A7]] was stationed at the [[Imperial Inspectorate HQ|Republic Center for Military Operations]]. While R-A7 was having a conversation with astromech droid [[MR-T3]], Tano [[Escape from the Republic military base|ran past]] both of them.[^The-Jedi-Who-Knew-Too-Much-15] [[6-RA-7]] was part of the the [[Inquisitorius]] and she used by [[Thirteenth Sister|Iskat Akaris]] during her trip to [[Pkori]], under the assumption that the [[Pkorian|native people]] did not speak [[Galactic Basic Standard|Basic]].[^Inquisitor-37]
+An RA-7 designated AP-5 served as an analyst droid for the Republic[^The-Forgotten-Droid-2] aboard a *Venator*-class [[Star Destroyer]] during the [[Battle of Ryloth|Ryloth campaign]]. Though the Venator's [[Captain|captain]] was killed,[^Build-Your-Own-R2-D2-11-25] the Republic managed to win the battle after the fall of the planetary capital of [[Lessu City|Lessu]].[^Liberty-35] [[Unidentified RA-7 protocol droid (Coruscant)|Another RA-7 droid]] was with an [[R4-series astromech droid|R4 astromech droid]] in the [[Lower market districts|lower market districts]] of Coruscant, though the RA-7 unit was scared off when he believed the astromech to be killed by [[Assassin droid|assassin droid]] [[HELIOS-3E]].[^EP-36] An RA-7 was on [[Mandalore]] working at the [[Sundari shipping docks]], when detecting life-forms in one of the containers. The droid was trapped in the container with the [[Mandalorian Guard|Mandalorian Guards]], until they were all "rescued" by the [[Death Watch]], who defeated the [[Pyke Syndicate]] and [[Black Sun]].[^Shades-of-Reason-14] Unit [[R-A7]] was stationed at the [[Imperial Inspectorate HQ|Republic Center for Military Operations]]. While R-A7 was having a conversation with astromech droid [[MR-T3]], Tano [[Escape from the Republic military base|ran past]] both of them.[^The-Jedi-Who-Knew-Too-Much-15]
 
 ### Imperial Era
 
@@ -159,7 +161,9 @@ In part because the RA-7's droid brain was not as advanced as that of the 3PO-se
 
 AP-5 and his friend C1-10P
 
-Arakyd Industries later produced RA-7s specially for the Republic's successor state, the [[Galactic Empire]].[^Updated-and-Expanded-1] During the early [[Imperial Era]], an RA-7 droid named [[GS-8]] served [[Senator|senator]], [[Avi Singh]] a former Separatist and representating [[Raxus Secundus]], even when he went into hiding due to speaking out against the Empire.[^Common-Ground-38] Many were present on the planet [[Wayland]], used by the [[Advanced Science Division]], roaming the halls. One named [[RA-7-81]] served aboard one of the Galactic Empire's [[Imperial research transport|science vessels]] before being shot by [[Clone trooper|clone trooper]] [[Echo]], who used it's hand to hide his [[Cybernetics|cybernetic]] [[Scomp link|scomp link]].[^Flash-Strike-39] [[Phaedra]] disguised herself as a RA-7 droid named [[6D6-RA-8]] to undertake a [[Heist on Coruscant|heist]], with [[Han Solo]] and [[Chewbacca]], to retrieve an [[Unidentified urn|urn]] that had been taken from the *[[Millennium Falcon]]* when it had been impounded by the Empire and given to [[Grand Moff]] [[Wilhuff Tarkin]], which he them stored inside his [[Grand Moff Tarkin's office|office]] on the Imperial [[Capital|capital]] of [[Coruscant]].[^Han-Chewie-8-40]
+Arakyd Industries later produced RA-7s specially for the Republic's successor state, the [[Galactic Empire]].[^Updated-and-Expanded-1] During the early [[Imperial Era]], an RA-7 droid named [[GS-8]] served [[Senator|senator]], [[Avi Singh]] a former Separatist who represented [[Raxus Secundus]], and went hiding with him due to him speaking out against the Empire.[^Common-Ground-37] [[6-RA-7]] was part of the [[Inquisitorius]] and used by [[Thirteenth Sister|Iskat Akaris]] during her trip to [[Pkori]] under the assumption that the [[Pkorian|native people]] did not speak [[Galactic Basic Standard|Basic]].[^Inquisitor-38] Many RA-7s were present on the planet [[Wayland]], where they were used by the [[Advanced Science Division]] and roamed the halls. One named [[RA-7-81]] served aboard one of the Galactic Empire's [[Imperial research transport|science vessels]] before being shot by [[Clone trooper|clone trooper]] [[Echo]], who used its hand to hide his [[Cybernetics|cybernetic]] [[Scomp link|scomp link]].[^Flash-Strike-39]
+
+[[Phaedra]] disguised herself as a RA-7 droid named [[6D6-RA-8]] to undertake a [[Heist on Coruscant|heist]], with [[Han Solo]] and [[Chewbacca]], to retrieve an [[Unidentified urn|urn]] that had been taken from the *[[Millennium Falcon]]* when it had been impounded by the Empire and given to [[Grand Moff]] [[Wilhuff Tarkin]], which he them stored inside his [[Grand Moff Tarkin's office|office]] on the Imperial [[Capital|capital]] of [[Coruscant]].[^Han-Chewie-8-40]
 
 As for RA-7 units leftover from the Republic, older model RA-7s like [[AP-5]] were considered too old to be given sensitive work, but they were also considered too good to be reduced to scrap.[^Build-Your-Own-R2-D2-11-25] Thus, AP-5 became an [[Inventory droid|inventory droid]] for the Galactic Empire aboard [[Imperial Cargo Transport 241|cargo transport 241]].[^The-Forgotten-Droid-2] Such assignments were typical of the RA-7s inherited from the Republic.[^Build-Your-Own-R2-D2-11-25] Later, however, AP-5 defected to the rebellion after having his [[Restraining bolt|restraining bolt]] removed by astromech droid [[C1-10P]] of the [[Phoenix Cell]].[^The-Forgotten-Droid-2] Under the rebellion, he was given sensitive work like creating fake credentials for undercover missions.[^Build-Your-Own-R2-D2-11-25] AP-5[^Crawler-Commandeers-41] and other RA-7s saw use in the [[Alliance to Restore the Republic]], which engaged in a [[Galactic Civil War|civil war]] against the Empire.[^Aphra-32-42]
 
@@ -243,6 +247,9 @@ For the RA-7 protocol droid's appearance in the *[[Star Wars - The Clone Wars|St
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[Spy Hunt]]" — [[LEGO Star Wars 139|*LEGO Star Wars* 139]]
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Best Empire Day Ever!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 
@@ -291,8 +298,8 @@ For the RA-7 protocol droid's appearance in the *[[Star Wars - The Clone Wars|St
 [^Jango-Fett-2-34]: [[Jango Fett 2|*Jango Fett* 2]]
 [^Liberty-35]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Liberty on Ryloth]]"
 [^EP-36]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Evil Plans]]"
-[^Inquisitor-37]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
-[^Common-Ground-38]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Common Ground]]"
+[^Common-Ground-37]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Common Ground]]"
+[^Inquisitor-38]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
 [^Flash-Strike-39]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Flash Strike]]"
 [^Han-Chewie-8-40]: [[Han Solo & Chewbacca 8|*Han Solo & Chewbacca* 8]]
 [^Crawler-Commandeers-41]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Crawler Commandeers]]"
@@ -322,4 +329,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/RA-7)
 
 - Related categories:
-- RA-7 protocol droids
+- [[Category - RA-7 protocol droids|RA-7 protocol droids]]

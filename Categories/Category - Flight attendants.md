@@ -1,11 +1,21 @@
 ---
 title: "Category:Flight attendants"
+aliases:
+  - "Category:Flight attendants"
+source: "https://starwars.fandom.com/wiki/Category:Flight_attendants"
+revision: 12277970
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for flight attendants.
 
-# Flight attendants
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hostesler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

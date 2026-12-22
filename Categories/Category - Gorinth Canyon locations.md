@@ -1,18 +1,29 @@
 ---
 title: "Category:Gorinth Canyon locations"
+aliases:
+  - "Category:Gorinth Canyon locations"
+source: "https://starwars.fandom.com/wiki/Category:Gorinth_Canyon_locations"
+revision: 15366220
+archived: 2026-12-21
+categories:
+  - "[[Category - Balmorra locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Gorinth Canyon]].
 
-# Gorinth Canyon locations
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_du_Canyon_de_Gorinth)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (22)
+## Pages in this category (23)
 
 - [[Camp Conquest]]
 - [[Camp Shadow]]
+- [[Category - Moraine Territory locations|Category:Moraine Territory locations]]
 - [[Gorinth Brig]]
 - [[Gorinth Outpost]]
 - [[Gorinth Plateau]]

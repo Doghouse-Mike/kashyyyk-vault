@@ -1,11 +1,21 @@
 ---
 title: "Category:Star Wars radio drama voice actors"
+aliases:
+  - "Category:Star Wars radio drama voice actors"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_radio_drama_voice_actors"
+revision: 12468697
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars radio and audio drama voice actors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals who provided voices in the [[Star Wars (radio)|*Star Wars*]] radio drama.
 
-# Star Wars radio drama voice actors
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars_radyo_dramas%C4%B1_seslendirme_sanat%C3%A7%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

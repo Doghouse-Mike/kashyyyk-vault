@@ -1,15 +1,26 @@
 ---
 title: "Category:Personal blaster cannons"
+aliases:
+  - "Category:Personal blaster cannons"
+source: "https://starwars.fandom.com/wiki/Category:Personal_blaster_cannons"
+revision: 15330550
+archived: 2026-12-22
+categories:
+  - "[[Category - Blaster cannons]]"
+  - "[[Category - Personal heavy weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Blaster cannon - Legends|Blaster cannons]] that are portable and used by infantry.
 
-# Personal blaster cannons
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%98%E1%83%A0%E1%83%90%E1%83%93%E1%83%98_%E1%83%91%E1%83%9A%E1%83%90%E1%83%A1%E1%83%A2%E1%83%94%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A5%E1%83%95%E1%83%94%E1%83%9B%E1%83%94%E1%83%AE%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ki%C5%9Fisel_blaster_toplar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (142)
+## Pages in this category (143)
 
 - [[A-115 Rancor Destroyer]]
 - [[A-12 Rancor Crusader]]
@@ -33,6 +44,7 @@ tags:
 - [[Bulwark's assault cannon MK-2]]
 - [[C-106 Night Hunter Crusader]]
 - [[C-406 Wraith Projector]]
+- [[Category - Personal repeating blaster cannons|Category:Personal repeating blaster cannons]]
 - [[Centurion Defender assault cannon]]
 - [[Chaingun]]
 - [[Chaingun - Legends|Chaingun/Legends]]

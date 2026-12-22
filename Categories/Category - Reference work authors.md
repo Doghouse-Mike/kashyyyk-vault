@@ -1,15 +1,27 @@
 ---
 title: "Category:Reference work authors"
+aliases:
+  - "Category:Reference work authors"
+source: "https://starwars.fandom.com/wiki/Category:Reference_work_authors"
+revision: 13568774
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars authors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for authors of fictional reference works, including [[Star Wars - Essential Guides|Essential Guides]], non-role-playing game articles, and *[[The Official Star Wars Fact File]]*.
 
-# Reference work authors
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Auteurs_de_livres_de_r%C3%A9f%C3%A9rences)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%9C%E1%83%AA%E1%83%98%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9E%E1%83%94%E1%83%93%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%AC%E1%83%94%E1%83%A0%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Referans_%C3%A7al%C4%B1%C5%9Fmas%C4%B1_yazarlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (114)
+## Pages in this category (115)
 
 - [[Aaron Contreras]]
 - [[Abel G. Peña]]
@@ -29,6 +41,7 @@ tags:
 - [[Bill Smith]]
 - [[Bob Carrau]]
 - [[Brian Shepherd]]
+- [[Category - Strategy guide authors|Category:Strategy guide authors]]
 - [[Chelsea Monroe-Cassel]]
 - [[Chris Gardner]]
 - [[Chris Kempshall]]

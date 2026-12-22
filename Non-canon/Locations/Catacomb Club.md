@@ -1,8 +1,8 @@
 ---
 title: "Catacomb Club"
 source: "https://starwars.fandom.com/wiki/Catacomb_Club"
-revision: 15685309
-archived: 2026-12-02
+revision: 15895198
+archived: 2026-12-21
 categories:
   - "[[Category - Bars and clubs]]"
   - "[[Category - Canon cut content]]"

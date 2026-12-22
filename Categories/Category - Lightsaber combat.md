@@ -1,21 +1,35 @@
 ---
 title: "Category:Lightsaber combat"
+aliases:
+  - "Category:Lightsaber combat"
+source: "https://starwars.fandom.com/wiki/Category:Lightsaber_combat"
+revision: 15629445
+archived: 2026-12-22
+categories:
+  - "[[Category - Lightsabers]]"
+  - "[[Category - Martial arts]]"
+kind: "Weapons"
+weapon_class: "Lightsabers"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Lightsaber combat
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Lichtschwert-Kampftechniken)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%90_%E1%83%A1%E1%83%98%E1%83%9C%E1%83%90%E1%83%97%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%AE%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%97)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:I%C5%9F%C4%B1n_k%C4%B1l%C4%B1c%C4%B1_muharebesi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (78)
+## Pages in this category (80)
 
 - [[Alter Damage]]
 - [[Attacking Backward]]
 - [[Book of Practical Lightsaber Technique]]
 - [[Cadence]]
 - [[Cadence - Legends|Cadence/Legends]]
+- [[Category - Lightsaber combat forms|Category:Lightsaber combat forms]]
+- [[Category - Lightsaber duels|Category:Lightsaber duels]]
 - [[Center of Being]]
 - [[Cho mai]]
 - [[Cho mai - Legends|Cho mai/Legends]]

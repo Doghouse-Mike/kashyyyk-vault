@@ -1,11 +1,19 @@
 ---
 title: "Category:Mistryl"
+aliases:
+  - "Category:Mistryl"
+source: "https://starwars.fandom.com/wiki/Category:Mistryl"
+revision: 12000655
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - Individuals by planet]]"
+  - "[[Category - Mercenaries]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mistryl
+This category includes the warrior-women of the [[Mistryl Shadow Guard]] and the population of [[Emberlene]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

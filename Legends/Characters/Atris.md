@@ -3,8 +3,8 @@ title: "Atris"
 aliases:
   - "Queen of Betrayal"
 source: "https://starwars.fandom.com/wiki/Atris"
-revision: 15756632
-archived: 2026-12-02
+revision: 15889294
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"

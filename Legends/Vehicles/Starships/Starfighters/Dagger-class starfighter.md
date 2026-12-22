@@ -3,8 +3,8 @@ title: "Dagger-class starfighter"
 aliases:
   - "Dagger starfighter"
 source: "https://starwars.fandom.com/wiki/Dagger-class_starfighter"
-revision: 14979013
-archived: 2026-12-02
+revision: 15888184
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Republic Sienar Systems products]]"
@@ -95,6 +95,9 @@ Game concept art.
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - [[Star Wars - Starfighter - Prima's Official Strategy Guide|*Star Wars: Starfighter*: Prima's Official Strategy Guide]]
 - *[[The Clone Wars Campaign Guide]]*
 

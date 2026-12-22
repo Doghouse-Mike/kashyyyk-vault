@@ -1,11 +1,21 @@
 ---
 title: "Category:Lothal astromech droids"
+aliases:
+  - "Category:Lothal astromech droids"
+source: "https://starwars.fandom.com/wiki/Category:Lothal_astromech_droids"
+revision: 14123649
+archived: 2026-12-22
+categories:
+  - "[[Category - Astromech droids]]"
+  - "[[Category - Droids by model]]"
+  - "[[Category - Lothal Logistics Limited products]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Lothal astromech droids
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Lothal_astromekanik_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

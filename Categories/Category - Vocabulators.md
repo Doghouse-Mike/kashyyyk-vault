@@ -1,11 +1,16 @@
 ---
 title: "Category:Vocabulators"
+aliases:
+  - "Category:Vocabulators"
+source: "https://starwars.fandom.com/wiki/Category:Vocabulators"
+revision: 15633131
+archived: 2026-12-22
+categories:
+  - "[[Category - Communications]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vocabulators
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Archaeological technology"
+aliases:
+  - "Category:Archaeological technology"
+source: "https://starwars.fandom.com/wiki/Category:Archaeological_technology"
+revision: 13184038
+archived: 2026-12-21
+categories:
+  - "[[Category - Archaeology]]"
+  - "[[Category - Technology by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Archaeological technology
+This category is for various tools, equipment, and technologies designed or used for [[Archaeology - Legends|archaeological]] activities.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

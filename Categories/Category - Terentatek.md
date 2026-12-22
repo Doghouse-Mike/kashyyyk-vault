@@ -1,11 +1,17 @@
 ---
 title: "Category:Terentatek"
+aliases:
+  - "Category:Terentatek"
+source: "https://starwars.fandom.com/wiki/Category:Terentatek"
+revision: 5020250
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual creatures by species]]"
+  - "[[Category - Sithspawn]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Terentatek
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

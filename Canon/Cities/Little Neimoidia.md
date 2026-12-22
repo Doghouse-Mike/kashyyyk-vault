@@ -1,8 +1,8 @@
 ---
 title: "Little Neimoidia"
 source: "https://starwars.fandom.com/wiki/Little_Neimoidia"
-revision: 15122338
-archived: 2026-12-02
+revision: 15893823
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mrinzebon locations]]"

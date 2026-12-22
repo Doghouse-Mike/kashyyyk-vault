@@ -1,11 +1,15 @@
 ---
 title: "Category:Proton torpedo launchers"
+aliases:
+  - "Category:Proton torpedo launchers"
+source: "https://starwars.fandom.com/wiki/Category:Proton_torpedo_launchers"
+revision: 15641671
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship-mounted launchers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Proton torpedo launchers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

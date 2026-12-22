@@ -1,11 +1,22 @@
 ---
 title: "Category:Ewoks: The Battle for Endor production staff"
+aliases:
+  - "Category:Ewoks: The Battle for Endor production staff"
+source: "https://starwars.fandom.com/wiki/Category:Ewoks:_The_Battle_for_Endor_production_staff"
+revision: 12270617
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars production staff]]"
+  - "[[Category - Underpopulated categories]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category includes people associated with the production of *[[Ewoks - The Battle for Endor|Ewoks: The Battle for Endor]]*.
 
-# Ewoks: The Battle for Endor production staff
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ewoklar:_Endor_Sava%C5%9F%C4%B1_yap%C4%B1m_ekibi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

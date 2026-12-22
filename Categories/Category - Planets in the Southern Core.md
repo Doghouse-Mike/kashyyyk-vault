@@ -1,11 +1,18 @@
 ---
 title: "Category:Planets in the Southern Core"
+aliases:
+  - "Category:Planets in the Southern Core"
+source: "https://starwars.fandom.com/wiki/Category:Planets_in_the_Southern_Core"
+revision: 14925526
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Southern Core]]"
+  - "[[Category - Planets by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Planets in the Southern Core
+This category is for [[Planet - Legends|planets]] located in the [[Southern Core]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

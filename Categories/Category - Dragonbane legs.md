@@ -1,11 +1,18 @@
 ---
 title: "Category:Dragonbane legs"
+aliases:
+  - "Category:Dragonbane legs"
+source: "https://starwars.fandom.com/wiki/Category:Dragonbane_legs"
+revision: 9546106
+archived: 2026-12-21
+categories:
+  - "[[Category - Agrilat locations]]"
+  - "[[Category - Swoop tracks]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dragonbane legs
+This category subsumes the legs of the [[Dragonbane circuit]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

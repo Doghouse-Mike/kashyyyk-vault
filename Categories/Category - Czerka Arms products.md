@@ -1,15 +1,26 @@
 ---
 title: "Category:Czerka Arms products"
+aliases:
+  - "Category:Czerka Arms products"
+source: "https://starwars.fandom.com/wiki/Category:Czerka_Arms_products"
+revision: 12314159
+archived: 2026-12-21
+categories:
+  - "[[Category - Czerka]]"
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Czerka Arms - Legends|Czerka Arms]].
 
-# Czerka Arms products
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%96%E1%83%94%E1%83%A0%E1%83%99%E1%83%90%E1%83%A1_%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Czerka_Silahlar%C4%B1_%C3%BCr%C3%BCnleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (146)
+## Pages in this category (149)
 
 - [['Autoguard' Cybernetic Reflex Suite|"Autoguard" Cybernetic Reflex Suite]]
 - [['Firestorm' under-barrel flame projector|"Firestorm" under-barrel flame projector]]
@@ -35,6 +46,9 @@ tags:
 - [[BHY-2600 engine]]
 - [[Bitsy (rocket launcher)]]
 - [[Blue Shift]]
+- [[Category - CM3-series protocol droids|Category:CM3-series protocol droids]]
+- [[Category - GE3-series protocol droids|Category:GE3-series protocol droids]]
+- [[Category - HK-87 assassin droids|Category:HK-87 assassin droids]]
 - [[Chemical load grenade]]
 - [[CK-H.2 turbofan engine]]
 - [[CM3-series protocol droid]]

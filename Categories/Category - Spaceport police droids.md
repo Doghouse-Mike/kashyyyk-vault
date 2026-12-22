@@ -1,11 +1,17 @@
 ---
 title: "Category:Spaceport police droids"
+aliases:
+  - "Category:Spaceport police droids"
+source: "https://starwars.fandom.com/wiki/Category:Spaceport_police_droids"
+revision: 14132027
+archived: 2026-12-22
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - Police droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Spaceport police droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Exeter Group"
 source: "https://starwars.fandom.com/wiki/Exeter_Group"
-revision: 15879813
-archived: 2026-12-02
+revision: 15889709
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic military units]]"
   - "[[Category - Canon articles]]"

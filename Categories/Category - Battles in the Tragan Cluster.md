@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Tragan Cluster"
+aliases:
+  - "Category:Battles in the Tragan Cluster"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Tragan_Cluster"
+revision: 15432852
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Outer Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Tragan Cluster
+Battles in the [[Tragan Cluster]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Ministry of Logistics personnel"
+aliases:
+  - "Category:Ministry of Logistics personnel"
+source: "https://starwars.fandom.com/wiki/Category:Ministry_of_Logistics_personnel"
+revision: 15304883
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith Empire individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ministry of Logistics personnel
+This category is for personnel of the [[Ministry of Logistics]] of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Felucian slug"
 aliases:
   - "Felucian slugs"
 source: "https://starwars.fandom.com/wiki/Felucian_slug"
-revision: 14950911
-archived: 2026-12-02
+revision: 15888071
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Felucia]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -47,6 +47,10 @@ tags:
 ## Appearances
 
 - *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]* (First appearance)
+
+## Sources
+
+- *[[The Art and Making of Star Wars - The Force Unleashed|The Art and Making of Star Wars: The Force Unleashed]]* (Picture only)
 
 ## Notes and references
 

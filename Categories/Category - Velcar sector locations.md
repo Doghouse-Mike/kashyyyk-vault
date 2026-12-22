@@ -1,15 +1,22 @@
 ---
 title: "Category:Velcar sector locations"
+aliases:
+  - "Category:Velcar sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Velcar_sector_locations"
+revision: 14866692
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Velcar sector locations
+Locations in the [[Velcar sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (26)
+## Pages in this category (27)
 
 - [[Bettok]]
 - [[Bettok system]]
@@ -20,6 +27,7 @@ tags:
 - [[Capza]]
 - [[Capza system]]
 - [[Capza system - Legends|Capza system/Legends]]
+- [[Category - Lenahra locations|Category:Lenahra locations]]
 - [[Churruma]]
 - [[Churruma system]]
 - [[Churruma system - Legends|Churruma system/Legends]]

@@ -3,8 +3,8 @@ title: "Star Wars Jedi Master Magazine 1"
 aliases:
   - "Star Wars: Jedi Master 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Jedi_Master_Magazine_1"
-revision: 15458298
-archived: 2026-12-03
+revision: 15904981
+archived: 2026-12-21
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Canon media]]"
@@ -111,7 +111,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [['ABY-BBY' dating system]]   - [[19 BBY]]   - [[22 BBY]]   - [[32 BBY]]   - [[92 BBY]] (First mentioned) - [[Blockade]] - [[Brain]] - [[Chosen One]] - [[Color]] - [[Death]] - [[Droid]] - [[The Force]]   - [[Force power]]     - [[Mind trick]] - [[Forest]] - [[Galactic standard calendar (2)\|Galactic standard calendar]] - [[Gender]] - [[Kilometer per hour]] - [[Magma]] - [[Meter]] - [[Planet]] - [[Plant]]   - [[Grass]] - [[Plasma]] - [[Species]] - [[Star system]] - [[Water]] |
+| - [['ABY-BBY' dating system]]   - [[19 BBY]]   - [[22 BBY]]   - [[32 BBY]]   - [[92 BBY]] (First mentioned) - [[Blockade]] - [[Brain]] - [[Chosen One]] - [[Color]] - [[Death]] - [[Droid]] - [[The Force]]   - [[Force power]]     - [[Mind trick]] - [[Forest]] - [[Galactic standard calendar (2)\|Galactic standard calendar]] - [[Gender]] - [[Jedi symbol]] - [[Kilometer per hour]] - [[Magma]] - [[Meter]] - [[Planet]] - [[Plant]]   - [[Grass]] - [[Plasma]] - [[Species]] - [[Star system]] - [[Water]] |
 | --- |
 
 ## Sources

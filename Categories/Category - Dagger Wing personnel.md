@@ -1,11 +1,16 @@
 ---
 title: "Category:Dagger Wing personnel"
+aliases:
+  - "Category:Dagger Wing personnel"
+source: "https://starwars.fandom.com/wiki/Category:Dagger_Wing_personnel"
+revision: 9152458
+archived: 2026-12-21
+categories:
+  - "[[Category - Republic Navy personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dagger Wing personnel
+This category is for [[Dagger Wing]] personnel
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

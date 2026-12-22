@@ -3,8 +3,8 @@ title: "Lana Beniko"
 aliases:
   - "Darth Eyeliner"
 source: "https://starwars.fandom.com/wiki/Lana_Beniko"
-revision: 15802812
-archived: 2026-12-02
+revision: 15887955
+archived: 2026-12-21
 categories:
   - "[[Category - Beniko family]]"
   - "[[Category - Eternal Alliance individuals]]"
@@ -711,7 +711,7 @@ The Commander then proclaimed the age of the [[Eternal Alliance]], unifying the 
 
 Lana Beniko contacts Theron Shan.
 
-When the radiation levels on Iokath had subsided, Beniko personally led an Alliance team to map and claim it for the Alliance. She contacted the Commander and Theron with a status report, which was interrupted by her discovery of Imperial and Republic forces on Iokath, who shot her droid [[C6-X]] and appeared to be fighting for control over a superweapon they'd been alerted about. Lana established a secure area at the [[Fleet Spire]] with the Alliance forces at her disposal and detained two emissaries sent by the Republic and the Empire - [[Captain - Legends|Captain]] [[Elara Dorne]] and Major [[Malavai Quinn]]. The Commander and Theron soon joined her on Iokath, though an unknown interference left the Eternal Fleet, now controlled from Odessen, unable to assist. Beniko welcomed the Commander back to Iokath and let her captives introduce themselves, before joining in a holoconference with Sith Empress Acina and Republic [[Supreme Commander (Republic)|Supreme Commander]] [[Jace Malcom]], Theron's father.[^The-Forgotten-World-66]
+When the radiation levels on Iokath had subsided, Beniko personally led an Alliance team to map and claim it for the Alliance. She contacted the Commander and Theron with a status report, which was interrupted by her discovery of Imperial and Republic forces on Iokath, who shot her droid [[C6-X]] and appeared to be fighting for control over a superweapon they'd been alerted about. Lana established a secure area at the [[Fleet Spire]] with the Alliance forces at her disposal and detained two emissaries sent by the Republic and the Empire - [[Captain - Legends|Captain]] [[Elara Dorne]] and Major [[Malavai Quinn]]. The Commander and Theron soon joined her on Iokath, though an unknown interference left the Eternal Fleet, now controlled from Odessen, unable to assist. Beniko welcomed the Commander back to Iokath and let her captives introduce themselves, before joining in a holoconference with Sith Empress Acina and Republic [[Supreme Commander (Galactic Republic)|Supreme Commander]] [[Jace Malcom]], Theron's father.[^The-Forgotten-World-66]
 
 ![Lana Beniko welcomes the Commander to Iokath.|250](https://static.wikia.nocookie.net/starwars/images/c/cb/Lana_Beniko_during_War_on_Iokath.jpg/revision/latest/scale-to-width-down/800)
 
@@ -1073,6 +1073,7 @@ Theron Shan and Lana Beniko reach the Eternal Throne.
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 

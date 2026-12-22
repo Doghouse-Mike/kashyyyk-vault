@@ -1,11 +1,17 @@
 ---
 title: "Category:Orphanages"
+aliases:
+  - "Category:Orphanages"
+source: "https://starwars.fandom.com/wiki/Category:Orphanages"
+revision: 8625137
+archived: 2026-12-22
+categories:
+  - "[[Category - Buildings]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Orphanages
+This category is for orphanages.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

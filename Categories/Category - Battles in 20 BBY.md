@@ -1,11 +1,22 @@
 ---
 title: "Category:Battles in 20 BBY"
+aliases:
+  - "Category:Battles in 20 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_20_BBY"
+revision: 14351873
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 20 BBY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles in 20 BBY.
 
-# Battles in 20 BBY
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:20_%E1%83%98%E1%83%91-%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -106,7 +117,6 @@ tags:
 - [[Duel in Bentho's Nightclub]]
 - [[Duel on Coruscant]]
 - [[Duel on the Titavian IV]]
-- [[Escape from Abafar]]
 - [[Escape from Abafar - Legends|Escape from Abafar/Legends]]
 - [[Escape from the Grand Republic Medical Facility - Legends|Escape from the Grand Republic Medical Facility/Legends]]
 - [[Escape from the Republic military base - Legends|Escape from the Republic military base/Legends]]
@@ -117,11 +127,13 @@ tags:
 - [[Invasion of Florrum - Legends|Invasion of Florrum/Legends]]
 - [[Invasion of Scipio - Legends|Invasion of Scipio/Legends]]
 - [[Jailbreak]]
+- [[Job on Quarzite]]
 - [[Korasa job]]
 - [[Liberation of Nothoiin]]
 - [[Massacre in Yellowblade's Landing]]
 - [[Massacre on Raydonia]]
 - [[Massacre on Raydonia - Legends|Massacre on Raydonia/Legends]]
+- [[Mission on Abafar]]
 - [[Mission to Affa]]
 - [[Mission to Aleen]]
 - [[Mission to Aleen - Legends|Mission to Aleen/Legends]]
@@ -182,7 +194,6 @@ tags:
 - [[Riot at the M'Bardi Prison]]
 - [[Riot at the Republic Judiciary Central Detention Center]]
 - [[Riot at the Republic Judiciary Central Detention Center - Legends|Riot at the Republic Judiciary Central Detention Center/Legends]]
-- [[Safe cargo objective]]
 - [[Safe cargo objective - Legends|Safe cargo objective/Legends]]
 - [[Second battle of Duro]]
 - [[Second Battle of Felucia]]

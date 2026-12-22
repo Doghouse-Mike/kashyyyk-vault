@@ -1,11 +1,15 @@
 ---
 title: "Category:Okara Droid Company products"
+aliases:
+  - "Category:Okara Droid Company products"
+source: "https://starwars.fandom.com/wiki/Category:Okara_Droid_Company_products"
+revision: 5573848
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Okara Droid Company products
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

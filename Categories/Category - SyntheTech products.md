@@ -1,11 +1,16 @@
 ---
 title: "Category:SyntheTech products"
+aliases:
+  - "Category:SyntheTech products"
+source: "https://starwars.fandom.com/wiki/Category:SyntheTech_products"
+revision: 14640812
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# SyntheTech products
+For all products manufactured by [[SyntheTech - Legends|SyntheTech]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

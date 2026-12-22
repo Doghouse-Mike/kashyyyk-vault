@@ -1,15 +1,24 @@
 ---
 title: "Category:1996 releases"
+aliases:
+  - "Category:1996 releases"
+source: "https://starwars.fandom.com/wiki/Category:1996_releases"
+revision: 12549090
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 1996 releases
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:1996_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:1996_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (155)
+## Pages in this category (157)
 
 - [['I'd Just As Soon Kiss a Wookiee!' - The Quotable Star Wars|"I'd Just As Soon Kiss a Wookiee!": The Quotable Star Wars]]
 - [[1996 Topps Star Wars 3Di Widevision]]
@@ -22,6 +31,8 @@ tags:
 - [[Before the Storm (abridged audiobook)]]
 - [[Blood of a Jedi]]
 - [[Boba Fett - When the Fat Lady Swings|Boba Fett: When the Fat Lady Swings]]
+- [[Category - 1996 articles and stories|Category:1996 articles and stories]]
+- [[Category - 1996 miscellaneous releases|Category:1996 miscellaneous releases]]
 - [[Classic Adventures - Volume Three|Classic Adventures: Volume Three]]
 - [[Classic Star Wars Box Set]]
 - [[Classic Star Wars Volume 3 - Escape to Hoth|Classic Star Wars Volume 3: Escape to Hoth]]

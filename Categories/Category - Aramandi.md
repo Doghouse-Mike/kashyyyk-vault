@@ -1,11 +1,17 @@
 ---
 title: "Category:Aramandi"
+aliases:
+  - "Category:Aramandi"
+source: "https://starwars.fandom.com/wiki/Category:Aramandi"
+revision: 12009965
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Aramandi
+This category is for [[Aramandi]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

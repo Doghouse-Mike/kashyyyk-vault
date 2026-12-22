@@ -1,11 +1,20 @@
 ---
 title: "Category:Personal Luxury Yacht 3000s"
+aliases:
+  - "Category:Personal Luxury Yacht 3000s"
+source: "https://starwars.fandom.com/wiki/Category:Personal_Luxury_Yacht_3000s"
+revision: 15622347
+archived: 2026-12-22
+categories:
+  - "[[Category - SoroSuub Corporation products]]"
+  - "[[Category - Yachts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Personal Luxury Yacht 3000s
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%98%E1%83%A0%E1%83%90%E1%83%93%E1%83%98_%E1%83%9B%E1%83%93%E1%83%98%E1%83%93%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%98%E1%83%90%E1%83%AE%E1%83%A2%E1%83%90_3000)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ki%C5%9Fisel_L%C3%BCks_Yat_3000%27ler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

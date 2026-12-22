@@ -3,8 +3,8 @@ title: "January 10"
 aliases:
   - "Jan 10"
 source: "https://starwars.fandom.com/wiki/January_10"
-revision: 15682774
-archived: 2026-12-02
+revision: 15898840
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -15,7 +15,6 @@ tags:
 
 - [[1978]] – [[Star Wars (1977) 10|*Star Wars* (1977) 10]] published. The cover date is April.
 - [[1979]] – [[Star Wars Weekly 49|*Star Wars Weekly* 49]] published.
-- [[1987]] – "[[Battle for the Sunstar]]," the last episode of [[Ewoks (television series)|*Ewoks*]], airs on [[ABC Television Network|ABC]].
 - [[1990]] – [[Diane Polley]] dies.
 - [[1995]] – [[Tales of the Jedi – Dark Lords of the Sith 4|*Tales of the Jedi – Dark Lords of the Sith* 4]] published.
 - [[2001]] – [[Underworld - The Yavin Vassilika 2|*Underworld: The Yavin Vassilika* 2]] published.

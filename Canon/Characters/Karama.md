@@ -3,8 +3,8 @@ title: "Karama"
 aliases:
   - "Kara"
 source: "https://starwars.fandom.com/wiki/Karama"
-revision: 15865110
-archived: 2026-12-02
+revision: 15898381
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -22,7 +22,8 @@ tags:
 > | **Descriptive information** | |
 > | Gender | [[Gender\|Female]][^MOF-1] |
 > | Pronouns | She/her[^MOF-1] |
-> | Hair color | [[Color\|Red]][^MOF-1] |
+> | Hair color | [[Color\|Red]][^MOF-1], later brown[^EOA-2] |
+> | Eye color | Dark[^EOA-2] |
 > | **Family information** | |
 > | Partner(s) | [[Yulien Honor]][^EOA-2] |
 > | Sibling(s) | [[Karama's sister]][^MOF-1] |

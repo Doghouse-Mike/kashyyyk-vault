@@ -1,11 +1,17 @@
 ---
 title: "Category:Tonnis sector locations"
+aliases:
+  - "Category:Tonnis sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tonnis_sector_locations"
+revision: 15153307
+archived: 2026-12-22
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tonnis sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

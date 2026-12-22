@@ -1,11 +1,16 @@
 ---
 title: "Category:Corellidyne Visuals products"
+aliases:
+  - "Category:Corellidyne Visuals products"
+source: "https://starwars.fandom.com/wiki/Category:Corellidyne_Visuals_products"
+revision: 6198980
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corellidyne Visuals products
+For all [[Corellidyne Visuals]] products.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

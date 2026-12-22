@@ -1,11 +1,22 @@
 ---
 title: "Category:Star Wars Insider Special Edition"
+aliases:
+  - "Category:Star Wars Insider Special Edition"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_Special_Edition"
+revision: 15318280
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider commemorative issues]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Special Edition issues of *[[Star Wars Insider]]*
 
-# Star Wars Insider Special Edition
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Insider_Special_Edition)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars_Insider_Special_Edition)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

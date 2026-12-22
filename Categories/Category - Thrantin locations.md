@@ -1,11 +1,18 @@
 ---
 title: "Category:Thrantin locations"
+aliases:
+  - "Category:Thrantin locations"
+source: "https://starwars.fandom.com/wiki/Category:Thrantin_locations"
+revision: 14928332
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Thrantin OM81-A system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thrantin locations
+Locations on the planet [[Thrantin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

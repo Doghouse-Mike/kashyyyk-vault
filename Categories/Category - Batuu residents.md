@@ -1,15 +1,28 @@
 ---
 title: "Category:Batuu residents"
+aliases:
+  - "Category:Batuu residents"
+source: "https://starwars.fandom.com/wiki/Category:Batuu_residents"
+revision: 15888098
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for all individuals who lived on the planet [[Batuu]].
 
-# Batuu residents
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Residentes_de_Batuu)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%90%E1%83%A2%E1%83%A3%E1%83%A3%E1%83%A1_%E1%83%9B%E1%83%AA%E1%83%AE%E1%83%9D%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%9C%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%90%E3%83%88%E3%82%A5%E3%83%BC%E3%81%AE%E4%BD%8F%E6%B0%91)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Batuu_sakinleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (139)
+## Pages in this category (143)
 
 - [[2P-1]]
 - [[8D-J8]]
@@ -36,6 +49,10 @@ tags:
 - [[C2-B9]]
 - [[C9-78]]
 - [[Carver Drow]]
+- [[Category - Dok-Ondar's Den of Antiquities employees|Category:Dok-Ondar's Den of Antiquities employees]]
+- [[Category - Gatherers|Category:Gatherers]]
+- [[Category - Ohnaka Transport Solutions employees|Category:Ohnaka Transport Solutions employees]]
+- [[Category - Rakab family|Category:Rakab family]]
 - [[Celesta Kami]]
 - [[CH-83]]
 - [[Chirja]]

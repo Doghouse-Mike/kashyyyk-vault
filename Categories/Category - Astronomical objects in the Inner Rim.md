@@ -1,15 +1,27 @@
 ---
 title: "Category:Astronomical objects in the Inner Rim"
+aliases:
+  - "Category:Astronomical objects in the Inner Rim"
+source: "https://starwars.fandom.com/wiki/Category:Astronomical_objects_in_the_Inner_Rim"
+revision: 15539614
+archived: 2026-12-21
+categories:
+  - "[[Category - Astronomical objects by location]]"
+  - "[[Category - Inner Rim locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for astronomical objects located in the [[Inner Rim Territories|Inner Rim]].
 
-# Astronomical objects in the Inner Rim
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%98%E1%83%93%E1%83%90_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9D%E1%83%91%E1%83%98%E1%83%94%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0%C3%A7_Halka_astronomik_cisimleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (101)
+## Pages in this category (110)
 
 - [[Alion]]
 - [[Amfar]]
@@ -26,6 +38,15 @@ tags:
 - [[Bravais]]
 - [[Brightday]]
 - [[Britaxis Minor]]
+- [[Category - Asteroid fields in the Inner Rim|Category:Asteroid fields in the Inner Rim]]
+- [[Category - Asteroids in the Inner Rim|Category:Asteroids in the Inner Rim]]
+- [[Category - Moons in the Inner Rim|Category:Moons in the Inner Rim]]
+- [[Category - Nebulae in the Inner Rim|Category:Nebulae in the Inner Rim]]
+- [[Category - Planetoids in the Inner Rim|Category:Planetoids in the Inner Rim]]
+- [[Category - Planets in the Inner Rim|Category:Planets in the Inner Rim]]
+- [[Category - Star clusters in the Inner Rim|Category:Star clusters in the Inner Rim]]
+- [[Category - Star systems in the Inner Rim|Category:Star systems in the Inner Rim]]
+- [[Category - Stars in the Inner Rim|Category:Stars in the Inner Rim]]
 - [[Caulbon]]
 - [[Chardaan]]
 - [[Chazwa]]

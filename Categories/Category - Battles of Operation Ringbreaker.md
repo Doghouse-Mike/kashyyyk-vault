@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of Operation Ringbreaker"
+aliases:
+  - "Category:Battles of Operation Ringbreaker"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Operation_Ringbreaker"
+revision: 11646202
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Operation Ringbreaker
+This category is for battles of [[Operation Ringbreaker]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

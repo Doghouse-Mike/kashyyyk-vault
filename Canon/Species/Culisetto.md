@@ -1,8 +1,8 @@
 ---
 title: "Culisetto"
 source: "https://starwars.fandom.com/wiki/Culisetto"
-revision: 15811321
-archived: 2026-12-02
+revision: 15898130
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Insectoid sentient species]]"
@@ -42,11 +42,11 @@ tags:
 > ―[[Hondo Ohnaka]]
 >
 
-**Culisetto** were a [[Sentience|sentient]] [[Species|species]] of small, tube-mouthed [[Insectoid|insectoids]] that fed off of [[Blood|blood]] and also wore traditional [[Color|brown]] traveling [[Clothing|smocks]]. The [[Dengue sisters]] were members of this species[^Alien-Archive-5] as well as the [[Bounty hunter|bounty hunter]] [[Vorhdeilo]].[^Darth-Maul-2-6]
+**Culisetto** were a [[Sentience|sentient]] [[Species|species]] of small, tube-mouthed [[Insectoid|insectoids]] that fed off of [[Blood|blood]] and also wore traditional [[Color|brown]] traveling [[Clothing|smocks]]. The [[Dengue sisters]] were members of this species[^Alien-Archive-5] as well as the [[Bounty hunter|bounty hunter]] [[Vorhdeilo]].[^Darth-Maul-2-6] They were noted by [[WAC-47]] for their bug-like appearance in the survival compendium "[[Clankers from A to Z and where to find them]]."[^OSWM-124-7]
 
 ## Behind the scenes
 
-Culisetto were created for [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]], which was released in [[2015]]. The aliens were not identified in the film,[^Episode-VII-7] but received a name in [[Star Wars - The Force Awakens - The Visual Dictionary|*Star Wars*: The Force Awakens: *The Visual Dictionary*]], a reference book written by [[Pablo Hidalgo]] and released the same day as the film's release.[^TFAVD-1]
+Culisetto were created for [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]], which was released in [[2015]]. The aliens were not identified in the film,[^Episode-VII-8] but received a name in [[Star Wars - The Force Awakens - The Visual Dictionary|*Star Wars*: The Force Awakens: *The Visual Dictionary*]], a reference book written by [[Pablo Hidalgo]] and released the same day as the film's release.[^TFAVD-1]
 
 ## Appearances
 
@@ -72,6 +72,7 @@ Culisetto were created for [[Star Wars - Episode VII The Force Awakens|*Star War
 - *[[Ultimate Star Wars, New Edition]]*
 - *[[Star Wars By the Numbers]]*: [Every Language in Star Wars Movies](https://web.archive.org/web/20220120200827/https://www.youtube.com/watch?v=CZp8Civk2co) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=CZp8Civk2co) is obsolete)
 - *[[Star Wars - The Secrets of the Bounty Hunters|Star Wars: The Secrets of the Bounty Hunters]]*
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 
 ## Notes and references
 
@@ -81,7 +82,8 @@ Culisetto were created for [[Star Wars - Episode VII The Force Awakens|*Star War
 [^Secrets-of-the-Bounty-Hunters-4]: *[[Star Wars - The Secrets of the Bounty Hunters|Star Wars: The Secrets of the Bounty Hunters]]*
 [^Alien-Archive-5]: *[[Star Wars - Alien Archive|Star Wars: Alien Archive]]*
 [^Darth-Maul-2-6]: [[Darth Maul (2017) 2|*Darth Maul* (2017) 2]]
-[^Episode-VII-7]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
+[^OSWM-124-7]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
+[^Episode-VII-8]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
 
 In other languages
 
@@ -92,4 +94,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Culisettanie)
 
 - Related categories:
-- Culisetto
+- [[Category - Culisetto|Culisetto]]

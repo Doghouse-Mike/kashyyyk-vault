@@ -1,11 +1,18 @@
 ---
 title: "Category:Thaereians"
+aliases:
+  - "Category:Thaereians"
+source: "https://starwars.fandom.com/wiki/Category:Thaereians"
+revision: 5429648
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Thaere]]"
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thaereians
+This category is for natives of [[Thaereian system|Thaere]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

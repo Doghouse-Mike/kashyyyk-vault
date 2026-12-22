@@ -1,11 +1,18 @@
 ---
 title: "Category:Chorin locations"
+aliases:
+  - "Category:Chorin locations"
+source: "https://starwars.fandom.com/wiki/Category:Chorin_locations"
+revision: 15148155
+archived: 2026-12-21
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chorin locations
+Locations of [[Chorin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,14 +3,14 @@ title: "Una Gitori"
 aliases:
   - "Una Githori"
 source: "https://starwars.fandom.com/wiki/Una_Gitori"
-revision: 15807680
-archived: 2026-12-03
+revision: 15893313
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Criminals]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Tatooinians]]"
+  - "[[Category - Ualaq]]"
   - "[[Category - Valarians]]"
 skin_color:
   - "Pale green"

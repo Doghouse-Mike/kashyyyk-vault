@@ -3,8 +3,8 @@ title: "June 30"
 aliases:
   - "Jun 30"
 source: "https://starwars.fandom.com/wiki/June_30"
-revision: 15872568
-archived: 2026-12-02
+revision: 15895852
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **June 30** is the 181st day of the year (182nd in leap years), with 184 days remaining.
 
+- [[1950s#1956|1956]] – [[David Alan Grier]] is born.[^David-Alan-Grier-1]
 - [[1998]] – [[Star Wars Insider 38|*Star Wars Insider* 38]] published.
 - [[1999]] – [[Star Wars Insider 44|*Star Wars Insider* 44]] published.
 - [[2003]] – Filming for [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] starts.
@@ -35,14 +36,15 @@ tags:
 - 2021 – [[The High Republic (2021) 6|*The High Republic* (2021) 6]] published.
 - 2021 – [[Star Wars Adventures - The Weapon of a Jedi 2|*Star Wars Adventures: The Weapon of the Jedi* 2]] published.
 - [[2025]] – [[Kenneth Colley]] dies.
-- 2025 – [[Jim Shooter]] dies.[^Jim-Shooter-death-1]
+- 2025 – [[Jim Shooter]] dies.[^Jim-Shooter-death-2]
 - [[2026]] – *[[The Art of Star Wars - Andor|The Art of Star Wars: Andor]]* published.
 
 \
 
 ## Notes and references
 
-[^Jim-Shooter-death-1]: [Jim Shooter, Marvel Editor-In-Chief Through Crucial 80s Era, Dies At 73](https://www.forbes.com/sites/robsalkowitz/2025/06/30/jim-shooter-marvel-editor-in-chief-through-crucial-80s-era-dies-at-73/) by Rob Salkowitz on [*Forbes*](https://en.wikipedia.org/wiki/Forbes) (**June 30**, [[2025]]) ([backup link](https://web.archive.org/web/20260627004053/https://www.forbes.com/sites/robsalkowitz/2025/06/30/jim-shooter-marvel-editor-in-chief-through-crucial-80s-era-dies-at-73/))
+[^David-Alan-Grier-1]: [David Alan Grier On Stage](https://www.newyorktheatreguide.com/stars-on-stage/david-alan-grier) on [New York Theater Guide](https://www.newyorktheatreguide.com) ([backup link](https://web.archive.org/web/20260313230950/https://www.newyorktheatreguide.com/stars-on-stage/david-alan-grier))
+[^Jim-Shooter-death-2]: [Jim Shooter, Marvel Editor-In-Chief Through Crucial 80s Era, Dies At 73](https://www.forbes.com/sites/robsalkowitz/2025/06/30/jim-shooter-marvel-editor-in-chief-through-crucial-80s-era-dies-at-73/) by Rob Salkowitz on [*Forbes*](https://en.wikipedia.org/wiki/Forbes) (**June 30**, [[2025]]) ([backup link](https://web.archive.org/web/20260627004053/https://www.forbes.com/sites/robsalkowitz/2025/06/30/jim-shooter-marvel-editor-in-chief-through-crucial-80s-era-dies-at-73/))
 
 ## External links
 

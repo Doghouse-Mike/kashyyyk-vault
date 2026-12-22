@@ -1,8 +1,8 @@
 ---
 title: "Keso Shees"
 source: "https://starwars.fandom.com/wiki/Keso_Shees"
-revision: 15565197
-archived: 2026-12-02
+revision: 15905257
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -18,7 +18,7 @@ tags:
 > ―An announcement in Huttese aboard the *Morenia*
 >
 
-**Keso Shees** was a passenger aboard the [[Casino cruiser|casino cruiser]] *[[Morenia]]*[^Outlaws-1] in [[3 ABY]].[^OutlawsDate-2] While they were aboard the [[Cruiser|cruiser]], an announcement was made over its [[Speaker|speaker]] system in [[Huttese]] to inform Shees that their [[Galactic Credit Standard|credit]] transfer had been completed.[^Outlaws-1]
+**Keso Shees** was a passenger aboard the [[Casino cruiser|casino cruiser]] *[[Morenia]]*[^Outlaws-1] in [[3 ABY]].[^OutlawsDate-2] While they were on the [[Cruiser|cruiser]], an announcement was made over [[Starship|ship]]'s [[Speaker|speaker]] system in [[Huttese]] to inform Shees that their [[Galactic Credit Standard|credit]] transfer had been completed.[^Outlaws-1]
 
 ## Behind the scenes
 

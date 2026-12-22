@@ -7,8 +7,8 @@ aliases:
   - "Hyperspace comm antenna"
   - "Radar dish"
 source: "https://starwars.fandom.com/wiki/Rectenna/Legends"
-revision: 15789727
-archived: 2026-12-02
+revision: 15889343
+archived: 2026-12-21
 categories:
   - "[[Category - Communications sensors]]"
   - "[[Category - Freighter and transport components]]"
@@ -23,9 +23,9 @@ tags:
 ---
 **Other version:** [[Rectenna|Canon]]
 
-![The rectenna on the Millennium Falcon.|250](https://static.wikia.nocookie.net/starwars/images/8/8f/Falcon_rectenna.png/revision/latest/scale-to-width-down/800)
+![An ANq-51 sensor array rectenna|250](https://static.wikia.nocookie.net/starwars/images/e/ee/ANq51SensorArray-NEGWT.png/revision/latest/scale-to-width-down/800)
 
-The rectenna on the *Millennium Falcon*.
+An ANq-51 sensor array rectenna
 
 > "*Those rectennas are expensive!*"
 >

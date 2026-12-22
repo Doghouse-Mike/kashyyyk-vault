@@ -3,8 +3,8 @@ title: "June 7"
 aliases:
   - "Jun 7"
 source: "https://starwars.fandom.com/wiki/June_7"
-revision: 15822579
-archived: 2026-12-02
+revision: 15888925
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -14,8 +14,9 @@ tags:
 **June 7** is the 158th day of the year (159th in leap years), with 207 days remaining.
 
 - [[1940s#1943|1943]] – [[Michael Pennington]] is born.[^Michael-Pennington-1]
+- [[1950s#1952|1952]] – [[Liam Neeson]] is born.[^Liam-Neeson-2]
 - [[1977]] – [[Star Wars (1977) 3|*Star Wars* (1977) 3]] published. The cover date is September.
-- [[1978]] – [[Bill Hader]] is born.[^Bill-Hader-2]
+- [[1978]] – [[Bill Hader]] is born.[^Bill-Hader-3]
 - 1978 – [[Star Wars Weekly 18|*Star Wars Weekly* 18]] published.
 - [[1986]] – The [[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|*Star Wars Droids*]] special *[[The Great Heep]]* premiered.
 - 1986 – [[Return of the Jedi Weekly 155|*Return of the Jedi Weekly* 155]] published.
@@ -44,7 +45,8 @@ tags:
 ## Notes and references
 
 [^Michael-Pennington-1]: [Obituary: Michael Pennington, celebrated Shakespearean actor who founded a theatre company](https://www.telegraph.co.uk/obituaries/2026/05/10/michael-pennington-english-shakespeare-company-old-vic) on [*The Telegraph*](https://en.wikipedia.org/wiki/The_Daily_Telegraph) ([[May 10]], [[2026]]) ([backup link](https://ghostarchive.org/archive/kydRD))
-[^Bill-Hader-2]: [Bill Hader](https://goldenglobes.com/person/bill-hader/) on [Golden Globes](https://en.wikipedia.org/wiki/Golden_Globes) ([backup link](https://web.archive.org/web/20260217125600/https://goldenglobes.com/person/bill-hader/))
+[^Liam-Neeson-2]: [Liam Neeson](https://www.britannica.com/biography/Liam-Neeson) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260309200249/https://www.britannica.com/biography/Liam-Neeson))
+[^Bill-Hader-3]: [Bill Hader](https://goldenglobes.com/person/bill-hader/) on [Golden Globes](https://en.wikipedia.org/wiki/Golden_Globes) ([backup link](https://web.archive.org/web/20260217125600/https://goldenglobes.com/person/bill-hader/))
 
 ## External links
 

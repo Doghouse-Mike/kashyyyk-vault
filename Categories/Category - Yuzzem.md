@@ -1,11 +1,17 @@
 ---
 title: "Category:Yuzzem"
+aliases:
+  - "Category:Yuzzem"
+source: "https://starwars.fandom.com/wiki/Category:Yuzzem"
+revision: 12000355
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yuzzem
+This category is for [[Yuzzem]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Incendiary missiles"
+aliases:
+  - "Category:Incendiary missiles"
+source: "https://starwars.fandom.com/wiki/Category:Incendiary_missiles"
+revision: 15645049
+archived: 2026-12-22
+categories:
+  - "[[Category - Incendiary weaponry]]"
+  - "[[Category - Missiles]]"
+kind: "Weapons"
+weapon_class: "Explosives"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Incendiary missiles
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

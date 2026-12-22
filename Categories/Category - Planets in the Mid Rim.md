@@ -1,15 +1,31 @@
 ---
 title: "Category:Planets in the Mid Rim"
+aliases:
+  - "Category:Planets in the Mid Rim"
+source: "https://starwars.fandom.com/wiki/Category:Planets_in_the_Mid_Rim"
+revision: 15538514
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Mid Rim]]"
+  - "[[Category - Planets by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] in the [[Mid Rim Territories|Mid Rim]].
 
-# Planets in the Mid Rim
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Planeten_des_Mittleren_Randes)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_del_Borde_Medio)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Plan%C3%A8tes_de_la_Bordure_M%C3%A9diane)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%A3%E1%83%90_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Planety_%C5%9Arodkowych_Rubie%C5%BCy)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Orta_Halka_gezegenleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (977)
+## Pages in this category (976)
 
 - [[Aargonar]]
 - [[Aargonar - Legends|Aargonar/Legends]]
@@ -786,7 +802,6 @@ tags:
 - [[Sennatt]]
 - [[Serat]]
 - [[Serelia]]
-- [[Serenity (planet)]]
 - [[Sessa]]
 - [[Sev Tok - Legends|Sev Tok/Legends]]
 - [[Shador]]

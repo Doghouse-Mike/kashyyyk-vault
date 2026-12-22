@@ -3,8 +3,8 @@ title: "Sienar TF73"
 aliases:
   - "73"
 source: "https://starwars.fandom.com/wiki/Sienar_TF73"
-revision: 15879364
-archived: 2026-12-02
+revision: 15895485
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire planets]]"
@@ -126,6 +126,8 @@ TIE Advanced v1s pursue Cassian Andor between 73's glaciers.
 
 Andor blasted his way out of the hangar in the TIE Avenger, which initially slid across 73's icy surface to the edge of a canyon cliff, where it lost power. Two [[TIE - ad v1|TIE/ad v1s]],[^One-Year-Later-4] another prototype model from Sienar Fleet Systems,[^Encyclopedia-7] were deployed to deal with the rebel spy. While the Avenger prototype was restoring power to its systems, the TIE Advanced fighters each fired a [[Torpedo|torpedo]]. However, Andor was able to take off and evade them before descending into the canyon. The two TIE Advanced v1s pursued and fired on the TIE Avenger as the rebel spy struggled to maneuver it. The chase made its way between multiple glaciers and towards a glacial tunnel. Andor fired four torpedoes at the glacier, causing the tunnel to collapse as he flew through with his pursuers. The two TIE Advanced v1s were crushed by the collapse, allowing Andor to escape Sienar TF73 in the stolen TIE Avenger to return to his [[Porko|contact]] on[^One-Year-Later-4] the [[Moon|moon]][^Encyclopedia-7] [[Yavin 4]].[^Sagrona-Teema-13]
 
+Shortly after the [[Battle of Jakku|fall]] of the Empire[^Star-Pilots-14] in [[5 ABY]],[^Timelines-15] the [[Historian|historian]] [[Arhul Hextrophon]] planned to host the exhibition [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] on the planet [[Coruscant]]. It included information and images of the TIE Avenger Prototype, mentioning its theft from Sienar TF73. The exhibition material was sent to the veteran [[Pilot|pilot]] [[Wedge Antilles]] on the planet [[Akiva]], but just [[Standard week|weeks]] after, the exhibition lost its funding and did not take place. After the [[Battle of Exegol]][^Star-Pilots-14] of [[35 ABY]],[^Timelines-15] Antilles returned to the exhibition material and wrote the a [[Book|book]] of the [[Star Pilots - A History of Space Combat (book)|same name]], including the reference to the Sienar theft.[^Star-Pilots-14]
+
 ## Locations
 
 > "*I… I've had fun here. That must sound strange.*"\
@@ -150,7 +152,7 @@ On 73 was Sienar Test Facility 73, which was ran by Sienar Fleet Systems and hou
 
 Concept art of Sienar TF73 from space by Chester Carr
 
-Sienar TF73 first appeared as just "Sienar" in "[[One Year Later]]," the first episode of the [[Andor Season 2|second season]] of the live-action television series *[[Star Wars - Andor|Star Wars: Andor]]*,[^One-Year-Later-4] which aired on [[Disney+]] on [[April 22]], [[2025]].[^S2-Companion-15] It was initially teased in the first trailer for the season, posted on the official *[[Star Wars]]* [YouTube](https://en.wikipedia.org/wiki/YouTube) channel on [[February 24]] of that year.[^Trailer-16] The world was identified as "73" in a [[StarWars.com]] [[Databank (2014-)|Databank]] entry about the Sienar Test Facility 73 located there, which was published by the day after the release of "One Year Later."[^Databank-5] It was identified in an [[October 13]], 2025 update[^Substack-17] to the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on StarWars.com,[^Systems-1] authored by [[Jason Fry]].[^Substack-17]
+Sienar TF73 first appeared as just "Sienar" in "[[One Year Later]]," the first episode of the [[Andor Season 2|second season]] of the live-action television series *[[Star Wars - Andor|Star Wars: Andor]]*,[^One-Year-Later-4] which aired on [[Disney+]] on [[April 22]], [[2025]].[^S2-Companion-17] It was initially teased in the first trailer for the season, posted on the official *[[Star Wars]]* [YouTube](https://en.wikipedia.org/wiki/YouTube) channel on [[February 24]] of that year.[^Trailer-18] The world was identified as "73" in a [[StarWars.com]] [[Databank (2014-)|Databank]] entry about the Sienar Test Facility 73 located there, which was published by the day after the release of "One Year Later."[^Databank-5] It was identified in an [[October 13]], 2025 update[^Substack-19] to the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on StarWars.com,[^Systems-1] authored by [[Jason Fry]].[^Substack-19]
 
 ### Production
 
@@ -159,7 +161,7 @@ Sienar TF73 first appeared as just "Sienar" in "[[One Year Later]]," the first e
 > ―Mohen Leo
 >
 
-Concept art for the interior shots on Sienar TF73 were done by artist [[Randolph Watson]], while artist [[Chester Carr]] did concept art for exterior shots, and artist [[Giorgio Grecu]] contributing art for a TIE/ad v1. The set for the hangar on Sienar TF73 were constructed on the D Stage in [Longcross Studios](https://en.wikipedia.org/wiki/Longcross_Studios). The hangar itself was a half set, with blue screen being in place for the hangar door and another side to be rendered in with CGI. A full interior-exterior TIE Avenger Prototype was built for static shots, while a digitally rendered version made up for when it was moving. [[Industrial Light & Magic]] (ILM) VFX supervisor [[Mohen Leo]] pitched an action sequence with its first half in the hangar to take full advantage of the practical set they had and not lean too heavily on CGI.[^Art-of-Andor-14]
+Concept art for the interior shots on Sienar TF73 were done by artist [[Randolph Watson]], while artist [[Chester Carr]] did concept art for exterior shots, and artist [[Giorgio Grecu]] contributing art for a TIE/ad v1. The set for the hangar on Sienar TF73 were constructed on the D Stage in [Longcross Studios](https://en.wikipedia.org/wiki/Longcross_Studios). The hangar itself was a half set, with blue screen being in place for the hangar door and another side to be rendered in with CGI. A full interior-exterior TIE Avenger Prototype was built for static shots, while a digitally rendered version made up for when it was moving. [[Industrial Light & Magic]] (ILM) VFX supervisor [[Mohen Leo]] pitched an action sequence with its first half in the hangar to take full advantage of the practical set they had and not lean too heavily on CGI.[^Art-of-Andor-16]
 
 ![The set of the hangar on 73 at Longcross Studios|300](https://static.wikia.nocookie.net/starwars/images/4/46/Tie_avenger_bts.png/revision/latest/scale-to-width-down/800)
 
@@ -168,9 +170,9 @@ Concept art for the interior shots on Sienar TF73 were done by artist [[Randolph
 
 The set of the hangar on 73 at Longcross Studios
 
-Within the thirty-four week shooting schedule, the set was filmed by the tandem unit in the twenty-sixth week between [[June 2]] and [[June 5|5]] of [[2023]] and by the main unit in the twenty-ninth week between [[June 26]] and [[June 27|27]]. Between the two shoots, the TIE Avenger Prototype was used for a outdoor shoots for scenes on Yavin 4. Cassian Andor actor [[Diego Luna]] was scheduled to complete TIE Avenger cockpit scenes for the Sienar TF73 action sequences between [[July 13]] and [[August 2]] of that year. However, that filming was delayed for seven months until [[February]], [[2024]] by the [SAG-AFTRA strikes](https://en.wikipedia.org/wiki/2023_SAG-AFTRA_strike), which began at midnight of [[July 14]], 2023.[^Art-of-Andor-14]
+Within the thirty-four week shooting schedule, the set was filmed by the tandem unit in the twenty-sixth week between [[June 2]] and [[June 5|5]] of [[2023]] and by the main unit in the twenty-ninth week between [[June 26]] and [[June 27|27]]. Between the two shoots, the TIE Avenger Prototype was used for a outdoor shoots for scenes on Yavin 4. Cassian Andor actor [[Diego Luna]] was scheduled to complete TIE Avenger cockpit scenes for the Sienar TF73 action sequences between [[July 13]] and [[August 2]] of that year. However, that filming was delayed for seven months until [[February]], [[2024]] by the [SAG-AFTRA strikes](https://en.wikipedia.org/wiki/2023_SAG-AFTRA_strike), which began at midnight of [[July 14]], 2023.[^Art-of-Andor-16]
 
-The second part of the action sequence was built up by CGI, with ILM VFX producer [[TJ Falls]] contributing to the visual effects of it.[^Art-of-Andor-14] ILM used visual effects to model the planet's landscape and the action sequences on it. It showed some of the processes of its visual effects in a video presenting its work for the consideration of an Emmy nomination.[^ILM-FYC-18] Indeed, ILM earned a nomination for "Special Visual Effects in a Season or a Movie," one of fourteen nominations the season received,[^ILM-Emmy-Nom-19] and the company went on to win the award at the [77th Primetime Creative Arts Emmy Awards](https://en.wikipedia.org/wiki/77th_Primetime_Creative_Arts_Emmy_Awards).[^Emmy-win-20]
+The second part of the action sequence was built up by CGI, with ILM VFX producer [[TJ Falls]] contributing to the visual effects of it.[^Art-of-Andor-16] ILM used visual effects to model the planet's landscape and the action sequences on it. It showed some of the processes of its visual effects in a video presenting its work for the consideration of an Emmy nomination.[^ILM-FYC-20] Indeed, ILM earned a nomination for "Special Visual Effects in a Season or a Movie," one of fourteen nominations the season received,[^ILM-Emmy-Nom-21] and the company went on to win the award at the [77th Primetime Creative Arts Emmy Awards](https://en.wikipedia.org/wiki/77th_Primetime_Creative_Arts_Emmy_Awards).[^Emmy-win-22]
 
 ### Concept art gallery
 
@@ -181,56 +183,56 @@ The second part of the action sequence was built up by CGI, with ILM VFX produce
 
 Concept art
 
-![Stormtrooper Shot, R. Watson[14|185](https://static.wikia.nocookie.net/starwars/images/a/a8/StormtrooperShot-RandolphWatson.jpg/revision/latest/scale-to-width-down/800)
+![Stormtrooper Shot, R. Watson[16|185](https://static.wikia.nocookie.net/starwars/images/a/a8/StormtrooperShot-RandolphWatson.jpg/revision/latest/scale-to-width-down/800)
 
-Stormtrooper Shot, R. Watson[^Art-of-Andor-14]
+Stormtrooper Shot, R. Watson[^Art-of-Andor-16]
 
-![Canteen Shot, R. Watson[14|185](https://static.wikia.nocookie.net/starwars/images/4/4e/CanteenShot-RandolphWatson.jpg/revision/latest/scale-to-width-down/800)
+![Canteen Shot, R. Watson[16|185](https://static.wikia.nocookie.net/starwars/images/4/4e/CanteenShot-RandolphWatson.jpg/revision/latest/scale-to-width-down/800)
 
-Canteen Shot, R. Watson[^Art-of-Andor-14]
+Canteen Shot, R. Watson[^Art-of-Andor-16]
 
-![Corridor Shot, R. Watson[14|185](https://static.wikia.nocookie.net/starwars/images/b/b3/CorridorShot-RandolphWatson.jpg/revision/latest/scale-to-width-down/800)
+![Corridor Shot, R. Watson[16|185](https://static.wikia.nocookie.net/starwars/images/b/b3/CorridorShot-RandolphWatson.jpg/revision/latest/scale-to-width-down/800)
 
-Corridor Shot, R. Watson[^Art-of-Andor-14]
+Corridor Shot, R. Watson[^Art-of-Andor-16]
 
-![Hangar Shot Symmetrical, R. Watson[14|185](https://static.wikia.nocookie.net/starwars/images/e/e6/HangarShotSymmetrical-RandolphWatson.jpg/revision/latest/scale-to-width-down/800)
+![Hangar Shot Symmetrical, R. Watson[16|185](https://static.wikia.nocookie.net/starwars/images/e/e6/HangarShotSymmetrical-RandolphWatson.jpg/revision/latest/scale-to-width-down/800)
 
-Hangar Shot Symmetrical, R. Watson[^Art-of-Andor-14]
+Hangar Shot Symmetrical, R. Watson[^Art-of-Andor-16]
 
-![Andor Shooting Droid, R. Watson[14|185](https://static.wikia.nocookie.net/starwars/images/2/2a/AndorShootingDroid-RandolphWatson.jpg/revision/latest/scale-to-width-down/800)
+![Andor Shooting Droid, R. Watson[16|185](https://static.wikia.nocookie.net/starwars/images/2/2a/AndorShootingDroid-RandolphWatson.jpg/revision/latest/scale-to-width-down/800)
 
-Andor Shooting Droid, R. Watson[^Art-of-Andor-14]
+Andor Shooting Droid, R. Watson[^Art-of-Andor-16]
 
-![Hangar Interior, R. Watson[14|185](https://static.wikia.nocookie.net/starwars/images/6/63/TIEAvengerHangar-RandolfWatson.jpg/revision/latest/scale-to-width-down/800)
+![Hangar Interior, R. Watson[16|185](https://static.wikia.nocookie.net/starwars/images/6/63/TIEAvengerHangar-RandolfWatson.jpg/revision/latest/scale-to-width-down/800)
 
-Hangar Interior, R. Watson[^Art-of-Andor-14]
+Hangar Interior, R. Watson[^Art-of-Andor-16]
 
-![Destruction Through Hangar Door Hole, R. Watson[14|185](https://static.wikia.nocookie.net/starwars/images/e/e7/GapingHole-RandolfWatson.jpg/revision/latest/scale-to-width-down/800)
+![Destruction Through Hangar Door Hole, R. Watson[16|185](https://static.wikia.nocookie.net/starwars/images/e/e7/GapingHole-RandolfWatson.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Destruction Through Hangar Door Hole, R. Watson[14
+> Destruction Through Hangar Door Hole, R. Watson[16
 
-Destruction Through Hangar Door Hole, R. Watson[^Art-of-Andor-14]
+Destruction Through Hangar Door Hole, R. Watson[^Art-of-Andor-16]
 
-![TIE Advanced 2, G. Grecu[14|185](https://static.wikia.nocookie.net/starwars/images/d/d7/TIEAdvanced2-GiorgioGrecu.jpg/revision/latest/scale-to-width-down/800)
+![TIE Advanced 2, G. Grecu[16|185](https://static.wikia.nocookie.net/starwars/images/d/d7/TIEAdvanced2-GiorgioGrecu.jpg/revision/latest/scale-to-width-down/800)
 
-TIE Advanced 2, G. Grecu[^Art-of-Andor-14]
+TIE Advanced 2, G. Grecu[^Art-of-Andor-16]
 
-![TIE Through Tunnel, C. Carr[14|185](https://static.wikia.nocookie.net/starwars/images/c/c9/TIEThroughTunnel-ChesterCarr.jpg/revision/latest/scale-to-width-down/800)
+![TIE Through Tunnel, C. Carr[16|185](https://static.wikia.nocookie.net/starwars/images/c/c9/TIEThroughTunnel-ChesterCarr.jpg/revision/latest/scale-to-width-down/800)
 
-TIE Through Tunnel, C. Carr[^Art-of-Andor-14]
+TIE Through Tunnel, C. Carr[^Art-of-Andor-16]
 
-![Thermal Activity, C. Carr[14|185](https://static.wikia.nocookie.net/starwars/images/d/d8/ThermalActivity-ChesterCarr.jpg/revision/latest/scale-to-width-down/800)
+![Thermal Activity, C. Carr[16|185](https://static.wikia.nocookie.net/starwars/images/d/d8/ThermalActivity-ChesterCarr.jpg/revision/latest/scale-to-width-down/800)
 
-Thermal Activity, C. Carr[^Art-of-Andor-14]
+Thermal Activity, C. Carr[^Art-of-Andor-16]
 
-![Flying Low, C. Carr[14|185](https://static.wikia.nocookie.net/starwars/images/2/20/FlyingLow-ChesterCarr.jpg/revision/latest/scale-to-width-down/800)
+![Flying Low, C. Carr[16|185](https://static.wikia.nocookie.net/starwars/images/2/20/FlyingLow-ChesterCarr.jpg/revision/latest/scale-to-width-down/800)
 
-Flying Low, C. Carr[^Art-of-Andor-14]
+Flying Low, C. Carr[^Art-of-Andor-16]
 
-![Planet View, C. Carr[14|185](https://static.wikia.nocookie.net/starwars/images/7/79/PlanetView-ChesterCarr.jpg/revision/latest/scale-to-width-down/800)
+![Planet View, C. Carr[16|185](https://static.wikia.nocookie.net/starwars/images/7/79/PlanetView-ChesterCarr.jpg/revision/latest/scale-to-width-down/800)
 
-Planet View, C. Carr[^Art-of-Andor-14]
+Planet View, C. Carr[^Art-of-Andor-16]
 
 |  |
 | --- |
@@ -265,16 +267,18 @@ Planet View, C. Carr[^Art-of-Andor-14]
 [^Niya-DB-11]: [Niya](https://www.starwars.com/databank/niya) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20250423023630/https://www.starwars.com/databank/niya))
 [^DOR-Guide-12]: *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]*
 [^Sagrona-Teema-13]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Sagrona Teema]]"
-[^Art-of-Andor-14]: *[[The Art of Star Wars - Andor|The Art of Star Wars: Andor]]*
-[^S2-Companion-15]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Andor Season 2 Companion|*Andor* Season 2 Companion]]" — [[Star Wars Insider 233|*Star Wars Insider* 233]]
-[^Trailer-16]: [Andor | Season 2 Trailer | Streaming April 22 on Disney+](https://www.youtube.com/watch?v=AE4wxt70aUM) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250224171916/https://www.youtube.com/watch?v=AE4wxt70aUM))
-[^Substack-17]: [Star Wars Galaxy Map Update](https://jasonfry.substack.com/p/star-wars-galaxy-map-update) by [[Jason Fry]] ([@jasonfry](https://substack.com/@jasonfry)) on [Substack](https://jasonfry.substack.com) ([[October 13]], [[2025]]) ([backup link](https://web.archive.org/web/20251014022332/https://jasonfry.substack.com/p/star-wars-galaxy-map-update))
-[^ILM-FYC-18]: [Behind the Magic | The Visual Effects of ANDOR | FYC](https://www.youtube.com/watch?v=vCckxCitIC0) on the official [[Industrial Light & Magic]] [YouTube channel](https://www.youtube.com/c/ILMVFX) ([[June 19]], [[2025]]) ([backup link](https://web.archive.org/web/20250619183336/https://www.youtube.com/watch?v=vCckxCitIC0))
-[^ILM-Emmy-Nom-19]: [ILM Earns 3 Emmy Nominations for 'Andor,' 'Rings of Power,' and 'Severance'](https://www.ilm.com/emmy-nominations-ilm-visual-effects-rings-power-severance-andor) on [[Industrial Light & Magic]]'s [official website](https://www.ilm.com) ([backup link](https://web.archive.org/web/20250721154135/https://www.ilm.com/emmy-nominations-ilm-visual-effects-rings-power-severance-andor))
-[^Emmy-win-20]: [Nominees & Winners: Outstanding Special Visual Effects In A Season Or A Movie](https://www.televisionacademy.com/awards/nominees-winners/2025/outstanding-special-visual-effects-in-a-season-or-a-movie) on the [Television Academy website](https://www.televisionacademy.com/) ([backup link](https://archive.ph/kk2Xd))
+[^Star-Pilots-14]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^Timelines-15]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^Art-of-Andor-16]: *[[The Art of Star Wars - Andor|The Art of Star Wars: Andor]]*
+[^S2-Companion-17]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Andor Season 2 Companion|*Andor* Season 2 Companion]]" — [[Star Wars Insider 233|*Star Wars Insider* 233]]
+[^Trailer-18]: [Andor | Season 2 Trailer | Streaming April 22 on Disney+](https://www.youtube.com/watch?v=AE4wxt70aUM) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250224171916/https://www.youtube.com/watch?v=AE4wxt70aUM))
+[^Substack-19]: [Star Wars Galaxy Map Update](https://jasonfry.substack.com/p/star-wars-galaxy-map-update) by [[Jason Fry]] ([@jasonfry](https://substack.com/@jasonfry)) on [Substack](https://jasonfry.substack.com) ([[October 13]], [[2025]]) ([backup link](https://web.archive.org/web/20251014022332/https://jasonfry.substack.com/p/star-wars-galaxy-map-update))
+[^ILM-FYC-20]: [Behind the Magic | The Visual Effects of ANDOR | FYC](https://www.youtube.com/watch?v=vCckxCitIC0) on the official [[Industrial Light & Magic]] [YouTube channel](https://www.youtube.com/c/ILMVFX) ([[June 19]], [[2025]]) ([backup link](https://web.archive.org/web/20250619183336/https://www.youtube.com/watch?v=vCckxCitIC0))
+[^ILM-Emmy-Nom-21]: [ILM Earns 3 Emmy Nominations for 'Andor,' 'Rings of Power,' and 'Severance'](https://www.ilm.com/emmy-nominations-ilm-visual-effects-rings-power-severance-andor) on [[Industrial Light & Magic]]'s [official website](https://www.ilm.com) ([backup link](https://web.archive.org/web/20250721154135/https://www.ilm.com/emmy-nominations-ilm-visual-effects-rings-power-severance-andor))
+[^Emmy-win-22]: [Nominees & Winners: Outstanding Special Visual Effects In A Season Or A Movie](https://www.televisionacademy.com/awards/nominees-winners/2025/outstanding-special-visual-effects-in-a-season-or-a-movie) on [Television Academy](https://en.wikipedia.org/wiki/Academy_of_Television_Arts_%26_Sciences)'s [official website](https://www.televisionacademy.com) ([backup link](https://web.archive.org/web/20260626075553/https://www.televisionacademy.com/awards/nominees-winners/2025/outstanding-special-visual-effects-in-a-season-or-a-movie))
 
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/73_(plan%C3%A8te%29)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%90%E1%83%98%E1%83%94%E1%83%9C%E1%83%90%E1%83%A0%E1%83%98_TF73)
-- [日本語](https://starwars.fandom.com/ja/wiki/73)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B5%E3%82%A4%E3%83%8A%E3%83%BCTF73)

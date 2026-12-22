@@ -1,15 +1,26 @@
 ---
 title: "Category:Non-canon Legends media"
+aliases:
+  - "Category:Non-canon Legends media"
+source: "https://starwars.fandom.com/wiki/Category:Non-canon_Legends_media"
+revision: 15471081
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars media by canonicity]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star Wars Legends|*Star Wars* Legends]] media published under the [[Infinities]] label, other media that [[Lucasfilm]] and/or the Star Wars licensees declared to be non-canon within the Legends continuity, Legends LEGO media, or other Legends media that contains comic or obviously non-canon content. For media non-canon to the canon continuity, see [[Category - Non-canon media|Category:Non-canon media]]
 
-# Non-canon Legends media
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%94%E1%83%92%E1%83%94%E1%83%9C%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A0%E1%83%90%E1%83%99%E1%83%90%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Canon_d%C4%B1%C5%9F%C4%B1_Legends_medya)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (444)
+## Pages in this category (448)
 
 - [['Well, When I Blew Up the Death Star...' - 3 Alternative Campaigns|"Well, When I Blew Up the Death Star...": 3 Alternative Campaigns]]
 - [[101 Battle Neks]]
@@ -55,6 +66,10 @@ tags:
 - [[Biggs Darklighter - Blaze of Glory|Biggs Darklighter: Blaze of Glory]]
 - [[Blood Oath]]
 - [[Brisksaber]]
+- [[Category - Infinities|Category:Infinities]]
+- [[Category - Legends LEGO media|Category:Legends LEGO media]]
+- [[Category - Non-canon Legends books|Category:Non-canon Legends books]]
+- [[Category - Non-canon Legends television media|Category:Non-canon Legends television media]]
 - [[Centripetal Drive]]
 - [[Chewie Goes to the Dentist]]
 - [[Child of Light]]

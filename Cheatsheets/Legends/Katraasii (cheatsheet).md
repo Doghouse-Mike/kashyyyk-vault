@@ -12,7 +12,7 @@ grid_square: "O-6"
 affiliation:
   - "[[Galactic Republic - Legends]]"
   - "[[Confederacy of Independent Systems - Legends]]"
-  - "[[Imperial Remnant - Legends]]"
+  - "[[Galactic Empire - Legends]]"
   - "[[Takara's organization]]"
   - "[[Galactic Federation of Free Alliances]]"
   - "[[Confederation]]"
@@ -30,7 +30,7 @@ place_names:
 ruler_names:
   - "Galactic Republic - Legends"
   - "Confederacy of Independent Systems - Legends"
-  - "Imperial Remnant - Legends"
+  - "Galactic Empire - Legends"
   - "Takara's organization"
   - "Galactic Federation of Free Alliances"
   - "Confederation"
@@ -53,7 +53,7 @@ tags:
 
 > [!info] People & power
 > **Other species:** Humans, Ugnaughts, Gran, Trandoshans, Weequays  
-> **Affiliation:** [[Galactic Republic - Legends]], [[Confederacy of Independent Systems - Legends]], [[Imperial Remnant - Legends]], [[Takara's organization]], [[Galactic Federation of Free Alliances]], [[Confederation]]  
+> **Affiliation:** [[Galactic Republic - Legends]], [[Confederacy of Independent Systems - Legends]], [[Galactic Empire - Legends]], [[Takara's organization]], [[Galactic Federation of Free Alliances]], [[Confederation]]  
 
 > [!tip] Trade & places
 > **Major cities:** [[Katraasii Spaceport]]  

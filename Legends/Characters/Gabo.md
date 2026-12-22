@@ -3,13 +3,13 @@ title: "Gabo"
 aliases:
   - "Gabo the Wicked"
 source: "https://starwars.fandom.com/wiki/Gabo"
-revision: 15398290
-archived: 2026-12-02
+revision: 15893312
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Criminals]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
+  - "[[Category - Ualaq]]"
 homeworld:
   - "[[Ando - Legends]]"
 continuity: "Legends"
@@ -25,12 +25,12 @@ tags:
 > | **Biographical information** | |
 > | Homeworld | [[Ando - Legends\|Ando]] |
 > | **Descriptive information** | |
-> | Species | [[Aqualish - Legends\|Aqualish]] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Ualaq - Legends\|Ualaq]]) |
 > | Gender | [[Gender - Legends\|Male]] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Pepeh Blangko]], [[The Lluch]], [[Admiral - Legends\|Admiral]] [[Shott]] |
 
-**Gabo**, also known as **Gabo the Wicked**, was an [[Aqualish - Legends|Aqualish]], wanted by the [[Republic Security Force - Legends|Republic Security Force]] for indecent exposure and illegal [[Hologram - Legends|hologram]] distribution. His [[Bounty - Legends|bounty]] was 3,000 [[Galactic Credit Standard - Legends|credits]] alive and 1,500 dead.
+**Gabo**, also known as **Gabo the Wicked**, was an [[Ualaq - Legends|Ualaq]] [[Aqualish - Legends|Aqualish]], wanted by the [[Republic Security Force - Legends|Republic Security Force]] for indecent exposure and illegal [[Hologram - Legends|hologram]] distribution. His [[Bounty - Legends|bounty]] was 3,000 [[Galactic Credit Standard - Legends|credits]] alive and 1,500 dead.
 
 He was captured on the [[Outland Transit Station]] by [[Jango Fett - Legends|Jango Fett]] for 3,000 credits sometime after the [[Battle of Naboo - Legends|Battle of Naboo]].
 

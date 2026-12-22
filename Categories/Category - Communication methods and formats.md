@@ -1,11 +1,17 @@
 ---
 title: "Category:Communication methods and formats"
+aliases:
+  - "Category:Communication methods and formats"
+source: "https://starwars.fandom.com/wiki/Category:Communication_methods_and_formats"
+revision: 12011113
+archived: 2026-12-21
+categories:
+  - "[[Category - Communications]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Communication methods and formats
+For all communication methods and formats.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

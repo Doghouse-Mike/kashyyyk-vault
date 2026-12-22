@@ -5,8 +5,8 @@ aliases:
   - "Edcel"
   - "Edcel Bar Gan"
 source: "https://starwars.fandom.com/wiki/Edcel_Bar_Gane/Legends"
-revision: 15765790
-archived: 2026-12-02
+revision: 15889965
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Legends articles]]"
@@ -150,15 +150,14 @@ Bar Gane has been erroneously referred to as "Edcel Bar Gan" in some sources, su
 - [[The Official Star Wars Fact File 134|*The Official Star Wars Fact File* 134]] TIK 1-2: Senator Tikkes
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (Picture only)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 3|*Star Wars: The Official Starships & Vehicles Collection* 3]]
+- [[Star Wars - The Official Starships & Vehicles Collection 3|*Star Wars: The Official Starships & Vehicles Collection* 3]] [[Star Wars A–Z|Star Wars A–Z: Baktoid Armour Workshops–Bar Game (Roonan)]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - [*The Clone Wars* Episode Guide: Pursuit of Peace](https://web.archive.org/web/20110712013027/https://www.starwars.com/theclonewars/guide/episode311.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode311.html) is defunct)
 - ["Evil Plans" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111010010038/https://www.starwars.com/explore/the-clone-wars/ep308) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep308) is obsolete)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Bar Gane, Edcel](https://web.archive.org/web/20110607142134/http://starwars.com/databank/character/edcelbargane/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/edcelbargane/index.html) is defunct)
-
-   [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct) (Picture only)
+- [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct) (Picture only)
 - ["Pursuit of Peace" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160917/https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide))
 
 ## Notes and references

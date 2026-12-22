@@ -3,8 +3,8 @@ title: "Stormwall Defense Fleet"
 aliases:
   - "Republic Fleet"
 source: "https://starwars.fandom.com/wiki/Stormwall_Defense_Fleet"
-revision: 15820112
-archived: 2026-12-03
+revision: 15895831
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic organizations]]"

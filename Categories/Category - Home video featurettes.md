@@ -1,15 +1,24 @@
 ---
 title: "Category:Home video featurettes"
+aliases:
+  - "Category:Home video featurettes"
+source: "https://starwars.fandom.com/wiki/Category:Home_video_featurettes"
+revision: 12944667
+archived: 2026-12-21
+categories:
+  - "[[Category - Documentaries]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for documentaries that were included in [[Star Wars home video releases|home video]] releases, including DVD and Blueray.
 
-# Home video featurettes
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%98%E1%83%93%E1%83%94%E1%83%9D%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%A8%E1%83%98_%E1%83%A8%E1%83%94%E1%83%A2%E1%83%90%E1%83%9C%E1%83%98%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A3%E1%83%9F%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (50)
+## Pages in this category (52)
 
 - [[A Conversation with the Masters - The Empire Strikes Back 30 Years Later|A Conversation with the Masters: The Empire Strikes Back 30 Years Later]]
 - [[A Final Alliance]]
@@ -18,6 +27,7 @@ tags:
 - [[Aldhani - Rebel Heist|Aldhani: Rebel Heist]]
 - [[Bridging the Saga - From Clone Wars to Revenge of the Sith|Bridging the Saga: From Clone Wars to Revenge of the Sith]]
 - [[Cast of Creatures]]
+- [[Category - The Clone Wars documentaries|Category:The Clone Wars documentaries]]
 - [[Clone Wars Connecting the Dots]]
 - [[Coruscant - Whispers of Rebellion|Coruscant: Whispers of Rebellion]]
 - [[D-O - Key to the Past|D-O: Key to the Past]]
@@ -30,6 +40,7 @@ tags:
 - [[Empire of Dreams - The Story of the Star Wars Trilogy|Empire of Dreams: The Story of the Star Wars Trilogy]]
 - [[Episode II - Coruscant|Episode II: Coruscant]]
 - [[Episode III - Coruscant|Episode III: Coruscant]]
+- [[Episode III - Utapau|Episode III: Utapau]]
 - [[Ferrix Part 1 - Imperial Occupation|Ferrix Part 1: Imperial Occupation]]
 - [[Ferrix Part 2 - Fight the Empire|Ferrix Part 2: Fight the Empire]]
 - [[Forging the Covert - Part One|Forging the Covert: Part One]]

@@ -3,8 +3,8 @@ title: "Graf Zapalo/Legends"
 aliases:
   - "Graf Zapalo/Legends"
 source: "https://starwars.fandom.com/wiki/Graf_Zapalo/Legends"
-revision: 15768802
-archived: 2026-12-02
+revision: 15901100
+archived: 2026-12-21
 categories:
   - "[[Category - Bureaucrats]]"
   - "[[Category - Humans]]"
@@ -81,8 +81,8 @@ Graf Zapalo was portrayed by Sacha Tarter in [[Star Wars - Episode I The Phantom
 
    "[[Puzzles|Theed Palace Puzzlers!]]" — [[Star Wars Kids (1999) 6|*Star Wars Kids* (1999) 6]]
 - *[[Secrets of Naboo]]*
-- [The *Mantaris*](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
-- [The ER-1 Probe Droid: More Secrets of Naboo](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Prequel Update]]" — [[Star Wars Insider 57|*Star Wars Insider* 57]] (Picture only)

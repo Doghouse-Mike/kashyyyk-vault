@@ -1,11 +1,17 @@
 ---
 title: "Category:BK-series Administrative Protocol Droids"
+aliases:
+  - "Category:BK-series Administrative Protocol Droids"
+source: "https://starwars.fandom.com/wiki/Category:BK-series_Administrative_Protocol_Droids"
+revision: 14121540
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - Protocol droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# BK-series Administrative Protocol Droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

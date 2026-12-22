@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Ithor"
+aliases:
+  - "Category:Creatures of Ithor"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Ithor"
+revision: 12006616
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Mid Rim]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Ithor
+Creatures **native** to the [[Planet - Legends|planet]] [[Ithor - Legends|Ithor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

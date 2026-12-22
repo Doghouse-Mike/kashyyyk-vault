@@ -1,15 +1,26 @@
 ---
 title: "Category:Components"
+aliases:
+  - "Category:Components"
+source: "https://starwars.fandom.com/wiki/Category:Components"
+revision: 11965423
+archived: 2026-12-21
+categories:
+  - "[[Category - Technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for components of various types of technology.
 
-# Components
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%94%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%94%E1%83%9A%E1%83%98_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Par%C3%A7alar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (187)
+## Pages in this category (194)
 
 - [[Accelerator gate]]
 - [[Actuator]]
@@ -27,6 +38,13 @@ tags:
 - [[Booster coil (2)|Booster coil]]
 - [[Braking foil]]
 - [[Brath bearing]]
+- [[Category - Air vehicle components|Category:Air vehicle components]]
+- [[Category - Droid parts|Category:Droid parts]]
+- [[Category - Engines|Category:Engines]]
+- [[Category - Ground vehicle components|Category:Ground vehicle components]]
+- [[Category - Lenses|Category:Lenses]]
+- [[Category - Starship components|Category:Starship components]]
+- [[Category - Weapon components|Category:Weapon components]]
 - [[Charge capacitor]]
 - [[Chiller bar]]
 - [[Circuit board]]

@@ -3,8 +3,8 @@ title: "Mongrel/Legends"
 aliases:
   - "Mongrel/Legends"
 source: "https://starwars.fandom.com/wiki/Mongrel/Legends"
-revision: 15780449
-archived: 2026-12-02
+revision: 15892270
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Slang]]"
@@ -21,6 +21,7 @@ The slang term **mongrel** was used by the [[Grand Army of the Republic - Legend
 ## Appearances
 
 - *[[The Old Republic - Deceived|The Old Republic: Deceived]]* (and [[The Old Republic - Deceived (audiobook)|audiobook]])
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]])
 - *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*
 - *[[Republic Commando - True Colors|Republic Commando: True Colors]]*
 - *[[Republic Commando - Order 66|Republic Commando: Order 66]]*

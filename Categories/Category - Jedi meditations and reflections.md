@@ -1,11 +1,16 @@
 ---
 title: "Category:Jedi meditations and reflections"
+aliases:
+  - "Category:Jedi meditations and reflections"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_meditations_and_reflections"
+revision: 13603846
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi writings]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jedi meditations and reflections
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

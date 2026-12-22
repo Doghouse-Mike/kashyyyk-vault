@@ -7,8 +7,8 @@ aliases:
   - "Jeans guy"
   - "The Siege"
 source: "https://starwars.fandom.com/wiki/Chapter_12:_The_Siege"
-revision: 15828986
-archived: 2026-12-02
+revision: 15898779
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - Canon media]]"
@@ -202,7 +202,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]]   - [[Speeder]]     - [[Landspeeder]]       - [[M-350 landspeeder]] (First appearance)         - [[M-350 landspeeder\|Nevarro speeder]] (First appearance)     - [[Speeder bike]]       - [[74-Z speeder bike]]   - [[Trexler 906 Armored Marauder]] (First appearance) - [[Starship]]   - [[Cruiser]]     - [[Light cruiser]]       - [[Arquitens-class command cruiser\|*Arquitens*-class command cruiser]]         - [[Arquitens-class 546\|Class 546 Cruiser]] (First appearance)           - [[Gideon's light cruiser]] (First appearance)   - [[Gunship]]     - [[ST-70 M-111 Razor Crest series\|ST-70 class Razor Crest M-111]]       - *[[Razor Crest]]*   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[Outland TIE fighter]]     - [[X-wing starfighter]]       - [[T-65C-A2 X-wing starfighter]]         - [[Carson Teva's X-wing]] |
+| - [[Repulsorcraft]]   - [[Speeder]]     - [[Landspeeder]]       - [[M-350 landspeeder]] (First appearance)         - [[M-350 landspeeder\|Nevarro speeder]] (First appearance)     - [[Speeder bike]]       - 74-series speeder bike         - [[74-Z speeder bike]]   - [[Trexler 906 Armored Marauder]] (First appearance) - [[Starship]]   - [[Cruiser]]     - [[Light cruiser]]       - [[Arquitens-class command cruiser\|*Arquitens*-class command cruiser]]         - [[Arquitens-class 546\|Class 546 Cruiser]] (First appearance)           - [[Gideon's light cruiser]] (First appearance)   - [[Gunship]]     - [[ST-70 M-111 Razor Crest series\|ST-70 class Razor Crest M-111]]       - *[[Razor Crest]]*   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[Outland TIE fighter]]     - [[X-wing starfighter]]       - [[T-65C-A2 X-wing starfighter]]         - [[Carson Teva's X-wing]] |
 | --- |
 
 Weapons and technology

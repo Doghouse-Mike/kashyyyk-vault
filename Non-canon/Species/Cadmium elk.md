@@ -1,8 +1,8 @@
 ---
 title: "Cadmium elk"
 source: "https://starwars.fandom.com/wiki/Cadmium_elk"
-revision: 15637269
-archived: 2026-12-02
+revision: 15894569
+archived: 2026-12-21
 categories:
   - "[[Category - Elks]]"
   - "[[Category - Non-canon Legends articles]]"
@@ -29,7 +29,7 @@ The **cadmium elk** was a genetically engineered [[Elk (creature)|elk]] which re
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

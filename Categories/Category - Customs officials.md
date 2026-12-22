@@ -1,21 +1,33 @@
 ---
 title: "Category:Customs officials"
+aliases:
+  - "Category:Customs officials"
+source: "https://starwars.fandom.com/wiki/Category:Customs_officials"
+revision: 15350715
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For all customs officials not specifically stated to be members of [[Imperial Office of Customs - Legends|Imperial Customs]].
 
-# Customs officials
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%91%E1%83%90%E1%83%9F%E1%83%9D_%E1%83%9B%E1%83%9D%E1%83%AE%E1%83%94%E1%83%9A%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:G%C3%BCmr%C3%BCk_memurlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (34)
 
 - [[373-CR]]
 - [[Allia (customs official)]]
 - [[Bernie]]
 - [[Boz (customs agent)]]
 - [[Broll]]
+- [[Dané]]
 - [[Gevrell]]
 - [[Lenri Darv]]
 - [[Marko (Human)]]

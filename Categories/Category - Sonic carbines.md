@@ -1,11 +1,17 @@
 ---
 title: "Category:Sonic carbines"
+aliases:
+  - "Category:Sonic carbines"
+source: "https://starwars.fandom.com/wiki/Category:Sonic_carbines"
+revision: 4731874
+archived: 2026-12-22
+categories:
+  - "[[Category - Carbines]]"
+  - "[[Category - Sonic rifles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sonic carbines
+Sonic carbines.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -6,8 +6,8 @@ aliases:
   - "UnuThul"
   - "Unuthul"
 source: "https://starwars.fandom.com/wiki/Raynar_Thul"
-revision: 15883274
-archived: 2026-12-02
+revision: 15889947
+archived: 2026-12-21
 categories:
   - "[[Category - Businesspeople]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -285,12 +285,21 @@ When the Thuruht finished telling the story, Thul had become a joiner again and 
 
 At the Jedi Academy Raynar Thul was described as a handsome boy with blonde hair and blue eyes, he had a tendency to wear flashy bright clothing and changing his outfits throughout the day. In his early days at the Academy he was a spoiled and arrogant boy with a high opinion of his wealth and abilities in the Force, constantly questioning Master Skywalker's teachings. During the Battle with the Shadow Academy he was dismissive of the Dark Jedi attackers and believed he could handle any of them, a belief that proved false when he was easily defeated and humiliated by Zekk. After the Shadow Academy's attack and the disappearance of his father, Raynar began to mellow out, forgoing his flashier clothing at times for the more muted colored Jedi Robes and connecting with the Solo Twins and their friends, wanting to help where he could.
 
+As UnuThul he was a damaged young man, deeply traumatized by the crash and years of only contact with the Kiliks, he became defensive and avoided ideas of being to blame for the actions of the Dark Nest, his ability to reason was also damaged by his trauma. At his core he did remain a Jedi, genuinely caring for and trying to help the Kiliks and even when faced with the possibility of death during his duel with Luke he refused to use the Dark Side. He had been greatly changed physically over the years to where Leia could barely recognize him, the fires from the crash had burned away his ears and nose and covered all visible skin in burns that left his skin with a shine to it, he had also somehow grown considerably, standing around thirty centimeters taller than Han Solo. He did retain some of his original personality and feelings, caring for his old friends in the Jedi, though this did not stop his anger at Jaina and Zekk for working against him, he made sure word reached his mother that he was alive, and retained his old fashion sense for flowing robes in the colors of House Thul
+
 ## Powers and abilities
 
 > "*I do not believe you will need this. Your instincts and reactions were commendable.*"
 >
 > ―[[Tenel Ka Djo]]
 >
+
+\
+As an apprentice in the Jedi Praxeum Raynar was one of the weaker students, especially compared to Jaina, Jacen and their friends, during the Battle against the Shadow Academy students he attempted to use the Force against Zekk but was easily overpowered and thrown into a stream to save his life.
+
+By the time of his return as UnuThul, his power had skyrocketed to an almost unseen level demonstrating powerful telekinetic abilities such as tisting the turrets of the Milenium Falcon around with ease and later during his attack against the Fifth Fleet he deflected turbolaser blasts fired at his frigate. He possessed powerful mental abilities, being able to overwhelm the defenses of several Jedi and even temporarily beat back the will of Jaina Solo. The source of power being how he drew power from the collective of the Kilik Hives to where he channeled their collective life energy and willpower to be one of the most powerful Jedi to ever exist.
+
+He possessed some skill with a lightsaber, having survived several encounters with the Yuuzhan Vong during the Mission to Myrkr, he later dueled Luke Skywalker the greatest duelist in the galaxy for some time but was unable to beat the Grand Master.
 
 ## Behind the scenes
 

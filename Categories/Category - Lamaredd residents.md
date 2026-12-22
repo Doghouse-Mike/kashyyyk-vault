@@ -1,11 +1,17 @@
 ---
 title: "Category:Lamaredd residents"
+aliases:
+  - "Category:Lamaredd residents"
+source: "https://starwars.fandom.com/wiki/Category:Lamaredd_residents"
+revision: 8511497
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lamaredd residents
+Residents of the planet [[Lamaredd - Legends|Lamaredd]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

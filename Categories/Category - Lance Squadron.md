@@ -1,11 +1,16 @@
 ---
 title: "Category:Lance Squadron"
+aliases:
+  - "Category:Lance Squadron"
+source: "https://starwars.fandom.com/wiki/Category:Lance_Squadron"
+revision: 9883767
+archived: 2026-12-22
+categories:
+  - "[[Category - Revanites]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lance Squadron
+Category for the [[Order of Revan]]'s [[Lance Squadron (Revanites)|Lance Squadron]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

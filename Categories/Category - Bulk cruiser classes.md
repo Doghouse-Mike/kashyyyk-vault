@@ -1,11 +1,15 @@
 ---
 title: "Category:Bulk cruiser classes"
+aliases:
+  - "Category:Bulk cruiser classes"
+source: "https://starwars.fandom.com/wiki/Category:Bulk_cruiser_classes"
+revision: 14093072
+archived: 2026-12-21
+categories:
+  - "[[Category - Cruiser classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bulk cruiser classes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

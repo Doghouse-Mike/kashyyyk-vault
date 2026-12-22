@@ -1,11 +1,18 @@
 ---
 title: "Category:Phineas and Ferb: Star Wars production staff"
+aliases:
+  - "Category:Phineas and Ferb: Star Wars production staff"
+source: "https://starwars.fandom.com/wiki/Category:Phineas_and_Ferb:_Star_Wars_production_staff"
+revision: 14035619
+archived: 2026-12-22
+categories:
+  - "[[Category - Phineas and Ferb - Star Wars]]"
+  - "[[Category - Star Wars production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Phineas and Ferb: Star Wars production staff
+Production staff who contributed to *[[Phineas and Ferb - Star Wars|Phineas and Ferb: Star Wars]]*
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

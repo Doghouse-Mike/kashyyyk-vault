@@ -1,11 +1,17 @@
 ---
 title: "Category:Tyrena locations"
+aliases:
+  - "Category:Tyrena locations"
+source: "https://starwars.fandom.com/wiki/Category:Tyrena_locations"
+revision: 9381690
+archived: 2026-12-22
+categories:
+  - "[[Category - Corellia locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tyrena locations
+This category contains locations in [[Tyrena - Legends|Tyrena]] on [[Corellia - Legends|Corellia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

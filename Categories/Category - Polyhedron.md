@@ -1,16 +1,28 @@
 ---
 title: "Category:Polyhedron"
+aliases:
+  - "Category:Polyhedron"
+source: "https://starwars.fandom.com/wiki/Category:Polyhedron"
+revision: 13970612
+archived: 2026-12-22
+categories:
+  - "[[Category - Unlicensed roleplaying magazines]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for issues of *[[Polyhedron]]*.
 
-# Polyhedron
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Polyhedron)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (21)
+## Pages in this category (23)
 
+- [[Category - Polyhedron adventures|Category:Polyhedron adventures]]
+- [[Category - Polyhedron articles|Category:Polyhedron articles]]
 - [[Down & Out on DB-24]]
 - [[Polyhedron 100]]
 - [[Polyhedron 103]]

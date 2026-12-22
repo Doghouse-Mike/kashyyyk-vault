@@ -1,11 +1,23 @@
 ---
 title: "Category:Plants of Onderon"
+aliases:
+  - "Category:Plants of Onderon"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Onderon"
+revision: 14945226
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Onderon]]"
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Inner Rim]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Plant|plants]] of [[Onderon]].
 
-# Plants of Onderon
+In other languages
+
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Ro%C5%9Bliny_z_Onderona)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

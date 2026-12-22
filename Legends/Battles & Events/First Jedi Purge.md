@@ -3,8 +3,8 @@ title: "First Jedi Purge"
 aliases:
   - "The First Jedi Purge"
 source: "https://starwars.fandom.com/wiki/First_Jedi_Purge"
-revision: 15766900
-archived: 2026-12-02
+revision: 15899536
+archived: 2026-12-21
 categories:
   - "[[Category - Conflicts of the Dark Wars]]"
   - "[[Category - Galactic-scale conflicts]]"
@@ -70,7 +70,7 @@ Reeling from crippling losses sustained during the Jedi Civil War, the Order hob
 
 Atris leaked information about the conclave to the greater galaxy in an attempt to draw whoever was attacking them out of the shadows. As a result, Darth Nihilus arrived as the Jedi assembled and annihilated every living thing upon the planet, both the Jedi and the [[Miraluka - Legends|Miraluka]] colonists. The sole survivor of the attack was the Miraluka [[Visas Marr]], whom Nihilus captured and trained as his [[Sith apprentice - Legends|apprentice]]. After that shocking event, the remaining Jedi Council members, Masters [[Vrook Lamar]], [[Kavar]], [[Zez-Kai Ell]], and [[Lonna Vash]], decided to go into exile. In so doing, they hoped that the mysterious and secretive new Sith threat would be lulled into a false victory and reveal itself.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
 
-## The Jedi Exile
+## Meetra Surik
 
 > "*We are at war, but it is unlike any war we have fought before—we have yet to even meet our attackers in battle. Somehow our enemy is targeting us through the Force, striking, then retreating to the shadows. The gathering of any Jedi seems to attract them like a beacon.*"
 >
@@ -89,7 +89,7 @@ While the Sith were taking control of the *Harbinger*, the *Ebon Hawk* docked wi
 
 Several days later, Surik woke up from a stupor in the [[Mining - Legends|mining]] facility and found an old woman who had been left for dead. This woman later revealed herself to be a [[Jedi Master - Legends|Jedi Master]] named [[Kreia]]. She guided Surik through their escape from the mining facility. They found the facility to be completely abandoned, except for malfunctioning [[Mining droid|mining droids]], an [[HK-50 series assassin droid|HK-50]] [[Protocol droid - Legends|protocol droid]], and an [[Prison - Legends|imprisoned]] [[Human - Legends|Human]] named [[Atton Rand]].[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
 
-Before long, however, the Sith Lord who had attacked the *Harbinger* arrived. Kreia, the Exile, and Atton escaped with T3-M4 onboard the *Ebon Hawk*, setting a course for Telos IV—the only available destination in the [[Peragus system - Legends|Peragus]] navigational charts. While being pursued by the Sith in the [[Peragus asteroid field|asteroid field]] around Peragus, laser fire from the *Harbinger* ignited the volatile fuel within the [[Asteroid - Legends|asteroids]]. The resulting explosion destroyed both the facility and the [[Planet - Legends|planet]] of [[Peragus II]] itself, although the *Ebon Hawk* and the Sith on-board the *Harbinger* were able to escape.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
+Before long, however, the Sith Lord who had attacked the *Harbinger* arrived. Kreia, the Surik, and Atton escaped with T3-M4 onboard the *Ebon Hawk*, setting a course for Telos IV—the only available destination in the [[Peragus system - Legends|Peragus]] navigational charts. While being pursued by the Sith in the [[Peragus asteroid field|asteroid field]] around Peragus, laser fire from the *Harbinger* ignited the volatile fuel within the [[Asteroid - Legends|asteroids]]. The resulting explosion destroyed both the facility and the [[Planet - Legends|planet]] of [[Peragus II]] itself, although the *Ebon Hawk* and the Sith on-board the *Harbinger* were able to escape.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
 
 ### Telos
 
@@ -103,7 +103,7 @@ After leaving the academy, T3 revealed that he had managed to download Atris's d
 
 ### Dantooine
 
-During her search for the remaining masters, Surik came to Dantooine to search for Master Vrook. When she arrived, she found that much had changed since she left for the Mandalorian Wars: the [[Jedi Enclave]] had been destroyed, and Dantooine was barely surviving as a planetary government. The remaining citizens had pulled together and built a new government based at the old [[Matale estate]], that was known as [[Khoonda]]. After meeting with the administrator, she journeyed into the ruins of the Enclave. There, she found out that Vrook had been captured by the [[Mercenary - Legends|mercenaries]] on the planet.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
+During her search for the remaining masters, Surik came to Dantooine to search for Master Vrook. When she arrived, she found that much had changed since she left for the Mandalorian Wars: the [[Jedi Enclave]] had been destroyed, and Dantooine was barely surviving as a planetary government. The remaining citizens had pulled together and built a new government based at the old [[Khoonda plains settlement|Matale estate]], which came to be known as Khoonda. After meeting with the administrator, she journeyed into the ruins of the Enclave. There, she found out that Vrook had been captured by the [[Mercenary - Legends|mercenaries]] on the planet.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
 
 Surik found and freed Vrook, but Vrook said he had allowed himself to be captured to avoid a conflict with Khoonda and the mercenaries. Now that they had lost Vrook, the mercenaries would launch a full-scale assault on the weak government. Surik chose to help Khoonda, and under her military leadership the [[Khoonda Militia]] defeated the mercenaries.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
 
@@ -133,13 +133,13 @@ After escaping from Sion, Surik discovered the lost [[Tomb of Ludo Kressh]], whe
 
 ### Meeting with the Council
 
-After locating and conversing with all of the remaining Jedi Masters, the Exile returned to Dantooine to find the rebuilt [[Jedi Enclave]]. There, Masters Vrook, Kavar and Zez-Kai Ell (Master Lonna Vash had already been killed by the Sith) had formed a council in which they would decide her fate. Right after they reestablished the Exile's banishment and just before they could strip her of the Force once again, Kreia stormed into the meeting. The Exile, held in stasis by the Masters, was left helpless to defend them as Kreia put the Jedi Masters through the [[Force drain - Legends|same suffering the Exile had felt]] on [[Malachor V]], leaving them not only dead, but void of [[The Force - Legends|the Force]].[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
+After locating and conversing with all of the remaining Jedi Masters, Surik returned to Dantooine to find the rebuilt [[Jedi Enclave]]. There, Masters Vrook, Kavar and Zez-Kai Ell (Master Lonna Vash had already been killed by the Sith) had formed a council in which they would decide her fate. Right after they reestablished Surik's banishment and just before they could strip her of the Force once again, Kreia stormed into the meeting. Surik, held in stasis by the Masters, was left helpless to defend them as Kreia put the Jedi Masters through the [[Force drain - Legends|same suffering Surik had felt]] on [[Malachor V]], leaving them not only dead, but void of [[The Force - Legends|the Force]].[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
 
-After she left, Surik finally regained her strength and departed for Telos in search of Kreia, who had once again assumed the title of Darth Traya. There the Exile was again forced to confront Atris, who had been corrupted by the [[Dark side of the Force - Legends|dark side]] by the [[Sith holocron - Legends|Sith holocrons]] at the secret academy. After the Exile defeated her, she was able to persuade Atris to forgive her and helped herself see the folly of her beliefs. Atris then told the Exile that Traya had fled to Malachor V to wait for their final confrontation. Afterwards, Atris declared herself an ex-Jedi and went into exile to try to find understanding.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
+After she left, Surik finally regained her strength and departed for Telos in search of Kreia, who had once again assumed the title of Darth Traya. There Surik was again forced to confront Atris, who had fallen to the [[Dark side of the Force - Legends|dark side]] as a result of the influence of the [[Sith holocron - Legends|Sith holocrons]] at the secret academy. After Surik defeated her, she was able to persuade Atris to forgive her and helped herself see the folly of her beliefs. Atris then told Surik that Traya had fled to Malachor V to wait for their final confrontation. Afterwards, Atris declared herself an ex-Jedi and went into exile to try to find understanding.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
 
 ### The Battle of Telos IV
 
-Shortly thereafter, a Sith [[Fleet - Legends|fleet]] headed by [[Darth Nihilus]] arrived at Telos, having been drawn to the academy in the polar region. With the assistance of the Mandalorians and [[Mandalore (title) - Legends|Mandalore]] Canderous Ordo, the Exile boarded and engaged Nihilus aboard his ship, the [[Ravager (Centurion-class)|*Ravager*]], to keep him from destroying Telos in order to feed his hunger. With the assistance of [[Visas Marr]] and Canderous, the Exile defeated him and headed to Malachor V.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
+Shortly thereafter, a Sith [[Fleet - Legends|fleet]] headed by [[Darth Nihilus]] arrived at Telos, having been drawn to the academy in the polar region. With the assistance of the Mandalorians and [[Mandalore (title) - Legends|Mandalore]] Canderous Ordo, Surik boarded and engaged Nihilus aboard his ship, the [[Ravager (Centurion-class)|*Ravager*]], to keep him from destroying Telos in order to feed his hunger. With the assistance of [[Visas Marr]] and Canderous, Surik defeated him and headed to Malachor V.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
 
 ### The end of the Purge
 
@@ -147,11 +147,11 @@ Shortly thereafter, a Sith [[Fleet - Legends|fleet]] headed by [[Darth Nihilus]]
 
 Malachor V is destroyed.
 
-Having succeeded in defending Telos and defeating Darth Nihilus, the Exile and her associates made their way to Malachor V. After crash-landing on the surface of the planet, the Exile proceeded to the [[Trayus Academy]], battling her way through [[Storm beast|storm beasts]], Sith warriors, and assassins before confronting Darth Sion himself. After an intense and prolonged duel, the Exile finally brought Sion to the realization that Kreia was using him and didn't care what happened to him. Having been persuaded to let go of his hatred—the only thing that kept him alive—Sion finally succumbed to his numerous injuries. The Exile then made her way to the [[Trayus Core]], where she confronted Darth Traya.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
+Having succeeded in defending Telos and defeating Darth Nihilus, Surik and her associates made their way to Malachor V. After crash-landing on the surface of the planet, Surik proceeded to the [[Trayus Academy]], battling her way through [[Storm beast|storm beasts]], Sith warriors, and assassins before confronting Darth Sion himself. After an intense and prolonged duel, Surik finally brought Sion to the realization that Kreia was using him and didn't care what happened to him. Having been persuaded to let go of his hatred—the only thing that kept him alive—Sion finally succumbed to his numerous injuries. Surik then made her way to the [[Trayus Core]], where she confronted Darth Traya.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
 
-After a fierce battle, the Exile succeeded in defeating the [[Sith Lord - Legends|Sith Lord]] but spared her life. Traya refused to give up however, and attacked the Exile again. But the Exile was able to defeat her again. Before she gave her life to the Force, Kreia gave the Exile information about Revan's location in the [[Unknown Regions - Legends|Unknown Regions]] and about the fates of the Exile's allies and the planets they had visited. Shortly after this exchange, [[Bao-Dur's remote]] reactivated the [[Mass Shadow Generator - Legends|Mass Shadow Generator]] in order to [[Battle of Malachor|completely destroy the planet]]. The crew of the badly damaged *Ebon Hawk* retrieved the Exile from the Core and escaped the planet.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
+After a fierce battle, Surik succeeded in defeating the [[Sith Lord - Legends|Sith Lord]] but spared her life. Traya refused to give up however, and attacked Surik again. But Surik was able to defeat her again. Before she gave her life to the Force, Kreia gave Surik information about Revan's location in the [[Unknown Regions - Legends|Unknown Regions]] and about the fates of Surik's allies and the planets they had visited. Shortly after this exchange, [[Bao-Dur's remote]] reactivated the [[Mass Shadow Generator - Legends|Mass Shadow Generator]] in order to [[Battle of Malachor|completely destroy the planet]]. The crew of the badly damaged *Ebon Hawk* retrieved Surik from the Core and escaped the planet.[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]
 
-With the defeat of the [[Sith Triumvirate]] and the "restoration" of the Jedi Order, the Exile left the Republic in the hands of her [[Lost Jedi]] and began her journey to find Revan in the Unknown Regions.[^Revan-6]
+With the defeat of the [[Sith Triumvirate]] and the "restoration" of the Jedi Order, Surik left the Republic in the hands of the [[Lost Jedi]] and began her journey to find Revan in the Unknown Regions.[^Revan-6]
 
 ## Known casualties
 
@@ -203,7 +203,7 @@ With the defeat of the [[Sith Triumvirate]] and the "restoration" of the Jedi Or
 [^KotOR-game-5]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 [^Revan-6]: *[[The Old Republic - Revan|The Old Republic: Revan]]*
 [^Dark-Empire-II-3-7]: [[Dark Empire II 3|*Dark Empire II* 3]]
-[^Star-Wars-Knights-of-the-Old-Republic-II-The-Sith-Lords-8]: Although canonically Brianna cannot join the player's party in *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*, *[Star Wars Miniatures: Knights of the Old Republic Preview 5](http://www.wizards.com/default.asp?x=starwars/article/KOTORminispreview5)* confirmed that she did travel with the [[Meetra Surik|Jedi Exile]]. It is therefore assumed that she would have been trained in the use of [[The Force - Legends|the Force]] by the Exile—as occurs when the player character is male—and, according to [[Kreia]]'s prophecy, taken [[Atris]]' role as [[Jedi historian]].
+[^Star-Wars-Knights-of-the-Old-Republic-II-The-Sith-Lords-8]: Although canonically Brianna cannot join the player's party in *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*, *[Star Wars Miniatures: Knights of the Old Republic Preview 5](http://www.wizards.com/default.asp?x=starwars/article/KOTORminispreview5)* confirmed that she did travel with [[Meetra Surik]]. It is therefore assumed that she would have been trained in the use of [[The Force - Legends|the Force]] by Surik—as occurs when the player character is male—and, according to [[Kreia]]'s prophecy, taken [[Atris]]' role as [[Jedi historian]].
 [^Endgame-9]: *[[Endgame]]*
 [^Jedi-vs-Sith-The-Essential-Guide-to-the-Force-10]: [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 [^DT11-11]: [[Dark Times 11|*Dark Times* 11]]
@@ -221,4 +221,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%9F%D0%B5%D1%80%D1%88%D0%B5_%D0%B2%D0%B8%D0%BD%D0%B8%D1%89%D0%B5%D0%BD%D0%BD%D1%8F_%D0%B4%D0%B6%D0%B5%D0%B4%D0%B0%D1%97%D0%B2)
 
 - Related categories:
-- First Jedi Purge
+- [[Category - First Jedi Purge|First Jedi Purge]]

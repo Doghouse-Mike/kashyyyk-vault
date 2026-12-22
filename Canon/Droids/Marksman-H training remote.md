@@ -3,8 +3,8 @@ title: "Marksman-H training remote"
 aliases:
   - "Training remote"
 source: "https://starwars.fandom.com/wiki/Marksman-H_training_remote"
-revision: 15884103
-archived: 2026-12-02
+revision: 15889028
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid models of the Galactic Empire]]"
@@ -26,6 +26,9 @@ model:
   - "[[Elite Training Remote]]"
 manufacturer:
   - "[[Industrial Automaton]]"
+product_line:
+  - "[[Marksman-series Remote]]"
+cost: "50 credits"
 continuity: "Canon"
 kind: "Droids"
 tags:
@@ -40,27 +43,29 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Manufacturer | [[Industrial Automaton]][^UltimateSW-1] |
-> | Model | • Marksman-H training remote[^UltimateSW-1]<br>• [[Advanced Marksman-H Training Remote Droid]][^Tales-2]<br>• [[Bladed Training Remote]][^Tales-2]<br>• [[Elite Training Remote]][^Tales-2] |
-> | Class | [[Training droid]][^ANH-3] |
+> | Product line | [[Marksman-series Remote]][^Discover-2] |
+> | Model | • Marksman-H training remote[^UltimateSW-1]<br>• [[Advanced Marksman-H Training Remote Droid]][^Tales-3]<br>• [[Bladed Training Remote]][^Tales-3]<br>• [[Elite Training Remote]][^Tales-3] |
+> | Class | [[Training droid]][^ANH-4] |
+> | Cost | 50 [[Galactic Credit Standard\|credits]][^Tales-3] |
 > | **Chronological and political information** | |
-> | Affiliation | • [[Jedi Order]][^A-Test-of-Strength-4]<br>• [[Galactic Empire]][^EG-5]<br>• [[Alliance to Restore the Republic]][^Star-Wars-4-6]<br>• [[Resistance]][^Episode-IX-7] |
+> | Affiliation | • [[Jedi Order]][^A-Test-of-Strength-5]<br>• [[Galactic Empire]][^EG-6]<br>• [[Alliance to Restore the Republic]][^Star-Wars-4-7]<br>• [[Resistance]][^Episode-IX-8] |
 
 > "*Look, good against remotes is one thing. Good against the living? That's something else.*"
 >
 > ―[[Han Solo]], to Luke Skywalker
 >
 
-The **Marksman-H training remote**,[^UltimateSW-1] or the **Marksman-H combat remote**,[^BMF-8] often referred to as a **remote** or **lightsaber training drone**, was a type of [[Droid|droid]] used to train its user how to properly deflect [[Laser|blaster bolts]] with a [[Lightsaber|lightsaber]].[^ANH-3]
+The **Marksman-H training remote**,[^UltimateSW-1] or the **Marksman-H combat remote**,[^BMF-9] often referred to as a **remote** or **lightsaber training drone**, was a type of [[Droid|droid]] used to train its user how to properly deflect [[Laser|blaster bolts]] with a [[Lightsaber|lightsaber]].[^ANH-4]
 
 ## Description
 
-Quick and unpredictable, they had multiple power levels, including lethal and sting.[^Episode-Guide-9] When used to train [[Jedi Initiate|Jedi Initiates]], they remained on the sting setting, creating a feeling that Jedi [[Gella Nattai]] later described as "tickling."[^Convergence-10] They were also capable of being programmed for defensive[^A-Test-of-Strength-4] and surveillance[^Training-11] purposes. Continual exposure to [[Jedi]] training remotes' sting blasts potentially led to unconsciousness and temporary incontinence.[^Vow-12]
+Quick and unpredictable, they had multiple power levels, including lethal and sting.[^Episode-Guide-10] When used to train [[Jedi Initiate|Jedi Initiates]], they remained on the sting setting, creating a feeling that Jedi [[Gella Nattai]] later described as "tickling."[^Convergence-11] They were also capable of being programmed for defensive[^A-Test-of-Strength-5] and surveillance[^Training-12] purposes. Continual exposure to [[Jedi]] training remotes' sting blasts potentially led to unconsciousness and temporary incontinence.[^Vow-13]
 
 ## History
 
 ### Republic Era
 
-The [[Jedi Order]] used remotes to train Jedi Initiates during the [[High Republic Era]][^Convergence-10] and later waning days of the [[Galactic Republic]].[^AotC-13] [[Jedi Master]] [[Sember Vey]] was not fond of [[Lightsaber combat|lightsaber combat]] and preferred to have her [[Padawan]] [[Thirteenth Sister|Iskat Akaris]] train with a remote. Akaris became frustrated by this as she believed herself to have surpassed the remote and desired to have more sparring time with her master. After she was [[Anakin Skywalker's Knighting Ceremony|knighted]], Akaris spent some in the [[Jedi crèche]] giving the Initiates pointers on facing training remotes.[^IRRB-14] So as to better prepare Jedi for combat against [[Battle droid|battle droids]], the Order eventually developed a [[Battle droid remote|new remote model]] during the [[Clone Wars]].[^PMP-15]
+The [[Jedi Order]] used remotes to train Jedi Initiates during the [[High Republic Era]][^Convergence-11] and later waning days of the [[Galactic Republic]].[^AotC-14] [[Jedi Master]] [[Sember Vey]] was not fond of [[Lightsaber combat|lightsaber combat]] and preferred to have her [[Padawan]] [[Thirteenth Sister|Iskat Akaris]] train with a remote. Akaris became frustrated by this as she believed herself to have surpassed the remote and desired to have more sparring time with her master. After she was [[Anakin Skywalker's Knighting Ceremony|knighted]], Akaris spent some in the [[Jedi crèche]] giving the Initiates pointers on facing training remotes.[^IRRB-15] So as to better prepare Jedi for combat against [[Battle droid|battle droids]], the Order eventually developed a [[Battle droid remote|new remote model]] during the [[Clone Wars]].[^PMP-16]
 
 ### Imperial Era
 
@@ -71,9 +76,9 @@ The [[Jedi Order]] used remotes to train Jedi Initiates during the [[High Republ
 
 Luke Skywalker practices against a Marksman-H remote on the *Millennium Falcon*.
 
-During the reign of the [[Galactic Empire]], the [[Seventh Sister|Seventh]] and Thirteenth Sisters spent time honing their skills with training remotes.[^IRRB-14] The [[Imperial Army]] was known to use remotes as drones.[^EG-5]
+During the reign of the [[Galactic Empire]], the [[Seventh Sister|Seventh]] and Thirteenth Sisters spent time honing their skills with training remotes.[^IRRB-15] The [[Imperial Army]] was known to use remotes as drones.[^EG-6]
 
-In [[1 BBY]],[^GalacticAtlas-16] while en route to the [[Planet|planet]] [[Alderaan]], burgeoning Jedi [[Luke Skywalker]] practiced against a Marksman-H remote, using his [[Anakin Skywalker|father's]] [[Skywalker lightsaber|lightsaber]]. Though initially unable to block the remote's fire, he learned to rely on [[The Force|the Force]] when his mentor, [[Jedi Master]] [[Obi-Wan Kenobi]], challenged Skywalker by blocking his sight.[^ANH-3]
+In [[1 BBY]],[^GalacticAtlas-17] while en route to the [[Planet|planet]] [[Alderaan]], burgeoning Jedi [[Luke Skywalker]] practiced against a Marksman-H remote, using his [[Anakin Skywalker|father's]] [[Skywalker lightsaber|lightsaber]]. Though initially unable to block the remote's fire, he learned to rely on [[The Force|the Force]] when his mentor, [[Jedi Master]] [[Obi-Wan Kenobi]], challenged Skywalker by blocking his sight.[^ANH-4]
 
 ### New Republic Era
 
@@ -84,15 +89,15 @@ In [[1 BBY]],[^GalacticAtlas-16] while en route to the [[Planet|planet]] [[Alder
 
 Luke Skywalker's disciple Grogu dodges a blast from a Marksman-H training remote
 
-As Skywalker established himself as the [[Jedi Master]] of his own [[Jedi Temple of Luke Skywalker|Jedi Academy]], he elected to make use of the Marksman-H remote,[^Stranger-17] much as he had learned with[^ANH-3] and the Jedi of old had.[^AotC-13] In [[9 ABY]],[^BoBFDate-18] as he trained his disciple [[Din Grogu|Grogu]], he tested Grogu by having the young Jedi avoid training blasts fired from a Marksman-H as he, and then his ally [[Ahsoka Tano]], watched on.[^Stranger-17]
+As Skywalker established himself as the [[Jedi Master]] of his own [[Jedi Temple of Luke Skywalker|Jedi Academy]], he elected to make use of the Marksman-H remote,[^Stranger-18] much as he had learned with[^ANH-4] and the Jedi of old had.[^AotC-14] In [[9 ABY]],[^BoBFDate-19] as he trained his disciple [[Din Grogu|Grogu]], he tested Grogu by having the young Jedi avoid training blasts fired from a Marksman-H as he, and then his ally [[Ahsoka Tano]], watched on.[^Stranger-18]
 
-Aboard the *Millennium Falcon*[^TFA-19] in [[34 ABY]],[^GalacticAtlas-16] rogue [[First Order stormtrooper|stormtrooper]] [[Finn]] happened upon a Marksman-H remote, stored in a brown bag, while looking for bandages to treat the injured [[Wookiee]] [[Chewbacca]].[^TFA-19]
+Aboard the *Millennium Falcon*[^TFA-20] in [[34 ABY]],[^GalacticAtlas-17] rogue [[First Order stormtrooper|stormtrooper]] [[Finn]] happened upon a Marksman-H remote, stored in a brown bag, while looking for bandages to treat the injured [[Wookiee]] [[Chewbacca]].[^TFA-20]
 
-In [[35 ABY]],[^GalacticAtlas-16] [[Rey Skywalker|Rey]] used a red one while furthering her Jedi training on [[Ajan Kloss]].[^Episode-IX-7]
+In [[35 ABY]],[^GalacticAtlas-17] [[Rey Skywalker|Rey]] used a red one while furthering her Jedi training on [[Ajan Kloss]].[^Episode-IX-8]
 
 ## Behind the scenes
 
-According to [[Star Wars Insider 215|*Star Wars* Insider 215]], the original training remote prop from [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] was a kit-bashed product from various model kits the production could buy. Pieces from World War II German tank model kits and a haulage truck model kit saw use. The plastic base for the prop was six inches long.[^215-Worldwide-20]
+According to [[Star Wars Insider 215|*Star Wars* Insider 215]], the original training remote prop from [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] was a kit-bashed product from various model kits the production could buy. Pieces from World War II German tank model kits and a haulage truck model kit saw use. The plastic base for the prop was six inches long.[^215-Worldwide-21]
 
 ## Appearances
 
@@ -142,25 +147,26 @@ According to [[Star Wars Insider 215|*Star Wars* Insider 215]], the original tra
 ## Notes and references
 
 [^UltimateSW-1]: *[[Ultimate Star Wars]]*
-[^Tales-2]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
-[^ANH-3]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
-[^A-Test-of-Strength-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Test of Strength]]"
-[^EG-5]: *[[Ezra's Gamble]]*
-[^Star-Wars-4-6]: [[Star Wars (2015) 4|*Star Wars* (2015) 4]]
-[^Episode-IX-7]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
-[^BMF-8]: [[Star Wars - Build the Millennium Falcon 59|*Star Wars: Build the Millennium Falcon* 59]] [[Secrets of Spaceflight|Secrets of Spaceflight: Training Remotes]]
-[^Episode-Guide-9]: ["Breaking Ranks" Episode Guide | Star Wars Rebels](https://www.starwars.com/series/star-wars-rebels/breaking-ranks-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309193735/https://www.starwars.com/series/star-wars-rebels/breaking-ranks-episode-guide))
-[^Convergence-10]: *[[The High Republic - Convergence|The High Republic: Convergence]]*
-[^Training-11]: [[Star Wars - Young Jedi Adventures - Galactic Training|Star Wars: Young Jedi Adventures: Galactic Training]] on [DisneyNOW](https://www.disneynow.com) ([article](https://www.disneynow.com/games/star-wars-young-jedi-adventures-galactic-training/GM5533269029)) ([backup link](https://web.archive.org/web/20230726182841/https://www.disneynow.com/games/star-wars-young-jedi-adventures-galactic-training/GM5533269029))
-[^Vow-12]: *[[The Vow of Silver Dawn]]*
-[^AotC-13]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^IRRB-14]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
-[^PMP-15]: *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]* — "[[Practice Makes Perfect (episode)|Practice Makes Perfect]]"
-[^GalacticAtlas-16]: *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]*
-[^Stranger-17]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 6 - From the Desert Comes a Stranger|Chapter 6: From the Desert Comes a Stranger]]"
-[^BoBFDate-18]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 6 - From the Desert Comes a Stranger|Chapter 6: From the Desert Comes a Stranger]]" to [[9 ABY]].
-[^TFA-19]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
-[^215-Worldwide-20]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Worldwide]]" — [[Star Wars Insider 215|*Star Wars Insider* 215]]
+[^Discover-2]: [Discover Your Role in Tales from the Galaxy's Edge](https://web.archive.org/web/20210820022410/https://www.ilmimmersive.com/news/discover-your-role-in-tales-from-the-galaxys-edge) on [[Industrial Light & Magic]]'s [Immersive Entertainment website](https://www.ilmimmersive.com)  ([original site](https://www.ilmimmersive.com/news/discover-your-role-in-tales-from-the-galaxys-edge) is defunct)
+[^Tales-3]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
+[^ANH-4]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+[^A-Test-of-Strength-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Test of Strength]]"
+[^EG-6]: *[[Ezra's Gamble]]*
+[^Star-Wars-4-7]: [[Star Wars (2015) 4|*Star Wars* (2015) 4]]
+[^Episode-IX-8]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^BMF-9]: [[Star Wars - Build the Millennium Falcon 59|*Star Wars: Build the Millennium Falcon* 59]] [[Secrets of Spaceflight|Secrets of Spaceflight: Training Remotes]]
+[^Episode-Guide-10]: ["Breaking Ranks" Episode Guide | Star Wars Rebels](https://www.starwars.com/series/star-wars-rebels/breaking-ranks-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309193735/https://www.starwars.com/series/star-wars-rebels/breaking-ranks-episode-guide))
+[^Convergence-11]: *[[The High Republic - Convergence|The High Republic: Convergence]]*
+[^Training-12]: [[Star Wars - Young Jedi Adventures - Galactic Training|Star Wars: Young Jedi Adventures: Galactic Training]] on [DisneyNOW](https://www.disneynow.com) ([article](https://www.disneynow.com/games/star-wars-young-jedi-adventures-galactic-training/GM5533269029)) ([backup link](https://web.archive.org/web/20230726182841/https://www.disneynow.com/games/star-wars-young-jedi-adventures-galactic-training/GM5533269029))
+[^Vow-13]: *[[The Vow of Silver Dawn]]*
+[^AotC-14]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+[^IRRB-15]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
+[^PMP-16]: *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]* — "[[Practice Makes Perfect (episode)|Practice Makes Perfect]]"
+[^GalacticAtlas-17]: *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]*
+[^Stranger-18]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 6 - From the Desert Comes a Stranger|Chapter 6: From the Desert Comes a Stranger]]"
+[^BoBFDate-19]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 6 - From the Desert Comes a Stranger|Chapter 6: From the Desert Comes a Stranger]]" to [[9 ABY]].
+[^TFA-20]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
+[^215-Worldwide-21]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Worldwide]]" — [[Star Wars Insider 215|*Star Wars Insider* 215]]
 
 In other languages
 

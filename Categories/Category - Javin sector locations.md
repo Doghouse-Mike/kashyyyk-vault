@@ -1,11 +1,18 @@
 ---
 title: "Category:Javin sector locations"
+aliases:
+  - "Category:Javin sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Javin_sector_locations"
+revision: 14889046
+archived: 2026-12-22
+categories:
+  - "[[Category - Greater Javin locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Javin sector locations
+Locations in the [[Javin sector - Legends|Javin sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Legends of the Force"
 aliases:
   - "Untitled fifth Star Wars: Unlimited set"
 source: "https://starwars.fandom.com/wiki/Legends_of_the_Force"
-revision: 15761730
-archived: 2026-12-02
+revision: 15905510
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Star Wars - Unlimited]]"
@@ -28,7 +28,13 @@ tags:
 
 ***Legends of the Force***[^Gen-Con-2024-4] (**SWH05**) is the fifth [[Star Wars - Unlimited|*Star Wars*: Unlimited]] set. It was developed by [[Fantasy Flight Games]][^FFGLive-1] and released on [[July 11]], [[2025]].[^KyleDevelopment-2] Joe O'Neil is the head designer of the set.[^FFGLive-1] As implied by its name, the set features concepts from [[Star Wars Legends|*Star Wars* Legends]] through fifteen of the set's cards.[^LegendsStuff-5] Artist Kyle Petchock started his work on the set in the late Fall of [[2023]], beginning with a card of [[Captain]] [[Enoch]] after being assigned the character.[^KyleDevelopment-2]
 
-## Cover gallery
+## Media
+
+### Cover gallery
+
+![Logo|185](https://static.wikia.nocookie.net/starwars/images/6/63/LegendsOfTheForce.png/revision/latest/scale-to-width-down/800)
+
+Logo
 
 ![Key art by Reno|185](https://static.wikia.nocookie.net/starwars/images/3/31/SWH05-LegendsoftheForce-KeyArt.png/revision/latest/scale-to-width-down/800)
 
@@ -37,6 +43,36 @@ Key art by Reno
 ![Key art alternate layout|185](https://static.wikia.nocookie.net/starwars/images/e/ea/SWU-LegendsoftheForce-KeyArt_Reno.png/revision/latest/scale-to-width-down/800)
 
 Key art alternate layout
+
+![Banner|185](https://static.wikia.nocookie.net/starwars/images/9/9d/SWH05-banner.png/revision/latest/scale-to-width-down/800)
+
+Banner
+
+![Poster|185](https://static.wikia.nocookie.net/starwars/images/5/5b/SWH05-poster.png/revision/latest/scale-to-width-down/800)
+
+Poster
+
+### Content gallery
+
+![Prerelease box|185](https://static.wikia.nocookie.net/starwars/images/3/3a/SWH05-PrereleaseBox.png/revision/latest/scale-to-width-down/800)
+
+Prerelease box
+
+![Hero Spotlight deck|185](https://static.wikia.nocookie.net/starwars/images/3/3f/SWH05-SpotlightDeck-Hero.png/revision/latest/scale-to-width-down/800)
+
+Hero Spotlight deck
+
+![Villain Spotlight deck|185](https://static.wikia.nocookie.net/starwars/images/6/65/SWH05-SpotlightDeck-Villain.png/revision/latest/scale-to-width-down/800)
+
+Villain Spotlight deck
+
+![Booster packs|185](https://static.wikia.nocookie.net/starwars/images/4/4b/SWH05-BoosterPacks.png/revision/latest/scale-to-width-down/800)
+
+Booster packs
+
+![Carbonite Edition booster pack|185](https://static.wikia.nocookie.net/starwars/images/7/7e/SWH05-CarboniteBoosterPack.png/revision/latest/scale-to-width-down/800)
+
+Carbonite Edition booster pack
 
 ## Appearances
 

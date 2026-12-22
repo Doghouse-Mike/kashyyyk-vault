@@ -7,8 +7,8 @@ aliases:
   - "Star Wars 44: The Empire Strikes Back: Duel a Dark Lord"
   - "The Empire Strikes Back: Duel a Dark Lord"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1977)_44"
-revision: 15686372
-archived: 2026-12-03
+revision: 15905021
+archived: 2026-12-21
 categories:
   - "[[Category - 1980 releases]]"
   - "[[Category - Comic film adaptations]]"
@@ -166,7 +166,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Cape - Legends\|Cape]] - [[Carbon-freezing - Legends\|Carbon-freezing]] - [[Carbonite - Legends\|Carbonite]] - [[May the Force be with you - Legends\|May the Force be with you]] - Mile - [[Mining - Legends\|Mining]] (Mentioned only) - [[Standard second\|Second]] - [[Shyriiwook - Legends\|Shyriiwook]] - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Force ghost - Legends\|Force ghost]] (Mentioned only)   - [[Force jump - Legends\|Force jump]]   - [[Telekinesis - Legends\|Telekinesis]]   - [[Telepathy - Legends\|Telepathy]] - [[Tibanna - Legends\|Tibanna]] (Mentioned only) |
+| - [[Cape - Legends\|Cape]] - [[Carbon-freezing - Legends\|Carbon-freezing]] - [[Carbonite - Legends\|Carbonite]] - [[May the Force be with you - Legends\|May the Force be with you]] - Mile - [[Mining - Legends\|Mining]] (Mentioned only) - [[Standard second\|Second]] - [[Shyriiwook - Legends\|Shyriiwook]] - [[Thank the Force - Legends\|Thank the Force]] - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Force ghost - Legends\|Force ghost]] (Mentioned only)   - [[Force jump - Legends\|Force jump]]   - [[Telekinesis - Legends\|Telekinesis]]   - [[Telepathy - Legends\|Telepathy]] - [[Tibanna - Legends\|Tibanna]] (Mentioned only) |
 | --- |
 
 ## Sources

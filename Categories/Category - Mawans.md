@@ -1,11 +1,17 @@
 ---
 title: "Category:Mawans"
+aliases:
+  - "Category:Mawans"
+source: "https://starwars.fandom.com/wiki/Category:Mawans"
+revision: 11738730
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mawans
+This category is for [[Mawan - Legends|Mawan]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

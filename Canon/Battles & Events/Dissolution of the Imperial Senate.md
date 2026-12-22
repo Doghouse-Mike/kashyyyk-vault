@@ -1,8 +1,8 @@
 ---
 title: "Dissolution of the Imperial Senate"
 source: "https://starwars.fandom.com/wiki/Dissolution_of_the_Imperial_Senate"
-revision: 15707713
-archived: 2026-12-02
+revision: 15891886
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Events in 1 BBY]]"
@@ -72,7 +72,7 @@ With the plans to the Empire's great weapon in rebel hands, it was more than pos
 
 Tarkin announces the disbanding of the Senate to gathered Imperial leaders.
 
-With the threat of public knowledge of the Death Star[^Front-Lines-13] still possible so long as its plans remained out of Vader's hands[^Episode-IV-2] but a justification found in claiming rebel infiltrators sat among the Senate,[^VoG-14] the Emperor finally issued the dissolution order[^PSFB-11] and was confident the finally-completed Death Star would take its place in maintaining his rule.[^Darth-Vader-1-12] Along with the Imperial Senate, the [[Trade Federation]][^BMF-31-15]—which had already long since been forced out of business[^Edge-of-the-Galaxy-16] and nationalized by the Empire[^BustCollection13-17]—was also fully disbanded.[^BMF-31-15] While being detained aboard the [[Star Destroyer]] *[[Devastator]]*, Organa invoked her status as an senator in hopes she would be released. However, Vader informed her that the Senate was being disbanded as they spoke.[^PSFB-11] Aboard the Death Star, [[Death Star Summit|gathered]] leaders of the Empire, the [[Joint Chiefs of the Imperial Military|Joint Chiefs]], were informed of the situation by [[Grand Moff]] [[Wilhuff Tarkin]].[^Episode-IV-2]
+With the threat of public knowledge of the Death Star[^Front-Lines-13] still possible so long as its plans remained out of Vader's hands[^Episode-IV-2] but a justification found in claiming rebel infiltrators sat among the Senate,[^VoG-14] the Emperor finally issued the dissolution order[^PSFB-11] and was confident the finally-completed Death Star would take its place in maintaining his rule.[^Darth-Vader-1-12] Along with the Imperial Senate, the [[Trade Federation]][^BMF-31-15]—which had already long since been forced out of business[^Edge-of-the-Galaxy-16] and nationalized by the Empire[^BustCollection13-17]—was also fully disbanded.[^BMF-31-15] While being detained aboard the [[Star Destroyer]] *[[Devastator]]*, Organa invoked her status as a senator in hopes she would be released. However, Vader informed her that the Senate was being disbanded as they spoke.[^PSFB-11] Aboard the Death Star, [[Death Star Summit|gathered]] leaders of the Empire, the [[Joint Chiefs of the Imperial Military|Joint Chiefs]], were informed of the situation by [[Grand Moff]] [[Wilhuff Tarkin]].[^Episode-IV-2]
 
 ## Aftermath
 

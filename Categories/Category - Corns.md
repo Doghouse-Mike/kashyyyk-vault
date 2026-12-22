@@ -1,11 +1,17 @@
 ---
 title: "Category:Corns"
+aliases:
+  - "Category:Corns"
+source: "https://starwars.fandom.com/wiki/Category:Corns"
+revision: 10062068
+archived: 2026-12-21
+categories:
+  - "[[Category - Fruits and vegetables]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corns
+[[Corn - Legends|Corns]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

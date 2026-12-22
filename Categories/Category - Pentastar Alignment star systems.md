@@ -1,11 +1,18 @@
 ---
 title: "Category:Pentastar Alignment star systems"
+aliases:
+  - "Category:Pentastar Alignment star systems"
+source: "https://starwars.fandom.com/wiki/Category:Pentastar_Alignment_star_systems"
+revision: 14762504
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial splinter factions star systems]]"
+  - "[[Category - Pentastar Alignment astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pentastar Alignment star systems
+This category is for [[Star system - Legends|star systems]] affiliated with the [[Pentastar Alignment]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

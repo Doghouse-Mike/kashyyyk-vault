@@ -1,11 +1,18 @@
 ---
 title: "Category:Garwians"
+aliases:
+  - "Category:Garwians"
+source: "https://starwars.fandom.com/wiki/Category:Garwians"
+revision: 10748501
+archived: 2026-12-21
+categories:
+  - "[[Category - Garwian Unity]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Garwians
+This category is for members of the [[Garwian]] [[Species|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "June"
 source: "https://starwars.fandom.com/wiki/June"
-revision: 15872569
-archived: 2026-12-02
+revision: 15895853
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -37,10 +37,10 @@ tags:
 - **June 6** – [[Vivienne Chandler]] dies in 2013.
 - **[[June 7]]** – [[Michael Pennington]] is born in 1943.
 - **June 7** – [[Larry Hama]] is born in 1949.
-- **June 7** – [[Liam Neeson]] is born in 1952.
+- **June 7** – [[Liam Neeson]] is born in 1952.[^Liam-Neeson-1]
 - **June 7** – [[Francis Magee]] is born in 1969.
 - **June 7** – [[Dave Filoni]] is born in 1974.
-- **June 7** – [[Bill Hader]] is born in 1978.[^Bill-Hader-1]
+- **June 7** – [[Bill Hader]] is born in 1978.[^Bill-Hader-2]
 - **June 7** – [[Christopher Lee]] dies in 2015.
 - **[[June 8]]** – [[Paul Youll|Paul]] and [[Stephen Youll]] are born in 1965.
 - **[[June 9]]** – [[Natalie Portman]] is born in 1981.
@@ -88,9 +88,10 @@ tags:
 - **June 29** – [[Greg Burson]] is born in 1949.
 - **June 29** – [[Jeff Coopwood]] is born in 1958.
 - **June 29** – [[Matthew Mercer]] is born in 1982.
-- **[[June 30]]** – [[Marton Csokas]] is born in 1966.
+- **[[June 30]]** – [[David Alan Grier]] is born in 1956.[^David-Alan-Grier-3]
+- **June 30** – [[Marton Csokas]] is born in 1966.
 - **June 30** – [[Brian Bloom]] is born in 1970.
-- **June 30** – [[Jim Shooter]] dies in 2025.[^Jim-Shooter-2]
+- **June 30** – [[Jim Shooter]] dies in 2025.[^Jim-Shooter-4]
 
 ## Publication dates
 
@@ -186,8 +187,10 @@ tags:
 
 ## Notes and references
 
-[^Bill-Hader-1]: [Bill Hader](https://goldenglobes.com/person/bill-hader/) on [Golden Globes](https://en.wikipedia.org/wiki/Golden_Globes) ([backup link](https://web.archive.org/web/20260217125600/https://goldenglobes.com/person/bill-hader/))
-[^Jim-Shooter-2]: [Jim Shooter, Marvel Editor-In-Chief Through Crucial 80s Era, Dies At 73](https://www.forbes.com/sites/robsalkowitz/2025/06/30/jim-shooter-marvel-editor-in-chief-through-crucial-80s-era-dies-at-73/) by Rob Salkowitz on [*Forbes*](https://en.wikipedia.org/wiki/Forbes) ([[June 30]], [[2025]]) ([backup link](https://web.archive.org/web/20260627004053/https://www.forbes.com/sites/robsalkowitz/2025/06/30/jim-shooter-marvel-editor-in-chief-through-crucial-80s-era-dies-at-73/))
+[^Liam-Neeson-1]: [Liam Neeson](https://www.britannica.com/biography/Liam-Neeson) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260309200249/https://www.britannica.com/biography/Liam-Neeson))
+[^Bill-Hader-2]: [Bill Hader](https://goldenglobes.com/person/bill-hader/) on [Golden Globes](https://en.wikipedia.org/wiki/Golden_Globes) ([backup link](https://web.archive.org/web/20260217125600/https://goldenglobes.com/person/bill-hader/))
+[^David-Alan-Grier-3]: [David Alan Grier On Stage](https://www.newyorktheatreguide.com/stars-on-stage/david-alan-grier) on [New York Theater Guide](https://www.newyorktheatreguide.com) ([backup link](https://web.archive.org/web/20260313230950/https://www.newyorktheatreguide.com/stars-on-stage/david-alan-grier))
+[^Jim-Shooter-4]: [Jim Shooter, Marvel Editor-In-Chief Through Crucial 80s Era, Dies At 73](https://www.forbes.com/sites/robsalkowitz/2025/06/30/jim-shooter-marvel-editor-in-chief-through-crucial-80s-era-dies-at-73/) by Rob Salkowitz on [*Forbes*](https://en.wikipedia.org/wiki/Forbes) ([[June 30]], [[2025]]) ([backup link](https://web.archive.org/web/20260627004053/https://www.forbes.com/sites/robsalkowitz/2025/06/30/jim-shooter-marvel-editor-in-chief-through-crucial-80s-era-dies-at-73/))
 
 In other languages
 

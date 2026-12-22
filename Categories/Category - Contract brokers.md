@@ -1,11 +1,17 @@
 ---
 title: "Category:Contract brokers"
+aliases:
+  - "Category:Contract brokers"
+source: "https://starwars.fandom.com/wiki/Category:Contract_brokers"
+revision: 13634776
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Contract brokers
+This category is for [[Contract broker|contract brokers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

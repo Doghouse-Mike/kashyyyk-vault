@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Adventures (2020) 5"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_5"
-revision: 15311852
-archived: 2026-12-03
+revision: 15900068
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -20,6 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Writer | • [[Katie Cook]]<br>• [[Casey Gilly]] |
 > | Penciller | • [[Cara McGee]]<br>• [[Butch Mapa]] |
+> | Letterer | • [[Jake M. Wood]]<br>• [[Johanna Nattalie]] |
 > | Cover artist | [[Francesco Francavilla]] |
 > | **Publication information** | |
 > | Publisher | [[IDW Publishing]] |

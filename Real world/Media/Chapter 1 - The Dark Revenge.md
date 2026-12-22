@@ -5,8 +5,8 @@ aliases:
   - "Episode 1 (Maul - Shadow Lord)"
   - "The Dark Revenge"
 source: "https://starwars.fandom.com/wiki/Chapter_1:_The_Dark_Revenge"
-revision: 15872790
-archived: 2026-12-02
+revision: 15889358
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -144,7 +144,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix's star system]]       - [[Janix]]         - [[Entertainment District (Janix)\|Entertainment District]] (First mentioned)         - [[Janix city]]           - [[Cafe 94]] (Mentioned in [[Aurebesh]] advertisement only)           - [[Janix Civil Defense HQ]]             - Level 8 (First appearance)           - [[Banking District]] (First appearance)             - [[Nico Deemis' bank tower]] (First appearance)           - [[Nico Deemis' headquarters]] (First appearance)           - [[Sector 8-J]]           - [[Sector 14-Q]] (First appearance)             - [[Maul's safe house]]           - [[Janix Spaceport]]             - Unidentified facility (First appearance)   - [[Coruscant]] (Mentioned only) (On advertisement)   - [[Quermia]] (Mentioned only) (On advertisement)   - [[Perlemian Trade Route]] (Mentioned only) (On advertisement) |
+| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix star system]]       - [[Janix]]         - [[Entertainment District (Janix)\|Entertainment District]] (First mentioned)         - [[Janix city]]           - [[Cafe 94]] (Mentioned in [[Aurebesh]] advertisement only)           - [[Janix Civil Defense HQ]]             - Level 8 (First appearance)           - [[Banking District]] (First appearance)             - [[Nico Deemis' bank tower]] (First appearance)           - [[Nico Deemis' headquarters]] (First appearance)           - [[Sector 8-J]]           - [[Sector 14-Q]] (First appearance)             - [[Maul's safe house]]           - [[Janix Spaceport]]             - Unidentified facility (First appearance)   - [[Coruscant]] (Mentioned only) (On advertisement)   - [[Quermia]] (Mentioned only) (On advertisement)   - [[Perlemian Trade Route]] (Mentioned only) (On advertisement) |
 | --- |
 
 Organizations and titles

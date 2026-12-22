@@ -1,11 +1,21 @@
 ---
 title: "Category:Ewoks Dragon Picture Books"
+aliases:
+  - "Category:Ewoks Dragon Picture Books"
+source: "https://starwars.fandom.com/wiki/Category:Ewoks_Dragon_Picture_Books"
+revision: 12084015
+archived: 2026-12-21
+categories:
+  - "[[Category - Ewoks books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the *Ewoks* books published by [[Dragon Picture Books]].
 
-# Ewoks Dragon Picture Books
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%95%E1%83%9D%E1%83%99%E1%83%94%E1%83%91%E1%83%98_(Dragon_Picture_Books%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

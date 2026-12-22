@@ -1,11 +1,17 @@
 ---
 title: "Category:DRK-1 Dark Eye probe droids"
+aliases:
+  - "Category:DRK-1 Dark Eye probe droids"
+source: "https://starwars.fandom.com/wiki/Category:DRK-1_Dark_Eye_probe_droids"
+revision: 14123168
+archived: 2026-12-21
+categories:
+  - "[[Category - Combat probe droids]]"
+  - "[[Category - Droids by model]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# DRK-1 Dark Eye probe droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

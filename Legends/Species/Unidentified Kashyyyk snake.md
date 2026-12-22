@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Kashyyyk snake"
 source: "https://starwars.fandom.com/wiki/Unidentified_Kashyyyk_snake"
-revision: 15346668
-archived: 2026-12-03
+revision: 15895331
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Kashyyyk]]"
   - "[[Category - Legends articles]]"

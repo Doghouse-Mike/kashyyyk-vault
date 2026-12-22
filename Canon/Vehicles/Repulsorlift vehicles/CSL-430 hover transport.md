@@ -3,8 +3,8 @@ title: "CSL-430 hover transport"
 aliases:
   - "Imperial ground troop transport"
 source: "https://starwars.fandom.com/wiki/CSL-430_hover_transport"
-revision: 15033898
-archived: 2026-12-02
+revision: 15905203
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Repulsorcraft troop transport classes]]"
@@ -38,7 +38,31 @@ tags:
 > | **Usage** | |
 > | Affiliation | [[Galactic Empire]][^Part-III-1] |
 
-The **CSL-430 hover transport**,[^DoRVG-2] was a type of [[Troop transport|troop transport]] used on the [[Planet|planet]] [[Mapuzo]] by the [[Galactic Empire]].[^Part-III-1] It was a civilian transport that was reinforced for military use.[^DoRVG-2]
+The **CSL-430 hover transport**,[^DoRVG-2] was a simple armored vehicle utilized by the [[Galactic Empire]].[^Part-III-1] It was used as cargo and [[Troop transport|troop transport]] for military purposes especially during the early years of the Empire and on more remote locations.
+
+## Characteristics
+
+Derived from a civilian utility skiff, the CSL-430 was developed into a military transport by reinforcing its hull with surplus composite [[Armor|armor]] and by adding a ring-mounted [[Blaster rifle|blaster rifle]] of the uncommon type [[DLT-25 blaster rifle|DLT-25]].[^DoRVG-2]
+
+The CSL-430 featured an open deck with seating along the outer, armored hull. At the front, a wide bow ramp could be lowered to allow troops quickly disembark or embark the vehicle. The protected [[Cockpit|helm/cockpit]] for the vehicle's pilot was placed abaft, right behind the cargo/troop deck. An open gunner turret featuring the DLT-25 on a ring was located next to the cockpit. A long [[Antenna|antenna]] extended from the upper hull behind the cockpit. The vehicle's equipped engines were built into the stern, with intakes on each side over the full height of the hull. An entry ramp was stowed beneath the skiff's main deck and could be accessed from the side of the outer hull.[^DoRVG-2]
+
+The configuration of the skiff's repulsorlifts allowed it to be used on varied surfaces both on land and on water, including sandy deserts as those found on [[Mapuzo]] and open waters as on [[Harreld]].[^Part-III-1][^RO-DV1-3] Choppy seas, however, could not be met with sufficient stabilizers, potentially causing seasickness among its passengers.[^RO-DV1-3]
+
+The transport's deck could carry up to ten troopers/passengers seated, five on each side of the hull, or the same number if not more standing.[^RO-DV1-3] The gunner's turret was regularly left unmanned.[^Part-III-1] The CSL-430 was used to ferry [[Stormtrooper|Imperial stormtroopers]][^Part-III-1] and [[Coastal defender stormtrooper|shoretroopers]] into battle.[^RO-DV1-3]
+
+CSL-430s could be carried by [[Sentinel-class landing craft|*Sentinel*-class landing crafts]] into action. A single of these shuttles could carry at least four of the skiffs.[^RO-DV1-3]
+
+The transport was taken into service at some point prior to [[9 BBY]],[^Part-III-1] and it still saw some use until shortly before [[1 BBY]].[^RO-DV1-3] The simple skiff was largely phased out when the better armored, purpose-built [[K79-S80 Imperial Troop Transport]] became available.[^DoRVG-2]
+
+## Role
+
+The CSL-430 was taken into service by the Galactic Empire as cargo and personnel transport in connection with military operations. It was not originally build for such purposes, but was a military-turned civilian vehicle with limited armament and protection. As a simple makeshift transport it could not compare with specifically military designs like its successor, the [[K79-S80 Imperial Troop Transport]].[^DoRVG-2] Still, some CSL-430 saw continued use throughout the reign of the Empire, both for simple transport duties on remote planets with Imperial presence and for specialized ambibious operations.[^Part-III-1][^RO-DV1-3] Its broad bow ramp allowed the skiff to be used for quick deployments of troops.[^Part-III-1] The open design and the limited armor, however, made it vulnerable to heavy enemy fire.[^RO-DV1-3]
+
+## History
+
+The CSL-430 was operated by the Empire on the [[Mid Rim Territories|Mid-Rim]] [[Mining|minig]] [[Planet|planet]] [[Mapuzo]] where it was used by the Imperial [[Mapuzo battery|battery]] that protected the planetary operation. In [[9 BBY]], one single skiff transported a detachment of the local forces to an Imperial checkpoint in order to intervene the attack of [[Obi-Wan Kenobi]].[^DoRVG-2] The detachment riding on the CSL-430 consisted of three Imperial [[Stormtrooper|stormtroopers]] and was under the lead of [[Captain]] [[Tala Durith]] of the [[Imperial Army]]. Durith, however, had sevretly joined the underground network [[Hidden Path]] and came to rescue [[Obi-Wan Kenobi]] who was accompanied by young [[Leia Skywalker Organa Solo|Leia Organa]]. As the transport approached the checkpoint, it lowered the bow ramp and the stormtroopers stormed down, but were then swiftly taken out from behind by Durith.[^Part-III-1]
+
+Later during the reign of the Empire, four CSL-430 were deployed on the planet [[Harreld]] for a seaborne attack. During the operation, the four skiffs carried stormtroopers and shoretroopers under the commando of [[Anakin Skywalker|Darth Vader]] into [[Mission to Harreld|battle]].[^RO-DV1-3]
 
 ## Appearances
 
@@ -46,6 +70,7 @@ The **CSL-430 hover transport**,[^DoRVG-2] was a type of [[Troop transport|troop
 
    *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part III]]" (First appearance)
 - [[Obi-Wan Kenobi 3|*Obi-Wan Kenobi* 3]]
+- [[Rogue One – Darth Vader 1|*Rogue One – Darth Vader* 1]]
 
 ## Sources
 
@@ -55,6 +80,7 @@ The **CSL-430 hover transport**,[^DoRVG-2] was a type of [[Troop transport|troop
 
 [^Part-III-1]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part III]]"
 [^DoRVG-2]: *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]*
+[^RO-DV1-3]: [[Rogue One – Darth Vader 1|*Rogue One – Darth Vader* 1]]
 
 In other languages
 

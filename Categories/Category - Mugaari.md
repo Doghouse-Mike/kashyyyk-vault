@@ -1,11 +1,17 @@
 ---
 title: "Category:Mugaari"
+aliases:
+  - "Category:Mugaari"
+source: "https://starwars.fandom.com/wiki/Category:Mugaari"
+revision: 1861740
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mugaari
+This category is for members of the **[[Mugaari]]** species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Luire system locations"
+aliases:
+  - "Category:Luire system locations"
+source: "https://starwars.fandom.com/wiki/Category:Luire_system_locations"
+revision: 15123285
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Trans-Vulta sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Luire system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

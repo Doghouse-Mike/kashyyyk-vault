@@ -1,11 +1,16 @@
 ---
 title: "Category:Kirgatz"
+aliases:
+  - "Category:Kirgatz"
+source: "https://starwars.fandom.com/wiki/Category:Kirgatz"
+revision: 8093386
+archived: 2026-12-22
+categories:
+  - "[[Category - Gaming]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kirgatz
+This category is for articles relating to [[Kirgatz|kirgatz]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

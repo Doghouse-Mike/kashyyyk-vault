@@ -1,11 +1,22 @@
 ---
 title: "Category:Type I atmosphere moons"
+aliases:
+  - "Category:Type I atmosphere moons"
+source: "https://starwars.fandom.com/wiki/Category:Type_I_atmosphere_moons"
+revision: 14719094
+archived: 2026-12-22
+categories:
+  - "[[Category - Moons by atmospheric type]]"
+  - "[[Category - Type I atmosphere astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Moon|moons]] with a Type I [[Atmosphere|atmosphere]]—one that is breathable to most [[Species|species]] without the need of a [[Breath mask|breath mask]].
 
-# Type I atmosphere moons
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:I_%E1%83%A2%E1%83%98%E1%83%9E%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A2%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%A4%E1%83%94%E1%83%A0%E1%83%9D%E1%83%A1_%E1%83%9B%E1%83%97%E1%83%95%E1%83%90%E1%83%A0%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

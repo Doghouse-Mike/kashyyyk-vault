@@ -1,11 +1,24 @@
 ---
 title: "Category:Vigos"
+aliases:
+  - "Category:Vigos"
+source: "https://starwars.fandom.com/wiki/Category:Vigos"
+revision: 12793423
+archived: 2026-12-22
+categories:
+  - "[[Category - Black Sun members]]"
+  - "[[Category - Crime lords]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the [[Vigo|vigos]], the [[Black Sun - Legends|Black Sun]] lieutenants.
 
-# Vigos
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Vigos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%98%E1%83%92%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Vigot)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Vigolar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Insider 184 articles"
+aliases:
+  - "Category:Star Wars Insider 184 articles"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_184_articles"
+revision: 13309454
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider articles by issue]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Insider 184 articles
+Articles from [[Star Wars Insider 184|*Star Wars Insider* 184]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

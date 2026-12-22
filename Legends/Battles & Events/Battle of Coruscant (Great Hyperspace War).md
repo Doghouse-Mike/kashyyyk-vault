@@ -1,8 +1,8 @@
 ---
 title: "Battle of Coruscant (Great Hyperspace War)"
 source: "https://starwars.fandom.com/wiki/Battle_of_Coruscant_(Great_Hyperspace_War)"
-revision: 15211763
-archived: 2026-12-02
+revision: 15905061
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 5000 BBY]]"
   - "[[Category - Battles of Coruscant]]"
@@ -106,6 +106,7 @@ The Battle of Coruscant was created by [[Kevin J. Anderson]] for [[Star Wars - T
 
    [[Timeline 12 - The Great Hyperspace War|Timeline 12: The Great Hyperspace War]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history)) (Appears in hologram)
 - [[The Journal of Master Gnost-Dural (real-life book)|*The Journal of Master Gnost-Dural*]]
+- *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Authors of the Expanded Universe|Authors of the Expanded Universe: *Tales* of the *Sith*]]" — [[Star Wars Insider 153|*Star Wars Insider* 153]] (reprinted in [[Star Wars Insider Presents - The Dark Side Collection|Presents: *The Dark Side Collection*]])

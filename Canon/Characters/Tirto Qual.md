@@ -1,8 +1,8 @@
 ---
 title: "Tirto Qual"
 source: "https://starwars.fandom.com/wiki/Tirto_Qual"
-revision: 15860199
-archived: 2026-12-03
+revision: 15892409
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -56,7 +56,7 @@ Shortly after the war ended, Qual was interviewed by [[New Republic Senate|senat
 > [!quote] Image text
 > Part of a map of the galaxy showing a dot representing Pressylla connected to the Begamor and Mako-Ta systems by a hyperspace route.
 
-Tirto Qual grew up on Pressylla, but felt there were no options there beside mining or the Empire.
+Tirto Qual grew up on Pressylla but felt there were no options there besides mining or the Empire.
 
 Tirto Qual[^Pilots-1] was a [[Human|human]][^Human-2] who [[Homeworld|grew up]] on [[Pressy's Tumble|Pressylla]],[^Pilots-1] an artificial [[Asteroid field|asteroid field]] in the [[Pressylla system]] of the [[Outer Rim Territories]].[^Before-3] The economy of Pressylla had never recovered after the [[Clone Wars]] that led to the [[Proclamation of the New Order|creation]] of the [[Galactic Empire]] and, under its [[Imperial Era|reign]], suffered further[^Pilots-1] as Imperial [[Governor]] [[Hast Ulim]] closed many industries to force the population into the strategically important [[Mining|mines]] or leave them unemployed.[^Rise-4]
 
@@ -102,7 +102,7 @@ Looking to start a new life after the war, Qual settled on Chandrila.
 
 After the Galactic Civil War ended with the defeat of the Empire by the [[New Republic]]—successor state to the Alliance—at the [[Battle of Jakku]][^Pilots-1] in [[5 ABY]],[^Timelines-5] Qual was among the surviving Imperials who had to integrate into a society now run by their former foes. Not wanting to return to Pressylla, he applied for accommodation on the [[Core Worlds|Core World]] [[Chandrila]] looking to start a new life. The former pilot had to provide his employment history in applications, and many places turned him down without giving a reason, but eventually he was successful in getting a room in an empty [[Tirto Qual and Ploro Ximk's apartment|apartment]].[^Pilots-1]
 
-The Quarren [[Ploro Ximk]] was also placed in the accommodation and, at some point after they first met, the pair realized they had flown on opposite sides of the war, with Ximk having been a [[Rebel pilot|pilot]] for the Alliance. Despite this discovery, the pair lived amicably together, choosing simply to not talk about the war. The former Imperial and rebel watched [[Holodrama|holodramas]] and sports together and played games.[^Pilots-1]
+The Quarren [[Ploro Ximk]] was also placed in the accommodation, and at some point after they first met, the pair realized they had flown on opposite sides of the war, with Ximk having been a [[Rebel pilot|pilot]] for the Alliance. Despite this discovery, the pair lived amicably together, choosing simply to not talk about the war. The former Imperial and rebel watched [[Holodrama|holodramas]] and sports together and played games.[^Pilots-1]
 
 ### The interview
 

@@ -6,8 +6,8 @@ aliases:
   - "Star Wars: Republic: The Devaronian Version"
   - "The Devaronian Version"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Devaronian_Version"
-revision: 14745093
-archived: 2026-12-03
+revision: 15888519
+archived: 2026-12-21
 categories:
   - "[[Category - Legends media]]"
   - "[[Category - Star Wars - Republic story arcs]]"
@@ -74,6 +74,6 @@ After the wedding, which makes the Grahrk clan honorary members of the Yinchorri
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Die_devaronianische_Version)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%93%E1%83%94%E1%83%95%E1%83%90%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%95%E1%83%94%E1%83%A0%E1%83%A1%E1%83%98%E1%83%90)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%93%E1%83%94%E1%83%95%E1%83%90%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%94%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%95%E1%83%94%E1%83%A0%E1%83%A1%E1%83%98%E1%83%90)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA%EF%BC%9A%E3%83%AA%E3%83%91%E3%83%96%E3%83%AA%E3%83%83%E3%82%AF%EF%BC%9A%E3%83%87%E3%83%B4%E3%82%A1%E3%83%AD%E3%83%8B%E3%82%A2%E3%83%B3%E3%81%AE%E8%A6%96%E7%82%B9)
 - [polski](https://www.ossus.pl/biblioteka/Devaronia%C5%84skie_spojrzenie)

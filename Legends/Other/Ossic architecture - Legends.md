@@ -4,8 +4,8 @@ aliases:
   - "Ossic architecture/Legends"
   - "Ossic"
 source: "https://starwars.fandom.com/wiki/Ossic_architecture/Legends"
-revision: 14045892
-archived: 2026-12-02
+revision: 15901838
+archived: 2026-12-21
 categories:
   - "[[Category - Architecture]]"
   - "[[Category - Legends articles]]"
@@ -23,7 +23,8 @@ tags:
 
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]] (First identified as Ossic)
 - *[[The Complete Star Wars Encyclopedia]]* (First identified as Ossic architecture)
-- [[Star Wars - The Official Starships & Vehicles Collection 27|*Star Wars: The Official Starships & Vehicles Collection* 27]]
+- [[Star Wars - The Official Starships & Vehicles Collection 20|*Star Wars: The Official Starships & Vehicles Collection* 20]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Utapau]] (as Ossic style)
+- [[Star Wars - The Official Starships & Vehicles Collection 27|*Star Wars: The Official Starships & Vehicles Collection* 27]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Pau City]]
 
 In other languages
 

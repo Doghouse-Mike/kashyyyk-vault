@@ -1,8 +1,8 @@
 ---
 title: "Expedition to Korriban"
 source: "https://starwars.fandom.com/wiki/Expedition_to_Korriban"
-revision: 15323294
-archived: 2026-12-02
+revision: 15899788
+archived: 2026-12-21
 categories:
   - "[[Category - Events during the Dark Wars]]"
   - "[[Category - Expeditions]]"
@@ -17,7 +17,7 @@ tags:
 > |---|---|
 > | Previous | [[Battle of Rakata Prime]][^KotOR-II-1] |
 > | Next | [[Conclave at Katarr]][^JvS-2] |
-> | Conflict | [[Dark Wars]][^KotOR-II-1] |
+> | Conflict | [[Sith Civil War]][^KotOR-II-1] |
 > | Date | Between [[3955 BBY]]—[[3954 BBY]][^KotOR-II-1] |
 > | Place | [[Korriban - Legends\|Korriban]][^KotOR-II-1] |
 > | Outcome | [[Sith Academy (Korriban)\|Sith Academy]] found in ruins[^KotOR-II-1] |
@@ -33,7 +33,7 @@ The **Expedition to Korriban** was an exploratory mission to the [[Sith - Legend
 
 By the time they Republic force arrived at the barren world, however, the last vestiges of the Sith remnants there had long since destroyed themselves in internecine fighting. When Republic troops arrived on the surface, they found a smashed landscape that was littered with the corpses of dead Sith, with broken monuments, sealed-off tombs, and half-buried archaeological digs filling the [[Valley of the Dark Lords - Legends|Valley of the Dark Lords]]. The [[Sith Academy (Korriban)|Sith Academy]] there was likewise in a state of abandonment, with ruined architecture everywhere; the settlement of [[Dreshdae]] was also abandoned. With nothing left to deal with, the Republic forces soon returned home.[^KotOR-II-1]
 
-In the wake of the Republic's exploratory mission, a number of treasure hunters descended upon the planet, hoping to find some worthwhile artifacts to salvage. By the time [[Meetra Surik]] arrived in [[3951 BBY]], barely any traces were left of the Sith presence that had been there during the civil war. Within the Academy, however, she found not only traces of still-active terminals and evidence of activity—both from treasure hunters and would-be Sith—but also [[Darth Sion]], who had been hunting her.[^KotOR-II-1]
+In the wake of the Republic's exploratory mission, a number of treasure hunters descended upon the planet, hoping to find some worthwhile artifacts to salvage. By the time [[Meetra Surik]] arrived in [[3951 BBY]], barely any traces were left of the Sith presence that had been there during the civil war. Within the Academy, however, she found not only traces of still-active terminals and evidence of activity—both from treasure hunters and would-be Sith—but also [[Darth Sion]], who was hunting her.[^KotOR-II-1]
 
 ## Behind the scenes
 

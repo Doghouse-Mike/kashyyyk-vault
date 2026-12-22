@@ -1,11 +1,18 @@
 ---
 title: "Category:Hanoon locations"
+aliases:
+  - "Category:Hanoon locations"
+source: "https://starwars.fandom.com/wiki/Category:Hanoon_locations"
+revision: 15118217
+archived: 2026-12-21
+categories:
+  - "[[Category - Krant system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hanoon locations
+This category is for locations on [[Hanoon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

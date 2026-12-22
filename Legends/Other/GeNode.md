@@ -5,8 +5,8 @@ aliases:
   - "Genode"
   - "Genodes"
 source: "https://starwars.fandom.com/wiki/GeNode"
-revision: 15768189
-archived: 2026-12-02
+revision: 15905850
+archived: 2026-12-21
 categories:
   - "[[Category - Biotechnology]]"
   - "[[Category - Clones]]"
@@ -22,7 +22,7 @@ tags:
 
 A **GeNode** was an [[Bioengineering - Legends|genetically engineered]] life form through the process by modified [[Arkanian - Legends|Arkanian]] [[Cloning - Legends|cloning]] technology. These specimens were drawn from at least three physically distinct genetic [[Clone template - Legends|templates]] and were intended to be a new wave of [[Stormtrooper - Legends|stormtroopers]] for the [[Galactic Empire - Legends|Galactic Empire]] during its early [[Imperial Era - Legends|reign]] and developed individual personalities, but they were characterized by a conditioned lack of awareness of their own nature as artificial life forms and lack of ability to communicate with fellow GeNodes on the subject of genetic engineering, setting them apart from the [[Clone stormtrooper|clone stormtroopers]].
 
-After the [[Declaration of a New Order|rise]] of the [[Galactic Empire - Legends|Galactic Empire]] in [[19 BBY - Legends|19 BBY]], the GeNode program was began by its [[Stormtrooper Corps - Legends|Stormtrooper Corps]] during its first [[Standard year - Legends|years]] before genetical engineering fell out of favor due to the instability of their conditioning and possible incite of the artificial [[Soldier - Legends|soldiers]] to a [[Clone madness|violent rage]], with their clone brethren as targets.
+After the [[Declaration of a New Order|rise]] of the [[Galactic Empire - Legends|Galactic Empire]] in [[19 BBY - Legends|19 BBY]], the GeNode program was began by its [[Stormtrooper Corps - Legends|Stormtrooper Corps]] during its first [[Standard year - Legends|years]] before genetical engineering fell out of favor due to the instability of their conditioning and possible incite of the artificial [[Soldier - Legends|soldiers]] to a [[Clone madness - Legends|violent rage]], with their clone brethren as targets.
 
 ## Characteristics
 
@@ -118,4 +118,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/GeNode%23legends)
 
 - Related categories:
-- Non–Jango Fett clone stormtroopers
+- [[Category - Non–Jango Fett clone stormtroopers|Non–Jango Fett clone stormtroopers]]

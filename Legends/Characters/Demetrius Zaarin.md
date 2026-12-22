@@ -6,8 +6,8 @@ aliases:
   - "Grand Admiral Zaarin"
   - "Zaarin"
 source: "https://starwars.fandom.com/wiki/Demetrius_Zaarin"
-revision: 15873957
-archived: 2026-12-02
+revision: 15900708
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Galactic Empire science and engineering personnel]]"

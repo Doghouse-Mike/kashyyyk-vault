@@ -1,8 +1,8 @@
 ---
 title: "Sith training saber"
 source: "https://starwars.fandom.com/wiki/Sith_training_saber"
-revision: 14453692
-archived: 2026-12-03
+revision: 15887226
+archived: 2026-12-21
 categories:
   - "[[Category - Blunt weaponry]]"
   - "[[Category - Legends articles]]"
@@ -45,6 +45,10 @@ A **Sith training saber** was a practice weapon used by [[Sith apprentice - Lege
 - *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]* (and [[Darth Bane - Path of Destruction (audiobook)|audiobook]]) (First appearance, in book)
 - *[[Star Wars - The Force Unleashed II|Star Wars: The Force Unleashed II]]*
 - *[[Fate of the Jedi - Omen|Fate of the Jedi: Omen]]* (and [[Fate of the Jedi - Omen (audiobook)|audiobook]])
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]* (as durasteel training blade)
 
 ## Notes and references
 

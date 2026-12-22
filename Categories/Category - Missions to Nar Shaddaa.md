@@ -1,17 +1,25 @@
 ---
 title: "Category:Missions to Nar Shaddaa"
+aliases:
+  - "Category:Missions to Nar Shaddaa"
+source: "https://starwars.fandom.com/wiki/Category:Missions_to_Nar_Shaddaa"
+revision: 12917291
+archived: 2026-12-22
+categories:
+  - "[[Category - Battles of Nar Shaddaa]]"
+  - "[[Category - Missions by planet]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Missions to Nar Shaddaa
+This category is for missions to [[Nar Shaddaa - Legends|Nar Shaddaa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (22)
+## Pages in this category (23)
 
 - [[Assassination of Karastace Gonn]]
+- [[Category - Battles of the Mission to Nar Shaddaa|Category:Battles of the Mission to Nar Shaddaa]]
 - [[Hunt for Boggs Triff]]
 - [[Hutt colosseum heist]]
 - [[Mission to Nar Shaddaa (5 ABY)]]

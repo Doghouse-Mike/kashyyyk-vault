@@ -1,11 +1,22 @@
 ---
 title: "Category:Star Wars: Episode VIII The Last Jedi production staff"
+aliases:
+  - "Category:Star Wars: Episode VIII The Last Jedi production staff"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Episode_VIII_The_Last_Jedi_production_staff"
+revision: 12270433
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars sequel trilogy production staff]]"
+  - "[[Category - Underpopulated categories]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category includes people associated with the production of [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]].
 
-# Star Wars: Episode VIII The Last Jedi production staff
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars:_B%C3%B6l%C3%BCm_VIII_Son_Jedi_yap%C4%B1m_ekibi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

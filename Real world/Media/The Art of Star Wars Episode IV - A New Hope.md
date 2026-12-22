@@ -4,8 +4,8 @@ aliases:
   - "The Art of Star Wars Episode IV: A New Hope"
   - "The Art of Star Wars, Episode IV - A New Hope"
 source: "https://starwars.fandom.com/wiki/The_Art_of_Star_Wars_Episode_IV:_A_New_Hope"
-revision: 15815333
-archived: 2026-12-03
+revision: 15898717
+archived: 2026-12-21
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Illustrated Screenplays]]"
@@ -84,7 +84,7 @@ Japanese cover – アート・オブ・スター・ウォーズ 新たなる希
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/The_Art_of_Star_Wars:_Episode_IV_%E2%80%93_Eine_neue_Hoffnung%23legends)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_IV:_%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%98%E1%83%9B%E1%83%94%E1%83%93%E1%83%98:_%E1%83%9B%E1%83%AE%E1%83%90%E1%83%A2%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%90)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_IV_%E2%80%94_%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%98%E1%83%9B%E1%83%94%E1%83%93%E1%83%98:_%E1%83%9B%E1%83%AE%E1%83%90%E1%83%A2%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%90)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%83%BC%E3%83%88%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA_%E6%96%B0%E3%81%9F%E3%81%AA%E3%82%8B%E5%B8%8C%E6%9C%9B%E2%89%AA%E7%89%B9%E5%88%A5%E7%AF%87%E2%89%AB)
 - [polski](https://www.ossus.pl/biblioteka/Nowa_nadzieja_(album%29)
 - [српски / srpski](https://starwars.fandom.com/sr/wiki/The_Art_of_Star_Wars_Episode_IV:_A_New_Hope)

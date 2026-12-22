@@ -1,11 +1,22 @@
 ---
 title: "Category:Nami starships"
+aliases:
+  - "Category:Nami starships"
+source: "https://starwars.fandom.com/wiki/Category:Nami_starships"
+revision: 14100812
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starships operated by the [[Nami]].
 
-# Nami starships
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Nami_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

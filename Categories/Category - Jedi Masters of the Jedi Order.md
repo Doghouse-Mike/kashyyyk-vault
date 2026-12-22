@@ -1,15 +1,28 @@
 ---
 title: "Category:Jedi Masters of the Jedi Order"
+aliases:
+  - "Category:Jedi Masters of the Jedi Order"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_Masters_of_the_Jedi_Order"
+revision: 15652961
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi Masters]]"
+  - "[[Category - Jedi of the Jedi Order]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jedi Master|Jedi Masters]] of the [[Jedi Order]].
 
-# Jedi Masters of the Jedi Order
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Maestros_Jedi_de_la_Orden_Jedi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%93%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jedi_D%C3%BCzeni%27nin_Jedi_Ustalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (219)
+## Pages in this category (224)
 
 - [[Aayla Secura]]
 - [[Aleco Stusea]]
@@ -30,6 +43,12 @@ tags:
 - [[Bolla Ropal's Jedi Master]]
 - [[Bor-Kal Vuluk]]
 - [[Broden Kel Verdox]]
+- [[Category - Jedi High Council members|Category:Jedi High Council members]]
+- [[Category - Jedi Lords|Category:Jedi Lords]]
+- [[Category - Jedi Masters during the High Republic Era|Category:Jedi Masters during the High Republic Era]]
+- [[Category - Jedi Masters during the Old Republic-era|Category:Jedi Masters during the Old Republic-era]]
+- [[Category - Post-Ruusan Jedi Masters|Category:Post-Ruusan Jedi Masters]]
+- [[Category - Pre-Ruusan Jedi Masters|Category:Pre-Ruusan Jedi Masters]]
 - [[Cere Junda]]
 - [[Chiata]]
 - [[Chon Actrion]]
@@ -97,6 +116,7 @@ tags:
 - [[Lene Kostana]]
 - [[Lien-Tsai Qel-Droma]]
 - [[Lodaka]]
+- [[Lokan]]
 - [[Luke Skywalker]]
 - [[Luminara Unduli]]
 - [[Lyr Farseeker]]
@@ -122,7 +142,6 @@ tags:
 - [[Nil Idyth]]
 - [[Niobaya]]
 - [[Obba]]
-- [[Odan-Urr]]
 - [[Odu]]
 - [[Ojiee]]
 - [[Olega-Dann]]
@@ -130,7 +149,6 @@ tags:
 - [[Oo'ob]]
 - [[Ooba-Neba Nocci]]
 - [[Oorallon]]
-- [[Ooroo]]
 - [[Oorrl Morm]]
 - [[Oorrl Morm - Legends|Oorrl Morm/Legends]]
 - [[Ord Enisence]]

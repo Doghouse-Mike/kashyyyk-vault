@@ -1,11 +1,17 @@
 ---
 title: "Category:Kusaks"
+aliases:
+  - "Category:Kusaks"
+source: "https://starwars.fandom.com/wiki/Category:Kusaks"
+revision: 5020246
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual creatures by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kusaks
+This category is for [[Kusak|kusaks]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

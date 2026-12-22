@@ -1,15 +1,22 @@
 ---
 title: "Category:Star systems in the Interior"
+aliases:
+  - "Category:Star systems in the Interior"
+source: "https://starwars.fandom.com/wiki/Category:Star_systems_in_the_Interior"
+revision: 14925492
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Interior]]"
+  - "[[Category - Star systems by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star systems in the Interior
+This category is for [[Star system|star systems]] located in [[The Interior|the Interior]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (130)
+## Pages in this category (131)
 
 - [[Adikaria system]]
 - [[Adrathorpe system]]
@@ -38,6 +45,7 @@ tags:
 - [[Camblia system]]
 - [[Cambria system]]
 - [[Caraad system]]
+- [[Category - Star systems in the Deep Core|Category:Star systems in the Deep Core]]
 - [[Cavaell system]]
 - [[Celdaru system]]
 - [[Champat system]]

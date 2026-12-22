@@ -1,15 +1,25 @@
 ---
 title: "Category:2001 miscellaneous releases"
+aliases:
+  - "Category:2001 miscellaneous releases"
+source: "https://starwars.fandom.com/wiki/Category:2001_miscellaneous_releases"
+revision: 15349360
+archived: 2026-12-21
+categories:
+  - "[[Category - 2001 releases]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Comic reprint magazines, reference magazines, unlicensed content, and other miscellaneous media released in [[2001]].
 
-# 2001 miscellaneous releases
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:2001_%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%AE%E1%83%95%E1%83%90%E1%83%93%E1%83%90%E1%83%A1%E1%83%AE%E1%83%95%E1%83%90_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%94%E1%83%9B%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (38)
+## Pages in this category (44)
 
 - [[Alien Adventures]]
 - [[Backstab 27]]
@@ -19,6 +29,9 @@ tags:
 - [[Backstab 33]]
 - [[Creature Feature]]
 - [[Cularin's Lady Senator, Lavina Wren]]
+- [[Dané, Assassin]]
+- [[Dané, Customs Security Agent]]
+- [[Dané, Soldier of Fortune]]
 - [[Flames of Rebellion]]
 - [[La Révolte d'Acier - Épisode 1 - Le Vaisseau Fantôme|La Révolte d'Acier: Épisode 1 - Le Vaisseau Fantôme]]
 - [[La Révolte d'Acier - Épisode 2 - Soft(ware) parade|La Révolte d'Acier: Épisode 2 - Soft(ware) parade]]
@@ -41,7 +54,10 @@ tags:
 - [[Star Wars Comic 2.8]]
 - [[Star Wars Comic 2.9]]
 - [[The Cartel's Gift]]
+- [[The ER-1 Probe Droid]]
+- [[The Mantaris]]
 - [[The Official Star Wars Fact File 1]]
+- [[The Sea Killer]]
 - [[Tips and Tactics]]
 - [[Transmissions]]
 - [[Troop Movements]]

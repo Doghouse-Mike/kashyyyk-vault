@@ -1,11 +1,22 @@
 ---
 title: "Category:Clan Skirata"
+aliases:
+  - "Category:Clan Skirata"
+source: "https://starwars.fandom.com/wiki/Category:Clan_Skirata"
+revision: 12827106
+archived: 2026-12-21
+categories:
+  - "[[Category - Mandalorians by clan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Mandalorian - Legends|Mandalorians]] of [[Clan Skirata]]
 
-# Clan Skirata
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Skirata-Clan)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9A%E1%83%90%E1%83%9C%E1%83%98_%E1%83%A1%E1%83%99%E1%83%98%E1%83%A0%E1%83%90%E1%83%A2%E1%83%90)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Cl%C3%A3_Skirata)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

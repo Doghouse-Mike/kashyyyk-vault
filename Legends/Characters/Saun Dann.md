@@ -4,8 +4,8 @@ aliases:
   - "Saundan"
   - "Sohn Dann"
 source: "https://starwars.fandom.com/wiki/Saun_Dann"
-revision: 15829284
-archived: 2026-12-03
+revision: 15900552
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Humans]]"
@@ -180,7 +180,7 @@ Saun Dann's name has been spelled inconsistently for years. The *Holiday Special
 - *[[Star Wars Chronicles]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[Star Sightings]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]]
+   "[[Star Sightings]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]] (as Saundan)
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

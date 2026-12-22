@@ -1,11 +1,16 @@
 ---
 title: "Category:3620s BBY archaeological discoveries"
+aliases:
+  - "Category:3620s BBY archaeological discoveries"
+source: "https://starwars.fandom.com/wiki/Category:3620s_BBY_archaeological_discoveries"
+revision: 13606369
+archived: 2026-12-21
+categories:
+  - "[[Category - 3600s BBY archaeological discoveries]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 3620s BBY archaeological discoveries
+This category is for **[[Archaeology - Legends|archaeological]] discoveries** of the 3620s [[Galactic Standard Calendar|BBY]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

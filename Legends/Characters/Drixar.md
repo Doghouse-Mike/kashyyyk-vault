@@ -1,8 +1,8 @@
 ---
 title: "Drixar"
 source: "https://starwars.fandom.com/wiki/Drixar"
-revision: 15567463
-archived: 2026-12-02
+revision: 15891885
+archived: 2026-12-21
 categories:
   - "[[Category - Information brokers]]"
   - "[[Category - Legends articles]]"
@@ -13,9 +13,14 @@ kind: "Characters"
 tags:
   - fandom/starwars
 ---
-![Drixar on Bothawui|180](https://static.wikia.nocookie.net/starwars/images/6/64/Drixar.jpg/revision/latest/scale-to-width-down/800)
-
-Drixar on Bothawui
+> [!infobox|character] Drixar
+> ![Drixar|250](https://static.wikia.nocookie.net/starwars/images/6/64/Drixar.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Wroonian - Legends\|Wroonian]][^TWL-1] |
+> | Pronouns | He/him[^TWL-1] |
 
 **Drixar** was a [[Wroonian - Legends|Wroonian]] [[Gender - Legends|male]] [[Information broker - Legends|informant]] for a criminal organization that operated in [[Hutt Space - Legends|Hutt Space]]. He masqueraded as a [[Security officer - Legends|security officer]] at the [[Spaceport - Legends|spaceport]] on the [[Planet - Legends|planet]] [[Bothawui - Legends|Bothawui]].
 
@@ -30,3 +35,7 @@ That evening, a saboteur that perhaps worked for Drixar, caused a crash to the n
 ## Appearances
 
 - "[[The Weekly Luncheon]]" — *[[Shadows of the Empire Sourcebook]]*
+
+## Notes and references
+
+[^TWL-1]: "[[The Weekly Luncheon]]" — *[[Shadows of the Empire Sourcebook]]*

@@ -1,11 +1,16 @@
 ---
 title: "Category:Astralor Corp. products"
+aliases:
+  - "Category:Astralor Corp. products"
+source: "https://starwars.fandom.com/wiki/Category:Astralor_Corp._products"
+revision: 10732292
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Astralor Corp. products
+This category is for products by the [[Astralor Corp|Astralor Corp.]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

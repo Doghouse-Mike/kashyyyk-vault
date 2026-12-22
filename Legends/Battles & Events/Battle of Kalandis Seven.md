@@ -3,8 +3,8 @@ title: "Battle of Kalandis Seven"
 aliases:
   - "Mission to Kalandis Seven's spaceport"
 source: "https://starwars.fandom.com/wiki/Battle_of_Kalandis_Seven"
-revision: 15795400
-archived: 2026-12-02
+revision: 15888614
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 3640 BBY]]"
   - "[[Category - Battles in the Pallis sector]]"
@@ -31,7 +31,7 @@ tags:
 > ―Sergeant Shanra Immel during the battle
 >
 
-During the [[Galactic War]] between the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] and the [[Galactic Republic - Legends|Galactic Republic]], a **battle** was fought on the [[Planet - Legends|planet]] [[Kalandis Seven]]. The [[Republic Military - Legends|Republic Military]] gained momentum in the conflict after the news of a victory in the [[Battle of Corellia]], and a covert attack on a [[Spaceport - Legends|spaceport]] and its subsequent bombing were severe blows to the Empire's efforts on the planet. The battle also saw [[Colonel - Legends|Colonel]] [[Jace Malcom]] of the [[Republic Special Forces Division]] recalled back to the [[Core Worlds - Legends|Core Worlds]] by [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Leontyne Saresh]], where he would be appointed as [[Supreme Commander (disambiguation)|Supreme Commander]] of the Republic Military at some point after the [[Battle of Ilum]].
+During the [[Galactic War]] between the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] and the [[Galactic Republic - Legends|Galactic Republic]], a **battle** was fought on the [[Planet - Legends|planet]] [[Kalandis Seven]]. The [[Republic Military - Legends|Republic Military]] gained momentum in the conflict after the news of a victory in the [[Battle of Corellia]], and a covert attack on a [[Spaceport - Legends|spaceport]] and its subsequent bombing were severe blows to the Empire's efforts on the planet. The battle also saw [[Colonel - Legends|Colonel]] [[Jace Malcom]] of the [[Republic Special Forces Division]] recalled back to the [[Core Worlds - Legends|Core Worlds]] by [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Leontyne Saresh]], where he would be appointed as [[Supreme Commander (Galactic Republic)|Supreme Commander]] of the Republic Military at some point after the [[Battle of Ilum]].
 
 ## Prelude
 
@@ -75,7 +75,7 @@ To Malcom's surprise, the officers fled the bridge after realizing that the Sith
 > ―Jace Malcom and the Jedi Knight
 >
 
-Not long after the battle, Malcom was selected to replace [[Supreme Commander (disambiguation)|Supreme Commander]] [[Rans]] by the Supreme Chancellor, and the Special Forces veteran continued to guide the Republic Military during the ongoing war with the Empire.[^Annihilation-2]
+Not long after the battle, Malcom was selected to replace [[Supreme Commander (Galactic Republic)|Supreme Commander]] [[Rans]] by the Supreme Chancellor, and the Special Forces veteran continued to guide the Republic Military during the ongoing war with the Empire.[^Annihilation-2]
 
 ## Behind the scenes
 

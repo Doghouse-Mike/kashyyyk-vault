@@ -1,11 +1,21 @@
 ---
 title: "Category:Bantha Tracks"
+aliases:
+  - "Category:Bantha Tracks"
+source: "https://starwars.fandom.com/wiki/Category:Bantha_Tracks"
+revision: 13274759
+archived: 2026-12-21
+categories:
+  - "[[Category - Official newsletters]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Issues of *[[Bantha Tracks (department)|Bantha Tracks]]*.
 
-# Bantha Tracks
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Bantha_Tracks)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bantha_Tracks)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

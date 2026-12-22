@@ -1,15 +1,27 @@
 ---
 title: "Category:Musical instruments"
+aliases:
+  - "Category:Musical instruments"
+source: "https://starwars.fandom.com/wiki/Category:Musical_instruments"
+revision: 11952122
+archived: 2026-12-22
+categories:
+  - "[[Category - Music]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for musical instruments.
 
-# Musical instruments
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Instrumente)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Instrumentos_musicales)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%99%E1%83%A0%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (72)
+## Pages in this category (78)
 
 - [[Amplified Synth-Harmonica]]
 - [[B'omarr pipe nalargon]]
@@ -18,6 +30,12 @@ tags:
 - [[Bass vye - Legends|Bass vye/Legends]]
 - [[Batanga]]
 - [[Bontormian klesplong]]
+- [[Category - Hybrid musical instruments|Category:Hybrid musical instruments]]
+- [[Category - Keyboard musical instruments|Category:Keyboard musical instruments]]
+- [[Category - Musical instrument components|Category:Musical instrument components]]
+- [[Category - Percussion musical instruments|Category:Percussion musical instruments]]
+- [[Category - String musical instruments|Category:String musical instruments]]
+- [[Category - Wind musical instruments|Category:Wind musical instruments]]
 - [[Chordokeylo]]
 - [[Chromarimba]]
 - [[Clak Beepbox]]

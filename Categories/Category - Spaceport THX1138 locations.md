@@ -1,11 +1,17 @@
 ---
 title: "Category:Spaceport THX1138 locations"
+aliases:
+  - "Category:Spaceport THX1138 locations"
+source: "https://starwars.fandom.com/wiki/Category:Spaceport_THX1138_locations"
+revision: 10237899
+archived: 2026-12-22
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Spaceport THX1138 locations
+Locations onboard the [[Spaceport THX1138]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

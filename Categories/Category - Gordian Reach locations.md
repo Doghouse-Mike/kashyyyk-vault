@@ -1,15 +1,29 @@
 ---
 title: "Category:Gordian Reach locations"
+aliases:
+  - "Category:Gordian Reach locations"
+source: "https://starwars.fandom.com/wiki/Category:Gordian_Reach_locations"
+revision: 15085676
+archived: 2026-12-21
+categories:
+  - "[[Category - Bright Jewel Oversector]]"
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - Trans-Hydian Borderlands locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Gordian Reach]].
 
-# Gordian Reach locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Alcance_Gordian)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%9D%E1%83%A0%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%96%E1%83%A6%E1%83%95%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (167)
+## Pages in this category (171)
 
 - [[400100500260026]]
 - [[Arda system]]
@@ -38,6 +52,10 @@ tags:
 - [[Capella]]
 - [[Capella system]]
 - [[Capella system - Legends|Capella system/Legends]]
+- [[Category - Arda system locations|Category:Arda system locations]]
+- [[Category - Gordian Reach hyperlanes|Category:Gordian Reach hyperlanes]]
+- [[Category - Vaal system locations|Category:Vaal system locations]]
+- [[Category - Yavin system locations|Category:Yavin system locations]]
 - [[Chenowei]]
 - [[Chenowei system]]
 - [[Chenowei system - Legends|Chenowei system/Legends]]

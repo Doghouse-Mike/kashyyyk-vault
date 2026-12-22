@@ -1,8 +1,8 @@
 ---
 title: "Tangar"
 source: "https://starwars.fandom.com/wiki/Tangar"
-revision: 15097022
-archived: 2026-12-02
+revision: 15891163
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Fath sector locations]]"
@@ -37,7 +37,12 @@ tags:
 > | **Societal information** | |
 > | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]][^TEA-1]<br>• [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] |
 
-**Tangar** was a site of [[Confederacy of Independent Systems - Legends|CIS]] activity during the [[Clone Wars - Legends|Clone Wars]]. A flotila of [[Starship - Legends|starships]] dropped out of [[Hyperspace - Legends|hyperspace]] off Tangar, then jumped again.
+> "*Sir, sorry to interrupt, but long-range sensors just picked up some activity in the adjacent sector, off Tangar. A Sep flotilla dropped out of hyperspace, then jumped again.*"
+>
+> ―Rumahn
+>
+
+**Tangar** was a site of [[Confederacy of Independent Systems - Legends|CIS]] activity during the [[Clone Wars - Legends|Clone Wars]]. A flotila of [[Starship - Legends|starships]] dropped out of [[Hyperspace - Legends|hyperspace]] off Tangar, then jumped again.[^NP-2]
 
 It was located near [[Dantus sector - Legends|Dantus sector]].
 
@@ -52,6 +57,7 @@ It was located near [[Dantus sector - Legends|Dantus sector]].
 ## Notes and references
 
 [^TEA-1]: *[[The Essential Atlas]]*
+[^NP-2]: *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]*
 
 In other languages
 

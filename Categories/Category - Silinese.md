@@ -1,11 +1,17 @@
 ---
 title: "Category:Silinese"
+aliases:
+  - "Category:Silinese"
+source: "https://starwars.fandom.com/wiki/Category:Silinese"
+revision: 15192547
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Silinese
+This category is for [[Silinese]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

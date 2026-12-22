@@ -1,15 +1,25 @@
 ---
 title: "Category:Aratech Repulsor Company products"
+aliases:
+  - "Category:Aratech Repulsor Company products"
+source: "https://starwars.fandom.com/wiki/Category:Aratech_Repulsor_Company_products"
+revision: 13169099
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Aratech Repulsor Company - Legends|Aratech Repulsor Company]].
 
-# Aratech Repulsor Company products
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%A0%E1%83%90%E1%83%A2%E1%83%94%E1%83%A5%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%94%E1%83%9E%E1%83%A3%E1%83%9A%E1%83%A1%E1%83%9D%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%99%E1%83%9D%E1%83%9B%E1%83%9E%E1%83%90%E1%83%9C%E1%83%98%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%86%D1%96%D1%8F_%D1%80%D0%B5%D0%BF%D1%83%D0%BB%D1%8C%D1%81%D0%BE%D1%80%D0%BD%D0%BE%D1%97_%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%97_%C2%AB%D0%90%D1%80%D0%B0%D1%82%D0%B5%D0%BA%C2%BB)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (99)
+## Pages in this category (102)
 
 - [['Jumper' rocket pack|"Jumper" rocket pack]]
 - [[101-C Medium Military Hover]]
@@ -56,6 +66,9 @@ tags:
 - [[Cardset System]]
 - [[Cargo Master Z-12 Speeder Truck]]
 - [[Cargo Master Z-24 Heavy Speeder Truck]]
+- [[Category - BFF-1 bulk freighters|Category:BFF-1 bulk freighters]]
+- [[Category - BRT Supercomputers|Category:BRT Supercomputers]]
+- [[Category - G0-T0 infrastructure planning systems|Category:G0-T0 infrastructure planning systems]]
 - [[Conjo fighter]]
 - [[Conjo Y41-4LC fighter]]
 - [[Conjo Y41-C2LC fighter]]

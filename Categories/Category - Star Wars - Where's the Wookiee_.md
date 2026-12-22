@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars: Where's the Wookiee?"
+aliases:
+  - "Category:Star Wars: Where's the Wookiee?"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Where's_the_Wookiee?"
+revision: 15370049
+archived: 2026-12-22
+categories:
+  - "[[Category - Look and Find books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Where's the Wookiee?
+[[Star Wars - Where's the Wookiee_ (series)|*Star Wars: Where's the Wookiee?*]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

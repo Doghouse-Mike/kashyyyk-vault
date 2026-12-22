@@ -1,11 +1,18 @@
 ---
 title: "Category:Sleeper ships"
+aliases:
+  - "Category:Sleeper ships"
+source: "https://starwars.fandom.com/wiki/Category:Sleeper_ships"
+revision: 7981117
+archived: 2026-12-22
+categories:
+  - "[[Category - Transports]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sleeper ships
+This category is for [[Sleeper ship - Legends|sleeper ships]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

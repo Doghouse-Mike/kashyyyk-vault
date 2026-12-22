@@ -1,8 +1,8 @@
 ---
 title: "Tensu Run"
 source: "https://starwars.fandom.com/wiki/Tensu_Run"
-revision: 15883820
-archived: 2026-12-03
+revision: 15891642
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -267,4 +267,5 @@ Tensu Run was created by [[Star Wars comic books|comic]] author [[Rodney Barnes]
 
 In other languages
 
+- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%A4%CE%AD%CE%BD%CF%83%CE%BF%CF%85_%CE%A1%CE%B1%CE%BD)
 - [español](https://starwars.fandom.com/es/wiki/Tensu_Run)

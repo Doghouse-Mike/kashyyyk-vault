@@ -1,11 +1,18 @@
 ---
 title: "Category:Tiptoi Star Wars"
+aliases:
+  - "Category:Tiptoi Star Wars"
+source: "https://starwars.fandom.com/wiki/Category:Tiptoi_Star_Wars"
+revision: 14240024
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon Young Readers]]"
+  - "[[Category - German-language media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tiptoi Star Wars
+This category is for books in the [[Tiptoi Star Wars|tiptoi Star Wars]] series.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

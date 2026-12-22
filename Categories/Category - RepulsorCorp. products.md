@@ -1,11 +1,16 @@
 ---
 title: "Category:RepulsorCorp. products"
+aliases:
+  - "Category:RepulsorCorp. products"
+source: "https://starwars.fandom.com/wiki/Category:RepulsorCorp._products"
+revision: 7538846
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# RepulsorCorp. products
+This category is for all products manufactured by [[RepulsorCorp|RepulsorCorp.]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

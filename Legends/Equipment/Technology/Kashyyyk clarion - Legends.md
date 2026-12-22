@@ -3,8 +3,8 @@ title: "Kashyyyk clarion/Legends"
 aliases:
   - "Kashyyyk clarion/Legends"
 source: "https://starwars.fandom.com/wiki/Kashyyyk_clarion/Legends"
-revision: 15797163
-archived: 2026-12-02
+revision: 15896005
+archived: 2026-12-21
 categories:
   - "[[Category - Horns]]"
   - "[[Category - Legends articles]]"
@@ -46,6 +46,7 @@ The Kashyyyk clarion was first mentioned in the reference book *[[Star Wars - Re
 ## Sources
 
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First mentioned)
+- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:K-Zone issues"
+aliases:
+  - "Category:K-Zone issues"
+source: "https://starwars.fandom.com/wiki/Category:K-Zone_issues"
+revision: 14497699
+archived: 2026-12-22
+categories:
+  - "[[Category - Comic reprint magazine issues]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# K-Zone issues
+This category is for issues and features of *[[K-Zone]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

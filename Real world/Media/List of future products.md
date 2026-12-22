@@ -3,8 +3,8 @@ title: "List of future products"
 aliases:
   - "Release Dates"
 source: "https://starwars.fandom.com/wiki/List_of_future_products"
-revision: 15885221
-archived: 2026-12-02
+revision: 15905058
+archived: 2026-12-21
 categories:
   - "[[Category - Media timelines]]"
 kind: "Media"
@@ -17,12 +17,8 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 
 | Date | Type | Title |
 | --- | --- | --- |
-| 2026-12-02 | Comic Book | [[The Fall of Kylo Ren 5\|*The Fall of Kylo Ren* 5]] |
-| 2026-12-09 | Comic Book | [[The Book of Boba Fett 7\|*The Book of Boba Fett* 7]] |
-| 2026-12-17 | Audiobook | [[Young Jedi Adventures - Yoda's Mission (audiobook)\|*Young Jedi Adventures: Yoda's Mission* audiobook]] |
 | 2026-12-22 | TPB | [[Star Wars - The High Republic Adventures — Pathfinders (trade paperback)\|*Star Wars: The High Republic Adventures — Pathfinders* trade paperback]] |
 | 2026-12-22 | TPB | *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1\|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]* |
-| 2026-XX-XX | Video Game | *[[Star Wars - The Old Republic - Masters of the Force\|Star Wars: The Old Republic: Masters of the Force]]* |
 | 2026-XX-XX | Activity Book | *[[LEGO Star Wars - The Greatest Jedi\|LEGO Star Wars: The Greatest Jedi]]* |
 | 2027-01-05 | Audiobook | [[Star Wars 5-Minute Stories (audiobook)\|*Star Wars 5-Minute Stories* audiobook]] |
 | 2027-01-05 | Book Collection | *[[Five Rebel Adventures - Step Into Reading Collection\|Five Rebel Adventures: Step Into Reading Collection]]* |
@@ -36,8 +32,10 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 | 2027-01-20 | Comic Book | [[Ahsoka — Escape from Thrawn 1\|*Ahsoka — Escape from Thrawn* 1]] |
 | 2027-01-26 | TPB | [[Star Wars - Galaxy's Edge – Echoes of the Empire (trade paperback)\|*Star Wars: Galaxy's Edge – Echoes of the Empire* trade paperback]] |
 | 2027-01-26 | TPB | [[Star Wars - Skywalker Strikes (compact edition)\|*Star Wars: Skywalker Strikes* compact edition trade paperback]] |
+| 2027-01-27 | TV Series | *[[Star Wars - Ahsoka Official Podcast\|Star Wars: Ahsoka Official Podcast]]* |
 | 2027-02-02 | TPB | [[Star Wars - Rogue One (trade paperback)\|*Star Wars: Rogue One* trade paperback]] |
 | 2027-02-09 | TPB | [[Star Wars - Darth Vader - Shadows & Secrets (compact edition)\|*Star Wars: Darth Vader - Shadows & Secrets* compact edition trade paperback]] |
+| 2027-02-12 | Card Set | [[Star Wars - Unlimited\|*Star Wars*: Unlimited]] — *[[Legacy of Skywalker]]* |
 | 2027-02-13 | Real Event | *[[Star Wars - The Experience - A Journey Through the Galaxy\|Star Wars: The Experience - A Journey Through the Galaxy]]* |
 | 2027-02-14 | Movie | *[[Star Wars Funday Football]]* |
 | 2027-02-16 | TPB | *[[Star Wars Modern Era Epic Collection - Mutiny at Mon Cala\|Star Wars Modern Era Epic Collection: Mutiny at Mon Cala]]* |
@@ -51,6 +49,7 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 | 2027-03-16 | TPB | *[[Star Wars - A New Hope — The Complete Manga\|Star Wars: A New Hope — The Complete Manga]]* |
 | 2027-03-16 | Activity Book | *[[Star Wars Cozy Glow-in-the-Dark Coloring]]* |
 | 2027-03-23 | Book | *[[Ahsoka - A Novelization of Season One\|Ahsoka: A Novelization of Season One]]* |
+| 2027-03-23 | Audiobook | [[Ahsoka - A Novelization of Season One (audiobook)\|*Ahsoka: A Novelization of Season One* audiobook]] |
 | 2027-03-23 | Activity Book | *[[Art of Coloring - Star Wars - Starfighter\|Art of Coloring: Star Wars: Starfighter]]* |
 | 2027-03-XX | Comic Book | [[Ahsoka — Escape from Thrawn 3\|*Ahsoka — Escape from Thrawn* 3]] |
 | 2027-03-XX | Comic Book | [[Star Wars - Marvel - Hope Assembles 3\|*Star Wars/Marvel: Hope Assembles* 3]] |
@@ -85,28 +84,29 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 | 2027-06-08 | TPB | [[Star Wars - The Book of Boba Fett (trade paperback)\|*Star Wars: The Book of Boba Fett* trade paperback]] |
 | 2027-06-22 | Book | [[Star Wars - Starfighter (novelization)\|*Star Wars: Starfighter* novelization]] |
 | 2027-06-22 | Audiobook | [[Star Wars - Starfighter (audiobook)\|*Star Wars: Starfighter* audiobook]] |
-| 2027-08-10 | Book | *[[Reign of the Empire - From the Ashes\|Reign of the Empire: From the Ashes]]* |
+| 2027-07-27 | Reference Book | *[[Star Wars - A New Hope - A Visual Archive\|Star Wars: A New Hope: A Visual Archive]]* |
 | 2027-10-19 | Book | *[[The Witch of Wakenfell]]* |
 | 2027-XX-XX | TV Season | [[Maul - Shadow Lord Season 2\|*Maul - Shadow Lord* Season 2]] |
 | 2027-XX-XX | Comic Series | *[[Star Wars - X-Wing Academy\|Star Wars: X-Wing Academy]]* |
 | 2027-XX-XX | Comic Series | *[[Star Wars - Starfighter - The Rock Pirate of Kaneen\|Star Wars: Starfighter: The Rock Pirate of Kaneen]]* |
 | 2027-XX-XX | Book | [[Star Wars - Starfighter (junior novelization)\|*Star Wars: Starfighter* junior novelization]] |
+| 2027-XX-XX | Comic Book | [[Starfighter - The Rock Pirate of Kaneen 1\|*Starfighter: The Rock Pirate of Kaneen* 1]] |
 | 2027-XX-XX | Graphic Novel | *[[Smugglers and Scoundrels - The Black Sun Eclipse\|Smugglers and Scoundrels: The Black Sun Eclipse]]* |
 | 2027-XX-XX | Reference Book | *[[D&D Star Wars Core Rules]]* |
 | 2027-XX-XX | Reference Book | *[[Tyro Squadron - Adventures\|Tyro Squadron: Adventures]]* |
-| 2027-XX-XX | Reference Book | *[[Star Wars - A New Hope - A Visual Archive\|Star Wars: A New Hope: A Visual Archive]]* |
 | 2027-XX-XX | Reference Book | *[[Star Wars - A New Hope - The Complete Screenplay\|Star Wars: A New Hope: The Complete Screenplay]]* |
 | 2027-XX-XX | Reference Book | *[[Star Wars - A New Hope - A Visual Archive\|Star Wars: A New Hope: A Visual Archive]]* |
 | 2027-XX-XX | Miniatures | *[[Star Wars - Shatterpoint\|Star Wars: Shatterpoint]]* — [[Alone With Friends Squad Pack]] |
 | 2027-XX-XX | Miniatures | *[[Star Wars - Shatterpoint\|Star Wars: Shatterpoint]]* — [[We Are The Spark Squad Pack]] |
 | 2028-01-04 | Book | *[[Race Across the Galaxy]]* |
 | 2028-01-04 | Book | [[Untitled picture book]] |
+| 2028-02-22 | Book | *[[Reign of the Empire - From the Ashes\|Reign of the Empire: From the Ashes]]* |
 
 ### Announced Content w/o Date
 
 | Type | Title |
 | --- | --- |
-| Video Game | *[[Star Wars - Knights of the Old Republic – Remake\|Star Wars: Knights of the Old Republic – Remake]]* |
+| Video Game | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic – Remake]]* |
 | Video Game | *[[Star Wars - Fate of the Old Republic\|Star Wars: Fate of the Old Republic]]* |
 | Graphic Novel | [[Path of the Lightsaber, Vol. 2\|*Path of the Lightsaber*, Vol. 2]] |
 | Graphic Novel | [[Thrawn - The Manga, Vol. 2\|*Thrawn: The Manga*, Vol. 2]] |
@@ -131,29 +131,32 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 
 | Date | Type | Title |
 | --- | --- | --- |
-| 2026-12-04 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — TX-225 GAVw Occupier Tank Unit Expansion |
-| 2026-12-04 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — [[Black Sun Enforcers Unit Expansion]] |
-| 2026-12-04 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — [[LAAT - le Patrol Transport Unit Expansion\|LAAT/le Patrol Transport Unit Expansion]] |
-| 2026-12-04 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — Imperial Mudtroopers Unit Expansion |
-| 2026-12-04 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — Wet Weather Stormtroopers Unit Expansion |
-| 2026-12-11 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — Maul & Sith Probe Droids Unit Expansion |
-| 2026-12-18 | Reference Work | *Star Wars - Das offizielle Magazin* 124 |
+| 2026-12-31 | Unknown | *LEGO Star Wars* 146 |
 | 2026-XX-XX | Miniatures | *[[Star Wars - Shatterpoint\|Star Wars: Shatterpoint]]* — The Negotiations Will Be Short Squad Pack |
-| 2027-03-23 | Audiobook | *Ahsoka: A Novelization of Season One* audiobook |
+| 2027-01-08 | Series | *Star Wars: The Droids You're Looking For* |
+| 2027-01-08 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — B1 Battle Droids Upgrades Expansion |
+| 2027-01-29 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — [[BARC Speeder Unit Expansion]] |
+| 2027-02-05 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — T-65 X-Wing Fighter Unit Expansion |
+| 2027-02-05 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — TIE/LN Fighter Unit Expansion |
+| 2027-02-05 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — V-Wing Fighter Unit Expansion |
 | 2027-03-30 | Collection | *Star Wars Wookiee Cookies Cookbook: The Complete Collection* |
 | 2027-04-06 | Reference Work | *Star Wars Stickers* |
 | 2027-04-06 | Unknown | *LEGO Star Wars: The Epic Duel* |
 | 2027-05-04 | Reference Work | *Star Wars: Galactic Adventures* |
+| 2027-05-04 | Reference Work | *Star Wars: ART2-D2* |
 | 2027-05-25 | Reference Work | *Pop-up Peekaboo! Star Wars Grogu* |
+| 2027-05-XX | Card Set | [[Star Wars - Unlimited\|*Star Wars*: Unlimited]] — *System Overload* |
 | 2027-07-06 | Unknown | *Star Wars: A New Hope* Step Into Reading book |
 | 2027-07-06 | Unknown | *The Mandalorian: This Is the Crochet Way* |
-| 2027-08-10 | Audiobook | *Reign of the Empire: From the Ashes* audiobook |
 | 2027-08-24 | Unknown | *LEGO Star Wars 5-Minute Stories* |
 | 2027-08-24 | Reference Work | *Star Wars: Darth Vader's Destiny: Squishy Sound Book* |
+| 2027-08-XX | Card Set | [[Star Wars - Unlimited\|*Star Wars*: Unlimited]] — *Icons 2028 Edition* |
 | 2027-09-21 | Reference Work | *Star Wars: Celebrating 50 Years of A Galaxy Far, Far Away....* |
+| 2027-10-XX | Card Set | [[Star Wars - Unlimited\|*Star Wars*: Unlimited]] — *Galaxy at War* |
 | 2027-XX-XX | Miniatures | *[[Star Wars - Shatterpoint\|Star Wars: Shatterpoint]]* — I Will Finish What You Started Squad Pack |
 | 2027-XX-XX | Miniatures | *[[Star Wars - Shatterpoint\|Star Wars: Shatterpoint]]* — On My Command Squad Pack |
 | 2027-XX-XX | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — T-65 X-wing Fighter Unit Expansion |
+| 2028-02-22 | Audiobook | *Reign of the Empire: From the Ashes* audiobook |
 
 ## See also
 

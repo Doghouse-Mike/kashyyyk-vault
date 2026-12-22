@@ -1,8 +1,8 @@
 ---
 title: "Kite (creature)"
 source: "https://starwars.fandom.com/wiki/Kite_(creature)"
-revision: 15333697
-archived: 2026-12-02
+revision: 15892553
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Alderaan]]"
@@ -32,9 +32,10 @@ Kites were mentioned in "[[Core Worlds, Colonies, the Inner Rim and Expansion Re
 ## Sources
 
 - "[[Core Worlds, Colonies, the Inner Rim and Expansion Region]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* (First mentioned)
+- [[Star Wars - Darth Vader 15 (magazine)|*Star Wars: Darth Vader* 15]] [[Planets (department)|Planets: Alderaan]]
 
 ## Notes and references
 
 [^CoreWorlds-1]: "[[Core Worlds, Colonies, the Inner Rim and Expansion Region]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^Atlas-2]: *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]*
-[^Altaya-3]: [Encyclopédie Star Wars](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^Altaya-3]: [Encyclopédie Star Wars](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))

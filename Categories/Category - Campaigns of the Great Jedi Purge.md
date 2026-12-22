@@ -1,11 +1,27 @@
 ---
 title: "Category:Campaigns of the Great Jedi Purge"
+aliases:
+  - "Category:Campaigns of the Great Jedi Purge"
+source: "https://starwars.fandom.com/wiki/Category:Campaigns_of_the_Great_Jedi_Purge"
+revision: 15536203
+archived: 2026-12-21
+categories:
+  - "[[Category - Campaigns by conflict]]"
+  - "[[Category - Campaigns during the Imperial Era]]"
+  - "[[Category - Campaigns during the Imperial Period]]"
+  - "[[Category - Great Jedi Purge]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for military campaigns of the [[Great Jedi Purge]].
 
-# Campaigns of the Great Jedi Purge
+> For battles, see [[Category - Battles of the Great Jedi Purge|Category:Battles of the Great Jedi Purge]].
+>
+> For missions, see [[Category - Missions of the Great Jedi Purge|Category:Missions of the Great Jedi Purge]].
+>
+> For events that were related to the conflict, but not specifically military operations, see [[Category - Events of the Great Jedi Purge|Category:Events of the Great Jedi Purge]].
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

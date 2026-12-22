@@ -1,15 +1,26 @@
 ---
 title: "Category:Bureaucratic and government organizations"
+aliases:
+  - "Category:Bureaucratic and government organizations"
+source: "https://starwars.fandom.com/wiki/Category:Bureaucratic_and_government_organizations"
+revision: 14554172
+archived: 2026-12-21
+categories:
+  - "[[Category - Organizations by type]]"
+  - "[[Category - Politics]]"
+  - "[[Category - Social institutions]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Bureaucratic and government organizations
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%98%E1%83%A3%E1%83%A0%E1%83%9D%E1%83%99%E1%83%A0%E1%83%90%E1%83%A2%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%93%E1%83%90_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%97%E1%83%90%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%9D_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:B%C3%BCrokratik_ve_h%C3%BCk%C3%BBmet_organizasyonlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (93)
+## Pages in this category (99)
 
 - [[Ahch-To Conservation Society]]
 - [[Algarian Bureau of Planetary Information and Tourism]]
@@ -27,6 +38,12 @@ tags:
 - [[Bureau of Patriotic Defense]]
 - [[Bureau of Tourism]]
 - [[Caarimon Ministry of Conservation]]
+- [[Category - Algarian Bureaucracy organizations|Category:Algarian Bureaucracy organizations]]
+- [[Category - Government economic institutions|Category:Government economic institutions]]
+- [[Category - Land & Sky Corporation|Category:Land & Sky Corporation]]
+- [[Category - Nihil ministries|Category:Nihil ministries]]
+- [[Category - Spaceport and traffic control organizations|Category:Spaceport and traffic control organizations]]
+- [[Category - Tourism organizations|Category:Tourism organizations]]
 - [[Central Committee of Grand Moffs]]
 - [[Clan Assembly (Xorrn)]]
 - [[Commander's Court]]

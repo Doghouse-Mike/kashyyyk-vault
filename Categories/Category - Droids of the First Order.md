@@ -1,11 +1,18 @@
 ---
 title: "Category:Droids of the First Order"
+aliases:
+  - "Category:Droids of the First Order"
+source: "https://starwars.fandom.com/wiki/Category:Droids_of_the_First_Order"
+revision: 14131270
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by affiliation]]"
+  - "[[Category - First Order individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droids of the First Order
+Droids that work for the [[First Order]] in an official capacity.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

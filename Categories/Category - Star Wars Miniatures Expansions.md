@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Miniatures Expansions"
+aliases:
+  - "Category:Star Wars Miniatures Expansions"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Miniatures_Expansions"
+revision: 4997723
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Miniatures]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Miniatures Expansions
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

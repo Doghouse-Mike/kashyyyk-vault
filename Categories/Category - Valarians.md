@@ -1,11 +1,20 @@
 ---
 title: "Category:Valarians"
+aliases:
+  - "Category:Valarians"
+source: "https://starwars.fandom.com/wiki/Category:Valarians"
+revision: 12316931
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals by faction]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Valarian Syndicate]].
 
-# Valarians
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Valarianlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

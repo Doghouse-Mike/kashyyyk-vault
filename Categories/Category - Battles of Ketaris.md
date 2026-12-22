@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Ketaris"
+aliases:
+  - "Category:Battles of Ketaris"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Ketaris"
+revision: 12345547
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Oplovis sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Ketaris
+Battles, missions, conflicts, etc. on or around [[Ketaris - Legends|Ketaris]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

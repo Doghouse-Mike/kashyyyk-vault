@@ -1,11 +1,19 @@
 ---
 title: "Category:Organizations of Bakura"
+aliases:
+  - "Category:Organizations of Bakura"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Bakura"
+revision: 14943915
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Bakura]]"
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Wild Space organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Bakura
+This category is for organizations of [[Bakura]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

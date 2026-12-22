@@ -4,8 +4,8 @@ aliases:
   - "Rogue-class Porax-38 starfighter/Legends"
   - "Rogue-class starfighter/Legends"
 source: "https://starwars.fandom.com/wiki/Rogue-class_Porax-38_starfighter/Legends"
-revision: 15791068
-archived: 2026-12-03
+revision: 15902414
+archived: 2026-12-21
 categories:
   - "[[Category - Baktoid Armor Workshop products]]"
   - "[[Category - Legends articles]]"
@@ -100,8 +100,7 @@ Although the starfighter seen in the *[[Star Wars - The Clone Wars|Star Wars: Th
 - [[Star Wars - The Clone Wars (toy line)|*Star Wars: The Clone Wars* toy line]] (Pack: [MagnaGuard Fighter](https://www.rebelscum.com/TCWvehMagnaguard.asp))  ([backup link](https://web.archive.org/web/20170829123817/https://www.rebelscum.com/TCWvehMagnaguard.asp))
 - [[Star Wars - The Official Starships & Vehicles Collection 47|*Star Wars: The Official Starships & Vehicles Collection* 47]] [[Starship & Vehicle Directory|Starship & Vehicle Directory: The Utapauan *Rogue*-class Porax-38 Starfighter]] (First identified as *Rogue*-class Porax-38 starfighter)
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
-
-   [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
+- [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 
 ## Notes and references
 
@@ -116,4 +115,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Rogue-class_Starfighter)
 
 - Related categories:
-- Porax-38 starfighters
+- [[Category - Porax-38 starfighters|Porax-38 starfighters]]

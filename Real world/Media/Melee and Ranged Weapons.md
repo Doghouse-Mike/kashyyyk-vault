@@ -1,8 +1,8 @@
 ---
 title: "Melee and Ranged Weapons"
 source: "https://starwars.fandom.com/wiki/Melee_and_Ranged_Weapons"
-revision: 15457667
-archived: 2026-12-02
+revision: 15900989
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -17,12 +17,12 @@ tags:
 > | | |
 > |---|---|
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[June 15]], [[2021]][^De-Agostini-1] |
 > | **General information** | |
 > | Series | [[Star Wars Encyclopedia (series)\|*Star Wars Encyclopedia*]] |
 
-"**Melee and Ranged Weapons**" is a volume in the [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]] series of reference books published by [[De Agostini]]. It was published on [[June 15]], [[2021]].[^De-Agostini-1]
+"**Melee and Ranged Weapons**" is a volume in the [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]] series of reference books published by [[DeAgostini|De Agostini]]. It was published on [[June 15]], [[2021]].[^De-Agostini-1]
 
 ## Publisher's summary
 
@@ -89,7 +89,7 @@ Droid models
 
 Events
 
-| - [[Clone Wars]]   - [[Battle of Rugosa]]   - [[Defense of Rishi Station]] - [[Imperial Era]]   - [[Battle of Endor]]   - [[Battle of Yavin]] (Indirect mention only)   - [[Job on Kullgroon]]   - [[Proclamation of the New Order]] (Indirect mention only)   - [[Raid on the Orinda fuel depot]] (Indirect mention only)   - [[Showdown on Savareen]]   - [[Skirmish in the Garel City Spaceport]] - [[Plot to assassinate Senator Amidala]] - [[War on Quarzite]]   - [[Safe cargo objective]] (Indirect mention only) |
+| - [[Clone Wars]]   - [[Battle of Rugosa]]   - [[Defense of Rishi Station]] - [[Imperial Era]]   - [[Battle of Endor]]   - [[Battle of Yavin]] (Indirect mention only)   - [[Job on Kullgroon]]   - [[Proclamation of the New Order]] (Indirect mention only)   - [[Raid on the Orinda fuel depot]] (Indirect mention only)   - [[Showdown on Savareen]]   - [[Skirmish in the Garel City Spaceport]] - [[Plot to assassinate Senator Amidala]] - [[War on Quarzite]]   - [[Job on Quarzite]] (Indirect mention only) |
 | --- |
 
 Locations
@@ -124,11 +124,11 @@ Miscellanea
 
 ## Notes and references
 
-[^De-Agostini-1]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+[^De-Agostini-1]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[DeAgostini|De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 
 ## External links
 
-- [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+- [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[DeAgostini|De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 
 \
 

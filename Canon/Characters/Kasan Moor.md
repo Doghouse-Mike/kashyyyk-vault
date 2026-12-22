@@ -1,8 +1,10 @@
 ---
 title: "Kasan Moor"
+aliases:
+  - "Kasan"
 source: "https://starwars.fandom.com/wiki/Kasan_Moor"
-revision: 15829466
-archived: 2026-12-02
+revision: 15888237
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaanians]]"
   - "[[Category - Canon articles]]"
@@ -29,7 +31,7 @@ tags:
 > | Species | [[Human]][^Human-2] ([[Alderaanian]])[^StarPilots-1] |
 > | Pronouns | She/her[^StarPilots-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Galactic Empire]][^StarPilots-1]<br>• [[128th Fighter Group]][^StarPilots-1]<br>• [[Alliance to Restore the Republic]][^StarPilots-1]<br>• [[Rebel Alliance Starfighter Corps]][^StarPilots-1] |
+> | Affiliation(s) | • [[Galactic Empire]][^StarPilots-1]<br>• [[128th Fighter Group]][^StarPilots-1]<br>• [[Alliance to Restore the Republic]][^StarPilots-1]<br>• [[Rebel Alliance Starfighter Corps]][^StarPilots-1]<br>• [[New Republic]][^SW-9-3]<br>• [[New Republic Defense Fleet Starfighter Corps]][^SW-9-3] |
 
 > "*Was it just Alderaan's destruction that made you decide to defect?*"\
 > "*I really struggled in the days after that. Everyone I had ever loved, everything I had ever known was… gone. And that was incredibly painful. But not as painful as dealing with the fact that I'd already known what the Empire was. Many of us did, deep down, I think. I told myself I was helping to keep peace and order. It was an easy justification. But I knew.*"
@@ -41,9 +43,9 @@ tags:
 
 Grappling with both grief and the knowledge of who it was she served, Moor sought a way out while coming to despise the [[Imperial military uniforms|uniform]] she wore, but had very limited options. When the [[Alliance to Restore the Republic]] shot Moor down at [[Gerrard V]] during the [[Galactic Civil War]], she considered herself lucky and defected to their cause. The [[Alderaanian]] encountered great differences between Imperial service and life in the rebellion, noting how much more alive and colorful the rebels were compared to the monotone and often boring Imperial routine. She flew alongside rebel heroes like the [[Rebel pilot|pilot]] [[Wedge Antilles]] and famed [[Starship|starships]] like the *[[Millennium Falcon]]*, a [[YT-1300 light freighter]] that she particularly admired.
 
-Moor survived the [[Battle of Jakku|end]] of the war in [[5 ABY]] when the [[New Republic]] defeated the Empire. Afterwards, she met up with other surviving members of the 128th Fighter Group on one occasion and was pleased that some of those she had flown with were still alive. Shortly after the war, the [[Historian|historian]] [[Arhul Hextrophon]] interviewed Moor as part of preparation for the [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] exhibition at the [[Museum for Galactic Conflict]]. The pair discussed life as an Imperial [[Pilot|pilot]], the impact that Alderaan's destruction had on Moore, and the differences between service to the two sides Moor had flown for. Hextrophon also asked about post-war Imperial reunions like the one Moor had attended, but she was unwilling to share much on the topic beyond the fact that her former comrades were not doing anything stupid or dangerous.
+Moor survived the [[Battle of Jakku|end]] of the war in [[5 ABY]] when the [[New Republic]] defeated the Empire. Afterwards, she met up with other surviving members of the 128th Fighter Group on one occasion and was pleased that some of those she had flown with were still alive. Shortly after the war, the [[Historian|historian]] [[Arhul Hextrophon]] interviewed Moor as part of preparation for the [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] exhibition at the [[Museum for Galactic Conflict]]. The pair discussed life as an Imperial pilot, the impact that Alderaan's destruction had on Moore, and the differences between service to the two sides Moor had flown for. Hextrophon also asked about post-war Imperial reunions like the one Moor had attended, but she was unwilling to share much on the topic beyond the fact that her former comrades were not doing anything stupid or dangerous.
 
-Shortly after the [[Battle of Exegol]] in [[35 ABY]], Antilles released a [[Book|book]] titled [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]] and used parts of Moor's interview for the exhibition, which had ultimately not taken place. Antilles said he had been fortunate to fly alongside Moor and spoke highly of her, claiming that her clear desperation to escape the Empire even at great personal risk had made it easier for her fellow rebels to accept her as one of them.
+Around [[6 ABY]], Moor was part of the [[New Republic Defense Fleet Starfighter Corps]] and joined a [[Fleet|fleet]] that traveled to the [[Nagi system]] to aid New Republic personnel trapped on the planet [[Nagi]] during a [[Battle of Nagi|battle]] between the [[Fenril Consortium]] and [[Nagai rebellion]]. After the [[Fenril Consortium fleet]] [[Self-destruct mechanism|self-destructed]], the New Republic fleet prevented the debris from devastating the surface of Nagi and then helped the Nagai rebuild. Shortly after the [[Battle of Exegol]] in [[35 ABY]], Antilles released a [[Book|book]] titled [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]] and used parts of Moor's interview for the exhibition, which had ultimately not taken place. Antilles said he had been fortunate to fly alongside Moor and spoke highly of her, claiming that her clear desperation to escape the Empire even at great personal risk had made it easier for her fellow rebels to accept her as one of them.
 
 ## Biography
 
@@ -76,7 +78,7 @@ Due to the prestige of the 128th Fighter Group, they ranked higher in the Starfi
 
 The destruction of her homeworld convinced Moor that she had to abandon the Empire.
 
-In [[1 BBY]],[^Timelines-3] the Empire used its [[DS-1 Orbital Battle Station|Death Star]] [[Superweapon|superweapon]] to destroy Alderaan as part of the [[Galactic Civil War]] against the [[Alliance to Restore the Republic]], killing everyone that Moor had ever loved and obliterating everywhere she had ever known. In the [[Standard day|days]] after the tragedy, she struggled not only with the overwhelming loss, but even more so with the fact that deep down she had already known that the regime she served was capable of such evil. Although she knew she had to escape the Empire and abandon the [[Imperial military uniforms|uniform]] she now despised, Moor felt directionless and had very limited options. She continued to fly for the Empire while desperately trying to hide her resentment for it.[^StarPilots-1]
+In [[1 BBY]],[^Timelines-4] the Empire used its [[DS-1 Orbital Battle Station|Death Star]] [[Superweapon|superweapon]] to destroy Alderaan as part of the [[Galactic Civil War]] against the [[Alliance to Restore the Republic]], killing everyone that Moor had ever loved and obliterating everywhere she had ever known. In the [[Standard day|days]] after the tragedy, she struggled not only with the overwhelming loss, but even more so with the fact that deep down she had already known that the regime she served was capable of such evil. Although she knew she had to escape the Empire and abandon the [[Imperial military uniforms|uniform]] she now despised, Moor felt directionless and had very limited options. She continued to fly for the Empire while desperately trying to hide her resentment for it.[^StarPilots-1]
 
 ### Defection
 
@@ -94,7 +96,7 @@ Like many rebel pilots, Kasan Moor was smitten with the *Millennium Falcon*.
 
 Moor was shot down at [[Gerrard V]] by the Rebel Alliance and captured, finally finding a chance to defect and abandon the Empire that had destroyed her home. After her defection, Moor had to adjust to the many differences between the Empire and the Alliance, noting how much more open the [[Rebel pilot|rebel pilots]] were about who was sleeping with one another and also having to work alongside [[Droid|droids]] for the first [[Time|time]] without just seeing them as tools, including flying with [[Astromech droid|astromech droids]]. It took her some time to get to grips with all of the different types of [[Starfighter|starfighters]] used by the [[Rebel Alliance Starfighter Corps]].[^StarPilots-1]
 
-She flew alongside noted rebel pilots such as fellow Imperial defector [[Wedge Antilles]] and the former [[Smuggler|smuggler]] [[Han Solo]], who piloted the renowned [[YT-1300 light freighter]] known as the *[[Millennium Falcon]]*. When the [[Ace|ace]] Imperial pilot [[Soontir Fel]] was shot down and captured by the Alliance, choosing [[Prisoner|imprisonment]] rather than defection, Moor felt the huge boost in moral that it had among the Alliance's forces. Moor survived the war, which ended when the [[New Republic]], successor state to the Rebel Alliance, defeated the Empire at a [[Battle of Jakku|battle]] on the planet [[Jakku]][^StarPilots-1] in [[5 ABY]].[^Timelines-3] Afterwards, she on one occasion met up briefly with other surviving members of the 128th and, although the unit had seen a large amount of turnover after her defection, she was pleased to see a few of those she had flown with had survived. Although she did not maintain friendships with any of them, she kept tabs on them enough to know they were likely meeting up without her and that they were not doing anything dangerous or stupid enough to need reporting to the New Republic.[^StarPilots-1]
+She flew alongside noted rebel pilots such as fellow Imperial defector [[Wedge Antilles]] and the former [[Smuggler|smuggler]] [[Han Solo]], who piloted the renowned [[YT-1300 light freighter]] known as the *[[Millennium Falcon]]*. When the [[Ace|ace]] Imperial pilot [[Soontir Fel]] was shot down and captured by the Alliance, choosing [[Prisoner|imprisonment]] rather than defection, Moor felt the huge boost in moral that it had among the Alliance's forces. Moor survived the war, which ended when the [[New Republic]], successor state to the Rebel Alliance, defeated the Empire at a [[Battle of Jakku|battle]] on the planet [[Jakku]][^StarPilots-1] in [[5 ABY]].[^Timelines-4] Afterwards, she on one occasion met up briefly with other surviving members of the 128th and, although the unit had seen a large amount of turnover after her defection, she was pleased to see a few of those she had flown with had survived. Although she did not maintain friendships with any of them, she kept tabs on them enough to know they were likely meeting up without her and that they were not doing anything dangerous or stupid enough to need reporting to the New Republic.[^StarPilots-1]
 
 ### The interview
 
@@ -126,6 +128,28 @@ Arhul Hextrophon tried to get Kasan Moor to talk about Imperial reunions after t
 
 When Hextrophon asked about post-war meet ups between Imperials—something he had not gotten any of the Imperial pilots he interviewed to talk about at all—Moor confirmed that she had met up with the other 128th survivors but was not comfortable sharing more information about any subsequent meet ups the rest of the group might have had, assuring Hextrophon that she would have reported them if they were doing anything stupid or dangerous. After the interview, Hextrophon made notes saying that Moor was not the only pilot to talk about the *Falcon* with such reverence and also predicting that his fellow interviewer [[Lasen Jorpal]], a New Republic [[New Republic Senate|senatorial]] [[Aide|aide]], would not be pleased by her discussion of stimulant and spice use in the Empire.[^StarPilots-1]
 
+### Nagi deployment
+
+> **Kith Alaytia**: "*Remember, folks, we're on a* peacekeeping mission*—only fire if fired upon. Leia's orders.*"
+>
+> **Preeti Delmin**: "*Heard,* Kith*, but they've got Rynn down there—and I'm not making any promises.* Yeager*,* Kasan*—cover the port flank.*"
+>
+> **Jarek Yeager**: "*Roger that,* Preeti*—good to be flying with you all again.*"
+>
+> ―Kith Alaytia, Preeti Delmin, and Jarek Yeager arrive above Nagi[^SW-9-3]
+>
+
+![A fleet of New Republic vessels in the Nagi system including nine X-wing starfighters with red markings.|300](https://static.wikia.nocookie.net/starwars/images/c/c1/NewRepublic-Fleet-2025StarWars9.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> A fleet of New Republic vessels in the Nagi system including nine X-wing starfighters with red markings.
+
+Kasan Moor was part of the New Republic forces who took part in the Battle of Nagi.
+
+Around [[6 ABY]],[^Date-5] Moor was serving as a pilot in the [[New Republic Defense Fleet Starfighter Corps]] and was among the forces scrambled to travel to the planet [[Nagi]] in the [[Nagi system]] on a [[Battle of Nagi|peacekeeping mission]]. A [[Nagai rebellion|rebellion]] by the native [[Nagai]] [[Species|species]] against the [[Fenril Consortium]] who controlled the world was taking place and the New Republic [[Agent|agents]] Solo, [[Luke Skywalker]], [[Rynn Zenat]], and [[Bastion (agent)|Bastion]], had become trapped on Nagi while aiding the rebels. Moor flew in an [[X-wing starfighter]] alongside fellow New Republic pilots [[Kith Alaytia]], [[Preeti Delmin]], and [[Jarek Yeager]], arriving as part of a New Republic [[Fleet|fleet]] that surrounded the [[Fenril Consortium fleet]] [[Blockade|blockading]] Nagi on all sides. Alaytia reminded Moor and the others over comms to only fire if fired upon, orders that had come directly from [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]], which Delmin acknowledged before ordering Moor and Jarek to cover the port flank.[^SW-9-3]
+
+Acting as a New Republic special envoy, Alaytia then broadcast a message to the Fenril Consortium fleet informing them that their leadership had been killed in the fighting below and that they were to cease all acts of terror and aggression immediately. The envoy stated that although the New Republic did not seek war with the consortium, it would protect all its members, which now included Nagi and all its people. Alaytia encouraged them to stand down, but before the opposing fleet could respond, [[Reyna Oskure]]—a surviving senior consortium member on the surface—activated the [[Self-destruct mechanism|self-destruct mechanisms]] of all vessels in the Fenril Consortium fleet.[^SW-9-3] The exploding vessels tried to take down the New Republic forces with them, and the peacekeeping fleet opened fire to break up the vessels before they crashed into the surface of Nagi. They succeeded in breaking the enemy ships up into smaller debris, preventing the devastation of the world that Oskure had planned. With the fighting over, the New Republic then helped Nagi rebuild.[^SW-10-6]
+
 ### Legacy
 
 > "*Kasan Moor provided a tremendous service to the Alliance after she joined our ranks. Like many of the defectors who joined during that period, she had been driven almost to the point of desperation to escape Imperial service. This made their arrival in the Alliance easier to accept for many rebel pilots. Tempers could often become frayed between those who had seen the Empire's evil early on and fought against it and those who had actively served in the Imperial military. But when a defector was clearly so determined to fight back that they had undertaken an incredibly dangerous path to join us, it was hard to hold it against them for too long.*"
@@ -133,7 +157,7 @@ When Hextrophon asked about post-war meet ups between Imperials—something he h
 > ―Wedge Antilles, *Star Pilots: A History of Space Combat*
 >
 
-[[Data-tape|Datatapes]] containing Moor's interview and many others were sent by the [[New Republic Heritage Division]] to Antilles on the planet [[Akiva]] for him to review, as he had agreed to provide a voiceover for the exhibition. However, a couple of [[Standard week|weeks]] after he received them, funding for the exhibition was pulled and it never occurred, so he placed the tapes in storage. [[Standard decade|Decades]] later, Antilles retrieved the tapes after taking part in the [[Battle of Exegol]][^StarPilots-1] in [[35 ABY]][^Timelines-3] and used them to create the [[Book|book]] [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]] with the [[Military protocol droid|military protocol droid]] [[M-3PO (Emtrey)|M-3PO]].[^StarPilots-1]
+[[Data-tape|Datatapes]] containing Moor's interview and many others were sent by the [[New Republic Heritage Division]] to Antilles on the planet [[Akiva]] for him to review, as he had agreed to provide a voiceover for the exhibition. However, a couple of [[Standard week|weeks]] after he received them, funding for the exhibition was pulled and it never occurred, so he placed the tapes in storage. [[Standard decade|Decades]] later, Antilles retrieved the tapes after taking part in the [[Battle of Exegol]][^StarPilots-1] in [[35 ABY]][^Timelines-4] and used them to create the [[Book|book]] [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]] with the [[Military protocol droid|military protocol droid]] [[M-3PO (Emtrey)|M-3PO]].[^StarPilots-1]
 
 ![Wedge Antilles in an orange flight suit and white flak vest, but no helmet, revealing his serious expresion and neat brown hair.|250](https://static.wikia.nocookie.net/starwars/images/0/04/Captain_Wedge_Antilles.jpg/revision/latest/scale-to-width-down/800)
 
@@ -208,16 +232,25 @@ Moor was a skilled enough starfighter pilot to fly and command in one of the mor
 
 ## Behind the scenes
 
-In the current *[[Star Wars]]* [[Canon|canon]], Kasan Moor was mentioned in the [[2026]] reference book *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*, which was written by Dr. [[Chris Kempshall]].[^StarPilots-1] The [[Kasan Moor - Legends|character]] originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where she first appeared in the [[1998]] [[Factor 5]] [[Star Wars video games|video game]] [[Star Wars - Rogue Squadron (video game)|*Star Wars: Rogue Squadron*]], voiced by [[Olivia Hussey]].[^RS-4] According to game designer and writer [[Ryan Kaufman (real person)|Ryan Kaufman]], Moor was named after the radio station [KSAN](https://en.wikipedia.org/wiki/KSAN_(FM%29).[^Blog-RyanKaufman-8-5]
+In the current *[[Star Wars]]* [[Canon|canon]], Kasan Moor first appeared, albeit indirectly within a starfighter, in the [[Star Wars (2025) 9|ninth issue]] of the [[Star Wars comic books|comic book]] flagship series [[Star Wars (2025)|*Star Wars*]],[^SW-9-3] which was written by [[Alex Segura]], illustrated by [[Ramon Rosanas]], and published by [[Marvel Comics]] on [[January 21]], [[2026]].[^Marvel-7] Although the comic only used the character's first name,[^SW-9-3] Segura confirmed it was intended to be[^BlueSky-8] the character [[Kasan Moor - Legends|Kasan Moor]] who had originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where she first appeared in the [[1998]] [[Factor 5]] [[Star Wars video games|video game]] [[Star Wars - Rogue Squadron (video game)|*Star Wars: Rogue Squadron*]], voiced by [[Olivia Hussey]].[^RS-9] According to game designer and writer [[Ryan Kaufman (real person)|Ryan Kaufman]], Moor was named after the radio station [KSAN](https://en.wikipedia.org/wiki/KSAN_(FM%29).[^Blog-RyanKaufman-8-10] Kasan's surname was then confirmed in canon by the [[2026]] reference book *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*, which was written by Dr. [[Chris Kempshall]].[^StarPilots-1]
+
+## Appearances
+
+- [[Star Wars (2025) 9|*Star Wars* (2025) 9]] (First appearance) (Indirect appearance only) (as starfighter)
 
 ## Sources
 
-- *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]* (First mentioned)
+- *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]* (First identified as Moor)
 
 ## Notes and references
 
 [^StarPilots-1]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 [^Human-2]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* states that the [[Imperial Starfighter Pilot|TIE fighter pilots]] of the [[Galactic Empire]] were all [[Human|humans]]. As *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]* establishes that Kasan Moor was a [[TIE - IN interceptor|TIE/IN interceptor]] [[Pilot|pilot]], she must therefore be human.
-[^Timelines-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
-[^RS-4]: [[Star Wars - Rogue Squadron (video game)|*Star Wars: Rogue Squadron*]]
-[^Blog-RyanKaufman-8-5]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [What's In a Name?](https://web.archive.org/web/20110916142432/https://blogs.starwars.com/RyanKaufman/8) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/8) is defunct)
+[^SW-9-3]: [[Star Wars (2025) 9|*Star Wars* (2025) 9]]
+[^Timelines-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^Date-5]: [Marvel's New Star Wars Series to Explore the New Republic Erae](https://www.ign.com/articles/marvels-new-star-wars-series-to-explore-the-new-republic-era) by Schedeen, Jessie on [*IGN*](https://en.wikipedia.org/wiki/IGN) ([[January 21]], [[2025]]) ([backup link](https://web.archive.org/web/20250121171444/https://www.ign.com/articles/marvels-new-star-wars-series-to-explore-the-new-republic-era)) states that the events of [[Star Wars (2025)|*Star Wars* (2025)]] begin around two [[Standard year|years]] after the events of [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[4 ABY]]. Therefore, the events of [[Star Wars (2025) 9|*Star Wars* (2025) 9]] must take place around [[6 ABY]].
+[^SW-10-6]: [[Star Wars (2025) 10|*Star Wars* (2025) 10]]
+[^Marvel-7]: [Star Wars (2025) #9](https://www.marvel.com/comics/issue/119558/star_wars_2025_9) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20260119084608/https://www.marvel.com/comics/issue/119558/star_wars_2025_9))
+[^BlueSky-8]: [[Alex Segura]] ([@alexsegura.com](https://bsky.app/profile/alexsegura.com)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/alexsegura.com/post/3n3kzogk2kc2z) on [[December 1]], [[2026]]): "It is!" ([backup link](https://ghostarchive.org/archive/WHhCZ)) (screenshot) (In response to: "Hi @alexsegura.com, I was wondering if you could confirm whether the New Republic pilot Kasan in Star Wars 9 was intended to be Kasan Moor from the Rogue Squadron video game or a new character. I'm currently working on the Kasan Moor Wookieepedia page so would be keen to include this if it is her.")
+[^RS-9]: [[Star Wars - Rogue Squadron (video game)|*Star Wars: Rogue Squadron*]]
+[^Blog-RyanKaufman-8-10]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [What's In a Name?](https://web.archive.org/web/20110916142432/https://blogs.starwars.com/RyanKaufman/8) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/8) is defunct)

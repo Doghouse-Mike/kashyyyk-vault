@@ -4,8 +4,8 @@ aliases:
   - "Chapter 9: Strange Allies"
   - "Strange Allies"
 source: "https://starwars.fandom.com/wiki/Chapter_9:_Strange_Allies"
-revision: 15861374
-archived: 2026-12-02
+revision: 15901620
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -76,6 +76,13 @@ The Lawsons and Jedi join the fight. Rylee manages to shoot a stormtrooper off h
 
 ### Going underground
 
+![The Inquisitor take notice of the commotion at the power station.|300](https://static.wikia.nocookie.net/starwars/images/6/60/TheyWereHere-MSL9.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Inquisitor take notice of the commotion at the power station.
+
+The Inquisitor take notice of the commotion at the power station.
+
 Meanwhile, the Inquisitors sense that the fugitives are making their escape through the Force. As the group enter the power station, Brander says that he learned about the fissure under the plant while pursuing a fugitive two years ago. Bander opens a drain cover which leads to a manhole. At Kast's prompting, Izara and Daki agree to descend into the manhole first. They are followed by the Lawsons, the Shadow Collective and Maul, who closes the covering before they continue their journey through the underground tunnels.
 
 Brander warns Two Boots that Maul and his followers may double-cross them and to stay alert. Meanwhile, Kast asks Maul what he plans to do with the elderly Master Daki. Maul tells her to have more respect for the Jedi Master and says that they need him for now. Outside the power station, stormtrooper reinforcements arrive in LAAT/i gunships while a [[Stormtrooper Commander]] surveys the burning wreckage of the AT-AC walker. Marrok and the Eleventh Brother arrive and are briefed by the commander, who tells them that they have searched through the power station but have found no sign of the fugitives.
@@ -86,9 +93,16 @@ After arguing with Spybot, the Lawsons travel across the acidic lake on the skif
 
 ### Skirmish by the lake
 
-Sensing trouble, Master Daki heads back towards the tunnels. He is joined by Maul and Izara, who asks what is going on. Daki warns them that something is approaching. The three ignite their lightsabers and prepare for a stand. Shortly later, Marrok and the Eleventh Brother exit the tunnels and charge at the Jedi and Maul. While the Force users fight, Kast and the other Shadow Collective members including Icarus raise their blasters as stormtroopers advance towards the pier. The Lawsons, Two Boots and Vario exchange fire with the stormtroopers, who set up position on the other side of the acidic lake.
+Sensing trouble, Master Daki heads back towards the tunnels. He is joined by Maul and Izara, who asks what is going on. Daki warns them that something is approaching. The three ignite their lightsabers and prepare for a stand. Shortly after, Marrok and the Eleventh Brother exit the tunnels and charge at the Jedi and Maul. While the Force users fight, Kast and the other Shadow Collective members including Icarus raise their blasters as stormtroopers advance towards the pier. The Lawsons, Two Boots and Vario exchange fire with the stormtroopers, who set up position on the other side of the acidic lake.
 
 Following a gun exchange, Maul orders Kast to cross the acidic lake on the skiff. She and another Mandalorian depart on the skiff while another Mandalorian mercenary is hit by blaster bolts and falls beside the lake. Kast and the Mandalorian's skiff is hit but they are able to continue. The Lawsons, Vario and Two Boots provide covering fire for them. On the other side, Maul continues fighting against Marrok. He warns the [[Inquisitor]] that he is merely a disposable pawn of [[Darth Sidious]], whom the [[Sith Lord]] will discard once he has served his usefulness. Marrok kicks him but Maul continues fighting.
+
+![Eeko-Dio Daki grabs the Eleventh Brother's lightsaber during their duel.|300](https://static.wikia.nocookie.net/starwars/images/4/48/LetGoOfMyLightsaber-MSL9.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Eeko-Dio Daki grabs the Eleventh Brother's lightsaber during their duel.
+
+Eeko-Dio Daki grabs the Eleventh Brother's lightsaber during their duel.
 
 Spybot attempts to intervene but Marrok hurls [[Marrok's lightsaber|his lightsaber]] at the droid, slicing through his chassis. Spybot calls for his master before disintegrating and falling into the acidic lake. Maul continues fighting with Marrok while the two Jedi fight with the Eleventh Brother. With most of the others having made it across to the lake, Master Daki tells his Padawan to join the others. Izara [[Force jump|Force jumps]] over a skiff and jumps onto the pier on the other side of the lake. She uses the Force to levitate the remaining skiff.
 
@@ -141,7 +155,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix's star system]]       - [[Janix]]         - [[Janix city]]           - [[Armistice Fountain]] (First appearance)           - [[Janix power station]] (First appearance)           - [[Nico Deemis' headquarters]]           - [[The Mark and Claim]] (Indirect mention only) |
+| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix star system]]       - [[Janix]]         - [[Janix city]]           - [[Armistice Fountain]] (First appearance)           - [[Janix power station]] (First appearance)           - [[Nico Deemis' headquarters]]           - [[The Mark and Claim]] (Indirect mention only) |
 | --- |
 
 Organizations and titles
@@ -161,12 +175,12 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[Darth Vader's armor]]   - [[Helmet]]   - [[Mandalorian armor]]   - [[Stormtrooper armor]]     - [[TK stormtrooper armor]] - [[Blaster]]   - [[Blaster pistol]]     - [[WESTAR line]]       - [[WESTAR-35 blaster pistol]]   - [[Blaster rifle]]     - [[Blaster carbine]]       - [[DC-15A blaster carbine]] - [[Comlink]] - [[Cybernetics]] - [[Datapad]] - [[Droid]] - [[Glowrod]] - [[Hologram]] - [[Holoprojector]] - [[Knife]] - [[Laser]] - [[Lightsaber]]   - [[Darth Maul's double-bladed lightsaber]]   - [[Devon Izara's lightsaber]]   - [[Eeko-Dio Daki's lightsaber]]   - [[Eleventh Brother's lightsaber]]   - [[Marrok's lightsaber]] - [[Shield (physical armor)\|Shield]] (statue only) - [[Spear]] (statue only) - [[Stun]] - [[Vambrace]]   - [[Mandalorian vambrace]] |
+| - [[Armor]]   - [[Darth Vader's armor]]   - [[Helmet]]   - [[Mandalorian armor]]   - [[Stormtrooper armor]]     - [[TK stormtrooper armor]] - [[Comlink]] - [[Cybernetics]] - [[Datapad]] - [[Droid]] - [[Glowrod]] - [[Hologram]] - [[Holoprojector]] - [[Knife]] - [[Laser]] - [[Shield (physical armor)\|Shield]] (statue only) - [[Spear]] (statue only) - [[Stun]] - [[Vambrace]]   - [[Mandalorian vambrace]] - [[Weapon]]   - [[Blaster]]     - [[Blaster pistol]]       - [[WESTAR line]]         - [[WESTAR-35 blaster pistol]]     - [[Blaster rifle]]       - [[Blaster carbine]]         - [[DC-15A blaster carbine]]   - [[Lightsaber]]     - [[Double-bladed lightsaber]]       - [[Darth Maul's double-bladed lightsaber]]       - [[Double-bladed spinning lightsaber]]         - [[Eleventh Brother's lightsaber]]         - [[Marrok's lightsaber]]     - [[Devon Izara's lightsaber]]     - [[Eeko-Dio Daki's lightsaber]] |
 | --- |
 
 Miscellanea
 
-| - [[Acid]] - [[Atmosphere]] - [[Beskar]] - [[Cave]] - [[Casino]] (Mentioned only) - [[City]]   - [[Capital]] - [[Clothing]]   - [[Boot]]   - [[Cloak]]   - [[Glove]]   - [[Holster]]   - [[Jacket]] - [[Death]] - [[Dream]] - [[Durasteel]] - [[Ear]] - [[Eye]] - [[The Force]]   - [[Force power]]     - [[Force jump]]     - [[Telekinesis]]       - [[Force push]]   - [[Force vision]]   - [[Force-sensitive]] - [[Gender]] - [[Hair]] - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]] - [[Lekku]] - [[Lightsaber combat]]   - [[Lightsaber duel]] - [[Limb]] - [[Map]]   - [[Holomap]] - [[Mouth]] - [[Nose]] - [[Planet]] - [[Plasma]] - [[Plasteel]] - [[Plastoid]] - [[Sleep]] - [[Squad]] - [[Time]]   - [[Standard day]] - [[Tattoo]] - [[Tooth]] - [[Trooper]] |
+| - [[Acid]] - [[Atmosphere]] - [[Beskar]] - [[Cave]] - [[Casino]] (Mentioned only) - [[City]]   - [[Capital]] - [[Clothing]]   - [[Belt]]     - [[Utility belt]]   - [[Boot]]   - [[Cloak]]   - [[Glove]]   - [[Holster]]   - [[Jacket]] - [[Death]] - [[Dream]] - [[Durasteel]] - [[Ear]] - [[Eye]] - [[The Force]]   - [[Force power]]     - [[Force jump]]     - [[Telekinesis]]       - [[Force push]]   - [[Force vision]]   - [[Force-sensitive]] - [[Gender]] - [[Hair]] - [[Imperial crest]] - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]] - [[Lekku]] - [[Lightsaber combat]]   - [[Lightsaber duel]] - [[Limb]] - [[Map]]   - [[Holomap]] - [[Mouth]] - [[Nose]] - [[Planet]] - [[Plasma]] - [[Plasteel]] - [[Plastoid]] - [[Sleep]] - [[Squad]] - [[Time]]   - [[Standard day]] - [[Tattoo]] - [[Tooth]] - [[Trooper]] |
 | --- |
 
 ## Sources

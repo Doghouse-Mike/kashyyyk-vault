@@ -1,11 +1,17 @@
 ---
 title: "Category:Bear Clan"
+aliases:
+  - "Category:Bear Clan"
+source: "https://starwars.fandom.com/wiki/Category:Bear_Clan"
+revision: 8632876
+archived: 2026-12-21
+categories:
+  - "[[Category - Jedi clans]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bear Clan
+This category is for the members of the [[Bear Clan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

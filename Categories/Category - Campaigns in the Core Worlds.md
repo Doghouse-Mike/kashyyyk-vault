@@ -1,11 +1,18 @@
 ---
 title: "Category:Campaigns in the Core Worlds"
+aliases:
+  - "Category:Campaigns in the Core Worlds"
+source: "https://starwars.fandom.com/wiki/Category:Campaigns_in_the_Core_Worlds"
+revision: 15527947
+archived: 2026-12-21
+categories:
+  - "[[Category - Campaigns by location]]"
+  - "[[Category - Conflicts of the Core Worlds]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Campaigns in the Core Worlds
+This category is for military campaigns that took place in the [[Core Worlds]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

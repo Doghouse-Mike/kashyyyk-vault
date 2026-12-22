@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Hapes"
+aliases:
+  - "Category:Battles of Hapes"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Hapes"
+revision: 13074891
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Hapes system]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Hapes
+Battles, missions, conflicts, etc. on or around [[Hapes - Legends|Hapes]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

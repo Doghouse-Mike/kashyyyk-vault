@@ -1,11 +1,15 @@
 ---
 title: "Category:Techstaffs"
+aliases:
+  - "Category:Techstaffs"
+source: "https://starwars.fandom.com/wiki/Category:Techstaffs"
+revision: 15629354
+archived: 2026-12-22
+categories:
+  - "[[Category - Staffs]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Techstaffs
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Imperial Sector Fleets"
+aliases:
+  - "Category:Imperial Sector Fleets"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Sector_Fleets"
+revision: 15456268
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Navy fleets]]"
+  - "[[Category - Imperial Sector Groups]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Sector Fleets
+This category is for [[Galactic Empire|Imperial]] [[Sector fleet|sector fleets]]:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

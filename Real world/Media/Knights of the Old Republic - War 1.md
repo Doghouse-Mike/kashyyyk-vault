@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: Knights of the Old Republic: War 1"
   - "Star Wars: Knights of the Old Republic—War 1"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic:_War_1"
-revision: 14903431
-archived: 2026-12-02
+revision: 15893685
+archived: 2026-12-21
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -139,7 +139,7 @@ Miscellanea
 
 ## Notes and references
 
-[^farawaypress-1]: [Zayne Carrick returns in Knights of the Old Republic – War!](https://www.farawaypress.com/blog/2011/10/13/zayne-carrick-returns-in-knights-of-old) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200919195848/https://www.farawaypress.com/blog/2011/10/13/zayne-carrick-returns-in-knights-of-old))
+[^farawaypress-1]: [Zayne Carrick returns in Knights of the Old Republic – War!](https://www.farawaypress.com/blog/2011/10/13/zayne-carrick-returns-in-knights-of-old) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200919195848/https://www.farawaypress.com/blog/2011/10/13/zayne-carrick-returns-in-knights-of-old))
 [^Intro-2]: The date of this story is established internally in relation to the [[Battle of Yavin - Legends|Battle of Yavin]], which *[[The New Essential Chronology]]* dates to [[0 BBY - Legends|0 BBY]].
 
 ## External links

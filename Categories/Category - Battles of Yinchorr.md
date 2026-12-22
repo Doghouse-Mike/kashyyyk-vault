@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Yinchorr"
+aliases:
+  - "Category:Battles of Yinchorr"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Yinchorr"
+revision: 11607929
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Yinchorri system]]"
+  - "[[Category - Yinchorri culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Yinchorr
+Battles, missions, conflicts, etc. on or around [[Yinchorr - Legends|Yinchorr]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Darth Sidious' collection"
+aliases:
+  - "Category:Darth Sidious' collection"
+source: "https://starwars.fandom.com/wiki/Category:Darth_Sidious'_collection"
+revision: 15660443
+archived: 2026-12-21
+categories:
+  - "[[Category - Sith artifacts]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Darth Sidious' collection
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

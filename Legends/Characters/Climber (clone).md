@@ -1,8 +1,8 @@
 ---
 title: "Climber (clone)"
 source: "https://starwars.fandom.com/wiki/Climber_(clone)"
-revision: 15760944
-archived: 2026-12-02
+revision: 15905991
+archived: 2026-12-21
 categories:
   - "[[Category - Clone commandos]]"
   - "[[Category - Clone trooper captains]]"
@@ -39,7 +39,7 @@ tags:
 
 ## Biography
 
-Climber was the nickname taken by one of the [[Cloning - Legends|clones]] of the [[Mandalorian - Legends|Mandalorian]] [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]], born and trained on [[Kamino - Legends|Kamino]] to fight for the [[Grand Army of the Republic - Legends|Grand Army of the Republic]] in the [[Clone Wars - Legends|Clone Wars]]. Climber was the [[Clone Captain - Legends|Captain]] of [[Ion Team]] and served as the team's spec-zero. In command of his comrades [[Trace (clone)|Trace]], [[Ras]], and [[Ion Team's spec-one|another commando]], Climber fought alongside [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne]] at the [[Siege of Deko Neimoidia|Battle of Deko Neimoidia]]. The team later fought at [[Boz Pity - Legends|Boz Pity]] and the [[Battle of Murkhana (Clone Wars)|Battle of Murkhana]], where his life was saved when he impaled an attacking [[Mercenary - Legends|mercenary]] through the chest with a blue [[Lightsaber - Legends|lightsaber]] borrowed from Shryne.[^Rise-of-Vader-2]
+Climber was the nickname taken by one of the [[Cloning - Legends|clones]] of the [[Mandalorian - Legends|Mandalorian]] [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]], born and trained on [[Kamino - Legends|Kamino]] to fight for the [[Grand Army of the Republic - Legends|Grand Army of the Republic]] in the [[Clone Wars - Legends|Clone Wars]]. Climber was the [[Clone Captain - Legends|Captain]] of [[Ion Team]] and served as the team's spec-zero. In command of his comrades [[Trace (clone)|Trace]], [[Ras]], and [[Ion Team's spec-one|another commando]], Climber fought alongside [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne - Legends|Roan Shryne]] at the [[Siege of Deko Neimoidia|Battle of Deko Neimoidia]]. The team later fought at [[Boz Pity - Legends|Boz Pity]] and the [[Battle of Murkhana (Clone Wars)|Battle of Murkhana]], where his life was saved when he impaled an attacking [[Mercenary - Legends|mercenary]] through the chest with a blue [[Lightsaber - Legends|lightsaber]] borrowed from Shryne.[^Rise-of-Vader-2]
 
 When [[Clone Commander - Legends|Commander]] [[Salvo (clone trooper)|Salvo]] attempted to ambush and kill Shryne, [[Bol Chatak]], and her [[Padawan - Legends|Padawan]] [[Olee Starstone]] according to [[Order 66 - Legends|Order 66]], Climber prevented the ambush by detonating [[Electromagnetic pulse grenade - Legends|ECDs]], disorienting Salvo and his troops. The commandos then relieved them of their weapons, thus allowing the Jedi to escape, much to Salvo's displeasure. [[Anakin Skywalker - Legends|Darth Vader]] himself came to [[Murkhana - Legends|Murkhana]] to provide discipline. Vader reproached the team, accusing them of [[Treason - Legends|treason]]. However, Climber took responsibility for his team, and felt justified in his actions. Lord Vader did not agree with Climber's assessment and drew his lightsaber. Ion Team fell back, drawing their weapons. When Vader moved on the commandos, they opened fire. Ras and another commando were killed when their blaster fire was deflected back into their helmets, and were then cleaved from the shoulder to the hip by Vader's lightsaber. Climber and another commando escaped into a nearby tree line. Climber was struck in the leg by one of his own deflected laser bolts. Vader sent his men to pursue them, with orders to bring them back alive. Climber was later captured by Commander [[Appo - Legends|Appo's]] men.[^Rise-of-Vader-2]
 

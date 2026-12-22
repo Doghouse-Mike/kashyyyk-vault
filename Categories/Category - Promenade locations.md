@@ -1,11 +1,17 @@
 ---
 title: "Category:Promenade locations"
+aliases:
+  - "Category:Promenade locations"
+source: "https://starwars.fandom.com/wiki/Category:Promenade_locations"
+revision: 7080026
+archived: 2026-12-22
+categories:
+  - "[[Category - Nar Shaddaa locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Promenade locations
+Locations on the [[Promenade]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

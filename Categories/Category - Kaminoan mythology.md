@@ -1,11 +1,17 @@
 ---
 title: "Category:Kaminoan mythology"
+aliases:
+  - "Category:Kaminoan mythology"
+source: "https://starwars.fandom.com/wiki/Category:Kaminoan_mythology"
+revision: 11123999
+archived: 2026-12-22
+categories:
+  - "[[Category - Kaminoan culture]]"
+  - "[[Category - Mythology]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kaminoan mythology
+This category is for [[Kaminoan - Legends|Kaminoan]]-based mythology, such as that contained in "[[The Tale of the Aiwha Pod (short story)|The Tale of the Aiwha Pod]]."
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

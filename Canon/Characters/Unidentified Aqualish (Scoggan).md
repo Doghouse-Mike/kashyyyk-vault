@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish (Scoggan)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_(Scoggan)"
-revision: 14451263
-archived: 2026-12-03
+revision: 15906470
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
@@ -21,7 +21,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Aqualish]][^True-Love-1] |
 
-An **[[Aqualish]]** worked as a virus technology programmer before later becoming a scavanger on the [[Desert|desert]] [[Planet|planet]] [[Jakku]]. The Aqualish acquired the [[Tanandra Frullich]] computer program, which would later be acquired by [[Scoggan]] and [[Davjan Igo]].[^True-Love-1]
+An **Aqualish** worked as a virus technology programmer before later becoming a [[Scavenger|scavenger]] on the [[Desert|desert]] [[Planet|planet]] [[Jakku]]. The [[Aqualish]] acquired the [[Tanandra Frullich]] computer program, which would later be acquired by [[Scoggan]] and [[Davjan Igo]].[^True-Love-1]
 
 ## Appearances
 

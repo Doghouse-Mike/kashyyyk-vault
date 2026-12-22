@@ -1,8 +1,8 @@
 ---
 title: "Legacy of Vader 8"
 source: "https://starwars.fandom.com/wiki/Legacy_of_Vader_8"
-revision: 15810233
-archived: 2026-12-02
+revision: 15885707
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -143,7 +143,7 @@ Locations
 
 Organizations and titles
 
-| - [[Aide]] (Mentioned only; in the opening crawl) - [[Bodyguard]] (In flashback(s)) - [[Dark Lord of the Sith]] (Mentioned only; in the opening crawl) - [[Darth]] (Mentioned only; in the opening crawl) - [[Elder Houses]]   - [[House of Organa]] - [[First Order]]   - [[First Order military]]     - [[First Order Army]]       - [[Stormtrooper Corps (First Order)\|Stormtrooper Corps]]         - [[First Order stormtrooper]]     - [[First Order Navy]]   - [[First Order officer]]   - [[Praetorian Guard]] (In flashback(s))   - [[Supreme Leader]] - [[Hux family]] - [[Knights of Ren]]   - [[Ren]] - [[Monk]] - [[Officer]]   - [[Commander]]   - [[General]] - [[Pilot]] - [[Prior]] (First appearance) - [[Skywalker family]] - [[Solo family]] - [[Unidentified monk group]] (First appearance) - [[Warlord]] (In flashback(s)) |
+| - [[Aide]] (Mentioned only; in the opening crawl) - [[Bedat's gang]] (First mentioned) (Indirect mention only) - [[Bodyguard]] (In flashback(s)) - [[Dark Lord of the Sith]] (Mentioned only; in the opening crawl) - [[Darth]] (Mentioned only; in the opening crawl) - [[Elder Houses]]   - [[House of Organa]] - [[First Order]]   - [[First Order military]]     - [[First Order Army]]       - [[Stormtrooper Corps (First Order)\|Stormtrooper Corps]]         - [[First Order stormtrooper]]     - [[First Order Navy]]   - [[First Order officer]]   - [[Praetorian Guard]] (In flashback(s))   - [[Supreme Leader]] - [[Hux family]] - [[Knights of Ren]]   - [[Ren]] - [[Monk]] - [[Officer]]   - [[Commander]]   - [[General]] - [[Pilot]] - [[Prior]] (First appearance) - [[Skywalker family]] - [[Solo family]] - [[Unidentified monk group]] (First appearance) - [[Warlord]] (In flashback(s)) |
 | --- |
 
 Sentient species

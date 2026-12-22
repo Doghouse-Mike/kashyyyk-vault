@@ -5,8 +5,8 @@ aliases:
   - "J.K. Burtola"
   - "Jedi Child Jack"
 source: "https://starwars.fandom.com/wiki/J._K._Burtola/Legends"
-revision: 15827051
-archived: 2026-12-02
+revision: 15889977
+archived: 2026-12-21
 categories:
   - "[[Category - Bear Clan]]"
   - "[[Category - Humans]]"
@@ -88,6 +88,7 @@ Portrayed by [[Alex Knoll]] in [[Star Wars - Episode II Attack of the Clones|*At
 - [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette
 - [[The Official Star Wars Fact File 138|*The Official Star Wars Fact File* 138]] BEA 1-2: Bear Clan
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[Star Wars A–Z|Star Wars A–Z: Barc speeder–Bespin]] (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 13|*Star Wars: The Official Starships & Vehicles Collection* 13]]
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

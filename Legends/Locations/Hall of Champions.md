@@ -1,8 +1,8 @@
 ---
 title: "Hall of Champions"
 source: "https://starwars.fandom.com/wiki/Hall_of_Champions"
-revision: 15769287
-archived: 2026-12-02
+revision: 15893627
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Spacecraft locations]]"
@@ -27,4 +27,4 @@ The **Hall of Champions** was located on [[Jervo's World]], a large network of s
 
 ## External links
 
-- [*Star Wars: Knights of the Old Republic #39*](https://www.farawaypress.com/comics/swknights/swkotor39.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921063234/https://www.farawaypress.com/comics/swknights/swkotor39.html))
+- [*Star Wars: Knights of the Old Republic #39*](https://www.farawaypress.com/comics/swknights/swkotor39.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921063234/https://www.farawaypress.com/comics/swknights/swkotor39.html))

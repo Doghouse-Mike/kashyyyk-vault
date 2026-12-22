@@ -1,0 +1,31 @@
+---
+title: "Category:User ga"
+aliases:
+  - "Category:User ga"
+source: "https://starwars.fandom.com/wiki/Category:User_ga"
+revision: 12328959
+archived: 2026-12-22
+tags:
+  - fandom/starwars
+---
+This category is part of the Wookieepedia multilingual coordination project.
+
+To mark your skill in the [Irish language](https://en.wikipedia.org/wiki/Irish_language), put the following onto your user page:
+
+> {{Lang|ga|level}}
+>
+
+where "level" stands for:
+
+- **0** - This user does not understand ****Irish**** (or understands it with considerable difficulties).
+- **1** - This user is able to contribute with a basic level of ****Irish****.
+- **2** - This user is able to contribute with an intermediate level of ****Irish****.
+- **3** - This user is able to contribute with an advanced level of ****Irish****.
+- **4** - This user is able to contribute with a near-native level of ****Irish****.
+- **U** - This user understands spoken and written ****Irish**** but does not speak it.
+- **E** - This user only speaks ****Irish**** because it was a required course in school.
+- **F** - This user is a non-native speaker of ****Irish****.
+- **N** - This user is a native speaker of ****Irish****.
+- **P** - This user is able to contribute with a professional level of ****Irish****.
+
+Please do not use more than one level for any one language.

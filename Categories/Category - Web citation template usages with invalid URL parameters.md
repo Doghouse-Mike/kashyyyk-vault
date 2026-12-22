@@ -1,16 +1,14 @@
 ---
 title: "Category:Web citation template usages with invalid URL parameters"
+aliases:
+  - "Category:Web citation template usages with invalid URL parameters"
+source: "https://starwars.fandom.com/wiki/Category:Web_citation_template_usages_with_invalid_URL_parameters"
+revision: 15905354
+archived: 2026-12-22
+categories:
+  - "[[Category - High-priority template and page issues]]"
+  - "[[Category - Template usages with invalid parameter values]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Web citation template usages with invalid URL parameters
-
-%% fandom2obsidian: category members below, regenerated each run %%
-
-## Pages in this category (3)
-
-- [[Bossk'wassak'Cradossk]]
-- [[Cad Bane]]
-- [[Mud Jumpers]]
+Web citation templates should not include the base URL, such as http://starwars.com/.

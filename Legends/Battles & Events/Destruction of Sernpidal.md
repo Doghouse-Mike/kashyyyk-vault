@@ -1,8 +1,8 @@
 ---
 title: "Destruction of Sernpidal"
 source: "https://starwars.fandom.com/wiki/Destruction_of_Sernpidal"
-revision: 15764793
-archived: 2026-12-02
+revision: 15891232
+archived: 2026-12-21
 categories:
   - "[[Category - Artificial disasters]]"
   - "[[Category - Battles in 25 ABY]]"
@@ -127,6 +127,7 @@ Later on, Sernpidal was used to grow [[Koros-Strohna|worldships]], and [[Rogue S
 - [[The Official Star Wars Fact File 9|*The Official Star Wars Fact File* 9]] CHE 9-12: Chewbacca
 - *[[The New Jedi Order Sourcebook]]* (First identified as the First Battle of Sernipdal)
 - *[[The New Essential Guide to Characters]]*
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[The New Essential Chronology]]*
 - *[[Fate of the Jedi - Dramatis Personae|Fate of the Jedi: Dramatis Personae]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

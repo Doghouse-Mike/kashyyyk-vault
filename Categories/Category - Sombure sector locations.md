@@ -1,15 +1,22 @@
 ---
 title: "Category:Sombure sector locations"
+aliases:
+  - "Category:Sombure sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Sombure_sector_locations"
+revision: 15144494
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sombure sector locations
+Locations in the [[Sombure sector - Legends|Sombure sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (25)
+## Pages in this category (26)
 
 - [[Balis-Baurgh]]
 - [[Balis-Baurgh system]]
@@ -17,6 +24,7 @@ tags:
 - [[Barcaria]]
 - [[Barcaria system]]
 - [[Barcaria system - Legends|Barcaria system/Legends]]
+- [[Category - Mrinzebon locations|Category:Mrinzebon locations]]
 - [[Chibias]]
 - [[Chibias system]]
 - [[Chibias system - Legends|Chibias system/Legends]]

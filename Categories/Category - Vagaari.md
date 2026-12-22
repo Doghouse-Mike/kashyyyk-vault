@@ -1,11 +1,18 @@
 ---
 title: "Category:Vagaari"
+aliases:
+  - "Category:Vagaari"
+source: "https://starwars.fandom.com/wiki/Category:Vagaari"
+revision: 12603747
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Vagaari culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vagaari
+This category is for members of the [[Vagaari - Legends|Vagaari]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

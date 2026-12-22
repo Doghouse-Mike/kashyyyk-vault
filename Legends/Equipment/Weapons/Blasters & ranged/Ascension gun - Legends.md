@@ -4,8 +4,8 @@ aliases:
   - "Ascension gun/Legends"
   - "Ascention gun"
 source: "https://starwars.fandom.com/wiki/Ascension_gun/Legends"
-revision: 15828472
-archived: 2026-12-02
+revision: 15896475
+archived: 2026-12-21
 categories:
   - "[[Category - Climbing equipment]]"
   - "[[Category - Heavy blaster pistols]]"
@@ -98,6 +98,7 @@ At the [[Battle of Hoth - Legends|Battle of Hoth]], [[Commander - Legends|Comman
 - *[[Star Wars - Episode I - The Visual Dictionary|Star Wars: Episode I: The Visual Dictionary]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - *[[Secrets of Naboo]]*
+- [[Dané, Soldier of Fortune]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508212243/http://www.wizards.com/starwars/article.asp?x=sw20010215c3)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c3) is defunct)
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Theed Palace Limited]]* Card: [Ascension Guns](https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Light/large/ascensionguns.gif) ([backup link](https://web.archive.org/web/20220802134345/https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Light/large/ascensionguns.gif))
 - *[[Star Wars Roleplaying Game Revised Core Rulebook]]*
 - *[[The New Essential Guide to Weapons and Technology]]*

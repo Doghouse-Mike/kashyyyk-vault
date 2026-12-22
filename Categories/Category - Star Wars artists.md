@@ -1,15 +1,27 @@
 ---
 title: "Category:Star Wars artists"
+aliases:
+  - "Category:Star Wars artists"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_artists"
+revision: 13864900
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for real-world artists who have contributed to *[[Star Wars]]* content of any type.
 
-# Star Wars artists
+### See also
+
+- [[Category - Artists|Category:Artists]] (in-universe)
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%AE%E1%83%90%E1%83%A2%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars_sanat%C3%A7%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (176)
+## Pages in this category (197)
 
 - [[A. J. Kimball]]
 - [[Adam Devaney]]
@@ -37,6 +49,25 @@ tags:
 - [[Carl Lyons]]
 - [[Carlo Lo Raso]]
 - [[Carol Walter]]
+- [[Category - Autodesk Droid Design Contest winners|Category:Autodesk Droid Design Contest winners]]
+- [[Category - Build My Droid Contest winners|Category:Build My Droid Contest winners]]
+- [[Category - Card game artists|Category:Card game artists]]
+- [[Category - Cloth simulation artists|Category:Cloth simulation artists]]
+- [[Category - Comic book artists|Category:Comic book artists]]
+- [[Category - Concept artists|Category:Concept artists]]
+- [[Category - Cover artists|Category:Cover artists]]
+- [[Category - Crowd artists|Category:Crowd artists]]
+- [[Category - Design An Alien contest winners|Category:Design An Alien contest winners]]
+- [[Category - Poster artists|Category:Poster artists]]
+- [[Category - Reference work artists|Category:Reference work artists]]
+- [[Category - Roleplaying game artists|Category:Roleplaying game artists]]
+- [[Category - Short story artists|Category:Short story artists]]
+- [[Category - Sketch card artists|Category:Sketch card artists]]
+- [[Category - Special effects artists|Category:Special effects artists]]
+- [[Category - Star Wars Art - Visions artists|Category:Star Wars Art: Visions artists]]
+- [[Category - Star Wars sculptors|Category:Star Wars sculptors]]
+- [[Category - Storyboard artists|Category:Storyboard artists]]
+- [[Category - Texture artists|Category:Texture artists]]
 - [[Cedric Herole]]
 - [[Charles Howell]]
 - [[Cheryl Freundt Sparber]]
@@ -78,6 +109,7 @@ tags:
 - [[Holly Johnson]]
 - [[Isidre Mones]]
 - [[JAKe]]
+- [[Jake Parker]]
 - [[James Carson]]
 - [[James Zapata]]
 - [[Jason Edmiston]]
@@ -183,6 +215,7 @@ tags:
 - [[Toby Hawkes]]
 - [[Todd Albright]]
 - [[Tony Sherg]]
+- [[William Silvers]]
 - [[Yoshi Orimo]]
 - [[Yoshiyuki Oshino]]
 - [[Yuichi Kuboki]]

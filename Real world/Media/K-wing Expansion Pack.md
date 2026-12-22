@@ -3,8 +3,8 @@ title: "K-wing Expansion Pack"
 aliases:
   - "K-Wing Expansion Pack"
 source: "https://starwars.fandom.com/wiki/K-wing_Expansion_Pack"
-revision: 14738306
-archived: 2026-12-02
+revision: 15888885
+archived: 2026-12-21
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Legends media]]"
@@ -110,4 +110,5 @@ Chandrila served as the background of the expansion packaging.
 
 In other languages
 
+- [Deutsch](https://www.jedipedia.net/wiki/K-Wing_Erweiterung-Pack)
 - [polski](https://www.ossus.pl/biblioteka/X-Wing:_K-wing)

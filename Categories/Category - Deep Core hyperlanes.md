@@ -1,11 +1,22 @@
 ---
 title: "Category:Deep Core hyperlanes"
+aliases:
+  - "Category:Deep Core hyperlanes"
+source: "https://starwars.fandom.com/wiki/Category:Deep_Core_hyperlanes"
+revision: 14924886
+archived: 2026-12-21
+categories:
+  - "[[Category - Deep Core locations]]"
+  - "[[Category - Hyperlanes by region]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Hyperspace route|hyperlanes]] located in the [[Deep Core]].
 
-# Deep Core hyperlanes
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Derin_Merkez_hiperyollar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

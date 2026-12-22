@@ -1,11 +1,18 @@
 ---
 title: "Category:Tangenine sector locations"
+aliases:
+  - "Category:Tangenine sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tangenine_sector_locations"
+revision: 14862831
+archived: 2026-12-22
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tangenine sector locations
+Locations in the [[Tangenine sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

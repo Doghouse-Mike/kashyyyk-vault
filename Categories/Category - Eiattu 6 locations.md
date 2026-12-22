@@ -1,11 +1,18 @@
 ---
 title: "Category:Eiattu 6 locations"
+aliases:
+  - "Category:Eiattu 6 locations"
+source: "https://starwars.fandom.com/wiki/Category:Eiattu_6_locations"
+revision: 14927793
+archived: 2026-12-21
+categories:
+  - "[[Category - Ado sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Eiattu 6 locations
+Locations on [[Eiattu 6]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Communications channels"
+aliases:
+  - "Category:Communications channels"
+source: "https://starwars.fandom.com/wiki/Category:Communications_channels"
+revision: 6072005
+archived: 2026-12-21
+categories:
+  - "[[Category - Communications]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Communications channels
+This category is for communications channels used in [[The galaxy - Legends|the galaxy]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Pathfinder team (Witherbloom)"
+aliases:
+  - "Category:Pathfinder team (Witherbloom)"
+source: "https://starwars.fandom.com/wiki/Category:Pathfinder_team_(Witherbloom)"
+revision: 15825638
+archived: 2026-12-22
+categories:
+  - "[[Category - Republic Pathfinders]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pathfinder team (Witherbloom)
+This category is for members of the [[Pathfinder team (Witherbloom)|Pathfinder team]] that served on the *[[Witherbloom]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

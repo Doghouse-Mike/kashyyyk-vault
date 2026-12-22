@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Adventures (2020) 12"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_12"
-revision: 15443359
-archived: 2026-12-03
+revision: 15900079
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -20,6 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Writer | • [[Cavan Scott]]<br>• [[Andrew Griffith]] |
 > | Penciller | • [[Manuel Bracchi]]<br>• Andrew Griffith |
+> | Letterer | [[Johanna Nattalie]] |
 > | Cover artist | [[Francesco Francavilla]] |
 > | **Publication information** | |
 > | Publisher | [[IDW Publishing]] |

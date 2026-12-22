@@ -1,11 +1,18 @@
 ---
 title: "Category:Locations of the Supremacy"
+aliases:
+  - "Category:Locations of the Supremacy"
+source: "https://starwars.fandom.com/wiki/Category:Locations_of_the_Supremacy"
+revision: 9176041
+archived: 2026-12-22
+categories:
+  - "[[Category - First Order locations]]"
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations of the Supremacy
+Locations of the *[[Supremacy]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

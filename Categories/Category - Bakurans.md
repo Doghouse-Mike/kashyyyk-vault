@@ -1,15 +1,27 @@
 ---
 title: "Category:Bakurans"
+aliases:
+  - "Category:Bakurans"
+source: "https://starwars.fandom.com/wiki/Category:Bakurans"
+revision: 12286316
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture of Bakura]]"
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+A page for residents or natives of [[Bakura - Legends|Bakura]].
 
-# Bakurans
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Bakuranos)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bakural%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (55)
+## Pages in this category (56)
 
 - [[Aari Covitenn]]
 - [[Antone]]
@@ -21,6 +33,7 @@ tags:
 - [[Bix Arden-Govia]]
 - [[Blaine Harris]]
 - [[Boble]]
+- [[Category - Bakuran Senators|Category:Bakuran Senators]]
 - [[Clis Prithann]]
 - [[Corwell]]
 - [[Dana Galvason]]

@@ -1,16 +1,25 @@
 ---
 title: "Category:Herios sector locations"
+aliases:
+  - "Category:Herios sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Herios_sector_locations"
+revision: 14904843
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Herios sector locations
+Locations in the [[Herios sector - Legends|Herios sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (19)
+## Pages in this category (20)
 
+- [[Category - Pzob locations|Category:Pzob locations]]
 - [[Excarga system]]
 - [[Excarga system - Legends|Excarga system/Legends]]
 - [[Excarga - Legends|Excarga/Legends]]

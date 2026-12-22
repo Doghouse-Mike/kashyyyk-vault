@@ -3,8 +3,8 @@ title: "Nabat/Legends"
 aliases:
   - "Nabat/Legends"
 source: "https://starwars.fandom.com/wiki/Nabat/Legends"
-revision: 15676854
-archived: 2026-12-02
+revision: 15904856
+archived: 2026-12-21
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Legends articles]]"
@@ -114,6 +114,7 @@ The city of Nabat was first introduced to the *[[Star Wars]]* universe in [[2009
 
 ## Appearances
 
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* (Mentioned only)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Storm Over Ryloth]]" (In flashback(s))
 - *[[The Clone Wars - Curfew|The Clone Wars: Curfew]]*
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Innocents of Ryloth]]"
@@ -127,10 +128,8 @@ The city of Nabat was first introduced to the *[[Star Wars]]* universe in [[2009
 ## Sources
 
 - *[[The Complete Star Wars Encyclopedia]]*
-
-   [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct)
-
-   [Twi'leks](https://web.archive.org/web/20131206042733/http://starwars.com/explore/encyclopedia/groups/twileks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/twileks) is defunct)
+- [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct)
+- [Twi'leks](https://web.archive.org/web/20131206042733/http://starwars.com/explore/encyclopedia/groups/twileks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/twileks) is defunct)
 - ["Innocents of Ryloth" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/innocents-of-ryloth-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323100303/https://www.starwars.com/series/clone-wars/innocents-of-ryloth-episode-guide))
 
 ## Notes and references

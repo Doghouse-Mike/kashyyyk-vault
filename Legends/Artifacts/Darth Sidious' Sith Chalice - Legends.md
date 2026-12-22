@@ -4,8 +4,8 @@ aliases:
   - "Darth Sidious' Sith Chalice/Legends"
   - "Sith Chalice/Legends"
 source: "https://starwars.fandom.com/wiki/Darth_Sidious'_Sith_Chalice/Legends"
-revision: 15881528
-archived: 2026-12-02
+revision: 15901346
+archived: 2026-12-21
 categories:
   - "[[Category - Darth Sidious' collection]]"
   - "[[Category - Legends articles]]"
@@ -60,7 +60,7 @@ Although its contents were unknown to anyone but Sidious,[^ROSV-3] the Chalice h
 
 ## Behind the scenes
 
-The Sith Chalice first appeared in the final [[Star Wars saga|film]] in the [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROS-6] which was released on [[May 19]], [[2005]].[^Year-by-Year-7] Prior to the release of the film, the chalice was first mentioned in the reference book *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*, written by [[James Luceno]][^ROSV-3] and published on [[April 2]] of the same year.[^ROSV-date-8]
+The Sith Chalice first appeared in the final [[Star Wars saga|film]] in the [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROS-6] which was released on [[May 19]], [[2005]].[^Year-by-Year-7] Prior to the release of the film, the chalice appeared in a behind the scenes photo in the "[[Prequel Update]]" feature written by [[Pablo Hidalgo]] in the [[Star Wars Insider 78|seventy-eighth]] issue of *[[Star Wars Insider]]*,[^SWI-78-8] which released on [[October 5]], [[2004]][^SWI-78-release-date-9] The chalice was first identified in the reference book *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*, written by [[James Luceno]][^ROSV-3] and published on [[April 2]] of the same year.[^ROSV-date-10]
 
 ## Appearances
 
@@ -68,7 +68,11 @@ The Sith Chalice first appeared in the final [[Star Wars saga|film]] in the [[Pr
 
 ## Sources
 
-- *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First mentioned)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 78|*Star Wars Insider* 78]] (First pictured)
+- *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First identified as Sith Chalice)
+- *[[The Making of Star Wars Revenge of the Sith]]* (Picture only)
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[Star Wars - Beware the Sith|Star Wars: Beware the Sith]]*
@@ -84,7 +88,9 @@ The Sith Chalice first appeared in the final [[Star Wars saga|film]] in the [[Pr
 [^NEC-5]: *[[The New Essential Chronology]]*
 [^ROS-6]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Year-by-Year-7]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
-[^ROSV-date-8]: [Planning Your Episode III Bookshelf](https://web.archive.org/web/20080624032000/https://www.starwars.com/episode-iii/release/publishing/news20041124.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/release/publishing/news20041124.html) is defunct)
+[^SWI-78-8]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Prequel Update]]" — [[Star Wars Insider 78|*Star Wars Insider* 78]]
+[^SWI-78-release-date-9]: [See the Movies and Live the Battles in *Insider* #78](https://web.archive.org/web/20050402023201/https://www.starwars.com/community/news/2004/09/news20040917.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2004/09/news20040917.html) is defunct)
+[^ROSV-date-10]: [Planning Your Episode III Bookshelf](https://web.archive.org/web/20080624032000/https://www.starwars.com/episode-iii/release/publishing/news20041124.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/release/publishing/news20041124.html) is defunct)
 
 In other languages
 

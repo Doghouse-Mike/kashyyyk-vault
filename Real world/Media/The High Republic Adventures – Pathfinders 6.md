@@ -3,8 +3,8 @@ title: "The High Republic Adventures – Pathfinders 6"
 aliases:
   - "Pathfinders 6"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_6"
-revision: 15875636
-archived: 2026-12-03
+revision: 15886409
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -81,12 +81,12 @@ Droid models
 
 Events
 
-| - [[Republic Era]]   - [[High Republic Era]]     - Mission to the Zirtona Listening Station     - Raid on the Antolus Base (First mentioned) |
+| - [[Republic Era]]   - [[High Republic Era]]     - Mission to the Zirtona Listening Station     - [[Raid on the Antolus Base]] (First mentioned) |
 | --- |
 
 Locations
 
-| - [[Miridio IV]] (First mentioned)   - Antolus Base (First mentioned) - [[Outer Rim Territories]]   - [[Galactic Frontier]]     - [[Trilon sector]]       - [[Batuu system]]         - [[Batuu]]           - [[Batuu Jedi temple]]     - Unidentified sector (Mentioned only)       - Unidentified star system (Mentioned only)         - [[Zirtona Listening Station]] (First identified as Zirtona Listening Station) |
+| - [[Miridio IV]] (First mentioned)   - [[Antolus Base]] (First mentioned) - [[Outer Rim Territories]]   - [[Galactic Frontier]]     - [[Trilon sector]]       - [[Batuu system]]         - [[Batuu]]           - [[Batuu Jedi temple]]     - Unidentified sector (Mentioned only)       - Unidentified star system (Mentioned only)         - [[Zirtona Listening Station]] (First identified as Zirtona Listening Station) |
 | --- |
 
 Organizations and titles
@@ -111,7 +111,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Asteroid]] - [[Braid]]   - [[Padawan braid]] - [[Clothing]]   - [[Goggles]]   - [[Robe]]     - [[Jedi apparel]]   - [[Sash]]     - [[Padawan sash]] - [[Cyborg]] - [[Death]] - [[Distress signal]] (Indirect mention only) - [[The Force]]   - [[Force power]]     - [[Telekinesis]]   - [[Force-sensitive]] - [[Gender]] - [[High Republic crest]] - [[Jedi temple]] - [[Klaxon]] - [[Language]]   - [[Galactic Basic Standard]]   - [[Sign language]]   - [[Writing]]     - [[Aurebesh]] - [[Laser]] - [[Lekku]] - [[Lightsaber combat]] - [[Listening post\|Listening station]] - [[Medical bay]] - [[Near-human (2)\|Near-human]] - [[Planet]] - [[Red sigil]] - [[Sector]] - [[Star system]] - [[Tattoo]] - [[Time]]   - [[Standard week]] |
+| - [[Asteroid]] - [[Braid]]   - [[Padawan braid]] - [[Clothing]]   - [[Goggles]]   - [[Robe]]     - [[Jedi apparel]]   - [[Sash]]     - [[Padawan sash]] - [[Cyborg]] - [[Death]] - [[Distress signal]] (Indirect mention only) - [[The Force]]   - [[Force power]]     - [[Telekinesis]]   - [[Force-sensitive]] - [[Gender]] - [[High Republic crest]] - [[Jedi temple]] - [[Klaxon]] - [[Language]]   - [[Galactic Basic Standard]]     - "[[Thank the Force]]"   - [[Sign language]]   - [[Writing]]     - [[Aurebesh]] - [[Laser]] - [[Lekku]] - [[Lightsaber combat]] - [[Listening post\|Listening station]] - [[Medical bay]] - [[Near-human (2)\|Near-human]] - [[Planet]] - [[Red sigil]] - [[Sector]] - [[Star system]] - [[Tattoo]] - [[Time]]   - [[Standard week]] |
 | --- |
 
 ## Sources

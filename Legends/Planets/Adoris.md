@@ -1,8 +1,8 @@
 ---
 title: "Adoris"
 source: "https://starwars.fandom.com/wiki/Adoris"
-revision: 15231074
-archived: 2026-12-02
+revision: 15895066
+archived: 2026-12-21
 categories:
   - "[[Category - Astronomical objects in the Mid Rim]]"
   - "[[Category - Astronomical objects in the Western Reaches]]"
@@ -54,7 +54,7 @@ The native inhabitants of Adoris were known as [[Adorisian|Adorisians]] and [[Re
 
 ## Behind the scenes
 
-The name "Adoris" originated in [[Otherspace (adventure)|*Otherspace*]], a [[1989]] [[West End Games]] [[Roleplaying game|roleplaying]] adventure for *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]* authored by [[Bill Slavicsek]], in reference to the Adoris Feline creature.[^Otherspace-3] "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]," a [[1990]] roleplaying game source article published in the [[Voyages SF 13|thirteenth issue]] of the *[[Voyages SF]]* magazine placed the Adoris [[Star system - Legends|system]], and therefore Adoris itself, in the [[Altor sector]].Since that article was released outside of the [[Lucas Licensing]] process,[^Twinkle-4] it was considered non-[[Canon|canonical]] with respect to the [[Star Wars Legends|*Star Wars* Legends]] continuity.[^UnlicensedStatus-5] Drawing upon the original mention of the Adoris Feline, the [[2009]] reference book *[[The Essential Atlas]]*, authored by [[Daniel Wallace]] and [[Jason Fry]], established Adoris as an astronomical object and placed it in grid square L-17 as part of the Senex [[Sector - Legends|sector]], overriding the *Voyages SF* 13 placement.[^TEA-1]
+The name "Adoris" originated in [[Otherspace (adventure)|*Otherspace*]], a [[1989]] [[West End Games]] [[Roleplaying game|roleplaying]] adventure for *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]* authored by [[Bill Slavicsek]], in reference to the Adoris Feline creature.[^Otherspace-3] "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]," a [[1990]] roleplaying game source article published in the [[Voyages SF 13|thirteenth issue]] of the *[[Voyages SF]]* magazine placed the Adoris [[Star system - Legends|system]], and therefore Adoris itself, in the [[Altor sector]]. Since that article was released outside of the [[Lucas Licensing]] process,[^Twinkle-4] it was considered non-[[Canon|canonical]] with respect to the [[Star Wars Legends|*Star Wars* Legends]] continuity.[^UnlicensedStatus-5] Drawing upon the original mention of the Adoris Feline, the [[2009]] reference book *[[The Essential Atlas]]*, authored by [[Daniel Wallace]] and [[Jason Fry]], established Adoris as an astronomical object and placed it in grid square L-17 as part of the Senex [[Sector - Legends|sector]], overriding the *Voyages SF* 13 placement.[^TEA-1]
 
 ## Appearances
 
@@ -64,13 +64,12 @@ The name "Adoris" originated in [[Otherspace (adventure)|*Otherspace*]], a [[198
 
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("adoris feline") (as [[Tooka - Legends|adoris feline]])
 - *[[The Essential Atlas]]* (First described)
-
-   [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct) (as [[Tooka - Legends|Adoris Feline]])
+- [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct) (as [[Tooka - Legends|Adoris Feline]])
 
 ## Notes and references
 
 [^TEA-1]: *[[The Essential Atlas]]*
-[^Encyclopedia-2]:  [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct)
+[^Encyclopedia-2]: [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct)
 [^Otherspace-3]: [[Otherspace (adventure)|*Otherspace*]]
 [^Twinkle-4]: ![Voyages|73](https://static.wikia.nocookie.net/starwars/images/d/dd/Voyages.png/revision/latest/scale-to-width-down/800) "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]" — [[Voyages SF 13|*Voyages SF* 13]]
 [^UnlicensedStatus-5]: Email from [[Jason Fry]] on [[July 9]], [[2012]] — Used with permission. [[Lucasfilm]] treats material from the various [[List of unlicensed sources|unlicensed roleplaying game magazines]] as [[Canon|non-canonical]] with respect to the [[Star Wars Legends|*Star Wars* Legends]] continuity, with the only exceptions being the existence of those [[Planet - Legends|worlds]] and [[Star system - Legends|star systems]] that are referenced in *[[The Essential Atlas]]* and its [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]], and any other details that were referenced in, and thus canonized by, an official source.

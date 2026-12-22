@@ -1,11 +1,16 @@
 ---
 title: "Category:Canceled articles"
+aliases:
+  - "Category:Canceled articles"
+source: "https://starwars.fandom.com/wiki/Category:Canceled_articles"
+revision: 6896872
+archived: 2026-12-21
+categories:
+  - "[[Category - Canceled content]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Canceled articles
+This category is for articles that were canceled before release.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Theo's wife"
 source: "https://starwars.fandom.com/wiki/Theo's_wife"
-revision: 15815486
-archived: 2026-12-03
+revision: 15887425
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -16,7 +16,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Theo's wife
-> ![TheosWifePicture-TheLostOnes|250](https://static.wikia.nocookie.net/starwars/images/0/02/TheosWifePicture-TheLostOnes.png/revision/latest/scale-to-width-down/800)
+> ![TheosWife-TheLostOnes|250](https://static.wikia.nocookie.net/starwars/images/c/ca/TheosWife-TheLostOnes.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

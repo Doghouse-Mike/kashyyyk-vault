@@ -1,21 +1,91 @@
 ---
 title: "Category:Shuttles"
+aliases:
+  - "Category:Shuttles"
+source: "https://starwars.fandom.com/wiki/Category:Shuttles"
+revision: 14095262
+archived: 2026-12-22
+categories:
+  - "[[Category - Transports]]"
+kind: "Starships"
+ship_class: "Shuttles & small craft"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Shuttles
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%A5%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Mekikler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (119)
+## Pages in this category (179)
 
 - [[Amos Tillian and Kam's shuttle]]
 - [[Beam Racer]]
 - [[Best Chance (shuttle)]]
 - [[Blade (shuttle)]]
 - [[Broadside (shuttle)]]
+- [[Category - 500-X shuttles|Category:500-X shuttles]]
+- [[Category - Aegis-class combat shuttles|Category:Aegis-class combat shuttles]]
+- [[Category - Assault shuttles|Category:Assault shuttles]]
+- [[Category - Cargo ferries|Category:Cargo ferries]]
+- [[Category - Chellatine-class shuttles|Category:Chellatine-class shuttles]]
+- [[Category - Conductor-class short-haul landing craft|Category:Conductor-class short-haul landing craft]]
+- [[Category - Crix-class diplomatic courier shuttles|Category:Crix-class diplomatic courier shuttles]]
+- [[Category - Curich-class shuttles|Category:Curich-class shuttles]]
+- [[Category - Delta-class JV-7 escort shuttles|Category:Delta-class JV-7 escort shuttles]]
+- [[Category - Delta-class T-3c shuttles|Category:Delta-class T-3c shuttles]]
+- [[Category - E-2T medical shuttles|Category:E-2T medical shuttles]]
+- [[Category - Emissary-class shuttles|Category:Emissary-class shuttles]]
+- [[Category - Envoy-class shuttles|Category:Envoy-class shuttles]]
+- [[Category - Eskherf-class shuttles|Category:Eskherf-class shuttles]]
+- [[Category - Eta-class shuttles|Category:Eta-class shuttles]]
+- [[Category - Express-class ambassadorial shuttles|Category:Express-class ambassadorial shuttles]]
+- [[Category - Fleet shuttles|Category:Fleet shuttles]]
+- [[Category - GX1 short haulers|Category:GX1 short haulers]]
+- [[Category - H-2 executive shuttles|Category:H-2 executive shuttles]]
+- [[Category - Imperial hunters|Category:Imperial hunters]]
+- [[Category - Imperial shuttles|Category:Imperial shuttles]]
+- [[Category - Imperial state ships|Category:Imperial state ships]]
+- [[Category - Lambda-class T-4a shuttles|Category:Lambda-class T-4a shuttles]]
+- [[Category - Luxury-class shuttles|Category:Luxury-class shuttles]]
+- [[Category - Marketta-class shuttles|Category:Marketta-class shuttles]]
+- [[Category - Maxillipede shuttles|Category:Maxillipede shuttles]]
+- [[Category - Mneffe-class superluminal shuttles|Category:Mneffe-class superluminal shuttles]]
+- [[Category - Mu-2 long range shuttles|Category:Mu-2 long range shuttles]]
+- [[Category - Mu-class shuttles|Category:Mu-class shuttles]]
+- [[Category - Mu-type shuttles|Category:Mu-type shuttles]]
+- [[Category - Nihil escape shuttles|Category:Nihil escape shuttles]]
+- [[Category - Nune-class Imperial shuttles|Category:Nune-class Imperial shuttles]]
+- [[Category - Phi-class shuttles|Category:Phi-class shuttles]]
+- [[Category - Polan-717 Jedi transports|Category:Polan-717 Jedi transports]]
+- [[Category - Pythar-class Imperial shuttlecraft|Category:Pythar-class Imperial shuttlecraft]]
+- [[Category - Renning-class shuttles|Category:Renning-class shuttles]]
+- [[Category - Resistance shuttles|Category:Resistance shuttles]]
+- [[Category - Rho-class transport shuttles|Category:Rho-class transport shuttles]]
+- [[Category - Sentinel-class landing craft|Category:Sentinel-class landing craft]]
+- [[Category - Sheathipede-class transport shuttles|Category:Sheathipede-class transport shuttles]]
+- [[Category - Sheathipede-class Type B shuttles|Category:Sheathipede-class Type B shuttles]]
+- [[Category - Shepherd-class shuttles|Category:Shepherd-class shuttles]]
+- [[Category - Short Range Transit Shuttles SST-67|Category:Short Range Transit Shuttles SST-67]]
+- [[Category - Sigma-class shuttles|Category:Sigma-class shuttles]]
+- [[Category - Star Commuter 2000s|Category:Star Commuter 2000s]]
+- [[Category - Starhawk shuttles|Category:Starhawk shuttles]]
+- [[Category - T-1 Jedi shuttles|Category:T-1 Jedi shuttles]]
+- [[Category - T-1 shuttles|Category:T-1 shuttles]]
+- [[Category - T-6 shuttles|Category:T-6 shuttles]]
+- [[Category - Taylander shuttles|Category:Taylander shuttles]]
+- [[Category - Theta-class T-1 vessels|Category:Theta-class T-1 vessels]]
+- [[Category - TIE - br boarding shuttles|Category:TIE/br boarding shuttles]]
+- [[Category - TIE - sh VIP shuttles|Category:TIE/sh VIP shuttles]]
+- [[Category - TZ-6 executive shuttles|Category:TZ-6 executive shuttles]]
+- [[Category - Upsilon-class command shuttles|Category:Upsilon-class command shuttles]]
+- [[Category - Viperi-class cargo shuttles|Category:Viperi-class cargo shuttles]]
+- [[Category - XR12|Category:XR12]]
+- [[Category - Zeta-class Heavy Cargo Shuttles|Category:Zeta-class Heavy Cargo Shuttles]]
+- [[Category - Zeta-class long-range shuttles|Category:Zeta-class long-range shuttles]]
+- [[Category - Zeta-class shuttles|Category:Zeta-class shuttles]]
 - [[Chalice]]
 - [[Chandrila Skies]]
 - [[Chevalier]]

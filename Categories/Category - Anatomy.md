@@ -1,11 +1,22 @@
 ---
 title: "Category:Anatomy"
+aliases:
+  - "Category:Anatomy"
+source: "https://starwars.fandom.com/wiki/Category:Anatomy"
+revision: 11960980
+archived: 2026-12-21
+categories:
+  - "[[Category - Biology]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the notable anatomy of beings.
 
-# Anatomy
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Anatom%C3%ADa)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9C%E1%83%90%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%98%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

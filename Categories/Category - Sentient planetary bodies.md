@@ -1,11 +1,19 @@
 ---
 title: "Category:Sentient planetary bodies"
+aliases:
+  - "Category:Sentient planetary bodies"
+source: "https://starwars.fandom.com/wiki/Category:Sentient_planetary_bodies"
+revision: 15392325
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects by designation]]"
+  - "[[Category - Individuals]]"
+  - "[[Category - Sentient species by biology]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sentient planetary bodies
+This category is for [[Sentience|sentient]] astronomical objects.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

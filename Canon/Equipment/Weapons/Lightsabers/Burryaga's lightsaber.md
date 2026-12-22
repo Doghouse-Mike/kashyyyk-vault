@@ -3,8 +3,8 @@ title: "Burryaga's lightsaber"
 aliases:
   - "Burryaga Agaburry's lightsaber"
 source: "https://starwars.fandom.com/wiki/Burryaga's_lightsaber"
-revision: 15810003
-archived: 2026-12-02
+revision: 15902540
+archived: 2026-12-21
 categories:
   - "[[Category - Blue lightsabers]]"
   - "[[Category - Canon articles]]"

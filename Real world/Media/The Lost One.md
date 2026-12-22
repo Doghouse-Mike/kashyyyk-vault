@@ -1,8 +1,8 @@
 ---
 title: "The Lost One"
 source: "https://starwars.fandom.com/wiki/The_Lost_One"
-revision: 15615197
-archived: 2026-12-03
+revision: 15888518
+archived: 2026-12-21
 categories:
   - "[[Category - 2014 releases]]"
   - "[[Category - Canon media]]"
@@ -69,6 +69,8 @@ Anakin and Obi-Wan travel to Oba Diah to confront the [[Pyke Syndicate]] regardi
 ## Continuity
 
 Dialogue from Palpatine and Valorum suggest the episode takes place ten years after the events of *The Phantom Menace*, though dialogue from Dooku indicates it is set several years after the events of *Attack of the Clones*, which was also stated in dialogue to be ten years after *The Phantom Menace*.
+
+In some regions the episode was uploaded to Disney+ as "**The Lost Ones**".
 
 ## Media
 

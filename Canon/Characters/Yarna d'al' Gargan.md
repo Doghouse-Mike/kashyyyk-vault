@@ -1,8 +1,8 @@
 ---
 title: "Yarna d'al' Gargan"
 source: "https://starwars.fandom.com/wiki/Yarna_d'al'_Gargan"
-revision: 15867679
-archived: 2026-12-03
+revision: 15888400
+archived: 2026-12-21
 categories:
   - "[[Category - Askajians]]"
   - "[[Category - Canon articles]]"
@@ -41,7 +41,7 @@ tags:
 > | Partner(s) | [[Nautag]] ([[Marriage\|husband]])[^Character-Encyclopedia-1] |
 > | Children | Four [[Youngling\|cublings]][^Character-Encyclopedia-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Hutt Clan]][^ROTJ-3]<br>• [[Jabba's criminal empire]][^ROTJ-3] |
+> | Affiliation(s) | [[Jabba's criminal empire]][^ROTJ-3] |
 
 **Yarna d'al' Gargan** was a [[Gender|female]] [[Askajian]] whose [[Parent|father]] was a tribal [[Chief|chief]] back on her [[Homeworld|homeworld]] of [[Askaj|Askaji]]. She was captured by [[Enslaver|enslavers]] and transported to the [[Desert|desert]] [[Planet|planet]] of [[Tatooine]], where the [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]] bought her. As an [[Slavery|enslaved]] being, she was forced to serve him as a dancing girl at [[Boba Fett's Palace|his palace]]. While working alongside a young [[Twi'lek]] called [[Oola]], she was present for Oola's execution and the arrival of [[Luke Skywalker]] at the palace. She escaped after Jabba's [[Death|death]] and recovered her kidnapped [[Youngling|cublings]] from his [[Desilijic Complex|townhouse]].
 

@@ -1,8 +1,8 @@
 ---
 title: "WHL-Ex"
 source: "https://starwars.fandom.com/wiki/WHL-Ex"
-revision: 15735036
-archived: 2026-12-03
+revision: 15901697
+archived: 2026-12-21
 categories:
   - "[[Category - General labor droid models]]"
   - "[[Category - Junk droids]]"
@@ -15,6 +15,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] WHL-Ex
+> ![WHL-EX-DroidTycoon|250](https://static.wikia.nocookie.net/starwars/images/f/ff/WHL-EX-DroidTycoon.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |

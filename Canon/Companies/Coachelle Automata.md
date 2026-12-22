@@ -1,8 +1,8 @@
 ---
 title: "Coachelle Automata"
 source: "https://starwars.fandom.com/wiki/Coachelle_Automata"
-revision: 15402834
-archived: 2026-12-02
+revision: 15897410
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coachelle Automata products]]"
@@ -26,7 +26,11 @@ tags:
 
 ## Behind the scenes
 
-Coachelle Automata was first mentioned in the new *[[Star Wars]]* [[Canon|canon]] in the [[2017]] [[De Agostini]] magazine [[Star Wars - Build Your Own R2-D2 38|*Star Wars: Build Your Own R2-D2* 38]].[^R2-38-3] The [[Coachelle Automata - Legends|company]] originated in [[Star Wars Legends|*Star Wars* Legends]], where it was first mentioned in the [[2009]] reference book [[Star Wars - The Clone Wars Visual Guide - Ultimate Battles|*Star Wars: The Clone Wars: Visual Guide Ultimate Battles*]], which was written by [[Jason Fry]].[^TCWVG-4]
+Coachelle Automata was first mentioned in the new *[[Star Wars]]* [[Canon|canon]] in the [[2017]] [[DeAgostini|De Agostini]] magazine [[Star Wars - Build Your Own R2-D2 38|*Star Wars: Build Your Own R2-D2* 38]].[^R2-38-3] The [[Coachelle Automata - Legends|company]] originated in [[Star Wars Legends|*Star Wars* Legends]], where it was first mentioned in the [[2009]] reference book [[Star Wars - The Clone Wars Visual Guide - Ultimate Battles|*Star Wars: The Clone Wars: Visual Guide Ultimate Battles*]], which was written by [[Jason Fry]].[^TCWVG-4]
+
+## Appearances
+
+- *[[Smugglers and Scoundrels - The Race for Jabba's Bounty|Smugglers and Scoundrels: The Race for Jabba's Bounty]]* (Mentioned only)
 
 ## Sources
 

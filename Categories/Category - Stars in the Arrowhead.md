@@ -1,11 +1,18 @@
 ---
 title: "Category:Stars in the Arrowhead"
+aliases:
+  - "Category:Stars in the Arrowhead"
+source: "https://starwars.fandom.com/wiki/Category:Stars_in_the_Arrowhead"
+revision: 14931779
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Arrowhead]]"
+  - "[[Category - Stars in the Slice]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stars in the Arrowhead
+This category is for [[Star|stars]] located in the [[Arrowhead Region]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

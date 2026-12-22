@@ -1,11 +1,17 @@
 ---
 title: "Category:Lettuce"
+aliases:
+  - "Category:Lettuce"
+source: "https://starwars.fandom.com/wiki/Category:Lettuce"
+revision: 10744855
+archived: 2026-12-22
+categories:
+  - "[[Category - Fruits and vegetables]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lettuce
+This category is for different varieties of [[Lettuce - Legends|lettuce]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

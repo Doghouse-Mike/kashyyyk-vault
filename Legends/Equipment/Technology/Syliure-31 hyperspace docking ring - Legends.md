@@ -6,8 +6,8 @@ aliases:
   - "Syluire-31 hyperspace docking ring"
   - "Syluire-31 long-range hyperdrive module"
 source: "https://starwars.fandom.com/wiki/Syliure-31_hyperspace_docking_ring/Legends"
-revision: 15789512
-archived: 2026-12-03
+revision: 15895347
+archived: 2026-12-21
 categories:
   - "[[Category - Hyperdrive docking rings]]"
   - "[[Category - Legends articles]]"
@@ -18,6 +18,7 @@ affiliation:
 type: "Hyperdrive docking ring"
 manufacturer:
   - "[[TransGalMeg Industries, Incorporated]]"
+  - "[[Kuat Systems Engineering - Legends]]"
 range: "150.000 LY"
 purpose:
   - "Hyperspace travelling"
@@ -34,7 +35,7 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Manufacturer | [[TransGalMeg Industries, Incorporated]][^Complete-Vehicles-1] |
+> | Manufacturer | • [[TransGalMeg Industries, Incorporated]][^Complete-Vehicles-1]<br>• [[Kuat Systems Engineering - Legends\|Kuat Systems Engineering]][^FDCR-2] |
 > | Model | Syluire-31 hyperspace docking ring |
 > | Type | [[Hyperspace transport ring - Legends\|Hyperdrive docking ring]] |
 > | **Physical and technical specifications** | |
@@ -43,7 +44,7 @@ tags:
 > | Purpose | Hyperspace travelling |
 > | Affiliation | [[Jedi Order - Legends\|Jedi Order]] |
 
-The **Syliure-31 hyperspace docking ring** or **Syliure-31 long-range hyperdrive module**, alternatively spelled **Syluire**, was a [[Hyperspace transport ring - Legends|hyperdrive docking ring]] that was produced by [[TransGalMeg Industries, Incorporated]] in the years leading up to and during the [[Clone Wars - Legends|Clone Wars]]. It was designed to offer [[Hyperspace - Legends|hyperspace]] travel to [[Starfighter - Legends|starfighters]] that were too small to allow for an onboard [[Hyperdrive - Legends|hyperdrive]].
+The **Syliure-31 hyperspace docking ring** or **Syliure-31 long-range hyperdrive module**, alternatively spelled **Syluire**, was a [[Hyperspace transport ring - Legends|hyperdrive docking ring]] that was produced by [[TransGalMeg Industries, Incorporated]] in association with [[Kuat Systems Engineering - Legends|Kuat Systems Engineering]] in the years leading up to and during the [[Clone Wars - Legends|Clone Wars]]. It was designed to offer [[Hyperspace - Legends|hyperspace]] travel to [[Starfighter - Legends|starfighters]] that were too small to allow for an onboard [[Hyperdrive - Legends|hyperdrive]].
 
 ## Characteristics
 
@@ -51,7 +52,7 @@ The **Syliure-31 hyperspace docking ring** or **Syliure-31 long-range hyperdrive
 
 [[Anakin Skywalker - Legends|Anakin Skywalker's]] [[Anakin Skywalker's Delta-7B Aethersprite-class light interceptor - Legends|Delta-7B]] docked with a Syliure-31.
 
-The Syliure-31 was designed for the [[Kuat Systems Engineering - Legends|Kuat Systems Engineering]] [[Delta-7 Aethersprite-class light interceptor - Legends|Delta-7 *Aethersprite*-class light interceptor]], though it was also used to transport [[Delta-7B Aethersprite-class light interceptor - Legends|Delta-7Bs]], and [[Delta-12 Skysprite-class|Delta-12 *Skysprite*s]]. Two large hyperdrive engines were mounted on opposite sides of the ring, which split across the middle with a socket that connected the fighter to the ring. The engines were fitted with Class 1.0 hyperdrives, with an operational range of 150,000 light years.
+The Syliure-31 was designed for the Kuat Systems Engineering [[Delta-7 Aethersprite-class light interceptor - Legends|Delta-7 *Aethersprite*-class light interceptor]], though it was also used to transport [[Delta-7B Aethersprite-class light interceptor - Legends|Delta-7Bs]], and [[Delta-12 Skysprite-class|Delta-12 *Skysprite*s]]. Two powerful ion engines[^FDCR-2] were mounted on opposite sides of the ring, which split across the middle with a socket that connected the fighter to the ring. The engines were fitted with Class 1.0 hyperdrives, with an operational range of 150,000 light years. Its design was a simple one, giving the [[Delta-series fighter - Legends|Delta-series fighters]] respectable range and hyperspace capability.[^FDCR-2]
 
 With the introduction of the [[Eta-2 Actis-class interceptor - Legends|Eta-2 *Actis*-class interceptor]], and its wide acceptance as the "replacement" for the Delta-7 and Delta-7B, TransGalMeg developed the larger [[Syliure-45 hyperdrive module - Legends|Syliure-45 hyperdrive module]]. Though this advanced model was in common usage as of the [[Battle of Coruscant - Legends|Battle of Coruscant]], several Syliure-31s were still in operation, held in orbit above the [[Jedi Temple - Legends|Jedi Temple]].
 
@@ -85,6 +86,7 @@ At least one Syluire-31 was still operational in orbit around [[Geonosis - Legen
 ## Notes and references
 
 [^Complete-Vehicles-1]: [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]
+[^FDCR-2]: [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]\]\]
 
 In other languages
 

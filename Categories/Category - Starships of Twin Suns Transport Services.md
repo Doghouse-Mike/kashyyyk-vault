@@ -1,11 +1,19 @@
 ---
 title: "Category:Starships of Twin Suns Transport Services"
+aliases:
+  - "Category:Starships of Twin Suns Transport Services"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_Twin_Suns_Transport_Services"
+revision: 14107502
+archived: 2026-12-22
+categories:
+  - "[[Category - Azzameen family property]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of Twin Suns Transport Services
+This category is for starships of the [[Twin Suns Transport Services - Legends|Twin Suns Transport Services]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

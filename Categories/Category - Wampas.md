@@ -1,11 +1,21 @@
 ---
 title: "Category:Wampas"
+aliases:
+  - "Category:Wampas"
+source: "https://starwars.fandom.com/wiki/Category:Wampas"
+revision: 11964255
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual creatures by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Wampa - Legends|wampas]].
 
-# Wampas
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%9B%E1%83%9E%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,11 +3,12 @@ title: "Yem Antayen"
 aliases:
   - "Antayen"
 source: "https://starwars.fandom.com/wiki/Yem_Antayen"
-revision: 15669728
-archived: 2026-12-03
+revision: 15890828
+archived: 2026-12-21
 categories:
   - "[[Category - Czerka employees]]"
   - "[[Category - Humans]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
 skin_color:
@@ -28,6 +29,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Human - Legends\|Human]][^Cz-found-1] |
 > | Gender | [[Gender - Legends\|Male]][^Cz-found-1] |
+> | Pronouns | He/him[^SWTOR-2] |
 > | Hair color | [[Color - Legends\|Grey]][^Cz-found-1] |
 > | Skin color | Tan[^Cz-found-1] |
 > | **Chronological & political information** | |
@@ -59,3 +61,4 @@ Yem Antayen appears in [[Star Wars video games|MMORPG]] *[[Star Wars - The Old R
 ## Notes and references
 
 [^Cz-found-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Mission: "The Thing Czerka Found" on [[Tatooine - Legends|Tatooine]]
+[^SWTOR-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Bonus Mission: "Final Stage - A Thorough Cleaning" on Tatooine

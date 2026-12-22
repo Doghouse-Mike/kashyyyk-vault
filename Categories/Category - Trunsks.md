@@ -1,11 +1,17 @@
 ---
 title: "Category:Trunsks"
+aliases:
+  - "Category:Trunsks"
+source: "https://starwars.fandom.com/wiki/Category:Trunsks"
+revision: 7689972
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trunsks
+This category is for [[Trunsk]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Cloud City landing platforms"
+aliases:
+  - "Category:Cloud City landing platforms"
+source: "https://starwars.fandom.com/wiki/Category:Cloud_City_landing_platforms"
+revision: 10448643
+archived: 2026-12-21
+categories:
+  - "[[Category - Cloud City locations]]"
+  - "[[Category - Landing platforms]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cloud City landing platforms
+For landing platforms in [[Cloud City]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

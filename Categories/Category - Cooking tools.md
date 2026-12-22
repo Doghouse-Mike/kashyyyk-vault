@@ -1,11 +1,16 @@
 ---
 title: "Category:Cooking tools"
+aliases:
+  - "Category:Cooking tools"
+source: "https://starwars.fandom.com/wiki/Category:Cooking_tools"
+revision: 12180668
+archived: 2026-12-21
+categories:
+  - "[[Category - Tools]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cooking tools
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

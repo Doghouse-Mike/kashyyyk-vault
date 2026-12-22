@@ -1,11 +1,18 @@
 ---
 title: "Category:Syned locations"
+aliases:
+  - "Category:Syned locations"
+source: "https://starwars.fandom.com/wiki/Category:Syned_locations"
+revision: 14928304
+archived: 2026-12-22
+categories:
+  - "[[Category - Grumani sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Syned locations
+Locations on the planet [[Syned]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

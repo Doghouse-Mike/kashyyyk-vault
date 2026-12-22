@@ -1,8 +1,8 @@
 ---
 title: "Snow owl"
 source: "https://starwars.fandom.com/wiki/Snow_owl"
-revision: 14952796
-archived: 2026-12-03
+revision: 15892556
+archived: 2026-12-21
 categories:
   - "[[Category - Birds]]"
   - "[[Category - Canon articles]]"
@@ -52,6 +52,7 @@ Snow owls were mentioned in *[[Leia, Princess of Alderaan]]*, a [[2017]] young-a
 ## Sources
 
 - "[[Core Worlds, Colonies, the Inner Rim and Expansion Region]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+- [[Star Wars - Darth Vader 15 (magazine)|*Star Wars: Darth Vader* 15]] [[Planets (department)|Planets: Alderaan]]
 
 ## Notes and references
 

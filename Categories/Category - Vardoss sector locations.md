@@ -1,11 +1,18 @@
 ---
 title: "Category:Vardoss sector locations"
+aliases:
+  - "Category:Vardoss sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Vardoss_sector_locations"
+revision: 15145117
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vardoss sector locations
+Locations in the [[Vardoss sector - Legends|Vardoss sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

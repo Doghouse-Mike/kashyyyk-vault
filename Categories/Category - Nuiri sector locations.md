@@ -1,16 +1,27 @@
 ---
 title: "Category:Nuiri sector locations"
+aliases:
+  - "Category:Nuiri sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Nuiri_sector_locations"
+revision: 14882067
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nuiri sector locations
+Locations in the [[Nuiri sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (42)
+## Pages in this category (46)
 
+- [[Category - Gala locations|Category:Gala locations]]
+- [[Category - Lucazec system locations|Category:Lucazec system locations]]
+- [[Category - Point Nadir locations|Category:Point Nadir locations]]
+- [[Category - Taw Provode system locations|Category:Taw Provode system locations]]
 - [[Ceriun]]
 - [[Ceriun system]]
 - [[Ceriun system - Legends|Ceriun system/Legends]]

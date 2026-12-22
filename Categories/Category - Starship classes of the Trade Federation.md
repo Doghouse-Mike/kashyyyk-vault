@@ -1,11 +1,23 @@
 ---
 title: "Category:Starship classes of the Trade Federation"
+aliases:
+  - "Category:Starship classes of the Trade Federation"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes_of_the_Trade_Federation"
+revision: 15452771
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes by affiliation]]"
+  - "[[Category - Starship classes of the Confederacy of Independent Systems]]"
+  - "[[Category - Trade Federation]]"
+  - "[[Category - Vehicle classes of the Trade Federation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Starship classes of the Trade Federation
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%9D_%E1%83%A4%E1%83%94%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

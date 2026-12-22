@@ -3,8 +3,8 @@ title: "Darth Vader (2020) 41"
 aliases:
   - "Darth Vader 41"
 source: "https://starwars.fandom.com/wiki/Darth_Vader_(2020)_41"
-revision: 15804375
-archived: 2026-12-02
+revision: 15889311
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -165,7 +165,7 @@ Miscellanea
 
 [^Marvel-1]: [Star Wars: Darth Vader (2020) #41](https://www.marvel.com/comics/issue/109804/star_wars_darth_vader_2020_41) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20231219061508/https://www.marvel.com/comics/issue/109804/star_wars_darth_vader_2020_41))
 [^Date-2]: The flashbacks of [[Star Wars (2020) 50|*Star Wars* (2020) 50]] take place approximately twenty-two [[Standard year|years]] after [[Darth Sidious|Sheev Palpatine's]] [[Proclamation of the New Order|ascension]] to [[Galactic Emperor|Emperor]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[19 BBY]], meaning they must occur around [[3 ABY]]. The flashbacks also take place after the events of [[Star Wars (2020) 43|*Star Wars* (2020) 43]], which occur after the *[[Star Wars - Dark Droids|Star Wars: Dark Droids]]* crossover event, an event  [Charles Soule Unleashes *Dark Droids*](https://www.starwars.com/news/marvel-dark-droids-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230802133438/https://www.starwars.com/news/marvel-dark-droids-interview)) places after *[[Star Wars - War of the Bounty Hunters|Star Wars: War of the Bounty Hunters]]*, which is dated to 3 [['ABY-BBY' dating system|ABY]] by *Timelines*. As *Darth Vader* (2020) 41 is part of the *Dark Droids* event, its events must take place around 3 ABY.
-[^Raff-tweet-3]: [[Raffaele Ienco]] ([@Raffaele\_Ienco](https://twitter.com/Raffaele_Ienco)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/Raffaele_Ienco/status/1737171787064950939)): "Darth Vader #41 comes out tomorrow, Dec. 20, 2023!" (**[backup link](https://archive.is/B4Phh)**)
+[^Raff-tweet-3]: [[Raffaele Ienco]] ([@Raffaele\_Ienco](https://twitter.com/Raffaele_Ienco)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/Raffaele_Ienco/status/1737171787064950939)): "Darth Vader #41 comes out tomorrow, Dec. 20, 2023!" ([backup link](https://megalodon.jp/2026-1130-2349-16/https://x.com:443/Raffaele_Ienco/status/1737171787064950939))
 
 ## External links
 

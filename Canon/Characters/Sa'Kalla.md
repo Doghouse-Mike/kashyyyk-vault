@@ -1,8 +1,8 @@
 ---
 title: "Sa'Kalla"
 source: "https://starwars.fandom.com/wiki/Sa'Kalla"
-revision: 15717766
-archived: 2026-12-03
+revision: 15888759
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Drabatans]]"

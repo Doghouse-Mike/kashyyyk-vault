@@ -1,11 +1,17 @@
 ---
 title: "Category:Great Jedi Library locations"
+aliases:
+  - "Category:Great Jedi Library locations"
+source: "https://starwars.fandom.com/wiki/Category:Great_Jedi_Library_locations"
+revision: 9614953
+archived: 2026-12-21
+categories:
+  - "[[Category - Ossus locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Great Jedi Library locations
+Rooms, chambers, and storerooms within the [[Great Jedi Library - Legends|Great Jedi Library]] of [[Ossus - Legends|Ossus]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

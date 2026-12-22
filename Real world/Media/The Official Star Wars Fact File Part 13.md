@@ -1,8 +1,8 @@
 ---
 title: "The Official Star Wars Fact File Part 13"
 source: "https://starwars.fandom.com/wiki/The_Official_Star_Wars_Fact_File_Part_13"
-revision: 15551440
-archived: 2026-12-03
+revision: 15904888
+archived: 2026-12-21
 categories:
   - "[[Category - 2014 miscellaneous releases]]"
   - "[[Category - The Official Star Wars Fact File (2014) issues]]"
@@ -18,7 +18,7 @@ tags:
 > | **Attribution information** | |
 > | Editor(s) | [[Continuo Creative]] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[April 2]], [[2014]][^Date-1] |
 > | **General information** | |
 > | Issue # | 13 |
@@ -67,7 +67,7 @@ tags:
 
 Events
 
-| - [[Battle of Vnas]] - [[First Battle of Ord Biniir]] (as Battle of Ord Biniir) - [[Siege of Ank Ki'Shor]] |
+| - [[Archaeological dig on Yavin 4 - Legends\|Archaeological dig on Yavin 4]] - [[Battle of Vnas]] - [[First Battle of Ord Biniir]] (as Battle of Ord Biniir) - [[Siege of Ank Ki'Shor]] |
 | --- |
 
 Locations
@@ -82,7 +82,7 @@ Vehicles and vessels
 
 ## Notes and references
 
-[^Date-1]: The archived snapshots of  [Star Wars Fact File - DeAgostini Shop UK](https://web.archive.org/web/20160119015033/https://shop.deagostini.co.uk/featured/star-wars-fact-file) on [[De Agostini]]'s [official United Kingdom website](https://www.deagostini.co.uk)  ([original site](https://shop.deagostini.co.uk/featured/star-wars-fact-file) is defunct) show that the [[2014]] [[The Official Star Wars Fact File (2014)|re-make edition]] of *[[The Official Star Wars Fact File]]* was published weekly, starting on [[January 8]], 2014, with a week off at the start of each year as well as a three-week delay for issue [[The Official Star Wars Fact File Part 61|61]], as stated here. Thus, it can be determined that ***The Official Star Wars Fact File* Part 13** was published on [[April 2]], 2014.
+[^Date-1]: The archived snapshots of  [Star Wars Fact File - DeAgostini Shop UK](https://web.archive.org/web/20160119015033/https://shop.deagostini.co.uk/featured/star-wars-fact-file) on [[DeAgostini|De Agostini]]'s [official United Kingdom website](https://www.deagostini.co.uk)  ([original site](https://shop.deagostini.co.uk/featured/star-wars-fact-file) is defunct) show that the [[2014]] [[The Official Star Wars Fact File (2014)|re-make edition]] of *[[The Official Star Wars Fact File]]* was published weekly, starting on [[January 8]], 2014, with a week off at the start of each year as well as a three-week delay for issue [[The Official Star Wars Fact File Part 61|61]], as stated here. Thus, it can be determined that ***The Official Star Wars Fact File* Part 13** was published on [[April 2]], 2014.
 
 \
 

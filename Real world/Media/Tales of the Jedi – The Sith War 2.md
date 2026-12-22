@@ -4,8 +4,8 @@ aliases:
   - "Tales of the Jedi - The Sith War 2"
   - "Tales of the Jedi: The Sith War 2: The Battle of Coruscant"
 source: "https://starwars.fandom.com/wiki/Tales_of_the_Jedi_–_The_Sith_War_2"
-revision: 14923351
-archived: 2026-12-03
+revision: 15888719
+archived: 2026-12-21
 categories:
   - "[[Category - 1995 releases]]"
   - "[[Category - Legends media]]"
@@ -159,7 +159,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Dark Lord prophecy]] (Indirect mention only) - [[Death - Legends\|Death]] - [[Ecumenopolis - Legends\|Ecumenopolis]] - [[Hyperspace - Legends\|Hyperspace]] (Mentioned only) - [[Lightsaber combat - Legends\|Lightsaber combat]] - [[Planet - Legends\|Planet]] - [[Sith talisman - Legends\|Sith talisman]] - [[Sith sorcery - Legends\|Sith sorcery]] - [[Mark of Dark Lord of the Sith]] - [[Mark of Shadow Hand]] | - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Inflict Pain]]   - [[Mind trick - Legends#Force illusion\|Force illusion]]   - [[Force spirit\|Force ghost]]   - [[Force jump - Legends\|Force jump]]   - [[Force lightning - Legends\|Force lightning]]     - [[Electric Judgment]]   - [[Force sight]]   - [[Force sense]]   - [[Force vision]]   - [[Force weapon]]   - [[Light side of the Force - Legends\|Light side of the Force]]     - [[Wall of light]] (First appearance)   - [[Sense Force]]   - [[Telekinesis - Legends\|Telekinesis]] - [[War Day]] (First mentioned) |
+| - [[Dark Lord prophecy]] (Indirect mention only) - [[Death - Legends\|Death]] - [[Ecumenopolis - Legends\|Ecumenopolis]] - [[Hyperspace - Legends\|Hyperspace]] (Mentioned only) - [[Lightsaber combat - Legends\|Lightsaber combat]] - [[Planet - Legends\|Planet]] - [[Sith talisman - Legends\|Sith talisman]] - [[Sith sorcery - Legends\|Sith sorcery]] - [[Mark of Dark Lord of the Sith]] - [[Mark of Shadow Hand]] | - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Inflict Pain]]   - [[Mind trick - Legends#Force illusion\|Force illusion]]   - [[Force spirit\|Force ghost]]   - [[Force jump - Legends\|Force jump]]   - [[Force lightning - Legends\|Force lightning]]   - [[Force sight]]   - [[Force sense]]   - [[Force vision]]   - [[Force weapon]]   - [[Light side of the Force - Legends\|Light side of the Force]]     - [[Wall of light]] (First appearance)   - [[Sense Force]]   - [[Telekinesis - Legends\|Telekinesis]] - [[War Day]] (First mentioned) |
 | --- | --- |
 
 ## Notes and references

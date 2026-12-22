@@ -1,11 +1,18 @@
 ---
 title: "Category:Techno Union corporations"
+aliases:
+  - "Category:Techno Union corporations"
+source: "https://starwars.fandom.com/wiki/Category:Techno_Union_corporations"
+revision: 13643522
+archived: 2026-12-22
+categories:
+  - "[[Category - Companies by affiliation]]"
+  - "[[Category - Techno Union organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Techno Union corporations
+This category is for corporations of the [[Techno Union]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

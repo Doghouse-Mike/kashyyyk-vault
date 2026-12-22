@@ -1,8 +1,8 @@
 ---
 title: "Flashpoint (planet)"
 source: "https://starwars.fandom.com/wiki/Flashpoint_(planet)"
-revision: 15366675
-archived: 2026-12-02
+revision: 15893540
+archived: 2026-12-21
 categories:
   - "[[Category - Desert planets]]"
   - "[[Category - Galactic Republic planets]]"
@@ -181,11 +181,11 @@ Miller has stated that he liked creating locations such as Flashpoint for the se
 [^KOTORCGpg-5]: *[[Knights of the Old Republic Campaign Guide]]*
 [^CSWE-6]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 279
 [^SJDD-6005-7]: [[The Secret Journal of Doctor Demagol (article)|"The Secret Journal of Doctor Demagol"]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110629023531/http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1)) ([original site](http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1) is defunct), Entry #6005
-[^JJM-NewArrival-8]: [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
+[^JJM-NewArrival-8]: [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
 [^KOTOR37-PM2-9]: [[Knights of the Old Republic 37|*Knights of the Old Republic* 37]]
 [^KOTORH-10]: *[[Star Wars - Knights of the Old Republic Handbook|Star Wars: Knights of the Old Republic Handbook]]*
 [^KOTOR10-F3-11]: [[Knights of the Old Republic 10|*Knights of the Old Republic* 10]]
-[^Faraway-Star-Wars-Knights-of-the-Old-Republic-36-12]: [*Star Wars: Knights of the Old Republic #36*](https://www.farawaypress.com/comics/swknights/swkotor36.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922111138/https://www.farawaypress.com/comics/swknights/swkotor36.html))
+[^Faraway-Star-Wars-Knights-of-the-Old-Republic-36-12]: [*Star Wars: Knights of the Old Republic #36*](https://www.farawaypress.com/comics/swknights/swkotor36.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160314121429/https://www.farawaypress.com/comics/swknights/swkotor36.html))
 
 In other languages
 

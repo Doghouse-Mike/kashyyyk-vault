@@ -1,11 +1,17 @@
 ---
 title: "Category:Detention Level locations"
+aliases:
+  - "Category:Detention Level locations"
+source: "https://starwars.fandom.com/wiki/Category:Detention_Level_locations"
+revision: 15711376
+archived: 2026-12-21
+categories:
+  - "[[Category - DS-1 Orbital Battle Station locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Detention Level locations
+This category is for locations on the [[Detention Level]] of the [[DS-1 Orbital Battle Station]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

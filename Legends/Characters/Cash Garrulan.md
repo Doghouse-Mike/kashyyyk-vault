@@ -3,8 +3,8 @@ title: "Cash Garrulan"
 aliases:
   - "Garrulan"
 source: "https://starwars.fandom.com/wiki/Cash_Garrulan"
-revision: 15628492
-archived: 2026-12-02
+revision: 15906004
+archived: 2026-12-21
 categories:
   - "[[Category - Black Sun members]]"
   - "[[Category - Information brokers]]"
@@ -46,7 +46,7 @@ tags:
 
 > "*he's not a Hutt. He deals in, well, wholesale commodities.*"
 >
-> ―[[Roan Shryne]]
+> ―[[Roan Shryne - Legends|Roan Shryne]]
 >
 
 ![Shryne, whom Garrulan worked for as an informant.|207](https://static.wikia.nocookie.net/starwars/images/4/40/Shryne.jpg/revision/latest/scale-to-width-down/800)
@@ -56,7 +56,7 @@ tags:
 
 Shryne, whom Garrulan worked for as an informant.
 
-Shortly before the [[Clone Wars - Legends|Clone Wars]], [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne]] attempted to shut down Garrulan's operations, but instead the two reached an agreement, and Garrulan became Shryne's informant on the [[Confederacy of Independent Systems - Legends|Separatist]] military buildup.[^Dark-Lord-1]
+Shortly before the [[Clone Wars - Legends|Clone Wars]], [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne - Legends|Roan Shryne]] attempted to shut down Garrulan's operations, but instead the two reached an agreement, and Garrulan became Shryne's informant on the [[Confederacy of Independent Systems - Legends|Separatist]] military buildup.[^Dark-Lord-1]
 
 Retiring to Murkhana after leaving [[Black Sun - Legends|Black Sun]], Cash still was in contact with Shryne, as part of a deal with the [[Jedi High Council - Legends|Jedi High Council]]. Following [[Order 66 - Legends|Order 66]] and the rise of the [[Galactic Empire - Legends|Galactic Empire]], he helped Shryne and [[Padawan - Legends|Padawan]] [[Olee Starstone]] escape Murkhana after informing them of the [[Operation - Knightfall - Legends|attack]] on the [[Jedi Temple - Legends|Jedi Temple]]. He set up the *[[Dead Ringer]]* as a decoy while sneaking the two Jedi off aboard a [[CloakShape fighter - Legends|CloakShape fighter]]. However, before leaving, the former [[Vigo - Legends|Vigo]] had to face interrogation from the [[Sith Lord - Legends|Sith Lord]] [[Anakin Skywalker - Legends|Darth Vader]].[^Dark-Lord-1]
 
@@ -68,7 +68,7 @@ Cash himself escaped the system in his [[Skiff - Legends|SoroSuub Skiff]], short
 > "*I don't owe Cash anything.*"\
 > "*Then do it to honor his memory. Imperials caught up with him soon after Murkhana. He's dead, Roan.*"
 >
-> ―[[Jula Shryne]] persuading [[Roan Shryne|her son]] to help pick up senator [[Fang Zar - Legends|Fang Zar]]
+> ―[[Jula Shryne]] persuading [[Roan Shryne - Legends|her son]] to help pick up senator [[Fang Zar - Legends|Fang Zar]]
 >
 
 After Murkhana, Cash escaped. However, he was soon hunted down and killed by the [[Galactic Empire - Legends|Imperials]].[^Dark-Lord-1]

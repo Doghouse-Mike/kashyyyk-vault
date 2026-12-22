@@ -1,15 +1,29 @@
 ---
 title: "Category:Galactic Republic organizations"
+aliases:
+  - "Category:Galactic Republic organizations"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_organizations"
+revision: 15340674
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic]]"
+  - "[[Category - Organizations by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for organizations affiliated with the [[Galactic Republic]].
 
-# Galactic Republic organizations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Organizaciones_de_la_Rep%C3%BAblica_Gal%C3%A1ctica)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Organisations_R%C3%A9publicaines)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Cumhuriyet_organizasyonlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (145)
+## Pages in this category (157)
 
 - [[Advanced Development Laboratories]]
 - [[Agriculture Administration]]
@@ -18,7 +32,19 @@ tags:
 - [[Ando Demilitarization Observation Group]]
 - [[Belsavis Control]]
 - [[Belsavis Orbital security]]
+- [[Biological Warfare Sub-division]]
 - [[Cartography and Surveying]]
+- [[Category - Communications teams|Category:Communications teams]]
+- [[Category - Coruscant Rescue Ops|Category:Coruscant Rescue Ops]]
+- [[Category - Galactic Republic corporations|Category:Galactic Republic corporations]]
+- [[Category - Galactic Republic intelligence organizations|Category:Galactic Republic intelligence organizations]]
+- [[Category - Galactic Republic law enforcement|Category:Galactic Republic law enforcement]]
+- [[Category - Galactic Republic ministries and bureaus|Category:Galactic Republic ministries and bureaus]]
+- [[Category - Galactic Senate organizations|Category:Galactic Senate organizations]]
+- [[Category - General Ministry Institutes|Category:General Ministry Institutes]]
+- [[Category - Organizations of the Office of the Supreme Chancellor|Category:Organizations of the Office of the Supreme Chancellor]]
+- [[Category - Outer Rim Exploration Teams|Category:Outer Rim Exploration Teams]]
+- [[Category - Republic Military organizations|Category:Republic Military organizations]]
 - [[Civilian exploratory corps]]
 - [[CoCo District Constabulary]]
 - [[Commission for the Protection of the Republic]]

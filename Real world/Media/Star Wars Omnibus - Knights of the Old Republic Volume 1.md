@@ -5,8 +5,8 @@ aliases:
   - "Omnibus: Knights of the Old Republic Volume 1"
   - "Omnibus: Knights of the Old Republic, Volume 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Omnibus:_Knights_of_the_Old_Republic_Volume_1"
-revision: 15691206
-archived: 2026-12-03
+revision: 15893734
+archived: 2026-12-21
 categories:
   - "[[Category - 2013 releases]]"
   - "[[Category - Legends media]]"
@@ -73,14 +73,14 @@ tags:
 [^Vol-1]: ***Star Wars Omnibus: Knights of the Old Republic Volume 1***
 [^DH-2]: [Star Wars Omnibus: Knights of the Old Republic Volume 1 TPB](https://www.darkhorse.com/Books/23-684/Star-Wars-Omnibus-Knights-of-the-Old-Republic-Volume-1-TPB) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200628183807/https://www.darkhorse.com/Books/23-684/Star-Wars-Omnibus-Knights-of-the-Old-Republic-Volume-1-TPB))
 [^DH-1-3]: [Star Wars: Knights of the Old Republic #1](https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200218120523/https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1))
-[^Miller-4]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
+[^Miller-4]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
 
 ## External links
 
 - [Star Wars Omnibus: Knights of the Old Republic Volume 1 TPB](https://www.darkhorse.com/Books/23-684/Star-Wars-Omnibus-Knights-of-the-Old-Republic-Volume-1-TPB) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200628183807/https://www.darkhorse.com/Books/23-684/Star-Wars-Omnibus-Knights-of-the-Old-Republic-Volume-1-TPB))
 - [Star Wars: Knights of the Old Republic #1](https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200218120523/https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1))
-- [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
-- [*Star Wars Omnibus: Knights of the Old Republic Vol. 1*](https://www.farawaypress.com/fiction/books/swomnibuskotor1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200228183548/https://www.farawaypress.com/fiction/books/swomnibuskotor1.html))
+- [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
+- [*Star Wars Omnibus: Knights of the Old Republic Vol. 1*](https://www.farawaypress.com/fiction/books/swomnibuskotor1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200228183548/https://www.farawaypress.com/fiction/books/swomnibuskotor1.html))
 
 In other languages
 

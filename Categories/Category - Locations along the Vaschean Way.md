@@ -1,11 +1,16 @@
 ---
 title: "Category:Locations along the Vaschean Way"
+aliases:
+  - "Category:Locations along the Vaschean Way"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Vaschean_Way"
+revision: 15117970
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Vaschean Way
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

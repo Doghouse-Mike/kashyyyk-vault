@@ -1,11 +1,16 @@
 ---
 title: "Category:Stock exchanges"
+aliases:
+  - "Category:Stock exchanges"
+source: "https://starwars.fandom.com/wiki/Category:Stock_exchanges"
+revision: 7152652
+archived: 2026-12-22
+categories:
+  - "[[Category - Economic institutions]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stock exchanges
+This category is for stock exchanges.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

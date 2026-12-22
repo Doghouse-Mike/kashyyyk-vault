@@ -1,11 +1,17 @@
 ---
 title: "Category:Debris fields"
+aliases:
+  - "Category:Debris fields"
+source: "https://starwars.fandom.com/wiki/Category:Debris_fields"
+revision: 14931691
+archived: 2026-12-21
+categories:
+  - "[[Category - Structures]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Debris fields
+This category is for debris fields in [[Realspace|space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

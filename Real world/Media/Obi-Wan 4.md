@@ -1,8 +1,8 @@
 ---
 title: "Obi-Wan 4"
 source: "https://starwars.fandom.com/wiki/Obi-Wan_4"
-revision: 15810239
-archived: 2026-12-02
+revision: 15898397
+archived: 2026-12-21
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -121,7 +121,7 @@ Droid models
 
 Events
 
-| - [[Imperial Era]] - [[Republic Era]] (In flashback(s))   - [[Attack on Atraken]] (Mentioned only)   - [[Battle of Saleucami (Mekedrix)\|Battle of Saleucami]] (First appearance) (In flashback(s))   - [[Clone Wars]] (In flashback(s))     - [[Battle of Abrion Bridge]] (In flashback(s))     - [[Battle of Ryloth]] (In flashback(s))     - Blockade at Herdessa (Mentioned only) (In flashback(s))     - [[Devaron massacre]] (In flashback(s))   - [[Invasion of Naboo]] (In flashback(s))     - [[Battle of Naboo]] (In flashback(s))   - [[Jedi-Sith War]] (Mentioned only)   - [[Mission to Ando (Mekedrix)\|Mission to Ando]] (First appearance) (In flashback(s))   - [[Mission to Codia's second moon]] (Indirect mention only) (In flashback(s))   - [[Raid on Minntooine]] (First appearance) (In flashback(s)) |
+| - [[Imperial Era]] - [[Republic Era]] (In flashback(s))   - [[Battle of Saleucami (Mekedrix)\|Battle of Saleucami]] (First appearance) (In flashback(s))   - [[Clone Wars]] (In flashback(s))     - [[Battle of Abrion Bridge]] (In flashback(s))     - [[Battle of Ryloth]] (In flashback(s))     - [[Blockade at Herdessa]] (Mentioned only) (In flashback(s))     - [[Devaron massacre]] (In flashback(s))     - [[Fall of Atraken]] (First appearance) (In flashback(s))   - [[Invasion of Naboo]] (In flashback(s))     - [[Battle of Naboo]] (In flashback(s))   - [[Jedi-Sith War]] (Mentioned only)   - [[Mission to Ando (Mekedrix)\|Mission to Ando]] (First appearance) (In flashback(s))   - [[Mission to Codia's second moon]] (Indirect mention only) (In flashback(s))   - [[Raid on Minntooine]] (First appearance) (In flashback(s)) |
 | --- |
 
 Locations

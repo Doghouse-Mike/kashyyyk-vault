@@ -1,10 +1,11 @@
 ---
 title: "Unidentified Moff (Tivva)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Moff_(Tivva)"
-revision: 15808587
-archived: 2026-12-03
+revision: 15897208
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Moffs and Grand Moffs of the Sith Empire]]"
@@ -20,6 +21,7 @@ tags:
 > | Born | c. [[3703 BBY]][^And-the-Old-Moff-1] |
 > | **Descriptive information** | |
 > | Gender | [[Gender - Legends\|Male]][^And-the-Old-Moff-1] |
+> | Pronouns | He/him[^And-the-Old-Moff-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]][^And-the-Old-Moff-1] |
 

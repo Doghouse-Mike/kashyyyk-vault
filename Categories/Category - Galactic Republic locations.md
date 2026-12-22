@@ -1,15 +1,29 @@
 ---
 title: "Category:Galactic Republic locations"
+aliases:
+  - "Category:Galactic Republic locations"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_locations"
+revision: 15340673
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic]]"
+  - "[[Category - Locations by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations affiliated with the [[Galactic Republic]].
 
-# Galactic Republic locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_la_Rep%C3%BAblica_Gal%C3%A1ctica)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_de_la_R%C3%A9publique_Galactique)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%9B%E1%83%93%E1%83%94%E1%83%91%E1%83%90%E1%83%A0%E1%83%94%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Cumhuriyet_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (197)
+## Pages in this category (205)
 
 - [[500 Republica]]
 - [[500 Republica - Legends|500 Republica/Legends]]
@@ -32,6 +46,14 @@ tags:
 - [[Capitol]]
 - [[Carbon processing center]]
 - [[Carnival District]]
+- [[Category - Galactic Republic academies|Category:Galactic Republic academies]]
+- [[Category - Galactic Republic astronomical objects|Category:Galactic Republic astronomical objects]]
+- [[Category - Galactic Republic cities|Category:Galactic Republic cities]]
+- [[Category - Galactic Republic military bases|Category:Galactic Republic military bases]]
+- [[Category - Galactic Republic scientific facilities|Category:Galactic Republic scientific facilities]]
+- [[Category - Galactic Republic space stations|Category:Galactic Republic space stations]]
+- [[Category - Installations of the Republic Strategic Information Service|Category:Installations of the Republic Strategic Information Service]]
+- [[Category - Republic Executive Building locations|Category:Republic Executive Building locations]]
 - [[Cells 49557Ceta]]
 - [[Central District]]
 - [[Central power distribution grid]]

@@ -3,12 +3,12 @@ title: "Rough and Tundra"
 aliases:
   - "Rough and Tundra: Adventure Settings and Scenarios for the Greater Javin"
 source: "https://starwars.fandom.com/wiki/Rough_and_Tundra"
-revision: 14757329
-archived: 2026-12-03
+revision: 15898278
+archived: 2026-12-21
 categories:
   - "[[Category - 2004 miscellaneous releases]]"
   - "[[Category - Legends media]]"
-  - "[[Category - Wizards of the Coast articles]]"
+  - "[[Category - Wizards.com web supplements]]"
 kind: "Media"
 tags:
   - fandom/starwars

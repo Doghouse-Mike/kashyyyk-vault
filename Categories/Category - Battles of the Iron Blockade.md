@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Iron Blockade"
+aliases:
+  - "Category:Battles of the Iron Blockade"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Iron_Blockade"
+revision: 11592614
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Iron Blockade
+This category is for battles of the [[Iron Blockade]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

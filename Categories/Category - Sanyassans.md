@@ -1,11 +1,21 @@
 ---
 title: "Category:Sanyassans"
+aliases:
+  - "Category:Sanyassans"
+source: "https://starwars.fandom.com/wiki/Category:Sanyassans"
+revision: 15171876
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sanyassan - Legends|Sanyassans]].
 
-# Sanyassans
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sanyassal%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Jedi strike teams"
+aliases:
+  - "Category:Jedi strike teams"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_strike_teams"
+revision: 12775191
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi Order organizations]]"
+  - "[[Category - Strike teams]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jedi strike teams
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

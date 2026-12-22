@@ -1,11 +1,23 @@
 ---
 title: "Category:Telosians"
+aliases:
+  - "Category:Telosians"
+source: "https://starwars.fandom.com/wiki/Category:Telosians"
+revision: 11953785
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Natives of [[Telos IV]], including the residents of [[Citadel Station]].
 
-# Telosians
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Telosianer)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Telosianos)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Telosianos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Blaster shotguns"
+aliases:
+  - "Category:Blaster shotguns"
+source: "https://starwars.fandom.com/wiki/Category:Blaster_shotguns"
+revision: 12006226
+archived: 2026-12-21
+categories:
+  - "[[Category - Blaster weaponry]]"
+  - "[[Category - Shotguns]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Blaster shotguns
+[[Blaster - Legends|Blaster]] [[Shotgun - Legends|shotguns]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Zed"
 aliases:
   - "Unit Zed"
 source: "https://starwars.fandom.com/wiki/Zed"
-revision: 15658866
-archived: 2026-12-03
+revision: 15894819
+archived: 2026-12-21
 categories:
   - "[[Category - 501-Z police droids]]"
   - "[[Category - Droids with masculine programming]]"
@@ -60,6 +60,7 @@ tags:
 - *[[The New Essential Guide to Characters]]*
 - [[The Official Star Wars Fact File 25|*The Official Star Wars Fact File* 25]] POL 1-2: 501-Z Police Droid
 - [[The Official Star Wars Fact File 38|*The Official Star Wars Fact File* 38]] WRE 1-4: GRZ-6B Wrecker Droid
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 In other languages

@@ -1,8 +1,8 @@
 ---
 title: "Assault gunboat"
 source: "https://starwars.fandom.com/wiki/Assault_gunboat"
-revision: 15698876
-archived: 2026-12-02
+revision: 15904930
+archived: 2026-12-21
 categories:
   - "[[Category - Assault ship classes]]"
   - "[[Category - Canon articles]]"
@@ -13,7 +13,7 @@ ship_class: "Shuttles & small craft"
 tags:
   - fandom/starwars
 ---
-An **assault gunboat** was a type of [[Gunboat|gunboat]] that was used by the [[Imperial Navy|naval forces]] of the [[Galactic Empire]][^Dawn-1] and other parties.[^BMF-99-2] [[Imperial I-class Star Destroyer|*Imperial I*-class Star Destroyers]] carried five of this type of gunboat[^BMF-23-3] and [[Death Star's fleet]] was composed of hundreds of [[Starship|starships]], that ranged from [[Dreadnought|dreadnoughts]] to assault gunboats.[^Dawn-1] The [[SS-54 assault ship]] was a class of assault gunboat that was mistakenly registered as a [[Light freighter|light freighter]].[^BMF-99-2]
+An **assault gunboat** was a type of [[Gunboat|gunboat]] that was used by the [[Imperial Navy|naval forces]] of the [[Galactic Empire]][^Dawn-1] and other parties.[^BMF-99-2] [[Imperial I-class Star Destroyer|*Imperial I*-class Star Destroyers]] carried five of this type of gunboat.[^BMF-23-3] The [[Death Star's fleet]] was composed of hundreds of [[Starship|starships]], that ranged from [[Dreadnought|dreadnoughts]] to assault gunboats.[^Dawn-1] The [[SS-54 assault ship]] was a class of assault gunboat that was mistakenly registered as a [[Light freighter|light freighter]].[^BMF-99-2]
 
 ## Sources
 
@@ -21,6 +21,7 @@ An **assault gunboat** was a type of [[Gunboat|gunboat]] that was used by the [[
 - [[Star Wars - Build the Millennium Falcon 99|*Star Wars: Build the Millennium Falcon* 99]] [[Starship Fact File|Starship Fact File: SS-54 Assault Ship *Halo*]]
 - *[[Dawn of Rebellion]]*
 - "[[Republic, Rebel, and Resistance Starfighters]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+- *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 
 ## Notes and references
 

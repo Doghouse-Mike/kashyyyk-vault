@@ -1,11 +1,16 @@
 ---
 title: "Category:Slimes"
+aliases:
+  - "Category:Slimes"
+source: "https://starwars.fandom.com/wiki/Category:Slimes"
+revision: 15632418
+archived: 2026-12-22
+categories:
+  - "[[Category - Substances]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Slimes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

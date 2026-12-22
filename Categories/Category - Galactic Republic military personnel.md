@@ -1,15 +1,29 @@
 ---
 title: "Category:Galactic Republic military personnel"
+aliases:
+  - "Category:Galactic Republic military personnel"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_military_personnel"
+revision: 15330467
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic individuals]]"
+  - "[[Category - Military personnel]]"
+  - "[[Category - Republic Military]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for soldiers who served in one of the [[Galactic Republic - Legends|Galactic Republic's]] military organizations.
 
-# Galactic Republic military personnel
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Personal_militar_de_la_Rep%C3%BAblica_Gal%C3%A1ctica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%AB%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Cumhuriyet_askeri_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (143)
+## Pages in this category (152)
 
 - [[Adar Tallon]]
 - [[Aelan Kalder]]
@@ -37,6 +51,15 @@ tags:
 - [[Camrov]]
 - [[Cara (Revanite)]]
 - [[Cash Zarrin]]
+- [[Category - Galactic Republic enlisted personnel|Category:Galactic Republic enlisted personnel]]
+- [[Category - Galactic Republic military officers|Category:Galactic Republic military officers]]
+- [[Category - Galactic Republic military sergeants|Category:Galactic Republic military sergeants]]
+- [[Category - Galactic Republic soldiers|Category:Galactic Republic soldiers]]
+- [[Category - Grand Army of the Republic personnel|Category:Grand Army of the Republic personnel]]
+- [[Category - Republic Army personnel|Category:Republic Army personnel]]
+- [[Category - Republic Defense Coalition personnel|Category:Republic Defense Coalition personnel]]
+- [[Category - Republic High Command personnel|Category:Republic High Command personnel]]
+- [[Category - Republic Navy personnel|Category:Republic Navy personnel]]
 - [[Colsan]]
 - [[Dael]]
 - [[Danstrom]]

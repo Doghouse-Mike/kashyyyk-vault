@@ -6,8 +6,8 @@ aliases:
   - "Jimmy"
   - "Solo, Anakin"
 source: "https://starwars.fandom.com/wiki/Anakin_Solo"
-revision: 15794040
-archived: 2026-12-02
+revision: 15897374
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Engineers]]"
@@ -449,7 +449,7 @@ Anakin and his siblings fight the voxyn
 
 Soon afterward, [[Bela Hara]] was killed, and Tesar Sebatyne took possession of her white-bladed lightsaber. The teams third Barabel member, Bela's hatchmate [[Krasov Hara]], was also killed with voxyn acid in her face. The team soon discovered an escape ship, the *[[Tachyon Flier]]*. Lomi Plo and Welk, sensing that the mission was taking a downward turn and considering Anakin suicidal since he did not have an escape route, stole the ship, which had the wounded Raynar Thul aboard, and wiped most of the team's memory of them. Shortly afterward, Anakin stayed behind in a [[Grashal]] to fight off as many Yuuzhan Vong as he could and give the rest of the team time to accomplish the mission. Tahiri, weeping, rejected him a last goodbye kiss, saying he'd have to return for it.[^Star-by-Star-3]
 
-Anakin was unable to return, as the Vong overwhelmed him, and he began fighting them in an intense battle, pouring [[Electric Judgment|pure white energy]] from his fingers to disintegrate the warriors. The [[Force energy]] that he drew upon overwhelmed a damaged body; having been mortally wounded going to his sister's aid, as Anakin died a beacon of light surrounded by the Yuuzhan Vong.[^Star-by-Star-3]
+Anakin was unable to return, as the Vong overwhelmed him, and he began fighting them in an intense battle, pouring [[Electric Judgment|pure white energy]] from his fingers to disintegrate the warriors. The [[Force energy]] that he drew upon overwhelmed a damaged body; having been mortally wounded going to his sister's aid, Anakin died a beacon of light surrounded by the Yuuzhan Vong.[^Star-by-Star-3]
 
 The remaining team members were assisted by the alien Vergere, who gave Jacen Anakin's lightsaber, while Jaina, Tahiri, and some others went to recover Anakin's corpse. Jacen, Tesar, and the rest assaulted the voxyn queen's cavern, and Anakin's older brother killed the queen by using the Force to make her tail go into a void created by a dovin basal. Jaina and the others managed to steal Nom Anor's ship, the [[Trickster|*Ksstarr*]], but Jacen was captured.[^Star-by-Star-3]
 

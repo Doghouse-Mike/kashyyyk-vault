@@ -1,11 +1,17 @@
 ---
 title: "Category:Dalnan food"
+aliases:
+  - "Category:Dalnan food"
+source: "https://starwars.fandom.com/wiki/Category:Dalnan_food"
+revision: 13123098
+archived: 2026-12-21
+categories:
+  - "[[Category - Food by culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dalnan food
+This category is for [[Dalnan]] food and beverages.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

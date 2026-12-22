@@ -1,15 +1,15 @@
 ---
 title: "CG Guardian"
 source: "https://starwars.fandom.com/wiki/CG_Guardian"
-revision: 15875107
-archived: 2026-12-02
+revision: 15903992
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars game developers]]"
 kind: "People"
 tags:
   - fandom/starwars
 ---
-‡ **CG\_Guardian** is a designer for *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]*.[^SWGOH-1]
+**CG\_Guardian** is a designer for *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]*.[^SWGOH-1]
 
 ## Works
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Malkite Poisoners"
+aliases:
+  - "Category:Malkite Poisoners"
+source: "https://starwars.fandom.com/wiki/Category:Malkite_Poisoners"
+revision: 14621527
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for subjects relating to the [[Malkite Poisoners]].
 
-# Malkite Poisoners
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Malkite_Zehirleyicileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

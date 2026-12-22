@@ -1,8 +1,8 @@
 ---
 title: "Dust-mouse"
 source: "https://starwars.fandom.com/wiki/Dust-mouse"
-revision: 15320032
-archived: 2026-12-02
+revision: 15887575
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of unspecified diet]]"
   - "[[Category - Legends articles]]"
@@ -17,4 +17,4 @@ A **dust-mouse** was a creature, presumably a [[Mouse - Legends|mouse]], that li
 
 ## Appearances
 
-- *[[The Crystal Star]]*
+- *[[The Crystal Star]]* (First mentioned)

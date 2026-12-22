@@ -5,9 +5,10 @@ aliases:
   - "Hyperspace jump beacon"
   - "Jump gate"
 source: "https://starwars.fandom.com/wiki/Hyperspace_beacon/Legends"
-revision: 15558027
-archived: 2026-12-02
+revision: 15895972
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Hyperspace communications]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Navigational technology]]"
@@ -101,4 +102,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Baliza_hiperespacial/Leyendas)
 
 - Related categories:
-- Hyperspace beacons
+- [[Category - Hyperspace beacons|Hyperspace beacons]]

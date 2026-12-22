@@ -1,11 +1,17 @@
 ---
 title: "Category:Stassians"
+aliases:
+  - "Category:Stassians"
+source: "https://starwars.fandom.com/wiki/Category:Stassians"
+revision: 7901685
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stassians
+The category is for all [[Stassian|Stassians]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

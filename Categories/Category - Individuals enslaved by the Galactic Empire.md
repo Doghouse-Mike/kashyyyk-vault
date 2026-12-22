@@ -1,11 +1,23 @@
 ---
 title: "Category:Individuals enslaved by the Galactic Empire"
+aliases:
+  - "Category:Individuals enslaved by the Galactic Empire"
+source: "https://starwars.fandom.com/wiki/Category:Individuals_enslaved_by_the_Galactic_Empire"
+revision: 12950747
+archived: 2026-12-22
+categories:
+  - "[[Category - Enslaved individuals]]"
+  - "[[Category - Personnel of the Galactic Empire]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals [[Slavery|enslaved]] by the [[Galactic Empire]] or one of its officials.
 
-# Individuals enslaved by the Galactic Empire
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%94%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk_k%C3%B6leleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

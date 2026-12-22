@@ -1,11 +1,23 @@
 ---
 title: "Category:Star systems in Hutt Space"
+aliases:
+  - "Category:Star systems in Hutt Space"
+source: "https://starwars.fandom.com/wiki/Category:Star_systems_in_Hutt_Space"
+revision: 15563003
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in Hutt Space]]"
+  - "[[Category - Star systems by region]]"
+  - "[[Category - Star systems in the Slice]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star system|star systems]] located in [[Hutt Space]].
 
-# Star systems in Hutt Space
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%90%E1%83%A2%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%98%E1%83%95%E1%83%A0%E1%83%AA%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

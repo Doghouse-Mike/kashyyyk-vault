@@ -3,8 +3,8 @@ title: "Luci Gorz"
 aliases:
   - "Luci Yurak"
 source: "https://starwars.fandom.com/wiki/Luci_Gorz"
-revision: 15794422
-archived: 2026-12-02
+revision: 15899712
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Starfighter Corps personnel]]"
   - "[[Category - Canon articles]]"
@@ -64,7 +64,7 @@ Luci Gorz grew up on Eriadu.
 
 Luci Yurak [[Homeworld|grew up]] on [[Eriadu]], an [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] known for its loyalty to the [[Galactic Empire]] during its [[Imperial Era|reign]]. Her [[Parent|father]], [[Toln Yurak]], served as a [[Colonel|colonel]] in the [[Imperial Army]] and believed in the importance of [[Imperial Military|military service]], too caught up in its pomp and grandeur to see the Empire for the tyranny it was. Gorz, however, did not want to fight or [[Death|die]] for the Imperial cause and so joined up with the [[Alliance to Restore the Republic]] as a [[Starfighter|starfighter]] [[Rebel pilot|pilot]] in its [[Rebel Alliance Starfighter Corps|Starfighter Corps]] to oppose the Empire. She took on a new name, Luci Gorz, to avoid the scrutiny of [[Rebel Alliance Intelligence Service|Alliance Intelligence]] over her connection to her [[Gender|father]], knowing that if either faction found out her true identity, then both she and her father would likely be arrested.[^Pilots-1]
 
-Both Gorz and her father survived the [[Galactic Civil War]], in which the Alliance, and then its successor state the [[New Republic]], fought against the Empire and eventually [[Battle of Jakku|defeated]] them[^Pilots-1] in [[5 ABY]].[^Timelines-2] After the war, she returned home to Eriadu to see her family, but spent the whole flight there trying not to be sick from anxiety. However, upon her arrival, Yurak hugged her and apologized, relieved that she was still alive.[^Pilots-1]
+Both Gorz and her father survived the [[Galactic Civil War]], in which the Alliance, and then its successor state the [[New Republic]], fought against the Empire and eventually [[Battle of Jakku|defeated]] it[^Pilots-1] in [[5 ABY]].[^Timelines-2] After the war, she returned home to Eriadu to see her family, but spent the whole flight there trying not to be sick from anxiety. However, upon her arrival, Yurak hugged her and apologized, relieved that she was still alive.[^Pilots-1]
 
 ### Interviewed
 
@@ -77,7 +77,7 @@ Both Gorz and her father survived the [[Galactic Civil War]], in which the Allia
 > ―Corwi Selgrothe and Luci Gorz
 >
 
-Shortly after the war, Gorz was one of several [[Pilot|pilots]] interviewed in preparation for the planned [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] exhibition at the [[Museum for Galactic Conflict]] on the planet [[Coruscant]]. She was interviewed by the former [[Journalist|journalist]] [[Corwi Selgrothe]], who asked about how she left Eriadu and joined the Alliance, expressing alarm at Gorz's admittance that she had concealed her identity. Selgrothe also asked about Gorz's reunion with her father after the war, causing Gorz to cry when she described it, but admitted that she did not know how their relationship would work going forward as they could not undo the past. Selgrothe suggested that instead they use the new peace to start fresh.[^Pilots-1]
+Shortly after the war, Gorz was one of several [[Pilot|pilots]] interviewed in preparation for the planned [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] exhibition at the [[Museum for Galactic Conflict]] on the planet [[Coruscant]]. She was interviewed by the former [[Journalist|journalist]] [[Corwi Selgrothe]], who asked about how she left Eriadu and joined the Alliance, expressing alarm at Gorz's admittance that she had concealed her identity. Selgrothe also asked about Gorz's reunion with her father after the war, causing Gorz to cry when she described it. The pilot admitted that she did not know how their relationship would work going forward as they could not undo the past. Selgrothe suggested that instead they use the new peace to start fresh.[^Pilots-1]
 
 ![A white-haired Wedge Antilles in an orange flight suit and white flak vest aboard the Millennium Falcon during the Battle of Exegol.|250](https://static.wikia.nocookie.net/starwars/images/8/82/Wedge_TROS.jpg/revision/latest/scale-to-width-down/800)
 

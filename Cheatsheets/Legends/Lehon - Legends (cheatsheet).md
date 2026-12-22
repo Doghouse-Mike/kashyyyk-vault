@@ -75,7 +75,7 @@ tags:
 > **Day / year:** 18 standard hours / 278 local days  
 > **Climate:** Tropical  
 > **Terrain:** Oceans, Tropical islands, Rocky outcroppings  
-> **Fauna:** [[Rancor - Legends]], [[Acklay - Legends]], [[Gizka - Legends]]  
+> **Fauna:** [[Rancor - Legends]], [[Acklay - Legends]], [[Gizka - Legends]], [[Insect - Legends]], [[Bird - Legends]], [[Unidentified six-legged feline]]  
 
 > [!info] People & power
 > **Population:** Modern: None; Historic: 11 billion; 90% Rakata; 10% other slave species  

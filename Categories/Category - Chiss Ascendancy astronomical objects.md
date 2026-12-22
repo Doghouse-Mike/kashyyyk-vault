@@ -1,11 +1,22 @@
 ---
 title: "Category:Chiss Ascendancy astronomical objects"
+aliases:
+  - "Category:Chiss Ascendancy astronomical objects"
+source: "https://starwars.fandom.com/wiki/Category:Chiss_Ascendancy_astronomical_objects"
+revision: 14887382
+archived: 2026-12-21
+categories:
+  - "[[Category - Astronomical objects by affiliation]]"
+  - "[[Category - Chiss Ascendancy locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for astronomical objects located in the [[Chiss Ascendancy]].
 
-# Chiss Ascendancy astronomical objects
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Chiss_Y%C3%BCkseli%C5%9Fi_astronomik_objeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

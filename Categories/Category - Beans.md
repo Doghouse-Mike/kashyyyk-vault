@@ -1,11 +1,20 @@
 ---
 title: "Category:Beans"
+aliases:
+  - "Category:Beans"
+source: "https://starwars.fandom.com/wiki/Category:Beans"
+revision: 15000126
+archived: 2026-12-21
+categories:
+  - "[[Category - Edible nuts and seeds]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for beans.
 
-# Beans
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Beans)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,21 @@
 ---
 title: "Category:Mountain ranges"
+aliases:
+  - "Category:Mountain ranges"
+source: "https://starwars.fandom.com/wiki/Category:Mountain_ranges"
+revision: 13398079
+archived: 2026-12-22
+categories:
+  - "[[Category - Mountains]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Mountain - Legends|mountain]] ranges.
 
-# Mountain ranges
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%97%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A5%E1%83%94%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

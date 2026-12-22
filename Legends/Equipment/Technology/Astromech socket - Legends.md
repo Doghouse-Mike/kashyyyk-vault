@@ -7,8 +7,8 @@ aliases:
   - "Droid coupling"
   - "Droid slot"
 source: "https://starwars.fandom.com/wiki/Astromech_socket/Legends"
-revision: 15756599
-archived: 2026-12-02
+revision: 15896570
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starship components]]"
@@ -61,6 +61,7 @@ An **astromech socket** or **astromech slot** was a component aboard [[Starfight
 - *[[The Essential Guide to Droids]]*
 - *[[Star Wars - Rogue Squadron - The Official Nintendo Player's Guide|Star Wars: Rogue Squadron: The Official Nintendo Player's Guide]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- [[Dané, Assassin]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508212316/http://www.wizards.com/starwars/article.asp?x=sw20010215c4)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c4) is defunct)
 - *[[The New Essential Guide to Droids]]*
 - *[[Star Wars Blueprints - The Ultimate Collection|Star Wars Blueprints: The Ultimate Collection]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]

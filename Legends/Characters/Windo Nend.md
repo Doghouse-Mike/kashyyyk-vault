@@ -3,14 +3,14 @@ title: "Windo Nend"
 aliases:
   - "Warble"
 source: "https://starwars.fandom.com/wiki/Windo_Nend"
-revision: 15465086
-archived: 2026-12-03
+revision: 15893341
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Jedi Commanders]]"
   - "[[Category - Jedi trainees of the Jedi Order]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
+  - "[[Category - Quara]]"
 homeworld:
   - "[[Ando - Legends]]"
 continuity: "Legends"

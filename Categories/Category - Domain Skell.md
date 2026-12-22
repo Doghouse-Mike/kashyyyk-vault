@@ -1,11 +1,16 @@
 ---
 title: "Category:Domain Skell"
+aliases:
+  - "Category:Domain Skell"
+source: "https://starwars.fandom.com/wiki/Category:Domain_Skell"
+revision: 15046708
+archived: 2026-12-21
+categories:
+  - "[[Category - Yuuzhan Vong]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Domain Skell
+This category is for members of [[Domain Skell]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

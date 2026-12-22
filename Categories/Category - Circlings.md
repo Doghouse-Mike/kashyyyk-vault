@@ -1,11 +1,16 @@
 ---
 title: "Category:Circlings"
+aliases:
+  - "Category:Circlings"
+source: "https://starwars.fandom.com/wiki/Category:Circlings"
+revision: 11652502
+archived: 2026-12-21
+categories:
+  - "[[Category - Quesoth]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Circlings
+This category is for [[Circling (disambiguation)|Circlings]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

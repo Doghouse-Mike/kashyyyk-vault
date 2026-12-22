@@ -3,8 +3,8 @@ title: "July 2"
 aliases:
   - "Jul 2"
 source: "https://starwars.fandom.com/wiki/July_2"
-revision: 15696727
-archived: 2026-12-02
+revision: 15895858
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -28,7 +28,7 @@ tags:
 
 ## Notes and references
 
-[^Brock-Peters-1]: [Brock Peters of 'To Kill a Mockingbird' Is Dead at 78](https://www.nytimes.com/2005/08/24/movies/brock-peters-of-to-kill-a-mockingbird-is-dead-at-78.html) by Mel Watkins on [*The New York Times*](https://en.wikipedia.org/wiki/The_New_York_Times) ([[August 24]], [[2005]]) ([backup link](https://web.archive.org/web/20230812212022/https://www.nytimes.com/2005/08/24/movies/brock-peters-of-to-kill-a-mockingbird-is-dead-at-78.html))
+[^Brock-Peters-1]: [Brock Peters](https://www.britannica.com/biography/Brock-Peters) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260901015420/https://www.britannica.com/biography/Brock-Peters))
 
 ## External links
 

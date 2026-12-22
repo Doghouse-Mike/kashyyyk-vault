@@ -1,11 +1,17 @@
 ---
 title: "Category:Taymar"
+aliases:
+  - "Category:Taymar"
+source: "https://starwars.fandom.com/wiki/Category:Taymar"
+revision: 11262381
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Taymar
+Members of the [[Taymar]] [[Species|species]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

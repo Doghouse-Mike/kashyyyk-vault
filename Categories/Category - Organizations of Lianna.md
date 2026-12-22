@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of Lianna"
+aliases:
+  - "Category:Organizations of Lianna"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Lianna"
+revision: 14943944
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Organizations of the Tion Cluster]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Lianna
+This category is for organizations of [[Lianna]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

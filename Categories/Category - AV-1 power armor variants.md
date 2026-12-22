@@ -1,11 +1,16 @@
 ---
 title: "Category:AV-1 power armor variants"
+aliases:
+  - "Category:AV-1 power armor variants"
+source: "https://starwars.fandom.com/wiki/Category:AV-1_power_armor_variants"
+revision: 7712495
+archived: 2026-12-21
+categories:
+  - "[[Category - GTU products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# AV-1 power armor variants
+This category is for variants of [[GTU]]'s [[AV-1 power armor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

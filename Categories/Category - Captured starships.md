@@ -1,11 +1,24 @@
 ---
 title: "Category:Captured starships"
+aliases:
+  - "Category:Captured starships"
+source: "https://starwars.fandom.com/wiki/Category:Captured_starships"
+revision: 15106288
+archived: 2026-12-21
+categories:
+  - "[[Category - Starships]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for ships which were captured and recommissioned.
 
-# Captured starships
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Naves_estelares_capturadas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A2%E1%83%90%E1%83%AA%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ele_ge%C3%A7irilen_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

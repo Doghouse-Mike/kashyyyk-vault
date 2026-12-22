@@ -3,8 +3,8 @@ title: "Shydopp pirates"
 aliases:
   - "Dopp-fuil clan"
 source: "https://starwars.fandom.com/wiki/Shydopp_pirates"
-revision: 15632231
-archived: 2026-12-03
+revision: 15898461
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Pirate organizations]]"
@@ -86,6 +86,7 @@ The Shydopp pirates appeared in "[[Chapter 15 - The Believer|Chapter 15: The Bel
 - *[[Star Wars - The Mandalorian Handbook|Star Wars: The Mandalorian Handbook]]*
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 - *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]* (First identified as Dopp-fuil clan)
+- *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
 - [Shydopp Pirate](https://www.starwars.com/databank/shydopp-pirate) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210123023304/https://www.starwars.com/databank/shydopp-pirate))
 - [Shydopp Pirate Skiff](https://www.starwars.com/databank/shydopp-pirate-skiff) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210123023416/https://www.starwars.com/databank/shydopp-pirate-skiff))
 

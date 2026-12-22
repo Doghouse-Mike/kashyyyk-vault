@@ -1,11 +1,17 @@
 ---
 title: "Category:Students of Reena University"
+aliases:
+  - "Category:Students of Reena University"
+source: "https://starwars.fandom.com/wiki/Category:Students_of_Reena_University"
+revision: 15679178
+archived: 2026-12-22
+categories:
+  - "[[Category - Reena University personnel]]"
+  - "[[Category - Students]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Students of Reena University
+This category is for individuals who studied at [[Reena University]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

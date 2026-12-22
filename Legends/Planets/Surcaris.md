@@ -3,8 +3,8 @@ title: "Surcaris"
 aliases:
   - "Sucaris"
 source: "https://starwars.fandom.com/wiki/Surcaris"
-revision: 15789317
-archived: 2026-12-02
+revision: 15906235
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square O-7]]"
@@ -34,7 +34,7 @@ tags:
 > | System | [[Surcaris system - Legends\|Surcaris system]][^EAOC-1] |
 > | Grid square | O-7[^EAOC-1] |
 
-**Surcaris** was a [[Planet - Legends|planet]] in the [[Mid Rim - Legends|Mid Rim's]] [[Trans-Vulta sector - Legends|Trans-Vulta sector]] where a group of [[Mandalorian - Legends|Mandalorian]] [[Mercenary - Legends|mercenaries]], possibly under [[Munin Skirata]], fought. It was also the location where Munin found a young [[Kal Skirata]].
+**Surcaris** was a [[Planet - Legends|planet]] in the [[Mid Rim - Legends|Mid Rim's]] [[Trans-Vulta sector - Legends|Trans-Vulta sector]] where a group of [[Mandalorian - Legends|Mandalorian]] [[Mercenary - Legends|mercenaries]], which included [[Munin Skirata]] and [[Jun Hokan]], fought. It was also the location where Munin found Falin Mattran, a young orphan that he adopted and renamed as [[Kal Skirata]].[^o66-3]
 
 ## Appearances
 
@@ -50,3 +50,4 @@ tags:
 
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Region-2]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the entirety of grid square O-7 in the [[Trans-Hydian - Legends|Trans-Hydian]].
+[^o66-3]: *[[Republic Commando - Order 66|Republic Commando: Order 66]]*

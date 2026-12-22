@@ -4,8 +4,8 @@ aliases:
   - "Chapter 5: Inquisition"
   - "Inquisition (episode)"
 source: "https://starwars.fandom.com/wiki/Chapter_5:_Inquisition"
-revision: 15611346
-archived: 2026-12-02
+revision: 15889362
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -125,7 +125,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix's star system]]       - [[Janix]]         - [[Janix city]]           - [[Buffo's Blurrg Burgers\|Boffo's Blurrg Burgers]] (Advertisement only)           - [[Janix Civil Defense HQ]]           - [[Janix Spaceport]]           - [[Janix Stadium]]           - [[Lawson's apartment home]]           - Sector Two-X (First appearance)             - [[Maul's new safe house]] (First appearance)           - [[Sector 14-Q]]             - [[Maul's safe house]]           - Sector 27 (First appearance)             - Unidentified train station (Sector 27) (First appearance) |
+| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix star system]]       - [[Janix]]         - [[Janix city]]           - [[Buffo's Blurrg Burgers\|Boffo's Blurrg Burgers]] (Advertisement only)           - [[Janix Civil Defense HQ]]           - [[Janix Spaceport]]           - [[Janix Stadium]]           - [[Lawson's apartment home]]           - Sector Two-X (First appearance)             - [[Maul's new safe house]] (First appearance)           - [[Sector 14-Q]]             - [[Maul's safe house]]           - Sector 27 (First appearance)             - Unidentified train station (Sector 27) (First appearance) |
 | --- |
 
 Organizations and titles

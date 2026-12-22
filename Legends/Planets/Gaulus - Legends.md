@@ -3,8 +3,8 @@ title: "Gaulus/Legends"
 aliases:
   - "Gaulus/Legends"
 source: "https://starwars.fandom.com/wiki/Gaulus/Legends"
-revision: 15104434
-archived: 2026-12-02
+revision: 15890173
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic planets]]"
   - "[[Category - Gaulus sector locations]]"
@@ -49,7 +49,7 @@ tags:
 > | Socio-cultural group(s) | [[Gaulian\|Gaulians]][^RASB-3] |
 > | Affiliation | [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^RASB-3] |
 
-**Gaulus** was a [[Planet - Legends|planet]] that at one time hosted a [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] [[Alliance Base 16|base]]. An [[Espionage droid|espionage droid]] infiltrated the base and transmitted the location to the [[Galactic Empire - Legends|Galactic Empire]], and thus the base was destroyed shortly after.[^RASB-3]
+**Gaulus** was a [[Planet - Legends|planet]] that at one time hosted a [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] [[Alliance Base 16|base]]. An [[Espionage droid - Legends|espionage droid]] infiltrated the base and transmitted the location to the [[Galactic Empire - Legends|Galactic Empire]], and thus the base was destroyed shortly after.[^RASB-3]
 
 ## Sources
 

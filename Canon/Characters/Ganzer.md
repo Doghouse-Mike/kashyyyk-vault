@@ -1,8 +1,8 @@
 ---
 title: "Ganzer"
 source: "https://starwars.fandom.com/wiki/Ganzer"
-revision: 14178873
-archived: 2026-12-02
+revision: 15893757
+archived: 2026-12-21
 categories:
   - "[[Category - Bartenders]]"
   - "[[Category - Canon articles]]"
@@ -50,4 +50,4 @@ Ganzer first appeared in the short story *The Ride* by [[John Jackson Miller]]. 
 
 [^SW-1]: [The Ultimate Guides to *Star Wars: The Last Jedi* and *Solo: A Star Wars Story*](https://www.starwars.com/news/ultimate-guides-the-last-jedi-and-solo-a-star-wars-story) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200527042300/https://www.starwars.com/news/ultimate-guides-the-last-jedi-and-solo-a-star-wars-story))
 [^Ride-2]: "[[The Ride]]" — *[[Canto Bight (novella collection)|Canto Bight]]*
-[^Faraway-3]: [Star Wars: Canto Bight – "The Ride"](https://www.farawaypress.com/fiction/starwarscantobight) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20241229201002/https://www.farawaypress.com/fiction/starwarscantobight))
+[^Faraway-3]: [Star Wars: Canto Bight – "The Ride"](https://www.farawaypress.com/fiction/starwarscantobight) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20241229201002/https://www.farawaypress.com/fiction/starwarscantobight))

@@ -1,8 +1,8 @@
 ---
 title: "Rogue Angel Seven"
 source: "https://starwars.fandom.com/wiki/Rogue_Angel_Seven"
-revision: 15108601
-archived: 2026-12-03
+revision: 15889076
+archived: 2026-12-21
 categories:
   - "[[Category - Codes]]"
   - "[[Category - Legends articles]]"
@@ -18,7 +18,7 @@ tags:
 > ―[[Han Solo - Legends|Han Solo]] and Leia Organa Solo
 >
 
-**Rogue Angel Seven** was the key phrase to [[Leia Organa Solo - Legends|Leia Organa Solo's]] private diplomatic cipher in [[18 ABY - Legends|18 ABY]].
+**Rogue Angel Seven** was the key phrase to [[Leia Organa Solo - Legends|Leia Organa Solo's]] private diplomatic cipher in [[18 ABY - Legends|18 ABY]].[^AOC-1]
 
 ## Appearances
 
@@ -26,4 +26,4 @@ tags:
 
 ## Notes and references
 
-[^Ambush-at-Corellia-1]: *[[Ambush at Corellia]]*
+[^AOC-1]: *[[Ambush at Corellia]]*

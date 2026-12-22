@@ -1,8 +1,8 @@
 ---
 title: "Stereb"
 source: "https://starwars.fandom.com/wiki/Stereb"
-revision: 15788724
-archived: 2026-12-03
+revision: 15893700
+archived: 2026-12-21
 categories:
   - "[[Category - Expansion Region sentient species]]"
   - "[[Category - Legends articles]]"
@@ -48,7 +48,7 @@ The **Stereb** were the tall, primitive natives of [[Serroco]]. They built the [
 
 ## Notes and references
 
-[^Faraway-1]: [Star Wars: Knights of the Old Republic #14](https://www.farawaypress.com/ComicsbyJJM/StarWarsKnightsoftheOldRepublic/2007issues/KnightsoftheOldRepublic14/tabid/119/Default.aspx) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20080803203422/https://www.farawaypress.com/ComicsbyJJM/StarWarsKnightsoftheOldRepublic/2007issues/KnightsoftheOldRepublic14/tabid/119/Default.aspx))
+[^Faraway-1]: [Star Wars: Knights of the Old Republic #14](https://www.farawaypress.com/ComicsbyJJM/StarWarsKnightsoftheOldRepublic/2007issues/KnightsoftheOldRepublic14/tabid/119/Default.aspx) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20080803203422/https://www.farawaypress.com/ComicsbyJJM/StarWarsKnightsoftheOldRepublic/2007issues/KnightsoftheOldRepublic14/tabid/119/Default.aspx))
 
 In other languages
 
@@ -57,4 +57,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Stered)
 
 - Related categories:
-- Stereb
+- [[Category - Stereb|Stereb]]

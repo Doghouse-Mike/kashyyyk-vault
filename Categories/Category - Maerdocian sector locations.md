@@ -1,16 +1,25 @@
 ---
 title: "Category:Maerdocian sector locations"
+aliases:
+  - "Category:Maerdocian sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Maerdocian_sector_locations"
+revision: 15022445
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Maerdocian sector locations
+Locations in the [[Maerdocian sector - Legends|Maerdocian sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (25)
+## Pages in this category (26)
 
+- [[Category - Shador locations|Category:Shador locations]]
 - [[Chokan]]
 - [[Chokan system]]
 - [[Chokan system - Legends|Chokan system/Legends]]

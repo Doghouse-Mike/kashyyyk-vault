@@ -6,8 +6,8 @@ aliases:
   - "Sith Eternal fleet"
   - "Sith fleet"
 source: "https://starwars.fandom.com/wiki/Final_Order"
-revision: 15884945
-archived: 2026-12-02
+revision: 15904352
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Fleets]]"
@@ -207,4 +207,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%90%D0%B1%D1%81%D0%BE%D0%BB%D1%8E%D1%82%D0%BD%D0%B8%D0%B9_%D0%9F%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA)
 
 - Related categories:
-- Final Order
+- [[Category - Final Order|Final Order]]

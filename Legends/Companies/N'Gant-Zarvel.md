@@ -3,8 +3,8 @@ title: "N'Gant-Zarvel"
 aliases:
   - "N'gant-Zarvel"
 source: "https://starwars.fandom.com/wiki/N'Gant-Zarvel"
-revision: 15013466
-archived: 2026-12-02
+revision: 15901323
+archived: 2026-12-21
 categories:
   - "[[Category - Arms manufacturing companies]]"
   - "[[Category - Legends articles]]"
@@ -30,7 +30,6 @@ tags:
 
 ## Appearances
 
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - "[[Hunting the Wyrd]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - *[[Star Wars Galaxies]]* (post-[[Star Wars Galaxies#New Game Enhancements|NGE]]) (Mentioned only)
 
@@ -44,4 +43,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/N%27Gant-Zarvel)
 
 - Related categories:
-- N'Gant-Zarvel products
+- [[Category - N'Gant-Zarvel products|N'Gant-Zarvel products]]

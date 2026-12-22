@@ -5,8 +5,8 @@ aliases:
   - "Jynne"
   - "Jynne Celwick"
 source: "https://starwars.fandom.com/wiki/Jynne_Celwik"
-revision: 15885194
-archived: 2026-12-02
+revision: 15892381
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -38,7 +38,7 @@ tags:
 
 ## Biography
 
-Jynne Celwik was a [[Human - Legends|Human]] [[Gender - Legends|female]] employed as a [[Waiter - Legends|waitress]] at the [[Outlander Club - Legends|Outlander Club]],[^jc-1] a [[Nightclub - Legends|nightclub]] and [[Gambling|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]] of[^CSWE-2] the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^Complete-Locations-3] [[Coruscant - Legends|Coruscant]].[^CSWE-2] She worked at the club just prior to the [[First Battle of Geonosis - Legends|start]] of [[Clone Wars - Legends|Clone Wars]],[^jc-1] fought between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]],[^Complete-Locations-3] in [[22 BBY - Legends|22 BBY]]. Shortly before the war that [[Standard year - Legends|year]],[^Date-4] Celwik was working at the club the [[Local day - Legends|night]] of the [[Plot to assassinate Senator Amidala - Legends|attempted assassination]] on [[Senator - Legends|Senator]] [[Padmé Amidala - Legends|Padmé Amidala]],[^EP2-5] roaming the floor in search big tippers and thirsty patrons.[^Tip-6]
+Jynne Celwik was a [[Human - Legends|Human]] [[Gender - Legends|female]] employed as a [[Waiter - Legends|waitress]] at the [[Outlander Club - Legends|Outlander Club]],[^jc-1] a [[Nightclub - Legends|nightclub]] and [[Gambling|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]] of[^CSWE-2] the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^Complete-Locations-3] [[Coruscant - Legends|Coruscant]].[^CSWE-2] She worked at the club just prior to the [[First Battle of Geonosis - Legends|start]] of the [[Clone Wars - Legends|Clone Wars]],[^jc-1] fought between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]],[^Complete-Locations-3] in [[22 BBY - Legends|22 BBY]]. Shortly before the war that [[Standard year - Legends|year]],[^Date-4] Celwik was working at the club the [[Local day - Legends|night]] of the [[Plot to assassinate Senator Amidala - Legends|attempted assassination]] on [[Senator - Legends|Senator]] [[Padmé Amidala - Legends|Padmé Amidala]],[^EP2-5] roaming the floor in search big tippers and thirsty patrons.[^Tip-6]
 
 ![Jynne Celwik walked past Anakin Skywalker.|350](https://static.wikia.nocookie.net/starwars/images/1/1e/JynneCelwik-AOTC.png/revision/latest/scale-to-width-down/800)
 
@@ -59,7 +59,7 @@ Celwik wore a black [[Clothing - Legends|dress]] and thigh-high black [[Boot - L
 
 ## Behind the scenes
 
-> "*Jynne Celwik, I love you and you better believe I'm getting your name tattooed wherever I have room left.*"
+> "\[…\] *Jynne Celwik, I love you and you better believe I'm getting your name tattooed wherever I have room left. Love you girl. ✨*"
 >
 > ―Kristen Bronson
 >

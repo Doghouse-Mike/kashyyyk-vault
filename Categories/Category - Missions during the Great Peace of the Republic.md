@@ -1,19 +1,27 @@
 ---
 title: "Category:Missions during the Great Peace of the Republic"
+aliases:
+  - "Category:Missions during the Great Peace of the Republic"
+source: "https://starwars.fandom.com/wiki/Category:Missions_during_the_Great_Peace_of_the_Republic"
+revision: 15434886
+archived: 2026-12-22
+categories:
+  - "[[Category - Conflicts during the Great Peace of the Republic]]"
+  - "[[Category - Missions by era]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Missions during the Great Peace of the Republic
+This category is for missions that took place during the [[Great Peace of the Republic]] ([[1000 BBY - Legends|1000 BBY]]–[[22 BBY - Legends|22 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (47)
+## Pages in this category (48)
 
 - [[Assassination attempt on Baroness Omnino]]
 - [[Assassination attempt on Mazara]]
 - [[Attempted assassination of Jabba Desilijic Tiure]]
+- [[Category - Missions of the Separatist Crisis|Category:Missions of the Separatist Crisis]]
 - [[Diplomatic mission to Yanibar]]
 - [[First mission to Obredaan]]
 - [[Hunt for Aurra Sing]]

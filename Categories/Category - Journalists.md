@@ -1,11 +1,26 @@
 ---
 title: "Category:Journalists"
+aliases:
+  - "Category:Journalists"
+source: "https://starwars.fandom.com/wiki/Category:Journalists"
+revision: 12273040
+archived: 2026-12-22
+categories:
+  - "[[Category - Authors]]"
+  - "[[Category - Individuals by occupation]]"
+  - "[[Category - News media]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for reporters and [[Journalist - Legends|journalists]] of the galaxy.
 
-# Journalists
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Journalisten)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9F%E1%83%A3%E1%83%A0%E1%83%9C%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Jornalistas)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Gazeteciler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

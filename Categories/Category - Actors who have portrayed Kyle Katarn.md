@@ -1,11 +1,17 @@
 ---
 title: "Category:Actors who have portrayed Kyle Katarn"
+aliases:
+  - "Category:Actors who have portrayed Kyle Katarn"
+source: "https://starwars.fandom.com/wiki/Category:Actors_who_have_portrayed_Kyle_Katarn"
+revision: 14612332
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars actors by role]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Actors who have portrayed Kyle Katarn
+This category is for the performers in any video game or audio drama who can be seen or heard in the role of [[Kyle Katarn]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

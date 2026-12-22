@@ -1,8 +1,8 @@
 ---
 title: "Sea Killer"
 source: "https://starwars.fandom.com/wiki/Sea_Killer"
-revision: 15466034
-archived: 2026-12-03
+revision: 15901242
+archived: 2026-12-21
 categories:
   - "[[Category - B'zabuu-class transports]]"
   - "[[Category - Legends articles]]"
@@ -16,7 +16,7 @@ shielding:
   - "Equipped"
 armament:
   - "1 Dual laser cannon turret"
-  - "1 Getaway concussion missile launcher, 1 missile"
+  - "1 \"Getaway\" missile launcher, 1 missile"
 crew: "Toba; R5-R5"
 passengers: "6"
 cargo: "55 metric tons"
@@ -40,7 +40,7 @@ tags:
 > | Length | 22 meters[^SK-1] |
 > | Hyperdrive rating | Class 1.0[^SK-1] |
 > | Shielding | Equipped[^SK-1] |
-> | Armament | • 1 Dual [[Laser cannon - Legends\|laser cannon]] turret,[^SK-1]<br>• 1 [[YG-4400 light freighter\|Getaway]] [[Concussion missile - Legends\|concussion missile]] launcher, 1 missile[^SK-1] |
+> | Armament | • 1 Dual [[Laser cannon - Legends\|laser cannon]] turret,[^SK-1]<br>• 1 [['Getaway' missile launcher\|"Getaway" missile launcher]], 1 missile[^SK-1] |
 > | Crew | • [[Toba]][^SK-1]<br>• [[R5-R5]][^SK-1] |
 > | Passengers | 6[^SK-1] |
 > | Cargo capacity | 55 metric tons[^SK-1] |
@@ -48,11 +48,11 @@ tags:
 > | **Usage** | |
 > | Role(s) | • [[Smuggler - Legends\|Smuggling]] |
 
-The ***Sea Killer*** was a [[B'zabuu-class transport|*B'zabuu*-class transport]] owned by [[Toba]]. After owning the [[Starship - Legends|craft]] for a month, Toba painted the stylized face of an [[Opee sea killer - Legends|opee sea killer]] on the transport's nose. Toba also installed a Getaway [[Concussion missile launcher - Legends|concussion missile launcher]], removed from a [[YG-4400 light freighter]], which he used for emergency escapes.
+The ***Sea Killer*** was a [[B'zabuu-class transport|*B'zabuu*-class transport]] owned by [[Toba]]. After owning the [[Starship - Legends|craft]] for a month, Toba painted the stylized face of an [[Opee sea killer - Legends|opee sea killer]] on the transport's nose. Toba also installed a [['Getaway' missile launcher|"Getaway" missile launcher]], removed from a [[YG-4400 light freighter]], which he used for emergency escapes.
 
 ## Sources
 
-- [The *Sea Killer*](https://web.archive.org/web/20090602013016/http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) is defunct)
+- [[The Sea Killer|The *Sea Killer*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090602013016/http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) is defunct)
 - [Meet Toba: Soldier and Scout](https://web.archive.org/web/20010421102628/http://www.wizards.com/starwars/article.asp?x=sw20010308a&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010308a&c=rpg) is defunct) (First mentioned)
 
 ## Notes and references

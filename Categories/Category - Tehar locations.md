@@ -1,11 +1,18 @@
 ---
 title: "Category:Tehar locations"
+aliases:
+  - "Category:Tehar locations"
+source: "https://starwars.fandom.com/wiki/Category:Tehar_locations"
+revision: 15148245
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tehar locations
+This category is for locations on the [[Planet|planet]] [[Tehar]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Flies"
+aliases:
+  - "Category:Flies"
+source: "https://starwars.fandom.com/wiki/Category:Flies"
+revision: 11753589
+archived: 2026-12-21
+categories:
+  - "[[Category - Flying insects]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Flies
+[[Fly|Flies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

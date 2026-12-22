@@ -1,11 +1,16 @@
 ---
 title: "Category:Sabacc cards"
+aliases:
+  - "Category:Sabacc cards"
+source: "https://starwars.fandom.com/wiki/Category:Sabacc_cards"
+revision: 12006240
+archived: 2026-12-22
+categories:
+  - "[[Category - Sabacc]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sabacc cards
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

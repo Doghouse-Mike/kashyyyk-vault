@@ -1,8 +1,10 @@
 ---
 title: "Agrilat"
+aliases:
+  - "Crystal forests (Agrilat)"
 source: "https://starwars.fandom.com/wiki/Agrilat"
-revision: 15656260
-archived: 2026-12-02
+revision: 15898214
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Planetary regions and territories]]"

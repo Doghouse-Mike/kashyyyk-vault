@@ -6,8 +6,8 @@ aliases:
   - "Ground-effect"
   - "Ground-effect vehicle"
 source: "https://starwars.fandom.com/wiki/Hovercraft"
-revision: 15873181
-archived: 2026-12-02
+revision: 15904934
+archived: 2026-12-21
 categories:
   - "[[Category - Ground vehicle types]]"
   - "[[Category - Legends articles]]"
@@ -26,6 +26,7 @@ In real life, [hovercraft](https://en.wikipedia.org/wiki/Hovercraft) and [ground
 ## Appearances
 
 - *[[The Cestus Deception]]*
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
 - *[[Lando Calrissian and the Flamewind of Oseon]]* (Mentioned only)
 - *[[Han Solo at Stars' End]]* (First appearance)
 - *[[Han Solo's Revenge]]*
@@ -54,4 +55,4 @@ In real life, [hovercraft](https://en.wikipedia.org/wiki/Hovercraft) and [ground
 [^TRG1-116-3]: "[[The Silent Witness]]" — *[[Star Wars - The Roleplaying Game (first edition)|Star Wars: The Roleplaying Game]]*
 
 - Related categories:
-- Hovercraft models
+- [[Category - Hovercraft models|Hovercraft models]]

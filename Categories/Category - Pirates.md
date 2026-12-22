@@ -1,15 +1,28 @@
 ---
 title: "Category:Pirates"
+aliases:
+  - "Category:Pirates"
+source: "https://starwars.fandom.com/wiki/Category:Pirates"
+revision: 13851113
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals]]"
+  - "[[Category - Piracy and privateering]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Pirate|pirates]].
 
-# Pirates
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Piratas)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Pirates)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%94%E1%83%99%E1%83%9D%E1%83%91%E1%83%A0%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Korsanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (705)
+## Pages in this category (740)
 
 - [[3-S]]
 - [[4-S]]
@@ -99,6 +112,40 @@ tags:
 - [[Carklin Ryoon]]
 - [[Carma Dame]]
 - [[Casey Rix]]
+- [[Category - Bedlam Raiders members|Category:Bedlam Raiders members]]
+- [[Category - BloodScars|Category:BloodScars]]
+- [[Category - Cavrilhu Pirates|Category:Cavrilhu Pirates]]
+- [[Category - Cloud-Riders members|Category:Cloud-Riders members]]
+- [[Category - Death's Claw pirates|Category:Death's Claw pirates]]
+- [[Category - Des'maric Pirates|Category:Des'maric Pirates]]
+- [[Category - Dust Vipers|Category:Dust Vipers]]
+- [[Category - Filthy Credits members|Category:Filthy Credits members]]
+- [[Category - Invids|Category:Invids]]
+- [[Category - Lok Revenants|Category:Lok Revenants]]
+- [[Category - Meeka Reen's pirates|Category:Meeka Reen's pirates]]
+- [[Category - Members of Marda Ro's pirate group|Category:Members of Marda Ro's pirate group]]
+- [[Category - Members of Silvo's pirates|Category:Members of Silvo's pirates]]
+- [[Category - Members of the Bloody Bones|Category:Members of the Bloody Bones]]
+- [[Category - Members of the Ganguls|Category:Members of the Ganguls]]
+- [[Category - Members of the Ohnaka Gang|Category:Members of the Ohnaka Gang]]
+- [[Category - Members of the Riftwalkers|Category:Members of the Riftwalkers]]
+- [[Category - Members of the Rokana Raiders|Category:Members of the Rokana Raiders]]
+- [[Category - Members of the Vile|Category:Members of the Vile]]
+- [[Category - Members of the Xen Runners|Category:Members of the Xen Runners]]
+- [[Category - Nihil members|Category:Nihil members]]
+- [[Category - Nova Blades|Category:Nova Blades]]
+- [[Category - Personnel of Comet Runners|Category:Personnel of Comet Runners]]
+- [[Category - Personnel of Gorian Shard's pirate gang|Category:Personnel of Gorian Shard's pirate gang]]
+- [[Category - Pirate monarchs|Category:Pirate monarchs]]
+- [[Category - Pirates of Tarnoonga|Category:Pirates of Tarnoonga]]
+- [[Category - Poisoned Blades members|Category:Poisoned Blades members]]
+- [[Category - Ravagers members|Category:Ravagers members]]
+- [[Category - Sidon Ithano's crew members|Category:Sidon Ithano's crew members]]
+- [[Category - Staved Skulls members|Category:Staved Skulls members]]
+- [[Category - Tanana Keem's crew|Category:Tanana Keem's crew]]
+- [[Category - Veiled Sorority members|Category:Veiled Sorority members]]
+- [[Category - Warbird gang members|Category:Warbird gang members]]
+- [[Category - White Maw members|Category:White Maw members]]
 - [[Celis Mott]]
 - [[Cemma the Younger]]
 - [[Chalmer Trillili]]
@@ -320,6 +367,7 @@ tags:
 - [[Kliskud]]
 - [[Kliva of Arnt]]
 - [[Kloon]]
+- [[Klose Dall]]
 - [[Kol Kotha]]
 - [[Kole]]
 - [[Konnari]]

@@ -1,11 +1,14 @@
 ---
 title: "Category:Production support companies"
+aliases:
+  - "Category:Production support companies"
+source: "https://starwars.fandom.com/wiki/Category:Production_support_companies"
+revision: 15866430
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Production support companies
+Various companies that have provided production support of varying kinds to *[[Star Wars]]* productions
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Pui-ui"
 aliases:
   - "Pui-Ui"
 source: "https://starwars.fandom.com/wiki/Pui-ui"
-revision: 15329448
-archived: 2026-12-02
+revision: 15894419
+archived: 2026-12-21
 categories:
   - "[[Category - Hermaphroditic species]]"
   - "[[Category - Legends articles]]"
@@ -37,7 +37,7 @@ tags:
 > ―Xim, in *Evocar*
 >
 
-The **Pui-ui** [[Species - Legends|species]] (pronounced /[ˈpui-'ui](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was native to [[Kyryll's World - Legends|Kyryll's World]]. The [[Sentience - Legends|sentients]]' small bodies were formed by two spheres separated by a short neck. The lower of the two spheres had a number of cilia projecting from it, facilitating movement. The species was active in [[The galaxy - Legends|the galaxy]] in the early years of the [[Galactic Empire - Legends|Galactic Empire]], with luxury facilities on the [[University of Rudrig - Legends|University of Rudrig]] campus and with their medical data programmed into [[2-1B surgical droid - Legends|2-1B surgical droids]].
+The **Pui-ui** [[Species - Legends|species]] was native to [[Kyryll's World - Legends|Kyryll's World]]. The [[Sentience - Legends|sentients]]' small bodies were formed by two spheres separated by a short neck. The lower of the two spheres had a number of cilia projecting from it, facilitating movement. The species was active in [[The galaxy - Legends|the galaxy]] in the early years of the [[Galactic Empire - Legends|Galactic Empire]], with luxury facilities on the [[University of Rudrig - Legends|University of Rudrig]] campus and with their medical data programmed into [[2-1B surgical droid - Legends|2-1B surgical droids]].
 
 ## Biology and appearance
 

@@ -3,8 +3,8 @@ title: "Darth Vader and the Cry of Shadows 5"
 aliases:
   - "Star Wars: Darth Vader and the Cry of Shadows 5"
 source: "https://starwars.fandom.com/wiki/Darth_Vader_and_the_Cry_of_Shadows_5"
-revision: 15502495
-archived: 2026-12-02
+revision: 15892497
+archived: 2026-12-21
 categories:
   - "[[Category - 2014 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -124,5 +124,5 @@ Miscellanea
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%90%E1%83%A0%E1%83%97_%E1%83%95%E1%83%94%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%98_%E1%83%93%E1%83%90_%E1%83%A9%E1%83%A0%E1%83%93%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%92%E1%83%9D%E1%83%93%E1%83%94%E1%83%91%E1%83%90_5)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%90%E1%83%A0%E1%83%97_%E1%83%95%E1%83%94%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%98_%E1%83%93%E1%83%90_%E1%83%A9%E1%83%A0%E1%83%93%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A6%E1%83%90%E1%83%A6%E1%83%90%E1%83%93%E1%83%98_5)
 - [polski](https://www.ossus.pl/biblioteka/Darth_Vader_and_the_Cry_of_Shadows_5)

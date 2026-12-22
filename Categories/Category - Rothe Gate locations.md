@@ -1,11 +1,18 @@
 ---
 title: "Category:Rothe Gate locations"
+aliases:
+  - "Category:Rothe Gate locations"
+source: "https://starwars.fandom.com/wiki/Category:Rothe_Gate_locations"
+revision: 15135981
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Thaere sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rothe Gate locations
+Locations on [[Rothe Gate]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

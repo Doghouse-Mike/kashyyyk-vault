@@ -3,8 +3,8 @@ title: "Manos"
 aliases:
   - "Lord Manos"
 source: "https://starwars.fandom.com/wiki/Manos"
-revision: 15767975
-archived: 2026-12-02
+revision: 15893932
+archived: 2026-12-21
 categories:
   - "[[Category - Devaronians]]"
   - "[[Category - Interim Ruling Council members]]"
@@ -54,6 +54,8 @@ Following Carivus' death, he was taken into [[New Republic - Legends|New Republi
 
 - [[Star Wars Handbook 2 - Crimson Empire|*Star Wars Handbook* 2: *Crimson Empire*]]
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]] (Indirect mention only)
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 In other languages

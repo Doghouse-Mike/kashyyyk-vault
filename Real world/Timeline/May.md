@@ -3,8 +3,8 @@ title: "May"
 aliases:
   - "May (month)"
 source: "https://starwars.fandom.com/wiki/May"
-revision: 15874347
-archived: 2026-12-02
+revision: 15895421
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -16,6 +16,8 @@ tags:
 ## Births & deaths
 
 - **May 2** – [[David Ankrum]] is born in 1947.
+- **May 2** – [[Dwayne Johnson]] is born in 1972.[^Dwayne-Johnson-1]
+- **May 2** – [[Matt Berry]] is born in 1974.[^Matt-Berry-2]
 - **[[May 3]]** – [[Larry Brandenburg]] is born in 1948.
 - **May 3** – [[Michael Gould]] is born in 1961.
 - **May 3** – [[Anna Rust]] is born in 1995.
@@ -24,7 +26,7 @@ tags:
 - **[[May 5]]** – [[Sydney Walker]] is born in 1921.
 - **May 5** – [[David Michelinie]] is born in 1948.
 - **May 5** – [[Richard E. Grant]] is born in 1957.
-- **[[May 6]]** – [[David Michelinie]] is born in 1948.
+- **[[May 6]]** – [[David Michelinie]] is born in 1948.[^David-Michelinie-and-Carmen-Infantino-3]
 - **May 6** – [[Wally Wingert]] is born in 1961.
 - **May 6** – [[Lars Mikkelsen]] is born in 1964.
 - **[[May 7]]** – [[Robert Townson]] is born in 1966.
@@ -44,7 +46,7 @@ tags:
 - **May 13** – [[Joe Johnston]] is born in 1950.
 - **May 13** – [[Kirk Thornton]] is born in 1956.
 - **May 13** – [[John Cygan]] dies in 2017.
-- **[[May 14]]** – [[Siân Phillips]] is born in 1933.
+- **[[May 14]]** – [[Siân Phillips]] is born in 1933.[^Si-n-Phillips-4]
 - **May 14** – [[George Lucas]] is born in 1944.
 - **May 14** – [[Sofia Coppola]] is born in 1971.
 - **May 14** – [[Charlie Bowater]] is born in 1988.
@@ -60,7 +62,7 @@ tags:
 - **[[May 22]]** – [[Carlos Garzón]] is born in 1945.
 - **[[May 23]]** – [[Robert Watts]] is born in 1938.
 - **May 23** – [[Sean Williams]] is born in 1967.
-- **[[May 24]]** – [[Carmine Infantino]] is born in 1925.[^Carmine-Infantino-1]
+- **[[May 24]]** – [[Carmine Infantino]] is born in 1925.[^David-Michelinie-and-Carmen-Infantino-3]
 - **[[May 25]]** – [[George Roubicek]] is born in 1935.
 - **May 25** – [[Frank Oz]] is born in 1944.
 - **May 25** – [[Stan Sakai]] is born in 1953.
@@ -70,17 +72,17 @@ tags:
 - **May 26** – [[Peter Cushing]] is born in 1913.
 - **May 26** – [[TJ Ramini]] is born in 1975.
 - **[[May 27]]** – [[Christopher Lee]] is born in 1922.
-- **May 27** – [[Pete Sears]] is born in 1948.[^Pete-Sears-2]
+- **May 27** – [[Pete Sears]] is born in 1948.[^Pete-Sears-5]
 - **May 27** – [[Paul Bettany]] is born in 1971.
 - **May 27** – [[Michonne Bourriague]] is born in 1978.
-- **May 27** – [[Paul Gleason]] dies in 2006.
+- **May 27** – [[Paul Gleason]] dies in 2006.[^Paul-Gleason-6]
 - **[[May 28]]** – [[Alan Harris]] is born in 1938.
 - **May 28** – [[Liam O'Brien]] is born in 1976.
 - **May 28** – [[Laura Bailey]] is born in 1981.
 - **May 28** – [[Emily O'Brien]] is born in 1985.
 - **[[May 29]]** – [[Sebastian Shaw]] is born in 1905.
 - **May 29** – [[Al Rodrigo]] is born in 1960.
-- **May 29** – [[Abel G. Peña]] is born in 1979.[^Abel-G-Pe-a-3]
+- **May 29** – [[Abel G. Peña]] is born in 1979.[^Abel-G-Pe-a-7]
 - **May 29** – [[Harvey Korman]] dies in 2008.
 - **[[May 30]]** – [[Mike W. Barr]] is born in 1952.
 - **May 30** – [[Chris Reiff]] is born in 1973.
@@ -204,14 +206,18 @@ tags:
 - **May 13** – [MTV](https://en.wikipedia.org/wiki/MTV) airs an episode of [*Total Request Live*](https://en.wikipedia.org/wiki/Total_Request_Live) featuring the band [Good Charlotte](https://en.wikipedia.org/wiki/Good_Charlotte) to promote the upcoming [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] in 2005.
 - **May 15** – [*The New York Times*](https://en.wikipedia.org/wiki/The_New_York_Times) published the first advertisements for [[Star Wars - Episode IV A New Hope|*Star Wars*]] in 1977, only ten days before its premiere.
 - **May 23** – The three-day celebration [[Starlog Salutes Star Wars|*Starlog* Salutes *Star Wars*]], the first officially sanctioned *[[Star Wars]]* convention, begins in 1987.
-- **May 31** – *[[Star Wars - Galaxy's Edge|Star Wars: Galaxy's Edge]]* opens in 2019.[^D23-4]
+- **May 31** – *[[Star Wars - Galaxy's Edge|Star Wars: Galaxy's Edge]]* opens in 2019.[^D23-8]
 
 ## Notes and references
 
-[^Carmine-Infantino-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
-[^Pete-Sears-2]: [Jefferson Starship](https://www.wemanagelegends.com/jefferson-starship) on Jampol Artist Management ([backup link](https://web.archive.org/web/20251206175002/https://www.wemanagelegends.com/jefferson-starship))
-[^Abel-G-Pe-a-3]: [Biography and Interviews](https://web.archive.org/web/20150401085641/http://abelgpena.com/bio.html) on Abel G. Peña: The Philodoxer ([original page](http://abelgpena.com/bio.html) now obsolete)
-[^D23-4]: [Disney A to Z: Star Wars: Galaxy's Edge](https://d23.com/a-to-z/star-wars-galaxys-edge) on [D23.com](https://d23.com) ([backup link](https://web.archive.org/web/20201128231237/https://d23.com/a-to-z/star-wars-galaxys-edge))
+[^Dwayne-Johnson-1]: [Dwayne Johnson Biography: Film Actor, Athlete (1972–)](http://www.biography.com/people/dwayne-johnson-11818916) on [*Biography*](https://en.wikipedia.org/wiki/Biography_(TV_program%29#Biography.com) ([[December 12]], [[2017]]) ([backup link](https://web.archive.org/web/20171213142522/http://www.biography.com/people/dwayne-johnson-11818916))
+[^Matt-Berry-2]: [Matt Berry holds back tears as he turns 50 on final day filming What We Do in the Shadows](https://www.express.co.uk/showbiz/tv-radio/1895311/matt-berry-age-birthday-50-what-we-do-in-the-shadows-final-season) by Lucas Hill-Paul on [The *Daily Express*](https://en.wikipedia.org/wiki/Daily_Express) ([[May 3]], [[2024]]) ([backup link](https://web.archive.org/web/20260316010800/https://www.express.co.uk/showbiz/tv-radio/1895311/matt-berry-age-birthday-50-what-we-do-in-the-shadows-final-season))
+[^David-Michelinie-and-Carmen-Infantino-3]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^Si-n-Phillips-4]: [Siân Phillips](https://www.bbc.co.uk/wales/arts/sites/sian-phillips/) on the [BBC](https://en.wikipedia.org/wiki/BBC) ([[March 2]], [[2010]]) ([backup link](https://web.archive.org/web/20260829105612/https://www.bbc.co.uk/wales/arts/sites/sian-phillips/))
+[^Pete-Sears-5]: [Jefferson Starship](https://www.wemanagelegends.com/jefferson-starship) on Jampol Artist Management ([backup link](https://web.archive.org/web/20251206175002/https://www.wemanagelegends.com/jefferson-starship))
+[^Paul-Gleason-6]: [Remembering Paul Gleason (1939-2006)](https://www.mesotheliomaguide.com/community/remembering-paul-gleason/) by Devin Golden on [Mesothelioma Guide](https://www.mesotheliomaguide.com) ([[May 28]], [[2013]]) ([backup link](https://web.archive.org/web/20250421141306/https://www.mesotheliomaguide.com/community/remembering-paul-gleason/))
+[^Abel-G-Pe-a-7]: [Biography and Interviews](https://web.archive.org/web/20150401085641/http://abelgpena.com/bio.html) on Abel G. Peña: The Philodoxer ([original page](http://abelgpena.com/bio.html) now obsolete)
+[^D23-8]: [Disney A to Z: Star Wars: Galaxy's Edge](https://d23.com/a-to-z/star-wars-galaxys-edge) on [D23.com](https://d23.com) ([backup link](https://web.archive.org/web/20201128231237/https://d23.com/a-to-z/star-wars-galaxys-edge))
 
 \
 

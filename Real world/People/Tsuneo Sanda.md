@@ -1,8 +1,8 @@
 ---
 title: "Tsuneo Sanda"
 source: "https://starwars.fandom.com/wiki/Tsuneo_Sanda"
-revision: 14582262
-archived: 2026-12-03
+revision: 15895319
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book cover artists]]"
 kind: "People"
@@ -70,4 +70,5 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Tsuneo_Sanda)
 - [español](https://starwars.fandom.com/es/wiki/Tsuneo_Sanda)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AA%E1%83%A3%E1%83%9C%E1%83%94%E1%83%9D_%E1%83%A1%E1%83%90%E1%83%9C%E1%83%93%E1%83%90)
 - [polski](https://www.ossus.pl/biblioteka/Tsuneo_Sanda)

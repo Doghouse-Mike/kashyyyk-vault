@@ -3,8 +3,8 @@ title: "Anti-toxin"
 aliases:
   - "Antitoxin"
 source: "https://starwars.fandom.com/wiki/Anti-toxin"
-revision: 14968086
-archived: 2026-12-02
+revision: 15886144
+archived: 2026-12-21
 categories:
   - "[[Category - Antidotes]]"
   - "[[Category - Legends articles]]"
@@ -24,3 +24,6 @@ tags:
 ## Sources
 
 - *[[Galladinium's Fantastic Technology]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]

@@ -1,15 +1,29 @@
 ---
 title: "Category:Enslaved individuals"
+aliases:
+  - "Category:Enslaved individuals"
+source: "https://starwars.fandom.com/wiki/Category:Enslaved_individuals"
+revision: 14329375
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by occupation]]"
+  - "[[Category - Slavery]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for beings enslaved by a solitary owner.
 
-# Enslaved individuals
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Individuos_esclavizados)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Esclaves)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Esir_bireyler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (394)
+## Pages in this category (398)
 
 - [[8D8 - Legends|8D8/Legends]]
 - [[Ada]]
@@ -58,6 +72,9 @@ tags:
 - [[Calo Nord]]
 - [[Captain (individual)]]
 - [[Cassian Jeron Andor]]
+- [[Category - Force Hounds|Category:Force Hounds]]
+- [[Category - Freed beings|Category:Freed beings]]
+- [[Category - Individuals enslaved by the Galactic Empire|Category:Individuals enslaved by the Galactic Empire]]
 - [[Ch'thoqua]]
 - [[Chantique]]
 - [[Cikatro Vizago]]
@@ -329,6 +346,7 @@ tags:
 - [[Umpass-stay]]
 - [[Umpass-stay - Legends|Umpass-stay/Legends]]
 - [[Un'hee]]
+- [[Unidentified Arcona (Tatooine)]]
 - [[Unidentified blue biped]]
 - [[Unidentified brown biped]]
 - [[Unidentified Cathar sergeant]]

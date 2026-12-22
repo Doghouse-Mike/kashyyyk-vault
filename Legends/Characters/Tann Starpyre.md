@@ -3,8 +3,8 @@ title: "Tann Starpyre"
 aliases:
   - "Governor Tann Starpyre"
 source: "https://starwars.fandom.com/wiki/Tann_Starpyre"
-revision: 14642644
-archived: 2026-12-03
+revision: 15887134
+archived: 2026-12-21
 categories:
   - "[[Category - Governors of the Galactic Empire]]"
   - "[[Category - Humans]]"

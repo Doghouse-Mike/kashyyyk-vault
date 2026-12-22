@@ -1,8 +1,8 @@
 ---
 title: "Ximology"
 source: "https://starwars.fandom.com/wiki/Ximology"
-revision: 15012860
-archived: 2026-12-03
+revision: 15901831
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Scientific specialties]]"
@@ -20,7 +20,7 @@ tags:
 
 ## Sources
 
-- [[Xim Week - The History of Xim and the Tion Cluster|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) (Referred to as Xim scholarship)
+- [[Xim Week - The History of Xim and the Tion Cluster|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) (as Xim scholarship)
 - [[Xim Week - The Despotica|Xim Week: *The Despotica* (Part IV: *Evocar*)]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20091214075053/http://www.starwars.com/fans/hyperspace/source/ximweek05/index.html)) ([original site](http://www.starwars.com/fans/hyperspace/source/ximweek05/index.html) is defunct)
 
 ## Notes and references

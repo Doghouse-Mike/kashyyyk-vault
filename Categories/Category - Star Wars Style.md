@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Style"
+aliases:
+  - "Category:Star Wars Style"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Style"
+revision: 13954886
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Style
+This category is for *[[Star Wars]]* Style articles.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

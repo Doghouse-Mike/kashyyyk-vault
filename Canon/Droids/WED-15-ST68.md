@@ -1,8 +1,8 @@
 ---
 title: "WED-15-ST68"
 source: "https://starwars.fandom.com/wiki/WED-15-ST68"
-revision: 15822223
-archived: 2026-12-03
+revision: 15888897
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids with it - its pronouns]]"
@@ -48,7 +48,7 @@ tags:
 > | Plating color | White and orange[^Encyclopedia-4] |
 > | Equipment | • Communication [[Antenna\|antenna]][^Encyclopedia-4]<br>• Multi-range [[Photoreceptor\|Photoreceptors]][^Encyclopedia-4] |
 > | **Chronological and political information** | |
-> | Affiliation | [[Nebit's tribe\|Nebit's clan]] |
+> | Affiliation | [[Nebit's tribe\|Nebit's clan]][^Encyclopedia-4] |
 
 > "*No, not that one.*"
 >

@@ -1,11 +1,24 @@
 ---
 title: "Category:Starships of the Hutt Cartel"
+aliases:
+  - "Category:Starships of the Hutt Cartel"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Hutt_Cartel"
+revision: 14191620
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminal starships]]"
+  - "[[Category - Hutt Clan]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starships utilized by the [[Hutt Clan]], known in [[Star Wars Legends|*Star Wars* Legends]] as the [[Hutt Cartel - Legends|Hutt Cartel]].
 
-# Starships of the Hutt Cartel
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Naves_estelares_de_los_C%C3%A1rteles_Hutt)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hutt_Karteli_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

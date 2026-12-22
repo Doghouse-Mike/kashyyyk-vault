@@ -1,11 +1,18 @@
 ---
 title: "Category:Custom-built droids"
+aliases:
+  - "Category:Custom-built droids"
+source: "https://starwars.fandom.com/wiki/Category:Custom-built_droids"
+revision: 15625868
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - Droids by purpose]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Custom-built droids
+Custom-built droids.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

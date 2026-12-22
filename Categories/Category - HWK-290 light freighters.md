@@ -1,11 +1,19 @@
 ---
 title: "Category:HWK-290 light freighters"
+aliases:
+  - "Category:HWK-290 light freighters"
+source: "https://starwars.fandom.com/wiki/Category:HWK-290_light_freighters"
+revision: 14076288
+archived: 2026-12-21
+categories:
+  - "[[Category - Corellian Engineering Corporation products]]"
+  - "[[Category - Light freighters]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# HWK-290 light freighters
+This category is for [[HWK-290 light freighter - Legends|HWK-290 light freighters]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Members of the Smuggler's crew"
+aliases:
+  - "Category:Members of the Smuggler's crew"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_the_Smuggler's_crew"
+revision: 6454437
+archived: 2026-12-22
+categories:
+  - "[[Category - Uprising individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of the Smuggler's crew
+This category is for members of [[The Smuggler|the Smuggler]]'s crew.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

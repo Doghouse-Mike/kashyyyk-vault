@@ -3,8 +3,8 @@ title: "February 5"
 aliases:
   - "Feb 5"
 source: "https://starwars.fandom.com/wiki/February_5"
-revision: 15564011
-archived: 2026-12-02
+revision: 15890349
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,7 +13,7 @@ tags:
 ---
 **February 5** is the 36th day of the year. There are 329 days remaining (330 in leap years).
 
-- [[1960s#1961|1961]] – [[Tim Meadows]] is born.
+- [[1960s#1961|1961]] – [[Tim Meadows]] is born.[^Tim-Meadows-1]
 - [[1997]] – *[[Star Wars - A New Hope - The Special Edition 2|Star Wars: A New Hope - The Special Edition 2]]* published.
 - [[2002]] – [[Star Wars Insider 58|*Star Wars Insider* 58]] published.
 - [[2003]] – [[Empire 5|*Empire* 5]] published.
@@ -31,6 +31,10 @@ tags:
 - [[2021]] – *[[Explosives, Heavy Weapons, and Power Sources]]* published in [French](https://en.wikipedia.org/wiki/French_language).
 - 2021 – The [[Star Wars - Battlefront II (Original Video Game Soundtrack)|soundtrack]] for *[[Star Wars Battlefront II]]* released.
 - [[2025]] – [[Legacy of Vader 1|*Legacy of Vader* 1]] published.
+
+## Notes and references
+
+[^Tim-Meadows-1]: [Celebrity birthdays for the week of Jan. 30-Feb. 5](https://apnews.com/article/entertainment-arts-and-entertainment-celebrity-christian-bale-music-595da2b9f12a2851c9506688fe1dd89a) on [The Associated Press](https://en.wikipedia.org/wiki/Associated_Press) ([[January 24]], [[2022]]) ([backup link](https://web.archive.org/web/20260208112111/https://apnews.com/article/entertainment-arts-and-entertainment-celebrity-christian-bale-music-595da2b9f12a2851c9506688fe1dd89a))
 
 ## External links
 

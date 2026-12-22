@@ -1,11 +1,17 @@
 ---
 title: "Category:Tralusians"
+aliases:
+  - "Category:Tralusians"
+source: "https://starwars.fandom.com/wiki/Category:Tralusians"
+revision: 12001400
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tralusians
+Individuals who were native to or residents of [[Tralus - Legends|Tralus]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

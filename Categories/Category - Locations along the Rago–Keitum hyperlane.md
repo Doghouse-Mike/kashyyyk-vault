@@ -1,11 +1,16 @@
 ---
 title: "Category:Locations along the Rago–Keitum hyperlane"
+aliases:
+  - "Category:Locations along the Rago–Keitum hyperlane"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Rago–Keitum_hyperlane"
+revision: 15199918
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Rago–Keitum hyperlane
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

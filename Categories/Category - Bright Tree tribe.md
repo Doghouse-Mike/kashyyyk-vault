@@ -1,15 +1,26 @@
 ---
 title: "Category:Bright Tree tribe"
+aliases:
+  - "Category:Bright Tree tribe"
+source: "https://starwars.fandom.com/wiki/Category:Bright_Tree_tribe"
+revision: 10664231
+archived: 2026-12-21
+categories:
+  - "[[Category - Endorians]]"
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Bright Tree tribe]] of [[Endor]].
 
-# Bright Tree tribe
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%97%E1%83%94%E1%83%9A%E1%83%98_%E1%83%AE%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (111)
+## Pages in this category (113)
 
 - [[Arbo (Ewok)]]
 - [[Asha Fahn]]
@@ -20,6 +31,8 @@ tags:
 - [[Brador]]
 - [[Brethupp]]
 - [[Brethupp - Legends|Brethupp/Legends]]
+- [[Category - Bright Tree tribe chiefs|Category:Bright Tree tribe chiefs]]
+- [[Category - Bright Tree tribe honorary members|Category:Bright Tree tribe honorary members]]
 - [[Chirita]]
 - [[Chirpa's father - Legends|Chirpa's father/Legends]]
 - [[Chubbray]]

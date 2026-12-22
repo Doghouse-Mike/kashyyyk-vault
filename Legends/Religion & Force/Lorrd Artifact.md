@@ -5,8 +5,8 @@ aliases:
   - "Prophecy of the Sith"
   - "Tassels"
 source: "https://starwars.fandom.com/wiki/Lorrd_Artifact"
-revision: 15776882
-archived: 2026-12-02
+revision: 15886343
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith artifacts]]"
@@ -22,6 +22,13 @@ tags:
 >
 > ―Jacen Solo
 >
+
+![Jacen Solo was drawn to the tassels and fulfilled some of its prophecies.|300](https://static.wikia.nocookie.net/starwars/images/8/89/Jacen-betrayal.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Jacen Solo was drawn to the tassels and fulfilled some of its prophecies.
+
+Jacen Solo was drawn to the tassels and fulfilled some of its prophecies.
 
 The set of tassels later designated the **Lorrd Artifact** were created by [[Lumiya]] in the archaic pattern-based languages from different [[Species - Legends|species]] and cultures found throughout [[The galaxy - Legends|the galaxy]]. It contained both [[Jedi - Legends|Jedi]] and [[Sith - Legends|Sith]] morals. It was discovered by [[Wedge Antilles - Legends|Wedge Antilles]] and [[Tycho Celchu - Legends|Tycho Celchu]] who passed them on to [[Jaina Solo Fel|Jaina Solo]] and [[Zekk]] right after the [[Attack on Toryaz Station|attack]] at the [[Kuat - Legends|Kuati]] [[Toryaz Station]], in which drugged [[Assassin - Legends|assassins]] were brought to the station to kill the Jedi and politicians, both from [[Corellia - Legends|Corellia]] and the [[Galactic Federation of Free Alliances]], to sabotage peace talks aimed at stabilising the [[Second Galactic Civil War|Corellia-Alliance conflict]]. [[Luke Skywalker - Legends|Luke Skywalker]] assigned Jaina to continue the investigation of the artifact, but [[Darth Caedus|Jacen]] felt a [[The Force - Legends|Force]] connection to the tassels. Without informing Luke, Jacen convinced Jaina that he should be the one to follow up on the clue.
 

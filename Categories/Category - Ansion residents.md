@@ -1,18 +1,26 @@
 ---
 title: "Category:Ansion residents"
+aliases:
+  - "Category:Ansion residents"
+source: "https://starwars.fandom.com/wiki/Category:Ansion_residents"
+revision: 12000801
+archived: 2026-12-21
+categories:
+  - "[[Category - Ansionian culture]]"
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ansion residents
+People living on [[Ansion - Legends|Ansion]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (18)
+## Pages in this category (19)
 
 - [[Baiuntu]]
 - [[Bulgan]]
+- [[Category - Ansionians|Category:Ansionians]]
 - [[Fargane]]
 - [[Garil Volune]]
 - [[Ib-Dunn]]

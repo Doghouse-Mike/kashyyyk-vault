@@ -1,11 +1,17 @@
 ---
 title: "Category:Events in 3663 BBY"
+aliases:
+  - "Category:Events in 3663 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Events_in_3663_BBY"
+revision: 13952361
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by year]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Events in 3663 BBY
+This category is for events in [[3663 BBY]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,23 @@
 ---
 title: "Category:Manaan locations"
+aliases:
+  - "Category:Manaan locations"
+source: "https://starwars.fandom.com/wiki/Category:Manaan_locations"
+revision: 15123052
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Manaan system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the water world [[Manaan - Legends|Manaan]].
 
-# Manaan locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Orte_auf_Manaan)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Lugares_em_Manaan)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

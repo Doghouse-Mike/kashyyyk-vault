@@ -1,11 +1,16 @@
 ---
 title: "Category:Retail Clan products"
+aliases:
+  - "Category:Retail Clan products"
+source: "https://starwars.fandom.com/wiki/Category:Retail_Clan_products"
+revision: 10237119
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Retail Clan products
+This category is for products from [[Retail Caucus - Legends|Retail Caucus]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

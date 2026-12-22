@@ -1,11 +1,17 @@
 ---
 title: "Category:Temperature sensors"
+aliases:
+  - "Category:Temperature sensors"
+source: "https://starwars.fandom.com/wiki/Category:Temperature_sensors"
+revision: 6469554
+archived: 2026-12-22
+categories:
+  - "[[Category - Sensors by sensor type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Temperature sensors
+This category is for [[Sensor - Legends|sensors]] used to detect and monitor temperatures.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

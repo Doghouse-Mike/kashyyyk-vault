@@ -1,8 +1,8 @@
 ---
 title: "Zolan Civil War"
 source: "https://starwars.fandom.com/wiki/Zolan_Civil_War"
-revision: 15426745
-archived: 2026-12-03
+revision: 15894915
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Zolan]]"
   - "[[Category - Civil wars]]"
@@ -34,6 +34,7 @@ The **Zolan Civil War** was a war between the [[Clawdite - Legends|Clawdite]] an
 - *[[The New Essential Guide to Alien Species]]*
 - [[Scum and Villainy (sourcebook)|*Scum and Villainy*]]
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 372 ("Zolan")
+- [[Star Wars - The Official Starships & Vehicles Collection 9|*Star Wars: The Official Starships & Vehicles Collection* 9]] [[Star Wars A–Z|Star Wars A–Z: Clawdite–Commerce Guild]] (Indirect mention only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Clawdite](https://web.archive.org/web/20110711104924/http://starwars.com/databank/species/clawdite/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/species/clawdite/index.html) is defunct)

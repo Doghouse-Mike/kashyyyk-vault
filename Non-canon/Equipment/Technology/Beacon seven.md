@@ -1,8 +1,8 @@
 ---
 title: "Beacon seven"
 source: "https://starwars.fandom.com/wiki/Beacon_seven"
-revision: 15270183
-archived: 2026-12-02
+revision: 15895968
+archived: 2026-12-21
 categories:
   - "[[Category - Navigational technology]]"
   - "[[Category - Non-canon articles]]"
@@ -21,7 +21,7 @@ tags:
 > | **Production information** | |
 > | Date destroyed | By [[1032 BBY]][^Date-1] |
 > | Owners | [[Lola]][^Sith-2] |
-> | Locations | A [[Unidentified asteroid (Lola)\|asteroid]][^Focus-3] |
+> | Locations | An [[Unidentified asteroid (Lola)\|asteroid]][^Focus-3] |
 
 **Beacon seven** was a [[Radar|radar]] dish maintained by the former [[Sith]] [[Lola]] on[^Sith-2] an [[Unidentified asteroid (Lola)|asteroid]].[^Focus-3] It was destroyed by the [[Sith Lord]] [[Kutu]].[^Sith-2]
 

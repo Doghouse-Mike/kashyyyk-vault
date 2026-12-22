@@ -1,8 +1,8 @@
 ---
 title: "Kelly Marie Tran"
 source: "https://starwars.fandom.com/wiki/Kelly_Marie_Tran"
-revision: 15474929
-archived: 2026-12-02
+revision: 15899455
+archived: 2026-12-21
 categories:
   - "[[Category - Audiobook narrators]]"
   - "[[Category - LEGO Star Wars Summer Vacation voice actors]]"
@@ -69,7 +69,7 @@ Tran reprised her role as Rose Tico in [[Star Wars - Episode IX The Rise of Skyw
 > ―Kelly Maria Tran, on *Star Wars*
 >
 
-On December 9, 2020, Tran hosted a *Star Wars* [YouTube](https://en.wikipedia.org/wiki/YouTube) video announcing the *LEGO Star Wars Holiday Contest* based on *[[The LEGO Star Wars Holiday Special]]*, where she had reprised her role as Rose Tico. The LEGO building competition was sponsored by Star Wars: Force for Change, robotics builders club FIRST, and the LEGO Group.[^Holiday-Contest-19] In [[2025]], Tran affirmed that she would love to return as Tico in another project but stated she was unsure how that would come to be. She also expressed her love for the *Star Wars* universe and revealed she had talked about *Star Wars* with [Lily Gladstone](https://en.wikipedia.org/wiki/Lily_Gladstone), another major *Star Wars* fan who was Tran's co-star in the film *[The Wedding Banquet](https://en.wikipedia.org/wiki/The_Wedding_Banquet_(2025_film%29)*.[^Possible-Return-18] The film also features a reference to *Star Wars* through one character mentioning "Stars Wars," which greatly amused Tran. In an interview with *Variety*, she called it a "beautiful little reference."[^Variety-16]
+On December 9, 2020, Tran hosted a *Star Wars* [YouTube](https://en.wikipedia.org/wiki/YouTube) video announcing the *LEGO Star Wars Holiday Contest* based on *[[The LEGO Star Wars Holiday Special]]*, where she had reprised her role as Rose Tico. The LEGO building competition was sponsored by Star Wars: Force for Change, robotics builders club FIRST, and the LEGO Group.[^Holiday-Contest-19] In [[2025]], Tran affirmed that she would love to return as Tico in another project but stated she was unsure how that would come to be. She also expressed her love for the *Star Wars* universe and revealed she had talked about *Star Wars* with [Lily Gladstone](https://en.wikipedia.org/wiki/Lily_Gladstone), another major *Star Wars* fan who was Tran's co-star in the film *[The Wedding Banquet](https://en.wikipedia.org/wiki/The_Wedding_Banquet_(2025_film%29)*.[^Possible-Return-18] The film also features a reference to *Star Wars* through one character mentioning "Stars Wars", which greatly amused Tran. In an interview with *Variety*, she called it a "beautiful little reference."[^Variety-16]
 
 ## Works
 

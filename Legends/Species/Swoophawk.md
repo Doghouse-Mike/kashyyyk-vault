@@ -1,8 +1,8 @@
 ---
 title: "Swoophawk"
 source: "https://starwars.fandom.com/wiki/Swoophawk"
-revision: 13135915
-archived: 2026-12-03
+revision: 15897595
+archived: 2026-12-21
 categories:
   - "[[Category - Hawks]]"
   - "[[Category - Legends articles]]"
@@ -12,7 +12,7 @@ kind: "Species"
 tags:
   - fandom/starwars
 ---
-The **swoophawk** was a legendary flying creature of [[Jacipri]] legend. It was believed by the [[Jacipri sage|Jacipri sages]] that the swoophawk would herald the end of the universe.
+The **swoophawk** was a flying creature of [[Jacipri]] legend. According to the [[Jacipri sage|Jacipri sages]], the creature would herald the end of the universe.
 
 ## Appearances
 

@@ -1,18 +1,27 @@
 ---
 title: "Category:Meram sector locations"
+aliases:
+  - "Category:Meram sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Meram_sector_locations"
+revision: 14883149
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - New Territories locations]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Meram sector locations
+Locations in the [[Meram sector - Legends|Meram sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (45)
+## Pages in this category (46)
 
 - [[Arcanum]]
 - [[Arcanum system]]
+- [[Category - Kauron system locations|Category:Kauron system locations]]
 - [[Cryon]]
 - [[Cryon system]]
 - [[Cryon system - Legends|Cryon system/Legends]]

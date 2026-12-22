@@ -1,11 +1,16 @@
 ---
 title: "Category:Locations in grid square I-5"
+aliases:
+  - "Category:Locations in grid square I-5"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_I-5"
+revision: 12178588
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations in grid square I-5
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

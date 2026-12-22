@@ -1,8 +1,8 @@
 ---
 title: "C2-R4 Multipurpose Unit"
 source: "https://starwars.fandom.com/wiki/C2-R4_Multipurpose_Unit"
-revision: 15388825
-archived: 2026-12-02
+revision: 15888060
+archived: 2026-12-21
 categories:
   - "[[Category - Droid models]]"
   - "[[Category - Legends articles]]"
@@ -43,6 +43,7 @@ With no clear design philosophy, the C2-R4 series was a colossal flop. Even [[Ga
 ## Appearances
 
 - "[[Be Still My Heart - The Bartender's Tale|Be Still My Heart: The Bartender's Tale]]" — *[[Tales from the Mos Eisley Cantina]]* (First appearance)
+- *[[The Rise and Fall of Darth Vader]]* (as multipurpose droid) (In flashback(s))
 
 ## Sources
 

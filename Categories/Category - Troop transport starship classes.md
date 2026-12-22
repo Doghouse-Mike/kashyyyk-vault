@@ -1,15 +1,24 @@
 ---
 title: "Category:Troop transport starship classes"
+aliases:
+  - "Category:Troop transport starship classes"
+source: "https://starwars.fandom.com/wiki/Category:Troop_transport_starship_classes"
+revision: 15651147
+archived: 2026-12-22
+categories:
+  - "[[Category - Transport classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Troop transport|troop transport]] [[Starship|starship]] classes.
 
-# Troop transport starship classes
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%93%E1%83%94%E1%83%A1%E1%83%90%E1%83%9C%E1%83%A2%E1%83%9D_%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%9B%E1%83%A7%E1%83%95%E1%83%90%E1%83%9C%E1%83%98_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (92)
+## Pages in this category (96)
 
 - [[AAL-1971 - 9.1 Troop Transport|AAL-1971/9.1 Troop Transport]]
 - [[AAL-2100 - 9.5 atmospheric assault lander|AAL-2100/9.5 atmospheric assault lander]]
@@ -27,6 +36,10 @@ tags:
 - [[C-9979 landing craft]]
 - [[C-9979 landing craft - Legends|C-9979 landing craft/Legends]]
 - [[Caisson-class engineering troop carrier]]
+- [[Category - Assault boat classes|Category:Assault boat classes]]
+- [[Category - Assault shuttle classes|Category:Assault shuttle classes]]
+- [[Category - Boarding craft classes|Category:Boarding craft classes]]
+- [[Category - Orbital assault pod classes|Category:Orbital assault pod classes]]
 - [[Censian-class transport]]
 - [[Chadra-Fan Lander]]
 - [[Convergence Tactical Assault Vehicle]]

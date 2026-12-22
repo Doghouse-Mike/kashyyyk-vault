@@ -1,15 +1,25 @@
 ---
 title: "Category:Locations along the Triellus Trade Route"
+aliases:
+  - "Category:Locations along the Triellus Trade Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Triellus_Trade_Route"
+revision: 15544038
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Triellus Trade Route]].
 
-# Locations along the Triellus Trade Route
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%A0%E1%83%90%E1%83%98%E1%83%9A%E1%83%A3%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%9D_%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A8%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (170)
+## Pages in this category (186)
 
 - [[5709-DC Shipping Lane]]
 - [[A-Foroon system - Legends|A-Foroon system/Legends]]
@@ -39,6 +49,22 @@ tags:
 - [[Bheriz system - Legends|Bheriz system/Legends]]
 - [[C-Foroon]]
 - [[C-Foroon system - Legends|C-Foroon system/Legends]]
+- [[Category - Aduba system locations|Category:Aduba system locations]]
+- [[Category - Barab system locations|Category:Barab system locations]]
+- [[Category - Centares system locations|Category:Centares system locations]]
+- [[Category - Gamorr system locations|Category:Gamorr system locations]]
+- [[Category - Geonosis system locations|Category:Geonosis system locations]]
+- [[Category - Jabiim system locations|Category:Jabiim system locations]]
+- [[Category - Ku'Bakai system locations|Category:Ku'Bakai system locations]]
+- [[Category - Oba Diah system locations|Category:Oba Diah system locations]]
+- [[Category - Rampa Minor system locations|Category:Rampa Minor system locations]]
+- [[Category - Roon system locations|Category:Roon system locations]]
+- [[Category - Ryndellia system locations|Category:Ryndellia system locations]]
+- [[Category - Syvris system locations|Category:Syvris system locations]]
+- [[Category - Tatoo system locations|Category:Tatoo system locations]]
+- [[Category - Teth system locations|Category:Teth system locations]]
+- [[Category - Trulalis system locations|Category:Trulalis system locations]]
+- [[Category - Zhar system locations|Category:Zhar system locations]]
 - [[Centares system]]
 - [[Centares system - Legends|Centares system/Legends]]
 - [[Chuzalla system]]

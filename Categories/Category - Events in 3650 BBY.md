@@ -1,11 +1,17 @@
 ---
 title: "Category:Events in 3650 BBY"
+aliases:
+  - "Category:Events in 3650 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Events_in_3650_BBY"
+revision: 13952358
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by year]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Events in 3650 BBY
+This category is for events in [[3650 BBY]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

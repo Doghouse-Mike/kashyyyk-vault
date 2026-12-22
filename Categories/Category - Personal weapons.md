@@ -1,15 +1,24 @@
 ---
 title: "Category:Personal weapons"
+aliases:
+  - "Category:Personal weapons"
+source: "https://starwars.fandom.com/wiki/Category:Personal_weapons"
+revision: 11190354
+archived: 2026-12-22
+categories:
+  - "[[Category - Personal weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for *individual* weapons owned by individuals. For weapons which can be wielded by one person, see [[Category - Personal weaponry|Personal weaponry]].
 
-# Personal weapons
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%98%E1%83%A0%E1%83%90%E1%83%93%E1%83%98_%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (203)
+## Pages in this category (209)
 
 - [['Huttsplitter' blaster rifle|"Huttsplitter" blaster rifle]]
 - [['Wasp' blaster rifle|"Wasp" blaster rifle]]
@@ -19,6 +28,7 @@ tags:
 - [[Aldar Beedo's blaster pistol]]
 - [[Ap'lek's Mandalorian executioner vibro-ax]]
 - [[Arathab Fal's electrostaff]]
+- [[Atha Prime's staff]]
 - [[Awdrysta Pina's blades]]
 - [[Ax Tagrin's vibro-ax]]
 - [[Bacca's Ceremonial Blade]]
@@ -41,6 +51,10 @@ tags:
 - [[Carth Onasi's blaster]]
 - [[Cassian Andor's blaster]]
 - [[Cassus Fett's heavy blaster pistol]]
+- [[Category - Corso Riggs's weapons|Category:Corso Riggs's weapons]]
+- [[Category - Hunters of the Outer Rim weapons|Category:Hunters of the Outer Rim weapons]]
+- [[Category - Imara Vex's blaster rifles|Category:Imara Vex's blaster rifles]]
+- [[Category - Personal lightsabers|Category:Personal lightsabers]]
 - [[Champion's sword]]
 - [[Chewbacca's bowcaster]]
 - [[Chieftain's gaderffii]]
@@ -213,4 +227,5 @@ tags:
 - [[Zaalbar's bowcaster]]
 - [[Zagyar's blaster]]
 - [[Zarra (rifle)]]
+- [[Zeta Magnus' Kashoonara-styled halberd]]
 - [[Zorii Bliss's blasters]]

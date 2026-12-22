@@ -7,8 +7,8 @@ aliases:
   - "SAGroups"
   - "Sub-Adult Groups"
 source: "https://starwars.fandom.com/wiki/Sub-Adult_Group/Legends"
-revision: 15789025
-archived: 2026-12-03
+revision: 15896258
+archived: 2026-12-21
 categories:
   - "[[Category - Commission for the Preservation of the New Order organizations]]"
   - "[[Category - Legends articles]]"
@@ -105,6 +105,7 @@ Recruitment was responsible for recruiting young children and teenagers into the
 - *[[The Force Unleashed Campaign Guide]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Rebellion Era Campaign Guide]]*
+- *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]* (as youth groups)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Chyler, Tian](https://web.archive.org/web/20100330034055/http://starwars.com/databank/character/chyler/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/chyler/index.html) is defunct)

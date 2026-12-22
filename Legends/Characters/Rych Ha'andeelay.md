@@ -1,8 +1,8 @@
 ---
 title: "Rych Ha'andeelay"
 source: "https://starwars.fandom.com/wiki/Rych_Ha'andeelay"
-revision: 15791496
-archived: 2026-12-03
+revision: 15896971
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -10,6 +10,8 @@ categories:
   - "[[Category - Nar Shaddaa residents]]"
   - "[[Category - Nikto]]"
   - "[[Category - Soldiers]]"
+homeworld:
+  - "[[Nar Shaddaa - Legends]]"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -19,7 +21,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Born | [[Nar Shaddaa - Legends\|Nar Shaddaa]][^CSWE-1] |
+> | Homeworld | [[Nar Shaddaa - Legends\|Nar Shaddaa]][^CSWE-1] |
 > | **Descriptive information** | |
 > | Species | [[Nikto - Legends\|Nikto]][^CSWE-1] |
 > | Pronouns | He/him[^CSWE-1] |

@@ -3,8 +3,8 @@ title: "Mary Jo Duffy"
 aliases:
   - "Jo Duffy"
 source: "https://starwars.fandom.com/wiki/Mary_Jo_Duffy"
-revision: 15578752
-archived: 2026-12-02
+revision: 15892203
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
 kind: "People"
@@ -16,6 +16,8 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[February 9]], [[1950s#1954\|1954]][^John-Jackson-Miller-1] |
 > | **Career** | |
 > | Occupation | • Writer<br>• Editor |
 > | Companies | [[Marvel Comics]] |
@@ -25,7 +27,7 @@ tags:
 > ―Mary Jo Duffy on her time writing for *Star Wars*
 >
 
-**Mary Jo Duffy** is a comic book writer who worked on many of the [[Star Wars (1977)|*Marvel Star Wars*]] comics. Her first *[[Star Wars]]* issue was [[Star Wars (1977) 24|*Silent Drifting*]]. She would later go on to be the regular writer on the title beginning with [[Star Wars (1977) 70|*Star Wars* (1977) 70]] and continue until the end of the series. She created several recurring characters in the series including [[Dani - Legends|Dani]], [[Rik Duel - Legends|Rik Duel]], [[Kiro]], and brought Shira Brie back as [[Lumiya]].
+**Mary Jo Duffy** (born [[February 9]], [[1950s#1954|1954]])[^John-Jackson-Miller-1] is a comic book writer who worked on many of the [[Star Wars (1977)|*Marvel Star Wars*]] comics. Her first *[[Star Wars]]* issue was [[Star Wars (1977) 24|*Silent Drifting*]]. She would later go on to be the regular writer on the title beginning with [[Star Wars (1977) 70|*Star Wars* (1977) 70]] and continue until the end of the series. She created several recurring characters in the series including [[Dani - Legends|Dani]], [[Rik Duel - Legends|Rik Duel]], [[Kiro]], and brought Shira Brie back as [[Lumiya]].
 
 ## Works
 
@@ -92,7 +94,8 @@ Cover of [[Star Wars (1977) 70|*Star Wars* (1977) 70]] written by Duffy
 
 ## Notes and references
 
-[^Comic-Marvels-1]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Comic Marvels]]" — [[Star Wars Insider 91|*Star Wars Insider* 91]]
+[^John-Jackson-Miller-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^Comic-Marvels-2]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Comic Marvels]]" — [[Star Wars Insider 91|*Star Wars Insider* 91]]
 
 ## External links
 

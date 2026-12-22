@@ -1,11 +1,17 @@
 ---
 title: "Category:Graal adventures"
+aliases:
+  - "Category:Graal adventures"
+source: "https://starwars.fandom.com/wiki/Category:Graal_adventures"
+revision: 13970709
+archived: 2026-12-21
+categories:
+  - "[[Category - Graal]]"
+  - "[[Category - Unlicensed roleplaying game adventures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Graal adventures
+This category is for [[Roleplaying game|roleplaying]] adventures published in [[Graal (magazine)|*Graal*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

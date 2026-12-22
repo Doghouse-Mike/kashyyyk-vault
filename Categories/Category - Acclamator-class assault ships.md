@@ -1,11 +1,26 @@
 ---
 title: "Category:Acclamator-class assault ships"
+aliases:
+  - "Category:Acclamator-class assault ships"
+source: "https://starwars.fandom.com/wiki/Category:Acclamator-class_assault_ships"
+revision: 15651433
+archived: 2026-12-21
+categories:
+  - "[[Category - Assault ships]]"
+  - "[[Category - Carriers]]"
+  - "[[Category - Cruisers]]"
+  - "[[Category - Rothana Heavy Engineering products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Acclamator-class transgalactic military assault ship|*Acclamator*-class assault ships]].
 
-# Acclamator-class assault ships
+In other languages
+
+- [svenska](https://starwars.fandom.com/sv/wiki/Kategori:Acclamator-klass_angreppsskepp)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Acclamator-s%C4%B1n%C4%B1f%C4%B1_taarruz_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

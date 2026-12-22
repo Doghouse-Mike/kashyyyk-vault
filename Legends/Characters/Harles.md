@@ -1,8 +1,8 @@
 ---
 title: "Harles"
 source: "https://starwars.fandom.com/wiki/Harles"
-revision: 13358385
-archived: 2026-12-02
+revision: 15890235
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Special Forces personnel]]"
   - "[[Category - Humans]]"
@@ -30,7 +30,7 @@ tags:
 
 ## Biography
 
-The [[Human - Legends|Human]] [[Gender - Legends|male]] Harles was a [[Commander - Legends|commander]][^RASB-1] in the [[Imperial Army - Legends|Imperial Army's]][^EGTW-2] [[Garrison Company 125a]] based on the [[Planet - Legends|planet]] [[Gaulus - Legends|Gaulus]]. After the location of a [[Alliance Base 16|secret base]] operated by the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] was transmitted to the [[Galactic Empire - Legends|Galactic Empire]] by an [[Espionage droid|espionage droid]] posing as a [[3PO-series protocol droid - Legends|3PO-series protocol droid]], the installation was attacked by Imperial forces. Harles was charged with ensuring that the [[Technician - Legends|technicians]] sent into the base following the assault were protected. He was excited about the capture of relatively intact [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighters]], as well as standard [[Landspeeder - Legends|land]] and [[Airspeeder - Legends|airspeeders]] that he might be able to requisition for patrol duties. During his inspection, Harles came across a wounded [[Unidentified Alliance officer (Gaulus)|female]] Alliance [[Officer - Legends|officer]]. He almost called for a medic, but realized that they would only heal her to interrogate and then kill her; he decided to allow her to [[Death - Legends|die]] in peace.[^RASB-1]
+The [[Human - Legends|Human]] [[Gender - Legends|male]] Harles was a [[Commander - Legends|commander]][^RASB-1] in the [[Imperial Army - Legends|Imperial Army's]][^EGTW-2] [[Garrison Company 125a]] based on the [[Planet - Legends|planet]] [[Gaulus - Legends|Gaulus]]. After the location of a [[Alliance Base 16|secret base]] operated by the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] was transmitted to the [[Galactic Empire - Legends|Galactic Empire]] by an [[Espionage droid - Legends|espionage droid]] posing as a [[3PO-series protocol droid - Legends|3PO-series protocol droid]], the installation was attacked by Imperial forces. Harles was charged with ensuring that the [[Technician - Legends|technicians]] sent into the base following the assault were protected. He was excited about the capture of relatively intact [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighters]], as well as standard [[Landspeeder - Legends|land]] and [[Airspeeder - Legends|airspeeders]] that he might be able to requisition for patrol duties. During his inspection, Harles came across a wounded [[Unidentified Alliance officer (Gaulus)|female]] Alliance [[Officer - Legends|officer]]. He almost called for a medic, but realized that they would only heal her to interrogate and then kill her; he decided to allow her to [[Death - Legends|die]] in peace.[^RASB-1]
 
 Continuing his inspection, Harles came across dozens of dead bodies, some only kids, and some corpses that appeared to have been mutilated after death. He grew more sickened and regretful as he moved through the base. Upon reached the main [[Power generator - Legends|power generator]], he found a single live Rebel, a [[Unidentified Alliance female|girl]] no older than sixteen, rigging the generator to explode. Harles pulled his [[Blaster - Legends|blaster]] on her, and she looked at him with hate in her [[Eye - Legends|eyes]]. Overcome by everything he'd seen, he began to shake and lowered his blaster, instructing her to finish the job. Although distrustful, she completed the task and informed him they had three [[Standard minute - Legends|minutes]] to clear the base.[^RASB-1]
 

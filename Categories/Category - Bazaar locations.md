@@ -1,11 +1,17 @@
 ---
 title: "Category:Bazaar locations"
+aliases:
+  - "Category:Bazaar locations"
+source: "https://starwars.fandom.com/wiki/Category:Bazaar_locations"
+revision: 11405101
+archived: 2026-12-21
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bazaar locations
+For all locations located onboard the [[Ithorian Herdship]] [[Bazaar (Ithorian Herdship)|*Bazaar*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

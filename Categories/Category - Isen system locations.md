@@ -1,11 +1,18 @@
 ---
 title: "Category:Isen system locations"
+aliases:
+  - "Category:Isen system locations"
+source: "https://starwars.fandom.com/wiki/Category:Isen_system_locations"
+revision: 14905323
+archived: 2026-12-22
+categories:
+  - "[[Category - D'Astan sector locations]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Isen system locations
+Locations in the [[Isen system - Legends|Isen system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

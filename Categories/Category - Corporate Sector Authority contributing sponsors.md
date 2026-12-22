@@ -1,11 +1,17 @@
 ---
 title: "Category:Corporate Sector Authority contributing sponsors"
+aliases:
+  - "Category:Corporate Sector Authority contributing sponsors"
+source: "https://starwars.fandom.com/wiki/Category:Corporate_Sector_Authority_contributing_sponsors"
+revision: 11854340
+archived: 2026-12-21
+categories:
+  - "[[Category - Corporate Sector Authority companies]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corporate Sector Authority contributing sponsors
+For all [[Contributing sponsor|contributing sponsors]] to the [[Corporate Sector Authority - Legends|Corporate Sector Authority]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

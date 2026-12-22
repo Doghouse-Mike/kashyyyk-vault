@@ -1,18 +1,25 @@
 ---
 title: "Category:Dispensers"
+aliases:
+  - "Category:Dispensers"
+source: "https://starwars.fandom.com/wiki/Category:Dispensers"
+revision: 12181602
+archived: 2026-12-21
+categories:
+  - "[[Category - Technology by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dispensers
+This category contains dispensers.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (19)
+## Pages in this category (20)
 
 - [[Bio-Support Dispenser]]
 - [[Caf dispenser]]
+- [[Category - Droid dispensers|Category:Droid dispensers]]
 - [[Drink dispenser droid]]
 - [[Droid dispenser]]
 - [[Egg-seed dispenser]]

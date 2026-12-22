@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Immunization PSA"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Immunization_PSA"
-revision: 14742247
-archived: 2026-12-03
+revision: 15891669
+archived: 2026-12-21
 categories:
   - "[[Category - 1978 releases]]"
   - "[[Category - Public service announcements]]"
@@ -44,4 +44,3 @@ In the spot, the [[Droid|droids]] address the "parents of Earth" about the impor
 - ["Parents of Earth, are your children fully immunized?"](https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101437666-img) on National Library of Medicine ([backup link](https://web.archive.org/web/20210912092759/https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101437666-img))
 - ["An Oral History of the Star Wars Immunization Campaign"](https://melmagazine.com/en-us/story/star-wars-immunization-poster-oral-history) on [*MEL Magazine*](https://melmagazine.com) ([backup link](https://web.archive.org/web/20211011210323/https://melmagazine.com/en-us/story/star-wars-immunization-poster-oral-history))
 - [Parents of Earth (Star Wars)](https://www.youtube.com/watch?v=5ZIimXRelfA) on the [ImmunizeOrg](https://www.youtube.com/UCH9U2Bzd2Lz6Gb-Q_Pda9IA) [YouTube channel](https://www.youtube.com/UCH9U2Bzd2Lz6Gb-Q_Pda9IA) ([backup link](https://web.archive.org/web/20210107221310/https://www.youtube.com/watch?v=5ZIimXRelfA))
-- [Hyperspace Video: Star Wars Immunization PSA](http://www.starwars.com/hyperspace/member/video/swpsa.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)

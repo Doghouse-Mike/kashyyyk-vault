@@ -1,8 +1,8 @@
 ---
 title: "The Fall of Kylo Ren 2"
 source: "https://starwars.fandom.com/wiki/The_Fall_of_Kylo_Ren_2"
-revision: 15885882
-archived: 2026-12-03
+revision: 15886488
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -72,7 +72,7 @@ Variant cover by [[Dave Dorman]]
 
 ![Variant cover by Nogi San|185](https://static.wikia.nocookie.net/starwars/images/6/65/TheFallOfKyloRen2-Variant-San.jpg/revision/latest/scale-to-width-down/800)
 
-Variant cover by Nogi San
+Variant cover by [[Nogi San]]
 
 ![Solicit variant cover by Nogi San|185](https://static.wikia.nocookie.net/starwars/images/4/42/TheFallOfKyloRen2-SolicitVariant-San.png/revision/latest/scale-to-width-down/800)
 
@@ -128,7 +128,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's helmet]] (Cover only) - [[Blaster]]   - [[Blaster rifle]]     - [[F-11D blaster rifle]]     - [[Kuruk's blaster rifle]] (In flashback(s)) - [[Breathing tube]] - [[Cannon]]   - [[Arm cannon]]     - [[Cardo's arm cannon]]   - [[Laser cannon]] - [[Droid]] - [[Grenade]]   - [[Concussion grenade]] - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]]   - [[Skywalker lightsaber]] (In flashback(s)) - [[Melee weapon]]   - [[Club]]     - [[War club]]       - [[Ushar's war club]]   - [[Knife]]     - [[Machete]]   - [[Vibro-arbir blade]] (In flashback(s))   - [[Vibro-weapon]]     - [[Vibro-machete]]     - [[Vibro-scythe]] (In flashback(s))       - [[Vicrul's scythe]] (In flashback(s)) - [[Scanner (disambiguation)\|Scanner]] (Mentioned only) |
+| - [[Armor]]   - [[First Order stormtrooper armor]]   - [[Helmet]]     - [[Kylo Ren's second helmet]] (Cover only) - [[Blaster]]   - [[Blaster rifle]]     - [[F-11D blaster rifle]]     - [[Kuruk's blaster rifle]] (In flashback(s)) - [[Breathing tube]] - [[Cannon]]   - [[Arm cannon]]     - [[Cardo's arm cannon]]   - [[Laser cannon]] - [[Droid]] - [[Grenade]]   - [[Concussion grenade]] - [[Lightsaber]]   - [[Crossguard lightsaber]]     - [[Kylo Ren's lightsaber]]   - [[Skywalker lightsaber]] (In flashback(s)) - [[Melee weapon]]   - [[Club]]     - [[War club]]       - [[Ushar's war club]]   - [[Knife]]     - [[Machete]]   - [[Vibro-arbir blade]] (In flashback(s))   - [[Vibro-weapon]]     - [[Vibro-machete]]     - [[Vibro-scythe]] (In flashback(s))       - [[Vicrul's scythe]] (In flashback(s)) - [[Scanner (disambiguation)\|Scanner]] (Mentioned only) |
 | --- |
 
 Miscellanea

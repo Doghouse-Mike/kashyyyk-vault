@@ -1,11 +1,16 @@
 ---
 title: "Category:In-universe guides and reference books"
+aliases:
+  - "Category:In-universe guides and reference books"
+source: "https://starwars.fandom.com/wiki/Category:In-universe_guides_and_reference_books"
+revision: 4444773
+archived: 2026-12-22
+categories:
+  - "[[Category - Books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# In-universe guides and reference books
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

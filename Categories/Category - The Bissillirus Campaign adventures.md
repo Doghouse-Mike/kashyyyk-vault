@@ -1,11 +1,17 @@
 ---
 title: "Category:The Bissillirus Campaign adventures"
+aliases:
+  - "Category:The Bissillirus Campaign adventures"
+source: "https://starwars.fandom.com/wiki/Category:The_Bissillirus_Campaign_adventures"
+revision: 4682280
+archived: 2026-12-22
+categories:
+  - "[[Category - West End Games adventures]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Bissillirus Campaign adventures
+For all adventures relating to *[[The Bissillirus Campaign]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Jurgorans"
+aliases:
+  - "Category:Jurgorans"
+source: "https://starwars.fandom.com/wiki/Category:Jurgorans"
+revision: 5020295
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual creatures by species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jurgorans
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

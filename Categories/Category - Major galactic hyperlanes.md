@@ -1,15 +1,20 @@
 ---
 title: "Category:Major galactic hyperlanes"
+aliases:
+  - "Category:Major galactic hyperlanes"
+source: "https://starwars.fandom.com/wiki/Category:Major_galactic_hyperlanes"
+revision: 15184359
+archived: 2026-12-22
+categories:
+  - "[[Category - Hyperlanes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Major galactic hyperlanes
+Major [[Hyperspace route|hyperspace routes]] that are included on the various iterations of the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] and the region maps from *[[The Essential Atlas]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (126)
+## Pages in this category (127)
 
 - [[Ado Spine]]
 - [[Anturi Reach]]
@@ -28,6 +33,7 @@ tags:
 - [[Byss Run - Legends|Byss Run/Legends]]
 - [[Cadinth Run]]
 - [[Cadma Conduit]]
+- [[Category - Super-hyperroutes|Category:Super-hyperroutes]]
 - [[Celanon Spur]]
 - [[Celanon Spur - Legends|Celanon Spur/Legends]]
 - [[Cerean Reach]]

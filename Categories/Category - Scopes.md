@@ -1,20 +1,30 @@
 ---
 title: "Category:Scopes"
+aliases:
+  - "Category:Scopes"
+source: "https://starwars.fandom.com/wiki/Category:Scopes"
+revision: 15629394
+archived: 2026-12-22
+categories:
+  - "[[Category - Visual sensors]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Scopes
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%98%E1%83%96%E1%83%9C%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (39)
+## Pages in this category (41)
 
 - [[480.x1 multi-optic sight]]
 - [[80Z telescopic optical sight]]
 - [[Binoculars]]
 - [[Binoculars - Legends|Binoculars/Legends]]
+- [[Category - Binoculars|Category:Binoculars]]
+- [[Category - Targeting scopes|Category:Targeting scopes]]
 - [[Crystalline macrobinocular lens]]
 - [[Electronic scope]]
 - [[Electronic sighting system - Legends|Electronic sighting system/Legends]]

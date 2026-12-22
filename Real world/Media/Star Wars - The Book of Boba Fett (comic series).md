@@ -3,13 +3,12 @@ title: "Star Wars: The Book of Boba Fett (comic series)"
 aliases:
   - "Star Wars: The Book of Boba Fett (comic series)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett_(comic_series)"
-revision: 15878610
-archived: 2026-12-03
+revision: 15891830
+archived: 2026-12-21
 categories:
   - "[[Category - Canon comic miniseries]]"
   - "[[Category - Canon media]]"
   - "[[Category - Comic television adaptations]]"
-  - "[[Category - Currently ongoing comic series]]"
   - "[[Category - Marvel Comics comic miniseries]]"
 kind: "Media"
 tags:
@@ -74,4 +73,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%91%E1%83%9D%E1%83%91%E1%83%90_%E1%83%A4%E1%83%94%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%98_(%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98%E1%83%90%29)
 
 - Related categories:
-- Star Wars: The Book of Boba Fett issues
+- [[Category - Star Wars - The Book of Boba Fett issues|Star Wars: The Book of Boba Fett issues]]

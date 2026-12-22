@@ -3,8 +3,8 @@ title: "Metalorn/Legends"
 aliases:
   - "Metalorn/Legends"
 source: "https://starwars.fandom.com/wiki/Metalorn/Legends"
-revision: 15875859
-archived: 2026-12-02
+revision: 15897217
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Factory worlds]]"
@@ -51,6 +51,8 @@ languages:
   - "[[Galactic Basic Standard - Legends]]"
   - "[[Skakoverbal - Legends]]"
   - "[[Binary - Legends]]"
+population:
+  - "100–500 million (c. 25 ABY)"
 major_cities:
   - "[[Termin]]"
   - "[[Capital - Legends]]"
@@ -94,9 +96,10 @@ tags:
 > | Native species | None |
 > | Other species | • [[Human - Legends\|Humans]][^SW30-3]<br>• [[Skakoan - Legends\|Skakoans]]<br>• [[Yuuzhan Vong]] |
 > | Primary language(s) | • [[Galactic Basic Standard - Legends\|Galactic Basic Standard]]<br>• [[Skakoverbal - Legends\|Skakoverbal]]<br>• [[Binary - Legends\|Binary]] |
+> | Population | 100–500 million (c. [[25 ABY - Legends\|25 ABY]])[^TEA-4] |
 > | Major cities | [[Termin]] ([[Capital - Legends\|capital]]) |
-> | Major exports | • [[Droid - Legends\|Droids]][^TEGtW-AC-4]<br>• Vehicles[^TEGtW-AC-4]<br>• Warships[^TEGtW-AC-4]<br>• Weapons |
-> | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]][^TEA-5]<br>• [[Techno Union - Legends\|Techno Union]]<br>• [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^TEA-5][^TEGtW-AC-4]<br>• [[Separatist holdouts - Legends\|Separatist holdouts]][^TEGtW-6]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^SW30-3][^TEGtW-AC-4]<br>• [[Greater Maldrood]][^TEA-5]<br>• [[New Republic - Legends\|New Republic]][^TEGtW-AC-4]<br>• [[Yuuzhan Vong empire]][^TEA-5][^TEGtW-AC-4]<br>• [[Peace Brigade]][^TEGtW-AC-4] |
+> | Major exports | • [[Droid - Legends\|Droids]][^TEGtW-AC-5]<br>• Vehicles[^TEGtW-AC-5]<br>• Warships[^TEGtW-AC-5]<br>• Weapons |
+> | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]][^TEA-4]<br>• [[Techno Union - Legends\|Techno Union]]<br>• [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^TEA-4][^TEGtW-AC-5]<br>• [[Separatist holdouts - Legends\|Separatist holdouts]][^TEGtW-6]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^SW30-3][^TEGtW-AC-5]<br>• [[Greater Maldrood]][^TEA-4]<br>• [[New Republic - Legends\|New Republic]][^TEGtW-AC-5]<br>• [[Yuuzhan Vong empire]][^TEA-4][^TEGtW-AC-5]<br>• [[Peace Brigade]][^TEGtW-AC-5] |
 
 > "*That's* it*, your highness...* Metalorn! *Just* one *in hundreds of Imperial* factory planets*.*"
 >
@@ -107,11 +110,11 @@ tags:
 
 ## Description
 
-At one point, Metalorn was a sun-beaten [[Jungle - Legends|jungle]] world where, in the upper atmosphere, it was almost impossible for weaker ships to land because the intense heat would melt them. At the surface, however, were lush tropical forests separated by shallow seas.[^TEGtW-AC-4]
+At one point, Metalorn was a sun-beaten [[Jungle - Legends|jungle]] world where, in the upper atmosphere, it was almost impossible for weaker ships to land because the intense heat would melt them. At the surface, however, were lush tropical forests separated by shallow seas.[^TEGtW-AC-5]
 
-Metalorn's rich veins of ore attracted heavy industry in the decades before the Clone Wars, in particular [[Baktoid Combat Automata - Legends|Baktoid]] and the [[Techno Union - Legends|Techno Union]]. Metalorn was remade as a factory world covered in plants, refineries and ore-processing centers making everything from security droids for the [[Trade Federation - Legends|Trade Federation]] to industrial goods for the [[Core Worlds - Legends|Core]] and [[Colonies - Legends|Colonies]]. The surface became a barren wasteland of rock, ash, and industrial magma pits created by underground city-factories, the rain forests withered and burned, and the planet's shallow seas became irreversibly polluted.[^TEGtW-AC-4]
+Metalorn's rich veins of ore attracted heavy industry in the decades before the Clone Wars, in particular [[Baktoid Combat Automata - Legends|Baktoid]] and the [[Techno Union - Legends|Techno Union]]. Metalorn was remade as a factory world covered in plants, refineries and ore-processing centers making everything from security droids for the [[Trade Federation - Legends|Trade Federation]] to industrial goods for the [[Core Worlds - Legends|Core]] and [[Colonies - Legends|Colonies]]. The surface became a barren wasteland of rock, ash, and industrial magma pits created by underground city-factories, the rain forests withered and burned, and the planet's shallow seas became irreversibly polluted.[^TEGtW-AC-5]
 
-A large area of the planet was dominated by a gigantic refuse pile known as [[The Wasteland|the Wasteland]], which held large amounts of trash and junk. Among the only native species that survived industrialization were the [[Chitin - Legends|chitin]]-armored [[Daggerfly|daggerflies]], which fed on the vermin that infested the factory refuse heaps.[^TEGtW-AC-4]
+A large area of the planet was dominated by a gigantic refuse pile known as [[The Wasteland|the Wasteland]], which held large amounts of trash and junk. Among the only native species that survived industrialization were the [[Chitin - Legends|chitin]]-armored [[Daggerfly|daggerflies]], which fed on the vermin that infested the factory refuse heaps.[^TEGtW-AC-5]
 
 ## History
 
@@ -119,7 +122,7 @@ A large area of the planet was dominated by a gigantic refuse pile known as [[Th
 
 [[Techno Union - Legends|Techno Union]] [[Foreman - Legends|foreman]] [[Wat Tambor - Legends|Wat Tambor]] built a factory on Metalorn which manufactured [[B1-series battle droid - Legends|B1-Series battle droids]] for the Techno Union's security forces, and later [[C-B3 cortosis battle droid - Legends|C-B3 cortosis battle droids]] for the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]' army, using the numerous cortosis ore deposits located within the planet. Under the Techno Union, rivers were converted into canyons so they could move the materials to the factories more easily.
 
-When the [[Clone Wars - Legends|Clone Wars]] erupted, the planet was part of the [[Foundry of the Confederacy - Legends|Foundry of the Confederacy]], a swath of industrial planets loyal to the Confederacy of Independent Systems (CIS), supplying it with weapons and warships. Because of that, it was a constant target of attacks by the [[Galactic Republic - Legends|Galactic Republic]] and changed hands several times during the war.[^TEGtW-AC-4]
+When the [[Clone Wars - Legends|Clone Wars]] erupted, the planet was part of the [[Foundry of the Confederacy - Legends|Foundry of the Confederacy]], a swath of industrial planets loyal to the Confederacy of Independent Systems (CIS), supplying it with weapons and warships. Because of that, it was a constant target of attacks by the [[Galactic Republic - Legends|Galactic Republic]] and changed hands several times during the war.[^TEGtW-AC-5]
 
 ![Metalorn during the|180](https://static.wikia.nocookie.net/starwars/images/f/fe/MetalornOrbit-CWA5.jpg/revision/latest/scale-to-width-down/800)
 
@@ -133,15 +136,15 @@ Metalorn during the [[Clone Wars - Legends|Clone Wars]]
 
 Soon after the [[Declaration of a New Order]], a [[Sy Myrthian Insurrection|campaign]] was fought when the [[Galactic Empire - Legends|Galactic Empire]] attempted to drive out the [[Separatist holdouts - Legends|holdout]] forces of the CIS led by ex-Senator [[Toonbuck Toora - Legends|Toonbuck Toora]] from the Foundry of the Confederacy. At Metalorn, the Separatists were [[Battle of Metalorn (Imperial Period)|defeated]] by the Imperial [[Twelfth Army - Legends|12th Sector Army]], under the command of [[Admiral - Legends|Admiral]] [[Adar Tallon - Legends|Adar Tallon]] and [[General - Legends|General]] [[Jan Dodonna - Legends|Jan Dodonna]].[^TEGtW-6]
 
-Under the [[New Order - Legends|New Order]], Metalorn was nationalized and contracted most of its industrial capacity to loyalist coporations such as [[Tagge Company - Legends|TaggeCo]], [[Czerka Arms - Legends|Czerka]], and [[Kuat Drive Yards - Legends|Kuat Drive Yards]]. It became a primary [[Factory world - Legends|industrial world]] of the Galactic Empire under [[Governor - Legends|Governor]] [[Corwyth]]. While most of the work was initially done by droids or hired laborers, the Empire transformed Metalorn into a Separatist penal colony. Entire families that had supported the Separatists or failed to show sufficient support for the New Order were deported to Metalorn for re-education. These camps became a part of a social control experiment meant to shape strategies for populating [[Deep Core - Legends|Deep Core]] worlds such as [[Byss - Legends|Byss]].[^TEGtW-AC-4] [[Human - Legends|Human]] laborers wore identical uniforms and were allowed to do little other than work.
+Under the [[New Order - Legends|New Order]], Metalorn was nationalized and contracted most of its industrial capacity to loyalist coporations such as [[Tagge Company - Legends|TaggeCo]], [[Czerka Arms - Legends|Czerka]], and [[Kuat Drive Yards - Legends|Kuat Drive Yards]]. It became a primary [[Factory world - Legends|industrial world]] of the Galactic Empire under [[Governor - Legends|Governor]] [[Corwyth]]. While most of the work was initially done by droids or hired laborers, the Empire transformed Metalorn into a Separatist penal colony. Entire families that had supported the Separatists or failed to show sufficient support for the New Order were deported to Metalorn for re-education. These camps became a part of a social control experiment meant to shape strategies for populating [[Deep Core - Legends|Deep Core]] worlds such as [[Byss - Legends|Byss]].[^TEGtW-AC-5] [[Human - Legends|Human]] laborers wore identical uniforms and were allowed to do little other than work.
 
-In [[0 ABY - Legends|0 ABY]], [[Leia Organa Solo - Legends|Leia Organa]] [[Mission to Metalorn (Galactic Civil War)|infiltrated the world]] to meet with [[Arn Horada]], an [[Alderaanian - Legends|Alderaanian]] historian who had undergone nearly two decades of re-education in hopes of making him a valuable Imperial mouthpiece. Organa's raid embarassed [[Baron - Legends|Baron]] [[Orman Tagge - Legends|Orman Tagge]] and sent shockwaves through Metalorn's rigid society.[^TEGtW-AC-4] She planted the seed of [[Alliance to Restore the Republic - Legends|Rebellion]] in the heart of a young native girl named [[Tammia Hollusen]]. Tammi rebelled against the oppressive Empire by planting a single flower on Metalorn.[^SW30-3]
+In [[0 ABY - Legends|0 ABY]], [[Leia Organa Solo - Legends|Leia Organa]] [[Mission to Metalorn (Galactic Civil War)|infiltrated the world]] to meet with [[Arn Horada]], an [[Alderaanian - Legends|Alderaanian]] historian who had undergone nearly two decades of re-education in hopes of making him a valuable Imperial mouthpiece. Organa's raid embarassed [[Baron - Legends|Baron]] [[Orman Tagge - Legends|Orman Tagge]] and sent shockwaves through Metalorn's rigid society.[^TEGtW-AC-5] She planted the seed of [[Alliance to Restore the Republic - Legends|Rebellion]] in the heart of a young native girl named [[Tammia Hollusen]]. Tammi rebelled against the oppressive Empire by planting a single flower on Metalorn.[^SW30-3]
 
 ### Later history
 
-After the [[Battle of Endor - Legends|Battle of Endor]] in [[4 ABY - Legends|4 ABY]], Metalorn was integrated into the [[Greater Maldrood]], an Imperial faction established by [[High Admiral - Legends|High Admiral]] [[Treuten Teradoc]].[^TEA-5] It was later freed by the [[New Republic - Legends|New Republic]], but megacorporations continued to exploit the world.[^TEGtW-AC-4]
+After the [[Battle of Endor - Legends|Battle of Endor]] in [[4 ABY - Legends|4 ABY]], Metalorn was integrated into the [[Greater Maldrood]], an Imperial faction established by [[High Admiral - Legends|High Admiral]] [[Treuten Teradoc]].[^TEA-4] It was later freed by the [[New Republic - Legends|New Republic]], but megacorporations continued to exploit the world.[^TEGtW-AC-5]
 
-Metalorn was conquered and [[Terraforming - Legends|Vongformed]] by the [[Yuuzhan Vong]] during their [[Yuuzhan Vong War|attempted conquest]] of [[The galaxy - Legends|the galaxy]]. The invaders' terraforming restored Metalorn's ecology, albeit with a decidedly Yuuzhan Vong flavor, and the planet became a recruiting place for the [[Peace Brigade]]. After the war, former Peace Brigadier Tammia Hollusen became Metalorn's leader. In [[32 ABY - Legends|32 ABY]], Leia Organa Solo returned to Metalorn to discuss a truce with Hollusen.[^TEGtW-AC-4]
+Metalorn was conquered and [[Terraforming - Legends|Vongformed]] by the [[Yuuzhan Vong]] during their [[Yuuzhan Vong War|attempted conquest]] of [[The galaxy - Legends|the galaxy]]. The invaders' terraforming restored Metalorn's ecology, albeit with a decidedly Yuuzhan Vong flavor, and the planet became a recruiting place for the [[Peace Brigade]]. After the war, former Peace Brigadier Tammia Hollusen became Metalorn's leader. In [[32 ABY - Legends|32 ABY]], Leia Organa Solo returned to Metalorn to discuss a truce with Hollusen.[^TEGtW-AC-5]
 
 ## Appearances
 
@@ -180,8 +183,8 @@ A symbol on Metalorn
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Region-2]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the entirety of grid square R-8 in [[The Slice - Legends|the Slice]].
 [^SW30-3]: [[Star Wars (1977) 30|*Star Wars* (1977) 30]]
-[^TEGtW-AC-4]: [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 9: Battlefields of the Clone Wars](https://www.starwars.com/news/the-essential-guide-to-warfare-authors-cut-part-9-battlfields-of-the-clone-wars) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170508022230/https://www.starwars.com/news/the-essential-guide-to-warfare-authors-cut-part-9-battlfields-of-the-clone-wars))
-[^TEA-5]: *[[The Essential Atlas]]*
+[^TEA-4]: *[[The Essential Atlas]]*
+[^TEGtW-AC-5]: [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 9: Battlefields of the Clone Wars](https://www.starwars.com/news/the-essential-guide-to-warfare-authors-cut-part-9-battlfields-of-the-clone-wars) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170508022230/https://www.starwars.com/news/the-essential-guide-to-warfare-authors-cut-part-9-battlfields-of-the-clone-wars))
 [^TEGtW-6]: *[[The Essential Guide to Warfare]]*
 [^TNDA-7]: *[[Star Wars - The New Droid Army|Star Wars: The New Droid Army]]*
 
@@ -194,4 +197,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Metalorn)
 
 - Related categories:
-- Metalorn locations
+- [[Category - Metalorn locations|Metalorn locations]]

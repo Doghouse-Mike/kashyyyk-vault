@@ -1,11 +1,17 @@
 ---
 title: "Category:Confederacies"
+aliases:
+  - "Category:Confederacies"
+source: "https://starwars.fandom.com/wiki/Category:Confederacies"
+revision: 15823610
+archived: 2026-12-21
+categories:
+  - "[[Category - Governments by form of government]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Confederacies
+This category is for [[Politics#Confederacy|Confederacies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -6,8 +6,8 @@ aliases:
   - "Laser drill"
   - "Laser driller"
 source: "https://starwars.fandom.com/wiki/Laserdrill/Legends"
-revision: 15465429
-archived: 2026-12-02
+revision: 15886138
+archived: 2026-12-21
 categories:
   - "[[Category - Drills]]"
   - "[[Category - Legends articles]]"
@@ -55,4 +55,7 @@ A **laserdrill**, also called a **laser drill**, **beam laser**, or **drilling l
 - *[[Flashpoint! Brak Sector]]* (as beam drill)
 - [[Galaxy Guide 3 - The Empire Strikes Back (Second Edition)|*Galaxy Guide 3: The Empire Strikes Back*, Second Edition]]
 - *[[Star Wars Trilogy Sourcebook, Special Edition]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]] (as drilling laser)
 - *[[Strongholds of Resistance]]*

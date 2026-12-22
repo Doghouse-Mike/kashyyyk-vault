@@ -1,8 +1,8 @@
 ---
 title: "Nova Demons"
 source: "https://starwars.fandom.com/wiki/Nova_Demons"
-revision: 13837540
-archived: 2026-12-02
+revision: 15899765
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Swoop gangs]]"
@@ -33,4 +33,5 @@ The **Nova Demons** were a rival biker group of the [[Cloud-Riders]] led by [[En
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/D%C3%A9mons_de_Nova)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%8E%E3%83%B4%E3%82%A1%E3%83%BB%E3%83%87%E3%83%BC%E3%83%A2%E3%83%B3%E3%82%BA)
 - [polski](https://www.ossus.pl/biblioteka/Demony_Nowej)

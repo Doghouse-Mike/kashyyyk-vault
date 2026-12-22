@@ -1,15 +1,28 @@
 ---
 title: "Category:Jedi trainees of the Jedi Order"
+aliases:
+  - "Category:Jedi trainees of the Jedi Order"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_trainees_of_the_Jedi_Order"
+revision: 15371666
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi of the Jedi Order]]"
+  - "[[Category - Jedi trainees]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jedi Initiate|Initiates]] and [[Padawan|Padawans]] in the [[Jedi Order]].
 
-# Jedi trainees of the Jedi Order
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Aprendices_Jedi_de_la_Orden_Jedi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%93%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%AC%E1%83%90%E1%83%95%E1%83%9A%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jedi_D%C3%BCzeni%27nin_Jedi_%C3%B6%C4%9Frencileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (541)
+## Pages in this category (542)
 
 - [[Aalto]]
 - [[Agustin]]
@@ -76,6 +89,8 @@ tags:
 - [[Capo (Rodian)]]
 - [[Carter (Human)]]
 - [[Cassius]]
+- [[Category - Bergruutfa Clan|Category:Bergruutfa Clan]]
+- [[Category - Jedi trainees during the High Republic Era|Category:Jedi trainees during the High Republic Era]]
 - [[Cath Erangris]]
 - [[Chase Piru]]
 - [[Chian]]
@@ -122,7 +137,6 @@ tags:
 - [[Drakka Judarrl]]
 - [[Dray (Fallen Jedi)]]
 - [[Dree Vandap]]
-- [[Dree-Tekes]]
 - [[Drev Hassin]]
 - [[Drun Cairnwick - Legends|Drun Cairnwick/Legends]]
 - [[Ebor Taulk]]

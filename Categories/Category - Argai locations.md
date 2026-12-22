@@ -1,11 +1,18 @@
 ---
 title: "Category:Argai locations"
+aliases:
+  - "Category:Argai locations"
+source: "https://starwars.fandom.com/wiki/Category:Argai_locations"
+revision: 14927600
+archived: 2026-12-21
+categories:
+  - "[[Category - Cronese Mandate locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Argai locations
+This category is for [[Argai]] locations.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

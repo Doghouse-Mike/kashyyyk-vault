@@ -1,18 +1,28 @@
 ---
 title: "Category:Ion cannons"
+aliases:
+  - "Category:Ion cannons"
+source: "https://starwars.fandom.com/wiki/Category:Ion_cannons"
+revision: 15633170
+archived: 2026-12-22
+categories:
+  - "[[Category - Energy cannons]]"
+  - "[[Category - Ion weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Ion cannons
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0yon_toplar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (15)
+## Pages in this category (17)
 
 - [[C - ln ion cannon|C/ln ion cannon]]
 - [[C - ln ion cannon - Legends|C/ln ion cannon/Legends]]
+- [[Category - Ground-based ion cannons|Category:Ground-based ion cannons]]
+- [[Category - Starship-mounted ion cannons|Category:Starship-mounted ion cannons]]
 - [[Equalizer]]
 - [[Interplanetary Ion Cannon]]
 - [[Ion Battery]]

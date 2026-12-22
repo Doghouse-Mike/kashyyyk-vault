@@ -1,8 +1,8 @@
 ---
 title: "Akiva"
 source: "https://starwars.fandom.com/wiki/Akiva"
-revision: 15794088
-archived: 2026-12-02
+revision: 15905588
+archived: 2026-12-21
 categories:
   - "[[Category - Akiva system locations]]"
   - "[[Category - Canon articles]]"
@@ -258,10 +258,10 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Akiva)
 
 - Related categories:
-- Akiva locations
-- Akivan food
-- Akivans
-- Battles of Akiva
-- Creatures of Akiva
-- Culture of Akiva
-- Plants of Akiva
+- [[Category - Akiva locations|Akiva locations]]
+- [[Category - Akivan food|Akivan food]]
+- [[Category - Akivans|Akivans]]
+- [[Category - Battles of Akiva|Battles of Akiva]]
+- [[Category - Creatures of Akiva|Creatures of Akiva]]
+- [[Category - Culture of Akiva|Culture of Akiva]]
+- [[Category - Plants of Akiva|Plants of Akiva]]

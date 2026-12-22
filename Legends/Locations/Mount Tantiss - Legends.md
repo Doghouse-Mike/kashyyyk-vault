@@ -3,8 +3,8 @@ title: "Mount Tantiss/Legends"
 aliases:
   - "Mount Tantiss/Legends"
 source: "https://starwars.fandom.com/wiki/Mount_Tantiss/Legends"
-revision: 15780773
-archived: 2026-12-02
+revision: 15905842
+archived: 2026-12-21
 categories:
   - "[[Category - Cloning facilities]]"
   - "[[Category - Legends articles]]"
@@ -88,7 +88,7 @@ The Emperor in the Throne Room Complex at Mount Tantiss in 3 ABY.
 
 At some point, [[Emperor's Hand - Legends|Emperor's Hand]] [[Mara Jade Skywalker|Mara Jade]] met with Palpatine inside the [[Throne Room Complex (Wayland)|Throne Room Complex]] at Mount Tantiss.[^TLC-1] In [[3 ABY - Legends|3 ABY]], the Emperor's apprentice, [[Anakin Skywalker - Legends|Darth Vader]] brought a box containing the severed hand of his son, [[Luke Skywalker - Legends|Luke Skywalker]] and his [[Anakin Skywalker's second lightsaber - Legends|lightsaber]]. They met in the throne room, where Vader explained to the Emperor about the [[Occupation of Bespin|battle]] in which he was able to acquire the hand and lightsaber.[^The-Emperor-s-Trophy-12]
 
-Just before the [[Battle of Endor - Legends|Battle of Endor]], Palpatine locked his last treasures in the depths of Mount Tantiss.[^TTTS-9] The Imperial occupation of Wayland ended shortly after the Battle of Endor[^UAA-10] in [[4 ABY - Legends|4 ABY]].[^NEC-13] At some point prior to [[9 ABY - Legends|9 ABY]], [[Joruus C'baoth]], the [[Clone madness|insane]] clone of [[Jedi Master - Legends|Jedi Master]] [[Jorus C'baoth]], arrived at Mount Tantiss and killed the guardian, along with taking up residence in it.[^HttE-2]
+Just before the [[Battle of Endor - Legends|Battle of Endor]], Palpatine locked his last treasures in the depths of Mount Tantiss.[^TTTS-9] The Imperial occupation of Wayland ended shortly after the Battle of Endor[^UAA-10] in [[4 ABY - Legends|4 ABY]].[^NEC-13] At some point prior to [[9 ABY - Legends|9 ABY]], [[Joruus C'baoth]], the [[Clone madness - Legends|insane]] clone of [[Jedi Master - Legends|Jedi Master]] [[Jorus C'baoth]], arrived at Mount Tantiss and killed the guardian, along with taking up residence in it.[^HttE-2]
 
 The mountain also held the twenty-thousand Spaarti cloning cylinders which were used by [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]] to create a crew of clones for his new [[Katana fleet|fleet]] of [[Dreadnaught-class heavy cruiser - Legends|Dreadnaughts]], and the schematics for the cloaking devices that he would install on those very same ships and would make their way into much of the Imperial Fleet as time went by.[^TLC-1]
 
@@ -214,4 +214,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Tantiss-vuori/Legends)
 
 - Related categories:
-- Mount Tantiss locations
+- [[Category - Mount Tantiss locations|Mount Tantiss locations]]

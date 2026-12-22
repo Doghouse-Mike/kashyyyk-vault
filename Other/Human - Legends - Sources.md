@@ -3,14 +3,15 @@ title: "Human/Legends/Sources"
 aliases:
   - "Human/Legends/Sources"
 source: "https://starwars.fandom.com/wiki/Human/Legends/Sources"
-revision: 15881951
-archived: 2026-12-02
+revision: 15901126
+archived: 2026-12-21
 categories:
   - "[[Category - Sources subpages]]"
 tags:
   - fandom/starwars
 ---
 - *[[Star Wars Blueprints]]* (Picture only)
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - *[[Star Wars Word Puzzles]]*
 - *[[A Guide to the Star Wars Universe]]*
 - [[Star Wars - The Roleplaying Game (first edition)|*Star Wars: The Roleplaying Game*]]
@@ -1094,7 +1095,11 @@ tags:
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The Anzati]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - *[[Star Wars - Power of the Jedi|Star Wars: Power of the Jedi]]* (Pack: [Fode and Beed (Podrace Announcers)](https://www.rebelscum.com/potjfodebeed.asp))  ([backup link](https://web.archive.org/web/20190701134114/https://www.rebelscum.com/potjfodebeed.asp)) (Picture only)
+- [[Kira Lar, Human Rebel Soldier]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429051722/http://www.wizards.com/starwars/article.asp?x=npc_kira)) ([original site](http://www.wizards.com/starwars/article.asp?x=npc_kira) is defunct)
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]*
 
@@ -1132,12 +1137,22 @@ tags:
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]* Card: [Yoda Stew & You Do Have Your Moments](https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/yodastew&youdohaveyourmoments.gif) ([backup link](https://web.archive.org/web/20220802172752/https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/yodastew&youdohaveyourmoments.gif))
 
 - *[[Secrets of Naboo]]*
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
+- [[Dané, Customs Security Agent]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508211330/http://www.wizards.com/starwars/article.asp?x=sw20010215c2)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c2) is defunct)
+- [[Dané, Soldier of Fortune]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508212243/http://www.wizards.com/starwars/article.asp?x=sw20010215c3)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c3) is defunct)
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (Star Wars Gamer)|Rogues Gallery]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]] (Picture only)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Special Ops - The Privateer|Special Ops: The Privateer]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]] (Picture only)
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Tatooine Limited]]*
@@ -1565,16 +1580,11 @@ tags:
 
 - [[Star Wars - Age of Rebellion Beginner Game|*Star Wars: Age of Rebellion* Beginner Game]]
 - [Jin-Rio Character Folio](https://images-cdn.fantasyflightgames.com/filer_public/68/c7/68c7af9f-2b82-4ef7-9888-417333e4f4a2/swa01_jin-rio_character_folio_wq.pdf) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com) ([backup link](https://web.archive.org/web/20200413134106/https://images-cdn.fantasyflightgames.com/filer_public/68/c7/68c7af9f-2b82-4ef7-9888-417333e4f4a2/swa01_jin-rio_character_folio_wq.pdf))
-
-   [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
-
-   [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
-
-   [Nien Nunb](https://web.archive.org/web/20140112093750/http://starwars.com/explore/encyclopedia/characters/niennunb) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/niennunb) is defunct) (Picture only)
-
-   [Quinlan Vos](https://web.archive.org/web/20140222035243/http://starwars.com/explore/encyclopedia/characters/quinlanvos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quinlanvos) is defunct)
-
-   [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct) (Picture only)
+- [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
+- [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
+- [Nien Nunb](https://web.archive.org/web/20140112093750/http://starwars.com/explore/encyclopedia/characters/niennunb) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/niennunb) is defunct) (Picture only)
+- [Quinlan Vos](https://web.archive.org/web/20140222035243/http://starwars.com/explore/encyclopedia/characters/quinlanvos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quinlanvos) is defunct)
+- [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct) (Picture only)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
 - *[[Far Horizons]]*
 - *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*

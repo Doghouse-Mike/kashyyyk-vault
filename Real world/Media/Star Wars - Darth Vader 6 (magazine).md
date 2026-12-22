@@ -3,8 +3,8 @@ title: "Star Wars: Darth Vader 6 (magazine)"
 aliases:
   - "Star Wars: Darth Vader 6 (magazine)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_6_(magazine)"
-revision: 15878088
-archived: 2026-12-03
+revision: 15894556
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 miscellaneous releases]]"
   - "[[Category - Star Wars - Darth Vader (magazine) issues]]"
@@ -20,7 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Contributor(s) | [[Dan Zehr]] (author)[^Credit-1] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]][^Fanhome-2] |
+> | Publisher | [[DeAgostini\|De Agostini]][^Fanhome-2] |
 > | First released | [[February]] [[2025]][^Issue-Date-3] |
 > | **General information** | |
 > | Issue # | 6 |
@@ -28,7 +28,7 @@ tags:
 > | Previous | [[Star Wars - Darth Vader 5 (magazine)\|Issue 5]] |
 > | Next | [[Star Wars - Darth Vader 7 (magazine)\|Issue 7]] |
 
-***Star Wars: Darth Vader* 6** is the sixth issue of the [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] partwork magazine published by [[De Agostini]] and its Altaya and Fanhome brands, first published around [[February]] [[2025]]. The French and Spanish editions included the "[[Starships and Equipment]]" and "[[Planets (department)|Planets]]" sections, as well as the "[[Galactic Villains]]" and "[[The Dark Side (department)|The Dark Side]]" sections included in all other language versions.
+***Star Wars: Darth Vader* 6** is the sixth issue of the [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] partwork magazine published by [[DeAgostini|De Agostini]] and its Altaya and Fanhome brands, first published around [[February]] [[2025]]. The French and Spanish editions included the "[[Starships and Equipment]]" and "[[Planets (department)|Planets]]" sections, as well as the "[[Galactic Villains]]" and "[[The Dark Side (department)|The Dark Side]]" sections included in all other language versions.
 
 ## Contents
 
@@ -107,11 +107,112 @@ Miscellanea
 | - [[Beskar]] - [[Blood]] - [[City]] - [[Color]] - [[Crystal]]   - [[Memory crystal]]     - [[Kyber memory crystal]] - [[Dark Trooper project (2)\|Dark Trooper project]] - [[Death]] - [[The Force]]   - [[Dark side of the Force]]   - [[Force-sensitive]]   - [[Force lightning]] - [[Gas]] - [[Gender]] - [[Homeworld]] - [[Hyperspace]] - [[Hyperspace route]] - [[Parent]] - [[Planet]] - [[Poison]] - [[Species]] - [[Star system]] - [[Time]]   - [[Standard day]]   - [[Standard year]] - [[Youngling]] |
 | --- |
 
+### Starships and Equipment appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[Din Djarin]] - [[Gideon]] - [[Din Grogu\|Grogu]] |
+| --- |
+
+Events
+
+| - [[Battle of Endor]] |
+| --- |
+
+Locations
+
+| - [[The galaxy]]   - [[Nevarro]] |
+| --- |
+
+Organizations and titles
+
+| - [[Alliance to Restore the Republic]] - [[Bounty hunter]] - [[Engineer]] - [[Galactic Empire]]   - [[Moff]] - [[Incom Corporation]] - [[Mandalorian]] - [[Sienar Fleet Systems]] |
+| --- |
+
+Sentient species
+
+| - [[Jawa]] |
+| --- |
+
+Vehicles and vessels
+
+| - [[Starship]]   - [[Starfighter]]     - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]       - [[Outland TIE fighter]]         - [[Gideon's Outland TIE fighter]]     - [[X-wing starfighter]] |
+| --- |
+
+Weapons and technology
+
+| - [[Bomb]] - [[Darksaber]] |
+| --- |
+
+Miscellanea
+
+| - [[Cockpit]] - [[Desert]] - [[Laser]] - [[Time]]   - [[Standard year]] - [[Youngling]] |
+| --- |
+
+### Planets appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[Shara Bey]] - [[Kes Dameron]] - [[Poe Dameron]] - [[Galen Walton Erso\|Galen Erso]] - [[L'ulo L'ampar]] - [[Darth Sidious]] - [[Luke Skywalker]] - [[Dr'uun Unnh]] |
+| --- |
+
+Organisms
+
+| - [[Ape]] - [[Bee]]   - [[Firebee]] (First mentioned) - [[Bird]]   - [[Whisper bird (2)\|Whisper bird]] - [[Eel]]   - [[Armored eel]] - [[Fish]] - [[Lizard]]   - [[Stinger lizard]] (First mentioned) - [[Plant]]   - [[Fern (plant)\|Fern]]     - [[Climbing fern]]   - [[Fungus]]     - [[Grenade fungi]]   - [[Tree]]     - [[Great Tree (Coruscant)\|Great Tree]] - [[Piranha beetle]] - [[Runyip]] - [[Salamander]]   - [[Mucous salamander]] - [[Snake]]   - [[Crystal snake (2)\|Crystal snake]] (First mentioned) - [[Spider]] - [[Woolamander]] |
+| --- |
+
+Events
+
+| - [[Galactic Civil War]]   - [[Battle of Endor]] (Indirect mention only)   - [[Battle of Yavin]]   - [[Operation Fracture]] |
+| --- |
+
+Locations
+
+| - [[The galaxy]]   - [[Coruscant]]     - [[Imperial Palace\|Jedi Temple]]   - [[Duro]]   - [[Outer Rim Territories]]     - [[Endor]]     - [[Gordian Reach]]     - [[Yavin system]]       - [[Yavin 4]]         - [[Massassi Valley]]         - [[Skygazer Hill]]         - [[Starloft]]         - [[Wetyin]]           - [[Massassi Site]]             - [[Great Temple]]           - [[Wetyin's Colony]]       - [[Yavin Prime]] (Indirect mention only)     - [[Hoth]] |
+| --- |
+
+Organizations and titles
+
+| - [[Alliance to Restore the Republic]]   - [[Massassi Group]]   - [[Phoenix Squadron]] - [[Dameron family]] - [[Galactic Empire]]   - [[Emperor]]   - [[Imperial Senate]] - [[Massassi]] - [[Pilot]] - [[Resistance]] - [[Scientist]] - [[Scout]] - Xenobotanist |
+| --- |
+
+Sentient species
+
+| - [[Sullustan]] |
+| --- |
+
+Vehicles and vessels
+
+| - [[Space station]]   - [[Death Star]]     - [[DS-1 Orbital Battle Station]] - [[Starship]]   - [[RZ-1 A-wing interceptor]] |
+| --- |
+
+Weapons and technology
+
+| - [[Grenade]] |
+| --- |
+
+Miscellanea
+
+| - [[Atmosphere]] - [[Bioluminescence]] - [[Color]] - [[Crystal]]   - [[Ice crystal]] - [[Death]] - [[The Force]]   - [[Dark side of the Force]]   - [[Force-sensitive]] - [[Forest]] - [[Gas giant]] - [[Hyperspace route]] - [[Jungle]] - [[Moon]] - [[Mountain]] - [[Ocean]] - [[Parent]] - [[Planet]] - [[Rainbow storm]] (First mentioned) - [[Realspace]] - [[Sentience]] - [[Species]] - [[Star]] - [[Time]]   - [[Second]]   - [[Standard day]]   - [[Standard week]] - [[Volcano]] - [[Water]] |
+| --- |
+
 ## Notes and references
 
 [^Credit-1]: Email from [[Dan Zehr]] on [[August 3]], [[2025]] — Used with permission
-[^Fanhome-2]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[De Agostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader))
-[^Issue-Date-3]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[De Agostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader)) indicates that [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] is shipped monthly starting in [[December]] [[2024]], and shipments include six issues, aside from the first three shipments of issues 1-2, issues 3-5, and issues 6-8.
+[^Fanhome-2]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[DeAgostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader))
+[^Issue-Date-3]: [*Star Wars: Darth Vader*](https://www.fanhome.com/us/star-wars/darth-vader) on [[DeAgostini|Fanhome's]] [official United States website](https://www.fanhome.com/us) ([backup link](https://web.archive.org/web/20241205224848/https://www.fanhome.com/us/star-wars/darth-vader)) indicates that [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] is shipped monthly starting in [[December]] [[2024]], and shipments include six issues, aside from the first three shipments of issues 1-2, issues 3-5, and issues 6-8.
 
 In other languages
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:YVH-series battle droid models"
+aliases:
+  - "Category:YVH-series battle droid models"
+source: "https://starwars.fandom.com/wiki/Category:YVH-series_battle_droid_models"
+revision: 6946260
+archived: 2026-12-22
+categories:
+  - "[[Category - Battle droid models]]"
+  - "[[Category - Tendrando Arms products]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# YVH-series battle droid models
+Versions of the [[YVH-Series battle droid]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

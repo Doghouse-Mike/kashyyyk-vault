@@ -1,11 +1,18 @@
 ---
 title: "Category:Essowyn locations"
+aliases:
+  - "Category:Essowyn locations"
+source: "https://starwars.fandom.com/wiki/Category:Essowyn_locations"
+revision: 14927816
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Trax sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Essowyn locations
+Category for locations on the planet [[Essowyn]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

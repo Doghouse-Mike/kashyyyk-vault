@@ -1,8 +1,8 @@
 ---
 title: "Tey How"
 source: "https://starwars.fandom.com/wiki/Tey_How"
-revision: 15820507
-archived: 2026-12-03
+revision: 15892549
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Communications officers]]"
@@ -113,8 +113,7 @@ In the current *[[Star Wars]]* [[Canon|canon]], Tey How first appeared in the [[
 ## Sources
 
 - ["Sphere of Influence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221175124/https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide))
-
-   [Trade Federation](https://web.archive.org/web/20140627051516/http://starwars.com/explore/encyclopedia/groups/tradefederation) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tradefederation) is defunct) (Picture only)
+- [Trade Federation](https://web.archive.org/web/20140627051516/http://starwars.com/explore/encyclopedia/groups/tradefederation) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tradefederation) is defunct) (Picture only)
 - [The Trade Federation and Neimoidians: A History](https://web.archive.org/web/20190909220616/https://www.starwars.com/news/the-trade-federation-and-neimoidians-a-history) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-trade-federation-and-neimoidians-a-history) is obsolete)
 - [*Star Wars*, A Family Affair](https://web.archive.org/web/20190415183458/https://www.starwars.com/news/star-wars-a-family-affair) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-a-family-affair) is obsolete)
 - [[Star Wars - Build the Millennium Falcon 30|*Star Wars: Build the Millennium Falcon* 30]] [[Starship Fact File|Starship Fact File: Trade Federation Battleships 1]]
@@ -124,6 +123,7 @@ In the current *[[Star Wars]]* [[Canon|canon]], Tey How first appeared in the [[
 - *[[Star Wars Galaxy of Sounds]]* — "[[Excitement]]"
 - "[[General Equipment (1)]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - *[[Star Wars - Complete Locations, New Edition|Star Wars: Complete Locations, New Edition]]*
+- [[Star Wars - Darth Vader 15 (magazine)|*Star Wars: Darth Vader* 15]] [[Starships and Equipment|Starships and Equipment: Data Goggles]] (Picture only)
 - *[[Star Wars - The Phantom Menace - A Visual Archive|Star Wars: The Phantom Menace: A Visual Archive]]*
 
 ## Notes and references

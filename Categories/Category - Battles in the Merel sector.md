@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Merel sector"
+aliases:
+  - "Category:Battles in the Merel sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Merel_sector"
+revision: 15432822
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Outer Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Merel sector
+Battles in the [[Merel sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

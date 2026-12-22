@@ -1,15 +1,26 @@
 ---
 title: "Category:Heavy armor"
+aliases:
+  - "Category:Heavy armor"
+source: "https://starwars.fandom.com/wiki/Category:Heavy_armor"
+revision: 12331490
+archived: 2026-12-21
+categories:
+  - "[[Category - Armor]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Armor - Legends|armor]] of heavy durability.
 
-# Heavy armor
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%AB%E1%83%98%E1%83%9B%E1%83%94_%E1%83%AF%E1%83%90%E1%83%95%E1%83%A8%E1%83%90%E1%83%9C%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:A%C4%9F%C4%B1r_z%C4%B1rh)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (43)
+## Pages in this category (44)
 
 - [[Arelik Armor]]
 - [[Armored spacesuit]]
@@ -18,6 +29,7 @@ tags:
 - [[Bulky Exploratory Armor]]
 - [[Calo Nord's battle armor]]
 - [[Cassus Fett's Battle Armor]]
+- [[Category - Clone trooper armor variants|Category:Clone trooper armor variants]]
 - [[Chattza clan armor]]
 - [[Cinnagar plate armor]]
 - [[Clone training armor]]

@@ -1,11 +1,15 @@
 ---
 title: "Category:Macrobinoculars"
+aliases:
+  - "Category:Macrobinoculars"
+source: "https://starwars.fandom.com/wiki/Category:Macrobinoculars"
+revision: 15629398
+archived: 2026-12-22
+categories:
+  - "[[Category - Binoculars]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Macrobinoculars
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

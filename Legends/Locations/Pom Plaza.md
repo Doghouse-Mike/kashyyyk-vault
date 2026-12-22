@@ -1,8 +1,8 @@
 ---
 title: "Pom Plaza"
 source: "https://starwars.fandom.com/wiki/Pom_Plaza"
-revision: 15015259
-archived: 2026-12-02
+revision: 15899220
+archived: 2026-12-21
 categories:
   - "[[Category - CoCo Town locations]]"
   - "[[Category - Coruscant public spaces]]"
@@ -23,6 +23,9 @@ tags:
 
 ## Sources
 
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Behind the Scenes - Slyther Bushforb](https://web.archive.org/web/20120510054648/https://blogs.starwars.com/jsarek/6) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/6) is defunct)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Bushforb, Slyther](https://web.archive.org/web/20100731032728/http://starwars.com/databank/character/slytherbushforb/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/slytherbushforb/index.html) is defunct)

@@ -1,15 +1,23 @@
 ---
 title: "Category:Rolion sector locations"
+aliases:
+  - "Category:Rolion sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Rolion_sector_locations"
+revision: 14867492
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - Trans-Hydian Borderlands locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rolion sector locations
+Locations in the [[Rolion sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (54)
+## Pages in this category (58)
 
 - [[Althir III]]
 - [[Althir system]]
@@ -21,6 +29,10 @@ tags:
 - [[Carpastor Comet Swarm]]
 - [[Carpastor system]]
 - [[Carpastor system - Legends|Carpastor system/Legends]]
+- [[Category - Indu San locations|Category:Indu San locations]]
+- [[Category - Kattellyn system locations|Category:Kattellyn system locations]]
+- [[Category - Maridun system locations|Category:Maridun system locations]]
+- [[Category - Trilos locations|Category:Trilos locations]]
 - [[Chirrion Base]]
 - [[Chirrion system]]
 - [[Chirrion system - Legends|Chirrion system/Legends]]

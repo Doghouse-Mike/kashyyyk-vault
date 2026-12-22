@@ -1,11 +1,22 @@
 ---
 title: "Category:Corellian Jedi"
+aliases:
+  - "Category:Corellian Jedi"
+source: "https://starwars.fandom.com/wiki/Category:Corellian_Jedi"
+revision: 12293134
+archived: 2026-12-21
+categories:
+  - "[[Category - Corellians]]"
+  - "[[Category - Jedi individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Corellian Jedi]] or Green Jedi, not Jedi from Corellia.
 
-# Corellian Jedi
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Corellial%C4%B1_Jedi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

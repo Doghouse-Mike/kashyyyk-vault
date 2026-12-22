@@ -1,11 +1,17 @@
 ---
 title: "Category:Ganimed"
+aliases:
+  - "Category:Ganimed"
+source: "https://starwars.fandom.com/wiki/Category:Ganimed"
+revision: 7707152
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ganimed
+This category is for members of the [[Ganimed]] [[Species - Legends|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

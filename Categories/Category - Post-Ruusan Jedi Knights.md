@@ -1,11 +1,24 @@
 ---
 title: "Category:Post-Ruusan Jedi Knights"
+aliases:
+  - "Category:Post-Ruusan Jedi Knights"
+source: "https://starwars.fandom.com/wiki/Category:Post-Ruusan_Jedi_Knights"
+revision: 15259060
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi Knights of the Jedi Order]]"
+  - "[[Category - Post-Ruusan Jedi]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jedi Knight - Legends|Jedi Knights]] of the post-[[Ruusan Reformations - Legends|Ruusan Reformation]] [[Jedi Order - Legends|Jedi Order]].
 
-# Post-Ruusan Jedi Knights
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Caballeros_Jedi_Post-Ruusan)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%A3%E1%83%A3%E1%83%A1%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%9B%E1%83%93%E1%83%92%E1%83%9D%E1%83%9B%E1%83%98_%E1%83%A0%E1%83%90%E1%83%98%E1%83%9C%E1%83%93%E1%83%98_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ruusan_sonras%C4%B1_Jedi_%C5%9E%C3%B6valyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

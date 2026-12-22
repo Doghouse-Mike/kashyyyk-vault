@@ -3,8 +3,8 @@ title: "Project Harvester"
 aliases:
   - "Project Harvestor"
 source: "https://starwars.fandom.com/wiki/Project_Harvester"
-revision: 15716625
-archived: 2026-12-02
+revision: 15895355
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire projects and operations]]"
@@ -40,11 +40,26 @@ tags:
 
 ## History
 
-The first inklings of Project Harvester occurred during the [[The galaxy|galaxy-spanning]] [[Clone Wars]], which had been started by [[Darth Sidious]], [[Dark Lord of the Sith]], as a pretext for destroying the [[Jedi Order]] and creating the [[Galactic Empire]].[^ROTS-6] In [[21 BBY]],[^SWGA-7] Sidious hired [[Bounty hunter|bounty hunter]] [[Cad Bane]] to first [[Raid on the Jedi Temple|break into]] the [[Imperial Palace|Jedi Temple]] and steal a [[Jedi holocron]].[^Holocron-Heist-8] After Bane had stolen the [[Kyber memory crystal|kyber memory crystal]] in the keeping of [[Jedi Master]] [[Bolla Ropal]] that held a list of all [[Force-sensitive]] children known to the [[Jedi]], and gotten [[Jedi Knight]] [[Anakin Skywalker]] to open the [[Holocron|holocron]] so the crystal could be read during the [[Battle of Devaron]],[^Cargo-of-Doom-9] Sidious had Bane choose four children from the list to kidnap and take to his [[Darth Sidious's secret facility|secret facility]] on [[Mustafar]]. After Bane's capture on [[Naboo]] attempting to abduct the [[Roo-Roo Page|third child]] he had chosen, Skywalker and his [[Padawan]] [[Ahsoka Tano]] discovered where Bane had taken the [[Zinn Toa|two]] [[Wee Dunn|children]] he had kidnapped by examining his [[Starfighter|starfighter]], the *[[Xanadu Blood]]*. Skywalker and Tano [[Mission to Mustafar (Skywalker and Tano)|rescued]] the two kidnapped children, but the destruction of the facility in the process prevented the Jedi from finding out who had been ultimately responsible.[^Children-of-the-Force-1]
+### Origins
 
-According to legend, during the early years of the [[Imperial Era]], [[The Grand Inquisitor|the Grand Inquisitor]] stole multiple Force-sensitive children from an [[Gaaten orphanage|orphanage]] on the planet [[Gaaten]], but [[Order 66]] survivor [[Kira Vantala]] arrived and drove him away with the assistance of Force-sensitive orphan [[Elish]], preventing further abductions.[^The-Orphanage-10]
+The first inklings of Project Harvester occurred during the [[The galaxy|galaxy-spanning]] [[Clone Wars]], which had been started by [[Darth Sidious]], [[Dark Lord of the Sith]], as a pretext for destroying the [[Jedi Order]] and creating the [[Galactic Empire]].[^ROTS-6] In [[21 BBY]],[^SWGA-7] Sidious hired [[Bounty hunter|bounty hunter]] [[Cad Bane]] to first [[Raid on the Jedi Temple|break into]] the [[Imperial Palace|Jedi Temple]] and steal a [[Jedi holocron]].[^Holocron-Heist-8] After Bane had stolen the [[Kyber memory crystal|kyber memory crystal]] in the keeping of [[Jedi Master]] [[Bolla Ropal]] that held a list of all [[Force-sensitive]] children known to the [[Jedi]], he forced [[Jedi Knight]] [[Anakin Skywalker]] to open the [[Holocron|holocron]] so the crystal could be read during the [[Battle of Devaron]] by threatening his [[Padawan]], [[Ahsoka Tano]].[^Cargo-of-Doom-9]
 
-In [[14 BBY]],[^14-Date-11] the [[Eeth Koth's daughter|daughter]] of [[Eeth Koth]], who was taken from [[Mira (Zabrak)|her mother]] after her father was [[Hunt for Eeth Koth|hunted]] and [[Death|killed]] by [[Darth]] Vader, was captured as part of the project. The newly born infant was given to two [[Nursemaids|nursemaids]] soon after.[^Dark-Lord-19-2] Sometime later, [[Zare Leonis]]'s sister, [[Dhara Leonis|Dhara]], was also abducted by [[The Grand Inquisitor|the Grand Inquisitor]] as part of the project. In order to find her, Leonis decided that he would have to feign Force-sensitivity in order to be drawn into this project as well.[^Ranks-3] Following the Grand Inquisitor's [[Death|death]], Dhara was mostly left alone in her cell until she was [[Rescue of Dhara Leonis|rescued]], unaware that the fearsome individual who had [[Torture|tortured]] her was dead.[^Secret-12]
+Sidious had Bane choose four children from the list to kidnap and take to his [[Darth Sidious's secret facility|secret facility]] on [[Mustafar]]. After Bane's capture on [[Naboo]] attempting to abduct the [[Roo-Roo Page|third child]] he had chosen, Skywalker and Tano discovered where Bane had taken the [[Zinn Toa|two]] [[Wee Dunn|children]] he had kidnapped by examining his [[Starfighter|starfighter]], the *[[Xanadu Blood]]*. Skywalker and Tano [[Mission to Mustafar (Skywalker and Tano)|rescued]] the two kidnapped children, but the destruction of the facility in the process prevented the Jedi from finding out who had been ultimately responsible.[^Children-of-the-Force-1]
+
+### Harvester in effect
+
+Project Harvester began in earnest during the [[Imperial Era]], where Sidious was served Skywalker, now his [[Sith apprentice]] [[Darth]] Vader, and the [[Inquisitorius]].[^Dark-Lord-19-2] According to legend, during the early years of the [[Imperial Era]], [[The Grand Inquisitor|the Grand Inquisitor]] stole multiple Force-sensitive children from an [[Gaaten orphanage|orphanage]] on the planet [[Gaaten]], but [[Order 66]] survivor [[Kira Vantala]] arrived and drove him away with the assistance of Force-sensitive orphan [[Elish]], preventing further abductions.[^The-Orphanage-10]
+
+![Darth Vader and his Inquisitors bring Eeth Koth's daughter to Coruscant.|300](https://static.wikia.nocookie.net/starwars/images/1/10/HarvesterInEffect-2017DarthVader19.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Darth Vader and his Inquisitors bring Eeth Koth's daughter to Coruscant.
+
+Darth Vader and his Inquisitors bring Eeth Koth's daughter to Coruscant.
+
+In [[14 BBY]],[^14-Date-11] the [[Eeth Koth's daughter|daughter]] of [[Eeth Koth]], who was taken from [[Mira (Zabrak)|her mother]] after her father was [[Hunt for Eeth Koth|hunted]] and [[Death|killed]] by [[Darth]] Vader, was captured as part of the project. The newly born infant was given to two [[Nursemaids|nursemaids]] soon after.[^Dark-Lord-19-2]
+
+At some point, [[Zare Leonis]]'s sister, [[Dhara Leonis|Dhara]], was also abducted by [[The Grand Inquisitor|the Grand Inquisitor]] as part of the project. In order to find her, Leonis decided that he would have to feign Force-sensitivity in order to be drawn into this project as well.[^Ranks-3] Following the Grand Inquisitor's [[Death|death]], Dhara was mostly left alone in her cell until she was [[Rescue of Dhara Leonis|rescued]], unaware that the fearsome individual who had [[Torture|tortured]] her was dead.[^Secret-12]
 
 ## Appearances
 

@@ -7,8 +7,8 @@ aliases:
   - "Alena"
   - "Alena Rar"
 source: "https://starwars.fandom.com/wiki/Alema_Rar"
-revision: 15793673
-archived: 2026-12-02
+revision: 15885951
+archived: 2026-12-21
 categories:
   - "[[Category - Enslaved individuals]]"
   - "[[Category - Fallen Jedi]]"
@@ -22,6 +22,7 @@ categories:
   - "[[Category - New Republic Starfighter Corps personnel]]"
   - "[[Category - Pilots]]"
   - "[[Category - Rutian Twi'leks]]"
+  - "[[Category - Sharpshooters and snipers]]"
 homeworld:
   - "[[Ryloth - Legends]]"
 skin_color:

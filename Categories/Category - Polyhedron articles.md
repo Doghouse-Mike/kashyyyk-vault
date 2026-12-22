@@ -1,11 +1,21 @@
 ---
 title: "Category:Polyhedron articles"
+aliases:
+  - "Category:Polyhedron articles"
+source: "https://starwars.fandom.com/wiki/Category:Polyhedron_articles"
+revision: 13970628
+archived: 2026-12-22
+categories:
+  - "[[Category - Polyhedron]]"
+  - "[[Category - Unlicensed roleplaying magazine articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for articles published in *[[Polyhedron]]*.
 
-# Polyhedron articles
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Articles_de_Polyhedron)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,25 @@
 ---
 title: "Category:Locations along the Namadii Corridor"
+aliases:
+  - "Category:Locations along the Namadii Corridor"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Namadii_Corridor"
+revision: 14890516
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Namadii Corridor]].
 
-# Locations along the Namadii Corridor
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Namadii_Koridoru)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (59)
+## Pages in this category (66)
 
 - [[Ansion system]]
 - [[Ansion system - Legends|Ansion system/Legends]]
@@ -23,6 +33,13 @@ tags:
 - [[Borleias system]]
 - [[Carratos]]
 - [[Carvandir system - Legends|Carvandir system/Legends]]
+- [[Category - Ansion system locations|Category:Ansion system locations]]
+- [[Category - Bilbringi system locations|Category:Bilbringi system locations]]
+- [[Category - Borleias system locations|Category:Borleias system locations]]
+- [[Category - Coruscant system locations|Category:Coruscant system locations]]
+- [[Category - Jalor system locations|Category:Jalor system locations]]
+- [[Category - Panto system locations|Category:Panto system locations]]
+- [[Category - Vaced system locations|Category:Vaced system locations]]
 - [[Coruscant system]]
 - [[Coruscant system - Legends|Coruscant system/Legends]]
 - [[Coth Fuuras space station]]

@@ -8,8 +8,8 @@ aliases:
   - "Shore trooper"
   - "Shoretrooper"
 source: "https://starwars.fandom.com/wiki/Coastal_defender_stormtrooper"
-revision: 15877809
-archived: 2026-12-02
+revision: 15891979
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire stormtrooper variants]]"
@@ -41,14 +41,14 @@ tags:
 
 ### Imperial Era
 
+Coastal defender stormtroopers were the main security force on [[Niamos]] with [[KX-series security droid|KX-series security droids]]. In [[5 BBY]] [[Cassian Jeron Andor|Cassian Andor]] traveled to the planet to lay low. He was then caught and questioned by a [[Unidentified coastal defender stormtrooper (Niamos)|trooper]]. He was eventually arrested and brought to court where he was injustly tried[^Announcement-5] and sent to prison on [[Narkina 5]] in a [[Imperial Prison Transport]], a modified [[V-82 dropship]], with other criminals.[^Narkina-13]
+
 ![Shoretroopers and stormtroopers fight against the rebel incursion on Scarif.|300](https://static.wikia.nocookie.net/starwars/images/1/1b/BustCollection9-Scarif-Troopers.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Shoretroopers and stormtroopers fight against the rebel incursion on Scarif.
 
 Shoretroopers and stormtroopers fight against the rebel incursion on Scarif.
-
-Coastal defender stormtroopers were the main security force on [[Niamos]] with [[KX-series security droid|KX-series security droids]]. In [[5 BBY]] [[Cassian Jeron Andor|Cassian Andor]] traveled to the planet to lay low. He was then caught and questioned by a [[Unidentified coastal defender stormtrooper (Niamos)|trooper]]. He was eventually arrested and brought to court where he was injustly tried[^Announcement-5] and sent to prison on [[Narkina 5]] in a [[Imperial Prison Transport]], a modified [[V-82 dropship]], with other criminals.[^Narkina-13]
 
 Many coastal defender stormtroopers were stationed at the top secret [[Imperial Center of Military Research|Imperial security complex]] on the tropical planet [[Scarif]], where they patrolled the [[Beach|beaches]] and bunkers of the facility.[^Databank-6] [[Del Meeko]], later a member of [[Inferno Squad]], served as a shoretrooper on Scarif prior to becoming a [[Imperial Starfighter Pilot|TIE fighter pilot]].[^Inferno-Squad-14] In [[1 BBY]],[^Timelines-15] shoretroopers participated in the [[Battle of Scarif]] against the [[Alliance to Restore the Republic|Rebel Alliance]], where many of them were killed when the [[DS-1 Orbital Battle Station|Death Star]] blew up the Imperial security complex to wipe out the remaining Rebels.[^Rogue-One-16]
 
@@ -161,4 +161,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A8%D1%82%D1%83%D1%80%D0%BC%D0%BE%D0%B2%D0%B8%D0%BA_%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%BE%D0%B2%D0%BE%D1%97_%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D0%BD%D0%B8)
 
 - Related categories:
-- Shoretroopers
+- [[Category - Shoretroopers|Shoretroopers]]

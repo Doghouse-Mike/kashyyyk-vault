@@ -1,8 +1,8 @@
 ---
 title: "DH-42 blaster pistol"
 source: "https://starwars.fandom.com/wiki/DH-42_blaster_pistol"
-revision: 13820171
-archived: 2026-12-02
+revision: 15889241
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster pistols]]"
   - "[[Category - Canon articles]]"
@@ -32,3 +32,7 @@ The **DH-42 blaster pistol** was a model of [[Blaster pistol|blaster pistol]]. V
 ## Notes and references
 
 [^TALES-1]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/DH-42%E3%83%96%E3%83%A9%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%83%94%E3%82%B9%E3%83%88%E3%83%AB)

@@ -1,8 +1,8 @@
 ---
 title: "Quarra Thayn"
 source: "https://starwars.fandom.com/wiki/Quarra_Thayn"
-revision: 15788537
-archived: 2026-12-02
+revision: 15893722
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Force-sensitives]]"
@@ -408,4 +408,4 @@ Quarra Thayn first appeared as one of the two major protagonists in [[John Jacks
 [^Lost-Tribe-of-the-Sith-Pandemonium-2]: "[[Lost Tribe of the Sith - Pandemonium|Lost Tribe of the Sith: Pandemonium]]" briefly mentions that Quarra Thayn had felt that she had not been fourteen years old for thirty years.
 [^Miller-email-conversation-2014-3]: Email from [[John Jackson Miller]] on [[January 26]], [[2013]] — Used with permission
 [^JJM-Email-4]: Email from [[John Jackson Miller]] on [[January 22]], [[2014]] — Used with permission
-[^Collected-Stories-notes-5]: [Star Wars: Lost Tribe of the Sith - The Collected Stories](https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120704032111/https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html))
+[^Collected-Stories-notes-5]: [Star Wars: Lost Tribe of the Sith - The Collected Stories](https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120704032111/https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html))

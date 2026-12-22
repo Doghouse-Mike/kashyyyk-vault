@@ -1,11 +1,21 @@
 ---
 title: "Category:LEGO Star Wars Summer Vacation production staff"
+aliases:
+  - "Category:LEGO Star Wars Summer Vacation production staff"
+source: "https://starwars.fandom.com/wiki/Category:LEGO_Star_Wars_Summer_Vacation_production_staff"
+revision: 12270658
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category includes people associated with the production of *[[LEGO Star Wars Summer Vacation]]*.
 
-# LEGO Star Wars Summer Vacation production staff
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:LEGO_Star_Wars_Summer_Vacation_yap%C4%B1m_ekibi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

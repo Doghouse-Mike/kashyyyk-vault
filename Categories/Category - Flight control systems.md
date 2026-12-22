@@ -1,11 +1,15 @@
 ---
 title: "Category:Flight control systems"
+aliases:
+  - "Category:Flight control systems"
+source: "https://starwars.fandom.com/wiki/Category:Flight_control_systems"
+revision: 15622425
+archived: 2026-12-21
+categories:
+  - "[[Category - Starship computer systems]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Flight control systems
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

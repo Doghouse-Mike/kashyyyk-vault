@@ -1,15 +1,30 @@
 ---
 title: "Category:Titles"
+aliases:
+  - "Category:Titles"
+source: "https://starwars.fandom.com/wiki/Category:Titles"
+revision: 11949322
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals]]"
+  - "[[Category - Overpopulated categories]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for titles of individuals to represent a status. This includes ranks.
 
-# Titles
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Titel)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:T%C3%ADtulos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Titres)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AC%E1%83%9D%E1%83%93%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Unvanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (517)
+## Pages in this category (524)
 
 - [['Living treasure'|"Living treasure"]]
 - [[Abesmi'jar]]
@@ -47,6 +62,11 @@ tags:
 - [[Caretaker]]
 - [[Cargo Supervisor]]
 - [[Category Ten]]
+- [[Category - Titles by affiliation|Category:Titles by affiliation]]
+- [[Category - Titles by species|Category:Titles by species]]
+- [[Category - Titles by type|Category:Titles by type]]
+- [[Category - Titles of Pekaelic ke Teldan|Category:Titles of Pekaelic ke Teldan]]
+- [[Category - Viceroys|Category:Viceroys]]
 - [[Champion (Zakuul)]]
 - [[Changeling (Melodie)]]
 - [[Chanteuse of the Stars]]
@@ -428,6 +448,7 @@ tags:
 - [[Shipmaster - Legends|Shipmaster/Legends]]
 - [[Shturlan]]
 - [[Shu-Torun war minister]]
+- [[Skater]]
 - [[Solicitor of Inheritorial Claims]]
 - [[Son of Suns]]
 - [[Son of Suns - Legends|Son of Suns/Legends]]
@@ -444,6 +465,7 @@ tags:
 - [[Spymaster]]
 - [[Squire]]
 - [[Staff Chief]]
+- [[Star-skater]]
 - [[Stargazer (title)]]
 - [[Starport Master]]
 - [[Station chief]]

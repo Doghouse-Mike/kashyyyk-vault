@@ -1,8 +1,8 @@
 ---
 title: "Dee-Seven"
 source: "https://starwars.fandom.com/wiki/Dee-Seven"
-revision: 15685398
-archived: 2026-12-02
+revision: 15887041
+archived: 2026-12-21
 categories:
   - "[[Category - Droid Paradise residents]]"
   - "[[Category - Droids with unspecified gender programming]]"
@@ -16,6 +16,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] Dee-Seven
+> ![DeeSeven-Tsukumo|250](https://static.wikia.nocookie.net/starwars/images/f/fe/DeeSeven-Tsukumo.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Technical specifications** | |

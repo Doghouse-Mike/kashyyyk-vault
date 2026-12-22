@@ -1,15 +1,24 @@
 ---
 title: "Category:Poisons"
+aliases:
+  - "Category:Poisons"
+source: "https://starwars.fandom.com/wiki/Category:Poisons"
+revision: 15632411
+archived: 2026-12-22
+categories:
+  - "[[Category - Drugs and medicine]]"
+  - "[[Category - Weaponized chemicals]]"
+kind: "Medicine"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Poisons
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%AE%E1%83%90%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (89)
+## Pages in this category (91)
 
 - [[Affide crystal - Legends|Affide crystal/Legends]]
 - [[Alaspin wine]]
@@ -20,6 +29,8 @@ tags:
 - [[Blood Boiler]]
 - [[Brix-C stun fluid]]
 - [[Bunta]]
+- [[Category - Organic poisons|Category:Organic poisons]]
+- [[Category - Poisonous plants|Category:Poisonous plants]]
 - [[Celadon Sea]]
 - [[Chall granules]]
 - [[Chall granules - Legends|Chall granules/Legends]]

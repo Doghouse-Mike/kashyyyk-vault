@@ -1,11 +1,19 @@
 ---
 title: "Category:Imperial Customs Frigates"
+aliases:
+  - "Category:Imperial Customs Frigates"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Customs_Frigates"
+revision: 5420201
+archived: 2026-12-22
+categories:
+  - "[[Category - Frigates]]"
+  - "[[Category - Rendili StarDrive products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Customs Frigates
+This category is for [[Imperial Customs Frigate|Imperial Customs Frigates]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

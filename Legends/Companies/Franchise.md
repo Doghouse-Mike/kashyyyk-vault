@@ -3,8 +3,8 @@ title: "Franchise"
 aliases:
   - "The Franchise"
 source: "https://starwars.fandom.com/wiki/Franchise"
-revision: 15800715
-archived: 2026-12-02
+revision: 15893634
+archived: 2026-12-21
 categories:
   - "[[Category - Entertainment companies]]"
   - "[[Category - Legends articles]]"
@@ -47,8 +47,8 @@ In his notes on Faraway Press, [[John Jackson Miller]] used the name **The Franc
 ## Notes and references
 
 [^Knights-of-the-Old-Republic-39-1]: [[Knights of the Old Republic 39|*Knights of the Old Republic* 39]]
-[^Faraway--Star-Wars-Knights-of-the-Old-Republic-39--2]: [*Star Wars: Knights of the Old Republic #39*](https://www.farawaypress.com/comics/swknights/swkotor39.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921063234/https://www.farawaypress.com/comics/swknights/swkotor39.html))
+[^Faraway--Star-Wars-Knights-of-the-Old-Republic-39--2]: [*Star Wars: Knights of the Old Republic #39*](https://www.farawaypress.com/comics/swknights/swkotor39.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921063234/https://www.farawaypress.com/comics/swknights/swkotor39.html))
 
 ## External links
 
-- [*Star Wars: Knights of the Old Republic #39*](https://www.farawaypress.com/comics/swknights/swkotor39.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921063234/https://www.farawaypress.com/comics/swknights/swkotor39.html)) (First identified as The Franchise)
+- [*Star Wars: Knights of the Old Republic #39*](https://www.farawaypress.com/comics/swknights/swkotor39.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921063234/https://www.farawaypress.com/comics/swknights/swkotor39.html)) (First identified as The Franchise)

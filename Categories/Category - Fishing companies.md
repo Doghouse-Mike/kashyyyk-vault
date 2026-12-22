@@ -1,11 +1,17 @@
 ---
 title: "Category:Fishing companies"
+aliases:
+  - "Category:Fishing companies"
+source: "https://starwars.fandom.com/wiki/Category:Fishing_companies"
+revision: 15650980
+archived: 2026-12-21
+categories:
+  - "[[Category - Fishing]]"
+  - "[[Category - Foodstuff manufacturers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fishing companies
+This category is for [[Fishing|fishing]] companies.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Models"
+aliases:
+  - "Category:Models"
+source: "https://starwars.fandom.com/wiki/Category:Models"
+revision: 13864896
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for real-world models used by artists/illustrators in their character designs.
 
-# Models
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Modeller)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

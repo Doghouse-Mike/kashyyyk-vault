@@ -3,8 +3,8 @@ title: "Reelo Baruk"
 aliases:
   - "Baruk"
 source: "https://starwars.fandom.com/wiki/Reelo_Baruk"
-revision: 15835824
-archived: 2026-12-02
+revision: 15890025
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Crime lords]]"
@@ -96,7 +96,7 @@ Reelo first appeared as one of the more major villains in *[[Star Wars - Jedi Kn
 - [[N.R.I. Reports]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20060421182646/http://www.lucasarts.com/products/outcast/html/spin.html)) ([original site](http://www.lucasarts.com/products/outcast/html/spin.html) is defunct) (First mentioned)
 - [[Star Wars Galaxies - The Total Experience - Prima Official Game Guide|*Star Wars Galaxies: The Total Experience*: Prima Official Game Guide]]
 - [Dirty Deeds](https://web.archive.org/web/20060320172245/http://starwarsgalaxies.station.sony.com/en_US/players/content.vm?page=Dirty%20Deeds&resource=features) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/en_US/players/content.vm?page=Dirty%20Deeds&resource=features) is defunct)
-- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]]
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[Starship & Vehicle Directory|Starship & Vehicle Directory: The *Lady Luck*]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Agents of Deception]]* Card: [Reelo Baruk](https://swg.fandom.com/wiki/Special:Redirect/file/Reelo_Baruk_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Reelo_Baruk_(card%29.JPG))
 

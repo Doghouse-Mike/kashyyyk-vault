@@ -3,8 +3,8 @@ title: "Bairdon Jace/Legends"
 aliases:
   - "Bairdon Jace/Legends"
 source: "https://starwars.fandom.com/wiki/Bairdon_Jace/Legends"
-revision: 15832417
-archived: 2026-12-02
+revision: 15890092
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Jedi Commanders]]"
@@ -67,6 +67,7 @@ He was portrayed by Jason Baird, who worked in the makeup department on the film
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (First identified as Bairdon Jace)
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - [Meet the Geonosis Jedi](https://www.starwars.com/news/meet-the-geonosis-jedi) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20181002035905/https://www.starwars.com/news/meet-the-geonosis-jedi))
 
 ## Notes and references

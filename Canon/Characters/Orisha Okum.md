@@ -1,8 +1,8 @@
 ---
 title: "Orisha Okum"
 source: "https://starwars.fandom.com/wiki/Orisha_Okum"
-revision: 14895770
-archived: 2026-12-02
+revision: 15893759
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
@@ -35,5 +35,5 @@ tags:
 
 ## Notes and references
 
-[^Faraway-1]: [Star Wars: Canto Bight – "The Ride"](https://www.farawaypress.com/fiction/starwarscantobight) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20241229201002/https://www.farawaypress.com/fiction/starwarscantobight))
+[^Faraway-1]: [Star Wars: Canto Bight – "The Ride"](https://www.farawaypress.com/fiction/starwarscantobight) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20241229201002/https://www.farawaypress.com/fiction/starwarscantobight))
 [^Ride-2]: "[[The Ride]]" — *[[Canto Bight (novella collection)|Canto Bight]]*

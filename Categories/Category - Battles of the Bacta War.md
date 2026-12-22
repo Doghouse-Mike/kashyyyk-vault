@@ -1,11 +1,21 @@
 ---
 title: "Category:Battles of the Bacta War"
+aliases:
+  - "Category:Battles of the Bacta War"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Bacta_War"
+revision: 11966604
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[Bacta War]].
 
-# Battles of the Bacta War
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Batallas_de_la_Guerra_del_Bacta)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

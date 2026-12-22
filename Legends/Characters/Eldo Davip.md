@@ -3,8 +3,8 @@ title: "Eldo Davip"
 aliases:
   - "Davip"
 source: "https://starwars.fandom.com/wiki/Eldo_Davip"
-revision: 14388048
-archived: 2026-12-02
+revision: 15887099
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Alliance Defense Fleet admirals]]"
   - "[[Category - Humans]]"
@@ -48,6 +48,10 @@ In the chaos following the destruction of the [[Domain Hul worldship]], the New 
 ### Post-War Role
 
 In [[44 ABY]], General Davip was placed in charge of the [[Galactic Federation of Free Alliances|Galactic Alliance]] military contingent on Borleias. This assignment was considered to be typical for officers who had long since passed their prime. Out of a sense of loyalty, Davip had sided with [[Chief of State (Galactic Alliance)|Chief of State]] [[Darth Caedus|Jacen Solo]] during the [[Second Galactic Civil War]] and thus was assigned to Borleias to finish out his career quietly. He was present when the *[[Errant Venture - Legends|Errant Venture]]* arrived carrying [[Wynn Dorvan]], [[Moff - Legends|Moff]] [[Drikl Lecersen]], and other VIP [[Sabacc - Legends|sabacc]] players that had been temporarily kidnapped from [[Coruscant - Legends|Coruscant]].
+
+## Personality and Traits
+
+Eldo Davip was a large man at two meters and broad shoulders, intially described as stiff and typical with little imagination. On his arrival at Borleias in command of the *Lusankya* General Antilles marked surprise saying he was more suited to commanding a mess hall than a super star destroyer. His time on the planet serving under Antilles changed Davip, him taking enjoyment in baffling his subordinates with unorthodox orders. He also showed to be a brave man, risking his life to pilot the *Lusankya* at the Domain Hul Worldship and even finding enjoyment in the mission.
 
 ## Appearances
 

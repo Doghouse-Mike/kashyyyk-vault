@@ -1,11 +1,25 @@
 ---
 title: "Category:Star systems in the Inner Rim"
+aliases:
+  - "Category:Star systems in the Inner Rim"
+source: "https://starwars.fandom.com/wiki/Category:Star_systems_in_the_Inner_Rim"
+revision: 15539615
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Inner Rim]]"
+  - "[[Category - Star systems by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star system|star systems]] located in the [[Inner Rim Territories|Inner Rim]].
 
-# Star systems in the Inner Rim
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Systeme_des_Inneren_Randes)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Sistemas_estelares_del_Borde_Interior)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%98%E1%83%93%E1%83%90_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0%C3%A7_Halka_y%C4%B1ld%C4%B1z_sistemleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

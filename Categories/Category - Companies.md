@@ -1,15 +1,33 @@
 ---
 title: "Category:Companies"
+aliases:
+  - "Category:Companies"
+source: "https://starwars.fandom.com/wiki/Category:Companies"
+revision: 13652185
+archived: 2026-12-21
+categories:
+  - "[[Category - Businesses]]"
+  - "[[Category - Economic institutions]]"
+  - "[[Category - Overpopulated categories]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for companies in [[The galaxy - Legends|the galaxy]].
 
-# Companies
+### See also
+
+- [[Category - Real-world companies|Category:Real-world companies]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Unternehmen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Compa%C3%B1%C3%ADas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%9B%E1%83%9E%E1%83%90%E1%83%9C%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C5%9Eirketler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (164)
+## Pages in this category (167)
 
 - [[Adarian government]]
 - [[AestheTech Incorporated]]
@@ -27,7 +45,10 @@ tags:
 - [[Bornaryn Trading]]
 - [[Borstel Defense Works]]
 - [[Brodogon Consortium]]
-- [[Charity Cadmium Corporation]]
+- [[Category - Companies by affiliation|Category:Companies by affiliation]]
+- [[Category - Companies by industry|Category:Companies by industry]]
+- [[Category - Companies by type|Category:Companies by type]]
+- [[Category - Company stubs|Category:Company stubs]]
 - [[Commex]]
 - [[Corazon Industries]]
 - [[Corellian Masternav, Incorporation]]

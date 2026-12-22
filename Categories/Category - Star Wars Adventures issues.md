@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars Adventures issues"
+aliases:
+  - "Category:Star Wars Adventures issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Adventures_issues"
+revision: 14226835
+archived: 2026-12-22
+categories:
+  - "[[Category - Comic reprint magazine issues]]"
+  - "[[Category - Egmont products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Adventures issues
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

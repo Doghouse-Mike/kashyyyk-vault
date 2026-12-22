@@ -1,15 +1,26 @@
 ---
 title: "Category:Wines"
+aliases:
+  - "Category:Wines"
+source: "https://starwars.fandom.com/wiki/Category:Wines"
+revision: 15627122
+archived: 2026-12-22
+categories:
+  - "[[Category - Alcoholic beverages]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Wines
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Weine)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A6%E1%83%95%E1%83%98%E1%83%9C%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C5%9Earaplar)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%92%D0%B8%D0%BD%D0%B0)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (136)
+## Pages in this category (138)
 
 - [[Alaspin wine]]
 - [[Alderaan sparkling wine]]
@@ -36,6 +47,8 @@ tags:
 - [[Candied ice wine]]
 - [[Canto Bight Cab Sauv]]
 - [[Cantonica Pinot Noir]]
+- [[Category - Brandies|Category:Brandies]]
+- [[Category - Ports|Category:Ports]]
 - [[Cedrellian aged wine]]
 - [[Celanon Semi-Dry]]
 - [[Champagne]]

@@ -1,12 +1,12 @@
 ---
 title: "Big Bunji's Aqualish lieutenant"
 source: "https://starwars.fandom.com/wiki/Big_Bunji's_Aqualish_lieutenant"
-revision: 14375904
-archived: 2026-12-02
+revision: 15893297
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Legends articles]]"
+  - "[[Category - Quara]]"
 continuity: "Legends"
 kind: "Characters"
 tags:

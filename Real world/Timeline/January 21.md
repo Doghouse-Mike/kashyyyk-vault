@@ -3,8 +3,8 @@ title: "January 21"
 aliases:
   - "Jan 21"
 source: "https://starwars.fandom.com/wiki/January_21"
-revision: 15693964
-archived: 2026-12-02
+revision: 15890305
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -14,6 +14,7 @@ tags:
 **January 21** is the 21st day of the year. 344 days (345 in leap years) remain in the year after this day.
 
 - [[1930s#1935|1935]] – [[Burnell Tucker]] is born.[^Burnell-Tucker-1]
+- [[1970]] – [[Ken Leung]] is born.[^Ken-Leung-2]
 - [[1998]] – *[[Star Wars - Boba Fett - Death, Lies, & Treachery|Star Wars: Boba Fett: Death, Lies, & Treachery]]* published.
 - [[2003]] – [[Star Wars Insider 65|*Star Wars Insider* 65]] published.
 - [[2005]] – "[[Shadows of Darkness]]" archived online.
@@ -38,6 +39,7 @@ tags:
 ## Notes and references
 
 [^Burnell-Tucker-1]: [Burnell Tucker](https://inmemoryoflife.com/online-tribute/burnell-tucker) on [In Memory Of Life](https://inmemoryoflife.com) ([backup link](https://web.archive.org/web/20260524183328/https://inmemoryoflife.com/online-tribute/burnell-tucker))
+[^Ken-Leung-2]: [7 Things To Know About Ken Leung](https://gqhongkong.com/en/lifestyle-en/7-things-to-know-about-ken-leung) by By Tanya Parmanand on [*GQ* Hong Kong](https://en.wikipedia.org/wiki/GQ) ([[March 20]], [[2026]]) ([backup link](https://web.archive.org/web/20260711120935/https://gqhongkong.com/en/lifestyle-en/7-things-to-know-about-ken-leung))
 
 ## External links
 

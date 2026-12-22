@@ -1,8 +1,8 @@
 ---
 title: "Homeworlds"
 source: "https://starwars.fandom.com/wiki/Homeworlds"
-revision: 15752946
-archived: 2026-12-02
+revision: 15905442
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -26,11 +26,17 @@ tags:
 
 ***Homeworlds*** is the ninth expansion to the [[Star Wars - Unlimited|*Star Wars* Unlimited]]. trading card game by [[Fantasy Flight Games]] It primarily focuses on the various [[Planet|planets]] of [[The galaxy|the galaxy]] along with the species who inhabit them. It was released in [[October]] [[2026]].[^Homeworlds-1]
 
-## Cover gallery
+## Media
+
+### Cover gallery
 
 ![Key art|185](https://static.wikia.nocookie.net/starwars/images/a/a6/SWH09-Homeworlds-KeyArt.png/revision/latest/scale-to-width-down/800)
 
 Key art
+
+![Alternate key art|185](https://static.wikia.nocookie.net/starwars/images/9/92/SWH09-AltKeyArt.png/revision/latest/scale-to-width-down/800)
+
+Alternate key art
 
 ## Appearances
 

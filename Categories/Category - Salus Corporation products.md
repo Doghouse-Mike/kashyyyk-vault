@@ -1,11 +1,16 @@
 ---
 title: "Category:Salus Corporation products"
+aliases:
+  - "Category:Salus Corporation products"
+source: "https://starwars.fandom.com/wiki/Category:Salus_Corporation_products"
+revision: 10438741
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Salus Corporation products
+This category is for products from [[Salus Corporation - Legends|Salus Corporation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "SCRYE Magazine"
 aliases:
   - "Scrye"
 source: "https://starwars.fandom.com/wiki/SCRYE_Magazine"
-revision: 15761782
-archived: 2026-12-03
+revision: 15893770
+archived: 2026-12-21
 categories:
   - "[[Category - Magazines]]"
 kind: "Media"
@@ -30,9 +30,9 @@ tags:
 
 ## Notes and references
 
-[^JJM-1]: [Scrye: The Guide to Collectible Games](https://www.farawaypress.com/nonfiction/scrye) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20250114060054/https://www.farawaypress.com/nonfiction/scrye))
+[^JJM-1]: [Scrye: The Guide to Collectible Games](https://www.farawaypress.com/nonfiction/scrye) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20250114060054/https://www.farawaypress.com/nonfiction/scrye))
 
 ## External links
 
-- [Scrye: The Guide to Collectible Games](https://www.farawaypress.com/nonfiction/scrye) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20250114060054/https://www.farawaypress.com/nonfiction/scrye))
+- [Scrye: The Guide to Collectible Games](https://www.farawaypress.com/nonfiction/scrye) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20250114060054/https://www.farawaypress.com/nonfiction/scrye))
 - [SCRYEmag.com](https://web.archive.org/web/20090106132240/https://www.scryemag.com/index.php) (English) on [www.scryemag.com](https://www.scryemag.com) ([original page](https://www.scryemag.com/index.php) now obsolete)

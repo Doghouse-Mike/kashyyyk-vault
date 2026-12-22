@@ -1,11 +1,16 @@
 ---
 title: "Category:Confederacy of Independent Systems starfighter flights"
+aliases:
+  - "Category:Confederacy of Independent Systems starfighter flights"
+source: "https://starwars.fandom.com/wiki/Category:Confederacy_of_Independent_Systems_starfighter_flights"
+revision: 13127517
+archived: 2026-12-21
+categories:
+  - "[[Category - Confederacy of Independent Systems navy units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Confederacy of Independent Systems starfighter flights
+This category is for [[Starfighter|starfighter]] [[Flight|flights]] of the [[Confederacy of Independent Systems]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

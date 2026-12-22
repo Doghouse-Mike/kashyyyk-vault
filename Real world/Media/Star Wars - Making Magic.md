@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Making Magic"
   - "Making Magic"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Making_Magic"
-revision: 15231047
-archived: 2026-12-03
+revision: 15898907
+archived: 2026-12-21
 categories:
   - "[[Category - 1996 releases]]"
   - "[[Category - Reference works]]"
@@ -25,7 +25,7 @@ tags:
 > | Genre | Behind the scenes |
 > | Platform(s) | [PC](https://en.wikipedia.org/wiki/Personal_computer) |
 
-***Star Wars: Making Magic*** is an interactive CD-ROM released in [[1996]] by [[LucasArts]] as part of *[[The LucasArts Archives Vol. II - Star Wars Collection|The LucasArts Archives Vol. II: Star Wars Collection]]* and its [[The LucasArts Macintosh Archives Vol. II - Star Wars Collection|Mac edition]]. It was also included on the CD for *[[Star Wars - Yoda Stories|Star Wars: Yoda Stories]]*, released in [[1997]]. It was designed as a behind-the-scenes look at the production of [[The Star Wars Trilogy Special Edition|Star Wars Trilogy Special Edition]] release.
+***Star Wars: Making Magic*** is an interactive CD-ROM released in [[1996]] by [[LucasArts]] as part of *[[The LucasArts Archives Vol. II - Star Wars Collection|The LucasArts Archives Vol. II: Star Wars Collection]]* and its [[The LucasArts Macintosh Archives Vol. II - Star Wars Collection|Mac edition]]. It was also included on the CD for *[[Star Wars - Yoda Stories|Star Wars: Yoda Stories]]*, released in [[1997]]. It was also included in a limited edition of the German *[[Star Wars - TIE Fighter Collector's CD-ROM|Star Wars: TIE Fighter Collector's CD-ROM]]* release.[^2] It was designed as a behind-the-scenes look at the production of [[The Star Wars Trilogy Special Edition|Star Wars Trilogy Special Edition]] release.
 
 ## Contents
 
@@ -72,6 +72,7 @@ Special thanks
 ## Notes and references
 
 [^Copyright-1]: [LucasArts Entertainment Company presents Making magic.](https://publicrecords.copyright.gov/detailed-record/voyager_11816570) on the [U.S. Copyright Office Public Records System](https://en.wikipedia.org/wiki/United_States_Copyright_Office) ([backup link](https://web.archive.org/web/20251007154223/https://publicrecords.copyright.gov/detailed-record/voyager_11816570))
+[^2]: [Star Wars: TIE Fighter - Collector's CD-ROM box covers](https://www.mobygames.com/game/706/star-wars-tie-fighter-collectors-cd-rom/covers/) on MobyGames
 
 In other languages
 

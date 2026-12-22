@@ -1,15 +1,29 @@
 ---
 title: "Category:Corellia locations"
+aliases:
+  - "Category:Corellia locations"
+source: "https://starwars.fandom.com/wiki/Category:Corellia_locations"
+revision: 15089696
+archived: 2026-12-21
+categories:
+  - "[[Category - Corellian system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on [[Corellia]].
 
-# Corellia locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Orte_auf_Corellia)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Lugares_em_Corellia)
+- [Türkçe](https://starwarsturkiye.com/wiki/Category:Corellia_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (125)
+## Pages in this category (130)
 
 - [['24-karat' beaches|"24-karat" beaches]]
 - [[Afarathu Cave]]
@@ -24,6 +38,11 @@ tags:
 - [[Bofa Treat Gang bunker]]
 - [[Borellos Base]]
 - [[Capital Spaceport]]
+- [[Category - Agrilat locations|Category:Agrilat locations]]
+- [[Category - Coronet City locations|Category:Coronet City locations]]
+- [[Category - Kor Vella locations|Category:Kor Vella locations]]
+- [[Category - Riverlands locations|Category:Riverlands locations]]
+- [[Category - Tyrena locations|Category:Tyrena locations]]
 - [[Cell 3B]]
 - [[Corellia Droid Factory]]
 - [[Corellia public archives]]

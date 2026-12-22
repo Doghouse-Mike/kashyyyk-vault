@@ -1,8 +1,8 @@
 ---
 title: "Republic Starfighter Corps"
 source: "https://starwars.fandom.com/wiki/Republic_Starfighter_Corps"
-revision: 15717314
-archived: 2026-12-03
+revision: 15898164
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Military branches of the Galactic Republic]]"
@@ -101,6 +101,7 @@ The Starfighter Corps of the Republic first appeared in the [[2005]] [[Star Wars
 - *[[Rise of the Separatists]]*
 - "[[Republic, Rebel, and Resistance Starfighters]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* (Picture only)
 - "[[Database]]" — [[Star Wars - Das offizielle Magazin 121|*Star Wars - Das offizielle Magazin* 121]]
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 
 ## Notes and references
 

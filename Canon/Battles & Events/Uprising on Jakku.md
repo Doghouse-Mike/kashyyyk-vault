@@ -1,8 +1,8 @@
 ---
 title: "Uprising on Jakku"
 source: "https://starwars.fandom.com/wiki/Uprising_on_Jakku"
-revision: 15724019
-archived: 2026-12-03
+revision: 15891036
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 35 ABY]]"
   - "[[Category - Battles of Jakku]]"

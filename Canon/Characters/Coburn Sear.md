@@ -1,8 +1,8 @@
 ---
 title: "Coburn Sear"
 source: "https://starwars.fandom.com/wiki/Coburn_Sear"
-revision: 15836367
-archived: 2026-12-02
+revision: 15891884
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with unspecified pronouns]]"
@@ -54,11 +54,11 @@ Dume then fought Sear to avenge Stance. They fought until Dume slashed at Sear's
 
 ## Personality and traits
 
-Coburn Sear was a [[Kage]][^Kanan-9-3] male[^Kanan-11-1] with pale skin, [[Color|green]] [[Eye|eyes]], and blond hair.[^Kanan-9-3] Sear served as a colonel in the Confederacy of Independent Systems[^Kanan-11-1] and was also the brother of [[Captain]] Rackham Sear.[^Kanan-9-3] Sear displayed loyalty to General Grievous.[^Kanan-10-4] Despite the colonel's failure, Sear was spared by Grievous,[^Kanan-9-3] who was known for his brutality.[^Databank-5]
+Coburn Sear was a [[Kage]][^Kanan-9-3] male[^Kanan-11-1] with pale skin, [[Color|green]] [[Eye|eyes]], and blond hair.[^Kanan-9-3] Sear served as a colonel in the Confederacy of Independent Systems[^Kanan-11-1] and was also the brother of [[Captain]] Rackham Sear.[^Kanan-9-3] Sear was loyal to General Grievous.[^Kanan-10-4] Despite failing to eliminate Jedi General Depa Billaba on Kardoa, Sear remained respectful and obedient toward Grievous when informing him of her survival. He accepted Grievous's decision to confront Billaba personally without objection.[^Kanan-9-3] Sear demonstrated a defiant attitude toward his enemies, declaring that he did not seek the mercy of tyrants and instead intended to take them down with him.[^Kanan-11-1]
 
 ## Equipment
 
-Like other [[Kage Warriors]],[^Databank-Kage-Warriors-6] Sear had considerable skill in wielding an [[Electro sword|electro sword]]. They were able to use their [[Sword|sword]] when fighting Dume and also used a [[Flamethrower|flamethrower]] against Dume.[^Kanan-11-1]
+Like other [[Kage Warriors]],[^Databank-Kage-Warriors-5] Sear had considerable skill in wielding an [[Electro sword|electro sword]]. They were able to use their [[Sword|sword]] when fighting Dume and also used a [[Flamethrower|flamethrower]] against Dume.[^Kanan-11-1]
 
 ## Appearances
 
@@ -72,8 +72,7 @@ Like other [[Kage Warriors]],[^Databank-Kage-Warriors-6] Sear had considerable s
 [^Death-2]: [[Star Wars Helmet Collection 15|*Star Wars Helmet Collection*: Commander Bacara]] Helmets: Commander Bacara dates the flashback story of *[[Star Wars - Kanan Book II - First Blood|Star Wars: Kanan Book II: First Blood]]* to months prior to the [[Fourth Battle of Mygeeto]], which *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]* dates to [[19 BBY]].
 [^Kanan-9-3]: [[Kanan 9|*Kanan* 9]]
 [^Kanan-10-4]: [[Kanan 10|*Kanan* 10]]
-[^Databank-5]: [General Grievous](https://www.starwars.com/databank/general-grievous) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201229210145/https://www.starwars.com/databank/general-grievous))
-[^Databank-Kage-Warriors-6]: [Kage Warriors](https://www.starwars.com/databank/kage-warriors) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20171212002957/https://www.starwars.com/databank/kage-warriors))
+[^Databank-Kage-Warriors-5]: [Kage Warriors](https://www.starwars.com/databank/kage-warriors) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20171212002957/https://www.starwars.com/databank/kage-warriors))
 
 In other languages
 

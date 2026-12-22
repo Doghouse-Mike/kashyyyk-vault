@@ -9,8 +9,8 @@ aliases:
   - "Star Wars 76: Artoo-Deetoo to the Rescue"
   - "Star Wars 76: Artoo-Detoo to the Rescue"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1977)_76"
-revision: 15274660
-archived: 2026-12-03
+revision: 15890191
+archived: 2026-12-21
 categories:
   - "[[Category - 1983 releases]]"
   - "[[Category - Legends media]]"
@@ -113,7 +113,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]   - [[3PX-series protocol droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]]     - [[Imperial espionage droid]] |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]   - [[3PX-series protocol droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]]     - [[Imperial espionage droid]] |
 | --- |
 
 Events

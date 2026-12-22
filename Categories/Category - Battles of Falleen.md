@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Falleen"
+aliases:
+  - "Category:Battles of Falleen"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Falleen"
+revision: 8777978
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Doldur sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Falleen
+Battles, missions, conflicts, etc. on or around [[Falleen - Legends|Falleen]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

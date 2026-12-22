@@ -3,8 +3,8 @@ title: "DH77 headcomm/Legends"
 aliases:
   - "DH77 headcomm/Legends"
 source: "https://starwars.fandom.com/wiki/DH77_headcomm/Legends"
-revision: 15628560
-archived: 2026-12-02
+revision: 15896941
+archived: 2026-12-21
 categories:
   - "[[Category - Comlinks]]"
   - "[[Category - Legends articles]]"
@@ -32,13 +32,6 @@ The **DH77 headcomm** was a [[Comlink - Legends|comlink]] developed by [[SoroSuu
 However, a serious flaw with the DH77 headcomm was discovered; the unit could be easily jammed by the presence of high energy particle emissions. Artillery explosions could create dead zones in which transmissions from DH77s were lost, and interference from a [[TIE - ln space superiority starfighter - Legends|TIE/LN starfighter]] contrail could jam DH77s with a range of three [[Kilometer - Legends|kilometers]]. Despite the introduction of [[Herzfall Corporation - Legends|Herzfall Corporation's]] [[DH107 - Legends|DH107]], an improved comlink that was less prone to the problems that plagued the DH77, thousands of DH77s had been issued to field units, and replacement of the units was a low priority for the [[Galactic Empire - Legends|Galactic Empire]].[^ISB-1]
 
 ## Sources
-
-![DH77 headcomms were built in a Stormtrooper helmet (picture of a Stormtrooper helmet blueprint).|300](https://static.wikia.nocookie.net/starwars/images/1/15/RiddellTKBP.jpg/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> DH77 headcomms were built in a Stormtrooper helmet (picture of a Stormtrooper helmet blueprint).
-
-DH77 headcomms were built in a Stormtrooper helmet (picture of a Stormtrooper helmet blueprint).
 
 - *[[Imperial Sourcebook]]* (First mentioned)
 - [[Cracken's Rebel Field Guide (sourcebook)|*Cracken's Rebel Field Guide*]] (as DH77 stormtrooper headset)

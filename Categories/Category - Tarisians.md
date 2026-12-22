@@ -1,15 +1,28 @@
 ---
 title: "Category:Tarisians"
+aliases:
+  - "Category:Tarisians"
+source: "https://starwars.fandom.com/wiki/Category:Tarisians"
+revision: 15568286
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+  - "[[Category - Tarisian culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+People and beings from, or living on, [[Taris - Legends|Taris]].
 
-# Tarisians
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Tarisianos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%BF%E3%83%AA%E3%82%B7%E3%82%A2%E3%83%B3)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (103)
+## Pages in this category (106)
 
 - [[Ada]]
 - [[Ajuur]]
@@ -21,6 +34,9 @@ tags:
 - [[Big Gil]]
 - [[Brejik]]
 - [[Canderous Ordo]]
+- [[Category - Black Vulkars|Category:Black Vulkars]]
+- [[Category - Hidden Beks|Category:Hidden Beks]]
+- [[Category - Tarisian outcasts|Category:Tarisian outcasts]]
 - [[Davik Kang]]
 - [[Deadeye Duncan]]
 - [[Dia]]

@@ -8,8 +8,8 @@ aliases:
   - "Rebel alliance"
   - "Rebel marksmen"
 source: "https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic/Legends"
-revision: 15885144
-archived: 2026-12-02
+revision: 15888295
+archived: 2026-12-21
 categories:
   - "[[Category - Interplanetary governments]]"
   - "[[Category - Legends articles]]"
@@ -289,7 +289,7 @@ The Alliance Military was charged with defeating the forces of the [[Galactic Em
 
 - [[Haven Base]] on [[Arbra - Legends|Arbra]]
 - [[Hidden Rebel Base]] on [[Corellia - Legends|Corellia]]
-- [[AX-235]] in the [[Cron Drift - Legends|Cron Drift]]
+- [[Ax-235]] in the [[Cron Drift - Legends|Cron Drift]]
 - [[Dantooine base - Legends|Dantooine base]] on [[Dantooine - Legends|Dantooine]]
 - [[Endor Station]] on [[Endor - Legends|Endor]]
 - [[Golrath Station]] on [[Golrath - Legends|Golrath]]
@@ -421,7 +421,7 @@ In part six of his Endnotes to *[[The Essential Guide to Warfare]]*, Jason Fry a
 
 ## Notes and references
 
-| [^EncyclopediaRA-1]:  [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
+| [^EncyclopediaRA-1]: [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
 [^TFUvg-2]: *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]*
 [^MothmaDB-3]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Mothma, Mon](https://web.archive.org/web/20101020235958/http://starwars.com/databank/character/monmothma/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/monmothma/index.html) is defunct)
 [^RAS-4]: *[[The Rebel Alliance Sourcebook]]*
@@ -498,4 +498,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%90%D0%BB%D1%8C%D1%8F%D0%BD%D1%81_%D0%B7%D0%B0_%D0%B2%D1%96%D0%B4%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B8/%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B8)
 
 - Related categories:
-- Alliance to Restore the Republic
+- [[Category - Alliance to Restore the Republic|Alliance to Restore the Republic]]

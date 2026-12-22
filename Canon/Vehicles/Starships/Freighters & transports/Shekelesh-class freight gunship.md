@@ -4,8 +4,8 @@ aliases:
   - "Moogan cargo ship"
   - "Moogan smuggler ship"
 source: "https://starwars.fandom.com/wiki/Shekelesh-class_freight_gunship"
-revision: 15818975
-archived: 2026-12-03
+revision: 15901492
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Freighter classes]]"
@@ -75,6 +75,7 @@ The *Shekelesh*-class freight gunship was created for *[[Star Wars - The Clone W
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Jedi Who Knew Too Much]]"
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lost One]]"
 - [[War of the Bounty Hunters 2|*War of the Bounty Hunters* 2]]
+- *[[Star Wars Outlaws]]* (Mentioned only)
 
 ## Sources
 

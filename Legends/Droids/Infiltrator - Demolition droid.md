@@ -4,8 +4,8 @@ aliases:
   - "Infiltrator/Demolition droid"
   - "Demolition droid/Legends"
 source: "https://starwars.fandom.com/wiki/Infiltrator/Demolition_droid"
-revision: 15617577
-archived: 2026-12-02
+revision: 15891707
+archived: 2026-12-21
 categories:
   - "[[Category - Droid models of the Confederacy of Independent Systems]]"
   - "[[Category - Legends articles]]"
@@ -64,7 +64,7 @@ The **Infiltrator/Demolition droid** (**I/D droid**) was a model of transforming
 A demolition droid in its sweeper droid form
 
 Grievous's demolition droids had three mechanical forms to transform among. To infiltrate a target, they initially appeared as sweeper/maintenance droids. Once past an installation's outer defenses, they morphed into large, heavily armed, and [[Blaster - Legends|blaster]]-resistant [[Battle droid - Legends|battle droids]] to secure a demolition point. Finally, they would go to another demolition droid in sweeper form and combine themselves to make a bomb to complete their mission. They appeared to have two models: one featuring vertical [[Photoreceptor - Legends|photoreceptors]] and three secondary photoreceptors, and the other model featuring horizontal photoreceptors with two extra photoreceptors. This distinction only appeared when the droids were in battle-droid form. Their armor color also varied: some droids were green, others were orange. One of each of the two models was used in the creation of the bomb form. They also had communication capabilities, and their main photoreceptor doubled as a [[Holoprojector - Legends|holoprojector]].
-The transforming demolition droids had stenciled on their domes "CSD," for "Coruscant Sanitation Department."
+The transforming demolition droids had stenciled on their domes "CSD," for "[[Imperial Center Sanitation Department|Coruscant Sanitation Department]]."
 
 ## History
 

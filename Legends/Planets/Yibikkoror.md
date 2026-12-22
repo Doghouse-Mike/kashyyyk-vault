@@ -1,8 +1,8 @@
 ---
 title: "Yibikkoror"
 source: "https://starwars.fandom.com/wiki/Yibikkoror"
-revision: 15781095
-archived: 2026-12-02
+revision: 15894161
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square L-8]]"
@@ -56,7 +56,7 @@ tags:
 > | Major cities | [[Yibikkoror floating city\|Yibikkoror balloon city]] |
 > | Affiliation | • Yinchorri<br>• [[Galactic Republic - Legends\|Galactic Republic]]<br>• [[Galactic Empire - Legends\|Galactic Empire]]<br>• [[New Republic - Legends\|New Republic]]<br>• [[Galactic Federation of Free Alliances]] |
 
-**Yibikkoror** was a [[Planet - Legends|planet]] of the [[Yinchorri system]]. It was a small world with a dense atmosphere and possibly no solid surface. The [[Yinchorri - Legends|Yinchorri]] built at least one [[Yibikkoror floating city|balloon city]] on the planet, and its residents used [[Yinchorri flutter-pack|flutter-packs]] for transportation. In [[33 BBY - Legends|33 BBY]] during the [[Yinchorri Uprising]], it was the site of the [[Mission to Yibikkoror|Battle of Yibikkoror]].
+**Yibikkoror** was a [[Planet - Legends|planet]] of the [[Yinchorri system]]. The [[Yinchorri - Legends|Yinchorri]] built at least one [[Yibikkoror floating city|balloon city]] on the planet, and its residents used [[Yinchorri flutter-pack|flutter-packs]] for transportation. In [[33 BBY - Legends|33 BBY]] during the [[Yinchorri Uprising]], it was the site of the [[Mission to Yibikkoror|Battle of Yibikkoror]].[^JC2-3] The tiny Yibikkoror was one of the inhabited planets of the [[Yinchorri system]] with a dense [[Atmosphere - Legends|atmosphere]].[^CE-4]
 
 ## Behind the scenes
 
@@ -72,6 +72,7 @@ tags:
 ## Sources
 
 - *[[The New Essential Chronology]]*
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 - [[The Official Star Wars Fact File Part 8|*The Official Star Wars Fact File Part* 8]] WIN 1-6: Mace Windu
@@ -80,6 +81,8 @@ tags:
 
 [^Atlas-1]: *[[The Essential Atlas]]*
 [^Region-2]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the portions of the [[Expansion Region - Legends|Expansion Region]] that fall in grid square L-8 in the [[Northern Dependencies - Legends|Northern Dependencies]].
+[^JC2-3]: [[Jedi Council - Acts of War 2|*Jedi Council: Acts of War* 2]]
+[^CE-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 353 ("Yibikkoror")
 
 In other languages
 

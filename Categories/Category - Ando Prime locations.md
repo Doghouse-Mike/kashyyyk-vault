@@ -1,11 +1,23 @@
 ---
 title: "Category:Ando Prime locations"
+aliases:
+  - "Category:Ando Prime locations"
+source: "https://starwars.fandom.com/wiki/Category:Ando_Prime_locations"
+revision: 15136028
+archived: 2026-12-21
+categories:
+  - "[[Category - Ando system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Ando Prime - Legends|Ando Prime]].
 
-# Ando Prime locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Ando_Prime)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_d%27Ando_Prime)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

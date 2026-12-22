@@ -1,11 +1,18 @@
 ---
 title: "Category:Orbital shipyards"
+aliases:
+  - "Category:Orbital shipyards"
+source: "https://starwars.fandom.com/wiki/Category:Orbital_shipyards"
+revision: 15127325
+archived: 2026-12-22
+categories:
+  - "[[Category - Orbital stations]]"
+  - "[[Category - Shipyard space stations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Orbital shipyards
+Shipyards that orbit a planet or moon.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Ando Prime/Legends"
 aliases:
   - "Ando Prime/Legends"
 source: "https://starwars.fandom.com/wiki/Ando_Prime/Legends"
-revision: 15883194
-archived: 2026-12-02
+revision: 15894504
+archived: 2026-12-21
 categories:
   - "[[Category - Ando system locations]]"
   - "[[Category - Confederacy of Independent Systems planets]]"
@@ -134,10 +134,6 @@ Although the planet was covered with snow, it hosted many [[Podracing - Legends|
 
 At some point before [[27 BBY - Legends|27 BBY]],[^hnn-11] aspiring [[Human - Legends|Human]] [[Crime lord - Legends|crime lord]] [[Kaeline Ungasan]] attempted to wrest the criminal control of podraces in Ando Prime from the Hutts. He sponsored his own podracing event, the [[Ungasan Cross Country]], whose course changed every time it was run. Ungasan secretly used the Cross Country as a cover for his illegal mining operation of [[Vonium - Legends|vonium]], which was present in Ando Prime. The Hutts sent the [[Bounty hunter - Legends|bounty hunter]] [[Davon Gitta]] to find Ungasan on Ando Prime.[^sj-6] In 27 [[Galactic Standard Calendar|BBY]], Ungasan's shady activities and his use of the Cross Country as a front were discovered, in what was the first of many controversies in podracing, leading to the ultimate criminalization of the sport.[^hnn-11]
 
-## Behind the scenes
-
-In the [[1999]] video game *[[Star Wars - Episode I Racer|Star Wars Episode I: Racer]]*, the name of the planet was (pronounced /[ɑndəʊ priːm](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) (rhyming with "cream") instead of the usual /ɑndəʊ praɪm/ (rhyming with "crime"). Ando Prime is the only planet represented in all four of the game's circuits.[^Ep1-Racer-5]
-
 ## Appearances
 
 ![Podracing on Ando Prime.|200](https://static.wikia.nocookie.net/starwars/images/9/93/AndoPrime.jpg/revision/latest/scale-to-width-down/800)
@@ -215,4 +211,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Ando_Prime/Legendy)
 
 - Related categories:
-- Ando Prime locations
+- [[Category - Ando Prime locations|Ando Prime locations]]

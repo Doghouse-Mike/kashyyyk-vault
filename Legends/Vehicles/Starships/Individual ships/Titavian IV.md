@@ -1,8 +1,8 @@
 ---
 title: "Titavian IV"
 source: "https://starwars.fandom.com/wiki/Titavian_IV"
-revision: 15449312
-archived: 2026-12-03
+revision: 15893695
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Research vessels]]"
@@ -55,6 +55,7 @@ He was rescued when [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan K
 ## Sources
 
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]* (*Vos, Quinlan* entry)
 
 In other languages

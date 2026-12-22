@@ -1,11 +1,18 @@
 ---
 title: "Category:Vannell sector locations"
+aliases:
+  - "Category:Vannell sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Vannell_sector_locations"
+revision: 14965298
+archived: 2026-12-22
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vannell sector locations
+Locations in the [[Vannell sector - Legends|Vannell sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

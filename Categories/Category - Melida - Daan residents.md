@@ -1,11 +1,21 @@
 ---
 title: "Category:Melida/Daan residents"
+aliases:
+  - "Category:Melida/Daan residents"
+source: "https://starwars.fandom.com/wiki/Category:Melida/Daan_residents"
+revision: 12019248
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Residents/inhabitants of the planet [[Melida - Daan - Legends|Melida/Daan]].
 
-# Melida/Daan residents
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Residentes_de_Melida/Daan)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Cosinga-class Heavy Corvette"
 source: "https://starwars.fandom.com/wiki/Cosinga-class_Heavy_Corvette"
-revision: 15212832
-archived: 2026-12-02
+revision: 15904328
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Corvette classes]]"
@@ -71,7 +71,7 @@ The ***Cosinga*-class Heavy Corvette** was a class of [[Corvette|corvette]] that
 
 ## Behind the scenes
 
-*Cosinga*-class Heavy Corvette was first identified in the new *[[Star Wars]]* [[Canon|canon]] in the [[Star Wars - Build the Millennium Falcon 63|sixty-third issue]] of the [[De Agostini]] magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]*, published in [[2015]].[^BMF-63-1] Part of the corvette's class name is shared with the first name of [[Cosinga Palpatine]], [[Parent - Legends|father]] of [[Palpatine - Legends|Palpatine]] introduced in the [[2012]] [[Star Wars Legends|*Star Wars* Legends]] novel [[Darth Plagueis (novel)|*Darth Plagueis*]], written by [[James Luceno]].[^Darth-Plagueis-4]
+*Cosinga*-class Heavy Corvette was first identified in the new *[[Star Wars]]* [[Canon|canon]] in the [[Star Wars - Build the Millennium Falcon 63|sixty-third issue]] of the [[DeAgostini|De Agostini]] magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]*, published in [[2015]].[^BMF-63-1] Part of the corvette's class name is shared with the first name of [[Cosinga Palpatine]], [[Parent - Legends|father]] of [[Palpatine - Legends|Palpatine]] introduced in the [[2012]] [[Star Wars Legends|*Star Wars* Legends]] novel [[Darth Plagueis (novel)|*Darth Plagueis*]], written by [[James Luceno]].[^Darth-Plagueis-4]
 
 ## Appearances
 
@@ -111,4 +111,4 @@ The ***Cosinga*-class Heavy Corvette** was a class of [[Corvette|corvette]] that
 [^Darth-Plagueis-4]: [[Darth Plagueis (novel)|*Darth Plagueis*]]
 
 - Related categories:
-- Cosinga-class Heavy Corvettes
+- [[Category - Cosinga-class Heavy Corvettes|Cosinga-class Heavy Corvettes]]

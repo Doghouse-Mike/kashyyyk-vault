@@ -3,8 +3,8 @@ title: "Garbage pit"
 aliases:
   - "Garbage shoot"
 source: "https://starwars.fandom.com/wiki/Garbage_pit"
-revision: 15800896
-archived: 2026-12-02
+revision: 15904946
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscant infrastructure]]"
   - "[[Category - Legends articles]]"
@@ -30,6 +30,7 @@ Garbage pits on [[Coruscant - Legends|Coruscant]] were used to relieve the plane
 - *[[Anakin to the Rescue]]*
 - *[[Rogue Planet]]* (and [[Rogue Planet (unabridged audiobook)|unabridged audiobook]])
 - *[[Star Wars - Battlefront II|Star Wars: Battlefront II]]*
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]* (as garbage chute)
 - [[Republic 49|*Republic* 49]]
 - *[[Coruscant Nights I - Jedi Twilight|Coruscant Nights I: Jedi Twilight]]* (Mentioned only)
 - [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]] (Mentioned only)

@@ -1,8 +1,8 @@
 ---
 title: "Bombing of Telos IV"
 source: "https://starwars.fandom.com/wiki/Bombing_of_Telos_IV"
-revision: 14972333
-archived: 2026-12-02
+revision: 15896776
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 3958 BBY]]"
   - "[[Category - Battles of Telos IV]]"
@@ -44,6 +44,13 @@ The resulting attack was devastating. While some were able to escape on in-syste
 >
 > ―[[Canderous Ordo]] to Carth Onasi
 >
+
+![Darth Malak was widely known as the man who ordered the bombing of Telos.|250](https://static.wikia.nocookie.net/starwars/images/4/43/DarthMalak-LegendsoftheForce.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Darth Malak was widely known as the man who ordered the bombing of Telos.
+
+Darth Malak was widely known as the man who ordered the bombing of Telos.
 
 The attack left Telos's environment devastated. The atmosphere degraded into acidic vapor and all plant and animal life on the surface was obliterated. After the end of the Jedi Civil War, the Republic decided to use Telos for a test to see if a restoration effort could be mounted on the [[Outer Rim Territories - Legends|Outer Rim]] to reclaim the other war-torn planets, and financed the [[Telosian Restoration Project]] and construction of [[Citadel Station]] to purify the atmosphere and rebuild the ecosystem.
 

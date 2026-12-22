@@ -1,11 +1,22 @@
 ---
 title: "Category:Medical companies"
+aliases:
+  - "Category:Medical companies"
+source: "https://starwars.fandom.com/wiki/Category:Medical_companies"
+revision: 11587771
+archived: 2026-12-22
+categories:
+  - "[[Category - Companies by industry]]"
+  - "[[Category - Medical organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category for companies involved in medicine, pharmaceuticals, or medical equipment.
 
-# Medical companies
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Compa%C3%B1%C3%ADas_m%C3%A9dicas)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Kurtzen"
+aliases:
+  - "Category:Kurtzen"
+source: "https://starwars.fandom.com/wiki/Category:Kurtzen"
+revision: 4647341
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Kurtzen culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kurtzen
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

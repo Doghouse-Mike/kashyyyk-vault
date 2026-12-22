@@ -1,8 +1,8 @@
 ---
 title: "Dromika"
 source: "https://starwars.fandom.com/wiki/Dromika"
-revision: 14983224
-archived: 2026-12-02
+revision: 15893667
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -151,7 +151,7 @@ On his personal website Faraway Press, Miller commented that he wanted to use Dr
 
 [^Age-1]: Page 181 of the novel [[Knight Errant (novel)|*Knight Errant*]] mentions that Quillan was 14 years old during the events of the book. As the [[StarWars.com]] article [Engineering with LEGOs: Creating the Ships of *Knight Errant*](http://www.starwars.com/vault/books/knight_errant_lego/index.html) states that *Knight Errant* is set in [[1032 BBY - Legends|1032 BBY]], this places the twins' birth in circa 1046 BBY.
 [^Knight-Errant-novel-2]: [[Knight Errant (novel)|*Knight Errant*]]
-[^Faraway-Star-Wars-Knight-Errant-Deluge-2-3]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
+[^Faraway-Star-Wars-Knight-Errant-Deluge-2-3]: [Star Wars: Knight Errant – Deluge #2](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094114/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge2.html))
 
 In other languages
 

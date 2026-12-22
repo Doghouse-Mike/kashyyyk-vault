@@ -4,8 +4,8 @@ aliases:
   - "Epsilon 9"
   - "Epsilon IX"
 source: "https://starwars.fandom.com/wiki/Epsilon_Nine"
-revision: 15799783
-archived: 2026-12-02
+revision: 15888262
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Galactic Empire scientific facilities]]"
@@ -68,7 +68,7 @@ tags:
 > ―Unidentified Imperial ensign on board the [[EF76 Nebulon-B escort frigate - Legends|Nebulon-B escort frigate]] [[Revenant (EF76 Nebulon-B escort frigate)|*Revenant*]]
 >
 
-**Epsilon Nine** was a [[Communications Research Station]] located in the [[Cron Drift - Legends|Cron Drift]] tasked with developing new [[Spy satellite|spy satellites]] for [[Imperial Intelligence - Legends|Imperial Intelligence]].[^Lumiya-Dark-Star-of-the-Empire-1]
+**Epsilon Nine**, or **Epsilon 9**, was a [[Communications Research Station]] located in the [[Cron Drift - Legends|Cron Drift]] tasked with developing new [[Spy satellite|spy satellites]] for [[Imperial Intelligence - Legends|Imperial Intelligence]].[^Lumiya-Dark-Star-of-the-Empire-1]
 
 After the [[Galactic Empire - Legends|Empire]] was defeated during the [[Battle of Endor - Legends|final battle]] of the [[Galactic Civil War - Legends|Galactic Civil War]], the [[Space station - Legends|station]] attempted to defect to the [[New Republic - Legends|New Republic]]. [[Dark Lord of the Sith - Legends|Dark Lady of the Sith]] [[Lumiya]] was dispatched by Imperial [[Regent - Legends|stewardess]] [[Ysanne Isard]] to travel to Epsilon Nine and [[Assault on Epsilon Nine|forcefully]] bring them back into Imperial jurisdiction.[^Lumiya-Dark-Star-of-the-Empire-1]
 
@@ -80,11 +80,11 @@ Epsilon Nine shares its name with the [Epsilon IX station](https://en.memory-alp
 
 - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)
 
-   "[[Lumiya - Dark Star of the Empire|Lumiya: Dark Star of the Empire]]" — [[Star Wars Galaxy Magazine 3|*Star Wars Galaxy Magazine* 3]]
+   "[[Lumiya - Dark Star of the Empire|Lumiya: Dark Star of the Empire]]" — [[Star Wars Galaxy Magazine 3|*Star Wars Galaxy Magazine* 3]] (First appearance)
 
 ## Sources
 
-- *[[The Essential Reader's Companion]]*
+- *[[The Essential Reader's Companion]]* (First identified as Epsilon 9)
 
 ## Notes and references
 

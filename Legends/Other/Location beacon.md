@@ -3,9 +3,10 @@ title: "Location beacon"
 aliases:
   - "Location transceiver"
 source: "https://starwars.fandom.com/wiki/Location_beacon"
-revision: 14170349
-archived: 2026-12-02
+revision: 15895976
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Survival gear]]"
 continuity: "Legends"

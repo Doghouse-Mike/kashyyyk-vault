@@ -1,11 +1,23 @@
 ---
 title: "Category:Moons in the Inner Rim"
+aliases:
+  - "Category:Moons in the Inner Rim"
+source: "https://starwars.fandom.com/wiki/Category:Moons_in_the_Inner_Rim"
+revision: 15106692
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Inner Rim]]"
+  - "[[Category - Moons by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Moon|moons]] located in the [[Inner Rim - Legends|Inner Rim]].
 
-# Moons in the Inner Rim
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Monde_des_Inneren_Randes)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lunas_del_Borde_Interior)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

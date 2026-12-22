@@ -1,15 +1,28 @@
 ---
 title: "Category:Gravitational technology"
+aliases:
+  - "Category:Gravitational technology"
+source: "https://starwars.fandom.com/wiki/Category:Gravitational_technology"
+revision: 11957730
+archived: 2026-12-21
+categories:
+  - "[[Category - Gravity]]"
+  - "[[Category - Technology by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# Gravitational technology
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Tecnolog%C3%ADa_gravitacional)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%A0%E1%83%90%E1%83%95%E1%83%98%E1%83%A2%E1%83%90%E1%83%AA%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yer_%C3%A7ekimsel_teknoloji)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (75)
+## Pages in this category (80)
 
 - [[Acceleration compensator]]
 - [[Acceleration compensator - Legends|Acceleration compensator/Legends]]
@@ -21,6 +34,11 @@ tags:
 - [[Artificial gravity generator]]
 - [[Artificial gravity generator - Legends|Artificial gravity generator/Legends]]
 - [[Artificial gravity - Legends|Artificial gravity/Legends]]
+- [[Category - Antigrav technology|Category:Antigrav technology]]
+- [[Category - Gravitational weaponry|Category:Gravitational weaponry]]
+- [[Category - Interdictor starship classes|Category:Interdictor starship classes]]
+- [[Category - Interdictor starships|Category:Interdictor starships]]
+- [[Category - Tractor beams|Category:Tractor beams]]
 - [[Cosmic Turbine]]
 - [[Density projector]]
 - [[Dovin basal]]

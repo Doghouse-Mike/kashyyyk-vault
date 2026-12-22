@@ -1,8 +1,8 @@
 ---
 title: "Stukleather"
 source: "https://starwars.fandom.com/wiki/Stukleather"
-revision: 14716598
-archived: 2026-12-03
+revision: 15887410
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Leather and hides]]"

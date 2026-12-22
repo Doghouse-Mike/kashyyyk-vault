@@ -1,11 +1,17 @@
 ---
 title: "Category:Marits"
+aliases:
+  - "Category:Marits"
+source: "https://starwars.fandom.com/wiki/Category:Marits"
+revision: 7683797
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Marits
+This category is for [[Marit]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

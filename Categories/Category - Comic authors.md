@@ -1,11 +1,23 @@
 ---
 title: "Category:Comic authors"
+aliases:
+  - "Category:Comic authors"
+source: "https://starwars.fandom.com/wiki/Category:Comic_authors"
+revision: 13568749
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars authors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for authors of *[[Star Wars]]* [[Star Wars comic books|comic books]].
 
-# Comic authors
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Auteurs_de_bandes_dessin%C3%A9es)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%AC%E1%83%94%E1%83%A0%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%87izgi_roman_yazarlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

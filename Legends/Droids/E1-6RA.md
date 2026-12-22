@@ -3,8 +3,8 @@ title: "E1-6RA"
 aliases:
   - "E1-6"
 source: "https://starwars.fandom.com/wiki/E1-6RA"
-revision: 15799536
-archived: 2026-12-02
+revision: 15905790
+archived: 2026-12-21
 categories:
   - "[[Category - Administrative droids]]"
   - "[[Category - Almas residents]]"
@@ -13,14 +13,10 @@ categories:
   - "[[Category - Legends articles]]"
 affiliation:
   - "[[Smuggler - Legends]]"
-  - "[[Jedi Order - Legends]]"
   - "[[Lanius Qel-Bertuk]]"
-armament:
-  - "None"
-homeworld:
-  - "[[Almas]]"
 equipment:
-  - "Two extra arms ending in tool sockets, special \"telepathic translator\" device"
+  - "Two extra arms ending in tool sockets"
+  - "Alien telepathic receiver unit"
 continuity: "Legends"
 kind: "Droids"
 tags:
@@ -29,29 +25,26 @@ tags:
 > [!infobox|droid] E1-6RA
 > | | |
 > |---|---|
-> | **Production information** | |
-> | Homeworld | [[Almas]] |
-> | Creator | Unknown |
 > | **Technical specifications** | |
-> | Gender | Feminine programming |
-> | Armament | None |
-> | Equipment | Two extra arms ending in tool sockets, special "telepathic translator" device |
+> | Pronouns | She/her[^LFCG-1] |
+> | Plating color | [[Color - Legends\|Bronze]][^LFCG-1] |
+> | Equipment | • Two extra arms ending in tool sockets[^LFCG-1]<br>• [[Alien - Legends\|Alien]] telepathic receiver unit[^LFCG-1] |
 > | **Chronological and political information** | |
-> | Affiliation | • A [[Smuggler - Legends\|smuggler]]<br>• [[Jedi Order - Legends\|Jedi Order]]<br>• [[Lanius Qel-Bertuk]] |
+> | Affiliation | • A [[Smuggler - Legends\|smuggler]][^LFCG-1]<br>• [[Lanius Qel-Bertuk]][^LFCG-1] |
 
-**E1-6RA**, also known as **Era** (only by her master [[Lanius Qel-Bertuk]]), **E1-6** and **Ee-One** (by everybody else), was the administrator droid of the [[Almas Academy]]. E1-6RA had a feminine programming.
+**E1-6RA**, also known as **Era** (only by her master [[Lanius Qel-Bertuk]]), **E1-6** and **Ee-One** (by everybody else), was the [[Administrative droid - Legends|administrator droid]] of the [[Almas Academy]]. E1-6RA had a feminine programming.
 
 ## Biography
 
-She was constructed from the parts of several different [[Droid - Legends|droid]] models; her basic design was that of a [[Protocol droid - Legends|protocol droid]] with blaster-scored bronze plating, but she had an extra set of arms that were joined to her main chassis just above her waist. Each of these ended in tool mounts that could accommodate a variety of implements.[^LFC-1]
+She was constructed from the parts of several different [[Droid - Legends|droid]] models; her basic design was that of a [[Protocol droid - Legends|protocol droid]] with blaster-scored bronze plating, but she had an extra set of arms that were joined to her main chassis just above her waist. Each of these ended in tool mounts that could accommodate a variety of implements.[^LFCG-1]
 
-She had passed through the hands of many owners. One former owner, who had been a [[Smuggler - Legends|smuggler]], had equipped E1 with a unique piece of technology: An alien device from beyond the [[Outer Rim Territories - Legends|Outer Rim]], it allowed E1 to receive [[Telepathy - Legends|telepathic]] transmissions and translate them into understandable signals. The smuggler aimed to hide the device from the authorities, but he was arrested nevertheless.[^LFC-1]
+She had passed through the hands of many owners. One former owner, who had been a [[Smuggler - Legends|smuggler]], had equipped E1 with a unique piece of technology: An alien device from beyond the [[Outer Rim Territories - Legends|Outer Rim]], it allowed E1 to receive [[Telepathy - Legends|telepathic]] transmissions and translate them into understandable signals. The smuggler aimed to hide the device from the authorities, but he was arrested nevertheless.[^LFCG-1]
 
-E1-6RA also had a [[Heuristic processor - Legends|heuristic processor]], which she used to become something of an all-purpose droid and learn any new tasks. Due to a comedy program that she used to have but was overwritten, she attempted to tell jokes that were always awful.[^LFC-1]
+E1-6RA also had a [[Heuristic processor - Legends|heuristic processor]], which she used to become something of an all-purpose droid and learn any new tasks. Due to a comedy program that she used to have but was overwritten, she attempted to tell jokes that were always awful.[^LFCG-1]
 
-At some point, E1-6RA became the property of a family. Jedi Master [[Lanius Qel-Bertuk]] met this family because one of its younger members had become a new student at the [[Almas Academy]]. Qel-Bertuk bought E1-6RA and took her to [[Cularin system - Legends|Culria]]. She soon became indispensable at the Almas Academy that Qel-Bertuk ruled.[^LFC-1]
+At some point, E1-6RA became the property of a family. Jedi Master [[Lanius Qel-Bertuk]] met this family because one of its younger members had become a new student at the [[Almas Academy]]. Qel-Bertuk bought E1-6RA and took her to [[Cularin system - Legends|Culria]]. She soon became indispensable at the Almas Academy that Qel-Bertuk ruled.[^LFCG-1]
 
-E1 spoke in convoluted sentences with stiff speech patterns. Master Lanius laughed at E1-6RA's jokes, but others tended to groan; [[Tarasin]] resident religious leader mother [[Missira]], who tried her best to befriend E1-6RA, was particularly perplexed at her jokes. E1-6RA was very devoted to Lanius and the [[Jedi - Legends|Jedi]], as it was the best service she could remember ever being in.[^LFC-1]
+E1 spoke in convoluted sentences with stiff speech patterns. Master Lanius laughed at E1-6RA's jokes, but others tended to groan; [[Tarasin]] resident religious leader mother [[Missira]], who tried her best to befriend E1-6RA, was particularly perplexed at her jokes. E1-6RA was very devoted to Lanius and the [[Jedi - Legends|Jedi]], as it was the best service she could remember ever being in.[^LFCG-1]
 
 In [[31 BBY - Legends|31 BBY]], Master Qel-Bertuk became aware of massive disappearances in [[Gadrin]] and [[Hedrett]] and considered at the same time he felt a disturbance coming from Cularin, and sent his administrative droid E1-6RA to Cularin to find somebody to look into the matter. The independent agents found the cause of the disappearances, but it is unclear whether they told E1-6RA or not.[^TRW-2]
 
@@ -86,7 +79,7 @@ In the end of "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resi
 
 ## Notes and references
 
-[^LFC-1]: *[[Living Force Campaign Guide]]*
+[^LFCG-1]: *[[Living Force Campaign Guide]]*
 [^TRW-2]: "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 [^ARv-3]: "[[Eye of the Sun - Revelation and Refutation|Eye of the Sun: Revelation and Refutation]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 [^AUP-4]: "[[An Uneasy Peace]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)

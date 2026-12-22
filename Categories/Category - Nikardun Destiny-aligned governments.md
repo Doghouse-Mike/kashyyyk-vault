@@ -1,11 +1,18 @@
 ---
 title: "Category:Nikardun Destiny-aligned governments"
+aliases:
+  - "Category:Nikardun Destiny-aligned governments"
+source: "https://starwars.fandom.com/wiki/Category:Nikardun_Destiny-aligned_governments"
+revision: 13231012
+archived: 2026-12-22
+categories:
+  - "[[Category - Governments by affiliation]]"
+  - "[[Category - Nikardun Destiny]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nikardun Destiny-aligned governments
+This category is for governments that were aligned with the [[Nikardun Destiny]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

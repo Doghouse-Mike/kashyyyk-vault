@@ -3,8 +3,8 @@ title: "Bastila Shan's lightsaber"
 aliases:
   - "Bastila Shan's second lightsaber"
 source: "https://starwars.fandom.com/wiki/Bastila_Shan's_lightsaber"
-revision: 15795082
-archived: 2026-12-02
+revision: 15894098
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Red lightsabers]]"
@@ -68,6 +68,7 @@ The [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Offici
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]*
 

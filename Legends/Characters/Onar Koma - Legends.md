@@ -3,15 +3,15 @@ title: "Onar Koma/Legends"
 aliases:
   - "Onar Koma/Legends"
 source: "https://starwars.fandom.com/wiki/Onar_Koma/Legends"
-revision: 14976629
-archived: 2026-12-02
+revision: 15893325
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Military members]]"
-  - "[[Category - Aqualish]]"
   - "[[Category - Black Sun members]]"
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
+  - "[[Category - Ualaq]]"
 counterpart: "[[Onar Koma]]"
 homeworld:
   - "[[Ando - Legends]]"
@@ -32,7 +32,7 @@ tags:
 > | **Biographical information** | |
 > | Homeworld | [[Ando - Legends\|Ando]][^Jabba-s-Realm-1] |
 > | **Descriptive information** | |
-> | Species | [[Aqualish - Legends\|Aqualish]][^Jabba-s-Realm-1] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Ualaq - Legends\|Ualaq]])[^Jabba-s-Realm-1] |
 > | Gender | [[Gender - Legends\|Male]][^Jabba-s-Realm-1] |
 > | Pronouns | He/him[^A-Step-Above-Scum-2] |
 > | Eye color | Black[^Jabba-s-Realm-1] |

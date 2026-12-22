@@ -1,11 +1,16 @@
 ---
 title: "Category:Wayfar locations"
+aliases:
+  - "Category:Wayfar locations"
+source: "https://starwars.fandom.com/wiki/Category:Wayfar_locations"
+revision: 15178327
+archived: 2026-12-22
+categories:
+  - "[[Category - Tatooine locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wayfar locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

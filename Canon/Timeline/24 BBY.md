@@ -1,8 +1,8 @@
 ---
 title: "24 BBY"
 source: "https://starwars.fandom.com/wiki/24_BBY"
-revision: 15752820
-archived: 2026-12-02
+revision: 15899349
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Years in the Republic Era]]"
@@ -45,6 +45,21 @@ tags:
 
 - On [[Kenari]]
   - [[Unidentified Alpha leader]][^Episode-2-13]
+
+## Appearances
+
+- ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Kassa (episode)|Kassa]]" (First appearance) (In flashback(s))
+- ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Andor|Star Wars: Andor]]* — "[[That Would Be Me]]" (In flashback(s))
+- ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Reckoning (episode)|Reckoning]]" (In flashback(s))
+- ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Jedha, Kyber, Erso]]" (Appears in dream)
 
 ## Sources
 

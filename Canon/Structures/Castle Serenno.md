@@ -3,8 +3,8 @@ title: "Castle Serenno"
 aliases:
   - "Dooku's palace"
 source: "https://starwars.fandom.com/wiki/Castle_Serenno"
-revision: 15705200
-archived: 2026-12-02
+revision: 15890476
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems locations]]"
@@ -166,3 +166,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Castillo_Serenno)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%94%E1%83%A0%E1%83%94%E1%83%9C%E1%83%9D%E1%83%A1_%E1%83%AA%E1%83%98%E1%83%AE%E1%83%94-%E1%83%93%E1%83%90%E1%83%A0%E1%83%91%E1%83%90%E1%83%96%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%BB%E3%83%AC%E3%83%8E%E3%83%BC%E5%9F%8E)
+- [polski](https://www.ossus.pl/biblioteka/Zamek_Serenno)

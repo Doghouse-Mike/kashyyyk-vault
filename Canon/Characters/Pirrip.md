@@ -1,8 +1,8 @@
 ---
 title: "Pirrip"
 source: "https://starwars.fandom.com/wiki/Pirrip"
-revision: 15817622
-archived: 2026-12-02
+revision: 15901527
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chadra-Fan]]"
@@ -31,7 +31,7 @@ tags:
 > ―Ank Parako, to [[Kay Vess]]
 >
 
-**Pirrip** was the [[Marriage|husband]] of [[Ank Parako]], a [[Chadra-Fan]] safecracker. The two worked together for twenty [[Standard year|years]]. According the [[Imperial Security Bureau]], during which they were responsible for over 590 million [[Galactic Credit Standard|credits]] worth of damage and were never arrested or even detained.[^Outlaws-2] Sometime before [[3 ABY]],[^OutlawsDate-3] the pair broke into a [[Black Sun]] vault, however Pirrip's [[Heart|heart]] [[Death|gave out]], resulting in his death and the failure of the heist. At one point, Pirrip made a [[Ank's lucky charm|charm]] out of [[Explosive charge|explosive wires]] for Ank which she continued to carry with her in 3 [['ABY-BBY' dating system|ABY]].[^Outlaws-2]
+**Pirrip** was the [[Marriage|husband]] of [[Ank Parako]], a [[Chadra-Fan]] safecracker. They met just before the [[Clone Wars]] while playing [[Sabacc|sabacc]] and were married for twenty-two years. The two worked together for twenty [[Standard year|years]]. According to the [[Imperial Security Bureau]], during which they were responsible for over 590 million [[Galactic Credit Standard|credits]] worth of damage and were never arrested or even detained.[^Outlaws-2] Sometime before [[3 ABY]],[^OutlawsDate-3] the pair broke into a [[Black Sun]] vault, however Pirrip's [[Heart|heart]] [[Death|gave out]], resulting in his death and the failure of the heist. At one point, Pirrip made a [[Ank's lucky charm|charm]] out of [[Explosive charge|explosive wires]] for Ank which she continued to carry with her in 3 [['ABY-BBY' dating system|ABY]]. According to Ank, Pirrip liked what the [[Alliance to Restore the Republic|Rebellion]] was up to and even worked with [[Saw Gerrera]] for a bit.[^Outlaws-2]
 
 ## Behind the scenes
 

@@ -1,15 +1,21 @@
 ---
 title: "Category:Locations along the Hollastin Run"
+aliases:
+  - "Category:Locations along the Hollastin Run"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Hollastin_Run"
+revision: 15685497
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Hollastin Run
+This category is for locations on the [[Hollastin Run - Legends|Hollastin Run]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (25)
+## Pages in this category (26)
 
 - [[Affavan]]
 - [[Affavan system]]
@@ -17,6 +23,7 @@ tags:
 - [[Aylayl]]
 - [[Aylayl system]]
 - [[Aylayl system - Legends|Aylayl system/Legends]]
+- [[Category - Syvris system locations|Category:Syvris system locations]]
 - [[Circumtore]]
 - [[Circumtore system]]
 - [[Circumtore system - Legends|Circumtore system/Legends]]

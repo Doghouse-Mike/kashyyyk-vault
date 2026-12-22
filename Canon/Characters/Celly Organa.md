@@ -1,8 +1,8 @@
 ---
 title: "Celly Organa"
 source: "https://starwars.fandom.com/wiki/Celly_Organa"
-revision: 15810429
-archived: 2026-12-02
+revision: 15889902
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Duchesses]]"

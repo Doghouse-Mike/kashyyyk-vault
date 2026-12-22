@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Oktos sector"
+aliases:
+  - "Category:Battles in the Oktos sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Oktos_sector"
+revision: 15452168
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Mid Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Oktos sector
+Battles in the [[Oktos sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

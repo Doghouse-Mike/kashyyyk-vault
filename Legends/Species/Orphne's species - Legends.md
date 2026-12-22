@@ -3,8 +3,8 @@ title: "Orphne's species/Legends"
 aliases:
   - "Orphne's species/Legends"
 source: "https://starwars.fandom.com/wiki/Orphne's_species/Legends"
-revision: 15418770
-archived: 2026-12-02
+revision: 15904198
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mid Rim sentient species]]"

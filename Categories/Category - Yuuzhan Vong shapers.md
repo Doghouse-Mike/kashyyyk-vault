@@ -1,11 +1,21 @@
 ---
 title: "Category:Yuuzhan Vong shapers"
+aliases:
+  - "Category:Yuuzhan Vong shapers"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_shapers"
+revision: 12299767
+archived: 2026-12-22
+categories:
+  - "[[Category - Biologists]]"
+  - "[[Category - Yuuzhan Vong]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Yuuzhan Vong]] [[Shaper caste]].
 
-# Yuuzhan Vong shapers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yuuzhan_Vong_%C5%9Fekillendiricileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

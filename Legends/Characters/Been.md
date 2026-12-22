@@ -3,8 +3,8 @@ title: "Been"
 aliases:
   - "Rep Been"
 source: "https://starwars.fandom.com/wiki/Been"
-revision: 14971281
-archived: 2026-12-02
+revision: 15894804
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
@@ -65,6 +65,9 @@ In the [MMORPG](https://en.wikipedia.org/wiki/MMORPG) *[[Star Wars Galaxies]]*, 
 - *[[Secrets of Naboo]]*
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Theed Palace Limited]]* Card: [Rep Been](https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Light/large/repbeen.gif) ([backup link](https://web.archive.org/web/20220802140800/https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Light/large/repbeen.gif))
 - [[Star Wars Galaxies - An Empire Divided - Prima's Official Strategy Guide|*Star Wars Galaxies: An Empire Divided*: Prima's Official Strategy Guide]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Designing the Galaxy - Gavin Bocquet on the Star Wars Prequels|Designing the Galaxy: Gavin Bocquet on the *Star Wars* Prequels]]" — [[Star Wars Insider 69|*Star Wars Insider* 69]] (Picture only)
 - [[The Official Star Wars Fact File 105|*The Official Star Wars Fact File* 105]] TEE 1-2: Rep Teers
 - [[Star Wars Galaxies - Jump to Lightspeed - Prima Official Game Guide|*Star Wars Galaxies: Jump to Lightspeed*: Prima Official Game Guide]]
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]] (Picture only)

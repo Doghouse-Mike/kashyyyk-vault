@@ -1,15 +1,27 @@
 ---
 title: "Category:Projectile weaponry"
+aliases:
+  - "Category:Projectile weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Projectile_weaponry"
+revision: 13384338
+archived: 2026-12-22
+categories:
+  - "[[Category - Ranged weaponry]]"
+  - "[[Category - Weapons by technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Weapons that utilize physical projectiles.
 
-# Projectile weaponry
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%A2%E1%83%A7%E1%83%9D%E1%83%A0%E1%83%AA%E1%83%9C%E1%83%98_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:F%C4%B1rlat%C4%B1c%C4%B1_silahlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (64)
+## Pages in this category (71)
 
 - [[Anti-ordnance EM probe]]
 - [[Assault cannon - Legends|Assault cannon/Legends]]
@@ -22,6 +34,13 @@ tags:
 - [[Ballistic chaff]]
 - [[Ballistic chaff launcher]]
 - [[Blade Launcher]]
+- [[Category - Concussion missile launchers|Category:Concussion missile launchers]]
+- [[Category - Nets|Category:Nets]]
+- [[Category - Projectile weaponry by technology|Category:Projectile weaponry by technology]]
+- [[Category - Projectile weaponry by type|Category:Projectile weaponry by type]]
+- [[Category - Projectiles|Category:Projectiles]]
+- [[Category - Skora's dart guns|Category:Skora's dart guns]]
+- [[Category - Under-Barrel Micro-Rocket Racks|Category:Under-Barrel Micro-Rocket Racks]]
 - [[Clusterfrag launcher]]
 - [[CSPL-12 projectile launcher]]
 - [[CSPL-12 projectile launcher - Legends|CSPL-12 projectile launcher/Legends]]

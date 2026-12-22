@@ -1,11 +1,18 @@
 ---
 title: "Category:Rhamalai locations"
+aliases:
+  - "Category:Rhamalai locations"
+source: "https://starwars.fandom.com/wiki/Category:Rhamalai_locations"
+revision: 14928209
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Varada sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rhamalai locations
+This category is for locations found on the [[Planet - Legends|planet]] **[[Rhamalai]]**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

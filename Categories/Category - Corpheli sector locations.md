@@ -1,11 +1,18 @@
 ---
 title: "Category:Corpheli sector locations"
+aliases:
+  - "Category:Corpheli sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Corpheli_sector_locations"
+revision: 14901942
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corpheli sector locations
+Locations in the [[Corpheli sector - Legends|Corpheli sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

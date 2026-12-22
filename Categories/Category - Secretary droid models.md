@@ -1,11 +1,17 @@
 ---
 title: "Category:Secretary droid models"
+aliases:
+  - "Category:Secretary droid models"
+source: "https://starwars.fandom.com/wiki/Category:Secretary_droid_models"
+revision: 14125822
+archived: 2026-12-22
+categories:
+  - "[[Category - Class three droid models]]"
+  - "[[Category - Droid models by purpose]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Secretary droid models
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

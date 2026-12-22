@@ -1,8 +1,8 @@
 ---
 title: "Antigone Jones"
 source: "https://starwars.fandom.com/wiki/Antigone_Jones"
-revision: 15643904
-archived: 2026-12-02
+revision: 15894565
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -29,7 +29,7 @@ Jones piloted an unmodified stock light freighter, a rust bucket held together b
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

@@ -1,11 +1,20 @@
 ---
 title: "Category:Lists of planets"
+aliases:
+  - "Category:Lists of planets"
+source: "https://starwars.fandom.com/wiki/Category:Lists_of_planets"
+revision: 14718480
+archived: 2026-12-22
+categories:
+  - "[[Category - Lists]]"
+  - "[[Category - Planets]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Lists of planets
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Gezegen_listeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

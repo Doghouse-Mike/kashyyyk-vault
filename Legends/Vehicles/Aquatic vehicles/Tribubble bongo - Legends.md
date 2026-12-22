@@ -3,10 +3,11 @@ title: "Tribubble bongo/Legends"
 aliases:
   - "Tribubble bongo/Legends"
   - "Bongo submersible"
+  - "Bongo-class submersible"
   - "Gungan Sub"
 source: "https://starwars.fandom.com/wiki/Tribubble_bongo/Legends"
-revision: 15827677
-archived: 2026-12-03
+revision: 15894911
+archived: 2026-12-21
 categories:
   - "[[Category - Gungan vehicle classes]]"
   - "[[Category - Legends articles]]"
@@ -60,7 +61,7 @@ tags:
 > ―Obi-Wan Kenobi and Qui-Gon Jinn
 >
 
-A **tribubble bongo**, also called a **Gungan bongo submarine**, was a bio-engineered [[Submarine - Legends|submersible]] [[Transport - Legends|transport]] used by the [[Gungan - Legends|Gungans]] of [[Naboo - Legends|Naboo]].
+A **tribubble bongo**, also called a **Gungan bongo submarine**, or ***Bongo*-class submersible**,[^Mantaris-5] was a bio-engineered [[Submarine - Legends|submersible]] [[Transport - Legends|transport]] used by the [[Gungan - Legends|Gungans]] of [[Naboo - Legends|Naboo]].
 
 ## Characteristics
 
@@ -91,7 +92,7 @@ While the Gungans produced much of the technology needed for bongo creation, ele
 
 Bongos were incredibly versatile and could be built for many functions. Cargo bongos featured cargo holds instead of passenger modules, while a [[Gungan Grand Army - Legends|Gungan Army]] transport bongo could carry about five armed passengers. Monobubble racing bongos were also produced, and bongo technology even enabled the Gungans to construct [[Starship - Legends|starships]], which they used to colonize the Naboo [[Moon - Legends|moon]] [[Ohma-D'un - Legends|Ohma-D'un]].
 
-Bongo technology inspired Gungan engineers in [[Lamaredd - Legends|Lamaredd]] to create the [[Gondola skimmersub|gondola skimmersub]], based on bongo designs. As [[Locab plasma|locab plasma]], a component of the bongo, was scarce in Lamaredd, the gondola used an alternate technology.[^BL-5]
+Bongo technology inspired Gungan engineers in [[Lamaredd - Legends|Lamaredd]] to create the [[Gondola skimmersub|gondola skimmersub]], based on bongo designs. As [[Locab plasma|locab plasma]], a component of the bongo, was scarce in Lamaredd, the gondola used an alternate technology.[^BL-6]
 
 During the Invasion of Naboo, Jedi Master Qui-Gon Jinn, via a Jedi [[Mind trick - Legends|mind trick]], got Boss [[Rugor Nass - Legends|Nass]] to agree to let them use a bongo to go through Naboo's core and arrive at [[Theed - Legends|Theed]] so they could rescue Queen [[Padmé Amidala - Legends|Amidala]]. However, the bongo was damaged by an opee sea killer—which briefly bit into the vehicle when capturing it to eat, only releasing it when it itself was devoured by a [[Sando aqua monster - Legends|sando aqua monster]]—and eventually lost power as a result within a [[Colo claw fish - Legends|colo claw fish's]] lair. Upon arriving at the channel at Theed, they were forced to ditch the craft after they parked it too close to the current of one of Theed's waterfalls.[^tpm-4]
 
@@ -153,6 +154,10 @@ Size comparison between a tribubble bongo and an [[Opee sea killer - Legends|ope
 - [[Star Wars Kids (1999) 6|*Star Wars Kids* (1999) 6]]
 - *[[Inside the Worlds of Star Wars - Episode I|Inside the Worlds of Star Wars: Episode I]]*
 - *[[Secrets of Naboo]]*
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct) (as *Bongo*-class submersible)
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections III]]* Card: [Colo Claw Fish (Dark)](https://res.starwarsccg.org/cards/ReflectionsIII-Dark/large/coloclawfish.gif) ([backup link](https://web.archive.org/web/20260410172805/https://res.starwarsccg.org/cards/ReflectionsIII-Dark/large/coloclawfish.gif))
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
@@ -169,8 +174,7 @@ Size comparison between a tribubble bongo and an [[Opee sea killer - Legends|ope
    [Gungan bongo](https://web.archive.org/web/20100203100522/http://starwars.com/databank/vehicle/bongo/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/vehicle/bongo/index.html) is defunct)
 - *[[Star Wars - Obi-Wan Kenobi, Jedi Knight|Star Wars: Obi-Wan Kenobi, Jedi Knight]]*
 - *[[Star Wars - What Makes a Monster_|Star Wars: What Makes a Monster?]]*
-
-   [Gungan bongo submarine](https://web.archive.org/web/20140222221408/http://starwars.com/explore/encyclopedia/technology/bongo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bongo) is defunct)
+- [Gungan bongo submarine](https://web.archive.org/web/20140222221408/http://starwars.com/explore/encyclopedia/technology/bongo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bongo) is defunct)
 
 ## Notes and references
 
@@ -178,7 +182,8 @@ Size comparison between a tribubble bongo and an [[Opee sea killer - Legends|ope
 [^db-2]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Gungan bongo](https://web.archive.org/web/20100203100522/http://starwars.com/databank/vehicle/bongo/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/vehicle/bongo/index.html) is defunct)
 [^FF-3]: ° *[[The Official Star Wars Fact File]]*
 [^tpm-4]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^BL-5]: ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800) "[[Bartyn's Landing (article)|Bartyn's Landing]]" — [[Star Wars Gamer 7|*Star Wars Gamer* 7]]
+[^Mantaris-5]: [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
+[^BL-6]: ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800) "[[Bartyn's Landing (article)|Bartyn's Landing]]" — [[Star Wars Gamer 7|*Star Wars Gamer* 7]]
 
 In other languages
 

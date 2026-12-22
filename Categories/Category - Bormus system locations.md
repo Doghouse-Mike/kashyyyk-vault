@@ -1,11 +1,17 @@
 ---
 title: "Category:Bormus system locations"
+aliases:
+  - "Category:Bormus system locations"
+source: "https://starwars.fandom.com/wiki/Category:Bormus_system_locations"
+revision: 15142368
+archived: 2026-12-21
+categories:
+  - "[[Category - Dustig sector locations]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bormus system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Ciders"
+aliases:
+  - "Category:Ciders"
+source: "https://starwars.fandom.com/wiki/Category:Ciders"
+revision: 15632417
+archived: 2026-12-21
+categories:
+  - "[[Category - Beverages by type]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ciders
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

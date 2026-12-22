@@ -3,8 +3,8 @@ title: "Gideon"
 aliases:
   - "Moff Gideon"
 source: "https://starwars.fandom.com/wiki/Gideon"
-revision: 15815555
-archived: 2026-12-02
+revision: 15896257
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -436,7 +436,7 @@ From Esposito's point of view, he does believe that Gideon genuinely wants to br
 
 Gideon's costume was designed by [[Brian Matyas]], designer of various characters in the series. The costume itself was created by [[Joseph Porro]] and [[Frank Ippolito]], as part of Ippolito's company Thingergy Inc.[^Gideon-Costume-51] Esposito felt powerful the first time he wore his costume.[^Kelly-Clarkson-52] On Esposito's first day of shooting, he landed in a TIE fighter and was ushered into a standoff with around 300 stormtroopers. During filming, he thought about how Gideon does not need to do or say much to get what he wants because he believes that he will get it. Esposito said the scene helped him find the balance of who Gideon is.[^Twitter-Esposito-48] For playing Gideon in the show, Esposito was nominated for a [Primetime Emmy Award for Outstanding Guest Actor in a Drama Series](https://en.wikipedia.org/wiki/Primetime_Emmy_Award_for_Outstanding_Guest_Actor_in_a_Drama_Series).[^Emmy-53]
 
-When Esposito saw his stunt double during filming[^Kelly-Clarkson-52] for "[[Chapter 16 - The Rescue|Chapter 16: The Rescue]],"[^Chapter-16-28] he thought that his body was too different for the fight scene between Gideon[^Kelly-Clarkson-52] and Din Djarin.[^Chapter-16-28] He then told Favreau that he would do the fight scene. He then worked with[^Kelly-Clarkson-52] stunt double[^Chapter-1-24] [[Lateef Crowder]] to prepare for the fight scene, which he thought went phenomenal. Esposito worked with different kinds of lightsaber props of varying sizes. During filming, he broke six lightsaber props, and after the fifth lightsaber broke, the prop master told him to be careful because there was only one more.[^Kelly-Clarkson-52] Many of the lines Esposito performed while working with both the Darksaber and Grogu were improvised.[^CultureSlate-54]
+When Esposito saw his stunt double during filming[^Kelly-Clarkson-52] for "[[Chapter 16 - The Rescue|Chapter 16: The Rescue]],"[^Chapter-16-28] he thought that his body was too different for the fight scene between Gideon[^Kelly-Clarkson-52] and Din Djarin.[^Chapter-16-28] He then told Favreau that he would do the fight scene. He then worked with[^Kelly-Clarkson-52] stunt double[^Chapter-1-24] [[Lateef Crowder]] to prepare for the fight scene, which he thought went phenomenal. Esposito worked with different kinds of [[Lightsaber|lightsaber]] props of varying sizes. During filming, he broke six lightsaber props, and after the fifth lightsaber broke, the prop master told him to be careful because there was only one more.[^Kelly-Clarkson-52] Many of the lines Esposito performed while working with both the Darksaber and Grogu were improvised.[^CultureSlate-54]
 
 ## Appearances
 

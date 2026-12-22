@@ -1,8 +1,8 @@
 ---
 title: "Beet flour"
 source: "https://starwars.fandom.com/wiki/Beet_flour"
-revision: 15637315
-archived: 2026-12-02
+revision: 15894588
+archived: 2026-12-21
 categories:
   - "[[Category - Flour]]"
   - "[[Category - Non-canon Legends articles]]"
@@ -27,7 +27,7 @@ tags:
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

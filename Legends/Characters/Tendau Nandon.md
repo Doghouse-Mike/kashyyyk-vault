@@ -1,8 +1,8 @@
 ---
 title: "Tendau Nandon"
 source: "https://starwars.fandom.com/wiki/Tendau_Nandon"
-revision: 15278251
-archived: 2026-12-03
+revision: 15900897
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Galactic Empire science and engineering personnel]]"

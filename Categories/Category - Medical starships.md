@@ -1,21 +1,39 @@
 ---
 title: "Category:Medical starships"
+aliases:
+  - "Category:Medical starships"
+source: "https://starwars.fandom.com/wiki/Category:Medical_starships"
+revision: 11610312
+archived: 2026-12-22
+categories:
+  - "[[Category - Medical facilities]]"
+  - "[[Category - Starships by type]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Hospital ship - Legends|medical starships]].
 
-# Medical starships
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%AA%E1%83%98%E1%83%9C%E1%83%9D_%E1%83%99%E1%83%9D%E1%83%A1%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (32)
+## Pages in this category (38)
 
 - [[Anodyne (starship)]]
 - [[Arkanian Legacy]]
 - [[Asclepios]]
 - [[Benevolence]]
 - [[Bright Vigil]]
+- [[Category - E-2T medical shuttles|Category:E-2T medical shuttles]]
+- [[Category - Imperial medical transports|Category:Imperial medical transports]]
+- [[Category - Med sprinters|Category:Med sprinters]]
+- [[Category - MedStar-class frigates|Category:MedStar-class frigates]]
+- [[Category - Salvation-class Republic medical frigates|Category:Salvation-class Republic medical frigates]]
+- [[Category - Sprint-class rescue craft|Category:Sprint-class rescue craft]]
 - [[Daybreaker]]
 - [[Death Mark]]
 - [[Haven Jace]]

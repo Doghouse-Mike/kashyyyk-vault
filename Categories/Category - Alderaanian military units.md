@@ -1,11 +1,18 @@
 ---
 title: "Category:Alderaanian military units"
+aliases:
+  - "Category:Alderaanian military units"
+source: "https://starwars.fandom.com/wiki/Category:Alderaanian_military_units"
+revision: 14166570
+archived: 2026-12-21
+categories:
+  - "[[Category - Military units by affiliation]]"
+  - "[[Category - Organizations of Alderaan]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Alderaanian military units
+This category is for **military units and formations** from the [[Planet - Legends|planet]] [[Alderaan - Legends|Alderaan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

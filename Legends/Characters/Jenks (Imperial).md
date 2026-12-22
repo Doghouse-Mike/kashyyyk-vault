@@ -1,8 +1,8 @@
 ---
 title: "Jenks (Imperial)"
 source: "https://starwars.fandom.com/wiki/Jenks_(Imperial)"
-revision: 15621658
-archived: 2026-12-02
+revision: 15900591
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -104,7 +104,7 @@ During her brief stay with the New Republic, Jenks established some contact with
 
 ## Equipment
 
-In order to maintain her cover during the infiltration of Nespis VIII, Jenks wore a technician's [[Uniform (disambiguation)|uniform]], complete with a [[Hat - Legends|cap]], and she carried a concealed blaster pistol.[^EE-1-1]
+In order to maintain her cover during the infiltration of Nespis VIII, Jenks wore a technician's [[Clothing - Legends|uniform]], complete with a [[Hat - Legends|cap]], and she carried a concealed blaster pistol.[^EE-1-1]
 
 ## Behind the scenes
 

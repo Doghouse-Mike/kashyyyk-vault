@@ -1,11 +1,17 @@
 ---
 title: "Category:Isard family"
+aliases:
+  - "Category:Isard family"
+source: "https://starwars.fandom.com/wiki/Category:Isard_family"
+revision: 4693510
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Isard family
+This category is for the members of the Isard family.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

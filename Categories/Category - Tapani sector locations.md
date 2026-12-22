@@ -1,15 +1,27 @@
 ---
 title: "Category:Tapani sector locations"
+aliases:
+  - "Category:Tapani sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tapani_sector_locations"
+revision: 15092619
+archived: 2026-12-22
+categories:
+  - "[[Category - Colonies locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Tapani sector]].
 
-# Tapani sector locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%90%E1%83%9E%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Tapani_sekt%C3%B6r%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (191)
+## Pages in this category (202)
 
 - [[Achillea]]
 - [[Achillea system]]
@@ -42,6 +54,17 @@ tags:
 - [[Canti]]
 - [[Canti system]]
 - [[Canti system - Legends|Canti system/Legends]]
+- [[Category - Achillea locations|Category:Achillea locations]]
+- [[Category - Bethal locations|Category:Bethal locations]]
+- [[Category - Freeworlds Territory locations|Category:Freeworlds Territory locations]]
+- [[Category - Lamuir IV locations|Category:Lamuir IV locations]]
+- [[Category - Mrlsst locations|Category:Mrlsst locations]]
+- [[Category - Procopia locations|Category:Procopia locations]]
+- [[Category - Reena system locations|Category:Reena system locations]]
+- [[Category - Tallaan system locations|Category:Tallaan system locations]]
+- [[Category - Tapani sector hyperlanes|Category:Tapani sector hyperlanes]]
+- [[Category - Tapani sector regions|Category:Tapani sector regions]]
+- [[Category - Vycinyth locations|Category:Vycinyth locations]]
 - [[Cauper system]]
 - [[Cauper system - Legends|Cauper system/Legends]]
 - [[Cesya system]]

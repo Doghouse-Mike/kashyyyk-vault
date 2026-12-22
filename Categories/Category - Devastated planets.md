@@ -1,11 +1,28 @@
 ---
 title: "Category:Devastated planets"
+aliases:
+  - "Category:Devastated planets"
+source: "https://starwars.fandom.com/wiki/Category:Devastated_planets"
+revision: 14719284
+archived: 2026-12-21
+categories:
+  - "[[Category - Devastated astronomical objects]]"
+  - "[[Category - Planets by designation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] that were devastated ecologically or rendered inhospitable.
 
-# Devastated planets
+> For planets that were destroyed, see [[Category - Destroyed planets|Category:Destroyed planets]].
+>
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_devastados)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A9%E1%83%90%E1%83%9C%E1%83%90%E1%83%92%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Harap_edilmi%C5%9F_gezegenler)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A1%D0%BF%D1%83%D1%81%D1%82%D0%BE%D1%88%D0%B5%D0%BD%D1%96_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

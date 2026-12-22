@@ -5,8 +5,8 @@ aliases:
   - "Chapter 8"
   - "The Mandalorian Chapter 8"
 source: "https://starwars.fandom.com/wiki/Chapter_8:_Redemption"
-revision: 15744177
-archived: 2026-12-02
+revision: 15898777
+archived: 2026-12-21
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Canon media]]"
@@ -226,7 +226,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Boat]]   - [[Keelboat]] (First appearance) - [[Repulsorlift]]   - [[Repulsorcraft]]     - [[Speeder]]       - [[Speeder bike]]         - [[74-Z speeder bike]] - [[Starship]]   - [[Gunship]]     - [[ST-70 M-111 Razor Crest series\|ST-70 class Razor Crest M-111]]       - *[[Razor Crest]]*   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[Outland TIE fighter]]         - [[Gideon's Outland TIE fighter]] - [[T-16 skyhopper]] (Mentioned only) |
+| - [[Boat]]   - [[Keelboat]] (First appearance) - [[Repulsorlift]]   - [[Repulsorcraft]]     - [[Speeder]]       - [[Speeder bike]]         - 74-series speeder bike           - [[74-Z speeder bike]] - [[Starship]]   - [[Gunship]]     - [[ST-70 M-111 Razor Crest series\|ST-70 class Razor Crest M-111]]       - *[[Razor Crest]]*   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[Outland TIE fighter]]         - [[Gideon's Outland TIE fighter]] - [[T-16 skyhopper]] (Mentioned only) |
 | --- |
 
 Weapons and technology
@@ -266,7 +266,7 @@ Miscellanea
 [^Chap8-5]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "**Chapter 8: Redemption**"
 [^Art-of-Mando-6]: [[The Art of Star Wars - The Mandalorian (Season One)|*The Art of Star Wars: The Mandalorian* Season One]]
 [^Disney-Gallery-Connections-7]: ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Disney Gallery - The Mandalorian|Disney Gallery: The Mandalorian]]* — "[[Connections (Disney Gallery - The Mandalorian)|Connections]]"
-[^DavidWCollins-Tweet-8]: [[David W. Collins]] ([@DavidWCollins](https://twitter.com/DavidWCollins)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DavidWCollins/status/1197954752274788352)): "It's true! Was lucky enough to perform voices in all 8 episodes of the #Mandalorian , including Stormtroopers, Jawas, and other various voices" (screenshot)
+[^DavidWCollins-Tweet-8]: [[David W. Collins]] ([@DavidWCollins](https://twitter.com/DavidWCollins)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DavidWCollins/status/1197954752274788352)): "It's true! Was lucky enough to perform voices in all 8 episodes of the #Mandalorian , including Stormtroopers, Jawas, and other various voices" ([backup link](https://web.archive.org/web/20191122192326/https://twitter.com/DavidWCollins/status/1197954752274788352)) (screenshot)
 
 ## External links
 

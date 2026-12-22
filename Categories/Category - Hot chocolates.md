@@ -1,11 +1,19 @@
 ---
 title: "Category:Hot chocolates"
+aliases:
+  - "Category:Hot chocolates"
+source: "https://starwars.fandom.com/wiki/Category:Hot_chocolates"
+revision: 15627137
+archived: 2026-12-21
+categories:
+  - "[[Category - Beverages by type]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Hot chocolates
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:S%C4%B1cak_%C3%A7ikolatalar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Echo Stations"
+aliases:
+  - "Category:Echo Stations"
+source: "https://starwars.fandom.com/wiki/Category:Echo_Stations"
+revision: 9202435
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance to Restore the Republic military bases]]"
+  - "[[Category - Hoth locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Echo Stations
+[[Echo Station - Legends|Echo Stations]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

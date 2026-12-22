@@ -1,15 +1,27 @@
 ---
 title: "Category:Astronomical objects in the Mid Rim"
+aliases:
+  - "Category:Astronomical objects in the Mid Rim"
+source: "https://starwars.fandom.com/wiki/Category:Astronomical_objects_in_the_Mid_Rim"
+revision: 15538506
+archived: 2026-12-21
+categories:
+  - "[[Category - Astronomical objects by location]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for astronomical objects located in the [[Mid Rim Territories|Mid Rim]].
 
-# Astronomical objects in the Mid Rim
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%A3%E1%83%90_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9D%E1%83%91%E1%83%98%E1%83%94%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Orta_Halka_astronomik_objeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (228)
+## Pages in this category (238)
 
 - [[Abhean]]
 - [[Adalog]]
@@ -46,6 +58,15 @@ tags:
 - [[Bothsoliman]]
 - [[Brackna]]
 - [[Caphexdis]]
+- [[Category - Asteroid fields in the Mid Rim|Category:Asteroid fields in the Mid Rim]]
+- [[Category - Asteroids in the Mid Rim|Category:Asteroids in the Mid Rim]]
+- [[Category - Moons in the Mid Rim|Category:Moons in the Mid Rim]]
+- [[Category - Nebulae in the Mid Rim|Category:Nebulae in the Mid Rim]]
+- [[Category - Planetoids in the Mid Rim|Category:Planetoids in the Mid Rim]]
+- [[Category - Planets in the Mid Rim|Category:Planets in the Mid Rim]]
+- [[Category - Star clusters in the Mid Rim|Category:Star clusters in the Mid Rim]]
+- [[Category - Star systems in the Mid Rim|Category:Star systems in the Mid Rim]]
+- [[Category - Stars in the Mid Rim|Category:Stars in the Mid Rim]]
 - [[Cedonne]]
 - [[Celes IV]]
 - [[Centares]]
@@ -192,6 +213,7 @@ tags:
 - [[Sabata]]
 - [[Sarq 22]]
 - [[Selenius VII]]
+- [[Serenity (planet)]]
 - [[Sev Tok]]
 - [[Sinded]]
 - [[Sinta IV]]

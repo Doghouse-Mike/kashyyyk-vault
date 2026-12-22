@@ -1,8 +1,8 @@
 ---
 title: "Dantooine base"
 source: "https://starwars.fandom.com/wiki/Dantooine_base"
-revision: 15811451
-archived: 2026-12-02
+revision: 15888563
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic military bases]]"
   - "[[Category - Canon articles]]"

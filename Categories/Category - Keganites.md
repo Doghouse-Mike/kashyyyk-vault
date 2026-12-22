@@ -1,11 +1,21 @@
 ---
 title: "Category:Keganites"
+aliases:
+  - "Category:Keganites"
+source: "https://starwars.fandom.com/wiki/Category:Keganites"
+revision: 13152057
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for people native to the planet [[Kegan - Legends|Kegan]].
 
-# Keganites
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Keganitas)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

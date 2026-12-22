@@ -1,11 +1,17 @@
 ---
 title: "Category:Coruscant Security Force divisions and units"
+aliases:
+  - "Category:Coruscant Security Force divisions and units"
+source: "https://starwars.fandom.com/wiki/Category:Coruscant_Security_Force_divisions_and_units"
+revision: 12004855
+archived: 2026-12-21
+categories:
+  - "[[Category - Coruscant Security Force]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Coruscant Security Force divisions and units
+This category is for all divisions and units of the [[Coruscant Security Force - Legends|Coruscant Security Force]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

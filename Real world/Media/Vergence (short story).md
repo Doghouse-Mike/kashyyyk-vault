@@ -3,8 +3,8 @@ title: "Vergence (short story)"
 aliases:
   - "Vergence (short)"
 source: "https://starwars.fandom.com/wiki/Vergence_(short_story)"
-revision: 15739476
-archived: 2026-12-03
+revision: 15896354
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -105,5 +105,5 @@ Miscellanea
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Vergence_(nouvelle%29)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%94%E1%83%A0%E1%83%92%E1%83%94%E1%83%9C%E1%83%AA%E1%83%98%E1%83%90_(%E1%83%9B%E1%83%9D%E1%83%97%E1%83%AE%E1%83%A0%E1%83%9D%E1%83%91%E1%83%90%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AB%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%A7%E1%83%90%E1%83%A0%E1%83%9D_(%E1%83%9B%E1%83%9D%E1%83%97%E1%83%AE%E1%83%A0%E1%83%9D%E1%83%91%E1%83%90%29)
 - [polski](https://www.ossus.pl/biblioteka/Vergence)

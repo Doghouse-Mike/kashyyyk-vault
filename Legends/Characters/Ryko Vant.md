@@ -1,8 +1,8 @@
 ---
 title: "Ryko Vant"
 source: "https://starwars.fandom.com/wiki/Ryko_Vant"
-revision: 14987415
-archived: 2026-12-03
+revision: 15890940
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -39,7 +39,7 @@ Vant fled in terror back to Jerne City on a [[Jetpack - Legends|jetpack]] as his
 
 ## Behind the scenes
 
-Ryko Vant first appeared in the [[Star Wars comic books|comic]] "[[Dark Knight's Devilry]]," which was written by [[Steve Moore]], illustrated by [[Alan Davis]], and first published in the [[The Empire Strikes Back Monthly 153|*The Empire Strikes Back Monthly* 153]][^dkd-2] in [[January]] [[1982]].[^Epic-3]
+Ryko Vant first appeared in the [[Star Wars comic books|comic]] "[[Dark Knight's Devilry]]," which was written by [[Steve Moore]], illustrated by [[Alan Davis]], and first published in [[The Empire Strikes Back Monthly 153|*The Empire Strikes Back Monthly* 153]][^dkd-2] in [[January]] [[1982]].[^Epic-3]
 
 ## Appearances
 

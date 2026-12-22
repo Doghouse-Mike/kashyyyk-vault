@@ -7,8 +7,8 @@ aliases:
   - "Breha of Alderaan"
   - "Queen Breha"
 source: "https://starwars.fandom.com/wiki/Breha_Organa/Legends"
-revision: 15866948
-archived: 2026-12-02
+revision: 15899200
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaanians]]"
   - "[[Category - Females]]"
@@ -303,7 +303,7 @@ A reference to Breha was made in episode 1.6 of [*Clerks: The Animated Series*](
 [^FF67-56]: [[The Official Star Wars Fact File 67|*The Official Star Wars Fact File* 67]] ORG 1-2: Bail Organa
 [^CSWE-57]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 111 ("Royal House of Alderaan")
 [^FBZahn-58]: [[Timothy Zahn]] ([@starwarsbooks](https://www.facebook.com/starwarsbooks)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([post](https://www.facebook.com/starwarsbooks/posts/10151371293428713?comment_id=25439165&offset=50&total_comments=88) on [[January 23]], [[2013]]): "I've always thought that Breha had a fair amount to do with Leia's upbringing." (content obsolete and backup link not available)
-[^Blog-59]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/QuentinGeorge/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/QuentinGeorge/3) is defunct)
+[^Blog-59]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/quentingeorge/3) — [[Darth NTM]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/quentingeorge/3) is defunct)
 [^60]: "The Last Episode Ever." [*Clerks: The Animated Series*](https://en.wikipedia.org/wiki/Clerks:_The_Animated_Series), [Steve Loter](https://en.wikipedia.org/wiki/Steve_Loter), [View Askew Productions](https://en.wikipedia.org/wiki/View_Askew_Productions), [[2002]].
 [^SWI90-61]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Refresher Reading]]" — [[Star Wars Insider 90|*Star Wars Insider* 90]]
 [^Dates-62]: In the novel *[[The Clone Wars - Wild Space|The Clone Wars: Wild Space]]*, Mazicia Organa was said to have been active sixteen [[Standard year - Legends|years]] before the time of narration. According to *[[The Essential Reader's Companion]]*, the events of that novel took place in [[22 BBY - Legends|22 BBY]]. |

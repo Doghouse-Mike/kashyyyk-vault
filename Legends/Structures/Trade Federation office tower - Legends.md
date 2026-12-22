@@ -4,8 +4,8 @@ aliases:
   - "Trade Federation office tower/Legends"
   - "Trade Federation Office Tower"
 source: "https://starwars.fandom.com/wiki/Trade_Federation_office_tower/Legends"
-revision: 15634915
-archived: 2026-12-03
+revision: 15897277
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscant commercial buildings]]"
   - "[[Category - Legends articles]]"
@@ -34,6 +34,7 @@ An **office tower** on [[Coruscant - Legends|Coruscant]] was owned by the [[Trad
 
 ## Appearances
 
+- *[[Jango Fett - Bounty Hunter|Jango Fett: Bounty Hunter]]*
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 - [[Star Wars - Episode II Attack of the Clones (novelization)|*Star Wars*: Episode II *Attack of the Clones* novelization]] (and [[Star Wars - Episode II Attack of the Clones (unabridged audiobook)|unabridged audiobook]])
 
@@ -42,6 +43,9 @@ An **office tower** on [[Coruscant - Legends|Coruscant]] was owned by the [[Trad
 - [Episode II Select Archive](https://web.archive.org/web/20040606221357/https://www.starwars.com/episode-ii/select) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/select) is defunct) (Picture only)
 - *[[Star Wars Trading Card Game]]* — *[[Attack of the Clones (TCG)|Attack of the Clones]]* Card: [Dark Rendezvous](https://swtcg.com/Content/Images/Cards/AOTC/Dark_Rendezvous.webp?v=2)  ([backup link](https://web.archive.org/web/20201017152358/https://swtcg.com/Content/Images/Cards/AOTC/Dark_Rendezvous.webp?v=2))
 - *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Designing the Galaxy - Gavin Bocquet on the Star Wars Prequels|Designing the Galaxy: Gavin Bocquet on the *Star Wars* Prequels]]" — [[Star Wars Insider 69|*Star Wars Insider* 69]] (Picture only)
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 
 ## Notes and references

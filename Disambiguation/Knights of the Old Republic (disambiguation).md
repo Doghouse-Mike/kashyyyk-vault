@@ -1,11 +1,12 @@
 ---
 title: "Knights of the Old Republic (disambiguation)"
 aliases:
+  - "KOTOR"
   - "Knights of the Old Republic"
   - "Knights of the old republic"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_(disambiguation)"
-revision: 15750493
-archived: 2026-12-02
+revision: 15894075
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -30,7 +31,7 @@ tags:
 ## Video Games
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* - A [[Star Wars video games|video game]] set in [[3956 BBY]], developed by [[BioWare]].
-  - *[[Star Wars - Knights of the Old Republic – Remake|Star Wars: Knights of the Old Republic – Remake]]* - A video game remake, developed by [[Aspyr Media]] and [[Saber Interactive]].
+  - *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]* - A video game remake, developed by [[Aspyr Media]] and [[Saber Interactive]].
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* - A video game set in [[3951 BBY]], developed by [[Obsidian Entertainment]].
 - *[[Star Wars - Knights of the Old Republic 3|Star Wars: Knights of the Old Republic 3]]* - A canceled video game
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* - A [[Star Wars video games#Massively multiplayer online role-playing game|MMORPG]] set in [[3643 BBY]], developed by [[BioWare]].

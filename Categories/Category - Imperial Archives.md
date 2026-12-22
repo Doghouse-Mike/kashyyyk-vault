@@ -1,11 +1,18 @@
 ---
 title: "Category:Imperial Archives"
+aliases:
+  - "Category:Imperial Archives"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Archives"
+revision: 13653042
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Empire]]"
+  - "[[Category - Military reports and documents]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Archives
+For articles relating to the [[Imperial Archives]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

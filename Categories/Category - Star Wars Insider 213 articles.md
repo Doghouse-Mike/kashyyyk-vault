@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Insider 213 articles"
+aliases:
+  - "Category:Star Wars Insider 213 articles"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_213_articles"
+revision: 11894536
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider articles by issue]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Insider 213 articles
+For articles from [[Star Wars Insider 213|*Star Wars Insider* 213]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

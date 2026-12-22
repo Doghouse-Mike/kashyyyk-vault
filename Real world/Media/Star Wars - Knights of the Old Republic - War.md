@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Knights of the Old Republic: War"
   - "Star Wars: Knights of the Old Republic—War"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic:_War"
-revision: 15884414
-archived: 2026-12-03
+revision: 15893684
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Horse Comics comic miniseries]]"
   - "[[Category - Legends comic miniseries]]"
@@ -72,7 +72,7 @@ tags:
 
 ## Notes and references
 
-[^farawaypress-1]: [Zayne Carrick returns in Knights of the Old Republic – War!](https://www.farawaypress.com/blog/2011/10/13/zayne-carrick-returns-in-knights-of-old) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200919195848/https://www.farawaypress.com/blog/2011/10/13/zayne-carrick-returns-in-knights-of-old))
+[^farawaypress-1]: [Zayne Carrick returns in Knights of the Old Republic – War!](https://www.farawaypress.com/blog/2011/10/13/zayne-carrick-returns-in-knights-of-old) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200919195848/https://www.farawaypress.com/blog/2011/10/13/zayne-carrick-returns-in-knights-of-old))
 [^DarkHorse1-2]: [Star Wars: Knights of the Old Republic - War #1 (Benjamin Carré regular cover)](https://www.darkhorse.com/Comics/18-909/Star-Wars-Knights-of-the-Old-Republic-War-1-Benjamin-Carr-regular-cover) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20221225211017/https://www.darkhorse.com/Comics/18-909/Star-Wars-Knights-of-the-Old-Republic-War-1-Benjamin-Carr-regular-cover))
 [^Marvel-3]: [Star Wars: Knights of the Old Republic - War (2012) #5](https://www.marvel.com/comics/issue/54374/star_wars_knights_of_the_old_republic_-_war_2012_5) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220706172601/https://www.marvel.com/comics/issue/54374/star_wars_knights_of_the_old_republic_-_war_2012_5))
 [^Intro-4]: The date of this story is established internally in relation to the [[Battle of Yavin - Legends|Battle of Yavin]], which *[[The New Essential Chronology]]* dates to [[0 BBY - Legends|0 BBY]].
@@ -81,7 +81,7 @@ tags:
 
 ## External links
 
-- [Zayne Carrick returns in Knights of the Old Republic – War!](https://www.farawaypress.com/blog/2011/10/13/zayne-carrick-returns-in-knights-of-old) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200919195848/https://www.farawaypress.com/blog/2011/10/13/zayne-carrick-returns-in-knights-of-old))
+- [Zayne Carrick returns in Knights of the Old Republic – War!](https://www.farawaypress.com/blog/2011/10/13/zayne-carrick-returns-in-knights-of-old) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200919195848/https://www.farawaypress.com/blog/2011/10/13/zayne-carrick-returns-in-knights-of-old))
 
 In other languages
 
@@ -90,4 +90,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Rycerze_Starej_Republiki:_Wojna)
 
 - Related categories:
-- Star Wars: Knights of the Old Republic: War issues
+- [[Category - Star Wars - Knights of the Old Republic - War issues|Star Wars: Knights of the Old Republic: War issues]]

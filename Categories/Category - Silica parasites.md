@@ -1,11 +1,17 @@
 ---
 title: "Category:Silica parasites"
+aliases:
+  - "Category:Silica parasites"
+source: "https://starwars.fandom.com/wiki/Category:Silica_parasites"
+revision: 13153611
+archived: 2026-12-22
+categories:
+  - "[[Category - Silicavorous creatures]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Silica parasites
+[[Silica parasite - Legends|Silica parasites]]. As with all creature categories, please only add **species**, not individual creatures.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

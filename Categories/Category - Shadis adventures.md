@@ -1,11 +1,17 @@
 ---
 title: "Category:Shadis adventures"
+aliases:
+  - "Category:Shadis adventures"
+source: "https://starwars.fandom.com/wiki/Category:Shadis_adventures"
+revision: 13970770
+archived: 2026-12-22
+categories:
+  - "[[Category - Shadis]]"
+  - "[[Category - Unlicensed roleplaying game adventures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shadis adventures
+This category is for [[Roleplaying game|roleplaying]] adventures published in *[[SHADIS Magazine|Shadis]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Akiva thief pants"
 source: "https://starwars.fandom.com/wiki/Akiva_thief_pants"
-revision: 15799078
-archived: 2026-12-02
+revision: 15887694
+archived: 2026-12-21
 categories:
   - "[[Category - Apparel of Akiva]]"
   - "[[Category - Canon articles]]"

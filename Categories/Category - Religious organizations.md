@@ -1,15 +1,26 @@
 ---
 title: "Category:Religious organizations"
+aliases:
+  - "Category:Religious organizations"
+source: "https://starwars.fandom.com/wiki/Category:Religious_organizations"
+revision: 13570066
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by type]]"
+  - "[[Category - Religions]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Religious organizations
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Organisations_religieuses)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98%E1%83%92%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dini_organizasyonlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (178)
+## Pages in this category (187)
 
 - [[Acolytes of Dread Rur]]
 - [[Afarathu]]
@@ -28,6 +39,15 @@ tags:
 - [[Brotherhood of Cognizance - Legends|Brotherhood of Cognizance/Legends]]
 - [[Brotherhood of the Obscene Martyr]]
 - [[Caretakers]]
+- [[Category - Anchorite sect|Category:Anchorite sect]]
+- [[Category - B'omarr Order|Category:B'omarr Order]]
+- [[Category - Children of the Empty Sun|Category:Children of the Empty Sun]]
+- [[Category - Force-based organizations|Category:Force-based organizations]]
+- [[Category - Narkis Anchorites|Category:Narkis Anchorites]]
+- [[Category - Opaline Creed|Category:Opaline Creed]]
+- [[Category - Peacekeepers|Category:Peacekeepers]]
+- [[Category - Pilgrims|Category:Pilgrims]]
+- [[Category - Pius Dea|Category:Pius Dea]]
 - [[Central Isopter]]
 - [[Chalactan Adepts]]
 - [[Chalactan Adepts - Legends|Chalactan Adepts/Legends]]

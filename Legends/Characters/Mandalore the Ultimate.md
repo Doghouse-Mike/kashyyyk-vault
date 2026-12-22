@@ -5,8 +5,8 @@ aliases:
   - "Mandalore the ultimate"
   - "Old Rustface"
 source: "https://starwars.fandom.com/wiki/Mandalore_the_Ultimate"
-revision: 15847940
-archived: 2026-12-02
+revision: 15893469
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
@@ -263,7 +263,7 @@ In the *Knights of the Old Republic Campaign Guide*, there is an illustration de
 [^TORC-16]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Geroya Be Haran"
 [^The-Bounty-Hunter-Code-From-the-Files-of-Boba-Fett-17]: *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
 [^EGtW-18]: *[[The Essential Guide to Warfare]]*
-[^JJM-KOTOR-15-page-19]: [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
+[^JJM-KOTOR-15-page-19]: [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
 
 In other languages
 

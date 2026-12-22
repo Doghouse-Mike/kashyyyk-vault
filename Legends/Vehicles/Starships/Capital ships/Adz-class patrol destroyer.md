@@ -4,8 +4,8 @@ aliases:
   - "Adz-class Patrol Destroyer"
   - "Adz-class destroyer"
 source: "https://starwars.fandom.com/wiki/Adz-class_patrol_destroyer"
-revision: 15630831
-archived: 2026-12-02
+revision: 15905039
+archived: 2026-12-21
 categories:
   - "[[Category - Destroyer classes]]"
   - "[[Category - Kuat Drive Yards products]]"
@@ -85,15 +85,19 @@ The ***Adz*-class patrol destroyer** was a type of small [[Capital ship - Legend
 
 ## Characteristics
 
-The *Adz* was armed with six weapons batteries, all carried in turrets: three class-D quad laser cannon and three class-B dual ion cannon, plus a flight of six [[TIE - ln space superiority starfighter - Legends|TIE fighters]]. Among its sensors was a [[Soliton antenna|soliton antenna]], which enabled it to track ships in [[Hyperspace - Legends|hyperspace]].
+Built for extended patrol missions, the *Adz* was a tall, angular vessel with a narrow, flat-sided [[Hull - Legends|hull]]. Sponsons on either flank held its main [[Engine - Legends|engines]] and [[Sensor - Legends|sensor]] gear, while the bow formed a steep wedge that rose into a high superstructure for the [[Soliton antenna|soliton antenna]] and their cooling equipment. It ranked among the smaller capital ships of the [[Imperial Navy - Legends|Imperial Navy]].[^FDCR-3]
 
-It was designed with the most recent advances in [[Slave circuit|slave circuitry]] so as to require as small a crew complement as possible. The minimum crew required to operate the ship was just twelve, but it usually carried six additional deck crew, six TIE pilots, eight soldiers, and twelve gunners to man the weapons. Automation allowed just two gunners to operate each battery of weapons, which in turn allowed them to concentrate fire on targets with much more precision. This reduced the number of personnel needed for patrol duty, as well as the cost of training new recruits.
+The *Adz* was armed with six weapons batteries, all carried in [[Turret - Legends|turrets]]: three class-D quad laser cannon and three class-B dual ion cannon, plus a flight of six [[TIE - ln space superiority starfighter - Legends|TIE fighters]]. Among its sensors was a soliton antenna, which enabled it to track ships in [[Hyperspace - Legends|hyperspace]], but this temperamental system needed constant upkeep, was prone to brownouts, spoofing and interference, and drew a great deal of power.[^FDCR-3]
 
-In sublight travel, an *Adz*-class ship would reach a velocity of around one million kilometers per hour after several hours of flank-speed acceleration, and it required less than ten minutes to decelerate down to station-keeping speed. While this performance was sufficient to catch many civilian vessels, it was not fast enough to overtake the [[Lady Luck - Legends|*Lady Luck*]], [[Lando Calrissian - Legends|Lando Calrissian's]] high-performance space yacht. For longer-distance travel, the *Adz* was equipped with a Class Two Hyperdrive.
+It was designed with the most recent advances in [[Slave circuit|slave circuitry]] so as to require as small a crew complement as possible. The minimum crew required to operate the ship was just twelve, but it usually carried six additional deck crew, six [[TIE pilot - Legends|TIE pilots]], eight [[Soldier - Legends|soldiers]], and twelve [[Gunner - Legends|gunners]] to man the weapons. Automation allowed just two gunners to operate each battery of weapons, which in turn allowed them to concentrate fire on targets with much more precision. This reduced the number of personnel needed for patrol duty, as well as the cost of training new recruits.
+
+In sublight travel, an *Adz*-class ship would reach a velocity of around one million [[Kilometer - Legends|kilometers]] per [[Standard hour - Legends|hour]] after several hours of flank-speed acceleration, and it required less than ten [[Standard minute - Legends|minutes]] to decelerate down to station-keeping speed. While this performance was sufficient to catch many civilian vessels, it was not fast enough to overtake the [[Lady Luck - Legends|*Lady Luck*]], [[Lando Calrissian - Legends|Lando Calrissian's]] high-performance space [[Yacht - Legends|yacht]]. For longer-distance travel, the *Adz* was equipped with a Class Two [[Hyperdrive - Legends|hyperdrive]].
 
 ## History
 
-The *Adz*-class design was relatively new at the time of the [[Black Fleet Crisis]], and used primarily by the [[Imperial Navy - Legends|Imperial Navy]] forces in the [[Deep Core - Legends|Deep Core]], such as the [[Grand Imperial Navy]] of [[Warlord - Legends|Warlord]] [[Foga Brill - Legends|Foga Brill]], defending the [[Fortress world - Legends|fortress world]] of [[Prakith - Legends|Prakith]].
+The *Adz*-class design was relatively new at the time of the [[Black Fleet Crisis]], and used primarily by the Imperial Navy forces in the [[Deep Core - Legends|Deep Core]], such as the [[Grand Imperial Navy]] of [[Warlord - Legends|Warlord]] [[Foga Brill - Legends|Foga Brill]], defending the [[Fortress world - Legends|fortress world]] of [[Prakith - Legends|Prakith]].
+
+Despite its flaws, a number of *Adz*-class destroyers were already on patrol in remote regions of the [[Outer Rim Territories - Legends|Outer Rim]].[^FDCR-3]
 
 ## Behind the scenes
 
@@ -117,6 +121,7 @@ In *[[Tyrant's Test]]*, the maximum speed of the *Adz*-class design is said to b
 
 [^FaD-RGB-1]: [[Star Wars - Force and Destiny Beta|*Star Wars: Force and Destiny* Beta]]
 [^CTD90-2]: *[[Cracken's Threat Dossier]]*
+[^FDCR-3]: [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
 
 In other languages
 
@@ -125,4 +130,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Destr%C3%B3ier_de_patrulha_classe_Adz)
 
 - Related categories:
-- Adz-class patrol destroyers
+- [[Category - Adz-class patrol destroyers|Adz-class patrol destroyers]]

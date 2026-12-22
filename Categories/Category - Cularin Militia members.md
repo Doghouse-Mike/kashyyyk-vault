@@ -1,11 +1,17 @@
 ---
 title: "Category:Cularin Militia members"
+aliases:
+  - "Category:Cularin Militia members"
+source: "https://starwars.fandom.com/wiki/Category:Cularin_Militia_members"
+revision: 7677742
+archived: 2026-12-21
+categories:
+  - "[[Category - Military personnel]]"
+  - "[[Category - Resistance fighters]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cularin Militia members
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

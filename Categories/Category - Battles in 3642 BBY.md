@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 3642 BBY"
+aliases:
+  - "Category:Battles in 3642 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_3642_BBY"
+revision: 13925265
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 3642 BBY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 3642 BBY
+Battles in 3642 BBY‏‎
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

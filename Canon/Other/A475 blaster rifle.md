@@ -1,8 +1,8 @@
 ---
 title: "A475 blaster rifle"
 source: "https://starwars.fandom.com/wiki/A475_blaster_rifle"
-revision: 12821785
-archived: 2026-12-02
+revision: 15889243
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster rifles]]"
   - "[[Category - Canon articles]]"
@@ -20,3 +20,7 @@ The **A475 blaster rifle** was a type of automatic [[Blaster rifle|blaster rifle
 ## Notes and references
 
 [^TALES-1]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/A475%E3%83%96%E3%83%A9%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%95%E3%83%AB)

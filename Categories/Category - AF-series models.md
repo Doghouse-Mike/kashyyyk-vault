@@ -1,11 +1,16 @@
 ---
 title: "Category:AF-series models"
+aliases:
+  - "Category:AF-series models"
+source: "https://starwars.fandom.com/wiki/Category:AF-series_models"
+revision: 15690493
+archived: 2026-12-21
+categories:
+  - "[[Category - Z-95 Headhunter models]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# AF-series models
+This category is for [[AF-series]] models.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

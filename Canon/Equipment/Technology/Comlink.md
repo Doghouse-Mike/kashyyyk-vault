@@ -4,8 +4,8 @@ aliases:
   - "Comlinks"
   - "Communicator"
 source: "https://starwars.fandom.com/wiki/Comlink"
-revision: 15884980
-archived: 2026-12-02
+revision: 15897119
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Communications]]"
@@ -68,6 +68,9 @@ During the [[Cold War|conflict]] between the [[First Order]] and the [[Resistanc
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[Night Patrol!]]" — [[LEGO Star Wars 141|*LEGO Star Wars* 141]]
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Hiding in the Dark]]" — [[LEGO Star Wars 142|*LEGO Star Wars* 142]]
 
 ## Sources
 
@@ -97,4 +100,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B3%E3%83%A0%E3%83%AA%E3%83%B3%E3%82%AF)
 
 - Related categories:
-- Comlinks
+- [[Category - Comlinks|Comlinks]]

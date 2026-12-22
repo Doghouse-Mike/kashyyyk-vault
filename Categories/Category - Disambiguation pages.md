@@ -1,15 +1,34 @@
 ---
 title: "Category:Disambiguation pages"
+aliases:
+  - "Category:Disambiguation pages"
+source: "https://starwars.fandom.com/wiki/Category:Disambiguation_pages"
+revision: 13665651
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for disambiguation pages.
 
-# Disambiguation pages
+To place an article in this category, please use the template {{Disambig}}.
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Begriffskl%C3%A4rungsseiten)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:P%C3%A1ginas_de_desambiguaci%C3%B3n)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Homonymie)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%A0%E1%83%90%E1%83%95%E1%83%90%E1%83%9A%E1%83%9B%E1%83%9C%E1%83%98%E1%83%A8%E1%83%95%E1%83%9C%E1%83%94%E1%83%9A%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1_%E1%83%92%E1%83%95%E1%83%94%E1%83%A0%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E6%9B%96%E6%98%A7%E3%81%95%E5%9B%9E%E9%81%BF)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Strony_ujednoznaczniaj%C4%85ce)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:P%C3%A1ginas_de_desambigua%C3%A7%C3%A3o)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Belirsizlik_sayfalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (5,492)
+## Pages in this category (5,499)
 
 - [['The Loop' (disambiguation)|"The Loop" (disambiguation)]]
 - [[1138 (disambiguation)]]
@@ -42,6 +61,7 @@ tags:
 - [[Abolisher (disambiguation)]]
 - [[Abregado (disambiguation)]]
 - [[Abrion (disambiguation)]]
+- [[Abron (disambiguation)]]
 - [[Abyss (disambiguation)]]
 - [[Academy (disambiguation)]]
 - [[Acclamator (disambiguation)]]
@@ -205,6 +225,7 @@ tags:
 - [[Argon (disambiguation)]]
 - [[Argus (disambiguation)]]
 - [[Arhul (disambiguation)]]
+- [[Aries (disambiguation)]]
 - [[Arik (disambiguation)]]
 - [[Aril (disambiguation)]]
 - [[Aris (disambiguation)]]
@@ -798,6 +819,7 @@ tags:
 - [[Castle (disambiguation)]]
 - [[Cat (disambiguation)]]
 - [[Cataclysm (disambiguation)]]
+- [[Catacombs (disambiguation)]]
 - [[Cathar (disambiguation)]]
 - [[Cathedral (disambiguation)]]
 - [[Cather (disambiguation)]]
@@ -1008,8 +1030,5 @@ tags:
 - [[Corvax (disambiguation)]]
 - [[Corvis (disambiguation)]]
 - [[Corvus (disambiguation)]]
-- [[Corwin (disambiguation)]]
-- [[Cosmo (disambiguation)]]
-- [[Council (disambiguation)]]
 
-*…and 4,492 more — see this note's backlinks.*
+*…and 4,499 more — see this note's backlinks.*

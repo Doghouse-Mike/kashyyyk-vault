@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of the Moon of Staggec"
+aliases:
+  - "Category:Battles of the Moon of Staggec"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Moon_of_Staggec"
+revision: 15431618
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Bajic sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Moon of Staggec
+Battles, missions, conflicts, etc. on or around the [[Moon of Staggec]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

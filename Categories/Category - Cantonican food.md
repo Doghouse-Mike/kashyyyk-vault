@@ -1,11 +1,17 @@
 ---
 title: "Category:Cantonican food"
+aliases:
+  - "Category:Cantonican food"
+source: "https://starwars.fandom.com/wiki/Category:Cantonican_food"
+revision: 10844444
+archived: 2026-12-21
+categories:
+  - "[[Category - Food by culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cantonican food
+[[Foodstuff|Foods]] found on [[Cantonica]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

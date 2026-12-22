@@ -3,13 +3,12 @@ title: "Luca Bertelé"
 aliases:
   - "Luca Bertelè"
 source: "https://starwars.fandom.com/wiki/Luca_Bertelé"
-revision: 15836636
-archived: 2026-12-02
+revision: 15903774
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book inkers]]"
   - "[[Category - Comic book pencillers]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
 kind: "People"
 tags:
   - fandom/starwars

@@ -1,15 +1,26 @@
 ---
 title: "Category:Compounds"
+aliases:
+  - "Category:Compounds"
+source: "https://starwars.fandom.com/wiki/Category:Compounds"
+revision: 12348188
+archived: 2026-12-21
+categories:
+  - "[[Category - Substances]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for naturally occurring compounds.
 
-# Compounds
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%94%E1%83%A0%E1%83%97%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bile%C5%9Fimler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (149)
+## Pages in this category (152)
 
 - [[Agrinium]]
 - [[Airseal gel]]
@@ -41,6 +52,10 @@ tags:
 - [[Carbonite]]
 - [[Carbonite - Legends|Carbonite/Legends]]
 - [[Carvanium]]
+- [[Category - Chemicals|Category:Chemicals]]
+- [[Category - Drugs and medicine|Category:Drugs and medicine]]
+- [[Category - Perfumes|Category:Perfumes]]
+- [[Category - Steels|Category:Steels]]
 - [[Cellulose]]
 - [[Cement]]
 - [[Cement - Legends|Cement/Legends]]
@@ -154,7 +169,6 @@ tags:
 - [[Synthskin]]
 - [[Synthskin - Legends|Synthskin/Legends]]
 - [[Trauger gas]]
-- [[Tzeotine]]
 - [[Umbaran glass]]
 - [[VACX]]
 - [[Vintrium hydride]]

@@ -4,8 +4,8 @@ aliases:
   - "The Covert"
   - "Unidentified planet (Mandalorian covert)"
 source: "https://starwars.fandom.com/wiki/Armorer's_planet"
-revision: 15786688
-archived: 2026-12-02
+revision: 15886762
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Desert planets]]"
@@ -52,14 +52,16 @@ tags:
 > | Suns | At least 1[^Chapter-20-2] |
 > | Moons | At least 2[^Chapter-20-2] |
 > | **Physical information** | |
-> | Terrain | • Rocky,[^OSWM-3] sandy[^Chapter-17-4]<br>• [[Lake\|Lakes]][^Chapter-17-4]<br>• [[Mountain\|Mountains]][^Chapter-20-2] |
+> | Terrain | • Rocky,[^OSWM-3] sandy[^Chapter-17-4]<br>• [[Lake (disambiguation)\|Lakes]][^Chapter-17-4]<br>• [[Mountain\|Mountains]][^Chapter-20-2] |
 > | Points of interest | • [[Mandalorian secret covert]][^Chapter-17-4]<br>• A canyon raptor nest[^Chapter-20-2] |
 > | Fauna | • [[Giant turtle gator]][^Chapter-17-4]<br>• [[Canyon raptor]][^Chapter-20-2]<br>• [[Stone crab]][^Chapter-20-2] |
 > | **Societal information** | |
 > | Other species | • [[Human\|Humans]][^Chapter-17-4]<br>• [[Yoda's species]][^Chapter-20-2] |
 > | Affiliation | [[Children of the Watch]][^Chapter-17-4] |
 
-The otherwise nameless [[Planet|planet]] identified only by a catalogue number in the Imperial registry and known to the [[Children of the Watch]] as[^MVG-1] "**Armorer's planet**"[^CGttSWG-5] or as the latest ***Vheh'yaim***— a [[Mando'a]] [[Vheh'yaim|word]] denoting a temporary hut—, was an uncharted[^MVG-1] and unknown planet[^Graphic-Novel-6] in the [[Outer Rim Territories]][^MVG-1] that hosted a [[Mandalorian secret covert|Mandalorian covert]][^Chapter-17-4] in [[9 ABY]].[^Date-7] The planet was discovered by a [[Scout|scout]] from the Children of the Watch.[^MVG-1] When the [[Mandalorian]] [[Din Djarin]] saved the [[Children of the Watch]] [[Covert|covert]] using his [[Din Djarin's N-1 starfighter|N-1 starfighter]] while [[Paz Vizsla]]'s son, [[Ragnar Vizsla|Ragnar]][^Chapter-20-2] took the [[Mandalorian Creed]];[^Chapter-17-4] Djarin and fellow Mandalorian [[Bo-Katan Kryze]] traveled to the planet after Kryze's [[Kryze Fortress|castle]] on [[Kalevala]] was destroyed by the [[Imperial Remnant]] after they left [[Mandalore]].[^Chapter-19-8] When Ragnar was taken by a [[Canyon raptor|canyon raptor]] on the planet, he was rescued by Djarin, Kryze, Vizsla, and the [[Shriek-hawk Training team]].[^Chapter-20-2]
+The otherwise nameless [[Planet|planet]] identified only by a catalogue number in the Imperial registry was known to the [[Children of the Watch]] as[^MVG-1] "**Armorer's planet**".[^CGttSWG-5] It was the latest ***Vheh'yaim***— a [[Mando'a]] [[Vheh'yaim|word]] denoting a temporary hut. It was an uncharted[^MVG-1] and unknown planet[^Graphic-Novel-6] in the [[Outer Rim Territories]][^MVG-1] that hosted a [[Mandalorian secret covert|Mandalorian covert]][^Chapter-17-4] in [[9 ABY]].[^Date-7] The planet was discovered by a [[Scout|scout]] from the Children of the Watch.[^MVG-1]
+
+When the [[Mandalorian]] [[Din Djarin]] saved the [[Children of the Watch]] [[Covert|covert]] using his [[Din Djarin's N-1 starfighter|N-1 starfighter]] while [[Paz Vizsla]]'s son, [[Ragnar Vizsla|Ragnar]][^Chapter-20-2] took the [[Mandalorian Creed]];[^Chapter-17-4] Djarin and fellow Mandalorian [[Bo-Katan Kryze]] traveled to the planet after Kryze's [[Kryze Fortress|castle]] on [[Kalevala]] was destroyed by the [[Imperial Remnant]] after they left [[Mandalore]].[^Chapter-19-8] When Ragnar was taken by a [[Canyon raptor|canyon raptor]] on the planet, he was rescued by Djarin, Kryze, Vizsla, and the [[Shriek-hawk Training team]].[^Chapter-20-2]
 
 ## Behind the scenes
 

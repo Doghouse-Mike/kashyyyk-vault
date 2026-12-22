@@ -14,8 +14,8 @@ aliases:
   - "Sticks (nickname)"
   - "Sword of The Jedi"
 source: "https://starwars.fandom.com/wiki/Jaina_Solo_Fel"
-revision: 15805973
-archived: 2026-12-02
+revision: 15892333
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Darkmeld]]"
@@ -34,6 +34,7 @@ categories:
   - "[[Category - Pilots]]"
   - "[[Category - Rakehell Squadron personnel]]"
   - "[[Category - Rogue Leaders]]"
+  - "[[Category - Sharpshooters and snipers]]"
   - "[[Category - Skywalker family]]"
 homeworld:
   - "[[Coruscant - Legends]]"
@@ -1348,13 +1349,15 @@ The Jedi woman could augment her body in many ways, such as [[Magnify Senses|mak
 
 She was trained in the use of a Jedi [[Force healing - Legends|healing trance]], which she employed on the mission to Myrkr to help heal the [[Torture - Legends|torture]] she suffered during a brief period of Yuuzhan Vong captivity.[^Star-by-Star-9] During her tutelage under Kyp Durron, Solo learned how to erase and alter memories from her master, which she learned while in the Hapes Cluster.[^The-Apprentice-18] On one occasion, Solo joined minds with a comatose Tahiri Veila to help her unite her fragmented personality.[^Force-Heretic-III-Reunion-78]
 
-Solo was a skilled enough lightsaber combatant to personally slay Yuuzhan Vong Warmaster Tsavong Lah even with her legs pinioned[^Destiny-s-Way-19] and she stood her own against Supreme Overlord Shimrra's slayer bodyguards in the final battle of the Yuuzhan Vong war.[^The-Unifying-Force-80] While dueling her brother for the first time, he described her fighting style as conservative, brutal, ruthless, designed to deal damage without suffering any in return. Her considerable skill with a lightsaber was such that in 40 ABY, she was able to slay her twin brother[^Invincible-90] and in 43 ABY, she was able to defeat four Mandalorian warriors attacking the Jedi Temple.[^Backlash-92] Solo was comfortable fighting both in teams or by herself. In an example of the former, she and several other Jedi and their allies broke into a high-security Galactic Alliance prison in 43 ABY. They retrieved the two prisoners they had come for and escaped with minimal casualties on either side, as Solo had no difficulty in deflecting blaster fire from multiple assailants while lobbing stun grenades in return.[^Vortex-95] Considred to be the perfect Jedi swordswoman, while on Dromund Kaas, Solo fought and killed three Sith assailants from the Lost Tribe of the Sith without sustaining serious injury to herself. Due to their shared heritage as descendants of Anakin Skywalker, Solo and Luke Skywalker were able to coordinate their attacks with ease when fighting in [[Lightsaber combat - Legends|lightsaber combat]].[^Ascension-97] She later slew multiple Sith on Coruscant during the Lost Tribe of Sith resurgence, often despite severe injuries. In this battle, Luke Skywalker held her to be unmatched by anyone, even himself.[^Apocalypse-5]
+Solo was a skilled enough lightsaber combatant to personally slay Yuuzhan Vong Warmaster Tsavong Lah even with her legs pinioned[^Destiny-s-Way-19] and she stood her own against Supreme Overlord Shimrra's slayer bodyguards in the final battle of the Yuuzhan Vong war.[^The-Unifying-Force-80] Her approach with fighting was described as methodical and cool, utilizing minimum energy in a fight, holding back for the right moment to strike.[^Destiny-s-Way-19] While dueling her brother for the first time, he described her fighting style as conservative, brutal, ruthless, designed to deal damage without suffering any in return. Her considerable skill with a lightsaber was such that in 40 ABY, she was able to slay her twin brother[^Invincible-90] and in 43 ABY, she was able to defeat four Mandalorian warriors attacking the Jedi Temple.[^Backlash-92] Solo was comfortable fighting both in teams or by herself. In an example of the former, she and several other Jedi and their allies broke into a high-security Galactic Alliance prison in 43 ABY. They retrieved the two prisoners they had come for and escaped with minimal casualties on either side, as Solo had no difficulty in deflecting blaster fire from multiple assailants while lobbing stun grenades in return.[^Vortex-95] Considred to be the perfect Jedi swordswoman, while on Dromund Kaas, Solo fought and killed three Sith assailants from the Lost Tribe of the Sith without sustaining serious injury to herself. Due to their shared heritage as descendants of Anakin Skywalker, Solo and Luke Skywalker were able to coordinate their attacks with ease when fighting in [[Lightsaber combat - Legends|lightsaber combat]].[^Ascension-97] She later slew multiple Sith on Coruscant during the Lost Tribe of Sith resurgence, often despite severe injuries. In this battle, Luke Skywalker held her to be unmatched by anyone, even himself.[^Apocalypse-5]
 
 ![Jaina tends to the repairs of her ship.|180](https://static.wikia.nocookie.net/starwars/images/f/fb/JainaMechanic.jpg/revision/latest/scale-to-width-down/800)
 
 Jaina tends to the repairs of her ship.
 
 Also, during the Yuuzhan Vong War, she and her brothers were able to re-create the Jedi battle meld,[^Vector-Prime-57] focusing a unit of Jedi together into one cohesive group. This ability was vital to the mission to Myrkr[^Star-by-Star-9] and was also used in several other battles as the Solo twins taught other Jedi the ability.[^Enemy-Lines-I-Rebel-Dream-8][^The-Unifying-Force-80] Another Force technique which Solo had at her disposal was telekinesis.[^Destiny-s-Way-19] Solo could also use the Force to control her breathing[^Invincible-90] and clear toxins from her body[^Inferno-88] and was adept in the use of the [[Mind trick - Legends|mind trick]].[^Force-Heretic-II-Refugee-77] Jaina Solo used black Force lightning against the Yuuzhan Vong and soldiers of the Hapes Consortium, though Kyp Duron was more adept at this power and even could dispel her attacks by touching her or the lightning.[^Star-by-Star-9][^The-New-Jedi-Order-Dark-Journey-100]
+
+She was adept with a sniper rifle, during the Mission on Myrkr she used Joven Drark's longbow to kill several Yuuzhan Vong while trying to save Anakin, including headshots.[^Star-by-Star-9] Later during her first attempt against Caedus she used a rifle first against him and was able to shoot him in the shoulder while he was moving and fighting Mandalorians.[^Invincible-90]
 
 Solo also learned infiltration techniques, allowing her to evade pursuers on several occasions.[^Force-Heretic-II-Refugee-77][^Omen-93] Her use of deception during the Yuuzhan Vong War sowed considerable consternation into the ranks of the Yuuzhan Vong, such as when she employed gravitic beacons to cause Yuuzhan Vong ships to fire on each other.[^Dark-Journey-17] While imitating a Yuuzhan Vong goddess, Solo learned psychological warfare from Wraith Squadron and was able to employ it to good effect in order to direct Yuuzhan Vong war efforts; her capture was considered a strategic objective of the Yuuzhan Vong.[^Enemy-Lines-II-Rebel-Stand-56] She also learned to wipe memories during the Yuuzhan Vong War from Kyp Durron.[^The-Apprentice-18]
 

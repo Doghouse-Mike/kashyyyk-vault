@@ -1,11 +1,16 @@
 ---
 title: "Category:Zinbiddle"
+aliases:
+  - "Category:Zinbiddle"
+source: "https://starwars.fandom.com/wiki/Category:Zinbiddle"
+revision: 8914178
+archived: 2026-12-22
+categories:
+  - "[[Category - Card games]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zinbiddle
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

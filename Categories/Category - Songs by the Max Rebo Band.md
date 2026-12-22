@@ -1,11 +1,17 @@
 ---
 title: "Category:Songs by the Max Rebo Band"
+aliases:
+  - "Category:Songs by the Max Rebo Band"
+source: "https://starwars.fandom.com/wiki/Category:Songs_by_the_Max_Rebo_Band"
+revision: 6076590
+archived: 2026-12-22
+categories:
+  - "[[Category - Songs by artist]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Songs by the Max Rebo Band
+This category is for songs from the [[Max Rebo Band - Legends|Max Rebo Band]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

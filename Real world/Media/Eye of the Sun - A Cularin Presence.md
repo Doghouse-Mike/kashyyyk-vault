@@ -6,8 +6,8 @@ aliases:
   - "Cularin Presence"
   - "The Cularin Presence"
 source: "https://starwars.fandom.com/wiki/Eye_of_the_Sun:_A_Cularin_Presence"
-revision: 15240676
-archived: 2026-12-02
+revision: 15890653
+archived: 2026-12-21
 categories:
   - "[[Category - 2001 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -75,7 +75,7 @@ Droid models
 
 Locations
 
-| - [[Mid Rim - Legends\|Mid-Rim]]   - [[Cularin system - Legends\|Cularin system]]     - [[Almas]] (Mentioned only)       - [[Almas Academy]] (Mentioned only)     - [[Cularin - Legends\|Cularin]]       - [[Estauril River]] (First appearance)       - [[Gadrin and Hedrett]] (Mentioned only)         - [[Gadrin]]           - [[Metatheran Cartel operations office]]           - [[Vanster Enan's Sop House]]           - [[Unidentified laundry service\|Unnamed laundry service]]         - [[Hedrett]] (Mentioned only)       - [[Kiallquis Mountain Range\|Kiallquis]] (Mentioned only)       - [[Metatheran Cartel jungle base]]     - [[Cularin asteroid belt]] (Mentioned only)     - [[Morasil]]     - [[Termadus]]     - [[Uffel]] (Mentioned only) - [[The galaxy - Legends\|The galaxy]] - [[Sullust - Legends\|Sullust]] |
+| - [[Mid Rim - Legends\|Mid-Rim]]   - [[Cularin system - Legends\|Cularin system]]     - [[Almas]] (Mentioned only)       - [[Almas Academy]] (Mentioned only)     - [[Cularin - Legends\|Cularin]]       - [[Estauril River]] (First appearance)         - [[Gadrin]]           - [[Metatheran Cartel operations office]]           - [[Vanster Enan's Sop House]]           - [[Unidentified laundry service\|Unnamed laundry service]]         - [[Hedrett]] (Mentioned only)       - [[Kiallquis Mountain Range\|Kiallquis]] (Mentioned only)       - [[Metatheran Cartel jungle base]]     - [[Cularin asteroid belt]] (Mentioned only)     - [[Morasil]]     - [[Termadus]]     - [[Uffel]] (Mentioned only) - [[The galaxy - Legends\|The galaxy]] - [[Sullust - Legends\|Sullust]] |
 | --- |
 
 Organizations and titles

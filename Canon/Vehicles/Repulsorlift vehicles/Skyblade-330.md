@@ -3,8 +3,8 @@ title: "Skyblade-330"
 aliases:
   - "Caelii-Merced Skyblade-330"
 source: "https://starwars.fandom.com/wiki/Skyblade-330"
-revision: 15430865
-archived: 2026-12-03
+revision: 15899621
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Swoop models]]"
@@ -12,7 +12,7 @@ affiliation:
   - "[[Cloud-Riders]]"
 type: "Swoop bike"
 manufacturer:
-  - "[[Caelli-Merced]]"
+  - "[[Caelli-Merced Repulsorcraft]]"
 cost: "4,800 credits"
 length: "7.62 meters"
 crew: "1"
@@ -28,7 +28,7 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Manufacturer | [[Caelli-Merced]][^Choose-Your-Destiny-1] |
+> | Manufacturer | [[Caelli-Merced Repulsorcraft\|Caelli-Merced]][^Choose-Your-Destiny-1] |
 > | Type | [[Swoop]] bike[^Topps-2] |
 > | Cost | 4,800 [[Galactic Credit Standard\|credits]][^Starships-3] |
 > | **Technical specifications** | |
@@ -40,7 +40,7 @@ tags:
 > | **Usage** | |
 > | Affiliation | [[Cloud-Riders]][^Choose-Your-Destiny-1] |
 
-The **Skyblade-330** was a model of [[Swoop|swoop]] bike manufactured by [[Caelli-Merced]]. A modified Skyblade-330[^Topps-2] was notably used by [[Enfys Nest]].[^Solo-5] [[Rekias Nodo]] also possessed one such bike.[^Choose-Your-Destiny-1]
+The **Skyblade-330** was a model of [[Swoop|swoop]] bike manufactured by [[Caelli-Merced Repulsorcraft|Caelli-Merced]]. A modified Skyblade-330[^Topps-2] was notably used by [[Enfys Nest]].[^Solo-5] [[Rekias Nodo]] also possessed one such bike.[^Choose-Your-Destiny-1]
 
 ## Description
 
@@ -96,4 +96,5 @@ In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Skyblade-330)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%96%E1%83%94%E1%83%AA%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%97%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98-330)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%96%E3%83%AC%E3%83%BC%E3%83%89330)
 - [polski](https://www.ossus.pl/biblioteka/Skuter_Skyblade-330)

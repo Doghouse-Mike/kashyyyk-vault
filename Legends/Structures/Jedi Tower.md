@@ -4,8 +4,8 @@ aliases:
   - "Taris Academy"
   - "Tarisian Jedi Temple"
 source: "https://starwars.fandom.com/wiki/Jedi_Tower"
-revision: 15802138
-archived: 2026-12-02
+revision: 15893701
+archived: 2026-12-21
 categories:
   - "[[Category - Jedi academies]]"
   - "[[Category - Legends articles]]"
@@ -190,7 +190,7 @@ While writing Commencement, Miller sent rough schematics of the Tower to Ching d
 | [^pre3977bby-1]: The *[[Knights of the Old Republic Campaign Guide]]* briefly describes the teaching arrangements at the Tower "*in the years immediately before the Mandalorian Wars*." Year in the plural implies at least 2 years, and the start of the [[Mandalorian Wars]] is given to be [[3976 BBY]] in the Campaign Guide. Logic dictates that the Tower must have been constructed at least 2 years before this. Any year *prior to* [[3977 BBY]] would be at least 2 years before 3976 BBY, hence the date of construction is put as "–c. 3977 BBY".
 [^KotOR24-KoS3-2]: [[Knights of the Old Republic 24|*Knights of the Old Republic* 24]]
 [^KotOR23-KoS2-3]: [[Knights of the Old Republic 23|*Knights of the Old Republic* 23]]
-[^JJMcd-9-4]: [KOTOR Countdown #9: Just-Asked Questions, Part One](https://blog.farawaypress.com/2010/02/kotor-coundown-9-just-asked-questions.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922112837/https://blog.farawaypress.com/2010/02/kotor-coundown-9-just-asked-questions.html))
+[^JJMcd-9-4]: [KOTOR Countdown #9: Just-Asked Questions, Part One](https://blog.farawaypress.com/2010/02/kotor-coundown-9-just-asked-questions.html) on [blog.farawaypress.com](https://blog.farawaypress.com) ([backup link](https://web.archive.org/web/20170922112837/https://blog.farawaypress.com/2010/02/kotor-coundown-9-just-asked-questions.html))
 [^KotORCG-5]: *[[Knights of the Old Republic Campaign Guide]]*
 [^KotOR0-Cr-6]: [[Knights of the Old Republic 0|*Knights of the Old Republic* 0]]
 [^KotOR1-C1-7]: [[Knights of the Old Republic 1|*Knights of the Old Republic* 1]]
@@ -203,7 +203,7 @@ While writing Commencement, Miller sent rough schematics of the Tower to Ching d
 [^Knights-of-the-Old-Republic-33-14]: [[Knights of the Old Republic 33|*Knights of the Old Republic* 33]]
 [^KotOR9-FI-H-15]: [[Knights of the Old Republic 9|*Knights of the Old Republic* 9]]
 [^Star-Wars-Knights-of-the-Old-Republic-Handbook-16]: *[[Star Wars - Knights of the Old Republic Handbook|Star Wars: Knights of the Old Republic Handbook]]*
-[^Faraway-17]: [KOTOR Countdown #3: Just-Asked Questions, Part Four](https://blog.farawaypress.com/2010/02/kotor-countdown-3-just-asked-questions.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922111339/https://blog.farawaypress.com/2010/02/kotor-countdown-3-just-asked-questions.html))
+[^Faraway-17]: [KOTOR Countdown #3: Just-Asked Questions, Part Four](https://blog.farawaypress.com/2010/02/kotor-countdown-3-just-asked-questions.html) on [blog.farawaypress.com](https://blog.farawaypress.com) ([backup link](https://web.archive.org/web/20170922111339/https://blog.farawaypress.com/2010/02/kotor-countdown-3-just-asked-questions.html))
 [^18]: Hierogryph says in [[Knights of the Old Republic 2|*Commencement, Part 2*]] that Carrick has tried to capture him nine times. The ninth time was successful and near the end of [[Knights of the Old Republic 1|*Commencement, Part 1*]], with the eighth time being earlier in this issue. This makes the attempt in [[Knights of the Old Republic 0|*Crossroads*]] the seventh time.
 [^19]: In [[Knights of the Old Republic 0|*Crossroads*]] Carrick says: "My class has a challenge to face [[Rogue Moon|off-world]] next week." The events on the Rogue moon took place before Carrick's eighth attempt in [[Knights of the Old Republic 1|*Commencement, Part 1*]].
 [^KotOR3-C3-20]: [[Knights of the Old Republic 3|*Knights of the Old Republic* 3]]
@@ -211,9 +211,9 @@ While writing Commencement, Miller sent rough schematics of the Tower to Ching d
 [^KotOR8-F2-22]: [[Knights of the Old Republic 8|*Knights of the Old Republic* 8]]
 [^TarisHolofeed-IE-23]: "[[The Taris Holofeed - Invasion Edition|The Taris Holofeed: Invasion Edition]]" — [[Knights of the Old Republic 18|*Knights of the Old Republic* 18]]
 [^TOR-24]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
-[^JJM-KOTOR01-25]: [*Star Wars: Knights of the Old Republic #1*](https://www.farawaypress.com/comics/swknights/swkotor01.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20191213233442/https://www.farawaypress.com/comics/swknights/swkotor01.html))
-[^JJM-KOTOR06-26]: [*Star Wars: Knights of the Old Republic #6*](https://www.farawaypress.com/comics/swknights/swkotor06.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211073441/https://www.farawaypress.com/comics/swknights/swkotor06.html))
-[^JJM-KOTOR23-27]: [*Star Wars: Knights of the Old Republic #23*](https://www.farawaypress.com/comics/swknights/swkotor23.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160314120433/https://www.farawaypress.com/comics/swknights/swkotor23.html)) |
+[^JJM-KOTOR01-25]: [*Star Wars: Knights of the Old Republic #1*](https://www.farawaypress.com/comics/swknights/swkotor01.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20191213233442/https://www.farawaypress.com/comics/swknights/swkotor01.html))
+[^JJM-KOTOR06-26]: [*Star Wars: Knights of the Old Republic #6*](https://www.farawaypress.com/comics/swknights/swkotor06.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211073441/https://www.farawaypress.com/comics/swknights/swkotor06.html))
+[^JJM-KOTOR23-27]: [*Star Wars: Knights of the Old Republic #23*](https://www.farawaypress.com/comics/swknights/swkotor23.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160314120433/https://www.farawaypress.com/comics/swknights/swkotor23.html)) |
 | --- |
 
 In other languages

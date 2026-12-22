@@ -3,8 +3,8 @@ title: "Scalpel/Legends"
 aliases:
   - "Scalpel/Legends"
 source: "https://starwars.fandom.com/wiki/Scalpel/Legends"
-revision: 15831681
-archived: 2026-12-03
+revision: 15893141
+archived: 2026-12-21
 categories:
   - "[[Category - Cutting tools]]"
   - "[[Category - Legends articles]]"
@@ -27,6 +27,7 @@ A **scalpel** was an extremely sharp device used for cutting, typically in medic
 
 - *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]* (and [[Darth Bane - Path of Destruction (audiobook)|audiobook]])
 - *[[The Cestus Deception]]*
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - *[[The Clone Wars - Decide Your Destiny - The Lost Legion|The Clone Wars: Decide Your Destiny: The Lost Legion]]*
 - *[[MedStar I - Battle Surgeons|MedStar I: Battle Surgeons]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
@@ -61,4 +62,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Ne%C5%9Fter)
 
 - Related categories:
-- Scalpels
+- [[Category - Scalpels|Scalpels]]

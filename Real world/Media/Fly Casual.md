@@ -1,8 +1,8 @@
 ---
 title: "Fly Casual"
 source: "https://starwars.fandom.com/wiki/Fly_Casual"
-revision: 15695279
-archived: 2026-12-02
+revision: 15890254
+archived: 2026-12-21
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Legends media]]"
@@ -85,7 +85,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]] (Picture only)   - [[R-series - Legends\|R-series]] (Picture only)     - [[R5-series astromech droid]] (Picture only) - [[Protocol droid - Legends\|Protocol droid]] - [[Spy droid - Legends\|Spy droid]] (Picture only)   - [[Espionage droid]] (Picture only)     - [[TC-SC infiltration droid]] (Picture only) - [[Translator droid - Legends\|Translator droid]] |
+| - [[Astromech droid - Legends\|Astromech droid]] (Picture only)   - [[R-series - Legends\|R-series]] (Picture only)     - [[R5-series astromech droid]] (Picture only) - [[Protocol droid - Legends\|Protocol droid]] - [[Spy droid - Legends\|Spy droid]] (Picture only)   - [[Espionage droid - Legends\|Espionage droid]] (Picture only)     - [[TC-SC infiltration droid]] (Picture only) - [[Translator droid - Legends\|Translator droid]] |
 | --- |
 
 Events

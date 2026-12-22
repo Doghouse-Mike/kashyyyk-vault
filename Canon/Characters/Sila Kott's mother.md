@@ -1,8 +1,8 @@
 ---
 title: "Sila Kott's mother"
 source: "https://starwars.fandom.com/wiki/Sila_Kott's_mother"
-revision: 14941658
-archived: 2026-12-03
+revision: 15888397
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -27,7 +27,7 @@ tags:
 > | **Family information** | |
 > | Family | [[Sila Kott's family]][^Last-Flight-1] |
 > | Partner(s) | [[Sila Kott's father]][^Last-Flight-1] |
-> | Children | • [[Gave]][^Last-Flight-1]<br>• [[Corl]][^Last-Flight-1]<br>• [[Set]][^Last-Flight-1]<br>• [[Sila Kott]][^Last-Flight-1] |
+> | Children | • [[Gave]][^Last-Flight-1]<br>• [[Corl]][^Last-Flight-1]<br>• [[Set (Sila Kott)\|Set]][^Last-Flight-1]<br>• [[Sila Kott]][^Last-Flight-1] |
 
 A [[Human|human]] [[Gender|female]] was the **mother** of [[Alliance to Restore the Republic|Rebel Alliance]] [[Pilot|pilot]] [[Sila Kott]]. She lived with her [[Sila Kott's family|family]] on the [[Planet|planet]] [[Toprawa]]. She stopped being around when Sila was a kid.[^Last-Flight-1]
 

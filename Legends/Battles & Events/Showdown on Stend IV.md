@@ -1,8 +1,8 @@
 ---
 title: "Showdown on Stend IV"
 source: "https://starwars.fandom.com/wiki/Showdown_on_Stend_IV"
-revision: 15435030
-archived: 2026-12-03
+revision: 15898039
+archived: 2026-12-21
 categories:
   - "[[Category - Battles during the Great Peace of the Republic]]"
   - "[[Category - Battles in the Juris sector]]"
@@ -32,9 +32,9 @@ Suspecting the importance of the operations, the reports of the activities reach
 
 ## Appearances
 
-- [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct)
+- [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct) (First appearance)
 
 ## Notes and references
 
-[^Wizards-1]: [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct)
+[^Wizards-1]: [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct)
 [^Secrets-of-Naboo-2]: *[[Secrets of Naboo]]*

@@ -1,8 +1,8 @@
 ---
 title: "Gorse"
 source: "https://starwars.fandom.com/wiki/Gorse"
-revision: 15529336
-archived: 2026-12-02
+revision: 15894340
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire planets]]"
@@ -93,7 +93,7 @@ tags:
 > ―Denetrius Vidian
 >
 
-**Gorse** (pronounced /[gɔːɹs](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a tidally-locked [[Planet|planet]] located on the [[Inner Rim Territories|Inner Rim]]. It had one moon called [[Cynda]], which was rich in [[Thorilide|thorilide]] crystals. During the [[Imperial Era|Age of the Empire]], Gorse had seemingly exhausted its thorilide reserves and had become a major refinery for thorilide exports from Cynda, which had been opened up to thorilide mining. Gorse served as the location of a [[Gorse Conflict|conflict]] between the [[Galactic Empire]] and a small rebel cell led by [[Hera Syndulla]] and the former [[Jedi]] [[Padawan]] [[Kanan Jarrus]]. Following the Gorse conflict, thorilide mining was established in Gorse's sunward side while Cynda was restored to its former status as a nature reserve.
+**Gorse** was a tidally-locked [[Planet|planet]] located on the [[Inner Rim Territories|Inner Rim]]. It had one moon called [[Cynda]], which was rich in [[Thorilide|thorilide]] crystals. During the [[Imperial Era|Age of the Empire]], Gorse had seemingly exhausted its thorilide reserves and had become a major refinery for thorilide exports from Cynda, which had been opened up to thorilide mining. Gorse served as the location of a [[Gorse Conflict|conflict]] between the [[Galactic Empire]] and a small rebel cell led by [[Hera Syndulla]] and the former [[Jedi]] [[Padawan]] [[Kanan Jarrus]]. Following the Gorse conflict, thorilide mining was established in Gorse's sunward side while Cynda was restored to its former status as a nature reserve.
 
 ## Description
 
@@ -119,7 +119,7 @@ Due to the rapid expansion of the [[Imperial Navy]], Gorse struggled to keep up 
 
 In addition, Count Vidian destroyed the [[Medcenter|medcenter]] in Gorse City where he had been treated for Shilmer's disease in order to conceal evidence he and Lemuel were the same person. Officially, Lemuel was still listed in the Imperial official records as an independent mining consultant. Vidian used the pseudonym Lemuel to author fake reports that boosted his business interests. In addition, Vidian ordered a review of [[Transcept Media Solutions]], the company that operated the security cameras that caught Skelly's sedition. As a result of the crackdown, the surveillance operator [[Hetto]] was arrested for corresponding with a known rebel operative on [[HoloNet]] named [[Hera Syndulla]].[^A-New-Dawn-1]
 
-Before the Empire could take Skelly into custody, Hera freed Skelly from Moonglow custody with the help of a local criminal gang called the [[Sarlaccs]]. When the Sarlaccs demanded a pay hike and attempted to rob Hera, a local [[Freighter|freighter]] [[Pilot|pilot]] named [[Kanan Jarrus]] came to her aid. Kanan was a former [[Jedi]] [[Padawan]] who had survived the [[Great Jedi Purge]] and recently immigrated to Gorse. Later, Hera attempted to recruit Skelly into the rebellion but the miner was only interested in saving Cynda from destruction. Hera then went on to meet with her local contact Hetto at a local [[Cantina|cantina]] called [[The Asteroid Belt]]. There, she met Hetto's friend [[Zaluna Myder]] who informed her that Hetto had been arrested by the Empire as part of Vidian's crackdown.[^A-New-Dawn-1]
+Before the Empire could take Skelly into custody, Hera freed Skelly from Moonglow custody with the help of a local criminal gang called the [[Sarlaccs]]. When the Sarlaccs demanded a pay hike and attempted to rob Hera, a local [[Freighter|freighter]] [[Pilot|pilot]] named [[Kanan Jarrus]] came to her aid. Kanan was a former [[Jedi]] [[Padawan]] who had survived the [[Great Jedi Purge]] and recently immigrated to Gorse. Later, Hera attempted to recruit Skelly into the rebellion but the miner was only interested in saving Cynda from destruction. Hera then went on to meet with her local contact Hetto at a local [[Cantina (2)|cantina]] called [[The Asteroid Belt]]. There, she met Hetto's friend [[Zaluna Myder]] who informed her that Hetto had been arrested by the Empire as part of Vidian's crackdown.[^A-New-Dawn-1]
 
 After learning of Vidian's planned inspection of Moonglow from Skelly, Hera managed to convince her local friend Kanan to lend her his Moonglow ID card. The two rebels infiltrated the refinery in a [[Speeder bus|hoverbus]] and Hera attempted to tail Vidian. Meanwhile, Skelly infiltrated the Moonglow refinery in attempt to convince Vidian to end all mining operations on Cynda. He even passed a [[Hologram disc|holodisk]] containing his research but the Count tried to kill him. Despite being badly wounded, Skelly managed to escape into the factory's conveyor belt system.[^A-New-Dawn-1]
 
@@ -143,7 +143,7 @@ In order to launch an [[Attack at Nadiri Dockyards|attack]] on the [[Nadiri Dock
 
 ## Society and culture
 
-Gorse was home to various [[Sentience|sentient]] [[Species|species]] including [[Human|humans]], [[Sullustan|Sullustans]], [[Besalisk|Besalisks]], and [[Twi'lek|Twi'leks]]. Since Gorse's nightward side never experience any daylight, [[Time|time]] on the planet ran in diurnal cycles. Gorse was home to large refining industry which included companies such as Moonglow Polychemical. In addition, other industries operating on Gorse including the media company Transcept Media Solutions and its surveillance division [[Myder's Mynocks]], [[Okadiah Garson]]'s [[Cantina|cantina]] The Asteroid Belt, and two spaceports (including one owned by Moonglow).[^A-New-Dawn-1]
+Gorse was home to various [[Sentience|sentient]] [[Species|species]] including [[Human|humans]], [[Sullustan|Sullustans]], [[Besalisk|Besalisks]], and [[Twi'lek|Twi'leks]]. Since Gorse's nightward side never experience any daylight, [[Time|time]] on the planet ran in diurnal cycles. Gorse was home to large refining industry which included companies such as Moonglow Polychemical. In addition, other industries operating on Gorse including the media company Transcept Media Solutions and its surveillance division [[Myder's Mynocks]], [[Okadiah Garson]]'s [[Cantina (2)|cantina]] The Asteroid Belt, and two spaceports (including one owned by Moonglow).[^A-New-Dawn-1]
 
 ## Behind the scenes
 
@@ -167,10 +167,10 @@ Gorse first appeared in [[A New Dawn (novel)|*A New Dawn*]], a [[Canon|canon]] n
 [^A-New-Dawn-1]: [[A New Dawn (novel)|*A New Dawn*]]
 [^Slice-2]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) places Gorse in the area of [[Realspace|space]] between the [[Perlemian Trade Route]] and the [[Corellian Run]], which are the borders of [[The Slice|the Slice]] as defined by "[[Scarif and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*, and outside of the [[Core Worlds]], which is the coreward edge of the Slice per *[[The Living Force]]*.
 [^Timelines-3]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
-[^Trellen-4]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]]. This assumes that the name "[[Trellen Trade Route]]," as used in [[Star Wars - Build the Millennium Falcon 43|*Star Wars: Build the Millennium Falcon* 43]] [[Guide to the Galaxy|Guide to the Galaxy: Kashyyyk's Fight for Freedom]], applies to the [[Canon|canon]] [[Hyperspace route|hyperspace route]] depicted on the map that matches the depiction of the [[Star Wars Legends|*Star Wars* Legends]] [[Trellen Trade Route - Legends|route]] with the same name in *[[The Essential Atlas]]* per  [[Jason Fry]] ([@jasoncfry.bsky.social](https://bsky.app/profile/jasoncfry.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/jasoncfry.bsky.social/post/3lesrzmvktc2q) on [[January 3]], [[2025]]): "They are indeed the same. Same galaxy, same map. In the rare event something needs to be changed, it will be discussed." ([backup link](https://ghostarchive.org/archive/yFCnL)) (screenshot) (In response to: Hi @jasoncfry.bsky.social, was hoping you could confirm for Wookieepedia purposes that the hyperspace routes depicted on the Galaxy Map given out at Celebration are intended to be the same routes as in Legends. Sorry to bother, but would make our lives much easier to have it confirmed!)
+[^Trellen-4]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]]. This assumes that the name "[[Trellen Trade Route]]," as used in [[Star Wars - Build the Millennium Falcon 43|*Star Wars: Build the Millennium Falcon* 43]] [[Guide to the Galaxy|Guide to the Galaxy: Kashyyyk's Fight for Freedom]], applies to the [[Canon|canon]] [[Hyperspace route|hyperspace route]] depicted on the map that matches the depiction of the [[Star Wars Legends|*Star Wars* Legends]] [[Trellen Trade Route - Legends|route]] with the same name in *[[The Essential Atlas]]* per  [[Jason Fry]] ([@jasoncfry.bsky.social](https://bsky.app/profile/jasoncfry.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/jasoncfry.bsky.social/post/3lesrzmvktc2q) on [[January 3]], [[2025]]): "They are indeed the same. Same galaxy, same map. In the rare event something needs to be changed, it will be discussed." ([backup link](https://ghostarchive.org/archive/yFCnL)) (screenshot) (In response to: Hi @jasoncfry.bsky.social, was hoping you could confirm for Wookieepedia purposes that the hyperspace routes depicted on the Galaxy Map given out at Celebration are intended to be the same routes as in Legends. Sorry to bother, but would make our lives much easier to have it confirmed!)
 [^The-Snare-5]: *[[Adventures in Wild Space - The Snare|Adventures in Wild Space: The Snare]]*
 [^Squadrons-6]: *[[Star Wars - Squadrons|Star Wars: Squadrons]]*
-[^blog-7]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
+[^blog-7]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
 
 In other languages
 
@@ -181,7 +181,7 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Gorse)
 
 - Related categories:
-- Battles of Gorse
-- Gorse locations
-- Gorse organizations
-- Plants of Gorse
+- [[Category - Battles of Gorse|Battles of Gorse]]
+- [[Category - Gorse locations|Gorse locations]]
+- [[Category - Gorse organizations|Gorse organizations]]
+- [[Category - Plants of Gorse|Plants of Gorse]]

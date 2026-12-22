@@ -3,8 +3,8 @@ title: "Pulsipher"
 aliases:
   - "Pulsie"
 source: "https://starwars.fandom.com/wiki/Pulsipher"
-revision: 15788276
-archived: 2026-12-02
+revision: 15893539
+archived: 2026-12-21
 categories:
   - "[[Category - Biologists]]"
   - "[[Category - Humans]]"
@@ -97,7 +97,7 @@ Pulsipher first appeared in [[Knights of the Old Republic 10|*Knights of the Old
 [^kotor10-3]: [[Knights of the Old Republic 10|*Knights of the Old Republic* 10]]
 [^demagol-4]: [[The Secret Journal of Doctor Demagol (article)|"The Secret Journal of Doctor Demagol"]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110629023531/http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1)) ([original site](http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1) is defunct)
 [^kotor25-5]: [[Knights of the Old Republic 25|*Knights of the Old Republic* 25]]
-[^name-6]: [*Star Wars: Knights of the Old Republic #27*](https://www.farawaypress.com/comics/swknights/swkotor27.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211132457/https://www.farawaypress.com/comics/swknights/swkotor27.html))
+[^name-6]: [*Star Wars: Knights of the Old Republic #27*](https://www.farawaypress.com/comics/swknights/swkotor27.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211132457/https://www.farawaypress.com/comics/swknights/swkotor27.html))
 
 In other languages
 

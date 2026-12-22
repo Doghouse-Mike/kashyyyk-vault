@@ -1,11 +1,18 @@
 ---
 title: "Category:Selonia locations"
+aliases:
+  - "Category:Selonia locations"
+source: "https://starwars.fandom.com/wiki/Category:Selonia_locations"
+revision: 14928254
+archived: 2026-12-22
+categories:
+  - "[[Category - Corellian system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Selonia locations
+Locations on or around the [[Planet - Legends|planet]] [[Selonia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

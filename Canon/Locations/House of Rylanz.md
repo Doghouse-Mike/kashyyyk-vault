@@ -1,8 +1,8 @@
 ---
 title: "House of Rylanz"
 source: "https://starwars.fandom.com/wiki/House_of_Rylanz"
-revision: 15813282
-archived: 2026-12-02
+revision: 15896155
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Palmo locations]]"
@@ -35,7 +35,7 @@ tags:
 > ―Enza Rylanz to Cassian Andor
 >
 
-The **House of Rylanz** was a [[Twillery|twillery]] located in [[Palmo]], the [[Capital|capital]] [[City|city]] of [[Ghorman]]. The store was sold the fabric known as [[Ghorman twill]] made from [[Ghorman silk]].[^Episode-highlights-3] In [[3 BBY]],[^Friends-Timeline-2] the twillery was run by [[Carro Rylanz]] and had been in his family for nineteen generations. It was one of the youngest twilleries in Palmo. The webberie estates that supplied the House of Rylanz were quite far away from the capital.[^I-Have-Friends-Everywhere-1]
+The **House of Rylanz** was a [[Twillery|twillery]] located in [[Palmo]], the [[Capital|capital]] [[City|city]] of [[Ghorman]]. The store sold the fabric known as [[Ghorman twill]] made from [[Ghorman silk]].[^Episode-highlights-3] In [[3 BBY]],[^Friends-Timeline-2] the twillery was run by [[Carro Rylanz]] and had been in his family for nineteen generations. It was one of the youngest twilleries in Palmo. The webberie estates that supplied the House of Rylanz were quite far away from the capital.[^I-Have-Friends-Everywhere-1]
 
 During this year, [[Cassian Jeron Andor|Cassian Andor]] visited the twillery's show room under the alias Varian Skye, a [[Coruscanti]] [[Fashion designer|fashion designer]] making his first pilgrimage to Ghorman to see the fabrics crafted at the House of Rylanz. In reality Andor was there to meet with Carro and evaluate the [[Ghorman Front]], a the local rebel cell run by Rylanz. Due to the competitive nature of twilleries the House of Rylanz was able to sweep for [[Listening device|listening devices]] daily without raising suspicion. This allowed Andor and Carro to discuss the Front's rebel plans.[^I-Have-Friends-Everywhere-1]
 

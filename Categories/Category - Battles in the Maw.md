@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Maw"
+aliases:
+  - "Category:Battles in the Maw"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Maw"
+revision: 15442502
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by system]]"
+  - "[[Category - Battles in the Kessel sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Maw
+Battles, missions, conflicts, etc. in the [[Maw Cluster - Legends|Maw]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -24,8 +24,8 @@ aliases:
   - "The Empire Strikes Back"
   - "The Empire strikes back"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back"
-revision: 15881220
-archived: 2026-12-03
+revision: 15898736
+archived: 2026-12-21
 categories:
   - "[[Category - 1980 releases]]"
   - "[[Category - 1997 releases]]"
@@ -625,12 +625,12 @@ Droid models
 
 Canon droids
 
-| - [[Assassin droid]] (First appearance)   - [[IG-series]] (First appearance)     - [[IG-88 assassin droid]] (First appearance) - [[Astromech droid]]   - [[R-series]]     - [[R2-series astromech droid]]     - [[R3-series astromech droid]]     - [[R4 astromech droid]]     - [[R5 series astromech droid]] - [[Medical droid]] (First appearance)   - [[2-1B surgical droid]] (First appearance)   - [[FX-series medical assistant droid]] (First appearance)     - [[FX-7 medical assistant droid]] (First appearance)   - [[Gand med droid]] (First appearance) - [[Pilot droid]] (First appearance) ([[Retroactive continuity\|Retcon]]) - [[Power droid]]   - [[EG-series power droid]]   - [[GNK-series power droid]] | - [[Protocol droid]]   - [[3PO-series protocol droid]]   - [[LOM-series protocol droid]] (First appearance) - [[Probe droid]] (First appearance)   - [[Viper probe droid]] (First appearance) - [[Maintenance droid\|Repair droid]]   - [[MSE series]]     - [[MSE-6 series repair droid]]   - [[WED Treadwell repair droid]]     - [[WED 15 'Septoid 2' Treadwell toolkit droid\|WED 15 "Septoid 2" Treadwell toolkit droid]] |
+| - [[Assassin droid]] (First appearance)   - [[IG-series]] (First appearance)     - [[IG-88 assassin droid]] (First appearance) - [[Astromech droid]]   - [[R-series]]     - [[R2-series astromech droid]]     - [[R3-series astromech droid]]     - [[R4-series astromech droid\|R4 astromech droid]]     - [[R5 series astromech droid]] - [[Medical droid]] (First appearance)   - [[2-1B surgical droid]] (First appearance)   - [[FX-series medical assistant droid]] (First appearance)     - [[FX-7 medical assistant droid]] (First appearance)   - [[Gand med droid]] (First appearance) - [[Pilot droid]] (First appearance) ([[Retroactive continuity\|Retcon]]) - [[Power droid]]   - [[EG-series power droid]]   - [[GNK-series power droid]] | - [[Protocol droid]]   - [[3PO-series protocol droid]]   - [[LOM-series protocol droid]] (First appearance) - [[Probe droid]] (First appearance)   - [[Viper probe droid]] (First appearance) - [[Maintenance droid\|Repair droid]]   - [[MSE series]]     - [[MSE-6 series repair droid]]   - [[WED Treadwell repair droid]]     - [[WED 15 'Septoid 2' Treadwell toolkit droid\|WED 15 "Septoid 2" Treadwell toolkit droid]] |
 | --- | --- |
 
 Legends droids
 
-| - [[Assassin droid - Legends\|Assassin droid]]   - [[IG-88 assassin droid - Legends\|IG-88 assassin droid]] - [[Astromech droid - Legends\|Astromech droid]]   - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[R3-series astromech droid - Legends\|R3-series astromech droid]]   - [[R4 astromech droid - Legends\|R4 astromech droid]]   - [[R5-series astromech droid]] - [[Medical droid - Legends\|Medical droid]]   - [[2-1B surgical droid - Legends\|2-1B surgical droid]]   - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]]     - [[FX-7 medical assistant droid - Legends\|FX-7 medical assistant droid]] - [[Power droid - Legends\|Power droid]]   - [[EG-4 power droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]   - [[LOM-series protocol droid - Legends\|LOM-series protocol droid]] - [[Viper probe droid - Legends\|Viper probe droid]] - [[WED-1016 'Techie' Droid]] |
+| - [[Assassin droid - Legends\|Assassin droid]]   - [[IG-88 assassin droid - Legends\|IG-88 assassin droid]] - [[Astromech droid - Legends\|Astromech droid]]   - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[R3-series astromech droid - Legends\|R3-series astromech droid]]   - [[R4-series astromech droid - Legends\|R4 astromech droid]]   - [[R5-series astromech droid]] - [[Medical droid - Legends\|Medical droid]]   - [[2-1B surgical droid - Legends\|2-1B surgical droid]]   - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]]     - [[FX-7 medical assistant droid - Legends\|FX-7 medical assistant droid]] - [[Power droid - Legends\|Power droid]]   - [[EG-4 power droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]   - [[LOM-series protocol droid - Legends\|LOM-series protocol droid]] - [[Viper probe droid - Legends\|Viper probe droid]] - [[WED-1016 'Techie' Droid]] |
 | --- |
 
 Events
@@ -798,7 +798,7 @@ In other languages
 - [한국어](https://starwars.fandom.com/ko/wiki/%EC%8A%A4%ED%83%80%EC%9B%8C%EC%A6%88:_%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C_5_%EC%A0%9C%EA%B5%AD%EC%9D%98_%EC%97%AD%EC%8A%B5)
 - [italiano](https://starwars.fandom.com/it/wiki/Star_Wars_Episodio_V:_L%27Impero_colpisce_ancora)
 - [íslenska](https://starwars.fandom.com/is/wiki/Gagn%C3%A1r%C3%A1s_keisarad%C3%A6misins)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_V:_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9E%E1%83%90%E1%83%A1%E1%83%A3%E1%83%AE%E1%83%9D_%E1%83%A8%E1%83%94%E1%83%A2%E1%83%94%E1%83%95%E1%83%90)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_V_%E2%80%94_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9E%E1%83%90%E1%83%A1%E1%83%A3%E1%83%AE%E1%83%9D_%E1%83%A8%E1%83%94%E1%83%A2%E1%83%94%E1%83%95%E1%83%90)
 - [magyar](https://starwars.fandom.com/hu/wiki/Csillagok_h%C3%A1bor%C3%BAja_V:_A_Birodalom_visszav%C3%A1g)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Star_Wars_Episode_V:_The_Empire_Strikes_Back)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA_%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%895%EF%BC%8F%E5%B8%9D%E5%9B%BD%E3%81%AE%E9%80%86%E8%A5%B2)

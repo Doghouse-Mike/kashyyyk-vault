@@ -1,15 +1,26 @@
 ---
 title: "Category:Species of undefined sentience"
+aliases:
+  - "Category:Species of undefined sentience"
+source: "https://starwars.fandom.com/wiki/Category:Species_of_undefined_sentience"
+revision: 12474544
+archived: 2026-12-22
+categories:
+  - "[[Category - Species by sentience]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Species - Legends|species]] for which the context of the source material is either ambiguous or unclear as to whether they are [[Sentience - Legends|sentient]], semi-sentient, or non-sentient. It functions in a similar role as [[Category - Undefined social groups|Category:Undefined social groups]], [[Category - Individuals of unspecified gender|Category:Individuals of unspecified gender]], and [[Category - Individuals of unidentified species|Category:Individuals of unidentified species]] as a way to prevent fanon classifications that ignore the original source ambiguity.
 
-# Species of undefined sentience
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A3%E1%83%AA%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_%E1%83%92%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%A5%E1%83%9D%E1%83%9C%E1%83%94_%E1%83%A0%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Duyarl%C4%B1l%C4%B1%C4%9F%C4%B1_tan%C4%B1mlanmam%C4%B1%C5%9F_t%C3%BCrler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (3,321)
+## Pages in this category (3,324)
 
 - [[Abednedo precursor species]]
 - [[Abekdodo]]
@@ -104,8 +115,8 @@ tags:
 - [[Ash angel - Legends|Ash angel/Legends]]
 - [[Askarian worm]]
 - [[Astrigia]]
+- [[Astrolouse]]
 - [[Asyyyriak]]
-- [[At Attin frogdog]]
 - [[Atele]]
 - [[Atzerrian Meek]]
 - [[Aucfan]]
@@ -650,6 +661,7 @@ tags:
 - [[Digworm]]
 - [[Dimlurker]]
 - [[Din (lizard)]]
+- [[Dinko (creature) - Canon|Dinko (creature)/Canon]]
 - [[Dinosaur - Legends|Dinosaur/Legends]]
 - [[Diplura]]
 - [[Diptera maggot]]
@@ -1010,6 +1022,5 @@ tags:
 - [[Giant dianoga]]
 - [[Giant horned hopper]]
 - [[Giant Ithorian snail]]
-- [[Giant plasma-flier]]
 
-*…and 2,321 more — see this note's backlinks.*
+*…and 2,324 more — see this note's backlinks.*

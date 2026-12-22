@@ -3,8 +3,8 @@ title: "Deel Surool"
 aliases:
   - "Deel Suroon"
 source: "https://starwars.fandom.com/wiki/Deel_Surool"
-revision: 15798924
-archived: 2026-12-02
+revision: 15904748
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
@@ -63,6 +63,7 @@ Deel Surool first appeared in "[[Battle for Theed]]," a promotional [[Star Wars 
 
 ## Appearances
 
+- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct) (Cover only)
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
 - "[[Battle for Theed]]" (First appearance)
 - "[[Peril on Naboo]]" — *[[Secrets of Naboo]]*

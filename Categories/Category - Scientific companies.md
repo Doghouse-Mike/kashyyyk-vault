@@ -1,11 +1,22 @@
 ---
 title: "Category:Scientific companies"
+aliases:
+  - "Category:Scientific companies"
+source: "https://starwars.fandom.com/wiki/Category:Scientific_companies"
+revision: 15300181
+archived: 2026-12-22
+categories:
+  - "[[Category - Scientific organizations]]"
+  - "[[Category - Technology companies]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for companies that have to do with science.
 
-# Scientific companies
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Compa%C3%B1%C3%ADas_cient%C3%ADficas)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Weaponsmiths"
+aliases:
+  - "Category:Weaponsmiths"
+source: "https://starwars.fandom.com/wiki/Category:Weaponsmiths"
+revision: 8622092
+archived: 2026-12-22
+categories:
+  - "[[Category - Engineering and manufacturing occupations]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Weaponsmiths
+Category for [[Weaponsmith|Weaponsmiths]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

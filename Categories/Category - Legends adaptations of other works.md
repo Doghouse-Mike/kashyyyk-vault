@@ -1,11 +1,17 @@
 ---
 title: "Category:Legends adaptations of other works"
+aliases:
+  - "Category:Legends adaptations of other works"
+source: "https://starwars.fandom.com/wiki/Category:Legends_adaptations_of_other_works"
+revision: 14749949
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Legends adaptations of other works
+\
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

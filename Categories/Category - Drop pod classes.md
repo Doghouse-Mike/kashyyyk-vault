@@ -1,11 +1,17 @@
 ---
 title: "Category:Drop pod classes"
+aliases:
+  - "Category:Drop pod classes"
+source: "https://starwars.fandom.com/wiki/Category:Drop_pod_classes"
+revision: 15651936
+archived: 2026-12-21
+categories:
+  - "[[Category - Dropship classes]]"
+  - "[[Category - Space pod classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Drop pod classes
+This category is for [[Drop pod|drop pod]] classes.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

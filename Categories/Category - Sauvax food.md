@@ -1,11 +1,17 @@
 ---
 title: "Category:Sauvax food"
+aliases:
+  - "Category:Sauvax food"
+source: "https://starwars.fandom.com/wiki/Category:Sauvax_food"
+revision: 2786508
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by culture]]"
+  - "[[Category - Sauvax culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sauvax food
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

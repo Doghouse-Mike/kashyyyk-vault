@@ -1,8 +1,8 @@
 ---
 title: "YV-560 light freighter"
 source: "https://starwars.fandom.com/wiki/YV-560_light_freighter"
-revision: 15725426
-archived: 2026-12-03
+revision: 15901047
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - YV-series freighter classes]]"
@@ -52,3 +52,7 @@ The **YV-560 light freighter** was a model of [[Light freighter|light freighter]
 ## Notes and references
 
 [^Starships-and-Speeders-1]: *[[Starships and Speeders]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/YV-560%E8%BB%BD%E8%B2%A8%E7%89%A9%E8%88%B9)

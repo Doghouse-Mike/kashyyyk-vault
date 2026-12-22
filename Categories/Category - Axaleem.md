@@ -1,11 +1,17 @@
 ---
 title: "Category:Axaleem"
+aliases:
+  - "Category:Axaleem"
+source: "https://starwars.fandom.com/wiki/Category:Axaleem"
+revision: 13950823
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Axaleem
+This category is for [[Axaleem]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

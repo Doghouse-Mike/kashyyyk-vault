@@ -1,11 +1,17 @@
 ---
 title: "Category:Minimum Security Section locations"
+aliases:
+  - "Category:Minimum Security Section locations"
+source: "https://starwars.fandom.com/wiki/Category:Minimum_Security_Section_locations"
+revision: 7122992
+archived: 2026-12-22
+categories:
+  - "[[Category - Belsavis locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Minimum Security Section locations
+Locations and facilities in the [[Minimum Security Section]] on [[Belsavis - Legends|Belsavis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

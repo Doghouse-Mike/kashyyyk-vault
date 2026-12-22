@@ -5,8 +5,8 @@ aliases:
   - "Tales from Vader's Castle 5"
   - "Tales from Vader's Castle 5: The Terror of Darth Vader"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures:_Tales_from_Vader's_Castle_5"
-revision: 15684266
-archived: 2026-12-03
+revision: 15889471
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -25,7 +25,7 @@ tags:
 > | Writer | [[Cavan Scott]] |
 > | Penciller | • [[Derek Charm]]<br>• [[Charles Paul Wilson III]] |
 > | Letterer | [[Robbie Robbins]] |
-> | Colorist | • Derek Charm<br>• [[Michael Devito]] |
+> | Colorist | • Derek Charm<br>• [[Michael DeVito]] |
 > | Cover artist | [[Francesco Francavilla]] |
 > | Editor | [[Denton J. Tipton]] |
 > | **Publication information** | |

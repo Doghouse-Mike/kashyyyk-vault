@@ -3,8 +3,8 @@ title: "Easter egg (virtual)"
 aliases:
   - "List of Easter Eggs"
 source: "https://starwars.fandom.com/wiki/Easter_egg_(virtual)"
-revision: 15570706
-archived: 2026-12-02
+revision: 15892285
+archived: 2026-12-21
 categories:
   - "[[Category - Behind the scenes]]"
 tags:
@@ -14,7 +14,7 @@ tags:
 
 [[Santa Claus - Legends|Santa Claus]], an Easter egg in the *[[LEGO Star Wars]]* games
 
-A virtual **Easter egg** is a hidden message or feature in an object such as a movie, book, CD, DVD, or computer program. The term draws a parallel with the custom of the Easter egg hunt observed in Western nations and many parts of Europe. Its usage in contexts other than literal Easter eggs is believed to originate in the movie [*The Return of the Living Dead*](https://en.wikipedia.org/wiki/The_Return_of_the_Living_Dead), where a military officer uses it as a code word for lost U.S. government containers of zombies created by a chemical spill. Like this one!
+A virtual **Easter egg** is a hidden message or feature in an object such as a movie, book, CD, DVD, or computer program. The term draws a parallel with the custom of the Easter egg hunt observed in Western nations and many parts of Europe. Its usage in contexts other than literal Easter eggs is believed to originate in the movie [*The Return of the Living Dead*](https://en.wikipedia.org/wiki/The_Return_of_the_Living_Dead), where a military officer uses it as a code word for lost U.S. government containers of zombies created by a chemical spill.
 
 Sometimes, an Easter egg can be an inconspicuous cameo, like the appearance of the [[Asogian|Children of the Green Planet]] and the *[[Millennium Falcon]]* in the [[Prequel trilogy|prequel trilogy]]. Some, like the former, are considered non-[[Canon|canon]] because they violate many aspects of *Star Wars* history. The numbers [[1138 (easter egg)|1138]] and [[327 (disambiguation)|327]], the phrase "[[I have a bad feeling about this]]," and name [[Tuckerization|Tuckerizations]] can also be considered Easter eggs.
 
@@ -46,7 +46,7 @@ Sometimes, an Easter egg can be an inconspicuous cameo, like the appearance of t
 - In *Star Wars: The Clone Wars*, the [[Twi'lek Ark|Ark of the Covenant]] is one of the treasures being hoarded by [[Wat Tambor]].
 - In *Star Wars: The Clone Wars*, the [[Crystal skull|crystal skull]] from the movie *[Indiana Jones and the Kingdom of the Crystal Skull](https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Kingdom_of_the_Crystal_Skull)* is a trophy in a [[Ubrikkian Floating Fortress]].
 - *Star Wars: The Clone Wars* has a diner called [[Admiral Snackbar]], a reference to [[Admiral]] [[Gial Ackbar|Ackbar]]. Its slogan was "It's a frap!," a reference to Ackbar's famous line "It's a trap!"
-- Across the street from Admiral Snackbar was [[Dr. Evazan Cosmetic Surgery]], a reference to criminal body mutilator [[Cornelius Evazan]]. It was listed as being "Out of Business" for obvious reasons.
+- Across the street from Admiral Snackbar was [[Dr. Evazan Cosmetic Surgery]], a reference to [[Category - Criminals|criminal]] body mutilator [[Cornelius Evazan]]. It was listed as being "Out of Business" for obvious reasons.
 - There are posters for Kowakian Monkey Island, Day of Sarlacc, and Full Throttle on Abafar, but Kowakian Monkey Island never appears in the show. They are all based on classic [[LucasArts]] games.
 
 #### *Andor*

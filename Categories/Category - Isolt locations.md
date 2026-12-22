@@ -1,11 +1,17 @@
 ---
 title: "Category:Isolt locations"
+aliases:
+  - "Category:Isolt locations"
+source: "https://starwars.fandom.com/wiki/Category:Isolt_locations"
+revision: 14927922
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Isolt locations
+Locations on [[Isolt]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

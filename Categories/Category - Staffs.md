@@ -1,21 +1,32 @@
 ---
 title: "Category:Staffs"
+aliases:
+  - "Category:Staffs"
+source: "https://starwars.fandom.com/wiki/Category:Staffs"
+revision: 15629350
+archived: 2026-12-22
+categories:
+  - "[[Category - Blunt weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Staffs
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%95%E1%83%94%E1%83%A0%E1%83%97%E1%83%AE%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (57)
+## Pages in this category (61)
 
 - [[Ashla Staff]]
 - [[Azlin Rell's staff]]
 - [[B'hedda - Legends|B'hedda/Legends]]
 - [[Bo staff]]
 - [[Bokken saber]]
+- [[Category - Electrostaffs|Category:Electrostaffs]]
+- [[Category - Polearm weaponry|Category:Polearm weaponry]]
+- [[Category - Scepters|Category:Scepters]]
+- [[Category - Techstaffs|Category:Techstaffs]]
 - [[Cathar Warstaff]]
 - [[Ceremonial staff]]
 - [[Ceremonial staff (Finis Valorum)]]

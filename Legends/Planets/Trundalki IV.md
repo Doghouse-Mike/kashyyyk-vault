@@ -1,8 +1,8 @@
 ---
 title: "Trundalki IV"
 source: "https://starwars.fandom.com/wiki/Trundalki_IV"
-revision: 15104861
-archived: 2026-12-02
+revision: 15891426
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square Q-15]]"
@@ -31,7 +31,7 @@ tags:
 > | System | [[Trundalki system - Legends\|Trundalki system]][^EAOC-1] |
 > | Grid square | Q-15[^EAOC-1] |
 
-**Trundalki IV** was a [[Planet - Legends|world]] located in the [[Mid Rim - Legends|Mid Rim]].[^EAOC-1]
+**Trundalki IV**, also known simply as **Trundalki**, was a [[Planet - Legends|world]] located in the [[Mid Rim - Legends|Mid Rim]].[^EAOC-1]
 
 ## Appearances
 

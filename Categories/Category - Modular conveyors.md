@@ -1,11 +1,19 @@
 ---
 title: "Category:Modular conveyors"
+aliases:
+  - "Category:Modular conveyors"
+source: "https://starwars.fandom.com/wiki/Category:Modular_conveyors"
+revision: 5421138
+archived: 2026-12-22
+categories:
+  - "[[Category - Allegra Enterprise Systems products]]"
+  - "[[Category - Transports]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Modular conveyors
+This category is for [[Modular conveyor|Modular conveyors]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

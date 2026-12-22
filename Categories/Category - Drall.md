@@ -1,11 +1,19 @@
 ---
 title: "Category:Drall"
+aliases:
+  - "Category:Drall"
+source: "https://starwars.fandom.com/wiki/Category:Drall"
+revision: 12000543
+archived: 2026-12-21
+categories:
+  - "[[Category - Corellian culture]]"
+  - "[[Category - Individuals by planet]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Drall
+This category is for [[Drall - Legends|Drall]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

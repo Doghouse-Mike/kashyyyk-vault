@@ -1,14 +1,14 @@
 ---
 title: "Uro (Aqualish)"
 source: "https://starwars.fandom.com/wiki/Uro_(Aqualish)"
-revision: 15587527
-archived: 2026-12-03
+revision: 15893363
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Ualaq]]"
 skin_color:
   - "Gray"
 continuity: "Canon"

@@ -1,11 +1,17 @@
 ---
 title: "Category:FarStar crewmembers and personnel"
+aliases:
+  - "Category:FarStar crewmembers and personnel"
+source: "https://starwars.fandom.com/wiki/Category:FarStar_crewmembers_and_personnel"
+revision: 6072628
+archived: 2026-12-21
+categories:
+  - "[[Category - New Republic Defense Force personnel]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# FarStar crewmembers and personnel
+For all personnel and crewmembers of the [[CR90 corvette - Legends|CR90 corvette]] *[[FarStar]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

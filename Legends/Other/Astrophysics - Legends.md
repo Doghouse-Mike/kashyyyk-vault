@@ -3,8 +3,8 @@ title: "Astrophysics/Legends"
 aliases:
   - "Astrophysics/Legends"
 source: "https://starwars.fandom.com/wiki/Astrophysics/Legends"
-revision: 14722135
-archived: 2026-12-02
+revision: 15901164
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Scientific specialties]]"
@@ -27,10 +27,11 @@ Those who studied astrophysics were known as [[Astrophysicist - Legends|astrophy
 ## Sources
 
 - *[[The Star Wars Sourcebook]]*
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
 
 ## Notes and references
 
 [^SWS-1]: *[[The Star Wars Sourcebook]]*
 
 - Related categories:
-- Astrophysics
+- [[Category - Astrophysics|Astrophysics]]

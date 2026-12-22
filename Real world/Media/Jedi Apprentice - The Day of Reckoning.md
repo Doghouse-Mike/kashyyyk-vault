@@ -6,8 +6,8 @@ aliases:
   - "Jedi Apprentice 8: The Day of Reckoning"
   - "The Day of Reckoning"
 source: "https://starwars.fandom.com/wiki/Jedi_Apprentice:_The_Day_of_Reckoning"
-revision: 15691551
-archived: 2026-12-02
+revision: 15900062
+archived: 2026-12-21
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends media]]"
@@ -28,6 +28,7 @@ tags:
 > | Publisher | [[Scholastic]] |
 > | Release date | [[June]] [[2000]][^TERC-1] |
 > | Media type | Paperback |
+> | Pages | 144 |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 0590520792 |
 > | **Chronology** | |
 > | Timeline | [[44 BBY - Legends\|44 BBY]][^TERC-1] |

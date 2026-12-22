@@ -1,8 +1,8 @@
 ---
 title: "Phoenix (BFF-1 bulk freighter)"
 source: "https://starwars.fandom.com/wiki/Phoenix_(BFF-1_bulk_freighter)"
-revision: 15448239
-archived: 2026-12-02
+revision: 15888304
+archived: 2026-12-21
 categories:
   - "[[Category - BFF-1 bulk freighters]]"
   - "[[Category - Captured starships]]"
@@ -47,7 +47,7 @@ Farlander defeated the Imperial forces, allowing the *Wilsey* to board and captu
 
 A week later, *Phoenix* was due to be [[Attack on the Phoenix|recovered]] by the [[Mon Calamari Star Cruiser - Legends|Mon Calamari Star Cruiser]] *[[Maximus]]* in a quiet sector, away from Imperial interests. However, when the *Maximus* was delayed, Farlander was sent in a lone [[R-22 Spearhead starfighter|R-22 Spearhead]] to protect the *Phoenix* until the *Maximus* arrived. When Farlander emerged from hyperspace, he was surprised to discover the *Intrepid* in the area, already launching [[TIE series - Legends|TIE starfighters]] against the *Phoenix*. Coming under immediate attack, Farlander fought off the TIEs until the *Maximus* arrived with the freighter *[[Ojai]]*. The *Maximus* launched [[T-65 X-wing starfighter - Legends|X-wings]] from [[Blue Squadron (Rebel Alliance) - Legends|Blue Squadron]] but the [[Intrepid (Imperial I-class)|*Intrepid*]] fled quickly leading the Rebels to wonder if it was suffering from a shortage of pilots or starfighters. The *[[Ojai]]* then docked with the *Phoenix* to recover the satellites.
 
-The satellites were later deployed by the [[CR90 corvette - Legends|CR90 corvette]] *[[Jeffrey]]* and proved essential in discovering the Death Star I project, intercepting an Imperial transmission and relaying it to the Rebel outpost [[AX-235]].
+The satellites were later deployed by the [[CR90 corvette - Legends|CR90 corvette]] *[[Jeffrey]]* and proved essential in discovering the Death Star I project, intercepting an Imperial transmission and relaying it to the Rebel outpost [[Ax-235]].
 
 ## Appearances
 

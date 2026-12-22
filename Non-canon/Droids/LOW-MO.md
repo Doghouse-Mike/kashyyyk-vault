@@ -1,8 +1,8 @@
 ---
 title: "LOW-MO"
 source: "https://starwars.fandom.com/wiki/LOW-MO"
-revision: 15686766
-archived: 2026-12-02
+revision: 15901665
+archived: 2026-12-21
 categories:
   - "[[Category - General labor droid models]]"
   - "[[Category - Junk droids]]"
@@ -15,6 +15,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] LOW-MO
+> ![LOW-MO-DroidTycoon|250](https://static.wikia.nocookie.net/starwars/images/0/0f/LOW-MO-DroidTycoon.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |

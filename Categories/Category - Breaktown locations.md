@@ -1,11 +1,17 @@
 ---
 title: "Category:Breaktown locations"
+aliases:
+  - "Category:Breaktown locations"
+source: "https://starwars.fandom.com/wiki/Category:Breaktown_locations"
+revision: 13532499
+archived: 2026-12-21
+categories:
+  - "[[Category - Zakuul locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Breaktown locations
+Locations within [[District 1327|Breaktown]] on [[Zakuul]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

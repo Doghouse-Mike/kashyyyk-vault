@@ -3,8 +3,8 @@ title: "Adrenaline/Legends"
 aliases:
   - "Adrenaline/Legends"
 source: "https://starwars.fandom.com/wiki/Adrenaline/Legends"
-revision: 15873176
-archived: 2026-12-02
+revision: 15891331
+archived: 2026-12-21
 categories:
   - "[[Category - Biology]]"
   - "[[Category - Drugs and medicine]]"
@@ -29,6 +29,7 @@ In real life, [adrenaline](https://en.wikipedia.org/wiki/Adrenaline), also known
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[The Cestus Deception]]* (Mentioned only)
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[The Capture of Imperial Hazard|The Capture of *Imperial Hazard*]]" — [[Star Wars Adventure Journal 10|*Star Wars Adventure Journal* 10]] (reprinted in [[Hyperspace - The Official Star Wars Fan Club|Hyperspace: The Official *Star Wars* Fan Club]]) (First appearance)

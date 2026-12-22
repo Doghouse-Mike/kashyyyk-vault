@@ -1,11 +1,18 @@
 ---
 title: "Category:Trade Federation titles"
+aliases:
+  - "Category:Trade Federation titles"
+source: "https://starwars.fandom.com/wiki/Category:Trade_Federation_titles"
+revision: 13312409
+archived: 2026-12-22
+categories:
+  - "[[Category - Titles by affiliation]]"
+  - "[[Category - Trade Federation]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trade Federation titles
+This is a category page for titles in the [[Trade Federation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

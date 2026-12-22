@@ -1,11 +1,21 @@
 ---
 title: "Category:Sommeliers"
+aliases:
+  - "Category:Sommeliers"
+source: "https://starwars.fandom.com/wiki/Category:Sommeliers"
+revision: 13571749
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for sommeliers, [[Wine|wine]]-tasting experts par excellence.
 
-# Sommeliers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sommelier%27ler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

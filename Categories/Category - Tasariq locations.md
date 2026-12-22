@@ -1,11 +1,22 @@
 ---
 title: "Category:Tasariq locations"
+aliases:
+  - "Category:Tasariq locations"
+source: "https://starwars.fandom.com/wiki/Category:Tasariq_locations"
+revision: 15148572
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Tasar system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Tasariq]].
 
-# Tasariq locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Tasariq)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

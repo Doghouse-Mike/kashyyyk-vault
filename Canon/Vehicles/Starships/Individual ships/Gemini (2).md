@@ -3,8 +3,8 @@ title: "Gemini"
 aliases:
   - "Gemini"
 source: "https://starwars.fandom.com/wiki/Gemini"
-revision: 15563347
-archived: 2026-12-02
+revision: 15895819
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Personal podracers]]"
@@ -51,3 +51,7 @@ The Gemini appeared in the [[2025]] [[Industrial Light & Magic]] [[Star Wars vid
 
 [^Beyond-Victory-1]: [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]]
 [^Date-2]: [*Star Wars: Beyond Victory - A Mixed Reality Playset* from ILM – Exclusive Reveal](https://www.starwars.com/news/star-wars-beyond-victory-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250327153130/https://www.starwars.com/news/star-wars-beyond-victory-announce)) establishes that [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]] takes place around the time of the events of *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[10 BBY]]. Therefore, *Star Wars: Beyond Victory* must take place around 10 [['ABY-BBY' dating system|BBY]].
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B8%E3%82%A7%E3%83%9F%E3%83%8B)

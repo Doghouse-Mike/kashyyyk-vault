@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations in grid square U-13"
+aliases:
+  - "Category:Locations in grid square U-13"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_U-13"
+revision: 12080270
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations in grid square U-13
+This category is for astronomical locations or objects located in [[Standard Galactic Grid|grid]] square U -13.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

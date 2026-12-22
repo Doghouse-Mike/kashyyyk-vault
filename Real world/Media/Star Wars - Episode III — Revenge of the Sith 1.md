@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Episode III: Revenge of the Sith 1"
   - "Star Wars: Episode III - Revenge of the Sith 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_—_Revenge_of_the_Sith_1"
-revision: 15761838
-archived: 2026-12-03
+revision: 15904827
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -118,7 +118,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Bridge (starship) - Legends\|Bridge]] - [[Clothing - Legends\|Clothing]]   - [[Belt - Legends\|Belt]]   - [[Robe - Legends\|Robe]]     - [[Jedi apparel - Legends\|Jedi apparel]] - [[The Force - Legends\|The Force]]   - [[Force power - Legends\|Force power]]     - [[Telekinesis - Legends\|Telekinesis]]     - [[Force sense - Legends\|Force sense]]   - [[Force-sensitive - Legends\|Force-sensitive]] - [[Republic crest - Legends\|Republic crest]] - [[Language - Legends\|Language]]   - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] - [[Planet - Legends\|Planet]] |
+| - [[Bridge (starship) - Legends\|Bridge]] - [[Clothing - Legends\|Clothing]]   - [[Belt - Legends\|Belt]]   - [[Hat - Legends\|Hat]]     - [[Kuati turban]]   - [[Robe - Legends\|Robe]]     - [[Jedi apparel - Legends\|Jedi apparel]] - [[The Force - Legends\|The Force]]   - [[Force power - Legends\|Force power]]     - [[Telekinesis - Legends\|Telekinesis]]     - [[Force sense - Legends\|Force sense]]   - [[Force-sensitive - Legends\|Force-sensitive]] - [[Republic crest - Legends\|Republic crest]] - [[Language - Legends\|Language]]   - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] - [[Planet - Legends\|Planet]] |
 | --- |
 
 ## Notes and references
@@ -133,7 +133,7 @@ Miscellanea
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_III:_%E1%83%A1%E1%83%98%E1%83%97%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%A3%E1%83%A0%E1%83%98%E1%83%A1%E1%83%AB%E1%83%98%E1%83%94%E1%83%91%E1%83%90_1)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_III_%E2%80%94_%E1%83%A1%E1%83%98%E1%83%97%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%A3%E1%83%A0%E1%83%98%E1%83%A1%E1%83%AB%E1%83%98%E1%83%94%E1%83%91%E1%83%90_1)
 - [polski](https://www.ossus.pl/biblioteka/Revenge_of_the_Sith_1)
 
 ## Notes and references

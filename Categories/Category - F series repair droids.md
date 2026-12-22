@@ -1,11 +1,17 @@
 ---
 title: "Category:F series repair droids"
+aliases:
+  - "Category:F series repair droids"
+source: "https://starwars.fandom.com/wiki/Category:F_series_repair_droids"
+revision: 14132367
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - Maintenance droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# F series repair droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

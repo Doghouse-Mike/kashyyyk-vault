@@ -1,11 +1,12 @@
 ---
 title: "Attack on the Ascendant temple"
 source: "https://starwars.fandom.com/wiki/Attack_on_the_Ascendant_temple"
-revision: 15804216
-archived: 2026-12-02
+revision: 15899149
+archived: 2026-12-21
 categories:
   - "[[Category - Ascendant]]"
   - "[[Category - Battles in Wild Space]]"
+  - "[[Category - Battles of the Old Republic-era]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Genocides and massacres]]"
 continuity: "Canon"

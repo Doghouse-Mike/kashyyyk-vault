@@ -1,11 +1,17 @@
 ---
 title: "Category:Geranites"
+aliases:
+  - "Category:Geranites"
+source: "https://starwars.fandom.com/wiki/Category:Geranites"
+revision: 12009658
+archived: 2026-12-21
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Geranites
+This category is for members of the [[Geranite - Legends|Geranite]] [[Species - Legends|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

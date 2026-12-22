@@ -1,11 +1,17 @@
 ---
 title: "Category:Old World locations"
+aliases:
+  - "Category:Old World locations"
+source: "https://starwars.fandom.com/wiki/Category:Old_World_locations"
+revision: 13532519
+archived: 2026-12-22
+categories:
+  - "[[Category - Zakuul locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Old World locations
+Locations within the [[Old World]] on [[Zakuul]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

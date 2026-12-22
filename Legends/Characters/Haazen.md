@@ -4,8 +4,8 @@ aliases:
   - "Darth Hayze"
   - "Haazen Daag"
 source: "https://starwars.fandom.com/wiki/Haazen"
-revision: 15810774
-archived: 2026-12-02
+revision: 15893536
+archived: 2026-12-21
 categories:
   - "[[Category - Cyborgs with prosthetics]]"
   - "[[Category - Fallen Jedi]]"
@@ -259,8 +259,8 @@ It would seem that because Haazen stated that "the Haazens have served the Draay
 [^KotOR-30-8]: [[Knights of the Old Republic 30|*Knights of the Old Republic* 30]]
 [^KotOR-32-9]: [[Knights of the Old Republic 32|*Knights of the Old Republic* 32]]
 [^KotOR-34-10]: [[Knights of the Old Republic 34|*Knights of the Old Republic* 34]]
-[^Faraway-KotOR-34-11]: [*Star Wars: Knights of the Old Republic #34*](https://www.farawaypress.com/comics/swknights/swkotor34.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120319142324/https://www.farawaypress.com/comics/swknights/swkotor34.html))
-[^Faraway-KotOR-9-12]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
+[^Faraway-KotOR-34-11]: [*Star Wars: Knights of the Old Republic #34*](https://www.farawaypress.com/comics/swknights/swkotor34.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120319142324/https://www.farawaypress.com/comics/swknights/swkotor34.html))
+[^Faraway-KotOR-9-12]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
 
 In other languages
 

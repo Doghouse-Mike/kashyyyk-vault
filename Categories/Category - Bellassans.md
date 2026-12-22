@@ -1,11 +1,17 @@
 ---
 title: "Category:Bellassans"
+aliases:
+  - "Category:Bellassans"
+source: "https://starwars.fandom.com/wiki/Category:Bellassans"
+revision: 12000742
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bellassans
+This category is for [[Bellassan|Bellassans]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

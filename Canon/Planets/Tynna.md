@@ -1,8 +1,8 @@
 ---
 title: "Tynna"
 source: "https://starwars.fandom.com/wiki/Tynna"
-revision: 15821199
-archived: 2026-12-02
+revision: 15894218
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems planets]]"
@@ -83,7 +83,7 @@ At some point, the [[Contagion of Tynna]] occurred on Tynna and resulted in a [[
 
 Tynna's senator, Streamdrinker, was part of the Delegation of 2,000 (leadership pictured).
 
-During the [[Clone Wars]],[^Rebel-Files-2] a [[The galaxy|pan-galactic]], three-[[Standard year|year]]-long war between the Republic and the [[Confederacy of Independent Systems|Separatist Alliance]] that began in [[22 BBY]],[^Timelines-7] the Separatists occupied Tynna, but the Republic retaliated by sending at least one [[Commando|commando]] [[Squad|squad]] there. Inspired by the Republic's success at the [[Battle of Ryloth]], the commandos liaised with local freedom fighters on Tynna to [[Saboteur|sabotage]] and harrass the Separatists. The Republic achieved a degree of success on Tynna but drew criticism about unfairly exposing the local citizens to reprisals from the occupation forces.[^Front-Lines-3]
+During the [[Clone Wars]],[^Rebel-Files-2] a [[The galaxy|pan-galactic]], three-[[Standard year|year]]-long war between the Republic and the [[Confederacy of Independent Systems|Separatist Alliance]] that began in [[22 BBY]],[^Timelines-7] the Separatists occupied Tynna, but the Republic retaliated by sending at least one [[Commando|commando]] [[Squad|squad]] there. Inspired by the Republic's success at the [[Battle of Ryloth]], the commandos liaised with local freedom fighters on Tynna to [[Saboteur|sabotage]] and harass the Separatists. The Republic achieved a degree of success on Tynna but drew criticism about unfairly exposing the local citizens to reprisals from the occupation forces.[^Front-Lines-3]
 
 Toward the end of the Clone Wars, [[Senator]] [[Streamdrinker]], who represented Tynna in the Republic's [[Galactic Senate]], joined around two thousand legislators known as the [[Delegation of 2,000]] in signing the [[Petition of 2,000]]. The petition acted as a formal protest calling for the Republic [[Supreme Chancellor]] [[Darth Sidious|Sheev Palpatine]] to give up his [[Emergency Powers Act|emergency powers]] and seek peace with the Separatists. The petition was presented during a full Senate session.[^Rebel-Files-2]
 
@@ -128,7 +128,7 @@ Tynna was the [[Homeworld|homeworld]] of the Tynnans,[^Rebel-Files-2] a [[Specie
 
 Tynna in *Star Wars* Legends
 
-Tynna was first introduced into the current *[[Star Wars]]* [[Canon|canon]] when it was mapped in the [[Star Wars - Build the Millennium Falcon 52|fifty-second issue]] of [[De Agostini]]'s magazine series *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]*,[^BMF-52-13] published around [[December 30]], [[2015]].[^BMFdate-14] Originating in [[Star Wars Legends|*Star Wars* Legends]] continuity, the [[Planet - Legends|planet]][^NJO-15] [[Tynna - Legends|Tynna]] was first mentioned in the [[1979]] novel *[[Han Solo's Revenge]]*, the second volume in [[Brian Daley]]'s *[[Star Wars - The Han Solo Adventures|Star Wars: The Han Solo Adventures]]* trilogy.[^HSR-16]
+Tynna was first introduced into the current *[[Star Wars]]* [[Canon|canon]] when it was mapped in the [[Star Wars - Build the Millennium Falcon 52|fifty-second issue]] of [[DeAgostini|De Agostini]]'s magazine series *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]*,[^BMF-52-13] published around [[December 30]], [[2015]].[^BMFdate-14] Originating in [[Star Wars Legends|*Star Wars* Legends]] continuity, the [[Planet - Legends|planet]][^NJO-15] [[Tynna - Legends|Tynna]] was first mentioned in the [[1979]] novel *[[Han Solo's Revenge]]*, the second volume in [[Brian Daley]]'s *[[Star Wars - The Han Solo Adventures|Star Wars: The Han Solo Adventures]]* trilogy.[^HSR-16]
 
 In Legends, Tynna was first pictured in [[Daniel Wallace]]'s [[1998]] reference book *[[The Essential Guide to Planets and Moons]]*, the fourth book in [[Del Rey]]'s *[[Star Wars - Essential Guides|Star Wars: Essential Guides]]* series.[^EGPM-17] It then made its first Legends appearance in [[James Luceno]]'s [[2000]] novel *[[The New Jedi Order - Agents of Chaos II - Jedi Eclipse|The New Jedi Order: Agents of Chaos II: Jedi Eclipse]]*, the fifth installment of the *[[Star Wars - The New Jedi Order|Star Wars: The New Jedi Order]]* series.[^NJO-15]
 
@@ -171,7 +171,7 @@ In Legends, Tynna was first pictured in [[Daniel Wallace]]'s [[1998]] reference 
 [^MandoVGDate-11]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]* depicts the state of [[The galaxy|the galaxy]] during the events of [[The Mandalorian Season One|Seasons One]] through [[The Mandalorian Season Three|Three]] of *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*, which take place in [[9 ABY]] per the reasoning here.
 [^Catalyst-12]: *[[Catalyst - A Rogue One Novel|Catalyst: A Rogue One Novel]]*
 [^BMF-52-13]: [[Star Wars - Build the Millennium Falcon 52|*Star Wars: Build the Millennium Falcon* 52]] [[Guide to the Galaxy|Guide to the Galaxy: The History of Neimoidia]]
-[^BMFdate-14]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[De Agostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, [[Star Wars - Build the Millennium Falcon 52|*Star Wars: Build the Millennium Falcon* 52]] was published around [[December 30]], 2015.
+[^BMFdate-14]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[DeAgostini|De Agostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, [[Star Wars - Build the Millennium Falcon 52|*Star Wars: Build the Millennium Falcon* 52]] was published around [[December 30]], 2015.
 [^NJO-15]: *[[The New Jedi Order - Agents of Chaos II - Jedi Eclipse|The New Jedi Order: Agents of Chaos II: Jedi Eclipse]]*
 [^HSR-16]: *[[Han Solo's Revenge]]*
 [^EGPM-17]: *[[The Essential Guide to Planets and Moons]]*

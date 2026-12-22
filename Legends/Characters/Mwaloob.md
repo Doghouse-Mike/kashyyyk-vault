@@ -1,10 +1,10 @@
 ---
 title: "Mwaloob"
 source: "https://starwars.fandom.com/wiki/Mwaloob"
-revision: 14666846
-archived: 2026-12-02
+revision: 15893336
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
+  - "[[Category - Aquala]]"
   - "[[Category - Criminals]]"
   - "[[Category - Healers and doctors]]"
   - "[[Category - Legends articles]]"
@@ -33,7 +33,7 @@ tags:
 > ―Hal Horn
 >
 
-**Mwaloob** was a [[Gender - Legends|male]] [[Aqualish - Legends|Aqualish]] [[Medic - Legends|medic]] who lived during the [[Time - Legends|time]] of the [[Galactic Civil War - Legends|Galactic Civil War]].[^AED-1]
+**Mwaloob** was a [[Gender - Legends|male]] [[Aquala - Legends|Aquala]] [[Aqualish - Legends|Aqualish]] [[Medic - Legends|medic]] who lived during the [[Time - Legends|time]] of the [[Galactic Civil War - Legends|Galactic Civil War]].[^AED-1]
 
 ## Behind the scenes
 

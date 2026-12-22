@@ -4,8 +4,8 @@ aliases:
   - "Meatbag/Legends"
   - "Meatbags"
 source: "https://starwars.fandom.com/wiki/Meatbag/Legends"
-revision: 15778592
-archived: 2026-12-02
+revision: 15895270
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Phrases]]"
@@ -34,6 +34,7 @@ The term was first used within the *[[Star Wars]]* franchise by HK-47 from *[[St
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[The Old Republic - Revan|The Old Republic: Revan]]* (and [[The Old Republic - Revan (audiobook)|audiobook]])
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*

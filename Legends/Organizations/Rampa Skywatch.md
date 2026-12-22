@@ -1,8 +1,8 @@
 ---
 title: "Rampa Skywatch"
 source: "https://starwars.fandom.com/wiki/Rampa_Skywatch"
-revision: 14982883
-archived: 2026-12-02
+revision: 15905948
+archived: 2026-12-21
 categories:
   - "[[Category - Corporate Sector Authority fleets]]"
   - "[[Category - Legends articles]]"
@@ -17,7 +17,7 @@ tags:
 > | | |
 > |---|---|
 > | **General information** | |
-> | Location(s) | [[Rampa Rapids]][^TCSWE-1] |
+> | Location(s) | [[Rampa Rapids - Legends\|Rampa Rapids]][^TCSWE-1] |
 > | **Other information** | |
 > | Affiliation | [[Corporate Sector Authority - Legends\|Corporate Sector Authority]][^TEA-2] |
 
@@ -26,7 +26,7 @@ tags:
 > ―[[Sonniod - Legends|Sonniod]] to [[Han Solo - Legends|Han Solo]]
 >
 
-The **Rampa Skywatch** was a space military unit[^TCSWE-1] of the [[Corporate Sector Authority - Legends|Corporate Sector Authority]].[^TEA-2] It was tasked to intercept [[Smuggler - Legends|smugglers]] along the [[Rampa Rapids]].[^TCSWE-1] Due to the lack of water on the world [[Rampa III]], the route was used by smugglers to supply the planet from the nearby planet [[R'alla]]. However, it was strictly controlled by CSA [[Gunship - Legends|gunships]].[^TEA-2]
+The **Rampa Skywatch** was a space military unit[^TCSWE-1] of the [[Corporate Sector Authority - Legends|Corporate Sector Authority]].[^TEA-2] It was tasked to intercept [[Smuggler - Legends|smugglers]] along the [[Rampa Rapids - Legends|Rampa Rapids]].[^TCSWE-1] Due to the lack of water on the world [[Rampa III]], the route was used by smugglers to supply the planet from the nearby planet [[R'alla]]. However, it was strictly controlled by CSA [[Gunship - Legends|gunships]].[^TEA-2]
 
 ## History
 

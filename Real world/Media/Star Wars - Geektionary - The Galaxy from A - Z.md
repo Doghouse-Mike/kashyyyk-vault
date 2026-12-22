@@ -6,8 +6,8 @@ aliases:
   - "Star Wars: Geektionary"
   - "Star Wars: Geektionary: The Galaxy From A To Z"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Geektionary:_The_Galaxy_from_A_-_Z"
-revision: 15815032
-archived: 2026-12-03
+revision: 15905425
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - 2018 releases]]"
@@ -23,9 +23,11 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Attribution information** | |
+> | Author(s) | • Philippe François (Original French)[^Book-interior-1]<br>• Frédéric Hugot (Original French)[^Book-interior-1]<br>• Thibaud Villanova (Original French)[^Book-interior-1]<br>• [[Patrice Girod]] (French preface)[^Book-interior-1]<br>• Philippe Touboul (English translation)[^Book-interior-1]<br>• Xavier Hanart (English translation)[^Book-interior-1]<br>• Josh Winning (English adaptation)[^Book-interior-1]<br>• [[Natalie Clubb]] (English adaptation)[^Book-interior-1] |
 > | **Publication information** | |
-> | Publisher | • Hachette Livre<br>• [[Egmont]] UK Ltd |
-> | Release date | • [[November 15]], [[2017]][^Hachette-1]<br>• [[October 4]], [[2018]][^Egmont-2] |
+> | Publisher | • Hachette Livre[^Hachette-2]<br>• [[Egmont]] UK Ltd[^Egmont-3] |
+> | Release date | • [[November 15]], [[2017]][^Hachette-2]<br>• [[October 4]], [[2018]][^Egmont-3] |
 > | Media type | Hardcover |
 > | Pages | 464 |
 > | Dimensions | 6 × 1.2 × 8.5 inches |
@@ -46,25 +48,25 @@ tags:
 
 ## Continuity
 
-- Page 7 says that [[74-Z speeder bike]] is 3.2 [[Meter|meters]] long, however other sources state it was 3.3 meters long.[^ESOV-3]
-- Page 10 says that [[A - SF-01 B-wing starfighter|A/SF-01 B-wing starfighter]] main body is 17 [[Meter|meters]] long, however other sources state it was 16.9 meters long.[^Databank-4]
-- Page 11 says that [[Acklay|Acklays]] are 3 [[Meter|meters]] tall, however other sources state they were 3.05 meters tall[^SWCE-5]
-- Page 73 says that Clone Commander Rigs attempted to kill [[Yoda]] during Order 66, however other sources state it was [[Gree (clone trooper)|CC-1004]] "Gree".[^ROTS-6]
-- Page 94 says that [[Darth Sidious|Palpatine]] forced Vader to build [[Fortress Vader|his castle]] on [[Mustafar]] as a humiliation, despite Vader himself choosing the site.[^DOTS-20-7]
-- Page 94 states that Fortress Vader was 'completed [[5 BBY|5 years before the Battle of Yavin]]', however other sources state that is was constructed 46 years before the [[Hosnian Cataclysm|Starkiller incident]], which would make it [[12 BBY]].[^TROS-VD-8]
-- Page 96 states that the [[DS-1 Orbital Battle Station|First Death Star]] was armed with 5,000 batteries of [[Turbolaser|turbolasers]], however other sources says it had 27,000 turbolaser batteries.[^S-S-9]
-- Page 97 states that Darth Vader was the sole Imperial survivor of the Battle of Yavin, however [[Iden Versio]] is also known to have survived.[^BF-II-IS-10]
-- Throughout the book, the [[Vuutun Palaa]] is misidentified as the [[Saak'ak]].[^Vehicle-Encyclopedia-11]
-- Page 137 states that [[Garazeb Orrelios]] was the only member of the [[Spectres]] to have military experience, however [[Kanan Jarrus]] and [[C1-10P]] both served in the [[Republic Military]] during the [[Clone Wars]].[^Kanan-1-12][^Homecoming-13]
-- Page 139 states that [[Anakin Skywalker]] intervened and saved [[Ahsoka Tano]]'s life from [[Grievous]]. However, Anakin was in a separate room with [[Captain]] [[Rex]], surrounded by [[Battle droid|battle droids]].[^DOAD-14]
-- Page 142 states that [[Gial Ackbar]] served as [[Grand Admiral]] of the [[New Republic Defense Fleet|New Republic Defence Fleet]], however Ackbar said that he was a [[Fleet Admiral]], and the rank of Grand Admiral did not exist in the New Republic's military hierarchy.[^Aftermath-15][^Life-Debt-16]
+- Page 7 says that [[74-Z speeder bike]] is 3.2 [[Meter|meters]] long, however other sources state it was 3.3 meters long.[^ESOV-4]
+- Page 10 says that [[A - SF-01 B-wing starfighter|A/SF-01 B-wing starfighter]] main body is 17 [[Meter|meters]] long, however other sources state it was 16.9 meters long.[^Databank-5]
+- Page 11 says that [[Acklay|Acklays]] are 3 [[Meter|meters]] tall, however other sources state they were 3.05 meters tall[^SWCE-6]
+- Page 73 says that Clone Commander Rigs attempted to kill [[Yoda]] during Order 66, however other sources state it was [[Gree (clone trooper)|CC-1004]] "Gree".[^ROTS-7]
+- Page 94 says that [[Darth Sidious|Palpatine]] forced Vader to build [[Fortress Vader|his castle]] on [[Mustafar]] as a humiliation, despite Vader himself choosing the site.[^DOTS-20-8]
+- Page 94 states that Fortress Vader was 'completed [[5 BBY|5 years before the Battle of Yavin]]', however other sources state that is was constructed 46 years before the [[Hosnian Cataclysm|Starkiller incident]], which would make it [[12 BBY]].[^TROS-VD-9]
+- Page 96 states that the [[DS-1 Orbital Battle Station|First Death Star]] was armed with 5,000 batteries of [[Turbolaser|turbolasers]], however other sources says it had 27,000 turbolaser batteries.[^S-S-10]
+- Page 97 states that Darth Vader was the sole Imperial survivor of the Battle of Yavin, however [[Iden Versio]] is also known to have survived.[^BF-II-IS-11]
+- Throughout the book, the [[Vuutun Palaa]] is misidentified as the [[Saak'ak]].[^Vehicle-Encyclopedia-12]
+- Page 137 states that [[Garazeb Orrelios]] was the only member of the [[Spectres]] to have military experience, however [[Kanan Jarrus]] and [[C1-10P]] both served in the [[Republic Military]] during the [[Clone Wars]].[^Kanan-1-13][^Homecoming-14]
+- Page 139 states that [[Anakin Skywalker]] intervened and saved [[Ahsoka Tano]]'s life from [[Grievous]]. However, Anakin was in a separate room with [[Captain]] [[Rex]], surrounded by [[Battle droid|battle droids]].[^DOAD-15]
+- Page 142 states that [[Gial Ackbar]] served as [[Grand Admiral]] of the [[New Republic Defense Fleet|New Republic Defence Fleet]], however Ackbar said that he was a [[Fleet Admiral]], and the rank of Grand Admiral did not exist in the New Republic's military hierarchy.[^Aftermath-16][^Life-Debt-17]
 - Page 144 states that [[Jon Vander]] launched a [[Proton torpedo|torpedo]] at the Death Star during the Battle of Yavin but it failed to go in the [[Thermal exhaust port|exhaust port]], despite saying on the previous page that he never had a chance to fire a torpedo before being shot down.
-- Page 230 states that upon Luke Skywalker leaving [[Dagobah]] to head to [[Bespin]], Yoda lamented that he was their last hope with [[Obi-Wan Kenobi|Kenobi]] reminding him that there was another. However, the conversation was actually the other way around.[^ESB-17]
-- Page 292 states that the [[Finalizer]] was the [[First Order]]'s [[Flagship|flagship]]. However, the ship only served as the flagship of [[Armitage Hux|General Armitage Hux]] and [[Ben Solo|Kylo Ren]], not the entire First Order.[^Star-Wars-Episode-VII-The-Force-Awakens-18]
-- Page 352 misspelled [[Delphidian]] as Delphinian.[^TFAVD-19]
-- Page 363 states that the [[Self-Propelled Heavy Artillery|SPHA-T]] required a crew of 15 [[Clone trooper|clone troopers]]. However, other sources state that the walker required 30 crew members.[^SPHAT-DB-20]
-- Page 374 states that [[Lieutenant]] [[Taidu Sefla]] was the highest ranking member of [[Rogue One]]. However, Captain [[Cassian Jeron Andor|Cassian Andor]] was a higher rank.[^R1-21]
-- Page 375 states that [[501st Legion|Imperial forces]] destroyed the [[Tantive IV]] following its [[Secret mission to Tatooine|capture]]. However, the [[Starship|ship]] survived until [[35 ABY]].[^TROS-22]
+- Page 230 states that upon Luke Skywalker leaving [[Dagobah]] to head to [[Bespin]], Yoda lamented that he was their last hope with [[Obi-Wan Kenobi|Kenobi]] reminding him that there was another. However, the conversation was actually the other way around.[^ESB-18]
+- Page 292 states that the [[Finalizer]] was the [[First Order]]'s [[Flagship|flagship]]. However, the ship only served as the flagship of [[Armitage Hux|General Armitage Hux]] and [[Ben Solo|Kylo Ren]], not the entire First Order.[^Star-Wars-Episode-VII-The-Force-Awakens-19]
+- Page 352 misspelled [[Delphidian]] as Delphinian.[^TFAVD-20]
+- Page 363 states that the [[Self-Propelled Heavy Artillery|SPHA-T]] required a crew of 15 [[Clone trooper|clone troopers]]. However, other sources state that the walker required 30 crew members.[^SPHAT-DB-21]
+- Page 374 states that [[Lieutenant]] [[Taidu Sefla]] was the highest ranking member of [[Rogue One]]. However, Captain [[Cassian Jeron Andor|Cassian Andor]] was a higher rank.[^R1-22]
+- Page 375 states that [[501st Legion|Imperial forces]] destroyed the [[Tantive IV]] following its [[Secret mission to Tatooine|capture]]. However, the [[Starship|ship]] survived until [[35 ABY]].[^TROS-23]
 
 ## Media
 
@@ -112,7 +114,7 @@ Organisms
 
 Droid models
 
-| - [[8D-series smelter droid\|8D series]] - [[Assassin droid]]   - [[IG-series]] - [[Astromech droid]]   - [[R-series]]     - [[BB-series astromech droid]]     - [[R2-series astromech droid]]     - [[R4 astromech droid]]     - [[R5 series astromech droid]] - [[Battle droid]]   - [[B1-series battle droid]]     - [[OOM-series battle droid]]   - [[Droideka]]   - [[DSD1 dwarf spider droid]]   - [[IG-100 MagnaGuard]]   - [[IG-227 Hailfire-class droid tank]] - [[Cam droid]] - [[GTAW welding droid]] - [[I2-CG droid]] - [[Interrogation droid\|Interrogator droid]]   - [[IT-000 interrogator droid]]   - [[IT-O interrogation droid\|IT-O Interrogation Unit]] - [[Labor droid]]   - [[ASP-7 labor droid]]   - [[DUM-series pit droid]]   - [[Loader droid (2)\|Loader droid]]     - [[Binary loadlifter]] (Indirect mention only)     - [[Heavy loader droid]]   - [[SE-2 worker droid]] - [[Medical droid]]   - [[2-1B surgical droid]]   - [[FX-7 medical assistant droid]] - [[Power droid]]   - [[GNK-series power droid]] - [[Probe droid]]   - [[DRK-1 Dark Eye probe droid]] - [[Protocol droid]]   - [[3PO-series protocol droid]]   - [[LOM-series protocol droid]]   - [[RA-7 protocol droid]] - [[Service droid]]   - [[GA-series servant droid\|GA servant droid]]   - [[L-1g general purpose droid]] (as L-1 [[Tactical droid\|tactical droid]]) - [[Remote]]   - [[Marksman-H training remote]] - [[Supervisor droid]]   - [[EV-series supervisor droid]] |
+| - [[8D-series smelter droid\|8D series]] - [[Assassin droid]]   - [[IG-series]] - [[Astromech droid]]   - [[R-series]]     - [[BB-series astromech droid]]     - [[R2-series astromech droid]]     - [[R4-series astromech droid\|R4 astromech droid]]     - [[R5 series astromech droid]] - [[Battle droid]]   - [[B1-series battle droid]]     - [[OOM-series battle droid]]   - [[Droideka]]   - [[DSD1 dwarf spider droid]]   - [[IG-100 MagnaGuard]]   - [[IG-227 Hailfire-class droid tank]] - [[Cam droid]] - [[GTAW welding droid]] - [[I2-CG droid]] - [[Interrogation droid\|Interrogator droid]]   - [[IT-000 interrogator droid]]   - [[IT-O interrogation droid\|IT-O Interrogation Unit]] - [[Labor droid]]   - [[ASP-7 labor droid]]   - [[DUM-series pit droid]]   - [[Loader droid (2)\|Loader droid]]     - [[Binary loadlifter]] (Indirect mention only)     - [[Heavy loader droid]]   - [[SE-2 worker droid]] - [[Medical droid]]   - [[2-1B surgical droid]]   - [[FX-7 medical assistant droid]] - [[Power droid]]   - [[GNK-series power droid]] - [[Probe droid]]   - [[DRK-1 Dark Eye probe droid]] - [[Protocol droid]]   - [[3PO-series protocol droid]]   - [[LOM-series protocol droid]]   - [[RA-7 protocol droid]] - [[Service droid]]   - [[GA-series servant droid\|GA servant droid]]   - [[L-1g general purpose droid]] (as L-1 [[Tactical droid\|tactical droid]]) - [[Remote]]   - [[Marksman-H training remote]] - [[Supervisor droid]]   - [[EV-series supervisor droid]] |
 | --- |
 
 Events
@@ -152,28 +154,29 @@ Miscellanea
 
 ## Notes and references
 
-[^Hachette-1]: [Geektionnaire Star Wars](https://www.hachette.fr/livre/geektionnaire-star-wars-9782011461261) on [[Hachette Jeunesse]]'s [official website](https://www.hachette.fr): "Paru le: 15 Novembre 2017" ([backup link](https://web.archive.org/web/20200703201649/https://www.hachette.fr/livre/geektionnaire-star-wars-9782011461261))
-[^Egmont-2]: [Star Wars: Geektionary: The Galaxy From A To Z](https://web.archive.org/web/20181130050914/https://www.egmont.co.uk/books/star-wars-geektionary-the-galaxy-from-a-to-z/9781405284790) on [[Egmont]]'s [official United Kingdom website](https://www.egmont.com)  ([original link](https://www.egmont.co.uk/books/star-wars-geektionary-the-galaxy-from-a-to-z/9781405284790) is obsolete)
-[^ESOV-3]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
-[^Databank-4]: [B-wing Fighter](https://www.starwars.com/databank/b-wing-fighter) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20211108111222/https://www.starwars.com/databank/b-wing-fighter))
-[^SWCE-5]: *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]*
-[^ROTS-6]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^DOTS-20-7]: [[Darth Vader (2017) 20|*Darth Vader* (2017) 20]]
-[^TROS-VD-8]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
-[^S-S-9]: *[[Starships and Speeders]]*
-[^BF-II-IS-10]: *[[Battlefront II - Inferno Squad|Battlefront II: Inferno Squad]]*
-[^Vehicle-Encyclopedia-11]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
-[^Kanan-1-12]: [[Kanan 1|*Kanan* 1]]
-[^Homecoming-13]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Homecoming]]"
-[^DOAD-14]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Downfall of a Droid]]"
-[^Aftermath-15]: [[Aftermath (novel)|*Aftermath*]]
-[^Life-Debt-16]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*
-[^ESB-17]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
-[^Star-Wars-Episode-VII-The-Force-Awakens-18]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
-[^TFAVD-19]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
-[^SPHAT-DB-20]: [Self-Propelled Heavy Artillery Turbolaser (SPHA-T)](https://www.starwars.com/databank/self-propelled-heavy-artillery-turbolaser-spha-t) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910041518/https://www.starwars.com/databank/self-propelled-heavy-artillery-turbolaser-spha-t))
-[^R1-21]: *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*
-[^TROS-22]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^Book-interior-1]: ***Star Wars: Geektionary: The Galaxy from A - Z***
+[^Hachette-2]: [Geektionnaire Star Wars](https://www.hachette.fr/livre/geektionnaire-star-wars-9782011461261) on [[Hachette Jeunesse]]'s [official website](https://www.hachette.fr): "Paru le: 15 Novembre 2017" ([backup link](https://web.archive.org/web/20200703201649/https://www.hachette.fr/livre/geektionnaire-star-wars-9782011461261))
+[^Egmont-3]: [Star Wars: Geektionary: The Galaxy From A To Z](https://web.archive.org/web/20181130050914/https://www.egmont.co.uk/books/star-wars-geektionary-the-galaxy-from-a-to-z/9781405284790) on [[Egmont]]'s [official United Kingdom website](https://www.egmont.com)  ([original link](https://www.egmont.co.uk/books/star-wars-geektionary-the-galaxy-from-a-to-z/9781405284790) is obsolete)
+[^ESOV-4]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
+[^Databank-5]: [B-wing Fighter](https://www.starwars.com/databank/b-wing-fighter) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20211108111222/https://www.starwars.com/databank/b-wing-fighter))
+[^SWCE-6]: *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]*
+[^ROTS-7]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^DOTS-20-8]: [[Darth Vader (2017) 20|*Darth Vader* (2017) 20]]
+[^TROS-VD-9]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
+[^S-S-10]: *[[Starships and Speeders]]*
+[^BF-II-IS-11]: *[[Battlefront II - Inferno Squad|Battlefront II: Inferno Squad]]*
+[^Vehicle-Encyclopedia-12]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
+[^Kanan-1-13]: [[Kanan 1|*Kanan* 1]]
+[^Homecoming-14]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Homecoming]]"
+[^DOAD-15]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Downfall of a Droid]]"
+[^Aftermath-16]: [[Aftermath (novel)|*Aftermath*]]
+[^Life-Debt-17]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*
+[^ESB-18]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
+[^Star-Wars-Episode-VII-The-Force-Awakens-19]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
+[^TFAVD-20]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
+[^SPHAT-DB-21]: [Self-Propelled Heavy Artillery Turbolaser (SPHA-T)](https://www.starwars.com/databank/self-propelled-heavy-artillery-turbolaser-spha-t) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910041518/https://www.starwars.com/databank/self-propelled-heavy-artillery-turbolaser-spha-t))
+[^R1-22]: *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*
+[^TROS-23]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
 
 ## External links
 

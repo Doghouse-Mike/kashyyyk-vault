@@ -1,8 +1,8 @@
 ---
 title: "Jasa Plynn"
 source: "https://starwars.fandom.com/wiki/Jasa_Plynn"
-revision: 15813761
-archived: 2026-12-02
+revision: 15904687
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Businesspeople]]"
@@ -19,6 +19,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Jasa Plynn
+> ![JasaPlynn-YJA-BellandtheBand|250](https://static.wikia.nocookie.net/starwars/images/9/9a/JasaPlynn-YJA-BellandtheBand.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Descriptive information** | |

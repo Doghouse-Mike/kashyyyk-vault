@@ -3,8 +3,8 @@ title: "Singing Stone"
 aliases:
   - "Twi'lek singing stone"
 source: "https://starwars.fandom.com/wiki/Singing_Stone"
-revision: 15880084
-archived: 2026-12-03
+revision: 15898529
+archived: 2026-12-21
 categories:
   - "[[Category - Crystals]]"
   - "[[Category - Gemstones]]"
@@ -72,6 +72,7 @@ The singing stone in the canon continuity was first pictured as a blue stone nam
 
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* (First appearance)
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Notes and references
 

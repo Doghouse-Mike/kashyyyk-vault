@@ -1,8 +1,8 @@
 ---
 title: "Camtono"
 source: "https://starwars.fandom.com/wiki/Camtono"
-revision: 15834719
-archived: 2026-12-02
+revision: 15899227
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Containers]]"
@@ -60,17 +60,19 @@ Camtonos could notably be used to store [[Galactic Credit Standard|credits]], ex
 
 Willrow Hood carried a camtono in Cloud City.
 
-A [[Gender|male]] [[Human|human]] named [[Willrow Hood]][^Card-Trader-7] was seen transporting a camtono under his arm at multiple points in his life,[^SW22-8][^SWU-9] including when [[Baron Administrator]] [[Landonis Balthazar Calrissian|Lando Calrissian]] told the people of [[Cloud City]] to evacuate due to the [[Escape from Cloud City|Imperial threat]].[^ESB-10]
+Between [[19 BBY]] and [[18 BBY]],[^IRRBDate-7] the [[Inquisitor]] [[Thirteenth Sister|Iskat Akaris]] used a camtono to carry a [[Unidentified lightsaber (Morgest)|lightsaber]] she retrieved from the trader [[Morgest]] on[^IRRB-8] the [[Planet|planet]][^CGSWG-9] [[Takodana]]. She returned to [[Inquisitorius Headquarters]] on [[Coruscant]] and turned the container and its contents over to her superior, [[The Grand Inquisitor|the Grand Inquisitor]].[^IRRB-8]
 
-By [[3 ABY]],[^OutlawsDate-11] a camtono had been stored in a [[Flooded cave|flooded cave]] over looking [[Kadùa Village]] on the [[Outer Rim Territories|Outer Rim]] [[Moon|moon]] [[Toshara]].[^Outlaws-6] By the same [[Standard year|year]],[^OutlawsDate-11] a sapphire colored camtono had been stashed in a container on the Outer Rim [[Planet|planet]] [[Akiva]] at [[Mozampa Farm]] in the [[Myrra Valley]] region.[^Outlaws-6]
+A [[Gender|male]] [[Human|human]] named [[Willrow Hood]][^Card-Trader-10] was seen transporting a camtono under his arm at multiple points in his life,[^SW22-11][^SWU-12] including when [[Baron Administrator]] [[Landonis Balthazar Calrissian|Lando Calrissian]] told the people of [[Cloud City]] to evacuate due to the [[Escape from Cloud City|Imperial threat]].[^ESB-13]
 
-In 3 [['ABY-BBY' dating system|ABY]],[^OutlawsDate-11] the [[Thief|thief]] [[Kay Vess]] found and looted both camtonos on Toshara and Akiva. Around the same time, [[Nix]], Vess's [[Merqaal|merqaal]] companion, found a jade colored camtono and stashed it in his nest aboard the *[[Trailblazer]]*, Vess's [[EML-850 light freighter]]. Vess later found the camtono while cleaning up Nix's mess.[^Outlaws-6]
+By [[3 ABY]],[^OutlawsDate-14] a camtono had been stored in a [[Flooded cave|flooded cave]] over looking [[Kadùa Village]] on the [[Outer Rim Territories|Outer Rim]] [[Moon|moon]] [[Toshara]].[^Outlaws-6] By the same [[Standard year|year]],[^OutlawsDate-14] a sapphire colored camtono had been stashed in a container on the Outer Rim planet [[Akiva]] at [[Mozampa Farm]] in the [[Myrra Valley]] region.[^Outlaws-6]
+
+In 3 [['ABY-BBY' dating system|ABY]],[^OutlawsDate-14] the [[Thief|thief]] [[Kay Vess]] found and looted both camtonos on Toshara and Akiva. Around the same time, [[Nix]], Vess's [[Merqaal|merqaal]] companion, found a jade colored camtono and stashed it in his nest aboard the *[[Trailblazer]]*, Vess's [[EML-850 light freighter]]. Vess later found the camtono while cleaning up Nix's mess.[^Outlaws-6]
 
 Assumption ends here.
 
 Shortly after the [[Battle of Endor]] and [[Imperial Military]]'s withdrawal from [[Tatooine]], the [[Mining Collective]] arrived in the small town of [[Freetown|Mos Pelgo]]. As he escaped into [[Desert|desert]], [[Sheriff]] [[Cobb Vanth]] stole a camtono from the collective. This contained a number of [[Silicax oxalate|silicax oxalate]] crystals, which he used to buy a [[Boba Fett's armor|set of]] [[Mandalorian armor]] from [[Jawa|Jawas]], who stole the armor from [[Boba Fett]]. He then returned to Mos Pelgo and, using the armor, [[Liberation of Mos Pelgo|liberated]] the town.[^Chapter-9-2]
 
-In [[9 ABY]],[^Mandalorian-date-12] "[[The Client|the Client]]" hired the [[Bounty hunter|bounty hunter]] known as [[Din Djarin|"the Mandalorian"]] to recover a [[Din Grogu|child]] on the [[Planet|planet]] [[Arvala-7]] in exchange for [[Beskar|beskar]] ingots carried in a[^Chapter-1-4] [[Locris Syndicated Securities]] [[ICM-683]] model camtono.[^Mando-Visual-Guide-13] Having accomplished the mission, the Mandalorian received the beskar and transported it to his [[The Tribe|tribe's]] [[Nevarro Mandalorian covert|covert]], where he provided the contents inside to [[The Armorer|the Armorer]] to forge a full cuirass. Later, when the Mandalorian expressed doubts about the ethics of the Client, [[Greef Karga]], head of the [[Bounty Hunters' Guild]], suggested that he should forget about it and buy himself a camtono of [[Spice|spice]].[^Chapter-3-1]
+In [[9 ABY]],[^Mandalorian-date-15] "[[The Client|the Client]]" hired the [[Bounty hunter|bounty hunter]] known as [[Din Djarin|"the Mandalorian"]] to recover a [[Din Grogu|child]] on the [[Planet|planet]] [[Arvala-7]] in exchange for [[Beskar|beskar]] ingots carried in a[^Chapter-1-4] [[Locris Syndicated Securities]] [[ICM-683]] model camtono.[^Mando-Visual-Guide-16] Having accomplished the mission, the Mandalorian received the beskar and transported it to his [[The Tribe|tribe's]] [[Nevarro Mandalorian covert|covert]], where he provided the contents inside to [[The Armorer|the Armorer]] to forge a full cuirass. Later, when the Mandalorian expressed doubts about the ethics of the Client, [[Greef Karga]], head of the [[Bounty Hunters' Guild]], suggested that he should forget about it and buy himself a camtono of [[Spice|spice]].[^Chapter-3-1]
 
 The [[Pyke Syndicate]] used camtonos to store [[Galactic Credit Standard|credits]] and explosives. One camtono with explosives was used to cause an [[Destruction of Garsa Fwip's Sanctuary|explosion]] in the cantina [[Garsa Fwip's Sanctuary|Sanctuary]].[^Comes-a-Stranger-3]
 
@@ -81,7 +83,7 @@ The [[Pyke Syndicate]] used camtonos to store [[Galactic Credit Standard|credits
 > ―[[Jon Favreau]], on the camtono's appearance in *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*
 >
 
-The camtono prop in *[[Star Wars - Episode V The Empire Strikes Back|The Empire Strikes Back]]* was an ordinary ice cream maker. This was noticed by fans, and the character apparently fleeing Cloud City clutching an ice cream machine developed a humorous cult following.[^SWBlog-15][^Insider49-16] The creators of [[Star Wars - The Mandalorian|*The Mandalorian*]] took the name from a viral internet video where a toddler mispronounces "ice cream" as "camtono."[^Camtono-17][^Mandalorian-Vanity-Fair-18]
+The camtono prop in *[[Star Wars - Episode V The Empire Strikes Back|The Empire Strikes Back]]* was an ordinary ice cream maker. This was noticed by fans, and the character apparently fleeing Cloud City clutching an ice cream machine developed a humorous cult following.[^SWBlog-18][^Insider49-19] The creators of [[Star Wars - The Mandalorian|*The Mandalorian*]] took the name from a viral internet video where a toddler mispronounces "ice cream" as "camtono."[^Camtono-20][^Mandalorian-Vanity-Fair-21]
 
 ## Appearances
 
@@ -118,7 +120,7 @@ The camtono prop in *[[Star Wars - Episode V The Empire Strikes Back|The Empire 
 - [SWCA 2022: 5 Product Reveals We Love from the *Star Wars* Merchandise Sneak Peek Panel](https://www.starwars.com/news/swca-2022-disney-parks-merchandise-panel) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220528220823/https://www.starwars.com/news/swca-2022-disney-parks-merchandise-panel)) (Picture only)
 - *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]*
 - *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Camtono](https://starwarsunlimited.com/cards?cid=6192547438)  ([backup link](https://megalodon.jp/2026-1118-1856-22/https://starwarsunlimited.com:443/cards?cid=6192547438))
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Camtono](https://starwarsunlimited.com/cards?cid=6192547438)  (content now obsolete; [backup link](https://megalodon.jp/2026-1118-1856-22/https://starwarsunlimited.com:443/cards?cid=6192547438))
 - [camtono case](https://www.starwars.com/databank/camtono-case) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201028080104/https://www.starwars.com/databank/camtono-case))
 
 ## Notes and references
@@ -129,18 +131,21 @@ The camtono prop in *[[Star Wars - Episode V The Empire Strikes Back|The Empire 
 [^Chapter-1-4]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 1 - The Mandalorian|Chapter 1: The Mandalorian]]"
 [^Databank-5]: [camtono case](https://www.starwars.com/databank/camtono-case) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201028080104/https://www.starwars.com/databank/camtono-case))
 [^Outlaws-6]: *[[Star Wars Outlaws]]*
-[^Card-Trader-7]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Topps Choice](https://starwarscardtrader.fandom.com/wiki/Topps_Choice), Card: [Willrow Hood](https://starwarscardtrader.fandom.com/wiki/Willrow_Hood_-_Topps_Choice)
-[^SW22-8]: [[Star Wars (2015) 22|*Star Wars* (2015) 22]]
-[^SWU-9]: *[[Star Wars - Uprising|Star Wars: Uprising]]*
-[^ESB-10]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
-[^OutlawsDate-11]: [Visit a Galaxy Far, Far Away with our Star Wars liveblog direct from San Diego Comic-Con 2024!](https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic) by [Joshua Lapin-Bertone](https://www.thepopverse.com/authors/joshua-lapin-bertone) on [Popverse](https://www.thepopverse.com) ([[July 19]], [[2024]]): "We're beginning our journey three years after the Battle of Yavin" ([backup link](https://web.archive.org/web/20250122122917/https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic)) dates the events of *[[Star Wars Outlaws]]* to [[3 ABY]].
-[^Mandalorian-date-12]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 3 - The Sin|Chapter 3: The Sin]]" to [[9 ABY]].
-[^Mando-Visual-Guide-13]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
-[^Connections-Disney-Gallery-The-Mandalorian--14]: ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Disney Gallery - The Mandalorian|Disney Gallery: The Mandalorian]]* — "[[Connections (Disney Gallery - The Mandalorian)|Connections]]"
-[^SWBlog-15]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/Yossarian/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/2) is defunct)
-[^Insider49-16]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[The Ultimate Empire Strikes Back Insider's Guide|The Ultimate *Empire Strikes Back* Insider's Guide]]" — [[Star Wars Insider 49|*Star Wars Insider* 49]]
-[^Camtono-17]: [Little girl likes "comsonose"](https://www.youtube.com/watch?v=pc-Qq6Aaf3Q) on the [RM Videos](https://www.youtube.com/channel/UCdAeRRjq6vjnAkxatZVxxxg) [YouTube channel](https://www.youtube.com/channel/UCdAeRRjq6vjnAkxatZVxxxg) ([backup link](https://web.archive.org/web/20200422202735/https://www.youtube.com/watch?v=pc-Qq6Aaf3Q))
-[^Mandalorian-Vanity-Fair-18]: [*The Mandalorian* Feels Familiar, but the Star Wars Show Is Pulling a Jedi Mind Trick](https://www.vanityfair.com/hollywood/2019/11/the-mandalorian-boba-fett-ig-88-familiar) by Anthony Breznican on [*Vanity Fair*](https://en.wikipedia.org/wiki/Vanity_Fair_(magazine%29) ([[November 11]], [[2019]]) ([backup link](https://web.archive.org/web/20191122111214/https://www.vanityfair.com/hollywood/2019/11/the-mandalorian-boba-fett-ig-88-familiar))
+[^IRRBDate-7]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]* establishes that [[Thirteenth Sister|Iskat Akaris]] retrieved and turned over the [[Lightsaber|lightsaber]] between the events of [[Darth Vader (2017) 7|*Darth Vader* (2017) 7]] and [[Darth Vader (2017) 17|*Darth Vader* (2017) 17]], which corresponds to between [[19 BBY]] and [[18 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
+[^IRRB-8]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
+[^CGSWG-9]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+[^Card-Trader-10]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Topps Choice](https://starwarscardtrader.fandom.com/wiki/Topps_Choice), Card: [Willrow Hood](https://starwarscardtrader.fandom.com/wiki/Willrow_Hood_-_Topps_Choice)
+[^SW22-11]: [[Star Wars (2015) 22|*Star Wars* (2015) 22]]
+[^SWU-12]: *[[Star Wars - Uprising|Star Wars: Uprising]]*
+[^ESB-13]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
+[^OutlawsDate-14]: [Visit a Galaxy Far, Far Away with our Star Wars liveblog direct from San Diego Comic-Con 2024!](https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic) by [Joshua Lapin-Bertone](https://www.thepopverse.com/authors/joshua-lapin-bertone) on [Popverse](https://www.thepopverse.com) ([[July 19]], [[2024]]): "We're beginning our journey three years after the Battle of Yavin" ([backup link](https://web.archive.org/web/20250122122917/https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic)) dates the events of *[[Star Wars Outlaws]]* to [[3 ABY]].
+[^Mandalorian-date-15]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 3 - The Sin|Chapter 3: The Sin]]" to [[9 ABY]].
+[^Mando-Visual-Guide-16]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
+[^Connections-Disney-Gallery-The-Mandalorian--17]: ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Disney Gallery - The Mandalorian|Disney Gallery: The Mandalorian]]* — "[[Connections (Disney Gallery - The Mandalorian)|Connections]]"
+[^SWBlog-18]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/yossarian/2) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/2) is defunct)
+[^Insider49-19]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[The Ultimate Empire Strikes Back Insider's Guide|The Ultimate *Empire Strikes Back* Insider's Guide]]" — [[Star Wars Insider 49|*Star Wars Insider* 49]]
+[^Camtono-20]: [Little girl likes "comsonose"](https://www.youtube.com/watch?v=pc-Qq6Aaf3Q) on the [RM Videos](https://www.youtube.com/channel/UCdAeRRjq6vjnAkxatZVxxxg) [YouTube channel](https://www.youtube.com/channel/UCdAeRRjq6vjnAkxatZVxxxg) ([backup link](https://web.archive.org/web/20200422202735/https://www.youtube.com/watch?v=pc-Qq6Aaf3Q))
+[^Mandalorian-Vanity-Fair-21]: [*The Mandalorian* Feels Familiar, but the Star Wars Show Is Pulling a Jedi Mind Trick](https://www.vanityfair.com/hollywood/2019/11/the-mandalorian-boba-fett-ig-88-familiar) by Anthony Breznican on [*Vanity Fair*](https://en.wikipedia.org/wiki/Vanity_Fair_(magazine%29) ([[November 11]], [[2019]]) ([backup link](https://web.archive.org/web/20191122111214/https://www.vanityfair.com/hollywood/2019/11/the-mandalorian-boba-fett-ig-88-familiar))
 
 In other languages
 

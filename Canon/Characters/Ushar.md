@@ -1,8 +1,8 @@
 ---
 title: "Ushar"
 source: "https://starwars.fandom.com/wiki/Ushar"
-revision: 15885597
-archived: 2026-12-03
+revision: 15886373
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humanoids]]"

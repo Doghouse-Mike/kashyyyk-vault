@@ -1,8 +1,8 @@
 ---
 title: "Suba (lieutenant)"
 source: "https://starwars.fandom.com/wiki/Suba_(lieutenant)"
-revision: 15807635
-archived: 2026-12-03
+revision: 15895907
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Death Squadron personnel]]"
@@ -83,7 +83,7 @@ In the new *[[Star Wars]]* [[Canon|canon]], Suba was first used in the [[Star Wa
 
 In the non-canon *Star Wars* downloadable content pack for the [[2025]] video game *[[PowerWash Simulator 2]]*,[^PowerWash-13] which was released by FuturLab on [[July 17]], [[2026]],[^PW2-Announce-Trailer-14] Suba sends messages to the player character, [[Cleaning droid|cleaning droid]] [[P0-W2]], tasking it with cleaning the bridge of the *Executor* after the vessels leaves the [[Hoth asteroid field]]. The lieutenant explains that the Super Star Destroyer suffered a heavy collision that caused highly toxic and corrosive materials from the vessel's auxiliary [[Atmosphere|atmospheric]] control system to breach the bridge, which need to be cleaned up now that a [[Technician|maintenance crew]] had completed repairs.[^PowerWash-13]
 
-While the [[Droid|droid]] is cleaning, Suba tells the [[Firespray-31-class patrol and attack craft|*Firespray*-31-class patrol and attack craft]][^PowerWash-13] *[[Slave I]]*, starship of [[Bounty hunter|bounty hunter]] [[Boba Fett]],[^CGttSWG-15] the [[YV-666 light freighter]][^PowerWash-13] *[[Hound's Tooth]]*, starship of bounty hunter [[Bossk'wassak'Cradossk|Bossk]],[^CGttSWG-15] and the [[G-1A starfighter|*G1-A* transport]][^PowerWash-13] *[[Mist Hunter]]*, starship of bounty hunters [[4-LOM]] and [[Zuckuss]],[^CGttSWG-15] to prepare for docking with the *Executor* over the Imperial Transmission Network. When Piett questions who authorized the new arrivals, Suba reports that it was Vader.[^PowerWash-13]
+While the [[Droid|droid]] is cleaning, Suba tells the [[Firespray-31-class patrol and attack craft|*Firespray*-31-class patrol and attack craft]][^PowerWash-13] *[[Slave I]]*, starship of [[Bounty hunter|bounty hunter]] [[Boba Fett]],[^CGttSWG-15] the [[YV-666 light freighter]][^PowerWash-13] *[[Hound's Tooth]]*, starship of bounty hunter [[Bossk'wassak'Cradossk|Bossk]],[^CGttSWG-15] and the [[G-1A heavy starfighter|*G1-A* transport]][^PowerWash-13] *[[Mist Hunter]]*, starship of bounty hunters [[4-LOM]] and [[Zuckuss]],[^CGttSWG-15] to prepare for docking with the *Executor* over the Imperial Transmission Network. When Piett questions who authorized the new arrivals, Suba reports that it was Vader.[^PowerWash-13]
 
 Once the bridge is cleaned, Suba contacts P0-W2 again and orders the droid back to its charging station but warns it that, due to the amount of damage the asteroid field caused to its ships, the Empire is looking to make savings and so the droid will be sold at the next opportunity.[^PowerWash-13]
 
@@ -98,8 +98,7 @@ Once the bridge is cleaned, Suba contacts P0-W2 again and orders the droid back 
 
 ## Sources
 
-
-   [Admiral Piett](https://web.archive.org/web/20110912224644/http://starwars.com/explore/encyclopedia/characters/admiral-piett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-piett) is defunct) (Picture only)
+- [Admiral Piett](https://web.archive.org/web/20110912224644/http://starwars.com/explore/encyclopedia/characters/admiral-piett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-piett) is defunct) (Picture only)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Lieutenant Suba](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE_Cards) (★)) (First identified as Suba)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

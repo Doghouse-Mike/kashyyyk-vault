@@ -1,11 +1,19 @@
 ---
 title: "Category:Farstey sector locations"
+aliases:
+  - "Category:Farstey sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Farstey_sector_locations"
+revision: 14903741
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Trans-Hydian Borderlands locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Farstey sector locations
+Locations in the [[Farstey sector - Legends|Farstey sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

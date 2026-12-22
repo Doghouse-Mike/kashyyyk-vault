@@ -3,8 +3,8 @@ title: "Haysian smelt"
 aliases:
   - "Haysian ore"
 source: "https://starwars.fandom.com/wiki/Haysian_smelt"
-revision: 15710135
-archived: 2026-12-02
+revision: 15889377
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Metals]]"

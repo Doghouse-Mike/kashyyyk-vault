@@ -1,8 +1,8 @@
 ---
 title: "N9 (droid)"
 source: "https://starwars.fandom.com/wiki/N9_(droid)"
-revision: 15686850
-archived: 2026-12-02
+revision: 15896958
+archived: 2026-12-21
 categories:
   - "[[Category - Cut content from Star Wars - The High Republic]]"
   - "[[Category - Droids with unspecified gender programming]]"
@@ -18,7 +18,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] N9
-> ![N9|250](https://static.wikia.nocookie.net/starwars/images/e/e2/N9.png/revision/latest/scale-to-width-down/800)
+> ![N9-TheArtOfSW-THR-VolumeII|250](https://static.wikia.nocookie.net/starwars/images/f/f3/N9-TheArtOfSW-THR-VolumeII.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

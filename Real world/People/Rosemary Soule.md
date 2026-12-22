@@ -1,8 +1,8 @@
 ---
 title: "Rosemary Soule"
 source: "https://starwars.fandom.com/wiki/Rosemary_Soule"
-revision: 15248504
-archived: 2026-12-03
+revision: 15897468
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Young Reader authors]]"
@@ -42,3 +42,7 @@ tags:
 
 [^NYCC-1]: [NYCC 2022: 10 Things We Learned From the *Star Wars: The High Republic* Panel](https://www.starwars.com/news/nycc-2022-star-wars-the-high-republic-panel) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20221008204119/https://www.starwars.com/news/nycc-2022-star-wars-the-high-republic-panel))
 [^Soule-tweet-2]: [[Charles Soule]] ([@CharlesSoule](https://twitter.com/CharlesSoule)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/CharlesSoule/status/1623818986243731457)): "The final cover to JEDI BRAVE IN EVERY WAY! Formerly known by its working title Yoda and the Younglings, it's a High Republic kids's picture book I wrote with my daughter Rosemary. Amazing for me both as a dad and a creative person. Out this fall with art from Valerie Valdivia!" (**[backup link](https://web.archive.org/web/20230209232521/https://twitter.com/CharlesSoule/status/1623818986243731457)**)
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Rosemary_Soule)

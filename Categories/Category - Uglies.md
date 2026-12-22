@@ -1,11 +1,18 @@
 ---
 title: "Category:Uglies"
+aliases:
+  - "Category:Uglies"
+source: "https://starwars.fandom.com/wiki/Category:Uglies"
+revision: 15602478
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Uglies
+This category is for models of [[Ugly - Legends|Uglies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

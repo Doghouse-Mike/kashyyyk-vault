@@ -1,11 +1,17 @@
 ---
 title: "Category:Jails and holding areas"
+aliases:
+  - "Category:Jails and holding areas"
+source: "https://starwars.fandom.com/wiki/Category:Jails_and_holding_areas"
+revision: 15185000
+archived: 2026-12-22
+categories:
+  - "[[Category - Prisons]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jails and holding areas
+Jails, holding areas, and detention centers intended for short-term confinement, as opposed to proper prisons.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

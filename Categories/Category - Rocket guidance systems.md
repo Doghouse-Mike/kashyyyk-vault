@@ -1,11 +1,15 @@
 ---
 title: "Category:Rocket guidance systems"
+aliases:
+  - "Category:Rocket guidance systems"
+source: "https://starwars.fandom.com/wiki/Category:Rocket_guidance_systems"
+revision: 15645390
+archived: 2026-12-22
+categories:
+  - "[[Category - Weapon attachments]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rocket guidance systems
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

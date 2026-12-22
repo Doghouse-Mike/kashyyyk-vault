@@ -1,15 +1,28 @@
 ---
 title: "Category:Imperial garrisons"
+aliases:
+  - "Category:Imperial garrisons"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_garrisons"
+revision: 13201231
+archived: 2026-12-22
+categories:
+  - "[[Category - Garrisons]]"
+  - "[[Category - Imperial military bases]]"
+  - "[[Category - Imperial military units]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is [[Galactic Empire|Imperial]] [[Garrison|garrisons]].
 
-# Imperial garrisons
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%92%E1%83%90%E1%83%A0%E1%83%9C%E1%83%98%E1%83%96%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0mparatorluk_garnizonlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (71)
+## Pages in this category (73)
 
 - [[501st Central Garrison]]
 - [[74th Imperial Garrison]]
@@ -18,6 +31,8 @@ tags:
 - [[Aygion Imperial garrison]]
 - [[Bespin garrison]]
 - [[Brighthome garrison]]
+- [[Category - Aldhani Garrison personnel|Category:Aldhani Garrison personnel]]
+- [[Category - Imperial Army garrisons|Category:Imperial Army garrisons]]
 - [[Cato Neimoidia garrison]]
 - [[Death Star's Imperial Navy garrison]]
 - [[Devaron capital city Imperial garrison]]

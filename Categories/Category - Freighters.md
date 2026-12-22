@@ -1,15 +1,28 @@
 ---
 title: "Category:Freighters"
+aliases:
+  - "Category:Freighters"
+source: "https://starwars.fandom.com/wiki/Category:Freighters"
+revision: 14089459
+archived: 2026-12-21
+categories:
+  - "[[Category - Transports]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Freighter - Legends|freighters]].
 
-# Freighters
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Cargo)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%A4%E1%83%A0%E1%83%90%E1%83%AE%E1%83%A2%E1%83%9D_%E1%83%92%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Y%C3%BCk_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (228)
+## Pages in this category (278)
 
 - [[Ace of Staves (starship)]]
 - [[Advent]]
@@ -43,6 +56,56 @@ tags:
 - [[Cannibal]]
 - [[Captain Cautious's freighter]]
 - [[Casuistic]]
+- [[Category - AA-9 Coruscant freighters|Category:AA-9 Coruscant freighters]]
+- [[Category - Anxarta-class Freighters|Category:Anxarta-class Freighters]]
+- [[Category - Barloz-class medium freighters|Category:Barloz-class medium freighters]]
+- [[Category - Barzo cargo freighters|Category:Barzo cargo freighters]]
+- [[Category - Bulk freighters|Category:Bulk freighters]]
+- [[Category - Cargo Empress-class super freighters|Category:Cargo Empress-class super freighters]]
+- [[Category - Crescent-class transports|Category:Crescent-class transports]]
+- [[Category - Darius G-class freighters|Category:Darius G-class freighters]]
+- [[Category - Drone freighters|Category:Drone freighters]]
+- [[Category - Dwarf Star-class freighters|Category:Dwarf Star-class freighters]]
+- [[Category - Epoch-class freighters|Category:Epoch-class freighters]]
+- [[Category - Etti Lighters|Category:Etti Lighters]]
+- [[Category - Freighter classifications|Category:Freighter classifications]]
+- [[Category - Freighter-class vessels|Category:Freighter-class vessels]]
+- [[Category - Freighters Type C|Category:Freighters Type C]]
+- [[Category - Galactic Empire freighter groups|Category:Galactic Empire freighter groups]]
+- [[Category - GS-100 salvage ships|Category:GS-100 salvage ships]]
+- [[Category - HCT-2001 Dragonboat-class Reugeot 905 freighters|Category:HCT-2001 Dragonboat-class Reugeot 905 freighters]]
+- [[Category - Heavy freighters|Category:Heavy freighters]]
+- [[Category - HT-2200 medium freighters|Category:HT-2200 medium freighters]]
+- [[Category - KR-TB 'Doomtreader'|Category:KR-TB "Doomtreader"]]
+- [[Category - KST-100 Kestrel light executive transports|Category:KST-100 Kestrel light executive transports]]
+- [[Category - Kuat Systems Transport II|Category:Kuat Systems Transport II]]
+- [[Category - Light freighters|Category:Light freighters]]
+- [[Category - Maso-class light cargo haulers|Category:Maso-class light cargo haulers]]
+- [[Category - MK-4 freighters|Category:MK-4 freighters]]
+- [[Category - MOD-17 container freighters|Category:MOD-17 container freighters]]
+- [[Category - Nebula-class freighters|Category:Nebula-class freighters]]
+- [[Category - NK-Witell-class freighters|Category:NK-Witell-class freighters]]
+- [[Category - NX-1200|Category:NX-1200]]
+- [[Category - Orca-class freighters|Category:Orca-class freighters]]
+- [[Category - Pathfinder ships|Category:Pathfinder ships]]
+- [[Category - SC30000 freighters|Category:SC30000 freighters]]
+- [[Category - Seedships|Category:Seedships]]
+- [[Category - Starcat-class Freighters|Category:Starcat-class Freighters]]
+- [[Category - Stathas-class freighters|Category:Stathas-class freighters]]
+- [[Category - Subterines|Category:Subterines]]
+- [[Category - TDF104|Category:TDF104]]
+- [[Category - Trade Federation Superfreighters|Category:Trade Federation Superfreighters]]
+- [[Category - Tsukkian water freighters|Category:Tsukkian water freighters]]
+- [[Category - VCX-series freighters|Category:VCX-series freighters]]
+- [[Category - Vernal-class freighters|Category:Vernal-class freighters]]
+- [[Category - Virella Systems cargo freighters|Category:Virella Systems cargo freighters]]
+- [[Category - Wander-class jump freighters|Category:Wander-class jump freighters]]
+- [[Category - WD-2550 Whydah-class yield conveyers|Category:WD-2550 Whydah-class yield conveyers]]
+- [[Category - Whaladon-class container ships|Category:Whaladon-class container ships]]
+- [[Category - YZ-series freighters|Category:YZ-series freighters]]
+- [[Category - ZH-series freighters|Category:ZH-series freighters]]
+- [[Category - ZV-9 freighters|Category:ZV-9 freighters]]
+- [[Category - ZZ-class freighters|Category:ZZ-class freighters]]
 - [[Celador Sash]]
 - [[Charm's Way]]
 - [[Chicanery]]
@@ -116,6 +179,7 @@ tags:
 - [[Lucky Despot]]
 - [[Lucky Star (Mos Entha)]]
 - [[Lucky Star II]]
+- [[Luke Skywalker's disguised freighter]]
 - [[Luke Skywalker's freighter]]
 - [[Lupus Maroo]]
 - [[Maree's Diligence]]
@@ -143,7 +207,6 @@ tags:
 - [[Quandary]]
 - [[Rambling Ghost]]
 - [[Ravelev]]
-- [[Raygar's freighter]]
 - [[Rebels' Pride]]
 - [[Red Silk Chances]]
 - [[Regal Hopper]]

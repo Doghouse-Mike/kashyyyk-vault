@@ -1,8 +1,8 @@
 ---
 title: "Darth Sidious' Sith Chalice"
 source: "https://starwars.fandom.com/wiki/Darth_Sidious'_Sith_Chalice"
-revision: 15882509
-archived: 2026-12-02
+revision: 15894690
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Darth Sidious' collection]]"
@@ -48,7 +48,7 @@ Like other [[Sith Chalice|Sith Chalices]],[^Hidden-Treasures-2] Sidious' artifac
 
 The Sith Chalice was [[Expedition to Malachor|retrieved]] from the [[Planet|planet]] [[Malachor]] by [[Darth]] Sidious in one of his earlier expeditions. Later, during the [[Republic Era|tenure]] of the [[Dark Lord of the Sith]]'s public persona, Sheev Palpatine, as the Supreme Chancellor of the [[Galactic Republic]], the [[Sith Lord]] placed the Chalice in the [[Emperor's office|Chancellor's Suite]] of the [[Imperial Executive Building|Senate Office Building]].[^Complete-Locations-1]
 
-By the [[Time|time]] of the [[Battle of Coruscant]], Palpatine's Chancellor's Suite was furnished with several other aesthetically matching Sith artifacts from his [[Darth Sidious' collection|personal collection]]. Despite the suite's reflection of Sith culture,[^Complete-Locations-1] the Chancellor's Sith tendencies went away unnoticed by even[^ROTS-3] the [[Jedi High Council]],[^Complete-Locations-1] whose members stepped foot into the chambers throughout the [[Clone Wars]].[^ROTS-3][^TCW-film-4]
+By the [[Time|time]] of the [[Battle of Coruscant]], Palpatine's Chancellor's Suite was furnished with several other aesthetically matching Sith artifacts from his [[Darth Sidious' collection|personal collection]]. Despite the suite's reflection of Sith culture,[^Complete-Locations-1] the Chancellor's Sith tendencies went unnoticed by even[^ROTS-3] the [[Jedi High Council]],[^Complete-Locations-1] whose members stepped foot into the chambers throughout the [[Clone Wars]].[^ROTS-3][^TCW-film-4]
 
 ## Behind the scenes
 
@@ -59,7 +59,7 @@ By the [[Time|time]] of the [[Battle of Coruscant]], Palpatine's Chancellor's Su
 
 A replica chalice is present on the wall of Dok-Ondar's Den of Antiquities.
 
-A replica of the Sith Chalice is available for purchase by guests at [[Dok-Ondar's Den of Antiquities]] in [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]].[^Den-of-Antiquities-5] While "[[Coruscant (reference book)|Coruscant]]," a [[2021]] issue of [[De Agostini]]'s [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]] line of reference magazines, establishes that Sith Chalice came from [[Yavin 4]],[^Coruscant-6] which was the case in the *Star Wars* Legends storytelling,[^SWCL-7] [[2016]]'s [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]] established Malachor as the original site of the Sith Chalice. This article assumes the latter source is correct.[^Complete-Locations-1]
+A replica of the Sith Chalice is available for purchase by guests at [[Dok-Ondar's Den of Antiquities]] in [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]].[^Den-of-Antiquities-5] While "[[Coruscant (reference book)|Coruscant]]," a [[2021]] issue of [[DeAgostini|De Agostini]]'s [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]] line of reference magazines, establishes that Sith Chalice came from [[Yavin 4]],[^Coruscant-6] which was the case in the *Star Wars* Legends storytelling,[^SWCL-7] [[2016]]'s [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]] established Malachor as the original site of the Sith Chalice. This article assumes the latter source is correct.[^Complete-Locations-1]
 
 ## Appearances
 

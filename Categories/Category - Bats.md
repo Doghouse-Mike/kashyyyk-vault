@@ -1,11 +1,22 @@
 ---
 title: "Category:Bats"
+aliases:
+  - "Category:Bats"
+source: "https://starwars.fandom.com/wiki/Category:Bats"
+revision: 11978526
+archived: 2026-12-21
+categories:
+  - "[[Category - Flying creatures]]"
+  - "[[Category - Mammals]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Bat - Legends|Bats]]. As with all creature categories, please only add **species**, not individual creatures.
 
-# Bats
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A6%E1%83%90%E1%83%9B%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

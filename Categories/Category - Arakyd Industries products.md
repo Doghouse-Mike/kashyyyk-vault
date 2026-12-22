@@ -1,15 +1,26 @@
 ---
 title: "Category:Arakyd Industries products"
+aliases:
+  - "Category:Arakyd Industries products"
+source: "https://starwars.fandom.com/wiki/Category:Arakyd_Industries_products"
+revision: 12793452
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Arakyd Industries - Legends|Arakyd Industries]].
 
-# Arakyd Industries products
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%A0%E1%83%90%E1%83%99%E1%83%98%E1%83%93%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%A0%E1%83%94%E1%83%AC%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Arakyd_End%C3%BCstrileri_%C3%BCr%C3%BCnleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%86%D1%96%D1%8F_%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%97_%C2%AB%D0%9F%D1%80%D0%BE%D0%BC%D0%B8%D1%81%D0%BB%D0%BE%D0%B2%D1%96%D1%81%D1%82%D1%8C_%D0%90%D1%80%D0%B0%D0%BA%D1%96%D0%B4%C2%BB)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (160)
+## Pages in this category (174)
 
 - [['Double-Blind' Jammer System|"Double-Blind" Jammer System]]
 - [[3300 Hawkeye sharpshooter's barrel]]
@@ -49,6 +60,20 @@ tags:
 - [[C-Viper series]]
 - [[Caltrop-5 chaff gun]]
 - [[Caltrop-5 chaff gun - Legends|Caltrop-5 chaff gun/Legends]]
+- [[Category - AD-series weapons maintenance droids|Category:AD-series weapons maintenance droids]]
+- [[Category - Arakyd Aerodynes, Inc. products|Category:Arakyd Aerodynes, Inc. products]]
+- [[Category - ASN courier droids|Category:ASN courier droids]]
+- [[Category - BT-16 perimeter droids|Category:BT-16 perimeter droids]]
+- [[Category - Helix-class light interceptors|Category:Helix-class light interceptors]]
+- [[Category - Hunter-Killer probots|Category:Hunter-Killer probots]]
+- [[Category - Infiltrator probe droids|Category:Infiltrator probe droids]]
+- [[Category - KX-series security droids|Category:KX-series security droids]]
+- [[Category - Prowler 1000 seeker droids|Category:Prowler 1000 seeker droids]]
+- [[Category - RA-7 protocol droids|Category:RA-7 protocol droids]]
+- [[Category - RA-9O protocol droids|Category:RA-9O protocol droids]]
+- [[Category - Searcher 2050 exploration droids|Category:Searcher 2050 exploration droids]]
+- [[Category - Stellar Mag V Mining Vessels|Category:Stellar Mag V Mining Vessels]]
+- [[Category - Viper probe droids|Category:Viper probe droids]]
 - [[Chameleon droid - Legends|Chameleon droid/Legends]]
 - [[Combat probot]]
 - [[Communications relay - Legends|Communications relay/Legends]]

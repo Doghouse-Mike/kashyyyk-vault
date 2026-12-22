@@ -1,21 +1,29 @@
 ---
 title: "Category:Helmets"
+aliases:
+  - "Category:Helmets"
+source: "https://starwars.fandom.com/wiki/Category:Helmets"
+revision: 15629416
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel for combat]]"
+  - "[[Category - Armor]]"
+  - "[[Category - Headgear]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Helmets
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (53)
+## Pages in this category (56)
 
 - [[ACH-14 advanced combat helmet]]
 - [[Alderaanian fleet trooper helmet]]
 - [[Blast helmet]]
 - [[Blast helmet - Legends|Blast helmet/Legends]]
 - [[Breather blast helmet]]
+- [[Category - Flight helmets|Category:Flight helmets]]
 - [[Clone trooper learning helmet]]
 - [[Commando helmet]]
 - [[Consciousness helm]]
@@ -39,8 +47,10 @@ tags:
 - [[Imperial Assault helmet]]
 - [[Isolation helmet]]
 - [[Jawbone helmet]]
+- [[Jod Na Nawood's pirate helmet]]
 - [[Kalevalan tracker helmet]]
 - [[Kylo Ren's helmet]]
+- [[Kylo Ren's second helmet]]
 - [[Meknek helmet]]
 - [[Mon Calamari helmet]]
 - [[Nagi's mask]]

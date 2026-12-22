@@ -9,7 +9,7 @@ system:
   - "[[R'alla system - Legends]]"
 grid_square: "S-3"
 trade_routes:
-  - "[[Rampa Rapids]]"
+  - "[[Rampa Rapids - Legends]]"
   - "[[Solenbaran Merchant Route]]"
 exports:
   - "R'alla mineral water"
@@ -18,7 +18,7 @@ place_names:
   - "Corporate Sector - Legends"
   - "R'alla system - Legends"
 route_names:
-  - "Rampa Rapids"
+  - "Rampa Rapids - Legends"
   - "Solenbaran Merchant Route"
 trade_goods:
   - "R'alla mineral water"
@@ -34,7 +34,7 @@ tags:
 > **Region:** [[Outer Rim Territories - Legends]]  
 > **Sector:** [[Corporate Sector - Legends]]  
 > **System:** [[R'alla system - Legends]]  
-> **Trade routes:** [[Rampa Rapids]], [[Solenbaran Merchant Route]]  
+> **Trade routes:** [[Rampa Rapids - Legends]], [[Solenbaran Merchant Route]]  
 
 > [!tip] Trade & places
 > **Exports:** R'alla mineral water  

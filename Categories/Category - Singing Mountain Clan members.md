@@ -1,11 +1,16 @@
 ---
 title: "Category:Singing Mountain Clan members"
+aliases:
+  - "Category:Singing Mountain Clan members"
+source: "https://starwars.fandom.com/wiki/Category:Singing_Mountain_Clan_members"
+revision: 10842846
+archived: 2026-12-22
+categories:
+  - "[[Category - Witches of Dathomir]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Singing Mountain Clan members
+This category is for members of the [[Witches of Dathomir|Dathomiri Witch]] tribe called the [[Singing Mountain Clan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

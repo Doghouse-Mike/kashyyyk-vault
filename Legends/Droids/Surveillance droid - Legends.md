@@ -4,8 +4,8 @@ aliases:
   - "Surveillance droid/Legends"
   - "Surveillance Droid"
 source: "https://starwars.fandom.com/wiki/Surveillance_droid/Legends"
-revision: 15789340
-archived: 2026-12-03
+revision: 15890228
+archived: 2026-12-21
 categories:
   - "[[Category - Droid classifications]]"
   - "[[Category - Legends articles]]"
@@ -30,7 +30,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Place of manufacture | [[Coruscant - Legends\|Coruscant]] |
-> | Class | [[Espionage droid]] |
+> | Class | [[Espionage droid - Legends\|Espionage droid]] |
 > | **Technical specifications** | |
 > | Equipment | [[Sensor - Legends\|Sensor]] |
 > | **Chronological and political information** | |
@@ -57,4 +57,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/droide_de_vigilancia)
 
 - Related categories:
-- Surveillance and listening droid models
+- [[Category - Surveillance and listening droid models|Surveillance and listening droid models]]

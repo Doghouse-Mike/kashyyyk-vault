@@ -1,11 +1,16 @@
 ---
 title: "Category:Art of Coloring"
+aliases:
+  - "Category:Art of Coloring"
+source: "https://starwars.fandom.com/wiki/Category:Art_of_Coloring"
+revision: 15376763
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon coloring and activity books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Art of Coloring
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

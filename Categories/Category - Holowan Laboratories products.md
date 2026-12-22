@@ -1,11 +1,16 @@
 ---
 title: "Category:Holowan Laboratories products"
+aliases:
+  - "Category:Holowan Laboratories products"
+source: "https://starwars.fandom.com/wiki/Category:Holowan_Laboratories_products"
+revision: 9556606
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Holowan Laboratories products
+For products of [[Holowan Laboratories - Legends|Holowan Laboratories]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:WED-15 Septoid Treadwell droids"
+aliases:
+  - "Category:WED-15 Septoid Treadwell droids"
+source: "https://starwars.fandom.com/wiki/Category:WED-15_Septoid_Treadwell_droids"
+revision: 14132475
+archived: 2026-12-22
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - WED Treadwell repair droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# WED-15 Septoid Treadwell droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

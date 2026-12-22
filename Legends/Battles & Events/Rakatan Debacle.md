@@ -6,8 +6,8 @@ aliases:
   - "Kwa/Rakata War"
   - "Kwa–Rakata War"
 source: "https://starwars.fandom.com/wiki/Rakatan_Debacle"
-revision: 15871400
-archived: 2026-12-02
+revision: 15893144
+archived: 2026-12-21
 categories:
   - "[[Category - Battles during the Pre-Republic era]]"
   - "[[Category - Battles of Lehon]]"
@@ -33,7 +33,7 @@ tags:
 > ―A'nang, to a group of Je'daii
 >
 
-The **Rakatan Debacle** was a conflict between the [[Rakata - Legends|Rakata]] and the [[Kwa - Legends|Kwa]], an advanced species who uplifted the Rakata, over the secret of the Kwa [[Infinity Gate]] technology which allowed for instantaneous travel between worlds. The battle occurred many [[Standard year - Legends|years]] before [[36,453 BBY]] on the Rakata [[Homeworld - Legends|homeworld]] of [[Lehon - Legends|Lehon]]. After the Kwa managed to destroy the Infinity Gate on Lehon, they retreated from [[The galaxy - Legends|the galaxy]] leaving it to the Rakata's [[Infinite Empire - Legends|Infinite Empire]].
+The **Rakatan Debacle** was a conflict between the [[Rakata - Legends|Rakata]] and the [[Kwa - Legends|Kwa]], an advanced species who had uplifted the Rakata, over the secret of the Kwa [[Infinity Gate]] technology which allowed for instantaneous travel between worlds. The battle occurred many [[Standard year - Legends|years]] before [[36,453 BBY]] on the Rakata [[Homeworld - Legends|homeworld]] of [[Lehon - Legends|Lehon]]. After the Kwa managed to destroy the Infinity Gate on Lehon, they retreated from [[The galaxy - Legends|the galaxy]], leaving it to the Rakatan [[Infinite Empire - Legends|Infinite Empire]].
 
 ## Prelude
 
@@ -42,7 +42,7 @@ The **Rakatan Debacle** was a conflict between the [[Rakata - Legends|Rakata]] a
 > ―A'nang, to a group of Je'daii
 >
 
-Many [[Standard year - Legends|years]] before [[36,453 BBY]],[^Tho-Yor-Date-2] the advanced [[Kwa - Legends|Kwa]] [[Species - Legends|species]] encountered the [[Rakata - Legends|Rakata]] species on the Rakata [[Homeworld - Legends|homeworld]] of [[Lehon - Legends|Lehon]]. The Kwa uplifted the Rakata and taught them how to use [[The Force - Legends|the Force]]. Using the [[Dark side of the Force - Legends|dark side of the Force]] and the advanced technology that the Kwa gave them, the Rakata forged an [[Infinite Empire - Legends|Infinite Empire]] based on conquest and [[Slavery - Legends|enslavement]] of Force-rich worlds. At one point the Kwa also installed an [[Infinity Gate]] on Lehon which allowed instantaneous travel between worlds but kept the secret of the gate's technology from the Rakata.[^DOTJ-4-3]
+Many [[Standard year - Legends|years]] before [[36,453 BBY]],[^Tho-Yor-Date-2] the advanced [[Kwa - Legends|Kwa]] [[Species - Legends|species]] encountered the [[Rakata - Legends|Rakata]] species on the Rakata [[Homeworld - Legends|homeworld]] of [[Lehon - Legends|Lehon]]. The Kwa uplifted the Rakata and taught them how to use [[The Force - Legends|the Force]]. Using the [[Dark side of the Force - Legends|dark side of the Force]] and the advanced technology that the Kwa had given them, the Rakata forged an [[Infinite Empire - Legends|Infinite Empire]] based on conquest and [[Slavery - Legends|enslavement]] of Force-rich worlds. At one point, the Kwa also installed an [[Infinity Gate]] on Lehon which allowed for instantaneous travel between worlds, but they kept the secret of the gate's technology from the Rakata.[^DOTJ-4-3]
 
 ## The battle
 
@@ -67,13 +67,13 @@ When the Kwa refused to share the secret of their Infinity Gate technology, the 
 
 A'nang (pictured) created a holocron that included information on the battle between the Kwa and Rakata.
 
-Following the battle, the Kwa destroyed or disabled most of the remaining Infinity Gates across [[The galaxy - Legends|the galaxy]] and retreated to their homeworld of [[Dathomir - Legends|Dathomir]], though some Kwa remained behind on worlds such as [[Tython - Legends|Tython]]. While on Tython, the Kwa [[A'nang]] constructed a [[Holocron of A'nang|Holocron]] that contained the history of the [[Kwa holdings]] and the conflict with the Rakata.[^DOTJ-4-3]
+Following the battle, the Kwa destroyed or disabled most of the remaining Infinity Gates across [[The galaxy - Legends|the galaxy]] and retreated to their homeworld of [[Dathomir - Legends|Dathomir]], though some Kwa remained behind on worlds such as [[Tython - Legends|Tython]]. While on Tython, the Kwa [[A'nang]] constructed a [[Holocron of A'nang|holocron]] that contained the history of the [[Kwa holdings]] and the conflict with the Rakata.[^DOTJ-4-3]
 
-Later in 36,453 [['ABY-BBY' dating system - Legends|BBY]],[^Tho-Yor-Date-2] the [[Tho Yor]] [[Tho Yor Arrival|arrived]] on Tython and the [[Je'daii Order]] was formed.[^DJ0-1] When [[Tau (individual)|Xesh]], a [[Force Hound]] [[Scout - Legends|scout]] for the Infinite Empire arrived on Tython[^DOTJ-4-3] in [[25,793 BBY]],[^Dawn-Of-Jedi-Data-4] members of the order accessed A'nang's [[Holocron - Legends|Holocron]] and learned about the Rakata and their war on the Kwa.[^DOTJ-4-3]
+Later in 36,453 [['ABY-BBY' dating system - Legends|BBY]],[^Tho-Yor-Date-2] the [[Tho Yor]] [[Tho Yor Arrival|arrived]] on Tython and the [[Je'daii Order]] was formed.[^DJ0-1] When [[Tau (individual)|Xesh]], a [[Force Hound]] [[Scout - Legends|scout]] for the Infinite Empire arrived on Tython,[^DOTJ-4-3] in [[25,793 BBY]],[^Dawn-Of-Jedi-Data-4] members of the order accessed A'nang's [[Holocron - Legends|holocron]] and learned about the Rakata and their war on the Kwa.[^DOTJ-4-3]
 
 ## Behind the scenes
 
-The Rakatan Debacle was first shown through a flashback in the [[Star Wars comic books|comic book]] [[Dawn of the Jedi - The Prisoner of Bogan 4|*Dawn of the Jedi: The Prisoner of Bogan* 4]],[^DOTJ-4-3] which was released on [[March 27]], [[2013]].[^Dark-Horse-5]
+The Rakatan Debacle was first shown in a flashback in the [[Star Wars comic books|comic book]] [[Dawn of the Jedi - The Prisoner of Bogan 4|*Dawn of the Jedi: The Prisoner of Bogan* 4]],[^DOTJ-4-3] which was released on [[March 27]], [[2013]].[^Dark-Horse-5]
 
 ## Appearances
 

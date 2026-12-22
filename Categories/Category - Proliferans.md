@@ -1,11 +1,17 @@
 ---
 title: "Category:Proliferans"
+aliases:
+  - "Category:Proliferans"
+source: "https://starwars.fandom.com/wiki/Category:Proliferans"
+revision: 7674848
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Proliferans
+This category is for [[Proliferan|Proliferans]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

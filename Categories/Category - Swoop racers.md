@@ -1,15 +1,27 @@
 ---
 title: "Category:Swoop racers"
+aliases:
+  - "Category:Swoop racers"
+source: "https://starwars.fandom.com/wiki/Category:Swoop_racers"
+revision: 13582463
+archived: 2026-12-22
+categories:
+  - "[[Category - Racers]]"
+  - "[[Category - Swoop racing]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for pilots of [[Swooper - Legends|swoopers]].
 
-# Swoop racers
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Pilotes_de_Swoop)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%95%E1%83%A3%E1%83%9E-%E1%83%9B%E1%83%A0%E1%83%91%E1%83%9D%E1%83%9A%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Swoop_yar%C4%B1%C5%9F%C3%A7%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (82)
+## Pages in this category (84)
 
 - [[An'Kwee]]
 - [[Anakin Skywalker - Legends|Anakin Skywalker/Legends]]
@@ -21,6 +33,8 @@ tags:
 - [[Boon Soniita]]
 - [[Boon Soniita III]]
 - [[Casandra Mateil]]
+- [[Category - Hidden Beks|Category:Hidden Beks]]
+- [[Category - Swoop racing teams|Category:Swoop racing teams]]
 - [[Chugg]]
 - [[Cooper Dray]]
 - [[Dana (Galacian)]]

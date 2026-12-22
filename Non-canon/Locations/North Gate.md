@@ -1,10 +1,11 @@
 ---
 title: "North Gate"
 source: "https://starwars.fandom.com/wiki/North_Gate"
-revision: 15785128
-archived: 2026-12-02
+revision: 15895280
+archived: 2026-12-21
 categories:
   - "[[Category - Non-canon Legends articles]]"
+  - "[[Category - Structures]]"
   - "[[Category - Vehrdampat locations]]"
 type: "Gate"
 continuity: "Non-canon"
@@ -13,6 +14,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|location] North Gate
+> ![NorthGate-AsColdAsCharity|250](https://static.wikia.nocookie.net/starwars/images/b/b9/NorthGate-AsColdAsCharity.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **General information** | |
@@ -23,7 +26,7 @@ The **North Gate** was a type of gate which bordered the [[City - Legends|town]]
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

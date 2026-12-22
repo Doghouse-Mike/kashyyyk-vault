@@ -1,11 +1,16 @@
 ---
 title: "Category:Cut content from Star Wars Resistance"
+aliases:
+  - "Category:Cut content from Star Wars Resistance"
+source: "https://starwars.fandom.com/wiki/Category:Cut_content_from_Star_Wars_Resistance"
+revision: 14074033
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon cut content]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cut content from Star Wars Resistance
+Cut content from *[[Star Wars Resistance]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

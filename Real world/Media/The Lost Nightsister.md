@@ -1,8 +1,8 @@
 ---
 title: "The Lost Nightsister"
 source: "https://starwars.fandom.com/wiki/The_Lost_Nightsister"
-revision: 15646732
-archived: 2026-12-03
+revision: 15900986
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -62,7 +62,7 @@ Droid models
 
 Events
 
-| - [[Republic Era]]   - [[Battle of Dathomir]] (Indirect mention only)   - [[Battle of Sullust]] (Indirect mention only)   - [[War on Quarzite]]     - [[Safe cargo objective]] |
+| - [[Republic Era]]   - [[Battle of Dathomir]] (Indirect mention only)   - [[Battle of Sullust]] (Indirect mention only)   - [[War on Quarzite]]     - [[Job on Quarzite]] |
 | --- |
 
 Locations

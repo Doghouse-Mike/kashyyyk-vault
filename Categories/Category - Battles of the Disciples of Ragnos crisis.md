@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Disciples of Ragnos crisis"
+aliases:
+  - "Category:Battles of the Disciples of Ragnos crisis"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Disciples_of_Ragnos_crisis"
+revision: 14219595
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Disciples of Ragnos crisis
+This category is for battles of the [[Disciples of Ragnos crisis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

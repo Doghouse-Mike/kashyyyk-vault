@@ -1,11 +1,20 @@
 ---
 title: "Category:Sentinel's heavy repeating blasters"
+aliases:
+  - "Category:Sentinel's heavy repeating blasters"
+source: "https://starwars.fandom.com/wiki/Category:Sentinel's_heavy_repeating_blasters"
+revision: 15437894
+archived: 2026-12-22
+categories:
+  - "[[Category - Blaster cannons]]"
+  - "[[Category - Heavy repeating blasters]]"
+  - "[[Category - Hunters of the Outer Rim weapons]]"
+kind: "Weapons"
+weapon_class: "Heavy weapons"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sentinel's heavy repeating blasters
+This category is for [[Heavy repeating blaster|heavy repeating blasters]] owned by the [[Human|human]] [[Hunter (Grand Arena)|Hunter]] [[Sentinel]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

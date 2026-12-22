@@ -1,11 +1,17 @@
 ---
 title: "Category:Baobab family"
+aliases:
+  - "Category:Baobab family"
+source: "https://starwars.fandom.com/wiki/Category:Baobab_family"
+revision: 10984601
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Baobab family
+Individuals of the [[Baobab family]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

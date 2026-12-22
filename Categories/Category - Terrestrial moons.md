@@ -1,15 +1,27 @@
 ---
 title: "Category:Terrestrial moons"
+aliases:
+  - "Category:Terrestrial moons"
+source: "https://starwars.fandom.com/wiki/Category:Terrestrial_moons"
+revision: 15561214
+archived: 2026-12-22
+categories:
+  - "[[Category - Moons by surface feature]]"
+  - "[[Category - Terrestrial astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for terrestrial [[Moon|moons]].
 
-# Terrestrial moons
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lunas_terrestres)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%98%E1%83%AC%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%98%E1%83%9E%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%97%E1%83%95%E1%83%90%E1%83%A0%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (94)
+## Pages in this category (103)
 
 - [[3rd Moon]]
 - [[Alchenaut]]
@@ -27,6 +39,15 @@ tags:
 - [[Bizen]]
 - [[Bogden 3]]
 - [[Bracront]]
+- [[Category - Arboreal moons|Category:Arboreal moons]]
+- [[Category - Crystalline moons|Category:Crystalline moons]]
+- [[Category - Desert moons|Category:Desert moons]]
+- [[Category - Ice moons|Category:Ice moons]]
+- [[Category - Junk moons|Category:Junk moons]]
+- [[Category - Oceanic moons|Category:Oceanic moons]]
+- [[Category - Rocky moons|Category:Rocky moons]]
+- [[Category - Swamp moons|Category:Swamp moons]]
+- [[Category - Volcanic moons|Category:Volcanic moons]]
 - [[Celwis's largest moon]]
 - [[Chandra - Legends|Chandra/Legends]]
 - [[Codia's second moon]]

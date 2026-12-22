@@ -1,11 +1,17 @@
 ---
 title: "Category:Carnival District locations"
+aliases:
+  - "Category:Carnival District locations"
+source: "https://starwars.fandom.com/wiki/Category:Carnival_District_locations"
+revision: 10600188
+archived: 2026-12-21
+categories:
+  - "[[Category - Lonisa City locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Carnival District locations
+Locations in the [[Carnival District]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

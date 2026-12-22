@@ -1,11 +1,21 @@
 ---
 title: "Category:Jindas"
+aliases:
+  - "Category:Jindas"
+source: "https://starwars.fandom.com/wiki/Category:Jindas"
+revision: 15171874
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jinda - Legends|Jindas]].
 
-# Jindas
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jindalar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

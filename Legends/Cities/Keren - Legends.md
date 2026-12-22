@@ -3,8 +3,8 @@ title: "Keren/Legends"
 aliases:
   - "Keren/Legends"
 source: "https://starwars.fandom.com/wiki/Keren/Legends"
-revision: 15819714
-archived: 2026-12-02
+revision: 15898007
+archived: 2026-12-21
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Legends articles]]"
@@ -88,13 +88,14 @@ Keren was first mentioned in the short story "[[The Starfighter Trap]]" by [[Ste
 - [[Darth Plagueis (novel)|*Darth Plagueis*]] (and [[Darth Plagueis (audiobook)|audiobook]]) (Mentioned only)
 - "[[Young Love... Such a Pain!]]" — *[[Secrets of Naboo]]*
 - [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct)
+- [[Operation - Clodhopper|Operation: Clodhopper Part II: Docking Fees]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151415/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2) is defunct)
 - *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]] (First appearance)
 
 ## Sources
 
 - [The Starfighter Trap](https://web.archive.org/web/20071115002344/https://www.starwars.com/gaming/videogames/news/f20001027) on [[StarWars.com]]  ([original site](https://www.starwars.com/gaming/videogames/news/f20001027) is defunct) (First mentioned)
 - *[[Secrets of Naboo]]*
-- [Dané, Customs Security Agent](https://web.archive.org/web/20010508211330/http://www.wizards.com/starwars/article.asp?x=sw20010215c2) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c2) is defunct)
+- [[Dané, Customs Security Agent]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508211330/http://www.wizards.com/starwars/article.asp?x=sw20010215c2)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c2) is defunct)
 - [[The Official Star Wars Fact File 12|*The Official Star Wars Fact File* 12]] NAB 9-14: Naboo – Theed Royal Palace
 - [[Star Wars Galaxies - An Empire Divided - Prima's Official Strategy Guide|*Star Wars Galaxies: An Empire Divided*: Prima's Official Strategy Guide]]
 - *[[The New Essential Guide to Vehicles and Vessels]]*
@@ -142,4 +143,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Keren/Leyendas)
 
 - Related categories:
-- Keren locations
+- [[Category - Keren locations|Keren locations]]

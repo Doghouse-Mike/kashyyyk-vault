@@ -1,11 +1,18 @@
 ---
 title: "Category:Concussion grenades"
+aliases:
+  - "Category:Concussion grenades"
+source: "https://starwars.fandom.com/wiki/Category:Concussion_grenades"
+revision: 4702784
+archived: 2026-12-21
+categories:
+  - "[[Category - Concussion demolitions]]"
+  - "[[Category - Grenades]]"
+kind: "Weapons"
+weapon_class: "Explosives"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Concussion grenades
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

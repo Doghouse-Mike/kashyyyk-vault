@@ -1,11 +1,16 @@
 ---
 title: "Category:High-output ion turbines"
+aliases:
+  - "Category:High-output ion turbines"
+source: "https://starwars.fandom.com/wiki/Category:High-output_ion_turbines"
+revision: 15641672
+archived: 2026-12-21
+categories:
+  - "[[Category - Ion engines]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# High-output ion turbines
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

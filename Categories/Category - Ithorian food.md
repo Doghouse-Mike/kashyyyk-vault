@@ -1,11 +1,18 @@
 ---
 title: "Category:Ithorian food"
+aliases:
+  - "Category:Ithorian food"
+source: "https://starwars.fandom.com/wiki/Category:Ithorian_food"
+revision: 6075165
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by culture]]"
+  - "[[Category - Ithorian culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ithorian food
+[[Ithorian - Legends|Ithorian]] food and beverages.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

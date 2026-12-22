@@ -3,8 +3,8 @@ title: "Rebellion Era Campaign Guide"
 aliases:
   - "RECG"
 source: "https://starwars.fandom.com/wiki/Rebellion_Era_Campaign_Guide"
-revision: 15795307
-archived: 2026-12-02
+revision: 15905928
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Legends media]]"
@@ -79,7 +79,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R4 astromech droid - Legends\|R4 astromech droid]] - [[Battle droid - Legends\|Battle droid]]   - [[Dark Trooper - Legends\|Dark Trooper]] - [[Cleaning droid - Legends\|Cleaning droid]]   - [[IC-M General Utility Droid\|Imperial City maintenance droid]] - [[Medical droid - Legends\|Medical droid]]   - [[FX-7 medical assistant droid - Legends\|FX-7 medical assistant droid]] - [[Probe droid - Legends\|Probe droid]]   - [[Longvision LV-38 spotter - probe droid\|Longvision LV-38 spotter/probe droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[LOM-series protocol droid - Legends\|LOM-series protocol droid]] - [[HT drone\|RHTC-560 HT Drone]] - [[RHTC-560 Hunter Trainer]] - [[Security droid - Legends\|Security droid]]   - [[BT-16 perimeter droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]]     - [[Imperial espionage droid]] - [[WED Treadwell repair droid - Legends\|WED Treadwell repair droid]] |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R4-series astromech droid - Legends\|R4 astromech droid]] - [[Battle droid - Legends\|Battle droid]]   - [[Dark Trooper - Legends\|Dark Trooper]] - [[Cleaning droid - Legends\|Cleaning droid]]   - [[IC-M General Utility Droid\|Imperial City maintenance droid]] - [[Medical droid - Legends\|Medical droid]]   - [[FX-7 medical assistant droid - Legends\|FX-7 medical assistant droid]] - [[Probe droid - Legends\|Probe droid]]   - [[Longvision LV-38 spotter - probe droid\|Longvision LV-38 spotter/probe droid]] - [[Protocol droid - Legends\|Protocol droid]]   - [[LOM-series protocol droid - Legends\|LOM-series protocol droid]] - [[HT drone\|RHTC-560 HT Drone]] - [[RHTC-560 Hunter Trainer]] - [[Security droid - Legends\|Security droid]]   - [[BT-16 perimeter droid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]]     - [[Imperial espionage droid]] - [[WED Treadwell repair droid - Legends\|WED Treadwell repair droid]] |
 | --- |
 
 Events
@@ -109,7 +109,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[1.4 FD P-Tower - Legends\|1.4 FD P-Tower]] - [[500 riot gun - Legends\|500 riot gun]] - [[Aural amplifier]] - [[Axe - Legends\|Axe]] - [[Blaster - Legends\|Blaster]] - [[AJ_6 cyborg construct - Legends\|AJ^6 cyborg construct]] - [[Computerized interface scope]] - [[Concussion grenade - Legends\|Concussion grenade]] - [[DF.9 - Legends\|DF.9]] - [[Energy lance - Legends\|Energy lance]] - [[Flechette launcher - Legends\|Flechette launcher]] - [[FPC 6.7 Anti-Aircraft Battery]] | - [[Gaderffii - Legends\|Gaderffii]] - [[Gas grenade - Legends\|Gas grenade]] - [[Hyperdrive - Legends\|Hyperdrive]] - [[KZZ riot armor]] - [[Mobile Proton Torpedo Launcher-2a]] - [[Phrik - Legends\|Phrik alloy]] - [[PLX-2M portable missile launcher]] - [[Power lance]] - [[SG-4 blaster rifle]] - [[Shield gauntlet - Legends\|Shield gauntlet]] - [[Siang lance - Legends\|Siang lance]] - [[Stygian-triprismatic polymer - Legends\|Stygian-triprismatic polymer]] - [[V-150 Planet Defender - Legends\|v-150 Planet Defender]] |
+| - [[1.4 FD P-Tower - Legends\|1.4 FD P-Tower]] - [[500 riot gun - Legends\|500 riot gun]] - [[Aural amplifier]] - [[Axe - Legends\|Axe]] - [[Blaster - Legends\|Blaster]] - [[AJ_6 cyborg construct - Legends\|AJ^6 cyborg construct]] - [[Computerized interface scope]] - [[Concussion grenade - Legends\|Concussion grenade]] - [[DF.9 - Legends\|DF.9]] - [[Energy lance - Legends\|Energy lance]] - [[Flechette launcher - Legends\|Flechette launcher]] - [[FPC 6.7 Anti-Aircraft Battery]] | - [[Gaderffii - Legends\|Gaderffii]] - [[Gas grenade - Legends\|Gas grenade]] - [[Hyperdrive - Legends\|Hyperdrive]] - [[KZZ riot armor]] - [[Mobile Proton Torpedo Launcher-2a]] - [[Phrik - Legends\|Phrik alloy]] - [[PLX-2M portable missile launcher]] - [[Power lance - Legends\|Power lance]] - [[SG-4 blaster rifle]] - [[Shield gauntlet - Legends\|Shield gauntlet]] - [[Siang lance - Legends\|Siang lance]] - [[Stygian-triprismatic polymer - Legends\|Stygian-triprismatic polymer]] - [[V-150 Planet Defender - Legends\|v-150 Planet Defender]] |
 | --- | --- |
 
 Miscellanea

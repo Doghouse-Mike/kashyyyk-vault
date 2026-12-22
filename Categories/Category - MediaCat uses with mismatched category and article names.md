@@ -1,33 +1,20 @@
 ---
 title: "Category:MediaCat uses with mismatched category and article names"
+aliases:
+  - "Category:MediaCat uses with mismatched category and article names"
+source: "https://starwars.fandom.com/wiki/Category:MediaCat_uses_with_mismatched_category_and_article_names"
+revision: 15878424
+archived: 2026-12-22
+categories:
+  - "[[Category - High-priority template and page issues]]"
+  - "[[Category - Template usages with invalid parameter values]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# MediaCat uses with mismatched category and article names
+Usages of {{Mediacat}} where the linked image category does not match the article's own title.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (20)
+## Pages in this category (1)
 
-- [[Carlos Garzón]]
-- [[Dan Mora Chavez]]
-- [[De Agostini]]
-- [[Edvin Biuković]]
-- [[Fillbach Brothers]]
-- [[Greg Hildebrandt]]
-- [[James Anderson]]
-- [[Jens Hausser]]
-- [[John Romita Sr|John Romita Sr.]]
-- [[Juan José Ryp]]
-- [[Luca Bertelé]]
-- [[Matthew Zeilinger]]
-- [[Michael Allred]]
-- [[Phillip Norwood]]
-- [[Russell G. Chong]]
-- [[The New Essential Guide to Characters, Weapons & Technology, & Vehicles & Vessels]]
-- [[The World of Star Wars]]
-- [[Tim Hildebrandt]]
-- [[Tom Hodges]]
-- [[Topps]]
+- [[Category - MediaCat uses with mismatched category and article names - IU|Category:MediaCat uses with mismatched category and article names/IU]]

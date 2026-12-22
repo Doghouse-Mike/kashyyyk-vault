@@ -1,9 +1,10 @@
 ---
 title: "Orbital strike beacon"
 source: "https://starwars.fandom.com/wiki/Orbital_strike_beacon"
-revision: 10095807
-archived: 2026-12-02
+revision: 15895981
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Targeting systems]]"
 continuity: "Legends"

@@ -1,11 +1,17 @@
 ---
 title: "Category:Sobrik locations"
+aliases:
+  - "Category:Sobrik locations"
+source: "https://starwars.fandom.com/wiki/Category:Sobrik_locations"
+revision: 5155363
+archived: 2026-12-22
+categories:
+  - "[[Category - Balmorra locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sobrik locations
+Locations in [[Sobrik]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

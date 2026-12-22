@@ -3,14 +3,14 @@ title: "Grunda Dolma"
 aliases:
   - "Granda Dolma"
 source: "https://starwars.fandom.com/wiki/Grunda_Dolma"
-revision: 15628723
-archived: 2026-12-02
+revision: 15893310
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Gladiators]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Legends articles]]"
+  - "[[Category - Ualaq]]"
 skin_color:
   - "Brown"
 continuity: "Legends"

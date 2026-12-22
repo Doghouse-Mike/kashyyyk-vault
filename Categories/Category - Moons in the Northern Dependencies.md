@@ -1,11 +1,18 @@
 ---
 title: "Category:Moons in the Northern Dependencies"
+aliases:
+  - "Category:Moons in the Northern Dependencies"
+source: "https://starwars.fandom.com/wiki/Category:Moons_in_the_Northern_Dependencies"
+revision: 15106798
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Northern Dependencies]]"
+  - "[[Category - Moons by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Moons in the Northern Dependencies
+Moons in the [[Northern Dependencies]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

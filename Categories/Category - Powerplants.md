@@ -1,15 +1,26 @@
 ---
 title: "Category:Powerplants"
+aliases:
+  - "Category:Powerplants"
+source: "https://starwars.fandom.com/wiki/Category:Powerplants"
+revision: 13232562
+archived: 2026-12-22
+categories:
+  - "[[Category - Buildings]]"
+  - "[[Category - Energy technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Buildings and structures that generated power.
 
-# Powerplants
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%A1%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (35)
+## Pages in this category (37)
 
 - [[Abandoned power plant]]
 - [[Bakuran power station]]
@@ -26,6 +37,7 @@ tags:
 - [[Geothermal power generator]]
 - [[Geothermal Station]]
 - [[Geothermal Substation]]
+- [[Hydroelectric Power Station]]
 - [[Imperial power station]]
 - [[Janix power station]]
 - [[Kibo Geothermal Station]]
@@ -33,6 +45,7 @@ tags:
 - [[North Conical Mountains]]
 - [[Oznek power plant]]
 - [[Power Generation Center]]
+- [[Power Station (Starport)]]
 - [[Prison Geothermal Collectors]]
 - [[Prison industrial facility]]
 - [[Ruined geothermal power plant]]

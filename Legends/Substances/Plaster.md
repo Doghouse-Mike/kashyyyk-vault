@@ -1,8 +1,8 @@
 ---
 title: "Plaster"
 source: "https://starwars.fandom.com/wiki/Plaster"
-revision: 15787319
-archived: 2026-12-02
+revision: 15891143
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Materials and textiles]]"
@@ -16,6 +16,7 @@ tags:
 ## Appearances
 
 - *[[Republic Commando - Hard Contact|Republic Commando: Hard Contact]]*
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - *[[Republic Commando - Order 66|Republic Commando: Order 66]]*
 - *[[Imperial Commando - 501st|Imperial Commando: 501st]]*
 - [[The Last Jedi (novel)|*The Last Jedi*]]

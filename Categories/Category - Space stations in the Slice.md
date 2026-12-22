@@ -1,15 +1,26 @@
 ---
 title: "Category:Space stations in the Slice"
+aliases:
+  - "Category:Space stations in the Slice"
+source: "https://starwars.fandom.com/wiki/Category:Space_stations_in_the_Slice"
+revision: 15516691
+archived: 2026-12-22
+categories:
+  - "[[Category - Space stations by region]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Space station|space stations]] located in [[The Slice|the Slice]].
 
-# Space stations in the Slice
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%AD%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%A1%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (127)
+## Pages in this category (129)
 
 - [[Accretion Disco]]
 - [[AL-82673]]
@@ -27,6 +38,8 @@ tags:
 - [[Calcoraan Depot]]
 - [[Calderos Station]]
 - [[Caluula Station]]
+- [[Category - Space stations in Hutt Space|Category:Space stations in Hutt Space]]
+- [[Category - Space stations in the Arrowhead|Category:Space stations in the Arrowhead]]
 - [[Chiss Poachers' Base]]
 - [[Chrome Citadel]]
 - [[Citadel of Rur]]

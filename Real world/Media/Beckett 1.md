@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: Beckett 1"
   - "To Live and Die on Hovun IV"
 source: "https://starwars.fandom.com/wiki/Beckett_1"
-revision: 15805526
-archived: 2026-12-02
+revision: 15898927
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -147,7 +147,7 @@ Events
 
 Locations
 
-| - [[Hovun system]] (First appearance)   - [[Hovun IV]] (First appearance)     - [[Unidentified city (Hovun IV)\|Unidentified city]] (First appearance) |
+| - [[Hovun system]] (First appearance)   - [[Hovun IV]] (First appearance)     - [[Unidentified cantina (Hovun IV)\|Unidentified cantina]] (First mentioned)     - [[Unidentified city (Hovun IV)\|Unidentified city]] (First appearance) |
 | --- |
 
 Organizations and titles

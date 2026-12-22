@@ -1,11 +1,15 @@
 ---
 title: "Category:Galactic League race courses"
+aliases:
+  - "Category:Galactic League race courses"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_League_race_courses"
+revision: 15732981
+archived: 2026-12-21
+categories:
+  - "[[Category - Raceways]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic League race courses
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

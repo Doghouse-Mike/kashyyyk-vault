@@ -1,11 +1,21 @@
 ---
 title: "Category:Yuuzhan Vong intendants"
+aliases:
+  - "Category:Yuuzhan Vong intendants"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_intendants"
+revision: 12286630
+archived: 2026-12-22
+categories:
+  - "[[Category - Government figures]]"
+  - "[[Category - Yuuzhan Vong]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Yuuzhan Vong]] [[Intendant caste]].
 
-# Yuuzhan Vong intendants
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yuuzhan_Vong_idarecileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

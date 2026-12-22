@@ -1,11 +1,16 @@
 ---
 title: "Category:Bravo Rising"
+aliases:
+  - "Category:Bravo Rising"
+source: "https://starwars.fandom.com/wiki/Category:Bravo_Rising"
+revision: 8625494
+archived: 2026-12-21
+categories:
+  - "[[Category - Resistance fighters]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bravo Rising
+This category is for members of the [[Bravo Rising]] resistance group.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

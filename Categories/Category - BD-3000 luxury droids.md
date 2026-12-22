@@ -1,11 +1,18 @@
 ---
 title: "Category:BD-3000 luxury droids"
+aliases:
+  - "Category:BD-3000 luxury droids"
+source: "https://starwars.fandom.com/wiki/Category:BD-3000_luxury_droids"
+revision: 14126252
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - LeisureMech Enterprises products]]"
+  - "[[Category - Secretary droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# BD-3000 luxury droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

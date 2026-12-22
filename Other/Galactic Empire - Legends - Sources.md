@@ -3,8 +3,8 @@ title: "Galactic Empire/Legends/Sources"
 aliases:
   - "Galactic Empire/Legends/Sources"
 source: "https://starwars.fandom.com/wiki/Galactic_Empire/Legends/Sources"
-revision: 15881933
-archived: 2026-12-02
+revision: 15892674
+archived: 2026-12-21
 categories:
   - "[[Category - Sources subpages]]"
 tags:
@@ -913,6 +913,8 @@ tags:
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The University of Sanbra Guide to Intelligent Life - The Marvel Series|The University of Sanbra Guide to Intelligent Life: The Marvel Series]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
+- [[Kira Lar, Human Rebel Soldier]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429051722/http://www.wizards.com/starwars/article.asp?x=npc_kira)) ([original site](http://www.wizards.com/starwars/article.asp?x=npc_kira) is defunct)
+- [[Tresk Im'nel, Bothan Noble]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090926082841/http://www.wizards.com/starwars/article.asp?x=npc_tresk)) ([original site](http://www.wizards.com/starwars/article.asp?x=npc_tresk) is defunct)
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]*
 
@@ -929,6 +931,9 @@ tags:
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Special Ops - The Privateer|Special Ops: The Privateer]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - [Heroes of the Rebellion](https://web.archive.org/web/20030418011130/https://www.starwars.com/databank/news/2001/04/news20010409.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/news/2001/04/news20010409.html) is defunct)
 - [Guardians of Peace and Justice](https://web.archive.org/web/20030407021532/https://www.starwars.com/databank/news/2001/04/news20010425.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/news/2001/04/news20010425.html) is defunct)
@@ -1562,38 +1567,22 @@ tags:
 - [[Star Wars - Age of Rebellion Beginner Game|*Star Wars: Age of Rebellion* Beginner Game]]
 - [Arkhan Character Folio](https://images-cdn.fantasyflightgames.com/filer_public/6d/75/6d753239-1009-4650-b813-9daaa81a721a/swa01_arkhan_character_folio_wq.pdf) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com) ([backup link](https://web.archive.org/web/20200413140928/https://images-cdn.fantasyflightgames.com/filer_public/6d/75/6d753239-1009-4650-b813-9daaa81a721a/swa01_arkhan_character_folio_wq.pdf))
 - [Jin-Rio Character Folio](https://images-cdn.fantasyflightgames.com/filer_public/68/c7/68c7af9f-2b82-4ef7-9888-417333e4f4a2/swa01_jin-rio_character_folio_wq.pdf) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com) ([backup link](https://web.archive.org/web/20200413134106/https://images-cdn.fantasyflightgames.com/filer_public/68/c7/68c7af9f-2b82-4ef7-9888-417333e4f4a2/swa01_jin-rio_character_folio_wq.pdf))
-
-   [Ackbar](https://web.archive.org/web/20140115060536/http://starwars.com/explore/encyclopedia/characters/ackbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ackbar) is defunct)
-
-   [All Terrain Armored Transport](https://web.archive.org/web/20131229054937/http://starwars.com/explore/encyclopedia/technology/atatwalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atatwalker) is defunct)
-
-   [Biggs Darklighter](https://web.archive.org/web/20131207211341/http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) is defunct)
-
-   [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
-
-   [Death Star](https://web.archive.org/web/20140106041742/http://starwars.com/explore/encyclopedia/technology/deathstar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/deathstar) is defunct)
-
-   [Galactic Empire](https://web.archive.org/web/20140115062918/http://starwars.com/explore/encyclopedia/groups/empire) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/empire) is defunct)
-
-   [Imperial shuttle](https://web.archive.org/web/20140108200742/http://starwars.com/explore/encyclopedia/technology/imperialshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/imperialshuttle) is defunct)
-
-   [Imperial Star Destroyer](https://web.archive.org/web/20140106155042/http://starwars.com/explore/encyclopedia/technology/imperialstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/imperialstardestroyer) is defunct)
-
-   [Lando Calrissian](https://web.archive.org/web/20140107111649/http://starwars.com/explore/encyclopedia/characters/landocalrissian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/landocalrissian) is defunct)
-
-   [*Millennium Falcon*](https://web.archive.org/web/20131231134741/http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) is defunct)
-
-   [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
-
-   [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
-
-   [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
-
-   [Super Star Destroyer](https://web.archive.org/web/20140503100548/http://starwars.com/explore/encyclopedia/technology/superstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superstardestroyer) is defunct)
-
-   [TIE fighter](https://web.archive.org/web/20140111013622/http://starwars.com/explore/encyclopedia/technology/tie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tie) is defunct)
-
-   [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct)
+- [Ackbar](https://web.archive.org/web/20140115060536/http://starwars.com/explore/encyclopedia/characters/ackbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ackbar) is defunct)
+- [All Terrain Armored Transport](https://web.archive.org/web/20131229054937/http://starwars.com/explore/encyclopedia/technology/atatwalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atatwalker) is defunct)
+- [Biggs Darklighter](https://web.archive.org/web/20131207211341/http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) is defunct)
+- [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
+- [Death Star](https://web.archive.org/web/20140106041742/http://starwars.com/explore/encyclopedia/technology/deathstar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/deathstar) is defunct)
+- [Galactic Empire](https://web.archive.org/web/20140115062918/http://starwars.com/explore/encyclopedia/groups/empire) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/empire) is defunct)
+- [Imperial shuttle](https://web.archive.org/web/20140108200742/http://starwars.com/explore/encyclopedia/technology/imperialshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/imperialshuttle) is defunct)
+- [Imperial Star Destroyer](https://web.archive.org/web/20140106155042/http://starwars.com/explore/encyclopedia/technology/imperialstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/imperialstardestroyer) is defunct)
+- [Lando Calrissian](https://web.archive.org/web/20140107111649/http://starwars.com/explore/encyclopedia/characters/landocalrissian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/landocalrissian) is defunct)
+- [*Millennium Falcon*](https://web.archive.org/web/20131231134741/http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) is defunct)
+- [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
+- [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
+- [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
+- [Super Star Destroyer](https://web.archive.org/web/20140503100548/http://starwars.com/explore/encyclopedia/technology/superstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superstardestroyer) is defunct)
+- [TIE fighter](https://web.archive.org/web/20140111013622/http://starwars.com/explore/encyclopedia/technology/tie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tie) is defunct)
+- [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct)
 
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Knowledge and Defense]]*
 

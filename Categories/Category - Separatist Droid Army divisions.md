@@ -1,11 +1,16 @@
 ---
 title: "Category:Separatist Droid Army divisions"
+aliases:
+  - "Category:Separatist Droid Army divisions"
+source: "https://starwars.fandom.com/wiki/Category:Separatist_Droid_Army_divisions"
+revision: 10674849
+archived: 2026-12-22
+categories:
+  - "[[Category - Separatist Droid Army units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Separatist Droid Army divisions
+This category is for [[Division - Legends|divisions]] of the [[Separatist Droid Army - Legends|Separatist Droid Army]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,25 @@
 ---
 title: "Category:Mythological characters"
+aliases:
+  - "Category:Mythological characters"
+source: "https://starwars.fandom.com/wiki/Category:Mythological_characters"
+revision: 14777114
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals]]"
+  - "[[Category - Mythology]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for mythological characters.
 
-# Mythological characters
+> See also, [[Category - Fictional characters|Category:Fictional characters]].
+>
+
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Mitolojik_karakterler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of the Alchenaut sector"
+aliases:
+  - "Category:Creatures of the Alchenaut sector"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_the_Alchenaut_sector"
+revision: 5051412
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by sector]]"
+  - "[[Category - Creatures of the Expansion Region]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of the Alchenaut sector
+Creatures native to [[Alchenaut sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

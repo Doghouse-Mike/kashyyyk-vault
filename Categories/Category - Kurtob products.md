@@ -1,11 +1,16 @@
 ---
 title: "Category:Kurtob products"
+aliases:
+  - "Category:Kurtob products"
+source: "https://starwars.fandom.com/wiki/Category:Kurtob_products"
+revision: 10236931
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kurtob products
+This category is for products from [[Kurtob]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

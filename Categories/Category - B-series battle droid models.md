@@ -1,15 +1,25 @@
 ---
 title: "Category:B-series battle droid models"
+aliases:
+  - "Category:B-series battle droid models"
+source: "https://starwars.fandom.com/wiki/Category:B-series_battle_droid_models"
+revision: 14129864
+archived: 2026-12-21
+categories:
+  - "[[Category - Baktoid Combat Automata products]]"
+  - "[[Category - Battle droid models]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# B-series battle droid models
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98%E1%83%90_B-%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%9D_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:B-serisi_sava%C5%9F_droidi_modelleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (34)
+## Pages in this category (35)
 
 - [[Anti-Air Super Battle Droid]]
 - [[B-2 Mercenary Droid]]
@@ -34,6 +44,7 @@ tags:
 - [[BX-series droid commando - Legends|BX-series droid commando/Legends]]
 - [[C-B3 cortosis battle droid]]
 - [[C-B3 cortosis battle droid - Legends|C-B3 cortosis battle droid/Legends]]
+- [[Category - B1-series battle droid models|Category:B1-series battle droid models]]
 - [[Cold assault battle droid]]
 - [[Commando droid captain]]
 - [[Commando Droid Diplomat]]

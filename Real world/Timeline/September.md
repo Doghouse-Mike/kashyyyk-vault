@@ -1,8 +1,8 @@
 ---
 title: "September"
 source: "https://starwars.fandom.com/wiki/September"
-revision: 15873321
-archived: 2026-12-03
+revision: 15900777
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -19,7 +19,7 @@ tags:
 - **Sep 1** – [[Adrienne Wilkinson]] is born in 1977.
 - **Sep 1** – [[Don LaFontaine]] dies in 2008.
 - **[[September 2|Sep 2]]** – [[Len Carlson]] is born in 1937.
-- **Sep 2** – [[Walt Simonson]] is born in 1946.
+- **Sep 2** – [[Walt Simonson]] is born in 1946.[^Comics-Industry-Birthdays-1]
 - **[[September 3|Sep 3]]** – [[Kevin Kiner]] is born in 1958.
 - **Sep 3** – [[Robert Stambler]] is born in 1986.
 - **[[September 4|Sep 4]]** – [[John DiMaggio]] is born in 1968.
@@ -28,7 +28,7 @@ tags:
 - **Sep 5** – [[Marvin Goldhar]] is born in 1934.
 - **Sep 5** – [[Kendra Wall]] is born in 1960.
 - **[[September 6|Sep 6]]** – [[Sergio Aragonés]] is born in 1937.
-- **Sep 6** – [[Dan Cragg]] is born in 1939.
+- **Sep 6** – [[Dan Cragg]] is born in 1939.[^Dan-Cragg-2]
 - **Sep 6** – [[Keone Young]] is born in 1947.
 - **Sep 6** – [[Edita Brychta]] is born in 1961.
 - **Sep 6** – [[Kyle Rowling]] is born in 1970.
@@ -36,9 +36,9 @@ tags:
 - **Sep 6** – [[A. C. Crispin]] dies in 2013.
 - **[[September 7|Sep 7]]** – [[Doug Bradley]] is born in 1954.
 - **Sep 7** – [[Taylor Gray]] is born in 1993.
-- **[[September 8|Sep 8]]** – [[Nicolas Cantu]] is born in 2003.
-- **[[September 9|Sep 9]]** – [[Archie Goodwin]] is born in 1937.
-- **Sep 9** – [[Edward Hibbert]] is born in 1955.
+- **[[September 8|Sep 8]]** – [[Archie Goodwin]] is born in 1937.[^Comics-Industry-Birthdays-1]
+- **Sep 8** – [[Nicolas Cantu]] is born in 2003.
+- **[[September 9|Sep 9]]** – [[Edward Hibbert]] is born in 1955.
 - **Sep 9** – [[Henry Thomas]] is born in 1971.
 - **Sep 9** – [[Adam James]] is born in 1972.
 - **Sep 9** – [[Brian Dobson]] is born in 1973.
@@ -62,7 +62,8 @@ tags:
 - **Sep 17** – [[Charles Martinet]] is born in 1955.
 - **Sep 17** – [[Ian Whyte]] is born in 1971.
 - **[[September 18|Sep 18]]** – [[John Powell]] is born in 1963.
-- **[[September 19|Sep 19]]** – [[Christine Hewett]] dies in 2007.
+- **[[September 19|Sep 19]]** – [[Cynthia Martin]] is born in 1961.[^Comics-Industry-Birthdays-1]
+- **Sep 19** – [[Christine Hewett]] dies in 2007.
 - **[[September 20|Sep 20]]** – [[Steve Gerber]] is born in 1947.
 - **Sep 20** – [[Ben Edlund]] is born in 1968.
 - **[[September 22|Sep 22]]** – [[Alf Joint]] is born in 1927.
@@ -71,9 +72,10 @@ tags:
 - **Sep 22** – [[Jackie Burroughs]] dies in 2010.
 - **[[September 23|Sep 23]]** – [[Johnny Weissmuller Jr|Johnny Weissmuller Jr.]] is born in 1940.
 - **Sep 23** – [[Peter David]] is born in 1956.
-- **Sep 23** – [[Christopher Miller]] is born in 1975.
-- **Sep 23** – [[Gene Day]] dies in 1982.[^Gene-Day-1]
+- **Sep 23** – [[Christopher Miller]] is born in 1975.[^Christopher-Miller-3]
+- **Sep 23** – [[Gene Day]] dies in 1982.[^Gene-Day-4]
 - **[[September 24|Sep 24]]** – [[Michael Tavera]] is born in 1961.
+- **Sep 24** – [[Nia Vardalos]] is born in 1962.[^Nia-Vardalos-5]
 - **Sep 24** – [[Kate Fleetwood]] is born in 1972.
 - **[[September 25|Sep 25]]** – [[Mark Hamill]] is born in 1951.
 - **Sep 25** – [[Jamie Hyneman]] is born in 1956.
@@ -82,10 +84,10 @@ tags:
 - **[[September 26|Sep 26]]** – [[Louise Simonson]] is born in 1946.
 - **Sep 26** – [[Togo Igawa]] is born in 1946.
 - **Sep 26** – [[Roger MacBride Allen]] is born in 1947.
-- **Sep 26** – [[Craig Chaquico]] is born in 1954.[^Craig-Chaquico-2]
+- **Sep 26** – [[Craig Chaquico]] is born in 1954.[^Craig-Chaquico-6]
 - **[[September 27|Sep 27]]** – [[Wilford Brimley]] is born in 1934.
 - **Sep 27** – [[Denis Lawson]] is born in 1947.
-- **Sep 27** – [[Jim Shooter]] is born in 1941.[^Jim-Shooter-3]
+- **Sep 27** – [[Jim Shooter]] is born in 1941.[^Comics-Industry-Birthdays-1]
 - **Sep 27** – [[Scott Lawrence]] is born in 1963.
 - **[[September 28|Sep 28]]** – [[Jim Henshaw]] is born in 1949.
 - **Sep 28** – [[Kiran Shah]] is born in 1956.
@@ -185,9 +187,12 @@ tags:
 
 ## Notes and references
 
-[^Gene-Day-1]: ["Jim Shooter Did Not Kill Gene Day"](https://momentofcerebus.blogspot.com/2016/09/jim-shooter-did-not-kill-gene-day.html) — [A Moment of Cerebus](https://momentofcerebus.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([[September 17]], [[2016]]) (**[backup link](https://web.archive.org/web/20260213134759/https://momentofcerebus.blogspot.com/2016/09/jim-shooter-did-not-kill-gene-day.html)**)
-[^Craig-Chaquico-2]: [About Craig](https://craigchaquico.com/about-craig-2/) on Craig Chaquico ([backup link](https://web.archive.org/web/20260427002837/https://craigchaquico.com/about-craig-2/))
-[^Jim-Shooter-3]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^Comics-Industry-Birthdays-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^Dan-Cragg-2]: [Cragg, Dan 1939—](https://www.encyclopedia.com/arts/educational-magazines/cragg-dan-1939) on [Encyclopedia.com](https://en.wikipedia.org/wiki/Encyclopedia.com) ([backup link](https://web.archive.org/web/20250808212844/https://www.encyclopedia.com/arts/educational-magazines/cragg-dan-1939))
+[^Christopher-Miller-3]: [Christopher Miller Biography](https://www.tribute.ca/people/biography/christopher-miller/39320/) on *[Tribute](https://en.wikipedia.org/wiki/Tribute_(magazine%29)* ([backup link](https://web.archive.org/web/20261208101512/https://www.tribute.ca/people/biography/christopher-miller/39320/))
+[^Gene-Day-4]: ["Jim Shooter Did Not Kill Gene Day"](https://momentofcerebus.blogspot.com/2016/09/jim-shooter-did-not-kill-gene-day.html) — [A Moment of Cerebus](https://momentofcerebus.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([[September 17]], [[2016]]) (**[backup link](https://web.archive.org/web/20260213134759/https://momentofcerebus.blogspot.com/2016/09/jim-shooter-did-not-kill-gene-day.html)**)
+[^Nia-Vardalos-5]: [Vardalos, Nia 1962—](https://www.encyclopedia.com/arts/educational-magazines/vardalos-nia-1962) on [Encyclopedia.com](https://en.wikipedia.org/wiki/Encyclopedia.com) ([backup link](https://web.archive.org/web/20260216084023/https://www.encyclopedia.com/arts/educational-magazines/vardalos-nia-1962))
+[^Craig-Chaquico-6]: [About Craig](https://craigchaquico.com/about-craig-2/) on Craig Chaquico ([backup link](https://web.archive.org/web/20260427002837/https://craigchaquico.com/about-craig-2/))
 
 In other languages
 

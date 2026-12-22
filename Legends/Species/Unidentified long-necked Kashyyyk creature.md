@@ -1,8 +1,8 @@
 ---
 title: "Unidentified long-necked Kashyyyk creature"
 source: "https://starwars.fandom.com/wiki/Unidentified_long-necked_Kashyyyk_creature"
-revision: 15346649
-archived: 2026-12-03
+revision: 15895327
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Kashyyyk]]"
   - "[[Category - Creatures of unspecified diet]]"

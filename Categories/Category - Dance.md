@@ -1,11 +1,17 @@
 ---
 title: "Category:Dance"
+aliases:
+  - "Category:Dance"
+source: "https://starwars.fandom.com/wiki/Category:Dance"
+revision: 12000811
+archived: 2026-12-21
+categories:
+  - "[[Category - Entertainment]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dance
+This category is for various dances.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

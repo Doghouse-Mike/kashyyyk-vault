@@ -3,8 +3,8 @@ title: "Denis Lawson"
 aliases:
   - "Dennis Lawson"
 source: "https://starwars.fandom.com/wiki/Denis_Lawson"
-revision: 15541949
-archived: 2026-12-02
+revision: 15899566
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Wedge Antilles]]"
   - "[[Category - Audiobook narrators]]"
@@ -64,6 +64,7 @@ Lawson later voiced Wedge Antilles in the video game *[[Star Wars - Squadrons|St
 
 ## Sources
 
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - *[[The Jedi Master's Quizbook]]* (as Dennis Lawson)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

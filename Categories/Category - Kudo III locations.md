@@ -1,11 +1,18 @@
 ---
 title: "Category:Kudo III locations"
+aliases:
+  - "Category:Kudo III locations"
+source: "https://starwars.fandom.com/wiki/Category:Kudo_III_locations"
+revision: 14927995
+archived: 2026-12-22
+categories:
+  - "[[Category - Kudo system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kudo III locations
+This category is for locations on [[Kudo III]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

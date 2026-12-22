@@ -1,11 +1,19 @@
 ---
 title: "Category:Weik locations"
+aliases:
+  - "Category:Weik locations"
+source: "https://starwars.fandom.com/wiki/Category:Weik_locations"
+revision: 15148254
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Weik]]"
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Wild Space locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Weik locations
+This category is for locations on the planet [[Weik - Legends|Weik]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Beloved Queen of the Stars"
   - "Friend of the Lost Tribe"
 source: "https://starwars.fandom.com/wiki/Abeloth"
-revision: 15883811
-archived: 2026-12-02
+revision: 15885427
+archived: 2026-12-21
 categories:
   - "[[Category - Beyond shadows]]"
   - "[[Category - Campaign managers]]"
@@ -1416,7 +1416,7 @@ Skywalker watched as Abeloth gazed across Fellowship Plaza at the [[Galactic Jus
 
 While shielding herself from the flames and shrapnel, Abeloth let the marines dropping out of the blastboats cook in their armor, fall to the platform, and be crushed by the wreckage. Ben Skywalker believed that she fed on the fear and pain of the chaos of Coruscant, which was inhabited by trillions of beings, and thought that her plan had been to pit the Jedi against the Sith and feast on the fallout. Skywalker also considered why Abeloth wanted him, speculating that she wanted to use him to lure his father, Luke, or otherwise wanted him for his lineage as a grandchild of the Chosen One, Anakin Skywalker. However, Ship deemed the young Jedi narrow in thought.[^Apocalypse-1]
 
-A Sith Lord and Vestara Khai then approached Abeloth, kneeling to their overlord and kissing her extended knot of tentacles. As Khai did so, Abeloth smirked at an angered Skywalker fot a few moments. She then beckoned the two women before her to rise and led them to Ship, where she motioned the Keshiri to remain outside. Khai was surprised to find Skywalker in the cabin, and the Jedi called her a "[[Sleemo - Legends|sleemo]]," but the Sith slapped his face in return. Skywalker, wishing that Khai was simply acting along in serving an all-too-delighted Abeloth, then shoved the entity via the Force, which she resisted. Khai subsequently flung the Jedi into the cabin wall, and Abeloth laid her tentacles over Khai's forearm and cautioning her "child" in what seemed to be six voices not to kill Skywalker. Abeloth thus turned to leave, instructing Khai to guard "the boy" in Ship and suggesting that she tell him about her actions in the escape tunnel.[^Apocalypse-1]
+A Sith Lord and Vestara Khai then approached Abeloth, kneeling to their overlord and kissing her extended knot of tentacles. As Khai did so, Abeloth smirked at an angered Skywalker for a few moments. She then beckoned the two women before her to rise and led them to Ship, where she motioned the Keshiri to remain outside. Khai was surprised to find Skywalker in the cabin, and the Jedi called her a "[[Sleemo - Legends|sleemo]]," but the Sith slapped his face in return. Skywalker, wishing that Khai was simply acting along in serving an all-too-delighted Abeloth, then shoved the entity via the Force, which she resisted. Khai subsequently flung the Jedi into the cabin wall, and Abeloth laid her tentacles over Khai's forearm and cautioning her "child" in what seemed to be six voices not to kill Skywalker. Abeloth thus turned to leave, instructing Khai to guard "the boy" in Ship and suggesting that she tell him about her actions in the escape tunnel.[^Apocalypse-1]
 
 #### Rattling the ground
 

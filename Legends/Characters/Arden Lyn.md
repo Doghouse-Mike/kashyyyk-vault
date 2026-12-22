@@ -1,8 +1,8 @@
 ---
 title: "Arden Lyn"
 source: "https://starwars.fandom.com/wiki/Arden_Lyn"
-revision: 15805445
-archived: 2026-12-02
+revision: 15905734
+archived: 2026-12-21
 categories:
   - "[[Category - Cyborgs with prosthetics]]"
   - "[[Category - Emperor's Hands]]"
@@ -144,11 +144,11 @@ Arden Lyn first appeared in the [[1997]] [[Star Wars video games|video game]] *[
 
 The original manuscript for Peña and [[Daniel Wallace]]'s *[[Who's Who - Imperial Grand Admirals|Who's Who: Imperial Grand Admirals]]*, entitled *[[Dirty Dozen - The Imperial Grand Admirals|Dirty Dozen: The Imperial Grand Admirals]]*, stated that Lyn's pupils aided her in the abduction of Palpatine.[^dd-19] This information was cut from the final article, although Lyn was still mentioned,[^ww-14] and was later included in [[Barely Tolerable - Alien Henchmen of the Empire|Barely Tolerable: Alien Henchmen of the Empire]], Part 2.[^Barely-Tolerable-2-6]
 
-*[[The Complete Star Wars Encyclopedia]]* states that Lyn was at first confronted by Tremayne, and then later hunted down by Torbin, which contradicts the events described in *The Emperor's Pawns*.
-
 *Masters of Teräs Käsi* also contains a non-[[Canon|canon]] ending for Lyn, in which she defeats Darth Vader, standing triumphantly over his body.
 
 Art of Arden Lyn included with *[[The New Essential Guide to Characters]]* and *The Complete Star Wars Encyclopedia* shows her with blue hair, as does art of the First Great Schism included with [[The Journal of Master Gnost-Dural (real-life book)|*The Journal of Master Gnost-Dural*]] and *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*, but her hair is black in all other appearances.
+
+Art of the First Great Schism included with *The Journal of Master Gnost-Dural* and *Star Wars: The Old Republic Encyclopedia* shows Arden Lyn with a [[Cybernetics - Legends|cybernetic]] arm despite her having not received a cybernetic arm until the Imperial Era.[^tep-2]
 
 ## Appearances
 

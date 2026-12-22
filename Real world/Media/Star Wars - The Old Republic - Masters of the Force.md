@@ -4,11 +4,10 @@ aliases:
   - "Star Wars: The Old Republic: Masters of the Force"
   - "MotF"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Old_Republic:_Masters_of_the_Force"
-revision: 15821224
-archived: 2026-12-03
+revision: 15906497
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
-  - "[[Category - Future games]]"
   - "[[Category - Legends media]]"
   - "[[Category - Star Wars - The Old Republic Digital Expansions]]"
 kind: "Media"
@@ -16,31 +15,34 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|media] Star Wars: The Old Republic: Masters of the Force
-> ![TOR-MastersOfTheForce|250](https://static.wikia.nocookie.net/starwars/images/e/ec/TOR-MastersOfTheForce.png/revision/latest/scale-to-width-down/800)
+> ![MotF-SplashArt|250](https://static.wikia.nocookie.net/starwars/images/4/44/MotF-SplashArt.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
 > | **Production information** | |
 > | Developer(s) | [[Broadsword Online Games]][^Announcement-1] |
-> | Publisher(s) | [[Electronic Arts]][^Announcement-1] |
-> | Release date | [[2026]][^Announcement-1] |
-> | Game engine | [HeroEngine](https://en.wikipedia.org/wiki/HeroEngine)[^HeroEngine-2] |
+> | Publisher(s) | • [[Electronic Arts]][^Announcement-1]<br>• [[Lucasfilm Games]][^Announcement-1] |
+> | Release date | [[December 15]], [[2026]][^8-0-Livestream-Recap-2] |
+> | Game engine | [HeroEngine](https://en.wikipedia.org/wiki/HeroEngine)[^HeroEngine-3] |
 > | Platform(s) | [Microsoft Windows](https://en.wikipedia.org/wiki/Microsoft_Windows)[^Announcement-1] |
 > | Base game | *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*[^Announcement-1] |
 > | **Chronological information** | |
+> | Timeline | c. [[3622 BBY]][^Date-4] |
 > | Previous | [[Star Wars - The Old Republic - Legacy of the Sith\|*Legacy of the Sith*]][^Announcement-1] |
 
-***Star Wars: The Old Republic: Masters of the Force*** is the ninth Digital Expansion to *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*. It will be released in [[2026]].[^Announcement-1]
+***Star Wars: The Old Republic: Masters of the Force*** is the ninth expansion to *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*. It released on [[December 15]], [[2026]].[^8-0-Livestream-Recap-2]
 
-*Masters of the Force* will introduce the [[Planet - Legends|world]] of [[Ryloth - Legends|Ryloth]], new overworld Difficulty Modes, new Ventures, 3 new Boss Operations, increased level cap to level 85, quality-of-life improvements, and more.[^Announcement-1]
+*Masters of the Force* introduced the [[Planet - Legends|world]] of [[Ryloth - Legends|Ryloth]], new overworld Difficulty Modes, new Ventures, 3 new Boss Operations, increased level cap to level 85, quality-of-life improvements, and more.[^Announcement-1]
 
 ## Plot summary
 
-[[Darth Malgus]]'s legacy has echoed across [[The galaxy - Legends|the galaxy]], reaching every [[Force-sensitive - Legends|Force-sensitive]] being and sparking chaos and unrest in its wake. Whether this message will inspire hope, fear, or vengeance remains to be seen. For better or worse, the galaxy has been forever changed. The *Galaxy in Chaos* storyline, along with the consequences of Malgus's actions and the growing unrest spreading across the [[Galactic Republic - Legends|Republic]] and the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]], will be explored later this year.[^Announcement-1]
+### Galaxy in Chaos
+
+[[Darth Malgus]]'s legacy has echoed across [[The galaxy - Legends|the galaxy]], reaching every [[Force-sensitive - Legends|Force-sensitive]] being and sparking chaos and unrest in its wake. Whether this message will inspire hope, fear, or vengeance remains to be seen. For better or worse, the galaxy has been forever changed. The consequences of Malgus's actions led to the growing unrest spreading across the [[Galactic Republic - Legends|Republic]] and the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]].[^Announcement-1]
 
 ## Gameplay
 
-In the first storyline, titled *Galaxy in Chaos*, will introduce new Story, Veteran, and Master Difficulty Modes in the overworld. Players can adjust the difficulty of their experience while still being able to group with players using different difficulty settings.[^Announcement-1]
+In the first storyline, titled *Galaxy in Chaos*, introduced new Story, Veteran, and Master Difficulty Modes in the overworld. Players can adjust the difficulty of their experience while still being able to group with players using different difficulty settings.[^Announcement-1]
 
 Players can create Classic or Expert Venture characters, each offering different progression rewards. Classic Ventures are designed to feel the traditional *Star Wars: The Old Republic* gameplay experience while providing additional progression and rewards.[^Announcement-1]
 
@@ -48,7 +50,7 @@ The new Operation, titled *Children of Nul*, is a new three-boss Operation which
 
 ## Development
 
-*Masters of the Force* was officially announced on [[December 19]], [[2025]], in the Q4 2025 Executive Producer Letter.[^First-Reveal-3] Its name was revealed on [[August 13]], [[2026]] and was planned for release in late 2026[^Announcement-1] to celebrate *The Old Republic'*s fifteen-year anniversary.[^First-Reveal-3]
+*Masters of the Force* was officially announced on [[December 19]], [[2025]], in the Q4 2025 Executive Producer Letter.[^First-Reveal-5] Its name was revealed on [[August 13]], [[2026]] and was planned for release in late 2026[^Announcement-1] to celebrate *The Old Republic'*s fifteen-year anniversary.[^First-Reveal-5] On December 3, 2026, the release date was announced to be December 15, 2026.[^8-0-Livestream-Recap-2]
 
 ## Appearances
 
@@ -60,42 +62,52 @@ The new Operation, titled *Children of Nul*, is a new three-boss Operation which
 
 Characters
 
-| - [[Alliance Commander]][^Base-4] |
+| - [[Darth Acina]] (player-determined) - [[Vunsilla Akossa]] (First appearance) - Alaskwa'ran (First mentioned) - [[Alemawa'ran]] (First appearance) - [[Alliance Commander]] - [[Anri]] - [[Bey'wan Aygo]] (Mentioned only) - [[Lana Beniko]] - Esso Blith (First appearance) - Bey Doma'esee (First mentioned) - Korta Bruk (First appearance) - [[Ardinondu Dipolus Daeruun]] - [[Eksa Fa'kar]] (Mentioned only) (Codex entry) - Vuren Firith (First appearance) - "[[Gray Star]]" (Mentioned only) (Letter only) - [[Tau Idair]] (Mentioned only) - [[Darth Jadus]] - [[Ri'kan Kateen]] - [[Sa'har Kateen]] - [[Darth Krovos]] - Kruknugg (First appearance) - Jess Kunenn (First mentioned) - Jo'shagan Loom (First appearance) - [[Darth Malgus]] - Ca'duk Marra (First mentioned) - Marv (First appearance) - "Master of Soup" (First appearance) - Mol'ee (First appearance) - [[Darth Nul]] (Appears as personality matrix) - [[Juvard Illip Oggurobb]] (Mentioned only) - Cha Okko (First mentioned) - [[Jekiah Ordo]] - [[JX-74]] (First appearance) - [[Rass Ordo]] - [[Kenox Oro]] (First appearance) - [[Tessa Pardax]] (Mentioned only) (player-determined) - [[Arn Peralun]] - Letos Prish (First mentioned) - [[Sal-Deron]] - [[Sana-Rae]] - [[Galena Rans]] - [[Barus Rava]] - Reazeki (First appearance) - Naz Rikhi (First mentioned) - [[Darth Rivix]] - Valok Rogo (First appearance) - Lysu Ry'ma (First mentioned) - [[Naga Sadow - Legends\|Naga Sadow]] (Mentioned only) (Codex entry) - [[T7-O1]] - [[Satele Shan]] (Mentioned only) (Letter only) - [[Theron Shan]] - Gazzy Straps (First appearance) - [[Taracar'ya]] (First appearance) - Taracar'ya's owner (First mentioned) (Codex entry) - [[Tenebrae]] (Mentioned only) - Unidentified enforcer (First appearance) - [[Unidentified Eternal Alliance corporal]] (First appearance) - [[Unidentified bouncer (Odessen)\|Unidentified bouncer]] (First appearance) - Unidentified Darth Jadus disciple (First appearance) - [[Unidentified maintenance droid (Odessen)\|Unidentified maintenance droid]] (First appearance) - [[Unidentified maintenance technician]] (First appearance) - Ra'lilla Uva (First mentioned) - Azela Ve'sen (First appearance) (Letter only) - [[Maiya Vix]] - V-0R (First appearance) - [[Hylo Visz]] - Zia Vo'soss (First mentioned) - Bo'kuz Vomro (First mentioned) - [[Darth Vowrawn]] - [[Darth Xarion]] - Zayd'laa (First appearance) - [[Zenith]] |
+| --- |
+
+Organisms
+
+| - [[Feline - Legends\|Feline]]   - [[Loth-cat - Legends\|Loth-cat]] - [[Lylek - Legends\|Lylek]] (Mentioned only) - [[Mammal - Legends\|Mammal]]   - [[Bantha - Legends\|Bantha]] - [[Mynock - Legends\|Mynock]] (Mentioned only) - [[Reptile - Legends\|Reptile]]   - [[Blurrg - Legends\|Blurrg]]   - [[Dewback - Legends\|Dewback]] - [[Rodent - Legends\|Rodent]]   - [[Rat - Legends\|Rat]]     - [[Muckrat - Legends\|Muckrat]] (First mentioned) - [[Tineback]] (Mentioned only) (Codex entry) |
+| --- |
+
+Droid models
+
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[T7-series astromech droid]] - [[Maintenance droid - Legends\|Maintenance droid]] - [[Medical droid - Legends\|Medical droid]] - [[Power droid - Legends\|Power droid]]   - [[GNK power droid - Legends\|GNK power droid]] - [[Probe droid - Legends\|Probe droid]] - [[Sapper droid]] - [[Security droid - Legends\|Security droid]] - [[Slicer droid - Legends\|Slicer droid]] |
 | --- |
 
 Events
 
-| - [[Third Galactic War]][^Announcement-1] |
+| - [[Battle of Balmorra (Galactic Wars)\|Battle of Balmorra]] (Indirect mention only) (Letter only) - [[Great Hyperspace War - Legends\|Great Hyperspace War]] (Mentioned only) (Codex entry) - [[Third Galactic War]]   - [[Mission to the Enigma\|Mission to the *Enigma*]] (Indirect mention only)   - [[Battle on Khar Shian]] (First identified as battle on Khar Shian and catastrophe on Khar Shian)   - [[Attack on Odessen]] (First appearance)   - Mission to Ryloth (First appearance) - Tra'mini Festival (First appearance) |
 | --- |
 
 Locations
 
-| - [[The galaxy - Legends\|The galaxy]][^Announcement-1]   - [[Outer Rim Territories - Legends\|Outer Rim Territories]][^Announcement-1]     - [[Gaulus sector - Legends\|Gaulus sector]][^Announcement-1]       - [[Ryloth system - Legends\|Ryloth system]][^Announcement-1]         - [[Ryloth - Legends\|Ryloth]][^Announcement-1] |
+| - [[The galaxy - Legends\|The galaxy]]   - [[Balmorra - Legends\|Balmorra]] (Mentioned only)   - [[Corellia - Legends\|Corellia]] (Mentioned only) (Letter only)   - [[Coruscant - Legends\|Coruscant]] (Mentioned only) (Letter only)   - [[Nar Shaddaa - Legends\|Nar Shaddaa]] (Mentioned only)   - [[Outer Rim Territories - Legends\|Outer Rim Territories]]     - [[Gaulus sector - Legends\|Gaulus sector]]       - [[Ryloth system - Legends\|Ryloth system]]         - [[Ryloth - Legends\|Ryloth]]           - Hutt Sky Palace (First appearance)           - [[Konanat]] (First appearance)             - City Center (First appearance)             - Konanat Landing Zone (First appearance)             - Konanat Spaceport (First mentioned)             - Old Town (First appearance)               - *Ka'tovasu* (First appearance)             - Resistance Headquarters (First appearance)           - *Jannimak's Rest* (First appearance)           - [[Nabat - Legends\|Nabat]] (Mentioned only)     - [[Koradin sector - Legends\|Koradin sector]]     - [[Sith Worlds - Legends\|Sith Worlds]]       - [[Khar Delba system - Legends\|Khar Delba system]]         - [[Khar Delba]]           - [[Khar Shian]]             - [[Naga Sadow's fortress]]       - [[Korriban - Legends\|Korriban]] (Mentioned only) (Codex entry)         - [[Sith Academy (Korriban)\|Sith Academy]] (Mentioned only) (Codex entry)   - [[Wild Space]]     - [[Odessen]]       - [[Alliance base]]         - [[Hidden Tunnel]] (First appearance) |
 | --- |
 
 Organizations and titles
 
-| - [[Bounty hunter - Legends\|Bounty hunter]][^Base-4]   - [[Powertech]][^Base-4] - [[Commando - Legends\|Commando]][^Base-4] - [[Galactic Republic - Legends\|Galactic Republic]][^Announcement-1]   - [[Republic trooper]][^Base-4]     - [[Commando advanced training program]][^Base-4]     - [[Vanguard advanced training program]][^Base-4] - [[Hutt Cartel - Legends\|Hutt Cartel]][^Announcement-1] - [[Jedi Order - Legends\|Jedi Order]][^Base-4]   - [[Jedi - Legends\|Jedi]][^Base-4]     - [[Jedi Consular]][^Base-4]       - [[Jedi Sage]][^Base-4]       - [[Jedi Shadow]][^Base-4]     - [[Jedi Knight - Legends\|Jedi Knight]][^Base-4]       - [[Jedi Guardian - Legends\|Jedi Guardian]][^Base-4]       - [[Jedi Sentinel - Legends\|Jedi Sentinel]][^Base-4] - [[Mercenary - Legends\|Mercenary]][^Base-4] - [[Operative]][^Base-4] - [[Sith - Legends\|Sith]][^Base-4]   - [[Sith Inquisitor]][^Base-4]     - [[Sith assassin - Legends\|Sith assassin]][^Base-4]     - [[Sith sorcerer]][^Base-4]   - [[Sith Order (Sith Empire)\|Sith Order]][^Base-4]   - [[Sith Warrior]][^Base-4]     - [[Sith Juggernaut]][^Base-4]     - [[Sith Marauder]][^Base-4] - [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]][^Announcement-1]   - [[Imperial Agent]][^Base-4] - [[Smuggler - Legends\|Smuggler]][^Base-4]   - [[Gunslinger - Legends\|Gunslinger]][^Base-4]   - [[Scoundrel - Legends\|Scoundrel]][^Base-4] - [[Sniper - Legends\|Sniper]][^Base-4] - [[Soldier - Legends\|Soldier]][^Base-4] - [[Trooper - Legends\|Trooper]][^Base-4] |
+| - [[Alemawa'ran's resistance]] (First appearance) - [[Assassin - Legends\|Assassin]] - [[Balmorran resistance]] (Mentioned only) (Letter only) - [[Bounty hunter - Legends\|Bounty hunter]]   - [[Powertech]] - [[Commando - Legends\|Commando]] - [[Darth Jadus's power base]]   - [[Dark trooper (Darth Jadus)\|Dark trooper]] - Darth Nul's acolytes - [[Double Sunburns]] - [[Drunk Droid]] - [[Eternal Alliance]]   - [[Alliance Intelligence (Eternal Alliance)\|Alliance Intelligence]]   - [[Force Enclave]]   - [[Military Operations]]   - [[Science and Research]]   - [[Underworld Logistics]] - [[Galactic Republic - Legends\|Galactic Republic]]   - [[Galactic Senate - Legends\|Galactic Senate]] (Mentioned only)   - [[Republic trooper]]     - [[Commando advanced training program]]     - [[Vanguard advanced training program]]   - [[Supreme Chancellor - Legends\|Supreme Chancellor]] - [[Hutt Cartel - Legends\|Hutt Cartel]] - [[Jedi Order - Legends\|Jedi Order]]   - [[Jedi - Legends\|Jedi]]     - [[Jedi Consular]]       - [[Jedi Sage]]       - [[Jedi Shadow]]     - [[Jedi Knight - Legends\|Jedi Knight]]       - [[Jedi Guardian - Legends\|Jedi Guardian]]       - [[Jedi Sentinel - Legends\|Jedi Sentinel]] - [[Law enforcement agency - Legends\|Law enforcement agency]] (Mentioned only)   - [[Corellian Security Force]] (Mentioned only) (Letter only) - [[Mandalorian - Legends\|Mandalorian]]   - [[Clan Ordo]]   - [[Hidden Chain]] - [[Medic - Legends\|Medic]] - [[Mercenary - Legends\|Mercenary]] - [[Operative]] - [[Sith - Legends\|Sith]]   - [[Sith Inquisitor]]     - [[Sith assassin - Legends\|Sith assassin]]     - [[Sith sorcerer]]   - [[Sith Order (Sith Empire)\|Sith Order]]   - [[Sith Warrior]]     - [[Sith Juggernaut]]     - [[Sith Marauder]] - [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]]   - [[Dark Council]]   - [[Imperial Agent]]   - [[Imperial Military (Sith Empire)\|Imperial Military]]     - [[Imperial Army (Sith Empire)\|Imperial Army]] - [[Smuggler - Legends\|Smuggler]]   - [[Gunslinger - Legends\|Gunslinger]]   - [[Scoundrel - Legends\|Scoundrel]] - [[Sniper - Legends\|Sniper]] - [[Strummer]] - [[Soldier - Legends\|Soldier]] - [[Three]] (Mentioned only) - [[Trooper - Legends\|Trooper]] - [[Voss Mystics]] - Vuren Firith's enforcers (First appearance) |
 | --- |
 
 Sentient species
 
-| - [[Cathar - Legends\|Cathar]][^Base-4] - [[Chiss - Legends\|Chiss]][^Base-4] - [[Human - Legends\|Human]][^Base-4] - [[Miraluka - Legends\|Miraluka]][^Base-4] - [[Mirialan - Legends\|Mirialan]][^Base-4] - [[Nautolan - Legends\|Nautolan]][^Base-4] - [[Rattataki - Legends\|Rattataki]][^Base-4] - [[Sith (species) - Legends\|Sith]][^Base-4] - [[Togruta - Legends\|Togruta]][^Base-4] - [[Twi'lek - Legends\|Twi'lek]][^Base-4] - [[Zabrak - Legends\|Zabrak]][^Base-4] |
+| - [[Cathar - Legends\|Cathar]] - [[Chiss - Legends\|Chiss]] - [[Human - Legends\|Human]] - [[Hutt - Legends\|Hutt]] - [[Miraluka - Legends\|Miraluka]] - [[Mirialan - Legends\|Mirialan]] - [[Nautolan - Legends\|Nautolan]] - [[Rattataki - Legends\|Rattataki]] - [[Sith (species) - Legends\|Sith]] - [[Togruta - Legends\|Togruta]] - [[Twi'lek - Legends\|Twi'lek]] - [[Zabrak - Legends\|Zabrak]] |
 | --- |
 
 Vehicles and vessels
 
-| - [[Research vessel]][^Announcement-1]   - [[Enigma (research vessel)\|*Enigma*]][^Announcement-1] |
+| - [[Sith Meditation Sphere]] - [[Starship - Legends\|Starship]]   - [[Assault ship - Legends\|Assault ship]]     - [[BT-7 Thunderclap\|BT-7 *Thunderclap*]]       - *[[Gatalentan Dawn]]*   - [[Cruiser - Legends\|Cruiser]]     - [[Valor-class cruiser\|*Valor*-class cruiser]]   - [[Destroyer - Legends\|Destroyer]]     - [[Harrower-class dreadnought\|*Harrower*-class dreadnought]]   - [[Research vessel]]     - [[Enigma (research vessel)\|*Enigma*]]   - [[Shuttle - Legends\|Shuttle]]     - [[MK-II shuttle]]   - [[Starfighter - Legends\|Starfighter]]     - [[Fury-class Imperial interceptor\|*Fury*-class Imperial interceptor]]       - *[[Stygian Talon]]* |
 | --- |
 
 Weapons and technology
 
-| - [[Armor - Legends\|Armor]][^Base-4] - [[Cybernetics - Legends\|Cybernetics]][^Base-4]   - [[Cyborg - Legends\|Cyborg]][^Base-4] - [[Weapon - Legends\|Weapon]][^Base-4]   - [[Blaster - Legends\|Blaster]][^Base-4]     - [[Blaster cannon - Legends\|Blaster cannon]][^Base-4]     - [[Blaster pistol - Legends\|Blaster pistol]][^Base-4]     - [[Blaster rifle - Legends\|Blaster rifle]][^Base-4]       - [[Sniper rifle - Legends\|Sniper rifle]][^Base-4]   - [[Melee weapon - Legends\|Melee weapon]][^Base-4]     - [[Lightsaber - Legends\|Lightsaber]][^Base-4]       - [[Double-bladed lightsaber - Legends\|Double-bladed lightsaber]][^Base-4]       - [[Sith lightsaber - Legends\|Sith lightsaber]][^Base-4]     - [[Vibrosword - Legends\|Vibrosword]][^Base-4] |
+| - [[Armor - Legends\|Armor]] - [[Breath mask - Legends\|Breath mask]]   - Malgus's rebreather - [[Comlink - Legends\|Comlink]] - [[Communications tower - Legends\|Communications tower]] - [[Computer - Legends\|Computer]] - [[Cybernetics - Legends\|Cybernetics]]   - [[Cyborg - Legends\|Cyborg]] - [[Datafile - Legends\|Datafile]] - [[Datapad - Legends\|Datapad]] - [[Descent cable]] - Eye of Nul (First appearance) - [[Force field - Legends\|Force field]] - [[Holocron - Legends\|Holocron]]   - [[Darth Nul's holocron]] - [[Hologram - Legends\|Hologram]] - [[Holotable - Legends\|Holotable]] - [[Holoprojector - Legends\|Holoprojector]] - [[HoloNet - Legends\|HoloNet]] (Mentioned only) - [[Hyperdrive - Legends\|Hyperdrive]] - [[Hypermatter - Legends\|Hypermatter]] (Mentioned only) (Letter only) - [[Hyperspace - Legends\|Hyperspace]] - [[Hyperspace route - Legends\|Hyperspace route]] (Mentioned only) - [[Memory bank - Legends\|Memory bank]] (Mentioned only) - [[Navigation computer - Legends\|Navigation computer]] - [[Personality matrix - Legends\|Personality matrix]] - [[Power converter - Legends\|Power converter]] - [[Power core - Legends\|Power core]] - [[Power coupler]] - [[Power coupling - Legends\|Power coupling]] - [[Turbolift - Legends\|Turbolift]] - [[Weapon - Legends\|Weapon]]   - [[Blaster - Legends\|Blaster]]     - [[Blaster cannon - Legends\|Blaster cannon]]     - [[Blaster pistol - Legends\|Blaster pistol]]     - [[Blaster rifle - Legends\|Blaster rifle]]       - [[Sniper rifle - Legends\|Sniper rifle]]   - [[Melee weapon - Legends\|Melee weapon]]     - [[Lightsaber - Legends\|Lightsaber]]       - [[Darth Nul's lightsaber]] (First identified as Darth Nul's lightsaber)       - [[Double-bladed lightsaber - Legends\|Double-bladed lightsaber]]       - [[Sa'har Kateen's lightsaber]]       - [[Sith lightsaber - Legends\|Sith lightsaber]]     - [[Vibrosword - Legends\|Vibrosword]] - [[Singing Stone]] |
 | --- |
 
 Miscellanea
 
-| - [[The Force - Legends\|The Force]][^Base-4]   - [[Dark side of the Force - Legends\|Dark side of the Force]][^Base-4]   - [[Force-sensitive - Legends\|Force-sensitive]][^Base-4]   - [[Light side of the Force - Legends\|Light side of the Force]][^Base-4] |
+| - [[Alien - Legends\|Alien]] - [[Atmosphere - Legends\|Atmosphere]] - [[Black market - Legends\|Black market]] (Mentioned only) - [[Blood - Legends\|Blood]] (Mentioned only) - [[Cantina - Legends\|Cantina]] - [[Carpet - Legends\|Carpet]] - [[Cave - Legends\|Cave]] - [[Clothing - Legends\|Clothing]]   - [[Belt - Legends\|Belt]]   - [[Cape - Legends\|Cape]]   - [[Glove - Legends\|Glove]]   - [[Hat - Legends\|Hat]]   - [[Holster - Legends\|Holster]] - [[Cloud - Legends\|Cloud]] - [[Cockpit - Legends\|Cockpit]] - [[Color - Legends\|Color]] - [[Currency - Legends\|Currency]] - [[Crystal - Legends\|Crystal]] - [[DarkNet - Legends\|DarkNet]] (First mentioned) - [[Death - Legends\|Death]] - [[Desertion - Legends\|Desertion]] (Mentioned only) (Letter only) - Drinks   - [[Gatalentan tea - Legends\|Gatalentan tea]]   - [[Spotchka - Legends\|Spotchka]] (First mentioned) - [[Ear - Legends\|Ear]] - [[Eye - Legends\|Eye]] - [[Fire - Legends\|Fire]] - [[Foodstuff - Legends\|Foodstuff]] - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Force lightning - Legends\|Force lightning]]   - [[Force-sensitive - Legends\|Force-sensitive]]   - [[Light side of the Force - Legends\|Light side of the Force]]   - [[Meditation - Legends\|Meditation]] (Mentioned only) (Letter only) - [[Forest - Legends\|Forest]] - [[Galaxy - Legends\|Galaxy]]   - [[The galaxy - Legends\|The galaxy]] - [[Gambling - Legends\|Gambling]] - [[Gas - Legends\|Gas]]   - [[Ammonia - Legends\|Ammonia]] - [[Glass - Legends\|Glass]] - [[Gravity - Legends\|Gravity]] - [[Hair - Legends\|Hair]] - [[Hangar - Legends\|Hangar]] - [[Hazard Toss - Legends\|Hazard Toss]] - [[Kalikori - Legends\|Kalikori]] (First appearance) - [[Laboratory - Legends\|Laboratory]] - [[Language - Legends\|Language]]   - [[Binary - Legends\|Binary]]   - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]]   - [[Mando'a - Legends\|*Mando'a*]]   - [[Twi'leki - Legends\|Twi'leki]]   - [[Writing - Legends\|Writing]]     - [[Aurebesh - Legends\|Aurebesh]] - [[Laser - Legends\|Laser]] - [[Leather - Legends\|Leather]] - [[Lekku - Legends\|Lekku]] - [[Lightsaber combat - Legends\|Lightsaber combat]] - [[Lightspeed - Legends\|Lightspeed]] - [[Limb - Legends\|Limb]] - [[Metal - Legends\|Metal]] - [[Mining - Legends\|Mining]] - Musical instrument   - [[Kloo horn - Legends\|Kloo horn]]   - [[Nalargon - Legends\|Nalargon]]   - [[Xantha]] - [[Mountain - Legends\|Mountain]] - [[Moon - Legends\|Moon]] - [[Mouth - Legends\|Mouth]] - [[Music - Legends\|Music]] - [[Nebula - Legends\|Nebula]] - [[Nose - Legends\|Nose]] - [[Orbit - Legends\|Orbit]] - [[Orbital bombardment - Legends\|Orbital bombardment]] - [[Parent - Legends\|Parent]] - [[Pazaak - Legends\|Pazaak]] (Mentioned only) - [[Planet - Legends\|Planet]] - [[Plant - Legends\|Plant]]   - [[Dew flower - Legends\|Dew flower]]   - [[Grass - Legends\|Grass]]   - [[Tree - Legends\|Tree]] - [[Poison - Legends\|Poison]] - [[Prison - Legends\|Prison]] (Mentioned only) (Codex entry) - [[Prisoner - Legends\|Prisoner]] (Mentioned only) (Codex entry) - Publications   - *With the Wings of the Rukku: Preserving Ryloth's Traditions, Culture, and History* (First mentioned) (Codex entry) - [[Quicksand - Legends\|Quicksand]] - [[Realspace - Legends\|Realspace]] - [[Refinery - Legends\|Refinery]] - [[Sector - Legends\|Sector]] - [[Slavery - Legends\|Slavery]] (Mentioned only) (Codex entry) - [[Sleep - Legends\|Sleep]] - [[Slot machine - Legends\|Slot machine]] - [[Species - Legends\|Species]] - [[Spice - Legends\|Spice]] (Mentioned only)   - [[Ryll - Legends\|Ryll]] (Mentioned only) - [[Star - Legends\|Star]] - [[Star system - Legends\|Star system]] - [[Statuary]] - [[Stone - Legends\|Stone]] - [[Tattoo - Legends\|Tattoo]] - [[Time - Legends\|Time]]   - [[3622 BBY]]   - [[Standard century - Legends\|Standard century]]   - [[Standard day - Legends\|Standard day]]   - [[Standard hour - Legends\|Standard hour]]   - [[Standard month - Legends\|Standard month]]   - [[Standard year - Legends\|Standard year]]   - [[Standard second]] - [[Tooth - Legends\|Tooth]] - [[Tongue - Legends\|Tongue]] - [[Treason - Legends\|Treason]] (Mentioned only) - [[Troop - Legends\|Troop]] - *Tsu'kagrei* (First mentioned) (Codex entry) - [[Universe - Legends\|Universe]] - [[Viewport - Legends\|Viewport]] - [[Water - Legends\|Water]] |
 | --- |
 
 ## Sources
@@ -103,13 +115,20 @@ Miscellanea
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
 
    [Game Update 8.0: Masters of the Force Revealed](https://www.swtor.com/info/news/article/20260813) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20260813180641/https://www.swtor.com/info/news/article/20260813))
+- ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
+
+   [Game Update 8.0 Developer Livestream Recap](https://www.swtor.com/info/news/game-update-8-0-developer-livestream-recap) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20261203234048/https://www.swtor.com/info/news/game-update-8-0-developer-livestream-recap))
+- ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
+
+   [STAR WARS: The Old Republic - Game Update 8.0 ‘Masters of the Force’ Official Launch Trailer](https://www.youtube.com/watch?v=k-SSoOrrrVY) on the official *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* [YouTube channel](https://www.youtube.com/user/swtheoldrepublic) ([backup link](https://web.archive.org/web/20261215175723/https://www.youtube.com/watch?v=k-SSoOrrrVY))
 
 ## Notes and references
 
 [^Announcement-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Game Update 8.0: Masters of the Force Revealed](https://www.swtor.com/info/news/article/20260813) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20260813180641/https://www.swtor.com/info/news/article/20260813))
-[^HeroEngine-2]: [Developer Profiles: Star Wars: The Old Republic](http://www.heroengine.com/spotlights/swtor-2), published by HeroEngine.com on [www.heroengine.com](http://www.heroengine.com) ([backup link](https://web.archive.org/web/20120124232850/http://www.heroengine.com/spotlights/swtor-2))
-[^First-Reveal-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Executive Producer Letter - Q4 2025](https://www.swtor.com/info/news/article/20251219) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20251219161704/https://www.swtor.com/info/news/article/20251219))
-[^Base-4]: *Masters of the Force* will retain classes, playable species, weapon types, and the main character from the [[Star Wars - The Old Republic|base game]].
+[^8-0-Livestream-Recap-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Game Update 8.0 Developer Livestream Recap](https://www.swtor.com/info/news/game-update-8-0-developer-livestream-recap) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20261203234048/https://www.swtor.com/info/news/game-update-8-0-developer-livestream-recap))
+[^HeroEngine-3]: [Developer Profiles: Star Wars: The Old Republic](http://www.heroengine.com/spotlights/swtor-2), published by HeroEngine.com on [www.heroengine.com](http://www.heroengine.com) ([backup link](https://web.archive.org/web/20120124232850/http://www.heroengine.com/spotlights/swtor-2))
+[^Date-4]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe," meaning that content released in [[2026]], such as Game Update 7.9: Legacy Reborn is set in [[3621 BBY]]. However, main story events take place around [[3622 BBY]] per additional reasoning here. The events of Game Update 8.0: Masters of the Force take place immediately after Legacy Reborn. Therefore, the events of Game Update 8.0: Masters of the Force can be placed around 3622 [[Galactic Standard Calendar|BBY]].
+[^First-Reveal-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Executive Producer Letter - Q4 2025](https://www.swtor.com/info/news/article/20251219) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20251219161704/https://www.swtor.com/info/news/article/20251219))
 
 ## External links
 

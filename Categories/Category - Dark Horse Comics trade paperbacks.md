@@ -1,16 +1,42 @@
 ---
 title: "Category:Dark Horse Comics trade paperbacks"
+aliases:
+  - "Category:Dark Horse Comics trade paperbacks"
+source: "https://starwars.fandom.com/wiki/Category:Dark_Horse_Comics_trade_paperbacks"
+revision: 14198272
+archived: 2026-12-21
+categories:
+  - "[[Category - Dark Horse Comics products]]"
+  - "[[Category - Trade paperbacks by publisher]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Dark Horse Comics trade paperbacks
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Dark_Horse_Comics-%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%91%E1%83%98%E1%83%9A%E1%83%A7%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%99%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dark_Horse_Comics_ticari_ciltsizleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (96)
+## Pages in this category (112)
 
+- [[Category - Classic Star Wars trade paperbacks|Category:Classic Star Wars trade paperbacks]]
+- [[Category - Classic Star Wars - A Long Time Ago|Category:Classic Star Wars: A Long Time Ago...]]
+- [[Category - Star Wars (1998) trade paperbacks|Category:Star Wars (1998) trade paperbacks]]
+- [[Category - Star Wars (2013) trade paperbacks|Category:Star Wars (2013) trade paperbacks]]
+- [[Category - Star Wars Tales trade paperbacks|Category:Star Wars Tales trade paperbacks]]
+- [[Category - Star Wars - Clone Wars trade paperbacks|Category:Star Wars: Clone Wars trade paperbacks]]
+- [[Category - Star Wars - Dark Times trade paperbacks|Category:Star Wars: Dark Times trade paperbacks]]
+- [[Category - Star Wars - Empire trade paperbacks|Category:Star Wars: Empire trade paperbacks]]
+- [[Category - Star Wars - Knights of the Old Republic trade paperbacks|Category:Star Wars: Knights of the Old Republic trade paperbacks]]
+- [[Category - Star Wars - Legacy trade paperbacks|Category:Star Wars: Legacy trade paperbacks]]
+- [[Category - Star Wars - Legacy Volume 2 trade paperbacks|Category:Star Wars: Legacy Volume 2 trade paperbacks]]
+- [[Category - Star Wars - Rebellion trade paperbacks|Category:Star Wars: Rebellion trade paperbacks]]
+- [[Category - Star Wars - Tales of the Jedi trade paperbacks|Category:Star Wars: Tales of the Jedi trade paperbacks]]
+- [[Category - Star Wars - The Clone Wars trade paperbacks|Category:Star Wars: The Clone Wars trade paperbacks]]
+- [[Category - Star Wars - Vector trade paperbacks|Category:Star Wars: Vector trade paperbacks]]
+- [[Category - Star Wars - X-Wing Rogue Squadron trade paperbacks|Category:Star Wars: X-Wing Rogue Squadron trade paperbacks]]
 - [[Classic Star Wars - The Early Adventures (trade paperback)|Classic Star Wars: The Early Adventures (trade paperback)]]
 - [[Star Wars Infinities - A New Hope (trade paperback)|Star Wars Infinities: A New Hope (trade paperback)]]
 - [[Star Wars Infinities - Return of the Jedi (trade paperback)|Star Wars Infinities: Return of the Jedi (trade paperback)]]

@@ -5,8 +5,8 @@ aliases:
   - "Chapter 8 (Clone Wars)"
   - "Clone Wars Chapter 8"
 source: "https://starwars.fandom.com/wiki/Chapter_8_(Star_Wars:_Clone_Wars)"
-revision: 15502403
-archived: 2026-12-02
+revision: 15905921
+archived: 2026-12-21
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Clone Wars episodes]]"
@@ -106,7 +106,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor - Legends\|Armor]]   - [[Phase I clone trooper armor - Legends\|Phase I clone trooper armor]]     - [[ARC trooper armor - Legends\|ARC trooper armor]] - [[Electrobinoculars - Legends\|Electrobinoculars]] - [[Flail]] (First appearance) - [[Flamethrower - Legends\|Flamethrower]]   - [[ZX miniature flame projector - Legends\|ZX miniature flame projector]] - [[Gatling gauntlet]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Obi-Wan Kenobi's third lightsaber - Legends\|Obi-Wan Kenobi's third lightsaber]] - [[Power lance]]   - [[Verpine power-lance]] (First appearance) - [[Rangefinder - Legends\|Rangefinder]] |
+| - [[Armor - Legends\|Armor]]   - [[Phase I clone trooper armor - Legends\|Phase I clone trooper armor]]     - [[ARC trooper armor - Legends\|ARC trooper armor]] - [[Electrobinoculars - Legends\|Electrobinoculars]] - [[Flail]] (First appearance) - [[Flamethrower - Legends\|Flamethrower]]   - [[ZX miniature flame projector - Legends\|ZX miniature flame projector]] - [[Gatling gauntlet]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Obi-Wan Kenobi's third lightsaber - Legends\|Obi-Wan Kenobi's third lightsaber]] - [[Power lance - Legends\|Power lance]]   - [[Verpine power-lance]] (First appearance) - [[Rangefinder - Legends\|Rangefinder]] |
 | --- |
 
 Miscellanea

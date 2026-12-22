@@ -4,8 +4,8 @@ aliases:
   - "Galaxy of Fear: The Doomsday Ship"
   - "The Doomsday Ship"
 source: "https://starwars.fandom.com/wiki/Galaxy_of_Fear:_The_Doomsday_Ship"
-revision: 15695128
-archived: 2026-12-02
+revision: 15886626
+archived: 2026-12-21
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Legends media]]"
@@ -55,7 +55,7 @@ tags:
 
 Characters
 
-| - [[Zak Arranda - Legends\|Zak Arranda]] - [[Tash Arranda - Legends\|Tash Arranda]] - [[Comran]] (First appearance) - [[Eppon]] (Indirect mention only) - [[Hajj\|Captain Hajj]] (First appearance) - [[Mammon Hoole]] - [[M-4D0]] "Fourdee" - [[Bobringi Mafusa]] (First mentioned) - [[Malik (Human)\|Malik]] (First appearance) - [[Fandomar Nadon]] (Mentioned only) - [[Dash Rendar - Legends\|Dash Rendar]] - [[Sh'shak]] (Mentioned only) - [[Han Solo - Legends\|Han Solo]] (Mentioned only) - [[Spore]] (Mentioned only) - [[Anakin Skywalker - Legends\|Darth Vader]] (Mentioned only) |
+| - [[Zak Arranda - Legends\|Zak Arranda]] - [[Tash Arranda - Legends\|Tash Arranda]] - [[Comran]] (First appearance) - [[Eppon]] (Indirect mention only) - [[Hajj\|Captain Hajj]] (First appearance) - [[Mammon Hoole]] - [[M-4D0]] "Fourdee" - [[Bobringi Mafusa]] (First mentioned) - [[Malik (Human)\|Malik]] (First appearance) - [[Fandomar Nadon]] (Mentioned only) - [[Palpatine - Legends\|Palpatine]] - [[Dash Rendar - Legends\|Dash Rendar]] - [[Sh'shak]] (Mentioned only) - [[Han Solo - Legends\|Han Solo]] (Mentioned only) - [[Spore]] (Mentioned only) - [[Anakin Skywalker - Legends\|Darth Vader]] (Mentioned only) |
 | --- |
 
 Organisms
@@ -100,7 +100,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Asteroid - Legends\|Asteroid]] (Mentioned only) - [[Black hole - Legends\|Black hole]] (Mentioned only) - [[Crab-stuffed creampuff]] (First appearance) - [[Dejarik - Legends\|Dejarik]] - [[Hyperspace - Legends\|Hyperspace]] - [[Oxygen - Legends\|Oxygen]] - [[Plasma - Legends\|Plasma]] - [[Supernova - Legends\|Supernova]] (Mentioned only) - [[The Force - Legends\|The Force]] - [[Torture - Legends\|Torture]] (Mentioned only) - [[Vacuum - Legends\|Vacuum]] - [[Viewport - Legends\|Viewport]] - [[Water - Legends\|Water]] |
+| - [[Asteroid - Legends\|Asteroid]] (Mentioned only) - [[Black hole - Legends\|Black hole]] (Mentioned only) - [[Crab-stuffed creampuff]] (First appearance) - [[Dejarik - Legends\|Dejarik]] - [[Hyperspace - Legends\|Hyperspace]] - [[Oxygen - Legends\|Oxygen]] - [[Plasma - Legends\|Plasma]] - [[Supernova - Legends\|Supernova]] (Mentioned only) - [[The Force - Legends\|The Force]]   - [[Force sense - Legends\|Force sense]] - [[Torture - Legends\|Torture]] (Mentioned only) - [[Vacuum - Legends\|Vacuum]] - [[Viewport - Legends\|Viewport]] - [[Water - Legends\|Water]] |
 | --- |
 
 ## Notes and references

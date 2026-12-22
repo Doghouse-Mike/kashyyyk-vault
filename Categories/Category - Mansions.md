@@ -1,11 +1,17 @@
 ---
 title: "Category:Mansions"
+aliases:
+  - "Category:Mansions"
+source: "https://starwars.fandom.com/wiki/Category:Mansions"
+revision: 8625133
+archived: 2026-12-22
+categories:
+  - "[[Category - Residential buildings]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mansions
+This category is for mansions.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Troithe locations"
+aliases:
+  - "Category:Troithe locations"
+source: "https://starwars.fandom.com/wiki/Category:Troithe_locations"
+revision: 14928354
+archived: 2026-12-22
+categories:
+  - "[[Category - Cerberon system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Troithe locations
+This category is for locations on [[Troithe]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

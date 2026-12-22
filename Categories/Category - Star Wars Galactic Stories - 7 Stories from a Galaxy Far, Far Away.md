@@ -1,11 +1,22 @@
 ---
 title: "Category:Star Wars Galactic Stories: 7 Stories from a Galaxy Far, Far Away...."
+aliases:
+  - "Category:Star Wars Galactic Stories: 7 Stories from a Galaxy Far, Far Away...."
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Galactic_Stories:_7_Stories_from_a_Galaxy_Far,_Far_Away...."
+revision: 15317931
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon adaptations of other works]]"
+  - "[[Category - Young readers short stories]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Short stories in *[[Star Wars Galactic Stories - 7 Stories from a Galaxy Far, Far Away|Star Wars Galactic Stories: 7 Stories from a Galaxy Far, Far Away....]]*
 
-# Star Wars Galactic Stories: 7 Stories from a Galaxy Far, Far Away....
+In other languages
+
+- \[\[w:c:ka.starwars:Category:ვარსკვლავური ომების გალაქტიკური მოთხრობები: 7 მოთხრობა შორეული, შორეული გალაქტიკიდან....|ქართული\]\]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

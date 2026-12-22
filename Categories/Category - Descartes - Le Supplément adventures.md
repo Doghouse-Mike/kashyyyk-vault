@@ -1,11 +1,17 @@
 ---
 title: "Category:Descartes: Le Supplément adventures"
+aliases:
+  - "Category:Descartes: Le Supplément adventures"
+source: "https://starwars.fandom.com/wiki/Category:Descartes:_Le_Supplément_adventures"
+revision: 13970731
+archived: 2026-12-21
+categories:
+  - "[[Category - Descartes - Le Supplément]]"
+  - "[[Category - Unlicensed roleplaying game adventures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Descartes: Le Supplément adventures
+This category is for [[Roleplaying game|roleplaying]] adventures published in *[[Descartes - Le Supplément|Descartes: Le Supplément]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

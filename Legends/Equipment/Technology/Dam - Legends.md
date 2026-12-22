@@ -4,8 +4,8 @@ aliases:
   - "Dam/Legends"
   - "Damns"
 source: "https://starwars.fandom.com/wiki/Dam/Legends"
-revision: 15763455
-archived: 2026-12-02
+revision: 15886645
+archived: 2026-12-21
 categories:
   - "[[Category - Energy technology]]"
   - "[[Category - Legends articles]]"
@@ -20,7 +20,7 @@ tags:
 
 **Dams** were built to form artificial lakes for the purpose of storing water or other liquids. They were used for various means in [[The galaxy - Legends|the galaxy]].
 
-Examples of dams included [[Tiercam Dam]] on [[Duro - Legends|Duro]] and the [[Yalara]] [[Yalara dam|dam]].
+Examples of dams included [[Tiercan Dam]] on [[Duro - Legends|Duro]] and the [[Yalara]] [[Yalara dam|dam]].
 
 ## Appearances
 
@@ -39,4 +39,4 @@ Examples of dams included [[Tiercam Dam]] on [[Duro - Legends|Duro]] and the [[Y
    "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 
 - Related categories:
-- Dams
+- [[Category - Dams|Dams]]

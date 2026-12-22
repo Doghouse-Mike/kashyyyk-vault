@@ -3,8 +3,8 @@ title: "Calrissian laundry detergent"
 aliases:
   - "Calrissian Fresh"
 source: "https://starwars.fandom.com/wiki/Calrissian_laundry_detergent"
-revision: 15705011
-archived: 2026-12-02
+revision: 15895825
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Soaps]]"
@@ -43,7 +43,7 @@ The name Calrissian seems to be a nod to the character [[Landonis Balthazar Calr
 
 [^Gone-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Gone with a Trace]]"
 [^Nichols-BlogSpot-2]: [VEHICLES](https://willnicholsportfolio.blogspot.com/2018/04/vehicles.html) — [WILL NICHOLS PORTFOLIO](https://willnicholsportfolio.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([[April 2]], [[2018]]) ([backup link](https://web.archive.org/web/20251219110853/https://willnicholsportfolio.blogspot.com/2018/04/vehicles.html))
-[^NicholsArtStation-3]: [[Will Nichols|William Nichols]] ([@songjong](https://www.artstation.com/songjong)) on [ArtStation](https://www.artstation.com): [Star Wars Clone Wars Revenge 4x22 ship](https://songjong.artstation.com/projects/w9OyZ) ([[October 3]], [[2016]]): "This was a ship (space truck) I designed for Clone Wars. It was stolen and piloted by Savage and Maul. Ventress and Kenobi would team up to fight them in the ship. There were a lot of little details in the ship (posters, twi'lek hula girl) that I designed that didnt make it into the ship but would be used later in other episodes." ([backup link](https://web.archive.org/web/20201228223904/https://songjong.artstation.com/projects/w9OyZ))
+[^NicholsArtStation-3]: [[Will Nichols|William Nichols]] ([@songjong](https://www.artstation.com/songjong)) on [ArtStation](https://www.artstation.com): [Star Wars Clone Wars Revenge 4x22 ship](https://web.archive.org/web/20201228223904/https://songjong.artstation.com/projects/w9OyZ) ([[October 3]], [[2016]]): "This was a ship (space truck) I designed for Clone Wars. It was stolen and piloted by Savage and Maul. Ventress and Kenobi would team up to fight them in the ship. There were a lot of little details in the ship (posters, twi'lek hula girl) that I designed that didnt make it into the ship but would be used later in other episodes."  ([original link](https://songjong.artstation.com/projects/w9OyZ) is obsolete)
 [^Explore-Brothers-4]: ["Brothers" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120306003606/https://www.starwars.com/explore/the-clone-wars/ep421) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep421) is obsolete)
 [^ESB-5]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
 [^Deal-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Deal No Deal]]"

@@ -1,11 +1,17 @@
 ---
 title: "Category:Valon food"
+aliases:
+  - "Category:Valon food"
+source: "https://starwars.fandom.com/wiki/Category:Valon_food"
+revision: 13106011
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Valon food
+This category is for [[Valon]] food and beverages.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Emkhamarill"
 source: "https://starwars.fandom.com/wiki/Emkhamarill"
-revision: 15101422
-archived: 2026-12-02
+revision: 15899877
+archived: 2026-12-21
 categories:
   - "[[Category - Astronomical objects]]"
   - "[[Category - Canon articles]]"
@@ -19,7 +19,7 @@ tags:
 > | **Societal information** | |
 > | Other species | [[Khamarill]][^Encyclopedia-1] |
 
-**Emkhamarill** was the [[Homeworld|homeworld]] of the [[Khamarill]] [[Dobbu Scay]], a [[Gambling|gambler]] who attended the [[Canto Casino and Racetrack|Canto Casino]] on the [[Planet|planet]] [[Cantonica]].[^Encyclopedia-1]
+**Emkhamarill** was the [[Homeworld|homeworld]] of the [[Khamarill]] [[Dobbu Scay]], a [[Gambling|gambler]] who visited the [[Canto Casino and Racetrack|Canto Casino]] on the [[Planet|planet]] [[Cantonica]].[^Encyclopedia-1]
 
 ## Behind the scenes
 
@@ -32,3 +32,7 @@ Emkhamarill was mentioned in the [[2024]] reference book *[[Star Wars Encycloped
 ## Notes and references
 
 [^Encyclopedia-1]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A8%E3%83%B3%E3%82%AB%E3%83%9E%E3%83%AA%E3%83%AB)

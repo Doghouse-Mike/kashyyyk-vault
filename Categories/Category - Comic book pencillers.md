@@ -1,11 +1,23 @@
 ---
 title: "Category:Comic book pencillers"
+aliases:
+  - "Category:Comic book pencillers"
+source: "https://starwars.fandom.com/wiki/Category:Comic_book_pencillers"
+revision: 13547922
+archived: 2026-12-21
+categories:
+  - "[[Category - Comic book artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Artists who worked as pencillers for [[Star Wars comic books|comic books]].
 
-# Comic book pencillers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Dibujantes_de_c%C3%B3mics)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%AE%E1%83%90%E1%83%A2%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C3%87izgi_roman_%C3%A7izerleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

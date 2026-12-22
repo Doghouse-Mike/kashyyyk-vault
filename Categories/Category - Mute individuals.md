@@ -1,11 +1,19 @@
 ---
 title: "Category:Mute individuals"
+aliases:
+  - "Category:Mute individuals"
+source: "https://starwars.fandom.com/wiki/Category:Mute_individuals"
+revision: 10989406
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals with vocal disabilities]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who were mute, whether for physiological or psychological reasons.
 
-# Mute individuals
+It is not inclusive of beings who chose to be silent or whose [[Species|species]] did not possess speech capabilities.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

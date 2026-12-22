@@ -1,8 +1,8 @@
 ---
 title: "Vioddle"
 source: "https://starwars.fandom.com/wiki/Vioddle"
-revision: 15547092
-archived: 2026-12-03
+revision: 15904689
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Musical instruments]]"
@@ -15,6 +15,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|device] Vioddle
+> ![Bell-Zettifars-Vioddle-YJA-BellandtheBand|250](https://static.wikia.nocookie.net/starwars/images/a/a1/Bell-Zettifars-Vioddle-YJA-BellandtheBand.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |

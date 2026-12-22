@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Bust Collection 68"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Bust_Collection_68"
-revision: 15815841
-archived: 2026-12-03
+revision: 15904929
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -17,7 +17,7 @@ tags:
 > | | |
 > |---|---|
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[October 27]], [[2020]][^De-Agostini-1] |
 > | **General information** | |
 > | Issue # | 68 |
@@ -26,7 +26,7 @@ tags:
 > | Previous | [[Star Wars Bust Collection 67\|Issue 67]] |
 > | Next | [[Star Wars Bust Collection 69\|Issue 69]] |
 
-***Star Wars Bust Collection* 68** is the sixty-eighth issue of [[De Agostini]]'s *[[Star Wars Bust Collection]]* magazine. It was published in [[2020]]. Subscribers received the magazine along with a bust of [[Tion Medon]].[^De-Agostini-1] In the United Kingdom, it was the final issue of the series.[^Bust-68-2]
+***Star Wars Bust Collection* 68** is the sixty-eighth issue of [[DeAgostini|De Agostini]]'s *[[Star Wars Bust Collection]]* magazine. It was published in [[2020]]. Subscribers received the magazine along with a bust of [[Tion Medon]].[^De-Agostini-1] In the United Kingdom, it was the final issue of the series.[^Bust-68-2]
 
 ## Contents
 
@@ -63,6 +63,11 @@ Characters
 | - [[Tion Medon]] |
 | --- |
 
+Events
+
+| - [[Clone Wars]]   - [[Invasion of Utapau]] |
+| --- |
+
 Locations
 
 | - [[Utapau]] |
@@ -70,7 +75,7 @@ Locations
 
 ## Notes and references
 
-[^De-Agostini-1]: [Star Wars Bust Collection](https://www.planetadeagostini.es/miniaturas-figuras/bustos-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20230210163044/https://www.planetadeagostini.es/miniaturas-figuras/bustos-star-wars))
+[^De-Agostini-1]: [Star Wars Bust Collection](https://www.planetadeagostini.es/miniaturas-figuras/bustos-star-wars) on [[DeAgostini|De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20230210163044/https://www.planetadeagostini.es/miniaturas-figuras/bustos-star-wars))
 [^Bust-68-2]: ***Star Wars Bust Collection* 68** ([English](https://en.wikipedia.org/wiki/English_language) version)
 
 In other languages

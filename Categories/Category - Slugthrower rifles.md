@@ -1,15 +1,23 @@
 ---
 title: "Category:Slugthrower rifles"
+aliases:
+  - "Category:Slugthrower rifles"
+source: "https://starwars.fandom.com/wiki/Category:Slugthrower_rifles"
+revision: 15627805
+archived: 2026-12-22
+categories:
+  - "[[Category - Projectile rifles]]"
+  - "[[Category - Slugthrowers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Slugthrower rifles
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%A7%E1%83%95%E1%83%98%E1%83%90%E1%83%9B%E1%83%A2%E1%83%A7%E1%83%9D%E1%83%A0%E1%83%AA%E1%83%9C%E1%83%98_%E1%83%A8%E1%83%90%E1%83%A8%E1%83%AE%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (38)
+## Pages in this category (39)
 
 - [[6-2Aug2 hunting rifle]]
 - [[6-2Aug2 hunting rifle - Legends|6-2Aug2 hunting rifle/Legends]]
@@ -19,6 +27,7 @@ tags:
 - [[Baed Sharpshooter]]
 - [[Berserker rifle]]
 - [[Berserker rifle - Legends|Berserker rifle/Legends]]
+- [[Category - Diago Velaar's slugthrower rifles|Category:Diago Velaar's slugthrower rifles]]
 - [[Concussion bow - Legends|Concussion bow/Legends]]
 - [[Cycler rifle]]
 - [[Cycler rifle - Legends|Cycler rifle/Legends]]

@@ -1,19 +1,28 @@
 ---
 title: "Category:Tapani sector culture"
+aliases:
+  - "Category:Tapani sector culture"
+source: "https://starwars.fandom.com/wiki/Category:Tapani_sector_culture"
+revision: 9706636
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by region]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tapani sector culture
+For all articles relating to the culture of the [[Tapani sector - Legends|Tapani sector]] and the [[Tapani Noble Houses]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (37)
+## Pages in this category (41)
 
 - [[1st Tapani Assault Battlegroup]]
 - [[Aleron Trade Cooperative]]
 - [[Barnaba House Guard]]
+- [[Category - Battles in the Tapani sector|Category:Battles in the Tapani sector]]
+- [[Category - Emperors (Tapani)|Category:Emperors (Tapani)]]
+- [[Category - Tapani calendar|Category:Tapani calendar]]
+- [[Category - Tapani Noble Houses|Category:Tapani Noble Houses]]
 - [[Council of Ten]]
 - [[Freeworlds Common Navy]]
 - [[Great Council (Tapani Federation)]]

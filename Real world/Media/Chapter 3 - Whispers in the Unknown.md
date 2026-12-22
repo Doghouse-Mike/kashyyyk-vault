@@ -4,8 +4,8 @@ aliases:
   - "Chapter 3: Whispers in the Unknown"
   - "Whispers in the Unknown"
 source: "https://starwars.fandom.com/wiki/Chapter_3:_Whispers_in_the_Unknown"
-revision: 15758899
-archived: 2026-12-02
+revision: 15889360
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -152,7 +152,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix's star system]]       - [[Janix]]         - [[Janix city]]           - [[Buffo's Blurrg Burgers\|Boffo's Blurrg Burgers]] (Mentioned in [[Aurebesh]] advertisement only)           - [[Cafe 94]] (Mentioned in [[Aurebesh]] advertisement only)           - [[Janix Spaceport]]           - [[Janix Civil Defense HQ]]           - [[Janix Stadium]] (First appearance)           - Sector 5 (Janix city) (First mentioned)           - Sector 8 (First mentioned)           - Sector 9 (First mentioned)           - Sector 12 (Janix city) (First mentioned)           - [[Sector 14-Q]]             - [[Maul's safe house]]           - Sector 17 (Janix city) (First mentioned)           - Sector 24 (First mentioned)       - [[Janix moon 1]]       - Janix moon 2   - [[Outer Rim Territories]]     - [[Kessel sector]]       - [[Oba Diah system]]         - [[Oba Diah]]           - [[Oba Diah city]]           - [[Pyke Palace]] |
+| - [[The galaxy]]   - [[Mid Rim Territories]]     - [[Janix star system]]       - [[Janix]]         - [[Janix city]]           - [[Buffo's Blurrg Burgers\|Boffo's Blurrg Burgers]] (Mentioned in [[Aurebesh]] advertisement only)           - [[Cafe 94]] (Mentioned in [[Aurebesh]] advertisement only)           - [[Janix Spaceport]]           - [[Janix Civil Defense HQ]]           - [[Janix Stadium]] (First appearance)           - Sector 5 (Janix city) (First mentioned)           - Sector 8 (First mentioned)           - Sector 9 (First mentioned)           - Sector 12 (Janix city) (First mentioned)           - [[Sector 14-Q]]             - [[Maul's safe house]]           - Sector 17 (Janix city) (First mentioned)           - Sector 24 (First mentioned)       - [[Janix moon 1]]       - Janix moon 2   - [[Outer Rim Territories]]     - [[Kessel sector]]       - [[Oba Diah system]]         - [[Oba Diah]]           - [[Oba Diah city]]           - [[Pyke Palace]] |
 | --- |
 
 Organizations and titles

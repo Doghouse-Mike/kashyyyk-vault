@@ -1,8 +1,8 @@
 ---
 title: "Rescue of Biggs Darklighter"
 source: "https://starwars.fandom.com/wiki/Rescue_of_Biggs_Darklighter"
-revision: 15806006
-archived: 2026-12-03
+revision: 15888312
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 1 BBY]]"
   - "[[Category - Battles of Operation Skyhook]]"
@@ -35,9 +35,9 @@ The [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republi
 
 ## Prelude
 
-In [[1 BBY - Legends|1 BBY]],[^1BBY-2] the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] [[Ambush in the Cron Drift|deployed]] stolen [[Galactic Empire - Legends|Imperial]] [[Communications satellite|communications satellites]] near the [[Cron Drift - Legends|Cron Drift]] in the hopes of tapping into the Imperial communications network. One of the satellites intercepted the [[Death Star plans - Legends|plans]] to the [[DS-1 Orbital Battle Station - Legends|Death Star]], an armored [[Battle station - Legends|battle station]] with a [[Superlaser - Legends|superlaser]] capable of destroying a [[Planet - Legends|planet]], and transmitted them to Rebel outpost [[AX-235]].[^XW-1]
+In [[1 BBY - Legends|1 BBY]],[^1BBY-2] the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] [[Ambush in the Cron Drift|deployed]] stolen [[Galactic Empire - Legends|Imperial]] [[Communications satellite|communications satellites]] near the [[Cron Drift - Legends|Cron Drift]] in the hopes of tapping into the Imperial communications network. One of the satellites intercepted the [[Death Star plans - Legends|plans]] to the [[DS-1 Orbital Battle Station - Legends|Death Star]], an armored [[Battle station - Legends|battle station]] with a [[Superlaser - Legends|superlaser]] capable of destroying a [[Planet - Legends|planet]], and transmitted them to Rebel outpost [[Ax-235]].[^XW-1]
 
-Due to the importance of the information,[^XW-1] the Alliance dispatched [[Biggs Darklighter - Legends|Biggs Darklighter]][^OSG-3] in a [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighter]] to retrieve it. However, after leaving AX-235, Darklighter's X-wing broke down near the Cron Drift.[^XW-1] The [[Mon Calamari Star Cruiser - Legends|Mon Calamari Star Cruiser]] [[Independence - Legends|*Independence*]] sent three[^OSG-3] [[R-22 Spearhead starfighter|A-wings]],[^R22-4] led by [[Captain - Legends|Captain]] [[Keyan Farlander - Legends|Keyan Farlander]],[^OSG-3] to protect him while his X-wing was repaired.[^XW-1]
+Due to the importance of the information,[^XW-1] the Alliance dispatched [[Biggs Darklighter - Legends|Biggs Darklighter]][^OSG-3] in a [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighter]] to retrieve it. However, after leaving Ax-235, Darklighter's X-wing broke down near the Cron Drift.[^XW-1] The [[Mon Calamari Star Cruiser - Legends|Mon Calamari Star Cruiser]] [[Independence - Legends|*Independence*]] sent three[^OSG-3] [[R-22 Spearhead starfighter|A-wings]],[^R22-4] led by [[Captain - Legends|Captain]] [[Keyan Farlander - Legends|Keyan Farlander]],[^OSG-3] to protect him while his X-wing was repaired.[^XW-1]
 
 ## The battle
 

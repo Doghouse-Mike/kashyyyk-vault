@@ -1,15 +1,14 @@
 ---
 title: "Glop Shdo"
 source: "https://starwars.fandom.com/wiki/Glop_Shdo"
-revision: 15827179
-archived: 2026-12-02
+revision: 15891887
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gladiators]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Individuals with unspecified pronouns]]"
-  - "[[Category - Stubs]]"
 continuity: "Canon"
 kind: "Characters"
 tags:
@@ -31,11 +30,11 @@ tags:
 > ―Text written on a poster
 >
 
-**Glop Shdo** was an individual who was advertised to fight the [[Gladiator|gladiator]] [[Rotta]] the [[Hutt]] on the moon of [[Shakari]].[^TMaG-1]
+**Glop Shdo** was an individual advertised to fight the [[Gladiator|gladiator]] [[Rotta]] the [[Hutt]] on the [[Moon|moon]] of [[Shakari]].[^TMaG-1]
 
-While walking through the street markets of Shakari in [[Mission to Shakari|search]] of Rotta[^TMaG-1] around [[14 ABY]],[^Date-2] the [[Mandalorian]] [[Din Djarin]] spoke with an [[Ardennian]] [[Fry cook|fry cook]] named [[Hugo Durant]]. After Djarin bribed Durant with [[New Republic]] [[Galactic Credit Standard|credits]], Durant revealed that Rotta had become a popular gladiator at [[The Pits (arena)|The Pits]] arena and pointed to two [[Hologram|holographic]] [[Painting|posters]] of Rotta outside [[Hugo's Grubs|his]] [[Food pod|food pod]].[^TMaG-1]
+Around [[14 ABY]],[^Date-2] while [[Mission to Shakari|searching]] the street markets of Shakari for Rotta, the [[Mandalorian]] [[Din Djarin]] spoke with the [[Ardennian]] [[Fry cook|fry cook]] [[Hugo Durant]]. After Djarin bribed Durant with [[New Republic]] [[Galactic Credit Standard|credits]], Durant revealed that Rotta had become a popular gladiator at [[The Pits (arena)|The Pits]] arena and pointed to two holographic posters of Rotta displayed outside Durant's [[Food pod|food pod]], [[Hugo's Grubs]].[^TMaG-1]
 
-One of the posters described a "live only," "no holos" "fight night" between Rotta and Glop Shdo scheduled for a [[Benduday]]. Underneath the figures, a tagline in [[Aurebesh]] read "Your ticket covers the whole seat, but you'll only use the edge." The primary text on the poster was written in an [[Unidentified Aurebesh script (battle helmet)|alternative Aurebesh font]].[^TMaG-1]
+One poster advertised a "live only," "no holos" "fight night" between Rotta and Shdo, scheduled for a [[Benduday]]. Beneath the figures, a tagline in [[Aurebesh]] read "your ticket covers the whole seat, but you'll only use the edge." The poster's primary text was written in an [[Unidentified Aurebesh script (battle helmet)|alternative Aurebesh font]].[^TMaG-1]
 
 ## Behind the scenes
 

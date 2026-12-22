@@ -3,8 +3,8 @@ title: "Star Wars: Galaxy Guide"
 aliases:
   - "Star Wars: Galaxy Guide"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_Guide"
-revision: 15880892
-archived: 2026-12-03
+revision: 15896829
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - YouTube series]]"
@@ -32,7 +32,7 @@ tags:
 | 1 | ![GalaxyGuideYT1|200](https://static.wikia.nocookie.net/starwars/images/4/4f/GalaxyGuideYT1.jpg/revision/latest/scale-to-width-down/800) | "Who are the Mandalorians?" | [[July 13]], [[2026]][^Who-are-the-Mandalorians-1] |
 | 2 | ![GalaxyGuideYT2|200](https://static.wikia.nocookie.net/starwars/images/0/08/GalaxyGuideYT2.jpg/revision/latest/scale-to-width-down/800) | "Who are the Ghost Crew?" | [[August 21]], 2026[^Who-are-the-Ghost-Crew-3] |
 | 3 | ![GalaxyGuideYT3|200](https://static.wikia.nocookie.net/starwars/images/7/76/GalaxyGuideYT3.jpg/revision/latest/scale-to-width-down/800) | "Meet the Hutts: The Galaxy's Biggest Crime Lords" | [[September 16]], 2026[^Meet-the-Hutts-4] |
-| 4 |  | "The Full Skywalker Family Story Explained" | [[November 27]], 2026[^Full-Skywalker-Family-Story-Explained-2] |
+| 4 | ![GalaxyGuideYT4|200](https://static.wikia.nocookie.net/starwars/images/e/ea/GalaxyGuideYT4.jpg/revision/latest/scale-to-width-down/800) | "The Full Skywalker Family Story Explained" | [[November 27]], 2026[^Full-Skywalker-Family-Story-Explained-2] |
 
 ## Sources
 

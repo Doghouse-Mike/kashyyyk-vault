@@ -1,11 +1,18 @@
 ---
 title: "Category:Trade Federation military bases"
+aliases:
+  - "Category:Trade Federation military bases"
+source: "https://starwars.fandom.com/wiki/Category:Trade_Federation_military_bases"
+revision: 13627194
+archived: 2026-12-22
+categories:
+  - "[[Category - Military bases by affiliation]]"
+  - "[[Category - Trade Federation locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trade Federation military bases
+[[Trade Federation]] military bases.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

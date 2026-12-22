@@ -6,10 +6,9 @@ aliases:
   - "Ponda Boba"
   - "Sawkee"
 source: "https://starwars.fandom.com/wiki/Ponda_Baba"
-revision: 15864702
-archived: 2026-12-02
+revision: 15893285
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Cyborgs with prosthetics]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -17,6 +16,7 @@ categories:
   - "[[Category - Jabba's criminal empire members]]"
   - "[[Category - Males]]"
   - "[[Category - Pirates]]"
+  - "[[Category - Quara]]"
   - "[[Category - Smugglers]]"
 counterpart: "[[Ponda Baba - Legends]]"
 homeworld:
@@ -38,7 +38,7 @@ tags:
 > | **Biographical information** | |
 > | Homeworld | [[Ando]][^Ultimate-SW-1] |
 > | **Descriptive information** | |
-> | Species | [[Aqualish]][^Ultimate-SW-1] |
+> | Species | [[Aqualish]] ([[Quara]])[^Ultimate-SW-1] |
 > | Gender | [[Gender\|Male]][^Episode-IV-2] |
 > | Pronouns | He/him[^Episode-IV-2] |
 > | Height | 1.85 [[Meter\|meters]][^Ponda-Baba-3] |
@@ -55,13 +55,13 @@ tags:
 > ―Ponda Baba and Evazan, to Luke Skywalker
 >
 
-**Ponda Baba** was a [[Gender|male]] [[Aqualish]] thug who rescued [[Doctor|Dr.]] [[Cornelius Evazan]] from a [[Bounty hunter|bounty hunter]]. The two formed a partnership and began to [[Smuggler|smuggle]] [[Spice|spice]] for the [[Crime lord|crime lord]] [[Jabba Desilijic Tiure|Jabba]] the [[Hutt]], resulting in him becoming a wanted man. Shortly before the [[Battle of Yavin]], he was a patron in [[Chalmun's Spaceport Cantina]] on the [[Planet|planet]] [[Tatooine]], where he instigated an argument with [[Luke Skywalker]] while bored and drunk. Evazan claimed that Baba did not like Skywalker and began to threaten the youth, leading to a brief confrontation with [[Obi-Wan Kenobi]], who, after failing to calm tensions with the [[Pirate|pirates]], used [[Obi-Wan Kenobi's third lightsaber|his lightsaber]] to sever Baba's right [[Limb|arm]]. Kenobi, who was secretly one of the last remaining [[Jedi Master|Jedi Masters]] of the nearly extinct [[Jedi Order]], wounded Evazan with a slash across the torso when the pair drew their [[Blaster pistol|blaster pistols]] on the old man. Evazan later tried to reattach Baba's arm using his medical training, but ended up nearly [[Death|killing]] the Aqualish in the process when the procedure failed.
+**Ponda Baba** was a [[Gender|male]] [[Quara]] [[Aqualish]] thug who rescued [[Doctor|Dr.]] [[Cornelius Evazan]] from a [[Bounty hunter|bounty hunter]]. The two formed a partnership and began to [[Smuggler|smuggle]] [[Spice|spice]] for the [[Crime lord|crime lord]] [[Jabba Desilijic Tiure|Jabba]] the [[Hutt]], resulting in him becoming a wanted man. Shortly before the [[Battle of Yavin]], he was a patron in [[Chalmun's Spaceport Cantina]] on the [[Planet|planet]] [[Tatooine]], where he instigated an argument with [[Luke Skywalker]] while bored and drunk. Evazan claimed that Baba did not like Skywalker and began to threaten the youth, leading to a brief confrontation with [[Obi-Wan Kenobi]], who, after failing to calm tensions with the [[Pirate|pirates]], used [[Obi-Wan Kenobi's third lightsaber|his lightsaber]] to sever Baba's right [[Limb|arm]]. Kenobi, who was secretly one of the last remaining [[Jedi Master|Jedi Masters]] of the nearly extinct [[Jedi Order]], wounded Evazan with a slash across the torso when the pair drew their [[Blaster pistol|blaster pistols]] on the old man. Evazan later tried to reattach Baba's arm using his medical training, but ended up nearly [[Death|killing]] the Aqualish in the process when the procedure failed.
 
 ## Biography
 
 ### Early career
 
-[[Homeworld|Originally]] from the [[Planet|planet]] [[Ando]], Ponda Baba was a burly [[Aqualish]] thug who rescued [[Cornelius Evazan]], a former [[Doctor|doctor]] who was infamous for the cruelty he inflicted upon his patients, from a [[Unidentified bounty hunter (Cornelius Evazan)|bounty hunter]]. The two formed a partnership[^Ultimate-SW-1] after Evazan hired him for protection.[^HC-4-5] They began to [[Smuggler|smuggle]] [[Spice|spice]] for [[Jabba Desilijic Tiure|Jabba]] the [[Hutt]]. The [[Pirate|pirates]][^Ultimate-SW-1] were successful at their trade[^Card-Trader-6] and became infamous.[^Aphra-26-7] However, they became wanted men in several [[Star system|star systems]], although they were mainly wanted because of Evazan's failed and sadistic surgeries.[^HC-4-5] Their working relationship wasn't always pleasant, however, and Baba even briefly considered turning Evazan in to collect the [[Bounty|bounty]] on his head before realizing that their ongoing partnership was more profitable.[^Card-Trader-6] Still, the two considered each other friends[^Doctor-Cornelius-Evazan-8][^Ponda-Baba-3] despite their differences.[^Card-Trader-6]
+[[Homeworld|Originally]] from the [[Planet|planet]] [[Ando]], Ponda Baba was a burly [[Quara]] [[Aqualish]] thug who rescued [[Cornelius Evazan]], a former [[Doctor|doctor]] who was infamous for the cruelty he inflicted upon his patients, from a [[Unidentified bounty hunter (Cornelius Evazan)|bounty hunter]]. The two formed a partnership[^Ultimate-SW-1] after Evazan hired him for protection.[^HC-4-5] They began to [[Smuggler|smuggle]] [[Spice|spice]] for [[Jabba Desilijic Tiure|Jabba]] the [[Hutt]]. The [[Pirate|pirates]][^Ultimate-SW-1] were successful at their trade[^Card-Trader-6] and became infamous.[^Aphra-26-7] However, they became wanted men in several [[Star system|star systems]], although they were mainly wanted because of Evazan's failed and sadistic surgeries.[^HC-4-5] Their working relationship wasn't always pleasant, however, and Baba even briefly considered turning Evazan in to collect the [[Bounty|bounty]] on his head before realizing that their ongoing partnership was more profitable.[^Card-Trader-6] Still, the two considered each other friends[^Doctor-Cornelius-Evazan-8][^Ponda-Baba-3] despite their differences.[^Card-Trader-6]
 
 ### Prison Escape
 

@@ -1,8 +1,8 @@
 ---
 title: "Strix (ship)"
 source: "https://starwars.fandom.com/wiki/Strix_(ship)"
-revision: 15449100
-archived: 2026-12-03
+revision: 15906461
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Starships of the Alliance to Restore the Republic]]"

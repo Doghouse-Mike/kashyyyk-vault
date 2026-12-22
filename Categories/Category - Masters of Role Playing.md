@@ -1,11 +1,17 @@
 ---
 title: "Category:Masters of Role Playing"
+aliases:
+  - "Category:Masters of Role Playing"
+source: "https://starwars.fandom.com/wiki/Category:Masters_of_Role_Playing"
+revision: 13970960
+archived: 2026-12-22
+categories:
+  - "[[Category - Unlicensed roleplaying magazines]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Masters of Role Playing
+This category is for issues of *Masters of Role Playing*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

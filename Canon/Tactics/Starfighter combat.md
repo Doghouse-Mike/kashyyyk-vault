@@ -6,8 +6,8 @@ aliases:
   - "Starfighter Combat"
   - "Starfighting"
 source: "https://starwars.fandom.com/wiki/Starfighter_combat"
-revision: 15820017
-archived: 2026-12-03
+revision: 15906589
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Stubs]]"
@@ -20,16 +20,18 @@ tags:
 ---
 **Other version:** [[Starfighter combat - Legends|Legends]]
 
-![and starfighters engaging in combat.|300](https://static.wikia.nocookie.net/starwars/images/d/d0/Aerial_Engagement_RotS.png/revision/latest/scale-to-width-down/800)
-
-[[Galactic Republic|Republic]] and [[Confederacy of Independent Systems|Separatist]] starfighters engaging in combat.
-
 > "*Blast! This is why I hate flying!*"
 >
 > ―[[Obi-Wan Kenobi]], being chased by [[Jango Fett]]'s *[[Slave I]]*
 >
 
-**Starfighter combat**,[^Galaxy-2] also known as  **dogfighting**[^Dog-3] or **starfighting**,[^Owen-4] referred to combat engagements fought by [[Starfighter|starfighters]] in [[Realspace|space]] or a [[Planet|planet]]'s [[Atmosphere|atmosphere]].
+![and starfighters engaging in combat.|300](https://static.wikia.nocookie.net/starwars/images/d/d0/Aerial_Engagement_RotS.png/revision/latest/scale-to-width-down/800)
+
+[[Galactic Republic|Republic]] and [[Confederacy of Independent Systems|Separatist]] starfighters engaging in combat.
+
+**Starfighter combat**,[^Galaxy-2] also known as  **dogfighting**[^Dog-3] or **starfighting**,[^Owen-4] referred to combat engagements fought by [[Starfighter|starfighters]] in the [[Vacuum|vacuum]] of [[Realspace|space]][^StarPilots-5] or a [[Planet|planet]]'s [[Atmosphere|atmosphere]].[^No-Escape-2-6] Veteran [[Pilot|pilot]] [[Wedge Antilles]] found that people liked to describe dogfights as a clash between machines, the starfighters themselves, but he personally knew there were [[Species|organic]] pilots controlling the enemy starfighters who, more often than not, needed to [[Death|die]] to end the dogfight.[^StarPilots-5] While [[Droid starfighter|droid starfighters]] did exist in [[The galaxy|the galaxy]] and saw deployment into dogfights,[^Episode-3-7] factions such as the [[Alliance to Restore the Republic]] and [[Galactic Empire]] primarily relied on organic-operated craft, impacting Antilles' viewpoint.[^StarPilots-5]
+
+In a dogfight, the easiest way to render an enemy starfighter non-functional was to land a shot which killed the enemy [[Pilot|pilot]] in some way,[^StarPilots-5] such as by landing a shot that left the enemy pilot to explode in the destruction of their own starfighter or left the pilot to die in the crash of their starfighter.[^Episode-3-7] Particularly in space, destroying an enemy starfighter in a dogfight almost always meant killing the enemy pilot. As such, Antilles reflected that it was impossible to fly as a combat mission without seeing comrades be killed in action.[^StarPilots-5]
 
 ## Appearances
 
@@ -86,6 +88,7 @@ tags:
 - "[[Imperial Troops]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - "[[Republic, Rebel, and Resistance Starfighters]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - "[[The Battle of Hoth and the Second Death Star]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+- *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 - [Anakin Skywalker](https://www.starwars.com/databank/anakin-skywalker) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805133855/https://www.starwars.com/databank/anakin-skywalker))
 - [B-wing Fighter](https://www.starwars.com/databank/b-wing-fighter) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20211108111222/https://www.starwars.com/databank/b-wing-fighter))
 - [Jarek Yeager](https://www.starwars.com/databank/jarek-yeager) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20211124211122/https://www.starwars.com/databank/jarek-yeager))
@@ -100,6 +103,9 @@ tags:
 [^Galaxy-2]: *[[Star Wars - Ships of the Galaxy|Star Wars: Ships of the Galaxy]]*
 [^Dog-3]: ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800) [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Across the Galaxy]]* Card: [Dogfight](http://swdestinydb.com/card/08078)  ([backup link](https://web.archive.org/web/20200125020332/http://swdestinydb.com/card/08078))
 [^Owen-4]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Uncle Owen - Moisture Farmer](https://starwarscardtrader.fandom.com/wiki/Uncle_Owen_-_Moisture_Farmer_-_Base_Series_1)
+[^StarPilots-5]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^No-Escape-2-6]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[No Escape - Part 2|No Escape: Part 2]]"
+[^Episode-3-7]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 
 In other languages
 
@@ -108,4 +114,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A1%E3%82%A4%E3%82%BF%E3%83%BC%E6%88%A6)
 
 - Related categories:
-- Combat tactics
+- [[Category - Combat tactics|Combat tactics]]

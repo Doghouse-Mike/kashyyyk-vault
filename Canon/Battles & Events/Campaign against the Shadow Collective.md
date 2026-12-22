@@ -1,8 +1,8 @@
 ---
 title: "Campaign against the Shadow Collective"
 source: "https://starwars.fandom.com/wiki/Campaign_against_the_Shadow_Collective"
-revision: 15820851
-archived: 2026-12-02
+revision: 15899155
+archived: 2026-12-21
 categories:
   - "[[Category - Campaigns during the Republic Era]]"
   - "[[Category - Campaigns in the Mid Rim]]"
@@ -206,8 +206,8 @@ In the original scripts for the *Clone Wars* episodes, the war would have includ
 [^DM-2-11]: [[Darth Maul (2017) 2|*Darth Maul* (2017) 2]]
 [^IoN-Date-12]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the events of [[Star Wars - Episode I The Phantom Menace|'Star Wars*: Episode I* The Phantom Menace]], including the [[Invasion of Naboo]], to [[32 BBY]].
 [^PM-13]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^SWEPalpatine-14]:  [Palpatine](https://web.archive.org/web/20131230141038/http://starwars.com/explore/encyclopedia/characters/palpatine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/palpatine) is defunct)
-[^SWEDooku-15]:  [Count Dooku](https://web.archive.org/web/20140130051057/http://starwars.com/explore/encyclopedia/characters/dooku) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dooku) is defunct)
+[^SWEPalpatine-14]: [Palpatine](https://web.archive.org/web/20131230141038/http://starwars.com/explore/encyclopedia/characters/palpatine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/palpatine) is defunct)
+[^SWEDooku-15]: [Count Dooku](https://web.archive.org/web/20140130051057/http://starwars.com/explore/encyclopedia/characters/dooku) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dooku) is defunct)
 [^Tarkin-16]: [[Tarkin (novel)|*Tarkin*]]
 [^First-Battle-of-Geonosis-Date-17]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the events of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], including the [[First Battle of Geonosis]] and start of the [[Clone Wars]], to [[22 BBY]].
 [^AotC-18]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
@@ -246,7 +246,8 @@ In the original scripts for the *Clone Wars* episodes, the war would have includ
 
 In other languages
 
+- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%95%CE%BA%CF%83%CF%84%CF%81%CE%B1%CF%84%CE%B5%CE%AF%CE%B1_%CE%B5%CE%BD%CE%AC%CE%BD%CF%84%CE%B9%CE%B1_%CF%83%CF%84%CE%B7_%CE%A3%CE%BA%CE%B9%CF%8E%CE%B4%CE%B7_%CE%9A%CE%BF%CE%BB%CE%B5%CE%BA%CF%84%CE%AF%CE%B2%CE%B1)
 - [español](https://starwars.fandom.com/es/wiki/Campa%C3%B1a_contra_el_Colectivo_Sombra)
 
 - Related categories:
-- Battles of the campaign against the Shadow Collective
+- [[Category - Battles of the campaign against the Shadow Collective|Battles of the campaign against the Shadow Collective]]

@@ -1,8 +1,8 @@
 ---
 title: "Otua Blank"
 source: "https://starwars.fandom.com/wiki/Otua_Blank"
-revision: 15715295
-archived: 2026-12-02
+revision: 15900968
+archived: 2026-12-21
 categories:
   - "[[Category - Belugans]]"
   - "[[Category - Canon articles]]"
@@ -42,7 +42,7 @@ tags:
 > ―Major Rigosso
 >
 
-[[Lord]] **Otua Blank** was a [[Belugan]] [[Gender|male]] [[Politics#Dictatorship|dictator]] who ruled the [[Planet|planet]] [[Quarzite]] during the [[Standard year|year]] [[20 BBY]]. Lord Blank's regime was tied down with an internal conflict on Quarzite between the Belugan populace and the planet's other native [[Species|species]], the [[Kage]]. Blank lusted over the Kage female [[Pluma Sodi]], and in a bid to make her his unwilling [[Marriage|bride]], Belugan [[Trooper|troopers]] kidnapped Sodi. The young Kage was stored in a box and was set to be [[Safe cargo objective|delivered]] to [[Otua Blank's stronghold|Blank's stronghold]] via [[Subtram|subtram]] under the supervision of [[Major]] [[Rigosso]]. Fearing a Kage rescue mission, Blank and Rigosso sought out a team of six [[Bounty hunter|bounty hunters]] to thwart it. The bid failed, however, and Blank was deprived of his bride.
+[[Lord]] **Otua Blank** was a [[Belugan]] [[Gender|male]] [[Politics#Dictatorship|dictator]] who ruled the [[Planet|planet]] [[Quarzite]] during the [[Standard year|year]] [[20 BBY]]. Lord Blank's regime was tied down with an internal conflict on Quarzite between the Belugan populace and the planet's other native [[Species|species]], the [[Kage]]. Blank lusted over the Kage female [[Pluma Sodi]], and in a bid to make her his unwilling [[Marriage|bride]], Belugan [[Trooper|troopers]] kidnapped Sodi. The young Kage was stored in a box and was set to be [[Job on Quarzite|delivered]] to [[Otua Blank's stronghold|Blank's stronghold]] via [[Subtram|subtram]] under the supervision of [[Major]] [[Rigosso]]. Fearing a Kage rescue mission, Blank and Rigosso sought out a team of six [[Bounty hunter|bounty hunters]] to thwart it. The bid failed, however, and Blank was deprived of his bride.
 
 ## Biography
 
@@ -97,10 +97,8 @@ Otua Blank was created for the animated series *[[Star Wars - The Clone Wars|Sta
 ## Sources
 
 - ["Bounty" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211921/https://www.starwars.com/series/clone-wars/bounty-episode-guide))
-
-   [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-
-   [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
+- [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
+- [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
 - [[Star Wars - Build the Millennium Falcon 66|*Star Wars: Build the Millennium Falcon* 66]] [[Guide to the Galaxy|Guide to the Galaxy: Visiting Quarzite]]
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 - [Kage Warriors](https://www.starwars.com/databank/kage-warriors) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20171212002957/https://www.starwars.com/databank/kage-warriors))
@@ -108,7 +106,7 @@ Otua Blank was created for the animated series *[[Star Wars - The Clone Wars|Sta
 
 ## Notes and references
 
-[^SWE-1]:  [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
+[^SWE-1]: [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
 [^DB-2]: [Otua Blank](https://www.starwars.com/databank/otua-blank) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20171105025157/https://www.starwars.com/databank/otua-blank))
 [^Bounty-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty (episode)|Bounty]]"
 [^TCWE-4]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*

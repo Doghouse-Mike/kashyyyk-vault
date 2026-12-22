@@ -1,11 +1,18 @@
 ---
 title: "Category:Ciutric IV locations"
+aliases:
+  - "Category:Ciutric IV locations"
+source: "https://starwars.fandom.com/wiki/Category:Ciutric_IV_locations"
+revision: 14927713
+archived: 2026-12-21
+categories:
+  - "[[Category - Ciutric sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ciutric IV locations
+Locations on the [[Planet - Legends|planet]] [[Ciutric IV]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

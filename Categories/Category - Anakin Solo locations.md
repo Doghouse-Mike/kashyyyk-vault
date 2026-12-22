@@ -1,11 +1,17 @@
 ---
 title: "Category:Anakin Solo locations"
+aliases:
+  - "Category:Anakin Solo locations"
+source: "https://starwars.fandom.com/wiki/Category:Anakin_Solo_locations"
+revision: 10399698
+archived: 2026-12-21
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Anakin Solo locations
+Areas on the [[Anakin Solo (starship)|*Anakin Solo*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

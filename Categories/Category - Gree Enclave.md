@@ -1,17 +1,25 @@
 ---
 title: "Category:Gree Enclave"
+aliases:
+  - "Category:Gree Enclave"
+source: "https://starwars.fandom.com/wiki/Category:Gree_Enclave"
+revision: 12043701
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gree Enclave
+For all subjects relating to the [[Gree Enclave - Legends|Gree Enclave]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (23)
+## Pages in this category (28)
 
 - [[Administrator General]]
+- [[Category - Battles in the Gree Enclave|Category:Battles in the Gree Enclave]]
+- [[Category - Droids of the Gree Enclave|Category:Droids of the Gree Enclave]]
+- [[Category - Gree|Category:Gree]]
+- [[Category - Gree castes|Category:Gree castes]]
+- [[Category - Gree technology|Category:Gree technology]]
 - [[Constructor]]
 - [[Defeat of the Gree Empire]]
 - [[Gatemaster]]

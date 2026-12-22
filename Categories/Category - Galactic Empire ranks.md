@@ -1,15 +1,30 @@
 ---
 title: "Category:Galactic Empire ranks"
+aliases:
+  - "Category:Galactic Empire ranks"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Empire_ranks"
+revision: 14652615
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Empire]]"
+  - "[[Category - Military ranks by affiliation]]"
+  - "[[Category - Titles by affiliation]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for ranks and titles within the [[Galactic Empire]].
 
-# Galactic Empire ranks
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Rangos_del_Imperio_Gal%C3%A1ctico)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%90%E1%83%9C%E1%83%92%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Patentes_do_Imp%C3%A9rio_Gal%C3%A1ctico)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk_r%C3%BCtbeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (168)
+## Pages in this category (172)
 
 - [[Ace - Legends|Ace/Legends]]
 - [[Air Marshal]]
@@ -25,6 +40,10 @@ tags:
 - [[Captain of the Guard]]
 - [[Captain of the Line]]
 - [[Captain-Inspector]]
+- [[Category - Imperial Army ranks|Category:Imperial Army ranks]]
+- [[Category - Imperial military specializations|Category:Imperial military specializations]]
+- [[Category - Imperial Navy ranks|Category:Imperial Navy ranks]]
+- [[Category - Titles of the Inquisitorius|Category:Titles of the Inquisitorius]]
 - [[Central Commander]]
 - [[Chief]]
 - [[Chief Design Engineer]]

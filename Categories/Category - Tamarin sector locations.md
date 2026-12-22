@@ -1,15 +1,22 @@
 ---
 title: "Category:Tamarin sector locations"
+aliases:
+  - "Category:Tamarin sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tamarin_sector_locations"
+revision: 14882097
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tamarin sector locations
+Locations in the [[Tamarin sector - Legends|Tamarin sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (69)
+## Pages in this category (72)
 
 - [[Alis Point]]
 - [[Alis Point system]]
@@ -27,6 +34,9 @@ tags:
 - [[Bengely system - Legends|Bengely system/Legends]]
 - [[Camen system]]
 - [[Camen system - Legends|Camen system/Legends]]
+- [[Category - Langsha-Raang locations|Category:Langsha-Raang locations]]
+- [[Category - Sevarcos II locations|Category:Sevarcos II locations]]
+- [[Category - Sevarcos system locations|Category:Sevarcos system locations]]
 - [[DeGerrillion]]
 - [[DeGerrillion system]]
 - [[DeGerrillion system - Legends|DeGerrillion system/Legends]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars: Hidden Empire crossover issues"
+aliases:
+  - "Category:Star Wars: Hidden Empire crossover issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Hidden_Empire_crossover_issues"
+revision: 14220659
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars - Hidden Empire]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Hidden Empire crossover issues
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

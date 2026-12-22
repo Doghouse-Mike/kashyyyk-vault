@@ -1,8 +1,8 @@
 ---
 title: "Chegg"
 source: "https://starwars.fandom.com/wiki/Chegg"
-revision: 15760531
-archived: 2026-12-02
+revision: 15893728
+archived: 2026-12-21
 categories:
   - "[[Category - Captains]]"
   - "[[Category - Keshiri]]"
@@ -146,7 +146,7 @@ Chegg first appeared in [[Lost Tribe of the Sith — Spiral 1|*Lost Tribe of the
 
 ## Notes and references
 
-[^Faraway-Star-Wars-Lost-Tribe-of-the-Sith-Spiral-1-1]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
+[^Faraway-Star-Wars-Lost-Tribe-of-the-Sith-Spiral-1-1]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
 [^Spiral-1-2]: [[Lost Tribe of the Sith — Spiral 1|*Lost Tribe of the Sith — Spiral* 1]]
 [^Pandemonium-3]: [[Lost Tribe of the Sith - Pandemonium|*Lost Tribe of the Sith: Pandemonium*]] — *[[Star Wars - Lost Tribe of the Sith - The Collected Stories|Star Wars: Lost Tribe of the Sith: The Collected Stories]]*
 [^Spiral-2-4]: [[Lost Tribe of the Sith — Spiral 2|*Lost Tribe of the Sith — Spiral* 2]]

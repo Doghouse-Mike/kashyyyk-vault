@@ -5,8 +5,8 @@ aliases:
   - "Sliro"
   - "Sliro Ruback"
 source: "https://starwars.fandom.com/wiki/Sliro_Barsha"
-revision: 15719616
-archived: 2026-12-03
+revision: 15899916
+archived: 2026-12-21
 categories:
   - "[[Category - Barsha Corporation members]]"
   - "[[Category - Canon articles]]"
@@ -70,8 +70,9 @@ tags:
 > ―Jaylen Vrax and Sliro Barsha
 >
 
-Sliro was born as the son of the [[Chief Executive Officer|CEO]] of [[Barsha Corporation]] [[Nnytyl Barsha]] and a [[Sliro Barsha's mother|mother]] who was not Nnytyl‘s wife [[Roisem Barsha]]. As a child, he still grew up as part of the wealthy Barsha family of [[Corellian]] industrialists. His father Nnytyl Barsha considered him a mistake and his brother, [[Jaylen Vrax|Jaylen Barsha]], was the favored son and heir to the Barsha family. Lady Barsha only ever granted Sliro half of anything Jaylen received and the pressure of expectations and underestimation from his family made Sliro's childhood difficult and caused him to hate his father and brother.[^Outlaws-1]
-In [[33 BBY]][^Date-Prologue-5], Sliro overheard Roisem telling Nnytyl that she had checked on Sliro's mother and that she was dead before Roisem had headed out on a trip to Canto Bight. This made Sliro very and he later told his brother Jaylen about it, who attempted to comfort him while hiding that he had received a souvenir Sliro had wanted from Canto Bight.[^LRM-2]
+Sliro was born as the son of the [[Chief Executive Officer|CEO]] of [[Barsha Corporation]] [[Nnytyl Barsha]] and a [[Sliro Barsha's mother|mother]] who was not Nnytyl's wife, [[Roisem Barsha]].[^LRM-2] As a child, he still grew up as part of the wealthy Barsha family of [[Corellian]] industrialists on[^Outlaws-1] the [[Core Worlds]] [[Planet|planet]][^CompEncyclopedia-5] [[Corellia]]. His father Nnytyl Barsha considered him a mistake and his brother, [[Jaylen Vrax|Jaylen Barsha]], was the favored son and heir to the Barsha family. Lady Barsha only ever granted Sliro half of anything Jaylen received and the pressure of expectations and underestimation from his family made Sliro's childhood difficult and caused him to hate his father and brother.[^Outlaws-1]
+
+In [[33 BBY]],[^Date-Prologue-6] Sliro overheard Roisem telling Nnytyl that she had checked on Sliro's mother and that she was dead before Roisem had headed out on a trip to Canto Bight. This made Sliro very and he later told his brother Jaylen about it, who attempted to comfort him while hiding that he had received a souvenir Sliro had wanted from Canto Bight.[^LRM-2]
 
 ### Revenge and promotion
 
@@ -82,7 +83,14 @@ In [[33 BBY]][^Date-Prologue-5], Sliro overheard Roisem telling Nnytyl that she 
 > ―Jaylen Vrax and Sliro Barsha
 >
 
-After the end of the [[Clone Wars]], the Barsha family was due to secure the contract for [[Star Destroyer]] manufacturing for the newly established [[Galactic Empire]], potentially making them the most powerful family in Corellia. Sliro, however, falsely accused his family of plotting against Emperor [[Darth Sidious|Palpatine]], earning a job as a [[Director]] in the [[Imperial Security Bureau]] in exchange for his service. Around this time, he programmed [[BX-series droid commando]] [[ND-5]] to hunt down and kill every member of the Barsha family. His brother Vrax was however able to reprogram ND-5, using him as his bodyguard and beginning a quest to find Sliro and, in turn, take revenge for his family.[^Outlaws-1] During his status as Director of the ISB, almost no one knew his identity, and when he appeared in their [[Hologram|hologram]] only his shadow was seen.[^Crimson-Reign-5-6]
+![Sliro Barsha rose to a position of power in the Galactic Empire.|300](https://static.wikia.nocookie.net/starwars/images/2/28/DirectorBarsha-Relevator-Outlaws.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Sliro Barsha rose to a position of power in the Galactic Empire.
+
+Sliro Barsha rose to a position of power in the Galactic Empire.
+
+After the end of the [[Clone Wars]], the Barsha family was due to secure the contract for [[Star Destroyer]] manufacturing for the newly established [[Galactic Empire]], potentially making them the most powerful family in Corellia. Sliro, however, falsely accused his family of plotting against Emperor [[Darth Sidious|Palpatine]], earning a job as a [[Director]] in the [[Imperial Security Bureau]] in exchange for his service. Around this time, he programmed [[BX-series droid commando]] [[ND-5]] to hunt down and kill every member of the Barsha family. His brother Vrax was however able to reprogram ND-5, using him as his bodyguard and beginning a quest to find Sliro and, in turn, take revenge for his family.[^Outlaws-1]
 
 ### Undercover crimelord
 
@@ -103,7 +111,16 @@ Within mere [[Standard week|weeks]], the syndicate started growing its influence
 > ―Director Barsha, to Emperor Palpatine and Darth Vader
 >
 
-In [[3 ABY]],[^Date-3] the [[Syndicate War]] erupted as part of Crimson Dawn’s leader [[Lady]] [[Qi'ra]]'s plan to destroy the Sith.[^Crimson-Reign-5-6] Due to his role as the supposed head of a major syndicate,[^Outlaws-1] Barsha was in a unique position to observe the happenings in the underworld[^Crimson-Reign-5-6] from within.[^Outlaws-1] He was summoned to [[Coruscant]] by [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] to report on the cause of the conflict. Barsha explained the crime lords believed Palpatine was seeking a replacement criminal syndicate for the [[Hutt Clan]] to form an alliance with the Empire after their [[Grand Hutt Council|Council]]’s unexpected betrayal when they attacked Vader’s [[Executor|flagship]] when he tried to take his son’s friend Captain [[Han Solo]] from Crimson Dawn, and understood the mastermind behind the rumor to be Crimson Dawn.[^Crimson-Reign-5-6]
+![Director Barsha reports to Emperor Palpatine and Lord Vader.|250](https://static.wikia.nocookie.net/starwars/images/9/99/DirectorBarsha-CrimsonReign5.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Director Barsha reports to Emperor Palpatine and Lord Vader.
+
+Director Barsha reports to Emperor Palpatine and Lord Vader.
+
+In [[3 ABY]],[^Date-3] the [[Syndicate War]] erupted as part of the resurgent Crimson Dawn syndicate's plan to destroy the Sith.[^Crimson-Reign-5-7] Due to his role as the supposed head of a major syndicate,[^Outlaws-1] Barsha was in a unique position to observe the happenings in the underworld[^Crimson-Reign-5-7] from within.[^Outlaws-1] Through his network, he learned that the war had begun because the crime lords thought the Emperor was interested in changing his primary underworld partner after the Hutt Clan [[Attack on the Executor|attacked]] the[^Crimson-Reign-5-7] Imperial [[Super Star Destroyer]] *[[Executor]]*, itself something manipulated into being by Crimson Dawn.[^WOTBH-5-8] Barsha thought the possibility sounded reasonable but then learned from several contacts that the source of the rumor about Palpatine wanting to change partners came from Crimson Dawn.[^Crimson-Reign-5-7]
+
+On the[^Crimson-Reign-5-7] Core Worlds planet [[Coruscant]], the capital of the Empire,[^CompEncyclopedia-5] Barsha was summoned by [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] to report on the cause of the Syndicate War. Making his way to the [[Emperor's throne room (Imperial Palace)|Emperor's throne room]] to greet Palpatine and his [[Sith apprentice]], [[Anakin Skywalker|Darth Vader]], Barsha, who remained in shadow throughout the discussion, explained that the crime lords believed Palpatine was seeking a replacement criminal syndicate for the Hutt Clan but that the mastermind behind the rumor to be Crimson Dawn.[^Crimson-Reign-5-7]
 
 ### Hunting Kay Vess
 
@@ -181,13 +198,17 @@ As the *Revelator* jumped to [[Hyperspace|hyperspace]] to the coordinates of the
 > ―Beaumont Kin
 >
 
-In *[[The Rise and Fall of the Galactic Empire]]*—a history book written by the [[Resistance]] [[Historian|historian]] [[Beaumont Kin]]—Barsha was briefly referenced to have heard of a rumor that the Empire was planning to dissolve its relationship with the [[Hutt Clan]], following [[Bokku]]'s decision to [[Attack on the Executor|attack]] the *[[Executor]]*. However, not much else was known of Barsha to be included in the book.[^Rise-and-Fall-7]
+In *[[The Rise and Fall of the Galactic Empire]]*—a history book written by the [[Resistance]] [[Historian|historian]] [[Beaumont Kin]]—Barsha was briefly referenced to have heard of a rumor that the Empire was planning to dissolve its relationship with the [[Hutt Clan]], following [[Bokku]]'s decision to [[Attack on the Executor|attack]] the *[[Executor]]*. However, not much else was known of Barsha to be included in the book.[^Rise-and-Fall-9]
 
 ## Personality and traits
 
 Sliro Barsha is a cold and ruthless individual. When it comes to dealing with his inferiors, such as Kay Vess or the syndicate representatives, he delegates their executions to his underlings, rather than do the dirty work himself. As an ISB director, Barsha took great pride in his position, believing his tactics were key to winning the Galactic Civil War.[^Outlaws-1]
 
 However, deep down, Barsha maintained resentment over his older brother Jaylen's abuses towards him in his youth. At times he would recall anecdotes from his past. Having grown to despise his family, Barsha had no problem betraying and ruining them to boost his own position.[^Outlaws-1]
+
+## Equipment
+
+As a director of the Imperial Security Bureau, Barsha utilized a white [[Imperial military uniforms|ISB uniform]] with a double-row [[Rank insignia plaque|rank insignia plaque]] denoting his position of director.[^Crimson-Reign-5-7] While in his crime lord persona, Director Barsha wore dark clothing over his ISB uniform and a fur cape over larger white one. Afterwards, Barsha wore his ISB uniform and white cape with the addition of his fur cape, black [[Glove|gloves]], and black [[Imperial kepi]].[^Outlaws-1]
 
 ## Behind the scenes
 
@@ -198,7 +219,7 @@ However, deep down, Barsha maintained resentment over his older brother Jaylen's
 
 Barsha first appeared obscured by shadows the fifth issue of *Star Wars: Crimson Reign*.
 
-Sliro[^Outlaws-1] Barsha first appeared in the [[Crimson Reign 5|fifth issue]] of the [[2021]] [[Star Wars comic books|comic]] miniseries *[[Star Wars - Crimson Reign|Star Wars: Crimson Reign]]*. The issue was written by [[Charles Soule]], illustrated by [[Steven Cummings]], and published by [[Marvel Comics]][^Crimson-Reign-5-6] on [[June 22]], [[2022]]. Prior to the release of the issue, the director was revealed in a preview article of the issue released on [[StarWars.com]] on [[June 15]] of the same year.[^Preview-8] Barsha's actual appearance was obscured by shadows in the issue, appearing just as a black silhouette from the shoulders up;[^Crimson-Reign-5-6] his finalized appearance was eventually featured in the [[2024]] video game *[[Star Wars Outlaws]]*, where he serves as a major antagonist and was given the first name of Sliro. He was portrayed by [[Caolan Byrne]].[^Outlaws-1]
+Sliro[^Outlaws-1] Barsha first appeared in the [[Crimson Reign 5|fifth issue]] of the [[2021]] [[Star Wars comic books|comic]] miniseries *[[Star Wars - Crimson Reign|Star Wars: Crimson Reign]]*. The issue was written by [[Charles Soule]], illustrated by [[Steven Cummings]], and published by [[Marvel Comics]][^Crimson-Reign-5-7] on [[June 22]], [[2022]]. Prior to the release of the issue, the director was revealed in a preview article of the issue released on [[StarWars.com]] on [[June 15]] of the same year.[^Preview-10] Barsha's actual appearance was obscured by shadows in the issue, appearing just as a black silhouette from the shoulders up;[^Crimson-Reign-5-7] his finalized appearance was eventually featured in the [[2024]] video game *[[Star Wars Outlaws]]*, where he serves as a major antagonist and was given the first name of Sliro. He was portrayed by [[Caolan Byrne]].[^Outlaws-1]
 
 ## Appearances
 
@@ -217,10 +238,12 @@ Sliro[^Outlaws-1] Barsha first appeared in the [[Crimson Reign 5|fifth issue]] o
 [^LRM-2]: *[[Star Wars Outlaws - Low Red Moon|Star Wars Outlaws: Low Red Moon]]*
 [^Date-3]: [Visit a Galaxy Far, Far Away with our Star Wars liveblog direct from San Diego Comic-Con 2024!](https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic) by [Joshua Lapin-Bertone](https://www.thepopverse.com/authors/joshua-lapin-bertone) on [Popverse](https://www.thepopverse.com) ([[July 19]], [[2024]]): "We're beginning our journey three years after the Battle of Yavin" ([backup link](https://web.archive.org/web/20250122122917/https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic)) dates the events of *[[Star Wars Outlaws]]* to [[3 ABY]].
 [^Databank-4]: [Sliro](https://www.starwars.com/databank/sliro) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20240418053643/https://www.starwars.com/databank/sliro))
-[^Date-Prologue-5]: [[Mike Chen (author)|Mike Chen]] ([@mikechenwriter.bsky.social](https://bsky.app/profile/mikechenwriter.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/mikechenwriter.bsky.social/post/3lusxuyn56s2p) on [[July 25]], [[2025]]): "Here's some macro-level stuff for you: The book takes place in two parts. The first part is 19 BBY, months after Order 66. The second part is 10 BBY, months before Solo. ND and Jaylen alternate POVs the entire book." ([backup link](https://web.archive.org/web/20250725205508/https://bsky.app/profile/mikechenwriter.bsky.social/post/3lusxuyn56s2p)) (screenshot) dates the events of Part 1 of *[[Star Wars Outlaws - Low Red Moon|Star Wars Outlaws: Low Red Moon]]* to [[19 BBY]]. The prologue of the novel takes place fourteen [[Standard year|years]] before Part 1 of the novel. Therefore, the prologue of the novel must take place in [[33 BBY]].
-[^Crimson-Reign-5-6]: [[Crimson Reign 5|*Crimson Reign* 5]]
-[^Rise-and-Fall-7]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
-[^Preview-8]: [The Emperor Sets His Sights on a New Enemy in Marvel's *Star Wars: Crimson Reign* #5 – Exclusive Preview](https://www.starwars.com/news/marvel-star-wars-crimson-reign-5-darth-vader-24-exclusive-preview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220615151214/https://www.starwars.com/news/marvel-star-wars-crimson-reign-5-darth-vader-24-exclusive-preview))
+[^CompEncyclopedia-5]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+[^Date-Prologue-6]: [[Mike Chen (author)|Mike Chen]] ([@mikechenwriter.bsky.social](https://bsky.app/profile/mikechenwriter.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/mikechenwriter.bsky.social/post/3lusxuyn56s2p) on [[July 25]], [[2025]]): "Here's some macro-level stuff for you: The book takes place in two parts. The first part is 19 BBY, months after Order 66. The second part is 10 BBY, months before Solo. ND and Jaylen alternate POVs the entire book." ([backup link](https://web.archive.org/web/20250725205508/https://bsky.app/profile/mikechenwriter.bsky.social/post/3lusxuyn56s2p)) (screenshot) dates the events of Part 1 of *[[Star Wars Outlaws - Low Red Moon|Star Wars Outlaws: Low Red Moon]]* to [[19 BBY]]. The prologue of the novel takes place fourteen [[Standard year|years]] before Part 1 of the novel. Therefore, the prologue of the novel must take place in [[33 BBY]].
+[^Crimson-Reign-5-7]: [[Crimson Reign 5|*Crimson Reign* 5]]
+[^WOTBH-5-8]: [[War of the Bounty Hunters 5|*War of the Bounty Hunters* 5]]
+[^Rise-and-Fall-9]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
+[^Preview-10]: [The Emperor Sets His Sights on a New Enemy in Marvel's *Star Wars: Crimson Reign* #5 – Exclusive Preview](https://www.starwars.com/news/marvel-star-wars-crimson-reign-5-darth-vader-24-exclusive-preview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220615151214/https://www.starwars.com/news/marvel-star-wars-crimson-reign-5-darth-vader-24-exclusive-preview))
 
 In other languages
 

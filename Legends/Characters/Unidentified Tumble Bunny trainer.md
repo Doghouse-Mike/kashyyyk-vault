@@ -6,8 +6,8 @@ aliases:
   - "Tumble bunny trainer"
   - "Tumblebunny trainer"
 source: "https://starwars.fandom.com/wiki/Unidentified_Tumble_Bunny_trainer"
-revision: 15464792
-archived: 2026-12-03
+revision: 15887596
+archived: 2026-12-21
 categories:
   - "[[Category - Humanoids]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -31,7 +31,7 @@ tags:
 > ―The Tumble Bunny trainer
 >
 
-A **trainer** of [[Tumble Bunny|Tumble Bunnies]] found work as an entertainer on the [[Endor - Legends|Forest Moon of Endor]]. They were popular with the [[Wokling - Legends|woklings]] of [[Bright Tree Village - Legends|Bright Tree Village]]. In [[3 ABY - Legends|3 ABY]], the Tumble Bunny trainer hosted a Tumble Bunny exhibition at the [[Bright Tree Fête]] for a wokling audience. The Tumble Bunny trainer's show, although well received by the woklings, was not without its detractors. Budding [[Soldier - Legends|warrior]] [[Wicket Wystri Warrick - Legends|Wicket W. Warrick]] spoke out against the show, decrying it as "no place for a warrior to be seen."
+A **trainer** of [[Tumble Bunny|Tumble Bunnies]] found work as an entertainer on the [[Endor - Legends|Forest Moon of Endor]]. They were popular with the [[Wokling - Legends|woklings]] of [[Bright Tree Village - Legends|Bright Tree Village]]. In [[3 ABY - Legends|3 ABY]], the Tumble Bunny trainer hosted a Tumble Bunny exhibition at a [[Unidentified Ewok carnival|carnival]] for a wokling audience. The Tumble Bunny trainer's show, although well received by the woklings, was not without its detractors. Budding [[Soldier - Legends|warrior]] [[Wicket Wystri Warrick - Legends|Wicket W. Warrick]] spoke out against the show, decrying it as "no place for a warrior to be seen."
 
 ## Biography
 
@@ -44,7 +44,7 @@ A **trainer** of [[Tumble Bunny|Tumble Bunnies]] found work as an entertainer on
 
 Three Tumble Bunnies and their trainer
 
-The Tumble Bunny trainer was of a [[Humanoid - Legends|humanoid]] [[Species - Legends|species]]. They were green in color, though pink at the neck and [[Eye - Legends|eyes]]; they also had a bill. The trainer had a show in which small animals called [[Tumble Bunny|Tumble Bunnies]] were made to perform tricks for a live audience. One such stunt involved having the Tumble Bunnies jump through a hoop held up by the Tumble Bunny trainer.[^hhh-1] In [[3 ABY - Legends|3 ABY]],[^EwoksDate-2] the Tumble Bunny trainer performed their show at [[Bright Tree Village - Legends|Bright Tree Village]] on the [[Endor - Legends|Forest Moon of Endor]], as a part of a [[Bright Tree Fête|festival]] in the village. While performing, the trainer's show gathered an audience of [[Wokling - Legends|woklings]]. These young Ewoks enjoyed the show, and the Tumble Bunny trainer called out to the other [[Ewok - Legends|Ewoks]] at the fête, hoping to attract a larger audience.[^hhh-1]
+The Tumble Bunny trainer was of a [[Humanoid - Legends|humanoid]] [[Species - Legends|species]]. They were green in color, though pink at the neck and [[Eye - Legends|eyes]]; they also had a bill. The trainer had a show in which small animals called [[Tumble Bunny|Tumble Bunnies]] were made to perform tricks for a live audience. One such stunt involved having the Tumble Bunnies jump through a hoop held up by the Tumble Bunny trainer.[^hhh-1] In [[3 ABY - Legends|3 ABY]],[^EwoksDate-2] the Tumble Bunny trainer performed their show at [[Bright Tree Village - Legends|Bright Tree Village]] on the [[Endor - Legends|Forest Moon of Endor]], as a part of a [[Unidentified Ewok carnival|festival]] in the village. While performing, the trainer's show gathered an audience of [[Wokling - Legends|woklings]]. These young Ewoks enjoyed the show, and the Tumble Bunny trainer called out to the other [[Ewok - Legends|Ewoks]] at the fête, hoping to attract a larger audience.[^hhh-1]
 
 Word of their act reached fellow fête participant [[Shodu Warrick]], who sent her son, [[Wicket Wystri Warrick - Legends|Wicket]], and daughter, the wokling [[Winda Warrick|Winda]], off to see the show. Upon arriving at the Tumble Bunny trainer's exhibit, however, Wicket scorned the Tumble Bunny trainer's performance and announced that an aspiring warrior such as himself should not be seen attending such a display. Accordingly, he and his friends loudly decided to seek other forms of entertainment. Later, as punishment for not suitably looking after the woklings under his care, Wicket was forced to emulate the Tumble Bunny trainer's act, even going so far as to wear the same Tumble Bunny-resembling attire while doing so.[^hhh-1]
 

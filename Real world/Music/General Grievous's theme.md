@@ -7,8 +7,8 @@ aliases:
   - "Grievous' Theme"
   - "Grievous's theme"
 source: "https://starwars.fandom.com/wiki/General_Grievous's_theme"
-revision: 15803508
-archived: 2026-12-02
+revision: 15898695
+archived: 2026-12-21
 categories:
   - "[[Category - Themes and leitmotifs]]"
 kind: "Music"
@@ -35,7 +35,7 @@ tags:
 > | Legends | • [[Star Wars - Episode III Revenge of the Sith (video game)\|*Star Wars Episode III: Revenge of the Sith* video game]][^ROTSVG-6]<br>• *[[LEGO Star Wars - The Complete Saga\|LEGO Star Wars: The Complete Saga]]*[^LSW-7]<br>• *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*[^TOR-8] |
 > | Canon | *[[Star Wars Battlefront II]]*[^BFII-9] |
 > | **Samples** | |
-> | Versions | • ["Star Wars and The Revenge of the Sith"](https://static.wikia.nocookie.net/starwars/images/3/30/GGT2.flac/revision/latest?cb=20250403185051) ([help](https://en.wikipedia.org/wiki/Wikipedia:Media_help)·info)<br>• ["Grievous Speaks to Lord Sidious"](https://static.wikia.nocookie.net/starwars/images/c/ca/GrievousTheme.flac/revision/latest?cb=20250410162329) ([help](https://en.wikipedia.org/wiki/Wikipedia:Media_help)·info) |
+> | Versions | • ["Star Wars and The Revenge of the Sith"](https://static.wikia.nocookie.net/starwars/images/6/6f/SWAndTheROTS-ROTS-OST.flac/revision/latest?cb=20250403185051) ([help](https://en.wikipedia.org/wiki/Wikipedia:Media_help)·info)<br>• ["Grievous Speaks to Lord Sidious"](https://static.wikia.nocookie.net/starwars/images/c/ca/GrievousTheme.flac/revision/latest?cb=20250410162329) ([help](https://en.wikipedia.org/wiki/Wikipedia:Media_help)·info) |
 
 \
 \

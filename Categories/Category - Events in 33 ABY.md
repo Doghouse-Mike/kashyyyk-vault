@@ -1,11 +1,17 @@
 ---
 title: "Category:Events in 33 ABY"
+aliases:
+  - "Category:Events in 33 ABY"
+source: "https://starwars.fandom.com/wiki/Category:Events_in_33_ABY"
+revision: 15659353
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by year]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Events in 33 ABY
+Events in [[33 ABY]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

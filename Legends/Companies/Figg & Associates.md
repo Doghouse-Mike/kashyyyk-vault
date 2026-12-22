@@ -5,8 +5,8 @@ aliases:
   - "Figg & Associates Ltd."
   - "Figg & Associates, Ltd"
 source: "https://starwars.fandom.com/wiki/Figg_&_Associates"
-revision: 15369123
-archived: 2026-12-02
+revision: 15892567
+archived: 2026-12-21
 categories:
   - "[[Category - Conglomerates]]"
   - "[[Category - Legends articles]]"
@@ -32,7 +32,7 @@ tags:
 
 **Figg & Associates** was a privately held businesses conglomerate formed by [[Ecclessis Figg - Legends|Ecclessis Figg]]. It was a cousin company to Figg's original corporate venture, the [[Outer Javin Company]].
 
-Figg & Associates was headquartered on [[Bespin - Legends|Bespin]], and wielded tremendous influence on the [[Planet - Legends|planet]].[^EGWT-1]
+Figg & Associates was headquartered on [[Gerrenthum]][^2], and wielded tremendous influence on the [[Planet - Legends|planet]].[^EGWT-1]
 
 ## Products
 
@@ -58,6 +58,7 @@ Figg & Associates was headquartered on [[Bespin - Legends|Bespin]], and wielded 
 ## Notes and references
 
 [^EGWT-1]: *[[The Essential Guide to Weapons and Technology]]*
+[^2]: *[[Galactic Gazetteer - Hoth and the Greater Javin|Galactic Gazetteer: Hoth and the Greater Javin]]*
 
 In other languages
 

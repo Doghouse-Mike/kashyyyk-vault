@@ -1,11 +1,16 @@
 ---
 title: "Category:Viscountesses"
+aliases:
+  - "Category:Viscountesses"
+source: "https://starwars.fandom.com/wiki/Category:Viscountesses"
+revision: 14085127
+archived: 2026-12-22
+categories:
+  - "[[Category - Nobility]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Viscountesses
+This category is for [[Viscountess|viscountesses]]. See also [[Category - Viscounts|Category:Viscounts]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

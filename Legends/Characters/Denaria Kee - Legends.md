@@ -4,8 +4,8 @@ aliases:
   - "Denaria Kee/Legends"
   - "Twink Kee"
 source: "https://starwars.fandom.com/wiki/Denaria_Kee/Legends"
-revision: 15764663
-archived: 2026-12-02
+revision: 15899152
+archived: 2026-12-21
 categories:
   - "[[Category - Clerical workers and assistants]]"
   - "[[Category - Confederacy of Independent Systems bureaucrats]]"
@@ -81,11 +81,15 @@ Denaria Kee would later appear in scenes in the film, [[Star Wars - Episode III 
 ## Sources
 
 - *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]* (First mentioned)
+- [[Image Attack]]: [Confederacy Conference](https://web.archive.org/web/20080524231204/https://www.starwars.com/episode-ii/explore/attack/2002/08/imageattack20020801.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/explore/attack/2002/08/imageattack20020801.html) is defunct) (Picture only)
 - [[Image Attack]]: [Alliance Leadership](https://web.archive.org/web/20050227205554/https://www.starwars.com/episode-ii/explore/attack/2002/12/imageattack20021213.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/explore/attack/2002/12/imageattack20021213.html) is defunct)
 - *[[Ultimate Alien Anthology]]*
 - [[Episode III Set Diary]] - [Separatist Gathering](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030908.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 - [[The Official Star Wars Fact File 91|*The Official Star Wars Fact File* 91]] COR 1-2: Corporate Alliance
 - [[The Official Star Wars Fact File 103|*The Official Star Wars Fact File* 103]] ARG 1-2: Passel Argente
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 73|*Star Wars Insider* 73]]
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (Picture only)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]* (Picture only)

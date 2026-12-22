@@ -1,8 +1,8 @@
 ---
 title: "Missile buoy"
 source: "https://starwars.fandom.com/wiki/Missile_buoy"
-revision: 13175670
-archived: 2026-12-02
+revision: 15896271
+archived: 2026-12-21
 categories:
   - "[[Category - Buoys]]"
   - "[[Category - Legends articles]]"
@@ -16,4 +16,4 @@ tags:
 
 ## Appearances
 
-- *[[Introductory Adventure Game]]*
+- *[[Introductory Adventure Game]]* (First appearance)

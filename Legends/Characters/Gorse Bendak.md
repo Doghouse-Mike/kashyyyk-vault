@@ -5,8 +5,8 @@ aliases:
   - "Bendak's Blaster"
   - "Bendak's blaster"
 source: "https://starwars.fandom.com/wiki/Gorse_Bendak"
-revision: 15768756
-archived: 2026-12-02
+revision: 15893480
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Duelists]]"
@@ -91,7 +91,7 @@ Moreover, though the [[Darth Revan's Sith Empire|Sith]] enforced the ban during 
 [^kotor-1]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 [^Knights-of-the-Old-Republic-Campaign-Guide-2]: *[[Knights of the Old Republic Campaign Guide]]*
 [^kotorlightside-3]: In *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* the death match duel with Bendak is a dark side option
-[^Faraway-Star-Wars-Roleplaying-Game-Knights-of-the-Old-Republic-Campaign-Guide-4]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
+[^Faraway-Star-Wars-Roleplaying-Game-Knights-of-the-Old-Republic-Campaign-Guide-4]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
 
 In other languages
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Deers"
+aliases:
+  - "Category:Deers"
+source: "https://starwars.fandom.com/wiki/Category:Deers"
+revision: 13954927
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures of unspecified biology]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Deers
+This category is for [[Deer|deers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

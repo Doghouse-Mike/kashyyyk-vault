@@ -1,11 +1,19 @@
 ---
 title: "Category:Dohlbani sector locations"
+aliases:
+  - "Category:Dohlbani sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Dohlbani_sector_locations"
+revision: 14902748
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dohlbani sector locations
+Locations in the [[Dohlbani sector - Legends|Dohlbani sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

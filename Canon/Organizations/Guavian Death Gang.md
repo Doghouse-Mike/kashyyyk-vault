@@ -3,8 +3,8 @@ title: "Guavian Death Gang"
 aliases:
   - "Guavian Death Gang Hunters"
 source: "https://starwars.fandom.com/wiki/Guavian_Death_Gang"
-revision: 15709851
-archived: 2026-12-02
+revision: 15889127
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminal syndicates and cartels]]"
@@ -23,8 +23,8 @@ tags:
 > |---|---|
 > | **General information** | |
 > | Organization type | Criminal[^Guavian-Databank-1] [[Syndicate\|syndicate]][^Smuggler-s-Guide-2] |
-> | Sub-group(s) | • [[Guavian security soldier\|Guavian security soldiers]][^Episode-VII-3]<br>• Nano-prophets[^Smuggler-s-Guide-2] |
-> | Location(s) | [[Guavian Drift\|Guavian Death Space]][^Kaz-s-Curse-4] |
+> | Sub-group(s) | • Guavian Berserker[^Tales-3]<br>• Guavian Chief Gunner[^Tales-3]<br>• Guavian Hellion[^Tales-3]<br>• Guavian Hunter[^Tales-3]<br>• [[Guavian security soldier\|Guavian security soldiers]][^Episode-VII-4]<br>• Nano-prophets[^Smuggler-s-Guide-2] |
+> | Location(s) | [[Guavian Drift\|Guavian Death Space]][^Kaz-s-Curse-5] |
 > | **Other information** | |
 > | Affiliation | [[Five Crime Syndicates]][^Smuggler-s-Guide-2] |
 
@@ -45,7 +45,7 @@ The **Guavian Death Gang**, also known as the **Guavian gang**, was a criminal [
 > ―[[Poe Dameron]] and [[Karé Kun]]
 >
 
-The Guavian Death Gang's [[Color|red]]-[[Guavian Death Gang security soldier armor|armored]] foot [[Guavian security soldier|soldiers]] were recruited after swearing loyalty to the gang in exchange for [[Cybernetics|cybernetic]] augmentation. They were equipped with a mechanical reservoir that acted as a second [[Heart|heart]], injecting a secret combination of chemicals into the soldiers' [[Blood|bloodstream]], giving them a boost of speed and aggression. They communicated via high frequency data streams transmitted from the central disk in their faceplates. Soldiers were armed with the latest [[Black market|black market]] technology, such as the [[Tostovin Munitions]] [[Percussive cannon|percussive cannon]], carried by [[Bala-Tik]].[^TFA-Dictionary-6]
+The Guavian Death Gang's [[Color|red]]-[[Guavian Death Gang security soldier armor|armored]] foot [[Guavian security soldier|soldiers]] were recruited after swearing loyalty to the gang in exchange for [[Cybernetics|cybernetic]] augmentation. They were equipped with a mechanical reservoir that acted as a second [[Heart|heart]], injecting a secret combination of chemicals into the soldiers' [[Blood|bloodstream]], giving them a boost of speed and aggression. They communicated via high frequency data streams transmitted from the central disk in their faceplates. Soldiers were armed with the latest [[Black market|black market]] technology, such as the [[Tostovin Munitions]] [[Percussive cannon|percussive cannon]], carried by [[Bala-Tik]].[^TFA-Dictionary-7]
 
 ![Insignia of Kanjiklub with whom the Guavians were longtime rivals.|215](https://static.wikia.nocookie.net/starwars/images/a/a0/KanjiklubInsignia.jpg/revision/latest/scale-to-width-down/800)
 
@@ -54,7 +54,7 @@ The Guavian Death Gang's [[Color|red]]-[[Guavian Death Gang security soldier arm
 
 Insignia of Kanjiklub with whom the Guavians were longtime rivals.
 
-The Guavian Death Gang was chased out of the [[Core Worlds]] by their fellow criminals, unwilling to conduct their business alongside the ruthless cabal.[^Free-Fall-7] After their ascendency as a major criminal organization, they gained a reputation for coercion. The gang also took over a region known as [[Guavian Drift|Guavian Death Space]], where they deployed [[Avandor-class fighter - transport|scoutships]].[^Kaz-s-Curse-4]
+The Guavian Death Gang was chased out of the [[Core Worlds]] by their fellow criminals, unwilling to conduct their business alongside the ruthless cabal.[^Free-Fall-8] After their ascendency as a major criminal organization, they gained a reputation for coercion. The gang also took over a region known as [[Guavian Drift|Guavian Death Space]], where they deployed [[Avandor-class fighter - transport|scoutships]].[^Kaz-s-Curse-5]
 
 Sometime after [[Supreme Leader]] [[Snoke]]'s assumption of leadership within the [[First Order]], [[Bala-Tik]] wrote in the *[[Smuggler's Guide]]* how Guavian Death Gang intercepted [[Binary|binary]] transmission from the [[Droid Gotra]], that ordered members of Gotra and [[Cyban Front]] to strike high-value data caches on [[Terminus]], [[Little Petrovi]], and [[Corbett Cluster]]. Guavians then broadcast their own counteracting broadcast, that ordered to position soldiers to intercept them, and somehow removed *Smuggler's Guide* from Gotra. Later in the [[Book|book]] he described their plan to launch a [[Strike on Nantoon|strike on Nantoon]] to rule over the [[Galaxy|galaxy]]'s underworld. However, the gang lost the *Smuggler's Guide* to the [[Kanjiklub]] during the [[Skirmish in the Cronese Mandate|skirmish]] in the [[Cronese Mandate]].[^Smuggler-s-Guide-2]
 
@@ -65,7 +65,7 @@ Sometime after [[Supreme Leader]] [[Snoke]]'s assumption of leadership within th
 
 Speedstar settling his debt with the Guavians.
 
-In [[34 ABY]], two Guavian foot soldiers tracked [[Racer|racer]] [[Marcus Speedstar]] from [[Rishi]] to the *[[Colossus]]* station on [[Castilon]] due to him owing them 20,000 [[Galactic Credit Standard|credits]]. In order to ensure that Speedstar would have the proper motivation to win the [[Platform Classic]] and its 100,000 credit prize money, the Gang took Speedstar's [[Technician|mechanic]] [[Oplock]] hostage, only returning him after Speedstar had paid his debt with his winnings.[^TPC-8]
+In [[34 ABY]], two Guavian foot soldiers tracked [[Racer|racer]] [[Marcus Speedstar]] from [[Rishi]] to the *[[Colossus]]* station on [[Castilon]] due to him owing them 20,000 [[Galactic Credit Standard|credits]]. In order to ensure that Speedstar would have the proper motivation to win the [[Platform Classic]] and its 100,000 credit prize money, the Gang took Speedstar's [[Technician|mechanic]] [[Oplock]] hostage, only returning him after Speedstar had paid his debt with his winnings.[^TPC-9]
 
 ### Confronting Han Solo
 
@@ -82,7 +82,7 @@ In [[34 ABY]], two Guavian foot soldiers tracked [[Racer|racer]] [[Marcus Speeds
 
 Bala-Tik and Guavian Death Gang soldiers on the *Eravana*.
 
-The Guavian Death Gang and their negotiator Bala-Tik [[Skirmish aboard the Eravana|encountered]] [[Han Solo]] and [[Chewbacca]] on the freighter *[[Eravana]]*.[^Episode-VII-3] They were accompanied by [[Kanjiklub]][^han-Chewie-9] when they threatened Han Solo and expressed their impatience with him and his endless excuses, after Solo delayed on repaying them the 50,000 credits he foolishly borrowed. When Bala-Tik recognized [[BB-8]], he told Solo that the [[First Order]] was looking for the droid and for the fugitives [[Finn]] and [[Rey Skywalker|Rey]]. Upon hearing this, Rey thought of activating the [[Blast door|blast doors]] on either side of Han and Chewbacca to trap both the gangs, but she activated the wrong doors, releasing the three [[Rathtar|rathtars]] Han Solo was keeping on his freighter instead. The rathtars devoured most of the Guavian Death Gang and Kanjiklub, leaving only Bala-Tik and possibly a few other soldiers. During the battle, Han Solo and Chewbacca escaped on the *[[Millennium Falcon]]* with BB-8, Rey, and Finn. Bala-Tik then contacted the First Order and told them that BB-8 was on the *Millennium Falcon*.[^Episode-VII-3]
+The Guavian Death Gang and their negotiator Bala-Tik [[Skirmish aboard the Eravana|encountered]] [[Han Solo]] and [[Chewbacca]] on the freighter *[[Eravana]]*.[^Episode-VII-4] They were accompanied by [[Kanjiklub]][^han-Chewie-10] when they threatened Han Solo and expressed their impatience with him and his endless excuses, after Solo delayed on repaying them the 50,000 credits he foolishly borrowed. When Bala-Tik recognized [[BB-8]], he told Solo that the [[First Order]] was looking for the droid and for the fugitives [[Finn]] and [[Rey Skywalker|Rey]]. Upon hearing this, Rey thought of activating the [[Blast door|blast doors]] on either side of Han and Chewbacca to trap both the gangs, but she activated the wrong doors, releasing the three [[Rathtar|rathtars]] Han Solo was keeping on his freighter instead. The rathtars devoured most of the Guavian Death Gang and Kanjiklub, leaving only Bala-Tik and possibly a few other soldiers. During the battle, Han Solo and Chewbacca escaped on the *[[Millennium Falcon]]* with BB-8, Rey, and Finn. Bala-Tik then contacted the First Order and told them that BB-8 was on the *Millennium Falcon*.[^Episode-VII-4]
 
 ### Open warfare
 
@@ -90,9 +90,9 @@ The Guavian Death Gang and their negotiator Bala-Tik [[Skirmish aboard the Erava
 
 A Guavian ship, encounter the *Colossus*.
 
-During the [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]], the *Colossus* intruded into [[Guavian Drift|Guavian Death Space's]] asteroid field while hiding from the First Order, and as such was involved in a [[Skirmish in Guavian Death Space|skirmish]] against Guavian patrol ships there. Several Guavian starships converge on the *Colossus*, blasting it in an attempt to intimidate them and deal with extortion. The gang demanded that the *Colossus* pay a million credits as toll fee or lose their station and be turned over to the First Order, but it managed to escape after [[Kazuda Xiono]] and [[Ace Squadron]] engaged the Guavian fighters, leaving only two left before the space station jumped into [[Hyperspace|hyperspace]].[^Kaz-s-Curse-4]
+During the [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]], the *Colossus* intruded into [[Guavian Drift|Guavian Death Space's]] asteroid field while hiding from the First Order, and as such was involved in a [[Skirmish in Guavian Death Space|skirmish]] against Guavian patrol ships there. Several Guavian starships converge on the *Colossus*, blasting it in an attempt to intimidate them and deal with extortion. The gang demanded that the *Colossus* pay a million credits as toll fee or lose their station and be turned over to the First Order, but it managed to escape after [[Kazuda Xiono]] and [[Ace Squadron]] engaged the Guavian fighters, leaving only two left before the space station jumped into [[Hyperspace|hyperspace]].[^Kaz-s-Curse-5]
 
-Another cell of the death gang was under the command of the [[Quarren]] [[Tara Rashin]].[^Tales-10] She had once been a simple foot soldier in the gang, yet her tactical skill ensured she could rise to a leadership role.[^MeetTara-11] She led her cell in an [[Attack on a Droid Depot supply vessel|attack]] on a starship from the [[Droid Depot]].[^Tales-10]
+Another cell of the death gang was under the command of the [[Quarren]] [[Tara Rashin]].[^Tales-3] She had once been a simple foot soldier in the gang, yet her tactical skill ensured she could rise to a leadership role.[^MeetTara-11] She led her cell in an [[Attack on a Droid Depot supply vessel|attack]] on a starship from the [[Droid Depot]].[^Tales-3]
 
 ## Behind the scenes
 
@@ -153,14 +153,14 @@ The Guavian Death Gang was developed for the saga film [[Star Wars - Episode VII
 
 [^Guavian-Databank-1]: [Guavian Death Gang](https://www.starwars.com/databank/guavian-death-gang) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170623112831/https://www.starwars.com/databank/guavian-death-gang))
 [^Smuggler-s-Guide-2]: *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*
-[^Episode-VII-3]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
-[^Kaz-s-Curse-4]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[Kaz's Curse]]"
-[^Before-the-Awakening-5]: *[[Before the Awakening]]*
-[^TFA-Dictionary-6]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
-[^Free-Fall-7]: *[[Poe Dameron - Free Fall|Poe Dameron: Free Fall]]*
-[^TPC-8]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[The Platform Classic]]"
-[^han-Chewie-9]: *[[Han & Chewie Return!]]*
-[^Tales-10]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
+[^Tales-3]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
+[^Episode-VII-4]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
+[^Kaz-s-Curse-5]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[Kaz's Curse]]"
+[^Before-the-Awakening-6]: *[[Before the Awakening]]*
+[^TFA-Dictionary-7]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
+[^Free-Fall-8]: *[[Poe Dameron - Free Fall|Poe Dameron: Free Fall]]*
+[^TPC-9]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[The Platform Classic]]"
+[^han-Chewie-10]: *[[Han & Chewie Return!]]*
 [^MeetTara-11]: [Tara Rashin: Meet the Characters of Tales from the Galaxy's Edge](https://web.archive.org/web/20210821115201/https://www.ilmimmersive.com/news/tara-meet-the-characters-of-tales-from-the-galaxys-edge-2) on [[Industrial Light & Magic]]'s [Immersive Entertainment website](https://www.ilmimmersive.com)  ([original site](https://www.ilmimmersive.com/news/tara-meet-the-characters-of-tales-from-the-galaxys-edge-2) is defunct)
 [^TFA-Art-12]: *[[The Art of Star Wars - The Force Awakens|The Art of Star Wars: The Force Awakens]]*
 

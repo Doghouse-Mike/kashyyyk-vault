@@ -1,11 +1,19 @@
 ---
 title: "Category:Jizz bands"
+aliases:
+  - "Category:Jizz bands"
+source: "https://starwars.fandom.com/wiki/Category:Jizz_bands"
+revision: 12272227
+archived: 2026-12-22
+categories:
+  - "[[Category - Bands]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Jizz bands
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%98%E1%83%96-%E1%83%AF%E1%83%92%E1%83%A3%E1%83%A4%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jizz_gruplar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

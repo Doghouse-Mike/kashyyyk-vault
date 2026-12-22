@@ -3,8 +3,8 @@ title: "Edcel Bar Gane"
 aliases:
   - "Edcel Bar Gane/Canon"
 source: "https://starwars.fandom.com/wiki/Edcel_Bar_Gane"
-revision: 15814787
-archived: 2026-12-02
+revision: 15897802
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic senators]]"
@@ -63,7 +63,7 @@ As a member of the [[Galactic Senate]], Gane was experienced in politics and had
 
 ## Behind the scenes
 
-The character was voiced by [[Stephen Stanton]] in *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*.
+The character was voiced by [[Stephen Stanton]] in *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*.[^Pursuit-4]
 
 ## Appearances
 
@@ -81,8 +81,7 @@ The character was voiced by [[Stephen Stanton]] in *[[Star Wars - The Clone Wars
 - [*The Clone Wars* Episode Guide: Pursuit of Peace](https://web.archive.org/web/20110712013027/https://www.starwars.com/theclonewars/guide/episode311.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode311.html) is defunct)
 - ["Evil Plans" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111010010038/https://www.starwars.com/explore/the-clone-wars/ep308) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep308) is obsolete)
 - ["Pursuit of Peace" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160917/https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide))
-
-   [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct) (Picture only)
+- [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 20|*Star Wars Helmet Collection*: Rebel Trooper]] Weapons & Uniforms: Leaders of the Rebel Alliance (Picture only)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 - *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*

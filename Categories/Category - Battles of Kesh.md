@@ -1,17 +1,26 @@
 ---
 title: "Category:Battles of Kesh"
+aliases:
+  - "Category:Battles of Kesh"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Kesh"
+revision: 12352029
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in Wild Space]]"
+  - "[[Category - Keshiri culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Kesh
+Battles, missions, conflicts, etc. on or around [[Kesh - Legends|Kesh]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (18)
+## Pages in this category (19)
 
 - [[Assassination attempt in the Korsinata]]
+- [[Category - Battles of Dreypa's rebellion|Category:Battles of Dreypa's rebellion]]
 - [[Destruction of Tahv]]
 - [[Dreypa's rebellion]]
 - [[Duel in the Tahv aqueduct]]

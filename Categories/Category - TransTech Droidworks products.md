@@ -1,11 +1,16 @@
 ---
 title: "Category:TransTech Droidworks products"
+aliases:
+  - "Category:TransTech Droidworks products"
+source: "https://starwars.fandom.com/wiki/Category:TransTech_Droidworks_products"
+revision: 8559021
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# TransTech Droidworks products
+This category is for products from [[TransTech Droidworks]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

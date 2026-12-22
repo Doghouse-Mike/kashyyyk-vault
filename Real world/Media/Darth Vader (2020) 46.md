@@ -3,8 +3,8 @@ title: "Darth Vader (2020) 46"
 aliases:
   - "Darth Vader 46"
 source: "https://starwars.fandom.com/wiki/Darth_Vader_(2020)_46"
-revision: 15810150
-archived: 2026-12-02
+revision: 15893965
+archived: 2026-12-21
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Canon media]]"
@@ -61,7 +61,7 @@ Moore and Pryde, aboard a [[Lambda-class T-4a shuttle|*Lambda*-class T-4a shuttl
 
 The [[Shuttle|shuttle]] lands on Exegol, and the cultists angrily approach the unwelcome [[Starship|ship]]. Vader leads the M.A.R. Corps members, armed with [[Darth Vader's electrostaff|his electrostaff]], to attack the cultists. The cultists send a cadre of powerful [[Tanker (Exegol)|Tankers]] to cover, but Vader shocks a number of them. Eventually, however, the Tankers overtake Vader and pin him to the ground. In victory, the cultists celebrate Pryde's grief at Vader's defeat and direct their workers to finish unloading the shipment so they can observe Vader's imminent death.
 
-With all of the cultists and Tankers distracted, a large group of Vader's [[Unidentified monster droid model|droids]] burst from the shipping [[Crate|crates]] to attack the cultists. To the Sith Eternal's relief, though, they recognize that the only individual strong enough to claim the [[Kyber crystal|kyber]] of the Kyber Temple is the incapacitated Vader. The Tankers gaze at the fallen Sith, only to see that the split helmet reveals [[Droid|droid]] components.
+With all of the cultists and Tankers distracted, a large group of Vader's [[Unidentified monster droid model|droids]] burst from the shipping [[Crate|crates]] to attack the cultists. To the Sith Eternal's relief, though, they recognize that the only individual strong enough to claim the [[Kyber crystal|kyber]] of the [[Kyber Temple]] is the incapacitated Vader. The Tankers gaze at the fallen Sith, only to see that the split helmet reveals [[Droid|droid]] components.
 
 Finally revealing his deceit, Vader slices open the container in which he hid and storms the Temple of the Kyber. Using [[The Force|the Force]], he stimulates the large pile of kyber crystals, releasing a massive amount of energy that takes out many cultists. He then [[Telekinesis|raises]] one large crystal, only for the temple to collapse. Pryde rushes to the scene in grief, grabbing [[Darth Vader's armor|Vader's helmet]], which was really that of the decoy. He soon sees Vader emerge from the rubble with the massive crystal in tow on a [[Repulsorlift|repulsorlift]].
 
@@ -147,7 +147,7 @@ Events
 
 Locations
 
-| - [[Inner Rim Territories]]   - [[Sergia]]     - Sergia Seven Spaceport (First appearance) (First identified as Sergia Seven Spaceport)       - Bay Twelve (First appearance) - [[Naboo]] (Mentioned only) - [[Outer Rim Territories]] (Mentioned only; in the opening crawl)   - [[Unidentified planet (Rebel Alliance)\|Unidentified planet]] (Indirectly mentioned only; in the opening crawl) - [[Slandarvia M-9]] (Indirectly mentioned only; in the opening crawl)   - Slandarv's factory (Indirectly mentioned only; in the opening crawl) - [[Tython]] (Mentioned only; in the opening crawl)   - [[Martyrium of Frozen Tears]] (Indirectly mentioned only; in the opening crawl) - [[Unknown Regions]]   - [[Exegol system]]     - [[Exegol]]       - [[Sith Citadel]]         - Kyber Temple (First identified as Kyber Temple)   - [[Red Honeycomb Zone]] |
+| - [[Inner Rim Territories]]   - [[Sergia]]     - Sergia Seven Spaceport (First appearance) (First identified as Sergia Seven Spaceport)       - Bay Twelve (First appearance) - [[Naboo]] (Mentioned only) - [[Outer Rim Territories]] (Mentioned only; in the opening crawl)   - [[Unidentified planet (Rebel Alliance)\|Unidentified planet]] (Indirectly mentioned only; in the opening crawl) - [[Slandarvia M-9]] (Indirectly mentioned only; in the opening crawl)   - Slandarv's factory (Indirectly mentioned only; in the opening crawl) - [[Tython]] (Mentioned only; in the opening crawl)   - [[Martyrium of Frozen Tears]] (Indirectly mentioned only; in the opening crawl) - [[Unknown Regions]]   - [[Exegol system]]     - [[Exegol]]       - [[Sith Citadel]]         - [[Kyber Temple]] (First identified as Kyber Temple)   - [[Red Honeycomb Zone]] |
 | --- |
 
 Organizations and titles
@@ -184,7 +184,7 @@ Miscellanea
 ## Notes and references
 
 [^Marvel-1]: [Star Wars: Darth Vader (2020) #46](https://www.marvel.com/comics/issue/109809/star_wars_darth_vader_2020_46) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20240507053259/https://www.marvel.com/comics/issue/109809/star_wars_darth_vader_2020_46))
-[^Date-note-2]: The events of *Darth Vader* (2020) 46 take place after the [[Escape from Cloud City]] and before the [[Rescue of Han Solo]], which are dated to [[3 ABY]] and [[4 ABY]], respectively, by *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*.
+[^Date-note-2]: The events of *Darth Vader* (2020) 46 take place after the [[Escape from Cloud City]] and before the [[Rescue of Han Solo]], which are dated to [[3 ABY]] and [[4 ABY]], respectively, by *[[Star Wars - Timelines|Star Wars: Timelines]]*.
 
 ## External links
 

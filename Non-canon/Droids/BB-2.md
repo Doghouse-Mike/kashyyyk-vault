@@ -1,8 +1,8 @@
 ---
 title: "BB-2"
 source: "https://starwars.fandom.com/wiki/BB-2"
-revision: 15685260
-archived: 2026-12-02
+revision: 15896034
+archived: 2026-12-21
 categories:
   - "[[Category - BB-wings]]"
   - "[[Category - Droids of the Alliance to Restore the Republic]]"
@@ -22,7 +22,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] BB-2
-> ![BB2|250](https://static.wikia.nocookie.net/starwars/images/a/a1/BB2.png/revision/latest/scale-to-width-down/800)
+> ![BB2-PiecesOfThePast3|250](https://static.wikia.nocookie.net/starwars/images/8/88/BB2-PiecesOfThePast3.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

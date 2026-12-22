@@ -1,11 +1,21 @@
 ---
 title: "Category:Belt pirates"
+aliases:
+  - "Category:Belt pirates"
+source: "https://starwars.fandom.com/wiki/Category:Belt_pirates"
+revision: 12276002
+archived: 2026-12-21
+categories:
+  - "[[Category - Pirate organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Topics relating to the [[Phosphura Belt Pirates]] and their culture.
 
-# Belt pirates
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ku%C5%9Fak_korsanlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

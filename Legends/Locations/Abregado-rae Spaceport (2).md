@@ -6,17 +6,20 @@ aliases:
   - "Abregado-rae spaceport"
   - "Capital City (Abregado-rae)"
 source: "https://starwars.fandom.com/wiki/Abregado-rae_Spaceport"
-revision: 15752999
-archived: 2026-12-02
+revision: 15897398
+archived: 2026-12-21
 categories:
   - "[[Category - Abregado-rae locations]]"
   - "[[Category - Capital cities]]"
   - "[[Category - Legends articles]]"
+counterpart: "[[Abregado-Rae Spaceport]]"
 continuity: "Legends"
 kind: "Locations"
 tags:
   - fandom/starwars
 ---
+**Other version:** [[Abregado-Rae Spaceport|Canon]]
+
 ![The water canals of Capital City|180](https://static.wikia.nocookie.net/starwars/images/7/73/AbregadoRae1319.jpg/revision/latest/scale-to-width-down/800)
 
 The water canals of Capital City

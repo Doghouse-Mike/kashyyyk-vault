@@ -5,8 +5,8 @@ aliases:
   - "Lanius Qel-Bertok"
   - "Qel-Bertuk"
 source: "https://starwars.fandom.com/wiki/Lanius_Qel-Bertuk"
-revision: 15802853
-archived: 2026-12-02
+revision: 15906609
+archived: 2026-12-21
 categories:
   - "[[Category - Almas residents]]"
   - "[[Category - Force ghosts]]"
@@ -18,8 +18,6 @@ categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Post-Ruusan Jedi Masters]]"
-homeworld:
-  - "[[Almas]]"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -31,32 +29,32 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Almas]] |
 > | Died | Circa [[19 BBY - Legends\|19 BBY]], [[Cularin - Legends\|Cularin]][^APoD-1] |
 > | **Descriptive information** | |
-> | Species | [[Human - Legends\|Human]] |
-> | Gender | [[Gender - Legends\|Male]] |
+> | Species | [[Human - Legends\|Human]][^LFCG-2] |
+> | Gender | [[Gender - Legends\|Male]][^LFCG-2] |
+> | Pronouns | He/him[^LFCG-2] |
 > | Hair color | [[Color - Legends\|Black]] |
 > | Eye color | Blue |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Jedi Order - Legends\|Jedi Order]]<br>• [[Almas Academy]]<br>• [[Almas Council]]<br>• [[Galactic Republic - Legends\|Galactic Republic]] |
-> | Masters | [[Nerra Ziveri]] |
+> | Affiliation(s) | • [[Jedi Order - Legends\|Jedi Order]][^LFCG-2]<br>• [[Almas Academy]][^LFCG-2]<br>• [[Almas Council]]<br>• [[Galactic Republic - Legends\|Galactic Republic]] |
+> | Masters | [[Nerra Ziveri]][^LFCG-2] |
 
 **Lanius Qel-Bertuk** was a renowned [[Gender - Legends|male]] [[Human - Legends|Human]] [[Jedi Master - Legends|Jedi Master]] who was Headmaster of the [[Almas Academy|Jedi academy]] on [[Almas]]. Lanius Qel-Bertuk was considered by some to be one of the wisest [[Jedi - Legends|Jedi]] in the [[Jedi Order - Legends|Order]] and somewhat of a maverick by the [[Jedi High Council - Legends|Jedi High Council]].
 
 ## Biography
 
-Discovered to be [[Force-sensitive - Legends|Force-sensitive]] by [[Acquisition Division - Legends|Acquisition Division]] [[Jedi recruiter|recruiter]] [[Jonas Fel'Kona]], Lanius Qel-Bertuk was taken to the [[Coruscant - Legends|Coruscant]] [[Jedi Temple - Legends|Jedi Temple]] when he was old enough to dream of his future achievements, although he might have already began his training at that point somewhere else. It was there that he discovered the legends of the Jedi he knew were quite different from reality.[^LFC-2]
+Discovered to be [[Force-sensitive - Legends|Force-sensitive]] by [[Acquisition Division - Legends|Acquisition Division]] [[Jedi recruiter|recruiter]] [[Jonas Fel'Kona]], Lanius Qel-Bertuk was taken to the [[Coruscant - Legends|Coruscant]] [[Jedi Temple - Legends|Jedi Temple]] when he was old enough to dream of his future achievements, although he might have already began his training at that point somewhere else. It was there that he discovered the legends of the Jedi he knew were quite different from reality.[^LFCG-2]
 
-Qel-Bertuk was trained in [[The Force - Legends|the Force]] as a [[Padawan - Legends|Padawan]] by the [[Twi'lek - Legends|Twi'lek]] Jedi Master [[Nerra Ziveri]]. Ziveri brought Qel-Bertuk with him when he became headmaster of the Almas Academy, and began training Qel-Bertuk to replace himself as headmaster for the future. Achieving the rank of [[Jedi Knight - Legends|Jedi Knight]], Jedi Qel-Bertuk found he had a talent for teaching, and was one of the most popular [[Jedi instructor|instructors]] there. Honing his [[Precognition - Legends|precognitive]] talents at this point,[^LFC-2] Jedi Qel-Bertuk was selected to become the [[Jedi Watchman - Legends|Jedi Watchman]] of the [[Cularin system - Legends|Cularin system]].[^The-Complete-Star-Wars-Encyclopedia-3]
+Qel-Bertuk was trained in [[The Force - Legends|the Force]] as a [[Padawan - Legends|Padawan]] by the [[Twi'lek - Legends|Twi'lek]] Jedi Master [[Nerra Ziveri]]. Ziveri brought Qel-Bertuk with him when he became headmaster of the Almas Academy, and began training Qel-Bertuk to replace himself as headmaster for the future. Achieving the rank of [[Jedi Knight - Legends|Jedi Knight]], Jedi Qel-Bertuk found he had a talent for teaching, and was one of the most popular [[Jedi instructor|instructors]] there. Honing his [[Precognition - Legends|precognitive]] talents at this point,[^LFCG-2] Jedi Qel-Bertuk was selected to become the [[Jedi Watchman - Legends|Jedi Watchman]] of the [[Cularin system - Legends|Cularin system]].[^The-Complete-Star-Wars-Encyclopedia-3]
 
 ![Qel-Bertuk engaged in|180](https://static.wikia.nocookie.net/starwars/images/8/8e/Lanius_Qel-Bertuk.jpg/revision/latest/scale-to-width-down/800)
 
 Qel-Bertuk engaged in [[Floating Meditation]]
 
-In [[56 BBY - Legends|56 BBY]], Ziveri suddenly made Qel-Bertuk a Master, as well as the headmaster of the academy, before disappearing on a mysterious mission. Qel-Bertuk continued Ziveri's policies, even the experimental ones that some frowned upon, such as the [[Jedi quest|Jedi quests]]. He also increased the students' lessons in areas not directly related to the Force, believing that "A Jedi should know as much as possible about everything," reflecting his studies as a [[Jedi Sentinel - Legends|Sentinel]].[^LFC-2]
+In [[56 BBY - Legends|56 BBY]], Ziveri suddenly made Qel-Bertuk a Master, as well as the headmaster of the academy, before disappearing on a mysterious mission. Qel-Bertuk continued Ziveri's policies, even the experimental ones that some frowned upon, such as the [[Jedi quest|Jedi quests]]. He also increased the students' lessons in areas not directly related to the Force, believing that "A Jedi should know as much as possible about everything," reflecting his studies as a [[Jedi Sentinel - Legends|Sentinel]].[^LFCG-2]
 
-Master Qel-Bertuk had a great talent for [[Farsight - Legends|discerning the future]], something [[Grand Master - Legends|Grand Master]] [[Yoda - Legends|Yoda]] commented upon when visiting Almas. He sensed the disturbances associated with the return of the [[Sith - Legends|Sith]] and the growing strength of the [[Dark side of the Force - Legends|dark side]] before others. He began to spend more time in meditation trying to discern the source of the disturbance clearly, which was a detriment to his teaching duties.[^LFC-2]
+Master Qel-Bertuk had a great talent for [[Farsight - Legends|discerning the future]], something [[Grand Master - Legends|Grand Master]] [[Yoda - Legends|Yoda]] commented upon when visiting Almas. He sensed the disturbances associated with the return of the [[Sith - Legends|Sith]] and the growing strength of the [[Dark side of the Force - Legends|dark side]] before others. He began to spend more time in meditation trying to discern the source of the disturbance clearly, which was a detriment to his teaching duties.[^LFCG-2]
 
 Around [[42 BBY - Legends|42 BBY]], [[Tarasin]] Jedi [[Constanten (Tarasin)|Constanten]] finished her training at the [[Almas Academy]] and was faced with a choice: remaining on Almas or being transferred to [[Coruscant - Legends|Coruscant]]. Qel-Bertuk explained to her that there was no wrong answer, but she would face a greater challenge on Almas, because a Jedi must be free of any attachment, and this was hard to do when living in your native system. Constanten decided to leave, but she returned to the Almas Academy two decades later, as a Jedi free of attachments.[^AMA-4]
 
@@ -89,7 +87,7 @@ Qel-Bertuk died circa [[19 BBY - Legends|19 BBY]], while defending the [[Ch'hala
 
 ## Personality and traits
 
-Master Lanius Qel-Bertuk always remained the picture of composure, the serious-but-kind educator who took the lives of his pupils, and the rest of [[The galaxy - Legends|the galaxy]], very seriously. He had a phenomenal memory, always recalling the names of the Jedi he had met. He had a disconcerting habit of not looking at the face of the person he was speaking to, instead wandering around and muttering to himself because of his ability to perceive movements in the Force. Qel-Bertuk possessed ice-blue eyes, raven-black hair and a graying beard in a friendly, commonly smiling face. He had a burn scar on his left cheek and was missing the third finger on his left hand.[^LFC-2]
+Master Lanius Qel-Bertuk always remained the picture of composure, the serious-but-kind educator who took the lives of his pupils, and the rest of [[The galaxy - Legends|the galaxy]], very seriously. He had a phenomenal memory, always recalling the names of the Jedi he had met. He had a disconcerting habit of not looking at the face of the person he was speaking to, instead wandering around and muttering to himself because of his ability to perceive movements in the Force. Qel-Bertuk possessed ice-blue eyes, raven-black hair and a graying beard in a friendly, commonly smiling face. He had a burn scar on his left cheek and was missing the third finger on his left hand.[^LFCG-2]
 
 ## Appearances
 
@@ -104,7 +102,7 @@ Master Lanius Qel-Bertuk always remained the picture of composure, the serious-b
 ## Notes and references
 
 [^APoD-1]: "[[Heart of Evil - A Plague of Darkness|Heart of Evil: A Plague of Darkness]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
-[^LFC-2]: *[[Living Force Campaign Guide]]*
+[^LFCG-2]: *[[Living Force Campaign Guide]]*
 [^The-Complete-Star-Wars-Encyclopedia-3]: *[[The Complete Star Wars Encyclopedia]]*
 [^AMA-4]: "[[A Mon Alone]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 [^TRW-5]: "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)

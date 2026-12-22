@@ -1,11 +1,18 @@
 ---
 title: "Category:Nuon e Safyd sector locations"
+aliases:
+  - "Category:Nuon e Safyd sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Nuon_e_Safyd_sector_locations"
+revision: 15143815
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nuon e Safyd sector locations
+Locations in the [[Nuon e Safyd sector - Legends|Nuon e Safyd sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

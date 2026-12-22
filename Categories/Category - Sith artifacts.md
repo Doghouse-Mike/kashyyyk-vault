@@ -1,19 +1,34 @@
 ---
 title: "Category:Sith artifacts"
+aliases:
+  - "Category:Sith artifacts"
+source: "https://starwars.fandom.com/wiki/Category:Sith_artifacts"
+revision: 15629246
+archived: 2026-12-22
+categories:
+  - "[[Category - Archaeological artifacts by culture]]"
+  - "[[Category - Dark side artifacts]]"
+  - "[[Category - Sith culture]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Sith artifacts
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Artefactos_Sith)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%98%E1%83%97%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%A0%E1%83%A2%E1%83%94%E1%83%A4%E1%83%90%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (40)
+## Pages in this category (44)
 
 - [[Ambria Sith obelisk]]
 - [[Ancient Sith Runestone]]
 - [[Ashes of Malachor]]
+- [[Category - Archaeological artifacts of the reconstituted Sith Empire|Category:Archaeological artifacts of the reconstituted Sith Empire]]
+- [[Category - Archaeological artifacts of the Sith by type|Category:Archaeological artifacts of the Sith by type]]
+- [[Category - Archaeological artifacts of the Sith Empire|Category:Archaeological artifacts of the Sith Empire]]
+- [[Category - Darth Sidious' collection|Category:Darth Sidious' collection]]
 - [[Cronal's Shadow Crown]]
 - [[Darkstaff]]
 - [[Darth Sidious' collection]]

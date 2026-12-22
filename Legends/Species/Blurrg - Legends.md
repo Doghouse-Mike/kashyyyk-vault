@@ -3,8 +3,8 @@ title: "Blurrg/Legends"
 aliases:
   - "Blurrg/Legends"
 source: "https://starwars.fandom.com/wiki/Blurrg/Legends"
-revision: 15759242
-archived: 2026-12-02
+revision: 15889999
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Endor]]"
   - "[[Category - Creatures of Ryloth]]"
@@ -109,6 +109,7 @@ Cham Syndulla makes use of a Blurrg mount
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* (Mentioned only)
 - *[[Star Wars - The Old Republic - Galactic Strongholds|Star Wars: The Old Republic: Galactic Strongholds]]*
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 - *[[Star Wars - Republic Commando|Star Wars: Republic Commando]]* (Cut content)
 - *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]*
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Supply Lines]]"
@@ -140,7 +141,7 @@ A front and rear view of a blurrg
 - [[Star Wars Galaxies - The Total Experience - Prima Official Game Guide|*Star Wars Galaxies: The Total Experience*: Prima Official Game Guide]]
 - [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
 - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
-- [[Star Wars - The Official Starships & Vehicles Collection 5|*Star Wars: The Official Starships & Vehicles Collection* 5]]
+- [[Star Wars - The Official Starships & Vehicles Collection 5|*Star Wars: The Official Starships & Vehicles Collection* 5]] [[Star Wars A–Z|Star Wars A–Z: BD-3000–Breemu, Bana]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Art of Star Wars - The Clone Wars|The Art of Star Wars: The Clone Wars]]*
 - [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]]

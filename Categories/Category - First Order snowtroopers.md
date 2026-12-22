@@ -1,11 +1,17 @@
 ---
 title: "Category:First Order snowtroopers"
+aliases:
+  - "Category:First Order snowtroopers"
+source: "https://starwars.fandom.com/wiki/Category:First_Order_snowtroopers"
+revision: 14533269
+archived: 2026-12-21
+categories:
+  - "[[Category - First Order stormtroopers]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# First Order snowtroopers
+This category is for [[First Order snowtrooper|First Order snowtroopers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

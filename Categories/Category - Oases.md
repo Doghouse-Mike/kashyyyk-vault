@@ -1,11 +1,15 @@
 ---
 title: "Category:Oases"
+aliases:
+  - "Category:Oases"
+source: "https://starwars.fandom.com/wiki/Category:Oases"
+revision: 15656026
+archived: 2026-12-22
+categories:
+  - "[[Category - Bodies of water]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Oases
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

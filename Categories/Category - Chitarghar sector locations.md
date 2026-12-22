@@ -1,11 +1,18 @@
 ---
 title: "Category:Chitarghar sector locations"
+aliases:
+  - "Category:Chitarghar sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Chitarghar_sector_locations"
+revision: 14901596
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chitarghar sector locations
+Locations in the [[Chitarghar sector - Legends|Chitarghar sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Nerit"
 source: "https://starwars.fandom.com/wiki/Nerit"
-revision: 15115839
-archived: 2026-12-02
+revision: 15888791
+archived: 2026-12-21
 categories:
   - "[[Category - Adega system locations]]"
   - "[[Category - Legends articles]]"
@@ -16,6 +16,7 @@ region:
 sector:
   - "[[Auril sector - Legends]]"
 system:
+  - "[[Auril systems]]"
   - "[[Adega system - Legends]]"
 grid_square: "R-6"
 orbits:
@@ -40,17 +41,17 @@ tags:
 > | **Astrographical information** | |
 > | Region | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^EAOC-1]<br>• [[The Slice - Legends\|The Slice]][^TEA-2] |
 > | Sector | [[Auril sector - Legends\|Auril sector]][^EAOC-1] |
-> | System | [[Adega system - Legends\|Adega system]] |
+> | System | • [[Auril systems]][^CSWE-3]<br>• [[Adega system - Legends\|Adega system]] |
 > | Grid square | R-6[^EAOC-1] |
-> | Orbited body | [[Ossus - Legends\|Ossus]][^GATORW109-3] |
+> | Orbited body | [[Ossus - Legends\|Ossus]][^GATORW109-4] |
 > | **Physical information** | |
-> | Climate | Temperate[^GATORW109-3] |
-> | Gravity | 1.25 standard[^GATORW109-3] |
+> | Climate | Temperate[^GATORW109-4] |
+> | Gravity | 1.25 standard[^GATORW109-4] |
 > | **Societal information** | |
-> | Other species | [[Neti - Legends\|Neti]][^GATORW109-3] |
-> | Affiliation | A Neti clan[^GATORW109-3] |
+> | Other species | [[Neti - Legends\|Neti]][^GATORW109-4] |
+> | Affiliation | A Neti clan[^GATORW109-4] |
 
-**Nerit** was one of the two [[Moon - Legends|moons]] of [[Ossus - Legends|Ossus]]. It was temperate, with a varied ecosystem and gravity 125 percent of the standard. A clan of expatriate [[Neti - Legends|Neti]] lived there.[^GATORW109-3]
+**Nerit** was one of the two [[Moon - Legends|moons]] of [[Ossus - Legends|Ossus]]. It was temperate, with a varied ecosystem and gravity 125 percent of the standard. A clan of expatriate [[Neti - Legends|Neti]] lived there.[^GATORW109-4]
 
 ## Appearances
 
@@ -68,7 +69,8 @@ tags:
 
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^TEA-2]: *[[The Essential Atlas]]*
-[^GATORW109-3]: *[[Geonosis and the Outer Rim Worlds]]*
+[^CSWE-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 11 ("Adega system")
+[^GATORW109-4]: *[[Geonosis and the Outer Rim Worlds]]*
 
 In other languages
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Faers"
+aliases:
+  - "Category:Faers"
+source: "https://starwars.fandom.com/wiki/Category:Faers"
+revision: 15191921
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Faers
+This category is for [[Faers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

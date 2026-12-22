@@ -3,8 +3,8 @@ title: "August 19"
 aliases:
   - "Aug 19"
 source: "https://starwars.fandom.com/wiki/August_19"
-revision: 15750349
-archived: 2026-12-02
+revision: 15899743
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -15,6 +15,7 @@ tags:
 
 - [[1940s#1946|1946]] – [[Christopher Malcolm]] is born.[^Christopher-Malcolm-1]
 - [[1973]] – [[Ahmed Best]] is born.[^Year-by-Year-2]
+- [[1987]] – [[Manny Jacinto]] is born.[^Manny-Jacinto-3]
 - [[2008]] – [[Star Wars - The Force Unleashed (novelization)|*Star Wars: The Force Unleashed* novelization]] published.
 - 2008 – *[[Knights of the Old Republic Campaign Guide]]* published.
 - 2008 – *[[Star Wars Galaxies Trading Card Game]]* begins with the release of [[Champions of the Force (SWGTCG)|Champions of the Force]].
@@ -34,6 +35,7 @@ tags:
 
 [^Christopher-Malcolm-1]: [Christopher Malcolm obituary](https://www.theguardian.com/stage/2014/feb/17/christopher-malcolm) by Michael Coveney on [*The Guardian*](https://en.wikipedia.org/wiki/The_Guardian) ([[February 17]], [[2014]]) ([backup link](https://web.archive.org/web/20210318095606/https://www.theguardian.com/stage/2014/feb/17/christopher-malcolm))
 [^Year-by-Year-2]: *[[Star Wars Year By Year - A Visual History, New Edition|Star Wars Year By Year: A Visual History, New Edition]]*
+[^Manny-Jacinto-3]: [Manny Jacinto](https://thecanadianencyclopedia.ca/en/article/manny-jacinto) by Ysh Cabana on *[The Canadian Encyclopedia](https://en.wikipedia.org/wiki/The_Canadian_Encyclopedia)* ([[August 12]], [[2024]]) ([backup link](https://web.archive.org/web/20251213144114/https://thecanadianencyclopedia.ca/en/article/manny-jacinto))
 
 ## External links
 

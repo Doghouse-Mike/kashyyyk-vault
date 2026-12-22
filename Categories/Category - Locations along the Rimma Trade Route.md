@@ -1,15 +1,26 @@
 ---
 title: "Category:Locations along the Rimma Trade Route"
+aliases:
+  - "Category:Locations along the Rimma Trade Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Rimma_Trade_Route"
+revision: 15085637
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Rimma Trade Route]].
 
-# Locations along the Rimma Trade Route
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%98%E1%83%9B%E1%83%9B%E1%83%90%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%9D_%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A8%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Rimma_Ticaret_Rotas%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (97)
+## Pages in this category (109)
 
 - [[Abregado system]]
 - [[Abregado system - Legends|Abregado system/Legends]]
@@ -19,6 +30,18 @@ tags:
 - [[Agomar system - Legends|Agomar system/Legends]]
 - [[Alakatha - Legends|Alakatha/Legends]]
 - [[Bpfassh system - Legends|Bpfassh system/Legends]]
+- [[Category - Abregado system locations|Category:Abregado system locations]]
+- [[Category - Bpfassh system locations|Category:Bpfassh system locations]]
+- [[Category - Clak'dor system locations|Category:Clak'dor system locations]]
+- [[Category - Dagobah system locations|Category:Dagobah system locations]]
+- [[Category - Denab system locations|Category:Denab system locations]]
+- [[Category - Eriadu system locations|Category:Eriadu system locations]]
+- [[Category - Ghorman system locations|Category:Ghorman system locations]]
+- [[Category - Polith system locations|Category:Polith system locations]]
+- [[Category - Sluis system locations|Category:Sluis system locations]]
+- [[Category - Sullust system locations|Category:Sullust system locations]]
+- [[Category - Triton system locations|Category:Triton system locations]]
+- [[Category - Vandelhelm system locations|Category:Vandelhelm system locations]]
 - [[Clak'dor system - Legends|Clak'dor system/Legends]]
 - [[Corlaasi]]
 - [[Corlaasi system - Legends|Corlaasi system/Legends]]

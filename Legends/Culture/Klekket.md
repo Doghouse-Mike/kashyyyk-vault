@@ -1,8 +1,8 @@
 ---
 title: "Klekket"
 source: "https://starwars.fandom.com/wiki/Klekket"
-revision: 10896763
-archived: 2026-12-02
+revision: 15889098
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"
@@ -13,7 +13,7 @@ kind: "Culture"
 tags:
   - fandom/starwars
 ---
-A **klekket** was a period of two months among the [[Yuuzhan Vong]].
+A **klekket** was a period of two [[Standard month|months]] among the [[Yuuzhan Vong]].[^bp-1]
 
 ## Behind the scenes
 
@@ -25,6 +25,10 @@ The period of time between the [[Battle of Yuuzhan'tar]] and [[Zonama Sekot - Le
 - *[[The New Jedi Order - Destiny's Way|The New Jedi Order: Destiny's Way]]*
 - *[[The New Jedi Order - Force Heretic I - Remnant|The New Jedi Order: Force Heretic I: Remnant]]*
 - *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]*
+
+## Notes and references
+
+[^bp-1]: *[[The New Jedi Order - Balance Point|The New Jedi Order: Balance Point]]*
 
 In other languages
 

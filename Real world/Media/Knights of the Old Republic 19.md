@@ -5,8 +5,8 @@ aliases:
   - "Knights of the Old Republic 19: Daze of Hate, Part 1"
   - "Star Wars: Knights of the Old Republic 19: Daze of Hate, Part 1"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_19"
-revision: 14826190
-archived: 2026-12-02
+revision: 15893559
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -132,13 +132,13 @@ Miscellanea
 
 [^Issue-1]: ***Knights of the Old Republic* 19**
 [^DH-2]: [Star Wars: Knights of the Old Republic #19](https://www.darkhorse.com/Comics/13-477/Star-Wars-Knights-of-the-Old-Republic-19) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629064401/https://www.darkhorse.com/Comics/13-477/Star-Wars-Knights-of-the-Old-Republic-19))
-[^Date-3]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
+[^Date-3]: [*Star Wars: Knights of the Old Republic #9*](https://www.farawaypress.com/comics/swknights/swkotor09.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921050517/https://www.farawaypress.com/comics/swknights/swkotor09.html))
 
 ## External links
 
 - [Star Wars: Knights of the Old Republic #19](https://www.darkhorse.com/Comics/13-477/Star-Wars-Knights-of-the-Old-Republic-19) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629064401/https://www.darkhorse.com/Comics/13-477/Star-Wars-Knights-of-the-Old-Republic-19))
 - [Star Wars: Knights of the Old Republic (2006) #19](https://www.marvel.com/comics/issue/54338/star_wars_knights_of_the_old_republic_2006_19) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20201021222336/https://www.marvel.com/comics/issue/54338/star_wars_knights_of_the_old_republic_2006_19))
-- [*Star Wars: Knights of the Old Republic #19*](https://www.farawaypress.com/comics/swknights/swkotor19.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20180330094645/https://www.farawaypress.com/comics/swknights/swkotor19.html))
+- [*Star Wars: Knights of the Old Republic #19*](https://www.farawaypress.com/comics/swknights/swkotor19.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20180330094645/https://www.farawaypress.com/comics/swknights/swkotor19.html))
 
 In other languages
 

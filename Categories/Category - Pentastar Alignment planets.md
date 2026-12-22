@@ -1,11 +1,22 @@
 ---
 title: "Category:Pentastar Alignment planets"
+aliases:
+  - "Category:Pentastar Alignment planets"
+source: "https://starwars.fandom.com/wiki/Category:Pentastar_Alignment_planets"
+revision: 15626481
+archived: 2026-12-22
+categories:
+  - "[[Category - Pentastar Alignment astronomical objects]]"
+  - "[[Category - Planets by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet - Legends|planets]] affiliated with the [[Pentastar Alignment]].
 
-# Pentastar Alignment planets
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_del_Alineamiento_Pentaestelar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

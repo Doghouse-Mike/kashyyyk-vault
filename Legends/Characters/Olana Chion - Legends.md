@@ -6,8 +6,8 @@ aliases:
   - "O-Lana"
   - "Olana"
 source: "https://starwars.fandom.com/wiki/Olana_Chion/Legends"
-revision: 15872390
-archived: 2026-12-02
+revision: 15897316
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -158,6 +158,7 @@ Tapley's original draft of Chion's Databank entry had her sent off on a mission 
 
 ## Sources
 
+- [[Homing Beacon (newsletter)|Homing Beacon]] [#91 - Day in a Set Diary](http://www.starwars.com/episode-iii/bts/production/beacon91.html) on [[StarWars.com]] (content now obsolete; [backup link](https://web.archive.org/web/20060323042648/http://www.starwars.com/episode-iii/bts/production/beacon91.html)) (Indirect mention only) ([[Retroactive continuity|Retcon]])
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (Picture only) ([[Retroactive continuity|Retcon]])
 - [What's the Story, Round 4](https://web.archive.org/web/20080517172449/https://www.starwars.com/databank/updates/news20060203.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20060203.html) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)

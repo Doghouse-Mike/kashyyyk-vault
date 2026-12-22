@@ -1,15 +1,31 @@
 ---
 title: "Category:Blaster weaponry"
+aliases:
+  - "Category:Blaster weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Blaster_weaponry"
+revision: 12352107
+archived: 2026-12-21
+categories:
+  - "[[Category - Energy weaponry by technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Blaster weapons.
 
-# Blaster weaponry
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Blasterwaffen)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Blaster)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%9A%E1%83%90%E1%83%A1%E1%83%A2%E1%83%94%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%90)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Grafika:Blastery)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Armas_de_blaster)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Kuvat_s%C3%A4deaseista)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Blaster_silahlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (98)
+## Pages in this category (108)
 
 - [[500 riot gun]]
 - [[515 blaster]]
@@ -28,6 +44,16 @@ tags:
 - [[Blastsword]]
 - [[Boonta Blaster]]
 - [[BT25 blaster]]
+- [[Category - AAP blaster box models|Category:AAP blaster box models]]
+- [[Category - Blaster cannons|Category:Blaster cannons]]
+- [[Category - Blaster carbines|Category:Blaster carbines]]
+- [[Category - Blaster pistols|Category:Blaster pistols]]
+- [[Category - Blaster rifles|Category:Blaster rifles]]
+- [[Category - Blaster shotguns|Category:Blaster shotguns]]
+- [[Category - Laser weaponry|Category:Laser weaponry]]
+- [[Category - Pulse-wave weaponry|Category:Pulse-wave weaponry]]
+- [[Category - Repeating blasters|Category:Repeating blasters]]
+- [[Category - Rotary blasters|Category:Rotary blasters]]
 - [[Charged-particle blaster]]
 - [[CM-O - 93|CM-O/93]]
 - [[Comlink wrist blaster]]

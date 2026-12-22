@@ -1,15 +1,30 @@
 ---
 title: "Category:Starship classes of the New Republic"
+aliases:
+  - "Category:Starship classes of the New Republic"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes_of_the_New_Republic"
+revision: 15452769
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic]]"
+  - "[[Category - Starship classes by affiliation]]"
+  - "[[Category - Vehicle classes of the New Republic]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For ship classes of the [[New Republic]].
 
-# Starship classes of the New Republic
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Raumschiffsklassen_der_Neuen_Republik)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeni_Cumhuriyet_y%C4%B1ld%C4%B1z_gemisi_s%C4%B1n%C4%B1flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (127)
+## Pages in this category (128)
 
 - [[A-9 Vigilance interceptor]]
 - [[A - SF-01 B-wing starfighter|A/SF-01 B-wing starfighter]]
@@ -32,6 +47,7 @@ tags:
 - [[BTL-S8 K-wing assault starfighter]]
 - [[Bulwark Mark III]]
 - [[Carrack-class light cruiser]]
+- [[Category - New Class starship classes|Category:New Class starship classes]]
 - [[CC-7700 - E interdiction cruiser|CC-7700/E interdiction cruiser]]
 - [[CR-225T]]
 - [[CR90 corvette]]

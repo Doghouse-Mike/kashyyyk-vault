@@ -1,13 +1,13 @@
 ---
 title: "Elite Pyke guard"
 source: "https://starwars.fandom.com/wiki/Elite_Pyke_guard"
-revision: 15533873
-archived: 2026-12-02
+revision: 15888880
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Guards]]"
   - "[[Category - Military units]]"
-  - "[[Category - Pyke Syndicate members]]"
+  - "[[Category - Pyke Syndicate]]"
 affiliation:
   - "[[Pyke Syndicate]]"
 continuity: "Canon"

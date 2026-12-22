@@ -5,8 +5,8 @@ aliases:
   - "Adegan system"
   - "Ossus system/Legends"
 source: "https://starwars.fandom.com/wiki/Adega_system/Legends"
-revision: 15793219
-archived: 2026-12-02
+revision: 15888783
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Binary star systems]]"
@@ -21,6 +21,7 @@ region:
   - "[[The Slice - Legends]]"
 sector:
   - "[[Auril sector - Legends]]"
+  - "[[Auril systems]]"
 grid_square: "R-6"
 suns:
   - "[[Adega Prime]]"
@@ -46,14 +47,14 @@ tags:
 > |---|---|
 > | **Astrographical information** | |
 > | Region | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^TEA-1]<br>• [[The Slice - Legends\|The Slice]][^TEA-1] |
-> | Sector | [[Auril sector - Legends\|Auril sector]][^EAOC-2] |
+> | Sector | • [[Auril sector - Legends\|Auril sector]][^EAOC-2]<br>• [[Auril systems]][^CSWE-3] |
 > | Grid square | R-6[^TEA-1] |
 > | Suns | 2:<br>• [[Adega Prime]][^TEA-1]<br>• [[Adega Besh]][^TEA-1] |
 > | Orbiting bodies | 1. [[Kassa]][^TEA-1]<br>2. [[Tarassi]][^TEA-1]<br>• 1 moons[^TEA-1]<br>3. [[Ossus - Legends\|Ossus]][^TEA-1]<br>• [[Mim]]<br>• [[Nerit]]<br>4. [[Colsassa]][^TEA-1]<br>• 11 moons[^TEA-1]<br>5. [[Missarassa]][^TEA-1]<br>• 7 moons[^TEA-1] |
-> | Other objects | [[Adega]][^SWR-3] |
+> | Other objects | [[Adega]][^SWR-4] |
 > | **Societal information** | |
-> | Major exports | [[Adegan crystal - Legends\|Adegan crystals]][^DE-endnotes-4] |
-> | Affiliation | • [[Xim's empire]][^TEA-1]<br>• [[Galactic Republic - Legends\|Galactic Republic]][^TEA-1]<br>• [[Jedi Order - Legends\|Jedi Order]][^DE5-5]<br>• [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^TEA-1] |
+> | Major exports | [[Adegan crystal - Legends\|Adegan crystals]][^DE-endnotes-5] |
+> | Affiliation | • [[Xim's empire]][^TEA-1]<br>• [[Galactic Republic - Legends\|Galactic Republic]][^TEA-1]<br>• [[Jedi Order - Legends\|Jedi Order]][^DE5-6]<br>• [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^TEA-1] |
 
 > "*That's where Ossus is. Jedi get crystals from the Adega system to build their lightsabers... we have for hundreds of years.*"
 >
@@ -66,9 +67,9 @@ The **Adega system**, also known as the **Adegan system**, was one of the six re
 
 ## Behind the scenes
 
-The [[1998]] [[Star Wars video games|PC game]] [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]] includes a planet named [[Adega]] among the game's playable worlds, which it places in the [[Moddell sector - Legends|Moddell sector]] of the Outer Rim.[^SWR-3]
+The [[1998]] [[Star Wars video games|PC game]] [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]] includes a planet named [[Adega]] among the game's playable worlds, which it places in the [[Moddell sector - Legends|Moddell sector]] of the Outer Rim.[^SWR-4]
 
-*[[The Essential Atlas]]* in 2009 describes [[Adega]] as being a "world near Ossus," which would naturally seem to place it in the Adega system. However, despite this mention of Adega in the entry for Ilum, *The Essential Atlas* does not list it among the planets of the Adega system in the entry for Ossus.[^TEA-1] [[Jason Fry]], author of *The Essential Atlas*, confirmed the placement of Adega in the Adega system but was not able to provide an explanation for the discrepancy in the *Atlas*.[^Fry-7]
+*[[The Essential Atlas]]* in 2009 describes [[Adega]] as being a "world near Ossus," which would naturally seem to place it in the Adega system. However, despite this mention of Adega in the entry for Ilum, *The Essential Atlas* does not list it among the planets of the Adega system in the entry for Ossus.[^TEA-1] [[Jason Fry]], author of *The Essential Atlas*, confirmed the placement of Adega in the Adega system but was not able to provide an explanation for the discrepancy in the *Atlas*.[^Fry-8]
 
 ## Appearances
 
@@ -84,11 +85,12 @@ The [[1998]] [[Star Wars video games|PC game]] [[Star Wars - Rebellion (video ga
 
 [^TEA-1]: *[[The Essential Atlas]]*
 [^EAOC-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
-[^SWR-3]: [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]]
-[^DE-endnotes-4]: [[Dark Empire endnotes|*Dark Empire* endnotes]]
-[^DE5-5]: [[Dark Empire 5|*Dark Empire* 5]]
-[^TOR-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Old Wounds" on Odessen
-[^Fry-7]: Email from [[Jason Fry]] on [[September 17]], [[2025]] — Used with permission
+[^CSWE-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 11 ("Adega system")
+[^SWR-4]: [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]]
+[^DE-endnotes-5]: [[Dark Empire endnotes|*Dark Empire* endnotes]]
+[^DE5-6]: [[Dark Empire 5|*Dark Empire* 5]]
+[^TOR-7]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Old Wounds" on Odessen
+[^Fry-8]: Email from [[Jason Fry]] on [[September 17]], [[2025]] — Used with permission
 
 In other languages
 
@@ -97,4 +99,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Uk%C5%82ad_Adega)
 
 - Related categories:
-- Adega system locations
+- [[Category - Adega system locations|Adega system locations]]

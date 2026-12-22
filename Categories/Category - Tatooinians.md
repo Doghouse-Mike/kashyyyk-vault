@@ -1,15 +1,31 @@
 ---
 title: "Category:Tatooinians"
+aliases:
+  - "Category:Tatooinians"
+source: "https://starwars.fandom.com/wiki/Category:Tatooinians"
+revision: 15568287
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Tatooine]]"
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+People and beings from, or living on, [[Tatooine - Legends|Tatooine]].
 
-# Tatooinians
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Tatooi%C5%88an%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Tatooiner)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Tatooinianos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%90%E1%83%A2%E1%83%A3%E1%83%98%E1%83%9C%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%BF%E3%83%88%E3%82%A5%E3%82%A4%E3%83%BC%E3%83%8B%E3%82%A2%E3%83%B3)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Tatooineliler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (967)
+## Pages in this category (971)
 
 - [[2X-3KPR]]
 - [[A'Deen]]
@@ -141,6 +157,9 @@ tags:
 - [[Cana (Tatooine)]]
 - [[Captain of the Nikto Guard]]
 - [[Cassa Veila]]
+- [[Category - B'omarr Monks|Category:B'omarr Monks]]
+- [[Category - Jawas|Category:Jawas]]
+- [[Category - Tusken Raiders|Category:Tusken Raiders]]
 - [[Celia]]
 - [[Centa Sonhan]]
 - [[Chachi De Maal]]
@@ -844,6 +863,7 @@ tags:
 - [[Ulek Talstin]]
 - [[Una Gitori]]
 - [[Unidentified Acme Droid Service salesman]]
+- [[Unidentified Anx attendant]]
 - [[Unidentified clerk]]
 - [[Unidentified commoner (Anchorhead)]]
 - [[Unidentified cooking instructor]]

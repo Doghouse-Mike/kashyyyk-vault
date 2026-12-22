@@ -4,8 +4,8 @@ aliases:
   - "Terr Taneel/Legends"
   - "Terr Teneel"
 source: "https://starwars.fandom.com/wiki/Terr_Taneel/Legends"
-revision: 15880715
-archived: 2026-12-03
+revision: 15898900
+archived: 2026-12-21
 categories:
   - "[[Category - Delegation of 2000]]"
   - "[[Category - Females]]"
@@ -51,7 +51,7 @@ tags:
 > ―Padmé Amidala and Terr Taneel, on Chancellor Palpatine
 >
 
-**Terr Taneel** was a [[Human - Legends|Human]] [[Gender - Legends|female]] [[Senator - Legends|Senator]] from the [[Ancient Houses|Ancient House]] of [[House Taneel]], who represented the [[Senex sector - Legends|Senex sector]] in the [[Galactic Senate - Legends|Galactic Senate]]. Considered progressive despite her home [[Sector - Legends|sector's]] outdated culture, she was part of the [[Loyalist Committee - Legends|Loyalist Committee]] during the latter stages of the [[Clone Wars - Legends|Clone Wars]]. With the Committee, she attended a meeting with [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] where other [[Loyalist - Legends|Loyalist]] senators attempted to extract concessions and exhalation of Palpatine's executive power.
+**Terr Taneel** was a [[Human - Legends|Human]] [[Gender - Legends|female]] [[Senator - Legends|Senator]] from the [[Ancient Houses|Ancient House]] of [[House Taneel]], who represented the [[Senex sector - Legends|Senex sector]] in the [[Galactic Senate - Legends|Galactic Senate]]. Considered progressive despite her home [[Sector - Legends|sector's]] outdated culture, she was part of the [[Loyalist Committee - Legends|Loyalist Committee]] during the latter stages of the [[Clone Wars - Legends|Clone Wars]]. With the Committee, she attended a meeting with [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] where other [[Loyalist - Legends|Loyalist]] senators attempted to extract concessions and an exhalation of Palpatine's executive power.
 
 After the [[Battle of Coruscant - Legends|Battle of Coruscant]] in [[19 BBY - Legends|19 BBY]], Taneel welcomed Palpatine back to [[Coruscant - Legends|Coruscant's]] surface after his brief stint [[Prison - Legends|imprisoned]] by the [[Confederacy of Independent Systems - Legends|Separatists]]. However, his continued executive abuses led Taneel to join the [[Delegation of 2000]], where she worked closely with like-minded senators such as [[Bail Prestor Organa - Legends|Bail Organa]] and [[Mon Mothma - Legends|Mon Mothma]] to oppose Palpatine in secret meetings. These meetings would later form the basis of the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] which opposed Palpatine outwardly after he [[Declaration of a New Order|reformed]] the [[Galactic Republic - Legends|Galactic Republic]] into the [[Galactic Empire - Legends|Galactic Empire]].
 
@@ -59,7 +59,7 @@ After the [[Battle of Coruscant - Legends|Battle of Coruscant]] in [[19 BBY - Le
 
 ### Representative of the Senex sector
 
-Taneel was a member of the powerful [[House Taneel]],[^TEA-3] hailing from [[Neelanon - Legends|Neelanon]],[^DB-1] her house's homeworld. Her house was considered one of the [[Senex-Juvex - Legends|Senex-Juvex]]'s most progressive [[Elder Houses]], often tasked with negotiations with outsiders.[^TEA-3] As such, Taneel served as the [[Senex sector - Legends|Senex sector]]'s [[Senator - Legends|Senator]] in the [[Galactic Senate - Legends|Galactic Senate]], and was touted for being remarkably progressive despite the rest of her [[Sector - Legends|sector]] being perceived as culturally outdated.[^DB-1]
+Taneel was a member of the powerful [[House Taneel]],[^TEA-3] hailing from [[Neelanon - Legends|Neelanon]],[^DB-1] her house's homeworld. Her house was considered one of the [[Senex-Juvex - Legends|Senex-Juvex]]'s most progressive [[Elder Houses]], often tasked with negotiations with outsiders.[^TEA-3] As such, Taneel served as the [[Senex sector - Legends|Senex sector's]] [[Senator - Legends|Senator]] in the [[Galactic Senate - Legends|Galactic Senate]], and was touted as being remarkably progressive despite the rest of her [[Sector - Legends|sector]] being perceived as culturally outdated.[^DB-1]
 
 Towards the end of the [[Clone Wars - Legends|Clone Wars]], she served on the [[Loyalist Committee - Legends|Loyalist Committee]], organized by [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] to provide guidance concerning the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]].[^Who-s-Who-6] By [[19 BBY - Legends|19 BBY]],[^LoE-date-7] around the time of Taneel's appointment the Committee, it consisted primarily of Senators who opposed the Chancellor's methods of waging the war as well as the Senate's continuing compliance with his wishes.[^LoE-4] Despite her position on that committee, Taneel was aware of Palpatine's [[Galactic Constitution - Legends|constitutional]] abuses, leading her to align herself with Senators such as [[Bail Prestor Organa - Legends|Bail Organa]] and [[Mon Mothma - Legends|Mon Mothma]].[^Who-s-Who-6]
 
@@ -74,7 +74,7 @@ Towards the end of the [[Clone Wars - Legends|Clone Wars]], she served on the [[
 > ―Bail Organa and Terr Taneel speak with Sate Pestage in an attempt to meet with the Chancellor[^LoE-4]
 >
 
-![Taneel was among the Senators to greet Palpatine upon his safe return to the Senate after the Battle of Coruscant.|250](https://static.wikia.nocookie.net/starwars/images/8/84/SenateGreetingParty.png/revision/latest/scale-to-width-down/800)
+![Taneel was among the Senators to greet Palpatine upon his safe return to the Senate after the Battle of Coruscant.|300](https://static.wikia.nocookie.net/starwars/images/8/84/SenateGreetingParty.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Taneel was among the Senators to greet Palpatine upon his safe return to the Senate after the Battle of Coruscant.
@@ -95,7 +95,7 @@ After the [[Battle of Coruscant - Legends|Battle of Coruscant]], Taneel was amon
 > ―Bail Organa and Mon Mothma, discussing senators to bring into their inner circle
 >
 
-![Taneel spoke to her suitor Són Halliikeenovich at the Galaxies Opera House.|200](https://static.wikia.nocookie.net/starwars/images/9/97/TaneelandHalliikeenovich.png/revision/latest/scale-to-width-down/800)
+![Taneel spoke to her suitor Són Halliikeenovich at the Galaxies Opera House.|250](https://static.wikia.nocookie.net/starwars/images/9/97/TaneelandHalliikeenovich.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Taneel spoke to her suitor Són Halliikeenovich at the Galaxies Opera House.
@@ -157,16 +157,19 @@ Senator Costume Concept (Amanda Lucas) by Iain McCaig[^Art-of-ROTS-19]
 
 ## Sources
 
+- [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]]
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First pictured)
 - *[[The Making of Star Wars Revenge of the Sith]]*
 - [Unrest in the Senate](https://web.archive.org/web/20080419055744/https://www.starwars.com/databank/updates/news20050511.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20050511.html) is defunct)
 - [Episode III Easter Egg Hunt](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) is defunct)
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
+- [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
+- [*Sith* Snapshots: The Politics of Standing](https://web.archive.org/web/20080213003210/https://www.starwars.com/episode-iii/explore/sithsnap/2006/04/sithsnap20060405.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2006/04/sithsnap20060405.html) is defunct)
 - *[[Star Wars - The Saga Collection|Star Wars: The Saga Collection]]* (Pack: [Lucas Collector's Set](https://www.rebelscum.com/TSClucascollectorset.asp))  ([backup link](https://web.archive.org/web/20190926190418/https://www.rebelscum.com/TSClucascollectorset.asp))
 - [[2006 Topps Star Wars Evolution - Update Edition|2006 Topps *Star Wars* Evolution: Update Edition]] Card: [#68 - Terr Taneel](https://www.tcdb.com/ViewCard.cfm/sid/75303/cid/5906357/2006-Topps-Star-Wars-Evolution-Update-Edition-68-Terr-Taneel)  ([backup link](https://web.archive.org/web/20261011001135/https://www.tcdb.com/ViewCard.cfm/sid/75303/cid/5906357/2006-Topps-Star-Wars-Evolution-Update-Edition-68-Terr-Taneel))
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*

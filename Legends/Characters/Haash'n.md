@@ -4,8 +4,8 @@ aliases:
   - "Haashn"
   - "Major Haash'n"
 source: "https://starwars.fandom.com/wiki/Haash'n"
-revision: 15647115
-archived: 2026-12-02
+revision: 15890059
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Fleet officers]]"
   - "[[Category - Engineers]]"
@@ -95,7 +95,7 @@ Haash'n was first identified on a card in the *[[Death Star II Limited]]* expans
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Death Star II Limited]]* Card: [Major Haash'n](https://res.starwarsccg.org/cardlists/images/starwars/DeathStarII-Light/large/majorhaashn.gif) ([backup link](https://web.archive.org/web/20220801180913/https://res.starwarsccg.org/cardlists/images/starwars/DeathStarII-Light/large/majorhaashn.gif)) (First identified as Haash'n)
 - *[[Star Wars - Power of the Jedi|Star Wars: Power of the Jedi]]* (Pack: [Mon Calamari Officer](https://www.rebelscum.com/potjmoncalamari.asp))  ([backup link](https://web.archive.org/web/20190805140532/https://www.rebelscum.com/potjmoncalamari.asp)) (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] (Picture only)
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Welcome On Board|Welcome On Board: General Crix Madine]] (Picture only)
 - *[[Star Wars - Battles for the Galaxy|Star Wars: Battles for the Galaxy]]* (Picture only)
 - *[[The Making of Return of the Jedi]]* (Picture only)
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Hatawa sector locations"
+aliases:
+  - "Category:Hatawa sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Hatawa_sector_locations"
+revision: 14904726
+archived: 2026-12-21
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hatawa sector locations
+Locations in the [[Hatawa sector - Legends|Hatawa sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

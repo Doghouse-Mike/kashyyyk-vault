@@ -3,8 +3,8 @@ title: "Ahsoka — Escape from Thrawn 1"
 aliases:
   - "Ahsoka - Escape from Thrawn 1"
 source: "https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_1"
-revision: 15874186
-archived: 2026-12-02
+revision: 15906147
+archived: 2026-12-21
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon media]]"

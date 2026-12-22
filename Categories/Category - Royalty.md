@@ -1,15 +1,27 @@
 ---
 title: "Category:Royalty"
+aliases:
+  - "Category:Royalty"
+source: "https://starwars.fandom.com/wiki/Category:Royalty"
+revision: 12276543
+archived: 2026-12-22
+categories:
+  - "[[Category - Nobility]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is a category for [[King - Legends|kings]], [[Queen - Legends|queens]], and various other members of royal families throughout [[The galaxy - Legends|the galaxy]].
 
-# Royalty
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Realeza)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%94%E1%83%A4%E1%83%9D_%E1%83%9D%E1%83%AF%E1%83%90%E1%83%AE%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%94%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Adel)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kraliyet)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (183)
+## Pages in this category (212)
 
 - [[Aereena]]
 - [[Afolonkin]]
@@ -29,6 +41,33 @@ tags:
 - [[Boogutt]]
 - [[Caiza Quill]]
 - [[Calvaria]]
+- [[Category - Beju-Tallah dynasty|Category:Beju-Tallah dynasty]]
+- [[Category - Caliphs|Category:Caliphs]]
+- [[Category - Contispex dynasty|Category:Contispex dynasty]]
+- [[Category - Doan Royal House|Category:Doan Royal House]]
+- [[Category - Drayen dynasty|Category:Drayen dynasty]]
+- [[Category - E'ronoh royal family|Category:E'ronoh royal family]]
+- [[Category - Eiram royal family|Category:Eiram royal family]]
+- [[Category - Fel family|Category:Fel family]]
+- [[Category - Firevale's royal family|Category:Firevale's royal family]]
+- [[Category - Galfridian family|Category:Galfridian family]]
+- [[Category - Geharran royal family|Category:Geharran royal family]]
+- [[Category - Hapan royals|Category:Hapan royals]]
+- [[Category - Hargeevan royal family|Category:Hargeevan royal family]]
+- [[Category - House Alde|Category:House Alde]]
+- [[Category - House of Kira|Category:House of Kira]]
+- [[Category - House of Organa|Category:House of Organa]]
+- [[Category - House of Solo|Category:House of Solo]]
+- [[Category - House Panteer|Category:House Panteer]]
+- [[Category - Hynestian royal family|Category:Hynestian royal family]]
+- [[Category - K'ntarr family|Category:K'ntarr family]]
+- [[Category - Keto family|Category:Keto family]]
+- [[Category - Kyber Royal Family|Category:Kyber Royal Family]]
+- [[Category - Lamont Dynasty of Daimar|Category:Lamont Dynasty of Daimar]]
+- [[Category - Monarchs|Category:Monarchs]]
+- [[Category - Priest-Princes|Category:Priest-Princes]]
+- [[Category - Royal family of Eiattu 6|Category:Royal family of Eiattu 6]]
+- [[Category - Shu-Torun royal family|Category:Shu-Torun royal family]]
 - [[Cessi]]
 - [[Chaia]]
 - [[Chirpa - Legends|Chirpa/Legends]]
@@ -160,6 +199,8 @@ tags:
 - [[Unidentified Dulok cub 1]]
 - [[Unidentified Dulok cub 2]]
 - [[Unidentified Dulok cub 3]]
+- [[Unidentified Hutt brother]]
+- [[Unidentified Hutt sister]]
 - [[Unidentified prince (Ceraxian's Comet)]]
 - [[Unidentified prince (RA-7 protocol droid)]]
 - [[Unidentified princess]]

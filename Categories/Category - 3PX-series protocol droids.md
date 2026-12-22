@@ -1,11 +1,18 @@
 ---
 title: "Category:3PX-series protocol droids"
+aliases:
+  - "Category:3PX-series protocol droids"
+source: "https://starwars.fandom.com/wiki/Category:3PX-series_protocol_droids"
+revision: 14127011
+archived: 2026-12-21
+categories:
+  - "[[Category - Cybot Galactica model protocol droids]]"
+  - "[[Category - Droids by model]]"
+  - "[[Category - Protocol droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 3PX-series protocol droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

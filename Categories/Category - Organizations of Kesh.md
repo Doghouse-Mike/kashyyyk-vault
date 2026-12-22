@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of Kesh"
+aliases:
+  - "Category:Organizations of Kesh"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Kesh"
+revision: 14943942
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Wild Space organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Kesh
+This category is for organizations of [[Kesh]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

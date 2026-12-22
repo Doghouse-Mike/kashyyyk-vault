@@ -5,8 +5,8 @@ aliases:
   - "Jabba the Hutt: The Art of the Deal"
   - "The Art of the Deal"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Jabba_the_Hutt:_The_Art_of_the_Deal"
-revision: 15866268
-archived: 2026-12-03
+revision: 15891192
+archived: 2026-12-21
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Dark Horse Comics trade paperbacks]]"
@@ -79,5 +79,5 @@ Advertisement.
 In other languages
 
 - [italiano](https://starwars.fandom.com/it/wiki/Jabba_the_Hutt:_The_Art_of_the_Deal)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%B0%E1%83%90%E1%83%A2%E1%83%98_%E1%83%AF%E1%83%90%E1%83%91%E1%83%90:_%E1%83%A8%E1%83%94%E1%83%97%E1%83%90%E1%83%9C%E1%83%AE%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9D%E1%83%95%E1%83%9C%E1%83%94%E1%83%91%E1%83%90)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%B0%E1%83%90%E1%83%A2%E1%83%98_%E1%83%AF%E1%83%90%E1%83%91%E1%83%90:_%E1%83%A8%E1%83%94%E1%83%97%E1%83%90%E1%83%9C%E1%83%AE%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9D%E1%83%95%E1%83%9C%E1%83%94%E1%83%91%E1%83%90)
 - [Türkçe](https://starwarsturkiye.com/wiki/Jabba_the_Hutt:_The_Art_of_the_Deal)

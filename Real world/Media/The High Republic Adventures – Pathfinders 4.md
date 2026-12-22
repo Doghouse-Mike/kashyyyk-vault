@@ -3,8 +3,8 @@ title: "The High Republic Adventures – Pathfinders 4"
 aliases:
   - "Pathfinders 4"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_4"
-revision: 15790991
-archived: 2026-12-03
+revision: 15886397
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -116,7 +116,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Asteroid]] - [[Clothing]]   - [[Goggles]]   - [[Robe]]     - [[Jedi apparel]]   - [[Sash]]     - [[Padawan sash]] - [[Cyborg]] - [[Death]] - [[Entry ramp]] - [[Eye]] - [[The Force]]   - [[Force power]]     - [[Disturbance in the Force]]     - [[Force sense]]     - [[Telekinesis]]   - [[Force-sensitive]] - [[High Republic crest]] - [[Language]]   - [[Galactic Basic Standard]]     - "[[May the Force be with you]]" - [[Laser]] - [[Lekku]] - [[Lightsaber combat]] - [[Limb]] - [[Listening post\|Listening station]] - [[Medical bay]] - [[Near-human (2)\|Near-human]] - [[Realspace]] - [[Red sigil]] - [[Star]] - [[Tattoo]] |
+| - [[Asteroid]] - [[Clothing]]   - [[Goggles]]   - [[Robe]]     - [[Jedi apparel]]   - [[Sash]]     - [[Padawan sash]] - [[Cyborg]] - [[Death]] - [[Entry ramp]] - [[Eye]] - [[The Force]]   - [[Force power]]     - [[Disturbance in the Force]]     - [[Force sense]]     - [[Telekinesis]]   - [[Force-sensitive]] - [[High Republic crest]] - [[Language]]   - [[Galactic Basic Standard]]     - "[[May the Force be with you]]"     - "[[Thank the Force]]" - [[Laser]] - [[Lekku]] - [[Lightsaber combat]] - [[Limb]] - [[Listening post\|Listening station]] - [[Medical bay]] - [[Near-human (2)\|Near-human]] - [[Realspace]] - [[Red sigil]] - [[Star]] - [[Tattoo]] |
 | --- |
 
 ## Sources

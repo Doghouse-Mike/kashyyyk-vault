@@ -1,9 +1,10 @@
 ---
 title: "Residential Area"
 source: "https://starwars.fandom.com/wiki/Residential_Area"
-revision: 15785361
-archived: 2026-12-03
+revision: 15895284
+archived: 2026-12-21
 categories:
+  - "[[Category - Estates]]"
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Vehrdampat locations]]"
 continuity: "Non-canon"
@@ -12,6 +13,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|location] Residential Area
+> ![Residential Area|250](https://static.wikia.nocookie.net/starwars/images/f/fd/Residential_Area.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **General information** | |
@@ -21,7 +24,7 @@ The **Residential Area** was a location which was found in the [[City - Legends|
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

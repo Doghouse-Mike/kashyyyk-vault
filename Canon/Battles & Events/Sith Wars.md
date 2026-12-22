@@ -3,8 +3,8 @@ title: "Sith Wars"
 aliases:
   - "Sith wars"
 source: "https://starwars.fandom.com/wiki/Sith_Wars"
-revision: 15881221
-archived: 2026-12-03
+revision: 15899079
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Conflicts during the Old Republic-era]]"
@@ -29,7 +29,7 @@ tags:
 > ―"[[Jixtus]]"
 >
 
-The **Sith Wars** (c. [[5000 BBY]]–[[1032 BBY]])[^Timelines-2] were a series of conflicts that were fought between the [[Jedi Order]] and the [[Sith]] that were fought for control of [[The galaxy|the galaxy]].[^Complete-Vehicles-16]
+The **Sith Wars** (c. [[5000 BBY]]–[[1032 BBY]])[^Timelines-2] were a series of conflicts fought between the [[Jedi Order]] and the [[Sith]] for control of [[The galaxy|the galaxy]].[^Complete-Vehicles-16]
 
 ## History
 
@@ -116,3 +116,7 @@ In [[Star Wars Legends|*Star Wars* Legends]], the [[Sith Wars - Legends|Sith War
 In other languages
 
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%98%E1%83%97%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+
+- Related categories:
+- [[Category - Battles of the Sith Wars|Battles of the Sith Wars]]
+- [[Category - Conflicts of the Sith Wars|Conflicts of the Sith Wars]]

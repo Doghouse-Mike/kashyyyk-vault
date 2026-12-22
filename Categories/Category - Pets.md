@@ -1,15 +1,27 @@
 ---
 title: "Category:Pets"
+aliases:
+  - "Category:Pets"
+  - "Pet"
+source: "https://starwars.fandom.com/wiki/Category:Pets"
+revision: 12628900
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual creatures]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individual creatures that have been domesticated as pets. For particular [[Species|species]], use [[Category - Domesticated creatures|Category:Domesticated creatures]].
 
-# Pets
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%98%E1%83%9C%E1%83%90%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AA%E1%83%AE%E1%83%9D%E1%83%95%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Evcil_hayvanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (54)
+## Pages in this category (56)
 
 - [[Ahsoka Tano's howler]]
 - [[Aleema Keto's pet]]
@@ -19,6 +31,7 @@ tags:
 - [[Boba Fett's bantha]]
 - [[Boba's rancor]]
 - [[Borvo's rancor]]
+- [[Category - Named pets|Category:Named pets]]
 - [[Charal's stallion]]
 - [[Chirpa's iguana]]
 - [[Chirpa's iguana - Legends|Chirpa's iguana/Legends]]
@@ -57,6 +70,7 @@ tags:
 - [[Takara's rancor]]
 - [[Trotter]]
 - [[Unidentified frill-backed bipedal pet]]
+- [[Unidentified kath hound]]
 - [[Unidentified lava meerkat]]
 - [[Unidentified massiff]]
 - [[Unidentified scyk]]

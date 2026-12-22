@@ -1,11 +1,18 @@
 ---
 title: "Category:Plants of Batuu"
+aliases:
+  - "Category:Plants of Batuu"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Batuu"
+revision: 14978011
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Outer Rim Territories]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Batuu
+This category is for [[Plant|plants]] of [[Batuu]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Apparel of the Alliance to Restore the Republic"
+aliases:
+  - "Category:Apparel of the Alliance to Restore the Republic"
+source: "https://starwars.fandom.com/wiki/Category:Apparel_of_the_Alliance_to_Restore_the_Republic"
+revision: 15289670
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Apparel of the Alliance to Restore the Republic
+[[Clothing]] and [[Armor]] worn by members of the [[Alliance to Restore the Republic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

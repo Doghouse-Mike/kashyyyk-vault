@@ -1,8 +1,8 @@
 ---
 title: "Fancy Man"
 source: "https://starwars.fandom.com/wiki/Fancy_Man"
-revision: 15741827
-archived: 2026-12-02
+revision: 15889315
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -98,14 +98,14 @@ Miscellanea
 
 ## Notes and references
 
-[^Tweet-1]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686377021658841088)): "Band on the run. #FromaCertainPOVReturns" ([backup link](https://archive.ph/vEojV)) ‡
-[^Release-date-2]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1656314638089306114)): "UPDATE: #FromACertainPointOfView: #ReturnOfTheJedi is coming out a bit earlier and will now hit shelves on August 29. Preorder your copy here: [https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/](https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/)" (**[backup link](https://web.archive.org/web/20230510152918/https://twitter.com/DelReyStarWars/status/1656314638089306114)**)
+[^Tweet-1]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686377021658841088)): "Band on the run. #FromaCertainPOVReturns" ([backup link](https://megalodon.jp/2026-1129-2157-27/https://x.com:443/StarWarsByRHW/status/1686377021658841088))
+[^Release-date-2]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1656314638089306114)): "UPDATE: #FromACertainPointOfView: #ReturnOfTheJedi is coming out a bit earlier and will now hit shelves on August 29. Preorder your copy here: [https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/](https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/)" ([backup link](https://web.archive.org/web/20230510152918/https://twitter.com/DelReyStarWars/status/1656314638089306114))
 [^Date-3]: The main events of "Fancy Man" take place during the [[Rescue of Han Solo]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[4 ABY]].
 [^FACPOV-4]: *[[From a Certain Point of View - Return of the Jedi|From a Certain Point of View: Return of the Jedi]]*
 
 ## External links
 
-- [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686377021658841088)): "Band on the run. #FromaCertainPOVReturns" ([backup link](https://archive.ph/vEojV)) ‡
+- [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686377021658841088)): "Band on the run. #FromaCertainPOVReturns" ([backup link](https://megalodon.jp/2026-1129-2157-27/https://x.com:443/StarWarsByRHW/status/1686377021658841088))
 
 In other languages
 

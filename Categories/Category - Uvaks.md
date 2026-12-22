@@ -1,11 +1,18 @@
 ---
 title: "Category:Uvaks"
+aliases:
+  - "Category:Uvaks"
+source: "https://starwars.fandom.com/wiki/Category:Uvaks"
+revision: 5020251
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual creatures by species]]"
+  - "[[Category - Keshiri religion]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Uvaks
+This category is for [[Uvak|Uvaks]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

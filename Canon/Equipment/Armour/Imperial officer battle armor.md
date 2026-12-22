@@ -1,8 +1,8 @@
 ---
 title: "Imperial officer battle armor"
 source: "https://starwars.fandom.com/wiki/Imperial_officer_battle_armor"
-revision: 15813473
-archived: 2026-12-02
+revision: 15899965
+archived: 2026-12-21
 categories:
   - "[[Category - Apparel of the Galactic Empire]]"
   - "[[Category - Armor]]"
@@ -54,12 +54,14 @@ Over his standard Imperial uniform, Veers wore the same [vacuum-formed](https://
 
 - *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[A Perilous Rescue]]"
 - *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]* ([DLC](https://en.wikipedia.org/wiki/Downloadable_content))
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Best Empire Day Ever!]]" — [[LEGO Star Wars 143|*LEGO Star Wars* 143]]
 
 ## Sources
 
 - ["Friends and Enemies" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/friends-and-enemies-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422174157/https://www.starwars.com/series/clone-wars/friends-and-enemies-episode-guide))
-
-   [General Veers](https://web.archive.org/web/20131230204902/http://starwars.com/explore/encyclopedia/characters/general-veers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-veers) is defunct) (Picture only)
+- [General Veers](https://web.archive.org/web/20131230204902/http://starwars.com/explore/encyclopedia/characters/general-veers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-veers) is defunct) (Picture only)
 - *[[Star Wars Costumes - The Original Trilogy|Star Wars Costumes: The Original Trilogy]]*
 - [[Star Wars Helmet Collection 9|*Star Wars Helmet Collection*: AT-AT Pilot]] Helmets: AT-AT Pilot (Picture only)
 - ["Call to Action" Episode Guide | Star Wars Rebels](https://www.starwars.com/series/star-wars-rebels/call-to-action-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222144359/https://www.starwars.com/series/star-wars-rebels/call-to-action-episode-guide))

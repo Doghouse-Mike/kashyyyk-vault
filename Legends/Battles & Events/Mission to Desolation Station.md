@@ -1,8 +1,8 @@
 ---
 title: "Mission to Desolation Station"
 source: "https://starwars.fandom.com/wiki/Mission_to_Desolation_Station"
-revision: 15322693
-archived: 2026-12-02
+revision: 15891608
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in the Atrivis sector]]"
   - "[[Category - Battles of Operation Skyhook]]"
@@ -21,7 +21,7 @@ tags:
 > | Next | [[Infiltration of Geonosis Imperial base]] |
 > | Conflict | [[Galactic Civil War - Legends\|Galactic Civil War]] ([[Operation Skyhook]]) |
 > | Objective | • Free [[Wookiee - Legends\|wookiees]]<br>• Destroy [[Desolation Station - Legends\|Desolation Station]]<br>• Stop an [[Galactic Empire - Legends\|Imperial]] transport from leaving Desolation Station |
-> | Date | Between [[2 BBY - Legends\|2 BBY]] and [[0 BBY - Legends\|0 BBY]][^Date-1] |
+> | Date | Between [[1 BBY - Legends\|1 BBY]] and [[0 BBY - Legends\|0 BBY]][^Date-1] |
 > | Place | Desolation Station, and in orbit |
 > | Outcome | [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]] victory |
 
@@ -54,7 +54,7 @@ Meanwhile, X1 met up with the surviving commanding officer, mentioning that he h
 
 ## Notes and references
 
-[^Date-1]: *[[Star Wars Battlefront - Elite Squadron|Star Wars Battlefront: Elite Squadron]]* places this event at some point between the [[Corellian Treaty|formation]] of the [[Alliance to Restore the Republic|Rebel Alliance]] and the [[Battle of Yavin - Legends|destruction]] of the [[DS-1 Orbital Battle Station - Legends|first Death Star]], which the *[[The New Essential Chronology]]* dates respectively to [[2 BBY - Legends|2 BBY]] and [[0 BBY - Legends|0 BBY]].
+[^Date-1]: *[[Star Wars Battlefront - Elite Squadron|Star Wars Battlefront: Elite Squadron]]* places this event at some point before the [[Battle of Yavin - Legends|destruction]] of the [[DS-1 Orbital Battle Station - Legends|first Death Star]], and features [[X-wing starfighter - Legends|X-wings]], which the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] only acquired after the [[Battle of Fresia|raid]] on [[Fresia - Legends|Fresia]]. As *[[The Essential Guide to Warfare]]* dates these events to [[0 BBY - Legends|0 BBY]] and [[1 BBY - Legends|1 BBY]] respectively, the attack on Desolation Station must occur between 1 BBY and 0 BBY.
 [^Star-Wars-Battlefront-Elite-Squadron-2]: *[[Star Wars Battlefront - Elite Squadron|Star Wars Battlefront: Elite Squadron]]*
 
 | Galactic Civil War · ( · 2 BBY · – · 19 ABY · ) · Destruction of the · Death Star I · and the Yavin blockade ( · 0 BBY · – · 0 ABY · ) · Early Campaigns · : · 0 BBY · Operation Skyhook · ( · 1 · – · 0 BBY · ) · Star's End · · · Orron III · · · Cron Drift · · · Circarpous · First Corellia · · · Vergesso Asteroids · · · First Corulag · Second Death Star I · · · First Bothawui · · · Polis Massa · Sidral II · · · Repair dock · · · Omicron 1 · · · Defiance · Coruscant system · · · Kalla VII · · · Despayre · Destruction of Despayre · · · Horuz system · · · Danuta · Darkknell · · · First Ralltiir · · · Kattada · · · Toprawa · Independence · · · Desolation Station · Third Death Star I · · · Second Tatooine · Destruction of Alderaan · · · Fourth Death Star I · First Yavin 4 · · · Battle of Yavin · Yavin blockade · : · 0 ABY · Related topics and articles · Galactic Empire · · · Rebel Alliance · Darth Vader · · · Wilhuff Tarkin · · · Leia Organa · · · Obi-Wan Kenobi · Luke Skywalker · · · Han Solo · · · Chewbacca · · · Jan Dodonna · Alderaan · · · Death Star I · · · Tantive IV | | |

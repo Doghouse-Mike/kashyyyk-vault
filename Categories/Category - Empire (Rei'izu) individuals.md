@@ -1,11 +1,18 @@
 ---
 title: "Category:Empire (Rei'izu) individuals"
+aliases:
+  - "Category:Empire (Rei'izu) individuals"
+source: "https://starwars.fandom.com/wiki/Category:Empire_(Rei'izu)_individuals"
+revision: 15281537
+archived: 2026-12-21
+categories:
+  - "[[Category - Empire (Rei'izu)]]"
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Empire (Rei'izu) individuals
+This category is for individuals affiliated with the [[Empire (Rei'izu)]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

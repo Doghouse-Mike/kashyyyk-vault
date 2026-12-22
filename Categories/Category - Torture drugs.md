@@ -1,11 +1,18 @@
 ---
 title: "Category:Torture drugs"
+aliases:
+  - "Category:Torture drugs"
+source: "https://starwars.fandom.com/wiki/Category:Torture_drugs"
+revision: 4101217
+archived: 2026-12-22
+categories:
+  - "[[Category - Drugs and medicine]]"
+  - "[[Category - Torture]]"
+kind: "Medicine"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Torture drugs
+This category is for drugs used for torture or interrogation purposes.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

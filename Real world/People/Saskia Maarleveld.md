@@ -1,8 +1,8 @@
 ---
 title: "Saskia Maarleveld"
 source: "https://starwars.fandom.com/wiki/Saskia_Maarleveld"
-revision: 15737369
-archived: 2026-12-03
+revision: 15899278
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Avar Kriss]]"
   - "[[Category - Audiobook narrators]]"
@@ -44,6 +44,7 @@ tags:
 | 2023 | "[[Ending Protocol]]" | Narrator[^FaCPoV-Return-12] | Published in the *From a Certain Point of View: Return of the Jedi* audiobook |
 | [[2024]] | *[[The High Republic - Tempest Breaker\|The High Republic: Tempest Breaker]]* | Avar Kriss[^Tempest-Breaker-5] |  |
 | [[2026]] | [[Legacy (audiobook)\|*Legacy*]] | Narrator[^Legacy-13] |  |
+| [[2027]] | [[Princess of the Rebellion (audiobook)\|*Princess of the Rebellion*]] | Narrator[^Princess-of-the-Rebellion-14] |  |
 
 ## Sources
 
@@ -68,6 +69,7 @@ tags:
 [^Battle-of-Jedha-11]: *[[The High Republic - The Battle of Jedha|The High Republic: The Battle of Jedha]]*
 [^FaCPoV-Return-12]: [[From a Certain Point of View - Return of the Jedi (audiobook)|*From a Certain Point of View: Return of the Jedi* audiobook]]
 [^Legacy-13]: [[Legacy (audiobook)|*Legacy* audiobook]]
+[^Princess-of-the-Rebellion-14]: [[Princess of the Rebellion (audiobook)|*Princess of the Rebellion* audiobook]]
 
 ## External links
 

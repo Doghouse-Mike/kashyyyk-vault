@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 228 BBY"
+aliases:
+  - "Category:Battles in 228 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_228_BBY"
+revision: 13918735
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 228 BBY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 228 BBY
+Battles in 228 BBY.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Guire Sleazebaggano"
 source: "https://starwars.fandom.com/wiki/Guire_Sleazebaggano"
-revision: 15769145
-archived: 2026-12-02
+revision: 15896950
+archived: 2026-12-21
 categories:
   - "[[Category - Agents]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -19,7 +19,7 @@ tags:
 > ―Guire Sleazebaggano
 >
 
-**Guire Sleazebaggano** was,[^HNN-1] during [[22 BBY - Legends|22 BBY]],[^Date-2] the [[Agent - Legends|agent]] of [[Hi-lo ball|hi-lo ball]] player [[Garcy Flugg]]. That [[Standard year - Legends|year]], after Flugg missed fifteen matches in two [[Standard year - Legends|years]] due to chronic [[Limb - Legends|elbow]] injuries, the athlete made the decision to replace his injured [[Limb - Legends|arm]] with a [[Cybernetics - Legends|mechanical]] one. Sleazebaggano made the matter known the [[Standard day - Legends|day]] before Flugg's operation, predicted that he would be pack at his team's practices within five to six days, and stated his original arm would likely be donated to the [[Hi-lo hall of fame|hi-lo hall of fame]]. The agent's statement was relayed by an edition of [[HoloNet News CoCo District Edition]], reporting out of[^HNN-1] the [[Capital - Legends|capital]] [[City - Legends|city]][^TEGtPaM-3] [[Ariana]][^HNN-1] on the [[Planet - Legends|planet]] [[Garos IV]].[^TEGtPaM-3]
+**Guire Sleazebaggano** was,[^HNN-1] during [[22 BBY - Legends|22 BBY]],[^Date-2] the agent of [[Hi-lo ball|hi-lo ball]] player [[Garcy Flugg]]. That [[Standard year - Legends|year]], after Flugg missed fifteen matches in two [[Standard year - Legends|years]] due to chronic [[Limb - Legends|elbow]] injuries, the athlete made the decision to replace his injured [[Limb - Legends|arm]] with a [[Cybernetics - Legends|mechanical]] one. Sleazebaggano made the matter known the [[Standard day - Legends|day]] before Flugg's operation, predicted that he would be pack at his team's practices within five to six days, and stated his original arm would likely be donated to the [[Hi-lo hall of fame|hi-lo hall of fame]]. The agent's statement was relayed by an edition of [[HoloNet News CoCo District Edition]], reporting out of[^HNN-1] the [[Capital - Legends|capital]] [[City - Legends|city]][^TEGtPaM-3] [[Ariana]][^HNN-1] on the [[Planet - Legends|planet]] [[Garos IV]].[^TEGtPaM-3]
 
 ## Behind the scenes
 

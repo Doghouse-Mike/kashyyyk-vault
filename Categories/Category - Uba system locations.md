@@ -1,11 +1,17 @@
 ---
 title: "Category:Uba system locations"
+aliases:
+  - "Category:Uba system locations"
+source: "https://starwars.fandom.com/wiki/Category:Uba_system_locations"
+revision: 15120407
+archived: 2026-12-22
+categories:
+  - "[[Category - Barsa sector locations]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Uba system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

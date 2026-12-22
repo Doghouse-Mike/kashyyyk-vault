@@ -1,11 +1,18 @@
 ---
 title: "Category:Nam Chorios locations"
+aliases:
+  - "Category:Nam Chorios locations"
+source: "https://starwars.fandom.com/wiki/Category:Nam_Chorios_locations"
+revision: 15141727
+archived: 2026-12-22
+categories:
+  - "[[Category - Chorios system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nam Chorios locations
+Locations on the planet [[Nam Chorios - Legends|Nam Chorios]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

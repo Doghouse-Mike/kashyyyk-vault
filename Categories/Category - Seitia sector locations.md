@@ -1,15 +1,22 @@
 ---
 title: "Category:Seitia sector locations"
+aliases:
+  - "Category:Seitia sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Seitia_sector_locations"
+revision: 14908605
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Seitia sector locations
+Locations in the [[Seitia sector - Legends|Seitia sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (41)
+## Pages in this category (42)
 
 - [[Barkhesh]]
 - [[Barkhesh system]]
@@ -20,6 +27,7 @@ tags:
 - [[Bendii system - Legends|Bendii system/Legends]]
 - [[Calior]]
 - [[Calior system]]
+- [[Category - Sil'Lume system locations|Category:Sil'Lume system locations]]
 - [[Crothy]]
 - [[Crothy system]]
 - [[Doxxen system]]

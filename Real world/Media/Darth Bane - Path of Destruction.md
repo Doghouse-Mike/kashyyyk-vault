@@ -12,8 +12,8 @@ aliases:
   - "Star Wars: Darth Bane: Path of Destruction: A Novel of the Old Republic"
   - "Star Wars: Path of Destruction"
 source: "https://starwars.fandom.com/wiki/Darth_Bane:_Path_of_Destruction"
-revision: 15826666
-archived: 2026-12-02
+revision: 15904935
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -231,7 +231,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Battleship - Legends\|Battleship]]   - [[Corsair battleship]]     - [[Fury (corsair battleship)\|*Fury*]]     - [[Rage (corsair battleship)\|*Rage*]] - [[Cruiser - Legends\|Cruiser]]   - [[Dreadnaught cruiser]]   - [[Hammerhead-class cruiser\|*Hammerhead*-class cruiser]]   - [[T-class long-range personal cruiser - Legends\|*T*-class long-range personal cruiser]]     - *[[Valcyn - Legends\|Valcyn]]* - [[Destroyer - Legends\|Destroyer]]   - [[Sith Destroyer]]     - [[Nightfall (Sith Destroyer)\|*Nightfall*]] - [[Flier]]   - [[Darth Bane's flier]]   - [[Githany's flier]]   - [[Kopecz's flier]]   - [[Skere Kaan's flier]] - [[Freighter - Legends\|Freighter]] | - [[Gunship - Legends\|Gunship]]   - *[[Fairwind]]* - [[Land crawler]] - [[Landspeeder - Legends\|Land cruiser]] - [[Starfighter - Legends\|Starfighter]]   - [[Aurek-class tactical strikefighter\|*Aurek*-class tactical strikefighter]]   - [[Buzzard (starfighter)\|Buzzard]]   - [[Interceptor - Legends\|Interceptor]] - [[Swoop - Legends\|Swoop]] - [[Transport - Legends\|Transport]]   - [[Transport - Legends\|Transport]]   - [[Interloper]] |
+| - [[Battleship - Legends\|Battleship]]   - [[Corsair battleship]]     - [[Fury (corsair battleship)\|*Fury*]]     - [[Rage (corsair battleship)\|*Rage*]] - [[Cruiser - Legends\|Cruiser]]   - [[Dreadnaught cruiser]]   - [[Hammerhead-class cruiser\|*Hammerhead*-class cruiser]]   - [[T-class long-range personal cruiser - Legends\|*T*-class long-range personal cruiser]]     - *[[Valcyn - Legends\|Valcyn]]* - [[Destroyer - Legends\|Destroyer]]   - [[Sith Destroyer]]     - [[Nightfall (Sith Destroyer)\|*Nightfall*]] - [[Flier]]   - [[Darth Bane's flier]]   - [[Githany's flier]]   - [[Kopecz's flier]]   - [[Skere Kaan's flier]] - [[Freighter - Legends\|Freighter]] | - [[Gunship - Legends\|Gunship]]   - *[[Fairwind]]* - [[Land crawler]] - [[Landspeeder - Legends\|Land cruiser]] - [[Starfighter - Legends\|Starfighter]]   - [[Aurek-class tactical strikefighter\|*Aurek*-class tactical strikefighter]]   - [[Buzzard (starfighter)\|Buzzard]]     - [[Kas'im's ship]] (First appearance)   - [[Interceptor - Legends\|Interceptor]] - [[Swoop - Legends\|Swoop]] - [[Transport - Legends\|Transport]]   - [[Transport - Legends\|Transport]]   - [[Interloper]] |
 | --- | --- |
 
 Weapons and technology

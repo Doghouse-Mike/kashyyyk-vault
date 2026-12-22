@@ -1,16 +1,25 @@
 ---
 title: "Category:Pius Dea Crusades"
+aliases:
+  - "Category:Pius Dea Crusades"
+source: "https://starwars.fandom.com/wiki/Category:Pius_Dea_Crusades"
+revision: 12004691
+archived: 2026-12-22
+categories:
+  - "[[Category - Conflicts during the Pius Dea Era]]"
+  - "[[Category - Pius Dea]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pius Dea Crusades
+This category is for subjects related to the [[Pius Dea Crusades]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (10)
+## Pages in this category (12)
 
+- [[Category - Battles of the Pius Dea Crusades|Category:Battles of the Pius Dea Crusades]]
+- [[Category - Events during the Pius Dea Crusades|Category:Events during the Pius Dea Crusades]]
 - [[Crusade of the Wilds]]
 - [[Eleventh Pius Dea Crusade]]
 - [[Fifteenth Pius Dea Crusade]]

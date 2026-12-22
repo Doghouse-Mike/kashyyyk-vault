@@ -1,11 +1,20 @@
 ---
 title: "Category:Fathier jockeys"
+aliases:
+  - "Category:Fathier jockeys"
+source: "https://starwars.fandom.com/wiki/Category:Fathier_jockeys"
+revision: 12272352
+archived: 2026-12-21
+categories:
+  - "[[Category - Athletes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category contains [[Fathier|fathier]] [[Jockey|jockeys]].
 
-# Fathier jockeys
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Fathier_binicileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Iktotch locations"
+aliases:
+  - "Category:Iktotch locations"
+source: "https://starwars.fandom.com/wiki/Category:Iktotch_locations"
+revision: 15135751
+archived: 2026-12-21
+categories:
+  - "[[Category - Iktotch system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Iktotch locations
+This category is for locations on [[Iktotch]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

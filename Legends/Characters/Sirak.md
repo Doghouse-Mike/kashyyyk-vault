@@ -1,8 +1,8 @@
 ---
 title: "Sirak"
 source: "https://starwars.fandom.com/wiki/Sirak"
-revision: 15786670
-archived: 2026-12-03
+revision: 15889256
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Lords of the Sith of the New Sith Wars]]"
   - "[[Category - Legends articles]]"
@@ -64,7 +64,7 @@ Sirak was also renowned in the Academy for utilizing the [[Double-bladed lightsa
 > ―Sirak intimidates his rival apprentice, Bane
 >
 
-After Bane [[Death - Legends|killed]] the [[Makurth - Legends|Makurth]] apprentice [[Fohargh]] during a training [[Lightsaber duel - Legends|duel]], Sirak followed him until they were in a separate corridor of the Academy, alone. The Zabrak found Bane intriguing, and felt he would be a powerful opponent—one who would eventually challenge himself for the position of top student. Sirak attempted to intimidate the [[Human - Legends|Human]], telling him a confrontation between them would be inevitable, and when Bane felt he was ready, he knew Bane would eventually challenge him in the dueling ring.[^POD-1]
+After Bane [[Death - Legends|killed]] the [[Makurth - Legends|Makurth]] apprentice [[Fohargh]] during a training [[Lightsaber duel - Legends|duel]], Sirak followed him until they were in a separate corridor of the Academy, alone. The Zabrak found Bane intriguing, and felt he would be a powerful opponent—one who would eventually challenge himself for the position of top student. Sirak attempted to intimidate the [[Human - Legends|Human]], telling him a confrontation between them would be inevitable, and when Bane felt he was ready, he knew Bane would eventually challenge him in the [[Korriban Academy dueling ring|dueling ring]].[^POD-1]
 
 Bane recognized the challenge as an attempt to goad him into a duel before he was ready. However, in killing Fohargh, Bane had realized that he had killed his father many years ago through use of the dark side. Over the course of the next month, Bane began to lose his control of the Force, unable to access his anger. When the Sith Masters began to spurn Bane's approaches for private tutelage after orders from Qordis, headmaster of the Academy, Bane knew his prestige was diminished and had to take measures to re-claim it. Thus, Bane rashly challenged Sirak in an attempt to prove himself.[^POD-1]
 

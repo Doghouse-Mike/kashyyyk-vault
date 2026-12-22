@@ -1,15 +1,26 @@
 ---
 title: "Category:Coruscant districts"
+aliases:
+  - "Category:Coruscant districts"
+source: "https://starwars.fandom.com/wiki/Category:Coruscant_districts"
+revision: 15554294
+archived: 2026-12-21
+categories:
+  - "[[Category - Coruscant locations]]"
+  - "[[Category - Districts]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for districts on the [[Planet|planet]] [[Coruscant]].
 
-# Coruscant districts
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%A3%E1%83%A1%E1%83%90%E1%83%9C%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%90%E1%83%98%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (161)
+## Pages in this category (162)
 
 - [[Abbo-Suer District]]
 - [[Abroganto scientific research precinct]]
@@ -33,6 +44,7 @@ tags:
 - [[Business district (Coruscant)]]
 - [[Business Zone 6]]
 - [[Calocour Heights]]
+- [[Category - Coruscant levels|Category:Coruscant levels]]
 - [[Central District]]
 - [[CoCo Town]]
 - [[CoCo Town - Legends|CoCo Town/Legends]]

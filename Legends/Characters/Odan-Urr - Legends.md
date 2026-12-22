@@ -4,8 +4,8 @@ aliases:
   - "Odan-Urr/Legends"
   - "Odan Urr"
 source: "https://starwars.fandom.com/wiki/Odan-Urr/Legends"
-revision: 15805396
-archived: 2026-12-02
+revision: 15893202
+archived: 2026-12-21
 categories:
   - "[[Category - Authors]]"
   - "[[Category - Draethos]]"

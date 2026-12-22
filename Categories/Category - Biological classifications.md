@@ -1,15 +1,25 @@
 ---
 title: "Category:Biological classifications"
+aliases:
+  - "Category:Biological classifications"
+source: "https://starwars.fandom.com/wiki/Category:Biological_classifications"
+revision: 11981467
+archived: 2026-12-21
+categories:
+  - "[[Category - Biology]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Biological classifications
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clasificaciones_biol%C3%B3gicas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%98%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%98%E1%83%A4%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Biyolojik_s%C4%B1n%C4%B1fland%C4%B1rmalar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (111)
+## Pages in this category (114)
 
 - [[Ammonia breather]]
 - [[Amphi-mammalian]]
@@ -29,6 +39,9 @@ tags:
 - [[Butterfly - Legends|Butterfly/Legends]]
 - [[Canine]]
 - [[Canine - Legends|Canine/Legends]]
+- [[Category - Botanical classifications|Category:Botanical classifications]]
+- [[Category - Fungus classifications|Category:Fungus classifications]]
+- [[Category - Vertebrates|Category:Vertebrates]]
 - [[Centauriform]]
 - [[Cephalopod]]
 - [[Cephalopod - Legends|Cephalopod/Legends]]

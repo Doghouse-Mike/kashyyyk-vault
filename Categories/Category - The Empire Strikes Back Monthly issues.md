@@ -1,11 +1,21 @@
 ---
 title: "Category:The Empire Strikes Back Monthly issues"
+aliases:
+  - "Category:The Empire Strikes Back Monthly issues"
+source: "https://starwars.fandom.com/wiki/Category:The_Empire_Strikes_Back_Monthly_issues"
+revision: 14491644
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Weekly issues]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for issues of [[Star Wars (Marvel UK)|Marvel UK *Star Wars'*]] *[[The Empire Strikes Back Monthly]]* series.
 
-# The Empire Strikes Back Monthly issues
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:The_Empire_Strikes_Back_Monthly_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Imperial Navy battle groups"
+aliases:
+  - "Category:Imperial Navy battle groups"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Navy_battle_groups"
+revision: 13037047
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Navy fleets]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Navy battle groups
+This category is for [[Battle group|battle groups]] of the [[Imperial Navy]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

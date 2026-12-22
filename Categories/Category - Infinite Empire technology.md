@@ -1,19 +1,36 @@
 ---
 title: "Category:Infinite Empire technology"
+aliases:
+  - "Category:Infinite Empire technology"
+source: "https://starwars.fandom.com/wiki/Category:Infinite_Empire_technology"
+revision: 14061378
+archived: 2026-12-22
+categories:
+  - "[[Category - Exotic technology]]"
+  - "[[Category - Infinite Empire]]"
+  - "[[Category - Technology by faction]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for technology used by the [[Infinite Empire - Legends|Infinite Empire]].
 
-# Infinite Empire technology
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sonsuz_%C4%B0mparatorluk_teknolojisi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (35)
+## Pages in this category (40)
 
 - [[Annihilation Droid XRR-3]]
 - [[Aurora Cannon]]
 - [[Builder Forge]]
+- [[Category - Mind prisons|Category:Mind prisons]]
+- [[Category - Rakata transporters|Category:Rakata transporters]]
+- [[Category - Rakatan space stations|Category:Rakatan space stations]]
+- [[Category - Starship classes of the Infinite Empire|Category:Starship classes of the Infinite Empire]]
+- [[Category - Starships of the Infinite Empire|Category:Starships of the Infinite Empire]]
 - [[Central power core]]
 - [[Chronological circuitry]]
 - [[Denab Rakatan device]]

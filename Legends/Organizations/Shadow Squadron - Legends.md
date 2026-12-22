@@ -3,8 +3,8 @@ title: "Shadow Squadron/Legends"
 aliases:
   - "Shadow Squadron/Legends"
 source: "https://starwars.fandom.com/wiki/Shadow_Squadron/Legends"
-revision: 15828487
-archived: 2026-12-03
+revision: 15901585
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic starfighter squadrons]]"
   - "[[Category - Legends articles]]"
@@ -65,6 +65,8 @@ A pilot in Shadow Squadron
 - Shadow Five: [[Tag (clone trooper pilot) - Legends|Tag]] (KIA) (Astromech droid [[R2-Y9 - Legends|R2-Y9]])
 - Shadow Six: [[Flyby]] (astromech droid [[R5-U8 - Legends|R5-U8]])
 - [[Shadow Seven - Legends|Shadow Seven]]
+- Shadow Eight
+- Shadow Nine
 - [[Shadow Ten - Legends|Shadow Ten]]
 - Shadow Eleven: [[Contrail - Legends|Contrail]] (with gunner and astromech droid [[R2-J8 - Legends|R2-J8]])
 - [[Shadow Twelve - Legends|Shadow Twelve]]
@@ -93,10 +95,8 @@ A pilot in Shadow Squadron
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Y-wing starfighter](https://web.archive.org/web/20110910112256/http://starwars.com/databank/starship/ywingstarfighter/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/starship/ywingstarfighter/index.html) is defunct)
-
-   [*Malevolence*](https://web.archive.org/web/20140630172541/http://starwars.com/explore/encyclopedia/technology/malevolence) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/malevolence) is defunct)
-
-   [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
+- [*Malevolence*](https://web.archive.org/web/20140630172541/http://starwars.com/explore/encyclopedia/technology/malevolence) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/malevolence) is defunct)
+- [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
 
 ## Notes and references
 
@@ -116,4 +116,4 @@ In other languages
 - [svenska](https://starwars.fandom.com/sv/wiki/Skuggskvadronen_(Galaktiska_republiken%29)
 
 - Related categories:
-- Shadow Squadron personnel
+- [[Category - Shadow Squadron personnel|Shadow Squadron personnel]]

@@ -4,8 +4,8 @@ aliases:
   - "Part Seven: Dreams and Madness"
   - "Part Seven"
 source: "https://starwars.fandom.com/wiki/Part_Seven:_Dreams_and_Madness"
-revision: 15722143
-archived: 2026-12-02
+revision: 15886032
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -187,7 +187,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid]]   - [[C1-series astromech droid]] - [[Battle droid]] (Indirect mention only) - [[Pilot droid]]   - [[Star Navigator droid\|Star Navigator Droid]] - [[Protocol droid]]   - [[3PO-series protocol droid]] - [[Sentry droid]]   - [[IMG-099 Imperial Mark IV patrol droid\|Mark IV sentry droid]] - [[Training droid]]   - [[Marksman-H training remote]] |
+| - [[Astromech droid]]   - [[C1-series astromech droid]] - [[Battle droid]] (Indirect mention only) - [[Pilot droid]]   - [[Star Navigator droid\|Star Navigator Droid]] - [[Protocol droid]]   - [[3PO-series protocol droid]] - [[Sentry droid]]   - [[IMG-099 Imperial Mark IV patrol droid\|Mark IV sentry droid]] - [[Training droid]]   - [[Marksman-series Remote]]     - [[Marksman-H training remote]] |
 | --- |
 
 Events
@@ -222,7 +222,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Atmosphere]] - [[Braid]]   - [[Padawan braid]] - [[Bone]] - [[City]]   - [[Ecumenopolis]] - [[Chimaera (symbol)\|Chimaera]] - [[Clothing]]   - [[Cloak]]   - [[Jacket]]   - [[Imperial military uniforms]]     - [[Grand Admiral's uniform\|Grand admiral's uniform]]     - [[Rank insignia plaque]]   - [[Robe]]     - [[Jedi apparel\|Jedi robes]]     - [[Nightsister robes]]   - [[New Republic soldier's uniform]]   - [[Rebel command insignia]] - [[Cyborg]] (Appears in hologram) - [[Death]] - [[Exile (punishment)\|Exile]] - [[Unarmed combat\|Hand-to-hand combat]] - [[Hyperspace]] - [[Imperial crest]] (Appears in hologram) - [[Imperial minefield]] - [[Intergalactic travel]] - [[Inquisitorial database]] - [[Jedi training (2)\|Jedi training]] - [[Jedi crest]] (Appears in hologram) - [[Star map (2)\|Star map]] (Mentioned only) - [[Great Galactic Seal]] - [[Government]] - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]]   - [[Noti language]]   - [[Writing]] system     - [[Aurebesh]]       - [[Alternative Aurebesh numerals]] - [[Laser]] - [[Lekku]] - [[Lightsaber combat]]   - [[Jar'Kai]]   - [[Lightsaber duel]] - [[Planet]] - [[Planetary ring]] - [[Plant]]   - [[Grass]] - [[Plasma]] - [[Plastoid]] - [[Mandalorian clan]] - [[Mandalorian house]] - [[Weapon]] - [[The Force]]   - [[Dark side of the Force]]     - [[Magick]]   - [[Force power]]     - [[Force deflection]]     - [[Telekinesis]]       - [[Force push]]       - [[Force Stasis]]     - [[Telepathy]] - [[Skybridge]] - [[Skyscraper]] - [[Steel]]   - [[Beskar]] - [[Time]] (Mentioned only) - [[Warlord]] (Mentioned only) - [[Witch]] - [[Sigil of the New Republic]] |
+| - [[Atmosphere]] - [[Braid]]   - [[Padawan braid]] - [[Bone]] - [[City]]   - [[Ecumenopolis]] - [[Chimaera (symbol)\|Chimaera]] - [[Clothing]]   - [[Cloak]]   - [[Jacket]]   - [[Imperial military uniforms]]     - [[Grand Admiral's uniform\|Grand admiral's uniform]]     - [[Rank insignia plaque]]   - [[Robe]]     - [[Jedi apparel\|Jedi robes]]     - [[Nightsister robes]]   - [[New Republic soldier's uniform]]   - [[Rebel command insignia]] - [[Cyborg]] (Appears in hologram) - [[Death]] - [[Exile (punishment)\|Exile]] - [[Unarmed combat\|Hand-to-hand combat]] - [[Hyperspace]] - [[Imperial crest]] (Appears in hologram) - [[Imperial minefield]] - [[Intergalactic travel]] - [[Inquisitorial database]] - [[Jedi training (2)\|Jedi training]] - [[Jedi crest]] (Appears in hologram) - [[Star map (2)\|Star map]] (Mentioned only) - [[Great Galactic Seal]] - [[Category - Governments\|Government]] - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]]   - [[Noti language]]   - [[Writing]] system     - [[Aurebesh]]       - [[Alternative Aurebesh numerals]] - [[Laser]] - [[Lekku]] - [[Lightsaber combat]]   - [[Jar'Kai]]   - [[Lightsaber duel]] - [[Planet]] - [[Planetary ring]] - [[Plant]]   - [[Grass]] - [[Plasma]] - [[Plastoid]] - [[Mandalorian clan]] - [[Mandalorian house]] - [[Weapon]] - [[The Force]]   - [[Dark side of the Force]]     - [[Magick]]   - [[Force power]]     - [[Force deflection]]     - [[Telekinesis]]       - [[Force push]]       - [[Force Stasis]]     - [[Telepathy]] - [[Skybridge]] - [[Skyscraper]] - [[Steel]]   - [[Beskar]] - [[Time]] (Mentioned only) - [[Warlord]] (Mentioned only) - [[Witch]] - [[Sigil of the New Republic]] |
 | --- |
 
 ## Sources

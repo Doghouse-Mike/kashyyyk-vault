@@ -3,8 +3,8 @@ title: "The Making of \"The Empire Strikes Back\""
 aliases:
   - "The Making of \"The Empire Strikes Back\""
 source: "https://starwars.fandom.com/wiki/The_Making_of_\"The_Empire_Strikes_Back\""
-revision: 15641487
-archived: 2026-12-03
+revision: 15901700
+archived: 2026-12-21
 categories:
   - "[[Category - 1980 releases]]"
   - "[[Category - Television documentaries]]"
@@ -43,6 +43,74 @@ On [[January 5]], [[2012]], the French fan website Mintinbox.net published a ful
 On [[September 29]], [[2018]], Adywan, a member of the originaltrilogy.com forum, announced he acquired a copy of the documentary.[^OT-forum-6-18] He then published the video on YouTube for everyone to see on [[October 1]].[^Adywan-1]
 
 Some of the footage from the documentary was reused in [[2020]] in a behind the scenes video celebrating the 40th anniversary of [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]].[^Celebrating-19]
+
+## Credits
+
+**By type**
+
+| Cast | Uncredited cast | Crew | Uncredited crew | Special thanks |
+| --- | --- | --- | --- | --- |
+
+Crew
+
+| - Editor – Anne Amado, M.F Coquelet - Sound – Thierry Benizeau, Gérard Lamps, Marita Murphy - Camera – [[Michel Parbot]], Gilbert Loreaux, Eric Pittard, Joan Weideman - Executive producer – [[Sygma Television]], Catherine Poubeau - Directed by – Michel Parbot |
+| --- |
+
+## Appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[Wedge Antilles - Legends\|Wedge Antilles]] - [[C-3PO - Legends\|C-3PO]] - [[Lando Calrissian - Legends\|Lando Calrissian]] - [[Chewbacca - Legends\|Chewbacca]] - [[Wes Janson - Legends\|Wes Janson]] - [[Lobot - Legends\|Lobot]] - [[Leia Organa Solo - Legends\|Leia Organa]] - [[Kendal Ozzel - Legends\|Kendal Ozzel]] - [[R2-D2 - Legends\|R2-D2]] - [[Tamizander Rey]] - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Han Solo - Legends\|Han Solo]] - [[Anakin Skywalker - Legends\|Darth Vader]] - [[Maximilian Veers - Legends\|Maximilian Veers]] - [[Yoda - Legends\|Yoda]] |
+| --- |
+
+Organisms
+
+| - [[Tauntaun - Legends\|Tauntaun]] - [[Wampa - Legends\|Wampa]] |
+| --- |
+
+Droid models
+
+| - [[Droid - Legends\|Droid]]   - [[Class three droid - Legends\|Class three droid]]     - [[Protocol droid - Legends\|Protocol droid]]       - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]   - [[Class two droid - Legends\|Class two droid]]     - [[Maintenance droid - Legends\|Maintenance droid]]       - [[Astromech droid - Legends\|Astromech droid]]         - [[R-series - Legends\|R-series]]           - [[R2-series astromech droid - Legends\|R2-series astromech droid]] |
+| --- |
+
+Locations
+
+| - [[Bespin - Legends\|Bespin]] - [[Dagobah - Legends\|Dagobah]] - [[Hoth - Legends\|Hoth]] |
+| --- |
+
+Sentient species
+
+| - [[Human - Legends\|Human]] - [[Wookiee - Legends\|Wookiee]] - [[Yoda's species - Legends\|Yoda's species]] |
+| --- |
+
+Miscellanea
+
+| - [[Clothing - Legends\|Clothing]]   - [[Hat - Legends\|Hat]] - [[Cyborg - Legends\|Cyborg]] - [[The Force - Legends\|The Force]] - [[Sentience - Legends\|Sentience]] - [[Species - Legends\|Species]]   - [[Mammal - Legends\|Mammal]]   - [[Reptile - Legends\|Reptile]]     - [[Reptomammal - Legends\|Reptomammal]] |
+| --- |
+
+### Out of universe appearances
+
+**By type** 
+
+| People | Locations | Organizations | Media | Miscellanea |
+| --- | --- | --- | --- | --- |
+
+People
+
+| - [[Kenny Baker]] - [[Norman Chancer]] - [[Anthony Daniels]] - [[Peter Diamond]] - [[Carrie Fisher]] - [[Harrison Ford]] - [[Stuart Freeborn]] - [[Julian Glover]] - [[Mark Hamill]] - [[John Hollis]] - [[Denis Lawson]] - [[Ian Liston]] - [[George Lucas]] - [[Peter Mayhew]] - [[Lionel Newman]] - [[Michael Sheard]] - [[Phil Tippett]] - [[Des Webb]] - [[Billy Dee Williams]] - [[John Williams]] |
+| --- |
+
+\
+
+\
+
+\
 
 ## Sources
 

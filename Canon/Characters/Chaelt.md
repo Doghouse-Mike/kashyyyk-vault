@@ -1,8 +1,8 @@
 ---
 title: "Chaelt"
 source: "https://starwars.fandom.com/wiki/Chaelt"
-revision: 15876301
-archived: 2026-12-02
+revision: 15894322
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -36,7 +36,7 @@ tags:
 > ―Chaelt
 >
 
-**Chaelt** ( [pronounced](https://static.wikia.nocookie.net/starwars/images/6/6e/ChaeltPronounced.mp3/revision/latest?cb=20250110233636) /[tʃɛlt](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was an elderly [[Human|human]] [[Pirate|space pirate]] who served under [[Captain]] [[Jod Na Nawood|Silvo]] and Captain [[Brutus]] during the [[New Republic Era]]. A [[Navigator|navigator]] of her [[Silvo's pirates|crew]]'s [[Silvo's pirate frigate|pirate frigate]], she was pivotal in attaining the legendary [[Planet|planet]] of [[At Attin]], an isolated world accommodating [[Galactic Republic|Old Republic]] [[Galactic Credit Standard|credit]] [[Old Republic Mint|mints]].
+**Chaelt** (![20?cb=20250116042720](https://static.wikia.nocookie.net/starwars/images/e/ee/Quote-audio.png/revision/latest/scale-to-width-down/800) [Link](https://static.wikia.nocookie.net/starwars/images/6/6e/ChaeltPronounced.mp3/revision/latest?cb=20250110233636)▶️) was an elderly [[Human|human]] [[Pirate|space pirate]] who served under [[Captain]] [[Jod Na Nawood|Silvo]] and Captain [[Brutus]] during the [[New Republic Era]]. A [[Navigator|navigator]] of her [[Silvo's pirates|crew]]'s [[Silvo's pirate frigate|pirate frigate]], she was pivotal in attaining the legendary [[Planet|planet]] of [[At Attin]], an isolated world accommodating [[Galactic Republic|Old Republic]] [[Galactic Credit Standard|credit]] [[Old Republic Mint|mints]].
 
 Around [[9 ABY]], Chaelt participated in a [[Silvo's pirate raid|raid]] on a [[Unidentified bulk freighter (New Republic Era)|merchant freighter]]. When the [[Starship|starship]]'s cargo proved worthless to the [[Silvo's pirates|crew]], she witnessed a mutiny that ousted Captain Silvo and placed the mutineer Brutus in command. Following Silvo's apprehension, she was present on [[Borgo Prime]], where she helped detain the [[Skeleton Crew]]—a group four [[Youngling|younglings]] who claimed to hail from the legendary [[Planet|planet]] of At Attin. When locked in a [[Brig|brig]], the children allied themselves with former Captain Silvo and joined forces to escape. After Silvo was arrested again, Chaelt played an active role in his [[Trial of Silvo|trial]]. By invoking the [[Pirate's Code]] to secure his [[Right of Last Appeal]], the woman enabled him to lead the way to At Attin and reclaim the leadership of the crew.
 

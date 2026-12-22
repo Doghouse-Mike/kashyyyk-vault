@@ -1,11 +1,15 @@
 ---
 title: "Category:Hyperdrive motivators"
+aliases:
+  - "Category:Hyperdrive motivators"
+source: "https://starwars.fandom.com/wiki/Category:Hyperdrive_motivators"
+revision: 15629931
+archived: 2026-12-21
+categories:
+  - "[[Category - Hyperdrive parts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hyperdrive motivators
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

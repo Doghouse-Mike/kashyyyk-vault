@@ -1,8 +1,8 @@
 ---
 title: "January"
 source: "https://starwars.fandom.com/wiki/January"
-revision: 15530836
-archived: 2026-12-02
+revision: 15901805
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -74,6 +74,7 @@ tags:
 - **Jan 17** – [[Kelly Marie Tran]] is born in 1989.
 - **[[January 18|Jan 18]]** – [[Jamie Alcroft]] is born in 1949.
 - **Jan 18** – [[Hossein Amini]] is born in 1966.
+- **Jan 16** – [[Dave Bautista]] is born in 1969.[^Dave-Bautista-1]
 - **Jan 18** – [[Daniel José Older]] is born in 1980.
 - **Jan 18** – [[Ingvild Deila]] is born in 1987.
 - **Jan 18** – [[Graeme Campbell]] dies in 1992.
@@ -83,7 +84,7 @@ tags:
 - **Jan 20** – [[Dave Fennoy]] is born in 1952.
 - **Jan 20** – [[R. A. Salvatore]] is born in 1959.
 - **Jan 20** – [[Gary Barlow]] is born in 1971.
-- **[[January 21|Jan 21]]** – [[Ken Leung]] is born in 1970.
+- **[[January 21|Jan 21]]** – [[Ken Leung]] is born in 1970.[^Ken-Leung-2]
 - **Jan 21** – [[Merwin Goldsmith]] dies in 2019.
 - **[[January 22|Jan 22]]** – [[Olivia d'Abo]] is born in 1969.
 - **[[January 23|Jan 23]]** – [[Greg Hildebrandt|Greg]] and [[Tim Hildebrandt]] are born in 1939.
@@ -100,6 +101,7 @@ tags:
 - **Jan 24** – [[Daveed Diggs]] is born in 1982.
 - **[[January 25|Jan 25]]** – [[Jordan Stephens]] is born in 1992.
 - **[[January 26|Jan 26]]** – [[Sal Buscema]] is born in 1936.
+- **Jan 26** – [[Derek Holt]] is born in 1949.[^Derek-Holt-3]
 - **Jan 26** – [[Yoon Ha Lee]] is born in 1979.
 - **Jan 26** – [[Pat Welsh]] dies in 1995.
 - **Jan 26** – [[Len Carlson]] dies in 2006.
@@ -107,7 +109,7 @@ tags:
 - **[[January 27|Jan 27]]** – [[Peter Burroughs]] is born in 1947.
 - **Jan 27** – [[Steve Leialoha]] is born in 1952.
 - **Jan 27** – [[Richard Bremmer]] is born in 1953.
-- **Jan 27** – [[Frank Miller]] is born in 1957.
+- **Jan 27** – [[Frank Miller]] is born in 1957.[^Frank-Miller-4]
 - **Jan 27** – [[David Jeremiah]] is born in 1960.
 - **Jan 27** – [[Chris Sotomayor]] is born in 1973.
 - **Jan 27** – [[Bill E. Martin]] dies in 2016.
@@ -216,7 +218,7 @@ tags:
 - **[[January 10|Jan 10]]** – [[Star Wars Weekly 49|*Star Wars Weekly* 49]] in 1979.
 - **Jan 10** – [[Tales of the Jedi – Dark Lords of the Sith 4|*Tales of the Jedi – Dark Lords of the Sith* 4]] in 1995.
 - **Jan 10** – [[Underworld - The Yavin Vassilika 2|*Underworld: The Yavin Vassilika* 2]] in [[2001]].
-- **Jan 10** – *[[Star Wars - Chewbacca (Dark Horse trade paperback)|Star Wars: Chewbacca (Dark Horse TPB)]]* in 2001.
+- **Jan 10** – [[Star Wars - Chewbacca (Dark Horse trade paperback)|*Star Wars: Chewbacca* trade paperback]] in 2001.
 - **Jan 10** – [[Legacy (2006) 7|*Legacy* (2006) 7]] in [[2007]].
 - **Jan 10** – [[Knights of the Old Republic 12|*Knights of the Old Republic* 12]] in 2007.
 - **Jan 10** – *[[Star Wars - Clone Wars Adventures Volume 7|Star Wars: Clone Wars Adventures Volume 7]]* in 2007.
@@ -405,6 +407,13 @@ tags:
 - **Jan 26** – Seven Los Angeles *Star Wars* fans plead guilty to pirating [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], with the possibility of one-year prison sentences each in 2006.
 
 ---
+
+## Notes and references
+
+[^Dave-Bautista-1]: [Dave Bautista](https://www.britannica.com/biography/Dave-Bautista) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260215044355/https://www.britannica.com/biography/Dave-Bautista))
+[^Ken-Leung-2]: [7 Things To Know About Ken Leung](https://gqhongkong.com/en/lifestyle-en/7-things-to-know-about-ken-leung) by By Tanya Parmanand on [*GQ* Hong Kong](https://en.wikipedia.org/wiki/GQ) ([[March 20]], [[2026]]) ([backup link](https://web.archive.org/web/20260711120935/https://gqhongkong.com/en/lifestyle-en/7-things-to-know-about-ken-leung))
+[^Derek-Holt-3]: [2018-20 J2 Cards Classic Rock #909 Derek Holt](https://www.tcdb.com/ViewCard.cfm/sid/195449/cid/14676204/2018-20-J2-Cards-Classic-Rock-909-Derek-Holt) on the [Trading Card Database](https://tcdb.com) ([backup link](https://web.archive.org/web/20261211154046/https://www.tcdb.com/ViewCard.cfm/sid/195449/cid/14676204/2018-20-J2-Cards-Classic-Rock-909-Derek-Holt))
+[^Frank-Miller-4]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
 
 In other languages
 

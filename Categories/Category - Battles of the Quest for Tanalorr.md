@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of the Quest for Tanalorr"
+aliases:
+  - "Category:Battles of the Quest for Tanalorr"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Quest_for_Tanalorr"
+revision: 15513949
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by conflict]]"
+  - "[[Category - Battles of the Imperial Era]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Quest for Tanalorr
+This category is for battles of the [[Quest for Tanalorr]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

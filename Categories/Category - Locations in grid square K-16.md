@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations in grid square K-16"
+aliases:
+  - "Category:Locations in grid square K-16"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_K-16"
+revision: 12077610
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations in grid square K-16
+This category is for astronomical locations or objects located in [[Standard Galactic Grid|grid]] square K-16.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,12 +3,11 @@ title: "Ashley Girdich: R&D Imagineer Manager"
 aliases:
   - "Ashley Girdich: R&D Imagineer Manager"
 source: "https://starwars.fandom.com/wiki/Ashley_Girdich:_R&D_Imagineer_Manager"
-revision: 15761510
-archived: 2026-12-02
+revision: 15906582
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 releases]]"
-  - "[[Category - Disney+ Originals]]"
-  - "[[Category - Documentary television episodes]]"
+  - "[[Category - Disney+ documentary episodes]]"
 kind: "Media"
 tags:
   - fandom/starwars

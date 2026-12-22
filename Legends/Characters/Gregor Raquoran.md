@@ -1,8 +1,8 @@
 ---
 title: "Gregor Raquoran"
 source: "https://starwars.fandom.com/wiki/Gregor_Raquoran"
-revision: 15625020
-archived: 2026-12-02
+revision: 15898799
+archived: 2026-12-21
 categories:
   - "[[Category - Bureaucrats of the Galactic Empire]]"
   - "[[Category - Business owners and executives]]"
@@ -38,7 +38,7 @@ tags:
 
 Gregor Raquoran didn't rise to his post as Commerce Master Commissioner by being a supporter of [[Palpatine - Legends|Palpatine]] nor as a devotee of [[Commission for the Preservation of the New Order - Legends|COMPNOR]] like most of his contemporaries. Instead he gained power as a corporate head and strong businessman. Specifically to rise to the rank of Commerce Master Commissioner of the VFCZ, he carefully spread favors among all the Imperial officials who had a stake in the Velcar Free Commerce Zone.
 
-In [[7 ABY - Legends|7 ABY]], he attended the [[Pentastar Talks]], and despite believing the VFCZ was in good order, recognized the need to align with a party to avoid being absorbed into the [[New Republic - Legends|New Republic]]. Consequently, he signed the [[Pentastar Alignment Treaty]], joining the [[Pentastar Alignment]].
+In [[4 ABY - Legends|4 ABY]],[^TEGtW-3] he attended the [[Pentastar Talks]], and despite believing the VFCZ was in good order, recognized the need to align with a party to avoid being absorbed into the [[New Republic - Legends|New Republic]]. Consequently, he signed the [[Pentastar Alignment Treaty]], joining the [[Pentastar Alignment]].
 
 Raquoran was obese, and seemed dim-witted, symptoms of a glandular disorder affecting him. In reality, he was a shrewd businessman, keeping the VFCZ in good financial order despite the collapse of the [[Galactic Empire - Legends|Galactic Empire]]. He was not above corruption and often brokered deals in the VFCZ for his own personal profit. He lived luxuriously on [[Capza]]. A suspicious man, he was not content to allow just the [[Protectorate (Pentastar Alignment)|Protectorate Branch]] to guard him so he employed more guards from various species from the VFCZ.
 
@@ -54,6 +54,7 @@ Raquoran was obese, and seemed dim-witted, symptoms of a glandular disorder affe
 
 [^PA-1]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[The Pentastar Alignment]]" — [[Star Wars Adventure Journal 3|*Star Wars Adventure Journal* 3]]
 [^BSWAJ-2]: *[[The Best of the Star Wars Adventure Journal, Issues 1-4]]*
+[^TEGtW-3]: *[[The Essential Guide to Warfare]]*
 
 In other languages
 

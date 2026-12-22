@@ -1,11 +1,18 @@
 ---
 title: "Category:Antemeridian sector locations"
+aliases:
+  - "Category:Antemeridian sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Antemeridian_sector_locations"
+revision: 14895522
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Antemeridian sector locations
+Locations in the [[Antemeridian sector - Legends|Antemeridian sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,20 @@
 ---
 title: "Category:Imara Vex's blaster rifles"
+aliases:
+  - "Category:Imara Vex's blaster rifles"
+source: "https://starwars.fandom.com/wiki/Category:Imara_Vex's_blaster_rifles"
+revision: 15644236
+archived: 2026-12-22
+categories:
+  - "[[Category - Blaster rifles]]"
+  - "[[Category - Hunters of the Outer Rim weapons]]"
+  - "[[Category - Personal weapons]]"
+kind: "Weapons"
+weapon_class: "Blasters & ranged"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imara Vex's blaster rifles
+This category is for [[Blaster rifle|blaster rifles]] owned by the [[Human|human]] [[Hunter (Grand Arena)|Hunter]] [[Imara Vex]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

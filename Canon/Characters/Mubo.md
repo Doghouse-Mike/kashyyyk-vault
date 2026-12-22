@@ -1,8 +1,8 @@
 ---
 title: "Mubo"
 source: "https://starwars.fandom.com/wiki/Mubo"
-revision: 15816857
-archived: 2026-12-02
+revision: 15895815
+archived: 2026-12-21
 categories:
   - "[[Category - Batuu residents]]"
   - "[[Category - Business owners and executives]]"
@@ -118,3 +118,7 @@ Take note that Mubo must be older than previously assumed (thirties). ND-5 was r
 [^GEstaff-6]: [[Droid Depot]] has backstory elements that, though not directly published for the public, are officially [[Canon|canon]] details that can be obtained verbally from cast members working in the store.
 [^TROSVD-7]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
 [^EWGuide-8]: [A guide to the shops of Star Wars: Galaxy's Edge: Dok-Ondar's antiques, Savi's lightsabers, and Mobu's droid depot](https://ew.com/movies/2019/02/28/disney-star-wars-galaxys-edge-shops) by Breznican, Anthony on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([[February 27]], [[2019]]) ([backup link](https://web.archive.org/web/20200807073954/https://ew.com/movies/2019/02/28/disney-star-wars-galaxys-edge-shops))
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%A0%E3%83%BC%E3%83%9C)

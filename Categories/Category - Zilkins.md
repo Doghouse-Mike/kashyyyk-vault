@@ -1,11 +1,17 @@
 ---
 title: "Category:Zilkins"
+aliases:
+  - "Category:Zilkins"
+source: "https://starwars.fandom.com/wiki/Category:Zilkins"
+revision: 12009959
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zilkins
+This category is for [[Zilkin - Legends|Zilkin]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:MC80 Liberty Type Heavy Star Cruisers"
+aliases:
+  - "Category:MC80 Liberty Type Heavy Star Cruisers"
+source: "https://starwars.fandom.com/wiki/Category:MC80_Liberty_Type_Heavy_Star_Cruisers"
+revision: 14094284
+archived: 2026-12-22
+categories:
+  - "[[Category - MC80 Star Cruisers]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# MC80 Liberty Type Heavy Star Cruisers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

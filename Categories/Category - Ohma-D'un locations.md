@@ -1,11 +1,18 @@
 ---
 title: "Category:Ohma-D'un locations"
+aliases:
+  - "Category:Ohma-D'un locations"
+source: "https://starwars.fandom.com/wiki/Category:Ohma-D'un_locations"
+revision: 15139224
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Naboo system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ohma-D'un locations
+This category is for locations on [[Ohma-D'un]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

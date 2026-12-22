@@ -3,8 +3,8 @@ title: "Dark Acolyte"
 aliases:
   - "Dark acolyte"
 source: "https://starwars.fandom.com/wiki/Dark_Acolyte"
-revision: 15811465
-archived: 2026-12-02
+revision: 15896215
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems titles]]"
@@ -79,6 +79,7 @@ In other languages
 - [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%A3%CE%BA%CE%BF%CF%84%CE%B5%CE%B9%CE%BD%CF%8C%CF%82_%CE%91%CE%BA%CF%8C%CE%BB%CE%BF%CF%85%CE%B8%CE%BF%CF%82)
 - [español](https://starwars.fandom.com/es/wiki/Ac%C3%B3lito_Oscuro)
 - [français](https://starwars.fandom.com/fr/wiki/Acolyte_sombre)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%91%E1%83%9C%E1%83%94%E1%83%9A%E1%83%98_%E1%83%90%E1%83%99%E1%83%9D%E1%83%9A%E1%83%98%E1%83%A2%E1%83%98)
 
 - Related categories:
-- Dark Acolytes
+- [[Category - Dark Acolytes|Dark Acolytes]]

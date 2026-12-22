@@ -1,11 +1,18 @@
 ---
 title: "Category:Coruscant traffic control organizations"
+aliases:
+  - "Category:Coruscant traffic control organizations"
+source: "https://starwars.fandom.com/wiki/Category:Coruscant_traffic_control_organizations"
+revision: 11749561
+archived: 2026-12-21
+categories:
+  - "[[Category - Coruscant organizations]]"
+  - "[[Category - Spaceport and traffic control organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Coruscant traffic control organizations
+This category is for all air traffic and space traffic control organization on [[Coruscant - Legends|Coruscant]]:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

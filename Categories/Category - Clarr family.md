@@ -1,11 +1,16 @@
 ---
 title: "Category:Clarr family"
+aliases:
+  - "Category:Clarr family"
+source: "https://starwars.fandom.com/wiki/Category:Clarr_family"
+revision: 15048869
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by Chiss family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Clarr family
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

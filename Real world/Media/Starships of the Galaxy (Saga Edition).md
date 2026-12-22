@@ -4,8 +4,8 @@ aliases:
   - "Starships of the Galaxy (2007)"
   - "Starships of the Galaxy, Saga Edition"
 source: "https://starwars.fandom.com/wiki/Starships_of_the_Galaxy_(Saga_Edition)"
-revision: 15738297
-archived: 2026-12-03
+revision: 15890292
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Legends media]]"
@@ -77,7 +77,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Ackbar Slash - Legends\|Ackbar Slash]] - [[Arms Load-Out Permit]] - [[Attack Formation Zeta Nine]] - [[Attack Pattern Delta - Legends\|Attack Pattern Delta]] - [[Captain's Accredited License - Legends\|Captain's Accredited License]] - [[Corellian Slip]] - [[Darklighter spin]] - [[Howlrunner formation]] - [[METOSP - Legends\|METOSP]] - [[Segnor's Loop]] - [[Skywalker Loop]] - [[Ship's Operating License]] - [[Tallon Roll - Legends\|Tallon Roll]] - [[Corkscrew Avoid\|Wotan Weave]] |
+| - [[Ackbar Slash - Legends\|Ackbar Slash]] - [[Arms Load-Out Permit]] - [[Attack Formation Zeta Nine]] - [[Attack Pattern Delta - Legends\|Attack Pattern Delta]] - [[Captain's Accredited License - Legends\|Captain's Accredited License]] - [[Corellian Slip]] - [[Darklighter spin]] - [[Howlrunner formation]] - [[METOSP - Legends\|METOSP]] - [[Segnor's Loop - Legends\|Segnor's Loop]] - [[Skywalker Loop]] - [[Ship's Operating License]] - [[Tallon Roll - Legends\|Tallon Roll]] - [[Corkscrew Avoid\|Wotan Weave]] |
 | --- |
 
 ## Sources

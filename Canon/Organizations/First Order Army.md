@@ -3,8 +3,8 @@ title: "First Order Army"
 aliases:
   - "First Order army"
 source: "https://starwars.fandom.com/wiki/First_Order_Army"
-revision: 15880945
-archived: 2026-12-02
+revision: 15886533
+archived: 2026-12-21
 categories:
   - "[[Category - Armies]]"
   - "[[Category - Canon articles]]"
@@ -105,7 +105,7 @@ The remaining Resistance forces retreated to the [[Planet|planet]] [[Crait]] whe
 
 Despite the Resistance's escape from Crait, the First Order conquered a large amount of territory throughout the galaxy,[^TROS-VD-4] becoming an Empire in all but name.[^Episode-IX-22] However, the First Order lacked the resources of its predecessor, the Galactic Empire,[^TROS-VD-4] leaving a number of free worlds unconquered by [[35 ABY]].[^35-ABY-23] This changed when Ren discovered the hidden [[Sith]] world of [[Exegol]], where the [[Sith Eternal]] had cultivated an [[Sith Eternal army|army]] of elite [[Sith trooper|Sith troopers]] as well as a [[Final Order|fleet]] of [[Xyston-class Star Destroyer|planet-killer]] [[Star Destroyer|Star Destroyers]]. Ren estimated that the [[Sith cult]]'s [[Sith Eternal military|forces]] in addition to his remaining forces in the First Order would grant him the ability to rule the First Order as a genuine empire.[^Episode-IX-22]
 
-![Large swathes of the galaxy fell to the forces of the First Order led by Supreme Leader Kylo Ren.|250](https://static.wikia.nocookie.net/starwars/images/a/a9/Kylo-Stormtroopers.png/revision/latest/scale-to-width-down/800)
+![Large swathes of the galaxy fell to the forces of the First Order led by Supreme Leader Kylo Ren.|250](https://static.wikia.nocookie.net/starwars/images/2/23/KyloAndStormtroopers-FollowAndLead.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Large swathes of the galaxy fell to the forces of the First Order led by Supreme Leader Kylo Ren.
@@ -287,4 +287,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Armia_Najwy%C5%BCszego_Porz%C4%85dku)
 
 - Related categories:
-- First Order army units
+- [[Category - First Order army units|First Order army units]]

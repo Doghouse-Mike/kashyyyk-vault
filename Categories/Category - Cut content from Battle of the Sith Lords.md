@@ -1,11 +1,14 @@
 ---
 title: "Category:Cut content from Battle of the Sith Lords"
+aliases:
+  - "Category:Cut content from Battle of the Sith Lords"
+source: "https://starwars.fandom.com/wiki/Category:Cut_content_from_Battle_of_the_Sith_Lords"
+revision: 15261484
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cut content from Battle of the Sith Lords
+Cut content from the cancelled *[[Battle of the Sith Lords]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

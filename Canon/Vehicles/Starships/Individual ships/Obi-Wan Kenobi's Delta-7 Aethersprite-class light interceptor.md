@@ -1,8 +1,8 @@
 ---
 title: "Obi-Wan Kenobi's Delta-7 Aethersprite-class light interceptor"
 source: "https://starwars.fandom.com/wiki/Obi-Wan_Kenobi's_Delta-7_Aethersprite-class_light_interceptor"
-revision: 15817157
-archived: 2026-12-02
+revision: 15896990
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Delta-7 Aethersprite-class light interceptors]]"

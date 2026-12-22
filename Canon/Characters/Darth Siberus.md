@@ -1,8 +1,8 @@
 ---
 title: "Darth Siberus"
 source: "https://starwars.fandom.com/wiki/Darth_Siberus"
-revision: 14321360
-archived: 2026-12-02
+revision: 15894718
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Darths]]"
@@ -40,7 +40,7 @@ However, upon putting the plan into effect, Siberus would often find herself uns
 
 ## Behind the scenes
 
-Darth Siberus first appeared in "[[The Sleep of Ages]]," a short story included in the [Target](https://en.wikipedia.org/wiki/Target_Corporation)-exclusive of the short story collection *[[Dark Legends]]*, which was written by [[George Mann]], illustrated by [[Grant Griffin]], and published by [[Disney–Lucasfilm Press]][^Sleep-of-Ages-1] on [[August 30]], [[2020]].[^D23-3]
+Darth Siberus first appeared in "[[The Sleep of Ages]]," a short story included in the [Target](https://en.wikipedia.org/wiki/Target_Corporation)-exclusive edition of the short story collection *[[Dark Legends]]*, which was written by [[George Mann]], illustrated by [[Grant Griffin]], and published by [[Disney–Lucasfilm Press]][^Sleep-of-Ages-1] on [[August 30]], [[2020]].[^D23-3]
 
 ## Appearances
 

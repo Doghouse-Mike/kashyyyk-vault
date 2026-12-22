@@ -1,11 +1,18 @@
 ---
 title: "Category:Northern Dependencies hyperlanes"
+aliases:
+  - "Category:Northern Dependencies hyperlanes"
+source: "https://starwars.fandom.com/wiki/Category:Northern_Dependencies_hyperlanes"
+revision: 14887812
+archived: 2026-12-22
+categories:
+  - "[[Category - Hyperlanes by region]]"
+  - "[[Category - Northern Dependencies locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Northern Dependencies hyperlanes
+This category is for [[Hyperspace route|hyperlanes]] located in the [[Northern Dependencies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

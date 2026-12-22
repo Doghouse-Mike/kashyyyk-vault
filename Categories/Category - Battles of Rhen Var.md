@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Rhen Var"
+aliases:
+  - "Category:Battles of Rhen Var"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Rhen_Var"
+revision: 8778121
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Thanium sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Rhen Var
+Battles, missions, conflicts, etc. on or around [[Rhen Var - Legends|Rhen Var]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

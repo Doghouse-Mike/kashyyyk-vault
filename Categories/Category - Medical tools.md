@@ -1,15 +1,26 @@
 ---
 title: "Category:Medical tools"
+aliases:
+  - "Category:Medical tools"
+source: "https://starwars.fandom.com/wiki/Category:Medical_tools"
+revision: 14036472
+archived: 2026-12-22
+categories:
+  - "[[Category - Medical technology]]"
+  - "[[Category - Tools]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **implements** with medical uses.
 
-# Medical tools
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%AA%E1%83%98%E1%83%9C%E1%83%9D_%E1%83%AE%E1%83%94%E1%83%9A%E1%83%A1%E1%83%90%E1%83%AC%E1%83%A7%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (88)
+## Pages in this category (92)
 
 - [[22K97 (MD) requisition form]]
 - [[Adhesive spray]]
@@ -28,6 +39,10 @@ tags:
 - [[Bone stabilizer - Legends|Bone stabilizer/Legends]]
 - [[Bone-knitter]]
 - [[Burst injector]]
+- [[Category - Bandages|Category:Bandages]]
+- [[Category - Medical injectors|Category:Medical injectors]]
+- [[Category - Scalpels|Category:Scalpels]]
+- [[Category - Splints and casts|Category:Splints and casts]]
 - [[Chest binder]]
 - [[Chromostring Dispenser]]
 - [[Cordine patch]]

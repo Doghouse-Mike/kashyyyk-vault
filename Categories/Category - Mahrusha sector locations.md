@@ -1,11 +1,16 @@
 ---
 title: "Category:Mahrusha sector locations"
+aliases:
+  - "Category:Mahrusha sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Mahrusha_sector_locations"
+revision: 14886467
+archived: 2026-12-22
+categories:
+  - "[[Category - Sertar sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mahrusha sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

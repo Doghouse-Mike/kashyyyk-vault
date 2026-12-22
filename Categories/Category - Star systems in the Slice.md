@@ -1,15 +1,43 @@
 ---
 title: "Category:Star systems in the Slice"
+aliases:
+  - "Category:Star systems in the Slice"
+source: "https://starwars.fandom.com/wiki/Category:Star_systems_in_the_Slice"
+revision: 15483427
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Slice]]"
+  - "[[Category - Star systems by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star system|star systems]] located in [[The Slice|the Slice]].
 
-# Star systems in the Slice
+\
+Missing secondary region = 12
+
+- [[Aldo Spachian comet (2)|Aldo Spachian comet]]
+- [[Arkanis Borderlands]]
+- [[Barren moon]]
+- [[Megafauna Chasm]]
+- [[Museum of the Battle over Bothawui]]
+- [[Narkina 2]]
+- [[Open Sea]]
+- [[Rings of Alios]]
+- [[Rings of Geonosis]]
+- [[Rocun Cluster]]
+- [[The Cairns]]
+- [[Warrin Station]]
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%AD%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dilim_y%C4%B1ld%C4%B1z_sistemleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,579)
+## Pages in this category (2,581)
 
 - [[A-Foroon system]]
 - [[A-Foroon system - Legends|A-Foroon system/Legends]]
@@ -376,6 +404,8 @@ tags:
 - [[Castell system - Legends|Castell system/Legends]]
 - [[Cataalda system]]
 - [[Cataalda system - Legends|Cataalda system/Legends]]
+- [[Category - Star systems in Hutt Space|Category:Star systems in Hutt Space]]
+- [[Category - Star systems in the Arrowhead|Category:Star systems in the Arrowhead]]
 - [[Cato Neimoidia system]]
 - [[Cato Neimoidia system - Legends|Cato Neimoidia system/Legends]]
 - [[Caviness system]]
@@ -1009,7 +1039,5 @@ tags:
 - [[Horos system - Legends|Horos system/Legends]]
 - [[Hosrel system]]
 - [[Hosrel system - Legends|Hosrel system/Legends]]
-- [[Hovun system]]
-- [[Hoylin system]]
 
-*…and 1,579 more — see this note's backlinks.*
+*…and 1,581 more — see this note's backlinks.*

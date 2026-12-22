@@ -1,11 +1,15 @@
 ---
 title: "Category:Hoverbike models"
+aliases:
+  - "Category:Hoverbike models"
+source: "https://starwars.fandom.com/wiki/Category:Hoverbike_models"
+revision: 14107925
+archived: 2026-12-21
+categories:
+  - "[[Category - Speeder bike models]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hoverbike models
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

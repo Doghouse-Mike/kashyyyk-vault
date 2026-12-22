@@ -3,8 +3,8 @@ title: "Ronet Coorr"
 aliases:
   - "Ronet Coor"
 source: "https://starwars.fandom.com/wiki/Ronet_Coorr"
-revision: 15791171
-archived: 2026-12-03
+revision: 15899197
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Humanoids]]"
@@ -104,19 +104,20 @@ In [[21 BBY - Legends|21 BBY]], during [[Operation Durge's Lance]], Coorr was br
 
 - ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800)
 
-   [Palpatine forms Loyalist Committee](https://web.archive.org/web/20130728124856/http://www.holonetnews.com/49/news/13328_1.html) — [[HoloNet News Vol. 531 49|*HoloNet News Vol. 531* #49]]  ([original site](http://www.holonetnews.com/49/news/13328_1.html) is defunct) (First appearance)
+   [Palpatine forms Loyalist Committee](https://web.archive.org/web/20130728124856/http://www.holonetnews.com/49/news/13328_1.html) — [[HoloNet News Vol. 531 49|*HoloNet News Vol. 531* #49]]  ([original site](http://www.holonetnews.com/49/news/13328_1.html) is defunct) (First mentioned)
 - ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800)
 
-   [SBI Officer Warns of Conspiracy](https://web.archive.org/web/20040704034057/http://www.holonetnews.com/52/news/13418_3.html) — [[HoloNet News Vol. 531 52|*HoloNet News Vol. 531* #52]]  ([original site](http://www.holonetnews.com/52/news/13418_3.html) is defunct)
+   [SBI Officer Warns of Conspiracy](https://web.archive.org/web/20040704034057/http://www.holonetnews.com/52/news/13418_3.html) — [[HoloNet News Vol. 531 52|*HoloNet News Vol. 531* #52]]  ([original site](http://www.holonetnews.com/52/news/13418_3.html) is defunct) (Mentioned only)
 - ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800)
 
-   [SPECIAL FEATURE: Sightings by Twang](https://web.archive.org/web/20130908225748/http://www.holonetnews.com/53/life/13425_1.html) — [[HoloNet News Vol. 531 53|*HoloNet News Vol. 531* #53]]  ([original site](http://www.holonetnews.com/53/life/13425_1.html) is defunct)
+   [SPECIAL FEATURE: Sightings by Twang](https://web.archive.org/web/20130908225748/http://www.holonetnews.com/53/life/13425_1.html) — [[HoloNet News Vol. 531 53|*HoloNet News Vol. 531* #53]]  ([original site](http://www.holonetnews.com/53/life/13425_1.html) is defunct) (Mentioned only)
 - ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800)
 
-   [Loyalist Committee Split on Vote](https://web.archive.org/web/20020602000143/http://www.holonetnews.com/56/news/13516_3.html) — [[HoloNet News Vol. 531 56|*HoloNet News Vol. 531* #56]]  ([original site](http://www.holonetnews.com/56/news/13516_3.html) is defunct)
+   [Loyalist Committee Split on Vote](https://web.archive.org/web/20020602000143/http://www.holonetnews.com/56/news/13516_3.html) — [[HoloNet News Vol. 531 56|*HoloNet News Vol. 531* #56]]  ([original site](http://www.holonetnews.com/56/news/13516_3.html) is defunct) (Mentioned only)
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 - *[[Star Wars - Attack of the Clones Movie Storybook|Star Wars: Attack of the Clones Movie Storybook]]* (Appears in illustration)
-- [[Star Wars - Attack of the Clones Cine-Manga|*Star Wars: Attack of the Clones* Cine-Manga]] (Picture only)
+- [[Star Wars - Attack of the Clones Cine-Manga|*Star Wars: Attack of the Clones* Cine-Manga]]
+- [[Star Wars - Episode II — Attack of the Clones 3|*Star Wars: Episode II — Attack of the Clones* 3]]
 - "[[Looking In - Outward Bound|Looking In: Outward Bound]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

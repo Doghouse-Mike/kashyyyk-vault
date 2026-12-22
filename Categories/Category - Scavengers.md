@@ -1,15 +1,26 @@
 ---
 title: "Category:Scavengers"
+aliases:
+  - "Category:Scavengers"
+source: "https://starwars.fandom.com/wiki/Category:Scavengers"
+revision: 12299277
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is a category for sentients who are [[Scavenger - Legends|scavengers]]/salvagers.
 
-# Scavengers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%90%E1%83%A0%E1%83%97%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%9B%E1%83%92%E1%83%A0%E1%83%9D%E1%83%95%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Hurdac%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (155)
+## Pages in this category (158)
 
 - [[Akar Duel]]
 - [[Aksali Noll]]
@@ -22,6 +33,9 @@ tags:
 - [[Binz Scoty]]
 - [[Bohento Splinth]]
 - [[Brick (scavenger)]]
+- [[Category - Gatherers|Category:Gatherers]]
+- [[Category - Images of Junk Mavens|Category:Images of Junk Mavens]]
+- [[Category - Scrapper Guild employees|Category:Scrapper Guild employees]]
 - [[Chunkers]]
 - [[Clem Andor]]
 - [[Cyborg mech]]

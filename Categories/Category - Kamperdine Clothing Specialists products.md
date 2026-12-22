@@ -1,11 +1,16 @@
 ---
 title: "Category:Kamperdine Clothing Specialists products"
+aliases:
+  - "Category:Kamperdine Clothing Specialists products"
+source: "https://starwars.fandom.com/wiki/Category:Kamperdine_Clothing_Specialists_products"
+revision: 12803695
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kamperdine Clothing Specialists products
+For all products manufactured by [[Kamperdine Clothing Specialists - Legends|Kamperdine Clothing Specialists]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

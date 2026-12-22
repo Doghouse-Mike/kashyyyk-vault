@@ -1,11 +1,18 @@
 ---
 title: "Category:Dimok government individuals"
+aliases:
+  - "Category:Dimok government individuals"
+source: "https://starwars.fandom.com/wiki/Category:Dimok_government_individuals"
+revision: 13189480
+archived: 2026-12-21
+categories:
+  - "[[Category - Dimok government]]"
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dimok government individuals
+This category is for individuals affiliated with the [[Dimok government]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

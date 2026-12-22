@@ -1,11 +1,17 @@
 ---
 title: "Category:MD-series medical droid models"
+aliases:
+  - "Category:MD-series medical droid models"
+source: "https://starwars.fandom.com/wiki/Category:MD-series_medical_droid_models"
+revision: 15625916
+archived: 2026-12-22
+categories:
+  - "[[Category - Industrial Automaton products]]"
+  - "[[Category - Medical droid models]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# MD-series medical droid models
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

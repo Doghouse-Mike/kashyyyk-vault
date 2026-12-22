@@ -1,11 +1,16 @@
 ---
 title: "Category:Paccosh culture"
+aliases:
+  - "Category:Paccosh culture"
+source: "https://starwars.fandom.com/wiki/Category:Paccosh_culture"
+revision: 11581177
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Paccosh culture
+This category is for the culture of the [[Paccosh]] [[Species|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

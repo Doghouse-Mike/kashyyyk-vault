@@ -4,14 +4,16 @@ aliases:
   - "Emir/Legends"
   - "Emir (title)/Legends"
 source: "https://starwars.fandom.com/wiki/Emir/Legends"
-revision: 15799671
-archived: 2026-12-02
+revision: 15905733
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems titles]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"
   - "[[Category - Techno Union]]"
 counterpart: "[[Emir]]"
+government:
+  - "Confederacy of Indepedent Systems"
 continuity: "Legends"
 kind: "Titles & Ranks"
 tags:
@@ -19,15 +21,20 @@ tags:
 ---
 **Other version:** [[Emir|Canon]]
 
+> [!infobox|title] Emir
+> ![WatTambor-TCW|250](https://static.wikia.nocookie.net/starwars/images/a/ad/WatTambor-TCW.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Organizational information** | |
+> | Government | [[Confederacy of Independent Systems - Legends\|Confederacy of Indepedent Systems]][^Liberty-on-Ryloth-1] |
+> | Organization | [[Techno Union - Legends\|Techno Union]][^Liberty-on-Ryloth-1] |
+
 > "*You will not do anything until I give the order.*"\
 > "*We have our orders, Emir.*"
 >
 > ―Wat Tambor and TA-175
 >
-
-![Emir Wat Tambor|150](https://static.wikia.nocookie.net/starwars/images/a/ad/WatTambor-TCW.png/revision/latest/scale-to-width-down/800)
-
-Emir Wat Tambor
 
 **Emir** was a title used by [[Wat Tambor - Legends|Wat Tambor]], a member of the [[Separatist Council - Legends|Separatist Council]] who served as foreman of the [[Techno Union - Legends|Techno Union]][^Liberty-on-Ryloth-1] and a [[General - Legends|general]] in the [[Separatist Droid Army - Legends|Separatist Droid Army]].[^ForcesofDark-2]
 

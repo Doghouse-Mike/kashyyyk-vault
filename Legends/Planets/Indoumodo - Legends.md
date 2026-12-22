@@ -4,8 +4,8 @@ aliases:
   - "Indoumodo/Legends"
   - "Induomodo"
 source: "https://starwars.fandom.com/wiki/Indoumodo/Legends"
-revision: 15771320
-archived: 2026-12-02
+revision: 15898171
+archived: 2026-12-21
 categories:
   - "[[Category - Jungle planets]]"
   - "[[Category - Legends articles]]"
@@ -103,8 +103,8 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Indoumodo)
 - [español](https://starwars.fandom.com/es/wiki/Indoumodo/Leyendas)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Indoumodo)
-- [polski](https://www.ossus.pl/biblioteka/Indoumodo)
+- [polski](https://www.ossus.pl/biblioteka/Indoumodo/Legendy)
 
 - Related categories:
-- Indoumodo locations
-- Plants of Indoumodo
+- [[Category - Indoumodo locations|Indoumodo locations]]
+- [[Category - Plants of Indoumodo|Plants of Indoumodo]]

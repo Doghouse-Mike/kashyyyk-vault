@@ -8,8 +8,8 @@ aliases:
   - "Imperial Grand Moff Hissa"
   - "Troff"
 source: "https://starwars.fandom.com/wiki/Bertroff_Hissa"
-revision: 15795663
-archived: 2026-12-02
+revision: 15886642
+archived: 2026-12-21
 categories:
   - "[[Category - Cyborgs with prosthetics]]"
   - "[[Category - Grand Moffs of the Central Committee]]"
@@ -190,7 +190,7 @@ Hissa loses his limbs in the acid on Duro.
 
 En route to Duro, Hissa's ship encountered the [[Millennium Falcon - Legends|*Millennium Falcon*]], a vessel owned by Han Solo, hero of the Rebellion. Seeing an opportunity to gain favor with Jedgar and the Prophets, Hissa had his most skilled gunners fire on the ship, and although they caused damage to the ship, Solo was able to outmaneuver them and escape to Duro's surface. They landed on Duro, and Hissa finally learned the reason for their visit—Triclops had escaped, and Jedgar needed to recapture him. Meanwhile, Kadann had Trioculus's block of carbonite destroyed on his space station, giving the Prophets complete power over the Central Committee of Grand Moffs.[^MFMY-16]
 
-They did not know where Triclops was, though they knew he would be unable to escape the valley where [[Imperial Reprogramming Institute|his asylum]] was located without any form of vehicle. Using a massive drill, they broke through the roof of a cavern, where they encountered several of the prominent members of the Rebel Alliance, as well as Triclops and Ken, the Jedi Prince. Noticing Ken, Jedgar ordered Hissa to take the boy hostage; the Grand Moff did so, forcing Luke Skywalker to halt his attack. Skywalker dropped his weapon at Hissa's demand, though Triclops, who had joined the Rebels, used his third eye to conjure a strong magnetic force, which pulled Ken away from Hissa. Triclops then approached Hissa, hoping to take his revenge for the Moff's part in having him locked up. However, before Triclops could do him any harm, Hissa fell into a pool of acidic liquid which had leaked from [[Tiercam Dam]]. With the valley crumbling around them, the Imperials and Rebels fled, leaving Hissa practically alone, screaming in pain at the affects of the acids.[^MFMY-16]
+They did not know where Triclops was, though they knew he would be unable to escape the valley where [[Imperial Reprogramming Institute|his asylum]] was located without any form of vehicle. Using a massive drill, they broke through the roof of a cavern, where they encountered several of the prominent members of the Rebel Alliance, as well as Triclops and Ken, the Jedi Prince. Noticing Ken, Jedgar ordered Hissa to take the boy hostage; the Grand Moff did so, forcing Luke Skywalker to halt his attack. Skywalker dropped his weapon at Hissa's demand, though Triclops, who had joined the Rebels, used his third eye to conjure a strong magnetic force, which pulled Ken away from Hissa. Triclops then approached Hissa, hoping to take his revenge for the Moff's part in having him locked up. However, before Triclops could do him any harm, Hissa fell into a pool of acidic liquid which had leaked from [[Tiercan Dam]]. With the valley crumbling around them, the Imperials and Rebels fled, leaving Hissa practically alone, screaming in pain at the affects of the acids.[^MFMY-16]
 
 ### Mofference
 

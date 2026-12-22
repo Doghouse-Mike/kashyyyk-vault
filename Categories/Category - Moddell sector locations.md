@@ -1,15 +1,27 @@
 ---
 title: "Category:Moddell sector locations"
+aliases:
+  - "Category:Moddell sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Moddell_sector_locations"
+revision: 15057358
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Zuma sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Moddell sector]].
 
-# Moddell sector locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Moddell_sekt%C3%B6r%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (83)
+## Pages in this category (93)
 
 - [[Annaj]]
 - [[Annaj system]]
@@ -19,6 +31,16 @@ tags:
 - [[Ast Kikorie system]]
 - [[Ast Kikorie system - Legends|Ast Kikorie system/Legends]]
 - [[Ast Kikorie - Legends|Ast Kikorie/Legends]]
+- [[Category - Endor system locations|Category:Endor system locations]]
+- [[Category - Kuna's Eye system locations|Category:Kuna's Eye system locations]]
+- [[Category - Murk system locations|Category:Murk system locations]]
+- [[Category - Ovise system locations|Category:Ovise system locations]]
+- [[Category - Qina locations|Category:Qina locations]]
+- [[Category - Sarafur locations|Category:Sarafur locations]]
+- [[Category - Thonner locations|Category:Thonner locations]]
+- [[Category - Trindello system locations|Category:Trindello system locations]]
+- [[Category - Vasha locations|Category:Vasha locations]]
+- [[Category - Vex system locations|Category:Vex system locations]]
 - [[Din]]
 - [[Din Nebula]]
 - [[Din Nebula - Legends|Din Nebula/Legends]]

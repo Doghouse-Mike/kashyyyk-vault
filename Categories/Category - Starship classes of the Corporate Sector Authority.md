@@ -1,11 +1,23 @@
 ---
 title: "Category:Starship classes of the Corporate Sector Authority"
+aliases:
+  - "Category:Starship classes of the Corporate Sector Authority"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes_of_the_Corporate_Sector_Authority"
+revision: 14119593
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes by affiliation]]"
+  - "[[Category - Vehicle classes of the Corporate Sector Authority]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Classes of [[Starship|starship]] used by the [[Corporate Sector Authority]].
 
-# Starship classes of the Corporate Sector Authority
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_naves_estelares_de_la_ASC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

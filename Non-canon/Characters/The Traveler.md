@@ -4,8 +4,8 @@ aliases:
   - "Idzuna"
   - "Traveler"
 source: "https://starwars.fandom.com/wiki/The_Traveler"
-revision: 15687102
-archived: 2026-12-03
+revision: 15889269
+archived: 2026-12-21
 categories:
   - "[[Category - Force-sensitives]]"
   - "[[Category - Former Jedi]]"
@@ -29,6 +29,8 @@ tags:
 > | Pronouns | They/them[^Ronin-1] |
 > | Hair color | [[Color\|White]][^Ronin-1] |
 > | Eye color | White[^Ronin-1] |
+> | **Family information** | |
+> | Parent(s) | [[The Traveler's parents]][^Ronin-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Empire (Rei'izu)\|The Empire]][^Ronin-1] |
 > | Masters | [[Hanrai]][^Ronin-1] |

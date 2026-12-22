@@ -1,8 +1,8 @@
 ---
 title: "Unidentified henchman (Tatooine)"
 source: "https://starwars.fandom.com/wiki/Unidentified_henchman_(Tatooine)"
-revision: 15808457
-archived: 2026-12-03
+revision: 15889606
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Jabba's criminal empire members]]"
@@ -62,6 +62,7 @@ One of three "Corellian pirates",[^SWC-2] this character, played by [[Ron Tarr]]
 - *[[Inside the Worlds of Star Wars Trilogy]]*
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[The Making of Star Wars - The Definitive Story Behind the Original Film|The Making of Star Wars: The Definitive Story Behind the Original Film]]* (Picture only)
+- [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Tatooine – Mos Eisley Cantina]] (Picture only)
 - [SWCA: Secrets of the Mos Eisley Cantina Panel Liveblog](https://web.archive.org/web/20170106024111/https://www.starwars.com/news/swca-secrets-of-the-mos-eisley-cantina-panel-liveblog) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/swca-secrets-of-the-mos-eisley-cantina-panel-liveblog) is obsolete)
 
 ## Notes and references

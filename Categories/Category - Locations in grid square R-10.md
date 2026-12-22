@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations in grid square R-10"
+aliases:
+  - "Category:Locations in grid square R-10"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_R-10"
+revision: 12083246
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations in grid square R-10
+This category is for astronomical locations or objects located in [[Standard Galactic Grid|grid]] square R-10.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

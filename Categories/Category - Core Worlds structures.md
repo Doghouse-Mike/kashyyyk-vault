@@ -1,15 +1,27 @@
 ---
 title: "Category:Core Worlds structures"
+aliases:
+  - "Category:Core Worlds structures"
+source: "https://starwars.fandom.com/wiki/Category:Core_Worlds_structures"
+revision: 14924868
+archived: 2026-12-21
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Structures by region]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for structures located in the [[Core Worlds]].
 
-# Core Worlds structures
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AA%E1%83%94%E1%83%9C%E1%83%A2%E1%83%A0%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%A7%E1%83%90%E1%83%A0%E1%83%9D%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%92%E1%83%94%E1%83%91%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Merkez_D%C3%BCnyalar_yap%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (73)
+## Pages in this category (77)
 
 - [['Aven's Rest'|"Aven's Rest"]]
 - [[Aldera cathedral]]
@@ -20,6 +32,10 @@ tags:
 - [[Breedery]]
 - [[Calrissians' place]]
 - [[Capitol building (Hanna City)]]
+- [[Category - Coruscant buildings|Category:Coruscant buildings]]
+- [[Category - Coruscant rooms|Category:Coruscant rooms]]
+- [[Category - Coruscant spaceports|Category:Coruscant spaceports]]
+- [[Category - Space stations in the Core Worlds|Category:Space stations in the Core Worlds]]
 - [[Chandrilan temple]]
 - [[CoGint building]]
 - [[Coronet City comms tower]]

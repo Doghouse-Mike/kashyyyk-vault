@@ -1,11 +1,18 @@
 ---
 title: "Category:Dauntless-class heavy cruisers"
+aliases:
+  - "Category:Dauntless-class heavy cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Dauntless-class_heavy_cruisers"
+revision: 14094978
+archived: 2026-12-21
+categories:
+  - "[[Category - Heavy cruisers]]"
+  - "[[Category - SoroSuub Corporation products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dauntless-class heavy cruisers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

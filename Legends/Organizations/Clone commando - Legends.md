@@ -7,8 +7,8 @@ aliases:
   - "Rebublic Commandos"
   - "Republic Commandos"
 source: "https://starwars.fandom.com/wiki/Clone_commando/Legends"
-revision: 15875808
-archived: 2026-12-02
+revision: 15905960
+archived: 2026-12-21
 categories:
   - "[[Category - Clone trooper variants]]"
   - "[[Category - Legends articles]]"
@@ -42,7 +42,7 @@ tags:
 
 When [[Order 66 - Legends|Order 66]] was issued by [[Supreme Chancellor - Legends|Chancellor]] [[Palpatine - Legends|Palpatine]] near the conclusion of the [[Clone Wars - Legends|Clone Wars]], the [[Jedi Order - Legends|Jedi Order]] became targeted for [[Great Jedi Purge - Legends|extermination]] while Palpatine brought a swift end to the [[Galactic Republic - Legends|Old Republic]] by declaring himself [[Galactic Emperor - Legends|emperor]] of the [[Galactic Empire - Legends|first Galactic Empire]]. The remaining Republic commandos were rechristened as Imperial commandos and incorporated into a [[Imperial Commando Special Unit|special forces unit]] attached to the [[501st Legion - Legends|501st Legion]], under the command of the [[Sith Lord - Legends|Sith Lord]] [[Anakin Skywalker - Legends|Darth Vader]].
 
-However, a minority of commandos refused to comply with Order 66, either out of sympathy for the [[Jedi - Legends|Jedi]] or due to other personal reasons. For instance, [[Ion Team]] did not carry out the command to kill their Jedi officers, viewing it as an invalid order and not believing that the Jedi would betray the Republic, and instead opted to ensure the survival of [[Jedi General - Legends|General]] [[Roan Shryne]]. Other commandos fled to [[Mandalore - Legends|Mandalore]], choosing to go into hiding rather than serve as the enforcers of the Emperor's [[New Order - Legends|New Order]].
+However, a minority of commandos refused to comply with Order 66, either out of sympathy for the [[Jedi - Legends|Jedi]] or due to other personal reasons. For instance, [[Ion Team]] did not carry out the command to kill their Jedi officers, viewing it as an invalid order and not believing that the Jedi would betray the Republic, and instead opted to ensure the survival of [[Jedi General - Legends|General]] [[Roan Shryne - Legends|Roan Shryne]]. Other commandos fled to [[Mandalore - Legends|Mandalore]], choosing to go into hiding rather than serve as the enforcers of the Emperor's [[New Order - Legends|New Order]].
 
 ## History
 
@@ -118,7 +118,7 @@ An Imperial Commando of the 501st Legion.
 
 Under the 501st Legion, the Imperial commandos were divided into slightly larger squads than the "*pods*" that operated under the Old Republic. [[Galaar Squad]] and Omega Squad were combined into the Imperial [[Squad 40]]. Due to the commando casualties in the Clone Wars and the traitors that deserted the Empire, it was clear that the Imperial commandos' ranks could not be filled only by the first generation commandos that served under the Republic. In addition to the remaining commandos, the 501st Special Unit was also composed of regular clones grown from the Spaarti cylinders, much to the dismay of the original clone commandos.[^IC501-2]
 
-As previously mentioned, not all of the Republic commandos chose to obey Order 66. A small minority of commandos disregarded the command from the [[Office of the Supreme Chancellor - Legends|highest level of Republic authority]], either out of sympathy for the Jedi Order or due to different personal reasons. With the exception of [[Niner Skirata|IC-1309]] and IC-1136, the remaining commandos of Omega Squad fled in exile to [[Mandalore - Legends|Mandalore]]. Due to the influence of [[Sergeant - Legends|Sergeant]] [[Kal Skirata]], who introduced them to Mandalorian culture, Omega Squad's commandos had been harboring thoughts of desertion for some time prior to Order 66. Instead of serving Emperor Palpatine, they opted to start a new life on Mandalore while also living as fugitives.[^Order66-9] Also, the Republic commandos of [[Ion Team]] regarded Order 66 as an invalid command and refused to execute their [[Jedi General - Legends|Jedi officer]] [[Roan Shryne]]. But unlike the deserters who retreated into hiding on Mandalore, Ion Team was unable to escape from the Empire's wrath. With the 501st Legion behind him, Darth Vader confronted Ion Team and personally killed two of its members; the remaining two commandos were captured alive by the 501st stormtroopers.[^Dark-Lord-11]
+As previously mentioned, not all of the Republic commandos chose to obey Order 66. A small minority of commandos disregarded the command from the [[Office of the Supreme Chancellor - Legends|highest level of Republic authority]], either out of sympathy for the Jedi Order or due to different personal reasons. With the exception of [[Niner Skirata|IC-1309]] and IC-1136, the remaining commandos of Omega Squad fled in exile to [[Mandalore - Legends|Mandalore]]. Due to the influence of [[Sergeant - Legends|Sergeant]] [[Kal Skirata]], who introduced them to Mandalorian culture, Omega Squad's commandos had been harboring thoughts of desertion for some time prior to Order 66. Instead of serving Emperor Palpatine, they opted to start a new life on Mandalore while also living as fugitives.[^Order66-9] Also, the Republic commandos of [[Ion Team]] regarded Order 66 as an invalid command and refused to execute their [[Jedi General - Legends|Jedi officer]] [[Roan Shryne - Legends|Roan Shryne]]. But unlike the deserters who retreated into hiding on Mandalore, Ion Team was unable to escape from the Empire's wrath. With the 501st Legion behind him, Darth Vader confronted Ion Team and personally killed two of its members; the remaining two commandos were captured alive by the 501st stormtroopers.[^Dark-Lord-11]
 
 ## Training
 
@@ -360,4 +360,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Clone_comando)
 
 - Related categories:
-- Clone commandos
+- [[Category - Clone commandos|Clone commandos]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:Locations in grid square T-9"
+aliases:
+  - "Category:Locations in grid square T-9"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_T-9"
+revision: 12125590
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations in grid square T-9
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

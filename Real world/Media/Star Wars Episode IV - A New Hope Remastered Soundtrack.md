@@ -3,8 +3,8 @@ title: "Star Wars Episode IV: A New Hope Remastered Soundtrack"
 aliases:
   - "Star Wars Episode IV: A New Hope Remastered Soundtrack"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Episode_IV:_A_New_Hope_Remastered_Soundtrack"
-revision: 15761958
-archived: 2026-12-03
+revision: 15898712
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Film soundtracks]]"
@@ -88,3 +88,7 @@ Total Time: 74:58
 [^jwfan-remasters-thread-3]: [Remasters of the First 6 Star Wars Soundtracks now available (Shawn Murphy / Disney Records 2018)](https://www.jwfan.com/forums/index.php?/topic/28377-remasters-of-the-first-6-star-wars-soundtracks-now-available-shawn-murphy-disney-records-2018/page/45/#comment-1894655) on [www.jwfan.com](https://www.jwfan.com) ([[June 27]], [[2022]]) ([backup link](https://web.archive.org/web/20220627150402/https://www.jwfan.com/forums/index.php?/topic/28377-remasters-of-the-first-6-star-wars-soundtracks-now-available-shawn-murphy-disney-records-2018/page/45/#comment-1894655))
 [^disney-marketing-video-on-remasters-4]: [John Williams - Star Wars: Remastering The Score](https://www.youtube.com/watch?v=WSOzvCtaHmg) on the official Disney Music VEVO [YouTube channel](https://www.youtube.com/@DisneyMusicVEVO) ([backup link](https://web.archive.org/web/20220627150647/https://www.youtube.com/watch?v=WSOzvCtaHmg))
 [^1-5]: [Disney Music Group Set To Release First 6 Remastered Star Wars Original Motion Picture Soundtracks On May 4](https://www.prnewswire.com/news-releases/disney-music-group-set-to-release-first-6-remastered-star-wars-original-motion-picture-soundtracks-on-may-4-300617275.html) on [www.prnewswire.com](https://www.prnewswire.com) ([[March 21]], [[2018]]) ([backup link](https://web.archive.org/web/20230102013031/https://www.prnewswire.com/news-releases/disney-music-group-set-to-release-first-6-remastered-star-wars-original-motion-picture-soundtracks-on-may-4-300617275.html))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_IV_%E2%80%94_%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%98%E1%83%9B%E1%83%94%E1%83%93%E1%83%98_(%E1%83%A1%E1%83%90%E1%83%A3%E1%83%9C%E1%83%93%E1%83%A2%E1%83%A0%E1%83%94%E1%83%99%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%94%E1%83%9B%E1%83%90%E1%83%A1%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%29)

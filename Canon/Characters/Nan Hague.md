@@ -3,8 +3,8 @@ title: "Nan Hague"
 aliases:
   - "Nan"
 source: "https://starwars.fandom.com/wiki/Nan_Hague"
-revision: 15714545
-archived: 2026-12-02
+revision: 15896385
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Deserters]]"
@@ -150,3 +150,4 @@ Nan first appeared in the young-adult novel *[[The High Republic - Into the Dark
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Nan_Hague)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9C%E1%83%94%E1%83%9C_%E1%83%B0%E1%83%94%E1%83%98%E1%83%92%E1%83%98)

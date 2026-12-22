@@ -3,8 +3,8 @@ title: "Star Wars: Knight Errant: Deluge"
 aliases:
   - "Star Wars: Knight Errant: Deluge"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knight_Errant:_Deluge"
-revision: 15686390
-archived: 2026-12-03
+revision: 15893711
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Horse Comics comic miniseries]]"
   - "[[Category - Legends comic miniseries]]"
@@ -98,7 +98,7 @@ By then, the floods were receding and the planet was drying up. Kerra also recon
 
 [^Dark-Horse-1]: [Star Wars: Knight Errant—Deluge #1 (Joe Quinones cover)](https://www.darkhorse.com/Comics/17-780/Star-Wars-Knight-Errant-Deluge-1-Joe-Quinones-cover) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20211231185824/https://www.darkhorse.com/Comics/17-780/Star-Wars-Knight-Errant-Deluge-1-Joe-Quinones-cover))
 [^Dark-Horse5-2]: [Star Wars: Knight Errant—Deluge #5](https://www.darkhorse.com/Comics/17-785/Star-Wars-Knight-Errant-Deluge-5) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102070440/https://www.darkhorse.com/Comics/17-785/Star-Wars-Knight-Errant-Deluge-5))
-[^Miller-Blog-3]: [Double duty: John Jackson Miller pens Star Wars: Knight Errant novel and comics series!](https://blog.farawaypress.com/2010/02/double-duty-john-jackson-miller-pens.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20100216120056/https://blog.farawaypress.com/2010/02/double-duty-john-jackson-miller-pens.html))
+[^Miller-Blog-3]: [Double duty: John Jackson Miller pens Star Wars: Knight Errant novel and comics series!](https://blog.farawaypress.com/2010/02/double-duty-john-jackson-miller-pens.html) on [blog.farawaypress.com](https://blog.farawaypress.com) ([backup link](https://web.archive.org/web/20100216120056/https://blog.farawaypress.com/2010/02/double-duty-john-jackson-miller-pens.html))
 
 \
 
@@ -109,4 +109,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Knight_Errant:_Deluge)
 
 - Related categories:
-- Star Wars: Knight Errant: Deluge issues
+- [[Category - Star Wars - Knight Errant - Deluge issues|Star Wars: Knight Errant: Deluge issues]]

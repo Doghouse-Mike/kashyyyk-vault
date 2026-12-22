@@ -1,15 +1,28 @@
 ---
 title: "Category:Insects"
+aliases:
+  - "Category:Insects"
+source: "https://starwars.fandom.com/wiki/Category:Insects"
+revision: 13847988
+archived: 2026-12-22
+categories:
+  - "[[Category - Arthropods]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Insect - Legends|Insects]]. As with all creature categories, please only add **species**, not individual creatures.
 
-# Insects
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Insekten)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Insectos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Insecto%C3%AFdes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%AC%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:B%C3%B6cekler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (295)
+## Pages in this category (304)
 
 - [[Ant]]
 - [[Ant - Legends|Ant/Legends]]
@@ -53,6 +66,14 @@ tags:
 - [[Capupi fly]]
 - [[Carapod]]
 - [[Carrion insect]]
+- [[Category - Bees|Category:Bees]]
+- [[Category - Beetles|Category:Beetles]]
+- [[Category - Caterpillars|Category:Caterpillars]]
+- [[Category - Fleas|Category:Fleas]]
+- [[Category - Flying insects|Category:Flying insects]]
+- [[Category - Gnats|Category:Gnats]]
+- [[Category - Maggots|Category:Maggots]]
+- [[Category - Termites|Category:Termites]]
 - [[Caterpillar]]
 - [[Centipede - Legends|Centipede/Legends]]
 - [[Charr ant]]
@@ -197,7 +218,8 @@ tags:
 - [[Pelko bug]]
 - [[Phidna]]
 - [[Phidna - Legends|Phidna/Legends]]
-- [[Pisto]]
+- [[Pisto (2)|Pisto]]
+- [[Pisto - Legends|Pisto/Legends]]
 - [[Plague wasp]]
 - [[Polywing]]
 - [[Praying mantis]]

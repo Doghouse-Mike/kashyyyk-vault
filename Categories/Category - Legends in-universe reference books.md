@@ -1,11 +1,17 @@
 ---
 title: "Category:Legends in-universe reference books"
+aliases:
+  - "Category:Legends in-universe reference books"
+source: "https://starwars.fandom.com/wiki/Category:Legends_in-universe_reference_books"
+revision: 15782310
+archived: 2026-12-22
+categories:
+  - "[[Category - In-universe source material]]"
+  - "[[Category - Legends reference books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Legends in-universe reference books
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

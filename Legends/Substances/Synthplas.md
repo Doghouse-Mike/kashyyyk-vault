@@ -1,8 +1,8 @@
 ---
 title: "Synthplas"
 source: "https://starwars.fandom.com/wiki/Synthplas"
-revision: 13909348
-archived: 2026-12-03
+revision: 15889084
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Substances]]"
@@ -11,7 +11,7 @@ kind: "Substances"
 tags:
   - fandom/starwars
 ---
-**Synthplas** was a flexible building material.
+**Synthplas** was a flexible building material.[^tuf-1]
 
 ## Appearances
 
@@ -23,6 +23,10 @@ tags:
 ## Sources
 
 - *[[Coruscant and the Core Worlds]]*
+
+## Notes and references
+
+[^tuf-1]: *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]*
 
 In other languages
 

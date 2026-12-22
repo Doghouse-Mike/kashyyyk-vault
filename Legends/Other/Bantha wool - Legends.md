@@ -3,8 +3,8 @@ title: "Bantha wool/Legends"
 aliases:
   - "Bantha wool/Legends"
 source: "https://starwars.fandom.com/wiki/Bantha_wool/Legends"
-revision: 15135447
-archived: 2026-12-02
+revision: 15893158
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"
@@ -20,6 +20,7 @@ tags:
 
 ## Appearances
 
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]])
 - "[[Of Possible Futures - The Tale of Zuckuss and 4-LOM|Of Possible Futures: The Tale of Zuckuss and 4-LOM]]" — *[[Tales of the Bounty Hunters]]* (First appearance)
 - *[[Legacy of the Force - Bloodlines|Legacy of the Force: Bloodlines]]* (Mentioned only)
 

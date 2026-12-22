@@ -4,8 +4,8 @@ aliases:
   - "Pistoeka sabotage droid/Legends"
   - "Melon droid"
 source: "https://starwars.fandom.com/wiki/Pistoeka_sabotage_droid/Legends"
-revision: 15787199
-archived: 2026-12-02
+revision: 15905913
+archived: 2026-12-21
 categories:
   - "[[Category - Colicoid Creation Nest products]]"
   - "[[Category - Droid models of the Confederacy of Independent Systems]]"
@@ -70,7 +70,7 @@ Buzz [[Droid - Legends|droids]] attacking Obi-Wan Kenobi's Eta-2 *Actis*-class J
 
 Buzz droids were intended to disable instead of destroy their targets. Since they were so effective when being deployed by [[Droid tri-fighter - Legends|droid tri-fighters]], the CIS retrofitted a number of *Vulture* droids to carry them as well. The buzz droids also had simple maneuvering jets that helped them to move while still encased within their spheres. Once they came into contact with an enemy [[Starship - Legends|starship]], they would use a magnetic leg to gain a foothold. The outer shell was coated with a heat dissipating alloy that allowed it to penetrate enemy shields; it was also constructed of shock-absorbing materials.
 
-The buzz droid's design was based off the [[Pisto|pisto]], a pest that lived in tropical regions on the [[Planet - Legends|planet]] [[Colla IV - Legends|Colla IV]]. When pressed for more droids by the Confederacy, the [[Colicoid - Legends|Colicoids]] took their existing repair droids and modified them to be [[Saboteur - Legends|saboteurs]].[^NEGTD-8]
+The buzz droid's design was based off the [[Pisto - Legends|pisto]], a pest that lived in tropical regions on the [[Planet - Legends|planet]] [[Colla IV - Legends|Colla IV]]. When pressed for more droids by the Confederacy, the [[Colicoid - Legends|Colicoids]] took their existing repair droids and modified them to be [[Saboteur - Legends|saboteurs]].[^NEGTD-8]
 
 They apparently communicated through chattering, as shown when a group of buzz droids cut off the dome head of [[R4-P17 - Legends|R4-P17]], [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi's]] [[Astromech droid - Legends|astromech droid]], during the [[Battle of Coruscant - Legends|Battle of Coruscant]].[^ROTS-7]
 
@@ -182,17 +182,14 @@ A buzz droid nearly hit by [[Laser cannon - Legends|laser cannon]] fire
 
    [buzz droid](https://web.archive.org/web/20101005095427/http://starwars.com/databank/droid/buzzdroid/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/droid/buzzdroid/index.html) is defunct)
 - [[The Official Star Wars Fact File Part 1 (2013)|*The Official Star Wars Fact File Part* 1 (2013)]] BUZ 1-2: Pistoeka Sabotage Droid: Buzz Droid
-
-   [BNI-393](https://web.archive.org/web/20131130124738/http://starwars.com/explore/encyclopedia/characters/bni-393) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bni-393) is defunct) (as "buzz droids")
-
-   [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct)
-
-   [vulture droid](https://web.archive.org/web/20140223021940/http://starwars.com/explore/encyclopedia/technology/vulturedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vulturedroid) is defunct)
+- [BNI-393](https://web.archive.org/web/20131130124738/http://starwars.com/explore/encyclopedia/characters/bni-393) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bni-393) is defunct) (as "buzz droids")
+- [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct)
+- [vulture droid](https://web.archive.org/web/20140223021940/http://starwars.com/explore/encyclopedia/technology/vulturedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vulturedroid) is defunct)
 
 ## Notes and references
 
 [^CharEnc-1]: *[[Star Wars Character Encyclopedia]]*
-[^encyclopedia-2]:  [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct)
+[^encyclopedia-2]: [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct)
 [^Starships-and-Vehicles-of-Revenge-of-the-Sith-3]: [Starships and Vehicles of *Revenge of the Sith*](https://web.archive.org/web/20051203211106/http://www.wizards.com/default.asp?x=starwars/article/sw20050811a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050811a) is defunct)
 [^H2H-4]: *[[Star Wars - Head-to-Head Tag Teams|Star Wars: Head-to-Head Tag Teams]]*
 [^databank-5]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [buzz droid](https://web.archive.org/web/20101005095427/http://starwars.com/databank/droid/buzzdroid/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/droid/buzzdroid/index.html) is defunct)

@@ -1,11 +1,17 @@
 ---
 title: "Category:Starlyte Station locations"
+aliases:
+  - "Category:Starlyte Station locations"
+source: "https://starwars.fandom.com/wiki/Category:Starlyte_Station_locations"
+revision: 9129686
+archived: 2026-12-22
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starlyte Station locations
+For all locations on [[Starlyte Station]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

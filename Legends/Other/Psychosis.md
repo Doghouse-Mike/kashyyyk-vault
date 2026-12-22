@@ -1,8 +1,8 @@
 ---
 title: "Psychosis"
 source: "https://starwars.fandom.com/wiki/Psychosis"
-revision: 14417486
-archived: 2026-12-02
+revision: 15905856
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mental conditions]]"
@@ -12,7 +12,7 @@ tags:
 ---
 **Psychosis** was a malady of the mental faculties suffered by multiple [[Species - Legends|species]] of the [[The galaxy - Legends|galaxy]].
 
-[[Durge - Legends|Durge]] was known to suffer a variation known as [[Cybernetic psychosis|cybernetic psychosis]] and [[Cloning - Legends|clones]] would suffer from [[Clone madness|clone madness]], a precursor to psychosis. [[Entechment rig|Entechment rigs]] could also drive a being to psychosis.
+[[Durge - Legends|Durge]] was known to suffer a variation known as [[Cybernetic psychosis|cybernetic psychosis]] and [[Cloning - Legends|clones]] would suffer from [[Clone madness - Legends|clone madness]], a precursor to psychosis. [[Entechment rig|Entechment rigs]] could also drive a being to psychosis.
 
 ## Appearances
 

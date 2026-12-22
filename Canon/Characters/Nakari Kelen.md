@@ -3,8 +3,8 @@ title: "Nakari Kelen"
 aliases:
   - "Nakari"
 source: "https://starwars.fandom.com/wiki/Nakari_Kelen"
-revision: 15635297
-archived: 2026-12-02
+revision: 15901834
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Canon articles]]"

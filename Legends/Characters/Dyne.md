@@ -3,8 +3,8 @@ title: "Dyne"
 aliases:
   - "Captain Dyne"
 source: "https://starwars.fandom.com/wiki/Dyne"
-revision: 15870585
-archived: 2026-12-02
+revision: 15905184
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic intelligence personnel]]"
   - "[[Category - Galactic Republic military officers]]"

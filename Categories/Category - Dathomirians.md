@@ -1,11 +1,22 @@
 ---
 title: "Category:Dathomirians"
+aliases:
+  - "Category:Dathomirians"
+source: "https://starwars.fandom.com/wiki/Category:Dathomirians"
+revision: 12948634
+archived: 2026-12-21
+categories:
+  - "[[Category - Nightsister culture]]"
+  - "[[Category - Zabrak]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Dathomirian]] ([[Dathomirian - Legends|Legends]]) [[Species|species]]. For the inhabitants of [[Dathomir - Legends|Dathomir]], see [[Category - Dathomir residents|Category:Dathomir residents]].
 
-# Dathomirians
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Dathomirianos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%97%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A0%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

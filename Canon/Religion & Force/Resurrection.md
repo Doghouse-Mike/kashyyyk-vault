@@ -1,8 +1,8 @@
 ---
 title: "Resurrection"
 source: "https://starwars.fandom.com/wiki/Resurrection"
-revision: 15717387
-archived: 2026-12-03
+revision: 15901370
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Stubs]]"
@@ -29,7 +29,7 @@ When [[Obi-Wan Kenobi]], [[Anakin Skywalker]], and Skywalker's [[Padawan]] [[Ahs
 
 The [[Nightsisters]] could arrange a special ritual to resuscitate the dead in the form of [[Nightsister Zombie|zombies]].[^Massacre-3] After her death, her lover [[Quinlan Vos]] brought her body to [[Dathomir]] where her body laid to rest. Although his words gave a gift to [[Asajj Ventress]] where Mother [[Talzin]] gave her the option to join her sisters in the afterlife or return to the land of the living but never see Vos again, Ventress chose the latter and was brought back in the [[Imperial Era]].[^A-Way-Forward-4] [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]] considered death and resurrection as common deceptions played out by both Nightsister and Jedi.[^Part-Six-Far-Far-Away-1]
 
-During the [[Battle of Endor]], [[Darth Sidious]], publicly known as [[Galactic Emperor|Emperor]] Palpatine, died aboard the [[DS-2 Death Star II Mobile Battle Station|second Death Star]]. However, the dark side of the Force gave rise to [[Transference|powers]] which allowed him to return from the grave seeking further [[Immortality|immortality]] until the resurrected [[Sith Lord]] was eventually permanently destroyed and killed during the [[Battle of Exegol]] by [[Rey Skywalker|Rey]], his granddaughter. Although Rey died herself, [[Ben Solo]] uses the Force to revive Rey, only to sacrifice himself in the effort to resurrect her.[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-5]
+During the [[Battle of Endor]], [[Darth Sidious]], the [[Dark Lord of the Sith]] publicly known as [[Galactic Emperor|Emperor]] Palpatine, died aboard the [[DS-2 Death Star II Mobile Battle Station|second Death Star]]. However, the dark side of the Force gave rise to [[Transference|powers]] which allowed him to return from the grave seeking further [[Immortality|immortality]] until the resurrected [[Sith Lord]] was eventually permanently destroyed and killed during the [[Battle of Exegol]] by [[Rey Skywalker|Rey]], his granddaughter. Although Rey died herself, [[Ben Solo]] uses the Force to revive Rey, only to sacrifice himself in the effort to resurrect her.[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-5]
 
 ## Appearances
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Galactic Republic ministries and bureaus"
+aliases:
+  - "Category:Galactic Republic ministries and bureaus"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_ministries_and_bureaus"
+revision: 15283548
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Republic ministries and bureaus
+This category is for ministries and bureaus of the [[Galactic Republic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

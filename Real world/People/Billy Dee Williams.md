@@ -3,8 +3,8 @@ title: "Billy Dee Williams"
 aliases:
   - "William December Williams"
 source: "https://starwars.fandom.com/wiki/Billy_Dee_Williams"
-revision: 15503147
-archived: 2026-12-02
+revision: 15901686
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Lando Calrissian]]"
   - "[[Category - Dark Empire voice actors]]"
@@ -112,6 +112,7 @@ After *The Rise of Skywalker*'s release in late 2019, when Williams was asked if
 
 ## Sources
 
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - *[[The Jedi Master's Quizbook]]*
 - ![LFCMlogo|43](https://static.wikia.nocookie.net/starwars/images/e/ee/LFCMlogo.jpg/revision/latest/scale-to-width-down/800)
 

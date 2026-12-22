@@ -1,11 +1,20 @@
 ---
 title: "Category:Star Wars: Shatterpoint Squad Packs"
+aliases:
+  - "Category:Star Wars: Shatterpoint Squad Packs"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Shatterpoint_Squad_Packs"
+revision: 14347306
+archived: 2026-12-22
+categories:
+  - "[[Category - Miniatures game expansion packs]]"
+  - "[[Category - Star Wars - Shatterpoint]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Star Wars: Shatterpoint Squad Packs
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars:_Shatterpoint_Squad_Packs)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

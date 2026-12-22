@@ -1,8 +1,8 @@
 ---
 title: "Freetown Marshal's office"
 source: "https://starwars.fandom.com/wiki/Freetown_Marshal's_office"
-revision: 15709051
-archived: 2026-12-02
+revision: 15887693
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Law enforcement agencies]]"

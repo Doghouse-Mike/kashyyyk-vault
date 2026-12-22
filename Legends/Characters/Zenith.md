@@ -1,8 +1,8 @@
 ---
 title: "Zenith"
 source: "https://starwars.fandom.com/wiki/Zenith"
-revision: 15781624
-archived: 2026-12-03
+revision: 15887961
+archived: 2026-12-21
 categories:
   - "[[Category - Balmorran resistance members]]"
   - "[[Category - Freedom fighters]]"
@@ -85,13 +85,14 @@ In game update 6.2.1 for [[Star Wars - The Old Republic - Onslaught|*Onslaught*]
 - *[[Star Wars - The Old Republic - Shadow of Revan|Star Wars: The Old Republic: Shadow of Revan]]*
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
 
    [PAX East Trailer: Fate of the Galaxy](https://www.swtor.com/info/news/news-article/20110311) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20181123153029/https://www.swtor.com/info/news/news-article/20110311))
-- [Zenith](https://www.swtor.com/holonet/companions/zenith) on [[The Holonet|*The Old Republic* Holonet]] ([backup link](https://web.archive.org/web/20190517200011/https://www.swtor.com/holonet/companions/zenith))
+- [Zenith](https://web.archive.org/web/20190517200011/https://www.swtor.com/holonet/companions/zenith) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](https://www.swtor.com/holonet/companions/zenith) is defunct)
 - *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Valltii"
+aliases:
+  - "Category:Valltii"
+source: "https://starwars.fandom.com/wiki/Category:Valltii"
+revision: 12008770
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Valltii
+This category is for members of the **[[Valltii]]** species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

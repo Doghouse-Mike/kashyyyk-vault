@@ -1,9 +1,10 @@
 ---
 title: "Tannery"
 source: "https://starwars.fandom.com/wiki/Tannery"
-revision: 15785705
-archived: 2026-12-03
+revision: 15895288
+archived: 2026-12-21
 categories:
+  - "[[Category - Industrial facilities]]"
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Vehrdampat locations]]"
 type: "Tannery"
@@ -13,6 +14,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|location] Tannery
+> ![Tannery|250](https://static.wikia.nocookie.net/starwars/images/7/7c/Tannery.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **General information** | |
@@ -23,7 +26,7 @@ The **Tannery** was a type of tannery which was located in [[Vehrdampat]] on the
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

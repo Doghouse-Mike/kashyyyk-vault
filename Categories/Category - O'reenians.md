@@ -1,11 +1,17 @@
 ---
 title: "Category:O'reenians"
+aliases:
+  - "Category:O'reenians"
+source: "https://starwars.fandom.com/wiki/Category:O'reenians"
+revision: 7682499
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# O'reenians
+This category is for [[O'reenian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

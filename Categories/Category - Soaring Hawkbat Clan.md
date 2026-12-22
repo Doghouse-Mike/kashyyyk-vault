@@ -1,11 +1,17 @@
 ---
 title: "Category:Soaring Hawkbat Clan"
+aliases:
+  - "Category:Soaring Hawkbat Clan"
+source: "https://starwars.fandom.com/wiki/Category:Soaring_Hawkbat_Clan"
+revision: 8632977
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi clans]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Soaring Hawkbat Clan
+This category is for the members of the [[Soaring Hawkbat Clan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

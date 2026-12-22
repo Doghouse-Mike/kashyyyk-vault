@@ -1,11 +1,18 @@
 ---
 title: "Category:Trade Federation corporations"
+aliases:
+  - "Category:Trade Federation corporations"
+source: "https://starwars.fandom.com/wiki/Category:Trade_Federation_corporations"
+revision: 13643527
+archived: 2026-12-22
+categories:
+  - "[[Category - Companies by affiliation]]"
+  - "[[Category - Trade Federation organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trade Federation corporations
+For companies affiliated with the [[Trade Federation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

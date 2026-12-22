@@ -1,8 +1,8 @@
 ---
 title: "Byllura"
 source: "https://starwars.fandom.com/wiki/Byllura"
-revision: 15103177
-archived: 2026-12-02
+revision: 15898716
+archived: 2026-12-21
 categories:
   - "[[Category - Arboreal planets]]"
   - "[[Category - Confederacy of Independent Systems planets]]"
@@ -57,7 +57,7 @@ tags:
 > | Terrain | • Plateaus[^Knight-Errant-3]<br>• [[Forest - Legends\|Rainforests]][^Knight-Errant-3]<br>• [[Ocean - Legends\|Oceans]][^Knight-Errant-3] |
 > | Points of interest | [[The Loft]][^Knight-Errant-3] |
 > | **Societal information** | |
-> | Other species | • [[Caamasi - Legends\|Caamasi]][^Knight-Errant-3]<br>• [[Celegian - Legends\|Celegians]][^Knight-Errant-3]<br>• [[Duro - Legends\|Duros]][^Knight-Errant-3]<br>• [[Ithorian - Legends\|Ithorians]][^Knight-Errant-3]<br>• [[Sullustan - Legends\|Sullustans]][^Knight-Errant-3]<br>• [[Krevaaki]][^Knight-Errant-3] |
+> | Other species | • [[Caamasi - Legends\|Caamasi]][^Knight-Errant-3]<br>• [[Celegian - Legends\|Celegians]][^Knight-Errant-3]<br>• [[Duros - Legends\|Duros]][^Knight-Errant-3]<br>• [[Ithorian - Legends\|Ithorians]][^Knight-Errant-3]<br>• [[Sullustan - Legends\|Sullustans]][^Knight-Errant-3]<br>• [[Krevaaki]][^Knight-Errant-3] |
 > | Major cities | [[Hestobyll]][^Knight-Errant-3] |
 > | Affiliation | • [[Chagras Hegemony]][^Knight-Errant-Gazetteer-4]<br>• [[Dyarchy]][^Knight-Errant-3]<br>• [[Arkadianate]][^Knight-Errant-3]<br>• [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^EAOC-1] |
 

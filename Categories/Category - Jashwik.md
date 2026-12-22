@@ -1,11 +1,17 @@
 ---
 title: "Category:Jashwik"
+aliases:
+  - "Category:Jashwik"
+source: "https://starwars.fandom.com/wiki/Category:Jashwik"
+revision: 7682663
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jashwik
+This category is for [[Jashwik]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

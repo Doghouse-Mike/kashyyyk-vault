@@ -3,8 +3,8 @@ title: "July 13"
 aliases:
   - "Jul 13"
 source: "https://starwars.fandom.com/wiki/July_13"
-revision: 15669667
-archived: 2026-12-02
+revision: 15892998
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -25,6 +25,7 @@ tags:
 - [[2011]] – [[Invasion - Revelations 1|*Invasion: Revelations* 1]] published.
 - 2011 – *[[Star Wars - Knight Errant Volume 1 - Aflame|Star Wars: Knight Errant Volume 1: Aflame]]* published.
 - [[2015]] – [[Motive Studios]] is founded.
+- [[2016]] – [[Ken Hiller]] dies.[^Ken-Hiller-3]
 - [[2018]] – [[Sutā Wōzu Kūso Kagaku Dokuhon (2018)|*Sutā Wōzu Kūso Kagaku Dokuhon* (2018)]] published.
 - [[2020]] – [[Grant Imahara]] dies.
 - [[2021]] – *[[Star Wars - Make Your Own Pop-Up Book - Ghoul-actic Halloween|Star Wars: Make Your Own Pop-Up Book: Ghoul-actic Halloween]]* published.
@@ -37,6 +38,7 @@ tags:
 
 [^Harrison-Ford-1]: *[[This Week! in Star Wars]]* [The Bad Batch Returns, Your Photos of The Child, and More!](https://www.youtube.com/watch?v=EU-glArwz-U) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200716192443/https://www.youtube.com/watch?v=EU-glArwz-U)) ([Posted on StarWars.com](https://web.archive.org/web/20200718152410/https://www.starwars.com/video/the-bad-batch-returns-your-photos-of-the-child-and-more))
 [^R-J-Palacio-2]: [[R.J. Palacio]] ([@rjpalacio](https://twitter.com/rjpalacio)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/rjpalacio/status/661308283928649729)) (screenshot)
+[^Ken-Hiller-3]: [Ken Hiller](https://web.archive.org/web/20240220053029/https://www.harpermorrismemorialchapel.com/obituary/4240298) on Harper-Morris Memorial Chapel ([original page](https://www.harpermorrismemorialchapel.com/obituary/4240298) now obsolete)
 
 ## External links
 

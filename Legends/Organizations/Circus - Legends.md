@@ -4,8 +4,8 @@ aliases:
   - "Circus/Legends"
   - "Carnival"
 source: "https://starwars.fandom.com/wiki/Circus/Legends"
-revision: 15760790
-archived: 2026-12-02
+revision: 15892966
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Performing arts organizations]]"
@@ -48,6 +48,7 @@ A popular event at a circus was for a rancor to hold a large log with a Twi'lek 
 
    [Circus Horrificus Turns Horrific](https://web.archive.org/web/20130728121810/http://www.holonetnews.com/52/regional/13418_3.html) — [[HoloNet News Vol. 531 52|*HoloNet News Vol. 531* #52]]  ([original site](http://www.holonetnews.com/52/regional/13418_3.html) is defunct)
 - [[Shatterpoint (novel)|*Shatterpoint*]] (and [[Shatterpoint (unabridged audiobook)|unabridged audiobook]]) (Mentioned only)
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (as carnival) (Mentioned only)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bound for Rescue]]"
 - *[[Labyrinth of Evil]]* (and [[Labyrinth of Evil (unabridged audiobook)|unabridged audiobook]]) (Mentioned only)
 - *[[Jedi Dawn]]* (Mentioned only)
@@ -73,4 +74,4 @@ A popular event at a circus was for a rancor to hold a large log with a Twi'lek 
 [^Star-Wars-The-Old-Republic-1]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 
 - Related categories:
-- Circuses
+- [[Category - Circuses|Circuses]]

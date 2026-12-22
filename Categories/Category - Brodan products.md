@@ -1,11 +1,16 @@
 ---
 title: "Category:Brodan products"
+aliases:
+  - "Category:Brodan products"
+source: "https://starwars.fandom.com/wiki/Category:Brodan_products"
+revision: 4603961
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Brodan products
+This category is for products from [[Brodan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

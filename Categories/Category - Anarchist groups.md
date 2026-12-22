@@ -1,11 +1,18 @@
 ---
 title: "Category:Anarchist groups"
+aliases:
+  - "Category:Anarchist groups"
+  - "Anarchism"
+  - "Anarchist"
+source: "https://starwars.fandom.com/wiki/Category:Anarchist_groups"
+revision: 14092527
+archived: 2026-12-21
+categories:
+  - "[[Category - Political institutions]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Anarchist groups
+This category is for anarchist and anarchistic groups.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

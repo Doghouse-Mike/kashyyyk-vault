@@ -1,11 +1,17 @@
 ---
 title: "Category:Flu"
+aliases:
+  - "Category:Flu"
+source: "https://starwars.fandom.com/wiki/Category:Flu"
+revision: 11468543
+archived: 2026-12-21
+categories:
+  - "[[Category - Diseases and maladies]]"
+kind: "Medicine"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Flu
+This category is for types of [[Flu - Legends|flu]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

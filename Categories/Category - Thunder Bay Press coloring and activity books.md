@@ -1,11 +1,16 @@
 ---
 title: "Category:Thunder Bay Press coloring and activity books"
+aliases:
+  - "Category:Thunder Bay Press coloring and activity books"
+source: "https://starwars.fandom.com/wiki/Category:Thunder_Bay_Press_coloring_and_activity_books"
+revision: 15731298
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon coloring and activity books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thunder Bay Press coloring and activity books
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

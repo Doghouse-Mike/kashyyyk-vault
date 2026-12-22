@@ -1,11 +1,21 @@
 ---
 title: "Category:Rebel privateers"
+aliases:
+  - "Category:Rebel privateers"
+source: "https://starwars.fandom.com/wiki/Category:Rebel_privateers"
+revision: 15338826
+archived: 2026-12-22
+categories:
+  - "[[Category - Alliance to Restore the Republic members]]"
+  - "[[Category - Privateers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For all [[Rebel privateer|privateers]] allied with the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]].
 
-# Rebel privateers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Asi_korsanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

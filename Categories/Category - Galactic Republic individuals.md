@@ -1,15 +1,29 @@
 ---
 title: "Category:Galactic Republic individuals"
+aliases:
+  - "Category:Galactic Republic individuals"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_individuals"
+revision: 15340668
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic]]"
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals associated with the [[Galactic Republic - Legends|Galactic Republic]].
 
-# Galactic Republic individuals
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Individuos_de_la_Rep%C3%BAblica_Gal%C3%A1ctica)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_de_la_R%C3%A9publique_Galactique)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Cumhuriyet_bireyleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (582)
+## Pages in this category (592)
 
 - [[1729's co-pilot]]
 - [[Aarsix]]
@@ -79,6 +93,15 @@ tags:
 - [[Captain Cautious]]
 - [[Captain of the Fortitude]]
 - [[Carsiri]]
+- [[Category - Communications engineers|Category:Communications engineers]]
+- [[Category - Coruscant Rescue Ops personnel|Category:Coruscant Rescue Ops personnel]]
+- [[Category - Four Sages of Dwartii|Category:Four Sages of Dwartii]]
+- [[Category - Galactic Agricultural Alliance|Category:Galactic Agricultural Alliance]]
+- [[Category - Galactic Republic bureaucrats|Category:Galactic Republic bureaucrats]]
+- [[Category - Galactic Republic intelligence personnel|Category:Galactic Republic intelligence personnel]]
+- [[Category - Galactic Republic military personnel|Category:Galactic Republic military personnel]]
+- [[Category - Prisoner Rehabilitation Program inmates|Category:Prisoner Rehabilitation Program inmates]]
+- [[Category - Republic Pathfinders|Category:Republic Pathfinders]]
 - [[Cebz]]
 - [[Cedonia Teraan]]
 - [[Cham Syndulla]]
@@ -519,6 +542,7 @@ tags:
 - [[Unidentified individual 1 (Sheev Palpatine)]]
 - [[Unidentified individual 2 (Sheev Palpatine)]]
 - [[Unidentified Intake Officer]]
+- [[Unidentified JanFathal regent]]
 - [[Unidentified Jedi Master (Endar Spire)]]
 - [[Unidentified Junction security chief]]
 - [[Unidentified Kiffar guard]]

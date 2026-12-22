@@ -3,8 +3,8 @@ title: "The Making of Star Wars: The Definitive Story Behind the Original Film"
 aliases:
   - "The Making of Star Wars: The Definitive Story Behind the Original Film"
 source: "https://starwars.fandom.com/wiki/The_Making_of_Star_Wars:_The_Definitive_Story_Behind_the_Original_Film"
-revision: 15454780
-archived: 2026-12-03
+revision: 15897423
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - 2013 releases]]"
@@ -83,6 +83,11 @@ On [[October 22]], [[2013]], the book was released in enhanced eBook edition, wi
 - **Chapter 12:** Fairy-Tale Cinema (April 1977 to December 1977)
 
 - **Deluxe Edition Bonus Material**
+  - The Complete Alex Tavoularis Storyboards
+  - The Complete Ivor Beddoes Storyboards
+  - Selected Joe Johnston Storyboards
+  - George Lucas Expands His Universe
+  - *Star Wars* Progression
 - **Glossary**
 - **Bibliography**
 - **Index**

@@ -1,11 +1,18 @@
 ---
 title: "Category:Ubote group"
+aliases:
+  - "Category:Ubote group"
+source: "https://starwars.fandom.com/wiki/Category:Ubote_group"
+revision: 14105276
+archived: 2026-12-22
+categories:
+  - "[[Category - Alliance to Restore the Republic starship groups]]"
+  - "[[Category - CR90 corvettes]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ubote group
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

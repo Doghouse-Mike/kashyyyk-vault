@@ -1,8 +1,8 @@
 ---
 title: "Skim speeder"
 source: "https://starwars.fandom.com/wiki/Skim_speeder"
-revision: 15881121
-archived: 2026-12-03
+revision: 15901583
+archived: 2026-12-21
 categories:
   - "[[Category - Air vehicle types]]"
   - "[[Category - Canon articles]]"
@@ -24,7 +24,7 @@ A Mok'si skim speeder
 
 A skim speeder performs its knife-edge capability on Ando Prime.
 
-Skim speeders were capable of making sharp turns with the "knife-edge" capability.[^Reveal-article-1] They were manufactured by various corporations including [[Kor Sarun]], who developed the [[Rak S skim speeder]].[^Twitter-3] Other models included the Cesca, HC-8, MSM 04, Mok'si, Rathtar, Reek, SAH 6, SU-3, Sling, Ta'han, and Wist L.[^Galactic-Racer-2]
+Skim speeders were capable of making sharp turns with the "knife-edge" capability.[^Reveal-article-1] They were manufactured by various corporations including [[Kor Sarun]], who developed the [[Rak S skim speeder]].[^Twitter-3] Other models included the Cesca, HC-8, M-338 Tempest, MSM 04, [[Mok'si]], Rathtar, Reek, SAH 6, SU-3, Sling, Ta'han, and Wist L.[^Galactic-Racer-2]
 
 ## Appearances
 

@@ -1,15 +1,26 @@
 ---
 title: "Category:Hotels"
+aliases:
+  - "Category:Hotels"
+source: "https://starwars.fandom.com/wiki/Category:Hotels"
+revision: 13184771
+archived: 2026-12-21
+categories:
+  - "[[Category - Residential buildings]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Hotels throughout the Galaxy.
 
-# Hotels
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Hotels)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A3%E1%83%9B%E1%83%A0%E1%83%9D%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (184)
+## Pages in this category (185)
 
 - [[Admirable Admiral]]
 - [[Aerie Casino]]
@@ -30,6 +41,7 @@ tags:
 - [[Callamvor Hotel]]
 - [[Canto Casino Hotel]]
 - [[Castle Bocce]]
+- [[Category - Coruscant hotels|Category:Coruscant hotels]]
 - [[Cinnabar Moon Retreat]]
 - [[Cloudside Resorts]]
 - [[Club Prosperine]]

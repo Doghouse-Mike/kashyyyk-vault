@@ -1,8 +1,8 @@
 ---
 title: "Best Friends (song)"
 source: "https://starwars.fandom.com/wiki/Best_Friends_(song)"
-revision: 15809646
-archived: 2026-12-02
+revision: 15905482
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Songs]]"
@@ -16,12 +16,13 @@ tags:
 > | | |
 > |---|---|
 > | **Attribution information** | |
+> | Author(s) | [[Bruff]][^The-Show-Must-Go-On-1] |
 > | Performer(s) | [[Ku-Bops]][^The-Show-Must-Go-On-1] |
 > | **Publication information** | |
 > | Release date | c. [[233 BBY]][^Date-2] |
 > | Type | [[Music]][^The-Show-Must-Go-On-1] |
 
-**"Best Friends"**[^Qobuz-3] was a song written and performed by the [[Band|band]] the [[Ku-Bops]], who were based in the [[City|town]] of [[Kublop Springs]] on the [[Planet|planet]] [[Tenoo]]. The song included vocals in [[Galactic Basic Standard]] performed by all three members of the band: [[Metz]], [[Bruff]], and [[K1-T]]. Although Metz was the lead singer of the band, Bruff sang lead vocals on "Best Friends". During a performance of the song at the [[Tenoo Jedi Temple]], young local [[Pilot|pilot]] and fan of the Ku-Bops [[Nash Durango]] joined the band on stage while they performed, getting to play a tambourine.[^The-Show-Must-Go-On-1]
+Written by the [[Twi'lek]] [[Musician|musician]] [[Bruff]], **"Best Friends"**[^Qobuz-3] was a song written and performed by the [[Band|band]] the [[Ku-Bops]], who were based in the [[City|town]] of [[Kublop Springs]] on the [[Planet|planet]] [[Tenoo]]. The song included vocals in [[Galactic Basic Standard]] performed by all three members of the band: [[Metz]], [[Bruff]], and [[K1-T]]. Although Metz was the lead singer of the band, Bruff sang lead vocals on "Best Friends". During a performance of the song at the [[Tenoo Jedi Temple]], young local [[Pilot|pilot]] and fan of the Ku-Bops [[Nash Durango]] joined the band on stage while they performed, getting to play a tambourine.[^The-Show-Must-Go-On-1]
 
 ## Full text
 

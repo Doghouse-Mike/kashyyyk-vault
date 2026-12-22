@@ -1,8 +1,8 @@
 ---
 title: "Ladalum"
 source: "https://starwars.fandom.com/wiki/Ladalum"
-revision: 13935051
-archived: 2026-12-02
+revision: 15889097
+archived: 2026-12-21
 categories:
   - "[[Category - Flowers]]"
   - "[[Category - Legends articles]]"
@@ -12,7 +12,7 @@ kind: "Flora"
 tags:
   - fandom/starwars
 ---
-**Ladalums** were rare, red blooming flowers native to [[Alderaan - Legends|Alderaan]], and would only bloom if pollinated by flowers from its homeworld. The [[Solo apartment]] had several of these plants outside.
+**Ladalums** were rare, [[Color - Legends|red]] blooming flowers [[Homeworld - Legends|native]] to the [[Planet - Legends|planet]] [[Alderaan - Legends|Alderaan]], and would only bloom if pollinated by flowers from its homeworld. The [[Solo apartment]] had several of these plants outside.[^sbs-1]
 
 ## Appearances
 
@@ -22,6 +22,10 @@ tags:
 ## Sources
 
 - *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^sbs-1]: *[[The New Jedi Order - Star by Star|The New Jedi Order: Star by Star]]*
 
 In other languages
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Atgar SpaceDefense Corporation products"
+aliases:
+  - "Category:Atgar SpaceDefense Corporation products"
+source: "https://starwars.fandom.com/wiki/Category:Atgar_SpaceDefense_Corporation_products"
+revision: 6071376
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Atgar SpaceDefense Corporation products
+This category is for products from [[Atgar SpaceDefense Corporation - Legends|Atgar SpaceDefense Corporation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

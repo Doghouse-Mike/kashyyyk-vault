@@ -1,11 +1,18 @@
 ---
 title: "Category:Sith crystals"
+aliases:
+  - "Category:Sith crystals"
+source: "https://starwars.fandom.com/wiki/Category:Sith_crystals"
+revision: 14205272
+archived: 2026-12-22
+categories:
+  - "[[Category - Archaeological artifacts of the Sith by type]]"
+  - "[[Category - Crystals]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith crystals
+This is a category for [[Sith - Legends|Sith]] jewels and [[Crystal - Legends|crystals]], [[Lightsaber crystal - Legends|lightsaber]] or otherwise.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

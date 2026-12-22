@@ -4,8 +4,8 @@ aliases:
   - "Black Caf"
   - "Coffee/Canon"
 source: "https://starwars.fandom.com/wiki/Caf"
-revision: 15810041
-archived: 2026-12-02
+revision: 15893744
+archived: 2026-12-21
 categories:
   - "[[Category - Beverages in Black Spire Outpost]]"
   - "[[Category - Caffeinated beverages]]"
@@ -115,7 +115,7 @@ A 2014 non-canonical television special *[[Phineas and Ferb - Star Wars|Phineas 
 [^Darth-Vader-2020-22-16]: [[Darth Vader (2020) 22|*Darth Vader* (2020) 22]]
 [^Leia-17]: *[[Leia, Princess of Alderaan]]*
 [^Hunters-18]: *[[Star Wars - Hunters|Star Wars: Hunters]]*
-[^blog-19]: [*A New Dawn* production notes](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
+[^blog-19]: [*A New Dawn* production notes](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
 [^Hasty-Exit-20]: "[[Hasty Exit]]" — *[[Shadows of the Empire Sourcebook]]*
 [^Children-of-the-Jedi-21]: [[Children of the Jedi (novel)|*Children of the Jedi*]]
 [^Bazarre-22]: [[Star Wars (1977) 59|*Star Wars* (1977) 59]]

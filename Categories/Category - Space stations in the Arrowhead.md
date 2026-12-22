@@ -1,11 +1,17 @@
 ---
 title: "Category:Space stations in the Arrowhead"
+aliases:
+  - "Category:Space stations in the Arrowhead"
+source: "https://starwars.fandom.com/wiki/Category:Space_stations_in_the_Arrowhead"
+revision: 15106687
+archived: 2026-12-22
+categories:
+  - "[[Category - Arrowhead locations]]"
+  - "[[Category - Space stations in the Slice]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Space stations in the Arrowhead
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

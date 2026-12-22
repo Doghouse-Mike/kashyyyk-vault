@@ -3,8 +3,8 @@ title: "Tan Yuster/Legends"
 aliases:
   - "Tan Yuster/Legends"
 source: "https://starwars.fandom.com/wiki/Tan_Yuster/Legends"
-revision: 15771445
-archived: 2026-12-03
+revision: 15890123
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -72,6 +72,7 @@ The Padawan wielded a blue-bladed lightsaber[^AOTC-2] with a silver hilt. While 
 
    [Jedi Casualties: Battle of Geonosis](https://web.archive.org/web/20100227232547/https://blogs.starwars.com/holocron/10) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/10) is defunct)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Kolar, Agen](https://web.archive.org/web/20100330071851/http://starwars.com/databank/character/agenkolar/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/agenkolar/index.html) is defunct)

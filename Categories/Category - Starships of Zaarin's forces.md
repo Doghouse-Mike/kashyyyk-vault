@@ -1,17 +1,29 @@
 ---
 title: "Category:Starships of Zaarin's forces"
+aliases:
+  - "Category:Starships of Zaarin's forces"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_Zaarin's_forces"
+revision: 14119727
+archived: 2026-12-22
+categories:
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of Zaarin's forces
+[[Starship - Legends|Starships]] and [[Warship - Legends|warships]] serving [[Warlord - Legends|Warlord]] and [[Grand Admiral - Legends|Grand Admiral]] [[Demetrius Zaarin]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (49)
 
 - [[Bomb (Immobilizer 418 cruiser)]]
+- [[Category - Kuma group|Category:Kuma group]]
+- [[Category - Z-Caplure group|Category:Z-Caplure group]]
+- [[Category - Z-Omega group|Category:Z-Omega group]]
+- [[Category - Z-Tallon group|Category:Z-Tallon group]]
+- [[Category - Z-Wieler group|Category:Z-Wieler group]]
 - [[Chemeti's impostor]]
 - [[Divine Wind]]
 - [[Glory (Imperial-class)]]

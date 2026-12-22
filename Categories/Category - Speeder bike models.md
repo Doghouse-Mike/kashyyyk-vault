@@ -1,15 +1,22 @@
 ---
 title: "Category:Speeder bike models"
+aliases:
+  - "Category:Speeder bike models"
+source: "https://starwars.fandom.com/wiki/Category:Speeder_bike_models"
+revision: 15629306
+archived: 2026-12-22
+categories:
+  - "[[Category - Speeder models]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Speeder bike models
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%9E%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%AA%E1%83%98%E1%83%99%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (251)
+## Pages in this category (253)
 
 - [[10-C speeder bike]]
 - [[125-Z treadspeeder bike]]
@@ -65,6 +72,7 @@ tags:
 - [[Bullfrog]]
 - [[BWL Wraith]]
 - [[C-PH patrol speeder bike]]
+- [[Category - Hoverbike models|Category:Hoverbike models]]
 - [[CF100 speeder bike]]
 - [[Ciza T speederbike]]
 - [[Collective (speeder bike)]]
@@ -177,6 +185,7 @@ tags:
 - [[Red Spirit]]
 - [[Renegade (Amzab)]]
 - [[Renegade (Irakie)]]
+- [[Republic speeder bike]]
 - [[Revenant Speeder]]
 - [[Ripper (speeder bike)]]
 - [[Ripper (speeder bike) - Legends|Ripper (speeder bike)/Legends]]

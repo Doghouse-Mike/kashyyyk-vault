@@ -1,11 +1,18 @@
 ---
 title: "Category:Coronet roadways"
+aliases:
+  - "Category:Coronet roadways"
+source: "https://starwars.fandom.com/wiki/Category:Coronet_roadways"
+revision: 9246923
+archived: 2026-12-21
+categories:
+  - "[[Category - Coronet City locations]]"
+  - "[[Category - Roadways]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Coronet roadways
+Roadways within [[Coronet City - Legends|Coronet City]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Heff (Lepi)"
 source: "https://starwars.fandom.com/wiki/Heff_(Lepi)"
-revision: 15801476
-archived: 2026-12-02
+revision: 15889396
+archived: 2026-12-21
 categories:
   - "[[Category - Businesspeople]]"
   - "[[Category - Legends articles]]"
@@ -58,5 +58,5 @@ Heff and his daughter were described in *Tatooine Manhunt* as "rabbit-like alien
 
 [^TM-1]: *[[Tatooine Manhunt]]*
 [^GMR-2]: ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800) "[[The Starhoppers of Aduba-3]]" — [[Star Wars Gamer 4|*Star Wars Gamer* 4]]
-[^note-3]: Heff is stated to be a survivor of the "original colony ships," however Tatooine was first colonized in [[5000 BBY - Legends|5000 BBY]]. It is more likely Heff is a survivor of the wave of colonists that arrived around [[85 BBY - Legends|85 BBY]]. As Lepi lifespan extends to around 100 years, this is the most likely arrival period.
+[^note-3]: Heff is stated to be a survivor of the "original colony ship" (referring to *Dowager Queen* in *[[Tatooine Manhunt]]*) or the "last colony ship" (*[[Classic Adventures - Volume Three|Classic Adventures: Volume Three]]*), suggesting he arrived sometime around [[100 BBY - Legends|100 BBY]].
 [^GG7-4]: *[[Galaxy Guide 7 - Mos Eisley|Galaxy Guide 7: Mos Eisley]]*

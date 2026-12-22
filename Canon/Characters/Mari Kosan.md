@@ -1,8 +1,8 @@
 ---
 title: "Mari Kosan"
 source: "https://starwars.fandom.com/wiki/Mari_Kosan"
-revision: 15713598
-archived: 2026-12-02
+revision: 15901052
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -47,7 +47,7 @@ tags:
 > ―Kosan explains her past
 >
 
-Before the [[Proclamation of the New Order|formation]] of the [[Galactic Empire]][^Fallen-Order-1] in [[19 BBY]],[^Galactic-Atlas-2] Mari Kosan worked as a topographer, mapping formations on rural planets. Despite it being her dream job, she could not sit back as the Empire turned its people into "[[Slavery|indentured servants]]," and she joined the [[Partisans]], a [[Early rebellion against the Galactic Empire|rebel]] cell led by [[Saw Gerrera]].[^Fallen-Order-1]
+Before the [[Proclamation of the New Order|formation]] of the [[Galactic Empire]][^Fallen-Order-1] in [[19 BBY]],[^Galactic-Atlas-2] Mari Kosan worked as a topographer, mapping formations on rural planets. Despite it being her dream job, she decided she could not sit back as the Empire turned its poorer citizens into "indentured servants," and she joined the [[Partisans]], a [[Early rebellion against the Galactic Empire|rebel]] cell led by [[Saw Gerrera]].[^Fallen-Order-1]
 
 ### Fighting on Kashyyyk
 
@@ -89,6 +89,8 @@ Mari Kosan first appeared in the [[2019]] [[Star Wars video games|video game]] *
 ## Appearances
 
 - *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]* (First appearance)
+- [[Star Wars Jedi - Fallen Order - The Manga, Vol. 1|*Star Wars Jedi: Fallen Order: The Manga, Vol. 1*]]
+- [[Star Wars Jedi - Fallen Order - The Manga, Vol. 3|*Star Wars Jedi: Fallen Order: The Manga, Vol. 3*]]
 
 ## Notes and references
 

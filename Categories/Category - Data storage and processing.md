@@ -1,15 +1,26 @@
 ---
 title: "Category:Data storage and processing"
+aliases:
+  - "Category:Data storage and processing"
+source: "https://starwars.fandom.com/wiki/Category:Data_storage_and_processing"
+revision: 11957319
+archived: 2026-12-21
+categories:
+  - "[[Category - Technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for various formats of data storage.
 
-# Data storage and processing
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%90%E1%83%AA%E1%83%94%E1%83%9B%E1%83%97%E1%83%90_%E1%83%A8%E1%83%94%E1%83%9C%E1%83%90%E1%83%AE%E1%83%95%E1%83%90_%E1%83%93%E1%83%90_%E1%83%93%E1%83%90%E1%83%9B%E1%83%A3%E1%83%A8%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Veri_depolama_ve_i%C5%9Fleme)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (142)
+## Pages in this category (147)
 
 - [[21cu9a]]
 - [[437VX33]]
@@ -25,6 +36,11 @@ tags:
 - [[Bz]]
 - [[Card reader]]
 - [[Catalog terminal]]
+- [[Category - Computer technology|Category:Computer technology]]
+- [[Category - Data storage mediums|Category:Data storage mediums]]
+- [[Category - Droid processors|Category:Droid processors]]
+- [[Category - Libraries|Category:Libraries]]
+- [[Category - Simulator technology|Category:Simulator technology]]
 - [[Central Databank]]
 - [[Central instruction processor]]
 - [[Central multitasking unit]]

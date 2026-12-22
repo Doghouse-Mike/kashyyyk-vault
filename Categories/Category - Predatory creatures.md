@@ -1,15 +1,28 @@
 ---
 title: "Category:Predatory creatures"
+aliases:
+  - "Category:Predatory creatures"
+source: "https://starwars.fandom.com/wiki/Category:Predatory_creatures"
+revision: 15312089
+archived: 2026-12-22
+categories:
+  - "[[Category - Creatures by diet]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Predatory creatures; creatures that survive by preying on other creatures. As with all creature categories, please only add **species**, not individual creatures.
 
-# Predatory creatures
+The categories for [[Category - Carnivorous creatures|carnivorous]], [[Category - Insectivorous creatures|insectivorous]], and [[Category - Piscivorous creatures|piscivorous]] creatures are included within this category.
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%AE%E1%83%94%E1%83%AA%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Y%C4%B1rt%C4%B1c%C4%B1_yarat%C4%B1klar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (715)
+## Pages in this category (723)
 
 - [[Accipiptero]]
 - [[Accipiptero - Legends|Accipiptero/Legends]]
@@ -108,8 +121,16 @@ tags:
 - [[Canyon krayt dragon]]
 - [[Canyon krayt dragon - Legends|Canyon krayt dragon/Legends]]
 - [[Canyon raptor]]
+- [[Carnivorous creeping creature]]
 - [[Carnivorous snail - Legends|Carnivorous snail/Legends]]
 - [[Casting hawk]]
+- [[Category - Bears|Category:Bears]]
+- [[Category - Carnivorous creatures|Category:Carnivorous creatures]]
+- [[Category - Insectivorous creatures|Category:Insectivorous creatures]]
+- [[Category - Piscivorous creatures|Category:Piscivorous creatures]]
+- [[Category - Rancor subspecies|Category:Rancor subspecies]]
+- [[Category - Rib-cats|Category:Rib-cats]]
+- [[Category - Schinga subspecies|Category:Schinga subspecies]]
 - [[Cavehopper]]
 - [[Cavern Monster]]
 - [[Cavern spider]]

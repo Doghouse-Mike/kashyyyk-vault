@@ -3,8 +3,8 @@ title: "Bedlam Spirits"
 aliases:
   - "Spirit"
 source: "https://starwars.fandom.com/wiki/Bedlam_Spirits"
-revision: 15793145
-archived: 2026-12-02
+revision: 15899755
+archived: 2026-12-21
 categories:
   - "[[Category - Inter-dimensional sentient species]]"
   - "[[Category - Legends articles]]"
@@ -54,4 +54,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Esp%C3%ADritus_de_Bedlam)
 
 - Related categories:
-- Bedlam Spirits
+- [[Category - Bedlam Spirits|Bedlam Spirits]]

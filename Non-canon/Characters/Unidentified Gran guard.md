@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Gran guard"
 source: "https://starwars.fandom.com/wiki/Unidentified_Gran_guard"
-revision: 15475253
-archived: 2026-12-03
+revision: 15887136
+archived: 2026-12-21
 categories:
   - "[[Category - Bodyguards]]"
   - "[[Category - Bounty hunters]]"
@@ -106,13 +106,13 @@ The lower half consisted of loose, reinforced pants with protective padding at t
 
 ## Behind the scenes
 
-The Gran first appeared in "[[The Duel (short film)|The Duel]]," a non-[[Canon|canon]] short film released as part of the [[Star Wars - Visions Volume 1|first volume]] of the *[[Star Wars - Visions|Star Wars: Visions]]* series, produced by [[Kamikaze Douga]] and released on [[Disney+]][^The-Duel-1] on [[September 22]], [[2021]].[^Date-6] Before the short's release, he was first pictured in a video uploaded to the official *[[Star Wars]]* [YouTube](https://en.wikipedia.org/wiki/YouTube) channel on [[July 3]], 2021.[^Special-Look-7] He was voiced by [[Shinya Takahashi]] in the original Japanese and by [[Neil Kaplan]] in the English dub.[^The-Duel-1]
+The Gran first appeared in "[[The Duel (short film)|The Duel]]," a non-[[Canon|canon]] short film released as part of the [[Star Wars - Visions Volume 1|first volume]] of the *[[Star Wars - Visions|Star Wars: Visions]]* series, produced by [[Kamikaze Douga]] and released on [[Disney+]][^The-Duel-1] on [[September 22]], [[2021]].[^Date-6] Before the short's release, he was first pictured in a video uploaded to the official *[[Star Wars]]* [YouTube](https://en.wikipedia.org/wiki/YouTube) channel on [[July 3]], 2021.[^Special-Look-7] He was voiced by [[Shinya Takahashi]] in the original [Japanese](https://en.wikipedia.org/wiki/Japanese_language) and by [[Neil Kaplan]] in the English dub.[^The-Duel-1]
 
 ![Detailed views of the Gran|300](https://static.wikia.nocookie.net/starwars/images/a/a9/GranGuardConceptArt.png/revision/latest/scale-to-width-down/800)
 
 Detailed views of the Gran
 
-Originally designed by [[Takashi Okazaki]],[^FilmmakerFocus-8] the character also appeared in the non-canon novel *[[Ronin - A Visions Novel|Ronin: A Visions Novel]]*, written by [[Emma Mieko Candon]][^Ronin-3] and published on [[October 12]], 2021.[^Excerpt-9] According to Candon, all of the bounty hunters were deliberately gendered as male.[^RuPalp-2] Concept art for the Gran, including frontal and rear views and a size comparison chart, was included in [[Zack Davisson]]'s reference book *[[The Art of Star Wars - Visions|The Art of Star Wars: Visions]]*, published in 2022.[^ArtOf-4] Although the Gran guard was labeled as the leader in the concept art,[^ArtOf-4] it is the Trandoshan who was referred to as the commander in the short film.[^The-Duel-1]
+Originally designed by [[Takashi Okazaki]],[^FilmmakerFocus-8] the character also appeared in the non-canon novel *[[Ronin - A Visions Novel|Ronin: A Visions Novel]]*, written by [[Emma Mieko Candon]][^Ronin-3] and published on [[October 12]], 2021.[^Excerpt-9] According to Candon, all of the bounty hunters were deliberately gendered as male.[^RuPalp-2] Concept art for the Gran, including frontal and rear views and a size comparison chart, was included in [[Zack Davisson]]'s [[2022]] reference book *[[The Art of Star Wars - Visions|The Art of Star Wars: Visions]]*.[^ArtOf-4] Although the Gran guard was labeled as the leader in the concept art,[^ArtOf-4] it is the Trandoshan who was referred to as the commander in the short film.[^The-Duel-1]
 
 ### Concept art gallery
 
@@ -160,7 +160,7 @@ Size comparison chart of the bodyguards[^ArtOf-4]
 ## Notes and references
 
 [^The-Duel-1]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[The Duel (short film)|The Duel]]"
-[^RuPalp-2]: [What Does the Fox Say (feat. Emma Mieko Candon): Ep. 22](https://www.youtube.com/watch?v=m5hk1-6u5LY) on the [RuPalp's Podrace: A Queer Star Wars Podcast](https://www.youtube.com/@RuPalpsPodrace) [YouTube channel](https://www.youtube.com/@RuPalpsPodrace) ([[January 11]], [[2024]]): "\[Editor [[Tom Hoeler]]\] had left me this comment, 'Are you sure that all the bounty hunters in "The Duel" are dudes?' and I went, 'Yes, Tom, I've done that on purpose. I thought about it a lot.'" ([backup link](https://web.archive.org/web/20251002030516/https://www.youtube.com/watch?v=m5hk1-6u5LY))
+[^RuPalp-2]: [What Does the Fox Say (feat. Emma Mieko Candon): Ep. 22](https://www.youtube.com/watch?v=m5hk1-6u5LY) on the [RuPalp's Podrace: A Queer Star Wars Podcast](https://www.youtube.com/@RuPalpsPodrace) [YouTube channel](https://www.youtube.com/@RuPalpsPodrace) ([[January 10]], [[2024]]): "\[Editor [[Tom Hoeler]]\] had left me this comment, 'Are you sure that all the bounty hunters in "The Duel" are dudes?' and I went, 'Yes, Tom, I've done that on purpose. I thought about it a lot.'" ([backup link](https://web.archive.org/web/20251002030516/https://www.youtube.com/watch?v=m5hk1-6u5LY))
 [^Ronin-3]: *[[Ronin - A Visions Novel|Ronin: A Visions Novel]]*
 [^ArtOf-4]: *[[The Art of Star Wars - Visions|The Art of Star Wars: Visions]]*
 [^TDAudioDescription-5]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[The Duel (short film)|The Duel]]" (Audio description from [[Disney+]])

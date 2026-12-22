@@ -1,11 +1,21 @@
 ---
 title: "Category:Republic Strategic Information Service personnel"
+aliases:
+  - "Category:Republic Strategic Information Service personnel"
+source: "https://starwars.fandom.com/wiki/Category:Republic_Strategic_Information_Service_personnel"
+revision: 15330552
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Republic intelligence personnel]]"
+  - "[[Category - Republic Strategic Information Service]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **personnel** of the [[Republic Strategic Information Service|Strategic Information Service]] of the [[Galactic Republic - Legends|Galactic Republic]].
 
-# Republic Strategic Information Service personnel
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_du_SIS)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "RDC"
   - "Republic Defense Corps"
 source: "https://starwars.fandom.com/wiki/Republic_Defense_Coalition"
-revision: 15867266
-archived: 2026-12-03
+revision: 15896679
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic organizations]]"
@@ -26,13 +26,13 @@ tags:
 > | **Organizational information** | |
 > | Commanding officer(s) | [[Coalition Command]][^Tempest-Runner-2] |
 > | Staff officer(s) | • [[Admiral]] [[Pevel Kronara]][^Light-of-the-Jedi-1]<br>• [[Captain]] [[Finial Bright]][^Light-of-the-Jedi-1]<br>• [[Lieutenant]] [[Peeples]][^Light-of-the-Jedi-1] |
-> | Sub-units | • [[Blue Squadron (Republic Defense Coalition)\|Blue Squadron]][^Temptation-of-the-Force-3]<br>• [[Firebird Squadron]][^Tempest-Runner-2]<br>• [[Republic Defense Coalition troop\|Galactic Republic troopers]][^THR2023-1-4]<br>• [[Republic Defense Coalition Outreach Fleet]][^Eye-of-the-Storm-2-5] |
+> | Sub-units | • [[Blue Squadron (Republic Defense Coalition)\|Blue Squadron]][^Temptation-of-the-Force-3]<br>• [[Firebird Squadron]][^Tempest-Runner-2]<br>• [[Republic Defense Coalition troop\|Galactic Republic troopers]][^THR2023-1-4]<br>• [[Republic Defense Coalition Outreach Fleet]][^Eye-of-the-Storm-2-5]<br>• [[Occlusion Zone attack fleet]][^TEoD-6] |
 > | Vehicles | • [[Emissary-class Republic Cruiser\|*Emissary*-class Republic Cruisers]][^Light-of-the-Jedi-1]<br>• [[Longbeam-class corvette\|Longbeam cruisers]][^Light-of-the-Jedi-1]<br>• [[Pacifier-class sector patrol cruiser\|*Pacifier*-class sector patrol cruisers]][^Light-of-the-Jedi-1]<br>• [[Z-28 Skywing\|Z-28 Skywings]][^Light-of-the-Jedi-1]<br>• [[Z-29 Skyhawk\|Z-29 Skyhawks]][^Tempest-Runner-2] |
 > | Location(s) | [[Hetzal system]][^Light-of-the-Jedi-1] |
 > | **Other information** | |
 > | Affiliation | [[Galactic Republic]][^Light-of-the-Jedi-1] |
 
-The **Republic Defense Coalition**, also known as the **Republic Defense Corps**, (**RDC**) was a defense organization within the [[Galactic Republic]] which was activated in response any serious threats through a [[Republic Defense Coalition treaties|series of treaties]] comprised of the individual military forces of various member [[Planet|worlds]], as the Republic did not maintain a [[Republic Military|standing military]]. These forces would remain under RDC control until the crisis was neutralized, after which they would be returned to their homeworlds and RDC activities would cease.
+The **Republic Defense Coalition**, also known as the **Republic Defense Corps**, (**RDC**) was a defense organization within the [[Galactic Republic]] which was activated in response to any serious threats through a [[Republic Defense Coalition treaties|series of treaties]] comprised of the individual military forces of various member [[Planet|worlds]], as the Republic did not maintain a [[Republic Military|standing military]]. These forces would remain under RDC control until the crisis was neutralized, after which they would be returned to their homeworlds and RDC activities would cease.
 
 ## Organization
 
@@ -42,15 +42,15 @@ The **Republic Defense Coalition**, also known as the **Republic Defense Corps**
 > ―Supreme Chancellor Lina Soh and Admiral [[Pevel Kronara]]
 >
 
-Members of the Republic Defense Coalition were identified as RDC crewmembers. Crewmembers were identified by ranks such as [[Corporal|corporal]], who, as per hierarchy, in turn fell under higher-ranking [[Republic Defense Coalition officer|RDC officers]]. Corporal [[Elping Tsoo]], despite his rank and position as a scientific officer, did not identify himself as an officer.[^Pathogen-7] A formation of [[Republic Defense Coalition troop|troopers]][^TOS1-8] also existed under the RDC banner.[^THR2023-1-4] For most of those [[Troop|troops]] lives, however, the Republic existed in a state of peace, thus meaning the [[Nihil conflict]] was their first taste of real battle.[^TOS1-8] The [[Senatorial committee for RDC actions|senatorial committee for RDC actions]] oversaw the RDC's actions.[^Temptation-of-the-Force-3]
+Members of the Republic Defense Coalition were identified as RDC crewmembers. Crewmembers were identified by ranks such as [[Corporal|corporal]], who, as per hierarchy, in turn fell under higher-ranking [[Republic Defense Coalition officer|RDC officers]]. Corporal [[Elping Tsoo]], despite his rank and position as a scientific officer, did not identify himself as an officer.[^Pathogen-8] A formation of [[Republic Defense Coalition troop|troopers]][^TOS1-9] also existed under the RDC banner.[^THR2023-1-4] For most of those [[Troop|troops]] lives, however, the Republic existed in a state of peace, thus meaning the [[Nihil conflict]] was their first taste of real battle.[^TOS1-9] The [[Senatorial committee for RDC actions|senatorial committee for RDC actions]] oversaw the RDC's actions.[^Temptation-of-the-Force-3]
 
 ## History
 
-By the time of the [[Great Hyperspace Disaster]] in [[232 BBY]], the Republic did not require a standing military force,[^Timelines-9] as both the expanding [[Hutt|Hutts]] remained quiet and the [[Mandalorian|Mandalorians]] had not caused trouble for some time. Instead, the RDC relied on its *Emissary*-class cruisers as well as smaller craft for support. However, should a serious threat emerge, the RDC could activate the treaties it had signed with Republic worlds such as [[Alderaan]] and [[Chandrila]], asking for ships and personnel which would be returned once the emergency had passed.[^Light-of-the-Jedi-1]
+By the time of the [[Great Hyperspace Disaster]] in [[232 BBY]], the Republic did not require a standing military force,[^Timelines-10] as both the expanding [[Hutt|Hutts]] remained quiet and the [[Mandalorian|Mandalorians]] had not caused trouble for some time. Instead, the RDC relied on its *Emissary*-class cruisers as well as smaller craft for support. However, should a serious threat emerge, the RDC could activate the treaties it had signed with Republic worlds such as [[Alderaan]] and [[Chandrila]], asking for ships and personnel which would be returned once the emergency had passed.[^Light-of-the-Jedi-1]
 
-In 232 BBY, the [[Hetzal system]] was threatened when a freighter ship called the *Legacy Run* was torn apart in [[Hyperspace|hyperspace]], causing [[Hyperspace anomaly|anomalies]][^Timelines-9] to shoot towards the system's three inhabited bodies. Ships of the RDC had been present in the [[Outer Rim Territories|Outer Rim]] for a conclave between the [[Jedi Order]] and the Republic on the [[Starlight Beacon]] [[Space station|space station]] and, as such, the *[[Third Horizon]]* was sent to save the [[Star system|star system]], with [[Jedi Master]] [[Avar Kriss]] in charge of the operation.[^Light-of-the-Jedi-1]
+In 232 BBY, the [[Hetzal system]] was threatened when a freighter ship called the *Legacy Run* was torn apart in [[Hyperspace|hyperspace]], causing [[Hyperspace anomaly|anomalies]][^Timelines-10] to shoot towards the system's three inhabited bodies. Ships of the RDC had been present in the [[Outer Rim Territories|Outer Rim]] for a conclave between the [[Jedi Order]] and the Republic on the [[Starlight Beacon]] [[Space station|space station]] and, as such, the *[[Third Horizon]]* was sent to save the [[Star system|star system]], with [[Jedi Master]] [[Avar Kriss]] in charge of the operation.[^Light-of-the-Jedi-1]
 
-In [[230 BBY]],[^Timelines-9] a [[Republic Defense Coalition Outreach Fleet|fleet]] of RDC ships dispatched to the Outer Rim in the wake of the [[Destruction of Starlight Beacon|destruction of Starlight Beacon]] were [[Deployment of the stormseeds|destroyed during hyperspace transit]] by [[Stormseed|stormseeds]] when they attempted to enter sectors claimed by the [[Nihil]].[^Eye-of-the-Storm-2-5] Following the Nihil conflict, [[Supreme Chancellor]] [[Lina Soh]] knew that the Republic's standing had taken a major blow and that, particularly to show it could still defend its citizens, the Republic needed to adapt. While she did not want to establish a formal military or abolish the RDC, she prepared to create several more [[Emissary-class Republic Cruiser|*Emissary*-class Republic Cruisers]] as an expansion of Republic combat operations.[^Trials-of-the-Jedi-6]
+In [[230 BBY]],[^Timelines-10] a [[Republic Defense Coalition Outreach Fleet|fleet]] of RDC ships dispatched to the Outer Rim in the wake of the [[Destruction of Starlight Beacon|destruction of Starlight Beacon]] were [[Deployment of the stormseeds|destroyed during hyperspace transit]] by [[Stormseed|stormseeds]] when they attempted to enter sectors claimed by the [[Nihil]].[^Eye-of-the-Storm-2-5] Another fleet, led by Elzar Mann attempted and failed to breach the Stormwall, losing eight Longbeams in the attempt.[^TEoD-6] Following the Nihil conflict, [[Supreme Chancellor]] [[Lina Soh]] knew that the Republic's standing had taken a major blow and that, particularly to show it could still defend its citizens, the Republic needed to adapt. While she did not want to establish a formal military or abolish the RDC, she prepared to create several more [[Emissary-class Republic Cruiser|*Emissary*-class Republic Cruisers]] as an expansion of Republic combat operations.[^Trials-of-the-Jedi-7]
 
 ## Appearances
 
@@ -81,10 +81,11 @@ In [[230 BBY]],[^Timelines-9] a [[Republic Defense Coalition Outreach Fleet|flee
 [^Temptation-of-the-Force-3]: *[[The High Republic - Temptation of the Force|The High Republic: Temptation of the Force]]*
 [^THR2023-1-4]: [[The High Republic (2023) 1|*The High Republic* (2023) 1]]
 [^Eye-of-the-Storm-2-5]: [[The High Republic - Eye of the Storm 2|*The High Republic: Eye of the Storm* 2]]
-[^Trials-of-the-Jedi-6]: *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]*
-[^Pathogen-7]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Tales from the Occlusion Zone - Pathogen|Tales from the Occlusion Zone: Pathogen]]" — [[Star Wars Insider 225|*Star Wars Insider* 225]]
-[^TOS1-8]: [[The High Republic - Trail of Shadows 1|*The High Republic: Trail of Shadows* 1]]
-[^Timelines-9]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^TEoD-6]: *[[The High Republic - The Eye of Darkness|The High Republic: The Eye of Darkness]]*
+[^Trials-of-the-Jedi-7]: *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]*
+[^Pathogen-8]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Tales from the Occlusion Zone - Pathogen|Tales from the Occlusion Zone: Pathogen]]" — [[Star Wars Insider 225|*Star Wars Insider* 225]]
+[^TOS1-9]: [[The High Republic - Trail of Shadows 1|*The High Republic: Trail of Shadows* 1]]
+[^Timelines-10]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 
 In other languages
 
@@ -95,4 +96,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Koalicja_Obrony_Republiki)
 
 - Related categories:
-- Republic Defense Coalition
+- [[Category - Republic Defense Coalition|Republic Defense Coalition]]

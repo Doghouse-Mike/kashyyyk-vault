@@ -1,15 +1,23 @@
 ---
 title: "Category:Class three droid models"
+aliases:
+  - "Category:Class three droid models"
+source: "https://starwars.fandom.com/wiki/Category:Class_three_droid_models"
+revision: 14409034
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid models by degree]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Class three droid models
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%94%E1%83%A1%E1%83%90%E1%83%9B%E1%83%94_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (60)
+## Pages in this category (72)
 
 - [[Administrative droid]]
 - [[Administrative droid - Legends|Administrative droid/Legends]]
@@ -23,6 +31,18 @@ tags:
 - [[C4LR litigation droid]]
 - [[Cam droid]]
 - [[Cam droid - Legends|Cam droid/Legends]]
+- [[Category - Administrative droid models|Category:Administrative droid models]]
+- [[Category - Cam droid models|Category:Cam droid models]]
+- [[Category - Courier and messenger droid models|Category:Courier and messenger droid models]]
+- [[Category - Educational droid models|Category:Educational droid models]]
+- [[Category - Entertainment droid models|Category:Entertainment droid models]]
+- [[Category - Nanny droid models|Category:Nanny droid models]]
+- [[Category - Protocol droid models|Category:Protocol droid models]]
+- [[Category - Secretary droid models|Category:Secretary droid models]]
+- [[Category - Service droid models|Category:Service droid models]]
+- [[Category - Shopkeeper and vendor droid models|Category:Shopkeeper and vendor droid models]]
+- [[Category - Supervisor droid models|Category:Supervisor droid models]]
+- [[Category - Translator droid models|Category:Translator droid models]]
 - [[Communications droid]]
 - [[Communications droid - Legends|Communications droid/Legends]]
 - [[Controller droid]]

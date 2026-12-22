@@ -1,8 +1,8 @@
 ---
 title: "Lakesis"
 source: "https://starwars.fandom.com/wiki/Lakesis"
-revision: 15815680
-archived: 2026-12-02
+revision: 15891446
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clan mothers]]"
@@ -56,12 +56,15 @@ Lakesis
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Six - Far, Far Away|Part Six: Far, Far Away]]" (First appearance)
+- [[Ahsoka 6|*Ahsoka* 6]]
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Seven - Dreams and Madness|Part Seven: Dreams and Madness]]"
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Eight - The Jedi, the Witch, and the Warlord|Part Eight: The Jedi, the Witch, and the Warlord]]"
+- [[Ahsoka 8|*Ahsoka* 8]]
+- *[[Star Wars - Ahsoka — Escape from Thrawn|Star Wars: Ahsoka — Escape from Thrawn]]*
 - *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]*
 
 ### Non-canon appearances

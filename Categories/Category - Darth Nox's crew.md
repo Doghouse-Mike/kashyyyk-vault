@@ -1,11 +1,17 @@
 ---
 title: "Category:Darth Nox's crew"
+aliases:
+  - "Category:Darth Nox's crew"
+source: "https://starwars.fandom.com/wiki/Category:Darth_Nox's_crew"
+revision: 10708606
+archived: 2026-12-21
+categories:
+  - "[[Category - Sith Empire individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Darth Nox's crew
+Category for [[Darth Nox]]'s companions.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

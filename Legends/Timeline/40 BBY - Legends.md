@@ -3,8 +3,8 @@ title: "40 BBY/Legends"
 aliases:
   - "40 BBY/Legends"
 source: "https://starwars.fandom.com/wiki/40_BBY/Legends"
-revision: 15739623
-archived: 2026-12-02
+revision: 15899134
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Years in the Great Peace of the Republic era]]"
@@ -36,7 +36,7 @@ The following events took place in **40 [[Galactic Standard Calendar|BBY]]**.
 - The [[Supreme Chancellor election, 40 BBY|Chancery election]]; [[Finis Valorum - Legends|Finis Valorum]] becomes [[Supreme Chancellor - Legends|Supreme Chancellor]].[^TNEC-7]
 - [[Qui-Gon Jinn - Legends|Qui-Gon Jinn]] and [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] visit [[Vorzyd IV]].[^Threat-Within-8]
 - [[Sheeka Tull]] and [[Jango Fett - Legends|Jango Fett]] split after their ship is attacked by [[Pirate - Legends|pirates]].
-- By this year the [[Trade Federation - Legends|Trade Federation]] effectively controlled all Republic trade routes and hundreds of dependent [[Star system|star systems]][^GB-9]
+- By this year the [[Trade Federation - Legends|Trade Federation]] effectively controlled all Republic trade routes and hundreds of dependent [[Star system|star systems]].[^GB-9]
 
 ## Battles
 

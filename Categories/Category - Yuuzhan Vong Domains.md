@@ -1,11 +1,22 @@
 ---
 title: "Category:Yuuzhan Vong Domains"
+aliases:
+  - "Category:Yuuzhan Vong Domains"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_Domains"
+revision: 12334428
+archived: 2026-12-22
+categories:
+  - "[[Category - Families by species]]"
+  - "[[Category - Yuuzhan Vong organizations]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Known [[Domain|Domains]] of the [[Yuuzhan Vong]].
 
-# Yuuzhan Vong Domains
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yuuzhan_Vong_Muhitleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

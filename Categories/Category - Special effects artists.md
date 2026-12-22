@@ -1,11 +1,17 @@
 ---
 title: "Category:Special effects artists"
+aliases:
+  - "Category:Special effects artists"
+source: "https://starwars.fandom.com/wiki/Category:Special_effects_artists"
+revision: 14083163
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Special effects artists
+For individuals who worked as special effects artists on various *[[Star Wars]]* products.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

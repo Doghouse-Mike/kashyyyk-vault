@@ -1,11 +1,17 @@
 ---
 title: "Category:BB-wings"
+aliases:
+  - "Category:BB-wings"
+source: "https://starwars.fandom.com/wiki/Category:BB-wings"
+revision: 15205905
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid starfighters]]"
+  - "[[Category - Droids by model]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# BB-wings
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

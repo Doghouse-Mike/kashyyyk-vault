@@ -1,8 +1,8 @@
 ---
 title: "Unidentified male droid designer"
 source: "https://starwars.fandom.com/wiki/Unidentified_male_droid_designer"
-revision: 15810952
-archived: 2026-12-03
+revision: 15901099
+archived: 2026-12-21
 categories:
   - "[[Category - Engineers]]"
   - "[[Category - Humans]]"
@@ -24,6 +24,8 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Human - Legends\|Human]][^WoTC-1] |
 > | Gender | [[Gender - Legends\|Male]][^WoTC-1] |
+> | **Family information** | |
+> | Partner(s) | [[Unidentified female droid designer\|Wife]][^WoTC-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Serv-O-Droid, Inc\|Serv-O-Droid, Inc.]][^WoTC-1] |
 
@@ -31,7 +33,7 @@ A **male Human** hailing from the [[Planet - Legends|planet]] of [[Naboo - Legen
 
 ## Sources
 
-- [The ER-1 Probe Droid: More Secrets of Naboo](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
 
 ## Notes and references
 

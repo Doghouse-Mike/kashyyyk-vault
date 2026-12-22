@@ -1,11 +1,21 @@
 ---
 title: "Category:Cavrilhu Pirates"
+aliases:
+  - "Category:Cavrilhu Pirates"
+source: "https://starwars.fandom.com/wiki/Category:Cavrilhu_Pirates"
+revision: 12275660
+archived: 2026-12-21
+categories:
+  - "[[Category - Criminals by faction]]"
+  - "[[Category - Pirates]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Cavrilhu Pirates]].
 
-# Cavrilhu Pirates
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cavrilhu_Korsanlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

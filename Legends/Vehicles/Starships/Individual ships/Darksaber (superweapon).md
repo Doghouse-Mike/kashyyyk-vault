@@ -5,8 +5,8 @@ aliases:
   - "Darksaber Project"
   - "Darksabre"
 source: "https://starwars.fandom.com/wiki/Darksaber_(superweapon)"
-revision: 15798264
-archived: 2026-12-02
+revision: 15889079
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mobile space stations]]"
@@ -193,17 +193,17 @@ A talented and respected engineer, Bevel Lemelisk was responsible for creating m
 
 ## Behind the scenes
 
-![Fragments from the Mind's Eye by Pablo Hidalgo, featuring the "Coming Soon" sign|150](https://static.wikia.nocookie.net/starwars/images/5/5a/Discount_Superweapons.jpg/revision/latest/scale-to-width-down/800)
+> "Achilles Heel: *It's all heel. The darn thing doesn't work.*"
+>
+> ―Pablo Hidalgo, on the Darksaber's weakness
+>
+
+![Fragments from the Mind's Eye by Pablo Hidalgo, featuring the "Coming Soon" sign|250](https://static.wikia.nocookie.net/starwars/images/5/5a/Discount_Superweapons.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Fragments from the Mind's Eye by Pablo Hidalgo, featuring the "Coming Soon" sign
 
 *Fragments from the Mind's Eye* by Pablo Hidalgo, featuring the "Coming Soon" sign
-
-> "Achilles Heel: *It's all heel. The darn thing doesn't work.*"
->
-> ―Pablo Hidalgo, on the Darksaber's weakness
->
 
 The Darksaber first appeared in [[Kevin J. Anderson]]'s [[1995]] [[Darksaber (novel)|eponymous novel]]. Its creation and subsequent destruction was one of the two major plotlines in the novel, the second being [[Admiral - Legends|Admiral]] [[Natasi Daala|Daala's]] attempt to [[Imperial Reunification|re-unify]] the splintered Empire.[^DS-1] Over the years, the Darksaber was mentioned in several subsequent novels and reference books. Although several older sources—such as the [[Star Wars Legends|Expanded Universe]] timeline found on the *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]* interactive CD-ROM[^Behind-the-Magic-10] and in *[[Star Wars Gamemaster Screen, Revised]]*—placed the events of *Darksaber* in [[13 ABY - Legends|13 ABY]],[^Gamemaster-11] newer sources established the 12 ABY date,[^NEC-12] which was backed up by [[Lucas Licensing]]'s [[Holocron continuity database]] keeper [[Leland Chee]] in his blog on [[StarWars.com]].[^Blog-3] *[[Rough and Tundra]]*, a [[2004]] web supplement for [[Wizards of the Coast]]'s *[[Star Wars Roleplaying Game]]*, included the Hoth asteroid field as one of the potential adventure locations. If the adventure is set in 12 ABY, the players will have to account for the presence of the Darksaber in the [[Star system - Legends|system]].[^Tundra-13]
 

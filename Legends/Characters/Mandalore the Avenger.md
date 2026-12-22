@@ -4,8 +4,8 @@ aliases:
   - "Shae Vizla"
   - "Shae Vizsla"
 source: "https://starwars.fandom.com/wiki/Mandalore_the_Avenger"
-revision: 15803699
-archived: 2026-12-02
+revision: 15897710
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Clan Vizla]]"
@@ -401,7 +401,7 @@ In addition to [[Boot - Legends|boots]] and a [[Utility belt - Legends|utility b
 > ―[[Gentle Giant Studios|Gentle Giant]] figurine blurb
 >
 
-Shae Vizla was introduced in the promotional material for *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* [[Star Wars video games|video game]]. She first appeared in the *[[Deceived]]* cinematic trailer released [[June 1]], [[2009]], in which she had no lines of dialogue, and was not initially named.[^DeceivedTrailer-4] A bounty hunter wearing armor similar to Vizla's, though not initially identified as her, was also seen in the second of *The Old Republic*'s trailers entitled [[Hope (cinematic trailer)|*Hope*]], released on [[June 14]], [[2010]].[^Hope-18] The character remained unnamed until an update on *The Old Republic*'s website featuring a [[Gentle Giant Studios]] statue of the bounty hunter with a promotional blurb revealing her name,[^Figure-15] and it was only with the release of [[The Journal of Master Gnost-Dural (real-life book)|*The Journal of Master Gnost-Dural*]] that Vizla's appearance in the *Hope* trailer was confirmed.[^JoMGD-11] She later appeared in the *[[The Old Republic - Deceived|The Old Republic: Deceived]]* novel, while expanded on the events shown in the *[[Deceived]]* trailer.[^DeceivedNovel-3]
+Shae Vizla was introduced in the promotional material for *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* [[Star Wars video games|video game]]. She first appeared in the *[[Deceived]]* cinematic trailer released [[June 1]], [[2009]], in which she had no lines of dialogue, and was not initially named.[^DeceivedTrailer-4] A bounty hunter wearing armor similar to Vizla's, though not initially identified as her, was also seen in the second of *The Old Republic*'s trailers entitled [[Hope (cinematic trailer)|*Hope*]], released on [[June 14]], [[2010]].[^Hope-18] The character remained unnamed until an update on *The Old Republic*'s website featuring a [[Gentle Giant Studios]] statue of the bounty hunter with a promotional blurb revealing her name,[^Figure-15] and it was only with the release of [[The Journal of Master Gnost-Dural (real-life book)|*The Journal of Master Gnost-Dural*]] that Vizla's appearance in the *Hope* trailer was confirmed.[^JoMGD-11] She later appeared in *[[The Old Republic - Deceived|The Old Republic: Deceived]]* novel, while expanded on the events shown in the *[[Deceived]]* trailer.[^DeceivedNovel-3]
 
 ![Concept art of Shae Vizla|150](https://static.wikia.nocookie.net/starwars/images/b/bb/Shae_Vizla-TOR.jpg/revision/latest/scale-to-width-down/800)
 
@@ -458,7 +458,7 @@ Shae Vizla is the archetype character for [[Star Wars - The Old Republic|*The Ol
 
 ## Notes and references
 
-| [^Death-1]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Therefore, the events of Game Update 7.9: Legacy Reborn, released in [[2026]], take place around 3621 BBY. However, main story events take place around [[3622 BBY]] per additional reasoning here.
+| [^Death-1]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Therefore, the events of Game Update 7.9: Legacy Reborn, released in [[2026]], take place around [[3621 BBY]]. However, main story events take place around [[3622 BBY]] per additional reasoning here.
 [^Legacy-Reborn-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Legacy Reborn" on [[Khar Shian]]
 [^DeceivedNovel-3]: *[[The Old Republic - Deceived|The Old Republic: Deceived]]*
 [^DeceivedTrailer-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Deceived|Deceived Cinematic Trailer]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/media/trailers/deceived-cinematic-trailer)) ([backup link](https://web.archive.org/web/20200310044916/https://www.swtor.com/info/media/trailers/deceived-cinematic-trailer))

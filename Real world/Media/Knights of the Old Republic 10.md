@@ -6,8 +6,8 @@ aliases:
   - "Knights of the Old Republic 10: Flashpoint, Part 3"
   - "Star Wars: Knights of the Old Republic 10: Flashpoint, Part 3"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_10"
-revision: 14755534
-archived: 2026-12-02
+revision: 15893525
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -135,14 +135,14 @@ Miscellanea
 
 [^Issue-1]: *Star Wars: Knights of the Old Republic 10: Flashpoint, Part 3*
 [^DH-2]: [Star Wars: Knights of the Old Republic #10](https://www.darkhorse.com/Comics/12-929/Star-Wars-Knights-of-the-Old-Republic-10) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629094515/https://www.darkhorse.com/Comics/12-929/Star-Wars-Knights-of-the-Old-Republic-10))
-[^Miller-3]: [*Star Wars: Knights of the Old Republic #10*](https://www.farawaypress.com/comics/swknights/swkotor10.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922113948/https://www.farawaypress.com/comics/swknights/swkotor10.html))
-[^Miller-cover-4]: [[John Jackson Miller]] ([@jjmfaraway](https://twitter.com/jjmfaraway)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jjmfaraway/status/1773077241519374623)): "I had no input — writers rarely did. There's a nearly identical one less than a year later, depicting a similar scene which never appeared. Such covers were a common trope in comics for decades, enough that the Overstreet Price Guide would call attention to them in its listings." ([backup link](https://archive.is/4fdyP)) ‡
+[^Miller-3]: [*Star Wars: Knights of the Old Republic #10*](https://www.farawaypress.com/comics/swknights/swkotor10.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922113948/https://www.farawaypress.com/comics/swknights/swkotor10.html))
+[^Miller-cover-4]: [[John Jackson Miller]] ([@jjmfaraway](https://twitter.com/jjmfaraway)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jjmfaraway/status/1773077241519374623)): "I had no input — writers rarely did. There's a nearly identical one less than a year later, depicting a similar scene which never appeared. Such covers were a common trope in comics for decades, enough that the Overstreet Price Guide would call attention to them in its listings." ([backup link](https://megalodon.jp/2026-1130-2259-43/https://x.com:443/jjmfaraway/status/1773077241519374623))
 [^5]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KOTOR story arcs from Insider 91](https://archive.ph/Gc7nb) by [[John Jackson Miller]] on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php)  ([original site](http://boards.darkhorse.com/viewtopic.php?t=10614&postdays=0&postorder=asc&start=15) is defunct)
 
 ## External links
 
 - [Star Wars: Knights of the Old Republic #10](https://www.darkhorse.com/Comics/12-929/Star-Wars-Knights-of-the-Old-Republic-10) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629094515/https://www.darkhorse.com/Comics/12-929/Star-Wars-Knights-of-the-Old-Republic-10))
-- [*Star Wars: Knights of the Old Republic #10*](https://www.farawaypress.com/comics/swknights/swkotor10.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922113948/https://www.farawaypress.com/comics/swknights/swkotor10.html))
+- [*Star Wars: Knights of the Old Republic #10*](https://www.farawaypress.com/comics/swknights/swkotor10.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922113948/https://www.farawaypress.com/comics/swknights/swkotor10.html))
 
 In other languages
 

@@ -1,8 +1,8 @@
 ---
 title: "Indignation"
 source: "https://starwars.fandom.com/wiki/Indignation"
-revision: 15818842
-archived: 2026-12-02
+revision: 15888873
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starships of the resurgent Sith Empire]]"
@@ -25,7 +25,7 @@ tags:
 > | Affiliation | [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]] |
 > | Navy | [[Imperial Navy (Sith Empire)\|Imperial Navy]] |
 
-***Indignation*** was a vessel in the [[Imperial Navy (Sith Empire)|Imperial Navy]] of the [[Sith Empire (Post–Great Hyperspace War)|reconstittuted Sith Empire]] that was shot down in the [[Battle of Hoth (Great Galactic War)|Battle of Hoth]][^Third-Party-Interest-1] in [[3665 BBY]].[^Gnost-2]
+***Indignation*** was a vessel in the [[Imperial Navy (Sith Empire)|Imperial Navy]] of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]] that was shot down in the [[Battle of Hoth (Great Galactic War)|Battle of Hoth]][^Third-Party-Interest-1] in [[3665 BBY]].[^Gnost-2]
 
 ## Appearances
 

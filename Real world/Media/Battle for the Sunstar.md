@@ -1,8 +1,8 @@
 ---
 title: "Battle for the Sunstar"
 source: "https://starwars.fandom.com/wiki/Battle_for_the_Sunstar"
-revision: 15739089
-archived: 2026-12-02
+revision: 15889697
+archived: 2026-12-21
 categories:
   - "[[Category - 1986 releases]]"
   - "[[Category - Ewoks episodes]]"
@@ -41,7 +41,7 @@ tags:
 
 ### The Imperial scientist
 
-Doctor [[Raygar]], a scientist for [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]], has designs on ruling the [[Galactic Empire - Legends|Galactic Empire]] and travels to the Forest Moon of [[Endor - Legends|Endor]] aboard an [[Doctor Raygar's Star Destroyer|Imperial Star Destroyer]] to obtain the powerful [[Sunstar - Legends|Sunstar]] from the [[Ewok - Legends|Ewoks]]' [[Bright Tree Village - Legends|Bright Tree Village]]. [[Admiral - Legends|Admiral]] [[Kazz]] is skeptical that there is anything on that backwater "planet" that can be use to the Empire. Dr Raygar tells Kazz that what he believes does not matter since the Emperor himself has approved his expedition. Kazz is dismissive of the "primitive" Ewoks and dismisses it as one of his foolish ideas. Raygar resolves to obtain the Sunstar. Raygar orders the pilot [[Droid|droid]] [[PD-28]] to follow him to [[Raygar's freighter|his freighter]], which departs from the Star Destroyer's [[Hangar|hangar]].
+Doctor [[Raygar]], a scientist for [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]], has designs on ruling the [[Galactic Empire - Legends|Galactic Empire]] and travels to the Forest Moon of [[Endor - Legends|Endor]] aboard an [[Doctor Raygar's Star Destroyer|Imperial Star Destroyer]] to obtain the powerful [[Sunstar - Legends|Sunstar]] from the [[Ewok - Legends|Ewoks]]' [[Bright Tree Village - Legends|Bright Tree Village]]. [[Admiral - Legends|Admiral]] [[Kazz]] is skeptical that there is anything on that backwater "planet" that can be use to the Empire. Dr Raygar tells Kazz that what he believes does not matter since the Emperor himself has approved his expedition. Kazz is dismissive of the "primitive" Ewoks and dismisses it as one of his foolish ideas. Raygar resolves to obtain the Sunstar. Raygar orders the pilot [[Droid|droid]] [[PD-28]] to follow him to [[Raygar's ship|his ship]], which departs from the Star Destroyer's [[Hangar|hangar]].
 
 ### Feeding the guba birds
 
@@ -53,27 +53,27 @@ Kneesaa reaches the nest and brings the guba chicks some berries. Two of the gub
 
 They find a little [[Perkle|perkle]] trapped inside a dome–like trap. The four Ewoks try to free the animal but are unable to lift the dome like trap. Latara is then sucked by the machine's vacuum funnel inside the dome. Teebo tries to use his potion but the bottle gets sucked inside the trap, causing it to shatter and casting Latara and the perkle out. Kneesaa reluctantly thanks Teebo. The Ewoks inspect the broken trap and wonder where it came from.
 
-Teebo is grabbed by an [[Imperial Reconnaissance Droid]]. Watching from above, Doctor Raygar laughs from inside his [[Battlefield Subjugation Floatie]]. As the Ewoks react with shock, Kneesaa is trapped in an energy beam by Dr Raygar's repulsorcraft. As more droids approach, Wicket tries to drive them away with his club but Raygar vaporizes it. Dr Raygar flies down to Wicket and Latara, telling them that even though his trap did not catch Ewoks it has led them to him.
+Teebo is grabbed by an [[Raygar's droid model|Imperial droid]]. Watching from above, Doctor Raygar laughs from inside his [[Raygar's attack pod|vehicle]]. As the Ewoks react with shock, Kneesaa is trapped in an energy beam by Dr Raygar's craft. As more droids approach, Wicket tries to drive them away with his club but Raygar vaporizes it. Dr Raygar flies down to Wicket and Latara, telling them that even though his trap did not catch Ewoks it has led them to him.
 
 When Wicket asks who he is, Dr Raygar introduces himself. He requests the location of their tribe's village in return for letting Wicket's friends go. Kneesaa pleads with Wicket not to give since Raygar is evil. Raygar threatens to destroy Wicket's friends and begins increasing the pressure on Kneesaa. The droid squeezes Teebo. To save his friends, Wicket tells Raygar to travel over the hill and follow the river until he reaches the great trees. Latara vows that the Ewok warriors will stop him before he sets foot in the village.
 
-Raygar spares the Ewoks but orders his droids to imprison them aboard his ship. The droids carry the Ewoks aboard Raygar's freighter, where they are locked inside a cell reinforced by a [[Force field - Legends|force field]]. Dr Raygar tells the Ewoks that the force field will hold them long enough until he gets the Sunstar. He orders two of the reconnaissance droids to follow him and a third to guard the Ewoks' cell. Wicket says they need to get out and warn the village. Latara grumbles about the guba birds not helping them.
+Raygar spares the Ewoks but orders his droids to imprison them aboard his ship. The droids carry the Ewoks aboard Raygar's ship, where they are locked inside a cell reinforced by a [[Force field - Legends|force field]]. Dr Raygar tells the Ewoks that the force field will hold them long enough until he gets the Sunstar. He orders two of the droids to follow him and a third to guard the Ewoks' cell. Wicket says they need to get out and warn the village. Latara grumbles about the guba birds not helping them.
 
 ### The droid friend
 
-Shortly later, PD-28 enters the cell with a bowl of food. However, the recon droid guarding the cell grabs him and tells him that no one is to be admitted to the cell. PD-28 says he is only bringing food but the recon droid says that Dr Raygar has given orders that the prisoners not be fed. He throws PD-28 aside, causing the bowl of fruits to splatter on top of him. Watching the incident, the Ewoks particularly Teebo and Kneesaa pity PD-28.
+Shortly later, PD-28 enters the cell with a bowl of food. However, the droid guarding the cell grabs him and tells him that no one is to be admitted to the cell. PD-28 says he is only bringing food but the droid says that Dr Raygar has given orders that the prisoners not be fed. He throws PD-28 aside, causing the bowl of fruits to splatter on top of him. Watching the incident, the Ewoks particularly Teebo and Kneesaa pity PD-28.
 
 Undeterred, PD-28 offers the Ewoks food through a slot in the back of the cell. Wicket asks if he could let them out. PD-28 is sympathetic but fears that Lord Raygar will destroy him if he lets them escape. Wicket convinces PD-28 to escape with them and the little droid helps them escape their cell through the food hatch.
 
-While trying to find their way of the ship, Teebo leads them into the [[Escape pod|escape pod]]. Latara thinks that PD-28 can't be trusted but Kneesaa says that he wouldn't have helped them if he were not a friend. PD-28 explains that the pod is a form of transportation. Latara accidentally triggers the controls, causing the cockpit to deatch from the rest of the freighter and fly away. The droid sentry realizes they have escaped. Under PD-28's guidance, Wicket steers the control, avoiding several obstacles into trees and sentient mushrooms. Wicket struggles to fly the ship but eventually gets the hang of the ship.
+While trying to find their way off the ship, Teebo leads them into a shutle pod. Latara thinks that PD-28 can't be trusted but Kneesaa says that he wouldn't have helped them if he were not a friend. PD-28 explains that the pod is a form of transportation. Latara accidentally triggers the controls, causing the capsule to detach from the rest of the freighter and fly away. The droid sentry realizes they have escaped. Under PD-28's guidance, Wicket steers the pod, avoiding several obstacles into trees and sentient mushrooms. Wicket struggles to fly but eventually gets the hang of the ship.
 
 ### Stealing the Sunstar
 
-Meanwhile, Raygar [[Battle of Bright Tree Village (Imperial-Ewok War)|attacks]] [[Bright Tree Village - Legends|Bright Tree Village]] with his Battlefield Subjugation Floatie, terrorizing several Ewoks including [[Shodu Warrick]]. [[Chief]] [[Chirpa - Legends|Chirpa]] leads the defense of the village. The Ewok warriors rally and some use a catapult to fire rocks at Raygar's floatie. However, Raygar uses his Floatie to destroy the catapult. Several Ewok warriors including [[Asha - Legends|Asha]] jump on his droids but they hurl them away easily.
+Meanwhile, Raygar [[Battle of Bright Tree Village (Imperial-Ewok War)|attacks]] [[Bright Tree Village - Legends|Bright Tree Village]] with his vehicle, terrorizing several Ewoks including [[Shodu Warrick]]. [[Chief]] [[Chirpa - Legends|Chirpa]] leads the defense of the village. The Ewok warriors rally and some use a catapult to fire rocks at Raygar's vehicle. However, Raygar uses it to destroy the catapult. Several Ewok warriors including [[Asha - Legends|Asha]] jump on his droids but they hurl them away easily.
 
-[[Shaman - Legends|Shaman]] [[Logray - Legends|Logray]] manages to destroy one of the recon droids with the Sunstar and tells the warriors to save the [[Wokling - Legends|woklings]]. Three woklings including [[Malani]] run into the path of the second recon droid but Logray uses the Sunstar to disable it, causing it to fall over a bridge. Raygar resolves to get the Sunstar and fires a laser blast at Logray's balcony, causing the shaman to drop the artifact. Chief Chirpa and his warriors attempt to reclaim the Sunstar but Doctor Raygar uses his floatie's grappling arm to steal it. He then flies away. Chief Chirpa resolves to stop him.
+[[Shaman - Legends|Shaman]] [[Logray - Legends|Logray]] manages to destroy one of the droids with the Sunstar and tells the warriors to save the [[Wokling - Legends|woklings]]. Three woklings including [[Malani]] run into the path of the second droid but Logray uses the Sunstar to disable it, causing it to fall over a bridge. Raygar resolves to get the Sunstar and fires a laser blast at Logray's balcony, causing the shaman to drop the artifact. Chief Chirpa and his warriors attempt to reclaim the Sunstar but Doctor Raygar uses his vehicle's grappling arm to steal it. He then flies away. Chief Chirpa resolves to stop him.
 
-Shortly later, Kneesaa lands with Raygar's freighter's pod in the heart of the village. She tells her father that Raygar is after the Sunstar. As Raygar's freighter flies away, Chirpa laments that the Sunstar is gone forever. Logray fears that Raygar could use the Sunstar for evil purposes. Wicket suggest there may be a way to retrieve the Sunstar and asks PD-38 if they could use his "canoe" to retrieve the artifact. PD-38 says this is possible.
+Shortly later, Kneesaa lands with the pod in the village. She tells her father that Raygar is after the Sunstar. As Raygar's freighter flies away, Chirpa laments that the Sunstar is gone forever. Logray fears that Raygar could use the Sunstar for evil purposes. Wicket suggest there may be a way to retrieve the Sunstar and asks PD-38 if they could use his "canoe" to retrieve the artifact. PD-38 says this is possible.
 
 ### Journey into space
 
@@ -89,15 +89,15 @@ As the computer beeps, PD-28 explains that they are approaching Dr Raygar's Star
 
 ### Behind enemy lines
 
-After landing, PD-28 is captured by a recon droid and questioned by Admiral Kazz, who is skeptical of his story that he escaped the Ewoks and fled in the pod. Dismissing PD-28 as a failure for allowing himself to be captured, Kazz orders that the droid be recycled.
+After landing, PD-28 is captured by a droid and questioned by Admiral Kazz, who is skeptical of his story that he escaped the Ewoks and fled in the pod. Dismissing PD-28 as a failure for allowing himself to be captured, Kazz orders that the droid be recycled.
 
-The recon droid takes PD-28. Watching his plight, Teebo and Kneesaa resolve to rescue him. Wicket propose that he and Kneesaa rescue PD-28 while Latara and Teebo search for Dr Raygar. They agree to meet at the pod. At the suggestion of Latara, the Ewoks disguise themselves as droids. Wicket is skeptical of her plan's chances of success but Latara says that this is the fastest plan she could come up with.
+The droid takes PD-28. Watching his plight, Teebo and Kneesaa resolve to rescue him. Wicket propose that he and Kneesaa rescue PD-28 while Latara and Teebo search for Dr Raygar. They agree to meet at the pod. At the suggestion of Latara, the Ewoks disguise themselves as droids. Wicket is skeptical of her plan's chances of success but Latara says that this is the fastest plan she could come up with.
 
 Latara avoids the notice of two [[Stormtrooper - Legends|stormtroopers]] but a friendly [[MSE-series]] droid takes an interest in Teebo. Latara grows jealous and the droid runs away. The two Ewoks enter Raygar's laboratory where the scientist is impressed with the Sunstar's power. Having studied the gem, Raygar realizes that by harnessing its power, he could remove Palpatine and install himself as Emperor.
 
 When he notices Latara and Teebo, the two pose as buckethead droids but Raygar realizes they are intruders and uses the Sunstar to trap them in a pocket of energy. Raygar tells the Ewoks that he intends to create the mightiest weapon that the universe has ever seen. He then uses the Sunstar's power to create a dangerous cannon, which he intends to test on the Ewoks.
 
-Meanwhile, PD-28 is loaded onto a conveyer belt by the recon droid, which laughs. However, Kneesaa and Wicket use a lasso to knock the recon droid onto the conveyer belt. The bullish droid is crushed into scrap metal by the machine. The two Ewoks then rescue PD-28 from being recycled. He then offers to lead them to Raygar's laboratory.
+Meanwhile, PD-28 is loaded onto a conveyer belt by the droid, which laughs. However, Kneesaa and Wicket use a lasso to knock the droid onto the conveyer belt. The bullish droid is crushed into scrap metal by the machine. The two Ewoks then rescue PD-28 from being recycled. He then offers to lead them to Raygar's laboratory.
 
 ### Raygar's coup attempt
 
@@ -157,7 +157,7 @@ Organisms
 
 Droid models
 
-| - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] (Picture only) - [[Imperial Reconnaissance Droid]] (First appearance) - [[MSE-series]] - [[Pilot droid - Legends\|Pilot droid]] |
+| - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]] (Picture only) - [[MSE-series]] - [[Pilot droid - Legends\|Pilot droid]] - [[Raygar's droid model]] (First appearance) |
 | --- |
 
 Events
@@ -182,7 +182,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Canoe]] (Mentioned only) - [[Catapult - Legends\|Catapult]] - Escape capsule - [[Escape pod - Legends\|Escape pod]] - [[Imperial I-class Star Destroyer - Legends\|*Imperial I*-class Star Destroyer]]   - [[Doctor Raygar's Star Destroyer]] (First appearance) - [[Lambda-class T-4a shuttle - Legends\|*Lambda*-class T-4a shuttle]]   - [[Emperor's personal shuttle - Legends\|Emperor Palpatine's shuttle]] - [[Raygar's freighter]] (First appearance) - [[Battlefield Subjugation Floatie\|Raygar's repulsorcraft]] (First appearance) - [[TIE - ln space superiority starfighter - Legends\|TIE/ln space superiority starfighter]] |
+| - [[Canoe]] (Mentioned only) - [[Catapult - Legends\|Catapult]] - Escape capsule - [[Imperial I-class Star Destroyer - Legends\|*Imperial I*-class Star Destroyer]]   - [[Doctor Raygar's Star Destroyer]] (First appearance) - [[Lambda-class T-4a shuttle - Legends\|*Lambda*-class T-4a shuttle]]   - [[Emperor's personal shuttle - Legends\|Emperor Palpatine's shuttle]] - [[Raygar's attack pod]] (First appearance) - [[Raygar's ship]] (First appearance) - Shuttle pod (First appearance) - [[TIE - ln space superiority starfighter - Legends\|TIE/ln space superiority starfighter]] |
 | --- |
 
 Weapons and technology

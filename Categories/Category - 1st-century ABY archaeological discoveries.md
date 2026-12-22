@@ -1,11 +1,16 @@
 ---
 title: "Category:1st-century ABY archaeological discoveries"
+aliases:
+  - "Category:1st-century ABY archaeological discoveries"
+source: "https://starwars.fandom.com/wiki/Category:1st-century_ABY_archaeological_discoveries"
+revision: 13627037
+archived: 2026-12-21
+categories:
+  - "[[Category - Archaeological discoveries by century]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 1st-century ABY archaeological discoveries
+This category is for **[[Archaeology - Legends|archaeological]] discoveries** found during the first [[Standard century - Legends|century]] [['ABY-BBY' dating system|after]] the [[Battle of Yavin - Legends|Battle of Yavin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

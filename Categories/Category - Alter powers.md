@@ -1,11 +1,22 @@
 ---
 title: "Category:Alter powers"
+aliases:
+  - "Category:Alter powers"
+source: "https://starwars.fandom.com/wiki/Category:Alter_powers"
+revision: 11977380
+archived: 2026-12-21
+categories:
+  - "[[Category - Force powers by area]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Force power - Legends|Force powers]] relating to manipulating other objects using [[The Force - Legends|the Force]].
 
-# Alter powers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%94%E1%83%AA%E1%83%95%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%A1%E1%83%90%E1%83%AB%E1%83%9A%E1%83%94%E1%83%91%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:De%C4%9Fi%C5%9Ftirme_yetenekleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

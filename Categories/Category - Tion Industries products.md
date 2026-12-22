@@ -1,11 +1,16 @@
 ---
 title: "Category:Tion Industries products"
+aliases:
+  - "Category:Tion Industries products"
+source: "https://starwars.fandom.com/wiki/Category:Tion_Industries_products"
+revision: 10237005
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tion Industries products
+This category is for products from [[Tion Industries]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

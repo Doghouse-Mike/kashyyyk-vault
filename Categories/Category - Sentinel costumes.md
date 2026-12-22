@@ -1,11 +1,18 @@
 ---
 title: "Category:Sentinel costumes"
+aliases:
+  - "Category:Sentinel costumes"
+source: "https://starwars.fandom.com/wiki/Category:Sentinel_costumes"
+revision: 14555991
+archived: 2026-12-22
+categories:
+  - "[[Category - Hunters of the Outer Rim costumes]]"
+  - "[[Category - Stormtrooper armor]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sentinel costumes
+This category is for [[Clothing|costumes]] worn by [[Sentinel]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Telerath/Legends"
 aliases:
   - "Telerath/Legends"
 source: "https://starwars.fandom.com/wiki/Telerath/Legends"
-revision: 15117690
-archived: 2026-12-02
+revision: 15893531
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations along the Vaathkree Trade Corridor]]"
@@ -116,7 +116,7 @@ Telerath
 
 In [[3963 BBY]], it was visited by [[Zayne Carrick]] and the crew of [[The Last Resort (starship)|*The Last Resort*]] in an attempt to access one of [[Marn Hierogryph]]'s many accounts. Due to the [[Padawan Massacre]] of [[Taris - Legends|Taris]], one of them was frozen and because Gryph was a wanted criminal, he had two [[Arkanian - Legends|Arkanian]] [[Arkanian Offshoot - Legends|Offshoots]] [[Jarael]] and [[Gorman Vandrayk|Camper]], as "Chantique" and "Baron Hyro Margryph" respectively to unfreeze the account to say it was a name misconception. The ploy was successful and the account was unfrozen. However, the [[Moomo Brothers]] kidnapped their banker, [[Arvan Carrick]], misinterpreting their [[Raana Tey|employer's]] order to simply watch him. The Arkanians were able to avoid a panic by saying Arvan's [[Reiva Carrick|wife]] is having a baby. Because the banker was going to be missed the next day, the Moomos' employer ordered them to head to orbit. Luckily, Arvan was saved by Zayne before that could happen. When the [[Courageous (Inexpugnable-class)|*Courageous*]] was [[Battle of Serroco|destroyed]] over [[Serroco]], Telerath was in a panic.
 
-After the [[Mandalorian Wars]], Telerath became forgotten. During the [[Clone Wars - Legends|Clone Wars]] and after, Telerath was rediscovered, and some attempted to turn the planet into a vacation destination. As Telerath was populated again, an archipelago-town called [[Noua]] was founded. Despite Telerath's inhabitants being known primarily as bankers and vacationers, much of the indigenous population lived in fear of, or became part of, two rival gangs that ruled the planet. These two groups were known locally as simply the [[Ken-Kiba's spice runner gang|Spicers]] and the [[Musori's gang|enlavers]], both named after that which they trafficked in most. Though the gangs strictly followed and enforced the [[Sword law]], a law stating that all disputes had to be settled with [[Sword - Legends|swords]], not [[Blaster - Legends|blasters]], a simmering hatred of one another was always ready to boil over. After the arrival of fugitive [[Jedi - Legends|Jedi]], [[Dass Jennir]], open [[Skirmish on Telerath|warfare]] erupted between the two gangs, with the [[T'surr (species)|T'surr]]-run Spicers coming out ahead. As chaos and violence wracked the city of Noua, Jennir attacked the assembled Spicer gang alone, intent on stopping their criminal rule. Jennir annihilated the Spicers and departed the planet a short time later. After that the inhabitants of Telerath founded a [[Militia]] to make sure that they wouldn't be subjugated by criminals again,
+After the [[Mandalorian Wars]], Telerath became forgotten. During the [[Clone Wars - Legends|Clone Wars]] and after, Telerath was rediscovered, and some attempted to turn the planet into a vacation destination. As Telerath was populated again, an archipelago-town called [[Noua]] was founded. Despite Telerath's inhabitants being known primarily as bankers and vacationers, much of the indigenous population lived in fear of, or became part of, two rival gangs that ruled the planet. These two groups were known locally as simply the [[Ken-Kiba's spice runner gang|Spicers]] and the [[Musori's gang|enlavers]], both named after that which they trafficked in most. Though the gangs strictly followed and enforced the [[Sword law (2)|Sword law]], a law stating that all disputes had to be settled with [[Sword - Legends|swords]], not [[Blaster - Legends|blasters]], a simmering hatred of one another was always ready to boil over. After the arrival of fugitive [[Jedi - Legends|Jedi]], [[Dass Jennir]], open [[Skirmish on Telerath|warfare]] erupted between the two gangs, with the [[T'surr (species)|T'surr]]-run Spicers coming out ahead. As chaos and violence wracked the city of Noua, Jennir attacked the assembled Spicer gang alone, intent on stopping their criminal rule. Jennir annihilated the Spicers and departed the planet a short time later. After that the inhabitants of Telerath founded a [[Militia]] to make sure that they wouldn't be subjugated by criminals again,
 
 ## Behind the scenes
 
@@ -164,7 +164,7 @@ Telerath first appeared in the [[Knights of the Old Republic 11|eleventh issue]]
 [^DT16-7]: [[Dark Times 16|*Dark Times* 16]]
 [^KOTOR11-8]: [[Knights of the Old Republic 11|*Knights of the Old Republic* 11]]
 [^OutOfWilderness1-9]: [[Dark Times—Out of the Wilderness 1|*Dark Times—Out of the Wilderness* 1]]
-[^Faraway-KotOR-11-10]: [*Star Wars: Knights of the Old Republic #11*](https://www.farawaypress.com/comics/swknights/swkotor11.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160309172335/https://www.farawaypress.com/comics/swknights/swkotor11.html))
+[^Faraway-KotOR-11-10]: [*Star Wars: Knights of the Old Republic #11*](https://www.farawaypress.com/comics/swknights/swkotor11.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160309172335/https://www.farawaypress.com/comics/swknights/swkotor11.html))
 [^KotOR-11-11]: [[Knights of the Old Republic 11|*Knights of the Old Republic* 11]]
 [^Marvel-KOTOR11-12]: [Star Wars: Knights of the Old Republic (2006) #11](https://www.marvel.com/comics/issue/54330/star_wars_knights_of_the_old_republic_2006_11) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20200430204346/https://www.marvel.com/comics/issue/54330/star_wars_knights_of_the_old_republic_2006_11))
 
@@ -175,4 +175,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Telerath)
 
 - Related categories:
-- Telerath locations
+- [[Category - Telerath locations|Telerath locations]]

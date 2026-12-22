@@ -1,11 +1,20 @@
 ---
 title: "Category:RPGA adventures"
+aliases:
+  - "Category:RPGA adventures"
+source: "https://starwars.fandom.com/wiki/Category:RPGA_adventures"
+revision: 15095142
+archived: 2026-12-22
+categories:
+  - "[[Category - Unlicensed roleplaying game adventures]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Unlicensed [[RPGA]] adventures. All are considered non-canon unless referenced by an official source.
 
-# RPGA adventures
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:RPGA-%E1%83%A1_%E1%83%97%E1%83%90%E1%83%95%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%A1%E1%83%90%E1%83%95%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

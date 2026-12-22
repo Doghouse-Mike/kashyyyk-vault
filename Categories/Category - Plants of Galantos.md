@@ -1,11 +1,18 @@
 ---
 title: "Category:Plants of Galantos"
+aliases:
+  - "Category:Plants of Galantos"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Galantos"
+revision: 14976395
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Core Worlds]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Galantos
+This category is for [[Plant - Legends|plants]] of [[Galantos]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

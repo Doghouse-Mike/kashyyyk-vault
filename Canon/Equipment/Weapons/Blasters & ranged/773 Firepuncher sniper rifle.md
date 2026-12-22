@@ -5,8 +5,8 @@ aliases:
   - "773 Firepuncher rifle"
   - "Crosshair Sniper Rifle"
 source: "https://starwars.fandom.com/wiki/773_Firepuncher_sniper_rifle"
-revision: 15798595
-archived: 2026-12-02
+revision: 15902707
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster sniper rifles]]"
   - "[[Category - Canon articles]]"

@@ -5,8 +5,8 @@ aliases:
   - "Freetown cantina"
   - "Freetown saloon"
 source: "https://starwars.fandom.com/wiki/Mos_Pelgo_saloon"
-revision: 15454830
-archived: 2026-12-02
+revision: 15905552
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cantinas]]"
@@ -26,11 +26,16 @@ tags:
 > | **Operational information** | |
 > | Staff | [[Taanti]][^Chapter-6-1] |
 
-The **Mos Pelgo saloon**[^Art-of-Mando-2-2] was a cantina located in [[Freetown]], formerly known as Mos Pelgo, on the [[Planet|planet]] [[Tatooine]]. It was operated by the [[Weequay]] [[Taanti]].[^Chapter-6-1]
+> "*In Tatooine's Freetown, the saloon serves refreshments to the local laborers to help them unwind from a hard day of toiling in the mines.*"
+>
+> ―[[Hugo Durant]]
+>
 
-In [[4 ABY]],[^Galactic-Atlas-3] shortly after the [[Battle of Endor]], the people from the city celebrated the destruction of the [[DS-2 Death Star II Mobile Battle Station|second Death Star]] at the cantina, when unexpectedly, the [[Mining Collective]] arrived and attacked the saloon.[^Chapter-9-4]
+The **Mos Pelgo saloon**[^Art-of-Mando-2-3] was a cantina located in [[Freetown]], formerly known as Mos Pelgo, on the [[Planet|planet]] [[Tatooine]]. It was operated by the [[Weequay]] [[Taanti]].[^Chapter-6-1]
 
-In [[9 ABY]],[^Date-5] the [[Mandalorian]] [[Din Djarin]] arrived at the cantina while he was looking for [[Marshal]] [[Cobb Vanth]]. Then Vanth entered, and while speaking with Djarin, ordered [[Spotchka|spotchka]] to drink. Shortly after, Djarin and Vanth held a meeting at the cantina with the population of Mos Pelgo to talk about a proposed partnership with a group of [[Tusken Raider|Tusken Raiders]] to defeat a [[Krayt dragon|krayt dragon]].[^Chapter-9-4]
+In [[4 ABY]],[^Galactic-Atlas-4] shortly after the [[Battle of Endor]], the people from the city celebrated the destruction of the [[DS-2 Death Star II Mobile Battle Station|second Death Star]] at the cantina, when unexpectedly, the [[Mining Collective]] arrived and attacked the saloon.[^Chapter-9-5]
+
+In [[9 ABY]],[^Date-6] the [[Mandalorian]] [[Din Djarin]] arrived at the cantina while he was looking for [[Marshal]] [[Cobb Vanth]]. Then Vanth entered, and while speaking with Djarin, ordered [[Spotchka|spotchka]] to drink. Shortly after, Djarin and Vanth held a meeting at the cantina with the population of Mos Pelgo to talk about a proposed partnership with a group of [[Tusken Raider|Tusken Raiders]] to defeat a [[Krayt dragon|krayt dragon]].[^Chapter-9-5]
 
 ## Appearances
 
@@ -48,15 +53,17 @@ In [[9 ABY]],[^Date-5] the [[Mandalorian]] [[Din Djarin]] arrived at the cantina
 
    *[[Disney Gallery - The Mandalorian|Disney Gallery: The Mandalorian]]* — "[[Disney Gallery - The Mandalorian - Making of Season Two|Making of Season Two]]"
 - [[The Art of Star Wars - The Mandalorian (Season Two)|*The Art of Star Wars: The Mandalorian* Season Two]] (First identified as Mos Pelgo saloon)
+- *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
 - [Weequay](https://www.starwars.com/databank/weequay) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200215203710/https://www.starwars.com/databank/weequay)) (Picture only)
 
 ## Notes and references
 
 [^Chapter-6-1]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 6 - From the Desert Comes a Stranger|Chapter 6: From the Desert Comes a Stranger]]"
-[^Art-of-Mando-2-2]: [[The Art of Star Wars - The Mandalorian (Season Two)|*The Art of Star Wars: The Mandalorian* Season Two]]
-[^Galactic-Atlas-3]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^Chapter-9-4]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 9 - The Marshal|Chapter 9: The Marshal]]"
-[^Date-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 9 - The Marshal|Chapter 9: The Marshal]]" to [[9 ABY]].
+[^Cookbook-2]: *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
+[^Art-of-Mando-2-3]: [[The Art of Star Wars - The Mandalorian (Season Two)|*The Art of Star Wars: The Mandalorian* Season Two]]
+[^Galactic-Atlas-4]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
+[^Chapter-9-5]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 9 - The Marshal|Chapter 9: The Marshal]]"
+[^Date-6]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 9 - The Marshal|Chapter 9: The Marshal]]" to [[9 ABY]].
 
 In other languages
 

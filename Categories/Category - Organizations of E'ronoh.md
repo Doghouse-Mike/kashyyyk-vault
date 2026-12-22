@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of E'ronoh"
+aliases:
+  - "Category:Organizations of E'ronoh"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_E'ronoh"
+revision: 14943905
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Organizations of the Dalnan sector]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of E'ronoh
+This category is for organizations of [[E'ronoh]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

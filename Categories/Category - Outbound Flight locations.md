@@ -1,11 +1,17 @@
 ---
 title: "Category:Outbound Flight locations"
+aliases:
+  - "Category:Outbound Flight locations"
+source: "https://starwars.fandom.com/wiki/Category:Outbound_Flight_locations"
+revision: 5348766
+archived: 2026-12-22
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Outbound Flight locations
+Locations aboard the *[[Outbound Flight]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,20 @@
 ---
 title: "Category:Exchange members"
+aliases:
+  - "Category:Exchange members"
+source: "https://starwars.fandom.com/wiki/Category:Exchange_members"
+revision: 12275681
+archived: 2026-12-21
+categories:
+  - "[[Category - Criminals by faction]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Criminals associated with the [[Exchange]].
 
-# Exchange members
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:M%C3%BCbadele_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

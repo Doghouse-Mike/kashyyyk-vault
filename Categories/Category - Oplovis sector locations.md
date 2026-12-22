@@ -1,21 +1,30 @@
 ---
 title: "Category:Oplovis sector locations"
+aliases:
+  - "Category:Oplovis sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Oplovis_sector_locations"
+revision: 14882737
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - New Territories locations]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Oplovis sector locations
+Locations in the [[Oplovis sector - Legends|Oplovis sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (27)
+## Pages in this category (28)
 
 - [[Aakaash system]]
 - [[Akuria]]
 - [[Akuria II]]
 - [[Akuria system]]
 - [[Akuria system - Legends|Akuria system/Legends]]
+- [[Category - Aakaash system locations|Category:Aakaash system locations]]
 - [[Harrod]]
 - [[Harrod's Planet]]
 - [[Harrod's Planet system]]

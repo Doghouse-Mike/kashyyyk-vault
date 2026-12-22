@@ -1,11 +1,16 @@
 ---
 title: "Category:Animal repellents"
+aliases:
+  - "Category:Animal repellents"
+source: "https://starwars.fandom.com/wiki/Category:Animal_repellents"
+revision: 5349814
+archived: 2026-12-21
+categories:
+  - "[[Category - Animal equipment]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Animal repellents
+This category is for devices and substances used to repel creatures.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

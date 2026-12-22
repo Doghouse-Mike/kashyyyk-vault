@@ -1,8 +1,8 @@
 ---
 title: "Star Wars - Das offizielle Magazin 123"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_123"
-revision: 15691968
-archived: 2026-12-03
+revision: 15890709
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -23,7 +23,7 @@ tags:
 > | Issue # | 123[^Jedi-Bibliothek-1] |
 > | Series | *[[Star Wars - Das offizielle Magazin]]*[^Jedi-Bibliothek-1] |
 > | Previous | [[Star Wars - Das offizielle Magazin 122\|*Das offizielle Magazin* 122]] |
-> | Next | *Das offizielle Magazin* 124 |
+> | Next | [[Star Wars - Das offizielle Magazin 124\|*Das offizielle Magazin* 124]] |
 
 ***Star Wars - Das offizielle Magazin* 123** is the 123rd issue of *[[Star Wars - Das offizielle Magazin]]* published by [[Panini]] on [[September 25]], [[2026]].[^Jedi-Bibliothek-1]
 
@@ -59,3 +59,7 @@ Newsstand cover
 ## Notes and references
 
 [^Jedi-Bibliothek-1]: [Vorschau auf *OSWM* und *JOTW* #123](https://jedi-bibliothek.de/2026/09/oswm-jotw-123/) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20260919104005/https://jedi-bibliothek.de/2026/09/oswm-jotw-123/))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_123)

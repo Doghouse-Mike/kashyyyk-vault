@@ -3,8 +3,8 @@ title: "Lucky (comic story)"
 aliases:
   - "Lucky (comic)"
 source: "https://starwars.fandom.com/wiki/Lucky_(comic_story)"
-revision: 15044098
-archived: 2026-12-02
+revision: 15889232
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -87,7 +87,7 @@ Events
 
 Locations
 
-| - [[Endor - Legends\|Endor]] (Mentioned only) - [[Gus Talon - Legends\|Gus Talon]] (First appearance) (In flashback(s))   - [[Gus Talon Station]] (First mentioned)   - [[Gus Talon settlement]] (First appearance) (In flashback(s))     - [[Rallo's workshop]] (First appearance) (In flashback(s)) - [[Hoth - Legends\|Hoth]] (Mentioned only) - [[Yavin Prime - Legends\|Yavin Prime]] (Mentioned only) |
+| - [[Endor - Legends\|Endor]] (Mentioned only) - Unidentified world (First appearance) - [[Gus Talon - Legends\|Gus Talon]] (First appearance) (In flashback(s))   - [[Gus Talon Station]] (First mentioned)   - [[Gus Talon settlement]] (First appearance) (In flashback(s))     - [[Rallo's workshop]] (First appearance) (In flashback(s)) - [[Hoth - Legends\|Hoth]] (Mentioned only) - [[Yavin Prime - Legends\|Yavin Prime]] (Mentioned only) |
 | --- |
 
 Organizations and titles

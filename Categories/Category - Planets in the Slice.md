@@ -1,15 +1,27 @@
 ---
 title: "Category:Planets in the Slice"
+aliases:
+  - "Category:Planets in the Slice"
+source: "https://starwars.fandom.com/wiki/Category:Planets_in_the_Slice"
+revision: 14925518
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Slice]]"
+  - "[[Category - Planets by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] located in [[The Slice|the Slice]].
 
-# Planets in the Slice
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%AD%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dilim_gezegenleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,365)
+## Pages in this category (1,367)
 
 - [[A-Foroon]]
 - [[A-Foroon - Legends|A-Foroon/Legends]]
@@ -111,7 +123,7 @@ tags:
 - [[Arvala-7]]
 - [[Arzid]]
 - [[Ashkas-kov]]
-- [[Atapap I]]
+- [[Atapap One]]
 - [[Atoa]]
 - [[Atoa - Legends|Atoa/Legends]]
 - [[Atoan crystal planet]]
@@ -218,6 +230,8 @@ tags:
 - [[Castell]]
 - [[Castell - Legends|Castell/Legends]]
 - [[Cataalda]]
+- [[Category - Planets in Hutt Space|Category:Planets in Hutt Space]]
+- [[Category - Planets in the Arrowhead|Category:Planets in the Arrowhead]]
 - [[Cato Neimoidia]]
 - [[Cato Neimoidia - Legends|Cato Neimoidia/Legends]]
 - [[Ceitia Five]]
@@ -1009,7 +1023,5 @@ tags:
 - [[Raxus Prime]]
 - [[Raxus Prime - Legends|Raxus Prime/Legends]]
 - [[Raxus Secundus]]
-- [[Raxus Secundus - Legends|Raxus Secundus/Legends]]
-- [[Reaper's World - Legends|Reaper's World/Legends]]
 
-*…and 365 more — see this note's backlinks.*
+*…and 367 more — see this note's backlinks.*

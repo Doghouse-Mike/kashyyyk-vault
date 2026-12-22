@@ -3,8 +3,8 @@ title: "Taris Siege"
 aliases:
   - "Siege of Taris"
 source: "https://starwars.fandom.com/wiki/Taris_Siege"
-revision: 15528278
-archived: 2026-12-03
+revision: 15893508
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Taris]]"
   - "[[Category - Campaigns in the Outer Rim Territories]]"
@@ -178,8 +178,8 @@ The Taris Siege was first mentioned in the [[2003]] [[Star Wars video games|vide
 [^kotor48-21]: [[Knights of the Old Republic 48|*Knights of the Old Republic* 48]]
 [^kotor-22]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 [^kotorhb-23]: *[[Star Wars - Knights of the Old Republic Handbook|Star Wars: Knights of the Old Republic Handbook]]*
-[^siegejjm-24]: [*Star Wars: Knights of the Old Republic #18*](https://www.farawaypress.com/comics/swknights/swkotor18.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211064659/https://www.farawaypress.com/comics/swknights/swkotor18.html))
-[^proclamationjjm-25]: [*Star Wars: Knights of the Old Republic #21*](https://www.farawaypress.com/comics/swknights/swkotor21.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200805132634/https://www.farawaypress.com/comics/swknights/swkotor21.html))
+[^siegejjm-24]: [*Star Wars: Knights of the Old Republic #18*](https://www.farawaypress.com/comics/swknights/swkotor18.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211064659/https://www.farawaypress.com/comics/swknights/swkotor18.html))
+[^proclamationjjm-25]: [*Star Wars: Knights of the Old Republic #21*](https://www.farawaypress.com/comics/swknights/swkotor21.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141744/https://www.farawaypress.com/comics/swknights/swkotor21.html))
 
 | Mandalorian Wars · ( · 3976 BBY · – · 3960 BBY · ) · Galactic timeline · Previous: · Great Sith War · ( · 3996 BBY · ) · Concurrent: · Kanz Disorders · ( · 3970 · – · 3670 BBY · ) · Next: · Jedi Civil War · ( · 3959 · – · 3956 BBY · ) · Battles of the Mandalorian Wars · Outer Rim sieges · ( · 3976 · – · 3964 BBY · ) · First Althir · · · Cathar · · · Corsin · · · First Azure · First Lianna · · · Makem · · · Quermia · · · Kaelta · · · Florn · Jaminere · · · Sy Myrth · · · Taskeed · · · Dennogra · · · Dernatine · Flashpoint Station · · · First Suurja · · · Second Suurja · Third Suurja · · · Fourth Suurja · · · Suurja ambush · Invasion · ( · 3963 · ) · Vanquo · · · Taris Siege · · · First Onderon · First Jebble · · · Serroco · · · Nouane · · · Dagary Minor · First Omonoth · · · Wayland · · · Second Omonoth · · · Myrkr · Thustra · · · Obroa · · · Second Jebble · Zongorlu · · · Ithor · · · Ord Mantell · · · Zabrak colonies · First Iridonia · · · Second Iridonia · Mandalorian Triumph · (3962 BBY) · Essien · · · Halthor · · · Phaedacomm · · · Dantooine · Charros · · · Randon · · · Eres III · · · Second Azure · · · Contruum · Gizer · · · Nazzri · · · Vena · · · Ambria · · · Zel · Commenor · · · Quellor · · · Exodeen · · · Duro · Republic counteroffensive · ( · 3961 · – · 3960 BBY · ) · Second Taris · · · Second Althir · Vorzyd · · · Lucazec · · · Stenos · · · Elom · Jaga's Cluster · · · Second Onderon · · · Dxun · Second Lianna · · · Malachor V · Uncertain placement · Bespin · · · Lantillies · · · Quelii · Related topics and articles · Galactic Republic · · · Mandalorian Neo-Crusaders · · · Mandalorian Knights · · · Jedi Council · · · Revanchists · Mandalore the Ultimate · · · Cassus Fett · · · Demagol · · · Jimas Veltraa · · · Noma Sommos · · · Saul Karath · Revan · · · Malak · · · Meetra Surik · · · Mass Shadow Generator · · · Jebble-Vanquo-Tarnith line | | |
 | --- | --- | --- |
@@ -191,4 +191,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Pierwsza_bitwa_o_Taris_(wojny_mandaloria%C5%84skie%29)
 
 - Related categories:
-- Battles of the Taris Siege
+- [[Category - Battles of the Taris Siege|Battles of the Taris Siege]]

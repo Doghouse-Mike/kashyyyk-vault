@@ -3,8 +3,8 @@ title: "Phaeda Militia"
 aliases:
   - "Phaeda militia"
 source: "https://starwars.fandom.com/wiki/Phaeda_Militia"
-revision: 15786918
-archived: 2026-12-02
+revision: 15893690
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic military units]]"
   - "[[Category - Legends articles]]"
@@ -40,7 +40,7 @@ The **Phaeda Militia** was a group of beings from the [[Planet - Legends|planet]
 
 ## External links
 
-- [*Knights of the Old Republic — War #1*](https://www.farawaypress.com/comics/swkotorwar/swkotorwar1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120218061425/https://www.farawaypress.com/comics/swkotorwar/swkotorwar1.html)) (First identified as Phaeda Militia)
+- [*Knights of the Old Republic — War #1*](https://www.farawaypress.com/comics/swkotorwar/swkotorwar1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120218061425/https://www.farawaypress.com/comics/swkotorwar/swkotorwar1.html)) (First identified as Phaeda Militia)
 
 In other languages
 

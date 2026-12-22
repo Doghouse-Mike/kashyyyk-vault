@@ -5,8 +5,8 @@ aliases:
   - "Jedi Knighting ceremony"
   - "Knighting ceremony/Legends"
 source: "https://starwars.fandom.com/wiki/Knighting_Ceremony/Legends"
-revision: 15774884
-archived: 2026-12-02
+revision: 15902780
+archived: 2026-12-21
 categories:
   - "[[Category - Jedi ceremonies]]"
   - "[[Category - Legends articles]]"

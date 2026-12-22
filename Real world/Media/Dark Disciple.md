@@ -9,8 +9,8 @@ aliases:
   - "The Mission"
   - "The Path (episode)"
 source: "https://starwars.fandom.com/wiki/Dark_Disciple"
-revision: 15880388
-archived: 2026-12-02
+revision: 15900958
+archived: 2026-12-21
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Canon adult novels]]"
@@ -298,6 +298,14 @@ Czech, *Učeň temnoty*
 
 Russian, *Ученик тьмы*
 
+![Unused Brazilian cover|185](https://static.wikia.nocookie.net/starwars/images/7/71/DarkDisciple-BrazilianCover.jpg/revision/latest/scale-to-width-down/800)
+
+Unused Brazilian cover
+
+![Brazilian full art|185](https://static.wikia.nocookie.net/starwars/images/0/08/DarkDisciple-BrazilianCoverFull.jpg/revision/latest/scale-to-width-down/800)
+
+Brazilian full art
+
 ![Back cover|185](https://static.wikia.nocookie.net/starwars/images/b/b1/Darkdiscipple_6.jpg/revision/latest/scale-to-width-down/800)
 
 Back cover
@@ -331,7 +339,7 @@ Droid models
 
 Events
 
-| - [[Republic Era]]   - [[Battle of Dathomir]] (Mentioned only)   - [[Capture of Moregi]] (First appearance)   - [[Clone Wars]]     - [[Battle of Rugosa\|Ambush on Rugosa]] (Indirect mention only)     - [[Atrocity on Mahranee]] (First appearance)     - [[Battle of Christophsis]] (Indirect mention only)     - [[Battle of Sullust]] (Indirect mention only)     - [[Battle of Umbara]] (Indirect mention only)     - [[Battle of unidentified planet (Tholme and Ventress)\|Battle of unidentified planet]] (First appearance) (Appears in hologram)     - [[Destruction of the Separatist supply storage base]] (First appearance)     - [[Destruction of the Vanqor listening station]] (First appearance)     - [[Mission to assassinate Count Dooku\|Mission to Raxus Secundus]] (First appearance)     - [[Rescue of Quinlan Vos]] (First appearance)     - [[Second battle of Christophsis]] (First appearance)     - [[Skirmish at Vanqor]] (Indirect mention only)   - [[Mission to Serenno (Krayt's Claw)]] (First appearance)   - [[Mission to Serenno (Nightsisters)]] (Mentioned only)   - [[Mission to Vanqor]] (Indirect mention only)   - [[Rescue of Marg Krim's family]] (First appearance)   - [[Safe cargo objective]] (Indirect mention only)   - [[Showdown on Teth]] (Indirect mention only) |
+| - [[Republic Era]]   - [[Battle of Dathomir]] (Mentioned only)   - [[Capture of Moregi]] (First appearance)   - [[Clone Wars]]     - [[Battle of Rugosa\|Ambush on Rugosa]] (Indirect mention only)     - [[Atrocity on Mahranee]] (First appearance)     - [[Battle of Christophsis]] (Indirect mention only)     - [[Battle of Sullust]] (Indirect mention only)     - [[Battle of Umbara]] (Indirect mention only)     - [[Battle of unidentified planet (Tholme and Ventress)\|Battle of unidentified planet]] (First appearance) (Appears in hologram)     - [[Destruction of the Separatist supply storage base]] (First appearance)     - [[Destruction of the Vanqor listening station]] (First appearance)     - [[Mission to assassinate Count Dooku\|Mission to Raxus Secundus]] (First appearance)     - [[Rescue of Quinlan Vos]] (First appearance)     - [[Second battle of Christophsis]] (First appearance)     - [[Skirmish at Vanqor]] (Indirect mention only)   - [[Mission to Serenno (Krayt's Claw)]] (First appearance)   - [[Mission to Serenno (Nightsisters)]] (Mentioned only)   - [[Mission to Vanqor]] (Indirect mention only)   - [[Rescue of Marg Krim's family]] (First appearance)   - [[Job on Quarzite]] (Indirect mention only)   - [[Showdown on Teth]] (Indirect mention only) |
 | --- |
 
 Locations
@@ -386,8 +394,8 @@ Miscellanea
 [^Golden-One-Arc-11]: [[Christie Golden]] ([@ChristieGolden](https://twitter.com/ChristieGolden)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/ChristieGolden/status/579837584890851328)): "No, it was one long arc. That's why it's such a great choice for a novel—so much there." ([backup link](https://web.archive.org/web/20190924114923/https://twitter.com/ChristieGolden/status/579837584890851328)) (screenshot)
 [^DD-Production-codes-12]: [[Pablo Hidalgo]] ([@pablohidalgo](https://twitter.com/pablohidalgo)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/pablohidalgo/status/712366298148298752) on [[March 22]], [[2016]]): "613-616, and then 705-708." (screenshot) (content now obsolete)
 [^Den-of-Geek-13]: [Star Wars Interview: Christie Golden Talks Dark Disciple](http://www.denofgeek.com/us/books-comics/star-wars/246503/star-wars-interview-christie-golden-talks-dark-disciple) by Crouse, Megan on [www.denofgeek.com](http://www.denofgeek.com) ([[June 2]], [[2015]]): "So for my research I watched all of the episodes of *The Clone Wars* and the ones with these characters in them multiple times. I also was given the animatics for the first four episodes and the scripts for all eight." ([backup link](https://web.archive.org/web/20180621024707/http://www.denofgeek.com/us/books-comics/star-wars/246503/star-wars-interview-christie-golden-talks-dark-disciple))
-[^DarkDiscipleB1-14]: [[Christie Golden]] ([@christiegolden.bsky.social](https://bsky.app/profile/christiegolden.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/christiegolden.bsky.social/post/3lok7cnqj3k24) on [[May 6]], [[2025]]): "Oh yes, they're the B1s. I grew terribly fond of them. :)" ([backup link](https://web.archive.org/web/20260704171212/https://bsky.app/profile/christiegolden.bsky.social/post/3lok7cnqj3k24)) (In response to: "For example, I assume the 3 with Grievous meant to be read as B1 battle droids, lol? Or these few with "distinctive voices," heh")
-[^DarkDiscipleB12-15]: [[Christie Golden]] ([@christiegolden.bsky.social](https://bsky.app/profile/christiegolden.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/christiegolden.bsky.social/post/3lon2zgwhms24) on [[May 8]], [[2025]]): "Yup! :)" ([backup link](https://web.archive.org/web/20260706092025/https://bsky.app/profile/christiegolden.bsky.social/post/3lon2zgwhms24)) (In response to: "Thank you! This helps a lot. I don’t want to bug you by asking about like every battle droid in the novel, but I do just have 2 more specific scenes; I assume the droids who bring Vos to Dooku are B1s? And I assume the ones controlled by Anakin and Obi-Wan and those they talk to are B1s? :P")
+[^DarkDiscipleB1-14]: [[Christie Golden]] ([@christiegolden.bsky.social](https://bsky.app/profile/christiegolden.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/christiegolden.bsky.social/post/3lok7cnqj3k24) on [[May 6]], [[2025]]): "Oh yes, they're the B1s. I grew terribly fond of them. :)" ([backup link](https://web.archive.org/web/20260704171212/https://bsky.app/profile/christiegolden.bsky.social/post/3lok7cnqj3k24)) (In response to: "For example, I assume the 3 with Grievous meant to be read as B1 battle droids, lol? Or these few with "distinctive voices," heh")
+[^DarkDiscipleB12-15]: [[Christie Golden]] ([@christiegolden.bsky.social](https://bsky.app/profile/christiegolden.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/christiegolden.bsky.social/post/3lon2zgwhms24) on [[May 8]], [[2025]]): "Yup! :)" ([backup link](https://web.archive.org/web/20260706092025/https://bsky.app/profile/christiegolden.bsky.social/post/3lon2zgwhms24)) (In response to: "Thank you! This helps a lot. I don’t want to bug you by asking about like every battle droid in the novel, but I do just have 2 more specific scenes; I assume the droids who bring Vos to Dooku are B1s? And I assume the ones controlled by Anakin and Obi-Wan and those they talk to are B1s? :P")
 [^Legacyvideo-16]: [Star Wars: The Clone Wars Legacy](https://www.youtube.com/watch?v=vnH1JKr4o_8) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201218083309/https://www.youtube.com/watch?v=vnH1JKr4o_8)) ([Posted on StarWars.com](https://web.archive.org/web/20200109165723/https://www.starwars.com/video/the-clone-wars-legacy))
 [^Concept-17]: ["The Disappeared, Part II" Concept Art Gallery](https://www.starwars.com/series/clone-wars/the-disappeared-part-ii-concept-art-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418015839/https://www.starwars.com/series/clone-wars/the-disappeared-part-ii-concept-art-gallery)) (Slide 5)
 [^Celeb15-18]: [The Untold Clone Wars Panel | Star Wars Celebration Anaheim](https://www.youtube.com/watch?v=7yKM6RExLlI) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200808195250/https://www.youtube.com/watch?v=7yKM6RExLlI))

@@ -1,11 +1,16 @@
 ---
 title: "Category:North River Industries products"
+aliases:
+  - "Category:North River Industries products"
+source: "https://starwars.fandom.com/wiki/Category:North_River_Industries_products"
+revision: 14597601
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# North River Industries products
+This category is for [[North River Industries]] products.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,22 @@
 ---
 title: "Category:Creatures of Tython"
+aliases:
+  - "Category:Creatures of Tython"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Tython"
+revision: 11978607
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Deep Core]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Creatures native to [[Tython - Legends|Tython]].
 
-# Creatures of Tython
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Tiere_von_Tython)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

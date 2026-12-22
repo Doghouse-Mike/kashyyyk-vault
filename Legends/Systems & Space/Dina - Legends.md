@@ -3,8 +3,8 @@ title: "Dina/Legends"
 aliases:
   - "Dina/Legends"
 source: "https://starwars.fandom.com/wiki/Dina/Legends"
-revision: 15764957
-archived: 2026-12-02
+revision: 15894056
+archived: 2026-12-21
 categories:
   - "[[Category - Dantooine system locations]]"
   - "[[Category - Legends articles]]"
@@ -50,6 +50,7 @@ tags:
 
    "[[Shadows and Light]]" — [[Star Wars Tales 23|*Star Wars Tales* 23]]
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - *[[The Old Republic - Deceived|The Old Republic: Deceived]]* (and [[The Old Republic - Deceived (audiobook)|audiobook]])
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*

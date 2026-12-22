@@ -1,8 +1,8 @@
 ---
 title: "Ootoola"
 source: "https://starwars.fandom.com/wiki/Ootoola"
-revision: 15784486
-archived: 2026-12-02
+revision: 15904763
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square O-5]]"
@@ -100,6 +100,10 @@ At first, the escape seemed like it would go smoothly. But when Grahrk attacked 
 
 In the wake of the [[Battle of Endor - Legends|Battle of Endor]], the [[Alliance to Restore the Republic - Legends|Alliance]] obtained a rare edition of the *Imperial Handbook*, and distributed it among key personnel such as [[Wedge Antilles - Legends|Wedge Antilles]]. He annotated the text with assessments of [[Galactic Empire - Legends|Imperial]] materiel and tactics, and discussed [[Rogue Squadron - Legends|Rogue Squadron]] missions that led to the destruction of an [[IM-S-653 Orbital Garrison]] over the planet Ootoola.[^IH-ACG-7]
 
+## Behind the scenes
+
+Ootoola first appeared in the [[John Ostrander]]'s [[Star Wars comic books|comic]] story "[[Deal with a Demon]]," which was published by [[Dark Horse Comics]][^Deal-3] on [[March 29]], [[2000]][^Marvel-8] as part of the [[Star Wars Tales 3|third]] issue of the *[[Star Wars Tales]]* comic-book series.[^Deal-3]
+
 ## Appearances
 
 - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
@@ -121,6 +125,7 @@ In the wake of the [[Battle of Endor - Legends|Battle of Endor]], the [[Alliance
 [^CEI-5]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 276 ("Fishfice")
 [^NEGC-6]: *[[The New Essential Guide to Characters]]*
 [^IH-ACG-7]: *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*
+[^Marvel-8]: [Star Wars Tales (1999) #3](https://www.marvel.com/comics/issue/53981/star_wars_tales_1999_3) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20200809181346/https://www.marvel.com/comics/issue/53981/star_wars_tales_1999_3))
 
 In other languages
 

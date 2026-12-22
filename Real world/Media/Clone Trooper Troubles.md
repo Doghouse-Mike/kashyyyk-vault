@@ -1,8 +1,8 @@
 ---
 title: "Clone Trooper Troubles"
 source: "https://starwars.fandom.com/wiki/Clone_Trooper_Troubles"
-revision: 15883280
-archived: 2026-12-02
+revision: 15885467
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - LEGO STAR WARS - Celebrate the Season]]"
@@ -28,7 +28,7 @@ tags:
 
 ## Official description
 
-*In this action packed celebration of The Clone Wars series, two Clone Troopers try to one-up each other's battlefield skills as they work to rescue Jedi Knights Ki-Adi-Mundi and Aayla Secura.*[^Clone-Trooper-Troubles-2]
+*In this action packed celebration of Star Wars: The Clone Wars series, two Clone Troopers try to one-up each other's battlefield skills as they work to rescue Jedi Knights (Master in rank) Ki-Adi-Mundi and Aayla Secura.*[^Clone-Trooper-Troubles-2]
 
 ## Plot summary
 
@@ -36,7 +36,7 @@ The video starts with the 'LEGO Star Wars' logo zooming in on a background of th
 
 The Clones discover that their comrades are engaged in a battle with the [[Separatist Droid Army]] nearby. Cody and [[Advanced Recon Commando]] [[Bly]] join the battle. At Cody's prompting, Bly uses a [[RPS-6 rocket launcher]] to topple a nearby rock pillar, scattering a group of [[Droideka|droidekas]]. Cody hijacks a droideka, mounting it like a beast of burden. Using an improvised rock pillar as a lance, Cody takes out several battle droids. The droideka eventually throws Cody off and he narrowly misses hitting Bly.
 
-Bacara scans the battlefield with his macrobinoculars and discovers that the [[Jedi Master|Jedi Masters]] [[Ki-Adi-Mundi]] and [[Aayla Secura]] are being cornered by battle droids at the edge of a cliff. A [[Multi-Troop Transport]] deploys several [[B1-series battle droid|B1-series battle droids]], droidekas and a [[BX-series droid commando]] against the two [[Jedi]], who fend off the horde with their [[Lightsaber|lightsabers]]. Bacara motions and signals for Cody and Bly to come to the aid of the Jedi. Cody blasts a commando droid. He and Bly then rush to the hill to aid the Jedi.
+Bacara scans the battlefield with his macrobinoculars and discovers that the [[Jedi Master|Jedi Masters]] [[Ki-Adi-Mundi]] and [[Aayla Secura]] are being cornered by battle droids at the edge of a cliff. A [[Multi-Troop Transport]] deploys several [[B1-series battle droid|B1-series battle droids]], droidekas and a [[BX-series droid commando]] against the two [[Jedi]], who fend off the horde with their [[Lightsaber|lightsabers]]. Bacara motions and signals for Cody and Bly to come to the aid of the Jedi. Cody blasts a commando droid, and afterwards Bly then rushes alongside him to the hill to aid the Jedi.
 
 Master Mundi avoids falling off the cliff. Working together, Bly and Cody wipe out the droid forces advancing on Mundi and Secura. Before they can celebrate, a pack of [[DSD1 dwarf spider droid|DSD1 dwarf spider droids]] climb the hill and surround the four. However, Marshal Bacara arrives in his Juggernaunt tank and crushes the spider droids. A B1 battle droid plays dead to avoid being crushed by the Juggernaut's heavy wheels. The Jedi and Clones shout in celebration but are interrupted by an advancing droideka. Bly and Cody shoot the hostile before the screen rolls.
 

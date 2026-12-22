@@ -1,11 +1,16 @@
 ---
 title: "Category:Wrist rockets"
+aliases:
+  - "Category:Wrist rockets"
+source: "https://starwars.fandom.com/wiki/Category:Wrist_rockets"
+revision: 14064509
+archived: 2026-12-22
+categories:
+  - "[[Category - Explosive projectiles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wrist rockets
+This category is for [[Wrist rocket - Legends|rockets]] used in [[Wrist rocket launcher|wrist rocket launchers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

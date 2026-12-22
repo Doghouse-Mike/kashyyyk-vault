@@ -1,11 +1,17 @@
 ---
 title: "Category:BDX droids"
+aliases:
+  - "Category:BDX droids"
+source: "https://starwars.fandom.com/wiki/Category:BDX_droids"
+revision: 15028188
+archived: 2026-12-21
+categories:
+  - "[[Category - Individual droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# BDX droids
+This category is for [[BDX droid|BDX droids]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

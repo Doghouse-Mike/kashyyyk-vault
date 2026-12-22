@@ -4,8 +4,8 @@ aliases:
   - "Bao Dur"
   - "Bao durs remote droid"
 source: "https://starwars.fandom.com/wiki/Bao-Dur"
-revision: 15603402
-archived: 2026-12-02
+revision: 15894356
+archived: 2026-12-21
 categories:
   - "[[Category - Cyborgs with prosthetics]]"
   - "[[Category - Engineers]]"
@@ -53,7 +53,7 @@ tags:
 > ―Bao-Dur, to Meetra Surik
 >
 
-**Bao-Dur** (pronounced /[beo dur](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Zabrak - Legends|Zabrak]] [[Jedi - Legends|Jedi]] and [[Engineer - Legends|engineer]] from [[Iridonia - Legends|Iridonia]]. He served under the [[Revanchist]] [[Jedi - Legends|Jedi]] general [[Meetra Surik]] during the [[Mandalorian Wars]], and again toward the end of the [[Dark Wars]]. He was a skilled inventor and was responsible for the design, construction and activation of the [[Mass Shadow Generator - Legends|Mass Shadow Generator]]. Years after the war he helped Surik in stopping the echo in [[The Force - Legends|the Force]] caused by the Mass Shadow Generator and defeating the [[Sith Triumvirate]]. Wherever he went he was always accompanied by a small, spherical [[Bao-Dur's remote|remote]] which he had built as a child.
+**Bao-Dur** was a [[Zabrak - Legends|Zabrak]] [[Jedi - Legends|Jedi]] and [[Engineer - Legends|engineer]] from [[Iridonia - Legends|Iridonia]]. He served under the [[Revanchist]] [[Jedi - Legends|Jedi]] general [[Meetra Surik]] during the [[Mandalorian Wars]], and again toward the end of the [[Dark Wars]]. He was a skilled inventor and was responsible for the design, construction and activation of the [[Mass Shadow Generator - Legends|Mass Shadow Generator]]. Years after the war he helped Surik in stopping the echo in [[The Force - Legends|the Force]] caused by the Mass Shadow Generator and defeating the [[Sith Triumvirate]]. Wherever he went he was always accompanied by a small, spherical [[Bao-Dur's remote|remote]] which he had built as a child.
 
 ## Biography
 

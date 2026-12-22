@@ -1,11 +1,23 @@
 ---
 title: "Category:Moons in the Core Worlds"
+aliases:
+  - "Category:Moons in the Core Worlds"
+source: "https://starwars.fandom.com/wiki/Category:Moons_in_the_Core_Worlds"
+revision: 15106689
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Core Worlds]]"
+  - "[[Category - Moons by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Moon|moons]] located in the [[Core Worlds]].
 
-# Moons in the Core Worlds
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Monde_der_Kernwelten)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lunas_del_N%C3%BAcleo)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

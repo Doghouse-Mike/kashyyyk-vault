@@ -4,8 +4,8 @@ aliases:
   - "Coleman Kcaj/Legends"
   - "Kcaj"
 source: "https://starwars.fandom.com/wiki/Coleman_Kcaj/Legends"
-revision: 15876311
-archived: 2026-12-02
+revision: 15890094
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -114,6 +114,7 @@ Coleman Kcaj was created as a Master on the Jedi High Council for [[Star Wars - 
 
    "[[Star Wars Q&A|*Star Wars* Q&A]]" — [[Star Wars Insider 100|*Star Wars Insider* 100]]
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - *[[The Essential Atlas]]* (Picture only)
 - *[[Star Wars - Mysteries of the Jedi|Star Wars: Mysteries of the Jedi]]*
 - ["The Wrong Jedi" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130302005619/https://www.starwars.com/explore/the-clone-wars/ep520) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep520) is obsolete) (as Coleman Ckaj)

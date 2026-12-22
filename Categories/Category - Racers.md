@@ -1,15 +1,25 @@
 ---
 title: "Category:Racers"
+aliases:
+  - "Category:Racers"
+source: "https://starwars.fandom.com/wiki/Category:Racers"
+revision: 12272642
+archived: 2026-12-22
+categories:
+  - "[[Category - Athletes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Racer - Legends|racers]], individuals with a career or hobby of racing.
 
-# Racers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%A0%E1%83%91%E1%83%9D%E1%83%9A%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yar%C4%B1%C5%9F%C3%A7%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (82)
+## Pages in this category (88)
 
 - [[02-R0]]
 - [[Abu-Kar]]
@@ -18,6 +28,11 @@ tags:
 - [[Bok Anbrin]]
 - [[Bosco Brix]]
 - [[Brooboo Seep]]
+- [[Category - Ace Squadron personnel|Category:Ace Squadron personnel]]
+- [[Category - Galactic League racers|Category:Galactic League racers]]
+- [[Category - Podracer pilots|Category:Podracer pilots]]
+- [[Category - Swoop racers|Category:Swoop racers]]
+- [[Category - Umboo Racing Team members|Category:Umboo Racing Team members]]
 - [[Chara Tull]]
 - [[Delan Vook]]
 - [[Droid racer]]
@@ -78,6 +93,7 @@ tags:
 - [[Tanan Vetall]]
 - [[Tarryn Rayzer]]
 - [[TAY-0]]
+- [[Teedo (Malastare Classic)]]
 - [[Teph Unu]]
 - [[Thera Morrow]]
 - [[Thrar]]

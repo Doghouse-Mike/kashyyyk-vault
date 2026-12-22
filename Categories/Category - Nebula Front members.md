@@ -1,11 +1,16 @@
 ---
 title: "Category:Nebula Front members"
+aliases:
+  - "Category:Nebula Front members"
+source: "https://starwars.fandom.com/wiki/Category:Nebula_Front_members"
+revision: 15683136
+archived: 2026-12-22
+categories:
+  - "[[Category - Terrorists]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nebula Front members
+Members of the [[Terrorist - Legends|terrorist]] group [[Nebula Front]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

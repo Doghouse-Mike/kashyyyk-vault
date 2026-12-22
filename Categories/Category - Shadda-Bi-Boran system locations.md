@@ -1,11 +1,17 @@
 ---
 title: "Category:Shadda-Bi-Boran system locations"
+aliases:
+  - "Category:Shadda-Bi-Boran system locations"
+source: "https://starwars.fandom.com/wiki/Category:Shadda-Bi-Boran_system_locations"
+revision: 15123283
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Toblain sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shadda-Bi-Boran system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

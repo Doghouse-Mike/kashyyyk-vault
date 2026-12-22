@@ -3,8 +3,8 @@ title: "Rogue Moon"
 aliases:
   - "Rogue moon (Taris system)"
 source: "https://starwars.fandom.com/wiki/Rogue_Moon"
-revision: 15806063
-archived: 2026-12-02
+revision: 15893516
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square N-7]]"
@@ -95,8 +95,8 @@ Years later, the [[Death's Claw]] pirates once had a [[Rogue Moon Death's Claw b
 
 ## External links
 
-- [*Star Wars: Knights of the Old Republic #2*](https://www.farawaypress.com/comics/swknights/swkotor02.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200319205134/https://www.farawaypress.com/comics/swknights/swkotor02.html))
-- [*Star Wars: Knights of the Old Republic #27*](https://www.farawaypress.com/comics/swknights/swkotor27.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211132457/https://www.farawaypress.com/comics/swknights/swkotor27.html))
+- [*Star Wars: Knights of the Old Republic #2*](https://www.farawaypress.com/comics/swknights/swkotor02.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200319205134/https://www.farawaypress.com/comics/swknights/swkotor02.html))
+- [*Star Wars: Knights of the Old Republic #27*](https://www.farawaypress.com/comics/swknights/swkotor27.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211132457/https://www.farawaypress.com/comics/swknights/swkotor27.html))
 
 In other languages
 

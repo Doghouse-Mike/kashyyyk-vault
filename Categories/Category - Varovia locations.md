@@ -1,11 +1,17 @@
 ---
 title: "Category:Varovia locations"
+aliases:
+  - "Category:Varovia locations"
+source: "https://starwars.fandom.com/wiki/Category:Varovia_locations"
+revision: 14928389
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Varovia locations
+This category is for locations on [[Varovia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

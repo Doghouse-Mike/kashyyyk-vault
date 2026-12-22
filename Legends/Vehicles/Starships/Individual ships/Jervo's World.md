@@ -3,8 +3,8 @@ title: "Jervo's World"
 aliases:
   - "Jervo's world"
 source: "https://starwars.fandom.com/wiki/Jervo's_World"
-revision: 15778950
-archived: 2026-12-02
+revision: 15893626
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square K-9]]"
@@ -70,7 +70,7 @@ The station consisted of 12 satellite arenas connected to the central Hub and ea
 
 ## External links
 
-- [*Star Wars: Knights of the Old Republic #39*](https://www.farawaypress.com/comics/swknights/swkotor39.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921063234/https://www.farawaypress.com/comics/swknights/swkotor39.html))
+- [*Star Wars: Knights of the Old Republic #39*](https://www.farawaypress.com/comics/swknights/swkotor39.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921063234/https://www.farawaypress.com/comics/swknights/swkotor39.html))
 
 In other languages
 

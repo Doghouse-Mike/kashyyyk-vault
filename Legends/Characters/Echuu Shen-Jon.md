@@ -4,8 +4,8 @@ aliases:
   - "Echuu"
   - "Echuu-Shen Jon"
 source: "https://starwars.fandom.com/wiki/Echuu_Shen-Jon"
-revision: 14984353
-archived: 2026-12-02
+revision: 15890099
+archived: 2026-12-21
 categories:
   - "[[Category - Force ghosts]]"
   - "[[Category - Humans]]"
@@ -121,6 +121,7 @@ During the Clone Wars, Echuu Shen-Jon had a green lightsaber. However, by the ti
 - *[[The New Essential Chronology]]*
 - [Endnotes for *The New Essential Chronology* Part Five: The Galactic Civil War](https://web.archive.org/web/20110629081439/https://www.starwars.com/eu/lit/ref/f20051025/index.html?page=6) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/f20051025/index.html?page=6) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - *[[The Essential Atlas]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

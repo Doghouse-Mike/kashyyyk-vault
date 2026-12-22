@@ -1,8 +1,8 @@
 ---
 title: "Bey Savaros"
 source: "https://starwars.fandom.com/wiki/Bey_Savaros"
-revision: 15298343
-archived: 2026-12-02
+revision: 15890897
+archived: 2026-12-21
 categories:
   - "[[Category - Farmers]]"
   - "[[Category - Humans]]"
@@ -21,7 +21,7 @@ tags:
 > | Species | [[Human - Legends\|Human]][^CN3-1] |
 > | Gender | [[Gender - Legends\|Male]][^CN3-1] |
 
-**Bey Savaros** was a [[Gender - Legends|male]] [[Human - Legends|Human]] [[Farmer - Legends|farmer]] and the father of [[Force-sensitive - Legends|Force-sensitive]] [[Kajin Savaros]]. When an [[Galactic Empire - Legends|Imperial]] [[Inquisitorius - Legends|Inquisitor]] visited their world, Bey and his [[Kajin Savaros's mother|wife]] decided to send their son to the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]], hoping someone from the [[Jedi Order - Legends|Jedi Order]] would take him in and train him.[^CN3-1]
+**Bey Savaros** was a [[Gender - Legends|male]] [[Human - Legends|Human]] [[Farmer - Legends|farmer]] and the father of [[Force-sensitive - Legends|Force-sensitive]] [[Kajin Savaros]]. When an [[Galactic Empire - Legends|Imperial]] [[Unidentified Inquisitor (M'haeli)|Inquisitor]] visited their world, Bey and his [[Kajin Savaros's mother|wife]] decided to send their son to the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]], hoping someone from the [[Jedi Order - Legends|Jedi Order]] would take him in and train him.[^CN3-1]
 
 ## Appearances
 

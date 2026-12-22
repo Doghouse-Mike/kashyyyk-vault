@@ -1,15 +1,30 @@
 ---
 title: "Category:Starships of the Alliance to Restore the Republic"
+aliases:
+  - "Category:Starships of the Alliance to Restore the Republic"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Alliance_to_Restore_the_Republic"
+revision: 15335852
+archived: 2026-12-22
+categories:
+  - "[[Category - Alliance to Restore the Republic]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Starship - Legends|starships]] that served under the [[Alliance to Restore the Republic - Legends|Rebel Alliance]].
 
-# Starships of the Alliance to Restore the Republic
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Raumschiffe_der_Rebellen-Allianz)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Naves_estelares_de_la_Alianza_para_Restaurar_la_Rep%C3%BAblica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A6%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%90%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cumhuriyet%27i_Yeniden_Kurma_Birli%C4%9Fi_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (794)
+## Pages in this category (801)
 
 - [[121 1]]
 - [[457 7]]
@@ -114,6 +129,13 @@ tags:
 - [[Carbon-scored troop transport]]
 - [[Carpagian]]
 - [[Casement's ship]]
+- [[Category - Alliance to Restore the Republic starship groups|Category:Alliance to Restore the Republic starship groups]]
+- [[Category - Bakura task force ships|Category:Bakura task force ships]]
+- [[Category - Defiance Task Force ships|Category:Defiance Task Force ships]]
+- [[Category - Independence task force ships|Category:Independence task force ships]]
+- [[Category - Liberty task force ships|Category:Liberty task force ships]]
+- [[Category - Massassi Group starships|Category:Massassi Group starships]]
+- [[Category - Phoenix Squadron starships|Category:Phoenix Squadron starships]]
 - [[Cathleen]]
 - [[Celestial (starship)]]
 - [[Celestial Dancer]]

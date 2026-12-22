@@ -1,11 +1,15 @@
 ---
 title: "Category:The Adventurer issues"
+aliases:
+  - "Category:The Adventurer issues"
+source: "https://starwars.fandom.com/wiki/Category:The_Adventurer_issues"
+revision: 14241651
+archived: 2026-12-22
+categories:
+  - "[[Category - Magazine issues]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Adventurer issues
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

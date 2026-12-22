@@ -1,11 +1,16 @@
 ---
 title: "Category:Rendellians"
+aliases:
+  - "Category:Rendellians"
+source: "https://starwars.fandom.com/wiki/Category:Rendellians"
+revision: 15621576
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rendellians
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Gardulla's Palace"
   - "Gardulla's fortress"
 source: "https://starwars.fandom.com/wiki/Imperial_Station_Bravo"
-revision: 15771190
-archived: 2026-12-02
+revision: 15888043
+archived: 2026-12-21
 categories:
   - "[[Category - Darth Krayt's Galactic Empire locations]]"
   - "[[Category - Fortresses]]"
@@ -63,6 +63,7 @@ More than a century later, [[Darth Krayt's Galactic Empire]] established a milit
 - *[[Episode I Adventures 8 - Trouble on Tatooine|Episode I Adventures 8: Trouble on Tatooine]]*
 - "[[Podracing Tales]]" (First appearance)
 - *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]*
+- *[[The Rise and Fall of Darth Vader]]* (as Gardulla's estate) (In flashback(s))
 - [[Legacy (2006) 37|*Legacy* (2006) 37]]
 - [[Legacy (2006) 40|*Legacy* (2006) 40]]
 

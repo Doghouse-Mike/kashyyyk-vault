@@ -1,11 +1,17 @@
 ---
 title: "Category:Aquatic repulsorcraft models"
+aliases:
+  - "Category:Aquatic repulsorcraft models"
+source: "https://starwars.fandom.com/wiki/Category:Aquatic_repulsorcraft_models"
+revision: 14108344
+archived: 2026-12-21
+categories:
+  - "[[Category - Aquatic vehicle models]]"
+  - "[[Category - Repulsorcraft models]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Aquatic repulsorcraft models
+Category for aquatic [[Repulsorcraft|repulsorcraft]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

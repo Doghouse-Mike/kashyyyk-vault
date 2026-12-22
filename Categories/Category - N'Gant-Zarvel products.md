@@ -1,11 +1,16 @@
 ---
 title: "Category:N'Gant-Zarvel products"
+aliases:
+  - "Category:N'Gant-Zarvel products"
+source: "https://starwars.fandom.com/wiki/Category:N'Gant-Zarvel_products"
+revision: 4836466
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# N'Gant-Zarvel products
+This category is for products from [[N'Gant-Zarvel]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

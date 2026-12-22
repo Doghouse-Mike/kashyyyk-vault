@@ -1,11 +1,16 @@
 ---
 title: "Category:Jerky"
+aliases:
+  - "Category:Jerky"
+source: "https://starwars.fandom.com/wiki/Category:Jerky"
+revision: 8811609
+archived: 2026-12-22
+categories:
+  - "[[Category - Meat]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jerky
+This category is for [[Jerky|jerky]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

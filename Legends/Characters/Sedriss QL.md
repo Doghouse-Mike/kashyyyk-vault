@@ -7,8 +7,8 @@ aliases:
   - "Qaga Lok"
   - "Sedriss Qaga Lok"
 source: "https://starwars.fandom.com/wiki/Sedriss_QL"
-revision: 15883534
-archived: 2026-12-03
+revision: 15891016
+archived: 2026-12-21
 categories:
   - "[[Category - Agents of the Galactic Empire]]"
   - "[[Category - Dark Side Elite]]"

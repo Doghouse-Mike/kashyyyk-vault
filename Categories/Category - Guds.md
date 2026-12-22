@@ -1,11 +1,19 @@
 ---
 title: "Category:Guds"
+aliases:
+  - "Category:Guds"
+source: "https://starwars.fandom.com/wiki/Category:Guds"
+revision: 12042573
+archived: 2026-12-21
+categories:
+  - "[[Category - Deities]]"
+  - "[[Category - Gungan culture]]"
+  - "[[Category - Mythology]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Guds
+The [[Gud|Guds]] worshipped by the [[Gungan|Gungans]] on [[Naboo]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

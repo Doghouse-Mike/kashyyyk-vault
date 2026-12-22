@@ -1,15 +1,15 @@
 ---
 title: "Unidentified Aqualish defector"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_defector"
-revision: 15464769
-archived: 2026-12-03
+revision: 15893359
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Confederacy of Independent Systems defectors]]"
   - "[[Category - Galactic Republic enlisted personnel]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Legends articles]]"
+  - "[[Category - Quara]]"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -19,7 +19,7 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Quara - Legends\|Quara]] [[Aqualish - Legends\|Aqualish]][^MedStar-II-1] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Quara - Legends\|Quara]])[^MedStar-II-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^MedStar-II-1]<br>• [[Galactic Republic - Legends\|Galactic Republic]][^MedStar-II-1] |
 

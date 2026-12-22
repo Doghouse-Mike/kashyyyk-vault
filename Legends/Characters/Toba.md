@@ -3,8 +3,8 @@ title: "Toba"
 aliases:
   - "Toba Bari"
 source: "https://starwars.fandom.com/wiki/Toba"
-revision: 15604841
-archived: 2026-12-03
+revision: 15904749
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
@@ -77,12 +77,13 @@ Toba owned a [[Blaster pistol - Legends|blaster pistol]] and later a heavier mod
 
 ## Appearances
 
+- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct) (Cover only)
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]] (First appearance)
 
 ## Sources
 
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
-- [The *Sea Killer*](https://web.archive.org/web/20090602013016/http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) is defunct)
+- [[The Sea Killer|The *Sea Killer*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090602013016/http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222d&c=rpg) is defunct)
 - [Meet Toba: Soldier and Scout](https://web.archive.org/web/20010421102628/http://www.wizards.com/starwars/article.asp?x=sw20010308a&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010308a&c=rpg) is defunct)
 
 ## Notes and references

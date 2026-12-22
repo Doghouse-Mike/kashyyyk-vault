@@ -1,15 +1,28 @@
 ---
 title: "Category:Police"
+aliases:
+  - "Category:Police"
+source: "https://starwars.fandom.com/wiki/Category:Police"
+revision: 12296086
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+  - "[[Category - Law enforcement]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of a [[Law enforcement agency - Legends|law enforcement agency]].
 
-# Police
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Polic%C3%ADas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%9D%E1%83%9A%E1%83%98%E1%83%AA%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Polis)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (167)
+## Pages in this category (189)
 
 - [[Aach Een]]
 - [[Abara Mun]]
@@ -27,6 +40,28 @@ tags:
 - [[Biller]]
 - [[Boom Boom]]
 - [[Byam Awson]]
+- [[Category - Bespin Wing Guards|Category:Bespin Wing Guards]]
+- [[Category - Canto Bight Police Department officers|Category:Canto Bight Police Department officers]]
+- [[Category - Citizens' Militia|Category:Citizens' Militia]]
+- [[Category - Consolidated Holdings of Preox-Morlana Corporation employees|Category:Consolidated Holdings of Preox-Morlana Corporation employees]]
+- [[Category - Coruscant Guard troopers|Category:Coruscant Guard troopers]]
+- [[Category - Coruscant Security Force officers|Category:Coruscant Security Force officers]]
+- [[Category - First Order Security Bureau personnel|Category:First Order Security Bureau personnel]]
+- [[Category - Galactic Alliance Security members|Category:Galactic Alliance Security members]]
+- [[Category - Imperial Office of Criminal Investigations officers|Category:Imperial Office of Criminal Investigations officers]]
+- [[Category - Imperial Security Bureau personnel|Category:Imperial Security Bureau personnel]]
+- [[Category - Inspectors|Category:Inspectors]]
+- [[Category - Khoonda Militiamen|Category:Khoonda Militiamen]]
+- [[Category - Kuati Security|Category:Kuati Security]]
+- [[Category - Mandalorian Protectors|Category:Mandalorian Protectors]]
+- [[Category - Milvayne Authority officers|Category:Milvayne Authority officers]]
+- [[Category - New Republic Security Force agents|Category:New Republic Security Force agents]]
+- [[Category - Office of Peace and Security officers|Category:Office of Peace and Security officers]]
+- [[Category - Outbound Flight Peacekeepers|Category:Outbound Flight Peacekeepers]]
+- [[Category - ParSec officers|Category:ParSec officers]]
+- [[Category - Police droids|Category:Police droids]]
+- [[Category - Royal Naboo Security Forces personnel|Category:Royal Naboo Security Forces personnel]]
+- [[Category - Tactical Defense Force personnel|Category:Tactical Defense Force personnel]]
 - [[Cav'Saran]]
 - [[Chavers]]
 - [[Climm]]

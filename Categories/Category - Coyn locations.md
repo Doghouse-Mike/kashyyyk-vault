@@ -1,11 +1,18 @@
 ---
 title: "Category:Coyn locations"
+aliases:
+  - "Category:Coyn locations"
+source: "https://starwars.fandom.com/wiki/Category:Coyn_locations"
+revision: 15118800
+archived: 2026-12-21
+categories:
+  - "[[Category - Coyn system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Coyn locations
+For all locations on the [[Planet - Legends|planet]] [[Coyn]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Estauril River"
 source: "https://starwars.fandom.com/wiki/Estauril_River"
-revision: 14523982
-archived: 2026-12-02
+revision: 15890650
+archived: 2026-12-21
 categories:
   - "[[Category - Cularin locations]]"
   - "[[Category - Legends articles]]"
@@ -12,7 +12,7 @@ kind: "Locations"
 tags:
   - fandom/starwars
 ---
-The **Estauril River** was a river on [[Cularin - Legends|Cularin]]. The towns of [[Gadrin and Hedrett]] were established on opposite sides of the river, near [[Cloud Mountain]].
+The **Estauril River** was a river on [[Cularin - Legends|Cularin]]. The towns of [[Gadrin]] and [[Hedrett]] were established on opposite sides of the river, near [[Cloud Mountain]].
 
 ## Appearances
 

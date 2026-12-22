@@ -1,20 +1,31 @@
 ---
 title: "Category:2007 releases"
+aliases:
+  - "Category:2007 releases"
+source: "https://starwars.fandom.com/wiki/Category:2007_releases"
+revision: 12548607
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 2007 releases
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:2007_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:2007_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (123)
+## Pages in this category (125)
 
 - [[2007 Topps Star Wars 30th Anniversary]]
 - [[Allegiance (novel)]]
 - [[Alliance and Empire (Star Wars Miniatures)]]
 - [[Battle of Hoth Scenario Pack]]
+- [[Category - 2007 articles and stories|Category:2007 articles and stories]]
+- [[Category - 2007 miscellaneous releases|Category:2007 miscellaneous releases]]
 - [[Dark Times 2]]
 - [[Dark Times 3]]
 - [[Dark Times 4]]

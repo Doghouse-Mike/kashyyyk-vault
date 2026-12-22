@@ -1,15 +1,27 @@
 ---
 title: "Category:Outer Rim Territories hyperlanes"
+aliases:
+  - "Category:Outer Rim Territories hyperlanes"
+source: "https://starwars.fandom.com/wiki/Category:Outer_Rim_Territories_hyperlanes"
+revision: 15538555
+archived: 2026-12-22
+categories:
+  - "[[Category - Hyperlanes by region]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Hyperspace route|hyperlanes]] located in the [[Outer Rim Territories]].
 
-# Outer Rim Territories hyperlanes
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%B0%E1%83%98%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A1%E1%83%98%E1%83%95%E1%83%A0%E1%83%AA%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A8%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C4%B1%C5%9F_Halka_B%C3%B6lgeleri_hiperyollar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (207)
+## Pages in this category (210)
 
 - [[Ac'fren Spur]]
 - [[Ackbar Trail]]
@@ -34,6 +46,9 @@ tags:
 - [[Burke's Trailing]]
 - [[Cadinth Run]]
 - [[Cadma Conduit]]
+- [[Category - Corporate Sector hyperlanes|Category:Corporate Sector hyperlanes]]
+- [[Category - Gordian Reach hyperlanes|Category:Gordian Reach hyperlanes]]
+- [[Category - Greater Javin hyperlanes|Category:Greater Javin hyperlanes]]
 - [[Celanon Spur]]
 - [[Celanon Spur - Legends|Celanon Spur/Legends]]
 - [[Cerean Reach]]

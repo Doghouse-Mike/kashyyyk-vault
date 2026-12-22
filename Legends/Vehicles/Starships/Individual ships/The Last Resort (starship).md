@@ -1,8 +1,8 @@
 ---
 title: "The Last Resort (starship)"
 source: "https://starwars.fandom.com/wiki/The_Last_Resort_(starship)"
-revision: 15772951
-archived: 2026-12-03
+revision: 15893510
+archived: 2026-12-21
 categories:
   - "[[Category - 578-R space transports]]"
   - "[[Category - Legends articles]]"
@@ -216,7 +216,7 @@ Vandrayk's health was failing, however, and Demagol was forced to use his medica
 [^kotor14-20]: [[Knights of the Old Republic 14|*Knights of the Old Republic* 14]]
 [^kotor16-21]: [[Knights of the Old Republic 16|*Knights of the Old Republic* 16]]
 [^kotor20-22]: [[Knights of the Old Republic 20|*Knights of the Old Republic* 20]]
-[^jjmnotes-23]: [*Star Wars: Knights of the Old Republic Handbook #1*](https://www.farawaypress.com/comics/swkotorhb1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20151101151917/https://www.farawaypress.com/comics/swkotorhb1.html))
+[^jjmnotes-23]: [*Star Wars: Knights of the Old Republic Handbook #1*](https://www.farawaypress.com/comics/swkotorhb1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20151101151917/https://www.farawaypress.com/comics/swkotorhb1.html))
 
 In other languages
 

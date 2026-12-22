@@ -4,8 +4,8 @@ aliases:
   - "Ka'hane"
   - "Narsk"
 source: "https://starwars.fandom.com/wiki/Narsk_Ka'hane"
-revision: 15022664
-archived: 2026-12-02
+revision: 15893670
+archived: 2026-12-21
 categories:
   - "[[Category - Bothans]]"
   - "[[Category - Enslaved individuals]]"
@@ -307,4 +307,4 @@ Narsk Ka'hane first appeared as a supporting viewpoint character in [[John Jacks
 
 [^Knight-Errant-novel-1]: [[Knight Errant (novel)|*Knight Errant*]]
 [^SWKE11-2]: [[Knight Errant - Escape 1|*Knight Errant: Escape* 1]]
-[^Faraway-Star-Wars-Knight-Errant-5-3]: [Star Wars: Knight Errant #5](https://www.farawaypress.com/comics/swknighterrant/swknighterrant05.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170212075228/https://www.farawaypress.com/comics/swknighterrant/swknighterrant05.html))
+[^Faraway-Star-Wars-Knight-Errant-5-3]: [Star Wars: Knight Errant #5](https://www.farawaypress.com/comics/swknighterrant/swknighterrant05.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170212075228/https://www.farawaypress.com/comics/swknighterrant/swknighterrant05.html))

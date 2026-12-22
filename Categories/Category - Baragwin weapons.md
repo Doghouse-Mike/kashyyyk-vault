@@ -1,11 +1,18 @@
 ---
 title: "Category:Baragwin weapons"
+aliases:
+  - "Category:Baragwin weapons"
+source: "https://starwars.fandom.com/wiki/Category:Baragwin_weapons"
+revision: 12213087
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture-specific weapons]]"
+kind: "Weapons"
+weapon_class: "Other"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Baragwin weapons
+Baragwin weaponry.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

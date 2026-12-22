@@ -1,11 +1,25 @@
 ---
 title: "Category:Mon Calamari cruiser variants"
+aliases:
+  - "Category:Mon Calamari cruiser variants"
+source: "https://starwars.fandom.com/wiki/Category:Mon_Calamari_cruiser_variants"
+revision: 15425680
+archived: 2026-12-22
+categories:
+  - "[[Category - Cruiser classes]]"
+  - "[[Category - Mon Calamari Shipyards products]]"
+  - "[[Category - Mon Calamari starship classes]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Types of [[Mon Calamari Star Cruiser - Legends|Mon Calamari Star Cruisers]].
 
-# Mon Calamari cruiser variants
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Variantes_de_cruceros_mon_calamari)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%9C_%E1%83%99%E1%83%90%E1%83%9A%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%99%E1%83%A0%E1%83%94%E1%83%98%E1%83%A1%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9C%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

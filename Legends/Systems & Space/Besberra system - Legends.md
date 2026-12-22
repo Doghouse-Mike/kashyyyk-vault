@@ -3,8 +3,8 @@ title: "Besberra system/Legends"
 aliases:
   - "Besberra system/Legends"
 source: "https://starwars.fandom.com/wiki/Besberra_system/Legends"
-revision: 15109613
-archived: 2026-12-02
+revision: 15897139
+archived: 2026-12-21
 categories:
   - "[[Category - Cegul sector locations]]"
   - "[[Category - Legends articles]]"
@@ -32,6 +32,7 @@ tags:
 > | Region | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^EAOC-1]<br>• [[Western Reaches - Legends\|Western Reaches]][^Region-2] |
 > | Sector | [[Cegul sector - Legends\|Cegul sector]][^EAOC-1] |
 > | Grid square | L-20[^EAOC-1] |
+> | Orbiting bodies | [[Besberra]][^EAOC-1] |
 > | Space stations | [[Zirtran's Anchor - Legends\|Zirtran's Anchor]][^ZA-3] |
 
 The **Besberra system** was a [[Star system - Legends|star system]] located in the [[Cegul sector - Legends|Cegul sector]], part of the [[Outer Rim Territories - Legends|Outer Rim]] region of [[The galaxy - Legends|the galaxy]].[^EAOC-1] It was the original location of [[Zirtran's Anchor - Legends|Zirtran's Anchor]], a [[Space station - Legends|space station]].[^ZA-3]

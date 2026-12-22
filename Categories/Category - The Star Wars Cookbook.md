@@ -1,11 +1,14 @@
 ---
 title: "Category:The Star Wars Cookbook"
+aliases:
+  - "Category:The Star Wars Cookbook"
+source: "https://starwars.fandom.com/wiki/Category:The_Star_Wars_Cookbook"
+revision: 15400653
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Star Wars Cookbook
+Books in the *The Star Wars Cookbook* series by [[Chronicle Books]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

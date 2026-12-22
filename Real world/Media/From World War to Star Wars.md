@@ -1,8 +1,8 @@
 ---
 title: "From World War to Star Wars"
 source: "https://starwars.fandom.com/wiki/From_World_War_to_Star_Wars"
-revision: 15509669
-archived: 2026-12-02
+revision: 15892287
+archived: 2026-12-21
 categories:
   - "[[Category - 2014 miscellaneous releases]]"
   - "[[Category - Star Wars Blog]]"
@@ -20,7 +20,7 @@ tags:
 
 **From World War to Star Wars** is a series of [[Star Wars Blog]] articles written by [[Cole Horton]], inspired by his World War II and *[[Star Wars]]* comparison presentation at *[[Celebration Europe II]]*.
 
-## Articles
+## Installments
 
 1. Comparing general elements of *Star Wars* with those of World War II.
 2. Comparing the *Millennium Falcon* with various World War II planes, specifically the B-17 Superfortress.

@@ -1,8 +1,8 @@
 ---
 title: "Strang"
 source: "https://starwars.fandom.com/wiki/Strang"
-revision: 15720261
-archived: 2026-12-03
+revision: 15889000
+archived: 2026-12-21
 categories:
   - "[[Category - Antiques dealers]]"
   - "[[Category - Canon articles]]"
@@ -97,6 +97,11 @@ At Sculdun's party, Strang wore black, white, and gray [[Robe|robes]] with a gol
 
 ## Behind the scenes
 
+> "*And there is Strang, hes an antiques dealer who is invited to the gallery of antiquities while Kleya is stealing the recording device….such a great sequence to have been a part of up close. I performed lip sync and on set dialogue for the character in the UK and in Valencia and joyfully my voice was kept in the final episode.*"
+>
+> ―Claire Roi Harvey
+>
+
 ![Concept art of Strang shows the character in a high-collared black shirt with a white patterened shawl over it.|350](https://static.wikia.nocookie.net/starwars/images/4/45/StrangConcept-IvanManzella.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
@@ -104,7 +109,7 @@ At Sculdun's party, Strang wore black, white, and gray [[Robe|robes]] with a gol
 
 Ivan Manzella created concept art of Strang.
 
-Strang appeared in "[[What a Festive Evening]]," the sixth episode of the [[Disney+]] live-action series [[Star Wars - Andor|*Andor*]]'s [[Andor Season 2|second season]],[^FestiveEvening-1] which premiered on [[April 29]], [[2025]].[^Trailer-News-6] [[Ivan Manzella]] created concept art of Strang.[^Manzella-7] The character's suit was produced by the CFX team and worn by [[Aidan Cook]], while [[Claire Roi Harvey]] provided Strang's voice. The role was Harvey's first voice credit on a *[[Star Wars]]* project, and she also performed the lip sync and on-set dialogue, with [[Mike Quinn]] and [[Jessie Hinton]] controlling the character's eyes with support from the CFX Coordinator [[Derek Arnold]]. Some of Strang's scenes were filmed inside a [Faraday cage](https://en.wikipedia.org/wiki/Faraday_cage), which caused issues with transmitters.[^Instagram-8]
+Strang appeared in "[[What a Festive Evening]]," the sixth episode of the [[Disney+]] live-action series [[Star Wars - Andor|*Andor*]]'s [[Andor Season 2|second season]],[^FestiveEvening-1] which premiered on [[April 29]], [[2025]].[^Trailer-News-7] [[Ivan Manzella]] created concept art of Strang.[^Manzella-8] The character's suit was produced by the CFX team and worn by [[Aidan Cook]], while [[Claire Roi Harvey]] provided Strang's voice. The role was Harvey's first voice credit on a *[[Star Wars]]* project, and she also performed the lip sync and on-set dialogue both in[^Instagram-9] the [United Kingdom](https://en.wikipedia.org/wiki/United_Kingdom) and [Valencia](https://en.wikipedia.org/wiki/Valencia),[^Wookieepedia-6] [Spain](https://en.wikipedia.org/wiki/Spain),[^Britannica-10] with [[Mike Quinn]] and [[Jessie Hinton]] controlling the character's eyes with support from the CFX Coordinator [[Derek Arnold]]. Some of Strang's scenes were filmed inside a [Faraday cage](https://en.wikipedia.org/wiki/Faraday_cage), which caused issues with transmitters.[^Instagram-9]
 
 ## Appearances
 
@@ -123,9 +128,15 @@ Strang appeared in "[[What a Festive Evening]]," the sixth episode of the [[Disn
 [^CGttSWG-3]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^Date-4]: [Behind the Seams: The Costumes of Andor Season 2 - Updated](https://www.starwars.com/news/andor-season-2-costume-design) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250515212131/https://www.starwars.com/news/andor-season-2-costume-design)) dates "[[What a Festive Evening]]" to [[3 BBY]].
 [^Runai-5]: [Runai Sculdun](https://www.starwars.com/databank/runai-sculdun) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20221129141850/https://www.starwars.com/databank/runai-sculdun))
-[^Trailer-News-6]: [First *Andor A Star Wars Story* Teaser Trailer and Poster Revealed](https://www.starwars.com/news/andor-season-2-teaser-trailer-key-art-reveal) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250306002550/https://www.starwars.com/news/andor-season-2-teaser-trailer-key-art-reveal))
-[^Manzella-7]: [Ivan Manzella Creature & Character Designs](https://www.krop.com/ivanmanzella) by [[Ivan Manzella|Manzella, Ivan]] on [Krop](https://www.krop.com) ([backup link](https://web.archive.org/web/20250715083228/https://www.krop.com/ivanmanzella))
-[^Instagram-8]: [[Claire Roi Harvey]] ([@claireroiharvey](https://instagram.com/claireroiharvey)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/DJ2aYcYoPvz) on [[May 19]], [[2025]]): "Andor season 2- This is 'Strang' seen at Davo Sculduns party & art exhibition. I was very fortunate to perform across a number of epic teams and characters on this season, but this one is a bit special, because not only did I perform the lip sync and live on set dialogue- I got my first Star Wars voice credit. Go listen to my very best space antiques enthusiast voice in the episode 'what a festive evening’. This character was created by the brilliant CFX team with insanely good animatronic design by @gustavhoegan. Suit performance by #aidancook , performing the eyes @mikequinnstudios & my sis the wonderful #jessiehinton all supported by CFX Coordinator @itsaderek 💪🏼 💪🏼 That whole scene is populated by so many EPIC suit performers and hidden puppeteers and CFX crew all working at the top of their game- it really takes a (space) village #starwarscreatures #andor #andorseason2 #animatronics #puppetry #practicaleffects #starwarsanimatronics Fun fact: when you’re shooting in a faraday cage, your transmitters might decide to do their own thing 🤪" ([backup link](https://megalodon.jp/2026-1102-1932-48/https://www.instagram.com:443/p/DJ2aYcYoPvz)) (screenshot)
+[^Wookieepedia-6]: [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
+[^Trailer-News-7]: [First *Andor A Star Wars Story* Teaser Trailer and Poster Revealed](https://www.starwars.com/news/andor-season-2-teaser-trailer-key-art-reveal) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250306002550/https://www.starwars.com/news/andor-season-2-teaser-trailer-key-art-reveal))
+[^Manzella-8]: [Ivan Manzella Creature & Character Designs](https://www.krop.com/ivanmanzella) by [[Ivan Manzella|Manzella, Ivan]] on [Krop](https://www.krop.com) ([backup link](https://web.archive.org/web/20250715083228/https://www.krop.com/ivanmanzella))
+[^Instagram-9]: [[Claire Roi Harvey]] ([@claireroiharvey](https://instagram.com/claireroiharvey)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/DJ2aYcYoPvz) on [[May 19]], [[2025]]): "Andor season 2- This is 'Strang' seen at Davo Sculduns party & art exhibition. I was very fortunate to perform across a number of epic teams and characters on this season, but this one is a bit special, because not only did I perform the lip sync and live on set dialogue- I got my first Star Wars voice credit. Go listen to my very best space antiques enthusiast voice in the episode 'what a festive evening’. This character was created by the brilliant CFX team with insanely good animatronic design by @gustavhoegan. Suit performance by #aidancook , performing the eyes @mikequinnstudios & my sis the wonderful #jessiehinton all supported by CFX Coordinator @itsaderek 💪🏼 💪🏼 That whole scene is populated by so many EPIC suit performers and hidden puppeteers and CFX crew all working at the top of their game- it really takes a (space) village #starwarscreatures #andor #andorseason2 #animatronics #puppetry #practicaleffects #starwarsanimatronics Fun fact: when you’re shooting in a faraday cage, your transmitters might decide to do their own thing 🤪" ([backup link](https://megalodon.jp/2026-1102-1932-48/https://www.instagram.com:443/p/DJ2aYcYoPvz)) (screenshot)
+[^Britannica-10]: [Valencia](https://www.britannica.com/place/Valencia-Spain) by The Editors of Encyclopædia Britannica on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20261025173132/https://www.britannica.com/place/Valencia-Spain))
+
+## External links
+
+- [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
 
 In other languages
 

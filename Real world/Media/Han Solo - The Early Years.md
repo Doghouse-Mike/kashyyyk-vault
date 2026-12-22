@@ -3,8 +3,8 @@ title: "Han Solo: The Early Years"
 aliases:
   - "Han Solo: The Early Years"
 source: "https://starwars.fandom.com/wiki/Han_Solo:_The_Early_Years"
-revision: 14798013
-archived: 2026-12-02
+revision: 15906049
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 articles and stories]]"
   - "[[Category - Star Wars Insider 106 articles]]"
@@ -52,7 +52,7 @@ tags:
 
 Characters
 
-| - [[Attichitcuk - Legends\|Attichitcuk]] - [[Alexsandr Badure]] - [[Lando Calrissian - Legends\|Lando Calrissian]] - [[Chewbacca - Legends\|Chewbacca]] - [[Bammy Decree - Legends\|Bammy Decree]] (Indirect mention only) - [[Dengar - Legends\|Dengar]] - [[Dewlannamapia]] - [[Soontir Fel - Legends\|Soontir Fel]] - [[Blue Max]] - [[Boba Fett - Legends\|Boba Fett]] - [[BLX-5\|Bollux]] - [[Winstel Greelanx]] - [[Jabba Desilijic Tiure - Legends\|Jabba Desilijic Tiure]] - [[Qui-Gon Jinn - Legends\|Qui-Gon Jinn]] - [[Jowdrrl]] - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] - [[Mallatobuck - Legends\|Mallatobuck]] - [[Leia Organa Solo - Legends\|Leia Organa]] - [[Thrackan Sal-Solo]] - [[Garris Shrike]] - [[Roan Shryne]] - [[Mako Spince]] - [[Han Solo - Legends\|Han Solo]] - [[Olee Starstone]] - [[Bria Tharen]] - [[Tarfful - Legends\|Tarfful]] - [[Tojjevvuk]] - [[Tvrrdko]] - [[Anakin Skywalker - Legends\|Darth Vader]] - [[Quinlan Vos - Legends\|Quinlan Vos]] - [[Yoda - Legends\|Yoda]] - [[Salla Zend]] |
+| - [[Attichitcuk - Legends\|Attichitcuk]] - [[Alexsandr Badure]] - [[Lando Calrissian - Legends\|Lando Calrissian]] - [[Chewbacca - Legends\|Chewbacca]] - [[Bammy Decree - Legends\|Bammy Decree]] (Indirect mention only) - [[Dengar - Legends\|Dengar]] - [[Dewlannamapia]] - [[Soontir Fel - Legends\|Soontir Fel]] - [[Blue Max]] - [[Boba Fett - Legends\|Boba Fett]] - [[BLX-5\|Bollux]] - [[Winstel Greelanx]] - [[Jabba Desilijic Tiure - Legends\|Jabba Desilijic Tiure]] - [[Qui-Gon Jinn - Legends\|Qui-Gon Jinn]] - [[Jowdrrl]] - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] - [[Mallatobuck - Legends\|Mallatobuck]] - [[Leia Organa Solo - Legends\|Leia Organa]] - [[Thrackan Sal-Solo]] - [[Garris Shrike]] - [[Roan Shryne - Legends\|Roan Shryne]] - [[Mako Spince]] - [[Han Solo - Legends\|Han Solo]] - [[Olee Starstone]] - [[Bria Tharen]] - [[Tarfful - Legends\|Tarfful]] - [[Tojjevvuk]] - [[Tvrrdko]] - [[Anakin Skywalker - Legends\|Darth Vader]] - [[Quinlan Vos - Legends\|Quinlan Vos]] - [[Yoda - Legends\|Yoda]] - [[Salla Zend]] |
 | --- |
 
 Droid models

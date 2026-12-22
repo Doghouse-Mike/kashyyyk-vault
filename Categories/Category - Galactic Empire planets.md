@@ -1,15 +1,28 @@
 ---
 title: "Category:Galactic Empire planets"
+aliases:
+  - "Category:Galactic Empire planets"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Empire_planets"
+revision: 14759830
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Empire astronomical objects]]"
+  - "[[Category - Planets by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] affiliated with the [[Galactic Empire]].
 
-# Galactic Empire planets
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_del_Imperio_Gal%C3%A1ctico)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk_gezegenleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,321)
+## Pages in this category (1,322)
 
 - [[Aaldus 6]]
 - [[Aargonar - Legends|Aargonar/Legends]]
@@ -1012,4 +1025,4 @@ tags:
 - [[Rindao]]
 - [[Ringo Vinda]]
 
-*…and 321 more — see this note's backlinks.*
+*…and 322 more — see this note's backlinks.*

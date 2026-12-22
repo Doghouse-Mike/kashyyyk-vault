@@ -1,14 +1,13 @@
 ---
 title: "Gelnar Tol"
 source: "https://starwars.fandom.com/wiki/Gelnar_Tol"
-revision: 15349495
-archived: 2026-12-02
+revision: 15896937
+archived: 2026-12-21
 categories:
   - "[[Category - Duros]]"
   - "[[Category - Engineers]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
-  - "[[Category - Vehicle designers]]"
 continuity: "Legends"
 kind: "Characters"
 tags:

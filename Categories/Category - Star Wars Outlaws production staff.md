@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Outlaws production staff"
+aliases:
+  - "Category:Star Wars Outlaws production staff"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Outlaws_production_staff"
+revision: 15258529
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Outlaws production staff
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

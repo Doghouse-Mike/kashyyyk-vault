@@ -9,8 +9,8 @@ aliases:
   - "History of The Galaxy"
   - "History of the galaxy"
 source: "https://starwars.fandom.com/wiki/Timeline_of_galactic_history/Legends"
-revision: 15877347
-archived: 2026-12-03
+revision: 15905277
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Timelines]]"
@@ -777,223 +777,466 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 
     Ten million colonists on Upper Brightday are killed during the Waymancy Storm.
   - Although the Republic armed forces outnumber their enemies a hundred to one, the superior military technology possessed by the Signatories give them a significant edge in combat that results in great losses for the Republic. The Signatories of Waymancy target both the Republic's forces and its settlers, in the process ravaging the worlds of the northern Rim. They incinerate the lands of the settlers on Upper Brightday, resulting in the deaths of ten million colonists. At Barenth, the Republic mounts a [[Defense of Barenth|defense]] that allows for a near-complete evacuation of the world's civilian population, although an entire Republic battle group and its personnel are lost in the process. When the [[Fortieth Flotilla]] of the Republic undergoes a risky attempt to boost the shields of its vessels at Sooncanoo Beacon, the attempt fails, leaving the flotilla to float powerless in space, where the enemy subsequently [[Massacre at Sooncanoo Beacon|massacres]] every crewmember of the unit.[^Warfare-48]
+  - After a mourning period for the losses on the northern Rim, the Republic citizens experience an upwelling of determination, the Republic's military sees an increase in the number of volunteers, and its factories in the Expansion Region busily produce [[Armored galleon|armored galleons]] and [[Crawler (vehicle)|crawler mechs]] for the war effort. Republic soldiers [[Battle of Paig|refuse]] to desert the fortifications at the planet [[Paig]] and continue to defend them facing a probable defeat, and the Republic fleet manages to hold the line against enemy forces during the [[Second Battle of Brightday]].[^Warfare-48]
+  - Republic spies and codebreakers, including the group known as the [[Squill Sifters - Legends|Squill Sifters]], interpret large quantities of intercepted enemy data, while the Republic Navy captures at [[Sif-Alula]] Signatories' weapons and starship generators. Subsequently, technologists at a Republic shipyard on the planet [[Axum]] attempt to reverse-engineer the technology, achieving scientific breakthroughs.[^Warfare-48]
+  - Armed with newly improved offensive and defensive capabilities, the Republic forces manage to turn the tide of the war. At [[Immalia]], the Republic [[Cannonship|cannonship]] *[[Squintpipe]]*, equipped with an experimental [[Deflector shield generator - Legends|deflector shield generator]] and [[Energy skin|energy skin]], ends the [[Bombardment of Immalia|orbital bombardment]] the Signatories are carrying out and drives away their warships. Republic agents, including Chief sergeant [[Saens Sukko]], scale a [[Mittoblade's magnetic cliff|magnetic cliff]] on [[Mittoblade - Legends|Mittoblade]], where Sukko is instrumental in [[Collapse of the Clowse Glowstack|destroying]] the [[Clowse Glowstack]]. The Republic forces commit to a final push that sees the reduction of the [[Waymancy bridal seat]] to a [[Hyperspace sinkhole|hyperspace sinkhole]] and, eventually, overall victory in the Waymancy Storm.[^Warfare-48]
+- [[7786 BBY]]
+
+  ![The Waymancy Hollow region.|300](https://static.wikia.nocookie.net/starwars/images/c/c3/Waymancy-EGTW.png/revision/latest/scale-to-width-down/800)
+
+  The Waymancy Hollow region.
+
+  - The Republic celebrates the [[25th anniversary of Victory in the Waymancy Storm|25th anniversary]] of its victory in the Waymancy Storm.
 - 7700s BBY
-  - The [[Verpine - Legends|Verpine]] master crafter [[Lyns Skutroo]] pioneers the [[Squintpipe process|squintpipe process]] for power generators, having reverse-engineered the Waymancy Hollow technology. As a result, shielding technology become important in combat, evolving from simply protection against environmental phenomena.[^Warfare-48]
+  - The [[Verpine - Legends|Verpine]] master crafter [[Lyns Skutroo]] pioneers the [[Squintpipe process|squintpipe process]] for power generators, having reverse-engineered the Waymancy Hollow technology. The subsequent improvements in energy weaponry result in rapid-fire turbolasers briefly outmatching all available defense technologies, with tacticians searching for stronger hull armor and retiring the use of larger capital ships in favor of overwhelming amounts of smaller gunships.[^Warfare-48]
 - 7500s BBY
-  - Further refinement of the squintpipe process allows for increases in shield power and regeneration.[^Warfare-48]
-- [[7348 BBY]]
-  - The Twelve Kingdoms Era of the [[Expanse]] comes to an end as the warlord [[Shey Tapani]] begins the [[Unification War]] to unite the worlds of the region.[^LotE-55]
+  - Further refinements of the squintpipe process lead to improved shielding technologies, and overall the process leads to a golden age of warship construction across the galaxy and the eventual re-emergence of the combat use of capital ships.[^Warfare-48]
+- Prior to [[7348 BBY]]
+  - In the [[Tapani sector - Legends|Tapani sector]], the twelve rulling houses begin to expand their territories to the periphery of the sector, in order to provide greater source of raw materials and to establish a buffer zone between the expanding [[Herglic Trade Empire]]. Worlds in the area of space that will later be called the [[Freeworlds Territory]] are lightly settled, including [[Gilliana]], [[Aleron]] and [[Achillea]].[^LotE-55]
+- 7348 BBY
+  - In the Tapani sector, the prince [[Shey Tapani]] of the [[House Melantha|Melanthian Kingdom]] desires to unite the twelve kingdoms once again and initiates a series of [[Unification War|conflicts]] with the other kingdoms.[^LotE-55]
 - [[7328 BBY]]
-  - The Unification War ends at the [[Battle of Shindra's Veil|battle of Shindra's Veil]], and Shey Tapani unites the Expanse under the banner of the [[Tapani Empire]]. He establishes his new government on [[Procopia - Legends|Procopia]], and also dedicates the [[Shey Tapani University - Legends|Shey Tapani University]] on [[Estalle Island]] shortly after the Empire's founding.[^LotE-55]
+
+  ![A reenactment of the Battle of Shindra's Veil.|150](https://static.wikia.nocookie.net/starwars/images/1/10/Unification_war_re-enactment.jpg/revision/latest/scale-to-width-down/800)
+
+  > [!quote] Image text
+  > A reenactment of the Battle of Shindra's Veil.
+
+  A reenactment of the Battle of Shindra's Veil.
+
+  - The Unification War of Tapani ends at the [[Battle of Shindra's Veil|battle of Shindra's Veil]], where Tapani's space forces face and defeat the forces of the [[Rogue Houses]] at the [[Shindra's Veil]] nebula. [[House Nidantha]] is one of two noble houses that are destroyed during the conflic. Shey Tapani unites the Expanse under the banner of the [[Tapani Empire]]. He crowns himself [[Emperor (Tapani)|Emperor]] and establishes his new government on his homeworld of [[Procopia - Legends|Procopia]]. The rise of the Tapani Empire does little to advance Shey's own House of Melantha, as he is surprisingly generous at distributing power even-handedly to the nobles who survived the Unification War. He establishes a number of universities and research facilities, including the [[Shey Tapani University - Legends|Shey Tapani University]] on [[Estalle Island]], and imposes a new code of law and a new calendar. The [[Twelve Kingdoms Era]] of the Tapani ends and the [[Dynastic Era]] begins.[^LotE-55]
 - [[7308 BBY]]
   - The Tapani Empire establishes a university system on the planet [[Mrlsst - Legends|Mrlsst]], which was recently discovered by Republic and Tapani scouts.[^LotE-55]
 - [[7003 BBY]]
-  - The [[Second Great Schism]] occurs as a number of Dark Jedi split from the Jedi Order.[^Jedi-vs-Sith-14]
+  - Jedi who practice [[Sith alchemy - Legends|alchemy]] and the [[Dark side of the Force - Legends|dark side of the Force]] as [[Dark Jedi - Legends|Dark Jedi]] split from the Jedi Order in the [[Second Great Schism]].[^Jedi-vs-Sith-14]
 
 ## [[Manderon Period]] (7000 BBY-5000 BBY)
 
 - [[7000 BBY]]
-  - [[Trandosha - Legends|Trandosha]] joins the [[Galactic Republic - Legends|Galactic Republic]].[^KOTOR-Campaign-67]
-  - [[Dathka Graush - Legends|Dathka Graush]] initiates a period of civil war on Korriban[^Atlas-2] upon ascending to the throne.[^Korriban-68]
-  - The [[Manderon Period]] begins.[^Atlas-2]
-  - The [[Hundred-Year Darkness - Legends|Hundred-Year Darkness]] begins in the aftermath of the Second Great Schism.[^Jedi-vs-Sith-14]
-  - The [[Taung - Legends|Taung]] [[Mandalore the First - Legends|Mandalore the First]] leads his followers from the planet [[Roon - Legends|Roon]] to a new world, which his followers rename [[Mandalore - Legends|Mandalore]] in his honor. (Approximate date)[^Atlas-2]
-  - Republic scouts discover the Quermian system, where the Quermians have settled numerous worlds; within a few decades, the Quermians are active participants in the galactic community.[^Alien-Anthology-59]
+  - The Manderon Period begins.[^Atlas-2]
+  - The planet [[Trandosha - Legends|Trandosha]], homeworld of the reptilian [[Trandoshan - Legends|Trandoshan]], joins the Galactic Republic.[^KOTOR-Campaign-67]
+  - Republic scouts discover the Quermian system, where the Quermians have settled numerous worlds; within a few decades, the Quermians will be active participants in the galactic community.[^Alien-Anthology-59]
+  - On the planet [[Korriban - Legends|Korriban]], the [[Sith (species) - Legends|Sith]] civilization has degenerated into a primitive state of perpetual war in the millennia following the death of [[Sith King]] [[Adas]], fragmented as individual Sith vie for worldwide domination. A [[Sith sorcerer]] named [[Dathka Graush - Legends|Dathka Graush]] and his forces champion a [[Korriban civil war (Dathka Graush)|civil war]] that results in the destruction of the majority of Korriban's population centers. Graush emerges victorious and is crowned King of the Sith. During his reign, Graush expands his reach across Korriban's territories until two-thirds of the planet submit to his rule. Graush dominates his kinsfolk in a manner that is considered extremely brutal even by Sith standards, and his endeavors of bloodshed and terror see countless corpses strewn across the battlefield in his wake.[^Korriban-68]
   - The Sith library [[Veeshas Tuwan]] is established on [[Arkania - Legends|Arkania]].[^Essential-Alien-7]
+
+    ![The first Mandalore leads his people against the Mythosaurs, and conquers their planet.|240](https://static.wikia.nocookie.net/starwars/images/1/1d/Mythosaur.jpg/revision/latest/scale-to-width-down/800)
+
+    > [!quote] Image text
+    > The first Mandalore leads his people against the Mythosaurs, and conquers their planet.
+
+    The first Mandalore leads his people against the Mythosaurs, and conquers their planet.
+  - A [[Taung - Legends|Taung]] warlord named [[Mandalore the First - Legends|Mandalore]] leads his followers from the planet [[Roon - Legends|Roon]] to settle a new [[Mandalore - Legends|world]] in the Outer Rim, which they name *Manda'yaim*, or home of the *Mand'alor*, in honor of their leader. Similarly, the Taungs recast themselves as the [[Mandalorian - Legends|Mandalorians]], or *Mando'ade*: "sons and daughters of Mandalore." The newly branded Mandalorians set to taming their new world, and in the process slaughter the enormous [[Mythosaur - Legends|mythosaurs]], leaving only their skeletons behind. Mandalore becomes the home of fierce clans of masked Taung warriors led by a single warlord who always adopts the name *Mand'alor* after Mandalore the First. (Approximate date)[^Atlas-2]
+  - An army of Dark Jedi build a fleet of spacecraft and declares war on the Jedi Knights, launching an [[Assault on the Jedi Order|assault]] on the Jedi Order. The attacks marks the beginning of the [[Hundred-Year Darkness - Legends|Hundred-Year Darkness]]. During the ensuing conflict, the alchemist [[Sorzus Syn]], one of the top commanders in the Dark Jedi, becomes a [[Master summoner|master summoner]] and develops a number of creatures, including [[Shambler|Shamblers]], [[Howler (Yavin 4)|Howlers]], [[Pit Horror|Pit Horrors]], and [[Leviathan (creature)|Leviathans]].[^Jedi-vs-Sith-14]
+- Between 7000 BBY and [[6900 BBY]]
+  - A [[Battle of Balmorra (Hundred-Year Darkness)|battle]] is fought between the Dark Jedi and the Jedi order on the planet [[Balmorra - Legends|Balmorra]]. Syn's Leviathans splint the Jedi barricades on the planet.[^BookOfSith-69]
+  - The Jedi and the Republic attempt to [[Trap at Fluwhaka|ambush]] the Dark Jedi on the planet [[Fluwhaka]]. However, the Force-centered military tactics of [[Karness Muur]] prevent them from succeeding.[^BookOfSith-69]
 - [[6950 BBY]]
-  - Dathka Graush's reign comes to an end with his death at the hands of assassins.[^Korriban-68]
+  - Dathka Graush's reign comes to an end with his death at the hands of assassins, and the Sith King is [[Dathka Graush's tomb|interred]] within Korriban's [[Valley of Golg]].[^Korriban-68]
 - [[6900 BBY]]
-  - The Hundred-Year Darkness comes to an end with the [[Battle of Corbos]]. The defeated Dark Jedi are [[Exiles|exiled]] from the Republic.[^Atlas-2]
-  - The Exiles [[Discovery of Korriban|discover]] the [[Sith Empire - Legends|Sith Empire]] on Korriban, which they quickly conquer and transform into a Force-using magocracy.[^Atlas-2]
-  - [[Ajunta Pall]] becomes the first [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]].[^Book-of-Sith-30]
+  - The Dark Jedi and the Order make a [[Battle of Corbos|final stand]] at [[Corbos]], a [[Mining - Legends|mining]] world. [[Ajunta Pall]], the leader of the Dark Jedi, personally slays more than a dozen Jedi before his forces are defeated at the battle's end. The surviving Dark Jedi, including [[Remulus Dreypa]], Ajunta Pall, Karness Muur, [[XoXaan]], and Sorzus Syn, are rounded up by the Jedi. The [[Exiles]], as known to the Jedi, are stripped of their weapons and navigational instruments, herded onto unarmed [[Dark Jedi galleon|galleons]], and banish beyond known space.[^Atlas-2]
+
+    ![The Exiles XoXaan, Sorzus Syn, Ajunta Pall, and Remulus Dreypa arrive on Korriban and take control of the Sith civilization.|160](https://static.wikia.nocookie.net/starwars/images/f/f6/ExiledDarkJedi-BoS.jpg/revision/latest/scale-to-width-down/800)
+
+    > [!quote] Image text
+    > The Exiles XoXaan, Sorzus Syn, Ajunta Pall, and Remulus Dreypa arrive on Korriban and take control of the Sith civilization.
+
+    The Exiles XoXaan, Sorzus Syn, Ajunta Pall, and Remulus Dreypa arrive on Korriban and take control of the Sith civilization.
+  - After years of cataloging rumors and extracting information from refugees about the [[Sith Empire (Pre-Republic)|Kingdom of the Sith]], Syn eventually leads the Dark Jedi to the planet Korriban. The twelve surviving Exiles make [[Discovery of Korriban|landing]] at the [[Valley of the Dark Lords - Legends|Valley of Sleeping Kings]] on the world, and they are greeted by the Sith. When Ajunta Pall beheads the Sith King [[Hakagram Graush]], the Sith are convinced that the Exiles are gods, allowing the Exiles to subjugate the Sith and establish the [[Sith Empire - Legends|Sith Empire]], and Ajunta Pall becomes the first [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]].[^Book-of-Sith-30]
+- [[6899 BBY]]
+  - Sorzus Syn recovers the [[Holocron of King Nakgru]] off Korriban.[^Book-of-Sith-30]
 - [[6740 BBY]]
-  - The crystal world of [[Mygeeto - Legends|Mygeeto]] is discovered by the Republic.[^Atlas-2]
+  - The crystal world of [[Mygeeto - Legends|Mygeeto]] is discovered by smugglers, with [[Hutt - Legends|Hutts]] and then [[Neimoidian - Legends|Neimoidians]] taking control of the planet in the following years.[^Atlas-2]
+- Between c. 7000 BBY and the [[6700s BBY]]
+  - Mandalore the First forms the [[Mandalorian Crusaders]], and embarks on [[Mandalorian Crusades|crusades]] to subjugate planets and absorb them into [[Mandalore sector - Legends|Mandalorian Space]].[^Atlas-2]
 - 6700s BBY
-  - The Mandalorians drive the [[Fenelar]] species to extinction after raiding the planet [[Fenel]], and they arm themselves with Fenelar technology.[^Warfare-48]
+  - The planet [[Fenel]], a powerful world possessing [[Starshipwright|starshipwrights]] and technologists, is raided by the Mandalorians until they drive the native [[Fenelar]] species to extinction. The Mandalorians subsequently adopt Fenelar technology for use in other military campaigns.[^Warfare-48]
 - 6100s BBY
-  - The planet [[Tlön]] is depopulated and its surface largely incinerated by this time after centuries of conflict between the Mandalorians and the [[Tlönian|Tlönians]].[^Warfare-48]
+  - The planet [[Tlön]] is depopulated and its surface largely incinerated after centuries of conflict between the Mandalorians and the [[Tlönian|Tlönians]].[^Warfare-48]
 - 6100 BBY
-  - The planet [[Saleucami - Legends|Saleucami]] is first colonized.[^Atlas-2]
+  - The planet [[Saleucami - Legends|Saleucami]] is colonized by [[Wroonian - Legends|Wroonians]], dwelling within the fertile calderas outside of the equatorial zones.[^Atlas-2]
 - c. [[6000 BBY - Legends|6000 BBY]]
   - The planet [[Ession]] has been settled by this time.[^Atlas-2]
   - Intelligent life appears on the planet [[Altiria - Anarris|Altiria]] in the form of the [[Altiri - Legends|Altiri]] and [[Anarrian|Anarrians]].[^Unknown-Regions-28]
 - [[5975 BBY]]
   - The planet [[Dorin - Legends|Dorin]], home of the [[Kel Dor - Legends|Kel Dor]], joins the Republic.[^Jedi-vs-Sith-14]
+- [[5956 BBY]]
+  - Members of the [[Arkanian - Legends|Arkanian]] species develope a [[Arkanian heavy pistol|heavy blaster pistol]] design. (Approximate date)[^ArkanianPistolProductionDate-70]
 - c. [[5500 BBY - Legends|5500 BBY]]
-  - The [[Rimma Trade Route - Legends|Rimma Trade Route]] is established by [[Sullustan - Legends|Sullustan]] [[Pilot - Legends|pilots]] and [[Givin - Legends|Givin]] theorists, ushering in widespread colonization of the southern galaxy.[^Atlas-2]
-  - The [[Corellian Trade Spine - Legends|Corellian Trade Spine]] is fully established, extending the ancient hyperroute that links Corellia and Duro all the way out to the edge of the galaxy.[^Atlas-2]
+
+  ![The Rimma Trade Route.|330](https://static.wikia.nocookie.net/starwars/images/0/0e/Rimma_Trade_Route.jpg/revision/latest/scale-to-width-down/800)
+
+  The Rimma Trade Route.
+
+  - The [[Hidakai Pool]], an ancient hyperlane developed after the [[Herglic Trade Empire]] joined the Republic, is expanded by the [[Herglic - Legends|Herglics]] and [[Givin - Legends|Givin]] theorists, joining it with another leg developed by [[Tapani sector - Legends|Tapani sector]] merchants and establishing the [[Rimma Trade Route - Legends|Rimma Trade Route]], ushering in widespread colonization of the southern galaxy.[^Atlas-2]
+  - [[Sullust - Legends|Sullust]] joins the Republic when [[Sullustan - Legends|Sullustan]] merchants connect their planet to the Tapani sector with the Rimma Trade Route.[^Atlas-2]
+  - The [[Corellian Trade Spine - Legends|Corellian Trade Spine]] is fully established as an extention of the ancient [[Corellian Run - Legends|Corellian Run]] hyperroute that linked Corellia and Duro.[^Atlas-2]
 - [[5451 BBY]]
-  - The [[Pathandr Fury]] occurs as the [[Mandalorian Crusaders]] raid Republic settlements.[^Warfare-48]
+  - A [[Pathandr Fury|series of skirmishes]] are fought in the vicinity of the [[Pathandr system - Legends|Pathandr system]] between Republic forces and Mandalorian Crusaders after the Mandalorians raid Republic settlements.[^Warfare-48]
+- c. [[5341 BBY]]
+  - [[Zirchros]] is born.[^ZirchrosBirth-71]
 - c. [[5300 BBY]]
-  - The Jedi Order establishes a training center on the planet [[Mustafar - Legends|Mustafar]].[^Atlas-2]
+  - The Jedi Order establishes an [[Jedi enclave (Mustafar) - Legends|enclave]] on the planet [[Mustafar - Legends|Mustafar]]. The enclave includes several complexes of structures located in different areas of Mustafar's main continent, and is used by the Jedi to cultivate their abilities and train their students.[^Atlas-2]
+- c. [[5200 BBY]]
+  - The [[Sith Lord - Legends|Sith Lords]] [[Marka Ragnos]] and [[Simus]] compete in a power struggle for the title of Dark Lord of the Sith Empire.[^Behind-the-Magic-72]
 - [[5130s BBY]]
-  - The [[Nakat Incursions]], a border conflict instigated by the Mandalorians, occurs.[^Warfare-48]
-- [[5103 BBY]]
-  - The child [[Tenebrae]] kills his father, Lord [[Dramath]], and embarks on a conquest of Nathema.[^Revan-69]
-- [[5100 BBY - Legends|5100 BBY]]
-  - [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Marka Ragnos]] appoints Tenebrae ruler of Nathema, granting him the title of Lord Vitiate.[^Revan-69]
+  - The Mandalorian Crusaders [[Nakat Incursions|attack]] Republic settlements in [[Black Hole of Nakat - Legends|Nakat]].[^Warfare-48]
+- [[5113 BBY]]
+
+  ![The Sith Tenebrae of Medriaas.|250](https://static.wikia.nocookie.net/starwars/images/2/23/Tenebraes_True_Face.jpg/revision/latest/scale-to-width-down/800)
+
+  The Sith Tenebrae of Medriaas.
+
+  - [[Tenebrae]] is born on [[Nathema|Medriaas]], a fertile and vibrant agricultural world on the far fringes of the Sith Empire, to a family of simple farmers.[^TenebraeBirth-73]
+- [[5107 BBY]]
+  - Tenebrae begins manifesting signs of being strong in the Force, and as his parents are not Force sensitive, his father confronts his wife, who admits to having cheated on him with the Sith Lord who ruled the planet. Tenebrae feeds on the father's anger and hate to call upon the dark side, and telekinetically breaks his neck. He then tortures his mother for months with the Force for having betrayed their family, eventually killing her. Afterwards, he forces the other villagers to bow down to him, torturing and killing those who refuse with the Force.[^Revan15-74]
+- Between 5107 BBY and [[5103 BBY]]
+  - Tenebrae's influence and reputation spread throughout the neighboring villages, and he raises legions of followers, some frightened into obedience, and some fanatically devoted to him. He slaughters thousands in his rise to power, with many of them tortured for days in public executions.[^Revan15-74]
+- 5103 BBY
+  - Tenebrae's birth father, Lord [[Dramath]], travels see Tenebrae to decide if he will be suitable to serve Dramath, or if he should be killed. However, Tenebrae proves to be the stronger of the two, he stripps his father of his power and his mind, with Lord Dramath's last moments weeping in terror.[^Revan-75]
+- c. [[5100 BBY - Legends|5100 BBY]]
+  - Ragnos and Simus engange in a [[Duel between Marka Ragnos and Simus|duel]] after Simus challenges his opponent, but he is [[Sai cha - Legends|beheaded]]. Rather than succumb to his injuries, Simus uses [[Sith sorcery - Legends|Sith magic]] to keep himself alive. His head is preserved in a crystal sphere and he serves as an advisor to Ragnos, who becomes Dark Lord of the Sith.[^SimusRagnosDuel-76]
+- 5100 BBY
+  - Tenebrae [[Medriaas revolution|subjugates]] the rest of Medriaas. While [[Dramath the Second|Dramath's firstborn son]] flees the planet, other Sith Lords try to seize the unoccupied throne of the world, only to fall before Tenebrae, who becomes more ruthless and powerful with each victory.[^Revan-75]
+  - Tenebrae comes before Marka Ragnos, who is impressed by the youth's power and ambition, and recognizes him as the ruler of Medriaas, bestowing on him the name of Lord Vitiate. He returns to his home world, which he renames Nathema, and builds a palace on the site of his childhood home, where he killed his parents.[^Revan-75]
+- [[5025 BBY]]
+
+  ![Starship captain Yaru Korsin.|180](https://static.wikia.nocookie.net/starwars/images/2/2a/Yaru_Korsin.jpg/revision/latest/scale-to-width-down/800)
+
+  Starship captain Yaru Korsin.
+
+  - [[Yaru Korsin]], a cadet of the Sith Empire's navy learning at his [[Eldrak Korsin|father]]'s side, a respected veteran admiral, appeals to the Sith Lords for another assignment within the navy, hoping to leave behind the shadow of his father.[^LTOTSPrecipice-77]
+- [[5020 BBY]]
+  - Yaru Korsin makes the rank of captain in the Sith Empire's navy.[^LTOTSPrecipice-77]
+- [[5015 BBY]]
+  - Yaru Korsin gets command of the newly-christened [[Sith dreadnaught]] *[[Omen]]*, beating out his own father for the position.[^LTOTSPrecipice-77]
 - [[5010 BBY]]
-  - [[Teta - Legends|Teta]] ascends to the throne of the planet Koros Major, and soon begins the [[Unification Wars (Koros) - Legends|Unification Wars]] in an attempt to unite the seven worlds of the [[Empress Teta system - Legends|Koros system]] under her rule.[^Atlas-2]
+  - [[Teta - Legends|Teta]], a noble of the world of [[Empress Teta - Legends|Koros Major]] in the Deep Core, ascends to the throne of the planet. The [[Empress Teta system - Legends|Koros system]] is located on a prominent trade route, the [[Koros Trunk Line]], and holds considerable resources, including [[Carbonite - Legends|carbonite]]. However, Koros is the only planet where true order has been established, and the inhabitants of the other six planets live in lawless poverty. Teta makes it her quest to [[Unification Wars (Koros) - Legends|unify]] the planets through whatever means necessary.[^Atlas-2]
+- Between 5010 BBY and [[5000 BBY - Legends|5000 BBY]]
+  - With the help of a Jedi Master named [[Memit Nadill]], who serves as her advisor, Teta establishes a trade alliance with some of the other worlds, it benefits the planets of the system and offers the people of the Korosian worlds an opportunity to leave their impoverished lives behind, if they hand control over to Teta and her administration. Many accept, though some planets, such as [[Kirrek]], are ruled by rebels and pirates who refuse to acknowledge Teta. She leads her forces into battle against the worlds who refuse her offer, and all the rebels are defeated, save those on Kirrek.[^GoldenAgeOfTheSith0-78]
 
 ## [[Post-Manderon period]] (5000 BBY-4000 BBY)
 
-- [[5000 BBY - Legends|5000 BBY]]
-  - The Unification Wars come to an end, with the Koros system united under [[Empress - Legends|Empress]] Teta's rule.[^Atlas-2]
-  - [[Belsavis - Legends|Belsavis]] enters an ice age. (Approximate date)
-  - Marka Ragnos dies, prompting a [[Funeral of Marka Ragnos|duel]] between the rival Sith Lords [[Ludo Kressh]] and [[Naga Sadow - Legends|Naga Sadow]], who both seek to succeed Ragnos. As Ragnos's [[Force ghost - Legends|spirit]] looks on, Sadow emerges victorious and is anointed the new Dark Lord of the Sith.[^Golden-Age-70]
-  - The [[Great Hyperspace War - Legends|Great Hyperspace War]]—a galactic conflict between the Galactic Republic and the Sith Empire—erupts when two young hyperspace scouts, [[Gav Daragon|Gav]] and [[Jori Daragon]], accidentally make contact with the Sith.[^Atlas-2]
+- 5000 BBY
   - The Manderon Period ends.[^Atlas-2]
-  - Sadow instigates the Great Hyperspace War in hopes of conquering the Republic, invading major Republic worlds such as Coruscant and the Koros system along the [[Daragon Trail]] hyperlane.[^Atlas-2]
-  - The [[Dark Reaper]] is constructed. (Approximate date)
-  - [[Holocron of King Adas]] is lost on the planet [[Ashas Ree - Legends|Ashas Ree]] following the death of its owner, Lord [[Garu]].[^Evil-Never-Dies-71]
-  - Sadow's forces are ultimately driven back when his forces are revealed to be largely illusions, and Sadow flees back to the Sith Empire, where he is confronted by Ludo Kressh.[^Atlas-2]
-  - Sadow escapes after destroying Kressh's fleet just ahead of a Republic fleet pursuing him, and ultimately finds refuge on the moon of [[Yavin 4 - Legends|Yavin 4]].[^Atlas-2]
-  - The Sith starship *[[Omen]]* crashes on the remote planet [[Kesh - Legends|Kesh]], stranding its crew as the [[Lost Tribe of Sith]], while its sister ship [[Harbinger (Sith dreadnaught)|*Harbinger*]] is thrown into the future and arrives around [[41 ABY]].[^Crosscurrent-72]
-  - Supreme Chancellor [[Pultimo]] orders an invasion of the Stygian Caldera to wipe out the remains of the Sith Empire.[^Atlas-2]
+
+    ![Empress Teta during her wars to unify the Koros system.|120](https://static.wikia.nocookie.net/starwars/images/2/2d/Teta_unification.jpg/revision/latest/scale-to-width-down/800)
+
+    > [!quote] Image text
+    > Empress Teta during her wars to unify the Koros system.
+
+    Empress Teta during her wars to unify the Koros system.
+  - Soldiers from Koros Major are sent to Kirrek, but are overwhelmed by the rebels and are kept pinned down. Any ships that travel within striking distance of the rebels' artillery are fired upon and destroyed, and, in response to Teta's attempts to send rescue parties down to the surface, the rebels execute fifty hostages. She resignes laying siege to the world, but moments before her forces are launched from [[Cinnagar - Legends|Cinnagar]], Koros Major's capital city, Memit Nadill arrives accompanied by [[Odan-Urr - Legends|Odan-Urr]], an [[Padawan - Legends|apprentice]] sent by [[Ooroo - Legends|his master]] to get wartime experience. Odan-Urr tells Nadill and Teta of [[Battle meditation - Legends|battle meditation]], that allows to alter the odds of a battle in the favor of their own forces, sapping enemy morale and giving friendly soldiers courage and averting much bloodshed. Teta gives her permission, and Odan-Urr and Nadill [[Battle of Kirrek (Unification Wars)|use]] battle meditation in Kirrek until the rebel leader, Commander [[Llaban]], surrenders. The seven worlds are unified, and Teta brings peace to the Koros system.[^GoldenAgeOfTheSith0-78]
+    - During the siegue at Kirrek, due to the dire situation that the Tetan soldiers ae in, many starship crews find the opportunity to make money by running supplies to the soldiers in their personal craft. One of the ships, the *[[Shadow Runner]]*, operated by the hyperspace explorers [[Hok Daragon|Hok]] and [[Timar Daragon]], is destroyed during the final battle. Afterwards, the Daragons' children, [[Gav Daragon|Gav]] and [[Jori Daragon]], are given the Daragons' other ship, the *[[Starbreaker 12]]*.[^GoldenAgeOfTheSith0-78]
+  - The Daragon siblings, running low on funds and already forced to sell their dwelling as collateral to repay their financer, [[Aarrba]] the Hutt, hoping to repair their finances by earning a commission from the [[Hyperspace Navigator's Guild|Brotherhood of Navigators]] for finding new hyperlanes accidentally discover a [[Daragon Trail|trail]] that takes them to the Sith world of Korriban.[^Golden-Age-79]
+  - On Korriban 's [[Valley of the Dark Lords - Legends|Valley of the Dark Lords]], a [[Funeral of Marka Ragnos|funeral]] for Marka Ragnos is officiated by an influential Sith Lord named [[Ludo Kressh]], When Kressh's sworn enemy, the Sith sorcerer [[Naga Sadow - Legends|Naga Sadow]] arrives late to take a place of reverence amongst his kinsmen, a heated exchange between the two over who will become Ragnos' successor escalates into a duel, that is ended with the sudden appearance of the ghost of Ragnos, who warns the feuding Lords to choose their next moves wisely, as the fate of Sith Empire will be decided by their actions.[^Golden-Age-79]
+
+    ![Jori and Gav Daragon arrive to Korriban.|240](https://static.wikia.nocookie.net/starwars/images/c/c7/JoriaAndGavDaragon.png/revision/latest/scale-to-width-down/800)
+
+    Jori and Gav Daragon arrive to Korriban.
+  - Upon landing, Gav and Jori are immediately captured, and brought to the Sith capital world of [[Ziost - Legends|Ziost]] for interrogation. After learning of the forgotten Republic, a conclave of the Sith Lords led by Kressh declares them spies and sentenced them to death, but Naga Sadow disagrees. He dreams of vast new territories to conquer for the Empire. With the aid of his alchemically-modified [[Massassi - Legends|Massassi]] Warriors, he masterminds the Daragons' escape, and plants evidence that they have been rescued by Republic agents.[^Golden-Age-79]
+  - Sadow moved the Daragons to his personal fortress on [[Khar Shian]], pretending to be their ally, while using their escapeto galvanize the Sith Lords into appointing him to be the new Dark Lord of the Sith and preparing for [[Great Hyperspace War - Legends|war]] against the Republic. Keeping the siblings separated, he begins to teach Gav Sith sorcery, as he makes excuses to keep Jori from returning to Republic space.[^Golden-Age-79]
+  - Kressh soon discovers Sadow's subterfuge, and marshals his followers to attack Sadow's fortress. When Kressh's fleet arrives, Sadow advises Jori to flee from the battle without her absent brother, but all has transpired as Sadow has planned. Once Jori makes the jump to lightspeed, he unleashes a massive force that he had previously withheld and defeats Kressh, whose flagship is destroyed in the engagement. With his competition presumably dead, Sadow mobilizes the military forces of the Empire for war. Following the homing beacon he placed aboard the *Starbreaker 12*, Sadow begins his invasion of the Galactic Republic.[^Golden-Age-79]
+  - The [[Dark Reaper]], a weapon of mass destruction, it constructed by the Sith in an [[Armory (Thule)|armory]] on the planet [[Thule - Legends|Thule]] to be used against the Republic.[^KOTORCG-80]
+  - Sadow tasks the *Omen*, under the command of Korsin, and another dreadnaught, the [[Harbinger (Sith dreadnaught)|*Harbinger*]], to mine [[Lignan]] ore for use in the upcoming invasion of the Republic. They find that the [[Phaegon III's largest moon|largest moon]] of [[Phaegon III]] contains immense amounts of Lignan, and begin mining the moon.[^Crosscurrent-81]
+  - Sadow makes his base at the [[Primus Goluud - Legends|Primus Goluud]] at the Coreward end of the Daragon Trail and deploys his fleets to invade numerous Republic worlds simultaneously. Sadow knows he can not defeat the much-larger Republic Navy, so he relies on surprise and rapid early victories. He positions his [[Sith Meditation Sphere|meditation sphere]] near the red-giant star [[Primus Goluud - Legends|Primus Goluud]] and uses battle meditation to aid his forces in the field.[^FallOfTheSithEmpire-82]
+  - Gav Daragon is given command of the Koros Major invasion fleet. When Gav arrives in his home system, a significant [[Battle of Koros Major (Great Hyperspace War)|battle]] ensues. Sadow proclaims Gav the liberator of his home system, and using the [[Koros Trunk Line - Legends|Koros Trunk Line]], attacks [[Kaikielius - Legends|Kaikielius]] and the [[Foerost Shipyards]]. Moving up the trade routes, the Sith under the command of [[Shar Dakhan]], Sadow's chief lieutenant, [[Battle of Coruscant (Great Hyperspace War)|attack]] Coruscant itself, landing at the [[Senate District - Legends|Legislative District]] and reaching the [[Senate Hall]] where they encounter Jedi defenders. Other parts of the fleet go to [[Metellos - Legends|Metellos]], [[Basilisk]] and [[Shawken]].[^FallOfTheSithEmpire-82]
+
+    ![Members of the Jedi Order fight Naga Sadow's forces on Coruscant.|270](https://static.wikia.nocookie.net/starwars/images/f/fe/CoruscantGreatHyperspaceWar-JediVsSith.jpg/revision/latest/scale-to-width-down/800)
+
+    > [!quote] Image text
+    > Members of the Jedi Order fight Naga Sadow's forces on Coruscant.
+
+    Members of the Jedi Order fight Naga Sadow's forces on Coruscant.
+  - During the fighting at Koros Major, Gav searches for his sister at Aarrba the Hutt's starship repair dock, flanked by a host of Massassi bodyguards. Aarrba is struck down by his guards just moments before Jori enters the chamber. Thinking Gav has killed Aarrba, she attacks her brother with a lightsaber given to her by Odan-Urr. Gav flees from his sister, and returns to his master at Primus Goluud. Without their commander, the Sith forces on Koros fall into disarray, and are defeated. Upon arrival at Primus Goluud, Gav opens fire on Sadow's meditation sphere, breaking the Sith Lord's concentration upon the distant [[Battle of Coruscant (Great Hyperspace War)|invasion]] of Coruscant, thereby allowing the Republic soldiers to rally and turn the tide of the battle.[^FallOfTheSithEmpire-82]
+  - The tide of the war changes for good with the discovery that Sadow uses Force illusions to make his forces appear more numerous than they really are. Buoyed by this knowledge, the Republic Navy rallies at [[Anaxes - Legends|Anaxes]] and counterattacks at [[Kirrek]] and [[Thokos]]. At the [[Battle of Kirrek (Great Hyperspace War)|Battle of Kirrek]], Jedi Master [[Ooroo - Legends|Ooroo]] defeats a massed force of Massassi warriors, but sacrifices his life in the process and dies in the arms of his Padawan Odan-Urr. The Republic Navy then moves to support Coruscant's defenses and pushes the Sith forces back to Koros Major.[^FallOfTheSithEmpire-82]
+  - Facing defeat, Sadow pulls his forces back to Primus Goluud, but is followed by Jori, Empress Teta and a large Koros fleet. Realizing that the tide of war has turned against him, Sadow abandons his [[Battle at Primus Goluud|embattled]] forces to the leadership of Gav Daragon, and uses a Sith superweapon aboard his flagship [[Corsair (Derriphan-class)|*Corsair*]] to implode the nearby star. Gav transmits the hyperspace coordinates of the Sith Empire to Empress Teta, and warns her to leave the system just before Primus Goluud goes supernova, destroying Naga Sadow's meditation sphere, and Gav along with it.[^FallOfTheSithEmpire-82]
+  - Sadow returns to the Sith Empire with the remains of his battered fleet, and his forces are [[First battle of Korriban|ambushed]] by Kressh and his full battle force over Korriban. Laser fire ensues between the two sides, and many ships from both factions are destroyed. Sadow orders one of his damaged ships to collide with Kressh's flagship, and Kressh is killed.[^FallOfTheSithEmpire-82]
+
+    ![The Koros fleet under Empress Teta attacks the remaining forces of Naga Sadow.|210](https://static.wikia.nocookie.net/starwars/images/6/6e/Second_Battle_of_Korriban.jpg/revision/latest/scale-to-width-down/800)
+
+    > [!quote] Image text
+    > The Koros fleet under Empress Teta attacks the remaining forces of Naga Sadow.
+
+    The Koros fleet under Empress Teta attacks the remaining forces of Naga Sadow.
+  - The [[Koros fleet|forces]] of Empress Teta follow her adversaries to the Sith Empire, and [[Second battle of Korriban|overpower]] the diminished army of Sadow. He sets course for the [[Denarii system]] aboard his [[Derriphan-class battleship|*Derriphan*-class battleship]], the [[Corsair (Derriphan-class)|*Corsair*]]. Pursued by Republic forces, Sadow maneuvers his damaged flagship between the [[Binary star system - Legends|binary stars]] of the [[Denarii Nova]]. Sadow then uses his powers to [[Supernova (Sith magic)|manipulate]] the solar flares of the Denarii Nova. The resulting explosion destroys the Republic ships in his wake and allows him to stage his own death. This also results in the destruction of the entire system, which creats a nebula of highly ionized gases known as the [[Denarii Nebula - Legends|Denarii Nebula]]. Sith Lord [[Shar Dakhan]] then takes over command of the Sith force, ordering suicide attacks by the remaining ships as a last resort. However, the Koros forces prevail, and the Great Hyperspace War is ended. In the aftermath of the battle, Sadow, his Sith followers and his Massassi crew settle on the jungle moon of [[Yavin 4 - Legends|Yavin 4]].[^FallOfTheSithEmpire-82]
+  - Jedi Master [[Relin Druur]]'s former Padawan, [[Saes Rrogon]], has recently turned to the dark side of the Force, and Druur and his new Padawan, [[Drev Hassin]], hunt him down. They find that he joined the Sith Empire, and after relaying this finding to Coruscant, decide to track Rrogon down and confront him. Rrogon, meanwhile, is Captain of the *Harbinger* and, along with Korsin in the *Omen*, are mining the moon of Phaegon III. Druur and Hassin arrive in-system and [[Skirmish over Phaegon III|assault]] them. Druur infiltrates the *Harbinger* to damage its hyperdrive while Drev holds off ten [[Blade-class starfighter|*Blade*-class starfighters]] which the Sith ships deployed against him in the Jedi's [[Infiltrator (starfighter)|Infiltrator]]. Rrogon finds Druur and engages in a duel against him. Rrogon cuts off Druur's arm, but the duel is cut off when explosives Druur put on the hyperdrive go off, incapacitating Rrogon. Drev realizes that the *Harbinger* is still attempting to deliver the Lignan to the Sith Empire, and with his fighter having already been hit several times, decides to ram the *Harbinger*'s bridge. Druur attempts to flee in an escape pod, but the *Harbinger* meanwhile knocks into the *Omen* just as both ships enter hyperspace. The *Omen* is knocked off-course to the remote planet [[Kesh - Legends|Kesh]], while the *Harbinger* itself travels thorugh time to [[41 ABY]].[^Crosscurrent-81]
+  - A [[Duel near the Omen|duel]] takes place on the crash-site of the *Omen* between Yaru Korsin and his half-brother, [[Devore Korsin]], when Devore tries to claim command of the Sith over Yaru. Yaru defeats Devore and retains control over the surviving Sith. The battle is witnessed by native [[Keshiri - Legends|Keshiri]] female [[Adari Vaal]], and with her help, the surviving Sith convince the rest of the Keshiri that they are their gods, the [[Skyborn]], with Yaru proclaimed as [[Grand Lord]] of Kesh. The crew of the *Omen* and their descendants form a [[Lost Tribe of Sith|Sith tribe]] that will survive for thousands of years.[^LostTribeOfTheSithPrecipice-83]
+  - In the aftermath of its defeat, the shattered Sith Empire is wracked by intermittent internal conflict, famine, and disease as it reverts to the state of warfare and barbarism in which the Dark Jedi Exiles had discovered it millennia before. The shame of defeat and the loss of two Dark Lords in quick succession seriously affects the morale of those Sith who survived the war and its aftermath, ultimately leading to ritualistic mass-suicides undertaken by the lower castes of Sith society.[^SWTORE-84]
+
+    ![Republic soldiers invade the Sith Empire.|270](https://static.wikia.nocookie.net/starwars/images/9/94/Korriban_holocaust.jpg/revision/latest/scale-to-width-down/800)
+
+    > [!quote] Image text
+    > Republic soldiers invade the Sith Empire.
+
+    Republic soldiers invade the Sith Empire.
+  - As the Republic begins to rebuild and recover from the Sith occupation of its core worlds, Supreme Chancellor [[Pultimo]] authorizes a joint Jedi-Republic [[Post–Great Hyperspace War counterinvasion|counterinvasion]] of the Sith Worlds aimed at assuring the complete destruction of the Empire and any vestigial threat it poses to the safety of the Republic. The Chancellor and his political allies frame this invasion as a battle against the institutions of the Empire rather than a war for the extermination of its citizenry, stating that such actions are necessary to free the Sith population from the dark-sided corruption under which it has suffered for centuries. Across the Sith Worlds, battleships and bombers lay waste to Sith military complexes and centers of power while Republic strike teams on the ground capture Sith survivors and refugees en masse.[^SWTORE-84]
+  - [[Holocron of King Adas]] is lost on the planet [[Ashas Ree - Legends|Ashas Ree]] following the death of its owner, Lord [[Garu]].[^Evil-Never-Dies-85]
   - A supernova occurs in the [[Moddell sector - Legends|Moddell sector]], forming the [[Din Pulsar - Legends|Din Pulsar]]. (Approximate date)[^Atlas-2]
-  - Duros scouts discover the planet [[Adnerem]]. (Approximate date)[^Alien-Encounters-73]
+  - Duros scouts discover the planet [[Adnerem]]. (Approximate date)[^Alien-Encounters-86]
   - Csilla undergoes an ice age, blanketing its surface with glaciers and forcing the [[Chiss - Legends|Chiss]] species to move underground. (Approximate date)[^Unknown-Regions-28]
-  - The symbol of the [[Carida Academy - Legends|Academy of Carida]] is carved into the moon of [[Carida - Legends|Carida]], earning it the name of the [[Mascot Moon]]. (Approximate date)[^Hearing-74]
+  - The symbol of the [[Carida Academy - Legends|Academy of Carida]] is carved into the moon of [[Carida - Legends|Carida]], earning it the name of the [[Mascot Moon]]. (Approximate date)[^Hearing-87]
   - The [[Star Cabal]] is founded. (Approximate date)
+  - [[Belsavis - Legends|Belsavis]] enters an ice age. (Approximate date)
 - [[4999 BBY]]
-  - Vitiate calls the remaining Sith Lords of the Empire to his homeworld of Nathema, where he binds their wills to his own and conducts a [[Sith Emperor's ritual|powerful ritual]] of [[Sith sorcery - Legends|Sith magic]]. The [[Ritual of Nathema]] strips the Force from the entire planet, killing everyone on the world except Vitiate; Vitiate is made immortal and immensely powerful, becoming the Sith Emperor.[^Revan-69]
-  - Blaming Nathema's destruction on the Jedi, the Sith Emperor gathers the remains of the Empire and embarks on a length [[Sith exodus|exodus]] from Sith Space.[^Revan-69]
-- [[4985 BBY]]
-  - Ravilan Wroth poisons a Keshiri village with [[Cyanogen silicate|cyanogen silicate]] in an attempt to encourage the Lost Tribe to escape from Kesh, but Seelah Korsin poisons more villages and frames Wroth for the massacre. Wroth and the fifty-seven remaining pureblood Sith are executed as a result.[^Paragon-75]
-- [[4980 BBY]]
-  - The Sith exiles arrive on the planet [[Dromund Kaas - Legends|Dromund Kaas]], where the Sith Emperor establishes a [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].[^Revan-69]
+  - Vitiate calls a conclave of all surviving Sith Lords on his fief world of [[Nathema]]. Transmissions begin blanketing the Sith Worlds with messages of hope, warning listeners that the Jedi intend to systematically exterminate the entire Sith species and urging any surviving Sith Lords to join Vitiate in an involved [[Sith Emperor's ritual|ritual of Sith magic]] guaranteed to defeat the invaders.[^SWTORE-84]
+  - Republic invasion forces assaulting Korriban are temporarily forced to retreat from the [[Horuset system]], driven from Korriban thanks to a [[Battle of Korriban (Post–Great Hyperspace War counterinvasion)|suicide attack]] ordered by Shar Dakhan. Sith survivors tentatively crawl forth from the shattered tombs and ruined cities, and Vitiate gathers some eight thousand surviving Sith Lords and Sith Councilors. Returning to Nathema, these are joined soon thereafter by other Sith Lords from across the Empire and converge on [[Vitiate's palace]].[^SWTORE-84]
+  - Binding the assembled Sith Lords and their respective power in the Force to his will by means of a potent *[[Qâzoi Kyantuska]]* invocation, Vitiate undertakes an extended immortality ritual that lasts ten days and destroys all life on Nathema. The so-called [[Ritual of Nathema]] renders Vitiate functionally immortal and grants him immense power in the Force at the expense of the planet.[^SWTORE-84]
+
+    ![The Sith dreadnaughts of the exile fleet depart Korriban on a twenty-year exodus.|270](https://static.wikia.nocookie.net/starwars/images/2/2f/Exile_fleet.png/revision/latest/scale-to-width-down/800)
+
+    > [!quote] Image text
+    > The Sith dreadnaughts of the exile fleet depart Korriban on a twenty-year exodus.
+
+    The Sith dreadnaughts of the exile fleet depart Korriban on a twenty-year exodus.
+  - Vitiate publicly attributes the destruction of Nathema to the Jedi. Taking up the mantle of Sith Emperor and promising revenge upon the Jedi and Republic, Vitiate cobbles together a [[Exile fleet|small fleet]] of Sith personnel carriers and dreadnaughts in preparation for a tactical retreat from the Sith Worlds. He presents himself on Korriban, gathering the dispossessed and harried remnants of the Sith still in residence on the planet. Selecting from their number the youngest generation of survivors, Vitiate and his fleet depart Korriban to avoid attracting the attention of resurgent Republic forces rebounding from Darkhan's attacks.[^SWTORE-84]
+- Between 4999 BBY and [[4980 BBY]]
+  - The exodus fleet perambulates at random down the [[Kamat Krote]] in the general direction of [[Dromund Kaas - Legends|Dromund Kaas]], a lost Sith colony world previously rediscovered by [[Unidentified Sith researcher|Vitiate's researchers]] prior to the Ritual of Nathema. Over the years, the young Sith survivors come to depend solely on Vitiate for guidance and direction, listening with awe as he reveals his plans for a renewed Sith Empire capable of inviting vengeance upon the Jedi and Republic. The Sith dedicate themselves to training during their time adrift in hyperspace, arming themselves with the power of the dark side and analyzing the tactical and strategic circumstances that had led to their defeat in the Great Hyperspace War.[^SWTORE-84]
+- In the aftermath of the Great Hyperspace War
+  - A group of beings of influence that include spies, nobility, scientists and crime lords gather to find justification on why no force managed to stop the conflict between the Jedi and the Sith. They conclude that the billions that died are attributed to the two Force-sensitive orders, and decide to control their actions from the shadows. In the [[Empress Teta system - Legends|Koros system]], and with the declaration of the [[Koros Covenant]], they form the [[Star Cabal]], a secret organization dedicated to the preservation of galactic civilization through the control of information and influence.[^TOR-88]
+- [[4998 BBY]]
+  - The Sith [[Ravilan Wroth]] permanently injures his leg in a confrontation with an [[Uvak|uvak]] on Kesh.[^LostTribeOfTheSithParagon-89]
+- [[4995 BBY]]
+  - [[Nida Korsin]] is born on Kesh to Grand Lord Yaru Korsin and his wife, [[Seelah Korsin|Seelah]].[^NidaKorsinBirth-90]
+- [[4992 BBY]]
+  - Ebya T'dell is born on Kesh to Sith [[Nafjan]] and [[Kanika|Kanika T'dell]], who were crewmembers of the *Omen* when it crashed on the planet.[^EbyaT-dellBirth-91]
+- [[4987 BBY]]
+  - [[Finn Vaal]], son of the Keshiri [[Zhari Vaal|Zhari]] and [[Adari Vaal]], dies while working on the labor crews building monuments and tributes to the Sith, when the scaffold on which he is working collapsed.[^LostTribeOfTheSith-Savior-92]
+- c. [[4985 BBY]]
+  - Many Keshiri grow opposed to the Sith presence, including [[Adari Vaal]], who first met the Sith and has turned against them following the death of her son Finn, and realizing that the Sith are not the [[Skyborn]]. They form a [[Keshiri resistance|resistance]] in an attempt to undermine the Sith on Kesh, force them offworld, and free their species.[^LostTribeOfTheSithParagon-89]
+- 4985 BBY
+
+  ![The Red Sith are wiped out of the Lost Tribe of Kesh.|270](https://static.wikia.nocookie.net/starwars/images/7/78/ThreeSith-BOS.png/revision/latest/scale-to-width-down/800)
+
+  > [!quote] Image text
+  > The Red Sith are wiped out of the Lost Tribe of Kesh.
+
+  The Red Sith are wiped out of the Lost Tribe of Kesh.
+
+  - On Kesh, the members of the Sith species, known as the "Red Sith" are unable to reproduce, with none of their offspring living past their first day. Unbeknownst to any of the other Sith, Seelah Korsin ensures the deaths of all of the Red Sith offspring in hopes of making the Tribe purely of a Human bloodline. The surviving Red Sith fear their inability to reproduce is due to Kesh itself, and push for the Tribe to work toward finding a way to leave the planet. Grand Lord Korsin gives the spokesperson for the Red Sith, Ravilan Wroth, the assignment of examining eight Keshiri villages along the [[Ragnos Lakes]], and Ravilan decides to poison the Keshiri in order to convince the Lost Tribe leaders to focus on finding a way off-planet. He has recently discovered that [[Cyanogen silicate|cyanogen silicate]], a cauterizing agent used by the Massassi aboard the *Omen*, is deadly to touch for the Keshiri, but has no adverse effects on the Red Sith. Ravilan and the other Red Sith travel first to [[Tetsubal]], the village farthest from the Sith Temple in the Mountains, where Ravilan introduces the cyanogen silicate nto the town's aqueduct systems. Tetsubal's entire Keshiri population is killed, along with [[Ravilan's aide|Ravilan's Human aide]].[^LostTribeOfTheSithParagon-89]
+  - The ploy is discovered by Seelah, who frames Ravilan for similar deadly incidents in other neighboring towns. Convinced that Wroth and the purebloods need to be eliminated, Korsin enacts a [[Red Sith Purge|purge]] that lasts through a single night. Eventually Wroth is taken prisoner as the last remaining purebloods fight back against Yaru Korsin and his lieutenants in a last stand high in the [[Takara Mountains]]. While the last holdouts are killed, Wroth is executed by Seelah Korsin's son [[Jariad Korsin|Jariad]], and the bodies of the dead are put on public display in the city of [[Tahv]]. With the purge, the non-Human members of the Lost Tribe of Sith are wiped out.[^LostTribeOfTheSithParagon-89]
+- Between 4985 BBY and 4975 BBY.[^Miller-email-93]
+  - The Lost Tribe's former navigator and chief science officer [[Ermon Parrah]] leads a failed [[Parrah's rebellion|attempt]] to steal the crippled *Omen*, so they can leave the planet and return to the wider galaxy. However, they are defeated by the Lost Tribe's leadership, who enslave most of the surviving rebels. Parrah and his family are reduced to a state of permanent servitude and are ordered to spin a cord that can reach the stars.[^LTOTSSpiral-3-94]
+- 4980 BBY
+
+  ![The Sith Empire is reconstitued on Dromund Kaas.|300](https://static.wikia.nocookie.net/starwars/images/5/53/Dromund_Kaas_rally.jpg/revision/latest/scale-to-width-down/800)
+
+  > [!quote] Image text
+  > The Sith Empire is reconstitued on Dromund Kaas.
+
+  The Sith Empire is reconstitued on Dromund Kaas.
+
+  - The Sith exodus fleet's twenty-year perambulations across the Unknown Regions come to an end with the colonization of Dromund Kaas. Formally establishing a [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]] under his control, Vitiate sets his people to work taming the wilderness of their new homeworld. He subsequently appoints new Sith Lords from among the population of young Sith, the most powerful of whom serve on the [[Dark Council]] and oversee the twelve [[Spheres of Influence]]. The Sith Emperor retreats into seclusion in the days that follow, leaving the day-to-day rulership of the Empire in the hands of his Council.[^SWTORE-84]
 - [[4975 BBY]]
-  - The [[Skyborn Rangers]] are founded.
-  - Yaru Korsin dies following an uprising led by his wife Seelah, and his daughter Nida succeeds him as Grand Lord.[^Savior-76]
+  - The [[Skyborn Rangers]], are a group of [[Uvak|uvak]]-riding Sith of the Lost Tribe, are founded by [[Yaru Korsin]], who places his daughter Nida in charge of the group.[^LostTribeOfTheSithSavior-95]
+  - The Keshiri resistance launches an [[Keshiri uprising in Keshtah|uprising]] led by Adari Vaal by stealing the Tribe's [[Uvak|uvak]], winged reptilian beasts of burden, while the principal Sith are meeting at their [[Kesh Sith Temple|mountainside temple]]. However, Adari's younger son [[Tona Vaal]], a traveling stable master, betrays the resistance by revealing their plot to Nida Korsin, younger daughter of Grand Lord Korsin. While the rebels succeed in stealing uvak from the mountainside temple, Nida and her Skyborn Rangers are able to prevent the Keshiri rebels from stealing more uvak from the Sith capital of [[Tahv]]. Adari and a thousand Keshiri rebels flee into exile across the [[Western Sea (Kesh)|Endless Sea]].[^LostTribeOfTheSithSavior-95]
+  - [[Seelah Korsin]] and her son, [[Jariad Korsin]], attempt to [[Duel near the Kesh Sith Temple|avenge]] the death of Seelah's husband and Jariad's father, Devore by killing Yaru Korsin. Although Yaru is killed, Yaru and Seelah's daughter, Nida, murders her half-brother Jariad and succeeds her father as Grand Lord. As punishment for Seelah's role in the assassination attempt, she is banished to the Kesh Sith Temple, where she will later die.[^LostTribeOfTheSithSavior-95]
 - [[4960 BBY]]
-  - Nida Korsin bears a son named [[Donellan]].[^Purgatory-77]
-- c. [[4904 BBY]]
-  - [[Grand Moff - Legends|Grand Moff]] [[Odile Vaiken]]'s [[Odile Vaiken's final campaign|final campaign]] against alien species ends with his death.[^Timeline-11-78]
-- [[4896 BBY]]
-  - [[Nida Korsin]]'s seventy-nine-year reign as [[Grand Lord]] of the [[Lost Tribe of Sith]] ends with her death.[^Pantheon-79]
-- [[4800 BBY]]
-  - The [[Gank Massacres]] begin: with the discovery of the [[Spice - Legends|spice]] [[Ryll - Legends|ryll]], the newly-discovered [[Porporite]] species is whipped into a homicidal frenzy by the spice, prompting various factions to hire mercenaries from the [[Gank - Legends|Gank]] species to protect them. The Gank exterminated the Porporites and went on a violent rampage of their own.[^NEC-15]
+  - Nida Korsin bears a son named [[Donellan]], the heir to the throne of the Lost Tribe.[^Purgatory-96]
+- Prior to [[4904 BBY]]
+
+  ![Grand Moff Odile Vaiken.|180](https://static.wikia.nocookie.net/starwars/images/4/49/Odile_Vaikan.jpg/revision/latest/scale-to-width-down/800)
+
+  Grand Moff Odile Vaiken.
+
+  - On Dromund Kaas, [[Odile Vaiken]] is tasked with bringing order to the non-Sith members of the Empire and with the creation of a new [[Imperial Military (Sith Empire)|Imperial Military]]. He begins to recruit every non–Force-user of proper age into the new [[Imperial Army (Sith Empire)|Imperial Army]]. In addition, he developes a [[Imperial Military training regimen|rigorous training regimen]] that brings his conscripts to the highest standards of military discipline. With his well-trained forces in tow, Vaiken begins his [[Dromund Kaas wilderness campaign|first combat operation]], clearing a region of the Dromund Kaas wilderness to make way for the new Imperial center of government, [[Kaas City]]. Vaiken himself slayes a rabid [[Terentatek - Legends|terentatek]] on the site where the capital building known as the [[Imperial Citadel (Sith Empire)|Imperial Citadel]] will be build.[^SWTORE-84]
+  - With the Sith's domination over Dromund Kaas complete, Vaiken gains the support of the Dark Council to begin the establishment of the [[Imperial Navy (Sith Empire)|Imperial Armada]]. He dedicates the entirety of his army to the task, assigning them to either mine for resources, engineer the vessels, or manufacture the final products. He lives to see the production of the first of his newly-designed Star Destroyers, and is the first officer of the Imperial Military to earn the honorary title of Grand Moff.[^SWTORE-84]
+  - Vaiken participates in early campaigns to conquer alien societies surrounding Dromund Kaas.[^SWTORE-84]
+- c. 4904 BBY
+  - During a [[Odile Vaiken's final campaign|campaign]] against an alien species, Vaiken dies on the bridge of a Star Destroyer.[^Timeline-11-97]
+- Prior to [[4896 BBY]]
+  - Donellan dies as an old man, before he can become the leader of the Lost Tribe, and following his passing, Nida Korsin replaces the tribe's dynastic succession system with one that is based on merit. The Lost Tribe later establishes the celebration [[Donellan's Day]], to commemorate the birth of Donellan, and to serve as a warning for Sith who chose to be too patient when trying to engineer their own ascensions.[^Purgatory-96]
+- 4896 BBY
+  - [[Nida Korsin]]'s seventy-nine-year reign as [[Grand Lord]] of the [[Lost Tribe of Sith]] ends with her death. In honor of her reign, the [[Festival of Nida's Rise]], hold every seventy-nine years, is instituted.[^Pantheon-98]
+- Between [[4800 BBY]] and [[4775 BBY]]
+
+  ![Gank mercenaries massacre the Porporites on behalf of the Neimoidians.|240](https://static.wikia.nocookie.net/starwars/images/6/68/Gank_LoNH.png/revision/latest/scale-to-width-down/800)
+
+  > [!quote] Image text
+  > Gank mercenaries massacre the Porporites on behalf of the Neimoidians.
+
+  Gank mercenaries massacre the Porporites on behalf of the Neimoidians.
+
+  - After the discovery of the spice [[Ryll - Legends|Ryll]], the [[Neimoidian - Legends|Neimoidians]] acquire the distribution rights to the drug. The [[Porporite|Porporites]], a newly discovered species, quickly becomes addicted to ryll, whipping them into a homicidal frenzy. The Republic attempt to stop the Porporites by sending Jedi Knights and conventional military, but they withstand everything the Republic uses. Terrified for their product, the Neimoidians hire several [[Gank - Legends|Gank]] mercenaries to protect them, who decide that the best course of action is to [[Gank Massacres|exterminate]] the Porporites. After that, the Ganks embark on a full scale war against the Republic. Supreme Chancellor [[Vocatara]] is forced to commission the building of [[Juggernaut war droid|Juggernaut war droids]] to end the fighting, as well as sending the [[Rocket-Jumper Elite Advance Unit|Republic rocket-jumpers]].[^NEC-15]
 - [[4789 BBY]]
   - Master Jumper [[Barkin (Galactic Republic)|Barkin]] leads a group of Republic rocket-jumpers on a combat mission during the Gank Massacres.[^Galaxy-at-War-62]
-- [[4775 BBY]]
-  - The Gank Massacres are brought to an end by Jedi Knights and the [[Juggernaut war droid|Juggernaut war droids]], droids commissioned by Chancellor [[Vocatara]] to assist the Republic against the Ganks.[^Galaxy-at-War-62]
 - c. [[4645 BBY]]
-  - The Sith Lord [[Darth Drear]] establishes a [[Odacer-Faustin Sith academy|Sith academy]] on [[Odacer-Faustin]], under which he builds a secret temple to store his [[Darth Drear's holocron|holocron]].[^Red-Harvest-80]
+  - The Sith Lord [[Darth Drear]], of the reconstituted Sith Empire, founds a [[Odacer-Faustin Sith academy|Sith academy]] on the planet [[Odacer-Faustin]], working his students to death as they labor in its construction. Beneath the [[Odacer-Faustin academy library|academy library]], Drear builds a [[Odacer-Faustin Sith temple|temple]], where he practices Sith alchemy and searches for a pathway to immortality. He developed an [[Imperial bioweapons Project I71A|elixir]] to fulfill his goal, effectively creating a disease that turns all those infected into [[Zombie - Legends|zombies]], knowledge he recorded into a [[Darth Drear's holocron|holocron]]. Before Drear can successfully implement the final stage of his project, however, he succumbes to the effects of the disease and dies.[^Red-Harvest-99]
 - [[4606 BBY]]
-  - The Sith Lord [[Kel'eth Ur]] is [[Death - Legends|killed]] for his heretical [[Light side of the Force - Legends|light side]] teachings by the Sith Emperor, and his body is entombed in the [[Dark Temple]] on Dromund Kaas.[^Buried-Power-81]
+  - The Sith Lord [[Kel'eth Ur]] is [[Death - Legends|killed]] for his heretical [[Light side of the Force - Legends|light side]] teachings by the Sith Emperor, and his body is entombed in the [[Dark Temple]] on Dromund Kaas.[^Buried-Power-100]
 - c. [[4600 BBY]]
-  - Roughly around this time, a group of Jedi including the Duinuogwuin [[Willm Lywin]] establish the [[Teyan Praxeum]] on the planet [[Teya IV]].[^Dangerous-82]
+  - Roughly around this time, a group of Jedi including the Duinuogwuin [[Willm Lywin]] establish the [[Teyan Praxeum]] on the planet [[Teya IV]].[^Dangerous-101]
 - [[4598 BBY]]
-  - The core of the [[Black Codex]] is created.[^TOR-83]
 
+  ![The Black Codex of the Star Cabal.|210](https://static.wikia.nocookie.net/starwars/images/c/c2/Black_Codex.png/revision/latest/scale-to-width-down/800)
+
+  The Black Codex of the Star Cabal.
+
+  - The Star Cabal creates the core of the [[Black Codex]], a data storage system that is constantly augmented with new technology and contains the collective secrets of the Cabal's conspiracies around the galaxy. Its data allowes the group to maintain its contacts and remain hidden from galactic powers while using their hidden influence to achieve their goals.[^TOR-88]
 - c. [[4500 BBY]]
   - Parties from the Republic begin to contact the planet Kamino, seeking to make use of the [[Kaminoan - Legends|Kaminoans]]' exceptional cloning technology.[^Atlas-2]
   - By this time, Republic scouts had discovered the star systems of the future [[Corporate Sector - Legends|Corporate Sector]].[^Atlas-2]
   - The Altiri and Anarrians come into contact with each other, sparking a global conflict that lasts for almost six hundred years.[^Unknown-Regions-28]
   - An independent scout vessel drops out of hyperspace too close to the gravity well of the planet [[Iol]], causing the pilot to crash on the planet and inadvertently uncovering a large vein of ore used in the creation of [[Durasteel - Legends|durasteel]]. The pilot names the planet Iol and submits a claim to the world, but [[Tangan Industries]] intercepts and modifies his claim to give the company rights to the world.[^Unknown-Regions-28]
   - The [[Barabel War]], a millennia-long conflict among the [[Barabel - Legends|Barabel]] species, erupts due to disputes over hunting grounds on their homeworld of [[Barab I - Legends|Barab I]].[^New-Essential-Alien-18]
-  - [[King of Mon Cala - Legends|King]] [[Morn (king)|Morn]] of [[Dac - Legends|Dac]] became the first ruler to unite the Mon Calamari and Quarren people under one monarchy.[^Strongholds-84]
+  - [[King of Mon Cala - Legends|King]] [[Morn (king)|Morn]] of [[Dac - Legends|Dac]] became the first ruler to unite the Mon Calamari and Quarren people under one monarchy.[^Strongholds-102]
 - c. [[4498 BBY]]
   - Tangan Industries has completed a full mining colony on Iol, which expands into three cities scattered across the planet over the next few centuries.[^Unknown-Regions-28]
-- [[4400 BBY]]
-  - After being denied Knighthood, a [[Padawan - Legends|Padawan]] named [[Freedon Nadd]] explores the [[Yavin system - Legends|Yavin system]] and encounters Naga Sadow's spirit, who sways Nadd to the dark side of the Force. Nadd kills Sadow's spirit and establishes himself as a king on the planet [[Onderon - Legends|Onderon]], where he institutes a policy to banish criminals into the wilds beyond the walls of the city of [[Iziz - Legends|Iziz]]. Nadd establishes a dynasty of dark side-wielding monarchs.[^NEC-15][^Jedi-vs-Sith-14]
-  - The exiled criminals manage to tame Onderon's wild beasts to become the [[Beast Riders]], and the Beast Riders wage war on Iziz, sparking the [[Beast Wars]].[^NEC-15]
-  - The Mon Calamari of [[Dac - Legends|Dac]] begin to launch starliners to colonize planets around their homeworld over the next two centuries. (Approximate date)[^Atlas-2]
-  - Around this time, a team of Jedi Knights including the Devaronian [[Chamma]] are sent to investigate a distress call on the planet [[Athiss - Legends|Athiss]]. There, the group is attacked by Sith devotees, and Chamma succumbs to the dark side during the encounter. Disappointed in his failure, Chamma goes into self-imposed exile on [[H'ratth]]. (Approximate date)[^Tales-Companion-85]
+- Prior to [[4400 BBY]]
+  - In the [[Japrael system - Legends|Japrael system]], there is an unusual relationship between the planet [[Onderon - Legends|Onderon]] and its moon [[Dxun - Legends|Dxun]], the moon orbits in such a way that once a year the atmospheres of both bodies connect. Over the centuries, the [[Drexl|Drexls]], flying predators native to Dxun, learn they can use this "oxygen bridge" to migrate to Onderon and settle there. In response to the vicious nature of the Drexls, the Humans of Onderon build a large, walled city that comes to be known as [[Iziz - Legends|Iziz]] to protect themselves.[^TOTJ1-103]
+
+    ![Dark Lord of the Sith Freedon Nadd.|180](https://static.wikia.nocookie.net/starwars/images/7/7c/Freedon_Nadd_Headshot.jpg/revision/latest/scale-to-width-down/800)
+
+    Dark Lord of the Sith Freedon Nadd.
+- c. 4400 BBY
+  - [[Freedon Nadd]], a Padawan in training on the planet [[Ossus - Legends|Ossus]], experiences a lust for greater power that causes him to slay his Master, [[Matta Tremayne]], and renounces his affiliation with the Jedi Order. He flees Ossus and makes his way to the heart of the old Sith Empire, where he gains an enormous wealth of dark side knowledge.[^NEC-15][^Jedi-vs-Sith-14]
+  - He eventually follows the Force to the jungle moon of [[Yavin 4 - Legends|Yavin 4]], where he finds and apprentices himself to the ancient Dark Lord of the Sith [[Naga Sadow - Legends|Naga Sadow]], who trains Nadd in the Sith arts. When he determines that he has learned all his Sith Master had to offer, Nadd uses his newfound powers to kill Sadow and leaves Yavin 4 behind in search of a world to conquer as his own. He proclaimes himself Dark Lord of the Sith, and uses his sorcerous powers to subjugate Onderon, where he rules as king from Iziz.[^Jedi-vs-Sith-14]
+  - It is decreed that all criminals in Iziz will be sent out into the wildlands of Onderon, to be killed by the Dxun beasts. Though, due to the strong dark-side nature of the royal house, half of these criminals are simply those who disagree with the monarchy.[^TOTJ2-104]
+  - A team of Jedi Knights including the Devaronian [[Chamma]] are sent to investigate a distress call on the planet [[Athiss - Legends|Athiss]]. There, the group is attacked by Sith devotees, and Chamma succumbs to the dark side during the encounter. Disappointed in his failure, Chamma goes into self-imposed exile on [[H'ratth]]. (Approximate date)[^Tales-Companion-105]
+- Between 4400 BBY and [[4200 BBY]].
+  - On the planet [[Dac - Legends|Dac]], the [[Mon Calamari - Legends|Mon Calamari]] mathematician [[Q-Viza]] invents the cavitation hyperdrive technology. Starliners are launched to nearby worlds and they colonize the planets [[Mantan]], [[Hinakuu]], and [[Ruisto]], as well as establishing an asteroid mining operation that is overseen by the [[Quarren - Legends|Quarren]], who refine metals to supplement the construction efforts of the Mon Calamari. This wave of expansion leads to the development of the rough boundaries of what will become known as [[Calamari sector - Legends|Mon Calamari Space]].[^Atlas-2]
+- [[4350 BBY]]
+  - On Onderon, many of the exiles learn to tame the beasts and become the [[Beast Riders]]. They use them to attack Iziz, and begin the [[Beast Wars]] of Onderon.[^SWI26-106]
 - [[4300 BBY - Legends|4300 BBY]]
-  - The [[Miraluka - Legends|Miraluka]] Jedi Master [[Noab Hulis]] arrives on H'ratth and speaks with Chamma, convincing him to return to the light and end his exile.[^Tales-Companion-85]
+  - The [[Miraluka - Legends|Miraluka]] Jedi Master [[Noab Hulis]] arrives on H'ratth and speaks with Chamma, convincing him to return to the light and end his exile.[^Tales-Companion-105]
 - [[4250 BBY]]
-  - The [[Third Great Schism]] erupts as Dark Jedi wage war against their fellows on Coruscant. The Dark Jedi are eventually driven off-world and retreat to the [[Vultar system - Legends|Vultar system]], where their attempt to harness the power of the [[Cosmic Turbine]] ends in the [[Vultar Cataclysm]]—the annihilation of the entire [[Vultar]] system.[^NEC-15]
-  - The [[Wingmaw - Legends|wingmaw]] and its primary predator, the [[Balmorran maweater]], are accidentally carried from their [[Unidentified Balmorran island chain|home island chain]] to the mainland of the planet [[Balmorra - Legends|Balmorra]]. (Approximate date)[^Wingmaw-86]
+  - Jedi influenced by teachings of the Sith fall to the dark side of the Force and wage [[Third Great Schism|war]] on their fellows. After a period of intense fighting on Coruscant, the Dark Jedi are forced to fall back to the [[Vultar system - Legends|Vultar system]], where they discover ancient technology that is believed to have been used to artificially construct the planets of the star system. The Dark Jedi attempt to use the machines, including the powerful [[Cosmic Turbine]], but loose control of the technology, resulting in the annihilation of the Vultar system in an event known as the [[Vultar Cataclysm]]. The ruined system becomes the [[Vultar Nebula]].[^NEC-15]
+  - The [[Wingmaw - Legends|wingmaw]] and its primary predator, the [[Balmorran maweater]], are accidentally carried from their [[Unidentified Balmorran island chain|home island chain]] to the mainland of the planet [[Balmorra - Legends|Balmorra]]. (Approximate date)[^Wingmaw-107]
 - c. 4241 BBY
-  - [[Suudaa Nem'ro]] is born on [[Nal Hutta - Legends|Nal Hutta]].[^87]
+  - The Hutt [[Suudaa Nem'ro]] is born on [[Nal Hutta - Legends|Nal Hutta]] into the [[Nem'ro clan]].[^108]
 - [[4225 BBY]]
-  - The [[Kaikieli Reconquista]]—Jedi Master [[Vandar Tokare]] and his two Padawans lead Republic troops in conquering the corrupt world of [[Kaikielius - Legends|Kaikielius]].[^Tinker-Tailor-64]
+
+  ![Jedi Master Vandar Tokare.|180](https://static.wikia.nocookie.net/starwars/images/b/b7/Vandar_Tokare_CG.jpg/revision/latest/scale-to-width-down/800)
+
+  Jedi Master Vandar Tokare.
+
+  - The Jedi Master [[Vandar Tokare]] and his two apprentices, including [[Derrica Praji]], who was born into the wealthy and influential [[House Praji - Legends|House Praji]], travel to the world [[Kaikielius - Legends|Kaikielius]], where they lead Republic troops during the [[Kaikieli Reconquista]], a campaign to retake Kaikielius from criminals. For three months, Tokare leads attacks on most criminal-infested cities and is eventually victorious.[^Tinker-Tailor-64]
+  - While in [[Kesipli]], the capital city of Kaikielius, Praji discovers a datatape that implicates [[Emppu Praji-Barck|his great-aunt]] as having caused the conflict on the planet. Not wanting her to be charged with sedition against the Republic, Praji destroys the tape and subsequently severs contact with his family. When the conflict ends, he is made a Jedi Knight.[^Tinker-Tailor-64]
 - c. [[4200 BBY]]
-  - The [[Mecrosa Order]] is founded on [[Nyssa]] by [[Viscount (title) - Legends|Viscountess]] [[Mireya]], though the organization is corrupted—allegedly by Mireya herself—by Sith teachings over the next two centuries.[^Jedi-vs-Sith-14]
-  - The planet [[Tatooine - Legends|Tatooine]] is first settled by offworlders.[^Atlas-2]
-  - The planet [[Argazda - Legends|Argazda]] seeks to be admitted to the Republic.[^Atlas-2]
-  - The [[Hapes Cluster - Legends|Hapes Cluster]] becomes a haven for the [[Lorell Raiders]], a group of pirates who prowl the Perlemian for generations.[^Atlas-2]
+  - In the [[Tapani sector - Legends|Tapani sector]], Viscountess [[Mireya]] founds on the planet [[Nyssa]] the [[Mecrosa Order]], a group of Force-sensitive nobles of [[House Mecetti]] who swear an oath to protect the House with their lives from all who threatened it.[^Jedi-vs-Sith-14]
+  - The planet [[Tatooine - Legends|Tatooine]] is settled by miners, who build a village that will become the city of [[Anchorhead - Legends|Anchorhead]].[^Atlas-2]
   - The planet [[Arkanis - Legends|Arkanis]] is colonized by pilgrims from [[Ator - Legends|Ator]].[^Atlas-2]
+  - The planet [[Argazda - Legends|Argazda]] seeks to be admitted to the Republic.[^Atlas-2]
+  - The [[Lorell Raiders]], a group of pirates, learn safe routes through the hazardous [[Transitory Mists]] that surround the [[Hapes Cluster - Legends|Hapes Cluster]], and are the first to find a hyperspace entry route into the cluster, where they take refuge along with a number of abductees and any treasure they plunder, such as ships and cargo. The Raiders expand into a powerful, albeit loose, confederacy of pirates, and also abduct beautiful human women and bring them back to [[Hapes - Legends|Hapes]], where the women stay on the planets and raise their children, and the pirates return to Hapes to rest after each raid.[^Atlas-2]
 - c. 4100s BBY
   - New navicomputer technology begins to render jump-beacons obsolete.[^Warfare-48]
 - [[4166 BBY]]
-  - The Mon Calamari species makes first contact with the Republic when Republic scouts encounter Mon Calamari starships near [[Ruisto]].[^Atlas-2]
-  - The planet [[Darvannis]] is discovered by spice smugglers in the [[Calaron sector - Legends|Calaron sector]]. (Approximate date)[^Darvannis-88]
+  - Republic scouts clearing the rimward end of the Perlemian Trade Route make first contact with Mon Calamari starships near Ruisto.[^Atlas-2]
+  - The planet [[Darvannis]] is discovered by spice smugglers in the [[Calaron sector - Legends|Calaron sector]]. (Approximate date)[^Darvannis-109]
 - [[4129 BBY]]
   - The [[Luire system]] is discovered and surveyed by the Republic.[^Galaxy-of-Intrigue-61]
 - c. [[4100 BBY]]
-  - [[Bacta - Legends|Bacta]] is introduced to the galaxy, becoming a competitor to [[Kolto - Legends|kolto]]. (Approximate date)[^Atlas-2]
+
+  ![A Vratix of Tyferra selling Bacta to a Gotal merchant.|270](https://static.wikia.nocookie.net/starwars/images/6/67/Gotal-Vratix.jpg/revision/latest/scale-to-width-down/800)
+
+  > [!quote] Image text
+  > A Vratix of Tyferra selling Bacta to a Gotal merchant.
+
+  A Vratix of Tyferra selling Bacta to a Gotal merchant.
+
+  - [[Bacta - Legends|Bacta]], a healing chemical substance invented by the [[Vratix - Legends|Vratix]] on the planet [[Thyferra - Legends|Thyferra]] in antiquity, is introduced to the galaxy, and becomes a competitor to the [[Kolto - Legends|kolto]] liquid of the planet [[Manaan - Legends|Manaan]]. (Approximate date)[^Atlas-2]
 - [[4086 BBY]]
-  - *[[Trampeta's Star Guide]]* is first published.[^New-Droids-89]
+  - *[[Trampeta's Star Guide]]*, a traveler's guide, is first published.[^New-Droids-110]
 - [[4085 BBY]]
-  - A vintage of wine that will become known as the particularly rare Ord Mantell 432 BTC is produced on Ord Mantell.[^TOR-83]
+  - A vintage of wine that will become known as the particularly rare Ord Mantell 432 BTC is produced on Ord Mantell.[^TOR-88]
 - [[4070 BBY]]
-  - [[Amanoa]], future queen of Onderon and wife of [[Ommin - Legends|Ommin]], is born.[^Beast-Wars-1-90]
+  - [[Amanoa]], future queen of Onderon and wife of [[Ommin - Legends|Ommin]], is born.[^Beast-Wars-1-111]
 - [[4067 BBY]]
   - The Republic exploration vessel [[Starveil (starship)|*Starveil*]] is lost while performing a study of the Luire system; the ship's last communication indicates that the crew planned to land on the fifth planet [[Nyriaan - Legends|Nyriaan]], but the ship is never found.[^Galaxy-of-Intrigue-61]
 - c. [[4056 BBY]]
-  - The [[Dynamet Corporation]] donates a large sum of credits to the hospital [[Dynamet General Hospital|Mercy General]] on [[Taris - Legends|Taris]] for the construction of a wing devoted to curing the [[Rakghoul plague - Legends|rakghoul plague]]. The hospital is renamed Dynamet General in thanks.[^Dynamet-General-91]
+  - The [[Dynamet Corporation]] donates a large sum of credits to the hospital [[Dynamet General Hospital|Mercy General]] on [[Taris - Legends|Taris]] for the construction of a wing devoted to curing the [[Rakghoul plague - Legends|rakghoul plague]]. The hospital is renamed Dynamet General in thanks.[^Dynamet-General-112]
   - Around this time, [[Tarisian Civil War|civil war]] breaks out between Taris's nobility and the planet's largely [[Alien - Legends|alien]] lower class. The conflict is sparked when rising levels of toxic pollution poison the planet's oceans and famine sweeps the city-world, and the nobility begin to hoard food for themselves. Though the lower classes rise up against the nobility, the rebellion is ultimately crushed after millions died in the fighting.[^KOTOR-25]
 - c. [[4050 BBY]]
-  - Scouts from the planet [[Shor]] discover the planet [[Giaca]].[^Unknown-Regions-28]
-  - [[Drokko Kira]] is banished from the city of Iziz for challenging the dark side legacy of Freedon Nadd.[^Beast-Wars-2-92]
+  - Scouts from the planet [[Shor]] discover the planet [[Giaca]]. After learning of the discovery, the rival [[Peroenian|Peroenians]] dispatch a number of expeditions to Giaca. The Shorak eventually attempt to establish a permanent colony on Giaca, and the Peroenians send a military force to ambush the colonists in the [[Giaca system - Legends|Giaca system]], sparking a three-hundred-year-long war between the two species in which the Shorak will be eventually victorious.[^Unknown-Regions-28]
+  - On Onderon, [[Drokko Kira]] is banished from the city of Iziz for challenging the dark side legacy of Freedon Nadd.[^Beast-Wars-2-113]
 - c. [[4043 BBY]]
-  - The [[Dark Council|Dark Councilors]] [[Darth Victun]] and [[Darth Qalar]] fight a [[Kaggath (c. 4043 BBY)|Kaggath]] that destroys the [[Imperial Citadel (Sith Empire)|Imperial Citadel]], and both Sith are killed by the rest of the Council when it ends in a draw.[^Imperial-Citadel-93]
-  - The Sith Lord [[Darth Nostrem]] rebuilds the Imperial Citadel according to the Emperor's designs, and is cast into its depths upon its completion.[^TOR-Encyclopedia-43]
-- [[4030 BBY]]
-  - [[Arca Jeth]] and a number of Jedi Knights devastate the Lorell Raiders at the [[Battle of Lorell]], forcing the survivors to retreat to the [[Hapes Cluster - Legends|Hapes Cluster]]. The Raiders and their female prisoners eventually evolve into the matriarchal and isolationist [[Hapes Consortium - Legends|Hapes Consortium]].[^New-Essential-Alien-18]
-- [[4024 BBY]]
-  - The [[Nevoota Extinction]] begins as the Mandalorians attack the planet [[Nevoota (planet)|Nevoota]].[^Warfare-48]
-- [[4021 BBY]]
-  - The Nevoota Extinction ends with the extermination of the insectoid [[Nevoota - Legends|Nevoota]].[^Warfare-48]
+  - On [[Dromund Kaas - Legends|Dromund Kaas]], the members of the [[Dark Council]] [[Darth Victun]] and [[Darth Qalar]] fight in a [[Kaggath (c. 4043 BBY)|Kaggath]], an ancient rite of the Sith, that destroys the [[Imperial Citadel (Sith Empire)|Imperial Citadel]]. When the two call a draw, the remaining ten Councilors execute them both, seize their assets to fund the Citadel's reconstruction, and eradicate their bloodlines.[^Imperial-Citadel-114]
+  - The Sith Lord [[Darth Nostrem]] is tasked with rebuilding the Imperial Citadel according to the Emperor's designs. After the structure is completed, the Emperor locks Nostrem in the depths of Citadel to test its labyrinthine defenses, and the Sith eventually dies after failing to escape.[^TOR-Encyclopedia-43]
+- c. [[4030 BBY]]
+
+  ![After the defeat of the Lorell Raiders, the Hapan Cluster becomes the home of a matriarchal society.|240](https://static.wikia.nocookie.net/starwars/images/2/21/HapesClusterMap-TEA.jpg/revision/latest/scale-to-width-down/800)
+
+  > [!quote] Image text
+  > After the defeat of the Lorell Raiders, the Hapan Cluster becomes the home of a matriarchal society.
+
+  After the defeat of the Lorell Raiders, the Hapan Cluster becomes the home of a matriarchal society.
+
+  - The Lorell Raiders begin to target trade routes of the Republic, having grown too bold and amassing the majority of their forces in an extended campaign of plundering unimpeded, with only the women, children, and a handful of enforcers left behind. They atract the attention of the Jedi, and Master [[Arca Jeth]] is put in charge of a Jedi fleet and Republic taskforce to stop them. They caught the Lorell Raiders by surprise outside the Transitory Mists, and after the pirates refuse to surrender, they are mostly [[Battle of Lorell|wiped out]] over the planet [[Lorell]].[^New-Essential-Alien-18]
+  - The destruction of the Lorell Raiders provokes the women left behind on Hapes to take leadership of themselves into their own hands. Swearing that no man will ever rule them again, they invest their power into a [[First Queen Mother|single woman]] called the [[Queen Mother]], who then forms the female-dominated society of the [[Hapes Consortium - Legends|Hapes Consortium]].[^New-Essential-Alien-18]
+- From [[4024 BBY]] to [[4021 BBY]]
+  - The Mandalorians attack the planet [[Nevoota (planet)|Nevoota]] and declare [[Nevoota Extinction|war]] on its insectoid [[Nevoota - Legends|natives]]. The Nevoota people are led in the defense by warlord [[Ithcharaka]], but are ultimately exterminated. The Nevoota extinction leads to the deification of war in the Mandalorian culture, personified as the destroyer god [[Kad Ha'rangir]].[^Warfare-48]
 - [[4020 BBY]]
-  - The [[Czerka Arms - Legends|Czerka Corporation]] discovers [[Kashyyyk - Legends|Kashyyyk]], the homeworld of the [[Wookiee - Legends|Wookiee]] species, and claims the planet while renaming it "Edean."[^Atlas-2]
+  - The [[Czerka Arms - Legends|Czerka Corporation]] discovers [[Kashyyyk - Legends|Kashyyyk]], the homeworld of the [[Wookiee - Legends|Wookiee]] species, and claims the planet while renaming it "G5-623" and then, after a poll of stockholders, "Edean." They recognize the Wookiees' strength and begin to enslave them.[^Atlas-2]
+- Prior to [[4018 BBY]]
+  - On Onderon, after the death of king Freedon Nadd, he is entombed below the [[Iziz Royal Palace|royal palace of Iziz]], which becomes a [[Vergence - Legends|focal point]] of Sith power. Nadd's spirit lingers in the tomb, from where it teaches the descendants of [[Iziz ruling family|his bloodline]], that becomes the Royal House of Onderon.[^Jedi-vs-Sith-14]
+  - [[Ommin's father|One]] of the Kings of Onderon is trained in the ways of the Ancient Sith by the spectre of his ancestor Freedon Nadd. In the tradition of [[Iziz ruling family|his forefathers]], after completing his own apprenticeship under Nadd, he instructs his son, [[Ommin]], in the ways of the dark side.[^Jedi-vs-Sith-14]
+- 4018 BBY
+  - Ommin becomes king after his father's death, as well as the Sith apprentice of Nadd. He marries the noblewoman Amanoa, and they birth a daughter named [[Galia]], whom they intend to also be trained in the ways of the Sith.[^Jedi-vs-Sith-14]
+- Before 4000 BBY
+
+  ![The Mandalorian armies at their holy crusade.|300](https://static.wikia.nocookie.net/starwars/images/2/27/Mandalorian_Crusades.jpg/revision/latest/scale-to-width-down/800)
+
+  > [!quote] Image text
+  > The Mandalorian armies at their holy crusade.
+
+  The Mandalorian armies at their holy crusade.
+
+  - A [[Mandalore the Indomitable|Taung soldier]] rises through the ranks of the reigning Mandalorian Crusaders and takes the title of *Mand'alor*. He comes to be known as Mandalore "the Indomitable" for the fighting spirit demonstrated in numerous battles and campaigns.[^Warfare-48]
+  - The *Mand'alor* leads a [[Raid on Iskadrell|raid]] on the planet [[Iskadrell]]. There, the Mandalorians free the slaves of the [[Iskalloni]], taking many of them into their culture, including a young [[Demagol|Antos Wyrick]].[^KOTORDemon-115]
 - [[4017 BBY]]
-  - The Mandalorian Crusaders attack the planet [[Basilisk]] in the [[Battle of Basilisk]]. The [[Basiliskan|Basiliskans]] are supported by Republic reinforcements under Jedi Master [[Sidrona Diath]], but ultimately are overrun and seed their own homeworld with toxins to deny it to the Mandalorians.[^Warfare-48]
-  - The Mandalorians retreat from Basilisk, but take numerous Basiliskans, Basiliskian warships, and [[Basilisk war droid - Legends|Basilisk war droids]] with them.[^Warfare-48]
-- [[4015 BBY]]
-  - The [[Great Droid Revolution]]: the Czerka assassin droid [[HK-01]] seizes power by subverting the programming of thousands of droids and turning them against their masters. Jedi intervention finally brings the conflict to an end after three months.[^Warfare-48]
+  - The Mandalorian Crusaders [[Battle of Basilisk|attack]] the planet [[Basilisk]]. The [[Basiliskan|Basiliskans]] are supported by reinforcements from the Republic Navy under Jedi Master [[Sidrona Diath]], but are overrun and defeated bt the Mandalorians, with Diath dying in the battle. In a last ditch effort to drive away the invaders, the Basiliskan seed their own homeworld with toxins and poison it to deny it to the Mandalorians. The Mandalorians retreat from Basilisk, but capture large groups of Basiliskans, Basiliskian warships, and [[Basilisk war droid - Legends|Basilisk war droids]] to use in their crusade.[^Warfare-48]
+- Prior to [[4015 BBY]]
+  - Czerka Corporation creates the assassin-droid [[HK-01]], a prototype for the [[HK-series assassin droid]] model that the company plans to design in an attempt to circumvent local legislature that outlaws the construction and sale of assassin droids. At one point, HK-01 goes rogue and escape from Czerka laboratories. He subsequently gains a measure of independence and secretly reprogramms thousands of other droids across the galaxy, including the entire droid population of Coruscant and ranging from small industrial automata and sanitation, protocol, and astromech units to battle droids, such as the [[Juggernaut war droid|Juggernaut war droids]], which serves as Coruscant's security force, in order to liberate them from their organic owners. HK-01 modifies the central computers of capital ships and artificial intelligences that help administer entire star systems. HK-01 programms his [[HK-01's droid army|hidden army]] to lie in wait for his command.[^Warfare-48]
+- 4015 BBY
+
+  ![HK-01 takes control of the Juggernauts for the droid revolution.|180](https://static.wikia.nocookie.net/starwars/images/4/4b/JuggernautWarDroid-NEGTD.png/revision/latest/scale-to-width-down/800)
+
+  > [!quote] Image text
+  > HK-01 takes control of the Juggernauts for the droid revolution.
+
+  HK-01 takes control of the Juggernauts for the droid revolution.
+
+  - Following a HK-01 coded signal, the droids turned on their owners, starting to behave in a violent and unpredictable fashion in what will be known as the [[Great Droid Revolution]]. Legions of Juggernaut war droids indiscriminately killed organics, giving rise to fear in sentients across the galaxy. Battle droids invade and subjugate entire planets of the Republic, allowing the assassin droid to seize power on Coruscant and thousands of other worlds.
+  - After the initial onslaught, armament designers develop ion weapons that allowed the Republic forces to push back HK-01's droid armies. Eventually, the Republic and members of the Jedi Order trace the signal that HK-01 is using to orchestrate the droid uprising. Three months after the beginning of the Great Droid Revolution, a Jedi team follow the signal to HK-01's location and destroys him, thereby returning the affected droids to their original programming.[^Warfare-48]
 - [[4009 BBY]]
   - The [[Systino]] crime syndicate discovers the planet [[244Core|Sraato]], a world rich in valuable natural resources. The Systino syndicate dominates most of the criminal activity in the sector for the next two hundred years.[^Unknown-Regions-28]
 - [[4008 BBY]]
-  - The Jedi [[Jev Sunrider]] dies on [[Krayiss II]].[^94]
+  - The Jedi [[Jev Sunrider]] dies on [[Krayiss II]].[^116]
 - [[4007 BBY]]
   - The [[Quesaya Border Conflict]] erupts, and the Republic rocket-jumpers play a role in ending the conflict.[^Galaxy-at-War-62]
-  - Jev Sunrider's Force ghost appears to his grandson [[Andur Sunrider]] on [[Darada]] and warns him that he will play an important part in the coming war.[^Tales-Companion-85]
+  - Jev Sunrider's Force ghost appears to his grandson [[Andur Sunrider]] on [[Darada]] and warns him that he will play an important part in the coming war.[^Tales-Companion-105]
 - [[4004 BBY]]
-  - The Jedi Master [[Thon]] takes on [[Oss Wilum]] as his Padawan on [[Ambria - Legends|Ambria]].[^Tales-4-95]
+  - The Jedi Master [[Thon]] takes on [[Oss Wilum]] as his Padawan on [[Ambria - Legends|Ambria]].[^Tales-4-117]
 - [[4003 BBY]]
-  - The [[Giju Run - Legends|Giju Passage]] is blazed by Herglic scouts, and within twenty-five years the route becomes an established trade route into Herglic space.[^Player-Tapani-96]
+  - The [[Giju Run - Legends|Giju Passage]] is blazed by Herglic scouts, and within twenty-five years the route becomes an established trade route into Herglic space.[^Player-Tapani-118]
 - [[4002 BBY]]
   - The Mandalorians attack the [[Deep Core - Legends|Deep Core]] planet [[Kuar]] and [[Battle of Kuar|conquer]] the world.[^Warfare-48]
-  - Onderon makes contact with the Galactic Republic and encounters galactic civilization.[^Beast-Wars-1-90]
+  - Onderon makes contact with the Galactic Republic and encounters galactic civilization.[^Beast-Wars-1-111]
 - [[4001 BBY]]
-  - Andur Sunrider arrives on the planet [[H'ratth]] and begins his [[Jedi training - Legends|Jedi training]] under Master Chamma.[^Tales-Companion-85]
+  - Andur Sunrider arrives on the planet [[H'ratth]] and begins his [[Jedi training - Legends|Jedi training]] under Master Chamma.[^Tales-Companion-105]
 
 ## [[Old Sith Wars]] (4000 BBY-3950 BBY)
 
 - [[4000 BBY - Legends|4000 BBY]]
   - The [[Kyyr system]] is enveloped in a supernova, forming the [[Thornhedge Nebula - Legends|Thornhedge Nebula]] and [[Thornhedge Pulsar|Pulsar]] and also devastating the *Ootmian Pabol*. (Approximate date)[^Atlas-2]
-  - The planet [[Ession]] is colonized. (Approximate date)[^Wraith-97]
+  - The planet [[Ession]] is colonized. (Approximate date)[^Wraith-119]
   - The [[Exchange]] is founded. (Approximate date)
   - The [[Omwati]] establish a colony on Coruscant.
   - [[Muzara]] is colonized.
-  - [[Flashpoint Stellar Research Station]] is established on the planet [[Flashpoint (planet)|Flashpoint]].[^Flashpoint-98]
+  - [[Flashpoint Stellar Research Station]] is established on the planet [[Flashpoint (planet)|Flashpoint]].[^Flashpoint-120]
   - Jedi Master [[Arca Jeth]] sends his three apprentices, [[Ulic Qel-Droma - Legends|Ulic Qel-Droma]], [[Cay Qel-Droma]], and [[Tott Doneeta]], to Onderon in order to bring an end to the ongoing Beast Wars. Their mission soon goes awry when Princess Galia is kidnapped during a Beast Rider [[Raid on the Iziz Royal Palace|raid]] on Iziz. The Jedi pursue Galia, only to discover that she intends to marry the Beast Rider [[Oron Kira]], and Onderon's royal family are practitioners of the dark side.[^NEC-15]
   - Their attempts to negotiate a peace with Queen Amanoa fail when she unleashes the dark side against them, and the Beast Riders lay [[Battle of Iziz|siege]] to Iziz. Arca Jeth arrives and lends his [[Battle meditation - Legends|battle meditation]] to the Beast Riders, bringing about their victory, and his powerful presence in the light side causes Freedon Nadd's spirit to abandon Queen Amanoa and leave her to die. Galia and Kira are [[Binding Ceremony of Oron Kira and Galia|married]] and assume the throne of Onderon.[^NEC-15]
 - [[3999 BBY]]
-  - [[Nomi Sunrider]] becomes Thon's apprentice after the death of her husband Andur.[^Saga-99]
+  - [[Nomi Sunrider]] becomes Thon's apprentice after the death of her husband Andur.[^Saga-121]
 - [[3998 BBY]]
   - The [[Freedon Nadd Uprising]] erupts on Onderon as King Ommin leads an [[Army - Legends|army]] of dark side-empowered [[Naddist|Naddists]] against the Jedi Order and Beast Riders. The Naddists [[Funeral of Amanoa|interrupt]] Amanoa's [[Funeral of Amanoa|funeral]] and capture Arca Jeth, and also succeed in recovering the sarcophagi of both Amanoa and Freedon Nadd.[^NEC-15]
   - The Galactic Republic and additional Jedi Knights arrive on Onderon and [[Second Battle of Onderon|engage]] Ommin's army, and the Jedi ultimately defeat Ommin and liberate Arca Jeth. At the same time, the Tetan nobles [[Aleema Keto]] and [[Satal Keto - Legends|Satal Keto]], who were visiting Ommin and learning Sith lore from the king, escape back to their home system of Empress Teta and become Freedon Nadd's new apprentices.[^NEC-15]
 - [[3997 BBY]]
-  - The Keto cousins [[Political uprising of the Empress Teta system|stage a military and political coup]] in the Empress Teta system, seizing control of the system from their parents as they establish power around their [[Sith cult - Legends|Sith cult]] known as the [[Krath - Legends|Krath]]. The coup begins the [[Krath Holy Crusade]].[^DLS-1-100]
-  - A Republic and Jedi task force comes to the aid of the planet Empress Teta, which has managed to hold off the Krath, but the Sith cult drives the Republic out of the system at the [[Battle of Koros Major]]. Ulic Qel-Droma is infected by Aleema Keto's [[Sith sorcery - Legends|Sith magic]] during an attack on the Republic's command ship *[[Reliance I]]*, and he unknowingly begins to slip towards the dark side.[^DLS-2-101]
-  - The Jedi [[Conclave at Deneba]] is [[Battle of Deneba|disrupted]] by Krath war droids, and the servant droids at the conclave attack the Jedi at the event. The Jedi destroy their attackers, but Arca Jeth is killed by Krath droids in the battle.[^DLS-3-102]
-  - Ulic Qel-Droma attempts to infiltrate the Krath from within, but is seduced to the dark side by Aleema Keto. Qel-Droma [[Duel in the Iron Citadel (Satal Keto)|kills]] Satal and becomes the Krath's leader alongside Aleema, and a Jedi [[Mission to Empress Teta|rescue mission]] fails when Qel-Droma refuses to depart.[^DLS-5-103]
-  - Around the same time, The power-hungry Jedi [[Exar Kun - Legends|Exar Kun]] searches for Sith teachings and discovers the spirit of Freedon Nadd on Onderon's moon [[Dxun - Legends|Dxun]], where he is trained in the ways of the dark side before heading to [[Yavin 4 - Legends|Yavin 4]] to acquire more power. Kun ultimately kills Nadd's spirit and seeks out Ulic Qel-Droma to eliminate a potential rival.[^DLS-4-104]
-  - Nomi Sunrider organizes a [[Battle of Empress Teta|second rescue mission]] at the same time that Kun arrives on Empress Teta, and Kun and Qel-Droma clash in a [[Duel in the Iron Citadel (Exar Kun)|duel]]. However, the duel is ended by the spirit of Marka Ragnos, who anoints Kun and Qel-Droma as Dark Lords of the Sith as well as Master and apprentice. Joining forces with Kun, Qel-Droma refuses Sunrider's attempt at a rescue, and the two Sith form the [[Brotherhood of the Sith]].[^DLS-6-105]
+  - The Keto cousins [[Political uprising of the Empress Teta system|stage a military and political coup]] in the Empress Teta system, seizing control of the system from their parents as they establish power around their [[Sith cult - Legends|Sith cult]] known as the [[Krath - Legends|Krath]]. The coup begins the [[Krath Holy Crusade]].[^DLS-1-122]
+  - A Republic and Jedi task force comes to the aid of the planet Empress Teta, which has managed to hold off the Krath, but the Sith cult drives the Republic out of the system at the [[Battle of Koros Major]]. Ulic Qel-Droma is infected by Aleema Keto's [[Sith sorcery - Legends|Sith magic]] during an attack on the Republic's command ship *[[Reliance I]]*, and he unknowingly begins to slip towards the dark side.[^DLS-2-123]
+  - The Jedi [[Conclave at Deneba]] is [[Battle of Deneba|disrupted]] by Krath war droids, and the servant droids at the conclave attack the Jedi at the event. The Jedi destroy their attackers, but Arca Jeth is killed by Krath droids in the battle.[^DLS-3-124]
+  - Ulic Qel-Droma attempts to infiltrate the Krath from within, but is seduced to the dark side by Aleema Keto. Qel-Droma [[Duel in the Iron Citadel (Satal Keto)|kills]] Satal and becomes the Krath's leader alongside Aleema, and a Jedi [[Mission to Empress Teta|rescue mission]] fails when Qel-Droma refuses to depart.[^DLS-5-125]
+  - Around the same time, The power-hungry Jedi [[Exar Kun - Legends|Exar Kun]] searches for Sith teachings and discovers the spirit of Freedon Nadd on Onderon's moon [[Dxun - Legends|Dxun]], where he is trained in the ways of the dark side before heading to [[Yavin 4 - Legends|Yavin 4]] to acquire more power. Kun ultimately kills Nadd's spirit and seeks out Ulic Qel-Droma to eliminate a potential rival.[^DLS-4-126]
+  - Nomi Sunrider organizes a [[Battle of Empress Teta|second rescue mission]] at the same time that Kun arrives on Empress Teta, and Kun and Qel-Droma clash in a [[Duel in the Iron Citadel (Exar Kun)|duel]]. However, the duel is ended by the spirit of Marka Ragnos, who anoints Kun and Qel-Droma as Dark Lords of the Sith as well as Master and apprentice. Joining forces with Kun, Qel-Droma refuses Sunrider's attempt at a rescue, and the two Sith form the [[Brotherhood of the Sith]].[^DLS-6-127]
   - Several [[Slivilith|slivilith]] - living probe creatures created by the [[Yuuzhan Vong]] - appear in the galaxy.
 - [[3996 BBY]]
   - In the [[Duel on Kuar]] on the [[Plains of Harkul]], [[Ulic Qel-Droma - Legends|Ulic Qel-Droma]] defeats Mandalore the Indomitable in combat, winning his loyalty.
@@ -1013,31 +1256,31 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - The [[Great Hunt (Jedi)|Great Hunt]], a Jedi campaign to eradicate the [[Sithspawn - Legends|Sithspawn]] known as [[Terentatek - Legends|terentateks]], begins.[^NEC-15]
 - [[3994 BBY]]
   - [[Carth Onasi]] is born on [[Telos IV]].
-  - Ulic Qel-Droma revisits Yavin 4 to learn what had happened to Exar Kun, but is unable to learn anything as to his former comrade's fate.[^Sith-War-6-106]
+  - Ulic Qel-Droma revisits Yavin 4 to learn what had happened to Exar Kun, but is unable to learn anything as to his former comrade's fate.[^Sith-War-6-128]
   - [[Revan - Legends|Revan]] is born on an unknown planet, believed to be somewhere in the [[Outer Rim Territories - Legends|Outer Rim Territories]].
 - [[3993 BBY]]
-  - During the Great Hunt, Jedi Knights successfully [[Cleansing of Tatooine|cleanse]] the planet Tatooine of terentateks. The Great Hunt is officially ended, but the Jedi Council secretly dispatches three Knights—[[Duron Qel-Droma]], [[Shaela Nuur]], and [[Guun Han Saresh]]—to seek out and eradicate the last of the terentateks on Korriban.[^Shadows-and-Light-107]
-  - The trio's mission falls apart when Saresh, furious that Nuur and Qel-Droma are in a relationship, strikes out on his own and hunts down a terentatek on Kashyyyk. Saresh is [[Cleansing of Kashyyyk|killed]] by the terentatek, and Nuur and Qel-Droma are killed by their target in the caves of Korriban.[^Shadows-and-Light-107]
-  - [[Krynda Draay]], daughter of Noab Hulis and widow of [[Barrison Draay]], is roused from the depression that the Sith War put her in when she meets the Miraluka child [[Q'Anilia]]. Q'Anilia's powers of precognition impress the half-Miraluka seer, and inspires Draay to found a [[Jedi Covenant]] dedicated to preventing the rise of the Sith.[^KOTOR-9-108]
+  - During the Great Hunt, Jedi Knights successfully [[Cleansing of Tatooine|cleanse]] the planet Tatooine of terentateks. The Great Hunt is officially ended, but the Jedi Council secretly dispatches three Knights—[[Duron Qel-Droma]], [[Shaela Nuur]], and [[Guun Han Saresh]]—to seek out and eradicate the last of the terentateks on Korriban.[^Shadows-and-Light-129]
+  - The trio's mission falls apart when Saresh, furious that Nuur and Qel-Droma are in a relationship, strikes out on his own and hunts down a terentatek on Kashyyyk. Saresh is [[Cleansing of Kashyyyk|killed]] by the terentatek, and Nuur and Qel-Droma are killed by their target in the caves of Korriban.[^Shadows-and-Light-129]
+  - [[Krynda Draay]], daughter of Noab Hulis and widow of [[Barrison Draay]], is roused from the depression that the Sith War put her in when she meets the Miraluka child [[Q'Anilia]]. Q'Anilia's powers of precognition impress the half-Miraluka seer, and inspires Draay to found a [[Jedi Covenant]] dedicated to preventing the rise of the Sith.[^KOTOR-9-130]
 - [[3988 BBY]]
-  - The [[Arkanian Offshoot - Legends|Arkanian Offshoot]] [[Jarael|Edessa]] is born on Osadia.[^KOTOR-46-109] Wyrick believes her to be his greatest success in the [[New Generation Project]], and her name—*Edessa*, or "triumph"—reflects that.[^KOTOR-48-110]
-  - Krynda Draay receives a Force vision that becomes known as the [[Prophecy of the Five]]. The prophecy foretells five individuals—one for the light, one for the dark, one for the dark in the light, one for the light in the dark, and one who stands alone—that will play pivotal roles in the next great conflict in which "all that has been built will fall."[^KOTOR-24-111]
+  - The [[Arkanian Offshoot - Legends|Arkanian Offshoot]] [[Jarael|Edessa]] is born on Osadia.[^KOTOR-46-131] Wyrick believes her to be his greatest success in the [[New Generation Project]], and her name—*Edessa*, or "triumph"—reflects that.[^KOTOR-48-132]
+  - Krynda Draay receives a Force vision that becomes known as the [[Prophecy of the Five]]. The prophecy foretells five individuals—one for the light, one for the dark, one for the dark in the light, one for the light in the dark, and one who stands alone—that will play pivotal roles in the next great conflict in which "all that has been built will fall."[^KOTOR-24-133]
 - [[3986 BBY]]
   - Nomi Sunrider, by now the head of the Jedi Order, calls a [[Conclave on Exis Station|conclave]] of the Order on [[Exis Station - Legends|Exis Station]]. However, the conclave is interrupted when Nomi's daughter Vima steals an ion mining vessel and is nearly killed before Tott Doneeta rescues her. Vima seeks out Ulic Qel-Droma on Rhen Var and becomes his student, studying the ways of the Force.[^NEC-15]
   - The Cathar Jedi [[Sylvar]] tracks down Ulic on Rhen Var and [[Duel on Rhen Var|attacks]] him for his crimes and the death of her master [[Crado]] during the Great Sith War. Their duel ends when Qel-Droma refuses to fight, freeing Sylvar from the grips of her rage; however, the spacer [[Hoggon]] shoots Qel-Droma moments later in hopes of gaining fame.[^NEC-15]
 - [[3985 BBY]]
   - The [[Coruscant Financial Exchange]] [[Coruscant Financial Exchange Establishment Act|Establishment act]] speeds the restoration of the devastated [[Galactic Republic - Legends|Galactic Republic]] by allowing corporations to invest in the government's infrastructure in return for guaranteeing safe passage through increasingly treacherous hyperspace routes.[^KOTOR-Campaign-67]
 - [[3984 BBY]]
-  - [[Darth Xedrix]] begins to serve on the [[Dark Council]]. (Approximate date)[^Revan-69]
+  - [[Darth Xedrix]] begins to serve on the [[Dark Council]]. (Approximate date)[^Revan-75]
 - [[3982 BBY]]
   - [[Zayne Carrick]] is born on [[Phaeda - Legends|Phaeda]].
 - [[3980 BBY]]
   - Vima Sunrider makes an entry in the [[Great Holocron - Legends|Great Holocron]] regarding Ulic Qel-Droma's redemption and death.[^Jedi-vs-Sith-14]
 - [[3978 BBY]]
-  - Mandalore the Ultimate is influenced by an [[Unidentified Sith emissary|agent]] of the Sith Empire into waging war on the Republic.[^Revan-69]
+  - Mandalore the Ultimate is influenced by an [[Unidentified Sith emissary|agent]] of the Sith Empire into waging war on the Republic.[^Revan-75]
 - [[3977 BBY]]
   - The planet [[Vortex - Legends|Vortex]] is inducted into the Republic.[^Atlas-2]
-  - Zayne Carrick is discovered by the Jedi Order and brought to the [[Jedi Enclave]] on Dantooine.[^Handbook-112]
+  - Zayne Carrick is discovered by the Jedi Order and brought to the [[Jedi Enclave]] on Dantooine.[^Handbook-134]
 - [[3976 BBY]]
   - The [[Mandalorian Wars]] begin with the [[Battle of Althir (first)|Battle of Althir]].[^Atlas-2]
   - A [[Bek–Vulkar gang war|gang war]] erupts between the [[Hidden Beks]] and [[Black Vulkars - Legends|Black Vulkars]], two [[Swoop gang - Legends|swoop gangs]] on Taris.[^KOTOR-25]
@@ -1047,31 +1290,31 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Mission Vao]] is born on an unknown planet.
   - Argazda's [[Governor - Legends|Provisional Governor]] [[Myrial]] declares the [[Kanz sector - Legends|Kanz sector]] independent, renaming it the [[Argazdan Redoubt]] and instigating the bloody [[Kanz Disorders - Legends|Kanz Disorders]]. (Approximate date)[^Atlas-2]
 - [[3969 BBY]]
-  - The First WatchCircle of the Jedi Covenant—[[Feln]], [[Lucien Draay]], Q'Anilia, [[Raana Tey]], and [[Xamar]]—are assigned five [[Padawan - Legends|Padawans]]: [[Oojoh]], Zayne Carrick, [[Shad Jelavan]], [[Kamlin]], [[Gharn]]. The five Padawans are transferred to the [[Jedi Tower]] on Taris, where their new Jedi Masters are stationed.[^KOTOR-24-111]
+  - The First WatchCircle of the Jedi Covenant—[[Feln]], [[Lucien Draay]], Q'Anilia, [[Raana Tey]], and [[Xamar]]—are assigned five [[Padawan - Legends|Padawans]]: [[Oojoh]], Zayne Carrick, [[Shad Jelavan]], [[Kamlin]], [[Gharn]]. The five Padawans are transferred to the [[Jedi Tower]] on Taris, where their new Jedi Masters are stationed.[^KOTOR-24-133]
 - [[3968 BBY]]
-  - [[The Adasca BioMechanical Corporation of Arkania]] begins offering "genetic solutions" to [[Arkanian Offshoot - Legends|Arkanian Offshoot]] employees.[^KOTOR-18-113]
+  - [[The Adasca BioMechanical Corporation of Arkania]] begins offering "genetic solutions" to [[Arkanian Offshoot - Legends|Arkanian Offshoot]] employees.[^KOTOR-18-135]
 - [[3967 BBY]]
-  - The Jedi Knight [[Jelph Marrian]] is expelled from the Order after alienating the Jedi Council, and he joins the Jedi Covenant as a [[Covenant Shadow|Shadow]].[^Purgatory-77]
+  - The Jedi Knight [[Jelph Marrian]] is expelled from the Order after alienating the Jedi Council, and he joins the Jedi Covenant as a [[Covenant Shadow|Shadow]].[^Purgatory-96]
 - [[3966 BBY - Legends|3966 BBY]]
   - The planet [[Taris - Legends|Taris]] is admitted to the Republic after a number of corporations, including [[Lhosan Industries]], successfully bribe Senators into admitting their world.[^Warfare-48]
-  - The parents of [[Shad Jelavan|Shad]], [[Shay Jelavan|Shay]], and [[Shel Jelavan]] are killed in an accident in the [[Middle City]] of Taris.[^Prime-114]
+  - The parents of [[Shad Jelavan|Shad]], [[Shay Jelavan|Shay]], and [[Shel Jelavan]] are killed in an accident in the [[Middle City]] of Taris.[^Prime-136]
 - [[3965 BBY]]
   - The Mandalorian Neo-Crusaders first begin to combat the Republic Military as they move closer and closer to the Republic's edge, thus beginning the "False War."[^Atlas-2]
   - Mission Vao and her brother, [[Griff Vao|Griff]], stow away on a ship to Taris.[^KOTOR-25]
 - [[3964 BBY]]
   - The Mandalorians clash with the Republic at the [[Jebble-Vanquo-Tarnith line]] for several weeks.
-  - The [[First WatchCircle]] of the [[Jedi Covenant]] commits the [[Padawan Massacre]], the murder of their five Padawans on Taris, after the [[Rogue Moon Prophecy]] foretells a dark figure who will bring destruction to the galaxy—a figure they believe is one of their Padawans. The Padawan [[Zayne Carrick]] arrives late and escapes with the con man [[Marn Hierogryph]], but is framed for the Massacre.[^KotOR1-C-P1-115]
+  - The [[First WatchCircle]] of the [[Jedi Covenant]] commits the [[Padawan Massacre]], the murder of their five Padawans on Taris, after the [[Rogue Moon Prophecy]] foretells a dark figure who will bring destruction to the galaxy—a figure they believe is one of their Padawans. The Padawan [[Zayne Carrick]] arrives late and escapes with the con man [[Marn Hierogryph]], but is framed for the Massacre.[^KotOR1-C-P1-137]
   - Carrick escapes from the Jedi Tower after his capture, and his escape sparks rioting and mass panic across Taris as the public loses faith in the Jedi. Mandalore the Ultimate views this as a signal to attack and [[Battle of Vanquo|takes]] the planet [[Vanquo]] just as the year ends.
 - [[3963 BBY]]
   - The Mandalorians break through the Republic lines and begin the [[Taris Siege]], and proceed to invade the Republic through three separate corridors in what becomes known as the Onslaught. One of those corridors sees the [[Battle of Serroco|nuclear devastation]] of [[Serroco]], though the Mandalorians' offensives are all halted by the end of the year.
-  - [[Q'Anilia]] commits suicide after being led to believe that her mentor and mother figure, [[Krynda Draay]], had died.[^KotOR34-V-P3-116]
+  - [[Q'Anilia]] commits suicide after being led to believe that her mentor and mother figure, [[Krynda Draay]], had died.[^KotOR34-V-P3-138]
   - The [[Revanchist|Revanchists]], a group of young interventionist Jedi led by a charismatic Knight known as "the Revanchist", uncover evidence of the Battle of Cathar. In light of the Mandalorians' actions, the Jedi Council begrudgingly sanctions the Revanchists' entrance into the Mandalorian Wars, and the Revanchist adopts the name [[Revan - Legends|Revan]].
   - A [[Yuuzhan Vong]] scout arrives in [[Wild Space - Legends|Wild Space]].[^KOTOR-25]
 - [[3962 BBY]]
-  - The Mandalorian launch a Coreward campaign known as the [[Mandalorian Triumph]] that sees them breach the Core Worlds as far as Duro.[^Atlas-2] However, Revan and his friend [[Darth Malak|Malak]] arrive at the [[Battle of Duro (Mandalorian Wars)|Battle of Duro]] with a fleet of [[Interdictor-class cruiser|*Interdictor*-class cruisers]], preventing the Mandalorians from escaping with war matériel. As a result, Supreme Chancellor [[Tol Cressa]] appoints Revan the [[Supreme Commander (Republic)|Supreme Commander]] of the Republic Military.[^Warfare-48]
+  - The Mandalorian launch a Coreward campaign known as the [[Mandalorian Triumph]] that sees them breach the Core Worlds as far as Duro.[^Atlas-2] However, Revan and his friend [[Darth Malak|Malak]] arrive at the [[Battle of Duro (Mandalorian Wars)|Battle of Duro]] with a fleet of [[Interdictor-class cruiser|*Interdictor*-class cruisers]], preventing the Mandalorians from escaping with war matériel. As a result, Supreme Chancellor [[Tol Cressa]] appoints Revan the [[Supreme Commander (Galactic Republic)|Supreme Commander]] of the Republic Military.[^Warfare-48]
 - [[3961 BBY]]
   - Over the course of this and the next year, Revan leads the Republic in rolling back the Mandalorians' advances, though often at the cost of civilians thanks to "moral shortcuts."
-  - [[Lillia Venn]] becomes Grand Lord on Kesh.[^Purgatory-77]
+  - [[Lillia Venn]] becomes Grand Lord on Kesh.[^Purgatory-96]
 - [[3960 BBY]]
   - The Mandalorian Wars come to an end at the [[Battle of Malachor V]], where Revan kills Mandalore the Ultimate and the [[Mass Shadow Generator - Legends|Mass Shadow Generator]] wipes out most of the Mandalorian and Republic fleets while destroying the planet's surface.[^Warfare-48]
 - [[3959 BBY]]
@@ -1095,48 +1338,48 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[3955 BBY]]
   - Sith Lords, formerly loyal to Darth Revan and Malak, begin breaking the Sith Empire into smaller domains, declaring themselves sovereign [[Warlord - Legends|warlords]].[^KOTOR-Campaign-67]
   - The [[Sith Triumvirate]] is formed.[^KOTOR-Campaign-67]
-  - Supreme Chancellor [[Tol Cressa]] starts the [[Telosian Restoration Project]], for which the [[Aratech Repulsor Company - Legends|Aratech Repulsor Company]] launches the [[G0-T0]] droid series.[^New-Droids-89]
+  - Supreme Chancellor [[Tol Cressa]] starts the [[Telosian Restoration Project]], for which the [[Aratech Repulsor Company - Legends|Aratech Repulsor Company]] launches the [[G0-T0]] droid series.[^New-Droids-110]
 - [[3954 BBY]]
-  - [[First Jedi Purge]] begins.[^KOTOR-II-117]
+  - [[First Jedi Purge]] begins.[^KOTOR-II-139]
   - [[Sith assassin - Legends|Sith assassins]], under orders from [[Darth Sion]], begin a widespread assassination campaign against the [[Jedi - Legends|Jedi]], who soon are all but wiped out.[^KOTOR-Campaign-67]
   - The remnants of the [[Sith Empire - Legends|Sith Empire]] are mostly unified by [[Kreia|Darth Traya]], [[Darth Sion]] and [[Darth Nihilus]].[^KOTOR-Campaign-67]
   - [[Vaner Shan]] is born.
-  - [[Darth Xedrix]] is killed by [[Scourge (Sith)|Lord Scourge]].[^Revan-69]
+  - [[Darth Xedrix]] is killed by [[Scourge (Sith)|Lord Scourge]].[^Revan-75]
 
 - [[3952 BBY]]
-  - The [[Conclave at Katarr|Conclave on Katarr]] is called to discuss the future of the Jedi Order.[^KOTOR-II-117]
-    - [[Vandar Tokare]] dies.[^KOTOR-II-117]
-  - The [[Sith Lord - Legends|Sith Lord]] [[Darth Nihilus]] uses his massive Force powers to feed on the life on [[Katarr - Legends|Katarr]], [[Conclave at Katarr|destroying all life on the planet]] (except for the [[Miraluka - Legends|Miraluka]] [[Visas Marr]]) and virtually wipes out the Jedi Order.[^KOTOR-II-117]
+  - The [[Conclave at Katarr|Conclave on Katarr]] is called to discuss the future of the Jedi Order.[^KOTOR-II-139]
+    - [[Vandar Tokare]] dies.[^KOTOR-II-139]
+  - The [[Sith Lord - Legends|Sith Lord]] [[Darth Nihilus]] uses his massive Force powers to feed on the life on [[Katarr - Legends|Katarr]], [[Conclave at Katarr|destroying all life on the planet]] (except for the [[Miraluka - Legends|Miraluka]] [[Visas Marr]]) and virtually wipes out the Jedi Order.[^KOTOR-II-139]
 
 - [[3951 BBY]]
-  - [[Canderous Ordo]], known as Mandalore the Preserver, reunites the [[Mandalorian - Legends|Mandalorian]] clans and aids in the fight against the remnants of the [[Sith Empire - Legends|Sith Empire]].[^KOTOR-II-117]
-  - The [[Czerka Arms - Legends|Czerka Corporation]], though not entirely legal means, attempts to take control over the [[Telosian Restoration Project]].[^KOTOR-II-117]
-  - [[Meetra Surik]] is discovered aboard the *[[Ebon Hawk]]* by [[Kreia]].[^KOTOR-II-117]
-  - [[Lonna Vash]] dies.[^KOTOR-II-117]
-  - [[Battle of Khoonda]].[^KOTOR-II-117]
-    - [[Kavar]] dies.[^KOTOR-II-117]
-    - [[Zez-Kai Ell]] dies.[^KOTOR-II-117]
-    - [[Vrook Lamar]] dies.[^KOTOR-II-117]
-  - [[Blockade of Onderon]].[^KOTOR-II-117]
-  - [[Battle of Onderon (Onderon Civil War)|Second Battle of Onderon]].[^KOTOR-II-117]
-  - [[Battle of Telos IV]].[^KOTOR-II-117]
+  - [[Canderous Ordo]], known as Mandalore the Preserver, reunites the [[Mandalorian - Legends|Mandalorian]] clans and aids in the fight against the remnants of the [[Sith Empire - Legends|Sith Empire]].[^KOTOR-II-139]
+  - The [[Czerka Arms - Legends|Czerka Corporation]], though not entirely legal means, attempts to take control over the [[Telosian Restoration Project]].[^KOTOR-II-139]
+  - [[Meetra Surik]] is discovered aboard the *[[Ebon Hawk]]* by [[Kreia]].[^KOTOR-II-139]
+  - [[Lonna Vash]] dies.[^KOTOR-II-139]
+  - [[Battle of Khoonda]].[^KOTOR-II-139]
+    - [[Kavar]] dies.[^KOTOR-II-139]
+    - [[Zez-Kai Ell]] dies.[^KOTOR-II-139]
+    - [[Vrook Lamar]] dies.[^KOTOR-II-139]
+  - [[Blockade of Onderon]].[^KOTOR-II-139]
+  - [[Battle of Onderon (Onderon Civil War)|Second Battle of Onderon]].[^KOTOR-II-139]
+  - [[Battle of Telos IV]].[^KOTOR-II-139]
     - [[Darth Nihilus]] dies.[^NEC-15]
-  - Meetra Surik reestablishes connection to the Force, then kills [[Darth Nihilus]], [[Darth Sion]] and [[Kreia|Darth Traya]], who have spent the last five years assassinating Jedi.[^KOTOR-II-117]
-  - [[Battle of Malachor]].[^KOTOR-II-117]
-    - [[Darth Sion]] dies.[^KOTOR-II-117]
+  - Meetra Surik reestablishes connection to the Force, then kills [[Darth Nihilus]], [[Darth Sion]] and [[Kreia|Darth Traya]], who have spent the last five years assassinating Jedi.[^KOTOR-II-139]
+  - [[Battle of Malachor]].[^KOTOR-II-139]
+    - [[Darth Sion]] dies.[^KOTOR-II-139]
     - [[Kreia]] dies.[^KOTOR-Campaign-67]
-  - [[First Jedi Purge]] ends.[^KOTOR-II-117]
+  - [[First Jedi Purge]] ends.[^KOTOR-II-139]
   - End of the [[Old Sith Wars]].[^KOTOR-Campaign-67]
 
 ## [[Inter-Sith Wars period]] (3950 BBY-2000 BBY)
 
 - [[3950 BBY]]
-  - [[Darth Nyriss]] is killed.[^Revan-69]
-  - The city of [[Bin Prime]] is chosen to replace [[Sobrik]] as the capital of Balmorra. (Approximate date)[^Sobrik-118]
-  - [[Revan - Legends|Revan]], [[Meetra Surik]], and the rogue Sith Lord [[Scourge (Sith)|Scourge]] travel to [[Dromund Kaas - Legends|Dromund Kaas]] in a [[Attack on the Sith Emperor|daring attempt]] to try and kill the [[Tenebrae|Sith Emperor]]. However, they are betrayed by Scourge. Surik is killed and Revan is taken prisoner. He would remain the Sith Emperor's captive for three centuries.[^Revan-69]
-  - The [[Emperor's Voice (Sith Empire)|Emperor's Voice]] is created.[^TOR-Encyclopedia-43][^Revan-69]
+  - [[Darth Nyriss]] is killed.[^Revan-75]
+  - The city of [[Bin Prime]] is chosen to replace [[Sobrik]] as the capital of Balmorra. (Approximate date)[^Sobrik-140]
+  - [[Revan - Legends|Revan]], [[Meetra Surik]], and the rogue Sith Lord [[Scourge (Sith)|Scourge]] travel to [[Dromund Kaas - Legends|Dromund Kaas]] in a [[Attack on the Sith Emperor|daring attempt]] to try and kill the [[Tenebrae|Sith Emperor]]. However, they are betrayed by Scourge. Surik is killed and Revan is taken prisoner. He would remain the Sith Emperor's captive for three centuries.[^Revan-75]
+  - The [[Emperor's Voice (Sith Empire)|Emperor's Voice]] is created.[^TOR-Encyclopedia-43][^Revan-75]
 - [[3946 BBY]]
-  - [[G0-T0 infrastructure planning system|G0-T0 droids]] seize control of sixteen worlds in the [[Gordian Reach - Legends|Gordian Reach]] and [[Secession of 400100500260026|secede]] from the Republic, forming the independent territory of [[400100500260026]]. However, Supreme Chancellor Tol Cressa organizes a [[Liberation of 400100500260026|military campaign]] that liberates the territory.[^New-Droids-89]
+  - [[G0-T0 infrastructure planning system|G0-T0 droids]] seize control of sixteen worlds in the [[Gordian Reach - Legends|Gordian Reach]] and [[Secession of 400100500260026|secede]] from the Republic, forming the independent territory of [[400100500260026]]. However, Supreme Chancellor Tol Cressa organizes a [[Liberation of 400100500260026|military campaign]] that liberates the territory.[^New-Droids-110]
 - c. [[3900 BBY - Legends|3900 BBY]]
   - [[Queen - Legends|Queen]] [[Elsinoré den Tasia]] of [[Grizmallt - Legends|Grizmallt]] sponsors one of the last colonization efforts by her world, but the colonization ships—the *[[Beneficent Tasia]]*, *[[Constant]]*, and *[[Mother Vima]]*—disappear from sight. It is later discovered that the ships reached the planet [[Naboo - Legends|Naboo]], where they settled and came into conflict with the native [[Gungan - Legends|Gungans]].[^NEC-15]
 - c. [[3840 BBY|3841 BBY]]
@@ -1146,13 +1389,13 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - c. [[3809 BBY]]
   - Sraato sustains massive damage from a meteor storm, beginning a period of environmental chaos that lasts for five hundred years.[^Unknown-Regions-28]
 - [[3756 BBY]]
-  - Jedi Master [[Barel Ovair]], actually a servant of the Sith Emperor, undertakes a mission with his apprentice [[Eison Gynt]] to Yavin 4. Ovair's true mission is to eliminate the spirit of Naga Sadow for the Emperor, but the two are attacked by Massassi and Ovair is forced to flee the moon, abandoning his apprentice. Gynt returns to Coruscant years later, under Sadow's possession, and is killed when he attacks Ovair.[^Timeline-7-119]
+  - Jedi Master [[Barel Ovair]], actually a servant of the Sith Emperor, undertakes a mission with his apprentice [[Eison Gynt]] to Yavin 4. Ovair's true mission is to eliminate the spirit of Naga Sadow for the Emperor, but the two are attacked by Massassi and Ovair is forced to flee the moon, abandoning his apprentice. Gynt returns to Coruscant years later, under Sadow's possession, and is killed when he attacks Ovair.[^Timeline-7-141]
 - c. [[3743 BBY]]
-  - The hunter [[Riegenn Hetuu]] delivers a live [[K'lor'slug - Legends|k'lor'slug]] queen to his [[Unidentified Hutt (Riegenn Hetuu)|Hutt client]] on Nal Hutta, only to be consumed along with his client by the approximately four hundred k'lor'slugs that the queen had spawned in his ship. The incident gives rise to the term a "hutt's cry," referring to the sound made by a batch of hatching k'lor'slugs.[^K-lor-slug-120]
+  - The hunter [[Riegenn Hetuu]] delivers a live [[K'lor'slug - Legends|k'lor'slug]] queen to his [[Unidentified Hutt (Riegenn Hetuu)|Hutt client]] on Nal Hutta, only to be consumed along with his client by the approximately four hundred k'lor'slugs that the queen had spawned in his ship. The incident gives rise to the term a "hutt's cry," referring to the sound made by a batch of hatching k'lor'slugs.[^K-lor-slug-142]
 - [[3716 BBY|3717 BBY]]
   - [[Darth Vowrawn]] is born.[^TOR-Encyclopedia-43]
 - c. [[3712 BBY]]
-  - The Sith Lord [[Darth Ikoral]] is granted permission to take his flagship, the *[[Red Reaper]]*, on an expedition in search of pureblooded Sith outside of the Sith Empire.[^Ikoral-121]
+  - The Sith Lord [[Darth Ikoral]] is granted permission to take his flagship, the *[[Red Reaper]]*, on an expedition in search of pureblooded Sith outside of the Sith Empire.[^Ikoral-143]
 - [[3708 BBY]]
   - [[Hedarr Soongh]] becomes the youngest ever [[Grand Champion of the Great Hunt]].
 - [[3707 BBY]]
@@ -1215,7 +1458,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Balmorra - Legends|Balmorra]] is invaded by the Sith Empire.
   - The Jedi finally liberate the Kanz sector from the Myrialites, ending the Kanz Disorders.[^Atlas-2]
 - [[3667 BBY]]
-  - [[Imperial Intelligence (Sith Empire)|Imperial Intelligence]] sponsors a Mandalorian [[Mandalore the Lesser|gladiator]] in hopes of using him to rally the Mandalorians to the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire's]] side. Eventually, after a string of fixed victories, the [[Gladiator - Legends|gladiator]] is given the ancient title of Mandalore by cheering crowds in a [[Geonosian - Legends|Geonosian]] arena.[^Timeline-4-122]
+  - [[Imperial Intelligence (Sith Empire)|Imperial Intelligence]] sponsors a Mandalorian [[Mandalore the Lesser|gladiator]] in hopes of using him to rally the Mandalorians to the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire's]] side. Eventually, after a string of fixed victories, the [[Gladiator - Legends|gladiator]] is given the ancient title of Mandalore by cheering crowds in a [[Geonosian - Legends|Geonosian]] arena.[^Timeline-4-144]
   - [[Darth Malgus]] leads an [[Battle of Alderaan|attack]] on [[Alderaan - Legends|Alderaan]] to try and gain a foothold for the Sith Empire in the [[Core Worlds - Legends|Core Worlds]]. The attack fails due to the efforts of [[Havoc Squad]] and [[Satele Shan]].
 - [[3666 BBY]]
   - [[Raina Temple]] is born on [[Dromund Kaas - Legends|Dromund Kaas]].
@@ -1227,11 +1470,11 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Nadia Grell]] is born on [[Sarkhai - Legends|Sarkhai]].
 - [[3663 BBY]]
   - [[Kira Carsen]] is born on [[Dromund Kaas - Legends|Dromund Kaas]].[^TOR-Encyclopedia-43]
-  - [[Lemda Avesta]] is born on [[Makeb]].[^Shelter-123]
+  - [[Lemda Avesta]] is born on [[Makeb]].[^Shelter-145]
 - [[3662 BBY]]
   - [[Mako (slicer)|Mako]] is born on [[Nar Shaddaa - Legends|Nar Shaddaa]].[^TOR-Encyclopedia-43]
-  - [[Mnah Ra'at]] is born.[^Red-Harvest-80]
-  - [[Arra Yooms]] is born.[^Deceived-124]
+  - [[Mnah Ra'at]] is born.[^Red-Harvest-99]
+  - [[Arra Yooms]] is born.[^Deceived-146]
   - [[Ashara Zavros]] is born on [[Coruscant - Legends|Coruscant]].[^TOR-Encyclopedia-43]
 - [[3661 BBY]]
   - [[Mandalore the Lesser]] orders a fleet to [[Blockade of the Hydian Way|blockade]] the [[Hydian Way - Legends|Hydian Way]].
@@ -1247,13 +1490,13 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - The [[Black Sun - Legends|Black Sun]] crime syndicate is founded.
   - [[Kira Carsen]] flees from [[Dromund Kaas - Legends|Dromund Kaas]] after learning that she is one of the [[Children of the Emperor]].
 - [[3651 BBY]]
-  - [[Satele Shan]] rediscovers the planet of [[Tython - Legends|Tython]], a deed that gains her the rank of Jedi Master, and later Grand Master following the death of Grand Master Zym, and the Order relocates to Tython.[^Gnost-Dural-125]
+  - [[Satele Shan]] rediscovers the planet of [[Tython - Legends|Tython]], a deed that gains her the rank of Jedi Master, and later Grand Master following the death of Grand Master Zym, and the Order relocates to Tython.[^Gnost-Dural-147]
 - [[3650 BBY - Legends|3650 BBY]]
-  - The Jedi Order begins construction of a new [[Jedi Temple (Tython) - Legends|Jedi Temple]] on Tython.[^Gnost-Dural-125]
+  - The Jedi Order begins construction of a new [[Jedi Temple (Tython) - Legends|Jedi Temple]] on Tython.[^Gnost-Dural-147]
 - [[3648 BBY]]
-  - The Republic begins the [[Taris Resettlement Initiative]].[^Operation-Salvage-126]
+  - The Republic begins the [[Taris Resettlement Initiative]].[^Operation-Salvage-148]
 - [[3647 BBY]]
-  - Construction of the Jedi Temple on Tython comes to a close.[^Tython-Jedi-Temple-127]
+  - Construction of the Jedi Temple on Tython comes to a close.[^Tython-Jedi-Temple-149]
 - [[3645 BBY]]
   - [[Kira Carsen]] is discovered on [[Nar Shaddaa - Legends|Nar Shaddaa]] by Jedi Master [[Bela Kiwiiks]], who decides to take the girl as her [[Padawan - Legends|Padawan]] learner.
 - [[3643 BBY]]
@@ -1271,7 +1514,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Darth Baras]] leads a [[Darth Baras's coup|coup]] of the Sith Empire, proclaiming himself to be the [[Emperor's Voice (Sith Empire)|Voice of the Emperor]] after trapping the Emperor on [[Voss]]. Baras' coup would be thwarted after he was killed by [[Empire's Wrath|his apprentice]]. The apprentice is subsequently named the [[Emperor's Wrath]].
   - The [[Tenebrae|Sith Emperor]] is seemingly killed by the [[Hero of Tython]] during a [[Dromund Kaas operation|battle]] on [[Dromund Kaas - Legends|Dromund Kaas]] after his attempt to conduct a [[Sith Emperor's ritual|ritual]] that would have consumed all life in the galaxy.
   - [[Darth Malgus]] declares the formation of the [[New Empire]] on [[Ilum - Legends|Ilum]]. This prompts the Republic and Empire to temporarily put aside their differences and work together to defeat Malgus.
-  - Through [[Operation End Game]], the Republic destroys the *[[Ascendant Spear]]*, a prototype warship commanded by [[Darth Karrid]].[^Annihilation-128]
+  - Through [[Operation End Game]], the Republic destroys the *[[Ascendant Spear]]*, a prototype warship commanded by [[Darth Karrid]].[^Annihilation-150]
 - [[3638 BBY]]
   - The [[Hutt Cartel - Legends|Hutt Cartel]], under the leadership of [[Supreme Mogul]] [[Toborro]], [[Conquest of Makeb|invades]] the neutral world of [[Makeb]] in order to harvest the [[Isotope-5|isotope-5]] in the planet's core. The Republic lends the people of Makeb aid, while the weakened Empire undertakes a cover mission to secure isotope-5 reserves for themselves.
   - The Empire manages to stabilize Makeb's core as it begins to tear the planet apart, saving the planet from complete destruction.
@@ -1290,7 +1533,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - c. [[3500 BBY]]
   - Republic scouts discover the moon of [[Iktotchon - Legends|Iktotchon]], home of the [[Iktotchi - Legends|Iktotchi]] species, and are astonished to see the seal of the Republic carved into a high plateau on the moon's largest continent. The precognitive Iktotchi predicted the Republic's arrival by several weeks, and the Iktotchi leaders have gathered at the massive carving for their first contact with other species.[^Alien-Anthology-59]
 - c. [[3400 BBY]]
-  - Two Sith, the [[Dreamer]] and the [[Monster-Slayer]], [[Duel between the Dreamer and the Monster-Slayer|duel]], ending in the death of both.[^The-Jedi-Path-129]
+  - Two Sith, the [[Dreamer]] and the [[Monster-Slayer]], [[Duel between the Dreamer and the Monster-Slayer|duel]], ending in the death of both.[^The-Jedi-Path-151]
 
 - [[3350 BBY]]
   - The [[Centrality - Legends|Centrality]] is founded as an independent territory.[^Atlas-2]
@@ -1303,49 +1546,49 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[3060 BBY]]
   - [[Varner Hilts]] is born on [[Kesh - Legends|Kesh]].
 - [[3053 BBY]]
-  - [[Vandelhelm - Legends|Vandelhelm]] is discovered by two independent prospectors [[Vandel]] and [[Helm]].[^Vandelhelm-130]
+  - [[Vandelhelm - Legends|Vandelhelm]] is discovered by two independent prospectors [[Vandel]] and [[Helm]].[^Vandelhelm-152]
 - [[3025 BBY]]
-  - Caretaker [[Varner Hilts]] coins the term "[[Time of the Rot|The Time of the Rot]]" to describe the period of upheaval and civil unrest on Kesh.[^Pantheon-79]
+  - Caretaker [[Varner Hilts]] coins the term "[[Time of the Rot|The Time of the Rot]]" to describe the period of upheaval and civil unrest on Kesh.[^Pantheon-98]
 - [[3017 BBY]]
   - The [[Seventeenth Alsakan Conflict]], the last of such conflicts, comes to an end.[^Atlas-2]
 - [[3000 BBY]]
-  - The [[Gungan - Legends|Gungan]] species on the planet [[Naboo - Legends|Naboo]] undergoes a [[War of the Gungan tribes|civil war]][^Atlas-2] that leads to their unification under [[Boss - Legends|Boss]] [[Gallo - Legends|Gallo]] and the founding of the city of [[Otoh Gunga - Legends|Otoh Gunga]].[^Galactic-Battlegrounds-131]
-  - The [[Paecian Empire]] colonizes the planet [[Dathomir - Legends|Dathomir]],[^Atlas-2] using it as a penal colony. (Approximate date)[^Courtship-132]
+  - The [[Gungan - Legends|Gungan]] species on the planet [[Naboo - Legends|Naboo]] undergoes a [[War of the Gungan tribes|civil war]][^Atlas-2] that leads to their unification under [[Boss - Legends|Boss]] [[Gallo - Legends|Gallo]] and the founding of the city of [[Otoh Gunga - Legends|Otoh Gunga]].[^Galactic-Battlegrounds-153]
+  - The [[Paecian Empire]] colonizes the planet [[Dathomir - Legends|Dathomir]],[^Atlas-2] using it as a penal colony. (Approximate date)[^Courtship-154]
   - The [[Hapan Royal Guard]], or Chume'doro, first begins service as the Queen Mother's protectors.[^Galaxy-at-War-62]
   - The planet [[Jabiim - Legends|Jabiim]] is colonized.[^Galaxy-at-War-62]
   - [[Varner Hilts]] becomes [[Grand Lord]] of the [[Lost Tribe of Sith]].
-- c. [[2992 BBY]][^Courtship-132]
-  - The Paecian Empire collapses.[^Courtship-132]
+- c. [[2992 BBY]][^Courtship-154]
+  - The Paecian Empire collapses.[^Courtship-154]
 - c. [[2989 BBY]]
-  - The [[Talecalle volcano chain]] erupts before entering a dormant stage that lasts for three thousand years.[^Files-Antilles-133]
+  - The [[Talecalle volcano chain]] erupts before entering a dormant stage that lasts for three thousand years.[^Files-Antilles-155]
 - [[2975 BBY]]
-  - High Lord [[Edell Vrai]]'s [[Mission to Alanciar|mission]] to the continent of Alanciar ends in failure as the Alanciari shoot down the Tribe's airships.[^Pandemonium-134]
-  - High Lord [[Korsin Bentado]] attempts to [[Invasion of Alanciar|invade]] Alanciar, but is also repelled by the Alanciari. He and the remainder of his forces then assassinate the entire Alanciari War Cabinet.[^Pandemonium-134]
-  - Edell Vrai and Alanciari allies halt Bentado's attempt to create a "Second Tribe" on Alanciar, and the Lost Tribe annexes Alanciar with minimal hostilities.[^Pandemonium-134]
+  - High Lord [[Edell Vrai]]'s [[Mission to Alanciar|mission]] to the continent of Alanciar ends in failure as the Alanciari shoot down the Tribe's airships.[^Pandemonium-156]
+  - High Lord [[Korsin Bentado]] attempts to [[Invasion of Alanciar|invade]] Alanciar, but is also repelled by the Alanciari. He and the remainder of his forces then assassinate the entire Alanciari War Cabinet.[^Pandemonium-156]
+  - Edell Vrai and Alanciari allies halt Bentado's attempt to create a "Second Tribe" on Alanciar, and the Lost Tribe annexes Alanciar with minimal hostilities.[^Pandemonium-156]
 - [[2974 BBY]]
-  - After the Tribe discovers the polar continent of [[Eshkrene]], a chain of events result in the release of the ancient Sith Lord [[Remulus Dreypa]] from his imprisonment.[^Spiral-135]
-  - Baron Dreypa leads a revolt against the Lost Tribe and unearths his [[Leviathan (Interdictor-class cruiser)|Leviathans]] from [[Sessal Spire]], and then leads an invasion of the city of [[Tahv]].[^Spiral-135]
-  - Dreypa's invasion ends with the Sith Lord's death, and the Tribe reasserts control of Kesh.[^Spiral-135]
+  - After the Tribe discovers the polar continent of [[Eshkrene]], a chain of events result in the release of the ancient Sith Lord [[Remulus Dreypa]] from his imprisonment.[^Spiral-157]
+  - Baron Dreypa leads a revolt against the Lost Tribe and unearths his [[Leviathan (Interdictor-class cruiser)|Leviathans]] from [[Sessal Spire]], and then leads an invasion of the city of [[Tahv]].[^Spiral-157]
+  - Dreypa's invasion ends with the Sith Lord's death, and the Tribe reasserts control of Kesh.[^Spiral-157]
 - 2500s BBY[^Warfare-48]
   - The "battleship era" comes to an end thanks to economic strains, and tacticians largely start to prefer fleets of smaller cruisers.[^Warfare-48]
 - [[2500 BBY - Legends|2519 BBY]]
-  - The main hall of the [[Jedi Archives - Legends|Jedi Archives]] is constructed.[^Complete-Locations-136]
+  - The main hall of the [[Jedi Archives - Legends|Jedi Archives]] is constructed.[^Complete-Locations-158]
 - c. [[2500 BBY - Legends|2500 BBY]]
   - Prospectors discover that the core of [[Yavin Prime - Legends|Yavin Prime]] has fused [[Hydrogen - Legends|hydrogen]] and [[Carbon - Legends|carbon]] into [[Corusca gem - Legends|Corusca gems]], sparking a mining rush that dies out less than a century later.[^Geonosis-33]
 - [[2367 BBY]]
-  - The first [[Priole Danna Festival]] is held on [[Lamuir IV]].[^Priole-137]
+  - The first [[Priole Danna Festival]] is held on [[Lamuir IV]].[^Priole-159]
 - [[2320 BBY - Legends|2320 BBY]]
   - The planet [[Taanab - Legends|Taanab]] is settled as an agricultural outpost.[^Atlas-2]
 - [[2219 BBY]]
-  - The [[Saffa (species)|Saffa]] species begins a period that sees them create [[Saffa paintings]].[^Heir-138]
+  - The [[Saffa (species)|Saffa]] species begins a period that sees them create [[Saffa paintings]].[^Heir-160]
 - [[2203 BBY]]
-  - The Shapani Bypass was established, being used as a shortcut for [[Bacta - Legends|Bacta]] transport between [[Thyferra - Legends|Thyferra]] and the [[Core Worlds - Legends|Core Worlds]].[^Player-Tapani-96]
+  - The Shapani Bypass was established, being used as a shortcut for [[Bacta - Legends|Bacta]] transport between [[Thyferra - Legends|Thyferra]] and the [[Core Worlds - Legends|Core Worlds]].[^Player-Tapani-118]
 - [[2200 BBY - Legends|2200 BBY]]
   - The [[Mining Guild - Legends|Mining Guild]] claims the planet [[Ruusan - Legends|Ruusan]] along with a number of other worlds in the [[Teraab sector - Legends|Teraab sector]], but Ruusan's mineral deposits prove disappointing.[^Atlas-2]
 - [[2132 BBY]]
-  - The [[Breath Stealing]] occurs on [[Alphoresis]], an event that claims the lives of every child under the age of eight.[^Gazetteer-139]
+  - The [[Breath Stealing]] occurs on [[Alphoresis]], an event that claims the lives of every child under the age of eight.[^Gazetteer-161]
 - c.2,000 [[Standard year - Legends|years]] before the [[Clone Wars - Legends|Clone Wars]]
-  - [[Durge - Legends|Durge]] is born.[^TOSWFF-128-140]
+  - [[Durge - Legends|Durge]] is born.[^TOSWFF-128-162]
 
 ## [[Draggulch Period]] (2000 BBY-1000 BBY)
 
@@ -1357,68 +1600,68 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[1989 BBY]]
   - [[Bespin - Legends|Bespin]] is first colonized with the commissioning of [[Cloud City - Legends|Cloud City]].[^KOTOR-Campaign-67]
 - [[1960 BBY]]
-  - The [[Amulet of Kalara]] is fashioned. (Approximate date)[^Kalara-141]
+  - The [[Amulet of Kalara]] is fashioned. (Approximate date)[^Kalara-163]
 - [[1800 BBY]]
   - An [[Bombardment of the Uba system|orbital bombardment]] of the planets in the [[Uba system - Legends|Uba system]], a preemptive strike by the Republic to deter the native [[Ubese - Legends|Ubese]] from continuing to build banned weapons, ignites superweapon caches that engulf the planets in radioactive firestorms.[^Alien-Anthology-59] The native [[Ubese - Legends|Ubese]] are nearly exterminated by the event,[^Atlas-2] with the only survivors on [[Uba IV - Legends|Uba IV]]; some are relocated to the [[Ubertica system - Legends|Ubertica system]], but the event sparks a deep-seated hatred of the Republic among the Ubese.[^Alien-Anthology-59]
 - c. [[1750 BBY]]
-  - The [[Dark Underlord]] seizes power and marshals his [[Black Knights]], who raid space stations along the [[Zona Miki route]]. The Republic counter by hiring Mandalorian mercenaries who fight alongside the Jedi in [[Battle of Malrev IV|battle]] at [[Malrev IV]], where the Jedi Master [[Murrtaggh]] struck down the Dark Underlord.[^Evil-Never-Dies-71]
+  - The [[Dark Underlord]] seizes power and marshals his [[Black Knights]], who raid space stations along the [[Zona Miki route]]. The Republic counter by hiring Mandalorian mercenaries who fight alongside the Jedi in [[Battle of Malrev IV|battle]] at [[Malrev IV]], where the Jedi Master [[Murrtaggh]] struck down the Dark Underlord.[^Evil-Never-Dies-85]
 - [[1582 BBY]]
-  - A military coup in the Tapani Empire brings down the [[Kappela Dynasty]], and the region forms the [[Tapani Federation]]. The coup marks the transition from the Dynastic Era to the [[Federal Era]] of the region.[^Player-Tapani-96]
+  - A military coup in the Tapani Empire brings down the [[Kappela Dynasty]], and the region forms the [[Tapani Federation]]. The coup marks the transition from the Dynastic Era to the [[Federal Era]] of the region.[^Player-Tapani-118]
 - [[1569 BBY]]
-  - The end of the height of Saffa paintings. (Approximate date)[^Heir-138]
+  - The end of the height of Saffa paintings. (Approximate date)[^Heir-160]
 - [[1500 BBY]]
   - The Republic drafts a large number of soldiers and halts the Sith offensive at [[King's Galquek]], [[Corphelion]], and [[Hiit]].[^Atlas-2]
-  - The *[[Sayings]]*, a collection of instructions about political strategy and conquest by [[Emperor - Legends|Emperor]] [[Uueg Tching]] of [[Atrisia - Legends|Atrisia]], are printed in a small run by the current Atrisian Emperor. The printing is a ploy by the Emperor to display his power to the Atrisian nobility, who are given the printed *Sayings*. (Approximate date)[^Files-Antilles-133]
+  - The *[[Sayings]]*, a collection of instructions about political strategy and conquest by [[Emperor - Legends|Emperor]] [[Uueg Tching]] of [[Atrisia - Legends|Atrisia]], are printed in a small run by the current Atrisian Emperor. The printing is a ploy by the Emperor to display his power to the Atrisian nobility, who are given the printed *Sayings*. (Approximate date)[^Files-Antilles-155]
 - [[1486 BBY]]
-  - The Tapani Federation sends its first representatives to the Galactic Senate, and the Tapani sector is established as a Republic sector.[^Player-Tapani-96]
+  - The Tapani Federation sends its first representatives to the Galactic Senate, and the Tapani sector is established as a Republic sector.[^Player-Tapani-118]
 - [[1466 BBY]]
   - The [[Battle of Mizra]] occurs, ending with a Jedi defeat.[^Atlas-2]
 - c. [[1419 BBY]]
-  - [[Dreypa's Oubliette]] is rediscovered on [[Jebble]]. (Approximate date)[^Dark-Times-11-142]
+  - [[Dreypa's Oubliette]] is rediscovered on [[Jebble]]. (Approximate date)[^Dark-Times-11-164]
 - c. [[1300 BBY - Legends|1300 BBY]]
-  - Republic scouts discover the planet [[Lan Barell - Legends|Lan Barell]] in the ore-rich [[Lan system]].[^Lan-Barell-143]
+  - Republic scouts discover the planet [[Lan Barell - Legends|Lan Barell]] in the ore-rich [[Lan system]].[^Lan-Barell-165]
 - [[1250 BBY]]
   - The Sith Lord [[Belia Darzu]] comes to power, beginning a period known as the [[Sictis Wars]] as she unleashes her [[Technobeast|technobeasts]].[^Atlas-2]
 - [[1230 BBY]]
-  - The [[Sictis Wars]] end with Darzu's [[Assassination of Belia Darzu|death]] on [[Tython - Legends|Tython]].[^New-Droids-89]
+  - The [[Sictis Wars]] end with Darzu's [[Assassination of Belia Darzu|death]] on [[Tython - Legends|Tython]].[^New-Droids-110]
 - [[1196 BBY]]
-  - [[Hathrox III]] undergoes a biochemical civil war that wipes out the entire population.[^Hathrox-144]
+  - [[Hathrox III]] undergoes a biochemical civil war that wipes out the entire population.[^Hathrox-166]
 - [[1154 BBY]]
   - The [[Begali Uprising]] begins, which sees the planets [[Begali]] and [[Thyrsus - Legends|Thyrsus]] revolt against the rule of the [[Echani Command]] over the [[Six Sisters]]. Begali rejoins the Echani Command less than a century later.[^Author-s-Cut-2-12]
 - [[1100 BBY - Legends|1100 BBY]]
   - The [[Republic Dark Age]] begins.[^NEC-15]
 - c. [[1094 BBY]]
-  - The city of [[Zehava]] is founded on the planet [[Melida - Daan - Legends|Melida/Daan]].[^Defenders-of-the-Dead-145]
+  - The city of [[Zehava]] is founded on the planet [[Melida - Daan - Legends|Melida/Daan]].[^Defenders-of-the-Dead-167]
 - [[1066 BBY]]
-  - The Sith Lord [[Vilia Calimondra]] instigates the *[[Charge Matrica]]*, a contest between her seven children to see which one would become her heir.[^Knight-Errant-146]
+  - The Sith Lord [[Vilia Calimondra]] instigates the *[[Charge Matrica]]*, a contest between her seven children to see which one would become her heir.[^Knight-Errant-168]
 - [[1058 BBY]]
   - The mercenary [[Mandalore the Uniter|Aga Awaud]] returns to Mandalore and finds that the [[Candorian plague - Legends|Candorian plague]] has killed his family and most of his clan, and that the Mandalorians are victims of raiders throughout Mandalorian Space. Appalled, Awaud leads a movement known as the Return in an effort to convince Mandalorians to defend their territory.[^Warfare-48]
 - [[1057 BBY]]
-  - The Sith Lord [[Xelian]] gives birth to her second son [[Daiman]].[^Knight-Errant-146]
+  - The Sith Lord [[Xelian]] gives birth to her second son [[Daiman]].[^Knight-Errant-168]
 - [[1052 BBY]]
-  - The Sith Lord [[Mandragall]] is seduced and then killed by Xelian.[^Knight-Errant-146]
+  - The Sith Lord [[Mandragall]] is seduced and then killed by Xelian.[^Knight-Errant-168]
 - [[1051 BBY]]
   - Awaud claims the title of Mandalore the Uniter, and leads Mandalorian Space through the remainder of the New Sith Wars to become a regional industrial and military power.[^Warfare-48]
 - c. [[1050 BBY - Legends|1050 BBY]]
-  - [[Tarsus Valorum - Legends|Tarsus Valorum]] is born on [[Coruscant - Legends|Coruscant]].[^Rule-of-Two-147]
+  - [[Tarsus Valorum - Legends|Tarsus Valorum]] is born on [[Coruscant - Legends|Coruscant]].[^Rule-of-Two-169]
 - c. [[1040 BBY]]
-  - [[Fae Coven]] is born.[^The-Jedi-Path-129]
+  - [[Fae Coven]] is born.[^The-Jedi-Path-151]
 - [[1032 BBY - Legends|1032 BBY]]
-  - Jedi Master [[Vannar Treece]] begins [[Operation Influx]] to try and disrupt the Sith's export of [[Baradium - Legends|baradium]].[^Gazetteer-139]
+  - Jedi Master [[Vannar Treece]] begins [[Operation Influx]] to try and disrupt the Sith's export of [[Baradium - Legends|baradium]].[^Gazetteer-161]
 - [[1026 BBY]]
-  - [[Darth Bane - Legends|Darth Bane]], the founder of the [[Order of the Sith Lords]], is born on [[Apatros - Legends|Apatros]].[^Path-of-Destruction-148]
+  - [[Darth Bane - Legends|Darth Bane]], the founder of the [[Order of the Sith Lords]], is born on [[Apatros - Legends|Apatros]].[^Path-of-Destruction-170]
 - [[1010 BBY]]
   - Jedi Master [[Skere Kaan]] abandons the Order with a group of like-minded Jedi, and within months his [[Brotherhood of Darkness - Legends|Brotherhood of Darkness]] emerges as the dominant Sith faction.[^Warfare-48]
   - Lord [[Hoth (Jedi Lord)|Hoth]] decides to take the offensive against the Sith, and gathers [[Jedi Lord|Jedi Lords]] and bands of Knights behind his banner. The Grand Council of the Order ultimately declares all of the Jedi baronies united as the [[Army of Light - Legends|Army of Light]] under Hoth, who bears the title of [[Seneschal - Legends|Seneschal]].[^Warfare-48]
   - [[Darth Zannah - Legends|Darth Zannah]] is born on [[Somov Rit]].
 - [[1006 BBY]]
-  - The Sith Academy on Korriban is reopened.[^Path-of-Destruction-148]
+  - The Sith Academy on Korriban is reopened.[^Path-of-Destruction-170]
 - [[1004 BBY]]
   - The Brotherhood of Darkness lands armies on Dromund Kaas and [[Malrev IV]], but are repelled by the Republic.[^Atlas-2]
 - [[1002 BBY]]
   - The Army of Light clashes with the Brotherhood of Darkness at Ruusan, beginning the [[Ruusan campaign]].[^Atlas-2]
 - [[1000 BBY - Legends|1000 BBY]]
-  - The [[Seventh Battle of Ruusan]] ends when Kaan, influenced by Darth Bane, uses the [[Thought bomb|thought bomb]] to eradicate his enemies—but the thought bomb kills all of the Sith as well.[^Path-of-Destruction-148]
+  - The [[Seventh Battle of Ruusan]] ends when Kaan, influenced by Darth Bane, uses the [[Thought bomb|thought bomb]] to eradicate his enemies—but the thought bomb kills all of the Sith as well.[^Path-of-Destruction-170]
 
 ## The [[Great Peace of the Republic]] (1000 BBY-21.5 BBY)
 
@@ -1443,8 +1686,8 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - The [[Massacre on Doan]] occurs.
   - [[Darth Zannah - Legends|Darth Zannah]] [[Duel on Ambria (980 BBY)|kills]] [[Darth Bane - Legends|Darth Bane]] on [[Ambria - Legends|Ambria]] and becomes the new [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]], taking on [[Darth Cognus]] as her [[Sith apprentice - Legends|apprentice]].
 
-- c. 978 BBY[^Chiss-law-date-149]
-  - The [[Chiss Ascendancy - Legends|Chiss Ascendancy]] passes the [[Defensive-only doctrine|defensive-only doctrine]].[^Survivor-s-Quest-150]
+- c. 978 BBY[^Chiss-law-date-171]
+  - The [[Chiss Ascendancy - Legends|Chiss Ascendancy]] passes the [[Defensive-only doctrine|defensive-only doctrine]].[^Survivor-s-Quest-172]
 
 - c. 915 BBY
   - [[Sise Fromm]] is born.
@@ -1469,7 +1712,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Industrial Automaton - Legends|Industrial Automaton]] is founded.
 
 - c. [[867 BBY]]
-  - [[Naboo - Legends|Naboo]] joins the [[Galactic Republic - Legends|Galactic Republic]].[^Crisis-on-Naboo-151]
+  - [[Naboo - Legends|Naboo]] joins the [[Galactic Republic - Legends|Galactic Republic]].[^Crisis-on-Naboo-173]
 
 - c. [[832 BBY - Legends|832 BBY]]
   - The [[Theed Royal Palace - Legends|Theed Royal Palace]] is constructed.
@@ -1509,7 +1752,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[600 BBY - Legends|600 BBY]]
   - [[Zorba Desilijic Tiure]] takes control of the [[Desilijic - Legends|Desilijic]] [[Kajidic - Legends|kajidic]]. (Approximate date)
   - The [[Jedi Knight - Legends|Jedi Knight]] [[Allya - Legends|Allya]] is exiled to [[Dathomir - Legends|Dathomir]] and would eventually found the [[Witches of Dathomir]] there.
-  - [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] is born on [[Nal Hutta - Legends|Nal Hutta]].[^Star-Wars-The-Ultimate-Visual-Guide-152]
+  - [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] is born on [[Nal Hutta - Legends|Nal Hutta]].[^Star-Wars-The-Ultimate-Visual-Guide-174]
   - A family of [[Tepasi - Legends|Tepasi]] nobles establish a profitable mining operation in the [[Christoph system - Legends|Christoph system]]. (Approximate date)
 
 - c. [[592 BBY]]
@@ -1522,7 +1765,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - The Bandit [[Alkhara - Legends|Alkhara]] moves into what would eventually become [[Jabba's Palace - Legends|Jabba's Palace]]. His slaughter of a tribe of [[Tusken Raider - Legends|Sand people]] begins the centuries-long Tusken/Human blood feud.
 
 - c. [[533 BBY]]
-  - [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Darth Gravid]] is slain by his apprentice, [[Darth Gean]], during a [[Duel in Darth Gravid's bastion|duel]] on [[Jaguada - Legends|Jaguada]].[^Gravid-date-153]
+  - [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Darth Gravid]] is slain by his apprentice, [[Darth Gean]], during a [[Duel in Darth Gravid's bastion|duel]] on [[Jaguada - Legends|Jaguada]].[^Gravid-date-175]
 
 - [[532 BBY - Legends|532 BBY]]
   - Many [[Quarren - Legends|Quarren]] and [[Mon Calamari - Legends|Mon Calamari]] are taken as laborers to [[Lamaredd - Legends|Lamaredd]].
@@ -1613,7 +1856,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - The [[Tof - Legends|Tofs]] conquer the planet [[Nagi - Legends|Nagi]].
 
 - 294 BBY
-  - The star [[Carosi]] reaches the point where most of its hydrogen is consumed and begins an unusually rapid expansion into a [[Red giant - Legends|red giant]]. Over the next three centuries, the star's expansion would destroy the five innermost planets of its system, including [[Carosi IV]], the [[Carosite]] homeworld.[^Planets-of-the-Galaxy-Volume-Two-22-154]
+  - The star [[Carosi]] reaches the point where most of its hydrogen is consumed and begins an unusually rapid expansion into a [[Red giant - Legends|red giant]]. Over the next three centuries, the star's expansion would destroy the five innermost planets of its system, including [[Carosi IV]], the [[Carosite]] homeworld.[^Planets-of-the-Galaxy-Volume-Two-22-176]
 
 - [[292 BBY]]
   - [[Oon Tien]] is colonized by the Republic.
@@ -1668,7 +1911,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Yperio Baobab]] creates [[Bab-Prime]], precursor to [[Bab-Neo]] and modern-day [[Binary - Legends|droidspeak]].
   - [[Memory wipe - Legends|Memory wipes]] become common [[Droid - Legends|droid]] maintenance following a personality virus unleashed by a member of the [[Baobab Merchant Fleet]].
   - [[Tagge Company - Legends|TaggeCo]] is founded by [[Tarzen Tagge]].
-  - Competing scouts dispatched by [[Tor-Ro-Bo Industries]] and [[Eeook Corporation|Eeook Mining and Reclamation]] simultaneously discover [[244Core]]. The rival companies both claim the planet as their own.[^TUR-155]
+  - Competing scouts dispatched by [[Tor-Ro-Bo Industries]] and [[Eeook Corporation|Eeook Mining and Reclamation]] simultaneously discover [[244Core]]. The rival companies both claim the planet as their own.[^TUR-177]
 
 - [[195 BBY]]
   - [[Glova]] is colonized.
@@ -1788,7 +2031,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Orn Belden]] and [[Eppie Belden|Eppie Antruse]] are married.
 
 - [[96 BBY]]
-  - On [[Lwhekk - Legends|Lwhekk]], the [[Shreeftut]] seizes power over the [[Ssi-ruuvi Imperium]] after years of internal fighting between his political allies and the factions that supported the previous ruler.[^TABS-156]
+  - On [[Lwhekk - Legends|Lwhekk]], the [[Shreeftut]] seizes power over the [[Ssi-ruuvi Imperium]] after years of internal fighting between his political allies and the factions that supported the previous ruler.[^TABS-178]
   - [[Danoor]] is colonized by scientists studying in the [[Kathol Rift - Legends|Kathol Rift]].
 
 - [[95 BBY]]
@@ -1813,7 +2056,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[89 BBY]]
   - [[Dooku - Legends|Dooku]] is apprenticed to [[Jedi Master - Legends|Jedi Master]] [[Thame Cerulian]].
   - Followers of the discredited Jedi [[Potentium]] sect settle on [[Zonama Sekot - Legends|Zonama Sekot]].[^Atlas-2]
-  - Entrepeneurs intending to use ramjet mining ships to gather valuable gases from the [[Cauldron Nebula - Legends|Cauldron Nebula]] establish a settlement on [[Eol Sha]], the only inhabitable world close enough to support the venture.[^TJAS-157]
+  - Entrepeneurs intending to use ramjet mining ships to gather valuable gases from the [[Cauldron Nebula - Legends|Cauldron Nebula]] establish a settlement on [[Eol Sha]], the only inhabitable world close enough to support the venture.[^TJAS-179]
   - [[Lorian Nod]] is expelled from the [[Jedi Order - Legends|Jedi Order]].
 
 - [[88 BBY - Legends|88 BBY]]
@@ -1862,23 +2105,23 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Drewwa]], the third moon of [[Almania]], is colonized.
 
 - [[74 BBY]]
-  - Last civil war in [[Abonshee|Masterhome]] ends, being replaced by a harmless tradition.[^Godking-158] (Approximate date)
-  - The [[Planet - Legends|planet]] [[Kegan - Legends|Kegan]] begins a period of isolation.[^Jedi-Apprentice-The-Fight-for-Truth-159]
+  - Last civil war in [[Abonshee|Masterhome]] ends, being replaced by a harmless tradition.[^Godking-180] (Approximate date)
+  - The [[Planet - Legends|planet]] [[Kegan - Legends|Kegan]] begins a period of isolation.[^Jedi-Apprentice-The-Fight-for-Truth-181]
 
 - [[73 BBY]]
-  - [[Kassar Kosciusko]]. (Approximate date)[^Cracken-s-Rebel-Operatives-160]
+  - [[Kassar Kosciusko]]. (Approximate date)[^Cracken-s-Rebel-Operatives-182]
 
 - [[72 BBY - Legends|72 BBY]]
-  - [[Mace Windu - Legends|Mace Windu]] is born on [[Haruun Kal - Legends|Haruun Kal]].[^Mace-Windu-Databank-161]
-  - [[Shmi Skywalker Lars - Legends|Shmi Skywalker]] is born on [[Tatooine - Legends|Tatooine]].[^SWCE-162]
+  - [[Mace Windu - Legends|Mace Windu]] is born on [[Haruun Kal - Legends|Haruun Kal]].[^Mace-Windu-Databank-183]
+  - [[Shmi Skywalker Lars - Legends|Shmi Skywalker]] is born on [[Tatooine - Legends|Tatooine]].[^SWCE-184]
 
 - [[71 BBY]]
   - The [[Grand ChikatLik]]—the first [[Prison - Legends|prison]] built on the [[Planet - Legends|planet]] [[Ord Cestus - Legends|Ord Cestus]]—is converted into a [[Hotel - Legends|hotel]].[^Cestus-16]
 
 - [[70 BBY - Legends|70 BBY]]
-  - The [[Kira Run]] is founded, connecting the [[Lazerian system - Legends|Lazerian system]] to the [[Ropagi system - Legends|Ropagi system]].[^Today-is-History-163]
-  - The space station *[[Tatoo III]]* is destroyed over [[Tatooine - Legends|Tatooine]] shortly after completition.[^Galaxy-Guide-7-164]
-  - [[Jorus C'baoth]] is born on [[Bortras - Legends|Bortras]].[^DFR-Sourcebook-165]
+  - The [[Kira Run]] is founded, connecting the [[Lazerian system - Legends|Lazerian system]] to the [[Ropagi system - Legends|Ropagi system]].[^Today-is-History-185]
+  - The space station *[[Tatoo III]]* is destroyed over [[Tatooine - Legends|Tatooine]] shortly after completition.[^Galaxy-Guide-7-186]
+  - [[Jorus C'baoth]] is born on [[Bortras - Legends|Bortras]].[^DFR-Sourcebook-187]
   - [[Seti Ashgad - Legends|Seti Ashgad]] is born.
 
 - [[69 BBY - Legends|69 BBY]]
@@ -1890,25 +2133,25 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Nejaa Halcyon]] is taken as a [[Padawan - Legends|Padawan]] learner.
 
 - [[67 BBY - Legends|67 BBY]]
-  - [[Bail Prestor Organa - Legends|Bail Organa]] of [[Alderaan - Legends|Alderaan]] is born.[^FF140-166]
+  - [[Bail Prestor Organa - Legends|Bail Organa]] of [[Alderaan - Legends|Alderaan]] is born.[^FF140-188]
   - [[Cerea - Legends|Cerea]] establishes contact with the [[Galactic Republic - Legends|Galactic Republic]].
   - [[Ki-Adi-Mundi - Legends|Ki-Adi-Mundi]] completes his [[Jedi - Legends|Jedi]] training.
-  - [[Essara Till - Legends|Essara Till]] is born.[^The-Starfighter-Trap-167]
-  - [[Darth Plagueis - Legends|Darth Plagueis]] kills his master [[Darth Tenebrous - Legends|Darth Tenebrous]] and becomes the sole Dark Lord of the Sith.[^Darth-Plagueis-168]
+  - [[Essara Till - Legends|Essara Till]] is born.[^The-Starfighter-Trap-189]
+  - [[Darth Plagueis - Legends|Darth Plagueis]] kills his master [[Darth Tenebrous - Legends|Darth Tenebrous]] and becomes the sole Dark Lord of the Sith.[^Darth-Plagueis-190]
 
 - [[66 BBY - Legends|66 BBY]]
   - [[Jango Fett - Legends|Jango Fett]] is born on [[Concord Dawn - Legends|Concord Dawn]].
   - [[Radiant VII - Legends|*Radiant VII*]] is built and launched over [[Corellia - Legends|Corellia]].
   - [[Dooku - Legends|Dooku]] and [[Qui-Gon Jinn - Legends|Qui-Gon Jinn]] embark on their last mission as Master and [[Padawan - Legends|Padawan]].
   - [[Shmi Skywalker Lars - Legends|Shmi Skywalker]] is sold into slavery.
-  - [[Dorja]] is born on [[Coruscant - Legends|Coruscant]]. (Approximate date)[^Dorja-Birthdate-169]
+  - [[Dorja]] is born on [[Coruscant - Legends|Coruscant]]. (Approximate date)[^Dorja-Birthdate-191]
 
 - [[65 BBY - Legends|65 BBY]]
   - [[Jan Dodonna - Legends|Jan Dodonna]] is born on [[Commenor - Legends|Commenor]].[^Warfare-48]
-  - [[Bon Tapalo - Legends|Bon Tapalo]] is elected [[Monarch of Naboo - Legends|Monarch of Naboo]], thanks in large part to backing from the [[InterGalactic Banking Clan - Legends|InterGalactic Banking Clan]] and [[Damask Holdings - Legends|Damask Holdings]].[^Darth-Plagueis-168]
+  - [[Bon Tapalo - Legends|Bon Tapalo]] is elected [[Monarch of Naboo - Legends|Monarch of Naboo]], thanks in large part to backing from the [[InterGalactic Banking Clan - Legends|InterGalactic Banking Clan]] and [[Damask Holdings - Legends|Damask Holdings]].[^Darth-Plagueis-190]
   - The Hutts take control of Tatooine, seeing it as a useful point for transferring smuggled goods between the [[Corellian Run - Legends|Corellian Run]] and the [[Triellus Trade Route - Legends|Triellus Trade Route]].[^Atlas-2]
-  - The Dark Jedi [[Maw (Dark Jedi)|Maw]] is born.[^The-Dark-Forces-Saga-4-170]
-  - [[Palpatine - Legends|Palpatine]] becomes Plagueis's apprentice, becoming Darth Sidious.[^Darth-Plagueis-168]
+  - The Dark Jedi [[Maw (Dark Jedi)|Maw]] is born.[^The-Dark-Forces-Saga-4-192]
+  - [[Palpatine - Legends|Palpatine]] becomes Plagueis's apprentice, becoming Darth Sidious.[^Darth-Plagueis-190]
 
 - [[64 BBY - Legends|64 BBY]]
   - [[Qui-Gon Jinn - Legends|Qui-Gon Jinn]] passes the Trials and becomes a [[Jedi Knight - Legends|Jedi Knight]].
@@ -1916,12 +2159,12 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - The [[H'kig]] arrive on [[Rishi - Legends|Rishi]].
 
 - [[62 BBY - Legends|62 BBY]]
-  - [[Quarsh Panaka - Legends|Quarsh Panaka]] is born on [[Naboo - Legends|Naboo]].[^NEGC-171] (Approximate date)[^172]
-  - [[Komari Vosa]] is born. (Approximate date)[^SW-Annual-2008-173]
+  - [[Quarsh Panaka - Legends|Quarsh Panaka]] is born on [[Naboo - Legends|Naboo]].[^NEGC-193] (Approximate date)[^194]
+  - [[Komari Vosa]] is born. (Approximate date)[^SW-Annual-2008-195]
   - The [[Seraph-class urban landspeeder|Flash speeder]] is developed on [[Naboo - Legends|Naboo]].
   - The Fourth [[Galactic Games - Legends|Galactic Games]] are held.
   - The [[R3-series astromech droid - Legends|R3]] series [[Astromech droid - Legends|astromech droid]] is developed around this time.
-  - [[Jocasta Nu - Legends|Jocasta Nu]] joins the [[Jedi Council - Legends|Jedi Council]].[^Jocasta-Nu-Databank-174]
+  - [[Jocasta Nu - Legends|Jocasta Nu]] joins the [[Jedi Council - Legends|Jedi Council]].[^Jocasta-Nu-Databank-196]
 
 - [[61 BBY - Legends|61 BBY]]
   - Followers of the [[H'kig]] religion, fleeing from persecution on their homeworld, settle the planet [[Rishi - Legends|Rishi]].
@@ -1942,7 +2185,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Qui-Gon Jinn - Legends|Qui-Gon Jinn's]] first apprentice passes the Trials and becomes a [[Jedi Knight - Legends|Jedi Knight]]. Qui-Gon becomes a [[Jedi Master - Legends|Jedi Master]] and takes [[Xanatos]] as his second [[Padawan - Legends|Padawan]] learner.
 
 - [[58 BBY - Legends|58 BBY]]
-  - Jango Fett is orphaned when his family of simple farmers is murdered by the [[Death Watch - Legends|Mandalorian Death Watch]]. He is picked up by former Journeyman Protector [[Jaster Mereel]].[^Open-Seasons-175]
+  - Jango Fett is orphaned when his family of simple farmers is murdered by the [[Death Watch - Legends|Mandalorian Death Watch]]. He is picked up by former Journeyman Protector [[Jaster Mereel]].[^Open-Seasons-197]
   - [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] is sent to Tatooine to represent the [[Desilijic - Legends|Desilijic Clan]].
   - [[Mace Windu - Legends|Mace Windu]] is sent to [[Hurikane]] to negotiate with the insectoid-rock humanoids. He makes peace with them and receives purple [[Hurrikaine crystal|Hurrikaine crystals]] that he uses to build his [[Lightsaber - Legends|lightsaber]].
   - The [[Yinchorri - Legends|Yinchorri]] gain representation in the [[Galactic Senate - Legends|Galactic Senate]].
@@ -1980,13 +2223,13 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 
 - [[52 BBY - Legends|52 BBY]]
   - The [[Summertime War]] begins. (Approximate date)
-  - Palpatine's predecessor as [[Senator - Legends|senator]] of [[Naboo - Legends|Naboo]], [[Vidar Kim]], is assassinated on [[Coruscant - Legends|Coruscant]].[^Bloodlines-176]
-  - [[Palpatine - Legends|Palpatine]] is elected to the [[Galactic Senate - Legends|Galactic Senate]] as [[Senator - Legends|Senator]] of [[Naboo - Legends|Naboo]] and the [[Chommell sector - Legends|Chommell sector]].[^Bloodlines-176]
+  - Palpatine's predecessor as [[Senator - Legends|senator]] of [[Naboo - Legends|Naboo]], [[Vidar Kim]], is assassinated on [[Coruscant - Legends|Coruscant]].[^Bloodlines-198]
+  - [[Palpatine - Legends|Palpatine]] is elected to the [[Galactic Senate - Legends|Galactic Senate]] as [[Senator - Legends|Senator]] of [[Naboo - Legends|Naboo]] and the [[Chommell sector - Legends|Chommell sector]].[^Bloodlines-198]
   - [[Oppo Rancisis - Legends|Oppo Rancisis]] begins teaching at the [[Jedi Temple - Legends|Jedi Temple]] on [[Coruscant - Legends|Coruscant]].
   - The Galactic Correctional Authority is formed, and establishes prisons on several worlds including [[Oovo IV - Legends|Oovo IV]].
   - [[Damask Holdings - Legends|Damask Holdings]] ceases operations.
-  - [[Jaster Mereel]] is killed at the [[Battle of Korda Six]].[^Open-Seasons-175]
-  - [[Jango Fett - Legends|Jango Fett]] becomes [[Mandalore (title) - Legends|leader]] of the [[Mandalorian - Legends|Mandalorians]].[^Open-Seasons-175]
+  - [[Jaster Mereel]] is killed at the [[Battle of Korda Six]].[^Open-Seasons-197]
+  - [[Jango Fett - Legends|Jango Fett]] becomes [[Mandalore (title) - Legends|leader]] of the [[Mandalorian - Legends|Mandalorians]].[^Open-Seasons-197]
   - [[Jedi Master - Legends|Jedi Master]] [[Dooku - Legends|Dooku]] mediates an end to the [[Sevarcos Dispute]].
   - [[Jocasta Nu - Legends|Jocasta Nu]] steps down from the [[Jedi Council - Legends|Jedi Council]].
   - [[Jar Jar Binks - Legends|Jar Jar Binks]] is born on [[Naboo - Legends|Naboo]].
@@ -2025,10 +2268,10 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[48 BBY - Legends|48 BBY]]
   - [[Aayla Secura - Legends|Aayla Secura]] is born on [[Ryloth - Legends|Ryloth]].
   - [[Arani Korden]] is born on [[Naboo - Legends|Naboo]].
-  - [[Mon Mothma - Legends|Mon Mothma]] is born on [[Chandrila - Legends|Chandrila]].[^NEGC-171]
+  - [[Mon Mothma - Legends|Mon Mothma]] is born on [[Chandrila - Legends|Chandrila]].[^NEGC-193]
   - [[Toba]] is born on [[Naboo - Legends|Naboo]].
-  - [[Gaen Drommel]] is born on [[Oplovis]].[^WbC-177]
-  - [[Sola Naberrie - Legends|Sola Naberrie]] is born on [[Naboo - Legends|Naboo]].[^FF140-166]
+  - [[Gaen Drommel]] is born on [[Oplovis]].[^WbC-199]
+  - [[Sola Naberrie - Legends|Sola Naberrie]] is born on [[Naboo - Legends|Naboo]].[^FF140-188]
 
 - [[47 BBY - Legends|47 BBY]]
   - [[Sharad Hett]] leaves the [[Jedi Temple - Legends|Jedi Temple]].
@@ -2061,8 +2304,8 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Kol Huro Unrest]].
   - [[Tap-Nar-Pal]] is born on [[Cerea - Legends|Cerea]].
   - The [[Great Clan Wars - Legends|Great Clan Wars]] erupt on [[Mandalore - Legends|Mandalore]].
-  - The Mandalorians are destroyed by a Jedi task force led by [[Count - Legends|Count]] [[Dooku - Legends|Dooku]] in the [[Battle of Galidraan]]. [[Jango Fett - Legends|Jango Fett]] is the only survivor.[^Open-Seasons-175]
-  - [[Mandalorian - Legends|Mandalorian]] [[Myles]] dies on [[Galidraan - Legends|Galidraan]].[^Open-Seasons-175]
+  - The Mandalorians are destroyed by a Jedi task force led by [[Count - Legends|Count]] [[Dooku - Legends|Dooku]] in the [[Battle of Galidraan]]. [[Jango Fett - Legends|Jango Fett]] is the only survivor.[^Open-Seasons-197]
+  - [[Mandalorian - Legends|Mandalorian]] [[Myles]] dies on [[Galidraan - Legends|Galidraan]].[^Open-Seasons-197]
 
 - [[43 BBY - Legends|43 BBY]]
   - [[Jenna Zan Arbor]] begins kidnapping Jedi and other [[Force-sensitive - Legends|Force-sensitives]] to experiment on as a means of studying the Force. She operates primarily in a [[Jenna Zan Arbor's secret laboratory|hidden laboratory]] on [[Simpla-12]].
@@ -2074,7 +2317,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Omo Bouri - Legends|Omo Bouri]] dies.
 
 - [[41 BBY - Legends|41 BBY]]
-  - [[Anakin Skywalker - Legends|Anakin Skywalker]], the [[Chosen One - Legends|Chosen One]] who will bring balance to the Force, is born to a [[Slavery - Legends|slave]] named [[Shmi Skywalker Lars - Legends|Shmi Skywalker]] on an unknown world.[^Star-Wars-The-Ultimate-Visual-Guide-152]
+  - [[Anakin Skywalker - Legends|Anakin Skywalker]], the [[Chosen One - Legends|Chosen One]] who will bring balance to the Force, is born to a [[Slavery - Legends|slave]] named [[Shmi Skywalker Lars - Legends|Shmi Skywalker]] on an unknown world.[^Star-Wars-The-Ultimate-Visual-Guide-174]
   - [[Jedi Master - Legends|Jedi Master]] [[Tahl]] dies on [[New Apsolon - Legends|New Apsolon]].
   - [[Kit Fisto - Legends|Kit Fisto]] takes on Tahl's apprentice, [[Bant Eerin - Legends|Bant Eerin]], as his own apprentice.
   - [[Shea Sadashassa - Legends|Shea Sadashassa]] is born on [[Herdessa - Legends|Herdessa]].
@@ -2084,7 +2327,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[40 BBY - Legends|40 BBY]]
   - [[Finis Valorum - Legends|Finis Valorum]] is elected [[Supreme Chancellor - Legends|Supreme Chancellor]] of the Galactic Republic.
   - [[Aurra Sing - Legends|Aurra Sing]] is kidnapped by [[Sennex]] pirates on [[Ord Namurt]].
-  - [[Barriss Offee - Legends|Barriss Offee]] is born aboard a [[Passenger liner - Legends|starliner]].[^MedStarII-178]
+  - [[Barriss Offee - Legends|Barriss Offee]] is born aboard a [[Passenger liner - Legends|starliner]].[^MedStarII-200]
   - [[Sien Sovv]] is born on [[Sullust - Legends|Sullust]].
 
 - [[39 BBY - Legends|39 BBY]]
@@ -2110,11 +2353,11 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Hiram Drayson - Legends|Hiram Drayson]] is born on [[Chandrila - Legends|Chandrila]].
 
 - [[36 BBY - Legends|36 BBY]]
-  - [[Finis Valorum - Legends|Finis Valorum]] is re-elected [[Supreme Chancellor - Legends|Supreme Chancellor]].[^NEGC-171]
+  - [[Finis Valorum - Legends|Finis Valorum]] is re-elected [[Supreme Chancellor - Legends|Supreme Chancellor]].[^NEGC-193]
   - [[Gilad Pellaeon - Legends|Gilad Pellaeon]] is accepted into the [[Raithal Academy - Legends|Raithal Academy]] at age fifteen.[^Warfare-48]
   - The [[Yam'rii - Legends|Yam'rii]] uprising.
-  - [[Nenevanth Tion]] is born on [[Lianna - Legends|Lianna]].[^14-9-04-179]
-  - [[Ahsoka Tano - Legends|Ahsoka Tano]] is born on [[Shili - Legends|Shili]].[^TCW-TVG-180]
+  - [[Nenevanth Tion]] is born on [[Lianna - Legends|Lianna]].[^14-9-04-201]
+  - [[Ahsoka Tano - Legends|Ahsoka Tano]] is born on [[Shili - Legends|Shili]].[^TCW-TVG-202]
   - [[Horton Salm - Legends|Horton Salm]] is born.
 
 - [[35 BBY - Legends|35 BBY]]
@@ -2131,39 +2374,39 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Anakin Skywalker - Legends|Anakin Skywalker]] begins to build [[C-3PO - Legends|C-3PO]] out of the pieces of several broken protocol droids.
 
 - [[33 BBY - Legends|33 BBY]]
-  - The [[Yinchorri Uprising]] begins.[^Acts-of-War-181]
+  - The [[Yinchorri Uprising]] begins.[^Acts-of-War-203]
   - [[Wilhuff Tarkin - Legends|Wilhuff Tarkin]] becomes [[Lieutenant governor - Legends|Lieutenant Governor]] of [[Eriadu - Legends|Eriadu]].
   - [[Ki-Adi-Mundi - Legends|Ki-Adi-Mundi]] joins the [[Jedi Council - Legends|Jedi Council]].
   - In response to a wave of [[Nebula Front - Legends|Nebula Front]] attacks, the [[Galactic Senate - Legends|Galactic Senate]] grants the [[Trade Federation - Legends|Trade Federation]] the right to arm its ships, in return for [[Hyperspace route - Legends|trade route]] taxation.
-  - [[Nute Gunray - Legends|Nute Gunray]] assumes full control over the Trade Federation in the aftermath of the disastrous [[Eriadu Trade Summit]].[^Cloak-of-Deception-182]
+  - [[Nute Gunray - Legends|Nute Gunray]] assumes full control over the Trade Federation in the aftermath of the disastrous [[Eriadu Trade Summit]].[^Cloak-of-Deception-204]
   - [[Padmé Amidala - Legends|Padmé Amidala]] becomes [[Princess of Theed]].
   - Republic exploration ship *[[Pathfinder III]]* rediscovers [[Yashuvhu - Legends|Yashuvhu]].
   - [[R2-D2 - Legends|R2-D2]] is created.
 
 - [[32 BBY - Legends|32 BBY]]
-  - [[Padmé Amidala - Legends|Padmé Amidala]], former [[Princess of Theed]], is elected [[Queen - Legends|Queen]] of [[Naboo - Legends|Naboo]].[^TPM-183]
-  - As a protest to the increased taxation of trade routes, the [[Trade Federation - Legends|Trade Federation]], under the influence of [[Palpatine - Legends|Darth Sidious]], [[Invasion of Naboo - Legends|blockades, and eventually invades]], [[Naboo - Legends|Naboo]].[^TPM-183]
-  - [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Qui-Gon Jinn - Legends|Qui-Gon Jinn]] are secretly dispatched by Chancellor Valorum to resolve the conflict peacefully. This fails when Viceroy Gunray orders the Jedi to be killed.[^TPM-183]
-  - Jinn and Kenobi flee to the surface of the planet during the early stages of the invasion and rescue [[Queen - Legends|Queen]] [[Padmé Amidala - Legends|Amidala]], along with her political retinue and personal security force. Due to a communications blackout on Naboo, they decide to travel to [[Coruscant - Legends|Coruscant]] to appeal directly to the [[Galactic Senate - Legends|Galactic Senate]] regarding the Trade Federation's invasion.[^TPM-183]
-  - Queen Amidala, the Jedi, and their allies escape Naboo onboard the [[J-type 327 Nubian royal starship - Legends|Naboo Royal Starship]]. However, the ship's [[Hyperdrive - Legends|hyperdrive]] and [[Deflector shield generator - Legends|shield generator]] are both damaged. Though the shields are restored by the [[Astromech droid - Legends|astromech droid]] [[R2-D2 - Legends|R2-D2]], the damage to the hyperdrive forces them to land on the remote world [[Tatooine - Legends|Tatooine]] for repairs.[^TPM-183]
-  - [[Anakin Skywalker - Legends|Anakin Skywalker]], a [[Slavery - Legends|slave boy]], is discovered by [[Qui-Gon Jinn - Legends|Qui-Gon Jinn]] on [[Tatooine - Legends|Tatooine]]. Qui-Gon wins Anakin's freedom by betting against Anakin's owner [[Watto - Legends|Watto]] in the [[Boonta Eve Classic - Legends|Boonta Eve Classic]] podrace, which Anakin himself participates in. The monetary winnings from the race are subsequently used to repair the Naboo Royal Starship's hyperdrive.[^TPM-183]
-  - While on Tatooine, [[Darth - Legends|Darth]] [[Darth Maul - Legends|Maul]] is [[Duel on Tatooine - Legends|encountered]] by Qui-Gon Jinn. This eventually leads to the Jedi Order learning that the Sith have returned.[^TPM-183]
-  - The Queen arrives on Coruscant and addresses the Galactic Senate about the Trade Federation's occupation of Naboo. Due to [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Finis Valorum - Legends|Finis Valorum's]] apparent inability to take direct action to help Naboo, Amidala calls for a [[Vote of No Confidence - Legends|Vote of No Confidence]] in Valorum's leadership. Valorum is promptly impeached the following day.[^TPM-183]
-  - [[Queen - Legends|Queen]] [[Padmé Amidala - Legends|Amidala]] returns to [[Naboo - Legends|Naboo]] and ends a period of disdain between the two predominant species on the planet: [[Human - Legends|Humans]] and [[Gungan - Legends|Gungans]]. The Gungans engage the droid army while the Queen and her security force capture the leaders of the [[Trade Federation - Legends|Trade Federation]]. In the battle, Qui-Gon Jinn is killed by [[Darth Maul - Legends|Darth Maul]], who, in turn, is bisected by [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], but survives. [[Daultay Dofine - Legends|Daultay Dofine]] is killed when the [[Lucrehulk-class battleship - Legends|Droid Control Ship]] is destroyed by Anakin Skywalker.[^TPM-183]
-  - [[Darth Plagueis - Legends|Darth Plagueis]] is killed by his apprentice, [[Palpatine - Legends|Darth Sidious]], who then becomes the new [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]].[^Darth-Plagueis-168]
-  - Following the [[Invasion of Naboo - Legends|Battle of Naboo]], [[Senator - Legends|Senator]] [[Palpatine - Legends|Palpatine]] is elected Supreme Chancellor of the Republic, replacing [[Finis Valorum - Legends|Finis Valorum]].[^TPM-183]
-  - The [[Jedi High Council - Legends|Jedi High Council]] grants [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] the rank of [[Jedi Knight - Legends|Jedi Knight]] and allow him to take on [[Anakin Skywalker - Legends|Anakin Skywalker]] as his [[Padawan - Legends|Padawan]].[^TPM-183]
+  - [[Padmé Amidala - Legends|Padmé Amidala]], former [[Princess of Theed]], is elected [[Queen - Legends|Queen]] of [[Naboo - Legends|Naboo]].[^TPM-205]
+  - As a protest to the increased taxation of trade routes, the [[Trade Federation - Legends|Trade Federation]], under the influence of [[Palpatine - Legends|Darth Sidious]], [[Invasion of Naboo - Legends|blockades, and eventually invades]], [[Naboo - Legends|Naboo]].[^TPM-205]
+  - [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Qui-Gon Jinn - Legends|Qui-Gon Jinn]] are secretly dispatched by Chancellor Valorum to resolve the conflict peacefully. This fails when Viceroy Gunray orders the Jedi to be killed.[^TPM-205]
+  - Jinn and Kenobi flee to the surface of the planet during the early stages of the invasion and rescue [[Queen - Legends|Queen]] [[Padmé Amidala - Legends|Amidala]], along with her political retinue and personal security force. Due to a communications blackout on Naboo, they decide to travel to [[Coruscant - Legends|Coruscant]] to appeal directly to the [[Galactic Senate - Legends|Galactic Senate]] regarding the Trade Federation's invasion.[^TPM-205]
+  - Queen Amidala, the Jedi, and their allies escape Naboo onboard the [[J-type 327 Nubian royal starship - Legends|Naboo Royal Starship]]. However, the ship's [[Hyperdrive - Legends|hyperdrive]] and [[Deflector shield generator - Legends|shield generator]] are both damaged. Though the shields are restored by the [[Astromech droid - Legends|astromech droid]] [[R2-D2 - Legends|R2-D2]], the damage to the hyperdrive forces them to land on the remote world [[Tatooine - Legends|Tatooine]] for repairs.[^TPM-205]
+  - [[Anakin Skywalker - Legends|Anakin Skywalker]], a [[Slavery - Legends|slave boy]], is discovered by [[Qui-Gon Jinn - Legends|Qui-Gon Jinn]] on [[Tatooine - Legends|Tatooine]]. Qui-Gon wins Anakin's freedom by betting against Anakin's owner [[Watto - Legends|Watto]] in the [[Boonta Eve Classic - Legends|Boonta Eve Classic]] podrace, which Anakin himself participates in. The monetary winnings from the race are subsequently used to repair the Naboo Royal Starship's hyperdrive.[^TPM-205]
+  - While on Tatooine, [[Darth - Legends|Darth]] [[Darth Maul - Legends|Maul]] is [[Duel on Tatooine - Legends|encountered]] by Qui-Gon Jinn. This eventually leads to the Jedi Order learning that the Sith have returned.[^TPM-205]
+  - The Queen arrives on Coruscant and addresses the Galactic Senate about the Trade Federation's occupation of Naboo. Due to [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Finis Valorum - Legends|Finis Valorum's]] apparent inability to take direct action to help Naboo, Amidala calls for a [[Vote of No Confidence - Legends|Vote of No Confidence]] in Valorum's leadership. Valorum is promptly impeached the following day.[^TPM-205]
+  - [[Queen - Legends|Queen]] [[Padmé Amidala - Legends|Amidala]] returns to [[Naboo - Legends|Naboo]] and ends a period of disdain between the two predominant species on the planet: [[Human - Legends|Humans]] and [[Gungan - Legends|Gungans]]. The Gungans engage the droid army while the Queen and her security force capture the leaders of the [[Trade Federation - Legends|Trade Federation]]. In the battle, Qui-Gon Jinn is killed by [[Darth Maul - Legends|Darth Maul]], who, in turn, is bisected by [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], but survives. [[Daultay Dofine - Legends|Daultay Dofine]] is killed when the [[Lucrehulk-class battleship - Legends|Droid Control Ship]] is destroyed by Anakin Skywalker.[^TPM-205]
+  - [[Darth Plagueis - Legends|Darth Plagueis]] is killed by his apprentice, [[Palpatine - Legends|Darth Sidious]], who then becomes the new [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]].[^Darth-Plagueis-190]
+  - Following the [[Invasion of Naboo - Legends|Battle of Naboo]], [[Senator - Legends|Senator]] [[Palpatine - Legends|Palpatine]] is elected Supreme Chancellor of the Republic, replacing [[Finis Valorum - Legends|Finis Valorum]].[^TPM-205]
+  - The [[Jedi High Council - Legends|Jedi High Council]] grants [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] the rank of [[Jedi Knight - Legends|Jedi Knight]] and allow him to take on [[Anakin Skywalker - Legends|Anakin Skywalker]] as his [[Padawan - Legends|Padawan]].[^TPM-205]
   - [[Count - Legends|Count]] [[Dooku - Legends|Dooku]] leaves the [[Jedi Order - Legends|Jedi Order]] and disappears, secretly joining [[Palpatine - Legends|Darth Sidious]].[^Jedi-vs-Sith-14]
-  - The creation of a secret [[Cloning - Legends|clone]] army begins on [[Kamino - Legends|Kamino]], under the order placed by Jedi Master [[Sifo-Dyas - Legends|Sifo-Dyas]]. [[Jango Fett - Legends|Jango Fett]] a bounty hunter whose DNA is the specimen for replication, requests an unaltered clone be made for him; he names him [[Boba Fett - Legends|Boba Fett]].[^AotC-184]
-  - Count Dooku murders Sifo-Dyas and becomes [[Dooku - Legends|Darth Tyranus]], the second Sith apprentice of [[Palpatine - Legends|Darth Sidious]].[^The-Lost-One-185]
+  - The creation of a secret [[Cloning - Legends|clone]] army begins on [[Kamino - Legends|Kamino]], under the order placed by Jedi Master [[Sifo-Dyas - Legends|Sifo-Dyas]]. [[Jango Fett - Legends|Jango Fett]] a bounty hunter whose DNA is the specimen for replication, requests an unaltered clone be made for him; he names him [[Boba Fett - Legends|Boba Fett]].[^AotC-206]
+  - Count Dooku murders Sifo-Dyas and becomes [[Dooku - Legends|Darth Tyranus]], the second Sith apprentice of [[Palpatine - Legends|Darth Sidious]].[^The-Lost-One-207]
   - The [[Red Guard]] is formed.
-  - [[Bail Antilles - Legends|Bail Antilles]] retires as [[Senator - Legends|Senator]] of [[Alderaan - Legends|Alderaan]], and is succeeded by [[Bail Prestor Organa - Legends|Bail Organa]].[^Antilles-Databank-186]
-  - [[Rotta - Legends|Rotta]] is born to [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] on [[Tatooine - Legends|Tatooine]].[^TCW-TVG-180]
-  - The [[Yuuzhan Vong]] reach [[The galaxy - Legends|the galaxy]].[^Rogue-Planet-187]
+  - [[Bail Antilles - Legends|Bail Antilles]] retires as [[Senator - Legends|Senator]] of [[Alderaan - Legends|Alderaan]], and is succeeded by [[Bail Prestor Organa - Legends|Bail Organa]].[^Antilles-Databank-208]
+  - [[Rotta - Legends|Rotta]] is born to [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] on [[Tatooine - Legends|Tatooine]].[^TCW-TVG-202]
+  - The [[Yuuzhan Vong]] reach [[The galaxy - Legends|the galaxy]].[^Rogue-Planet-209]
 
 - [[31 BBY - Legends|31 BBY]]
-  - [[Lando Calrissian - Legends|Lando Calrissian]] is born on [[Socorro - Legends|Socorro]].[^Underworld-A-Galaxy-of-Scum-and-Villainy-188]
-  - [[Crix Madine - Legends|Crix Madine]] is born on [[Corellia - Legends|Corellia]].[^DFR-Sourcebook-165]
+  - [[Lando Calrissian - Legends|Lando Calrissian]] is born on [[Socorro - Legends|Socorro]].[^Underworld-A-Galaxy-of-Scum-and-Villainy-210]
+  - [[Crix Madine - Legends|Crix Madine]] is born on [[Corellia - Legends|Corellia]].[^DFR-Sourcebook-187]
   - [[Borsk Fey'lya]] is born on [[Kothlis - Legends|Kothlis]]. (Approximate date)
   - [[Silya Shessaun - Legends|Silya Shessaun]] is elected [[Senator - Legends|Senator]] of [[Thesme]].
   - [[Quinlan Vos - Legends|Quinlan Vos]] is captured by the [[Witches of Dathomir]] and taken as a [[Slavery - Legends|slave]].
@@ -2173,7 +2416,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[30 BBY - Legends|30 BBY]]
   - [[Adi Gallia - Legends|Adi Gallia]], [[Ki-Adi-Mundi - Legends|Ki-Adi-Mundi]] and [[Darth Krayt|A'Sharad Hett]] begin the hunt for [[Aurra Sing - Legends|Aurra Sing]].
   - The [[Jedi Knight - Legends|Jedi Knight]] [[Vergere]] traveled to Zonama Sekot and encountered an advance scouting force of [[Yuuzhan Vong]], which she then left with to prevent any conflict from harming the world.[^Atlas-2]
-  - [[Ysanne Isard]] is born on [[Coruscant - Legends|Coruscant]]. (Approximate date)[^X-Wing-Rogue-Squadron-189]
+  - [[Ysanne Isard]] is born on [[Coruscant - Legends|Coruscant]]. (Approximate date)[^X-Wing-Rogue-Squadron-211]
   - [[Kh'aris Fenn]] attempts a coup on the [[Twi'lek Ruling Council]].
   - Professor [[Rynalla]] attempts to excavate the Bracers of Najus on [[Leritor - Legends|Leritor]].
   - [[Anzat (species)|Anzati]] released from stasis by [[Aayla Secura - Legends|Aayla Secura]] overrun [[Kiffex - Legends|Kiffex]].
@@ -2200,7 +2443,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Cliegg Lars - Legends|Cliegg Lars]] marries [[Shmi Skywalker Lars - Legends|Shmi Skywalker]].
   - [[Radnor - Legends|Radnor]] is struck by a bioplague; the nearby Avoni attempt to conquer it.
   - [[Mon Mothma - Legends|Mon Mothma]] is elected [[Senator - Legends|Senator]] of [[Chandrila - Legends|Chandrila]].
-  - The [[Outbound Flight Project]] departs from [[Yaga Minor - Legends|Yaga Minor]], but is destroyed shortly after by [[Mitth'raw'nuruodo - Legends|Mitth'raw'nuruodo]].[^Outbound-Flight-190]
+  - The [[Outbound Flight Project]] departs from [[Yaga Minor - Legends|Yaga Minor]], but is destroyed shortly after by [[Mitth'raw'nuruodo - Legends|Mitth'raw'nuruodo]].[^Outbound-Flight-212]
   - The [[Sepan Civil War]] begins.
   - [[Reija Momen]] becomes administrator of the [[Intergalactic Communications Center]].
   - Master [[Yarael Poof - Legends|Yarael Poof]] is slain by [[Ashaar Khorda]] while protecting Coruscant from the Infant of Shaa.
@@ -2257,7 +2500,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - Anakin and Padmé, being accompanied by C-3PO and [[R2-D2 - Legends|R2-D2]], travel to Geonosis in a bid to rescue Obi-Wan, but ultimately end up being captured themselves. The three are slated to be executed in Geonosis' [[Petranaki arena (2)|Pentranaki Arena]].
   - The [[First Battle of Geonosis - Legends|First Battle of Geonosis]] begins when [[Mace Windu - Legends|Mace Windu]] leads a [[Jedi assault team - Legends|task force]] of Jedi to rescue Obi-Wan, Anakin and Padmé. In the ensuing clash between the Jedi and the Separatists' battle droids, many Jedi, including High Council member [[Coleman Trebor - Legends|Coleman Trebor]], are killed, and Jango Fett is killed as well. When it appears that the Jedi are going to lose the battle, Master [[Yoda - Legends|Yoda]] arrives with reinforcements: the [[Clone trooper - Legends|clone troopers]] from Kamino. With the timely arrival of the clones, the battle is won by the Republic, but Dooku escapes.
   - The battle on Geonosis marks the official beginning of the [[Clone Wars - Legends|Clone Wars]].
-  - [[Anakin Skywalker - Legends|Anakin Skywalker]] and [[Padmé Amidala - Legends|Padmé Amidala]] marry in secret on Naboo.[^AotC-184]
+  - [[Anakin Skywalker - Legends|Anakin Skywalker]] and [[Padmé Amidala - Legends|Padmé Amidala]] marry in secret on Naboo.[^AotC-206]
   - [[Neeyutnee - Legends|Neeyutnee]] is elected [[Queen - Legends|Queen]] of Naboo.
   - [[Kit Fisto - Legends|Kit Fisto]] is elevated to the [[Jedi High Council - Legends|Jedi High Council]], replacing Coleman Trebor.
 
@@ -2309,36 +2552,36 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Boz Pity - Legends|Boz Pity]] is captured by the Republic.
 
 - [[19 BBY - Legends|19.5 BBY]]
-  - [[Barriss Offee - Legends|Barriss Offee]] falls to the [[Dark side of the Force - Legends|dark side of the Force]] and [[Bombing of the Jedi Temple hangar - Legends|bombs]] the [[Jedi Temple - Legends|Jedi Temple]]. [[Ahsoka Tano - Legends|Ahsoka Tano]] is framed for this crime and is expelled from the Jedi Order. Offee later confesses and Tano is pardoned, but she does not return to the Order, parting on her own way.[^Wrong-Jedi-191]
+  - [[Barriss Offee - Legends|Barriss Offee]] falls to the [[Dark side of the Force - Legends|dark side of the Force]] and [[Bombing of the Jedi Temple hangar - Legends|bombs]] the [[Jedi Temple - Legends|Jedi Temple]]. [[Ahsoka Tano - Legends|Ahsoka Tano]] is framed for this crime and is expelled from the Jedi Order. Offee later confesses and Tano is pardoned, but she does not return to the Order, parting on her own way.[^Wrong-Jedi-213]
   - Beginning of the [[Outer Rim Sieges - Legends|Outer Rim Sieges]].
-  - The [[Sector Governance Decree - Legends|Sector Governance Decree]] is passed.[^RotS-novel-192]
-  - Making use of a secret [[Hyperspace route - Legends|hyperlane]] through the [[Deep Core - Legends|Deep Core]], the [[Confederate Navy - Legends|CIS fleet]] launches an [[Battle of Coruscant - Legends|attack]] on [[Coruscant - Legends|Coruscant]] and captures [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]]. [[Anakin Skywalker - Legends|Anakin Skywalker]] and [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] lead the Republic's defense of Coruscant from space and navigate to the CIS flagship to rescue the Chancellor.[^Labyrinth-of-Evil-193]
+  - The [[Sector Governance Decree - Legends|Sector Governance Decree]] is passed.[^RotS-novel-214]
+  - Making use of a secret [[Hyperspace route - Legends|hyperlane]] through the [[Deep Core - Legends|Deep Core]], the [[Confederate Navy - Legends|CIS fleet]] launches an [[Battle of Coruscant - Legends|attack]] on [[Coruscant - Legends|Coruscant]] and captures [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]]. [[Anakin Skywalker - Legends|Anakin Skywalker]] and [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] lead the Republic's defense of Coruscant from space and navigate to the CIS flagship to rescue the Chancellor.[^Labyrinth-of-Evil-215]
   - Kenobi and Skywalker board the [[Invisible Hand - Legends|*Invisible Hand*]] and rescue the Chancellor. They also encounter [[Count of Serenno - Legends|Count]] [[Dooku - Legends|Dooku]], who is killed by Skywalker. [[General - Legends|General]] [[Grievous - Legends|Grievous]] escapes, and becomes the *de facto* leader of the CIS.
-  - [[Padmé Amidala - Legends|Padmé Amidala]] learns that she is pregnant with her and Anakin's child.[^ROTS-194]
-  - The [[Security Act amendment|Security Act]] is passed by the [[Galactic Senate - Legends|Galactic Senate]], giving the Supreme Chancellor ultimate authority over the Jedi Order and the Republic Armed Forces.[^ROTS-194]
-  - Palpatine appoints Anakin Skywalker as his personal representative on the [[Jedi High Council - Legends|Jedi High Council]], making him the youngest ever member of the High Council at that point. The Council does not grant him the rank of [[Jedi Master - Legends|Jedi Master]], however.[^ROTS-194]
-  - [[Clone Intelligence - Legends|Clone Intelligence]] learns that General Grievous and the [[Separatist Council - Legends|Separatist Council]] are hiding out on [[Utapau - Legends|Utapau]].[^ROTS-194]
-  - Grievous sends the members of the Separatist Council to [[Mustafar - Legends|Mustafar]] while he remains on Utapau.[^ROTS-194]
-  - The [[Battle of Utapau - Legends|Battle of Utapau]] is fought, and Grievous is killed by Obi-Wan Kenobi.[^ROTS-194]
-  - The Jedi Council learns that Chancellor Palpatine is, in fact, Darth Sidious, the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]]. [[Mace Windu - Legends|Mace Windu]], along with fellow Council members [[Kit Fisto - Legends|Kit Fisto]], [[Agen Kolar - Legends|Agen Kolar]], and [[Saesee Tiin - Legends|Saesee Tiin]], attempt to [[Showdown on Coruscant|relieve Palpatine of his duties]], but Palpatine resists and engages the four Jedi in a lightsaber duel, successfully slaying all of them but Windu.[^ROTS-194]
-  - Anakin intervenes as Windu attempts to strike Palpatine down, preventing him from doing so by slicing off Windu's hand. This allows Palpatine to finish Windu off by throwing him out of his window.[^ROTS-194]
-  - Anakin falls to the dark side of the Force and swears himself as Palpatine's [[Sith apprentice - Legends|Sith apprentice]]. Palpatine rechristens him "Darth Vader" and instructs him to lead an [[Operation - Knightfall - Legends|assault]] on the [[Jedi Temple - Legends|Jedi Temple]].[^ROTS-194]
-  - Palpatine issues [[Order 66 - Legends|Order 66]]: the [[Clone trooper - Legends|clone troopers]] across the galaxy turn on their Jedi commanders and kill them, effectively wiping out most of the Jedi Order. This marks the start of the [[Great Jedi Purge - Legends|Great Jedi Purge]].[^ROTS-194]
-  - The [[Declaration of a New Order]]: Palpatine formally reorganizes the Republic into the [[Galactic Empire - Legends|Galactic Empire]], with himself as [[Galactic Emperor - Legends|Emperor]].[^ROTS-194]
-  - Darth Vader travels to Mustafar, where he wipes out the entire Separatist Council, officially ending the [[Clone Wars - Legends|Clone Wars]].[^ROTS-194]
-  - Obi-Wan tracks down Vader and [[Duel on Mustafar - Legends|duels him]]. The duel ends when Obi-Wan severs both of Vader's legs and left arm and leaves him for dead. Despite suffering horrendous burns that leaves him physically and emotionally scarred and disfigured, Vader survives, and is retrieved by Palpatine and brought back to Coruscant. Despite his survival, Vader's injuries are so severe that he is forced to wear a respirator and a [[Darth Vader's armor - Legends|full body suit]] to stay alive.[^ROTS-194]
-  - Padmé is taken to a medical facility on [[Polis Massa - Legends|Polis Massa]], where she gives birth to twins, whom she names [[Luke Skywalker - Legends|Luke]] and [[Leia Organa Solo - Legends|Leia]]. She dies shortly afterwards, having lost the will to live after Anakin's fall to the dark side.[^ROTS-194]
-  - In order to protect them from the Empire, Luke and Leia are split up; Luke is placed in the care of Anakin's stepbrother and stepsister-in law, [[Owen Lars - Legends|Owen]] and [[Beru Whitesun Lars - Legends|Beru Lars]], while Senator [[Bail Prestor Organa - Legends|Bail Organa]] and his wife, [[Breha Organa - Legends|Breha]], agree to raise Leia as their daughter.[^ROTS-194]
-  - Both Obi-Wan and [[Yoda - Legends|Yoda]] enter into exile, with Obi-Wan going to Tatooine and Yoda to [[Dagobah - Legends|Dagobah]].[^ROTS-194]
-  - [[R2-D2 - Legends|R2-D2]] and [[C-3PO - Legends|C-3PO]] are entrusted to Captain [[Raymus Antilles - Legends|Raymus Antilles]]. C-3PO's memory is subsequently [[Memory wipe - Legends|wiped]].[^ROTS-194]
+  - [[Padmé Amidala - Legends|Padmé Amidala]] learns that she is pregnant with her and Anakin's child.[^ROTS-216]
+  - The [[Supreme Command Amendment|Security Act]] is passed by the [[Galactic Senate - Legends|Galactic Senate]], giving the Supreme Chancellor ultimate authority over the Jedi Order and the Republic Armed Forces.[^ROTS-216]
+  - Palpatine appoints Anakin Skywalker as his personal representative on the [[Jedi High Council - Legends|Jedi High Council]], making him the youngest ever member of the High Council at that point. The Council does not grant him the rank of [[Jedi Master - Legends|Jedi Master]], however.[^ROTS-216]
+  - [[Clone Intelligence - Legends|Clone Intelligence]] learns that General Grievous and the [[Separatist Council - Legends|Separatist Council]] are hiding out on [[Utapau - Legends|Utapau]].[^ROTS-216]
+  - Grievous sends the members of the Separatist Council to [[Mustafar - Legends|Mustafar]] while he remains on Utapau.[^ROTS-216]
+  - The [[Battle of Utapau - Legends|Battle of Utapau]] is fought, and Grievous is killed by Obi-Wan Kenobi.[^ROTS-216]
+  - The Jedi Council learns that Chancellor Palpatine is, in fact, Darth Sidious, the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]]. [[Mace Windu - Legends|Mace Windu]], along with fellow Council members [[Kit Fisto - Legends|Kit Fisto]], [[Agen Kolar - Legends|Agen Kolar]], and [[Saesee Tiin - Legends|Saesee Tiin]], attempt to [[Showdown on Coruscant|relieve Palpatine of his duties]], but Palpatine resists and engages the four Jedi in a lightsaber duel, successfully slaying all of them but Windu.[^ROTS-216]
+  - Anakin intervenes as Windu attempts to strike Palpatine down, preventing him from doing so by slicing off Windu's hand. This allows Palpatine to finish Windu off by throwing him out of his window.[^ROTS-216]
+  - Anakin falls to the dark side of the Force and swears himself as Palpatine's [[Sith apprentice - Legends|Sith apprentice]]. Palpatine rechristens him "Darth Vader" and instructs him to lead an [[Operation - Knightfall - Legends|assault]] on the [[Jedi Temple - Legends|Jedi Temple]].[^ROTS-216]
+  - Palpatine issues [[Order 66 - Legends|Order 66]]: the [[Clone trooper - Legends|clone troopers]] across the galaxy turn on their Jedi commanders and kill them, effectively wiping out most of the Jedi Order. This marks the start of the [[Great Jedi Purge - Legends|Great Jedi Purge]].[^ROTS-216]
+  - The [[Declaration of a New Order]]: Palpatine formally reorganizes the Republic into the [[Galactic Empire - Legends|Galactic Empire]], with himself as [[Galactic Emperor - Legends|Emperor]].[^ROTS-216]
+  - Darth Vader travels to Mustafar, where he wipes out the entire Separatist Council, officially ending the [[Clone Wars - Legends|Clone Wars]].[^ROTS-216]
+  - Obi-Wan tracks down Vader and [[Duel on Mustafar - Legends|duels him]]. The duel ends when Obi-Wan severs both of Vader's legs and left arm and leaves him for dead. Despite suffering horrendous burns that leaves him physically and emotionally scarred and disfigured, Vader survives, and is retrieved by Palpatine and brought back to Coruscant. Despite his survival, Vader's injuries are so severe that he is forced to wear a respirator and a [[Darth Vader's armor - Legends|full body suit]] to stay alive.[^ROTS-216]
+  - Padmé is taken to a medical facility on [[Polis Massa - Legends|Polis Massa]], where she gives birth to twins, whom she names [[Luke Skywalker - Legends|Luke]] and [[Leia Organa Solo - Legends|Leia]]. She dies shortly afterwards, having lost the will to live after Anakin's fall to the dark side.[^ROTS-216]
+  - In order to protect them from the Empire, Luke and Leia are split up; Luke is placed in the care of Anakin's stepbrother and stepsister-in law, [[Owen Lars - Legends|Owen]] and [[Beru Whitesun Lars - Legends|Beru Lars]], while Senator [[Bail Prestor Organa - Legends|Bail Organa]] and his wife, [[Breha Organa - Legends|Breha]], agree to raise Leia as their daughter.[^ROTS-216]
+  - Both Obi-Wan and [[Yoda - Legends|Yoda]] enter into exile, with Obi-Wan going to Tatooine and Yoda to [[Dagobah - Legends|Dagobah]].[^ROTS-216]
+  - [[R2-D2 - Legends|R2-D2]] and [[C-3PO - Legends|C-3PO]] are entrusted to Captain [[Raymus Antilles - Legends|Raymus Antilles]]. C-3PO's memory is subsequently [[Memory wipe - Legends|wiped]].[^ROTS-216]
 
 ## [[Imperial Era - Legends|Imperial Period]] (19 BBY-0 BBY)
 
 - [[19 BBY - Legends|19 BBY]]
-  - The newly-formed Galactic Empire begins the process of [[Imperialization - Legends|imperializing]] the galaxy.[^ROTS-194]
-  - Construction begins on the [[DS-1 Orbital Battle Station - Legends|first]] [[Death Star - Legends|Death Star]].[^ROTS-194]
+  - The newly-formed Galactic Empire begins the process of [[Imperialization - Legends|imperializing]] the galaxy.[^ROTS-216]
+  - Construction begins on the [[DS-1 Orbital Battle Station - Legends|first]] [[Death Star - Legends|Death Star]].[^ROTS-216]
   - The *[[Book of Sith]]* is published.[^Book-of-Sith-30]
-  - [[Mon Mothma - Legends|Mon Mothma]] and Bail Organa along with other senators loyal to the [[Galactic Republic - Legends|Galactic Republic]], discuss in secret plans for a Rebellion. This eventually leads to the [[Galactic Civil War - Legends|Galactic Civil War]].[^RotS-novel-192]
+  - [[Mon Mothma - Legends|Mon Mothma]] and Bail Organa along with other senators loyal to the [[Galactic Republic - Legends|Galactic Republic]], discuss in secret plans for a Rebellion. This eventually leads to the [[Galactic Civil War - Legends|Galactic Civil War]].[^RotS-novel-214]
   - The [[Cleansing of New Plympto]] takes place.
   - [[Caamas - Legends|Caamas]] is [[Caamas Firestorm|devastated]] by the Empire.
   - [[Juno Eclipse - Legends|Juno Eclipse]] is born on [[Corulag - Legends|Corulag]].
@@ -2465,7 +2708,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - The [[Service Special]] blaster pistol is developed.
   - [[Slyder]] moves onboard the *[[Star of Empire]]*.
   - [[Navik - Legends|Navik the Red]] attempts to slaughter [[Greedo - Legends|Greedo's]] family, forcing them to flee to [[Nar Shaddaa - Legends|Nar Shaddaa]].
-  - On [[Zelos II]], an attack on the capital city of [[Kryndyn]] by a horde of nocturnal predators resulted in the death of the planet's leaders. In response, [[General - Legends|general]] [[Galleros Nul]] declared a state of emergency and launched a successful counterattack. However, Nul, who had no intention giving up his power, did not lift the state of emergency.[^Planets-of-the-Galaxy-Volume-Two-70-195]
+  - On [[Zelos II]], an attack on the capital city of [[Kryndyn]] by a horde of nocturnal predators resulted in the death of the planet's leaders. In response, [[General - Legends|general]] [[Galleros Nul]] declared a state of emergency and launched a successful counterattack. However, Nul, who had no intention giving up his power, did not lift the state of emergency.[^Planets-of-the-Galaxy-Volume-Two-70-217]
 
 - [[3 BBY - Legends|3 BBY]]
   - [[Juno Eclipse - Legends|Juno Eclipse]] participates in the [[Bombing of Callos]].
@@ -2514,21 +2757,21 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[0 BBY - Legends|0 BBY]]
   - See [[Timeline of the Galactic Civil War#0 BBY|*battles & missions in the Galactic Civil War for this year*]]
   - The last of the [[Houk–Weequay conflicts]] takes place when the Galactic Empire [[Subjugation of Sriluur|subjugates]] [[Sriluur - Legends|Sriluur]].[^Geonosis-33]
-  - The [[Imperial Senate - Legends|Imperial Senate]] is formally disbanded, giving [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] absolute power.[^ANH-196]
-  - The [[DS-1 Orbital Battle Station - Legends|first]] [[Death Star - Legends|Death Star]] finishes construction.[^ANH-196]
-  - [[Despayre]] is [[Destruction of Despayre|destroyed]] by the Death Star in the first official test of the Death Star's [[Superlaser - Legends|superlaser]].[^ANH-196]
-  - The Rebel Alliance claim what they consider to be their first major victory against the Galactic Empire at the [[Battle of Toprawa]], obtaining a full set of [[Death Star plans - Legends|plans]] for the Death Star, which are then transmitted to Princess [[Leia Organa Solo - Legends|Leia Organa]] onboard her personal starship, the [[Tantive IV - Legends|*Tantive IV*]].[^ANH-196]
-  - Princess Leia attempts to deliver the Death Star plans to her adoptive father, [[Bail Prestor Organa - Legends|Bail Organa]], on Alderaan, and also attempts to recruit the exiled Jedi [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] into the Alliance, but is captured by [[Anakin Skywalker - Legends|Darth Vader]] in orbit above [[Tatooine - Legends|Tatooine]] before she can.[^ANH-196]
-  - Leia places the plans into the memory systems of the [[Astromech droid - Legends|astromech droid]] [[R2-D2 - Legends|R2-D2]]. R2-D2, along with the [[Protocol droid - Legends|protocol droid]] [[C-3PO - Legends|C-3PO]], escape to the surface of Tatooine, where they are recovered by a band of [[Jawa - Legends|Jawas]] and subsequently sold to [[Moisture farmer - Legends|moisture farmer]] [[Owen Lars - Legends|Owen Lars]] and his nephew [[Luke Skywalker - Legends|Luke Skywalker]].[^ANH-196]
-  - In an attempt to locate Obi-Wan Kenobi, R2-D2 flees into the [[Jundland Wastes - Legends|Jundland Wastes]], but is recaptured by Luke and C-3PO. The three are attacked by a band of [[Tusken Raider - Legends|Tusken Raiders]], but are subsequently rescued by Kenobi.[^ANH-196]
-  - The [[Desert Sands]] are dispatched to the surface of Tatooine to recover the Death Star plans. Though they are unable to find the plans, they track their last known location to the [[Lars homestead - Legends|Lars homestead]], where they kill both Owen and [[Beru Whitesun Lars - Legends|Beru Lars]]. After this, Luke agrees to help Kenobi return the plans to the Rebel Alliance and announces his intent to become a [[Jedi - Legends|Jedi]].[^ANH-196]
-  - Leia Organa is incarcerated onboard the Death Star. When she fails to yield the location of the Rebel Alliance's hidden base, her home planet, Alderaan, is ordered [[Destruction of Alderaan - Legends|destroyed]] by [[Grand Moff - Legends|Grand Moff]] [[Wilhuff Tarkin - Legends|Wilhuff Tarkin]]. Bail Organa is killed in the planet's destruction.[^ANH-196]
-  - Admiral [[Natasi Daala]] is sent to oversee the [[Maw Installation]] by Grand Moff Tarkin.[^JS-197]
-  - Luke and Obi-Wan acquire the services of [[Han Solo - Legends|Han Solo]] and [[Chewbacca - Legends|Chewbacca]], who agree to take them to Alderaan onboard his ship, the [[Millennium Falcon - Legends|*Millennium Falcon*]]. However, they are captured by the Death Star upon entering the system.[^ANH-196]
-  - Leia Organa is rescued by Luke, Han and Chewbacca. Kenobi confronts Darth Vader for the first time since their [[Duel on Mustafar - Legends|duel]] on [[Mustafar - Legends|Mustafar]] nineteen years previously. He allows himself to be struck down by Vader to buy time for Luke and his friends to escape the Death Star onboard the *Millennium Falcon*, but lives on as a [[Force ghost - Legends|Force ghost]].[^ANH-196]
-  - Luke, Leia, and the droids arrive at the Rebel Alliance's hidden base on [[Yavin 4 - Legends|Yavin 4]], where they subsequently analyze the Death Star plans to discover a potential weakness in the station; they find one in the form of a [[Thermal exhaust port - Legends|thermal exhaust port]].[^ANH-196]
-  - The [[Battle of Yavin - Legends|Battle of Yavin]] begins when the Death Star arrives in the [[Yavin system - Legends|Yavin system]] with intent to destroy Yavin 4. A force of [[T-65 X-wing starfighter - Legends|X-Wing starfighters]] is sent to destroy the Death Star following the successful analysis of the Death Star plans; though many Rebel fighters are destroyed, Luke Skywalker is successful in destroying the station thanks to the timely intervention of Han Solo in the *Millennium Falcon*. Grand Moff Tarkin, who is onboard the Death Star at the time of the station's destruction, is killed. The Alliance's victory at the Battle of Yavin marks a major turning point in the Galactic Civil War.[^ANH-196]
-  - Following the Battle of Yavin, Luke, Han, and Chewbacca all formally join the Rebel Alliance.[^ANH-196]
+  - The [[Imperial Senate - Legends|Imperial Senate]] is formally disbanded, giving [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] absolute power.[^ANH-218]
+  - The [[DS-1 Orbital Battle Station - Legends|first]] [[Death Star - Legends|Death Star]] finishes construction.[^ANH-218]
+  - [[Despayre]] is [[Destruction of Despayre|destroyed]] by the Death Star in the first official test of the Death Star's [[Superlaser - Legends|superlaser]].[^ANH-218]
+  - The Rebel Alliance claim what they consider to be their first major victory against the Galactic Empire at the [[Battle of Toprawa]], obtaining a full set of [[Death Star plans - Legends|plans]] for the Death Star, which are then transmitted to Princess [[Leia Organa Solo - Legends|Leia Organa]] onboard her personal starship, the [[Tantive IV - Legends|*Tantive IV*]].[^ANH-218]
+  - Princess Leia attempts to deliver the Death Star plans to her adoptive father, [[Bail Prestor Organa - Legends|Bail Organa]], on Alderaan, and also attempts to recruit the exiled Jedi [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] into the Alliance, but is captured by [[Anakin Skywalker - Legends|Darth Vader]] in orbit above [[Tatooine - Legends|Tatooine]] before she can.[^ANH-218]
+  - Leia places the plans into the memory systems of the [[Astromech droid - Legends|astromech droid]] [[R2-D2 - Legends|R2-D2]]. R2-D2, along with the [[Protocol droid - Legends|protocol droid]] [[C-3PO - Legends|C-3PO]], escape to the surface of Tatooine, where they are recovered by a band of [[Jawa - Legends|Jawas]] and subsequently sold to [[Moisture farmer - Legends|moisture farmer]] [[Owen Lars - Legends|Owen Lars]] and his nephew [[Luke Skywalker - Legends|Luke Skywalker]].[^ANH-218]
+  - In an attempt to locate Obi-Wan Kenobi, R2-D2 flees into the [[Jundland Wastes - Legends|Jundland Wastes]], but is recaptured by Luke and C-3PO. The three are attacked by a band of [[Tusken Raider - Legends|Tusken Raiders]], but are subsequently rescued by Kenobi.[^ANH-218]
+  - The [[Desert Sands]] are dispatched to the surface of Tatooine to recover the Death Star plans. Though they are unable to find the plans, they track their last known location to the [[Lars homestead - Legends|Lars homestead]], where they kill both Owen and [[Beru Whitesun Lars - Legends|Beru Lars]]. After this, Luke agrees to help Kenobi return the plans to the Rebel Alliance and announces his intent to become a [[Jedi - Legends|Jedi]].[^ANH-218]
+  - Leia Organa is incarcerated onboard the Death Star. When she fails to yield the location of the Rebel Alliance's hidden base, her home planet, Alderaan, is ordered [[Destruction of Alderaan - Legends|destroyed]] by [[Grand Moff - Legends|Grand Moff]] [[Wilhuff Tarkin - Legends|Wilhuff Tarkin]]. Bail Organa is killed in the planet's destruction.[^ANH-218]
+  - Admiral [[Natasi Daala]] is sent to oversee the [[Maw Installation]] by Grand Moff Tarkin.[^JS-219]
+  - Luke and Obi-Wan acquire the services of [[Han Solo - Legends|Han Solo]] and [[Chewbacca - Legends|Chewbacca]], who agree to take them to Alderaan onboard his ship, the [[Millennium Falcon - Legends|*Millennium Falcon*]]. However, they are captured by the Death Star upon entering the system.[^ANH-218]
+  - Leia Organa is rescued by Luke, Han and Chewbacca. Kenobi confronts Darth Vader for the first time since their [[Duel on Mustafar - Legends|duel]] on [[Mustafar - Legends|Mustafar]] nineteen years previously. He allows himself to be struck down by Vader to buy time for Luke and his friends to escape the Death Star onboard the *Millennium Falcon*, but lives on as a [[Force ghost - Legends|Force ghost]].[^ANH-218]
+  - Luke, Leia, and the droids arrive at the Rebel Alliance's hidden base on [[Yavin 4 - Legends|Yavin 4]], where they subsequently analyze the Death Star plans to discover a potential weakness in the station; they find one in the form of a [[Thermal exhaust port - Legends|thermal exhaust port]].[^ANH-218]
+  - The [[Battle of Yavin - Legends|Battle of Yavin]] begins when the Death Star arrives in the [[Yavin system - Legends|Yavin system]] with intent to destroy Yavin 4. A force of [[T-65 X-wing starfighter - Legends|X-Wing starfighters]] is sent to destroy the Death Star following the successful analysis of the Death Star plans; though many Rebel fighters are destroyed, Luke Skywalker is successful in destroying the station thanks to the timely intervention of Han Solo in the *Millennium Falcon*. Grand Moff Tarkin, who is onboard the Death Star at the time of the station's destruction, is killed. The Alliance's victory at the Battle of Yavin marks a major turning point in the Galactic Civil War.[^ANH-218]
+  - Following the Battle of Yavin, Luke, Han, and Chewbacca all formally join the Rebel Alliance.[^ANH-218]
 
 ## After the Battle of Yavin (ABY)
 
@@ -2563,24 +2806,24 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Echo Base - Legends|Echo Base]] is constructed on [[Hoth - Legends|Hoth]] to serve as the Rebel Alliance's primary command center.
 
 - [[3 ABY - Legends|3 ABY]]
-  - The [[Battle of Hoth - Legends|Battle of Hoth]] occurs when the Empire discovers [[Echo Base - Legends|Echo Base]], successfully destroying the base.[^ESB-198]
-  - Admiral [[Kendal Ozzel - Legends|Kendal Ozzel]] is killed by Darth Vader for incompetence and [[Captain - Legends|Captain]] [[Firmus Piett - Legends|Firmus Piett]] assumes command of Vader's fleet.[^ESB-198]
-  - Luke Skywalker discovers Jedi Master [[Yoda - Legends|Yoda]] on [[Dagobah - Legends|Dagobah]], and trains under him. When he receives disturbing visions of the future he halts his training but promises to return.[^ESB-198]
-  - [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] contacts [[Anakin Skywalker - Legends|Darth Vader]] aboard the [[Super Star Destroyer - Legends|Super Star Destroyer]] [[Executor - Legends|*Executor*]] and reveals [[Luke Skywalker - Legends|Luke Skywalker's]] parentage to Vader. Vader suggests a plan to capture and convert Luke rather than kill him as originally suggested. Seeing the potential a more powerful apprentice would have, Palpatine agrees.[^ESB-198]
-  - [[Bespin - Legends|Bespin]] is [[Occupation of Bespin|subjugated]] by the Galactic Empire.[^ESB-198]
-  - Boba Fett captures Han Solo to take him to [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] after Solo is frozen in [[Carbonite - Legends|carbonite]] on [[Cloud City - Legends|Cloud City]]. [[Lando Calrissian - Legends|Lando Calrissian]] joins the Rebel Alliance.[^ESB-198]
-  - Darth Vader [[Duel on Cloud City - Legends|duels]] Luke Skywalker in [[Cloud City - Legends|Cloud City]] and reveals that he is Luke's father.[^ESB-198]
-  - After being driven off Hoth, the Alliance establishes [[Haven Base]] on [[Arbra - Legends|Arbra]].[^SW55-199]
-  - [[Prince - Legends|Prince]] [[Xizor - Legends|Xizor]] is killed by Darth Vader and [[Black Sun - Legends|Black Sun]] collapses.[^SotE-Novel-200]
+  - The [[Battle of Hoth - Legends|Battle of Hoth]] occurs when the Empire discovers [[Echo Base - Legends|Echo Base]], successfully destroying the base.[^ESB-220]
+  - Admiral [[Kendal Ozzel - Legends|Kendal Ozzel]] is killed by Darth Vader for incompetence and [[Captain - Legends|Captain]] [[Firmus Piett - Legends|Firmus Piett]] assumes command of Vader's fleet.[^ESB-220]
+  - Luke Skywalker discovers Jedi Master [[Yoda - Legends|Yoda]] on [[Dagobah - Legends|Dagobah]], and trains under him. When he receives disturbing visions of the future he halts his training but promises to return.[^ESB-220]
+  - [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] contacts [[Anakin Skywalker - Legends|Darth Vader]] aboard the [[Super Star Destroyer - Legends|Super Star Destroyer]] [[Executor - Legends|*Executor*]] and reveals [[Luke Skywalker - Legends|Luke Skywalker's]] parentage to Vader. Vader suggests a plan to capture and convert Luke rather than kill him as originally suggested. Seeing the potential a more powerful apprentice would have, Palpatine agrees.[^ESB-220]
+  - [[Bespin - Legends|Bespin]] is [[Occupation of Bespin|subjugated]] by the Galactic Empire.[^ESB-220]
+  - Boba Fett captures Han Solo to take him to [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] after Solo is frozen in [[Carbonite - Legends|carbonite]] on [[Cloud City - Legends|Cloud City]]. [[Lando Calrissian - Legends|Lando Calrissian]] joins the Rebel Alliance.[^ESB-220]
+  - Darth Vader [[Duel on Cloud City - Legends|duels]] Luke Skywalker in [[Cloud City - Legends|Cloud City]] and reveals that he is Luke's father.[^ESB-220]
+  - After being driven off Hoth, the Alliance establishes [[Haven Base]] on [[Arbra - Legends|Arbra]].[^SW55-221]
+  - [[Prince - Legends|Prince]] [[Xizor - Legends|Xizor]] is killed by Darth Vader and [[Black Sun - Legends|Black Sun]] collapses.[^SotE-Novel-222]
   - See [[Timeline of the Galactic Civil War#3 ABY|*battles & missions in the Galactic Civil War for this year*]]
 
 - [[4 ABY - Legends|4 ABY]]
   - [[Lumiya]] is made an [[Emperor's Hand - Legends|Emperor's Hand]] and travels to [[Ziost - Legends|Ziost]] to learn the ways of the Sith.
-  - Han Solo is rescued from [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] and Jabba is killed by Leia Organa. Boba Fett manages to escape the [[Sarlacc - Legends|sarlacc]], killing it.[^RotJ-201]
-  - [[Yoda - Legends|Yoda]] dies. [[Luke Skywalker - Legends|Luke Skywalker]] learns that [[Leia Organa Solo - Legends|Leia Organa]] is his long-lost twin sister and eventually reveals this information to her.[^RotJ-201]
-  - The [[Battle of Endor - Legends|Battle of Endor]] begins. [[Luke Skywalker - Legends|Luke Skywalker]] surrenders to [[Anakin Skywalker - Legends|Darth Vader]] and the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] successfully destroys the shield generator with the help of the [[Ewok - Legends|Ewoks]]. Luke duels with [[Anakin Skywalker - Legends|Vader]]. Darth Vader/Anakin Skywalker is redeemed to the [[Light side of the Force - Legends|light side of the Force]] by the efforts of Luke Skywalker. Anakin Skywalker kills Palpatine, saving his son's life, and dies on the light side. The prophecy of the [[Chosen One - Legends|Chosen One]] is fulfilled[^RotJ-201] as he brings balance to the Force.
-  - Lando Calrissian, [[Wedge Antilles - Legends|Wedge Antilles]] and [[Nien Nunb - Legends|Nien Nunb]] destroy the [[Death Star II - Legends|second Death Star]], bringing about the defining turning point in the Galactic Civil War. No longer under the sway of its dark Sith rulers, the Empire begins to tear itself apart through warlordism. Admiral Piett dies when the [[Executor - Legends|*Executor*]] crashes into the Death Star.[^RotJ-201]
-  - A celebration across the galaxy begins at the fall of the Empire and the death of [[Palpatine - Legends|Palpatine]]. Still on [[Endor - Legends|Endor]], Luke catches a glimpse of the ghosts of [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], [[Yoda - Legends|Yoda]], and his father, [[Anakin Skywalker - Legends|Anakin Skywalker]] off away from the [[Ewok - Legends|Ewok]] party.[^RotJ-201]
+  - Han Solo is rescued from [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] and Jabba is killed by Leia Organa. Boba Fett manages to escape the [[Sarlacc - Legends|sarlacc]], killing it.[^RotJ-223]
+  - [[Yoda - Legends|Yoda]] dies. [[Luke Skywalker - Legends|Luke Skywalker]] learns that [[Leia Organa Solo - Legends|Leia Organa]] is his long-lost twin sister and eventually reveals this information to her.[^RotJ-223]
+  - The [[Battle of Endor - Legends|Battle of Endor]] begins. [[Luke Skywalker - Legends|Luke Skywalker]] surrenders to [[Anakin Skywalker - Legends|Darth Vader]] and the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] successfully destroys the shield generator with the help of the [[Ewok - Legends|Ewoks]]. Luke duels with [[Anakin Skywalker - Legends|Vader]]. Darth Vader/Anakin Skywalker is redeemed to the [[Light side of the Force - Legends|light side of the Force]] by the efforts of Luke Skywalker. Anakin Skywalker kills Palpatine, saving his son's life, and dies on the light side. The prophecy of the [[Chosen One - Legends|Chosen One]] is fulfilled[^RotJ-223] as he brings balance to the Force.
+  - Lando Calrissian, [[Wedge Antilles - Legends|Wedge Antilles]] and [[Nien Nunb - Legends|Nien Nunb]] destroy the [[Death Star II - Legends|second Death Star]], bringing about the defining turning point in the Galactic Civil War. No longer under the sway of its dark Sith rulers, the Empire begins to tear itself apart through warlordism. Admiral Piett dies when the [[Executor - Legends|*Executor*]] crashes into the Death Star.[^RotJ-223]
+  - A celebration across the galaxy begins at the fall of the Empire and the death of [[Palpatine - Legends|Palpatine]]. Still on [[Endor - Legends|Endor]], Luke catches a glimpse of the ghosts of [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], [[Yoda - Legends|Yoda]], and his father, [[Anakin Skywalker - Legends|Anakin Skywalker]] off away from the [[Ewok - Legends|Ewok]] party.[^RotJ-223]
   - See [[Timeline of the Galactic Civil War#4 ABY|*battles & missions in the Galactic Civil War for this year*]]
   - A small [[Bakura task force|Rebel task force]] responds to a distress call at Bakura. Converting into the [[Alliance of Free Planets]], the Imperial and Alliance forces sign the [[Bakura Truce|*Truce at Bakura*]], a ceasefire to work together to repel the invading [[Ssi-ruu|Ssi-ruuk]].
 
@@ -2633,34 +2876,34 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 
 - [[9 ABY - Legends|9 ABY]]
   - [[Darth Caedus|Jacen]] and [[Jaina Solo Fel|Jaina Solo]] are born to Leia Organa and Han Solo.
-  - Beginning of the [[Thrawn campaign|Thrawn Crisis]]: [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]] returns from the [[Unknown Regions - Legends|Unknown Regions]] and seizes control of the Imperial fleet, managing to recruit Captain [[Gilad Pellaeon - Legends|Gilad Pellaeon]] and the insane Dark Jedi clone [[Joruus C'baoth]] to his cause.[^Heir-138][^Dark-Force-Rising-202][^Last-Command-203]
+  - Beginning of the [[Thrawn campaign|Thrawn Crisis]]: [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]] returns from the [[Unknown Regions - Legends|Unknown Regions]] and seizes control of the Imperial fleet, managing to recruit Captain [[Gilad Pellaeon - Legends|Gilad Pellaeon]] and the insane Dark Jedi clone [[Joruus C'baoth]] to his cause.[^Heir-160][^Dark-Force-Rising-224][^Last-Command-225]
   - Thrawn gains custody of a large portion of the lost [[Katana fleet|*Katana* fleet]].
   - The [[Smugglers' Alliance]] is founded by [[Talon Karrde]] in order to assist the New Republic against Thrawn's forces.
   - The [[Battle of Bilbringi (9 ABY)|Battle of Bilbringi]] is fought: Thrawn is assassinated by his bodyguard, [[Rukh - Legends|Rukh]]. His death marks the end of the Thrawn Crisis.
   - [[Joruus C'baoth]] is killed at [[Mount Tantiss - Legends|Mount Tantiss]] by [[Luke Skywalker - Legends|Luke Skywalker]] and [[Mara Jade Skywalker|Mara Jade]].
   - [[Bestine IV - Legends|Bestine IV]] joins the New Republic.
-  - Obi-Wan Kenobi's spirit moves on.[^Heir-138]
-  - The [[Noghri - Legends|Noghri]] defect to the New Republic when they discover that the Empire has been manipulating them and polluting their world.[^Last-Command-203]
+  - Obi-Wan Kenobi's spirit moves on.[^Heir-160]
+  - The [[Noghri - Legends|Noghri]] defect to the New Republic when they discover that the Empire has been manipulating them and polluting their world.[^Last-Command-225]
   - [[Ysanne Isard]] returns, and helps Rogue Squadron defeat her clone, who is using a warlord to do her dirty work. Isard is killed by [[Iella Wessiri Antilles|Iella Wessiri]] on the *[[Lusankya - Legends|Lusankya]]*, while [[Wedge Antilles - Legends|Wedge Antilles]] kills the clone and warlord.
   - See [[Timeline of the Galactic Civil War#9 ABY|*battles & missions in the Galactic Civil War for this year*]]
 
 - [[10 ABY - Legends|10 ABY]]
   - Luke Skywalker meets [[Kam Solusar]].
   - [[Alema Rar]] is born on [[Ryloth - Legends|Ryloth]]. (Approximate date)
-  - The [[Galactic Empire - Legends|Galactic Empire]] [[Second Battle of Coruscant|recaptures]] Coruscant, but splinters into factions, and fights with each other. The New Republic is forced to hide at [[Pinnacle Base]].[^DE-204]
-  - [[Operation Shadow Hand]]: the Empire is revitalized as the "[[Star Wars - Dark Empire|Dark Empire]]" under the rule of the reborn [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]], who seduces Luke Skywalker to the [[Dark side of the Force - Legends|dark side of the Force]] and makes him his second-in-command. However, Luke turns against him and kills Palpatine with Leia and destroys his flagship [[Eclipse (Eclipse-class)|*Eclipse*]].[^DE-204]
-  - The New Republic wins the [[Battle of Calamari]].[^DE-204]
-  - [[Anakin Solo]] is born to Leia Organa and Han Solo.[^EE-205]
+  - The [[Galactic Empire - Legends|Galactic Empire]] [[Second Battle of Coruscant|recaptures]] Coruscant, but splinters into factions, and fights with each other. The New Republic is forced to hide at [[Pinnacle Base]].[^DE-226]
+  - [[Operation Shadow Hand]]: the Empire is revitalized as the "[[Star Wars - Dark Empire|Dark Empire]]" under the rule of the reborn [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]], who seduces Luke Skywalker to the [[Dark side of the Force - Legends|dark side of the Force]] and makes him his second-in-command. However, Luke turns against him and kills Palpatine with Leia and destroys his flagship [[Eclipse (Eclipse-class)|*Eclipse*]].[^DE-226]
+  - The New Republic wins the [[Battle of Calamari]].[^DE-226]
+  - [[Anakin Solo]] is born to Leia Organa and Han Solo.[^EE-227]
   - See [[Timeline of the Galactic Civil War#10 ABY|*battles & missions in the Galactic Civil War for this year*]]
 
 - [[11 ABY - Legends|11 ABY]]
   - [[Ponc Gavrisom]] is elected to the [[New Republic Senate - Legends|New Republic Senate]].
   - Palpatine returns again, but [[Empatojayos Brand|Empatajayos Brand]] destroys his life-force. Brand dies and Palpatine is ultimately dead, freeing the Empire from Sith rule once again.
-  - [[R2-D2 - Legends|R2-D2]] destroys *[[Eclipse II]]* and the [[Galaxy Gun]], causing the destruction of the Imperial Fleet, and the planet [[Byss - Legends|Byss]], where Palpatine's [[Spaarti cloning cylinder|cloning machines]] were located.[^EE-205][^DE-II-206]
+  - [[R2-D2 - Legends|R2-D2]] destroys *[[Eclipse II]]* and the [[Galaxy Gun]], causing the destruction of the Imperial Fleet, and the planet [[Byss - Legends|Byss]], where Palpatine's [[Spaarti cloning cylinder|cloning machines]] were located.[^EE-227][^DE-II-228]
   - [[Carnor Jax]] briefly reorganizes Palpatine's Dark Empire into the [[Crimson Empire]], but he is killed on [[Yinchorr - Legends|Yinchorr]] before the movement gains any significant traction.
   - The New Republic reoccupies [[Coruscant - Legends|Coruscant]].
   - [[Luke Skywalker - Legends|Luke Skywalker]] establishes the [[Jedi Praxeum]] on [[Yavin 4 - Legends|Yavin 4]], and his sister Leia becomes [[Chief of State (New Republic) - Legends|Chief of State]] of the [[New Republic - Legends|New Republic]].
-  - The [[Battle of Ord Cantrell]] is fought. The last [[Galactic Emperor - Legends|Galactic Emperor]], [[Xandel Carivus]] is executed by [[Kir Kanos]].[^CE-207]
+  - The [[Battle of Ord Cantrell]] is fought. The last [[Galactic Emperor - Legends|Galactic Emperor]], [[Xandel Carivus]] is executed by [[Kir Kanos]].[^CE-229]
   - The planet [[Anoth - Legends|Anoth]] is rediscovered by Luke Skywalker and Admiral [[Gial Ackbar - Legends|Gial Ackbar]].
   - Admiral [[Natasi Daala]] and her fleet of [[Star Destroyer - Legends|Star Destroyers]] emerge from [[Maw Cluster - Legends|the Maw]] after 11 years in isolation.
   - [[Kyp Durron]], under the influence of [[Exar Kun - Legends|Exar Kun]], uses the [[Sun Crusher]] to destroy [[Carida - Legends|Carida]].
@@ -2678,14 +2921,14 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[13 ABY - Legends|13 ABY]]
   - [[Seti Ashgad - Legends|Seti Ashgad]] resurfaces for the first time in nearly three decades and unleashes the [[Death Seed]] plague to try and conquer the galaxy.
   - [[Nien Nunb - Legends|Nien Nunb]] becomes the [[Administrator - Legends|Administrator]] of [[Kessel - Legends|Kessel]].
-  - [[Tahiri Veila]] is born to [[Cassa Veila|Cassa]] and [[Tryst Veila]].[^The-Golden-Globe-208]
+  - [[Tahiri Veila]] is born to [[Cassa Veila|Cassa]] and [[Tryst Veila]].[^The-Golden-Globe-230]
   - [[Adumar - Legends|Adumar]] joins the New Republic as a planetary government.
   - [[Valin Horn]] is born on [[Coruscant - Legends|Coruscant]].
   - See [[Timeline of the Galactic Civil War#13 ABY|*battles & missions in the Galactic Civil War for this year*]]
 
 - [[14 ABY - Legends|14 ABY]]
   - Lord [[Hethrir]] captures Han and Leia's children, but is defeated.
-  - Rise and fall of the [[Disciples of Ragnos]].[^JK-JA-209]
+  - Rise and fall of the [[Disciples of Ragnos]].[^JK-JA-231]
   - Following the [[Confrontation on Crseih Station|collapse]] of the [[Empire Reborn]] movement, and [[Battle of Korriban (Disciples of Ragnos crisis)|destruction]] of Disciples of Ragnos cult, major armed conflict between the New Republic and the Imperial Remnant drops off, turning into almost a cold war.
   - See [[Timeline of the Galactic Civil War#14 ABY|*battles & missions in the Galactic Civil War for this year*]]
 
@@ -2717,7 +2960,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[19 ABY - Legends|19 ABY]]
   - [[Viqi Shesh]] is elected to the [[New Republic Senate - Legends|New Republic Senate]], representing [[Kuat - Legends|Kuat]].
   - The [[Caamas Document Crisis]].
-  - The [[New Republic - Legends|New Republic]] and the last fragment of the Empire sign the [[Pellaeon–Gavrisom Treaty]], ending the 21-year-long [[Galactic Civil War - Legends|Galactic Civil War]].[^Vision-210]
+  - The [[New Republic - Legends|New Republic]] and the last fragment of the Empire sign the [[Pellaeon–Gavrisom Treaty]], ending the 21-year-long [[Galactic Civil War - Legends|Galactic Civil War]].[^Vision-232]
   - See [[Timeline of the Galactic Civil War#19 ABY|*battles & missions in the Galactic Civil War for this year*]]
 
 - [[20 ABY - Legends|20 ABY]]
@@ -2731,7 +2974,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - [[Danni Quee]] joins the [[Extragalactic Society]].
   - [[Darth Caedus|Jacen]] and [[Jaina Solo Fel|Jaina Solo]] join the [[Luke Skywalker - Legends|Luke Skywalker's]] [[Jedi Praxeum]] on [[Yavin 4 - Legends|Yavin 4]].
   - Their younger brother [[Anakin Solo]] joins the [[Junior Jedi Academy|Junior Jedi Class]] of the Academy months later and befriends a young Human girl named [[Tahiri Veila]]. The two young trainees have several adventures, including discovering the [[Golden Globe]] and the ancient Jedi Master [[Ikrit]] and accompanying their [[Melodie]] friend [[Lyric]] to her homeworld of [[Yavin 8 - Legends|Yavin 8]] to undergo an [[Changing Ceremony|important ceremony]]. Anakin later returns to Coruscant where he attended school, developed his piloting skills, and studied under the careful tutelage of [[C-3PO - Legends|C-3PO]].
-  - Luke and Mara Jade Skywalker travel to the [[Unknown Regions - Legends|Unknown Regions]] where they join a [[Chiss - Legends|Chiss]]/[[Empire of the Hand]] mission to locate the remains of the ill-fated [[Galactic Republic - Legends|Old Republic]]/Jedi expedition *[[Outbound Flight]]*. They discover it in an inaccessible region known as the [[Redoubt]] and also learn that the survivors of the Outbound Flight have founded a colony within the wreckage. This combined team also defeats a [[Vagaari - Legends|Vagaari]] attack.[^Survivor-s-Quest-150]
+  - Luke and Mara Jade Skywalker travel to the [[Unknown Regions - Legends|Unknown Regions]] where they join a [[Chiss - Legends|Chiss]]/[[Empire of the Hand]] mission to locate the remains of the ill-fated [[Galactic Republic - Legends|Old Republic]]/Jedi expedition *[[Outbound Flight]]*. They discover it in an inaccessible region known as the [[Redoubt]] and also learn that the survivors of the Outbound Flight have founded a colony within the wreckage. This combined team also defeats a [[Vagaari - Legends|Vagaari]] attack.[^Survivor-s-Quest-172]
   - [[Lando Calrissian - Legends|Lando Calrissian's]] memoir, *[[How to Succeed in Everything]]*, is published.
 
 - [[23 ABY - Legends|23 ABY]]
@@ -2745,13 +2988,13 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[24 ABY - Legends|24 ABY]]
   - The [[Diversity Alliance]] is defeated by the Solo twins.
   - An attempt by [[Czethros]] to return [[Black Sun - Legends|Black Sun]] to its former glory is thwarted by the Solo twins and their Jedi companions.
-  - [[Mon Mothma - Legends|Mon Mothma]] dies.[^TNJO-SbS-211]
+  - [[Mon Mothma - Legends|Mon Mothma]] dies.[^TNJO-SbS-233]
   - [[Lando Calrissian - Legends|Lando Calrissian]] establishes a mining operation in the [[Dubrillion system - Legends|Dubrillion system]].
   - The [[Obi-Wan Kenobi's third lightsaber - Legends|lightsaber]] of [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] is found at [[Bast Castle]] on [[Vjun - Legends|Vjun]].
   - [[Luke Skywalker - Legends|Luke Skywalker]] finds the lost *[[Book of Sith]]* in the ruins of [[Mount Tantiss - Legends|Mount Tantiss]].[^Book-of-Sith-30]
   - [[Yomin Carr]] infiltrates the [[Extragalactic Society]].
-  - [[Jan Dodonna - Legends|Jan Dodonna]] dies.[^NEGC-171]
-  - The [[Cooperative Council of Independent Planetary Governments]] is formed.[^The-Emperor-s-Plague-212]
+  - [[Jan Dodonna - Legends|Jan Dodonna]] dies.[^NEGC-193]
+  - The [[Cooperative Council of Independent Planetary Governments]] is formed.[^The-Emperor-s-Plague-234]
 
 ### [[New Jedi Order era (2)|The New Jedi Order era]] (25 ABY-37 ABY)
 
@@ -2825,68 +3068,68 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 ![Era-leg|80](https://static.wikia.nocookie.net/starwars/images/5/5a/Era-leg.png/revision/latest/scale-to-width-down/800)
 
 - [[37 ABY]]
-  - [[Vestara Khai]] obtained her [[Uvak|uvak]] in a [[Uvak competition|competition]] at [[Presentation]] on the [[Planet - Legends|planet]] [[Kesh - Legends|Kesh]].[^Imprint-213]
+  - [[Vestara Khai]] obtained her [[Uvak|uvak]] in a [[Uvak competition|competition]] at [[Presentation]] on the [[Planet - Legends|planet]] [[Kesh - Legends|Kesh]].[^Imprint-235]
   - The [[Galactic Federation of Free Alliances]] imposed [[Sector Defense Limits]] on its member worlds.[^Warfare-48]
 
 - [[38 ABY]]
-  - [[Shafr Center Press - Legends|The Shafr Center Press]] published *[[The Shafr Anthology of Galactic Language, Second Edition]]*.[^Written-Word-214]
+  - [[Shafr Center Press - Legends|The Shafr Center Press]] published *[[The Shafr Anthology of Galactic Language, Second Edition]]*.[^Written-Word-236]
   - Major [[Mining - Legends|mining]] operations were reestablished on [[Nyriaan - Legends|Nyriaan's]] surface by the [[Corporate Sector Authority - Legends|Corporate Sector Authority]]. Since the CSA avoided [[Yuuzhan Vong War|invasion]] by the [[Yuuzhan Vong]], they were economically and industrially solvent enough to rebuild their old facilities and continue their former operations unhindered.[^Galaxy-of-Intrigue-61]
 
 - [[39 ABY]]
   - The [[Hutt - Legends|Hutts]] refused to join the [[Five Worlds]], remaining independent from both them and the [[Galactic Federation of Free Alliances]].[^Atlas-2]
 
 - [[40 ABY - Legends|40 ABY]]
-  - [[Darth Caedus|Jacen Solo]] and his unofficial apprentice [[Ben Skywalker]] return from a [[Mission to Adumar|dangerous covert mission]] on Adumar.[^LotF-Betrayal-215]
+  - [[Darth Caedus|Jacen Solo]] and his unofficial apprentice [[Ben Skywalker]] return from a [[Mission to Adumar|dangerous covert mission]] on Adumar.[^LotF-Betrayal-237]
   - The [[Galactic Federation of Free Alliances|Galactic Alliance]], in an attempt to silence malcontent among its members, begins a deterrent campaign against [[Corellia - Legends|Corellia]], leaving the galaxy on the edge of a full-scale war. The [[Galactic Alliance Guard]] is created as a result.[^LotF-Bloodlines-1]
-  - [[Gilad Pellaeon - Legends|Gilad Pellaeon]] resigns as Supreme Commander of the Galactic Alliance Defense Force after the creation of the Galactic Alliance Guard. He eventually returns to the [[Imperial Remnant - Legends|Imperial Remnant]] and is reinstated as its leader.[^LotF-Revelation-216]
-  - [[Darth Caedus|Jacen Solo]] falls to the dark side and becomes a Sith apprentice to [[Lumiya]].[^LotF-Betrayal-215]
-  - The first civil war since the [[Galactic Civil War - Legends|Galactic Civil War]] breaks out between the Galactic Alliance on one side, and the [[Confederation]] on the other.[^LotF-Betrayal-215]
+  - [[Gilad Pellaeon - Legends|Gilad Pellaeon]] resigns as Supreme Commander of the Galactic Alliance Defense Force after the creation of the Galactic Alliance Guard. He eventually returns to the [[Imperial Remnant - Legends|Imperial Remnant]] and is reinstated as its leader.[^LotF-Revelation-238]
+  - [[Darth Caedus|Jacen Solo]] falls to the dark side and becomes a Sith apprentice to [[Lumiya]].[^LotF-Betrayal-237]
+  - The first civil war since the [[Galactic Civil War - Legends|Galactic Civil War]] breaks out between the Galactic Alliance on one side, and the [[Confederation]] on the other.[^LotF-Betrayal-237]
   - [[Boba Fett - Legends|Boba Fett]] is forgiven by [[Clan Fett]] and discovers the existence of a clone that [[First Battle of Geonosis - Legends|fought]] at [[Geonosis - Legends|Geonosis]] and lived a further 70 years.[^LotF-Bloodlines-1]
-  - [[Mara Jade Skywalker]] is [[Skirmish on Kavan|killed]] by her nephew [[Darth Caedus|Jacen Solo]].[^LotF-Sacrifice-217]
-  - [[Lumiya]] is [[Duel on Terephon|killed]] by [[Luke Skywalker - Legends|Luke Skywalker]].[^LotF-Sacrifice-217]
-  - [[Darth Caedus|Jacen Solo]] becomes a full Sith Lord, [[Darth Caedus]].[^LotF-Sacrifice-217]
-  - Luke Skywalker forms the [[Jedi Coalition]]; the war becomes a three-way conflict.[^LotF-Inferno-218]
-  - [[Centerpoint Station]] is destroyed due [[Toval Seyah]]'s [[Saboteur - Legends|sabotage]].[^LotF-Fury-219]
+  - [[Mara Jade Skywalker]] is [[Skirmish on Kavan|killed]] by her nephew [[Darth Caedus|Jacen Solo]].[^LotF-Sacrifice-239]
+  - [[Lumiya]] is [[Duel on Terephon|killed]] by [[Luke Skywalker - Legends|Luke Skywalker]].[^LotF-Sacrifice-239]
+  - [[Darth Caedus|Jacen Solo]] becomes a full Sith Lord, [[Darth Caedus]].[^LotF-Sacrifice-239]
+  - Luke Skywalker forms the [[Jedi Coalition]]; the war becomes a three-way conflict.[^LotF-Inferno-240]
+  - [[Centerpoint Station]] is destroyed due [[Toval Seyah]]'s [[Saboteur - Legends|sabotage]].[^LotF-Fury-241]
 
 - [[41 ABY]]
-  - Admiral [[Natasi Daala]] returns to fight in the [[Second Galactic Civil War]].[^LotF-Revelation-216]
-  - [[Gilad Pellaeon - Legends|Gilad Pellaeon]] is killed by [[Tahiri Veila]] at the [[Second Battle of Fondor]].[^LotF-Revelation-216]
-  - [[Darth Caedus]] makes [[Tahiri Veila]] his Sith apprentice.[^LotF-Revelation-216]
-  - [[Isolder]] is [[Battle of Uroro Station|killed]] by [[Darth Caedus]].[^LotF-Invincible-220]
-  - [[Darth Caedus]] is [[Battle of Uroro Station|killed]] by his sister, [[Jaina Solo Fel|Jaina Solo]].[^LotF-Invincible-220]
-  - The Second Galactic Civil War ends.[^LotF-Invincible-220]
-  - Tahiri Veila renounces the Sith ways and becomes a [[Bounty hunter - Legends|bounty hunter]].[^FotJ-Outcast-221]
-  - At the end of the war, [[Natasi Daala]] is named the new [[Chief of State (Galactic Alliance)|Chief of State]] of the Galactic Alliance.[^LotF-Invincible-220]
-  - [[Jagged Fel]] becomes the new leader of the [[Imperial Remnant - Legends|Imperial Remnant]].[^LotF-Invincible-220]
-  - [[Han Solo - Legends|Han]] and [[Leia Organa Solo - Legends|Leia Solo]] adopt their granddaughter, [[Allana Djo Solo]], future Queen Mother of [[Hapes Consortium - Legends|Hapes]].[^LotF-Invincible-220]
-  - [[Ben Skywalker]] is declared a full [[Jedi Knight - Legends|Jedi Knight]].[^LotF-Fury-219]
-  - [[Mirta Gev]] marries [[Ghes Orade]].[^LotF-Revelation-216]
+  - Admiral [[Natasi Daala]] returns to fight in the [[Second Galactic Civil War]].[^LotF-Revelation-238]
+  - [[Gilad Pellaeon - Legends|Gilad Pellaeon]] is killed by [[Tahiri Veila]] at the [[Second Battle of Fondor]].[^LotF-Revelation-238]
+  - [[Darth Caedus]] makes [[Tahiri Veila]] his Sith apprentice.[^LotF-Revelation-238]
+  - [[Isolder]] is [[Battle of Uroro Station|killed]] by [[Darth Caedus]].[^LotF-Invincible-242]
+  - [[Darth Caedus]] is [[Battle of Uroro Station|killed]] by his sister, [[Jaina Solo Fel|Jaina Solo]].[^LotF-Invincible-242]
+  - The Second Galactic Civil War ends.[^LotF-Invincible-242]
+  - Tahiri Veila renounces the Sith ways and becomes a [[Bounty hunter - Legends|bounty hunter]].[^FotJ-Outcast-243]
+  - At the end of the war, [[Natasi Daala]] is named the new [[Chief of State (Galactic Alliance)|Chief of State]] of the Galactic Alliance.[^LotF-Invincible-242]
+  - [[Jagged Fel]] becomes the new leader of the [[Imperial Remnant - Legends|Imperial Remnant]].[^LotF-Invincible-242]
+  - [[Han Solo - Legends|Han]] and [[Leia Organa Solo - Legends|Leia Solo]] adopt their granddaughter, [[Allana Djo Solo]], future Queen Mother of [[Hapes Consortium - Legends|Hapes]].[^LotF-Invincible-242]
+  - [[Ben Skywalker]] is declared a full [[Jedi Knight - Legends|Jedi Knight]].[^LotF-Fury-241]
+  - [[Mirta Gev]] marries [[Ghes Orade]].[^LotF-Revelation-238]
 
 - [[42 ABY]]
-  - [[Qwallo Mode]] vanishes during a mission in the [[Tapani sector - Legends|Tapani sector]].[^FotJ-Outcast-221]
+  - [[Qwallo Mode]] vanishes during a mission in the [[Tapani sector - Legends|Tapani sector]].[^FotJ-Outcast-243]
 
 - [[43 ABY]]
   - [[Han Solo - Legends|Han Solo]] and [[Leia Organa Solo - Legends|Leia Organa Solo]] embark on a journey to investigate into the history of the [[Millennium Falcon - Legends|*Millennium Falcon*]].[^Millennium-63]
-  - [[Jedi - Legends|Jedi]] [[Grand Master - Legends|Grand Master]] [[Luke Skywalker - Legends|Luke Skywalker]] is charged with dereliction of duty by Chief of State [[Natasi Daala]]. Luke is exiled from the New Jedi Order and the Galactic Alliance afterwards and [[Kenth Hamner]] becomes acting Jedi Grand Master.[^FotJ-Outcast-221]
-  - The [[Unification Summit]] is held on [[Coruscant - Legends|Coruscant]] in an effort to reunite the galaxy in the aftermath of the [[Second Galactic Civil War]].[^FotJ-Outcast-221]
-  - Luke Skywalker and his son, [[Ben Skywalker]], embark on a quest to learn more about [[Darth Caedus|Jacen Solo's]] fall to the dark side and encounter the [[Mind Walkers]] of [[Sinkhole Station]].[^FotJ-Abyss-222]
+  - [[Jedi - Legends|Jedi]] [[Grand Master - Legends|Grand Master]] [[Luke Skywalker - Legends|Luke Skywalker]] is charged with dereliction of duty by Chief of State [[Natasi Daala]]. Luke is exiled from the New Jedi Order and the Galactic Alliance afterwards and [[Kenth Hamner]] becomes acting Jedi Grand Master.[^FotJ-Outcast-243]
+  - The [[Unification Summit]] is held on [[Coruscant - Legends|Coruscant]] in an effort to reunite the galaxy in the aftermath of the [[Second Galactic Civil War]].[^FotJ-Outcast-243]
+  - Luke Skywalker and his son, [[Ben Skywalker]], embark on a quest to learn more about [[Darth Caedus|Jacen Solo's]] fall to the dark side and encounter the [[Mind Walkers]] of [[Sinkhole Station]].[^FotJ-Abyss-244]
 
 - [[44 ABY]]
-  - Widespread slave uprisings spread throughout the galaxy, inspired by the [[Freedom Flight]] organization.[^FotJ-Vortex-223]
-  - Galactic Alliance Chief of State [[Natasi Daala]] responds to these revolts with overwhelming and brutal force, leading to Imperial withdrawal from the Unification process.[^FotJ-Allies-224]
-  - The [[New Jedi Order|Jedi Order]] leads a [[Plan Delta|coup]] to overthrow Daala, ending her reign and leading to her imprisonment. Luke Skywalker's exile is ended.[^FotJ-Conviction-225]
+  - Widespread slave uprisings spread throughout the galaxy, inspired by the [[Freedom Flight]] organization.[^FotJ-Vortex-245]
+  - Galactic Alliance Chief of State [[Natasi Daala]] responds to these revolts with overwhelming and brutal force, leading to Imperial withdrawal from the Unification process.[^FotJ-Allies-246]
+  - The [[New Jedi Order|Jedi Order]] leads a [[Plan Delta|coup]] to overthrow Daala, ending her reign and leading to her imprisonment. Luke Skywalker's exile is ended.[^FotJ-Conviction-247]
   - The dark side entity known as [[Abeloth]] manipulates the Galactic Senate to elect [[Rokari Kem]], whom it possesses, as Chief of State. Chief of State Kem is used as a figurehead for Abeloth and the [[Lost Tribe of Sith]] to attempt to rule the galaxy.[^Apocalypse-13]
-  - [[Sinkhole Station]] is destroyed.[^FotJ-Allies-224]
+  - [[Sinkhole Station]] is destroyed.[^FotJ-Allies-246]
   - At the [[Liberation of Coruscant (Lost Tribe of Sith emergence)|Liberation of Coruscant]], the Jedi Order defeats the Lost Tribe of Sith and Abeloth. [[Wynn Dorvan]] is elected as Chief of State in the aftermath.
   - [[Tahiri Veila]] returns to the Jedi Order.[^Apocalypse-13]
   - The Jedi Order is commanded by the [[Galactic Alliance Senate]] to leave Coruscant. The Jedi Temple is abandoned and the Order relocates to the academy on [[Shedu Maad]].[^Apocalypse-13]
-  - [[Boba Fett - Legends|Boba Fett]] helps Daala [[Escape from the Armand Isard Correctional Facility|escape]] from the [[Armand Isard Correctional Facility]], as she begins a campaign of revenge and conquest, intending to conquer the galaxy. The Imperial Remnant, led by Jagged Fel, declares war on Daala's forces.[^FotJ-Conviction-225]
-  - [[Klatooine - Legends|Klatooine]] joins the Galactic Alliance.[^FotJ-Conviction-225]
+  - [[Boba Fett - Legends|Boba Fett]] helps Daala [[Escape from the Armand Isard Correctional Facility|escape]] from the [[Armand Isard Correctional Facility]], as she begins a campaign of revenge and conquest, intending to conquer the galaxy. The Imperial Remnant, led by Jagged Fel, declares war on Daala's forces.[^FotJ-Conviction-247]
+  - [[Klatooine - Legends|Klatooine]] joins the Galactic Alliance.[^FotJ-Conviction-247]
   - [[Jagged Fel]] and [[Jaina Solo Fel|Jaina Solo]] are [[Wedding of Jagged Fel and Jaina Solo|married]].[^Apocalypse-13]
 
 - [[45 ABY]]
-  - The [[Fel Empire]] is founded. (Approximate date)[^Crucible-226]
-  - [[Galactic Exploitation Technologies]] attempts a takeover of the entire galactic economy.[^Crucible-226]
+  - The [[Fel Empire]] is founded. (Approximate date)[^Crucible-248]
+  - [[Galactic Exploitation Technologies]] attempts a takeover of the entire galactic economy.[^Crucible-248]
 
 - [[55 ABY]]
   - The [[Galactic Empire - Legends|Imperial]] polemicist and partisan [[Lenang O'Pali - Legends|Lenang O'Pali]] publishes *[[Mitth'raw'nuruodo Reconsidered - A Patriot's Perspective|Mitth'raw'nuruodo Reconsidered: A Patriot's Perspective]]*, detailing [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn's]] [[Thrawn campaign|role]] in the [[Galactic Civil War - Legends|Galactic Civil War]].[^Warfare-48]
@@ -2898,45 +3141,45 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - The [[MC140 Scythe-class main battle cruiser|MC140 *Scythe*-class battlecruiser]] is first deployed in service.[^Warfare-48]
 
 - [[104 ABY]]
-  - [[R2-D2 - Legends|R2-D2]] tells the [[Keeper of the Whills]] about the [[Skywalker family - Legends|Skywalker family's]] history through the [[Clone Wars - Legends|Clone Wars]] and the [[Galactic Civil War - Legends|Galactic Civil War]].[^TMOSWROTS-227]
+  - [[R2-D2 - Legends|R2-D2]] tells the [[Keeper of the Whills]] about the [[Skywalker family - Legends|Skywalker family's]] history through the [[Clone Wars - Legends|Clone Wars]] and the [[Galactic Civil War - Legends|Galactic Civil War]].[^TMOSWROTS-249]
   - The *[[Byblos Journal of Historical Science]]* publishes *[[Tinker, Tailor, Soldier, Praji]]*, an article on the long history of [[House Praji - Legends|House Praji]].[^Tinker-Tailor-64]
 
 - After 104 ABY
-  - Tweleve paintings are created: *[[Alderaan Refugees]]*, *[[AT-AT Villa]]*, *[[Bad Pet]]*, *[[Bridgeworld Lost]]*, *[[Death Star Drydock]]*, *[[Executor Executes]]*, *[[Green Coruscant]]*, *[[Hunting Overlook]]*, *[[Jedi Museum]]*, *[[Mygeeto Burns]]*, *[[Reclaimed Wreck]]* and *[[Utapau Surrenders]]*.[^Celstia-Galactica-Photografica-228]
+  - Tweleve paintings are created: *[[Alderaan Refugees]]*, *[[AT-AT Villa]]*, *[[Bad Pet]]*, *[[Bridgeworld Lost]]*, *[[Death Star Drydock]]*, *[[Executor Executes]]*, *[[Green Coruscant]]*, *[[Hunting Overlook]]*, *[[Jedi Museum]]*, *[[Mygeeto Burns]]*, *[[Reclaimed Wreck]]* and *[[Utapau Surrenders]]*.[^Celstia-Galactica-Photografica-250]
 
 - [[122 ABY]]
-  - The [[Galactic Federation of Free Alliances]], Jedi Order and [[Yuuzhan Vong]] complete a [[Ossus Project|successful terraforming]] of the war devastated planet [[Ossus - Legends|Ossus]]. As a result, Yuuzhan Vong terraforming technology is implemented on a hundred other planets. The [[One Sith]] sabotages the program, causing renewed hostility to the Yuuzhan Vong and distrust of the Jedi.[^Legacy-0--229]
+  - The [[Galactic Federation of Free Alliances]], Jedi Order and [[Yuuzhan Vong]] complete a [[Ossus Project|successful terraforming]] of the war devastated planet [[Ossus - Legends|Ossus]]. As a result, Yuuzhan Vong terraforming technology is implemented on a hundred other planets. The [[One Sith]] sabotages the program, causing renewed hostility to the Yuuzhan Vong and distrust of the Jedi.[^Legacy-0--251]
 
 - [[127 ABY]]
-  - The [[Fel Empire]] starts a secession movement against the Alliance, in part due to the failure of the Ossus Project.[^Legacy-0-230]
-  - The Empire declares [[Sith–Imperial War|war]] on the Alliance, claiming violations of the [[Treaty of Anaxes]].[^Legacy-0-230]
-  - The Sith form an alliance with the Galactic Empire through the [[Director of Imperial Intelligence]] [[Morrigan Corde|Nyna Calixte]].[^Legacy-0-230]
+  - The [[Fel Empire]] starts a secession movement against the Alliance, in part due to the failure of the Ossus Project.[^Legacy-0-252]
+  - The Empire declares [[Sith–Imperial War|war]] on the Alliance, claiming violations of the [[Treaty of Anaxes]].[^Legacy-0-252]
+  - The Sith form an alliance with the Galactic Empire through the [[Director of Imperial Intelligence]] [[Morrigan Corde|Nyna Calixte]].[^Legacy-0-252]
 
 - [[130 ABY]]
-  - The [[Sith–Imperial War|Sith-Imperial War]] comes to an end when the Galactic Alliance is defeated at [[Coruscant - Legends|Coruscant]] and its remaining territories are absorbed by the Empire which becomes the new galactic government. The Jedi Order is nearly destroyed during a [[Massacre at Ossus|massacre]] at [[Ossus - Legends|Ossus]], with [[Kol Skywalker]] as one of the casualties.[^Legacy-0-230]
-  - The [[Galactic Alliance Remnant]] under Admiral [[Gar Stazi]] begins its campaign against the Empire.[^Legacy-0--229]
-  - The [[One Sith]] turns against Emperor [[Roan Fel]] and his [[Imperial Knight|Imperial Knights]]. [[Darth Krayt]] usurps the Imperial throne, though some parts of the Empire [[Empire-in-exile|remain loyal to Fel]].[^Legacy-1-231]
-  - Beginning of the [[Second Imperial Civil War]].[^Legacy-8-A-232]
+  - The [[Sith–Imperial War|Sith-Imperial War]] comes to an end when the Galactic Alliance is defeated at [[Coruscant - Legends|Coruscant]] and its remaining territories are absorbed by the Empire which becomes the new galactic government. The Jedi Order is nearly destroyed during a [[Massacre at Ossus|massacre]] at [[Ossus - Legends|Ossus]], with [[Kol Skywalker]] as one of the casualties.[^Legacy-0-252]
+  - The [[Galactic Alliance Remnant]] under Admiral [[Gar Stazi]] begins its campaign against the Empire.[^Legacy-0--251]
+  - The [[One Sith]] turns against Emperor [[Roan Fel]] and his [[Imperial Knight|Imperial Knights]]. [[Darth Krayt]] usurps the Imperial throne, though some parts of the Empire [[Empire-in-exile|remain loyal to Fel]].[^Legacy-1-253]
+  - Beginning of the [[Second Imperial Civil War]].[^Legacy-8-A-254]
 
 - [[137 ABY]]
-  - The [[Jedi Academy (Ossus)|Jedi Academy]] on [[Ossus - Legends|Ossus]] is [[Destruction of Ossus Jedi Academy|destroyed]] by the [[One Sith]].[^Legacy-17-233]
-  - The [[Genocide on Dac]] takes place.[^Legacy-22-234]
+  - The [[Jedi Academy (Ossus)|Jedi Academy]] on [[Ossus - Legends|Ossus]] is [[Destruction of Ossus Jedi Academy|destroyed]] by the [[One Sith]].[^Legacy-17-255]
+  - The [[Genocide on Dac]] takes place.[^Legacy-22-256]
   - [[Cade Skywalker]], [[Bounty hunter - Legends|bounty hunter]] and descendant of [[Luke Skywalker - Legends|Luke Skywalker]], lives in self-imposed exile from the Jedi. He begins to rediscover his destiny as a Jedi Knight and as a member of the Skywalker family, and rises to fight the new Sith. He embarks on a series of adventures aboard his starship [[Mynock (Helot-class)|*Mynock*]].
-  - Darth Krayt is killed by [[Darth Wyyrlok (III)]] after the [[Battle on Had Abbadon]], then resurrected on Korriban.[^Legacy-31-235]
+  - Darth Krayt is killed by [[Darth Wyyrlok (III)]] after the [[Battle on Had Abbadon]], then resurrected on Korriban.[^Legacy-31-257]
   - [[Galactic Alliance Remnant]] and Fel [[Empire-in-exile|Empire-in-Exile]] forces unite against [[Darth Krayt's Galactic Empire]].
-  - The spirit of [[Darth Andeddu]] is destroyed for the final time.[^Legacy-27-236]
+  - The spirit of [[Darth Andeddu]] is destroyed for the final time.[^Legacy-27-258]
 
 - [[138 ABY]]
-  - Darth Krayt kills Darth Wyyrlok (III) and regains control of the Empire. The [[Darth Krayt's Sith trooper|Sith Trooper]] project is unveiled.[^Legacy-War-1-237]
-  - The [[Attack on the Hidden Temple|Hidden Jedi Temple falls]], though many of its defenders are able to evacuate.[^Legacy-War-3-238]
-  - Jedi, Galactic Alliance Remnant, and Empire-in-Exile forces [[Battle of Coruscant (Second Imperial Civil War)|launch an assault on Coruscant]], defeating the [[Darth Krayt's Galactic Empire|Krayt Empire]]. Darth Krayt is killed for a final time by Cade Skywalker. [[Emperor - Legends|Emperor]] Roan Fel falls to the dark side and is killed by the [[Imperial Knight|Imperial Knights]].[^Legacy-War-5-239]
-  - [[Marasiah Fel]] becomes Empress.[^Legacy-War-6-240]
-  - The [[Galactic Federation Triumvirate]], consisting of Admiral [[Gar Stazi]], Empress Fel, and Jedi Master [[K'Kruhk]], is formed.[^Legacy-War-6-240]
-  - The One Sith decide on the new strategy of taking over governments planet by planet via infiltration.[^Legacy-War-6-240]
-  - [[Darth Wredd's insurgency]] begins.[^Legacy-1-PotFW-PI-241]
-  - [[Darth Luft]]'s operation to build a hidden Sith fleet in the [[Mon Calamari Orbital Shipyards]] discovered and [[Liberation of Mon Calamari Shipyards|destroyed]].[^Legacy-9-242]
+  - Darth Krayt kills Darth Wyyrlok (III) and regains control of the Empire. The [[Darth Krayt's Sith trooper|Sith Trooper]] project is unveiled.[^Legacy-War-1-259]
+  - The [[Attack on the Hidden Temple|Hidden Jedi Temple falls]], though many of its defenders are able to evacuate.[^Legacy-War-3-260]
+  - Jedi, Galactic Alliance Remnant, and Empire-in-Exile forces [[Battle of Coruscant (Second Imperial Civil War)|launch an assault on Coruscant]], defeating the [[Darth Krayt's Galactic Empire|Krayt Empire]]. Darth Krayt is killed for a final time by Cade Skywalker. [[Emperor - Legends|Emperor]] Roan Fel falls to the dark side and is killed by the [[Imperial Knight|Imperial Knights]].[^Legacy-War-5-261]
+  - [[Marasiah Fel]] becomes Empress.[^Legacy-War-6-262]
+  - The [[Galactic Federation Triumvirate]], consisting of Admiral [[Gar Stazi]], Empress Fel, and Jedi Master [[K'Kruhk]], is formed.[^Legacy-War-6-262]
+  - The One Sith decide on the new strategy of taking over governments planet by planet via infiltration.[^Legacy-War-6-262]
+  - [[Darth Wredd's insurgency]] begins.[^Legacy-1-PotFW-PI-263]
+  - [[Darth Luft]]'s operation to build a hidden Sith fleet in the [[Mon Calamari Orbital Shipyards]] discovered and [[Liberation of Mon Calamari Shipyards|destroyed]].[^Legacy-9-264]
 - [[139 ABY]]
-  - The [[Battle of the Floating World]] is fought. Many One Sith infiltrators from across the galaxy are slain.[^Legacy-Volume2-243]
+  - The [[Battle of the Floating World]] is fought. Many One Sith infiltrators from across the galaxy are slain.[^Legacy-Volume2-265]
   - [[Darth Wredd]] is killed by [[Ania Solo]] and his insurgency ends.
 - [[140 ABY]]
   - [[Ania Solo]], [[Sauk]], [[AG-37]], and [[Jao Assam]] get involved in a firefight.
@@ -3042,181 +3285,203 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 [^Planets-of-the-Galaxy-3-66]: *[[Planets of the Galaxy, Volume Three]]*
 [^KOTOR-Campaign-67]: *[[Knights of the Old Republic Campaign Guide]]*
 [^Korriban-68]: [[Korriban - Planet of Lost Souls|Korriban: Planet of Lost Souls]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100221224446/http://www.wizards.com/default.asp?x=starwars/article/sw20031002korriban)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20031002korriban) is defunct)
-[^Revan-69]: *[[The Old Republic - Revan|The Old Republic: Revan]]*
-[^Golden-Age-70]: *[[Star Wars - Tales of the Jedi – The Golden Age of the Sith|Star Wars: Tales of the Jedi – The Golden Age of the Sith]]*
-[^Evil-Never-Dies-71]: [[Evil Never Dies - The Sith Dynasties|*Evil Never Dies: The Sith Dynasties*]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110604035610/http://www.starwars.com/hyperspace/member/insideronline/88/indexp2.html)) ([original site](http://www.starwars.com/hyperspace/member/insideronline/88/indexp2.html) is defunct)
-[^Crosscurrent-72]: *[[Crosscurrent]]*
-[^Alien-Encounters-73]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Alien Encounters]]" — [[Star Wars Adventure Journal 11|*Star Wars Adventure Journal* 11]]
-[^Hearing-74]: "[[The Hearing]]" — *[[Dark Empire Sourcebook]]*
-[^Paragon-75]: *[[Lost Tribe of the Sith - Paragon|Lost Tribe of the Sith: Paragon]]*
-[^Savior-76]: *[[Lost Tribe of the Sith - Savior|Lost Tribe of the Sith: Savior]]*
-[^Purgatory-77]: *[[Lost Tribe of the Sith - Purgatory|Lost Tribe of the Sith: Purgatory]]*
-[^Timeline-11-78]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Timeline 11 - Rebirth of the Sith Empire|Timeline 11: Rebirth of the Sith Empire]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history))
-[^Pantheon-79]: *[[Lost Tribe of the Sith - Pantheon|Lost Tribe of the Sith: Pantheon]]*
-[^Red-Harvest-80]: [[Red Harvest (novel)|*Red Harvest*]]
-[^Buried-Power-81]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Mission: "Buried Power" on Dromund Kaas
-[^Dangerous-82]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[The Most Dangerous Foe]]" — [[Star Wars Adventure Journal 11|*Star Wars Adventure Journal* 11]]
-[^TOR-83]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
-[^Strongholds-84]: *[[Strongholds of Resistance]]*
-[^Tales-Companion-85]: *[[Tales of the Jedi Companion]]*
-[^Wingmaw-86]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Wingmaw"
-[^87]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Conversation with Archiban Kimble: "So Near, Yet So Far"
-[^Darvannis-88]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Darvannis"
-[^New-Droids-89]: *[[The New Essential Guide to Droids]]*
-[^Beast-Wars-1-90]: [[Tales of the Jedi 1|*Tales of the Jedi* 1]]
-[^Dynamet-General-91]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Dynamet General"
-[^Beast-Wars-2-92]: [[Tales of the Jedi 2|*Tales of the Jedi* 2]]
-[^Imperial-Citadel-93]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Imperial Citadel"
-[^94]: Andur Sunrider leaves [[H'ratth]] for [[Ambria - Legends|Ambria]] in [[3999 BBY]] per [[Tales of the Jedi 3|*Tales of the Jedi* 3]]. The *[[Tales of the Jedi Companion]]* says that 2 years prior (4001 BBY), Andur went to H'ratth, and six years prior to that (4007 BBY), he saw the Force ghost of his grandfather Jev, who the Companion says disappeared on a mission a year prior to that (4008 BBY). If you start at 3999 and count back the number of years (2, then 6, then 1) you arrive at 4008 BBY, which has to be the year of Jev's death, given that he appeared to Andur in ghost form a year later (4007 BBY).
-[^Tales-4-95]: [[Tales of the Jedi 4|*Tales of the Jedi* 4]]
-[^Player-Tapani-96]: *[[Player's Guide to Tapani]]*
-[^Wraith-97]: *[[X-Wing - Wraith Squadron|X-Wing: Wraith Squadron]]*
-[^Flashpoint-98]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 279 ("Flashpoint")
-[^Saga-99]: *[[Star Wars - Tales of the Jedi – The Saga of Nomi Sunrider|Star Wars: Tales of the Jedi – The Saga of Nomi Sunrider]]*
-[^DLS-1-100]: [[Tales of the Jedi – Dark Lords of the Sith 1|*Tales of the Jedi – Dark Lords of the Sith* 1]]
-[^DLS-2-101]: [[Tales of the Jedi – Dark Lords of the Sith 2|*Tales of the Jedi – Dark Lords of the Sith* 2]]
-[^DLS-3-102]: [[Tales of the Jedi – Dark Lords of the Sith 3|*Tales of the Jedi – Dark Lords of the Sith* 3]]
-[^DLS-5-103]: [[Tales of the Jedi – Dark Lords of the Sith 5|*Tales of the Jedi – Dark Lords of the Sith* 5]]
-[^DLS-4-104]: [[Tales of the Jedi – Dark Lords of the Sith 4|*Tales of the Jedi – Dark Lords of the Sith* 4]]
-[^DLS-6-105]: [[Tales of the Jedi – Dark Lords of the Sith 6|*Tales of the Jedi – Dark Lords of the Sith* 6]]
-[^Sith-War-6-106]: [[Tales of the Jedi – The Sith War 6|*Tales of the Jedi – The Sith War* 6]]
-[^Shadows-and-Light-107]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Shadows and Light]]" — [[Star Wars Tales 23|*Star Wars Tales* 23]]
-[^KOTOR-9-108]: [[Knights of the Old Republic 9|*Knights of the Old Republic* 9]]
-[^KOTOR-46-109]: [[Knights of the Old Republic 46|*Knights of the Old Republic* 46]]
-[^KOTOR-48-110]: [[Knights of the Old Republic 48|*Knights of the Old Republic* 48]]
-[^KOTOR-24-111]: [[Knights of the Old Republic 24|*Knights of the Old Republic* 24]]
-[^Handbook-112]: *[[Star Wars - Knights of the Old Republic Handbook|Star Wars: Knights of the Old Republic Handbook]]*
-[^KOTOR-18-113]: [[Knights of the Old Republic 18|*Knights of the Old Republic* 18]]
-[^Prime-114]: "[[The Taris Holofeed - Prime Edition|The Taris Holofeed: Prime Edition]]" — [[Star Wars - Knights of the Old Republic - Rebellion flip-book|*Star Wars: Knights of the Old Republic/Rebellion* flip-book]]
-[^KotOR1-C-P1-115]: [[Knights of the Old Republic 1|*Knights of the Old Republic* 1]]
-[^KotOR34-V-P3-116]: [[Knights of the Old Republic 34|*Knights of the Old Republic* 34]]
-[^KOTOR-II-117]: *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
-[^Sobrik-118]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Sobrik"
-[^Timeline-7-119]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Timeline 7 - Peace for the Republic_|Timeline 7: Peace for the Republic?]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history))
-[^K-lor-slug-120]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "K'lor'slug"
-[^Ikoral-121]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Darth Ikoral"
-[^Timeline-4-122]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Timeline 4 - The Empire Changes Strategy|Timeline 4: The Empire Changes Strategy]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history))
-[^Shelter-123]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* — Republic Mission: "Shelter from the Storm" on Makeb
-[^Deceived-124]: *[[The Old Republic - Deceived|The Old Republic: Deceived]]*
-[^Gnost-Dural-125]: [[The Journal of Master Gnost-Dural (real-life book)|*The Journal of Master Gnost-Dural*]]
-[^Operation-Salvage-126]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Republic Mission: "Operation Salvage" on Taris
-[^Tython-Jedi-Temple-127]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Jedi Temple (Tython)"
-[^Annihilation-128]: *[[The Old Republic - Annihilation|The Old Republic: Annihilation]]*
-[^The-Jedi-Path-129]: [[Star Wars - The Jedi Path|*The Jedi Path: A Manual for Students of the Force*]]
-[^Vandelhelm-130]: [[Vandelhelm - Enemies and Alloys|Vandelhelm: Enemies and Alloys]]: [Part 1: File Vandelhelm-LC/hsnn](https://web.archive.org/web/20100226133225/http://www.wizards.com/default.asp?x=starwars/article/sw200403041vandelhelm) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw200403041vandelhelm) is defunct)
-[^Galactic-Battlegrounds-131]: *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*
-[^Courtship-132]: *[[The Courtship of Princess Leia]]*
-[^Files-Antilles-133]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[From the Files of Corellia Antilles]]" — [[Star Wars Adventure Journal 14|*Star Wars Adventure Journal* 14]]
-[^Pandemonium-134]: *[[Lost Tribe of the Sith - Pandemonium|Lost Tribe of the Sith: Pandemonium]]*
-[^Spiral-135]: *[[Star Wars - Lost Tribe of the Sith — Spiral|Star Wars: Lost Tribe of the Sith — Spiral]]*
-[^Complete-Locations-136]: [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
-[^Priole-137]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Priole Danna Festival Still a Go](https://web.archive.org/web/20130728121252/http://www.holonetnews.com/45/life/13228_1.html) — [[HoloNet News Vol. 531 45|*HoloNet News Vol. 531* #45]]  ([original site](http://www.holonetnews.com/45/life/13228_1.html) is defunct)
-[^Heir-138]: *[[Heir to the Empire]]*
-[^Gazetteer-139]: [[The Knight Errant Gazetteer|Essential Atlas Extra: The Knight Errant Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter))
-[^TOSWFF-128-140]: [[The Official Star Wars Fact File 128|*The Official Star Wars Fact File* 128]]
-[^Kalara-141]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Amulet of Kalara")
-[^Dark-Times-11-142]: [[Dark Times 11|*Dark Times* 11]]
-[^Lan-Barell-143]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Lan Barell (article)|Lan Barell]]" — [[Star Wars Adventure Journal 1|*Star Wars Adventure Journal* 1]]
-[^Hathrox-144]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 25 ("Hathrox III")
-[^Defenders-of-the-Dead-145]: *[[Jedi Apprentice - The Defenders of the Dead|Jedi Apprentice: The Defenders of the Dead]]*
-[^Knight-Errant-146]: [[Knight Errant (novel)|*Knight Errant*]]
-[^Rule-of-Two-147]: *[[Darth Bane - Rule of Two|Darth Bane: Rule of Two]]*
-[^Path-of-Destruction-148]: *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]*
-[^Chiss-law-date-149]: The [[Defensive-only doctrine|defensive-only doctrine]] is established to be 1,000 years old during the events of *[[Survivor's Quest]]*, which takes place in [[22 ABY - Legends|22 ABY]] per *[[The Essential Reader's Companion]]*. Therefore, it must have been established around 978 BBY.
-[^Survivor-s-Quest-150]: *[[Survivor's Quest]]*
-[^Crisis-on-Naboo-151]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis on Naboo]]"
-[^Star-Wars-The-Ultimate-Visual-Guide-152]: *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
-[^Gravid-date-153]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Major Character Birth Years](https://web.archive.org/web/20090119212402/https://blogs.starwars.com/holocron/13/comments) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/13/comments) is defunct) establishes that [[Padmé Amidala - Legends|Padmé Amidala]] was born 46 years before the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to [[46 BBY - Legends|46 BBY]] per *[[The New Essential Chronology]]*. [[Darth Plagueis (novel)|*Darth Plagueis*]] (25: The Discreet Charm of the Meritocracy) states that Padmé Amidala "has only just turned thirteen" and that Gravid's reign "elapsed some five [[Standard century - Legends|centuries]] earlier" which would place the quote regarding Gravid's death in [[33 BBY - Legends|33 BBY]]. Thus, this article assumes that Gravid [[Death - Legends|died]] around [[533 BBY]].
-[^Planets-of-the-Galaxy-Volume-Two-22-154]: *[[Planets of the Galaxy, Volume Two]]* states that this occurred "three hundred years ago." The book states on page 3 that "the information gathered here represents the state of the planets two years after the [[Battle of Endor - Legends|Battle of Endor]]." The Battle of Endor occurred in [[4 ABY - Legends|4 ABY]]. Therefore, simple math places this event in 296 BBY.
-[^TUR-155]: *[[The Unknown Regions]]*
-[^TABS-156]: *[[The Truce at Bakura Sourcebook]]*
-[^TJAS-157]: *[[The Jedi Academy Sourcebook]]*
-[^Godking-158]: "[[Tests of the Godking]]" — *[[Star Wars Campaign Pack]]*
-[^Jedi-Apprentice-The-Fight-for-Truth-159]: [[Yoda - Legends|Yoda]] states in *[[Jedi Apprentice - The Fight for Truth|Jedi Apprentice: The Fight for Truth]]* that no one has landed on the planet in thirty years.
-[^Cracken-s-Rebel-Operatives-160]: *[[Cracken's Rebel Operatives]]*
-[^Mace-Windu-Databank-161]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Windu, Mace](https://web.archive.org/web/20110707053717/http://starwars.com/databank/character/macewindu/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/macewindu/index.html) is defunct)
-[^SWCE-162]: *[[Star Wars Character Encyclopedia]]*
-[^Today-is-History-163]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Today in History](https://web.archive.org/web/20130728121955/http://www.holonetnews.com/52) — [[HoloNet News Vol. 531 52|*HoloNet News Vol. 531* #52]]  ([original site](http://www.holonetnews.com/52) is defunct)
-[^Galaxy-Guide-7-164]: *[[Galaxy Guide 7 - Mos Eisley|Galaxy Guide 7: Mos Eisley]]*
-[^DFR-Sourcebook-165]: *[[Dark Force Rising Sourcebook]]*
-[^FF140-166]: [[The Official Star Wars Fact File 140|*The Official Star Wars Fact File* 140]] FAM 1-2: Skywalker Family Tree
-[^The-Starfighter-Trap-167]: ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800) "[[The Starfighter Trap]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
-[^Darth-Plagueis-168]: [[Darth Plagueis (novel)|*Darth Plagueis*]]
-[^Dorja-Birthdate-169]: *[[Dark Force Rising Sourcebook]]* gives Dorja an age of "75+" at the [[Time - Legends|time]] of the [[Thrawn campaign]], which is dated to [[9 ABY - Legends|9 ABY]] by *[[The New Essential Chronology]]*. Therefore, Dorja's [[Reproduction - Legends|birth]] [[Standard year - Legends|year]] would be in [[65 BBY - Legends|65 BBY]] or earlier.
-[^The-Dark-Forces-Saga-4-170]: [[The Dark Forces Saga]]: [Part 4: Of the Crudest Matter](https://web.archive.org/web/20100430201940/http://www.wizards.com/default.asp?x=starwars/article/sw20050526a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050526a) is defunct)
-[^NEGC-171]: *[[The New Essential Guide to Characters]]*
-[^172]: The [[Star Wars - Episode II Attack of the Clones (novelization)|novelization]] of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] establishes [[Quarsh Panaka - Legends|Quarsh Panaka]] to be in his forties at the time of the [[First Battle of Geonosis - Legends|Battle of Geonosis]], which *[[The New Essential Chronology]]* places in [[22 BBY - Legends|22 BBY]]. Using simple math based upon this confirmed date, Panaka's birth year can be pinpointed to c. 62 BBY.
-[^SW-Annual-2008-173]: *[[Star Wars Annual 2008]]*
-[^Jocasta-Nu-Databank-174]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Nu, Jocasta](https://web.archive.org/web/20101129154218/http://starwars.com/databank/character/jocastanu/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/jocastanu/index.html) is defunct)
-[^Open-Seasons-175]: *[[Star Wars - Jango Fett - Open Seasons|Star Wars: Jango Fett: Open Seasons]]*
-[^Bloodlines-176]: [[Republic 64|*Republic* 64]]
-[^WbC-177]: [[Wanted by Cracken (sourcebook)|*Wanted by Cracken*]]
-[^MedStarII-178]: *[[MedStar II - Jedi Healer|MedStar II: Jedi Healer]]*
-[^14-9-04-179]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Republic HoloNet News Core Edition 14 - 9 - 04|Republic HoloNet News Core Edition 14:9:04]]" — [[Star Wars Insider 70|*Star Wars Insider* 70]]
-[^TCW-TVG-180]: *[[Star Wars - The Clone Wars - The Visual Guide|Star Wars: The Clone Wars: The Visual Guide]]*
-[^Acts-of-War-181]: *[[Star Wars - Jedi Council - Acts of War|Star Wars: Jedi Council: Acts of War]]*
-[^Cloak-of-Deception-182]: *[[Cloak of Deception]]*
-[^TPM-183]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^AotC-184]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^The-Lost-One-185]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lost One]]"
-[^Antilles-Databank-186]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Antilles, Bail](https://web.archive.org/web/20100209183544/http://starwars.com/databank/character/bailantilles/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/bailantilles/index.html) is defunct)
-[^Rogue-Planet-187]: *[[Rogue Planet]]*
-[^Underworld-A-Galaxy-of-Scum-and-Villainy-188]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Underworld - A Galaxy of Scum and Villainy|Underworld: A Galaxy of Scum and Villainy]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
-[^X-Wing-Rogue-Squadron-189]: *[[X-Wing - Rogue Squadron|X-Wing: Rogue Squadron]]*
-[^Outbound-Flight-190]: [[Outbound Flight (novel)|*Outbound Flight*]]
-[^Wrong-Jedi-191]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Wrong Jedi]]"
-[^RotS-novel-192]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars*: Episode III *Revenge of the Sith* novelization]]
-[^Labyrinth-of-Evil-193]: *[[Labyrinth of Evil]]*
-[^ROTS-194]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^Planets-of-the-Galaxy-Volume-Two-70-195]: *[[Planets of the Galaxy, Volume Two]]* states that this occurred "10 years ago," and that "the information gathered here represents the state of the planets two years after the [[Battle of Endor - Legends|Battle of Endor]]." The Battle of Endor occurred in [[4 ABY - Legends|4 ABY]]. Therefore, simple math places this event in 4 BBY.
-[^ANH-196]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
-[^JS-197]: *[[Jedi Search]]*
-[^ESB-198]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
-[^SW55-199]: [[Star Wars (1977) 55|*Star Wars* (1977) 55]]
-[^SotE-Novel-200]: [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]]
-[^RotJ-201]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
-[^Dark-Force-Rising-202]: *[[Dark Force Rising]]*
-[^Last-Command-203]: *[[The Last Command]]*
-[^DE-204]: *[[Star Wars - Dark Empire|Star Wars: Dark Empire]]*
-[^EE-205]: *[[Star Wars - Empire's End|Star Wars: Empire's End]]*
-[^DE-II-206]: *[[Star Wars - Dark Empire II|Star Wars: Dark Empire II]]*
-[^CE-207]: *[[Star Wars - Crimson Empire II - Council of Blood|Star Wars: Crimson Empire II: Council of Blood]]*
-[^The-Golden-Globe-208]: *[[Junior Jedi Knights - The Golden Globe|Junior Jedi Knights: The Golden Globe]]*
-[^JK-JA-209]: *[[Star Wars - Jedi Knight - Jedi Academy|Star Wars: Jedi Knight: Jedi Academy]]*
-[^Vision-210]: *[[Vision of the Future]]*
-[^TNJO-SbS-211]: *[[The New Jedi Order - Star by Star|The New Jedi Order: Star by Star]]*
-[^The-Emperor-s-Plague-212]: *[[Young Jedi Knights - The Emperor's Plague|Young Jedi Knights: The Emperor's Plague]]*
-[^Imprint-213]: "[[Imprint]]"
-[^Written-Word-214]: [[The Written Word]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/source/writtenword/index.html?page=1)) (content obsolete and backup link not available)
-[^LotF-Betrayal-215]: *[[Legacy of the Force - Betrayal|Legacy of the Force: Betrayal]]*
-[^LotF-Revelation-216]: *[[Legacy of the Force - Revelation|Legacy of the Force: Revelation]]*
-[^LotF-Sacrifice-217]: *[[Legacy of the Force - Sacrifice|Legacy of the Force: Sacrifice]]*
-[^LotF-Inferno-218]: *[[Legacy of the Force - Inferno|Legacy of the Force: Inferno]]*
-[^LotF-Fury-219]: *[[Legacy of the Force - Fury|Legacy of the Force: Fury]]*
-[^LotF-Invincible-220]: *[[Legacy of the Force - Invincible|Legacy of the Force: Invincible]]*
-[^FotJ-Outcast-221]: *[[Fate of the Jedi - Outcast|Fate of the Jedi: Outcast]]*
-[^FotJ-Abyss-222]: *[[Fate of the Jedi - Abyss|Fate of the Jedi: Abyss]]*
-[^FotJ-Vortex-223]: *[[Fate of the Jedi - Vortex|Fate of the Jedi: Vortex]]*
-[^FotJ-Allies-224]: *[[Fate of the Jedi - Allies|Fate of the Jedi: Allies]]*
-[^FotJ-Conviction-225]: *[[Fate of the Jedi - Conviction|Fate of the Jedi: Conviction]]*
-[^Crucible-226]: [[Crucible (novel)|*Crucible*]]
-[^TMOSWROTS-227]: *[[The Making of Star Wars Revenge of the Sith]]*
-[^Celstia-Galactica-Photografica-228]: "[[Celestia Galactica Photografica]]" was included in *[[Star Wars Legends Epic Collection - Legacy Vol. 4|Star Wars Legends Epic Collection: Legacy Vol. 4]]*, which describes the stories it contains as taking place more than a [[Standard century - Legends|century]] after the events of [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]. That film took place in [[4 ABY - Legends|4 ABY]] according to *[[The Essential Atlas]]*, meaning that all [[Painting - Legends|paintings]] in "Celestia Galactica Photografica" must have been created after [[104 ABY]].
-[^Legacy-0--229]: [[Star Wars - Legacy (2006) 0½|*Star Wars: Legacy* (2006) 0½]]
-[^Legacy-0-230]: [[Star Wars - Legacy (2006) 0|*Star Wars: Legacy* (2006) 0]]
-[^Legacy-1-231]: [[Legacy (2006) 1|*Legacy* (2006) 1]]
-[^Legacy-8-A-232]: [[Legacy (2006) 8|*Legacy* (2006) 8]]
-[^Legacy-17-233]: [[Legacy (2006) 17|*Legacy* (2006) 17]]
-[^Legacy-22-234]: [[Legacy (2006) 22|*Legacy* (2006) 22]]
-[^Legacy-31-235]: [[Legacy (2006) 31|*Legacy* (2006) 31]]
-[^Legacy-27-236]: [[Legacy (2006) 27|*Legacy* (2006) 27]]
-[^Legacy-War-1-237]: [[Legacy — War 1|*Legacy — War* 1]]
-[^Legacy-War-3-238]: [[Legacy — War 3|*Legacy — War* 3]]
-[^Legacy-War-5-239]: [[Legacy — War 5|*Legacy — War* 5]]
-[^Legacy-War-6-240]: [[Legacy — War 6|*Legacy — War* 6]]
-[^Legacy-1-PotFW-PI-241]: [[Legacy (2013) 1|*Legacy* (2013) 1]]
-[^Legacy-9-242]: [[Legacy (2013) 9|*Legacy* (2013) 9]]
-[^Legacy-Volume2-243]: [[Star Wars - Legacy Volume 2|*Star Wars: Legacy* Volume 2]] |
+[^BookOfSith-69]: *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
+[^ArkanianPistolProductionDate-70]: Both *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* and *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* state that the Arkanian heavy pistol was created two thousands years before the games. According to the *[[Knights of the Old Republic Campaign Guide]]*, the first game occurred in [[3956 BBY]] and the second game occurred in [[3951 BBY]]. This article treats 5956 BBY as the approximate date for the creation of the weapon.
+[^ZirchrosBirth-71]: In ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Archaeology Crew Skill mission: "Memoirs of a Crimelord" it says that Zirchros was 1,700 years old. Since the game takes place around the year 3,641 BBY, Zirchros must have been born around the year 5,341 BBY.
+[^Behind-the-Magic-72]: *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
+[^TenebraeBirth-73]: In Chapter 15 of *[[The Old Republic - Revan|The Old Republic: Revan]]*, [[Darth Nyriss]] tells [[Scourge (Sith)|Scourge]] that [[Tenebrae]] had been thirteen years old when he had met [[Marka Ragnos]], and that Vitiate had then returned to [[Nathema]] and stayed there "*for a hundred years*" until the [[Great Hyperspace War - Legends|Great Hyperspace War]], which pages 125 and 127 of *[[The Essential Atlas]]* date to [[5000 BBY - Legends|5000 BBY]]. Therefore, a birth date of 5113 BBY can be derived.
+[^Revan15-74]: *[[The Old Republic - Revan|The Old Republic: Revan]]*, Chapter 15
+[^Revan-75]: *[[The Old Republic - Revan|The Old Republic: Revan]]*
+[^SimusRagnosDuel-76]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 152 ("Simus") states that [[Simus]] challenged [[Marka Ragnos]] to a duel more than 5100 years before the [[Battle of Yavin - Legends|Battle of Yavin]]. Additionally, *[[The Essential Chronology]]* establishes that Ragnos ruled the [[Sith Empire - Legends|Sith Empire]] for a century before his death, and *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]* states that Ragnos's control of the Empire began after his victory in the duel. Therefore, the duel must have taken place in approximately 5100 BBY.
+[^LTOTSPrecipice-77]: *[[Lost Tribe of the Sith - Precipice|Lost Tribe of the Sith: Precipice]]*
+[^GoldenAgeOfTheSith0-78]: [[Tales of the Jedi – The Golden Age of the Sith 0|*Tales of the Jedi – The Golden Age of the Sith* 0]]
+[^Golden-Age-79]: *[[Star Wars - Tales of the Jedi – The Golden Age of the Sith|Star Wars: Tales of the Jedi – The Golden Age of the Sith]]*
+[^KOTORCG-80]: *[[Knights of the Old Republic Campaign Guide]]*
+[^Crosscurrent-81]: *[[Crosscurrent]]*
+[^FallOfTheSithEmpire-82]: *[[Star Wars - Tales of the Jedi – The Fall of the Sith Empire|Star Wars: Tales of the Jedi – The Fall of the Sith Empire]]*
+[^LostTribeOfTheSithPrecipice-83]: *[[Lost Tribe of the Sith - Precipice|Lost Tribe of the Sith: Precipice]]*
+[^SWTORE-84]: *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
+[^Evil-Never-Dies-85]: [[Evil Never Dies - The Sith Dynasties|*Evil Never Dies: The Sith Dynasties*]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110604035610/http://www.starwars.com/hyperspace/member/insideronline/88/indexp2.html)) ([original site](http://www.starwars.com/hyperspace/member/insideronline/88/indexp2.html) is defunct)
+[^Alien-Encounters-86]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Alien Encounters]]" — [[Star Wars Adventure Journal 11|*Star Wars Adventure Journal* 11]]
+[^Hearing-87]: "[[The Hearing]]" — *[[Dark Empire Sourcebook]]*
+[^TOR-88]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+[^LostTribeOfTheSithParagon-89]: *[[Lost Tribe of the Sith - Paragon|Lost Tribe of the Sith: Paragon]]*
+[^NidaKorsinBirth-90]: Nida Korsin is twenty during the events of *[[Lost Tribe of the Sith - Savior|Lost Tribe of the Sith: Savior]]*, which dates itself to [[4975 BBY]] and establishes that Nida was born on Kesh. Therefore, Nida must have been born around [[4995 BBY]].
+[^EbyaT-dellBirth-91]: *[[Lost Tribe of the Sith - Paragon|Lost Tribe of the Sith: Paragon]]* states that Ebya T'dell was born on Kesh and was 7 years old in [[4985 BBY]], placing T'dell's birth sometime around [[4992 BBY]].
+[^LostTribeOfTheSith-Savior-92]: *[[Lost Tribe of the Sith - Savior|Lost Tribe of the Sith: Savior]]*
+[^Miller-email-93]: Email from [[John Jackson Miller]] on [[October 19]], [[2013]] — Used with permission
+[^LTOTSSpiral-3-94]: [[Lost Tribe of the Sith — Spiral 3|*Lost Tribe of the Sith — Spiral* 3]]
+[^LostTribeOfTheSithSavior-95]: *[[Lost Tribe of the Sith - Savior|Lost Tribe of the Sith: Savior]]*
+[^Purgatory-96]: *[[Lost Tribe of the Sith - Purgatory|Lost Tribe of the Sith: Purgatory]]*
+[^Timeline-11-97]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Timeline 11 - Rebirth of the Sith Empire|Timeline 11: Rebirth of the Sith Empire]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history))
+[^Pantheon-98]: *[[Lost Tribe of the Sith - Pantheon|Lost Tribe of the Sith: Pantheon]]*
+[^Red-Harvest-99]: [[Red Harvest (novel)|*Red Harvest*]]
+[^Buried-Power-100]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Mission: "Buried Power" on Dromund Kaas
+[^Dangerous-101]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[The Most Dangerous Foe]]" — [[Star Wars Adventure Journal 11|*Star Wars Adventure Journal* 11]]
+[^Strongholds-102]: *[[Strongholds of Resistance]]*
+[^TOTJ1-103]: [[Tales of the Jedi 1|*Tales of the Jedi* 1]]
+[^TOTJ2-104]: [[Tales of the Jedi 2|*Tales of the Jedi* 2]]
+[^Tales-Companion-105]: *[[Tales of the Jedi Companion]]*
+[^SWI26-106]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[The Horse's Mouth|Straight from the Horse's Mouth: A Guide to the *Star Wars: Tales of the Jedi* Universe, Part 1]]" — [[Star Wars Insider 26|*Star Wars Insider* 26]]
+[^Wingmaw-107]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Wingmaw"
+[^108]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Conversation with Archiban Kimble: "So Near, Yet So Far"
+[^Darvannis-109]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Darvannis"
+[^New-Droids-110]: *[[The New Essential Guide to Droids]]*
+[^Beast-Wars-1-111]: [[Tales of the Jedi 1|*Tales of the Jedi* 1]]
+[^Dynamet-General-112]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Dynamet General"
+[^Beast-Wars-2-113]: [[Tales of the Jedi 2|*Tales of the Jedi* 2]]
+[^Imperial-Citadel-114]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Imperial Citadel"
+[^KOTORDemon-115]: ° *[[Star Wars - Knights of the Old Republic - Demon|Star Wars: Knights of the Old Republic: Demon]]*
+[^116]: Andur Sunrider leaves [[H'ratth]] for [[Ambria - Legends|Ambria]] in [[3999 BBY]] per [[Tales of the Jedi 3|*Tales of the Jedi* 3]]. The *[[Tales of the Jedi Companion]]* says that 2 years prior (4001 BBY), Andur went to H'ratth, and six years prior to that (4007 BBY), he saw the Force ghost of his grandfather Jev, who the Companion says disappeared on a mission a year prior to that (4008 BBY). If you start at 3999 and count back the number of years (2, then 6, then 1) you arrive at 4008 BBY, which has to be the year of Jev's death, given that he appeared to Andur in ghost form a year later (4007 BBY).
+[^Tales-4-117]: [[Tales of the Jedi 4|*Tales of the Jedi* 4]]
+[^Player-Tapani-118]: *[[Player's Guide to Tapani]]*
+[^Wraith-119]: *[[X-Wing - Wraith Squadron|X-Wing: Wraith Squadron]]*
+[^Flashpoint-120]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 279 ("Flashpoint")
+[^Saga-121]: *[[Star Wars - Tales of the Jedi – The Saga of Nomi Sunrider|Star Wars: Tales of the Jedi – The Saga of Nomi Sunrider]]*
+[^DLS-1-122]: [[Tales of the Jedi – Dark Lords of the Sith 1|*Tales of the Jedi – Dark Lords of the Sith* 1]]
+[^DLS-2-123]: [[Tales of the Jedi – Dark Lords of the Sith 2|*Tales of the Jedi – Dark Lords of the Sith* 2]]
+[^DLS-3-124]: [[Tales of the Jedi – Dark Lords of the Sith 3|*Tales of the Jedi – Dark Lords of the Sith* 3]]
+[^DLS-5-125]: [[Tales of the Jedi – Dark Lords of the Sith 5|*Tales of the Jedi – Dark Lords of the Sith* 5]]
+[^DLS-4-126]: [[Tales of the Jedi – Dark Lords of the Sith 4|*Tales of the Jedi – Dark Lords of the Sith* 4]]
+[^DLS-6-127]: [[Tales of the Jedi – Dark Lords of the Sith 6|*Tales of the Jedi – Dark Lords of the Sith* 6]]
+[^Sith-War-6-128]: [[Tales of the Jedi – The Sith War 6|*Tales of the Jedi – The Sith War* 6]]
+[^Shadows-and-Light-129]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Shadows and Light]]" — [[Star Wars Tales 23|*Star Wars Tales* 23]]
+[^KOTOR-9-130]: [[Knights of the Old Republic 9|*Knights of the Old Republic* 9]]
+[^KOTOR-46-131]: [[Knights of the Old Republic 46|*Knights of the Old Republic* 46]]
+[^KOTOR-48-132]: [[Knights of the Old Republic 48|*Knights of the Old Republic* 48]]
+[^KOTOR-24-133]: [[Knights of the Old Republic 24|*Knights of the Old Republic* 24]]
+[^Handbook-134]: *[[Star Wars - Knights of the Old Republic Handbook|Star Wars: Knights of the Old Republic Handbook]]*
+[^KOTOR-18-135]: [[Knights of the Old Republic 18|*Knights of the Old Republic* 18]]
+[^Prime-136]: "[[The Taris Holofeed - Prime Edition|The Taris Holofeed: Prime Edition]]" — [[Star Wars - Knights of the Old Republic - Rebellion flip-book|*Star Wars: Knights of the Old Republic/Rebellion* flip-book]]
+[^KotOR1-C-P1-137]: [[Knights of the Old Republic 1|*Knights of the Old Republic* 1]]
+[^KotOR34-V-P3-138]: [[Knights of the Old Republic 34|*Knights of the Old Republic* 34]]
+[^KOTOR-II-139]: *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
+[^Sobrik-140]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Sobrik"
+[^Timeline-7-141]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Timeline 7 - Peace for the Republic_|Timeline 7: Peace for the Republic?]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history))
+[^K-lor-slug-142]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "K'lor'slug"
+[^Ikoral-143]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Darth Ikoral"
+[^Timeline-4-144]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Timeline 4 - The Empire Changes Strategy|Timeline 4: The Empire Changes Strategy]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history))
+[^Shelter-145]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* — Republic Mission: "Shelter from the Storm" on Makeb
+[^Deceived-146]: *[[The Old Republic - Deceived|The Old Republic: Deceived]]*
+[^Gnost-Dural-147]: [[The Journal of Master Gnost-Dural (real-life book)|*The Journal of Master Gnost-Dural*]]
+[^Operation-Salvage-148]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Republic Mission: "Operation Salvage" on Taris
+[^Tython-Jedi-Temple-149]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Jedi Temple (Tython)"
+[^Annihilation-150]: *[[The Old Republic - Annihilation|The Old Republic: Annihilation]]*
+[^The-Jedi-Path-151]: [[Star Wars - The Jedi Path|*The Jedi Path: A Manual for Students of the Force*]]
+[^Vandelhelm-152]: [[Vandelhelm - Enemies and Alloys|Vandelhelm: Enemies and Alloys]]: [Part 1: File Vandelhelm-LC/hsnn](https://web.archive.org/web/20100226133225/http://www.wizards.com/default.asp?x=starwars/article/sw200403041vandelhelm) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw200403041vandelhelm) is defunct)
+[^Galactic-Battlegrounds-153]: *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*
+[^Courtship-154]: *[[The Courtship of Princess Leia]]*
+[^Files-Antilles-155]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[From the Files of Corellia Antilles]]" — [[Star Wars Adventure Journal 14|*Star Wars Adventure Journal* 14]]
+[^Pandemonium-156]: *[[Lost Tribe of the Sith - Pandemonium|Lost Tribe of the Sith: Pandemonium]]*
+[^Spiral-157]: *[[Star Wars - Lost Tribe of the Sith — Spiral|Star Wars: Lost Tribe of the Sith — Spiral]]*
+[^Complete-Locations-158]: [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
+[^Priole-159]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Priole Danna Festival Still a Go](https://web.archive.org/web/20130728121252/http://www.holonetnews.com/45/life/13228_1.html) — [[HoloNet News Vol. 531 45|*HoloNet News Vol. 531* #45]]  ([original site](http://www.holonetnews.com/45/life/13228_1.html) is defunct)
+[^Heir-160]: *[[Heir to the Empire]]*
+[^Gazetteer-161]: [[The Knight Errant Gazetteer|Essential Atlas Extra: The Knight Errant Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter))
+[^TOSWFF-128-162]: [[The Official Star Wars Fact File 128|*The Official Star Wars Fact File* 128]]
+[^Kalara-163]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Amulet of Kalara")
+[^Dark-Times-11-164]: [[Dark Times 11|*Dark Times* 11]]
+[^Lan-Barell-165]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Lan Barell (article)|Lan Barell]]" — [[Star Wars Adventure Journal 1|*Star Wars Adventure Journal* 1]]
+[^Hathrox-166]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 25 ("Hathrox III")
+[^Defenders-of-the-Dead-167]: *[[Jedi Apprentice - The Defenders of the Dead|Jedi Apprentice: The Defenders of the Dead]]*
+[^Knight-Errant-168]: [[Knight Errant (novel)|*Knight Errant*]]
+[^Rule-of-Two-169]: *[[Darth Bane - Rule of Two|Darth Bane: Rule of Two]]*
+[^Path-of-Destruction-170]: *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]*
+[^Chiss-law-date-171]: The [[Defensive-only doctrine|defensive-only doctrine]] is established to be 1,000 years old during the events of *[[Survivor's Quest]]*, which takes place in [[22 ABY - Legends|22 ABY]] per *[[The Essential Reader's Companion]]*. Therefore, it must have been established around 978 BBY.
+[^Survivor-s-Quest-172]: *[[Survivor's Quest]]*
+[^Crisis-on-Naboo-173]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis on Naboo]]"
+[^Star-Wars-The-Ultimate-Visual-Guide-174]: *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
+[^Gravid-date-175]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Major Character Birth Years](https://web.archive.org/web/20090119212402/https://blogs.starwars.com/holocron/13/comments) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/13/comments) is defunct) establishes that [[Padmé Amidala - Legends|Padmé Amidala]] was born 46 years before the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to [[46 BBY - Legends|46 BBY]] per *[[The New Essential Chronology]]*. [[Darth Plagueis (novel)|*Darth Plagueis*]] (25: The Discreet Charm of the Meritocracy) states that Padmé Amidala "has only just turned thirteen" and that Gravid's reign "elapsed some five [[Standard century - Legends|centuries]] earlier" which would place the quote regarding Gravid's death in [[33 BBY - Legends|33 BBY]]. Thus, this article assumes that Gravid [[Death - Legends|died]] around [[533 BBY]].
+[^Planets-of-the-Galaxy-Volume-Two-22-176]: *[[Planets of the Galaxy, Volume Two]]* states that this occurred "three hundred years ago." The book states on page 3 that "the information gathered here represents the state of the planets two years after the [[Battle of Endor - Legends|Battle of Endor]]." The Battle of Endor occurred in [[4 ABY - Legends|4 ABY]]. Therefore, simple math places this event in 296 BBY.
+[^TUR-177]: *[[The Unknown Regions]]*
+[^TABS-178]: *[[The Truce at Bakura Sourcebook]]*
+[^TJAS-179]: *[[The Jedi Academy Sourcebook]]*
+[^Godking-180]: "[[Tests of the Godking]]" — *[[Star Wars Campaign Pack]]*
+[^Jedi-Apprentice-The-Fight-for-Truth-181]: [[Yoda - Legends|Yoda]] states in *[[Jedi Apprentice - The Fight for Truth|Jedi Apprentice: The Fight for Truth]]* that no one has landed on the planet in thirty years.
+[^Cracken-s-Rebel-Operatives-182]: *[[Cracken's Rebel Operatives]]*
+[^Mace-Windu-Databank-183]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Windu, Mace](https://web.archive.org/web/20110707053717/http://starwars.com/databank/character/macewindu/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/macewindu/index.html) is defunct)
+[^SWCE-184]: *[[Star Wars Character Encyclopedia]]*
+[^Today-is-History-185]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Today in History](https://web.archive.org/web/20130728121955/http://www.holonetnews.com/52) — [[HoloNet News Vol. 531 52|*HoloNet News Vol. 531* #52]]  ([original site](http://www.holonetnews.com/52) is defunct)
+[^Galaxy-Guide-7-186]: *[[Galaxy Guide 7 - Mos Eisley|Galaxy Guide 7: Mos Eisley]]*
+[^DFR-Sourcebook-187]: *[[Dark Force Rising Sourcebook]]*
+[^FF140-188]: [[The Official Star Wars Fact File 140|*The Official Star Wars Fact File* 140]] FAM 1-2: Skywalker Family Tree
+[^The-Starfighter-Trap-189]: ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800) "[[The Starfighter Trap]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
+[^Darth-Plagueis-190]: [[Darth Plagueis (novel)|*Darth Plagueis*]]
+[^Dorja-Birthdate-191]: *[[Dark Force Rising Sourcebook]]* gives Dorja an age of "75+" at the [[Time - Legends|time]] of the [[Thrawn campaign]], which is dated to [[9 ABY - Legends|9 ABY]] by *[[The New Essential Chronology]]*. Therefore, Dorja's [[Reproduction - Legends|birth]] [[Standard year - Legends|year]] would be in [[65 BBY - Legends|65 BBY]] or earlier.
+[^The-Dark-Forces-Saga-4-192]: [[The Dark Forces Saga]]: [Part 4: Of the Crudest Matter](https://web.archive.org/web/20100430201940/http://www.wizards.com/default.asp?x=starwars/article/sw20050526a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050526a) is defunct)
+[^NEGC-193]: *[[The New Essential Guide to Characters]]*
+[^194]: The [[Star Wars - Episode II Attack of the Clones (novelization)|novelization]] of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] establishes [[Quarsh Panaka - Legends|Quarsh Panaka]] to be in his forties at the time of the [[First Battle of Geonosis - Legends|Battle of Geonosis]], which *[[The New Essential Chronology]]* places in [[22 BBY - Legends|22 BBY]]. Using simple math based upon this confirmed date, Panaka's birth year can be pinpointed to c. 62 BBY.
+[^SW-Annual-2008-195]: *[[Star Wars Annual 2008]]*
+[^Jocasta-Nu-Databank-196]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Nu, Jocasta](https://web.archive.org/web/20101129154218/http://starwars.com/databank/character/jocastanu/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/jocastanu/index.html) is defunct)
+[^Open-Seasons-197]: *[[Star Wars - Jango Fett - Open Seasons|Star Wars: Jango Fett: Open Seasons]]*
+[^Bloodlines-198]: [[Republic 64|*Republic* 64]]
+[^WbC-199]: [[Wanted by Cracken (sourcebook)|*Wanted by Cracken*]]
+[^MedStarII-200]: *[[MedStar II - Jedi Healer|MedStar II: Jedi Healer]]*
+[^14-9-04-201]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Republic HoloNet News Core Edition 14 - 9 - 04|Republic HoloNet News Core Edition 14:9:04]]" — [[Star Wars Insider 70|*Star Wars Insider* 70]]
+[^TCW-TVG-202]: *[[Star Wars - The Clone Wars - The Visual Guide|Star Wars: The Clone Wars: The Visual Guide]]*
+[^Acts-of-War-203]: *[[Star Wars - Jedi Council - Acts of War|Star Wars: Jedi Council: Acts of War]]*
+[^Cloak-of-Deception-204]: *[[Cloak of Deception]]*
+[^TPM-205]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
+[^AotC-206]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+[^The-Lost-One-207]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lost One]]"
+[^Antilles-Databank-208]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Antilles, Bail](https://web.archive.org/web/20100209183544/http://starwars.com/databank/character/bailantilles/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/bailantilles/index.html) is defunct)
+[^Rogue-Planet-209]: *[[Rogue Planet]]*
+[^Underworld-A-Galaxy-of-Scum-and-Villainy-210]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Underworld - A Galaxy of Scum and Villainy|Underworld: A Galaxy of Scum and Villainy]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
+[^X-Wing-Rogue-Squadron-211]: *[[X-Wing - Rogue Squadron|X-Wing: Rogue Squadron]]*
+[^Outbound-Flight-212]: [[Outbound Flight (novel)|*Outbound Flight*]]
+[^Wrong-Jedi-213]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Wrong Jedi]]"
+[^RotS-novel-214]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars*: Episode III *Revenge of the Sith* novelization]]
+[^Labyrinth-of-Evil-215]: *[[Labyrinth of Evil]]*
+[^ROTS-216]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^Planets-of-the-Galaxy-Volume-Two-70-217]: *[[Planets of the Galaxy, Volume Two]]* states that this occurred "10 years ago," and that "the information gathered here represents the state of the planets two years after the [[Battle of Endor - Legends|Battle of Endor]]." The Battle of Endor occurred in [[4 ABY - Legends|4 ABY]]. Therefore, simple math places this event in 4 BBY.
+[^ANH-218]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+[^JS-219]: *[[Jedi Search]]*
+[^ESB-220]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
+[^SW55-221]: [[Star Wars (1977) 55|*Star Wars* (1977) 55]]
+[^SotE-Novel-222]: [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]]
+[^RotJ-223]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+[^Dark-Force-Rising-224]: *[[Dark Force Rising]]*
+[^Last-Command-225]: *[[The Last Command]]*
+[^DE-226]: *[[Star Wars - Dark Empire|Star Wars: Dark Empire]]*
+[^EE-227]: *[[Star Wars - Empire's End|Star Wars: Empire's End]]*
+[^DE-II-228]: *[[Star Wars - Dark Empire II|Star Wars: Dark Empire II]]*
+[^CE-229]: *[[Star Wars - Crimson Empire II - Council of Blood|Star Wars: Crimson Empire II: Council of Blood]]*
+[^The-Golden-Globe-230]: *[[Junior Jedi Knights - The Golden Globe|Junior Jedi Knights: The Golden Globe]]*
+[^JK-JA-231]: *[[Star Wars - Jedi Knight - Jedi Academy|Star Wars: Jedi Knight: Jedi Academy]]*
+[^Vision-232]: *[[Vision of the Future]]*
+[^TNJO-SbS-233]: *[[The New Jedi Order - Star by Star|The New Jedi Order: Star by Star]]*
+[^The-Emperor-s-Plague-234]: *[[Young Jedi Knights - The Emperor's Plague|Young Jedi Knights: The Emperor's Plague]]*
+[^Imprint-235]: "[[Imprint]]"
+[^Written-Word-236]: [[The Written Word]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/source/writtenword/index.html?page=1)) (content obsolete and backup link not available)
+[^LotF-Betrayal-237]: *[[Legacy of the Force - Betrayal|Legacy of the Force: Betrayal]]*
+[^LotF-Revelation-238]: *[[Legacy of the Force - Revelation|Legacy of the Force: Revelation]]*
+[^LotF-Sacrifice-239]: *[[Legacy of the Force - Sacrifice|Legacy of the Force: Sacrifice]]*
+[^LotF-Inferno-240]: *[[Legacy of the Force - Inferno|Legacy of the Force: Inferno]]*
+[^LotF-Fury-241]: *[[Legacy of the Force - Fury|Legacy of the Force: Fury]]*
+[^LotF-Invincible-242]: *[[Legacy of the Force - Invincible|Legacy of the Force: Invincible]]*
+[^FotJ-Outcast-243]: *[[Fate of the Jedi - Outcast|Fate of the Jedi: Outcast]]*
+[^FotJ-Abyss-244]: *[[Fate of the Jedi - Abyss|Fate of the Jedi: Abyss]]*
+[^FotJ-Vortex-245]: *[[Fate of the Jedi - Vortex|Fate of the Jedi: Vortex]]*
+[^FotJ-Allies-246]: *[[Fate of the Jedi - Allies|Fate of the Jedi: Allies]]*
+[^FotJ-Conviction-247]: *[[Fate of the Jedi - Conviction|Fate of the Jedi: Conviction]]*
+[^Crucible-248]: [[Crucible (novel)|*Crucible*]]
+[^TMOSWROTS-249]: *[[The Making of Star Wars Revenge of the Sith]]*
+[^Celstia-Galactica-Photografica-250]: "[[Celestia Galactica Photografica]]" was included in *[[Star Wars Legends Epic Collection - Legacy Vol. 4|Star Wars Legends Epic Collection: Legacy Vol. 4]]*, which describes the stories it contains as taking place more than a [[Standard century - Legends|century]] after the events of [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]. That film took place in [[4 ABY - Legends|4 ABY]] according to *[[The Essential Atlas]]*, meaning that all [[Painting - Legends|paintings]] in "Celestia Galactica Photografica" must have been created after [[104 ABY]].
+[^Legacy-0--251]: [[Star Wars - Legacy (2006) 0½|*Star Wars: Legacy* (2006) 0½]]
+[^Legacy-0-252]: [[Star Wars - Legacy (2006) 0|*Star Wars: Legacy* (2006) 0]]
+[^Legacy-1-253]: [[Legacy (2006) 1|*Legacy* (2006) 1]]
+[^Legacy-8-A-254]: [[Legacy (2006) 8|*Legacy* (2006) 8]]
+[^Legacy-17-255]: [[Legacy (2006) 17|*Legacy* (2006) 17]]
+[^Legacy-22-256]: [[Legacy (2006) 22|*Legacy* (2006) 22]]
+[^Legacy-31-257]: [[Legacy (2006) 31|*Legacy* (2006) 31]]
+[^Legacy-27-258]: [[Legacy (2006) 27|*Legacy* (2006) 27]]
+[^Legacy-War-1-259]: [[Legacy — War 1|*Legacy — War* 1]]
+[^Legacy-War-3-260]: [[Legacy — War 3|*Legacy — War* 3]]
+[^Legacy-War-5-261]: [[Legacy — War 5|*Legacy — War* 5]]
+[^Legacy-War-6-262]: [[Legacy — War 6|*Legacy — War* 6]]
+[^Legacy-1-PotFW-PI-263]: [[Legacy (2013) 1|*Legacy* (2013) 1]]
+[^Legacy-9-264]: [[Legacy (2013) 9|*Legacy* (2013) 9]]
+[^Legacy-Volume2-265]: [[Star Wars - Legacy Volume 2|*Star Wars: Legacy* Volume 2]] |
 | --- |
 
 In other languages

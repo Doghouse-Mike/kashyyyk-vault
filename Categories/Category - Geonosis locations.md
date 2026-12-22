@@ -1,20 +1,34 @@
 ---
 title: "Category:Geonosis locations"
+aliases:
+  - "Category:Geonosis locations"
+source: "https://starwars.fandom.com/wiki/Category:Geonosis_locations"
+revision: 15089849
+archived: 2026-12-21
+categories:
+  - "[[Category - Geonosis system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Geonosis]].
 
-# Geonosis locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Orte_auf_Geonosis)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%94%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%A1%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Lugares_em_Geonosis)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (59)
+## Pages in this category (61)
 
 - [[Badlands of N'g'zi]]
 - [[Badlands of N'g'zi - Legends|Badlands of N'g'zi/Legends]]
 - [[Caltrop field]]
 - [[Caltrop field - Legends|Caltrop field/Legends]]
+- [[Category - Geonosian hives|Category:Geonosian hives]]
 - [[Checkpoint Alpha]]
 - [[Command bunker 1]]
 - [[Command bunker 2]]
@@ -50,6 +64,7 @@ tags:
 - [[Golbah's Pit]]
 - [[Im'g'twe Hills]]
 - [[Im'g'twe Hills - Legends|Im'g'twe Hills/Legends]]
+- [[Jango Fett's apartment (Geonosis)]]
 - [[Karina's lair]]
 - [[Klik-Klak's nest]]
 - [[Korakanni Mound]]

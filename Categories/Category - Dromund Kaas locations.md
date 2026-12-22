@@ -1,20 +1,33 @@
 ---
 title: "Category:Dromund Kaas locations"
+aliases:
+  - "Category:Dromund Kaas locations"
+source: "https://starwars.fandom.com/wiki/Category:Dromund_Kaas_locations"
+revision: 15692326
+archived: 2026-12-21
+categories:
+  - "[[Category - Dromund system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Sites of importance on [[Dromund Kaas - Legends|Dromund Kaas]].
 
-# Dromund Kaas locations
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_de_Dromund_Kaas)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dromund_Kaas_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (35)
+## Pages in this category (36)
 
 - [[Adrazar's domicile]]
 - [[Altar of Horror]]
+- [[Category - Dark Force Temple locations|Category:Dark Force Temple locations]]
+- [[Category - Kaas City locations|Category:Kaas City locations]]
 - [[Cave of Shadows]]
-- [[Dark Force Temple]]
 - [[Dark Sanctum]]
 - [[Dark Temple]]
 - [[Dark Temple pass]]

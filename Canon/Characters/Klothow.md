@@ -1,8 +1,8 @@
 ---
 title: "Klothow"
 source: "https://starwars.fandom.com/wiki/Klothow"
-revision: 15815377
-archived: 2026-12-02
+revision: 15896900
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clan mothers]]"

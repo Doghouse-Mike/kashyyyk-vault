@@ -1,11 +1,16 @@
 ---
 title: "Category:Republic Shipyards products"
+aliases:
+  - "Category:Republic Shipyards products"
+source: "https://starwars.fandom.com/wiki/Category:Republic_Shipyards_products"
+revision: 4836515
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Republic Shipyards products
+This category is for products from [[Republic Shipyards]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

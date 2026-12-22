@@ -5,8 +5,8 @@ aliases:
   - "Jiliac"
   - "Jiliac the Hutt"
 source: "https://starwars.fandom.com/wiki/Jiliac_Desilijic_Tiron"
-revision: 15773088
-archived: 2026-12-02
+revision: 15890014
+archived: 2026-12-21
 categories:
   - "[[Category - Crime lords]]"
   - "[[Category - Desilijic kajidic]]"
@@ -88,7 +88,7 @@ Durga's efforts to find his father's poisoner were continually frustrated in sec
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[The New Essential Guide to Characters]]*
 - [Hutt! Hutt! Hutt! #7](https://web.archive.org/web/20090725162510/http://www.wizards.com/default.asp?x=starwars/article/sw20031204hutt) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20031204hutt) is defunct)
-- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]]
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[Welcome On Board|Welcome On Board: Jabba the Hutt]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 - [Friday Feature – The Return of the Galactic Moon Festival](https://web.archive.org/web/20111124005341/http://starwarsgalaxies.station.sony.com/players/news_archive.vm?id=68475&month=102009) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/players/news_archive.vm?id=68475&month=102009) is defunct)

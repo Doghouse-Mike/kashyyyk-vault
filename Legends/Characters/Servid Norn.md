@@ -1,8 +1,8 @@
 ---
 title: "Servid Norn"
 source: "https://starwars.fandom.com/wiki/Servid_Norn"
-revision: 14789528
-archived: 2026-12-03
+revision: 15888857
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Legends articles]]"
@@ -26,6 +26,7 @@ tags:
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Bounties to Die For]]" — [[Star Wars Gamer 6|*Star Wars Gamer* 6]] (First mentioned)
+- *[[The Complete Star Wars Encyclopedia]]*, Vol. II ("Plook Hartar")
 
 ## Notes and references
 

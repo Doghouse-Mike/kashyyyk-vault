@@ -1,8 +1,8 @@
 ---
 title: "Daimar"
 source: "https://starwars.fandom.com/wiki/Daimar"
-revision: 15388239
-archived: 2026-12-02
+revision: 15901941
+archived: 2026-12-21
 categories:
   - "[[Category - Daimar sector locations]]"
   - "[[Category - Legends articles]]"

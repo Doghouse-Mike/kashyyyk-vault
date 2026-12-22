@@ -1,11 +1,17 @@
 ---
 title: "Category:Inusagi locations"
+aliases:
+  - "Category:Inusagi locations"
+source: "https://starwars.fandom.com/wiki/Category:Inusagi_locations"
+revision: 15753882
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Inusagi locations
+Category for locations on [[Inusagi]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

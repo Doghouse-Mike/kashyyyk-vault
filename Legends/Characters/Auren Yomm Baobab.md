@@ -3,8 +3,8 @@ title: "Auren Yomm Baobab"
 aliases:
   - "Auren Yomm"
 source: "https://starwars.fandom.com/wiki/Auren_Yomm_Baobab"
-revision: 15794731
-archived: 2026-12-02
+revision: 15894420
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -44,7 +44,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Umboo Racing Team]] |
 
-**Auren Yomm Baobab** (pronounced /[AW-ren YOM BAY-oh-bab; IPA: /ˌɔ.ɹɛn ˈjɑm be(i).o.bab](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Human - Legends|Human]] [[Gender - Legends|female]] from the [[Planet - Legends|planet]] [[Roon - Legends|Roon]]. The daughter of [[Nilz Yomm|Nilz]] and [[Bola Yomm]], by the age of fifteen, Auren Yomm was an accomplished athlete and served as the leader of the [[Umboo Racing Team]] during the [[Roon Colonial Games]] of [[15 BBY - Legends|15 BBY]]. It was during this time that she met and befriended [[Mungo Baobab]], whom she would later [[Marriage - Legends|marry]], and his two [[Droid - Legends|droids]], [[R2-D2 - Legends|R2-D2]] and [[C-3PO - Legends|C-3PO]].
+**Auren Yomm Baobab** was a [[Human - Legends|Human]] [[Gender - Legends|female]] from the [[Planet - Legends|planet]] [[Roon - Legends|Roon]]. The daughter of [[Nilz Yomm|Nilz]] and [[Bola Yomm]], by the age of fifteen, Auren Yomm was an accomplished athlete and served as the leader of the [[Umboo Racing Team]] during the [[Roon Colonial Games]] of [[15 BBY - Legends|15 BBY]]. It was during this time that she met and befriended [[Mungo Baobab]], whom she would later [[Marriage - Legends|marry]], and his two [[Droid - Legends|droids]], [[R2-D2 - Legends|R2-D2]] and [[C-3PO - Legends|C-3PO]].
 
 ## Biography
 

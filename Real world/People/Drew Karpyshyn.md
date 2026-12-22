@@ -1,8 +1,8 @@
 ---
 title: "Drew Karpyshyn"
 source: "https://starwars.fandom.com/wiki/Drew_Karpyshyn"
-revision: 15696745
-archived: 2026-12-02
+revision: 15893868
+archived: 2026-12-21
 categories:
   - "[[Category - Game screenwriters]]"
   - "[[Category - Novel authors]]"
@@ -108,7 +108,7 @@ More significantly, he published his first *Star Wars* novel, *[[Darth Bane - Pa
 [^sitebio-1]: [Bio](https://drewkarpyshyn.com/c/?page_id=17) on Drew Karpyshyn's [official website](https://drewkarpyshyn.com) ([backup link](https://web.archive.org/web/20260129032907/https://drewkarpyshyn.com/c/?page_id=17))
 [^sitefaq-2]: [FAQ](https://drewkarpyshyn.com/c/?page_id=63) on Drew Karpyshyn's [official website](https://drewkarpyshyn.com) ([backup link](https://web.archive.org/web/20260727001635/https://drewkarpyshyn.com/c/?page_id=63))
 [^The-Evolution-of-Revan-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [The Evolution of Revan](https://www.swtor.com/info/news/news-article/20171026) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200318021351/https://www.swtor.com/info/news/news-article/20171026))
-[^Blog4-4]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Confessions of a fan-boy](https://web.archive.org/web/20071115004458/https://blogs.starwars.com/DrewK/4) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DrewK/4) is defunct)
+[^Blog4-4]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Confessions of a fan-boy](https://web.archive.org/web/20071115004458/https://blogs.starwars.com/drewk/4) — **Drew Karpyshyn**'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/drewk/4) is defunct)
 [^E32001-5]: [E3 2001: LucasArts unveils BioWare RPG](https://www.gamespot.com/articles/e3-2001-lucasarts-unveils-bioware-rpg/1100-2762052) by Amer Ajami on [GameSpot.com](https://en.wikipedia.org/wiki/GameSpot) ([[May 18]], [[2001]]) ([backup link](https://web.archive.org/web/20241127111029/https://www.gamespot.com/articles/e3-2001-lucasarts-unveils-bioware-rpg/1100-2762052))
 [^awards-6]: [Star Wars: Knights of the Old Republic Awards](http://www.bioware.com/games/knights_old_republic/awards) on [www.bioware.com](http://www.bioware.com) ([backup link](https://web.archive.org/web/20011230090020/http://www.bioware.com/games/knights_old_republic/awards))
 [^sitegames-7]: [Games](https://drewkarpyshyn.com/c/?page_id=57) on Drew Karpyshyn's [official website](https://drewkarpyshyn.com) ([backup link](https://web.archive.org/web/20200329101534/https://drewkarpyshyn.com/c/?page_id=57))
@@ -119,7 +119,7 @@ More significantly, he published his first *Star Wars* novel, *[[Darth Bane - Pa
 - [Official website](https://www.drewkarpyshyn.com/index.htm) ([backup link](https://web.archive.org/web/20230404115253/https://www.drewkarpyshyn.com/index.htm))
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   's [official blog](https://web.archive.org/web/20120504182014/https://blogs.starwars.com/DrewK) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DrewK) is defunct)
+   **Drew Karpyshyn**'s [official blog](https://web.archive.org/web/20120504182014/https://blogs.starwars.com/drewk) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/drewk) is defunct)
 - Drew Karpyshyn ([@DrewKarpyshyn](https://twitter.com/DrewKarpyshyn)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20111022031618/https://twitter.com/DrewKarpyshyn))
 - [Drew Karpyshyn](https://en.wikipedia.org/wiki/Drew_Karpyshyn) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Drew Karpyshyn](https://www.imdb.com/name/nm1891010) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)

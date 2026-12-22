@@ -1,11 +1,17 @@
 ---
 title: "Category:Zaric sector locations"
+aliases:
+  - "Category:Zaric sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Zaric_sector_locations"
+revision: 14923882
+archived: 2026-12-22
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zaric sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

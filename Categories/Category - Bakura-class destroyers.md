@@ -1,11 +1,16 @@
 ---
 title: "Category:Bakura-class destroyers"
+aliases:
+  - "Category:Bakura-class destroyers"
+source: "https://starwars.fandom.com/wiki/Category:Bakura-class_destroyers"
+revision: 5435645
+archived: 2026-12-21
+categories:
+  - "[[Category - Destroyers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bakura-class destroyers
+This category is for [[Bakura-class destroyer|*Bakura*-class destroyers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

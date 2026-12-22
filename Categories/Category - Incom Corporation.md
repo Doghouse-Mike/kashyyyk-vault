@@ -1,16 +1,21 @@
 ---
 title: "Category:Incom Corporation"
+aliases:
+  - "Category:Incom Corporation"
+source: "https://starwars.fandom.com/wiki/Category:Incom_Corporation"
+revision: 13207088
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Incom Corporation
+This category is for all things relating to [[Incom Corporation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (10)
+## Pages in this category (12)
 
+- [[Category - Incom Corporation employees|Category:Incom Corporation employees]]
+- [[Category - Incom Corporation products|Category:Incom Corporation products]]
 - [[Fighter design bureau]]
 - [[INCOM Corp. Customer Service Bureau]]
 - [[Incom Corporation Research, Development and Engineering Center]]

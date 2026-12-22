@@ -1,8 +1,8 @@
 ---
 title: "Imperial Relay Outpost V-798"
 source: "https://starwars.fandom.com/wiki/Imperial_Relay_Outpost_V-798"
-revision: 14735186
-archived: 2026-12-02
+revision: 15890132
+archived: 2026-12-21
 categories:
   - "[[Category - Imperial military bases]]"
   - "[[Category - Legends articles]]"
@@ -39,6 +39,7 @@ The remoteness of the station engendered a laid-back attitude among the men (for
 - [Ships: TIE Advanced (all)](https://web.archive.org/web/20081019115744/http://starwarsgalaxies.station.sony.com/en_US/players/content.vm?id=66873&resource=features) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/en_US/players/content.vm?id=66873&resource=features) is defunct) (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Squadrons Over Corellia]]* Card: [Vader's TIE Advanced](https://swg.fandom.com/wiki/Special:Redirect/file/Vader%27s_TIE_Advanced_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Vader%27s_TIE_Advanced_(card%29.JPG))
+- [[Star Wars - The Official Starships & Vehicles Collection 8|*Star Wars: The Official Starships & Vehicles Collection* 8]] [[Legendary Craft|Legendary Craft: The Story of the TIE Advanced x1]] (Indirect mention only)
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 
 In other languages

@@ -1,11 +1,18 @@
 ---
 title: "Category:Dejarik clubs"
+aliases:
+  - "Category:Dejarik clubs"
+source: "https://starwars.fandom.com/wiki/Category:Dejarik_clubs"
+revision: 10629810
+archived: 2026-12-21
+categories:
+  - "[[Category - Dejarik]]"
+  - "[[Category - Organizations by type]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dejarik clubs
+This category is for Dejarik clubs.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

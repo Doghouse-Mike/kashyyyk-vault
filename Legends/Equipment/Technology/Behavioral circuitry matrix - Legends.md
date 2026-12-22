@@ -3,11 +3,12 @@ title: "Behavioral circuitry matrix/Legends"
 aliases:
   - "Behavioral circuitry matrix/Legends"
   - "Behavioral Circuitry Matrix"
+  - "Behavioral chip"
   - "Behavioral circuit matrix"
   - "Behavioral matrix"
 source: "https://starwars.fandom.com/wiki/Behavioral_circuitry_matrix/Legends"
-revision: 14971298
-archived: 2026-12-02
+revision: 15885811
+archived: 2026-12-21
 categories:
   - "[[Category - Droid processors]]"
   - "[[Category - Droid programming]]"
@@ -24,7 +25,7 @@ tags:
 
 Diagram of a [[Droid - Legends|droid's]] behavioral circuitry matrix
 
-The **behavioral circuitry matrix** was the combined mechanical and neutronic subsystems that produced [[Droid - Legends|droid]] behavior. The matrix was split into two modules—the [[Obedience-rational module|obedience-rational module]] and the [[Sensory-response module|sensory-response module]]. The obedience-rational module governed the logical and social behavior of the droid while the sensory-response module controlled the droid's systems[^GSWU-1] including audio-visual circuits, an olfactory-speech center, a [[Gyro-balance circuitry|gyro-balance unit]], a spectrum analysis unit, and an extremity control system.[^CSWE-2] The behavioral chips of several upper-end droid models were built using [[Vonium - Legends|Vonium]], a precious metal.[^sj-3]
+The **behavioral circuitry matrix**,[^CSWE-1] also known as a **behavioral chip**,[^SJ-2] was the combined mechanical and neutronic subsystems that produced [[Droid - Legends|droid]] behavior. The matrix was split into two modules—the [[Obedience-rational module|obedience-rational module]] and the [[Sensory-response module|sensory-response module]]. The obedience-rational module governed the logical and social behavior of the droid while the sensory-response module controlled the droid's systems[^GSWU-3] including audio-visual circuits, an olfactory-speech center, a [[Gyro-balance circuitry|gyro-balance unit]], a spectrum analysis unit, and an extremity control system.[^CSWE-1] The behavioral chips of several upper-end droid models were built using [[Vonium - Legends|Vonium]], a precious metal.[^SJ-2]
 
 ## Appearances
 
@@ -52,6 +53,6 @@ The **behavioral circuitry matrix** was the combined mechanical and neutronic su
 
 ## Notes and references
 
-[^GSWU-1]: *[[A Guide to the Star Wars Universe]]*
-[^CSWE-2]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 67 ("behavioral circuitry matrix")
-[^sj-3]: ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800) "[[Snow Job]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
+[^CSWE-1]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 67 ("behavioral circuitry matrix")
+[^SJ-2]: ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800) "[[Snow Job]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
+[^GSWU-3]: *[[A Guide to the Star Wars Universe]]*

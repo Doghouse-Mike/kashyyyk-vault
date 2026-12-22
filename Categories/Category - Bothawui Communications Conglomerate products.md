@@ -1,11 +1,16 @@
 ---
 title: "Category:Bothawui Communications Conglomerate products"
+aliases:
+  - "Category:Bothawui Communications Conglomerate products"
+source: "https://starwars.fandom.com/wiki/Category:Bothawui_Communications_Conglomerate_products"
+revision: 11467529
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bothawui Communications Conglomerate products
+This category is for products from [[Bothawui Communications Conglomerate - Legends|Bothawui Communications Conglomerate]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

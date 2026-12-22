@@ -1,11 +1,17 @@
 ---
 title: "Category:Sacorrians"
+aliases:
+  - "Category:Sacorrians"
+source: "https://starwars.fandom.com/wiki/Category:Sacorrians"
+revision: 11265008
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sacorrians
+This category is for residents of the planet [[Sacorria]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

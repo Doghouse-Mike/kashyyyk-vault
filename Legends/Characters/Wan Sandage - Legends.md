@@ -4,8 +4,8 @@ aliases:
   - "Wan Sandage/Legends"
   - "Wan sandage"
 source: "https://starwars.fandom.com/wiki/Wan_Sandage/Legends"
-revision: 15779651
-archived: 2026-12-03
+revision: 15889985
+archived: 2026-12-21
 categories:
   - "[[Category - Devlikk]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -102,6 +102,7 @@ Sandage's voice in *[[Star Wars - Episode I Racer|Star Wars Episode I: Racer]]* 
 - [[Galactic Gallery]] - [Wan's Duds](http://www.starwars.com/hyperspace/member/galactic/2005/08/galactic20050831.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 - *[[The Making of Star Wars - The Definitive Story Behind the Original Film|The Making of Star Wars: The Definitive Story Behind the Original Film]]*
 - *[[Star Wars Fandex Deluxe Edition]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[Star Wars A–Z|Star Wars A–Z: Barc speeder–Bespin]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

@@ -1,15 +1,28 @@
 ---
 title: "Category:Armor"
+aliases:
+  - "Category:Armor"
+source: "https://starwars.fandom.com/wiki/Category:Armor"
+revision: 15288835
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by type]]"
+  - "[[Category - Technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for various forms of [[Armor|armor]].
 
-# Armor
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Armures)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%90%E1%83%95%E1%83%A8%E1%83%90%E1%83%9C%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Z%C4%B1rh)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (235)
+## Pages in this category (253)
 
 - [['Duraskin' implant|"Duraskin" implant]]
 - [['Gundark' scav-suit|"Gundark" scav-suit]]
@@ -50,6 +63,24 @@ tags:
 - [[Carmeenian helmet]]
 - [[Catch vest]]
 - [[Catch vest - Legends|Catch vest/Legends]]
+- [[Category - Arm-guards|Category:Arm-guards]]
+- [[Category - Armor enhancements|Category:Armor enhancements]]
+- [[Category - Armored robes|Category:Armored robes]]
+- [[Category - Beskar weapons and armor|Category:Beskar weapons and armor]]
+- [[Category - Ceremonial armor|Category:Ceremonial armor]]
+- [[Category - Combat headgear|Category:Combat headgear]]
+- [[Category - Droid armor|Category:Droid armor]]
+- [[Category - Heavy armor|Category:Heavy armor]]
+- [[Category - Helmets|Category:Helmets]]
+- [[Category - Hunters of the Outer Rim costumes|Category:Hunters of the Outer Rim costumes]]
+- [[Category - Imara Vex costumes|Category:Imara Vex costumes]]
+- [[Category - Light armor|Category:Light armor]]
+- [[Category - Mandalorian armor|Category:Mandalorian armor]]
+- [[Category - Medium armor|Category:Medium armor]]
+- [[Category - Physical shields|Category:Physical shields]]
+- [[Category - Powersuits|Category:Powersuits]]
+- [[Category - Sith armor|Category:Sith armor]]
+- [[Category - Stormtrooper armor|Category:Stormtrooper armor]]
 - [[CF-9 Republic Naval Flight Suit]]
 - [[Charal's armor]]
 - [[Charon battle armor]]

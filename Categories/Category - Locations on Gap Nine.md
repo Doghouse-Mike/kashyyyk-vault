@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations on Gap Nine"
+aliases:
+  - "Category:Locations on Gap Nine"
+source: "https://starwars.fandom.com/wiki/Category:Locations_on_Gap_Nine"
+revision: 14928022
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations on Gap Nine
+This category is for locations on [[Gap Nine]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

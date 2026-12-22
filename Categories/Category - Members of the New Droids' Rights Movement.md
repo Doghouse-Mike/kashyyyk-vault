@@ -1,11 +1,18 @@
 ---
 title: "Category:Members of the New Droids' Rights Movement"
+aliases:
+  - "Category:Members of the New Droids' Rights Movement"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_the_New_Droids'_Rights_Movement"
+revision: 14154694
+archived: 2026-12-22
+categories:
+  - "[[Category - Droid rights organizations]]"
+  - "[[Category - Droids by affiliation]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of the New Droids' Rights Movement
+This category is for members of the [[New Droids' Rights Movement]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

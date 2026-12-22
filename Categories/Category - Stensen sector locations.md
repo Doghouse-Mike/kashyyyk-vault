@@ -1,19 +1,27 @@
 ---
 title: "Category:Stensen sector locations"
+aliases:
+  - "Category:Stensen sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Stensen_sector_locations"
+revision: 14909165
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stensen sector locations
+Locations in the [[Stensen sector - Legends|Stensen sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (37)
+## Pages in this category (38)
 
 - [[Caaraz]]
 - [[Caaraz system]]
 - [[Caaraz system - Legends|Caaraz system/Legends]]
+- [[Category - Verkuyl locations|Category:Verkuyl locations]]
 - [[Chibbier]]
 - [[Chibbier system]]
 - [[Dakuyl]]

@@ -3,8 +3,8 @@ title: "Huttese (standard writing system)/Legends"
 aliases:
   - "Huttese (standard writing system)/Legends"
 source: "https://starwars.fandom.com/wiki/Huttese_(standard_writing_system)/Legends"
-revision: 15801674
-archived: 2026-12-02
+revision: 15901032
+archived: 2026-12-21
 categories:
   - "[[Category - Alphabets]]"
   - "[[Category - Legends articles]]"

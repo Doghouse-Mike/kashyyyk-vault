@@ -1,11 +1,19 @@
 ---
 title: "Category:Inner Rim governments"
+aliases:
+  - "Category:Inner Rim governments"
+source: "https://starwars.fandom.com/wiki/Category:Inner_Rim_governments"
+revision: 15649988
+archived: 2026-12-22
+categories:
+  - "[[Category - Governments by region]]"
+  - "[[Category - Inner Rim organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Inner Rim governments
+This category is for governments in the [[Inner Rim Territories|Inner Rim]].
+.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

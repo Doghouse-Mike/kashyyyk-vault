@@ -7,8 +7,8 @@ aliases:
   - "Geonosis droid foundries"
   - "Geonosis factory entrance tower"
 source: "https://starwars.fandom.com/wiki/Geonosis_droid_factories/Legends"
-revision: 15768228
-archived: 2026-12-02
+revision: 15888447
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems locations]]"
   - "[[Category - Droid factories]]"
@@ -98,6 +98,7 @@ Though much of the environment was computer-generated, certain machines and the 
 - *[[Star Wars - Battlefront II|Star Wars: Battlefront II]]* (Mentioned only)
 - *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
 - *[[Star Wars - Republic Commando|Star Wars: Republic Commando]]*
+- *[[The Rise and Fall of Darth Vader]]* (In flashback(s))
 
 ### Non-canon appearances
 
@@ -121,8 +122,7 @@ Though much of the environment was computer-generated, certain machines and the 
    [Geonosis droid factory](https://web.archive.org/web/20100326071743/http://starwars.com/databank/location/geonosisfoundry/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/geonosisfoundry/index.html) is defunct)
 - *[[Star Wars - The Adventures of C-3PO|Star Wars: The Adventures of C-3PO]]*
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Poggle the Lesser](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★))
-
-   [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct) (as "droid factories")
+- [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct) (as "droid factories")
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "Oola"
 source: "https://starwars.fandom.com/wiki/Oola"
-revision: 15872922
-archived: 2026-12-02
+revision: 15888410
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dancers]]"
@@ -43,7 +43,7 @@ tags:
 > | Parent(s) | [[Oola's parent]][^Card-Trader-7] |
 > | Sibling(s) | [[Oola's sister]][^Max-Rebo-1-8] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Hutt Clan]][^RotJ-3]<br>• [[Jabba's criminal empire]][^RotJ-3] |
+> | Affiliation(s) | [[Jabba's criminal empire]][^RotJ-3] |
 
 > "*Na chuba negatori Na! Na! Natoota…*"
 >

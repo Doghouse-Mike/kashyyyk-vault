@@ -1,15 +1,21 @@
 ---
 title: "Category:Glove and knuckle weaponry"
+aliases:
+  - "Category:Glove and knuckle weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Glove_and_knuckle_weaponry"
+revision: 15629367
+archived: 2026-12-21
+categories:
+  - "[[Category - Blunt weaponry]]"
+  - "[[Category - Gloves]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Glove and knuckle weaponry
+Knucklers, gloves, etc.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (46)
+## Pages in this category (47)
 
 - [['Slimline' glove|"Slimline" glove]]
 - [[Backhand shock gloves]]
@@ -18,6 +24,7 @@ tags:
 - [[Blaster fist]]
 - [[Brass knuckles - Legends|Brass knuckles/Legends]]
 - [[Buzz-Knuck]]
+- [[Category - Vibroknucklers|Category:Vibroknucklers]]
 - [[Combat gloves]]
 - [[Crushgaunt]]
 - [[Crushgaunt - Legends|Crushgaunt/Legends]]

@@ -5,8 +5,8 @@ aliases:
   - "Days of Fear, Nights of Anger"
   - "Star Wars: Knights of the Old Republic: Days of Fear, Nights of Anger"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic_Volume_3:_Days_of_Fear,_Nights_of_Anger"
-revision: 15553620
-archived: 2026-12-03
+revision: 15893574
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 releases]]"
   - "[[Category - Legends media]]"
@@ -79,7 +79,7 @@ Cover art
 ## External links
 
 - [Star Wars: Knights of the Old Republic Volume 3—Days of Fear, Nights of Anger TPB](https://www.darkhorse.com/Books/14-957/Star-Wars-Knights-of-the-Old-Republic-Volume-3--Days-of-Fear-Nights-of-Anger-TPB) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200628195227/https://www.darkhorse.com/Books/14-957/Star-Wars-Knights-of-the-Old-Republic-Volume-3--Days-of-Fear-Nights-of-Anger-TPB))
-- [*Star Wars: Knights of the Old Republic Vol. 3: Days of Fear, Nights of Anger*](https://www.farawaypress.com/fiction/books/swkotortpb03.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170212032452/https://www.farawaypress.com/fiction/books/swkotortpb03.html))
+- [*Star Wars: Knights of the Old Republic Vol. 3: Days of Fear, Nights of Anger*](https://www.farawaypress.com/fiction/books/swkotortpb03.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170212032452/https://www.farawaypress.com/fiction/books/swkotortpb03.html))
 
 In other languages
 

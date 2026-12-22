@@ -1,11 +1,18 @@
 ---
 title: "Category:Chrona locations"
+aliases:
+  - "Category:Chrona locations"
+source: "https://starwars.fandom.com/wiki/Category:Chrona_locations"
+revision: 15148154
+archived: 2026-12-21
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chrona locations
+For all locations on the [[Planet - Legends|planet]] [[Chrona - Legends|Chrona]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

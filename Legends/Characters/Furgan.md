@@ -3,8 +3,8 @@ title: "Furgan"
 aliases:
   - "Ambassador Furgan"
 source: "https://starwars.fandom.com/wiki/Furgan"
-revision: 15767853
-archived: 2026-12-02
+revision: 15895552
+archived: 2026-12-21
 categories:
   - "[[Category - Bureaucrats of the Galactic Empire]]"
   - "[[Category - Caridans]]"
@@ -38,7 +38,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Galactic Empire - Legends\|Galactic Empire]] |
 
-**Furgan** was a [[Caridan (species)|Caridan]] [[Gender - Legends|male]] [[Warlord - Legends|warlord]] of the former [[Galactic Empire - Legends|Galactic Empire]] native to the [[Planet - Legends|planet]] of [[Carida - Legends|Carida]], home to the [[Carida Academy - Legends|Imperial Military Academy]]. Despite his second-class status as a [[Non-huMan|non-human]], he rose to become a Imperial [[Ambassador - Legends|ambassador]] for Carida. As with the Empire and many of his fellow caridans, Ambassador Furgan also looked past his second-class status and was extremely loyal to [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] and his [[New Order - Legends|New Order]].
+**Furgan** was a [[Caridan (species)|Caridan]] [[Gender - Legends|male]] [[Warlord - Legends|warlord]] of the former [[Galactic Empire - Legends|Galactic Empire]] native to the [[Planet - Legends|planet]] of [[Carida - Legends|Carida]], home to the [[Carida Academy - Legends|Imperial Military Academy]]. Despite his second-class status as a [[Non-huMan|non-human]], he rose to become a Imperial [[Ambassador - Legends|ambassador]] for Carida. As with the Empire and many of his fellow Caridans, Ambassador Furgan also looked past his second-class status and was extremely loyal to [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] and his [[New Order - Legends|New Order]].
 
 ## Biography
 

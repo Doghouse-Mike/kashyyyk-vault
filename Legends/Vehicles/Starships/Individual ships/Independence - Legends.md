@@ -4,8 +4,8 @@ aliases:
   - "Independence/Legends"
   - "Independenc"
 source: "https://starwars.fandom.com/wiki/Independence/Legends"
-revision: 15771298
-archived: 2026-12-02
+revision: 15888301
+archived: 2026-12-21
 categories:
   - "[[Category - Flagships]]"
   - "[[Category - Legends articles]]"
@@ -222,7 +222,7 @@ The *Independence* later launched missions to [[Capture of the Gafra|capture]] a
 
 #### Death Star plans
 
-Rebel [[Communications satellite|communications satellites]] near outpost [[AX-235]] in the [[Cron Drift - Legends|Cron Drift]][^XW-3] of the Outer Rim [[Auril sector - Legends|Auril sector]][^EAOC-Cron-Drift-15] intercepted [[Death Star plans - Legends|schematics]] for the new Imperial weapon, named the [[DS-1 Orbital Battle Station - Legends|Death Star]]. Those [[Satellite - Legends|satellites]] had been [[Battle of Orron III|stolen]] at[^XW-3] the [[Corporate Sector - Legends|Corporate Sector]] world[^EAOC-CA-16] [[Orron III]] by the *Independence* three squadrons.[^XW-3] Due to the importance of the information, the Alliance dispatched [[Biggs Darklighter - Legends|Biggs Darklighter]] in an X-wing to retrieve it. However, his X-wing broke down and came under an Imperial [[Rescue of Biggs Darklighter|attack]] when leaving the Cron Drift. The *Independence* therefore sent three Red Squadron [[R-22 Spearhead starfighter|R-22 Spearheads]] to protect him until a rescue team arrived to repair his ship. Darklighter escaped the attack and delivered the plans to the *Independence*.[^XW-TOSG-8]
+Rebel [[Communications satellite|communications satellites]] near outpost [[Ax-235]] in the [[Cron Drift - Legends|Cron Drift]][^XW-3] of the Outer Rim [[Auril sector - Legends|Auril sector]][^EAOC-Cron-Drift-15] intercepted [[Death Star plans - Legends|schematics]] for the new Imperial weapon, named the [[DS-1 Orbital Battle Station - Legends|Death Star]]. Those [[Satellite - Legends|satellites]] had been [[Battle of Orron III|stolen]] at[^XW-3] the [[Corporate Sector - Legends|Corporate Sector]] world[^EAOC-CA-16] [[Orron III]] by the *Independence* three squadrons.[^XW-3] Due to the importance of the information, the Alliance dispatched [[Biggs Darklighter - Legends|Biggs Darklighter]] in an X-wing to retrieve it. However, his X-wing broke down and came under an Imperial [[Rescue of Biggs Darklighter|attack]] when leaving the Cron Drift. The *Independence* therefore sent three Red Squadron [[R-22 Spearhead starfighter|R-22 Spearheads]] to protect him until a rescue team arrived to repair his ship. Darklighter escaped the attack and delivered the plans to the *Independence*.[^XW-TOSG-8]
 
 ![The Death Star plans, the capture of which involved the Independence.|280](https://static.wikia.nocookie.net/starwars/images/3/3f/Deathstar_blueprint.jpg/revision/latest/scale-to-width-down/800)
 

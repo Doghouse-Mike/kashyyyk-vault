@@ -1,8 +1,8 @@
 ---
 title: "Tront"
 source: "https://starwars.fandom.com/wiki/Tront"
-revision: 15602734
-archived: 2026-12-03
+revision: 15892081
+archived: 2026-12-21
 categories:
   - "[[Category - Black Sun members]]"
   - "[[Category - Gamorreans]]"

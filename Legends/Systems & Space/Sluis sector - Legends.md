@@ -5,8 +5,8 @@ aliases:
   - "Sluissi Sector"
   - "Sluissi sector"
 source: "https://starwars.fandom.com/wiki/Sluis_sector/Legends"
-revision: 15806500
-archived: 2026-12-03
+revision: 15894350
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square M-19]]"
@@ -65,7 +65,7 @@ tags:
 > ―[[HoloNet News - Legends|HoloNet News]]
 >
 
-The **Sluis sector** (pronounced /['slu.i](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/), also known as the **Sluissi sector**, was in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. [[Planet - Legends|Planets]] in the [[Sector - Legends|sector]] included [[Agora]], [[Bpfassh - Legends|Bpfassh]], [[Dagobah - Legends|Dagobah]], [[Denab - Legends|Denab]], [[Kerest - Legends|Kerest]], [[Orto - Legends|Orto]], [[Praesitlyn - Legends|Praesitlyn]] and [[Sluis Van - Legends|Sluis Van]]. The sector was scouted by [[Keog Boorn]]. The Sluis sector bordered the [[Seswenna sector - Legends|Seswenna sector]].
+The **Sluis sector**, also known as the **Sluissi sector**, was in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. [[Planet - Legends|Planets]] in the [[Sector - Legends|sector]] included [[Agora]], [[Bpfassh - Legends|Bpfassh]], [[Dagobah - Legends|Dagobah]], [[Denab - Legends|Denab]], [[Kerest - Legends|Kerest]], [[Orto - Legends|Orto]], [[Praesitlyn - Legends|Praesitlyn]] and [[Sluis Van - Legends|Sluis Van]]. The sector was scouted by [[Keog Boorn]]. The Sluis sector bordered the [[Seswenna sector - Legends|Seswenna sector]].
 
 ## History
 
@@ -119,4 +119,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Sluis_Sector)
 
 - Related categories:
-- Sluis sector locations
+- [[Category - Sluis sector locations|Sluis sector locations]]

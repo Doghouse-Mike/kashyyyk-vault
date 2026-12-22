@@ -1,11 +1,17 @@
 ---
 title: "Category:Avilatan locations"
+aliases:
+  - "Category:Avilatan locations"
+source: "https://starwars.fandom.com/wiki/Category:Avilatan_locations"
+revision: 12006813
+archived: 2026-12-21
+categories:
+  - "[[Category - Ord Mantell locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Avilatan locations
+Locations on the island of [[Avilatan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

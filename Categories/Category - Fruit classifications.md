@@ -1,11 +1,16 @@
 ---
 title: "Category:Fruit classifications"
+aliases:
+  - "Category:Fruit classifications"
+source: "https://starwars.fandom.com/wiki/Category:Fruit_classifications"
+revision: 15017926
+archived: 2026-12-21
+categories:
+  - "[[Category - Botanical classifications]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fruit classifications
+This category is for the various types and classifications of [[Fruit|fruits]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

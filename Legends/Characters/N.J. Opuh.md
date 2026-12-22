@@ -3,8 +3,8 @@ title: "N.J. Opuh"
 aliases:
   - "NJ Opuh"
 source: "https://starwars.fandom.com/wiki/N.J._Opuh"
-revision: 15831216
-archived: 2026-12-02
+revision: 15886685
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
@@ -25,11 +25,11 @@ tags:
 
 ## Behind the scenes
 
-N.J. Opuh was set to appear in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^Dex-4] released on [[May 16]], [[2002]].[^Year-5] Opuh would have reused the computer-generated model of the [[Mars Guo - Legends|Mars Guo]] character from[^Dex-4] the [[1999]] prequel trilogy[^Year-5] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]. Opuh was first mentioned in the [[StarWars.com]] [[Databank (original)|Databank]] entry for Dex's Diner,[^Dex-4] published on [[July 5]], 2002,[^DBdate-6] and later first [[Canon|canonically]] mentioned in the [[2008]] reference book *[[The Complete Star Wars Encyclopedia]]*.[^CSWE-1]
+N.J. Opuh was set to appear in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^Dex-4] released on [[May 16]], [[2002]].[^Year-5] Opuh would have reused the computer-generated model of the [[Mars Guo - Legends|Mars Guo]] character from[^Dex-4] the [[1999]] prequel trilogy[^Year-5] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]. Opuh was first mentioned—under the spelling "NJ Opuh"—in the [[StarWars.com]] [[Databank (original)|Databank]] entry for Dex's Diner,[^Dex-4] published on [[July 5]], 2002,[^DBdate-6] and later first [[Canon|canonically]] mentioned in the [[2008]] reference book *[[The Complete Star Wars Encyclopedia]]*.[^CSWE-1]
 
 ## Appearances
 
-- [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] (In [[Content cut from Star Wars|deleted scene(s)]])
+- [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] (Cut)
 
 ## Sources
 

@@ -1,8 +1,8 @@
 ---
 title: "Void"
 source: "https://starwars.fandom.com/wiki/Void"
-revision: 15724577
-archived: 2026-12-03
+revision: 15886416
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Phrases]]"
@@ -15,7 +15,7 @@ tags:
 ---
 > "*Chelli! For void's sake, pull yourself together and run!*"
 >
-> ―Lona Aphra, to her [[Chelli Lona Aphra|daughter]]
+> ―[[Lona Aphra]], to her [[Chelli Lona Aphra|daughter]]
 >
 
 **Void** was a slang term used to express frustration.

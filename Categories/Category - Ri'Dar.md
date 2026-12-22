@@ -1,11 +1,17 @@
 ---
 title: "Category:Ri'Dar"
+aliases:
+  - "Category:Ri'Dar"
+source: "https://starwars.fandom.com/wiki/Category:Ri'Dar"
+revision: 7690023
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ri'Dar
+This category is for [[Ri'Dar]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

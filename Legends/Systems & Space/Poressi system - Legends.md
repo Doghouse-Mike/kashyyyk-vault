@@ -3,8 +3,8 @@ title: "Poressi system/Legends"
 aliases:
   - "Poressi system/Legends"
 source: "https://starwars.fandom.com/wiki/Poressi_system/Legends"
-revision: 15787652
-archived: 2026-12-02
+revision: 15892040
+archived: 2026-12-21
 categories:
   - "[[Category - Dantus sector locations]]"
   - "[[Category - Galactic Republic star systems]]"
@@ -40,7 +40,13 @@ tags:
 > | **Societal information** | |
 > | Affiliation | [[Galactic Republic - Legends\|Galactic Republic]][^TEA-3] |
 
-The **Poressi system** was a [[Star system - Legends|star system]] located in the [[Outer Rim Territories - Legends|Outer Rim]]. During the [[Clone Wars - Legends|Clone Wars]], the [[Acclamator-class transgalactic military assault ship - Legends|*Acclamator*-class assault ship]] *[[Leveler]]* accidentally traveled to the Poressi system, due to a fault with its [[Hyperdrive - Legends|hyperdrive]].
+> "*Baradis, have you got a position for us yet?*"\
+> "*Sir, we're in the Poressi system.*"
+>
+> ―Gilad Pellaeon to Baradis
+>
+
+The **Poressi system** was a [[Star system - Legends|star system]] located in the [[Outer Rim Territories - Legends|Outer Rim]]. During the [[Clone Wars - Legends|Clone Wars]], the [[Acclamator-class transgalactic military assault ship - Legends|*Acclamator*-class assault ship]] *[[Leveler]]* accidentally traveled to the Poressi system, due to a fault with its [[Hyperdrive - Legends|hyperdrive]].[^NP-4]
 
 ## Appearances
 
@@ -57,6 +63,7 @@ The **Poressi system** was a [[Star system - Legends|star system]] located in th
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Region-2]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the entirety of grid square K-6 in the [[New Territories - Legends|New Territories]].
 [^TEA-3]: *[[The Essential Atlas]]*
+[^NP-4]: *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]*
 
 In other languages
 

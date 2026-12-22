@@ -4,8 +4,8 @@ aliases:
   - "Primus Goluud/Legends"
   - "Goluud"
 source: "https://starwars.fandom.com/wiki/Primus_Goluud/Legends"
-revision: 15884085
-archived: 2026-12-02
+revision: 15888451
+archived: 2026-12-21
 categories:
   - "[[Category - Destroyed stars]]"
   - "[[Category - Legends articles]]"
@@ -71,6 +71,7 @@ It was the location of the [[Battle at Primus Goluud]], where it was forced into
 - [[The Official Star Wars Fact File 79|*The Official Star Wars Fact File* 79]] HYP 5-6: The Great Hyperspace War
 - [[The Official Star Wars Fact File 97|*The Official Star Wars Fact File* 97]] SAD 1-4: Naga Sadow (Picture only)
 - [[The Official Star Wars Fact File 98|*The Official Star Wars Fact File* 98]] SAD 1-2: Naga Sadow's Meditation Sphere Ship (Picture only)
+- [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
 - [[Byss and the Deep Core]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090303065440/http://www.wizards.com/default.asp?x=starwars/article/sw20050414planetintro)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050414planetintro) is defunct)
 - *[[The New Essential Chronology]]*
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*

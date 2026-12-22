@@ -1,11 +1,18 @@
 ---
 title: "Category:Star clusters in the Outer Rim Territories"
+aliases:
+  - "Category:Star clusters in the Outer Rim Territories"
+source: "https://starwars.fandom.com/wiki/Category:Star_clusters_in_the_Outer_Rim_Territories"
+revision: 15106769
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Outer Rim Territories]]"
+  - "[[Category - Star clusters by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star clusters in the Outer Rim Territories
+This category is for [[Star cluster|star clusters]] located in the [[Outer Rim Territories]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Biological identification"
+aliases:
+  - "Category:Biological identification"
+source: "https://starwars.fandom.com/wiki/Category:Biological_identification"
+revision: 8041882
+archived: 2026-12-21
+categories:
+  - "[[Category - Biology]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Biological identification
+For all forms of [[Biologist|biological]] identification.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

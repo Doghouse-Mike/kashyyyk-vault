@@ -1,15 +1,28 @@
 ---
 title: "Category:Mon Cala locations"
+aliases:
+  - "Category:Mon Cala locations"
+source: "https://starwars.fandom.com/wiki/Category:Mon_Cala_locations"
+revision: 15107423
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Mon Calamari culture]]"
+  - "[[Category - Mon Calamari system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on [[Mon Cala]] or [[Dac - Legends|Dac]].
 
-# Mon Cala locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Dac)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Mon_Kala_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (89)
+## Pages in this category (91)
 
 - [[Ackbar's seapod]]
 - [[Algae Sward]]
@@ -19,6 +32,7 @@ tags:
 - [[Bel City]]
 - [[Berth 5B]]
 - [[Calamari Sea]]
+- [[Category - Mon Cala city locations|Category:Mon Cala city locations]]
 - [[City Plaza (Orotoru G'am)]]
 - [[Coral City]]
 - [[Coral City - Legends|Coral City/Legends]]
@@ -91,6 +105,7 @@ tags:
 - [[Soheras Trench]]
 - [[The Regency]]
 - [[Traffic Control Central]]
+- [[Tundra Dowmeia's estate]]
 - [[Unidentified Mon Calamari city]]
 - [[Unidentified underwater temple]]
 - [[Unidentified waterin' hole]]

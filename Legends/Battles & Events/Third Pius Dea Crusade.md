@@ -1,8 +1,8 @@
 ---
 title: "Third Pius Dea Crusade"
 source: "https://starwars.fandom.com/wiki/Third_Pius_Dea_Crusade"
-revision: 15000749
-archived: 2026-12-03
+revision: 15892781
+archived: 2026-12-21
 categories:
   - "[[Category - Conflicts of Hutt Space]]"
   - "[[Category - Conflicts of the Mid Rim]]"
@@ -18,17 +18,16 @@ tags:
 >
 > | | |
 > |---|---|
-> | Next | [[Fourth Pius Dea Crusade]][^EGW-1] |
-> | Beginning | [[11,939 BBY]][^EGW-1] |
-> | Place | • [[Sneeve - Legends\|Sneeve]] - [[Chalacta - Legends\|Chalacta]][^EGW-1]<br>• [[Cyborrea - Legends\|Cyborrea]][^EGW-1]<br>• [[Nimban - Legends\|Nimban]][^EGW-1] |
+> | Previous | [[First Pius Dea Crusade]][^Guide-to-Warfare-1] |
+> | Next | [[Fourth Pius Dea Crusade]][^Guide-to-Warfare-1] |
+> | Beginning | [[11,939 BBY]][^Guide-to-Warfare-1] |
+> | Place | • [[Sneeve system - Legends\|Sneeve system]] - [[Chalacta system - Legends\|Chalacta system]][^Guide-to-Warfare-1]<br>• [[Cyborrea system - Legends\|Cyborrea system]][^Guide-to-Warfare-1]<br>• [[Nimban system - Legends\|Nimban system]][^Guide-to-Warfare-1] |
 
-The **Third Pius Dea Crusade** was a religious crusade orchestrated by the [[Pius Dea]] cult against the [[Hutt - Legends|Hutts]] during the [[Pius Dea Era]]. The Pius Dea-controlled [[Galactic Republic - Legends|Galactic Republic]] launched an invasion of [[Hutt Space - Legends|Hutt Space]] in [[11,939 BBY]].[^EGW-1]
-
-Under the direction of the Pius Dea, the forces of the [[Republic Military - Legends|Republic Military]] began to attack the southern ends of Hutt Space. Launching their forces from the edge of Republic space, one fleet moved from [[Ord Gustald]] to [[Sneeve - Legends|Sneeve]] and then [[Chalacta - Legends|Chalacta]], while an additional two fleets were launched from [[Ord Thabl]] against [[Cyborrea - Legends|Cyborrea]] and the northern region of Hutt Space. A fourth fleet jumped from the [[Ootmian Pabol - Legends|Ootmian Pabol]] trade route to [[Nimban - Legends|Nimban]], just on the edge of Hutt Space. The Third Crusade would be followed nineteen [[Standard year - Legends|years]] later in [[11,920 BBY]] by a [[Fourth Pius Dea Crusade|fourth crusade]] against the Hutts, continuing a trend of religious persecution of aliens.[^EGW-1]
+The **Third Pius Dea Crusade** was a religious [[Pius Dea Crusades|crusade]] against [[Hutt Space - Legends|Hutt Space]] that was orchestrated by the [[Pius Dea]] [[Humanocentrism|humanocentric]] cult that ruled the [[Galactic Republic - Legends|Galactic Republic]] in [[11,939 BBY]]. Under the direction of the Pius Dea, the [[Republic Military - Legends|Republic Military]] invaded [[Hutt - Legends|Hutts]] controlled space, with its forces moving from the Republic's [[Ord Gustald system - Legends|Ord Gustald system]] to the [[Sneeve system - Legends|Sneeve system]] and then to the [[Chalacta system - Legends|Chalacta system]]. Additional Republic forces were launched from the [[Ord Thabl system - Legends|Ord Thabl system]] against the Hutt controlled [[Cyborrea system - Legends|Cyborrea system]] and another section of Hutt Space. Republic forces also invaded the [[Nimban system - Legends|Nimban system]] from the [[Kwenn system - Legends|Kwenn system]], which the Republic had previously captured from the Hutts during the [[Pius Dea Era]]'s [[First Pius Dea Crusade|first crusade]] in [[11,965 BBY]]. The Third Crusade would be followed nineteen [[Standard year - Legends|years]] later in [[11,920 BBY]] by a [[Fourth Pius Dea Crusade|fourth crusade]] against the Hutts, continuing a trend of religious persecution of aliens.[^Guide-to-Warfare-1]
 
 ## Behind the scenes
 
-The Third Pius Dea Crusade was first referenced in the [[2012]] reference guide *[[The Essential Guide to Warfare]]*. While not mentioned explicitly in the text, the Third Crusade appears on a map of the Crusades and their movement across the galaxy.[^EGW-1]
+The Third Pius Dea Crusade was mentioned in *[[The Essential Guide to Warfare]]*, a [[2012]] reference book written by [[Jason Fry]] and [[Paul R. Urquhart]].[^Guide-to-Warfare-1]
 
 ## Sources
 
@@ -36,7 +35,7 @@ The Third Pius Dea Crusade was first referenced in the [[2012]] reference guide 
 
 ## Notes and references
 
-[^EGW-1]: *[[The Essential Guide to Warfare]]*
+[^Guide-to-Warfare-1]: *[[The Essential Guide to Warfare]]*
 
 In other languages
 

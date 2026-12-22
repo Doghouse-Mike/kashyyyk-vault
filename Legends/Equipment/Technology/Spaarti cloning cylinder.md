@@ -10,8 +10,8 @@ aliases:
   - "Spaarti tubes"
   - "Spartii Cloning Cylinder"
 source: "https://starwars.fandom.com/wiki/Spaarti_cloning_cylinder"
-revision: 15787887
-archived: 2026-12-03
+revision: 15905841
+archived: 2026-12-21
 categories:
   - "[[Category - Cloning technology]]"
   - "[[Category - Legends articles]]"
@@ -61,7 +61,7 @@ tags:
 
 **Spaarti cloning cylinders** were four-[[Meter - Legends|meter]]-tall tanks[^DB-Cloning-3] that acted as mechanical wombs filled with nutrient chemicals and organic catalyzers,[^jvs-16] used for the creation of personal [[Cloning - Legends|clone]] armies by those wealthy and/or well-connected enough to acquire them.
 
-To create clones from Spaarti cylinders was the fastest known form of cloning. [[Kamino - Legends|Kaminoan]] cloning had a single clone grown safely at maturity in ten [[Standard year - Legends|years]]. With a Spaarti cloning cylinder, a fully-mature adult [[Human - Legends|Human]] could be grown in a staggeringly quick one standard year. However, Kaminoan cloning was much more effective, for ten years of growing in constant learning and training resulted in creating perfect warriors despite the long wait. Spaarti clones did not receive any training, instead they had their personalities formed by a process known as "[[Flash pumping|flash-pumping]]," which involved writing the memories of another person to a fresh clone's brain. Spaarti clones grown in less than a full year had the dangerous side effect of possible [[Clone madness|clone madness]]. However, [[Mitth'raw'nuruodo - Legends|Thrawn]] discovered that using [[Ysalamiri - Legends|ysalamiri]] to cut off the clone's connection to [[The Force - Legends|the Force]] would enable the creation of the clone within 15 to 21 standard days.[^DB-Cloning-3]
+To create clones from Spaarti cylinders was the fastest known form of cloning. [[Kamino - Legends|Kaminoan]] cloning had a single clone grown safely at maturity in ten [[Standard year - Legends|years]]. With a Spaarti cloning cylinder, a fully-mature adult [[Human - Legends|Human]] could be grown in a staggeringly quick one standard year. However, Kaminoan cloning was much more effective, for ten years of growing in constant learning and training resulted in creating perfect warriors despite the long wait. Spaarti clones did not receive any training, instead they had their personalities formed by a process known as "[[Flash pumping|flash-pumping]]," which involved writing the memories of another person to a fresh clone's brain. Spaarti clones grown in less than a full year had the dangerous side effect of possible [[Clone madness - Legends|clone madness]]. However, [[Mitth'raw'nuruodo - Legends|Thrawn]] discovered that using [[Ysalamiri - Legends|ysalamiri]] to cut off the clone's connection to [[The Force - Legends|the Force]] would enable the creation of the clone within 15 to 21 standard days.[^DB-Cloning-3]
 
 ## History
 
@@ -89,7 +89,7 @@ While the Spaarti Fett clones numbered in the billions, and were thus possibly f
 
 ### Galactic Empire
 
-Clone soldiers bred for the [[Galactic Empire - Legends|Galactic Empire]] generally exhibited poor marksmanship[^O66-10] and lacked in battlefield tactics.[^EGtW-AC7-18] They were even known to refuse to follow orders and fire on their own allies because of the [[Clone madness|clone madness]]. As a result, the Empire eventually abandoned the technology and pursued the process of recruiting troopers in more traditional ways.[^TFUCG-17]
+Clone soldiers bred for the [[Galactic Empire - Legends|Galactic Empire]] generally exhibited poor marksmanship[^O66-10] and lacked in battlefield tactics.[^EGtW-AC7-18] They were even known to refuse to follow orders and fire on their own allies because of the [[Clone madness - Legends|clone madness]]. As a result, the Empire eventually abandoned the technology and pursued the process of recruiting troopers in more traditional ways.[^TFUCG-17]
 
 ### Post-Endor period
 

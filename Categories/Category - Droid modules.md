@@ -1,11 +1,17 @@
 ---
 title: "Category:Droid modules"
+aliases:
+  - "Category:Droid modules"
+source: "https://starwars.fandom.com/wiki/Category:Droid_modules"
+revision: 6468533
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid parts]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid modules
+Modules that can be installed on [[Droid - Legends|droids]] to upgrade them.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

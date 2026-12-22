@@ -1,8 +1,8 @@
 ---
 title: "Cloud Mountain"
 source: "https://starwars.fandom.com/wiki/Cloud_Mountain"
-revision: 15761001
-archived: 2026-12-02
+revision: 15890647
+archived: 2026-12-21
 categories:
   - "[[Category - Cularin locations]]"
   - "[[Category - Legends articles]]"
@@ -25,7 +25,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Cularin resistance]][^TRW-1] |
 
-**Cloud Mountain** was the highest [[Mountain - Legends|mountain]] on the [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]], located generally to the north of [[Gadrin and Hedrett]]. Its peak was always covered with clouds, which inspired its name.[^TRW-1]
+**Cloud Mountain** was the highest [[Mountain - Legends|mountain]] on the [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]], located generally to the north of [[Gadrin]] and [[Hedrett]]. Its peak was always covered with clouds, which inspired its name.[^TRW-1]
 
 The [[Tarasin]] used to say that the top of the mountain was not made of rock, but clouds. One day the mountain disproved that theory by [[Volcano - Legends|erupting]]. The resulting [[Groundquake - Legends|groundquakes]], [[Magma - Legends|lava]] and ashfall decimated the nearby Tarasin tribes. The surviving Tarasin banded together into the larger [[Hiironi irstat]], located a [[Kilometer - Legends|kilometer]] from the mountain.
 

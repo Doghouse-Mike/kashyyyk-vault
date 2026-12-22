@@ -1,11 +1,16 @@
 ---
 title: "Category:Clan Verminoth"
+aliases:
+  - "Category:Clan Verminoth"
+source: "https://starwars.fandom.com/wiki/Category:Clan_Verminoth"
+revision: 15665888
+archived: 2026-12-21
+categories:
+  - "[[Category - Mandalorians by clan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Clan Verminoth
+This category is for members of [[Clan Verminoth]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

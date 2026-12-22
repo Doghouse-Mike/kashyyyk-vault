@@ -1,15 +1,24 @@
 ---
 title: "Category:Ground vehicle types"
+aliases:
+  - "Category:Ground vehicle types"
+source: "https://starwars.fandom.com/wiki/Category:Ground_vehicle_types"
+revision: 14420417
+archived: 2026-12-21
+categories:
+  - "[[Category - Vehicle types]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Generalized types of ground vehicles.
 
-# Ground vehicle types
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%AE%E1%83%9B%E1%83%94%E1%83%9A%E1%83%94%E1%83%97%E1%83%9D_%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A5%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%98%E1%83%9E%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (60)
+## Pages in this category (61)
 
 - [[Armored personnel carrier (2)|Armored personnel carrier]]
 - [[Armored personnel carrier - Legends|Armored personnel carrier/Legends]]
@@ -17,6 +26,7 @@ tags:
 - [[Bulldozer - Legends|Bulldozer/Legends]]
 - [[Cargo loadlifter]]
 - [[Cart]]
+- [[Category - Mobile artillery types|Category:Mobile artillery types]]
 - [[Combat Assault Vehicle]]
 - [[Convertible]]
 - [[Crane transport]]

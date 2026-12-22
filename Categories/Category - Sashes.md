@@ -1,11 +1,16 @@
 ---
 title: "Category:Sashes"
+aliases:
+  - "Category:Sashes"
+source: "https://starwars.fandom.com/wiki/Category:Sashes"
+revision: 10735894
+archived: 2026-12-22
+categories:
+  - "[[Category - Fashion accessories]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sashes
+This category is for sashes.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

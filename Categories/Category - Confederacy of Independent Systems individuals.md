@@ -1,15 +1,32 @@
 ---
 title: "Category:Confederacy of Independent Systems individuals"
+aliases:
+  - "Category:Confederacy of Independent Systems individuals"
+source: "https://starwars.fandom.com/wiki/Category:Confederacy_of_Independent_Systems_individuals"
+revision: 13264386
+archived: 2026-12-21
+categories:
+  - "[[Category - Confederacy of Independent Systems]]"
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals belonging to the [[Confederacy of Independent Systems]] (CIS) or one of its member organizations, such as the [[Trade Federation]], [[InterGalactic Banking Clan]], [[Commerce Guild]], [[Techno Union]], [[Corporate Alliance]] or [[Geonosian Industries - Legends|Geonosian Industries]].
 
-# Confederacy of Independent Systems individuals
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Individuos_de_la_Confederaci%C3%B3n_de_Sistemas_Independientes)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_de_la_CSI)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A3%E1%83%99%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A4%E1%83%94%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Indiv%C3%ADduos_da_Confedera%C3%A7%C3%A3o)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Konfederaation_j%C3%A4senet)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ba%C4%9F%C4%B1ms%C4%B1z_Sistemler_Konfederasyonu_bireyleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9F%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BD%D0%B8%D0%BA%D0%B8_%D0%9A%D0%9D%D0%A1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (238)
+## Pages in this category (245)
 
 - [[Agruss]]
 - [[Agruss - Legends|Agruss/Legends]]
@@ -31,6 +48,12 @@ tags:
 - [[Budmle Otbor]]
 - [[Cad Bane]]
 - [[Caiza Quill]]
+- [[Category - Cad Bane's group|Category:Cad Bane's group]]
+- [[Category - Confederacy military personnel|Category:Confederacy military personnel]]
+- [[Category - Confederacy of Independent Systems bureaucrats|Category:Confederacy of Independent Systems bureaucrats]]
+- [[Category - Confederacy science and engineering personnel|Category:Confederacy science and engineering personnel]]
+- [[Category - Dark Acolytes|Category:Dark Acolytes]]
+- [[Category - Droids of the Confederacy of Independent Systems|Category:Droids of the Confederacy of Independent Systems]]
 - [[Charger (Bad Batch)]]
 - [[Cole]]
 - [[Corlissi Ludar]]
@@ -72,6 +95,7 @@ tags:
 - [[Jango Fett]]
 - [[Jango Fett - Legends|Jango Fett/Legends]]
 - [[Jans Coorsa]]
+- [[Jarlio]]
 - [[Jen June]]
 - [[Jing]]
 - [[Jolluc]]

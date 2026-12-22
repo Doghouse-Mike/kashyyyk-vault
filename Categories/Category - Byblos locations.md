@@ -1,11 +1,22 @@
 ---
 title: "Category:Byblos locations"
+aliases:
+  - "Category:Byblos locations"
+source: "https://starwars.fandom.com/wiki/Category:Byblos_locations"
+revision: 15148108
+archived: 2026-12-21
+categories:
+  - "[[Category - Colonies locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Byblos]].
 
-# Byblos locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category:Orte_auf_Byblos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

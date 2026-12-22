@@ -1,15 +1,27 @@
 ---
 title: "Category:Flying creatures"
+aliases:
+  - "Category:Flying creatures"
+source: "https://starwars.fandom.com/wiki/Category:Flying_creatures"
+revision: 11966154
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by trait]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is for [[Sentience - Legends|non-sentient]] creatures which could fly.
 
-# Flying creatures
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Criaturas_voladoras)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%A4%E1%83%A0%E1%83%98%E1%83%9C%E1%83%90%E1%83%95%E1%83%98_%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:U%C3%A7an_yarat%C4%B1klar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (246)
+## Pages in this category (251)
 
 - [[Abekdodo]]
 - [[Abektofah]]
@@ -48,6 +60,11 @@ tags:
 - [[Bulfus]]
 - [[Bullet beetyl]]
 - [[Cairoka]]
+- [[Category - Avian and airborne sentient species|Category:Avian and airborne sentient species]]
+- [[Category - Bats|Category:Bats]]
+- [[Category - Floaters|Category:Floaters]]
+- [[Category - Flying insects|Category:Flying insects]]
+- [[Category - Thranta species|Category:Thranta species]]
 - [[Charkarr]]
 - [[Chubafly]]
 - [[Chuckluck]]

@@ -1,8 +1,8 @@
 ---
 title: "Ch'Unkk's protocol droid"
 source: "https://starwars.fandom.com/wiki/Ch'Unkk's_protocol_droid"
-revision: 14378381
-archived: 2026-12-02
+revision: 15893931
+archived: 2026-12-21
 categories:
   - "[[Category - Cybot Galactica model protocol droids]]"
   - "[[Category - Droids of the Galactic Empire]]"
@@ -51,6 +51,8 @@ A [[Color - Legends|silver]] **protocol droid** served as a [[Translator - Legen
 ## Sources
 
 - [[Star Wars Handbook 2 - Crimson Empire|*Star Wars Handbook* 2: *Crimson Empire*]]
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 
 ## Notes and references
 

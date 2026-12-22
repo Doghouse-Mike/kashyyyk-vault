@@ -3,8 +3,8 @@ title: "Meena Tills/Legends"
 aliases:
   - "Meena Tills/Legends"
 source: "https://starwars.fandom.com/wiki/Meena_Tills/Legends"
-revision: 15714520
-archived: 2026-12-02
+revision: 15895616
+archived: 2026-12-21
 categories:
   - "[[Category - Delegation of 2000]]"
   - "[[Category - Females]]"
@@ -90,10 +90,14 @@ In [[2011]], the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* tele
 
 ## Sources
 
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 76|*Star Wars Insider* 76]]
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First pictured)
 - *[[Star Wars - Revenge of the Sith - Official Episode III Souvenir Movie Guide|Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide]]* (Picture only)
 - [Episode III Easter Egg Hunt](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) is defunct)
 - [[Star Wars - Revenge of the Sith (toy line)|*Star Wars: Revenge of the Sith* toy line]] (Pack: [#47: Meena Tills (Senator)](https://www.rebelscum.com/ROTS0547meena.asp))  ([backup link](https://web.archive.org/web/20190906171150/https://www.rebelscum.com/ROTS0547meena.asp))
+- [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
@@ -109,17 +113,14 @@ In [[2011]], the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* tele
 
    "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 135|*Star Wars Insider* 135]]
 - *[[The Essential Reader's Companion]]*
-
-   [Ackbar](https://web.archive.org/web/20140115060536/http://starwars.com/explore/encyclopedia/characters/ackbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ackbar) is defunct)
-
-   [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
-
-   [Prince Lee-Char](https://web.archive.org/web/20140306190049/http://starwars.com/explore/encyclopedia/characters/princeleechar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princeleechar) is defunct)
+- [Ackbar](https://web.archive.org/web/20140115060536/http://starwars.com/explore/encyclopedia/characters/ackbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ackbar) is defunct)
+- [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
+- [Prince Lee-Char](https://web.archive.org/web/20140306190049/http://starwars.com/explore/encyclopedia/characters/princeleechar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princeleechar) is defunct)
 
 ## Notes and references
 
 [^DB-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Tills, Meena](https://web.archive.org/web/20100427064835/http://starwars.com/databank/character/meenatills/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/meenatills/index.html) is defunct)
-[^SWE-2]:  [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
+[^SWE-2]: [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
 [^Omega-Squad-Targets-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Omega Squad - Targets|Omega Squad: Targets]]" — [[Star Wars Insider 81|*Star Wars Insider* 81]]
 [^Water-War-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
 [^STAC-5]: *[[Star Tours - The Adventures Continue|Star Tours: The Adventures Continue]]*

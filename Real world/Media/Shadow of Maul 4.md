@@ -1,8 +1,8 @@
 ---
 title: "Shadow of Maul 4"
 source: "https://starwars.fandom.com/wiki/Shadow_of_Maul_4"
-revision: 15614162
-archived: 2026-12-03
+revision: 15889355
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -101,7 +101,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Ergeshui]] (In flashback(s))   - [[Mid Rim Territories]]     - [[Janix's star system]]       - [[Janix]]         - [[Janix city]]           - [[The Mark and Claim]]             - [[Rheena Sul's office]] |
+| - [[The galaxy]]   - [[Ergeshui]] (In flashback(s))   - [[Mid Rim Territories]]     - [[Janix star system]]       - [[Janix]]         - [[Janix city]]           - [[The Mark and Claim]]             - [[Rheena Sul's office]] |
 | --- |
 
 Organizations and titles

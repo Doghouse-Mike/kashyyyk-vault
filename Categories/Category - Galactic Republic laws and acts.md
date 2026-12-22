@@ -1,15 +1,29 @@
 ---
 title: "Category:Galactic Republic laws and acts"
+aliases:
+  - "Category:Galactic Republic laws and acts"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_laws_and_acts"
+revision: 15340689
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture of the Galactic Republic]]"
+  - "[[Category - Laws by faction]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for laws, acts, proclamations, ordinances and treaties made by the [[Galactic Republic]].
 
-# Galactic Republic laws and acts
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Leyes_y_actas_de_la_Rep%C3%BAblica_Gal%C3%A1ctica)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lois_et_d%C3%A9crets_de_la_R%C3%A9publique_Galactique)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%99%E1%83%90%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%90%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Cumhuriyet_kanun_ve_yasalar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (117)
+## Pages in this category (118)
 
 - [[534-C]]
 - [[Alaris Prime colonization resolution]]
@@ -21,6 +35,7 @@ tags:
 - [[Arquata Station Amendments]]
 - [[Articles of Secession - Legends|Articles of Secession/Legends]]
 - [[Bentrinus Act]]
+- [[Category - Amendments to the Galactic Constitution|Category:Amendments to the Galactic Constitution]]
 - [[Challat Compromise]]
 - [[Chancellor's Prerogative]]
 - [[Chandrilian positive ecology seal]]

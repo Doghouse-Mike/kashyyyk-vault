@@ -5,8 +5,8 @@ aliases:
   - "Crime kingpin"
   - "Crime lords"
 source: "https://starwars.fandom.com/wiki/Crime_lord"
-revision: 15882584
-archived: 2026-12-02
+revision: 15891575
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminal occupations]]"
@@ -91,4 +91,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Su%C3%A7_lordu)
 
 - Related categories:
-- Crime lords
+- [[Category - Crime lords|Crime lords]]

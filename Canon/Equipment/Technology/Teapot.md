@@ -1,8 +1,8 @@
 ---
 title: "Teapot"
 source: "https://starwars.fandom.com/wiki/Teapot"
-revision: 15720765
-archived: 2026-12-03
+revision: 15893391
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Consumables storage and processing]]"
@@ -32,9 +32,11 @@ Once, when [[Padmé Amidala Naberrie|Padmé Amidala]] visited her parents, they 
 
 During the [[Battle of Christophsis]], [[Jedi General]] [[Obi-Wan Kenobi]] met with [[General]] [[Whorm Loathsom]] under the pretense of surrendering. When Kenobi requested refreshments, Loathsom ordered his [[LEP-series service droid|LEP service droid]] to bring them something liquid, whereupon the LEP droid brought a large teapot and poured them both a cup of [[Tarine tea|tarine tea]].[^TCW-film-1]
 
-After the war, [[Imperial Senate|Imperial Senator]] [[Riyo Chuchi]] used a teapot to pour tea for herself, [[Clone Captain|Captain]] [[Rex]] and [[Avi Singh]] during a secret meeting on [[Pantora]].[^Infiltrated-4]
+Between [[19 BBY]] and [[18 BBY]],[^PkoriDate-4] the [[Pkorian]] [[Ellamak]] placed a tray containing a brightly glazed teapot and two cups on the table in front of her [[Parent|mother]] [[Beamala]] and niece [[Thirteenth Sister|Iskat Akaris]].[^IRRB-5]
 
-During the [[Galactic Civil War]], [[Minister]] [[Veris Hydan]] used a smaller teapot to pour a cup of tea for himself while interrogating [[Spectres|rebel]] [[Sabine Wren]] at the [[Excavation of the Lothal Jedi Temple|excavation]] camp outside the [[Lothal Jedi Temple]].[^World-5]
+After the [[Clone Wars]], [[Imperial Senate|Imperial Senator]] [[Riyo Chuchi]] used a teapot to pour tea for herself, [[Clone Captain|Captain]] [[Rex]] and [[Avi Singh]] during a secret meeting on [[Pantora]].[^Infiltrated-6]
+
+During the [[Galactic Civil War]], [[Minister]] [[Veris Hydan]] used a smaller teapot to pour a cup of tea for himself while interrogating [[Spectres|rebel]] [[Sabine Wren]] at the [[Excavation of the Lothal Jedi Temple|excavation]] camp outside the [[Lothal Jedi Temple]].[^World-7]
 
 ## Appearances
 
@@ -87,8 +89,10 @@ During the [[Galactic Civil War]], [[Minister]] [[Veris Hydan]] used a smaller t
 [^TCW-film-1]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
 [^BTS-2]: ["A World Between Worlds" Behind-the-Scenes Gallery](https://www.starwars.com/series/star-wars-rebels/a-world-between-worlds-behind-the-scenes-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230102171518/https://www.starwars.com/series/star-wars-rebels/a-world-between-worlds-behind-the-scenes-gallery)) (Slide 9)
 [^Queen-s-Shadow-3]: *[[Queen's Shadow]]*
-[^Infiltrated-4]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Infiltration (episode)|Infiltration]]"
-[^World-5]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[A World Between Worlds]]"
+[^PkoriDate-4]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]* establishes that [[Thirteenth Sister|Iskat Akaris]] visited her family on [[Pkori]] between the events of [[Darth Vader (2017) 7|*Darth Vader* (2017) 7]] and [[Darth Vader (2017) 17|*Darth Vader* (2017) 17]], which corresponds to between [[19 BBY]] and [[18 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
+[^IRRB-5]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
+[^Infiltrated-6]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Infiltration (episode)|Infiltration]]"
+[^World-7]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[A World Between Worlds]]"
 
 In other languages
 

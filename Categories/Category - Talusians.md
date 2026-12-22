@@ -1,11 +1,17 @@
 ---
 title: "Category:Talusians"
+aliases:
+  - "Category:Talusians"
+source: "https://starwars.fandom.com/wiki/Category:Talusians"
+revision: 12001401
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Talusians
+Individuals born on or resident on [[Talus - Legends|Talus]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

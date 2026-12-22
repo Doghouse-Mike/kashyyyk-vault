@@ -1,11 +1,16 @@
 ---
 title: "Category:Hutts of the Vosadii clan"
+aliases:
+  - "Category:Hutts of the Vosadii clan"
+source: "https://starwars.fandom.com/wiki/Category:Hutts_of_the_Vosadii_clan"
+revision: 8899660
+archived: 2026-12-21
+categories:
+  - "[[Category - Hutts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hutts of the Vosadii clan
+This category is for [[Hutt - Legends|Hutts]] of the [[Vosadii]] clan.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

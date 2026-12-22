@@ -1,8 +1,8 @@
 ---
 title: "Dragon Monkey"
 source: "https://starwars.fandom.com/wiki/Dragon_Monkey"
-revision: 15857002
-archived: 2026-12-02
+revision: 15889871
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book letterers]]"
 kind: "People"
@@ -25,6 +25,9 @@ tags:
 - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The Hovel on Terk Street]]" — [[Star Wars Tales 6|*Star Wars Tales* 6]]
+- *[[Star Wars Tales Volume 2]]*
+- *[[Star Wars Legends Epic Collection - The Empire Vol. 7|Star Wars Legends Epic Collection: The Empire Vol. 7]]*
+- *[[Star Wars Legends - The Empire Omnibus Vol. 4|Star Wars Legends: The Empire Omnibus Vol. 4]]*
 
 ## Notes and references
 

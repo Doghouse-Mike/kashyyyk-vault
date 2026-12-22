@@ -1,11 +1,18 @@
 ---
 title: "Category:Campaigns in the Expansion Region"
+aliases:
+  - "Category:Campaigns in the Expansion Region"
+source: "https://starwars.fandom.com/wiki/Category:Campaigns_in_the_Expansion_Region"
+revision: 15528020
+archived: 2026-12-21
+categories:
+  - "[[Category - Campaigns by location]]"
+  - "[[Category - Conflicts of the Expansion Region]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Campaigns in the Expansion Region
+This category is for military campaigns that took place in the [[Expansion Region]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

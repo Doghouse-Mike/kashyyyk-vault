@@ -4,8 +4,8 @@ aliases:
   - "Kesmere Minor system/Legends"
   - "Kesmere Minor"
 source: "https://starwars.fandom.com/wiki/Kesmere_Minor_system/Legends"
-revision: 15631480
-archived: 2026-12-02
+revision: 15903608
+archived: 2026-12-21
 categories:
   - "[[Category - Imperial Remnant star systems]]"
   - "[[Category - Legends articles]]"

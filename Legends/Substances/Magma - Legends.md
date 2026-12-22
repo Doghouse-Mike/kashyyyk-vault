@@ -3,8 +3,8 @@ title: "Magma/Legends"
 aliases:
   - "Magma/Legends"
 source: "https://starwars.fandom.com/wiki/Magma/Legends"
-revision: 15777507
-archived: 2026-12-02
+revision: 15897434
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"
@@ -21,7 +21,7 @@ tags:
 
 A darksider walking along a lava river
 
-**Magma** was the liquid state of [[Rock (disambiguation)|rock]] when melted by some means, from the internal heating of a [[Planet - Legends|planet]] or by a hot body such as a [[Star - Legends|star]]. Upon reaching the surface of a planet, via such processes as [[Volcano - Legends|volcanoes]], magma became known as **lava**.
+**Magma** was the liquid state of [[Stone - Legends|rock]] when melted by some means, from the internal heating of a [[Planet - Legends|planet]] or by a hot body such as a [[Star - Legends|star]]. Upon reaching the surface of a planet, via such processes as [[Volcano - Legends|volcanoes]], magma became known as **lava**.
 
 It was occasionally [[Mining - Legends|mined]] on such planets as [[Mustafar - Legends|Mustafar]]. On [[Qat Chrystac - Legends|Qat Chrystac]], the magma was highly [[Radiation - Legends|radioactive]].
 
@@ -48,4 +48,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Magma/Leyendas)
 
 - Related categories:
-- Rocks
+- [[Category - Rocks|Rocks]]

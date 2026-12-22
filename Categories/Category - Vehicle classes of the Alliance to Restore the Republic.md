@@ -1,15 +1,25 @@
 ---
 title: "Category:Vehicle classes of the Alliance to Restore the Republic"
+aliases:
+  - "Category:Vehicle classes of the Alliance to Restore the Republic"
+source: "https://starwars.fandom.com/wiki/Category:Vehicle_classes_of_the_Alliance_to_Restore_the_Republic"
+revision: 15646159
+archived: 2026-12-22
+categories:
+  - "[[Category - Alliance to Restore the Republic]]"
+  - "[[Category - Vehicle models and classes by affiliation]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Classes of vehicle commissioned for or used in an official capacity for the [[Alliance to Restore the Republic]]—*not* for any class of vehicle ever used by an affiliated individual.
 
-# Vehicle classes of the Alliance to Restore the Republic
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A6%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%90%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A2%E1%83%A0%E1%83%90%E1%83%9C%E1%83%A1%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%9D_%E1%83%A1%E1%83%90%E1%83%A8%E1%83%A3%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (117)
+## Pages in this category (118)
 
 - [[74-Z speeder bike]]
 - [[74-Z speeder bike - Legends|74-Z speeder bike/Legends]]
@@ -36,6 +46,7 @@ tags:
 - [[Blaster Cannon]]
 - [[Cannon sled]]
 - [[Cannon sled - Legends|Cannon sled/Legends]]
+- [[Category - Starship classes of the Alliance to Restore the Republic|Category:Starship classes of the Alliance to Restore the Republic]]
 - [[Cold-weather Hailfire Droid]]
 - [[Elite AT-TE]]
 - [[Endor Forest Ranger]]

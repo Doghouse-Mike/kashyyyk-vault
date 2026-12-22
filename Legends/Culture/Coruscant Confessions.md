@@ -1,8 +1,8 @@
 ---
 title: "Coruscant Confessions"
 source: "https://starwars.fandom.com/wiki/Coruscant_Confessions"
-revision: 13893897
-archived: 2026-12-02
+revision: 15889199
+archived: 2026-12-21
 categories:
   - "[[Category - Entertainment]]"
   - "[[Category - Legends articles]]"
@@ -16,7 +16,7 @@ tags:
 > ―[[Sate Pestage - Legends|Sate Pestage]]
 >
 
-***Coruscant Confessions*** was an episodic program in [[52 BBY - Legends|52 BBY]], thought to have a family-drama nature.
+***Coruscant Confessions*** was an episodic program in [[52 BBY - Legends|52 BBY]], thought to have a family-drama nature.[^Darth-Plagueis-novel--1]
 
 ## Appearances
 

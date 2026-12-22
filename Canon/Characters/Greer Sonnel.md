@@ -1,8 +1,8 @@
 ---
 title: "Greer Sonnel"
 source: "https://starwars.fandom.com/wiki/Greer_Sonnel"
-revision: 15768677
-archived: 2026-12-02
+revision: 15895350
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -37,6 +37,8 @@ tags:
 > | Hair color | [[Color\|Black]][^Scorched-1] |
 > | Eye color | Brown[^Scorched-1] |
 > | Skin color | Coppery[^Scorched-1] |
+> | **Family information** | |
+> | Parent(s) | A [[Greer Sonnel's mother\|mother]][^Scorched-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Crystal Cairn]][^Bloodline-2]<br>• [[New Republic]][^Bloodline-2]<br>• [[New Republic Defense Fleet]][^Bloodline-2]<br>• [[Resistance]][^Bloodline-2] |
 

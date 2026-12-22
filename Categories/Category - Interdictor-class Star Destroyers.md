@@ -1,11 +1,20 @@
 ---
 title: "Category:Interdictor-class Star Destroyers"
+aliases:
+  - "Category:Interdictor-class Star Destroyers"
+source: "https://starwars.fandom.com/wiki/Category:Interdictor-class_Star_Destroyers"
+revision: 12005504
+archived: 2026-12-22
+categories:
+  - "[[Category - Interdictor starships]]"
+  - "[[Category - Sienar Fleet Systems products]]"
+  - "[[Category - Star Destroyers]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Interdictor-class Star Destroyers
+This category is for [[Interdictor-class Star Destroyer - Legends|*Interdictor*-class Star Destroyers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

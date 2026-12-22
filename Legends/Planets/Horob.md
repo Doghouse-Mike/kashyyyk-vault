@@ -1,8 +1,8 @@
 ---
 title: "Horob"
 source: "https://starwars.fandom.com/wiki/Horob"
-revision: 15801597
-archived: 2026-12-02
+revision: 15905435
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square I-8]]"
@@ -55,6 +55,17 @@ tags:
 > | Affiliation | • [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^JC-3]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^JC-3]<br>• [[New Republic - Legends\|New Republic]][^EW-6] |
 
 **Horob** was a [[Planet - Legends|planet]] located in the [[Vardoss sector - Legends|Vardoss sector]] of the [[Expansion Region - Legends|Expansion Region]]. During the [[Galactic Civil War - Legends|Galactic Civil War]], the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] maintained a research laboratory on Horob. There, the Alliance developed a sophisticated sensor chip, but could produce only an experimental version before the [[Galactic Empire - Legends|Galactic Empire]] [[Evacuation of Horob|discovered]] the base.
+
+## Description
+
+Horob was a terrestrial[^JC-3] [[Planet - Legends|planet]][^JC-3][^ERC-2] located in the [[Horob system - Legends|eponymous star system]], a part of[^EAOC-1] the [[Vardoss sector - Legends|Vardoss sector]][^EAOC-1][^EW-6] in the [[Expansion Region - Legends|Expansion Region]].[^EAOC-1] Horob lay at the intersection of minor local [[Hyperspace route - Legends|hyperlanes]], between the [[Mondress system - Legends|Mondress]], [[Vardoss system - Legends|Vardoss]], and [[Roxuli system - Legends|Roxuli systems]].[^EW-6]
+
+## History
+
+> "*We don't have the kind of ships on Horob it takes to fight a Victory-class Star Destroyer! At the most we've got a few X-wings! Have your forgotten that Horob is a research base?*"
+>
+> ―[[Raan Stasheff]], to [[Sayer Mon Neela]]
+>
 
 ## Behind the scenes
 

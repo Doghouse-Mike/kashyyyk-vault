@@ -3,8 +3,8 @@ title: "MC80 Liberty Type Heavy Star Cruiser"
 aliases:
   - "Liberty-class cruiser"
 source: "https://starwars.fandom.com/wiki/MC80_Liberty_Type_Heavy_Star_Cruiser"
-revision: 15713729
-archived: 2026-12-02
+revision: 15904304
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Heavy cruiser classes]]"
@@ -122,14 +122,14 @@ MC80 *Liberty* cruisers were equipped with nine [[M8.0 StarDrive engine|M8.0 Sta
 
 ### Armament and complement
 
-Beneath the surfaces were large amounts of heavy weapons, and because of their firepower and sturdy hulls they had surprised the Imperials on numerous occasions.[^Starships-and-Speeders-4] The standard weapons of Liberties were retrofitted by heavy weaponry,[^BMF-24-14] and included forty-eight[^TFA-Head-to-Head-9] twin heavy [[Turbolaser|turbolaser]] batteries, evenly divided into twelve forward, twelve port, twelve starboard, and twelve aft batteries.[^Starships-and-Speeders-4] It was also armed with twenty[^TFA-Head-to-Head-9] twin battleship [[Ion cannon|ion cannon]] batteries, evenly split into five forward, five port, five starboard, and five aft. The cruisers lacked [[Point-defense laser cannon|point-defense laser cannons]]. Other weapons included six [[Hull|hull]]-mounted heavy [[Tractor beam projector|tractor beam projectors]],[^Starships-and-Speeders-4] [[Missile launcher|missile tubes]] and broadside huge and heavy ion cannons that could perform heavy damages to enemy ships.[^Rebel-Files-11]
-
-![An MC80 Liberty cruiser with port heavy ion cannons.|280](https://static.wikia.nocookie.net/starwars/images/2/28/MC80-Liberty-Ion-Cannons.png/revision/latest/scale-to-width-down/800)
+![An MC80 Liberty cruiser carried a large complement of starfighters and was both heavily armed and shielded.|300](https://static.wikia.nocookie.net/starwars/images/c/c2/Liberty-LoS.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> An MC80 Liberty cruiser with port heavy ion cannons.
+> An MC80 Liberty cruiser carried a large complement of starfighters and was both heavily armed and shielded.
 
-An MC80 *Liberty* cruiser with port heavy ion cannons.
+An MC80 *Liberty* cruiser carried a large complement of starfighters and was both heavily armed and shielded.
+
+Beneath the surfaces were large amounts of heavy weapons, and because of their firepower and sturdy hulls they had surprised the Imperials on numerous occasions.[^Starships-and-Speeders-4] The standard weapons of Liberties were retrofitted by heavy weaponry,[^BMF-24-14] and included forty-eight[^TFA-Head-to-Head-9] twin heavy [[Turbolaser|turbolaser]] batteries, evenly divided into twelve forward, twelve port, twelve starboard, and twelve aft batteries.[^Starships-and-Speeders-4] It was also armed with twenty[^TFA-Head-to-Head-9] twin battleship [[Ion cannon|ion cannon]] batteries, evenly split into five forward, five port, five starboard, and five aft. The cruisers lacked [[Point-defense laser cannon|point-defense laser cannons]]. Other weapons included six [[Hull|hull]]-mounted heavy [[Tractor beam projector|tractor beam projectors]],[^Starships-and-Speeders-4] [[Missile launcher|missile tubes]] and broadside huge and heavy ion cannons that could perform heavy damages to enemy ships.[^Rebel-Files-11]
 
 Although a full [[Fighter wing|fighter wing]] of three [[Squadron|squadrons]], amounting to a total of thirty-six [[Starfighter|starfighters]], were used on MC80 *Liberty* cruisers,[^BMF-24-14] they could carry up to ten squadrons[^UltimateSW-1] for a total of seventy-two.[^Starships-and-Speeders-4] When using three squadrons, one unit acted as a reconnaissance squadron.[^BMF-24-14] Other vehicles in its complement included numerous [[Shuttle|shuttles]], [[Landing craft|landing craft]], and utility vehicles,[^Starships-and-Speeders-4] as well [[Escape pod|escape pods]] in the civilian models.[^Tarkin-16] An MC80 *Liberty* cruiser's passenger capacity was 1,200 [[Soldier|soldiers]].[^Starships-and-Speeders-4] On MC80 *Liberty* cruisers with the port-side hangar bay, a broadside port opening was located behind the hangar. The opening contained a weapons control room with three large ion cannons with their barrels extending past the [[Hull|hull]] of the ship and a shield separating the opening and the exterior. These ion cannons could expose their inner cooling coils and cause explosive reactions when damaged.[^Battlefront-II-12]
 
@@ -336,7 +336,7 @@ The MC80 *Liberty* Type Heavy Star Cruiser first appeared in the third and final
 [^Visual-Encyclopedia-10]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 [^Rebel-Files-11]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
 [^Battlefront-II-12]: *[[Star Wars Battlefront II]]*
-[^Ency-13]:  [Mon Calamari star cruiser](https://web.archive.org/web/20140108203604/http://starwars.com/explore/encyclopedia/technology/moncalcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/moncalcruiser) is defunct)
+[^Ency-13]: [Mon Calamari star cruiser](https://web.archive.org/web/20140108203604/http://starwars.com/explore/encyclopedia/technology/moncalcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/moncalcruiser) is defunct)
 [^BMF-24-14]: [[Star Wars - Build the Millennium Falcon 24|*Star Wars: Build the Millennium Falcon* 24]] [[Starship Fact File|Starship Fact File: Mon Calamari Star Cruiser]]
 [^Episode-VI-15]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^Tarkin-16]: [[Tarkin (novel)|*Tarkin*]]
@@ -369,4 +369,4 @@ The MC80 *Liberty* Type Heavy Star Cruiser first appeared in the third and final
 | --- |
 
 - Related categories:
-- MC80 Liberty Type Heavy Star Cruisers
+- [[Category - MC80 Liberty Type Heavy Star Cruisers|MC80 Liberty Type Heavy Star Cruisers]]

@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Froz"
+aliases:
+  - "Category:Battles of Froz"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Froz"
+revision: 12351433
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Corellian sector]]"
+  - "[[Category - Frozian culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Froz
+Battles, missions, conflicts, etc. on or around [[Froz]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

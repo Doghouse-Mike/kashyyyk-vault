@@ -1,8 +1,8 @@
 ---
 title: "Wyle Ulbreck"
 source: "https://starwars.fandom.com/wiki/Wyle_Ulbreck"
-revision: 14500967
-archived: 2026-12-03
+revision: 15893741
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -153,4 +153,4 @@ Wyle Ulbreck was created by [[John Jackson Miller]] for the [[2013]] novel [[Ken
 [^NEC-3]: *[[The New Essential Chronology]]*
 [^TEAOC-4]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Krayt-5]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 231 ("krayt dragon")
-[^JJM-6]: [Star Wars: Kenobi](https://www.farawaypress.com/fiction/books/swkenobi.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200306205309/https://www.farawaypress.com/fiction/books/swkenobi.html))
+[^JJM-6]: [Star Wars: Kenobi](https://www.farawaypress.com/fiction/books/swkenobi.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200306205309/https://www.farawaypress.com/fiction/books/swkenobi.html))

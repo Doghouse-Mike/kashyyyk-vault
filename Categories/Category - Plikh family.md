@@ -1,11 +1,16 @@
 ---
 title: "Category:Plikh family"
+aliases:
+  - "Category:Plikh family"
+source: "https://starwars.fandom.com/wiki/Category:Plikh_family"
+revision: 15048886
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by Chiss family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plikh family
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

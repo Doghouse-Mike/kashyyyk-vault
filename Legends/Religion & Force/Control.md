@@ -1,8 +1,8 @@
 ---
 title: "Control"
 source: "https://starwars.fandom.com/wiki/Control"
-revision: 15761370
-archived: 2026-12-02
+revision: 15900246
+archived: 2026-12-21
 categories:
   - "[[Category - Force powers by area]]"
   - "[[Category - Legends articles]]"
@@ -23,6 +23,7 @@ The discipline of Control was centered around three main abilities: *[[Tutaminis
 ## Appearances
 
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
+- [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct)
 - *[[Battle for the Golden Sun]]*
 
 ## Sources
@@ -55,4 +56,4 @@ The discipline of Control was centered around three main abilities: *[[Tutaminis
 [^The-Jedi-Path-2]: *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
 
 - Related categories:
-- Control powers
+- [[Category - Control powers|Control powers]]

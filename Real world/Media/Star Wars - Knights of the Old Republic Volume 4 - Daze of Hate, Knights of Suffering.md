@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Knights of the Old Republic Volume 4: Daze of Hate, Knights of Suffering"
   - "Star Wars: Knights of the Old Republic: Daze of Hate, Knights of Suffering"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic_Volume_4:_Daze_of_Hate,_Knights_of_Suffering"
-revision: 14769264
-archived: 2026-12-03
+revision: 15893596
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 releases]]"
   - "[[Category - Legends media]]"
@@ -71,7 +71,7 @@ This trade paperback erroneously credits the penciling of the *Knights of Suffer
 ## External links
 
 - [Star Wars: Knights of the Old Republic Volume 4—Daze of Hate, Knights of Suffering TPB](https://www.darkhorse.com/Books/15-042/Star-Wars-Knights-of-the-Old-Republic-Volume-4--Daze-of-Hate-Knights-of-Suffering-TPB) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200628233141/https://www.darkhorse.com/Books/15-042/Star-Wars-Knights-of-the-Old-Republic-Volume-4--Daze-of-Hate-Knights-of-Suffering-TPB))
-- [*Star Wars: Knights of the Old Republic Vol. 4: Daze of Hate, Knights of Suffering*](https://www.farawaypress.com/fiction/books/swkotortpb04.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170212014120/https://www.farawaypress.com/fiction/books/swkotortpb04.html))
+- [*Star Wars: Knights of the Old Republic Vol. 4: Daze of Hate, Knights of Suffering*](https://www.farawaypress.com/fiction/books/swkotortpb04.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170212014120/https://www.farawaypress.com/fiction/books/swkotortpb04.html))
 
 In other languages
 

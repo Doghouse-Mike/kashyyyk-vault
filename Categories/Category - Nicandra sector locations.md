@@ -1,11 +1,19 @@
 ---
 title: "Category:Nicandra sector locations"
+aliases:
+  - "Category:Nicandra sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Nicandra_sector_locations"
+revision: 15143792
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - New Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nicandra sector locations
+Locations in the [[Nicandra sector - Legends|Nicandra sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

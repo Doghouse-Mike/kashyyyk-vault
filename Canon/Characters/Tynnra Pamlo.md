@@ -3,8 +3,8 @@ title: "Tynnra Pamlo"
 aliases:
   - "Pamlo"
 source: "https://starwars.fandom.com/wiki/Tynnra_Pamlo"
-revision: 15722176
-archived: 2026-12-03
+revision: 15895010
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance High Command personnel]]"
   - "[[Category - Canon articles]]"
@@ -178,6 +178,7 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Tynnra_Pamlo)
 - [français](https://starwars.fandom.com/fr/wiki/Tynnra_Pamlo)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A2%E1%83%98%E1%83%9C%E1%83%A0%E1%83%90_%E1%83%9E%E1%83%90%E1%83%9B%E1%83%9A%E1%83%9D)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Tynnra_Pamlo)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%86%E3%82%A3%E3%83%B3%E3%83%A9%E3%83%BB%E3%83%91%E3%83%A0%E3%83%AD)
 - [polski](https://www.ossus.pl/biblioteka/Tynnra_Pamlo)
 - [português](https://starwars.fandom.com/pt/wiki/Tynnra_Pamlo)

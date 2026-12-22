@@ -1,11 +1,25 @@
 ---
 title: "Category:Dantooine locations"
+aliases:
+  - "Category:Dantooine locations"
+source: "https://starwars.fandom.com/wiki/Category:Dantooine_locations"
+revision: 14927744
+archived: 2026-12-21
+categories:
+  - "[[Category - Dantooine system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the [[Planet - Legends|planet]] [[Dantooine - Legends|Dantooine]].
 
-# Dantooine locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Orte_auf_Dantooine)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_de_Dantooine)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Lugares_em_Dantooine)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dantooine_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
@@ -52,8 +66,8 @@ tags:
 - [[Jedi Enclave]]
 - [[Jedi Temple (Dantooine)]]
 - [[Khoonda plains]]
+- [[Khoonda plains settlement]]
 - [[Kunga Stronghold]]
-- [[Matale estate]]
 - [[Mercenary enclave]]
 - [[Mining Outpost (Dantooine)]]
 - [[Mokk Stronghold]]

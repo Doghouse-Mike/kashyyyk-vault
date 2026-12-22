@@ -1,8 +1,8 @@
 ---
 title: "Mon Calamari Ballet"
 source: "https://starwars.fandom.com/wiki/Mon_Calamari_Ballet"
-revision: 15823788
-archived: 2026-12-02
+revision: 15893832
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Theatrical organizations]]"
@@ -36,6 +36,7 @@ The Mon Calamari Ballet were first mentioned in [[Star Wars - Episode III Reveng
 ## Appearances
 
 - [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] (First appearance)
+- *[[The Rise and Fall of Darth Vader]]* (In flashback(s))
 
 ## Sources
 
@@ -46,6 +47,8 @@ The Mon Calamari Ballet were first mentioned in [[Star Wars - Episode III Reveng
 
    "[[Classic Moment|Classic Moment: The Tragedy of Darth Plagueis]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]]
 - [[Star Wars - The Official Starships & Vehicles Collection 73|*Star Wars: The Official Starships & Vehicles Collection* 73]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Dac (Mon Calamari)]]
+- *[[Star Wars in 100 Scenes]]* (Indirect mention only)
+- *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]* (Concept art only)
 
 ## Notes and references
 

@@ -1,15 +1,26 @@
 ---
 title: "Category:Blaster rifles"
+aliases:
+  - "Category:Blaster rifles"
+source: "https://starwars.fandom.com/wiki/Category:Blaster_rifles"
+revision: 13138495
+archived: 2026-12-21
+categories:
+  - "[[Category - Blaster weaponry]]"
+  - "[[Category - Energy rifles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for any blaster that is intended to be used in two hands or extremities.
 
-# Blaster rifles
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%9A%E1%83%90%E1%83%A1%E1%83%A2%E1%83%94%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A8%E1%83%90%E1%83%A8%E1%83%AE%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Blaster_t%C3%BCfekleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (333)
+## Pages in this category (343)
 
 - [['Huttsplitter' blaster rifle|"Huttsplitter" blaster rifle]]
 - [['Jakku Night Special' blaster rifle|"Jakku Night Special" blaster rifle]]
@@ -71,6 +82,16 @@ tags:
 - [[C-66 'Conspirator'|C-66 "Conspirator"]]
 - [[C290]]
 - [[Cassian Andor's blaster]]
+- [[Category - Blaster carbines|Category:Blaster carbines]]
+- [[Category - Blaster sniper rifles|Category:Blaster sniper rifles]]
+- [[Category - Bo-rifles|Category:Bo-rifles]]
+- [[Category - F-11D blaster rifles|Category:F-11D blaster rifles]]
+- [[Category - Heavy blaster rifles|Category:Heavy blaster rifles]]
+- [[Category - Imara Vex's blaster rifles|Category:Imara Vex's blaster rifles]]
+- [[Category - Longblasters|Category:Longblasters]]
+- [[Category - Plasma rifles|Category:Plasma rifles]]
+- [[Category - Repeating blaster rifles|Category:Repeating blaster rifles]]
+- [[Category - Sporting blaster rifles|Category:Sporting blaster rifles]]
 - [[Causality]]
 - [[CD-33 blaster rifle]]
 - [[CD-34 blaster rifle]]

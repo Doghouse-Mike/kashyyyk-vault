@@ -1,11 +1,17 @@
 ---
 title: "Category:Kessan's Landing locations"
+aliases:
+  - "Category:Kessan's Landing locations"
+source: "https://starwars.fandom.com/wiki/Category:Kessan's_Landing_locations"
+revision: 13672848
+archived: 2026-12-22
+categories:
+  - "[[Category - Ord Mantell locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kessan's Landing locations
+Locations on the island of [[Kessan's Landing]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

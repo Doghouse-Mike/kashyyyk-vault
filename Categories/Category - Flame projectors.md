@@ -1,11 +1,21 @@
 ---
 title: "Category:Flame projectors"
+aliases:
+  - "Category:Flame projectors"
+source: "https://starwars.fandom.com/wiki/Category:Flame_projectors"
+revision: 15287422
+archived: 2026-12-21
+categories:
+  - "[[Category - Incendiary weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for any incendiary weapon that fires a stream of flammable liquid.
 
-# Flame projectors
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Flammenwerfer)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AA%E1%83%94%E1%83%AA%E1%83%AE%E1%83%9A%E1%83%A1%E1%83%90%E1%83%A2%E1%83%A7%E1%83%9D%E1%83%A0%E1%83%AA%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

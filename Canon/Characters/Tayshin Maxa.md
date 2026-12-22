@@ -1,13 +1,14 @@
 ---
 title: "Tayshin Maxa"
 source: "https://starwars.fandom.com/wiki/Tayshin_Maxa"
-revision: 15489740
-archived: 2026-12-03
+revision: 15887244
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cloud-Riders members]]"
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
+  - "[[Category - Individuals with she - her pronouns]]"
 homeworld:
   - "[[Eshan]]"
 skin_color:
@@ -27,6 +28,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Human]][^Ultimate-Star-Wars-2] |
 > | Gender | [[Gender\|Female]][^SoloOG-1] |
+> | Pronouns | She/her[^SoloOG-1] |
 > | Hair color | [[Color\|Light red]][^Card-Trader-3] |
 > | Skin color | Tan[^Card-Trader-3] |
 > | **Family information** | |
@@ -34,7 +36,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Maxa sisters]][^Ultimate-Star-Wars-2]<br>• [[Cloud-Riders]][^Solo-4] |
 
-**Tayshin Maxa** was a [[Human|human]][^Ultimate-Star-Wars-2] [[Gender|female]] who served as a member of the [[Cloud-Riders]] during the reign of the [[Galactic Empire]].[^Solo-4] After the [[Droid Gotra]] caused a gang dispute on the [[Planet|planet]] [[Eshan]], Maxa learned to survive on her own and imparted her survival lessons to her younger sister [[Moda Maxa]]. Maxa wore a repurposed [[ASP-2]] [[Droid|droid]] faceplate as a [[Helmet|helmet]]. She typically paired with [[Baroosh Pawk]] on raids, piloting a [[Caelli-Merced]] [[Halberd-441]].[^SoloOG-1]
+**Tayshin Maxa** was a [[Human|human]][^Ultimate-Star-Wars-2] [[Gender|female]] who served as a member of the [[Cloud-Riders]] during the reign of the [[Galactic Empire]].[^Solo-4] After the [[Droid Gotra]] caused a gang dispute on the [[Planet|planet]] [[Eshan]], Maxa learned to survive on her own and imparted her survival lessons to her younger sister [[Moda Maxa]]. Maxa wore a repurposed [[ASP-2 droid]] faceplate as a [[Helmet|helmet]]. She typically paired with [[Baroosh Pawk]] on raids, piloting a [[Caelli-Merced Repulsorcraft|Caelli-Merced]] [[Halberd-441]].[^SoloOG-1]
 
 ## Personality and traits
 

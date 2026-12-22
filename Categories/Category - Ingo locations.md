@@ -1,11 +1,22 @@
 ---
 title: "Category:Ingo locations"
+aliases:
+  - "Category:Ingo locations"
+source: "https://starwars.fandom.com/wiki/Category:Ingo_locations"
+revision: 15135753
+archived: 2026-12-22
+categories:
+  - "[[Category - Ingo system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the [[Planet - Legends|planet]] [[Ingo - Legends|Ingo]].
 
-# Ingo locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Ingo)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

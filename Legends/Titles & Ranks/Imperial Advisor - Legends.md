@@ -5,11 +5,12 @@ aliases:
   - "Council of Advisors"
   - "Emperor's Advisors"
   - "Imperial Advisors"
+  - "Imperial Dignitary"
   - "Imperial advisor"
   - "Imperial advisors"
 source: "https://starwars.fandom.com/wiki/Imperial_Advisor/Legends"
-revision: 15801764
-archived: 2026-12-02
+revision: 15905602
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Political titles]]"
@@ -84,6 +85,15 @@ Six of Palpatine's advisors boarding the second Death Star.
 - [[Unidentified Imperial Advisor (purple robe)|Purple-robed Advisor]]
 - [[Unidentified Imperial Advisor (tall hat)|Tall-hatted Advisor]]
 
+## Behind the scenes
+
+> "*On* Jedi*, one of the most exciting things from a design point of view was the advisers who surround the Emperor. I spent a lot of time trying to figure out what they might look like because I thought it was important that through them you might understand what the Emperor's world is like. Coming from a Catholic background, I sort of made a joke, and that's why they look like bishops. So they wear red, and they have elaborate headgear. This was a challenge because it wasn't in the script, and you only see them briefly in the movie.*"
+>
+> ―Nilo Rodis-Jamero
+>
+
+The Imperial Advisors were created for [[Star Wars - Episode VI Return of the Jedi|*Star Wars:* Episode VI *Return of the Jedi*]]. While designing the advisers, [[Nilo Rodis-Jamero]] was influenced by his [Catholic](https://community.fandom.com/wiki/Catholic_Church) upbringing, and introduced design elements such as red clothing and elaborate headgear to give them the appearance of [bishops](https://community.fandom.com/wiki/Bishops_in_the_Catholic_Church).[^Annotated-Screenplays-6]
+
 ## Appearances
 
 | - [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]] - [[Dark Times 1\|*Dark Times* 1]] - *[[Dark Lord - The Rise of Darth Vader\|Dark Lord: The Rise of Darth Vader]]* (and [[Dark Lord - The Rise of Darth Vader (unabridged audiobook)\|unabridged audiobook]]) - *[[The Last of the Jedi - A Tangled Web\|The Last of the Jedi: A Tangled Web]]* - *[[The Last of the Jedi - Return of the Dark Side\|The Last of the Jedi: Return of the Dark Side]]* - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Death-Hunter]]" — [[Star Wars Adventure Journal 9\|*Star Wars Adventure Journal* 9]] (Mentioned only) - "[[The Capture of Coh Veshiv]]" — *[[The Far Orbit Project]]* - "[[The Rival]]" — *[[The Far Orbit Project]]* (Mentioned only) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 4\|*Star Wars Adventure Journal* 4]] - *[[Mission to Lianna]]* - "[[In the Emperor's Service]]" — *[[Shadows of the Empire Sourcebook]]* - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 6\|*Star Wars Adventure Journal* 6]] - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 8\|*Star Wars Adventure Journal* 8]] - *[[Star Wars Galaxies\|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided\|*An Empire Divided*]] (Mentioned only) - *[[The Game Chambers of Questal]]* (reprinted in *[[Classic Adventures - Volume Five\|Classic Adventures: Volume Five]]*) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Command Decision]]" — [[Star Wars Adventure Journal 11\|*Star Wars Adventure Journal* 11]] (reprinted in [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace: The Official *Star Wars* Fan Club]]) (Mentioned only) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 13\|*Star Wars Adventure Journal* 13]] - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 14\|*Star Wars Adventure Journal* 14]] - "[[Blood Inheritance]]" — *[[Tapani Sector Instant Adventures]]* (Mentioned only) - "[[A Very Special Meal]]" — *[[Shadows of the Empire Sourcebook]]* (Mentioned only) - "[[An Old Flame in Need\|An Old Flame in Need...]]" — *[[Shadows of the Empire Sourcebook]]* (Mentioned only) - [[Star Wars - Episode VI Return of the Jedi\|*Star Wars*: Episode VI *Return of the Jedi*]] (First appearance) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Black Curs Blues]]" — [[Star Wars Adventure Journal 8\|*Star Wars Adventure Journal* 8]] - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Easy Credits]]" — [[Star Wars Adventure Journal 9\|*Star Wars Adventure Journal* 9]] (Mentioned only) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[The Kaal Connection]]" — [[Star Wars Adventure Journal 7\|*Star Wars Adventure Journal* 7]] (reprinted in *[[Classic Adventures - Volume Four — The Best of the Journal\|Classic Adventures: Volume Four — The Best of the Journal]]*) (Mentioned only) - *[[X-Wing - The Bacta War\|X-Wing: The Bacta War]]* (and [[X-Wing - The Bacta War (unabridged audiobook)\|unabridged audiobook]]) (Mentioned only) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Explosive Developments]]" — [[Star Wars Adventure Journal 3\|*Star Wars Adventure Journal* 3]] (Mentioned only) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Vengeance Strike]]" — [[Star Wars Adventure Journal 5\|*Star Wars Adventure Journal* 5]] - *[[X-Wing - Isard's Revenge\|X-Wing: Isard's Revenge]]* (and [[X-Wing - Isard's Revenge (unabridged audiobook)\|unabridged audiobook]]) (Mentioned only) - *[[The New Jedi Order - Dark Tide II - Ruin\|The New Jedi Order: Dark Tide II: Ruin]]* - *[[The New Jedi Order - Destiny's Way\|The New Jedi Order: Destiny's Way]]* (Mentioned only) - [[Legacy (2006) 13\|*Legacy* (2006) 13]] |
@@ -105,6 +115,7 @@ Six of Palpatine's advisors boarding the second Death Star.
 [^Imperial-Sourcebook-3]: *[[Imperial Sourcebook]]*
 [^SW-VD-4]: *[[Star Wars - The Visual Dictionary|Star Wars: The Visual Dictionary]]*
 [^SW-CVD-5]: *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
+[^Annotated-Screenplays-6]: *[[Star Wars - The Annotated Screenplays|Star Wars: The Annotated Screenplays]]*
 
 In other languages
 
@@ -114,4 +125,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Keisarin_neuvonantajat)
 
 - Related categories:
-- Imperial Advisors
+- [[Category - Imperial Advisors|Imperial Advisors]]

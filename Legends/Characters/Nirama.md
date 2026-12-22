@@ -1,8 +1,8 @@
 ---
 title: "Nirama"
 source: "https://starwars.fandom.com/wiki/Nirama"
-revision: 15805179
-archived: 2026-12-02
+revision: 15906374
+archived: 2026-12-21
 categories:
   - "[[Category - Accountants]]"
   - "[[Category - Crime lords]]"
@@ -13,6 +13,8 @@ categories:
   - "[[Category - Oblee]]"
 homeworld:
   - "[[Oblis]]"
+skin_color:
+  - "Pink"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -27,10 +29,12 @@ tags:
 > | Homeworld | [[Oblis]] |
 > | **Descriptive information** | |
 > | Species | [[Oblee]] |
-> | Gender | [[Gender - Legends\|Male]] |
-> | Eye color | • [[Color - Legends\|Grayish-blue]] (upper pair)<br>• Black (lower pair) |
+> | Gender | [[Gender - Legends\|Male]][^LFCG-1] |
+> | Pronouns | He/him[^LFCG-1] |
+> | Eye color | • [[Color - Legends\|Grayish-blue]] (upper pair)[^LFCG-1]<br>• Black (lower pair)[^LFCG-1] |
+> | Skin color | Pink[^LFCG-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Organization]] |
+> | Affiliation(s) | [[Organization]][^LFCG-1] |
 
 > "*If you take the time to reflect on the time since the venerable Riboga left Cularin, you will see that our profits are up, our prosecutorial rates are down, and the number of deaths on the job has been reduced by over half.*"
 >
@@ -43,37 +47,37 @@ tags:
 
 ### Early career
 
-Initially, Nirama had been one of [[Riboga]] the [[Hutt - Legends|Hutt's]] accountants, but his ambition and skills promoted him [[Majordomo - Legends|majordomo]]. He used his position to make it seem that the operations in the [[Cularin system - Legends|Cularin system]] were much less profitable than Riboga had thought. Riboga questioned and executed some of his subordinates, but did not identify Nirama as the cause of the problem.[^LFC-2]
+Initially, Nirama had been one of [[Riboga]] the [[Hutt - Legends|Hutt's]] accountants, but his ambition and skills promoted him [[Majordomo - Legends|majordomo]]. He used his position to make it seem that the operations in the [[Cularin system - Legends|Cularin system]] were much less profitable than Riboga had thought. Riboga questioned and executed some of his subordinates, but did not identify Nirama as the cause of the problem.[^LFCG-1]
 
-In [[53 BBY - Legends|53 BBY]], during one of their regular [[Sabacc - Legends|sabacc]] games, Riboga had commented on the increasing expenses, and Nirama offered to take the problem off his hands, betting two hundred fifty thousand [[Galactic Credit Standard - Legends|credits]] against control of Riboga's criminal [[Organization|organization]]. Nirama won and, because Riboga believed that Cularin was too expensive to operate in, he was not angry with the loss; he left with a few loyal minions and his money.[^LFC-2]
+In [[53 BBY - Legends|53 BBY]], during one of their regular [[Sabacc - Legends|sabacc]] games, Riboga had commented on the increasing expenses, and Nirama offered to take the problem off his hands, betting two hundred fifty thousand [[Galactic Credit Standard - Legends|credits]] against control of Riboga's criminal [[Organization|organization]]. Nirama won and, because Riboga believed that Cularin was too expensive to operate in, he was not angry with the loss; he left with a few loyal minions and his money.[^LFCG-1]
 
 ### Cularin crime lord
 
 #### Organization and policies
 
-Nirama was more efficient than Riboga and more popular with his underlings, maintaining something of a moral code. He immediately abolished the [[Slavery - Legends|slave trade]] Riboga had engaged in. This affected the slavers that had previously worked for Riboga, but some of them, such as [[Hlisk Squin]], managed to hide their previous activities.[^LFC-2]
+Nirama was more efficient than Riboga and more popular with his underlings, maintaining something of a moral code. He immediately abolished the [[Slavery - Legends|slave trade]] Riboga had engaged in. This affected the slavers that had previously worked for Riboga, but some of them, such as [[Hlisk Squin]], managed to hide their previous activities.[^LFCG-1]
 
-Nirama also reorganized the organization, placing less ambitious beings in the higher echelons of the organization—including [[Nadin Paal]], who became a "trade envoy" or spokesman for the [[Star system - Legends|system]]. [[Len Markus]] was Nirama's unofficial right-hand man and representative to the [[Smuggler - Legends|smugglers]]. Nirama thought he was treacherous and manipulative, but also found him amusing and believed he could control Markus easily. Nirama also renewed agreements with the [[Smugglers' Confederation]] and the [[Trade Federation - Legends|Trade Federation]], obtaining a good profit as a result.[^LFC-2]
+Nirama also reorganized the organization, placing less ambitious beings in the higher echelons of the organization—including [[Nadin Paal]], who became a "trade envoy" or spokesman for the [[Star system - Legends|system]]. [[Len Markus]] was Nirama's unofficial right-hand man and representative to the [[Smuggler - Legends|smugglers]]. Nirama thought he was treacherous and manipulative, but also found him amusing and believed he could control Markus easily. Nirama also renewed agreements with the [[Smugglers' Confederation]] and the [[Trade Federation - Legends|Trade Federation]], obtaining a good profit as a result.[^LFCG-1]
 
 Nirama was known to occasionally use people from outside the organization. Smuggler [[Xav Verivax]] served Nirama as consultant, suggesting to Nirama's people creative ways to hide the contraband in their [[Starship - Legends|ships]]. Verivax did this mostly for the sake of fun, but Nirama nevertheless paid for his services.[^MW-3]
 
-Around [[33 BBY - Legends|33 BBY]], Nirama bought technology from the [[Filordus|Filordi]] to use against the [[Pirate - Legends|pirates]]. Soon afterward, he made a deal with the [[Thaereian military]], who was officially protecting the system, to provide them with the supplies the pirates had been stealing from them. Nirama knew that [[Colonel - Legends|Colonel]] [[Jir Tramsig]] was asking for more pieces than he was losing, and the crime lord wondered why the officer asked *him* for assets that could be legally bought in many systems. Nirama also provided Tramsig with "highly questionable technical material."[^LFC-2]
+Around [[33 BBY - Legends|33 BBY]], Nirama bought technology from the [[Filordus|Filordi]] to use against the [[Pirate - Legends|pirates]]. Soon afterward, he made a deal with the [[Thaereian military]], who was officially protecting the system, to provide them with the supplies the pirates had been stealing from them. Nirama knew that [[Colonel - Legends|Colonel]] [[Jir Tramsig]] was asking for more pieces than he was losing, and the crime lord wondered why the officer asked *him* for assets that could be legally bought in many systems. Nirama also provided Tramsig with "highly questionable technical material."[^LFCG-1]
 
 Nirama, like Riboga before him, had no control over the Cularin system's [[Pirate - Legends|pirates]].[^UW-4] He would sometimes hire them to do a job for him. He always tried to monitor them, and even worked with two pirate groups, [[Red Fury Brotherhood - Legends|Red Fury Brotherhood]] and [[Order of Independent Trade]], who wanted to take advantage on the other pirates during amiable talks; Nirama found their scheming amusing. Pirate predation was always a problem for the smugglers, and was one of the key ingredients in making it believable that Riboga was losing money. It had been said that Nirama had plots to kill key members of the Red Fury Brotherhood and the [[Order of Independent Trade]], but their leadership changed so frequently, it probably would not have made a difference if he had. Both groups had their own thoughts about Nirama's position within the system, but no leader lasted long enough to initiate a solid plan against him.
 
-In many other senses, Nirama continued Riboga's policies. For instance, Riboga had refused to meet with representatives of [[Verga Mer Mining Company]], as they initially overlooked him when they attempted to invert in Genarius; Nirama was coherent with Riboga's acts, and also ignored any petition from Verga Mer. Nirama also kept the sponsorship on the [[Starfighter - Legends|starfighter]] races through the tunnels of [[Eskaron]]—and also gambled on the results—even though Nirama did not own that [[Moon - Legends|moon]].[^LFC-2]
+In many other senses, Nirama continued Riboga's policies. For instance, Riboga had refused to meet with representatives of [[Verga Mer Mining Company]], as they initially overlooked him when they attempted to invert in Genarius; Nirama was coherent with Riboga's acts, and also ignored any petition from Verga Mer. Nirama also kept the sponsorship on the [[Starfighter - Legends|starfighter]] races through the tunnels of [[Eskaron]]—and also gambled on the results—even though Nirama did not own that [[Moon - Legends|moon]].[^LFCG-1]
 
-Although the [[Droid - Legends|droid]] factories of [[Uffel]] were built with Riboga's financial help, Uffel manager [[QS-2D]] had finished all the payments to the Hutt and was, by [[53 BBY - Legends|53 BBY]], the sole owner of the moon. Nirama distrusted droids that could include [[Spy - Legends|espionage]] programming and refused to use Uffel droids.[^LFC-2]
+Although the [[Droid - Legends|droid]] factories of [[Uffel]] were built with Riboga's financial help, Uffel manager [[QS-2D]] had finished all the payments to the Hutt and was, by [[53 BBY - Legends|53 BBY]], the sole owner of the moon. Nirama distrusted droids that could include [[Spy - Legends|espionage]] programming and refused to use Uffel droids.[^LFCG-1]
 
 #### Headquarters and business dealings
 
-Nirama's headquarters on Cularin was in the [[Platform city|platform city]] of [[Mikish]], particularly in the mansion Riboga had built there. Nirama kept 50% of the local police as his "private retainer."[^LFC-2]
+Nirama's headquarters on Cularin was in the [[Platform city|platform city]] of [[Mikish]], particularly in the mansion Riboga had built there. Nirama kept 50% of the local police as his "private retainer."[^LFCG-1]
 
-Nirama also used [[Nirama's public asteroid|Riboga's old base]] in the [[Cularin asteroid belt]] to meet with the smugglers living there. Although Nirama inherited from Riboga both his public [[Asteroid - Legends|asteroid]] base and his *secret* asteroid base, it was unclear whether Nirama used both of the bases. Nirama's smugglers preferred to meet him in [[Cularin - Legends|Cularin]], where he could not take their ships as easily, nor could he use proxies to meeting them.[^LFC-2]
+Nirama also used [[Nirama's public asteroid|Riboga's old base]] in the [[Cularin asteroid belt]] to meet with the smugglers living there. Although Nirama inherited from Riboga both his public [[Asteroid - Legends|asteroid]] base and his *secret* asteroid base, it was unclear whether Nirama used both of the bases. Nirama's smugglers preferred to meet him in [[Cularin - Legends|Cularin]], where he could not take their ships as easily, nor could he use proxies to meeting them.[^LFCG-1]
 
 Prior to the [[Stark Hyperspace War - Legends|Stark Hyperspace War]], Nirama lent money to a pair of smuggler siblings, [[Kal Brigger|Kal]] and [[Dova Brigger]], for them to perform upgrades on their [[YT-1300 light freighter - Legends|*YT-1300*-class light freighter]], *Jackpot*, which would become known by the name [[Millennium Falcon - Legends|*Millennium Falcon*]]. As part of the deal, the Briggers had to agree to not engage in business with slavers. A standard year later, the Briggers reneged on their deal, so Nirama had a price put on their heads. Dova was caught, brought before Nirama, and was executed. Kal died elsewhere before the bounty could be claimed.
 
-Nirama repeatedly tried to recruit Corellian starship mechanic [[Bran Isken]], who had been working in the [[Forard]] spaceport of [[Almas]], but Isken was satisfied with his current job for governor [[Klis Joo]] and rejected Nirama's offer.[^LFC-2]
+Nirama repeatedly tried to recruit Corellian starship mechanic [[Bran Isken]], who had been working in the [[Forard]] spaceport of [[Almas]], but Isken was satisfied with his current job for governor [[Klis Joo]] and rejected Nirama's offer.[^LFCG-1]
 
 Circa [[31 BBY - Legends|31 BBY]],[^31-BBY-5] Nirama's pilot, [[Arraxx]], was killed during a race through the moon of [[Eskaron]]. Arraxx came across a private race between [[Blood Raptors]] member [[Gael Kinner]] and intimidated entrepreneur [[Teeloo]]. To avoid collision, Kinner shot Arraxx's ship and destroyed it, making Nirama lose money, assets and his temper in front of people he respected. Upset, Nirama ordered Markus to bring both Kinner and Teelo's ships and crew, undamaged. Markus kidnapped them at [[Tolea Biqua]] and took them to Nirama's mansion in Mikish.[^POB-6]
 
@@ -101,11 +105,11 @@ Circa [[20 BBY - Legends|20 BBY]],[^date-9] the slaver [[Phylus Mon]] went to th
 
 ## Personality and traits
 
-Nirama was an alien from a species nobody in Cularin remembered to have seen, although the species had lived in the system. He had two sets of eyes, one over the other, with the bottom set being pitch black and the top set grayish-blue. He had an additional left arm, facing his back, and he usually held a blaster in that hand to discourage an attack from behind . He also used a blast vest that he kept near him, and expensive clothing.[^LFC-2]
+Nirama was an alien from a species nobody in Cularin remembered to have seen, although the species had lived in the system. He had two sets of eyes, one over the other, with the bottom set being pitch black and the top set grayish-blue. He had an additional left arm, facing his back, and he usually held a blaster in that hand to discourage an attack from behind . He also used a blast vest that he kept near him, and expensive clothing.[^LFCG-1]
 
-Although perceived as vile and disgusting, Nirama was not horribly evil. While he avoided unnecessary shows of power, he was not beyond killing people who remained in his way after being asked to move.[^LFC-2] Nirama valued talent and loyalty, and took pains to help those people who had proved their value to him in the past.[^UW-4] Nirama had a reputation that he refused to outright lie, although he was willing to lie by omission or by not correcting other people's misconceptions. Despite this, he could be ruthless when he needed to be, such as when executing rebellious lieutenants.
+Although perceived as vile and disgusting, Nirama was not horribly evil. While he avoided unnecessary shows of power, he was not beyond killing people who remained in his way after being asked to move.[^LFCG-1] Nirama valued talent and loyalty, and took pains to help those people who had proved their value to him in the past.[^UW-4] Nirama had a reputation that he refused to outright lie, although he was willing to lie by omission or by not correcting other people's misconceptions. Despite this, he could be ruthless when he needed to be, such as when executing rebellious lieutenants.
 
-Less ostentatious than other crime lords or people of his wealth, Nirama did not flatter his wealth in opulent rooms, even though he kept some nice chambers for himself with elegant furniture.[^UW-4] He kept a personal space yacht, the *[[Viper Wing]]*, flaunting his wealth.[^LFC-2]
+Less ostentatious than other crime lords or people of his wealth, Nirama did not flatter his wealth in opulent rooms, even though he kept some nice chambers for himself with elegant furniture.[^UW-4] He kept a personal space yacht, the *[[Viper Wing]]*, flaunting his wealth.[^LFCG-1]
 
 Nirama commonly signed his datapad messages with a stylized "N," apparently in the [[High Galactic - Legends|High Galactic alphabet]].[^UW-4]
 
@@ -127,8 +131,8 @@ The role-playing game adventure "[[Between the Worlds - UnderWorld|Between the W
 
 ## Notes and references
 
-[^Cell-1]: [The Cell Revisited](https://web.archive.org/web/20091016045153/http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20020725cell) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20020725cell) is defunct)
-[^LFC-2]: *[[Living Force Campaign Guide]]*
+[^LFCG-1]: *[[Living Force Campaign Guide]]*
+[^Cell-2]: [The Cell Revisited](https://web.archive.org/web/20091016045153/http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20020725cell) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20020725cell) is defunct)
 [^MW-3]: "[[Between the Worlds - MidWorld|Between the Worlds: MidWorld]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 [^UW-4]: "[[Between the Worlds - UnderWorld|Between the Worlds: UnderWorld]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 [^31-BBY-5]: The *[[Living Force Campaign Guide]]* states that the [[Living Force (roleplaying campaign)|*Living Force*]] campaign is set one [[Standard year - Legends|year]] after the [[Invasion of Naboo - Legends|Invasion of Naboo]], an event that is dated to [[32 BBY - Legends|32 BBY]] by *[[The New Essential Chronology]]*. The events of "[[The Price of Business]]" can thus be dated to around [[31 BBY - Legends|31 BBY]]

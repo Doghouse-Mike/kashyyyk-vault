@@ -1,11 +1,18 @@
 ---
 title: "Category:244Core locations"
+aliases:
+  - "Category:244Core locations"
+source: "https://starwars.fandom.com/wiki/Category:244Core_locations"
+revision: 15148059
+archived: 2026-12-21
+categories:
+  - "[[Category - Deep Core locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 244Core locations
+This category is for locations on the [[Planet - Legends|planet]] [[244Core]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

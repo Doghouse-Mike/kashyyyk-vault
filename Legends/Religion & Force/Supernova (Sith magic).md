@@ -1,8 +1,8 @@
 ---
 title: "Supernova (Sith magic)"
 source: "https://starwars.fandom.com/wiki/Supernova_(Sith_magic)"
-revision: 15289469
-archived: 2026-12-03
+revision: 15905742
+archived: 2026-12-21
 categories:
   - "[[Category - Dark side powers]]"
   - "[[Category - Legends articles]]"
@@ -37,7 +37,7 @@ Causing **supernovas** through [[Sith sorcery - Legends|Sith sorcery]] was a [[D
 
 ## Description
 
-With the use of ancient Sith crystals, a [[Sith sorcerer]] could channel the [[Dark side of the Force - Legends|dark side of the Force]] into a weapon so strong it could rip the core right out of a [[Star - Legends|star]]. The sorcerer could then manipulate the core through [[The Force - Legends|the Force]], and throw it as a projectile at potential targets, vaporizing them instantly. Only the strongest masters of the dark side could fully maintain control of the [[Supernova - Legends|supernova]]. Less adept maneuvers used this technique at their own peril, for without the necessary strength in the Force the liberated core would very likely consume the caster, or set off a chain reaction of supernovae, much like what happened in the [[Cron Cluster - Legends|Cron Cluster]].[^TSW4-2] A variation of this was to use the Force and directly control star power.[^FOTSE5-3]
+With the use of ancient Sith crystals, a [[Sith sorcerer]] could channel the [[Dark side of the Force - Legends|dark side of the Force]] into a weapon so strong it could rip the core right out of a [[Star - Legends|star]]. The sorcerer could then manipulate the core through [[The Force - Legends|the Force]], and throw it as a projectile at potential targets, vaporizing them instantly. Only the strongest masters of the dark side could fully maintain control of the [[Supernova - Legends|supernova]]. Less adept maneuvers used this technique at their own peril, for without the necessary strength in the Force the liberated core would very likely consume the caster, or set off a chain reaction of supernovae, much like what happened in the [[Cron Cluster - Legends|Cron Cluster]].[^TSW4-2] A variation of this was to use the crystals and the Force to directly control star power.[^FOTSE4-4]
 
 ## History
 
@@ -50,15 +50,16 @@ With the use of ancient Sith crystals, a [[Sith sorcerer]] could channel the [[D
 
 Naga Sadow causes the Denarii supernova
 
-The ancient [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Naga Sadow - Legends|Naga Sadow]] was a master of this ability. The Sith crystals he used to power the [[Corsair (Derriphan-class)|*Corsair*]] were in reality a [[Superweapon - Legends|superweapon]], imbued with the power to manipulate solar energy.[^FOTSE5-3] In [[5000 BBY - Legends|5000 BBY]],[^NEC-4] the Dark Lord[^FOTSE5-3] flew his damaged *Corsair* warship between the [[Denarii Nova|Denarii binary stars]], with [[Galactic Republic - Legends|Galactic Republic]] forces in pursuit. Using his knowledge of [[Sith sorcery - Legends|Sith sorcery]], Sadow [[Battle at the Denarii Nova|manipulated]] the Denarii's suns to collide together in order to delay[^darklords1-1] [[Empress - Legends|Empress]] [[Teta - Legends|Teta]] and the ensuing Republic Fleet as a last desperate measure.[^FOTSE5-3]
+The ancient [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Naga Sadow - Legends|Naga Sadow]] was a master of this ability. The Sith crystals he used to power the [[Corsair (Derriphan-class)|*Corsair*]] were in reality a [[Superweapon - Legends|superweapon]], imbued with the power to manipulate solar energy.[^FOTSE4-4] In [[5000 BBY - Legends|5000 BBY]],[^NEC-5] the Dark Lord[^FOTSE5-3] flew his damaged *Corsair* warship between the binary stars called the [[Denarii Nova]], with [[Galactic Republic - Legends|Galactic Republic]] forces in pursuit. Using his knowledge of [[Sith sorcery - Legends|Sith sorcery]], Sadow [[Battle at the Denarii Nova|made]] the Denarii Nova go supernova in order to delay[^darklords1-1] [[Empress - Legends|Empress]] [[Teta - Legends|Teta]] and the ensuing Republic Fleet as a last desperate measure.[^FOTSE5-3]
 
 Another user of this ability was the sorceress [[Aleema Keto]], who harnessed the same power from exactly the same power source, the *Corsair*. During the [[Battle of Kemplex Nine]], Keto unwittingly used the crystals to wrench a solar core free and hurl it at the advancing [[Galactic Republic - Legends|Republic]] [[Republic Navy - Legends|fleet]]. Keto was nowhere near as powerful as Naga Sadow, and when she tried to use the power it backfired on her; the freed solar core [[Cron Supernova - Legends|ignited nine other stars]] and consumed her, creating the [[Cron Drift - Legends|Cron Drift]]. Even so, this power was considered far grander and more massive than what was thought to be possible with the Force by the Jedi of that era.[^TSW4-2]
 
 ## Appearances
 
+- [[Tales of the Jedi – The Fall of the Sith Empire 4|*Tales of the Jedi – The Fall of the Sith Empire* 4]]
 - [[Tales of the Jedi – The Fall of the Sith Empire 5|*Tales of the Jedi – The Fall of the Sith Empire* 5]]
-- [[Tales of the Jedi - Dark Lords of the Sith (audio drama)|*Tales of the Jedi: Dark Lords of the Sith* audio drama]] (Appears in flashbacks)
-- [[Tales of the Jedi – Dark Lords of the Sith 1|*Tales of the Jedi – Dark Lords of the Sith* 1]] (First appearance) (Appears in flashbacks)
+- [[Tales of the Jedi - Dark Lords of the Sith (audio drama)|*Tales of the Jedi: Dark Lords of the Sith* audio drama]] (Appears in holocron)
+- [[Tales of the Jedi – Dark Lords of the Sith 1|*Tales of the Jedi – Dark Lords of the Sith* 1]] (First appearance) (Appears in holocron)
 - [[Tales of the Jedi – The Sith War 4|*Tales of the Jedi – The Sith War* 4]]
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Codex entry)
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* (Mentioned only)
@@ -69,18 +70,22 @@ Another user of this ability was the sorceress [[Aleema Keto]], who harnessed th
 
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[The Dark Side Sourcebook]]*
+- *[[The New Essential Guide to Characters]]*
 - *[[Power of the Jedi Sourcebook]]*
 - [[Jedi Counseling]]: [12: Ewok Jedi?](https://web.archive.org/web/20090603071231/http://www.wizards.com/default.asp?x=starwars/article/sw20030417counseling) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030417counseling) is defunct)
 - *[[The New Essential Chronology]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[Knights of the Old Republic Campaign Guide]]*
+- *[[The Essential Atlas]]*
+- *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]* (Indirect mention only)
 
 ## Notes and references
 
 [^darklords1-1]: [[Tales of the Jedi – Dark Lords of the Sith 1|*Tales of the Jedi – Dark Lords of the Sith* 1]]
 [^TSW4-2]: [[Tales of the Jedi – The Sith War 4|*Tales of the Jedi – The Sith War* 4]]
 [^FOTSE5-3]: [[Tales of the Jedi – The Fall of the Sith Empire 5|*Tales of the Jedi – The Fall of the Sith Empire* 5]]
-[^NEC-4]: *[[The New Essential Chronology]]*
+[^FOTSE4-4]: [[Tales of the Jedi – The Fall of the Sith Empire 4|*Tales of the Jedi – The Fall of the Sith Empire* 4]]
+[^NEC-5]: *[[The New Essential Chronology]]*
 
 - Related categories:
-- Supernovas
+- [[Category - Supernovas|Supernovas]]

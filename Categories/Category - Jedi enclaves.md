@@ -1,11 +1,16 @@
 ---
 title: "Category:Jedi enclaves"
+aliases:
+  - "Category:Jedi enclaves"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_enclaves"
+revision: 12005681
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi academies]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jedi enclaves
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Goseia Heavy Industries Concern products"
+aliases:
+  - "Category:Goseia Heavy Industries Concern products"
+source: "https://starwars.fandom.com/wiki/Category:Goseia_Heavy_Industries_Concern_products"
+revision: 12053103
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Goseia Heavy Industries Concern products
+[[Goseia Heavy Industries Concern]] products.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

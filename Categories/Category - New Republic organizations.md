@@ -1,15 +1,28 @@
 ---
 title: "Category:New Republic organizations"
+aliases:
+  - "Category:New Republic organizations"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_organizations"
+revision: 11947979
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic]]"
+  - "[[Category - Organizations by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Organizations of the [[New Republic]].
 
-# New Republic organizations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Organizaciones_de_la_Nueva_Rep%C3%BAblica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeni_Cumhuriyet_organizasyonlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (110)
+## Pages in this category (119)
 
 - [[Agro-Militants]]
 - [[Alliance Veteran's Victory Association]]
@@ -20,6 +33,15 @@ tags:
 - [[Bureau of Ships and Services]]
 - [[Bureau of Ships and Services - Legends|Bureau of Ships and Services/Legends]]
 - [[Catchhawks]]
+- [[Category - Archaeological organizations of the New Republic|Category:Archaeological organizations of the New Republic]]
+- [[Category - Bureau of Scouting and Exploration Services|Category:Bureau of Scouting and Exploration Services]]
+- [[Category - General Ministry Institutes|Category:General Ministry Institutes]]
+- [[Category - New Republic Defense Force|Category:New Republic Defense Force]]
+- [[Category - New Republic High Command personnel|Category:New Republic High Command personnel]]
+- [[Category - New Republic intelligence organizations|Category:New Republic intelligence organizations]]
+- [[Category - New Republic law enforcement|Category:New Republic law enforcement]]
+- [[Category - New Republic sector assemblies|Category:New Republic sector assemblies]]
+- [[Category - New Republic Senate organizations|Category:New Republic Senate organizations]]
 - [[Colony Authority]]
 - [[Comestibles and Curatives Administration]]
 - [[Committee of Democratic Implementation]]

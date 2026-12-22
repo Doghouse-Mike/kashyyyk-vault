@@ -7,8 +7,8 @@ aliases:
   - "Knights of the Old Republic: Days of Fear"
   - "Knights of the Old Republic: Days/Knights"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic:_Days_of_Fear"
-revision: 14744352
-archived: 2026-12-03
+revision: 15893538
+archived: 2026-12-21
 categories:
   - "[[Category - Legends media]]"
   - "[[Category - Star Wars - Knights of the Old Republic story arcs]]"
@@ -103,14 +103,14 @@ The Carth Onasi/John Jackson Miller look-alike
 [^SBC-6]: [John Jackson Miller: Understanding Star Wars](https://web.archive.org/web/20071031014859/http://www.silverbulletcomicbooks.com/features/117807611743491.htm) by Matthew McLean on [www.silverbulletcomicbooks.com](http://www.silverbulletcomicbooks.com) ([original page](http://www.silverbulletcomicbooks.com/features/117807611743491.htm) now obsolete)
 [^KOTOR-15-7]: [[Knights of the Old Republic 15|*Knights of the Old Republic* 15]]
 [^k16s-8]: "[[The Admiral's List - Remember Serroco! Edition|The Admiral's List: Remember Serroco! Edition]]" — [[Knights of the Old Republic 16|*Knights of the Old Republic* 16]]
-[^Miller-13-9]: [*Star Wars: Knights of the Old Republic #13*](https://www.farawaypress.com/comics/swknights/swkotor13.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211132500/https://www.farawaypress.com/comics/swknights/swkotor13.html))
+[^Miller-13-9]: [*Star Wars: Knights of the Old Republic #13*](https://www.farawaypress.com/comics/swknights/swkotor13.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211132500/https://www.farawaypress.com/comics/swknights/swkotor13.html))
 [^Insider-91-10]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Jawa's Corner|Jawa's Corner: Comics]]" — [[Star Wars Insider 91|*Star Wars Insider* 91]]
 [^Insider-91-discussion-11]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KOTOR story arcs from Insider 91](https://web.archive.org/web/20071101014919/http://www.darkhorse.com/boards/viewtopic.php?t=10614) on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[December 10]], [[2006]])  ([original site](http://www.darkhorse.com/boards/viewtopic.php?t=10614) is defunct)
 [^DH-23-12]: [Star Wars: Knights of the Old Republic #23—Knights of Suffering part 2](https://www.darkhorse.com/Comics/14-776/Star-Wars-Knights-of-the-Old-Republic-23--Knights-of-Suffering-part-2) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20160103084211/https://www.darkhorse.com/Comics/14-776/Star-Wars-Knights-of-the-Old-Republic-23--Knights-of-Suffering-part-2))
 [^Jim-13]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KotOR #13 -- Consolidate your life debts!](https://web.archive.org/web/20070311082730/http://www.darkhorse.com/boards/viewtopic.php?t=10868&postdays=0&postorder=asc&start=60) by [[John Jackson Miller]] on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[February 5]], [[2007]])  ([original site](http://www.darkhorse.com/boards/viewtopic.php?t=10868&postdays=0&postorder=asc&start=60) is defunct)
-[^Countdown-6-14]: [KOTOR Countdown #6: Large, Slow Targets take to space](https://www.farawaypress.com/blog/2010/02/14/kotor-countdown-6-large-slow-targets) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200829090825/https://www.farawaypress.com/blog/2010/02/14/kotor-countdown-6-large-slow-targets))
-[^Miller-14-15]: [*Star Wars: Knights of the Old Republic #14*](https://www.farawaypress.com/comics/swknights/swkotor14.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211053723/https://www.farawaypress.com/comics/swknights/swkotor14.html))
-[^Miller-15-16]: [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
+[^Countdown-6-14]: [KOTOR Countdown #6: Large, Slow Targets take to space](https://www.farawaypress.com/blog/2010/02/14/kotor-countdown-6-large-slow-targets) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200829090825/https://www.farawaypress.com/blog/2010/02/14/kotor-countdown-6-large-slow-targets))
+[^Miller-14-15]: [*Star Wars: Knights of the Old Republic #14*](https://www.farawaypress.com/comics/swknights/swkotor14.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211053723/https://www.farawaypress.com/comics/swknights/swkotor14.html))
+[^Miller-15-16]: [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
 
 In other languages
 

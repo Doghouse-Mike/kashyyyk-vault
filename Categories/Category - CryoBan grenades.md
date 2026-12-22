@@ -1,11 +1,19 @@
 ---
 title: "Category:CryoBan grenades"
+aliases:
+  - "Category:CryoBan grenades"
+source: "https://starwars.fandom.com/wiki/Category:CryoBan_grenades"
+revision: 10738588
+archived: 2026-12-21
+categories:
+  - "[[Category - CryoBan weaponry]]"
+  - "[[Category - Grenades]]"
+kind: "Weapons"
+weapon_class: "Explosives"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# CryoBan grenades
+[[CryoBan - Legends|CryoBan]] grenades or other similar cold grenades.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

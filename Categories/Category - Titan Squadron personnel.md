@@ -1,11 +1,22 @@
 ---
 title: "Category:Titan Squadron personnel"
+aliases:
+  - "Category:Titan Squadron personnel"
+source: "https://starwars.fandom.com/wiki/Category:Titan_Squadron_personnel"
+revision: 13322075
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Navy pilots of the Galactic Empire]]"
+  - "[[Category - Imperial starfighter squadrons]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of [[Titan Squadron]].
 
-# Titan Squadron personnel
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Personal_del_Escuadr%C3%B3n_Tit%C3%A1n)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

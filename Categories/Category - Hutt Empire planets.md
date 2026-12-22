@@ -1,11 +1,18 @@
 ---
 title: "Category:Hutt Empire planets"
+aliases:
+  - "Category:Hutt Empire planets"
+source: "https://starwars.fandom.com/wiki/Category:Hutt_Empire_planets"
+revision: 15831855
+archived: 2026-12-21
+categories:
+  - "[[Category - Hutt locations]]"
+  - "[[Category - Planets by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hutt Empire planets
+This category is for [[Planet - Legends|planets]] that were a part of the [[Hutt Empire - Legends|Hutt Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

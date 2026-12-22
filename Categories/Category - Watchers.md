@@ -1,11 +1,21 @@
 ---
 title: "Category:Watchers"
+aliases:
+  - "Category:Watchers"
+source: "https://starwars.fandom.com/wiki/Category:Watchers"
+revision: 15304462
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Intelligence personnel of the resurgent Sith Empire]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who served as **[[Watcher (Imperial Intelligence)|Watchers]]** in [[Imperial Intelligence (Sith Empire)|Imperial Intelligence]] in the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
-# Watchers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:G%C3%B6zlemciler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,27 @@
 ---
 title: "Category:Non-fiction authors"
+aliases:
+  - "Category:Non-fiction authors"
+source: "https://starwars.fandom.com/wiki/Category:Non-fiction_authors"
+revision: 12464072
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars authors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for authors of published non-fiction *[[Star Wars]]* works.
 
-# Non-fiction authors
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Autores_de_no_ficci%C3%B3n)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9A%E1%83%98%E1%83%A2%E1%83%94%E1%83%A0%E1%83%90%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%AC%E1%83%94%E1%83%A0%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kurgu_d%C4%B1%C5%9F%C4%B1_yazarlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (161)
+## Pages in this category (162)
 
 - [[Abbie Bernstein]]
 - [[Abel G. Peña]]
@@ -38,6 +50,7 @@ tags:
 - [[Calum Waddell]]
 - [[Calvin Lockhart]]
 - [[Carol Titelman]]
+- [[Category - StarWars.com contributors|Category:StarWars.com contributors]]
 - [[Cesar G. Soriano]]
 - [[Charlie Novinskie]]
 - [[Chelsea Zukowski]]

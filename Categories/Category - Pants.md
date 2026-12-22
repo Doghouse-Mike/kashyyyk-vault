@@ -1,11 +1,16 @@
 ---
 title: "Category:Pants"
+aliases:
+  - "Category:Pants"
+source: "https://starwars.fandom.com/wiki/Category:Pants"
+revision: 15288763
+archived: 2026-12-22
+categories:
+  - "[[Category - Apparel by type]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pants
+This category is for various types of pants, trousers, and shorts
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

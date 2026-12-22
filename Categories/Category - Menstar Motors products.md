@@ -1,11 +1,16 @@
 ---
 title: "Category:Menstar Motors products"
+aliases:
+  - "Category:Menstar Motors products"
+source: "https://starwars.fandom.com/wiki/Category:Menstar_Motors_products"
+revision: 10236997
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Menstar Motors products
+This category is for products from [[Menstar Motors]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

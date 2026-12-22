@@ -1,8 +1,8 @@
 ---
 title: "Ian Herring"
 source: "https://starwars.fandom.com/wiki/Ian_Herring"
-revision: 14233301
-archived: 2026-12-02
+revision: 15893109
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book colorists]]"
 kind: "People"
@@ -14,3 +14,7 @@ tags:
 ## Sources
 
 - [[The High Republic - Trail of Shadows 3|*The High Republic: Trail of Shadows* 3]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Ian_Herring)

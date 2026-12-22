@@ -1,11 +1,23 @@
 ---
 title: "Category:Media timelines"
+aliases:
+  - "Category:Media timelines"
+source: "https://starwars.fandom.com/wiki/Category:Media_timelines"
+revision: 12625060
+archived: 2026-12-22
+categories:
+  - "[[Category - Ignored categories for Source Engine traversal]]"
+  - "[[Category - Star Wars media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is a category for real-world media timelines.
 
-# Media timelines
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90%E1%83%A5%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Medya_zaman_%C3%A7izelgeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

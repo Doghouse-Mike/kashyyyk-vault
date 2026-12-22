@@ -1,11 +1,16 @@
 ---
 title: "Category:Razalon products"
+aliases:
+  - "Category:Razalon products"
+source: "https://starwars.fandom.com/wiki/Category:Razalon_products"
+revision: 10236871
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Razalon products
+This category is for products from [[Razalon - Legends|Razalon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

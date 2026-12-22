@@ -1,15 +1,22 @@
 ---
 title: "Category:Kathol sector locations"
+aliases:
+  - "Category:Kathol sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Kathol_sector_locations"
+revision: 14882740
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kathol sector locations
+This category is for locations in the [[Kathol sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (62)
+## Pages in this category (70)
 
 - [[Aaris III]]
 - [[Aaris system]]
@@ -19,6 +26,14 @@ tags:
 - [[Brolsam]]
 - [[Brolsam system]]
 - [[Brolsam system - Legends|Brolsam system/Legends]]
+- [[Category - Galtea system locations|Category:Galtea system locations]]
+- [[Category - Gandle Ott locations|Category:Gandle Ott locations]]
+- [[Category - Kal'Shebbol locations|Category:Kal'Shebbol locations]]
+- [[Category - Kathol Outback locations|Category:Kathol Outback locations]]
+- [[Category - Kathol Rift locations|Category:Kathol Rift locations]]
+- [[Category - Pembric II locations|Category:Pembric II locations]]
+- [[Category - Sebiris locations|Category:Sebiris locations]]
+- [[Category - Tanquilla Beach locations|Category:Tanquilla Beach locations]]
 - [[Charis]]
 - [[Charis system]]
 - [[Charis system - Legends|Charis system/Legends]]

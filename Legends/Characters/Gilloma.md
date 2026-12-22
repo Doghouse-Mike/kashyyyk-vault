@@ -1,10 +1,9 @@
 ---
 title: "Gilloma"
 source: "https://starwars.fandom.com/wiki/Gilloma"
-revision: 14331583
-archived: 2026-12-02
+revision: 15906131
+archived: 2026-12-21
 categories:
-  - "[[Category - Alderaanians]]"
   - "[[Category - Almas residents]]"
   - "[[Category - Biologists]]"
   - "[[Category - Educators]]"
@@ -20,17 +19,18 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Ithorian - Legends\|Ithorian]] |
-> | Gender | [[Gender - Legends\|Male]] |
-> | Height | Over 2 [[Meter - Legends\|meters]] |
+> | Species | [[Ithorian - Legends\|Ithorian]][^LFCG-1] |
+> | Gender | [[Gender - Legends\|Male]][^LFCG-1] |
+> | Pronouns | He/him[^LFCG-1] |
+> | Height | Nearly two [[Meter - Legends\|meters]][^LFCG-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[University of Alderaan - Legends\|University of Alderaan]]<br>• [[Forard research station]] |
+> | Affiliation(s) | • [[University of Alderaan - Legends\|University of Alderaan]][^LFCG-1]<br>• [[Forard research station]][^LFCG-1] |
 
-**Gilloma** was a [[Gender - Legends|male]] [[Ithorian - Legends|Ithorian]] junior [[Scientist - Legends|scientist]] who worked at the [[Forard research station]].[^l-1]
+**Gilloma** was a [[Gender - Legends|male]] [[Ithorian - Legends|Ithorian]] junior [[Scientist - Legends|scientist]] who worked at the [[Forard research station]].[^LFCG-1]
 
-He previously worked for the [[University of Alderaan - Legends|University of Alderaan]], his alma mater, for more than twelve years until he grew fed up with students he considered too slow. Fascinated by the [[Kaluthin|kaluthin]], he came to the research station as a junior researcher. He was satisfied with his position, not putting himself forward for prominent positions. His work concerned trying to crossbreed the kaluthin with plants from other worlds.[^l-1]
+He previously worked for the [[University of Alderaan - Legends|University of Alderaan]], his alma mater, for more than twelve years until he grew fed up with students he considered too slow. Fascinated by the [[Kaluthin|kaluthin]], he came to the research station as a junior researcher. He was satisfied with his position, not putting himself forward for prominent positions. His work concerned trying to crossbreed the kaluthin with plants from other worlds.[^LFCG-1]
 
-Gilloma stood over two meters tall, but was rather plain looking, and dressed plainly as well. He was quiet, with his zeal saved for his research, hoping that the kaluthin would revolutionarize plant use in [[The galaxy - Legends|the galaxy]].[^l-1]
+Gilloma stood nearly two meters tall, but was rather plain looking, and dressed plainly as well. He was quiet, with his zeal saved for his research, hoping that the kaluthin would revolutionarize plant use in [[The galaxy - Legends|the galaxy]].[^LFCG-1]
 
 ## Appearances
 
@@ -44,4 +44,4 @@ Gilloma stood over two meters tall, but was rather plain looking, and dressed pl
 
 ## Notes and references
 
-[^l-1]: *[[Living Force Campaign Guide]]*
+[^LFCG-1]: *[[Living Force Campaign Guide]]*

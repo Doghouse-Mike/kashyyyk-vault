@@ -1,15 +1,26 @@
 ---
 title: "Category:Art"
+aliases:
+  - "Category:Art"
+source: "https://starwars.fandom.com/wiki/Category:Art"
+revision: 12182071
+archived: 2026-12-21
+categories:
+  - "[[Category - Entertainment]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for works of art.
 
-# Art
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9D%E1%83%95%E1%83%9C%E1%83%94%E1%83%91%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sanat)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (141)
+## Pages in this category (150)
 
 - [[Abstract art]]
 - [[Abyssin ornament]]
@@ -29,6 +40,15 @@ tags:
 - [[Braaken glass - Legends|Braaken glass/Legends]]
 - [[Bururru religious panel]]
 - [[Caamasi light sculpture]]
+- [[Category - Architecture|Category:Architecture]]
+- [[Category - Art competitions|Category:Art competitions]]
+- [[Category - Art galleries|Category:Art galleries]]
+- [[Category - Artists|Category:Artists]]
+- [[Category - Monuments and memorials|Category:Monuments and memorials]]
+- [[Category - Music|Category:Music]]
+- [[Category - Paintings and posters|Category:Paintings and posters]]
+- [[Category - Performing arts|Category:Performing arts]]
+- [[Category - Statues|Category:Statues]]
 - [[Ch'hosk Cave Drawings]]
 - [[Chassisplast]]
 - [[Colony marker]]

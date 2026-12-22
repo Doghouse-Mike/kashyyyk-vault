@@ -1,8 +1,8 @@
 ---
 title: "Julian Glover"
 source: "https://starwars.fandom.com/wiki/Julian_Glover"
-revision: 15502444
-archived: 2026-12-02
+revision: 15899433
+archived: 2026-12-21
 categories:
   - "[[Category - Lego Star Wars - The Empire Strikes Out voice actors]]"
   - "[[Category - Star Wars - Episode V The Empire Strikes Back actors]]"
@@ -35,6 +35,7 @@ His son, [[Jamie Glover]], provided the voice of Veers in *[[Star Wars - Battlef
 
 ## Sources
 
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - *[[The Jedi Master's Quizbook]]*
 - ![LFCMlogo|43](https://static.wikia.nocookie.net/starwars/images/e/ee/LFCMlogo.jpg/revision/latest/scale-to-width-down/800)
 

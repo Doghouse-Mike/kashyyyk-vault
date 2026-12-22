@@ -4,8 +4,8 @@ aliases:
   - "Morgan Elsbeth's shuttle"
   - "Morgan Elsbeth's starship"
 source: "https://starwars.fandom.com/wiki/Scion_shuttle"
-revision: 15717990
-archived: 2026-12-03
+revision: 15889737
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Starships of the Imperial remnants]]"
@@ -45,7 +45,18 @@ tags:
 > | Affiliation | [[Morgan Elsbeth's forces]][^Part-2-2] |
 > | Owner(s) | [[Morgan Elsbeth]][^Part-2-2] |
 
-The **Scion shuttle** was the custom [[Starship|starship]] used by [[Witch|witch]] [[Morgan Elsbeth]] as a [[Transport|transport]] and private [[Shuttle|shuttle]].[^Part-2-2] In around [[9 ABY]],[^Date-4] Elsbeth used the ship to travel to the [[Planet|planet]] [[Seatos]], where [[Baylan Skoll]] believed he had discovered the [[Seatos reflex point|reflex point]] to the [[Pathway to Peridea|Pathway]] to [[Peridea]] to travel to [[Far galaxy|another galaxy]] and rescue [[Mitth'raw'nuruodo|Thrawn]] from his [[Exile (punishment)|exile]].[^Part-2-2] She later used the same ship to commute to and from the [[Hyperspace transport ring|hyperspace transport ring]] *[[Eye of Sion]]* to prepare it for departure, and later to finally board it for the [[Extragalactic|extragalactic]] journey.[^Part-4-5] The ship was [[Gold|gold]]-[[Color|colored]] and was equipped with two [[Stabilizer|stabilizers]], one on each side.[^Part-2-2]
+The **Scion shuttle** was the custom [[Starship|starship]] used by [[Witch|witch]] [[Morgan Elsbeth]][^SecondEdition-1] as a [[Transport|transport]] and private [[Shuttle|shuttle]]. The ship was [[Gold|gold]]-[[Color|colored]] and was equipped with two [[Stabilizer|stabilizers]], one on each side.[^Part-2-2]
+
+## History
+
+![Morgan Elsbeth uses her Scion shuttle to reach Peridea|300](https://static.wikia.nocookie.net/starwars/images/f/fa/MorganElsbethStarship-PartSixFarFarAway.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Morgan Elsbeth uses her Scion shuttle to reach Peridea
+
+Morgan Elsbeth uses her Scion shuttle to reach Peridea
+
+In [[9 ABY]],[^Date-4] Elsbeth used the ship to travel to the [[Planet|planet]] [[Seatos]], where [[Baylan Skoll]] believed he had discovered the [[Seatos reflex point|reflex point]] to the [[Pathway to Peridea|Pathway]] to [[Peridea]] to travel to [[Far galaxy|another galaxy]] and rescue [[Mitth'raw'nuruodo|Thrawn]] from his [[Exile (punishment)|exile]].[^Part-2-2] She later used the same ship to commute to and from the [[Hyperspace transport ring|hyperspace transport ring]] *[[Eye of Sion]]* to prepare it for departure, and later to finally board it for the [[Extragalactic|extragalactic]] journey.[^Part-4-5]
 
 ## Appearances
 

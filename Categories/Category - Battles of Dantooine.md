@@ -1,11 +1,22 @@
 ---
 title: "Category:Battles of Dantooine"
+aliases:
+  - "Category:Battles of Dantooine"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Dantooine"
+revision: 14769822
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Raioballo sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles, missions, conflicts, etc. on or around [[Dantooine - Legends|Dantooine]].
 
-# Battles of Dantooine
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Batailles_de_Dantooine)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

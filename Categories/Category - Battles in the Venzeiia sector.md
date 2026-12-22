@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Venzeiia sector"
+aliases:
+  - "Category:Battles in the Venzeiia sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Venzeiia_sector"
+revision: 14965388
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Expansion Region]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Venzeiia sector
+Battles in the [[Venzeiia sector - Legends|Venzeiia sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

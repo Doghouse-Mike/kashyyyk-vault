@@ -9,8 +9,8 @@ aliases:
   - "Timeline of novels"
   - "Timeline of young adult books"
 source: "https://starwars.fandom.com/wiki/Timeline_of_Legends_books"
-revision: 15847937
-archived: 2026-12-03
+revision: 15893872
+archived: 2026-12-21
 categories:
   - "[[Category - Media timelines]]"
 counterpart: "[[Timeline of canon books]]"
@@ -467,7 +467,7 @@ This is a **timeline for books in the Legends continuity**. It is not for [[Time
 [^Into-the-Void-1]: *[[Dawn of the Jedi - Into the Void|Dawn of the Jedi: Into the Void]]*
 [^TERC-2]: *[[The Essential Reader's Companion]]*
 [^PathOfDestructionEnd-3]: *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]* ends with the [[Seventh Battle of Ruusan]] with the [[The Essential Atlas]] dates to [[1000 BBY - Legends|1000 BBY]].
-[^Rule-of-Two-Date-4]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Rule of Two FAQ - warning, very mild spoilers](https://web.archive.org/web/20090309062525/https://blogs.starwars.com/DrewK/9) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DrewK/9) is defunct)
+[^Rule-of-Two-Date-4]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Rule of Two FAQ - warning, very mild spoilers](https://web.archive.org/web/20090309062525/https://blogs.starwars.com/drewk/9) — [[Drew Karpyshyn]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/drewk/9) is defunct)
 [^DoEDate-5]: The events of *[[Darth Bane - Dynasty of Evil|Darth Bane: Dynasty of Evil]]* take place twenty [[Standard year - Legends|years]] after the [[Seventh Battle of Ruusan]], which *[[The New Essential Chronology]]* dates to [[1000 BBY - Legends|1000 BBY]], twenty years before [[980 BBY]].
 [^MaulLockdown-6]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 146|*Star Wars Insider* 146]]
 [^SLJDate-7]: *[[Episode I Adventures 1 - Search for the Lost Jedi|Episode I Adventures 1: Search for the Lost Jedi]]* takes place Approx. 25 [[Standard year - Legends|years]] after the birth of [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], which [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]] dates to [[57 BBY - Legends|57 BBY]], 25 years before [[32 BBY - Legends|32 BBY]].

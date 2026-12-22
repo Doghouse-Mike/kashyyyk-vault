@@ -4,8 +4,8 @@ aliases:
   - "Episode 11"
   - "Episode 11 (Grogu Cutest In The Galaxy)"
 source: "https://starwars.fandom.com/wiki/Grogu_gets_a_tummy_ache_during_a_space_chase"
-revision: 15806357
-archived: 2026-12-02
+revision: 15887572
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -27,7 +27,7 @@ tags:
 > | **Episode chronology** | |
 > | Timeline | [[9 ABY]][^Date-2] |
 > | Prior episode | "[[Episode 10 (Grogu Cutest In The Galaxy)\|Episode 10]]" |
-> | Next episode | "[[Episode 12 (Grogu Cutest In The Galaxy)\|Episode 12]]" |
+> | Next episode | "[[Grogu vs. a Jedi training remote]]" |
 
 "**Grogu gets a tummy ache during a space chase**"[^YouTube-3] is the eleventh episode of the animated web series *[[Grogu Cutest In The Galaxy]]* released on [[July 8]], [[2025]]. It was posted by *[[Star Wars]]* Japan on [Instagram Reels](https://en.wikipedia.org/wiki/Instagram_Reels),[^Instagram-1] and later on the [[StarWarsKids.com|Star Wars Kids]] [YouTube](https://en.wikipedia.org/wiki/YouTube).[^YouTube-3]
 

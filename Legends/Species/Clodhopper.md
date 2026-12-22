@@ -1,8 +1,8 @@
 ---
 title: "Clodhopper"
 source: "https://starwars.fandom.com/wiki/Clodhopper"
-revision: 15824679
-archived: 2026-12-02
+revision: 15897981
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Naboo]]"
   - "[[Category - Flightless birds]]"
@@ -61,8 +61,9 @@ A Clodhopper can refer to either a clumsy, coarse person or a large heavy shoe.
 ## Appearances
 
 - [[Star Wars Episode I - The Gungan Frontier|*Star Wars* Episode I: *The Gungan Frontier*]]
-- "[[The Defoliation Agenda]]" — *[[Secrets of Naboo]]*
+- "[[The Defoliation Agenda]]" — *[[Secrets of Naboo]]* (First appearance)
 - [[Operation - Clodhopper|Operation: Clodhopper Part III: Accelerated Departure]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223014641/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3) is defunct)
+- [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct)
 
 ## Sources
 

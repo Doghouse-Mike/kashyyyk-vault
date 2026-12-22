@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Weneen sector"
+aliases:
+  - "Category:Battles in the Weneen sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Weneen_sector"
+revision: 15439289
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Outer Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Weneen sector
+Battles in the [[Weneen sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

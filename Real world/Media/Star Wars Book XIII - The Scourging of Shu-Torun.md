@@ -3,8 +3,8 @@ title: "Star Wars Book XIII: The Scourging of Shu-Torun"
 aliases:
   - "Star Wars Book XIII: The Scourging of Shu-Torun"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Book_XIII:_The_Scourging_of_Shu-Torun"
-revision: 15586248
-archived: 2026-12-03
+revision: 15900610
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Star Wars (2015) story arcs]]"
@@ -53,6 +53,7 @@ tags:
 ### Collected in
 
 - *[[Star Wars by Gillen & Pak Omnibus]]*
+- *[[Star Wars Modern Era Epic Collection - Rebels and Rogues|Star Wars Modern Era Epic Collection: Rebels and Rogues]]*
 
 ## Notes and references
 

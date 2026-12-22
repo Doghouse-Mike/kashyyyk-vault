@@ -1,14 +1,14 @@
 ---
 title: "Unidentified Aqualish mechanic (Kijimi)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_mechanic_(Kijimi)"
-revision: 15821282
-archived: 2026-12-03
+revision: 15893362
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Mechanics]]"
+  - "[[Category - Ualaq]]"
 skin_color:
   - "Grey"
 continuity: "Canon"

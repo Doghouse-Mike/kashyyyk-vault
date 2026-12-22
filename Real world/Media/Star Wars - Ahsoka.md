@@ -7,8 +7,8 @@ aliases:
   - "Star Wars Ahsoka"
   - "Stormcrow"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka"
-revision: 15846849
-archived: 2026-12-03
+revision: 15906205
+archived: 2026-12-21
 categories:
   - "[[Category - Canon live-action television series]]"
   - "[[Category - Canon media]]"
@@ -153,4 +153,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Ahsoka_(dizi%29)
 
 - Related categories:
-- Star Wars: Ahsoka
+- [[Category - Star Wars - Ahsoka|Star Wars: Ahsoka]]

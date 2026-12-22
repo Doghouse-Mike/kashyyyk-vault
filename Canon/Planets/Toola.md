@@ -1,8 +1,8 @@
 ---
 title: "Toola"
 source: "https://starwars.fandom.com/wiki/Toola"
-revision: 15497348
-archived: 2026-12-02
+revision: 15898208
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Ice planets]]"
@@ -86,7 +86,7 @@ Toola was first mentioned in *[[Galaxy Guide 4 - Alien Races|Galaxy Guide 4: Ali
 [^TFABG-1]: [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]]
 [^The-Slice-2]: [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]] places Toola in the area of [[Realspace|space]] *[[Star Wars - The Galactic Explorer's Guide|Star Wars: The Galactic Explorer's Guide]]* identifies as [[The Slice|the Slice]].
 [^SWSystems-3]: [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) — Based on corresponding data for the [[Toola system]]
-[^Overic-4]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]]. This assumes that the name "[[Overic Griplink]]," as used in *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*, applies to the [[Canon|canon]] [[Hyperspace route|hyperspace route]] depicted on the map that matches the depiction of the [[Star Wars Legends|*Star Wars* Legends]] [[Overic Griplink - Legends|route]] with the same name in *[[The Essential Atlas]]* per  [[Jason Fry]] ([@jasoncfry.bsky.social](https://bsky.app/profile/jasoncfry.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/jasoncfry.bsky.social/post/3lesrzmvktc2q) on [[January 3]], [[2025]]): "They are indeed the same. Same galaxy, same map. In the rare event something needs to be changed, it will be discussed." ([backup link](https://ghostarchive.org/archive/yFCnL)) (screenshot) (In response to: Hi @jasoncfry.bsky.social, was hoping you could confirm for Wookieepedia purposes that the hyperspace routes depicted on the Galaxy Map given out at Celebration are intended to be the same routes as in Legends. Sorry to bother, but would make our lives much easier to have it confirmed!)
+[^Overic-4]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]]. This assumes that the name "[[Overic Griplink]]," as used in *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*, applies to the [[Canon|canon]] [[Hyperspace route|hyperspace route]] depicted on the map that matches the depiction of the [[Star Wars Legends|*Star Wars* Legends]] [[Overic Griplink - Legends|route]] with the same name in *[[The Essential Atlas]]* per  [[Jason Fry]] ([@jasoncfry.bsky.social](https://bsky.app/profile/jasoncfry.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/jasoncfry.bsky.social/post/3lesrzmvktc2q) on [[January 3]], [[2025]]): "They are indeed the same. Same galaxy, same map. In the rare event something needs to be changed, it will be discussed." ([backup link](https://ghostarchive.org/archive/yFCnL)) (screenshot) (In response to: Hi @jasoncfry.bsky.social, was hoping you could confirm for Wookieepedia purposes that the hyperspace routes depicted on the Galaxy Map given out at Celebration are intended to be the same routes as in Legends. Sorry to bother, but would make our lives much easier to have it confirmed!)
 [^Ultimate-Star-Wars-5]: *[[Ultimate Star Wars]]*
 [^Absolutely-Everything-You-Need-to-Know-6]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 [^Updated-and-Expanded-7]: *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]*
@@ -98,3 +98,4 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Toola)
 - [français](https://starwars.fandom.com/fr/wiki/Toola)
+- [polski](https://www.ossus.pl/biblioteka/Toola)

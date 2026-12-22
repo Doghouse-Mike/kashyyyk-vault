@@ -3,8 +3,8 @@ title: "Waks Trode/Legends"
 aliases:
   - "Waks Trode/Legends"
 source: "https://starwars.fandom.com/wiki/Waks_Trode/Legends"
-revision: 15865104
-archived: 2026-12-03
+revision: 15888760
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -58,6 +58,7 @@ Waks Trode was first pictured in "[[Material World]]," an interview with costume
 - *[[Star Wars - Frames|Star Wars: Frames]]* (Picture only)
 - [[Star Wars - The Complete Saga|*Star Wars: The Complete Saga*]] — "[[Episode III - Coruscant|Episode III: Coruscant]]" Featurette (Video clip only)
 - [The Creatures of Star Wars Episode III: Revenge of the Sith](https://www.youtube.com/watch?v=krNvSGdN2Wg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221229235634/https://www.youtube.com/watch?v=krNvSGdN2Wg)) ([Posted on StarWars.com](https://web.archive.org/web/20191222062633/https://www.starwars.com/video/the-creatures-of-episode-iii)) (Video clip only)
+- *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]* (Picture only)
 
 ## Notes and references
 

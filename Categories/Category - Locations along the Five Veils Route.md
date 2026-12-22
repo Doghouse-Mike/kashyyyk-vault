@@ -1,18 +1,26 @@
 ---
 title: "Category:Locations along the Five Veils Route"
+aliases:
+  - "Category:Locations along the Five Veils Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Five_Veils_Route"
+revision: 15496364
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Five Veils Route
+This category is for locations on the [[Five Veils Route - Legends|Five Veils Route]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (54)
+## Pages in this category (56)
 
 - [[Bajic system]]
 - [[Bajic system - Legends|Bajic system/Legends]]
+- [[Category - Lybeya system locations|Category:Lybeya system locations]]
+- [[Category - Stend system locations|Category:Stend system locations]]
 - [[Chagar IX]]
 - [[Chagar system]]
 - [[Elshandruu Pica]]

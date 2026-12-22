@@ -3,8 +3,8 @@ title: "Little Corvus"
 aliases:
   - "Teo Hernandez DuVall"
 source: "https://starwars.fandom.com/wiki/Little_Corvus"
-revision: 15849440
-archived: 2026-12-02
+revision: 15889867
+archived: 2026-12-21
 categories:
   - "[[Category - Reference work artists]]"
 kind: "People"
@@ -43,8 +43,8 @@ Corvus illustrated former [[Jedi]] [[Ahsoka Tano]], [[Bounty hunter|bounty hunte
 
 | Year | Title | Contribution(s) | Notes |
 | --- | --- | --- | --- |
-| [[2018]] | *[[Star Wars - Women of the Galaxy\|Star Wars: Women of the Galaxy]]* | Illustrations | Depictions of [[Ahsoka Tano]], [[Aurra Sing]], [[Hera Syndulla]], [[Ketsu Onyo]], [[Mon Mothma]], [[Phasma]], and [[Zam Wesell]].[^Women-of-the-Galaxy-4] |
-| [[2025]] | *[[Star Wars - Women of the Galaxy - Updated and Expanded\|Star Wars: Women of the Galaxy: Updated and Expanded]]* | Illustrations | Depictions of Ahsoka Tano, Aurra Sing, Hera Syndulla, Ketsu Onyo, Mon Mothma, Phasma, and Zam Wesell.[^Women-Updated-9] |
+| [[2018]] | *[[Star Wars - Women of the Galaxy\|Star Wars: Women of the Galaxy]]* | Illustrations | Depictions of [[Ahsoka Tano]], [[Aurra Sing]], [[Hera Syndulla]], [[Ketsu Onyo]], [[Mon Mothma]], [[Phasma]], and [[Zam Wesell]][^Women-of-the-Galaxy-4] |
+| [[2025]] | *[[Star Wars - Women of the Galaxy - Updated and Expanded\|Star Wars: Women of the Galaxy: Updated and Expanded]]* | Illustrations | Depictions of Ahsoka Tano, Aurra Sing, Hera Syndulla, Ketsu Onyo, Mon Mothma, Phasma, and Zam Wesell[^Women-Updated-9] |
 
 ## Sources
 

@@ -1,15 +1,20 @@
 ---
 title: "Category:Pastries"
+aliases:
+  - "Category:Pastries"
+source: "https://starwars.fandom.com/wiki/Category:Pastries"
+revision: 14419608
+archived: 2026-12-22
+categories:
+  - "[[Category - Baked goods]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pastries
+This category is for all types of pastries.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (29)
+## Pages in this category (31)
 
 - [[Almond-kwevvu Crisp-munchy]]
 - [[Batuu-bon]]
@@ -18,6 +23,8 @@ tags:
 - [[Buttersweet puff]]
 - [[Canapé - Legends|Canapé/Legends]]
 - [[Caramel-filled Éclair]]
+- [[Category - Doughnuts|Category:Doughnuts]]
+- [[Category - Rolls|Category:Rolls]]
 - [[Crumblebun]]
 - [[Doughnut]]
 - [[Doughnut - Legends|Doughnut/Legends]]

@@ -3,8 +3,8 @@ title: "September 19"
 aliases:
   - "Sep 19"
 source: "https://starwars.fandom.com/wiki/September_19"
-revision: 15513385
-archived: 2026-12-03
+revision: 15892210
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **September 19** is the 262nd day of the year (263rd in leap years). There are 103 days remaining.
 
+- [[1960s#1961|1961]] – [[Cynthia Martin]] is born.[^Cynthia-Martin-1]
 - [[1979]] – [[Star Wars Weekly 82|*Star Wars Weekly* 82]] published.
 - [[1995]] – [[River of Chaos 3|*River of Chaos* 3]] published.
 - 1995 – [[Tales of the Jedi – The Sith War 2|*Tales of the Jedi – The Sith War* 2]] published.
@@ -33,7 +34,9 @@ tags:
 - [[2024]] – *[[Padawan's Pride]]* published.
 - [[2025]] – *[[LEGO Star Wars - Rebuild the Galaxy - Pieces of the Past|LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past]]* premiered on Disney+.
 
-\
+## Notes and references
+
+[^Cynthia-Martin-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
 
 ## External links
 

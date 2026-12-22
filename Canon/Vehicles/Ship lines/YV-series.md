@@ -4,8 +4,8 @@ aliases:
   - "YV series/Canon"
   - "YV-series/Legends/Canon"
 source: "https://starwars.fandom.com/wiki/YV-series"
-revision: 15805081
-archived: 2026-12-03
+revision: 15901615
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Corellian Engineering Corporation products]]"
@@ -67,7 +67,7 @@ The **YV-series** was a line of freighters produced by [[Corellian Engineering C
 
 [^Starships-and-Speeders-1]: *[[Starships and Speeders]]*
 [^Encyclopedia-2]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
-[^SWE-Zygerrian-slave-ship-3]:  [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct)
+[^SWE-Zygerrian-slave-ship-3]: [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct)
 [^Databank-Zygerrian-Slave-Ship-4]: [Zygerrian Slave Ship](https://www.starwars.com/databank/zygerrian-slave-ship) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200303231656/https://www.starwars.com/databank/zygerrian-slave-ship))
 [^Revival-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revival (episode)|Revival]]"
 [^SotR-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Slaves of the Republic]]"
@@ -77,7 +77,8 @@ The **YV-series** was a line of freighters produced by [[Corellian Engineering C
 In other languages
 
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98%E1%83%90_YV)
+- [日本語](https://starwars.fandom.com/ja/wiki/YV%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA)
 
 - Related categories:
-- YV-series freighters
-- YV-series freighter classes
+- [[Category - YV-series freighters|YV-series freighters]]
+- [[Category - YV-series freighter classes|YV-series freighter classes]]

@@ -1,17 +1,26 @@
 ---
 title: "Category:Missions during the inter-Sith Wars period"
+aliases:
+  - "Category:Missions during the inter-Sith Wars period"
+source: "https://starwars.fandom.com/wiki/Category:Missions_during_the_inter-Sith_Wars_period"
+revision: 15429290
+archived: 2026-12-22
+categories:
+  - "[[Category - Conflicts during the inter-Sith Wars period]]"
+  - "[[Category - Missions by era]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Missions during the inter-Sith Wars period
+This category is for missions that took place during the [[Inter-Sith Wars period|inter-Sith Wars period]] ([[3950 BBY]]–[[2000 BBY - Legends|2000 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (32)
+## Pages in this category (34)
 
 - [[Blackstar Squad's urban mission]]
+- [[Category - Assassinations during the inter-Sith Wars period|Category:Assassinations during the inter-Sith Wars period]]
+- [[Category - Missions of the Sith Wars|Category:Missions of the Sith Wars]]
 - [[Malachor III Expedition]]
 - [[Mission to Ajunta Pall's tomb (k'lor'slug extermination)]]
 - [[Mission to Alanciar]]

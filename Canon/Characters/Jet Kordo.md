@@ -1,12 +1,12 @@
 ---
 title: "Jet Kordo"
 source: "https://starwars.fandom.com/wiki/Jet_Kordo"
-revision: 15711877
-archived: 2026-12-02
+revision: 15892006
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Males]]"
   - "[[Category - Members of the Miyuki Trade League]]"
   - "[[Category - Pilots]]"
   - "[[Category - Smugglers]]"

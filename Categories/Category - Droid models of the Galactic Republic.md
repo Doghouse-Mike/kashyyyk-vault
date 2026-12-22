@@ -1,15 +1,21 @@
 ---
 title: "Category:Droid models of the Galactic Republic"
+aliases:
+  - "Category:Droid models of the Galactic Republic"
+source: "https://starwars.fandom.com/wiki/Category:Droid_models_of_the_Galactic_Republic"
+revision: 14124465
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid models by affiliation]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid models of the Galactic Republic
+Droid models used in an official capacity by the [[Galactic Republic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (108)
+## Pages in this category (109)
 
 - [[3PO-series protocol droid]]
 - [[3PO-series protocol droid - Legends|3PO-series protocol droid/Legends]]
@@ -36,6 +42,7 @@ tags:
 - [[Elegance message drone]]
 - [[EX communication droid]]
 - [[FA-4 pilot droid]]
+- [[FO-4 warden droid]]
 - [[FX-7 medical assistant droid]]
 - [[G0-T0 infrastructure planning system]]
 - [[GNK power droid - Legends|GNK power droid/Legends]]
@@ -86,7 +93,7 @@ tags:
 - [[R2-series astromech droid - Legends|R2-series astromech droid/Legends]]
 - [[R3-series astromech droid]]
 - [[R3-series astromech droid - Legends|R3-series astromech droid/Legends]]
-- [[R4 astromech droid]]
+- [[R4-series astromech droid]]
 - [[R5 series astromech droid]]
 - [[R5-series astromech droid]]
 - [[RA-7 protocol droid]]

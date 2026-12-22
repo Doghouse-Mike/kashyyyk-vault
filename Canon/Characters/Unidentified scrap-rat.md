@@ -1,8 +1,8 @@
 ---
 title: "Unidentified scrap-rat"
 source: "https://starwars.fandom.com/wiki/Unidentified_scrap-rat"
-revision: 15397807
-archived: 2026-12-03
+revision: 15898550
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -21,12 +21,12 @@ tags:
 > | Pronouns | He/him[^Outlaws-1] |
 
 > "*Ah, my data spike.*"\
-> "*Yeah, and it's broken. Some scarp-rat was selling it in the square. Says he found it in Sixth Kin turf.*"
+> "*Yeah, and it's broken. Some scrap-rat was selling it in the square. Says he found it in Sixth Kin turf.*"
 >
 > ―Kay Vess learning about the scrap-rat from Bram Shano
 >
 
-A **scarp-rat** and [[Scavenger|scavenger]] resided in the [[City|city]] [[Canto Bight]] on the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Cantonica]][^Outlaws-1] in [[3 ABY]]. That [[Standard year|year]],[^OutlawsDate-2] he found a [[Kay's data spike|data spike]] belonging to the [[Thief|thief]] [[Kay Vess]] in the territory of the local [[Sixth Kin]] criminal organization and later tried to sell it in the Canto Bight's [[South Stretch Worker's District]]. The [[Zabrak]] [[Bartender|bartender]] [[Bram Shano]] later noticed the individual selling the then broken [[Computer spike|spike]] and recovered it for Vess, who lived in the [[Kay's room|attic]] of his [[Cantina (2)|bar]], [[The Broken Hoof|the Broken Hoof]]. Shano later gave the data spike back to Vess and told her where he found it.[^Outlaws-1]
+A **scrap-rat** and [[Scavenger|scavenger]] resided in the [[City|city]] [[Canto Bight]] on the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Cantonica]][^Outlaws-1] in [[3 ABY]]. That [[Standard year|year]],[^OutlawsDate-2] he found a [[Kay's data spike|data spike]] belonging to the [[Thief|thief]] [[Kay Vess]] in the territory of the local [[Sixth Kin]] criminal organization and later tried to sell it in the Canto Bight's [[South Stretch Worker's District]]. The [[Zabrak]] [[Bartender|bartender]] [[Bram Shano]] later noticed the individual selling the then broken [[Computer spike|spike]] and recovered it for Vess, who lived in the [[Kay's room|attic]] of his [[Cantina (2)|bar]], [[The Broken Hoof|the Broken Hoof]]. Shano later gave the data spike back to Vess and told her where he found it.[^Outlaws-1]
 
 ## Behind the scenes
 

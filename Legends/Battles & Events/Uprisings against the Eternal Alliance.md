@@ -3,10 +3,10 @@ title: "Uprisings against the Eternal Alliance"
 aliases:
   - "Eternal Alliance uprisings"
 source: "https://starwars.fandom.com/wiki/Uprisings_against_the_Eternal_Alliance"
-revision: 15452695
-archived: 2026-12-03
+revision: 15898997
+archived: 2026-12-21
 categories:
-  - "[[Category - Conflicts of the Sith Wars]]"
+  - "[[Category - Conflicts of the Sith Wars (3600s BBY)]]"
   - "[[Category - Galactic-scale conflicts]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Rebellions and uprisings]]"
@@ -75,4 +75,4 @@ Following the fall of the [[Eternal Empire]], the [[Eternal Alliance]] rose in i
 | --- |
 
 - Related categories:
-- Battles of the uprisings against the Eternal Alliance
+- [[Category - Battles of the uprisings against the Eternal Alliance|Battles of the uprisings against the Eternal Alliance]]

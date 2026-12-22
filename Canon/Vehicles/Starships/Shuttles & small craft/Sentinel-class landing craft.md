@@ -6,8 +6,8 @@ aliases:
   - "Sentinel-class"
   - "Sentinel-class shuttle"
 source: "https://starwars.fandom.com/wiki/Sentinel-class_landing_craft"
-revision: 15814920
-archived: 2026-12-03
+revision: 15901083
+archived: 2026-12-21
 categories:
   - "[[Category - Assault shuttle classes]]"
   - "[[Category - Canon articles]]"
@@ -157,9 +157,11 @@ A *Sentinel*-class shuttle was used by the Empire in an attempt to regain contro
 
 Sometime during the [[Jedha insurgency]], the [[Guardians of the Whills]] [[Baze Malbus]] and [[Chirrut Îmwe]] joined with the [[Partisans]] to steal a shuttle. Although [[Saw Gerrera]] betrayed them and tried to take the shuttle to blow up the orbiting [[Star Destroyer]], the two Guardians were able to convince his troops to go through with the original plan—evacuating an orphanage.[^Guardians-of-the-Whills-26]
 
-Shortly before the [[Battle of Yavin]], at least one *Sentinel*-class shuttle was deployed on [[Tatooine]] as the Empire searched for the [[Droid|droids]] that were in possession of the stolen [[Death Star plans]]. On the planet, the shuttle flew over the [[Desert stormtrooper|sandtroopers]] of [[Foot Patrol 7]], who were sent to find the droids.[^ANH-27]
+By [[1 BBY]],[^Rogue-One-one-shots-Date-27] a *Sentinel*-class shuttle stationed on board of Director [[Orson Callan Krennic|Orson Krennic's]] [[Imperial-class Star Destroyer|Star Destroyer]] was used on the command of [[Anakin Skywalker|Darth Vader]] to ferry a landing party down to the oceanic surface of the planet [[Harreld]]. It carried four [[CSL-430 hover transport|CSL-430 hover transports]] with a detachment of [[Stormtrooper|Imperial stormtroopers]] and [[Coastal defender stormtrooper|shoretroopers]] under the lead of Darth Vader down to the planets oceanic surface, in order for them to attempted an amphibious landing. Upon arrival, the shuttle dropped of the landing party in safe distance from the planet's only and heavily defended entrance to its inhabited subsurface caverns.[^Rogue-One-Darth-Vader-1-28]
 
-Shortly afterward, [[Commander]] [[Alecia Beck]] of the [[Imperial Security Bureau|ISB]] used one of the shuttles to carry a [[Squad|squad]] of stormtroopers off the *[[Vehement]]* during the hunt for [[Caluan Ematt]].[^Smugglers-28]
+Shortly before the [[Battle of Yavin]], at least one *Sentinel*-class shuttle was deployed on [[Tatooine]] as the Empire searched for the [[Droid|droids]] that were in possession of the stolen [[Death Star plans]]. On the planet, the shuttle flew over the [[Desert stormtrooper|sandtroopers]] of [[Foot Patrol 7]], who were sent to find the droids.[^ANH-29]
+
+Shortly afterward, [[Commander]] [[Alecia Beck]] of the [[Imperial Security Bureau|ISB]] used one of the shuttles to carry a [[Squad|squad]] of stormtroopers off the *[[Vehement]]* during the hunt for [[Caluan Ematt]].[^Smugglers-30]
 
 ## Appearances
 
@@ -204,8 +206,10 @@ Shortly afterward, [[Commander]] [[Alecia Beck]] of the [[Imperial Security Bure
 [^Servants-Rebel-24]: *[[Servants of the Empire - Rebel in the Ranks|Servants of the Empire: Rebel in the Ranks]]*
 [^RR-25]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Rebel Resolve]]"
 [^Guardians-of-the-Whills-26]: [[Guardians of the Whills (novel)|*Guardians of the Whills*]]
-[^ANH-27]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
-[^Smugglers-28]: *[[Smuggler's Run - A Han Solo & Chewbacca Adventure|Smuggler's Run: A Han Solo & Chewbacca Adventure]]* |
+[^Rogue-One-one-shots-Date-27]: [Marvel Is Celebrating 10 Years of 'Rogue One' With Some New Prequel Adventures (Exclusive)](https://gizmodo.com/marvel-rogue-one-10th-anniversary-comics-andor-star-wars-2000724123) by [James Whitbrook](https://gizmodo.com/author/ursus-veritas) on [*Gizmodo*](https://en.wikipedia.org/wiki/Gizmodo) ([[February 19]], [[2026]]) ([backup link](https://web.archive.org/web/20260219203526/https://gizmodo.com/marvel-rogue-one-10th-anniversary-comics-andor-star-wars-2000724123)) places the events of the [[Star Wars - Rogue One (one-shots)|*Star Wars: Rogue One* one-shots]] shortly before the events of *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[1 BBY]].
+[^Rogue-One-Darth-Vader-1-28]: [[Rogue One – Darth Vader 1]]
+[^ANH-29]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+[^Smugglers-30]: *[[Smuggler's Run - A Han Solo & Chewbacca Adventure|Smuggler's Run: A Han Solo & Chewbacca Adventure]]* |
 | --- |
 
 In other languages
@@ -215,4 +219,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Embarca%C3%A7%C3%A3o_de_desembarque_classe_Sentinel)
 
 - Related categories:
-- Sentinel-class landing craft
+- [[Category - Sentinel-class landing craft|Sentinel-class landing craft]]

@@ -1,15 +1,30 @@
 ---
 title: "Category:Alliance Starfighter Corps personnel"
+aliases:
+  - "Category:Alliance Starfighter Corps personnel"
+source: "https://starwars.fandom.com/wiki/Category:Alliance_Starfighter_Corps_personnel"
+revision: 15335619
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance Fleet personnel]]"
+  - "[[Category - Pilots]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Rebel Alliance Starfighter Corps|Alliance Starfighter Corps]].
 
-# Alliance Starfighter Corps personnel
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Personal_del_Cuerpo_de_Cazas_Estelares_de_la_Alianza)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Pilotes_de_l%27Alliance_Rebelle)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%9C%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%A0%E1%83%9E%E1%83%A3%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Pessoal_do_Corpo_de_Ca%C3%A7as_Estelares_da_Alian%C3%A7a)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Birlik_Y%C4%B1ld%C4%B1z_Sava%C5%9F%C3%A7%C4%B1s%C4%B1_Kolordusu_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (246)
+## Pages in this category (267)
 
 - [['Ndranth Poussan]]
 - [[Ace Merrick]]
@@ -35,6 +50,26 @@ tags:
 - [[Canthropali]]
 - [[Cargin Eimalgan]]
 - [[Carith]]
+- [[Category - Alliance Starfighter Corps officers|Category:Alliance Starfighter Corps officers]]
+- [[Category - Blade Squadron personnel|Category:Blade Squadron personnel]]
+- [[Category - Blue Squadron personnel|Category:Blue Squadron personnel]]
+- [[Category - Corona Squadron personnel|Category:Corona Squadron personnel]]
+- [[Category - Cyan Squadron personnel|Category:Cyan Squadron personnel]]
+- [[Category - Danger Squadron personnel|Category:Danger Squadron personnel]]
+- [[Category - Echo Squadron personnel|Category:Echo Squadron personnel]]
+- [[Category - Feral Group personnel|Category:Feral Group personnel]]
+- [[Category - Gold Squadron personnel|Category:Gold Squadron personnel]]
+- [[Category - Gray Squadron personnel|Category:Gray Squadron personnel]]
+- [[Category - Green Squadron personnel|Category:Green Squadron personnel]]
+- [[Category - Hound Squadron personnel|Category:Hound Squadron personnel]]
+- [[Category - Phoenix Squadron personnel|Category:Phoenix Squadron personnel]]
+- [[Category - Red Flight personnel|Category:Red Flight personnel]]
+- [[Category - Red Squadron personnel|Category:Red Squadron personnel]]
+- [[Category - Riot Squadron personnel|Category:Riot Squadron personnel]]
+- [[Category - Rogue Squadron personnel|Category:Rogue Squadron personnel]]
+- [[Category - Starlight Squadron personnel|Category:Starlight Squadron personnel]]
+- [[Category - Tierfon Yellow Aces personnel|Category:Tierfon Yellow Aces personnel]]
+- [[Category - Yellow Squadron personnel|Category:Yellow Squadron personnel]]
 - [[Ched Varga]]
 - [[Chedaki]]
 - [[Chrenn]]
@@ -78,6 +113,7 @@ tags:
 - [[Gemmer Sojan]]
 - [[Gennad Rozhdenst]]
 - [[Ghartes]]
+- [[Ghero Jal]]
 - [[Ghia]]
 - [[Ghren Ironwill]]
 - [[Gizda Ramani]]

@@ -1,11 +1,17 @@
 ---
 title: "Category:Volkarans"
+aliases:
+  - "Category:Volkarans"
+source: "https://starwars.fandom.com/wiki/Category:Volkarans"
+revision: 15572500
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Volkarans
+This category is for [[Volkaran]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

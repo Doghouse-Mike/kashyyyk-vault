@@ -1,11 +1,17 @@
 ---
 title: "Category:Lenahrans"
+aliases:
+  - "Category:Lenahrans"
+source: "https://starwars.fandom.com/wiki/Category:Lenahrans"
+revision: 11605106
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lenahrans
+[[Lenahran|Lenahrans]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

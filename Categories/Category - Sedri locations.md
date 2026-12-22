@@ -1,11 +1,18 @@
 ---
 title: "Category:Sedri locations"
+aliases:
+  - "Category:Sedri locations"
+source: "https://starwars.fandom.com/wiki/Category:Sedri_locations"
+revision: 15135984
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Tharin sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sedri locations
+For all locations on the [[Planet - Legends|planet]] [[Sedri - Legends|Sedri]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

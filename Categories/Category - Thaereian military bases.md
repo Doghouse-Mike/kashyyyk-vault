@@ -1,11 +1,17 @@
 ---
 title: "Category:Thaereian military bases"
+aliases:
+  - "Category:Thaereian military bases"
+source: "https://starwars.fandom.com/wiki/Category:Thaereian_military_bases"
+revision: 14981086
+archived: 2026-12-22
+categories:
+  - "[[Category - Military bases by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thaereian military bases
+This category is for military bases of the [[Thaereian military]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

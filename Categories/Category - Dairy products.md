@@ -1,15 +1,23 @@
 ---
 title: "Category:Dairy products"
+aliases:
+  - "Category:Dairy products"
+source: "https://starwars.fandom.com/wiki/Category:Dairy_products"
+revision: 11968035
+archived: 2026-12-21
+categories:
+  - "[[Category - Food by type]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Dairy products
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%AB%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (37)
+## Pages in this category (40)
 
 - [[Atomically aerated cream]]
 - [[Bantha butter]]
@@ -23,6 +31,9 @@ tags:
 - [[Blue Snaggletooth Latte]]
 - [[Blue String Pudding]]
 - [[Caf creamer]]
+- [[Category - Cheeses|Category:Cheeses]]
+- [[Category - Ice cream|Category:Ice cream]]
+- [[Category - Milk|Category:Milk]]
 - [[Cheese]]
 - [[Cheese - Legends|Cheese/Legends]]
 - [[Chocolate]]

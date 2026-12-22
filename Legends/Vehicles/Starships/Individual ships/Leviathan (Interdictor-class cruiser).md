@@ -3,8 +3,8 @@ title: "Leviathan (Interdictor-class cruiser)"
 aliases:
   - "Leviathan (Interdictor-class)"
 source: "https://starwars.fandom.com/wiki/Leviathan_(Interdictor-class_cruiser)"
-revision: 15445011
-archived: 2026-12-02
+revision: 15894479
+archived: 2026-12-21
 categories:
   - "[[Category - Flagships]]"
   - "[[Category - Interdictor-class cruisers]]"
@@ -102,6 +102,7 @@ According to [[John Jackson Miller]] (who, however, was not involved in the deve
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Mentioned only)
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 - *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]*
@@ -124,7 +125,7 @@ According to [[John Jackson Miller]] (who, however, was not involved in the deve
 [^Prima-1]: [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
 [^Star-Wars-Knights-of-the-Old-Republic-2]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 [^kotorcg-3]: *[[Knights of the Old Republic Campaign Guide]]*
-[^Faraway-KotOR-8-4]: [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
+[^Faraway-KotOR-8-4]: [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
 
 In other languages
 

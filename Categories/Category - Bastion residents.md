@@ -1,11 +1,21 @@
 ---
 title: "Category:Bastion residents"
+aliases:
+  - "Category:Bastion residents"
+source: "https://starwars.fandom.com/wiki/Category:Bastion_residents"
+revision: 15568274
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals living on or native to [[Bastion - Legends|Bastion]].
 
-# Bastion residents
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%90%E3%82%B9%E3%83%86%E3%82%A3%E3%82%AA%E3%83%B3%E3%81%AE%E4%BD%8F%E6%B0%91)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

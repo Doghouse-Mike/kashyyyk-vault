@@ -1,11 +1,16 @@
 ---
 title: "Category:Puddings"
+aliases:
+  - "Category:Puddings"
+source: "https://starwars.fandom.com/wiki/Category:Puddings"
+revision: 10673374
+archived: 2026-12-22
+categories:
+  - "[[Category - Desserts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Puddings
+Puddings.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

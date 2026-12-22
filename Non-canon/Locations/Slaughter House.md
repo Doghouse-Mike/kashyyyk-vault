@@ -1,9 +1,10 @@
 ---
 title: "Slaughter House"
 source: "https://starwars.fandom.com/wiki/Slaughter_House"
-revision: 15785527
-archived: 2026-12-03
+revision: 15895287
+archived: 2026-12-21
 categories:
+  - "[[Category - Industrial facilities]]"
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Vehrdampat locations]]"
 type: "Slaughter house"
@@ -13,6 +14,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|location] Slaughter House
+> ![Slaughter House|250](https://static.wikia.nocookie.net/starwars/images/6/6a/Slaughter_House.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **General information** | |
@@ -23,7 +26,7 @@ The **Slaughter House** was a type of [[Death - Legends|slaughter]] house which 
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

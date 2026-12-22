@@ -1,21 +1,30 @@
 ---
 title: "Category:Silks"
+aliases:
+  - "Category:Silks"
+source: "https://starwars.fandom.com/wiki/Category:Silks"
+revision: 15622541
+archived: 2026-12-22
+categories:
+  - "[[Category - Materials and textiles]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Silks
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%91%E1%83%A0%E1%83%94%E1%83%A8%E1%83%A3%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (59)
+## Pages in this category (60)
 
 - [[Aeien silk]]
 - [[Aeien silk - Legends|Aeien silk/Legends]]
 - [[Bardottan silk]]
 - [[Bernillan silk]]
 - [[Cantonican golden silk]]
+- [[Category - Shimmersilks|Category:Shimmersilks]]
 - [[Chersilk]]
 - [[Chersilk - Legends|Chersilk/Legends]]
 - [[Choloropede silk]]

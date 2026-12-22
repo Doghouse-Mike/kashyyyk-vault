@@ -1,11 +1,19 @@
 ---
 title: "Category:Colonies"
+aliases:
+  - "Category:Colonies"
+source: "https://starwars.fandom.com/wiki/Category:Colonies"
+revision: 14924384
+archived: 2026-12-21
+categories:
+  - "[[Category - Settlements]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for colonies.
 
-# Colonies
+> For locations in the [[Colonies]] region of [[The galaxy|the galaxy]], see [[Category - Colonies locations|Category:Colonies locations]].
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

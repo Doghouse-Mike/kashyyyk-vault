@@ -47,7 +47,8 @@ tags:
 
 > [!note] World
 > **Terrain:** Rocky  
-> **Fauna:** [[Thylefire scorpion]]  
+> **Fauna:** [[E'roni stag]], [[Thylefire scorpion]], [[Nava spider]]  
+> **Flora:** [[Asterpuff]], [[Desert rose]], [[Cactus flower]], [[Iazacal tree]], [[Thorn tree]]  
 
 > [!info] People & power
 > **Other species:** Human, Pantoran  

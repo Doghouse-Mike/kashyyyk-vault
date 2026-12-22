@@ -1,11 +1,21 @@
 ---
 title: "Category:Plug'n'play video games"
+aliases:
+  - "Category:Plug'n'play video games"
+source: "https://starwars.fandom.com/wiki/Category:Plug'n'play_video_games"
+revision: 12127740
+archived: 2026-12-22
+categories:
+  - "[[Category - Computer and video games by platform]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Plug'n'play video games.
 
-# Plug'n'play video games
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Plug%27n%27play_%E1%83%95%E1%83%98%E1%83%93%E1%83%94%E1%83%9D%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

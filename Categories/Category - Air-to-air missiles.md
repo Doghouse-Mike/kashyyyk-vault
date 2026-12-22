@@ -1,15 +1,29 @@
 ---
 title: "Category:Air-to-air missiles"
+aliases:
+  - "Category:Air-to-air missiles"
+source: "https://starwars.fandom.com/wiki/Category:Air-to-air_missiles"
+revision: 13386898
+archived: 2026-12-21
+categories:
+  - "[[Category - Missiles]]"
+  - "[[Category - Starship weaponry]]"
+kind: "Weapons"
+weapon_class: "Explosives"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Missiles, torpedoes, etc. carried by starships and used (primarily) against one another
 
-# Air-to-air missiles
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%90%E1%83%94%E1%83%A0%E1%83%98-%E1%83%B0%E1%83%90%E1%83%94%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%90%E1%83%99%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:M%C3%ADsseis_ar-ar)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A0%D0%B0%D0%BA%D0%B5%D1%82%D0%B8_%D1%82%D0%B8%D0%BF%D1%83_%C2%AB%D0%9F%D0%BE%D0%B2%D1%96%D1%82%D1%80%D1%8F-%D0%BF%D0%BE%D0%B2%D1%96%D1%82%D1%80%D1%8F%C2%BB)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (53)
+## Pages in this category (54)
 
 - [[Advanced cluster missile]]
 - [[Ball bearing missile]]
@@ -17,6 +31,7 @@ tags:
 - [[Bio-plasmatic gel torpedo]]
 - [[Boarding torpedo]]
 - [[Caldorf VII interceptor missile]]
+- [[Category - Proton torpedoes|Category:Proton torpedoes]]
 - [[Cluster missile - Legends|Cluster missile/Legends]]
 - [[Concussion bomb - Legends|Concussion bomb/Legends]]
 - [[Cruise missile]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:Drone models"
+aliases:
+  - "Category:Drone models"
+source: "https://starwars.fandom.com/wiki/Category:Drone_models"
+revision: 14120119
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid vehicle models]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Drone models
+[[Drone - Legends|Drones]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

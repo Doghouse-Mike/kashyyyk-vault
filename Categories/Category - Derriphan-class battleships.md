@@ -1,11 +1,16 @@
 ---
 title: "Category:Derriphan-class battleships"
+aliases:
+  - "Category:Derriphan-class battleships"
+source: "https://starwars.fandom.com/wiki/Category:Derriphan-class_battleships"
+revision: 12007126
+archived: 2026-12-21
+categories:
+  - "[[Category - Battleships]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Derriphan-class battleships
+This category is for [[Derriphan-class battleship|*Derriphan*-class battleships]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

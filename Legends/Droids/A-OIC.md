@@ -1,8 +1,8 @@
 ---
 title: "A-OIC"
 source: "https://starwars.fandom.com/wiki/A-OIC"
-revision: 15792976
-archived: 2026-12-02
+revision: 15892234
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Medical droids]]"
@@ -44,7 +44,7 @@ Doc was a droid repair, modification, and reprogramming specialist. Such tasks r
 
 ## Biography
 
-In [[4 ABY - Legends|4 ABY]] Doc was kidnapped by the [[Pike Sisters]] and taken to [[Kajiin Swamp]] were [[Spinda Caveel]] performed illegal operations on droids to make them more valuable on the black market. Doc informed Caveel of the illegality of the venture, but he was unimpressed. Doc analyzed his situation and came to the conclusion that his best course of action was to attempt an escape. In the process of modifying an old battle droid to Caveel's specifications, Doc surreptitiously altered its programming so that it would attack Caveel at a time of Doc's choosing.[^SEE2-2] The time came when the [[Human replica droid]] [[Guri]] arrived, defeating Caveel's bodyguards, [[Zan Pike|Zan]] and [[Zu Pike]]. Caveel moved to strike Guri and was restrained and subdued by the [[Battle droid - Legends|battle droid]].[^SEE3-3]
+In [[4 ABY - Legends|4 ABY]] Doc was kidnapped by the [[Pike Sisters]] and taken to [[Kajiin Swamp]] where [[Spinda Caveel]] performed illegal operations on droids to make them more valuable on the black market. Doc informed Caveel of the illegality of the venture, but he was unimpressed. Doc analyzed his situation and came to the conclusion that his best course of action was to attempt an escape. In the process of modifying an old battle droid to Caveel's specifications, Doc surreptitiously altered its programming so that it would attack Caveel at a time of Doc's choosing.[^SEE2-2] The time came when the [[Human replica droid]] [[Guri]] arrived, defeating Caveel's bodyguards, [[Zan Pike|Zan]] and [[Zu Pike]]. Caveel moved to strike Guri and was restrained and subdued by the [[Battle droid - Legends|battle droid]].[^SEE3-3]
 
 Guri had come in search of Doc, having learned of his existence from his creator, Massad Thrumble. She sought to use Doc to perform the delicate neural restructuring required to remove her memories of the [[Black Sun - Legends|Black Sun]] and her hardwired assassination protocols, an operation which only Doc would be capable of performing.[^SEE1-4] Guri took Doc on a [[Speeder bike - Legends|speeder bike]] to the [[Kajiin Swamp]] and surprised the droid showing that [[Stinger|her ship]] was parked under the swamp for safet. They traveled to [[Hurd's Moon]], where Doc reunited with Thrumble, and coordinated the delicate operation; the procedure was disturbed by [[Kar Yang]] who was killed by Guri.[^SEE3-3] They resumed with Doc cautioning about the danger of damaging her neurocortex, but later expressed success with the progress of the binhex sequence.[^SEE4-5]
 

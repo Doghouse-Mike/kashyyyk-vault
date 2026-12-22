@@ -1,8 +1,8 @@
 ---
 title: "Ian Liston"
 source: "https://starwars.fandom.com/wiki/Ian_Liston"
-revision: 15542149
-archived: 2026-12-02
+revision: 15899567
+archived: 2026-12-21
 categories:
   - "[[Category - Deceased actors]]"
   - "[[Category - Star Wars - Episode V The Empire Strikes Back actors]]"
@@ -22,6 +22,7 @@ tags:
 
 ## Sources
 
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rebel Pilot Reunion]]" — [[Star Wars Insider 32|*Star Wars Insider* 32]]

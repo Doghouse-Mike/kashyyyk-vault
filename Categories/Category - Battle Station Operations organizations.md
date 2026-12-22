@@ -1,11 +1,17 @@
 ---
 title: "Category:Battle Station Operations organizations"
+aliases:
+  - "Category:Battle Station Operations organizations"
+source: "https://starwars.fandom.com/wiki/Category:Battle_Station_Operations_organizations"
+revision: 14325324
+archived: 2026-12-21
+categories:
+  - "[[Category - Imperial Military organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battle Station Operations organizations
+This category is for organizations of [[Battle Station Operations]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Christie Golden"
 source: "https://starwars.fandom.com/wiki/Christie_Golden"
-revision: 15762526
-archived: 2026-12-02
+revision: 15895946
+archived: 2026-12-21
 categories:
   - "[[Category - Novel authors]]"
   - "[[Category - Short story authors]]"
@@ -29,6 +29,10 @@ tags:
 Outside of *Star Wars,* she has written books for *World of Warcraft, StarCraft, Assassin's Creed, Star Trek: Voyager,* *HEX: Shards of Fate,* and the *Ravenloft* and *Forgotten Realms* campaign settings of *Dungeons & Dragons.* She also wrote the novelizations for the film adaptations of *Warcraft, Assassin's Creed,* and *Valerian & The City of A Thousand Planets.* She also wrote her own book series *Invasion America* and standalone novels including *Instruments of Fate, King's Man and Thief,* and *A.D. 999.*[^Website-bibliography-3]
 
 ## Biography
+
+![Christie Golden in the|250](https://static.wikia.nocookie.net/starwars/images/2/26/ChristieGoldenBlueskyProfilePic.png/revision/latest/scale-to-width-down/800)
+
+Christie Golden in the [[2020|2020s]]
 
 When Christie Golden thirteen years of age, she would spend entire afternoons watching [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].[^anewhope-1]
 

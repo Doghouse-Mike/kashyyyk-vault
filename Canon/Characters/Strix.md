@@ -1,8 +1,8 @@
 ---
 title: "Strix"
 source: "https://starwars.fandom.com/wiki/Strix"
-revision: 15720291
-archived: 2026-12-03
+revision: 15906460
+archived: 2026-12-21
 categories:
   - "[[Category - Admirals and generals]]"
   - "[[Category - Canon articles]]"

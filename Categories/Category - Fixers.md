@@ -1,11 +1,21 @@
 ---
 title: "Category:Fixers"
+aliases:
+  - "Category:Fixers"
+source: "https://starwars.fandom.com/wiki/Category:Fixers"
+revision: 15304460
+archived: 2026-12-21
+categories:
+  - "[[Category - Imperial Intelligence personnel of the resurgent Sith Empire]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who served as **[[Fixer (Imperial Intelligence)|Fixers]]** in [[Imperial Intelligence (Sith Empire)|Imperial Intelligence]] in the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
-# Fixers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C3%BCzelticiler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

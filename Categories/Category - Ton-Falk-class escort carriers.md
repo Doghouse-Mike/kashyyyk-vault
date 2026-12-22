@@ -1,11 +1,17 @@
 ---
 title: "Category:Ton-Falk-class escort carriers"
+aliases:
+  - "Category:Ton-Falk-class escort carriers"
+source: "https://starwars.fandom.com/wiki/Category:Ton-Falk-class_escort_carriers"
+revision: 6469581
+archived: 2026-12-22
+categories:
+  - "[[Category - Carriers]]"
+  - "[[Category - Kuat Drive Yards products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ton-Falk-class escort carriers
+This category is for [[Ton-Falk-class escort carrier|*Ton-Falk*-class escort carriers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

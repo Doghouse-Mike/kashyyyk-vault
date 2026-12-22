@@ -3,8 +3,8 @@ title: "Atraken/Legends"
 aliases:
   - "Atraken/Legends"
 source: "https://starwars.fandom.com/wiki/Atraken/Legends"
-revision: 15365127
-archived: 2026-12-02
+revision: 15898481
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Devastated planets]]"

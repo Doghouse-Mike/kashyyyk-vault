@@ -1,15 +1,21 @@
 ---
 title: "Category:Locations along the Lesser Lantillian Route"
+aliases:
+  - "Category:Locations along the Lesser Lantillian Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Lesser_Lantillian_Route"
+revision: 15685735
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Lesser Lantillian Route
+This category is for locations on the [[Lesser Lantillian Route - Legends|Lesser Lantillian Route]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (52)
+## Pages in this category (56)
 
 - [[Ambria]]
 - [[Ambria system]]
@@ -24,6 +30,10 @@ tags:
 - [[Boonta]]
 - [[Boonta system]]
 - [[Boonta - Legends|Boonta/Legends]]
+- [[Category - Aweris system locations|Category:Aweris system locations]]
+- [[Category - Japrael system locations|Category:Japrael system locations]]
+- [[Category - Thanos system locations|Category:Thanos system locations]]
+- [[Category - Zeltros system locations|Category:Zeltros system locations]]
 - [[Charros IV]]
 - [[Charros IV - Legends|Charros IV/Legends]]
 - [[Charros system]]

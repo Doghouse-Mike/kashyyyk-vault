@@ -5,8 +5,8 @@ aliases:
   - "Chiss bartender"
   - "Red-Eye Baldarek"
 source: "https://starwars.fandom.com/wiki/Baldarek"
-revision: 15218774
-archived: 2026-12-02
+revision: 15902006
+archived: 2026-12-21
 categories:
   - "[[Category - Bartenders]]"
   - "[[Category - Chiss]]"

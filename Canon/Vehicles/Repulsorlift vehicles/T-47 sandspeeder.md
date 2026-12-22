@@ -3,8 +3,8 @@ title: "T-47 sandspeeder"
 aliases:
   - "Sandspeeder"
 source: "https://starwars.fandom.com/wiki/T-47_sandspeeder"
-revision: 15884752
-archived: 2026-12-03
+revision: 15891342
+archived: 2026-12-21
 categories:
   - "[[Category - Airspeeder models]]"
   - "[[Category - Canon articles]]"
@@ -66,11 +66,11 @@ The sandspeeder was later utilized in various [[Star Wars Legends|*Star Wars* Le
 
 The T-47 sandspeeder as a LEGO set
 
-The T-47 sandspeeder was released as a [[LEGO Star Wars|LEGO *Star Wars*]] set released in [[2017]],[^LEGO-6] and later appeared in "[[The Power at Jakku]]," the eighth short film of the non-canonical *[[LEGO Star Wars - All-Stars|LEGO Star Wars: All-Stars]]* animated series[^All-Stars-5] that debuted on [[November 10]], [[2018]].[^All-Stars-YT-7] In the episode, the sandspeeders were used by the [[New Republic Defense Force|New Republic forces]] at the [[Battle of Jakku]],[^All-Stars-5] the final large-scale battle of the [[Galactic Civil War]] that resulted in a decisive [[New Republic]] victory against the [[Galactic Empire]] in the [[Standard year|year]] [[5 ABY]].[^SWT-8] During the battle, the Republic [[Lieutenant|lieutenant]] [[Colvett Valeria]] [[Commanding officer|commanded]] a [[Squadron|squadron]] of sandspeeders against [[Imperial Military|Imperial forces]], and she was forced to crash land in front of an [[All Terrain Armored Transport (Galactic Civil War)|AT-AT]] after debris from a [[TIE - ln space superiority starfighter|TIE fighter]] she destroyed hit her speeder's stabilizer.[^All-Stars-5]
+The T-47 sandspeeder was released as a [[LEGO Star Wars|LEGO *Star Wars*]] set[^LEGO-6] released on [[January 1]], [[2018]].[^setdate-7] One later appeared in "[[The Power at Jakku]]," the eighth short film of the non-canonical *[[LEGO Star Wars - All-Stars|LEGO Star Wars: All-Stars]]* animated series[^All-Stars-5] that debuted on [[November 10]], 2018.[^All-Stars-YT-8] In the episode, the sandspeeders were used by the [[New Republic Defense Force|New Republic forces]] at the [[Battle of Jakku]],[^All-Stars-5] the final large-scale battle of the [[Galactic Civil War]] that resulted in a decisive [[New Republic]] victory against the [[Galactic Empire]] in the [[Standard year|year]] [[5 ABY]].[^SWT-9] During the battle, the Republic [[Lieutenant|lieutenant]] [[Colvett Valeria]] [[Commanding officer|commanded]] a [[Squadron|squadron]] of sandspeeders against [[Imperial Military|Imperial forces]], and she was forced to crash land in front of an [[All Terrain Armored Transport (Galactic Civil War)|AT-AT]] after debris from a [[TIE - ln space superiority starfighter|TIE fighter]] she destroyed hit her speeder's stabilizer.[^All-Stars-5]
 
 As the [[All Terrain Armored Transport|walker's]] foot was about to stomp Valeria and her vehicle, the [[Freemakers - LEGO|Freemakers]], a family of [[Scavenger|scavengers]] sided with the Republic, came to her aid and destroyed the [[Walker|walker]]. The trio then quickly repaired the lieutenant's sandspeeder, and she soon returned to the battle, blasting more [[TIE series|TIE]] [[Starfighter|fighters]]. The event was later mentioned in [[From Trenches to Wrenches - The Roger Story - LEGO|*From Trenches to Wrenches: The Roger Story*]], a memoir written by the Freemakers' [[B1-series battle droid]], [[R0-GR - LEGO|R0-GR]].[^All-Stars-5]
 
-A T-47 sandspeeder is also pictured in the [[2022]] reference work *[[LEGO Star Wars Awesome Vehicles]]*. It describes the sandspeeder as a model of [[Snowspeeder|snowspeeder]] adapted for desert conditions, for those who like the vehicle's appearance. A sandspeeder [[Pilot|pilot]] commented on the landscape of the planet [[Hoth]], saying that it did not resemble the appearance of the planet [[Tatooine]] at all. This was published in a [[Unidentified book|book]] published by the [[Resistance pilot]] [[Poe Dameron]][^Vehicles-9] during or after [[35 ABY]].[^Date-10]
+A T-47 sandspeeder is also pictured in the [[2022]] reference work *[[LEGO Star Wars Awesome Vehicles]]*. It describes the sandspeeder as a model of [[Snowspeeder|snowspeeder]] adapted for desert conditions, for those who like the vehicle's appearance. A sandspeeder [[Pilot|pilot]] commented on the landscape of the planet [[Hoth]], saying that it did not resemble the appearance of the planet [[Tatooine]] at all. This was published in a [[Unidentified book|book]] published by the [[Resistance pilot]] [[Poe Dameron]][^Vehicles-10] during or after [[35 ABY]].[^Date-11]
 
 ## Appearances
 
@@ -97,7 +97,8 @@ A T-47 sandspeeder is also pictured in the [[2022]] reference work *[[LEGO Star 
 [^FFG-4]: *[[Onslaught at Arda I]]*
 [^All-Stars-5]: ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800) *[[LEGO Star Wars - All-Stars|LEGO Star Wars: All-Stars]]* — "[[The Power at Jakku]]"
 [^LEGO-6]: [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75204 Sandspeeder](https://brickipedia.fandom.com/wiki/75204_Sandspeeder))
-[^All-Stars-YT-7]: [The Power of Jakku | LEGO Star Wars: All Stars](https://www.youtube.com/watch?v=ULIuLG6WiEw) on the official [[Disney XD]] [YouTube channel](https://www.youtube.com/@disneyxd) ([backup link](https://web.archive.org/web/20220708190152/https://www.youtube.com/watch?v=ULIuLG6WiEw))
-[^SWT-8]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
-[^Vehicles-9]: *[[LEGO Star Wars Awesome Vehicles]]*
-[^Date-10]: *[[LEGO Star Wars Awesome Vehicles]]* references the events of [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], and *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Star Wars*: Episode IX *The Rise of Skywalker* to [[35 ABY]].
+[^setdate-7]: [New LEGO 'Star Wars' Products Officially Released 1st January](https://www.jedinews.com/collecting/articles/new-lego-star-wars-2018-officially-released-1st-january-2018) by [[James Burns]] on [Jedi News](https://jedinews.com) ([[December 25]], [[2017]]) ([backup link](https://web.archive.org/web/20261207234219/https://www.jedinews.com/collecting/articles/new-lego-star-wars-2018-officially-released-1st-january-2018))
+[^All-Stars-YT-8]: [The Power of Jakku | LEGO Star Wars: All Stars](https://www.youtube.com/watch?v=ULIuLG6WiEw) on the official [[Disney XD]] [YouTube channel](https://www.youtube.com/@disneyxd) ([backup link](https://web.archive.org/web/20220708190152/https://www.youtube.com/watch?v=ULIuLG6WiEw))
+[^SWT-9]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^Vehicles-10]: *[[LEGO Star Wars Awesome Vehicles]]*
+[^Date-11]: *[[LEGO Star Wars Awesome Vehicles]]* references the events of [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], and *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Star Wars*: Episode IX *The Rise of Skywalker* to [[35 ABY]].

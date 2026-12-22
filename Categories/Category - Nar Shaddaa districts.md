@@ -1,11 +1,17 @@
 ---
 title: "Category:Nar Shaddaa districts"
+aliases:
+  - "Category:Nar Shaddaa districts"
+source: "https://starwars.fandom.com/wiki/Category:Nar_Shaddaa_districts"
+revision: 5130085
+archived: 2026-12-22
+categories:
+  - "[[Category - Districts]]"
+  - "[[Category - Nar Shaddaa locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nar Shaddaa districts
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

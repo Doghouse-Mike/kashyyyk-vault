@@ -1,11 +1,17 @@
 ---
 title: "Category:Sketch card artists"
+aliases:
+  - "Category:Sketch card artists"
+source: "https://starwars.fandom.com/wiki/Category:Sketch_card_artists"
+revision: 14244393
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sketch card artists
+This category is for sketch card artists.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

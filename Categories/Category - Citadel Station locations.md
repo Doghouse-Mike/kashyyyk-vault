@@ -1,11 +1,18 @@
 ---
 title: "Category:Citadel Station locations"
+aliases:
+  - "Category:Citadel Station locations"
+source: "https://starwars.fandom.com/wiki/Category:Citadel_Station_locations"
+revision: 15140255
+archived: 2026-12-21
+categories:
+  - "[[Category - Spacecraft locations]]"
+  - "[[Category - Telos system locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Citadel Station locations
+Places on [[Citadel Station]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Star Wars Book XIV: Rebels and Rogues"
   - "Star Wars Book XIV"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Book_XIV:_Rebels_and_Rogues"
-revision: 15586249
-archived: 2026-12-03
+revision: 15900611
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Star Wars (2015) story arcs]]"
@@ -55,6 +55,7 @@ tags:
 ### Collected in
 
 - *[[Star Wars by Gillen & Pak Omnibus]]*
+- *[[Star Wars Modern Era Epic Collection - Rebels and Rogues|Star Wars Modern Era Epic Collection: Rebels and Rogues]]*
 
 ## Notes and references
 

@@ -3,8 +3,8 @@ title: "Jor Torlin"
 aliases:
   - "Jor Tolin"
 source: "https://starwars.fandom.com/wiki/Jor_Torlin"
-revision: 14711202
-archived: 2026-12-02
+revision: 15895943
+archived: 2026-12-21
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Bounty hunters]]"

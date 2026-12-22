@@ -1,8 +1,8 @@
 ---
 title: "Wittin"
 source: "https://starwars.fandom.com/wiki/Wittin"
-revision: 15867656
-archived: 2026-12-03
+revision: 15888408
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -31,7 +31,7 @@ tags:
 > | Species | [[Jawa]][^Geektionary-2] |
 > | Eye color | [[Color\|Yellow]][^RotJ-3] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Hutt Clan]][^Geektionary-2]<br>• [[Jabba's criminal empire\|Jabba Desilijic Tiure's criminal empire]][^Geektionary-2] |
+> | Affiliation(s) | [[Jabba's criminal empire\|Jabba Desilijic Tiure's criminal empire]][^Geektionary-2] |
 
 **Wittin** was a member of [[Jabba Desilijic Tiure|Jabba the Hutt's]] court on [[Tatooine]].[^Geektionary-2] In [[4 ABY]],[^Galactic-Atlas-4] they were present in [[Boba Fett's Palace|Jabba's Palace]] when [[Luke Skywalker]] and [[Leia Skywalker Organa Solo|Leia Organa]] attempted to [[Rescue of Han Solo|rescue]] [[Han Solo]] from [[Carbonite|carbonite]].[^RotJ-3] Wittin was a passenger of Jabba's [[Sail barge|sail barge]] the *[[Khetanna]]* during the battle that occurred at the [[Great Pit of Carkoon]],[^Geektionary-2] which resulted in the ship's destruction.[^RotJ-3]
 

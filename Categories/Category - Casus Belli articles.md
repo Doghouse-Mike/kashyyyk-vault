@@ -1,11 +1,17 @@
 ---
 title: "Category:Casus Belli articles"
+aliases:
+  - "Category:Casus Belli articles"
+source: "https://starwars.fandom.com/wiki/Category:Casus_Belli_articles"
+revision: 13970792
+archived: 2026-12-21
+categories:
+  - "[[Category - Casus Belli]]"
+  - "[[Category - Unlicensed roleplaying magazine articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Casus Belli articles
+This category is for articles published in [[Casus Belli (magazine)|*Casus Belli*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

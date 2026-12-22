@@ -4,8 +4,8 @@ aliases:
   - "Slyther Bushforb/Legends"
   - "Bushforb"
 source: "https://starwars.fandom.com/wiki/Slyther_Bushforb/Legends"
-revision: 15869346
-archived: 2026-12-03
+revision: 15899208
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -113,7 +113,7 @@ Drawing inspirations from those sources, Hazlett populated Bushforb's story with
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Behind the Scenes - Slyther Bushforb](https://web.archive.org/web/20120510054648/https://blogs.starwars.com/jSarek/6) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jSarek/6) is defunct)
+   [Behind the Scenes - Slyther Bushforb](https://web.archive.org/web/20120510054648/https://blogs.starwars.com/jsarek/6) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/6) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Complete Saga|*Star Wars: The Complete Saga*]] — "[[Episode II - Coruscant|Episode II: Coruscant]]" Featurette (Video clip only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
@@ -135,7 +135,7 @@ Drawing inspirations from those sources, Hazlett populated Bushforb's story with
 [^Date-HNN-4]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Jedi Refuse to Hand Over Baby Ludi](https://web.archive.org/web/20130728114125/http://www.holonetnews.com/46/jediwatch/1337_1.html) — [[HoloNet News Vol. 531 46|*HoloNet News Vol. 531* #46]]  ([original site](http://www.holonetnews.com/46/jediwatch/1337_1.html) is defunct) takes place on the date 13:3:7, which corresponds to [[22 BBY - Legends|22 BBY]] according to the reasoning here.
 [^Date-DB-5]: The case described in ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Bushforb, Slyther](https://web.archive.org/web/20100731032728/http://starwars.com/databank/character/slytherbushforb/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/slytherbushforb/index.html) is defunct) is concurrent to [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], the events of which *[[The New Essential Chronology]]* dates to [[22 BBY - Legends|22 BBY]].
 [^AotC-6]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^blog-7]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Scenes - Slyther Bushforb](https://web.archive.org/web/20120510054648/https://blogs.starwars.com/jSarek/6) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jSarek/6) is defunct)
+[^blog-7]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Scenes - Slyther Bushforb](https://web.archive.org/web/20120510054648/https://blogs.starwars.com/jsarek/6) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/6) is defunct)
 [^dbdd-8]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Dex's Diner](https://web.archive.org/web/20100327211231/http://starwars.com/databank/location/dexsdiner/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/dexsdiner/index.html) is defunct)
 
 In other languages

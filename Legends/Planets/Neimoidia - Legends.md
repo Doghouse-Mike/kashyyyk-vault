@@ -5,8 +5,8 @@ aliases:
   - "Neimodia"
   - "Pure Neimoidia"
 source: "https://starwars.fandom.com/wiki/Neimoidia/Legends"
-revision: 15781742
-archived: 2026-12-02
+revision: 15893807
+archived: 2026-12-21
 categories:
   - "[[Category - Agriworlds]]"
   - "[[Category - Confederacy of Independent Systems planets]]"
@@ -237,6 +237,6 @@ In other languages
 - [svenska](https://starwars.fandom.com/sv/wiki/Neimoidia)
 
 - Related categories:
-- Creatures of Neimoidia
-- Neimoidia locations
-- Plants of Neimoidia
+- [[Category - Creatures of Neimoidia|Creatures of Neimoidia]]
+- [[Category - Neimoidia locations|Neimoidia locations]]
+- [[Category - Plants of Neimoidia|Plants of Neimoidia]]

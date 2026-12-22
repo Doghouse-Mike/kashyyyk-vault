@@ -1,8 +1,8 @@
 ---
 title: "Yarille"
 source: "https://starwars.fandom.com/wiki/Yarille"
-revision: 15096995
-archived: 2026-12-02
+revision: 15894191
+archived: 2026-12-21
 categories:
   - "[[Category - Fath sector locations]]"
   - "[[Category - Galactic Republic planets]]"

@@ -3,8 +3,8 @@ title: "Eternal Alliance"
 aliases:
   - "Alliance Against Zakuul"
 source: "https://starwars.fandom.com/wiki/Eternal_Alliance"
-revision: 15799867
-archived: 2026-12-02
+revision: 15898811
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Resistance groups]]"
@@ -383,7 +383,7 @@ Iokath ended Alliance's brief partnership with Sith Empress Acina.
 
 The Commander and Theron moved to prevent the superweapon's activation by Empress Acina, but failed to stop her before she was killed, and the legendary [[Six Gods]] were awakened. With the control over the Eternal Fleet restored, Theron stayed behind to delay the superweapon activation, while the Commander went inside superweapon command point, assuming an Iokathi throne and witnessing [[Tyth]], the first of Six Gods.[^Showdown-28] The Throne was sabotaged, and the Commander ordered the Eternal Fleet to fire on the droid, knocking it out of commission.[^Machines-29]
 
-### Crisis on Umbara
+#### Crisis on Umbara
 
 ![Theron Shan betrays the Eternal Alliance on Umbara.|250](https://static.wikia.nocookie.net/starwars/images/4/44/Theron_Shan_in_Crisis_on_Umbara.jpg/revision/latest/scale-to-width-down/800)
 
@@ -394,7 +394,7 @@ Theron Shan betrays the Eternal Alliance on Umbara.
 
 Lana found a trail of the traitor that led to the shadow-world of [[Umbara - Legends|Umbara]], where a transmission with the same encryption as the one from Iokath was detected from a [[Hovertrain - Legends|hovertrain]] with a large stockpile of [[Adegan crystal - Legends|Adegan crystals]]. Beniko, Shan and the Commander [[Crisis on Umbara|travelled]] there and boarded the speeding train to intercept and stop the traitor, who was supposedly in the control cabin of the locomotive. When they reached the empty cockpit of the train, Theron revealed himself as the traitor and explained his motives by saying that the Alliance would be no different than the Eternal Empire. Before escaping on a [[Speeder - Legends|speeder]], Theron locked the Commander and Lana inside the cabin and sabotaged the train's tracks, which caused the train to crash into the mountainside. Bailing before the impact and surviving the crash, the Commander and Lana went after Theron on foot and caught up with him, but were unable to stop his shuttle from leaving Umbara. Returning to Odessen empty-handed, the Commander was informed by Lana that she had her agents looking for Theron and assessing how much damage he inflicted from the inside. Beniko was ordered to use every resource at the Alliance's disposal to locate Theron.[^Crisis-30]
 
-### A Traitor Among the Chiss
+#### A Traitor Among the Chiss
 
 ![Theron Shan escapes Copero with the holomap coordinates.|250](https://static.wikia.nocookie.net/starwars/images/b/b7/Theron_Shan_escapes_Copero.jpg/revision/latest/scale-to-width-down/800)
 
@@ -429,6 +429,54 @@ Zildrog took the *Gravestone* into Odessen's orbit and repeatedly fired the omni
 Lana Beniko asks the Commander which faction to support in the coming war.
 
 The Eternal Alliance prospered on Odessen until stories of the [[Quesh riots]] and [[Wild Space skirmishes]] arrived. The signals of a [[Third Galactic War|renewed conflict]] between the Sith Empire and Republic prompted Lana Beniko to ask the Commander to join forces with one of the major factions.[^Inflection-Point-Alpha-33] The Commander chose to support the Republic and traveled to Nar Shaddaa to meet [[Jonas Balkar]] and arrange an alliance.[^Inflection-Point-NS-34] Soon after, the Commander was contacted by the Republic Military's General [[Ardinondu Dipolus Daeruun]] who requested their aid on [[Ossus - Legends|Ossus]]. General Daeruun had discovered that a hidden [[Jedi Colony|Jedi settlement]] led by Jedi Master [[Gnost-Dural]] was being threatened by Imperial discovery and couldn't assemble the needed forces in time to prevent the colony's destruction. The Commander traveled alone to Ossus to support the evacuation, pending the Imperial [[Invasion of Ossus|invasion]] of the planet.[^Inflection-Point-35] They fought alongside the Jedi and Republic forces, eventually participating in the assault on the [[Great Jedi Library - Legends|Great Jedi Library]]. During the conflict, [[Darth Malgus]], believed to have been dead, revealed himself during the invasion and attempted to raze the colony, though the Republic was able to send reinforcements to stop his assault in time.[^Jedi-Under-Siege-36]
+
+#### Objective Meridian
+
+Following the defense of Ossus, the Eternal Alliance committed its forces to assisting the Galactic Republic in the escalating war against the Sith Empire. After aiding the Republic in a space engagement, the Alliance's leadership was summoned to the Republic fleet, where they learned of the Empire's plan to destroy the vital Meridian Complex shipyards on Corellia. To disrupt the Imperial offensive, the Alliance conducted operations across Onderon and Mek-Sha, during which the Commander survived an ambush by a masked Force-user. When the Empire launched its main assault, the Alliance spearheaded the defense on Corellia, leading the charge at the Meridian Complex and helping secure a Republic victory before withdrawing as the battle concluded.[^Onslaught-37]
+
+#### Tenebrae's plague
+
+In the aftermath of the Battle of the Meridian Complex, Supreme Chancellor Galena Rans invited the Alliance to join Task Force Nova, a joint military-civilian initiative dedicated to rebuilding the Jedi Order, while offering full integration into the Galactic Republic with Odessen granted member-world status and senatorial representation. After deliberation, the Alliance accepted the offer, formally aligning itself with the Republic while retaining its operational structure on Odessen. Shortly thereafter, the Alliance was approached by Lord Scourge and Jedi Knight Kira Carsen, who revealed that Scourge had staged the ambush on Mek-Sha to ensure the Commander was free of the former Sith Emperor Tenebrae's lingering influence. Returning to Odessen, Scourge and Carsen disclosed that while destroying Tenebrae's original body on Zakuul, they had inadvertently unleashed a Sith plague that infected Satele Shan and her followers, merging them into a dangerous hivemind aboard a transport adrift in the Outer Rim. In response, Scourge and Carsen pledged their loyalty to the Alliance, preparing Odessen's leadership for the vessel's eventual return to civilized space.[^Onslaught-37]
+
+#### Uncovering secrets
+
+Around 3625 BBY, as the Sith Empire invaded the ocean world of Manaan to seize its kolto reserves, the Alliance turned its attention to the rogue Sith Lord Darth Malgus, who had broken free of Imperial control and traveled to the Temple of Nul on Elom. Dispatching the Commander, Lana Beniko, and Jedi Master Tau Idair to investigate, the Alliance intervened in the aftermath of a clash between Malgus and a Jedi team led by Master Denolm Orr. Alliance forces successfully subdued Malgus and transferred him into high-security custody aboard Carrick Station, though Orr's Padawan, Sa'har Kateen, escaped the ruined temple with Darth Nul's holocron.[^Ruins-of-Nul-38]
+
+#### Showdown on Ruhnuk
+
+Some time later, Mandalore the Avenger contacted the Alliance regarding intelligence on Heta Kol, leader of the Hidden Chain splinter faction, who had established operations on the Wild Space world of Ruhnuk. With Jekiah Ordo and the Mandalorian fleet placed on standby, the Alliance joined Shae Vizla on Ruhnuk to dismantle the Hidden Chain's communications relay station, which allowed them to bypass the planet's atmospheric interference. During the operation, Alliance forces confronted Sa'har Kateen at the Ruhnuk Communications Tower, though Shae opened fire before the Commander could reason with her, allowing Sa'har to flee. Advancing to Heta Kol's compound, the Alliance strike team was ambushed and incapacitated by sonic disruptors while Shae engaged Heta in single combat. Breaking free of the trap, the Commander destroyed a hidden sonic weapon used by Dar'manda leader Bask Sunn to paralyze Shae, enabling Mandalore to defeat Heta in front of her followers. When rival fleets arrived in orbit and sparked a larger battle, the Hidden Chain retreated, and Jekiah ordered the Alliance and Mandalorian fleets to hold their fire while evacuating the wounded Shae from the field.[^Ruhnuk-39]
+
+#### Malgus's plans
+
+Following the victory on Ruhnuk, Alliance leadership interrogated Darth Malgus aboard Carrick Station regarding Darth Nul. Malgus claimed to know all of Nul's secrets, dismissed Heta Kol's war as beneath his designs, and taunted Shae Vizla over her failure to kill her rival before remarking that only the Alliance Commander could truly understand his vision. Shortly afterward, the Alliance's Force-sensitive advisor Sana-Rae summoned the Commander to Voss after receiving a troubling prophecy from the Three. Joined by Arcann, Sana-Rae revealed the history of Darth Nul—a former Jedi outcast who possessed the ability to mentally bond with Force-sensitives and awaken latent potential in those unaware of their gifts, before her followers were corrupted by the Sith Emperor. While the revelation shed light on Nul's power, it left the Alliance questioning how Malgus intended to use her legacy.[^Old-Wounds-1-40]
+
+#### Hidden Chain raids
+
+Around 3624 BBY, the Alliance became drawn into a wave of Hidden Chain raids across the galaxy after the Commander and Rass Ordo defended Port Nowhere from an attack led by Cantis Bralor. Receiving intelligence from Jekiah Ordo of an impending strike on Ord Mantell, the Alliance deployed to the world, rescuing Ord Mantellian Captain Jendan Blyes from Black Sun smugglers and investigating disappearances at Kessan's Landing alongside Jedi Knight Arn Peralun. Infiltrating a geothermal station with local resident Petra Nihrum, Alliance forces prevented a catastrophic meltdown after the Hidden Chain stole vital cooling rods. Learning from Rass that Shae Vizla had vanished, the Alliance tracked the raiders to Fort Ronnig, rescuing abducted hostages—including Petra's sister, Mina—though the stolen cooling rods escaped off-world. During the raid, Sa'har Kateen intervened to save Petra from Clan Varad leader Tyrus Brokenblade and formed a temporary pact with the Alliance, revealing that the Hidden Chain was constructing a machine based on blueprints from Darth Nul's holocron.[^The-Heat-is-On-41]
+
+#### Rebellion on Hutta
+
+Acting on Sa'har Kateen's intelligence, the Alliance moved to intercept Heta Kol's machine before it could be completed. Following Sa'har's coordinates from Mek-Sha to the Minboosa District on Hutta, the Alliance joined forces with her to acquire a specialized shuttle needed to infiltrate the Hidden Chain flagship. With the district locked down amid a local slave uprising, the Alliance allied with rebel leaders Virta, Adi Vonapa, and Rakit, freeing captives at the shipping port and fighting through Hutt forces inside the tibanna gas refinery. After defeating local crime lord Vobbara Yusinduu, the Alliance and Sa'har seized the Hidden Chain shuttle and departed Hutta.[^What-Bothers-Minboosa-42]
+
+#### Recovering the holocron
+
+Using the stolen shuttle, the Alliance and Sa'har infiltrated the Hidden Chain flagship, disabling its communications and liberating prisoners from the detention block before pushing into the reactor room where the completed Holocron Machine was housed. There, they were ambushed by Sa'har's brother, Ri'kan, whose relentless attack damaged the reactors and accidentally activated the machine, collapsing the chamber floor. Amid the chaos, Sa'har passed Darth Nul's holocron to the Commander before sacrificing her own escape—sealing the doors with the Force to hold off her brother while urging the Commander to flee. Forced back by collapsing debris, the Alliance successfully extracted the holocron from the flagship. Simultaneously, however, Shae Vizla and her mercenaries raided Carrick Station and broke Darth Malgus out of Alliance custody, forming a desperate alliance with the rogue Sith Lord out of fear that Heta Kol's war would provoke total annihilation from the Republic and Empire.[^Sundering1-43]
+
+#### Rising tensions
+
+As Malgus and Shae Vizla began striking Hidden Chain bases across worlds such as Tatooine, Alliance leadership convened on Odessen with Jekiah and Rass Ordo to coordinate a response. While tracking leads on Hoth and Tatooine, Lana Beniko reported that Alliance teams had breached the inner sanctum of Nul's temple on Elom and located the wreckage of the Sith Emperor's fortress on Ilum before losing contact in a severe snowstorm. Investigating the ruins on Ilum, the Alliance uncovered recordings left by Malgus and entered a mind prison housing Darth Nul's consciousness, learning why the Emperor had destroyed her and what Malgus hoped to achieve. Returning to Odessen, the Alliance received an encrypted transmission from Darth Jadus—the long-missing former head of Imperial Intelligence—just as Supreme Chancellor Galena Rans, Admiral Barus Rava, and Jedi Master Sal-Deron arrived unannounced with a heavy trooper escort.[^Dark-Heart-of-the-Fortress-1-44]
+
+Blaming the Alliance for Shae Vizla's actions and escalating Hidden Chain attacks, the Republic delegation demanded custody of Darth Nul's holocron and accused the Commander of tampering with the relic. Placing the Commander under confinement on Odessen, the Republic leaders confiscated the holocron. Refusing to let Jadus's threat go unchecked, Lana Beniko, Theron Shan, and T7-O1 orchestrated a covert breakout through Odessen's maintenance tunnels, allowing the Commander and Tau Idair to disguise themselves in Republic armor, recover the holocron, and steal a shuttle to follow Jadus's coordinates.[^Dark-Heart-of-the-Fortress-1-44]
+
+#### The Enigma and betrayal
+
+Following the decrypted coordinates to the massive research vessel Enigma hidden in Wild Space, the Alliance strike team was brought before Darth Jadus. Jadus claimed that Heta Kol was nearing completion of a larger version of Nul's machine intended to awaken the Force in billions across the galaxy, and that he sought to use the device to impose order rather than allow Malgus to spread chaos. After using the Commander to unlock Darth Nul's personality matrix within the holocron—which pinpointed Khar Shian as the machine's location—Jadus arrived with Darth Rivix and declared the Alliance's usefulness at an end. At that moment, Tau Idair betrayed the Alliance, trapping the Commander behind a forcefield after striking a deal with Jadus to rescue Sa'har Kateen. Breaking free, the Commander fought through Jadus's forces and damaged his shuttle, though Jadus escaped to Khar Shian with the holocron while Arn Peralun arrived to extract the Commander from the Enigma.[^The-Master-s-Enigma-45]
+
+#### Stopping the Hidden Chain
+
+Returning to Odessen, the Alliance faced immediate confrontation from Chancellor Rans, Admiral Rava, and Master Sal-Deron, who threatened to arrest the Commander for insubordination and the loss of the holocron. The standoff was interrupted by the arrival of the Mandalorian Trat'ade fleet under Jekiah and Rass Ordo, who had mobilized at Lana Beniko's request and issued an ultimatum forcing the Republic to cooperate against their common enemies. During the ensuing war briefing, the Alliance, Republic, and Mandalorians formulated a joint assault on Naga Sadow's fortress on Khar Shian, with General Daeruun's fleet providing orbital cover, the Mandalorians leading a ground diversion, and an Alliance strike team infiltrating the fortress to destroy Nul's machine.
+
+Launching the assault on Khar Shian, the allied fleets engaged the Hidden Chain in orbit while the Commander, Lana Beniko, and Theron Shan slipped onto the moon aboard a stolen shuttle. While Daeruun and Arn Peralun neutralized enemy defenses from the Gatalentan Dawn—and the Republic cruiser Endurance suffered heavy damage from a Hidden Chain ion cannon—the Alliance infiltration team encountered the fleeing Kateen siblings on the surface and fought their way to the fortress's shield controls, bringing down the energy barrier so Mandalorian reinforcements could land. Inside the fortress, the Alliance witnessed the climactic duel between Shae Vizla and Heta Kol, which ended with Heta's death and Shae's mortal wounding. Pushing deeper into the inner sanctum, the Alliance confronted Darth Malgus at the heart of Nul's machine, only to be pulled into a nightmare illusion projected by Jadus's Sith Meditation Sphere. After breaking free from the trap and discovering that Jadus had fled the moon, the Alliance could only watch as Malgus activated the machine and broadcast a galaxy-wide Force call to every Force-sensitive being before the fortress collapsed under Republic orbital bombardment.[^Legacy-Reborn-46]
 
 ## Military
 
@@ -474,6 +522,7 @@ In *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onsl
    [[Trading Scars|"Trading Scars"]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/news-article/20170817)) ([backup link](https://web.archive.org/web/20191002084432/https://www.swtor.com/info/news/news-article/20170817)) (Mentioned only)
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 
@@ -558,7 +607,16 @@ In *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onsl
 [^Inflection-Point-NS-34]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* — Republic Mission: "Inflection Point" on Nar Shaddaa
 [^Inflection-Point-35]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* — Republic Mission: "Inflection Point" on Odessen
 [^Jedi-Under-Siege-36]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* — Jedi Under Siege
-[^Onslaught-37]: *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* |
+[^Onslaught-37]: *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
+[^Ruins-of-Nul-38]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Flashpoint: "Ruins of Nul"
+[^Ruhnuk-39]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Showdown on Ruhnuk" on Ruhnuk
+[^Old-Wounds-1-40]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Old Wounds" on Carrick Station
+[^The-Heat-is-On-41]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "The Heat is On" on Ord Mantell
+[^What-Bothers-Minboosa-42]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "What Bothers Minboosa" on Minboosa District
+[^Sundering1-43]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Sundering" on Hidden Chain Ship
+[^Dark-Heart-of-the-Fortress-1-44]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Dark Heart of the Fortress" on Odessen
+[^The-Master-s-Enigma-45]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "The Master's Enigma" on The [[Enigma (research vessel)|*Enigma*]]
+[^Legacy-Reborn-46]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Legacy Reborn" on [[Khar Shian]] |
 | --- |
 
 In other languages
@@ -569,4 +627,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Ebedi_%C4%B0ttifak)
 
 - Related categories:
-- Eternal Alliance
+- [[Category - Eternal Alliance|Eternal Alliance]]

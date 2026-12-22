@@ -1,15 +1,27 @@
 ---
 title: "Category:Law enforcement ranks"
+aliases:
+  - "Category:Law enforcement ranks"
+source: "https://starwars.fandom.com/wiki/Category:Law_enforcement_ranks"
+revision: 13337156
+archived: 2026-12-22
+categories:
+  - "[[Category - Law enforcement]]"
+  - "[[Category - Titles by type]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for law enforcement ranks.
 
-# Law enforcement ranks
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%97%E1%83%90%E1%83%9A%E1%83%93%E1%83%90%E1%83%9B%E1%83%AA%E1%83%90%E1%83%95%E1%83%98_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%9D%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%90%E1%83%9C%E1%83%92%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kanun_h%C3%BCkm%C3%BC_r%C3%BCtbeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (99)
+## Pages in this category (100)
 
 - [[Agent]]
 - [[Agent - Legends|Agent/Legends]]
@@ -20,6 +32,7 @@ tags:
 - [[Bureau chief (2)|Bureau chief]]
 - [[Captain of the Guard - Legends|Captain of the Guard/Legends]]
 - [[Captain - Legends|Captain/Legends]]
+- [[Category - Sullustan Constable Brigade ranks|Category:Sullustan Constable Brigade ranks]]
 - [[Centurion (Coruscant police)]]
 - [[Chief Constable]]
 - [[Chief Magistrate (Pembric Security Legion)]]

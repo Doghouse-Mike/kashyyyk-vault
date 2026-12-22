@@ -1,11 +1,18 @@
 ---
 title: "Category:Starships of the Thaereian military"
+aliases:
+  - "Category:Starships of the Thaereian military"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Thaereian_military"
+revision: 14107536
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Thaere]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starships of the Thaereian military
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

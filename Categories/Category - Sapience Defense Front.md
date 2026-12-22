@@ -1,11 +1,16 @@
 ---
 title: "Category:Sapience Defense Front"
+aliases:
+  - "Category:Sapience Defense Front"
+source: "https://starwars.fandom.com/wiki/Category:Sapience_Defense_Front"
+revision: 3551432
+archived: 2026-12-22
+categories:
+  - "[[Category - Freedom fighters]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sapience Defense Front
+All things associated with the [[Sapience Defense Front]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

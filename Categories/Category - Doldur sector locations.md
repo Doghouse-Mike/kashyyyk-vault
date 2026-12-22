@@ -1,15 +1,22 @@
 ---
 title: "Category:Doldur sector locations"
+aliases:
+  - "Category:Doldur sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Doldur_sector_locations"
+revision: 14902791
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Doldur sector locations
+Locations in the [[Doldur sector - Legends|Doldur sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (50)
+## Pages in this category (53)
 
 - [[Andulia system]]
 - [[Andulia system - Legends|Andulia system/Legends]]
@@ -18,6 +25,9 @@ tags:
 - [[Boranall system - Legends|Boranall system/Legends]]
 - [[Brackna]]
 - [[Brackna system]]
+- [[Category - Druckenwell locations|Category:Druckenwell locations]]
+- [[Category - Eroudac locations|Category:Eroudac locations]]
+- [[Category - Falleen locations|Category:Falleen locations]]
 - [[Cavamina Minor]]
 - [[Cavamina system]]
 - [[Cavamina system - Legends|Cavamina system/Legends]]

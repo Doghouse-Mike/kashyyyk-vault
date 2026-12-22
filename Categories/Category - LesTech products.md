@@ -1,11 +1,16 @@
 ---
 title: "Category:LesTech products"
+aliases:
+  - "Category:LesTech products"
+source: "https://starwars.fandom.com/wiki/Category:LesTech_products"
+revision: 10236977
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# LesTech products
+This category is for products from [[LesTech]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

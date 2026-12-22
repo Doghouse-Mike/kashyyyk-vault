@@ -1,11 +1,17 @@
 ---
 title: "Category:Horizon Island locations"
+aliases:
+  - "Category:Horizon Island locations"
+source: "https://starwars.fandom.com/wiki/Category:Horizon_Island_locations"
+revision: 9354844
+archived: 2026-12-21
+categories:
+  - "[[Category - Rishi locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Horizon Island locations
+Locations on [[Horizon Island]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

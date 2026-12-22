@@ -1,11 +1,20 @@
 ---
 title: "Category:Kuat-Entralla Drive Yards products"
+aliases:
+  - "Category:Kuat-Entralla Drive Yards products"
+source: "https://starwars.fandom.com/wiki/Category:Kuat-Entralla_Drive_Yards_products"
+revision: 12348382
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Kuat-Entralla Drive Yards]].
 
-# Kuat-Entralla Drive Yards products
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kuat-Entralla_S%C3%BCr%C3%BCc%C3%BC_Tersaneleri_%C3%BCr%C3%BCnleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

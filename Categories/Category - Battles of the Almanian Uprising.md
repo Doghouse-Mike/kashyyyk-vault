@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of the Almanian Uprising"
+aliases:
+  - "Category:Battles of the Almanian Uprising"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Almanian_Uprising"
+revision: 15478292
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by conflict]]"
+  - "[[Category - Battles during the post-Imperial era]]"
+  - "[[Category - Events during the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Almanian Uprising
+This category is for battles of the [[Almanian Uprising]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

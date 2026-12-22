@@ -5,8 +5,8 @@ aliases:
   - "Holo cube"
   - "Holo-cube"
 source: "https://starwars.fandom.com/wiki/Holocube/Legends"
-revision: 15801566
-archived: 2026-12-02
+revision: 15886751
+archived: 2026-12-21
 categories:
   - "[[Category - Data storage mediums]]"
   - "[[Category - Holographic technology]]"
@@ -54,6 +54,9 @@ Souvenir holocubes, displaying images of tourist attractions were often sold to 
 - *[[Classic Campaigns]]*
 - *[[Galladinium's Fantastic Technology]]*
 - *[[Star Wars Encyclopedia]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Chance Cube|Chance Cube: Random Cargo Generator]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[The New Essential Guide to Weapons and Technology]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 

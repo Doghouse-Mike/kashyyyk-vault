@@ -1,8 +1,8 @@
 ---
 title: "Brudi Gayn"
 source: "https://starwars.fandom.com/wiki/Brudi_Gayn"
-revision: 15062924
-archived: 2026-12-02
+revision: 15906007
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -25,7 +25,7 @@ tags:
 
 ## Biography
 
-In [[19 BBY - Legends|19 BBY]], Gayn was hired by [[Cash Garrulan]] to pilot a [[CloakShape fighter - Legends|CloakShape Fighter]], transporting [[Roan Shryne]] and [[Olee Starstone]] from [[Murkhana - Legends|Murkhana]] to the *[[Drunk Dancer]]*.
+In [[19 BBY - Legends|19 BBY]], Gayn was hired by [[Cash Garrulan]] to pilot a [[CloakShape fighter - Legends|CloakShape Fighter]], transporting [[Roan Shryne - Legends|Roan Shryne]] and [[Olee Starstone]] from [[Murkhana - Legends|Murkhana]] to the *[[Drunk Dancer]]*.
 
 ## Appearances
 

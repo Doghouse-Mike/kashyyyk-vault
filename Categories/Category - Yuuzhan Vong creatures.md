@@ -1,15 +1,26 @@
 ---
 title: "Category:Yuuzhan Vong creatures"
+aliases:
+  - "Category:Yuuzhan Vong creatures"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_creatures"
+revision: 14794214
+archived: 2026-12-22
+categories:
+  - "[[Category - Creatures]]"
+  - "[[Category - Yuuzhan Vong technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for creatures used by the [[Yuuzhan Vong]].
 
-# Yuuzhan Vong creatures
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yuuzhan_Vong_yarat%C4%B1klar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (110)
+## Pages in this category (111)
 
 - [[Barbfly]]
 - [[Bissop]]
@@ -18,6 +29,7 @@ tags:
 - [[Bo'tous]]
 - [[Bunish]]
 - [[Capture beast]]
+- [[Category - Yuuzhan Vong weapons|Category:Yuuzhan Vong weapons]]
 - [[Cavern beast]]
 - [[Chuk'a]]
 - [[Clip beetle - Legends|Clip beetle/Legends]]

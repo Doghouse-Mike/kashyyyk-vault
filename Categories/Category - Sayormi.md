@@ -1,11 +1,17 @@
 ---
 title: "Category:Sayormi"
+aliases:
+  - "Category:Sayormi"
+source: "https://starwars.fandom.com/wiki/Category:Sayormi"
+revision: 7706131
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sayormi
+This category is for [[Sayormi]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

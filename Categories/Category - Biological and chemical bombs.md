@@ -1,11 +1,17 @@
 ---
 title: "Category:Biological and chemical bombs"
+aliases:
+  - "Category:Biological and chemical bombs"
+source: "https://starwars.fandom.com/wiki/Category:Biological_and_chemical_bombs"
+revision: 4705991
+archived: 2026-12-21
+categories:
+  - "[[Category - Biological weaponry]]"
+  - "[[Category - Bombs]]"
+  - "[[Category - Chemical weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Biological and chemical bombs
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

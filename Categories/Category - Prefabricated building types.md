@@ -1,11 +1,16 @@
 ---
 title: "Category:Prefabricated building types"
+aliases:
+  - "Category:Prefabricated building types"
+source: "https://starwars.fandom.com/wiki/Category:Prefabricated_building_types"
+revision: 15657917
+archived: 2026-12-22
+categories:
+  - "[[Category - Building types]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Prefabricated building types
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

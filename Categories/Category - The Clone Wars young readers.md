@@ -1,16 +1,31 @@
 ---
 title: "Category:The Clone Wars young readers"
+aliases:
+  - "Category:The Clone Wars young readers"
+source: "https://starwars.fandom.com/wiki/Category:The_Clone_Wars_young_readers"
+revision: 13133739
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends Young Readers]]"
+  - "[[Category - Star Wars - The Clone Wars]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Young reader books based on *The Clone Wars*.
 
-# The Clone Wars young readers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98_(%E1%83%A1%E1%83%90%E1%83%A7%E1%83%9B%E1%83%90%E1%83%AC%E1%83%95%E1%83%98%E1%83%9A%E1%83%9D_%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%29)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Klon_Sava%C5%9Flar%C4%B1_gen%C3%A7_okuyucular%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (52)
+## Pages in this category (55)
 
+- [[Category - The Clone Wars Legends coloring and activity books|Category:The Clone Wars Legends coloring and activity books]]
+- [[Category - The Clone Wars - Decide Your Destiny|Category:The Clone Wars: Decide Your Destiny]]
+- [[Category - The Clone Wars - Secret Missions|Category:The Clone Wars: Secret Missions]]
 - [[Star Wars - The Clone Wars (junior novelization)|Star Wars: The Clone Wars (junior novelization)]]
 - [[Star Wars - The Clone Wars Official Movie Storybook|Star Wars: The Clone Wars Official Movie Storybook]]
 - [[Star Wars - The Clone Wars - Heroes and Villains Flip Book|Star Wars: The Clone Wars: Heroes and Villains Flip Book]]

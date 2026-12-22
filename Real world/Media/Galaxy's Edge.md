@@ -1,8 +1,8 @@
 ---
 title: "Galaxy's Edge"
 source: "https://starwars.fandom.com/wiki/Galaxy's_Edge"
-revision: 15727852
-archived: 2026-12-02
+revision: 15897811
+archived: 2026-12-21
 categories:
   - "[[Category - 1996 articles and stories]]"
   - "[[Category - Legends media]]"

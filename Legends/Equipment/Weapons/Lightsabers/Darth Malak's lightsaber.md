@@ -1,8 +1,8 @@
 ---
 title: "Darth Malak's lightsaber"
 source: "https://starwars.fandom.com/wiki/Darth_Malak's_lightsaber"
-revision: 14979757
-archived: 2026-12-02
+revision: 15894097
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Red lightsabers]]"
@@ -43,6 +43,7 @@ tags:
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]*
 
 ## Sources

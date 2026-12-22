@@ -1,8 +1,8 @@
 ---
 title: "Maris Gen"
 source: "https://starwars.fandom.com/wiki/Maris_Gen"
-revision: 13940094
-archived: 2026-12-02
+revision: 15906120
+archived: 2026-12-21
 categories:
   - "[[Category - Bartenders]]"
   - "[[Category - Business owners and executives]]"
@@ -19,14 +19,15 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Rodian - Legends\|Rodian]] |
-> | Gender | [[Gender - Legends\|Male]] |
+> | Species | [[Rodian - Legends\|Rodian]][^LFCG-1] |
+> | Gender | [[Gender - Legends\|Male]][^LFCG-1] |
+> | Pronouns | He/him[^LFCG-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Underground\|The Underground]] |
+> | Affiliation(s) | [[The Underground]][^LFCG-1] |
 
-**Maris Gen** was the owner of "The [[Underground]]", a [[Cantina - Legends|cantina]] on [[Tilnes]]. He was a [[Rodian - Legends|Rodian]] who liked living in the tunnels. He was highly allergic to sunlight, which caused his skin to flake off if exposed to it for more than a minute. He had light and dark patches all over his exposed flesh which testified to that.
+**Maris Gen** was the owner of "[[The Underground]]", a [[Cantina - Legends|cantina]] on [[Tilnes]]. He was a [[Rodian - Legends|Rodian]] who liked living in the tunnels. He was highly allergic to sunlight, which caused his skin to flake off if exposed to it for more than a minute. He had light and dark patches all over his exposed flesh which testified to that.[^LFCG-1]
 
-Maris paid a lot of attention to the conversations going on in his cantina. He missed little, and when interesting discussions were going on, glasses found themselves quickly refilled.
+Maris paid a lot of attention to the conversations going on in his cantina. He missed little, and when interesting discussions were going on, glasses found themselves quickly refilled.[^LFCG-1]
 
 ## Appearances
 
@@ -35,3 +36,7 @@ Maris paid a lot of attention to the conversations going on in his cantina. He m
 ## Sources
 
 - *[[Living Force Campaign Guide]]* (First mentioned)
+
+## Notes and references
+
+[^LFCG-1]: *[[Living Force Campaign Guide]]*

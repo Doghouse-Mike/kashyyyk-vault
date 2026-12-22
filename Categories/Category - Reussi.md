@@ -1,11 +1,17 @@
 ---
 title: "Category:Reussi"
+aliases:
+  - "Category:Reussi"
+source: "https://starwars.fandom.com/wiki/Category:Reussi"
+revision: 7682531
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Reussi
+This category is for [[Reussi]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

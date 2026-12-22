@@ -1,11 +1,20 @@
 ---
 title: "Category:The LucasArts Archives"
+aliases:
+  - "Category:The LucasArts Archives"
+source: "https://starwars.fandom.com/wiki/Category:The_LucasArts_Archives"
+revision: 13048055
+archived: 2026-12-22
+categories:
+  - "[[Category - Video game compilations]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# The LucasArts Archives
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:The_LucasArts_Archives)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

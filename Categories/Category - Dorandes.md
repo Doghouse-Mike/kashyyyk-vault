@@ -1,11 +1,17 @@
 ---
 title: "Category:Dorandes"
+aliases:
+  - "Category:Dorandes"
+source: "https://starwars.fandom.com/wiki/Category:Dorandes"
+revision: 7698607
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dorandes
+This category is for [[Dorande (species)|Dorande]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

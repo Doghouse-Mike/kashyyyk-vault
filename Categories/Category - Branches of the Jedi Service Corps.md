@@ -1,11 +1,17 @@
 ---
 title: "Category:Branches of the Jedi Service Corps"
+aliases:
+  - "Category:Branches of the Jedi Service Corps"
+source: "https://starwars.fandom.com/wiki/Category:Branches_of_the_Jedi_Service_Corps"
+revision: 13633651
+archived: 2026-12-21
+categories:
+  - "[[Category - Jedi Order organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Branches of the Jedi Service Corps
+This category is for the **branches** of the [[Jedi Service Corps - Legends|Jedi Service Corps]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

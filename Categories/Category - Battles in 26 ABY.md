@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in 26 ABY"
+aliases:
+  - "Category:Battles in 26 ABY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_26_ABY"
+revision: 13918246
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 26 ABY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in 26 ABY
+Battles in 26 ABY.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

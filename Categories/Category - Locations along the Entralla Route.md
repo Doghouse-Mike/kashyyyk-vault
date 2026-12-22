@@ -1,15 +1,21 @@
 ---
 title: "Category:Locations along the Entralla Route"
+aliases:
+  - "Category:Locations along the Entralla Route"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Entralla_Route"
+revision: 14987050
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Entralla Route
+This category is for locations on the [[Entralla Route]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (54)
+## Pages in this category (58)
 
 - [[Aleen system]]
 - [[Aleen system - Legends|Aleen system/Legends]]
@@ -24,6 +30,10 @@ tags:
 - [[Capza]]
 - [[Capza system - Legends|Capza system/Legends]]
 - [[Carlac system]]
+- [[Category - Bright Jewel system locations|Category:Bright Jewel system locations]]
+- [[Category - Carlac system locations|Category:Carlac system locations]]
+- [[Category - Muunilinst system locations|Category:Muunilinst system locations]]
+- [[Category - Yout system locations|Category:Yout system locations]]
 - [[Domgrin]]
 - [[Domgrin system - Legends|Domgrin system/Legends]]
 - [[Endoraan]]

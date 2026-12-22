@@ -1,15 +1,26 @@
 ---
 title: "Category:Currency"
+aliases:
+  - "Category:Currency"
+source: "https://starwars.fandom.com/wiki/Category:Currency"
+revision: 11961224
+archived: 2026-12-21
+categories:
+  - "[[Category - Economic systems]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Various currency used throughout [[The galaxy - Legends|the galaxy]].
 
-# Currency
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Divisas)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Monnaies)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A2%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (105)
+## Pages in this category (106)
 
 - [[Alliance Credit]]
 - [[Aurei]]
@@ -23,6 +34,7 @@ tags:
 - [[Bearer card]]
 - [[Beskar]]
 - [[Calamari Flan]]
+- [[Category - Coins|Category:Coins]]
 - [[Chromium]]
 - [[CIS credit]]
 - [[Coin]]

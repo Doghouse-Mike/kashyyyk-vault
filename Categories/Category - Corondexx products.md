@@ -1,11 +1,16 @@
 ---
 title: "Category:Corondexx products"
+aliases:
+  - "Category:Corondexx products"
+source: "https://starwars.fandom.com/wiki/Category:Corondexx_products"
+revision: 12804546
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corondexx products
+This category is for products from [[Corondexx - Legends|Corondexx]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Colla IV/Legends"
 aliases:
   - "Colla IV/Legends"
 source: "https://starwars.fandom.com/wiki/Colla_IV/Legends"
-revision: 15761132
-archived: 2026-12-02
+revision: 15905914
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Fortress worlds]]"
@@ -32,7 +32,7 @@ points_of_interest:
   - "[[Unidentified Colla IV factory]]"
 fauna:
   - "[[Hueche - Legends]]"
-  - "[[Pisto]]"
+  - "[[Pisto - Legends]]"
   - "[[Toothspike raptor - Legends]]"
 native_species:
   - "Colicoids"
@@ -66,7 +66,7 @@ tags:
 > | **Physical information** | |
 > | Terrain | Tropics |
 > | Points of interest | A [[Unidentified Colla IV factory\|factory]] |
-> | Fauna | • [[Hueche - Legends\|Hueche]]<br>• [[Pisto]]<br>• [[Toothspike raptor - Legends\|Toothspike raptor]] |
+> | Fauna | • [[Hueche - Legends\|Hueche]]<br>• [[Pisto - Legends\|Pisto]]<br>• [[Toothspike raptor - Legends\|Toothspike raptor]] |
 > | **Societal information** | |
 > | Native species | [[Colicoid - Legends\|Colicoids]] |
 > | Primary language(s) | [[Colicoid (language) - Legends\|Colicoid]] |

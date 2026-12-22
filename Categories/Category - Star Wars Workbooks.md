@@ -1,16 +1,23 @@
 ---
 title: "Category:Star Wars Workbooks"
+aliases:
+  - "Category:Star Wars Workbooks"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Workbooks"
+revision: 15772366
+archived: 2026-12-22
+categories:
+  - "[[Category - Educational books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Workbooks
+Books in the [[Star Wars Workbooks]] series.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (18)
+## Pages in this category (19)
 
+- [[Category - Images from Star Wars Workbook - Preschool Shapes, Colors, and Patterns|Category:Images from Star Wars Workbook: Preschool Shapes, Colors, and Patterns]]
 - [[Star Wars Workbook - 1st Grade Math|Star Wars Workbook: 1st Grade Math]]
 - [[Star Wars Workbook - 1st Grade Reading|Star Wars Workbook: 1st Grade Reading]]
 - [[Star Wars Workbook - 1st Grade Writing Skills|Star Wars Workbook: 1st Grade Writing Skills]]

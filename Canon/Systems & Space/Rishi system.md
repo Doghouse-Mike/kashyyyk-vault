@@ -1,8 +1,8 @@
 ---
 title: "Rishi system"
 source: "https://starwars.fandom.com/wiki/Rishi_system"
-revision: 15818360
-archived: 2026-12-03
+revision: 15890445
+archived: 2026-12-21
 categories:
   - "[[Category - Abrion sector locations]]"
   - "[[Category - Canon articles]]"
@@ -65,6 +65,7 @@ The Rishi system first appeared in "[[Rookies (episode)|Rookies]],"[^Rookies-1] 
 
 - *[[Ultimate Star Wars]]*
 - *[[Ultimate Star Wars, New Edition]]*
+- *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 - [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) (Appears as point(s) on [[The galaxy|galactic]] map(s))
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 - *[[Star Wars - Complete Locations, New Edition|Star Wars: Complete Locations, New Edition]]* (Appears as point(s) on [[The galaxy|galactic]] map(s))
@@ -91,4 +92,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Uk%C5%82ad_Rishi)
 
 - Related categories:
-- Rishi system locations
+- [[Category - Rishi system locations|Rishi system locations]]

@@ -3,8 +3,8 @@ title: "Battle of Ossus (Great Sith War)"
 aliases:
   - "Devastation of Ossus"
 source: "https://starwars.fandom.com/wiki/Battle_of_Ossus_(Great_Sith_War)"
-revision: 15795453
-archived: 2026-12-02
+revision: 15888480
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 3996 BBY]]"
   - "[[Category - Battles of Ossus]]"
@@ -110,6 +110,7 @@ Anderson used the Battle of Ossus to bring an end to Ulic Qel-Droma's reign as a
 ## Sources
 
 - *[[Star Wars Encyclopedia]]*
+- [[Dark Empire endnotes|*Dark Empire* endnotes]] (Indirect mention only)
 - *[[The Essential Guide to Planets and Moons]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]] (as Devastation of Ossus)
 - *[[The Dark Side Sourcebook]]*

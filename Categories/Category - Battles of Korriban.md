@@ -1,11 +1,22 @@
 ---
 title: "Category:Battles of Korriban"
+aliases:
+  - "Category:Battles of Korriban"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Korriban"
+revision: 15598239
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Sith Worlds]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles, missions, conflicts, etc. on or around [[Korriban - Legends|Korriban]].
 
-# Battles of Korriban
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Batailles_de_Korriban)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

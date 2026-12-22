@@ -1,11 +1,17 @@
 ---
 title: "Category:Cloud City levels"
+aliases:
+  - "Category:Cloud City levels"
+source: "https://starwars.fandom.com/wiki/Category:Cloud_City_levels"
+revision: 10448411
+archived: 2026-12-21
+categories:
+  - "[[Category - Cloud City locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cloud City levels
+For the various levels of [[Cloud City]] on [[Bespin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

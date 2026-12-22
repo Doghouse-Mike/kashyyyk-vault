@@ -1,8 +1,8 @@
 ---
 title: "Graayson's Company"
 source: "https://starwars.fandom.com/wiki/Graayson's_Company"
-revision: 15532378
-archived: 2026-12-02
+revision: 15893621
+archived: 2026-12-21
 categories:
   - "[[Category - Companies of the Republic Army]]"
   - "[[Category - Legends articles]]"
@@ -36,4 +36,4 @@ Graayson's Company was mentioned in the *[[Knights of the Old Republic Campaign 
 ## Notes and references
 
 [^KOTOR-guide-1]: *[[Knights of the Old Republic Campaign Guide]]*
-[^Miller-Campaign-2]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
+[^Miller-Campaign-2]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))

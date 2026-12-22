@@ -1,15 +1,22 @@
 ---
 title: "Category:Repulsorcraft models"
+aliases:
+  - "Category:Repulsorcraft models"
+source: "https://starwars.fandom.com/wiki/Category:Repulsorcraft_models"
+revision: 14264442
+archived: 2026-12-22
+categories:
+  - "[[Category - Vehicle models and classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Repulsorcraft models
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%9E%E1%83%A3%E1%83%9A%E1%83%A1%E1%83%9D%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (117)
+## Pages in this category (133)
 
 - [['Teklos' Mobile Command Base|"Teklos" Mobile Command Base]]
 - [[22 Patrol Scooter]]
@@ -21,6 +28,22 @@ tags:
 - [[Boss-buggy]]
 - [[Bota hopper]]
 - [[Cargohopper 102]]
+- [[Category - Aquatic repulsorcraft models|Category:Aquatic repulsorcraft models]]
+- [[Category - Atmospheric repulsorcraft models|Category:Atmospheric repulsorcraft models]]
+- [[Category - Hoversled models|Category:Hoversled models]]
+- [[Category - Hovertank models|Category:Hovertank models]]
+- [[Category - Hovertrain models|Category:Hovertrain models]]
+- [[Category - Landspeeder models|Category:Landspeeder models]]
+- [[Category - Para-wing glider models|Category:Para-wing glider models]]
+- [[Category - Podracer models|Category:Podracer models]]
+- [[Category - Repulsorcraft shuttle and bus models|Category:Repulsorcraft shuttle and bus models]]
+- [[Category - Repulsorcraft troop transport classes|Category:Repulsorcraft troop transport classes]]
+- [[Category - Sail barge models|Category:Sail barge models]]
+- [[Category - Skiff models|Category:Skiff models]]
+- [[Category - Skim speeder models|Category:Skim speeder models]]
+- [[Category - Skimmer models|Category:Skimmer models]]
+- [[Category - Speeder models|Category:Speeder models]]
+- [[Category - Wind rider models|Category:Wind rider models]]
 - [[Champion (vehicle)]]
 - [[Chase hopper]]
 - [[Cityspeeder]]

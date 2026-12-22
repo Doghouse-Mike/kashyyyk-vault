@@ -1,11 +1,16 @@
 ---
 title: "Category:Restaurants at Star Wars: Galaxy's Edge"
+aliases:
+  - "Category:Restaurants at Star Wars: Galaxy's Edge"
+source: "https://starwars.fandom.com/wiki/Category:Restaurants_at_Star_Wars:_Galaxy's_Edge"
+revision: 15719349
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations at Star Wars - Galaxy's Edge]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Restaurants at Star Wars: Galaxy's Edge
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

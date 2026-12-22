@@ -1,18 +1,33 @@
 ---
 title: "Category:Politicians"
+aliases:
+  - "Category:Politicians"
+source: "https://starwars.fandom.com/wiki/Category:Politicians"
+revision: 13689330
+archived: 2026-12-22
+categories:
+  - "[[Category - Government figures]]"
+  - "[[Category - Politics]]"
+  - "[[Category - Underpopulated categories]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Politics - Legends|politicians]].
 
-# Politicians
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Politiciens)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%9D%E1%83%9A%E1%83%98%E1%83%A2%E1%83%98%E1%83%99%E1%83%9D%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Siyaset%C3%A7iler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (46)
+## Pages in this category (49)
 
 - [[Alluv Eyam]]
 - [[B'etoni]]
+- [[Category - Legislators and councilors|Category:Legislators and councilors]]
+- [[Category - Supreme Chancellors|Category:Supreme Chancellors]]
 - [[Deel Draav]]
 - [[Derral's friend]]
 - [[Elissiar]]
@@ -37,6 +52,7 @@ tags:
 - [[Najeema Boddee's father]]
 - [[Nermani Ulekt]]
 - [[Organa (viceroy)]]
+- [[Raikhssa]]
 - [[Ronald Rinzler]]
 - [[Ruler Seven]]
 - [[Ruler Six]]

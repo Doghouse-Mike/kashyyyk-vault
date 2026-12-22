@@ -3,8 +3,8 @@ title: "Nank Tun/Legends"
 aliases:
   - "Nank Tun/Legends"
 source: "https://starwars.fandom.com/wiki/Nank_Tun/Legends"
-revision: 15781419
-archived: 2026-12-02
+revision: 15896001
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems bureaucrats]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -56,7 +56,11 @@ Near the end of the Clone Wars, Tun wore a breast plate that doubled as body arm
 
 - *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]* (First mentioned)
 - [[Episode III Set Diary]] - [Separatist Gathering](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030908.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 78|*Star Wars Insider* 78]]
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
+- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
 - *[[Star Wars - Attack of the Clones - The Ultimate Illustrated Guide|Star Wars: Attack of the Clones: The Ultimate Illustrated Guide]]* (First identified as Nank Tun)
 - [[Hiding in Plain Sight - Star Wars Shapeshifters|Hiding in Plain Sight: *Star Wars* Shapeshifters]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170716063832/https://www.starwars.com/news/hiding-in-plain-sight-star-wars-shapeshifters)) ([original link](https://www.starwars.com/news/hiding-in-plain-sight-star-wars-shapeshifters) is obsolete)
 

@@ -1,15 +1,29 @@
 ---
 title: "Category:Mercenary units"
+aliases:
+  - "Category:Mercenary units"
+source: "https://starwars.fandom.com/wiki/Category:Mercenary_units"
+revision: 14221535
+archived: 2026-12-22
+categories:
+  - "[[Category - Mercenaries]]"
+  - "[[Category - Military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Mercenary military units and mercenary groups.
 
-# Mercenary units
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:S%C3%B6ldnergruppen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Unidades_mercenarias)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%A5%E1%83%98%E1%83%A0%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%9D%E1%83%9B%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A5%E1%83%95%E1%83%94%E1%83%93%E1%83%90%E1%83%9C%E1%83%90%E1%83%A7%E1%83%9D%E1%83%A4%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Paral%C4%B1_asker_birimleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (156)
+## Pages in this category (168)
 
 - [[1st Platoon]]
 - [[2nd Regiment]]
@@ -43,6 +57,17 @@ tags:
 - [[Captivator's crew]]
 - [[Caracara Squadron]]
 - [[Caratoo's band]]
+- [[Category - Aphra's crew|Category:Aphra's crew]]
+- [[Category - Azure Cabal|Category:Azure Cabal]]
+- [[Category - Black Curs|Category:Black Curs]]
+- [[Category - Brommstaad Mercenaries|Category:Brommstaad Mercenaries]]
+- [[Category - Caracara Squadron personnel|Category:Caracara Squadron personnel]]
+- [[Category - InterStellar Regulators|Category:InterStellar Regulators]]
+- [[Category - Red Moons|Category:Red Moons]]
+- [[Category - Rusher's Brigade|Category:Rusher's Brigade]]
+- [[Category - Scarabi safe houses|Category:Scarabi safe houses]]
+- [[Category - Star-Hoppers of Aduba-3|Category:Star-Hoppers of Aduba-3]]
+- [[Category - Tagge's mercenaries|Category:Tagge's mercenaries]]
 - [[Charger's Irregulars]]
 - [[Churhee's Riflemen]]
 - [[Clone Force 99]]
@@ -56,6 +81,7 @@ tags:
 - [[Dowutin Hunter]]
 - [[Drennics]]
 - [[Dro-Nal-Pru's mercenary army]]
+- [[Droid Gotra]]
 - [[Dwitzel's Rats]]
 - [[Ebon Coursers]]
 - [[Faceless]]

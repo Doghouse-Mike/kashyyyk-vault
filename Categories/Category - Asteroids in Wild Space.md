@@ -1,11 +1,18 @@
 ---
 title: "Category:Asteroids in Wild Space"
+aliases:
+  - "Category:Asteroids in Wild Space"
+source: "https://starwars.fandom.com/wiki/Category:Asteroids_in_Wild_Space"
+revision: 14888616
+archived: 2026-12-21
+categories:
+  - "[[Category - Asteroids by region]]"
+  - "[[Category - Astronomical objects in Wild Space]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Asteroids in Wild Space
+This category is for [[Asteroid|asteroids]] located in [[Wild Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

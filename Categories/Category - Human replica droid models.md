@@ -1,11 +1,16 @@
 ---
 title: "Category:Human replica droid models"
+aliases:
+  - "Category:Human replica droid models"
+source: "https://starwars.fandom.com/wiki/Category:Human_replica_droid_models"
+revision: 14131504
+archived: 2026-12-21
+categories:
+  - "[[Category - Class four droid models]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Human replica droid models
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

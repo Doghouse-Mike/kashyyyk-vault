@@ -1,11 +1,16 @@
 ---
 title: "Category:Desert Wind members"
+aliases:
+  - "Category:Desert Wind members"
+source: "https://starwars.fandom.com/wiki/Category:Desert_Wind_members"
+revision: 15879934
+archived: 2026-12-21
+categories:
+  - "[[Category - Criminals by faction]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Desert Wind members
+Members of the anarchist guerrilla movement [[Desert Wind]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

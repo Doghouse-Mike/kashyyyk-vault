@@ -3,8 +3,8 @@ title: "Vonda N. McIntyre"
 aliases:
   - "Vonda McIntyre"
 source: "https://starwars.fandom.com/wiki/Vonda_N._McIntyre"
-revision: 15542159
-archived: 2026-12-03
+revision: 15894192
+archived: 2026-12-21
 categories:
   - "[[Category - Novel authors]]"
 kind: "People"
@@ -17,17 +17,18 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Died | [[April 1]], [[2019]][^died-1] |
+> | Born | [[August 28]], [[1940s#1948\|1948]],[^Guardian-Obituary-1] [Louisville, Kentucky](https://en.wikipedia.org/wiki/Louisville,_Kentucky)[^Bio-2] |
+> | Died | [[April 1]], [[2019]][^Guardian-Obituary-1] |
 > | **Career** | |
-> | Occupation | Writer[^TCS-2] |
-> | Official website | [vondanmcintyre.com](http://www.vondanmcintyre.com) |
+> | Occupation | Writer[^TCS-3] |
+> | Official website | [vondanmcintyre.net](http://www.vondanmcintyre.net) |
 
 > "*I don't remember learning to read, but the first thing I remember reading is a science fiction novel.*"
 >
 > ―Vonda N. McIntyre
 >
 
-**Vonda N. McIntyre** was the author of *[[The Crystal Star]]*.[^TCS-2]
+**Vonda N. McIntyre** ([[August 28]], [[1940s#1948|1948]]—[[April 1]], [[2019]])[^Guardian-Obituary-1] was the author of *[[The Crystal Star]]*.[^TCS-3]
 
 ## Works
 
@@ -35,17 +36,19 @@ tags:
 
 | Year | Title | Contribution(s) |
 | --- | --- | --- |
-| [[1994]] | *[[The Crystal Star]]* | Author[^TCS-2] |
+| [[1994]] | *[[The Crystal Star]]* | Author[^TCS-3] |
 
 ## Notes and references
 
-[^died-1]: [April 1, 2019](https://www.caringbridge.org/visit/vondanmcintyre/journal) by Gomoll, Jeanne on [www.caringbridge.org](https://www.caringbridge.org) ([[April 1]], [[2019]]) ([backup link](https://web.archive.org/web/20190513022401/https://www.caringbridge.org/visit/vondanmcintyre/journal))
-[^TCS-2]: *[[The Crystal Star]]*
-[^3]: *[[A Book Excerpt|A Book Excerpt: The Crystal Star]]*
+[^Guardian-Obituary-1]: [Vonda N McIntyre obituary](https://www.theguardian.com/books/2019/apr/04/vonda-mcintyre-obituary) by Steve Holland on [*The Guardian*](https://en.wikipedia.org/wiki/The_Guardian) ([[April 4]], [[2019]]) ([backup link](https://web.archive.org/web/20260308041411/https://www.theguardian.com/books/2019/apr/04/vonda-mcintyre-obituary))
+[^Bio-2]: [Biography](https://vondanmcintyre.net/biography/) on [Vonda N. McIntyre](https://vondanmcintyre.net/) ([backup link](https://web.archive.org/web/20260218002156/https://vondanmcintyre.net/biography/))
+[^TCS-3]: *[[The Crystal Star]]*
+[^4]: *[[A Book Excerpt|A Book Excerpt: The Crystal Star]]*
 
 ## External links
 
-- [Official website](http://www.vondanmcintyre.net) (content now obsolete; [backup link](https://web.archive.org/web/20201003063903/http://www.vondanmcintyre.net))
+- [Official website](http://www.vondanmcintyre.net) ([backup link](https://web.archive.org/web/20201003063903/http://www.vondanmcintyre.net))
+- [Vonda N. McIntyre](https://en.wikipedia.org/wiki/Vonda_N._McIntyre) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 In other languages
 

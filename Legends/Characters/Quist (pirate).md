@@ -1,8 +1,8 @@
 ---
 title: "Quist (pirate)"
 source: "https://starwars.fandom.com/wiki/Quist_(pirate)"
-revision: 15587892
-archived: 2026-12-02
+revision: 15902579
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"

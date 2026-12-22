@@ -1,11 +1,18 @@
 ---
 title: "Category:Deities of the Weequay pantheon"
+aliases:
+  - "Category:Deities of the Weequay pantheon"
+source: "https://starwars.fandom.com/wiki/Category:Deities_of_the_Weequay_pantheon"
+revision: 9319449
+archived: 2026-12-21
+categories:
+  - "[[Category - Deities]]"
+  - "[[Category - Weequay culture]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Deities of the Weequay pantheon
+For all [[Weequay - Legends|Weequay]] [[Deity - Legends|Deities]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

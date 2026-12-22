@@ -1,15 +1,26 @@
 ---
 title: "Category:B1-series battle droids"
+aliases:
+  - "Category:B1-series battle droids"
+source: "https://starwars.fandom.com/wiki/Category:B1-series_battle_droids"
+revision: 14505147
+archived: 2026-12-21
+categories:
+  - "[[Category - Baktoid Combat Automata products]]"
+  - "[[Category - Battle droids]]"
+  - "[[Category - Droids by model]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# B1-series battle droids
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98%E1%83%90_B1-%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%9D_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:B1_sava%C5%9F_droidleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (199)
+## Pages in this category (201)
 
 - [[1138 (Confederacy of Independent Systems)]]
 - [[1138 (Geonosis)]]
@@ -61,6 +72,8 @@ tags:
 - [[B1-CC14]]
 - [[BBQ droid]]
 - [[BD-34]]
+- [[Category - AAT Driver Battle Droids|Category:AAT Driver Battle Droids]]
+- [[Category - OOM-series battle droids|Category:OOM-series battle droids]]
 - [[Coppertop]]
 - [[Cowboy Droid]]
 - [[D4-FI]]

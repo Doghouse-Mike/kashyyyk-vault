@@ -1,11 +1,17 @@
 ---
 title: "Category:Pantoran City locations"
+aliases:
+  - "Category:Pantoran City locations"
+source: "https://starwars.fandom.com/wiki/Category:Pantoran_City_locations"
+revision: 11034638
+archived: 2026-12-22
+categories:
+  - "[[Category - Pantora locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pantoran City locations
+Locations in [[Pantoran City]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

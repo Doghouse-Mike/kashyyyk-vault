@@ -1,11 +1,23 @@
 ---
 title: "Category:DH-Omni Support Vessels"
+aliases:
+  - "Category:DH-Omni Support Vessels"
+source: "https://starwars.fandom.com/wiki/Category:DH-Omni_Support_Vessels"
+revision: 14106154
+archived: 2026-12-21
+categories:
+  - "[[Category - Hoersch-Kessel Drive, Inc. products]]"
+  - "[[Category - Transports]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Dual Hemisphere-Omni Support Vessel|Dual Hemisphere-Omni Support Vessels]].
 
-# DH-Omni Support Vessels
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:DH-Omni_Destek_Gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

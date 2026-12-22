@@ -4,8 +4,8 @@ aliases:
   - "Therm Scissor Punch"
   - "Therm Scissorpunch"
 source: "https://starwars.fandom.com/wiki/Thermoculus_Krisintvolt_Scissorpunch"
-revision: 15721068
-archived: 2026-12-03
+revision: 15894689
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gamblers]]"
@@ -82,7 +82,7 @@ Therm Scissorpunch was a braggart who consistently spoke of the many fearsome ac
 
 ## Skills and abilities
 
-Contrary to his boasts, Scissorpunch was a mostly mediocre gambler. He relied more on his intimidating phyique than his skill with cards to win games.[^DB-17]
+Contrary to his boasts, Scissorpunch was a mostly mediocre gambler. He relied more on his intimidating physique than his skill with cards to win games.[^DB-17]
 
 ## Equipment
 

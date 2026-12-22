@@ -1,11 +1,16 @@
 ---
 title: "Category:Corporate Sector Authority signatory sponsors"
+aliases:
+  - "Category:Corporate Sector Authority signatory sponsors"
+source: "https://starwars.fandom.com/wiki/Category:Corporate_Sector_Authority_signatory_sponsors"
+revision: 12002609
+archived: 2026-12-21
+categories:
+  - "[[Category - Corporate Sector Authority voting sponsors]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corporate Sector Authority signatory sponsors
+Companies that were [[Signatory sponsor|signatory sponsors]] of the [[Corporate Sector Authority - Legends|Corporate Sector Authority]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

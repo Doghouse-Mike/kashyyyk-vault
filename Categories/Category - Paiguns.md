@@ -1,11 +1,17 @@
 ---
 title: "Category:Paiguns"
+aliases:
+  - "Category:Paiguns"
+source: "https://starwars.fandom.com/wiki/Category:Paiguns"
+revision: 7706094
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Paiguns
+This category is for [[Paigun]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

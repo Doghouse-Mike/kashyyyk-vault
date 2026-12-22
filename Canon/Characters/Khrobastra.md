@@ -1,8 +1,8 @@
 ---
 title: "Khrobastra"
 source: "https://starwars.fandom.com/wiki/Khrobastra"
-revision: 15322248
-archived: 2026-12-02
+revision: 15887416
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire senators]]"

@@ -5,8 +5,8 @@ aliases:
   - "Clone Wars: The Visual Guide"
   - "The Clone Wars: The Visual Guide"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_The_Visual_Guide"
-revision: 15866186
-archived: 2026-12-03
+revision: 15890223
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 releases]]"
   - "[[Category - Legends media]]"
@@ -72,7 +72,7 @@ Organisms
 
 Droid models
 
-| - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]   - [[C-3PO - Legends\|C-3PO]]   - [[TC-series protocol droid - Legends\|TC-series protocol droid]]     - [[TC-70 - Legends\|TC-70]] - [[B1-series battle droid - Legends\|B1-Series battle droid]]   - [[1138 (Trade Federation) - Legends\|1138]] - [[B2-series super battle droid - Legends\|B2 super battle droid]] - [[Droideka - Legends\|Droideka]] - [[DSD1 dwarf spider droid - Legends\|DSD1 dwarf spider droid]] - [[Espionage droid]]   - [[4A-7 - Legends\|4A-7]] - [[IG-86 sentinel droid - Legends\|IG-86 sentinel droid]]   - [[KRONOS-327 - Legends\|KRONOS-327]] - [[Octuptarra combat tri-droid - Legends\|Octuptarra combat tri-droid]] - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[R2-D2 - Legends\|R2-D2]] - [[R3-series astromech droid - Legends\|R3-series astromech droid]]   - [[R3-S6 - Legends\|R3-S6]] - [[R2-Y9 - Legends\|R2-Y9]] |
+| - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]   - [[C-3PO - Legends\|C-3PO]]   - [[TC-series protocol droid - Legends\|TC-series protocol droid]]     - [[TC-70 - Legends\|TC-70]] - [[B1-series battle droid - Legends\|B1-Series battle droid]]   - [[1138 (Trade Federation) - Legends\|1138]] - [[B2-series super battle droid - Legends\|B2 super battle droid]] - [[Droideka - Legends\|Droideka]] - [[DSD1 dwarf spider droid - Legends\|DSD1 dwarf spider droid]] - [[Espionage droid - Legends\|Espionage droid]]   - [[4A-7 - Legends\|4A-7]] - [[IG-86 sentinel droid - Legends\|IG-86 sentinel droid]]   - [[KRONOS-327 - Legends\|KRONOS-327]] - [[Octuptarra combat tri-droid - Legends\|Octuptarra combat tri-droid]] - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[R2-D2 - Legends\|R2-D2]] - [[R3-series astromech droid - Legends\|R3-series astromech droid]]   - [[R3-S6 - Legends\|R3-S6]] - [[R2-Y9 - Legends\|R2-Y9]] |
 | --- |
 
 Events
@@ -107,7 +107,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Espionage droid\|Advanced sensor suite]] - [[Armorplast - Legends\|Armorplast]] - [[Backpack - Legends\|Backpack]] - [[Bacta tank - Legends\|Bacta flow regulator]] - [[Bacta tank - Legends\|Bacta flow monitor]] - [[Boonta Eve Classic - Legends\|Boonta Eve Classic]] - [[Bounty hunter - Legends\|Bounty hunter]] - [[Blast door - Legends\|Bow door]] - [[Rocket booster - Legends\|BPD rocket thruster]] - [[Hutt - Legends#Biology and appearance\|Brood pouch]] - [[Bronzium - Legends\|Bronzium]] - [[Phase I clone trooper armor - Legends\|Clone gauntlet]] - [[Cockpit - Legends\|Cockpit]] - [[Droid brain - Legends\|Cognitive module]] - [[Venator-class Star Destroyer - Legends#Complement\|Dorsal hangar]] - [[Haillu - Legends\|Haillu]] - [[Jaig eyes (2)\|Jaig eyes]] - [[Jar'Kai - Legends\|Jar'Kai]] - [[Lekku - Legends\|Lekku]] - [[Rattataki sash]] - [[Reactor - Legends\|Reactor housing]] - [[Senatorial rank badge]] - [[Shaak-hide holster]] - "[[Shiny - Legends\|Shinie]]" - [[Shun]] - [[Sleheyroni tattoo]] - [[Togruta sash]] - [[Ubrikkian tail spiral ring]] - [[Ultraviolet - Legends\|Ultraviolet]] |
+| - [[Espionage droid - Legends\|Advanced sensor suite]] - [[Armorplast - Legends\|Armorplast]] - [[Backpack - Legends\|Backpack]] - [[Bacta tank - Legends\|Bacta flow regulator]] - [[Bacta tank - Legends\|Bacta flow monitor]] - [[Boonta Eve Classic - Legends\|Boonta Eve Classic]] - [[Bounty hunter - Legends\|Bounty hunter]] - [[Blast door - Legends\|Bow door]] - [[Rocket booster - Legends\|BPD rocket thruster]] - [[Hutt - Legends#Biology and appearance\|Brood pouch]] - [[Bronzium - Legends\|Bronzium]] - [[Phase I clone trooper armor - Legends\|Clone gauntlet]] - [[Cockpit - Legends\|Cockpit]] - [[Droid brain - Legends\|Cognitive module]] - [[Venator-class Star Destroyer - Legends#Complement\|Dorsal hangar]] - [[Haillu - Legends\|Haillu]] - [[Jaig eyes (2)\|Jaig eyes]] - [[Jar'Kai - Legends\|Jar'Kai]] - [[Lekku - Legends\|Lekku]] - [[Rattataki sash]] - [[Reactor - Legends\|Reactor housing]] - [[Senatorial rank badge]] - [[Shaak-hide holster]] - "[[Shiny - Legends\|Shinie]]" - [[Shun]] - [[Sleheyroni tattoo]] - [[Togruta sash]] - [[Ubrikkian tail spiral ring]] - [[Ultraviolet - Legends\|Ultraviolet]] |
 | --- |
 
 ## Sources

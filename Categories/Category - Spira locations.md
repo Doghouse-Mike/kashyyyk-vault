@@ -1,11 +1,18 @@
 ---
 title: "Category:Spira locations"
+aliases:
+  - "Category:Spira locations"
+source: "https://starwars.fandom.com/wiki/Category:Spira_locations"
+revision: 15109736
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Lytton sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Spira locations
+Locations on the planet [[Spira - Legends|Spira]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

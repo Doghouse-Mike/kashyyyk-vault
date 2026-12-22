@@ -1,11 +1,18 @@
 ---
 title: "Category:Chevs"
+aliases:
+  - "Category:Chevs"
+source: "https://starwars.fandom.com/wiki/Category:Chevs"
+revision: 3981917
+archived: 2026-12-21
+categories:
+  - "[[Category - Chev culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chevs
+Members of the [[Chev]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

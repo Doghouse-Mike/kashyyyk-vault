@@ -1,8 +1,8 @@
 ---
 title: "Alan Moore"
 source: "https://starwars.fandom.com/wiki/Alan_Moore"
-revision: 15578070
-archived: 2026-12-02
+revision: 15892125
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
 kind: "People"
@@ -14,10 +14,13 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[November 18]], [[1950s#1953\|1953]], [Northampton](https://en.wikipedia.org/wiki/Northampton), [England](https://en.wikipedia.org/wiki/England)[^Britannica-1] |
+> | Nationality | [British](https://en.wikipedia.org/wiki/British_people)[^Britannica-1] |
 > | **Career** | |
-> | Occupation | Comic book writer |
+> | Occupation | Comic book writer[^Britannica-1] |
 
-**Alan Moore** is a [[Star Wars comic books|comic-book]] writer who authored a number of stories which appear in *[[Classic Star Wars - Devilworlds|Classic Star Wars: Devilworlds]]* including *[[Blind Fury!]]*, *[[Rust Never Sleeps]]*, *[[Dark Lord's Conscience]]* and *[[Tilotny Throws a Shape]]*.
+**Alan Moore** (born [[November 18]], [[1950s#1953|1953]], in [Northampton](https://en.wikipedia.org/wiki/Northampton), [England](https://en.wikipedia.org/wiki/England)) is a [British](https://en.wikipedia.org/wiki/British_people) [[Star Wars comic books|comic-book]] writer[^Britannica-1] who authored a number of stories which appear in *[[Classic Star Wars - Devilworlds|Classic Star Wars: Devilworlds]]* including *[[Blind Fury!]]*, *[[Rust Never Sleeps]]*, *[[Dark Lord's Conscience]]* and *[[Tilotny Throws a Shape]]*.
 
 ## Works
 
@@ -34,6 +37,10 @@ tags:
 ## Sources
 
 - [The *Star Wars* EU/ *Watchmen* Connection](https://web.archive.org/web/20110906070042/https://www.starwars.com/vault/books/news20090309.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/news20090309.html) is defunct)
+
+## Notes and references
+
+[^Britannica-1]: [Alan Moore](https://www.britannica.com/biography/Alan-Moore) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260310014409/https://www.britannica.com/biography/Alan-Moore))
 
 ## External links
 

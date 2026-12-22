@@ -1,11 +1,17 @@
 ---
 title: "Category:Topps art books"
+aliases:
+  - "Category:Topps art books"
+source: "https://starwars.fandom.com/wiki/Category:Topps_art_books"
+revision: 15471247
+archived: 2026-12-22
+categories:
+  - "[[Category - Art books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Topps art books
+[[Topps]] *[[Star Wars]]* art books
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

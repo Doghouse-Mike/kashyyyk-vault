@@ -1,11 +1,17 @@
 ---
 title: "Category:The DarkStryder Campaign adventures"
+aliases:
+  - "Category:The DarkStryder Campaign adventures"
+source: "https://starwars.fandom.com/wiki/Category:The_DarkStryder_Campaign_adventures"
+revision: 4682277
+archived: 2026-12-22
+categories:
+  - "[[Category - West End Games adventures]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The DarkStryder Campaign adventures
+This category is for the individual adventures that are in *[[The DarkStryder Campaign]]*, *[[The Kathol Outback]]*, *[[The Kathol Rift]]*, and *[[Endgame]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

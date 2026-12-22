@@ -1,15 +1,28 @@
 ---
 title: "Category:Stormtroopers of the Galactic Empire"
+aliases:
+  - "Category:Stormtroopers of the Galactic Empire"
+source: "https://starwars.fandom.com/wiki/Category:Stormtroopers_of_the_Galactic_Empire"
+revision: 15674516
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Army personnel of the Galactic Empire]]"
+  - "[[Category - Stormtroopers]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Stormtrooper|Stormtroopers]] serving in the [[Stormtrooper Corps]] of the [[Galactic Empire]].
 
-# Stormtroopers of the Galactic Empire
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%98%E1%83%94%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/Category:%E9%8A%80%E6%B2%B3%E5%B8%9D%E5%9B%BD%E3%81%AE%E3%82%B9%E3%83%88%E3%83%BC%E3%83%A0%E3%83%88%E3%83%AB%E3%83%BC%E3%83%91%E3%83%BC)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk_stormtrooperlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (448)
+## Pages in this category (465)
 
 - [[0761]]
 - [[1138 (stormtrooper)]]
@@ -46,6 +59,23 @@ tags:
 - [[Burrk]]
 - [[Cancl Rosan]]
 - [[Candace]]
+- [[Category - Anoat sector Purge Troopers|Category:Anoat sector Purge Troopers]]
+- [[Category - Clone stormtroopers|Category:Clone stormtroopers]]
+- [[Category - Coruscant Guard troopers|Category:Coruscant Guard troopers]]
+- [[Category - Death troopers|Category:Death troopers]]
+- [[Category - Enlisted stormtroopers of the Galactic Empire|Category:Enlisted stormtroopers of the Galactic Empire]]
+- [[Category - Foot Patrol 7 members|Category:Foot Patrol 7 members]]
+- [[Category - Imperial Ninety-Seventh Stormtrooper Legion personnel|Category:Imperial Ninety-Seventh Stormtrooper Legion personnel]]
+- [[Category - Imperial shock troopers|Category:Imperial shock troopers]]
+- [[Category - Members of Deena Lorn's fireteam|Category:Members of Deena Lorn's fireteam]]
+- [[Category - Non–Jango Fett clone stormtroopers|Category:Non–Jango Fett clone stormtroopers]]
+- [[Category - Purge Troopers|Category:Purge Troopers]]
+- [[Category - Scout troopers|Category:Scout troopers]]
+- [[Category - Shoretroopers|Category:Shoretroopers]]
+- [[Category - Snowtroopers of the Galactic Empire|Category:Snowtroopers of the Galactic Empire]]
+- [[Category - Stormtrooper officers of the Galactic Empire|Category:Stormtrooper officers of the Galactic Empire]]
+- [[Category - Stormtroopers of Imperial holdouts|Category:Stormtroopers of Imperial holdouts]]
+- [[Category - TK stormtroopers|Category:TK stormtroopers]]
 - [[Cav]]
 - [[Chorn]]
 - [[Clayton Balrog]]

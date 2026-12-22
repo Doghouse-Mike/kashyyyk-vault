@@ -1,11 +1,21 @@
 ---
 title: "Category:Gossam"
+aliases:
+  - "Category:Gossam"
+source: "https://starwars.fandom.com/wiki/Category:Gossam"
+revision: 12104352
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Gossam - Legends|Gossam]] individuals.
 
-# Gossam
+In other languages
+
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Gossams)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

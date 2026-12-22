@@ -3,8 +3,8 @@ title: "Board game/Legends"
 aliases:
   - "Board game/Legends"
 source: "https://starwars.fandom.com/wiki/Board_game/Legends"
-revision: 15049021
-archived: 2026-12-02
+revision: 15887689
+archived: 2026-12-21
 categories:
   - "[[Category - Games]]"
   - "[[Category - Legends articles]]"
@@ -40,4 +40,4 @@ A **board game** was any game played with pieces on a flat surface. Some board g
 [^AAC-3]: *[[Ambush at Corellia]]*
 
 - Related categories:
-- Board games
+- [[Category - Board games|Board games]]

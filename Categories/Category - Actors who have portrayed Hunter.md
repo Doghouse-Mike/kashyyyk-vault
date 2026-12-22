@@ -1,11 +1,17 @@
 ---
 title: "Category:Actors who have portrayed Hunter"
+aliases:
+  - "Category:Actors who have portrayed Hunter"
+source: "https://starwars.fandom.com/wiki/Category:Actors_who_have_portrayed_Hunter"
+revision: 15387469
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars actors by role]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Actors who have portrayed Hunter
+This category is for the performers in any film, video game, television series, or audio production who can be seen or heard in the role of [[Hunter]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

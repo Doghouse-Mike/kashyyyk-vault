@@ -1,11 +1,16 @@
 ---
 title: "Category:Sedatives"
+aliases:
+  - "Category:Sedatives"
+source: "https://starwars.fandom.com/wiki/Category:Sedatives"
+revision: 4101189
+archived: 2026-12-22
+categories:
+  - "[[Category - Drugs and medicine]]"
+kind: "Medicine"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sedatives
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,26 @@
 ---
 title: "Category:Mos Eisley locations"
+aliases:
+  - "Category:Mos Eisley locations"
+source: "https://starwars.fandom.com/wiki/Category:Mos_Eisley_locations"
+revision: 15454135
+archived: 2026-12-22
+categories:
+  - "[[Category - Tatooine locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For buildings and locations located in [[Mos Eisley - Legends|Mos Eisley]].
 
-# Mos Eisley locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%A1_%E1%83%90%E1%83%98%E1%83%96%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Mos_Eisley_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (149)
+## Pages in this category (151)
 
 - [['Community' junk yard|"Community" junk yard]]
 - [['Community' junk yard - Legends|"Community" junk yard/Legends]]
@@ -23,6 +34,8 @@ tags:
 - [[Bounty Hunter Hang Out]]
 - [[Buzzee's]]
 - [[Café Tatoo II]]
+- [[Category - Mos Eisley hangars and docking bays|Category:Mos Eisley hangars and docking bays]]
+- [[Category - Mos Eisley roadways|Category:Mos Eisley roadways]]
 - [[Chalmun's office]]
 - [[Chalmun's Spaceport Cantina]]
 - [[Chalmun's Spaceport Cantina hangar]]

@@ -1,15 +1,26 @@
 ---
 title: "Category:Heists and robberies"
+aliases:
+  - "Category:Heists and robberies"
+source: "https://starwars.fandom.com/wiki/Category:Heists_and_robberies"
+revision: 13196070
+archived: 2026-12-21
+categories:
+  - "[[Category - Conflicts by type]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for heists, robberies, thefts, etc.
 
-# Heists and robberies
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Atracos_y_robos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AB%E1%83%90%E1%83%A0%E1%83%AA%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (120)
+## Pages in this category (121)
 
 - [[Aldhani heist]]
 - [[Attack on an Imperial settlement]]
@@ -50,6 +61,7 @@ tags:
 - [[Heist on Gargon]]
 - [[Heist on Guat'a]]
 - [[Heist on Hovun IV]]
+- [[Heist on Iskalon]]
 - [[Heist on Kellgar Seven]]
 - [[Heist on Mon Gazza]]
 - [[Heist on Quence]]

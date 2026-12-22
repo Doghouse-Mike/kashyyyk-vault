@@ -1,11 +1,18 @@
 ---
 title: "Category:Starcat-class Freighters"
+aliases:
+  - "Category:Starcat-class Freighters"
+source: "https://starwars.fandom.com/wiki/Category:Starcat-class_Freighters"
+revision: 13173251
+archived: 2026-12-22
+categories:
+  - "[[Category - Freighters]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starcat-class Freighters
+This category is for [[Starcat-class Freighter|*Starcat*-class Freighters]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

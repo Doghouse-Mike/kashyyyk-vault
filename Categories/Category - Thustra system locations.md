@@ -1,11 +1,17 @@
 ---
 title: "Category:Thustra system locations"
+aliases:
+  - "Category:Thustra system locations"
+source: "https://starwars.fandom.com/wiki/Category:Thustra_system_locations"
+revision: 15123275
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Sumitra sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thustra system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

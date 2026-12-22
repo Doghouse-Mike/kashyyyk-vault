@@ -1,8 +1,8 @@
 ---
 title: "Sith Academy (Dathomir)"
 source: "https://starwars.fandom.com/wiki/Sith_Academy_(Dathomir)"
-revision: 15786720
-archived: 2026-12-03
+revision: 15886291
+archived: 2026-12-21
 categories:
   - "[[Category - Dathomir locations]]"
   - "[[Category - Legends articles]]"
@@ -20,9 +20,9 @@ tags:
 > | | |
 > |---|---|
 > | **General information** | |
-> | Location | [[Dathomir - Legends\|Dathomir]] |
+> | Location | [[Dathomir - Legends\|Dathomir]][^DBPOD-1] |
 > | **Chronological and political information** | |
-> | Affiliation | [[Brotherhood of Darkness - Legends\|Brotherhood of Darkness]] |
+> | Affiliation | [[Brotherhood of Darkness - Legends\|Brotherhood of Darkness]][^DBPOD-1] |
 
 > "*There are mentions in ancient records that there was a Sith academy here long, long ago.*"
 >
@@ -44,7 +44,8 @@ The **[[Sith academy]] of [[Dathomir - Legends|Dathomir]]** was established by t
 
 ## Notes and references
 
-[^Backlash-1]: *[[Fate of the Jedi - Backlash|Fate of the Jedi: Backlash]]*
+[^DBPOD-1]: *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]*
+[^Backlash-2]: *[[Fate of the Jedi - Backlash|Fate of the Jedi: Backlash]]*
 
 In other languages
 

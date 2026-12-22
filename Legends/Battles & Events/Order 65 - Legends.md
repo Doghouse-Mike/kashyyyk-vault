@@ -3,8 +3,8 @@ title: "Order 65/Legends"
 aliases:
   - "Order 65/Legends"
 source: "https://starwars.fandom.com/wiki/Order_65/Legends"
-revision: 15784957
-archived: 2026-12-02
+revision: 15887622
+archived: 2026-12-21
 categories:
   - "[[Category - Contingency Orders for the Grand Army of the Republic]]"
   - "[[Category - Legends articles]]"
@@ -41,7 +41,7 @@ tags:
 
 Order 65 was the sixty-fifth of the [[Contingency Orders for the Grand Army of the Republic - Order Initiation, Orders 1 Through 150|150 contingency orders]] developed by the [[Grand Army of the Republic - Legends|Grand Army of the Republic]] during the [[Clone Wars - Legends|Clone Wars]] against the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]. Like all 150 contingency orders—which dealt with a variety of different emergency situations—the [[Clone trooper - Legends|clone troopers]] of the Grand [[Army - Legends|Army]] were trained to carry out Order 65 without hesitation.[^TC-1]
 
-Order 65 stated that if either a majority of the [[Galactic Senate - Legends|Galactic Senate]] or the [[Galactic Republic - Legends|Republic]] [[Senate Security Council|Security Council]] deemed the [[Supreme Chancellor - Legends|Supreme Chancellor]]—the [[Supreme Commander (Republic)|Supreme Commander]] of the Grand Army and an office held by [[Palpatine - Legends|Palpatine]] during the war—unfit for duty, and if the [[Cloning - Legends|clone]] forces directly received Order 65, then the army was to immediately arrest or, if needed, [[Death - Legends|kill]] the Chancellor. Following this, command of the Grand Army would be given to the acting Chancellor until a stable replacement could be chosen.[^TC-1]
+Order 65 stated that if either a majority of the [[Galactic Senate - Legends|Galactic Senate]] or the [[Galactic Republic - Legends|Republic]] [[Senate Security Council|Security Council]] deemed the [[Supreme Chancellor - Legends|Supreme Chancellor]]—the [[Supreme Commander (Galactic Republic)|Supreme Commander]] of the Grand Army and an office held by [[Palpatine - Legends|Palpatine]] during the war—unfit for duty, and if the [[Cloning - Legends|clone]] forces directly received Order 65, then the army was to immediately arrest or, if needed, [[Death - Legends|kill]] the Chancellor. Following this, command of the Grand Army would be given to the acting Chancellor until a stable replacement could be chosen.[^TC-1]
 
 ## History
 

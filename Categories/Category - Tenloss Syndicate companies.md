@@ -1,11 +1,18 @@
 ---
 title: "Category:Tenloss Syndicate companies"
+aliases:
+  - "Category:Tenloss Syndicate companies"
+source: "https://starwars.fandom.com/wiki/Category:Tenloss_Syndicate_companies"
+revision: 13643523
+archived: 2026-12-22
+categories:
+  - "[[Category - Companies by affiliation]]"
+  - "[[Category - Front companies]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tenloss Syndicate companies
+For all companies associated with the [[Tenloss Syndicate - Legends|Tenloss Syndicate]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

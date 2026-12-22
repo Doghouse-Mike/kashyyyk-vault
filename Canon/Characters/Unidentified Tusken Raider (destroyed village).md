@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Tusken Raider (destroyed village)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Tusken_Raider_(destroyed_village)"
-revision: 15738362
-archived: 2026-12-03
+revision: 15901068
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -26,7 +26,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Tusken Raider]][^Coda-1] |
 
-This **Tusken Raider** was the sole surviving member of a [[Unidentified Tusken Raider village|village]] that was slaughtered by [[Anakin Skywalker|Darth Vader]] on the [[Planet|planet]] [[Tatooine]]. Following the slaughter, the [[Tusken Raider]] was discovered by another clan. They recounted Vader's massacre of their village's clan to the clan of the Tusken Raiders' village. The shaman then had the Tusken Raider tied to a giant effigy in the likeness of Darth Vader, which was then set ablaze.[^Coda-1]
+This **Tusken Raider** was the sole surviving member of a [[Unidentified Tusken Raider village (Darth Vader)|village]] that was slaughtered by [[Anakin Skywalker|Darth Vader]] on the [[Planet|planet]] [[Tatooine]]. Following the slaughter, the [[Tusken Raider]] was discovered by another clan. They recounted Vader's massacre of their village's clan to the clan of the Tusken Raiders' village. The shaman then had the Tusken Raider tied to a giant effigy in the likeness of Darth Vader, which was then set ablaze.[^Coda-1]
 
 ## Appearances
 

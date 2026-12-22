@@ -1,11 +1,16 @@
 ---
 title: "Category:Ufsa family"
+aliases:
+  - "Category:Ufsa family"
+source: "https://starwars.fandom.com/wiki/Category:Ufsa_family"
+revision: 15048881
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by Chiss family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ufsa family
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Bilars"
+aliases:
+  - "Category:Bilars"
+source: "https://starwars.fandom.com/wiki/Category:Bilars"
+revision: 12003871
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bilars
+This category is for [[Bilar]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

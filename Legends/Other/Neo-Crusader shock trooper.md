@@ -3,8 +3,8 @@ title: "Neo-Crusader shock trooper"
 aliases:
   - "Neo-Crusader Shock Trooper"
 source: "https://starwars.fandom.com/wiki/Neo-Crusader_shock_trooper"
-revision: 14410891
-archived: 2026-12-02
+revision: 15893569
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mandalorian warrior variants]]"
@@ -55,7 +55,7 @@ Following the [[Battle of Myrkr (Mandalorian Wars)|Battle of Myrkr]] a set of th
 
 ## External links
 
-- [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
+- [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
 
 In other languages
 

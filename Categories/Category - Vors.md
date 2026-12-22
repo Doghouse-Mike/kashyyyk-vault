@@ -1,11 +1,17 @@
 ---
 title: "Category:Vors"
+aliases:
+  - "Category:Vors"
+source: "https://starwars.fandom.com/wiki/Category:Vors"
+revision: 2914772
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vors
+This category is for [[Vor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

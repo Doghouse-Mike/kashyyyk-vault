@@ -1,11 +1,17 @@
 ---
 title: "Category:Syrups"
+aliases:
+  - "Category:Syrups"
+source: "https://starwars.fandom.com/wiki/Category:Syrups"
+revision: 9744690
+archived: 2026-12-22
+categories:
+  - "[[Category - Food additives]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Syrups
+This category is for syrups.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

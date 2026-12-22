@@ -1,11 +1,23 @@
 ---
 title: "Category:Jabiimi"
+aliases:
+  - "Category:Jabiimi"
+source: "https://starwars.fandom.com/wiki/Category:Jabiimi"
+revision: 8351099
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Jabiim]]"
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for Jabiimi, residents of the planet [[Jabiim - Legends|Jabiim]].
 
-# Jabiimi
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Jabiimi)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Jabiimi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "April 20"
 aliases:
   - "Apr 20"
 source: "https://starwars.fandom.com/wiki/April_20"
-revision: 15861241
-archived: 2026-12-02
+revision: 15888131
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -14,7 +14,8 @@ tags:
 **April 20** is the 110th day of the year (111th in leap years). There are 255 days remaining.
 
 - [[1930s#1937|1937]] – [[George Takei]] is born.[^ThisWeek-1]
-- [[1950s#1959|1959]] – [[Clint Howard]] is born.[^Clint-Howard-2]
+- [[1940s#1949|1949]] – [[John Ostrander]] is born.[^John-Ostrander-2]
+- [[1950s#1959|1959]] – [[Clint Howard]] is born.[^Clint-Howard-3]
 - [[1960s#1964|1964]] – [[Andy Serkis]] is born.[^ThisWeek-1]
 - [[1977]] – [[Justin Ponsor]] is born.
 - [[1978]] – [[Eric Lopez]] is born.
@@ -25,7 +26,7 @@ tags:
 - [[2000]] – [[Coco Grayson]] is born.
 - [[2005]] – [[Star Wars - Episode III — Revenge of the Sith 4|*Star Wars: Episode III — Revenge of the Sith* 4]] published.
 - [[2010]] – *[[The Unknown Regions]]* published.
-- [[2011]] – "[[The Third Time Pays for All]]" published in *Dark Horse Presents #1*.[^Presents1-3]
+- [[2011]] – "[[The Third Time Pays for All]]" published in *Dark Horse Presents #1*.[^Presents1-4]
 - [[2016]] – [[Obi-Wan and Anakin 4|*Obi-Wan and Anakin* 4]] published.
 - 2016 – "[[Hunting for Han]]" airs on [[Disney XD]].
 - 2016 – [[Star Wars Rebels Magazine 17|*Star Wars Rebels* Magazine 17]] published in the United Kingdom.
@@ -44,8 +45,9 @@ tags:
 ## Notes and references
 
 [^ThisWeek-1]: *[[This Week! in Star Wars]]* [A Sneak Peek at Disney Gallery: The Mandalorian, Join The Star Wars Show Book Club, and More!](https://www.youtube.com/watch?v=8BsucBnAY0w) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200502000737/https://www.youtube.com/watch?v=8BsucBnAY0w))
-[^Clint-Howard-2]: [Clint Howard Biography & Movies](https://www.tribute.ca/people/clint-howard/11392) on [*Tribute*](https://en.wikipedia.org/wiki/Tribute_(magazine%29) ([backup link](https://web.archive.org/web/20170713082004/https://www.tribute.ca/people/clint-howard/11392))
-[^Presents1-3]: [Dark Horse Presents #1](https://www.darkhorse.com/Comics/17-843/Dark-Horse-Presents-1-Paul-Chadwick-cover) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20221112072931/https://www.darkhorse.com/Comics/17-843/Dark-Horse-Presents-1-Paul-Chadwick-cover))
+[^John-Ostrander-2]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^Clint-Howard-3]: [Clint Howard Biography & Movies](https://www.tribute.ca/people/clint-howard/11392) on [*Tribute*](https://en.wikipedia.org/wiki/Tribute_(magazine%29) ([backup link](https://web.archive.org/web/20170713082004/https://www.tribute.ca/people/clint-howard/11392))
+[^Presents1-4]: [Dark Horse Presents #1](https://www.darkhorse.com/Comics/17-843/Dark-Horse-Presents-1-Paul-Chadwick-cover) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20221112072931/https://www.darkhorse.com/Comics/17-843/Dark-Horse-Presents-1-Paul-Chadwick-cover))
 
 ## External links
 

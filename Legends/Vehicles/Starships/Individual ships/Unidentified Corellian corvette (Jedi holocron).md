@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Corellian corvette (Jedi holocron)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Corellian_corvette_(Jedi_holocron)"
-revision: 15882098
-archived: 2026-12-03
+revision: 15900567
+archived: 2026-12-21
 categories:
   - "[[Category - CR90 corvettes]]"
   - "[[Category - Legends articles]]"
@@ -65,7 +65,7 @@ The **Corellian corvette** [[Transport - Legends|transported]] a [[Jedi holocron
 > ―The corvette's computer system
 >
 
-The [[Corellian - Legends|Corellian]] [[Corvette - Legends|corvette]] featured [[Color - Legends|white]] hull plating and red detailing. With its [[Hangar - Legends|hangar]] to hold a [[Squadron - Legends|squadron]] of [[Starfighter - Legends|starfighter]] support and [[Deflector shield - Legends|shields]], the corvette transported cargo in its multiple storge bays. [[Blaster cannon - Legends|blaster cannons]] could be operated to provide additional defenses. To move cargo, it used a docking tube. The transport ship also came equipped with a [[Hyperdrive - Legends|hyperdrive]] and a communications system near the bridge where officers and a computer system managed the ship. A [[Medical droid - Legends|medical droid]] operated in the ship's medical station. The corvette powered these systems with a reactor system.[^MOTS-1]
+The [[Corellian - Legends|Corellian]] [[Corvette - Legends|corvette]] featured [[Color - Legends|white]] hull plating and red detailing. It housed a [[Squadron - Legends|squadron]] of [[Starfighter - Legends|starfighter]] support in its [[Hangar - Legends|hangar]], and its [[Deflector shield - Legends|deflector shield]] and [[Blaster cannon - Legends|blaster cannons]] provided additional defenses. The corvette transported cargo in its multiple storge bays, and to move cargo off the ship, it used a docking tube. The transport ship also came equipped with a [[Hyperdrive - Legends|hyperdrive]] and a communications system near the bridge where officers and a computer system managed the ship. A [[Medical droid - Legends|medical droid]] operated in the ship's medical station. The corvette powered these systems with a reactor system.[^MOTS-1]
 
 ## History
 
@@ -86,7 +86,7 @@ Jade manned a blaster cannon and witnessed an [[X-wing starfighter - Legends|X-w
 
 Assumption ends here.
 
-Unfortunately, Jade's efforts were not enough as the pirates [[Death - Legends|killed]] much of the crew, including the ship's commander, and stole their cargo as well as the [[Kaerobani's holocron|holocron]]. To retrieve the [[Holocron - Legends|holocron]], Jade sneaked aboard the [[EF76 Nebulon-B escort frigate - Legends|Nebulon-B frigate]] through the docking tube and stowed away with the pirates to their [[Orbiting Ship Yards|orbiting shipyards]] over their [[Kaerobani's base|base]] on the planet [[Rathalay]].[^MOTS-1]
+Unfortunately, Jade's efforts were not enough as the pirates [[Death - Legends|killed]] much of the crew, including the ship's commander, and stole their cargo as well as the [[Kaerobani's holocron|holocron]]. To retrieve the [[Holocron - Legends|holocron]], Jade sneaked aboard the [[EF76 Nebulon-B escort frigate - Legends|Nebulon-B frigate]] through the docking tube and stowed away with the pirates to their [[Orbiting Ship Yards|orbiting shipyards]] over their [[Kaerobani's base|base]] on the planet [[Rathalay]]. The corvette was left damaged in realspace after the pirates' ships jumped away, however Jade later recovered the artifact and returned it to the New Republic.[^MOTS-1]
 
 ## Commanders and crew
 

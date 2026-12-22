@@ -1,11 +1,16 @@
 ---
 title: "Category:SureGrip products"
+aliases:
+  - "Category:SureGrip products"
+source: "https://starwars.fandom.com/wiki/Category:SureGrip_products"
+revision: 9401980
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# SureGrip products
+For all products manufactured by [[SureGrip]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

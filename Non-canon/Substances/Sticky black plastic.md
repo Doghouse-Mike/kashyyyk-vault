@@ -1,8 +1,8 @@
 ---
 title: "Sticky black plastic"
 source: "https://starwars.fandom.com/wiki/Sticky_black_plastic"
-revision: 15785627
-archived: 2026-12-03
+revision: 15894593
+archived: 2026-12-21
 categories:
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Substances]]"
@@ -27,7 +27,7 @@ Assumption ends here.
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

@@ -1,11 +1,22 @@
 ---
 title: "Category:Droids of the Trade Federation"
+aliases:
+  - "Category:Droids of the Trade Federation"
+source: "https://starwars.fandom.com/wiki/Category:Droids_of_the_Trade_Federation"
+revision: 14264745
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by affiliation]]"
+  - "[[Category - Trade Federation members]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Droids officially employed or used by the [[Trade Federation]].
 
-# Droids of the Trade Federation
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%9D_%E1%83%A4%E1%83%94%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

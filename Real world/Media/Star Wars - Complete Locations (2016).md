@@ -3,8 +3,8 @@ title: "Star Wars: Complete Locations (2016)"
 aliases:
   - "Star Wars: Complete Locations (2016)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations_(2016)"
-revision: 15876967
-archived: 2026-12-03
+revision: 15904914
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Canon media]]"
@@ -103,7 +103,7 @@ Droid models
 
 Events
 
-| - [[Polis Massa cataclysm\|Decimation of Polis Massa]] - [[Expedition to Malachor]] (First mentioned) - [[Republic Era]]   - [[Attack on Jabba's Palace]]   - [[Clone Wars]]     - [[Battle of Coruscant]]     - [[Capture of Castell]] (First mentioned)     - [[Capture of Skako]] (First mentioned)     - [[First Battle of Geonosis]]     - [[Outer Rim Sieges]]   - [[Invasion of Naboo]]     - [[Battle of Naboo]] - [[Festival of Glad Arrival]] - [[Great Time of Peace]] (First mentioned) - [[Imperial Era]]   - [[Galactic Civil War]]     - [[Battle of Endor]]     - [[Battle of Hoth]]     - [[Contingency]]       - [[Battle of Jakku]]   - [[Evacuation of Yavin 4]] (First identified as Evacuation of Yavin 4)   - [[Liberation of Kashyyyk]] - [[New Republic Era]]   - [[Cold War]]     - [[Hosnian Cataclysm]] - [[Republic Era]]   - [[Boonta Eve Classic]] |
+| - [[Archaeological dig on Yavin 4]] (First mentioned) - [[Polis Massa cataclysm\|Decimation of Polis Massa]] - [[Expedition to Malachor]] (First mentioned) - [[Republic Era]]   - [[Attack on Jabba's Palace]]   - [[Clone Wars]]     - [[Battle of Coruscant]]     - [[Capture of Castell]] (First mentioned)     - [[Conquest of Skako\|Capture of Skako]] (First mentioned)     - [[First Battle of Geonosis]]     - [[Invasion of Utapau]]     - [[Outer Rim Sieges]]   - [[Invasion of Naboo]]     - [[Battle of Naboo]] - [[Festival of Glad Arrival]] - [[Great Time of Peace]] (First mentioned) - [[Imperial Era]]   - [[Galactic Civil War]]     - [[Battle of Endor]]     - [[Battle of Hoth]]     - [[Contingency]]       - [[Battle of Jakku]]   - [[Evacuation of Yavin 4]] (First identified as Evacuation of Yavin 4)   - [[Liberation of Kashyyyk]] - [[New Republic Era]]   - [[Cold War]]     - [[Hosnian Cataclysm]] - [[Republic Era]]   - [[Boonta Eve Classic]] |
 | --- |
 
 Locations
@@ -159,7 +159,7 @@ Miscellanea
 [^Soule-s-Tweet-12]: [[Charles Soule]] ([@CharlesSoule](https://twitter.com/CharlesSoule)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/CharlesSoule/status/1094940389306499072)): "He built a new one. Or he had more than one. Or Palpatine made up a fake one to make a point. Y'know? Errors, seek not. Stories, enjoy you should!" (**[backup link](https://web.archive.org/web/20190918194118/https://twitter.com/CharlesSoule/status/1094940389306499072)**)
 [^Martin-s-Tweet-13]: [[Matt Martin]] ([@missingwords](https://twitter.com/missingwords)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/missingwords/status/1094999689349353473)): "Yup we were aware of that. It's not an error though, it was clear from RotS that he didn't leave Coruscant with that saber. A 900 year old Jedi has probably had more than a few sabers in his life." (**[backup link](https://web.archive.org/web/20200810122259/https://twitter.com/missingwords/status/1094999689349353473)**)
 [^BOBF-6-14]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 6 - From the Desert Comes a Stranger|Chapter 6: From the Desert Comes a Stranger]]"
-[^Pablo-C-3PO-15]: [[Pablo Hidalgo]] ([@pablohidalgo](https://twitter.com/pablohidalgo)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/pablohidalgo/status/1179652818837241856)): "I seem to recall it being a 2005 callout that should have been cut from the reprint but apparently wasn't." (screenshot) (content now obsolete)
+[^Pablo-C-3PO-15]: [[Pablo Hidalgo]] ([@pablohidalgo](https://twitter.com/pablohidalgo)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://web.archive.org/web/20191003070456/https://twitter.com/pablohidalgo/status/1179652818837241856)): "I seem to recall it being a 2005 callout that should have been cut from the reprint but apparently wasn't."  ([original link](https://twitter.com/pablohidalgo/status/1179652818837241856) is obsolete) (screenshot)
 [^Penguin-16]: [Star Wars: Complete Locations](https://www.penguinrandomhouse.com/books/545478/star-wars-complete-locations-by-dk) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20190717195721/https://www.penguinrandomhouse.com/books/545478/star-wars-complete-locations-by-dk))
 
 ## External links

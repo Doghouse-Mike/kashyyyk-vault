@@ -1,8 +1,8 @@
 ---
 title: "Bounty Hunters 12"
 source: "https://starwars.fandom.com/wiki/Bounty_Hunters_12"
-revision: 15804260
-archived: 2026-12-02
+revision: 15895897
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -146,7 +146,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Starship]]   - [[Freighter]] (In flashback(s))     - [[Light freighter]] (In flashback(s))       - [[YT-series]] (In flashback(s))         - [[YT-1300 light freighter]] (In flashback(s))           - *[[Millennium Falcon]]* (In flashback(s))   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]     - *[[Slave I]]*   - [[Frigate]]     - [[Corona-class armed frigate\|*Corona*-class armed frigate]]   - *[[Spirit of Jedha]]* (Indirectly mentioned only; in the opening crawl)   - [[Starfighter]]     - [[G-1A starfighter]]       - *[[Mist Hunter]]*   - [[Yacht]]     - [[Minstrel-class space yacht\|*Minstrel*-class space yacht]]       - *[[Star Jewel]]* |
+| - [[Starship]]   - [[Freighter]] (In flashback(s))     - [[Light freighter]] (In flashback(s))       - [[YT-series]] (In flashback(s))         - [[YT-1300 light freighter]] (In flashback(s))           - *[[Millennium Falcon]]* (In flashback(s))   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]     - *[[Slave I]]*   - [[Frigate]]     - [[Corona-class armed frigate\|*Corona*-class armed frigate]]   - *[[Spirit of Jedha]]* (Indirectly mentioned only; in the opening crawl)   - [[Starfighter]]     - [[G-1A heavy starfighter]]       - *[[Mist Hunter]]*   - [[Yacht]]     - [[Minstrel-class space yacht\|*Minstrel*-class space yacht]]       - *[[Star Jewel]]* |
 | --- |
 
 Weapons and technology

@@ -1,15 +1,22 @@
 ---
 title: "Category:Meridian sector locations"
+aliases:
+  - "Category:Meridian sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Meridian_sector_locations"
+revision: 14882725
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Meridian sector locations
+Locations in the [[Meridian sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (74)
+## Pages in this category (79)
 
 - [[Ampliquen]]
 - [[Ampliquen system]]
@@ -30,6 +37,11 @@ tags:
 - [[Calgon]]
 - [[Calgon system]]
 - [[Calgon system - Legends|Calgon system/Legends]]
+- [[Category - Caarimon locations|Category:Caarimon locations]]
+- [[Category - Chorios system locations|Category:Chorios system locations]]
+- [[Category - Cybloc system locations|Category:Cybloc system locations]]
+- [[Category - Nim Drovis locations|Category:Nim Drovis locations]]
+- [[Category - Nyemari locations|Category:Nyemari locations]]
 - [[Chorios system]]
 - [[Chorios systems]]
 - [[Creautaa-V]]

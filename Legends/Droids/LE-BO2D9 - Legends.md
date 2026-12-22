@@ -4,8 +4,8 @@ aliases:
   - "LE-BO2D9/Legends"
   - "Leebo"
 source: "https://starwars.fandom.com/wiki/LE-BO2D9/Legends"
-revision: 15775929
-archived: 2026-12-02
+revision: 15888992
+archived: 2026-12-21
 categories:
   - "[[Category - Droids with masculine programming]]"
   - "[[Category - LE-series repair droids]]"

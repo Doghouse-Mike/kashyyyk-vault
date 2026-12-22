@@ -1,8 +1,8 @@
 ---
 title: "Raxus Prime"
 source: "https://starwars.fandom.com/wiki/Raxus_Prime"
-revision: 15818084
-archived: 2026-12-02
+revision: 15897705
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Junk planets]]"
@@ -51,13 +51,13 @@ tags:
 > ―[[Tesh Keff Hawks]] and Kabbney Uppercut
 >
 
-**Raxus Prime**,[^Trivia-Gallery-4] also known simply as **Raxus**,[^Galactic-Atlas-8] was a [[Planet|planet]][^Visual-Encyclopedia-1] that served as a junk colony.[^Zero-Company-7] It was located in the [[Raxus system]] within the [[Tion Hegemony]][^Ultimate-Star-Wars-2] of [[The galaxy|the galaxy]]'s [[Outer Rim Territories]].[^Visual-Encyclopedia-1] During the [[Republic Era]], the [[Felshi]] [[Kabbney Uppercut]] grew up on Raxus Prime as a [[Youngling|youngling]]. However, the colony's work proved to be very loud and resulted in Uppercut developing a short temper. In response, Uppercut sought solace in opera, listening to pieces like the "Killing of Gurk Mandrel" and "Battle of Quade" to relax.[^Zero-Company-7]
+**Raxus Prime**,[^Trivia-Gallery-4] also known simply as **Raxus**,[^Galactic-Atlas-8] was a [[Planet|planet]][^Visual-Encyclopedia-1] that served as a junk colony.[^Zero-Company-7] It was located in the [[Raxus system]] within the [[Tion Hegemony]][^Ultimate-Star-Wars-2] of [[The galaxy|the galaxy]]'s [[Outer Rim Territories]].[^Visual-Encyclopedia-1] During the [[Republic Era]], the [[Felshi]] [[Kabbney Uppercut]] grew up on Raxus Prime as a [[Youngling|youngling]]. However, the colony's work proved to be very loud and resulted in Uppercut developing a short temper. In response, Uppercut sought solace in opera, listening to pieces like the "Killing of Gurk Mandrel" and "Battle of Quade" to relax.[^Zero-Company-7] Raxus Prime was mentioned by [[Clone Marshal Commander|Clone Commander]] [[Neyo]] in the survival compendium "[[Clankers from A to Z and where to find them]]," in which the planet was infamous for its mountains of trash.[^OSWM-124-9]
 
 After the [[Early rebellion against the Galactic Empire|early Rebel Alliance]] was rejected by the [[Grand Hutt Council]] and the [[Bounty Hunters' Guild]] for a potential alliance against the [[Galactic Empire]], [[General]] [[Davits Draven]] sent a message to [[Commander-in-Chief]] [[Mon Mothma]] where he suggested the [[Mining Guild]], adding that he believed the Alliance could secure concessions of safe passage from the Guild and at a lower cost than Mothma might've thought. Draven then supplied a map with active investigations into Mining Guild operations carried out by the Alliance, one which was at Raxus Prime.[^Rebel-Files-6]
 
 ## Behind the scenes
 
-Raxus Prime was first mentioned in the current *[[Star Wars]]* [[Canon|canon]] in the trivia gallery for the [[2010]] *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* episode "[[Heroes on Both Sides]]."[^Trivia-Gallery-4] In [[Star Wars Legends|*Star Wars* Legends]], [[Raxus Prime - Legends|Raxus Prime]] first appeared in the [[2002]] video game [[Star Wars - The Clone Wars (video game)|*Star Wars: The Clone Wars*]] developed by Pandemic Studios.[^Game-9]
+Raxus Prime was first mentioned in the current *[[Star Wars]]* [[Canon|canon]] in the trivia gallery for the [[2010]] *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* episode "[[Heroes on Both Sides]]."[^Trivia-Gallery-4] In [[Star Wars Legends|*Star Wars* Legends]], [[Raxus Prime - Legends|Raxus Prime]] first appeared in the [[2002]] video game [[Star Wars - The Clone Wars (video game)|*Star Wars: The Clone Wars*]] developed by Pandemic Studios.[^Game-10]
 
 ## Appearances
 
@@ -72,6 +72,7 @@ Raxus Prime was first mentioned in the current *[[Star Wars]]* [[Canon|canon]] i
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 - *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
 - [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
+- "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 
 ## Notes and references
 
@@ -83,7 +84,8 @@ Raxus Prime was first mentioned in the current *[[Star Wars]]* [[Canon|canon]] i
 [^Rebel-Files-6]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
 [^Zero-Company-7]: *[[Star Wars Zero Company]]*
 [^Galactic-Atlas-8]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^Game-9]: [[Star Wars - The Clone Wars (video game)|*Star Wars: The Clone Wars* video game]]
+[^OSWM-124-9]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
+[^Game-10]: [[Star Wars - The Clone Wars (video game)|*Star Wars: The Clone Wars* video game]]
 
 In other languages
 
@@ -93,4 +95,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%A9%E3%82%AF%E3%82%B5%E3%82%B9%E3%83%BB%E3%83%97%E3%83%A9%E3%82%A4%E3%83%A0)
 
 - Related categories:
-- Raxus Prime locations
+- [[Category - Raxus Prime locations|Raxus Prime locations]]

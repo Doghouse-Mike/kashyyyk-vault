@@ -1,11 +1,16 @@
 ---
 title: "Category:Catarlo sector locations"
+aliases:
+  - "Category:Catarlo sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Catarlo_sector_locations"
+revision: 14886472
+archived: 2026-12-21
+categories:
+  - "[[Category - Aparo sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Catarlo sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

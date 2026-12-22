@@ -1,11 +1,18 @@
 ---
 title: "Category:Kintan locations"
+aliases:
+  - "Category:Kintan locations"
+source: "https://starwars.fandom.com/wiki/Category:Kintan_locations"
+revision: 14927975
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Si'Klaata Cluster locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kintan locations
+Locations on the [[Planet|planet]] [[Kintan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

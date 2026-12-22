@@ -1,11 +1,16 @@
 ---
 title: "Category:Grozz costumes"
+aliases:
+  - "Category:Grozz costumes"
+source: "https://starwars.fandom.com/wiki/Category:Grozz_costumes"
+revision: 14533276
+archived: 2026-12-21
+categories:
+  - "[[Category - Hunters of the Outer Rim costumes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Grozz costumes
+This category is for [[Clothing|costumes]] worn by [[Grozz]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

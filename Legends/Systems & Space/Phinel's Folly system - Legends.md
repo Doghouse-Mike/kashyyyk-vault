@@ -3,8 +3,8 @@ title: "Phinel's Folly system/Legends"
 aliases:
   - "Phinel's Folly system/Legends"
 source: "https://starwars.fandom.com/wiki/Phinel's_Folly_system/Legends"
-revision: 15074247
-archived: 2026-12-02
+revision: 15888666
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Legends articles]]"
@@ -38,7 +38,7 @@ The **Phinel's Folly system** was a [[Star system - Legends|star system]] locate
 
 ## Sources
 
-- *[[The Essential Atlas]]*
+- *[[The Essential Atlas]]* (First mentioned)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 
 ## Notes and references

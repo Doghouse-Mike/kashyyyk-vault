@@ -1,11 +1,17 @@
 ---
 title: "Category:Niordi"
+aliases:
+  - "Category:Niordi"
+source: "https://starwars.fandom.com/wiki/Category:Niordi"
+revision: 7702384
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Niordi
+This category is for [[Niordi]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Jedi Temple (Ledeve)"
 aliases:
   - "Ledeve Jedi Temple"
 source: "https://starwars.fandom.com/wiki/Jedi_Temple_(Ledeve)"
-revision: 15628538
-archived: 2026-12-02
+revision: 15896942
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedi temples]]"
@@ -31,9 +31,9 @@ The **Jedi Temple** on the [[Planet|planet]] [[Ledeve]] was a [[Jedi temple|temp
 
 ## History
 
-By the time of the [[Clone Wars]], the Temple on Ledeve was sought out by a [[Mikkian]] [[Unidentified Mikkian Jedi|Jedi]] and her [[Unidentified Jedi Padawan (Grievous)|Padawan]]. The Jedi were tracked to the planet by [[General]] [[Grievous]], who intercepted them before they made it to the temple and killed them in combat. Discovering their [[Datapad|datapad]] which detailed the location of the Temple, Grievous found the abandoned structure standing in a dense forest of [[Tree|trees]] with pink leaves. Scaling the walls, Grievous smashed statues of [[Lightsaber|lightsaber]]-wielding [[Jedi]] that lined the hall leading into the Temple's central chamber. Evading traps set within the crumbling Temple, Grievous entered the central chamber where he hoped to find the Jedi's hidden treasure. Behind a [[Water|waterfall]], Grievous thought he saw a glowing relic and stepped into the water where he began hallucinating that his [[Cybernetics|cybernetic]] metallic body was returned to its flesh and [[Bone|bone]] form. As voices in his head mocked and condemned him for destroying his body, his limbs separated and flesh disintegrated until nothing was left but several disparate organs floating in the void.[^AOR-Grievous-2]
+By the time of the [[Clone Wars]], the Temple on Ledeve was sought out by a [[Mikkian]] [[Unidentified Mikkian Jedi|Jedi]] and her [[Unidentified Jedi Padawan (Grievous)|Padawan]]. The Jedi were tracked to the planet by [[General]] [[Grievous]], who intercepted them before they made it to the temple and killed them in combat. Discovering their [[Datapad|datapad]] which detailed the location of the Temple, Grievous found the abandoned structure standing in a dense forest of [[Tree|trees]] with pink leaves. Scaling the walls, Grievous smashed statues of [[Lightsaber|lightsaber]]-wielding [[Jedi]] that lined the hall leading into the Temple's central chamber. Evading traps set within the crumbling Temple, Grievous entered the central chamber where he hoped to find the Jedi's hidden treasure. Behind a waterfall, Grievous thought he saw a glowing relic and stepped into the water where he began hallucinating that his metallic body was returned to its flesh and bone form. As voices in his head mocked and condemned him for destroying his body, his limbs separated and flesh disintegrated until nothing was left but several disparate organs floating in the void.[^AOR-Grievous-2]
 
-Rejecting the [[Force vision]], Grievous ignited his lightsabers and attempted to destroy the light that hovered just behind the waterfall, but his weapons had no effect on it. Leaving the Temple behind he watched from a far as he ordered the Temple [[Destruction of the Ledeve Jedi Temple|destroyed]] by the [[Confederacy of Independent Systems]]' ships in [[Orbit|orbit]]. While the Temple's structure was destroyed in the conflagration, the [[Vergence|Force nexus]] at its core persisted after Grievous departed.[^AOR-Grievous-2]
+Rejecting the vision, Grievous ignited his lightsabers and attempted to destroy the light that hovered just behind the waterfall, but his weapons had no effect on it. Leaving the Temple behind he watched from a far as he ordered the Temple [[Destruction of the Ledeve Jedi Temple|destroyed]] by the [[Confederacy of Independent Systems]]' ships in [[Orbit|orbit]]. While the Temple's structure was destroyed in the conflagration, the [[Vergence|Force nexus]] at its core persisted after Grievous departed.[^AOR-Grievous-2]
 
 ## Appearances
 

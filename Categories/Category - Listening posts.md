@@ -1,18 +1,25 @@
 ---
 title: "Category:Listening posts"
+aliases:
+  - "Category:Listening posts"
+source: "https://starwars.fandom.com/wiki/Category:Listening_posts"
+revision: 15633104
+archived: 2026-12-22
+categories:
+  - "[[Category - Communications sensors]]"
+  - "[[Category - Emplacement sensors]]"
+  - "[[Category - Military bases by type]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Listening posts
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
 ## Pages in this category (43)
 
 - [[Abandoned listening post]]
-- [[AX-235]]
+- [[Ax-235]]
 - [[Balmorran resistance listening post]]
 - [[Bothan listening post]]
 - [[Captain Terro's listening post]]

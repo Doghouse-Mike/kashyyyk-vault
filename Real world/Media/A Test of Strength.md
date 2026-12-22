@@ -1,8 +1,8 @@
 ---
 title: "A Test of Strength"
 source: "https://starwars.fandom.com/wiki/A_Test_of_Strength"
-revision: 15677314
-archived: 2026-12-02
+revision: 15904975
+archived: 2026-12-21
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - Canon media]]"
@@ -136,7 +136,7 @@ Droid models
 
 Canon droids
 
-| - [[Architect droid]] (First appearance)   - [[Mark IV architect droid]] (First appearance) - [[Astromech droid]]   - [[R-series]]     - [[R2-series astromech droid]] - [[Training droid]]   - [[Remote]]     - [[Marksman-H training remote]] |
+| - [[Architect droid]] (First appearance)   - [[Mark IV architect droid]] (First appearance) - [[Astromech droid]]   - [[R-series]]     - [[R2-series astromech droid]] - [[Training droid]]   - [[Remote]]     - [[Marksman-series Remote]]       - [[Marksman-H training remote]] |
 | --- |
 
 Legends droids
@@ -225,7 +225,7 @@ Canon miscellanea
 
 Legends miscellanea
 
-| - [[Black onk - Legends\|Black onk]] (First mentioned) - [[Brylark tree - Legends\|Brylark tree]] (First appearance) - [[Desevrar Infantry helmet]] - [[Lightsaber crystal - Legends\|Lightsaber crystal]] - [[Piercing - Legends\|Earring]] - [[Goggles - Legends\|Goggles]] - [[Pastillion ore - Legends\|Pastillion ore]] (First mentioned) - [[Pauldron - Legends\|Pauldron]] - [[The Force - Legends\|The Force]]   - [[Telekinesis - Legends\|Telekinesis]] - [[Whirlwind of Destiny - Legends\|Whirlwind of Destiny]] (First appearance) |
+| - [[Black onk - Legends\|Black onk]] (First mentioned) - [[Brylark tree - Legends\|Brylark tree]] (First appearance) - [[Desevrar Infantry helmet]] - [[Lightsaber crystal - Legends\|Lightsaber crystal]] - [[Piercing - Legends\|Earring]] - [[Goggles - Legends\|Goggles]]   - [[Old Republic symbol - Legends\|Old Republic symbol]] - [[Pastillion ore - Legends\|Pastillion ore]] (First mentioned) - [[Pauldron - Legends\|Pauldron]] - [[The Force - Legends\|The Force]]   - [[Telekinesis - Legends\|Telekinesis]] - [[Whirlwind of Destiny - Legends\|Whirlwind of Destiny]] (First appearance) |
 | --- |
 
 ## Sources

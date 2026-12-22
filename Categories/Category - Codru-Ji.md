@@ -1,11 +1,22 @@
 ---
 title: "Category:Codru-Ji"
+aliases:
+  - "Category:Codru-Ji"
+source: "https://starwars.fandom.com/wiki/Category:Codru-Ji"
+revision: 11960317
+archived: 2026-12-21
+categories:
+  - "[[Category - Codru-Ji culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Codru-Ji]].
 
-# Codru-Ji
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie%3DCodru-Ji)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

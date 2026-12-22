@@ -1,11 +1,22 @@
 ---
 title: "Category:Lakes"
+aliases:
+  - "Category:Lakes"
+source: "https://starwars.fandom.com/wiki/Category:Lakes"
+revision: 15407515
+archived: 2026-12-22
+categories:
+  - "[[Category - Bodies of water]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Lake (disambiguation)|Lakes]] of [[The galaxy - Legends|the galaxy]].
 
-# Lakes
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Seen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lagos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lacs)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

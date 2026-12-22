@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 108"
 aliases:
   - "Star Wars - The Official Magazine 108"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_108"
-revision: 15166599
-archived: 2026-12-03
+revision: 15890644
+archived: 2026-12-21
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -68,3 +68,7 @@ Newsstand cover
    [Star Wars - Das offizielle Magazin 108](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-108-ydoswm00422) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230204025635/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-108-ydoswm00422))
 
 \
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_108)

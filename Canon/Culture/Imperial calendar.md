@@ -4,8 +4,8 @@ aliases:
   - "AFE"
   - "BFE"
 source: "https://starwars.fandom.com/wiki/Imperial_calendar"
-revision: 15813442
-archived: 2026-12-02
+revision: 15885943
+archived: 2026-12-21
 categories:
   - "[[Category - Calendars]]"
   - "[[Category - Canon articles]]"
@@ -31,6 +31,7 @@ There were several dates recorded in this calendar:
 
 ### Before the Formation of the Galactic Empire
 
+- **65 BFE**: Birth of Sheeve Palpatine[^Timelines-3]
 - **3 BFE**: [[First Battle of Geonosis]][^BTCTG-4]
 - **2 BFE**: [[Battle of Kamino]][^BTCTG-4]
 - **1 BFE**: [[Second Battle of Felucia]][^BTCTG-4]

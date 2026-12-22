@@ -1,8 +1,8 @@
 ---
 title: "Industrial Age"
 source: "https://starwars.fandom.com/wiki/Industrial_Age"
-revision: 15555973
-archived: 2026-12-02
+revision: 15886648
+archived: 2026-12-21
 categories:
   - "[[Category - Events during the Great Peace of the Republic]]"
   - "[[Category - Legends articles]]"
@@ -18,9 +18,9 @@ tags:
 > | **Chronological information** | |
 > | Years | [[200 BBY - Legends\|200 BBY]] |
 > | **Facts and statistics** | |
-> | Important events | [[Tiercam Dam]] construction |
+> | Important events | [[Tiercan Dam]] construction |
 
-The **Industrial Age** of [[Duro - Legends|Duro]] took place [[200 BBY - Legends|200 years]] before the [[Battle of Yavin - Legends|Battle of Yavin]], with the [[Tiercam Dam]] construction.
+The **Industrial Age** of [[Duro - Legends|Duro]] took place [[200 BBY - Legends|200 years]] before the [[Battle of Yavin - Legends|Battle of Yavin]], with the [[Tiercan Dam]] construction.
 
 ## Sources
 

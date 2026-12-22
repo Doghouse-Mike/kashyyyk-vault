@@ -1,11 +1,18 @@
 ---
 title: "Category:Ghost ships"
+aliases:
+  - "Category:Ghost ships"
+source: "https://starwars.fandom.com/wiki/Category:Ghost_ships"
+revision: 14092184
+archived: 2026-12-21
+categories:
+  - "[[Category - Starships by type]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ghost ships
+This category is for [[Ghost ship (2)|ghost ships]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

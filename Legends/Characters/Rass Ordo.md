@@ -1,8 +1,8 @@
 ---
 title: "Rass Ordo"
 source: "https://starwars.fandom.com/wiki/Rass_Ordo"
-revision: 15789397
-archived: 2026-12-02
+revision: 15897768
+archived: 2026-12-21
 categories:
   - "[[Category - Clan Ordo]]"
   - "[[Category - Humans]]"
@@ -62,6 +62,7 @@ Rass Ordo is a character from *[[Star Wars - The Old Republic|Star Wars: The Old
 
    [[Seeing Red|"Seeing Red"]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/news-article/20210714)) ([backup link](https://web.archive.org/web/20210714210938/https://www.swtor.com/info/news/news-article/20210714))
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 

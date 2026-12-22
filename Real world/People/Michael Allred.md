@@ -1,11 +1,10 @@
 ---
 title: "Michael Allred"
 source: "https://starwars.fandom.com/wiki/Michael_Allred"
-revision: 15877933
-archived: 2026-12-02
+revision: 15903916
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book cover artists]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
 kind: "People"
 tags:
   - fandom/starwars

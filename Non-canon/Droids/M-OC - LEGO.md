@@ -3,8 +3,8 @@ title: "M-OC/LEGO"
 aliases:
   - "M-OC/LEGO"
 source: "https://starwars.fandom.com/wiki/M-OC/LEGO"
-revision: 15686664
-archived: 2026-12-02
+revision: 15900828
+archived: 2026-12-21
 categories:
   - "[[Category - Droids of the Galactic Empire]]"
   - "[[Category - Droids with masculine programming]]"
@@ -35,7 +35,7 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Date created | Following the [[Skirmish on Coruscant (Kyber Saber)\|Skirmish on Coruscant]][^TOT-1] |
+> | Date created | Following the [[Clash on Coruscant - LEGO\|Clash on Coruscant]][^TOT-1] |
 > | Date destroyed | [[4 ABY]], [[DS-2 Death Star II Mobile Battle Station\|Death Star II]][^ROTROTJ-2] |
 > | Creator | [[Darth Sidious]][^Season-2-Announcement-3] |
 > | Model | [[Hunter droid - LEGO\|Hunter droid]][^Season-2-Announcement-3] |
@@ -52,7 +52,7 @@ tags:
 
 ### Origins
 
-Following the [[Skirmish on Coruscant (Kyber Saber)|skirmish]] on [[Coruscant]], Emperor Sheev Palpatine secretly commissioned a hunter droid called M-OC. The Emperor was frustrated with the incompetence of his minions and desired revenge against [[Rowan Freemaker - LEGO|Rowan Freemaker]] for stealing the [[Kyber Saber]] from him. The Emperor presented M-OC to his second-in-command [[Anakin Skywalker|Darth Vader]] and three other [[Imperial officer|Imperial officers]].[^TOT-1]
+Following the [[Clash on Coruscant - LEGO|skirmish]] on [[Coruscant]], Emperor Sheev Palpatine secretly commissioned a hunter droid called M-OC. The Emperor was frustrated with the incompetence of his minions and desired revenge against [[Rowan Freemaker - LEGO|Rowan Freemaker]] for stealing the [[Kyber Saber]] from him. The Emperor presented M-OC to his second-in-command [[Anakin Skywalker|Darth Vader]] and three other [[Imperial officer|Imperial officers]].[^TOT-1]
 
 ### Mission to Tibalt
 

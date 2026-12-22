@@ -1,11 +1,21 @@
 ---
 title: "Category:Justicars"
+aliases:
+  - "Category:Justicars"
+source: "https://starwars.fandom.com/wiki/Category:Justicars"
+revision: 13598129
+archived: 2026-12-22
+categories:
+  - "[[Category - Military personnel]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Justicars' Brigade]]
 
-# Justicars
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_de_la_Brigade_des_Justicars)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

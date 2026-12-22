@@ -1,11 +1,18 @@
 ---
 title: "Category:Endregaad locations"
+aliases:
+  - "Category:Endregaad locations"
+source: "https://starwars.fandom.com/wiki/Category:Endregaad_locations"
+revision: 15135918
+archived: 2026-12-21
+categories:
+  - "[[Category - Indrexu sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Endregaad locations
+This category is for locations on [[Endregaad]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

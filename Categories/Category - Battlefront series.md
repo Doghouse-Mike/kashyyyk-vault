@@ -1,11 +1,22 @@
 ---
 title: "Category:Battlefront series"
+aliases:
+  - "Category:Battlefront series"
+source: "https://starwars.fandom.com/wiki/Category:Battlefront_series"
+revision: 15390047
+archived: 2026-12-21
+categories:
+  - "[[Category - Computer and video games by series]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+The *Battlefront* series.
 
-# Battlefront series
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/S%C3%A9rie_Battlefront)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98%E1%83%90_Battlefront)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

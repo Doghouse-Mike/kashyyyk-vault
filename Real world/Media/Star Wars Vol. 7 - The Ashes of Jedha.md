@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Volume 7: The Ashes of Jedha"
   - "Star Wars Volume 7: The Ghosts of Jedha"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Vol._7:_The_Ashes_of_Jedha"
-revision: 14835144
-archived: 2026-12-03
+revision: 15896858
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -85,4 +85,5 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Star_Wars_Vol._7:_Las_Cenizas_de_Jedha)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%98_7:_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%A1_%E1%83%A4%E1%83%94%E1%83%A0%E1%83%A4%E1%83%9A%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA%EF%BC%9A%E3%82%B8%E3%82%A7%E3%83%80%E3%81%AE%E7%81%B0%E5%A1%B5)
 - [polski](https://www.ossus.pl/biblioteka/Star_Wars:_The_Ashes_of_Jedha_(wydanie_zbiorcze%29)

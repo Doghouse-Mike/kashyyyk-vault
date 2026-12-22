@@ -1,8 +1,8 @@
 ---
 title: "Halcyon's 275th anniversary cruise"
 source: "https://starwars.fandom.com/wiki/Halcyon's_275th_anniversary_cruise"
-revision: 15709983
-archived: 2026-12-02
+revision: 15886337
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cultural events]]"
@@ -21,11 +21,7 @@ tags:
 > | Date | [[34 ABY]][^Timelines-3] |
 > | Place | [[Chandrila]] — [[Batuu]][^GS-2] |
 
-The ***Halcyon*'s**
-
-```
-275th anniversary cruise took place from the [[Core Worlds|Core World]] [[Chandrila]] to the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Batuu]] at the [[Time|time]] of the [[First Order-Resistance War]][^GS-2] in [[34 ABY]].[^Timelines-3] The [[Musician|musician]] [[Gaya]] entertained guests during the cruise but also stole the [[Halcyon]]'s [[Singing stone (2)|singing stone]], the [[Hayananeya]], with their assistance, while [[First Order]] and [[Resistance]] forces also attempted to recruit guests to further their goals leading up to the [[Battle of Batuu]].[^GS-2]
-```
+The ***Halcyon*'s 275th anniversary cruise** took place from the [[Core Worlds|Core World]] [[Chandrila]] to the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Batuu]] at the [[Time|time]] of the [[First Order-Resistance War]][^GS-2] in [[34 ABY]].[^Timelines-3] The [[Musician|musician]] [[Gaya]] entertained guests during the cruise but also stole the *[[Halcyon]]*'s [[Singing stone (2)|singing stone]], the [[Hayananeya]], with their assistance, while [[First Order]] and [[Resistance]] forces also attempted to recruit guests to further their goals leading up to the [[Battle of Batuu]].[^GS-2]
 
 ## Appearances
 

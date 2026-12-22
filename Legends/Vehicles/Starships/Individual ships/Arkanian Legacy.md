@@ -1,8 +1,8 @@
 ---
 title: "Arkanian Legacy"
 source: "https://starwars.fandom.com/wiki/Arkanian_Legacy"
-revision: 15756357
-archived: 2026-12-02
+revision: 15893557
+archived: 2026-12-21
 categories:
   - "[[Category - Arkanian culture]]"
   - "[[Category - Capital ships]]"
@@ -192,8 +192,8 @@ The *Arkanian Legacy* first briefly appeared in [[Knights of the Old Republic 13
 [^karath-11]: "[[The Admiral's List - Karath Home Safely|The Admiral's List: Karath Home Safely]]" — [[Knights of the Old Republic 22|*Knights of the Old Republic* 22]]
 [^kotor49-12]: [[Knights of the Old Republic 49|*Knights of the Old Republic* 49]]
 [^kotor47-13]: [[Knights of the Old Republic 47|*Knights of the Old Republic* 47]]
-[^jjm-14]: [*Star Wars: Knights of the Old Republic #16*](https://www.farawaypress.com/comics/swknights/swkotor16.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211141748/https://www.farawaypress.com/comics/swknights/swkotor16.html))
-[^jjm2-15]: [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
+[^jjm-14]: [*Star Wars: Knights of the Old Republic #16*](https://www.farawaypress.com/comics/swknights/swkotor16.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141748/https://www.farawaypress.com/comics/swknights/swkotor16.html))
+[^jjm2-15]: [*Star Wars: Knights of the Old Republic #17*](https://www.farawaypress.com/comics/swknights/swkotor17.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140222032749/https://www.farawaypress.com/comics/swknights/swkotor17.html))
 [^DHBoards-16]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KNIGHTS OF THE OLD REPUBLIC #50 -- My only friend, the end!](https://archive.ph/7QYv1) by [[John Jackson Miller]] on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[February 27]], [[2010]]): "Peak capacity of Arkanian Legacy in the Handbook was the same as Neyland Stadium -- at least until they added seats again..."  ([original site](http://boards.darkhorse.com/viewtopic.php?t=16909&postdays=0&postorder=asc&start=30) is defunct)
 [^tennessee-17]: [John Jackson Miller: From Daily Beacon Editor to Star Fantasy Writer](https://cci.utk.edu/blog/2020/03/19/john-jackson-miller-editor-to-sci-fi-writer) on cci.utk.edu ([[March 19]], [[2020]]) ([backup link](https://archive.is/Di2H8))
 

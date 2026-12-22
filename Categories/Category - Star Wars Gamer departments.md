@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars Gamer departments"
+aliases:
+  - "Category:Star Wars Gamer departments"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Gamer_departments"
+revision: 14227007
+archived: 2026-12-22
+categories:
+  - "[[Category - Magazine departments]]"
+  - "[[Category - Star Wars Gamer articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Gamer departments
+This category is for recurring departments that appear in *[[Star Wars Gamer]]* magazine.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

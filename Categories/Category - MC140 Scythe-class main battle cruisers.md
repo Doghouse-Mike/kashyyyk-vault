@@ -1,11 +1,18 @@
 ---
 title: "Category:MC140 Scythe-class main battle cruisers"
+aliases:
+  - "Category:MC140 Scythe-class main battle cruisers"
+source: "https://starwars.fandom.com/wiki/Category:MC140_Scythe-class_main_battle_cruisers"
+revision: 14092581
+archived: 2026-12-22
+categories:
+  - "[[Category - Battlecruisers]]"
+  - "[[Category - Mon Calamari cruisers]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# MC140 Scythe-class main battle cruisers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

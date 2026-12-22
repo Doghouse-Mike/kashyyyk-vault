@@ -1,8 +1,8 @@
 ---
 title: "Sheryc Seka"
 source: "https://starwars.fandom.com/wiki/Sheryc_Seka"
-revision: 15294211
-archived: 2026-12-03
+revision: 15891067
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Legends articles]]"
@@ -14,6 +14,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Sheryc Seka
+> ![Sheryc Seka|250](https://static.wikia.nocookie.net/starwars/images/7/78/Sheryc_Seka.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Descriptive information** | |

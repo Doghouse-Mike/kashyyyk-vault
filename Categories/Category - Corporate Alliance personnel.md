@@ -1,11 +1,23 @@
 ---
 title: "Category:Corporate Alliance personnel"
+aliases:
+  - "Category:Corporate Alliance personnel"
+source: "https://starwars.fandom.com/wiki/Category:Corporate_Alliance_personnel"
+revision: 12273621
+archived: 2026-12-21
+categories:
+  - "[[Category - Businesspeople]]"
+  - "[[Category - Corporate Alliance]]"
+  - "[[Category - Individuals by company]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category for [[Corporate Alliance]] individuals.
 
-# Corporate Alliance personnel
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kurumsal_%C4%B0ttifak_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

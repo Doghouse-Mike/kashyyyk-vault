@@ -1,8 +1,8 @@
 ---
 title: "Duel near the Kesh Sith Temple"
 source: "https://starwars.fandom.com/wiki/Duel_near_the_Kesh_Sith_Temple"
-revision: 15765521
-archived: 2026-12-02
+revision: 15893665
+archived: 2026-12-21
 categories:
   - "[[Category - Battles during the post-Manderon period]]"
   - "[[Category - Battles in 4975 BBY]]"
@@ -127,7 +127,7 @@ The Duel near the Kesh Sith Temple serves as the main plot narrative of [[John J
 [^Secrets-6]: *[[Lost Tribe of the Sith - Secrets|Lost Tribe of the Sith: Secrets]]*
 [^Skyborn-7]: *[[Lost Tribe of the Sith - Skyborn|Lost Tribe of the Sith: Skyborn]]*
 [^Pantheon-8]: *[[Lost Tribe of the Sith - Pantheon|Lost Tribe of the Sith: Pantheon]]*
-[^Faraway-Press-9]: [Star Wars: Lost Tribe of the Sith Part 4: Savior"](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith4.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922093240/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith4.html))
+[^Faraway-Press-9]: [Star Wars: Lost Tribe of the Sith Part 4: Savior"](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith4.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922093240/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith4.html))
 
 In other languages
 

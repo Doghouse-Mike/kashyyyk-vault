@@ -28,10 +28,10 @@ native_species:
 imports:
   - "Foodstuffs"
   - "Technology"
-  - "Tourism"
 exports:
   - "Cloud cars"
   - "Tibanna"
+  - "Tourism"
 affiliation:
   - "[[Neo-Bespinian]]"
   - "[[Galactic Republic - Legends]]"
@@ -87,9 +87,9 @@ ruler_names:
 trade_goods:
   - "Foodstuffs"
   - "Technology"
-  - "Tourism"
   - "Cloud cars"
   - "Tibanna"
+  - "Tourism"
   - "Tibanna gas"
 eras_covered: 6
 summary_model: "gemma4:e4b"
@@ -132,8 +132,8 @@ tags:
 > **Affiliation:** [[Neo-Bespinian]], [[Galactic Republic - Legends]], [[Brotherhood of Darkness - Legends]], [[Confederacy of Independent Systems - Legends]], [[Galactic Empire - Legends]], [[New Republic - Legends]], [[Empire Reborn]], [[Reborn]], [[Imperial Remnant - Legends]], [[Galactic Federation of Free Alliances]], [[Five Worlds]], [[Darth Krayt's Galactic Empire]]  
 
 > [!tip] Trade & places
-> **Imports:** Foodstuffs, Technology, Tourism  
-> **Exports:** Cloud cars, Tibanna  
+> **Imports:** Foodstuffs, Technology  
+> **Exports:** Cloud cars, Tibanna, Tourism  
 > **Major cities:** [[Cloud City - Legends]], [[Capital - Legends]], [[Tibannopolis]], [[Ugnorgrad - Legends]]  
 > **Points of interest:** [[BesGas Three]], [[Bespin construction platform]], [[Cloud City - Legends]], [[Floating health spa]], [[Rethin Sea]], [[Tibanna gas platform]], [[Ugnaught Surface - Legends]]  
 

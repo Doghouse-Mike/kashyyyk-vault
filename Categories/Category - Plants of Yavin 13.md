@@ -1,11 +1,18 @@
 ---
 title: "Category:Plants of Yavin 13"
+aliases:
+  - "Category:Plants of Yavin 13"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Yavin_13"
+revision: 14969694
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Outer Rim Territories]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Yavin 13
+This category is for [[Plant|plants]] of [[Yavin 13]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

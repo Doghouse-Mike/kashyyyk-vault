@@ -1,11 +1,16 @@
 ---
 title: "Category:Labor camps"
+aliases:
+  - "Category:Labor camps"
+source: "https://starwars.fandom.com/wiki/Category:Labor_camps"
+revision: 15184949
+archived: 2026-12-22
+categories:
+  - "[[Category - Prisons]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Labor camps
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

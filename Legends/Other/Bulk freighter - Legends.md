@@ -6,8 +6,8 @@ aliases:
   - "Bulk Hauler"
   - "Bulk hauler"
 source: "https://starwars.fandom.com/wiki/Bulk_freighter/Legends"
-revision: 15759867
-archived: 2026-12-02
+revision: 15890280
+archived: 2026-12-21
 categories:
   - "[[Category - Freighter classifications]]"
   - "[[Category - Legends articles]]"
@@ -28,7 +28,7 @@ Bulk freighters were very costly to obtain and operate, but the payoffs for tran
 
 ## History
 
-While growing up on [[Pellezara station]], the young [[Tarrin Datch - Legends|Tarrin Datch]] was frequently tasked with moving cargo [[Freighter - Legends|freighters]] into parking slots while the [[Pilot - Legends|pilots]] waited for their [[Starship - Legends|ships]] to be serviced. During one such assignment, Datch used a bulk freighter to perform a miniature [[Koiogran turn]], destroying a dozen beacon pods in the process.[^GG3-1]
+While growing up on [[Pellezara station]], the young [[Tarrin Datch - Legends|Tarrin Datch]] was frequently tasked with moving cargo [[Freighter - Legends|freighters]] into parking slots while the [[Pilot - Legends|pilots]] waited for their [[Starship - Legends|ships]] to be serviced. During one such assignment, Datch used a bulk freighter to perform a miniature [[Koiogran turn - Legends|Koiogran turn]], destroying a dozen beacon pods in the process.[^GG3-1]
 
 ## Classes
 
@@ -59,4 +59,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Bulk_Freighter)
 
 - Related categories:
-- Bulk freighters
+- [[Category - Bulk freighters|Bulk freighters]]

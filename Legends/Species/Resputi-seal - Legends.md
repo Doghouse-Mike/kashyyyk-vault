@@ -3,8 +3,8 @@ title: "Resputi-seal/Legends"
 aliases:
   - "Resputi-seal/Legends"
 source: "https://starwars.fandom.com/wiki/Resputi-seal/Legends"
-revision: 15614468
-archived: 2026-12-03
+revision: 15893275
+archived: 2026-12-21
 categories:
   - "[[Category - Carnivorous creatures]]"
   - "[[Category - Creatures of Utapau]]"
@@ -36,7 +36,7 @@ tags:
 
 ## Behind the scenes
 
-Resputi-seals were first mentioned in the [[2005]] reference book [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]], which was written by [[Kerrie Dougherty]]. The book provided the names "resputi-seal" and "rasputi" for the creatures[^CL-2] but the [[2008]] reference book *[[The Complete Star Wars Encyclopedia]]* used the spelling "resputi" and so this article treats the "rasputi" spelling as an error.[^CSWE-1]
+Resputi-seals were first mentioned in the [[2005]] reference book [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]], which was written by [[Kerrie Dougherty]]. The book provided the names "resputi-seal" and "rasputi" for the creatures[^CL-2] but the [[2008]] reference book *[[The Complete Star Wars Encyclopedia]]* used the spelling "resputi,"[^CSWE-1] so this article treats the "rasputi" spelling as an error.
 
 ## Sources
 

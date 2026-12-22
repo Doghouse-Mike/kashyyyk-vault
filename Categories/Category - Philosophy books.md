@@ -1,11 +1,17 @@
 ---
 title: "Category:Philosophy books"
+aliases:
+  - "Category:Philosophy books"
+source: "https://starwars.fandom.com/wiki/Category:Philosophy_books"
+revision: 9546974
+archived: 2026-12-22
+categories:
+  - "[[Category - Books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Philosophy books
+Books about philosophy.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

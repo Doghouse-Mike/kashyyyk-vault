@@ -1,15 +1,22 @@
 ---
 title: "Category:Knights of Zakuul"
+aliases:
+  - "Category:Knights of Zakuul"
+source: "https://starwars.fandom.com/wiki/Category:Knights_of_Zakuul"
+revision: 12007666
+archived: 2026-12-22
+categories:
+  - "[[Category - Eternal Empire individuals]]"
+  - "[[Category - Force-sensitives]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Knights of Zakuul
+[[Knights of Zakuul]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (38)
+## Pages in this category (42)
 
 - [[Adan Tranik]]
 - [[Alus]]
@@ -17,6 +24,10 @@ tags:
 - [[Balan Karus]]
 - [[Balisk]]
 - [[Bellic Hondi]]
+- [[Category - Exarchs|Category:Exarchs]]
+- [[Category - Horizon Guard|Category:Horizon Guard]]
+- [[Category - Knight-Captains|Category:Knight-Captains]]
+- [[Category - Scions of Zakuul|Category:Scions of Zakuul]]
 - [[Dara Nadal]]
 - [[Darian Vir]]
 - [[Frem]]

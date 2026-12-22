@@ -1,15 +1,28 @@
 ---
 title: "Category:Outer Rim Territories sentient species"
+aliases:
+  - "Category:Outer Rim Territories sentient species"
+source: "https://starwars.fandom.com/wiki/Category:Outer_Rim_Territories_sentient_species"
+revision: 15538559
+archived: 2026-12-22
+categories:
+  - "[[Category - Sentient species by location]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sentience|sentient]] [[Species|species]] native to the [[Outer Rim Territories]].
 
-# Outer Rim Territories sentient species
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Especies_de_los_Territorios_del_Borde_Exterior)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%A0%E1%83%94_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%92%E1%83%9D%E1%83%9C%E1%83%98%E1%83%94%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C4%B1%C5%9F_Halka_B%C3%B6lgeleri_t%C3%BCrleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A0%D0%B0%D1%81%D0%B8_%D0%A2%D0%B5%D1%80%D0%B8%D1%82%D0%BE%D1%80%D1%96%D0%B9_%D0%97%D0%BE%D0%B2%D0%BD%D1%96%D1%88%D0%BD%D1%8C%D0%BE%D0%B3%D0%BE_%D0%9A%D1%96%D0%BB%D1%8C%D1%86%D1%8F)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (647)
+## Pages in this category (660)
 
 - [[Aar'aa]]
 - [[Aaricetrian]]
@@ -41,7 +54,7 @@ tags:
 - [[Ardennian]]
 - [[Argazdan]]
 - [[Argazdan - Legends|Argazdan/Legends]]
-- [[Arkudan]]
+- [[Arkudan - Legends|Arkudan/Legends]]
 - [[Askajian]]
 - [[Askajian - Legends|Askajian/Legends]]
 - [[Askhew]]
@@ -83,6 +96,19 @@ tags:
 - [[Cannolite]]
 - [[Cantrosian]]
 - [[Carosite]]
+- [[Category - Auril sector sentient species|Category:Auril sector sentient species]]
+- [[Category - Bheriz sector sentient species|Category:Bheriz sector sentient species]]
+- [[Category - Demetras sector sentient species|Category:Demetras sector sentient species]]
+- [[Category - Herios sector sentient species|Category:Herios sector sentient species]]
+- [[Category - Kallea sector sentient species|Category:Kallea sector sentient species]]
+- [[Category - Kathol sector sentient species|Category:Kathol sector sentient species]]
+- [[Category - Lol sector sentient species|Category:Lol sector sentient species]]
+- [[Category - Mandalore sector sentient species|Category:Mandalore sector sentient species]]
+- [[Category - Moddell sector sentient species|Category:Moddell sector sentient species]]
+- [[Category - Noonian sector sentient species|Category:Noonian sector sentient species]]
+- [[Category - Sentient species of Mon Cala|Category:Sentient species of Mon Cala]]
+- [[Category - Suolriep sector sentient species|Category:Suolriep sector sentient species]]
+- [[Category - Tunka sector sentient species|Category:Tunka sector sentient species]]
 - [[Cathar - Legends|Cathar/Legends]]
 - [[Centran]]
 - [[Chadra-Fan]]

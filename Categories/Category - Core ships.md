@@ -1,11 +1,15 @@
 ---
 title: "Category:Core ships"
+aliases:
+  - "Category:Core ships"
+source: "https://starwars.fandom.com/wiki/Category:Core_ships"
+revision: 15643242
+archived: 2026-12-21
+categories:
+  - "[[Category - Lucrehulk-class battleships]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Core ships
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Unidentified company"
 source: "https://starwars.fandom.com/wiki/Unidentified_company"
-revision: 15722624
-archived: 2026-12-03
+revision: 15895401
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Grand Army of the Republic companies]]"
@@ -49,4 +49,5 @@ A **company** of [[Clone scout trooper|clone scout troopers]] served within the 
 
 In other languages
 
+- [español](https://starwars.fandom.com/es/wiki/Compa%C3%B1%C3%ADa_no_identificada)
 - [Türkçe](https://starwarsturkiye.com/wiki/Tan%C4%B1mlanamayan_b%C3%B6l%C3%BCk)

@@ -1,11 +1,18 @@
 ---
 title: "Category:580 freighters"
+aliases:
+  - "Category:580 freighters"
+source: "https://starwars.fandom.com/wiki/Category:580_freighters"
+revision: 14076260
+archived: 2026-12-21
+categories:
+  - "[[Category - Ghtroc Industries products]]"
+  - "[[Category - Light freighters]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 580 freighters
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Pijali palace locations"
+aliases:
+  - "Category:Pijali palace locations"
+source: "https://starwars.fandom.com/wiki/Category:Pijali_palace_locations"
+revision: 11426456
+archived: 2026-12-22
+categories:
+  - "[[Category - Pijal locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pijali palace locations
+Locations within the [[Pijali palace]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

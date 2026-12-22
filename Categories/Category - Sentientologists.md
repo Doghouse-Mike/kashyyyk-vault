@@ -1,11 +1,20 @@
 ---
 title: "Category:Sentientologists"
+aliases:
+  - "Category:Sentientologists"
+source: "https://starwars.fandom.com/wiki/Category:Sentientologists"
+revision: 13594014
+archived: 2026-12-22
+categories:
+  - "[[Category - Scientists by field]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **[[Xenoanthropologist - Legends|sentientologists]]** (also referred to as sapientologists or anthropologists), [[Scientist - Legends|scientists]] who studied the [[Sentience - Legends|sentient]] [[Species - Legends|species]] of [[The galaxy - Legends|the galaxy]].
 
-# Sentientologists
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Duyarologlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Thrawn's army personnel"
+aliases:
+  - "Category:Thrawn's army personnel"
+source: "https://starwars.fandom.com/wiki/Category:Thrawn's_army_personnel"
+revision: 12212763
+archived: 2026-12-22
+categories:
+  - "[[Category - Thrawn's army]]"
+  - "[[Category - Thrawn's confederation personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thrawn's army personnel
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,21 @@
 ---
 title: "Category:Castaways"
+aliases:
+  - "Category:Castaways"
+source: "https://starwars.fandom.com/wiki/Category:Castaways"
+revision: 15568292
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Castaways (The Island)|Castaways]] of [[The Island|the Island]].
 
-# Castaways
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E6%BC%82%E6%B5%81%E8%80%85%E3%81%9F%E3%81%A1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

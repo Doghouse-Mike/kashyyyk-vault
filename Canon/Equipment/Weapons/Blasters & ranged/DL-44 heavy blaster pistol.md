@@ -3,8 +3,8 @@ title: "DL-44 heavy blaster pistol"
 aliases:
   - "DL-44"
 source: "https://starwars.fandom.com/wiki/DL-44_heavy_blaster_pistol"
-revision: 15707734
-archived: 2026-12-02
+revision: 15898556
+archived: 2026-12-21
 categories:
   - "[[Category - BlasTech Industries products]]"
   - "[[Category - Blaster rifles]]"
@@ -91,7 +91,7 @@ Han Solo made use of a modified DL-44 throughout his life.
 
 During the Clone Wars, the [[Mercenary|mercenary]] [[Droid|droid]] [[AD-W4]] used one while [[Operation on Hissrich|fighting]] [[Jedi Master]] [[Mace Windu]] on [[Hissrich]]. The [[Twi'lek]] [[Freedom Fighter]] [[Cham Syndulla]] wielded one such pistol as well.[^LoR-8] During the [[Imperial Era]], the [[Weequay]] [[Pirate|pirate]] [[Hondo Ohnaka]] used this model.[^Brothers-of-the-Broken-Horn-11] In the trenches of the [[Mimban Campaign|besieged]] planet [[Mimban]], the criminal [[Tobias Beckett]] made use of a [[Han's heavy blaster pistol|DL-44]]. Thereafter, he gave it to the young [[Smuggler|smuggler]] [[Han Solo]],[^Solo-3] who used it for the rest of his life.[^Episode-VII-22] [[Jedi]] [[Padawan]] [[Ezra Bridger]] owned a [[Ezra's heavy blaster pistol|DL-44]] during the [[Standard year|years]] leading up to the [[Battle of Yavin]].[^Steps-Into-Shadow-7] Rebel [[Pilot|pilots]] [[Biggs Darklighter]] and [[Wedge Antilles]] both carried this blaster pistol.[^SWGOH-23] Former rebel fighter [[Zaina]] wielded a modified DL-44 identified as the [[Veteran Blaster]] within the [[Grand Arena]] as a [[Hunter (Grand Arena)|Hunter]].[^SWH-17]
 
-When [[Ben Solo]] joined the [[Knights of Ren]], he was given a new uniform with a [[Holster|holster]] holding a blaster that looked exactly like his father's and uncle's.[^TRoKR3-14] During the [[Cold War]], [[Venisa Doza]] carried a DL-44 in a holster in her hip.[^Rendezvous-Point-15] [[Kazuda Xiono]] used a DL-44 on multiple occasions, one was given to him by [[Poe Dameron]] when they explored [[Station Theta Black]],[^Station-Theta-Black-24] and when they explored [[Sector Epsilon 51-3]] where Xiono used it to take out a [[Spider probe droid]].[^The-Core-Problem-25] [[Synara San]] toss Xiono a DL-44 that belonged to the [[Warbird gang]].[^The-Mutiny-26]
+When [[Ben Solo]] joined the [[Knights of Ren]], he was given a new uniform with a [[Holster|holster]] holding a blaster that looked exactly like his father's and uncle's.[^TRoKR3-14] During the [[Cold War]], [[Venisa Doza]] carried a DL-44 in a holster in her hip.[^Rendezvous-Point-15] [[Kazuda Xiono]] used a DL-44 on multiple occasions, one was given to him by [[Poe Dameron]] when they explored [[Station Theta Black]],[^Station-Theta-Black-24] and when they explored [[Sector Epsilon 51-3]] where Xiono used it to take out a [[Spider probe droid]].[^The-Core-Problem-25] [[Synara San]] tossed Xiono a DL-44 that belonged to the [[Warbird gang]].[^The-Mutiny-26]
 
 ## Behind the scenes
 

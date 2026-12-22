@@ -1,11 +1,18 @@
 ---
 title: "Category:Utegetu Nebula locations"
+aliases:
+  - "Category:Utegetu Nebula locations"
+source: "https://starwars.fandom.com/wiki/Category:Utegetu_Nebula_locations"
+revision: 14862138
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Wild Space locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Utegetu Nebula locations
+Locations in the [[Utegetu Nebula - Legends|Utegetu Nebula]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

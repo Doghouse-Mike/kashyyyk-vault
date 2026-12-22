@@ -1,15 +1,21 @@
 ---
 title: "Category:Dalnans"
+aliases:
+  - "Category:Dalnans"
+source: "https://starwars.fandom.com/wiki/Category:Dalnans"
+revision: 9621105
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dalnans
+This category is for [[Dalnan|Dalnans]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (25)
+## Pages in this category (26)
 
 - [[Athul Taran]]
 - [[Garda]]
@@ -32,6 +38,7 @@ tags:
 - [[Treze's baby]]
 - [[Unidentified Dalnan governor]]
 - [[Unidentified human woman (Dalna)]]
+- [[Unidentified Trandoshan woman]]
 - [[Weft]]
 - [[Yvanna]]
 - [[Yvanna's husband]]

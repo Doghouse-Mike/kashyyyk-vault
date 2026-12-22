@@ -1,15 +1,21 @@
 ---
 title: "Category:Disruptor pistols"
+aliases:
+  - "Category:Disruptor pistols"
+source: "https://starwars.fandom.com/wiki/Category:Disruptor_pistols"
+revision: 13649881
+archived: 2026-12-21
+categories:
+  - "[[Category - Disruptor weaponry]]"
+  - "[[Category - Energy pistols]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Disruptor pistols
+This category is for [[Disruptor pistol - Legends|disruptor pistols]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (39)
+## Pages in this category (40)
 
 - [[A-211 Fusion-X disruptor]]
 - [[A-212 rotary disruptor]]
@@ -20,6 +26,7 @@ tags:
 - [[BH-26 fusion disruptor]]
 - [[BH-31 Night Hunter disruptor]]
 - [[C-56 laser disruptor]]
+- [[Category - Heavy disruptor pistols|Category:Heavy disruptor pistols]]
 - [[D-315 combat disruptor]]
 - [[D-416 Rampage disruptor]]
 - [[Dashade sonic disruptor]]

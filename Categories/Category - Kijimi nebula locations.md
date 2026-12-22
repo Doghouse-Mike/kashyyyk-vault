@@ -1,11 +1,17 @@
 ---
 title: "Category:Kijimi nebula locations"
+aliases:
+  - "Category:Kijimi nebula locations"
+source: "https://starwars.fandom.com/wiki/Category:Kijimi_nebula_locations"
+revision: 14881647
+archived: 2026-12-22
+categories:
+  - "[[Category - Bryx sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kijimi nebula locations
+Locations in the [[Kijimi Nebula]] located in the [[Kijimi system]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

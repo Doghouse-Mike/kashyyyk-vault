@@ -1,11 +1,17 @@
 ---
 title: "Category:Graith locations"
+aliases:
+  - "Category:Graith locations"
+source: "https://starwars.fandom.com/wiki/Category:Graith_locations"
+revision: 12804279
+archived: 2026-12-21
+categories:
+  - "[[Category - Goroth Prime locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Graith locations
+For all locations within the [[O'beki|o'beki]] of [[Graith]] on [[Goroth Prime - Legends|Goroth Prime]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

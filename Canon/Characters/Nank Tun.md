@@ -1,15 +1,15 @@
 ---
 title: "Nank Tun"
 source: "https://starwars.fandom.com/wiki/Nank_Tun"
-revision: 15821073
-archived: 2026-12-02
+revision: 15898195
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Clerical workers and assistants]]"
   - "[[Category - Confederacy of Independent Systems bureaucrats]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Ualaq]]"
 counterpart: "[[Nank Tun - Legends]]"
 skin_color:
   - "Brown"
@@ -28,14 +28,14 @@ tags:
 > | **Biographical information** | |
 > | Died | [[19 BBY]], [[Mustafar]][^Timelines-1] |
 > | **Descriptive information** | |
-> | Species | [[Aqualish]][^VE-2] |
+> | Species | [[Aqualish]] ([[Ualaq]])[^VE-2] |
 > | Hair color | [[Color\|Red]][^VE-2] |
 > | Eye color | Black[^VE-2] |
 > | Skin color | Brown[^VE-2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Confederacy of Independent Systems]][^ROTS-3] |
 
-**Nank Tun** was an [[Aqualish]] who served as an [[Aide|aide]] to [[Senator]] [[Po Nudo]] throughout the [[Clone Wars]].
+**Nank Tun** was an [[Ualaq]] [[Aqualish]] who served as an [[Aide|aide]] to [[Senator]] [[Po Nudo]] throughout the [[Clone Wars]].
 
 ## Biography
 
@@ -65,3 +65,4 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Nank_Tun)
 - [français](https://starwars.fandom.com/fr/wiki/Nank_Tun)
+- [polski](https://www.ossus.pl/biblioteka/Nank_Tun)

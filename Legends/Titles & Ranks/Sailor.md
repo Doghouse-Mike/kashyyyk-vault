@@ -1,8 +1,8 @@
 ---
 title: "Sailor"
 source: "https://starwars.fandom.com/wiki/Sailor"
-revision: 14987995
-archived: 2026-12-03
+revision: 15892367
+archived: 2026-12-21
 categories:
   - "[[Category - Aquatic transport occupations]]"
   - "[[Category - Legends articles]]"
@@ -15,6 +15,7 @@ A **sailor** was any individual who worked aboard, or derived entertainment from
 
 ## Appearances
 
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[The Spira Regatta]]" — [[Star Wars Adventure Journal 1|*Star Wars Adventure Journal* 1]] (reprinted in [[The Best of the Star Wars Adventure Journal, Issues 1-4|*The Best of the Star Wars Adventure Journal*, Issues 1-4]]) (First appearance)

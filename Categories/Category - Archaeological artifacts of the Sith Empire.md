@@ -1,18 +1,25 @@
 ---
 title: "Category:Archaeological artifacts of the Sith Empire"
+aliases:
+  - "Category:Archaeological artifacts of the Sith Empire"
+source: "https://starwars.fandom.com/wiki/Category:Archaeological_artifacts_of_the_Sith_Empire"
+revision: 13604918
+archived: 2026-12-21
+categories:
+  - "[[Category - Sith artifacts]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Archaeological artifacts of the Sith Empire
+This category is for **[[Archaeology - Legends|archaeological]] artifacts** of the [[Sith Empire - Legends|Sith Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (40)
+## Pages in this category (41)
 
 - [[Ancient Sith armor (2)|Ancient Sith armor]]
 - [[Bo Vanda's holocron]]
+- [[Category - Tulak Hord's artifacts|Category:Tulak Hord's artifacts]]
 - [[Dark Holocron]]
 - [[Dor Gal-ram and Horak-mul's tablets]]
 - [[Dramath the Second's datacron]]

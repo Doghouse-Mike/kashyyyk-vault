@@ -1,11 +1,18 @@
 ---
 title: "Category:Path compound locations"
+aliases:
+  - "Category:Path compound locations"
+source: "https://starwars.fandom.com/wiki/Category:Path_compound_locations"
+revision: 13136612
+archived: 2026-12-22
+categories:
+  - "[[Category - Dalna locations]]"
+  - "[[Category - Path of the Open Hand locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Path compound locations
+This category is for locations in the [[Path compound]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

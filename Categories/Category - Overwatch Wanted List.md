@@ -1,11 +1,17 @@
 ---
 title: "Category:Overwatch Wanted List"
+aliases:
+  - "Category:Overwatch Wanted List"
+source: "https://starwars.fandom.com/wiki/Category:Overwatch_Wanted_List"
+revision: 14780213
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Overwatch Wanted List
+Individuals on the [[Overwatch]] Wanted list.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

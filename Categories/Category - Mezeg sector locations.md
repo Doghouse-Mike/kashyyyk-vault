@@ -1,11 +1,18 @@
 ---
 title: "Category:Mezeg sector locations"
+aliases:
+  - "Category:Mezeg sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Mezeg_sector_locations"
+revision: 15143692
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mezeg sector locations
+Locations in the [[Mezeg sector - Legends|Mezeg sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,38 @@
 ---
 title: "Category:Sentient species"
+aliases:
+  - "Category:Sentient species"
+source: "https://starwars.fandom.com/wiki/Category:Sentient_species"
+revision: 15673210
+archived: 2026-12-22
+categories:
+  - "[[Category - Society]]"
+  - "[[Category - Species by sentience]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sentience|sentient]] species in [[The galaxy|the galaxy]].
 
-# Sentient species
+This does not include species that belong to [[Category - Creatures|Category:Creatures]] or [[Category - Plants|Category:Plants]].
+
+For a category of individuals sorted by species, see [[Category - Individuals by species|Category:Individuals by species]]
+
+In other languages
+
+- [български](https://starwars.fandom.com/bg/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A0%D0%B0%D1%81%D0%B8)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Spezies)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Especies_inteligentes)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Esp%C3%A8ces_intelligentes)
+- [한국어](https://starwars.fandom.com/ko/wiki/%EB%B6%84%EB%A5%98:%EC%A7%80%EC%A0%81_%EC%83%9D%EB%AA%85%EC%B2%B4)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Specie_senzienti)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%9D%E1%83%9C%E1%83%98%E1%83%94%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [română](https://starwars.fandom.com/ro/wiki/Categorie:Specii)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Duyarl%C4%B1_t%C3%BCrler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (847)
+## Pages in this category (856)
 
 - [[Ab'Ugartte]]
 - [[Abron Mar's species]]
@@ -34,6 +57,7 @@ tags:
 - [[Arakhyn]]
 - [[Archyr Beil's species]]
 - [[Argiopid]]
+- [[Arkudan (2)|Arkudan]]
 - [[Armalat]]
 - [[Armo Malou's species]]
 - [[Arobernos]]
@@ -78,6 +102,13 @@ tags:
 - [[Caphex]]
 - [[Carto Deeves' species]]
 - [[Caspus Pillar's species]]
+- [[Category - Extinct sentient species|Category:Extinct sentient species]]
+- [[Category - Fictional sentient species|Category:Fictional sentient species]]
+- [[Category - Hybrid sentient species|Category:Hybrid sentient species]]
+- [[Category - Sentient species by ability|Category:Sentient species by ability]]
+- [[Category - Sentient species by biology|Category:Sentient species by biology]]
+- [[Category - Sentient species by location|Category:Sentient species by location]]
+- [[Category - Sentient species by society|Category:Sentient species by society]]
 - [[Celantes]]
 - [[Celestial - Legends|Celestial/Legends]]
 - [[Cemas]]
@@ -347,6 +378,7 @@ tags:
 - [[Pascwa]]
 - [[Passar]]
 - [[Pau'an and Utai precursor species]]
+- [[Pau'an and Utai precursor species - Legends|Pau'an and Utai precursor species/Legends]]
 - [[Peeples's species]]
 - [[Pendago]]
 - [[Penguin]]

@@ -1,11 +1,17 @@
 ---
 title: "Category:Darklighter family"
+aliases:
+  - "Category:Darklighter family"
+source: "https://starwars.fandom.com/wiki/Category:Darklighter_family"
+revision: 14118807
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Darklighter family
+This category is for members of the [[Darklighter family - Legends|Darklighter family]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

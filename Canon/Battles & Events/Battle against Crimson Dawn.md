@@ -1,8 +1,8 @@
 ---
 title: "Battle against Crimson Dawn"
 source: "https://starwars.fandom.com/wiki/Battle_against_Crimson_Dawn"
-revision: 15804227
-archived: 2026-12-02
+revision: 15885566
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of the War against the Sith]]"
   - "[[Category - Canon articles]]"
@@ -16,7 +16,7 @@ tags:
 >
 > | | |
 > |---|---|
-> | Previous | [[Mission to a dark side hellscape]][^Hidden-Empire-1-1] |
+> | Previous | [[Mission to the Pit of Kerang]][^Hidden-Empire-1-1] |
 > | Next | [[Battle against the Orphans]][^Hidden-Empire-3-2] |
 > | Conflict | [[War against the Sith]][^Hidden-Empire-1-1] |
 > | Date | Between [[3 ABY]] and [[4 ABY]][^Date-3] |

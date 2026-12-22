@@ -1,11 +1,21 @@
 ---
 title: "Category:Phlogs"
+aliases:
+  - "Category:Phlogs"
+source: "https://starwars.fandom.com/wiki/Category:Phlogs"
+revision: 15171875
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Phlog - Legends|Phlogs]].
 
-# Phlogs
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Phloglar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

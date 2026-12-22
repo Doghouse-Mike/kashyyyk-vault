@@ -1,11 +1,14 @@
 ---
 title: "Category:Cut content from Star Wars: Knights of the Old Republic"
+aliases:
+  - "Category:Cut content from Star Wars: Knights of the Old Republic"
+source: "https://starwars.fandom.com/wiki/Category:Cut_content_from_Star_Wars:_Knights_of_the_Old_Republic"
+revision: 14074048
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cut content from Star Wars: Knights of the Old Republic
+Cut content from *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

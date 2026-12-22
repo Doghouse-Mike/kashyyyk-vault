@@ -12,8 +12,8 @@ aliases:
   - "X-wing vs. TIE Fighter"
   - "XvT"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_X-Wing_vs._TIE_Fighter"
-revision: 15828297
-archived: 2026-12-03
+revision: 15897545
+archived: 2026-12-21
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Legends media]]"

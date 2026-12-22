@@ -4,8 +4,8 @@ aliases:
   - "Ko Sornell"
   - "Sornell"
 source: "https://starwars.fandom.com/wiki/Koblus_Sornell"
-revision: 14400278
-archived: 2026-12-02
+revision: 15893609
+archived: 2026-12-21
 categories:
   - "[[Category - Clan Sornell]]"
   - "[[Category - Devaronians]]"
@@ -61,7 +61,7 @@ During a [[Taris Siege|siege]] on the planet [[Taris - Legends|Taris]], Sornell 
 
 ## External links
 
-- [*Knights of the Old Republic — War #2*](https://www.farawaypress.com/comics/swkotorwar/swkotorwar2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160701051137/https://www.farawaypress.com/comics/swkotorwar/swkotorwar2.html))
+- [*Knights of the Old Republic — War #2*](https://www.farawaypress.com/comics/swkotorwar/swkotorwar2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160701051137/https://www.farawaypress.com/comics/swkotorwar/swkotorwar2.html))
 
 In other languages
 

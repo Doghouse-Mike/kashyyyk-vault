@@ -3,8 +3,8 @@ title: "Jakker-Sun/Legends"
 aliases:
   - "Jakker-Sun/Legends"
 source: "https://starwars.fandom.com/wiki/Jakker-Sun/Legends"
-revision: 15262012
-archived: 2026-12-02
+revision: 15904610
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Ithorians]]"
@@ -38,8 +38,8 @@ During the [[Senate hostage crisis - Legends|Senate hostage crisis]], Jakker-Sun
 ## Appearances
 
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast Strikes Back]]"
-- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lightsaber Lost]]" (Appears in "Newsreel" only)
-- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]" (Appears in "Newsreel" only)
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lightsaber Lost]]" (In flashback(s))
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]" (In flashback(s))
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Duchess of Mandalore]]"
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sphere of Influence]]"
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Evil Plans]]"

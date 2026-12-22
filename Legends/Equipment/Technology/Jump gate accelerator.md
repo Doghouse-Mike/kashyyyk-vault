@@ -1,8 +1,8 @@
 ---
 title: "Jump gate accelerator"
 source: "https://starwars.fandom.com/wiki/Jump_gate_accelerator"
-revision: 15773443
-archived: 2026-12-02
+revision: 15890937
+archived: 2026-12-21
 categories:
   - "[[Category - Hyperspace technology]]"
   - "[[Category - Legends articles]]"
@@ -17,7 +17,7 @@ A **jump gate accelerator** was a device that was used with a [[Hyperspace beaco
 
 - ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800)
 
-   [New Xim Exhibit to Tour](https://web.archive.org/web/20130728110928/http://www.holonetnews.com/47/life/13314_4.html) — [[HoloNet News Vol. 531 47|*HoloNet News Vol. 531* #47]]  ([original site](http://www.holonetnews.com/47/life/13314_4.html) is defunct)
+   [New Xim Exhibit to Tour](https://web.archive.org/web/20130728110928/http://www.holonetnews.com/47/life/13314_4.html) — [[HoloNet News Vol. 531 47|*HoloNet News Vol. 531* #47]]  ([original site](http://www.holonetnews.com/47/life/13314_4.html) is defunct) (First mentioned)
 
 ## Sources
 

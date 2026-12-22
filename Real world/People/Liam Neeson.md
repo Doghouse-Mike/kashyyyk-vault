@@ -1,8 +1,8 @@
 ---
 title: "Liam Neeson"
 source: "https://starwars.fandom.com/wiki/Liam_Neeson"
-revision: 15798356
-archived: 2026-12-02
+revision: 15888924
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Qui-Gon Jinn]]"
   - "[[Category - Star Wars - Episode I The Phantom Menace actors]]"
@@ -20,21 +20,24 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[June 7]], [[1950s#1952\|1952]], [Ballymena](https://en.wikipedia.org/wiki/Ballymena), [County Antrim](https://en.wikipedia.org/wiki/County_Antrim), [Northern Ireland](https://en.wikipedia.org/wiki/Northern_Ireland)[^Brittanica-1] |
+> | Nationality | [Northern Irish](https://en.wikipedia.org/wiki/People_of_Northern_Ireland)[^Brittanica-1] |
 > | **Career** | |
-> | Occupation | Actor |
+> | Occupation | Actor[^Brittanica-1] |
 
 > "*Liam Neeson is a master Jedi, the center of the movie—just like Alec Guinness was in the first movie. When you start to cast a character like this, you think, ‘Where are we going to find another Alec Guinness? Where are we going to find someone with that kind of nobility, that kind of strength, and that kind of center?’ Liam was the guy who could do it. There wasn’t anybody else who could do it. And when we saw him in the part, it was like, ‘Of course. It’s a natural’ He had the presence we needed. He was tall and very strong, with a powerful nature. And like Alec Guinness in the original movies, he was an actor that other members of the cast looked up to.*"
 >
 > ―George Lucas
 >
 
-**Liam Neeson** played the role of [[Jedi Master]] [[Qui-Gon Jinn]] in the [[1999]] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]. He has since voiced the character in various *[[Star Wars]]* projects, including [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*, [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], and [[Star Wars - Tales of the Jedi (television series)|*Tales of the Jedi*]]. He returned to physically portray the character in a scene in the [[Disney+]] series *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]*.
+**Liam Neeson** (born [[June 7]], [[1950s#1952|1952]], in [Ballymena](https://en.wikipedia.org/wiki/Ballymena), [County Antrim](https://en.wikipedia.org/wiki/County_Antrim), [Northern Ireland](https://en.wikipedia.org/wiki/Northern_Ireland)), is a [Northern Irish](https://en.wikipedia.org/wiki/People_of_Northern_Ireland) actor[^Brittanica-1] who played the role of [[Jedi Master]] [[Qui-Gon Jinn]] in the [[1999]] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]. He has since voiced the character in various *[[Star Wars]]* projects, including [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*, [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], and [[Star Wars - Tales of the Jedi (television series)|*Tales of the Jedi*]]. He returned to physically portray the character in a scene in the [[Disney+]] series *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]*.
 
 ## Biography
 
 ### Early life and career
 
-Liam Neeson rose to prominence as an actor after being cast in the [[1980]] film [*Excalibur*](https://en.wikipedia.org/wiki/Excalibur_(film%29). In [[1993]], his performance as [Oskar Schindler](https://en.wikipedia.org/wiki/Oskar_Schindler) in the [[Steven Spielberg]]-directed film [*Schindler's List*](https://en.wikipedia.org/wiki/Schindler%27s_List) was widely acclaimed and nominated for numerous accolades, including the [Academy Award for Best Actor in a Leading Role](https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actor_in_a_Leading_Role).[^SW-bio-2] He went on to become an international star with roles such as [*Rob Roy*](https://en.wikipedia.org/wiki/Rob_Roy_(1995_film%29) ([[1995]]) and [*Michael Collins*](https://en.wikipedia.org/wiki/Michael_Collins_(film%29) ([[1996]]).[^Making-1]
+Liam Neeson rose to prominence as an actor after being cast in the [[1980]] film [*Excalibur*](https://en.wikipedia.org/wiki/Excalibur_(film%29). In [[1993]], his performance as [Oskar Schindler](https://en.wikipedia.org/wiki/Oskar_Schindler) in the [[Steven Spielberg]]-directed film [*Schindler's List*](https://en.wikipedia.org/wiki/Schindler%27s_List) was widely acclaimed and nominated for numerous accolades, including the [Academy Award for Best Actor in a Leading Role](https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actor_in_a_Leading_Role).[^SW-bio-3] He went on to become an international star with roles such as [*Rob Roy*](https://en.wikipedia.org/wiki/Rob_Roy_(1995_film%29) ([[1995]]) and [*Michael Collins*](https://en.wikipedia.org/wiki/Michael_Collins_(film%29) ([[1996]]).[^Making-2]
 
 ### *The Phantom Menace*
 
@@ -45,9 +48,9 @@ Liam Neeson rose to prominence as an actor after being cast in the [[1980]] film
 > ―Liam Neeson
 >
 
-When writing the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]], [[George Lucas]] envisioned the role of [[Jedi Master]] [[Qui-Gon Jinn]] as played by an [American](https://en.wikipedia.org/wiki/Americans)[^Actors-and-characters-3] actor in his 60s. However, casting director [[Robin Gurland]] kept Neeson's name on the shortlist of possible actors, believing he could bring the mythic and spiritual qualities required for the character. As such, the filmmakers considered that the slightly younger Neeson would be more suitable in playing a [[Jedi]] warrior. When Lucas met with the actor for an interview, they mostly only discussed personal matters such as their children, avoiding *[[Star Wars]]* entirely. Neeson only mentioned that he would be interested in appearing in the film as the meeting concluded. Producer [[Rick McCallum]] was soon in touch and secured Neeson for the role. Lucas was thrilled, believing him to be one of the only actors who could match the noble presence that [[Alec Guinness]] had embodied in his performance as [[Obi-Wan Kenobi]] in the [[Original trilogy|original trilogy]] films. Neeson viewed the character as a "timeless sort of soul;" a [monk](https://en.wikipedia.org/wiki/Monk) skilled in martial arts while possessing a unique moral code. His preparation for the role included rewatching the original trilogy as well as [Seven Samurai](https://en.wikipedia.org/wiki/Seven_Samurai)[^Making-1] a 1954 film that had influenced the original trilogy.[^Making-of-Star-Wars-4] Neeson wanted to understand characters who showed great dignity and courage.[^Making-1]
+When writing the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]], [[George Lucas]] envisioned the role of [[Jedi Master]] [[Qui-Gon Jinn]] as played by an [American](https://en.wikipedia.org/wiki/Americans)[^Actors-and-characters-4] actor in his 60s. However, casting director [[Robin Gurland]] kept Neeson's name on the shortlist of possible actors, believing he could bring the mythic and spiritual qualities required for the character. As such, the filmmakers considered that the slightly younger Neeson would be more suitable in playing a [[Jedi]] warrior. When Lucas met with the actor for an interview, they mostly only discussed personal matters such as their children, avoiding *[[Star Wars]]* entirely. Neeson only mentioned that he would be interested in appearing in the film as the meeting concluded. Producer [[Rick McCallum]] was soon in touch and secured Neeson for the role. Lucas was thrilled, believing him to be one of the only actors who could match the noble presence that [[Alec Guinness]] had embodied in his performance as [[Obi-Wan Kenobi]] in the [[Original trilogy|original trilogy]] films. Neeson viewed the character as a "timeless sort of soul;" a [monk](https://en.wikipedia.org/wiki/Monk) skilled in martial arts while possessing a unique moral code. His preparation for the role included rewatching the original trilogy as well as [Seven Samurai](https://en.wikipedia.org/wiki/Seven_Samurai)[^Making-2] a 1954 film that had influenced the original trilogy.[^Making-of-Star-Wars-5] Neeson wanted to understand characters who showed great dignity and courage.[^Making-2]
 
-Prior to filming, Neeson was presented with a gilded box by Lucas, from which the actor chose his character's [[Qui-Gon Jinn's lightsaber|lightsaber]].[^Making-1]
+Prior to filming, Neeson was presented with a gilded box by Lucas, from which the actor chose his character's [[Qui-Gon Jinn's lightsaber|lightsaber]].[^Making-2]
 
 #### Filming
 
@@ -56,19 +59,19 @@ Prior to filming, Neeson was presented with a gilded box by Lucas, from which th
 > ―Liam Neeson, describing his first day of filming *The Phantom Menace*
 >
 
-The filming of *The Phantom Menace* commenced on [[June 26]], [[1997]]. Lucas commented that the reality of returning to making a *Star Wars* film hit him when Neeson first walked on set in his [[Jedi apparel|Jedi robes]].[^Making-1]
+The filming of *The Phantom Menace* commenced on [[June 26]], [[1997]]. Lucas commented that the reality of returning to making a *Star Wars* film hit him when Neeson first walked on set in his [[Jedi apparel|Jedi robes]].[^Making-2]
 
-Many of the film's sets were only built up as high as the heights of its cast as a cost-saving measure, with the remainder filled in with bluescreen effects. Neeson's height of 1.96 meters meant that the production cost an additional $150,000 for every scene he appeared in. Neeson acknowledged that the amount of visual effects on set could have been intimidating for the performers, but Lucas's involvement in its development and subsequent mastery put the cast at ease.[^Making-1]
+Many of the film's sets were only built up as high as the heights of its cast as a cost-saving measure, with the remainder filled in with bluescreen effects. Neeson's height of 1.96 meters meant that the production cost an additional $150,000 for every scene he appeared in. Neeson acknowledged that the amount of visual effects on set could have been intimidating for the performers, but Lucas's involvement in its development and subsequent mastery put the cast at ease.[^Making-2]
 
-Neeson's first day of shooting occurred on [[July 2]], alongside principal actors including [[Ewan McGregor]], playing Jinn's young [[Padawan]] Kenobi. The scene involved the characters arriving on the [[Planet|planet]] [[Coruscant]] to meet [[Supreme Chancellor]] [[Finis Valorum]], played by [[Terence Stamp]]. Neeson and McGregor were both ecstatic at their involvement in the *Star Wars* saga. Neeson also filmed a scene on that day where Jinn discusses [[Midi-chlorian|Midi-chlorians]] with a young [[Anakin Skywalker]], played by [[Jake Lloyd]]. He found Lucas's explanation of the science behind [[The Force|the Force]] "fascinating and believable."[^Making-1]
+Neeson's first day of shooting occurred on [[July 2]], alongside principal actors including [[Ewan McGregor]], playing Jinn's young [[Padawan]] Kenobi. The scene involved the characters arriving on the [[Planet|planet]] [[Coruscant]] to meet [[Supreme Chancellor]] [[Finis Valorum]], played by [[Terence Stamp]]. Neeson and McGregor were both ecstatic at their involvement in the *Star Wars* saga. Neeson also filmed a scene on that day where Jinn discusses [[Midi-chlorian|Midi-chlorians]] with a young [[Anakin Skywalker]], played by [[Jake Lloyd]]. He found Lucas's explanation of the science behind [[The Force|the Force]] "fascinating and believable."[^Making-2]
 
-Two weeks into the shooting schedule, a dinner scene was filmed in the [[Skywalker home]]. Neeson felt there was a subtle romantic chemistry between his character and Anakin's mother [[Shmi Skywalker Lars|Shmi Skywalker]], which he and actress [[Pernilla August]] were consciously aware of. Many scenes set on the [[Desert|desert]] planet [[Tatooine]] were shot in [[Tunisia]], [Africa](https://en.wikipedia.org/wiki/Africa). Neeson recalled filming being difficult due to the country's heat, but said that Lucas's seemingly unfazed disposition kept the crew from complaining.[^Making-1]
+Two weeks into the shooting schedule, a dinner scene was filmed in the [[Skywalker home]]. Neeson felt there was a subtle romantic chemistry between his character and Anakin's mother [[Shmi Skywalker Lars|Shmi Skywalker]], which he and actress [[Pernilla August]] were consciously aware of. Many scenes set on the [[Desert|desert]] planet [[Tatooine]] were shot in [[Tunisia]], [Africa](https://en.wikipedia.org/wiki/Africa). Neeson recalled filming being difficult due to the country's heat, but said that Lucas's seemingly unfazed disposition kept the crew from complaining.[^Making-2]
 
-The film's climactic [[Lightsaber duel|lightsaber duel]] was one of the last sequences to be filmed, and preparation involved long training sessions hosted by stunt coordinator [[Nick Gillard]] with Neeson, McGregor, and [[Ray Park]], who played Darth [[Maul]]. Gillard praised the two Jedi performers for their movement speed. Neeson commented that he could only recall two or three movements in a sequence at a time, while McGregor could perform up to twelve or thirteen. Gavin Hale served as Neeson's stand in. At the end of filming, Jinn's lightsaber was mounted for Neeson and given to him as a gift, which he found exhilarating.[^Making-1] McGregor has highlighted that he enjoyed working with Neeson on the film.[^17-year-5]
+The film's climactic [[Lightsaber duel|lightsaber duel]] was one of the last sequences to be filmed, and preparation involved long training sessions hosted by stunt coordinator [[Nick Gillard]] with Neeson, McGregor, and [[Ray Park]], who played Darth [[Maul]]. Gillard praised the two Jedi performers for their movement speed. Neeson commented that he could only recall two or three movements in a sequence at a time, while McGregor could perform up to twelve or thirteen. Gavin Hale served as Neeson's stand in. At the end of filming, Jinn's lightsaber was mounted for Neeson and given to him as a gift, which he found exhilarating.[^Making-2] McGregor has highlighted that he enjoyed working with Neeson on the film.[^17-year-6]
 
 ### Hommage
 
-The character of [[Liam]], a Jedi youngling appearing in the [[2002]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^Episode-II-6] was named in reference to Neeson.[^Episode-II-commentary-7]
+The character of [[Liam]], a Jedi youngling appearing in the [[2002]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^Episode-II-7] was named in reference to Neeson.[^Episode-II-commentary-8]
 
 ### Further appearances
 
@@ -77,9 +80,9 @@ The character of [[Liam]], a Jedi youngling appearing in the [[2002]] film [[Sta
 > ―Liam Neeson in 2024
 >
 
-Neeson's voice can be heard in [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]].[^Episode-II-6] He appeared in a vocal capacity as Jinn in [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]].[^Episode-IX-9]
+Neeson's voice can be heard in [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]].[^Episode-II-7] He appeared in a vocal capacity as Jinn in [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]].[^Episode-IX-10]
 
-Neeson spoke to director [[Deborah Chow]] and she told him that McGregor would reprise his role as Kenobi in a [[Star Wars - Obi-Wan Kenobi|series]]. She explained that when Kenobi was going through a journey, he reached out for help but Jinn was not there. Kenobi would finally see Jinn at the end of his journey. Neeson then said he was definitely onboard with the series.[^Return-10] He played Jinn as a [[Force spirit|Force ghost]] in the [[Part VI|sixth episode]].[^Part-VI-11] He enjoyed being reunited with McGregor and he thought Chow was a wonderful director.[^Return-10] Neeson also returned to voice Jinn in *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]*, with his son [[Micheál Richardson]] voicing a younger version of the character in the series as well. In [[2024]], in an interview with *Screen Rant*, Neeson officially ruled out appearing in live action again as Jinn due to his age.[^Interview-2024-8]
+Neeson spoke to director [[Deborah Chow]] and she told him that McGregor would reprise his role as Kenobi in a [[Star Wars - Obi-Wan Kenobi|series]]. She explained that when Kenobi was going through a journey, he reached out for help but Jinn was not there. Kenobi would finally see Jinn at the end of his journey. Neeson then said he was definitely onboard with the series.[^Return-11] He played Jinn as a [[Force spirit|Force ghost]] in the [[Part VI|sixth episode]].[^Part-VI-12] He enjoyed being reunited with McGregor and he thought Chow was a wonderful director.[^Return-11] Neeson also returned to voice Jinn in *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]*, with his son [[Micheál Richardson]] voicing a younger version of the character in the series as well. In [[2024]], in an interview with *Screen Rant*, Neeson officially ruled out appearing in live action again as Jinn due to his age.[^Interview-2024-9]
 
 ## Works
 
@@ -98,7 +101,7 @@ Neeson spoke to director [[Deborah Chow]] and she told him that McGregor would r
 | [[2022]] | "[[Part I]]" | *[[Star Wars - Obi-Wan Kenobi\|Star Wars: Obi-Wan Kenobi]]* | Qui-Gon Jinn | Footage from *The Phantom Menace*; uncredited |
 | 2022 | "[[Part III]]" | *Obi-Wan Kenobi* | Qui-Gon Jinn | Audio from *The Phantom Menace*; uncredited |
 | 2022 | "[[Part VI]]" | *Obi-Wan Kenobi* | Qui-Gon Jinn | Uncredited |
-| 2022 | "[[The Sith Lord]]" | [[Star Wars - Tales of the Jedi (television series)\|*Star Wars: Tales of the Jedi*]] | Qui-Gon Jinn[^The-Sith-Lord-12] |  |
+| 2022 | "[[The Sith Lord]]" | [[Star Wars - Tales of the Jedi (television series)\|*Star Wars: Tales of the Jedi*]] | Qui-Gon Jinn[^The-Sith-Lord-13] |  |
 
 ### Bibliography
 
@@ -141,18 +144,19 @@ Neeson spoke to director [[Deborah Chow]] and she told him that McGregor would r
 
 ## Notes and references
 
-[^Making-1]: *[[Star Wars - The Making of Episode I The Phantom Menace|Star Wars: The Making of Episode I The Phantom Menace]]*
-[^SW-bio-2]: [Cast: Liam Neeson](https://web.archive.org/web/20080422222807/https://www.starwars.com/bio/liamneeson.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/bio/liamneeson.html) is defunct)
-[^Actors-and-characters-3]: [Star Wars Episode I: Production Notes — The Actors and Characters - Part I](https://web.archive.org/web/20050228155458/https://www.starwars.com/episode-i/bts/production/f19990501/indexp4.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-i/bts/production/f19990501/indexp4.html) is defunct)
-[^Making-of-Star-Wars-4]: *[[The Making of Star Wars - The Definitive Story Behind the Original Film|The Making of Star Wars: The Definitive Story Behind the Original Film]]*
-[^17-year-5]: [Inside the 17-year journey to reunite Ewan McGregor and Hayden Christensen for *Obi-Wan Kenobi*](https://ew.com/tv/obi-wan-kenobi-ewan-mcgregor-hayden-christensen-cover-story) by Dalton Ross on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([[March 10]], [[2022]]) ([backup link](https://web.archive.org/web/20220310151626/https://ew.com/tv/obi-wan-kenobi-ewan-mcgregor-hayden-christensen-cover-story))
-[^Episode-II-6]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^Episode-II-commentary-7]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] DVD commentary
-[^Interview-2024-8]: [Liam Neeson Rules Out Qui-Gon Jinn's Live-Action Star Wars Return - But There's Still A Way He Could Be Back](https://screenrant.com/star-wars-liam-neeson-qui-gon-jinn-live-action-return) by Thomas Bacon on [*Screen Rant*](https://en.wikipedia.org/wiki/Screen_Rant) ([[March 23]], [[2024]]) ([backup link](https://web.archive.org/web/20240417014414/https://screenrant.com/star-wars-liam-neeson-qui-gon-jinn-live-action-return))
-[^Episode-IX-9]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
-[^Return-10]: *[[Obi-Wan Kenobi - A Jedi's Return|Obi-Wan Kenobi: A Jedi's Return]]*
-[^Part-VI-11]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part VI]]"
-[^The-Sith-Lord-12]: *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]* — "[[The Sith Lord]]"
+[^Brittanica-1]: [Liam Neeson](https://www.britannica.com/biography/Liam-Neeson) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260309200249/https://www.britannica.com/biography/Liam-Neeson))
+[^Making-2]: *[[Star Wars - The Making of Episode I The Phantom Menace|Star Wars: The Making of Episode I The Phantom Menace]]*
+[^SW-bio-3]: [Cast: Liam Neeson](https://web.archive.org/web/20080422222807/https://www.starwars.com/bio/liamneeson.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/bio/liamneeson.html) is defunct)
+[^Actors-and-characters-4]: [Star Wars Episode I: Production Notes — The Actors and Characters - Part I](https://web.archive.org/web/20050228155458/https://www.starwars.com/episode-i/bts/production/f19990501/indexp4.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-i/bts/production/f19990501/indexp4.html) is defunct)
+[^Making-of-Star-Wars-5]: *[[The Making of Star Wars - The Definitive Story Behind the Original Film|The Making of Star Wars: The Definitive Story Behind the Original Film]]*
+[^17-year-6]: [Inside the 17-year journey to reunite Ewan McGregor and Hayden Christensen for *Obi-Wan Kenobi*](https://ew.com/tv/obi-wan-kenobi-ewan-mcgregor-hayden-christensen-cover-story) by Dalton Ross on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([[March 10]], [[2022]]) ([backup link](https://web.archive.org/web/20220310151626/https://ew.com/tv/obi-wan-kenobi-ewan-mcgregor-hayden-christensen-cover-story))
+[^Episode-II-7]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+[^Episode-II-commentary-8]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] DVD commentary
+[^Interview-2024-9]: [Liam Neeson Rules Out Qui-Gon Jinn's Live-Action Star Wars Return - But There's Still A Way He Could Be Back](https://screenrant.com/star-wars-liam-neeson-qui-gon-jinn-live-action-return) by Thomas Bacon on [*Screen Rant*](https://en.wikipedia.org/wiki/Screen_Rant) ([[March 23]], [[2024]]) ([backup link](https://web.archive.org/web/20240417014414/https://screenrant.com/star-wars-liam-neeson-qui-gon-jinn-live-action-return))
+[^Episode-IX-10]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^Return-11]: *[[Obi-Wan Kenobi - A Jedi's Return|Obi-Wan Kenobi: A Jedi's Return]]*
+[^Part-VI-12]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part VI]]"
+[^The-Sith-Lord-13]: *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]* — "[[The Sith Lord]]"
 
 ## External links
 

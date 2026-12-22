@@ -7,8 +7,8 @@ aliases:
   - "Nespis VIII spaceport"
   - "Space City"
 source: "https://starwars.fandom.com/wiki/Nespis_VIII"
-revision: 15781871
-archived: 2026-12-02
+revision: 15889677
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Destroyed cities]]"
@@ -95,7 +95,7 @@ A [[Jenks (Imperial)|spy]] within the New Republic military leaked Mothma's loca
 
 ### Non-canon appearances
 
-- [[Lightsider (story)|*Lightsider*]] (Unpublished) (canceled)
+- [[Lightsider (story)|*Lightsider*]] (Canceled)
 
 ## Sources
 

@@ -1,11 +1,11 @@
 ---
 title: "Before the Rise"
 source: "https://starwars.fandom.com/wiki/Before_the_Rise"
-revision: 14910048
-archived: 2026-12-02
+revision: 15898281
+archived: 2026-12-21
 categories:
   - "[[Category - 2002 miscellaneous releases]]"
-  - "[[Category - Wizards of the Coast articles]]"
+  - "[[Category - Wizards.com web supplements]]"
 kind: "Media"
 tags:
   - fandom/starwars

@@ -1,8 +1,8 @@
 ---
 title: "Grebleips"
 source: "https://starwars.fandom.com/wiki/Grebleips"
-revision: 15534189
-archived: 2026-12-02
+revision: 15897818
+archived: 2026-12-21
 categories:
   - "[[Category - Asogians]]"
   - "[[Category - Canon articles]]"
@@ -46,8 +46,7 @@ In the new *[[Star Wars]]* [[Canon|canon]], Grebleips' name was first used in a 
 
 ## Sources
 
-
-   [Galactic Senate](https://web.archive.org/web/20140129020410/http://starwars.com/explore/encyclopedia/groups/galacticsenate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticsenate) is defunct) (Picture only)
+- [Galactic Senate](https://web.archive.org/web/20140129020410/http://starwars.com/explore/encyclopedia/groups/galacticsenate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticsenate) is defunct) (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Jedi Challenge!]]" — [[Star Wars Insider 161|*Star Wars Insider* 161]]

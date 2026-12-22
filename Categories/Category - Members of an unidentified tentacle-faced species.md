@@ -1,11 +1,18 @@
 ---
 title: "Category:Members of an unidentified tentacle-faced species"
+aliases:
+  - "Category:Members of an unidentified tentacle-faced species"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_an_unidentified_tentacle-faced_species"
+revision: 15587639
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Individuals of unidentified species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of an unidentified tentacle-faced species
+This category is for members of an [[Unidentified tentacle-faced species|unidentified tentacle-faced species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

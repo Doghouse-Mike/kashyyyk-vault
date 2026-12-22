@@ -1,11 +1,23 @@
 ---
 title: "Category:Civil wars"
+aliases:
+  - "Category:Civil wars"
+source: "https://starwars.fandom.com/wiki/Category:Civil_wars"
+revision: 11953656
+archived: 2026-12-21
+categories:
+  - "[[Category - Conflicts by type]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for civil wars.
 
-# Civil wars
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Guerras_civiles)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A5%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%9D_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0%C3%A7_sava%C5%9Flar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

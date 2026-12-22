@@ -1,11 +1,18 @@
 ---
 title: "Category:Fresia locations"
+aliases:
+  - "Category:Fresia locations"
+source: "https://starwars.fandom.com/wiki/Category:Fresia_locations"
+revision: 15117142
+archived: 2026-12-21
+categories:
+  - "[[Category - Fresia system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fresia locations
+This category is for locations on the [[Planet - Legends|planet]] [[Fresia - Legends|Fresia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

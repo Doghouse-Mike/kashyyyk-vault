@@ -1,11 +1,17 @@
 ---
 title: "Category:Songs by The Emperor's New Clothes"
+aliases:
+  - "Category:Songs by The Emperor's New Clothes"
+source: "https://starwars.fandom.com/wiki/Category:Songs_by_The_Emperor's_New_Clothes"
+revision: 12545304
+archived: 2026-12-22
+categories:
+  - "[[Category - Songs by artist]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Songs by The Emperor's New Clothes
+This category is for songs by the band [[The Emperor's New Clothes]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

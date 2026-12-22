@@ -3,8 +3,8 @@ title: "Kerra Holt"
 aliases:
   - "Kerra"
 source: "https://starwars.fandom.com/wiki/Kerra_Holt"
-revision: 15878710
-archived: 2026-12-02
+revision: 15893661
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -868,7 +868,7 @@ She later appeared as one of the three main point-of-view characters in Miller's
 [^SWKE9-17]: [[Knight Errant - Deluge 4|*Knight Errant: Deluge* 4]]
 [^SWKE11-18]: [[Knight Errant - Escape 1|*Knight Errant: Escape* 1]]
 [^SWKE15-19]: [[Knight Errant - Escape 5|*Knight Errant: Escape* 5]]
-[^JJM-20]: [*Star Wars: Knight Errant* (the novel!)](https://www.farawaypress.com/fiction/books/swknighterrantnovel.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20190118200754/https://www.farawaypress.com/fiction/books/swknighterrantnovel.html)) |
+[^JJM-20]: [*Star Wars: Knight Errant* (the novel!)](https://www.farawaypress.com/fiction/books/swknighterrantnovel.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20190118200754/https://www.farawaypress.com/fiction/books/swknighterrantnovel.html)) |
 | --- |
 
 In other languages

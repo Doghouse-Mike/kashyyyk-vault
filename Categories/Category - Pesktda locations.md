@@ -1,11 +1,17 @@
 ---
 title: "Category:Pesktda locations"
+aliases:
+  - "Category:Pesktda locations"
+source: "https://starwars.fandom.com/wiki/Category:Pesktda_locations"
+revision: 9287430
+archived: 2026-12-22
+categories:
+  - "[[Category - Garqi locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pesktda locations
+For locations in [[Pesktda]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

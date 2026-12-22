@@ -3,10 +3,10 @@ title: "Unidentified Andoan senator"
 aliases:
   - "Andoan senator"
 source: "https://starwars.fandom.com/wiki/Unidentified_Andoan_senator"
-revision: 15658865
-archived: 2026-12-03
+revision: 15893356
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
+  - "[[Category - Aquala]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Senators]]"

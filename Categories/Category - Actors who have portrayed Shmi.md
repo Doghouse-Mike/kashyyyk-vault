@@ -1,11 +1,17 @@
 ---
 title: "Category:Actors who have portrayed Shmi"
+aliases:
+  - "Category:Actors who have portrayed Shmi"
+source: "https://starwars.fandom.com/wiki/Category:Actors_who_have_portrayed_Shmi"
+revision: 15450494
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars actors by role]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Actors who have portrayed Shmi
+This category is for the performers in any film, video game, television series, or audio drama who can be seen or heard in the role of [[Shmi Skywalker Lars|Shmi Skywalker]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

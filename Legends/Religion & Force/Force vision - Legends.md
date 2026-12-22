@@ -10,8 +10,8 @@ aliases:
   - "Jedi Prophecies"
   - "Prophecy"
 source: "https://starwars.fandom.com/wiki/Force_vision/Legends"
-revision: 15793999
-archived: 2026-12-02
+revision: 15906021
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sense powers]]"
@@ -130,7 +130,7 @@ The [[Jedi Master - Legends|Jedi Master]] Yoda was able to see into the future t
 - [[Wolf Sazen]]
 - [[Scourge (Sith)|Scourge]]
 - [[Bastila Shan]]
-- [[Roan Shryne]]
+- [[Roan Shryne - Legends|Roan Shryne]]
 - [[Sifo-Dyas - Legends|Sifo-Dyas]]
 - [[Anakin Skywalker - Legends|Anakin Skywalker]]
 - [[Ben Skywalker]]

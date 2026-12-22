@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Insider online supplements"
+aliases:
+  - "Category:Star Wars Insider online supplements"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_online_supplements"
+revision: 14248956
+archived: 2026-12-22
+categories:
+  - "[[Category - Hyperspace - The Official Star Wars Fan Club]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Insider online supplements
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

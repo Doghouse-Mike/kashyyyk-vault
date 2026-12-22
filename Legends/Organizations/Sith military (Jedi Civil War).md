@@ -1,8 +1,8 @@
 ---
 title: "Sith military (Jedi Civil War)"
 source: "https://starwars.fandom.com/wiki/Sith_military_(Jedi_Civil_War)"
-revision: 15723573
-archived: 2026-12-03
+revision: 15894078
+archived: 2026-12-21
 categories:
   - "[[Category - Darth Revan's Sith Empire organizations]]"
   - "[[Category - Legends articles]]"
@@ -47,7 +47,7 @@ The **Sith military** was the armed forces of the [[Darth Revan's Sith Empire|Si
 
 Sith forces rally behind Darth Revan
 
-The Sith military's roots began in the [[Mandalorian Wars]], with the [[Jedi Knight - Legends|Jedi Knight]] [[Revan - Legends|Revan]] appointed [[Supreme Commander (Republic)|Supreme Commander]] and granted direct command of a third of the [[Republic Military - Legends|Republic Military]].[^Warfare-3][^KOTOR-1] Towards the end of the Mandalorian Wars, Revan began to fall to the [[Dark side of the Force - Legends|dark side of the Force]]. At the climatic [[Battle of Malachor V]], Revan used the [[Mass Shadow Generator - Legends|Mass Shadow Generator]] to destroy the Mandalorian fleet. This also solidified his control over his forces, as many of the Republic casualties were among forces not directly loyal to him.[^KOTOR2-2] Following the end of the war, Revan's Republic forces followed him into the [[Unknown Regions - Legends|Unknown Regions]]. Officially this campaign was directed at eliminating [[Mandalorian Neo-Crusaders - Legends|Mandalorian Neo-Crusader]] remnant, however the actual purpose was to seek out the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]], which had secretly reformed after the [[Great Hyperspace War - Legends|Great Hyperspace War]] and orchestrated the Mandalorian Wars.[^Revan-4]
+The Sith military's roots began in the [[Mandalorian Wars]], with the [[Jedi Knight - Legends|Jedi Knight]] [[Revan - Legends|Revan]] appointed [[Supreme Commander (Galactic Republic)|Supreme Commander]] and granted direct command of a third of the [[Republic Military - Legends|Republic Military]].[^Warfare-3][^KOTOR-1] Towards the end of the Mandalorian Wars, Revan began to fall to the [[Dark side of the Force - Legends|dark side of the Force]]. At the climatic [[Battle of Malachor V]], Revan used the [[Mass Shadow Generator - Legends|Mass Shadow Generator]] to destroy the Mandalorian fleet. This also solidified his control over his forces, as many of the Republic casualties were among forces not directly loyal to him.[^KOTOR2-2] Following the end of the war, Revan's Republic forces followed him into the [[Unknown Regions - Legends|Unknown Regions]]. Officially this campaign was directed at eliminating [[Mandalorian Neo-Crusaders - Legends|Mandalorian Neo-Crusader]] remnant, however the actual purpose was to seek out the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]], which had secretly reformed after the [[Great Hyperspace War - Legends|Great Hyperspace War]] and orchestrated the Mandalorian Wars.[^Revan-4]
 
 Following Revan and [[Darth Malak|Malak's]] fall to the dark side at the hands of the [[Sith Emperor - Legends|Sith Emperor]], the pair were tasked to locate the [[Star Forge]] however, they broke free and established their own [[Darth Revan's Sith Empire|Sith Empire]] and organized their Republic forces as the Sith military.[^Old-Republic-Encyclopedia-5]
 
@@ -81,6 +81,7 @@ Many of the Sith military's [[Officer|officers]] and enlisted personnel were for
 
 - [[Iridonian Darkness]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100515061832/http://www.wizards.com/default.asp?x=starwars/article/iridonian)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/iridonian) is defunct)
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 
 ### Non-canon appearances

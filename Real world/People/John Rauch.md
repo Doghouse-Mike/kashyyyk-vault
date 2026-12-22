@@ -1,8 +1,8 @@
 ---
 title: "John Rauch"
 source: "https://starwars.fandom.com/wiki/John_Rauch"
-revision: 15858263
-archived: 2026-12-02
+revision: 15889889
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book colorists]]"
 kind: "People"
@@ -33,6 +33,8 @@ tags:
 
    "[[All for You]]" — [[Star Wars Tales 17|*Star Wars Tales* 17]]
 - *[[Star Wars Tales Volume 5]]*
+- *[[Star Wars Legends Epic Collection - The Old Republic Vol. 4|Star Wars Legends Epic Collection: The Old Republic Vol. 4]]*
+- *[[Star Wars Legends - The Old Republic Omnibus Vol. 2|Star Wars Legends: The Old Republic Omnibus Vol. 2]]*
 
 ## Notes and references
 

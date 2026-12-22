@@ -1,11 +1,18 @@
 ---
 title: "Category:Ambria locations"
+aliases:
+  - "Category:Ambria locations"
+source: "https://starwars.fandom.com/wiki/Category:Ambria_locations"
+revision: 14927580
+archived: 2026-12-21
+categories:
+  - "[[Category - Ambria system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ambria locations
+Locations on [[Ambria - Legends|Ambria]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

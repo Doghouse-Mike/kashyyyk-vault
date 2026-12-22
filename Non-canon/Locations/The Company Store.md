@@ -1,9 +1,10 @@
 ---
 title: "The Company Store"
 source: "https://starwars.fandom.com/wiki/The_Company_Store"
-revision: 15785757
-archived: 2026-12-03
+revision: 15895588
+archived: 2026-12-21
 categories:
+  - "[[Category - Commercial buildings]]"
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Vehrdampat locations]]"
 type: "Store"
@@ -13,6 +14,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|location] The Company Store
+> ![The Company Store|250](https://static.wikia.nocookie.net/starwars/images/9/90/The_Company_Store.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **General information** | |
@@ -23,7 +26,7 @@ tags:
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

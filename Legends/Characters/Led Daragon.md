@@ -1,8 +1,8 @@
 ---
 title: "Led Daragon"
 source: "https://starwars.fandom.com/wiki/Led_Daragon"
-revision: 15814690
-archived: 2026-12-02
+revision: 15895598
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Humans]]"
@@ -32,7 +32,7 @@ In 19 [['ABY-BBY' dating system - Legends|BBY]],[^BBY-7] Daragon attended the [[
 
 ## Behind the scenes
 
-Led Daragon first appeared, portrayed by an uncredited extra, in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROTS-8] which premiered on [[May 19]], [[2005]].[^Year-By-Year-11] The opera house scenes featuring the character were filmed at [[Shepperton Studios]] as part of additional photography on [[August 23]], [[2004]].[^MakingOf-12] Daragon was first identified by name in the reference book *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*, written by [[Trisha Biggar]][^DaG-1] and released on [[October 11]], 2005.[^DressingDate-13]
+Led Daragon was first pictured by the [[Making Episode III Webdocs]] behind-the-scenes video "Pick-ups & Re-shoots," released on [[StarWars.com]] on [[October 6]], [[2004]].[^Pick-ups-11] The character was portrayed by an uncredited extra, and later appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROTS-8] which premiered on [[May 19]], [[2005]].[^Year-By-Year-12] The opera house scenes featuring the character were filmed at [[Shepperton Studios]] as part of additional photography on [[August 23]], 2004.[^MakingOf-13] Daragon was first identified by name in the reference book *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*, written by [[Trisha Biggar]][^DaG-1] and released on [[October 11]], 2005.[^DressingDate-14]
 
 ## Appearances
 
@@ -40,6 +40,7 @@ Led Daragon first appeared, portrayed by an uncredited extra, in the [[Prequel t
 
 ## Sources
 
+- [[Making Episode III Webdocs]] - [Pick-ups & Re-shoots](http://www.starwars.com/hyperspace/member/me3/10.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (Video clip only) (First pictured)
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (First identified as Led Daragon)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
 - *[[The Complete Star Wars Encyclopedia]]*
@@ -57,9 +58,10 @@ Led Daragon first appeared, portrayed by an uncredited extra, in the [[Prequel t
 [^ROTS-8]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^ROTS-IS-9]: [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]]
 [^NEGTC-10]: *[[The New Essential Guide to Characters]]*
-[^Year-By-Year-11]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
-[^MakingOf-12]: *[[The Making of Star Wars Revenge of the Sith]]*
-[^DressingDate-13]: [Dressing a Galaxy: Part 1: The Costumes of Star Wars (Hardback)](https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644) on [Waterstones](https://en.wikipedia.org/wiki/Waterstones) ([backup link](https://web.archive.org/web/20260701041521/https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644))
+[^Pick-ups-11]: [[Making Episode III Webdocs]] - [Pick-ups & Re-shoots](http://www.starwars.com/hyperspace/member/me3/10.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
+[^Year-By-Year-12]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
+[^MakingOf-13]: *[[The Making of Star Wars Revenge of the Sith]]*
+[^DressingDate-14]: [Dressing a Galaxy: Part 1: The Costumes of Star Wars (Hardback)](https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644) on [Waterstones](https://en.wikipedia.org/wiki/Waterstones) ([backup link](https://web.archive.org/web/20260701041521/https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644))
 
 In other languages
 

@@ -1,15 +1,26 @@
 ---
 title: "Category:Bomber classes"
+aliases:
+  - "Category:Bomber classes"
+source: "https://starwars.fandom.com/wiki/Category:Bomber_classes"
+revision: 14086369
+archived: 2026-12-21
+categories:
+  - "[[Category - Starfighter classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for models of [[Bomber|bombers]].
 
-# Bomber classes
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_bombarderos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%9D%E1%83%9B%E1%83%91%E1%83%93%E1%83%90%E1%83%9B%E1%83%A8%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bombac%C4%B1_s%C4%B1n%C4%B1flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (60)
+## Pages in this category (61)
 
 - [[B-4D Legion]]
 - [[B-5 Decimus]]
@@ -21,6 +32,7 @@ tags:
 - [[BTL Y-wing starfighter - Legends|BTL Y-wing starfighter/Legends]]
 - [[BTL-S8 K-wing assault starfighter]]
 - [[BTS-A2 Long-Range Strike Fighter - Bomber|BTS-A2 Long-Range Strike Fighter/Bomber]]
+- [[Category - BTL Y-wing starfighter models|Category:BTL Y-wing starfighter models]]
 - [[Commerce Guild bomber]]
 - [[Commerce Guild bomber - Legends|Commerce Guild bomber/Legends]]
 - [[Confederacy Cruiser]]

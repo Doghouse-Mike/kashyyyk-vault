@@ -1,15 +1,34 @@
 ---
 title: "Category:Occupations"
+aliases:
+  - "Category:Occupations"
+  - "Occupation"
+source: "https://starwars.fandom.com/wiki/Category:Occupations"
+revision: 13986193
+archived: 2026-12-22
+categories:
+  - "[[Category - Society]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the various occupations, in the sense of professions or jobs, of the [[Galaxy|galaxy]].
 
-# Occupations
+> See also: [[Category - Individuals by occupation|Category:Individuals by occupation]] and [[Category - Titles|Category:Titles]].
+>
+> For military occupations, see [[Category - Conquests and occupations|Category:Conquests and occupations]].
+>
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Ocupaciones)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Occupations)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%A5%E1%83%9B%E1%83%98%E1%83%90%E1%83%9C%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Ocupa%C3%A7%C3%B5es)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Meslekler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (151)
+## Pages in this category (154)
 
 - [[Adjunct]]
 - [[Advisor - Legends|Advisor/Legends]]
@@ -21,6 +40,7 @@ tags:
 - [[Athlete]]
 - [[Bail bondsman - Legends|Bail bondsman/Legends]]
 - [[Benevolent Guide]]
+- [[Category - Occupations by type|Category:Occupations by type]]
 - [[Chef]]
 - [[Chef - Legends|Chef/Legends]]
 - [[Chief steward]]
@@ -89,6 +109,7 @@ tags:
 - [[Introducer]]
 - [[Jedi hunter]]
 - [[Jedi hunter - Legends|Jedi hunter/Legends]]
+- [[Jet jockey]]
 - [[Jockey]]
 - [[Journal Clerk - Legends|Journal Clerk/Legends]]
 - [[Judgment Guide]]
@@ -132,6 +153,7 @@ tags:
 - [[Secretary]]
 - [[Secretary - Legends|Secretary/Legends]]
 - [[Security Revenue Agent]]
+- [[Service agent]]
 - [[Shipspotter]]
 - [[Signals analyst]]
 - [[Skald]]

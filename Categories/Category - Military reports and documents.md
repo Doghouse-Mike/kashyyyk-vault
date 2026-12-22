@@ -1,15 +1,24 @@
 ---
 title: "Category:Military reports and documents"
+aliases:
+  - "Category:Military reports and documents"
+source: "https://starwars.fandom.com/wiki/Category:Military_reports_and_documents"
+revision: 12361462
+archived: 2026-12-22
+categories:
+  - "[[Category - Documents]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Military reports and documents
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AE%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D_%E1%83%9B%E1%83%9D%E1%83%AE%E1%83%A1%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Askeri_rapor_ve_belgeler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (43)
+## Pages in this category (46)
 
 - [[Ackbar - Wartime Correspondence, volume 8|Ackbar: Wartime Correspondence, volume 8]]
 - [[After-action report]]
@@ -18,6 +27,8 @@ tags:
 - [[An Analysis of Crisis]]
 - [[Belascoan Archive Report]]
 - [[Casualty Report - Order 66|Casualty Report: Order 66]]
+- [[Category - Imperial Archives|Category:Imperial Archives]]
+- [[Category - Post-Imperial Lothal Archives|Category:Post-Imperial Lothal Archives]]
 - [[Coruscant Security Alert]]
 - [[Cracken's Rebel Field Guide]]
 - [[Death Star II plans]]
@@ -45,6 +56,7 @@ tags:
 - [[Report on Growth, Organization, Equipment, Activities, and Objectives of the Rebellion]]
 - [[Surface Operation Training Document 89]]
 - [[Technical Specifications - Spacecraft of the Imperium and the Rebel Alliance|Technical Specifications: Spacecraft of the Imperium and the Rebel Alliance]]
+- [[The Clone Retrovirus - Real Threat or Viral Bogeyman_|The Clone Retrovirus: Real Threat or Viral Bogeyman?]]
 - [[The Imperial Army — A Guide to Army Training for New Recruits]]
 - [[The Imperial Guide to Negative Reinforcement]]
 - [[The Imperial Military Guide to Correct Thought]]

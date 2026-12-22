@@ -1,11 +1,17 @@
 ---
 title: "Category:Jedi chapter houses"
+aliases:
+  - "Category:Jedi chapter houses"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_chapter_houses"
+revision: 6858111
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi academies]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jedi chapter houses
+This category is for [[Jedi chapter house - Legends|Jedi chapter houses]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

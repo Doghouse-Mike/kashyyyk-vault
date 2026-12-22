@@ -1,11 +1,16 @@
 ---
 title: "Category:Gacerite culture"
+aliases:
+  - "Category:Gacerite culture"
+source: "https://starwars.fandom.com/wiki/Category:Gacerite_culture"
+revision: 5598835
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gacerite culture
+For all articles relating to the [[Gacerite]] culture.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

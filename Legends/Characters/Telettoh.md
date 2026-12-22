@@ -1,8 +1,8 @@
 ---
 title: "Telettoh"
 source: "https://starwars.fandom.com/wiki/Telettoh"
-revision: 15424370
-archived: 2026-12-03
+revision: 15893645
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -118,7 +118,7 @@ Telettoh was created by [[John Jackson Miller]] for the standalone [[Star Wars c
 [^Knights-of-the-Old-Republic-50-4]: [[Knights of the Old Republic 50|*Knights of the Old Republic* 50]]
 [^KE-5]: [[Knight Errant (novel)|*Knight Errant*]]
 [^Marvel-6]: [Star Wars: Knights of the Old Republic (2006) #42](https://www.marvel.com/comics/issue/54361/star_wars_knights_of_the_old_republic_2006_42) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20230103184119/https://www.marvel.com/comics/issue/54361/star_wars_knights_of_the_old_republic_2006_42))
-[^Faraway-7]: [*Star Wars: Knights of the Old Republic #42*](https://www.farawaypress.com/comics/swknights/swkotor42.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211074051/https://www.farawaypress.com/comics/swknights/swkotor42.html))
+[^Faraway-7]: [*Star Wars: Knights of the Old Republic #42*](https://www.farawaypress.com/comics/swknights/swkotor42.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211074051/https://www.farawaypress.com/comics/swknights/swkotor42.html))
 
 In other languages
 

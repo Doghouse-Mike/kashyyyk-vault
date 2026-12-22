@@ -1,11 +1,17 @@
 ---
 title: "Category:Tinnell"
+aliases:
+  - "Category:Tinnell"
+source: "https://starwars.fandom.com/wiki/Category:Tinnell"
+revision: 12009967
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tinnell
+This category is for [[Tinnell]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

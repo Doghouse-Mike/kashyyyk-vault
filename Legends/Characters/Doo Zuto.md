@@ -1,12 +1,12 @@
 ---
 title: "Doo Zuto"
 source: "https://starwars.fandom.com/wiki/Doo_Zuto"
-revision: 15264086
-archived: 2026-12-02
+revision: 15893370
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
+  - "[[Category - Quara]]"
   - "[[Category - Spacers]]"
 continuity: "Legends"
 kind: "Characters"

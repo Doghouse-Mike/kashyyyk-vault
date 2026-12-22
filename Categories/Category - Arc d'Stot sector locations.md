@@ -1,11 +1,18 @@
 ---
 title: "Category:Arc d'Stot sector locations"
+aliases:
+  - "Category:Arc d'Stot sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Arc_d'Stot_sector_locations"
+revision: 14895672
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Arc d'Stot sector locations
+Locations in the [[Arc d'Stot sector - Legends|Arc d'Stot sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

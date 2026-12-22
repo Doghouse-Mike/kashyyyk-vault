@@ -4,8 +4,8 @@ aliases:
   - "Mari Amithest/Legends"
   - "Jedi Child May"
 source: "https://starwars.fandom.com/wiki/Mari_Amithest/Legends"
-revision: 15825461
-archived: 2026-12-02
+revision: 15889974
+archived: 2026-12-21
 categories:
   - "[[Category - Bear Clan]]"
   - "[[Category - Females]]"
@@ -86,6 +86,7 @@ Originally, Mari Amithest was one of the Jedi children that was given a speaking
 - [[The Official Star Wars Fact File 138|*The Official Star Wars Fact File* 138]] BEA 1-2: Bear Clan
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[Star Wars A–Z|Star Wars A–Z: Barc speeder–Bespin]] (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

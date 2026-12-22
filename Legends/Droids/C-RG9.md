@@ -1,8 +1,8 @@
 ---
 title: "C-RG9"
 source: "https://starwars.fandom.com/wiki/C-RG9"
-revision: 14155096
-archived: 2026-12-02
+revision: 15896947
+archived: 2026-12-21
 categories:
   - "[[Category - Battle droids]]"
   - "[[Category - Droids of the Galactic Republic]]"
@@ -29,7 +29,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Galactic Republic - Legends\|Galactic Republic]][^SWTOR-1] |
 
-**C-RG9** was a [[Battle droid - Legends|battle droid]] used by the [[Galactic Republic - Legends|Galactic Republic]] during the [[Galactic War]]. During the [[Battle of Ilum]] in [[3640 BBY]] it was used to guard the war room of [[Supreme Commander (disambiguation)|Supreme Commander]] [[Rans]], who planned a retaliation strike against [[Darth Malgus]]' [[New Empire]].[^SWTOR-1]
+**C-RG9** was a [[Battle droid - Legends|battle droid]] used by the [[Galactic Republic - Legends|Galactic Republic]] during the [[Galactic War]]. During the [[Battle of Ilum]] in [[3640 BBY]] it was used to guard the war room of [[Supreme Commander (Galactic Republic)|Supreme Commander]] [[Rans]], who planned a retaliation strike against [[Darth Malgus]]' [[New Empire]].[^SWTOR-1]
 
 ## Behind the scenes
 

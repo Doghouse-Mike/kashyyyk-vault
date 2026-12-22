@@ -1,15 +1,21 @@
 ---
 title: "Category:Alliance to Restore the Republic starship groups"
+aliases:
+  - "Category:Alliance to Restore the Republic starship groups"
+source: "https://starwars.fandom.com/wiki/Category:Alliance_to_Restore_the_Republic_starship_groups"
+revision: 14105751
+archived: 2026-12-21
+categories:
+  - "[[Category - Starships of the Alliance to Restore the Republic]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Alliance to Restore the Republic starship groups
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (84)
+## Pages in this category (93)
 
 - [[457]]
 - [[A1 Tow]]
@@ -23,6 +29,15 @@ tags:
 - [[Badger (transport group)]]
 - [[Beetle (Heavy Lifter)]]
 - [[Bultz]]
+- [[Category - Dayta group ships|Category:Dayta group ships]]
+- [[Category - Escro group|Category:Escro group]]
+- [[Category - Ginger group|Category:Ginger group]]
+- [[Category - Nobu group|Category:Nobu group]]
+- [[Category - Post group|Category:Post group]]
+- [[Category - Ravtin group|Category:Ravtin group]]
+- [[Category - Roe group|Category:Roe group]]
+- [[Category - Tough group|Category:Tough group]]
+- [[Category - Ubote group|Category:Ubote group]]
 - [[Cloak Group]]
 - [[Cobra (CR90 corvettes)]]
 - [[Crescent (corvette group)]]

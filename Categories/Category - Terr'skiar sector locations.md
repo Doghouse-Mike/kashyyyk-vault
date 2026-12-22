@@ -1,16 +1,25 @@
 ---
 title: "Category:Terr'skiar sector locations"
+aliases:
+  - "Category:Terr'skiar sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Terr'skiar_sector_locations"
+revision: 15144790
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Terr'skiar sector locations
+Locations in the [[Terr'skiar sector - Legends|Terr'skiar sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (27)
+## Pages in this category (28)
 
+- [[Category - New Apsolon locations|Category:New Apsolon locations]]
 - [[Coachelle Prime]]
 - [[Coachelle Prime - Legends|Coachelle Prime/Legends]]
 - [[Coachelle system]]

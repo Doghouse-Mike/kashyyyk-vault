@@ -1,17 +1,24 @@
 ---
 title: "Category:Corporate Sector Authority voting sponsors"
+aliases:
+  - "Category:Corporate Sector Authority voting sponsors"
+source: "https://starwars.fandom.com/wiki/Category:Corporate_Sector_Authority_voting_sponsors"
+revision: 11854341
+archived: 2026-12-21
+categories:
+  - "[[Category - Corporate Sector Authority companies]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corporate Sector Authority voting sponsors
+For all [[Voting sponsor|voting sponsors]] of the [[Corporate Sector Authority - Legends|Corporate Sector Authority]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (18)
+## Pages in this category (19)
 
 - [[Arcon Multinode Agricorp]]
+- [[Category - Corporate Sector Authority signatory sponsors|Category:Corporate Sector Authority signatory sponsors]]
 - [[Consolidated Learning Systems]]
 - [[Corellian Engineering Corporation - Legends|Corellian Engineering Corporation/Legends]]
 - [[Duct Unlimited]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Andasala"
+aliases:
+  - "Category:Battles of Andasala"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Andasala"
+revision: 15776601
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Cor'ric sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Andasala
+Battles, missions, conflicts, etc. on or around [[Andasala]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars: Millennium Falcon issues"
+aliases:
+  - "Category:Star Wars: Millennium Falcon issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Millennium_Falcon_issues"
+revision: 14291443
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon reference magazine issues]]"
+  - "[[Category - De Agostini products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: Millennium Falcon issues
+This category is for the issues and departments of [[Star Wars - Millennium Falcon (magazine)|*Star Wars: Millennium Falcon*]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

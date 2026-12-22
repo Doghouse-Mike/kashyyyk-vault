@@ -1,18 +1,37 @@
 ---
 title: "Ee-Ten"
 source: "https://starwars.fandom.com/wiki/Ee-Ten"
-revision: 15685832
-archived: 2026-12-02
+revision: 15898479
+archived: 2026-12-21
 categories:
   - "[[Category - Droid Paradise residents]]"
   - "[[Category - Droids with unspecified gender programming]]"
   - "[[Category - Droids with unspecified pronouns]]"
   - "[[Category - Non-canon articles]]"
+affiliation:
+  - "[[Droid Paradise]]"
 continuity: "Non-canon"
 kind: "Droids"
 tags:
   - fandom/starwars
 ---
+> [!infobox|droid] Ee-Ten
+> ![EeTen-Tsukumo|250](https://static.wikia.nocookie.net/starwars/images/e/e4/EeTen-Tsukumo.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Technical specifications** | |
+> | Sensor color | [[Color\|Blue]][^Tsukumo-1] |
+> | Plating color | • White[^Tsukumo-1]<br>• Green[^Tsukumo-1] |
+> | **Chronological and political information** | |
+> | Affiliation | [[Droid Paradise]][^Tsukumo-1] |
+
+> "*Bi Bii...*"\
+> "*Master Nagi is right, Dee-Seven. Besides, we should be grateful he brought us all this way.*"
+>
+> ―Dee-Seven and Ee-Ten
+>
+
 **Ee-Ten** was a [[Droid|droid]], who along with the droid [[Dee-Seven]], joined forced with [[Jedi Knight]] [[Nagi Tsukumo]] to search for the coordinates to a fabled location known as [[Droid Paradise]].[^Tsukumo-1]
 
 ## Appearances

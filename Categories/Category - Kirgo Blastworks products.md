@@ -1,11 +1,16 @@
 ---
 title: "Category:Kirgo Blastworks products"
+aliases:
+  - "Category:Kirgo Blastworks products"
+source: "https://starwars.fandom.com/wiki/Category:Kirgo_Blastworks_products"
+revision: 8559075
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kirgo Blastworks products
+This category is for products from [[Kirgo Blastworks]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

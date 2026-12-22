@@ -3,8 +3,8 @@ title: "Fallen Revan's Lightsaber"
 aliases:
   - "Revan's Sith lightsaber"
 source: "https://starwars.fandom.com/wiki/Fallen_Revan's_Lightsaber"
-revision: 15763962
-archived: 2026-12-02
+revision: 15894074
+archived: 2026-12-21
 categories:
   - "[[Category - Blue lightsabers]]"
   - "[[Category - Legends articles]]"
@@ -78,7 +78,7 @@ In [[2018]],[^SWGOH-Date-1-10] the lightsaber was added to the video game *[[Sta
 
 - [[Knights of the Old Republic 42|*Knights of the Old Republic* 42]]
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance) (In flashback(s))
-- *[[Star Wars - Knights of the Old Republic – Remake|Star Wars: Knights of the Old Republic – Remake]]*
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Vision to Meetra Surik)
 - [[Cartel Market|*Star Wars: The Old Republic* Cartel Market]]
 - [[Darth Plagueis (novel)|*Darth Plagueis*]] (and [[Darth Plagueis (audiobook)|audiobook]]) (Indirect mention only)

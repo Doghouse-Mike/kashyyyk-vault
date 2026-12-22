@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Jodaka"
+aliases:
+  - "Category:Creatures of Jodaka"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Jodaka"
+revision: 5044536
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Hapes Cluster]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Jodaka
+Creatures native to [[Jodaka]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

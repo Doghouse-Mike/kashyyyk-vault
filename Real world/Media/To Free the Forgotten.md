@@ -1,8 +1,8 @@
 ---
 title: "To Free the Forgotten"
 source: "https://starwars.fandom.com/wiki/To_Free_the_Forgotten"
-revision: 15317864
-archived: 2026-12-03
+revision: 15901744
+archived: 2026-12-21
 categories:
   - "[[Category - 1989 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -19,7 +19,7 @@ tags:
 > | Published in | *[[The Star Wars Rules Companion]]* |
 > | Release date | [[January]] [[1989]][^Cargo-1] |
 > | **Chronology** | |
-> | Timeline | c. [[0 ABY - Legends\|0]]–[[3 ABY - Legends\|3 ABY]][^Han-2] |
+> | Timeline | c. [[0 ABY - Legends\|0]]–0.5 ABY[^Han-2] |
 
 "**To Free the Forgotten**" is a three-part adventure included in [[West End Games]]' *[[The Star Wars Rules Companion]]*.
 
@@ -59,7 +59,7 @@ Events
 
 Locations
 
-| - [[Captivity]] (First mentioned)   - [[Borolol's Claw]] - [[Grehollo station]] - [[Virujansi - Legends\|Virujansi]]   - [[Palace of Splendid Harmony]] |
+| - [[Grehollo system - Legends\|Grehollo system]] (First mentioned)   - [[Captivity]] (First mentioned)     - [[Borolol's Claw]]   - [[Grehollo station]] - [[Ord Mantell - Legends\|Ord Mantell]] (as Ord Mandel) - [[Virujansi - Legends\|Virujansi]]   - [[Palace of Splendid Harmony]] |
 | --- |
 
 Organizations and titles
@@ -80,4 +80,4 @@ Miscellanea
 ## Notes and references
 
 [^Cargo-1]: ![Cargo Bay|90](https://static.wikia.nocookie.net/starwars/images/6/6f/CargoBay.svg/revision/latest) [Sourcebooks](https://web.archive.org/web/20041110011436/https://cargobay.starwars.com/webapps/cargobay/browse/305/70-10) in the [[StarWars.com]] [Cargo Bay](https://web.archive.org/web/20040822011049/http://cargobay.starwars.com)  ([original site](https://cargobay.starwars.com/webapps/cargobay/browse/305/70-10) is defunct)
-[^Han-2]: This story features [[Han Solo - Legends|Han Solo]] working for the Rebel Alliance, placing it between the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] and [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]], which equates to a date range of [[0 ABY - Legends|0 ABY]] to [[3 ABY - Legends|3 ABY]] per *[[The New Essential Chronology]]*.
+[^Han-2]: This story features [[Han Solo - Legends|Han Solo]] working for the Rebel Alliance, placing it between the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] and [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]], which equates to a date range of [[0 ABY - Legends|0 ABY]] to [[3 ABY - Legends|3 ABY]] per *[[The New Essential Chronology]]*. Further, he indicates he is "a bit pressed for time as I have a date on Ord Mandel", a misspelled reference to Ord Mantell, which the text notes "Solo and Leia visited between the first two movies", thereby placing this story at some point prior to "[[The Bounty Hunter of Ord Mantell]]" (0.5 ABY).

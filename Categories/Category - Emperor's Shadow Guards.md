@@ -1,11 +1,20 @@
 ---
 title: "Category:Emperor's Shadow Guards"
+aliases:
+  - "Category:Emperor's Shadow Guards"
+source: "https://starwars.fandom.com/wiki/Category:Emperor's_Shadow_Guards"
+revision: 12300884
+archived: 2026-12-21
+categories:
+  - "[[Category - Royal Guard]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+These are the [[Emperor's Shadow Guard|Emperor's Shadow Guards]].
 
-# Emperor's Shadow Guards
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0mparator%27un_G%C3%B6lge_Muhaf%C4%B1zlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

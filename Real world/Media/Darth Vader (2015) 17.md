@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: Darth Vader 17: The Shu-Torun War, Part II"
   - "Star Wars: Darth Vader 17: The Shu-torun War, Part II"
 source: "https://starwars.fandom.com/wiki/Darth_Vader_(2015)_17"
-revision: 15804327
-archived: 2026-12-02
+revision: 15891569
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Canon media]]"

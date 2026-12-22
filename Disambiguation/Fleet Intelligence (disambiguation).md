@@ -1,8 +1,8 @@
 ---
 title: "Fleet Intelligence (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Fleet_Intelligence_(disambiguation)"
-revision: 15663309
-archived: 2026-12-02
+revision: 15898834
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -12,7 +12,8 @@ tags:
 
 ## [[Canon]]
 
-- [[Fleet Intelligence|**Fleet Intelligence**]], an intelligence branch of the [[New Republic]]
+- **[[Fleet Intelligence]]**, an intelligence branch of the [[New Republic]]
+- **[[Naval Intelligence Agency]]**, an intelligence branch of the [[Galactic Empire]]
 - **[[Republic Naval Intelligence]]**, an intelligence branch of the [[Galactic Republic]]
 
 ## [[Star Wars Legends|*Star Wars* Legends]]

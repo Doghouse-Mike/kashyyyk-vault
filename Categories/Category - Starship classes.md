@@ -1,15 +1,28 @@
 ---
 title: "Category:Starship classes"
+aliases:
+  - "Category:Starship classes"
+source: "https://starwars.fandom.com/wiki/Category:Starship_classes"
+revision: 15103490
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship types]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for classes and types of starships, rather than individual ships.
 
-# Starship classes
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_naves_estelares)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Y%C4%B1ld%C4%B1z_gemisi_s%C4%B1n%C4%B1flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (129)
+## Pages in this category (149)
 
 - [[Asteroid hopper]]
 - [[Asteroid ship]]
@@ -17,6 +30,26 @@ tags:
 - [[Battle-class ship]]
 - [[Capital-class starship]]
 - [[Carillion ship]]
+- [[Category - Assault ship classes|Category:Assault ship classes]]
+- [[Category - Biological starship classes|Category:Biological starship classes]]
+- [[Category - Capital ship classes|Category:Capital ship classes]]
+- [[Category - Gunship starship classes|Category:Gunship starship classes]]
+- [[Category - Herdship classes|Category:Herdship classes]]
+- [[Category - Liner classes|Category:Liner classes]]
+- [[Category - Medical starship classes|Category:Medical starship classes]]
+- [[Category - Minelayer classes|Category:Minelayer classes]]
+- [[Category - Mining starship classes|Category:Mining starship classes]]
+- [[Category - Patrol craft classes|Category:Patrol craft classes]]
+- [[Category - Scout starship classes|Category:Scout starship classes]]
+- [[Category - Space pod classes|Category:Space pod classes]]
+- [[Category - Starfighter classes|Category:Starfighter classes]]
+- [[Category - Starship class variants and subclasses|Category:Starship class variants and subclasses]]
+- [[Category - Starship classes by affiliation|Category:Starship classes by affiliation]]
+- [[Category - Stealth ship classes|Category:Stealth ship classes]]
+- [[Category - Transport classes|Category:Transport classes]]
+- [[Category - Tug classes|Category:Tug classes]]
+- [[Category - Uglies|Category:Uglies]]
+- [[Category - Yacht classes|Category:Yacht classes]]
 - [[Cha'a drone ship]]
 - [[Class One]]
 - [[Class Three]]

@@ -1,8 +1,8 @@
 ---
 title: "Shasa"
 source: "https://starwars.fandom.com/wiki/Shasa"
-revision: 15884147
-archived: 2026-12-03
+revision: 15887259
+archived: 2026-12-21
 categories:
   - "[[Category - Dark side adepts]]"
   - "[[Category - Females]]"
@@ -53,12 +53,12 @@ Shasa encountered the former [[Sith Lord - Legends|Sith Lord]] Revan, who had be
 
 ## Biography
 
-![Shasa's father Shaelas (pictured) hired the Jedi Revan to locate Shasa during the Jedi Civil War.|250](https://static.wikia.nocookie.net/starwars/images/e/e9/Shaelas.jpg/revision/latest/scale-to-width-down/800)
+![Shasa was trained by a Dark Jedi Master (pictured).|300](https://static.wikia.nocookie.net/starwars/images/0/08/Sith_Embassy_Master.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Shasa's father Shaelas (pictured) hired the Jedi Revan to locate Shasa during the Jedi Civil War.
+> Shasa was trained by a Dark Jedi Master (pictured).
 
-Shasa's father Shaelas (pictured) hired the Jedi Revan to locate Shasa during the Jedi Civil War.
+Shasa was trained by a Dark Jedi Master (pictured).
 
 Shasa, a [[Force-sensitive - Legends|Force-sensitive]] [[Selkath - Legends|Selkath]] [[Gender - Legends|female]] and the child of her [[Parent - Legends|father]] [[Shaelas]], lived on[^KotOR-game-1] the [[Inner Rim - Legends|Inner Rim]] [[Planet - Legends|planet]][^KotOR-CG-4] [[Manaan - Legends|Manaan]], the [[Homeworld - Legends|homeworld]] of her [[Species - Legends|species]]. During her childhood, Shasa befriended a fellow Selkath named [[Galas (Selkath)|Galas]], who gave her a token as a gift.[^KotOR-game-1] In [[3956 BBY]],[^KotOR-CG-4] during the [[Jedi Civil War]] that was waged against the [[Galactic Republic - Legends|Galactic Republic]] by the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Darth Malak]] and his [[Darth Revan's Sith Empire|Sith Empire]], an [[Iridonian (species)|Iridonian]] [[Mercenary - Legends|mercenary]] was hired by the [[Sith - Legends|Sith]] to lure several of Manaan's youth into the [[Sith Embassy]]. Among these were Shasa and Galas.[^KotOR-game-1]
 
@@ -73,12 +73,12 @@ Shasa, Galas, and several other youths joined the Sith and [[Sith training|learn
 > ―Shaelas, to Revan
 >
 
-![Shasa's friend Galas, who, before dying, asked Revan to warn her the Sith were evil|300](https://static.wikia.nocookie.net/starwars/images/7/73/Galas.jpg/revision/latest/scale-to-width-down/800)
+![Shasa's father Shaelas (pictured) hired the Jedi Revan to locate Shasa during the Jedi Civil War.|250](https://static.wikia.nocookie.net/starwars/images/e/e9/Shaelas.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Shasa's friend Galas, who, before dying, asked Revan to warn her the Sith were evil
+> Shasa's father Shaelas (pictured) hired the Jedi Revan to locate Shasa during the Jedi Civil War.
 
-Shasa's friend Galas, who, before dying, asked Revan to warn her the Sith were evil
+Shasa's father Shaelas (pictured) hired the Jedi Revan to locate Shasa during the Jedi Civil War.
 
 Shasa encountered the [[Jedi training - Legends|retrained]] [[Jedi - Legends|Jedi]] [[Padawan - Legends|Padawan]] [[Revan - Legends|Revan]]—the former Dark Lord responsible for starting the Jedi Civil War—during[^KotOR-game-1] his[^Revan-5] [[Raid on the Sith Embassy|raid]] on the Sith Embassy. Revan infiltrated the Embassy on behalf of both Shasa's [[Parent - Legends|father]], Shaelas, who was searching for Shasa, and the local Republic [[Ambassador - Legends|ambassador]], [[Roland Wann]]. Upon learning why Shasa and her friends were inside the facility, Revan attempted to convince the wayward Selkath to abandon the Sith. However, Shasa had been brainwashed by the Sith to the point of unwillingness to believe anything ill of them; even when one of her fellow apprentices mentioned the [[Destruction of Taris|destruction of Taris]], Shasa stated that it was merely a Republic lie. Revan convinced Shasa and her friends to provide him the opportunity to locate actual proof of the Sith's treachery.[^KotOR-game-1]
 
@@ -91,6 +91,13 @@ Assumption ends here.
 Shortly after [[Darth - Legends|Darth]] Malak's death at Revan's hands and the Sith Empire's [[Battle of Rakata Prime|defeat]],[^KotOR-game-1] Shasa and several other Selkath participated in a [[Ahto Uprising|battle]] against the Sith forces on Ahto City and successfully defeated the Sith.[^M-DOH-3-3] Shasa realized that if Manaan was to remain completely neutral, the Selkath could not rely on the [[Jedi Order - Legends|Jedi Order]] any more than the Sith. Nevertheless, Shasa felt that [[The Force - Legends|Force]]-sensitive Selkath needed proper training to use their [[Force power - Legends|abilities]] and avoid the dark side. Shasa and the other Selkath who received training from the Sith formed a doctrine of peace and defense, creating an organization known initially as the "[[Order of Shasa|Order]]."[^KotOR-CG-4] The group soon became known as the "Order of Shasa."[^KotOR-CG-WE-7-2] Shasa's order of [[Force Adept|Force adepts]] survived her death, lasting for nearly [[4 ABY - Legends|four thousand years]]—until the [[Galactic Civil War - Legends|Galactic Civil War]].[^Manaan-Depths-of-History-6]
 
 ## Personality and traits
+
+![Shasa's friend Galas, who, before dying, asked Revan to warn her the Sith were evil|300](https://static.wikia.nocookie.net/starwars/images/7/73/Galas.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Shasa's friend Galas, who, before dying, asked Revan to warn her the Sith were evil
+
+Shasa's friend Galas, who, before dying, asked Revan to warn her the Sith were evil
 
 After the Sith brainwashed Shasa and the Selkath youth, the young Selkath believed everything that the Sith told her. She refused to accept anything negative toward the Sith and was convinced that the Sith were victims of Republic lies and half-truths. When she learned that the Sith had tortured and killed her childhood friend Galas, Shasa was initially reluctant to believe this revelation, but she eventually accepted the truth and apologized to Revan for doubting him.[^KotOR-game-1] After forming her order of Force-sensitives following the end of the Jedi Civil War, Shasa was wary of contacting the Jedi or any other Force-using organization for help. If [[Darksider|darksiders]] started to advance in her order's ranks or influence new members, Shasa sought advice from a Jedi whom she trusted. Alternatively, Shasa would seek advice from a Force-based tradition with what she perceived as a good reputation, such as the [[Jal Shey]].[^KotOR-CG-4]
 

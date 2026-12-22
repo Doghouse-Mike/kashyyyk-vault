@@ -1,11 +1,15 @@
 ---
 title: "Category:Unar-Con tugs"
+aliases:
+  - "Category:Unar-Con tugs"
+source: "https://starwars.fandom.com/wiki/Category:Unar-Con_tugs"
+revision: 14089451
+archived: 2026-12-22
+categories:
+  - "[[Category - Tugs]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Unar-Con tugs
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

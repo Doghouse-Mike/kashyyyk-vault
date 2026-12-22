@@ -1,11 +1,16 @@
 ---
 title: "Category:Adegan crystals"
+aliases:
+  - "Category:Adegan crystals"
+source: "https://starwars.fandom.com/wiki/Category:Adegan_crystals"
+revision: 15608440
+archived: 2026-12-21
+categories:
+  - "[[Category - Lightsaber crystals]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Adegan crystals
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

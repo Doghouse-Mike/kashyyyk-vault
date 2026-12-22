@@ -1,11 +1,18 @@
 ---
 title: "Category:Arrowhead hyperlanes"
+aliases:
+  - "Category:Arrowhead hyperlanes"
+source: "https://starwars.fandom.com/wiki/Category:Arrowhead_hyperlanes"
+revision: 14930214
+archived: 2026-12-21
+categories:
+  - "[[Category - Arrowhead locations]]"
+  - "[[Category - The Slice hyperlanes]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Arrowhead hyperlanes
+This category is for [[Hyperspace route|hyperlanes]] located in the [[Arrowhead Region]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

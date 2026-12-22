@@ -3,8 +3,8 @@ title: "Lexa Tcheil/Legends"
 aliases:
   - "Lexa Tcheil/Legends"
 source: "https://starwars.fandom.com/wiki/Lexa_Tcheil/Legends"
-revision: 13373663
-archived: 2026-12-02
+revision: 15889983
+archived: 2026-12-21
 categories:
   - "[[Category - Bear Clan]]"
   - "[[Category - Females]]"
@@ -43,6 +43,7 @@ tags:
 
 ## Sources
 
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[Star Wars A–Z|Star Wars A–Z: Barc speeder–Bespin]] (Indirect mention only)
 - *[[Star Wars - Mysteries of the Jedi|Star Wars: Mysteries of the Jedi]]* (Picture only)
 - *[[Star Wars - Attack of the Clones - The Ultimate Illustrated Guide|Star Wars: Attack of the Clones: The Ultimate Illustrated Guide]]*
 

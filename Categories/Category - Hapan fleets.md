@@ -1,11 +1,17 @@
 ---
 title: "Category:Hapan fleets"
+aliases:
+  - "Category:Hapan fleets"
+source: "https://starwars.fandom.com/wiki/Category:Hapan_fleets"
+revision: 12183258
+archived: 2026-12-21
+categories:
+  - "[[Category - Fleets]]"
+  - "[[Category - Hapan Royal Navy]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hapan fleets
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

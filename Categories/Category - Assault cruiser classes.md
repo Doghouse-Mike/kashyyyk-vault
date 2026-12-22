@@ -1,11 +1,17 @@
 ---
 title: "Category:Assault cruiser classes"
+aliases:
+  - "Category:Assault cruiser classes"
+source: "https://starwars.fandom.com/wiki/Category:Assault_cruiser_classes"
+revision: 15662183
+archived: 2026-12-21
+categories:
+  - "[[Category - Assault ship classes]]"
+  - "[[Category - Cruiser classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Assault cruiser classes
+This category is for [[Assault cruiser|assault cruiser]] classes.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

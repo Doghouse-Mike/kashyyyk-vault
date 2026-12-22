@@ -1,11 +1,13 @@
 ---
 title: "Category:Hybride employees"
+aliases:
+  - "Category:Hybride employees"
+source: "https://starwars.fandom.com/wiki/Category:Hybride_employees"
+revision: 15864942
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hybride employees
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

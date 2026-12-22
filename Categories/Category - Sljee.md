@@ -1,11 +1,17 @@
 ---
 title: "Category:Sljee"
+aliases:
+  - "Category:Sljee"
+source: "https://starwars.fandom.com/wiki/Category:Sljee"
+revision: 7674532
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sljee
+This category is for [[Sljee (species)|Sljee]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

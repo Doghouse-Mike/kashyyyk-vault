@@ -3,8 +3,8 @@ title: "First Order flametrooper"
 aliases:
   - "First Order Flametrooper"
 source: "https://starwars.fandom.com/wiki/First_Order_flametrooper"
-revision: 15060760
-archived: 2026-12-02
+revision: 15902306
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - First Order stormtrooper variants]]"

@@ -3,8 +3,8 @@ title: "Janu Godalhi/Legends"
 aliases:
   - "Janu Godalhi/Legends"
 source: "https://starwars.fandom.com/wiki/Janu_Godalhi/Legends"
-revision: 15872409
-archived: 2026-12-02
+revision: 15895042
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Authors]]"
@@ -66,7 +66,7 @@ At some stage, he worked with [[Jedi Master - Legends|Jedi Master]] [[Plo Koon -
 
 ### The Battle of Coruscant
 
-Godalhi's unique security methods garnered the attention of the wider peacekeeping community. In particular, security agencies on [[Coruscant - Legends|Coruscant]] invited Godalhi to speak during a week-long workshop, where he could lend his knowledge to law-enforcement hopefuls. Unfortunately for Godalhi, [[General - Legends|General]] [[Grievous - Legends|Grievous]] of the Confederacy of Independent Systems attacked Coruscant during the constable's visit. Though he offered to help, Godalhi was barred from the battlefront, as Coruscant's security was wary of offworlders. Though Grievous' attack was repelled by the [[Jedi Knight - Legends|Jedi Knights]], the workshop was canceled, leaving Godalhi to find other ways to spend his time on the capital.[^db-1]
+Godalhi's unique security methods garnered the attention of the wider peacekeeping community. In particular, security agencies on [[Coruscant - Legends|Coruscant]] invited Godalhi to speak during a week-long [[Coruscant security workshop|workshop]], where he could lend his knowledge to law-enforcement hopefuls. Unfortunately for Godalhi, [[General - Legends|General]] [[Grievous - Legends|Grievous]] of the Confederacy of Independent Systems attacked Coruscant during the constable's visit. Though he offered to help, Godalhi was barred from the battlefront, as Coruscant's security was wary of offworlders. Though Grievous' attack was repelled by the [[Jedi Knight - Legends|Jedi Knights]], the workshop was canceled, leaving Godalhi to find other ways to spend his time on the capital.[^db-1]
 
 ![Godalhi visits the Galaxies Opera House|250](https://static.wikia.nocookie.net/starwars/images/0/0f/PablosAwesomeHatInROTSHD.jpg/revision/latest/scale-to-width-down/800)
 

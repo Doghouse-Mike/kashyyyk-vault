@@ -1,8 +1,8 @@
 ---
 title: "Chiss anchor-point network"
 source: "https://starwars.fandom.com/wiki/Chiss_anchor-point_network"
-revision: 13890393
-archived: 2026-12-02
+revision: 15890966
+archived: 2026-12-21
 categories:
   - "[[Category - Chiss Ascendancy]]"
   - "[[Category - Legends articles]]"
@@ -20,15 +20,16 @@ An **anchor-point network** was a network of[^Gamer-5-2] [[Hyperspace beacon - L
 ## Appearances
 
 - [[Outbound Flight (novel)|*Outbound Flight*]] (and [[Outbound Flight (unabridged audiobook)|unabridged audiobook]]) (Mentioned only)
+- *[[The New Jedi Order - Force Heretic II - Refugee|The New Jedi Order: Force Heretic II: Refugee]]* (Mentioned only)
 
 ## Sources
 
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
-   "[[The University of Sanbra Guide to Intelligent Life - The Chiss|The University of Sanbra Guide to Intelligent Life: The Chiss]]" — [[Star Wars Gamer 5|*Star Wars Gamer* 5]]
+   "[[The University of Sanbra Guide to Intelligent Life - The Chiss|The University of Sanbra Guide to Intelligent Life: The Chiss]]" — [[Star Wars Gamer 5|*Star Wars Gamer* 5]] (First mentioned)
 - *[[The New Essential Guide to Vehicles and Vessels]]*
 - [[The Official Star Wars Fact File 137|*The Official Star Wars Fact File* 137]] CHI 1-4: Chiss
-- *[[The Complete Star Wars Encyclopedia]]*
+- *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Clawcraft")
 
 ## Notes and references
 

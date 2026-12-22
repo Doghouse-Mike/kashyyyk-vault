@@ -1,11 +1,19 @@
 ---
 title: "Category:Organizations of Cato Neimoidia"
+aliases:
+  - "Category:Organizations of Cato Neimoidia"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Cato_Neimoidia"
+revision: 15602722
+archived: 2026-12-22
+categories:
+  - "[[Category - Colonies organizations]]"
+  - "[[Category - Neimoidian culture]]"
+  - "[[Category - Organizations by planet]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Cato Neimoidia
+This category is for organizations of [[Cato Neimoidia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

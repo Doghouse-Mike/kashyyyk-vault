@@ -10,8 +10,8 @@ aliases:
   - "Rebel council"
   - "Rebellion Command"
 source: "https://starwars.fandom.com/wiki/Alliance_High_Command"
-revision: 15696920
-archived: 2026-12-02
+revision: 15896350
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic organizations]]"
   - "[[Category - Canon articles]]"
@@ -37,7 +37,7 @@ tags:
 > | Headquarters | • [[Dantooine base]], [[Dantooine]][^Rebel-Massassi-Outpost-Databank-5]<br>• [[Great Temple\|Base One]], [[Yavin 4]][^Rogue-One-6]<br>• [[Echo Base]], [[Hoth]][^Twilight-Company-7]<br>• *[[Home One]]*[^Episode-VI-8] |
 > | Location(s) | • [[Trading Post Sh'ung-tesk]][^Aphra-33-9]<br>• [[Rebel safe house (2)\|Rebel safe house]], [[Zastiga]][^Moving-Target-10] |
 > | **Historical information** | |
-> | Date founded | Prior to the [[Mission to Wecacoe\|mission to Wecacoe]][^Cassian-K-2SO-11] |
+> | Date founded | By [[4 BBY]][^DateNote-11] |
 > | Date reorganized | [[4 ABY]][^Galactic-Atlas-12] as [[New Republic High Command]][^BTA-13] |
 > | **Other information** | |
 > | Affiliation | [[Alliance to Restore the Republic]][^Star-Wars-4-2] |
@@ -47,15 +47,17 @@ tags:
 > ―Mon Mothma, to [[Jyn Erso]]
 >
 
-The **Alliance High Command**, also known as **Alliance Command**, **Rebel Command**, **Rebel Alliance High Command**, **Rebel Council**, **Alliance Council**, **Rebel Alliance's ruling council**, **Alliance's ruling council**, **Rebellion Command**, or the **Rebel Alliance command**, was the leadership council of the [[Alliance to Restore the Republic]]. It was headed by [[Chancellor (Rebel Alliance)|Chancellor]] [[Mon Mothma]]. [[Soldier|Soldiers]] in the field complained that it attempted to manage the Rebellion as a government, and not a military resistance.
+The **Alliance High Command**, also known as **Alliance Command**, **Rebel Command**, **Rebel Alliance High Command**, **Rebel Council**, **Alliance Council**, **Rebel Alliance's ruling council**, **Alliance's ruling council**, **Rebellion Command**, or the **Rebel Alliance command**, was the leadership council of the [[Alliance to Restore the Republic]].
+
+Some form of Alliance High Command existed as early as [[4 BBY]]. Eventually, it was incorporated into the formalized Alliance and headed by [[Chancellor (Rebel Alliance)|Chancellor]] [[Mon Mothma]]. [[Soldier|Soldiers]] in the field complained that it attempted to manage the Rebellion as a government, and not a military resistance.
 
 ## History
 
 ### Early days
 
-In the [[Early rebellion against the Galactic Empire|early days of the rebellion]] against the [[Galactic Empire]], various rebel cells began coordinating their efforts to combat the reign of the Empire.[^Fire-Across-the-Galaxy-14] A Rebel Command was established that included [[Bail Prestor Organa|Bail Organa]] and [[Commander]] [[Jun Sato]]. In [[2 BBY]], Organa and Sato tasked the [[Spectres|crew]] of the *[[Ghost]]* with a [[Mission to investigate Geonosis|mission]] to recover a [[Partisans|rebel team]] led by [[Saw Gerrera]] from the [[Planet|planet]] [[Geonosis]].[^Ghosts-of-Geonosis-15]
+In the [[Early rebellion against the Galactic Empire|early days of the rebellion]] against the [[Galactic Empire]], various rebel cells began coordinating their efforts to combat the reign of the Empire.[^Fire-Across-the-Galaxy-14] As of [[4 BBY]],[^DateNote-11] some form of Alliance High Command had been established.[^Star-Pilots-15] It included [[Senator]] [[Bail Prestor Organa|Bail Organa]] and [[Commander]] [[Jun Sato]].[^Ghosts-of-Geonosis-16] In [[2 BBY]],[^Timelines-17] Organa and Sato tasked the [[Spectres|crew]] of the *[[Ghost]]* with a [[Mission to investigate Geonosis|mission]] to recover a [[Partisans|rebel team]] led by [[Saw Gerrera]] from the [[Planet|planet]] [[Geonosis]].[^Ghosts-of-Geonosis-16]
 
-Following the formation of the Rebel Alliance,[^Secret-Cargo-16] the Alliance High Command [[Dantooine base|based]] themselves on [[Dantooine]] before they transferred operations to a new headquarters[^Rebel-Massassi-Outpost-Databank-5] inside the ruins of the [[Great Temple]] on [[Yavin 4]]. It was from there that the Alliance launched their [[Battle of Scarif|assault]] on the [[Planet|planet]] [[Scarif]] and saw the acquisition of the [[Death Star plans|technical data]] to the Galactic Empire's new [[Superweapon|superweapon]], the [[DS-1 Orbital Battle Station|Death Star]].[^Rogue-One-6]
+Following the formation of the Rebel Alliance,[^Secret-Cargo-18] the Alliance High Command [[Dantooine base|based]] themselves on [[Dantooine]] before they transferred operations to a new headquarters[^Rebel-Massassi-Outpost-Databank-5] inside the ruins of the [[Great Temple]] on [[Yavin 4]]. It was from there that the Alliance launched their [[Battle of Scarif|assault]] on the [[Planet|planet]] [[Scarif]] and saw the acquisition of the [[Death Star plans|technical data]] to the Galactic Empire's new [[Superweapon|superweapon]], the [[DS-1 Orbital Battle Station|Death Star]].[^Rogue-One-6]
 
 ### After Yavin
 
@@ -64,7 +66,7 @@ Following the formation of the Rebel Alliance,[^Secret-Cargo-16] the Alliance Hi
 > ―Jan Dodonna
 >
 
-Following the [[Evacuation of Yavin 4|evacuation from Yavin]],[^Princess-Leia-1-18] the Alliance High Command met in the [[Rebel Alliance Navy|Alliance Fleet]] to discuss what actions to take next. [[Leia Skywalker Organa Solo|Leia Organa]], who had just completed a successful [[Assault on Cymoon|assault]] on [[Weapons Factory Alpha]] on [[Cymoon 1]], urged the leadership to allow her [[Heroes of Yavin|team]] to continue pressing the Alliance's advantage against the Empire. [[Admiral]] [[Gial Ackbar]] told the princess that they could not maintain such an offensive due to still being on the run.[^Star-Wars-4-2]
+Following the [[Evacuation of Yavin 4|evacuation from Yavin]],[^Princess-Leia-1-20] the Alliance High Command met in the [[Rebel Alliance Navy|Alliance Fleet]] to discuss what actions to take next. [[Leia Skywalker Organa Solo|Leia Organa]], who had just completed a successful [[Assault on Cymoon|assault]] on [[Weapons Factory Alpha]] on [[Cymoon 1]], urged the leadership to allow her [[Heroes of Yavin|team]] to continue pressing the Alliance's advantage against the Empire. [[Admiral]] [[Gial Ackbar]] told the princess that they could not maintain such an offensive due to still being on the run.[^Star-Wars-4-2]
 
 ### Learning of the second Death Star
 
@@ -79,7 +81,7 @@ The Alliance High Command learns that the Empire is building a new Death Star.
 
 ### Legacy
 
-With the Galactic Empire's defeat at the Battle of Endor, the Alliance was reorganized into the [[New Republic]].[^Aftermath-19] The Alliance High Command eventually transitioned into the [[New Republic High Command]].[^BTA-13]
+With the Galactic Empire's defeat at the Battle of Endor, the Alliance was reorganized into the [[New Republic]].[^Aftermath-21] The Alliance High Command eventually transitioned into the [[New Republic High Command]].[^BTA-13]
 
 ## Appearances
 
@@ -118,15 +120,17 @@ With the Galactic Empire's defeat at the Battle of Endor, the Alliance was reorg
 [^Episode-VI-8]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^Aphra-33-9]: [[Doctor Aphra (2016) 33|*Doctor Aphra* (2016) 33]]
 [^Moving-Target-10]: *[[Moving Target - A Princess Leia Adventure|Moving Target: A Princess Leia Adventure]]*
-[^Cassian-K-2SO-11]: [[Rogue One - Cassian & K-2SO Special 1|*Rogue One - Cassian & K-2SO Special* 1]]
+[^DateNote-11]: *[[Star Wars - Timelines|Star Wars: Timelines]]* establishes the [[Rescue on the Imperial Interdictor|rescue on the Imperial Interdictor]] occurs in [[4 BBY]]. According to *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*, the [[Spectres]] reported the existence of the *[[Interdictor (Interdictor-class)|Interdictor]]* to Alliance High Command after that mission. Therefore, some form of Alliance High Command must have existed by that point.
 [^Galactic-Atlas-12]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^BTA-13]: *[[Before the Awakening]]*
 [^Fire-Across-the-Galaxy-14]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Fire Across the Galaxy]]"
-[^Ghosts-of-Geonosis-15]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Ghosts of Geonosis]]"
-[^Secret-Cargo-16]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Secret Cargo]]"
-[^Star-Wars-2015-54-17]: [[Star Wars (2015) 54|*Star Wars* (2015) 54]]
-[^Princess-Leia-1-18]: [[Princess Leia 1|*Princess Leia* 1]]
-[^Aftermath-19]: [[Aftermath (novel)|*Aftermath*]]
+[^Star-Pilots-15]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^Ghosts-of-Geonosis-16]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Ghosts of Geonosis]]"
+[^Timelines-17]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^Secret-Cargo-18]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Secret Cargo]]"
+[^Star-Wars-2015-54-19]: [[Star Wars (2015) 54|*Star Wars* (2015) 54]]
+[^Princess-Leia-1-20]: [[Princess Leia 1|*Princess Leia* 1]]
+[^Aftermath-21]: [[Aftermath (novel)|*Aftermath*]]
 
 In other languages
 
@@ -140,4 +144,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Birlik_Y%C3%BCksek_Komutas%C4%B1)
 
 - Related categories:
-- Alliance High Command personnel
+- [[Category - Alliance High Command personnel|Alliance High Command personnel]]

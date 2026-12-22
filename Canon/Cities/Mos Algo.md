@@ -1,8 +1,8 @@
 ---
 title: "Mos Algo"
 source: "https://starwars.fandom.com/wiki/Mos_Algo"
-revision: 15816819
-archived: 2026-12-02
+revision: 15902570
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cities]]"
@@ -40,7 +40,7 @@ tags:
 > ―Kay Vess to herself
 >
 
-**Mos Algo** was [[Mining|mining]] [[City|town]] located on the [[Planet|planet]] [[Tatooine]] in the far eastern Western Dune Sea, on the border of the [[Jundland Wastes|North Jundland Wastes]] that was abandoned by [[3 ABY]].
+**Mos Algo** was a [[Mining|mining]] [[City|town]] located on the [[Planet|planet]] [[Tatooine]] in the far-eastern area of the [[Western Dune Sea]], bordering the [[Jundland Wastes|North Jundland Wastes]]. Mos Algo was abandoned by [[3 ABY]].
 
 ## Description
 

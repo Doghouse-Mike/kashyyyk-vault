@@ -1,8 +1,8 @@
 ---
 title: "Crimson Dawn"
 source: "https://starwars.fandom.com/wiki/Crimson_Dawn"
-revision: 15811276
-archived: 2026-12-02
+revision: 15885551
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminal syndicates and cartels]]"
@@ -724,14 +724,14 @@ Qi'ra explained her origins to Cadeliah, and explained how unlike how she had be
 > ―Qi'ra
 >
 
-![The Archivist and the Knights of Ren enter a mysterious Dark side chamber.|210](https://static.wikia.nocookie.net/starwars/images/1/15/DarkSideHellscape-CrimsonReign5.jpg/revision/latest/scale-to-width-down/800)
+![The Archivist and the Knights of Ren enter a mysterious Dark side chamber.|210](https://static.wikia.nocookie.net/starwars/images/f/f6/PitOfKerang-CrimsonReign5.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > The Archivist and the Knights of Ren enter a mysterious Dark side chamber.
 
 The Archivist and the Knights of Ren enter a mysterious Dark side chamber.
 
-Qi'ra's [[Mission to a dark side hellscape|mission]] that she had given the Archivist took her and the Knights of Ren to a mysterious [[Pit of Kerang|Dark side hellscape]] filled with massive stone effigies. The Archivist told the Knights that they needed to activate the chamber before they could get to the lock the screaming key opened, and prompted Ren to surround the screaming key with the Dark side of the Force, causing it to emit a pulse and a deafening noise that animated the effigies. The Knights fought off the massive beings with difficulty while escorting the Archivist to the center of the chamber, with [[Bazzra]] dying while helping her along. As the Archivist entered the center of the chamber, Ren declared that she better be quick because they were done dying for Qi'ra and wanted to get out of there alive. The Archivist used the Screaming Key to unlock a floating mechanical apparatus, which simultaneously terminated the massive beings and revealed the Fermata Cage. She then sent a message on comm to Qi'ra, letting her know that the artifact was still there. Qi'ra thanked her and then told her that she would hear from her soon and to await the dawn before destroying her comlink.[^Crimson-Reign-5-84]
+Qi'ra's [[Mission to the Pit of Kerang|mission]] that she had given the Archivist took her and the Knights of Ren to a mysterious [[Pit of Kerang|dark side hellscape]] filled with massive stone effigies. The Archivist told the Knights that they needed to activate the chamber before they could get to the lock the screaming key opened, and prompted Ren to surround the screaming key with the Dark side of the Force, causing it to emit a pulse and a deafening noise that animated the effigies. The Knights fought off the massive beings with difficulty while escorting the Archivist to the center of the chamber, with [[Bazzra]] dying while helping her along. As the Archivist entered the center of the chamber, Ren declared that she better be quick because they were done dying for Qi'ra and wanted to get out of there alive. The Archivist used the Screaming Key to unlock a floating mechanical apparatus, which simultaneously terminated the massive beings and revealed the Fermata Cage. She then sent a message on comm to Qi'ra, letting her know that the artifact was still there. Qi'ra thanked her and then told her that she would hear from her soon and to await the dawn before destroying her comlink.[^Crimson-Reign-5-84]
 
 After Qi'ra received the message from the Archivist, she addressed many of Crimson Dawn's members from a throne on the *Vermillion*. She revealed to those gathered that Palpatine knew they were hunting him and was now hunting them. She admitted that it had come sooner than she had hoped, but she had always known it was inevitable and had therefore planned for it. She explained that she had people across the galaxy in the Empire, in every syndicate, in every significant corporation, on every major world, and in the Rebel Alliance who she had made loyal to her through many means and had just given them the same order: to create chaos for the Empire anywhere they could create it, destruction and disruption for the Empire. And Qi'ra explained that while the Empire staggered, they would prepare their final move and all of it would finally end. She declared that Crimson Dawn was her hidden empire, and told them to choke on it.[^Crimson-Reign-5-84]
 
@@ -1358,4 +1358,4 @@ In other languages
 - [中文](https://starwars.fandom.com/zh/wiki/%E8%B5%A4%E8%89%B2%E9%BB%8E%E6%98%8E)
 
 - Related categories:
-- Crimson Dawn
+- [[Category - Crimson Dawn|Crimson Dawn]]

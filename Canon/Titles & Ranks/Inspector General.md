@@ -1,8 +1,8 @@
 ---
 title: "Inspector General"
 source: "https://starwars.fandom.com/wiki/Inspector_General"
-revision: 15656767
-archived: 2026-12-02
+revision: 15891577
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire ranks]]"

@@ -1,18 +1,25 @@
 ---
 title: "Category:The Wheel locations"
+aliases:
+  - "Category:The Wheel locations"
+source: "https://starwars.fandom.com/wiki/Category:The_Wheel_locations"
+revision: 8108299
+archived: 2026-12-22
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Wheel locations
+This category is for locations onboard [[The Wheel - Legends|the Wheel]] space station.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (25)
 
 - [[Ashton Stadium]]
 - [[Blasted Asteroid (the Wheel)]]
+- [[Category - The Wheel - LEGO locations|Category:The Wheel/LEGO locations]]
 - [[Cosmo Lounge]]
 - [[Crimson Casino]]
 - [[Dented Droid (The Wheel)]]

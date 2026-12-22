@@ -1,11 +1,18 @@
 ---
 title: "Category:Xim's empire star systems"
+aliases:
+  - "Category:Xim's empire star systems"
+source: "https://starwars.fandom.com/wiki/Category:Xim's_empire_star_systems"
+revision: 14759819
+archived: 2026-12-22
+categories:
+  - "[[Category - Star systems by affiliation]]"
+  - "[[Category - Xim's empire astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Xim's empire star systems
+This category is for [[Star system - Legends|star systems]] affiliated with [[Xim's empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

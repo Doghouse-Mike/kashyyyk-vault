@@ -4,8 +4,8 @@ aliases:
   - "Aqualish-Republic War"
   - "Republic-Aqualish War"
 source: "https://starwars.fandom.com/wiki/Aqualish–Republic_War"
-revision: 15659057
-archived: 2026-12-02
+revision: 15889642
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in the Ando system]]"
   - "[[Category - Conflicts during the Indecta Era]]"

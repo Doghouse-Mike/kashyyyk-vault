@@ -1,11 +1,17 @@
 ---
 title: "Category:Mandalorian deities"
+aliases:
+  - "Category:Mandalorian deities"
+source: "https://starwars.fandom.com/wiki/Category:Mandalorian_deities"
+revision: 12007646
+archived: 2026-12-22
+categories:
+  - "[[Category - Deities]]"
+  - "[[Category - Mandalorian culture]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mandalorian deities
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,14 +3,13 @@ title: "Fillbach Brothers"
 aliases:
   - "The Fillbach Brothers"
 source: "https://starwars.fandom.com/wiki/Fillbach_Brothers"
-revision: 15861137
-archived: 2026-12-02
+revision: 15903289
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
   - "[[Category - Comic book pencillers]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
 kind: "People"
 tags:
   - fandom/starwars

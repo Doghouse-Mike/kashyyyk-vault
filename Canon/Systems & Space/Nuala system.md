@@ -1,8 +1,8 @@
 ---
 title: "Nuala system"
 source: "https://starwars.fandom.com/wiki/Nuala_system"
-revision: 15884393
-archived: 2026-12-02
+revision: 15886498
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square P-7]]"

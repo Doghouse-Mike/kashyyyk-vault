@@ -1,11 +1,17 @@
 ---
 title: "Category:Sermerians"
+aliases:
+  - "Category:Sermerians"
+source: "https://starwars.fandom.com/wiki/Category:Sermerians"
+revision: 11284499
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sermerians
+This category is for the residents of the planet [[Sermeria]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

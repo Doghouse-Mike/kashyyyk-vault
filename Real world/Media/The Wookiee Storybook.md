@@ -6,8 +6,8 @@ aliases:
   - "Wookie Storybook"
   - "Wookiee Storybook"
 source: "https://starwars.fandom.com/wiki/The_Wookiee_Storybook"
-revision: 15641470
-archived: 2026-12-03
+revision: 15895328
+archived: 2026-12-21
 categories:
   - "[[Category - 1979 releases]]"
   - "[[Category - Legends Young Readers]]"
@@ -87,7 +87,7 @@ Characters
 
 Organisms
 
-| - [[Bird - Legends\|Bird]] - [[Unidentified ball-shaped creature]] (First appearance) - [[Unidentified bat-like Kashyyyk creature]] (First appearance) - [[Unidentified fork-tongued Kashyyyk lizard]] - [[Unidentified Kashyyyk lizard]] (First appearance) - [[Unidentified Kashyyyk snake]] (First appearance) - [[Unidentified long-necked blue Kashyyyk swamp creature]] (First appearance) - [[Unidentified long-necked Kashyyyk creature]] (First appearance) - [[Unidentified orange Kashyyyk creature]] (First appearance) - [[Unidentified purple flying Kashyyyk lizard]] (First appearance) |
+| - [[Bird - Legends\|Bird]] - [[Unidentified ball-shaped creature]] (First appearance) - [[Unidentified bat-like Kashyyyk creature]] (First appearance) - [[Unidentified fork-tongued Kashyyyk lizard]] (First appearance) - [[Unidentified Kashyyyk lizard]] (First appearance) - [[Unidentified Kashyyyk snake]] (First appearance) - [[Unidentified long-necked blue Kashyyyk swamp creature]] (First appearance) - [[Unidentified long-necked Kashyyyk creature]] (First appearance) - [[Unidentified orange Kashyyyk creature]] (First appearance) - [[Unidentified purple flying Kashyyyk lizard]] (First appearance) |
 | --- |
 
 Locations
@@ -117,7 +117,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Atmosphere - Legends\|Atmosphere]] - [[Bandolier - Legends\|Bandolier]] - [[Birthday - Legends\|Birthday]] - [[Cane - Legends\|Cane]] - [[Clothing - Legends\|Clothing]] - [[Belt - Legends\|Belt]] - [[Boot - Legends\|Boots]]   - [[Corellian spacer black vest]] - [[Shirt]] - [[Cockpit - Legends\|Cockpit]] - [[Color - Legends\|Color]] - [[Death - Legends\|Death]] (Mentioned only) - [[Eye - Legends\|Eye]] - [[Foodstuff - Legends\|Foodstuff]]   - [[Berry - Legends\|Berry]]     - [[Wasaka berry - Legends\|Wasaka berry]] (First appearance)   - [[Casserole - Legends\|Casserole]] (First appearance)   - [[Fruit - Legends\|Fruit]]   - [[Soufflé - Legends\|Soufflé]] (First appearance)   - [[Vegetable - Legends\|Vegetable]]   - [[Wasaka-berry pudding]] (First appearance) - [[Hair - Legends\|Hair]] - [[Holster - Legends\|Holster]] - [[Meter - Legends\|Meter]] - [[Jungle - Legends\|Jungle]] - [[Universe - Legends\|Universe]] (Mentioned only) - [[Language - Legends\|Language]]   - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]]   - [[Shyriiwook - Legends\|Shyriiwook]] - [[Marriage - Legends\|Marriage]] - [[Meteorite - Legends\|Meteorite]] (Mentioned only) - [[Parade - Legends\|Parade]] (First mentioned) - [[Parent - Legends\|Parent]] - [[Pipe - Legends\|Pipe]] - [[Planet - Legends\|Planet]] - [[Plant - Legends\|Plant]]   - [[Bush - Legends\|Bush]]   - [[Tree - Legends\|Tree]]     - [[Wroshyr tree - Legends\|Wroshyr tree]] - [[Smoking - Legends\|Smoking]] - [[Slavery - Legends\|Slavery]] (Mentioned only) - [[Species - Legends\|Species]] - [[Star - Legends\|Star]] (Mentioned only) - [[Swamp - Legends\|Swamp]] (First appearance) - [[Thought wave]] (First appearance) - [[Time - Legends\|Time]]   - [[Standard century - Legends\|Standard century]] (Mentioned only)   - [[Standard day - Legends\|Standard day]]   - [[Standard minute - Legends\|Standard minute]]   - [[Standard year - Legends\|Standard year]] (Mentioned only) - [[Water - Legends\|Water]] - [[Youngling - Legends\|Youngling]] |
+| - [[Atmosphere - Legends\|Atmosphere]] - [[Birthday - Legends\|Birthday]] - [[Cane - Legends\|Cane]] - [[Clothing - Legends\|Clothing]]   - [[Bandolier - Legends\|Bandolier]]   - [[Belt - Legends\|Belt]]   - [[Boot - Legends\|Boots]]   - [[Corellian spacer black vest]]   - [[Holster - Legends\|Holster]]   - [[Shirt]] - [[Cockpit - Legends\|Cockpit]] - [[Color - Legends\|Color]] - [[Death - Legends\|Death]] (Mentioned only) - [[Eye - Legends\|Eye]] - [[Foodstuff - Legends\|Foodstuff]]   - [[Berry - Legends\|Berry]]     - [[Wasaka berry - Legends\|Wasaka berry]] (First appearance)   - [[Casserole - Legends\|Casserole]] (First appearance)   - [[Fruit - Legends\|Fruit]]   - [[Soufflé - Legends\|Soufflé]] (First appearance)   - [[Vegetable - Legends\|Vegetable]]   - [[Wasaka-berry pudding]] (First appearance) - [[Hair - Legends\|Hair]] - [[Meter - Legends\|Meter]] - [[Jungle - Legends\|Jungle]] - [[Universe - Legends\|Universe]] (Mentioned only) - [[Language - Legends\|Language]]   - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]]   - [[Shyriiwook - Legends\|Shyriiwook]] - [[Marriage - Legends\|Marriage]] - [[Meteorite - Legends\|Meteorite]] (Mentioned only) - [[Parade - Legends\|Parade]] (First mentioned) - [[Parent - Legends\|Parent]] - [[Pipe - Legends\|Pipe]] - [[Planet - Legends\|Planet]] - [[Plant - Legends\|Plant]]   - [[Bush - Legends\|Bush]]   - [[Tree - Legends\|Tree]]     - [[Wroshyr tree - Legends\|Wroshyr tree]] - [[Smoking - Legends\|Smoking]] - [[Slavery - Legends\|Slavery]] (Mentioned only) - [[Species - Legends\|Species]] - [[Star - Legends\|Star]] (Mentioned only) - [[Swamp - Legends\|Swamp]] (First appearance) - [[Thought wave]] (First appearance) - [[Time - Legends\|Time]]   - [[Standard century - Legends\|Standard century]] (Mentioned only)   - [[Standard day - Legends\|Standard day]]   - [[Standard minute - Legends\|Standard minute]]   - [[Standard year - Legends\|Standard year]] (Mentioned only) - [[Water - Legends\|Water]] - [[Youngling - Legends\|Youngling]] |
 | --- |
 
 ## Sources

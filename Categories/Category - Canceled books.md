@@ -1,16 +1,26 @@
 ---
 title: "Category:Canceled books"
+aliases:
+  - "Category:Canceled books"
+source: "https://starwars.fandom.com/wiki/Category:Canceled_books"
+revision: 12806650
+archived: 2026-12-21
+categories:
+  - "[[Category - Canceled content]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Canceled books
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0ptal_edilmi%C5%9F_kitaplar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (8)
+## Pages in this category (11)
 
+- [[Category - Canceled novels|Category:Canceled novels]]
+- [[Category - Canceled reference books|Category:Canceled reference books]]
+- [[Category - Canceled Young Readers|Category:Canceled Young Readers]]
 - [[Rebel Hero Journal]]
 - [[Star Wars Seasonal Storybook]]
 - [[Star Wars - Attack of the Clones (Disney Die-Cut Classics)|Star Wars: Attack of the Clones (Disney Die-Cut Classics)]]

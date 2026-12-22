@@ -1,8 +1,8 @@
 ---
 title: "R4-TRO"
 source: "https://starwars.fandom.com/wiki/R4-TRO"
-revision: 15655104
-archived: 2026-12-02
+revision: 15896537
+archived: 2026-12-21
 categories:
   - "[[Category - Non-canon articles]]"
   - "[[Category - Projectile weaponry]]"
@@ -26,7 +26,7 @@ tags:
 > | **Usage and history** | |
 > | Purpose | Defense[^Payback-1] |
 
-**R4-TRO** was a type of[^Payback-1] [[Droid|droid]] [[Lantern|lantern]][^PaybackEnAD-2] technology that, using [[R4 astromech droid]]-looking heads, served as lighting and as a hidden [[Missile launcher|missile launcher]][^Payback-1] of [[Whistling bird|whistling birds]][^PaybackEnAD-2] for defensive purposes. They were employed by the [[Anzellan]] [[Que-Dama]]'s crew in the [[Battle on Tkoku Island|defense]] of [[Tkoku Island]] on the [[Planet|planet]] [[Olcatz]] against the [[Crusaders (The Grand Master)|Crusaders]], a group led by a [[Jedi]] known as [[The Grand Master|the Grand Master]],[^Payback-1] [[Standard decade|decades]] after the [[Sith rebellion]].[^Ronin-3] When the [[Twi'lek]] [[Aneé-san]] and the former [[Sith]] known as [[The Ronin|the Ronin]] dueled the Grand Master, the Ronin pushed a button on his gauntlet that activated eight R4-TRO units placed along a stone pathway of a [[Unidentified shrine (Tkoku Island)|shrine]] in Tkoku Island.[^Payback-1]
+**R4-TRO** was a type of[^Payback-1] [[Droid|droid]] [[Lantern|lantern]][^PaybackEnAD-2] technology that, while resembling the head of a [[R4-series astromech droid]], served as a lighting fixture and as a hidden [[Missile launcher|missile launcher]][^Payback-1] of [[Whistling bird|whistling birds]][^PaybackEnAD-2] for defensive purposes. Several R4-TROs were employed by the [[Anzellan]] [[Que-Dama]]'s crew in the [[Battle on Tkoku Island|defense]] of [[Tkoku Island]] on the [[Planet|planet]] [[Olcatz]] against the [[Crusaders (The Grand Master)|Crusaders]], a group led by a [[Jedi]] known as [[The Grand Master|the Grand Master]],[^Payback-1] [[Standard decade|decades]] after the [[Sith rebellion]].[^Ronin-3] When the [[Twi'lek]] [[Aneé-san]] and the former [[Sith]] known as [[The Ronin|the Ronin]] dueled the Grand Master, the Ronin pushed a button on his gauntlet that activated eight R4-TRO units placed along a stone pathway of a [[Unidentified shrine (Tkoku Island)|shrine]] in Tkoku Island.[^Payback-1]
 
 ## Behind the scenes
 

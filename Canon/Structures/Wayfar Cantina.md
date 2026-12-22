@@ -1,8 +1,10 @@
 ---
 title: "Wayfar Cantina"
+aliases:
+  - "Water Station"
 source: "https://starwars.fandom.com/wiki/Wayfar_Cantina"
-revision: 15822207
-archived: 2026-12-03
+revision: 15888955
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cantinas]]"
@@ -25,7 +27,7 @@ tags:
 > | Type | [[Cantina (2)\|Cantina]][^Outlaws-1] |
 > | Location | [[Wayfar]], [[Tatooine]][^Outlaws-1] |
 
-The **Wayfar Cantina** was a [[Cantina (2)|cantina]] in the [[City|settlement]] [[Wayfar]] on the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Tatooine]].It was opened to the outside with two large entrances.[^Outlaws-1]
+The **Wayfar Cantina**, also referred to as the **Water Station**, was a [[Cantina (2)|cantina]] in the [[City|settlement]] [[Wayfar]] on the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Tatooine]].It was opened to the outside with two large entrances.[^Outlaws-1]
 
 In [[3 ABY]],[^OutlawsDate-2] the cantina sold [[Water|water]] for various prices depending on the type. Processed water cost three [[Galactic Credit Standard|credit]], fresh water cost six credits, and potable water sold for nine credits.[^Outlaws-1]
 

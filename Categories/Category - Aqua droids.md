@@ -1,11 +1,21 @@
 ---
 title: "Category:Aqua droids"
+aliases:
+  - "Category:Aqua droids"
+source: "https://starwars.fandom.com/wiki/Category:Aqua_droids"
+revision: 14129332
+archived: 2026-12-21
+categories:
+  - "[[Category - Battle droids]]"
+  - "[[Category - Droids by model]]"
+  - "[[Category - Techno Union products]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Aqua droids
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Su_droidleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

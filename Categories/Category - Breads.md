@@ -1,11 +1,19 @@
 ---
 title: "Category:Breads"
+aliases:
+  - "Category:Breads"
+source: "https://starwars.fandom.com/wiki/Category:Breads"
+revision: 14419558
+archived: 2026-12-21
+categories:
+  - "[[Category - Baked goods]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Breads
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A5%D0%BB%D1%96%D0%B1%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

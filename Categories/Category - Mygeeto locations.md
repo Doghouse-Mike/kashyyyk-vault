@@ -1,11 +1,22 @@
 ---
 title: "Category:Mygeeto locations"
+aliases:
+  - "Category:Mygeeto locations"
+source: "https://starwars.fandom.com/wiki/Category:Mygeeto_locations"
+revision: 14928080
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Mygeeto system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Planet|planet]] [[Mygeeto]].
 
-# Mygeeto locations
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Mygeeto_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

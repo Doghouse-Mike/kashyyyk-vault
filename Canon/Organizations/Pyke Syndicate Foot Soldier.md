@@ -3,13 +3,14 @@ title: "Pyke Syndicate Foot Soldier"
 aliases:
   - "Pyke guard"
 source: "https://starwars.fandom.com/wiki/Pyke_Syndicate_Foot_Soldier"
-revision: 15716703
-archived: 2026-12-02
+revision: 15889351
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Enforcers]]"
   - "[[Category - Guards]]"
   - "[[Category - Military units]]"
+  - "[[Category - Pyke Syndicate]]"
 counterpart: "[[Pyke guard - Legends]]"
 affiliation:
   - "[[Pyke Syndicate]]"
@@ -28,7 +29,7 @@ tags:
 > | **General information** | |
 > | Military unit type | • Guard[^Episode-Gallery-1]<br>• [[Soldier]][^Pyke-Foot-Soldiers-2]<br>• [[Enforcer (occupation)\|Enforcer]][^Past-3] |
 > | **Organizational information** | |
-> | Location(s) | • [[Oba Diah]][^The-Lost-One-4]<br>• [[Janix's star system]][^MSL2-5]<br>• [[Unidentified space station (Maldran)\|Maldran's space station]][^Past-3]<br>• [[Mandalore]][^Shades-of-Reason-6]<br>• [[Moon of Drazkel]][^Darth-Maul-Part-IV-7]<br>• [[Ord Mantell]][^Son-of-Dathomir-8]<br>• [[Zanbar]][^Eminence-9]<br>• [[Tatooine]][^Chapter-2-10] |
+> | Location(s) | • [[Oba Diah]][^The-Lost-One-4]<br>• [[Janix star system]][^MSL2-5]<br>• [[Unidentified space station (Maldran)\|Maldran's space station]][^Past-3]<br>• [[Mandalore]][^Shades-of-Reason-6]<br>• [[Moon of Drazkel]][^Darth-Maul-Part-IV-7]<br>• [[Ord Mantell]][^Son-of-Dathomir-8]<br>• [[Zanbar]][^Eminence-9]<br>• [[Tatooine]][^Chapter-2-10] |
 > | **Other information** | |
 > | Affiliation | [[Pyke Syndicate]][^Eminence-9] |
 
@@ -46,10 +47,8 @@ They were typically equipped with [[CC-420 pistol|CC-420 pistols]],[^The-Lost-On
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide)) (Picture only)
 - ["Shades of Reason" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200212191212/https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide))
 - ["The Lost One" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-lost-one-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/the-lost-one-episode-guide)) (First identified as Pyke guard)
-
-   [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct) (Picture only)
-
-   [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct) (Picture only)
+- [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct) (Picture only)
+- [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct) (Picture only)
 - *[[Ultimate Star Wars]]* (Picture only)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]* (Picture only)
 - ["Dangerous Debt" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/dangerous-debt-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323162843/https://www.starwars.com/series/clone-wars/dangerous-debt-episode-guide))
@@ -88,4 +87,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Pyke_Sendikas%C4%B1_Piyadesi)
 
 - Related categories:
-- Pyke Syndicate members
+- [[Category - Pyke Syndicate members|Pyke Syndicate members]]

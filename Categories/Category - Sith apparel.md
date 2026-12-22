@@ -1,11 +1,16 @@
 ---
 title: "Category:Sith apparel"
+aliases:
+  - "Category:Sith apparel"
+source: "https://starwars.fandom.com/wiki/Category:Sith_apparel"
+revision: 15660437
+archived: 2026-12-22
+categories:
+  - "[[Category - Archaeological artifacts of the Sith by type]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith apparel
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

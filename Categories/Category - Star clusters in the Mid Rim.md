@@ -1,11 +1,18 @@
 ---
 title: "Category:Star clusters in the Mid Rim"
+aliases:
+  - "Category:Star clusters in the Mid Rim"
+source: "https://starwars.fandom.com/wiki/Category:Star_clusters_in_the_Mid_Rim"
+revision: 15106768
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Mid Rim]]"
+  - "[[Category - Star clusters by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star clusters in the Mid Rim
+This category is for [[Star cluster|star clusters]] located in the [[Mid Rim Territories|Mid Rim]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

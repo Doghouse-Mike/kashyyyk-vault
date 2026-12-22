@@ -1,11 +1,16 @@
 ---
 title: "Category:Military law"
+aliases:
+  - "Category:Military law"
+source: "https://starwars.fandom.com/wiki/Category:Military_law"
+revision: 12009314
+archived: 2026-12-22
+categories:
+  - "[[Category - Law]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Military law
+Category for subjects related to military law
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

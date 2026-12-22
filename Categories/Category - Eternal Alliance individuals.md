@@ -1,15 +1,22 @@
 ---
 title: "Category:Eternal Alliance individuals"
+aliases:
+  - "Category:Eternal Alliance individuals"
+source: "https://starwars.fandom.com/wiki/Category:Eternal_Alliance_individuals"
+revision: 12012049
+archived: 2026-12-21
+categories:
+  - "[[Category - Eternal Alliance]]"
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Eternal Alliance individuals
+Individuals who were members of or affiliated with the [[Eternal Alliance]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (105)
+## Pages in this category (113)
 
 - [[Ahkar]]
 - [[Ak'ghal Usar]]
@@ -32,6 +39,10 @@ tags:
 - [[Bowdaar]]
 - [[Broonmark]]
 - [[C6-X]]
+- [[Category - Force Enclave|Category:Force Enclave]]
+- [[Category - Military Operations|Category:Military Operations]]
+- [[Category - Science and Research|Category:Science and Research]]
+- [[Category - Underworld Logistics|Category:Underworld Logistics]]
 - [[Choza Raabat]]
 - [[Corso Riggs]]
 - [[D-5X]]
@@ -109,6 +120,10 @@ tags:
 - [[Tora]]
 - [[Torian Cadera]]
 - [[Treek - Legends|Treek/Legends]]
+- [[Unidentified bouncer (Odessen)]]
+- [[Unidentified Eternal Alliance corporal]]
+- [[Unidentified maintenance droid (Odessen)]]
+- [[Unidentified maintenance technician]]
 - [[Vector Hyllus]]
 - [[Veeroa Denz]]
 - [[Vette]]

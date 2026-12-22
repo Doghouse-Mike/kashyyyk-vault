@@ -3,8 +3,8 @@ title: "Star Wars Insider 27"
 aliases:
   - "Insider 27"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Insider_27"
-revision: 15760912
-archived: 2026-12-03
+revision: 15890353
+archived: 2026-12-21
 categories:
   - "[[Category - 1995 releases]]"
   - "[[Category - Star Wars Insider issues]]"
@@ -81,7 +81,7 @@ tags:
 ## Notes and references
 
 [^Issue-1]: *Star Wars Insider* 27
-[^Date-2]: The copyright of *Star Wars Insider* 27 is dated to [[1995]], while the "[[Star Wars Around the World|*Star Wars* Around the World]]" department indicates that this issue was published after [[October 21]] and prior to [[Star Wars - Shadows of the Empire (video game)|*Star Wars: Shadows of the Empire*]]*'s release on [[November 3]].*
+[^Date-2]: The copyright of *Star Wars Insider* 27 is dated to [[1995]], while the "[[Star Wars Around the World|*Star Wars* Around the World]]" department indicates that this issue was published after [[October 21]] and prior to [[Star Wars - Shadows of the Empire (video game)|*Star Wars: Shadows of the Empire*]]'s release on [[November 3]].
 
 In other languages
 
@@ -92,4 +92,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Star_Wars_Insider_27)
 
 - Related categories:
-- Star Wars Insider 27 articles
+- [[Category - Star Wars Insider 27 articles|Star Wars Insider 27 articles]]

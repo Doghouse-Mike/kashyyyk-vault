@@ -4,8 +4,8 @@ aliases:
   - "Minos Cluster/Legends"
   - "Minos sector"
 source: "https://starwars.fandom.com/wiki/Minos_Cluster/Legends"
-revision: 15791845
-archived: 2026-12-02
+revision: 15894406
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square M-20]]"
@@ -52,7 +52,7 @@ tags:
 > | [[Galactic Civil War - Legends\|Galactic Civil War]] | [[Minos Cluster incursions\|Minos Cluster (I)]] [[Minos Cluster counterattack\|(II)]] |
 > | [[Yuuzhan Vong War]] | [[Mission to Onadax\|Onadax]] |
 
-The **Minos Cluster** (pronounced /['maɪ.nʊs](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/), also known as the **Minos sector**, was a [[Star cluster - Legends|star cluster]] and [[Sector - Legends|sector]] located within the [[Outer Rim Territories - Legends|Outer Rim]] region of [[The galaxy - Legends|the galaxy]]. Over 70 [[Planet - Legends|planets]] within the cluster were suitable for life including [[Haven (planetoid)|Haven]], [[Karideph]], [[Onadax]], [[Adarlon - Legends|Adarlon]], [[Eliad]], [[Gesaril]], [[Pergitor]], [[Quockra-4]], [[Shesharile]], [[Teh'Jar II]], and [[Yelsain - Legends|Yelsain]]. The cluster also included the [[Mestra system - Legends|Mestra]] and [[Travnin system - Legends|Travnin systems]].
+The **Minos Cluster**, also known as the **Minos sector**, was a [[Star cluster - Legends|star cluster]] and [[Sector - Legends|sector]] located within the [[Outer Rim Territories - Legends|Outer Rim]] region of [[The galaxy - Legends|the galaxy]]. Over 70 [[Planet - Legends|planets]] within the cluster were suitable for life including [[Haven (planetoid)|Haven]], [[Karideph]], [[Onadax]], [[Adarlon - Legends|Adarlon]], [[Eliad]], [[Gesaril]], [[Pergitor]], [[Quockra-4]], [[Shesharile]], [[Teh'Jar II]], and [[Yelsain - Legends|Yelsain]]. The cluster also included the [[Mestra system - Legends|Mestra]] and [[Travnin system - Legends|Travnin systems]].
 
 ## History
 
@@ -108,4 +108,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Minosin_t%C3%A4htijoukko/Legends)
 
 - Related categories:
-- Minos Cluster locations
+- [[Category - Minos Cluster locations|Minos Cluster locations]]

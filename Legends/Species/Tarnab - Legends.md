@@ -3,8 +3,8 @@ title: "Tarnab/Legends"
 aliases:
   - "Tarnab/Legends"
 source: "https://starwars.fandom.com/wiki/Tarnab/Legends"
-revision: 15771711
-archived: 2026-12-03
+revision: 15900891
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mammalian sentient species]]"
@@ -56,6 +56,9 @@ The **Tarnab** were a [[Sentience - Legends|sentient]] [[Mammal - Legends|mammal
 - *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]* (Picture only)
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Theed Palace Limited]]* Card: [Rayno Vaca](https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Dark/large/raynovaca.gif) ([backup link](https://web.archive.org/web/20220802140739/https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Dark/large/raynovaca.gif))
 - [[Image Attack]]: [Tarnab Extra](https://web.archive.org/web/20041209150748/https://www.starwars.com/episode-ii/explore/attack/2003/07/imageattack20030715.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/explore/attack/2003/07/imageattack20030715.html) is defunct)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 74|*Star Wars Insider* 74]]
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[Obsessed With Star Wars]]*
 - *[[The Complete Star Wars Encyclopedia]]*
@@ -71,4 +74,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Tarnab)
 
 - Related categories:
-- Tarnab
+- [[Category - Tarnab|Tarnab]]

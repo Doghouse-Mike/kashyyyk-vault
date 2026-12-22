@@ -1,15 +1,27 @@
 ---
 title: "Category:Individual creatures"
+aliases:
+  - "Category:Individual creatures"
+source: "https://starwars.fandom.com/wiki/Category:Individual_creatures"
+revision: 13179094
+archived: 2026-12-22
+categories:
+  - "[[Category - Creatures]]"
+  - "[[Category - Individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individual creatures, not species.
 
-# Individual creatures
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AA%E1%83%90%E1%83%9A%E1%83%99%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bireysel_yarat%C4%B1klar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (91)
+## Pages in this category (95)
 
 - [[Ancient terentatek]]
 - [[Aphra family's tooka]]
@@ -23,6 +35,10 @@ tags:
 - [[Borvo's rancor]]
 - [[Bright-Eyes]]
 - [[Bursa leader]]
+- [[Category - Fictional individual creatures|Category:Fictional individual creatures]]
+- [[Category - Individual creatures by species|Category:Individual creatures by species]]
+- [[Category - Named creatures|Category:Named creatures]]
+- [[Category - Pets|Category:Pets]]
 - [[Cauldron wampa]]
 - [[Cave creature]]
 - [[Cham Syndulla's blurrg]]

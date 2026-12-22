@@ -1,8 +1,8 @@
 ---
 title: "Jeff Manning"
 source: "https://starwars.fandom.com/wiki/Jeff_Manning"
-revision: 15856430
-archived: 2026-12-02
+revision: 15892471
+archived: 2026-12-21
 categories:
   - "[[Category - Cover artists]]"
 kind: "People"
@@ -28,7 +28,7 @@ tags:
 
 **Jeff Manning** (born [[August 16]], [[1993]][^Birthday-1] in [Philadelphia](https://en.wikipedia.org/wiki/Philadelphia), [United States](https://en.wikipedia.org/wiki/United_States)) is an [American](https://en.wikipedia.org/wiki/Americans) Graphic Artist.[^About-2] For the *[[Star Wars]]* franchise, Manning illustrated the cover of *[[The Essential Legends Collection]]* reprint of[^Twitter-Explain-4] [[Matthew Stover]]'s [[2003]] novel[^Shatterpoint-Author-Date-5] [[Shatterpoint (novel)|*Shatterpoint*]] and[^Twitter-Explain-4] its [[Shatterpoint (unabridged audiobook)|unabridged audiobook adaptation]].[^Audiobook-6]
 
-Manning's cover art and his involvement were announced by publisher [[Del Rey]] on [Twitter](https://en.wikipedia.org/wiki/Twitter) on [[April 2]], [[2021]]. The reprint and audiobook were released on [[June 15]] of the same year.[^Twitter-Explain-4] Manning considered it to be an honor to have been selected to illustrate *Shatterpoint*'s cover.[^About-2]
+Manning was approached to create the cover art in late [[2020]].[^Insta-7] His involvement was announced by publisher [[Del Rey]] on [Twitter](https://en.wikipedia.org/wiki/Twitter) on [[April 2]], [[2021]], and the reprint and audiobook were released on [[June 15]] of the same year.[^Twitter-Explain-4] Manning considered it to be an honor to have been selected to illustrate *Shatterpoint*'s cover.[^About-2]
 
 ## Works
 
@@ -52,6 +52,7 @@ Manning's cover art and his involvement were announced by publisher [[Del Rey]] 
 [^Twitter-Explain-4]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1377981111263973379) on [[April 2]], [[2021]]): "As Lucasfilm celebrates its 50th anniversary, we're curating a collection of essential #StarWars Legends novels in trade paperback with new covers." ([backup link](https://web.archive.org/web/20210526173942/https://twitter.com/DelReyStarWars/status/1377981111263973379))
 [^Shatterpoint-Author-Date-5]: [[Shatterpoint (novel)|*Shatterpoint*]]
 [^Audiobook-6]: [[Shatterpoint (unabridged audiobook)|*Shatterpoint* unabridged audiobook]]
+[^Insta-7]: Jeff Manning ([@jeffmanning\_](https://instagram.com/jeffmanning_)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/DJP7d6qxkzY) on [[May 4]], [[2025]]): "In late 2020, I was approached to create artwork for the cover of the re-release of SHATTERPOINT for the Essential Legends Collection." ([backup link](https://megalodon.jp/2026-1210-0442-55/https://www.instagram.com:443/p/DJP7d6qxkzY))
 
 ## External links
 

@@ -5,8 +5,8 @@ aliases:
   - "Rohlan"
   - "Rohlan the Questioner"
 source: "https://starwars.fandom.com/wiki/Rohlan_Dyre"
-revision: 15825641
-archived: 2026-12-03
+revision: 15893529
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -154,7 +154,7 @@ According to [[John Jackson Miller]], the name Rohlan "is partially inspired by 
 [^KotOR-48-8]: [[Knights of the Old Republic 48|*Knights of the Old Republic* 48]]
 [^KotOR-49-9]: [[Knights of the Old Republic 49|*Knights of the Old Republic* 49]]
 [^KotOR-50-10]: [[Knights of the Old Republic 50|*Knights of the Old Republic* 50]]
-[^Faraway-Star-Wars-Knights-of-the-Old-Republic-8-11]: [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
+[^Faraway-Star-Wars-Knights-of-the-Old-Republic-8-11]: [*Star Wars: Knights of the Old Republic #8*](https://www.farawaypress.com/comics/swknights/swkotor08.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211082138/https://www.farawaypress.com/comics/swknights/swkotor08.html))
 [^TBHC-12]: *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
 
 ## External links

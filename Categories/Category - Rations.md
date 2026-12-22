@@ -1,11 +1,22 @@
 ---
 title: "Category:Rations"
+aliases:
+  - "Category:Rations"
+source: "https://starwars.fandom.com/wiki/Category:Rations"
+revision: 13331927
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by type]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for various [[Ration pack|rations]].
 
-# Rations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A3%E1%83%9A%E1%83%A3%E1%83%A4%E1%83%94%E1%83%91%E1%83%98)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A1%D1%83%D1%85%D0%BF%D0%B0%D0%B9%D0%BA%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

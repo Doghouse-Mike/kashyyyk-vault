@@ -1,11 +1,18 @@
 ---
 title: "Category:J-3DI costumes"
+aliases:
+  - "Category:J-3DI costumes"
+source: "https://starwars.fandom.com/wiki/Category:J-3DI_costumes"
+revision: 15426224
+archived: 2026-12-22
+categories:
+  - "[[Category - Droid armor]]"
+  - "[[Category - Hunters of the Outer Rim costumes]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# J-3DI costumes
+This category is for [[Clothing|costumes]] worn by [[J-3DI]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

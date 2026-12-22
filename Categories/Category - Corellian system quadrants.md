@@ -1,11 +1,18 @@
 ---
 title: "Category:Corellian system quadrants"
+aliases:
+  - "Category:Corellian system quadrants"
+source: "https://starwars.fandom.com/wiki/Category:Corellian_system_quadrants"
+revision: 14863099
+archived: 2026-12-21
+categories:
+  - "[[Category - Core Worlds quadrants]]"
+  - "[[Category - Corellian system locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corellian system quadrants
+This category is for quadrants of [[Realspace - Legends|space]] in the [[Corellian system - Legends|Corellian system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

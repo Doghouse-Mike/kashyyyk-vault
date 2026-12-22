@@ -1,11 +1,17 @@
 ---
 title: "Category:Gorothites"
+aliases:
+  - "Category:Gorothites"
+source: "https://starwars.fandom.com/wiki/Category:Gorothites"
+revision: 13551575
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gorothites
+This category is for all members of the [[Gorothite - Legends|Gorothite]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

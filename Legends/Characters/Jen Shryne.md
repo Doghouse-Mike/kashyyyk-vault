@@ -1,8 +1,8 @@
 ---
 title: "Jen Shryne"
 source: "https://starwars.fandom.com/wiki/Jen_Shryne"
-revision: 15164793
-archived: 2026-12-02
+revision: 15906005
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -23,7 +23,7 @@ tags:
 > | Species | [[Human - Legends\|Human]] |
 > | Gender | [[Gender - Legends\|Male]] |
 
-**Jen Shryne** was a [[Human - Legends|Human]] [[Gender - Legends|male]] from [[Weytta]] and a loyal citizen of the [[Galactic Republic - Legends|Galactic Republic]]. He and his wife [[Jula Shryne]] had a son, [[Roan Shryne]], who like his mother was [[Force-sensitive - Legends|Force-sensitive]].
+**Jen Shryne** was a [[Human - Legends|Human]] [[Gender - Legends|male]] from [[Weytta]] and a loyal citizen of the [[Galactic Republic - Legends|Galactic Republic]]. He and his wife [[Jula Shryne]] had a son, [[Roan Shryne - Legends|Roan Shryne]], who like his mother was [[Force-sensitive - Legends|Force-sensitive]].
 
 ## Biography
 

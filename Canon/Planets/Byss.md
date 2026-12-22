@@ -1,15 +1,14 @@
 ---
 title: "Byss"
 source: "https://starwars.fandom.com/wiki/Byss"
-revision: 15885332
-archived: 2026-12-02
+revision: 15896226
+archived: 2026-12-21
 categories:
   - "[[Category - Byss system locations]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square K-11]]"
   - "[[Category - Planets in the Deep Core]]"
   - "[[Category - Planets in the Interior]]"
-  - "[[Category - Spoiler usages without time parameter]]"
   - "[[Category - Throneworlds]]"
 counterpart: "[[Byss - Legends]]"
 region:
@@ -66,6 +65,13 @@ Byss was a terrestrial[^Topps-6] [[Planet|world]] with an eerie glow caused by i
 ## History
 
 ### Republic and Imperial Eras
+
+![Mas Amedda (pictured) made his way to Byss to plan out the next ten thousand years of the Imperial Era.|350](https://static.wikia.nocookie.net/starwars/images/d/d6/MasAmedda-TotR.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Mas Amedda (pictured) made his way to Byss to plan out the next ten thousand years of the Imperial Era.
+
+Mas Amedda (pictured) made his way to Byss to plan out the next ten thousand years of the Imperial Era.
 
 Byss was only discovered late in the [[Standard day|days]] of the [[Galactic Republic|Old Republic]][^BMF36-4] and shared its name with [[Homeworld|homeworld]] of the [[Abyssin]] [[Species|species]].[^M-A-10] The Deep Core world became important to [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] during the [[Imperial Era|reign]] of the [[Galactic Empire]].[^BMF36-4] Palpatine used the world as a secret [[Throneworld|throneworld]] and maintained an [[Imperial citadel]] there,[^Topps-6] even establishing a [[Byss throne room|throne room]] in the facility.[^The-Fall-of-Kylo-Ren-5-8]
 
@@ -128,7 +134,7 @@ The world's first [[In-universe|in-universe]] appearance came in the form of bei
 [^Timelines-11]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Starcruiserdate-12]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Galactic Starcruiser|*Star Wars*: Galactic Starcruiser]] to [[34 ABY]].
 [^GS-13]: [[Star Wars - Galactic Starcruiser|*Star Wars*: Galactic Starcruiser]]
-[^BMFdate-14]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[De Agostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, [[Star Wars - Build the Millennium Falcon 36|*Star Wars: Build the Millennium Falcon* 36]] was published around [[September 9]], 2015.
+[^BMFdate-14]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[DeAgostini|De Agostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, [[Star Wars - Build the Millennium Falcon 36|*Star Wars: Build the Millennium Falcon* 36]] was published around [[September 9]], 2015.
 [^LOTJ-15]: *[[The High Republic - Light of the Jedi|The High Republic: Light of the Jedi]]*
 [^31-Things-16]: [31 Things We Learned in an Exclusive Preview of *Star Wars*: Galactic Starcruiser](https://web.archive.org/web/20211117171342/https://www.starwars.com/news/31-things-we-learned-about-star-wars-galactic-starcruiser) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/31-things-we-learned-about-star-wars-galactic-starcruiser) is obsolete)
 [^DE2-17]: [[Dark Empire 2|*Dark Empire* 2]]

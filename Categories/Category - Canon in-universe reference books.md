@@ -1,16 +1,24 @@
 ---
 title: "Category:Canon in-universe reference books"
+aliases:
+  - "Category:Canon in-universe reference books"
+source: "https://starwars.fandom.com/wiki/Category:Canon_in-universe_reference_books"
+revision: 15772142
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon reference books]]"
+  - "[[Category - In-universe source material]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Canon in-universe reference books
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (20)
+## Pages in this category (22)
 
+- [[Category - Replica journals|Category:Replica journals]]
+- [[Category - Star Wars Secrets|Category:Star Wars Secrets]]
 - [[Rebel Starfighters Owners' Workshop Manual]]
 - [[Skywalker - A Family at War|Skywalker: A Family at War]]
 - [[Star Wars 100 Objects]]

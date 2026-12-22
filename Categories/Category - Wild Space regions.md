@@ -1,11 +1,18 @@
 ---
 title: "Category:Wild Space regions"
+aliases:
+  - "Category:Wild Space regions"
+source: "https://starwars.fandom.com/wiki/Category:Wild_Space_regions"
+revision: 15088957
+archived: 2026-12-22
+categories:
+  - "[[Category - Regions in the galaxy]]"
+  - "[[Category - Wild Space locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wild Space regions
+This category is for regions located in [[Wild Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

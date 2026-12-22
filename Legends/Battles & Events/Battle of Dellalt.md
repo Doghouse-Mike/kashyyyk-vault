@@ -1,8 +1,8 @@
 ---
 title: "Battle of Dellalt"
 source: "https://starwars.fandom.com/wiki/Battle_of_Dellalt"
-revision: 14970430
-archived: 2026-12-02
+revision: 15906040
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Dellalt]]"

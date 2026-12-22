@@ -1,11 +1,22 @@
 ---
 title: "Category:Creatures of Riileb"
+aliases:
+  - "Category:Creatures of Riileb"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Riileb"
+revision: 9045993
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of Hutt Space]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Creatures native to [[Riileb - Legends|Riileb]].
 
-# Creatures of Riileb
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Tiere_von_Riileb)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

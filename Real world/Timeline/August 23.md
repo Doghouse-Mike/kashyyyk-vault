@@ -3,8 +3,8 @@ title: "August 23"
 aliases:
   - "Aug 23"
 source: "https://starwars.fandom.com/wiki/August_23"
-revision: 15798671
-archived: 2026-12-02
+revision: 15895862
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -21,7 +21,7 @@ tags:
 - [[2000]] – [[Jedi Council - Acts of War 3|*Jedi Council: Acts of War* 3]] published.
 - 2000 – [[Star Wars (1998) 21|*Star Wars* (1998) 21]] published.
 - [[2004]] – [[Art of Revenge]] picture series starts on [[Hyperspace - The Official Star Wars Fan Club|*Hyperspace*]].
-- [[2005]] – [[Brock Peters]] dies.
+- [[2005]] – [[Brock Peters]] dies.[^Brock-Peters-3]
 - [[2012]] – *[[Remembering Ralph McQuarrie - Dreamer and Visionary|Remembering Ralph McQuarrie: Dreamer and Visionary]]* published.
 - 2012 – *[[Star Wars - The Clone Wars Comic 6.37|Star Wars: The Clone Wars Comic 6.37]]* published.
 - [[2013]] – [[Gilbert Taylor]] dies.
@@ -36,6 +36,7 @@ tags:
 
 [^Ronald-Falk-1]: *[[This Week! in Star Wars]]* [Star Wars Celebration Merchandise, Star Wars: Galaxy's Edge Gets Animated, and More!](https://www.youtube.com/watch?v=3Hg6c54Aivg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200827205811/https://www.youtube.com/watch?v=3Hg6c54Aivg))
 [^Year-by-Year-2]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
+[^Brock-Peters-3]: [Brock Peters of 'To Kill a Mockingbird' Is Dead at 78](https://www.nytimes.com/2005/08/24/movies/brock-peters-of-to-kill-a-mockingbird-is-dead-at-78.html) by Mel Watkins on [*The New York Times*](https://en.wikipedia.org/wiki/The_New_York_Times) ([[August 24]], [[2005]]) ([backup link](https://web.archive.org/web/20230812212022/https://www.nytimes.com/2005/08/24/movies/brock-peters-of-to-kill-a-mockingbird-is-dead-at-78.html))
 
 ## External links
 

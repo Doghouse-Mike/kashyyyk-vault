@@ -1,15 +1,24 @@
 ---
 title: "Category:Apparel by type"
+aliases:
+  - "Category:Apparel by type"
+source: "https://starwars.fandom.com/wiki/Category:Apparel_by_type"
+revision: 15650315
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel and fashion]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for apparel arranged by their type and body part
 
-# Apparel by type
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%98_%E1%83%A2%E1%83%98%E1%83%9E%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%98%E1%83%AE%E1%83%94%E1%83%93%E1%83%95%E1%83%98%E1%83%97)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (63)
+## Pages in this category (103)
 
 - [[Armor]]
 - [[Armor - Legends|Armor/Legends]]
@@ -25,6 +34,46 @@ tags:
 - [[Bracelet - Legends|Bracelet/Legends]]
 - [[Brooch]]
 - [[Brooch - Legends|Brooch/Legends]]
+- [[Category - Apparel of unspecified type|Category:Apparel of unspecified type]]
+- [[Category - Aquatic clothing|Category:Aquatic clothing]]
+- [[Category - Armor|Category:Armor]]
+- [[Category - Bags and backpacks|Category:Bags and backpacks]]
+- [[Category - Belts|Category:Belts]]
+- [[Category - Body gloves|Category:Body gloves]]
+- [[Category - Boots|Category:Boots]]
+- [[Category - Bracelets|Category:Bracelets]]
+- [[Category - Brooches|Category:Brooches]]
+- [[Category - Coats and jackets|Category:Coats and jackets]]
+- [[Category - Collars|Category:Collars]]
+- [[Category - Crowns|Category:Crowns]]
+- [[Category - Dresses and gowns|Category:Dresses and gowns]]
+- [[Category - Enviro-suits|Category:Enviro-suits]]
+- [[Category - Eyewear|Category:Eyewear]]
+- [[Category - Footwear|Category:Footwear]]
+- [[Category - Glasses|Category:Glasses]]
+- [[Category - Gloves|Category:Gloves]]
+- [[Category - Hairpins|Category:Hairpins]]
+- [[Category - Harnesses and vests|Category:Harnesses and vests]]
+- [[Category - Headbands|Category:Headbands]]
+- [[Category - Headgear|Category:Headgear]]
+- [[Category - Holsters and scabbards|Category:Holsters and scabbards]]
+- [[Category - Jumpsuits|Category:Jumpsuits]]
+- [[Category - Masks|Category:Masks]]
+- [[Category - Necklaces|Category:Necklaces]]
+- [[Category - Neckwear|Category:Neckwear]]
+- [[Category - Pants|Category:Pants]]
+- [[Category - Piercings|Category:Piercings]]
+- [[Category - Ponchos|Category:Ponchos]]
+- [[Category - Rings|Category:Rings]]
+- [[Category - Robes and cloaks|Category:Robes and cloaks]]
+- [[Category - Scarfs|Category:Scarfs]]
+- [[Category - Shirts and tunics|Category:Shirts and tunics]]
+- [[Category - Skirts|Category:Skirts]]
+- [[Category - Stealth suits|Category:Stealth suits]]
+- [[Category - Suits|Category:Suits]]
+- [[Category - Undergarments|Category:Undergarments]]
+- [[Category - Uniforms|Category:Uniforms]]
+- [[Category - Visors|Category:Visors]]
 - [[Chest binder]]
 - [[Cloak]]
 - [[Cloak - Legends|Cloak/Legends]]

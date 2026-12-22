@@ -7,8 +7,8 @@ aliases:
   - "Vandar"
   - "Vandar Dokar"
 source: "https://starwars.fandom.com/wiki/Vandar_Tokare"
-revision: 15586717
-archived: 2026-12-03
+revision: 15894495
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
@@ -173,6 +173,7 @@ His last name is misspelled as *Dokar* in [[Jedi vs. Sith - The Essential Guide 
 - [[Knights of the Old Republic 29|*Knights of the Old Republic* 29]]
 - [[Knights of the Old Republic 31|*Knights of the Old Republic* 31]]
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Appears in hologram)
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Appears in holocron)
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* (Mentioned only)

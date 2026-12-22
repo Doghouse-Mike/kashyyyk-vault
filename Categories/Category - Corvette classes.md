@@ -1,18 +1,29 @@
 ---
 title: "Category:Corvette classes"
+aliases:
+  - "Category:Corvette classes"
+source: "https://starwars.fandom.com/wiki/Category:Corvette_classes"
+revision: 14098245
+archived: 2026-12-21
+categories:
+  - "[[Category - Capital ship classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Corvette classes
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Korvettenklassen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Clases_de_corbetas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%A0%E1%83%95%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Classes_de_corvetas)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (39)
+## Pages in this category (40)
 
 - [[Assault corvette]]
 - [[Axis sublight missile corvette]]
+- [[Category - CR-series models|Category:CR-series models]]
 - [[Commerce Guild corvette]]
 - [[Commerce Guild corvette - Legends|Commerce Guild corvette/Legends]]
 - [[Corellian Buccaneer]]

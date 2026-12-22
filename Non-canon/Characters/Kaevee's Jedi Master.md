@@ -1,8 +1,8 @@
 ---
 title: "Kaevee's Jedi Master"
 source: "https://starwars.fandom.com/wiki/Kaevee's_Jedi_Master"
-revision: 14796856
-archived: 2026-12-02
+revision: 15899534
+archived: 2026-12-21
 categories:
   - "[[Category - Cut content from Star Wars - Knights of the Old Republic II - The Sith Lords]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -38,7 +38,7 @@ This Jedi Master was a Jedi who had attended the rank of [[Jedi Master - Legends
 > ―Kaevee
 >
 
-The Jedi Master was training Kaevee as his Padawan during the Jedi Civil War. However, the [[Sith armada (Jedi Civil War)|Sith Fleet]] under Dark Lord of the Sith [[Darth Malak]] launched an [[Attack on Dantooine (Jedi Civil War)|Attack on Dantooine]] which destroyed the Jedi Enclave. The Jedi Master and Kaevee were outside of the Enclave at the time of the attack. The Jedi Master then left Kaevee at the [[Matale estate|Matale Estate]]. He was later killed by the Sith during the attack. Kaevee did not know of her Master's fate and remained in the [[Jedi Enclave|Sublevel of the Jedi Enclave]] for 5 years until she was found by Jedi Exile [[Meetra Surik]] in [[3951 BBY]].
+The Jedi Master was training Kaevee as his Padawan during the Jedi Civil War. However, the [[Sith armada (Jedi Civil War)|Sith Fleet]] under Dark Lord of the Sith [[Darth Malak]] launched an [[Attack on Dantooine (Jedi Civil War)|Attack on Dantooine]] which destroyed the Jedi Enclave. The Jedi Master and Kaevee were outside of the Enclave at the time of the attack. The Jedi Master then left Kaevee at the [[Khoonda plains settlement|Matale estate]]. He was later killed by the Sith during the attack. Kaevee did not know of her Master's fate and remained in the [[Jedi Enclave|Sublevel of the Jedi Enclave]] for 5 years until she was found by Jedi Exile [[Meetra Surik]] in [[3951 BBY]].
 
 ## Behind the scenes
 

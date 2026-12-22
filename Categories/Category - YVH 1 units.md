@@ -1,11 +1,17 @@
 ---
 title: "Category:YVH 1 units"
+aliases:
+  - "Category:YVH 1 units"
+source: "https://starwars.fandom.com/wiki/Category:YVH_1_units"
+revision: 4741018
+archived: 2026-12-22
+categories:
+  - "[[Category - YVH-series battle droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# YVH 1 units
+This category is for [[YVH 1]] units.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

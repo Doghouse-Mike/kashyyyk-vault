@@ -1,11 +1,16 @@
 ---
 title: "Category:Citizen assistance offices"
+aliases:
+  - "Category:Citizen assistance offices"
+source: "https://starwars.fandom.com/wiki/Category:Citizen_assistance_offices"
+revision: 9747982
+archived: 2026-12-21
+categories:
+  - "[[Category - Offices]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Citizen assistance offices
+[[Citizen assistance office|Citizen assistance offices]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

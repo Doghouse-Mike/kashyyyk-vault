@@ -1,8 +1,8 @@
 ---
 title: "Species From A to Z"
 source: "https://starwars.fandom.com/wiki/Species_From_A_to_Z"
-revision: 15424744
-archived: 2026-12-03
+revision: 15899366
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Culture of the New Republic]]"
@@ -20,6 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Author(s) | • [[Carson Teva]] (Foreward)[^OSWM-1]<br>• [[Peli Motto]][^OSWM-1] |
 > | **Publication information** | |
+> | Publisher | [[New Republic Defense Force]][^OSWM-1] |
 > | Release date | [[New Republic Era]][^OSWM-1] |
 > | Type | Survival compendium[^OSWM-1] |
 > | **General information** | |

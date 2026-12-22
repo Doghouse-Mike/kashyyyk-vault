@@ -1,8 +1,8 @@
 ---
 title: "Osss-10"
 source: "https://starwars.fandom.com/wiki/Osss-10"
-revision: 15785401
-archived: 2026-12-02
+revision: 15890211
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -55,7 +55,7 @@ One of a new breed of independent bounty hunters who became active in the afterm
 
 Around the time of the [[Battle of Endor - Legends|Battle of Endor]], [[Kuat (person)|Kuat]] of [[Kuat - Legends|Kuat]], the leader of the renowned [[Shipyard - Legends|shipyard]] [[Kuat Drive Yards - Legends|Kuat Drive Yards]], sent out word that he wanted the bounty hunter [[Boba Fett - Legends|Boba Fett]] intercepted and preferably [[Death - Legends|killed]]. Kuat sought to have him eliminated, as Fett had gained information about a plot by Kuat to frame [[Dark Prince|Prince]] [[Xizor - Legends|Xizor]] of the [[Black Sun - Legends|Black Sun]] crime syndicate for the deaths of the [[Jedi - Legends|Jedi]] [[Luke Skywalker - Legends|Luke Skywalker's]] [[Beru Whitesun Lars|aunt]] and [[Owen Lars - Legends|uncle]]. Many bounty hunters thus began searching for Fett, and Osss-10 was among those who joined the hunt.[^Hard-Merchandise-1]
 
-Fett set out for the [[Planet - Legends|planet]] [[Tatooine - Legends|Tatooine]] on a mission to recover a [[Espionage droid|spy droid]] that contained evidence of Kuat's effort to frame Xizor. In an attempt to arrive on the [[Desert - Legends|desert]] world unhindered by the bounty hunters searching for him, Fett hired N'dru Suhlak to transport him to Tatooine. Fett and Suhlak arrived in the [[Tatoo system - Legends|Tatoo system]] aboard Suhlak's modified [[Z-95 Headhunter - Legends|Z-95 Headhunter]] and set a course for Tatooine. Osss-10 detected the Headhunter using his starship's advanced [[Sensor - Legends|detection]] capabilities and [[Scanner (disambiguation)|scanned]] Suhlak's ship from a distance, seeking to obtain enough data on its movements to enable him to predict the Headhunter's path and speed.[^Hard-Merchandise-1]
+Fett set out for the [[Planet - Legends|planet]] [[Tatooine - Legends|Tatooine]] on a mission to recover a [[Espionage droid - Legends|spy droid]] that contained evidence of Kuat's effort to frame Xizor. In an attempt to arrive on the [[Desert - Legends|desert]] world unhindered by the bounty hunters searching for him, Fett hired N'dru Suhlak to transport him to Tatooine. Fett and Suhlak arrived in the [[Tatoo system - Legends|Tatoo system]] aboard Suhlak's modified [[Z-95 Headhunter - Legends|Z-95 Headhunter]] and set a course for Tatooine. Osss-10 detected the Headhunter using his starship's advanced [[Sensor - Legends|detection]] capabilities and [[Scanner (disambiguation)|scanned]] Suhlak's ship from a distance, seeking to obtain enough data on its movements to enable him to predict the Headhunter's path and speed.[^Hard-Merchandise-1]
 
 Osss-10 then moved in to [[Starfighter combat - Legends|attack]] the Headhunter and opened fire, with his shots striking Suhlak's ship's exterior [[Hull - Legends|hull]]. Suhlak veered his Headhunter off on a different course to evade the bounty hunter, but Osss-10 foresaw Suhlak's move and maneuvered his ship to intercept the Headhunter. With a ruse that Osss-10 had not predicted, Fett took to the controls of Suhlak's vessel and flew toward Osss-10's ship at full speed. Forced to veer off-course in order to avoid a collision, Osss-10 flew his ship at full thrust toward the Headhunter, firing at it with his [[Laser cannon - Legends|laser cannon]] as he passed it and zooming out of range of the Headhunter. Having outsmarted Osss-10, Fett and Suhlak then safely landed on Tatooine, where Fett successfully recovered the [[Spy - Legends|spy]] [[Droid - Legends|droid]] that he sought.[^Hard-Merchandise-1]
 

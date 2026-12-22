@@ -1,11 +1,18 @@
 ---
 title: "Category:Wyrd members"
+aliases:
+  - "Category:Wyrd members"
+source: "https://starwars.fandom.com/wiki/Category:Wyrd_members"
+revision: 11501169
+archived: 2026-12-22
+categories:
+  - "[[Category - Darksiders]]"
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wyrd members
+This category is for members of the [[Wyrd]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

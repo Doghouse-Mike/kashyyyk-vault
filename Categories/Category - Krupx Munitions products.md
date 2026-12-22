@@ -1,11 +1,16 @@
 ---
 title: "Category:Krupx Munitions products"
+aliases:
+  - "Category:Krupx Munitions products"
+source: "https://starwars.fandom.com/wiki/Category:Krupx_Munitions_products"
+revision: 10236907
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Krupx Munitions products
+This category is for products from [[Krupx Munitions - Legends|Krupx Munitions]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

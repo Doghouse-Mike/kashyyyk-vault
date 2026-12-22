@@ -1,11 +1,17 @@
 ---
 title: "Category:Strongholds"
+aliases:
+  - "Category:Strongholds"
+source: "https://starwars.fandom.com/wiki/Category:Strongholds"
+revision: 10745198
+archived: 2026-12-22
+categories:
+  - "[[Category - Buildings]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Strongholds
+This category is for strongholds.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

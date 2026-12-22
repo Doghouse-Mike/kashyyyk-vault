@@ -1,11 +1,18 @@
 ---
 title: "Category:Tapani sector holidays"
+aliases:
+  - "Category:Tapani sector holidays"
+source: "https://starwars.fandom.com/wiki/Category:Tapani_sector_holidays"
+revision: 13320155
+archived: 2026-12-22
+categories:
+  - "[[Category - Holidays]]"
+  - "[[Category - Tapani calendar days]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tapani sector holidays
+This category is for [[Holiday (disambiguation)|holidays]] celebrated in the [[Tapani sector - Legends|Tapani sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

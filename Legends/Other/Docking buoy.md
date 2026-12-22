@@ -1,8 +1,8 @@
 ---
 title: "Docking buoy"
 source: "https://starwars.fandom.com/wiki/Docking_buoy"
-revision: 13175669
-archived: 2026-12-02
+revision: 15896983
+archived: 2026-12-21
 categories:
   - "[[Category - Buoys]]"
   - "[[Category - Legends articles]]"
@@ -14,7 +14,11 @@ tags:
 
 ## Appearances
 
-- "[[Elusive (adventure)|Elusive]]" — *[[No Disintegrations (West End Games)|No Disintegrations]]*
+- "[[Elusive (adventure)|Elusive]]" — *[[No Disintegrations (West End Games)|No Disintegrations]]* (First appearance)
+
+## Sources
+
+- [[Viva Space Vegas! The History of the Marvelous Wheel]]: [Part 1](https://web.archive.org/web/20170701112041/https://www.starwars.com/news/viva-space-vegas-the-history-of-the-marvelous-wheel-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/viva-space-vegas-the-history-of-the-marvelous-wheel-part-1) is obsolete) (Indirect mention only)
 
 ## Notes and references
 

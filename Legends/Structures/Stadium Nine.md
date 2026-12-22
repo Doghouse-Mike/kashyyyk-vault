@@ -1,8 +1,8 @@
 ---
 title: "Stadium Nine"
 source: "https://starwars.fandom.com/wiki/Stadium_Nine"
-revision: 15884462
-archived: 2026-12-03
+revision: 15886036
+archived: 2026-12-21
 categories:
   - "[[Category - Eusebus locations]]"
   - "[[Category - Legends articles]]"
@@ -24,7 +24,7 @@ tags:
 > ―Siri Tachi and Obi-Wan Kenobi
 >
 
-**Stadium Nine** was a sporting stadium located in the [[City - Legends|city]] of [[Eusebus]] on the [[Planet - Legends|planet]] [[Euceron]]. During the [[Galactic Games - Legends|Galactic Games]] of [[27 BBY - Legends|27 BBY]], the stadium hosted an obstacle course competition.[^Dangerous-Game-1]
+**Stadium Nine** was a sporting stadium located in the [[City - Legends|city]] of [[Eusebus]] on the [[Planet - Legends|planet]] [[Euceron]]. During the [[Galactic Games - Legends|Galactic Games]][^Dangerous-Game-1] of [[27 BBY - Legends|27 BBY]],[^TERC-2] the stadium hosted an obstacle course competition.[^Dangerous-Game-1]
 
 ## Appearances
 
@@ -33,3 +33,4 @@ tags:
 ## Notes and references
 
 [^Dangerous-Game-1]: *[[Jedi Quest - The Dangerous Games|Jedi Quest: The Dangerous Games]]*
+[^TERC-2]: *[[The Essential Reader's Companion]]*

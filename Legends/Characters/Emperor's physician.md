@@ -3,8 +3,8 @@ title: "Emperor's physician"
 aliases:
   - "The Emperor's physician"
 source: "https://starwars.fandom.com/wiki/Emperor's_physician"
-revision: 15464591
-archived: 2026-12-02
+revision: 15892074
+archived: 2026-12-21
 categories:
   - "[[Category - Healers and doctors]]"
   - "[[Category - Humans]]"

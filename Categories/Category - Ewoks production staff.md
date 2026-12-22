@@ -1,11 +1,23 @@
 ---
 title: "Category:Ewoks production staff"
+aliases:
+  - "Category:Ewoks production staff"
+source: "https://starwars.fandom.com/wiki/Category:Ewoks_production_staff"
+revision: 14535495
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars production staff]]"
+  - "[[Category - Star Wars - Ewoks]]"
+  - "[[Category - Underpopulated categories]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category includes people associated with the production of the animated television series *[[Ewoks (television series)|Ewoks]]*.
 
-# Ewoks production staff
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ewoks_yap%C4%B1m_ekibi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,26 @@
 ---
 title: "Category:Miraluka"
+aliases:
+  - "Category:Miraluka"
+source: "https://starwars.fandom.com/wiki/Category:Miraluka"
+revision: 15343594
+archived: 2026-12-22
+categories:
+  - "[[Category - Force-sensitives]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+The [[Miraluka - Legends|Miraluka]] of the [[Galaxy - Legends|Galaxy]].
 
-# Miraluka
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Miraluka)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Miraluka)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%98%E1%83%A0%E1%83%90%E1%83%9A%E1%83%A3%E1%83%99%E1%83%94%E1%83%91%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Miraluka)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Miraluka)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,8 +5,8 @@ aliases:
   - "Rocket dart launcher"
   - "Rocket projector"
 source: "https://starwars.fandom.com/wiki/Wrist_rocket_launcher"
-revision: 15780470
-archived: 2026-12-03
+revision: 15904991
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Portable launchers]]"
@@ -59,6 +59,7 @@ tags:
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[Cloak of Deception]]* (and [[Cloak of Deception (unabridged audiobook)|unabridged audiobook]]) (as rocket launcher)
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
 - *[[Tatooine Manhunt]]* (reprinted in *[[Classic Adventures - Volume Three|Classic Adventures: Volume Three]]*) (as rocket projector)
 - *[[The Bounty Hunter]]* (as rocket dart launcher)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)

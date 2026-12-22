@@ -3,8 +3,8 @@ title: "YV-666 light freighter"
 aliases:
   - "YV-series light freighter"
 source: "https://starwars.fandom.com/wiki/YV-666_light_freighter"
-revision: 15822482
-archived: 2026-12-03
+revision: 15899845
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - YV-series freighter classes]]"
@@ -95,8 +95,7 @@ During the [[Clone Wars]], the [[Phindian]] criminal [[Moralo Eval]] purchased t
 
 ## Sources
 
-
-   [*Hound's Tooth*](https://web.archive.org/web/20131203085159/http://starwars.com/explore/encyclopedia/technology/houndstooth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/houndstooth) is defunct) (First identified as YV-series freighter)
+- [*Hound's Tooth*](https://web.archive.org/web/20131203085159/http://starwars.com/explore/encyclopedia/technology/houndstooth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/houndstooth) is defunct) (First identified as YV-series freighter)
 - *[[Rebel Journal by Ezra Bridger]]* (First identified as YV-series light freighter)
 - *[[Ultimate Star Wars]]* (First identified as YV-666 light freighter)
 - [[Star Wars Helmet Collection 20|*Star Wars Helmet Collection*: Rebel Trooper]] Databank A-Z: Saw Gerrera–Commander Gree
@@ -126,7 +125,7 @@ During the [[Clone Wars]], the [[Phindian]] criminal [[Moralo Eval]] purchased t
 [^Ezra-s-Gamble-1]: *[[Ezra's Gamble]]*
 [^Starships-and-Speeders-2]: *[[Starships and Speeders]]*
 [^Star-Wars-Rebels-Rebel-Journal-by-Ezra-Bridger-3]: *[[Rebel Journal by Ezra Bridger]]*
-[^SWE-4]:  [*Hound's Tooth*](https://web.archive.org/web/20131203085159/http://starwars.com/explore/encyclopedia/technology/houndstooth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/houndstooth) is defunct)
+[^SWE-4]: [*Hound's Tooth*](https://web.archive.org/web/20131203085159/http://starwars.com/explore/encyclopedia/technology/houndstooth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/houndstooth) is defunct)
 [^Encyclopedia-of-Starfighter-5]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^No-Disintegrations-6]: [[No Disintegrations (Fantasy Flight Games)|*No Disintegrations*]]
 [^Friends-and-Enemies-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Friends and Enemies]]"
@@ -139,4 +138,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Lekki_frachtowiec_YV-666)
 
 - Related categories:
-- YV-666 light freighters
+- [[Category - YV-666 light freighters|YV-666 light freighters]]

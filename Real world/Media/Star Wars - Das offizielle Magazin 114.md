@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 114"
 aliases:
   - "Star Wars - The Official Magazine 114"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_114"
-revision: 15166693
-archived: 2026-12-03
+revision: 15890668
+archived: 2026-12-21
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Canon media]]"
@@ -73,3 +73,7 @@ Newsstand cover
    [Das offizielle Star Wars Magazin 114 (02/2024)](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/das-offizielle-star-wars-magazin-114-02-2024-ydoswm00224) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20240621161054/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/das-offizielle-star-wars-magazin-114-02-2024-ydoswm00224))
 
 \
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_114)

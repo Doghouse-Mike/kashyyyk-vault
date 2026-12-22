@@ -3,8 +3,8 @@ title: "Neimoidia system"
 aliases:
   - "Neimoidian system"
 source: "https://starwars.fandom.com/wiki/Neimoidia_system"
-revision: 15508394
-archived: 2026-12-02
+revision: 15893808
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations along the Fedalle–Kuat hyperlane]]"
@@ -80,4 +80,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Sistema_Neimoidia)
 
 - Related categories:
-- Neimoidia system locations
+- [[Category - Neimoidia system locations|Neimoidia system locations]]

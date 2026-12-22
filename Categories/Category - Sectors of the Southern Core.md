@@ -1,11 +1,18 @@
 ---
 title: "Category:Sectors of the Southern Core"
+aliases:
+  - "Category:Sectors of the Southern Core"
+source: "https://starwars.fandom.com/wiki/Category:Sectors_of_the_Southern_Core"
+revision: 14925469
+archived: 2026-12-22
+categories:
+  - "[[Category - Sectors by region]]"
+  - "[[Category - Southern Core locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sectors of the Southern Core
+This category is for [[Sector - Legends|sectors]] located in the [[Southern Core]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

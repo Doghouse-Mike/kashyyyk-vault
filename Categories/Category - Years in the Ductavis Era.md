@@ -1,11 +1,16 @@
 ---
 title: "Category:Years in the Ductavis Era"
+aliases:
+  - "Category:Years in the Ductavis Era"
+source: "https://starwars.fandom.com/wiki/Category:Years_in_the_Ductavis_Era"
+revision: 15463323
+archived: 2026-12-22
+categories:
+  - "[[Category - Years by chronological era - Legends]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Years in the Ductavis Era
+This category is for years in the [[Ductavis Era]] ([[10,966 BBY]]–[[9000 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

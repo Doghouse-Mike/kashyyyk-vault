@@ -1,11 +1,22 @@
 ---
 title: "Category:Red dwarfs"
+aliases:
+  - "Category:Red dwarfs"
+source: "https://starwars.fandom.com/wiki/Category:Red_dwarfs"
+revision: 14750617
+archived: 2026-12-22
+categories:
+  - "[[Category - Dwarf stars]]"
+  - "[[Category - Main-sequence stars]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Red dwarf (2)|red dwarfs]].
 
-# Red dwarfs
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Enanas_rojas)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

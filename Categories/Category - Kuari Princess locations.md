@@ -1,11 +1,17 @@
 ---
 title: "Category:Kuari Princess locations"
+aliases:
+  - "Category:Kuari Princess locations"
+source: "https://starwars.fandom.com/wiki/Category:Kuari_Princess_locations"
+revision: 10236412
+archived: 2026-12-22
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kuari Princess locations
+This category is for locations on the [[Kuari Princess]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

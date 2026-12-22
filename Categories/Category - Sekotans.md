@@ -1,11 +1,17 @@
 ---
 title: "Category:Sekotans"
+aliases:
+  - "Category:Sekotans"
+source: "https://starwars.fandom.com/wiki/Category:Sekotans"
+revision: 12000934
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sekotans
+People from or living on [[Zonama Sekot - Legends|Zonama Sekot]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

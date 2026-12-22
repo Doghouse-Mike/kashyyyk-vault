@@ -1,15 +1,29 @@
 ---
 title: "Category:Non-canon articles"
+aliases:
+  - "Category:Non-canon articles"
+source: "https://starwars.fandom.com/wiki/Category:Non-canon_articles"
+revision: 14709973
+archived: 2026-12-22
+categories:
+  - "[[Category - C4-DE traversal]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for subjects produced following the inception of the new *Star Wars* [[Canon|canon]] which are officially not part of its continuity, and therefore are not relevant to any larger continuity outside themselves and at most any closely-related, equally non-canonical media.
 
-# Non-canon articles
+To place an article in this category, add {{Noncanon|canon=1}} to the top of an article.
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Nicht-Kanonische_Artikel)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%94%E1%83%91%E1%83%98_%E1%83%90%E1%83%A0%E1%83%90%E1%83%99%E1%83%90%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0_%E1%83%A1%E1%83%90%E1%83%99%E1%83%98%E1%83%97%E1%83%AE%E1%83%94%E1%83%91%E1%83%96%E1%83%94)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E9%9D%9E%E6%AD%A3%E5%8F%B2%E8%A8%AD%E5%AE%9A%E3%81%AE%E8%A8%98%E4%BA%8B)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Canon_d%C4%B1%C5%9F%C4%B1_makaleler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,903)
+## Pages in this category (2,908)
 
 - [['Chip' Magnet|"Chip" Magnet]]
 - [['Honky Tonk' Gonk|"Honky Tonk" Gonk]]
@@ -29,6 +43,7 @@ tags:
 - [[465 BBY]]
 - [[764]]
 - [[765]]
+- [[84-F5]]
 - [[8R-UH]]
 - [[99-99]]
 - [[A 'Jar Jar' of Drinks|A "Jar Jar" of Drinks]]
@@ -166,6 +181,7 @@ tags:
 - [[Basil Kiucee]]
 - [[Battery Recharger]]
 - [[Battle at Hy Izlan]]
+- [[Battle Droid Skimmer]]
 - [[Battle of Jabo]]
 - [[Battle of Nal Kapok - LEGO|Battle of Nal Kapok/LEGO]]
 - [[Battle of Ord Tellarom]]
@@ -202,6 +218,7 @@ tags:
 - [[Bennet Sten]]
 - [[Berken's Flow (cocktail)]]
 - [[Berry Poppins]]
+- [[Best Employee of the Month in History]]
 - [[Betelgeuse]]
 - [[BG01-1]]
 - [[BG01-1 farming droid]]
@@ -225,6 +242,7 @@ tags:
 - [[Binks-Brand]]
 - [[Bioluminescent bacteria]]
 - [[Bioluminescent grass]]
+- [[Bird droid (2)|Bird droid]]
 - [[Bird of Paradise]]
 - [[Bird of paradise (2)|Bird of paradise]]
 - [[Bitz bug]]
@@ -252,6 +270,7 @@ tags:
 - [[Bob Iger]]
 - [[Boba Feta Cheese]]
 - [[Boba Fett Mech]]
+- [[Boba Fett's Podracer]]
 - [[Bobarian Afol]]
 - [[Bobarian Afol's lightsaber]]
 - [[Bog slug]]
@@ -325,6 +344,8 @@ tags:
 - [[Castilon Run Cup]]
 - [[Catacomb Club]]
 - [[Catastrophe in the Seikara Caverns]]
+- [[Category - Articles with - LEGO|Category:Articles with /LEGO]]
+- [[Category - LEGO content|Category:LEGO content]]
 - [[Cayco]]
 - [[CB]]
 - [[CC-1137]]
@@ -355,6 +376,7 @@ tags:
 - [[Citizen official]]
 - [[Clan Colbra]]
 - [[Clan Colbra's Hideout]]
+- [[Clash on Coruscant - LEGO|Clash on Coruscant/LEGO]]
 - [[Class Master]]
 - [[Clawdite royal family]]
 - [[Cleaves]]
@@ -394,7 +416,6 @@ tags:
 - [[Conf. room A]]
 - [[Conf. room B]]
 - [[Constellation lichen]]
-- [[Consular-Class Coupe 215]]
 - [[Cookie Crook]]
 - [[Copyright Crunch]]
 - [[Cor (Jedi master)]]
@@ -586,13 +607,13 @@ tags:
 - [[Drive thrusters 3]]
 - [[Drive thrusters 4]]
 - [[Driver (clone trooper)]]
-- [[Drobot]]
 - [[Droid Gunships Start Forest Fires!]]
 - [[Droid Paradise]]
 - [[Droid Snoke]]
 - [[Droid support]]
 - [[Droids - sec 1]]
 - [[Droids - sec 2]]
+- [[Droidsmith Outpost]]
 - [[Dual excavator drill-equipped mining crawler]]
 - [[Duel at Nawaam's outpost]]
 - [[Duel between Bichan and Jedi]]
@@ -640,6 +661,7 @@ tags:
 - [[Empire Today]]
 - [[Empire's annual costume ball]]
 - [[Empire's tongue]]
+- [[Employee of the Month]]
 - [[End-of-year family race]]
 - [[Endangered Ewok]]
 - [[Energetic Ewok]]
@@ -698,6 +720,7 @@ tags:
 - [[Father (Shogun)]]
 - [[Faul Odantil]]
 - [[Faulcon]]
+- [[Fennom]]
 - [[Ferb Fletcher]]
 - [[Finding Fro-yo]]
 - [[Firecracker curry]]
@@ -711,7 +734,6 @@ tags:
 - [[Fixer (mouse droid) - LEGO|Fixer (mouse droid)/LEGO]]
 - [[Flame Tower]]
 - [[Flaming rumble bass]]
-- [[Flamsteed]]
 - [[Flanker (501st Legion)]]
 - [[Flash detonator]]
 - [[Flat Head Edd]]
@@ -747,7 +769,6 @@ tags:
 - [[Freemakers - LEGO|Freemakers/LEGO]]
 - [[Freetown Reserve]]
 - [[Fried Mon Calamari Bites]]
-- [[Frk Khr Drn]]
 - [[From Trenches to Wrenches - The Roger Story - LEGO|From Trenches to Wrenches: The Roger Story/LEGO]]
 - [[Frontier resistance]]
 - [[Frosty Cave]]
@@ -778,7 +799,6 @@ tags:
 - [[Galactic Dreamer]]
 - [[Galactic Enquire]]
 - [[Galactic Retirement Guide]]
-- [[Galaxy Feed]]
 - [[Galaxy Ice Cream]]
 - [[Galaxy mission]]
 - [[Galaxy's Best Emperor Mug]]
@@ -853,7 +873,6 @@ tags:
 - [[Gonkolina]]
 - [[Gonkstar]]
 - [[Goodnight Moon of Endor]]
-- [[Goonga]]
 - [[Gorzz Nebula]]
 - [[Gra'la]]
 - [[Graballa's Beachside Resort and Buffet]]
@@ -981,7 +1000,6 @@ tags:
 - [[Heinz Darthenshmirtz]]
 - [[Helden Chu]]
 - [[Hen Jin]]
-- [[Herkum Bjort]]
 - [[Herrok Jani]]
 - [[Hidden Temple (Genbara)]]
 - [[High Admiral]]
@@ -1007,9 +1025,5 @@ tags:
 - [[How to build your own lightsaber]]
 - [[Howie (tauntaun)]]
 - [[Hsskhor]]
-- [[Huey, Chewy, and Gooey]]
-- [[Hunt for the Sith witch]]
-- [[Hunter droid - LEGO|Hunter droid/LEGO]]
-- [[Hutt Palace (Canto Bight)]]
 
-*…and 1,903 more — see this note's backlinks.*
+*…and 1,908 more — see this note's backlinks.*

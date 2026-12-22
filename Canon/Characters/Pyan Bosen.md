@@ -1,8 +1,8 @@
 ---
 title: "Pyan Bosen"
 source: "https://starwars.fandom.com/wiki/Pyan_Bosen"
-revision: 15716688
-archived: 2026-12-02
+revision: 15891266
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -34,7 +34,7 @@ tags:
 > ―Pyan Bosen, greeting the Mandalorian
 >
 
-**Pyan Bosen** was a [[Human|human]] [[Gender|male]] [[Speeder|speeder]] [[Pilot|pilot]] who worked with the [[Kubaz]] [[Ferryman|ferryman]] [[Barlidan]] to transport customers on the [[Water|ice]] [[Planet|planet]] [[Pagodon]] with his [[M-335|landspeeder]]. In [[9 ABY]], Bosen drove a [[Bounty hunter|bounty hunter]] known as [[Din Djarin]] and his [[The Fledgling Mythrol|bounty]] across the ice to Djarin's [[Razor Crest|gunship]]. After dropping off the pair and driving away, Bosen was [[Death|killed]] by a [[Ravinak|ravinak]] which broke the ice beneath the [[Pilot|pilot]]'s [[Landspeeder|landspeeder]] and dragged it into the [[Water|water]] below.
+**Pyan Bosen** was a [[Human|human]] [[Gender|male]] [[Speeder|speeder]] [[Pilot|pilot]] who worked with the [[Kubaz]] [[Ferryman|ferryman]] [[Barlidan]] to transport customers on the [[Water|ice]] [[Planet|planet]] [[Pagodon]] with his [[M-335 landspeeder|landspeeder]]. In [[9 ABY]], Bosen drove a [[Bounty hunter|bounty hunter]] known as [[Din Djarin]] and his [[The Fledgling Mythrol|bounty]] across the ice to Djarin's [[Razor Crest|gunship]]. After dropping off the pair and driving away, Bosen was [[Death|killed]] by a [[Ravinak|ravinak]] which broke the ice beneath the [[Pilot|pilot]]'s [[Landspeeder|landspeeder]] and dragged it into the [[Water|water]] below.
 
 ## Biography
 

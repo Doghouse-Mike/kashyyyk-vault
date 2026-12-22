@@ -1,11 +1,21 @@
 ---
 title: "Category:Caarites"
+aliases:
+  - "Category:Caarites"
+source: "https://starwars.fandom.com/wiki/Category:Caarites"
+revision: 5309603
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Caarite|Caarites]].
 
-# Caarites
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Caariten)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Vinsoth"
+aliases:
+  - "Category:Battles of Vinsoth"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Vinsoth"
+revision: 12340769
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Quelii sector]]"
+  - "[[Category - Chev culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Vinsoth
+Battles, missions, conflicts, etc. on or around [[Vinsoth - Legends|Vinsoth]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Monastery/Legends"
   - "Monastary"
 source: "https://starwars.fandom.com/wiki/Monastery/Legends"
-revision: 15869741
-archived: 2026-12-02
+revision: 15893149
+archived: 2026-12-21
 categories:
   - "[[Category - Haserian sector locations]]"
   - "[[Category - Jungle planets]]"
@@ -146,6 +146,7 @@ Monastery first appeared in [[Star Wars (1977) 35|*Star Wars* (1977) 35]], writt
 ## Appearances
 
 - [[The Old Republic — The Lost Suns 4|*The Old Republic — The Lost Suns* 4]] (Mentioned only)
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800)
 
    [Mid Rim Worlds Open Ports to Refugees](https://web.archive.org/web/20130728111133/http://www.holonetnews.com/52/regional/13418_1.html) — [[HoloNet News Vol. 531 52|*HoloNet News Vol. 531* #52]]  ([original site](http://www.holonetnews.com/52/regional/13418_1.html) is defunct) (As both "Monastery" and "Monastary")
@@ -193,4 +194,4 @@ Monastery first appeared in [[Star Wars (1977) 35|*Star Wars* (1977) 35]], writt
 [^marvel36-11]: [[Star Wars (1977) 36|*Star Wars* (1977) 36]]
 
 - Related categories:
-- Monastery locations
+- [[Category - Monastery locations|Monastery locations]]

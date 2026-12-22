@@ -1,11 +1,16 @@
 ---
 title: "Category:Locations along the Tertiary Solenbaran"
+aliases:
+  - "Category:Locations along the Tertiary Solenbaran"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Tertiary_Solenbaran"
+revision: 15117417
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Tertiary Solenbaran
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

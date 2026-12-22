@@ -10,8 +10,8 @@ aliases:
   - "Too-OneBee Surgery Droid"
   - "Too-Onebee surgical Droid"
 source: "https://starwars.fandom.com/wiki/2-1B_surgical_droid"
-revision: 15798083
-archived: 2026-12-02
+revision: 15891571
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Industrial Automaton products]]"
@@ -238,4 +238,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Droide_cirurgi%C3%A3o_2-1B)
 
 - Related categories:
-- 2-1B surgical droids
+- [[Category - 2-1B surgical droids|2-1B surgical droids]]

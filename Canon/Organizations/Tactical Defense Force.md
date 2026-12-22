@@ -2,9 +2,10 @@
 title: "Tactical Defense Force"
 aliases:
   - "TDF"
+  - "Task Defense Force"
 source: "https://starwars.fandom.com/wiki/Tactical_Defense_Force"
-revision: 15751551
-archived: 2026-12-03
+revision: 15888724
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Law enforcement agencies]]"
@@ -52,6 +53,7 @@ The **Tactical Defense Force** (**TDF**) was a [[Law enforcement agency|law enfo
 - [Welcome to Janix: Building Lucasfilm Animation's New World for *Star Wars: Maul – Shadow Lord*](https://www.starwars.com/news/star-wars-maul-shadow-lord-making-of-janix) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260407134650/https://www.starwars.com/news/star-wars-maul-shadow-lord-making-of-janix))
 - [Booshkeedoo! Sounds, Style, and Spybot in *Star Wars: Maul – Shadow Lord*](https://www.starwars.com/news/star-wars-maul-shadow-lord-sound-design-and-spybot) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260428074044/https://www.starwars.com/news/star-wars-maul-shadow-lord-sound-design-and-spybot))
 - [Inside the Making of *Star Wars: Maul – Shadow Lord* - Update](https://www.starwars.com/news/star-wars-maul-shadow-lord-trivia) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260506155830/https://www.starwars.com/news/star-wars-maul-shadow-lord-trivia))
+- [[Star Wars - Darth Vader 119|*Star Wars: Darth Vader* 119]] [[The Dark Side (department)|The Dark Side: Maul — The Shadow Lord]] (First identified as Task Defense Force)
 - [Chief Klyce](https://www.starwars.com/databank/chief-klyce) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20260406103449/https://www.starwars.com/databank/chief-klyce))
 - [Janix Civil Defense](https://www.starwars.com/databank/janix-civil-defense) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20260406115924/https://www.starwars.com/databank/janix-civil-defense))
 - [Tactical Defense Droid](https://www.starwars.com/databank/tactical-defense-droid) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20260406115707/https://www.starwars.com/databank/tactical-defense-droid))

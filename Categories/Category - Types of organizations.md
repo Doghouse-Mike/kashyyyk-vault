@@ -1,16 +1,23 @@
 ---
 title: "Category:Types of organizations"
+aliases:
+  - "Category:Types of organizations"
+source: "https://starwars.fandom.com/wiki/Category:Types_of_organizations"
+revision: 15670920
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Types of organizations
+This category is for types of organizations.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (9)
+## Pages in this category (10)
 
+- [[Category - Organizational military units|Category:Organizational military units]]
 - [[Clan]]
 - [[Imperial holdouts]]
 - [[Law enforcement agency]]

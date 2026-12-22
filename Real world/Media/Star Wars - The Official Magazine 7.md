@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: The Official Magazine 7"
   - "Star Wars Magazine UK 7"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Official_Magazine_7"
-revision: 14763284
-archived: 2026-12-03
+revision: 15890720
+archived: 2026-12-21
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Star Wars - The Official Magazine issues]]"
@@ -86,4 +86,5 @@ tags:
 
 In other languages
 
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars:_The_Official_Magazine_7)
 - [suomi](https://www.jedipedia.fi/wiki/Star_Wars_Magazine_UK_7)

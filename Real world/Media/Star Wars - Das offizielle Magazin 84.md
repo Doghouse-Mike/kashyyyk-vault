@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 84"
 aliases:
   - "Star Wars - The Official Magazine 84"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_84"
-revision: 14741611
-archived: 2026-12-03
+revision: 15890136
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Star Wars - Das offizielle Magazin issues]]"
@@ -106,3 +106,7 @@ Miscellanea
 ## Notes and references
 
 [^Date-1]: [The *Official Star Wars Magazine* will move to Panini in 2017](https://jedi-bibliothek.de/2016/12/panini-2017-offizielles-star-wars-magazin) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20230205045735/https://jedi-bibliothek.de/2016/12/panini-2017-offizielles-star-wars-magazin))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_84)

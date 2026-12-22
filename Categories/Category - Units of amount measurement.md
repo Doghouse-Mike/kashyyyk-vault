@@ -1,11 +1,16 @@
 ---
 title: "Category:Units of amount measurement"
+aliases:
+  - "Category:Units of amount measurement"
+source: "https://starwars.fandom.com/wiki/Category:Units_of_amount_measurement"
+revision: 5062689
+archived: 2026-12-22
+categories:
+  - "[[Category - Units of measurement]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Units of amount measurement
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

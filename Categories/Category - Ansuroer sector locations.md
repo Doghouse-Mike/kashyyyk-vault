@@ -1,11 +1,17 @@
 ---
 title: "Category:Ansuroer sector locations"
+aliases:
+  - "Category:Ansuroer sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Ansuroer_sector_locations"
+revision: 14929145
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Suolriep sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ansuroer sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "IQA-11 Blaster Rifle"
 aliases:
   - "IQA-11"
 source: "https://starwars.fandom.com/wiki/IQA-11_Blaster_Rifle"
-revision: 15871292
-archived: 2026-12-02
+revision: 15898330
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster sniper rifles]]"
   - "[[Category - Canon articles]]"
@@ -48,7 +48,7 @@ tags:
 
 The **IQA-11 Blaster Rifle** was a model of [[Sniper rifle|sniper rifle]] with a sleek and inexpensive design that made it a [[Weapon|weapon]] of choice for [[Mercenary|mercenaries]] and [[Bounty hunter|bounty hunters]] who sought reliability over longer ranges. The [[Blaster rifle|rifle]] could receive modifications, such as an extended [[Barrel|barrel]] and a dual zoom [[Scope|scope]]. During the [[Clone Wars]], the [[Bounty|bounty]] [[Hunting|hunter]] [[Rumi Paramita]] used an IQA-11 while [[Skirmish on Felucia|defending]] [[Felucian]] [[Farmer|farmers]] from the [[Ohnaka Gang]].
 
-The [[Umbaran|Umbarans]] [[Luco Bronc]] and [[Rhy Cesca]] both used IQA-11 rifles while fighting against the [[Galactic Republic]]'s [[Occupation of Umbara|occupation]] of their [[Homeworld|homeworld]] [[Umbara]]. Bronc continued to favor the weapon while seeking to avenge the [[Death|death]] of Cesca at the [[Attack on the Storm Basin refinery|hands]] of the [[Infinite Coil]], a paramilitary [[Religion|cult]]. A [[Mon Calamari]] also utilized the weapon during the [[Imperial Era]]. Between [[4 ABY]] and [[34 ABY]], the rifle model was sold at a [[Vee's Weapons|local vendor]] on the planet [[Ord Ryla]].
+The [[Umbaran|Umbarans]] [[Luco Bronc]] and [[Rhy Cesca]] both used IQA-11 rifles while fighting against the [[Galactic Republic]]'s [[Occupation of Umbara|occupation]] of their [[Homeworld|homeworld]] [[Umbara]]. Bronc continued to favor the [[Weapon|weapon]] while seeking to avenge the [[Death|death]] of Cesca at the [[Attack on the Storm Basin refinery|hands]] of the [[Infinite Coil]], a paramilitary [[Religion|cult]]. A [[Mon Calamari]] also utilized the weapon during the [[Imperial Era]]. Between [[4 ABY]] and [[34 ABY]], the rifle model was sold at a [[Vee's Weapons|local vendor]] on the [[Planet|planet]] [[Ord Ryla]].
 
 ## Description
 
@@ -70,7 +70,7 @@ Rumi Paramita utilized her IQA-11 while on Felucia.
 
 Due to the IQA-11's sleek and inexpensive design, it became the weapon of choice of [[Bounty hunter|bounty hunters]] and [[Mercenary|mercenaries]] who sought reliability over longer ranges.[^Battlefront-II-1] It was also considered by Luco Bronc to be a suitable weapon for those who lacked logistical support.[^Zero-Company-3] During the [[Clone Wars]],[^Bounty-Hunters-2] a [[The galaxy|galactic]] conflict fought between the [[Galactic Republic]] and the [[Confederacy of Independent Systems]] from [[22 BBY]] to [[19 BBY]],[^Timelines-6] the [[Frenk]] [[Bounty|bounty]] [[Hunting|hunter]] [[Rumi Paramita]] was equipped with an IQA-11. While on[^Bounty-Hunters-2] the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]][^Battles-7] [[Felucia]][^Bounty-Hunters-2] in [[21 BBY]],[^Timelines-6] Paramita used her [[Rifle|rifle]] to hold the [[Jedi]] [[Padawan]] [[Ahsoka Tano]] at gunpoint at the [[Felucian]] [[City|village]][^Bounty-Hunters-2] [[Akira]].[^Collapse-8] She later used it to [[Skirmish on Felucia|defend]] the Felucian [[Farmer|farmers]] in the village against [[Ohnaka Gang]] [[Pirate|pirates]],[^Bounty-Hunters-2] before she was ultimately [[Death|killed]] by a blast from a [[WLO-5 speeder tank|WLO-5 battle tank]].[^Join-the-Battle-9]
 
-After the Republic [[Battle of Umbara|captured]][^Zero-Company-3] the [[Expansion Region]][^Battles-7] planet [[Umbara]][^Zero-Company-3] in [[20 BBY]],[^Timelines-6] it initiated an [[Occupation of Umbara|occupation]] of the planet which was [[Umbaran resistance|resisted]] by the members of the [[Homeworld|native]] Umbarans. Bronc and fellow Umbaran [[Rhy Cesca]] began using the IQA-11 while fighting as members of the [[Umbaran Partisans]], one of the world's resistance groups.[^Zero-Company-3] By 19 [['ABY-BBY' dating system|BBY]],[^Zero-Company-Date-10] Bronc had been captured by the Republic,[^Zero-Company-3] but, that [[Standard year|year]],[^Zero-Company-Date-10] [[Jedi Knight]] [[Anakin Skywalker]] arranged to trade Bronc back to the Partisans for a captured [[Clone trooper|clone trooper]], [[Dozen]].[^Zero-Company-3]
+After the Republic [[Battle of Umbara|captured]][^Zero-Company-3] the [[Expansion Region]][^Battles-7] planet [[Umbara]][^Zero-Company-3] in [[20 BBY]],[^Timelines-6] it initiated an [[Occupation of Umbara|occupation]] of the planet, which was [[Umbaran resistance|resisted]] by the members of the [[Homeworld|native]] Umbarans. Bronc and fellow Umbaran [[Rhy Cesca]] began using the IQA-11 while fighting as members of the [[Umbaran Partisans]], one of the world's resistance groups.[^Zero-Company-3] By 19 [['ABY-BBY' dating system|BBY]],[^Zero-Company-Date-10] Bronc had been captured by the Republic,[^Zero-Company-3] but that [[Standard year|year]],[^Zero-Company-Date-10] [[Jedi Knight]] [[Anakin Skywalker]] arranged to trade Bronc back to the Partisans for a captured [[Clone trooper|clone trooper]], [[Dozen]].[^Zero-Company-3]
 
 ![Luco Bronc was fond of the IQA-11 and used one during the attack on the Storm Basin refinery.|350](https://static.wikia.nocookie.net/starwars/images/9/98/LucoTakesAim-ZeroCompany.png/revision/latest/scale-to-width-down/800)
 
@@ -79,13 +79,13 @@ After the Republic [[Battle of Umbara|captured]][^Zero-Company-3] the [[Expansio
 
 Luco Bronc was fond of the IQA-11 and used one during the attack on the Storm Basin refinery.
 
-During the [[Prisoner|prisoner]] exchange, made aboard the [[Storm Basin]] [[Refinery|refinery]] in the [[Cloud|cloud]] of[^Zero-Company-3] the Outer Rim [[Gas giant|gas giant]][^Encyclopedia-11] [[Bespin]], Cesca met Skywalker carrying a IQA-11. After the [[Infinite Coil]], a paramilitary [[Religion|cult]] affiliated with the Confederacy, [[Attack on the Storm Basin refinery|attacked]] the exchange and killed Cesca, Bronc recovered her blaster rifle and used it to fight against the attacking Coil forces alongside Skywalker and [[Tesh Keff Hawks|Hawks]], the leader of the independent mercenary outfit [[Zero Company]], which had taken a contract with [[Republic Intelligence]] to put an [[Hunt for Kundri Fathom|end]] to the Coil. Following the battle, Bronc joined Zero Company in hopes of avenging Cesca's death.[^Zero-Company-3]
+During the [[Prisoner|prisoner]] exchange, made aboard the [[Storm Basin]] [[Refinery|refinery]] in the [[Cloud|clouds]] of[^Zero-Company-3] the Outer Rim [[Gas giant|gas giant]][^Encyclopedia-11] [[Bespin]], Cesca met Skywalker carrying a IQA-11. After the [[Infinite Coil]], a paramilitary [[Religion|cult]] affiliated with the Confederacy, [[Attack on the Storm Basin refinery|attacked]] the exchange and killed Cesca, Bronc recovered her blaster rifle and used it to fight against the attacking Coil forces alongside Skywalker and [[Tesh Keff Hawks|Hawks]], the leader of the independent mercenary outfit [[Zero Company]], which had taken a contract with [[Republic Intelligence]] to put an [[Hunt for Kundri Fathom|end]] to the Coil. Following the battle, Bronc joined Zero Company in hopes of avenging Cesca's death.[^Zero-Company-3]
 
 While fighting with Zero Company, Bronc mentioned his fondness and history of using the IQA-11 to another operator with outfit, who understood the sentiment given the rifle's durability and ease to maintain.[^Zero-Company-3]
 
 Assumption ends here.
 
-At some point during the [[Imperial Era|reign]] of the [[Galactic Empire]], a [[Mon Calamari]] utilized the scope on an IQA-11[^Destiny-4] to observe a group of Imperials and their captives.[^Legion-5] At one point between [[4 ABY]] and [[34 ABY]],[^Date-12] [[Vee's Weapons]]—a local [[Merchant|vendor]] at the small town of [[Mersa Veta Station]] on the planet [[Ord Ryla]]—sold the rifle model.[^SG-13]
+At some point during the [[Imperial Era|reign]] of the [[Galactic Empire]], a [[Mon Calamari]] utilized the [[Scope|scope]] on an IQA-11[^Destiny-4] to observe a group of Imperials and their captives.[^Legion-5] At one point between [[4 ABY]] and [[34 ABY]],[^Date-12] [[Vee's Weapons]]—a local [[Merchant|vendor]] at the small town of [[Mersa Veta Station]] on the planet [[Ord Ryla]]—sold the rifle model.[^SG-13]
 
 ## Behind the scenes
 
@@ -110,16 +110,16 @@ The IQA-11 Blaster Rifle is featured as a skin that can be applied to the Longar
 
 #### Fortnite
 
-![The IQA-11 was featured in Star Wars: Droid Tycoon|300](https://static.wikia.nocookie.net/starwars/images/6/69/DroidTycoon.jpg/revision/latest/scale-to-width-down/800)
+![The IQA-11 was featured in Star Wars: Droid Tycoon.|300](https://static.wikia.nocookie.net/starwars/images/6/69/DroidTycoon.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> The IQA-11 was featured in Star Wars: Droid Tycoon
+> The IQA-11 was featured in Star Wars: Droid Tycoon.
 
-The IQA-11 was featured in *Star Wars: Droid Tycoon*
+The IQA-11 was featured in *Star Wars: Droid Tycoon*.
 
 On [[May 2]], [[2025]],[^Galactic-Battle-SW-19] the [IQA-11 Marksman Blaster Rifle](https://fortnite.fandom.com/wiki/IQA-11_Marksman_Blaster_Rifle) was added into the seasonal loot pool of *[[Fortnite Battle Royale]]*—a [battle royale](https://en.wikipedia.org/wiki/Battle_royale_game) video game of the [free-to-play](https://en.wikipedia.org/wiki/Free-to-play) game platform *[[Fortnite]]*—through the release of the mode's [Chapter 6: Mini Season 1](https://fortnite.fandom.com/wiki/Galactic_Battle) titled "Galactic Battle."[^GB-20] At the same time, a [Mythic version](https://fortnite.fandom.com/wiki/Enhanced_IQA-11_Marksman_Blaster_Rifle) of the weapon was also accessible for players by handing over the [Jedi Padawan Lightsaber](https://fortnite.fandom.com/wiki/Jedi_Padawan_Lightsaber) to [[General]] [[Grievous]] during a match.[^FNBR-21] The mini season lasted all the way until [[June 7]] of that year.[^Galactic-Battle-SW-19]
 
-Various *Star Wars* game assets[^SW-UEFN-22]—including the IQA-11[^Fortnite-23]—were made available for *Fortnite* game developers through [Unreal Editor for *Fortnite*](https://en.wikipedia.org/wiki/Unreal_Editor_for_Fortnite) (UEFN) and *Fortnite Creative* tools on [[April 1]], 2026.[^SW-UEFN-22] On [[May 1]],[^Droid-Tycoon-Announcement-24] the blaster rifle was added to *[[Star Wars - Droid Tycoon|Star Wars: Droid Tycoon]]*—an [tycoon](https://en.wikipedia.org/wiki/Business_simulation_game) video game also available on *Fortnite*—as one of the game's selectable weapons.[^DT-25] Another official *Fortnite* experience, *[[Star Wars - Smugglers Gambit|Star Wars: Smugglers Gambit]]*, also utilized the IQA-11 Marksman Blaster Rifle as one of the many weapons players can purchase and upgrade[^SG-13] on [[August 16]] of that year.[^DPB-Announcement-26]
+Various *Star Wars* game assets[^SW-UEFN-22]—including the IQA-11[^Fortnite-23]—were made available for *Fortnite* game developers through [Unreal Editor for *Fortnite*](https://en.wikipedia.org/wiki/Unreal_Editor_for_Fortnite) (UEFN) and *Fortnite Creative* tools on [[April 1]], 2026.[^SW-UEFN-22] On [[May 1]],[^Droid-Tycoon-Announcement-24] the blaster rifle was added to *[[Star Wars - Droid Tycoon|Star Wars: Droid Tycoon]]*—a [tycoon](https://en.wikipedia.org/wiki/Business_simulation_game) video game also available on *Fortnite*—as one of the game's selectable weapons.[^DT-25] Another official *Fortnite* experience, *[[Star Wars - Smugglers Gambit|Star Wars: Smugglers Gambit]]*, also utilizes the IQA-11 Marksman Blaster Rifle as one of the many weapons players can purchase and upgrade[^SG-13] as of [[August 16]] of that year.[^DPB-Announcement-26]
 
 ***[[Star Wars Battlefront II]]***
 

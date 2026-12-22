@@ -1,15 +1,31 @@
 ---
 title: "Category:Tatooine locations"
+aliases:
+  - "Category:Tatooine locations"
+source: "https://starwars.fandom.com/wiki/Category:Tatooine_locations"
+revision: 15232715
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture of Tatooine]]"
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Tatoo system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the planet of [[Tatooine - Legends|Tatooine]].
 
-# Tatooine locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Orte_auf_Tatooine)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Tatooine)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_de_Tatooine)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%90%E1%83%A2%E1%83%A3%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%BF%E3%83%88%E3%82%A5%E3%82%A4%E3%83%BC%E3%83%B3%E3%81%AE%E5%9C%B0%E5%90%8D)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (306)
+## Pages in this category (320)
 
 - [[Abandoned sarlacc pit]]
 - [[Acme Droid Service]]
@@ -47,6 +63,19 @@ tags:
 - [[Cad Bane's Tatooine hideout]]
 - [[Camp Can'ali]]
 - [[Castle Bocce]]
+- [[Category - Anchorhead locations|Category:Anchorhead locations]]
+- [[Category - Beggar's Canyon locations|Category:Beggar's Canyon locations]]
+- [[Category - Bestine locations|Category:Bestine locations]]
+- [[Category - Dune Sea locations|Category:Dune Sea locations]]
+- [[Category - Jundland Wastes locations|Category:Jundland Wastes locations]]
+- [[Category - Mos Eisley locations|Category:Mos Eisley locations]]
+- [[Category - Mos Entha locations|Category:Mos Entha locations]]
+- [[Category - Mos Espa locations|Category:Mos Espa locations]]
+- [[Category - Mos Espa podrace circuit locations|Category:Mos Espa podrace circuit locations]]
+- [[Category - Mos Gofti locations|Category:Mos Gofti locations]]
+- [[Category - Mos Ila locations|Category:Mos Ila locations]]
+- [[Category - Mos Shuuta locations|Category:Mos Shuuta locations]]
+- [[Category - Wayfar locations|Category:Wayfar locations]]
 - [[Central Lowlands]]
 - [[Circle Route]]
 - [[Citadel of B'omarr]]
@@ -69,6 +98,7 @@ tags:
 - [[Desolation Canyons]]
 - [[Dorr Farm]]
 - [[Douz outpost]]
+- [[Droidsmith Outpost]]
 - [[Drydust Crescent]]
 - [[Dura Mater Settlement]]
 - [[Eastern Mesra Plateau]]
@@ -294,7 +324,7 @@ tags:
 - [[Unidentified Tatooine city]]
 - [[Unidentified Tusken Raider camp]]
 - [[Unidentified Tusken Raider camp (Jundland Station)]]
-- [[Unidentified Tusken Raider village]]
+- [[Unidentified Tusken Raider village (Darth Vader)]]
 - [[Unidentified Tusken Raider village (Krayt)]]
 - [[Unidentified Tusken village]]
 - [[Unidentified warehouse (Rantok sword)]]

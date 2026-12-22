@@ -1,15 +1,28 @@
 ---
 title: "Category:Slang"
+aliases:
+  - "Category:Slang"
+source: "https://starwars.fandom.com/wiki/Category:Slang"
+revision: 14267254
+archived: 2026-12-22
+categories:
+  - "[[Category - Phrases]]"
+kind: "Languages"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for slang terms spoken throughout the Star Wars galaxy.
 
-# Slang
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Slang-_und_Spezialausdr%C3%BCcke)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9F%E1%83%90%E1%83%A0%E1%83%92%E1%83%9D%E1%83%9C%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%B9%E3%83%A9%E3%83%B3%E3%82%B0)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Argo)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (264)
+## Pages in this category (268)
 
 - [[23er]]
 - [[Angroosh]]
@@ -224,6 +237,8 @@ tags:
 - [[Spast]]
 - [[Spice]]
 - [[Spice - Legends|Spice/Legends]]
+- [[Spoggick]]
+- [[Spoggick - Legends|Spoggick/Legends]]
 - [[Spokesprex]]
 - [[Squadron (Sabacc)]]
 - [[Stang]]
@@ -237,6 +252,8 @@ tags:
 - [[Tabaga-and-Vrelt]]
 - [[Talkdroid]]
 - [[Tarhead]]
+- [[Thank the Force]]
+- [[Thank the Force - Legends|Thank the Force/Legends]]
 - [[The fringe]]
 - [[Throg (creature)]]
 - [[Tibanna tapper]]

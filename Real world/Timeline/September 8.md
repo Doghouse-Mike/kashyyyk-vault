@@ -3,8 +3,8 @@ title: "September 8"
 aliases:
   - "Sep 8"
 source: "https://starwars.fandom.com/wiki/September_8"
-revision: 15668844
-archived: 2026-12-03
+revision: 15891307
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **September 8** is the 251st day of the year (252nd in leap years). There are 114 days remaining.
 
+- [[1930s#1937|1937]] – [[Archie Goodwin]] is born.[^Archie-Goodwin-1]
 - [[1984]] – [[Return of the Jedi Weekly 64|*Return of the Jedi Weekly* 64]] published.
 - [[1998]] – *[[Galaxy of Fear - The Hunger|Galaxy of Fear: The Hunger]]* published.
 - [[1999]] – *[[The Bounty Hunters - Scoundrel's Wages|The Bounty Hunters: Scoundrel's Wages]]* published.
@@ -32,6 +33,10 @@ tags:
 - [[2023]] – *[[Master & Apprentice - A Special Look at Ahsoka|Master & Apprentice: A Special Look at Ahsoka]]* aired on Disney+.
 - 2023 – "[[Tree Troubles - Big Brother's Bounty|Tree Troubles / Big Brother's Bounty]]" aired on [[Disney Junior]].
 - [[2026]] – *[[Star Wars - Poe Dameron Omnibus|Star Wars: Poe Dameron Omnibus]]* published.
+
+## Notes and references
+
+[^Archie-Goodwin-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
 
 ## External links
 

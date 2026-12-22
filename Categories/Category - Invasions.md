@@ -1,15 +1,26 @@
 ---
 title: "Category:Invasions"
+aliases:
+  - "Category:Invasions"
+source: "https://starwars.fandom.com/wiki/Category:Invasions"
+revision: 11969998
+archived: 2026-12-22
+categories:
+  - "[[Category - Conflicts by type]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for military invasions.
 
-# Invasions
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%94%E1%83%AD%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0stilalar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (123)
+## Pages in this category (124)
 
 - [[Almanian sector invasion]]
 - [[Assault on Christophsis]]
@@ -111,6 +122,7 @@ tags:
 - [[Invasion of the Tython system]]
 - [[Invasion of Tynna]]
 - [[Invasion of Utapau]]
+- [[Invasion of Utapau - Legends|Invasion of Utapau/Legends]]
 - [[Invasion of Velabri]]
 - [[Invasion of Voss]]
 - [[Invasion of Yavin 4]]

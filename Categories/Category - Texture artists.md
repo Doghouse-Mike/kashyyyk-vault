@@ -1,11 +1,17 @@
 ---
 title: "Category:Texture artists"
+aliases:
+  - "Category:Texture artists"
+source: "https://starwars.fandom.com/wiki/Category:Texture_artists"
+revision: 14083158
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Texture artists
+For individuals who worked as texture artists on various *[[Star Wars]]* products.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

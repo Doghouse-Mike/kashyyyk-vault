@@ -1,11 +1,17 @@
 ---
 title: "Category:Harrin sector locations"
+aliases:
+  - "Category:Harrin sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Harrin_sector_locations"
+revision: 14923885
+archived: 2026-12-21
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Harrin sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

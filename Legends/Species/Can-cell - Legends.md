@@ -8,8 +8,8 @@ aliases:
   - "Dagobah dwarf can-cell"
   - "Hunting fly"
 source: "https://starwars.fandom.com/wiki/Can-cell/Legends"
-revision: 15794661
-archived: 2026-12-02
+revision: 15891215
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Aleen]]"
   - "[[Category - Creatures of Kashyyyk]]"
@@ -89,7 +89,7 @@ The [[Star Wars - The Clone Wars (novelization)|novelization]] of the [[Star War
 - [Wookiee World](https://web.archive.org/web/20080419055744/https://www.starwars.com/databank/updates/news20050527.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20050527.html) is defunct)
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[The Complete Star Wars Encyclopedia]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 8|*Star Wars: The Official Starships & Vehicles Collection* 8]]
+- [[Star Wars - The Official Starships & Vehicles Collection 8|*Star Wars: The Official Starships & Vehicles Collection* 8]] [[Star Wars A–Z|Star Wars A–Z: Callista–Chameleon Droid]]
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

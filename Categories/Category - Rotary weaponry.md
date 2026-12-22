@@ -1,15 +1,25 @@
 ---
 title: "Category:Rotary weaponry"
+aliases:
+  - "Category:Rotary weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Rotary_weaponry"
+revision: 15615196
+archived: 2026-12-22
+categories:
+  - "[[Category - Ranged weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Ranged weapons that are rotary.
 
-# Rotary weaponry
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%91%E1%83%A0%E1%83%A3%E1%83%9C%E1%83%90%E1%83%95%E1%83%98_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2)
+## Pages in this category (3)
 
 - [[A-212 rotary disruptor]]
+- [[Category - Rotary blasters|Category:Rotary blasters]]
 - [[K-53 rotary disruptor]]

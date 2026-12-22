@@ -1,8 +1,8 @@
 ---
 title: "Qek ship"
 source: "https://starwars.fandom.com/wiki/Qek_ship"
-revision: 14338848
-archived: 2026-12-02
+revision: 15898687
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Starship types]]"
@@ -24,3 +24,7 @@ The term "**Qek ship**" referred to any [[Starship|starship]] featuring heavy ar
 ## Notes and references
 
 [^S-S-1]: *[[Starships and Speeders]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B1%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B7%E3%83%83%E3%83%97)

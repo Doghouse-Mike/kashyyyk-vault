@@ -1,11 +1,15 @@
 ---
 title: "Category:Brooches"
+aliases:
+  - "Category:Brooches"
+source: "https://starwars.fandom.com/wiki/Category:Brooches"
+revision: 15629411
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by type]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Brooches
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

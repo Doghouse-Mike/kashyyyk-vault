@@ -4,8 +4,8 @@ aliases:
   - "Darth Sidious' lightsaber"
   - "Darth Sidious's lightsabers"
 source: "https://starwars.fandom.com/wiki/Darth_Sidious'_lightsabers"
-revision: 15798112
-archived: 2026-12-02
+revision: 15906320
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Red lightsabers]]"
@@ -193,6 +193,9 @@ Darth Sidious' lightsabers first appeared in the *[[Star Wars]]* [[Prequel trilo
    *[[Star Wars - Visions|Star Wars: Visions]]* — "[[The Village Bride]]" (In flashback(s))
 - *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]*
 - "[[The Life Of A Jedi Master]]" — *[[LEGO Star Wars Official Annual 2025]]* (In flashback(s))
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Legendary Lightsaber]]" — [[LEGO Star Wars 144|*LEGO Star Wars* 144]]
 
 ## Sources
 

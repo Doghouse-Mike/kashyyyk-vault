@@ -1,11 +1,17 @@
 ---
 title: "Category:Kublop Springs locations"
+aliases:
+  - "Category:Kublop Springs locations"
+source: "https://starwars.fandom.com/wiki/Category:Kublop_Springs_locations"
+revision: 13119227
+archived: 2026-12-22
+categories:
+  - "[[Category - Tenoo locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kublop Springs locations
+This category is for locations in [[Kublop Springs]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

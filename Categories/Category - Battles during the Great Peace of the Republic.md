@@ -1,15 +1,22 @@
 ---
 title: "Category:Battles during the Great Peace of the Republic"
+aliases:
+  - "Category:Battles during the Great Peace of the Republic"
+source: "https://starwars.fandom.com/wiki/Category:Battles_during_the_Great_Peace_of_the_Republic"
+revision: 15434831
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by era]]"
+  - "[[Category - Conflicts during the Great Peace of the Republic]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles during the Great Peace of the Republic
+This category is for battles that took place during the [[Great Peace of the Republic]] ([[1000 BBY - Legends|1000 BBY]]–[[22 BBY - Legends|22 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (87)
+## Pages in this category (105)
 
 - [[Almanian sector invasion]]
 - [[Attack on Mochot Steep]]
@@ -30,6 +37,24 @@ tags:
 - [[Battle of the Koban Gorge]]
 - [[Battle of unidentified planet (Yoshi Raph-Elan)]]
 - [[Bombing of Sojourn]]
+- [[Category - Battles of the Alaris Prime colonial war|Category:Battles of the Alaris Prime colonial war]]
+- [[Category - Battles of the Andoan Wars|Category:Battles of the Andoan Wars]]
+- [[Category - Battles of the Bitthævrian War|Category:Battles of the Bitthævrian War]]
+- [[Category - Battles of the Dark Jedi Conflict|Category:Battles of the Dark Jedi Conflict]]
+- [[Category - Battles of the Extorin Minor skirmishes|Category:Battles of the Extorin Minor skirmishes]]
+- [[Category - Battles of the Huk War|Category:Battles of the Huk War]]
+- [[Category - Battles of The Hunt|Category:Battles of The Hunt]]
+- [[Category - Battles of the Mandalorian Civil War (True Mandalorians)|Category:Battles of the Mandalorian Civil War (True Mandalorians)]]
+- [[Category - Battles of the Melida - Daan Civil War|Category:Battles of the Melida/Daan Civil War]]
+- [[Category - Battles of the Naboo Crisis|Category:Battles of the Naboo Crisis]]
+- [[Category - Battles of the Nebula Front crisis|Category:Battles of the Nebula Front crisis]]
+- [[Category - Battles of the Outbound Flight Project|Category:Battles of the Outbound Flight Project]]
+- [[Category - Battles of the Separatist Crisis|Category:Battles of the Separatist Crisis]]
+- [[Category - Battles of the Stark Hyperspace War|Category:Battles of the Stark Hyperspace War]]
+- [[Category - Battles of the Unification Campaigns|Category:Battles of the Unification Campaigns]]
+- [[Category - Battles of the Xanatos crisis|Category:Battles of the Xanatos crisis]]
+- [[Category - Battles of the Yinchorri Uprising|Category:Battles of the Yinchorri Uprising]]
+- [[Category - Battles of the Young–Elders War|Category:Battles of the Young–Elders War]]
 - [[Confrontation on Ambria]]
 - [[Contest on Sojourn]]
 - [[Coruscant Encounter]]

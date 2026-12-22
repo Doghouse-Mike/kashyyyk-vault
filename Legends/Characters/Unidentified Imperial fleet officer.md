@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Imperial fleet officer"
 source: "https://starwars.fandom.com/wiki/Unidentified_Imperial_fleet_officer"
-revision: 15557122
-archived: 2026-12-03
+revision: 15893381
+archived: 2026-12-21
 categories:
   - "[[Category - Imperial Navy officers of the Galactic Empire]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -25,5 +25,10 @@ A [[Gender - Legends|male]] [[Galactic Empire - Legends|Imperial]] **fleet offic
 
 ## Sources
 
+- *[[The Star Wars Sourcebook]]*
 - *[[Heir to the Empire Sourcebook]]*
+- *[[The Essential Guide to Characters]]*
 - [[The Official Star Wars Fact File 3|*The Official Star Wars Fact File* 3]] ACK 1-4: Admiral Ackbar
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Ackbar, Admiral](https://web.archive.org/web/20110622074820/http://starwars.com/databank/character/admiralackbar/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/admiralackbar/index.html) is defunct)

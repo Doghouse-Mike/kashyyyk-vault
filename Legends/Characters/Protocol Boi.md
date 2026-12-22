@@ -1,8 +1,8 @@
 ---
 title: "Protocol Boi"
 source: "https://starwars.fandom.com/wiki/Protocol_Boi"
-revision: 14671928
-archived: 2026-12-02
+revision: 15904899
+archived: 2026-12-21
 categories:
   - "[[Category - Dancers]]"
   - "[[Category - Individuals of unspecified species]]"

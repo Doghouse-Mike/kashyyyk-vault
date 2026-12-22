@@ -1,8 +1,8 @@
 ---
 title: "Unidentified H'nemthe"
 source: "https://starwars.fandom.com/wiki/Unidentified_H'nemthe"
-revision: 15415856
-archived: 2026-12-03
+revision: 15890049
+archived: 2026-12-21
 categories:
   - "[[Category - H'nemthe]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -41,7 +41,7 @@ The palace scenes, which featured the H'nemthe character, were filmed between [[
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Jabba's Palace Limited]]* Card: [H'nemthe](https://res.starwarsccg.org/cardlists/images/starwars/JabbasPalace-Light/large/hnemthe.gif) ([backup link](https://web.archive.org/web/20220801202754/https://res.starwarsccg.org/cardlists/images/starwars/JabbasPalace-Light/large/hnemthe.gif))
 - [[Cantina Roll-Call - Shedding Light on Some Alien Aliases|Cantina Roll-Call: Shedding Light on Some Alien Aliases]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20060529045036/https://www.starwars.com/episode-iv/bts/article/f20030502/index.html)) ([original site](https://www.starwars.com/episode-iv/bts/article/f20030502/index.html) is defunct)
-- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] (Picture only)
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Tatooine – Jabba the Hutt's Palace]] (Picture only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [H'nemthe](https://web.archive.org/web/20100918105647/http://starwars.com/databank/species/hnemthe/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/species/hnemthe/index.html) is defunct) (Picture only)

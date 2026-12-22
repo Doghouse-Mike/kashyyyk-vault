@@ -1,11 +1,22 @@
 ---
 title: "Category:Yuuzhan Vong phrases"
+aliases:
+  - "Category:Yuuzhan Vong phrases"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_phrases"
+revision: 12950635
+archived: 2026-12-22
+categories:
+  - "[[Category - Phrases]]"
+  - "[[Category - Yuuzhan Vong culture]]"
+kind: "Languages"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for phrases spoken by the [[Yuuzhan Vong]].
 
-# Yuuzhan Vong phrases
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yuuzhan_Vong_ifadeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

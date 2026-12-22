@@ -1,11 +1,21 @@
 ---
 title: "Category:Prospectors"
+aliases:
+  - "Category:Prospectors"
+source: "https://starwars.fandom.com/wiki/Category:Prospectors"
+revision: 13986300
+archived: 2026-12-22
+categories:
+  - "[[Category - Scouts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Prospector|prospectors]].
 
-# Prospectors
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Prospecteurs)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Aray%C4%B1c%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

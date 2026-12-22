@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Asation"
+aliases:
+  - "Category:Battles of Asation"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Asation"
+revision: 12372083
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Gree Enclave]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Asation
+Battles, missions, conflicts, etc. on or around [[Asation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,20 @@
 ---
 title: "Category:Tagge Corporation products"
+aliases:
+  - "Category:Tagge Corporation products"
+source: "https://starwars.fandom.com/wiki/Category:Tagge_Corporation_products"
+revision: 15642962
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
+  - "[[Category - Tagge Corporation]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is products created by [[Tagge Corporation]]
 
-# Tagge Corporation products
+> *See also: [[Category - Tagge Company products|Category:Tagge Company products]]*
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

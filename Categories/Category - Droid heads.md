@@ -1,11 +1,15 @@
 ---
 title: "Category:Droid heads"
+aliases:
+  - "Category:Droid heads"
+source: "https://starwars.fandom.com/wiki/Category:Droid_heads"
+revision: 5840388
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid limbs and body parts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid heads
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

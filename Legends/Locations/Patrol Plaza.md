@@ -1,8 +1,8 @@
 ---
 title: "Patrol Plaza"
 source: "https://starwars.fandom.com/wiki/Patrol_Plaza"
-revision: 13565827
-archived: 2026-12-02
+revision: 15893705
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Plazas]]"
@@ -25,7 +25,7 @@ Patrol Plaza first mentioned in the "[[The Taris Holofeed - Prime Edition|The Ta
 ## Notes and references
 
 [^TTHPE-1]: "[[The Taris Holofeed - Prime Edition|The Taris Holofeed: Prime Edition]]" — [[Star Wars - Knights of the Old Republic - Rebellion flip-book|*Star Wars: Knights of the Old Republic/Rebellion* flip-book]]
-[^JJMcd-9-2]: [KOTOR Countdown #9: Just-Asked Questions, Part One](https://blog.farawaypress.com/2010/02/kotor-coundown-9-just-asked-questions.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922112837/https://blog.farawaypress.com/2010/02/kotor-coundown-9-just-asked-questions.html))
+[^JJMcd-9-2]: [KOTOR Countdown #9: Just-Asked Questions, Part One](https://blog.farawaypress.com/2010/02/kotor-coundown-9-just-asked-questions.html) on [blog.farawaypress.com](https://blog.farawaypress.com) ([backup link](https://web.archive.org/web/20170922112837/https://blog.farawaypress.com/2010/02/kotor-coundown-9-just-asked-questions.html))
 
 In other languages
 

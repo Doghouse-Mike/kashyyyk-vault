@@ -1,15 +1,27 @@
 ---
 title: "Category:Sith Empire military bases"
+aliases:
+  - "Category:Sith Empire military bases"
+source: "https://starwars.fandom.com/wiki/Category:Sith_Empire_military_bases"
+revision: 15300314
+archived: 2026-12-22
+categories:
+  - "[[Category - Military bases by affiliation]]"
+  - "[[Category - Military of the Sith Empire (Post-Great Hyperspace War)]]"
+  - "[[Category - Sith Empire locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **military bases** of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
-# Sith Empire military bases
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Bases_militaires_de_l%27Empire_Sith_Ressuscit%C3%A9)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (87)
+## Pages in this category (88)
 
 - [[75th Legion forward camp]]
 - [[Abandoned Reclamation Service base]]
@@ -21,6 +33,7 @@ tags:
 - [[Camp Jacent]]
 - [[Camp Traken-4]]
 - [[Camp Vigil]]
+- [[Category - Sith Empire space stations|Category:Sith Empire space stations]]
 - [[Crag Outpost]]
 - [[Dorn Base]]
 - [[Dread Executioners camp]]

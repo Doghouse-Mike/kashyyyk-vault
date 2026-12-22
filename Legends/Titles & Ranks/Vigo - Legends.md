@@ -3,8 +3,8 @@ title: "Vigo/Legends"
 aliases:
   - "Vigo/Legends"
 source: "https://starwars.fandom.com/wiki/Vigo/Legends"
-revision: 15792283
-archived: 2026-12-03
+revision: 15905984
+archived: 2026-12-21
 categories:
   - "[[Category - Criminal occupations]]"
   - "[[Category - Legends articles]]"
@@ -59,7 +59,7 @@ A Zabrak Black Sun vigo
 
 Under the leadership of Underlord [[Alexi Garyn]], Black Sun and the nine Vigos built a reign of fear felt on every planet from the [[Core Worlds - Legends|Core Worlds]] to the [[Outer Rim Territories - Legends|Outer Rim Territories]] in the decade preceding the [[Clone Wars - Legends|Clone Wars]]. This surge in power drew the attention of [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Darth Plagueis - Legends|Darth Plagueis]] and his [[Sith apprentice - Legends|apprentice]], [[Palpatine - Legends|Darth Sidious]]. To rectify this, the Sith dispatched their [[Assassin - Legends|assassin]],[^Darth-Plagueis-novel-4] [[Darth Maul - Legends|Darth Maul]], to [[Mission to Ralltiir|assassinate]] the Vigos and Garyn at their [[Black Sun Fortress|fortress]] on [[Ralltiir - Legends|Ralltiir]] in [[33 BBY - Legends|33 BBY]]. Catching the Vigos off their guard, Maul wiped out the leaders and Black Sun fell into disarray for years.[^DM4-5]
 
-Despite the purge, Black Sun recovered and a new generation of Vigos was appointed from the remnants of the organization. By [[27 BBY - Legends|27 BBY]], the Vigos were attempting to rebuild, though they faced many challenges. [[Bounty hunter - Legends|Bounty hunter]] [[Jango Fett - Legends|Jango Fett]] took out a [[Bounty - Legends|bounty]] on Vigo [[Antonin]] during this time, [[Death - Legends|killing]] the lieutenant on behalf of a contract with [[Dreddon]] the [[Hutt - Legends|Hutt]].[^Star-Wars-Jango-Fett-one-shot-6] Vigo [[Cash Garrulan]] retired from Black Sun during the [[Clone Wars - Legends|Clone Wars]], remaining a powerful crime lord on [[Murkhana - Legends|Murkhana]] and forming a respectful relationship with [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne]].[^Dark-Lord-The-Rise-of-Darth-Vader-7]
+Despite the purge, Black Sun recovered and a new generation of Vigos was appointed from the remnants of the organization. By [[27 BBY - Legends|27 BBY]], the Vigos were attempting to rebuild, though they faced many challenges. [[Bounty hunter - Legends|Bounty hunter]] [[Jango Fett - Legends|Jango Fett]] took out a [[Bounty - Legends|bounty]] on Vigo [[Antonin]] during this time, [[Death - Legends|killing]] the lieutenant on behalf of a contract with [[Dreddon]] the [[Hutt - Legends|Hutt]].[^Star-Wars-Jango-Fett-one-shot-6] Vigo [[Cash Garrulan]] retired from Black Sun during the [[Clone Wars - Legends|Clone Wars]], remaining a powerful crime lord on [[Murkhana - Legends|Murkhana]] and forming a respectful relationship with [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne - Legends|Roan Shryne]].[^Dark-Lord-The-Rise-of-Darth-Vader-7]
 
 While the [[Falleen - Legends|Falleen]] Vigo [[Xist]] managed to retain his holdings on [[Trigalis - Legends|Trigalis]] during the war,[^Obsession-1-8] Vigo [[Ziro Desilijic Tiure - Legends|Ziro]] the [[Hutt - Legends|Hutt]] was betrayed by his [[Pa'lowick - Legends|Pa'lowick]] lover [[Sy Snootles - Legends|Sy Snootles]] on the Hutt world [[Teth - Legends|Teth]].[^Star-Wars-The-Clone-Wars-The-Visual-Guide-9] Despite the setbacks, Black Sun came to great power once more under the leadership of Underlord [[Xizor - Legends|Xizor]] during the reign of the [[Galactic Empire - Legends|Galactic Empire]]. In [[3 ABY - Legends|3.5 ABY]], Prince Xizor ordered his assassin [[Guri]] to execute Vigo [[Green]] after Green's betrayal.[^SOTE-1]
 
@@ -100,5 +100,5 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Vigo)
 
 - Related categories:
-- Black Sun members
-- Vigos
+- [[Category - Black Sun members|Black Sun members]]
+- [[Category - Vigos|Vigos]]

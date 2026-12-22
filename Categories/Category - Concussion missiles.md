@@ -1,19 +1,29 @@
 ---
 title: "Category:Concussion missiles"
+aliases:
+  - "Category:Concussion missiles"
+source: "https://starwars.fandom.com/wiki/Category:Concussion_missiles"
+revision: 12006029
+archived: 2026-12-21
+categories:
+  - "[[Category - Concussion demolitions]]"
+  - "[[Category - Missiles]]"
+kind: "Weapons"
+weapon_class: "Explosives"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Concussion missiles
+This category is for [[Concussion missile - Legends|concussion missiles]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (30)
 
+- [['Getaway' Mini-Concussion Missile|"Getaway" Mini-Concussion Missile]]
 - [[Advanced concussion missile]]
 - [[Advanced seeker missile]]
 - [[Assault concussion missile]]
+- [[Category - Cluster missiles|Category:Cluster missiles]]
 - [[Cluster missile]]
 - [[CM-5 concussion missile]]
 - [[CM-9]]

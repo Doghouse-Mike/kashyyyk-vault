@@ -5,8 +5,8 @@ aliases:
   - "Future novels"
   - "Upcoming novels"
 source: "https://starwars.fandom.com/wiki/List_of_future_books"
-revision: 15878616
-archived: 2026-12-02
+revision: 15889589
+archived: 2026-12-21
 categories:
   - "[[Category - Future books]]"
   - "[[Category - Media timelines]]"
@@ -46,6 +46,7 @@ This is a **list of future *[[Star Wars]]* [[List of books|books]]**.
 | *[[Starfighter - Risk and Reward\|Starfighter: Risk and Reward]]* | [[Geof Smith]] | Picture book |
 | *[[Princess of the Rebellion]]* | [[Claudia Gray]] | Young-adult novel | [[May 4]], 2027 |
 | [[Star Wars - Starfighter (novelization)\|*Star Wars: Starfighter* novelization]] | [[Delilah S. Dawson]] | Novel | [[June 22]], 2027 |
+| *[[Star Wars - A New Hope - A Visual Archive\|Star Wars: A New Hope: A Visual Archive]]* | [[Clayton Sandell]] | Reference book | [[July 27]], 2027 |
 | *[[Reign of the Empire - From the Ashes\|Reign of the Empire: From the Ashes]]* | [[Fran Wilde]] | Novel | [[August 10]], 2027 |
 | *[[Race Across the Galaxy]]* |  | Young-reader book | [[January 4]], [[2028]] |
 

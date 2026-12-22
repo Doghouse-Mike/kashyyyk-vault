@@ -4,8 +4,8 @@ aliases:
   - "Blue-Tark/Legends"
   - "Blue-Four"
 source: "https://starwars.fandom.com/wiki/Blue-Tark/Legends"
-revision: 15795947
-archived: 2026-12-02
+revision: 15893863
+archived: 2026-12-21
 categories:
   - "[[Category - Droids of the Confederacy of Independent Systems]]"
   - "[[Category - Droids with feminine programming]]"
@@ -39,7 +39,7 @@ tags:
 > | Model | Tactical [[Droid - Legends\|droid]][^SkyeWalkers-1] |
 > | **Technical specifications** | |
 > | Gender | [[Gender - Legends\|Feminine programming]][^SkyeWalkers-1] |
-> | Sensor color | [[Color - Legends\|White]][^SkyeWalkers-1] |
+> | Plating color | [[Color - Legends\|Royal blue]][^SkyeWalkers-1] |
 > | Armament | • Concealed [[Blaster - Legends\|blasters]][^SkyeWalkers-1]<br>• Concealed [[Concussion missile\|mini-concussion missile launcher]][^SkyeWalkers-1] |
 > | **Chronological and political information** | |
 > | Affiliation | [[Dark Worlds\|Zeta Magnus's Kingdom]][^SkyeWalkers-1] |

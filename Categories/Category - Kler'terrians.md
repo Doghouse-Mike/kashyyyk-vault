@@ -1,11 +1,17 @@
 ---
 title: "Category:Kler'terrians"
+aliases:
+  - "Category:Kler'terrians"
+source: "https://starwars.fandom.com/wiki/Category:Kler'terrians"
+revision: 7683826
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kler'terrians
+This category is for [[Kler'terrian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

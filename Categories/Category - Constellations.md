@@ -1,11 +1,18 @@
 ---
 title: "Category:Constellations"
+aliases:
+  - "Category:Constellations"
+source: "https://starwars.fandom.com/wiki/Category:Constellations"
+revision: 14721008
+archived: 2026-12-21
+categories:
+  - "[[Category - Society and culture]]"
+  - "[[Category - Stars]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Constellations
+This category is for [[Constellation|constellations]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

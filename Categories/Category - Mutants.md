@@ -1,11 +1,17 @@
 ---
 title: "Category:Mutants"
+aliases:
+  - "Category:Mutants"
+source: "https://starwars.fandom.com/wiki/Category:Mutants"
+revision: 10237602
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mutants
+This category is for individuals who were [[Mutant|mutants]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

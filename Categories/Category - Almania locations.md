@@ -1,11 +1,18 @@
 ---
 title: "Category:Almania locations"
+aliases:
+  - "Category:Almania locations"
+source: "https://starwars.fandom.com/wiki/Category:Almania_locations"
+revision: 14927576
+archived: 2026-12-21
+categories:
+  - "[[Category - Almanian system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Almania locations
+Locations on [[Almania]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

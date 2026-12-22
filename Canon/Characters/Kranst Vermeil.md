@@ -3,8 +3,8 @@ title: "Kranst Vermeil"
 aliases:
   - "Vermeil"
 source: "https://starwars.fandom.com/wiki/Kranst_Vermeil"
-revision: 15795325
-archived: 2026-12-02
+revision: 15906173
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -89,7 +89,7 @@ Shortly after the end of the war, Vermeil was among the starfighter pilots inter
 
 When Selgrothe then brought up the Supa Fighters and pointed out that they must been Black Sun, Vermeil claimed the distinction was irrelevant as both the Black Sun and the Rebel Alliance had been threats the peace of [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]]. Selgrothe reminded Vermeil that the [[Emperor|emperor]] was [[Death|dead]] and so no longer needed honorifics, which caused the major to angrily terminate the interview, tearing off his recording device.[^StarPilots-1]
 
-After the interview, Selgrothe noted that the conversation had not improved after Vermeil's initial enthusiasm for the Empire when discussing his childhood and wrote down a suggestion that New Republic Intelligence be informed that the major's former loyalties were less reconstructed than they believed.[^StarPilots-1]
+After the interview, Selgrothe noted that the conversation had not improved after Vermeil's initial enthusiasm for the Empire when discussing his childhood. She also wrote down a suggestion that New Republic Intelligence be informed that the major's former loyalties were less reconstructed than they believed.[^StarPilots-1]
 
 ### Legacy
 

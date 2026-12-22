@@ -1,15 +1,21 @@
 ---
 title: "Category:Military units and formations of the Imperial Army (Sith Empire)"
+aliases:
+  - "Category:Military units and formations of the Imperial Army (Sith Empire)"
+source: "https://starwars.fandom.com/wiki/Category:Military_units_and_formations_of_the_Imperial_Army_(Sith_Empire)"
+revision: 13164229
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith Empire military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Military units and formations of the Imperial Army (Sith Empire)
+This category is for **military units and formations** in the [[Imperial Army (Sith Empire)|Imperial Army]] of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (47)
 
 - [[115th]]
 - [[22nd Regiment]]
@@ -22,6 +28,9 @@ tags:
 - [[Besh Company]]
 - [[Bravo Team (Quesh)]]
 - [[Bravo Team (Voss)]]
+- [[Category - Imperial Reclamation Service|Category:Imperial Reclamation Service]]
+- [[Category - Operations Groups|Category:Operations Groups]]
+- [[Category - Squads of the Imperial Army (Sith Empire)|Category:Squads of the Imperial Army (Sith Empire)]]
 - [[Company E]]
 - [[Cresh Company]]
 - [[Dusk Squadron]]

@@ -1,16 +1,16 @@
 ---
 title: "Kyt Borksmit"
 source: "https://starwars.fandom.com/wiki/Kyt_Borksmit"
-revision: 15261174
-archived: 2026-12-02
+revision: 15906301
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with she - her pronouns]]"
   - "[[Category - Jedi trainees of the Jedi Order]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
 homeworld:
-  - "[[Corellia]]"
+  - "[[Corellia - Legends]]"
 continuity: "Non-canon"
 kind: "Characters"
 tags:
@@ -22,15 +22,15 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Corellia]][^Revenge-1] |
+> | Homeworld | [[Corellia - Legends\|Corellia]][^Revenge-1] |
 > | **Descriptive information** | |
-> | Species | [[Human]][^Revenge-1] |
+> | Species | [[Human - Legends\|Human]][^Revenge-1] |
 > | Pronouns | She/her[^Revenge-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Jedi Order]][^Revenge-1] |
-> | Masters | [[Sammeh]] ([[Jedi Master]])[^Revenge-1] |
+> | Affiliation(s) | [[Jedi Order - Legends\|Jedi Order]][^Revenge-1] |
+> | Masters | [[Sammeh]] ([[Jedi Master - Legends\|Jedi Master]])[^Revenge-1] |
 
-**Kyt Borksmit** was a [[Human|human]] [[Padawan|Jedi apprentice]] born on [[Corellia]], who [[Jedi training (2)|trained]] under the [[Arcona]] [[Jedi Master]] [[Sammeh]]. She was a "mechanical genius".[^Revenge-1]
+**Kyt Borksmit** was a [[Human - Legends|human]] [[Padawan - Legends|Jedi apprentice]] born on [[Corellia - Legends|Corellia]], who [[Jedi training - Legends|trained]] under the [[Arcona - Legends|Arcona]] [[Jedi Master - Legends|Jedi Master]] [[Sammeh]]. She was a "mechanical genius".[^Revenge-1]
 
 ## Appearances
 

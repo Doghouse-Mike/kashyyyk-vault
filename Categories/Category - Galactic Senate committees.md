@@ -1,11 +1,22 @@
 ---
 title: "Category:Galactic Senate committees"
+aliases:
+  - "Category:Galactic Senate committees"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Senate_committees"
+revision: 13652276
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Senate organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for committees of the [[Galactic Senate]].
 
-# Galactic Senate committees
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Comit%C3%A9s_del_Senado_Gal%C3%A1ctico)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Senato_komiteleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

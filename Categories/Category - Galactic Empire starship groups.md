@@ -1,15 +1,21 @@
 ---
 title: "Category:Galactic Empire starship groups"
+aliases:
+  - "Category:Galactic Empire starship groups"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Empire_starship_groups"
+revision: 14091397
+archived: 2026-12-21
+categories:
+  - "[[Category - Starships of the Galactic Empire]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Empire starship groups
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (55)
+## Pages in this category (59)
 
 - [[124]]
 - [[192]]
@@ -25,6 +31,10 @@ tags:
 - [[Bira]]
 - [[Blazen]]
 - [[Bloodsniffer (CR90 corvette group)]]
+- [[Category - Epsilon group|Category:Epsilon group]]
+- [[Category - Omega group|Category:Omega group]]
+- [[Category - Prowler group|Category:Prowler group]]
+- [[Category - Sigma group ships|Category:Sigma group ships]]
 - [[Chemeti group]]
 - [[Dar Es]]
 - [[Dinko (corvette group)]]

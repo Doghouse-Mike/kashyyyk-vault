@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of Operation Strike Fear"
+aliases:
+  - "Category:Battles of Operation Strike Fear"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Operation_Strike_Fear"
+revision: 11609311
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Operation Strike Fear
+This category is for battles of [[Operation Strike Fear]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

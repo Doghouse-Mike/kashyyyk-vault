@@ -1,11 +1,17 @@
 ---
 title: "Category:Alderaan Flotilla members"
+aliases:
+  - "Category:Alderaan Flotilla members"
+source: "https://starwars.fandom.com/wiki/Category:Alderaan_Flotilla_members"
+revision: 15338797
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance to Restore the Republic members]]"
+  - "[[Category - Refugees]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Alderaan Flotilla members
+This category is for members of the [[Alderaan Flotilla]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

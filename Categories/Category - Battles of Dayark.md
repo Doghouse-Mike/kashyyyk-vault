@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Dayark"
+aliases:
+  - "Category:Battles of Dayark"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Dayark"
+revision: 12394354
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Kathol Outback]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Dayark
+Battles, missions, conflicts, etc. on or around [[Dayark]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

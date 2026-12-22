@@ -1,11 +1,17 @@
 ---
 title: "Category:Space and Humanity"
+aliases:
+  - "Category:Space and Humanity"
+source: "https://starwars.fandom.com/wiki/Category:Space_and_Humanity"
+revision: 12484564
+archived: 2026-12-22
+categories:
+  - "[[Category - Books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Space and Humanity
+This category is for articles related to *[[Space and Humanity]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

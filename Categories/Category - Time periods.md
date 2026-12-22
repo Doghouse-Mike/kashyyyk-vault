@@ -1,21 +1,43 @@
 ---
 title: "Category:Time periods"
+aliases:
+  - "Category:Time periods"
+source: "https://starwars.fandom.com/wiki/Category:Time_periods"
+revision: 13179591
+archived: 2026-12-22
+categories:
+  - "[[Category - Society and culture]]"
+  - "[[Category - Time]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Major [[Time|time]] periods of [[Timeline of galactic history|galactic history]].
 
-# Time periods
+### See also
+
+- [[Category - Publishing eras|Category:Publishing eras]] (real-world)
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%9D%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Zaman_dilimleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (87)
+## Pages in this category (92)
 
 - [[41st eon]]
+- [[Age of the Old Republic]]
 - [[Alazhixazha]]
 - [[Alderaan's neo-classical period]]
 - [[Burgan period]]
 - [[Carvian]]
+- [[Category - High Republic Era|Category:High Republic Era]]
+- [[Category - Ice ages|Category:Ice ages]]
+- [[Category - Old Republic-era|Category:Old Republic-era]]
+- [[Category - Pre-Republic|Category:Pre-Republic]]
+- [[Category - Tapani time periods|Category:Tapani time periods]]
 - [[Classical period]]
 - [[Clone Wars - Legends|Clone Wars/Legends]]
 - [[Corellian Interregnal]]
@@ -69,7 +91,6 @@ tags:
 - [[New Jedi Order Era]]
 - [[New Republic Era]]
 - [[Old Core era]]
-- [[Old Republic-era]]
 - [[Old Sith Wars]]
 - [[Orange Conic Era]]
 - [[PanGalactic era]]

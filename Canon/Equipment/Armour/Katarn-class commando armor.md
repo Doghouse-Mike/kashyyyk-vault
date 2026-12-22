@@ -4,8 +4,8 @@ aliases:
   - "Katarn-class Commando Armor"
   - "Katarn-class armor"
 source: "https://starwars.fandom.com/wiki/Katarn-class_commando_armor"
-revision: 15428355
-archived: 2026-12-02
+revision: 15903374
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone commando armor variants]]"

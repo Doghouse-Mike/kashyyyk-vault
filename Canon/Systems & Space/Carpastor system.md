@@ -1,8 +1,8 @@
 ---
 title: "Carpastor system"
 source: "https://starwars.fandom.com/wiki/Carpastor_system"
-revision: 15180902
-archived: 2026-12-02
+revision: 15888698
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square Q-7]]"

@@ -3,8 +3,8 @@ title: "Unidentified individual (Taris)"
 aliases:
   - "Fish-bowl Guy"
 source: "https://starwars.fandom.com/wiki/Unidentified_individual_(Taris)"
-revision: 15776414
-archived: 2026-12-03
+revision: 15893765
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -48,12 +48,12 @@ The individual was drawn by [[Brian Ching]] and [[Michael Atiyeh]] for the [[Kni
 
 [^tools-1]: "[[The Adjudicator Special Report - Tools of the Trade|The Adjudicator Special Report: Tools of the Trade]]" — [[Knights of the Old Republic 20|*Knights of the Old Republic* 20]]
 [^Kotor-2]: [[Knights of the Old Republic 6|*Knights of the Old Republic* 6]]
-[^JJM-3]: [*Star Wars: Knights of the Old Republic #47*](https://www.farawaypress.com/comics/swknights/swkotor47.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921055952/https://www.farawaypress.com/comics/swknights/swkotor47.html))
+[^JJM-3]: [*Star Wars: Knights of the Old Republic #47*](https://www.farawaypress.com/comics/swknights/swkotor47.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921055952/https://www.farawaypress.com/comics/swknights/swkotor47.html))
 [^outerrim-4]: "[[The Adjudicator Special Report - The Outer Rim|The Adjudicator Special Report: The Outer Rim]]" — [[Knights of the Old Republic 14|*Knights of the Old Republic* 14]]
 [^colonies-5]: "[[The Adjudicator Special Report - The Colonies|The Adjudicator Special Report: The Colonies]]" — [[Knights of the Old Republic 23|*Knights of the Old Republic* 23]]
-[^first-6]: [*Star Wars: Knights of the Old Republic #6*](https://www.farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic6) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20210319165153/https://www.farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic6))
+[^first-6]: [*Star Wars: Knights of the Old Republic #6*](https://www.farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic6) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20210319165153/https://www.farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic6))
 
 ## External links
 
-- [*Star Wars: Knights of the Old Republic #6*](https://www.farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic6) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20210319165153/https://www.farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic6))
-- [*Star Wars: Knights of the Old Republic #47*](https://www.farawaypress.com/comics/swknights/swkotor47.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921055952/https://www.farawaypress.com/comics/swknights/swkotor47.html))
+- [*Star Wars: Knights of the Old Republic #6*](https://www.farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic6) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20210319165153/https://www.farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic6))
+- [*Star Wars: Knights of the Old Republic #47*](https://www.farawaypress.com/comics/swknights/swkotor47.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921055952/https://www.farawaypress.com/comics/swknights/swkotor47.html))

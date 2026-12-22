@@ -1,11 +1,16 @@
 ---
 title: "Category:Miniature battle droids"
+aliases:
+  - "Category:Miniature battle droids"
+source: "https://starwars.fandom.com/wiki/Category:Miniature_battle_droids"
+revision: 14133718
+archived: 2026-12-22
+categories:
+  - "[[Category - Battle droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Miniature battle droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -8,8 +8,8 @@ aliases:
   - "Anakin's customized Jedi Starfighter"
   - "Anakin's customized Jedi starfighter"
 source: "https://starwars.fandom.com/wiki/Anakin_Skywalker's_Delta-7B_Aethersprite-class_light_interceptor/Legends"
-revision: 15755968
-archived: 2026-12-02
+revision: 15904789
+archived: 2026-12-21
 categories:
   - "[[Category - Delta-7B Aethersprite-class light interceptors]]"
   - "[[Category - Legends articles]]"
@@ -70,7 +70,7 @@ tags:
 
 ## Characteristics
 
-> "*Fire up the* engines*, Artoo-Detoo—we're* leaving*.*"
+> "*Fire up the* engines*, R2-D2—we're* leaving*.*"
 >
 > ―Anakin Skywalker, to R2-D2
 >

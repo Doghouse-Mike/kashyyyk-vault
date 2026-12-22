@@ -6,8 +6,8 @@ aliases:
   - "Republic Commando: Order 66 (novel)"
   - "Star Wars: Republic Commando: Order 66"
 source: "https://starwars.fandom.com/wiki/Republic_Commando:_Order_66"
-revision: 15869355
-archived: 2026-12-03
+revision: 15906253
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 releases]]"
   - "[[Category - Legends media]]"
@@ -159,7 +159,7 @@ Droid models
 
 Events
 
-| - [[Clone Wars - Legends\|Clone Wars]]   - [[Attack on Cartao]] (Mentioned only)   - [[Battle of Coruscant - Legends\|Battle of Coruscant]]   - [[Battle of Galidraan]] (Mentioned only)   - [[Battle of Gaftikar]] (Mentioned only)   - [[Battle of Haurgab]] (First appearance)   - [[Battle of Hypori - Legends\|Battle of Hypori]] (Mentioned only)   - [[Battle of Kashyyyk - Legends\|Battle of Kashyyyk]]   - [[Battle of Teyr]] (Indirect mention only)   - [[First Battle of Geonosis - Legends\|First Battle of Geonosis]] (Mentioned only)   - [[Mission to Birix]] (Mentioned only)   - [[Mission to Kashyyyk (Clone Wars)\|Mission to Kashyyyk]] - [[Funeral of Etain Tur-Mukan]] - [[Great Jedi Purge - Legends\|Great Jedi Purge]]   - [[Order 66 - Legends\|Order 66]]     - [[Operation - Knightfall - Legends\|Operation: Knightfall]]     - [[Skirmish on Shinarcan Bridge Extension]]   - [[Showdown on Coruscant]] (Mentioned only) |
+| - [[Clone Wars - Legends\|Clone Wars]]   - [[Attack on Cartao]] (Mentioned only)   - [[Battle of Coruscant - Legends\|Battle of Coruscant]]   - [[Battle of Galidraan]] (Mentioned only)   - [[Battle of Gaftikar]] (Mentioned only)   - [[Battle of Haurgab]] (First appearance)   - [[Battle of Hypori - Legends\|Battle of Hypori]] (Mentioned only)   - [[Battle of Kashyyyk - Legends\|Battle of Kashyyyk]]   - [[Battle of Teyr]] (Indirect mention only)   - [[First Battle of Geonosis - Legends\|First Battle of Geonosis]] (Mentioned only)   - [[Mission to Birix]] (Mentioned only)   - [[Mission to Kashyyyk (Clone Wars)\|Mission to Kashyyyk]] - [[Funeral of Etain Tur-Mukan]] - [[Great Jedi Purge - Legends\|Great Jedi Purge]]   - [[Order 66 - Legends\|Order 66]]     - [[Operation - Knightfall - Legends\|Operation: Knightfall]]     - [[Skirmish on Shinarcan Bridge Extension]]   - [[Showdown on Coruscant]] (Mentioned only) - [[Mission to Mes Cavoli]] (First appearance) |
 | --- |
 
 Locations
@@ -189,7 +189,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Bantha hide - Legends\|Bantha hide]] - [[Bantha-hide jacket]] - [[Bronzium globe]] - [[Cyborrean rabies]] - *[[Facing Facts]]* - *[[Get'shuk]]* - [[Duraplast - Legends\|Duraplast]] - [[Durasteel - Legends\|Durasteel]] - [[Keldabe handshake]] - [[Keldabe kiss - Legends\|Keldabe kiss]] - [[Limmie - Legends\|Limmie]] - [[Manda (religious)\|Manda]] (Mentioned only) - [[Mando'a - Legends\|Mando'a]] - [[Permacrete - Legends\|Permacrete]] - [[Plasma - Legends\|Plasma]] - [[Plastoid - Legends\|Plastoid]] - Porceplast (Mentioned only) - [[Republic Science Acolade]] - [[Resol'nare\|Six Actions]] - [[Treason - Legends\|Treason]] - [[Zaloxipine]] | **Food and beverages**   - [[Bespin port - Legends\|Bespin port]] - Butter-loaf - [[Caf - Legends\|Caf]] - [[Candied bofa fruit]] - Candied nuts - [[Chaka noodles]] - [[Chandrilan wine]] - [[Cojayav wings]] - [[Flu - Legends\|Flu]] - [[Gi dumpling soup\|*Gi* dumpling soup]] - [[Grassgrain]] - [[Mealbread - Legends\|Mealbread]] - [[Nerf steak stew\|Minced nerf stew]] - Minced robba patty - [[Nerf steak - Legends\|Nerf steak]] - [[Nut slice]] - Pyrocracker (Mentioned only) - [[Ration cube - Legends\|Nutrition cube]] - [[Red gourd soup]] - [[Ruik root]] - [[Sourcane]] - [[Spicy warra nut]] - *[[Tihaar - Legends\|Tihaar]]* - [[Tiingilar - Legends\|*Tiingilar*]] - [[Warra nut]] |
+| - [[Bantha hide - Legends\|Bantha hide]] - [[Bantha-hide jacket]] - [[Bronzium globe]] - [[Cyborrean rabies]] - *[[Facing Facts]]* - *[[Get'shuk]]* - [[Duraplast - Legends\|Duraplast]] - [[Durasteel - Legends\|Durasteel]] - [[Keldabe handshake]] - [[Keldabe kiss - Legends\|Keldabe kiss]] - [[Limmie - Legends\|Limmie]] - [[Manda (religious)\|Manda]] (Mentioned only) - [[Mando'a - Legends\|Mando'a]] - [[Permacrete - Legends\|Permacrete]] - [[Plasma - Legends\|Plasma]] - [[Plastoid - Legends\|Plastoid]] - [[Porceplast]] (Mentioned only) - [[Republic Science Acolade]] - [[Resol'nare\|Six Actions]] - [[Treason - Legends\|Treason]] - [[Zaloxipine]] | **Food and beverages**   - [[Bespin port - Legends\|Bespin port]] - Butter-loaf - [[Caf - Legends\|Caf]] - [[Candied bofa fruit]] - Candied nuts - [[Chaka noodles]] - [[Chandrilan wine]] - [[Cojayav wings]] - [[Flu - Legends\|Flu]] - [[Gi dumpling soup\|*Gi* dumpling soup]] - [[Grassgrain]] - [[Mealbread - Legends\|Mealbread]] - [[Nerf steak stew\|Minced nerf stew]] - Minced robba patty - [[Nerf steak - Legends\|Nerf steak]] - [[Nut slice]] - Pyrocracker (Mentioned only) - [[Ration cube - Legends\|Nutrition cube]] - [[Red gourd soup]] - [[Ruik root]] - [[Sourcane]] - [[Spicy warra nut]] - *[[Tihaar - Legends\|Tihaar]]* - [[Tiingilar - Legends\|*Tiingilar*]] - [[Warra nut]] |
 | --- | --- |
 
 ## Sources

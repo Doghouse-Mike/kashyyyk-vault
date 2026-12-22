@@ -4,8 +4,8 @@ aliases:
   - "R-3PO/Legends"
   - "Ar-Threepio"
 source: "https://starwars.fandom.com/wiki/R-3PO/Legends"
-revision: 15790735
-archived: 2026-12-02
+revision: 15890183
+archived: 2026-12-21
 categories:
   - "[[Category - 3PO-series protocol droids]]"
   - "[[Category - Droids of the Alliance to Restore the Republic]]"
@@ -42,7 +42,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^BTM-1] |
 
-**R-3PO** (**Ar-Threepio**) was a [[3PO-series protocol droid - Legends|3PO-series protocol droid]] affiliated with the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] during the height of the [[Galactic Civil War - Legends|Galactic Civil War]]. Known for his distinctive red [[Color - Legends|coloring]], a [[Tattoo - Legends|tattoo]] on his left posterior plating that read "Thank The Maker," and a moody disposition, R-3PO was stationed at the [[Alliance High Command - Legends|Alliance High Command's]] secret [[Echo Base - Legends|Echo Base]] on the remote [[Water - Legends|ice]] [[Planet - Legends|world]] of [[Hoth - Legends|Hoth]] by [[3 ABY - Legends|3 ABY]]. After his original owner, a [[Smuggler - Legends|smuggler]] named [[Chaz]], purposely left R-3PO at the base for the Rebels to deal with, Alliance [[Major - Legends|Major]] [[Palo Torshan]] recommended he be used as an [[Espionage droid|espionage droid]] to uncover [[Galactic Empire - Legends|Imperial]] [[Imperial espionage droid|spy droids]]. R-3PO successfully helped to foil several Imperial [[Spy - Legends|infiltration]] attempts while serving at the base and, subsequently, with High Command.
+**R-3PO** (**Ar-Threepio**) was a [[3PO-series protocol droid - Legends|3PO-series protocol droid]] affiliated with the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] during the height of the [[Galactic Civil War - Legends|Galactic Civil War]]. Known for his distinctive red [[Color - Legends|coloring]], a [[Tattoo - Legends|tattoo]] on his left posterior plating that read "Thank The Maker," and a moody disposition, R-3PO was stationed at the [[Alliance High Command - Legends|Alliance High Command's]] secret [[Echo Base - Legends|Echo Base]] on the remote [[Water - Legends|ice]] [[Planet - Legends|world]] of [[Hoth - Legends|Hoth]] by [[3 ABY - Legends|3 ABY]]. After his original owner, a [[Smuggler - Legends|smuggler]] named [[Chaz]], purposely left R-3PO at the base for the Rebels to deal with, Alliance [[Major - Legends|Major]] [[Palo Torshan]] recommended he be used as an [[Espionage droid - Legends|espionage droid]] to uncover [[Galactic Empire - Legends|Imperial]] [[Imperial espionage droid|spy droids]]. R-3PO successfully helped to foil several Imperial [[Spy - Legends|infiltration]] attempts while serving at the base and, subsequently, with High Command.
 
 ## Biography
 
@@ -50,7 +50,7 @@ tags:
 
 R-3PO, or Ar-Threepio,[^SWE-5] was a [[Color - Legends|red]]-plated [[3PO-series protocol droid - Legends|3PO-series protocol droid]] of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. Originally the property of [[Chaz]], one of the Rebellion's most notorious [[Smuggler - Legends|smugglers]], R-3PO was "accidentally" left behind at the Alliance's secret [[Echo Base - Legends|Echo Base]] on the [[Outer Rim Territories - Legends|Outer Rim Territories]] [[Water - Legends|ice]] [[Planet - Legends|planet]] [[Hoth - Legends|Hoth]], where[^Who-s-Who-4] he[^CSWE-2] soon became a general annoyance because of his moody disposition.[^Who-s-Who-4]
 
-Knowing that the [[Galactic Empire - Legends|Galactic Empire]] typically made a habit of [[Programmer - Legends|programming]] [[Droid - Legends|droids]] as [[Spy - Legends|spies]] in the hopes that they would eventually find their way into the Rebel Alliance, Echo Base's [[Major - Legends|Major]] [[Palo Torshan]], one of the top security personnel present, suggested that R-3PO be reprogrammed to combat the threat of [[Imperial espionage droid|Imperial espionage droids]]. R-3PO would be set loose among Echo Base's droid pool, ferreting out those [[Espionage droid|droid spies]]. Additionally, Torshan recommended that R-3PO not be given a [[Memory wipe - Legends|memory wipe]] and to leave his exterior skeleton its conspicuous red color—after all, he reasoned, who would suspect a flamboyant, temperamental [[Protocol droid - Legends|protocol droid]] of doubling as a spy?[^Who-s-Who-4]
+Knowing that the [[Galactic Empire - Legends|Galactic Empire]] typically made a habit of [[Programmer - Legends|programming]] [[Droid - Legends|droids]] as [[Spy - Legends|spies]] in the hopes that they would eventually find their way into the Rebel Alliance, Echo Base's [[Major - Legends|Major]] [[Palo Torshan]], one of the top security personnel present, suggested that R-3PO be reprogrammed to combat the threat of [[Imperial espionage droid|Imperial espionage droids]]. R-3PO would be set loose among Echo Base's droid pool, ferreting out those [[Espionage droid - Legends|droid spies]]. Additionally, Torshan recommended that R-3PO not be given a [[Memory wipe - Legends|memory wipe]] and to leave his exterior skeleton its conspicuous red color—after all, he reasoned, who would suspect a flamboyant, temperamental [[Protocol droid - Legends|protocol droid]] of doubling as a spy?[^Who-s-Who-4]
 
 ### Echo Base espionage droid
 

@@ -3,8 +3,8 @@ title: "Naga Sadow's Mothership"
 aliases:
   - "Naga Sadow's Sith Meditation Sphere"
 source: "https://starwars.fandom.com/wiki/Naga_Sadow's_Mothership"
-revision: 15448649
-archived: 2026-12-02
+revision: 15900572
+archived: 2026-12-21
 categories:
   - "[[Category - Flagships]]"
   - "[[Category - Legends articles]]"
@@ -66,4 +66,4 @@ tags:
 
 [^fall2-1]: [[Tales of the Jedi – The Fall of the Sith Empire 2|*Tales of the Jedi – The Fall of the Sith Empire* 2]]
 [^fall4-2]: [[Tales of the Jedi – The Fall of the Sith Empire 4|*Tales of the Jedi – The Fall of the Sith Empire* 4]]
-[^ECdate-3]: [[The Essential Chronology (real-world book)|*The Essential Chronology*]] says that the [[Battle at Primus Goluud]], which [[Tales of the Jedi – The Fall of the Sith Empire 4|*Tales of the Jedi – The Fall of the Sith Empire* 4]] shows Naga Sadow's Mothership getting destroyed during, happened in [[5000 BBY - Legends|5000 BBY]].
+[^ECdate-3]: *[[The New Essential Chronology]]* says that the [[Battle at Primus Goluud]], which [[Tales of the Jedi – The Fall of the Sith Empire 4|*Tales of the Jedi – The Fall of the Sith Empire* 4]] shows Naga Sadow's Mothership getting destroyed during, happened in [[5000 BBY - Legends|5000 BBY]].

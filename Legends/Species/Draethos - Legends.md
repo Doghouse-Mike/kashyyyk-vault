@@ -4,8 +4,8 @@ aliases:
   - "Draethos/Legends"
   - "Draethos (species)"
 source: "https://starwars.fandom.com/wiki/Draethos/Legends"
-revision: 15765284
-archived: 2026-12-02
+revision: 15893982
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Outer Rim Territories sentient species]]"
@@ -45,25 +45,33 @@ tags:
 > | Point of origin | [[Draethos (planet)\|Draethos]] |
 > | Language | [[Draethos (language)\|Draethos]][^Ultimate-Alien-Anthology-2] |
 
-**Draethos** were a predatory [[Humanoid - Legends|humanoid]] [[Species - Legends|species]] from the [[Planet - Legends|planet]] [[Draethos (planet)|Draethos]], notable for their long natural lifespans.
+**Draethos** were a predatory [[Humanoid - Legends|humanoid]] [[Species - Legends|species]] from the [[Planet - Legends|planet]] [[Draethos (planet)|Thosa]], notable for their long natural lifespans. The species was known to have a love of knowledge, but were known for their skill as warriors. Though they broadly failed to live up to the warrior reputation, as all Draethos offworld were peaceful, and those on [[Draethos (planet)|Thosa]] were isolated. The species is highly intelligent but with a reputation for being socially inept and shy.[^PotJS-3]
 
 ## Biology and appearance
+
+Draethos possessed large [[Tooth - Legends|teeth]], which grew outside of their [[Mouth - Legends|mouths]] in what appeared to be an overbite. They also had no lips, further exaggerating the appearance of an overbite. Their hands retained an interstitial web between the fingers. Their hands had three fingers and a thumb which ended in narrow tips which resembled claws. They possessed low-light vision, springing from their cave-dwelling ancestors. Their slender bodies were lithe, with long, tightly muscled limbs.[^KOTORCG-1] Their skin ranged from a light pastel blue, to grey, mauve, violet and even black.[^Ultimate-Alien-Anthology-2]
+
+![Odan Urr at old age|300](https://static.wikia.nocookie.net/starwars/images/1/18/OdanUrr-DLotS4.jpg/revision/latest/scale-to-width-down/800)
+
+Odan Urr at old age
+
+The Draethos could live to be a thousand [[Standard year - Legends|years]] and older in very rare cases. However the absolute limit for a standard natural Draethos lifespan was 800 years.[^PotJS-3] Despite their long lives, their childhood was quite short. They matured quickly, grew out of adolescence at 18, then enjoyed a healthy adulthood which lasted approximately four hundred years. At four hundred a Draethos was considered middle aged. It was not until age seven hundred that a Draethos was considered elderly. Elderly Draethos looked visibly distinct from their younger counterparts, having bulbous, almost warped features.
+
+Draethos force sensitives, warrior and intellectual alike, possessed [[Telepathy - Legends|telepathy]], including the ability to communicate with any sentient being in a radius of approximately five hundred [[Meter - Legends|meters]]. The ability was limited to communication; a Draethos could not invade the thoughts of others.[^PotJS-3]
+
+## Society and culture
+
+Partly due to their long lives, Draethos society was slow to evolve and relied heavily on tradition. From youth. Draethos are encouraged to learn as much as possible. Most adults are experts on several topics. These sentients are so enthralled with learning that they rarely pause to apply what they learn. Unlike other species Obsessed with knowledge, Draethos seldom appreciate a good debate, even if the topic is in their field of expertise.[^KOTORCG-1] Their love of knowledge is accompanied by the fear of missing an important detail while debating or failing to put into words what they know explicitly to be true.[^PotJS-3] However, this is overcome by many older Draethos.[^KOTORCG-1] They tended to have shy personalities and were often rather socially inept.[^Ultimate-Alien-Anthology-2]
 
 ![A Draethos.|200](https://static.wikia.nocookie.net/starwars/images/3/38/Dreathos_KotORCG.jpg/revision/latest/scale-to-width-down/800)
 
 A [[Gender - Legends|male]] Draethos.
 
-Draethos possessed large [[Tooth - Legends|teeth]], which grew outside of their [[Mouth - Legends|mouths]] in what appeared to be an overbite. They also had no lips, further exaggerating the appearance of an overbite. Their scaly skin ranged in [[Color - Legends|color]] from blue to purple to black. Their hands retained an interstitial web between the fingers. Their fingers ended in narrow tips which resembled claws. They possessed low-light vision, springing from their cave-dwelling ancestors.
+The Draethos living on [[Draethos (planet)|Thosa]] who were were in ancient times a warrior culture. The warrior class spend their time perfecting their skills and hunting fierce predators of their homeworld. The Draethos were ruled by arrogant aristocrats who squabbled amongst one another for social standing and wealth.[^KOTORCG-1] These spoiled aristocrats were more interested in local affairs than galactic politics. Warriors were perpetually in high demand as gladiators, mercenaries, hunters, and soldiers.[^KOTORCG-1] This description of society on Draethos is concurrent with the [[Jedi Civil War]], and conditions may have been different both before and after the time period.
 
-The Draethos could live to be a thousand [[Standard year - Legends|years]] and older. Despite their long lives, their childhood was quite short. They matured quickly, grew out of adolescence at 18, then enjoyed a healthy adulthood which lasted approximately four hundred years. At four hundred a Draethos was considered middle aged. It was not until age seven hundred that a Draethos was considered elderly.
+Those who made a conscious decision to abandon the way of the warrior would often leave to seek a new life among aliens, forming a large diaspora offworld. Therefore, paradoxically, despite their reputation as fierce combatants, nearly all Draethos encountered offworld were peaceful and intellectual.[^Ultimate-Alien-Anthology-2]
 
-Draethos, warrior and intellectual alike, possessed [[Telepathy - Legends|telepathy]], including the ability to communicate with any sentient being in a radius of approximately five hundred [[Meter - Legends|meters]]. The ability was limited to communication; a Draethos could not invade the thoughts of others.
-
-## Society and culture
-
-Partly due to their long lives, Draethos society was slow to evolve and relied heavily on tradition. The Draethos was a warrior culture. Those living on the homeworld were expected to demonstrate their martial or hunting prowess. Life on Draethos was harsh, with arrogant aristocrats squabbling among one another for social standing and wealth. Warriors were perpetually in high demand as gladiators, mercenaries, hunters, and soldiers.
-
-Pacifistic philosophies were despised on [[Draethos (planet)|Draethos]]. Those who made a conscious decision to abandon the way of the warrior were exiled to seek a new life among aliens. Therefore, paradoxically, despite their reputation as fierce combatants, most Draethos encountered offworld were peaceful and intellectual.
+The Draethos have their own mysterious force tradition on [[Draethos (planet)|Thosa.]][^Ultimate-Alien-Anthology-2] Little to nothing is known about it, but it can be presumed that its teachings reflect the pensive nature of the species.
 
 ## Draethos in the galaxy
 
@@ -71,9 +79,15 @@ Pacifistic philosophies were despised on [[Draethos (planet)|Draethos]]. Those w
 
 A Draethos Jedi dispatches an [[Mark IV assault droid]]
 
-Draethos traveling offworld were usually exiles who chose not to become warriors as their culture demanded and thus were highly intelligent and pacifistic. They were usually enthralled with learning as much as they could, even if they might never apply their detailed knowledge of a given subject. The stability of the Draethos culture caused exiled Draethos to have troubles while understanding the complex and relatively rapid changes in other societies.[^KOTORCG-1]
+Draethos traveling offworld were usually scholars, or exiles who chose not to become warriors as their culture encouraged and thus were highly intelligent and pacifistic. They were usually quite enthralled with learning as much as they could, even if they might never actually apply their detailed knowledge of a given subject. The stability of the Draethos culture caused exiled Draethos to have troubles with understanding the complex and relatively rapid changes in other societies.[^KOTORCG-1]
 
-The most notable Draethos was [[Odan-Urr - Legends|Odan-Urr]], a legendary [[Jedi Master - Legends|Jedi Master]] who founded the [[Great Jedi Library - Legends|Great Library of Ossus]].
+![Jedi Master Odan Urr,|180](https://static.wikia.nocookie.net/starwars/images/8/87/Odan-Urr4.jpg/revision/latest/scale-to-width-down/800)
+
+Jedi Master Odan Urr,
+
+[[Sorzus Syn]], one of the initially exiled Dark Jedi, observed that members of the species had been enslaved by the Sith empire at some point before its conquest by the [[Exiles]].[^4]
+
+The most noteworthy Draethos was [[Odan-Urr - Legends|Odan-Urr]], a legendary ancient [[Jedi Master - Legends|Jedi Master]] who fought in the [[Great Hyperspace War - Legends|Great Hyperspace War]] and founded the [[Great Jedi Library - Legends|Great Library of Ossus]]. Odan-Urr would go on to have a great influence on the Jedi order and Jedi thought throughout its history. Odan-Urr was arguably among the most historically significant of the ancient Jedi, owing to his importance to the Jedi order and his role in major historical events.
 
 ## Appearances
 
@@ -116,6 +130,8 @@ The most notable Draethos was [[Odan-Urr - Legends|Odan-Urr]], a legendary [[Jed
 
 [^KOTORCG-1]: *[[Knights of the Old Republic Campaign Guide]]*
 [^Ultimate-Alien-Anthology-2]: *[[Ultimate Alien Anthology]]*
+[^PotJS-3]: *[[Power of the Jedi Sourcebook]]*
+[^4]: *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 
 In other languages
 
@@ -125,4 +141,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%A0%E1%83%94%E1%83%98%E1%83%97%E1%83%9D%E1%83%A1%E1%83%94%E1%83%91%E1%83%98/%E1%83%9A%E1%83%94%E1%83%92%E1%83%94%E1%83%9C%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
 
 - Related categories:
-- Draethos
+- [[Category - Draethos|Draethos]]

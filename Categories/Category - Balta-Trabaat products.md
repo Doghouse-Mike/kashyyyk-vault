@@ -1,11 +1,16 @@
 ---
 title: "Category:Balta-Trabaat products"
+aliases:
+  - "Category:Balta-Trabaat products"
+source: "https://starwars.fandom.com/wiki/Category:Balta-Trabaat_products"
+revision: 7445323
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Balta-Trabaat products
+This category is for products from [[Balta-Trabaat - Legends|Balta-Trabaat]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

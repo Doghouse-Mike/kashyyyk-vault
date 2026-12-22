@@ -4,8 +4,8 @@ aliases:
   - "Twin Suns (Star Wars: Unlimited)"
   - "Twin Suns Deck Pod"
 source: "https://starwars.fandom.com/wiki/2026_Twin_Suns"
-revision: 15761497
-archived: 2026-12-02
+revision: 15888757
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Star Wars - Unlimited]]"

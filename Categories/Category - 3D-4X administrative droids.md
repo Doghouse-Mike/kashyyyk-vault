@@ -1,11 +1,22 @@
 ---
 title: "Category:3D-4X administrative droids"
+aliases:
+  - "Category:3D-4X administrative droids"
+source: "https://starwars.fandom.com/wiki/Category:3D-4X_administrative_droids"
+revision: 14127005
+archived: 2026-12-21
+categories:
+  - "[[Category - Administrative droids]]"
+  - "[[Category - Droids by model]]"
+  - "[[Category - Genetech Corporation products]]"
+  - "[[Category - Protocol droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 3D-4X administrative droids
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:3D-4X_idari_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

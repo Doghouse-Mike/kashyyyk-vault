@@ -3,8 +3,8 @@ title: "Tamizander Rey"
 aliases:
   - "Tamizander"
 source: "https://starwars.fandom.com/wiki/Tamizander_Rey"
-revision: 15771433
-archived: 2026-12-03
+revision: 15899518
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance Military officers]]"
   - "[[Category - Esselians]]"
@@ -116,6 +116,7 @@ The Rey character holds an even greater role in *The Empire Strikes Back* [[The 
 ## Sources
 
 - *[[The Empire Strikes Back Notebook]]*
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - [[The Empire Strikes Back - The National Public Radio Dramatization|*The Empire Strikes Back*: The National Public Radio Dramatization]] (as Deck Officer)
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Hoth Limited]]* Card: [Tamizander Rey](https://res.starwarsccg.org/cardlists/images/starwars/Hoth-Light/large/tamizanderrey.gif) ([backup link](https://web.archive.org/web/20220801195431/https://res.starwarsccg.org/cardlists/images/starwars/Hoth-Light/large/tamizanderrey.gif)) (First identified as Tamizander Rey)
 - *[[Star Wars - The Annotated Screenplays|Star Wars: The Annotated Screenplays]]* (Indirect mention only)

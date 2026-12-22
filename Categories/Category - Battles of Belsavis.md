@@ -1,11 +1,22 @@
 ---
 title: "Category:Battles of Belsavis"
+aliases:
+  - "Category:Battles of Belsavis"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Belsavis"
+revision: 15188377
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Bozhnee sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles, missions, conflicts, etc. on or around [[Belsavis - Legends|Belsavis]].
 
-# Battles of Belsavis
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Batailles_de_Belsavis)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,21 @@
 ---
 title: "Category:Pii system locations"
+aliases:
+  - "Category:Pii system locations"
+source: "https://starwars.fandom.com/wiki/Category:Pii_system_locations"
+revision: 15116360
+archived: 2026-12-22
+categories:
+  - "[[Category - Arkanis sector locations]]"
+  - "[[Category - Locations along the Corellian Run]]"
+  - "[[Category - Locations along the Old Corellian Run]]"
+  - "[[Category - Locations along the Trans Gulf Route]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pii system locations
+This category is for planets in the [[Pii system - Legends|Pii system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

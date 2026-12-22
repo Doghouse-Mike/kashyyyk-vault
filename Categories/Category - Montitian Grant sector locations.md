@@ -1,11 +1,18 @@
 ---
 title: "Category:Montitian Grant sector locations"
+aliases:
+  - "Category:Montitian Grant sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Montitian_Grant_sector_locations"
+revision: 14963315
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Montitian Grant sector locations
+Locations in the [[Montitian Grant sector - Legends|Montitian Grant sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

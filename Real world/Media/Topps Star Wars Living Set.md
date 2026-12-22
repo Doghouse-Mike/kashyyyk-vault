@@ -4,8 +4,8 @@ aliases:
   - "2019 Topps Living Star Wars"
   - "Star Wars Living Set"
 source: "https://starwars.fandom.com/wiki/Topps_Star_Wars_Living_Set"
-revision: 15602274
-archived: 2026-12-03
+revision: 15901541
+archived: 2026-12-21
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - 2024 releases]]"
@@ -196,6 +196,7 @@ In 2024, *The Living Set* was officially discontinued after reaching 500 cards. 
 | 159 | [[C1-10P\|Chopper]] | [[Star Wars Rebels]] | 1332 | Kris Penix |
 | 160 | [[Toro Calican]] | [[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]] | 1269 | Kris Penix |
 | 161 | [[Even Piell]] | [[Star Wars - Episode I The Phantom Menace\|Star Wars: Episode I The Phantom Menace]] | 1131 | Kris Penix |
+| 198 | [[Wat Tambor\|Emir Wat Tambor]] | [[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]] | 1376 | Kris Penix |
 | 367 | [[Oma Tres]] | [[Star Wars - Episode IX The Rise of Skywalker\|Star Wars: Episode IX The Rise of Skywalker]] |  | Kris Penix |
 
 ## Appearances

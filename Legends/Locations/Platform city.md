@@ -1,8 +1,8 @@
 ---
 title: "Platform city"
 source: "https://starwars.fandom.com/wiki/Platform_city"
-revision: 14979768
-archived: 2026-12-02
+revision: 15890652
+archived: 2026-12-21
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Cularin locations]]"
@@ -12,7 +12,7 @@ kind: "Locations"
 tags:
   - fandom/starwars
 ---
-The **platform cities** of [[Cularin - Legends|Cularin]] were built after the [[Tarasin Revolt]] in response to [[Tarasin]] desires to curtail further expansion of [[Gadrin and Hedrett]]. If offworlders were not allowed to build out, they decided to build up. [[Bollin]] was the first to be built, later joined by [[Mikish]], [[Soboll]], [[Lissken]], [[Tindark]], and others.[^LFC-1]
+The **platform cities** of [[Cularin - Legends|Cularin]] were built after the [[Tarasin Revolt]] in response to [[Tarasin]] desires to curtail further expansion of [[Gadrin]] and [[Hedrett]]. If offworlders were not allowed to build out, they decided to build up. [[Bollin]] was the first to be built, later joined by [[Mikish]], [[Soboll]], [[Lissken]], [[Tindark]], and others.[^LFC-1]
 
 The platforms were each built upon a single thick pillar of the strongest metals reaching over a kilometer high.[^LFC-1] Some of the larger cities also had a few supporting pillars of lesser diameter near the edges. Vines grew up these, and they ended up looking like trees for much of their height.
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:YVH S-series war droids"
+aliases:
+  - "Category:YVH S-series war droids"
+source: "https://starwars.fandom.com/wiki/Category:YVH_S-series_war_droids"
+revision: 14129384
+archived: 2026-12-22
+categories:
+  - "[[Category - YVH-series battle droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# YVH S-series war droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,11 +3,10 @@ title: "Matthew Zeilinger"
 aliases:
   - "Matt Zeilinger"
 source: "https://starwars.fandom.com/wiki/Matthew_Zeilinger"
-revision: 14583882
-archived: 2026-12-02
+revision: 15903713
+archived: 2026-12-21
 categories:
   - "[[Category - Card game artists]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
   - "[[Category - Roleplaying game artists]]"
 kind: "People"
 tags:

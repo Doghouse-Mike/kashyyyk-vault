@@ -1,11 +1,19 @@
 ---
 title: "Category:Assault boat classes"
+aliases:
+  - "Category:Assault boat classes"
+source: "https://starwars.fandom.com/wiki/Category:Assault_boat_classes"
+revision: 15652975
+archived: 2026-12-21
+categories:
+  - "[[Category - Assault ship classes]]"
+  - "[[Category - Troop transport starship classes]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Assault boat classes
+This category is for [[Assault boat - Legends|assault boat]] classes.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

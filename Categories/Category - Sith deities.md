@@ -1,11 +1,17 @@
 ---
 title: "Category:Sith deities"
+aliases:
+  - "Category:Sith deities"
+source: "https://starwars.fandom.com/wiki/Category:Sith_deities"
+revision: 15551751
+archived: 2026-12-22
+categories:
+  - "[[Category - Deities]]"
+  - "[[Category - Sith culture]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith deities
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

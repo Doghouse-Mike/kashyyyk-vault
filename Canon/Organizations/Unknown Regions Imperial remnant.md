@@ -1,8 +1,8 @@
 ---
 title: "Unknown Regions Imperial remnant"
 source: "https://starwars.fandom.com/wiki/Unknown_Regions_Imperial_remnant"
-revision: 15830944
-archived: 2026-12-03
+revision: 15896893
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Factions of the Imperial Remnant]]"
@@ -188,4 +188,4 @@ In other languages
 - [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%91%CF%85%CF%84%CE%BF%CE%BA%CF%81%CE%B1%CF%84%CE%BF%CF%81%CE%B9%CE%BA%CF%8C_%CF%85%CF%80%CF%8C%CE%BB%CE%B5%CE%B9%CE%BC%CE%BC%CE%B1_%CF%84%CF%89%CE%BD_%CE%86%CE%B3%CE%BD%CF%89%CF%83%CF%84%CF%89%CE%BD_%CE%A0%CE%B5%CF%81%CE%B9%CE%BF%CF%87%CF%8E%CE%BD)
 
 - Related categories:
-- Members of the Unknown Regions Imperial remnant
+- [[Category - Members of the Unknown Regions Imperial remnant|Members of the Unknown Regions Imperial remnant]]

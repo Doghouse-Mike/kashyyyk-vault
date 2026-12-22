@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of the Coyerti campaign"
+aliases:
+  - "Category:Battles of the Coyerti campaign"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Coyerti_campaign"
+revision: 11647107
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of Coyerti]]"
+  - "[[Category - Battles of the Mid Rim Retreat]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Coyerti campaign
+This category is for battles of the [[Coyerti campaign]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Flame-Proof Suit"
 source: "https://starwars.fandom.com/wiki/Flame-Proof_Suit"
-revision: 15766938
-archived: 2026-12-02
+revision: 15892952
+archived: 2026-12-21
 categories:
   - "[[Category - Apparel for health and survival]]"
   - "[[Category - Legends articles]]"
@@ -21,7 +21,7 @@ tags:
 > | Type | [[Clothing - Legends\|Clothing]][^SWS-1] |
 > | Cost | 200 [[Galactic Credit Standard - Legends\|credits]][^SWS-1] |
 
-A **Flame-Proof Suit** was an article of [[Clothing - Legends|clothing]] readily available in [[The galaxy - Legends|the galaxy]]. The suits were generally found in large [[City - Legends|cities]] and [[Spaceport - Legends|spaceports]] for sale. Flame-Proff Suits general sold for two hundred [[Galactic Credit Standard - Legends|credits]].[^SWS-1]
+A **Flame-Proof Suit** was an article of [[Clothing - Legends|clothing]] readily available in [[The galaxy - Legends|the galaxy]]. The suits were generally found in large [[City - Legends|cities]] and [[Spaceport - Legends|spaceports]] for sale. Flame-Proof Suits general sold for two hundred [[Galactic Credit Standard - Legends|credits]].[^SWS-1]
 
 ## Sources
 

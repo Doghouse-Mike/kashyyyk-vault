@@ -3,8 +3,8 @@ title: "Boss/Legends"
 aliases:
   - "Boss/Legends"
 source: "https://starwars.fandom.com/wiki/Boss/Legends"
-revision: 15826551
-archived: 2026-12-02
+revision: 15894988
+archived: 2026-12-21
 categories:
   - "[[Category - Aliases, nicknames, and pseudonyms]]"
   - "[[Category - Gungan titles]]"
@@ -62,6 +62,7 @@ Rugor Nass held the title Boss during the Invasion of Naboo.
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
 - "[[Peril on Naboo]]" — *[[Secrets of Naboo]]*
 - "[[End Game]]" — [[Star Wars - Episode I The Phantom Menace (novelization)|*Star Wars*: Episode I *The Phantom Menace* novelization, 2012 edition]] (Mentioned only)
+- [[Save the Mantaris!|Save the *Mantaris!*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010620103059/http://www.wizards.com/starwars/article2.asp?x=sw20010215a)) ([original site](http://www.wizards.com/starwars/article2.asp?x=sw20010215a) is defunct) (Mentioned only)
 - *[[Star Wars - Republic Commando|Star Wars: Republic Commando]]*
 - *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]*
 - [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
@@ -76,6 +77,7 @@ Rugor Nass held the title Boss during the Invasion of Naboo.
 - *[[Star Wars Episode I Who's Who - A Pocket Guide to the Characters of The Phantom Menace|Star Wars Episode I Who's Who: A Pocket Guide to the Characters of The Phantom Menace]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - *[[Secrets of Naboo]]*
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Theed Palace Limited]]*
@@ -112,4 +114,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Chefe)
 
 - Related categories:
-- Bosses
+- [[Category - Bosses|Bosses]]

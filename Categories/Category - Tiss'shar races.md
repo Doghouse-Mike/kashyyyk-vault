@@ -1,11 +1,17 @@
 ---
 title: "Category:Tiss'shar races"
+aliases:
+  - "Category:Tiss'shar races"
+source: "https://starwars.fandom.com/wiki/Category:Tiss'shar_races"
+revision: 15685853
+archived: 2026-12-22
+categories:
+  - "[[Category - Sentient subspecies]]"
+  - "[[Category - Tiss'shar culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tiss'shar races
+This category is for the six races of the [[Tiss'shar - Legends|Tiss'shar]] [[Species - Legends|species]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

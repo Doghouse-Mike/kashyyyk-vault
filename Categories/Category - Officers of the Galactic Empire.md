@@ -1,15 +1,28 @@
 ---
 title: "Category:Officers of the Galactic Empire"
+aliases:
+  - "Category:Officers of the Galactic Empire"
+source: "https://starwars.fandom.com/wiki/Category:Officers_of_the_Galactic_Empire"
+revision: 14962010
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Empire military personnel]]"
+  - "[[Category - Imperial officers]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals holding officers' commissions in the [[Galactic Empire - Legends|Galactic Empire's]] armed forces.
 
-# Officers of the Galactic Empire
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A4%E1%83%98%E1%83%AA%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk_subaylar%C4%B1)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9E%D1%84%D1%96%D1%86%D0%B5%D1%80%D0%B8_%D0%93%D0%B0%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D1%97_%D0%86%D0%BC%D0%BF%D0%B5%D1%80%D1%96%D1%97)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (586)
+## Pages in this category (593)
 
 - [[334.556 - G7|334.556/G7]]
 - [[343.245 - H5|343.245/H5]]
@@ -92,6 +105,13 @@ tags:
 - [[Calister]]
 - [[Candace's C.O|Candace's C.O.]]
 - [[Carnok Yeteri]]
+- [[Category - Galactic Empire admirals and generals|Category:Galactic Empire admirals and generals]]
+- [[Category - Imperial Army officers of the Galactic Empire|Category:Imperial Army officers of the Galactic Empire]]
+- [[Category - Imperial Customs officers|Category:Imperial Customs officers]]
+- [[Category - Imperial Navy officers of the Galactic Empire|Category:Imperial Navy officers of the Galactic Empire]]
+- [[Category - Imperial Security Bureau officers|Category:Imperial Security Bureau officers]]
+- [[Category - Members of Imperial High Command|Category:Members of Imperial High Command]]
+- [[Category - Stormtrooper officers of the Galactic Empire|Category:Stormtrooper officers of the Galactic Empire]]
 - [[Caton]]
 - [[Cdera]]
 - [[Cempo Shalk]]

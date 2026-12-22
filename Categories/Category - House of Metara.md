@@ -1,11 +1,16 @@
 ---
 title: "Category:House of Metara"
+aliases:
+  - "Category:House of Metara"
+source: "https://starwars.fandom.com/wiki/Category:House_of_Metara"
+revision: 15629212
+archived: 2026-12-21
+categories:
+  - "[[Category - Great Houses of Alderaan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# House of Metara
+This category is for people and places related to the [[House of Metara]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

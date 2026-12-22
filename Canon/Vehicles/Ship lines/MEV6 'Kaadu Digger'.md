@@ -3,8 +3,8 @@ title: "MEV6 \"Kaadu Digger\""
 aliases:
   - "MEV6 \"Kaadu Digger\""
 source: "https://starwars.fandom.com/wiki/MEV6_\"Kaadu_Digger\""
-revision: 15333935
-archived: 2026-12-02
+revision: 15898699
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Vehicles]]"
@@ -46,3 +46,7 @@ MEV6 "Kaadu Digger" first appeared through a viewscreen in the [[2025]] [virtual
 [^Malastare-DB-3]: [Malastare](https://www.starwars.com/databank/malastare) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910045040/https://www.starwars.com/databank/malastare))
 [^Smuggler-s-Guide-4]: *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*
 [^Meta-5]: [Star Wars: Beyond Victory](https://www.meta.com/experiences/star-wars-beyond-victory/9460903453969753) on [Meta](https://en.wikipedia.org/wiki/Meta_Platforms) ([backup link](https://web.archive.org/web/20250814000239/https://www.meta.com/experiences/star-wars-beyond-victory/9460903453969753))
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/MEV6%E2%80%9C%E3%82%AB%E3%83%89%E3%82%A5%E3%83%BB%E3%83%87%E3%82%A3%E3%82%AC%E3%83%BC%E2%80%9D)

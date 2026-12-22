@@ -1,11 +1,18 @@
 ---
 title: "Category:Members of Yarzion Vell's species"
+aliases:
+  - "Category:Members of Yarzion Vell's species"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_Yarzion_Vell's_species"
+revision: 13867030
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Individuals of unidentified species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of Yarzion Vell's species
+This category is for members of [[Yarzion Vell's species]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

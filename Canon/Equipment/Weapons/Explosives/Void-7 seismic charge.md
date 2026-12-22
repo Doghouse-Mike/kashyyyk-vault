@@ -1,8 +1,8 @@
 ---
 title: "Void-7 seismic charge"
 source: "https://starwars.fandom.com/wiki/Void-7_seismic_charge"
-revision: 15686747
-archived: 2026-12-03
+revision: 15897107
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Explosive charges]]"
@@ -46,6 +46,12 @@ The Void-7 seismic charge first appeared in the [[2002]] *[[Star Wars]]* film, [
 
    *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 15 - The Believer|Chapter 15: The Believer]]"
 - *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 4 - The Gathering Storm|Chapter 4: The Gathering Storm]]" (In flashback(s))
+
+### Non-canon appearances
+
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Bounty on Boba]]" — [[LEGO Star Wars 142|*LEGO Star Wars* 142]]
 
 ## Sources
 

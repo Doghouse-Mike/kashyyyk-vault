@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Insider 237 articles"
+aliases:
+  - "Category:Star Wars Insider 237 articles"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_237_articles"
+revision: 15569794
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider articles by issue]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Insider 237 articles
+This category is for articles from [[Star Wars Insider 237|*Star Wars Insider* 237]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

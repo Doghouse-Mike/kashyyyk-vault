@@ -1,11 +1,17 @@
 ---
 title: "Category:Locations in grid square M-21"
+aliases:
+  - "Category:Locations in grid square M-21"
+source: "https://starwars.fandom.com/wiki/Category:Locations_in_grid_square_M-21"
+revision: 12117140
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by grid square]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations in grid square M-21
+This category is for astronomical locations or objects located in [[Standard Galactic Grid|grid]] square M-21.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

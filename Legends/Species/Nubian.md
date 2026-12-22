@@ -1,8 +1,8 @@
 ---
 title: "Nubian"
 source: "https://starwars.fandom.com/wiki/Nubian"
-revision: 15414911
-archived: 2026-12-02
+revision: 15886872
+archived: 2026-12-21
 categories:
   - "[[Category - Human races]]"
   - "[[Category - Legends articles]]"
@@ -26,6 +26,9 @@ tags:
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[The New Essential Chronology]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

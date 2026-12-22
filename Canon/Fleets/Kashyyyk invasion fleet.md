@@ -1,8 +1,8 @@
 ---
 title: "Kashyyyk invasion fleet"
 source: "https://starwars.fandom.com/wiki/Kashyyyk_invasion_fleet"
-revision: 15532110
-archived: 2026-12-02
+revision: 15895400
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems fleets]]"
@@ -37,3 +37,7 @@ A **fleet** of [[Starship|starships]] was deployed by the [[Confederacy of Indep
 ## Notes and references
 
 [^End-of-the-Clone-Wars-1]: "[[The End of the Clone Wars]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Flota_de_invasi%C3%B3n_de_Kashyyyk)

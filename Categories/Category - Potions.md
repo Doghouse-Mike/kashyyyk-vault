@@ -1,11 +1,17 @@
 ---
 title: "Category:Potions"
+aliases:
+  - "Category:Potions"
+source: "https://starwars.fandom.com/wiki/Category:Potions"
+revision: 6469282
+archived: 2026-12-22
+categories:
+  - "[[Category - Chemicals]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Potions
+This is the category for potions usually employed by the [[Ewok - Legends|Ewok]] [[Shaman - Legends|shamans]] of [[Bright Tree Village - Legends|Bright Tree Village]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

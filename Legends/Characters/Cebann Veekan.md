@@ -5,8 +5,8 @@ aliases:
   - "Cebann"
   - "Veekan"
 source: "https://starwars.fandom.com/wiki/Cebann_Veekan"
-revision: 15872360
-archived: 2026-12-02
+revision: 15899233
+archived: 2026-12-21
 categories:
   - "[[Category - Actors]]"
   - "[[Category - Hamadryas]]"
@@ -81,7 +81,7 @@ The character also appears sporadically and randomly in the non-[[Canon|canon]] 
 - [What's the Story, Round 7](https://web.archive.org/web/20080608205917/https://www.starwars.com/databank/updates/news20060928.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20060928.html) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [What's The Story Round 7" …my entry made it!](https://web.archive.org/web/20080904213717/https://blogs.starwars.com/DJMaul/67) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DJMaul/67) is defunct)
+   [What's The Story Round 7" …my entry made it!](https://web.archive.org/web/20080904213717/https://blogs.starwars.com/djmaul/67) — [[Tommy Mac]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/djmaul/67) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [Hamadryas Backstory](https://web.archive.org/web/20090526010647/https://blogs.starwars.com/swenc/42) — [[Bob Vitas|Bubba1227]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/swenc/42) is defunct)
@@ -104,8 +104,8 @@ The character also appears sporadically and randomly in the non-[[Canon|canon]] 
 [^dba-3]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Ackmena](https://web.archive.org/web/20100203112409/http://starwars.com/databank/character/ackmena/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/ackmena/index.html) is defunct)
 [^dbmr-4]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Rho, Myhr](https://web.archive.org/web/20100209231625/http://starwars.com/databank/character/myhrrho/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/myhrrho/index.html) is defunct)
 [^Starlog-5]: "Star Wars Invades TV". *[[Starlog (magazine)|*Starlog*]]*, #19, 1979-02.
-[^blog-6]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [What's The Story Round 7" …my entry made it!](https://web.archive.org/web/20080904213717/https://blogs.starwars.com/DJMaul/67) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DJMaul/67) is defunct)
-[^bcnd-7]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Myhr Rho - Behind the Scenes](https://web.archive.org/web/20081014181156/https://blogs.starwars.com/Yossarian/1) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/1) is defunct)
+[^blog-6]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [What's The Story Round 7" …my entry made it!](https://web.archive.org/web/20080904213717/https://blogs.starwars.com/djmaul/67) — [[Tommy Mac]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/djmaul/67) is defunct)
+[^bcnd-7]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Myhr Rho - Behind the Scenes](https://web.archive.org/web/20081014181156/https://blogs.starwars.com/yossarian/1) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/1) is defunct)
 
 In other languages
 

@@ -1,11 +1,15 @@
 ---
 title: "Category:Jumpsuits"
+aliases:
+  - "Category:Jumpsuits"
+source: "https://starwars.fandom.com/wiki/Category:Jumpsuits"
+revision: 15629419
+archived: 2026-12-22
+categories:
+  - "[[Category - Apparel by type]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jumpsuits
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

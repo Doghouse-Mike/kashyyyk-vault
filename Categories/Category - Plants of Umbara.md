@@ -1,11 +1,18 @@
 ---
 title: "Category:Plants of Umbara"
+aliases:
+  - "Category:Plants of Umbara"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Umbara"
+revision: 14969493
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Expansion Region]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Umbara
+This category is for [[Plant|plants]] of [[Umbara]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Far Dostany"
 source: "https://starwars.fandom.com/wiki/Far_Dostany"
-revision: 15766536
-archived: 2026-12-02
+revision: 15899770
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square M-7]]"
@@ -47,6 +47,6 @@ Far Dostany was mentioned in [[Jason Fry]]'s short story "[[Hondo Ohnaka's Not-S
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) — Based on corresponding data for the [[Far Dostany system - Legends|Far Dostany system]]
 [^NewTerritories-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) places the [[Far Dostany system - Legends|Far Dostany system]], and thereby Far Dostany, in what *[[The Essential Atlas]]* identifies as the [[New Territories - Legends|New Territories]].
 [^Insider144-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Hondo Ohnaka's Not-So-Big Score]]" — [[Star Wars Insider 144|*Star Wars Insider* 144]]
-[^HondoDate-4]: [[Turk Falso - Legends|Turk Falso]] is still alive during the events of ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Hondo Ohnaka's Not-So-Big Score]]" — [[Star Wars Insider 144|*Star Wars Insider* 144]], therefore the short story is set prior to the events of  *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Gungan General]]". [[The Official Star Wars Fact File Part 90|*The Official Star Wars Fact File Part* 90]] 22 BBY 91-92: To Catch a Count establishes that Falso is [[Death - Legends|killed]] during the events of "The Gungan General," which it dates to [[22 BBY - Legends|22 BBY]].
+[^HondoDate-4]: [[The Official Star Wars Fact File Part 90|*The Official Star Wars Fact File Part* 90]] 22 BBY 91-92: To Catch a Count establishes that [[Turk Falso - Legends|Turk Falso]] is [[Death - Legends|killed]] during the events of  *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Gungan General]]", which it dates to [[22 BBY - Legends|22 BBY]]. Falso is still alive during the events of ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Hondo Ohnaka's Not-So-Big Score]]" — [[Star Wars Insider 144|*Star Wars Insider* 144]], therefore the short story must be set prior to the events of "The Gungan General."
 [^TEA-5]: *[[The Essential Atlas]]*
 [^Insider144Date-6]: [[Star Wars Insider 143|*Star Wars Insider* 143]]

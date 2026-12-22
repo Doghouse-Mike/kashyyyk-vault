@@ -1,11 +1,16 @@
 ---
 title: "Category:Sith helm"
+aliases:
+  - "Category:Sith helm"
+source: "https://starwars.fandom.com/wiki/Category:Sith_helm"
+revision: 13215011
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith armor]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith helm
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

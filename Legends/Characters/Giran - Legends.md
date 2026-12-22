@@ -3,8 +3,8 @@ title: "Giran/Legends"
 aliases:
   - "Giran/Legends"
 source: "https://starwars.fandom.com/wiki/Giran/Legends"
-revision: 15768434
-archived: 2026-12-02
+revision: 15886615
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -45,9 +45,9 @@ tags:
 
 ## Biography
 
-Giran was a [[Kadas'sa'Nikto - Legends|Kadas'sa'Nikto]] [[Homeworld - Legends|native]] to the[^H2H-1] [[Outer Rim Territories - Legends|Outer Rim]] [[Planet - Legends|planet]][^GatORW-4] [[Kintan - Legends|Kintan]][^H2H-1] whose job was assisting[^Galactic-3] [[Hutt - Legends|Hutt]] [[Crime lord - Legends|crime lord]][^Jabba-5] [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure's]] beast handler, [[Malakili - Legends|Malakili]], in [[Jabba's Palace - Legends|his palace]] on the[^Galactic-3] planet[^Complete-Locations-6] [[Tatooine - Legends|Tatooine]].[^Galactic-3] He also served as a guard[^LegacyCollection-7] and helped tend to [[Jabba's rancor - Legends|Jabba's rancor]] with Malakili[^CCG-8] in the chamber below[^LegacyCollection-7] Jabba's throne room.[^ItWoSWT-9] In [[4 ABY - Legends|4 ABY]],[^Date-10] Giran was present in the palace when [[Jedi - Legends|Jedi]] [[Luke Skywalker - Legends|Luke Skywalker]] arrived to [[Rescue of Han Solo - Legends|rescue]] his friends from Jabba and was dropped into the chamber.[^RotJ-11]
+Giran was a [[Kadas'sa'Nikto - Legends|Kadas'sa'Nikto]] [[Homeworld - Legends|native]] to the[^H2H-1] [[Outer Rim Territories - Legends|Outer Rim Territories]] [[Planet - Legends|planet]][^GatORW-4] [[Kintan - Legends|Kintan]][^H2H-1] whose job was assisting[^Galactic-3] [[Hutt - Legends|Hutt]] [[Crime lord - Legends|crime lord]][^Jabba-5] [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure's]] beast handler, [[Malakili - Legends|Malakili]], in [[Jabba's Palace - Legends|his palace]] on [[Tatooine - Legends|Tatooine]],[^Galactic-3] another Outer Rim planet.[^Complete-Locations-6] Giran also served as a guard[^LegacyCollection-7] and helped tend to [[Jabba's rancor - Legends|Jabba's rancor]] with Malakili[^CCG-8] in the chamber below[^LegacyCollection-7] Jabba's throne room.[^ItWoSWT-9] In [[4 ABY - Legends|4 ABY]],[^Date-10] the [[Nikto - Legends|Nikto]] was present in the palace when [[Jedi - Legends|Jedi]] [[Luke Skywalker - Legends|Luke Skywalker]] arrived to [[Rescue of Han Solo - Legends|rescue]] his friends from Jabba and was dropped into the chamber.[^RotJ-11]
 
-![Giran tried his best to comfort Malakili.|300](https://static.wikia.nocookie.net/starwars/images/f/f3/Malakili_weeping.jpg/revision/latest/scale-to-width-down/800)
+![Giran tried his best to comfort Malakili.|350](https://static.wikia.nocookie.net/starwars/images/f/f3/Malakili_weeping.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Giran tried his best to comfort Malakili.
@@ -62,11 +62,11 @@ Giran was loyal to Jabba and hoped to snare a krayt dragon and pit it against Ja
 
 ## Skills and abilities
 
-Giran had slightly-above average speed,[^Galactic-3] running at fifteen [[Kilometer - Legends|kilometers]] [[Kilometer per hour - Legends|per hour]].[^H2H-1] The Nikto also had slightly-above average strength, average intelligence and fighting ability, and below average diplomacy. He was not [[Force-sensitive - Legends|Force-sensitive]].[^Galactic-3]
+Giran had slightly-above average speed,[^Galactic-3] running at a pace of fifteen [[Kilometer - Legends|kilometers]] [[Kilometer per hour - Legends|per hour]].[^H2H-1] The Nikto also had slightly-above average strength, average intelligence and fighting ability, and below average diplomacy. He was not [[Force-sensitive - Legends|Force-sensitive]].[^Galactic-3]
 
 ## Equipment
 
-Giran utilized a [[Vibro-ax - Legends|vibro-ax]].[^LegacyCollection-7] When he was present in the palace[^RotJ-11] in 4 ABY,[^Date-10] Giran wore a brown [[Armor - Legends|chest plate]] over a light-colored [[Clothing - Legends|shirt]], brown wrist bracers, a baggy cream-colored waist sash with pouches, baggy black pants, and brown shoes. He also wore a hood, and his pants were secured at his calves with brown rope.[^LegacyCollection-7]
+Giran utilized a [[Vibro-ax - Legends|vibro-ax]].[^LegacyCollection-7] When he was present in the palace[^RotJ-11] in 4 [['ABY-BBY' dating system - Legends|ABY]],[^Date-10] Giran wore a brown [[Armor - Legends|chest plate]] over a light-colored [[Clothing - Legends|shirt]], brown wrist bracers, a baggy cream-colored waist sash with pouches, baggy black pants, and brown shoes. He also wore a hood, and his pants were secured at his calves with brown rope.[^LegacyCollection-7]
 
 ## Behind the scenes
 

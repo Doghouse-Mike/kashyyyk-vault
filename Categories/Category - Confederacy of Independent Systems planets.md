@@ -1,11 +1,25 @@
 ---
 title: "Category:Confederacy of Independent Systems planets"
+aliases:
+  - "Category:Confederacy of Independent Systems planets"
+source: "https://starwars.fandom.com/wiki/Category:Confederacy_of_Independent_Systems_planets"
+revision: 14759826
+archived: 2026-12-21
+categories:
+  - "[[Category - Confederacy of Independent Systems astronomical objects]]"
+  - "[[Category - Planets by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] affiliated with the [[Confederacy of Independent Systems]].
 
-# Confederacy of Independent Systems planets
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_aliados_con_la_Confederaci%C3%B3n_de_Sistemas_Independientes)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A3%E1%83%99%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A4%E1%83%94%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ba%C4%9F%C4%B1ms%C4%B1z_Sistemler_Konfederasyonu_gezegenleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9F%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B8_%D0%9A%D0%BE%D0%BD%D1%84%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D1%96%D1%97_%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B8%D1%85_%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Corporate Alliance planets"
+aliases:
+  - "Category:Corporate Alliance planets"
+source: "https://starwars.fandom.com/wiki/Category:Corporate_Alliance_planets"
+revision: 11303735
+archived: 2026-12-21
+categories:
+  - "[[Category - Corporate Alliance locations]]"
+  - "[[Category - Planets by affiliation]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corporate Alliance planets
+This category is for [[Planet|planets]] affiliated with or controlled by the [[Corporate Alliance]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

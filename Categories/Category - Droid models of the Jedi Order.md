@@ -1,15 +1,22 @@
 ---
 title: "Category:Droid models of the Jedi Order"
+aliases:
+  - "Category:Droid models of the Jedi Order"
+source: "https://starwars.fandom.com/wiki/Category:Droid_models_of_the_Jedi_Order"
+revision: 14385955
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid models by affiliation]]"
+  - "[[Category - Jedi culture]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid models of the Jedi Order
+Droid models used in an official capacity by the [[Jedi Order]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (36)
+## Pages in this category (37)
 
 - [[ANT-621 droid]]
 - [[Aquatic battle droid]]
@@ -45,5 +52,6 @@ tags:
 - [[Sparring droid]]
 - [[T-12 service droid]]
 - [[T7-series astromech droid]]
+- [[Temple caretaker droid]]
 - [[Tythonian War Droid]]
 - [[Unidentified remote]]

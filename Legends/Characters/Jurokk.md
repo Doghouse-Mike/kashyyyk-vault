@@ -3,8 +3,8 @@ title: "Jurokk"
 aliases:
   - "Gatemaster Jurokk"
 source: "https://starwars.fandom.com/wiki/Jurokk"
-revision: 15814501
-archived: 2026-12-02
+revision: 15895654
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -97,6 +97,7 @@ Jurokk first appeared as a minor character in author [[Matthew Stover|Matthew St
 
 ## Sources
 
+- [*Sith* Snapshots: Briefing Dismissed](https://web.archive.org/web/20080419071600/https://www.starwars.com/episode-iii/explore/sithsnap/2005/09/sithsnap20050930.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/09/sithsnap20050930.html) is defunct) ([[Retroactive continuity|Retcon]])
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* ([[Retroactive continuity|Retcon]])
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*

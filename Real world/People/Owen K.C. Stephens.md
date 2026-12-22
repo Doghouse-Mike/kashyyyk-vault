@@ -6,8 +6,8 @@ aliases:
   - "Owen KC Stevens"
   - "Owen Stephens"
 source: "https://starwars.fandom.com/wiki/Owen_K.C._Stephens"
-revision: 15597222
-archived: 2026-12-02
+revision: 15901330
+archived: 2026-12-21
 categories:
   - "[[Category - Role-playing game authors]]"
 kind: "People"
@@ -46,7 +46,7 @@ tags:
 
 #### Articles
 
-- *[[The Smugglers of Naboo|Smugglers of Naboo Fast-Play Game]]* - September 2000
+- *[[The Smugglers of Naboo]]* - September 2000
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[A Legacy of Starships]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]] - November 2000

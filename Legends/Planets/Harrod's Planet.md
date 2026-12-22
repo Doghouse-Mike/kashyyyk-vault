@@ -3,8 +3,8 @@ title: "Harrod's Planet"
 aliases:
   - "Harrod's planet"
 source: "https://starwars.fandom.com/wiki/Harrod's_Planet"
-revision: 15631081
-archived: 2026-12-02
+revision: 15899211
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire planets]]"
   - "[[Category - Imperial Remnant planets]]"
@@ -115,7 +115,7 @@ A [[Standard decade - Legends|decade]] later, between [[12 ABY - Legends|12 ABY]
 - [[The Rebel Alliance Sourcebook (Second Edition)|*The Rebel Alliance Sourcebook*, Second Edition]]
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jSarek/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jSarek/2) is defunct)
+   [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jsarek/2) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/2) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

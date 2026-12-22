@@ -1,11 +1,18 @@
 ---
 title: "Category:Plants of Garqi"
+aliases:
+  - "Category:Plants of Garqi"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Garqi"
+revision: 14955017
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Outer Rim Territories]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Garqi
+This category is for [[Plant|plants]] of [[Garqi]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

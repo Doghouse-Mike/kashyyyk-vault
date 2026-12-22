@@ -1,11 +1,17 @@
 ---
 title: "Category:Studio Daisy employees"
+aliases:
+  - "Category:Studio Daisy employees"
+source: "https://starwars.fandom.com/wiki/Category:Studio_Daisy_employees"
+revision: 13665104
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars - Visions production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Studio Daisy employees
+[[Studio Daisy]] employees.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

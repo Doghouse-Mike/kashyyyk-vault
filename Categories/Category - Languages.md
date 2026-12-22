@@ -1,15 +1,31 @@
 ---
 title: "Category:Languages"
+aliases:
+  - "Category:Languages"
+source: "https://starwars.fandom.com/wiki/Category:Languages"
+revision: 13612181
+archived: 2026-12-22
+categories:
+  - "[[Category - Society and culture]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for languages used throughout [[The galaxy - Legends|the galaxy]].
 
-# Languages
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Sprachen)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Idiomas)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Langages)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E8%A8%80%E8%AA%9E)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:J%C4%99zyki_i_alfabety)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Lisanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (727)
+## Pages in this category (734)
 
 - [[Aargauese]]
 - [[Abednedish]]
@@ -90,6 +106,13 @@ tags:
 - [[Cantonican]]
 - [[Caridan (language)]]
 - [[Carosite language]]
+- [[Category - Dialects of Galactic Basic|Category:Dialects of Galactic Basic]]
+- [[Category - Droid languages|Category:Droid languages]]
+- [[Category - Olys Corellisi dialects|Category:Olys Corellisi dialects]]
+- [[Category - Quesoth languages|Category:Quesoth languages]]
+- [[Category - Sign languages|Category:Sign languages]]
+- [[Category - Trade languages|Category:Trade languages]]
+- [[Category - Wookiee languages|Category:Wookiee languages]]
 - [[Catharese]]
 - [[Cerean (language)]]
 - [[Chadra-Fan (language)]]

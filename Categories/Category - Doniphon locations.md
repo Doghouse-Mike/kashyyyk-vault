@@ -1,11 +1,18 @@
 ---
 title: "Category:Doniphon locations"
+aliases:
+  - "Category:Doniphon locations"
+source: "https://starwars.fandom.com/wiki/Category:Doniphon_locations"
+revision: 14927772
+archived: 2026-12-21
+categories:
+  - "[[Category - Kwymar sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Doniphon locations
+This category is for [[Doniphon]] locations.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

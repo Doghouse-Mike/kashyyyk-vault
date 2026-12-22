@@ -1,11 +1,20 @@
 ---
 title: "Category:Aggressor assault fighters"
+aliases:
+  - "Category:Aggressor assault fighters"
+source: "https://starwars.fandom.com/wiki/Category:Aggressor_assault_fighters"
+revision: 15653654
+archived: 2026-12-21
+categories:
+  - "[[Category - Assault ships]]"
+  - "[[Category - Starfighters]]"
+  - "[[Category - Trilon, Inc. products]]"
+kind: "Starships"
+ship_class: "Starfighters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Aggressor assault fighters
+This category is for [[Aggressor assault fighter - Legends|Aggressor assault fighters]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

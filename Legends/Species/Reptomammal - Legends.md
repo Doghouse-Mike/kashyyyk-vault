@@ -4,8 +4,8 @@ aliases:
   - "Reptomammal/Legends"
   - "Reptomammals"
 source: "https://starwars.fandom.com/wiki/Reptomammal/Legends"
-revision: 14419618
-archived: 2026-12-03
+revision: 15899564
+archived: 2026-12-21
 categories:
   - "[[Category - Biological classifications]]"
   - "[[Category - Legends articles]]"
@@ -42,6 +42,7 @@ Clawdites had singular pregnancies and gave birth to live offspring. Rancors had
 
 ## Sources
 
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]* (First mentioned)
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
 - *[[The New Essential Guide to Alien Species]]*
@@ -62,4 +63,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Reptomam%C3%ADfero)
 
 - Related categories:
-- Reptomammals
+- [[Category - Reptomammals|Reptomammals]]

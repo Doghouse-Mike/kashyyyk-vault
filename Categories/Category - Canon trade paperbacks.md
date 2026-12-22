@@ -1,16 +1,42 @@
 ---
 title: "Category:Canon trade paperbacks"
+aliases:
+  - "Category:Canon trade paperbacks"
+source: "https://starwars.fandom.com/wiki/Category:Canon_trade_paperbacks"
+revision: 14213567
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon comic media]]"
+  - "[[Category - Trade paperbacks]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Canon trade paperbacks
+Trade paperbacks for canon comic series and miniseries.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (90)
+## Pages in this category (109)
 
+- [[Category - Canon manga volumes|Category:Canon manga volumes]]
+- [[Category - Color Your Own Star Wars|Category:Color Your Own Star Wars]]
+- [[Category - Star Wars (2015) trade paperbacks|Category:Star Wars (2015) trade paperbacks]]
+- [[Category - Star Wars (2020) trade paperbacks|Category:Star Wars (2020) trade paperbacks]]
+- [[Category - Star Wars (2025) trade paperbacks|Category:Star Wars (2025) trade paperbacks]]
+- [[Category - Star Wars Adventures (2017) trade paperbacks|Category:Star Wars Adventures (2017) trade paperbacks]]
+- [[Category - Star Wars Rebels trade paperbacks|Category:Star Wars Rebels trade paperbacks]]
+- [[Category - Star Wars - Bounty Hunters trade paperbacks|Category:Star Wars: Bounty Hunters trade paperbacks]]
+- [[Category - Star Wars - Darth Vader (2015) trade paperbacks|Category:Star Wars: Darth Vader (2015) trade paperbacks]]
+- [[Category - Star Wars - Darth Vader (2017) trade paperbacks|Category:Star Wars: Darth Vader (2017) trade paperbacks]]
+- [[Category - Star Wars - Darth Vader (2020) trade paperbacks|Category:Star Wars: Darth Vader (2020) trade paperbacks]]
+- [[Category - Star Wars - Doctor Aphra (2016) trade paperbacks|Category:Star Wars: Doctor Aphra (2016) trade paperbacks]]
+- [[Category - Star Wars - Doctor Aphra (2020) trade paperbacks|Category:Star Wars: Doctor Aphra (2020) trade paperbacks]]
+- [[Category - Star Wars - Doctor Aphra – Chaos Agent trade paperbacks|Category:Star Wars: Doctor Aphra – Chaos Agent trade paperbacks]]
+- [[Category - Star Wars - Jedi Knights trade paperbacks|Category:Star Wars: Jedi Knights trade paperbacks]]
+- [[Category - Star Wars - Kanan trade paperbacks|Category:Star Wars: Kanan trade paperbacks]]
+- [[Category - Star Wars - Legacy of Vader trade paperbacks|Category:Star Wars: Legacy of Vader trade paperbacks]]
+- [[Category - Star Wars - Poe Dameron trade paperbacks|Category:Star Wars: Poe Dameron trade paperbacks]]
+- [[Category - Star Wars - The High Republic trade paperbacks|Category:Star Wars: The High Republic trade paperbacks]]
 - [[Solo - A Star Wars Story Adaptation (trade paperback)|Solo: A Star Wars Story Adaptation (trade paperback)]]
 - [[Star Wars Adventures Omnibus, Volume 1]]
 - [[Star Wars Adventures - Destroyer Down (trade paperback)|Star Wars Adventures: Destroyer Down (trade paperback)]]

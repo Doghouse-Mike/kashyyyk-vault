@@ -1,11 +1,16 @@
 ---
 title: "Category:Ground-based ion cannons"
+aliases:
+  - "Category:Ground-based ion cannons"
+source: "https://starwars.fandom.com/wiki/Category:Ground-based_ion_cannons"
+revision: 4706100
+archived: 2026-12-21
+categories:
+  - "[[Category - Ground emplacements]]"
+  - "[[Category - Ion cannons]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ground-based ion cannons
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

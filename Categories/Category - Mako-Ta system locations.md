@@ -1,11 +1,17 @@
 ---
 title: "Category:Mako-Ta system locations"
+aliases:
+  - "Category:Mako-Ta system locations"
+source: "https://starwars.fandom.com/wiki/Category:Mako-Ta_system_locations"
+revision: 15123243
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Noonian sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mako-Ta system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Karflo Corporation products"
+aliases:
+  - "Category:Karflo Corporation products"
+source: "https://starwars.fandom.com/wiki/Category:Karflo_Corporation_products"
+revision: 8684924
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Karflo Corporation products
+This category is for products from [[Karflo Corporation - Legends|Karflo Corporation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

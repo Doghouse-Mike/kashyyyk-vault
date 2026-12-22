@@ -7,8 +7,8 @@ aliases:
   - "Rylothean wagon beast"
   - "Seagoing mammal"
 source: "https://starwars.fandom.com/wiki/Mammal/Legends"
-revision: 15777803
-archived: 2026-12-02
+revision: 15899559
+archived: 2026-12-21
 categories:
   - "[[Category - Biological classifications]]"
   - "[[Category - Legends articles]]"
@@ -36,6 +36,7 @@ A **Mammal** was any of a class of [[Endothermy|warm-blooded]] [[Vertebrate|vert
 
 ## Sources
 
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - *[[The Essential Guide to Planets and Moons]]*
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
@@ -56,4 +57,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Mam%C3%ADfero/Leyendas)
 
 - Related categories:
-- Mammals
+- [[Category - Mammals|Mammals]]

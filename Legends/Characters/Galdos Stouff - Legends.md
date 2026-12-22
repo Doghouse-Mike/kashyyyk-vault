@@ -5,8 +5,8 @@ aliases:
   - "Galdos"
   - "Stouff"
 source: "https://starwars.fandom.com/wiki/Galdos_Stouff/Legends"
-revision: 15767745
-archived: 2026-12-02
+revision: 15890113
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -59,6 +59,7 @@ Galdos Stouff was first mentioned in *[[Inside the Worlds of Star Wars - Attack 
 
    [Jedi Casualties: Battle of Geonosis](https://web.archive.org/web/20100227232547/https://blogs.starwars.com/holocron/10) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/10) is defunct)
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Bulq, Sora](https://web.archive.org/web/20100821155200/http://starwars.com/databank/character/sorabulq/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/sorabulq/index.html) is defunct)

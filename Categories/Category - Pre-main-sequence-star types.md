@@ -1,11 +1,16 @@
 ---
 title: "Category:Pre-main-sequence-star types"
+aliases:
+  - "Category:Pre-main-sequence-star types"
+source: "https://starwars.fandom.com/wiki/Category:Pre-main-sequence-star_types"
+revision: 14750683
+archived: 2026-12-22
+categories:
+  - "[[Category - Star types]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pre-main-sequence-star types
+This category is for the different types of pre-main-sequence [[Star|stars]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

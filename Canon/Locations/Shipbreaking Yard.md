@@ -1,8 +1,8 @@
 ---
 title: "Shipbreaking Yard"
 source: "https://starwars.fandom.com/wiki/Shipbreaking_Yard"
-revision: 15718432
-archived: 2026-12-03
+revision: 15905362
+archived: 2026-12-21
 categories:
   - "[[Category - Bracca locations]]"
   - "[[Category - Canon articles]]"
@@ -15,7 +15,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|location] Shipbreaking Yard
-> ![Bracca terrain|250](https://static.wikia.nocookie.net/starwars/images/3/3d/Bracca_terrain.png/revision/latest/scale-to-width-down/800)
+> ![ShipbreakingYard-ALT|250](https://static.wikia.nocookie.net/starwars/images/1/1f/ShipbreakingYard-ALT.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -32,7 +32,7 @@ The **Shipbreaking Yard** was an area of rocky plains on the [[Planet|planet]] [
 
 ## Sources
 
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[A Lawless Time]]* Card: [Shipbreaking Yard](https://starwarsunlimited.com/cards?cid=2034527101)  ([backup link](https://megalodon.jp/2026-0926-1609-08/https://starwarsunlimited.com:443/cards?cid=2034527101))
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[A Lawless Time]]* Card: [Shipbreaking Yard](https://starwarsunlimited.com/cards?cid=2034527101)  (content now obsolete; [backup link](https://megalodon.jp/2026-0926-1609-08/https://starwarsunlimited.com:443/cards?cid=2034527101))
 - [Bracca](https://www.starwars.com/databank/bracca) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210614131934/https://www.starwars.com/databank/bracca)) (First pictured)
 
 ## Notes and references

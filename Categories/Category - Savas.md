@@ -1,11 +1,22 @@
 ---
 title: "Category:Savas"
+aliases:
+  - "Category:Savas"
+source: "https://starwars.fandom.com/wiki/Category:Savas"
+revision: 12277514
+archived: 2026-12-22
+categories:
+  - "[[Category - Educators]]"
+  - "[[Category - Scholars]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals who held the title [[Sava|sava]].
 
-# Savas
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Savalar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

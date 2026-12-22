@@ -1,11 +1,17 @@
 ---
 title: "Category:Droids of GL-916's model"
+aliases:
+  - "Category:Droids of GL-916's model"
+source: "https://starwars.fandom.com/wiki/Category:Droids_of_GL-916's_model"
+revision: 14126022
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - Shopkeeper and vendor droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droids of GL-916's model
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

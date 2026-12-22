@@ -1,8 +1,8 @@
 ---
 title: "Bothan Debris, Incorporated"
 source: "https://starwars.fandom.com/wiki/Bothan_Debris,_Incorporated"
-revision: 14972532
-archived: 2026-12-02
+revision: 15901316
+archived: 2026-12-21
 categories:
   - "[[Category - Bothan organizations]]"
   - "[[Category - Legends articles]]"
@@ -16,7 +16,6 @@ The **Bothan Debris, Incorporated** was a [[Bothan - Legends|Bothan]] salvage op
 
 ## Appearances
 
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - [[High Alert!]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20091016073909/http://www.wizards.com/default.asp?x=starwars/article/sw20030123highalert)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030123highalert) is defunct)
 - [[Mission to Myrkr (web enhancement)|Mission to Myrkr]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20091016062404/http://www.wizards.com/default.asp?x=starwars/article/sw20020207myrkr)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20020207myrkr) is defunct)
 

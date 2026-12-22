@@ -1,11 +1,17 @@
 ---
 title: "Category:Sareeta"
+aliases:
+  - "Category:Sareeta"
+source: "https://starwars.fandom.com/wiki/Category:Sareeta"
+revision: 7695325
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sareeta
+This category is for [[Sareeta]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

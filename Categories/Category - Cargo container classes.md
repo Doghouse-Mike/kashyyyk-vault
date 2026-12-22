@@ -1,11 +1,17 @@
 ---
 title: "Category:Cargo container classes"
+aliases:
+  - "Category:Cargo container classes"
+source: "https://starwars.fandom.com/wiki/Category:Cargo_container_classes"
+revision: 14092166
+archived: 2026-12-21
+categories:
+  - "[[Category - Transportation technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cargo container classes
+This category is for all kinds of [[Cargo container - Legends|cargo containers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

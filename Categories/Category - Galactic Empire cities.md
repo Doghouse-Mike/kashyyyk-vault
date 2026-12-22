@@ -1,15 +1,26 @@
 ---
 title: "Category:Galactic Empire cities"
+aliases:
+  - "Category:Galactic Empire cities"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Empire_cities"
+revision: 15647647
+archived: 2026-12-21
+categories:
+  - "[[Category - Cities by affiliation]]"
+  - "[[Category - Galactic Empire locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[City|cities]] that were affiliated with the [[Galactic Empire]] and its [[Imperial holdouts|remnants]].
 
-# Galactic Empire cities
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A5%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (179)
+## Pages in this category (180)
 
 - [[Abandoned Village]]
 - [[Abridon capital city]]
@@ -30,6 +41,7 @@ tags:
 - [[Calius saj Leeloo]]
 - [[Capital City]]
 - [[Capital City (Stenos)]]
+- [[Category - DS-1 Orbital Battle Station sprawls|Category:DS-1 Orbital Battle Station sprawls]]
 - [[Cawa City]]
 - [[Celanon City]]
 - [[Central City (Lothal)]]

@@ -1,15 +1,27 @@
 ---
 title: "Category:Personnel of the Galactic Empire"
+aliases:
+  - "Category:Personnel of the Galactic Empire"
+source: "https://starwars.fandom.com/wiki/Category:Personnel_of_the_Galactic_Empire"
+revision: 15335999
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperials]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals serving the [[Galactic Empire]].
 
-# Personnel of the Galactic Empire
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Personal_del_Imperio_Gal%C3%A1ctico)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Membres_de_l%27Empire_Galactique)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk_personeli)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (340)
+## Pages in this category (359)
 
 - [[Adea Rite]]
 - [[Aga (Imperial)]]
@@ -38,6 +50,25 @@ tags:
 - [[Cammel Atarul]]
 - [[Carl Ashon]]
 - [[Cartariun]]
+- [[Category - 4040s members|Category:4040s members]]
+- [[Category - Accresker Penal Legion members|Category:Accresker Penal Legion members]]
+- [[Category - Agents of the Galactic Empire|Category:Agents of the Galactic Empire]]
+- [[Category - Archaeologists of the Galactic Empire|Category:Archaeologists of the Galactic Empire]]
+- [[Category - Bureaucrats of the Galactic Empire|Category:Bureaucrats of the Galactic Empire]]
+- [[Category - Commission for the Preservation of the New Order personnel|Category:Commission for the Preservation of the New Order personnel]]
+- [[Category - Droids of the Galactic Empire|Category:Droids of the Galactic Empire]]
+- [[Category - Emperor's Hands|Category:Emperor's Hands]]
+- [[Category - Galactic Empire military personnel|Category:Galactic Empire military personnel]]
+- [[Category - Galactic Empire science and engineering personnel|Category:Galactic Empire science and engineering personnel]]
+- [[Category - Imperial Bureau of Standards employees|Category:Imperial Bureau of Standards employees]]
+- [[Category - Imperial Corrections Service personnel|Category:Imperial Corrections Service personnel]]
+- [[Category - Imperial defectors|Category:Imperial defectors]]
+- [[Category - Imperial Office of Criminal Investigations officers|Category:Imperial Office of Criminal Investigations officers]]
+- [[Category - Individuals enslaved by the Galactic Empire|Category:Individuals enslaved by the Galactic Empire]]
+- [[Category - M.A.R. Corps members|Category:M.A.R. Corps members]]
+- [[Category - Members of the Inspectorate|Category:Members of the Inspectorate]]
+- [[Category - Narkina 5 Imperial Prison Complex personnel|Category:Narkina 5 Imperial Prison Complex personnel]]
+- [[Category - Shadow Council members|Category:Shadow Council members]]
 - [[Cavic]]
 - [[Chall Bekan - Legends|Chall Bekan/Legends]]
 - [[Chassellon Stevis' mother]]

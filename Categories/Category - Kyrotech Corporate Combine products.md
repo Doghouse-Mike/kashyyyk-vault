@@ -1,11 +1,16 @@
 ---
 title: "Category:Kyrotech Corporate Combine products"
+aliases:
+  - "Category:Kyrotech Corporate Combine products"
+source: "https://starwars.fandom.com/wiki/Category:Kyrotech_Corporate_Combine_products"
+revision: 4836439
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kyrotech Corporate Combine products
+This category is for products from [[Kyrotech Corporate Combine]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

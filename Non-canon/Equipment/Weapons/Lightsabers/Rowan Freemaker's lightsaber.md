@@ -3,8 +3,8 @@ title: "Rowan Freemaker's lightsaber"
 aliases:
   - "Rowan's lightsaber"
 source: "https://starwars.fandom.com/wiki/Rowan_Freemaker's_lightsaber"
-revision: 15810756
-archived: 2026-12-03
+revision: 15900827
+archived: 2026-12-21
 categories:
   - "[[Category - Blue lightsabers]]"
   - "[[Category - LEGO content]]"
@@ -70,7 +70,7 @@ During a [[Mission to Hoth (Kyber Saber)|mission]] to the icy planet of [[Hoth]]
 
 While hiding with the [[B1-series battle droid]] [[R0-GR - LEGO|Roger]] and the seventh Kyber Saber crystal on an uncharted world, Rowan used his blue lightsaber in a training session against training droids. Rowan also used Roger's memories of the [[Clone Wars]] to learn the combat moves of several [[Jedi]] including [[Obi-Wan Kenobi]], [[Anakin Skywalker]], and [[Mace Windu]]. Rowan later wielded his blue lightsaber in combat against Naare during a [[Duel on the Wheel|duel]] at the Freemaker Garage. Despite his improved lightsaber skills, he was unable to stop Naare from stealing Roger's head, which contained the location of the seventh Kyber Saber crystal.[^DOD-12]
 
-Rowan Freemaker later used his lightsaber to knock out a [[Probe droid|probe droid]] which was attacking Zander during their [[Skirmish on Coruscant (Kyber Saber)|mission]] on [[Coruscant]] to steal the Kyber Saber from Naare. After stealing the ancient weapon, Zander used Rowan's lightsaber to mislead pursuing [[TIE - ln space superiority starfighter|TIE fighters]] into believing that he had the Kyber Saber. Zander led the Imperials on a chase through the skylanes of Coruscant. Meanwhile, Rowan and Kordi escaped with the real Kyber Saber aboard the *StarScavenger* into hyperspace.[^ROTKS-4]
+Rowan Freemaker later used his lightsaber to knock out a [[Probe droid|probe droid]] which was attacking Zander during their [[Clash on Coruscant - LEGO|mission]] on [[Coruscant]] to steal the Kyber Saber from Naare. After stealing the ancient weapon, Zander used Rowan's lightsaber to mislead pursuing [[TIE - ln space superiority starfighter|TIE fighters]] into believing that he had the Kyber Saber. Zander led the Imperials on a chase through the skylanes of Coruscant. Meanwhile, Rowan and Kordi escaped with the real Kyber Saber aboard the *StarScavenger* into hyperspace.[^ROTKS-4]
 
 #### Joining the Rebellion
 

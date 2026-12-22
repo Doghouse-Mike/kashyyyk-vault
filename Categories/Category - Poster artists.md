@@ -1,11 +1,17 @@
 ---
 title: "Category:Poster artists"
+aliases:
+  - "Category:Poster artists"
+source: "https://starwars.fandom.com/wiki/Category:Poster_artists"
+revision: 14083151
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Poster artists
+Artists who provided [[Category - Posters|poster art]] for *[[Star Wars]]* theatrical releases.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

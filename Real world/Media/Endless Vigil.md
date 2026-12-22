@@ -1,8 +1,8 @@
 ---
 title: "Endless Vigil"
 source: "https://starwars.fandom.com/wiki/Endless_Vigil"
-revision: 15547932
-archived: 2026-12-02
+revision: 15896842
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Canon media]]"
@@ -85,12 +85,12 @@ Characters
 
 Canon characters
 
-| - [[Boyse]] (First mentioned) - [[Ezra Bridger]] (Picture only) - [[Calioc]] (First mentioned) - [[Morrit Ch'gally]] (First mentioned) - [[Chi Cho]] (Indirect mention only) - [[Kyja Cho]] (First mentioned) - [[Riyo Chuchi]] - [[Far-ji]] (First mentioned) - Tal Feint (First mentioned) - [[Dooarix Gyll]] (First mentioned) - [[Kanan Jarrus]] (Picture only) - [[Obi-Wan Kenobi]] - Lisali Mitillan (First mentioned) - MI-726 (First mentioned) - [[Ric Olié]] - [[Malor Phiatt]] (First mentioned) - [[Darth Plagueis]] - [[Darth Sidious]] - [[Kilmera Skale]] (First mentioned) - Korlen Skimmer (First mentioned) - [[Luke Skywalker]] (Picture only) - [[Han Solo]] - [[Jaxsinne Tamm]] (First mentioned) - [[Jabba Desilijic Tiure]] - Torga (First mentioned) - [[Anakin Skywalker\|Darth Vader]] - Kar Welmik (First mentioned) - [[Gustab Wenbus]] (First mentioned) - [[Sabine Wren]] (Picture only) - [[Zeto]] (First mentioned) |
+| - [[Boyse]] (First mentioned) - [[Ezra Bridger]] (Picture only) - [[Calioc]] (First mentioned) - [[Morrit Ch'gally]] (First mentioned) - [[Chi Cho]] (Indirect mention only) - [[Kyja Cho]] (First mentioned) - [[Riyo Chuchi]] - [[Far-ji]] (First mentioned) - [[Tal Feint (2)\|Tal Feint]] (First mentioned) - [[Dooarix Gyll]] (First mentioned) - [[Kanan Jarrus]] (Picture only) - [[Obi-Wan Kenobi]] - [[Lisali Mitillan - Legends\|Lisali Mitillan]] (First mentioned) - MI-726 (First mentioned) - [[Ric Olié]] - [[Malor Phiatt]] (First mentioned) - [[Darth Plagueis]] - [[Darth Sidious]] - [[Kilmera Skale]] (First mentioned) - Korlen Skimmer (First mentioned) - [[Luke Skywalker]] (Picture only) - [[Han Solo]] - [[Jaxsinne Tamm]] (First mentioned) - [[Jabba Desilijic Tiure]] - Torga (First mentioned) - [[Anakin Skywalker\|Darth Vader]] - Kar Welmik (First mentioned) - [[Gustab Wenbus]] (First mentioned) - [[Sabine Wren]] (Picture only) - [[Zeto]] (First mentioned) |
 | --- |
 
 Legends characters
 
-| - [[Boyse - Legends\|Boyse]] (First mentioned) - [[Calioc - Legends\|Calioc]] (First mentioned) - [[Morrit Ch'gally - Legends\|Morrit Ch'gally]] - [[Kyja Cho - Legends\|Kyja Cho]] (First mentioned) - [[Riyo Chuchi - Legends\|Riyo Chuchi]] - [[Far-ji - Legends\|Far-ji]] (First mentioned) - [[Tal Feint]] (First mentioned) - [[Dooarix Gyll - Legends\|Dooarix Gyll]] (First mentioned) - [[Jabba Desilijic Tiure - Legends\|Jabba]] - [[Obi-Wan Kenobi - Legends\|Ben Kenobi]] - [[Lisali Mitillan]] (First mentioned) - [[MI-726]] - [[Ric Olié - Legends\|Ric Olié]] - [[Palpatine - Legends\|Palpatine]] - [[Malor Phiatt - Legends\|Malor Phiatt]] (First mentioned) - [[Kilmera Skale - Legends\|Kilmera Skale]] (First mentioned) - [[Korlen Skimmer]] (First mentioned) - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Han Solo - Legends\|Han Solo]] - [[Jaxsinne Tamm - Legends\|Jaxsinne Tamm]] (First mentioned) - [[Torga]] - [[Anakin Skywalker - Legends\|Darth Vader]] - Kar Welmik (First mentioned) - [[Gustab Wenbus - Legends\|Gustab Wenbus]] - [[Zeto - Legends\|Zeto]] (First mentioned) |
+| - [[Boyse - Legends\|Boyse]] (First mentioned) - [[Calioc - Legends\|Calioc]] (First mentioned) - [[Morrit Ch'gally - Legends\|Morrit Ch'gally]] - [[Kyja Cho - Legends\|Kyja Cho]] (First mentioned) - [[Riyo Chuchi - Legends\|Riyo Chuchi]] - [[Far-ji - Legends\|Far-ji]] (First mentioned) - [[Tal Feint - Legends\|Tal Feint]] (First mentioned) - [[Dooarix Gyll - Legends\|Dooarix Gyll]] (First mentioned) - [[Jabba Desilijic Tiure - Legends\|Jabba]] - [[Obi-Wan Kenobi - Legends\|Ben Kenobi]] - [[Lisali Mitillan - Legends\|Lisali Mitillan]] (First mentioned) - [[MI-726]] - [[Ric Olié - Legends\|Ric Olié]] - [[Palpatine - Legends\|Palpatine]] - [[Malor Phiatt - Legends\|Malor Phiatt]] (First mentioned) - [[Kilmera Skale - Legends\|Kilmera Skale]] (First mentioned) - [[Korlen Skimmer]] (First mentioned) - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Han Solo - Legends\|Han Solo]] - [[Jaxsinne Tamm - Legends\|Jaxsinne Tamm]] (First mentioned) - [[Torga]] - [[Anakin Skywalker - Legends\|Darth Vader]] - Kar Welmik (First mentioned) - [[Gustab Wenbus - Legends\|Gustab Wenbus]] - [[Zeto - Legends\|Zeto]] (First mentioned) |
 | --- |
 
 Droid models
@@ -102,7 +102,7 @@ Canon droids
 
 Legends droids
 
-| - [[DUM-series pit droid - Legends\|DUM-series pit droid]] - [[GU-series Guardian police droid - Legends\|GU-series Guardian police droid]] (First identified as GU-series "Guardian" police droid) - [[MI-series security droid]] - [[Microdroid - Legends\|Microdroid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid]]     - [[TC-SC infiltration droid]] |
+| - [[DUM-series pit droid - Legends\|DUM-series pit droid]] - [[GU-series Guardian police droid - Legends\|GU-series Guardian police droid]] (First identified as GU-series "Guardian" police droid) - [[MI-series security droid]] - [[Microdroid - Legends\|Microdroid]] - [[Spy droid - Legends\|Spy droid]]   - [[Espionage droid - Legends\|Espionage droid]]     - [[TC-SC infiltration droid]] |
 | --- |
 
 Events

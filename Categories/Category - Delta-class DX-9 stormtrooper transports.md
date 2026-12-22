@@ -1,15 +1,25 @@
 ---
 title: "Category:Delta-class DX-9 stormtrooper transports"
+aliases:
+  - "Category:Delta-class DX-9 stormtrooper transports"
+source: "https://starwars.fandom.com/wiki/Category:Delta-class_DX-9_stormtrooper_transports"
+revision: 15651027
+archived: 2026-12-21
+categories:
+  - "[[Category - Telgorn Corporation products]]"
+  - "[[Category - Troop transport starships]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Delta-class DX-9 stormtrooper transports
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Delta-s%C4%B1n%C4%B1f%C4%B1_DX-9_stormtrooper_nakliyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (72)
+## Pages in this category (77)
 
 - [[Axet]]
 - [[Badger (transport group)]]
@@ -17,6 +27,11 @@ tags:
 - [[Blue (Delta-class DX-9 stormtrooper transport)]]
 - [[Bolt (transport)]]
 - [[Bultz]]
+- [[Category - Dayta group ships|Category:Dayta group ships]]
+- [[Category - Epsilon group|Category:Epsilon group]]
+- [[Category - Ginger group|Category:Ginger group]]
+- [[Category - Omega group|Category:Omega group]]
+- [[Category - Sigma group ships|Category:Sigma group ships]]
 - [[CoSof]]
 - [[CUV18f1]]
 - [[Dagger (Delta-class DX-9 stormtrooper transport)]]

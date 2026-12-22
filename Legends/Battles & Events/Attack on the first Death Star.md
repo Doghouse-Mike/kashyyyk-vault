@@ -3,8 +3,8 @@ title: "Attack on the first Death Star"
 aliases:
   - "Battle of Horuz"
 source: "https://starwars.fandom.com/wiki/Attack_on_the_first_Death_Star"
-revision: 15472810
-archived: 2026-12-02
+revision: 15892389
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 0 BBY]]"
   - "[[Category - Battles of Horuz]]"
@@ -79,6 +79,6 @@ During the course of the engagement, Admiral [[Natasi Daala|Daala]], who had bee
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/Schlacht_von_Despayre)
+- [Deutsch](https://www.jedipedia.net/wiki/Schlacht_von_Despayre_(0_VSY%29)
 - [español](https://starwars.fandom.com/es/wiki/Batalla_de_Despayre)
 - [polski](https://www.ossus.pl/biblioteka/Bitwa_o_Despayre)

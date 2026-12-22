@@ -3,8 +3,8 @@ title: "Chirita"
 aliases:
   - "Cherita"
 source: "https://starwars.fandom.com/wiki/Chirita"
-revision: 14183634
-archived: 2026-12-02
+revision: 15887598
+archived: 2026-12-21
 categories:
   - "[[Category - 19 BBY births]]"
   - "[[Category - Bright Tree tribe]]"
@@ -51,9 +51,9 @@ A [[Wokling - Legends|wokling]] Ewok named [[Malani]], who had a crush on Wicket
 
 Chirita fell on the floor.
 
-Chirita was an [[Ewok - Legends|Ewok]] [[Gender - Legends|female]] member of an [[Bright Tree Village tribe|Ewok tribe]][^Malani-3] [[Reproduction - Legends|born]] in [[19 BBY - Legends|19 BBY]].[^Birth-1] In [[3 ABY - Legends|3 ABY]],[^Date-note-5] she attended the [[Bright Tree Fête]] [[Circus - Legends|carnival]] on the [[Endor - Legends|Forest Moon of Endor]]. [[Gender - Legends|She]] and fellow [[Ewok - Legends|Ewok]] [[Asha - Legends|Asha]] stood behind the adult Ewok [[Paploo - Legends|Paploo]] as he attempted to smash a circular object by launching a piece of [[Wood - Legends|wood]] into the air with a [[Hammer - Legends|hammer]]. The attempt was successful.[^Hut-2]
+Chirita was an [[Ewok - Legends|Ewok]] [[Gender - Legends|female]] member of an [[Bright Tree Village tribe|Ewok tribe]][^Malani-3] [[Reproduction - Legends|born]] in [[19 BBY - Legends|19 BBY]].[^Birth-1] In [[3 ABY - Legends|3 ABY]],[^Date-note-5] she attended the [[Unidentified Ewok carnival|carnival]] on the [[Endor - Legends|Forest Moon of Endor]]. [[Gender - Legends|She]] and fellow [[Ewok - Legends|Ewok]] [[Asha - Legends|Asha]] stood behind the adult Ewok [[Paploo - Legends|Paploo]] as he attempted to smash a circular object by launching a piece of [[Wood - Legends|wood]] into the air with a [[Hammer - Legends|hammer]]. The attempt was successful.[^Hut-2]
 
-During a [[Battle of Bright Tree Village (Imperial-Ewok War)|battle]] in the [[Bright Tree Village]] on Endor, Chirita was one of several Ewoks to try and defend the [[City - Legends|village]] from the [[Imperial Reconnaissance Droid|reconnaissance droids]] of the [[Galactic Empire - Legends|Imperial]] [[Doctor - Legends|Doctor]] [[Raygar]]. However, she was unsuccessful, and was flung through the air, landing on four bags that were grouped together on the floor.[^Battle-4]
+During a [[Battle of Bright Tree Village (Imperial-Ewok War)|battle]] in the [[Bright Tree Village]] on Endor, Chirita was one of several Ewoks to try and defend the [[City - Legends|village]] from the [[Raygar's droid model|reconnaissance droids]] of the [[Galactic Empire - Legends|Imperial]] [[Doctor - Legends|Doctor]] [[Raygar]]. However, she was unsuccessful, and was flung through the air, landing on four bags that were grouped together on the floor.[^Battle-4]
 
 ### Ignoring Wicket's pursuits
 

@@ -3,8 +3,8 @@ title: "Cracken's Rebel Field Guide: Slicing Aids"
 aliases:
   - "Cracken's Rebel Field Guide: Slicing Aids"
 source: "https://starwars.fandom.com/wiki/Cracken's_Rebel_Field_Guide:_Slicing_Aids"
-revision: 15144875
-archived: 2026-12-02
+revision: 15890237
+archived: 2026-12-21
 categories:
   - "[[Category - 1996 articles and stories]]"
   - "[[Category - In-universe source material]]"
@@ -62,7 +62,7 @@ Characters
 
 Droid models
 
-| - [[Droid - Legends\|Droid]]   - [[Astromech droid - Legends\|Astromech droid]]     - [[R-series - Legends\|R-series/Legends]]       - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[Medical droid - Legends\|Medical droid]]   - [[Pilot droid - Legends\|Pilot droid]]     - [[V1 pilot droid]]   - [[Protocol droid - Legends\|Protocol droid]]   - [[Spy droid - Legends\|Spy droid]]     - [[Espionage droid]] |
+| - [[Droid - Legends\|Droid]]   - [[Astromech droid - Legends\|Astromech droid]]     - [[R-series - Legends\|R-series/Legends]]       - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[Medical droid - Legends\|Medical droid]]   - [[Pilot droid - Legends\|Pilot droid]]     - [[V1 pilot droid]]   - [[Protocol droid - Legends\|Protocol droid]]   - [[Spy droid - Legends\|Spy droid]]     - [[Espionage droid - Legends\|Espionage droid]] |
 | --- |
 
 Locations

@@ -1,11 +1,22 @@
 ---
 title: "Category:Star Wars: Episode V The Empire Strikes Back production staff"
+aliases:
+  - "Category:Star Wars: Episode V The Empire Strikes Back production staff"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_Episode_V_The_Empire_Strikes_Back_production_staff"
+revision: 12270420
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars original trilogy production staff]]"
+  - "[[Category - Underpopulated categories]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category includes people associated with the production of [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]].
 
-# Star Wars: Episode V The Empire Strikes Back production staff
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Star_Wars:_B%C3%B6l%C3%BCm_V_%C4%B0mparator%27un_D%C3%B6n%C3%BC%C5%9F%C3%BC_yap%C4%B1m_ekibi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

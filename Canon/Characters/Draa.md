@@ -1,8 +1,8 @@
 ---
 title: "Draa"
 source: "https://starwars.fandom.com/wiki/Draa"
-revision: 15707838
-archived: 2026-12-02
+revision: 15901949
+archived: 2026-12-21
 categories:
   - "[[Category - 41st Elite Corps personnel]]"
   - "[[Category - Canon articles]]"
@@ -88,4 +88,5 @@ Draa debuted in "[[Weapons Factory]]," the sixth episode of the [[The Clone Wars
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Draa)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%A0%E1%83%90%E1%83%90)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%89%E3%83%A9%E3%83%BC)

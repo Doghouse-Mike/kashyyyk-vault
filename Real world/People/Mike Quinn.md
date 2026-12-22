@@ -3,8 +3,8 @@ title: "Mike Quinn"
 aliases:
   - "Michael Quinn"
 source: "https://starwars.fandom.com/wiki/Mike_Quinn"
-revision: 15677007
-archived: 2026-12-02
+revision: 15893880
+archived: 2026-12-21
 categories:
   - "[[Category - Animators]]"
   - "[[Category - Puppeteers]]"
@@ -40,7 +40,7 @@ While working on the [[1982]] film [*Dark Crystal*](https://en.wikipedia.org/wik
 - [Official website](http://www.quinnzone.com) ([backup link](https://web.archive.org/web/20020929235028/http://www.quinnzone.com))
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   's [official blog](https://web.archive.org/web/20111114143650/https://blogs.starwars.com/Mike_Quinn) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Mike_Quinn) is defunct)
+   **Mike Quinn**'s [official blog](https://web.archive.org/web/20111114143650/https://blogs.starwars.com/mike_quinn) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/mike_quinn) is defunct)
 - [Mike Quinn (puppeteer)](https://en.wikipedia.org/wiki/Mike_Quinn_(puppeteer%29) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Mike Quinn](https://www.imdb.com/name/nm0703936) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
 - [Mike Quinn (Nien Nunb)](https://web.archive.org/web/20220930161216/https://starwarsinterviews.com/original-trilogy/mike-quinn-nien-nunb) on [[Star Wars Interviews]] ([original page](https://starwarsinterviews.com/original-trilogy/mike-quinn-nien-nunb) now obsolete)

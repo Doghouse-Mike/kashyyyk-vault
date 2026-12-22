@@ -3,8 +3,8 @@ title: "Lizzo"
 aliases:
   - "Melissa Viviane Jefferson"
 source: "https://starwars.fandom.com/wiki/Lizzo"
-revision: 15861482
-archived: 2026-12-02
+revision: 15896860
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - The Mandalorian actors]]"
 kind: "People"
@@ -17,11 +17,12 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
+> | Born | [[April 27]], [[1988]][^Star-Tribune-1] |
 > | Nationality | [American](https://en.wikipedia.org/wiki/Americans) |
 > | **Career** | |
-> | Occupation | [Singer](https://en.wikipedia.org/wiki/Singer), [actress](https://en.wikipedia.org/wiki/Actor)[^Chapter-22-Guns-for-Hire-1] |
+> | Occupation | [Singer](https://en.wikipedia.org/wiki/Singer), [actress](https://en.wikipedia.org/wiki/Actor)[^Chapter-22-Guns-for-Hire-2] |
 
-**Melissa Viviane Jefferson**, known professionally as **Lizzo**, is an American musician and actress who played [[The Duchess]] in the *[[Star Wars - The Mandalorian|The Mandalorian]]* [[The Mandalorian Season Three|season three]] episode "[[Chapter 22 - Guns for Hire|Guns for Hire]]".[^Chapter-22-Guns-for-Hire-1]
+**Melissa Viviane Jefferson**, known professionally as **Lizzo** (born [[April 27]], [[1988]])[^Star-Tribune-1] is an American musician and actress who played [[The Duchess]] in the *[[Star Wars - The Mandalorian|The Mandalorian]]* [[The Mandalorian Season Three|season three]] episode "[[Chapter 22 - Guns for Hire|Guns for Hire]]".[^Chapter-22-Guns-for-Hire-2]
 
 ## Works
 
@@ -33,7 +34,7 @@ Lizzo in character as The Dutchess
 
 | Year | Title | Contribution(s) |
 | --- | --- | --- |
-| [[2023]] | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 22 - Guns for Hire\|Chapter 22: Guns for Hire]]" | [[The Duchess]][^Chapter-22-Guns-for-Hire-1] |
+| [[2023]] | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 22 - Guns for Hire\|Chapter 22: Guns for Hire]]" | [[The Duchess]][^Chapter-22-Guns-for-Hire-2] |
 
 ## Sources
 
@@ -47,7 +48,8 @@ Lizzo in character as The Dutchess
 
 ## Notes and references
 
-[^Chapter-22-Guns-for-Hire-1]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 22 - Guns for Hire|Chapter 22: Guns for Hire]]"
+[^Star-Tribune-1]: [Lizzo: All I knew was mainstream and 'hood](https://web.archive.org/web/20140301040210/http://blogs.citypages.com/gimmenoise/2013/12/lizzo_interview.php) by Reed Fischer on *[City Pages](https://en.wikipedia.org/wiki/City_Pages)* ([[December 27]], [[2013]]) ([original page](http://blogs.citypages.com/gimmenoise/2013/12/lizzo_interview.php) now obsolete)
+[^Chapter-22-Guns-for-Hire-2]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 22 - Guns for Hire|Chapter 22: Guns for Hire]]"
 
 ## External links
 

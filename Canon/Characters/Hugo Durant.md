@@ -4,8 +4,8 @@ aliases:
   - "Ardennian fry cook"
   - "Hugo"
 source: "https://starwars.fandom.com/wiki/Hugo_Durant"
-revision: 15813299
-archived: 2026-12-02
+revision: 15898477
+archived: 2026-12-21
 categories:
   - "[[Category - Ardennians]]"
   - "[[Category - Business owners and executives]]"
@@ -98,6 +98,7 @@ The character was identified as an "Ardennian fry cook" in a [[StarWars.com]] ar
 - [[Star Wars - The Mandalorian and Grogu (Original Motion Picture Soundtrack)|*Star Wars: The Mandalorian and Grogu* (Original Motion Picture Soundtrack)]] (First identified as Durant)
 - [Composing the Magical Score for *Star Wars: The Mandalorian and Grogu*](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-soundtrack-feature) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260527200820/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-soundtrack-feature))
 - [Behind the Scenes of *Star Wars: The Mandalorian and Grogu* with Jon Favreau's Director's Commentary](https://www.starwars.com/news/the-mandalorian-and-grogu-jon-favreau-commentary) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261015135312/https://www.starwars.com/news/the-mandalorian-and-grogu-jon-favreau-commentary))
+- *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
 - [Hugo Durant](https://www.starwars.com/databank/hugo-durant) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20260522200714/https://www.starwars.com/databank/hugo-durant))
 
 ## Notes and references

@@ -3,8 +3,8 @@ title: "September 6"
 aliases:
   - "Sep 6"
 source: "https://starwars.fandom.com/wiki/September_6"
-revision: 15694021
-archived: 2026-12-03
+revision: 15900776
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **September 6** is the 249th day of the year (250th in leap years). There are 116 days remaining.
 
+- [[1930s#1939|1939]] – [[Dan Cragg]] is born.[^Dan-Cragg-1]
 - [[1976]] – [[Robin Atkin Downes]] is born.
 - [[1977]] – [[Bertie Carvel]] is born.
 - [[1978]] – [[Star Wars Weekly 31|*Star Wars Weekly* 31]] published.
@@ -36,6 +37,10 @@ tags:
 - [[2023]] – [[Dark Droids 2|*Dark Droids* 2]] published.
 - 2023 – [[Star Wars (2020) 38|*Star Wars* (2020) 38]] published.
 - [[2024]] – "[[Battle for the Band - Uprooted|Battle for the Band / Uprooted]]" aired on [[Disney Junior]].
+
+## Notes and references
+
+[^Dan-Cragg-1]: [Cragg, Dan 1939—](https://www.encyclopedia.com/arts/educational-magazines/cragg-dan-1939) on [Encyclopedia.com](https://en.wikipedia.org/wiki/Encyclopedia.com) ([backup link](https://web.archive.org/web/20250808212844/https://www.encyclopedia.com/arts/educational-magazines/cragg-dan-1939))
 
 ## External links
 

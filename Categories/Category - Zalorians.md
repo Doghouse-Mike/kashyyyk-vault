@@ -1,11 +1,17 @@
 ---
 title: "Category:Zalorians"
+aliases:
+  - "Category:Zalorians"
+source: "https://starwars.fandom.com/wiki/Category:Zalorians"
+revision: 12226260
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zalorians
+This category is for [[Zalorian|Zalorians]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

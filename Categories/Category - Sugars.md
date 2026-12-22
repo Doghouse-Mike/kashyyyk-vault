@@ -1,11 +1,17 @@
 ---
 title: "Category:Sugars"
+aliases:
+  - "Category:Sugars"
+source: "https://starwars.fandom.com/wiki/Category:Sugars"
+revision: 10237719
+archived: 2026-12-22
+categories:
+  - "[[Category - Food additives]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sugars
+This category is for sugars and artificial sweeteners.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

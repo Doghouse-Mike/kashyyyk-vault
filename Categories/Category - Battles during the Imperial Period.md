@@ -1,15 +1,22 @@
 ---
 title: "Category:Battles during the Imperial Period"
+aliases:
+  - "Category:Battles during the Imperial Period"
+source: "https://starwars.fandom.com/wiki/Category:Battles_during_the_Imperial_Period"
+revision: 15464473
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by era]]"
+  - "[[Category - Conflicts during the Imperial Period]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles during the Imperial Period
+This category is for battles that took place during the [[Imperial Era - Legends|Imperial Period]] ([[19 BBY - Legends|19 BBY]]–[[4 ABY - Legends|4 ABY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (312)
+## Pages in this category (335)
 
 - [[12-4C-41's droid revolt]]
 - [[Ambush at Shumari]]
@@ -140,6 +147,29 @@ tags:
 - [[Capture of Doogal Belstar]]
 - [[Capture of the Helot's Shackle]]
 - [[Capture of the Solar Terrors]]
+- [[Category - Battles of IG-88's Droid Revolution|Category:Battles of IG-88's Droid Revolution]]
+- [[Category - Battles of Nuso Esva's campaign against the Galactic Empire|Category:Battles of Nuso Esva's campaign against the Galactic Empire]]
+- [[Category - Battles of the Atoan insurgency|Category:Battles of the Atoan insurgency]]
+- [[Category - Battles of the CSA–Trianii War|Category:Battles of the CSA–Trianii War]]
+- [[Category - Battles of the Ewok–Dulok wars|Category:Battles of the Ewok–Dulok wars]]
+- [[Category - Battles of the Galactic Civil War|Category:Battles of the Galactic Civil War]]
+- [[Category - Battles of the Garosian civil war|Category:Battles of the Garosian civil war]]
+- [[Category - Battles of the Ghost Prison incident|Category:Battles of the Ghost Prison incident]]
+- [[Category - Battles of the Great Jedi Purge|Category:Battles of the Great Jedi Purge]]
+- [[Category - Battles of the Imperial-Ewok War|Category:Battles of the Imperial-Ewok War]]
+- [[Category - Battles of the Kaleesh–Imperial conflict|Category:Battles of the Kaleesh–Imperial conflict]]
+- [[Category - Battles of the Kwymar Suppressions|Category:Battles of the Kwymar Suppressions]]
+- [[Category - Battles of the Nembus Sector campaign|Category:Battles of the Nembus Sector campaign]]
+- [[Category - Battles of the Odra crisis|Category:Battles of the Odra crisis]]
+- [[Category - Battles of the Reconquest of the Rim|Category:Battles of the Reconquest of the Rim]]
+- [[Category - Battles of the Resistance against Chop'aa Notimo|Category:Battles of the Resistance against Chop'aa Notimo]]
+- [[Category - Battles of the Reslian Purge|Category:Battles of the Reslian Purge]]
+- [[Category - Battles of the Sarlacc Project campaign|Category:Battles of the Sarlacc Project campaign]]
+- [[Category - Battles of the Sepan campaign|Category:Battles of the Sepan campaign]]
+- [[Category - Battles of the Sixty Hour War|Category:Battles of the Sixty Hour War]]
+- [[Category - Battles of the Stranger War|Category:Battles of the Stranger War]]
+- [[Category - Battles of the Stranglethorn crisis|Category:Battles of the Stranglethorn crisis]]
+- [[Category - Battles of the Subjugation of the Jahilid Drift|Category:Battles of the Subjugation of the Jahilid Drift]]
 - [[Cleansing of Serenno]]
 - [[Cleansing of Shalyvane]]
 - [[Comet Run Day Battle]]

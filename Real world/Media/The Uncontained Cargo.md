@@ -1,8 +1,8 @@
 ---
 title: "The Uncontained Cargo"
 source: "https://starwars.fandom.com/wiki/The_Uncontained_Cargo"
-revision: 15553505
-archived: 2026-12-03
+revision: 15896973
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 articles and stories]]"
   - "[[Category - Comics that need plot summary]]"
@@ -28,7 +28,7 @@ tags:
 > | Published in | [[LEGO Star Wars 134\|*LEGO Star Wars* 134]] |
 > | Pages | 12 |
 
-"**The Uncontained Cargo**" is a comic story published in the magazine [[LEGO Star Wars 121|*LEGO Star Wars* 134]] on [[February 27]], [[2026]] in Germany and on [[March 25]] in the United Kingdom.[^jedi-bibliothek-2]
+"**The Uncontained Cargo**" is a comic story published in the magazine [[LEGO Star Wars 134|*LEGO Star Wars* 134]] on [[February 27]], [[2026]] in Germany and on [[March 25]] in the United Kingdom.[^jedi-bibliothek-2]
 
 ## Plot summary
 

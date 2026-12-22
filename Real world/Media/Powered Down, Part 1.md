@@ -3,8 +3,8 @@ title: "Powered Down, Part 1"
 aliases:
   - "Powered Down, Part I"
 source: "https://starwars.fandom.com/wiki/Powered_Down,_Part_1"
-revision: 14834586
-archived: 2026-12-02
+revision: 15895885
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -103,7 +103,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Skimmer]] (Mentioned only) - [[Starship]]   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Starfighter]]     - [[G-1A starfighter]]       - *[[Mist Hunter]]* |
+| - [[Skimmer]] (Mentioned only) - [[Starship]]   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Starfighter]]     - [[G-1A heavy starfighter]]       - *[[Mist Hunter]]* |
 | --- |
 
 Weapons and technology

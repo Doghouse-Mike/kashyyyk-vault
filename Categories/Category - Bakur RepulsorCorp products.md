@@ -1,11 +1,16 @@
 ---
 title: "Category:Bakur RepulsorCorp products"
+aliases:
+  - "Category:Bakur RepulsorCorp products"
+source: "https://starwars.fandom.com/wiki/Category:Bakur_RepulsorCorp_products"
+revision: 1792501
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bakur RepulsorCorp products
+This category is for products from [[Bakur RepulsorCorp]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

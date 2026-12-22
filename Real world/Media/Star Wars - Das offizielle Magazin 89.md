@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 89"
 aliases:
   - "Star Wars - The Official Magazine 89"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_89"
-revision: 14833480
-archived: 2026-12-03
+revision: 15890441
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -62,3 +62,7 @@ Newsstand cover
    [Star Wars - Das offizielle Magazin 89](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-89-ydoswm00118) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230201165912/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-89-ydoswm00118))
 
 \
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_89)

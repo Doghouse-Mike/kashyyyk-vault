@@ -1,8 +1,8 @@
 ---
 title: "Jedi Knights 2"
 source: "https://starwars.fandom.com/wiki/Jedi_Knights_2"
-revision: 15831993
-archived: 2026-12-02
+revision: 15893251
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -191,7 +191,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[Helmet]] - [[Blaster]]   - [[Blaster rifle]]     - [[E-5 blaster rifle]] - [[Breath mask]] (Depicted on credits page)   - [[Antiox breath mask]] (Depicted on credits page) - [[Droid]] - [[Engine]] - [[Hologram]] - [[Holoprojector]] - [[Lightsaber]]   - [[Adi Gallia's second lightsaber]]   - [[Mace Windu's lightsaber]]   - [[Obi-Wan Kenobi's first lightsaber]]   - [[Plo Koon's lightsaber]] (Depicted on credits page)   - [[Qui-Gon Jinn's lightsaber]]   - [[Shoto lightsaber]]     - [[Yoda's lightsaber]]   - [[Shaak Ti's lightsaber]] (Depicted on credits page)   - [[Vetna Mooncrest's lightsaber]] - [[Melee weapon]]   - [[Staff]]   - [[Sword]] (Vision to Obi-Wan Kenobi) - [[Photoreceptor]] - [[Scalpel]] (Mentioned only) |
+| - [[Armor]]   - [[Helmet]] - [[Blaster]]   - [[Blaster rifle]]     - [[E-5 blaster rifle]] - [[Breath mask]] (Depicted on credits page)   - [[Antiox breath mask]] (Depicted on credits page) - [[Droid]] - [[Engine]] - [[Hologram]] - [[Holoprojector]] - [[Lightsaber]]   - [[Adi Gallia's second lightsaber]]   - [[Mace Windu's lightsaber]]   - [[Obi-Wan Kenobi's first lightsaber]]   - [[Plo Koon's lightsaber]] (Depicted on credits page)   - [[Qui-Gon Jinn's lightsaber]]   - [[Shoto lightsaber]]     - [[Yoda's lightsaber]]   - [[Shaak Ti's lightsaber]] (Depicted on credits page)   - [[Vetna Mooncrest's lightsaber]] - [[Melee weapon]]   - [[Staff]]     - [[Atha Prime's staff]]   - [[Sword]] (Vision to Obi-Wan Kenobi) - [[Photoreceptor]] - [[Scalpel]] (Mentioned only) |
 | --- |
 
 Miscellanea

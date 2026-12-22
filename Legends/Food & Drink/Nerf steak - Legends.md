@@ -4,8 +4,8 @@ aliases:
   - "Nerf steak/Legends"
   - "Nerfsteak"
 source: "https://starwars.fandom.com/wiki/Nerf_steak/Legends"
-revision: 15781848
-archived: 2026-12-02
+revision: 15892359
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Nerf foodstuff]]"
@@ -28,18 +28,24 @@ tags:
 > | Other ingredients | • [[Black hole pepper]]<br>• [[Punctil]]<br>• [[Serrian salt]]<br>• [[Tertium]] |
 > | Dishes | • [[Nerf steak stew]]<br>• [[Nerfsteak sandwich]]<br>• [[Quor'sav-fried steak]] |
 
+> "*Ince? Have you ever been to the entertainment district on Coruscant? I bet you haven't. Well, I'm going to take you out for the biggest nerf steak ever.*"
+>
+> ―Hallena Devis to Ince
+>
+
 **Nerf steaks** were the meat of a [[Nerf - Legends|nerf]]. Each steak usually weighed half a kilo. They were served in different types of meals at breakfast, lunch, and dinner.
 
 Nerf steaks were served in several dishes at [[Dex's Diner - Legends|Dex's Diner]]. For breakfast, grilled nerf steak seasoned with a unique blend of [[Serrian salt|serrian salt]], [[Tertium|tertium]], [[Punctil]], and [[Black hole pepper|black hole pepper]] and served with two [[Gartro|gartro]] [[Egg - Legends|eggs]] was on sale, it cost 12.5 [[Galactic Credit Standard - Legends|credits]] and was considered a staple throughout the galaxy. A variation of this was [[Quor'sav-fried steak]]. For lunch, [[Nerfsteak sandwich|nerfsteak sandwich]] was available for 8.7 credits, and finally for dinner meals, fried nerf steak with melted [[Jerba cheese|jerba cheese]], grilled [[Ojomian onion|Ojomian onions]], and [[Felucian glasscap mushroom|Felucian glasscap mushrooms]] was available for 14.7 credits.
 
 In [[40 ABY - Legends|40 ABY]], [[Jaina Solo Fel|Jaina Solo]] longed to eat a nerf steak after spending a very long mission in the confines of her [[StealthX]].
 
-Nerf steaks were one of the [[Foodstuff - Legends|foods]] kept in the galley of the [[Millennium Falcon - Legends|*Millennium Falcon*]]. When [[Aurra Sing - Legends|Nashtah]] was aboard with [[Han Solo - Legends|Han Solo]] and [[Leia Organa Solo - Legends|Leia Organa Solo]], she demanded four raw steaks. Instead of eating them however, she extracted the [[Blood - Legends|blood]] into a glass and drank it.[^Tempest-1]
+Nerf steaks were one of the [[Foodstuff - Legends|foods]] kept in the galley of the [[Millennium Falcon - Legends|*Millennium Falcon*]]. When [[Aurra Sing - Legends|Nashtah]] was aboard with [[Han Solo - Legends|Han Solo]] and [[Leia Organa Solo - Legends|Leia Organa Solo]], she demanded four raw steaks. Instead of eating them however, she extracted the [[Blood - Legends|blood]] into a glass and drank it.[^Tempest-2]
 
-Nerf steak was also used to make [[Nerf steak stew|nerf steak stew]].[^Exile-2]
+Nerf steak was also used to make [[Nerf steak stew|nerf steak stew]].[^Exile-3]
 
 ## Appearances
 
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]]) (Mentioned only)
 - *[[Republic Commando - Order 66|Republic Commando: Order 66]]*
 - *[[Imperial Commando - 501st|Imperial Commando: 501st]]*
 - *[[Star Tours - The Adventures Continue|Star Tours: The Adventures Continue]]* (Tokyo only) (Mentioned only)
@@ -75,5 +81,6 @@ Nerf steak was also used to make [[Nerf steak stew|nerf steak stew]].[^Exile-2]
 
 ## Notes and references
 
-[^Tempest-1]: *[[Legacy of the Force - Tempest|Legacy of the Force: Tempest]]*
-[^Exile-2]: *[[Legacy of the Force - Exile|Legacy of the Force: Exile]]*
+[^NP-1]: *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]*
+[^Tempest-2]: *[[Legacy of the Force - Tempest|Legacy of the Force: Tempest]]*
+[^Exile-3]: *[[Legacy of the Force - Exile|Legacy of the Force: Exile]]*

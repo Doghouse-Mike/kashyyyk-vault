@@ -5,8 +5,8 @@ aliases:
   - "Heavy Gian speeder"
   - "V-19 speeder"
 source: "https://starwars.fandom.com/wiki/V-19_landspeeder"
-revision: 15827650
-archived: 2026-12-03
+revision: 15888179
+archived: 2026-12-21
 categories:
   - "[[Category - Landspeeder models]]"
   - "[[Category - Legends articles]]"
@@ -117,6 +117,9 @@ V-19 landspeeders first appeared in [[1999]] with the release of [[Star Wars - E
 
 - *[[Star Wars - Episode I Incredible Cross-Sections|Star Wars: Episode I Incredible Cross-Sections]]*
 - [[Star Wars - Episode I Insider's Guide|*Star Wars*: Episode I *Insider's Guide*]]
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]] (as Gian speeder)
 - *[[Secrets of Naboo]]*
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Theed Palace Limited]]* Card: [Gian Speeder](https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Light/large/gianspeeder.gif) ([backup link](https://web.archive.org/web/20220802135330/https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Light/large/gianspeeder.gif))
 - *[[Arms & Equipment Guide]]*
@@ -136,10 +139,8 @@ V-19 landspeeders first appeared in [[1999]] with the release of [[Star Wars - E
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Gian speeder](https://web.archive.org/web/20100221082916/http://starwars.com/databank/vehicle/gianspeeder/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/vehicle/gianspeeder/index.html) is defunct)
-
-   [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct)
-
-   [Gian speeder](https://web.archive.org/web/20140222201553/http://starwars.com/explore/encyclopedia/technology/gianspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gianspeeder) is defunct)
+- [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct)
+- [Gian speeder](https://web.archive.org/web/20140222201553/http://starwars.com/explore/encyclopedia/technology/gianspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gianspeeder) is defunct)
 
 ## Notes and references
 

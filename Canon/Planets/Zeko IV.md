@@ -1,13 +1,13 @@
 ---
 title: "Zeko IV"
 source: "https://starwars.fandom.com/wiki/Zeko_IV"
-revision: 15101424
-archived: 2026-12-02
+revision: 15904176
+archived: 2026-12-21
 categories:
   - "[[Category - Astronomical objects]]"
   - "[[Category - Canon articles]]"
 other_species:
-  - "Zekodoan"
+  - "Zekodoans"
 continuity: "Canon"
 kind: "Planets"
 tags:
@@ -17,7 +17,7 @@ tags:
 > | | |
 > |---|---|
 > | **Societal information** | |
-> | Other species | [[Zekodoan]][^Encyclopedia-1] |
+> | Other species | [[Zekodoan\|Zekodoans]][^Encyclopedia-1] |
 
 **Zeko IV** was the [[Homeworld|homeworld]] of the [[Zekodoan]] [[Mycho Zala]], a [[Prospector|prospector]] during the [[High Republic Era]].[^Encyclopedia-1]
 

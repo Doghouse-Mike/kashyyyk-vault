@@ -1,13 +1,13 @@
 ---
 title: "ISB Tactical"
 source: "https://starwars.fandom.com/wiki/ISB_Tactical"
-revision: 15809174
-archived: 2026-12-02
+revision: 15896852
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Security Bureau branches]]"
   - "[[Category - Imperial Security Bureau organizations]]"
-counterpart: "[[Tactical unit]]"
+counterpart: "[[ISB tactical unit]]"
 affiliation:
   - "[[Galactic Empire]]"
   - "[[Imperial Security Bureau]]"
@@ -16,7 +16,7 @@ kind: "Organizations"
 tags:
   - fandom/starwars
 ---
-**Other version:** [[Tactical unit|Legends]]
+**Other version:** [[ISB tactical unit|Legends]]
 
 > [!infobox|group] ISB Tactical
 > ![Isb tactical who else knows|250](https://static.wikia.nocookie.net/starwars/images/8/81/Isb_tactical_who_else_knows.png/revision/latest/scale-to-width-down/800)

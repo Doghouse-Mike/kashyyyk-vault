@@ -1,15 +1,27 @@
 ---
 title: "Category:Communications"
+aliases:
+  - "Category:Communications"
+source: "https://starwars.fandom.com/wiki/Category:Communications"
+revision: 12202362
+archived: 2026-12-21
+categories:
+  - "[[Category - Overpopulated categories]]"
+  - "[[Category - Technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for communication devices.
 
-# Communications
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9D%E1%83%9B%E1%83%A3%E1%83%9C%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0leti%C5%9Fim)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (235)
+## Pages in this category (261)
 
 - [['StaticShadow' generator|"StaticShadow" generator]]
 - [[Annunciator]]
@@ -27,6 +39,33 @@ tags:
 - [[Bubble machine]]
 - [[Burst transmission]]
 - [[Carreras G51 communications array]]
+- [[Category - Antennae|Category:Antennae]]
+- [[Category - Audio equipment|Category:Audio equipment]]
+- [[Category - Beacon types|Category:Beacon types]]
+- [[Category - Codes|Category:Codes]]
+- [[Category - Comlinks|Category:Comlinks]]
+- [[Category - Comm jammers|Category:Comm jammers]]
+- [[Category - Comm units|Category:Comm units]]
+- [[Category - Communication companies|Category:Communication companies]]
+- [[Category - Communication methods and formats|Category:Communication methods and formats]]
+- [[Category - Communications channels|Category:Communications channels]]
+- [[Category - Communications droid models|Category:Communications droid models]]
+- [[Category - Communications droids|Category:Communications droids]]
+- [[Category - Communications networks|Category:Communications networks]]
+- [[Category - Communications satellites|Category:Communications satellites]]
+- [[Category - Communications sensors|Category:Communications sensors]]
+- [[Category - Communications towers|Category:Communications towers]]
+- [[Category - Courier and messenger droids|Category:Courier and messenger droids]]
+- [[Category - Encryption technology|Category:Encryption technology]]
+- [[Category - Holographic communications|Category:Holographic communications]]
+- [[Category - Hyperspace communications|Category:Hyperspace communications]]
+- [[Category - Laser communications|Category:Laser communications]]
+- [[Category - Transceivers|Category:Transceivers]]
+- [[Category - Translation devices|Category:Translation devices]]
+- [[Category - Transmitters|Category:Transmitters]]
+- [[Category - Transponders|Category:Transponders]]
+- [[Category - Vocabulators|Category:Vocabulators]]
+- [[Category - Writing|Category:Writing]]
 - [[Centrally Controlled Independent Replicant]]
 - [[CL-3 Droid Command Link]]
 - [[Com card]]
@@ -92,7 +131,6 @@ tags:
 - [[Droid caller - Legends|Droid caller/Legends]]
 - [[Droid linkup]]
 - [[Drone craft]]
-- [[DX-300 traffic package]]
 - [[Earphone]]
 - [[Echo-rectifier]]
 - [[Emergency Pack]]
@@ -178,6 +216,7 @@ tags:
 - [[Recording crystal]]
 - [[Recreational listening device]]
 - [[Relay buoy]]
+- [[Relay buoy - Legends|Relay buoy/Legends]]
 - [[Relay tower]]
 - [[Remote door opener]]
 - [[Remote processor]]
@@ -236,7 +275,6 @@ tags:
 - [[Vidwall]]
 - [[Vidwall - Legends|Vidwall/Legends]]
 - [[Villip]]
-- [[Villip beacon]]
 - [[Vo pickup]]
 - [[Vocal enhancer]]
 - [[Vocal tongue accelerator]]

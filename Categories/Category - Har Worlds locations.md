@@ -1,16 +1,24 @@
 ---
 title: "Category:Har Worlds locations"
+aliases:
+  - "Category:Har Worlds locations"
+source: "https://starwars.fandom.com/wiki/Category:Har_Worlds_locations"
+revision: 14880572
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Har Worlds locations
+Locations in the [[Har Worlds]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (8)
+## Pages in this category (9)
 
+- [[Category - Rellnas Minor locations|Category:Rellnas Minor locations]]
 - [[Har Binande]]
 - [[Har system]]
 - [[Rell system]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:Pasta"
+aliases:
+  - "Category:Pasta"
+source: "https://starwars.fandom.com/wiki/Category:Pasta"
+revision: 14419462
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by type]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pasta
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

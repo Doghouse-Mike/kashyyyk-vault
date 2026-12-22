@@ -1,15 +1,27 @@
 ---
 title: "Category:Non-sentient species"
+aliases:
+  - "Category:Non-sentient species"
+  - "Star Wars creature"
+source: "https://starwars.fandom.com/wiki/Category:Non-sentient_species"
+revision: 15474744
+archived: 2026-12-22
+categories:
+  - "[[Category - Species by sentience]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sentience - Legends|non-sentient]] species.
 
-# Non-sentient species
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%A0%E1%83%90%E1%83%92%E1%83%9D%E1%83%9C%E1%83%98%E1%83%94%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Duyarl%C4%B1_olmayan_t%C3%BCrler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,061)
+## Pages in this category (1,068)
 
 - [[Abersyn symbiote]]
 - [[Acid spider]]
@@ -41,6 +53,7 @@ tags:
 - [[Ash-rabbit]]
 - [[Asharl panther]]
 - [[Asharl panther - Legends|Asharl panther/Legends]]
+- [[At Attin frogdog]]
 - [[Aurean vulture]]
 - [[Axton-tarsier]]
 - [[Bageraset - Legends|Bageraset/Legends]]
@@ -126,6 +139,11 @@ tags:
 - [[Castilon gorg]]
 - [[Cat]]
 - [[Cat - Legends|Cat/Legends]]
+- [[Category - Gundark subspecies|Category:Gundark subspecies]]
+- [[Category - Joopas|Category:Joopas]]
+- [[Category - Nerf subspecies|Category:Nerf subspecies]]
+- [[Category - Parasitic creatures|Category:Parasitic creatures]]
+- [[Category - Tauntaun subspecies|Category:Tauntaun subspecies]]
 - [[Cave beetle]]
 - [[Cave jurgoran]]
 - [[Cavern Monster]]
@@ -624,6 +642,7 @@ tags:
 - [[Pill bug]]
 - [[Piranha beetle]]
 - [[Piranha beetle - Legends|Piranha beetle/Legends]]
+- [[Pisto (2)|Pisto]]
 - [[Plain hunda]]
 - [[Plavonian starfish]]
 - [[Pluripleq]]
@@ -1004,12 +1023,5 @@ tags:
 - [[Vorshak]]
 - [[Voxyn]]
 - [[Vrake (species)]]
-- [[Vrblther - Legends|Vrblther/Legends]]
-- [[Vrelt - Legends|Vrelt/Legends]]
-- [[Vro-cat]]
-- [[Vrobal]]
-- [[Vulagool]]
-- [[Vulpor]]
-- [[Vulptex]]
 
-*…and 61 more — see this note's backlinks.*
+*…and 68 more — see this note's backlinks.*

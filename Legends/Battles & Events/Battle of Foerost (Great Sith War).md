@@ -1,8 +1,8 @@
 ---
 title: "Battle of Foerost (Great Sith War)"
 source: "https://starwars.fandom.com/wiki/Battle_of_Foerost_(Great_Sith_War)"
-revision: 15719186
-archived: 2026-12-02
+revision: 15893485
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 3996 BBY]]"
   - "[[Category - Battles of Foerost]]"
@@ -121,7 +121,7 @@ The French roleplaying magazine article "[[Le facteur X]]", which was published 
 [^NEC-3]: *[[The New Essential Chronology]]*
 [^TSW1-4]: [[Tales of the Jedi – The Sith War 1|*Tales of the Jedi – The Sith War* 1]]
 [^KOTOR49-5]: [[Knights of the Old Republic 49|*Knights of the Old Republic* 49]]
-[^JJM-6]: [*Star Wars: Knights of the Old Republic #49*](https://www.farawaypress.com/comics/swknights/swkotor49.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20100419130146/https://www.farawaypress.com/comics/swknights/swkotor49.html))
+[^JJM-6]: [*Star Wars: Knights of the Old Republic #49*](https://www.farawaypress.com/comics/swknights/swkotor49.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20100419130146/https://www.farawaypress.com/comics/swknights/swkotor49.html))
 [^Unlicensed-7]: Email from [[Jason Fry]] on [[July 9]], [[2012]] — Used with permission. [[Lucasfilm]] treats material from the various [[List of unlicensed sources|unlicensed roleplaying game magazines]] as [[Canon|non-canonical]] with respect to the [[Star Wars Legends|*Star Wars* Legends]] continuity, with the only exceptions being the existence of those [[Planet - Legends|worlds]] and [[Star system - Legends|star systems]] that are referenced in *[[The Essential Atlas]]* and its [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]], and any other details that were referenced in, and thus canonized by, an official source.
 [^Casus-Belli-115-Le-Facteur-X-8]: "[[Le facteur X]]" — [[Casus Belli 115|*Casus Belli* 115]]
 

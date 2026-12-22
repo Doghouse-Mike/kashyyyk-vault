@@ -1,8 +1,8 @@
 ---
 title: "Michael Sheard"
 source: "https://starwars.fandom.com/wiki/Michael_Sheard"
-revision: 15625757
-archived: 2026-12-02
+revision: 15899435
+archived: 2026-12-21
 categories:
   - "[[Category - Deceased actors]]"
   - "[[Category - Star Wars - Episode V The Empire Strikes Back actors]]"
@@ -24,8 +24,9 @@ tags:
 
 ## Sources
 
-- "Second Trooper: Michael Sheard" — [[Star Wars - The Official Magazine 4|*Star Wars: The Official Magazine* 4]]
+- [[The Making of 'The Empire Strikes Back'|The Making of "The Empire Strikes Back"]]
 - *[[The Jedi Master's Quizbook]]*
+- "Second Trooper: Michael Sheard" — [[Star Wars - The Official Magazine 4|*Star Wars: The Official Magazine* 4]]
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[In the Star Wars Universe]]" — [[Star Wars Insider 46|*Star Wars Insider* 46]]

@@ -5,8 +5,8 @@ aliases:
   - "New Essential Guide to Alien Species"
   - "The New Essential Guide To Alien Species"
 source: "https://starwars.fandom.com/wiki/The_New_Essential_Guide_to_Alien_Species"
-revision: 15835829
-archived: 2026-12-03
+revision: 15893895
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - 2013 releases]]"
@@ -138,6 +138,12 @@ Miscellanea
 ## External links
 
 - [Star Wars: The New Essential Guide to Alien Species](https://www.penguinrandomhouse.com/books/100839/star-wars-the-new-essential-guide-to-alien-species-by-ann-margaret-lewis-and-helen-keier/9780345477606) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20190725232002/https://www.penguinrandomhouse.com/books/100839/star-wars-the-new-essential-guide-to-alien-species-by-ann-margaret-lewis-and-helen-keier/9780345477606))
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Question #2 - How in the name of all things Sullustan...](https://web.archive.org/web/20061115042214/https://blogs.starwars.com/helenk/5) — [[Helen Keier]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/helenk/5) is defunct)
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Don't leave your homeworld without it!](https://web.archive.org/web/20061115042010/https://blogs.starwars.com/helenk/6) — [[Helen Keier]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/helenk/6) is defunct)
 
 In other languages
 

@@ -3,8 +3,8 @@ title: "Ammonia/Legends"
 aliases:
   - "Ammonia/Legends"
 source: "https://starwars.fandom.com/wiki/Ammonia/Legends"
-revision: 15794017
-archived: 2026-12-02
+revision: 15899709
+archived: 2026-12-21
 categories:
   - "[[Category - Gases]]"
   - "[[Category - Legends articles]]"
@@ -16,6 +16,10 @@ tags:
 ---
 **Other version:** [[Ammonia|Canon]]
 
+![Ammonia in the|250](https://static.wikia.nocookie.net/starwars/images/7/72/MotF-Ammonia.png/revision/latest/scale-to-width-down/800)
+
+Ammonia in the [[Enigma (research vessel)|*Enigma*]]
+
 **Ammonia** (NH3)[^RPG-1] was a gas which some beings, such as [[Arcona - Legends|Arcona]] and the [[Breather Gand|breathing]] [[Gand - Legends|Gand]] [[Subspecies - Legends|subspecies]], needed to breathe in order to survive. [[Cona - Legends|Cona's]] atmosphere contained high levels of ammonia, which could be crystallized into solid [[Dactyl|dactyl]]. Ammonia-breathing Gand bounty hunter [[Zuckuss - Legends|Zuckuss]] was known for using [[Ammonia bomb|ammonia bombs]] that were toxic to most oxygen-breathers.
 
 A competition-sized [[Swimming pool|swimming pool]] that contained ammonia and [[Mercury - Legends|mercury]] was located on the [[Lido Deck]] of the [[Galaxy Tours - Legends|Galaxy Tours]] [[Luxury liner - Legends|luxury liner]], the [[Kuari Princess - Legends|*Kuari Princess*]].[^RPG-1]
@@ -26,6 +30,7 @@ Ammonia snowflakes were the primary make up of the highest clouds in [[Yavin Pri
 
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Indirect mention only)
 - *[[Star Wars - The Old Republic - Shadow of Revan|Star Wars: The Old Republic: Shadow of Revan]]* (Mentioned only)
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 - [[Star Wars - The Clone Wars (novelization)|*Star Wars: The Clone Wars* novelization]] (and [[Star Wars - The Clone Wars (audiobook)|audiobook]])
 - *[[Lando Calrissian and the Flamewind of Oseon]]* (First mentioned)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)

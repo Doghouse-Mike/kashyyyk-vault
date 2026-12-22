@@ -1,11 +1,17 @@
 ---
 title: "Category:Fleebogs"
+aliases:
+  - "Category:Fleebogs"
+source: "https://starwars.fandom.com/wiki/Category:Fleebogs"
+revision: 4299262
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fleebogs
+This category is for [[Fleebog|Fleebogs]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

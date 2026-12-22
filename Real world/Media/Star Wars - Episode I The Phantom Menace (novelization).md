@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Episode I The Phantom Menace (novelization)"
   - "Star Wars Episode I: The Phantom Menace (novel)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace_(novelization)"
-revision: 15791925
-archived: 2026-12-03
+revision: 15898573
+archived: 2026-12-21
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Film novelizations]]"
@@ -33,7 +33,7 @@ tags:
 > | Audiobook(s) | • [[Star Wars - Episode I The Phantom Menace (abridged audiobook)\|Abridged]]<br>• [[Star Wars - Episode I The Phantom Menace (unabridged audiobook)\|Unabridged]] |
 > | **Chronology** | |
 > | Timeline | [[32 BBY - Legends\|32 BBY]][^ERC-2] |
-> | Series | Film novelizations |
+> | Series | [[Category - Film novelizations\|Film novelizations]] |
 > | Preceded by | *[[Darth Maul - Shadow Hunter\|Darth Maul: Shadow Hunter]]* |
 > | Followed by | • *[[Jedi Apprentice Special Edition - Deceptions\|Jedi Apprentice Special Edition: Deceptions]]*<br>• [[Star Wars - Episode II Attack of the Clones (novelization)\|*Star Wars Episode II: Attack of the Clones*]] |
 
@@ -339,7 +339,7 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Episode_I_%E2%80%93_Die_dunkle_Bedrohung_(Roman%29)
 - [español](https://starwars.fandom.com/es/wiki/Star_Wars:_Episodio_I_La_Amenaza_Fantasma_(novela%29)
 - [français](https://starwars.fandom.com/fr/wiki/Star_Wars_%C3%A9pisode_I_:_La_Menace_Fant%C3%B4me_(roman%29)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I:_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90_(%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9C%E1%83%98%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I_%E2%80%94_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90_(%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9C%E1%83%98%29)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA_%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%891%EF%BC%9A%E3%83%95%E3%82%A1%E3%83%B3%E3%83%88%E3%83%A0%E3%83%BB%E3%83%A1%E3%83%8A%E3%82%B9%EF%BC%88%E5%B0%8F%E8%AA%AC%EF%BC%89)
-- [polski](https://www.ossus.pl/biblioteka/Mroczne_widmo_(ksi%C4%85%C5%BCka%29)
+- [polski](https://www.ossus.pl/biblioteka/Mroczne_widmo_(adaptacja_powie%C5%9Bciowa%29)
 - [српски / srpski](https://starwars.fandom.com/sr/wiki/Star_Wars_Episode_I:_The_Phantom_Menace_(novel%29)

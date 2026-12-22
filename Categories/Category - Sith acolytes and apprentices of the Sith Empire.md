@@ -1,11 +1,24 @@
 ---
 title: "Category:Sith acolytes and apprentices of the Sith Empire"
+aliases:
+  - "Category:Sith acolytes and apprentices of the Sith Empire"
+source: "https://starwars.fandom.com/wiki/Category:Sith_acolytes_and_apprentices_of_the_Sith_Empire"
+revision: 15592408
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith acolytes and apprentices]]"
+  - "[[Category - Sith of the resurgent Sith Empire]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Sith acolytes and apprentices of the Sith Empire.
 
-# Sith acolytes and apprentices of the Sith Empire
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Acolytes_et_Apprentis_de_l%27Empire_Sith_Ressuscit%C3%A9)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Uczniowie_i_akolici_odrodzonego_Imperium_Sith%C3%B3w)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sith_%C4%B0mparatorlu%C4%9Fu%27nun_Sith_m%C3%BCrit_ve_%C3%A7%C4%B1raklar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

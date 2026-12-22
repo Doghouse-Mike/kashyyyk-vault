@@ -1,15 +1,28 @@
 ---
 title: "Category:Individual droids"
+aliases:
+  - "Category:Individual droids"
+  - "Category:Droids"
+source: "https://starwars.fandom.com/wiki/Category:Individual_droids"
+revision: 14120553
+archived: 2026-12-22
+categories:
+  - "[[Category - Droid technology]]"
+  - "[[Category - Individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+A category for articles on individual [[Droid|droids]]. For types of droids, see [[Category - Droid models|droid models]].
 
-# Individual droids
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AA%E1%83%90%E1%83%9A%E1%83%99%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bireysel_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (197)
+## Pages in this category (211)
 
 - [[02-R0]]
 - [[3-76]]
@@ -30,6 +43,18 @@ tags:
 - [[C-85]]
 - [[C-Ratt]]
 - [[Caliginous Automaton of Tomo-Reth]]
+- [[Category - Artificial intelligences|Category:Artificial intelligences]]
+- [[Category - BDX droids|Category:BDX droids]]
+- [[Category - Droids by affiliation|Category:Droids by affiliation]]
+- [[Category - Droids by degree|Category:Droids by degree]]
+- [[Category - Droids by model|Category:Droids by model]]
+- [[Category - Droids by programming gender|Category:Droids by programming gender]]
+- [[Category - Droids by pronouns|Category:Droids by pronouns]]
+- [[Category - Droids by purpose|Category:Droids by purpose]]
+- [[Category - Junk droids|Category:Junk droids]]
+- [[Category - Manumitted droids|Category:Manumitted droids]]
+- [[Category - Prototype and experimental droids|Category:Prototype and experimental droids]]
+- [[Category - Repurposed droids|Category:Repurposed droids]]
 - [[CB-99]]
 - [[Combat-scout droid]]
 - [[Corm Vargon]]
@@ -55,6 +80,7 @@ tags:
 - [[EG-7 (droid)]]
 - [[Essay-Emthree]]
 - [[ET-2T]]
+- [[FA-26]]
 - [[Five-em]]
 - [[Fivelines]]
 - [[Flek (droid)]]
@@ -84,6 +110,7 @@ tags:
 - [[JN-47]]
 - [[JNX-09]]
 - [[JT-03]]
+- [[JX-74]]
 - [[K-2PL]]
 - [[K1-T]]
 - [[K5-A5]]
@@ -126,6 +153,7 @@ tags:
 - [[Reva Sevander's droid]]
 - [[RJ-83]]
 - [[Rodor Keen's droid]]
+- [[RT-CH8]]
 - [[Ruckle]]
 - [[Sabé's droid]]
 - [[Salju's droid]]
@@ -174,7 +202,6 @@ tags:
 - [[Unidentified droid bouncer]]
 - [[Unidentified droid captain]]
 - [[Unidentified droid Nihil]]
-- [[Unidentified droid pilot]]
 - [[Unidentified droid-assassin]]
 - [[Unidentified gold-plated droid]]
 - [[Unidentified lab assistant]]

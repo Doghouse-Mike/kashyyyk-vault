@@ -1,8 +1,8 @@
 ---
 title: "Giada Marchisio"
 source: "https://starwars.fandom.com/wiki/Giada_Marchisio"
-revision: 14232879
-archived: 2026-12-02
+revision: 15893106
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book colorists]]"
 kind: "People"
@@ -25,4 +25,5 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Giada_Marchisio)
+- [français](https://starwars.fandom.com/fr/wiki/Giada_Marchisio)
 - [Türkçe](https://starwarsturkiye.com/wiki/Giada_Marchisio)

@@ -1,11 +1,18 @@
 ---
 title: "Category:Disintegrators"
+aliases:
+  - "Category:Disintegrators"
+source: "https://starwars.fandom.com/wiki/Category:Disintegrators"
+revision: 9012929
+archived: 2026-12-21
+categories:
+  - "[[Category - Energy weaponry by technology]]"
+  - "[[Category - Weapon types]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Disintegrators
+This category is for [[Disintegrator|disintegrators]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

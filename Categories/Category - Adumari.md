@@ -1,11 +1,23 @@
 ---
 title: "Category:Adumari"
+aliases:
+  - "Category:Adumari"
+source: "https://starwars.fandom.com/wiki/Category:Adumari"
+revision: 11958496
+archived: 2026-12-21
+categories:
+  - "[[Category - Adumari culture]]"
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Inhabitants of the planet [[Adumar - Legends|Adumar]].
 
-# Adumari
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Adumari)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Adumari)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

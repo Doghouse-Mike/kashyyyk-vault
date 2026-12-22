@@ -1,11 +1,16 @@
 ---
 title: "Category:ZZip Defense Concepts products"
+aliases:
+  - "Category:ZZip Defense Concepts products"
+source: "https://starwars.fandom.com/wiki/Category:ZZip_Defense_Concepts_products"
+revision: 5844586
+archived: 2026-12-22
+categories:
+  - "[[Category - ZZip Product Concepts Limited products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# ZZip Defense Concepts products
+For all products created by [[ZZip Defense Concepts|zZip Defense Concepts]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Jake Lloyd"
 source: "https://starwars.fandom.com/wiki/Jake_Lloyd"
-revision: 15884831
-archived: 2026-12-02
+revision: 15888278
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Anakin Skywalker]]"
   - "[[Category - Star Wars Episode I - The Phantom Menace video game voice actors]]"
@@ -23,9 +23,9 @@ tags:
 > | | |
 > |---|---|
 > | **Career** | |
-> | Occupation | Actor |
+> | Occupation | [Actor](https://en.wikipedia.org/wiki/Actor)[^TPM-1] |
 
-**Jake Lloyd** played nine-year-old [[Anakin Skywalker]] in [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] and provided the voice for Anakin in a number of *[[Star Wars]]* video games.
+**Jake Lloyd** played child [[Anakin Skywalker]] in [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]][^TPM-1] and provided the voice for Anakin in a number of *[[Star Wars]]* [[Star Wars video games|video games]].[^TPM-game-2][^Racer-3]
 
 ## Works
 
@@ -73,11 +73,15 @@ tags:
 
 ## Notes and references
 
+[^TPM-1]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
+[^TPM-game-2]: [[Star Wars - Episode I The Phantom Menace (video game)|*Star Wars*: Episode I *The Phantom Menace* video game]]
+[^Racer-3]: [[Star Wars - Episode I Racer|*Star Wars*: Episode I *Racer*]]
+
 ## External links
 
+- Jake Lloyd ([@thejakelloyd](https://instagram.com/thejakelloyd)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1202-1053-39/https://www.instagram.com:443/thejakelloyd))
 - [Jake Lloyd](https://en.wikipedia.org/wiki/Jake_Lloyd) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Jake Lloyd](https://www.imdb.com/name/nm0005157) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
-- Jake Lloyd ([@thejakelloyd](https://instagram.com/thejakelloyd)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1202-1053-39/https://www.instagram.com:443/thejakelloyd/))
 
 In other languages
 

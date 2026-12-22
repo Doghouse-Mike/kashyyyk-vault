@@ -1,11 +1,16 @@
 ---
 title: "Category:Years in the Pius Dea Era"
+aliases:
+  - "Category:Years in the Pius Dea Era"
+source: "https://starwars.fandom.com/wiki/Category:Years_in_the_Pius_Dea_Era"
+revision: 15463322
+archived: 2026-12-22
+categories:
+  - "[[Category - Years by chronological era - Legends]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Years in the Pius Dea Era
+This category is for years in the [[Pius Dea Era]] ([[11,987 BBY]]–[[10,966 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

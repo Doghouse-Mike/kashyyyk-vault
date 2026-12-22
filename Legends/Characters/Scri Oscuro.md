@@ -3,8 +3,8 @@ title: "Scri Oscuro"
 aliases:
   - "Sri Oscuro"
 source: "https://starwars.fandom.com/wiki/Scri_Oscuro"
-revision: 15803596
-archived: 2026-12-03
+revision: 15899235
+archived: 2026-12-21
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -58,7 +58,7 @@ Scri Oscuro's name is misspelled "Sri Oscuro" in Cian Shee's entries in the Data
 
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/Yossarian/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/3) is defunct)
+   [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/yossarian/3) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/3) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
@@ -82,7 +82,7 @@ Scri Oscuro's name is misspelled "Sri Oscuro" in Cian Shee's entries in the Data
 [^NECNote-8]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] to [[22 BBY - Legends|22 BBY]]. The events in Kalyn Farnmir's [[Databank (original)|Databank]] entry show Agira's interrogation happening shortly before Farnmir meeting [[Cian Shee - Legends|Cian Shee]], which is shown in the film. Therefore, the events in the Databank entry must take place in 22 BBY.
 [^CSWEOutlander-9]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 431 ("Outlander Club")
 [^DBrwdate-10]: [Hyperspace Presents: What's The Story, Round 2](https://web.archive.org/web/20080419071600/https://www.starwars.com/databank/updates/news20050930.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20050930.html) is defunct)
-[^Yossarian-11]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/Yossarian/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/3) is defunct)
+[^Yossarian-11]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kalyn Farnmir and Romeo Treblanc - Better Late Than Never](https://web.archive.org/web/20080906124715/https://blogs.starwars.com/yossarian/3) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/3) is defunct)
 [^CSWECian-12]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 145 ("Shee, Cian")
 [^CSWENyrat-13]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 14 ("Agira, Nyrat")
 

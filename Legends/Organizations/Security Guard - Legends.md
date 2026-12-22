@@ -3,8 +3,8 @@ title: "Security Guard/Legends"
 aliases:
   - "Security Guard/Legends"
 source: "https://starwars.fandom.com/wiki/Security_Guard/Legends"
-revision: 15823189
-archived: 2026-12-03
+revision: 15898063
+archived: 2026-12-21
 categories:
   - "[[Category - Law enforcement occupations]]"
   - "[[Category - Legends articles]]"
@@ -65,6 +65,7 @@ Two prominent guards were killed in an [[Plot to assassinate Senator Amidala - L
 - [[Star Wars - Episode I The Phantom Menace (video game)|*Star Wars*: Episode I *The Phantom Menace* video game]]
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
 - "[[Peril on Naboo]]" — *[[Secrets of Naboo]]*
+- [[Operation - Clodhopper|Operation: Clodhopper Part II: Docking Fees]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151415/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2) is defunct)
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 - *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]*
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis on Naboo]]"
@@ -89,8 +90,7 @@ Two prominent guards were killed in an [[Plot to assassinate Senator Amidala - L
    [Panaka, Captain](https://web.archive.org/web/20110517074311/http://starwars.com/databank/character/captainpanaka/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/captainpanaka/index.html) is defunct)
 - *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*
 - [[2012 Topps Star Wars Galactic Files Series 1|2012 Topps *Star Wars* Galactic Files Series 1]] Card: Naboo Security (Factions)
-
-   [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct)
+- [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct)
 
 In other languages
 

@@ -1,20 +1,30 @@
 ---
 title: "Category:Galactic Alliance starfighter squadrons"
+aliases:
+  - "Category:Galactic Alliance starfighter squadrons"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Alliance_starfighter_squadrons"
+revision: 14443178
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Alliance military units]]"
+  - "[[Category - Starfighter squadrons by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Galactic Alliance starfighter squadrons
+This category is for [[Starfighter - Legends|starfighter]] [[Squadron - Legends|squadrons]] that served with the [[Galactic Alliance Defense Force]] and the [[Core Fleet|Galactic Alliance Core Fleet]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (31)
+## Pages in this category (34)
 
 - [[Ax Squadron]]
 - [[Blackmoon Squadron]]
 - [[Bolt Squadron (Galactic Alliance)]]
 - [[Bronzium Squadron]]
+- [[Category - Blackmoon Squadron|Category:Blackmoon Squadron]]
+- [[Category - Gray Squadron (Aleph-class)|Category:Gray Squadron (Aleph-class)]]
+- [[Category - VibroSword Squadron|Category:VibroSword Squadron]]
 - [[Dancer Squadron]]
 - [[Dark Sword]]
 - [[Duro Squadron]]

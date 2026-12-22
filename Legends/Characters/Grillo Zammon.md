@@ -1,13 +1,13 @@
 ---
 title: "Grillo Zammon"
 source: "https://starwars.fandom.com/wiki/Grillo_Zammon"
-revision: 15398297
-archived: 2026-12-02
+revision: 15893369
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Thieves]]"
+  - "[[Category - Ualaq]]"
 homeworld:
   - "[[Ando - Legends]]"
 continuity: "Legends"
@@ -23,7 +23,7 @@ tags:
 > | **Biographical information** | |
 > | Homeworld | [[Ando - Legends\|Ando]] |
 > | **Descriptive information** | |
-> | Species | [[Aqualish - Legends\|Aqualish]] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Ualaq - Legends\|Ualaq]]) |
 > | Gender | [[Gender - Legends\|Male]] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Meeko Ghintee]] |

@@ -7,8 +7,8 @@ aliases:
   - "Star Wars: Knights of the Old Republic 7"
   - "Star Wars: Knights of the Old Republic 7: Flashpoint, Part 1"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_7"
-revision: 14755526
-archived: 2026-12-02
+revision: 15893512
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -133,7 +133,7 @@ Miscellanea
 ## External links
 
 - [Star Wars: Knights of the Old Republic #7](https://www.darkhorse.com/Comics/12-893/Star-Wars-Knights-of-the-Old-Republic-7) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629105023/https://www.darkhorse.com/Comics/12-893/Star-Wars-Knights-of-the-Old-Republic-7))
-- [*Star Wars: Knights of the Old Republic #7*](https://www.farawaypress.com/comics/swknights/swkotor07.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170921065036/https://www.farawaypress.com/comics/swknights/swkotor07.html))
+- [*Star Wars: Knights of the Old Republic #7*](https://www.farawaypress.com/comics/swknights/swkotor07.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170921065036/https://www.farawaypress.com/comics/swknights/swkotor07.html))
 
 In other languages
 

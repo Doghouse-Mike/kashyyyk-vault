@@ -1,15 +1,29 @@
 ---
 title: "Category:Holidays"
+aliases:
+  - "Category:Holidays"
+source: "https://starwars.fandom.com/wiki/Category:Holidays"
+revision: 12468433
+archived: 2026-12-21
+categories:
+  - "[[Category - Cultural events]]"
+  - "[[Category - Days]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Holiday (disambiguation)|holidays]].
 
-# Holidays
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Feiertage)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Fiestas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%A6%E1%83%94%E1%83%A1%E1%83%90%E1%83%A1%E1%83%AC%E1%83%90%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Tatiller)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (92)
+## Pages in this category (106)
 
 - [[All-Species Week]]
 - [[Ayanee Farming Cluster harvest gala]]
@@ -19,6 +33,20 @@ tags:
 - [[Boonta Eve]]
 - [[Boonta Eve - Legends|Boonta Eve/Legends]]
 - [[Calladus Festival]]
+- [[Category - Alderaanian holidays|Category:Alderaanian holidays]]
+- [[Category - Alliance to Restore the Republic holidays|Category:Alliance to Restore the Republic holidays]]
+- [[Category - Brentaal IV holidays|Category:Brentaal IV holidays]]
+- [[Category - Corellian holidays|Category:Corellian holidays]]
+- [[Category - Ewok holidays|Category:Ewok holidays]]
+- [[Category - Galactic Empire holidays|Category:Galactic Empire holidays]]
+- [[Category - Galactic Republic holidays|Category:Galactic Republic holidays]]
+- [[Category - Gungan holidays|Category:Gungan holidays]]
+- [[Category - Keshiri holidays|Category:Keshiri holidays]]
+- [[Category - Lost Tribe of Sith holidays|Category:Lost Tribe of Sith holidays]]
+- [[Category - Naboo holidays|Category:Naboo holidays]]
+- [[Category - New Republic holidays|Category:New Republic holidays]]
+- [[Category - Saheelindeel holidays|Category:Saheelindeel holidays]]
+- [[Category - Tapani sector holidays|Category:Tapani sector holidays]]
 - [[Christmas]]
 - [[Conception Day]]
 - [[Concert of the Winds - Legends|Concert of the Winds/Legends]]

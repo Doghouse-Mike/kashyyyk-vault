@@ -3,8 +3,8 @@ title: "Community"
 aliases:
   - "Jedi-Sith clones"
 source: "https://starwars.fandom.com/wiki/Community"
-revision: 14587080
-archived: 2026-12-02
+revision: 15905860
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Unknown Regions organizations]]"
@@ -15,7 +15,7 @@ tags:
 ---
 The **Community**, also known as the **Jedi-Sith clones**, were a group of [[Cloning - Legends|clone]] [[Human - Legends|humans]] created in a top-secret [[Galactic Empire - Legends|Imperial]] facility under [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]] on a [[Frozen moon]] in the [[Unknown Regions - Legends|Unknown Regions]]. They were created using the DNA of [[Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] and that of various [[Jedi - Legends|Jedi]] and [[Sith - Legends|Sith]], including [[Kam Solusar]], [[Jaden Korr]], [[Lumiya]], [[Kyle Katarn]] and possibly [[Mara Jade Skywalker]] and [[Lassin]]. Their creation was supervised by [[Dr. Gray]].[^Cross-1]
 
-These clones were kept in isolation, which contributed to their slow descent into [[Clone madness|madness]]. Over time, they gathered spare parts and were able to create [[Lightsaber - Legends|lightsabers]]. The clones soon rebelled, killing the entire science team and [[Stormtrooper - Legends|stormtrooper]] detachment. The clones remained in the lower levels of the facility until [[41 ABY]], when Jaden Korr and [[Khedryn Faal]] stumbled upon them while following one of Korr's [[Force vision - Legends|Force vision]], and by the [[Anzat (species)|Anzat]] [[Assassin - Legends|assassin]] [[Kell Douro]]. Korr killed [[Alpha (clone)|Alpha]], a clone of Kam Solusar, before the rest of the clones and their progeny escaped from the moon using Douro's ship, the [[Predator (Kell Douro's ship)|*Predator*]]. There were at least ten clones on the ship when it escaped.[^Cross-1]
+These clones were kept in isolation, which contributed to their slow descent into [[Clone madness - Legends|madness]]. Over time, they gathered spare parts and were able to create [[Lightsaber - Legends|lightsabers]]. The clones soon rebelled, killing the entire science team and [[Stormtrooper - Legends|stormtrooper]] detachment. The clones remained in the lower levels of the facility until [[41 ABY]], when Jaden Korr and [[Khedryn Faal]] stumbled upon them while following one of Korr's [[Force vision - Legends|Force vision]], and by the [[Anzat (species)|Anzat]] [[Assassin - Legends|assassin]] [[Kell Douro]]. Korr killed [[Alpha (clone)|Alpha]], a clone of Kam Solusar, before the rest of the clones and their progeny escaped from the moon using Douro's ship, the [[Predator (Kell Douro's ship)|*Predator*]]. There were at least ten clones on the ship when it escaped.[^Cross-1]
 
 ## Community members
 

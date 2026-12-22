@@ -1,8 +1,8 @@
 ---
 title: "Alluvial compressor"
 source: "https://starwars.fandom.com/wiki/Alluvial_compressor"
-revision: 15793809
-archived: 2026-12-02
+revision: 15898738
+archived: 2026-12-21
 categories:
   - "[[Category - Engine components]]"
   - "[[Category - Legends articles]]"
@@ -19,7 +19,7 @@ tags:
 
 The **alluvial compressor** was a component of the [[J-77 'Event Horizon' sublight engine - Legends|J-77 Event Horizon]] [[Sublight engine - Legends|sublight engines]], which was used by the [[RZ-1 A-wing interceptor - Legends|RZ-1 A-wing interceptor]] [[Starfighter - Legends|starfighter]].[^Bacta-1]
 
-In [[7 ABY - Legends|7 ABY]],[^TERC-2] a micrometeorite damaged the alluvial compressor in one of the engines on [[Ace Squadron (New Republic)|Ace Squadron]] [[Pilot - Legends|pilot]] Linna's A-wing, causing an unstart that disrupted the synchronization between the starfighter's twin engines due to the loss of pressure in the reaction chamber.[^Bacta-1]
+In [[7 ABY - Legends|7 ABY]],[^TERC-2] a micrometeorite damaged the alluvial compressor in one of the engines on [[Ace Squadron (New Republic)|Ace Squadron]] [[Pilot - Legends|pilot]] [[Linna]]'s A-wing, causing an unstart that disrupted the synchronization between the starfighter's twin engines due to the loss of pressure in the reaction chamber.[^Bacta-1]
 
 ## Appearances
 

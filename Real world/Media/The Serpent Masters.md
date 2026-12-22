@@ -1,8 +1,8 @@
 ---
 title: "The Serpent Masters"
 source: "https://starwars.fandom.com/wiki/The_Serpent_Masters"
-revision: 15512930
-archived: 2026-12-03
+revision: 15905925
+archived: 2026-12-21
 categories:
   - "[[Category - 1981 releases]]"
   - "[[Category - Legends media]]"
@@ -94,7 +94,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor - Legends\|Armor]]   - [[Stormtrooper armor - Legends\|Stormtrooper armor]] - [[Cutting torch - Legends\|Cutting torch]] - [[Disrupter ray]] (First appearance) - [[Lightsaber - Legends\|Lightsaber]] - [[Power lance]] (First appearance) - [[E-11 blaster rifle - Legends\|E-11 blaster rifle]] (Star Wars scrapbook section only) (Identified as "Stormtrooper Laser gun") - [[DL-44 heavy blaster pistol - Legends\|DL-44 heavy blaster pistol]] (Star Wars scrapbook section only) - [[Bowcaster - Legends\|Bowcaster]] (Star Wars scrapbook section only) |
+| - [[Armor - Legends\|Armor]]   - [[Stormtrooper armor - Legends\|Stormtrooper armor]] - [[Cutting torch - Legends\|Cutting torch]] - [[Disrupter ray]] (First appearance) - [[Lightsaber - Legends\|Lightsaber]] - [[Power lance - Legends\|Power lance]] (First appearance) - [[E-11 blaster rifle - Legends\|E-11 blaster rifle]] (Star Wars scrapbook section only) (Identified as "Stormtrooper Laser gun") - [[DL-44 heavy blaster pistol - Legends\|DL-44 heavy blaster pistol]] (Star Wars scrapbook section only) - [[Bowcaster - Legends\|Bowcaster]] (Star Wars scrapbook section only) |
 | --- |
 
 Miscellanea

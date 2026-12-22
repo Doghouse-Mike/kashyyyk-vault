@@ -1,8 +1,8 @@
 ---
 title: "Holowan Laboratories massacre"
 source: "https://starwars.fandom.com/wiki/Holowan_Laboratories_massacre"
-revision: 15813245
-archived: 2026-12-02
+revision: 15894211
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of the Imperial Era]]"
   - "[[Category - Canon articles]]"
@@ -28,7 +28,7 @@ tags:
 > ―IG-88
 >
 
-A **massacre** occured[^CVD-2] at the [[Holowan Laboratories]][^Updated-and-Expanded-3] shortly after the [[Clone Wars]].[^Creation-5] According to legend, the [[Droid|droids]] were created as part of a secret [[Galactic Empire|Imperial]] project[^Helmet-Collection-1] known as the [[Project Phlutdroid]].[^Droids-Encyclopedia-6] The first [[IG-88 assassin droid]] transferred its consciousness into the other three [[Assassin droid|assassin droids]].[^Helmet-Collection-1] A set of five identical droids slaughtered their constructors,[^CVD-2] in part due to their incomplete programming,[^USW-NE-7] and escaped their [[Unidentified laboratories (Holowan Laboratories)|laboratories]] into [[The galaxy|the galaxy]].[^CVD-2]
+A **massacre** occurred[^CVD-2] at the [[Holowan Laboratories]][^Updated-and-Expanded-3] shortly after the [[Clone Wars]].[^Creation-5] According to legend, the [[Droid|droids]] were created as part of a secret [[Galactic Empire|Imperial]] project[^Helmet-Collection-1] known as the [[Project Phlutdroid]].[^Droids-Encyclopedia-6] The first [[IG-88 assassin droid]] transferred its consciousness into the other three [[Assassin droid|assassin droids]].[^Helmet-Collection-1] A set of five identical droids slaughtered their constructors,[^CVD-2] in part due to their incomplete programming,[^USW-NE-7] and escaped their [[Unidentified laboratories (Holowan Laboratories)|laboratories]] into [[The galaxy|the galaxy]].[^CVD-2]
 
 After the massacre, [[IG-88B]]'s incompletely formed identity led to its obsession with hunting and killing.[^CVD-2] It played its part by becoming a [[Bounty hunter|bounty hunter]] to draw attention away from [[IG-88A]], who embarked on a plan to [[IG-88A's plan to overthrow organic life|overthrow organic life]].[^Helmet-Collection-1]
 

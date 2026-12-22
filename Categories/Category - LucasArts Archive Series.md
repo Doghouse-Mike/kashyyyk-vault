@@ -1,11 +1,21 @@
 ---
 title: "Category:LucasArts Archive Series"
+aliases:
+  - "Category:LucasArts Archive Series"
+source: "https://starwars.fandom.com/wiki/Category:LucasArts_Archive_Series"
+revision: 15390173
+archived: 2026-12-22
+categories:
+  - "[[Category - LucasArts games]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star Wars video games|video games]] from the [[LucasArts Archive Series]].
 
-# LucasArts Archive Series
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:LucasArts_Archive_Series)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

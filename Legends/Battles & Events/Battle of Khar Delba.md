@@ -1,8 +1,8 @@
 ---
 title: "Battle of Khar Delba"
 source: "https://starwars.fandom.com/wiki/Battle_of_Khar_Delba"
-revision: 15795417
-archived: 2026-12-02
+revision: 15888445
+archived: 2026-12-21
 categories:
   - "[[Category - Battles during the Manderon Period]]"
   - "[[Category - Battles during the post-Manderon period]]"
@@ -118,6 +118,7 @@ The Battle of Khar Delba, a conflict in which Naga Sadow manages to secure contr
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[The Dark Side Sourcebook]]*
 - *[[The New Essential Guide to Characters]]*
+- [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
 - *[[The New Essential Chronology]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

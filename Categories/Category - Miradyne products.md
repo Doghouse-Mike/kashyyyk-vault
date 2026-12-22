@@ -1,11 +1,16 @@
 ---
 title: "Category:Miradyne products"
+aliases:
+  - "Category:Miradyne products"
+source: "https://starwars.fandom.com/wiki/Category:Miradyne_products"
+revision: 10239817
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Miradyne products
+This category is for products from [[Miradyne]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

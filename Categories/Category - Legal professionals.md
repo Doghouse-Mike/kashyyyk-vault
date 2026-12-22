@@ -1,15 +1,27 @@
 ---
 title: "Category:Legal professionals"
+aliases:
+  - "Category:Legal professionals"
+source: "https://starwars.fandom.com/wiki/Category:Legal_professionals"
+revision: 12294079
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+  - "[[Category - Law]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Lawyers, judges, and other individuals involved in the legal profession.
 
-# Legal professionals
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yasal_uzmanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (87)
+## Pages in this category (89)
 
 - [[Ahalas Svindren]]
 - [[Ana Vitorrian]]
@@ -23,6 +35,8 @@ tags:
 - [[Bwa'lass]]
 - [[C-class VoxPop advocate droid]]
 - [[C4LR litigation droid]]
+- [[Category - Expeditors|Category:Expeditors]]
+- [[Category - Four Sages of Dwartii|Category:Four Sages of Dwartii]]
 - [[Dar Champion]]
 - [[Darrien Muskray]]
 - [[Doolb Snoil]]

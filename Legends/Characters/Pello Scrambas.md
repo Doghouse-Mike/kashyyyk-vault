@@ -7,8 +7,8 @@ aliases:
   - "Pello Scambras"
   - "Scrambas"
 source: "https://starwars.fandom.com/wiki/Pello_Scrambas"
-revision: 15805625
-archived: 2026-12-02
+revision: 15898982
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaan military personnel]]"
   - "[[Category - Alderaanians]]"
@@ -91,14 +91,13 @@ For chronicling the early stages of the Clone Wars, Hennessy drew inspiration fr
 - [Episode IV Visual Guide — Chapter 3: Imperial Boarding Party](https://web.archive.org/web/20070703151154/https://www.starwars.com/episode-iv/explore/visualguides/chp03.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iv/explore/visualguides/chp03.html) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/QuentinGeorge/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/QuentinGeorge/3) is defunct)
+   [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/quentingeorge/3) — [[Darth NTM]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/quentingeorge/3) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Scrambas, Pello](https://web.archive.org/web/20100918105632/http://starwars.com/databank/character/pelloscambras/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/pelloscambras/index.html) is defunct)
 - [[The Official Star Wars Fact File Part 13|*The Official Star Wars Fact File Part* 13]] 0 ABY 1-6: Crisis on *Tantive IV*
-
-   [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct) (Video clip only)
+- [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct) (Video clip only)
 - [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 12: Tales of the New Republic](https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-part-12-tales-of-the-new-republic) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170730010528/https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-part-12-tales-of-the-new-republic))
 
 ## Notes and references
@@ -117,9 +116,9 @@ For chronicling the early stages of the Clone Wars, Hennessy drew inspiration fr
 [^ff-12]: [[The Official Star Wars Fact File 69|*The Official Star Wars Fact File* 69]]
 [^Aficionado-13]: [AFICIONADO CLASSIC BEHIND THE SCENES INFO PART FOUR](https://starwarsaficionado.blogspot.com/2013/02/aficionado-classic-behind-scenes-info_16.html) — [Star Wars Aficionado Magazine](https://starwarsaficionado.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([backup link](https://web.archive.org/web/20160818210731/https://starwarsaficionado.blogspot.com/2013/02/aficionado-classic-behind-scenes-info_16.html))
 [^TMOSW-14]: *[[The Making of Star Wars - The Definitive Story Behind the Original Film|The Making of Star Wars: The Definitive Story Behind the Original Film]]*
-[^blog-15]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/QuentinGeorge/3) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/QuentinGeorge/3) is defunct)
+[^blog-15]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Pello Scrambas…uh….Scambras….whatever - Behind the Scenes](https://web.archive.org/web/20070912024507/https://blogs.starwars.com/quentingeorge/3) — [[Darth NTM]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/quentingeorge/3) is defunct)
 [^swe-16]: *[[Star Wars Encyclopedia]]*
-[^Date-17]: The [[The Official Star Wars Fact File 2|second issue]] of the [[De Agostini]] magazine *[[The Official Star Wars Fact File]]* was set to be published on [[January 9]], [[2002]], according to  [Star Wars Fact Files Available in UK](http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp) by Thomas on [[TheForce.net]] ([[December 27]], [[2001]]) ([backup link](https://web.archive.org/web/20220604071457/http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp)). Additionally, the series announcement on  [First Look: DeAgostini *Star Wars* Fact Files](https://web.archive.org/web/20050209010448/https://www.starwars.com/eu/lit/ref/news20010317.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/news20010317.html) is defunct) states that the magazine was to be published weekly. Therefore, it can be calculated that [[The Official Star Wars Fact File 71|*The Official Star Wars Fact File* 71]] was published around [[May 7]], [[2003]].
+[^Date-17]: The [[The Official Star Wars Fact File 2|second issue]] of the [[DeAgostini|De Agostini]] magazine *[[The Official Star Wars Fact File]]* was set to be published on [[January 9]], [[2002]], according to  [Star Wars Fact Files Available in UK](http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp) by Thomas on [[TheForce.net]] ([[December 27]], [[2001]]) ([backup link](https://web.archive.org/web/20220604071457/http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp)). Additionally, the series announcement on  [First Look: DeAgostini *Star Wars* Fact Files](https://web.archive.org/web/20050209010448/https://www.starwars.com/eu/lit/ref/news20010317.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/news20010317.html) is defunct) states that the magazine was to be published weekly. Therefore, it can be calculated that [[The Official Star Wars Fact File 71|*The Official Star Wars Fact File* 71]] was published around [[May 7]], [[2003]].
 [^FF71-18]: [[The Official Star Wars Fact File 71|*The Official Star Wars Fact File* 71]] CRI 5-6: Crisis on the *Tantive IV*
 
 ## External links

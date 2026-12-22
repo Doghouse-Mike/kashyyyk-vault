@@ -3,8 +3,8 @@ title: "The Archive"
 aliases:
   - "Cere Junda's archive"
 source: "https://starwars.fandom.com/wiki/The_Archive"
-revision: 15820540
-archived: 2026-12-03
+revision: 15887734
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedha locations]]"

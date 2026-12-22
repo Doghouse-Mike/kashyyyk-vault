@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Humbarine"
+aliases:
+  - "Category:Battles of Humbarine"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Humbarine"
+revision: 13079479
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Humbarine sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Humbarine
+Battles, missions, conflicts, etc. on or around [[Humbarine - Legends|Humbarine]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

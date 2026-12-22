@@ -3,8 +3,8 @@ title: "Venco Autem"
 aliases:
   - "Venco"
 source: "https://starwars.fandom.com/wiki/Venco_Autem"
-revision: 15610881
-archived: 2026-12-03
+revision: 15893981
+archived: 2026-12-21
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Coruscanti]]"
@@ -64,6 +64,7 @@ As soon as Venco was implicated in the plot, Sagoro was taken off the case as th
 
 ## Sources
 
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

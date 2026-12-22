@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Adventures (2020) 8"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_8"
-revision: 15408995
-archived: 2026-12-03
+revision: 15900072
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -20,6 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Writer | • [[Sam Maggs]][^IDW-1]<br>• [[Danny Lore]][^IDW-1] |
 > | Penciller | • [[Liana Kangas]][^IDW-1]<br>• [[Arianna Florean]][^IDW-1] |
+> | Letterer | [[Johanna Nattalie]] |
 > | Cover artist | [[Francesco Francavilla]][^IDW-1] |
 > | **Publication information** | |
 > | Publisher | [[IDW Publishing]][^IDW-1] |

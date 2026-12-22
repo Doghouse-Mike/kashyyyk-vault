@@ -3,8 +3,8 @@ title: "Anaxes/Legends"
 aliases:
   - "Anaxes/Legends"
 source: "https://starwars.fandom.com/wiki/Anaxes/Legends"
-revision: 15878520
-archived: 2026-12-02
+revision: 15901311
+archived: 2026-12-21
 categories:
   - "[[Category - Axum system locations]]"
   - "[[Category - Core Founders]]"
@@ -209,7 +209,6 @@ In [[May]] [[2014]], [[Brent Friedman]], a writer for the *[[Star Wars - The Clo
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - *[[SkyeWalkers - A Clone Wars Story|SkyeWalkers: A Clone Wars Story]]* (Mentioned only)
 - *[[Republic Commando - Order 66|Republic Commando: Order 66]]*
 - *[[Star Wars - Empire at War|Star Wars: Empire at War]]* (First appearance)
@@ -265,4 +264,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Anaxes/Legendy)
 
 - Related categories:
-- Anaxes locations
+- [[Category - Anaxes locations|Anaxes locations]]

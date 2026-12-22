@@ -3,8 +3,8 @@ title: "Kithaba/Legends"
 aliases:
   - "Kithaba/Legends"
 source: "https://starwars.fandom.com/wiki/Kithaba/Legends"
-revision: 15774794
-archived: 2026-12-02
+revision: 15887665
+archived: 2026-12-21
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -79,6 +79,7 @@ The original [[Kenner Products|Kenner]] Barada action figure was sculpted to loo
 - *[[Return of the Jedi Dot-to-Dot Fun]]* (Picture only)
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Jabba's Palace Limited]]* Card: [Kithaba](https://res.starwarsccg.org/cardlists/images/starwars/JabbasPalace-Dark/large/kithaba.gif) ([backup link](https://web.archive.org/web/20220801203150/https://res.starwarsccg.org/cardlists/images/starwars/JabbasPalace-Dark/large/kithaba.gif)) (First identified as Kithaba)
 - *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
+- [Episode VI Classic Moment - More Tentacles](https://web.archive.org/web/20051202042257/https://www.starwars.com/episode-vi/explore/classic/2000/06/classic20000619.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-vi/explore/classic/2000/06/classic20000619.html) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [Jabba's Skiff Guards](https://web.archive.org/web/20120504152912/https://blogs.starwars.com/holocron/27/comments) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/27/comments) is defunct)
@@ -86,7 +87,7 @@ The original [[Kenner Products|Kenner]] Barada action figure was sculpted to loo
 
    [Mistaken Identities](https://web.archive.org/web/20070308212757/https://blogs.starwars.com/holocron/29/comments) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/29/comments) is defunct)
 - *[[The New Essential Guide to Alien Species]]*
-- *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 220 ("Kithaba")
+- *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - The Vintage Collection|Star Wars: The Vintage Collection]]* (Pack: [#056: Kithaba (Skiff Guard)](https://www.rebelscum.com/VC56_KITHABA.asp))  ([backup link](https://web.archive.org/web/20230128075120/https://www.rebelscum.com/VC56_KITHABA.asp))
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [9496 Desert Skiff](https://brickipedia.fandom.com/wiki/9496_Desert_Skiff))
 - *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*

@@ -1,8 +1,8 @@
 ---
 title: "May 6"
 source: "https://starwars.fandom.com/wiki/May_6"
-revision: 15798537
-archived: 2026-12-02
+revision: 15891299
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -11,7 +11,8 @@ tags:
 ---
 **May 6** is the 126th day of the year (127th in leap years). There are 239 days remaining.
 
-- [[1960s#1964|1964]] – [[Lars Mikkelsen]] is born.[^Lars-Mikkelsen-1]
+- [[1940s#1948|1948]] – [[David Michelinie]] is born.[^David-Michelinie-1]
+- [[1960s#1964|1964]] – [[Lars Mikkelsen]] is born.[^Lars-Mikkelsen-2]
 - [[1997]] – *[[The Art of Star Wars Episode VI - Return of the Jedi|The Art of Star Wars Episode VI: Return of the Jedi]]* published.
 - [[1998]] – [[Star Wars - Tales of the Jedi – The Fall of the Sith Empire (trade paperback)|*Tales of the Jedi — The Fall of the Sith Empire* trade paperback]] published.
 - 1998 – [[X-Wing Rogue Squadron 31|*X-Wing Rogue Squadron* 31]] published.
@@ -34,7 +35,8 @@ tags:
 
 ## Notes and references
 
-[^Lars-Mikkelsen-1]: [New Star Wars Filmmakers, Star Wars Day Fun, and More!](https://www.youtube.com/watch?v=L-qlAozbdZU) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200507190629/https://www.youtube.com/watch?v=L-qlAozbdZU))
+[^David-Michelinie-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^Lars-Mikkelsen-2]: [New Star Wars Filmmakers, Star Wars Day Fun, and More!](https://www.youtube.com/watch?v=L-qlAozbdZU) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200507190629/https://www.youtube.com/watch?v=L-qlAozbdZU))
 
 ## External links
 

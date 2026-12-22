@@ -1,11 +1,17 @@
 ---
 title: "Category:Man-of-war classes"
+aliases:
+  - "Category:Man-of-war classes"
+source: "https://starwars.fandom.com/wiki/Category:Man-of-war_classes"
+revision: 14088365
+archived: 2026-12-22
+categories:
+  - "[[Category - Chiss starship classes]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Man-of-war classes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Unidentified Blenjeel shipwreck survivor"
 aliases:
   - "Blenjeel shipwreck survivor"
 source: "https://starwars.fandom.com/wiki/Unidentified_Blenjeel_shipwreck_survivor"
-revision: 15631019
-archived: 2026-12-03
+revision: 15899582
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"

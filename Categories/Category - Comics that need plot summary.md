@@ -1,15 +1,17 @@
 ---
 title: "Category:Comics that need plot summary"
+aliases:
+  - "Category:Comics that need plot summary"
+source: "https://starwars.fandom.com/wiki/Category:Comics_that_need_plot_summary"
+revision: 14711811
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Comics that need plot summary
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,181)
+## Pages in this category (1,187)
 
 - [[101 Battle Neks]]
 - [[A Creature in the Stars!]]
@@ -65,6 +67,7 @@ tags:
 - [[Beach Battle]]
 - [[Beast of the Water]]
 - [[Best Birthday Ever]]
+- [[Best Empire Day Ever!]]
 - [[Best. Flight. Ever!]]
 - [[Betrayal!]]
 - [[Bird Attack]]
@@ -146,6 +149,7 @@ tags:
 - [[Confronting Kylo]]
 - [[Corellian Run (comic story)]]
 - [[Costume Calamity]]
+- [[Crab Invaders!]]
 - [[Crimson Empire 0]]
 - [[Crimson Empire II - Council of Blood 1|Crimson Empire II: Council of Blood 1]]
 - [[Crimson Empire II - Council of Blood 2|Crimson Empire II: Council of Blood 2]]
@@ -462,6 +466,7 @@ tags:
 - [[Heir to the Empire 5]]
 - [[Heir to the Empire 6]]
 - [[Hide-and-snow-seek]]
+- [[Hiding in the Dark]]
 - [[High Spirits]]
 - [[Hostages on Takodana]]
 - [[Hostile Terrain]]
@@ -979,6 +984,7 @@ tags:
 - [[The Big Rush]]
 - [[The Book of Ajax]]
 - [[The Bounty Hunters - Kenix Kil|The Bounty Hunters: Kenix Kil]]
+- [[The Bounty on Boba]]
 - [[The Bridge]]
 - [[The Calamitous Commandos]]
 - [[The Carbonite Collection]]
@@ -1007,9 +1013,5 @@ tags:
 - [[The Droid Distraction]]
 - [[The Droid Heist]]
 - [[The Duty]]
-- [[The Emperor's New Cloaks]]
-- [[The Empire Attacks]]
-- [[The Empire Strikes Back Annual No. 2]]
-- [[The Endless Mercy]]
 
-*…and 181 more — see this note's backlinks.*
+*…and 187 more — see this note's backlinks.*

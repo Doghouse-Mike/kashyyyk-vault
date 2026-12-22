@@ -1,11 +1,17 @@
 ---
 title: "Category:Plasma disruptors"
+aliases:
+  - "Category:Plasma disruptors"
+source: "https://starwars.fandom.com/wiki/Category:Plasma_disruptors"
+revision: 4732428
+archived: 2026-12-22
+categories:
+  - "[[Category - Disruptor weaponry]]"
+  - "[[Category - Plasma weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plasma disruptors
+Plasma disruptor
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Shel Jelavan"
 aliases:
   - "Shel"
 source: "https://starwars.fandom.com/wiki/Shel_Jelavan"
-revision: 15355949
-archived: 2026-12-03
+revision: 15893498
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -245,11 +245,11 @@ Jelavan next appeared, in voice only, in [[Knights of the Old Republic 46|*Knigh
 [^Demon-1-19]: [[Knights of the Old Republic 47|*Knights of the Old Republic* 47]]
 [^Demon-3-20]: [[Knights of the Old Republic 49|*Knights of the Old Republic* 49]]
 [^Demon-4-21]: [[Knights of the Old Republic 50|*Knights of the Old Republic* 50]]
-[^Miller23-22]: [*Star Wars: Knights of the Old Republic #23*](https://www.farawaypress.com/comics/swknights/swkotor23.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160314120433/https://www.farawaypress.com/comics/swknights/swkotor23.html))
+[^Miller23-22]: [*Star Wars: Knights of the Old Republic #23*](https://www.farawaypress.com/comics/swknights/swkotor23.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160314120433/https://www.farawaypress.com/comics/swknights/swkotor23.html))
 [^DH-23]: [Star Wars: Knights of the Old Republic #1](https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200218120523/https://www.darkhorse.com/Comics/12-857/Star-Wars-Knights-of-the-Old-Republic-1))
-[^Miller24-24]: [*Star Wars: Knights of the Old Republic #24*](https://www.farawaypress.com/comics/swknights/swkotor24.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211121429/https://www.farawaypress.com/comics/swknights/swkotor24.html))
-[^Miller25-25]: [*Star Wars: Knights of the Old Republic #25*](https://www.farawaypress.com/comics/swknights/swkotor25.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211080433/https://www.farawaypress.com/comics/swknights/swkotor25.html))
-[^Miller46-26]: [*Star Wars: Knights of the Old Republic #46*](https://www.farawaypress.com/comics/swknights/swkotor46.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211193525/https://www.farawaypress.com/comics/swknights/swkotor46.html))
+[^Miller24-24]: [*Star Wars: Knights of the Old Republic #24*](https://www.farawaypress.com/comics/swknights/swkotor24.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211121429/https://www.farawaypress.com/comics/swknights/swkotor24.html))
+[^Miller25-25]: [*Star Wars: Knights of the Old Republic #25*](https://www.farawaypress.com/comics/swknights/swkotor25.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211080433/https://www.farawaypress.com/comics/swknights/swkotor25.html))
+[^Miller46-26]: [*Star Wars: Knights of the Old Republic #46*](https://www.farawaypress.com/comics/swknights/swkotor46.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211193525/https://www.farawaypress.com/comics/swknights/swkotor46.html))
 
 In other languages
 

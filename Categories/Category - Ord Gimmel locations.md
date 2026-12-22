@@ -1,11 +1,18 @@
 ---
 title: "Category:Ord Gimmel locations"
+aliases:
+  - "Category:Ord Gimmel locations"
+source: "https://starwars.fandom.com/wiki/Category:Ord_Gimmel_locations"
+revision: 14928133
+archived: 2026-12-22
+categories:
+  - "[[Category - Ado sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ord Gimmel locations
+For locations on the [[Planet - Legends|planet]] [[Ord Gimmel - Legends|Ord Gimmel]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

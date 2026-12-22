@@ -1,11 +1,21 @@
 ---
 title: "Category:Caphex"
+aliases:
+  - "Category:Caphex"
+source: "https://starwars.fandom.com/wiki/Category:Caphex"
+revision: 13345598
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Caphex]].
 
-# Caphex
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%A4%E1%83%94%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

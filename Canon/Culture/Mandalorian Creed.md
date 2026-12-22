@@ -1,8 +1,8 @@
 ---
 title: "Mandalorian Creed"
 source: "https://starwars.fandom.com/wiki/Mandalorian_Creed"
-revision: 15713519
-archived: 2026-12-02
+revision: 15892918
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mandalorian laws and acts]]"
@@ -58,6 +58,8 @@ The Creed required Mandalorian [[Bounty hunter|bounty hunter]] [[Din Djarin]] to
 After Djarin agreed to help [[Daimyo]] [[Boba Fett]] in his [[War against the Pykes|war]] against the [[Pyke Syndicate]], he refused to abandon Fett, even when Fett suggested that he should leave because their forces were drastically outnumbered. Djarin stated that it was against the Creed to go back on his word, and he was willing to stay even if it resulted in his death.[^Name-of-Honor-6]
 
 Later, [[Ragnar Vizsla|Ragnar]] recited the words of the Creed on a [[Armorer's planet|desert planet]].[^Chapter-17-2] Djarin eventually bathed in the Living Waters and recited the words of the Creed. Kryze also bathed in the Waters to save Djarin from drowning, making both of them redeemed according to the Creed.[^Chapter-19-9] After rejoining [[The Tribe|the Tribe]], Djarin wanted Grogu to participate in a training session, although he was too young to speak the Creed and wear a helmet. Ragnar claimed that if he was too young to wear an helmet, then he was too young to fight, to which Djarin quoted from the Creed: "one does not speak unless one knows." Grogu eventually had beaten Ragnar, and Ragnar's father [[Paz Vizsla]] repeated the phrase "one doesn't speak unless one knows" as a lesson for the foundling. Kryze later saved the foundling Ragnar from a [[Canyon raptor|canyon raptor]], which earned her the highest honor of the Creed, saving a foundling.[^Chapter-20-3]
+
+During his a struggle with the [[Hutt's dragonsnake|Dragonsnake]], Djarin is inflicted with a poisonous bite, before making his escape. Despite prompting Grogu to leave with the Anzellans, the foundling chooses to remain behind, managing to save Djarin from harm as the Mandalorian succumbs to the poison. For several days Grogu keeps his father figure hidden from the [[Hutt Clan]] mercenaries, until [[Gatori]] provides an antidote. Once fully recovered, Djarin thanks Grogu, highlighting the importance of foundlings taking care of their elders.
 
 ## Behind the scenes
 

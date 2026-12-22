@@ -1,15 +1,24 @@
 ---
 title: "Category:2016 releases"
+aliases:
+  - "Category:2016 releases"
+source: "https://starwars.fandom.com/wiki/Category:2016_releases"
+revision: 15809183
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# 2016 releases
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:2016_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:2016_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (439)
+## Pages in this category (442)
 
 - [[2016 Topps Star Wars Card Trader]]
 - [[2016 Topps Star Wars Evolution]]
@@ -56,6 +65,8 @@ tags:
 - [[Carcassonne - Star Wars – Erweiterung 1|Carcassonne: Star Wars – Erweiterung 1]]
 - [[Catalyst - A Rogue One Novel|Catalyst: A Rogue One Novel]]
 - [[Catalyst - A Rogue One Novel (audiobook)|Catalyst: A Rogue One Novel (audiobook)]]
+- [[Category - 2016 articles and stories|Category:2016 articles and stories]]
+- [[Category - 2016 miscellaneous releases|Category:2016 miscellaneous releases]]
 - [[Chaos at the Castle]]
 - [[Clue - Star Wars|Clue: Star Wars]]
 - [[Coffret Star Wars 2 - Les Ennemis|Coffret Star Wars 2 : Les Ennemis]]
@@ -348,6 +359,7 @@ tags:
 - [[Star Wars - Kanan Omnibus|Star Wars: Kanan Omnibus]]
 - [[Star Wars - Kanan Vol. 2 — First Blood|Star Wars: Kanan Vol. 2 — First Blood]]
 - [[Star Wars - Lando (trade paperback)|Star Wars: Lando (trade paperback)]]
+- [[Star Wars - Les Années Lucasfilm Magazine 1995-2009|Star Wars: Les Années Lucasfilm Magazine 1995-2009]]
 - [[Star Wars - Manuel du Padawan|Star Wars: Manuel du Padawan]]
 - [[Star Wars - Manuel du Stormtrooper|Star Wars: Manuel du Stormtrooper]]
 - [[Star Wars - Obi-Wan and Anakin (trade paperback)|Star Wars: Obi-Wan and Anakin (trade paperback)]]

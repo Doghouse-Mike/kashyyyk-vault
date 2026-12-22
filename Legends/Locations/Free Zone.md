@@ -1,8 +1,8 @@
 ---
 title: "Free Zone"
 source: "https://starwars.fandom.com/wiki/Free_Zone"
-revision: 15767423
-archived: 2026-12-02
+revision: 15897633
+archived: 2026-12-21
 categories:
   - "[[Category - Asylum locations]]"
   - "[[Category - Legends articles]]"
@@ -15,7 +15,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|location] Free Zone
-> ![Tanno Vik in the Free Zone|250](https://static.wikia.nocookie.net/starwars/images/2/2c/Tanno_Vik_in_the_Free_Zone.jpg/revision/latest/scale-to-width-down/800)
+> ![KotFE-FreeZone|250](https://static.wikia.nocookie.net/starwars/images/a/a3/KotFE-FreeZone.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

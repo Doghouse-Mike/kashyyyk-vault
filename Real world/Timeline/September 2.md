@@ -3,8 +3,8 @@ title: "September 2"
 aliases:
   - "Sep 2"
 source: "https://starwars.fandom.com/wiki/September_2"
-revision: 15668839
-archived: 2026-12-03
+revision: 15891310
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **September 2** is the 245th day of the year (246th in leap years). There are 120 days remaining.
 
+- [[1940s#1946|1946]] – [[Walt Simonson]] is born.[^Walt-Simonson-1]
 - [[1980]] – [[Star Wars (1977) 41|*Star Wars* (1977) 41]] published.
 - [[1998]] – *[[Mara Jade – By the Emperor's Hand 2]]* published.
 - 2004 – [[Star Wars - The Official Magazine 52|Star Wars: The Official Magazine 52]] published.
@@ -26,6 +27,10 @@ tags:
 - 2025 – *[[William Shakespeare's The Clone Army Attacketh - Star Wars Part the Second|William Shakespeare's The Clone Army Attacketh: Star Wars Part the Second]]* reprinted.
 - 2025 – *[[William Shakespeare's Tragedy of the Sith's Revenge - Star Wars Part the Third|William Shakespeare's Tragedy of the Sith's Revenge: Star Wars Part the Third]]* reprinted.
 - [[2026]] – *[[LEGO Star Wars - The Mandalorian|LEGO Star Wars: The Mandalorian]]* premiered on [[Disney+]]
+
+## Notes and references
+
+[^Walt-Simonson-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
 
 ## External links
 

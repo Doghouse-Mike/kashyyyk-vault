@@ -1,12 +1,13 @@
 ---
 title: "Hyobu Sulloran"
 source: "https://starwars.fandom.com/wiki/Hyobu_Sulloran"
-revision: 15102476
-archived: 2026-12-02
+revision: 15893102
+archived: 2026-12-21
 categories:
   - "[[Category - Dark side adepts]]"
   - "[[Category - Humans]]"
   - "[[Category - Males]]"
+  - "[[Category - Merchants]]"
   - "[[Category - Non-canon Legends articles]]"
 continuity: "Non-canon"
 kind: "Characters"

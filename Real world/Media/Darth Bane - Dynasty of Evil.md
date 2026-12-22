@@ -7,8 +7,8 @@ aliases:
   - "Dynasty of Evil"
   - "Dynasty of evil"
 source: "https://starwars.fandom.com/wiki/Darth_Bane:_Dynasty_of_Evil"
-revision: 15621652
-archived: 2026-12-02
+revision: 15893874
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Legends media]]"
@@ -212,7 +212,7 @@ Miscellanea
 
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Bane's back, baby!](https://web.archive.org/web/20061115041930/https://blogs.starwars.com/DrewK/18) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DrewK/18) is defunct)
+   [Bane's back, baby!](https://web.archive.org/web/20061115041930/https://blogs.starwars.com/drewk/18) — [[Drew Karpyshyn]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/drewk/18) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [New Novels Updated](https://web.archive.org/web/20081221212541/https://blogs.starwars.com/eeusuestornii/12) — [[Sue Rostoni]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/eeusuestornii/12) is defunct)
@@ -220,7 +220,7 @@ Miscellanea
 - [Book Update: *Deathtroopers* and Darth Bane](https://web.archive.org/web/20110629023751/https://www.starwars.com/vault/books/news20090219.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/news20090219.html) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Titles and updates and trailers, oh my!](https://web.archive.org/web/20100323195514/https://blogs.starwars.com/DrewK/19) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DrewK/19) is defunct)
+   [Titles and updates and trailers, oh my!](https://web.archive.org/web/20100323195514/https://blogs.starwars.com/drewk/19) — [[Drew Karpyshyn]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/drewk/19) is defunct)
 - [First Look: *Dynasty of Evil*](https://web.archive.org/web/20100414085542/https://www.starwars.com/vault/books/03042009news_bane.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/03042009news_bane.html) is defunct)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
@@ -228,7 +228,7 @@ Miscellanea
 - [A Closer Look at *Dynasty of Evil*](https://web.archive.org/web/20110828134240/https://www.starwars.com/vault/books/news20090812news.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/news20090812news.html) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Evil Looms](https://web.archive.org/web/20100328002337/https://blogs.starwars.com/DrewK/20) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/DrewK/20) is defunct)
+   [Evil Looms](https://web.archive.org/web/20100328002337/https://blogs.starwars.com/drewk/20) — [[Drew Karpyshyn]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/drewk/20) is defunct)
 
 ## Notes and references
 

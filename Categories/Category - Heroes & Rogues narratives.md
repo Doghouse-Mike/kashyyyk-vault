@@ -1,11 +1,17 @@
 ---
 title: "Category:Heroes & Rogues narratives"
+aliases:
+  - "Category:Heroes & Rogues narratives"
+source: "https://starwars.fandom.com/wiki/Category:Heroes_&_Rogues_narratives"
+revision: 8055766
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars - The Roleplaying Game fiction]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Heroes & Rogues narratives
+This category is for narratives included within *[[Heroes & Rogues]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

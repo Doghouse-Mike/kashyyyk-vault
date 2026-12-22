@@ -1,8 +1,8 @@
 ---
 title: "187th Legion"
 source: "https://starwars.fandom.com/wiki/187th_Legion"
-revision: 15819407
-archived: 2026-12-02
+revision: 15893092
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Grand Army of the Republic legions]]"
@@ -96,7 +96,7 @@ A clone unit, the 187th Battalion, led by Mace Windu appeared in the first episo
 
 The clone unit Mace Windu led in *The Clone Wars*
 
-In "[[Liberty on Ryloth]]"[^Liberty-on-Ryloth-25]—the penultimate episode of the first season that aired on [[March 13]], [[2009]],[^Liberty-Ep-Guide-26] [[Clone Commander]] [[Ponds]] served under Windu and had customized his armor with similar color[^Liberty-on-Ryloth-25] to Windu's unit in the seventh season.[^The-Bad-Batch-21] Sources including the [[Star Wars Helmet Collection 76|seventy-sixth issue]] of [[De Agostini]]'s *[[Star Wars Helmet Collection]]* magazine[^Helmet-Collection-76-27]–written by [[Iain Lowson]][^HC-Credits-28] and originally released on [[January 31]], [[2017]][^HC-France-29]–and the [[July 18]], 2017,[^Amazon-30] reference book *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]* authored by [[Daniel Wallace]][^On-the-Front-Lines-31] clarify that Ponds served as the leader of [[Lightning Squadron]][^Helmet-Collection-76-27] of the [[91st Mobile Reconnaissance Corps]].[^On-the-Front-Lines-31] Chee further elaborated that it was a conscious decision to try to keep them as different units rather than the same unit that uses two different color schemes.[^Leland-20] The reveal of the *Black Series* Hasbro figure of the 187th Legion accidentally conflated the 187th Legion and 187th Battalion.[^Hasbro-reveal-2]
+In "[[Liberty on Ryloth]]"[^Liberty-on-Ryloth-25]—the penultimate episode of the first season that aired on [[March 13]], [[2009]],[^Liberty-Ep-Guide-26] [[Clone Commander]] [[Ponds]] served under Windu and had customized his armor with similar color[^Liberty-on-Ryloth-25] to Windu's unit in the seventh season.[^The-Bad-Batch-21] Sources including the [[Star Wars Helmet Collection 76|seventy-sixth issue]] of [[DeAgostini|De Agostini]]'s *[[Star Wars Helmet Collection]]* magazine[^Helmet-Collection-76-27]–written by [[Iain Lowson]][^HC-Credits-28] and originally released on [[January 31]], [[2017]][^HC-France-29]–and the [[July 18]], 2017,[^Amazon-30] reference book *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]* authored by [[Daniel Wallace]][^On-the-Front-Lines-31] clarify that Ponds served as the leader of [[Lightning Squadron]][^Helmet-Collection-76-27] of the [[91st Mobile Reconnaissance Corps]].[^On-the-Front-Lines-31] Chee further elaborated that it was a conscious decision to try to keep them as different units rather than the same unit that uses two different color schemes.[^Leland-20] The reveal of the *Black Series* Hasbro figure of the 187th Legion accidentally conflated the 187th Legion and 187th Battalion.[^Hasbro-reveal-2]
 
 ### Non-canon history
 
@@ -155,7 +155,7 @@ LEGO's *A New Hope* anniversary short sees two members of the 187th escort Windu
 [^Liberty-Ep-Guide-26]: [*The Clone Wars* Episode Guide: Liberty on Ryloth](https://web.archive.org/web/20110717065909/https://www.starwars.com/theclonewars/guide/episode021.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode021.html) is defunct)
 [^Helmet-Collection-76-27]: [[Star Wars Helmet Collection 76|*Star Wars Helmet Collection*: Commander Ponds]] Helmets: Commander Ponds
 [^HC-Credits-28]: Email from [[Iain Lowson]] on [[July 26]], [[2025]] — Used with permission
-[^HC-France-29]: [Star Wars Casques de Collection](https://web.archive.org/web/20161113015759/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on November 13, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956)) indicates that the French publication of the *[[Star Wars Helmet Collection]]* was on a two-week schedule with a 3-week gap at the end of the year, with issue #56 published on [[November 8]], [[2016]]. Thus, [[Star Wars Helmet Collection 76|*Star Wars Helmet Collection* 76]], which was numbered 62 in the French edition, was published on approximately [[February 7]], [[2017]].
+[^HC-France-29]: [Star Wars Casques de Collection](https://web.archive.org/web/20161113015759/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on November 13, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956)) indicates that the French publication of the *[[Star Wars Helmet Collection]]* was on a two-week schedule with a 3-week gap at the end of the year, with issue #56 published on [[November 8]], [[2016]]. Thus, [[Star Wars Helmet Collection 76|*Star Wars Helmet Collection* 76]], which was numbered 62 in the French edition, was published on approximately [[February 7]], [[2017]].
 [^Amazon-30]: [Star Wars - On the Front Lines](https://www.titanbooks.com/8811-star-wars-on-the-front-lines) on [[Titan Magazines|Titan Books]]' [official website](https://titanbooks.com) ([backup link](https://web.archive.org/web/20190217014821/https://www.titanbooks.com/8811-star-wars-on-the-front-lines))
 [^On-the-Front-Lines-31]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
 [^LEGO-32]: [Republic Fighter Tank](https://www.lego.com/en-us/product/republic-fighter-tank-75342) on [[The LEGO Group|LEGO]]'s [official website](https://www.lego.com) ([backup link](https://web.archive.org/web/20220331191551/https://www.lego.com/en-us/product/republic-fighter-tank-75342))
@@ -171,4 +171,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/187._Lejyon)
 
 - Related categories:
-- Members of the 187th Legion
+- [[Category - Members of the 187th Legion|Members of the 187th Legion]]

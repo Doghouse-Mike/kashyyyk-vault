@@ -1,15 +1,27 @@
 ---
 title: "Category:Literature"
+aliases:
+  - "Category:Literature"
+source: "https://starwars.fandom.com/wiki/Category:Literature"
+revision: 12273071
+archived: 2026-12-22
+categories:
+  - "[[Category - Entertainment]]"
+  - "[[Category - Media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for written literature.
 
-# Literature
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%98%E1%83%A2%E1%83%94%E1%83%A0%E1%83%90%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Edebiyat)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (52)
+## Pages in this category (55)
 
 - [[A Thorough Guide to the Bureaucratic Operation and Diligent Administration of the Galactic Empire]]
 - [[Affirmation for Amber Day Six - My Love Flows Ambiently and Infinitely|Affirmation for Amber Day Six: My Love Flows Ambiently and Infinitely]]
@@ -19,6 +31,9 @@ tags:
 - [[Anzellan mystery novel]]
 - [[Archaiad]]
 - [[Artistically Done - The Life and Times of Grand Admiral Thrawn|Artistically Done: The Life and Times of Grand Admiral Thrawn]]
+- [[Category - Books|Category:Books]]
+- [[Category - Legends|Category:Legends]]
+- [[Category - Poems|Category:Poems]]
 - [[Class 4]]
 - [[Clone Wars Quarterly]]
 - [[Coruscant Review of Music 7198]]

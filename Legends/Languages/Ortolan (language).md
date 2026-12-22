@@ -1,8 +1,8 @@
 ---
 title: "Ortolan (language)"
 source: "https://starwars.fandom.com/wiki/Ortolan_(language)"
-revision: 12900425
-archived: 2026-12-02
+revision: 15886652
+archived: 2026-12-21
 categories:
   - "[[Category - Languages]]"
   - "[[Category - Legends articles]]"
@@ -23,12 +23,12 @@ tags:
 
 ## Glossary of terms
 
-- *Bajmo nean* - You are not too smart
-- *Dakoras* - You are wise
-- *Kodamoe* - Hurry or waste no time
-- *Majen va ts ras quee* - Let's talk prices
-- *Va rastne maj bajan quee* - It took you long enough to get here!
-- *Holaoey* - No problem!
+- *"Baĵmo nean"* - "He's just not too smart."[^SW-3D-3-2]
+- *"Dakoräs"* - "The kid's very wise."[^SW-3D-3-2]
+- *"Kodamöe!"* - "Come on. We must waste no time!"[^SW-3D-3-2]
+- *"Majen, va ts räsquee"* - "Now. Let's talk prices."[^SW-3D-3-2]
+- *"Va rästne-maj baĵan! Quee!"* - "Took you long enough to get here!"[^SW-3D-3-2]
+- *"Holaoey"* - "Hey, no problem."[^SW-3D-3-2]
 
 ## Notable non-native speakers of Ortolan
 
@@ -37,7 +37,7 @@ tags:
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
-- [[Star Wars 3-D 3|*Star Wars 3-D* 3]]
+- [[Star Wars 3-D 3|*Star Wars 3-D* 3]] (First appearance)
 
 ## Sources
 
@@ -49,3 +49,4 @@ tags:
 ## Notes and references
 
 [^Ultimate-Alien-Anthology-1]: *[[Ultimate Alien Anthology]]*
+[^SW-3D-3-2]: [[Star Wars 3-D 3|*Star Wars 3-D* 3]]

@@ -3,8 +3,8 @@ title: "Edrio"
 aliases:
   - "Edrio Two Tubes"
 source: "https://starwars.fandom.com/wiki/Edrio"
-revision: 15877615
-archived: 2026-12-02
+revision: 15905187
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cavern Angels personnel]]"

@@ -1,11 +1,21 @@
 ---
 title: "Category:Web-based LEGO games"
+aliases:
+  - "Category:Web-based LEGO games"
+source: "https://starwars.fandom.com/wiki/Category:Web-based_LEGO_games"
+revision: 15390250
+archived: 2026-12-22
+categories:
+  - "[[Category - LEGO video games]]"
+  - "[[Category - Non-canon web-based games]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Web-based LEGO games
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:LEGO-%E1%83%A1_%E1%83%95%E1%83%94%E1%83%91%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0nternet_tabanl%C4%B1_LEGO_oyunlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

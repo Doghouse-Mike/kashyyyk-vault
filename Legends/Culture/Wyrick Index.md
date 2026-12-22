@@ -1,8 +1,8 @@
 ---
 title: "Wyrick Index"
 source: "https://starwars.fandom.com/wiki/Wyrick_Index"
-revision: 15809337
-archived: 2026-12-03
+revision: 15893761
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Measurement scales]]"
@@ -25,4 +25,4 @@ The **Wyrick Index** was a measurement system devised by the [[Mandalorian - Leg
 
 ## External links
 
-- [*Star Wars: "The Secret Journal of Doctor Demagol"*](https://www.farawaypress.com/fiction/shortstories/sw-demagol.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140221174421/https://www.farawaypress.com/fiction/shortstories/sw-demagol.html))
+- [*Star Wars: "The Secret Journal of Doctor Demagol"*](https://www.farawaypress.com/fiction/shortstories/sw-demagol.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140221174421/https://www.farawaypress.com/fiction/shortstories/sw-demagol.html))

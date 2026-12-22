@@ -1,8 +1,8 @@
 ---
 title: "Legacy of Terror"
 source: "https://starwars.fandom.com/wiki/Legacy_of_Terror"
-revision: 15831959
-archived: 2026-12-02
+revision: 15887614
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Canon media]]"
@@ -41,7 +41,7 @@ tags:
 
 ## Official description
 
-*"*When Luminara goes missing, Obi-Wan and Anakin lead a platoon of clones in search of her. When the search leads to a mysterious lair, the Jedi are faced with a horde of undead warriors*."*
+*When Luminara goes missing, Obi-Wan and Anakin lead a platoon of clones in search of her. When the search leads to a mysterious lair, the Jedi are faced with a horde of undead warriors*.
 
 ## Opening narration
 

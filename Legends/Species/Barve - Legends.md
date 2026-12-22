@@ -3,8 +3,8 @@ title: "Barve/Legends"
 aliases:
   - "Barve/Legends"
 source: "https://starwars.fandom.com/wiki/Barve/Legends"
-revision: 15695081
-archived: 2026-12-02
+revision: 15891131
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of unspecified biology]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -26,6 +26,7 @@ A **barve** was a small, six-legged animal raised for its meat. Their unclean re
 
 - [[Dawn of the Jedi - The Prisoner of Bogan 3|*Dawn of the Jedi: The Prisoner of Bogan* 3]] (Mentioned only) (as insult)
 - [[Star Wars - The Clone Wars (novelization)|*Star Wars: The Clone Wars* novelization]] (and [[Star Wars - The Clone Wars (audiobook)|audiobook]]) (Mentioned only)
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]])(Mentioned only) (as insult)
 - *[[Clone Wars Gambit - Stealth|Clone Wars Gambit: Stealth]]* (and [[Clone Wars Gambit - Stealth (audiobook)|audiobook]]) (Mentioned only) (as insult)
 - *[[Clone Wars Gambit - Siege|Clone Wars Gambit: Siege]]* (and [[Clone Wars Gambit - Siege (audiobook)|audiobook]]) (Mentioned only) (as insult)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)

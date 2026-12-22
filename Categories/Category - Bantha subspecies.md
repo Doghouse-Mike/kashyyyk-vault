@@ -1,11 +1,16 @@
 ---
 title: "Category:Bantha subspecies"
+aliases:
+  - "Category:Bantha subspecies"
+source: "https://starwars.fandom.com/wiki/Category:Bantha_subspecies"
+revision: 12006599
+archived: 2026-12-21
+categories:
+  - "[[Category - Creature subspecies]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bantha subspecies
+This category is for the various subspecies of [[Bantha - Legends|bantha]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

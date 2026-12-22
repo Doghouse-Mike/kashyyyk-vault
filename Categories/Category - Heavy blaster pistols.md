@@ -1,15 +1,25 @@
 ---
 title: "Category:Heavy blaster pistols"
+aliases:
+  - "Category:Heavy blaster pistols"
+source: "https://starwars.fandom.com/wiki/Category:Heavy_blaster_pistols"
+revision: 15644195
+archived: 2026-12-21
+categories:
+  - "[[Category - Blaster pistols]]"
+  - "[[Category - Heavy pistols]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for any [[Blaster pistol|blaster pistol]] that has a damage output on par with [[Blaster rifle|Blaster rifles]] and is characterized by a lower capacity and shorter range.
 
-# Heavy blaster pistols
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%AB%E1%83%98%E1%83%9B%E1%83%94_%E1%83%91%E1%83%9A%E1%83%90%E1%83%A1%E1%83%A2%E1%83%94%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9E%E1%83%98%E1%83%A1%E1%83%A2%E1%83%9D%E1%83%9A%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (81)
+## Pages in this category (83)
 
 - [['Flash' 4|"Flash" 4]]
 - [['Renegade' heavy blaster pistol|"Renegade" heavy blaster pistol]]
@@ -34,6 +44,8 @@ tags:
 - [[C-106 Heavy Saboteur]]
 - [[Cassian Andor's blaster]]
 - [[Cassus Fett's heavy blaster pistol]]
+- [[Category - Heavy repeating blaster pistols|Category:Heavy repeating blaster pistols]]
+- [[Category - Zaina's heavy blaster pistols|Category:Zaina's heavy blaster pistols]]
 - [[CH-16a heavy blaster pistol]]
 - [[Clem's blaster pistol]]
 - [[CR-2 heavy blaster pistol - Legends|CR-2 heavy blaster pistol/Legends]]

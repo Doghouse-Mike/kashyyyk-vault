@@ -3,8 +3,8 @@ title: "Hadeira serum"
 aliases:
   - "Haidera serum"
 source: "https://starwars.fandom.com/wiki/Hadeira_serum"
-revision: 14325813
-archived: 2026-12-02
+revision: 15895378
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Drugs and medicine]]"

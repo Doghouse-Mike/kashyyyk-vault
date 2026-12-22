@@ -1,11 +1,18 @@
 ---
 title: "Category:DarkStryder technology"
+aliases:
+  - "Category:DarkStryder technology"
+source: "https://starwars.fandom.com/wiki/Category:DarkStryder_technology"
+revision: 12639524
+archived: 2026-12-21
+categories:
+  - "[[Category - Exotic technology]]"
+  - "[[Category - Technology by faction]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# DarkStryder technology
+For articles relating to [[DarkStryder technology]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

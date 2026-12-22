@@ -1,11 +1,12 @@
 ---
 title: "Oleson"
 source: "https://starwars.fandom.com/wiki/Oleson"
-revision: 14202111
-archived: 2026-12-02
+revision: 15892199
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance admirals and generals]]"
   - "[[Category - Humans]]"
+  - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
 skin_color:

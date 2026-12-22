@@ -1,11 +1,21 @@
 ---
 title: "Category:CreedCon Construction members"
+aliases:
+  - "Category:CreedCon Construction members"
+source: "https://starwars.fandom.com/wiki/Category:CreedCon_Construction_members"
+revision: 12314474
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by company]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who worked for [[CreedCon Construction]].
 
-# CreedCon Construction members
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:CreedCon_%C4%B0n%C5%9Faat_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

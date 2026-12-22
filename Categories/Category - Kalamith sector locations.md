@@ -1,19 +1,33 @@
 ---
 title: "Category:Kalamith sector locations"
+aliases:
+  - "Category:Kalamith sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Kalamith_sector_locations"
+revision: 14905687
+archived: 2026-12-22
+categories:
+  - "[[Category - Bright Jewel Oversector]]"
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kalamith sector locations
+Locations in the [[Kalamith sector - Legends|Kalamith sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (51)
+## Pages in this category (57)
 
 - [[Arrakan system]]
 - [[Athus Klee]]
 - [[Athus Klee system]]
+- [[Category - Athus Klee locations|Category:Athus Klee locations]]
+- [[Category - Gaftikar locations|Category:Gaftikar locations]]
+- [[Category - Mirrin sector locations|Category:Mirrin sector locations]]
+- [[Category - Simpla-12 locations|Category:Simpla-12 locations]]
+- [[Category - Sorrus locations|Category:Sorrus locations]]
+- [[Category - Toprawa locations|Category:Toprawa locations]]
 - [[Cinnatar]]
 - [[Durollia]]
 - [[Durollia system]]

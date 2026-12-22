@@ -1,11 +1,16 @@
 ---
 title: "Category:Elder Council"
+aliases:
+  - "Category:Elder Council"
+source: "https://starwars.fandom.com/wiki/Category:Elder_Council"
+revision: 14211227
+archived: 2026-12-21
+categories:
+  - "[[Category - Rakata]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Elder Council
+For those of the [[Rakata - Legends|Rakata]] [[Elder Council]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

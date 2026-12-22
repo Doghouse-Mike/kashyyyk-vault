@@ -1,11 +1,11 @@
 ---
 title: "Galaxy Feed"
 source: "https://starwars.fandom.com/wiki/Galaxy_Feed"
-revision: 14932558
-archived: 2026-12-02
+revision: 15906325
+archived: 2026-12-21
 categories:
   - "[[Category - News media]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Stubs]]"
 continuity: "Non-canon"
 kind: "Media"

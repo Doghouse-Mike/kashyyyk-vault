@@ -1,11 +1,18 @@
 ---
 title: "Category:Star Wars Universum issues"
+aliases:
+  - "Category:Star Wars Universum issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Universum_issues"
+revision: 14451191
+archived: 2026-12-22
+categories:
+  - "[[Category - Comic reprint magazine issues]]"
+  - "[[Category - Panini products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Universum issues
+For magazine issues part of the *[[Star Wars Universe (magazine)|Star Wars Universum]]* magazine.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

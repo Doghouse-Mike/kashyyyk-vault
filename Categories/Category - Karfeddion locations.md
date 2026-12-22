@@ -1,11 +1,18 @@
 ---
 title: "Category:Karfeddion locations"
+aliases:
+  - "Category:Karfeddion locations"
+source: "https://starwars.fandom.com/wiki/Category:Karfeddion_locations"
+revision: 14927955
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Senex sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Karfeddion locations
+Locations on [[Karfeddion - Legends|Karfeddion]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

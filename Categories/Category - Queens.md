@@ -1,15 +1,27 @@
 ---
 title: "Category:Queens"
+aliases:
+  - "Category:Queens"
+source: "https://starwars.fandom.com/wiki/Category:Queens"
+revision: 12285673
+archived: 2026-12-22
+categories:
+  - "[[Category - Females]]"
+  - "[[Category - Monarchs]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Queen|queens]].
 
-# Queens
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%94%E1%83%93%E1%83%9D%E1%83%A4%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Krali%C3%A7eler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (74)
+## Pages in this category (77)
 
 - [[Abeloth]]
 - [[Adrialla's mother]]
@@ -18,6 +30,9 @@ tags:
 - [[Bellan]]
 - [[Breha (The Star Wars)]]
 - [[Careese]]
+- [[Category - Hapan Queen Mothers|Category:Hapan Queen Mothers]]
+- [[Category - Queens of the Quesoth|Category:Queens of the Quesoth]]
+- [[Category - Queens of Zygerria|Category:Queens of Zygerria]]
 - [[Cheraama]]
 - [[Dafne Vuundir]]
 - [[Denira]]

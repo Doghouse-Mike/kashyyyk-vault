@@ -1,18 +1,23 @@
 ---
 title: "Category:Defense platform classes"
+aliases:
+  - "Category:Defense platform classes"
+source: "https://starwars.fandom.com/wiki/Category:Defense_platform_classes"
+revision: 14089133
+archived: 2026-12-21
+categories:
+  - "[[Category - Space station classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Defense platform classes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (19)
+## Pages in this category (20)
 
 - [[Bavos-I heavy-duty military space platform]]
 - [[Bavos-II heavy-duty military space platform]]
+- [[Category - Golan defense platform models|Category:Golan defense platform models]]
 - [[Chiss defense platform]]
 - [[Diamond Boron Missile Defense]]
 - [[FireStar II-class Orbital Defense Platform]]

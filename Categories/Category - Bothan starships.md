@@ -1,11 +1,23 @@
 ---
 title: "Category:Bothan starships"
+aliases:
+  - "Category:Bothan starships"
+source: "https://starwars.fandom.com/wiki/Category:Bothan_starships"
+revision: 14100801
+archived: 2026-12-21
+categories:
+  - "[[Category - Bothan culture]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starships operated by [[Bothan - Legends|Bothans]].
 
-# Bothan starships
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bothan_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

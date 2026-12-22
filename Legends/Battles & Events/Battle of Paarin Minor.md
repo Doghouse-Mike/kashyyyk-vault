@@ -1,8 +1,8 @@
 ---
 title: "Battle of Paarin Minor"
 source: "https://starwars.fandom.com/wiki/Battle_of_Paarin_Minor"
-revision: 15795741
-archived: 2026-12-02
+revision: 15906025
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in the Cademimu sector]]"
   - "[[Category - Battles of the Clone Wars]]"
@@ -27,7 +27,7 @@ tags:
 
 [[Paarin Minor]], a [[Planet - Legends|planet]] and stronghold of the [[Galactic Republic - Legends|Galactic Republic]][^Dark-Lord-1] in the [[Outer Rim Territories - Legends|Outer Rim's]] [[Cademimu sector - Legends|Cademimu sector]],[^EAOC-4] was **attacked** by the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] during the [[Clone Wars - Legends|Clone Wars]] at some point[^Dark-Lord-1] between [[22 BBY - Legends|22]] and [[19 BBY - Legends|19 BBY]].[^Date-2] [[Grand Army of the Republic - Legends|Republic forces]], which included the [[32nd Air Combat Wing]] [[Commanding officer - Legends|led]] by [[Clone Commander - Legends|Clone Commander]] [[Salvo (clone trooper)|Salvo]], utilized a [[Weather-control station|weather-control machine]] to create artificial [[Cloud - Legends|cloud]] cover over their position which screened them from [[Confederacy military - Legends|Confederate forces]]. When the Separatist [[Battleship - Legends|battleships]] emerged from the clouds, the Republic forces opened fire, causing heavy casualties and forcing the Separatists to retreat.[^CSWE-3]
 
-At the end of the war,[^Dark-Lord-1] Salvo and the 32nd Air Combat Wing[^CSWE-3] participated in an [[Battle of Murkhana (Clone Wars)|attack]] on the planet [[Murkhana - Legends|Murkhana]], where the Separatists [[Koorivar - Legends|Koorivar]] inhabitants deployed a similar tactic. During the battle however, Salvo informed [[Jedi General - Legends|Jedi General]] [[Roan Shryne]] about the tactic and Republic forces countered the Separatist defense.[^Dark-Lord-1]
+At the end of the war,[^Dark-Lord-1] Salvo and the 32nd Air Combat Wing[^CSWE-3] participated in an [[Battle of Murkhana (Clone Wars)|attack]] on the planet [[Murkhana - Legends|Murkhana]], where the Separatists [[Koorivar - Legends|Koorivar]] inhabitants deployed a similar tactic. During the battle however, Salvo informed [[Jedi General - Legends|Jedi General]] [[Roan Shryne - Legends|Roan Shryne]] about the tactic and Republic forces countered the Separatist defense.[^Dark-Lord-1]
 
 ## Behind the scenes
 

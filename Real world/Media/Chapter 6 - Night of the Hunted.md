@@ -4,8 +4,8 @@ aliases:
   - "Chapter 6: Night of the Hunted"
   - "Night of the Hunted"
 source: "https://starwars.fandom.com/wiki/Chapter_6:_Night_of_the_Hunted"
-revision: 15882503
-archived: 2026-12-02
+revision: 15889363
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -125,7 +125,7 @@ Events
 
 Locations
 
-| - [[The galaxy]]   - [[Catalor]] (Mentioned only)   - [[Coruscant]] (Mentioned only)   - [[Mid Rim Territories]]     - [[Janix's star system]]       - [[Janix]]         - [[Janix city]]           - [[Buffo's Blurrg Burgers\|Boffo's Blurrg Burgers]] (Advertisement only)           - [[Janix Civil Defense HQ]]           - [[Lawson's apartment home]]           - [[The Mark and Claim]] (First appearance)             - [[Rheena Sul's office]] (First appearance)           - Sector 5 (First appearance)           - Sector 9 (First appearance)           - [[Sector 14-Q]] (Picture only)             - [[Maul's safe house]] (Picture only)           - Sector Two-X             - [[Maul's new safe house]]           - [[T&J Repair]] (Advertisement only) |
+| - [[The galaxy]]   - [[Catalor]] (Mentioned only)   - [[Coruscant]] (Mentioned only)   - [[Mid Rim Territories]]     - [[Janix star system]]       - [[Janix]]         - [[Janix city]]           - [[Buffo's Blurrg Burgers\|Boffo's Blurrg Burgers]] (Advertisement only)           - [[Janix Civil Defense HQ]]           - [[Lawson's apartment home]]           - [[The Mark and Claim]] (First appearance)             - [[Rheena Sul's office]] (First appearance)           - Sector 5 (First appearance)           - Sector 9 (First appearance)           - [[Sector 14-Q]] (Picture only)             - [[Maul's safe house]] (Picture only)           - Sector Two-X             - [[Maul's new safe house]]           - [[T&J Repair]] (Advertisement only) |
 | --- |
 
 Organizations and titles

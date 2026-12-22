@@ -4,8 +4,8 @@ aliases:
   - "Wayland facility"
   - "Weyland facility"
 source: "https://starwars.fandom.com/wiki/Tantiss_Base"
-revision: 15581431
-archived: 2026-12-03
+revision: 15894862
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire scientific facilities]]"
@@ -39,7 +39,7 @@ tags:
 > ―Emperor Palpatine, to Royce Hemlock
 >
 
-**Tantiss Base**, also identified as the **Wayland facility**, was a clandestine scientific complex under the [[Galactic Empire]], built within [[Mount Tantiss]] on the [[Planet|planet]] [[Wayland]] in [[The galaxy|the galaxy]]'s [[Outer Rim Territories]]. Details of the facility operations were classified and its extant coordinates remained hidden.
+**Tantiss Base**, also identified as the **Weyland facility**, was a clandestine scientific complex under the [[Galactic Empire]], built within [[Mount Tantiss]] on the [[Planet|planet]] [[Wayland]] in [[The galaxy|the galaxy]]'s [[Outer Rim Territories]]. Details of the facility operations were classified and its extant coordinates remained hidden.
 
 After an [[Slither vine|incident]] on [[Setron]] during the early [[Imperial Era]], [[Doctor]] [[Royce Hemlock]] and the [[Advanced Science Division]] relocated to Tantiss Base and began development on [[Project Necromancer]], a secret [[Biologist|biological]] research project that involved [[Midi-chlorian|M-count]] transfer. Tantiss Base also maintained other top secret research and programs.
 

@@ -1,15 +1,29 @@
 ---
 title: "Category:Starships of the Jedi Order"
+aliases:
+  - "Category:Starships of the Jedi Order"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_Jedi_Order"
+revision: 15106307
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi culture]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starships of the [[Jedi Order - Legends|Jedi Order]].
 
-# Starships of the Jedi Order
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Naves_estelares_Jedi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%93%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jedi_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (135)
+## Pages in this category (138)
 
 - [[775519]]
 - [[775519 - Legends|775519/Legends]]
@@ -30,6 +44,9 @@ tags:
 - [[Cantaros]]
 - [[Caravan (starship)]]
 - [[Casuistic]]
+- [[Category - Jedi starfighters|Category:Jedi starfighters]]
+- [[Category - Padawan Academic Cruisers|Category:Padawan Academic Cruisers]]
+- [[Category - Starships of the New Jedi Order|Category:Starships of the New Jedi Order]]
 - [[Chalice]]
 - [[Chu'unthor (Clone Wars)]]
 - [[Crucible]]

@@ -4,8 +4,8 @@ aliases:
   - "The Commander (Alliance)"
   - "The Outlander"
 source: "https://starwars.fandom.com/wiki/Alliance_Commander"
-revision: 15793779
-archived: 2026-12-02
+revision: 15899115
+archived: 2026-12-21
 categories:
   - "[[Category - Eternal Alliance individuals]]"
   - "[[Category - Force-sensitives]]"
@@ -49,11 +49,6 @@ The Commander proclaimed a new era of galactic peace under the Eternal Alliance.
 ### A clash of destinies
 
 #### Rise to power
-
-> "*Malgus was planning to use this station to eradicate the Republic. I had to stop him.*"
->
-> ―The Alliance Commander
->
 
 The individual who would eventually become known as "the Outlander" was born in the decades prior to the [[Galactic War]]. The Outlander first became embroiled in the [[Cold War (Galactic Republic–Sith Empire)|Cold War]] between the [[Galactic Republic]] and the [[Sith Empire - Legends|Sith Empire]], and, through extraordinary acts, rose through the ranks, becoming a leading figure in the war that later broke out between the two superpowers.[^KOTFEChapter1-5]
 
@@ -751,7 +746,7 @@ However, since his spirit was now bound to Vaylin's and shared her weakness, the
 
 Malcom and Acina address the Commander.
 
-When the radiation levels on Iokath had subsided, Lana led an Alliance team to claim it for the Alliance. She contacted the Commander and Theron with a status report, which was interrupted by arrival of Imperial and Republic forces on Iokath, who were [[War on Iokath|fighting]] for control over the superweapon. The Commander summoned the Eternal Fleet to Iokath, where contact with it was mysteriously blocked and Theron suggested to look for the source of the transmission on Iokath. After landing, Theron and the Commander went to the [[Fleet Spire]] to meet with Lana, who held two emissaries send by the Republic and the Empire—Captain [[Elara Dorne]] and Major [[Malavai Quinn]]—captive. Quinn represented Empress Acina, while Dorne was working [[Supreme Commander (Republic)|Supreme Commander]] [[Jace Malcom]]. Both sides arrived on Iokath looking to claim the superweapon and both pleaded to the Commander to join forces against the other.[^Forgotten-40]
+When the radiation levels on Iokath had subsided, Lana led an Alliance team to claim it for the Alliance. She contacted the Commander and Theron with a status report, which was interrupted by arrival of Imperial and Republic forces on Iokath, who were [[War on Iokath|fighting]] for control over the superweapon. The Commander summoned the Eternal Fleet to Iokath, where contact with it was mysteriously blocked and Theron suggested to look for the source of the transmission on Iokath. After landing, Theron and the Commander went to the [[Fleet Spire]] to meet with Lana, who held two emissaries send by the Republic and the Empire—Captain [[Elara Dorne]] and Major [[Malavai Quinn]]—captive. Quinn represented Empress Acina, while Dorne was working [[Supreme Commander (Galactic Republic)|Supreme Commander]] [[Jace Malcom]]. Both sides arrived on Iokath looking to claim the superweapon and both pleaded to the Commander to join forces against the other.[^Forgotten-40]
 
 ![The Commander joined the Republic forces led by Supreme Commander Jace Malcom.|250](https://static.wikia.nocookie.net/starwars/images/8/89/Supreme_Commander_Jace_Malcom_on_Iokath.jpg/revision/latest/scale-to-width-down/800)
 
@@ -994,7 +989,7 @@ The Commander then headed to the mission briefing room. There, the Commander rev
 
 Hidden Chain fleet orbiting Khar Shian
 
-The Republic fleet traveled to Khar Shian to [[Battle of Khar Shian|launch an assault]] on the Hidden Chain fleet. Meanwhile, the Commander, Lana Beniko, and Theron Shan infiltrated the moon aboard a stolen Hidden Chain shuttle. Upon arrival, Lana discovered that a powerful shield protected the fortress, preventing the Mandalorians from landing. The shield had to be disabled quickly as they could not stay airborne forever.[^Into-the-Shadows-75] As the ground operation began, General Daeruun and Arn Peralun board the *[[Gatalentan Dawn]]* to destroy the Hidden Chain's [[Turbolaser - Legends|turbolasers]] and [[Missile - Legends|missile pods]]. During the battle, a Republic officer warned Admiral Rava about a massive power surge coming from one of the Hidden Chain cruisers and moments later, an [[Ion cannon - Legends|ion cannon]] struck the [[Endurance (Valor-class)|*Endurance*]].[^The-First-Hurdle-76]
+The Republic fleet traveled to Khar Shian to [[Battle on Khar Shian|launch an assault]] on the Hidden Chain fleet. Meanwhile, the Commander, Lana Beniko, and Theron Shan infiltrated the moon aboard a stolen Hidden Chain shuttle. Upon arrival, Lana discovered that a powerful shield protected the fortress, preventing the Mandalorians from landing. The shield had to be disabled quickly as they could not stay airborne forever.[^Into-the-Shadows-75] As the ground operation began, General Daeruun and Arn Peralun board the *[[Gatalentan Dawn]]* to destroy the Hidden Chain's [[Turbolaser - Legends|turbolasers]] and [[Missile - Legends|missile pods]]. During the battle, a Republic officer warned Admiral Rava about a massive power surge coming from one of the Hidden Chain cruisers and moments later, an [[Ion cannon - Legends|ion cannon]] struck the [[Endurance (Valor-class)|*Endurance*]].[^The-First-Hurdle-76]
 
 On the surface, the Commander, Lana, and Theron found Sa'har and Ri'kan Kateen attempting to escape. After defeating a [[Shauz Farr|Hidden Chain commander]], the team then succeeded in deactivating the shield surrounding the fortress. Inside the fortress, the Commander encountered Shae Vizla. Shortly after, Jekiah and Rass Ordo arrived and confronted Vizla about abandoning them. The Commander stopped the argument between them, insisting that they deal with it after the battle. Heta Kol later arrived and attacked them, ending with Heta wounding Shae Vizla before being killed herself.[^Legacy-Reborn-6]
 

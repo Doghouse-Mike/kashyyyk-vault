@@ -1,11 +1,18 @@
 ---
 title: "Category:Unknown Regions regions"
+aliases:
+  - "Category:Unknown Regions regions"
+source: "https://starwars.fandom.com/wiki/Category:Unknown_Regions_regions"
+revision: 15088956
+archived: 2026-12-22
+categories:
+  - "[[Category - Regions in the galaxy]]"
+  - "[[Category - Unknown Regions locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Unknown Regions regions
+This category is for regions located in the [[Unknown Regions]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

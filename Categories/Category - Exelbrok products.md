@@ -1,11 +1,16 @@
 ---
 title: "Category:Exelbrok products"
+aliases:
+  - "Category:Exelbrok products"
+source: "https://starwars.fandom.com/wiki/Category:Exelbrok_products"
+revision: 10236819
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Exelbrok products
+This category is for products from [[Exelbrok - Legends|Exelbrok]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Jungle Felucians"
+aliases:
+  - "Category:Jungle Felucians"
+source: "https://starwars.fandom.com/wiki/Category:Jungle_Felucians"
+revision: 10433775
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Jungle Felucian culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jungle Felucians
+This category is for [[Jungle Felucian - Legends|Jungle Felucians]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

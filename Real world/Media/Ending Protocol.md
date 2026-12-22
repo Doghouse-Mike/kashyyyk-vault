@@ -1,8 +1,8 @@
 ---
 title: "Ending Protocol"
 source: "https://starwars.fandom.com/wiki/Ending_Protocol"
-revision: 15741851
-archived: 2026-12-02
+revision: 15889314
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -98,13 +98,13 @@ Miscellanea
 
 ## Notes and references
 
-[^Tweet-1]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686390887776157696)): "You can shed your armor or relinquish your blaster. But change is a choice. #FromaCertainPOVReturns" ([backup link](https://archive.ph/7nwm0)) ‡
-[^Release-date-2]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1656314638089306114)): "UPDATE: #FromACertainPointOfView: #ReturnOfTheJedi is coming out a bit earlier and will now hit shelves on August 29. Preorder your copy here: [https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/](https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/)" (**[backup link](https://web.archive.org/web/20230510152918/https://twitter.com/DelReyStarWars/status/1656314638089306114)**)
+[^Tweet-1]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686390887776157696)): "You can shed your armor or relinquish your blaster. But change is a choice. #FromaCertainPOVReturns" ([backup link](https://megalodon.jp/2026-1129-2201-28/https://x.com:443/StarWarsByRHW/status/1686390887776157696))
+[^Release-date-2]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1656314638089306114)): "UPDATE: #FromACertainPointOfView: #ReturnOfTheJedi is coming out a bit earlier and will now hit shelves on August 29. Preorder your copy here: [https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/](https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-olivie-blake-saladin-ahmed-charlie-jane-anders-fran-wilde-mary-kenney-mike-chen-and-more/)" ([backup link](https://web.archive.org/web/20230510152918/https://twitter.com/DelReyStarWars/status/1656314638089306114))
 [^FACPOV-3]: *[[From a Certain Point of View - Return of the Jedi|From a Certain Point of View: Return of the Jedi]]*
 
 ## External links
 
-- [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686390887776157696)): "You can shed your armor or relinquish your blaster. But change is a choice. #FromaCertainPOVReturns" ([backup link](https://archive.ph/7nwm0)) ‡
+- [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1686390887776157696)): "You can shed your armor or relinquish your blaster. But change is a choice. #FromaCertainPOVReturns" ([backup link](https://megalodon.jp/2026-1129-2201-28/https://x.com:443/StarWarsByRHW/status/1686390887776157696))
 
 In other languages
 

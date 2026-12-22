@@ -1,11 +1,18 @@
 ---
 title: "Category:Massassi weaponry"
+aliases:
+  - "Category:Massassi weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Massassi_weaponry"
+revision: 12006179
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith weapons]]"
+kind: "Weapons"
+weapon_class: "Other"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Massassi weaponry
+Weapons of the [[Massassi - Legends|Massassi]] culture
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

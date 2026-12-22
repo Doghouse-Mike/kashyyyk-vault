@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Lotho Minor"
+aliases:
+  - "Category:Battles of Lotho Minor"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Lotho_Minor"
+revision: 12412358
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Wazta sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Lotho Minor
+Battles, missions, conflicts, etc. on or around [[Lotho Minor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

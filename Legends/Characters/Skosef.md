@@ -1,8 +1,8 @@
 ---
 title: "Skosef"
 source: "https://starwars.fandom.com/wiki/Skosef"
-revision: 15649734
-archived: 2026-12-03
+revision: 15893913
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Imperial Army generals of the Galactic Empire]]"
@@ -87,6 +87,7 @@ Skosef first appeared in the [[Empire 1|first issue]] of the *[[Star Wars - Empi
 
 - [[The Official Star Wars Fact File 135|*The Official Star Wars Fact File* 135]] BET 5-6: Imperial Betrayal
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Bartam, Grand Moff")
 - *[[Rebellion Era Campaign Guide]]*
 

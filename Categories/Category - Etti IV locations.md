@@ -1,11 +1,18 @@
 ---
 title: "Category:Etti IV locations"
+aliases:
+  - "Category:Etti IV locations"
+source: "https://starwars.fandom.com/wiki/Category:Etti_IV_locations"
+revision: 15139253
+archived: 2026-12-21
+categories:
+  - "[[Category - Etti system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Etti IV locations
+Locations on [[Etti IV]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

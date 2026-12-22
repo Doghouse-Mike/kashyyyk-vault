@@ -1,8 +1,8 @@
 ---
 title: "The Han Solo Solution"
 source: "https://starwars.fandom.com/wiki/The_Han_Solo_Solution"
-revision: 15601356
-archived: 2026-12-03
+revision: 15904619
+archived: 2026-12-21
 categories:
   - "[[Category - 1981 releases]]"
   - "[[Category - Legends media]]"
@@ -44,7 +44,7 @@ tags:
 
 They drive to a [[Spaceport Speeders - Legends|seller of used speeders]]. The insectoid buyer at the business refuses to consider paying the two thousand [[Galactic Credit Standard|credits]] that Luke and Ben need. Ben again uses [[Mind trick - Legends|the Force]] to influence the buyer's mind, as he did with a stormtrooper in the previous episode. They get their money and go to the docking bay, leaving the buyer confused and concerned about going senile or experiencing a "second grubhood".
 
- https://starwars.fandom.com/wiki/File:Heater-SWRadio.flac
+ http://starwars.fandom.com/wiki/File:Heater-SWRadio.flac
 
 Heater threatens to send Fett after Han and Chewbacca.
 
@@ -54,9 +54,7 @@ With stormtroopers approaching, See-Threepio and Artoo-Detoo hurry through a doo
 
 ### Continuity
 
-Squeak works for [[Big Bunji]], a petty [[Crime lord - Legends|crime lord]] whom Brian Daley had created for his [[The Han Solo Trilogy (hardcover)|Han Solo Trilogy]] of novels.[^Han-Solo-at-Stars-End-4]
-
-Two short scenes in "The Han Solo Solution" are original to the radio drama. In the first, an alien named [[Squeak]] offers Han an alternative job. Thematically this scene is reinforced by the following one, where Heater also suggests that Han not accept the job and turn his passengers over to the Empire instead. Together both scenes give Han opportunities to back out of his deal, but he chooses to stay with Luke and Ben. In the second scene original to the radio drama, the two droids hide in a shop and fabricate a story in order to escape imperial stormtroopers. This continues a subplot established in "[[The Millennium Falcon Deal]]." The very end of this scene - when the droids emerge from behind a locked door - is depicted in the film.
+Two short scenes in "The Han Solo Solution" are original to the radio drama. In the first, an alien named [[Squeak]] offers Han an alternative job. Squeak works for [[Big Bunji]], a petty [[Crime lord - Legends|crime lord]] whom Brian Daley had created for his [[The Han Solo Trilogy (hardcover)|Han Solo Trilogy]] of novels.[^Han-Solo-at-Stars-End-4] Thematically this scene is reinforced by the following one, where Heater also suggests that Han not accept the job and turn his passengers over to the Empire instead. Together both scenes give Han opportunities to back out of his deal, but he chooses to stay with Luke and Ben. In the second scene original to the radio drama, the two droids hide in a shop and fabricate a story in order to escape imperial stormtroopers. This continues a subplot established in "[[The Millennium Falcon Deal]]." The very end of this scene - when the droids emerge from behind a locked door - is depicted in the film.
 
 ![A card from uses Mulholland's likeness to represent Heater.|180](https://static.wikia.nocookie.net/starwars/images/d/d6/Heater_-_Star_Wars_Illustrated.jpg/revision/latest/scale-to-width-down/800)
 

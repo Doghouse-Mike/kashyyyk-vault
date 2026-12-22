@@ -8,8 +8,8 @@ aliases:
   - "Tyluun Nightsoarer"
   - "Tyluun night-soarer"
 source: "https://starwars.fandom.com/wiki/Night-Soarer"
-revision: 15553580
-archived: 2026-12-02
+revision: 15893486
+archived: 2026-12-21
 categories:
   - "[[Category - Avian and airborne sentient species]]"
   - "[[Category - Legends articles]]"
@@ -124,8 +124,8 @@ Night-Soarers also appeared in [[Knight Errant - Escape 3|*Knight Errant: Escape
 [^Marvel-23-6]: [[Star Wars (1977) 23|*Star Wars* (1977) 23]]
 [^CSWE-7]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 271
 [^Elusive-adventure-8]: "[[Elusive (adventure)|Elusive]]" — *[[No Disintegrations (West End Games)|No Disintegrations]]*
-[^Faraway--Star-Wars-Knights-of-the-Old-Republic-41--9]: [*Star Wars: Knights of the Old Republic #41*](https://www.farawaypress.com/comics/swknights/swkotor41.html) by [[John Jackson Miller]] on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([[May 22]], [[2009]]) ([backup link](https://web.archive.org/web/20150222132757/https://www.farawaypress.com/comics/swknights/swkotor41.html))
+[^Faraway--Star-Wars-Knights-of-the-Old-Republic-41--9]: [*Star Wars: Knights of the Old Republic #41*](https://www.farawaypress.com/comics/swknights/swkotor41.html) by [[John Jackson Miller]] on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([[May 22]], [[2009]]) ([backup link](https://web.archive.org/web/20150222132757/https://www.farawaypress.com/comics/swknights/swkotor41.html))
 [^SWKE14-10]: [[Knight Errant - Escape 4|*Knight Errant: Escape* 4]]
 
 - Related categories:
-- Night-Soarers
+- [[Category - Night-Soarers|Night-Soarers]]

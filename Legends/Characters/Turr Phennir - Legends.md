@@ -6,8 +6,8 @@ aliases:
   - "Turr"
   - "Turr Phenir"
 source: "https://starwars.fandom.com/wiki/Turr_Phennir/Legends"
-revision: 15824600
-archived: 2026-12-03
+revision: 15895705
+archived: 2026-12-21
 categories:
   - "[[Category - Confederation admirals and generals]]"
   - "[[Category - Death Squadron personnel]]"
@@ -471,6 +471,6 @@ Phennir was also featured in *[[The Essential Guide to Warfare]]* in [[2012]],[^
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Turr_Phennir)
-- [español](https://starwars.fandom.com/es/wiki/Turr_Phennir)
+- [español](https://starwars.fandom.com/es/wiki/Turr_Phennir/Leyendas)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Turr_Phennir)
 - [suomi](https://www.jedipedia.fi/wiki/Turr_Phennir)

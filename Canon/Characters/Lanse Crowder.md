@@ -1,8 +1,8 @@
 ---
 title: "Lanse Crowder"
 source: "https://starwars.fandom.com/wiki/Lanse_Crowder"
-revision: 15796178
-archived: 2026-12-02
+revision: 15886385
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
@@ -27,7 +27,7 @@ tags:
 
 ## History
 
-During or after [[18 BBY]],[^Date-3] Crowder made a deal with the [[Pirate|pirate]] [[Phee Genoa]], received [[Galactic Credit Standard|credits]] in exchange for an [[Unidentified artifact (Phee Genoa)|artifact]] he had procured. However, Crowder attempted to [[Death|kill]] Genoa afterwards, first trying to [[Poison|poison]] her and later releasing a [[Kouhun|kouhun]]. However, both attempts failed; with Genoa seeing through the poison drink and [[Hunter]] throwing his [[Vibroknife|vibroknife]] at the kouhun, and after a [[Shootout at Club Lao Che|shootout]] between Crowder's henchmen and Genoa's muscle, [[Clone Force 99]], Genoa and her companions escaped. During the fight, Omega fires [[Omega's Zygerrian energy bow|her]] [[Energy bow|energy bow]] at Crowder and his men. She grabs the artifact and shoots down the hanging ceiling lamp over Crowder, leaving him trap as his henchmen chased after Genoa and her allies.[^Pabu-1]
+During or after [[18 BBY]],[^Date-3] Crowder made a deal with the [[Pirate|pirate]] [[Phee Genoa]], received [[Galactic Credit Standard|credits]] in exchange for an [[Unidentified artifact (Phee Genoa)|artifact]] he had procured. However, Crowder attempted to [[Death|kill]] Genoa afterwards, first trying to [[Poison|poison]] her and later releasing a [[Kouhun|kouhun]]. However, both attempts failed; with Genoa seeing through the poison drink and [[Hunter]] throwing his [[Vibroknife|vibroknife]] at the kouhun, and after a [[Shootout at Club Lao Che|shootout]] between Crowder's henchmen and Genoa's muscle, [[Clone Force 99]], Genoa and her companions escaped. During the fight, Omega fires [[Omega's Zygerrian energy bow|her]] [[Energy bow|energy bow]] at Crowder and his men. She grabs the artifact and shoots down the hanging ceiling lamp over Crowder, leaving him trapped as his henchmen chased after Genoa and her allies.[^Pabu-1]
 
 ## Personality and traits
 

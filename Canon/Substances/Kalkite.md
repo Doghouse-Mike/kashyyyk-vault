@@ -4,8 +4,8 @@ aliases:
   - "Deep substrate foliated kalkite"
   - "Synthetic Kalkite"
 source: "https://starwars.fandom.com/wiki/Kalkite"
-revision: 15884083
-archived: 2026-12-02
+revision: 15888029
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Minerals]]"
@@ -155,8 +155,8 @@ Kalkite was first mentioned in "[[One Year Later]]," the debut episode of the [[
 [^Who-Else-Knows-12]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Who Else Knows_|Who Else Knows?]]"
 [^Denise-Ben-RTS-13]: [Denise Gough and Ben Mendelsohn on Andor and the fun of being evil](https://www.youtube.com/watch?v=Ae9_KaFoUPg) on the [Royal Television Society](https://www.youtube.com/@RoyalTelevisionSociety) [YouTube channel](https://www.youtube.com/@RoyalTelevisionSociety) ([[May 15]], [[2025]]) ([backup link](https://web.archive.org/web/20250515232603/https://www.youtube.com/watch?v=Ae9_KaFoUPg))
 [^Trailer-News-14]: [First *Andor A Star Wars Story* Teaser Trailer and Poster Revealed](https://www.starwars.com/news/andor-season-2-teaser-trailer-key-art-reveal) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250306002550/https://www.starwars.com/news/andor-season-2-teaser-trailer-key-art-reveal))
-[^Kempshall-Ghorman-15]: [[Chris Kempshall]] ([@chriskempshall.bsky.social](https://bsky.app/profile/chriskempshall.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/chriskempshall.bsky.social/post/3lp64n7vtgc23) on [[May 17]], [[2025]]): "Oh and for those who are hunting for connections between #Andor S2 and ‘Rise and Fall’, I’ll give you a freebie. Page 238. The body text and corresponding content of footnote 8." ([backup link](https://web.archive.org/web/20260407174034/https://bsky.app/profile/chriskempshall.bsky.social/post/3lp64n7vtgc23))
-[^KempshallNeedTo-16]: [[Chris Kempshall]] ([@chriskempshall.bsky.social](https://bsky.app/profile/chriskempshall.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/chriskempshall.bsky.social/post/3loridqiypc2l) on [[May 9]], [[2025]]): "Yes but nothing more than I needed to know at the time. Which is less than you might think but enough for me to get the right sense and feel of things." ([backup link](https://web.archive.org/web/20260407130338/https://bsky.app/profile/chriskempshall.bsky.social/post/3loridqiypc2l)) (In response to: "Did they tell you anything about season 2 while you were writing?")
+[^Kempshall-Ghorman-15]: [[Chris Kempshall]] ([@chriskempshall.bsky.social](https://bsky.app/profile/chriskempshall.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/chriskempshall.bsky.social/post/3lp64n7vtgc23) on [[May 17]], [[2025]]): "Oh and for those who are hunting for connections between #Andor S2 and ‘Rise and Fall’, I’ll give you a freebie. Page 238. The body text and corresponding content of footnote 8." ([backup link](https://web.archive.org/web/20260407174034/https://bsky.app/profile/chriskempshall.bsky.social/post/3lp64n7vtgc23))
+[^KempshallNeedTo-16]: [[Chris Kempshall]] ([@chriskempshall.bsky.social](https://bsky.app/profile/chriskempshall.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/chriskempshall.bsky.social/post/3loridqiypc2l) on [[May 9]], [[2025]]): "Yes but nothing more than I needed to know at the time. Which is less than you might think but enough for me to get the right sense and feel of things." ([backup link](https://web.archive.org/web/20260407130338/https://bsky.app/profile/chriskempshall.bsky.social/post/3loridqiypc2l)) (In response to: "Did they tell you anything about season 2 while you were writing?")
 
 In other languages
 

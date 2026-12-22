@@ -1,0 +1,11 @@
+---
+title: "Category:Images of maps of the Ojoster sector"
+aliases:
+  - "Category:Images of maps of the Ojoster sector"
+source: "https://starwars.fandom.com/wiki/Category:Images_of_maps_of_the_Ojoster_sector"
+revision: 14623501
+archived: 2026-12-22
+tags:
+  - fandom/starwars
+---
+This category is for maps depicting the [[Ojoster sector - Legends|Ojoster sector]].

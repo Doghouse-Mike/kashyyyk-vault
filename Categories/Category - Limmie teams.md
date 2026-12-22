@@ -1,11 +1,17 @@
 ---
 title: "Category:Limmie teams"
+aliases:
+  - "Category:Limmie teams"
+source: "https://starwars.fandom.com/wiki/Category:Limmie_teams"
+revision: 10236411
+archived: 2026-12-22
+categories:
+  - "[[Category - Limmie]]"
+  - "[[Category - Sporting teams]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Limmie teams
+This category is for [[Limmie - Legends|Limmie]] teams.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

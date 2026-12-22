@@ -1,11 +1,17 @@
 ---
 title: "Category:Kuari Princess crewmembers"
+aliases:
+  - "Category:Kuari Princess crewmembers"
+source: "https://starwars.fandom.com/wiki/Category:Kuari_Princess_crewmembers"
+revision: 8140576
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kuari Princess crewmembers
+For all crewmembers of the [[Luxury liner - Legends|luxury liner]] *[[Kuari Princess - Legends|Kuari Princess]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:CC-series capital ship classes"
+aliases:
+  - "Category:CC-series capital ship classes"
+source: "https://starwars.fandom.com/wiki/Category:CC-series_capital_ship_classes"
+revision: 15651397
+archived: 2026-12-21
+categories:
+  - "[[Category - Capital ship classes]]"
+  - "[[Category - Corellian Engineering Corporation products]]"
+  - "[[Category - Starship class variants and subclasses]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# CC-series capital ship classes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

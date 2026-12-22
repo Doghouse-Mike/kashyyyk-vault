@@ -1,8 +1,8 @@
 ---
 title: "Flash charge"
 source: "https://starwars.fandom.com/wiki/Flash_charge"
-revision: 15812454
-archived: 2026-12-02
+revision: 15905545
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Technology]]"
@@ -24,7 +24,12 @@ tags:
 > | Type | Flash device[^Chapter-5-1] |
 > | Owners | • [[Toro Calican]][^Chapter-5-1]<br>• [[Din Djarin\|The Mandalorian]][^Chapter-5-1] |
 
-A **flash charge** was a device that, when activated, created a brief but intense blinding light, making it useful against enemies using weapon scopes. [[Din Djarin]] and [[Toro Calican]] used flash charges to help capture [[Fennec Shand]] on [[Tatooine]][^Chapter-5-1] in [[9 ABY]][^Date-2] to throw off her aim from her thermal [[Scope|scope]] of her [[785MK Firepuncher-X sniper rifle|modified MK]] [[Sniper rifle|sniper rifle]]. One flash charge was later used by the Mandalorian to distract Calican after he betrayed him and held [[Din Grogu|Grogu]] hostage.[^Chapter-5-1] It also led [[Boba Fett]] to [[Fennec Shand]].[^Gathering-Storm-3]
+> "*Din Djarin sure has a lot of cool weapons tucked away in that Mandalorian armor of his. As much as I like his whistling birds, flamethrowers, and whipcords, his flash charges impress me most. These blinding light bombs allow Mando to evade enemy weapon scopes and distract his foes while he gets a leg up on them. They add a little spice to every battle, just like how this charged tea has extra spice in every sip!*"
+>
+> ―[[Hugo Durant]]
+>
+
+A **flash charge** was a device that, when activated, created a brief but intense blinding light, making it useful against enemies using weapon scopes. [[Din Djarin]] and [[Toro Calican]] used flash charges to help capture [[Fennec Shand]] on [[Tatooine]][^Chapter-5-1] in [[9 ABY]][^Date-3] to throw off her aim from her thermal [[Scope|scope]] of her [[785MK Firepuncher-X sniper rifle|modified MK]] [[Sniper rifle|sniper rifle]]. One flash charge was later used by the Mandalorian to distract Calican after he betrayed him and held [[Din Grogu|Grogu]] hostage.[^Chapter-5-1] It also led [[Boba Fett]] to [[Fennec Shand]].[^Gathering-Storm-4]
 
 ## Appearances
 
@@ -39,13 +44,15 @@ A **flash charge** was a device that, when activated, created a brief but intens
 
 - [The Mandalorian | Official Trailer | Disney+ | Streaming Nov. 12](https://www.youtube.com/watch?v=aOC8E8z_ifw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200224215240/https://www.youtube.com/watch?v=aOC8E8z_ifw)) ([Posted on StarWars.com](https://web.archive.org/web/20190824211038/https://www.starwars.com/video/the-mandalorian-official-trailer)) (First pictured)
 - [[The Art of Star Wars - The Mandalorian (Season One)|*The Art of Star Wars: The Mandalorian* Season One]] (Picture only)
+- *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
 - [flash charge](https://www.starwars.com/databank/flash-charge) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210126055854/https://www.starwars.com/databank/flash-charge))
 
 ## Notes and references
 
 [^Chapter-5-1]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 5 - The Gunslinger|Chapter 5: The Gunslinger]]"
-[^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 5 - The Gunslinger|Chapter 5: The Gunslinger]]" to [[9 ABY]].
-[^Gathering-Storm-3]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 4 - The Gathering Storm|Chapter 4: The Gathering Storm]]"
+[^Cookbook-2]: *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
+[^Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 5 - The Gunslinger|Chapter 5: The Gunslinger]]" to [[9 ABY]].
+[^Gathering-Storm-4]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 4 - The Gathering Storm|Chapter 4: The Gathering Storm]]"
 
 In other languages
 

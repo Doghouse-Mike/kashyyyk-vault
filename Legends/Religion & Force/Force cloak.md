@@ -11,8 +11,8 @@ aliases:
   - "Shadow Armour"
   - "Sphere of silence"
 source: "https://starwars.fandom.com/wiki/Force_cloak"
-revision: 15767232
-archived: 2026-12-02
+revision: 15888378
+archived: 2026-12-21
 categories:
   - "[[Category - Alter powers]]"
   - "[[Category - Legends articles]]"
@@ -72,6 +72,9 @@ Other groups aside from the Jedi had developed their own techniques that mirrore
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Official Game Guide|*Star Wars: Knights of the Old Republic II: The Sith Lords*: Prima Official Game Guide]]
 - [Classes of the Old Republic](https://web.archive.org/web/20050601073320/http://www.wizards.com/default.asp?x=starwars/article/sw20050428kotor) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050428kotor) is defunct)
 - [[Jedi Counseling]]: [81](https://web.archive.org/web/20060314154530/http://www.wizards.com/default.asp?x=starwars/article/sw20060126jc81) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20060126jc81) is defunct)

@@ -1,8 +1,8 @@
 ---
 title: "Jula Shryne"
 source: "https://starwars.fandom.com/wiki/Jula_Shryne"
-revision: 15668856
-archived: 2026-12-02
+revision: 15906006
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Force-sensitives]]"
@@ -29,7 +29,7 @@ tags:
 > | Eye color | Gray[^Dark-Lord-1] |
 > | **Family information** | |
 > | Partner(s) | [[Jen Shryne]][^Dark-Lord-1] |
-> | Children | [[Roan Shryne]][^Dark-Lord-1] |
+> | Children | [[Roan Shryne - Legends\|Roan Shryne]][^Dark-Lord-1] |
 
 > "*But just so we understand each other, Roan? You and I both know that you don't have access to any 'secret funds.' You make one more attempt at using Force persuasion on any members of my crew, and I may forget that I'm your mother.*"
 >
@@ -40,7 +40,7 @@ tags:
 
 ## Biography
 
-Jula was [[Force-sensitive - Legends|Force-sensitive]], but her parents deliberately hid her from the [[Jedi - Legends|Jedi]]. Her son, [[Roan Shryne]], was likewise Force-sensitive, and Jula's husband [[Jen Shryne]] gave Roan to the Jedi against her will during one of her business trips. As a result, she left Jen.
+Jula was [[Force-sensitive - Legends|Force-sensitive]], but her parents deliberately hid her from the [[Jedi - Legends|Jedi]]. Her son, [[Roan Shryne - Legends|Roan Shryne]], was likewise Force-sensitive, and Jula's husband [[Jen Shryne]] gave Roan to the Jedi against her will during one of her business trips. As a result, she left Jen.
 
 In [[25 BBY - Legends|25 BBY]], Jula was one of many freelancers contacted by [[Dooku - Legends|Dooku]], under his [[Sith - Legends|Sith]] alias Tyranus, to run communications gear to a complex on [[Jaguada's moon]]. Not knowing Tyranus's true identity, or the true intent of the base, she took up the job.
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Imperial Army garrisons"
+aliases:
+  - "Category:Imperial Army garrisons"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Army_garrisons"
+revision: 11755005
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial Army military bases]]"
+  - "[[Category - Imperial Army units]]"
+  - "[[Category - Imperial garrisons]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Army garrisons
+This category is for [[Garrison|garrisons]] of the [[Galactic Empire]]'s [[Imperial Army]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

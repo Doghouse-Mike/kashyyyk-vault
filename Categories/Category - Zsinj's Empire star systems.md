@@ -1,11 +1,18 @@
 ---
 title: "Category:Zsinj's Empire star systems"
+aliases:
+  - "Category:Zsinj's Empire star systems"
+source: "https://starwars.fandom.com/wiki/Category:Zsinj's_Empire_star_systems"
+revision: 14762640
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial splinter factions star systems]]"
+  - "[[Category - Zsinj's Empire astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zsinj's Empire star systems
+This category is for [[Star system - Legends|star systems]] affiliated with [[Zsinj's Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

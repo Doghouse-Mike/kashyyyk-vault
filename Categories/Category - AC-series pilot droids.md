@@ -1,11 +1,17 @@
 ---
 title: "Category:AC-series pilot droids"
+aliases:
+  - "Category:AC-series pilot droids"
+source: "https://starwars.fandom.com/wiki/Category:AC-series_pilot_droids"
+revision: 14121999
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by model]]"
+  - "[[Category - Pilot and navigation droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# AC-series pilot droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

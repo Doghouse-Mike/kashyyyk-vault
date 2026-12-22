@@ -1,11 +1,18 @@
 ---
 title: "Category:Personnel of Ranulph Tarkin's paramilitary"
+aliases:
+  - "Category:Personnel of Ranulph Tarkin's paramilitary"
+source: "https://starwars.fandom.com/wiki/Category:Personnel_of_Ranulph_Tarkin's_paramilitary"
+revision: 12003156
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - Military personnel]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Personnel of Ranulph Tarkin's paramilitary
+Individuals who served in [[Outland Regions Security Force - Legends|Ranulph Tarkin's paramilitary]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

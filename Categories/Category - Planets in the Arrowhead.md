@@ -1,11 +1,18 @@
 ---
 title: "Category:Planets in the Arrowhead"
+aliases:
+  - "Category:Planets in the Arrowhead"
+source: "https://starwars.fandom.com/wiki/Category:Planets_in_the_Arrowhead"
+revision: 14930220
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Arrowhead]]"
+  - "[[Category - Planets in the Slice]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Planets in the Arrowhead
+This category is for [[Planet|planets]] located in the [[Arrowhead Region]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

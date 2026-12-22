@@ -3,8 +3,8 @@ title: "Kabbney Uppercut"
 aliases:
   - "Kabb Uppercut"
 source: "https://starwars.fandom.com/wiki/Kabbney_Uppercut"
-revision: 15880256
-archived: 2026-12-02
+revision: 15901874
+archived: 2026-12-21
 categories:
   - "[[Category - Athletes]]"
   - "[[Category - Canon articles]]"

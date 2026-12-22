@@ -1,11 +1,20 @@
 ---
 title: "Category:Exhibitions"
+aliases:
+  - "Category:Exhibitions"
+source: "https://starwars.fandom.com/wiki/Category:Exhibitions"
+revision: 11527699
+archived: 2026-12-21
+categories:
+  - "[[Category - Cultural events]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for exhibitions.
 
-# Exhibitions
+> For out-of-universe exhibitions, see [[Category - Real-world exhibitions|Category:Real-world exhibitions]].
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

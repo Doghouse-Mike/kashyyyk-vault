@@ -1,11 +1,19 @@
 ---
 title: "Category:Organizations of Utapau"
+aliases:
+  - "Category:Organizations of Utapau"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_Utapau"
+revision: 15498645
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+  - "[[Category - Pau'an culture]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of Utapau
+This category is for organizations of [[Utapau]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Slave Ship"
 aliases:
   - "The Bounty Hunter Wars: The Slave Ship"
 source: "https://starwars.fandom.com/wiki/Slave_Ship"
-revision: 15691862
-archived: 2026-12-03
+revision: 15890165
+archived: 2026-12-21
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Legends media]]"
@@ -117,7 +117,7 @@ Organisms
 
 Droid models
 
-| - [[Droid - Legends\|Droid]]   - [[Assassin droid - Legends\|Assassin droid]] (Mentioned only)     - [[IG-series - Legends\|IG-series]] (Mentioned only)       - [[IG-88 assassin droid - Legends\|IG-88 assassin droid]] (Mentioned only)   - [[Spy droid - Legends\|Spy droid]] (Mentioned only)     - [[Espionage droid]] (Mentioned only) |
+| - [[Droid - Legends\|Droid]]   - [[Assassin droid - Legends\|Assassin droid]] (Mentioned only)     - [[IG-series - Legends\|IG-series]] (Mentioned only)       - [[IG-88 assassin droid - Legends\|IG-88 assassin droid]] (Mentioned only)   - [[Spy droid - Legends\|Spy droid]] (Mentioned only)     - [[Espionage droid - Legends\|Espionage droid]] (Mentioned only) |
 | --- |
 
 Events

@@ -1,11 +1,17 @@
 ---
 title: "Category:LEGO Ultimate Sticker Collection books"
+aliases:
+  - "Category:LEGO Ultimate Sticker Collection books"
+source: "https://starwars.fandom.com/wiki/Category:LEGO_Ultimate_Sticker_Collection_books"
+revision: 15691097
+archived: 2026-12-22
+categories:
+  - "[[Category - LEGO activity books]]"
+  - "[[Category - Ultimate Sticker Collection]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# LEGO Ultimate Sticker Collection books
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

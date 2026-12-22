@@ -1,11 +1,17 @@
 ---
 title: "Category:Tarko-se locations"
+aliases:
+  - "Category:Tarko-se locations"
+source: "https://starwars.fandom.com/wiki/Category:Tarko-se_locations"
+revision: 11343991
+archived: 2026-12-22
+categories:
+  - "[[Category - Cato Neimoidia locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tarko-se locations
+Locations in [[Tarko-se]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

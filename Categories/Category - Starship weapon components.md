@@ -1,11 +1,18 @@
 ---
 title: "Category:Starship weapon components"
+aliases:
+  - "Category:Starship weapon components"
+source: "https://starwars.fandom.com/wiki/Category:Starship_weapon_components"
+revision: 15622298
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship weaponry]]"
+  - "[[Category - Weapon components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starship weapon components
+This category is for components that were only installed in [[Starship - Legends|starship]]-mounted weapons.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

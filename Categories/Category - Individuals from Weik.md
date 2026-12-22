@@ -1,11 +1,17 @@
 ---
 title: "Category:Individuals from Weik"
+aliases:
+  - "Category:Individuals from Weik"
+source: "https://starwars.fandom.com/wiki/Category:Individuals_from_Weik"
+revision: 12341506
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Individuals from Weik
+For individuals from [[Weik - Legends|Weik]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

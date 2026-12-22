@@ -1,11 +1,17 @@
 ---
 title: "Category:Hardex"
+aliases:
+  - "Category:Hardex"
+source: "https://starwars.fandom.com/wiki/Category:Hardex"
+revision: 7698595
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hardex
+This category is for [[Hardex]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

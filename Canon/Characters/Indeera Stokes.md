@@ -1,8 +1,8 @@
 ---
 title: "Indeera Stokes"
 source: "https://starwars.fandom.com/wiki/Indeera_Stokes"
-revision: 15711354
-archived: 2026-12-02
+revision: 15896366
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Elphrona residents]]"
@@ -43,7 +43,13 @@ Indeera Stokes was a [[Force-sensitive]] [[Gender|female]] [[Tholothian]] who li
 
 In that [[Standard year|year]],[^Date-6] the [[Starlight Beacon]] [[Space station|space station]] was preparing to open. Greatstorm and Zettifar travelled to a [[Starlight Beacon conclave|conclave]] on the station, with the intent that they would return to [[Coruscant]] afterwards. However, the occurrence of the [[Great Hyperspace Disaster]], which disrupted [[Hyperspace|hyperspace]] travel across [[The galaxy|the galaxy]], changed those plans, and the two returned to Elphrona. Finishing breakfast one morning, [[Nine-Egg Stew]] cooked by Engle, Stokes talked with Greatstorm about his plans to clear out a [[Chromant|chromant]] nest. With Greatstorm's apparent demise during the [[Nihil]] [[Raid on Elphrona|raid on Elphrona]], Stokes took over training Zettifar.[^Light-of-the-Jedi-1]
 
-Stokes was eventually promoted to [[Jedi Master]].[^Tears-of-the-Nameless-7]
+Stokes and Zettifar fought the Nihil in the [[First Battle of Cyclor]]. Later, at the [[Valo Republic Fair]], she fought the Nihil again during the [[Valo Atrocity]].[^7]
+
+Along with Zettifar, Jedi Knight [[Nib Assek]], and Padawan [[Burryaga Agaburry]], Stokes took part in a [[Battle in the Nefitifi system|battle]] against the Nihil in the [[Nefitifi system]]. The Jedi emerged victorious and took Nihil prisoners.[^0-8]
+
+On Starlight Beacon, Stokes encountered a [[Shrikarai|Nameless]], leaving her in a coma. She was brought to the station's medical tower. After the station [[Destruction of Starlight Beacon|started falling]] to the surface of [[Eiram]], Zettifar detonated a bomb to separate the medical tower from the rest of the station, and the tower was rescued by an [[Eiram medical cruiser]]'s [[Tractor beam|tractor beam]].[^0-8]
+
+Stokes was eventually promoted to [[Jedi Master]].[^Tears-of-the-Nameless-9]
 
 ## Personality and traits
 
@@ -113,7 +119,9 @@ Stokes wore dark Jedi [[Leather|leathers]], and wielded a [[Color|yellow]]-blade
 [^The-Rising-Storm-4]: *[[The High Republic - The Rising Storm|The High Republic: The Rising Storm]]*
 [^THR-Show-2-5]: *[[Star Wars - The High Republic Show|Star Wars: The High Republic Show]]*: [A Step Into the Dark, Art of The High Republic, and More!](https://www.youtube.com/watch?v=4y6eZpmHCe4) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20210329211554/https://www.youtube.com/watch?v=4y6eZpmHCe4)) ([Posted on StarWars.com](https://web.archive.org/web/20210331183919/https://www.starwars.com/video/a-step-into-the-dark-art-of-the-high-republic-and-more))
 [^Date-6]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[The High Republic - Light of the Jedi|The High Republic: Light of the Jedi]]* to [[232 BBY]].
-[^Tears-of-the-Nameless-7]: *[[The High Republic - Tears of the Nameless|The High Republic: Tears of the Nameless]]*
+[^7]: *[[The High Republic - The Rising Storm|The High Republic: The Rising Storm]]*
+[^0-8]: *[[The High Republic - The Fallen Star|The High Republic: The Fallen Star]]*
+[^Tears-of-the-Nameless-9]: *[[The High Republic - Tears of the Nameless|The High Republic: Tears of the Nameless]]*
 
 In other languages
 

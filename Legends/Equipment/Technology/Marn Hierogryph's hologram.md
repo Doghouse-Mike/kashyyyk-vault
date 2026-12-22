@@ -3,8 +3,8 @@ title: "Marn Hierogryph's hologram"
 aliases:
   - "Gryph's hologram"
 source: "https://starwars.fandom.com/wiki/Marn_Hierogryph's_hologram"
-revision: 15803715
-archived: 2026-12-02
+revision: 15893602
+archived: 2026-12-21
 categories:
   - "[[Category - Holographic technology]]"
   - "[[Category - Legends articles]]"
@@ -32,5 +32,5 @@ The hologram eventually ended up in a cache of artifacts, mostly containing gems
 ## Notes and references
 
 [^KOTOR-31-1]: [[Knights of the Old Republic 31|*Knights of the Old Republic* 31]]
-[^JJM-notes-2]: [*Star Wars: Knights of the Old Republic #31*](https://www.farawaypress.com/comics/swknights/swkotor31.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211073430/https://www.farawaypress.com/comics/swknights/swkotor31.html))
+[^JJM-notes-2]: [*Star Wars: Knights of the Old Republic #31*](https://www.farawaypress.com/comics/swknights/swkotor31.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211073430/https://www.farawaypress.com/comics/swknights/swkotor31.html))
 [^Dark-Times-11-3]: [[Dark Times 11|*Dark Times* 11]]

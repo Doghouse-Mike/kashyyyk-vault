@@ -3,12 +3,13 @@ title: "Emissary-class Republic Cruiser"
 aliases:
   - "Emissary-class cruiser"
 source: "https://starwars.fandom.com/wiki/Emissary-class_Republic_Cruiser"
-revision: 15509697
-archived: 2026-12-02
+revision: 15890506
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Heavy cruiser classes]]"
   - "[[Category - Starship classes of the Galactic Republic]]"
+  - "[[Category - Starships of the Republic Defense Coalition]]"
 affiliation:
   - "[[Galactic Republic]]"
   - "[[Republic Defense Coalition]]"

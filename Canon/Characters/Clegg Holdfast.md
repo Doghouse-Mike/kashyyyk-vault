@@ -1,8 +1,8 @@
 ---
 title: "Clegg Holdfast"
 source: "https://starwars.fandom.com/wiki/Clegg_Holdfast"
-revision: 15811031
-archived: 2026-12-02
+revision: 15896253
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -44,7 +44,7 @@ tags:
 > ―Fode
 >
 
-**Clegg Holdfast** was a [[Gender|male]] [[Nosaurian]] [[Journalist|journalist]] for *[[Podracing Quarterly]]* and [[Podracer (profession)|podracer]] [[Pilot|pilot]] who participated in the [[Boonta Eve Classic]], which took place during the [[Invasion of Naboo]]. He proudly sported medals he had earned while [[Podracing|podracing]], despite his fellow racers perceiving him as a better journalist rather than racer.[^Ultimate-Star-Wars-1] Holdfast piloted a [[Keizar-Volvec|Voltec]] [[9T9-B Wasp|KT9 *Wasp*]] [[Podracer|podracer]] and started the race from the front row.[^ThePhantomMenace-3] While the mechanics attended his [[Podracer|podracer]], being a [[Journalist|journalist]] himself, Holdfast searched for dirty news in the [[Cantina (2)|cantina]] of [[Mos Espa Grand Arena]]'s [[Hangar|hangar]].[^CL-2016-4] Holdfast would not complete the Boonta Eve Classic however, crashing in the second lap after his [[Podracer engine|podracer's engines]] were destroyed by a blaze from [[Sebulba]]'s flame-jets.[^Ultimate-Star-Wars-1][^ThePhantomMenace-3]
+**Clegg Holdfast** was a [[Gender|male]] [[Nosaurian]] [[Journalist|journalist]] for *[[Podracing Quarterly]]* and [[Podracer (profession)|podracer]] [[Pilot|pilot]] who participated in the [[Boonta Eve Classic]], which took place during the [[Invasion of Naboo]]. He proudly sported [[Medal|medals]] he had earned while [[Podracing|podracing]], despite his fellow racers perceiving him as a better journalist rather than racer.[^Ultimate-Star-Wars-1] Holdfast piloted a [[Keizar-Volvec|Voltec]] [[9T9-B Wasp|KT9 *Wasp*]] [[Podracer|podracer]] and started the race from the front row.[^ThePhantomMenace-3] While the mechanics attended his [[Podracer|podracer]], being a [[Journalist|journalist]] himself, Holdfast searched for dirty news in the [[Cantina (2)|cantina]] of [[Mos Espa Grand Arena]]'s [[Hangar|hangar]].[^CL-2016-4] Holdfast would not complete the Boonta Eve Classic however, crashing in the second lap after his [[Podracer engine|podracer's engines]] were destroyed by a blaze from [[Sebulba]]'s flame-jets.[^Ultimate-Star-Wars-1][^ThePhantomMenace-3]
 
 ## Behind the scenes
 
@@ -55,6 +55,7 @@ In the revised [[Star Wars - Episode I The Beginning|rough draft]] of the script
 ## Appearances
 
 - [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] (First appearance)
+- *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
 
 ## Sources
 

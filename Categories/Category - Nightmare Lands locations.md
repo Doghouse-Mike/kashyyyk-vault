@@ -1,11 +1,17 @@
 ---
 title: "Category:Nightmare Lands locations"
+aliases:
+  - "Category:Nightmare Lands locations"
+source: "https://starwars.fandom.com/wiki/Category:Nightmare_Lands_locations"
+revision: 5192015
+archived: 2026-12-22
+categories:
+  - "[[Category - Voss locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nightmare Lands locations
+Locations in the [[Nightmare Lands]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

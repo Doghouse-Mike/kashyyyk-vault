@@ -7,8 +7,8 @@ aliases:
   - "Untitled Star Wars film (2027)"
   - "Untitled Star Wars film (Shawn Levy)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Starfighter"
-revision: 15884797
-archived: 2026-12-03
+revision: 15900768
+archived: 2026-12-21
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon films]]"
@@ -121,16 +121,16 @@ Final logo
 
 Alternate final logo
 
-![Alternate final logo transparent version (used on StarWars.com)|185](https://static.wikia.nocookie.net/starwars/images/b/b6/StarfighterLogoTransparent-StarWarsDotCom.png/revision/latest/scale-to-width-down/800)
+![Alternate final logo — transparent version|185](https://static.wikia.nocookie.net/starwars/images/b/b6/StarfighterLogoTransparent-StarWarsDotCom.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Alternate final logo transparent version (used on StarWars.com)
+> Alternate final logo — transparent version
 
-Alternate final logo transparent version (used on StarWars.com)
+Alternate final logo — transparent version
 
-![StarWars.Com promotional banner|185](https://static.wikia.nocookie.net/starwars/images/e/ea/StarWarsStarfighterPromotionalBanner-StarWarsDotCom.jpg/revision/latest/scale-to-width-down/800)
+![StarWars.com promotional banner|185](https://static.wikia.nocookie.net/starwars/images/e/ea/StarWarsStarfighterPromotionalBanner-StarWarsDotCom.jpg/revision/latest/scale-to-width-down/800)
 
-StarWars.Com promotional banner
+StarWars.com promotional banner
 
 ### Poster gallery
 
@@ -165,7 +165,7 @@ Crew
 
 Characters
 
-| - [[Rone Acroline]][^Rone-Getty-26] - [[Rone Acroline's mother]][^Teaser-25] - [[Kade Auberon]][^D23-2026-24] - [[Derk]][^Teaser-25] - [[Unidentified droid pilot]][^Teaser-25] - Unidentified alien fighter[^Teaser-25] |
+| - [[Rone Acroline]][^Rone-Getty-26] - [[Rone Acroline's mother]][^Teaser-25] - [[Kade Auberon]][^D23-2026-24] - [[Derk]][^Teaser-25] - [[RT-CH8]][^Teaser-25] - Unidentified alien fighter[^Teaser-25] |
 | --- |
 
 Organisms

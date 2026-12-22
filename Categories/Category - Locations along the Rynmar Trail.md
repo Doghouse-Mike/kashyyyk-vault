@@ -1,11 +1,16 @@
 ---
 title: "Category:Locations along the Rynmar Trail"
+aliases:
+  - "Category:Locations along the Rynmar Trail"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Rynmar_Trail"
+revision: 15121140
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Rynmar Trail
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

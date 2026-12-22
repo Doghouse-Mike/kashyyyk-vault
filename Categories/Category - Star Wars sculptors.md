@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars sculptors"
+aliases:
+  - "Category:Star Wars sculptors"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_sculptors"
+revision: 14083166
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars sculptors
+For real-life sculptors.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

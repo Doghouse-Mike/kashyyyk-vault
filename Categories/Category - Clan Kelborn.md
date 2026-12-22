@@ -1,11 +1,16 @@
 ---
 title: "Category:Clan Kelborn"
+aliases:
+  - "Category:Clan Kelborn"
+source: "https://starwars.fandom.com/wiki/Category:Clan_Kelborn"
+revision: 12006268
+archived: 2026-12-21
+categories:
+  - "[[Category - Mandalorians by clan]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Clan Kelborn
+Mandalorians of [[Clan Kelborn]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

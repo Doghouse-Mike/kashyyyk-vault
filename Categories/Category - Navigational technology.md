@@ -1,15 +1,26 @@
 ---
 title: "Category:Navigational technology"
+aliases:
+  - "Category:Navigational technology"
+source: "https://starwars.fandom.com/wiki/Category:Navigational_technology"
+revision: 15427216
+archived: 2026-12-22
+categories:
+  - "[[Category - Computer technology]]"
+  - "[[Category - Transportation technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for technology designed for planetary or astro-navigation.
 
-# Navigational technology
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9C%E1%83%90%E1%83%95%E1%83%98%E1%83%92%E1%83%90%E1%83%AA%E1%83%98%E1%83%9D_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (83)
+## Pages in this category (89)
 
 - [['AutoTracker' Droid GPS Module|"AutoTracker" Droid GPS Module]]
 - [['Lifeline' Astrogation Buffer|"Lifeline" Astrogation Buffer]]
@@ -32,6 +43,12 @@ tags:
 - [[Boost Ring]]
 - [[Buoy]]
 - [[Buoy - Legends|Buoy/Legends]]
+- [[Category - Buoys|Category:Buoys]]
+- [[Category - Compasses|Category:Compasses]]
+- [[Category - Maps|Category:Maps]]
+- [[Category - Navigation computers|Category:Navigation computers]]
+- [[Category - Slave circuits|Category:Slave circuits]]
+- [[Category - Wayfinders|Category:Wayfinders]]
 - [[Celestialabe]]
 - [[Compass]]
 - [[Compass - Legends|Compass/Legends]]

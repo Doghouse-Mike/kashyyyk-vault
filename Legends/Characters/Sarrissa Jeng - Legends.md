@@ -3,8 +3,8 @@ title: "Sarrissa Jeng/Legends"
 aliases:
   - "Sarrissa Jeng/Legends"
 source: "https://starwars.fandom.com/wiki/Sarrissa_Jeng/Legends"
-revision: 15782943
-archived: 2026-12-03
+revision: 15890122
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -88,6 +88,7 @@ A Sarissa Jeng action figure was due for release as part of a Geonosis 4-figure 
 - [[The Official Star Wars Fact File 102|*The Official Star Wars Fact File* 102]] JED 11-12: Jedi Field Equipment (Picture only)
 - [Fightsaber: Mastering the Art of Lightsaber Combat](https://web.archive.org/web/20110629022031/https://www.starwars.com/games/videogames/news20080728.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/games/videogames/news20080728.html) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

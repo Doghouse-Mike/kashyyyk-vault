@@ -1,10 +1,10 @@
 ---
 title: "Villip beacon"
 source: "https://starwars.fandom.com/wiki/Villip_beacon"
-revision: 15325079
-archived: 2026-12-03
+revision: 15895993
+archived: 2026-12-21
 categories:
-  - "[[Category - Communications]]"
+  - "[[Category - Beacon types]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Yuuzhan Vong plants]]"
   - "[[Category - Yuuzhan Vong technology]]"

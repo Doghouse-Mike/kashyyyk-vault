@@ -1,11 +1,16 @@
 ---
 title: "Category:Azure Cabal"
+aliases:
+  - "Category:Azure Cabal"
+source: "https://starwars.fandom.com/wiki/Category:Azure_Cabal"
+revision: 2068310
+archived: 2026-12-21
+categories:
+  - "[[Category - Mercenary units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Azure Cabal
+Members of the [[Azure Cabal]] group.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

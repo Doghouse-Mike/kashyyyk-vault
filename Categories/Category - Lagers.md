@@ -1,11 +1,15 @@
 ---
 title: "Category:Lagers"
+aliases:
+  - "Category:Lagers"
+source: "https://starwars.fandom.com/wiki/Category:Lagers"
+revision: 15627128
+archived: 2026-12-22
+categories:
+  - "[[Category - Beer]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lagers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

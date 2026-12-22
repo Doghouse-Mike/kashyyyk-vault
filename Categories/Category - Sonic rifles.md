@@ -1,19 +1,26 @@
 ---
 title: "Category:Sonic rifles"
+aliases:
+  - "Category:Sonic rifles"
+source: "https://starwars.fandom.com/wiki/Category:Sonic_rifles"
+revision: 12006137
+archived: 2026-12-22
+categories:
+  - "[[Category - Energy rifles]]"
+  - "[[Category - Sonic weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sonic rifles
+This category is for [[Sonic rifle|sonic rifles]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (14)
+## Pages in this category (15)
 
 - [[Argazdan riot buster]]
 - [[Arkanian sonic rifle]]
 - [[Bothan discord gun]]
+- [[Category - Sonic carbines|Category:Sonic carbines]]
 - [[Geonosian sonic blaster]]
 - [[Kob sonic blaster]]
 - [[M-60 Sonic Enforcer]]

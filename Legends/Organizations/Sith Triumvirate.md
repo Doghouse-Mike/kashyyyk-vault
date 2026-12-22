@@ -3,8 +3,8 @@ title: "Sith Triumvirate"
 aliases:
   - "Sith triumvirate"
 source: "https://starwars.fandom.com/wiki/Sith_Triumvirate"
-revision: 15879805
-archived: 2026-12-03
+revision: 15897223
+archived: 2026-12-21
 categories:
   - "[[Category - Jedi hunters]]"
   - "[[Category - Legends articles]]"
@@ -28,9 +28,8 @@ tags:
 > | Headquarters | [[Malachor V]][^KOTOR-II-2] |
 > | **Historical information** | |
 > | Formed from | [[Darth Revan's Sith Empire]][^KOTOR-II-2] |
-> | Date founded | By [[3954 BBY]][^KOTOR-Campaign-Guide-1] |
-> | Date fragmented | c. [[3951 BBY]][^KOTOR-II-2] |
-> | Date dissolved | [[3950 BBY]][^KOTOR-Campaign-Guide-1] |
+> | Date founded | [[3955 BBY]][^Encyclopedia-3] |
+> | Date dissolved | [[3951 BBY]][^KOTOR-Campaign-Guide-1] |
 
 > "*To be united by hatred is a… fragile alliance at best.*"
 >
@@ -201,7 +200,7 @@ The [[Tomb of Freedon Nadd|tomb]] of [[Freedon Nadd]] on [[Dxun - Legends|Dxun]]
 
 ## Behind the scenes
 
-The name "Sith Triumvirate" was first coined for the trio of Darth Traya, Darth Sion and Darth Nihilus by [[Wookieepedia]][^Wook-5] until authors [[John Jackson Miller]], [[Rodney Thompson]], [[Sterling Hershey]], and [[Abel G. Peña]] made the name for the group official in *[[Knights of the Old Republic Campaign Guide]]*.[^KOTOR-Campaign-Guide-1]
+The name "Sith Triumvirate" was first coined for the trio of Darth Traya, Darth Sion and Darth Nihilus by [[Wookieepedia]][^Wook-6] until authors [[John Jackson Miller]], [[Rodney Thompson]], [[Sterling Hershey]], and [[Abel G. Peña]] made the name for the group official in *[[Knights of the Old Republic Campaign Guide]]*.[^KOTOR-Campaign-Guide-1]
 
 ## Appearances
 
@@ -228,9 +227,10 @@ The name "Sith Triumvirate" was first coined for the trio of Darth Traya, Darth 
 
 [^KOTOR-Campaign-Guide-1]: *[[Knights of the Old Republic Campaign Guide]]*
 [^KOTOR-II-2]: *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
-[^Star-Wars-Episode-III-Revenge-of-the-Sith-novelization--3]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
-[^Unseen-Unheard-4]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Unseen, Unheard]]" — [[Star Wars Tales 24|*Star Wars Tales* 24]]
-[^Wook-5]: [Difference between revisions of "Sith Triumvirate"](https://starwars.fandom.com/wiki/Sith_Triumvirate?diff=510863&oldid=510862) on [[Wookieepedia]]
+[^Encyclopedia-3]: *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
+[^Star-Wars-Episode-III-Revenge-of-the-Sith-novelization--4]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
+[^Unseen-Unheard-5]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Unseen, Unheard]]" — [[Star Wars Tales 24|*Star Wars Tales* 24]]
+[^Wook-6]: [Difference between revisions of "Sith Triumvirate"](https://starwars.fandom.com/wiki/Sith_Triumvirate?diff=510863&oldid=510862) on [[Wookieepedia]]
 
 In other languages
 

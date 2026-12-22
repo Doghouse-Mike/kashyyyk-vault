@@ -1,18 +1,27 @@
 ---
 title: "Category:Satellites"
+aliases:
+  - "Category:Satellites"
+source: "https://starwars.fandom.com/wiki/Category:Satellites"
+revision: 15640363
+archived: 2026-12-22
+categories:
+  - "[[Category - Technology]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Satellites
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%97%E1%83%90%E1%83%9C%E1%83%90%E1%83%9B%E1%83%92%E1%83%96%E1%83%90%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (39)
+## Pages in this category (40)
 
 - [[Argent Sky Lancers]]
 - [[Atoll]]
+- [[Category - Communications satellites|Category:Communications satellites]]
 - [[Centares communications satellite]]
 - [[Climate disruption array]]
 - [[Communications satellite]]

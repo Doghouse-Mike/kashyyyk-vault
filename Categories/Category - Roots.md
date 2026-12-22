@@ -1,20 +1,27 @@
 ---
 title: "Category:Roots"
+aliases:
+  - "Category:Roots"
+source: "https://starwars.fandom.com/wiki/Category:Roots"
+revision: 14984070
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by type]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Roots
+This category is for roots.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (34)
+## Pages in this category (35)
 
 - [[Acid root]]
 - [[Bushka root]]
 - [[Calarantum root]]
 - [[Capellan turg-root]]
+- [[Category - Edible roots|Category:Edible roots]]
 - [[Chava chava (root)]]
 - [[Copalroot]]
 - [[Corellian chorba-root]]

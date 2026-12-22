@@ -1,8 +1,8 @@
 ---
 title: "Yarael Poof's lightsaber"
 source: "https://starwars.fandom.com/wiki/Yarael_Poof's_lightsaber"
-revision: 15822961
-archived: 2026-12-03
+revision: 15899597
+archived: 2026-12-21
 categories:
   - "[[Category - Blue lightsabers]]"
   - "[[Category - Canon articles]]"
@@ -109,4 +109,5 @@ Yarael Poof's lightsaber appears in the non-canon [[2022]] [[Star Wars video gam
 
 In other languages
 
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%94%E1%83%9A_%E1%83%9E%E1%83%A3%E1%83%A4%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%98%E1%83%9C%E1%83%90%E1%83%97%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%AE%E1%83%95%E1%83%98%E1%83%9A%E1%83%98)
 - [Türkçe](https://starwarsturkiye.com/wiki/Yarael_Poof%27un_%C4%B1%C5%9F%C4%B1n_k%C4%B1l%C4%B1c%C4%B1)

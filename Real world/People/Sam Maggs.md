@@ -1,8 +1,8 @@
 ---
 title: "Sam Maggs"
 source: "https://starwars.fandom.com/wiki/Sam_Maggs"
-revision: 15878054
-archived: 2026-12-03
+revision: 15894105
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Novel authors]]"
@@ -23,7 +23,7 @@ tags:
 > | Occupation | Writer[^BC-3] |
 > | Official website | [sammaggs.com](https://www.sammaggs.com) |
 
-**Sam Maggs** is a [Canadian](https://en.wikipedia.org/wiki/Canadians)–[American](https://en.wikipedia.org/wiki/Americans) author[^Calgary-Herald-2] and writer for [[Star Wars comic books|comic books]] and [[Star Wars video games|video games]]. She is a recurring writer on [[Star Wars Adventures (2020)|*Star Wars Adventures* (2020)]],[^BC-3] and wrote "[[Luke on the Bright Side]]" in the [[2022]] short-story collection *[[Stories of Jedi and Sith]]*.[^Books-4] Maggs worked as writer for the forthcoming video game *[[Star Wars - Knights of the Old Republic – Remake|Star Wars: Knights of the Old Republic – Remake]]*[^KOTOR-Tweet-5] but later left the project in [[November]] [[2021]].[^Leaving-KOTOR-1-6][^Leaving-KOTOR-2-7] Her *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]* and *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]* tie-in novel, *[[Star Wars Jedi - Battle Scars|Star Wars Jedi: Battle Scars]]*, was released on [[March 7]], [[2023]].[^Reveal-8]
+**Sam Maggs** is a [Canadian](https://en.wikipedia.org/wiki/Canadians)–[American](https://en.wikipedia.org/wiki/Americans) author[^Calgary-Herald-2] and writer for [[Star Wars comic books|comic books]] and [[Star Wars video games|video games]]. She is a recurring writer on [[Star Wars Adventures (2020)|*Star Wars Adventures* (2020)]],[^BC-3] and wrote "[[Luke on the Bright Side]]" in the [[2022]] short-story collection *[[Stories of Jedi and Sith]]*.[^Books-4] Maggs worked as writer for the forthcoming video game *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*[^KOTOR-Tweet-5] but later left the project in [[November]] [[2021]].[^Leaving-KOTOR-1-6][^Leaving-KOTOR-2-7] Her *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]* and *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]* tie-in novel, *[[Star Wars Jedi - Battle Scars|Star Wars Jedi: Battle Scars]]*, was released on [[March 7]], [[2023]].[^Reveal-8]
 
 ## Works
 
@@ -41,7 +41,7 @@ tags:
 
 | Year | Title | Contribution(s) | Formats |
 | --- | --- | --- | --- |
-| TBD | *[[Star Wars - Knights of the Old Republic – Remake\|Star Wars: Knights of the Old Republic – Remake]]* | Writer[^KOTOR-Tweet-5] | [PlayStation 5](https://en.wikipedia.org/wiki/PlayStation_5),[^Announcement-12] [PC](https://en.wikipedia.org/wiki/Personal_computer)[^SW-13] |
+| TBD | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic Remake]]* | Writer[^KOTOR-Tweet-5] | [PlayStation 5](https://en.wikipedia.org/wiki/PlayStation_5),[^Announcement-12] [PC](https://en.wikipedia.org/wiki/Personal_computer)[^SW-13] |
 
 ## Sources
 

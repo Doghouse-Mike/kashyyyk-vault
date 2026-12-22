@@ -1,11 +1,15 @@
 ---
 title: "Category:Techblades"
+aliases:
+  - "Category:Techblades"
+source: "https://starwars.fandom.com/wiki/Category:Techblades"
+revision: 15629336
+archived: 2026-12-22
+categories:
+  - "[[Category - Edged weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Techblades
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

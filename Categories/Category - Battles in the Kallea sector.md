@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles in the Kallea sector"
+aliases:
+  - "Category:Battles in the Kallea sector"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_the_Kallea_sector"
+revision: 15432801
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by sector]]"
+  - "[[Category - Battles in the Outer Rim]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles in the Kallea sector
+Battles in the [[Kallea sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

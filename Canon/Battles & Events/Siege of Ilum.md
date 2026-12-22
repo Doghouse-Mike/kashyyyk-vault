@@ -1,10 +1,11 @@
 ---
 title: "Siege of Ilum"
 source: "https://starwars.fandom.com/wiki/Siege_of_Ilum"
-revision: 14219219
-archived: 2026-12-03
+revision: 15899057
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Ilum]]"
+  - "[[Category - Battles of the Sith Wars]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Mythological events]]"
 counterpart: "[[Battle of Ilum]]"

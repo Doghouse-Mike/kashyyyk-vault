@@ -8,8 +8,8 @@ aliases:
   - "Volfe"
   - "Volfe Karko"
 source: "https://starwars.fandom.com/wiki/Volfe_Karkko"
-revision: 15779318
-archived: 2026-12-03
+revision: 15893949
+archived: 2026-12-21
 categories:
   - "[[Category - Anzati]]"
   - "[[Category - Fallen Jedi]]"
@@ -202,6 +202,7 @@ Several contradictions arise when comparing the *Star Wars: Darkness* [[Star War
    "[[Order 66 - Destroy All Jedi|Order 66: Destroy All Jedi]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]] (Aayla Secura's entry)
 - [[Evil Never Dies - The Sith Dynasties|*Evil Never Dies: The Sith Dynasties*]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110604035610/http://www.starwars.com/hyperspace/member/insideronline/88/indexp2.html)) ([original site](http://www.starwars.com/hyperspace/member/insideronline/88/indexp2.html) is defunct)
 - *[[The New Essential Guide to Alien Species]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - ![SideshowLogo2021|44](https://static.wikia.nocookie.net/starwars/images/b/b3/SideshowLogo2021.svg/revision/latest)
 

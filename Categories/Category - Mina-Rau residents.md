@@ -1,11 +1,17 @@
 ---
 title: "Category:Mina-Rau residents"
+aliases:
+  - "Category:Mina-Rau residents"
+source: "https://starwars.fandom.com/wiki/Category:Mina-Rau_residents"
+revision: 15634297
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mina-Rau residents
+This category is for residents of or individuals from the planet [[Mina-Rau]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

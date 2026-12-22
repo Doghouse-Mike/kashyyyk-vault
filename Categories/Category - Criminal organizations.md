@@ -1,15 +1,31 @@
 ---
 title: "Category:Criminal organizations"
+aliases:
+  - "Category:Criminal organizations"
+source: "https://starwars.fandom.com/wiki/Category:Criminal_organizations"
+revision: 13668036
+archived: 2026-12-21
+categories:
+  - "[[Category - Businesses]]"
+  - "[[Category - Criminals]]"
+  - "[[Category - Organizations by type]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+A collection of groups and organizations that operate at varying degrees of illegality.
 
-# Criminal organizations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Banden)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Organizaciones_criminales)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Organisations_criminelles)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%A0%E1%83%98%E1%83%9B%E1%83%98%E1%83%9C%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Su%C3%A7_organizasyonlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (429)
+## Pages in this category (434)
 
 - [[Alkhara Bandits]]
 - [[Antar Band]]
@@ -62,6 +78,10 @@ tags:
 - [[Canopy bandits]]
 - [[Cantryl's criminal organization]]
 - [[Castell Cabal]]
+- [[Category - Criminal organizations by type|Category:Criminal organizations by type]]
+- [[Category - Jabba's criminal empire|Category:Jabba's criminal empire]]
+- [[Category - Miyuki Trade League|Category:Miyuki Trade League]]
+- [[Category - Strus clan|Category:Strus clan]]
 - [[Caviness Thorn crew]]
 - [[Cecil Noone's crew]]
 - [[Central Coordinating Committee]]
@@ -249,6 +269,7 @@ tags:
 - [[Meatlumps]]
 - [[Mercenary Guild of Coyn]]
 - [[Migrant Merchants' Guild]]
+- [[Millegi's gang]]
 - [[Mods]]
 - [[Monumenters]]
 - [[Mountain Poachers]]

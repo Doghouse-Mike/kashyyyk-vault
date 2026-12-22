@@ -1,11 +1,23 @@
 ---
 title: "Category:Tholothians"
+aliases:
+  - "Category:Tholothians"
+source: "https://starwars.fandom.com/wiki/Category:Tholothians"
+revision: 11975166
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Tholothian - Legends|Tholothians]] in the galaxy
 
-# Tholothians
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Tholothianos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%97%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%97%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Tholothlular)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

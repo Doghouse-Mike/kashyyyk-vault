@@ -1,15 +1,21 @@
 ---
 title: "Category:Expansion Region organizations"
+aliases:
+  - "Category:Expansion Region organizations"
+source: "https://starwars.fandom.com/wiki/Category:Expansion_Region_organizations"
+revision: 14932839
+archived: 2026-12-21
+categories:
+  - "[[Category - Organizations by region]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Expansion Region organizations
+This category is for organizations operating in the [[Expansion Region]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (43)
+## Pages in this category (44)
 
 - [[Asteroid Mining Registry]]
 - [[Bark Lovers' Alliance]]
@@ -17,6 +23,7 @@ tags:
 - [[Bloodboilers of Kragis]]
 - [[Borus's Boys]]
 - [[Branded Aesthete]]
+- [[Category - Organizations of Shili|Category:Organizations of Shili]]
 - [[Cloud Warriors]]
 - [[Crystal Wasters]]
 - [[Cularin holonet services]]

@@ -1,11 +1,10 @@
 ---
 title: "Rkk'Tl'Kt"
 source: "https://starwars.fandom.com/wiki/Rkk'Tl'Kt"
-revision: 15623254
-archived: 2026-12-03
+revision: 15896946
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
-  - "[[Category - Individuals with lost limbs]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Tusken Raiders]]"

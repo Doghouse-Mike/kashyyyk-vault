@@ -3,8 +3,8 @@ title: "Auril sector/Legends"
 aliases:
   - "Auril sector/Legends"
 source: "https://starwars.fandom.com/wiki/Auril_sector/Legends"
-revision: 15794732
-archived: 2026-12-02
+revision: 15889919
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square R-6]]"
@@ -64,7 +64,7 @@ When a [[Superweapon - Legends|superweapon]] caused the primary of the [[Cron sy
 
 ## Behind the scenes
 
-[[The Horse's Mouth|*Straight from the Horse's Mouth: A Guide to the Tales of the Jedi Universe, Part 1*]], published in [[Star Wars Insider 26|*Star Wars Insider* 26]] placed the Auril sector in the "Galactic Core".[^Insider-26-9] However earlier sources like the *[[Star Wars Encyclopedia]]*, and later sources such as the [[Databank (original)|Databank]] have placed it in the [[Outer Rim Territories - Legends|Outer Rim Territories]].
+The article "[[The Horse's Mouth|Straight from the Horse's Mouth: A Guide to the *Star Wars: Tales of the Jedi* Universe, Part 1]]," published in [[Star Wars Insider 26|*Star Wars Insider* 26]] placed the Auril sector in the [[Core Worlds - Legends|Galactic Core]].[^Insider-26-9]
 
 ## Appearances
 
@@ -77,25 +77,30 @@ When a [[Superweapon - Legends|superweapon]] caused the primary of the [[Cron sy
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
 - [[Darth Plagueis (novel)|*Darth Plagueis*]] (and [[Darth Plagueis (audiobook)|audiobook]])
 - [[Dark Times 5|*Dark Times* 5]]
+- [[Star Wars - X-Wing (video game)|*Star Wars: X-Wing*]] (First appearance)
 - [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]] (Non-[[Canon|canonical]] appearance)
 - *[[Galaxy of Fear - Ghost of the Jedi|Galaxy of Fear: Ghost of the Jedi]]*
+- ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)
+
+   "[[Lumiya - Dark Star of the Empire|Lumiya: Dark Star of the Empire]]" — [[Star Wars Galaxy Magazine 3|*Star Wars Galaxy Magazine* 3]]
 - [[Dark Empire II (audio drama)|*Dark Empire II* audio drama]]
-- [[Dark Empire II 6|*Dark Empire II* 6]] (First appearance)
+- [[Dark Empire II 6|*Dark Empire II* 6]]
 - [[Empire's End (audio drama)|*Empire's End* audio drama]]
 - [[Empire's End 1|*Empire's End* 1]]
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Firestorm (short story)|Firestorm]]" — [[Star Wars Adventure Journal 15|*Star Wars Adventure Journal* 15]]
+- [[Dark Apprentice (novel)|*Dark Apprentice*]]
 - *[[Junior Jedi Knights - Kenobi's Blade|Junior Jedi Knights: Kenobi's Blade]]*
 
 ### Non-canon appearances
 
-- "[[Le facteur X]]" — [[Casus Belli 115|*Casus Belli* 115]] (Mentioned only) ([[List of unlicensed sources|Unlicensed]])
-- [[Lightsider (story)|*Lightsider*]] (Unpublished) (canceled)
+- "[[Le facteur X]]" — [[Casus Belli 115|*Casus Belli* 115]] ([[List of unlicensed sources|Unlicensed]])
+- [[Lightsider (story)|*Lightsider*]] (Canceled)
 
 ## Sources
 
-| - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[The Horse's Mouth\|Straight from the Horse's Mouth: A Guide to the *Star Wars: Tales of the Jedi* Universe, Part 1]]" — [[Star Wars Insider 26\|*Star Wars Insider* 26]] - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)     "[[ComicScan\|ComicScan: Where Leia Lets Loose]]" — [[Star Wars Galaxy Magazine 12\|*Star Wars Galaxy Magazine* 12]] (Picture only) - *[[Star Wars Encyclopedia]]* - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]* - *[[Power of the Jedi Sourcebook]]* - [[The Official Star Wars Fact File 56\|*The Official Star Wars Fact File* 56]] GAL 3-4: Galaxy Gun (Picture only) - *[[Geonosis and the Outer Rim Worlds]]* - [[The Official Star Wars Fact File 118\|*The Official Star Wars Fact File* 118]] LEI 49-50: Princess Leia Organa (Picture only) - *[[Star Wars - The Ultimate Visual Guide\|Star Wars: The Ultimate Visual Guide]]* (Picture only) - *[[Star Wars - The Comics Companion\|Star Wars: The Comics Companion]]* (Picture only) - *[[Star Wars - The Ultimate Visual Guide - Special Edition\|Star Wars: The Ultimate Visual Guide: Special Edition]]* (Picture only) - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)\|*Jedi vs. Sith: The Essential Guide to the Force*]] (Picture only) - [[Star Wars - The Official Starships & Vehicles Collection 2\|*Star Wars: The Official Starships & Vehicles Collection* 2]] [[Star Wars A–Z\|Star Wars A–Z: Bacara, Commander–Bantha]] - [[Scum and Villainy (sourcebook)\|*Scum and Villainy*]] - *[[The Complete Star Wars Encyclopedia]]* - *[[Jedi Academy Training Manual]]* - [[Star Wars - The Essential Atlas Online Companion\|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) - [[Xim Week - The History of Xim and the Tion Cluster\|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Bal'demnic](https://web.archive.org/web/20110826223000/http://starwars.com/databank/location/baldemnic/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/location/baldemnic/index.html) is defunct) - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded\|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]* (Picture only) - *[[The Essential Reader's Companion]]* (Picture only) - [[Star Wars - Force and Destiny Core Rulebook\|*Star Wars: Force and Destiny* Core Rulebook]] - *[[Nexus of Power]]* |
+| - *[[X-Wing - The Official Strategy Guide\|X-Wing: The Official Strategy Guide]]* (Picture only) - *[[X-Wing Collector's CD-ROM - The Official Strategy Guide\|X-Wing Collector's CD-ROM: The Official Strategy Guide]]* (Picture only) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[The Horse's Mouth\|Straight from the Horse's Mouth: A Guide to the *Star Wars: Tales of the Jedi* Universe, Part 1]]" — [[Star Wars Insider 26\|*Star Wars Insider* 26]] (First identified as Auril sector) - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)     "[[ComicScan\|ComicScan: Where Leia Lets Loose]]" — [[Star Wars Galaxy Magazine 12\|*Star Wars Galaxy Magazine* 12]] (Picture only) - *[[Star Wars Encyclopedia]]* - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]* - [[The Official Star Wars Fact File 20\|*The Official Star Wars Fact File* 20]] WAR 1-4: The Sith War (Picture only) - *[[Power of the Jedi Sourcebook]]* - [[The Official Star Wars Fact File 56\|*The Official Star Wars Fact File* 56]] GAL 3-4: Galaxy Gun (Picture only) - *[[Geonosis and the Outer Rim Worlds]]* - [[The Official Star Wars Fact File 118\|*The Official Star Wars Fact File* 118]] LEI 49-50: Princess Leia Organa (Picture only) - *[[Star Wars - The Ultimate Visual Guide\|Star Wars: The Ultimate Visual Guide]]* (Picture only) - *[[Star Wars - The Comics Companion\|Star Wars: The Comics Companion]]* (Picture only) - *[[Star Wars - The Ultimate Visual Guide - Special Edition\|Star Wars: The Ultimate Visual Guide: Special Edition]]* (Picture only) - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)\|*Jedi vs. Sith: The Essential Guide to the Force*]] (Picture only) - [[Star Wars Fan Club Special 2008\|*Star Wars Fan Club Special* 2008]] (Non-[[Canon\|canonical]] mention) - [[Star Wars - The Official Starships & Vehicles Collection 2\|*Star Wars: The Official Starships & Vehicles Collection* 2]] [[Star Wars A–Z\|Star Wars A–Z: Bacara, Commander–Bantha]] - [[Scum and Villainy (sourcebook)\|*Scum and Villainy*]] - *[[The Complete Star Wars Encyclopedia]]* - *[[Jedi Academy Training Manual]]* - [[Star Wars - The Essential Atlas Online Companion\|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) - [[Xim Week - The History of Xim and the Tion Cluster\|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Bal'demnic](https://web.archive.org/web/20110826223000/http://starwars.com/databank/location/baldemnic/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/location/baldemnic/index.html) is defunct) - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded\|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]* (Picture only) - *[[The Essential Reader's Companion]]* (Picture only) - [[Star Wars - Force and Destiny Core Rulebook\|*Star Wars: Force and Destiny* Core Rulebook]] - *[[Nexus of Power]]* |
 | --- |
 
 ## Notes and references
@@ -117,7 +122,7 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Sektor_Auril)
 
 - Related categories:
-- Auril sector locations
-- Auril sector sentient species
-- Battles in the Auril sector
-- Creatures of the Auril sector
+- [[Category - Auril sector locations|Auril sector locations]]
+- [[Category - Auril sector sentient species|Auril sector sentient species]]
+- [[Category - Battles in the Auril sector|Battles in the Auril sector]]
+- [[Category - Creatures of the Auril sector|Creatures of the Auril sector]]

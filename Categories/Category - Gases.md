@@ -1,15 +1,25 @@
 ---
 title: "Category:Gases"
+aliases:
+  - "Category:Gases"
+source: "https://starwars.fandom.com/wiki/Category:Gases"
+revision: 15632415
+archived: 2026-12-21
+categories:
+  - "[[Category - Substances]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Gases
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Gases)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%98%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Gazlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (114)
+## Pages in this category (115)
 
 - [[Ammonia]]
 - [[Ammonia - Legends|Ammonia/Legends]]
@@ -26,6 +36,7 @@ tags:
 - [[Carbon dioxide]]
 - [[Carbon dioxide - Legends|Carbon dioxide/Legends]]
 - [[Carbon monoxide]]
+- [[Category - Weaponized gases|Category:Weaponized gases]]
 - [[Chlorine - Legends|Chlorine/Legends]]
 - [[Cloudsea]]
 - [[Clouzon-36]]

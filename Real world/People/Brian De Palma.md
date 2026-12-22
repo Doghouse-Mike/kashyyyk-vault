@@ -4,8 +4,8 @@ aliases:
   - "Brian DePalma"
   - "James Giacinto DePalma"
 source: "https://starwars.fandom.com/wiki/Brian_De_Palma"
-revision: 15877521
-archived: 2026-12-02
+revision: 15903924
+archived: 2026-12-21
 categories:
   - "[[Category - Film screenwriters]]"
 kind: "People"
@@ -57,7 +57,7 @@ Brian De Palma is notable in *Star Wars* history as the director of [*Carrie*](h
 [^Insider94-2]: [[Star Wars Insider 94|*Star Wars Insider* 94]]
 [^Nolan-3]: [George Lucas on the impact of Star Wars with Christopher Nolan](https://www.youtube.com/watch?v=7VRYKlnEP7o) on the [Nismaland](https://www.youtube.com/@NismaProductions) [YouTube channel](https://www.youtube.com/@NismaProductions) ([[May 18]], [[2020]]) ([backup link](https://web.archive.org/web/20260520035014/https://www.youtube.com/watch?v=7VRYKlnEP7o))
 [^M-I-Podcast-4]: [Light The Fuse - A Mission: Impossible Podcast: 158. Brian De Palma and Susan Lehman Interview, Part 1](https://podcasts.apple.com/us/podcast/158-brian-de-palma-and-susan-lehman-interview-part-1/id1404667823?i=1000526819231) on [Apple Podcasts](https://www.apple.com/) ([backup link](https://web.archive.org/web/20210708041214/https://podcasts.apple.com/us/podcast/158-brian-de-palma-and-susan-lehman-interview-part-1/id1404667823?i=1000526819231))
-[^Chicago-5]: Pearlman, Cindy (May 15, 2005). The force behind 'The Force'. *Chicago Sun-Times*.
+[^Chicago-5]: Pearlman, Cindy. "The force behind 'The Force'". *Chicago Sun-Times*, 2005-05-15.
 [^ANH-6]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 
 ## External links

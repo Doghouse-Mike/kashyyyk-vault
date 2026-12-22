@@ -1,11 +1,17 @@
 ---
 title: "Category:Incorporation Islands locations"
+aliases:
+  - "Category:Incorporation Islands locations"
+source: "https://starwars.fandom.com/wiki/Category:Incorporation_Islands_locations"
+revision: 9246925
+archived: 2026-12-22
+categories:
+  - "[[Category - Coronet City locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Incorporation Islands locations
+Locations and structures in the [[Incorporation Islands]] on [[Corellia - Legends|Corellia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

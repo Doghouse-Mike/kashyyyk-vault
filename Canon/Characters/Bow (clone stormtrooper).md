@@ -2,9 +2,10 @@
 title: "Bow (clone stormtrooper)"
 aliases:
   - "Bow (clone trooper)"
+  - "Bow (clone)"
 source: "https://starwars.fandom.com/wiki/Bow_(clone_stormtrooper)"
-revision: 15807688
-archived: 2026-12-02
+revision: 15905718
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone stormtrooper officers of the Galactic Empire]]"
@@ -78,18 +79,22 @@ The 501st sacked the Temple, [[Death|killing]] all of its inhabitants.[^Episode-
 
 ### Imperial service
 
-Following the start of the [[Great Jedi Purge]] and the end of the Clone Wars, the Republic was [[Proclamation of the New Order|reorganized]] into the [[Galactic Empire|First Galactic Empire]], with Palpatine as its [[Galactic Emperor]] and [[Lord]] Vader as his [[Emissary|emissary]]. Several [[Standard week|weeks]] later, Vader specifically selected Bow and Appo to join [[Shadow Platoon]], a twenty-strong clone unit that were to accompany him on a personal mission to unlock secrets of the [[Dark side of the Force|dark side of the Force]]. Bow served as Appo's second-in-command of the unit.[^Master-of-Evil-2]
+Following the start of the [[Great Jedi Purge]] and the end of the Clone Wars, the Republic was [[Proclamation of the New Order|reorganized]] into the [[Galactic Empire|First Galactic Empire]], with Palpatine as its [[Galactic Emperor]] and [[Lord]] Vader as his [[Emissary|emissary]]. Several [[Standard week|weeks]] later, Vader specifically selected Bow and Appo to join [[Shadow Platoon]], a twenty-strong clone unit that were to accompany him on a personal mission to unlock secrets of the [[Dark side of the Force|dark side of the Force]]. Bow served as Appo's second-in-command of the unit.[^Master-of-Evil-2] During his service to the Empire, he eventually reached the rank of commander, and took over as leader of the 501st Legion after Appo's death during the [[Mission to Kashyyyk (Appo)|mission to Kashyyyk]].[^HC16-German-11]
 
 ## Behind the scenes
 
-Bow first appeared in [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], the final film of the [[Prequel trilogy|prequel trilogy]],[^Episode-III-4] which was released on [[May 19]], [[2005]].[^YearByYear-11] His scene was filmed on a raised set against a blue screen on Monday, [[July 28]], [[2003]] on Stage 5 at [[Shepperton Studios]].[^Making-12] Like all clones in the film, he was voiced by [[Temuera Morrison]][^Episode-III-4] and generated using CGI.[^Making-12] Bow's name, as well as his designation CC-2201, was established in [[Canon|canon]] storytelling more than twenty years later with the release of *[[Master of Evil]]*, a novel authored by [[Adam Christopher]] and released on [[November 11]], [[2025]].
+Bow first appeared in [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], the final film of the [[Prequel trilogy|prequel trilogy]],[^Episode-III-4] which was released on [[May 19]], [[2005]].[^YearByYear-12] His scene was filmed on a raised set against a blue screen on Monday, [[July 28]], [[2003]] on Stage 5 at [[Shepperton Studios]].[^Making-13] Like all clones in the film, he was voiced by [[Temuera Morrison]][^Episode-III-4] and generated using CGI.[^Making-13] Bow's name was established in [[Canon|canon]] storytelling in the German version of the *[[Star Wars Helmet Collection]]'s* [[Star Wars Helmet Collection 16|sixteenth issue]].[^HC16-German-11] His designation, CC-2201, was created more than twenty years after his film appearance with the release of *[[Master of Evil]]*, a novel authored by [[Adam Christopher]][^Master-of-Evil-2] and released on [[November 11]], [[2025]].[^MoE-Date-14]
 
 *Master of Evil* establishes that Bow was the clone trooper that fatally shot Zett Jukassa[^Master-of-Evil-2] as seen in the events of *Revenge of the Sith*,[^Episode-III-4] however, *[[Star Wars - Force Collection|Star Wars: Force Collection]]* that released in [[2013]] yet considered as part of canon credited Fox as the one who shot the fatal blaster bolt on Jukassa.[^Force-Collection-10] As the novel is the more recent source, this article assumes that *Master of Evil* is the correct source.
 
 ## Appearances
 
 - [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] (First appearance)
-- *[[Master of Evil]]* (and [[Master of Evil (audiobook)|audiobook]]) (First identified as Bow and CC-2201)
+- *[[Master of Evil]]* (and [[Master of Evil (audiobook)|audiobook]]) (First identified as CC-2201)
+
+## Sources
+
+- [[Star Wars Helmet Collection 16|*Star Wars Helmet Collection*: 501st Legion Stormtrooper]] Helmets: 501st Legion Stormtroopers ([German](https://en.wikipedia.org/wiki/German_language) version) (First identified as Bow)
 
 ## Notes and references
 
@@ -103,8 +108,10 @@ Bow first appeared in [[Star Wars - Episode III Revenge of the Sith|*Star Wars*:
 [^Audio-8]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] — (Audio description from [[Disney+]])
 [^HC-16-9]: [[Star Wars Helmet Collection 16|*Star Wars Helmet Collection*: 501st Legion Stormtrooper]] Helmets: 501st Legion Stormtroopers
 [^Force-Collection-10]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Clone Sergeant Fox](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★))
-[^YearByYear-11]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
-[^Making-12]: *[[The Making of Star Wars Revenge of the Sith]]*
+[^HC16-German-11]: [[Star Wars Helmet Collection 16|*Star Wars Helmet Collection*: 501st Legion Stormtrooper]] Helmets: 501st Legion Stormtroopers ([German](https://en.wikipedia.org/wiki/German_language) version)
+[^YearByYear-12]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
+[^Making-13]: *[[The Making of Star Wars Revenge of the Sith]]*
+[^MoE-Date-14]: [Star Wars: Master of Evil](https://www.penguinrandomhouse.com/books/762382/star-wars-master-of-evil-by-random-house-worlds) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20250410203723/https://www.penguinrandomhouse.com/books/762382/star-wars-master-of-evil-by-random-house-worlds))
 
 In other languages
 

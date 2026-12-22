@@ -1,15 +1,27 @@
 ---
 title: "Category:New Republic Fifth Fleet elements"
+aliases:
+  - "Category:New Republic Fifth Fleet elements"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_Fifth_Fleet_elements"
+revision: 14107181
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic fleets]]"
+  - "[[Category - Starships of the New Republic]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is a list of [[New Class Modernization Program|starships]] and organizational units in the **[[New Republic - Legends|New Republic]] [[New Republic Fifth Fleet|Fifth Fleet]]**.
 
-# New Republic Fifth Fleet elements
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeni_Cumhuriyet_Be%C5%9Finci_Filo_unsurlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (48)
+## Pages in this category (49)
 
 - [[21st Recon Group]]
 - [[5P8]]
@@ -19,6 +31,7 @@ tags:
 - [[Blackfire Flight]]
 - [[Bravo Flight (New Republic)]]
 - [[Brilliant (Nebula-class)]]
+- [[Category - Task Force Aster ships|Category:Task Force Aster ships]]
 - [[Fighter Black]]
 - [[Fighter Gold]]
 - [[Fighter Red]]

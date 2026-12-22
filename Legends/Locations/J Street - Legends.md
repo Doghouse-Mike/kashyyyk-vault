@@ -3,8 +3,8 @@ title: "J Street/Legends"
 aliases:
   - "J Street/Legends"
 source: "https://starwars.fandom.com/wiki/J_Street/Legends"
-revision: 15772074
-archived: 2026-12-02
+revision: 15897131
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscant roadways]]"
   - "[[Category - Legends articles]]"
@@ -24,7 +24,7 @@ tags:
 > | **General information** | |
 > | Location | [[Coruscant]][^Lightsaber-Lost-1] |
 
-**J Street** was a transit boulevard on [[Coruscant - Legends|Coruscant]] during the [[Clone Wars - Legends|Clone Wars]]. It was the sight of the chase involving [[Ahsoka Tano - Legends|Ahsoka Tano]], [[Cassie Cryar - Legends|Cassie Cryar]], and [[Jedi Master - Legends|Jedi Master]] [[Tera Sinube - Legends|Tera Sinube]]. The street was similar to many streets of Coruscant, with packed speeder traffic running through the levels.
+**J Street** was a transit boulevard on [[Coruscant - Legends|Coruscant]] during the [[Clone Wars - Legends|Clone Wars]]. It was the site of the chase involving [[Ahsoka Tano - Legends|Ahsoka Tano]], [[Cassie Cryar - Legends|Cassie Cryar]], and [[Jedi Master - Legends|Jedi Master]] [[Tera Sinube - Legends|Tera Sinube]]. The street was similar to many streets of Coruscant, with packed speeder traffic running through the levels.
 
 ## History
 

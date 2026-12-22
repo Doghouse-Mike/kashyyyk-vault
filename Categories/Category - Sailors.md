@@ -1,11 +1,21 @@
 ---
 title: "Category:Sailors"
+aliases:
+  - "Category:Sailors"
+source: "https://starwars.fandom.com/wiki/Category:Sailors"
+revision: 12299187
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Professional sailors.
 
-# Sailors
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Denizciler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

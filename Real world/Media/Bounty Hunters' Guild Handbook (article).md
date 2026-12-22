@@ -3,8 +3,8 @@ title: "Bounty Hunters' Guild Handbook (article)"
 aliases:
   - "Bounty Hunters' Handbook"
 source: "https://starwars.fandom.com/wiki/Bounty_Hunters'_Guild_Handbook_(article)"
-revision: 15352801
-archived: 2026-12-02
+revision: 15905926
+archived: 2026-12-21
 categories:
   - "[[Category - 2008 articles and stories]]"
   - "[[Category - Star Wars Insider 99 articles]]"
@@ -80,7 +80,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Blaster - Legends\|Blaster]]   - [[Blaster carbine - Legends\|Blaster carbine]]   - [[Blaster pistol - Legends\|Blaster pistol]]   - [[Blaster rifle - Legends\|Blaster rifle]] - [[Concussion grenade - Legends\|Concussion grenade]] - [[Concussion rifle - Legends\|Concussion rifle]] - [[Droid - Legends\|Droid]] - [[Energy bola]] - [[Flamethrower - Legends\|Flamethrower]] - [[Force cage]] - [[Grenade launcher - Legends\|Grenade launcher]] - [[GRS-1 snare rifle - Legends\|GRS-1 snare rifle]] - [[Lightsaber - Legends\|Lightsaber]] - [[Power lance]] - [[Slugthrower - Legends\|Slugthrower]] - [[Stun gas blower\|Stun-gas blower]] - [[Stun grenade - Legends\|Stun grenade]] - [[Swamp gas]] - [[Vibroblade - Legends\|Vibroblade]] |
+| - [[Blaster - Legends\|Blaster]]   - [[Blaster carbine - Legends\|Blaster carbine]]   - [[Blaster pistol - Legends\|Blaster pistol]]   - [[Blaster rifle - Legends\|Blaster rifle]] - [[Concussion grenade - Legends\|Concussion grenade]] - [[Concussion rifle - Legends\|Concussion rifle]] - [[Droid - Legends\|Droid]] - [[Energy bola]] - [[Flamethrower - Legends\|Flamethrower]] - [[Force cage]] - [[Grenade launcher - Legends\|Grenade launcher]] - [[GRS-1 snare rifle - Legends\|GRS-1 snare rifle]] - [[Lightsaber - Legends\|Lightsaber]] - [[Power lance - Legends\|Power lance]] - [[Slugthrower - Legends\|Slugthrower]] - [[Stun gas blower\|Stun-gas blower]] - [[Stun grenade - Legends\|Stun grenade]] - [[Swamp gas]] - [[Vibroblade - Legends\|Vibroblade]] |
 | --- |
 
 Miscellanea

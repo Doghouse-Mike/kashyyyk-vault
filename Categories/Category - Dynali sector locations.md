@@ -1,11 +1,18 @@
 ---
 title: "Category:Dynali sector locations"
+aliases:
+  - "Category:Dynali sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Dynali_sector_locations"
+revision: 14903155
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dynali sector locations
+Locations in the [[Dynali sector - Legends|Dynali sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Ask Aak/Legends"
   - "Askaak"
 source: "https://starwars.fandom.com/wiki/Ask_Aak/Legends"
-revision: 15729801
-archived: 2026-12-02
+revision: 15901303
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire senators]]"
   - "[[Category - Galactic Republic senators]]"
@@ -85,8 +85,12 @@ He was present in the Senate in [[19 BBY - Legends|19 BBY]] when Palpatine procl
 - [[Star Wars - Bounty Hunter - Prima's Official Strategy Guide|*Star Wars: Bounty Hunter*: Prima's Official Strategy Guide]]
 - *[[Ultimate Alien Anthology]]*
 - [[The Official Star Wars Fact File 129|*The Official Star Wars Fact File* 129]] AAK 1-2: Ask Aak
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Best of Hyperspace]]" — [[Star Wars Insider 77|*Star Wars Insider* 77]] (Picture only)
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 - *[[Star Wars - Revenge of the Sith - Official Episode III Souvenir Movie Guide|Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide]]* (Picture only)
+- [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

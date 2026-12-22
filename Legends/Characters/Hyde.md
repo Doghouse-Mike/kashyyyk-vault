@@ -1,8 +1,8 @@
 ---
 title: "Hyde"
 source: "https://starwars.fandom.com/wiki/Hyde"
-revision: 15368368
-archived: 2026-12-02
+revision: 15886624
+archived: 2026-12-21
 categories:
   - "[[Category - Carrick Station residents]]"
   - "[[Category - Galactic Republic individuals]]"
@@ -34,7 +34,7 @@ tags:
 
 ## Behind the scenes
 
-- Hyde and [[Zeek]] are two merchants that let end-game players get high-level gear. They appear on both Carrick Station and [[Vaiken Spacedock]].
+Hyde and [[Zeek]] are two merchants that let end-game players get high-level gear. They appear on both Carrick Station and [[Vaiken Spacedock]].
 
 ## Appearances
 

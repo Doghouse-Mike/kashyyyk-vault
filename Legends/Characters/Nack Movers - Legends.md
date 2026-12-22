@@ -4,8 +4,8 @@ aliases:
   - "Nack Movers/Legends"
   - "Nak Movers"
 source: "https://starwars.fandom.com/wiki/Nack_Movers/Legends"
-revision: 15864585
-archived: 2026-12-02
+revision: 15900660
+archived: 2026-12-21
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -43,7 +43,7 @@ tags:
 > ―Jedi Master Tera Sinube
 >
 
-**Nack Movers** was a [[Gender - Legends|male]] [[Trandoshan - Legends|Trandoshan]] [[Assassin - Legends|assassin]] who lived during the [[Clone Wars - Legends|Clone Wars]]. Movers resided on [[Coruscant - Legends|Coruscant]], the [[Capital - Legends|capital]] [[Planet - Legends|planet]] of the [[Galactic Republic - Legends|Galactic Republic]]. After purchasing a [[Ahsoka Tano's lightsabers - Legends|lightsaber]] in [[21 BBY - Legends|21 BBY]], he was [[Death - Legends|murdered]] by his girlfriend [[Ione Marcy - Legends|Ione Marcy]] and her accomplice [[Cassie Cryar - Legends|Cassie Cryar]], who took the weapon.
+**Nack Movers** was a [[Gender - Legends|male]] [[Trandoshan - Legends|Trandoshan]] [[Assassin - Legends|assassin]] who lived during the [[Clone Wars - Legends|Clone Wars]]. Movers resided on [[Coruscant - Legends|Coruscant]], the [[Capital - Legends|capital]] [[Planet - Legends|planet]] of the [[Galactic Republic - Legends|Galactic Republic]]. After purchasing a stolen [[Ahsoka Tano's lightsabers - Legends|lightsaber]] in [[21 BBY - Legends|21 BBY]], he was [[Death - Legends|murdered]] by his [[Gender|girlfriend]] [[Ione Marcy - Legends|Ione Marcy]] and her accomplice [[Cassie Cryar - Legends|Cassie Cryar]], who took the [[Weapon - Legends|weapon]] for herself. Both Marcy and Cryar were later arrested by owner of the stole [[Lightsaber - Legends|lightsaber]],[[Padawan - Legends|Padawan]] [[Ahsoka Tano - Legends|Ahsoka Tano]] and [[Jedi Master - Legends|Jedi Master]] [[Tera Sinube - Legends|Tera Sinube]].
 
 ## Biography
 
@@ -52,13 +52,26 @@ tags:
 > ―Jedi Padawan Ahsoka Tano upon finding Movers' corpse
 >
 
-A skilled [[Assassin - Legends|assassin]],[^New-Battlefronts-3] Nack Movers was a [[Trandoshan - Legends|Trandoshan]] who was well-known in the [[Coruscant Underworld - Legends|Underworld]] of [[Coruscant - Legends|Coruscant]], the [[Capital - Legends|capital]] [[Planet - Legends|planet]] of the [[Galactic Republic - Legends|Galactic Republic]].[^Lightsaber-Lost-4] In [[21 BBY - Legends|21 BBY]],[^DeathDate-1] he bought a stolen [[Lightsaber - Legends|lightsaber]] from the [[Patrolian - Legends|Patrolian]] [[Bannamu - Legends|Bannamu]] and returned to[^Lightsaber-Lost-4] [[Nack Movers's residence - Legends|his apartment]][^New-Battlefronts-3] in a condominium complex.[^Lightsaber-Lost-4] However, his [[Gender|girlfriend]] [[Ione Marcy - Legends|Ione Marcy]],[^New-Battlefronts-3] together with her accomplice [[Cassie Cryar - Legends|Cassie Cryar]], [[Death - Legends|murdered]] Movers and took the weapon for themselves.[^Lightsaber-Lost-4]
+![Ione Marcy (pictured) was in a relationship with Nack Movers|200](https://static.wikia.nocookie.net/starwars/images/7/77/Ione_Marcy_Full.png/revision/latest/scale-to-width-down/800)
 
-Meanwhile, [[Jedi Master - Legends|Jedi Master]] [[Tera Sinube - Legends|Tera Sinube]] and [[Padawan - Legends|Padawan]] [[Ahsoka Tano - Legends|Ahsoka Tano]], the owner of the [[Ahsoka Tano's lightsabers - Legends|lightsaber]], tracked down Bannamu, who confessed that he sold the weapon to Movers and gave the Jedi directions to Movers' apartment. As an expert on the Coruscant Underworld, Sinube immediately recognized Mover's name. When the Jedi entered the residence where they found Movers' dead body. Posing as a terrified partner, Marcy informed the Jedi that Movers was killed by a group of men; however Tano quickly discovered Cryar with the stolen lightsaber in another room. While Tano chased Cryar, who fled out a window, Sinube stayed in the apartment with Marcy. The Jedi Master soon deduced that Marcy was involved in Movers' death and both Marcy and Cryar were later arrested.[^Lightsaber-Lost-4]
+> [!quote] Image text
+> Ione Marcy (pictured) was in a relationship with Nack Movers
+
+Ione Marcy (pictured) was in a relationship with Nack Movers
+
+A skilled [[Assassin - Legends|assassin]],[^New-Battlefronts-3] Nack Movers was a [[Trandoshan - Legends|Trandoshan]] who was well-known in the [[Coruscant Underworld - Legends|Underworld]] of [[Coruscant - Legends|Coruscant]],[^Lightsaber-Lost-4] the [[Capital - Legends|capital]] [[Planet - Legends|planet]] of the [[Galactic Republic - Legends|Galactic Republic]].[^Atlas-5] In [[21 BBY - Legends|21 BBY]],[^DeathDate-1] he bought a stolen [[Ahsoka Tano's lightsabers - Legends|lightsaber]] from the [[Patrolian - Legends|Patrolian]] [[Bannamu - Legends|Bannamu]] and returned to[^Lightsaber-Lost-4] [[Nack Movers's residence - Legends|his apartment]][^New-Battlefronts-3] in a condominium complex.[^Lightsaber-Lost-4] Sometime after Movers returned to the apartment, he was [[Poison - Legends|poisoned]] by his [[Gender|girlfriend]], [[Ione Marcy - Legends|Ione Marcy]],[^New-Battlefronts-3] and her accomplice [[Cassie Cryar - Legends|Cassie Cryar]] who took the [[Weapon - Legends|weapon]] for herself.[^Lightsaber-Lost-4]
+
+Meanwhile, [[Jedi Master - Legends|Jedi Master]] [[Tera Sinube - Legends|Tera Sinube]] and [[Padawan - Legends|Padawan]] [[Ahsoka Tano - Legends|Ahsoka Tano]], the owner of the [[Lightsaber - Legends|lightsaber]], tracked down Bannamu, who confessed to the theft of the weapon and selling it to Movers. As an expert on the Coruscant Underworld, Sinube immediately recognized Mover's name. Bannamu went on to give the [[Jedi - Legends|Jedi]] directions to Movers' apartment.[^Lightsaber-Lost-4]
+
+When the Jedi arrived at the residence, its outer door controls were damaged and when they entered it, they discovered the [[Death - Legends|murdered]] Movers. Posing as a terrified partner, Marcy informed the Jedi that Movers was killed by a group of men; however, Tano quickly discovered Cryar with the stolen lightsaber in another room. While Tano chased Cryar, who fled out a window, Sinube stayed in the apartment with Marcy and investigated Movers' body. The Jedi Master soon deduced that the assassin had been poisoned and that Marcy was involved in Movers' death. Both Marcy and Cryar were later arrested.[^Lightsaber-Lost-4]
 
 ## Personality and traits
 
-Nack Movers was a [[Color - Legends|green]]-skinned[^Lightsaber-Lost-4] male[^New-Battlefronts-3] Trandoshan with gold [[Eye - Legends|eyes]].[^Lightsaber-Lost-4] He was considered to be a strong, dangerous, and skilled assassin.[^New-Battlefronts-3]
+Movers was a male[^New-Battlefronts-3] Trandoshan with [[Color - Legends|green]] skin and gold [[Eye - Legends|eyes]].[^Lightsaber-Lost-4]
+
+## Skills and abilties
+
+A skilled assassin, Movers was considered to be a dangerous individual.[^New-Battlefronts-3]
 
 ## Equipment
 
@@ -85,8 +98,7 @@ Nack Movers appeared in "[[Lightsaber Lost]]," the eleventh episode of [[The Clo
 - [[Star Wars - The Clone Wars Comic 6.47|*Star Wars: The Clone Wars* Comic 6.47]]
 - [[Star Wars - The Clone Wars Magazine 19|*Star Wars: The Clone Wars Magazine* 19]]
 - [[Star Wars - The Clone Wars Magazine 21|*Star Wars: The Clone Wars Magazine* 21]]
-
-   [Cassie Cryar](https://web.archive.org/web/20131014183146/http://starwars.com/explore/encyclopedia/characters/cassiecryar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cassiecryar) is defunct)
+- [Cassie Cryar](https://web.archive.org/web/20131014183146/http://starwars.com/explore/encyclopedia/characters/cassiecryar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cassiecryar) is defunct)
 - ["Lightsaber Lost" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031748/https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide))
 - [[The Official Star Wars Fact File Part 43|*The Official Star Wars Fact File Part* 43]] LIG 39-40: Ahsoka Tano's lightsaber
 
@@ -96,6 +108,7 @@ Nack Movers appeared in "[[Lightsaber Lost]]," the eleventh episode of [[The Clo
 [^Lightsaber-Lost-Ep-Guide-2]: [*The Clone Wars* Episode Guide: Lightsaber Lost](https://web.archive.org/web/20110615135637/https://www.starwars.com/theclonewars/guide/episode211.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode211.html) is defunct)
 [^New-Battlefronts-3]: *[[Star Wars - The Clone Wars - New Battlefronts - The Visual Guide|Star Wars: The Clone Wars: New Battlefronts: The Visual Guide]]*
 [^Lightsaber-Lost-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lightsaber Lost]]"
+[^Atlas-5]: *[[The Essential Atlas]]*
 
 In other languages
 

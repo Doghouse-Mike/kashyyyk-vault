@@ -1,8 +1,8 @@
 ---
 title: "Ilay"
 source: "https://starwars.fandom.com/wiki/Ilay"
-revision: 15770778
-archived: 2026-12-02
+revision: 15890144
+archived: 2026-12-21
 categories:
   - "[[Category - Airams]]"
   - "[[Category - Bureaucrats of the Galactic Empire]]"
@@ -19,8 +19,10 @@ tags:
 > |---|---|
 > | **Descriptive information** | |
 > | Gender | [[Gender - Legends\|Female]] |
+> | **Family information** | |
+> | Family | [[Airam Clans]] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Airam Clans]]<br>• [[Galactic Empire - Legends\|Galactic Empire]] |
+> | Affiliation(s) | [[Galactic Empire - Legends\|Galactic Empire]] |
 
 > "*They came from the Galactic Empire's side of the border, but they're not friends of the Empire. They call themselves the Rebel Alliance and they seek to embroil us in their struggle to overthrow Emperor Palpatine. Speaking as the leader of my clan, I oppose the Airam Council's decision to ally with the Rebels. We have little to gain and much to lose in joining a war against the Empire. The Rebels are weak and in retreat; their victories have been minor and chiefly symbolic. We long ago learned to avoid Imperial warships because of a few unpleasant incidents, and this has been an easy thing to do because they have so rarely entered our territory. Yet now we know they will come looking for the Rebels. And we know how they deal with those who aid the Rebels. We owe our success to two things: Isolation, independence and utter ruthlessness. Oh, three things!*"
 >

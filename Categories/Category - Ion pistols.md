@@ -1,11 +1,16 @@
 ---
 title: "Category:Ion pistols"
+aliases:
+  - "Category:Ion pistols"
+source: "https://starwars.fandom.com/wiki/Category:Ion_pistols"
+revision: 15633172
+archived: 2026-12-22
+categories:
+  - "[[Category - Energy pistols]]"
+  - "[[Category - Ion weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ion pistols
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

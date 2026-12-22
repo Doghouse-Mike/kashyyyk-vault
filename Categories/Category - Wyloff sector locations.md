@@ -1,11 +1,18 @@
 ---
 title: "Category:Wyloff sector locations"
+aliases:
+  - "Category:Wyloff sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Wyloff_sector_locations"
+revision: 14965608
+archived: 2026-12-22
+categories:
+  - "[[Category - Colonies locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wyloff sector locations
+Locations in the [[Wyloff sector - Legends|Wyloff sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

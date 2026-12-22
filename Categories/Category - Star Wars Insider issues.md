@@ -1,16 +1,24 @@
 ---
 title: "Category:Star Wars Insider issues"
+aliases:
+  - "Category:Star Wars Insider issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_issues"
+revision: 14260426
+archived: 2026-12-22
+categories:
+  - "[[Category - Fan magazine issues]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Star Wars Insider issues
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Insider_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (237)
+## Pages in this category (238)
 
+- [[Category - Star Wars Insider commemorative issues|Category:Star Wars Insider commemorative issues]]
 - [[Star Wars Insider 100]]
 - [[Star Wars Insider 101]]
 - [[Star Wars Insider 102]]

@@ -1,11 +1,10 @@
 ---
 title: "Darth Rictus"
 source: "https://starwars.fandom.com/wiki/Darth_Rictus"
-revision: 15253094
-archived: 2026-12-02
+revision: 15906137
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Councilors]]"
-  - "[[Category - Darths of the reconstituted Sith Empire]]"
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
@@ -70,3 +69,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Dark_Rictus)
 - [polski](https://www.ossus.pl/biblioteka/Darth_Rictus)
 - [српски / srpski](https://starwars.fandom.com/sr/wiki/Dart_Riktus)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%94%D0%B0%D1%80%D1%82_%D0%A0%D1%96%D0%BA%D1%82%D1%83%D1%81)

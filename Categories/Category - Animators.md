@@ -1,15 +1,24 @@
 ---
 title: "Category:Animators"
+aliases:
+  - "Category:Animators"
+source: "https://starwars.fandom.com/wiki/Category:Animators"
+revision: 12270459
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Animators
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9C%E1%83%98%E1%83%9B%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Animat%C3%B6rler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (279)
+## Pages in this category (280)
 
 - [[Adan Zhong]]
 - [[Adrian Ng Chee Wei]]
@@ -44,6 +53,7 @@ tags:
 - [[Calvin Koh Yang Sun]]
 - [[Calvin Kuah Syhlin]]
 - [[Carlo Sansonetti]]
+- [[Category - Animation leads|Category:Animation leads]]
 - [[Cedric Lo]]
 - [[Chad Katona]]
 - [[Chao Yan]]

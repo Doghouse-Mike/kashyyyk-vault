@@ -1,11 +1,18 @@
 ---
 title: "Category:Tahlboor locations"
+aliases:
+  - "Category:Tahlboor locations"
+source: "https://starwars.fandom.com/wiki/Category:Tahlboor_locations"
+revision: 14928306
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Thanium sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tahlboor locations
+Locations on [[Tahlboor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Anklebiter Brigade members"
+aliases:
+  - "Category:Anklebiter Brigade members"
+source: "https://starwars.fandom.com/wiki/Category:Anklebiter_Brigade_members"
+revision: 15191899
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Anklebiter Brigade members
+This article contains members of the [[Anklebiter Brigade]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,21 @@
 ---
 title: "Category:Mantellians"
+aliases:
+  - "Category:Mantellians"
+source: "https://starwars.fandom.com/wiki/Category:Mantellians"
+revision: 15568299
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals born on or residents of [[Ord Mantell - Legends|Ord Mantell]].
 
-# Mantellians
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%9E%E3%83%B3%E3%83%86%E3%83%AA%E3%82%A2%E3%83%B3)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Sniper rifle"
 source: "https://starwars.fandom.com/wiki/Sniper_rifle"
-revision: 15719689
-archived: 2026-12-03
+revision: 15906316
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Weapon types]]"
@@ -81,6 +81,9 @@ In the [[New Republic Era|New Republic era]], [[Fennec Shand]] used an [[785MK F
 
    "[[Stepping Up]]" — [[LEGO Star Wars 110|*LEGO Star Wars* 110]]
 - *[[Star Wars - Droid Tycoon|Star Wars: Droid Tycoon]]* in *[[Fortnite]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Legendary Lightsaber]]" — [[LEGO Star Wars 144|*LEGO Star Wars* 144]]
 
 ## Sources
 
@@ -116,4 +119,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%83%8A%E3%82%A4%E3%83%91%E3%83%BC%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%95%E3%83%AB)
 
 - Related categories:
-- Sniper rifles
+- [[Category - Sniper rifles|Sniper rifles]]

@@ -1,8 +1,8 @@
 ---
 title: "Edell Vrai"
 source: "https://starwars.fandom.com/wiki/Edell_Vrai"
-revision: 15767081
-archived: 2026-12-02
+revision: 15893691
+archived: 2026-12-21
 categories:
   - "[[Category - Engineers]]"
   - "[[Category - Humans]]"
@@ -405,5 +405,5 @@ Edell Vrai was first created by [[John Jackson Miller]] as a Sith character in h
 [^Miller-email-conversation-4]: Email from [[John Jackson Miller]] on [[January 26]], [[2013]] — Used with permission
 [^Purgatory-5]: *[[Lost Tribe of the Sith - Purgatory|Lost Tribe of the Sith: Purgatory]]*
 [^JJM-Email-6]: Email from [[John Jackson Miller]] on [[January 22]], [[2014]] — Used with permission
-[^Collected-Stories-notes-7]: [Star Wars: Lost Tribe of the Sith - The Collected Stories](https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120704032111/https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html))
+[^Collected-Stories-notes-7]: [Star Wars: Lost Tribe of the Sith - The Collected Stories](https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120704032111/https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html))
 [^JJM-interview-8]: Email from John Jackson Miller on [[December 11]], [[2013]] — Used with permission

@@ -1,8 +1,8 @@
 ---
 title: "Squid Lake"
 source: "https://starwars.fandom.com/wiki/Squid_Lake"
-revision: 15819959
-archived: 2026-12-03
+revision: 15890472
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mon Calamari culture]]"
@@ -75,3 +75,4 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Lago_de_los_Calamares)
 - [한국어](https://starwars.fandom.com/ko/wiki/%EC%98%A4%EC%A7%95%EC%96%B4_%ED%98%B8%EC%88%98)
+- [polski](https://www.ossus.pl/biblioteka/Jezioro_ka%C5%82amarnic)

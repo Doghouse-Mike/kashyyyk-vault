@@ -3,8 +3,8 @@ title: "Chian/Legends"
 aliases:
   - "Chian/Legends"
 source: "https://starwars.fandom.com/wiki/Chian/Legends"
-revision: 15879184
-archived: 2026-12-02
+revision: 15889978
+archived: 2026-12-21
 categories:
   - "[[Category - Bear Clan]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -57,6 +57,7 @@ During one of the clan's daily [[Lightsaber - Legends|lightsaber]] instructional
 - [2003 Basic Figure Update](https://web.archive.org/web/20050408202934/https://www.starwars.com/collecting/news/hasbro/news20030210.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/collecting/news/hasbro/news20030210.html) is defunct)
 - [[The Official Star Wars Fact File 138|*The Official Star Wars Fact File* 138]] BEA 1-2: Bear Clan
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[Star Wars A–Z|Star Wars A–Z: Barc speeder–Bespin]] (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - Frames|Star Wars: Frames]]* (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

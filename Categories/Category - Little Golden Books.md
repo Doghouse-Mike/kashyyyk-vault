@@ -1,11 +1,22 @@
 ---
 title: "Category:Little Golden Books"
+aliases:
+  - "Category:Little Golden Books"
+source: "https://starwars.fandom.com/wiki/Category:Little_Golden_Books"
+revision: 15397834
+archived: 2026-12-22
+categories:
+  - "[[Category - Canon Young Readers]]"
+  - "[[Category - Golden Books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Golden Books|Little Golden Books]]
 
-# Little Golden Books
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Little_Golden_Books)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

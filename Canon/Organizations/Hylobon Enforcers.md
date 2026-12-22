@@ -1,8 +1,8 @@
 ---
 title: "Hylobon Enforcers"
 source: "https://starwars.fandom.com/wiki/Hylobon_Enforcers"
-revision: 15813346
-archived: 2026-12-02
+revision: 15905234
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crimson Dawn personnel]]"
@@ -92,3 +92,6 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Ex%C3%A9cuteurs_Hylobons)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%8F%E3%82%A4%E3%83%AD%E3%83%9C%E3%83%B3%E3%83%BB%E3%82%A8%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B5%E3%83%BC)
 - [português](https://starwars.fandom.com/pt/wiki/Executores_Hylobon)
+
+- Related categories:
+- [[Category - Hylobon Enforcers|Hylobon Enforcers]]

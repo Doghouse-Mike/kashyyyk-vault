@@ -1,11 +1,22 @@
 ---
 title: "Category:Rori locations"
+aliases:
+  - "Category:Rori locations"
+source: "https://starwars.fandom.com/wiki/Category:Rori_locations"
+revision: 14928224
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Naboo system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the moon [[Rori - Legends|Rori]].
 
-# Rori locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Rori)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

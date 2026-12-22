@@ -1,11 +1,17 @@
 ---
 title: "Category:Sharks"
+aliases:
+  - "Category:Sharks"
+source: "https://starwars.fandom.com/wiki/Category:Sharks"
+revision: 12009358
+archived: 2026-12-22
+categories:
+  - "[[Category - Fish]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sharks
+This is a category for [[Shark|sharks]]. As with all creature categories, includes only **species**, not individual creatures.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

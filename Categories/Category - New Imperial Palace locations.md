@@ -1,11 +1,16 @@
 ---
 title: "Category:New Imperial Palace locations"
+aliases:
+  - "Category:New Imperial Palace locations"
+source: "https://starwars.fandom.com/wiki/Category:New_Imperial_Palace_locations"
+revision: 4645566
+archived: 2026-12-22
+categories:
+  - "[[Category - Coruscant locations by region]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# New Imperial Palace locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

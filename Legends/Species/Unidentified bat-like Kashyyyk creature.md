@@ -1,8 +1,8 @@
 ---
 title: "Unidentified bat-like Kashyyyk creature"
 source: "https://starwars.fandom.com/wiki/Unidentified_bat-like_Kashyyyk_creature"
-revision: 15775940
-archived: 2026-12-03
+revision: 15895329
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of Kashyyyk]]"
   - "[[Category - Creatures of unspecified diet]]"

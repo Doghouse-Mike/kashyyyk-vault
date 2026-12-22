@@ -4,8 +4,8 @@ aliases:
   - "Sarrish/Legends"
   - "Serrish"
 source: "https://starwars.fandom.com/wiki/Sarrish/Legends"
-revision: 15782942
-archived: 2026-12-02
+revision: 15893697
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Galactic Republic planets]]"
@@ -93,6 +93,7 @@ In [[4 ABY - Legends|4 ABY]], this planet was the site of the [[Gambling - Legen
 
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Ask Lobot]]" — [[Star Wars Insider 102|*Star Wars Insider* 102]]

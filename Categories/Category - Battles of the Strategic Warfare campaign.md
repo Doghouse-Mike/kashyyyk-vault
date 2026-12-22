@@ -1,11 +1,22 @@
 ---
 title: "Category:Battles of the Strategic Warfare campaign"
+aliases:
+  - "Category:Battles of the Strategic Warfare campaign"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Strategic_Warfare_campaign"
+revision: 13121472
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of Omar]]"
+  - "[[Category - Battles of the Zaarin insurrection]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[Strategic Warfare]] campaign.
 
-# Battles of the Strategic Warfare campaign
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Stratejik_Harp_seferi_sava%C5%9Flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Carida incident (Stinger Mantis)"
 source: "https://starwars.fandom.com/wiki/Carida_incident_(Stinger_Mantis)"
-revision: 15465976
-archived: 2026-12-02
+revision: 15887424
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Carida]]"
   - "[[Category - Battles of the Stinger Mantis crew's crusade against the Empire]]"
@@ -24,7 +24,7 @@ tags:
 > ―Gabs, urging Cal Kestis to hurry
 >
 
-The **Carida incident**, also known as the **Cardia job**, was a [[Mission (disambiguation)|mission]] taken by the [[Stinger Mantis crew]][^Survivor-1] sometime no later than [[9 BBY]].[^Date-2] The incident occurred when two members of the crew—the [[Klatooinian]] [[Twin|twins]] [[Koob]] and [[Lizz]]—got ravenous and hungry. At some point during the incident [[Gabs]]—who was also a member of the crew— saved [[Jedi Knight]] [[Cal Kestis]]'s life and believed that he owed her a [[Starship|ship]].[^Survivor-1]
+The **Carida incident**, also known as the **Carida job**, was a [[Mission (disambiguation)|mission]] taken by the [[Stinger Mantis crew]][^Survivor-1] sometime no later than [[9 BBY]].[^Date-2] The incident occurred when two members of the crew—the [[Klatooinian]] [[Twin|twins]] [[Koob]] and [[Lizz]]—got ravenous and hungry. At some point during the incident [[Gabs]]—who was also a member of the crew— saved [[Jedi Knight]] [[Cal Kestis]]'s life and believed that he owed her a [[Starship|ship]].[^Survivor-1]
 
 In [[9 BBY]][^Date-2] during the [[Mission on Coruscant|mission]] on [[Coruscant]], Gabs urged Kestis to hurry up to avoid having another Carida incident after the twins began to look ravenous. Later during the same mission, the newer member of the group [[Bode Akuna]] mentioned how hungry the Klatooinian twins looked, to which Kestis replied telling Akuna to remind him to tell him about the Carida job sometime.[^Survivor-1]
 

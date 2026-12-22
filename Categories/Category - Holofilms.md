@@ -1,15 +1,29 @@
 ---
 title: "Category:Holofilms"
+aliases:
+  - "Category:Holofilms"
+source: "https://starwars.fandom.com/wiki/Category:Holofilms"
+revision: 15064389
+archived: 2026-12-21
+categories:
+  - "[[Category - Holographic media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Holodrama - Legends|holofilms]] of any genre or use.
 
-# Holofilms
+### See also
+
+- [[Category - Films|Category:Films]] (real-world)
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%B0%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%A4%E1%83%98%E1%83%9A%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (66)
+## Pages in this category (68)
 
 - [[A Google of Gornts]]
 - [[A New Order]]
@@ -23,6 +37,8 @@ tags:
 - [[Captain Rygaen's Ploy]]
 - [[Castle Creep]]
 - [[Cataclysm Prism 4]]
+- [[Category - Holodocumentaries|Category:Holodocumentaries]]
+- [[Category - Holodramas|Category:Holodramas]]
 - [[Cresh Krill Yirt]]
 - [[Crimson Empire III]]
 - [[Dark Romance]]

@@ -3,8 +3,8 @@ title: "Axehead frigate"
 aliases:
   - "Hammerhead frigate"
 source: "https://starwars.fandom.com/wiki/Axehead_frigate"
-revision: 14973344
-archived: 2026-12-02
+revision: 15893717
+archived: 2026-12-21
 categories:
   - "[[Category - Frigate classes]]"
   - "[[Category - Legends articles]]"
@@ -57,8 +57,8 @@ Unlike other Republic designs with a hammerheaded bow-section, this design had a
 
 ## External links
 
-- [New KOTOR: War Art -- and the making of a ship class](https://blog.farawaypress.com/2011/10/new-kotor-war-art-and-making-of-ship.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120224181225/https://blog.farawaypress.com/2011/10/new-kotor-war-art-and-making-of-ship.html))
-- [*Knights of the Old Republic — War #1*](https://www.farawaypress.com/comics/swkotorwar/swkotorwar1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120218061425/https://www.farawaypress.com/comics/swkotorwar/swkotorwar1.html)) (First identified as the frigate *Reciprocity* from the Handbook)
+- [New KOTOR: War Art -- and the making of a ship class](https://blog.farawaypress.com/2011/10/new-kotor-war-art-and-making-of-ship.html) on [blog.farawaypress.com](https://blog.farawaypress.com) ([backup link](https://web.archive.org/web/20120224181225/https://blog.farawaypress.com/2011/10/new-kotor-war-art-and-making-of-ship.html))
+- [*Knights of the Old Republic — War #1*](https://www.farawaypress.com/comics/swkotorwar/swkotorwar1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120218061425/https://www.farawaypress.com/comics/swkotorwar/swkotorwar1.html)) (First identified as the frigate *Reciprocity* from the Handbook)
 
 In other languages
 
@@ -66,4 +66,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Fregata_typu_Hammerhead)
 
 - Related categories:
-- Axehead frigates
+- [[Category - Axehead frigates|Axehead frigates]]

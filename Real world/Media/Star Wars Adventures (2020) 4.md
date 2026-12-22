@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Adventures (2020) 4"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_4"
-revision: 15302313
-archived: 2026-12-03
+revision: 15900064
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -20,6 +20,7 @@ tags:
 > | **Attribution information** | |
 > | Writer | • [[Michael Moreci]]<br>• [[Jordan Clark]] |
 > | Penciller | • [[Megan Levens]]<br>• [[Yael Nathan]] |
+> | Letterer | [[Jake M. Wood]] |
 > | Cover artist | [[Francesco Francavilla]] |
 > | **Publication information** | |
 > | Publisher | [[IDW Publishing]] |

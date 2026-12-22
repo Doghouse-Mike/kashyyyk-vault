@@ -3,8 +3,8 @@ title: "Yout system/Legends"
 aliases:
   - "Yout system/Legends"
 source: "https://starwars.fandom.com/wiki/Yout_system/Legends"
-revision: 15613160
-archived: 2026-12-03
+revision: 15899679
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic star systems]]"
   - "[[Category - Legends articles]]"
@@ -49,7 +49,7 @@ tags:
 
 The **Yout system** was located in the [[Qiilura sector - Legends|Qiilura sector]],[^EAOC-1] a part of the [[New Territories - Legends|New Territories]] portion of[^TEA-2] the [[Mid Rim - Legends|Mid Rim]].[^EAOC-1] It was situated on the [[Entralla Route - Legends|Entralla Route]] [[Hyperspace route - Legends|hyperlane]] between the [[Qiilura system - Legends|Qiilura system]] and the [[Vvan system]] of the [[Tyan sector - Legends|Tyan sector]][^EGTW-4] and contained the [[Moon - Legends|moon]] [[Yout 12]], also known as the twelfth moon of Yout.[^CSWE-3]
 
-By [[22 BBY - Legends|22 BBY]],[^Date-5] the [[IG-86 sentinel droid - Legends|droid]] [[Assassin - Legends|assassin]] [[KRONOS-327 - Legends|KRONOS-327]] carried out an unsuccessful [[Mission to Yout 12|elimination attempt]] on a [[Vigo]] of the [[Black Sun - Legends|Black Sun]] criminal organization on Yout 12 on behalf of the Vigo's rival, the [[Crime lord - Legends|crime lord]] [[Ziro Desilijic Tiure - Legends|Ziro Desilijic Tiure]].[^TCW-VG-6] During the [[Clone Wars - Legends|Clone Wars]], the Yout [[Star system - Legends|system]] was located in the territory of the [[Galactic Republic - Legends|Galactic Republic]],[^TEA-2] while between [[12 ABY - Legends|12 ABY]] and [[13 ABY - Legends|13 ABY]] it lay within the borders of the [[New Republic - Legends|New Republic]].[^EGTW-4]
+By [[22 BBY - Legends|22 BBY]],[^Date-5] the [[IG-86 sentinel droid - Legends|droid]] [[Assassin - Legends|assassin]] [[KRONOS-327 - Legends|KRONOS-327]] carried out an unsuccessful [[Mission to Yout 12|elimination attempt]] on a [[Vigo - Legends|Vigo]] of the [[Black Sun - Legends|Black Sun]] criminal organization on Yout 12 on behalf of the Vigo's rival, the [[Crime lord - Legends|crime lord]] [[Ziro Desilijic Tiure - Legends|Ziro Desilijic Tiure]].[^TCW-VG-6] During the [[Clone Wars - Legends|Clone Wars]], the Yout [[Star system - Legends|system]] was located in the territory of the [[Galactic Republic - Legends|Galactic Republic]],[^TEA-2] while between [[12 ABY - Legends|12 ABY]] and [[13 ABY - Legends|13 ABY]] it lay within the borders of the [[New Republic - Legends|New Republic]].[^EGTW-4]
 
 ## Behind the scenes
 
@@ -67,7 +67,7 @@ The Yout system was first mentioned in the [[2009]] reference book *[[The Essent
 [^TEA-2]: *[[The Essential Atlas]]*
 [^CSWE-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 358 ("Yout 12")
 [^EGTW-4]: *[[The Essential Guide to Warfare]]*
-[^Date-5]: *[[The Essential Reader's Companion]]* dates the events of the \*[[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]] to [[22 BBY - Legends|22 BBY]].
+[^Date-5]: *[[The Essential Reader's Companion]]* dates the events of the [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]] to [[22 BBY - Legends|22 BBY]].
 [^TCW-VG-6]: *[[Star Wars - The Clone Wars - The Visual Guide|Star Wars: The Clone Wars: The Visual Guide]]*
 
 In other languages

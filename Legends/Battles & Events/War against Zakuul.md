@@ -3,10 +3,10 @@ title: "War against Zakuul"
 aliases:
   - "Revolt against the Eternal Empire"
 source: "https://starwars.fandom.com/wiki/War_against_Zakuul"
-revision: 15809156
-archived: 2026-12-03
+revision: 15898998
+archived: 2026-12-21
 categories:
-  - "[[Category - Conflicts of the Sith Wars]]"
+  - "[[Category - Conflicts of the Sith Wars (3600s BBY)]]"
   - "[[Category - Galactic-scale conflicts]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Rebellions and uprisings]]"
@@ -655,4 +655,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/R%C3%A9volte_contre_l%27Empire_%C3%89ternel)
 
 - Related categories:
-- War against Zakuul
+- [[Category - War against Zakuul|War against Zakuul]]

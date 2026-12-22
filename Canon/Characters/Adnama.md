@@ -1,8 +1,8 @@
 ---
 title: "Adnama"
 source: "https://starwars.fandom.com/wiki/Adnama"
-revision: 15691953
-archived: 2026-12-02
+revision: 15891097
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -32,9 +32,9 @@ tags:
 
 ## Behind the scenes
 
-Adnama appeared in the [[2002]] [[Prequel trilogy|prequel trilogy]] film, [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^AOTC-1] in which the character was portrayed by [[Amanda Lucas]], daughter of director [[George Lucas]].[^DB-5] The club scene was filmed on Stage 3 at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^365Days-6]
+Adnama appeared in the [[2002]] [[Prequel trilogy|prequel trilogy]] film, [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^AOTC-1] in which the character was portrayed by [[Amanda Lucas]], daughter of director [[George Lucas]].[^DB-5]
 
-In the current *[[Star Wars]]* [[Canon|canon]], Adnama's name was confirmed by[^Twitter-2] [[Lucasfilm Story Group]] member[^SW-Show-Interview-7] [[Pablo Hidalgo]] on [Twitter](https://en.wikipedia.org/wiki/Twitter) on [[January 27]], [[2022]].[^Twitter-2] The name, which is Amanda [[Tuckerization|spelt backward]], originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where it was first used in a [[Databank (original)|Databank]] entry for the character [[Terr Taneel - Legends|Terr Taneel]]—another Amanda Lucas cameo—on [[StarWars.com]][^DB-5] on [[May 11]], [[2005]].[^Unrest-8]
+In the current *[[Star Wars]]* [[Canon|canon]], Adnama's name was confirmed by[^Twitter-2] [[Lucasfilm Story Group]] member[^SW-Show-Interview-6] [[Pablo Hidalgo]] on [Twitter](https://en.wikipedia.org/wiki/Twitter) on [[January 27]], [[2022]].[^Twitter-2] The name, which is Amanda [[Tuckerization|spelt backward]], originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where it was first used in a [[Databank (original)|Databank]] entry for the character [[Terr Taneel - Legends|Terr Taneel]]—another Amanda Lucas cameo—on [[StarWars.com]][^DB-5] on [[May 11]], [[2005]].[^Unrest-7]
 
 ## Appearances
 
@@ -47,6 +47,5 @@ In the current *[[Star Wars]]* [[Canon|canon]], Adnama's name was confirmed by[^
 [^Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[22 BBY]].
 [^CL-4]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
 [^DB-5]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Taneel, Terr](https://web.archive.org/web/20100209234242/http://starwars.com/databank/character/terrtaneel/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/terrtaneel/index.html) is defunct)
-[^365Days-6]: *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]*
-[^SW-Show-Interview-7]: *[[The Star Wars Show]]*: [Pablo Hidalgo Extended Interview](https://www.youtube.com/watch?v=GvT2F1j-SvA) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200319230523/https://www.youtube.com/watch?v=GvT2F1j-SvA)) ([Posted on StarWars.com](https://web.archive.org/web/20160924074542/https://www.starwars.com/video/pablo-hidalgo-extended-interview))
-[^Unrest-8]: [Unrest in the Senate](https://web.archive.org/web/20080419055744/https://www.starwars.com/databank/updates/news20050511.html) on [[StarWars.com]] ([[May 11]], [[2005]])  ([original site](https://www.starwars.com/databank/updates/news20050511.html) is defunct)
+[^SW-Show-Interview-6]: *[[The Star Wars Show]]*: [Pablo Hidalgo Extended Interview](https://www.youtube.com/watch?v=GvT2F1j-SvA) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200319230523/https://www.youtube.com/watch?v=GvT2F1j-SvA)) ([Posted on StarWars.com](https://web.archive.org/web/20160924074542/https://www.starwars.com/video/pablo-hidalgo-extended-interview))
+[^Unrest-7]: [Unrest in the Senate](https://web.archive.org/web/20080419055744/https://www.starwars.com/databank/updates/news20050511.html) on [[StarWars.com]] ([[May 11]], [[2005]])  ([original site](https://www.starwars.com/databank/updates/news20050511.html) is defunct)

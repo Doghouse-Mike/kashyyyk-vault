@@ -1,11 +1,25 @@
 ---
 title: "Category:Starships of the New Jedi Order"
+aliases:
+  - "Category:Starships of the New Jedi Order"
+source: "https://starwars.fandom.com/wiki/Category:Starships_of_the_New_Jedi_Order"
+revision: 15597981
+archived: 2026-12-22
+categories:
+  - "[[Category - New Jedi Order]]"
+  - "[[Category - Starships by affiliation]]"
+  - "[[Category - Starships of the Jedi Order]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for starships that were owned by the **[[New Jedi Order]]**, or associated with it.
 
-# Starships of the New Jedi Order
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Naves_estelares_de_la_Nueva_Orden_Jedi)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeni_Jedi_D%C3%BCzeni_y%C4%B1ld%C4%B1z_gemileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

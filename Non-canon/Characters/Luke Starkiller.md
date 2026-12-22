@@ -1,8 +1,8 @@
 ---
 title: "Luke Starkiller"
 source: "https://starwars.fandom.com/wiki/Luke_Starkiller"
-revision: 15803226
-archived: 2026-12-02
+revision: 15899135
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -24,14 +24,13 @@ tags:
 > |---|---|
 > | **Descriptive information** | |
 > | Species | [[Human]][^LEGO-1] |
-> | Gender | [[Gender\|Male]][^LEGO-1] |
 > | Hair color | [[Color\|Blond]][^LEGO-1] |
 > | Eye color | Blue[^LEGO-1] |
 > | Skin color | Light[^LEGO-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Jedi]][^LEGO-1] |
 
-**Luke Starkiller** was a [[Gender|male]] [[Human|human]] [[Jedi]] who wielded a [[Color|yellow]] [[Lightsaber|lightsaber]].[^LEGO-1]
+**Luke Starkiller** was a [[Human|human]] [[Jedi]] who wielded a [[Color|yellow]] [[Lightsaber|lightsaber]].[^LEGO-1]
 
 ## Behind the scenes
 

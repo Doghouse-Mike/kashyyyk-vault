@@ -4,12 +4,13 @@ aliases:
   - "Army of the Dead/Legends"
   - "Undead nightsisters"
 source: "https://starwars.fandom.com/wiki/Army_of_the_Dead/Legends"
-revision: 14448045
-archived: 2026-12-02
+revision: 15894979
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Nightsister culture]]"
   - "[[Category - Organizations of Dathomir]]"
+  - "[[Category - Zombies]]"
 counterpart: "[[Army of the Dead]]"
 affiliation:
   - "[[Witches of Dathomir]]"
@@ -66,12 +67,9 @@ The army perished when [[General - Legends|General]] [[Grievous - Legends|Grievo
 
    "[[10 Amazing Moments from Star Wars - The Clone Wars - Season Four|10 Amazing Moments from *Star Wars: The Clone Wars*: Season Four]]" — [[Star Wars Insider 134|*Star Wars Insider* 134]]
 - *[[Star Wars - The Clone Wars Annual 2013|Star Wars: The Clone Wars Annual 2013]]*
-
-   [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)
-
-   [Nightsister zombies](https://web.archive.org/web/20140525181112/http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) is defunct) (First identified as Nightsister zombies)
-
-   [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
+- [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)
+- [Nightsister zombies](https://web.archive.org/web/20140525181112/http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) is defunct) (First identified as Nightsister zombies)
+- [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
 - ["Massacre" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/massacre-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200225143352/https://www.starwars.com/series/clone-wars/massacre-episode-guide))
 
 ## Notes and references

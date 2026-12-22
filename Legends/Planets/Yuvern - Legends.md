@@ -3,8 +3,8 @@ title: "Yuvern/Legends"
 aliases:
   - "Yuvern/Legends"
 source: "https://starwars.fandom.com/wiki/Yuvern/Legends"
-revision: 15781325
-archived: 2026-12-02
+revision: 15899213
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square M-5]]"
@@ -88,7 +88,7 @@ Addressing the origins of his story's subject matter, Hazlett later erroneously 
 [^Episode-VI-7]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^2-ABY-8]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Adiss, Cane](https://web.archive.org/web/20110110041535/http://starwars.com/databank/character/caneadiss/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/caneadiss/index.html) is defunct) places [[Cane Adiss - Legends|Cane Adiss's]] first mission in the employ of [[Jabba Desilijic Tiure - Legends|Jabba the Hutt]] at the same [[Time - Legends|time]] as the [[Battle in the Yuvern system|battle in the Yuvern system]]. In addition, [[The Rebel Alliance Sourcebook (Second Edition)|*The Rebel Alliance Sourcebook*, Second Edition]] states that [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[General - Legends|General]] [[Vernan (general)|Vernan]] was still alive eight [[Standard month - Legends|months]] after that engagement. Finally, *[[Alliance Intelligence Reports]]* establishes that Vernan had [[Death - Legends|died]] by the time of the sourcebook's setting. Since *Alliance Intelligence Reports* represents a collection of [[In-universe|in-universe]] reports from "one [[Standard year - Legends|year]] before the [[Battle of Hoth - Legends|Battle of Hoth]]"—corresponding to [[2 ABY - Legends|2 ABY]] per *[[The New Essential Chronology]]*—Adiss must have traveled to Yuvern on behalf of Jabba at some point by 2 [[Galactic Standard Calendar|ABY]].
 [^CSWE-9]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 11 ("Adiss, Cane")
-[^Blog-10]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jSarek/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jSarek/2) is defunct)
+[^Blog-10]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jsarek/2) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/2) is defunct)
 [^Written-11]: [[The Written Word]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/source/writtenword/index.html?page=1)) (content obsolete and backup link not available)
 [^What-s-The-Story-12]: [What's the Story, Round 6](https://web.archive.org/web/20080608205912/https://www.starwars.com/databank/updates/news20060831.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20060831.html) is defunct)
 [^RAS1-13]: *[[The Rebel Alliance Sourcebook]]*

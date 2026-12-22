@@ -1,11 +1,17 @@
 ---
 title: "Category:Nevarro City locations"
+aliases:
+  - "Category:Nevarro City locations"
+source: "https://starwars.fandom.com/wiki/Category:Nevarro_City_locations"
+revision: 15667447
+archived: 2026-12-22
+categories:
+  - "[[Category - Nevarro locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nevarro City locations
+This category is for locations in [[Nevarro City]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

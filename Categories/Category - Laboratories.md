@@ -1,15 +1,23 @@
 ---
 title: "Category:Laboratories"
+aliases:
+  - "Category:Laboratories"
+source: "https://starwars.fandom.com/wiki/Category:Laboratories"
+revision: 13387091
+archived: 2026-12-22
+categories:
+  - "[[Category - Places of learning]]"
+  - "[[Category - Scientific facilities]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Laboratories
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9A%E1%83%90%E1%83%91%E1%83%9D%E1%83%A0%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (104)
+## Pages in this category (105)
 
 - [[AB-343]]
 - [[Ancient laboratory]]
@@ -69,6 +77,7 @@ tags:
 - [[Menoda's laboratory]]
 - [[Microlab]]
 - [[Moon Maiden]]
+- [[Mygeeto Hammertong facility]]
 - [[Nala Se's private lab]]
 - [[Nilsson Summach's private laboratory]]
 - [[Niordi secret laboratory]]

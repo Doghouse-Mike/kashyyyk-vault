@@ -4,8 +4,8 @@ aliases:
   - "Boba Fett: A Practical Man"
   - "A Practical Man"
 source: "https://starwars.fandom.com/wiki/Boba_Fett:_A_Practical_Man"
-revision: 15783971
-archived: 2026-12-02
+revision: 15900171
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -115,7 +115,7 @@ Dramatis personae
 
 Other characters
 
-| - [[Wac Bur]]; (male [[Rodian - Legends\|Rodian]]) (First appearance) - [[Bur'lorr]]; [[Subaltern\|subaltern]] (male Yuuzhan Vong) (First appearance) - [[Da'Gara]]; [[Prefect - Legends\|prefect]] (male Yuuzhan Vong) - [[Tholote B'Leph]]; opposition leader, [[Ter Abbes]] (male) (First appearance) (Appears in hologram) - Udelen; Nom Anor's alias (male humanoid) - [[Jabba Desilijic Tiure - Legends\|Jabba Desilijic Tiure]] (Mentioned only) - [[Jango Fett - Legends\|Jango Fett]]; Mandalorian bounty hunter, father of Boba Fett (male Human) (Mentioned only) - [[Jaster Mereel]] (Mentioned only) - [[Gebbu]]; ([[Hutt - Legends\|Hutt]]) (First mentioned) - [[Medrit Vasur]]; Mandalorian, spouse of Goran Beviin (First mentioned) - [[Palpatine - Legends\|Palpatine]]; [[Galactic Emperor - Legends\|Galactic Emperor]], [[Galactic Empire - Legends\|Galactic Empire]] (male Human) (Mentioned only) - [[Vergere]]; (female [[Fosh - Legends\|Fosh]]) (Mentioned only) - [[Taun We - Legends\|Taun We]]; [[Cloning - Legends\|cloner]] (female [[Kaminoan - Legends\|Kaminoan]]) (Mentioned only) - [[Yun-Harla]]; Goddess of Deception (Yuuzhan Vong deity) (Mentioned only) |
+| - [[Wac Bur]]; (male [[Rodian - Legends\|Rodian]]) (First appearance) - [[Bur'lorr]]; [[Subaltern\|subaltern]] (male Yuuzhan Vong) (First appearance) - [[Da'Gara]]; [[Prefect - Legends\|prefect]] (male Yuuzhan Vong) - [[Tholote B'Leph]]; opposition leader, [[Ter Abbes]] (male) (First appearance) (Appears in hologram) - Udelen; Nom Anor's alias (male humanoid) - [[Jabba Desilijic Tiure - Legends\|Jabba Desilijic Tiure]] (Mentioned only) - [[Jango Fett - Legends\|Jango Fett]]; Mandalorian bounty hunter, father of Boba Fett (male Human) (Mentioned only) - [[Jaster Mereel]] (Mentioned only) - [[Gebbu]]; ([[Hutt - Legends\|Hutt]]) (First mentioned) - [[Medrit Vasur]]; Mandalorian, spouse of Goran Beviin (First mentioned) - [[Palpatine - Legends\|Palpatine]]; [[Galactic Emperor - Legends\|Galactic Emperor]], [[Galactic Empire - Legends\|Galactic Empire]] (male Human) (Mentioned only) - [[Vergere]]; (female [[Fosh - Legends\|Fosh]]) (Mentioned only) - [[Taun We - Legends\|Taun We]]; [[Cloning - Legends\|cloner]] (female [[Kaminoan - Legends\|Kaminoan]]) (Mentioned only) - [[Yun-Harla]]; Goddess of Deception ([[Category - Yuuzhan Vong deities\|Yuuzhan Vong deity]]) (Mentioned only) |
 | --- |
 
 Organisms
@@ -155,7 +155,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Ale - Legends\|Ale]] - [[Galactic Credit Standard - Legends\|Credit]] - [[Credit chip - Legends\|Credit chip]] - [[The Force - Legends\|The Force]] - [[Geref]] - [[Glitterstim - Legends\|Glitterstim]] (Mentioned only) - [[Mandallian Narcolethe - Legends\|Narcolethe]] - [[Black ale - Legends\|*Ne'tra gal*]] - [[Mando'a - Legends\|Mando'a]] - [[Refresher - Legends\|Refresher]] - [[Rodese - Legends\|Rodese]] - [[Tektite]] (Mentioned only) - [[Vosh - Legends\|Vosh]] |
+| - [[Ale - Legends\|Ale]] - [[Galactic Credit Standard - Legends\|Credit]] - [[Credit chip - Legends\|Credit chip]] - [[The Force - Legends\|The Force]]   - [[Force empathy - Legends\|Force empathy]] (Mentioned only)   - [[Force jump - Legends\|Force jump]] (Mentioned only)   - [[Force sense - Legends\|Force sense]] (Mentioned only) - [[Geref]] - [[Glitterstim - Legends\|Glitterstim]] (Mentioned only) - [[Mandallian Narcolethe - Legends\|Narcolethe]] - [[Black ale - Legends\|*Ne'tra gal*]] - [[Mando'a - Legends\|Mando'a]] - [[Refresher - Legends\|Refresher]] - [[Rodese - Legends\|Rodese]] - [[Tektite]] (Mentioned only) - [[Vosh - Legends\|Vosh]] |
 | --- |
 
 ## Sources

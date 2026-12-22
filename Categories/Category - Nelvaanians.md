@@ -1,11 +1,18 @@
 ---
 title: "Category:Nelvaanians"
+aliases:
+  - "Category:Nelvaanians"
+source: "https://starwars.fandom.com/wiki/Category:Nelvaanians"
+revision: 12000562
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Nelvaanian culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nelvaanians
+This category is for members of the [[Nelvaanian - Legends|Nelvaanian]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

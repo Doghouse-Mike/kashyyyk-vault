@@ -1,11 +1,22 @@
 ---
 title: "Category:Medical professionals"
+aliases:
+  - "Category:Medical professionals"
+source: "https://starwars.fandom.com/wiki/Category:Medical_professionals"
+revision: 12286772
+archived: 2026-12-22
+categories:
+  - "[[Category - Healers and doctors]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This is a category for medical and mental health professionals.
 
-# Medical professionals
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Profesionales_m%C3%A9dicos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%A4%E1%83%94%E1%83%A1%E1%83%98%E1%83%9D%E1%83%9C%E1%83%90%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%99%E1%83%9D%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:T%C4%B1bbi_uzmanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

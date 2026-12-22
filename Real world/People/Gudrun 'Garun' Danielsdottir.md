@@ -3,15 +3,15 @@ title: "Gudrun \"Garun\" Danielsdottir"
 aliases:
   - "Gudrun \"Garun\" Danielsdottir"
 source: "https://starwars.fandom.com/wiki/Gudrun_\"Garun\"_Danielsdottir"
-revision: 15876554
-archived: 2026-12-02
+revision: 15904024
+archived: 2026-12-21
 categories:
   - "[[Category - Rogue One - A Star Wars Story production staff]]"
 kind: "People"
 tags:
   - fandom/starwars
 ---
-‡ **Gudrun "Garun" Danielsdottir** worked on Accounting and Production Staff within the [Iceland](https://en.wikipedia.org/wiki/Iceland) unit for the [[2016]] film *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*.[^Rogue-One-1]
+**Gudrun "Garun" Danielsdottir** worked on Accounting and Production Staff within the [Iceland](https://en.wikipedia.org/wiki/Iceland) unit for the [[2016]] film *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*.[^Rogue-One-1]
 
 ## Works
 

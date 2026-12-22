@@ -1,11 +1,23 @@
 ---
 title: "Category:House Naberrie"
+aliases:
+  - "Category:House Naberrie"
+source: "https://starwars.fandom.com/wiki/Category:House_Naberrie"
+revision: 15476289
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+  - "[[Category - Naboo families]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of [[Naberrie family - Legends|Naberrie family/Legends]]/the [[Naberrie family]].
 
-# House Naberrie
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Casa_Naberrie)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%91%E1%83%94%E1%83%A0%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%AE%E1%83%9A%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

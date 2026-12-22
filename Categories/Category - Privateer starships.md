@@ -1,11 +1,19 @@
 ---
 title: "Category:Privateer starships"
+aliases:
+  - "Category:Privateer starships"
+source: "https://starwars.fandom.com/wiki/Category:Privateer_starships"
+revision: 14103990
+archived: 2026-12-22
+categories:
+  - "[[Category - Privateering]]"
+  - "[[Category - Starships by affiliation]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Privateer starships
+This category is for starships operated by [[Privateer - Legends|privateers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

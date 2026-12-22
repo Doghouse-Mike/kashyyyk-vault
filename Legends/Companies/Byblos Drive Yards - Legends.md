@@ -4,8 +4,8 @@ aliases:
   - "Byblos Drive Yards/Legends"
   - "Byblos Star Drives"
 source: "https://starwars.fandom.com/wiki/Byblos_Drive_Yards/Legends"
-revision: 15759921
-archived: 2026-12-02
+revision: 15890825
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Shipwrights]]"
@@ -55,6 +55,7 @@ The company was an old one; it was flourishing as early as [[4000 BBY - Legends|
 - [We Don't Need That Scum](https://web.archive.org/web/20090603071210/http://www.wizards.com/default.asp?x=starwars/article/sw20050120a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050120a) is defunct) (as Byblos)
 - *[[Knights of the Old Republic Campaign Guide]]*
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 8|*Star Wars: The Official Starships & Vehicles Collection* 8]] [[Starship & Vehicle Directory|Starship & Vehicle Directory: The *Mist Hunter*]]
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
 
@@ -68,4 +69,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Byblos_Drive_Yards)
 
 - Related categories:
-- Byblos Drive Yards products
+- [[Category - Byblos Drive Yards products|Byblos Drive Yards products]]

@@ -3,8 +3,8 @@ title: "Oneness/Legends"
 aliases:
   - "Oneness/Legends"
 source: "https://starwars.fandom.com/wiki/Oneness/Legends"
-revision: 15881608
-archived: 2026-12-02
+revision: 15905677
+archived: 2026-12-21
 categories:
   - "[[Category - Control powers]]"
   - "[[Category - Force phenomena]]"
@@ -54,9 +54,9 @@ Some of the Force-sensitives who achieved this included:
 - *[[MedStar II - Jedi Healer|MedStar II: Jedi Healer]]*
 - *[[Coruscant Nights III - Patterns of Force|Coruscant Nights III: Patterns of Force]]*
 - [[Star Wars - The Force Unleashed (novelization)|*Star Wars: The Force Unleashed* novelization]] (and [[Star Wars - The Force Unleashed (unabridged audiobook)|unabridged audiobook]])
-- *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*
-- *[[Dark Forces - Jedi Knight (2)|Dark Forces: Jedi Knight]]*
-- [[Dark Forces - Jedi Knight (audio drama)|*Dark Forces: Jedi Knight* audio drama]]
+- *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]* ([[Retroactive continuity|Retcon]])
+- *[[Dark Forces - Jedi Knight (2)|Dark Forces: Jedi Knight]]* ([[Retroactive continuity|Retcon]])
+- [[Dark Forces - Jedi Knight (audio drama)|*Dark Forces: Jedi Knight* audio drama]] ([[Retroactive continuity|Retcon]])
 - *[[The New Jedi Order - Star by Star|The New Jedi Order: Star by Star]]*
 - *[[The New Jedi Order - Traitor|The New Jedi Order: Traitor]]*
 - *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]*
@@ -66,6 +66,13 @@ Some of the Force-sensitives who achieved this included:
 - *[[Fate of the Jedi - Ascension|Fate of the Jedi: Ascension]]* (and [[Fate of the Jedi - Ascension (audiobook)|audiobook]]) (Mentioned only)
 - *[[Fate of the Jedi - Apocalypse|Fate of the Jedi: Apocalypse]]* (and [[Fate of the Jedi - Apocalypse (audiobook)|audiobook]])
 - [[Crucible (novel)|*Crucible*]] (and [[Crucible (audiobook)|audiobook]])
+
+## Sources
+
+- *[[Tales of the Jedi Companion]]*
+- [[The Dark Forces Saga]]: [Part 6: Outcasts and Megalomaniacs Welcome](https://web.archive.org/web/20100203124431/http://www.wizards.com/default.asp?x=starwars/article/sw20050616a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050616a) is defunct)
+- *[[The New Essential Chronology]]*
+- [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 
 ## Notes and references
 

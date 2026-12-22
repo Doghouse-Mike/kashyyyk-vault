@@ -1,15 +1,28 @@
 ---
 title: "Category:Trees"
+aliases:
+  - "Category:Trees"
+source: "https://starwars.fandom.com/wiki/Category:Trees"
+revision: 14984172
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by type]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Tree|trees]].
 
-# Trees
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:B%C3%A4ume)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:%C3%81rboles)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AE%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:A%C4%9Fa%C3%A7lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (364)
+## Pages in this category (370)
 
 - [[Acthorn tree]]
 - [[Ak tree]]
@@ -71,6 +84,12 @@ tags:
 - [[Cambylictus tree - Legends|Cambylictus tree/Legends]]
 - [[Cassius tree]]
 - [[Cassius tree - Legends|Cassius tree/Legends]]
+- [[Category - Conifers|Category:Conifers]]
+- [[Category - Edible trees|Category:Edible trees]]
+- [[Category - Individual trees|Category:Individual trees]]
+- [[Category - Oak trees|Category:Oak trees]]
+- [[Category - Palm trees|Category:Palm trees]]
+- [[Category - Tree classifications|Category:Tree classifications]]
 - [[Cedar]]
 - [[Ch'hala tree]]
 - [[Cherry tree]]

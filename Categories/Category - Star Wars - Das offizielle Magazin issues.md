@@ -1,15 +1,25 @@
 ---
 title: "Category:Star Wars - Das offizielle Magazin issues"
+aliases:
+  - "Category:Star Wars - Das offizielle Magazin issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_-_Das_offizielle_Magazin_issues"
+revision: 15145382
+archived: 2026-12-22
+categories:
+  - "[[Category - Non-English fan magazine issues]]"
+  - "[[Category - Panini products]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star Wars - Das offizielle Magazin|Star Wars - The Official Magazine]].
 
-# Star Wars - Das offizielle Magazin issues
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_-_Das_offizielle_Magazin-%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (123)
+## Pages in this category (124)
 
 - [[Star Wars - Das offizielle Magazin 1]]
 - [[Star Wars - Das offizielle Magazin 10]]
@@ -39,6 +49,7 @@ tags:
 - [[Star Wars - Das offizielle Magazin 121]]
 - [[Star Wars - Das offizielle Magazin 122]]
 - [[Star Wars - Das offizielle Magazin 123]]
+- [[Star Wars - Das offizielle Magazin 124]]
 - [[Star Wars - Das offizielle Magazin 13]]
 - [[Star Wars - Das offizielle Magazin 14]]
 - [[Star Wars - Das offizielle Magazin 15]]

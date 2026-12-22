@@ -1,8 +1,8 @@
 ---
 title: "Junkers Cantina"
 source: "https://starwars.fandom.com/wiki/Junkers_Cantina"
-revision: 15602821
-archived: 2026-12-02
+revision: 15905048
+archived: 2026-12-21
 categories:
   - "[[Category - Cantinas]]"
   - "[[Category - Non-canon articles]]"
@@ -20,9 +20,9 @@ tags:
 > |---|---|
 > | **General information** | |
 > | Type | [[Cantina (2)\|Cantina]][^SWDT-1] |
-> | Location | Droidsmith Outpost, [[Tatooine]][^SWDT-1] |
+> | Location | [[Droidsmith Outpost]], [[Tatooine]][^SWDT-1] |
 
-The **Junkers Cantina** was a [[Cantina (2)|cantina]] in the Droidsmith Outpost on the [[Planet|planet]] [[Tatooine]]. It was located opposite the Sandcrawler Shop.[^SWDT-1]
+The **Junkers Cantina** was a [[Cantina (2)|cantina]] in the [[Droidsmith Outpost]] on the [[Planet|planet]] [[Tatooine]]. It was located opposite the Sandcrawler Shop.[^SWDT-1]
 
 ## Appearances
 

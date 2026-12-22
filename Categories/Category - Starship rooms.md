@@ -1,15 +1,22 @@
 ---
 title: "Category:Starship rooms"
+aliases:
+  - "Category:Starship rooms"
+source: "https://starwars.fandom.com/wiki/Category:Starship_rooms"
+revision: 15711493
+archived: 2026-12-22
+categories:
+  - "[[Category - Rooms]]"
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starship rooms
+This category is for [[Starship|starship]] rooms.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (49)
+## Pages in this category (50)
 
 - [[AA-7 Fire Control Room]]
 - [[Altar of death]]
@@ -19,6 +26,7 @@ tags:
 - [[Bogaranth pen]]
 - [[C-Deck]]
 - [[C-Deck - Legends|C-Deck/Legends]]
+- [[Category - DS-1 Orbital Battle Station rooms|Category:DS-1 Orbital Battle Station rooms]]
 - [[Chamber of armor]]
 - [[Chamber of nutrients]]
 - [[Chamber of sleep]]

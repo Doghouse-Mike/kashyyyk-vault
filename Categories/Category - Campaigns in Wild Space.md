@@ -1,11 +1,18 @@
 ---
 title: "Category:Campaigns in Wild Space"
+aliases:
+  - "Category:Campaigns in Wild Space"
+source: "https://starwars.fandom.com/wiki/Category:Campaigns_in_Wild_Space"
+revision: 15528347
+archived: 2026-12-21
+categories:
+  - "[[Category - Campaigns by location]]"
+  - "[[Category - Conflicts of Wild Space]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Campaigns in Wild Space
+This category is for military campaigns that took place in [[Wild Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

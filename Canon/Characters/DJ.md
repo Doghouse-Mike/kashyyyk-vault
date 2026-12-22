@@ -3,8 +3,8 @@ title: "DJ"
 aliases:
   - "Don't Join"
 source: "https://starwars.fandom.com/wiki/DJ"
-revision: 15811771
-archived: 2026-12-02
+revision: 15899642
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cantonicans]]"
@@ -169,10 +169,10 @@ Although he refused to join a side in the conflict,[^Databank-1] DJ was capable 
 
 > "*Maybe you could find him in a Bob Dylan song or a Tom Waits song. Or maybe in a Dostoyevsky novel. You'll find DJ in one of those stories. You don't know what he is. But that's the idea... You don't know if he's good or bad.*"
 >
-> ―Benicio Del Toro on DJ
+> ―Benicio del Toro on DJ
 >
 
-DJ is a character portrayed by [[Benicio Del Toro]] who first appeared in the [[2017]] film [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]].[^Vanity-Fair-The-Last-Jedi-Preview-10] Del Toro was previously cast as [[Maul|Darth Maul]] in the [[1999]] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]], but left the project after [[George Lucas]] cut the majority of Maul's lines.[^Turned-11] Writer/director [[Rian Johnson]] considered using [[Landonis Balthazar Calrissian|Lando Calrissian]] to fill the character's role in the story, but reasoned that Calrissian had firmer moral convictions and wouldn't outright betray the heroes.[^Lando-12]
+DJ is a character portrayed by [[Benicio del Toro]] who first appeared in the [[2017]] film [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]].[^Vanity-Fair-The-Last-Jedi-Preview-10] Del Toro was previously cast as [[Maul|Darth Maul]] in the [[1999]] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]], but left the project after [[George Lucas]] cut the majority of Maul's lines.[^Turned-11] Writer/director [[Rian Johnson]] considered using [[Landonis Balthazar Calrissian|Lando Calrissian]] to fill the character's role in the story, but reasoned that Calrissian had firmer moral convictions and wouldn't outright betray the heroes.[^Lando-12]
 
 ## Appearances
 

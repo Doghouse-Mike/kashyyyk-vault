@@ -4,8 +4,8 @@ aliases:
   - "Cam Lindon's Jedi Master"
   - "Evy Byre"
 source: "https://starwars.fandom.com/wiki/Eve_Byre"
-revision: 15881686
-archived: 2026-12-02
+revision: 15896069
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -41,7 +41,7 @@ tags:
 
 In [[228 BBY]],[^Date-3] Eve Byre traveled onboard the *[[Vessel]]* with her Padawan Zaph Mora to [[Oisin]] to [[Mission to Oisin|deliver supplies]] to the locals. During the trip, she and Zaph sparred and meditated. When [[Affie Hollow]] came to check on them, she explained that their mission was to help the [[Oisinian|Oisinians]] to develop a sustainable society regardless of what disruptions the [[Nihil conflict]] might have caused. As they prepared to land on Oisin, they crossed paths with a [[Nihil]] ship coming to raid the planet. She ordered the crew to bring the *Vessel* twenty [[Meter|meters]] above the raiding ship and then jumped out with her Padawan. They breached the hull of the Nihil ship and caused it to crash land. After downing the ship, she directed the Oisinian soldiers to secure three Nihil prisoners. She thanked Hollow for her help after the cargo was unloaded. Hollow gave her a specialized [[Comlink|comlink]] with a homing device that was directly connected to the *Vessel* so Byre could contact them when she needed to be picked up. Byre and Mora stayed on Oisin to help the Oisians with their fortification plans. While there, the [[Jedi hunter]] [[Sicarus]] landed on the [[Planet|planet]] and attacked the two Jedi with a pack of [[Shrikarai|Nameless]]. Byre was captured when she was overwhelmed by the effect of the creatures. She was kept in a cage on [[Sicarus's shuttle]] when he traveled to [[Tolis]] to kill [[Reath Silas]] and [[Cohmac Vitus]]. Left alone when Sicarus took the Nameless to hunt the Jedi, she managed to activate the homing signal on the comlink she had gotten from Hollow. She was almost catatonic and covered in filth when she was rescued by Hollow from the cage she was confined to. Byre was returned to Coruscant for treatment and care at the [[Imperial Palace|Jedi Temple]]. She was visited by Hollow and thanked the woman for rescuing her. They talked about Mora's death and how Byre was doing in her recovery.[^Tears-of-the-Nameless-1]
 
-Following her rescue and recovery, Eve Byre took Cam Lindon as her Padawan. The two were joined by [[Alcedian]] [[Jedi Initiate|Jedi Initiates]] [[Tep Tep]] and [[Kildo]] aboard the *[[Innovator]]* for a scientific mission studying the [[Blight]], but following a request by Jedi Master [[Ackmora]], the *Innovator* instead traveled to [[Barraza City]] on [[Eiram]] to investigate a series of missing people. The culprits were the [[Drengir]], who survived in the Eiram oceans following [[Destruction of Starlight Beacon|the fall of]] [[Starlight Beacon|Starlight Beacon.]] [^Seeds-of-Starlight-2]
+Following her rescue and recovery, Eve Byre took [[Cam Lindon]] as her Padawan. The two were joined by [[Alcedian]] [[Jedi Initiate|Jedi Initiates]] [[Tep Tep]] and [[Kildo]] aboard the *[[Innovator]]* for a scientific mission studying the [[Blight]], but following a request by Jedi Master [[Ackmora]], the *Innovator* instead traveled to [[Barraza City]] on [[Eiram]] to investigate a series of missing people. The culprits were the [[Drengir]], who survived in the Eiram oceans following [[Destruction of Starlight Beacon|the fall of]] [[Starlight Beacon|Starlight Beacon.]] While investigating, Byre was captured by the Drengir. They took control of her, using her as a node to control them in lieu of the [[Great Progenitor]]. She managed to break free from their control with Lindon's help.[^Seeds-of-Starlight-2]
 
 ## Behind the scenes
 

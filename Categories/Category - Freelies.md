@@ -1,11 +1,17 @@
 ---
 title: "Category:Freelies"
+aliases:
+  - "Category:Freelies"
+source: "https://starwars.fandom.com/wiki/Category:Freelies"
+revision: 14910200
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by faction]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Freelies
+This category is for the [[Freelies]] of the [[Vorzyd system - Legends|Vorzyd system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

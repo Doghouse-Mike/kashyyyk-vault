@@ -1,11 +1,18 @@
 ---
 title: "Category:Tammuz-an locations"
+aliases:
+  - "Category:Tammuz-an locations"
+source: "https://starwars.fandom.com/wiki/Category:Tammuz-an_locations"
+revision: 14928310
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Tammuz sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tammuz-an locations
+Locations on the planet [[Tammuz-an - Legends|Tammuz-an]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Vindalians"
+aliases:
+  - "Category:Vindalians"
+source: "https://starwars.fandom.com/wiki/Category:Vindalians"
+revision: 10237213
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vindalians
+This category is for [[Vindalian|Vindalians]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

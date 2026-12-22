@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars Miniatures Sets"
+aliases:
+  - "Category:Star Wars Miniatures Sets"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Miniatures_Sets"
+revision: 14607768
+archived: 2026-12-22
+categories:
+  - "[[Category - Miniatures game expansion packs]]"
+  - "[[Category - Star Wars Miniatures]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Miniatures Sets
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

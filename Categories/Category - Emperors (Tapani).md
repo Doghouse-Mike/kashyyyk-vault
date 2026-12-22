@@ -1,11 +1,21 @@
 ---
 title: "Category:Emperors (Tapani)"
+aliases:
+  - "Category:Emperors (Tapani)"
+source: "https://starwars.fandom.com/wiki/Category:Emperors_(Tapani)"
+revision: 13320178
+archived: 2026-12-21
+categories:
+  - "[[Category - Monarchs]]"
+  - "[[Category - Tapani sector culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Emperor (Tapani)|Emperors]] of the [[Tapani Empire]].
 
-# Emperors (Tapani)
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0mparatorlar_(Tapani%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

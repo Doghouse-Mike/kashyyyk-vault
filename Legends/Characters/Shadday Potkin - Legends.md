@@ -6,8 +6,8 @@ aliases:
   - "Potkin"
   - "Shadday"
 source: "https://starwars.fandom.com/wiki/Shadday_Potkin/Legends"
-revision: 15168537
-archived: 2026-12-03
+revision: 15895652
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -81,6 +81,7 @@ Her name is from the designers of Dressing a Galaxy; Namely [[Usana Shadday]] an
 
 ## Sources
 
+- [*Sith* Snapshots: Briefing Dismissed](https://web.archive.org/web/20080419071600/https://www.starwars.com/episode-iii/explore/sithsnap/2005/09/sithsnap20050930.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/09/sithsnap20050930.html) is defunct)
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (First identified as Shadday Potkin)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)

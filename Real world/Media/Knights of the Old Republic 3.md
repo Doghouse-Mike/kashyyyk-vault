@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: Knights of the Old Republic 3: Commencement"
   - "Star Wars: Knights of the Old Republic 3: Commencement, Part 3"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_3"
-revision: 14809695
-archived: 2026-12-02
+revision: 15893493
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -140,7 +140,7 @@ Miscellanea
 ## External links
 
 - [Star Wars: Knights of the Old Republic #3](https://www.darkhorse.com/Comics/12-878/Star-Wars-Knights-of-the-Old-Republic-3) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629171725/https://www.darkhorse.com/Comics/12-878/Star-Wars-Knights-of-the-Old-Republic-3))
-- [*Star Wars: Knights of the Old Republic #3*](https://www.farawaypress.com/comics/swknights/swkotor03.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20110207220632/https://www.farawaypress.com/comics/swknights/swkotor03.html))
+- [*Star Wars: Knights of the Old Republic #3*](https://www.farawaypress.com/comics/swknights/swkotor03.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20110207220632/https://www.farawaypress.com/comics/swknights/swkotor03.html))
 
 In other languages
 

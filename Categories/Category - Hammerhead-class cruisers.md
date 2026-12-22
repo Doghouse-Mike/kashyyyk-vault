@@ -1,11 +1,21 @@
 ---
 title: "Category:Hammerhead-class cruisers"
+aliases:
+  - "Category:Hammerhead-class cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Hammerhead-class_cruisers"
+revision: 14094800
+archived: 2026-12-21
+categories:
+  - "[[Category - Cruisers]]"
+  - "[[Category - Rendili Hyperworks products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Hammerhead-class cruisers
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Cruceros_clase_Cabeza_de_Martillo)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Feln"
 source: "https://starwars.fandom.com/wiki/Feln"
-revision: 15766639
-archived: 2026-12-02
+revision: 15893503
+archived: 2026-12-21
 categories:
   - "[[Category - Feeorin]]"
   - "[[Category - Jedi Seers]]"
@@ -196,8 +196,8 @@ Feln first appeared in *[[Star Wars - Knights of the Old Republic - Commencement
 [^kotor3-12]: [[Knights of the Old Republic 3|*Knights of the Old Republic* 3]]
 [^kotor25-13]: [[Knights of the Old Republic 25|*Knights of the Old Republic* 25]]
 [^kotor28-14]: [[Knights of the Old Republic 28|*Knights of the Old Republic* 28]]
-[^30note-15]: [*Star Wars: Knights of the Old Republic #30*](https://www.farawaypress.com/comics/swknights/swkotor30.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200722112946/https://www.farawaypress.com/comics/swknights/swkotor30.html))
-[^name-16]: [KOTOR Countdown #10: The Naming of Knights](https://www.farawaypress.com/blog/2010/02/12/kotor-countdown-10-naming-of-knights) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200823143514/https://www.farawaypress.com/blog/2010/02/12/kotor-countdown-10-naming-of-knights))
+[^30note-15]: [*Star Wars: Knights of the Old Republic #30*](https://www.farawaypress.com/comics/swknights/swkotor30.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200722112946/https://www.farawaypress.com/comics/swknights/swkotor30.html))
+[^name-16]: [KOTOR Countdown #10: The Naming of Knights](https://www.farawaypress.com/blog/2010/02/12/kotor-countdown-10-naming-of-knights) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200823143514/https://www.farawaypress.com/blog/2010/02/12/kotor-countdown-10-naming-of-knights))
 [^kotor0-17]: [[Knights of the Old Republic 0|*Knights of the Old Republic* 0]]
 
 In other languages

@@ -1,15 +1,22 @@
 ---
 title: "Category:Koboh locations"
+aliases:
+  - "Category:Koboh locations"
+source: "https://starwars.fandom.com/wiki/Category:Koboh_locations"
+revision: 14927980
+archived: 2026-12-22
+categories:
+  - "[[Category - Koboh system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Koboh locations
+This category is for locations on the [[Planet|planet]] of [[Koboh]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (53)
+## Pages in this category (54)
 
 - [[Alignment Control Center]]
 - [[Basalt Forest]]
@@ -17,6 +24,7 @@ tags:
 - [[Bilemaw Den]]
 - [[Boiling Bluff]]
 - [[Bygone Settlement]]
+- [[Category - Jedi Chambers|Category:Jedi Chambers]]
 - [[Central Manse]]
 - [[Chamber of Clarity]]
 - [[Chamber of Connection]]

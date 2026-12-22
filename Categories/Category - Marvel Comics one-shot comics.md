@@ -1,19 +1,34 @@
 ---
 title: "Category:Marvel Comics one-shot comics"
+aliases:
+  - "Category:Marvel Comics one-shot comics"
+source: "https://starwars.fandom.com/wiki/Category:Marvel_Comics_one-shot_comics"
+revision: 14239917
+archived: 2026-12-22
+categories:
+  - "[[Category - Marvel Comics products]]"
+  - "[[Category - One-shot comics by publisher]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+One-shot comics published by [[Marvel Comics]].
 
-# Marvel Comics one-shot comics
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Marvel_Comics-%E1%83%98%E1%83%A1_%E1%83%AA%E1%83%90%E1%83%9A%E1%83%99%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (32)
 
 - [[A New Legacy 1]]
 - [[Beckett 1]]
 - [[Beyond Victory 1]]
+- [[Category - Halloween ComicFest comics|Category:Halloween ComicFest comics]]
+- [[Category - Marvel Comics comic annuals|Category:Marvel Comics comic annuals]]
+- [[Category - Star Wars - Return of the Jedi one-shots|Category:Star Wars: Return of the Jedi one-shots]]
+- [[Category - Star Wars - Rogue One one-shots|Category:Star Wars: Rogue One one-shots]]
 - [[Droids Unplugged 1]]
 - [[Empire Ascendant 1]]
 - [[Free Comic Book Day 2024 - Star Wars 1|Free Comic Book Day 2024: Star Wars 1]]

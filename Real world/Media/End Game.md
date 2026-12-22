@@ -3,8 +3,8 @@ title: "End Game"
 aliases:
   - "End Game (short story)"
 source: "https://starwars.fandom.com/wiki/End_Game"
-revision: 15820568
-archived: 2026-12-02
+revision: 15899417
+archived: 2026-12-21
 categories:
   - "[[Category - 2012 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -38,6 +38,10 @@ Taking place after [[Darth - Legends|Darth]] [[Darth Maul - Legends|Maul's]] fir
 On Naboo, Maul takes the position as chief commander over the Trade Federation's occupying droid army, and he is disgusted over the idiocy and incompetence from the likes of the Federation's leaders in [[Viceroy - Legends|Viceroy]] [[Nute Gunray - Legends|Nute Gunray]] and [[Rune Haako - Legends|Rune Haako]]. Nevertheless, Maul carries on with the mission assigned to him by Sidious as he commands the droid army to begin looking for the [[Gungan - Legends|Gungans]] and eliminate them as a threat. During his venture, though, Maul learns that Naboo's previous monarch, [[King - Legends|King]] [[Ars Veruna - Legends|Ars Veruna]], had been killed by a [[Muun - Legends|Muun]] named [[Darth Plagueis - Legends|Hego Damask]] prior to the Federation's occupation of Naboo. The significance of this to Maul strikes him when he learns that Damask is actually working with Naboo's representative [[Senator - Legends|Senator]] to the [[Galactic Republic - Legends|Galactic Republic]], Palpatine, who is Darth Sidious's alter ego, in orchestrating the Trade Federation's blockade of Naboo.
 
 From this, Maul hypothesizes that Damask may very well be a Sith Lord controlling Palpatine, and that Palpatine himself is disobeying the [[Rule of Two - Legends|Rule of Two]] by making Maul into a Sith Lord, even though Maul figures that he isn't really much of a Sith Lord so much as he is a weapon. However, Maul still carries on with his duties even as the [[Battle of Naboo - Legends|Battle of Naboo]] commences. The story ends just as Obi-Wan Kenobi defeats Maul by bisecting him across the waist, but Maul survives this through his sheer will, power, and hatred, fueled by the dark side of the Force, against the Jedi, especially Kenobi.
+
+## Contradictions
+
+- At one point, Maul identifies [[OOM-9 - Legends|OOM-9]] as a predecessor to the [[B1-series battle droid - Legends|B1-series battle droid]] line. However, most sources establish that the [[OOM-series battle droid - Legends|OOM-series battle droid]] line is, in fact, a variant of the overall B1-series[^NEGD-3][^COD-4][^Episode-I-Visual-5][^Expanded-6] and, accordingly, identify OOM-9 as a B1.[^NEGD-3][^GB-7]
 
 ## Media
 
@@ -107,6 +111,11 @@ Miscellanea
 
 [^Club-Jade-2-1]: [Out this week: Phantom Menace reissue, Millennium Falcon Owner's Workshop Manual](http://clubjade.net/?p=36370) by [[Tracy Duncan|Dunc]] on [Club Jade](https://cludjade.net) ([[December 1]], [[2012]]) ([backup link](https://web.archive.org/web/20150906000608/http://clubjade.net/?p=36370))
 [^ERC-2]: *[[The Essential Reader's Companion]]*
+[^NEGD-3]: *[[The New Essential Guide to Droids]]*
+[^COD-4]: *[[Cloak of Deception]]*
+[^Episode-I-Visual-5]: *[[Star Wars - Episode I - The Visual Dictionary|Star Wars: Episode I: The Visual Dictionary]]*
+[^Expanded-6]: *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*
+[^GB-7]: *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*
 
 ## External links
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Trade Federation Superfreighters"
+aliases:
+  - "Category:Trade Federation Superfreighters"
+source: "https://starwars.fandom.com/wiki/Category:Trade_Federation_Superfreighters"
+revision: 5558015
+archived: 2026-12-22
+categories:
+  - "[[Category - Freighters]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trade Federation Superfreighters
+This category is for [[Trade Federation Superfreighter|Trade Federation Superfreighters]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

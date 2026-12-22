@@ -4,8 +4,8 @@ aliases:
   - "Star Wars Adventures 1: Hunt the Sun Runner"
   - "Star Wars Adventures Game Book 1: Hunt the Sun Runner"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures_1:_Hunt_the_Sun_Runner"
-revision: 15556920
-archived: 2026-12-03
+revision: 15896722
+archived: 2026-12-21
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Legends media]]"
@@ -105,7 +105,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[221 sublight engine]] (Mentioned only) - [[Blaster pistol - Legends\|Blaster pistol]] - [[Blaster rifle - Legends\|Blaster rifle]] - [[Comm unit - Legends\|Comm]] - [[Concussion missile - Legends\|Concussion missile]] - [[Datascreen - Legends\|Datascreen]] - [[Distress beacon]] - Dueling sabre - [[Electro photo receptor]] - [[Electrotelescope - Legends\|Electrotelescope]] - [[Force field - Legends\|Force field]] - [[Full-spectrum transceiver - Legends\|Full-spectrum transceiver]] - [[Environment suit - Legends\|G-suit]] - [[Glowrod - Legends\|Glow rod]]   - [[Luma (device)\|Luma]] - [[Hologram - Legends\|Hologram]] - [[Hyperdrive - Legends\|Hyperdrive]] - [[Hypermatter reactor - Legends\|Hypermatter annihilator]] - [[Laser cannon - Legends\|Laser cannon]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Anakin Skywalker's first lightsaber - Legends\|Anakin Skywalker's first lightsaber]]   - [[Bultar Swan's lightsaber - Legends\|Bultar Swan's lightsaber]] - [[Navigation computer - Legends\|Navicomputer]] - [[Magnet crane]] - Magnetic mine - [[Meteorite - Legends\|Micrometeorite]] - [[Proton grenade - Legends\|Proton grenade]] - [[Proton torpedo - Legends\|Proton torpedo]] - Radiator fin - [[Repulsorlift - Legends\|Repulsorlift engine]] - Salvage-claim buoy - [[Sensor array - Legends\|Sensor array]] - [[Sensor jammer - Legends\|Sensor jammer]] - [[Sublight engine - Legends\|Sublight engine]] - [[Tractor beam projector - Legends\|Tractor-beam projector]]   - [[Tractor beam - Legends\|Tractor beam]] - [[Vocabulator - Legends\|Vocabulator]] |
+| - [[221 sublight engine]] (Mentioned only) - [[Blaster pistol - Legends\|Blaster pistol]] - [[Blaster rifle - Legends\|Blaster rifle]] - [[Comm unit - Legends\|Comm]] - [[Concussion missile - Legends\|Concussion missile]] - [[Datascreen - Legends\|Datascreen]] - [[Distress beacon]] - Dueling sabre - [[Electro photo receptor]] - [[Electrotelescope - Legends\|Electrotelescope]] - [[Force field - Legends\|Force field]] - [[Full-spectrum transceiver - Legends\|Full-spectrum transceiver]] - [[Environment suit - Legends\|G-suit]] - [[Glowrod - Legends\|Glow rod]]   - [[Luma (device)\|Luma]] - [[Hologram - Legends\|Hologram]] - [[Hyperdrive - Legends\|Hyperdrive]] - [[Hypermatter reactor - Legends\|Hypermatter annihilator]] - [[Laser cannon - Legends\|Laser cannon]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Anakin Skywalker's first lightsaber - Legends\|Anakin Skywalker's first lightsaber]]   - [[Bultar Swan's lightsaber - Legends\|Bultar Swan's lightsaber]] - [[Navigation computer - Legends\|Navicomputer]] - [[Magnet crane]] - Magnetic mine - [[Meteorite - Legends\|Micrometeorite]] - [[Proton grenade - Legends\|Proton grenade]] - [[Proton torpedo - Legends\|Proton torpedo]] - Radiator fin - [[Repulsorlift - Legends\|Repulsorlift engine]] - Salvage buoy (First appearance) - [[Sensor array - Legends\|Sensor array]] - [[Sensor jammer - Legends\|Sensor jammer]] - [[Sublight engine - Legends\|Sublight engine]] - [[Tractor beam projector - Legends\|Tractor-beam projector]]   - [[Tractor beam - Legends\|Tractor beam]] - [[Vocabulator - Legends\|Vocabulator]] |
 | --- |
 
 Miscellanea

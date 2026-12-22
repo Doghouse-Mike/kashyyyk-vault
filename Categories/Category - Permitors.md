@@ -1,11 +1,20 @@
 ---
 title: "Category:Permitors"
+aliases:
+  - "Category:Permitors"
+source: "https://starwars.fandom.com/wiki/Category:Permitors"
+revision: 12281726
+archived: 2026-12-22
+categories:
+  - "[[Category - Bureaucrats]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category for people working as [[Permitor|permitors]]
 
-# Permitors
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0zinciler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

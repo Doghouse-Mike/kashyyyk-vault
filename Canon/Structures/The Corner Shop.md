@@ -1,8 +1,8 @@
 ---
 title: "The Corner Shop"
 source: "https://starwars.fandom.com/wiki/The_Corner_Shop"
-revision: 15425554
-archived: 2026-12-03
+revision: 15886675
+archived: 2026-12-21
 categories:
   - "[[Category - Businesses]]"
   - "[[Category - Canon articles]]"
@@ -32,7 +32,7 @@ Between [[62 BBY]] and [[33 BBY]][^The-Good-Life-Date-2], the storefront exterio
 
 The two Duro boys later returned, with a [[Currency|coin]] they had been given from the [[Bounty hunter|bounty hunter]] [[Lazlo]]. As the boys browsed the goods, they noticed the same kingpin welcome a [[Human]] customer into the back, before they noticed the [[Crunchies]] the store had for sale. The boys poured a giant bowl for themselves before they attempted to check out. The Aqualish shopkeeper questioned where they had received the money, and accused the Duro boys of stealing. The shopkeeper inspected the coin, before he checked the Duro boys' groceries out, and they left with their Crunchies.[^The-Good-Life-1]
 
-Lazlo and the Duro boys watched from across the street the next day, and Lazlo revealed that he did not like the owner of the shop as the underground [[Casino]] the owner ran messed with Lazlo's business. Lazlo offered to pay the Duro boys five coins, before Colby negotiated for ten coins, which Lazlo agreed to.
+Lazlo and the Duro boys watched from across the street the next day, and Lazlo revealed that he did not like the owner of the shop as the underground [[Casino]] the owner ran messed with Lazlo's business. Lazlo offered to pay the Duro boys five coins, before Colby negotiated for ten coins, which Lazlo agreed to.[^The-Good-Life-1]
 
 The kingpin welcomed back the human customer, who had returned to the casino, and wished him better luck this time as he entered. The kingpin then heard noises coming from the alleyway, which were the result of Colby and Niro. When he went out to tell them off, he say the Duro boys laugh, and he whistled for his security [[Droid|Droids]] to escort the boys out. However at that moment, [[Cad Bane's gang|Lazlo's gang]] had snuck in the front, and raided the store and casino. Lazlo, his gang, and Colby ran away, when the kingpin called out for Lazlo to stop, so Lazlo shot him with his [[Blaster|blaster]], killing him. However Niro was caught by the local [[Law enforcement agency|police]] [[Unidentified police force|force]].[^The-Good-Life-1]
 

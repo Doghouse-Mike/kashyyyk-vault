@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of Zonama Sekot"
+aliases:
+  - "Category:Battles of Zonama Sekot"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Zonama_Sekot"
+revision: 11481148
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Zonama Sekot
+Battles, missions, conflicts, etc. on or around [[Zonama Sekot - Legends|Zonama Sekot]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

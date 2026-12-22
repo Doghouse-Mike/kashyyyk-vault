@@ -1,11 +1,21 @@
 ---
 title: "Category:Clabburn Tundra locations"
+aliases:
+  - "Category:Clabburn Tundra locations"
+source: "https://starwars.fandom.com/wiki/Category:Clabburn_Tundra_locations"
+revision: 11979448
+archived: 2026-12-21
+categories:
+  - "[[Category - Hoth locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Clabburn Tundra]]
 
-# Clabburn Tundra locations
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:Clabburn_Tundra%E3%81%AE%E3%83%AD%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

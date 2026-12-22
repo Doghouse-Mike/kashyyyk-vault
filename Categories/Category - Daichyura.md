@@ -1,11 +1,17 @@
 ---
 title: "Category:Daichyura"
+aliases:
+  - "Category:Daichyura"
+source: "https://starwars.fandom.com/wiki/Category:Daichyura"
+revision: 7655627
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Daichyura
+Members of the [[Daichyura]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

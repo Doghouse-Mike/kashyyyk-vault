@@ -3,8 +3,8 @@ title: "Brooke Vitale"
 aliases:
   - "Brooke Dworkin"
 source: "https://starwars.fandom.com/wiki/Brooke_Vitale"
-revision: 15883659
-archived: 2026-12-02
+revision: 15889860
+archived: 2026-12-21
 categories:
   - "[[Category - Editors]]"
   - "[[Category - Young Reader authors]]"
@@ -37,11 +37,14 @@ After a transition to freelancing, Vitale has continued to author *Star Wars* yo
 
 ### *Star Wars* beginnings
 
-Brooke Vitale, born Dworkin,[^Linkedin-2] is an [American](https://en.wikipedia.org/wiki/Americans) children's book author and editor.[^Reedsy-1] She is credited with work on many *[[Star Wars]]* titles published by [[Disney–Lucasfilm Press]].[^Storybook-Library-3]
+Brooke Vitale, born Dworkin,[^Linkedin-2] is an [American](https://en.wikipedia.org/wiki/Americans) children's book author and editor.[^Reedsy-1] She is credited with work on many *[[Star Wars]]* titles published by [[Disney–Lucasfilm Press]].[^Storybook-Library-3] In [[July]] [[2010]], Vitale joined [Disney Publishing Worldwide](https://en.wikipedia.org/wiki/Disney_Publishing_Worldwide) as an Editor and was promoted to Senior Editor three years later.[^Linkedin-2] After the acquisition of [[Lucasfilm]] by [[The Walt Disney Company]] in [[2012]],[^Acquisition-4] *Star Wars* books began to be published by Disney Publishing Worldwide under the Disney–Lucasfilm Press banner.[^Disney-Lucasfilm-Press-Announce-5] Beginning in [[2014]], Vitale oversaw the development of a variety of *Star Wars* young readers titles and wrote several of them herself.[^Linkedin-2]
 
-In [[July]] [[2010]], Vitale joined [Disney Publishing Worldwide](https://en.wikipedia.org/wiki/Disney_Publishing_Worldwide) as an Editor and was promoted to Senior Editor three years later.[^Linkedin-2] After the acquisition of [[Lucasfilm]] by [[The Walt Disney Company]] in [[2012]],[^Acquisition-4] *Star Wars* books began to be published by Disney Publishing Worldwide under the Disney–Lucasfilm Press banner.[^Disney-Lucasfilm-Press-Announce-5] Beginning in [[2014]], Vitale oversaw the development of a variety of *Star Wars* young readers titles and wrote several of them herself.[^Linkedin-2]
+![Star Wars Rebels: Storybook Library, which included titles written by Vitale|200](https://static.wikia.nocookie.net/starwars/images/d/d6/STARWARSHREBEKSSTORYBOOKLIBARY.png/revision/latest/scale-to-width-down/800)
 
-### *Star Wars Rebels: Storybook Library*
+> [!quote] Image text
+> Star Wars Rebels: Storybook Library, which included titles written by Vitale
+
+*Star Wars Rebels: Storybook Library*, which included titles written by Vitale
 
 Vitale's first *Star Wars* titles were published as part of the *[[Star Wars Rebels - Storybook Library|Star Wars Rebels: Storybook Library]]* box set[^Storybook-Library-3] on [[December 22]], 2014.[^Hachette-Rebels-Storybook-6] For the collection, she authored [[Art Attack (book)|*Art Attack*]], [[Entanglement (book)|*Entanglement*]], and [[Property of Ezra Bridger (book)|*Property of Ezra Bridger*]]. Each book retells the events of the shorts from the [[Star Wars Rebels Season One|first season]] of the [[Disney XD]] television series *[[Star Wars Rebels]]*. Additionally, Vitale authored *[[Who Are the Rebels_|Who Are the Rebels?]]*, which provides general information about each of the main characters from the series.[^Storybook-Library-3]
 
@@ -49,7 +52,7 @@ Vitale's first *Star Wars* titles were published as part of the *[[Star Wars Reb
 
 ### Other storybooks
 
-![Several of the Star Wars titles written by Vitale|250](https://static.wikia.nocookie.net/starwars/images/9/97/Brooke_Vitale_published_books.jpg/revision/latest/scale-to-width-down/800)
+![Several of the Star Wars titles written by Vitale|300](https://static.wikia.nocookie.net/starwars/images/9/97/Brooke_Vitale_published_books.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Several of the Star Wars titles written by Vitale
@@ -66,11 +69,25 @@ As an editor, Vitale contributed to *[[3 Out-of-This-World Tales!]]*, a collecti
 
 In [[January]] [[2018]], after the birth of her sons, Vitale left her position at Disney Publishing and transitioned to freelance editing and writing.[^Webinar-22] Though she no longer holds a position at Disney, Vitale has still authored several titles for Disney–Lucasfilm Press as a freelancer.[^Mandalorian-Publishing-Program-23]
 
+![Vitale's canceled work, Revenge of the Sith|250](https://static.wikia.nocookie.net/starwars/images/e/e7/Star_Wars_Epic_Adventures_Revenge_of_the_Sith_cover.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Vitale's canceled work, Revenge of the Sith
+
+Vitale's canceled work, *Revenge of the Sith*
+
 In [[2019]], Vitale wrote [[Star Wars Epic Adventures - Revenge of the Sith|*Revenge of the Sith*]], a 96-page hardcover illustrated storybook adaptation of the [[Star Wars - Episode III Revenge of the Sith|eponymous film]]. The story was written from the perspective[^Bende-ROTS-24] of the [[Protocol droid|protocol droid]][^IV-25] [[C-3PO]] and was scheduled to be published in a joint venture between Disney–Lucasfilm Press and [[Sandvik Publishing]] as part of the latter's *[[Star Wars Epic Adventures]]* monthly subscription series. While the book was completed and several copies were printed,[^Bende-ROTS-24] it never reached publication as the *Epic Adventures* series was canceled before the book's scheduled release.[^ROTS-Canceled-Explain-26]
 
 Two short stories by Vitale[^5-Min-2020-27] were scheduled to be published in the United States by Disney–Lucasfilm Press in [[Star Wars 5-Minute Stories|*5-Minute Star Wars Stories*]], a refresh of the 2015 title of the same time, though the book never saw release.[^Edelweiss-28] The short stories eventually saw publication internationally, starting with an Italian publication on [[January 20]], [[2021]].[^Italy-29] Vitale's short stories, "[[An Unlikely Ally]]" and "[[A Spark of Hope]]" adapt sequences from[^5-Min-2020-27] the 2015 film[^TFA-Date-30] [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]] and the 2017 film[^TLJ-Date-31] [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]] respectively.[^5-Min-2020-27]
 
 ### *The Mandalorian*
+
+![Vitale's storybook Star Wars: The Mandalorian: Volume 1|250](https://static.wikia.nocookie.net/starwars/images/0/05/The_Mandalorian_Volume_1_Die-Cut_Classic_final_cover.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Vitale's storybook Star Wars: The Mandalorian: Volume 1
+
+Vitale's storybook *Star Wars: The Mandalorian: Volume 1*
 
 On [[June 30]], [[2020]], Vitale was announced as a contributor to [[The Mandalorian publishing program|*The Mandalorian* publishing program]], a multi-publisher initiative releasing books related to the [[Disney+]] series *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*.[^Mandalorian-Publishing-Program-23] Her first two books as part of the program, *[[The Mandalorian - Allies & Enemies|The Mandalorian: Allies & Enemies]]*[^Hachette-Allies-32] and *[[The Mandalorian - A Clan of Two|The Mandalorian: A Clan of Two]]*[^Hachette-Clan-33] adapted storylines from [[The Mandalorian Season One|*The Mandalorian* Season One]] and were published on [[December 1]], 2020.[^Hachette-Allies-32][^Hachette-Clan-33] On [[May 4]], 2021,[^Amazon-Die-Cut-34] the storybook *[[Star Wars - The Mandalorian - Volume 1|Star Wars: The Mandalorian: Volume 1]]*, Vitale's full adaptation of the series' first season, was published as part of the *[[Disney Die-Cut Classics]]* series from publisher [[Studio Fun International]].[^Die-Cut-35]
 

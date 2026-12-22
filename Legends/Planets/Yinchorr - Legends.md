@@ -4,8 +4,8 @@ aliases:
   - "Yinchorr/Legends"
   - "Yinchor"
 source: "https://starwars.fandom.com/wiki/Yinchorr/Legends"
-revision: 15809438
-archived: 2026-12-02
+revision: 15893958
+archived: 2026-12-21
 categories:
   - "[[Category - Darth Krayt's Galactic Empire planets]]"
   - "[[Category - Desert planets]]"
@@ -176,10 +176,11 @@ In [[Star Wars (1977) 86|*Star Wars* 86]], the planet was originally spelled "Yi
 - *[[Ultimate Alien Anthology]]*
 - *[[Ultimate Adversaries]]*
 - *[[The New Essential Chronology]]*
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[A Long Time Ago|A Long Time Ago.... 1984]]" — [[Star Wars Insider 107|*Star Wars Insider* 107]]
+   "[[A Long Time Ago (2)|A Long Time Ago.... 1984]]" — [[Star Wars Insider 107|*Star Wars Insider* 107]]
 - [[Star Wars - The Official Starships & Vehicles Collection 22|*Star Wars: The Official Starships & Vehicles Collection* 22]]
 - *[[The Essential Atlas]]*
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
@@ -218,4 +219,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Yinchorr)
 
 - Related categories:
-- Yinchorr locations
+- [[Category - Yinchorr locations|Yinchorr locations]]

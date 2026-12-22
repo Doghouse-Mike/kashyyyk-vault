@@ -1,11 +1,18 @@
 ---
 title: "Category:Plants of Hoth"
+aliases:
+  - "Category:Plants of Hoth"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Hoth"
+revision: 14977717
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Outer Rim Territories]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Hoth
+This category is for [[Plant|plants]] of [[Hoth]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

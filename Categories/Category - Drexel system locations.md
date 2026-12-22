@@ -1,11 +1,17 @@
 ---
 title: "Category:Drexel system locations"
+aliases:
+  - "Category:Drexel system locations"
+source: "https://starwars.fandom.com/wiki/Category:Drexel_system_locations"
+revision: 15123222
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Lol sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Drexel system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

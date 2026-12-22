@@ -3,8 +3,8 @@ title: "Underworld: A Galaxy of Scum and Villainy"
 aliases:
   - "Underworld: A Galaxy of Scum and Villainy"
 source: "https://starwars.fandom.com/wiki/Underworld:_A_Galaxy_of_Scum_and_Villainy"
-revision: 15875783
-archived: 2026-12-03
+revision: 15893885
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 articles and stories]]"
   - "[[Category - Star Wars Insider 89 articles]]"
@@ -89,7 +89,7 @@ Miscellanea
 
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/RyanKaufman/42) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/42) is defunct)
+   [Insider 89 "Underworld: A Galaxy of Scum & Villainy" Endnotes](https://web.archive.org/web/20061115015432/https://blogs.starwars.com/ryankaufman/42) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/42) is defunct)
 
 ## Notes and references
 

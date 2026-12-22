@@ -3,8 +3,8 @@ title: "Rednax/Legends"
 aliases:
   - "Rednax/Legends"
 source: "https://starwars.fandom.com/wiki/Rednax/Legends"
-revision: 15825012
-archived: 2026-12-02
+revision: 15899216
+archived: 2026-12-21
 categories:
   - "[[Category - Dugs]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -89,6 +89,10 @@ Rednax character model[^IA-8]
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [Mistaken Identities](https://web.archive.org/web/20070308212757/https://blogs.starwars.com/holocron/29/comments) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/29/comments) is defunct)
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Behind the Scenes - Slyther Bushforb](https://web.archive.org/web/20120510054648/https://blogs.starwars.com/jsarek/6) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/6) is defunct)
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Coruscant – Dex's Diner]] (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Complete Saga|*Star Wars: The Complete Saga*]] — "[[Episode II - Coruscant|Episode II: Coruscant]]" Featurette (Video clip only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

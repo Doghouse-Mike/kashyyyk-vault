@@ -1,11 +1,18 @@
 ---
 title: "Category:Family fleets"
+aliases:
+  - "Category:Family fleets"
+source: "https://starwars.fandom.com/wiki/Category:Family_fleets"
+revision: 11614773
+archived: 2026-12-21
+categories:
+  - "[[Category - Chiss military units]]"
+  - "[[Category - Fleets]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Family fleets
+This is a category page for [[Chiss]] [[Family fleet|Family fleets]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

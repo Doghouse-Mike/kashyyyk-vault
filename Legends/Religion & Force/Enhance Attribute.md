@@ -6,8 +6,8 @@ aliases:
   - "Enhance attribute"
   - "Force Strength"
 source: "https://starwars.fandom.com/wiki/Enhance_Attribute"
-revision: 15799752
-archived: 2026-12-02
+revision: 15900248
+archived: 2026-12-21
 categories:
   - "[[Category - Control powers]]"
   - "[[Category - Legends articles]]"
@@ -31,6 +31,7 @@ tags:
 - *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]* (and [[Darth Bane - Path of Destruction (audiobook)|audiobook]])
 - *[[Darth Bane - Dynasty of Evil|Darth Bane: Dynasty of Evil]]* (and [[Darth Bane - Dynasty of Evil (audiobook)|audiobook]])
 - [[Darth Plagueis (novel)|*Darth Plagueis*]] (and [[Darth Plagueis (audiobook)|audiobook]])
+- [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct) (as Enhance Ability)
 - *[[The Clone Wars - Darth Maul - Shadow Conspiracy|The Clone Wars: Darth Maul: Shadow Conspiracy]]*
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
 - [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]

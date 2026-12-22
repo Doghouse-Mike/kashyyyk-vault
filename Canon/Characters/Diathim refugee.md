@@ -1,8 +1,8 @@
 ---
 title: "Diathim refugee"
 source: "https://starwars.fandom.com/wiki/Diathim_refugee"
-revision: 15403440
-archived: 2026-12-02
+revision: 15896392
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Diathim]]"
@@ -56,3 +56,7 @@ As a member of the Diathim [[Species|species]], the refugee was 2.35 [[Meter|met
 
 [^Mystery-of-a-Thousand-Moons-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mystery of a Thousand Moons]]"
 [^TCWE-2]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]* — Based on corresponding data for [[Diathim|Diathims]]
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%98%E1%83%90%E1%83%97%E1%83%98%E1%83%9B%E1%83%98_%E1%83%93%E1%83%94%E1%83%95%E1%83%9C%E1%83%98%E1%83%9A%E1%83%98)

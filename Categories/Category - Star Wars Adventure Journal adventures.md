@@ -1,11 +1,20 @@
 ---
 title: "Category:Star Wars Adventure Journal adventures"
+aliases:
+  - "Category:Star Wars Adventure Journal adventures"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Adventure_Journal_adventures"
+revision: 15552675
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Adventure Journal articles]]"
+  - "[[Category - West End Games adventures]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Star Wars Adventure Journal adventures
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Adventure_Journal-%E1%83%98%E1%83%A1_%E1%83%97%E1%83%90%E1%83%95%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%A1%E1%83%90%E1%83%95%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

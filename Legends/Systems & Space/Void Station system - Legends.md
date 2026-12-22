@@ -3,8 +3,8 @@ title: "Void Station system/Legends"
 aliases:
   - "Void Station system/Legends"
 source: "https://starwars.fandom.com/wiki/Void_Station_system/Legends"
-revision: 15685530
-archived: 2026-12-03
+revision: 15899897
+archived: 2026-12-21
 categories:
   - "[[Category - Bothan Space locations]]"
   - "[[Category - Legends articles]]"
@@ -43,6 +43,10 @@ tags:
 
 The **Void Station system** was a [[Star system - Legends|star system]] located within the [[Mid Rim - Legends|Mid Rim]] that contained the [[Void Station]].
 
+## Behind the scenes
+
+While *[[The Essential Atlas]]* and its [[Star Wars - The Essential Atlas Online Companion|Online Companion]] place [[Void Station]] in Bothan Space, a map of [[Hutt Space - Legends|Hutt Space]] in *The Essential Atlas* depicts Void Station as being further along the [[Kaaga Run - Legends|Kaaga Run]], outside of the edge of Bothan Space.[^TEA-1] The book's author [[Jason Fry]] has stated that its map placement should be considered an error.[^Email-3]
+
 ## Sources
 
 - *[[The Essential Atlas]]*
@@ -52,6 +56,7 @@ The **Void Station system** was a [[Star system - Legends|star system]] located 
 
 [^TEA-1]: *[[The Essential Atlas]]*
 [^Region-2]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the entirety of grid square R-14 in [[The Slice - Legends|the Slice]].
+[^Email-3]: Email from [[Jason Fry]] on [[December 17]], [[2026]] — Used with permission
 
 In other languages
 

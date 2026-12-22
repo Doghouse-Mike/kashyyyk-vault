@@ -4,8 +4,8 @@ aliases:
   - "Cumulus-class snub fighter"
   - "Pirate Snub Fighter"
 source: "https://starwars.fandom.com/wiki/F3-Vara_snubfighter"
-revision: 15872466
-archived: 2026-12-02
+revision: 15897104
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Rendili StarDrive products]]"
@@ -83,6 +83,9 @@ The [[2025]] [[Star Wars Encyclopedia of Starfighters and Other Vehicles (second
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[Grogu Takes Over]]" — [[LEGO Star Wars 123|*LEGO Star Wars* 123]]
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Bounty on Boba]]" — [[LEGO Star Wars 142|*LEGO Star Wars* 142]]
 
 ## Sources
 

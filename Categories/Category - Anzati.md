@@ -1,11 +1,24 @@
 ---
 title: "Category:Anzati"
+aliases:
+  - "Category:Anzati"
+source: "https://starwars.fandom.com/wiki/Category:Anzati"
+revision: 13815414
+archived: 2026-12-21
+categories:
+  - "[[Category - Anzati culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Anzat (species)|Anzati]].
 
-# Anzati
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Anzati)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Anzat)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9C%E1%83%96%E1%83%90%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Valahari sector locations"
+aliases:
+  - "Category:Valahari sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Valahari_sector_locations"
+revision: 14920598
+archived: 2026-12-22
+categories:
+  - "[[Category - D'Astan sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Valahari sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

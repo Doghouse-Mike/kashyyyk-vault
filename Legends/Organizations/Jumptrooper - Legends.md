@@ -12,8 +12,8 @@ aliases:
   - "Sky Troopers"
   - "Sky trooper"
 source: "https://starwars.fandom.com/wiki/Jumptrooper/Legends"
-revision: 15773451
-archived: 2026-12-02
+revision: 15891989
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Empire stormtrooper variants]]"
   - "[[Category - Legends articles]]"
@@ -105,7 +105,6 @@ The jumptrooper is called the [[Raxus Prime - Legends|Raxus Prime]] Trooper in t
 
 ## Appearances
 
-- *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]*
 - *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]*
 - *[[Star Wars - The Force Unleashed II|Star Wars: The Force Unleashed II]]*
 - *[[Star Tours - The Adventures Continue|Star Tours: The Adventures Continue]]*

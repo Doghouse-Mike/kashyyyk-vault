@@ -1,11 +1,18 @@
 ---
 title: "Category:Lothal sectors"
+aliases:
+  - "Category:Lothal sectors"
+source: "https://starwars.fandom.com/wiki/Category:Lothal_sectors"
+revision: 15085629
+archived: 2026-12-22
+categories:
+  - "[[Category - Lothal sector locations]]"
+  - "[[Category - Outer Rim Territories quadrants]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lothal sectors
+This category is for [[Sector|subsectors]] in the [[Lothal sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

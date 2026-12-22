@@ -1,8 +1,8 @@
 ---
 title: "Hackrand Vilovoson"
 source: "https://starwars.fandom.com/wiki/Hackrand_Vilovoson"
-revision: 15636788
-archived: 2026-12-02
+revision: 15894567
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -28,7 +28,7 @@ tags:
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

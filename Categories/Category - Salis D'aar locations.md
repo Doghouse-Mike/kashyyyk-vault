@@ -1,11 +1,17 @@
 ---
 title: "Category:Salis D'aar locations"
+aliases:
+  - "Category:Salis D'aar locations"
+source: "https://starwars.fandom.com/wiki/Category:Salis_D'aar_locations"
+revision: 11790164
+archived: 2026-12-22
+categories:
+  - "[[Category - Bakura locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Salis D'aar locations
+For locations within the city of [[Salis D'aar - Legends|Salis D'aar]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

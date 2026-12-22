@@ -1,15 +1,17 @@
 ---
 title: "Category:Industrial Light & Magic employees"
+aliases:
+  - "Category:Industrial Light & Magic employees"
+source: "https://starwars.fandom.com/wiki/Category:Industrial_Light_&_Magic_employees"
+revision: 15861811
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Industrial Light & Magic employees
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,168)
+## Pages in this category (2,169)
 
 - [[Aaron Morris]]
 - [[Aaron Noordally]]
@@ -1012,4 +1014,4 @@ tags:
 - [[John Levin]]
 - [[John O'Connell]]
 
-*…and 1,168 more — see this note's backlinks.*
+*…and 1,169 more — see this note's backlinks.*

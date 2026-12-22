@@ -1,15 +1,38 @@
 ---
 title: "Category:Droids with masculine programming"
+aliases:
+  - "Category:Droids with masculine programming"
+source: "https://starwars.fandom.com/wiki/Category:Droids_with_masculine_programming"
+revision: 13592424
+archived: 2026-12-21
+categories:
+  - "[[Category - Droids by programming gender]]"
+  - "[[Category - Males]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Droid - Legends|droids]] with [[Gender - Legends|masculine programming]].
 
-# Droids with masculine programming
+Related categories:
+
+- [[Category - Individuals by pronouns|Category:Individuals by pronouns]]
+  - [[Category - Individuals with he - him pronouns|Category:Individuals with he/him pronouns]]
+  - [[Category - Individuals with it - its pronouns|Category:Individuals with it/its pronouns]]
+  - [[Category - Individuals with she - her pronouns|Category:Individuals with she/her pronouns]]
+  - [[Category - Individuals with they - them pronouns|Category:Individuals with they/them pronouns]]
+  - [[Category - Individuals with unspecified pronouns|Category:Individuals with unspecified pronouns]]
+  - [[Category - Individuals with zhe - zher pronouns|Category:Individuals with zhe/zher pronouns]]
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98_%E1%83%9B%E1%83%90%E1%83%9B%E1%83%A0%E1%83%9D%E1%83%91%E1%83%98%E1%83%97%E1%83%98_%E1%83%93%E1%83%90%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%92%E1%83%A0%E1%83%90%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%97)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E7%94%B7%E6%80%A7%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Eril_programlamaya_sahip_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (619)
+## Pages in this category (623)
 
 - [[0-0-0]]
 - [[05-D6]]
@@ -137,6 +160,10 @@ tags:
 - [[C7-E3-GE3]]
 - [[C8-42-GE3]]
 - [[C9-T9-GE3]]
+- [[Category - 2-1B surgical droids|Category:2-1B surgical droids]]
+- [[Category - BX-series droid commandos|Category:BX-series droid commandos]]
+- [[Category - IG-88 assassin droids|Category:IG-88 assassin droids]]
+- [[Category - OOM-series battle droids|Category:OOM-series battle droids]]
 - [[Ceeril's bodyguard droid]]
 - [[Ceezee]]
 - [[CH-33P]]

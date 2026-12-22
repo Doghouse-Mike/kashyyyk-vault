@@ -1,11 +1,17 @@
 ---
 title: "Category:Saurians"
+aliases:
+  - "Category:Saurians"
+source: "https://starwars.fandom.com/wiki/Category:Saurians"
+revision: 7678718
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Saurians
+This category is for [[Saurian (species)|Saurian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

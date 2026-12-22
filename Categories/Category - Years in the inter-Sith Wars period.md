@@ -1,15 +1,20 @@
 ---
 title: "Category:Years in the inter-Sith Wars period"
+aliases:
+  - "Category:Years in the inter-Sith Wars period"
+source: "https://starwars.fandom.com/wiki/Category:Years_in_the_inter-Sith_Wars_period"
+revision: 15463331
+archived: 2026-12-22
+categories:
+  - "[[Category - Years by chronological era - Legends]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Years in the inter-Sith Wars period
+This category is for years in the [[Inter-Sith Wars period|inter-Sith Wars period]] ([[3950 BBY]]–[[2000 BBY - Legends|2000 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (123)
+## Pages in this category (124)
 
 - [[2000 BBY - Legends|2000 BBY/Legends]]
 - [[2032 BBY]]
@@ -45,6 +50,7 @@ tags:
 - [[3400 BBY]]
 - [[3500 BBY]]
 - [[3522 BBY]]
+- [[3621 BBY]]
 - [[3622 BBY]]
 - [[3623 BBY]]
 - [[3624 BBY]]

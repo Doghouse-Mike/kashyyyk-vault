@@ -1,15 +1,29 @@
 ---
 title: "Category:Planetary governments"
+aliases:
+  - "Category:Planetary governments"
+source: "https://starwars.fandom.com/wiki/Category:Planetary_governments"
+revision: 13231271
+archived: 2026-12-22
+categories:
+  - "[[Category - Governments by type]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for planetary governments.
 
-# Planetary governments
+> For interplanetary governments, see [[Category - Interplanetary governments|Category:Interplanetary governments]].
+>
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Gobiernos_planetarios)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%97%E1%83%90%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (200)
+## Pages in this category (201)
 
 - [[Ab Dalisian government]]
 - [[Administration (Executive Secretariat)]]
@@ -35,6 +49,7 @@ tags:
 - [[Cadinth Oligarchy]]
 - [[Calian Confederacy]]
 - [[Cartann]]
+- [[Category - Issori-Odenji government|Category:Issori-Odenji government]]
 - [[Cato Neimoidian government]]
 - [[Chandrila planetary government]]
 - [[Chevin Conglomerate]]

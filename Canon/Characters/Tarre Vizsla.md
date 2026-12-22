@@ -4,8 +4,8 @@ aliases:
   - "Tar Vizsla"
   - "Tau Rizsla"
 source: "https://starwars.fandom.com/wiki/Tarre_Vizsla"
-revision: 15808818
-archived: 2026-12-03
+revision: 15894327
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clan Vizsla]]"
@@ -42,7 +42,7 @@ tags:
 > ―[[Kanan Jarrus]] and [[Fenn Rau]], on the Darksaber
 >
 
-**Tarre Vizsla** ( [pronounced](https://static.wikia.nocookie.net/starwars/images/b/b5/TarreVizsla-ArtHistory.flac/revision/latest?cb=20250320182116) /[tär 'vɪzlə](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/), was a [[Force-sensitive]] [[Human|human]] [[Gender|male]] [[Mandalorian]] who was the first of his people to be inducted into the [[Jedi Order]] as a [[Jedi Initiate|child]] around [[1,050 BBY|1050 BBY]]. Vizsla became a [[Jedi Knight]] and created the [[Darksaber]], a unique [[Color|black]]-bladed [[Lightsaber|lightsaber]] which would become the symbol of leadership within [[House Vizsla]] and became the [[Mandalore (title)|ruler]] of [[Mandalore]]. He was also the ancestor of [[Pre Vizsla]], [[Paz Vizsla]], and his son [[Ragnar Vizsla]].
+**Tarre Vizsla** (![20?cb=20250116042720](https://static.wikia.nocookie.net/starwars/images/e/ee/Quote-audio.png/revision/latest/scale-to-width-down/800) [Link](https://static.wikia.nocookie.net/starwars/images/b/b5/TarreVizsla-ArtHistory.flac/revision/latest?cb=20250320182116)▶️), was a [[Force-sensitive]] [[Human|human]] [[Gender|male]] [[Mandalorian]] who was the first of his people to be inducted into the [[Jedi Order]] as a [[Jedi Initiate|child]] around [[1,050 BBY|1050 BBY]]. Vizsla became a [[Jedi Knight]] and created the [[Darksaber]], a unique [[Color|black]]-bladed [[Lightsaber|lightsaber]] which would become the symbol of leadership within [[House Vizsla]] and became the [[Mandalore (title)|ruler]] of [[Mandalore]]. He was also the ancestor of [[Pre Vizsla]], [[Paz Vizsla]], and his son [[Ragnar Vizsla]].
 
 ## Biography
 

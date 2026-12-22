@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Toshara"
+aliases:
+  - "Category:Creatures of Toshara"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Toshara"
+revision: 13626279
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Outer Rim Territories]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Toshara
+This category is for creatures of [[Toshara]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

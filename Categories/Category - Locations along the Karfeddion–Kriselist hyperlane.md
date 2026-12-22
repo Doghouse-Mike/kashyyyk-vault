@@ -1,11 +1,16 @@
 ---
 title: "Category:Locations along the Karfeddion–Kriselist hyperlane"
+aliases:
+  - "Category:Locations along the Karfeddion–Kriselist hyperlane"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Karfeddion–Kriselist_hyperlane"
+revision: 15190905
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Karfeddion–Kriselist hyperlane
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

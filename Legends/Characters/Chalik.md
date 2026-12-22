@@ -1,8 +1,8 @@
 ---
 title: "Chalik"
 source: "https://starwars.fandom.com/wiki/Chalik"
-revision: 15690269
-archived: 2026-12-02
+revision: 15890875
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic military officers]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -34,4 +34,4 @@ tags:
 
 ## Notes and references
 
-[^Storm-Chasing-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Imperial Mission: "Storm Chasing" on Ilum
+[^Storm-Chasing-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Bonus Mission: "Final Stage - Storm Chasing" on Ilum

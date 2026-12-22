@@ -1,15 +1,26 @@
 ---
 title: "Category:Members of the 501st Legion (Galactic Republic)"
+aliases:
+  - "Category:Members of the 501st Legion (Galactic Republic)"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_the_501st_Legion_(Galactic_Republic)"
+revision: 13201154
+archived: 2026-12-22
+categories:
+  - "[[Category - Grand Army of the Republic personnel]]"
+  - "[[Category - Members of the 501st Legion]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[501st Legion]] under the [[Galactic Republic]].
 
-# Members of the 501st Legion (Galactic Republic)
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:501-%E1%83%94_%E1%83%9A%E1%83%94%E1%83%92%E1%83%98%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%94%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98_(%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90%29)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:501._Lejyon_%C3%BCyeleri_(Galaktik_Cumhuriyet%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (79)
+## Pages in this category (81)
 
 - [[Attie]]
 - [[Ayar]]
@@ -18,6 +29,8 @@ tags:
 - [[Bow (clone stormtrooper)]]
 - [[Broadside]]
 - [[Cameron]]
+- [[Category - Members of Torrent Company|Category:Members of Torrent Company]]
+- [[Category - Officers of the 501st Legion (Galactic Republic)|Category:Officers of the 501st Legion (Galactic Republic)]]
 - [[Charger]]
 - [[Charger - Legends|Charger/Legends]]
 - [[Checkers]]

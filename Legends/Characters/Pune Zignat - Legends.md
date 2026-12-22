@@ -3,8 +3,8 @@ title: "Pune Zignat/Legends"
 aliases:
   - "Pune Zignat/Legends"
 source: "https://starwars.fandom.com/wiki/Pune_Zignat/Legends"
-revision: 15788284
-archived: 2026-12-02
+revision: 15904609
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Clerical workers and assistants]]"
@@ -34,7 +34,7 @@ tags:
 
 **Pune Zignat** was a [[Gender - Legends|male]] [[Aqualish - Legends|Aqualish]] and a chief weapons [[Technician - Legends|technician]] who helped [[Lok Durd - Legends|Lok Durd]][^Defenders-of-Peace-2] as [[Aide - Legends|aide]][^SWArchive-The-Clone-Wars-Episode-Guide-Defenders-of-Peace-3] to test his new [[Defoliator - Legends|defoliator]] missiles on [[Maridun - Legends|Maridun]]. During the [[Defense of Maridun - Legends|Defense of Maridun]], he relayed the firing orders to the [[B1-series battle droid - Legends|B1-series battle droids]] operating the Defoliator. He managed to survive the battle but was captured along with Durd.[^Defenders-of-Peace-2]
 
-## Traits
+## Equipment
 
 Pune Zignat also wore a pair of electronic [[Goggles - Legends|goggles]],[^DOP-1] similar to [[Saak'ak - Legends|*Saak'ak*]] [[Communications officer - Legends|communications officer]] [[Tey How - Legends|Tey How's]] goggles.[^Star-Wars-Episode-I-The-Phantom-Menace-4]
 

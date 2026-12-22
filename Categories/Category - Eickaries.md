@@ -1,11 +1,17 @@
 ---
 title: "Category:Eickaries"
+aliases:
+  - "Category:Eickaries"
+source: "https://starwars.fandom.com/wiki/Category:Eickaries"
+revision: 949907
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Eickaries
+Members of the [[Eickarie]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "March"
 source: "https://starwars.fandom.com/wiki/March"
-revision: 15672524
-archived: 2026-12-02
+revision: 15901727
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,13 +13,14 @@ tags:
 
 ## Births & deaths
 
-- **[[March 1|Mar 1]]** – [[Steven Barnes]] is born in 1952.
+- **[[March 1|Mar 1]]** – [[Steven Barnes]] is born in 1952.[^Steven-Barnes-1]
 - **Mar 1** – [[Ron Howard]] is born in 1954.
 - **Mar 1** – [[Lupita Nyong'o]] is born in 1983.
 - **Mar 1** – [[Archie Goodwin]] dies in 1998.
 - **[[March 2|Mar 2]]** – [[Mark Evanier]] is born in 1952.
 - **Mar 2** – [[Jon Bon Jovi]] is born in 1962.
 - **Mar 2** – [[Daniel Craig]] is born in 1968.
+- **Mar 2** – [[Bryce Dallas Howard]] is born in 1981.[^Bryce-Dallas-Howard-2]
 - **Mar 2** – [[Anthony Lang]] dies in 1992.
 - **[[March 3|Mar 3]]** – [[Maisie Richardson-Sellers]] is born in 1992.
 - **[[March 4|Mar 4]]** – [[Pip Andersen]] is born in 1991.
@@ -210,7 +211,10 @@ tags:
 - **Mar 22** – Shooting begins for *Star Wars Episode IV: A New Hope* in 1976.
 - **Mar 26** – While filming *Star Wars Episode IV: A New Hope*, the first winter rainstorm in 50 years occurred in Tunisia in 1976.
 
-\
+## Notes and references
+
+[^Steven-Barnes-1]: [Steven E. Barnes](https://www.thehistorymakers.org/biography/steven-e-barnes) on *[The HistoryMakers](https://thehistorymakers.org/)* ([backup link](https://web.archive.org/web/20261218090314/https://www.thehistorymakers.org/biography/steven-e-barnes))
+[^Bryce-Dallas-Howard-2]: [Bryce Dallas Howard](https://www.biography.com/actors/bryce-dallas-howard) on [*Biography*](https://en.wikipedia.org/wiki/Biography_(TV_program%29#Biography.com) ([backup link](https://web.archive.org/web/20261210203126/https://www.biography.com/actors/bryce-dallas-howard))
 
 In other languages
 

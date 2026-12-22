@@ -1,11 +1,19 @@
 ---
 title: "Category:Beta-class ETR-3 escort transports"
+aliases:
+  - "Category:Beta-class ETR-3 escort transports"
+source: "https://starwars.fandom.com/wiki/Category:Beta-class_ETR-3_escort_transports"
+revision: 14090097
+archived: 2026-12-21
+categories:
+  - "[[Category - Telgorn Corporation products]]"
+  - "[[Category - Troop transport starships]]"
+kind: "Starships"
+ship_class: "Freighters & transports"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Beta-class ETR-3 escort transports
+This category is for [[Beta-class ETR-3 escort transport|*Beta*-class ETR-3 escort transports]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

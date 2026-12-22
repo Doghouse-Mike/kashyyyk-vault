@@ -1,11 +1,19 @@
 ---
 title: "Category:Aramadia-class thrustships"
+aliases:
+  - "Category:Aramadia-class thrustships"
+source: "https://starwars.fandom.com/wiki/Category:Aramadia-class_thrustships"
+revision: 14095016
+archived: 2026-12-21
+categories:
+  - "[[Category - Cruisers]]"
+  - "[[Category - Nazfar Metalworks Guild products]]"
+  - "[[Category - Yevethan starships]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Aramadia-class thrustships
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

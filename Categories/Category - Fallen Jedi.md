@@ -1,15 +1,31 @@
 ---
 title: "Category:Fallen Jedi"
+aliases:
+  - "Category:Fallen Jedi"
+source: "https://starwars.fandom.com/wiki/Category:Fallen_Jedi"
+revision: 14027535
+archived: 2026-12-21
+categories:
+  - "[[Category - Jedi individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jedi]] who fell to the [[Dark side of the Force|Dark Side]].
 
-# Fallen Jedi
+In other languages
+
+- [dansk](https://starwars.fandom.com/da/wiki/Kategori:Faldet_Jedi)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Gefallene_Jedi)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Jedi_ca%C3%ADdos)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Jedi_d%C3%A9chu)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Jedi_caduti)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%AA%E1%83%94%E1%83%9B%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:D%C3%BC%C5%9Fm%C3%BC%C5%9F_Jedi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (135)
+## Pages in this category (138)
 
 - [[Acaadi]]
 - [[Ako Domi]]
@@ -30,6 +46,9 @@ tags:
 - [[Bruck Chun]]
 - [[Bruhn]]
 - [[Byrch Dyshkava]]
+- [[Category - Exiles|Category:Exiles]]
+- [[Category - Inquisitors|Category:Inquisitors]]
+- [[Category - Redeemed Jedi|Category:Redeemed Jedi]]
 - [[Cheiko Bes]]
 - [[Crado]]
 - [[Crymsin Ost]]

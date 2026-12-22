@@ -1,16 +1,41 @@
 ---
 title: "Category:Naboo culture"
+aliases:
+  - "Category:Naboo culture"
+source: "https://starwars.fandom.com/wiki/Category:Naboo_culture"
+revision: 12286242
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by people]]"
+  - "[[Category - Culture of Naboo]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Culture of the [[Naboo (people)|Naboo]] people.
 
-# Naboo culture
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Cultura_de_Naboo)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%91%E1%83%A3%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90)
+- [日本語](https://starwars.fandom.com/ja/wiki/Category:%E3%83%8A%E3%83%96%E3%83%BC%E3%81%AE%E6%96%87%E5%8C%96)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Naboolu_k%C3%BClt%C3%BCr%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (56)
 
+- [[Category - Apparel of the Naboo|Category:Apparel of the Naboo]]
+- [[Category - Naboo|Category:Naboo]]
+- [[Category - Naboo deities|Category:Naboo deities]]
+- [[Category - Naboo families|Category:Naboo families]]
+- [[Category - Naboo food|Category:Naboo food]]
+- [[Category - Naboo holidays|Category:Naboo holidays]]
+- [[Category - Naboo organizations|Category:Naboo organizations]]
+- [[Category - Naboo starships|Category:Naboo starships]]
+- [[Category - Naboo symbols|Category:Naboo symbols]]
+- [[Category - Naboo textiles|Category:Naboo textiles]]
+- [[Category - Naboo titles|Category:Naboo titles]]
+- [[Category - Naboo vehicle classes|Category:Naboo vehicle classes]]
 - [[Chommell sector summit]]
 - [[City-state - Legends|City-state/Legends]]
 - [[Classical Naboo style - Legends|Classical Naboo style/Legends]]

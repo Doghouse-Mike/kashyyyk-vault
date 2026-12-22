@@ -10,8 +10,8 @@ aliases:
   - "Star Wars: Episode I Racing"
   - "Star Wars: Episode I: Racer"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_Racer"
-revision: 15815655
-archived: 2026-12-03
+revision: 15894247
+archived: 2026-12-21
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - 2000 releases]]"
@@ -36,7 +36,7 @@ tags:
 > | Genre | [Racing](https://en.wikipedia.org/wiki/racing_game) |
 > | Modes | • Single player<br>• Multiplayer |
 > | Rating(s) | [ESRB](https://en.wikipedia.org/wiki/Entertainment_Software_Rating_Board): Everyone (E) |
-> | Platform(s) | • Nintendo 64<br>• [Dreamcast](https://en.wikipedia.org/wiki/Dreamcast)<br>• [Game Boy Color](https://en.wikipedia.org/wiki/Game_Boy_Color)<br>• [PC](https://en.wikipedia.org/wiki/Personal_computer)<br>• [Wikipedia:Mac (computer)Mac](https://en.wikipedia.org/wiki/Mac_(computer%29Mac)<br>• [Nintendo Switch](https://en.wikipedia.org/wiki/Nintendo_Switch)<br>• [PlayStation 4](https://en.wikipedia.org/wiki/PlayStation_4)<br>• [Xbox One](https://en.wikipedia.org/wiki/Xbox_One) |
+> | Platform(s) | • [Nintendo 64](https://en.wikipedia.org/wiki/Nintendo_64)<br>• [Dreamcast](https://en.wikipedia.org/wiki/Dreamcast)<br>• [Game Boy Color](https://en.wikipedia.org/wiki/Game_Boy_Color)<br>• [PC](https://en.wikipedia.org/wiki/Personal_computer)<br>• [Wikipedia:Mac (computer)Mac](https://en.wikipedia.org/wiki/Mac_(computer%29Mac)<br>• [Nintendo Switch](https://en.wikipedia.org/wiki/Nintendo_Switch)<br>• [PlayStation 4](https://en.wikipedia.org/wiki/PlayStation_4)<br>• [Xbox One](https://en.wikipedia.org/wiki/Xbox_One) |
 > | **Chronological information** | |
 > | Next | [[Star Wars - Racer Revenge\|*Racer Revenge*]] |
 

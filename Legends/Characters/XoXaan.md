@@ -3,8 +3,8 @@ title: "XoXaan"
 aliases:
   - "Xoxaan"
 source: "https://starwars.fandom.com/wiki/XoXaan"
-revision: 15809392
-archived: 2026-12-03
+revision: 15893572
+archived: 2026-12-21
 categories:
   - "[[Category - Exiles]]"
   - "[[Category - Force ghosts]]"
@@ -253,7 +253,7 @@ In the [[2011]] [[BioWare]] [[Star Wars video games|video game]], *[[Star Wars -
 [^GAOTS-7]: [[Tales of the Jedi – The Golden Age of the Sith 3|*Tales of the Jedi – The Golden Age of the Sith* 3]]
 [^BMF-8]: [[Star Wars - Build the Millennium Falcon 82|*Star Wars: Build the Millennium Falcon* 82]] [[Guide to the Galaxy|Guide to the Galaxy: Moraband — Sith World]]
 [^CSWE-9]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 343 ("XoXaan")
-[^MOREDATES-10]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html)) — [[Lost Tribe of the Sith — Spiral 1|*Lost Tribe of the Sith—Spiral* 1]] is set "one [[Standard year - Legends|year]] or less" after "[[Lost Tribe of the Sith - Pandemonium|Lost Tribe of the Sith: Pandemonium]]". Since *Pandemonium* is set in [[2975 BBY]], according to *[[The Essential Reader's Companion]]*, the events of *Spiral* 1—and by extension the events of the immediately following issue, [[Lost Tribe of the Sith — Spiral 2|*Lost Tribe of the Sith—Spiral* 2]]—must be set between 2975 and [[2974 BBY]].
+[^MOREDATES-10]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html)) — [[Lost Tribe of the Sith — Spiral 1|*Lost Tribe of the Sith—Spiral* 1]] is set "one [[Standard year - Legends|year]] or less" after "[[Lost Tribe of the Sith - Pandemonium|Lost Tribe of the Sith: Pandemonium]]". Since *Pandemonium* is set in [[2975 BBY]], according to *[[The Essential Reader's Companion]]*, the events of *Spiral* 1—and by extension the events of the immediately following issue, [[Lost Tribe of the Sith — Spiral 2|*Lost Tribe of the Sith—Spiral* 2]]—must be set between 2975 and [[2974 BBY]].
 [^Legacy-17-11]: [[Legacy (2006) 17|*Legacy* (2006) 17]]
 [^leg18-12]: [[Legacy (2006) 18|*Legacy* (2006) 18]]
 [^LegDate-13]: *[[The Essential Atlas]]* dates [[Darth Krayt]]'s [[Battle of Coruscant (Sith–Imperial War)|victory]] over [[Coruscant - Legends|Coruscant]] and the events of [[Legacy (2006) 14|*Legacy* (2006) 14]] to [[130 ABY]] and [[137 ABY]], respectively.

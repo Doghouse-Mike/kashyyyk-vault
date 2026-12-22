@@ -1,8 +1,8 @@
 ---
 title: "Kevin Layne"
 source: "https://starwars.fandom.com/wiki/Kevin_Layne"
-revision: 15359816
-archived: 2026-12-02
+revision: 15892181
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Episode VIII The Last Jedi actors]]"
 kind: "People"
@@ -38,6 +38,6 @@ tags:
 
 ## External links
 
-- Kevin Layne ([@kevinlayne247](https://twitter.com/kevinlayne247)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://archive.is/aREjP)) ‡
+- Kevin Layne ([@kevinlayne247](https://twitter.com/kevinlayne247)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://megalodon.jp/2026-1202-2116-01/https://x.com:443/kevinlayne247))
 - Kevin Layne ([@kevinlayneofficial](https://instagram.com/kevinlayneofficial)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1108-2339-24/https://www.instagram.com:443/kevinlayneofficial))
 - [Kevin Layne](https://www.imdb.com/name/nm6442861) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)

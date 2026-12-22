@@ -42,6 +42,7 @@ tags:
 > **Atmosphere:** Type I (breathable)  
 > **Climate:** Arid  
 > **Terrain:** Mountainous  
+> **Fauna:** [[Unidentified venomous bird]], [[Unidentified slug species]]  
 
 > [!info] People & power
 > **Affiliation:** [[Sith]], [[Confederacy of Independent Systems]], [[Galactic Empire]]  

@@ -3,8 +3,8 @@ title: "Koyi Mateil/Legends"
 aliases:
   - "Koyi Mateil/Legends"
 source: "https://starwars.fandom.com/wiki/Koyi_Mateil/Legends"
-revision: 15846198
-archived: 2026-12-02
+revision: 15895595
+archived: 2026-12-21
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Females]]"
@@ -47,7 +47,7 @@ In [[19 BBY - Legends|19 BBY]],[^TNEC-5] the Twi'lek attended a performance of[^
 
 ## Behind the scenes
 
-Koyi Mateil was first mentioned by "Culture Lover," a behind-the-scenes photograph by [[Keith Hamshere]] displayed in the [[Before the Helmet]] feature in [[StarWars.com]]'s [[Hyperspace - The Official Star Wars Fan Club|Hyperspace: The Official Star Wars Fan Club]], which released on [[January 13]], [[2005]].[^Before-the-Helmet-10] She then appeared in the final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROTS-6] on [[May 19]] of that same year.[^Year-by-Year-11] Mateil was portrayed by an uncredited extra[^ROTS-6] in scenes filmed at [[Shepperton Studios]] as part of additional photography on [[August 23]], [[2004]].[^MakingOf-12] Mateil was incorrectly identified as "[[Koyi Komad]],"[^DaG-9] a different character,[^Komad-13] in the photo costume gallery in the rear of the book *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* by [[Trisha Biggar]],[^DaG-9] which released on [[October 11]], 2005.[^DressingDate-14]
+Koyi Mateil was first pictured in the [[Making Episode III Webdocs]] episode "Pickups & Re-shoots," which was released on [[StarWars.com]] on [[October 6]], [[2004]].[^Pickups-10] She was later identified as "Koyi Mateil" by "Culture Lover," a behind-the-scenes photograph by [[Keith Hamshere]] displayed in the [[Before the Helmet]] feature in StarWars.com's [[Hyperspace - The Official Star Wars Fan Club|Hyperspace: The Official Star Wars Fan Club]], which released on [[January 13]], [[2005]].[^Before-the-Helmet-11] She then appeared in the final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROTS-6] on [[May 19]] of that same year.[^Year-by-Year-12] Mateil was portrayed by an uncredited extra[^ROTS-6] in scenes filmed at [[Shepperton Studios]] as part of additional photography on [[August 23]], 2004.[^MakingOf-13] Mateil was incorrectly identified as "[[Koyi Komad]],"[^DaG-9] a different character,[^Komad-14] in the photo costume gallery in the rear of the book *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* by [[Trisha Biggar]],[^DaG-9] which released on [[October 11]], 2005.[^DressingDate-15]
 
 ## Appearances
 
@@ -55,7 +55,8 @@ Koyi Mateil was first mentioned by "Culture Lover," a behind-the-scenes photogra
 
 ## Sources
 
-- [[Before the Helmet]] - [Culture Lover](http://www.starwars.com/hyperspace/member/bth/2005/01/bth20050113.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (First mentioned)
+- [[Making Episode III Webdocs]] - [Pick-ups & Re-shoots](http://www.starwars.com/hyperspace/member/me3/10.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (Video clip only) (First pictured)
+- [[Before the Helmet]] - [Culture Lover](http://www.starwars.com/hyperspace/member/bth/2005/01/bth20050113.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (First identified as Koyi Mateil)
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 - *[[The Making of Star Wars Revenge of the Sith]]* (Picture only)
 - *[[Star Wars - Revenge of the Sith - Official Episode III Souvenir Movie Guide|Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide]]* (Picture only)
@@ -84,11 +85,12 @@ Koyi Mateil was first mentioned by "Culture Lover," a behind-the-scenes photogra
 [^ROTS-IS-7]: [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]]
 [^SWCTP-8]: *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 [^DaG-9]: *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
-[^Before-the-Helmet-10]: [[Before the Helmet]] - [Culture Lover](http://www.starwars.com/hyperspace/member/bth/2005/01/bth20050113.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
-[^Year-by-Year-11]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
-[^MakingOf-12]: *[[The Making of Star Wars Revenge of the Sith]]*
-[^Komad-13]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 224 ("Komad, Koyi")
-[^DressingDate-14]: [Dressing a Galaxy: Part 1: The Costumes of Star Wars (Hardback)](https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644) on [Waterstones](https://en.wikipedia.org/wiki/Waterstones) ([backup link](https://web.archive.org/web/20260701041521/https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644))
+[^Pickups-10]: [[Making Episode III Webdocs]] - [Pick-ups & Re-shoots](http://www.starwars.com/hyperspace/member/me3/10.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
+[^Before-the-Helmet-11]: [[Before the Helmet]] - [Culture Lover](http://www.starwars.com/hyperspace/member/bth/2005/01/bth20050113.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
+[^Year-by-Year-12]: *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
+[^MakingOf-13]: *[[The Making of Star Wars Revenge of the Sith]]*
+[^Komad-14]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 224 ("Komad, Koyi")
+[^DressingDate-15]: [Dressing a Galaxy: Part 1: The Costumes of Star Wars (Hardback)](https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644) on [Waterstones](https://en.wikipedia.org/wiki/Waterstones) ([backup link](https://web.archive.org/web/20260701041521/https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644))
 
 In other languages
 

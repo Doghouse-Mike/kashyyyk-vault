@@ -1,17 +1,27 @@
 ---
 title: "Category:Aakaash system locations"
+aliases:
+  - "Category:Aakaash system locations"
+source: "https://starwars.fandom.com/wiki/Category:Aakaash_system_locations"
+revision: 14882253
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Oplovis sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Aakaash system locations
+This category is for locations in the [[Aakaash system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (17)
+## Pages in this category (20)
 
 - [[Aakaash]]
+- [[Category - Fire locations|Category:Fire locations]]
+- [[Category - Lake asteroids|Category:Lake asteroids]]
+- [[Category - Wind locations|Category:Wind locations]]
 - [[Dome station]]
 - [[Fire (city)]]
 - [[Gold Scale]]

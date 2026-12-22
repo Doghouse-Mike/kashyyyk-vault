@@ -1,11 +1,18 @@
 ---
 title: "Category:Holoscanners"
+aliases:
+  - "Category:Holoscanners"
+source: "https://starwars.fandom.com/wiki/Category:Holoscanners"
+revision: 13511923
+archived: 2026-12-21
+categories:
+  - "[[Category - Holographic technology]]"
+  - "[[Category - Weapon sensors]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Holoscanners
+This category is for [[Holoscanner|holoscanners]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,25 @@
 ---
 title: "Category:Dugs"
+aliases:
+  - "Category:Dugs"
+source: "https://starwars.fandom.com/wiki/Category:Dugs"
+revision: 11952964
+archived: 2026-12-21
+categories:
+  - "[[Category - Dug culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the **[[Dug]]** [[Species|species]].
 
-# Dugs
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Category:Dugs)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%92%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Dugs)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Dugit)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,8 +5,8 @@ aliases:
   - "Marka Ragnos' funeral"
   - "Marka Ragnos's funeral"
 source: "https://starwars.fandom.com/wiki/Funeral_of_Marka_Ragnos"
-revision: 15807322
-archived: 2026-12-02
+revision: 15888441
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of Korriban]]"
   - "[[Category - Duels]]"
@@ -164,6 +164,7 @@ Marka Ragnos' funeral first appeared in the second [[Star Wars comic books|issue
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[The Dark Side Sourcebook]]* (Indirect mention only)
 - [[The Official Star Wars Fact File 90|*The Official Star Wars Fact File* 90]] NAD 1-4: The Shadow of Freedon Nadd (Indirect mention only)
+- [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
 - *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
 - *[[The New Essential Chronology]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]

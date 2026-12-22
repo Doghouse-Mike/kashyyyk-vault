@@ -1,8 +1,8 @@
 ---
 title: "Blanaid"
 source: "https://starwars.fandom.com/wiki/Blanaid"
-revision: 15059714
-archived: 2026-12-02
+revision: 15902803
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"

@@ -3,8 +3,8 @@ title: "Kas'im"
 aliases:
   - "Lord Kas'im"
 source: "https://starwars.fandom.com/wiki/Kas'im"
-revision: 15802383
-archived: 2026-12-02
+revision: 15889259
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Lords of the Sith of the New Sith Wars]]"
   - "[[Category - Enslaved individuals]]"
@@ -94,7 +94,7 @@ When the apprentice [[Darth Bane - Legends|Bane]] arrived at the academy, Kas'im
 
 Bane, Kas'im's secret student.
 
-Feeling that Bane had reached a new height for his powers, Kas'im was disappointed when Bane began to regress, seemingly terrified of the power he had unleashed. He consulted Qordis, who told him to abandon Bane's tutelage for more worthy students. Kas'im knew it was really Qordis' disregard for Kopecz that prompted his decision, but the Blademaster thought that Bane had lost his strength and will to fight. Bane, sensing this lack of favor, challenged Sirak in a bid to regain his standing. The Zabrak used a swift offensive, alternating the form he used or blending several lightsaber styles at once, toying with his outmatched opponent before breaking several of Bane's bones, hurling him across the dueling ring with the Force, and knocking him unconscious. Bane's rapid and abrupt defeat only confirmed Qordis' views to Kas'im.[^Darth-Bane-Path-of-Destruction-1]
+Feeling that Bane had reached a new height for his powers, Kas'im was disappointed when Bane began to regress, seemingly terrified of the power he had unleashed. He consulted Qordis, who told him to abandon Bane's tutelage for more worthy students. Kas'im knew it was really Qordis' disregard for Kopecz that prompted his decision, but the Blademaster thought that Bane had lost his strength and will to fight. Bane, sensing this lack of favor, challenged Sirak in a bid to regain his standing. The Zabrak used a swift offensive, alternating the form he used or blending several lightsaber styles at once, toying with his outmatched opponent before breaking several of Bane's bones, hurling him across the [[Korriban Academy dueling ring|dueling ring]] with the Force, and knocking him unconscious. Bane's rapid and abrupt defeat only confirmed Qordis' views to Kas'im.[^Darth-Bane-Path-of-Destruction-1]
 
 When he recovered from the numerous injuries Sirak had inflicted, Bane sought out the Blademaster, and pleaded for Kas'im to resume his training. The Twi'lek was highly skeptical of Bane's intentions, but used the excuse of Qordis' orders to initially refuse the plea. Bane appealed to his pride, saying that Kaan would know it was Kas'im, not the other Sith Masters, who would receive credit for Bane's abilities since the other masters had abandoned him as a lost cause. He expressed his unwavering desire for revenge against Sirak, and eventually, Kas'im agreed. The Blademaster trained Bane in secret, dueling each other, practicing new forms, techniques and sequences, as well as learning to use the force to anticipate and combine different forms and thrusts. Bane learned every move of the double-bladed saber, focusing on memorizing every parry and thrust. Eventually, Bane challenged Sirak, in which he outclassed the Zabrak, humiliating him. However, Kas'im called Bane to a stop before he delivered the killing blow, knowing the Brotherhood would need a fighter as skilled as Sirak in the war. As a testament to Bane's skill and a gesture of his pride in the apprentice, Kas'im later bestowed Na'daz's lightsaber upon the apprentice.[^Darth-Bane-Path-of-Destruction-1]
 

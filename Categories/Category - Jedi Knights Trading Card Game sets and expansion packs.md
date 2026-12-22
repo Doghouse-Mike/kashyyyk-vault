@@ -1,11 +1,15 @@
 ---
 title: "Category:Jedi Knights Trading Card Game sets and expansion packs"
+aliases:
+  - "Category:Jedi Knights Trading Card Game sets and expansion packs"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_Knights_Trading_Card_Game_sets_and_expansion_packs"
+revision: 15443493
+archived: 2026-12-22
+categories:
+  - "[[Category - Legends card game sets and expansion packs]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jedi Knights Trading Card Game sets and expansion packs
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

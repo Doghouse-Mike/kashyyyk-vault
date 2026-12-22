@@ -3,8 +3,8 @@ title: "Rogues, Rebels, and Robots"
 aliases:
   - "Rogues, Rebels and Robots"
 source: "https://starwars.fandom.com/wiki/Rogues,_Rebels,_and_Robots"
-revision: 15879529
-archived: 2026-12-03
+revision: 15904796
+archived: 2026-12-21
 categories:
   - "[[Category - 1981 releases]]"
   - "[[Category - Legends media]]"
@@ -50,7 +50,7 @@ Ben leads Luke through a lightsaber drill.
 
 Ben insists that Luke now begin his [[Jedi training - Legends|Jedi training]]. He explains that revenge, anger, [[Hatred|hatred]] and fear draw power from [[The Force - Legends|the Force]], but only from its [[Dark side of the Force - Legends|Dark Side]]. He tells Luke a little about the [[Great Jedi Purge - Legends|extermination of the Jedi]]. And although the Jedi traditionally began their training with a long period of [[Meditation - Legends|contemplation]], due to the urgencies of the moment, Luke will begin with [[Lightsaber combat - Legends|lightsaber training]]. Ben guides Luke through a set of drills, urging him to feel the Force in his movements and sensations. Luke asks Ben for a practice [[Lightsaber duel|duel]]; Ben instead has him practice with a [[Remote - Legends|remote]] that Han keeps for target practice.
 
-Chewbacca, having finished minor repairs to the *Falcon*, challenges the group to a [[Dejarik - Legends|hologame]]. [[R2-D2 - Legends|Artoo-Detoo]] takes him up on it, having learned the game while working with a lone attendant at a [[Refueling station|refueling station]]. As Ben and Luke get back to the training drill, Ben suddenly feels a [[Disturbance in the Force - Legends|disturbance in the Force]] from the [[Destruction of Alderaan - Legends|destruction of Alderaan]], though he does not know the precise cause. Artoo wins the hologame, angering Chewbacca. Luke resumes training with the remote. Han expresses skepticism about the Force, even after Luke successfully parries the remote's training bolts with his eyes covered by a [[Blast shield - Legends|blast shield]].
+Chewbacca, having finished minor repairs to the *Falcon*, challenges the group to a [[Dejarik - Legends|hologame]]. [[R2-D2 - Legends|Artoo-Detoo]] takes him up on it, having learned the game while working with a lone attendant at a [[Refueling station|refueling station]]. As Ben and Luke get back to the training drill, Ben suddenly feels a [[Disturbance in the Force - Legends|disturbance in the Force]] from the [[Destruction of Alderaan - Legends|destruction of Alderaan]], though he does not know the precise cause. Artoo wins the hologame, angering Chewbacca. Luke resumes training with the remote. Han expresses skepticism about the Force, even after Luke successfully parries the remote's training bolts with his eyes covered by a [[Blast shield - Legends|blast shield]]. He says that [[Luck]] and [[Currency - Legends|money]] are more certain objects of faith than Ben's religion. Ben counters that Han's love of money is getting in the way of the freedom that he prizes so much.
 
 When the *Falcon* [[Reversion - Legends|reverts to normal space]], the planet [[Alderaan - Legends|Alderaan]] is gone. Through the Force, Ben knows immediately that the Empire has destroyed it. A passing [[TIE - ln space superiority starfighter - Legends|TIE fighter]] confirms the presence of the Empire, and soon all four aboard the ship lay eyes on the [[DS-1 Orbital Battle Station - Legends|Death Star]]. It catches the ship in a [[Tractor beam - Legends|tractor beam]]. Han prepares to fight a losing battle, but Ben forms a plan to conceal their presence and make the ship look as though it had been abandoned.
 

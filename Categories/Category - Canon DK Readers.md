@@ -1,11 +1,18 @@
 ---
 title: "Category:Canon DK Readers"
+aliases:
+  - "Category:Canon DK Readers"
+source: "https://starwars.fandom.com/wiki/Category:Canon_DK_Readers"
+revision: 15424265
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon Young Readers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Canon DK Readers
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_DK_Readers)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

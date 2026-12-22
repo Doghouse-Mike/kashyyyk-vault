@@ -1,8 +1,8 @@
 ---
 title: "Bank guard droid"
 source: "https://starwars.fandom.com/wiki/Bank_guard_droid"
-revision: 15701437
-archived: 2026-12-02
+revision: 15889858
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Security droid models]]"
@@ -26,7 +26,7 @@ tags:
 > | Class | [[Security droid]][^Dark-Revenge-1] |
 > | **Technical specifications** | |
 > | Height | [[Humanoid]][^Dark-Revenge-1] |
-> | Sensor color | Yellow[^Dark-Revenge-1] |
+> | Sensor color | [[Color\|Yellow]][^Dark-Revenge-1] |
 > | Plating color | Dark-gray[^Dark-Revenge-1] |
 > | Armament | [[Blaster pistol]][^Dark-Revenge-1] |
 > | **Chronological and political information** | |
@@ -36,7 +36,7 @@ tags:
 
 ## Behind the scenes
 
-Bank guard droids appeared in "[[Chapter 1 - The Dark Revenge|Chapter 1: The Dark Revenge]],"[^Dark-Revenge-1] the first episode of the [[Maul - Shadow Lord Season 1|first season]] of the animated [[Disney+]] series *[[Star Wars - Maul - Shadow Lord|Star Wars: Maul - Shadow Lord]]*, which aired on [[April 6]], [[2026]][^Twitter-3]
+Bank guard droids appeared in "[[Chapter 1 - The Dark Revenge|Chapter 1: The Dark Revenge]],"[^Dark-Revenge-1] the first episode of the [[Maul - Shadow Lord Season 1|first season]] of the animated [[Disney+]] series *[[Star Wars - Maul - Shadow Lord|Star Wars: Maul - Shadow Lord]]*, which aired on [[April 6]], [[2026]].[^Twitter-3]
 
 ## Appearances
 

@@ -1,8 +1,8 @@
 ---
 title: "David Wachter"
 source: "https://starwars.fandom.com/wiki/David_Wachter"
-revision: 15171611
-archived: 2026-12-02
+revision: 15893105
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book inkers]]"
   - "[[Category - Comic book pencillers]]"
@@ -25,4 +25,5 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/David_Wachter)
+- [français](https://starwars.fandom.com/fr/wiki/David_Wachter)
 - [Türkçe](https://starwarsturkiye.com/wiki/David_Wachter)

@@ -1,11 +1,17 @@
 ---
 title: "Category:Apparel of Begamor"
+aliases:
+  - "Category:Apparel of Begamor"
+source: "https://starwars.fandom.com/wiki/Category:Apparel_of_Begamor"
+revision: 15627277
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by culture]]"
+  - "[[Category - Culture of Begamor]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Apparel of Begamor
+[[Clothing]] or [[Armor]] relating to [[Begamor]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

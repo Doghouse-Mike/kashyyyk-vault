@@ -5,8 +5,8 @@ aliases:
   - "Separatist Movement"
   - "Seperatist Crisis"
 source: "https://starwars.fandom.com/wiki/Separatist_Crisis/Legends"
-revision: 15784818
-archived: 2026-12-03
+revision: 15891378
+archived: 2026-12-21
 categories:
   - "[[Category - Conflicts during the Great Peace of the Republic]]"
   - "[[Category - Galactic-scale conflicts]]"
@@ -143,6 +143,9 @@ The Separatist Crisis ended when the [[First Battle of Geonosis - Legends|Battle
 - *[[Star Wars - Attack of the Clones - The Illustrated Companion|Star Wars: Attack of the Clones: The Illustrated Companion]]*
 - [Hutt! Hutt! Hutt!](https://web.archive.org/web/20091208044149/http://www.wizards.com/default.asp?x=starwars/article/sw20030911hutt) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030911hutt) is defunct)
 - *[[The New Essential Chronology]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Ask Lobot]]" — [[Star Wars Insider 101|*Star Wars Insider* 101]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Planet Hoppers]]: [[Planet Hoppers - Skako|Skako]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100226154046/http://www.wizards.com/default.asp?x=starwars/article/PHSkako)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/PHSkako) is defunct) (as Separatist Movement)
 - *[[The Clone Wars Campaign Guide]]*
@@ -185,4 +188,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Crise_Separatista)
 
 - Related categories:
-- Separatist Crisis
+- [[Category - Separatist Crisis|Separatist Crisis]]

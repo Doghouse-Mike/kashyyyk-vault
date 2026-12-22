@@ -1,11 +1,23 @@
 ---
 title: "Category:Adumar locations"
+aliases:
+  - "Category:Adumar locations"
+source: "https://starwars.fandom.com/wiki/Category:Adumar_locations"
+revision: 15148052
+archived: 2026-12-21
+categories:
+  - "[[Category - Adumari culture]]"
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Wild Space locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the planet [[Adumar - Legends|Adumar]].
 
-# Adumar locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Adumar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

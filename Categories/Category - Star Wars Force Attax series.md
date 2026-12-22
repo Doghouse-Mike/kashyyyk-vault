@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Force Attax series"
+aliases:
+  - "Category:Star Wars Force Attax series"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Force_Attax_series"
+revision: 14442296
+archived: 2026-12-22
+categories:
+  - "[[Category - Trading cards]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Force Attax series
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

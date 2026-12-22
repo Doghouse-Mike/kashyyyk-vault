@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Knights of the Old Republic 24: Knights of Suffering, Part 3"
   - "Star Wars: Knights of the Old Republic 24: Knights of Suffering, Part 3"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_24"
-revision: 14826175
-archived: 2026-12-02
+revision: 15893565
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -130,7 +130,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic #24--Knights of Suffering part 3](https://www.darkhorse.com/Comics/14-777/Star-Wars-Knights-of-the-Old-Republic-24--Knights-of-Suffering-part-3) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102151056/https://www.darkhorse.com/Comics/14-777/Star-Wars-Knights-of-the-Old-Republic-24--Knights-of-Suffering-part-3))
 - [Star Wars: Knights of the Old Republic (2006) #24](https://www.marvel.com/comics/issue/54343/star_wars_knights_of_the_old_republic_2006_24) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20210926002130/https://www.marvel.com/comics/issue/54343/star_wars_knights_of_the_old_republic_2006_24))
-- [*Star Wars: Knights of the Old Republic #24*](https://www.farawaypress.com/comics/swknights/swkotor24.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211121429/https://www.farawaypress.com/comics/swknights/swkotor24.html))
+- [*Star Wars: Knights of the Old Republic #24*](https://www.farawaypress.com/comics/swknights/swkotor24.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211121429/https://www.farawaypress.com/comics/swknights/swkotor24.html))
 
 In other languages
 

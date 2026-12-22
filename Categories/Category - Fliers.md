@@ -1,11 +1,16 @@
 ---
 title: "Category:Fliers"
+aliases:
+  - "Category:Fliers"
+source: "https://starwars.fandom.com/wiki/Category:Fliers"
+revision: 15834636
+archived: 2026-12-21
+categories:
+  - "[[Category - Air vehicles]]"
+kind: "Vehicles"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fliers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

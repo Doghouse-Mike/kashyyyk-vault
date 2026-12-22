@@ -1,11 +1,18 @@
 ---
 title: "Category:Asteroid fields in the Core Worlds"
+aliases:
+  - "Category:Asteroid fields in the Core Worlds"
+source: "https://starwars.fandom.com/wiki/Category:Asteroid_fields_in_the_Core_Worlds"
+revision: 14925588
+archived: 2026-12-21
+categories:
+  - "[[Category - Asteroid fields by region]]"
+  - "[[Category - Astronomical objects in the Core Worlds]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Asteroid fields in the Core Worlds
+This category is for [[Asteroid field|asteroid fields]] located in the [[Core Worlds]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

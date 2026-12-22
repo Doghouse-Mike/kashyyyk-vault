@@ -1,13 +1,13 @@
 ---
 title: "Onar Koma"
 source: "https://starwars.fandom.com/wiki/Onar_Koma"
-revision: 15715117
-archived: 2026-12-02
+revision: 15893324
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
+  - "[[Category - Ualaq]]"
 counterpart: "[[Onar Koma - Legends]]"
 continuity: "Canon"
 kind: "Characters"
@@ -22,12 +22,12 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Aqualish]][^Legends-1] |
+> | Species | [[Aqualish]] ([[Ualaq]])[^Legends-1] |
 > | Pronouns | He/him[^Legends-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Alliance to Restore the Republic]][^Legends-1] |
 
-**Onar Koma** was an [[Aqualish]] individual and member of the [[Alliance to Restore the Republic|Rebel Alliance]]. A [[Gender|man]] named [[Rafan]] owed him a large sum of [[Galactic Credit Standard|credits]].[^Legends-1]
+**Onar Koma** was an [[Ualaq]] [[Aqualish]] individual and member of the [[Alliance to Restore the Republic|Rebel Alliance]]. A [[Gender|man]] named [[Rafan]] owed him a large sum of [[Galactic Credit Standard|credits]].[^Legends-1]
 
 ## Appearances
 

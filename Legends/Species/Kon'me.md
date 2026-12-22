@@ -3,8 +3,8 @@ title: "Kon'me"
 aliases:
   - "Kon’me"
 source: "https://starwars.fandom.com/wiki/Kon'me"
-revision: 15661543
-archived: 2026-12-02
+revision: 15889672
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector sentient species]]"
   - "[[Category - Legends articles]]"
@@ -99,7 +99,7 @@ As a way of justifying the Kon'me's success against the Confederacy, Papadam sta
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [The Making of Bal'demnic: The Island Planet](https://web.archive.org/web/20100324061129/https://blogs.starwars.com/arfmaul/7) — [[Arf Maul]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/arfmaul/7) is defunct)
-- [[Star Wars - The Official Starships & Vehicles Collection 2|*Star Wars: The Official Starships & Vehicles Collection* 2]]
+- [[Star Wars - The Official Starships & Vehicles Collection 2|*Star Wars: The Official Starships & Vehicles Collection* 2]] [[Star Wars A–Z|Star Wars A–Z: Bacara, Commander–Bantha]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 62|*Star Wars: The Official Starships & Vehicles Collection* 62]] [[Star Wars Planet Index|*Star Wars* Planet Index: Bakura–Byss]]
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

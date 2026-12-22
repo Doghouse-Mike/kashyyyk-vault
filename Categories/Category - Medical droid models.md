@@ -1,15 +1,28 @@
 ---
 title: "Category:Medical droid models"
+aliases:
+  - "Category:Medical droid models"
+source: "https://starwars.fandom.com/wiki/Category:Medical_droid_models"
+revision: 14533348
+archived: 2026-12-22
+categories:
+  - "[[Category - Class one droid models]]"
+  - "[[Category - Droid models by purpose]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Models of medical droids.
 
-# Medical droid models
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Modelos_de_droides_m%C3%A9dicos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%99%E1%83%9D%E1%83%A1%E1%83%98_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E5%8C%BB%E7%99%82%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E3%81%AE%E6%A9%9F%E7%A8%AE)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (65)
+## Pages in this category (67)
 
 - [[1-1A medical droid]]
 - [[11-4D's model]]
@@ -27,6 +40,8 @@ tags:
 - [[Astromedic]]
 - [[AZ-series surgical assistant droid]]
 - [[B1E unit]]
+- [[Category - FX-series medical assistant droid models|Category:FX-series medical assistant droid models]]
+- [[Category - MD-series medical droid models|Category:MD-series medical droid models]]
 - [[Chiewab Medical Droid]]
 - [[Chroon-Tan B-Machine]]
 - [[Chroon-Tan B-Machine - Legends|Chroon-Tan B-Machine/Legends]]

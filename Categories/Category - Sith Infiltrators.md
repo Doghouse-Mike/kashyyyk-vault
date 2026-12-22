@@ -1,11 +1,20 @@
 ---
 title: "Category:Sith Infiltrators"
+aliases:
+  - "Category:Sith Infiltrators"
+  - "Category:Star Couriers"
+source: "https://starwars.fandom.com/wiki/Category:Sith_Infiltrators"
+revision: 14091459
+archived: 2026-12-22
+categories:
+  - "[[Category - Courier starships]]"
+  - "[[Category - Republic Sienar Systems products]]"
+  - "[[Category - Starships of the Order of the Sith Lords]]"
+  - "[[Category - Stealth ships]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith Infiltrators
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

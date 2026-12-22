@@ -1,15 +1,27 @@
 ---
 title: "Category:Entertainment"
+aliases:
+  - "Category:Entertainment"
+source: "https://starwars.fandom.com/wiki/Category:Entertainment"
+revision: 15644977
+archived: 2026-12-21
+categories:
+  - "[[Category - Society and culture]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for entertainment.
 
-# Entertainment
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Entretenimiento)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%90%E1%83%A1%E1%83%90%E1%83%9F%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:E%C4%9Flenceler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (150)
+## Pages in this category (164)
 
 - [[A Forbidden Love]]
 - [[Ackbar Tonight]]
@@ -31,6 +43,20 @@ tags:
 - [[Cabaret]]
 - [[Cabaret - Legends|Cabaret/Legends]]
 - [[Cadet Frontier]]
+- [[Category - Arcades|Category:Arcades]]
+- [[Category - Art|Category:Art]]
+- [[Category - Cultural events|Category:Cultural events]]
+- [[Category - Dance|Category:Dance]]
+- [[Category - Dining establishments|Category:Dining establishments]]
+- [[Category - Fireworks|Category:Fireworks]]
+- [[Category - Gaming|Category:Gaming]]
+- [[Category - Holographic media|Category:Holographic media]]
+- [[Category - Holoshows|Category:Holoshows]]
+- [[Category - Leisure and entertainment occupations|Category:Leisure and entertainment occupations]]
+- [[Category - Literature|Category:Literature]]
+- [[Category - Music|Category:Music]]
+- [[Category - Performing artists|Category:Performing artists]]
+- [[Category - Zoos|Category:Zoos]]
 - [[Cigam]]
 - [[Clone Wars reenactment movement]]
 - [[Club Caraveg]]

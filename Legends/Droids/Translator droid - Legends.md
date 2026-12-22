@@ -4,8 +4,8 @@ aliases:
   - "Translator droid/Legends"
   - "Interpretation droid"
 source: "https://starwars.fandom.com/wiki/Translator_droid/Legends"
-revision: 15774308
-archived: 2026-12-03
+revision: 15892661
+archived: 2026-12-21
 categories:
   - "[[Category - Class three droid models]]"
   - "[[Category - Droid classifications]]"
@@ -53,6 +53,7 @@ A translator droid was used aboard the [[Chimaera - Legends|*Chimaera*]] in [[8 
 - *[[Hideouts & Strongholds]]* (as interpreter droid)
 - *[[The Essential Guide to Droids]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- [[Tresk Im'nel, Bothan Noble]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090926082841/http://www.wizards.com/starwars/article.asp?x=npc_tresk)) ([original site](http://www.wizards.com/starwars/article.asp?x=npc_tresk) is defunct)
 - [[The Official Star Wars Fact File 83|*The Official Star Wars Fact File* 83]] MTD 1-2: Em Teedee Protocol Droid
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
@@ -65,5 +66,5 @@ A translator droid was used aboard the [[Chimaera - Legends|*Chimaera*]] in [[8 
 [^Episode-4-1]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 
 - Related categories:
-- Translator droid models
-- Translator droids
+- [[Category - Translator droid models|Translator droid models]]
+- [[Category - Translator droids|Translator droids]]

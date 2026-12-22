@@ -1,15 +1,22 @@
 ---
 title: "Category:CR92a Assassin-class corvettes"
+aliases:
+  - "Category:CR92a Assassin-class corvettes"
+source: "https://starwars.fandom.com/wiki/Category:CR92a_Assassin-class_corvettes"
+revision: 14098203
+archived: 2026-12-21
+categories:
+  - "[[Category - CR-series corvettes]]"
+  - "[[Category - Corellian Engineering Corporation products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# CR92a Assassin-class corvettes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (53)
+## Pages in this category (54)
 
 - [[124]]
 - [[192]]
@@ -19,6 +26,7 @@ tags:
 - [[Arditi group]]
 - [[BaKaar group]]
 - [[Bira]]
+- [[Category - Prowler group|Category:Prowler group]]
 - [[Chemeti 1]]
 - [[Chemeti 2]]
 - [[Chemeti group]]

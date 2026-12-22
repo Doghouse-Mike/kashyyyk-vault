@@ -1,11 +1,17 @@
 ---
 title: "Category:Powersuits"
+aliases:
+  - "Category:Powersuits"
+source: "https://starwars.fandom.com/wiki/Category:Powersuits"
+revision: 12000938
+archived: 2026-12-22
+categories:
+  - "[[Category - Armor]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Powersuits
+This category is for the type of armor referred to as a [[Power armor - Legends|Powersuit]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

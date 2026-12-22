@@ -3,8 +3,8 @@ title: "Unidentified Balnab bounty hunter/Legends"
 aliases:
   - "Unidentified Balnab bounty hunter/Legends"
 source: "https://starwars.fandom.com/wiki/Unidentified_Balnab_bounty_hunter/Legends"
-revision: 15590321
-archived: 2026-12-03
+revision: 15894918
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Legends articles]]"
@@ -35,7 +35,7 @@ tags:
 > ―The bounty hunter
 >
 
-This **unidentified Balnab** worked as a [[Bounty hunter - Legends|bounty hunter]] around [[21 BBY - Legends|21 BBY]], during the [[Clone Wars - Legends|Clone Wars]].[^Revenge-1]
+A **Balnab bounty hunter** was active around [[21 BBY - Legends|21 BBY]], during the [[Clone Wars - Legends|Clone Wars]].[^Revenge-1]
 
 ## Biography
 

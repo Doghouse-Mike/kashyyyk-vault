@@ -1,15 +1,28 @@
 ---
 title: "Category:Laws"
+aliases:
+  - "Category:Laws"
+source: "https://starwars.fandom.com/wiki/Category:Laws"
+revision: 14034458
+archived: 2026-12-22
+categories:
+  - "[[Category - Legal documents]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for various laws and rules across the [[Galaxy - Legends|galaxy]].
 
-# Laws
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Gesetze)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lois_et_d%C3%A9crets)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kanunlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (58)
+## Pages in this category (62)
 
 - [[40251A]]
 - [[40257C]]
@@ -17,6 +30,10 @@ tags:
 - [[Admiralty law]]
 - [[Amendment 102167]]
 - [[Baobab Security Directive 51-C]]
+- [[Category - Archaeology law|Category:Archaeology law]]
+- [[Category - Codes and regulations|Category:Codes and regulations]]
+- [[Category - Laws by conflict|Category:Laws by conflict]]
+- [[Category - Laws by faction|Category:Laws by faction]]
 - [[Chandrilan industrial tax]]
 - [[Charter]]
 - [[Code of Ammuud]]

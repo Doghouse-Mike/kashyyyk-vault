@@ -4,8 +4,8 @@ aliases:
   - "Kwilaan Starport/Legends"
   - "Kwilaan starport"
 source: "https://starwars.fandom.com/wiki/Kwilaan_Starport/Legends"
-revision: 15820235
-archived: 2026-12-02
+revision: 15898011
+archived: 2026-12-21
 categories:
   - "[[Category - Keren locations]]"
   - "[[Category - Legends articles]]"
@@ -53,6 +53,8 @@ Despite falling on hard times, Kwilaan would survive as a starport into the [[Ga
 - "[[Situational Analysis in the Naboo System]]" — *[[Secrets of Naboo]]* (Mentioned only)
 - "[[The Defoliation Agenda]]" — *[[Secrets of Naboo]]*
 - [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct)
+- [[Operation - Clodhopper|Operation: Clodhopper Part II: Docking Fees]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151415/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2) is defunct)
+- [[Operation - Clodhopper|Operation: Clodhopper Part III: Accelerated Departure]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223014641/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3) is defunct) (Mentioned only)
 - ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800)
 
    [Mid Rim Worlds Open Ports to Refugees](https://web.archive.org/web/20130728111133/http://www.holonetnews.com/52/regional/13418_1.html) — [[HoloNet News Vol. 531 52|*HoloNet News Vol. 531* #52]]  ([original site](http://www.holonetnews.com/52/regional/13418_1.html) is defunct) (Mentioned only)
@@ -64,6 +66,7 @@ Despite falling on hard times, Kwilaan would survive as a starport into the [[Ga
 ## Sources
 
 - *[[Secrets of Naboo]]*
+- [[Dané, Customs Security Agent]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010508211330/http://www.wizards.com/starwars/article.asp?x=sw20010215c2)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215c2) is defunct)
 - [[The Official Star Wars Fact File 12|*The Official Star Wars Fact File* 12]] NAB 9-14: Naboo – Theed Royal Palace
 - *[[Star Wars Galaxies - An Empire Divided Quick Reference Guide|Star Wars Galaxies: An Empire Divided Quick Reference Guide]]*
 - [[Star Wars Galaxies - The Total Experience - Prima Official Game Guide|*Star Wars Galaxies: The Total Experience*: Prima Official Game Guide]]

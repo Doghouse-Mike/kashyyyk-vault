@@ -1,15 +1,29 @@
 ---
 title: "Category:Sith planets"
+aliases:
+  - "Category:Sith planets"
+source: "https://starwars.fandom.com/wiki/Category:Sith_planets"
+revision: 14753703
+archived: 2026-12-22
+categories:
+  - "[[Category - Planets by affiliation]]"
+  - "[[Category - Sith astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] affiliated with the [[Sith]].
 
-# Sith planets
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_aliados_con_los_Sith)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%98%E1%83%97%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sith_gezegenleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9F%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B8_%D1%81%D0%B8%D1%82%D1%96%D0%B2)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (108)
+## Pages in this category (112)
 
 - [[Abregado-rae - Legends|Abregado-rae/Legends]]
 - [[Aefao]]
@@ -32,6 +46,10 @@ tags:
 - [[Byllura]]
 - [[Byss (Abyssin) - Legends|Byss (Abyssin)/Legends]]
 - [[Byss - Legends|Byss/Legends]]
+- [[Category - Darth Krayt's Galactic Empire planets|Category:Darth Krayt's Galactic Empire planets]]
+- [[Category - Darth Revan's Sith Empire planets|Category:Darth Revan's Sith Empire planets]]
+- [[Category - Reconstituted Sith Empire planets|Category:Reconstituted Sith Empire planets]]
+- [[Category - Sith Empire planets|Category:Sith Empire planets]]
 - [[Chandrila - Legends|Chandrila/Legends]]
 - [[Chelloa]]
 - [[Cophrigin V]]

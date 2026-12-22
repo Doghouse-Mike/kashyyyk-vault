@@ -1,11 +1,21 @@
 ---
 title: "Category:Granse Confederacy members"
+aliases:
+  - "Category:Granse Confederacy members"
+source: "https://starwars.fandom.com/wiki/Category:Granse_Confederacy_members"
+revision: 12273414
+archived: 2026-12-21
+categories:
+  - "[[Category - Bounty hunters]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Granse Confederacy]].
 
-# Granse Confederacy members
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Granse_Konfederasyonu_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

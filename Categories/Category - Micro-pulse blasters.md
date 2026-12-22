@@ -1,11 +1,15 @@
 ---
 title: "Category:Micro-pulse blasters"
+aliases:
+  - "Category:Micro-pulse blasters"
+source: "https://starwars.fandom.com/wiki/Category:Micro-pulse_blasters"
+revision: 15644211
+archived: 2026-12-22
+categories:
+  - "[[Category - Blaster pistols]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Micro-pulse blasters
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:Naescorcom products"
+aliases:
+  - "Category:Naescorcom products"
+source: "https://starwars.fandom.com/wiki/Category:Naescorcom_products"
+revision: 10237061
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Naescorcom products
+This category is for products from [[Naescorcom - Legends|Naescorcom]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

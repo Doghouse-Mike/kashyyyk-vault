@@ -1,11 +1,17 @@
 ---
 title: "Category:Jesters"
+aliases:
+  - "Category:Jesters"
+source: "https://starwars.fandom.com/wiki/Category:Jesters"
+revision: 13197768
+archived: 2026-12-22
+categories:
+  - "[[Category - Performing artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jesters
+This category is for [[Jester (occupation)|jesters]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

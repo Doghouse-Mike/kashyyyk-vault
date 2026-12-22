@@ -1,11 +1,16 @@
 ---
 title: "Category:Wandrau Arms Corporation products"
+aliases:
+  - "Category:Wandrau Arms Corporation products"
+source: "https://starwars.fandom.com/wiki/Category:Wandrau_Arms_Corporation_products"
+revision: 4836534
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Wandrau Arms Corporation products
+This category is for products from [[Wandrau Arms Corporation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

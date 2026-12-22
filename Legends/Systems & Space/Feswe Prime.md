@@ -3,12 +3,13 @@ title: "Feswe Prime"
 aliases:
   - "Feswe prime"
 source: "https://starwars.fandom.com/wiki/Feswe_Prime"
-revision: 15766733
-archived: 2026-12-02
+revision: 15889722
+archived: 2026-12-21
 categories:
   - "[[Category - Gordian Reach locations]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square P-5]]"
+  - "[[Category - Red giants]]"
   - "[[Category - Stars in the Outer Rim Territories]]"
   - "[[Category - Stars in the Trans-Hydian Borderlands]]"
 sector:

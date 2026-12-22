@@ -1,11 +1,17 @@
 ---
 title: "Category:LEGO console and computer games"
+aliases:
+  - "Category:LEGO console and computer games"
+source: "https://starwars.fandom.com/wiki/Category:LEGO_console_and_computer_games"
+revision: 15395480
+archived: 2026-12-22
+categories:
+  - "[[Category - Console and computer games]]"
+  - "[[Category - LEGO video games]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# LEGO console and computer games
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

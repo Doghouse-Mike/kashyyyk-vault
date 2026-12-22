@@ -1,19 +1,30 @@
 ---
 title: "Category:Book reprints of earlier material"
+aliases:
+  - "Category:Book reprints of earlier material"
+source: "https://starwars.fandom.com/wiki/Category:Book_reprints_of_earlier_material"
+revision: 15037722
+archived: 2026-12-21
+categories:
+  - "[[Category - Reprints of earlier material]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individual books that reprint earlier works.
 
-# Book reprints of earlier material
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%94%E1%83%91%E1%83%98_%E1%83%9B%E1%83%90%E1%83%9C%E1%83%90%E1%83%9B%E1%83%93%E1%83%94_%E1%83%93%E1%83%90%E1%83%91%E1%83%94%E1%83%AD%E1%83%93%E1%83%98%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%90%E1%83%A1%E1%83%90%E1%83%9A%E1%83%98%E1%83%97)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (53)
+## Pages in this category (55)
 
 - [[3 Out-of-This-World Tales!]]
 - [[3 Tales of Adventure]]
 - [[Boba Fett - Part I - Survival|Boba Fett: Part I: Survival]]
+- [[Category - Barnes & Noble Collectible Editions|Category:Barnes & Noble Collectible Editions]]
+- [[Category - DK reprint book collections|Category:DK reprint book collections]]
 - [[Dark Forces - The Collector's Trilogy|Dark Forces: The Collector's Trilogy]]
 - [[Escape from Jakku (book)]]
 - [[Legacy of the Jedi - Secrets of the Jedi omnibus|Legacy of the Jedi/Secrets of the Jedi omnibus]]

@@ -1,8 +1,8 @@
 ---
 title: "Foolookoola"
 source: "https://starwars.fandom.com/wiki/Foolookoola"
-revision: 15767216
-archived: 2026-12-02
+revision: 15904760
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Legends articles]]"
@@ -90,6 +90,10 @@ On Dur Sabon, Foolookoola was warmly welcomed by friends of her family. They off
 
 Over the following years, the thrilling tale of Grahrk’s daring mission and the princess’s rescue was retold in [[Cantina - Legends|cantinas]] across the Outer Rim Territories among various [[Spacer - Legends|spacers]].[^R40-3]
 
+## Behind the scenes
+
+Foolookoola first appeared in the [[John Ostrander]]'s [[Star Wars comic books|comic]] story "[[Deal with a Demon]]," which was published by [[Dark Horse Comics]][^Deal-1] on [[March 29]], [[2000]][^Marvel-4] as part of the [[Star Wars Tales 3|third]] issue of the *[[Star Wars Tales]]* comic-book series.[^Deal-1]
+
 ## Appearances
 
 - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
@@ -108,6 +112,7 @@ Over the following years, the thrilling tale of Grahrk’s daring mission and th
 [^Deal-1]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Deal with a Demon]]" — [[Star Wars Tales 3|*Star Wars Tales* 3]]
 [^NEGC-2]: *[[The New Essential Guide to Characters]]*
 [^R40-3]: [[Star Wars (1998) 40|*Star Wars* (1998) 40]]
+[^Marvel-4]: [Star Wars Tales (1999) #3](https://www.marvel.com/comics/issue/53981/star_wars_tales_1999_3) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20200809181346/https://www.marvel.com/comics/issue/53981/star_wars_tales_1999_3))
 
 In other languages
 

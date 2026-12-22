@@ -1,11 +1,21 @@
 ---
 title: "Category:New Republic governors"
+aliases:
+  - "Category:New Republic governors"
+source: "https://starwars.fandom.com/wiki/Category:New_Republic_governors"
+revision: 13092205
+archived: 2026-12-22
+categories:
+  - "[[Category - New Republic bureaucrats]]"
+  - "[[Category - Planetary leaders]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Governor|Governors]] of the [[New Republic]].
 
-# New Republic governors
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yeni_Cumhuriyet_valileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

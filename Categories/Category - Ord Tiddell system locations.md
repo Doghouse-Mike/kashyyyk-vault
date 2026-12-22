@@ -1,11 +1,17 @@
 ---
 title: "Category:Ord Tiddell system locations"
+aliases:
+  - "Category:Ord Tiddell system locations"
+source: "https://starwars.fandom.com/wiki/Category:Ord_Tiddell_system_locations"
+revision: 15123281
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Tennuutta sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ord Tiddell system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

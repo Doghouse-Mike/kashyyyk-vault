@@ -1,8 +1,8 @@
 ---
 title: "Ken Hiller"
 source: "https://starwars.fandom.com/wiki/Ken_Hiller"
-revision: 15671681
-archived: 2026-12-02
+revision: 15892994
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Forces - Jedi Knight audio drama voice actors]]"
   - "[[Category - Dark Forces - Rebel Agent audio drama voice actors]]"
@@ -51,7 +51,7 @@ Hiller first entered broadcasting in Hawaii but spent most of his career in St P
 
 ## Notes and references
 
-[^Obituary-1]: [Ken Hiller](https://www.harpermorrismemorialchapel.com/obituary/4240298) on Harper-Morris Memorial Chapel ([backup link](https://web.archive.org/web/20240220053029/https://www.harpermorrismemorialchapel.com/obituary/4240298))
+[^Obituary-1]: [Ken Hiller](https://web.archive.org/web/20240220053029/https://www.harpermorrismemorialchapel.com/obituary/4240298) on Harper-Morris Memorial Chapel ([original page](https://www.harpermorrismemorialchapel.com/obituary/4240298) now obsolete)
 [^SW-radio-dramas-2]: [[Star Wars radio dramas|*Star Wars* radio dramas]]
 [^Radio-3]: [[Star Wars (radio)|*Star Wars* radio drama]]
 [^Dark-Forces-4]: [[Dark Forces - The Collector's Trilogy|*Dark Forces* audio dramas]]

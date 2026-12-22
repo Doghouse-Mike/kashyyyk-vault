@@ -5,8 +5,8 @@ aliases:
   - "TOTJ"
   - "Tales of the Jedi (comic series)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Tales_of_the_Jedi_(comic_series)"
-revision: 15830570
-archived: 2026-12-03
+revision: 15887631
+archived: 2026-12-21
 categories:
   - "[[Category - Dark Horse Comics comic miniseries]]"
   - "[[Category - Legends comic miniseries]]"
@@ -298,7 +298,7 @@ The first two story arcs, *Ulic Qel-Droma and the Beast Wars of Onderon* and *Th
 
 Throughout the production of the *Tales of the Jedi* saga there appeared a number of continuity errors and other idiosyncrasies in the various stories and media.
 
-The story arc *The Freedon Nadd Uprising* was eventually portrayed in the first *Tales of the Jedi* audio drama, and the audio production introduced a number of possible and outright contradictions. In the original *Freedon Nadd Uprising* comics, the Jedi Knights Nomi Sunrider, Dace Diath, Kith Kark, Qrrrl Toq, and Shoaneb Culu were selected on Ossus to lend relief to Ulic Qel-Droma and the other besieged Jedi stationed on Onderon. According to the comics, these Knights were dispatched from Ossus immediately to the aid of Qel-Droma.[^FNU1-5] However, in the *Tales of the Jedi* audio drama the entire debate which took place on Ossus with regards to sending reinforcements to Onderon never took place; in fact, Nomi Sunrider accompanied Thon to the Republic capital of Coruscant, where she gave a speech to the Senate demanding that the Republic lend aid to the Jedi who were fighting the Naddists. From here, Sunrider was said to have been made the [[Supreme Commander (Republic)|Supreme Commander]] of a Republic fleet sent to Onderon, and no mention of the other Jedi from Ossus was given at all in the audio drama.[^audio-69] Even though Sunrider's speech to the Senate was not included in the comics, and the Jedi gathering on Ossus was not represented in the audio drama, it can be determined that one event simply follows the other in continuity, and that the other Knights from Ossus (Kark, Diath, Toq, and Culu) were not included in the audio drama due to their limited roles in the initial comic script written by Tom Veitch. Some of their roles were filled by Tott Doneeta and Cay Qel-Droma.[^audio-69] Some events of the Conclave at Deneba and the ensuing battle, are portrayed simplified, or differently; Arca speaks instead of [[Shayoto]], who doesn't appear in the drama, and Vodo was already present in the Conclave when he sensed the fall of Exar Kun, whereas in the comic he was still in his spaceship, arriving late.[^dlotsaudio-70]
+The story arc *The Freedon Nadd Uprising* was eventually portrayed in the first *Tales of the Jedi* audio drama, and the audio production introduced a number of possible and outright contradictions. In the original *Freedon Nadd Uprising* comics, the Jedi Knights Nomi Sunrider, Dace Diath, Kith Kark, Qrrrl Toq, and Shoaneb Culu were selected on Ossus to lend relief to Ulic Qel-Droma and the other besieged Jedi stationed on Onderon. According to the comics, these Knights were dispatched from Ossus immediately to the aid of Qel-Droma.[^FNU1-5] However, in the *Tales of the Jedi* audio drama the entire debate which took place on Ossus with regards to sending reinforcements to Onderon never took place; in fact, Nomi Sunrider accompanied Thon to the Republic capital of Coruscant, where she gave a speech to the Senate demanding that the Republic lend aid to the Jedi who were fighting the Naddists. From here, Sunrider was said to have been made the [[Supreme Commander (Galactic Republic)|Supreme Commander]] of a Republic fleet sent to Onderon, and no mention of the other Jedi from Ossus was given at all in the audio drama.[^audio-69] Even though Sunrider's speech to the Senate was not included in the comics, and the Jedi gathering on Ossus was not represented in the audio drama, it can be determined that one event simply follows the other in continuity, and that the other Knights from Ossus (Kark, Diath, Toq, and Culu) were not included in the audio drama due to their limited roles in the initial comic script written by Tom Veitch. Some of their roles were filled by Tott Doneeta and Cay Qel-Droma.[^audio-69] Some events of the Conclave at Deneba and the ensuing battle, are portrayed simplified, or differently; Arca speaks instead of [[Shayoto]], who doesn't appear in the drama, and Vodo was already present in the Conclave when he sensed the fall of Exar Kun, whereas in the comic he was still in his spaceship, arriving late.[^dlotsaudio-70]
 
 At several points, Onderon was mentioned to be on "the other side of the galaxy" from Ambria,[^Star-Wars-Tales-of-the-Jedi-miniseries-71] however later sources placed both systems in the [[Inner Rim - Legends|Inner Rim]], and the [[Stenness Node]].[^Star-Wars-Gamer-1-72]
 
@@ -663,6 +663,6 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Opowie%C5%9Bci_Jedi)
 
 - Related categories:
-- Star Wars: Tales of the Jedi issues
-- Star Wars: Tales of the Jedi story arcs
-- Star Wars: Tales of the Jedi trade paperbacks
+- [[Category - Star Wars - Tales of the Jedi issues|Star Wars: Tales of the Jedi issues]]
+- [[Category - Star Wars - Tales of the Jedi story arcs|Star Wars: Tales of the Jedi story arcs]]
+- [[Category - Star Wars - Tales of the Jedi trade paperbacks|Star Wars: Tales of the Jedi trade paperbacks]]

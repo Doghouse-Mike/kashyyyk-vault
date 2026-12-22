@@ -96,8 +96,8 @@ aliases:
   - "Xbox Series X"
   - "Xbox Series X/S"
 source: "https://starwars.fandom.com/wiki/Star_Wars_video_games"
-revision: 15770740
-archived: 2026-12-03
+revision: 15894560
+archived: 2026-12-21
 categories:
   - "[[Category - Lists]]"
 tags:
@@ -114,7 +114,7 @@ A **video game** is any game played on a video-game console, any interactive gam
 
 ## Game genres
 
-- [**First-person shooter** (**FPS**)](https://en.wikipedia.org/wiki/First-person_shooter) games are video or computer games in which the player's viewpoint is a game character's perspective. They often feature guns and other combat weapons. *[[Star Wars - Dark Forces|Star Wars: Dark Forces]]* and its sequels are FPSs, as is *[[Star Wars - Republic Commando|Star Wars: Republic Commando]]*. See Category:First-person shooters for more examples.
+- [**First-person shooter** (**FPS**)](https://en.wikipedia.org/wiki/First-person_shooter) games are video or computer games in which the player's viewpoint is a game character's perspective. They often feature guns and other combat weapons. *[[Star Wars - Dark Forces|Star Wars: Dark Forces]]* and its sequels are FPSs, as is *[[Star Wars - Republic Commando|Star Wars: Republic Commando]]*. See [[Category - First-person shooters|Category:First-person shooters]] for more examples.
 
 - **[Flight simulators](https://en.wikipedia.org/wiki/Space_flight_simulation_game)** are games that put the player in the position of piloting an air- or spacecraft against opponents or obstacles. The [[Star Wars - X-Wing (video game)|*X-wing*]] and [[Star Wars - TIE Fighter (video game)|*TIE Fighter*]] series, [[Star Wars - Rogue Squadron (video game)|*Rogue Squadron*]] series, [[Star Wars - Starfighter (video game)|*Starfighter*]] series, and *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]* are all flight simulators.
 
@@ -504,11 +504,12 @@ A **video game** is any game played on a video-game console, any interactive gam
 - ***[[Monopoly - Star Wars Heroes vs. Villains|Monopoly: Star Wars Heroes vs. Villains]]***
 - ***[[Star Wars Zero Company]]***
 - ***[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]***
+- ***[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]***
 
 #### Upcoming
 
 - ***[[Star Wars Eclipse]]***
-- ***[[Star Wars - Knights of the Old Republic – Remake|Star Wars: Knights of the Old Republic – Remake]]***
+- ***[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]***
 - [[Untitled Star Wars Jedi video game|**Untitled *Star Wars Jedi* video game**]]
 - **[[Untitled Paramount video game]]**
 - ***[[Star Wars - Rise to Power|Star Wars: Rise to Power]]***
@@ -665,4 +666,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Video_oyunu)
 
 - Related categories:
-- Computer and video games
+- [[Category - Computer and video games|Computer and video games]]

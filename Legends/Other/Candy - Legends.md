@@ -3,8 +3,8 @@ title: "Candy/Legends"
 aliases:
   - "Candy/Legends"
 source: "https://starwars.fandom.com/wiki/Candy/Legends"
-revision: 15760094
-archived: 2026-12-02
+revision: 15892929
+archived: 2026-12-21
 categories:
   - "[[Category - Desserts]]"
   - "[[Category - Legends articles]]"
@@ -24,6 +24,7 @@ tags:
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
+- *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]* (and [[The Clone Wars - No Prisoners (audiobook)|audiobook]])
 - *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
@@ -45,4 +46,4 @@ tags:
 [^Galaxies-1]: *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]
 
 - Related categories:
-- Candy
+- [[Category - Candy|Candy]]

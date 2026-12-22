@@ -1,11 +1,16 @@
 ---
 title: "Category:Years in the Kymoodon Era"
+aliases:
+  - "Category:Years in the Kymoodon Era"
+source: "https://starwars.fandom.com/wiki/Category:Years_in_the_Kymoodon_Era"
+revision: 15463321
+archived: 2026-12-22
+categories:
+  - "[[Category - Years by chronological era - Legends]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Years in the Kymoodon Era
+This category is for years in the [[Kymoodon Era]] ([[15,000 BBY - Legends|15,000 BBY]]–[[11,987 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

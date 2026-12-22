@@ -3,8 +3,8 @@ title: "Darth Maul's double-bladed lightsaber"
 aliases:
   - "Darth Maul's Lightsaber"
 source: "https://starwars.fandom.com/wiki/Darth_Maul's_double-bladed_lightsaber"
-revision: 15818832
-archived: 2026-12-02
+revision: 15906321
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Red lightsabers]]"
@@ -164,6 +164,9 @@ The new second half of the saber seen in Season 7 of *The Clone Wars* shares the
 
    "[[The Invisible Device]]" — [[LEGO Star Wars 127|*LEGO Star Wars* 127]]
 - *[[Monopoly - Star Wars Heroes vs. Villains|Monopoly: Star Wars Heroes vs. Villains]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Legendary Lightsaber]]" — [[LEGO Star Wars 144|*LEGO Star Wars* 144]]
 
 ## Sources
 

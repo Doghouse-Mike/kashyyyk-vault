@@ -1,11 +1,17 @@
 ---
 title: "Category:Prentioch's Dominion planets"
+aliases:
+  - "Category:Prentioch's Dominion planets"
+source: "https://starwars.fandom.com/wiki/Category:Prentioch's_Dominion_planets"
+revision: 14763394
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial splinter factions planets]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Prentioch's Dominion planets
+This category is for [[Planet - Legends|planets]] affiliated with [[Prentioch's Dominion]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

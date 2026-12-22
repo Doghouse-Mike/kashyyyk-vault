@@ -3,8 +3,8 @@ title: "Docking Bay 9"
 aliases:
   - "Docking Bay 9 (Batuu)"
 source: "https://starwars.fandom.com/wiki/Docking_Bay_9"
-revision: 15833114
-archived: 2026-12-02
+revision: 15899691
+archived: 2026-12-21
 categories:
   - "[[Category - Batuu locations]]"
   - "[[Category - Canon articles]]"
@@ -23,7 +23,7 @@ tags:
 > | **General information** | |
 > | Location | [[Merchant Row (Batuu)\|Merchant Row]], [[Black Spire Outpost]], [[Batuu]][^TGTB-1] |
 
-**Docking Bay 9** was a docking bay located in [[Black Spire Outpost]] on the planet [[Batuu]], located in close proximity to [[Merchant Row (Batuu)|Merchant Row]]. In [[3 ABY|3 ABY,]] Imperial presence returned to the area when [[Anakin Skywalker|Darth Vader]] landed his [[TIE - es assault shuttle|TIE echelon]] along with a squad of [[Stormtrooper|Stormtroopers]] to search the area.[^EotE-1-2] By [[34 BBY]], the [[First Order]] had a presence there, using it as a recruiting station.[^WDWNewsToday-3]
+**Docking Bay 9** was a docking bay located in [[Black Spire Outpost]] on the planet [[Batuu]], located in close proximity to [[Merchant Row (Batuu)|Merchant Row]]. In [[3 ABY|3 ABY,]] Imperial presence returned to the area when [[Anakin Skywalker|Darth Vader]] landed his [[TIE - es assault shuttle|TIE echelon]] along with a squad of [[Stormtrooper|Stormtroopers]] to search the area.[^EotE-1-2] By [[34 ABY]], the [[First Order]] had a presence there, using it as a recruiting station.[^WDWNewsToday-3]
 
 ## Behind the scenes
 

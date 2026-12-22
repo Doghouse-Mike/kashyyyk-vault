@@ -4,8 +4,8 @@ aliases:
   - "Arani"
   - "Arani Karden"
 source: "https://starwars.fandom.com/wiki/Arani_Korden"
-revision: 15399793
-archived: 2026-12-02
+revision: 15901737
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - House Korden]]"
@@ -70,6 +70,7 @@ In the *[[Star Wars Roleplaying Game]]* rulebook, under the 'Classes' section, t
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The Predators]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
+- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]] (First appearance)
 - "[[Battle for Theed]]"
 - "[[Echoes of the Jedi]]" – *[[Dawn of Defiance]]* [campaign](https://web.archive.org/web/20091217092716/http://wizards.com/default.asp?x=starwars/article/dodcampaign)

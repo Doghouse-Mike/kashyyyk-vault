@@ -4,10 +4,11 @@ aliases:
   - "Guavian Death Gang Enforcer"
   - "Guavian Death Gang Enforcers"
   - "Guavian Death Gang soldier"
+  - "Guavian Sentinel"
   - "Guavian enforcer"
 source: "https://starwars.fandom.com/wiki/Guavian_security_soldier"
-revision: 15813004
-archived: 2026-12-02
+revision: 15889122
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cyborgs]]"
@@ -38,7 +39,7 @@ tags:
 > ―Bala-Tik
 >
 
-**Guavian security soldiers**, also known as **Guavian Death Gang soldiers**[^Character-Encyclopedia-2] or **Guavian Enforcers**,[^Black-Series-3] were [[Cybernetics|cybernetically]] enhanced [[Human|humans]][^Character-Encyclopedia-2] employed as security [[Soldier|soldiers]] by the criminals of the [[Guavian Death Gang]] in operation roughly thirty [[Standard year|years]] after the [[Battle of Endor]].
+**Guavian security soldiers**, also known as **Guavian Death Gang soldiers**[^Character-Encyclopedia-2] or **Guavian Enforcers**,[^Black-Series-3] or **Guavian Sentinels**[^Tales-5] were [[Cybernetics|cybernetically]] enhanced [[Human|humans]][^Character-Encyclopedia-2] employed as security [[Soldier|soldiers]] by the criminals of the [[Guavian Death Gang]] in operation roughly thirty [[Standard year|years]] after the [[Battle of Endor]].
 
 ## Description
 

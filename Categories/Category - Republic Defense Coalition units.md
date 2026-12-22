@@ -1,11 +1,18 @@
 ---
 title: "Category:Republic Defense Coalition units"
+aliases:
+  - "Category:Republic Defense Coalition units"
+source: "https://starwars.fandom.com/wiki/Category:Republic_Defense_Coalition_units"
+revision: 13522458
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Republic military units]]"
+  - "[[Category - Republic Defense Coalition]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Republic Defense Coalition units
+This category is for **units** of the [[Republic Defense Coalition]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

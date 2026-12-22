@@ -1,11 +1,16 @@
 ---
 title: "Category:Core World Arms products"
+aliases:
+  - "Category:Core World Arms products"
+source: "https://starwars.fandom.com/wiki/Category:Core_World_Arms_products"
+revision: 8663044
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Core World Arms products
+For all products manufactured by [[Core World Arms]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

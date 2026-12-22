@@ -1,11 +1,24 @@
 ---
 title: "Category:Named pets"
+aliases:
+  - "Category:Named pets"
+source: "https://starwars.fandom.com/wiki/Category:Named_pets"
+revision: 12628903
+archived: 2026-12-22
+categories:
+  - "[[Category - Named creatures]]"
+  - "[[Category - Pets]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Pets that have a name. Unnamed pets go in [[Category - Pets|Category:Pets]], and non-pet named creatures go in [[Category - Named creatures|Category:Named creatures]].
 
-# Named pets
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Mascotas_con_nombre)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%94%E1%83%A2%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%A5%E1%83%9D%E1%83%9C%E1%83%94_%E1%83%A8%E1%83%98%E1%83%9C%E1%83%90%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AA%E1%83%AE%E1%83%9D%E1%83%95%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0simli_evcil_hayvanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

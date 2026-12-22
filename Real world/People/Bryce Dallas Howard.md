@@ -1,8 +1,8 @@
 ---
 title: "Bryce Dallas Howard"
 source: "https://starwars.fandom.com/wiki/Bryce_Dallas_Howard"
-revision: 15550853
-archived: 2026-12-02
+revision: 15901725
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Yaddle]]"
   - "[[Category - Star Wars - Tales of the Jedi voice actors]]"
@@ -17,15 +17,17 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | [[March 2]], [[1981]]\<br>[Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles), [California](https://en.wikipedia.org/wiki/California)[^Biography-1] |
 > | **Career** | |
 > | Occupation | • Actress<br>• Director |
 > | Official website | [brycedhoward.com](https://brycedhoward.com) |
 
-**Bryce Dallas Howard** is an actress and director, best known for her performance in the [[2015]] film [*Jurassic World*](https://en.wikipedia.org/wiki/Jurassic_World) and her work writing and directing the 2015 short film *Solemates*.[^Mandalorian-Announcement-1]
+**Bryce Dallas Howard** (born [[March 2]], [[1981]] in [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles), [California](https://en.wikipedia.org/wiki/California))[^Biography-1] is an actress and director, best known for her performance in the [[2015]] film [*Jurassic World*](https://en.wikipedia.org/wiki/Jurassic_World) and her work writing and directing the 2015 short film *Solemates*.[^Mandalorian-Announcement-2]
 
-Howard directed three episodes of the live-action *[[Star Wars]]* television series *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*,[^Mandalorian-Announcement-1] and one episode of the series *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]*.[^Return-of-the-Mandalorian-2] Howard had spent a lot of time on the set of *Solo*, where she received filmmaking tips from her father, [[Ron Howard]], and from [[George Lucas]].[^Ron-Howard-3] She voiced [[Yaddle]] in *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]*.[^The-Sith-Lord-4]
+Howard directed three episodes of the live-action *[[Star Wars]]* television series *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*,[^Mandalorian-Announcement-2] and one episode of the series *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]*.[^Return-of-the-Mandalorian-3] Howard had spent a lot of time on the set of *Solo*, where she received filmmaking tips from her father, [[Ron Howard]], and from [[George Lucas]].[^Ron-Howard-4] She voiced [[Yaddle]] in *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]*.[^The-Sith-Lord-5]
 
-Howard is the neice of actor [[Clint Howard]].[^EW-5] She is also married to [[Seth Gabel]],[^Seth-Gabel-6] who voiced the [[M0|Bartender Droid]] in "[[Chapter 22 - Guns for Hire|Chapter 22: Guns for Hire]]".[^Chapter-22-7]
+Howard is the neice of actor [[Clint Howard]].[^EW-6] She is also married to [[Seth Gabel]],[^Seth-Gabel-7] who voiced the [[M0|Bartender Droid]] in "[[Chapter 22 - Guns for Hire|Chapter 22: Guns for Hire]]".[^Chapter-22-8]
 
 ## Works
 
@@ -33,12 +35,12 @@ Howard is the neice of actor [[Clint Howard]].[^EW-5] She is also married to [[S
 
 | Year | Title | Series | Contribution(s) |
 | --- | --- | --- | --- |
-| [[2019]] | "[[Chapter 4 - Sanctuary\|Chapter 4: Sanctuary]]" | *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* | Director[^Return-of-the-Mandalorian-2] |
-| [[2020]] | "[[Chapter 11 - The Heiress\|Chapter 11: The Heiress]]" | *The Mandalorian* | Director[^Return-of-the-Mandalorian-2] |
-| [[2022]] | "[[Chapter 5 - Return of the Mandalorian\|Chapter 5: Return of the Mandalorian]]" | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* | Director[^Return-of-the-Mandalorian-2] |
-| 2022 | "[[The Sith Lord]]" | *[[Star Wars - Tales of the Jedi (television series)\|Star Wars: Tales of the Jedi]]* | [[Yaddle]][^The-Sith-Lord-4] |
-| [[2023]] | "[[Chapter 22 - Guns for Hire\|Chapter 22: Guns for Hire]]" | *The Mandalorian* | Director[^Chapter-22-7] |
-| [[2024]] | "[[Zero Friends Again]]" | *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* | Director[^Zero-Friends-Again-8] |
+| [[2019]] | "[[Chapter 4 - Sanctuary\|Chapter 4: Sanctuary]]" | *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* | Director[^Return-of-the-Mandalorian-3] |
+| [[2020]] | "[[Chapter 11 - The Heiress\|Chapter 11: The Heiress]]" | *The Mandalorian* | Director[^Return-of-the-Mandalorian-3] |
+| [[2022]] | "[[Chapter 5 - Return of the Mandalorian\|Chapter 5: Return of the Mandalorian]]" | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* | Director[^Return-of-the-Mandalorian-3] |
+| 2022 | "[[The Sith Lord]]" | *[[Star Wars - Tales of the Jedi (television series)\|Star Wars: Tales of the Jedi]]* | [[Yaddle]][^The-Sith-Lord-5] |
+| [[2023]] | "[[Chapter 22 - Guns for Hire\|Chapter 22: Guns for Hire]]" | *The Mandalorian* | Director[^Chapter-22-8] |
+| [[2024]] | "[[Zero Friends Again]]" | *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* | Director[^Zero-Friends-Again-9] |
 
 ## Sources
 
@@ -82,14 +84,15 @@ Howard is the neice of actor [[Clint Howard]].[^EW-5] She is also married to [[S
 
 ## Notes and references
 
-[^Mandalorian-Announcement-1]: [*The Mandalorian* First Image, Directors Revealed](https://www.starwars.com/news/the-mandalorian-revealed) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20181004234537/https://www.starwars.com/news/the-mandalorian-revealed))
-[^Return-of-the-Mandalorian-2]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 5 - Return of the Mandalorian|Chapter 5: Return of the Mandalorian]]"
-[^Ron-Howard-3]: [What Bryce Dallas Howard Learned From George Lucas That She's Bringing to 'The Mandalorian'](https://variety.com/2019/film/news/bryce-dallas-howard-the-mandalorian-star-wars-george-lucas-1203326358) by Jordan Moreau on [*Variety*](https://en.wikipedia.org/wiki/Variety_(magazine%29) ([[September 6]], [[2019]]) ([backup link](https://web.archive.org/web/20191103202328/https://variety.com/2019/film/news/bryce-dallas-howard-the-mandalorian-star-wars-george-lucas-1203326358))
-[^The-Sith-Lord-4]: *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]* — "[[The Sith Lord]]"
-[^EW-5]: [Ron Howard reveals brother Clint Howard's Solo: A Star Wars Story character](http://ew.com/movies/2018/04/21/han-solo-star-wars-clint-howard-character) by Nick Romano on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([[April 21]], [[2018]]) ([backup link](https://web.archive.org/web/20180627134349/http://ew.com/movies/2018/04/21/han-solo-star-wars-clint-howard-character))
-[^Seth-Gabel-6]: [Bryce Dallas Howard Celebrates 21 Years Since First Date with Husband Seth Gabel: 'My Love'](https://people.com/movies/bryce-dallas-howard-marks-21-years-since-first-date-with-husband-seth-gabel) on [*People*](https://en.wikipedia.org/wiki/People_(magazine%29) ([[February 22]], [[2022]]) ([backup link](https://web.archive.org/web/20230604184145/https://people.com/movies/bryce-dallas-howard-marks-21-years-since-first-date-with-husband-seth-gabel))
-[^Chapter-22-7]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 22 - Guns for Hire|Chapter 22: Guns for Hire]]"
-[^Zero-Friends-Again-8]: ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[Zero Friends Again]]"
+[^Biography-1]: [Bryce Dallas Howard](https://www.biography.com/actors/bryce-dallas-howard) on [*Biography*](https://en.wikipedia.org/wiki/Biography_(TV_program%29#Biography.com) ([backup link](https://web.archive.org/web/20261210203126/https://www.biography.com/actors/bryce-dallas-howard))
+[^Mandalorian-Announcement-2]: [*The Mandalorian* First Image, Directors Revealed](https://www.starwars.com/news/the-mandalorian-revealed) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20181004234537/https://www.starwars.com/news/the-mandalorian-revealed))
+[^Return-of-the-Mandalorian-3]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 5 - Return of the Mandalorian|Chapter 5: Return of the Mandalorian]]"
+[^Ron-Howard-4]: [What Bryce Dallas Howard Learned From George Lucas That She's Bringing to 'The Mandalorian'](https://variety.com/2019/film/news/bryce-dallas-howard-the-mandalorian-star-wars-george-lucas-1203326358) by Jordan Moreau on [*Variety*](https://en.wikipedia.org/wiki/Variety_(magazine%29) ([[September 6]], [[2019]]) ([backup link](https://web.archive.org/web/20191103202328/https://variety.com/2019/film/news/bryce-dallas-howard-the-mandalorian-star-wars-george-lucas-1203326358))
+[^The-Sith-Lord-5]: *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]* — "[[The Sith Lord]]"
+[^EW-6]: [Ron Howard reveals brother Clint Howard's Solo: A Star Wars Story character](http://ew.com/movies/2018/04/21/han-solo-star-wars-clint-howard-character) by Nick Romano on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([[April 21]], [[2018]]) ([backup link](https://web.archive.org/web/20180627134349/http://ew.com/movies/2018/04/21/han-solo-star-wars-clint-howard-character))
+[^Seth-Gabel-7]: [Bryce Dallas Howard Celebrates 21 Years Since First Date with Husband Seth Gabel: 'My Love'](https://people.com/movies/bryce-dallas-howard-marks-21-years-since-first-date-with-husband-seth-gabel) on [*People*](https://en.wikipedia.org/wiki/People_(magazine%29) ([[February 22]], [[2022]]) ([backup link](https://web.archive.org/web/20230604184145/https://people.com/movies/bryce-dallas-howard-marks-21-years-since-first-date-with-husband-seth-gabel))
+[^Chapter-22-8]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 22 - Guns for Hire|Chapter 22: Guns for Hire]]"
+[^Zero-Friends-Again-9]: ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[Zero Friends Again]]"
 
 ## External links
 

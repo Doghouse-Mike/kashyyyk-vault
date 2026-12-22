@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: The Secrets of the Sith: The Chronicles of Emperor Palpatine"
   - "Star Wars: The Secrets of the Sith (Legacy Edition)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Secrets_of_the_Sith:_The_Chronicles_of_Emperor_Palpatine"
-revision: 15549234
-archived: 2026-12-03
+revision: 15895058
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -44,6 +44,19 @@ tags:
 ### Editions
 
 - ISBN 9798337401898; [[May 12]], [[2026]]; [[Insight Editions]]; US hardcover[^Edelweiss-1]
+
+## Appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[Darth Sidious]] |
+| --- |
 
 ## Notes and references
 

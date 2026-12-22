@@ -3,8 +3,8 @@ title: "Radar/Legends"
 aliases:
   - "Radar/Legends"
 source: "https://starwars.fandom.com/wiki/Radar/Legends"
-revision: 15788946
-archived: 2026-12-02
+revision: 15904945
+archived: 2026-12-21
 categories:
   - "[[Category - Droid sensors]]"
   - "[[Category - Legends articles]]"
@@ -39,6 +39,7 @@ The [[1987]] [[Star Wars - The Roleplaying Game (first edition)|first edition]] 
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]* (Mentioned only)
 - *[[Jedi's Honor]]*
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 

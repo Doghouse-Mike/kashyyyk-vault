@@ -1,8 +1,8 @@
 ---
 title: "Frist wolf"
 source: "https://starwars.fandom.com/wiki/Frist_wolf"
-revision: 14953657
-archived: 2026-12-02
+revision: 15892507
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Trandosha]]"
@@ -47,6 +47,7 @@ Frist wolves were first mentioned in the [[The High Republic (2021) 2|second iss
 ## Sources
 
 - "[[Kashyyyk and Other Planets in the Mid Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+- [[Star Wars - Darth Vader 61|*Star Wars: Darth Vader* 61]] [[Planets (department)|Planets: Trandosha]]
 
 ## Notes and references
 

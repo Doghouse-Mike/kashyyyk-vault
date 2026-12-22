@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of the Separatist War"
+aliases:
+  - "Category:Battles of the Separatist War"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Separatist_War"
+revision: 12006892
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of Ord Mantell]]"
+  - "[[Category - Battles of the Cold War (Galactic Republic–Sith Empire)]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Separatist War
+This category is for battles of the [[Separatist War]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

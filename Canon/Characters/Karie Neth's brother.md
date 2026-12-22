@@ -1,8 +1,8 @@
 ---
 title: "Karie Neth's brother"
 source: "https://starwars.fandom.com/wiki/Karie_Neth's_brother"
-revision: 14452505
-archived: 2026-12-02
+revision: 15888395
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -20,7 +20,7 @@ tags:
 > | **Family information** | |
 > | Sibling(s) | [[Karie Neth]][^Extra-Five-Percent-1] |
 
-A **male** individual was the brother of the rebel pilot [[Karie Neth]]. She often sent him messages before attackes.[^Extra-Five-Percent-1]
+A **male** individual was the brother of the rebel pilot [[Karie Neth]]. She often sent him messages before attacks.[^Extra-Five-Percent-1]
 
 ## Appearances
 

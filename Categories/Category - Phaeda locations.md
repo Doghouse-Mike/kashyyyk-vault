@@ -1,11 +1,22 @@
 ---
 title: "Category:Phaeda locations"
+aliases:
+  - "Category:Phaeda locations"
+source: "https://starwars.fandom.com/wiki/Category:Phaeda_locations"
+revision: 14928161
+archived: 2026-12-22
+categories:
+  - "[[Category - Cademimu sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Phaeda - Legends|Phaeda]].
 
-# Phaeda locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Phaeda)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

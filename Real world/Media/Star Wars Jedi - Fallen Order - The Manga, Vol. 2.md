@@ -5,8 +5,8 @@ aliases:
   - "Jedi Fallen Order: The Manga, Vol. 2"
   - "Star Wars Jedi: Fallen Order, Vol. 2"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order:_The_Manga,_Vol._2"
-revision: 15700720
-archived: 2026-12-03
+revision: 15887974
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - 2027 releases]]"
@@ -17,7 +17,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|comic] Star Wars Jedi: Fallen Order: The Manga , Vol. 2
-> ![JediFallenOrderMangaVol2|250](https://static.wikia.nocookie.net/starwars/images/4/46/JediFallenOrderMangaVol2.jpg/revision/latest/scale-to-width-down/800)
+> ![JediFallenOrder-Manga-V2-EnglishCover|250](https://static.wikia.nocookie.net/starwars/images/2/29/JediFallenOrder-Manga-V2-EnglishCover.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -52,6 +52,16 @@ Within *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*, [[Cal K
 
 - ISBN 9781804913871; [[May 5]], [[2026]]; [[Panini]]; UK paperback[^Amazon-1]
 - ISBN 9798217377800; [[June 8]], [[2027]]; [[Random House Worlds]]; US paperback[^Penguin-2]
+
+### Cover gallery
+
+![UK cover|185](https://static.wikia.nocookie.net/starwars/images/4/46/JediFallenOrderMangaVol2.jpg/revision/latest/scale-to-width-down/800)
+
+UK cover
+
+![US cover|185](https://static.wikia.nocookie.net/starwars/images/2/29/JediFallenOrder-Manga-V2-EnglishCover.jpg/revision/latest/scale-to-width-down/800)
+
+US cover
 
 ## Appearances
 

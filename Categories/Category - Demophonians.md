@@ -1,11 +1,17 @@
 ---
 title: "Category:Demophonians"
+aliases:
+  - "Category:Demophonians"
+source: "https://starwars.fandom.com/wiki/Category:Demophonians"
+revision: 10994445
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Demophonians
+This category is for inhabitants of the planet [[Demophon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

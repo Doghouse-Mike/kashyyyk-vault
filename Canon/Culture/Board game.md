@@ -1,8 +1,8 @@
 ---
 title: "Board game"
 source: "https://starwars.fandom.com/wiki/Board_game"
-revision: 15704532
-archived: 2026-12-02
+revision: 15887688
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Games]]"
@@ -32,4 +32,4 @@ A **board game** was any game played with pieces on a board.[^Attack-on-Starkill
 [^Lesser-Evil-3]: *[[Thrawn Ascendancy - Lesser Evil|Thrawn Ascendancy: Lesser Evil]]*
 
 - Related categories:
-- Board games
+- [[Category - Board games|Board games]]

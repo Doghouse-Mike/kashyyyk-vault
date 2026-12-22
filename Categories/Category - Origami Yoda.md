@@ -1,11 +1,16 @@
 ---
 title: "Category:Origami Yoda"
+aliases:
+  - "Category:Origami Yoda"
+source: "https://starwars.fandom.com/wiki/Category:Origami_Yoda"
+revision: 15404962
+archived: 2026-12-22
+categories:
+  - "[[Category - Non-canon Young Readers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Origami Yoda
+Books from the *[[Origami Yoda]]* series
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

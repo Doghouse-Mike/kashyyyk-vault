@@ -1,15 +1,28 @@
 ---
 title: "Category:Nal Hutta locations"
+aliases:
+  - "Category:Nal Hutta locations"
+source: "https://starwars.fandom.com/wiki/Category:Nal_Hutta_locations"
+revision: 15454500
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Y'Toub system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Planet - Legends|planet]] [[Nal Hutta - Legends|Nal Hutta]].
 
-# Nal Hutta locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Nal_Hutta)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%9A_%E1%83%B0%E1%83%90%E1%83%A2%E1%83%90%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Nal_Hutta_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (65)
+## Pages in this category (66)
 
 - [[Bakuush's palace]]
 - [[Baratatta]]
@@ -21,6 +34,7 @@ tags:
 - [[Bilbousa - Legends|Bilbousa/Legends]]
 - [[Bog]]
 - [[Borga's palace]]
+- [[Category - Minboosa District locations|Category:Minboosa District locations]]
 - [[Churo's greenhouse laboratory]]
 - [[Communal nursery]]
 - [[Devirsivik Clan's palace]]

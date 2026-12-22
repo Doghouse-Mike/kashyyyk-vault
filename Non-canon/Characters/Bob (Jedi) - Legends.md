@@ -3,8 +3,8 @@ title: "Bob (Jedi)/Legends"
 aliases:
   - "Bob (Jedi)/Legends"
 source: "https://starwars.fandom.com/wiki/Bob_(Jedi)/Legends"
-revision: 15686632
-archived: 2026-12-02
+revision: 15902033
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - LEGO content]]"

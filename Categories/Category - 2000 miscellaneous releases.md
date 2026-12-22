@@ -1,15 +1,25 @@
 ---
 title: "Category:2000 miscellaneous releases"
+aliases:
+  - "Category:2000 miscellaneous releases"
+source: "https://starwars.fandom.com/wiki/Category:2000_miscellaneous_releases"
+revision: 15187918
+archived: 2026-12-21
+categories:
+  - "[[Category - 2000 releases]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Comic reprint magazines, reference magazines, unlicensed content, and other miscellaneous media released in [[2000]].
 
-# 2000 miscellaneous releases
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:2000_%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%AE%E1%83%95%E1%83%90%E1%83%93%E1%83%90%E1%83%A1%E1%83%AE%E1%83%95%E1%83%90_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%94%E1%83%9B%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (39)
+## Pages in this category (41)
 
 - [[Child of Light]]
 - [[Flight of the Jedi]]
@@ -21,6 +31,7 @@ tags:
 - [[Gwiezdne wojny Komiks 4 - 2000|Gwiezdne wojny Komiks 4/2000]]
 - [[Gwiezdne wojny Komiks 5 - 2000|Gwiezdne wojny Komiks 5/2000]]
 - [[Gwiezdne wojny Komiks 6 - 2000|Gwiezdne wojny Komiks 6/2000]]
+- [[Kira Lar, Human Rebel Soldier]]
 - [[Masters of Role Playing 8]]
 - [[Rescue on Casazza]]
 - [[Star Wars Comic 14]]
@@ -46,6 +57,7 @@ tags:
 - [[Star Wars Comic 31]]
 - [[Star Wars Comic 32]]
 - [[The Nova Crystal]]
+- [[Tresk Im'nel, Bothan Noble]]
 - [[Trilogy-3]]
 - [[Valkyrie 19]]
 - [[Valkyrie 20]]

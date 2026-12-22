@@ -1,11 +1,21 @@
 ---
 title: "Category:Rishi Maze locations"
+aliases:
+  - "Category:Rishi Maze locations"
+source: "https://starwars.fandom.com/wiki/Category:Rishi_Maze_locations"
+revision: 14931940
+archived: 2026-12-22
+categories:
+  - "[[Category - Extragalactic locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations in the [[Rishi Maze]].
 
-# Rishi Maze locations
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Rishi_Labirenti_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

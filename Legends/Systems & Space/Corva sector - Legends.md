@@ -3,8 +3,8 @@ title: "Corva sector/Legends"
 aliases:
   - "Corva sector/Legends"
 source: "https://starwars.fandom.com/wiki/Corva_sector/Legends"
-revision: 15619423
-archived: 2026-12-02
+revision: 15886718
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square O-3]]"
@@ -82,11 +82,17 @@ The New Republic Corva sector fleet contained the carrier-cruiser *Nova* as its 
    "[[Relic (article)|Relic]]" — [[Star Wars Adventure Journal 6|*Star Wars Adventure Journal* 6]] (reprinted in *[[Classic Adventures - Volume Four — The Best of the Journal|Classic Adventures: Volume Four — The Best of the Journal]]*) (First mentioned)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
-   "[[Counterstrike (Adventure Journal)|Counterstrike]]" — [[Star Wars Adventure Journal 8|*Star Wars Adventure Journal* 8]] (reprinted in *[[Classic Adventures - Volume Four — The Best of the Journal|Classic Adventures: Volume Four — The Best of the Journal]]*) (First appearance)
+   "[[Counterstrike (Adventure Journal)|Counterstrike]]" — [[Star Wars Adventure Journal 8|*Star Wars Adventure Journal* 8]] (reprinted in *[[Classic Adventures - Volume Four — The Best of the Journal|Classic Adventures: Volume Four — The Best of the Journal]]*)
 - *[[Boba Fett - Agent of Doom|Boba Fett: Agent of Doom]]*
+- *[[Jedi Search]]* (First appearance)
+- [[Dark Apprentice (novel)|*Dark Apprentice*]]
+- *[[Young Jedi Knights - Shadow Academy|Young Jedi Knights: Shadow Academy]]* (Appears in hologram)
+- *[[Young Jedi Knights - The Lost Ones|Young Jedi Knights: The Lost Ones]]* (Appears in hologram)
 
 ## Sources
 
+- [[1995 Topps Star Wars Galaxy Series 3|1995 Topps *Star Wars Galaxy* Series 3]] Card: #315 - Courtney Skinner (Picture only)
+- *[[The Jedi Academy Sourcebook]]* (Picture only)
 - *[[Star Wars Encyclopedia]]*
 - *[[Secrets of Naboo]]*
 - [[The Official Star Wars Fact File 107|*The Official Star Wars Fact File* 107]] FET 33-34: Boba Fett (Picture only)
@@ -118,4 +124,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Corva-Sektor)
 
 - Related categories:
-- Corva sector locations
+- [[Category - Corva sector locations|Corva sector locations]]

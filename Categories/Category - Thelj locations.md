@@ -1,11 +1,18 @@
 ---
 title: "Category:Thelj locations"
+aliases:
+  - "Category:Thelj locations"
+source: "https://starwars.fandom.com/wiki/Category:Thelj_locations"
+revision: 15690134
+archived: 2026-12-22
+categories:
+  - "[[Category - Airam sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thelj locations
+This category is for locations on [[Thelj]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

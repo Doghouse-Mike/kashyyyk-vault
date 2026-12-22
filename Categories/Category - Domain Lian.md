@@ -1,11 +1,16 @@
 ---
 title: "Category:Domain Lian"
+aliases:
+  - "Category:Domain Lian"
+source: "https://starwars.fandom.com/wiki/Category:Domain_Lian"
+revision: 15046675
+archived: 2026-12-21
+categories:
+  - "[[Category - Yuuzhan Vong]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Domain Lian
+This category is for members of [[Domain Lian]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

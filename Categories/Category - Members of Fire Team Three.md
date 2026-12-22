@@ -1,11 +1,16 @@
 ---
 title: "Category:Members of Fire Team Three"
+aliases:
+  - "Category:Members of Fire Team Three"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_Fire_Team_Three"
+revision: 15834531
+archived: 2026-12-22
+categories:
+  - "[[Category - Coruscant Rescue Ops personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of Fire Team Three
+This category is for members of [[Fire Team Three]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

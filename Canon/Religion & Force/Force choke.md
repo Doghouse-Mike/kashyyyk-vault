@@ -6,8 +6,8 @@ aliases:
   - "Force-choke"
   - "Telekinetic strangulation"
 source: "https://starwars.fandom.com/wiki/Force_choke"
-revision: 15812506
-archived: 2026-12-02
+revision: 15900960
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dark side powers]]"
@@ -294,7 +294,7 @@ Asajj Ventress Force choking both Obi-Wan Kenobi and Anakin Skywalker.
 
 During the [[Battle of Teth|battle]] of [[Teth]], Ventress Force choked [[Clone Captain]] [[Rex]] in order to coerce him to give Skywalker's location in the [[B'omarr Order Monastery]]. However, Rex refused until she used a [[Mind trick|mind trick]] on him.[^TCW-film-52] During the [[Battle of Kamino|Battle]] of [[Kamino]], she Force choked [[Advanced Recon Commando|ARC trooper]] commander [[Colt]] before she Force pulled him onto her lightsaber and kissed him.[^ARC-Troopers-53] In a [[Battle of Sullust|space battle]] in the [[Sullust system]], Asajj Ventress's [[Starfighter|starfighter]] crashed on a Separatist flagship. Injured, Ventress was confronted by Anakin Skywalker and Obi-Wan Kenobi. A heated lightsaber battle ensued. After battling both Jedi, Ventress was brought to her knees and seemingly defeated. Refusing to surrender, she reached out in a final desperate fit of rage and Force choked both Jedi at the same time, momentarily halting their attack. Ventress was barely able to escape and seek refuge on her [[Homeworld|home planet]], [[Dathomir]].[^Nightsisters-17]
 
-After being betrayed by the Sith, Ventress got involved with some bounty hunters, including a young [[Boba Fett]]. Towards the end of a bounty [[Hunting|hunting]] [[Safe cargo objective|mission]], Ventress and Boba began to argue about their part in the mission and their share of the [[Bounty|bounty]]. Tempers quickly flared, and Boba brashly told Ventress that she did not know who she was dealing with. At that, Ventress lifted Boba in a Force choke and informed him that he did not know who he was dealing with. After this encounter, Boba found himself bound, gagged, and locked inside a box.[^Bounty-54]
+After being betrayed by the Sith, Ventress got involved with some bounty hunters, including a young [[Boba Fett]]. Towards the end of a bounty [[Hunting|hunting]] [[Job on Quarzite|mission]], Ventress and Boba began to argue about their part in the mission and their share of the [[Bounty|bounty]]. Tempers quickly flared, and Boba brashly told Ventress that she did not know who she was dealing with. At that, Ventress lifted Boba in a Force choke and informed him that he did not know who he was dealing with. After this encounter, Boba found himself bound, gagged, and locked inside a box.[^Bounty-54]
 
 ### Savage Opress
 

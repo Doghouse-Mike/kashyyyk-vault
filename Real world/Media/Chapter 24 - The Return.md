@@ -4,8 +4,8 @@ aliases:
   - "Chapter 24: The Return"
   - "Chapter 24"
 source: "https://starwars.fandom.com/wiki/Chapter_24:_The_Return"
-revision: 15873502
-archived: 2026-12-02
+revision: 15896981
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -235,7 +235,7 @@ Locations
 
 Organizations and titles
 
-| - [[Anzellan Droidsmiths]] - [[Armorer]] - [[Bounty hunter]] - [[Droidsmith]] - [[Imperial Remnant\|Neo-Imperial forces]]   - [[Gideon's Imperial remnant]]     - [[Gideon's clones]]     - [[Gideon's fleet]]       - [[Gideon's TIE - IN interceptor squadron\|Gideon's TIE/IN interceptor squadron]]         - [[Imperial Starfighter Pilot]]     - [[Moff]]     - [[Imperial Armored Commando]]   - [[Thrawn's forces]]     - [[Gilad Pellaeon's delegation]]   - [[Unknown Regions Imperial remnant]]     - [[Praetorian Guard]]       - [[Gideon's Praetorian Guard]] - [[Knight (noble rank)\|Knight]] - [[Magistrate]]   - [[High Magistrate]] - [[Mandalorian]]   - [[Children of the Watch]]     - [[Clan Mudhorn]]     - [[Shriek-hawk Training team]]     - [[The Tribe]]       - [[Mandalorian apprentice]] (First appearance) (First identified as Mandalorian apprentice)       - [[Mandalorian Armorer]]   - [[Clan Eldar]]   - [[Death Watch]] (Emblem only)   - [[House Kryze]]     - [[Clan Kryze]]   - [[House Vizsla]]     - [[Clan Vizsla]]   - [[Mandalore (title)\|Mand'alor]]   - [[Mandalorian warrior]]   - [[Mandalorian resistance]]     - [[Bo-Katan Kryze's unit]]     - [[Mandalorian fleet]]       - [[Fleet Command (Mandalorian)\|Fleet Command]]     - [[Nite Owls]]   - [[Mandalorian survivors]] - [[Marshal]] - [[Metalsmith]] - [[New Republic]]   - [[New Republic Defense Force]]     - [[New Republic Defense Fleet]]       - [[New Republic Defense Fleet Starfighter Corps\|New Republic Starfighter Corps]]         - [[Adelphi Rangers]]         - [[New Republic pilot]]     - [[New Republic officer]] - [[Officer]]   - [[Captain]] - [[Privateer]] |
+| - [[Anzellan Droidsmiths]] - [[Armorer]] - [[Bounty hunter]] - [[Droidsmith]] - [[Imperial Remnant\|Neo-Imperial forces]]   - [[Gideon's Imperial remnant]]     - [[Gideon's clones]] (First appearance)     - [[Gideon's fleet]]       - [[Gideon's TIE - IN interceptor squadron\|Gideon's TIE/IN interceptor squadron]]         - [[Imperial Starfighter Pilot]]     - [[Moff]]     - [[Imperial Armored Commando]]   - [[Thrawn's forces]]     - [[Gilad Pellaeon's delegation]]   - [[Unknown Regions Imperial remnant]]     - [[Praetorian Guard]]       - [[Gideon's Praetorian Guard]] - [[Knight (noble rank)\|Knight]] - [[Magistrate]]   - [[High Magistrate]] - [[Mandalorian]]   - [[Children of the Watch]]     - [[Clan Mudhorn]]     - [[Shriek-hawk Training team]]     - [[The Tribe]]       - [[Mandalorian apprentice]] (First appearance) (First identified as Mandalorian apprentice)       - [[Mandalorian Armorer]]   - [[Clan Eldar]]   - [[Death Watch]] (Emblem only)   - [[House Kryze]]     - [[Clan Kryze]]   - [[House Vizsla]]     - [[Clan Vizsla]]   - [[Mandalore (title)\|Mand'alor]]   - [[Mandalorian warrior]]   - [[Mandalorian resistance]]     - [[Bo-Katan Kryze's unit]]     - [[Mandalorian fleet]]       - [[Fleet Command (Mandalorian)\|Fleet Command]]     - [[Nite Owls]]   - [[Mandalorian survivors]] - [[Marshal]] - [[Metalsmith]] - [[New Republic]]   - [[New Republic Defense Force]]     - [[New Republic Defense Fleet]]       - [[New Republic Defense Fleet Starfighter Corps\|New Republic Starfighter Corps]]         - [[Adelphi Rangers]]         - [[New Republic pilot]]     - [[New Republic officer]] - [[Officer]]   - [[Captain]] - [[Privateer]] |
 | --- |
 
 Sentient species

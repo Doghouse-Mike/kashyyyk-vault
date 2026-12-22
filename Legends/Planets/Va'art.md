@@ -1,8 +1,8 @@
 ---
 title: "Va'art"
 source: "https://starwars.fandom.com/wiki/Va'art"
-revision: 15778045
-archived: 2026-12-02
+revision: 15885823
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square Q-8]]"

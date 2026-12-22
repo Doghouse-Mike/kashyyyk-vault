@@ -1,15 +1,23 @@
 ---
 title: "Category:Calaron sector locations"
+aliases:
+  - "Category:Calaron sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Calaron_sector_locations"
+revision: 14901194
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Calaron sector locations
+Locations in the [[Calaron sector - Legends|Calaron sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (107)
+## Pages in this category (113)
 
 - [[Ac'fren system]]
 - [[Ac'fren system - Legends|Ac'fren system/Legends]]
@@ -31,6 +39,12 @@ tags:
 - [[Bnach system]]
 - [[Bnach system - Legends|Bnach system/Legends]]
 - [[Breeding grounds]]
+- [[Category - Baroonda locations|Category:Baroonda locations]]
+- [[Category - Darvannis locations|Category:Darvannis locations]]
+- [[Category - Kegan locations|Category:Kegan locations]]
+- [[Category - Ku'Bakai system locations|Category:Ku'Bakai system locations]]
+- [[Category - Seregar locations|Category:Seregar locations]]
+- [[Category - Sisk system locations|Category:Sisk system locations]]
 - [[Darvannis]]
 - [[Darvannis system]]
 - [[Delacrix system]]

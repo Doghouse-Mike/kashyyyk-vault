@@ -3,8 +3,8 @@ title: "Gideon's Imperial remnant"
 aliases:
   - "Moff Gideon's Imperial Remnant"
 source: "https://starwars.fandom.com/wiki/Gideon's_Imperial_remnant"
-revision: 15812786
-archived: 2026-12-02
+revision: 15896268
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Factions of the Imperial Remnant]]"
@@ -41,7 +41,7 @@ tags:
 
 Around the [[Standard year|year]] [[9 ABY]], Gideon's forces came into contact with [[Din Djarin]], a Mandalorian [[Bounty hunter|bounty hunter]] whom "[[The Client|the Client]]" hired on [[Nevarro]] to [[Mission to Arvala-7|retrieve]] an asset named [[Din Grogu|Grogu]]. Although the Mandalorian delivered Grogu to the remnant, he later had a change of [[Heart|heart]] and [[Incident on Nevarro|rescued]] Grogu. The remnant then occupied the local [[Nevarro City|town]] but was [[Clash on Nevarro|driven off]] when Djarin returned and defeated Moff Gideon, who returned his [[Gideon's fleet|fleet]]. The Moff continued his operations and used an army of third generation [[Dark Trooper|Dark Troopers]] to assist him. Gideon managed to succeed in [[Battle of Tython (9 ABY)|capturing]] the child on [[Tython]], before [[Jedi Master]] [[Luke Skywalker]] [[Assault on Moff Gideon's cruiser|rescued]] him and defeated the Dark Troopers.
 
-Moff Gideon was arrested by the New Republic, and his key scientist [[Penn Pershing|Pershing]] defected to their [[New Republic Amnesty Program|amnesty program]], before Gideon managed to [[Extraction of Moff Gideon|escape]] and work in the shadows on the world of Mandalore. With an army of commandos at his disposal, alongside reinforcements provided by the [[Shadow Council (Imperial Remnant)|Shadow Council]], Gideon's faction fought in one final [[Liberation of Mandalore|battle]] against the Mandalorians who sought to reclaim their homeworld, in which they ultimately met their defeat.
+Moff Gideon was arrested by the [[New Republic]], and his key scientist [[Penn Pershing|Pershing]] defected to their [[New Republic Amnesty Program|amnesty program]], before Gideon managed to [[Extraction of Moff Gideon|escape]] and work in the shadows on the world of Mandalore. With an army of commandos at his disposal, alongside reinforcements provided by the [[Shadow Council (Imperial Remnant)|Shadow Council]], Gideon's faction fought in one final [[Liberation of Mandalore|battle]] against the Mandalorians who sought to reclaim their homeworld, in which they ultimately met their defeat.
 
 ## Description
 
@@ -379,4 +379,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%86%D0%BC%D0%BF%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BB%D0%B8%D1%88%D0%BE%D0%BA_%D2%90%D1%96%D0%B4%D1%96%D0%BE%D0%BD%D0%B0)
 
 - Related categories:
-- Gideon's Imperial remnant
+- [[Category - Gideon's Imperial remnant|Gideon's Imperial remnant]]

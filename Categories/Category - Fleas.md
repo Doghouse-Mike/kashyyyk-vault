@@ -1,11 +1,17 @@
 ---
 title: "Category:Fleas"
+aliases:
+  - "Category:Fleas"
+source: "https://starwars.fandom.com/wiki/Category:Fleas"
+revision: 14668044
+archived: 2026-12-21
+categories:
+  - "[[Category - Insects]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fleas
+This category is for types of [[Flea|fleas]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

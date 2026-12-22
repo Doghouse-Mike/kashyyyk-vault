@@ -1,15 +1,29 @@
 ---
 title: "Category:Alliance to Restore the Republic military units"
+aliases:
+  - "Category:Alliance to Restore the Republic military units"
+source: "https://starwars.fandom.com/wiki/Category:Alliance_to_Restore_the_Republic_military_units"
+revision: 13139232
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance to Restore the Republic organizations]]"
+  - "[[Category - Military units by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Forces who served the [[Alliance to Restore the Republic|Rebel Alliance]].
 
-# Alliance to Restore the Republic military units
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Unidades_militares_de_la_Alianza_para_Restaurar_la_Rep%C3%BAblica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A6%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%90%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%AB%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A5%E1%83%95%E1%83%94%E1%83%93%E1%83%90%E1%83%9C%E1%83%90%E1%83%A7%E1%83%9D%E1%83%A4%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cumhuriyet%27i_Yeniden_Kurma_Birli%C4%9Fi_askeri_birimleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%92%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B2%D1%96_%D1%84%D0%BE%D1%80%D0%BC%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D0%90%D0%BB%D1%8C%D1%8F%D0%BD%D1%81%D1%83_%D0%BF%D0%BE%D0%B2%D1%81%D1%82%D0%B0%D0%BD%D1%86%D1%96%D0%B2)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (99)
+## Pages in this category (115)
 
 - [[121 1]]
 - [[Alabard's Comets]]
@@ -34,6 +48,22 @@ tags:
 - [[Bormea sector Rebel underground]]
 - [[Bufopel Protector]]
 - [[Calamari Defense Force]]
+- [[Category - Alliance to Restore the Republic companies|Category:Alliance to Restore the Republic companies]]
+- [[Category - Alliance to Restore the Republic divisions|Category:Alliance to Restore the Republic divisions]]
+- [[Category - Alliance to Restore the Republic fighter wings|Category:Alliance to Restore the Republic fighter wings]]
+- [[Category - Alliance to Restore the Republic fleets|Category:Alliance to Restore the Republic fleets]]
+- [[Category - Alliance to Restore the Republic platoons|Category:Alliance to Restore the Republic platoons]]
+- [[Category - Alliance to Restore the Republic regiments|Category:Alliance to Restore the Republic regiments]]
+- [[Category - Alliance to Restore the Republic sector forces|Category:Alliance to Restore the Republic sector forces]]
+- [[Category - Alliance to Restore the Republic shuttle groups|Category:Alliance to Restore the Republic shuttle groups]]
+- [[Category - Alliance to Restore the Republic Special Forces units|Category:Alliance to Restore the Republic Special Forces units]]
+- [[Category - Alliance to Restore the Republic squads|Category:Alliance to Restore the Republic squads]]
+- [[Category - Alliance to Restore the Republic starfighter squadrons|Category:Alliance to Restore the Republic starfighter squadrons]]
+- [[Category - Alliance to Restore the Republic transport groups|Category:Alliance to Restore the Republic transport groups]]
+- [[Category - Members of Bail Organa's resistance movement|Category:Members of Bail Organa's resistance movement]]
+- [[Category - Phoenix Cell personnel|Category:Phoenix Cell personnel]]
+- [[Category - Red Hand Squadron personnel|Category:Red Hand Squadron personnel]]
+- [[Category - Scandium Team members|Category:Scandium Team members]]
 - [[Churhee's Riflemen]]
 - [[Cobalt Group]]
 - [[Corellian Guard]]

@@ -1,8 +1,8 @@
 ---
 title: "Amandla Stenberg"
 source: "https://starwars.fandom.com/wiki/Amandla_Stenberg"
-revision: 15881108
-archived: 2026-12-02
+revision: 15899453
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - The Acolyte actors]]"
 kind: "People"
@@ -24,7 +24,7 @@ tags:
 > ―Amandla Stenberg on Instagram
 >
 
-**Amandla Stenberg** is an actress who portrays [[Verosha Aniseya|Verosha]] and [[Mae-ho Aniseya]] in *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* (2024).[^Announcement-2] She is best-known for playing [Rue](https://thehungergames.fandom.com/wiki/Rue) in [*The Hunger Games*](https://en.wikipedia.org/wiki/The_Hunger_Games_(film%29) (2012),[^The-Film-Stage-3] and for starring in films such as [*Everything, Everything*](https://en.wikipedia.org/wiki/Everything,_Everything_(film%29) (2017),[^The-Hollywood-Reporter-4] [*The Hate U Give*](https://en.wikipedia.org/wiki/The_Hate_U_Give_(film%29) (2018),[^Variety-5] and [*The Darkest Minds*](https://en.wikipedia.org/wiki/The_Darkest_Minds) (2018).[^Darkest-Minds-Hollywood-Reporter-6]
+**Amandla Stenberg** is an actress who portrays [[Verosha Aniseya|Verosha]] and [[Mae-ho Aniseya]] in *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* (2024).[^Announcement-2] She is best known for playing [Rue](https://thehungergames.fandom.com/wiki/Rue) in [*The Hunger Games*](https://en.wikipedia.org/wiki/The_Hunger_Games_(film%29) (2012),[^The-Film-Stage-3] and for starring in films such as [*Everything, Everything*](https://en.wikipedia.org/wiki/Everything,_Everything_(film%29) (2017),[^The-Hollywood-Reporter-4] [*The Hate U Give*](https://en.wikipedia.org/wiki/The_Hate_U_Give_(film%29) (2018),[^Variety-5] and [*The Darkest Minds*](https://en.wikipedia.org/wiki/The_Darkest_Minds) (2018).[^Darkest-Minds-Hollywood-Reporter-6]
 
 ## Works
 

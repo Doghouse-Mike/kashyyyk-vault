@@ -1,17 +1,24 @@
 ---
 title: "Category:Zeltron culture"
+aliases:
+  - "Category:Zeltron culture"
+source: "https://starwars.fandom.com/wiki/Category:Zeltron_culture"
+revision: 12001251
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zeltron culture
+This category is for elements of [[Zeltron - Legends|Zeltron]] culture.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (15)
+## Pages in this category (17)
 
 - [[Cafarel]]
+- [[Category - Battles of Zeltros|Category:Battles of Zeltros]]
+- [[Category - Zeltrons|Category:Zeltrons]]
 - [[Elixir of Infatuation]]
 - [[Essence of Zeltros]]
 - [[Rule of Celebration]]

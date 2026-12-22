@@ -1,11 +1,18 @@
 ---
 title: "Category:Sith Empire moons"
+aliases:
+  - "Category:Sith Empire moons"
+source: "https://starwars.fandom.com/wiki/Category:Sith_Empire_moons"
+revision: 14759892
+archived: 2026-12-22
+categories:
+  - "[[Category - Sith Empire astronomical objects]]"
+  - "[[Category - Sith moons]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sith Empire moons
+This category is for [[Moon|moons]] affiliated with the [[Sith Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

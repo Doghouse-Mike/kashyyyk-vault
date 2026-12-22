@@ -3,8 +3,8 @@ title: "Drum/Legends"
 aliases:
   - "Drum/Legends"
 source: "https://starwars.fandom.com/wiki/Drum/Legends"
-revision: 15875607
-archived: 2026-12-02
+revision: 15901536
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Percussion musical instruments]]"
@@ -36,6 +36,7 @@ After the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] and [[Ew
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[Cloak of Deception]]* (and [[Cloak of Deception (unabridged audiobook)|unabridged audiobook]]) (Mentioned only)
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]* (Mentioned only)
 - *[[The Cestus Deception]]*
 - *[[Star Wars - Yoda's Challenge Activity Center|Star Wars: Yoda's Challenge Activity Center]]*
 - ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
@@ -85,4 +86,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Drums)
 
 - Related categories:
-- Drums
+- [[Category - Drums|Drums]]

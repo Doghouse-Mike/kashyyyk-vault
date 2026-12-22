@@ -1,8 +1,8 @@
 ---
 title: "Bounty (episode)"
 source: "https://starwars.fandom.com/wiki/Bounty_(episode)"
-revision: 15696974
-archived: 2026-12-02
+revision: 15900953
+archived: 2026-12-21
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - Canon media]]"
@@ -139,7 +139,7 @@ Events
 
 Canon events
 
-| - [[Republic Era]]   - [[Battle of Dathomir]] (In flashback(s))   - [[Clone Wars]] (In flashback(s))   - [[War on Quarzite]] (First appearance)     - [[Safe cargo objective]] (First appearance) |
+| - [[Republic Era]]   - [[Battle of Dathomir]] (In flashback(s))   - [[Clone Wars]] (In flashback(s))   - [[War on Quarzite]] (First appearance)     - [[Job on Quarzite]] (First appearance) |
 | --- |
 
 Legends events

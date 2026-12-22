@@ -1,11 +1,17 @@
 ---
 title: "Category:Sedesians"
+aliases:
+  - "Category:Sedesians"
+source: "https://starwars.fandom.com/wiki/Category:Sedesians"
+revision: 7928637
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sedesians
+For all [[Sedesian|Sedesians]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

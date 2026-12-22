@@ -4,8 +4,8 @@ aliases:
   - "Final Battle of Ruusan"
   - "Last Battle of Ruusan"
 source: "https://starwars.fandom.com/wiki/Seventh_Battle_of_Ruusan"
-revision: 15806284
-archived: 2026-12-03
+revision: 15893640
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 1000 BBY]]"
   - "[[Category - Battles of the Ruusan campaign]]"
@@ -117,6 +117,7 @@ In the fifth part of the blog series *[[Star Wars - The Essential Guide to Warfa
 - [The Sith Fortress](https://web.archive.org/web/20021001233031/http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20020425asithfortress&c=swlfc) on [[Wizards.com]]  ([original site](http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20020425asithfortress&c=swlfc) is defunct)
 - *[[The New Essential Chronology]]*
 - [[Evil Never Dies - The Sith Dynasties|*Evil Never Dies: The Sith Dynasties*]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110604035610/http://www.starwars.com/hyperspace/member/insideronline/88/indexp2.html)) ([original site](http://www.starwars.com/hyperspace/member/insideronline/88/indexp2.html) is defunct)
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Rebellion Era Campaign Guide]]*

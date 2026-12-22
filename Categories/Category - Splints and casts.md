@@ -1,11 +1,21 @@
 ---
 title: "Category:Splints and casts"
+aliases:
+  - "Category:Splints and casts"
+source: "https://starwars.fandom.com/wiki/Category:Splints_and_casts"
+revision: 14097758
+archived: 2026-12-22
+categories:
+  - "[[Category - Medical tools]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for medical technology used to treat broken [[Bone - Legends|bones]].
 
-# Splints and casts
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Atel_ve_al%C3%A7%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

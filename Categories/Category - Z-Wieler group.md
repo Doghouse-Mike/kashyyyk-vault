@@ -1,11 +1,18 @@
 ---
 title: "Category:Z-Wieler group"
+aliases:
+  - "Category:Z-Wieler group"
+source: "https://starwars.fandom.com/wiki/Category:Z-Wieler_group"
+revision: 14107442
+archived: 2026-12-22
+categories:
+  - "[[Category - CR90 corvettes]]"
+  - "[[Category - Starships of Zaarin's forces]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Z-Wieler group
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

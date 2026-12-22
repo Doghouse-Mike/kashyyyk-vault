@@ -1,11 +1,17 @@
 ---
 title: "Category:Kilji vassals"
+aliases:
+  - "Category:Kilji vassals"
+source: "https://starwars.fandom.com/wiki/Category:Kilji_vassals"
+revision: 11792631
+archived: 2026-12-22
+categories:
+  - "[[Category - Kilji Illumine individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kilji vassals
+This category is for [[Kilji vassal|Kilji vassals]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

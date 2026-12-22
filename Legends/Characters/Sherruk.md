@@ -3,8 +3,8 @@ title: "Sherruk"
 aliases:
   - "Sheruk"
 source: "https://starwars.fandom.com/wiki/Sherruk"
-revision: 15338402
-archived: 2026-12-03
+revision: 15893790
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Humans]]"
@@ -32,7 +32,7 @@ tags:
 > ―[[Jon (farmer)|Jon]], about Sherruk
 >
 
-**Sherruk** was a [[Human - Legends|Human]] [[Mandalorian - Legends|Mandalorian]] [[Rally Master]] who fought in the [[Mandalorian Wars]]. He was [[Confrontation on Dantooine|killed]] on [[Dantooine - Legends|Dantooine]] by the [[Amnesia - Legends|amnesiac]] [[Padawan|Jedi Padawan]] [[Revan - Legends|Revan]] at [[Jon (farmer)|Jon's]] request.
+**Sherruk** was a [[Human - Legends|Human]] [[Mandalorian - Legends|Mandalorian]] [[Rally Master]] of the [[Mandalorian Neo-Crusaders - Legends|Mandalorian Neo-Crusaders]] who fought in the [[Mandalorian Wars]]. During the [[Jedi Civil War]], he was [[Confrontation on Dantooine|killed]] on [[Dantooine - Legends|Dantooine]] by the [[Amnesia - Legends|amnesiac]] [[Padawan|Jedi Padawan]] [[Revan - Legends|Revan]] at [[Jon (farmer)|Jon's]] request.
 
 ## Biography
 
@@ -45,7 +45,7 @@ Following the end of the war, he led a group of [[Mandalorian - Legends|Mandalor
 
 It was rumored he received support from the [[Sith - Legends|Sith]]; this would make sense as he [[Death - Legends|killed]] [[Jedi - Legends|Jedi]] and made the locals distrustful of their supposed protectors. As a [[Jedi hunter - Legends|Jedi hunter]], Sherruk enjoyed eliminating Jedi and taking their [[Lightsaber - Legends|lightsabers]] as trophies. He was known to have killed at least two Jedi; one with a [[Color - Legends|red]] lightsaber and one with a blue lightsaber.
 
-In [[3956 BBY]][^Death-date-1], Sherruk and his companions were [[Confrontation on Dantooine|killed]] by a reformed [[Revan - Legends|Revan]], though the former [[Sith Lord - Legends|Sith Lord]] did not find it easy, as Sherruk proved to be a very skilled fighter.
+In [[3956 BBY]],[^Death-date-1] Sherruk and his companions were [[Confrontation on Dantooine|killed]] by a reformed [[Revan - Legends|Revan]], though the former [[Sith Lord - Legends|Sith Lord]] did not find it easy, as Sherruk proved to be a very skilled fighter.
 
 ## Personality and traits
 

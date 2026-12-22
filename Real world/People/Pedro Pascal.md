@@ -1,8 +1,8 @@
 ---
 title: "Pedro Pascal"
 source: "https://starwars.fandom.com/wiki/Pedro_Pascal"
-revision: 15857700
-archived: 2026-12-02
+revision: 15892499
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Din Djarin]]"
   - "[[Category - Star Wars - The Book of Boba Fett actors]]"
@@ -34,7 +34,7 @@ tags:
 
 ## Biography
 
-Pedro Pascal was born on [[April 2]], [[1975]][^This-Week-Ep10-1] in [Santiago](https://en.wikipedia.org/wiki/Santiago), [Chile](https://en.wikipedia.org/wiki/Chile).[^PascalBirth-2] He was recruited by[^Rebellion-televised-5] *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* executive producer[^Chapter-1-6] [[Jon Favreau]] to play the [[Mandalorian]] [[Din Djarin]] in the television series.[^Rebellion-televised-5] On [[December 12]], [[2018]], [[StarWars.com]] announced that Pascal was playing the Mandalorian in the series.[^Pascal-Revealed-7] Pascal was surprised by how compelling Djarin could be without showing his face. Djarin's Mandalorian rules required him to keep his [[Helmet|helmet]] on in front of others, which meant Pascal could work as a voice actor while someone else wore the [[Din Djarin's armor|armor]], keeping him available for other projects.[^Rebellion-televised-5] At the start of *The Mandalorian*, he was given the opportunity to establish Djarin's physical specificity. He observed and picked up from what [[Brendan Wayne]] and [[Lateef Crowder]] did when wearing Djarin's armor.[^Heavy-Lifting-8] When Pascal wore the armor, he found it comparable to "putting on a head-to-toe glove with weights on it." He said wearing the helmet was like going blind because his breath fogged up the narrow slit and there was no peripheral vision. Despite this, the armor made Pascal feel powerful and like a protector.[^Pedro-Pascal-Empire-9]
+Pedro Pascal was born on [[April 2]], [[1975]][^This-Week-Ep10-1] in [Santiago](https://en.wikipedia.org/wiki/Santiago), [Chile](https://en.wikipedia.org/wiki/Chile).[^PascalBirth-2] He was recruited by[^Rebellion-televised-5] *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* executive producer[^Chapter-1-6] [[Jon Favreau]] to play the [[Mandalorian]], [[Din Djarin]], in the television series.[^Rebellion-televised-5] On [[December 12]], [[2018]], [[StarWars.com]] announced that Pascal was playing the Mandalorian in the series.[^Pascal-Revealed-7] Pascal was surprised by how compelling Djarin could be without showing his face. Djarin's Mandalorian rules required him to keep his [[Helmet|helmet]] on in front of others, which meant Pascal could work as a voice actor while someone else wore the [[Din Djarin's armor|armor]], keeping him available for other projects.[^Rebellion-televised-5] At the start of *The Mandalorian*, he was given the opportunity to establish Djarin's physical specificity. He observed and picked up from what [[Brendan Wayne]] and [[Lateef Crowder]] did when wearing Djarin's armor.[^Heavy-Lifting-8] When Pascal wore the armor, he found it comparable to "putting on a head-to-toe glove with weights on it." He said wearing the helmet was like going blind because his breath fogged up the narrow slit and there was no peripheral vision. Despite this, the armor made Pascal feel powerful and like a protector.[^Pedro-Pascal-Empire-9]
 
 ## Works
 

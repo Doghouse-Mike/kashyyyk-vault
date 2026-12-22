@@ -1,8 +1,8 @@
 ---
 title: "Sticky explosive"
 source: "https://starwars.fandom.com/wiki/Sticky_explosive"
-revision: 15461731
-archived: 2026-12-03
+revision: 15900979
+archived: 2026-12-21
 categories:
   - "[[Category - Adhesive demolitions]]"
   - "[[Category - Canon articles]]"
@@ -30,7 +30,7 @@ tags:
 > ―Dengar attacks Chewbacca with a sticky explosive
 >
 
-**Sticky explosives** were adhesive demolitions that were used by the [[Bounty hunter|bounty hunter]] [[Dengar]] when he [[Safe cargo objective|fought]] the [[Kage Warriors]] on the [[Planet|planet]] [[Quarzite]]. These explosives look similar to [[Thermal detonator (2)|thermal detonators]]. Once these devices were attached to the target, Dengar would detonate them.[^Bounty-1]
+**Sticky explosives** were adhesive demolitions that were used by the [[Bounty hunter|bounty hunter]] [[Dengar]] when he [[Job on Quarzite|fought]] the [[Kage Warriors]] on the [[Planet|planet]] [[Quarzite]]. These explosives look similar to [[Thermal detonator (2)|thermal detonators]]. Once these devices were attached to the target, Dengar would detonate them.[^Bounty-1]
 
 ## Appearances
 

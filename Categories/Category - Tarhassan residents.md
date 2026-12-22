@@ -1,11 +1,17 @@
 ---
 title: "Category:Tarhassan residents"
+aliases:
+  - "Category:Tarhassan residents"
+source: "https://starwars.fandom.com/wiki/Category:Tarhassan_residents"
+revision: 11752792
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tarhassan residents
+The category is for residents of the [[Planet - Legends|planet]] [[Tarhassan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Ta-Ree spells"
+aliases:
+  - "Category:Ta-Ree spells"
+source: "https://starwars.fandom.com/wiki/Category:Ta-Ree_spells"
+revision: 11745693
+archived: 2026-12-22
+categories:
+  - "[[Category - Force powers]]"
+  - "[[Category - The Force]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ta-Ree spells
+For all [[Ta-Ree]] spells, manifestations of [[The Force - Legends|the Force]] unique to the [[Planet - Legends|planet]] [[Kathol (planet)|Kathol]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

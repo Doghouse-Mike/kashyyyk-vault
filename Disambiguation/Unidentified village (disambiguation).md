@@ -1,8 +1,10 @@
 ---
 title: "Unidentified village (disambiguation)"
+aliases:
+  - "Unidentified Tusken Raider village"
 source: "https://starwars.fandom.com/wiki/Unidentified_village_(disambiguation)"
-revision: 15693610
-archived: 2026-12-03
+revision: 15901073
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -22,7 +24,7 @@ tags:
 - **[[Unidentified Kashyyyk village]]**
 - **[[Unidentified Nightbrother village]]**
 - **Unidentified resettlement village**
-- **[[Unidentified Tusken Raider village]]**
+- **[[Unidentified Tusken Raider village (Darth Vader)]]**
 - **[[Unidentified Tusken Raider village (Krayt)]]**
 - **[[Unidentified Tusken village]]**
 - **Unidentified village (Alderaan)**

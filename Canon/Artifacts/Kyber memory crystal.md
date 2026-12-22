@@ -1,8 +1,8 @@
 ---
 title: "Kyber memory crystal"
 source: "https://starwars.fandom.com/wiki/Kyber_memory_crystal"
-revision: 15804632
-archived: 2026-12-02
+revision: 15891805
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedi artifacts]]"

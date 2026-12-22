@@ -1,11 +1,16 @@
 ---
 title: "Category:Michaud Industries products"
+aliases:
+  - "Category:Michaud Industries products"
+source: "https://starwars.fandom.com/wiki/Category:Michaud_Industries_products"
+revision: 4603992
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Michaud Industries products
+This category is for products from [[Michaud Industries]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

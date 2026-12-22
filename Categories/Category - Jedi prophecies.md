@@ -1,11 +1,17 @@
 ---
 title: "Category:Jedi prophecies"
+aliases:
+  - "Category:Jedi prophecies"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_prophecies"
+revision: 13603858
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi culture]]"
+  - "[[Category - Prophecies]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jedi prophecies
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

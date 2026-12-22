@@ -1,8 +1,8 @@
 ---
 title: "Richard Donat"
 source: "https://starwars.fandom.com/wiki/Richard_Donat"
-revision: 15878119
-archived: 2026-12-03
+revision: 15904058
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Ewoks voice actors]]"
 kind: "People"
@@ -15,7 +15,7 @@ tags:
 > | **Career** | |
 > | Occupation | Actor |
 
-‡ **Rischard Donat** is an actor known for his roles in Canadian and American television. He is a cast member of the Canadian-American TV series *Haven*. Donat is the younger brother of Peter Donat and the nephew of British actor Robert Donat. He voiced [[Deej Warrick]] on the animated TV series [[Ewoks (television series)|*Ewoks*]].
+**Richard Donat** is an actor known for his roles in Canadian and American television. He is a cast member of the Canadian-American TV series *Haven*. Donat is the younger brother of Peter Donat and the nephew of British actor Robert Donat. He voiced [[Deej Warrick]] on the animated TV series [[Ewoks (television series)|*Ewoks*]].
 
 ## External links
 

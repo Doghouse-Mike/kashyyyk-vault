@@ -1,11 +1,17 @@
 ---
 title: "Category:Auctions"
+aliases:
+  - "Category:Auctions"
+source: "https://starwars.fandom.com/wiki/Category:Auctions"
+revision: 8034928
+archived: 2026-12-21
+categories:
+  - "[[Category - Events]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Auctions
+This category is for auctions.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

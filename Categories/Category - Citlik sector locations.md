@@ -1,11 +1,18 @@
 ---
 title: "Category:Citlik sector locations"
+aliases:
+  - "Category:Citlik sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Citlik_sector_locations"
+revision: 14901759
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Citlik sector locations
+Locations in the [[Citlik sector - Legends|Citlik sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

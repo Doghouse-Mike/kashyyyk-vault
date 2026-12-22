@@ -3,8 +3,8 @@ title: "Epic Collection"
 aliases:
   - "Legends Epic Collection"
 source: "https://starwars.fandom.com/wiki/Epic_Collection"
-revision: 15763477
-archived: 2026-12-02
+revision: 15900604
+archived: 2026-12-21
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Marvel Comics products]]"
@@ -544,6 +544,14 @@ In May of [[2023]], it was announced that Marvel Comics would begin releasing St
 *[[Star Wars Modern Era Epic Collection - Mutiny at Mon Cala|Star Wars Modern Era\ Epic Collection:\ Mutiny at Mon Cala]]*\
 [[February 16]], [[2027]]
 
+![Star Wars Modern Era Epic Collection: Rebels and Rogues July, 2027|185](https://static.wikia.nocookie.net/starwars/images/c/c7/StarWars75-CoverArt.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Star Wars Modern Era Epic Collection: Rebels and Rogues July, 2027
+
+*[[Star Wars Modern Era Epic Collection - Rebels and Rogues|Star Wars Modern Era\ Epic Collection:\ Rebels and Rogues]]*\
+[[July]], 2027
+
 #### Darth Vader
 
 ![Darth Vader Modern Era Epic Collection: Shadows and Secrets November 26, 2024|185](https://static.wikia.nocookie.net/starwars/images/0/02/StarWars-DarthVader-MEEC-Vol-1.jpg/revision/latest/scale-to-width-down/800)
@@ -594,4 +602,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Epic_Collection)
 
 - Related categories:
-- Epic Collection
+- [[Category - Epic Collection|Epic Collection]]

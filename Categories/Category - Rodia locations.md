@@ -1,21 +1,35 @@
 ---
 title: "Category:Rodia locations"
+aliases:
+  - "Category:Rodia locations"
+source: "https://starwars.fandom.com/wiki/Category:Rodia_locations"
+revision: 15263277
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Rodian culture]]"
+  - "[[Category - Tyrius system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Rodia]].
 
-# Rodia locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Rodia)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (47)
+## Pages in this category (49)
 
 - [[Adebsu Enclave]]
 - [[An'yettu Islands]]
 - [[An'yettu Islands - Legends|An'yettu Islands/Legends]]
 - [[Betu]]
 - [[Betu - Legends|Betu/Legends]]
+- [[Category - Equator City locations|Category:Equator City locations]]
+- [[Category - Iskaayuma locations|Category:Iskaayuma locations]]
 - [[Chattza Bay]]
 - [[Chekkoo Enclave]]
 - [[Chekkoo Enclave - Legends|Chekkoo Enclave/Legends]]

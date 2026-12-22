@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of Talus"
+aliases:
+  - "Category:Creatures of Talus"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_Talus"
+revision: 8686478
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by planet]]"
+  - "[[Category - Creatures of the Corellian system]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of Talus
+Creatures native to the [[Planet - Legends|planet]] [[Talus - Legends|Talus]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

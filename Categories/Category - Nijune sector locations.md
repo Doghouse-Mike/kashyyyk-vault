@@ -1,11 +1,19 @@
 ---
 title: "Category:Nijune sector locations"
+aliases:
+  - "Category:Nijune sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Nijune_sector_locations"
+revision: 14907158
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - New Territories locations]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nijune sector locations
+Locations in the [[Nijune sector - Legends|Nijune sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

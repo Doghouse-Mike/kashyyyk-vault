@@ -1,11 +1,17 @@
 ---
 title: "Category:Crop sprayers"
+aliases:
+  - "Category:Crop sprayers"
+source: "https://starwars.fandom.com/wiki/Category:Crop_sprayers"
+revision: 14100299
+archived: 2026-12-21
+categories:
+  - "[[Category - Transports]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Crop sprayers
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

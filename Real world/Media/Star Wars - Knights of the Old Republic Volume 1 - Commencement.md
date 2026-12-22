@@ -3,8 +3,8 @@ title: "Star Wars: Knights of the Old Republic Volume 1: Commencement"
 aliases:
   - "Star Wars: Knights of the Old Republic Volume 1: Commencement"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic_Volume_1:_Commencement"
-revision: 15214842
-archived: 2026-12-03
+revision: 15893526
+archived: 2026-12-21
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -67,7 +67,7 @@ tags:
 ## External links
 
 - [Star Wars: Knights of the Old Republic Vol. 1—Commencement TPB](https://www.darkhorse.com/Books/13-990/Star-Wars-Knights-of-the-Old-Republic-Vol-1--Commencement-TPB) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200628172654/https://www.darkhorse.com/Books/13-990/Star-Wars-Knights-of-the-Old-Republic-Vol-1--Commencement-TPB))
-- [*Star Wars: Knights of the Old Republic Vol. 1: Commencement*](https://www.farawaypress.com/fiction/books/swkotortpb01.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922103159/https://www.farawaypress.com/fiction/books/swkotortpb01.html))
+- [*Star Wars: Knights of the Old Republic Vol. 1: Commencement*](https://www.farawaypress.com/fiction/books/swkotortpb01.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922103159/https://www.farawaypress.com/fiction/books/swkotortpb01.html))
 
 In other languages
 

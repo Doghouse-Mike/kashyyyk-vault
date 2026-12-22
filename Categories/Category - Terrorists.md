@@ -1,15 +1,25 @@
 ---
 title: "Category:Terrorists"
+aliases:
+  - "Category:Terrorists"
+source: "https://starwars.fandom.com/wiki/Category:Terrorists"
+revision: 12276616
+archived: 2026-12-22
+categories:
+  - "[[Category - Criminals]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Terrorist|terrorists]] of [[The galaxy|the galaxy]].
 
-# Terrorists
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ter%C3%B6ristler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (93)
+## Pages in this category (97)
 
 - [[Abeloth]]
 - [[Ashaar Khorda]]
@@ -22,6 +32,10 @@ tags:
 - [[Bodan Siraam]]
 - [[Brimon Yarar]]
 - [[Buck]]
+- [[Category - Children of E'ronoh members|Category:Children of E'ronoh members]]
+- [[Category - Members of the Eagle's terrorist network|Category:Members of the Eagle's terrorist network]]
+- [[Category - Nebula Front members|Category:Nebula Front members]]
+- [[Category - New Men|Category:New Men]]
 - [[Chicora]]
 - [[Chosen One (Lannik)]]
 - [[Crimsol Vaighn]]

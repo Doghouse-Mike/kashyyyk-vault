@@ -1,11 +1,17 @@
 ---
 title: "Category:Maximum Security Section locations"
+aliases:
+  - "Category:Maximum Security Section locations"
+source: "https://starwars.fandom.com/wiki/Category:Maximum_Security_Section_locations"
+revision: 7122990
+archived: 2026-12-22
+categories:
+  - "[[Category - Belsavis locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Maximum Security Section locations
+Locations and facilities in the [[Maximum Security Section]] on [[Belsavis - Legends|Belsavis]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

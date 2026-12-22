@@ -5,8 +5,8 @@ aliases:
   - "SB-20 security breach droid"
   - "SB-20 slicer droid"
 source: "https://starwars.fandom.com/wiki/SB-20_Slicer_Droid"
-revision: 15783077
-archived: 2026-12-03
+revision: 15890212
+archived: 2026-12-21
 categories:
   - "[[Category - Droid models of the Galactic Empire]]"
   - "[[Category - Illicit Electronics products]]"
@@ -45,7 +45,7 @@ tags:
 > | **Production information** | |
 > | Manufacturer | [[Illicit Electronics]][^GALLAD-1] |
 > | Product line | Built from [[R-series - Legends\|R-series]] [[Astromech droid - Legends\|astromech droids]][^GALLAD-1] |
-> | Class | [[Espionage droid\|Espionage]]/[[Slicer droid - Legends\|slicer droid]][^GALLAD-1] |
+> | Class | [[Espionage droid - Legends\|Espionage]]/[[Slicer droid - Legends\|slicer droid]][^GALLAD-1] |
 > | Cost | 12,000 [[Galactic Credit Standard\|credits]][^GALLAD-1] |
 > | **Technical specifications** | |
 > | Height | 1 [[Meter - Legends\|meter]][^GALLAD-1] |

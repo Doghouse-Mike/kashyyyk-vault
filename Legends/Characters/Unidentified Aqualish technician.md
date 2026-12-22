@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Aqualish technician"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_technician"
-revision: 14461942
-archived: 2026-12-03
+revision: 15906494
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Confederacy military personnel]]"
@@ -26,7 +26,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] |
 
-An **unidentified Aqualish technician** served the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] on [[Skytop Station - Legends|Skytop Station]].
+An **Aqualish technician** served the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] on [[Skytop Station - Legends|Skytop Station]].
 
 ## Biography
 

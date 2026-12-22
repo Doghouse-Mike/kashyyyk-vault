@@ -1,8 +1,8 @@
 ---
 title: "Zutton"
 source: "https://starwars.fandom.com/wiki/Zutton"
-revision: 15822562
-archived: 2026-12-03
+revision: 15898206
+archived: 2026-12-21
 categories:
   - "[[Category - Artists]]"
   - "[[Category - Bounty hunters]]"
@@ -95,3 +95,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Zutton)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%96%E1%83%90%E1%83%A2%E1%83%9D%E1%83%9C%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B6%E3%83%83%E3%83%88%E3%83%B3)
+- [polski](https://www.ossus.pl/biblioteka/Zutton)

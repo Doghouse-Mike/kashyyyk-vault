@@ -1,16 +1,35 @@
 ---
 title: "Category:Trailing Sectors locations"
+aliases:
+  - "Category:Trailing Sectors locations"
+source: "https://starwars.fandom.com/wiki/Category:Trailing_Sectors_locations"
+revision: 15089302
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by region]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations in the [[Trailing Sectors]].
 
-# Trailing Sectors locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A3%E1%83%99%E1%83%90%E1%83%9C%E1%83%90_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (8)
+## Pages in this category (17)
 
+- [[Category - Astronomical objects in the Trailing Sectors|Category:Astronomical objects in the Trailing Sectors]]
+- [[Category - Brevost sector locations|Category:Brevost sector locations]]
+- [[Category - Chommell sector locations|Category:Chommell sector locations]]
+- [[Category - Dustig sector locations|Category:Dustig sector locations]]
+- [[Category - Sectors of the Trailing Sectors|Category:Sectors of the Trailing Sectors]]
+- [[Category - Space stations in the Trailing Sectors|Category:Space stations in the Trailing Sectors]]
+- [[Category - Trailing Sectors hyperlanes|Category:Trailing Sectors hyperlanes]]
+- [[Category - Trailing Sectors regions|Category:Trailing Sectors regions]]
+- [[Category - Vendusii sector locations|Category:Vendusii sector locations]]
 - [[Karga]]
 - [[Lozash]]
 - [[Melida - Daan|Melida/Daan]]

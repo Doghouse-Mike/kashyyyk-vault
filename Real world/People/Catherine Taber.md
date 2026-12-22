@@ -3,8 +3,8 @@ title: "Catherine Taber"
 aliases:
   - "Cat Taber"
 source: "https://starwars.fandom.com/wiki/Catherine_Taber"
-revision: 15457019
-archived: 2026-12-02
+revision: 15894679
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Leia Skywalker Organa Solo]]"
   - "[[Category - Actors who have portrayed Padmé Amidala]]"
@@ -16,6 +16,7 @@ categories:
   - "[[Category - Star Wars Forces of Destiny voice actors]]"
   - "[[Category - Star Wars Rebels voice actors]]"
   - "[[Category - Star Wars - Episode VII The Force Awakens voice actors]]"
+  - "[[Category - Star Wars - Knights of the Old Republic Remake voice actors]]"
   - "[[Category - Star Wars - Knights of the Old Republic voice actors]]"
   - "[[Category - Star Wars - The Clone Wars voice actors]]"
   - "[[Category - Star Wars - The Clone Wars - Jedi Alliance voice actors]]"
@@ -61,70 +62,71 @@ She has done voice work since 2003, participating in several *[[Star Wars]]* pro
 | [[2015]] | *[[Disney Infinity 3.0]]* | Padmé Amidala[^Disney-Infinity-12] | Non-canon |
 | 2015 | *[[Star Wars - Uprising\|Star Wars: Uprising]]* | [[Riley]][^Uprising-13] | [[Canon]] |
 | [[2022]] | *[[LEGO Star Wars - The Skywalker Saga\|LEGO Star Wars: The Skywalker Saga]]* | Padmé Amidala[^LEGO-Skywalker-Saga-3] | Non-canon |
+| TBD | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic Remake]]* | Mission Vao[^TGA-Interview-14] | Legends |
 
 ### Filmography
 
 | Year | Title | Series | Contribution(s) |
 | --- | --- | --- | --- |
 | [[2008]] | [[Star Wars - The Clone Wars (film)\|*Star Wars: The Clone Wars*]] (film) |  | [[Padmé Amidala Naberrie\|Padmé Amidala]][^Clone-Wars-Film-2] |
-| 2008 | "[[Destroy Malevolence]]" | *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* | Padmé Amidala[^TCW-Destroy-Malevolence-14] |
-| 2008 | "[[Bombad Jedi]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Bombad-Jedi-15] |
-| [[2009]] | "[[Dooku Captured]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Dooku-Captured-16] |
-| 2009 | [[Blue Shadow Virus (episode)\|"Blue Shadow Virus"]] | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Blue-Shadow-Virus-17] |
-| 2009 | "[[Mystery of a Thousand Moons]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[Diathim\|Angel]][^TCW-Mystery-of-a-Thousand-Moons-18] |
-| 2009 | "[[Innocents of Ryloth]]" | *Star Wars: The Clone Wars* | [[Numa]][^TCW-Innocents-of-Ryloth-19] |
-| 2009 | "[[Hostage Crisis]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[BD-3000 luxury droid]][^TCW-Hostage-Crisis-20] |
-| 2009 | "[[Senate Spy]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Senate-Spy-21] |
-| 2009 | "[[Duchess of Mandalore]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Duchess-of-Mandalore-22] |
-| [[2010]] | "[[Senate Murders]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Senate-Murders-23] |
-| 2010 | "[[The Zillo Beast Strikes Back]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Zillo-Beast-Strikes-Back-24] |
-| 2010 | "[[Sphere of Influence]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Sphere-of-Influence-25] |
-| 2010 | [[Corruption (episode)\|"Corruption"]] | *Star Wars: The Clone Wars* | Padmé Amidala, Minister[^TCW-Corruption-26] |
-| 2010 | "[[Assassin (episode)\|Assassin]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Assassin-27] |
-| 2010 | "[[Evil Plans]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Evil-Plans-28] |
-| 2010 | "[[Heroes on Both Sides]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[Voe Atell]][^TCW-Heroes-on-Both-Sides-29] |
-| 2010 | "[[Pursuit of Peace]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Pursuit-of-Peace-30] |
-| [[2011]] | "[[Nightsisters (episode)\|Nightsisters]]" | *Star Wars: The Clone Wars* | [[Karis]][^TCW-Nightsisters-31] |
-| 2011 | "[[Water War]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Water-War-32] |
-| 2011 | "[[Gungan Attack]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Gungan-Attack-33] |
-| 2011 | "[[Prisoners]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Prisoners-34] |
-| 2011 | "[[Shadow Warrior]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[Unidentified T-series tactical droid (Naboo)\|Tactical Droid]][^TCW-Shadow-Warrior-35] |
-| 2011 | [[Mercy Mission (episode)\|"Mercy Mission"]] | *Star Wars: The Clone Wars* | Padmé Amidala, Female Aleena[^TCW-Mercy-Mission-36] |
-| 2011 | "[[Nomad Droids]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[Unidentified Patitite 2\|Female Patitite]][^TCW-Nomad-Droids-37] |
-| 2011 | "[[Slaves of the Republic]]" | *Star Wars: The Clone Wars* | [[Unidentified Twi'lek girl (Zygerria)\|Servant Girl]], Observation Droid[^TCW-Slaves-of-the-Republic-38] |
-| [[2012]] | "[[A Friend in Need]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[Tryla]], Voe Atell[^TCW-A-Friend-in-Need-39] |
-| 2012 | "[[Crisis on Naboo]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[Twazzi]][^TCW-Crisis-on-Naboo-40] |
-| 2012 | "[[Massacre]]" | *Star Wars: The Clone Wars* | Karis, [[Unidentified Nightsister (Dathomir)\|Nightsister]][^TCW-Massacre-41] |
-| 2012 | "[[Tipping Points]]" | *Star Wars: The Clone Wars* | [[Unidentified female Onderonian rebel\|Female Rebel #1]], Female Rebel #2[^TCW-Tipping-Points-42] |
-| [[2013]] | "[[Point of No Return (The Clone Wars)\|Point of No Return]]" | *Star Wars: The Clone Wars* | [[BNI-393]][^TCW-Point-of-No-Return-43] |
-| 2013 | "[[To Catch a Jedi]]" | *Star Wars: The Clone Wars* | Old Aleena[^TCW-To-Catch-a-Jedi-44] |
-| 2013 | "[[The Wrong Jedi]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-The-Wrong-Jedi-45] |
-| [[2014]] | "[[An Old Friend]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-An-Old-Friend-46] |
-| 2014 | "[[The Rise of Clovis]]" | *Star Wars: The Clone Wars* | Padmé Amidala, Quarren Senator[^TCW-The-Rise-of-Clovis-47] |
-| 2014 | "[[Crisis at the Heart]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Crisis-at-the-Heart-48] |
-| 2014 | "[[Voices]]" | *Star Wars: The Clone Wars* | [[Rig Nema]][^TCW-Voices-49] |
+| 2008 | "[[Destroy Malevolence]]" | *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* | Padmé Amidala[^TCW-Destroy-Malevolence-15] |
+| 2008 | "[[Bombad Jedi]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Bombad-Jedi-16] |
+| [[2009]] | "[[Dooku Captured]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Dooku-Captured-17] |
+| 2009 | [[Blue Shadow Virus (episode)\|"Blue Shadow Virus"]] | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Blue-Shadow-Virus-18] |
+| 2009 | "[[Mystery of a Thousand Moons]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[Diathim\|Angel]][^TCW-Mystery-of-a-Thousand-Moons-19] |
+| 2009 | "[[Innocents of Ryloth]]" | *Star Wars: The Clone Wars* | [[Numa]][^TCW-Innocents-of-Ryloth-20] |
+| 2009 | "[[Hostage Crisis]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[BD-3000 luxury droid]][^TCW-Hostage-Crisis-21] |
+| 2009 | "[[Senate Spy]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Senate-Spy-22] |
+| 2009 | "[[Duchess of Mandalore]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Duchess-of-Mandalore-23] |
+| [[2010]] | "[[Senate Murders]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Senate-Murders-24] |
+| 2010 | "[[The Zillo Beast Strikes Back]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Zillo-Beast-Strikes-Back-25] |
+| 2010 | "[[Sphere of Influence]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Sphere-of-Influence-26] |
+| 2010 | [[Corruption (episode)\|"Corruption"]] | *Star Wars: The Clone Wars* | Padmé Amidala, Minister[^TCW-Corruption-27] |
+| 2010 | "[[Assassin (episode)\|Assassin]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Assassin-28] |
+| 2010 | "[[Evil Plans]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Evil-Plans-29] |
+| 2010 | "[[Heroes on Both Sides]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[Voe Atell]][^TCW-Heroes-on-Both-Sides-30] |
+| 2010 | "[[Pursuit of Peace]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Pursuit-of-Peace-31] |
+| [[2011]] | "[[Nightsisters (episode)\|Nightsisters]]" | *Star Wars: The Clone Wars* | [[Karis]][^TCW-Nightsisters-32] |
+| 2011 | "[[Water War]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Water-War-33] |
+| 2011 | "[[Gungan Attack]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Gungan-Attack-34] |
+| 2011 | "[[Prisoners]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Prisoners-35] |
+| 2011 | "[[Shadow Warrior]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[Unidentified T-series tactical droid (Naboo)\|Tactical Droid]][^TCW-Shadow-Warrior-36] |
+| 2011 | [[Mercy Mission (episode)\|"Mercy Mission"]] | *Star Wars: The Clone Wars* | Padmé Amidala, Female Aleena[^TCW-Mercy-Mission-37] |
+| 2011 | "[[Nomad Droids]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[Unidentified Patitite 2\|Female Patitite]][^TCW-Nomad-Droids-38] |
+| 2011 | "[[Slaves of the Republic]]" | *Star Wars: The Clone Wars* | [[Unidentified Twi'lek girl (Zygerria)\|Servant Girl]], Observation Droid[^TCW-Slaves-of-the-Republic-39] |
+| [[2012]] | "[[A Friend in Need]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[Tryla]], Voe Atell[^TCW-A-Friend-in-Need-40] |
+| 2012 | "[[Crisis on Naboo]]" | *Star Wars: The Clone Wars* | Padmé Amidala, [[Twazzi]][^TCW-Crisis-on-Naboo-41] |
+| 2012 | "[[Massacre]]" | *Star Wars: The Clone Wars* | Karis, [[Unidentified Nightsister (Dathomir)\|Nightsister]][^TCW-Massacre-42] |
+| 2012 | "[[Tipping Points]]" | *Star Wars: The Clone Wars* | [[Unidentified female Onderonian rebel\|Female Rebel #1]], Female Rebel #2[^TCW-Tipping-Points-43] |
+| [[2013]] | "[[Point of No Return (The Clone Wars)\|Point of No Return]]" | *Star Wars: The Clone Wars* | [[BNI-393]][^TCW-Point-of-No-Return-44] |
+| 2013 | "[[To Catch a Jedi]]" | *Star Wars: The Clone Wars* | Old Aleena[^TCW-To-Catch-a-Jedi-45] |
+| 2013 | "[[The Wrong Jedi]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-The-Wrong-Jedi-46] |
+| [[2014]] | "[[An Old Friend]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-An-Old-Friend-47] |
+| 2014 | "[[The Rise of Clovis]]" | *Star Wars: The Clone Wars* | Padmé Amidala, Quarren Senator[^TCW-The-Rise-of-Clovis-48] |
+| 2014 | "[[Crisis at the Heart]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-Crisis-at-the-Heart-49] |
+| 2014 | "[[Voices]]" | *Star Wars: The Clone Wars* | [[Rig Nema]][^TCW-Voices-50] |
 | 2015 | [[Star Wars - Episode VII The Force Awakens\|*Star Wars*: Episode VII *The Force Awakens*]] |  | Hangar Control Center Officer, [[Unidentified First Order officer (Starkiller Base)\|First Order officer]][^Episode-VII-5] |
-| [[2016]] | "[[Homecoming]]" | *[[Star Wars Rebels]]* | Numa, [[Phoenix Two]][^Rebels-Homecoming-50] |
-| 2016 | "[[Hera's Heroes]]" | *Star Wars Rebels* | Numa[^Rebels-Hera-s-Heroes-51] |
-| [[2017]] | "[[The Imposter Inside]]" | *[[Star Wars Forces of Destiny]]* | Padmé Amidala[^FoD-The-Imposter-Inside-52] |
-| 2017 | "[[Newest Recruit]]" | *Star Wars Forces of Destiny* | [[Unidentified Chadra-Fan boy\|Child]][^FoD-Newest-Recruit-53] |
-| 2017 | "[[The Starfighter Stunt]]" | *Star Wars Forces of Destiny* | Padmé Amidala[^FoD-The-Starfighter-Stunt-54] |
-| 2017 | "[[Unexpected Company]]" | *Star Wars Forces of Destiny* | Padmé Amidala[^FoD-Unexpected-Company-55] |
-| 2017 | "[[Jyn's Trade]]" | *Star Wars Forces of Destiny* | [[Unidentified Chadra-Fan youngling\|Child]][^FoD-Jyn-s-Trade-56] |
-| 2017 | "[[Monster Misunderstanding]]" | *Star Wars Forces of Destiny* | Padmé Amidala[^FoD-Monster-Misunderstanding-57] |
-| [[2020]] | "[[A Distant Echo]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-A-Distant-Echo-58] |
+| [[2016]] | "[[Homecoming]]" | *[[Star Wars Rebels]]* | Numa, [[Phoenix Two]][^Rebels-Homecoming-51] |
+| 2016 | "[[Hera's Heroes]]" | *Star Wars Rebels* | Numa[^Rebels-Hera-s-Heroes-52] |
+| [[2017]] | "[[The Imposter Inside]]" | *[[Star Wars Forces of Destiny]]* | Padmé Amidala[^FoD-The-Imposter-Inside-53] |
+| 2017 | "[[Newest Recruit]]" | *Star Wars Forces of Destiny* | [[Unidentified Chadra-Fan boy\|Child]][^FoD-Newest-Recruit-54] |
+| 2017 | "[[The Starfighter Stunt]]" | *Star Wars Forces of Destiny* | Padmé Amidala[^FoD-The-Starfighter-Stunt-55] |
+| 2017 | "[[Unexpected Company]]" | *Star Wars Forces of Destiny* | Padmé Amidala[^FoD-Unexpected-Company-56] |
+| 2017 | "[[Jyn's Trade]]" | *Star Wars Forces of Destiny* | [[Unidentified Chadra-Fan youngling\|Child]][^FoD-Jyn-s-Trade-57] |
+| 2017 | "[[Monster Misunderstanding]]" | *Star Wars Forces of Destiny* | Padmé Amidala[^FoD-Monster-Misunderstanding-58] |
+| [[2020]] | "[[A Distant Echo]]" | *Star Wars: The Clone Wars* | Padmé Amidala[^TCW-A-Distant-Echo-59] |
 
 ### Discography
 
 | Year | Title | Contribution(s) | Notes |
 | --- | --- | --- | --- |
-| [[2019]] | [[Queen's Shadow (audiobook)\|*Queen's Shadow*]] | Narrator[^Queen-s-Shadow-59] |  |
-| [[2019]] | [[Queen's Peril (audiobook)\|*Queen's Peril*]] | Narrator[^Queen-s-Peril-60] |  |
-| 2020 | *[[Doctor Aphra - An Audiobook Original\|Doctor Aphra: An Audiobook Original]]* | [[Leia Skywalker Organa Solo\|Leia Organa]][^Doctor-Aphra-61] |  |
-| 2020 | [[Pursuit of Peace (short story)\|"Pursuit of Peace"]] | Narrator[^TCW-Stories-of-Light-and-Dark-62] | Included in [[The Clone Wars - Stories of Light and Dark (audiobook)\|*The Clone Wars: Stories of Light and Dark* audiobook]] |
-| 2020 | [[Bug (short story)\|"Bug"]] | Narrator[^TCW-Stories-of-Light-and-Dark-62] | Included in [[The Clone Wars - Stories of Light and Dark (audiobook)\|*The Clone Wars: Stories of Light and Dark* audiobook]] |
-| [[2022]] | [[Queen's Hope (audiobook)\|*Queen's Hope*]] | Narrator[^Queen-s-Hope-63] |  |
-| 2025 | [[Master of Evil (audiobook)\|*Master of Evil*]] | Special Thanks[^Master-of-Evil-64] | Audio clips used for [[Padmé Amidala Naberrie\|Padmé Amidala]] |
+| [[2019]] | [[Queen's Shadow (audiobook)\|*Queen's Shadow*]] | Narrator[^Queen-s-Shadow-60] |  |
+| [[2019]] | [[Queen's Peril (audiobook)\|*Queen's Peril*]] | Narrator[^Queen-s-Peril-61] |  |
+| 2020 | *[[Doctor Aphra - An Audiobook Original\|Doctor Aphra: An Audiobook Original]]* | [[Leia Skywalker Organa Solo\|Leia Organa]][^Doctor-Aphra-62] |  |
+| 2020 | [[Pursuit of Peace (short story)\|"Pursuit of Peace"]] | Narrator[^TCW-Stories-of-Light-and-Dark-63] | Included in [[The Clone Wars - Stories of Light and Dark (audiobook)\|*The Clone Wars: Stories of Light and Dark* audiobook]] |
+| 2020 | [[Bug (short story)\|"Bug"]] | Narrator[^TCW-Stories-of-Light-and-Dark-63] | Included in [[The Clone Wars - Stories of Light and Dark (audiobook)\|*The Clone Wars: Stories of Light and Dark* audiobook]] |
+| [[2022]] | [[Queen's Hope (audiobook)\|*Queen's Hope*]] | Narrator[^Queen-s-Hope-64] |  |
+| 2025 | [[Master of Evil (audiobook)\|*Master of Evil*]] | Special Thanks[^Master-of-Evil-65] | Audio clips used for [[Padmé Amidala Naberrie\|Padmé Amidala]] |
 
 ## Sources
 
@@ -153,57 +155,58 @@ She has done voice work since 2003, participating in several *[[Star Wars]]* pro
 [^Lego-III-TCW-11]: *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III: The Clone Wars]]*
 [^Disney-Infinity-12]: *[[Disney Infinity 3.0]]*
 [^Uprising-13]: *[[Star Wars - Uprising|Star Wars: Uprising]]*
-[^TCW-Destroy-Malevolence-14]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Destroy Malevolence]]"
-[^TCW-Bombad-Jedi-15]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bombad Jedi]]"
-[^TCW-Dooku-Captured-16]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Dooku Captured]]"
-[^TCW-Blue-Shadow-Virus-17]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Blue Shadow Virus (episode)|Blue Shadow Virus]]"
-[^TCW-Mystery-of-a-Thousand-Moons-18]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mystery of a Thousand Moons]]"
-[^TCW-Innocents-of-Ryloth-19]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Innocents of Ryloth]]"
-[^TCW-Hostage-Crisis-20]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Hostage Crisis]]"
-[^TCW-Senate-Spy-21]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Spy]]"
-[^TCW-Duchess-of-Mandalore-22]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Duchess of Mandalore]]"
-[^TCW-Senate-Murders-23]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Murders]]"
-[^TCW-Zillo-Beast-Strikes-Back-24]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast Strikes Back]]"
-[^TCW-Sphere-of-Influence-25]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sphere of Influence]]"
-[^TCW-Corruption-26]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Corruption (episode)|Corruption]]"
-[^TCW-Assassin-27]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Assassin (episode)|Assassin]]"
-[^TCW-Evil-Plans-28]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Evil Plans]]"
-[^TCW-Heroes-on-Both-Sides-29]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Heroes on Both Sides]]"
-[^TCW-Pursuit-of-Peace-30]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Pursuit of Peace]]"
-[^TCW-Nightsisters-31]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nightsisters (episode)|Nightsisters]]"
-[^TCW-Water-War-32]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
-[^TCW-Gungan-Attack-33]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Gungan Attack]]"
-[^TCW-Prisoners-34]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Prisoners]]"
-[^TCW-Shadow-Warrior-35]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shadow Warrior]]"
-[^TCW-Mercy-Mission-36]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mercy Mission (episode)|Mercy Mission]]"
-[^TCW-Nomad-Droids-37]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nomad Droids]]"
-[^TCW-Slaves-of-the-Republic-38]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Slaves of the Republic]]"
-[^TCW-A-Friend-in-Need-39]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
-[^TCW-Crisis-on-Naboo-40]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis on Naboo]]"
-[^TCW-Massacre-41]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Massacre]]"
-[^TCW-Tipping-Points-42]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Tipping Points]]"
-[^TCW-Point-of-No-Return-43]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Point of No Return (The Clone Wars)|Point of No Return]]"
-[^TCW-To-Catch-a-Jedi-44]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[To Catch a Jedi]]"
-[^TCW-The-Wrong-Jedi-45]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Wrong Jedi]]"
-[^TCW-An-Old-Friend-46]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[An Old Friend]]"
-[^TCW-The-Rise-of-Clovis-47]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Rise of Clovis]]"
-[^TCW-Crisis-at-the-Heart-48]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis at the Heart]]"
-[^TCW-Voices-49]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Voices]]"
-[^Rebels-Homecoming-50]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Homecoming]]"
-[^Rebels-Hera-s-Heroes-51]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Hera's Heroes]]"
-[^FoD-The-Imposter-Inside-52]: *[[Star Wars Forces of Destiny]]* — "[[The Imposter Inside]]"
-[^FoD-Newest-Recruit-53]: *[[Star Wars Forces of Destiny]]* — "[[Newest Recruit]]"
-[^FoD-The-Starfighter-Stunt-54]: *[[Star Wars Forces of Destiny]]* — "[[The Starfighter Stunt]]"
-[^FoD-Unexpected-Company-55]: *[[Star Wars Forces of Destiny]]* — "[[Unexpected Company]]"
-[^FoD-Jyn-s-Trade-56]: *[[Star Wars Forces of Destiny]]* — "[[Jyn's Trade]]"
-[^FoD-Monster-Misunderstanding-57]: *[[Star Wars Forces of Destiny]]* — "[[Monster Misunderstanding]]"
-[^TCW-A-Distant-Echo-58]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Distant Echo]]"
-[^Queen-s-Shadow-59]: [[Queen's Shadow (audiobook)|*Queen's Shadow* audiobook]]
-[^Queen-s-Peril-60]: [[Queen's Peril (audiobook)|*Queen's Peril* audiobook]]
-[^Doctor-Aphra-61]: *[[Doctor Aphra - An Audiobook Original|Doctor Aphra: An Audiobook Original]]*
-[^TCW-Stories-of-Light-and-Dark-62]: [[The Clone Wars - Stories of Light and Dark (audiobook)|*The Clone Wars: Stories of Light and Dark* audiobook]]
-[^Queen-s-Hope-63]: [[Queen's Hope (audiobook)|*Queen's Hope*audiobook]]
-[^Master-of-Evil-64]: [[Master of Evil (audiobook)|*Master of Evil* audiobook]] |
+[^TGA-Interview-14]: [*Star Wars: Knights of the Old Republic Remake* Revealed with First Trailer - Exclusive Interview](https://www.starwars.com/news/star-wars-knights-of-the-old-republic-remake-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261211040913/https://www.starwars.com/news/star-wars-knights-of-the-old-republic-remake-trailer))
+[^TCW-Destroy-Malevolence-15]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Destroy Malevolence]]"
+[^TCW-Bombad-Jedi-16]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bombad Jedi]]"
+[^TCW-Dooku-Captured-17]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Dooku Captured]]"
+[^TCW-Blue-Shadow-Virus-18]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Blue Shadow Virus (episode)|Blue Shadow Virus]]"
+[^TCW-Mystery-of-a-Thousand-Moons-19]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mystery of a Thousand Moons]]"
+[^TCW-Innocents-of-Ryloth-20]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Innocents of Ryloth]]"
+[^TCW-Hostage-Crisis-21]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Hostage Crisis]]"
+[^TCW-Senate-Spy-22]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Spy]]"
+[^TCW-Duchess-of-Mandalore-23]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Duchess of Mandalore]]"
+[^TCW-Senate-Murders-24]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Murders]]"
+[^TCW-Zillo-Beast-Strikes-Back-25]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast Strikes Back]]"
+[^TCW-Sphere-of-Influence-26]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sphere of Influence]]"
+[^TCW-Corruption-27]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Corruption (episode)|Corruption]]"
+[^TCW-Assassin-28]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Assassin (episode)|Assassin]]"
+[^TCW-Evil-Plans-29]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Evil Plans]]"
+[^TCW-Heroes-on-Both-Sides-30]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Heroes on Both Sides]]"
+[^TCW-Pursuit-of-Peace-31]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Pursuit of Peace]]"
+[^TCW-Nightsisters-32]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nightsisters (episode)|Nightsisters]]"
+[^TCW-Water-War-33]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
+[^TCW-Gungan-Attack-34]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Gungan Attack]]"
+[^TCW-Prisoners-35]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Prisoners]]"
+[^TCW-Shadow-Warrior-36]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shadow Warrior]]"
+[^TCW-Mercy-Mission-37]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mercy Mission (episode)|Mercy Mission]]"
+[^TCW-Nomad-Droids-38]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nomad Droids]]"
+[^TCW-Slaves-of-the-Republic-39]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Slaves of the Republic]]"
+[^TCW-A-Friend-in-Need-40]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
+[^TCW-Crisis-on-Naboo-41]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis on Naboo]]"
+[^TCW-Massacre-42]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Massacre]]"
+[^TCW-Tipping-Points-43]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Tipping Points]]"
+[^TCW-Point-of-No-Return-44]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Point of No Return (The Clone Wars)|Point of No Return]]"
+[^TCW-To-Catch-a-Jedi-45]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[To Catch a Jedi]]"
+[^TCW-The-Wrong-Jedi-46]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Wrong Jedi]]"
+[^TCW-An-Old-Friend-47]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[An Old Friend]]"
+[^TCW-The-Rise-of-Clovis-48]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Rise of Clovis]]"
+[^TCW-Crisis-at-the-Heart-49]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis at the Heart]]"
+[^TCW-Voices-50]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Voices]]"
+[^Rebels-Homecoming-51]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Homecoming]]"
+[^Rebels-Hera-s-Heroes-52]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Hera's Heroes]]"
+[^FoD-The-Imposter-Inside-53]: *[[Star Wars Forces of Destiny]]* — "[[The Imposter Inside]]"
+[^FoD-Newest-Recruit-54]: *[[Star Wars Forces of Destiny]]* — "[[Newest Recruit]]"
+[^FoD-The-Starfighter-Stunt-55]: *[[Star Wars Forces of Destiny]]* — "[[The Starfighter Stunt]]"
+[^FoD-Unexpected-Company-56]: *[[Star Wars Forces of Destiny]]* — "[[Unexpected Company]]"
+[^FoD-Jyn-s-Trade-57]: *[[Star Wars Forces of Destiny]]* — "[[Jyn's Trade]]"
+[^FoD-Monster-Misunderstanding-58]: *[[Star Wars Forces of Destiny]]* — "[[Monster Misunderstanding]]"
+[^TCW-A-Distant-Echo-59]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Distant Echo]]"
+[^Queen-s-Shadow-60]: [[Queen's Shadow (audiobook)|*Queen's Shadow* audiobook]]
+[^Queen-s-Peril-61]: [[Queen's Peril (audiobook)|*Queen's Peril* audiobook]]
+[^Doctor-Aphra-62]: *[[Doctor Aphra - An Audiobook Original|Doctor Aphra: An Audiobook Original]]*
+[^TCW-Stories-of-Light-and-Dark-63]: [[The Clone Wars - Stories of Light and Dark (audiobook)|*The Clone Wars: Stories of Light and Dark* audiobook]]
+[^Queen-s-Hope-64]: [[Queen's Hope (audiobook)|*Queen's Hope*audiobook]]
+[^Master-of-Evil-65]: [[Master of Evil (audiobook)|*Master of Evil* audiobook]] |
 | --- |
 
 ## External links

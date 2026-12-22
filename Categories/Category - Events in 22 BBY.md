@@ -1,20 +1,27 @@
 ---
 title: "Category:Events in 22 BBY"
+aliases:
+  - "Category:Events in 22 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Events_in_22_BBY"
+revision: 13918213
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by year]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Events in 22 BBY
+Events in 22 BBY.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (29)
+## Pages in this category (30)
 
 - [['Baby Ludi' custody case|"Baby Ludi" custody case]]
 - [[Aid mission to Langston]]
 - [[Anakin Skywalker's Knighting Ceremony]]
 - [[Cadesura disaster]]
+- [[Category - Battles in 22 BBY|Category:Battles in 22 BBY]]
 - [[Colonies region Dejarik tournament]]
 - [[Conclave of Chanosant]]
 - [[Funeral of Cei Vookto]]

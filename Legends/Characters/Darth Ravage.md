@@ -1,8 +1,8 @@
 ---
 title: "Darth Ravage"
 source: "https://starwars.fandom.com/wiki/Darth_Ravage"
-revision: 15846722
-archived: 2026-12-02
+revision: 15894170
+archived: 2026-12-21
 categories:
   - "[[Category - Cyborgs]]"
   - "[[Category - Dark Councilors]]"
@@ -42,13 +42,13 @@ tags:
 > ―Darth Baras and Darth Ravage
 >
 
-Ravage was very vocal in his opposition to the proposition of elevating [[Darth Karrid]] to the Dark Council, pointing out her status as a former apprentice of [[Darth Malgus]], who had recently tried to declare himself Emperor under his [[New Empire]].[^Annihilation-2]
+Ravage was very vocal in his opposition to the proposition of elevating [[Darth Karrid]] to the [[Dark Council]], pointing out her status as a former [[Sith apprentice]] of [[Darth Malgus]], who had recently tried to declare himself Emperor under his [[New Empire]].[^Annihilation-2]
 
 When [[Darth Baras]] announced himself as the [[Emperor's Voice (Sith Empire)|Voice of the Emperor]], Ravage was among those who tolerated his claim for a time being. When [[Darth Vowrawn]], accompanied by Baras' [[Empire's Wrath|former apprentice]], announced the latter as the [[Emperor's Wrath]] and stated that Baras was deceiving the [[Dark Council]], Ravage saw the supposed Wrath to be insignificant and was willing to aid Baras in destroying the Wrath. However, [[Darth Marr]] stated that it was unclear who truly spoke for the [[Tenebrae|Emperor]], and that the one who survived the ensuing battle would speak truth. In the [[Duel in the Dark Council Chambers (Galactic War)|ensuing duel]], when it became apparent that Baras was becoming exhausted, he called on the Dark Council for aid, but even Ravage refused to stand in the path of the Wrath. After the Wrath executed Baras, Ravage, along with the rest of the Dark Council, bowed and pledged loyalty to the Wrath, although he personally labeled the new Wrath as a threat.[^Nathema-1]
 
-![Darth Ravage bows to the Emperors' Wrath|250](https://static.wikia.nocookie.net/starwars/images/c/c6/Ravage.jpg/revision/latest/scale-to-width-down/800)
+![Darth Ravage bows to the Emperor's Wrath|250](https://static.wikia.nocookie.net/starwars/images/c/c6/Ravage.jpg/revision/latest/scale-to-width-down/800)
 
-Darth Ravage bows to the Emperors' Wrath
+Darth Ravage bows to the Emperor's Wrath
 
 Sometime later, Darth Thanaton tried petitioning the Council's aid in killing the former apprentice of [[Darth Zash]], Lord [[Darth Nox|Kallig]]. However, Kallig intervened and stated that Thanaton deserves to die for abandoning the [[Kaggath]] on [[Corellia - Legends|Corellia]]. Ravage retorted that the Kaggath is merely trivial and murder had no rules. Though Thanaton tried to defend himself, the Council refused to aid him against Kallig. When Thanaton was brought to his knees, [[Darth Mortis]] snapped his neck with the Force. Ravage expressed his relief that they are rid of Thanaton. Marr countered that Thanaton was a better Sith than he gives credit for. Mortis then offered Thanaton's seat to Kallig, which Ravage voiced opposition to, stating that they could not put a mere Lord on the Dark Council. Marr advised him to be silent, stating that Kallig has earned it in defeating Thanaton in fair combat. He then remedied Ravage's protest by granting Kallig the title of [[Darth Nox]].
 

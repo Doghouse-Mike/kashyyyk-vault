@@ -31,7 +31,7 @@ tags:
 
 > [!note] World
 > **Atmosphere:** Breathable  
-> **Fauna:** [[Arthropod]], [[Snail]]  
+> **Fauna:** [[Crab]], [[Arthropod]], [[Salamander]], [[Snail]]  
 
 > [!info] People & power
 > **Affiliation:** [[Sith]]  

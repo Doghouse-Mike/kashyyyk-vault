@@ -1,15 +1,34 @@
 ---
 title: "Category:Rodians"
+aliases:
+  - "Category:Rodians"
+source: "https://starwars.fandom.com/wiki/Category:Rodians"
+revision: 13595898
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Rodian culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Rodian - Legends|Rodians]].
 
-# Rodians
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Rodian%C3%A9)
+- [dansk](https://starwars.fandom.com/da/wiki/Kategori:Rodianere)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Rodianer)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Rodien)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%9D%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Rodians)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%AD%E3%83%BC%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Rodialaiset)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Rodial%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (768)
+## Pages in this category (771)
 
 - [[Aald]]
 - [[Able Nereno]]
@@ -65,6 +84,7 @@ tags:
 - [[Capo (admiral)]]
 - [[Capo (Peace Brigade)]]
 - [[Capo (Rodian)]]
+- [[Category - Grand Protectors of the Rodians|Category:Grand Protectors of the Rodians]]
 - [[Cevva Xuz]]
 - [[Chester]]
 - [[Chigo]]
@@ -595,6 +615,7 @@ tags:
 - [[Unidentified female Rodian (Crawler 413-24)]]
 - [[Unidentified Grand Protector (24 BBY)]]
 - [[Unidentified Grand Protector (Soammei clan)]]
+- [[Unidentified maintenance technician]]
 - [[Unidentified Rodian (Baruk's bar)]]
 - [[Unidentified Rodian (Batuu)]]
 - [[Unidentified Rodian (Bestine)]]
@@ -622,6 +643,7 @@ tags:
 - [[Unidentified Rodian assistant]]
 - [[Unidentified Rodian bartender]]
 - [[Unidentified Rodian bouncer]]
+- [[Unidentified Rodian bounty hunter (Bogg 4)]]
 - [[Unidentified Rodian bounty hunter (Nar Shaddaa)]]
 - [[Unidentified Rodian business partner]]
 - [[Unidentified Rodian buyer]]

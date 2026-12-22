@@ -3,8 +3,8 @@ title: "Gerrenthum system/Legends"
 aliases:
   - "Gerrenthum system/Legends"
 source: "https://starwars.fandom.com/wiki/Gerrenthum_system/Legends"
-revision: 15193530
-archived: 2026-12-02
+revision: 15892547
+archived: 2026-12-21
 categories:
   - "[[Category - Anoat sector locations]]"
   - "[[Category - Galactic Republic star systems]]"
@@ -25,6 +25,7 @@ grid_square: "K-18"
 trade_routes:
   - "[[Corellian Trade Spine - Legends]]"
   - "[[Nothoiin Corridor]]"
+  - "[[Lutrillian Cross]]"
 affiliation:
   - "[[Galactic Republic - Legends]]"
 continuity: "Legends"
@@ -42,7 +43,7 @@ tags:
 > | Sector | [[Anoat sector - Legends\|Anoat sector]] |
 > | Grid square | K-18 |
 > | Orbiting bodies | [[Gerrenthum - Legends\|Gerrenthum]] |
-> | Trade routes | • [[Corellian Trade Spine - Legends\|Corellian Trade Spine]][^TEA-3]<br>• [[Nothoiin Corridor]][^TEA-3] |
+> | Trade routes | • [[Corellian Trade Spine - Legends\|Corellian Trade Spine]][^TEA-3]<br>• [[Nothoiin Corridor]][^TEA-3]<br>• [[Lutrillian Cross]][^TEA-3] |
 > | **Societal information** | |
 > | Affiliation | [[Galactic Republic - Legends\|Galactic Republic]][^TEA-3] |
 

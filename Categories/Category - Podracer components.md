@@ -1,15 +1,27 @@
 ---
 title: "Category:Podracer components"
+aliases:
+  - "Category:Podracer components"
+source: "https://starwars.fandom.com/wiki/Category:Podracer_components"
+revision: 13566807
+archived: 2026-12-22
+categories:
+  - "[[Category - Ground vehicle components]]"
+  - "[[Category - Podracing]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for components of [[Podracer - Legends|podracers]].
 
-# Podracer components
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Componentes_de_vainas_de_carreras)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%A0%E1%83%91%E1%83%9D%E1%83%9A%E1%83%9D_%E1%83%9E%E1%83%9D%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%9B%E1%83%90%E1%83%93%E1%83%92%E1%83%94%E1%83%9C%E1%83%94%E1%83%9A%E1%83%98_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (82)
+## Pages in this category (84)
 
 - [[44 PCX Injector]]
 - [[Air brake - Legends|Air brake/Legends]]
@@ -18,6 +30,8 @@ tags:
 - [[Block5 Thrust Coil]]
 - [[Block6 thrust coil]]
 - [[Boost meter]]
+- [[Category - Control cables|Category:Control cables]]
+- [[Category - Podracer engines|Category:Podracer engines]]
 - [[Cluster Power Plug]]
 - [[Cluster2 Power Plug]]
 - [[Control cable]]

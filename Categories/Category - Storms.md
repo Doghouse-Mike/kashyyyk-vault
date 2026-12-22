@@ -1,11 +1,17 @@
 ---
 title: "Category:Storms"
+aliases:
+  - "Category:Storms"
+source: "https://starwars.fandom.com/wiki/Category:Storms"
+revision: 14732831
+archived: 2026-12-22
+categories:
+  - "[[Category - Weather]]"
+kind: "Science & Nature"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Storms
+This category is for the various types of storms on planets.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

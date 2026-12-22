@@ -1,8 +1,8 @@
 ---
 title: "Ambush in the Coruscant system"
 source: "https://starwars.fandom.com/wiki/Ambush_in_the_Coruscant_system"
-revision: 15836334
-archived: 2026-12-02
+revision: 15895440
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Coruscant]]"
@@ -19,7 +19,7 @@ tags:
 > | | |
 > |---|---|
 > | Previous | • [[Battle of Kaller]][^Kanan-2-1]<br>• [[Operation - Knightfall\|Operation: Knightfall]][^Kanan-3-2] |
-> | Concurrent | [[Proclamation of the New Order]][^Kanan-2-1] |
+> | Concurrent | • [[Proclamation of the New Order]][^Kanan-2-1]<br>• [[Infiltration of the Jedi Temple]][^Kanan-2-1] |
 > | Next | Eventually the [[Theft of the IG-RM droids\|theft of the IG-RM droids]][^Kanan-3-2] |
 > | Conflict | • [[Great Jedi Purge]][^Kanan-2-1]<br>• [[Hunt for Caleb Dume]][^Kanan-3-2] |
 > | Date | [[19 BBY]][^Date-3] |
@@ -49,7 +49,7 @@ During the early stages of the [[Great Jedi Purge]] in [[19 BBY]], [[Jedi]] [[Pa
 [^Kanan-3-2]: [[Kanan 3|*Kanan* 3]]
 [^Date-3]: [[Kanan 2|*Kanan* 2]] begins immediately after the flashback story of [[Kanan 1|*Kanan* 1]]. The issue takes place during [[Order 66]] and its immediate aftermath, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[19 BBY]].
 
-| Great Jedi Purge · Galactic timeline · Previous: · Clone Wars · Concurrent: · Campaigns of Saw Gerrera's Partisans · · · Early rebellion against the Galactic Empire · · · Galactic Civil War · · · Ryloth Insurgency · Next: · Battles of the Great Jedi Purge · 19 BBY · Coruscant (I) · · · Mygeeto · · · Tribunal · · · Zeffo (I) · · · Albedo Brave · · · Felucia · · · Kashyyyk · · · Cato Neimoidia · · · Kaller (I) · · · Frong · · · Coruscant (II) · · · Coruscant (III) · · · Mountain fortress · · · Caleb Dume · ( · Coruscant (IV) · · · Kaller (I) · ) · Mustafar (I) · · · Coruscant (V) · · · Al'doleem · · · Coruscant (VI) · 18 BBY · Mon Cala (I) · · · Mon Cala (II) · · Caleb Dume · ( · Kaller (II) · ) · · · Raada · 14 BBY · Eeth Koth · · · Secret mission to rebuild the Jedi Order · ( · Bracca · · · Bogano (I) · · · Zeffo (II) · · · Kashyyyk · · · Zeffo (III) · · · Dathomir · · · Ilum · · · Bogano (II) · · · Nur (I) · ) · 9 BBY · Garel · · · Tatooine · · · Obi-Wan Kenobi · ( · Daiyu · · · Mapuzo · · · Nur (IIa) · · · Jabiim (a) · · · barren moon · ) · · · Hidden Path · ( · Nur (IIb) · · · Jabiim (b) · ) · · · Stinger Mantis crew's crusade against the Empire · ( · Coruscant (VII) · · · Jedha (I) · · · Koboh · · · Jedha (II) · · · Nova Garon · ) · 5 BBY · Stygeon Prime · · · Vyndal · 4 BBY · PM-1203 · · · Lothal (I) · · · Mustafar (II) · · · Lothal (II) · · · Republic medical station · 3 BBY · Takobo · · · Bilzen · · · Oosalon · · · Malachor · Unknown date · Farm village · · · Firrhana · Murkhana · · · Regis Kor · Related topics and articles · Order 66 · · · Jedi · · · Sith · · · Galactic Empire · · · Inquisitorius · · · Hidden Path | | |
+| Great Jedi Purge · Galactic timeline · Previous: · Clone Wars · Concurrent: · Campaigns of Saw Gerrera's Partisans · · · Early rebellion against the Galactic Empire · · · Galactic Civil War · · · Ryloth Insurgency · Next: · Battles of the Great Jedi Purge · 19 BBY · Coruscant (I) · · · Mygeeto · · · Tribunal · · · Zeffo (I) · · · Albedo Brave · · · Felucia · · · Kashyyyk · · · Cato Neimoidia · · · Kaller (I) · · · Frong · · · Coruscant (II) · · · Coruscant (III) · · · Mountain fortress · · · Caleb Dume · ( · Coruscant (IV) · · · Kaller (I) · ) · Mustafar (I) · · · Coruscant (V) · · · Al'doleem · · · Coruscant (VI) · 18 BBY · Mon Cala (I) · · · Mon Cala (II) · · Caleb Dume · ( · Kaller (II) · ) · · · Raada · 14 BBY · Eeth Koth · · · Secret mission to rebuild the Jedi Order · ( · Bracca · · · Bogano (I) · · · Zeffo (II) · · · Kashyyyk · · · Zeffo (III) · · · Dathomir · · · Ilum · · · Bogano (II) · · · Nur (I) · ) · 9 BBY · Garel · · · Tatooine · · · Obi-Wan Kenobi · ( · Daiyu · · · Mapuzo · · · Nur (IIa) · · · Jabiim (a) · · · barren moon · ) · · · Hidden Path · ( · Nur (IIb) · · · Jabiim (b) · ) · · · Stinger Mantis crew's crusade against the Empire · ( · Coruscant (VII) · · · Jedha (I) · · · Koboh · · · Jedha (II) · · · Nova Garon · ) · 5 BBY · Stygeon Prime · · · Vyndal · 4 BBY · PM-1203 · · · Lothal (I) · · · Mustafar (II) · · · Lothal (II) · · · Republic medical station · 3 BBY · Takobo · · · Bilzen · · · Oosalon · · · Malachor · Unknown date · Farm village · · · Firrhana · Kashyyyk (Appo) · · · Murkhana · · · Regis Kor · Related topics and articles · Order 66 · · · Jedi · · · Sith · · · Galactic Empire · · · Inquisitorius · · · Hidden Path | | |
 | --- | --- | --- |
 |  | \[Source\] |  |
 

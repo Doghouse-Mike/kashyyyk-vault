@@ -1,11 +1,16 @@
 ---
 title: "Category:Tyrak lineage"
+aliases:
+  - "Category:Tyrak lineage"
+source: "https://starwars.fandom.com/wiki/Category:Tyrak_lineage"
+revision: 5831409
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tyrak lineage
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

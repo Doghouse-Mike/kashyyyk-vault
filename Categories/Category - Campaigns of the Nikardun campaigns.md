@@ -1,11 +1,22 @@
 ---
 title: "Category:Campaigns of the Nikardun campaigns"
+aliases:
+  - "Category:Campaigns of the Nikardun campaigns"
+source: "https://starwars.fandom.com/wiki/Category:Campaigns_of_the_Nikardun_campaigns"
+revision: 15536205
+archived: 2026-12-21
+categories:
+  - "[[Category - Campaigns by conflict]]"
+  - "[[Category - Campaigns during the Imperial Era]]"
+  - "[[Category - Nikardun campaigns]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for military campaigns of the [[Nikardun campaigns]].
 
-# Campaigns of the Nikardun campaigns
+> For battles, see [[Category - Battles of the Nikardun campaigns|Category:Battles of the Nikardun campaigns]].
+>
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

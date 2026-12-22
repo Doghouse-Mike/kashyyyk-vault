@@ -1,18 +1,26 @@
 ---
 title: "Category:Squib culture"
+aliases:
+  - "Category:Squib culture"
+source: "https://starwars.fandom.com/wiki/Category:Squib_culture"
+revision: 12001328
+archived: 2026-12-22
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Squib culture
+This category is for elements of [[Squib - Legends|Squib]] culture.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (27)
 
 - [[Almond-kwevvu Crisp-munchy]]
 - [[Assistant-Deputy-Lieutenant-in-Chief-in-charge-of-Bartending]]
+- [[Category - Squib starship classes|Category:Squib starship classes]]
+- [[Category - Squib starships|Category:Squib starships]]
+- [[Category - Squibs|Category:Squibs]]
 - [[Cergl-unit]]
 - [[Fizz-Pop Cap (with foil cluster)]]
 - [[Grand Proclamation]]

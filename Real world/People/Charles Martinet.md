@@ -1,8 +1,8 @@
 ---
 title: "Charles Martinet"
 source: "https://starwars.fandom.com/wiki/Charles_Martinet"
-revision: 15856549
-archived: 2026-12-02
+revision: 15889896
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Galactic Battlegrounds voice actors]]"
   - "[[Category - Star Wars - Jedi Knight II - Jedi Outcast voice actors]]"

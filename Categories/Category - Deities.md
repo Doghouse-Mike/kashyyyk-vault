@@ -1,15 +1,30 @@
 ---
 title: "Category:Deities"
+aliases:
+  - "Category:Deities"
+source: "https://starwars.fandom.com/wiki/Category:Deities"
+revision: 13637158
+archived: 2026-12-21
+categories:
+  - "[[Category - Religions]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the deities believed by the beings of the [[Galaxy - Legends|galaxy]].
 
-# Deities
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Gottheiten)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Deidades)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Divinit%C3%A9s)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A6%E1%83%95%E1%83%97%E1%83%90%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Goden)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0lahlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (185)
+## Pages in this category (198)
 
 - [[Agia]]
 - [[Albino Cyclops]]
@@ -28,6 +43,19 @@ tags:
 - [[Byllaya]]
 - [[Calleen]]
 - [[Canu]]
+- [[Category - Bedlam Spirits|Category:Bedlam Spirits]]
+- [[Category - Corellian gods|Category:Corellian gods]]
+- [[Category - Deities of the Weequay pantheon|Category:Deities of the Weequay pantheon]]
+- [[Category - Em'liy deities|Category:Em'liy deities]]
+- [[Category - Ewok deities|Category:Ewok deities]]
+- [[Category - Gods of Age|Category:Gods of Age]]
+- [[Category - Guds|Category:Guds]]
+- [[Category - Mandalorian deities|Category:Mandalorian deities]]
+- [[Category - Naboo deities|Category:Naboo deities]]
+- [[Category - Old Gods|Category:Old Gods]]
+- [[Category - Sith deities|Category:Sith deities]]
+- [[Category - Sith kings|Category:Sith kings]]
+- [[Category - Yuuzhan Vong deities|Category:Yuuzhan Vong deities]]
 - [[Chosen One]]
 - [[Chosen One - Legends|Chosen One/Legends]]
 - [[Chthonic worm god]]

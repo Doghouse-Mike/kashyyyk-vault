@@ -3,8 +3,8 @@ title: "Ki-Adi-Mundi's lightsaber/Legends"
 aliases:
   - "Ki-Adi-Mundi's lightsaber/Legends"
 source: "https://starwars.fandom.com/wiki/Ki-Adi-Mundi's_lightsaber/Legends"
-revision: 15802510
-archived: 2026-12-02
+revision: 15888368
+archived: 2026-12-21
 categories:
   - "[[Category - Blue lightsabers]]"
   - "[[Category - Green lightsabers]]"
@@ -77,6 +77,9 @@ While other issues of *[[Star Wars - Prelude to Rebellion|Star Wars: Prelude to 
 ## Sources
 
 - [[Star Wars - I Am a Jedi (Random House)|*Star Wars: I Am a Jedi*]]
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Coruscant Limited]]* Card: [Ki-Adi-Mundi](https://res.starwarsccg.org/cardlists/images/starwars/Coruscant-Light/large/kiadimundi.gif) ([backup link](https://web.archive.org/web/20210825203507/https://res.starwarsccg.org/cardlists/images/starwars/Coruscant-Light/large/kiadimundi.gif))
 - *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
 - *[[The New Essential Guide to Characters]]*
@@ -99,8 +102,7 @@ While other issues of *[[Star Wars - Prelude to Rebellion|Star Wars: Prelude to 
 
    [Mygeeto](https://web.archive.org/web/20100329233345/http://starwars.com/databank/location/mygeeto/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/mygeeto/index.html) is defunct)
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-
-   [Ki-Adi-Mundi](https://web.archive.org/web/20140222212912/http://starwars.com/explore/encyclopedia/characters/kiadimundi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kiadimundi) is defunct)
+- [Ki-Adi-Mundi](https://web.archive.org/web/20140222212912/http://starwars.com/explore/encyclopedia/characters/kiadimundi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kiadimundi) is defunct)
 
 ## Notes and references
 

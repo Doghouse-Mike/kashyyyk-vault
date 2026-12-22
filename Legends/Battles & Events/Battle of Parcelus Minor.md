@@ -3,8 +3,8 @@ title: "Battle of Parcelus Minor"
 aliases:
   - "Battle of Parcellus Minor"
 source: "https://starwars.fandom.com/wiki/Battle_of_Parcelus_Minor"
-revision: 15758244
-archived: 2026-12-02
+revision: 15885908
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 22 BBY]]"
   - "[[Category - Battles of Parcelus Minor]]"
@@ -64,7 +64,8 @@ Despite incurring heavy casualties, the Republic force managed to fight off the 
 
 [^Republic-TCW-1]: The events of [[Republic 59|*Republic* 59]] through [[Republic 67|*Republic* 68]] were originally set roughly sixteen months after the start of the Clone Wars, but with the continuity changes from *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*, both the [[Battle of Jabiim]] from [[Republic 58|*Republic* 58]] and the [[Battle of Rendili]] from [[Republic 69|*Republic* 69]] have been moved to [[22 BBY - Legends|22 BBY]] by *[[The Essential Reader's Companion]]* and [[The Official Star Wars Fact File (2014)|*The Official Star Wars Fact File* (2014)]].
 [^FF139-2]: [[The Official Star Wars Fact File 139|*The Official Star Wars Fact File* 139]] WOR 1-2: Worlds of the Clone Wars
-[^Republic-61-3]: [[Republic 61|*Republic* 61]]
+[^Labyrinth-of-Evil-3]: *[[Labyrinth of Evil]]*
+[^Republic-61-4]: [[Republic 61|*Republic* 61]]
 
 In other languages
 

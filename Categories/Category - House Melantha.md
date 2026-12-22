@@ -1,11 +1,18 @@
 ---
 title: "Category:House Melantha"
+aliases:
+  - "Category:House Melantha"
+source: "https://starwars.fandom.com/wiki/Category:House_Melantha"
+revision: 15665591
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by family]]"
+  - "[[Category - Tapani Noble Houses]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# House Melantha
+This category is for members of [[House Melantha]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

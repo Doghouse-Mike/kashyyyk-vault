@@ -1,11 +1,18 @@
 ---
 title: "Category:Ixtlar sector locations"
+aliases:
+  - "Category:Ixtlar sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Ixtlar_sector_locations"
+revision: 14961632
+archived: 2026-12-22
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ixtlar sector locations
+Locations in the [[Ixtlar sector - Legends|Ixtlar sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

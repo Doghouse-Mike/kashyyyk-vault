@@ -1,11 +1,18 @@
 ---
 title: "Category:Commenor locations"
+aliases:
+  - "Category:Commenor locations"
+source: "https://starwars.fandom.com/wiki/Category:Commenor_locations"
+revision: 15148569
+archived: 2026-12-21
+categories:
+  - "[[Category - Commenor system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Commenor locations
+Locations on the planet [[Commenor - Legends|Commenor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

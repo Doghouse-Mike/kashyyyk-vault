@@ -1,8 +1,8 @@
 ---
 title: "Gharial"
 source: "https://starwars.fandom.com/wiki/Gharial"
-revision: 15877284
-archived: 2026-12-02
+revision: 15894960
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -194,3 +194,4 @@ Gharial was portrayed by [[Andrew Brooke]] in the live-action [[Disney+]] series
 In other languages
 
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9A%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Gharial)

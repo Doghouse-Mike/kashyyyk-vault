@@ -1,18 +1,26 @@
 ---
 title: "Category:Oriolan sector locations"
+aliases:
+  - "Category:Oriolan sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Oriolan_sector_locations"
+revision: 15143910
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Oriolan sector locations
+Locations in the [[Oriolan sector - Legends|Oriolan sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (20)
+## Pages in this category (21)
 
 - [[Alun]]
 - [[Alun system]]
+- [[Category - Drazkel system locations|Category:Drazkel system locations]]
 - [[Drazkel system]]
 - [[Oriolanis]]
 - [[Oriolanis system]]

@@ -1,8 +1,8 @@
 ---
 title: "Cejansij system"
 source: "https://starwars.fandom.com/wiki/Cejansij_system"
-revision: 15686050
-archived: 2026-12-02
+revision: 15906169
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Halla sector locations]]"
@@ -36,7 +36,7 @@ The **Cejansij system** was a [[Star system|star system]] that was part of the [
 
 ## Behind the scenes
 
-In the current *[[Star Wars]]* [[Canon|canon]], the Cejansij system was mentioned in "[[Star Systems of the Galaxy]]," an appendix published alongside the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Appendix-1] on [[June 24]], [[2025]]. Both were written by [[Jason Fry]].[^Substack-4] The [[Cejansij system - Legends|system]] originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where it first appeared unnamed in [[Timothy Zahn]]'s [[1997]] novel *[[Specter of the Past]]*, the first book in the *[[Star Wars - The Hand of Thrawn Duology|Star Wars: The Hand of Thrawn Duology]]*.[^Specter-5]
+In the current *[[Star Wars]]* [[Canon|canon]], the Cejansij system was mentioned in "[[Star Systems of the Galaxy]]," an appendix published alongside the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Appendix-1] on [[June 24]], [[2025]]. Both were written by [[Jason Fry]].[^Substack-4] The [[Cejansij system - Legends|system]] originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where it first appeared in [[Timothy Zahn]]'s [[1997]] novel *[[Specter of the Past]]*, the first book in the *[[Star Wars - The Hand of Thrawn Duology|Star Wars: The Hand of Thrawn Duology]]*.[^Specter-5]
 
 ## Sources
 

@@ -1,8 +1,8 @@
 ---
 title: "Ferrix City"
 source: "https://starwars.fandom.com/wiki/Ferrix_City"
-revision: 15708673
-archived: 2026-12-02
+revision: 15887724
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cities]]"

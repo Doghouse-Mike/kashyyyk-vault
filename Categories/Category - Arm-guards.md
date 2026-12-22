@@ -1,11 +1,17 @@
 ---
 title: "Category:Arm-guards"
+aliases:
+  - "Category:Arm-guards"
+source: "https://starwars.fandom.com/wiki/Category:Arm-guards"
+revision: 11892458
+archived: 2026-12-21
+categories:
+  - "[[Category - Armor]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Arm-guards
+This category is for arm-guards, bracers, and wrist-guards.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

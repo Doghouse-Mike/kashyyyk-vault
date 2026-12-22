@@ -3,8 +3,8 @@ title: "Yuvernian/Legends"
 aliases:
   - "Yuvernian/Legends"
 source: "https://starwars.fandom.com/wiki/Yuvernian/Legends"
-revision: 15781326
-archived: 2026-12-03
+revision: 15899210
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Outer Rim Territories sentient species]]"
@@ -106,7 +106,7 @@ Hazlett originally gave additional details regarding the Yuvernian parental coll
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jSarek/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jSarek/2) is defunct)
+   [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jsarek/2) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/2) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
@@ -123,7 +123,7 @@ Hazlett originally gave additional details regarding the Yuvernian parental coll
 [^chronicles-5]: *[[Star Wars Chronicles]]*
 [^ea-6]: *[[The Essential Atlas]]*
 [^frr-7]: *[[Adventures in Hyperspace - Fire Ring Race|Adventures in Hyperspace: Fire Ring Race]]*
-[^blog-8]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jSarek/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jSarek/2) is defunct)
+[^blog-8]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Behind the Scenes - Cane Adiss](https://web.archive.org/web/20090721021635/https://blogs.starwars.com/jsarek/2) — [[John Hazlett|jSarek]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/jsarek/2) is defunct)
 [^ww-9]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Who's Who in Jabba's Palace]]" — [[Star Wars Insider 60|*Star Wars Insider* 60]]
 [^magic-10]: *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
 [^Pablo-11]: [*Return of the Jedi* Creature History with Pablo Hidalgo](https://web.archive.org/web/20190910070211/https://www.starwars.com/news/return-of-the-jedi-creature-history-with-pablo-hidalgo) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/return-of-the-jedi-creature-history-with-pablo-hidalgo) is obsolete)
@@ -133,4 +133,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Yuvernian)
 
 - Related categories:
-- Yuvernians
+- [[Category - Yuvernians|Yuvernians]]

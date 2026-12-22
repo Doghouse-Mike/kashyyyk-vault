@@ -1,11 +1,18 @@
 ---
 title: "Category:Coynites"
+aliases:
+  - "Category:Coynites"
+source: "https://starwars.fandom.com/wiki/Category:Coynites"
+revision: 10334342
+archived: 2026-12-21
+categories:
+  - "[[Category - Coynite culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Coynites
+This category is for [[Coynite - Legends|Coynites]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

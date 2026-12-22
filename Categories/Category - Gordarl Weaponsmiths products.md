@@ -1,11 +1,18 @@
 ---
 title: "Category:Gordarl Weaponsmiths products"
+aliases:
+  - "Category:Gordarl Weaponsmiths products"
+source: "https://starwars.fandom.com/wiki/Category:Gordarl_Weaponsmiths_products"
+revision: 15469579
+archived: 2026-12-21
+categories:
+  - "[[Category - Geonosian Industries products]]"
+  - "[[Category - Geonosian culture]]"
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Gordarl Weaponsmiths products
+This category is for products from [[Gordarl Weaponsmiths - Legends|Gordarl Weaponsmiths]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

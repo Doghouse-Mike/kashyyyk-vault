@@ -1,15 +1,27 @@
 ---
 title: "Category:Red lightsabers"
+aliases:
+  - "Category:Red lightsabers"
+source: "https://starwars.fandom.com/wiki/Category:Red_lightsabers"
+revision: 13169829
+archived: 2026-12-22
+categories:
+  - "[[Category - Personal lightsabers]]"
+kind: "Weapons"
+weapon_class: "Lightsabers"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Color|red]] [[Lightsaber|lightsabers]].
 
-# Red lightsabers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AC%E1%83%98%E1%83%97%E1%83%94%E1%83%9A%E1%83%98_%E1%83%A1%E1%83%98%E1%83%9C%E1%83%90%E1%83%97%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%AE%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:K%C4%B1rm%C4%B1z%C4%B1_%C4%B1%C5%9F%C4%B1n_k%C4%B1l%C4%B1%C3%A7lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (105)
+## Pages in this category (106)
 
 - [[Adi Gallia's first lightsaber - Legends|Adi Gallia's first lightsaber/Legends]]
 - [[Adi Gallia's second lightsaber - Legends|Adi Gallia's second lightsaber/Legends]]
@@ -26,6 +38,7 @@ tags:
 - [[Bastila Shan's lightsaber]]
 - [[Bee-Toh's lightsaber]]
 - [[Bichan's lightsaber]]
+- [[Category - Rieve's lightsaber hilts|Category:Rieve's lightsaber hilts]]
 - [[Dagan Gera's lightsaber]]
 - [[Darth Atrius' lightsabers]]
 - [[Darth Bane's lightsaber]]

@@ -1,17 +1,25 @@
 ---
 title: "Category:Semagi sector locations"
+aliases:
+  - "Category:Semagi sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Semagi_sector_locations"
+revision: 14908667
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Semagi sector locations
+Locations in the [[Semagi sector - Legends|Semagi sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (29)
 
 - [[Adinax Nebula]]
+- [[Category - Cerea locations|Category:Cerea locations]]
 - [[Cerea]]
 - [[Cerea system]]
 - [[Cerea - Legends|Cerea/Legends]]

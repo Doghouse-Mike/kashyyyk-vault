@@ -1,11 +1,18 @@
 ---
 title: "Category:Auratera locations"
+aliases:
+  - "Category:Auratera locations"
+source: "https://starwars.fandom.com/wiki/Category:Auratera_locations"
+revision: 15135734
+archived: 2026-12-21
+categories:
+  - "[[Category - Auratera system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Auratera locations
+This category if for locations on the [[Planet|planet]] [[Auratera - Legends|Auratera]], a terrestrial world in the [[Vorzyd sector - Legends|Vorzyd sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

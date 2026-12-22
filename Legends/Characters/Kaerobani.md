@@ -1,11 +1,12 @@
 ---
 title: "Kaerobani"
 source: "https://starwars.fandom.com/wiki/Kaerobani"
-revision: 15874450
-archived: 2026-12-02
+revision: 15887504
+archived: 2026-12-21
 categories:
   - "[[Category - Collectors]]"
   - "[[Category - Humans]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Pirates]]"
@@ -39,7 +40,7 @@ tags:
 
 **Kaerobani** was the [[Pirate - Legends|pirate]] [[Gender - Legends|king]] who led the [[Lumini pirates - Legends|Lumini Pirates]]. He lived in his [[Kaerobani's base|fortress]] on the [[Ocean - Legends|ocean]] [[Planet - Legends|planet]] [[Rathalay]] where he kept a gallery of artifacts. In [[10 ABY - Legends|10 ABY]], his pirates stole a [[Jedi holocron - Legends|Jedi holocron]] from a [[New Republic - Legends|New Republic]] [[Unidentified Corellian corvette (Jedi holocron)|Corelllian corvette]], and Kaerobani stored [[Kaerobani's holocron|his new holocron]] with his other prizes. However, [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] had stowed away on the [[Lumini pirates' Nebulon-B frigate]] and retrieved the [[Holocron - Legends|holocron]] before Kaerobani could solve its secrets.
 
-## History
+## Biography
 
 > "*We've got a full squadron for escort. No one would be stupid enough to--"* \
 >  *"What the-- we're dropping out of hyperspace.*"
@@ -47,7 +48,7 @@ tags:
 > ―Mara Jade, to the corvette's commander when Kaerobani's pirates attacked their ship
 >
 
-Kaerobani was a renowned [[Pirate - Legends|pirate]] and [[Smuggler - Legends|smuggling]] [[Crime lord - Legends|kingpin]] during the [[New Republic - Legends|New Republic's]] rise. He lead the [[Lumini pirates - Legends|Lumini Pirates]] on successful raids and gained the service of many [[Noghri - Legends|Noghri]]. He resided on the [[Ocean - Legends|ocean]] [[Planet - Legends|planet]] [[Rathalay]] in a massive [[Kaerobani's base|fortress]], complete with [[Hangar - Legends|hangars]], [[Cantina - Legends|cantinas]], and market areas. The fortress featured multiple common areas including a trophy room. Kaerobani owned a number of pieces including a [[Phase II Dark Trooper - Legends|dark trooper]] [[Helmet - Legends|helmet]] and the [[JMM assassin droid|JMM assassin]] droid head of the [[Information broker - Legends|information broker]] [[8t88 - Legends|8t88]]. In orbit, Kaerobani also operated [[Orbiting Ship Yards|shipyards]] where his pirates could drop off raided goods and launch from on new missions.[^MOTS-1]
+Kaerobani was a renowned [[Pirate - Legends|pirate]] and [[Smuggler - Legends|smuggling]] [[Crime lord - Legends|kingpin]] during the [[New Republic - Legends|New Republic's]] rise. He lead the [[Lumini pirates - Legends|Lumini Pirates]] on successful raids and gained the service of many [[Noghri - Legends|Noghri]]. He resided on the [[Ocean - Legends|ocean]] [[Planet - Legends|planet]] [[Rathalay]] in a massive [[Kaerobani's base|fortress]], complete with [[Hangar - Legends|hangars]], [[Cantina - Legends|cantinas]], and market areas. The fortress featured multiple common areas including a trophy room. Kaerobani owned a number of pieces including a [[Phase II Dark Trooper - Legends|dark trooper]] [[Helmet - Legends|helmet]] and the [[JMM assassin droid|JMM assassin]] [[Droid - Legends|droid]] head of the [[Information broker - Legends|information broker]] [[8t88 - Legends|8t88]]. In orbit, Kaerobani also operated [[Orbiting Ship Yards|shipyards]] where his pirates could drop off raided goods and launch from on new missions.[^MOTS-1]
 
 ![Kaerobani's stolen Jedi holocron|150](https://static.wikia.nocookie.net/starwars/images/b/b3/KaerobaniHolocron-MysteriesOfTheSith.jpg/revision/latest/scale-to-width-down/800)
 
@@ -89,7 +90,7 @@ In an unpublished story by [[Daniel Wallace]], a now-reformed Kaerobani befriend
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/RyanKaufman/4) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/4) is defunct)
-- *[[The Complete Star Wars Encyclopedia]]*, Vol. II ("Kaerobani")
+- *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references
 

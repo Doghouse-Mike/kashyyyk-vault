@@ -1,15 +1,15 @@
 ---
 title: "Mr. Growls"
 source: "https://starwars.fandom.com/wiki/Mr._Growls"
-revision: 15625317
-archived: 2026-12-02
+revision: 15906267
+archived: 2026-12-21
 categories:
   - "[[Category - Acklays]]"
   - "[[Category - Males]]"
   - "[[Category - Named creatures]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
 homeworld:
-  - "[[Coruscant]]"
+  - "[[Coruscant - Legends]]"
 continuity: "Non-canon"
 kind: "Characters"
 tags:
@@ -21,12 +21,12 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Coruscant]][^Furball-1] |
+> | Homeworld | [[Coruscant - Legends\|Coruscant]][^Furball-1] |
 > | **Descriptive information** | |
-> | Species | [[Acklay]][^Furball-1] |
-> | Gender | [[Gender\|Male]][^Furball-1] |
+> | Species | [[Acklay - Legends\|Ackley]][^Furball-1] |
+> | Gender | [[Gender - Legends\|Male]][^Furball-1] |
 
-**Mr. Growls** was a [[Gender|male]] [[Acklay|acklay]] that lived in the [[Coruscant Zoo|Coruscant Intergalactic Zoo]] and went missing along with [[Tkaczuk]], another acklay,[^Furball-1] in [[179 BBY]].[^Date-2]
+**Mr. Growls** was a [[Gender - Legends|male]] [[Acklay - Legends|ackley]] that lived in the [[Coruscant Zoo|Coruscant Intergalactic Zoo]] and went missing along with [[Tkaczuk]], another acklay,[^Furball-1] in 179 BBY.[^Date-2]
 
 ## Behind the scenes
 

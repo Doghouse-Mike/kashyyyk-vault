@@ -4,8 +4,8 @@ aliases:
   - "Void strider"
   - "Void strider/Canon"
 source: "https://starwars.fandom.com/wiki/Void_strider"
-revision: 15724580
-archived: 2026-12-03
+revision: 15895157
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of unspecified biology]]"
@@ -68,7 +68,7 @@ During the [[Clone Wars]], [[Colonel]] [[Meebur Gascon]] and [[WAC-47]], after s
 - [[Monsters of The Clone Wars|Monsters of *The Clone Wars*: A Season Five Bestiary]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200219012424/https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-five-bestiary)) ([original link](https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-five-bestiary) is obsolete) (First identified as void strider)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 - [[Star Wars - Build the Millennium Falcon 71|*Star Wars: Build the Millennium Falcon* 71]] [[Starship Fact File|Starship Fact File: *Trident*-class Assault Ship]]
-- [[Star Wars Helmet Collection 68|*Star Wars Helmet Collection*: First Order Engineer]] Databank A-Z: Pre Vizsla–Quinlan Vos
+- [[Star Wars Helmet Collection 68|*Star Wars Helmet Collection*: First Order Engineer]] Databank A-Z: Pre Vizsla–Quinlan Vos (First identified as Void Strider)
 - *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]*
 - [[Star Wars - Build Your Own R2-D2 84|*Star Wars: Build Your Own R2-D2* 84]] [[Droid Directory|Droid Directory: R2-D2 Astromech, Part 6]]
 - ["A Different Approach" Episode Guide | The Bad Batch](https://www.starwars.com/series/the-bad-batch/a-different-approach-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240229172557/https://www.starwars.com/series/the-bad-batch/a-different-approach-episode-guide))

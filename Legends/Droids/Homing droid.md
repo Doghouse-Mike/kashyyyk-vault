@@ -3,8 +3,8 @@ title: "Homing droid"
 aliases:
   - "Homing Droid"
 source: "https://starwars.fandom.com/wiki/Homing_droid"
-revision: 14132296
-archived: 2026-12-02
+revision: 15888277
+archived: 2026-12-21
 categories:
   - "[[Category - Class five droid models]]"
   - "[[Category - Droid classifications]]"
@@ -38,6 +38,9 @@ Homing droids were primarily vehicles used to plant [[Homing beacon - Legends|ho
 
 ## Sources
 
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[The New Essential Guide to Droids]]*
 
 ## Notes and references

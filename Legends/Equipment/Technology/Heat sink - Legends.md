@@ -7,8 +7,8 @@ aliases:
   - "Heat sink power generator/Legends"
   - "Heat-sink"
 source: "https://starwars.fandom.com/wiki/Heat_sink/Legends"
-revision: 15834098
-archived: 2026-12-02
+revision: 15894914
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starship components]]"
@@ -43,5 +43,6 @@ They work in similar means to real [heat sinks](https://en.wikipedia.org/wiki/He
    "[[Scouts' Dispatch]]" — [[Star Wars Adventure Journal 13|*Star Wars Adventure Journal* 13]]
 - *[[Star Wars - Incredible Cross-Sections|Star Wars: Incredible Cross-Sections]]*
 - *[[Secrets of Naboo]]*
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
 - *[[The Essential Guide to Warfare]]*
 - [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]

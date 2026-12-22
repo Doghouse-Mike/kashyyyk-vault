@@ -3,8 +3,8 @@ title: "Cardio power system"
 aliases:
   - "Cardio Power System"
 source: "https://starwars.fandom.com/wiki/Cardio_power_system"
-revision: 15667318
-archived: 2026-12-02
+revision: 15887449
+archived: 2026-12-21
 categories:
   - "[[Category - Cybernetic implants]]"
   - "[[Category - Legends articles]]"
@@ -13,13 +13,11 @@ cost: "7600 - 15000 Credits"
 owners:
   - "[[Roland Wann]]"
   - "[[Mika Dorin]]"
-  - "[[Revan - Legends]]"
   - "[[Oondar]]"
   - "[[Saquesh]]"
   - "[[Fassa (disambiguation)]]"
   - "[[Kex]]"
   - "[[Adum Larp]]"
-  - "[[Meetra Surik]]"
 purpose:
   - "Increase cardio-vascular recovery rate and pain tolerance"
 continuity: "Legends"
@@ -34,7 +32,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Type | Implant |
-> | Owners | • [[Roland Wann]]<br>• [[Mika Dorin]]<br>• [[Revan - Legends\|Revan]]<br>• [[Oondar]]<br>• [[Saquesh]]<br>• [[Fassa (disambiguation)\|Fassa]]<br>• [[Kex]]<br>• [[Adum Larp]]<br>• [[Meetra Surik]] |
+> | Owners | • [[Roland Wann]]<br>• [[Mika Dorin]]<br>• [[Oondar]]<br>• [[Saquesh]]<br>• [[Fassa (disambiguation)\|Fassa]]<br>• [[Kex]]<br>• [[Adum Larp]] |
 > | Locations | • [[Manaan - Legends\|Manaan]]<br>• [[Ahto City - Legends\|Ahto City]]<br>• [[Korriban - Legends\|Korriban]]<br>• [[Dreshdae]] |
 > | Cost | 7600 - 15000 [[Galactic Credit Standard - Legends\|Credits]] |
 > | **Usage and history** | |

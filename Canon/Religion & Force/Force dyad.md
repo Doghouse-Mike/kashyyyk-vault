@@ -4,8 +4,8 @@ aliases:
   - "Dyad"
   - "Dyad in the Force"
 source: "https://starwars.fandom.com/wiki/Force_dyad"
-revision: 15812507
-archived: 2026-12-02
+revision: 15893088
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Force phenomena]]"
@@ -107,7 +107,7 @@ It was possible to [[Force drain|drain]] the dyad of their combined power, allow
 
 Darth Sidious tried unsuccessfully to create a dyad with Darth Vader.
 
-The [[Doctrine of the Dyad]] was a concept centered on the Force dyad.[^Secrets-of-the-Sith-6] The Doctrine of the Dyad featured prominently in the lore of the [[Sith Eternal]], a [[Sith cult]] that prophesized the birth of a dyad. The power of the dyad went unseen for generations by the time of the [[New Republic Era]], when the [[Hosnian Cataclysm|fall]] of the [[New Republic]] gave way to a [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]].[^TROS-VD-2]
+The [[Doctrine of the Dyad]] was a concept centered on the Force dyad.[^Secrets-of-the-Sith-6] The Doctrine of the Dyad featured prominently in the lore of the [[Sith Eternal]], a [[Sith cult]] that prophesized the birth of a dyad. The power of the dyad went unseen for generations by the time of the [[New Republic Era]], when the [[Hosnian Cataclysm|fall]] of the [[New Republic]] gave way to a [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]].[^TROS-VD-2] Even the [[Sith|Sith Order's]] [[Rule of Two]] was said by [[Darth]] Sidious to be little more than "a pale imitation" of the Doctrine of the Dyad, which Sidious identified as its predecessor.[^Secrets-of-the-Sith-6]
 
 Eons before the time of Darth Sidious, the Doctrine of the Dyad was etched into the walls of the [[Sith Citadel]] on [[Exegol]], serving as a reminder of the dyad's significance to the Sith Order.[^Secrets-of-the-Sith-6] During the [[Republic Era]], [[Darth Plagueis]] sought to create a dyad with Sidious, his [[Sith apprentice]], but his attempt was unsuccessful. Sidious also tried and failed to create a dyad with his own apprentice, [[Anakin Skywalker|Darth Vader]]. It would be [[Standard decade|decades]] before he discovered that a dyad had formed naturally between his [[Palpatine family|granddaughter]] and Vader's [[Skywalker family|grandson]], Rey and Kylo Ren.[^TROS-EE-4]
 

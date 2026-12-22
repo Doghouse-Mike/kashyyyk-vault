@@ -1,11 +1,17 @@
 ---
 title: "Category:Veubgri"
+aliases:
+  - "Category:Veubgri"
+source: "https://starwars.fandom.com/wiki/Category:Veubgri"
+revision: 7695700
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Veubgri
+This category is for [[Veubg]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

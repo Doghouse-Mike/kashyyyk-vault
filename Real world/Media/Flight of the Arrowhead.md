@@ -1,8 +1,8 @@
 ---
 title: "Flight of the Arrowhead"
 source: "https://starwars.fandom.com/wiki/Flight_of_the_Arrowhead"
-revision: 15526736
-archived: 2026-12-02
+revision: 15895108
+archived: 2026-12-21
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - LEGO Star Wars - The Freemaker Adventures]]"
@@ -65,7 +65,7 @@ As the Arrowhead spins through space, Quarrie tells Valeria that she can't do a 
 
 While Zander grumbles, Kordi tells him they need less eye-rolling and more barrel-rolling. The *StarScavenger* takes out several TIE fighters. When Kordi asks Roger how he is doing in the cargo hold, Roger says he is great as he holds on to the crane suspending the kyber crysal. He remarks that this was the job he was programmed to do.
 
-Meanwhile, Rowan warns Baleria that they have more TIEs coming up on their tail. When Valeria asks to take the ship into hyperspace, Quarrie says he has to tweak a few things. When Valeria asks what Quarrie is doing, he mumbles that he built the ship with way too many wires. At Valeria's request, Rowan connects the cables just in time. The *StarScavenger* follows suit, avoiding two pursuing TIE fighters.
+Meanwhile, Rowan warns Valeria that they have more TIEs coming up on their tail. When Valeria asks to take the ship into hyperspace, Quarrie says he has to tweak a few things. When Valeria asks what Quarrie is doing, he mumbles that he built the ship with way too many wires. At Valeria's request, Rowan connects the cables just in time. The *StarScavenger* follows suit, avoiding two pursuing TIE fighters.
 
 While traveling through hyperspace, Valeria asks where are the coordinates taking them. Quarrie tells her that they are going where they can work in undisturbed peace and quiet. Re-entering realspace, Quarrie tells the Freemakers and Valeria that they are traveling to the planet [[Jakku]], which he describes as the most deserted, desolate, and depressing place in the galaxy. Quarrie quips that his world of [[Shantipole]] has worst weather. Kordi grumbles that if anything goes wrong, the only people they will blow up is themselves. Roger asks in what way is that great as he swings with the kyber crystal. Quarrie tells them to land anywhere they want because there is just sand here.
 

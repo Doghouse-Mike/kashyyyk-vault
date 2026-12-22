@@ -3,8 +3,8 @@ title: "Dune Sea krayt dragon"
 aliases:
   - "Dune Sea Krayt dragon"
 source: "https://starwars.fandom.com/wiki/Dune_Sea_krayt_dragon"
-revision: 13902641
-archived: 2026-12-02
+revision: 15897436
+archived: 2026-12-21
 categories:
   - "[[Category - Individual creatures]]"
   - "[[Category - Legends articles]]"
@@ -33,6 +33,7 @@ This **canyon krayt dragon** lived in the [[Eastern Dune Sea]] in the [[Rakatan 
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 
 ## Sources
 

@@ -1,11 +1,20 @@
 ---
 title: "Category:Tion Cluster historic states"
+aliases:
+  - "Category:Tion Cluster historic states"
+source: "https://starwars.fandom.com/wiki/Category:Tion_Cluster_historic_states"
+revision: 14881490
+archived: 2026-12-22
+categories:
+  - "[[Category - Interplanetary governments]]"
+  - "[[Category - Organizations of the Tion Cluster]]"
+  - "[[Category - Outer Rim Territories governments]]"
+  - "[[Category - Pre-Republic]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tion Cluster historic states
+This category is for the historic states of the [[Tion Cluster - Legends|Tion Cluster]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

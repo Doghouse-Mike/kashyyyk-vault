@@ -1,8 +1,8 @@
 ---
 title: "Nor Wedd"
 source: "https://starwars.fandom.com/wiki/Nor_Wedd"
-revision: 15879028
-archived: 2026-12-02
+revision: 15899801
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic bureaucrats]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -46,7 +46,7 @@ While at the Senate Building, Wedd wore a crimson-colored [[Clothing - Legends|r
 
 Nor Wedd was first mentioned in the [[StarWars.com]] [[Databank (original)|Databank]] entry for the Quarren,[^DB-Quarren-2] published on [[February 27]], [[2002]].[^ACU-11] The character was later first pictured, though an image from the then upcoming [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], in *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*, written by [[David West Reynolds (real person)|David West Reynolds]][^VD-12] and published on [[April 23]], 2002.[^Amazon-13] Wedd then first appeared in the film on [[May 16]], 2002.[^Year-14] A scene where Senator [[Padmé Amidala - Legends|Padmé Amidala]] urges her colleges to vote against the [[Military Creation Act - Legends|Military Creation Act]] featured Wedd, standing with Dowmeia and Topur on a repulsorpod, but was ultimately not included in the final cut of the film.[^Deleted-15]
 
-The name "Nor Wedd" was first used in connection to a film character in an Episode II [[Depth Commentary]] available on [[StarWars.com]], accessible through the DVD-ROM home release of *Attack of the Clones*[^Depth-3] on [[November 12]], 2002.[^DVD-16] The text commentary did not specify which aide the name belonged to.[^Depth-3] The StarWars.com [[Image Attack]] feature incorrectly identified a picture of one of the aides as Tundra Dowmeia on [[May 13]], [[2003]].[^IA-17]
+The name "Nor Wedd" was first used in connection to a film character in an Episode II [[Depth Commentary]] available on [[StarWars.com]], accessible through the DVD-ROM home release of *Attack of the Clones*[^Depth-3] on [[November 12]], 2002.[^DVD-16] The text commentary did not specify which aide the name belonged to.[^Depth-3] The StarWars.com [[Image Attack]] feature incorrectly identified a picture of one of the aides as Tundra Dowmeia on [[May 13]], [[2003]].[^IA-17] That same aide was later misidentified as Tikkes in the sixty-third issue of [[Star Wars - The Official Starships & Vehicles Collection|*Star Wars: The Official Starships and Vehicles Collection*]],[^Starships-18] authored by [[Iain Lowson]][^V-Credits-19] and published around [[February 10]], [[2011]].[^Date-20]
 
 ## Appearances
 
@@ -84,6 +84,9 @@ The name "Nor Wedd" was first used in connection to a film character in an Episo
 [^Deleted-15]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] – Deleted Scene: Padme Addresses the Senate
 [^DVD-16]: [Episode II On DVD & VHS](https://web.archive.org/web/20020806195354/https://www.starwars.com/episode-ii/news/2002/08/news20020801.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/news/2002/08/news20020801.html) is defunct)
 [^IA-17]: [[Image Attack]]: [Tundra's Support](https://web.archive.org/web/20080323182935/https://www.starwars.com/episode-ii/explore/attack/2003/05/imageattack20030513.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/explore/attack/2003/05/imageattack20030513.html) is defunct)
+[^Starships-18]: [[Star Wars - The Official Starships & Vehicles Collection 63|*Star Wars: The Official Starships & Vehicles Collection* 63]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: The Separatist Council]]
+[^V-Credits-19]: Email from on [[July 26]], [[2025]] — Used with permission
+[^Date-20]: [Star Wars Starships & Vehicles Collection](https://web.archive.org/web/20090325071452/https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection) on [[DeAgostini|De Agostini]]'s [official United Kingdom website](https://www.deagostini.co.uk)  ([original site](https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection) is defunct) indicates that a new issue of *[[Star Wars - The Official Starships & Vehicles Collection|Star Wars: The Official Starships & Vehicles Collection]]* was published every two weeks, and the various snapshots establish that [[Star Wars - The Official Starships & Vehicles Collection 13|issue 13]] was published prior to [[March 25]], [[2009]], [[Star Wars - The Official Starships & Vehicles Collection 50|issue 50]] by [[August 17]], [[Star Wars - The Official Starships & Vehicles Collection 57|issue 57]] by [[November 22]], and [[Star Wars - The Official Starships & Vehicles Collection 59|issue 59]] by [[December 29]]. From these datapoints, it can be calculated that the series began publication at the end of [[September]] [[2008]]. Therefore, it can be determined that [[Star Wars - The Official Starships & Vehicles Collection 63|*Star Wars: The Official Starships & Vehicles Collection* 63]] was published in approximately [[February]] [[2011]].
 
 ## External links
 

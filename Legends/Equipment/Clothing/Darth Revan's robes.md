@@ -3,8 +3,8 @@ title: "Darth Revan's robes"
 aliases:
   - "Darth Revan's Robes"
 source: "https://starwars.fandom.com/wiki/Darth_Revan's_robes"
-revision: 15798667
-archived: 2026-12-02
+revision: 15894071
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith armor]]"
@@ -53,7 +53,7 @@ Revan is seen wearing similar robes on the front cover of *[[The Old Republic - 
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
-- *[[Star Wars - Knights of the Old Republic – Remake|Star Wars: Knights of the Old Republic – Remake]]*
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (Vision)
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - [[Cartel Market|*Star Wars: The Old Republic* Cartel Market]]

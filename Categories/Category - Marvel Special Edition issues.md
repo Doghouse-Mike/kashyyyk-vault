@@ -1,11 +1,21 @@
 ---
 title: "Category:Marvel Special Edition issues"
+aliases:
+  - "Category:Marvel Special Edition issues"
+source: "https://starwars.fandom.com/wiki/Category:Marvel_Special_Edition_issues"
+revision: 15763504
+archived: 2026-12-22
+categories:
+  - "[[Category - Marvel Comics products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for comics in the [*Marvel Special Edition*](https://en.wikipedia.org/wiki/Marvel_Treasury_Edition) series.
 
-# Marvel Special Edition issues
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Marvel-%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%9E%E1%83%94%E1%83%AA%E1%83%98%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%94%E1%83%9B%E1%83%90_(%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

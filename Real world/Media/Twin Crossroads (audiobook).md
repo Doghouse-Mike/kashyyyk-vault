@@ -1,8 +1,8 @@
 ---
 title: "Twin Crossroads (audiobook)"
 source: "https://starwars.fandom.com/wiki/Twin_Crossroads_(audiobook)"
-revision: 15742557
-archived: 2026-12-03
+revision: 15899254
+archived: 2026-12-21
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon adult audiobooks]]"
@@ -17,17 +17,18 @@ tags:
 > | | |
 > |---|---|
 > | **Attribution information** | |
-> | Author(s) | [[Beth Revis]][^Reveal-1] |
+> | Author(s) | [[Beth Revis]][^Penguin-1] |
+> | Narrator(s) | [[Marc Thompson]][^Penguin-1] |
 > | **Publication information** | |
-> | Publisher | [[Random House Audio]][^Penguin-2] |
-> | Release date | [[April 6]], [[2027]][^Penguin-2] |
-> | Media type | Digital audiobook[^Penguin-2] |
-> | Run time | 13 hours[^Penguin-2] |
+> | Publisher | [[Random House Audio]][^Penguin-1] |
+> | Release date | [[April 6]], [[2027]][^Penguin-1] |
+> | Media type | Digital audiobook[^Penguin-1] |
+> | Run time | 9 hours[^Penguin-1] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9780593215449 |
 > | **Chronology** | |
-> | Timeline | [[4 ABY]][^Date-3] |
+> | Timeline | [[4 ABY]][^Date-2] |
 
-***Twin Crossroads*** is the unabridged audiobook version of the [[Twin Crossroads|novel of the same name]][^Penguin-2] written by [[Beth Revis]].[^Reveal-1] It is set to be published by [[Random House Audio]] and alongside the novel on [[April 6]], [[2027]].[^Penguin-2]
+***Twin Crossroads*** is the unabridged audiobook version of the [[Twin Crossroads|novel of the same name]] written by [[Beth Revis]] and narrated by [[Marc Thompson]]. It is set to be published by [[Random House Audio]] and alongside the novel on [[April 6]], [[2027]].[^Penguin-1]
 
 ## Publisher's summary
 
@@ -39,13 +40,13 @@ tags:
 
 *Despite their doubts, Luke and Leia volunteer for an urgent covert New Republic mission to infiltrate the center of Imperial power: Coruscant.*
 
-*Their quest begins at the Imperial palace, once the Jedi Temple, where they gain a new understanding of the former Jedi Order and Galactic Republic. The mission will be more transformative than either could imagine, as they discover the legacy left behind by their birth parents on a planet where some are still willing to hope. And though certainty is scarce, Luke and Leia’s faith in one another will help them each seek out the path they must ultimately walk.*[^Reveal-1]
+*Their quest begins at the Imperial palace, once the Jedi Temple, where they gain a new understanding of the former Jedi Order and Galactic Republic. The mission will be more transformative than either could imagine, as they discover the legacy left behind by their birth parents on a planet where some are still willing to hope. And though certainty is scarce, Luke and Leia’s faith in one another will help them each seek out the path they must ultimately walk.*[^Reveal-3]
 
 ## Media
 
 ### Editions
 
-- ISBN 9780593215449; [[April 6]], [[2027]]; [[Random House Audio]]; Digital audiobook[^Penguin-2]
+- ISBN 9780593215449; [[April 6]], [[2027]]; [[Random House Audio]]; Digital audiobook[^Penguin-1]
 
 ## Appearances
 
@@ -57,46 +58,46 @@ tags:
 
 Characters
 
-| - [[Padmé Amidala Naberrie]][^Reveal-1] - [[Leia Skywalker Organa Solo\|Leia Organa]] - [[Luke Skywalker]][^Reveal-1] - [[Anakin Skywalker\|Darth Vader]][^Reveal-1] |
+| - [[Padmé Amidala Naberrie]][^Reveal-3] - [[Leia Skywalker Organa Solo\|Leia Organa]] - [[Luke Skywalker]][^Reveal-3] - [[Anakin Skywalker\|Darth Vader]][^Reveal-3] |
 | --- |
 
 Events
 
-| - [[Imperial Era]][^Reveal-1]   - [[Galactic Civil War]][^Reveal-1] |
+| - [[Imperial Era]][^Reveal-3]   - [[Galactic Civil War]][^Reveal-3] |
 | --- |
 
 Locations
 
-| - [[Ajan Kloss]][^Reveal-1] - [[Coruscant]][^Reveal-1]   - [[Imperial City]][^Reveal-1]     - [[Federal District]][^Reveal-1]       - [[Imperial Palace]][^Reveal-1] |
+| - [[Ajan Kloss]][^Reveal-3] - [[Coruscant]][^Reveal-3]   - [[Imperial City]][^Reveal-3]     - [[Federal District]][^Reveal-3]       - [[Imperial Palace]][^Reveal-3] |
 | --- |
 
 Organizations and titles
 
-| - [[Elder Houses]][^Reveal-1]   - [[House of Organa]][^Reveal-1]     - [[Princess]][^Reveal-1] - [[Galactic Republic]][^Reveal-1] - [[Jedi Order]][^Reveal-1]   - [[Jedi]][^Reveal-1]   - [[Jedi Knight]][^Reveal-1]   - [[Padawan]][^Reveal-1] - [[New Republic]][^Reveal-1] - [[Pilot]][^Reveal-1] - [[Skywalker family]][^Reveal-1] - [[Solo family]][^Reveal-1] |
+| - [[Elder Houses]][^Reveal-3]   - [[House of Organa]][^Reveal-3]     - [[Princess]][^Reveal-3] - [[Galactic Republic]][^Reveal-3] - [[Jedi Order]][^Reveal-3]   - [[Jedi]][^Reveal-3]   - [[Jedi Knight]][^Reveal-3]   - [[Padawan]][^Reveal-3] - [[New Republic]][^Reveal-3] - [[Pilot]][^Reveal-3] - [[Skywalker family]][^Reveal-3] - [[Solo family]][^Reveal-3] |
 | --- |
 
 Sentient species
 
-| - [[Human]][^Reveal-1]   - [[Alderaanian]][^Reveal-1] |
+| - [[Human]][^Reveal-3]   - [[Alderaanian]][^Reveal-3] |
 | --- |
 
 Weapons and technology
 
-| - [[Compass]][^Reveal-1]   - [[Jedi star compass]][^Reveal-1] - [[Lightsaber]][^Reveal-1]   - [[Leia's lightsaber (2)\|Leia's lightsaber]][^Reveal-1]   - [[Luke Skywalker's green lightsaber]][^Reveal-1] |
+| - [[Compass]][^Reveal-3]   - [[Jedi star compass]][^Reveal-3] - [[Lightsaber]][^Reveal-3]   - [[Leia's lightsaber (2)\|Leia's lightsaber]][^Reveal-3]   - [[Luke Skywalker's green lightsaber]][^Reveal-3] |
 | --- |
 
 Miscellanea
 
-| - [[Capital]][^Reveal-1] - [[City]][^Reveal-1]   - [[Ecumenopolis]][^Reveal-1] - [[Clothing]][^Reveal-1]   - [[Robe]][^Reveal-1]     - [[Jedi apparel]][^Reveal-1] - [[The Force]][^Reveal-1]   - [[Force artifact]][^Reveal-1]     - [[Jedi artifact]][^Reveal-1]   - [[Force-sensitive]][^Reveal-1] - [[Jedi temple]][^Reveal-1] - [[Jedi training (2)\|Jedi training]][^Reveal-1] - [[Mineral]][^Reveal-1]   - [[Crystal]][^Reveal-1]     - [[Kyber crystal]][^Reveal-1] - [[Parent]][^Reveal-1] - [[Planet]][^Reveal-1] - [[Twin]][^Reveal-1] |
+| - [[Capital]][^Reveal-3] - [[City]][^Reveal-3]   - [[Ecumenopolis]][^Reveal-3] - [[Clothing]][^Reveal-3]   - [[Robe]][^Reveal-3]     - [[Jedi apparel]][^Reveal-3] - [[The Force]][^Reveal-3]   - [[Force artifact]][^Reveal-3]     - [[Jedi artifact]][^Reveal-3]   - [[Force-sensitive]][^Reveal-3] - [[Jedi temple]][^Reveal-3] - [[Jedi training (2)\|Jedi training]][^Reveal-3] - [[Mineral]][^Reveal-3]   - [[Crystal]][^Reveal-3]     - [[Kyber crystal]][^Reveal-3] - [[Parent]][^Reveal-3] - [[Planet]][^Reveal-3] - [[Twin]][^Reveal-3] |
 | --- |
 
 \
 
 ## Notes and references
 
-[^Reveal-1]: [SDCC 2026: Luke Skywalker Trains Leia Organa in *Star Wars: Twin Crossroads* - Exclusive Interview](https://www.starwars.com/news/star-wars-twin-crossroads) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260724183541/https://www.starwars.com/news/star-wars-twin-crossroads))
-[^Penguin-2]: [Star Wars: Twin Crossroads](https://www.penguinrandomhouse.com/books/568093/star-wars-twin-crossroads-by-random-house-worlds) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20260718203022/https://www.penguinrandomhouse.com/books/568093/star-wars-twin-crossroads-by-random-house-worlds))
-[^Date-3]: [SDCC 2026: Luke Skywalker Trains Leia Organa in *Star Wars: Twin Crossroads* - Exclusive Interview](https://www.starwars.com/news/star-wars-twin-crossroads) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260724183541/https://www.starwars.com/news/star-wars-twin-crossroads)) establishes the events of *Twin Crossroads* takes place between the *[[The Princess and the Scoundrel]]* and the end of [[Leia Skywalker Organa Solo|Leia Organa's]] [[Jedi training (2)|Jedi training]], which corresponds to [[4 ABY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
+[^Penguin-1]: [Star Wars: Twin Crossroads](https://www.penguinrandomhouse.com/books/568093/star-wars-twin-crossroads-by-random-house-worlds) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20260718203022/https://www.penguinrandomhouse.com/books/568093/star-wars-twin-crossroads-by-random-house-worlds))
+[^Date-2]: [SDCC 2026: Luke Skywalker Trains Leia Organa in *Star Wars: Twin Crossroads* - Exclusive Interview](https://www.starwars.com/news/star-wars-twin-crossroads) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260724183541/https://www.starwars.com/news/star-wars-twin-crossroads)) establishes the events of *Twin Crossroads* takes place between the *[[The Princess and the Scoundrel]]* and the end of [[Leia Skywalker Organa Solo|Leia Organa's]] [[Jedi training (2)|Jedi training]], which corresponds to [[4 ABY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
+[^Reveal-3]: [SDCC 2026: Luke Skywalker Trains Leia Organa in *Star Wars: Twin Crossroads* - Exclusive Interview](https://www.starwars.com/news/star-wars-twin-crossroads) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260724183541/https://www.starwars.com/news/star-wars-twin-crossroads))
 
 ## External links
 

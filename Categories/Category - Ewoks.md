@@ -1,11 +1,32 @@
 ---
 title: "Category:Ewoks"
+aliases:
+  - "Category:Ewoks"
+source: "https://starwars.fandom.com/wiki/Category:Ewoks"
+revision: 12950655
+archived: 2026-12-21
+categories:
+  - "[[Category - Endorians]]"
+  - "[[Category - Ewok culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Ewok]] species.
 
-# Ewoks
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Ewoks)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Ewoks)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Ewok)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%94%E1%83%95%E1%83%9D%E1%83%99%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Ewoks)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%A4%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Ewoki)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Ewoks)
+- [suomi](https://www.jedipedia.fi/wiki/Luokka:Ewokit)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%95%D0%B2%D0%BE%D0%BA%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,0 +1,22 @@
+---
+title: "Category:Creatures of the Taldot sector"
+aliases:
+  - "Category:Creatures of the Taldot sector"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_the_Taldot_sector"
+revision: 7003865
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by sector]]"
+  - "[[Category - Creatures of the Mid Rim]]"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+Creatures native to worlds in the [[Taldot sector - Legends|Taldot sector]].
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (2)
+
+- [[Category - Creatures of Rathalay|Category:Creatures of Rathalay]]
+- [[Category - Creatures of Togoria|Category:Creatures of Togoria]]

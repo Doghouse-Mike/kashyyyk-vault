@@ -1,11 +1,17 @@
 ---
 title: "Category:Ballads"
+aliases:
+  - "Category:Ballads"
+source: "https://starwars.fandom.com/wiki/Category:Ballads"
+revision: 11013873
+archived: 2026-12-21
+categories:
+  - "[[Category - Songs]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ballads
+Ballads.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

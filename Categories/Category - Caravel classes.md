@@ -1,11 +1,15 @@
 ---
 title: "Category:Caravel classes"
+aliases:
+  - "Category:Caravel classes"
+source: "https://starwars.fandom.com/wiki/Category:Caravel_classes"
+revision: 14091389
+archived: 2026-12-21
+categories:
+  - "[[Category - Yacht classes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Caravel classes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

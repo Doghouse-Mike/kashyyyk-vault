@@ -3,8 +3,8 @@ title: "Unidentified rogue Jedi"
 aliases:
   - "Rogue Jedi (Hundred-Year Darkness)"
 source: "https://starwars.fandom.com/wiki/Unidentified_rogue_Jedi"
-revision: 15869159
-archived: 2026-12-03
+revision: 15906288
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dark Jedi]]"
@@ -13,7 +13,7 @@ categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Individuals with he - him pronouns]]"
-  - "[[Category - Jedi of the Jedi Order]]"
+  - "[[Category - Jedi during the Old Republic-era]]"
   - "[[Category - Sith individuals]]"
 counterpart: "[[Ajunta Pall]]"
 continuity: "Canon"
@@ -38,7 +38,7 @@ tags:
 > ―A Jedi
 >
 
-During the [[Old Republic-era]],[^Eras-4] a [[Force-sensitive]] **individual** was a member of the [[Jedi Order]]. At some point, he began studying the forbidden teachings of the [[Dark side of the Force|dark side of the Force]] and believed that the true potential of a [[Jedi]] involved tapping into the dark side, as opposed to embracing the contemplation and passivity of the [[Light side of the Force|light side]]. The [[Jedi High Council]], upset by the beliefs of this Jedi, [[Exile (punishment)|exiled]] him from the Jedi Order. The fallen Jedi gained a number of followers, and his actions led to formation of the [[Sith]],[^Sith-1] an order born during the [[Hundred-Year Darkness]]. The Sith became the ancient and mortal enemies of the Jedi.[^Showdown-on-the-Smuggler-s-Moon-Part-II-3] In [[Time|time]], the name of the Sith Order's founder was lost to [[Timeline of galactic history|history]].[^Odyssey-of-Star-Wars-5]
+During the [[Age of the Old Republic|Old Republic-era]],[^Eras-4] a [[Force-sensitive]] **individual** was a member of the [[Jedi Order]]. At some point, he began studying the forbidden teachings of the [[Dark side of the Force|dark side of the Force]] and believed that the true potential of a [[Jedi]] involved tapping into the dark side, as opposed to embracing the contemplation and passivity of the [[Light side of the Force|light side]]. The [[Jedi High Council]], upset by the beliefs of this Jedi, [[Exile (punishment)|exiled]] him from the Jedi Order. The fallen Jedi gained a number of followers, and his actions led to formation of the [[Sith]],[^Sith-1] an order born during the [[Hundred-Year Darkness]]. The Sith became the ancient and mortal enemies of the Jedi.[^Showdown-on-the-Smuggler-s-Moon-Part-II-3] In [[Time|time]], the name of the Sith Order's founder was lost to [[Timeline of galactic history|history]].[^Odyssey-of-Star-Wars-5]
 
 ## Behind the scenes
 
@@ -66,8 +66,7 @@ In [[Star Wars Legends|*Star Wars* Legends]], the rogue [[Jedi - Legends|Jedi]] 
 
 ## Sources
 
-
-   [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct) (First mentioned)
+- [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct) (First mentioned)
 - *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*
 - *[[The Star Wars Book]]* (Indirect mention only)
 - "[[Database]]" — [[Star Wars - Das offizielle Magazin 101|*Star Wars - Das offizielle Magazin* 101]]
@@ -75,7 +74,7 @@ In [[Star Wars Legends|*Star Wars* Legends]], the rogue [[Jedi - Legends|Jedi]] 
 
 ## Notes and references
 
-[^Sith-1]:  [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
+[^Sith-1]: [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
 [^Star-Wars-Book-2]: *[[The Star Wars Book]]*
 [^Showdown-on-the-Smuggler-s-Moon-Part-II-3]: [[Star Wars (2015) 9|*Star Wars* (2015) 9]]
 [^Eras-4]: [Star Wars Eras](https://www.starwars.com/eras) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230825173546/https://www.starwars.com/eras))

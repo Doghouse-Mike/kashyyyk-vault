@@ -1,11 +1,18 @@
 ---
 title: "Category:Star Wars: The Old Republic production staff"
+aliases:
+  - "Category:Star Wars: The Old Republic production staff"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_The_Old_Republic_production_staff"
+revision: 14040418
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+  - "[[Category - Star Wars - The Old Republic]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: The Old Republic production staff
+This category includes people associated with the production of *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

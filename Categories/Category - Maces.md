@@ -1,11 +1,19 @@
 ---
 title: "Category:Maces"
+aliases:
+  - "Category:Maces"
+source: "https://starwars.fandom.com/wiki/Category:Maces"
+revision: 15629356
+archived: 2026-12-22
+categories:
+  - "[[Category - Blunt weaponry]]"
+  - "[[Category - Melee weaponry]]"
+  - "[[Category - Weapons by weapon type]]"
+kind: "Weapons"
+weapon_class: "Melee"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Maces
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Ansionians"
+aliases:
+  - "Category:Ansionians"
+source: "https://starwars.fandom.com/wiki/Category:Ansionians"
+revision: 12000802
+archived: 2026-12-21
+categories:
+  - "[[Category - Ansion residents]]"
+  - "[[Category - Ansionian culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ansionians
+This category is for members of the [[Ansionian]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

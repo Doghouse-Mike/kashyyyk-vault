@@ -1,11 +1,11 @@
 ---
 title: "FO-4 warden droid"
 source: "https://starwars.fandom.com/wiki/FO-4_warden_droid"
-revision: 15708917
-archived: 2026-12-02
+revision: 15892910
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Droid models]]"
+  - "[[Category - Droid models of the Galactic Republic]]"
   - "[[Category - Ulban Arms products]]"
 class:
   - "Warden droid"

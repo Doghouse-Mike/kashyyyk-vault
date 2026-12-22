@@ -1,11 +1,19 @@
 ---
 title: "Category:Endocray sector locations"
+aliases:
+  - "Category:Endocray sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Endocray_sector_locations"
+revision: 15130197
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Endocray sector locations
+Locations in the [[Endocray sector - Legends|Endocray sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

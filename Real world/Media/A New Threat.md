@@ -1,8 +1,8 @@
 ---
 title: "A New Threat"
 source: "https://starwars.fandom.com/wiki/A_New_Threat"
-revision: 15881227
-archived: 2026-12-02
+revision: 15898575
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Japanese-language media]]"
@@ -47,17 +47,17 @@ tags:
 
 The episode opens with [[Juro's ship (Anda)|Juro's ship]] being pursued by a [[Gennoh's Nebula Crusher|*Nebula Crusher*]]. [[Lah Kara]] operates the top turret cannon. [[Homen]] believes that their enemies have installed a tracker on their starship during their first run-in. A [[Homing beacon|homing beacon]] lies at the bottom of Juro's starship.
 
-Aboard the bridge of the pursuing vessel, [[Gennoh Ikagi]] informs Lord [[Nawaam]] via [[Holoprojector|holoprojector]] that he is pursuing Margrave Juro's starship. He vows to destroy the enemy and return with their lightsabers. The masked Nawaam warns that their enemies see themselves as masterless Jedi and that Gennoh should not let his guard down. The masked and hooded Gennoh says that he will never back down from any Jedi. Nawaam tells his acolyte to show them the power of the Sith.
+Aboard the bridge of the pursuing vessel, [[Gennoh Ikagi|Gennoh Ikagi the last Sith]] informs Lord [[Nawaam]] via [[Holoprojector|holoprojector]] that he is pursuing Margrave Juro's starship. He vows to destroy the enemy and return with their lightsabers. The masked Nawaam warns that their enemies see themselves as masterless Jedi and that Gennoh should not let his guard down. The masked and hooded Gennoh says that he will never back down from any Jedi. Nawaam tells his acolyte to show them the power of the Sith.
 
 Gennoh's warship uses its [[Laser cannon|laser cannons]] to blast through the asteroid field, causing a piece of debris to strike Juro's starship, disabling the [[Navigation computer|navigation computer]]. Homen tells the Margrave that they won't be able to escape into hyperspace without repairing the navigation computer. Juro asks Kara if she can fix the navigation computer. She replies that they have little time and tells Gramps to get ready to jump into hyperspace at her command. [[Gramps]] calculates a secret [[Hyperspace route|hyperspace route]] and takes Juro's starship into [[Hyperspace|hyperspace]], leaving Gennoh's ship in their wake.
 
-Gennoh takes his starship into hyperspace after them. After exiting, the two starships stumble into the path of a blackhole. Homen and Juro are horrified that they are being drawn into a blackhole but Gramps reassures them that their starship is nimble enough to navigate through the blackhole. As Gennoh and his crew react with dismay, Margrave Juro compliments Gramps for his quick-thinking. Homen says that they need to get out of here. Gramps flies the starship through the blackhole. Kara and the others praise Gramps.
+Commander Gennoh takes his starship into hyperspace after them. After exiting, the two starships stumble into the path of a blackhole. Homen and Juro are horrified that they are being drawn into a blackhole but Gramps reassures them that their starship is nimble enough to navigate through the blackhole. As Gennoh and his crew react with dismay, Margrave Juro compliments Gramps for his quick-thinking. Homen says that they need to get out of here. Gramps flies the starship through the blackhole. Kara and the others praise Gramps.
 
-When Gramps asks where they should head next, Margrave Juro says that their best course of action is to travel to Makoma Ko. Gramps plots a course for Makoma Ko while Gennoh's starship is drawn into the blackhole. When one of his droid pilots says they have insufficient trust, Gennoh reassures them that he has the situation under control. Using [[The Force|the Force]], he pulls the warship out of the blackhole.
+When Gramps asks where they should head next, Margrave Juro says that their best course of action is to travel to Makoma Ko. Gramps plots a course for the Planet Makoma Ko while Gennoh's starship is drawn into the blackhole. When one of his droid pilots says they have insufficient trust, Gennoh reassures them that he has the situation under control. Using [[The Force|the dark side of the Force]], he pulls the warship out of the blackhole.
 
-### The court of Dunbai
+### The court of Lord Dunbai
 
-Meanwhile, Juro’s starship descends into a lush terrestrial world. As they approach a large port city, Juro explains that the city state of [[Makoma Ko]] is ruled by a former Jedi named [[Dunbai]], who has become a wealthy merchant. Kara hopes that he can help them. Juro’s starship lands at a docking bay in the city’s spaceport. The spaceport is full of beings of various species and droids.
+Meanwhile, Juro’s starship descends into a lush terrestrial world. As they approach a large port city, Juro explains that the city state of [[Makoma Ko]] is ruled by a former Jedi named Lord [[Dunbai]], who has become a wealthy merchant. Kara hopes that he can help them. Juro’s starship lands at a docking bay in the city’s spaceport. The spaceport is full of beings of various species and droids.
 
 The group visit Dunbai’s spacious palace. Inside the throne room, Dunbai apologizes that he is unable to provide any assistance to Margrave Juro. When Juro asks if he is willing to let the galaxy fall into chaos, Dunbai replies that his duty is to his homeworld of Makoma Ko. Undaunted, Juro presents a lightsaber forged by the [[Sabersmith|sabersmith]] [[Lah Zhima]] and asks Dunbai if would take up the weapon and fight once more as a Jedi.
 
@@ -69,11 +69,11 @@ Homen and Kara chat among themselves. When the former likens Dunbai to a greedy 
 
 Dunbai apologizes that he has to focus on protecting this planet and its people. Kara counters that he is not safe sitting out of the conflict. She explains that she once sat out of the conflict until her father was kidnapped by dark siders. Kara apologizes for her assertiveness. Juro reassures her that she has expressed his sentiments and reminds her that she can just call him Juro.
 
-### Gennoh's invasion
+### Commander Gennoh's invasion
 
-Their meeting is interrupted by the arrival of Gennoh’s warship, which bombs part of Makoma To's port. From the bridge of his warship, Gennoh taunts them. Kara is shocked that Gennoh caught up with them since they destroyed the tracker after arriving in the spaceport. Margave Juro expresses a grudging admiration for Gennoh being able to escape the blackhole. Kara and Homen tell Juro to stop praising their enemy.
+Their meeting is interrupted by the arrival of Gennoh’s warship, which bombs part of Makoma To's port. From the bridge of his warship, Gennoh taunts them. Kara is shocked that Gennoh caught up with them since they destroyed the tracker after arriving in the spaceport. Margrave Juro expresses a grudging admiration for Gennoh being able to escape the blackhole. Kara and Homen tell Juro to stop praising their enemy.
 
-One of Dunbai's guards informs Dunbai of an incoming transmission from [[Nawaam's army]]. Via holoprojector, Commander Gennoh tells Dunbai that he is seeking four fugitive Jedi: Margrave Juro, Homen, Lah Kara and Ethan. When Dunbai denies harboring any Jedi fugitives, Gennoh scorns him as shameful. Dunbai replies that even if he had them, he will not hand them over to Nawaam. He reminds Gennoh that Makoma Ko is a free city-state that is independent of Nawaam or any other warlords.
+One of Dunbai's guards informs Dunbai of an incoming transmission from [[Nawaam's army]]. Via holoprojector, Commander Gennoh tells Dunbai that he is seeking four fugitive Jedi: Margrave Juro, Homen, Lah Kara and Ethan. When Dunbai denies harbouring any Jedi fugitives, Gennoh scorns him as shameful. Dunbai replies that even if he had them, he will not hand them over to Nawaam. He reminds Gennoh that Makoma Ko is a free city-state that is independent of Nawaam or any other warlords.
 
 Gennoh chides Dunbai for his defiance. Dunbai warns him against violating Makoma Ko's autonomy. The Jedi watch from a hidden corner. Juro explains that Dunbai may be stubborn but he is a man of principle. Gennoh orders his droids to deploy ground forces to hunt and kill the fugitives. He also orders his army to seize their lightsabers. Gennoh's warship deploys numerous landing ships, which deploy legions of armed [[Battle droid|battle droids]]. They overwhelm Dunbai’s soldiers and destroy several troop carriers. From a high tower, Kara and Homen watch in horror as Gennoh's droid army attack the local civilians and defenders.
 
@@ -89,7 +89,7 @@ Meanwhile, one of Gennoh's battle droids informs the general that enemy forces h
 
 ### Duel with Gennoh
 
-Elsewhere, four legged battle droids battle Juro while Kara and Gramps head to the droid control center via an exposed shaft. Inside the droid control centre, Kara encounters Gennoh Ikagi, who introduces himself as the commander of Nawaam's army. He challenges her to a duel to the death with a red lightsaber. When Kara asks how it is possible that he has a lightsaber since she believes that only her father can craft them, Gennoh recognizes her as Zhima’s daughter. He also says that Zhima is one of the General’s closest collaborators and claims that he has been cordially received.
+Elsewhere, four legged battle droids battle Juro while Kara and Gramps head to the droid control center via an exposed shaft. Inside the droid control centre, Kara encounters Commander Gennoh, who introduces himself as the commander of Nawaam's army. He challenges her to a duel to the death with a red lightsaber. When Kara asks how it is possible that he has a lightsaber since she believes that only her father can craft them, Gennoh recognizes her as Zhima’s daughter. He also says that Zhima is one of the General’s closest collaborators and claims that he has been cordially received.
 
 Gennoh charges at Kara but she dodges his lightsaber attacks. She draws her own green lightsaber in response. Gennoh paces around her before launching a second lightsaber attack. Kara dodges him and jumps on top of a circular machine, which he slices through with his lightsaber. Gennoh chases her around several circular machines, some of which he damages with his lightsaber. The dark sider closes in on her. Before he can finish her off, Kara reveals that their duel was a distraction for her friend Gramps to disable his droid army.
 

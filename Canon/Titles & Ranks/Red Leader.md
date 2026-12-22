@@ -1,8 +1,8 @@
 ---
 title: "Red Leader"
 source: "https://starwars.fandom.com/wiki/Red_Leader"
-revision: 15725711
-archived: 2026-12-02
+revision: 15889132
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Red Flight personnel]]"
@@ -111,7 +111,14 @@ Sometime after, Commander [[Luke Skywalker]] assumed the callsign Red Leader dur
 > ―Wedge Antilles, Endor
 >
 
-In [[4 ABY]],[^Galactic-Atlas-20] Commander Wedge Antilles again served as Red Leader during the climactic [[Battle of Endor]].[^Episode-VI-19]
+![As Red Leader, Wedge Antilles flew into the Death Star superstructure during the Battle of Endor.|350](https://static.wikia.nocookie.net/starwars/images/d/d8/RedLeader-JtL.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> As Red Leader, Wedge Antilles flew into the Death Star superstructure during the Battle of Endor.
+
+As Red Leader, Wedge Antilles flew into the Death Star superstructure during the Battle of Endor.
+
+In [[4 ABY]],[^Galactic-Atlas-20] Commander Wedge Antilles again served as Red Leader during the climactic [[Battle of Endor]].[^Episode-VI-19] Recognized as one of the top X-wing units in the Alliance Starfighter Corps by that point, Red Squadron flew into battle under Antilles' leadership in the [[Endor system]][^Starfighters-21] and clashed with an overwhelming number of Imperial [[TIE series]] craft. Despite the odds, the Alliance pressed forward, with Antilles joining the flight into the [[DS-2 Death Star II Mobile Battle Station]] so as to help destroy it.[^Episode-VI-19] Red Leader flew through the heart of the battle station and provided devastating damage[^Starfighters-21] to the Empire's superweapon by destroying its power regulator. Combined with shots from the *[[Millennium Falcon]]*, the attack run crippled the second Death Star and resulted in its explosion.[^Episode-VI-19]
 
 ## Appearances
 
@@ -150,6 +157,7 @@ In [[4 ABY]],[^Galactic-Atlas-20] Commander Wedge Antilles again served as Red L
 [^Star-Wars-8-18]: [[Star Wars (2020) 8|*Star Wars* (2020) 8]]
 [^Episode-VI-19]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^Galactic-Atlas-20]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
+[^Starfighters-21]: [[Star Wars Encyclopedia of Starfighters and Other Vehicles (second edition)|*Star Wars Encyclopedia of Starfighters and Other Vehicles*, second edition]]
 
 \
 

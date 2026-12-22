@@ -1,8 +1,8 @@
 ---
 title: "The Search for C-3PO"
 source: "https://starwars.fandom.com/wiki/The_Search_for_C-3PO"
-revision: 15020121
-archived: 2026-12-03
+revision: 15895561
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Comics that need plot summary]]"
@@ -29,6 +29,7 @@ tags:
 ### Collected in
 
 - [[LEGO Star Wars 102|*LEGO Star Wars* 102]]
+- *[[LEGO Star Wars Comic 33 - Eiskalte Action!|LEGO Star Wars Comic 33: Eiskalte Action!]]*
 
 ## Appearances
 

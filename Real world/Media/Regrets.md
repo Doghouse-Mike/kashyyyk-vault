@@ -1,8 +1,8 @@
 ---
 title: "Regrets"
 source: "https://starwars.fandom.com/wiki/Regrets"
-revision: 15363642
-archived: 2026-12-02
+revision: 15887632
+archived: 2026-12-21
 categories:
   - "[[Category - 2015 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -58,7 +58,7 @@ Locations
 
 Organizations and titles
 
-| - [[Galactic Republic - Legends\|Galactic Republic]]   - [[Supreme Commander (Republic)\|Supreme Commander]] - [[Grand Master - Legends\|Grand Master]] (Mentioned only) - [[House of Organa - Legends\|House Organa]] (Mentioned only) - [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]] - [[Waiter - Legends\|Waiter]] |
+| - [[Galactic Republic - Legends\|Galactic Republic]]   - [[Supreme Commander (Galactic Republic)\|Supreme Commander]] - [[Grand Master - Legends\|Grand Master]] (Mentioned only) - [[House of Organa - Legends\|House Organa]] (Mentioned only) - [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]] - [[Waiter - Legends\|Waiter]] |
 | --- |
 
 Sentient species

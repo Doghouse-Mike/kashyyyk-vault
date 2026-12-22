@@ -1,18 +1,27 @@
 ---
 title: "Category:Starship-mounted ion cannons"
+aliases:
+  - "Category:Starship-mounted ion cannons"
+source: "https://starwars.fandom.com/wiki/Category:Starship-mounted_ion_cannons"
+revision: 12337416
+archived: 2026-12-22
+categories:
+  - "[[Category - Ion cannons]]"
+  - "[[Category - Starship weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Starship-mounted ion cannons
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Y%C4%B1ld%C4%B1z_gemisine_monteli_iyon_toplar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (30)
+## Pages in this category (31)
 
 - [[A-4 ion cannon]]
 - [[Battleship ion cannon]]
+- [[Category - Repeating ion cannons|Category:Repeating ion cannons]]
 - [[Dar-2 ion cannon]]
 - [[F-2 Light Ion Cannon]]
 - [[F-4 Medium Ion Cannon]]

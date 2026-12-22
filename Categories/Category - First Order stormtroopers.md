@@ -1,15 +1,27 @@
 ---
 title: "Category:First Order stormtroopers"
+aliases:
+  - "Category:First Order stormtroopers"
+source: "https://starwars.fandom.com/wiki/Category:First_Order_stormtroopers"
+revision: 15641259
+archived: 2026-12-21
+categories:
+  - "[[Category - First Order army units]]"
+  - "[[Category - First Order individuals]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Stormtroopers]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# First Order stormtroopers
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Soldados_de_asalto_de_la_Primera_Orden)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%98%E1%83%A0%E1%83%95%E1%83%94%E1%83%9A%E1%83%98_%E1%83%9D%E1%83%A0%E1%83%93%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%98%E1%83%94%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (96)
+## Pages in this category (102)
 
 - [[1138 (First Order)]]
 - [[398]]
@@ -18,6 +30,12 @@ tags:
 - [[AM-501]]
 - [[BJ-7567]]
 - [[BT-9093]]
+- [[Category - Company 77 personnel|Category:Company 77 personnel]]
+- [[Category - CS-Squad members|Category:CS-Squad members]]
+- [[Category - First Order Raiders|Category:First Order Raiders]]
+- [[Category - First Order snowtroopers|Category:First Order snowtroopers]]
+- [[Category - FN Trooper Corps members|Category:FN Trooper Corps members]]
+- [[Category - Stormtrooper officers of the First Order|Category:Stormtrooper officers of the First Order]]
 - [[CD-5502]]
 - [[CE-6675]]
 - [[CF-3363]]

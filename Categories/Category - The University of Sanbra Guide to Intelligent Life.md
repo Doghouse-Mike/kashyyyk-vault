@@ -1,11 +1,15 @@
 ---
 title: "Category:The University of Sanbra Guide to Intelligent Life"
+aliases:
+  - "Category:The University of Sanbra Guide to Intelligent Life"
+source: "https://starwars.fandom.com/wiki/Category:The_University_of_Sanbra_Guide_to_Intelligent_Life"
+revision: 5124291
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Gamer articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The University of Sanbra Guide to Intelligent Life
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

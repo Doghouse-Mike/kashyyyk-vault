@@ -1,11 +1,16 @@
 ---
 title: "Category:Cartel Secureworks products"
+aliases:
+  - "Category:Cartel Secureworks products"
+source: "https://starwars.fandom.com/wiki/Category:Cartel_Secureworks_products"
+revision: 10237058
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cartel Secureworks products
+This category is for products from [[Cartel Secureworks]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Noonian sector sentient species"
+aliases:
+  - "Category:Noonian sector sentient species"
+source: "https://starwars.fandom.com/wiki/Category:Noonian_sector_sentient_species"
+revision: 15590612
+archived: 2026-12-22
+categories:
+  - "[[Category - Outer Rim Territories sentient species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Noonian sector sentient species
+This category is for [[Sentience|sentient]] [[Species|species]] from the [[Noonian sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

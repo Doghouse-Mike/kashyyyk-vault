@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Praesitlyn theater"
+aliases:
+  - "Category:Battles of the Praesitlyn theater"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Praesitlyn_theater"
+revision: 8506561
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Outer Rim Sieges]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Praesitlyn theater
+This category is for battles of the [[Praesitlyn theater]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

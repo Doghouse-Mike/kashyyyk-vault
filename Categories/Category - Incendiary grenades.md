@@ -1,11 +1,19 @@
 ---
 title: "Category:Incendiary grenades"
+aliases:
+  - "Category:Incendiary grenades"
+source: "https://starwars.fandom.com/wiki/Category:Incendiary_grenades"
+revision: 4722948
+archived: 2026-12-22
+categories:
+  - "[[Category - Grenades]]"
+  - "[[Category - Incendiary weaponry]]"
+kind: "Weapons"
+weapon_class: "Explosives"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Incendiary grenades
+[[Fire grenade|Fire grenades]] and the like.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

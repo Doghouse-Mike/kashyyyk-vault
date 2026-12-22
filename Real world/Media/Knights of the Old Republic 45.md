@@ -4,8 +4,8 @@ aliases:
   - "Knights of the Old Republic 45: Destroyer, Part 1"
   - "Star Wars: Knights of the Old Republic 45: Destroyer, Part 1"
 source: "https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_45"
-revision: 15613719
-archived: 2026-12-02
+revision: 15893643
+archived: 2026-12-21
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -135,7 +135,7 @@ Miscellanea
 
 - [Star Wars: Knights of the Old Republic #45 - Destroyer part 1](https://www.darkhorse.com/Comics/15-957/Star-Wars-Knights-of-the-Old-Republic-45---Destroyer-part-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102162805/https://www.darkhorse.com/Comics/15-957/Star-Wars-Knights-of-the-Old-Republic-45---Destroyer-part-1))
 - [Star Wars: Knights of the Old Republic (2006) #45](https://www.marvel.com/comics/issue/54364/star_wars_knights_of_the_old_republic_2006_45) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220625043438/https://www.marvel.com/comics/issue/54364/star_wars_knights_of_the_old_republic_2006_45))
-- [*Star Wars: Knights of the Old Republic #45*](https://www.farawaypress.com/comics/swknights/swkotor45.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160314171851/https://www.farawaypress.com/comics/swknights/swkotor45.html))
+- [*Star Wars: Knights of the Old Republic #45*](https://www.farawaypress.com/comics/swknights/swkotor45.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160314171851/https://www.farawaypress.com/comics/swknights/swkotor45.html))
 
 In other languages
 

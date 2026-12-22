@@ -1,11 +1,17 @@
 ---
 title: "Category:Starfighter engine components"
+aliases:
+  - "Category:Starfighter engine components"
+source: "https://starwars.fandom.com/wiki/Category:Starfighter_engine_components"
+revision: 11817108
+archived: 2026-12-22
+categories:
+  - "[[Category - Starfighter engines]]"
+  - "[[Category - Starship engine components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Starfighter engine components
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

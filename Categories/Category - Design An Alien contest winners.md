@@ -1,11 +1,19 @@
 ---
 title: "Category:Design An Alien contest winners"
+aliases:
+  - "Category:Design An Alien contest winners"
+source: "https://starwars.fandom.com/wiki/Category:Design_An_Alien_contest_winners"
+revision: 14083153
+archived: 2026-12-21
+categories:
+  - "[[Category - Notable fans]]"
+  - "[[Category - Star Wars artists]]"
+  - "[[Category - Star Wars authors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Design An Alien contest winners
+This category is for the [[Design An Alien]] contest winners and honorable mentions.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Edward Starspeeder"
 aliases:
   - "Krio Vin"
 source: "https://starwars.fandom.com/wiki/Edward_Starspeeder"
-revision: 15823825
-archived: 2026-12-02
+revision: 15906246
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Males]]"
@@ -14,7 +14,7 @@ categories:
   - "[[Category - Sith Lords]]"
   - "[[Category - Starspeeder family]]"
 homeworld:
-  - "[[Naboo]]"
+  - "[[Naboo - Legends]]"
 skin_color:
   - "Pale"
 continuity: "Non-canon"
@@ -30,7 +30,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Naboo]] |
+> | Homeworld | [[Naboo - Legends\|Naboo]] |
 > | **Descriptive information** | |
 > | Species | [[Human - Legends\|Human]][^newclass-1] |
 > | Gender | [[Gender - Legends\|Male]][^newclass-1] |

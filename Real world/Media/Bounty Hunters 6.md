@@ -1,8 +1,8 @@
 ---
 title: "Bounty Hunters 6"
 source: "https://starwars.fandom.com/wiki/Bounty_Hunters_6"
-revision: 15804857
-archived: 2026-12-02
+revision: 15895892
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - Canon media]]"
@@ -123,7 +123,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Space station]]   - [[Spur Orbiting Market]] (First appearance)     - [[Slade's Repairs]] (First appearance) - [[Starship]]   - [[Corvette]]     - [[Sphyrna-class Hammerhead corvette\|*Sphyrna*-class Hammerhead corvette]]   - [[Freighter]]     - [[Light freighter]]       - [[YV-series]]         - [[YV-580 light freighter]]           - *[[Broken Wing]]*   - [[Shuttle]]     - [[Zeta-class Heavy Cargo Shuttle\|*Zeta*-class Heavy Cargo Shuttle]]   - [[Star Destroyer]] (Mentioned only) (In flashback(s))   - [[Starfighter]]     - [[G-1A starfighter]]       - *[[Mist Hunter]]*   - [[Transport]] (In flashback(s)) |
+| - [[Space station]]   - [[Spur Orbiting Market]] (First appearance)     - [[Slade's Repairs]] (First appearance) - [[Starship]]   - [[Corvette]]     - [[Sphyrna-class Hammerhead corvette\|*Sphyrna*-class Hammerhead corvette]]   - [[Freighter]]     - [[Light freighter]]       - [[YV-series]]         - [[YV-580 light freighter]]           - *[[Broken Wing]]*   - [[Shuttle]]     - [[Zeta-class Heavy Cargo Shuttle\|*Zeta*-class Heavy Cargo Shuttle]]   - [[Star Destroyer]] (Mentioned only) (In flashback(s))   - [[Starfighter]]     - [[G-1A heavy starfighter]]       - *[[Mist Hunter]]*   - [[Transport]] (In flashback(s)) |
 | --- |
 
 Weapons and technology

@@ -1,8 +1,8 @@
 ---
 title: "Victor Starspeeder's mother"
 source: "https://starwars.fandom.com/wiki/Victor_Starspeeder's_mother"
-revision: 15376672
-archived: 2026-12-03
+revision: 15906254
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -35,7 +35,7 @@ tags:
 > | Partner(s) | [[Edward Starspeeder]][^Jedi-Academy-A-New-Class-1] |
 > | Children | • [[Victor Starspeeder]][^Jedi-Academy-A-New-Class-1]<br>• [[Christina Starspeeder]][^Jedi-Academy-A-New-Class-1] |
 
-The **mother** of [[Victor Starspeeder|Victor]] and [[Christina Starspeeder]] lived on [[Obroa-skai - Legends|Obroa-skai]]. [[Gender - Legends|She]] was in a relationship with [[Edward Starspeeder]] but then left him because of his relationship with the [[Dark side of the Force|Dark side of the force]]. Then she was in a relationship with a man named [[Russell (Obroa-skai)|Russell]] who helped raise her children.[^Jedi-Academy-A-New-Class-1]
+The **mother** of [[Victor Starspeeder|Victor]] and [[Christina Starspeeder]] lived on [[Obroa-skai - Legends|Obroa-skai]]. [[Gender - Legends|She]] was in a relationship with [[Edward Starspeeder]] but then left him because of his relationship with the [[Dark side of the Force - Legends|Dark side of the force]]. Then she was in a relationship with a man named [[Russell (Obroa-skai)|Russell]] who helped raise her children.[^Jedi-Academy-A-New-Class-1]
 
 ## Appearances
 

@@ -1,8 +1,8 @@
 ---
 title: "Forged in Battle"
 source: "https://starwars.fandom.com/wiki/Forged_in_Battle"
-revision: 15576591
-archived: 2026-12-02
+revision: 15899323
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Canon media]]"
@@ -107,7 +107,7 @@ Events
 
 Canon events
 
-| - [[Clone Wars]]   - [[Battle of Christophsis]] (Indirect mention only) - [[Early rebellion against the Galactic Empire]]   - [[Mission to free Wookiee prisoners]] (Picture only)   - [[Enslavement of Kashyyyk\|Occupation of Kashyyyk]]   - [[Invasion of Mon Cala]] (Indirect mention only)   - [[Siege of Lasan]] - [[Galactic Civil War]]   - [[Assault on Cymoon]] (Indirect mention only)   - [[Battle of Hoth]]   - Battle of Saleucami (First mentioned)   - [[Battle of Yavin]]   - Battles on Christophsis (First mentioned)     - Invasion of Christophsis (First mentioned)   - [[Caamas' destruction\|Caamas conflict]] (First mentioned) (Indirect mention only)   - Enslavement of Metalorn (First mentioned)   - [[Ghorman Massacre]]   - [[Insurgency on Orto Plutonia]] (First mentioned)   - [[Massacre at Montellian Serat]] (First mentioned)   - Occupation of Dressel (First mentioned)   - Occupation of Elom (First mentioned)   - [[Destruction of Alderaan]] |
+| - [[Clone Wars]]   - [[Battle of Christophsis]] (Indirect mention only) - [[Early rebellion against the Galactic Empire]]   - [[Mission to free Wookiee prisoners]] (Picture only)   - [[Enslavement of Kashyyyk\|Occupation of Kashyyyk]]   - [[Invasion of Mon Cala]] (Indirect mention only)   - [[Siege of Lasan]] - [[Galactic Civil War]]   - [[Assault on Cymoon]] (Indirect mention only)   - [[Battle of Hoth]]   - Battle of Saleucami (First mentioned)   - [[Battle of Yavin]]   - Battles on Christophsis (First mentioned)     - Invasion of Christophsis (First mentioned)   - [[Caamas' destruction\|Caamas conflict]] (First mentioned) (Indirect mention only)   - Enslavement of Metalorn (First mentioned)   - [[Ghorman Massacre]]   - [[Insurgency on Orto Plutonia]] (First mentioned)   - [[Massacre at Montellian Serat]] (First mentioned)   - Occupation of Dressel (First mentioned)   - Occupation of Elom (First mentioned)   - [[Destruction of Alderaan]] - [[Rebellion on the Kambey Plains]] (First mentioned) |
 | --- |
 
 Legends events
@@ -119,7 +119,7 @@ Locations
 
 Canon locations
 
-| - [[Core Worlds]]   - [[Alderaan]]   - [[Caamas]]   - [[Coruscant]] - [[Cymoon system]]   - [[Cymoon 1]]     - [[Weapons Factory Alpha]] - [[Devaron]]   - [[Montellian Serat]] - Hei 8 - [[Kashyyyk]] - [[Metalorn]] - [[Outer Rim Territories]]   - [[Abafar]]     - [[Pons Ora]]       - Pons Ora refinery (First mentioned)   - [[Christophsis]]   - [[Gordian Reach]]     - [[Yavin 4]]   - [[Hoth]]     - [[Echo Base]]   - [[Lasan]]   - [[Lothal]] (Picture only)     - [[Capital City]] (Picture only)   - [[Nal Hutta]]   - [[Ord Cestus]]     - [[Ord Cestus Imperial base]] (First mentioned)   - [[Orto Plutonia]]   - [[Phatrong]]   - [[Uvena system]]     - [[Uvena Prime]] |
+| - [[Core Worlds]]   - [[Alderaan]]   - [[Caamas]]   - [[Coruscant]] - [[Cymoon system]]   - [[Cymoon 1]]     - [[Weapons Factory Alpha]] - [[Devaron]]   - [[Montellian Serat]] - [[Hei 8]] - [[Kashyyyk]] - [[Metalorn]] - [[Outer Rim Territories]]   - [[Abafar]]     - [[Pons Ora]]       - Pons Ora refinery (First mentioned)   - [[Christophsis]]   - [[Gordian Reach]]     - [[Yavin 4]]   - [[Hoth]]     - [[Echo Base]]   - [[Lasan]]   - [[Lothal]] (Picture only)     - [[Capital City]] (Picture only)   - [[Nal Hutta]]   - [[Ord Cestus]]     - [[Ord Cestus Imperial base]] (First mentioned)   - [[Orto Plutonia]]   - [[Phatrong]]     - [[Kambey Plains]] (First mentioned)   - [[Uvena system]]     - [[Uvena Prime]] |
 | --- |
 
 Legends locations

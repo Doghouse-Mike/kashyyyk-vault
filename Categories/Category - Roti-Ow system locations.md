@@ -1,11 +1,17 @@
 ---
 title: "Category:Roti-Ow system locations"
+aliases:
+  - "Category:Roti-Ow system locations"
+source: "https://starwars.fandom.com/wiki/Category:Roti-Ow_system_locations"
+revision: 15123294
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Zoraster sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Roti-Ow system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Bespin"
+aliases:
+  - "Category:Battles of Bespin"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Bespin"
+revision: 12361786
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Anoat sector]]"
+  - "[[Category - Culture of Bespin]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Bespin
+Battles, missions, conflicts, etc. on or around [[Bespin - Legends|Bespin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

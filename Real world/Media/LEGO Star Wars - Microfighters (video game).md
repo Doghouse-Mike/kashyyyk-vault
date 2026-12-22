@@ -4,8 +4,8 @@ aliases:
   - "LEGO Star Wars: Microfighters (video game)"
   - "LEGO Star Wars: Microfighters"
 source: "https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Microfighters_(video_game)"
-revision: 15417448
-archived: 2026-12-02
+revision: 15900857
+archived: 2026-12-21
 categories:
   - "[[Category - 2014 releases]]"
   - "[[Category - LEGO mobile games]]"
@@ -44,6 +44,10 @@ tags:
 
 ## Gameplay
 
+![An example of the game's content.|150](https://static.wikia.nocookie.net/starwars/images/8/83/LEGOSWMicrofighters.jpg/revision/latest/scale-to-width-down/800)
+
+An example of the game's content.
+
 Players choose one of six vehicles, depending on the campaign chosen, and control them using their device's touchscreen. The game scrolls from top-to-bottom, and the fire controls are tied to the vehicular movement. Players may collect studs and upgrade the Microfighters before a mission. Each planet has a separate boss battle. It only features singleplayer missions.[^Microfighters-2]
 
 ## Development
@@ -55,10 +59,6 @@ Players choose one of six vehicles, depending on the campaign chosen, and contro
 The game adapts several LEGO Star Wars sets, including the [[Rebel Scout Speeder]].[^Microfighters-2] The V-19 Torrent was also included, although for some unknown reason the lower wing is on the top while it is flying, contrary to how the V-19's flight mode functions.
 
 ## Appearances
-
-![An example of the game's content.|150](https://static.wikia.nocookie.net/starwars/images/8/83/LEGOSWMicrofighters.jpg/revision/latest/scale-to-width-down/800)
-
-An example of the game's content.
 
 **By type**
 
@@ -116,6 +116,10 @@ Miscellanea
 | - [[Asteroid - Legends\|Asteroid]] - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Light side of the Force - Legends\|Light side of the Force]] |
 | --- |
 
+## Sources
+
+- [MICROFIGHTERS – LEGO Star Wars – Mini Movie](https://www.youtube.com/watch?v=KBWcpeAczsQ) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20210920203035/https://www.youtube.com/watch?v=KBWcpeAczsQ))
+
 ## Notes and references
 
 [^iTunes-Store-Listing-1]: [LEGO Star Wars: Microfighters](https://apps.apple.com/nz/app/lego-star-wars-microfighters/id771269254) on the [App Store](https://en.wikipedia.org/wiki/App_Store_(Apple%29) [website](https://www.apple.com/app-store) ([backup link](https://web.archive.org/web/20200902170949/https://apps.apple.com/nz/app/lego-star-wars-microfighters/id771269254))
@@ -123,4 +127,4 @@ Miscellanea
 [^Trailer-3]: [MICROFIGHTERS – LEGO Star Wars – Mini Movie](https://www.youtube.com/watch?v=KBWcpeAczsQ) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20210920203035/https://www.youtube.com/watch?v=KBWcpeAczsQ))
 
 - Related categories:
-- LEGO Star Wars: Microfighters
+- [[Category - LEGO Star Wars - Microfighters|LEGO Star Wars: Microfighters]]

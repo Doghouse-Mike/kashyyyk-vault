@@ -1,11 +1,18 @@
 ---
 title: "Category:Ah Re Won locations"
+aliases:
+  - "Category:Ah Re Won locations"
+source: "https://starwars.fandom.com/wiki/Category:Ah_Re_Won_locations"
+revision: 15206521
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ah Re Won locations
+This category is for locations on [[Ah Re Won]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

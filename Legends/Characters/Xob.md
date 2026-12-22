@@ -1,8 +1,8 @@
 ---
 title: "Xob"
 source: "https://starwars.fandom.com/wiki/Xob"
-revision: 15012914
-archived: 2026-12-03
+revision: 15893964
+archived: 2026-12-21
 categories:
   - "[[Category - Gamorreans]]"
   - "[[Category - Legends articles]]"

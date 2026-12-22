@@ -1,15 +1,15 @@
 ---
 title: "Vince Colletta"
 source: "https://starwars.fandom.com/wiki/Vince_Colletta"
-revision: 15867431
-archived: 2026-12-03
+revision: 15889473
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book inkers]]"
 kind: "People"
 tags:
   - fandom/starwars
 ---
-‡ **Vincent Joseph Colletta** was a veteran artist for [[Marvel Comics]] who worked on dozens of projects as both a penciller and an embellisher, including one issue in the [[Star Wars (1977)|*Marvel Star Wars*]] comic series.
+**Vince Colletta** was a veteran artist for [[Marvel Comics]] who worked on dozens of projects as both a penciller and an embellisher, including one issue in the [[Star Wars (1977)|*Marvel Star Wars*]] comic series.
 
 ## Works
 

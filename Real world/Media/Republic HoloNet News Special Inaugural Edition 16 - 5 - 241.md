@@ -4,8 +4,8 @@ aliases:
   - "Republic HoloNet News Special Inaugural Edition 16:5:241"
   - "Republic HoloNet News Special Inaugural Edition 16:5:24"
 source: "https://starwars.fandom.com/wiki/Republic_HoloNet_News_Special_Inaugural_Edition_16:5:241"
-revision: 15216461
-archived: 2026-12-03
+revision: 15886421
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 articles and stories]]"
   - "[[Category - HoloNet News issues]]"
@@ -69,7 +69,7 @@ Characters
 
 Events
 
-| - [[Clone Wars - Legends\|Clone Wars]] (Mentioned only) - [[Declaration of a New Order]] - [[Great Jedi Purge - Legends\|Great Jedi Purge]] (Indirect mention only)   - [[Operation - Knightfall - Legends\|Operation: Knightfall]] (Indirect mention only)   - [[Showdown on Coruscant]] (Indirect mention only) - [[Invasion of Naboo - Legends\|Invasion of Naboo]] (Mentioned only) |
+| - [[Clone Wars - Legends\|Clone Wars]] (Mentioned only) - [[Declaration of a New Order]] - [[Great Jedi Purge - Legends\|Great Jedi Purge]] (Indirect mention only)   - [[Operation - Knightfall - Legends\|Operation: Knightfall]] (Indirect mention only)   - [[Showdown on Coruscant]] (Indirect mention only) - [[Invasion of Naboo - Legends\|Invasion of Naboo]] (Mentioned only) - [[Sector Governance Decree - Legends\|Sector Governance Decree]] (Indirect mention only) |
 | --- |
 
 Locations

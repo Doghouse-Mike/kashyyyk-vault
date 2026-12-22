@@ -1,11 +1,16 @@
 ---
 title: "Category:Members of the 35th Infantry"
+aliases:
+  - "Category:Members of the 35th Infantry"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_the_35th_Infantry"
+revision: 13953356
+archived: 2026-12-22
+categories:
+  - "[[Category - Grand Army of the Republic personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of the 35th Infantry
+This is category for the members under [[35th Infantry]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

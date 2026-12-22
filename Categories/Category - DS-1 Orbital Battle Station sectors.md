@@ -1,11 +1,17 @@
 ---
 title: "Category:DS-1 Orbital Battle Station sectors"
+aliases:
+  - "Category:DS-1 Orbital Battle Station sectors"
+source: "https://starwars.fandom.com/wiki/Category:DS-1_Orbital_Battle_Station_sectors"
+revision: 15711405
+archived: 2026-12-21
+categories:
+  - "[[Category - DS-1 Orbital Battle Station locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# DS-1 Orbital Battle Station sectors
+This category is for sectors and sections on the [[DS-1 Orbital Battle Station]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -5,11 +5,12 @@ aliases:
   - "Under The Helmet: The Legacy Of Boba Fett"
   - "Under The Helmet: The Legacy of Boba Fett"
 source: "https://starwars.fandom.com/wiki/Under_the_Helmet:_The_Legacy_of_Boba_Fett"
-revision: 14761546
-archived: 2026-12-03
+revision: 15906584
+archived: 2026-12-21
 categories:
   - "[[Category - 2021 releases]]"
-  - "[[Category - Disney+ Special Looks]]"
+  - "[[Category - Disney+ Originals]]"
+  - "[[Category - Television documentaries]]"
 kind: "Media"
 tags:
   - fandom/starwars

@@ -3,8 +3,8 @@ title: "Muun"
 aliases:
   - "Muuns"
 source: "https://starwars.fandom.com/wiki/Muun"
-revision: 15870717
-archived: 2026-12-02
+revision: 15894969
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Outer Rim Territories sentient species]]"
@@ -58,7 +58,7 @@ The average Muun was just under 2 [[Meter|meters]] tall.[^Endless-Vigil-2] Indiv
 
 ## History
 
-![Darth Plagueis the Wise, a notable Muun Sith Lord|200](https://static.wikia.nocookie.net/starwars/images/6/6c/Plagueis-TheAcolyte.png/revision/latest/scale-to-width-down/800)
+![Darth Plagueis the Wise, a notable Muun Sith Lord|200](https://static.wikia.nocookie.net/starwars/images/f/f3/DarthPlagueis-2025ChromeGalaxy.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Darth Plagueis the Wise, a notable Muun Sith Lord
@@ -138,4 +138,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Muunowie)
 
 - Related categories:
-- Muuns
+- [[Category - Muuns|Muuns]]

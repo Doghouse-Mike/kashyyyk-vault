@@ -3,8 +3,8 @@ title: "Imperial Defense Recruitment Bill"
 aliases:
   - "Defense Recruitment Bill"
 source: "https://starwars.fandom.com/wiki/Imperial_Defense_Recruitment_Bill"
-revision: 15813762
-archived: 2026-12-02
+revision: 15896012
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire laws and acts]]"
@@ -134,6 +134,8 @@ At some point after the approval of the bill, [[Captain]] [[Bragg]] escorted a t
 
 During the [[Imperial summit on Eriadu]], Dr. [[Royce Hemlock]] mentioned that, as more clones would gradually be decommissioned from the [[Imperial Military]], they could become potential candidates for his [[Project Necromancer|series of experiments]] at the [[Tantiss Base]] on [[Mount Tantiss]]. When asked if the clones would have a choice on their participation, Hemlock insisted that they were Imperial property and could simply be forced to.[^The-Summit-17]
 
+[[Resistance]] historian, [[Beaumont Kin]], would mention the Imperial Defense Recruitment Bill in his novel, *[[The Rise and Fall of the Galactic Empire]]*, detailed in a chapter centered on the Imperial Senate. In another chapter on the Empire's atrocities and genocides, Kin noted that Rampart's exposure in the destruction of Tipoca City should've caused a massive scandal for the Empire, only for Palpatine to scapegoat the Vice-Admiral.[^RiseFall-18]
+
 ## Appearances
 
 - *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Solitary Clone]]" (First mentioned)
@@ -168,6 +170,7 @@ During the [[Imperial summit on Eriadu]], Dr. [[Royce Hemlock]] mentioned that, 
 [^TCC-15]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Clone Conspiracy]]"
 [^Outpost-16]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Outpost]]"
 [^The-Summit-17]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Summit]]"
+[^RiseFall-18]: [[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]\]\]
 
 In other languages
 

@@ -1,11 +1,16 @@
 ---
 title: "Category:ArMek products"
+aliases:
+  - "Category:ArMek products"
+source: "https://starwars.fandom.com/wiki/Category:ArMek_products"
+revision: 12002184
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# ArMek products
+This category is for products from [[ArMek - Legends|ArMek]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

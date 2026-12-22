@@ -1,15 +1,35 @@
 ---
 title: "Category:Twi'leks"
+aliases:
+  - "Category:Twi'leks"
+source: "https://starwars.fandom.com/wiki/Category:Twi'leks"
+revision: 11950092
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Twi'lek culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Twi'lek]] [[Species|species]].
 
-# Twi'leks
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Kategorie:Twi%27lekov%C3%A9)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Twi%27leks)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Twi%27leks)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Twi%27lek)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Twi%27lek)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%95%E1%83%98%27%E1%83%9A%E1%83%94%E1%83%99%E1%83%94%E1%83%91%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Twi%27leks)
+- [norsk](https://starwars.fandom.com/no/wiki/Kategori:Twi%27leker)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:Twi%27lekowie)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Twi%27lekler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,053)
+## Pages in this category (1,063)
 
 - [[Abdi-Badawzi]]
 - [[Adi'son]]
@@ -23,6 +43,7 @@ tags:
 - [[Alay Thurya]]
 - [[Alem Reesus]]
 - [[Alema]]
+- [[Alemawa'ran]]
 - [[Allia (Twi'lek)]]
 - [[Amada Lakhasa]]
 - [[Amille Razna]]
@@ -116,6 +137,13 @@ tags:
 - [[Carlitina Semla]]
 - [[Casandra Mateil]]
 - [[Cash Garrulan]]
+- [[Category - Clan Ryo|Category:Clan Ryo]]
+- [[Category - Clan Shak|Category:Clan Shak]]
+- [[Category - Lethan Twi'leks|Category:Lethan Twi'leks]]
+- [[Category - Rutian Twi'leks|Category:Rutian Twi'leks]]
+- [[Category - Twi'lek clans|Category:Twi'lek clans]]
+- [[Category - Twi'lek Ruling Council members|Category:Twi'lek Ruling Council members]]
+- [[Category - Twi'lek-Human hybrids|Category:Twi'lek-Human hybrids]]
 - [[Cel N'ero]]
 - [[Cera (Twi'lek)]]
 - [[Cesi Eirriss]]
@@ -270,6 +298,7 @@ tags:
 - [[Gi' a Pei]]
 - [[Gida Luroon]]
 - [[Gim Sorzo]]
+- [[Gizran'erak]]
 - [[Glie'oleg Kru]]
 - [[Goll]]
 - [[Gor Kolomo]]
@@ -797,6 +826,7 @@ tags:
 - [[Tala'oree]]
 - [[Tanith]]
 - [[Tar Jiloma]]
+- [[Taracar'ya]]
 - [[Tardon Golor]]
 - [[Tarmid Dall]]
 - [[Tarquin Zian]]
@@ -1001,15 +1031,5 @@ tags:
 - [[Valdos Dofine]]
 - [[Valland]]
 - [[Valsil Torr]]
-- [[Vandreen]]
-- [[Vanel (Pilgrim)]]
-- [[Vant]]
-- [[Vanya]]
-- [[Vassk]]
-- [[Vederiat Ayon]]
-- [[Veerla Mere]]
-- [[Vel Pastar]]
-- [[Venom Vee]]
-- [[Vhiin Thorla]]
 
-*…and 53 more — see this note's backlinks.*
+*…and 63 more — see this note's backlinks.*

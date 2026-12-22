@@ -1,11 +1,21 @@
 ---
 title: "Category:Tosharans"
+aliases:
+  - "Category:Tosharans"
+source: "https://starwars.fandom.com/wiki/Category:Tosharans"
+revision: 15568282
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Beings from the [[Moon|moon]] [[Toshara]].
 
-# Tosharans
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%83%88%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%BC%E3%83%A9%E3%81%AE%E4%BD%8F%E6%B0%91)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

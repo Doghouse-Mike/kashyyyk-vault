@@ -1,15 +1,34 @@
 ---
 title: "Category:In-universe articles"
+aliases:
+  - "Category:In-universe articles"
+source: "https://starwars.fandom.com/wiki/Category:In-universe_articles"
+revision: 11957499
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for all topics that exist [[In-universe|within]] the *[[Star Wars]]* universe.
 
-# In-universe articles
+In other languages
+
+- [dansk](https://starwars.fandom.com/da/wiki/Kategori:IU)
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Star_Wars)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Universo_de_Star_Wars)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Univers_fictif)
+- [italiano](https://starwars.fandom.com/it/wiki/Categoria:Articoli_Star_Wars)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%94%E1%83%91%E1%83%98_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%A7%E1%83%90%E1%83%A0%E1%83%9D%E1%83%A1_%E1%83%92%E1%83%90%E1%83%93%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%93%E1%83%98%E1%83%93%E1%83%90%E1%83%9C)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA%E4%B8%96%E7%95%8C%E3%81%AE%E8%A8%98%E4%BA%8B)
+- [polski](https://www.ossus.pl/biblioteka/Kategoria:%C5%9Awiat_Gwiezdnych_wojen)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Artigos_dentro_do_universo)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Evren_i%C3%A7i_makaleler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (175)
+## Pages in this category (188)
 
 - [[925-H]]
 - [[Aka Du]]
@@ -34,6 +53,17 @@ tags:
 - [[Camel]]
 - [[Cartouche]]
 - [[Cartouche - Legends|Cartouche/Legends]]
+- [[Category - Articles by affiliation|Category:Articles by affiliation]]
+- [[Category - Crossover articles|Category:Crossover articles]]
+- [[Category - Easter Egg articles|Category:Easter Egg articles]]
+- [[Category - Far galaxy|Category:Far galaxy]]
+- [[Category - Lists|Category:Lists]]
+- [[Category - Locations|Category:Locations]]
+- [[Category - Phenomena|Category:Phenomena]]
+- [[Category - Products|Category:Products]]
+- [[Category - Science|Category:Science]]
+- [[Category - Society|Category:Society]]
+- [[Category - Unidentified subjects|Category:Unidentified subjects]]
 - [[Cephalon study]]
 - [[Chobb]]
 - [[Chromium chip]]
@@ -136,6 +166,7 @@ tags:
 - [[Puerco stick]]
 - [[Pupa]]
 - [[Quacta]]
+- [[Racing Digest]]
 - [[Rashnold]]
 - [[Recuperation pod]]
 - [[Report 056.239]]
@@ -184,5 +215,6 @@ tags:
 - [[Waymancy bridal seat]]
 - [[Will-o'-the-wisp]]
 - [[Witch Nebula - Legends|Witch Nebula/Legends]]
+- [[Wumpo circuit]]
 - [[Yeti]]
 - [[Z-59]]

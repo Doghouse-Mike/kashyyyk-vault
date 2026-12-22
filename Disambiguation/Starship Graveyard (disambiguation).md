@@ -1,14 +1,14 @@
 ---
 title: "Starship Graveyard (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Starship_Graveyard_(disambiguation)"
-revision: 14037494
-archived: 2026-12-03
+revision: 15888646
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
   - fandom/starwars
 ---
-![The Starship Graveyard on Jakku|250](https://static.wikia.nocookie.net/starwars/images/4/42/Starship_Graveyard_Jakku_SWDA.png/revision/latest/scale-to-width-down/800)
+![The Starship Graveyard on Jakku|300](https://static.wikia.nocookie.net/starwars/images/8/82/StarshipGraveyard-LoS.png/revision/latest/scale-to-width-down/800)
 
 The Starship Graveyard on Jakku
 

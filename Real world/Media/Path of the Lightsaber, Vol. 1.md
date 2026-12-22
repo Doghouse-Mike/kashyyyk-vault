@@ -3,8 +3,8 @@ title: "Path of the Lightsaber, Vol. 1"
 aliases:
   - "Path of the Lightsaber Vol. 1"
 source: "https://starwars.fandom.com/wiki/Path_of_the_Lightsaber,_Vol._1"
-revision: 15771584
-archived: 2026-12-02
+revision: 15885878
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon manga volumes]]"
@@ -224,7 +224,7 @@ Miscellanea
 [^Viz-1]: [Star Wars: Path of the Lightsaber, Vol. 1](https://www.viz.com/manga-books/graphic-novel/star-wars-path-of-the-lightsaber-volume-1/product/8564/paperback) on [[Viz Media]]'s [official website](https://www.viz.com/) ([backup link](https://web.archive.org/web/20251017194406/https://www.viz.com/manga-books/graphic-novel/star-wars-path-of-the-lightsaber-volume-1/product/8564/paperback))
 [^Issue-2]: ***Path of the Lightsaber*, Vol. 1**
 [^Penguin-3]: [Star Wars: Path of the Lightsaber (The Manga), Vol. 1](https://www.penguinrandomhouseretail.com/book/?isbn=9798217377824) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20261021045543/https://www.penguinrandomhouseretail.com/book/?isbn=9798217377824))
-[^Date-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 234|*Star Wars Insider* 234]] places the events of *[[Star Wars - Path of the Lightsaber|Star Wars: Path of the Lightsaber]]* shortly after the events of [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[34 ABY]].
+[^Date-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 234|*Star Wars Insider* 234]] places the events of *Path of the Lightsaber*, Vol. 1 shortly after the events of [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[34 ABY]].
 
 ## External links
 

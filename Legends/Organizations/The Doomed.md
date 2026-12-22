@@ -3,8 +3,8 @@ title: "The Doomed"
 aliases:
   - "Doomed"
 source: "https://starwars.fandom.com/wiki/The_Doomed"
-revision: 15772866
-archived: 2026-12-03
+revision: 15893723
+archived: 2026-12-21
 categories:
   - "[[Category - Force-based organizations]]"
   - "[[Category - Legends articles]]"
@@ -230,9 +230,9 @@ The Doomed first appeared in the [[Star Wars]] [[Star Wars Legends|Expanded Univ
 
 [^LOTSS2-1]: [[Lost Tribe of the Sith — Spiral 2|*Lost Tribe of the Sith — Spiral* 2]]
 [^LOTSS5-2]: [[Lost Tribe of the Sith — Spiral 5|*Lost Tribe of the Sith — Spiral* 5]]
-[^Faraway-Star-Wars-Lost-Tribe-of-the-Sith-Spiral-1-3]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
+[^Faraway-Star-Wars-Lost-Tribe-of-the-Sith-Spiral-1-3]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
 [^LOTSS1-4]: [[Lost Tribe of the Sith — Spiral 1|*Lost Tribe of the Sith — Spiral* 1]]
-[^Faraway-5]: [Star Wars: Lost Tribe of the Sith — Spiral #2](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral2.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094538/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral2.html))
+[^Faraway-5]: [Star Wars: Lost Tribe of the Sith — Spiral #2](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral2.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094538/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral2.html))
 [^Precipice-6]: *[[Lost Tribe of the Sith - Precipice|Lost Tribe of the Sith: Precipice]]*
 [^Paragon-7]: *[[Lost Tribe of the Sith - Paragon|Lost Tribe of the Sith: Paragon]]*
 [^Sentinel-8]: *[[Lost Tribe of the Sith - Sentinel|Lost Tribe of the Sith: Sentinel]]*

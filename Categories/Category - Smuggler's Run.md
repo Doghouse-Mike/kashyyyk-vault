@@ -1,11 +1,17 @@
 ---
 title: "Category:Smuggler's Run"
+aliases:
+  - "Category:Smuggler's Run"
+source: "https://starwars.fandom.com/wiki/Category:Smuggler's_Run"
+revision: 14882137
+archived: 2026-12-22
+categories:
+  - "[[Category - Gaulus sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Smuggler's Run
+Locations in the [[Smuggler's Run - Legends|Smuggler's Run]] asteroid field.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

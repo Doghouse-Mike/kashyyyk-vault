@@ -1,8 +1,8 @@
 ---
 title: "LUG-G"
 source: "https://starwars.fandom.com/wiki/LUG-G"
-revision: 15826170
-archived: 2026-12-02
+revision: 15901668
+archived: 2026-12-21
 categories:
   - "[[Category - General labor droid models]]"
   - "[[Category - Junk droids]]"
@@ -15,6 +15,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] LUG-G
+> ![LUG-G-DroidTycoon|250](https://static.wikia.nocookie.net/starwars/images/3/3a/LUG-G-DroidTycoon.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |

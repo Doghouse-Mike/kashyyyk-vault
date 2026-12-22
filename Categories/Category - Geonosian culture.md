@@ -1,19 +1,36 @@
 ---
 title: "Category:Geonosian culture"
+aliases:
+  - "Category:Geonosian culture"
+source: "https://starwars.fandom.com/wiki/Category:Geonosian_culture"
+revision: 12286069
+archived: 2026-12-21
+categories:
+  - "[[Category - Culture by people]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for elements of [[Geonosian - Legends|Geonosian]] culture.
 
-# Geonosian culture
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%94%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%A1%E1%83%94%E1%83%9A%E1%83%97%E1%83%90_%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Geonosis_k%C3%BClt%C3%BCr%C3%BC)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (40)
 
 - [[Archduke]]
 - [[Archduke - Legends|Archduke/Legends]]
 - [[Baktoid Fleet Ordnance]]
+- [[Category - Battles of Geonosis|Category:Battles of Geonosis]]
+- [[Category - Geonosian food|Category:Geonosian food]]
+- [[Category - Geonosian hives|Category:Geonosian hives]]
+- [[Category - Geonosian vehicle classes|Category:Geonosian vehicle classes]]
+- [[Category - Geonosian weapons|Category:Geonosian weapons]]
+- [[Category - Geonosians|Category:Geonosians]]
+- [[Category - Gordarl Weaponsmiths products|Category:Gordarl Weaponsmiths products]]
 - [[Confessor Group]]
 - [[Creator]]
 - [[Droid worker]]

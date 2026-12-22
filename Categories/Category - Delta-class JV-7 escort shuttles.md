@@ -1,15 +1,23 @@
 ---
 title: "Category:Delta-class JV-7 escort shuttles"
+aliases:
+  - "Category:Delta-class JV-7 escort shuttles"
+source: "https://starwars.fandom.com/wiki/Category:Delta-class_JV-7_escort_shuttles"
+revision: 4629056
+archived: 2026-12-21
+categories:
+  - "[[Category - Cygnus Spaceworks products]]"
+  - "[[Category - Shuttles]]"
+kind: "Starships"
+ship_class: "Shuttles & small craft"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Delta-class JV-7 escort shuttles
+This category is for [[Delta-class JV-7 escort shuttle|*Delta*-class JV-7 escort shuttles]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (36)
 
 - [[Arabu]]
 - [[Atawar]]
@@ -18,6 +26,9 @@ tags:
 - [[Black Box]]
 - [[Calitana]]
 - [[Cateb]]
+- [[Category - Claf group ships|Category:Claf group ships]]
+- [[Category - Post group|Category:Post group]]
+- [[Category - Tough group|Category:Tough group]]
 - [[Claf group]]
 - [[Com 1]]
 - [[Degio]]

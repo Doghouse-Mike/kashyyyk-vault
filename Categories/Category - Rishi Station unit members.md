@@ -1,11 +1,16 @@
 ---
 title: "Category:Rishi Station unit members"
+aliases:
+  - "Category:Rishi Station unit members"
+source: "https://starwars.fandom.com/wiki/Category:Rishi_Station_unit_members"
+revision: 14030046
+archived: 2026-12-22
+categories:
+  - "[[Category - Grand Army of the Republic personnel]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rishi Station unit members
+This category is for members of the [[Rishi Station unit]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

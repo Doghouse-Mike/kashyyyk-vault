@@ -3,8 +3,8 @@ title: "Murkhana system/Legends"
 aliases:
   - "Murkhana system/Legends"
 source: "https://starwars.fandom.com/wiki/Murkhana_system/Legends"
-revision: 15646069
-archived: 2026-12-02
+revision: 15906035
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Legends articles]]"
@@ -41,7 +41,7 @@ The **Murkhana system** was a [[Star system - Legends|star system]] located in t
 
 ## History
 
-Murkhana was the headquarters of the [[Corporate Alliance - Legends|Corporate Alliance]] during the [[Clone Wars - Legends|Clone Wars]]. It was located near [[Weytta]], the home planet of [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne]].
+Murkhana was the headquarters of the [[Corporate Alliance - Legends|Corporate Alliance]] during the [[Clone Wars - Legends|Clone Wars]]. It was located near [[Weytta]], the home planet of [[Jedi Master - Legends|Jedi Master]] [[Roan Shryne - Legends|Roan Shryne]].
 
 ## Appearances
 

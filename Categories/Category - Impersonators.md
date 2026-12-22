@@ -1,15 +1,28 @@
 ---
 title: "Category:Impersonators"
+aliases:
+  - "Category:Impersonators"
+source: "https://starwars.fandom.com/wiki/Category:Impersonators"
+revision: 11967286
+archived: 2026-12-22
+categories:
+  - "[[Category - Actors]]"
+  - "[[Category - Con artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who purposely impersonated another real individual. It does **not** include clones or cases of mistaken identity.
 
-# Impersonators
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%97%E1%83%95%E1%83%98%E1%83%97%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A5%E1%83%95%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Taklit%C3%A7iler)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A1%D0%B0%D0%BC%D0%BE%D0%B7%D0%B2%D0%B0%D0%BD%D1%86%D1%96)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (137)
+## Pages in this category (139)
 
 - [[Abeloth]]
 - [[Ailyn Vel]]
@@ -31,6 +44,8 @@ tags:
 - [[Cad Bane - Legends|Cad Bane/Legends]]
 - [[Cal Kestis]]
 - [[Cassian Jeron Andor]]
+- [[Category - Jedi impostors|Category:Jedi impostors]]
+- [[Category - Political decoys|Category:Political decoys]]
 - [[Cato Parasitti]]
 - [[Cato Parasitti - Legends|Cato Parasitti/Legends]]
 - [[Chewbacca]]

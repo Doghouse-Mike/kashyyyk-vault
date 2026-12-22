@@ -1,8 +1,8 @@
 ---
 title: "Yag Shushin"
 source: "https://starwars.fandom.com/wiki/Yag_Shushin"
-revision: 13932604
-archived: 2026-12-03
+revision: 15893959
+archived: 2026-12-21
 categories:
   - "[[Category - Enslaved individuals]]"
   - "[[Category - Givin]]"
@@ -48,6 +48,7 @@ Yag had considerable hand-to-hand skills, defeating a lizard keeper wielding a k
 
 ## Sources
 
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 In other languages

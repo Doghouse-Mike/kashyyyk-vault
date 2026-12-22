@@ -1,11 +1,15 @@
 ---
 title: "Category:Clan Shak"
+aliases:
+  - "Category:Clan Shak"
+source: "https://starwars.fandom.com/wiki/Category:Clan_Shak"
+revision: 5398808
+archived: 2026-12-21
+categories:
+  - "[[Category - Twi'leks]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Clan Shak
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Crimson Dawn locations"
+aliases:
+  - "Category:Crimson Dawn locations"
+source: "https://starwars.fandom.com/wiki/Category:Crimson_Dawn_locations"
+revision: 11336658
+archived: 2026-12-21
+categories:
+  - "[[Category - Crimson Dawn]]"
+  - "[[Category - Locations by affiliation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Crimson Dawn locations
+This category is for locations of [[Crimson Dawn]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

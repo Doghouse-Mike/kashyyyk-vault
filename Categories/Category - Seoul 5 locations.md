@@ -1,11 +1,18 @@
 ---
 title: "Category:Seoul 5 locations"
+aliases:
+  - "Category:Seoul 5 locations"
+source: "https://starwars.fandom.com/wiki/Category:Seoul_5_locations"
+revision: 15148234
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Wild Space locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Seoul 5 locations
+Locations on the planet [[Seoul 5]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

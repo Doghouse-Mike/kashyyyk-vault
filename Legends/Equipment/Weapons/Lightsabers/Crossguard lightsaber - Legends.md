@@ -6,8 +6,8 @@ aliases:
   - "Forked lightsaber"
   - "Vented lightsaber"
 source: "https://starwars.fandom.com/wiki/Crossguard_lightsaber/Legends"
-revision: 14383205
-archived: 2026-12-02
+revision: 15888002
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lightsaber variations]]"
@@ -55,7 +55,7 @@ A weapon primarily used by duelists among the [[Jedi Order - Legends|Jedi Order]
 
 A forked lightsaber
 
-The forked lightsaber was a variant with only one smaller blade. One such lightsaber was utilized by [[Jedi Master - Legends|Jedi Master]] and [[Jedi General - Legends|General]] [[Roblio Darté]], whose weapon had two blue blades. With only one secondary blade, the secondary emitter was angled at 45-degrees from the main blade.[^Republic-61-5] Another wielder of this variant was a [[Gran - Legends|Gran]] Jedi.
+The forked lightsaber was a variant with only one smaller blade. One such [[Roblio Darté's lightsaber|lightsaber]] was utilized by [[Jedi Master - Legends|Jedi Master]] and [[Jedi General - Legends|General]] [[Roblio Darté]], whose weapon had two blue blades. With only one secondary blade, the secondary emitter was angled at 45-degrees from the main blade.[^Republic-61-5] Another wielder of this variant was a [[Gran - Legends|Gran]] Jedi.
 
 ### Physical crossguard
 

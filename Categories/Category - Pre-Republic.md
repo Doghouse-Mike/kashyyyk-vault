@@ -1,15 +1,26 @@
 ---
 title: "Category:Pre-Republic"
+aliases:
+  - "Category:Pre-Republic"
+source: "https://starwars.fandom.com/wiki/Category:Pre-Republic"
+revision: 12277538
+archived: 2026-12-22
+categories:
+  - "[[Category - Time periods]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for topics (persons, events, constructions, organizations, species, and objects) predating the founding of the [[Galactic Republic - Legends|Galactic Republic]].
 
-# Pre-Republic
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90%E1%83%9B%E1%83%93%E1%83%94)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Cumhuriyet_%C3%B6ncesi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (103)
+## Pages in this category (112)
 
 - [[Abeloth]]
 - [[Ancient ruins (Abeloth's planet)]]
@@ -22,6 +33,15 @@ tags:
 - [[Belgoth's Beacon]]
 - [[Boonta Hestilic Shad'ruu - Legends|Boonta Hestilic Shad'ruu/Legends]]
 - [[Borte Belgoth]]
+- [[Category - Eternal Empire|Category:Eternal Empire]]
+- [[Category - Events during the Pre-Republic era|Category:Events during the Pre-Republic era]]
+- [[Category - Infinite Empire|Category:Infinite Empire]]
+- [[Category - Kingdom of Cron|Category:Kingdom of Cron]]
+- [[Category - Livien League|Category:Livien League]]
+- [[Category - Star Temples|Category:Star Temples]]
+- [[Category - Tion Cluster historic states|Category:Tion Cluster historic states]]
+- [[Category - Xim's empire|Category:Xim's empire]]
+- [[Category - Years in the pre-Republic era|Category:Years in the pre-Republic era]]
 - [[Celestial - Legends|Celestial/Legends]]
 - [[Centerpoint Station]]
 - [[Chatos Academy]]

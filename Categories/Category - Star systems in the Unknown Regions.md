@@ -1,11 +1,23 @@
 ---
 title: "Category:Star systems in the Unknown Regions"
+aliases:
+  - "Category:Star systems in the Unknown Regions"
+source: "https://starwars.fandom.com/wiki/Category:Star_systems_in_the_Unknown_Regions"
+revision: 14925545
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Unknown Regions]]"
+  - "[[Category - Star systems by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star system|star systems]] located in the [[Unknown Regions]].
 
-# Star systems in the Unknown Regions
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Systeme_der_Unbekannten_Regionen)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bilinmeyen_B%C3%B6lgeler_y%C4%B1ld%C4%B1z_sistemleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

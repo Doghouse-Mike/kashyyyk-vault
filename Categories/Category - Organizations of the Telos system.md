@@ -1,11 +1,18 @@
 ---
 title: "Category:Organizations of the Telos system"
+aliases:
+  - "Category:Organizations of the Telos system"
+source: "https://starwars.fandom.com/wiki/Category:Organizations_of_the_Telos_system"
+revision: 15144752
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by star system]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Organizations of the Telos system
+This category is for organizations of the [[Telos system - Legends|Telos system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

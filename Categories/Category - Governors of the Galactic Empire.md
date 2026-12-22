@@ -1,15 +1,28 @@
 ---
 title: "Category:Governors of the Galactic Empire"
+aliases:
+  - "Category:Governors of the Galactic Empire"
+source: "https://starwars.fandom.com/wiki/Category:Governors_of_the_Galactic_Empire"
+revision: 13268360
+archived: 2026-12-21
+categories:
+  - "[[Category - Bureaucrats of the Galactic Empire]]"
+  - "[[Category - Imperial governors]]"
+  - "[[Category - Planetary governors]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Individuals serving as [[Governor|governors]] in the [[Galactic Empire]]. In [[Canon|canon]], Sector Governors were granted the [[Military rank|rank]] of [[Moff]].
 
-# Governors of the Galactic Empire
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Gobernadores_del_Imperio_Gal%C3%A1ctico)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%92%E1%83%A3%E1%83%91%E1%83%94%E1%83%A0%E1%83%9C%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0mparatorluk_valileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (190)
+## Pages in this category (192)
 
 - [[Abam Tev]]
 - [[Afren Hul]]
@@ -33,6 +46,8 @@ tags:
 - [[Callidona Vens]]
 - [[Caria Haal]]
 - [[Carmal]]
+- [[Category - Governors of the Lothal sector|Category:Governors of the Lothal sector]]
+- [[Category - Moffs of the Galactic Empire|Category:Moffs of the Galactic Empire]]
 - [[Cathers]]
 - [[Cor Tophervin]]
 - [[Corwyth]]

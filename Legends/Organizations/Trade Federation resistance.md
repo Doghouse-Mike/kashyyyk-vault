@@ -1,8 +1,8 @@
 ---
 title: "Trade Federation resistance"
 source: "https://starwars.fandom.com/wiki/Trade_Federation_resistance"
-revision: 15555652
-archived: 2026-12-03
+revision: 15889533
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Resistance groups]]"
@@ -39,9 +39,9 @@ The **Trade Federation resistance** were a breakaway group of dissatisfied emplo
 > ―Sentepeth Findos
 >
 
-The Trade Federation resistance held power in several parts of [[The galaxy - Legends|the galaxy]], with a notable location being the [[Enarc system - Legends|Enarc system]], which was a former Trade Federation holding.[^RHNSIE-3]
+The Trade Federation resistance held power in several parts of [[The galaxy - Legends|the galaxy]], with a notable location being the [[Enarc system - Legends|Enarc system]], which was a former Trade Federation holding.[^holo-2]
 
-During the [[Five Veils Campaign]], the Empire crushed of the Trade Federation resistance, though a few of its members became part of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] nineteen years later.[^TCSWE-4]
+During the [[Five Veils Campaign]], the Empire crushed of the Trade Federation resistance, though a few of its members became part of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] nineteen years later.[^TCSWE-3]
 
 ## Appearances
 
@@ -58,12 +58,11 @@ During the [[Five Veils Campaign]], the Empire crushed of the Trade Federation r
 
 [^Warfare-1]: *[[The Essential Guide to Warfare]]*
 [^holo-2]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Republic HoloNet News Special Inaugural Edition 16 - 5 - 241|Republic HoloNet News Special Inaugural Edition 16:5:241]]" — [[Star Wars Insider 84|*Star Wars Insider* 84]]
-[^RHNSIE-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Republic HoloNet News Special Inaugural Edition 16 - 5 - 241|Republic HoloNet News Special Inaugural Edition 16:5:241]]" — [[Star Wars Insider 84|*Star Wars Insider* 84]]
-[^TCSWE-4]: *[[The Complete Star Wars Encyclopedia]]*
+[^TCSWE-3]: *[[The Complete Star Wars Encyclopedia]]*
 
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Resistencia_de_la_Federaci%C3%B3n_de_Comercio)
 
 - Related categories:
-- Trade Federation
+- [[Category - Trade Federation|Trade Federation]]

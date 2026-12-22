@@ -1,15 +1,29 @@
 ---
 title: "Category:Arboreal planets"
+aliases:
+  - "Category:Arboreal planets"
+source: "https://starwars.fandom.com/wiki/Category:Arboreal_planets"
+revision: 14719601
+archived: 2026-12-21
+categories:
+  - "[[Category - Arboreal astronomical objects]]"
+  - "[[Category - Terrestrial planets]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Planet|planets]] predominantly covered by [[Forest|forests]].
 
-# Arboreal planets
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Planetas_arb%C3%B3reos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%A7%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A4%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%9E%E1%83%9A%E1%83%90%E1%83%9C%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Planetas_arb%C3%B3reos)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:A%C4%9Fa%C3%A7sal_gezegenler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (217)
+## Pages in this category (218)
 
 - [[A-Foroon - Legends|A-Foroon/Legends]]
 - [[Achillea]]
@@ -46,6 +60,7 @@ tags:
 - [[Caddaw]]
 - [[Cantros 7]]
 - [[Carest 1]]
+- [[Category - Jungle planets|Category:Jungle planets]]
 - [[Chashima]]
 - [[Chespea]]
 - [[Chibbier]]

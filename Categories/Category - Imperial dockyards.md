@@ -1,11 +1,17 @@
 ---
 title: "Category:Imperial dockyards"
+aliases:
+  - "Category:Imperial dockyards"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_dockyards"
+revision: 13629058
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Empire space stations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial dockyards
+This category is for [[Imperial dockyard|Imperial dockyards]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

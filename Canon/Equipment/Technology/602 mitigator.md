@@ -4,8 +4,8 @@ aliases:
   - "602 Mitigator"
   - "Six-O-Two Mitigator"
 source: "https://starwars.fandom.com/wiki/602_mitigator"
-revision: 15684474
-archived: 2026-12-02
+revision: 15904782
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - New Republic projects and operations]]"
@@ -61,7 +61,7 @@ The 602 mitigator[^Encyclopedia-4] was a therapeutic[^C19-3] reconditioning devi
 
 The New Republic repurposed the Mind Flayer as a rehabilitation device
 
-[[Doctor]] [[Penn Pershing]] was forced to go through a mental recalibration using the lower voltages of a 602 mitigator, an experimental process thought to help soothe traumatic memories to help one overcome Imperial indoctrination. However, this process was sabotaged by [[Elia Kane]], who increased the voltage to its maximum.[^C19-3]
+[[Doctor]] [[Penn Pershing]] was forced to go through a mental recalibration using the lower voltages of a 602 mitigator, an experimental process thought to help soothe traumatic memories to help one overcome Imperial indoctrination. However, this process was sabotaged by [[Elia Kane]], who increased the voltage to its maximum[^C19-3] and wiped Pershing's mind.[^Encyclopedia-4]
 
 ## Appearances
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Milagro"
+aliases:
+  - "Category:Battles of Milagro"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Milagro"
+revision: 12345627
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Chaykin sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Milagro
+Battles, missions, conflicts, etc. on or around [[Milagro - Legends|Milagro]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

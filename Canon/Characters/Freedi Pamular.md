@@ -1,8 +1,8 @@
 ---
 title: "Freedi Pamular"
 source: "https://starwars.fandom.com/wiki/Freedi_Pamular"
-revision: 15753977
-archived: 2026-12-02
+revision: 15888078
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -143,7 +143,7 @@ Freedi Pamular's design was originally created for *Rogue One*.
 
 The rest of Freedi's design was originally designed and sculpted by [[Luke Fisher]] for[^ArtOf-13] the [[2016]] [[Star Wars Anthology Series|Anthology Series]] film,[^RO-14] *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*, but it did not make it into the final cut. There were also plans to show off the design during the [[Kessel]] sequence of[^Trivia2-2] the [[2018]] Anthology Series film, *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*, but ultimately it only appeared in in the film very briefly.[^Solo-15] The [[StarWars.com]] trivia gallery for "Daughter of Ferrix" erroneously states that Freedi's species did not make it into *Solo* at all.[^Trivia2-2] Freedi's scene was photographed in Middle Peak Quarry in [Wirksworth](https://en.wikipedia.org/wiki/Wirksworth), [Derbyshire](https://en.wikipedia.org/wiki/Derbyshire) in the [United Kingdom](https://en.wikipedia.org/wiki/United_Kingdom).[^Trivia3-16]
 
-The scene required more production meetings than almost any other in the series in order to establish how, when, and why they were going to shoot it and whether the tone could be as funny as they intended. Executive producer [[Tony Gilroy]] wanted it to be "[Sergio Leone](https://en.wikipedia.org/wiki/Sergio_Leone) meets the [Coen brothers](https://en.wikipedia.org/wiki/Coen_brothers)" and loved the final result despite the complexity that went into making it.[^Gilroy-17] Gilroy wrote the brothers' dialogue for the scene, including the alien language elements. He was pleased with the result, considering it his best alien dialogue in the series, but felt that it took a lot of work.[^Vulture-11]
+The scene required more production meetings than almost any other in the series in order to establish how, when, and why they were going to shoot it and whether the tone could be as funny as they intended. Executive producer [[Tony Gilroy]] wanted it to be "[Sergio Leone](https://en.wikipedia.org/wiki/Sergio_Leone) meets the [Coen brothers](https://en.wikipedia.org/wiki/Coen_brothers)" and loved the final result despite the complexity that went into making it.[^Gilroy-17] Gilroy wrote the brothers' dialogue for the scene, including the alien language elements. He was pleased with the result, considering it his best alien dialogue in the series, but felt that it took a lot of work.[^Vulture-11] Puppeteer [[Claire Roi Harvey]] controlled Freedi's eyes and upper face.[^Wookieepedia-18]
 
 ### Concept art gallery
 
@@ -211,6 +211,11 @@ Fisherman 1, [[Michael Wilkinson]] and [[Andrei Riabovitchev]][^ArtOf-13]
 [^Solo-15]: *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*
 [^Trivia3-16]: ["Daughter of Ferrix" Trivia Gallery | Andor](https://www.starwars.com/andor-s1-e11-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20221123104720/https://www.starwars.com/andor-s1-e11-trivia-gallery)) (Slide 3)
 [^Gilroy-17]: [Andor Season 1 with Tony Gilroy LIVE | Season 2 Coming April 22 on Disney+](https://www.youtube.com/watch?v=_qP3CnChXgk) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250313190300/https://www.youtube.com/watch?v=_qP3CnChXgk))
+[^Wookieepedia-18]: [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
+
+## External links
+
+- [Interview with Claire Roi Harvey](https://starwars.fandom.com/f/p/4400000000003993401) on [[Wookieepedia]]
 
 In other languages
 

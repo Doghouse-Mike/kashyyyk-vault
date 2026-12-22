@@ -1,8 +1,8 @@
 ---
 title: "Assault rifle"
 source: "https://starwars.fandom.com/wiki/Assault_rifle"
-revision: 15029957
-archived: 2026-12-02
+revision: 15887471
+archived: 2026-12-21
 categories:
   - "[[Category - Blaster rifles]]"
   - "[[Category - Canon articles]]"

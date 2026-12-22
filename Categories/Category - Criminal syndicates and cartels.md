@@ -1,15 +1,27 @@
 ---
 title: "Category:Criminal syndicates and cartels"
+aliases:
+  - "Category:Criminal syndicates and cartels"
+source: "https://starwars.fandom.com/wiki/Category:Criminal_syndicates_and_cartels"
+revision: 14321022
+archived: 2026-12-21
+categories:
+  - "[[Category - Criminal organizations by type]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Criminal syndicates, cartels, or other organized criminal enterprises.
 
-# Criminal syndicates and cartels
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Sindicatos_criminales_y_c%C3%A1rteles)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%A0%E1%83%98%E1%83%9B%E1%83%98%E1%83%9C%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%98%E1%83%9C%E1%83%93%E1%83%98%E1%83%99%E1%83%90%E1%83%A2%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%99%E1%83%90%E1%83%A0%E1%83%A2%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Su%C3%A7_%C3%A7etesi_ve_kartelleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (93)
+## Pages in this category (98)
 
 - [[Adamar Kirb's cartel]]
 - [[Ashiga Clan]]
@@ -24,6 +36,10 @@ tags:
 - [[Broken Spine]]
 - [[Bug Hunters]]
 - [[Carpo Crime Syndicate]]
+- [[Category - Black Sun|Category:Black Sun]]
+- [[Category - Crymorah Syndicate|Category:Crymorah Syndicate]]
+- [[Category - Morubas Crime Family|Category:Morubas Crime Family]]
+- [[Category - Zann Consortium|Category:Zann Consortium]]
 - [[Cenevax's syndicate]]
 - [[Crimson Dawn]]
 - [[Crymorah Syndicate]]
@@ -31,6 +47,7 @@ tags:
 - [[Cularin Syndicate]]
 - [[Drayen Crime Syndicate]]
 - [[Drellis Syndicate]]
+- [[Droid Gotra]]
 - [[Exchange]]
 - [[Firaxa Syndicate]]
 - [[Galgardi Syndicate]]

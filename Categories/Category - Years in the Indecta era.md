@@ -1,11 +1,16 @@
 ---
 title: "Category:Years in the Indecta era"
+aliases:
+  - "Category:Years in the Indecta era"
+source: "https://starwars.fandom.com/wiki/Category:Years_in_the_Indecta_era"
+revision: 15463320
+archived: 2026-12-22
+categories:
+  - "[[Category - Years by chronological era - Legends]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Years in the Indecta era
+This category is for years in the [[Indecta Era]] ([[17,018 BBY]]–[[15,000 BBY - Legends|15,000 BBY]]).
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

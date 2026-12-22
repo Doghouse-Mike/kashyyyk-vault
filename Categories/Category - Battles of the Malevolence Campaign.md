@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the Malevolence Campaign"
+aliases:
+  - "Category:Battles of the Malevolence Campaign"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Malevolence_Campaign"
+revision: 15454238
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Clone Wars]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Malevolence Campaign
+This category is for battles of the [[Malevolence Campaign|*Malevolence* Campaign]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Nelwyn"
+aliases:
+  - "Category:Nelwyn"
+source: "https://starwars.fandom.com/wiki/Category:Nelwyn"
+revision: 7682714
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nelwyn
+This category is for [[Nelwyn]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

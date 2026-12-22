@@ -1,11 +1,17 @@
 ---
 title: "Category:Rellarins"
+aliases:
+  - "Category:Rellarins"
+source: "https://starwars.fandom.com/wiki/Category:Rellarins"
+revision: 12000860
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rellarins
+This category is for individuals of the [[Rellarin]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

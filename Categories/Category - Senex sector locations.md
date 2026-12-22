@@ -1,15 +1,22 @@
 ---
 title: "Category:Senex sector locations"
+aliases:
+  - "Category:Senex sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Senex_sector_locations"
+revision: 14889656
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Senex sector locations
+Locations in the [[Senex sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (155)
+## Pages in this category (158)
 
 - [[Adoris]]
 - [[Adoris system]]
@@ -43,6 +50,9 @@ tags:
 - [[Caltinia]]
 - [[Caltinia system]]
 - [[Caltinia system - Legends|Caltinia system/Legends]]
+- [[Category - Antiquity locations|Category:Antiquity locations]]
+- [[Category - Karfeddion locations|Category:Karfeddion locations]]
+- [[Category - The Tangles locations|Category:The Tangles locations]]
 - [[Crovna]]
 - [[Crovna system]]
 - [[Crovna system - Legends|Crovna system/Legends]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:Lightsaber auxiliaries"
+aliases:
+  - "Category:Lightsaber auxiliaries"
+source: "https://starwars.fandom.com/wiki/Category:Lightsaber_auxiliaries"
+revision: 15629442
+archived: 2026-12-22
+categories:
+  - "[[Category - Lightsaber components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lightsaber auxiliaries
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

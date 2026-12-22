@@ -1,11 +1,16 @@
 ---
 title: "Category:Hydrospeare Corporation products"
+aliases:
+  - "Category:Hydrospeare Corporation products"
+source: "https://starwars.fandom.com/wiki/Category:Hydrospeare_Corporation_products"
+revision: 12002380
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hydrospeare Corporation products
+This category is for products from [[Hydrospeare Corporation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

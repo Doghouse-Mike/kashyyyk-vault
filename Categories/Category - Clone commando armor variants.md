@@ -1,11 +1,16 @@
 ---
 title: "Category:Clone commando armor variants"
+aliases:
+  - "Category:Clone commando armor variants"
+source: "https://starwars.fandom.com/wiki/Category:Clone_commando_armor_variants"
+revision: 14269168
+archived: 2026-12-21
+categories:
+  - "[[Category - Clone trooper armor variants]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Clone commando armor variants
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

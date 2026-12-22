@@ -1,11 +1,16 @@
 ---
 title: "Category:Stamps"
+aliases:
+  - "Category:Stamps"
+source: "https://starwars.fandom.com/wiki/Category:Stamps"
+revision: 12178858
+archived: 2026-12-22
+categories:
+  - "[[Category - Stationery]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Stamps
+This category is for stamps.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

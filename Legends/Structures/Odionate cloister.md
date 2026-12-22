@@ -1,8 +1,8 @@
 ---
 title: "Odionate cloister"
 source: "https://starwars.fandom.com/wiki/Odionate_cloister"
-revision: 15599567
-archived: 2026-12-02
+revision: 15893725
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Prison types]]"
@@ -118,4 +118,4 @@ Odionate cloisters first appeared as a plot element in [[Knight Errant - Escape 
 [^SWKE2-2]: [[Knight Errant - Escape 2|*Knight Errant: Escape* 2]]
 [^SWKE15-3]: [[Knight Errant - Escape 5|*Knight Errant: Escape* 5]]
 [^SWKE14-4]: [[Knight Errant - Escape 4|*Knight Errant: Escape* 4]]
-[^Faraway-Press-5]: [Star Wars: Knight Errant – Escape #3](https://www.farawaypress.com/comics/swknighterrantescape/swknighterrantescape3.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170106215120/https://www.farawaypress.com/comics/swknighterrantescape/swknighterrantescape3.html))
+[^Faraway-Press-5]: [Star Wars: Knight Errant – Escape #3](https://www.farawaypress.com/comics/swknighterrantescape/swknighterrantescape3.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170106215120/https://www.farawaypress.com/comics/swknighterrantescape/swknighterrantescape3.html))

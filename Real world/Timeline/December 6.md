@@ -3,8 +3,8 @@ title: "December 6"
 aliases:
   - "Dec 6"
 source: "https://starwars.fandom.com/wiki/December_6"
-revision: 15770232
-archived: 2026-12-02
+revision: 15892113
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -35,11 +35,13 @@ tags:
 - 2023 – [[Star Wars (2020) 41|*Star Wars* (2020) 41]] published.
 - 2023 – [[The High Republic Adventures (2023) 1|*The High Republic Adventures* (2023) 1]] published.
 - [[2024]] – "[[The Missing Life Day Feast - The Lost Treasure of Tenoo|The Missing Life Day Feast / The Lost Treasure of Tenoo]]" aired on [[Disney Junior]].
+- [[2026]] – [[Frank Miller]] dies.[^Frank-Miller-3]
 
 ## Notes and references
 
 [^Kenneth-Coombs-1]: Email from [[Kenneth Coombs]] on [[July 12]], [[2021]] — Used with permission
 [^Richard-Miller-2]: [Richard Miller, ILM Sculptor Who Created Princess Leia's Gold Bikini, Dies at 80](https://www.hollywoodreporter.com/movies/movie-news/richard-miller-dead-ilm-sculptor-star-wars-1235279457) by Carolyn Giardina on [*The Hollywood Reporter*](https://en.wikipedia.org/wiki/The_Hollywood_Reporter) ([[December 10]], [[2022]]) ([backup link](https://web.archive.org/web/20221211042414/https://www.hollywoodreporter.com/movies/movie-news/richard-miller-dead-ilm-sculptor-star-wars-1235279457))
+[^Frank-Miller-3]: [Frank Miller, comics visionary behind 'The Dark Knight Returns' and '300,' dies](https://edition.cnn.com/2026/12/08/entertainment/frank-miller-death-cec) by Radhika Marya on [CNN](https://en.wikipedia.org/wiki/CNN) ([[December 8]], [[2026]]) ([backup link](https://web.archive.org/web/20261209102847/https://edition.cnn.com/2026/12/08/entertainment/frank-miller-death-cec))
 
 ## External links
 

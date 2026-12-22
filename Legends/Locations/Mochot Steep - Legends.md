@@ -4,8 +4,8 @@ aliases:
   - "Mochot Steep/Legends"
   - "Mochat Steep"
 source: "https://starwars.fandom.com/wiki/Mochot_Steep/Legends"
-revision: 15780220
-archived: 2026-12-02
+revision: 15888056
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Tatooine locations]]"
@@ -29,7 +29,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Jawa - Legends\|Jawas]] |
 
-**Mochot Steep** was a popular [[Jawa - Legends|Jawa]] trading site on the planet [[Tatooine - Legends|Tatooine]].
+**Mochot Steep** was a popular [[Jawa - Legends|Jawa]] trading site on the [[Planet - Legends|planet]] [[Tatooine - Legends|Tatooine]].
 
 [[Tusken Raider - Legends|Tusken Raiders]] eventually [[Attack on Mochot Steep|took over]], and the Mochot Steep remained under their control for many years. It was not until later that a large gang of troublemakers attempted to wrest control of the Steep back from the Tuskens, resulting in a turf war that lasted for quite some time and had a negative impact on the surrounding cities.[^SWG-SS-1]
 
@@ -42,6 +42,7 @@ tags:
 - [[Star Wars (1998) 10|*Star Wars* (1998) 10]] (Mentioned only)
 - [[Star Wars (1998) 11|*Star Wars* (1998) 11]] (Mentioned only)
 - *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]] (Mentioned only)
+- *[[The Rise and Fall of Darth Vader]]* (Mentioned only)
 
 ## Sources
 

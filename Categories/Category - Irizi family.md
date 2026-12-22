@@ -1,11 +1,16 @@
 ---
 title: "Category:Irizi family"
+aliases:
+  - "Category:Irizi family"
+source: "https://starwars.fandom.com/wiki/Category:Irizi_family"
+revision: 15048859
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by Chiss family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Irizi family
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

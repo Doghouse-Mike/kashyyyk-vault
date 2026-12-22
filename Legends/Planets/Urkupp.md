@@ -1,8 +1,8 @@
 ---
 title: "Urkupp"
 source: "https://starwars.fandom.com/wiki/Urkupp"
-revision: 15543488
-archived: 2026-12-02
+revision: 15889675
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Destroyed planets]]"
@@ -51,18 +51,26 @@ tags:
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* (Mentioned only)
+- "[[The Barani Conspiracy]]" — *[[Secrets of the Sisar Run]]* (First mentioned)
 
 ## Sources
 
-- *[[Secrets of the Sisar Run]]* (First mentioned)
 - *[[Alien Anthology]]*
 - *[[Ultimate Alien Anthology]]*
 - *[[The New Essential Guide to Droids]]* (Indirect mention only)
+- [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]] (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Galaxy at War]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Ask Lobot]]" — [[Star Wars Insider 119|*Star Wars Insider* 119]] (Indirect mention only)
+- *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]* (Indirect mention only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Dashade](https://web.archive.org/web/20100326081826/http://starwars.com/databank/species/dashade/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/species/dashade/index.html) is defunct)
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Kun, Exar](https://web.archive.org/web/20100326073303/http://starwars.com/databank/character/exarkun/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/exarkun/index.html) is defunct) (Indirect mention only)
 - *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
 
 ## Notes and references

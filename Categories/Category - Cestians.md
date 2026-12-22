@@ -1,17 +1,24 @@
 ---
 title: "Category:Cestians"
+aliases:
+  - "Category:Cestians"
+source: "https://starwars.fandom.com/wiki/Category:Cestians"
+revision: 6071835
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cestians
+Inhabitants of [[Ord Cestus - Legends|Ord Cestus]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (32)
+## Pages in this category (33)
 
 - [[Caiza Quill]]
+- [[Category - X'ting|Category:X'ting]]
 - [[Debbikin the Elder]]
 - [[Debbikin the Young]]
 - [[Filian]]

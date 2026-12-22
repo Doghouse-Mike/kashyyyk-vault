@@ -3,8 +3,8 @@ title: "Jango Fett's apartment/Legends"
 aliases:
   - "Jango Fett's apartment/Legends"
 source: "https://starwars.fandom.com/wiki/Jango_Fett's_apartment/Legends"
-revision: 15802037
-archived: 2026-12-02
+revision: 15901519
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Tipoca City locations]]"
@@ -43,6 +43,7 @@ Jango Fett's apartment was created for the [[Prequel trilogy|prequel trilogy]] f
 
 - *[[Jango Fett - Bounty Hunter|Jango Fett: Bounty Hunter]]*
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+- *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
 
 ### Non-canon appearances
 

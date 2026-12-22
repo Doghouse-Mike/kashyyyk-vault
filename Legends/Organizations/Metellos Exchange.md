@@ -1,8 +1,8 @@
 ---
 title: "Metellos Exchange"
 source: "https://starwars.fandom.com/wiki/Metellos_Exchange"
-revision: 15648299
-archived: 2026-12-02
+revision: 15893654
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Markets]]"
@@ -89,4 +89,4 @@ Miller created the Metellos Exchange to show readers places in the *[[Star Wars]
 
 [^KotOR37-1]: [[Knights of the Old Republic 37|*Knights of the Old Republic* 37]]
 [^KotOR36-2]: [[Knights of the Old Republic 36|*Knights of the Old Republic* 36]]
-[^JJM36-3]: [*Star Wars: Knights of the Old Republic #36*](https://www.farawaypress.com/comics/swknights/swkotor36.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922111138/https://www.farawaypress.com/comics/swknights/swkotor36.html))
+[^JJM36-3]: [*Star Wars: Knights of the Old Republic #36*](https://www.farawaypress.com/comics/swknights/swkotor36.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160314121429/https://www.farawaypress.com/comics/swknights/swkotor36.html))

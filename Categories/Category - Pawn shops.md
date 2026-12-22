@@ -1,11 +1,16 @@
 ---
 title: "Category:Pawn shops"
+aliases:
+  - "Category:Pawn shops"
+source: "https://starwars.fandom.com/wiki/Category:Pawn_shops"
+revision: 9342340
+archived: 2026-12-22
+categories:
+  - "[[Category - Businesses]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Pawn shops
+Pawn shops.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

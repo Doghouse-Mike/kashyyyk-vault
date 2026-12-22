@@ -1,8 +1,8 @@
 ---
 title: "Clegg Holdfast's Podracer"
 source: "https://starwars.fandom.com/wiki/Clegg_Holdfast's_Podracer"
-revision: 15879373
-archived: 2026-12-02
+revision: 15890569
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Personal podracers]]"
@@ -40,6 +40,7 @@ tags:
 ## Appearances
 
 - [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] (First appearance)
+- *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
 
 ## Sources
 

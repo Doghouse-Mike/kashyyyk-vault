@@ -1,9 +1,10 @@
 ---
 title: "Rescue beacon"
 source: "https://starwars.fandom.com/wiki/Rescue_beacon"
-revision: 13841777
-archived: 2026-12-03
+revision: 15895984
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Survival gear]]"
 counterpart: "[[Rescue beacon - Legends]]"

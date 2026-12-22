@@ -1,11 +1,20 @@
 ---
 title: "Category:K-A0S' grafted twin shields"
+aliases:
+  - "Category:K-A0S' grafted twin shields"
+source: "https://starwars.fandom.com/wiki/Category:K-A0S'_grafted_twin_shields"
+revision: 15438695
+archived: 2026-12-22
+categories:
+  - "[[Category - Hunters of the Outer Rim weapons]]"
+  - "[[Category - Melee weaponry]]"
+  - "[[Category - Shields]]"
+kind: "Weapons"
+weapon_class: "Melee"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# K-A0S' grafted twin shields
+This category is for [[Grafted Twin Shields|grafted twin]] [[Shield (physical armor)|shields]] owned by the [[KX-series security droid]] [[Hunter (Grand Arena)|Hunter]] [[K-A0S]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,16 +1,48 @@
 ---
 title: "Category:Marvel Comics trade paperbacks"
+aliases:
+  - "Category:Marvel Comics trade paperbacks"
+source: "https://starwars.fandom.com/wiki/Category:Marvel_Comics_trade_paperbacks"
+revision: 14216899
+archived: 2026-12-22
+categories:
+  - "[[Category - Marvel Comics products]]"
+  - "[[Category - Trade paperbacks by publisher]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+*[[Star Wars]]* [[Star Wars comic books|comic-book]] trade paperbacks from [[Marvel Comics]]
 
-# Marvel Comics trade paperbacks
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Marvel_Comics-%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%91%E1%83%98%E1%83%9A%E1%83%A7%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%99%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Marvel_Comics_ticari_ciltsizleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (82)
+## Pages in this category (102)
 
+- [[Category - Color Your Own Star Wars|Category:Color Your Own Star Wars]]
+- [[Category - Epic Collection|Category:Epic Collection]]
+- [[Category - Marvel Illustrated Books|Category:Marvel Illustrated Books]]
+- [[Category - Star Wars (2015) trade paperbacks|Category:Star Wars (2015) trade paperbacks]]
+- [[Category - Star Wars (2020) trade paperbacks|Category:Star Wars (2020) trade paperbacks]]
+- [[Category - Star Wars (2025) trade paperbacks|Category:Star Wars (2025) trade paperbacks]]
+- [[Category - Star Wars - Bounty Hunters trade paperbacks|Category:Star Wars: Bounty Hunters trade paperbacks]]
+- [[Category - Star Wars - Darth Vader (2015) trade paperbacks|Category:Star Wars: Darth Vader (2015) trade paperbacks]]
+- [[Category - Star Wars - Darth Vader (2017) trade paperbacks|Category:Star Wars: Darth Vader (2017) trade paperbacks]]
+- [[Category - Star Wars - Darth Vader (2020) trade paperbacks|Category:Star Wars: Darth Vader (2020) trade paperbacks]]
+- [[Category - Star Wars - Doctor Aphra (2016) trade paperbacks|Category:Star Wars: Doctor Aphra (2016) trade paperbacks]]
+- [[Category - Star Wars - Doctor Aphra (2020) trade paperbacks|Category:Star Wars: Doctor Aphra (2020) trade paperbacks]]
+- [[Category - Star Wars - Doctor Aphra – Chaos Agent trade paperbacks|Category:Star Wars: Doctor Aphra – Chaos Agent trade paperbacks]]
+- [[Category - Star Wars - Jedi Knights trade paperbacks|Category:Star Wars: Jedi Knights trade paperbacks]]
+- [[Category - Star Wars - Kanan trade paperbacks|Category:Star Wars: Kanan trade paperbacks]]
+- [[Category - Star Wars - Legacy of Vader trade paperbacks|Category:Star Wars: Legacy of Vader trade paperbacks]]
+- [[Category - Star Wars - Poe Dameron trade paperbacks|Category:Star Wars: Poe Dameron trade paperbacks]]
+- [[Category - Star Wars - The High Republic (2021) trade paperbacks|Category:Star Wars: The High Republic (2021) trade paperbacks]]
+- [[Category - Star Wars - The High Republic (2022) trade paperbacks|Category:Star Wars: The High Republic (2022) trade paperbacks]]
+- [[Category - Star Wars - The High Republic (2023) trade paperbacks|Category:Star Wars: The High Republic (2023) trade paperbacks]]
 - [[Solo - A Star Wars Story Adaptation (trade paperback)|Solo: A Star Wars Story Adaptation (trade paperback)]]
 - [[Star Wars Legends - Boba Fett – Blood Ties|Star Wars Legends: Boba Fett – Blood Ties]]
 - [[Star Wars Legends - Forever Crimson|Star Wars Legends: Forever Crimson]]

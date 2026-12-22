@@ -1,11 +1,18 @@
 ---
 title: "Category:Jenets"
+aliases:
+  - "Category:Jenets"
+source: "https://starwars.fandom.com/wiki/Category:Jenets"
+revision: 12001129
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Jenet culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jenets
+This category is for [[Jenet - Legends|Jenets]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

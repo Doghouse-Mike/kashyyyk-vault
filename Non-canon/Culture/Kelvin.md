@@ -1,8 +1,8 @@
 ---
 title: "Kelvin"
 source: "https://starwars.fandom.com/wiki/Kelvin"
-revision: 15639997
-archived: 2026-12-02
+revision: 15894594
+archived: 2026-12-21
 categories:
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Units of temperature measurement]]"
@@ -15,7 +15,7 @@ tags:
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

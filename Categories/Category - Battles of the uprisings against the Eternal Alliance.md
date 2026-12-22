@@ -1,11 +1,17 @@
 ---
 title: "Category:Battles of the uprisings against the Eternal Alliance"
+aliases:
+  - "Category:Battles of the uprisings against the Eternal Alliance"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_uprisings_against_the_Eternal_Alliance"
+revision: 15899036
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of the Sith Wars (3600s BBY)]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the uprisings against the Eternal Alliance
+This category is for battles of the [[Uprisings against the Eternal Alliance|uprisings against the Eternal Alliance]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

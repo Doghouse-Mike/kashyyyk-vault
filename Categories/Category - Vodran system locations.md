@@ -1,11 +1,17 @@
 ---
 title: "Category:Vodran system locations"
+aliases:
+  - "Category:Vodran system locations"
+source: "https://starwars.fandom.com/wiki/Category:Vodran_system_locations"
+revision: 15145201
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Si'Klaata Cluster locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vodran system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

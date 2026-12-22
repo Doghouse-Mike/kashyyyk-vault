@@ -1,8 +1,8 @@
 ---
 title: "Horville"
 source: "https://starwars.fandom.com/wiki/Horville"
-revision: 15269522
-archived: 2026-12-02
+revision: 15887594
+archived: 2026-12-21
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Endorians]]"
@@ -50,7 +50,7 @@ tags:
 
 Horville presents his Hut of Horrors.
 
-Horville was an [[Alien - Legends|alien]] individual who ran an attraction known as [[Horville's Hut of Horrors]] on the [[Endor - Legends|Forest Moon of Endor]]. [[Standard year - Legends|Years]] before[^HHoH-1] [[3 ABY - Legends|3 ABY]],[^Date-2] the hut was visited by the [[Ewok - Legends|Ewoks]] [[Widdle Warrick - Legends|Willy]] and [[Weechee Warrick]], the former of whom was frightened to the extent of having trouble [[Sleep - Legends|sleeping]] for a [[Standard week - Legends|week]].[^HHoH-1] In 3 [[Galactic Standard Calendar|ABY]],[^Date-2] Horville brought the Hut of Horrors to a [[Bright Tree Fête|carnival]] in [[Bright Tree Village - Legends|Bright Tree Village]].[^HHoH-1]
+Horville was an [[Alien - Legends|alien]] individual who ran an attraction known as [[Horville's Hut of Horrors]] on the [[Endor - Legends|Forest Moon of Endor]]. [[Standard year - Legends|Years]] before[^HHoH-1] [[3 ABY - Legends|3 ABY]],[^Date-2] the hut was visited by the [[Ewok - Legends|Ewoks]] [[Widdle Warrick - Legends|Willy]] and [[Weechee Warrick]], the former of whom was frightened to the extent of having trouble [[Sleep - Legends|sleeping]] for a [[Standard week - Legends|week]].[^HHoH-1] In 3 [[Galactic Standard Calendar|ABY]],[^Date-2] Horville brought the Hut of Horrors to a [[Unidentified Ewok carnival|carnival]] in [[Bright Tree Village - Legends|Bright Tree Village]].[^HHoH-1]
 
 During the [[Circus - Legends|carnival]], Horville's business was visited by the [[Youngling - Legends|young]] Ewoks [[Wicket Wystri Warrick - Legends|Wicket Warrick]], [[Kneesaa a Jari Kintaka - Legends|Kneesaa a Jari Kintaka]], [[Teebo - Legends|Teebo]], and [[Latara - Legends|Latara]], who had been tasked with bringing their [[Wokling - Legends|wokling]] siblings to see the [[Tumble Bunny]] show. After being fed up with the show being boring, they went to the hut in search of something more fun. Horville stepped outside to welcome them, which startled Warrick and caused the rest of the Ewoks to scream. Horville then commended them for choosing the attraction, calling it the right place for one seeking excitement and horror, and also gave a self introduction and introduced the hut.[^HHoH-1]
 

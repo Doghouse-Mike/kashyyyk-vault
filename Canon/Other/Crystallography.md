@@ -1,8 +1,8 @@
 ---
 title: "Crystallography"
 source: "https://starwars.fandom.com/wiki/Crystallography"
-revision: 15033887
-archived: 2026-12-02
+revision: 15890593
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Scientific specialties]]"
@@ -10,7 +10,7 @@ continuity: "Canon"
 tags:
   - fandom/starwars
 ---
-**Crystallography** was the the study of [[Crystal|crystals]], most prominently [[Kyber crystal|kyber crystals]]. [[Galen Walton Erso]] was known for his many discoveries as a [[Crystallographer|crystallographer]].[^Catalyst-1]
+**Crystallography** was the study of [[Crystal|crystals]], most prominently [[Kyber crystal|kyber crystals]]. [[Galen Walton Erso]] was known for his many discoveries as a [[Crystallographer|crystallographer]].[^Catalyst-1]
 
 ## Appearances
 

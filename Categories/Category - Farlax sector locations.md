@@ -1,17 +1,27 @@
 ---
 title: "Category:Farlax sector locations"
+aliases:
+  - "Category:Farlax sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Farlax_sector_locations"
+revision: 14863005
+archived: 2026-12-21
+categories:
+  - "[[Category - Core Worlds locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Farlax sector locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (90)
+## Pages in this category (94)
 
 - [[Black Nine]]
+- [[Category - Doornik-628 system locations|Category:Doornik-628 system locations]]
+- [[Category - N'zoth system locations|Category:N'zoth system locations]]
+- [[Category - Polneye locations|Category:Polneye locations]]
+- [[Category - Utos system locations|Category:Utos system locations]]
 - [[Dandalas]]
 - [[Dandalas system]]
 - [[Dandalas system - Legends|Dandalas system/Legends]]

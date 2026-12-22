@@ -3,8 +3,8 @@ title: "Data-tape/Legends"
 aliases:
   - "Data-tape/Legends"
 source: "https://starwars.fandom.com/wiki/Data-tape/Legends"
-revision: 15731506
-archived: 2026-12-02
+revision: 15887451
+archived: 2026-12-21
 categories:
   - "[[Category - Data storage mediums]]"
   - "[[Category - Legends articles]]"
@@ -54,6 +54,7 @@ The use of the word "tapes" in [[Star Wars - Episode IV A New Hope|*A New Hope*]
 - *[[Battle for the Golden Sun]]*
 - [[Star Wars (1977) 74|*Star Wars* (1977) 74]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 5 - Fool's Bounty|Star Wars: A Long Time Ago... Volume 5: Fool's Bounty]]*) (Mentioned only)
 - [[Star Wars (1977) 80|*Star Wars* (1977) 80]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 5 - Fool's Bounty|Star Wars: A Long Time Ago... Volume 5: Fool's Bounty]]*)
+- *[[The Rise and Fall of Darth Vader]]* (Mentioned only)
 - ![DSCheader|56](https://static.wikia.nocookie.net/starwars/images/0/03/DSCheader.png/revision/latest/scale-to-width-down/800)
 
    "[[The Masters of Exocron]]" — *[[The Kathol Outback]]* (Reprinted and collected in *[[The DarkStryder Campaign, Deluxe]]*)

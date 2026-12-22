@@ -3,8 +3,8 @@ title: "Make It Stop"
 aliases:
   - "Rosh ne luts"
 source: "https://starwars.fandom.com/wiki/Make_It_Stop"
-revision: 15840032
-archived: 2026-12-02
+revision: 15899358
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -28,7 +28,7 @@ tags:
 > | Director(s) | [[Alonso Ruizpalacios]][^Trailer-News-1] |
 > | Writer(s) | [[Tom Bissell]][^Trailer-News-1] |
 > | **Episode chronology** | |
-> | Timeline | [[1 BBY]][^Date-3] |
+> | Timeline | • [[1 BBY]][^Date-3]<br>• c. [[18 BBY]] (flashback)[^Break-Down-4] |
 > | Prior episode | "[[Welcome to the Rebellion]]"[^Trailer-News-1] |
 > | Next episode | "[[Who Else Knows_\|Who Else Knows?]]"[^Trailer-News-1] |
 
@@ -215,6 +215,7 @@ Miscellanea
 [^Trailer-News-1]: [First *Andor A Star Wars Story* Teaser Trailer and Poster Revealed](https://www.starwars.com/news/andor-season-2-teaser-trailer-key-art-reveal) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250306002550/https://www.starwars.com/news/andor-season-2-teaser-trailer-key-art-reveal))
 [^Episode-2]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "**Make It Stop**"
 [^Date-3]: "**Make It Stop**" dates itself to [[1 BBY]].
+[^Break-Down-4]: [*Andor*'s Stellan Skarsgård and Elizabeth Dulau Break Down Luthen and Kleya](https://www.starwars.com/news/andor-season-2-interview-stellan-skarsgard-elizabeth-dulau) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250523052705/https://www.starwars.com/news/andor-season-2-interview-stellan-skarsgard-elizabeth-dulau))
 
 ## External links
 

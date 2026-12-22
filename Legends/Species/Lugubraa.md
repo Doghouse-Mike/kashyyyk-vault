@@ -1,8 +1,8 @@
 ---
 title: "Lugubraa"
 source: "https://starwars.fandom.com/wiki/Lugubraa"
-revision: 15553576
-archived: 2026-12-02
+revision: 15905932
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Unknown Regions sentient species]]"
@@ -64,7 +64,7 @@ Lugubraa, whether alone or in a horde of hundreds, were driven by little more th
 
 Many governments and organizations across the Unknown Regions used Lugubraa mercenaries, and they were well known for their loyalty, tenacity, and deadliness. A Lugubraa would often find themselves used in one of several ways. The most obvious use was as soldiers—indeed, their overwhelming numbers and voracity led many generals to use them idly, throwing them into battle in suicide waves. They were also of use as guards and sentries, as they were able to stand at attention for days on end. Some corporations and governments mandated that visitors to their systems or planets be accompanied by a Lugubraa guard at all times. The organization would tell the visitors this was for their protection, but it was truly to keep the visitors under constant watch. Sometimes the visitors would even be required to feed and lodge the Lugubraa guard aboard their ship, if they were traveling from planet to planet. Lugubraa were so common in the Unknown Regions that they could be found at almost any stellar-class [[Spaceport - Legends|starport]].
 
-Lugubraa would rarely wear any clothing, unless provided by their employer or elders. In that case, it would consist of little more than metal or [[Plastoid - Legends|plastoid]] armor. Because of their essential blindness, Lugubraa were terrible shots with ranged weapons like [[Blaster - Legends|blasters]], and their employers would rarely provide them with anything more than a [[Spear - Legends|spear]] or [[Power lance|power lance]]. If more deadly weapons were needed, they would be given [[Flamethrower - Legends|flamethrowers]] or [[Sonic blaster - Legends|sonic blasters]], which would cut down wide swaths of enemies without aiming.
+Lugubraa would rarely wear any clothing, unless provided by their employer or elders. In that case, it would consist of little more than metal or [[Plastoid - Legends|plastoid]] armor. Because of their essential blindness, Lugubraa were terrible shots with ranged weapons like [[Blaster - Legends|blasters]], and their employers would rarely provide them with anything more than a [[Spear - Legends|spear]] or [[Power lance - Legends|power lance]]. If more deadly weapons were needed, they would be given [[Flamethrower - Legends|flamethrowers]] or [[Sonic blaster - Legends|sonic blasters]], which would cut down wide swaths of enemies without aiming.
 
 They spoke their native language, [[Lugubraal]], but were able to speak many others as well, including trade languages of the Unknown Regions such as [[Sy Bisti - Legends|Sy Bisti]] and [[Rammocate]].
 
@@ -89,4 +89,4 @@ The Croke, while engaging in a vicious [[Croke civil war|civil war]] among their
 [^The-Essential-Atlas-3]: *[[The Essential Atlas]]*
 
 - Related categories:
-- Lugubraa
+- [[Category - Lugubraa|Lugubraa]]

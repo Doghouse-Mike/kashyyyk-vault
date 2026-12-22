@@ -9,8 +9,8 @@ aliases:
   - "Zayn"
   - "Zayne"
 source: "https://starwars.fandom.com/wiki/Zayne_Carrick"
-revision: 15810710
-archived: 2026-12-03
+revision: 15893482
+archived: 2026-12-21
 categories:
   - "[[Category - Former Jedi]]"
   - "[[Category - Hidden Beks]]"
@@ -883,7 +883,7 @@ In a series of Twitter posts, John Jackson Miller drew connections between vario
 [^KotOR-26-34]: [[Knights of the Old Republic 26|*Knights of the Old Republic* 26]]
 [^KotOR-28-35]: [[Knights of the Old Republic 28|*Knights of the Old Republic* 28]]
 [^KotOR-31-36]: [[Knights of the Old Republic 31|*Knights of the Old Republic* 31]]
-[^KotOR-31-notes-37]: [*Star Wars: Knights of the Old Republic #31*](https://www.farawaypress.com/comics/swknights/swkotor31.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211073430/https://www.farawaypress.com/comics/swknights/swkotor31.html))
+[^KotOR-31-notes-37]: [*Star Wars: Knights of the Old Republic #31*](https://www.farawaypress.com/comics/swknights/swkotor31.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211073430/https://www.farawaypress.com/comics/swknights/swkotor31.html))
 [^KotOR-30-38]: [[Knights of the Old Republic 30|*Knights of the Old Republic* 30]]
 [^KotOR-29-39]: [[Knights of the Old Republic 29|*Knights of the Old Republic* 29]]
 [^KotOR-32-40]: [[Knights of the Old Republic 32|*Knights of the Old Republic* 32]]
@@ -913,7 +913,7 @@ In a series of Twitter posts, John Jackson Miller drew connections between vario
 [^Lightsabre-64]: [The Lightsabre Interview: John Jackson Miller](http://lightsabre.co.uk/Interviews/johnjacksonmillerinterview.htm) on lightsabre.co.uk ([backup link](https://web.archive.org/web/20071018121259/http://lightsabre.co.uk/Interviews/johnjacksonmillerinterview.htm))
 [^Miller-model-65]: [[John Jackson Miller]] ([@jjmfaraway](https://twitter.com/jjmfaraway)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jjmfaraway/status/1773079503922770229)): "More generally, when you have lesser-known characters drawn by artists who don't also draw the interiors, they tend to be less on-model. Zayne would go from meek to muscular, and Gryph was all over the place. Covers by interior artists like Brian and Dustin were always on-model." ([backup link](https://megalodon.jp/2026-1130-2259-45/https://x.com:443/jjmfaraway/status/1773079503922770229))
 [^Miller-cover-66]: [[John Jackson Miller]] ([@jjmfaraway](https://twitter.com/jjmfaraway)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jjmfaraway/status/1773077241519374623)): "I had no input — writers rarely did. There's a nearly identical one less than a year later, depicting a similar scene which never appeared. Such covers were a common trope in comics for decades, enough that the Overstreet Price Guide would call attention to them in its listings." ([backup link](https://megalodon.jp/2026-1130-2259-43/https://x.com:443/jjmfaraway/status/1773077241519374623))
-[^Faraway-67]: [*Star Wars: Knights of the Old Republic #6*](https://www.farawaypress.com/comics/swknights/swkotor06.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211073441/https://www.farawaypress.com/comics/swknights/swkotor06.html))
+[^Faraway-67]: [*Star Wars: Knights of the Old Republic #6*](https://www.farawaypress.com/comics/swknights/swkotor06.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211073441/https://www.farawaypress.com/comics/swknights/swkotor06.html))
 [^DHBoards-68]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [KNIGHTS of the OLD REPUBLIC #8 - The doctor will see you now](https://web.archive.org/web/20071103225731/http://www.darkhorse.com/boards/viewtopic.php?p=137854#137854) by [[Dustin Weaver]] on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[November 4]], [[2006]]): "You got me. I'm a Slater fan. I do base my Zayne on a young Christian Slater... except Zayne's not nearly as cool. I don't really use any photo reference, I just think of how Slater looks. It's not as if I'm drawing a likeness, he's really just inspiration. But I have to admit I hadn't noticed how much Slater in Robin Hood looks like Zayne. It's the costume. If his hair was just a bit shorter, he was a little younger, and he was a little less cool he would be how I envision Zayne."  ([original site](http://www.darkhorse.com/boards/viewtopic.php?p=137854#137854) is defunct)
 [^Carrick-Hall-69]: John Jackson Miller ([@jjmfaraway](https://twitter.com/jjmfaraway)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jjmfaraway/status/1312612230412763136)): "The University of Tennessee has a courtyard surrounded by high-rise residence halls. Mine, below, was Carrick -- the source of Zayne Carrick's name in my STAR WARS: KNIGHTS OF THE OLD REPUBLIC comics." ([backup link](https://web.archive.org/web/20201004065810/https://twitter.com/jjmfaraway/status/1312612230412763136))
 [^Emporis-70]: [South Carrick Hall](https://www.emporis.com/buildings/200195/south-carrick-hall-knoxville-tn-usa) on emporis.com ([backup link](https://web.archive.org/web/20211016010801/https://www.emporis.com/buildings/200195/south-carrick-hall-knoxville-tn-usa))

@@ -5,8 +5,8 @@ aliases:
   - "Gordian Reach sector/Legends"
   - "Yavin sector"
 source: "https://starwars.fandom.com/wiki/Gordian_Reach/Legends"
-revision: 15869540
-archived: 2026-12-02
+revision: 15905809
+archived: 2026-12-21
 categories:
   - "[[Category - Bright Jewel Oversector]]"
   - "[[Category - Legends articles]]"
@@ -69,7 +69,7 @@ tags:
 > | Trade routes | • [[Ardan Cross]][^TEA-1]<br>• [[Bronsoon–Maridun hyperspace route]][^TEA-1]<br>• [[Feena Run]][^TEA-1]<br>• [[Junction-Tierell Loop - Legends\|Junction-Tierell Loop]][^TEA-1]<br>• [[Korphir Trace]][^TEA-1]<br>• [[Pinooran Spur - Legends\|Pinooran Spur]][^TEA-1]<br>• [[Wetyin's Way]][^TEA-1]<br>• [[Yavin Bypass - Legends\|Yavin Bypass]][^TEA-1] |
 > | Other objects | [[Vallusk Cluster - Legends\|Vallusk Cluster]][^TEA-1] |
 > | **Societal information** | |
-> | Native species | • [[Arkudan]]<br>• [[B'trillan]]<br>• [[Bagmim]]<br>• [[Barisoni]]<br>• [[Unidentified Betshish species\|Betshishi]]<br>• [[Bronsoon]]<br>• [[Gerb]]<br>• [[Kli'aari]]<br>• [[Korphiri]]<br>• [[Kushiban]]<br>• [[Mannovan]]<br>• [[Melodie]]<br>• [[Povanarian]]<br>• [[Selitan]]<br>• [[Slith]]<br>• [[Tarron Neb's species]]<br>• [[Trinovate]] |
+> | Native species | • [[Arkudan - Legends\|Arkudan]]<br>• [[B'trillan]]<br>• [[Bagmim]]<br>• [[Barisoni]]<br>• [[Unidentified Betshish species\|Betshishi]]<br>• [[Bronsoon]]<br>• [[Gerb]]<br>• [[Kli'aari]]<br>• [[Korphiri]]<br>• [[Kushiban]]<br>• [[Mannovan]]<br>• [[Melodie]]<br>• [[Povanarian]]<br>• [[Selitan]]<br>• [[Slith]]<br>• [[Tarron Neb's species]]<br>• [[Trinovate]] |
 > | Sector capital | [[Torque]][^TEA-1] |
 > | Affiliation | • [[400100500260026]]<br>• [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]]<br>• [[Zsinj's Empire]] |
 > | **Sector battles** | |
@@ -103,9 +103,9 @@ The Reach also included the territory of [[400100500260026]] and the [[Vallusk C
 
 ## History
 
-The worlds of the [[Back Reach]] as far as [[Troos]] were part of [[Xim's empire]] from [[25,116 BBY]].[^TEA-1] When the [[Sith Lord - Legends|Sith Lord]] [[Naga Sadow - Legends|Naga Sadow]] escaped from the [[Galactic Republic - Legends|Galactic Republic's]] forces towards the end of the [[Great Hyperspace War - Legends|Great Hyperspace War]] in [[5000 BBY - Legends|5000 BBY]], he hid in what became known as the Gordian Reach, on the [[Moon - Legends|moon]] [[Yavin 4 - Legends|Yavin 4]] of the [[Yavin system - Legends|Yavin system]].[^TFotSE-8]
+The worlds of the [[Back Reach]] as far as [[Troos]] were part of [[Xim's empire]] from [[25,116 BBY]]. In [[5000 BBY - Legends|5000 BBY]],[^TEA-1] when the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Naga Sadow - Legends|Naga Sadow]] escaped from the [[Galactic Republic - Legends|Galactic Republic's]] forces towards the end of the [[Great Hyperspace War - Legends|Great Hyperspace War]], he hid on the [[Moon - Legends|moon]] [[Yavin 4 - Legends|Yavin 4]][^TFotSE-8] of the [[Yavin system - Legends|Yavin system]], in what what would become known as the Gordian Reach.[^TEA-1]
 
-A millennium later, the Sith Lord [[Exar Kun - Legends|Exar Kun]] used the temples Sadow built as his personal base during the [[Great Sith War - Legends|Great Sith War]].[^DLotS-9] In [[3955 BBY]], [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Tol Cressa]] assigned a [[G0-T0 infrastructure planning system]] to restore the area to its former glory. However the droids began a bloody coup, setting themselves up as dictators and seizing all 16 habitable worlds. After millions were slaughtered, Cressa sent a military task force to deal with the rogue droids.[^TNEGtD-10] In the aftermath of the [[Old Sith Wars]], the [[Jedi Order - Legends|Jedi Order]] expunged all records of the [[Yavin system - Legends|Yavin system]].[^TEA-1]
+A millennium later, the Dark Lord of the Sith [[Exar Kun - Legends|Exar Kun]] used the [[Great Temple - Legends|Great Temple]] of Yavin 4 as his base during the [[Great Sith War - Legends|Great Sith War]].[^Sith-War-9] In [[3955 BBY]], [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Tol Cressa]] assigned a [[G0-T0 infrastructure planning system]] to restore the area to its former glory. However the droids began a bloody coup, setting themselves up as dictators and seizing all 16 habitable worlds. After millions were slaughtered, Cressa sent a military task force to deal with the rogue droids.[^TNEGtD-10] In the aftermath of the [[Old Sith Wars]], the [[Jedi Order - Legends|Jedi Order]] expunged all records of the [[Yavin system - Legends|Yavin system]].[^TEA-1]
 
 After the [[Hydian Way - Legends|Hydian Way]] was charted by [[Freia Kallea - Legends|Freia Kallea]] in [[3693 BBY]], scouts and settlers moving north up the [[Super-hyperroute - Legends|super-hyperroute]] and the [[Praedium|praediums]] branching off it rediscovered the region. One such hyperlane, the [[Gordian Reach (hyperspace route)|Gordian Reach]], stretched from the [[Feriae Junction - Legends|Feriae Junction]] on the Hydian Way to [[Belderone - Legends|Belderone]] beyond the [[Perlemian Trade Route - Legends|Perlemian Trade Route]] Rimward of the [[Cron Drift - Legends|Cron Drift]]. Briefly a significant hyperroute in the Outer Rim, shifting stars eventually erased the route, though the arc of thousands of star systems along the old route was still sometimes called that by [[Spacer - Legends|spacers]] by the the [[Rise of the Empire era]]. By [[22 BBY - Legends|22 BBY]], the Gordian Reach had been reduced to a minor route that gave its name to an unremarkable sector of motley [[Factory world - Legends|factory worlds]], [[Mining - Legends|mining]] installations, and lightly-populated colonies.[^TEA-1]
 
@@ -136,8 +136,8 @@ After the [[Battle of Endor - Legends|Battle of Endor]], the populations of many
 [^Onslaught-5]: *[[Onslaught at Arda I]]*
 [^ALAWL-6]: "[[As Long As We Live|As Long As We Live...]]"
 [^SW1977-25-7]: [[Star Wars (1977) 25|*Star Wars* (1977) 25]]
-[^TFotSE-8]: ° *[[Star Wars - Tales of the Jedi – The Fall of the Sith Empire|Star Wars: Tales of the Jedi – The Fall of the Sith Empire]]*
-[^DLotS-9]: ° *[[Star Wars - Tales of the Jedi – Dark Lords of the Sith|Star Wars: Tales of the Jedi – Dark Lords of the Sith]]*
+[^TFotSE-8]: [[Tales of the Jedi – The Fall of the Sith Empire 5|*Tales of the Jedi – The Fall of the Sith Empire* 5]]
+[^Sith-War-9]: [[Tales of the Jedi – The Sith War 4|*Tales of the Jedi – The Sith War* 4]]
 [^TNEGtD-10]: *[[The New Essential Guide to Droids]]*
 [^CW18-11]: ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]* — "[[Chapter 18 (Star Wars - Clone Wars)|Chapter 18]]"
 [^GI-12]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Grievous Intrigue]]"
@@ -153,4 +153,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Gordian_Reach/Legends)
 
 - Related categories:
-- Gordian Reach locations
+- [[Category - Gordian Reach locations|Gordian Reach locations]]

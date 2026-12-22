@@ -1,11 +1,18 @@
 ---
 title: "Category:Mining asteroids"
+aliases:
+  - "Category:Mining asteroids"
+source: "https://starwars.fandom.com/wiki/Category:Mining_asteroids"
+revision: 14719404
+archived: 2026-12-22
+categories:
+  - "[[Category - Asteroids by designation]]"
+  - "[[Category - Mining astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mining asteroids
+This category is for [[Asteroid|asteroids]] used for [[Mining|mining]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

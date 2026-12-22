@@ -5,8 +5,8 @@ aliases:
   - "Jedi Academy: The School Strikes Back"
   - "The Principal Strikes Back"
 source: "https://starwars.fandom.com/wiki/Jedi_Academy:_The_Principal_Strikes_Back"
-revision: 15561907
-archived: 2026-12-02
+revision: 15906610
+archived: 2026-12-21
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Non-canon Legends media]]"
@@ -60,7 +60,7 @@ tags:
 
 Characters
 
-| - Elara Ayres - Aria Catara - Chaba-Down (appears in comic) - Cooke - Devion (First appearance) - Coleman Flytrap - Coleman Flytrap's Father (appears on screen) - Huttfield (appears in comic) - Tyn Jarsu (First mentioned) - [[Dexter Jettster]] (appears on screen) - Gary Jettster - [[Kitmum]] - Zavyer Kroff - [[Lackbar]] - [[Mar (principal)\|Mar]] - Emmett Maxfield - [[Zachary O'Halleran]] - [[Zachary O'Halleran's father]] (Mentioned only) - P-10 - [[Maya Phoenix]] - [[Russell (Obroa-skai)\|Russell]] - [[RW-22]] - [[Christina Starspeeder]] - [[Victor Starspeeder]] - [[Victor Starspeeder's mother]] - [[T-P3O]] - Tessen (First appearance) (appears on screen) - [[Edward Starspeeder\|Krio Vin]] (Appears in drawing) - [[Yoda - Legends\|Yoda]] - Zefyr |
+| - Elara Ayres - Aria Catara - Chaba-Down (appears in comic) - Cooke - Devion (First appearance) - Coleman Flytrap - Coleman Flytrap's Father (appears on screen) - Huttfield (appears in comic) - Tyn Jarsu (First mentioned) - [[Dexter Jettster - Legends\|Dexter Jettster]] (appears on screen) - Gary Jettster - [[Kitmum]] - Zavyer Kroff - [[Lackbar]] - [[Mar (principal)\|Mar]] - Emmett Maxfield - [[Zachary O'Halleran]] - [[Zachary O'Halleran's father]] (Mentioned only) - P-10 - [[Maya Phoenix]] - [[Russell (Obroa-skai)\|Russell]] - [[RW-22]] - [[Christina Starspeeder]] - [[Victor Starspeeder]] - [[Victor Starspeeder's mother]] - [[T-P3O]] - Tessen (First appearance) (appears on screen) - [[Edward Starspeeder\|Krio Vin]] (Appears in drawing) - [[Yoda - Legends\|Yoda]] - Zefyr |
 | --- |
 
 Organisms

@@ -1,8 +1,8 @@
 ---
 title: "The Art of Ralph McQuarrie"
 source: "https://starwars.fandom.com/wiki/The_Art_of_Ralph_McQuarrie"
-revision: 15698023
-archived: 2026-12-03
+revision: 15897002
+archived: 2026-12-21
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Legends art books]]"

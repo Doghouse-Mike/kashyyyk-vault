@@ -3,9 +3,10 @@ title: "Rescue beacon/Legends"
 aliases:
   - "Rescue beacon/Legends"
 source: "https://starwars.fandom.com/wiki/Rescue_beacon/Legends"
-revision: 15879588
-archived: 2026-12-03
+revision: 15895986
+archived: 2026-12-21
 categories:
+  - "[[Category - Beacon types]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Survival gear]]"
 counterpart: "[[Rescue beacon]]"

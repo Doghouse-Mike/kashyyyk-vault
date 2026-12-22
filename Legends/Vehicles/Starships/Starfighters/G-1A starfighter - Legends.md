@@ -3,16 +3,17 @@ title: "G-1A starfighter/Legends"
 aliases:
   - "G-1A starfighter/Legends"
   - "G-1A Transport"
+  - "G-1A heavy starfighter/Legends"
   - "G-1A space transport"
   - "G-1A transport"
 source: "https://starwars.fandom.com/wiki/G-1A_starfighter/Legends"
-revision: 15767595
-archived: 2026-12-02
+revision: 15895880
+archived: 2026-12-21
 categories:
   - "[[Category - Byblos Drive Yards products]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Starfighter classes]]"
-counterpart: "[[G-1A starfighter]]"
+counterpart: "[[G-1A heavy starfighter]]"
 type: "Starfighter"
 manufacturer:
   - "[[Byblos Drive Yards - Legends]]"
@@ -26,7 +27,7 @@ ship_class: "Starfighters"
 tags:
   - fandom/starwars
 ---
-**Other version:** [[G-1A starfighter|Canon]]
+**Other version:** [[G-1A heavy starfighter|Canon]]
 
 > [!infobox|starship] G-1A starfighter
 > ![Zuckuss G-1A Starfighter XWM|250](https://static.wikia.nocookie.net/starwars/images/e/ed/Zuckuss_G-1A_Starfighter_XWM.png/revision/latest/scale-to-width-down/800)
@@ -84,4 +85,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/G-1A_y%C4%B1ld%C4%B1z_sava%C5%9F%C3%A7%C4%B1s%C4%B1/Legends)
 
 - Related categories:
-- G-1A starfighters
+- [[Category - G-1A starfighters|G-1A starfighters]]

@@ -1,13 +1,15 @@
 ---
 title: "Hyperspace navigation buoy"
 aliases:
+  - "Hyper buoy"
   - "Hyperspace Navigation Buoy"
+  - "Hyperspace nav buoy"
 source: "https://starwars.fandom.com/wiki/Hyperspace_navigation_buoy"
-revision: 15770596
-archived: 2026-12-02
+revision: 15896646
+archived: 2026-12-21
 categories:
+  - "[[Category - Buoys]]"
   - "[[Category - Holographic technology]]"
-  - "[[Category - Hyperspace navigation buoys]]"
   - "[[Category - Legends articles]]"
 continuity: "Legends"
 kind: "Technology"
@@ -38,5 +40,9 @@ Though the buoy was definitely holographic (lasers passed through it, and it was
 
 - *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]* (First appearance)
 
+## Sources
+
+- [[Star Wars - X-Wing Alliance - Prima's Official Strategy Guide|*Star Wars: X-Wing Alliance*: Prima's Official Strategy Guide]]
+
 - Related categories:
-- Hyperspace navigation buoys
+- [[Category - Hyperspace navigation buoys|Hyperspace navigation buoys]]

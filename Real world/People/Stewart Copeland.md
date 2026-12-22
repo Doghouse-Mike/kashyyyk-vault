@@ -1,8 +1,8 @@
 ---
 title: "Stewart Copeland"
 source: "https://starwars.fandom.com/wiki/Stewart_Copeland"
-revision: 15867626
-archived: 2026-12-03
+revision: 15894511
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - Droids - The Adventures of R2-D2 and C-3PO production staff]]"
 kind: "People"
@@ -20,7 +20,7 @@ tags:
 > | Occupation | Musician, Composer |
 > | Official website | [stewartcopeland.net](http://www.stewartcopeland.net) |
 
-**Stewart Copeland** is a musician who wrote and performed the opening theme song—"[[In Trouble Again]]"—for the [[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|*Star Wars Droids*]] animated television series.
+**Stewart Copeland** is a musician who co-wrote and performed the opening theme song—"[[In Trouble Again]]"—for the [[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|*Star Wars Droids*]] animated television series. His writing partner for the song was musician [[Derek Holt]].
 
 ## Sources
 

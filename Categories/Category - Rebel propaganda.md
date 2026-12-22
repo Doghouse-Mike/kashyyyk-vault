@@ -1,11 +1,21 @@
 ---
 title: "Category:Rebel propaganda"
+aliases:
+  - "Category:Rebel propaganda"
+source: "https://starwars.fandom.com/wiki/Category:Rebel_propaganda"
+revision: 12179466
+archived: 2026-12-22
+categories:
+  - "[[Category - Alliance to Restore the Republic]]"
+  - "[[Category - Propaganda]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Propaganda]] created by the [[Alliance to Restore the Republic|Rebel Alliance]].
 
-# Rebel propaganda
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Asi_propagandas%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

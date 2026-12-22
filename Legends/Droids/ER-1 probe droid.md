@@ -1,8 +1,8 @@
 ---
 title: "ER-1 probe droid"
 source: "https://starwars.fandom.com/wiki/ER-1_probe_droid"
-revision: 14985978
-archived: 2026-12-02
+revision: 15901244
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Probe droid models]]"
@@ -42,11 +42,11 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Naboo (people) - Legends\|Naboo]][^WoTC-1] |
 
-The **ER-1** was a [[Naboo - Legends|Naboo]]-built probe droid designed to operate under extreme [[Temperature - Legends|temperature]] and pressure conditions. [[Repulsorlift - Legends|Repulsorlifts]] provided the ER-1 with mobility, and the model was also outfitted with high-end sensor, recording, and communications devices. The ER-1 carried twelve deployable [[Bioscan - Legends|biosensors]], along with a set of repulsor-powered sensors and recording devices, slaved to the main unit. The peripherals were designed to transmit all data collected back to the droid for analysis.
+The **ER-1** was a [[Naboo - Legends|Naboo]]-built [[Probe droid - Legends|probe droid]] designed to operate under extreme [[Temperature - Legends|temperature]] and pressure conditions. [[Repulsorlift - Legends|Repulsorlifts]] provided the ER-1 with mobility, and the model was also outfitted with high-end [[Sensor - Legends|sensor]], recording, and communications devices. The ER-1 carried twelve deployable [[Bioscan - Legends|biosensors]], along with a set of [[Remote sensor platform|repulsor-powered sensors]] and recording devices, slaved to the main unit. The peripherals were designed to transmit all data collected back to the droid for analysis.[^WoTC-1]
 
-[[Master of Sciences - Legends|Master of Sciences]] [[Graf Zapalo - Legends|Graf Zapalo]] used three ER-1s designated [[ER-1A]], [[ER-1B]] and [[ER-1D]], to help map the planet's mysterious ocean tunnels. A fourth ER-1, carried by a [[Mantaris-class amphibious medium transport|Mantaris Medium Transport]], was dispatched to [[Ohma-D'un - Legends|Ohma-D'un]], where it aided in the colonization efforts.
+[[Master of Sciences - Legends|Master of Sciences]] [[Graf Zapalo - Legends|Graf Zapalo]] used three ER-1s designated [[ER-1A]], [[ER-1B]] and [[ER-1D]], to help map the [[Planet - Legends|planet's]] mysterious [[Ocean - Legends|ocean]] [[Naboo Abyss - Legends|tunnels]]. A fourth ER-1, [[ER-1C]] was dispatched to [[Ohma-D'un - Legends|Ohma-D'un]], where it aided in the colonization efforts.[^WoTC-1]
 
-Much like the [[N-1 starfighter - Legends|N-1 starfighter]], the ER-1 droid was carefully crafted, and therefore was not suitable for mass production. Despite this, [[Serv-O-Droid, Inc|Serv-O-Droid, Inc.]] expressed some interest in the design.
+Much like the [[N-1 starfighter - Legends|N-1 starfighter]], the ER-1 droid was carefully crafted, and therefore was not suitable for mass production. Despite this, [[Serv-O-Droid, Inc|Serv-O-Droid, Inc.]] expressed some interest in the design.[^WoTC-1]
 
 ## Appearances
 
@@ -54,7 +54,7 @@ Much like the [[N-1 starfighter - Legends|N-1 starfighter]], the ER-1 droid was 
 
 ## Sources
 
-- [The ER-1 Probe Droid: More Secrets of Naboo](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
+- [[The ER-1 Probe Droid]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010405030058/http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010222a&c=rpg) is defunct)
 - [[The Official Star Wars Fact File 104|*The Official Star Wars Fact File* 104]] ZAP 1-2: Graf Zapalo
 - *[[The New Essential Guide to Droids]]*
 
@@ -67,4 +67,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Dro%C3%AFde_sonde_de_mod%C3%A8le_ER-1)
 
 - Related categories:
-- ER-1 probe droids
+- [[Category - ER-1 probe droids|ER-1 probe droids]]

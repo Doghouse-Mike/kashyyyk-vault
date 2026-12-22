@@ -1,11 +1,18 @@
 ---
 title: "Category:Ord Ryla locations"
+aliases:
+  - "Category:Ord Ryla locations"
+source: "https://starwars.fandom.com/wiki/Category:Ord_Ryla_locations"
+revision: 15647319
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ord Ryla locations
+This category is for locations on the [[Planet|planet]] [[Ord Ryla]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

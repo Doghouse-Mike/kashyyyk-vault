@@ -1,11 +1,17 @@
 ---
 title: "Category:Sorrusians"
+aliases:
+  - "Category:Sorrusians"
+source: "https://starwars.fandom.com/wiki/Category:Sorrusians"
+revision: 12000815
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sorrusians
+This category is for [[Sorrusian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

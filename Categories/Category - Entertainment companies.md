@@ -1,11 +1,17 @@
 ---
 title: "Category:Entertainment companies"
+aliases:
+  - "Category:Entertainment companies"
+source: "https://starwars.fandom.com/wiki/Category:Entertainment_companies"
+revision: 4772726
+archived: 2026-12-21
+categories:
+  - "[[Category - Media companies]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Entertainment companies
+Entertainment companies.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

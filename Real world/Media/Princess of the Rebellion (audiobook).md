@@ -1,8 +1,8 @@
 ---
 title: "Princess of the Rebellion (audiobook)"
 source: "https://starwars.fandom.com/wiki/Princess_of_the_Rebellion_(audiobook)"
-revision: 15764422
-archived: 2026-12-02
+revision: 15899257
+archived: 2026-12-21
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon media]]"
@@ -19,14 +19,16 @@ tags:
 > |---|---|
 > | **Attribution information** | |
 > | Author(s) | [[Claudia Gray]][^Penguin-1] |
+> | Narrator(s) | [[Saskia Maarleveld]][^Penguin-1] |
 > | **Publication information** | |
 > | Publisher | [[Random House]][^Penguin-1] |
 > | Release date | [[May 4]], [[2027]][^Penguin-1] |
+> | Run time | 10 hours[^Penguin-1] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9798217546688 |
 > | **Chronology** | |
 > | Timeline | [[0 ABY]][^Timelines-2] |
 
-***Princess of the Rebellion*** is a fortcoming audiobook of the [[Princess of the Rebellion|young adult novel of the same name]] that will be published by [[Random House]] on [[May 4]], [[2027]] as part of the 50th anniversary of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]. Written by [[Claudia Gray]], the book will focus on [[Leia Skywalker Organa Solo|Leia]] in the aftermath of *A New Hope* as the [[Alliance to Restore the Republic|Rebel Alliance]] [[Evacuation of Yavin 4|evacuates]] their [[Great Temple|base]] on [[Yavin 4]].
+***Princess of the Rebellion*** is a fortcoming audiobook of the [[Princess of the Rebellion|young adult novel of the same name]] that will be published by [[Random House]] on [[May 4]], [[2027]] as part of the 50th anniversary of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]. Written by [[Claudia Gray]] and narrated by [[Saskia Maarleveld]], the book will focus on [[Leia Skywalker Organa Solo|Leia]] in the aftermath of *A New Hope* as the [[Alliance to Restore the Republic|Rebel Alliance]] [[Evacuation of Yavin 4|evacuates]] their [[Great Temple|base]] on [[Yavin 4]].
 
 ## Publisher's summary
 

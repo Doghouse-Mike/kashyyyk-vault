@@ -3,8 +3,8 @@ title: "Defel/Legends"
 aliases:
   - "Defel/Legends"
 source: "https://starwars.fandom.com/wiki/Defel/Legends"
-revision: 15882702
-archived: 2026-12-02
+revision: 15886927
+archived: 2026-12-21
 categories:
   - "[[Category - Canine sentient species]]"
   - "[[Category - Legends articles]]"
@@ -53,7 +53,7 @@ The **Defel** (colloquially known as **Wraiths**) were barely visible beings nat
 
 A male and female Defel.
 
-Defel were from [[Af'El - Legends|Af'El]], a large, high-gravity, seldom-visited world orbiting the [[Ultraviolet - Legends|ultraviolet]] [supergiant](https://en.wikipedia.org/wiki/supergiant) [[Ka'Dedus]]. Since Af'El had no [[Ozone - Legends|ozone layer]], ultraviolet light passed freely to the surface, while other light wavelengths were mostly blocked by the heavy gases in the planet's atmosphere. Thus, all lifeforms on Af'El could see in ultraviolet light ranges, but were blinded by all but the dimmest light in other wavelengths. Accordingly, Defels normally wore a visor when they left Af'El, and expected to be exposed to daylight at their destination. Compared to other species, they could see exceptionally well in the dark.[^Galaxy-Guide-4-2]
+Defel were from [[Af'El - Legends|Af'El]], a large, high-gravity, seldom-visited world orbiting the [[Ultraviolet supergiant|ultraviolet supergiant]] [[Ka'Dedus]]. Since Af'El had no [[Ozone - Legends|ozone layer]], ultraviolet light passed freely to the surface, while other light wavelengths were mostly blocked by the heavy gases in the planet's atmosphere. Thus, all lifeforms on Af'El could see in ultraviolet light ranges, but were blinded by all but the dimmest light in other wavelengths. Accordingly, Defels normally wore a visor when they left Af'El, and expected to be exposed to daylight at their destination. Compared to other species, they could see exceptionally well in the dark.[^Galaxy-Guide-4-2]
 
 Defel were short, stocky beings, averaging 1.3 meters tall and nearly as wide. Though they were nearly invisible in normal light, Defel were actually colorful beings. Viewed under ultraviolet light, their fur appeared in colors ranging from yellow to blue. Their snouts appeared green, with orange, gill-like slits at the base of their jawlines.[^Galaxy-Guide-4-2] Elderly Defel lost their ability to absorb light, fading to a dull dark brown under visible light.[^Official-Tournament-Sealed-Deck-4]
 
@@ -122,4 +122,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%87%E3%83%95%E3%82%A7%E3%83%AB)
 
 - Related categories:
-- Defel
+- [[Category - Defel|Defel]]

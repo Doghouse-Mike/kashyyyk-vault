@@ -1,8 +1,8 @@
 ---
 title: "Tanith Shire"
 source: "https://starwars.fandom.com/wiki/Tanith_Shire"
-revision: 15806750
-archived: 2026-12-03
+revision: 15905922
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -94,7 +94,7 @@ The drone barge that the group had boarded was one that had been previously prog
 
 Tanith Shire and Luke Skywalker witness Varn deactivate C-3PO and R2-D2.
 
-However, despite surviving the crash, Skywalker was depressed that he was now stranded on a remote world, unable to bring the intelligence on the *Executor* back to the Rebel Alliance. Skywalker ignored Shire throughout the night, but at dawn, the group was encountered by the Serpent Masters. Shire told Skywalker and his droids to relax, informing them that she worked for the group, helping them scavenge technology from the rest of the galaxy. After the Serpent Masters landed their serpent beasts, the head of the search party, [[Varn (individual)|Varn]] used his [[Power lance|power lance]] to fire a [[Disruptor - Legends|disruptor]] ray into the droids, deactivating them. Shire calmed Skywalker down, keeping him from attacking the Serpent Masters, and the two Humans boarded serpent beasts to return to the Serpent Master's headquarters at the Great Well. Varn informed Skywalker that a [[Slavery - Legends|slave]] party would return to the crash site to strip the drone barge, and they would gather his droids at that time.[^TSM-5]
+However, despite surviving the crash, Skywalker was depressed that he was now stranded on a remote world, unable to bring the intelligence on the *Executor* back to the Rebel Alliance. Skywalker ignored Shire throughout the night, but at dawn, the group was encountered by the Serpent Masters. Shire told Skywalker and his droids to relax, informing them that she worked for the group, helping them scavenge technology from the rest of the galaxy. After the Serpent Masters landed their serpent beasts, the head of the search party, [[Varn (individual)|Varn]] used his [[Power lance - Legends|power lance]] to fire a [[Disruptor - Legends|disruptor]] ray into the droids, deactivating them. Shire calmed Skywalker down, keeping him from attacking the Serpent Masters, and the two Humans boarded serpent beasts to return to the Serpent Master's headquarters at the Great Well. Varn informed Skywalker that a [[Slavery - Legends|slave]] party would return to the crash site to strip the drone barge, and they would gather his droids at that time.[^TSM-5]
 
 After arriving at the Great Well, Shire and Skywalker came before Supreme Serpent Master Tyrann to determine their fate. Shire explained that she had been forced to use a drone barge to escape the Imperials, but Tyrann was unsatisfied with the excuse. He ordered Shire to return to the slave level and commanded that Skywalker would be executed, as he had been responsible for bringing Shire back to Ophideraan and cutting off the source of misdirected Imperial barges. Shire protested Tyrann's decision, claiming that Skywalker was a talented [[Technician - Legends|technician]] and could be valuable to their operation. Although Tyrann surmised Shire's true reason for wanting to spare Skywalker's life, that she had a romantic interest in him, he agreed that he could be valuable. Despite Varn's protests, Tyrann ordered Skywalker to join the rest of the slaves, claiming that he could always kill him later. Varn used his serpent beast to take Shire and Skywalker to the lower slave levels, where Skywalker immediately began to plan their escape. However, Shire was less optimistic, telling the young man that the only way to get out of the slave levels was using a serpent beast, and only the serpent masters could control them.[^TSM-5]
 

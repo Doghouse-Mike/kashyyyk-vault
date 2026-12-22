@@ -1,11 +1,17 @@
 ---
 title: "Category:Shelkonwans"
+aliases:
+  - "Category:Shelkonwans"
+source: "https://starwars.fandom.com/wiki/Category:Shelkonwans"
+revision: 11889327
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Shelkonwans
+This category is for residents of the planet [[Shelkonwa]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

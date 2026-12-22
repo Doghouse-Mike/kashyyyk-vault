@@ -1,8 +1,8 @@
 ---
 title: "Xamar"
 source: "https://starwars.fandom.com/wiki/Xamar"
-revision: 15355991
-archived: 2026-12-03
+revision: 15893703
+archived: 2026-12-21
 categories:
   - "[[Category - Jedi Seers]]"
   - "[[Category - Khil]]"
@@ -295,11 +295,11 @@ When John Jackson Miller first created the character of Xamar, he wanted to depi
 [^KotOR2-15]: [[Knights of the Old Republic 2|*Knights of the Old Republic* 2]]
 [^KotOR3-16]: [[Knights of the Old Republic 3|*Knights of the Old Republic* 3]]
 [^KotOR33-17]: [Knights of the Old Republic 33: Vindication, Part 2 preview](https://www.darkhorse.com/Comics/Previews/15-496) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20210126105416/https://www.darkhorse.com/Comics/Previews/15-496))
-[^pronunciation-18]: [Some KOTOR comic pronunciations](https://blog.farawaypress.com/2008/10/some-kotor-comic-pronunciations.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200319205350/https://blog.farawaypress.com/2008/10/some-kotor-comic-pronunciations.html))
+[^pronunciation-18]: [Some KOTOR comic pronunciations](https://blog.farawaypress.com/2008/10/some-kotor-comic-pronunciations.html) on [blog.farawaypress.com](https://blog.farawaypress.com) ([backup link](https://web.archive.org/web/20200319205350/https://blog.farawaypress.com/2008/10/some-kotor-comic-pronunciations.html))
 [^blog-19]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [KOTOR-A-PALOOZA!](https://web.archive.org/web/20071017153034/https://blogs.starwars.com/johnjacksonmiller/14/comments) — [[John Jackson Miller]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/johnjacksonmiller/14/comments) is defunct)
-[^endnotes-KotOR-2-20]: [*Star Wars: Knights of the Old Republic #2*](https://www.farawaypress.com/comics/swknights/swkotor02.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200319205134/https://www.farawaypress.com/comics/swknights/swkotor02.html))
-[^endnotes-KotOR32-21]: [*Star Wars: Knights of the Old Republic #32*](https://www.farawaypress.com/comics/swknights/swkotor32.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160726124639/https://www.farawaypress.com/comics/swknights/swkotor32.html))
-[^endnotes-KotOR31-22]: [*Star Wars: Knights of the Old Republic #31*](https://www.farawaypress.com/comics/swknights/swkotor31.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211073430/https://www.farawaypress.com/comics/swknights/swkotor31.html))
+[^endnotes-KotOR-2-20]: [*Star Wars: Knights of the Old Republic #2*](https://www.farawaypress.com/comics/swknights/swkotor02.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200319205134/https://www.farawaypress.com/comics/swknights/swkotor02.html))
+[^endnotes-KotOR32-21]: [*Star Wars: Knights of the Old Republic #32*](https://www.farawaypress.com/comics/swknights/swkotor32.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160726124639/https://www.farawaypress.com/comics/swknights/swkotor32.html))
+[^endnotes-KotOR31-22]: [*Star Wars: Knights of the Old Republic #31*](https://www.farawaypress.com/comics/swknights/swkotor31.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211073430/https://www.farawaypress.com/comics/swknights/swkotor31.html))
 
 In other languages
 

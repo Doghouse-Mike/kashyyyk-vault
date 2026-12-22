@@ -1,11 +1,18 @@
 ---
 title: "Category:Tonith family"
+aliases:
+  - "Category:Tonith family"
+source: "https://starwars.fandom.com/wiki/Category:Tonith_family"
+revision: 15634196
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by family]]"
+  - "[[Category - Muuns]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tonith family
+For members of the [[Tonith family]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

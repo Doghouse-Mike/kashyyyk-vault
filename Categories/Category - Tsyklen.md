@@ -1,11 +1,17 @@
 ---
 title: "Category:Tsyklen"
+aliases:
+  - "Category:Tsyklen"
+source: "https://starwars.fandom.com/wiki/Category:Tsyklen"
+revision: 7685979
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tsyklen
+This category is for [[Tsyklen]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

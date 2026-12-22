@@ -1,11 +1,17 @@
 ---
 title: "Category:Nutritional supplements"
+aliases:
+  - "Category:Nutritional supplements"
+source: "https://starwars.fandom.com/wiki/Category:Nutritional_supplements"
+revision: 14251706
+archived: 2026-12-22
+categories:
+  - "[[Category - Drugs and medicine]]"
+kind: "Medicine"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nutritional supplements
+This category is for nutritional supplements.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

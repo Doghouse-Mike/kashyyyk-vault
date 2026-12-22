@@ -1,8 +1,8 @@
 ---
 title: "Odryn"
 source: "https://starwars.fandom.com/wiki/Odryn"
-revision: 15548025
-archived: 2026-12-02
+revision: 15897534
+archived: 2026-12-21
 categories:
   - "[[Category - Jungle planets]]"
   - "[[Category - Legends articles]]"
@@ -192,8 +192,9 @@ The planet Odryn first appeared in *[[Star Wars - Knights of the Old Republic - 
 [^knighterrant-7]: [[Knight Errant (novel)|*Knight Errant*]]
 [^kotorhb-8]: *[[Star Wars - Knights of the Old Republic Handbook|Star Wars: Knights of the Old Republic Handbook]]*
 [^tor-9]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Mission: "Disturbing Signs" on Odryn
-[^30note-10]: [*Star Wars: Knights of the Old Republic #29*](https://www.farawaypress.com/comics/swknights/swkotor29.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922104427/https://www.farawaypress.com/comics/swknights/swkotor29.html))
+[^30note-10]: [*Star Wars: Knights of the Old Republic #29*](https://www.farawaypress.com/comics/swknights/swkotor29.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922104427/https://www.farawaypress.com/comics/swknights/swkotor29.html))
 
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Odryn)
+- [français](https://starwars.fandom.com/fr/wiki/Odryn)

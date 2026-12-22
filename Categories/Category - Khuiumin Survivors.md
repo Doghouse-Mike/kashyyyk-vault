@@ -1,11 +1,20 @@
 ---
 title: "Category:Khuiumin Survivors"
+aliases:
+  - "Category:Khuiumin Survivors"
+source: "https://starwars.fandom.com/wiki/Category:Khuiumin_Survivors"
+revision: 12275749
+archived: 2026-12-22
+categories:
+  - "[[Category - Invids]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Members of the [[Khuiumin Survivors]].
 
-# Khuiumin Survivors
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Khuiumin_Kurtulanlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

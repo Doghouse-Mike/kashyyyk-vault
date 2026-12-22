@@ -1,11 +1,17 @@
 ---
 title: "Category:Tulak Hord's artifacts"
+aliases:
+  - "Category:Tulak Hord's artifacts"
+source: "https://starwars.fandom.com/wiki/Category:Tulak_Hord's_artifacts"
+revision: 13604917
+archived: 2026-12-22
+categories:
+  - "[[Category - Archaeological artifacts of the Sith Empire]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tulak Hord's artifacts
+This category is for **artifacts** created by [[Tulak Hord]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

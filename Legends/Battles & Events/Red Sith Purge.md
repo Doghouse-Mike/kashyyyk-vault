@@ -1,8 +1,8 @@
 ---
 title: "Red Sith Purge"
 source: "https://starwars.fandom.com/wiki/Red_Sith_Purge"
-revision: 15789820
-archived: 2026-12-02
+revision: 15893662
+archived: 2026-12-21
 categories:
   - "[[Category - Battles during the post-Manderon period]]"
   - "[[Category - Battles in 4985 BBY]]"
@@ -82,4 +82,4 @@ The purge of the Fifty-seven first appeared in [[John Jackson Miller]]'s [[2010]
 [^savior-4]: *[[Lost Tribe of the Sith - Savior|Lost Tribe of the Sith: Savior]]*
 [^pantheon-5]: *[[Lost Tribe of the Sith - Pantheon|Lost Tribe of the Sith: Pantheon]]*
 [^erc-6]: *[[The Essential Reader's Companion]]*
-[^paragonjjm-7]: [Star Wars: Lost Tribe of the Sith Part 3: Paragon](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith3.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211132442/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith3.html))
+[^paragonjjm-7]: [Star Wars: Lost Tribe of the Sith Part 3: Paragon](https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith3.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211132442/https://www.farawaypress.com/fiction/ebooks/sw-losttribeofthesith3.html))

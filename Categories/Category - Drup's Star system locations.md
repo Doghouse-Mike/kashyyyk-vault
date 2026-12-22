@@ -1,11 +1,18 @@
 ---
 title: "Category:Drup's Star system locations"
+aliases:
+  - "Category:Drup's Star system locations"
+source: "https://starwars.fandom.com/wiki/Category:Drup's_Star_system_locations"
+revision: 15390240
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Saijo sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Drup's Star system locations
+This category is for locations in the [[Drup's Star system - Legends|Drup's Star system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,9 +1,10 @@
 ---
 title: "Falcon (agent)"
 source: "https://starwars.fandom.com/wiki/Falcon_(agent)"
-revision: 15056562
-archived: 2026-12-02
+revision: 15886270
+archived: 2026-12-21
 categories:
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Nautolans]]"
@@ -23,6 +24,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Nautolan - Legends\|Nautolan]][^SWTOR-1] |
 > | Gender | [[Gender - Legends\|Male]][^SWTOR-1] |
+> | Pronouns | He/him[^SWTOR-1] |
 > | Eye color | [[Color - Legends\|Black]][^SWTOR-1] |
 > | Skin color | Green[^SWTOR-1] |
 > | **Chronological & political information** | |

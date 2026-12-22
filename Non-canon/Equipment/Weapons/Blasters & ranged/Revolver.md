@@ -1,8 +1,8 @@
 ---
 title: "Revolver"
 source: "https://starwars.fandom.com/wiki/Revolver"
-revision: 15639964
-archived: 2026-12-03
+revision: 15894581
+archived: 2026-12-21
 categories:
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Slugthrower pistols]]"
@@ -23,7 +23,7 @@ The **revolver** was a type of [[Slugthrower - Legends|slugthrower pistol]] whic
 
 ## Sources
 
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

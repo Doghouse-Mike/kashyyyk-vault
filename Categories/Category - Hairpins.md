@@ -1,11 +1,15 @@
 ---
 title: "Category:Hairpins"
+aliases:
+  - "Category:Hairpins"
+source: "https://starwars.fandom.com/wiki/Category:Hairpins"
+revision: 15629413
+archived: 2026-12-21
+categories:
+  - "[[Category - Apparel by type]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hairpins
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:CR70 corvettes"
+aliases:
+  - "Category:CR70 corvettes"
+source: "https://starwars.fandom.com/wiki/Category:CR70_corvettes"
+revision: 14097950
+archived: 2026-12-21
+categories:
+  - "[[Category - CR-series corvettes]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# CR70 corvettes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

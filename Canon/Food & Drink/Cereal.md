@@ -1,8 +1,8 @@
 ---
 title: "Cereal"
 source: "https://starwars.fandom.com/wiki/Cereal"
-revision: 15810461
-archived: 2026-12-02
+revision: 15899697
+archived: 2026-12-21
 categories:
   - "[[Category - Breakfast foods]]"
   - "[[Category - Canon articles]]"
@@ -59,6 +59,7 @@ tags:
 - [*Andor* Analyzed: 5 Highlights from Episode 5, "The Axe Forgets"](https://www.starwars.com/news/andor-episode-5-the-axe-forgets-highlights) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20221011130113/https://www.starwars.com/news/andor-episode-5-the-axe-forgets-highlights))
 - [The Stories Behind 5 Memorable *Andor* Props](https://www.starwars.com/news/andor-props) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20221117173137/https://www.starwars.com/news/andor-props))
 - ["This Could Be a Real Adventure" Episode Guide | Star Wars: Skeleton Crew](https://www.starwars.com/series/skeleton-crew/season-1-episode-1-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20241203171354/https://www.starwars.com/series/skeleton-crew/season-1-episode-1-episode-guide))
+- [Biddy Blas](https://www.starwars.com/databank/biddy-blas) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20261108093626/https://www.starwars.com/databank/biddy-blas))
 
 ## Notes and references
 
@@ -71,4 +72,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB)
 
 - Related categories:
-- Cereals
+- [[Category - Cereals|Cereals]]

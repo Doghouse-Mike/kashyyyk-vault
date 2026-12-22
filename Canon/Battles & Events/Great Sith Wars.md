@@ -1,11 +1,11 @@
 ---
 title: "Great Sith Wars"
 source: "https://starwars.fandom.com/wiki/Great_Sith_Wars"
-revision: 15880126
-archived: 2026-12-02
+revision: 15900681
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Conflicts]]"
+  - "[[Category - Conflicts of the Sith Wars]]"
 continuity: "Canon"
 kind: "Battles & Events"
 tags:

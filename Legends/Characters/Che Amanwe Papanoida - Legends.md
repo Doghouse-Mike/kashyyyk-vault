@@ -3,8 +3,8 @@ title: "Che Amanwe Papanoida/Legends"
 aliases:
   - "Che Amanwe Papanoida/Legends"
 source: "https://starwars.fandom.com/wiki/Che_Amanwe_Papanoida/Legends"
-revision: 14974607
-archived: 2026-12-02
+revision: 15891509
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Galactic Republic individuals]]"
@@ -33,6 +33,9 @@ tags:
 > | Hair color | [[Color - Legends\|Dark purple]] |
 > | Eye color | Yellow |
 > | Skin color | Blue |
+> | **Family information** | |
+> | Parent(s) | [[Notluwiski Papanoida - Legends\|Notluwiski Papanoida]][^SoI-2] |
+> | Sibling(s) | • [[Chi Eekway Papanoida - Legends\|Chi Eekway Papanoida]][^SoI-2]<br>• [[Ion Papanoida - Legends\|Ion Papanoida]][^SoI-2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Republic - Legends\|Galactic Republic]]<br>• [[Pantoran Assembly - Legends\|Pantoran Assembly]] |
 
@@ -82,14 +85,14 @@ Che Amanwe Papanoida is based on [[George Lucas]]' daughter, [[Amanda Lucas]] an
    "[[100 and Counting]]" — [[Star Wars Insider 139|*Star Wars Insider* 139]] (reprinted in [[Star Wars Insider Special Edition 2018|Special Edition 2018]]) (Indirect mention only)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[The Official Star Wars Fact File Part 16|*The Official Star Wars Fact File Part* 16]] JAB 1-4: Jabba the Hutt
-
-   [Chairman Papanoida](https://web.archive.org/web/20140531225238/http://starwars.com/explore/encyclopedia/characters/papanoida) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/papanoida) is defunct) (Indirect mention only)
+- [Chairman Papanoida](https://web.archive.org/web/20140531225238/http://starwars.com/explore/encyclopedia/characters/papanoida) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/papanoida) is defunct) (Indirect mention only)
 - [[The Official Star Wars Fact File Part 27|*The Official Star Wars Fact File Part* 27]] CHU 1-2: Riyo Chuchi (Indirect mention only)
 - [[The Official Star Wars Fact File Part 32|*The Official Star Wars Fact File Part* 32]] PAP 1-2: Baron Papanoida
 
 ## Notes and references
 
 [^Episode-Guide-1]: [*The Clone Wars* Episode Guide: Sphere of Influence](https://web.archive.org/web/20110629044401/https://www.starwars.com/theclonewars/guide/episode304.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode304.html) is defunct)
+[^SoI-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sphere of Influence]]"
 
 In other languages
 

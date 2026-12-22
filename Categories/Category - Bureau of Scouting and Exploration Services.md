@@ -1,11 +1,17 @@
 ---
 title: "Category:Bureau of Scouting and Exploration Services"
+aliases:
+  - "Category:Bureau of Scouting and Exploration Services"
+source: "https://starwars.fandom.com/wiki/Category:Bureau_of_Scouting_and_Exploration_Services"
+revision: 6468377
+archived: 2026-12-21
+categories:
+  - "[[Category - New Republic organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Bureau of Scouting and Exploration Services
+For all articles relating to the [[New Republic - Legends|New Republic's]] [[Bureau of Scouting and Exploration Services]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

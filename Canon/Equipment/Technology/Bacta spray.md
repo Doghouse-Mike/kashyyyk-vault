@@ -3,14 +3,15 @@ title: "Bacta spray"
 aliases:
   - "Bhakta spray"
 source: "https://starwars.fandom.com/wiki/Bacta_spray"
-revision: 15343781
-archived: 2026-12-02
+revision: 15889029
+archived: 2026-12-21
 categories:
   - "[[Category - Bacta]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Medical technology]]"
 counterpart: "[[Bacta spray - Legends]]"
 type: "Bacta spraying device"
+cost: "50 credits"
 continuity: "Canon"
 kind: "Technology"
 tags:
@@ -25,6 +26,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Type | [[Bacta]] spraying device[^The-Escape-1] |
+> | Cost | 50 [[Galactic Credit Standard\|credits]][^Tales-2] |
 
 ![Bacta spray|300](https://static.wikia.nocookie.net/starwars/images/4/4e/Bacta_spray_container.png/revision/latest/scale-to-width-down/800)
 
@@ -73,6 +75,7 @@ Bacta spray
 ## Notes and references
 
 [^The-Escape-1]: *[[Adventures in Wild Space - The Escape|Adventures in Wild Space: The Escape]]*
+[^Tales-2]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
 
 In other languages
 

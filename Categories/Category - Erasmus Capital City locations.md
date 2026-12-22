@@ -1,11 +1,17 @@
 ---
 title: "Category:Erasmus Capital City locations"
+aliases:
+  - "Category:Erasmus Capital City locations"
+source: "https://starwars.fandom.com/wiki/Category:Erasmus_Capital_City_locations"
+revision: 12787134
+archived: 2026-12-21
+categories:
+  - "[[Category - Eiram locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Erasmus Capital City locations
+This category is for locations in [[Erasmus Capital City]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

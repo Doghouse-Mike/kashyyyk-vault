@@ -1,11 +1,16 @@
 ---
 title: "Category:Fabritech products"
+aliases:
+  - "Category:Fabritech products"
+source: "https://starwars.fandom.com/wiki/Category:Fabritech_products"
+revision: 12002223
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fabritech products
+This category is for products from [[Fabritech - Legends|Fabritech]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

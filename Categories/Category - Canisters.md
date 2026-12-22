@@ -1,11 +1,16 @@
 ---
 title: "Category:Canisters"
+aliases:
+  - "Category:Canisters"
+source: "https://starwars.fandom.com/wiki/Category:Canisters"
+revision: 7507522
+archived: 2026-12-21
+categories:
+  - "[[Category - Thrown weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Canisters
+For all types of canisters launched by [[Projectile launcher - Legends|projectile launchers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

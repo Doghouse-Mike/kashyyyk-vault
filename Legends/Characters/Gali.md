@@ -1,11 +1,13 @@
 ---
 title: "Gali"
 source: "https://starwars.fandom.com/wiki/Gali"
-revision: 13911110
-archived: 2026-12-02
+revision: 15892296
+archived: 2026-12-21
 categories:
   - "[[Category - Altisian Jedi]]"
   - "[[Category - Females]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Individuals with she - her pronouns]]"
   - "[[Category - Legends articles]]"
 continuity: "Legends"
 kind: "Characters"
@@ -16,15 +18,20 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Gender | [[Gender - Legends\|Female]] |
+> | Gender | [[Gender - Legends\|Female]][^NP-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Altisian Jedi]] |
 
-**Gali** was a [[Gender - Legends|female]] individual who was a member of the [[Altisian Jedi]] during the waning years of the [[Galactic Republic - Legends|Galactic Republic]].
+> "*We thought we'd lost you, Master. For goodness' sake put this on.*"
+>
+> ―Gali to Djinn Altis
+>
+
+**Gali** was a [[Gender - Legends|female]] individual who was a member of the [[Altisian Jedi]] during the waning [[Standard year|years]] of the [[Galactic Republic - Legends|Galactic Republic]].
 
 ## Biography
 
-Despite not being [[Force-sensitive - Legends|Force-sensitive]], Gali lived and trained with the [[Altisian Jedi]], a [[Jedi - Legends|Jedi]] sect that was led by [[Jedi Master - Legends|Jedi Master]] [[Djinn Altis - Legends|Djinn Altis]]. During the [[Clone Wars - Legends|Clone Wars]] in [[22 BBY - Legends|22 BBY]],[^ERC-1] she traveled with the rest of the sect to the [[Planet - Legends|planet]] [[Yarille]], where they carried out relief work.
+Despite not being [[Force-sensitive - Legends|Force-sensitive]], Gali lived and trained with the [[Altisian Jedi]], a [[Jedi - Legends|Jedi]] sect that was led by [[Jedi Master - Legends|Jedi Master]] [[Djinn Altis - Legends|Djinn Altis]]. During the [[Clone Wars - Legends|Clone Wars]][^NP-1] in [[22 BBY - Legends|22 BBY]],[^ERC-2] she traveled with the rest of the sect to the [[Planet - Legends|planet]] [[Yarille]], where they carried out relief work.[^NP-1]
 
 ## Appearances
 
@@ -32,7 +39,8 @@ Despite not being [[Force-sensitive - Legends|Force-sensitive]], Gali lived and 
 
 ## Notes and references
 
-[^ERC-1]: *[[The Essential Reader's Companion]]*
+[^NP-1]: *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]*
+[^ERC-2]: *[[The Essential Reader's Companion]]*
 
 In other languages
 

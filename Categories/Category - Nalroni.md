@@ -1,11 +1,17 @@
 ---
 title: "Category:Nalroni"
+aliases:
+  - "Category:Nalroni"
+source: "https://starwars.fandom.com/wiki/Category:Nalroni"
+revision: 8352708
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nalroni
+This category is for members of the [[Nalroni - Legends|Nalroni]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

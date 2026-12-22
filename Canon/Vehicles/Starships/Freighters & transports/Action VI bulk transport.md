@@ -3,8 +3,8 @@ title: "Action VI bulk transport"
 aliases:
   - "Action VI bulk freighter"
 source: "https://starwars.fandom.com/wiki/Action_VI_bulk_transport"
-revision: 15489511
-archived: 2026-12-02
+revision: 15898693
+archived: 2026-12-21
 categories:
   - "[[Category - Action series models]]"
   - "[[Category - Canon articles]]"
@@ -79,6 +79,7 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Carguero_de_carga_Acci%C3%B3n_IV)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%90%E1%83%A1%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%9B%E1%83%96%E1%83%98%E1%83%93%E1%83%98_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%90_VI)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3VI%E5%A4%A7%E5%9E%8B%E8%BC%B8%E9%80%81%E8%88%B9)
 
 - Related categories:
-- Action VI bulk transports
+- [[Category - Action VI bulk transports|Action VI bulk transports]]

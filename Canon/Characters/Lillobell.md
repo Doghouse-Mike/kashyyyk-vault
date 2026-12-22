@@ -1,8 +1,8 @@
 ---
 title: "Lillobell"
 source: "https://starwars.fandom.com/wiki/Lillobell"
-revision: 15881737
-archived: 2026-12-02
+revision: 15895142
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"

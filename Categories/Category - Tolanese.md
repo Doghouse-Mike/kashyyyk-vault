@@ -1,11 +1,17 @@
 ---
 title: "Category:Tolanese"
+aliases:
+  - "Category:Tolanese"
+source: "https://starwars.fandom.com/wiki/Category:Tolanese"
+revision: 7771996
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tolanese
+This category is for [[Tolanese]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

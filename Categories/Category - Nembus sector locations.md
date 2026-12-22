@@ -1,20 +1,31 @@
 ---
 title: "Category:Nembus sector locations"
+aliases:
+  - "Category:Nembus sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Nembus_sector_locations"
+revision: 14907095
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nembus sector locations
+Locations in the [[Nembus sector - Legends|Nembus sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (39)
+## Pages in this category (43)
 
 - [[Breago system]]
 - [[Breago system - Legends|Breago system/Legends]]
 - [[Carosi system]]
 - [[Carosus system]]
+- [[Category - Carosi system locations|Category:Carosi system locations]]
+- [[Category - Kirtania locations|Category:Kirtania locations]]
+- [[Category - Ontotho locations|Category:Ontotho locations]]
+- [[Category - Seikosha locations|Category:Seikosha locations]]
 - [[Chromovon]]
 - [[Chromovon system]]
 - [[Chromovon system - Legends|Chromovon system/Legends]]

@@ -3,8 +3,8 @@ title: "Kip Bunyea"
 aliases:
   - "The Kip"
 source: "https://starwars.fandom.com/wiki/Kip_Bunyea"
-revision: 15883463
-archived: 2026-12-02
+revision: 15886620
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -62,7 +62,7 @@ Bunyea wore a black and white [[Flight suit - Legends|flight suit]] while at the
 
 ## Behind the scenes
 
-Kip Bunyea first appeared in the [[Star Wars video games|video game]] *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]*, developed by [[LucasArts]] and released in [[2002]].[^BH-2] The character, who can be either captured alive or killed for differing sums of credits, is the fourteenth bounty in the Coruscant Entertainment District and the thirty-ninth bounty overall.[^Prima-1] Bunyea shares his name with [[Kip Bunyea (real person)|Kip Bunyea]], a real-world lead game tester for LucasArts,[^7] and his character model is similar to the *[[Star Wars]]* character [[BoShek - Legends|BoShek]].[^BoShek-8]
+Kip Bunyea first appeared in the [[Star Wars video games|video game]] *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]*, developed by [[LucasArts]] and released in [[2002]].[^BH-2] The character, who can be either captured alive or killed for differing sums of credits, is the fourteenth bounty in the Coruscant Entertainment District and the thirty-ninth bounty overall.[^Prima-1] Bunyea shares his name with [[Kip Bunyea (real person)|Kip Bunyea]], a real-world lead game tester for LucasArts,[^7] and his character is modelled after the *[[Star Wars]]* character [[BoShek - Legends|BoShek]].[^BoShek-8]
 
 ## Appearances
 

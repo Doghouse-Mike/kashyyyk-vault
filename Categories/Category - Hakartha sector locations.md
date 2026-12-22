@@ -1,11 +1,19 @@
 ---
 title: "Category:Hakartha sector locations"
+aliases:
+  - "Category:Hakartha sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Hakartha_sector_locations"
+revision: 14904571
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Western Reaches locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hakartha sector locations
+Locations in the [[Hakartha sector - Legends|Hakartha sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

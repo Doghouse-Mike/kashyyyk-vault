@@ -3,8 +3,8 @@ title: "August"
 aliases:
   - "Aug"
 source: "https://starwars.fandom.com/wiki/August"
-revision: 15881282
-archived: 2026-12-02
+revision: 15901715
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -69,19 +69,23 @@ tags:
 - **Aug 19** – [[Amy Hennig]] is born in 1964.
 - **Aug 19** – [[Ahmed Best]] is born in 1973.
 - **Aug 19** – [[Nina Fallon]] is born in 1973.
+- **Aug 19** – [[Manny Jacinto]] is born in 1987.[^Manny-Jacinto-3]
 - **[[August 20|Aug 20]]** – [[George Roussos]] is born in 1915.
 - **Aug 20** – [[Greg Bear]] is born in 1951.
 - **Aug 20** – [[James Marsters]] is born in 1962.
-- **[[August 21|Aug 21]]** – [[Marie Severin]] is born in 1929.[^Marie-Severin-3]
+- **Aug 20** – [[Amy Adams]] is born in 1974.[^Amy-Adams-4]
+- **[[August 21|Aug 21]]** – [[Marie Severin]] is born in 1929.[^Marie-Severin-5]
 - **Aug 21** – [[Susan Eisenberg]] is born in 1964.
 - **Aug 21** – [[Eddie Byrne]] dies in 1981.
 - **[[August 22|Aug 22]]** – [[Mark Siegel]] is born in 1947.
 - **Aug 22** – [[Stephen Stanton]] is born in 1961.
 - **Aug 22** – [[Madison Lloyd]] is born in 1991.
+- **Aug 22** – [[Naomi Ackie]] is born in 1991.[^Naomi-Ackie-6]
 - **[[August 23|Aug 23]]** – [[Alfredo Alcala]] is born in 1925.
 - **Aug 23** – [[Ronald Falk]] is born in 1935.
 - **Aug 23** – [[Terry Austin]] is born in 1952.
 - **Aug 23** – [[Ray Park]] is born in 1974.
+- **Aug 23** – [[Brock Peters]] dies in 2005.[^Brock-Peters-7]
 - **[[August 24|Aug 24]]** – [[William Morgan Sheppard]] is born in 1932.
 - **Aug 24** – [[Kenny Baker]] is born in 1934.
 - **Aug 24** – [[Grey Griffin]] is born in 1973.
@@ -93,15 +97,16 @@ tags:
 - **[[August 27|Aug 27]]** – [[Paul Reubens]] is born in 1952.
 - **Aug 27** – [[Jeff Grubb]] is born in 1957.
 - **Aug 27** – [[Dan Donohue]] is born in 1966.
-- **[[August 28|Aug 28]]** – [[Barbara Hambly]] is born in 1951.
+- **[[August 28|Aug 28]]** – [[Vonda N. McIntyre]] is born in 1948.[^Vonda-N-McIntyre-8]
+- **Aug 28** – [[Barbara Hambly]] is born in 1951.
 - **Aug 28** – [[Shannon McRandle]] is born in 1969.
 - **Aug 28** – [[Kirby Morrow]] is born in 1973.
 - **Aug 28** – [[Eugene Byrd]] is born in 1975.
 - **Aug 28** – [[Jade Raymond]] is born in 1975.
 - **[[August 29|Aug 29]]** – [[Jason Spisak]] is born in 1973.
-- **Aug 29** – Marie Severin dies in 2018.[^Marie-Severin-death-4]
+- **Aug 29** – Marie Severin dies in 2018.[^Marie-Severin-death-9]
 - **Aug 29** – [[Dante Basco]] is born in 1975.
-- **[[August 30|Aug 30]]** – [[David Paymer]] is born in [[1950s#1954|1954]].[^David-Paymer-5]
+- **[[August 30|Aug 30]]** – [[David Paymer]] is born in [[1950s#1954|1954]].[^David-Paymer-10]
 - **Aug 30** – [[Nalini Krishan]] is born in 1977.
 - **Aug 30** – [[Jessica Henwick]] is born in 1992.
 - **[[August 31|Aug 31]]** – [[Jack Thompson]] is born in 1940.
@@ -202,9 +207,14 @@ tags:
 
 [^Kevin-Smith-1]: [Kevin Smith: 2024 Inductee - Performing Arts & Entertainment](https://njhalloffame.org/2024-inductees/2024-kevin-smith/) on [New Jersey Hall of Fame](https://njhalloffame.org/) ([backup link](https://web.archive.org/web/20260113224104/https://njhalloffame.org/2024-inductees/2024-kevin-smith/))
 [^Gene-Day-2]: ["Jim Shooter Did Not Kill Gene Day"](https://momentofcerebus.blogspot.com/2016/09/jim-shooter-did-not-kill-gene-day.html) — [A Moment of Cerebus](https://momentofcerebus.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([[September 17]], [[2016]]) (**[backup link](https://web.archive.org/web/20260213134759/https://momentofcerebus.blogspot.com/2016/09/jim-shooter-did-not-kill-gene-day.html)**)
-[^Marie-Severin-3]: Cassell, Dewey. "1: Home". *Marie Severin: The Mirthful Mistress of Comics*, [TwoMorrows Publishing](https://en.wikipedia.org/wiki/TwoMorrows_Publishing), p. 7. "The interview that follows provides insight into the talented family into which Marie was born on [[August 21]], [[1920s#1929|1929]], and the support and encouragement which she received when she displayed an early interest in drawing."
-[^Marie-Severin-death-4]: [Marie Severin, versatile Hall of Fame comic-book illustrator, dies at 89](https://www.washingtonpost.com/local/obituaries/marie-severin-versatile-hall-of-fame-comic-book-illustrator-dies-at-89/2018/08/30/5ab73fa2-ac6b-11e8-b1da-ff7faa680710_story.html?noredirect=on) by Matt Schudel on [*The Washington Post*](https://en.wikipedia.org/wiki/The_Washington_Post) ([[August 30]], [[2018]]) ([backup link](https://ghostarchive.org/archive/GotqB))
-[^David-Paymer-5]: [DAVID PAYMER](https://www.chicagotribune.com/1993/08/01/david-paymer/) on [The *Chicago Tribune*](https://en.wikipedia.org/wiki/Chicago_Tribune) ([[August 1]], [[1993]]) ([backup link](https://ghostarchive.org/archive/oUUFG))
+[^Manny-Jacinto-3]: [Manny Jacinto](https://thecanadianencyclopedia.ca/en/article/manny-jacinto) by Ysh Cabana on *[The Canadian Encyclopedia](https://en.wikipedia.org/wiki/The_Canadian_Encyclopedia)* ([[August 12]], [[2024]]) ([backup link](https://web.archive.org/web/20251213144114/https://thecanadianencyclopedia.ca/en/article/manny-jacinto))
+[^Amy-Adams-4]: [Amy Adams](https://www.britannica.com/biography/Amy-Adams) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260312152713/https://www.britannica.com/biography/Amy-Adams))
+[^Marie-Severin-5]: Cassell, Dewey. "1: Home". *Marie Severin: The Mirthful Mistress of Comics*, [TwoMorrows Publishing](https://en.wikipedia.org/wiki/TwoMorrows_Publishing), p. 7. "The interview that follows provides insight into the talented family into which Marie was born on [[August 21]], [[1920s#1929|1929]], and the support and encouragement which she received when she displayed an early interest in drawing."
+[^Naomi-Ackie-6]: [Naomi Ackie Says She's "Technically" Channing Tatum's Choreographer](https://www.youtube.com/watch?v=7Xo3MsTB6UA) on the [E! Insider](https://www.youtube.com/@einsider) [YouTube channel](https://www.youtube.com/@einsider) ([[December 15]], [[2022]]): ""You know what's so funny, is that somebody keeps on changing on Wikipedia that my birthday is November the 2nd, 1992. It's actually August the 22nd, 1991." ([backup link](https://web.archive.org/web/20261219093345/https://www.youtube.com/watch?v=7Xo3MsTB6UA)) (screenshot)
+[^Brock-Peters-7]: [Brock Peters of 'To Kill a Mockingbird' Is Dead at 78](https://www.nytimes.com/2005/08/24/movies/brock-peters-of-to-kill-a-mockingbird-is-dead-at-78.html) by Mel Watkins on [*The New York Times*](https://en.wikipedia.org/wiki/The_New_York_Times) ([[August 24]], [[2005]]) ([backup link](https://web.archive.org/web/20230812212022/https://www.nytimes.com/2005/08/24/movies/brock-peters-of-to-kill-a-mockingbird-is-dead-at-78.html))
+[^Vonda-N-McIntyre-8]: [Vonda N McIntyre obituary](https://www.theguardian.com/books/2019/apr/04/vonda-mcintyre-obituary) by Steve Holland on [*The Guardian*](https://en.wikipedia.org/wiki/The_Guardian) ([[April 4]], [[2019]]) ([backup link](https://web.archive.org/web/20260308041411/https://www.theguardian.com/books/2019/apr/04/vonda-mcintyre-obituary))
+[^Marie-Severin-death-9]: [Marie Severin, versatile Hall of Fame comic-book illustrator, dies at 89](https://www.washingtonpost.com/local/obituaries/marie-severin-versatile-hall-of-fame-comic-book-illustrator-dies-at-89/2018/08/30/5ab73fa2-ac6b-11e8-b1da-ff7faa680710_story.html?noredirect=on) by Matt Schudel on [*The Washington Post*](https://en.wikipedia.org/wiki/The_Washington_Post) ([[August 30]], [[2018]]) ([backup link](https://ghostarchive.org/archive/GotqB))
+[^David-Paymer-10]: [DAVID PAYMER](https://www.chicagotribune.com/1993/08/01/david-paymer/) on [The *Chicago Tribune*](https://en.wikipedia.org/wiki/Chicago_Tribune) ([[August 1]], [[1993]]) ([backup link](https://ghostarchive.org/archive/oUUFG))
 
 In other languages
 

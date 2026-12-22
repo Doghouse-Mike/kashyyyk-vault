@@ -1,11 +1,17 @@
 ---
 title: "Category:Technical droid models"
+aliases:
+  - "Category:Technical droid models"
+source: "https://starwars.fandom.com/wiki/Category:Technical_droid_models"
+revision: 14123311
+archived: 2026-12-22
+categories:
+  - "[[Category - Class two droid models]]"
+  - "[[Category - Droid models by purpose]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Technical droid models
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Metagos residents"
+aliases:
+  - "Category:Metagos residents"
+source: "https://starwars.fandom.com/wiki/Category:Metagos_residents"
+revision: 13729624
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Metagos residents
+This category is for residents of [[Metagos]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

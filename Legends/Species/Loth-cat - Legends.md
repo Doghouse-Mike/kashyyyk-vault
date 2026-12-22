@@ -3,8 +3,8 @@ title: "Loth-cat/Legends"
 aliases:
   - "Loth-cat/Legends"
 source: "https://starwars.fandom.com/wiki/Loth-cat/Legends"
-revision: 15803263
-archived: 2026-12-02
+revision: 15889191
+archived: 2026-12-21
 categories:
   - "[[Category - Cats]]"
   - "[[Category - Domesticated creatures]]"
@@ -48,6 +48,7 @@ Loth-cats were created for the animated series *[[Star Wars Rebels]]*, first app
 ## Appearances
 
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* (First appearance)
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 

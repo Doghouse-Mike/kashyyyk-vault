@@ -1,11 +1,16 @@
 ---
 title: "Category:Imperial Corrections Service personnel"
+aliases:
+  - "Category:Imperial Corrections Service personnel"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Corrections_Service_personnel"
+revision: 15336006
+archived: 2026-12-22
+categories:
+  - "[[Category - Personnel of the Galactic Empire]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Corrections Service personnel
+This category is for individuals serving in the [[Imperial Corrections Service]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

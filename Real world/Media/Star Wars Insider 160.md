@@ -3,8 +3,8 @@ title: "Star Wars Insider 160"
 aliases:
   - "Insider 160"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Insider_160"
-revision: 15316777
-archived: 2026-12-03
+revision: 15902074
+archived: 2026-12-21
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Star Wars Insider issues]]"
@@ -19,7 +19,7 @@ tags:
 > |---|---|
 > | **Attribution information** | |
 > | Editor(s) | [[Jonathan Wilkins]] |
-> | Contributor(s) | • [[Tricia Barr]]<br>• Dan Brooks<br>• [[James Burns]]<br>• Patrice Girod<br>• [[Michael Kogge]]<br>• [[Vanessa Marshall]]<br>• [[Mark Newbold]]<br>• [[Amy Ratcliffe]]<br>• [[Pete Vilmur]]<br>• [[Calum Waddell]]<br>• [[Daniel Wallace]]<br>• Jonathan Wilkins<br>• [[Bryan Young]] |
+> | Contributor(s) | • [[Tricia Barr]]<br>• [[Dan Brooks]]<br>• [[James Burns]]<br>• [[Patrice Girod]]<br>• [[Michael Kogge]]<br>• [[Vanessa Marshall]]<br>• [[Mark Newbold]]<br>• [[Amy Ratcliffe]]<br>• [[Pete Vilmur]]<br>• [[Calum Waddell]]<br>• [[Daniel Wallace]]<br>• [[Jonathan Wilkins]]<br>• [[Bryan Young]] |
 > | **Publication information** | |
 > | Publisher | [[Titan Magazines]] |
 > | Release date | [[September 22]], [[2015]][^Titan-Magazines-1] |

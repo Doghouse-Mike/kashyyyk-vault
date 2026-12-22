@@ -1,11 +1,18 @@
 ---
 title: "Category:Tagge Corporation locations"
+aliases:
+  - "Category:Tagge Corporation locations"
+source: "https://starwars.fandom.com/wiki/Category:Tagge_Corporation_locations"
+revision: 13074715
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by affiliation]]"
+  - "[[Category - Tagge Corporation]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tagge Corporation locations
+This category is for locations of [[Tagge Corporation]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

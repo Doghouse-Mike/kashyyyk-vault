@@ -1,17 +1,30 @@
 ---
 title: "Category:Tammuz sector locations"
+aliases:
+  - "Category:Tammuz sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Tammuz_sector_locations"
+revision: 14882746
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tammuz sector locations
+Locations in the [[Tammuz sector - Legends|Tammuz sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (35)
+## Pages in this category (41)
 
 - [[Aderalis]]
+- [[Category - Deralia locations|Category:Deralia locations]]
+- [[Category - Fyodos locations|Category:Fyodos locations]]
+- [[Category - Gansevor locations|Category:Gansevor locations]]
+- [[Category - Kaddak locations|Category:Kaddak locations]]
+- [[Category - Tammuz-an locations|Category:Tammuz-an locations]]
+- [[Category - Tatrang system locations|Category:Tatrang system locations]]
 - [[Chuzalla]]
 - [[Chuzalla system]]
 - [[Chuzalla system - Legends|Chuzalla system/Legends]]

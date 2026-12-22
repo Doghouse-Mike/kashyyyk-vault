@@ -1,11 +1,16 @@
 ---
 title: "Category:Glikkin costumes"
+aliases:
+  - "Category:Glikkin costumes"
+source: "https://starwars.fandom.com/wiki/Category:Glikkin_costumes"
+revision: 14600088
+archived: 2026-12-21
+categories:
+  - "[[Category - Hunters of the Outer Rim costumes]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Glikkin costumes
+This category is for [[Clothing|costumes]] worn by [[Glikkin]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

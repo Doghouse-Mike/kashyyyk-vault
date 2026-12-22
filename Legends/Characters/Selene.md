@@ -1,8 +1,8 @@
 ---
 title: "Selene"
 source: "https://starwars.fandom.com/wiki/Selene"
-revision: 14989667
-archived: 2026-12-03
+revision: 15888891
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -23,6 +23,7 @@ tags:
 > | Gender | [[Gender - Legends\|Female]][^KotOR-2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Sith Academy (Korriban)\|Sith Academy]][^KotOR-2] |
+> | Masters | [[Uthar Wynn]] |
 
 > "*You knew someone named Selene?*"\
 > "*Selene? She's the one who convinced me to come to the academy with her.*"

@@ -3,8 +3,8 @@ title: "Colo claw fish/Legends"
 aliases:
   - "Colo claw fish/Legends"
 source: "https://starwars.fandom.com/wiki/Colo_claw_fish/Legends"
-revision: 15821450
-archived: 2026-12-02
+revision: 15894875
+archived: 2026-12-21
 categories:
   - "[[Category - Bioluminescent creatures]]"
   - "[[Category - Carnivorous creatures]]"
@@ -126,6 +126,7 @@ A colo claw fish
 - *[[Star Wars - Episode I - The Visual Dictionary|Star Wars: Episode I: The Visual Dictionary]]*
 - [[Star Wars - Episode I Insider's Guide|*Star Wars*: Episode I *Insider's Guide*]]
 - *[[Secrets of Naboo]]*
+- [[The Mantaris|The *Mantaris*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429050716/http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg)) ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010215b&c=rpg) is defunct)
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections III]]*
 
@@ -147,8 +148,7 @@ A colo claw fish
 - *[[Totally - The Phantom Menace|Totally: The Phantom Menace]]*
 - [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 1]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140714085853/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1) is obsolete)
 - *[[Star Wars - What Makes a Monster_|Star Wars: What Makes a Monster?]]*
-
-   [colo claw fish](https://web.archive.org/web/20140115091745/http://starwars.com/explore/encyclopedia/characters/coloclawfish) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/coloclawfish) is defunct)
+- [colo claw fish](https://web.archive.org/web/20140115091745/http://starwars.com/explore/encyclopedia/characters/coloclawfish) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/coloclawfish) is defunct)
 - *[[Nexus of Power]]*
 
 ## Notes and references

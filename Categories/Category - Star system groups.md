@@ -1,11 +1,18 @@
 ---
 title: "Category:Star system groups"
+aliases:
+  - "Category:Star system groups"
+source: "https://starwars.fandom.com/wiki/Category:Star_system_groups"
+revision: 14839863
+archived: 2026-12-22
+categories:
+  - "[[Category - Location groups]]"
+  - "[[Category - Star systems]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star system groups
+This category is for groups of multiple [[Star system|star systems]] under a single name.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Barloz-class medium freighter"
 aliases:
   - "Barloz-class freighter"
 source: "https://starwars.fandom.com/wiki/Barloz-class_medium_freighter"
-revision: 15474256
-archived: 2026-12-02
+revision: 15904896
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Corellian Engineering Corporation products]]"
@@ -84,7 +84,7 @@ The ***Barloz*-class medium freighter**, also known simply as the **Barloz freig
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Carguero_clase_Barloz)
-- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%90%E3%83%BC%E3%83%AD%E3%83%83%E3%83%84%E7%B4%9A%E8%B2%A8%E7%89%A9%E8%88%B9)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%90%E3%83%BC%E3%83%AD%E3%83%83%E3%83%84%E7%B4%9A%E4%B8%AD%E5%9E%8B%E8%B2%A8%E7%89%A9%E8%88%B9)
 
 - Related categories:
-- Barloz-class medium freighters
+- [[Category - Barloz-class medium freighters|Barloz-class medium freighters]]

@@ -1,11 +1,22 @@
 ---
 title: "Category:Emperor's throne rooms"
+aliases:
+  - "Category:Emperor's throne rooms"
+source: "https://starwars.fandom.com/wiki/Category:Emperor's_throne_rooms"
+revision: 14925982
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Empire locations]]"
+  - "[[Category - Locations of the Sith]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for the [[Galactic Emperor|Emperor]]'s [[Throne|throne]] rooms.
 
-# Emperor's throne rooms
+#### [[Star Wars Legends|Legends]]
+
+\
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

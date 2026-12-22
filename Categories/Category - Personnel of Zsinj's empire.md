@@ -1,15 +1,21 @@
 ---
 title: "Category:Personnel of Zsinj's empire"
+aliases:
+  - "Category:Personnel of Zsinj's empire"
+source: "https://starwars.fandom.com/wiki/Category:Personnel_of_Zsinj's_empire"
+revision: 12162416
+archived: 2026-12-22
+categories:
+  - "[[Category - Imperial warlord personnel]]"
+  - "[[Category - Zsinj's Empire]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Personnel of Zsinj's empire
+Members of [[Zsinj's Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (56)
+## Pages in this category (57)
 
 - [[A2 (droid)]]
 - [[A3 (droid)]]
@@ -18,6 +24,7 @@ tags:
 - [[Blackwing Two]]
 - [[Bock Nabyl]]
 - [[Bradan]]
+- [[Category - Stormtroopers of Zsinj's empire|Category:Stormtroopers of Zsinj's empire]]
 - [[Control Aleph-One]]
 - [[Dewback Kord]]
 - [[Edda Gast]]

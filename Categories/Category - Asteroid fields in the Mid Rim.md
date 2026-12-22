@@ -1,11 +1,18 @@
 ---
 title: "Category:Asteroid fields in the Mid Rim"
+aliases:
+  - "Category:Asteroid fields in the Mid Rim"
+source: "https://starwars.fandom.com/wiki/Category:Asteroid_fields_in_the_Mid_Rim"
+revision: 14925592
+archived: 2026-12-21
+categories:
+  - "[[Category - Asteroid fields by region]]"
+  - "[[Category - Astronomical objects in the Mid Rim]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Asteroid fields in the Mid Rim
+This category is for [[Asteroid field|asteroid fields]] located in the [[Mid Rim Territories|Mid Rim]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

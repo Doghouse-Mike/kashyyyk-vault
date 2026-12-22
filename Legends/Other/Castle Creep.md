@@ -1,8 +1,8 @@
 ---
 title: "Castle Creep"
 source: "https://starwars.fandom.com/wiki/Castle_Creep"
-revision: 14203632
-archived: 2026-12-02
+revision: 15889193
+archived: 2026-12-21
 categories:
   - "[[Category - Holofilms]]"
   - "[[Category - Legends articles]]"
@@ -16,9 +16,9 @@ tags:
 > ―Allana Solo to Leia and Han Solo
 >
 
-***Castle Creep*** was a [[Holovid - Legends|holovid]] popular amongst children of the [[Galactic Federation of Free Alliances|Galactic Alliance]] around the time in which [[Allana Djo Solo|Allana Solo]] was growing up under the care of [[Han Solo - Legends|Han]] and [[Leia Organa Solo - Legends|Leia Organa Solo]], in approximately [[43 ABY]]. *Castle Creep* was an adventure story with vibrant characters such as [[Dragon (disambiguation)|dragons]]. One dragon was named [[Perystal]], another character's name was [[Prince Gothik]].
+***Castle Creep*** was a [[Holovid - Legends|holovid]] popular amongst children of the [[Galactic Federation of Free Alliances|Galactic Alliance]] around the time in which [[Allana Djo Solo|Allana Solo]] was growing up under the care of [[Han Solo - Legends|Han]] and [[Leia Organa Solo - Legends|Leia Organa Solo]], in approximately [[43 ABY]]. *Castle Creep* was an adventure story with vibrant characters such as [[Dragon (disambiguation)|dragons]]. One dragon was named [[Perystal]], another character's name was [[Prince Gothik]].[^mf-1]
 
-[[Lando Calrissian, Junior|Lando Calrissian Jr.]], a friend of Allana's, also watched the holovid on a regular basis. Lando Jr. owned a toy of Perystal and Prince Gothik.
+[[Lando Calrissian, Junior|Lando Calrissian Jr.]], a friend of Allana's, also watched the holovid on a regular basis. Lando Jr. owned a toy of Perystal and Prince Gothik.[^mf-1]
 
 ## Appearances
 
@@ -26,7 +26,7 @@ tags:
 
 ## Notes and references
 
-[^Millennium-Falcon-novel--1]: [[Millennium Falcon (novel)|*Millennium Falcon*]]
+[^mf-1]: [[Millennium Falcon (novel)|*Millennium Falcon*]]
 
 In other languages
 

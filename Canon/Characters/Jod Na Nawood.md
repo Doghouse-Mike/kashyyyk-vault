@@ -7,8 +7,8 @@ aliases:
   - "Jodwick Zank"
   - "Silvo"
 source: "https://starwars.fandom.com/wiki/Jod_Na_Nawood"
-revision: 15813936
-archived: 2026-12-02
+revision: 15901890
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty Hunters' Guild bounty hunters]]"
   - "[[Category - Canon articles]]"
@@ -216,7 +216,7 @@ As a [[Force-sensitive]], Na Nawood was able to harness the power of [[The Force
 
 ## Equipment
 
-As Silvo, Na Nawood wore a helmet and a face-covering mask with angular designs. His attire featured layered clothing with a long knee-length coat, with a [[Bandolier|bandolier]] loaded with ammunition across the chest.[^Real-Adventure-2] While escaping, he carried a [[PCC-64 blaster pistol]][^Way-Way-Out-9] as well as a giant [[Dagger|dagger]]-[[Knife|knife]] looted from a corpse aboard the *Onyx Cinder*.[^Very-Astrogation-7] Na Nawood later claimed a [[Unidentified lightsaber (Lanupa)|lightsaber]] from Tak Rennod's [[Captain Rennod's Lair|lair]] for his own.[^Lot-to-Learn-6] After killing Brutus with his own [[Blaster musket|blaster musket]], Na Nawood regained his old attire; his old [[Helmet|helmet]], coat, bandolier, and another blaster pistol model in a reverse-draw [[Holster|holster]].[^WrGBISMT-16]
+As Silvo, Na Nawood wore a [[Jod Na Nawood's pirate helmet|helmet]] and a face-covering mask with angular designs. His attire featured layered clothing with a long knee-length coat, with a [[Bandolier|bandolier]] loaded with ammunition across the chest.[^Real-Adventure-2] While escaping, he carried a [[PCC-64 blaster pistol]][^Way-Way-Out-9] as well as a giant [[Dagger|dagger]]-[[Knife|knife]] looted from a corpse aboard the *Onyx Cinder*.[^Very-Astrogation-7] Na Nawood later claimed a [[Unidentified lightsaber (Lanupa)|lightsaber]] from Tak Rennod's [[Captain Rennod's Lair|lair]] for his own.[^Lot-to-Learn-6] After killing Brutus with his own [[Blaster musket|blaster musket]], Na Nawood regained his old attire; his old [[Helmet|helmet]], coat, bandolier, and another blaster pistol model in a reverse-draw [[Holster|holster]].[^WrGBISMT-16]
 
 ## Behind the scenes
 

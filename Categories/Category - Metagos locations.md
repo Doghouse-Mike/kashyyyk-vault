@@ -1,11 +1,18 @@
 ---
 title: "Category:Metagos locations"
+aliases:
+  - "Category:Metagos locations"
+source: "https://starwars.fandom.com/wiki/Category:Metagos_locations"
+revision: 15139320
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Metagos locations
+This category is for locations on [[Metagos]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

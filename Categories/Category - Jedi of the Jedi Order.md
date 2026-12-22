@@ -1,15 +1,27 @@
 ---
 title: "Category:Jedi of the Jedi Order"
+aliases:
+  - "Category:Jedi of the Jedi Order"
+source: "https://starwars.fandom.com/wiki/Category:Jedi_of_the_Jedi_Order"
+revision: 13605370
+archived: 2026-12-22
+categories:
+  - "[[Category - Jedi individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Jedi]] of the [[Jedi Order]].
 
-# Jedi of the Jedi Order
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Jedi_de_la_Orden_Jedi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A0%E1%83%93%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%AF%E1%83%94%E1%83%93%E1%83%90%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Jedi_D%C3%BCzeni%27nin_Jedi%27lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (154)
+## Pages in this category (168)
 
 - [[Ahmar]]
 - [[Aida Forte's Jedi Master]]
@@ -20,7 +32,20 @@ tags:
 - [[Carok Hittak]]
 - [[Caryn (Jedi)]]
 - [[Casieck Akinslesh]]
-- [[Cervil the Uncanny]]
+- [[Category - AgriCorps members|Category:AgriCorps members]]
+- [[Category - Archaeologists of the Jedi Order|Category:Archaeologists of the Jedi Order]]
+- [[Category - Army of Light members|Category:Army of Light members]]
+- [[Category - ExplorCorps members|Category:ExplorCorps members]]
+- [[Category - Jedi assault team members|Category:Jedi assault team members]]
+- [[Category - Jedi Commanders|Category:Jedi Commanders]]
+- [[Category - Jedi Consulars of the Jedi Order|Category:Jedi Consulars of the Jedi Order]]
+- [[Category - Jedi Knights of the Jedi Order|Category:Jedi Knights of the Jedi Order]]
+- [[Category - Jedi Masters of the Jedi Order|Category:Jedi Masters of the Jedi Order]]
+- [[Category - Jedi trainees of the Jedi Order|Category:Jedi trainees of the Jedi Order]]
+- [[Category - Jedi Vanguards|Category:Jedi Vanguards]]
+- [[Category - Jedi-Republic task force members|Category:Jedi-Republic task force members]]
+- [[Category - Lost Jedi|Category:Lost Jedi]]
+- [[Category - Wayseekers|Category:Wayseekers]]
 - [[Chareg Yim]]
 - [[Chrethbac]]
 - [[Danak]]
@@ -59,6 +84,7 @@ tags:
 - [[Lah Kara]]
 - [[Lahzar]]
 - [[Larad Noon]]
+- [[Lokan's apprentice]]
 - [[Ma-Dok Risto]]
 - [[Mari-Elan Nora]]
 - [[Marrok]]
@@ -85,6 +111,7 @@ tags:
 - [[Rawn Shonson's master]]
 - [[Reda Jalooz]]
 - [[Restelly Quist]]
+- [[Roan Shryne (2)|Roan Shryne]]
 - [[Ross Mysliwiec]]
 - [[Rowan Urr]]
 - [[Samara the Blue]]
@@ -148,7 +175,6 @@ tags:
 - [[Unidentified Nikto Jedi]]
 - [[Unidentified Rebel Alliance–affiliated individual]]
 - [[Unidentified Rodian Jedi (Flashpoint Station)]]
-- [[Unidentified rogue Jedi]]
 - [[Unidentified Selkath Jedi]]
 - [[Unidentified Togruta Jedi (meditation)]]
 - [[Unidentified training partner]]

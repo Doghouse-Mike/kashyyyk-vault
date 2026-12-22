@@ -1,8 +1,8 @@
 ---
 title: "Marc Thompson"
 source: "https://starwars.fandom.com/wiki/Marc_Thompson"
-revision: 15875707
-archived: 2026-12-02
+revision: 15899276
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Anakin Skywalker]]"
   - "[[Category - Actors who have portrayed Appo]]"
@@ -206,17 +206,19 @@ tags:
 | 2026 | [[Hiding from the Dark (audiobook)\|*Hiding from the Dark*]] | Narrator[^Hiding-from-the-Dark-96] | Canon |  |
 | 2026 | [[X-Wing - Isard's Revenge (unabridged audiobook)\|*X-Wing: Isard's Revenge*]] | Narrator[^X-Wing-Isard-s-Revenge-97] | Legends | Released as part of *The Essential Legends Collection* |
 | 2026 | [[X-Wing - Starfighters of Adumar (unabridged audiobook)\|*X-Wing: Starfighters of Adumar*]] | Narrator[^X-Wing-Starfighters-of-Adumar-98] | Legends | Released as part of *The Essential Legends Collection* |
-| 2026 | [[Choices of One (audiobook)\|*Choices of One*]] | Narrator[^Choices-of-One--99] | Legends | Released as part of *The Essential Legends Collection* |
-| 2027 | [[Star Wars - A New Hope (unabridged audiobook)\|*Star Wars: A New Hope*]] | Narrator[^Star-Wars-A-New-Hope--100] | Legends |  |
-| 2027 | [[Star Wars - The Empire Strikes Back (unabridged audiobook)\|*Star Wars: The Empire Strikes Back*]] | Narrator[^Star-Wars-The-Empire-Strikes-Back--101] | Legends |  |
-| 2027 | [[Star Wars - Return of the Jedi (unabridged audiobook)\|*Star Wars: Return of the Jedi*]] | Narrator[^Star-Wars-Return-of-the-Jedi--102] | Legends |  |
+| 2026 | [[Choices of One (audiobook)\|*Choices of One*]] | Narrator[^Choices-of-One-99] | Legends | Released as part of *The Essential Legends Collection* |
+| [[2027]] | [[Star Wars 5-Minute Stories (audiobook)\|*Star Wars 5-Minute Stories*]] | Narrator[^5-Minute-Stories-100] | Canon |  |
+| 2027 | [[Star Wars - A New Hope (unabridged audiobook)\|*Star Wars: A New Hope*]] | Narrator[^Star-Wars-A-New-Hope-101] | Legends |  |
+| 2027 | [[Star Wars - The Empire Strikes Back (unabridged audiobook)\|*Star Wars: The Empire Strikes Back*]] | Narrator[^Star-Wars-The-Empire-Strikes-Back-102] | Legends |  |
+| 2027 | [[Star Wars - Return of the Jedi (unabridged audiobook)\|*Star Wars: Return of the Jedi*]] | Narrator[^Star-Wars-Return-of-the-Jedi-103] | Legends |  |
+| 2027 | [[Twin Crossroads (audiobook)\|*Twin Crossroads*]] | Narrator[^Twin-Crossroads-104] | Canon |  |
 
 ### Filmography
 
 | Year | Title | Series | Contribution | Notes |
 | --- | --- | --- | --- | --- |
-| [[2021]] | "[[Tatooine Rhapsody]]" | *[[Star Wars - Visions\|Star Wars: Visions]]* | [[Lan Ar-Shoo]] | English voice only[^Tatooine-Rhapsody-103] |
-| 2021 | "[[THE TWINS]]" | *Star Wars: Visions* | T-Stormtrooper | English voice only[^THE-TWINS-104] |
+| [[2021]] | "[[Tatooine Rhapsody]]" | *[[Star Wars - Visions\|Star Wars: Visions]]* | [[Lan Ar-Shoo]] | English voice only[^Tatooine-Rhapsody-105] |
+| 2021 | "[[THE TWINS]]" | *Star Wars: Visions* | T-Stormtrooper | English voice only[^THE-TWINS-106] |
 
 ## Sources
 
@@ -334,12 +336,14 @@ tags:
 [^Hiding-from-the-Dark-96]: [[Hiding from the Dark (audiobook)|*Hiding from the Dark* audiobook]]
 [^X-Wing-Isard-s-Revenge-97]: [[X-Wing - Isard's Revenge (unabridged audiobook)|*X-Wing: Isard's Revenge* unabridged audiobook]]
 [^X-Wing-Starfighters-of-Adumar-98]: [[X-Wing - Starfighters of Adumar (unabridged audiobook)|*X-Wing: Starfighters of Adumar* unabridged audiobook]]
-[^Choices-of-One--99]: [[Choices of One (audiobook)|*Choices of One (audiobook)*]]
-[^Star-Wars-A-New-Hope--100]: [[Star Wars - A New Hope (unabridged audiobook)|*Star Wars: A New Hope (unabridged audiobook)*]]
-[^Star-Wars-The-Empire-Strikes-Back--101]: [[Star Wars - The Empire Strikes Back (unabridged audiobook)|*Star Wars: The Empire Strikes Back (unabridged audiobook)*]]
-[^Star-Wars-Return-of-the-Jedi--102]: [[Star Wars - Return of the Jedi (unabridged audiobook)|*Star Wars: Return of the Jedi (unabridged audiobook)*]]
-[^Tatooine-Rhapsody-103]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[Tatooine Rhapsody]]"
-[^THE-TWINS-104]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[THE TWINS]]" |
+[^Choices-of-One-99]: [[Choices of One (audiobook)|*Choices of One (audiobook)*]]
+[^5-Minute-Stories-100]: [[Star Wars 5-Minute Stories (audiobook)|*Star Wars 5-Minute Stories* audiobook]]
+[^Star-Wars-A-New-Hope-101]: [[Star Wars - A New Hope (unabridged audiobook)|*Star Wars: A New Hope* unabridged audiobook]]
+[^Star-Wars-The-Empire-Strikes-Back-102]: [[Star Wars - The Empire Strikes Back (unabridged audiobook)|*Star Wars: The Empire Strikes Back* unabridged audiobook]]
+[^Star-Wars-Return-of-the-Jedi-103]: [[Star Wars - Return of the Jedi (unabridged audiobook)|*Star Wars: Return of the Jedi* unabridged audiobook]]
+[^Twin-Crossroads-104]: [[Twin Crossroads (audiobook)|*Twin Crossroads* audiobook]]
+[^Tatooine-Rhapsody-105]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[Tatooine Rhapsody]]"
+[^THE-TWINS-106]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[THE TWINS]]" |
 | --- |
 
 ## External links

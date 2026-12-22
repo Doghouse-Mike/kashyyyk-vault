@@ -3,10 +3,11 @@ title: "Charal"
 aliases:
   - "Queen Charal"
 source: "https://starwars.fandom.com/wiki/Charal"
-revision: 15797011
-archived: 2026-12-02
+revision: 15898627
+archived: 2026-12-21
 categories:
   - "[[Category - Endorians]]"
+  - "[[Category - Enslavers]]"
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -115,7 +116,7 @@ Pleased, Charal extracted the required saliva from the [[Prisoner - Legends|capt
 > ―Pfilbee Jhorn
 >
 
-When the [[Galactic Empire - Legends|Galactic Empire]] first explored the Sanctuary Moon, the Marauders captured the Imperial scouting party, including a Human [[Sergeant - Legends|Sergeant]] named [[Pfilbee Jhorn]]. Charal relished the hope that she could escape at last with the Imperials. Nevertheless, the Marauders merely took the intruders down into their gritty [[Prison - Legends|cellblocks]], deprived them of their possessions, and [[Torture - Legends|tortured]] one of them to death. Unbeknownst to Terak, the Force witch sneaked into the dungeons to parley with Jhorn and his men. Charal promised to help the survey team escape as long as they vowed to take her with them. The prisoners agreed to the deal, but Terak learned of Charal's treachery before she could escape. He grew angry and had the Sister tossed into a cage even as the Imperials ran to their freedom. The woman stayed in prison until the King finally agreed to forgive her betrayal and let her become his second-in-command again.[^Illustrated-5]
+When the [[Galactic Empire - Legends|Galactic Empire]] first explored the Sanctuary Moon, the Marauders captured the Imperial scouting party, including a Human [[Sergeant - Legends|Sergeant]] named [[Pfilbee Jhorn]]. Charal relished the hope that she could escape at last with the Imperials. Nevertheless, the Marauders merely took the intruders down into their gritty [[Prison - Legends|cellblocks]], deprived them of their possessions, and [[Torture - Legends|tortured]] one of them to death. Unbeknownst to Terak, the Force witch sneaked into the dungeons to parley with Jhorn and his men. Charal promised to help the survey team escape as long as they vowed to take her with them. The prisoners agreed to the deal, but Terak learned of Charal's treachery before she could escape. He grew angry and had the Sister tossed into a cage, even as the Imperials ran to their freedom. The woman stayed in prison until the King finally agreed to forgive her betrayal and let her become his second-in-command again.[^Illustrated-5]
 
 #### Run-in with Logray
 

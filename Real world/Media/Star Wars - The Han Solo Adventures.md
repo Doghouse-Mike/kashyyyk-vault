@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: The Han Solo Adventures"
   - "The Han Solo Adventures"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Han_Solo_Adventures"
-revision: 15837526
-archived: 2026-12-03
+revision: 15901732
+archived: 2026-12-21
 categories:
   - "[[Category - Legends media]]"
   - "[[Category - Legends novel series]]"
@@ -64,4 +64,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%B0%E1%83%90%E1%83%9C_%E1%83%A1%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%A1_%E1%83%97%E1%83%90%E1%83%95%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%A1%E1%83%90%E1%83%95%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 - [polski](https://www.ossus.pl/biblioteka/Przygody_Hana_Solo)
 - [српски / srpski](https://starwars.fandom.com/sr/wiki/The_Han_Solo_Adventures)
-- [Türkçe](https://starwarsturkiye.com/wiki/The_Han_Solo_Adventures)
+- [Türkçe](https://starwarsturkiye.com/wiki/Star_Wars:_Han_Solo%27nun_Maceralar%C4%B1)

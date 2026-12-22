@@ -3,8 +3,8 @@ title: "Viento"
 aliases:
   - "Senator Viento"
 source: "https://starwars.fandom.com/wiki/Viento"
-revision: 15778901
-archived: 2026-12-03
+revision: 15893924
+archived: 2026-12-21
 categories:
   - "[[Category - Confederacy of Independent Systems individuals]]"
   - "[[Category - Galactic Republic senators]]"
@@ -16,6 +16,8 @@ kind: "Characters"
 tags:
   - fandom/starwars
 ---
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
+
 > [!infobox|character] Viento
 > ![Viento|250](https://static.wikia.nocookie.net/starwars/images/6/6d/Viento.jpg/revision/latest/scale-to-width-down/800)
 >
@@ -60,6 +62,7 @@ After his [[Death - Legends|death]], Viento was [[Carbon-freezing - Legends|froz
 ## Sources
 
 - *[[The New Essential Chronology]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 

@@ -1,20 +1,41 @@
 ---
 title: "Category:Imperial Military"
+aliases:
+  - "Category:Imperial Military"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Military"
+revision: 15825542
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Empire organizations]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For all articles pertaining to the [[Imperial Military]].
 
-# Imperial Military
+In other languages
+
+- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%9A%CE%B1%CF%84%CE%B7%CE%B3%CE%BF%CF%81%CE%AF%CE%B1:%CE%91%CF%85%CF%84%CE%BF%CE%BA%CF%81%CE%B1%CF%84%CE%BF%CF%81%CE%B9%CE%BA%CF%8C%CF%82_%CE%A3%CF%84%CF%81%CE%B1%CF%84%CF%8C%CF%82)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%AB%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:%C4%B0mparatorluk_Askeriyesi)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (72)
+## Pages in this category (81)
 
 - [[Anti-ordnance EM probe]]
 - [[Autoturret]]
 - [[Autoturret - Legends|Autoturret/Legends]]
 - [[Blaster rack]]
+- [[Category - Darth Krayt's Galactic Empire military|Category:Darth Krayt's Galactic Empire military]]
+- [[Category - Fel Empire military|Category:Fel Empire military]]
+- [[Category - Imperial Army|Category:Imperial Army]]
+- [[Category - Imperial military bases|Category:Imperial military bases]]
+- [[Category - Imperial Military organizations|Category:Imperial Military organizations]]
+- [[Category - Imperial military personnel|Category:Imperial military personnel]]
+- [[Category - Imperial military specializations|Category:Imperial military specializations]]
+- [[Category - Imperial Navy|Category:Imperial Navy]]
+- [[Category - Vehicle classes of the Galactic Empire|Category:Vehicle classes of the Galactic Empire]]
 - [[Degrade]]
 - [[Demerit]]
 - [[DL-44 heavy blaster pistol]]

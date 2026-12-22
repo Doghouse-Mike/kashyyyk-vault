@@ -3,8 +3,8 @@ title: "James Earl Jones"
 aliases:
   - "JEJ"
 source: "https://starwars.fandom.com/wiki/James_Earl_Jones"
-revision: 15588511
-archived: 2026-12-02
+revision: 15906436
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Anakin Skywalker]]"
   - "[[Category - Deceased actors]]"
@@ -37,7 +37,7 @@ tags:
 > ―James Earl Jones, on how George Lucas chose him to voice Darth Vader
 >
 
-**James Earl Jones** ([[January 17]], [[1930s#1931|1931]] – [[September 9]], [[2024]]) was an American actor who voiced [[Anakin Skywalker|Darth Vader]] in the [[Star Wars saga|*Star Wars* saga]]. A renowned stage actor, he dubbed over [[David Prowse]]'s performance in Vader's [[Darth Vader's armor|suit]] for the [[Original trilogy|original trilogy]], with [[Bob Anderson]] also serving as Vader's stuntman and [[Sebastian Shaw]] playing the unmasked Vader. Jones also performed some of Vader's dialogue in *[[The Star Wars Holiday Special]]* of [[1978]], the animated television series *[[Star Wars Rebels]]* between [[2014]] and [[2016]], and the latter year's *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*. He also voiced additional lines in [[2005]]'s [[Star Wars - Episode III Revenge of the Sith|*Revenge of the Sith*]] and [[2019]]'s [[Star Wars - Episode IX The Rise of Skywalker|*The Rise of Skywalker*]]. Jones lended his voice as Darth Vader for [[Lucasfilm]] to use via an artificial intelligence program for the [[2022]] television series *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]*, with [[Hayden Christensen]] performing as Vader in his suit.
+**James Earl Jones** ([[January 17]], [[1930s#1931|1931]] – [[September 9]], [[2024]]) was an American actor who voiced [[Anakin Skywalker|Darth Vader]] in the [[Star Wars saga|*Star Wars* saga]]. A renowned stage actor, he dubbed over [[David Prowse]]'s performance in Vader's [[Darth Vader's armor|suit]] for the [[Original trilogy|original trilogy]], with [[Bob Anderson]] also serving as Vader's stuntman and [[Sebastian Shaw]] playing the unmasked Vader. Jones also performed some of Vader's dialogue in *[[The Star Wars Holiday Special]]* of [[1978]], the animated television series *[[Star Wars Rebels]]* between [[2014]] and [[2016]], and the latter year's *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*. He also voiced additional lines in [[2005]]'s [[Star Wars - Episode III Revenge of the Sith|*Revenge of the Sith*]] and [[2019]]'s [[Star Wars - Episode IX The Rise of Skywalker|*The Rise of Skywalker*]]. Jones lent his voice as Darth Vader for [[Lucasfilm]] to use via an artificial intelligence program for the [[2022]] television series *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]*, with [[Hayden Christensen]] performing as Vader in his suit.
 
 ## Biography
 
@@ -147,8 +147,8 @@ James Earl Jones passed away on [[September 9]], [[2024]],[^RS-obituary-2] with 
 [^VP-9]: [Vice President](https://en.wikipedia.org/wiki/Vice_President_of_the_United_States) [Kamala Harris](https://en.wikipedia.org/wiki/Kamala_Harris) ([@VP](https://twitter.com/VP)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/VP/status/1833589507305992699) on [[September 10]], [[2024]]) (**[backup link](https://web.archive.org/web/20240911061821/https://twitter.com/VP/status/1833589507305992699)**)
 [^EW-Vader-10]: [Darth Vader Lives!](https://ew.com/article/2016/06/23/darth-vader-rogue-one-star-wars) by Anthony Breznican on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([[June 23]], [[2016]]) ([backup link](https://web.archive.org/web/20200108111140/https://ew.com/article/2016/06/23/darth-vader-rogue-one-star-wars))
 [^Respeecher-11]: [Darth Vader's Voice Emanated From War-Torn Ukraine](https://www.vanityfair.com/hollywood/2022/09/darth-vaders-voice-emanated-from-war-torn-ukraine) by Anthony Breznican on [*Vanity Fair*](https://en.wikipedia.org/wiki/Vanity_Fair_(magazine%29) ([[September 23]], [[2022]]) ([backup link](https://web.archive.org/web/20220923151721/https://www.vanityfair.com/hollywood/2022/09/darth-vaders-voice-emanated-from-war-torn-ukraine))
-[^Daniels-Tribute-12]: [[Anthony Daniels]] ([@ADaniels3PO](https://twitter.com/ADaniels3PO)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/ADaniels3PO/status/1833395657463210090)): "James Earl Jones was the sweetest man who played the badest villain. Now, that's acting. His voice will be with us, always." ([backup link](https://archive.ph/ZK4Nz)) ‡
-[^Mark-Tribute-13]: [[Mark Hamill]] ([@MarkHamill](https://twitter.com/MarkHamill)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/MarkHamill/status/1833246565168803985)): "#RIP dad 💔" ([backup link](https://archive.ph/Qoa0S)) ‡
+[^Daniels-Tribute-12]: [[Anthony Daniels]] ([@ADaniels3PO](https://twitter.com/ADaniels3PO)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/ADaniels3PO/status/1833395657463210090)): "James Earl Jones was the sweetest man who played the badest villain. Now, that's acting. His voice will be with us, always." ([backup link](https://web.archive.org/web/20240910064242/https://twitter.com/ADaniels3PO/status/1833395657463210090))
+[^Mark-Tribute-13]: [[Mark Hamill]] ([@MarkHamill](https://twitter.com/MarkHamill)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/MarkHamill/status/1833246565168803985)): "#RIP dad 💔" ([backup link](https://megalodon.jp/2026-1123-1825-36/https://x.com:443/MarkHamill/status/1833246565168803985))
 
 ## External links
 

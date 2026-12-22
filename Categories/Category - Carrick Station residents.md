@@ -1,11 +1,16 @@
 ---
 title: "Category:Carrick Station residents"
+aliases:
+  - "Category:Carrick Station residents"
+source: "https://starwars.fandom.com/wiki/Category:Carrick_Station_residents"
+revision: 14017811
+archived: 2026-12-21
+categories:
+  - "[[Category - Space station residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Carrick Station residents
+Residents of [[Carrick Station]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

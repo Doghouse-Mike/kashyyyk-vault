@@ -2,10 +2,9 @@
 title: "Varin Arabella"
 aliases:
   - "Arabella"
-  - "Varin"
 source: "https://starwars.fandom.com/wiki/Varin_Arabella"
-revision: 15665584
-archived: 2026-12-03
+revision: 15899606
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - House Barnaba]]"

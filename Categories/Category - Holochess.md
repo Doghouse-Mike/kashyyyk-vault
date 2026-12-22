@@ -1,11 +1,16 @@
 ---
 title: "Category:Holochess"
+aliases:
+  - "Category:Holochess"
+source: "https://starwars.fandom.com/wiki/Category:Holochess"
+revision: 12006241
+archived: 2026-12-21
+categories:
+  - "[[Category - Hologames]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Holochess
+Variants of [[Holochess - Legends|holochess]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

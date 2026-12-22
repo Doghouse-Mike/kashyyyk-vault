@@ -3,8 +3,8 @@ title: "Naboo Royal Starship/Legends"
 aliases:
   - "Naboo Royal Starship/Legends"
 source: "https://starwars.fandom.com/wiki/Naboo_Royal_Starship/Legends"
-revision: 15827674
-archived: 2026-12-02
+revision: 15888361
+archived: 2026-12-21
 categories:
   - "[[Category - J-type 327 Nubian starships]]"
   - "[[Category - Legends articles]]"
@@ -68,6 +68,9 @@ The Naboo Royal Starship was originally commissioned under the rule of [[King - 
 
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - *[[Secrets of Naboo]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Tatooine Limited]]*
 

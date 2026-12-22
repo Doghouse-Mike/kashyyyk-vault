@@ -1,11 +1,17 @@
 ---
 title: "Category:Korriban residents"
+aliases:
+  - "Category:Korriban residents"
+source: "https://starwars.fandom.com/wiki/Category:Korriban_residents"
+revision: 14197876
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Korriban residents
+Residents of the planet [[Korriban - Legends|Korriban]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

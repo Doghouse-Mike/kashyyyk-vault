@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of the Nebula Front crisis"
+aliases:
+  - "Category:Battles of the Nebula Front crisis"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Nebula_Front_crisis"
+revision: 15434841
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by conflict]]"
+  - "[[Category - Battles during the Great Peace of the Republic]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Nebula Front crisis
+This category is for battles of the [[Nebula Front - Legends|Nebula Front]] crisis.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

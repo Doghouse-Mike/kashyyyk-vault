@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Pyke pilot 2"
 source: "https://starwars.fandom.com/wiki/Unidentified_Pyke_pilot_2"
-revision: 15583027
-archived: 2026-12-03
+revision: 15889370
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -28,7 +28,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Pyke Syndicate]][^CH2-MSL-2] |
 
-A [[Pyke]] served as a **pilot** for the [[Pyke Syndicate]] during the [[Imperial Era]].[^CH2-MSL-2] Between [[17 BBY]] and around [[13 BBY]],[^ShadowLordDate-1] they helped [[Pilot|pilot]] a Pyke cruiser alongside another [[Unidentified Pyke pilot 1|Pyke pilot]] in the [[Janix's star system]]. Although their [[Cruiser|cruiser]] was hijacked by [[Spybot]], who prevented them from jumping into [[Hyperspace|hyperspace]]. The droid took control of the guidance system to redirect them to a [[Janix moon 1|nearby]] [[Moon|moon]] and [[Jammer|jammed]] their [[Comlink|comms]] so they won't send a [[Distress signal|distress signal]]. Both pilots attempt to defend their cargo but were killed by [[Maul]].[^CH2-MSL-2]
+A [[Pyke]] served as a **pilot** for the [[Pyke Syndicate]] during the [[Imperial Era]].[^CH2-MSL-2] Between [[17 BBY]] and around [[13 BBY]],[^ShadowLordDate-1] they helped [[Pilot|pilot]] a Pyke cruiser alongside another [[Unidentified Pyke pilot 1|Pyke pilot]] in the [[Janix star system]]. Although their [[Cruiser|cruiser]] was hijacked by [[Spybot]], who prevented them from jumping into [[Hyperspace|hyperspace]]. The droid took control of the guidance system to redirect them to a [[Janix moon 1|nearby]] [[Moon|moon]] and [[Jammer|jammed]] their [[Comlink|comms]] so they won't send a [[Distress signal|distress signal]]. Both pilots attempt to defend their cargo but were killed by [[Maul]].[^CH2-MSL-2]
 
 ## Appearances
 

@@ -1,16 +1,24 @@
 ---
 title: "Category:Locations along the Sanrafsix Corridor"
+aliases:
+  - "Category:Locations along the Sanrafsix Corridor"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Sanrafsix_Corridor"
+revision: 15088104
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Sanrafsix Corridor
+This category is for locations on the [[Sanrafsix Corridor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (19)
+## Pages in this category (21)
 
+- [[Category - Kabal system locations|Category:Kabal system locations]]
+- [[Category - Sevarcos system locations|Category:Sevarcos system locations]]
 - [[Cotellier system - Legends|Cotellier system/Legends]]
 - [[Cotellier - Legends|Cotellier/Legends]]
 - [[Dravian Starport]]

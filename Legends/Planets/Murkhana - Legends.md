@@ -3,8 +3,8 @@ title: "Murkhana/Legends"
 aliases:
   - "Murkhana/Legends"
 source: "https://starwars.fandom.com/wiki/Murkhana/Legends"
-revision: 15339184
-archived: 2026-12-02
+revision: 15905986
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Confederacy of Independent Systems planets]]"
@@ -102,7 +102,7 @@ It was brought into the [[Galactic Republic - Legends|Old Republic]] only just p
 
 Murkhana served as the headquarters of the [[Corporate Alliance - Legends|Corporate Alliance]] during the [[Clone Wars - Legends|Clone Wars]]. The tallest building in Murkhana was the [[Argente Tower - Legends|Argente Tower]], a complex of administrative offices. Murkhana was also the source for the many [[Confederacy of Independent Systems - Legends|Confederate]] "[[Shadowfeed - Legends|Shadowfeed Dispatches]]" which were used to distribute Separatist news and propaganda.[^DL-7]
 
-During the [[Battle of Murkhana (Clone Wars)|Battle of Murkhana]], which occurred in the final days of the Clone Wars, the [[32nd Air Combat Wing]], led by [[Jedi Master - Legends|Jedi Masters]] [[Roan Shryne]] and [[Bol Chatak]], along with Chatak's [[Padawan - Legends|Padawan]] [[Olee Starstone]], were sent to destroy a [[Deflector shield generator - Legends|deflector shield generator]] protecting a key [[Murkhana Landing|landing platform]]. When [[Order 66 - Legends|Order 66]] was issued, it did not reach Murkhana until after the [[Clone Wars - Legends|Clone Wars]] were over, the [[Jedi Order - Legends|Jedi Order]] outlawed, and the [[New Order - Legends|New Order]] created. When the order did arrive, the three [[Jedi - Legends|Jedi]] escaped execution thanks to [[Ion Team]], a unit of [[Clone commando|clone commandos]] led by Captain [[Climber (clone)|Climber]], whom Shryne had befriended during the course of the war. After word reached the ears of [[Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] that the troopers had disobeyed Order 66, Darth Vader was [[Mission to Murkhana (Great Jedi Purge)|dispatched]] to ensure that the clone troopers serving on the planet remained loyal to the [[Galactic Empire - Legends|Galactic Empire]].[^DL-7]
+During the [[Battle of Murkhana (Clone Wars)|Battle of Murkhana]], which occurred in the final days of the Clone Wars, the [[32nd Air Combat Wing]], led by [[Jedi Master - Legends|Jedi Masters]] [[Roan Shryne - Legends|Roan Shryne]] and [[Bol Chatak]], along with Chatak's [[Padawan - Legends|Padawan]] [[Olee Starstone]], were sent to destroy a [[Deflector shield generator - Legends|deflector shield generator]] protecting a key [[Murkhana Landing|landing platform]]. When [[Order 66 - Legends|Order 66]] was issued, it did not reach Murkhana until after the [[Clone Wars - Legends|Clone Wars]] were over, the [[Jedi Order - Legends|Jedi Order]] outlawed, and the [[New Order - Legends|New Order]] created. When the order did arrive, the three [[Jedi - Legends|Jedi]] escaped execution thanks to [[Ion Team]], a unit of [[Clone commando|clone commandos]] led by Captain [[Climber (clone)|Climber]], whom Shryne had befriended during the course of the war. After word reached the ears of [[Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] that the troopers had disobeyed Order 66, Darth Vader was [[Mission to Murkhana (Great Jedi Purge)|dispatched]] to ensure that the clone troopers serving on the planet remained loyal to the [[Galactic Empire - Legends|Galactic Empire]].[^DL-7]
 
 ### Second Galactic Civil War
 
@@ -154,4 +154,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9E%E3%83%BC%E3%82%AB%E3%83%8A)
 
 - Related categories:
-- Murkhana locations
+- [[Category - Murkhana locations|Murkhana locations]]

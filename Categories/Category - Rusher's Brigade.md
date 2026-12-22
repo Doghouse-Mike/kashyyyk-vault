@@ -1,11 +1,17 @@
 ---
 title: "Category:Rusher's Brigade"
+aliases:
+  - "Category:Rusher's Brigade"
+source: "https://starwars.fandom.com/wiki/Category:Rusher's_Brigade"
+revision: 13618030
+archived: 2026-12-22
+categories:
+  - "[[Category - Mercenaries]]"
+  - "[[Category - Mercenary units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rusher's Brigade
+Members of [[Rusher's Brigade]] [[Mercenary - Legends|mercenaries]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -7,8 +7,8 @@ aliases:
   - "Shada Dukal"
   - "Sleena"
 source: "https://starwars.fandom.com/wiki/Shada_D'ukal"
-revision: 15785238
-archived: 2026-12-03
+revision: 15889605
+archived: 2026-12-21
 categories:
   - "[[Category - Car'das members]]"
   - "[[Category - Females]]"
@@ -129,7 +129,7 @@ Shada D'ukal.
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Star Wars Q&A|*Star Wars* Q&A]]" — [[Star Wars Insider 95|*Star Wars Insider* 95]]
-- [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] (Picture only)
+- [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Tatooine – Mos Eisley Cantina]] (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Art - Visions|Star Wars Art: Visions]]* (Picture only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

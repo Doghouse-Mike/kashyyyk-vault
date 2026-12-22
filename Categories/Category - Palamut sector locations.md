@@ -1,11 +1,18 @@
 ---
 title: "Category:Palamut sector locations"
+aliases:
+  - "Category:Palamut sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Palamut_sector_locations"
+revision: 15143979
+archived: 2026-12-22
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Palamut sector locations
+Locations in the [[Palamut sector - Legends|Palamut sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

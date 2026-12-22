@@ -1,11 +1,17 @@
 ---
 title: "Category:Cephalons"
+aliases:
+  - "Category:Cephalons"
+source: "https://starwars.fandom.com/wiki/Category:Cephalons"
+revision: 7684515
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cephalons
+This category is for [[Cephalon]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

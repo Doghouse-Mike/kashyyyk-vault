@@ -3,10 +3,11 @@ title: "Urkupp system/Legends"
 aliases:
   - "Urkupp system/Legends"
 source: "https://starwars.fandom.com/wiki/Urkupp_system/Legends"
-revision: 15543489
-archived: 2026-12-03
+revision: 15889676
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector locations]]"
+  - "[[Category - Destroyed star systems]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square R-6]]"
   - "[[Category - Star systems in the Outer Rim Territories]]"
@@ -38,9 +39,11 @@ The **Urkupp system** was a [[Star system - Legends|star system]] located within
 
 ## Sources
 
-- *[[The Essential Atlas]]*
+- *[[Alien Anthology]]* (First mentioned) (Indirect mention only)
+- *[[Ultimate Alien Anthology]]* (Indirect mention only)
+- *[[The Essential Atlas]]* (First identified as Urkupp system)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
-- *[[Galaxy at War]]*
+- *[[Galaxy at War]]* (Indirect mention only)
 
 ## Notes and references
 

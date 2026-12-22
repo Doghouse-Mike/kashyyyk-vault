@@ -1,11 +1,18 @@
 ---
 title: "Category:Intelligence reports and documents"
+aliases:
+  - "Category:Intelligence reports and documents"
+source: "https://starwars.fandom.com/wiki/Category:Intelligence_reports_and_documents"
+revision: 8803943
+archived: 2026-12-22
+categories:
+  - "[[Category - Documents]]"
+  - "[[Category - Intelligence]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Intelligence reports and documents
+This category is for intelligence reports and documents from [[In-universe|in-universe]] [[Intelligence (disambiguation)|intelligence agencies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

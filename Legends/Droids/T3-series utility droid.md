@@ -8,8 +8,8 @@ aliases:
   - "Tee-Three"
   - "Tee-three"
 source: "https://starwars.fandom.com/wiki/T3-series_utility_droid"
-revision: 15213831
-archived: 2026-12-03
+revision: 15894488
+archived: 2026-12-21
 categories:
   - "[[Category - Duwani Mechanical Products products]]"
   - "[[Category - Legends articles]]"
@@ -81,6 +81,7 @@ One of the most famous droids of this series was [[T3-M4]], a prototype of an up
 - [[Knights of the Old Republic 9|*Knights of the Old Republic* 9]]
 - [[Knights of the Old Republic 11|*Knights of the Old Republic* 11]]
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[The Old Republic - Revan|The Old Republic: Revan]]* (and [[The Old Republic - Revan (audiobook)|audiobook]])
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - *[[The Old Republic - Fatal Alliance|The Old Republic: Fatal Alliance]]* (and [[The Old Republic - Fatal Alliance (audiobook)|audiobook]]) (Mentioned only)
@@ -110,4 +111,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/T3_Utility_Droid)
 
 - Related categories:
-- T3-series utility droids
+- [[Category - T3-series utility droids|T3-series utility droids]]

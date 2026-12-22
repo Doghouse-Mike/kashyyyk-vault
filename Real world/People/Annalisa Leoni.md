@@ -1,8 +1,8 @@
 ---
 title: "Annalisa Leoni"
 source: "https://starwars.fandom.com/wiki/Annalisa_Leoni"
-revision: 15166713
-archived: 2026-12-02
+revision: 15893056
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book colorists]]"
 kind: "People"
@@ -19,4 +19,5 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Annalisa_Leoni)
+- [français](https://starwars.fandom.com/fr/wiki/Annalisa_Leoni)
 - [Türkçe](https://starwarsturkiye.com/wiki/Annalisa_Leoni)

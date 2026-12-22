@@ -1,11 +1,25 @@
 ---
 title: "Category:Podracer pilots"
+aliases:
+  - "Category:Podracer pilots"
+source: "https://starwars.fandom.com/wiki/Category:Podracer_pilots"
+revision: 15632457
+archived: 2026-12-22
+categories:
+  - "[[Category - Podracing]]"
+  - "[[Category - Racers]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Podracer (profession) - Legends|podracers]].
 
-# Podracer pilots
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Podrenner)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Corredores_de_vainas_de_carreras)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Pilotes_de_modules)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9E%E1%83%9D%E1%83%93%E1%83%9B%E1%83%A0%E1%83%91%E1%83%9D%E1%83%9A%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Pod_yar%C4%B1%C5%9F%C3%A7%C4%B1lar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

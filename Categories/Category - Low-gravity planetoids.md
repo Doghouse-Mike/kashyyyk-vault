@@ -1,11 +1,17 @@
 ---
 title: "Category:Low-gravity planetoids"
+aliases:
+  - "Category:Low-gravity planetoids"
+source: "https://starwars.fandom.com/wiki/Category:Low-gravity_planetoids"
+revision: 15782562
+archived: 2026-12-22
+categories:
+  - "[[Category - Low-gravity astronomical objects]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Low-gravity planetoids
+This category is for [[Planetoid|planetoids]] with low [[Gravity|gravity]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

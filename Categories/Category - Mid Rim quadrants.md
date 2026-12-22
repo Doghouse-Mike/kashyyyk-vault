@@ -1,11 +1,18 @@
 ---
 title: "Category:Mid Rim quadrants"
+aliases:
+  - "Category:Mid Rim quadrants"
+source: "https://starwars.fandom.com/wiki/Category:Mid_Rim_quadrants"
+revision: 14925029
+archived: 2026-12-22
+categories:
+  - "[[Category - Mid Rim regions]]"
+  - "[[Category - Quadrants]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mid Rim quadrants
+This category is for quadrants of [[Realspace|space]] located in the [[Mid Rim Territories|Mid Rim]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

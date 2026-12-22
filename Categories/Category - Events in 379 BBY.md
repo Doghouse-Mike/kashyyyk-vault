@@ -1,11 +1,17 @@
 ---
 title: "Category:Events in 379 BBY"
+aliases:
+  - "Category:Events in 379 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Events_in_379_BBY"
+revision: 13952367
+archived: 2026-12-21
+categories:
+  - "[[Category - Events by year]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Events in 379 BBY
+This category is for events in [[379 BBY]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

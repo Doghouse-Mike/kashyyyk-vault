@@ -1,20 +1,26 @@
 ---
 title: "Category:Locations along the Junction-Tierell Loop"
+aliases:
+  - "Category:Locations along the Junction-Tierell Loop"
+source: "https://starwars.fandom.com/wiki/Category:Locations_along_the_Junction-Tierell_Loop"
+revision: 15114769
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by hyperlane]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Locations along the Junction-Tierell Loop
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (29)
+## Pages in this category (30)
 
 - [[Arkuda]]
 - [[Arkuda system - Legends|Arkuda system/Legends]]
 - [[Bronsoon]]
 - [[Bronsoon system - Legends|Bronsoon system/Legends]]
+- [[Category - Junction system locations|Category:Junction system locations]]
 - [[Durgen's Star system - Legends|Durgen's Star system/Legends]]
 - [[Durgen's Star - Legends|Durgen's Star/Legends]]
 - [[Feriae system]]

@@ -1,11 +1,22 @@
 ---
 title: "Category:Byss locations"
+aliases:
+  - "Category:Byss locations"
+source: "https://starwars.fandom.com/wiki/Category:Byss_locations"
+revision: 15148109
+archived: 2026-12-21
+categories:
+  - "[[Category - Deep Core locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on [[Byss]].
 
-# Byss locations
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Byss_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

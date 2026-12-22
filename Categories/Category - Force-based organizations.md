@@ -1,15 +1,35 @@
 ---
 title: "Category:Force-based organizations"
+aliases:
+  - "Category:Force-based organizations"
+  - "Force Organizations"
+  - "Force organisation"
+  - "Force organisations"
+  - "Force organization"
+  - "Force organizations"
+  - "Force-based Organizations"
+source: "https://starwars.fandom.com/wiki/Category:Force-based_organizations"
+revision: 11952774
+archived: 2026-12-21
+categories:
+  - "[[Category - Organizations by type]]"
+  - "[[Category - Religious organizations]]"
+  - "[[Category - The Force]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# Force-based organizations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Organizaciones_basadas_en_la_Fuerza)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AB%E1%83%90%E1%83%9A%E1%83%90%E1%83%96%E1%83%94_%E1%83%93%E1%83%90%E1%83%A4%E1%83%A3%E1%83%AB%E1%83%9C%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:G%C3%BC%C3%A7_tabanl%C4%B1_organizasyonlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (107)
+## Pages in this category (114)
 
 - [[Advisers]]
 - [[Agents of Ossus]]
@@ -22,6 +42,13 @@ tags:
 - [[Brendok coven]]
 - [[Brotherhood of the Beatific Countenance]]
 - [[Brotherhood of the Ninth Door]]
+- [[Category - Anchorite sect|Category:Anchorite sect]]
+- [[Category - Brotherhood of the Ninth Door|Category:Brotherhood of the Ninth Door]]
+- [[Category - Church of the Force members|Category:Church of the Force members]]
+- [[Category - Dark side organizations|Category:Dark side organizations]]
+- [[Category - Dathomiri Witch clans|Category:Dathomiri Witch clans]]
+- [[Category - Jedi organizations|Category:Jedi organizations]]
+- [[Category - Matukai|Category:Matukai]]
 - [[Cendiary Priests]]
 - [[Chatos Academy]]
 - [[Church of the Force]]

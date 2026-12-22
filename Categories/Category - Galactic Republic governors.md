@@ -1,18 +1,30 @@
 ---
 title: "Category:Galactic Republic governors"
+aliases:
+  - "Category:Galactic Republic governors"
+source: "https://starwars.fandom.com/wiki/Category:Galactic_Republic_governors"
+revision: 12280541
+archived: 2026-12-21
+categories:
+  - "[[Category - Galactic Republic bureaucrats]]"
+  - "[[Category - Planetary leaders]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Governor - Legends|Governors]] during the time of the [[Galactic Republic - Legends|Galactic Republic]].
 
-# Galactic Republic governors
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%92%E1%83%A3%E1%83%91%E1%83%94%E1%83%A0%E1%83%9C%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_Cumhuriyet_valileri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (37)
+## Pages in this category (38)
 
 - [[Alaric (Sephi)]]
 - [[Arman]]
+- [[Category - Moffs of the Galactic Republic|Category:Moffs of the Galactic Republic]]
 - [[Caulfmar]]
 - [[Challep]]
 - [[Chornarov]]

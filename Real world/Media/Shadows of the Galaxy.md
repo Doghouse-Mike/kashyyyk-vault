@@ -1,8 +1,8 @@
 ---
 title: "Shadows of the Galaxy"
 source: "https://starwars.fandom.com/wiki/Shadows_of_the_Galaxy"
-revision: 15825730
-archived: 2026-12-03
+revision: 15888843
+archived: 2026-12-21
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Canon media]]"
@@ -27,7 +27,13 @@ tags:
 
 **Shadows of the Galaxy** (**SWH02**) is the second set of [[Star Wars - Unlimited|*Star Wars: Unlimited*]]. It was released on [[July 12]], [[2024]][^Cardgamer-1] and focuses on [[Smuggler|smugglers]] and [[Bounty hunter|bounty hunters]].[^Interview-4]
 
-## Cover gallery
+## Media
+
+### Cover gallery
+
+![Logo|185](https://static.wikia.nocookie.net/starwars/images/d/db/ShadowsoftheGalaxylogo.png/revision/latest/scale-to-width-down/800)
+
+Logo
 
 ![Key art by David M. Buisán|185](https://static.wikia.nocookie.net/starwars/images/1/18/SWH02-ShadowsoftheGalaxy-KeyArt.png/revision/latest/scale-to-width-down/800)
 
@@ -37,13 +43,39 @@ Key art by [[David M. Buisán]]
 
 Key art alternate layout
 
-![Prerelease box|185](https://static.wikia.nocookie.net/starwars/images/5/55/SWH02-PrereleaseBox.png/revision/latest/scale-to-width-down/800)
+![Social media horizontal poster|185](https://static.wikia.nocookie.net/starwars/images/c/c2/SWH02-SocialMediaHPoster.png/revision/latest/scale-to-width-down/800)
 
-Prerelease box
+Social media horizontal poster
 
-![Two-Player Starter box|185](https://static.wikia.nocookie.net/starwars/images/8/8b/SWH02-TwoPlayerStarterBox.png/revision/latest/scale-to-width-down/800)
+![Social media vertical poster|185](https://static.wikia.nocookie.net/starwars/images/3/3c/SWH02-SocialMediaVPoster.png/revision/latest/scale-to-width-down/800)
 
-Two-Player Starter box
+Social media vertical poster
+
+![Prerelease poster|185](https://static.wikia.nocookie.net/starwars/images/b/bd/SWH02-OP-PrereleasePoster.png/revision/latest/scale-to-width-down/800)
+
+Prerelease poster
+
+![Weekly Play poster|185](https://static.wikia.nocookie.net/starwars/images/2/2e/SWH02-OP-WeeklyPlayPoster.png/revision/latest/scale-to-width-down/800)
+
+Weekly Play poster
+
+![Store Showdown poster|185](https://static.wikia.nocookie.net/starwars/images/6/6d/SWH02-OP-StoreShowdownPoster.png/revision/latest/scale-to-width-down/800)
+
+Store Showdown poster
+
+![Planetary Qualifier poster|185](https://static.wikia.nocookie.net/starwars/images/0/0c/SWH02-OP-PlanetaryQualifierPoster.png/revision/latest/scale-to-width-down/800)
+
+Planetary Qualifier poster
+
+### Content gallery
+
+![Prerelease box and contents|185](https://static.wikia.nocookie.net/starwars/images/5/55/SWH02-PrereleaseBox.png/revision/latest/scale-to-width-down/800)
+
+Prerelease box and contents
+
+![Two-Player Starter box and contents|185](https://static.wikia.nocookie.net/starwars/images/8/8b/SWH02-TwoPlayerStarterBox.png/revision/latest/scale-to-width-down/800)
+
+Two-Player Starter box and contents
 
 ![Booster packs|185](https://static.wikia.nocookie.net/starwars/images/c/c1/SWH02-BoosterPacks.png/revision/latest/scale-to-width-down/800)
 

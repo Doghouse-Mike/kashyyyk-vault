@@ -4,8 +4,8 @@ aliases:
   - "Herr Rhoden"
   - "Madam Rhoden"
 source: "https://starwars.fandom.com/wiki/Rhoden"
-revision: 15465956
-archived: 2026-12-03
+revision: 15904311
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Individuals of green-finned species]]"

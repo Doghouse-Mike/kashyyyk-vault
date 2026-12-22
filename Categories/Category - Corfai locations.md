@@ -1,11 +1,18 @@
 ---
 title: "Category:Corfai locations"
+aliases:
+  - "Category:Corfai locations"
+source: "https://starwars.fandom.com/wiki/Category:Corfai_locations"
+revision: 15883043
+archived: 2026-12-21
+categories:
+  - "[[Category - Corellian sector locations (2)]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Corfai locations
+Locations on [[Corfai - Legends|Corfai]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

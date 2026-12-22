@@ -1,13 +1,13 @@
 ---
 title: "Unidentified Aqualish bounty hunter (Outer Rim)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_bounty_hunter_(Outer_Rim)"
-revision: 15775432
-archived: 2026-12-03
+revision: 15906491
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Bounty hunters]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
+  - "[[Category - Ualaq]]"
 skin_color:
   - "Grey"
 continuity: "Legends"
@@ -21,7 +21,7 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Ualaq - Legends\|Ualaq]] [[Aqualish - Legends\|Aqualish]][^ORH-1] |
+> | Species | [[Aqualish - Legends\|Aqualish]] ([[Ualaq - Legends\|Ualaq]])[^ORH-1] |
 > | Gender | [[Gender - Legends\|Male]][^ORH-1] |
 > | Hair color | [[Color - Legends\|Brown]][^ORH-1] |
 > | Eye color | Black[^ORH-1] |

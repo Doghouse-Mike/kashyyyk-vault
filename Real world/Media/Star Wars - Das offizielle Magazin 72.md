@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 72"
 aliases:
   - "Star Wars - The Official Magazine 72"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_72"
-revision: 14741598
-archived: 2026-12-03
+revision: 15889496
+archived: 2026-12-21
 categories:
   - "[[Category - 2014 releases]]"
   - "[[Category - Legends media]]"
@@ -55,3 +55,7 @@ Newsstand cover
 ## Notes and references
 
 [^Date-1]: [*Offiziellen Star Wars Magazin* Website](http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) ([backup link](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on approximately the first of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that ***Star Wars - Das offizielle Magazin* 72** was published on [[January 1]], [[2014]].
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_72)

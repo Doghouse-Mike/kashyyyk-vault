@@ -1,8 +1,8 @@
 ---
 title: "Sabotage Showdown Mission Pack"
 source: "https://starwars.fandom.com/wiki/Sabotage_Showdown_Mission_Pack"
-revision: 15420892
-archived: 2026-12-03
+revision: 15885992
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Star Wars - Shatterpoint]]"
@@ -11,7 +11,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|media] Sabotage Showdown Mission Pack
-> ![SWP45-Product-Image|250](https://static.wikia.nocookie.net/starwars/images/a/a6/SWP45-Product-Image.jpg/revision/latest/scale-to-width-down/800)
+> ![SabotageShowdown-MissionPack|250](https://static.wikia.nocookie.net/starwars/images/b/bf/SabotageShowdown-MissionPack.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

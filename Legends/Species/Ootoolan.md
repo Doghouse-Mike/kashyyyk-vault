@@ -5,8 +5,8 @@ aliases:
   - "Fishfaces"
   - "Ootoolans"
 source: "https://starwars.fandom.com/wiki/Ootoolan"
-revision: 15751364
-archived: 2026-12-02
+revision: 15904768
+archived: 2026-12-21
 categories:
   - "[[Category - Amphibian sentient species]]"
   - "[[Category - Legends articles]]"
@@ -50,6 +50,10 @@ On their homeworld, amid [[Water - Legends|water]] and unusual twisted rocks, th
 
 During the [[Galactic Republic - Legends|Old Republic]], their society was ruled by a [[Theocracy|theocratic]] [[King - Legends|patriarchal]] government. The ruler was expected to strictly adhere to their laws, thereby achieving a certain level of purity.[^CEI-2] Around [[33 BBY - Legends|33 BBY]],[^NEGC-4] a group of dissenters formed the [[Revolutionary Purist Council]] and orchestrated a coup d'état,[^Deal-1] during which the reigning patriarch and his wife were executed by planted thugs.[^CEIF-5] The rebels then appointed a new patriarch whom they considered to be more pure. [[Princess - Legends|Princess]] [[Foolookoola]], daughter of the murdered monarchs, was the last heir to the throne. As she was expected to be the Purists' next target, [[Vilmarh Grahrk]] was hired by the remaining loyalists to aid in her evacuation. With his help, and that of her assistant, [[Naradan D'ulin]], the princess escaped to [[Dur Sabon]].[^Deal-1]
 
+## Behind the scenes
+
+Ootoolans first appeared in the [[John Ostrander]]'s [[Star Wars comic books|comic]] story "[[Deal with a Demon]]," which was published by [[Dark Horse Comics]][^Deal-1] on [[March 29]], [[2000]][^Marvel-6] as part of the [[Star Wars Tales 3|third]] issue of the *[[Star Wars Tales]]* comic-book series.[^Deal-1]
+
 ## Appearances
 
 - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
@@ -67,6 +71,7 @@ During the [[Galactic Republic - Legends|Old Republic]], their society was ruled
 [^CEII-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 415 ("Ootoola")
 [^NEGC-4]: *[[The New Essential Guide to Characters]]*
 [^CEIF-5]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 285 ("Foolookoola")
+[^Marvel-6]: [Star Wars Tales (1999) #3](https://www.marvel.com/comics/issue/53981/star_wars_tales_1999_3) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20200809181346/https://www.marvel.com/comics/issue/53981/star_wars_tales_1999_3))
 
 In other languages
 
@@ -75,4 +80,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Ootoolanie)
 
 - Related categories:
-- Ootoolans
+- [[Category - Ootoolans|Ootoolans]]

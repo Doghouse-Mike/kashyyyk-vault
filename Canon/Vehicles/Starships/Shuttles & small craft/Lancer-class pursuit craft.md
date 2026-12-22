@@ -3,8 +3,8 @@ title: "Lancer-class pursuit craft"
 aliases:
   - "Lancer Pursuit Craft"
 source: "https://starwars.fandom.com/wiki/Lancer-class_pursuit_craft"
-revision: 15712801
-archived: 2026-12-02
+revision: 15890314
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - MandalMotors products]]"
@@ -209,6 +209,7 @@ The *Lancer*-class pursuit craft first appeared in the form of the *Banshee*, wh
 In other languages
 
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A3%E1%83%9A%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%93%E1%83%90%E1%83%93%E1%83%94%E1%83%95%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%AE%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9A%E1%83%93%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%A9%E3%83%B3%E3%82%B5%E3%83%BC%E7%B4%9A%E8%BF%BD%E8%B7%A1%E8%88%B9)
 
 - Related categories:
-- Lancer-class pursuit craft
+- [[Category - Lancer-class pursuit craft|Lancer-class pursuit craft]]

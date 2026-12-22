@@ -1,8 +1,8 @@
 ---
 title: "Sermerian First House"
 source: "https://starwars.fandom.com/wiki/Sermerian_First_House"
-revision: 14990120
-archived: 2026-12-03
+revision: 15899203
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic-aligned governments]]"
   - "[[Category - Legends articles]]"
@@ -35,7 +35,7 @@ Circa [[22 BBY - Legends|22 BBY]], the House and its [[President - Legends|presi
 
 ## Sources
 
-- *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 5 ("Paddie, Ister")
+- *[[The Complete Star Wars Encyclopedia]]*, Vol. III ("Paddie, Ister")
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Paddie, Ister](https://web.archive.org/web/20110517074336/http://starwars.com/databank/character/isterpaddie/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/isterpaddie/index.html) is defunct)

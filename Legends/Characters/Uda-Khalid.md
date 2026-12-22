@@ -1,8 +1,8 @@
 ---
 title: "Uda-Khalid"
 source: "https://starwars.fandom.com/wiki/Uda-Khalid"
-revision: 15884814
-archived: 2026-12-03
+revision: 15886309
+archived: 2026-12-21
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Criminals]]"
@@ -37,7 +37,7 @@ tags:
 > ―Jedi Knight Mace Windu after slaying Uda-Khalid
 >
 
-**Uda-Khalid** was a [[Humanoid - Legends|humanoid]] mass [[Death - Legends|killer]] active during the [[Great Peace of the Republic]]. The criminal murdered members of a wide range of [[Species - Legends|species]] in pursuit of power, but was able to escape justice due to his policy of never leaving survivors, which erased any evidence of his actions. Between approximately [[58 BBY - Legends|58 BBY]] and [[44 BBY - Legends|44 BBY]], the [[Jedi High Council - Legends|Jedi High Council]] [[Mission to Uda-Khalid's headquarters|dispatched]] [[Jedi Knight - Legends|Jedi Knight]] [[Mace Windu - Legends|Mace Windu]] to serve justice upon Khalid, who had retreated to a [[Jungle - Legends|jungle]] [[Uda-Khalid's headquarters|fortress]].
+**Uda-Khalid** was a [[Humanoid - Legends|humanoid]] mass [[Death - Legends|killer]] active during the [[Great Peace of the Republic]]. The criminal murdered members of a wide range of [[Species - Legends|species]] in pursuit of power but was able to escape justice due to his policy of never leaving survivors, which erased any evidence of his actions. Between approximately [[58 BBY - Legends|58 BBY]] and [[44 BBY - Legends|44 BBY]], the [[Jedi High Council - Legends|Jedi High Council]] [[Mission to Uda-Khalid's headquarters|dispatched]] [[Jedi Knight - Legends|Jedi Knight]] [[Mace Windu - Legends|Mace Windu]] to serve justice upon Khalid, who had retreated to a [[Jungle - Legends|jungle]] [[Uda-Khalid's headquarters|fortress]].
 
 Windu confronted Khalid inside the latter's headquarters, where the murderer initially believed Windu to be a [[Bounty hunter - Legends|bounty hunter]] and continued to deny any wrongdoing. Windu revealed that he knew of the humanoid's crimes as he became surrounded by the [[Ghost (folklore) - Legends|spirits]] of Khalid's many victims. Khalid challenged the Jedi to a duel, wielding a pair of [[Fire blade - Legends|fire blades]] against Windu's [[Mace Windu's lightsaber - Legends|lightsaber]]. The duel between the two was brief, resulting in a victory for Windu when he stabbed Khalid directly in his [[Heart - Legends|heart]].
 
@@ -75,7 +75,7 @@ At some point between approximately [[58 BBY - Legends|58 BBY]] and [[44 BBY - L
 
 Uda-Khalid challenged Mace Windu to a duel.
 
-Windu challenged Khalid's assertion as the [[Ghost (folklore) - Legends|spirits]] of the murderer's many victims appeared in the interior and exterior of the fortress. He explained that his victims had been able to inform Windu of Khalid's crimes. Khalid continued to dismiss Windu as a bounty hunter and questioned who he was to stand in judgement, Windu responded by identifying his [[Oneness - Legends|oneness]] with [[The Force - Legends|the Force]] and revealed his name and rank. Khalid claimed that it had been a long time since he had killed a Jedi and activated his dual [[Fire blade - Legends|fire blades]], prompting Windu to activate his [[Mace Windu's lightsaber - Legends|lightsaber]].[^Survivors-3]
+Windu challenged Khalid's assertion as the [[Ghost (folklore) - Legends|spirits]] of the murderer's many victims appeared in the interior and exterior of the fortress. He explained that his victims had been able to inform Windu of Khalid's crimes. Khalid continued to dismiss Windu as a bounty hunter and questioned who he was to stand in judgment, Windu responded by identifying his [[Oneness - Legends|oneness]] with [[The Force - Legends|the Force]] and revealed his name and rank. Khalid claimed that it had been a long time since he had killed a Jedi and activated his dual [[Fire blade - Legends|fire blades]], prompting Windu to activate his [[Mace Windu's lightsaber - Legends|lightsaber]].[^Survivors-3]
 
 Khalid repeatedly swung at Windu without striking him or his [[Weapon - Legends|weapon]] as the Jedi dodged his attacks. During[^Survivors-3] the swift duel,[^CSWE-2] Windu asserted that Khalid had lied about killing a Jedi, as those in the [[Jedi Order - Legends|Order]] would have [[Force sense - Legends|sensed]] it due to their connection to all life. As Windu finished speaking, his [[Lightsaber - Legends|lightsaber]] pierced Khalid's [[Heart - Legends|heart]], and the humanoid dropped to his [[Limb - Legends|knees]] while clutching his chest and expressing shock at Windu's speed and mercilessness. Windu stated that Khalid's victims had been wrong about him, as he did indeed have a heart. Khalid looked down at the hole in his chest and coughed up [[Blood - Legends|blood]] before collapsing dead on the floor,[^Survivors-3] ending his reign of terror.[^CSWE-2] Windu looked down on Khalid's corpse, no longer surrounded by the spirits of his victims.[^Survivors-3] The story of Windu's confrontation with Khalid spread throughout [[The galaxy - Legends|the galaxy]] along with tales of several of the Jedi's other exploits.[^CSWE-Windu-4]
 
@@ -95,7 +95,7 @@ Uda-Khalid ready for his duel with Mace Windu
 
 A mass killer, Uda-Khalid regarded other people like [[Glass - Legends|glass]], seeing right through them to focus on the power he could obtain. This also meant that he murdered individuals, destroyed cities and decimated whole species to further his goals. He showed no respect for traditions, tearing them up like paper. Khalid believed that his policy to never leave survivors meant that there was no evidence of his crimes and that he would escape suspicion and punishment. When confronted by Windu, Khalid offered to double the price on his head, mistaking the Jedi for a bounty hunter. The murderer continued to deny any wrongdoing when challenged, and lied about having experience in killing Jedi before dueling Windu. According to the Jedi Knight, the spirits of Khalid's victims believed he was heartless, a point the Jedi contradicted by fatally stabbing the murderer in his physical heart.[^Survivors-3]
 
-Khalid was a large[^CSWE-2] [[Gender - Legends|male]][^Survivors-3] humanoid with [[Color - Legends|white]] skin and yellow stripes across the back of his head, chin, neck, and arms. He had a row of short horns protruding from his forehead and bald skull, along with drooping black [[Hair - Legends|eyebrows]] that extended downwards to frame his face.[^CSWE-2] Khalid also had sharp black fingernails and oozed brown blood when injured.[^Survivors-3]
+Khalid was a large[^CSWE-2] [[Gender - Legends|male]][^Survivors-3] humanoid with [[Color - Legends|white]] skin and yellow stripes across the back of his head, chin, neck, and arms. He had a row of short horns protruding from his forehead and bald skull, along with drooping black [[Hair - Legends|eyebrows]] that extended downward to frame his face.[^CSWE-2] Khalid also had sharp black fingernails and oozed brown blood when injured.[^Survivors-3]
 
 ## Skills and abilities
 
@@ -104,7 +104,7 @@ Khalid was a large[^CSWE-2] [[Gender - Legends|male]][^Survivors-3] humanoid wit
 > ―Uda-Khalid's Human guard
 >
 
-Uda-Khalid was capable of ensuring that there were no living survivors or evidence of his murders. In his duel with Mace Windu, Khalid lunged towards the Jedi and made several strikes with his fire blades, although he was unable to hit his target[^Survivors-3] and was swiftly defeated.[^CSWE-2]
+Uda-Khalid was capable of ensuring that there were no living survivors or evidence of his murders. In his duel with Mace Windu, Khalid lunged toward the Jedi and made several strikes with his fire blades, although he was unable to hit his target[^Survivors-3] and was swiftly defeated.[^CSWE-2]
 
 ## Equipment
 

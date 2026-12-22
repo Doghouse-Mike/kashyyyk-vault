@@ -5,8 +5,8 @@ aliases:
   - "Fusion core"
   - "Mini-fusion generator"
 source: "https://starwars.fandom.com/wiki/Fusion_generator/Legends"
-revision: 15352953
-archived: 2026-12-02
+revision: 15900126
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Reactors and power generators]]"
@@ -30,6 +30,7 @@ The most popular source of starship power, cold-ionization fusion reactors fused
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- [[Operation - Clodhopper|Operation: Clodhopper Part II: Docking Fees]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151415/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part2) is defunct)
 - *[[Star Wars Adventures 3 - The Hostage Princess|Star Wars Adventures 3: The Hostage Princess]]*
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 

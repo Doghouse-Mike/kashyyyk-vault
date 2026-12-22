@@ -1,11 +1,17 @@
 ---
 title: "Category:Hors d'oeuvre"
+aliases:
+  - "Category:Hors d'oeuvre"
+source: "https://starwars.fandom.com/wiki/Category:Hors_d'oeuvre"
+revision: 15653255
+archived: 2026-12-21
+categories:
+  - "[[Category - Food by meal]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Hors d'oeuvre
+This category is for [[Foodstuff|hors d'oeuvre]] dishes.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

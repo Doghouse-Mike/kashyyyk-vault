@@ -3,8 +3,8 @@ title: "Shadowman"
 aliases:
   - "Shadowmen"
 source: "https://starwars.fandom.com/wiki/Shadowman"
-revision: 14949314
-archived: 2026-12-03
+revision: 15894859
+archived: 2026-12-21
 categories:
   - "[[Category - Expansion Region sentient species]]"
   - "[[Category - Insectoid sentient species]]"
@@ -59,6 +59,7 @@ During the [[Clone Wars - Legends|Clone Wars]], the Shadowmen allied with the [[
 
 ## Sources
 
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

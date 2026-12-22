@@ -1,11 +1,17 @@
 ---
 title: "Category:Atoans"
+aliases:
+  - "Category:Atoans"
+source: "https://starwars.fandom.com/wiki/Category:Atoans"
+revision: 12009951
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Atoans
+This category is for [[Atoan]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

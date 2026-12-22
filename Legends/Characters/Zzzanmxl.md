@@ -1,8 +1,8 @@
 ---
 title: "Zzzanmxl"
 source: "https://starwars.fandom.com/wiki/Zzzanmxl"
-revision: 15014908
-archived: 2026-12-03
+revision: 15893940
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
@@ -56,6 +56,7 @@ According to [[Daniel Wallace]], Zzzanmxl is the last entry in the [[Holocron co
 ## Sources
 
 - [[Star Wars Handbook 2 - Crimson Empire|*Star Wars Handbook* 2: *Crimson Empire*]]
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

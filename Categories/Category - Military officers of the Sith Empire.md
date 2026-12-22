@@ -1,15 +1,27 @@
 ---
 title: "Category:Military officers of the Sith Empire"
+aliases:
+  - "Category:Military officers of the Sith Empire"
+source: "https://starwars.fandom.com/wiki/Category:Military_officers_of_the_Sith_Empire"
+revision: 15304468
+archived: 2026-12-22
+categories:
+  - "[[Category - Military personnel of the Sith Empire]]"
+  - "[[Category - Sith military officers]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for officers in the [[Imperial Military (Sith Empire)|Imperial Military]] of the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]].
 
-# Military officers of the Sith Empire
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Officiers_de_l%27Empire_Sith_Ressuscit%C3%A9)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sith_%C4%B0mparatorlu%C4%9Fu_askeri_subaylar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (405)
+## Pages in this category (410)
 
 - [[Aambler]]
 - [[Adamek]]
@@ -48,6 +60,10 @@ tags:
 - [[Calle]]
 - [[Calum]]
 - [[Carlon]]
+- [[Category - Admirals and generals of the Sith Empire|Category:Admirals and generals of the Sith Empire]]
+- [[Category - Imperial Army officers of the Sith Empire|Category:Imperial Army officers of the Sith Empire]]
+- [[Category - Imperial Navy officers of the Sith Empire|Category:Imperial Navy officers of the Sith Empire]]
+- [[Category - Moffs and Grand Moffs of the Sith Empire|Category:Moffs and Grand Moffs of the Sith Empire]]
 - [[Charnso]]
 - [[Charol]]
 - [[Cibinel]]
@@ -375,6 +391,7 @@ tags:
 - [[Unidentified Imperial commander (Ord Mantell)]]
 - [[Unidentified Imperial commander (Rhen Var)]]
 - [[Unidentified Imperial commander (son)]]
+- [[Unidentified Imperial communications officer]]
 - [[Unidentified Imperial lieutenant (Black Talon)]]
 - [[Unidentified Imperial lieutenant (Hoth)]]
 - [[Unidentified Imperial officer (Chiss delegate)]]

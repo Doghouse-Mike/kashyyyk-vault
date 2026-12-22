@@ -3,8 +3,8 @@ title: "February 23"
 aliases:
   - "Feb 23"
 source: "https://starwars.fandom.com/wiki/February_23"
-revision: 15693608
-archived: 2026-12-02
+revision: 15888067
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -18,6 +18,7 @@ tags:
 - [[1979]] – [[Brian Albert Thies]] is born.
 - [[1981]] – [[Josh Gad]] is born.
 - [[1985]] – [[Return of the Jedi Weekly 88|*Return of the Jedi Weekly* 88]] published.
+- [[1986]] – [[Julian Khazzouh]] is born.[^Julian-Khazzouh-1]
 - [[2000]] – [[Star Wars (1998) 15|*Star Wars* (1998) 15]] published.
 - [[2005]] – [[Empire 29|*Empire* 29]] published.
 - 2005 – *[[Star Wars Tales 22]]* published.
@@ -34,6 +35,10 @@ tags:
 - [[2021]] – *[[The Heroes of Rogue One]]* published in French.
 - [[2022]] – [[The High Republic Adventures (2021) 13|*The High Republic Adventures* (2021) 13]] published.
 - [[2024]] – "[[The Tale of Short Spire - The Team Up|The Tale of Short Spire / The Team Up]]" aired on [[Disney Junior]].
+
+## Notes and refrences
+
+[^Julian-Khazzouh-1]: [Sydney Kings: Julian Khazzouh](https://web.archive.org/web/20101002064806/http://www.nbl.com.au/teams/kings-shortcut/team/roster/julian-khazzouh) on NBL.com.au ([original page](http://www.nbl.com.au/teams/kings-shortcut/team/roster/julian-khazzouh) now obsolete)
 
 ## External links
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Adarlon locations"
+aliases:
+  - "Category:Adarlon locations"
+source: "https://starwars.fandom.com/wiki/Category:Adarlon_locations"
+revision: 14927559
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Minos Cluster locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Adarlon locations
+Locations on the planet [[Adarlon - Legends|Adarlon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

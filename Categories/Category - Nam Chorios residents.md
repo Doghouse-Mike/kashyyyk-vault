@@ -1,11 +1,17 @@
 ---
 title: "Category:Nam Chorios residents"
+aliases:
+  - "Category:Nam Chorios residents"
+source: "https://starwars.fandom.com/wiki/Category:Nam_Chorios_residents"
+revision: 7770481
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nam Chorios residents
+This category is for individuals who lived on the [[Planet - Legends|planet]] [[Nam Chorios - Legends|Nam Chorios]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Living Force Campaign Guide"
 aliases:
   - "LFCG"
 source: "https://starwars.fandom.com/wiki/Living_Force_Campaign_Guide"
-revision: 15698060
-archived: 2026-12-02
+revision: 15906123
+archived: 2026-12-21
 categories:
   - "[[Category - 2001 releases]]"
   - "[[Category - Legends media]]"
@@ -72,8 +72,8 @@ The Guide provides an overview of the [[Cularin system - Legends|Cularin system]
       - [[Dariana|Mother Dariana]]
         - [[Meirana]]
       - [[Cryalira]]
-      - [[Fisonna]]
-    - [[Gadrin and Hedrett]]
+      - [[Fissona]]
+    - [[Gadrin]] and [[Hedrett]]
       - [[Barnab Chistor]]
       - [[Westa Impeveri]]
         - [[Karid Blakken]]
@@ -106,7 +106,7 @@ The Guide provides an overview of the [[Cularin system - Legends|Cularin system]
       - [[Mer Stodiz]]
     - [[Hiem Bryl]]
     - [[Maris Gen]]
-      - The [[Underground]]
+      - [[The Underground]]
     - [[S-4QD]]
   - [[Genarius]]
     - [[Ion storm - Legends|Ion storm]]
@@ -251,7 +251,7 @@ Cover art
 
 Characters
 
-| - [[Yush Baskalar]] (First mentioned) - [[Kaernor Belasstie]] (First mentioned) - [[Bez]] (First mentioned) - [[Karid Blakken]] (First mentioned) - [[Hiem Bryl]] (First mentioned) - [[Piknab Carsels]] (First mentioned) - [[Cryalira]] (First mentioned) - [[Mar Daghreb]] (First mentioned) - [[Dirneele]] (First mentioned) - [[Quaad Endac]] (First mentioned) - [[Tchaw Fenn]] (First mentioned) - [[Fisonna]] (First mentioned) - [[Maris Gen]] (First mentioned) - [[Drac Gerrat]] (First mentioned) - [[Gilloma]] (First mentioned) - [[Nui Gneppe]] (First mentioned) - [[Identification 43641\|Identification #43641]] (First mentioned) - [[Bran Isken]] (First mentioned) - [[Qar Jalunn]] (First mentioned) - [[Kibh Jeen]] (First mentioned) - [[Klis Joo]] (First mentioned) - [[Juuus]] (First mentioned) - [[Piklin Katt]] (First mentioned) - [[Seenlu Kir]] (First mentioned) - [[Kirlocca]] (First mentioned) - [[Kim Klib]] (First mentioned) - [[Kum'Jushkin]] (First mentioned) - [[Lalo]] (First mentioned) - [[Rena Laut]] (First mentioned) - [[Erd Lumas]] (First mentioned) - [[Meirana]] (First mentioned) - [[El'Tar Miskin]] (First mentioned) - [[Missira\|Mother Missira]] (First mentioned) - [[Likk Nibk]] (First mentioned) - [[Verga Nus]] (First mentioned) - [[Nadin Paal]] (First mentioned) - [[Qornah]] (First mentioned) - [[Sarken Rimk]] (First mentioned) - [[Darth Rivan]] (First mentioned) - [[Russok]] (First mentioned) - [[Kurth San]] (First mentioned) - [[Hlisk Squin]] (First mentioned) - [[Kyun Squnn]] (First mentioned) - [[Mer Stodiz]] (First mentioned) - [[Ta'Shal]] (First mentioned) - [[Miim Te'Suub]] (First mentioned) - [[Loa Tibeeme]] (First mentioned) - [[Hid Toqema]] (First mentioned) - [[Jir Tramsig]] (First mentioned) - [[Tusskrek]] (First mentioned) - [[Unidentified Jedi Knight (Dark Jedi Conflict)]] (First mentioned) - [[Xav Verivax]] (First mentioned) - [[Tira Wils]] (First mentioned) - [[Nerra Ziveri]] (First mentioned) |
+| - [[Yush Baskalar]] (First mentioned) - [[Kaernor Belasstie]] (First mentioned) - [[Bez]] (First mentioned) - [[Karid Blakken]] (First mentioned) - [[Hiem Bryl]] (First mentioned) - [[Piknab Carsels]] (First mentioned) - [[Cryalira]] (First mentioned) - [[Mar Daghreb]] (First mentioned) - [[Dirneele]] (First mentioned) - [[Quaad Endac]] (First mentioned) - [[Tchaw Fenn]] (First mentioned) - [[Fissona]] (First mentioned) - [[Maris Gen]] (First mentioned) - [[Drac Gerrat]] (First mentioned) - [[Gilloma]] (First mentioned) - [[Nui Gneppe]] (First mentioned) - [[Identification 43641\|Identification #43641]] (First mentioned) - [[Bran Isken]] (First mentioned) - [[Qar Jalunn]] (First mentioned) - [[Kibh Jeen]] (First mentioned) - [[Klis Joo]] (First mentioned) - [[Juuus]] (First mentioned) - [[Piklin Katt]] (First mentioned) - [[Seenlu Kir]] (First mentioned) - [[Kirlocca]] (First mentioned) - [[Kim Klib]] (First mentioned) - [[Kum'Jushkin]] (First mentioned) - [[Lalo]] (First mentioned) - [[Rena Laut]] (First mentioned) - [[Erd Lumas]] (First mentioned) - [[Meirana]] (First mentioned) - [[El'Tar Miskin]] (First mentioned) - [[Missira\|Mother Missira]] (First mentioned) - [[Likk Nibk]] (First mentioned) - [[Verga Nus]] (First mentioned) - [[Nadin Paal]] (First mentioned) - [[Qornah]] (First mentioned) - [[Sarken Rimk]] (First mentioned) - [[Darth Rivan]] (First mentioned) - [[Russok]] (First mentioned) - [[Kurth San]] (First mentioned) - [[Hlisk Squin]] (First mentioned) - [[Kyun Squnn]] (First mentioned) - [[Mer Stodiz]] (First mentioned) - [[Ta'Shal]] (First mentioned) - [[Miim Te'Suub]] (First mentioned) - [[Loa Tibeeme]] (First mentioned) - [[Hid Toqema]] (First mentioned) - [[Jir Tramsig]] (First mentioned) - [[Tusskrek]] (First mentioned) - [[Unidentified Jedi Knight (Dark Jedi Conflict)]] (First mentioned) - [[Xav Verivax]] (First mentioned) - [[Tira Wils]] (First mentioned) - [[Nerra Ziveri]] (First mentioned) |
 | --- |
 
 Droid models

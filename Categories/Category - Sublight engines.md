@@ -1,15 +1,27 @@
 ---
 title: "Category:Sublight engines"
+aliases:
+  - "Category:Sublight engines"
+source: "https://starwars.fandom.com/wiki/Category:Sublight_engines"
+revision: 13622824
+archived: 2026-12-22
+categories:
+  - "[[Category - Engines by engine type]]"
+  - "[[Category - Starship engines]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for slower-than-light [[Engine - Legends|engines]] employed on [[Starship - Legends|starships]].
 
-# Sublight engines
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9C%E1%83%A4%E1%83%A0%E1%83%90%E1%83%A1%E1%83%98%E1%83%9C%E1%83%90%E1%83%97%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%AB%E1%83%A0%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:I%C5%9F%C4%B1kalt%C4%B1_motorlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (77)
+## Pages in this category (78)
 
 - [[1L10 drive]]
 - [[221 sublight engine]]
@@ -24,6 +36,7 @@ tags:
 - [[Atomic drive]]
 - [[Atomic drive - Legends|Atomic drive/Legends]]
 - [[Aurum thruster]]
+- [[Category - Ion engines|Category:Ion engines]]
 - [[CD-3.2 hyperdrive]]
 - [[Class Four sublight engine]]
 - [[Delta-C Tri-Thruster]]

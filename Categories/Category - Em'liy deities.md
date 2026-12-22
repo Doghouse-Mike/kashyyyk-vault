@@ -1,11 +1,17 @@
 ---
 title: "Category:Em'liy deities"
+aliases:
+  - "Category:Em'liy deities"
+source: "https://starwars.fandom.com/wiki/Category:Em'liy_deities"
+revision: 5835501
+archived: 2026-12-21
+categories:
+  - "[[Category - Deities]]"
+  - "[[Category - Em'liy culture]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Em'liy deities
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

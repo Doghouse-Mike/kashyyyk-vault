@@ -3,8 +3,8 @@ title: "Za"
 aliases:
   - "Prince Za"
 source: "https://starwars.fandom.com/wiki/Za"
-revision: 15630863
-archived: 2026-12-03
+revision: 15893933
+archived: 2026-12-21
 categories:
   - "[[Category - Defel]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -52,6 +52,8 @@ Following Carivus' death, he was taken into [[New Republic - Legends|New Republi
 ## Sources
 
 - [[Star Wars Handbook 2 - Crimson Empire|*Star Wars Handbook* 2: *Crimson Empire*]]
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

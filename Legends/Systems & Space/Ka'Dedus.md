@@ -1,8 +1,8 @@
 ---
 title: "Ka'Dedus"
 source: "https://starwars.fandom.com/wiki/Ka'Dedus"
-revision: 15882691
-archived: 2026-12-02
+revision: 15886919
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square S-8]]"
@@ -33,9 +33,9 @@ tags:
 > | Grid square | S-8 |
 > | Orbiting bodies | 4. [[Af'El - Legends\|Af'El]] |
 > | **Physical information** | |
-> | Class | Ultraviolet supergiant |
+> | Class | [[Ultraviolet supergiant]] |
 
-**Ka'Dedus** was an ultraviolet [[Supergiant|supergiant]] [[Star - Legends|star]] that was the primary of the [[Ka'Dedus system - Legends|Ka'Dedus system]] in which [[Af'El - Legends|Af'El]] was located.
+**Ka'Dedus** was an [[Ultraviolet supergiant|ultraviolet supergiant]] [[Star - Legends|star]] that was the primary of the [[Ka'Dedus system - Legends|Ka'Dedus system]] in which [[Af'El - Legends|Af'El]] was located.
 
 ## Appearances
 

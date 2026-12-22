@@ -1,11 +1,17 @@
 ---
 title: "Category:Quorks"
+aliases:
+  - "Category:Quorks"
+source: "https://starwars.fandom.com/wiki/Category:Quorks"
+revision: 12807311
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Quorks
+This category is for [[Quork - Legends|Quork]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

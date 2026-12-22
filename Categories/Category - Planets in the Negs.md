@@ -1,11 +1,17 @@
 ---
 title: "Category:Planets in the Negs"
+aliases:
+  - "Category:Planets in the Negs"
+source: "https://starwars.fandom.com/wiki/Category:Planets_in_the_Negs"
+revision: 15106803
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in the Negs]]"
+  - "[[Category - Planets by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Planets in the Negs
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

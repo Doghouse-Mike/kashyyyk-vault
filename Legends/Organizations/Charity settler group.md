@@ -3,8 +3,8 @@ title: "Charity settler group"
 aliases:
   - "Lapps"
 source: "https://starwars.fandom.com/wiki/Charity_settler_group"
-revision: 15194690
-archived: 2026-12-02
+revision: 15894578
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Move protected pages]]"
@@ -19,9 +19,7 @@ At one point, a company responsible for the development of the [[Planet - Legend
 
 ## Sources
 
-### Non-canon sources
-
-- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+- "[[As Cold as Charity]]" — [[Role Player Independent 2|*Role Player Independent* 2]] (First mentioned)
 
 ## Notes and references
 

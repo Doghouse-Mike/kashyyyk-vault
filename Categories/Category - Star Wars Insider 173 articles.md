@@ -1,11 +1,16 @@
 ---
 title: "Category:Star Wars Insider 173 articles"
+aliases:
+  - "Category:Star Wars Insider 173 articles"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Insider_173_articles"
+revision: 12388919
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Insider articles by issue]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Insider 173 articles
+For articles in [[Star Wars Insider 173|*Star Wars Insider* 173]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

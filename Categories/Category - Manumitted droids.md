@@ -1,11 +1,22 @@
 ---
 title: "Category:Manumitted droids"
+aliases:
+  - "Category:Manumitted droids"
+source: "https://starwars.fandom.com/wiki/Category:Manumitted_droids"
+revision: 14134984
+archived: 2026-12-22
+categories:
+  - "[[Category - Individual droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individual [[Droid|droids]] who were [[Manumission|manumitted]].
 
-# Manumitted droids
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%97%E1%83%90%E1%83%95%E1%83%98%E1%83%A1%E1%83%A3%E1%83%A4%E1%83%9A%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Azat_edilmi%C5%9F_droidler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

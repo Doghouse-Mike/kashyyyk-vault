@@ -1,10 +1,10 @@
 ---
 title: "Catacombs (Ossus)"
 source: "https://starwars.fandom.com/wiki/Catacombs_(Ossus)"
-revision: 14974031
-archived: 2026-12-02
+revision: 15895217
+archived: 2026-12-21
 categories:
-  - "[[Category - Caves]]"
+  - "[[Category - Cave systems]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Locations of the Jedi Order]]"
   - "[[Category - Ossus locations]]"

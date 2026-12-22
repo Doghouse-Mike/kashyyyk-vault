@@ -1,11 +1,17 @@
 ---
 title: "Category:Minboosa District locations"
+aliases:
+  - "Category:Minboosa District locations"
+source: "https://starwars.fandom.com/wiki/Category:Minboosa_District_locations"
+revision: 13747529
+archived: 2026-12-22
+categories:
+  - "[[Category - Nal Hutta locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Minboosa District locations
+This category is for locations in the [[Minboosa District]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

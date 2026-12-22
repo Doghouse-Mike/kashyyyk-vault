@@ -1,15 +1,23 @@
 ---
 title: "Category:Cybot Galactica model protocol droids"
+aliases:
+  - "Category:Cybot Galactica model protocol droids"
+source: "https://starwars.fandom.com/wiki/Category:Cybot_Galactica_model_protocol_droids"
+revision: 14126787
+archived: 2026-12-21
+categories:
+  - "[[Category - Cybot Galactica products]]"
+  - "[[Category - Droids by model]]"
+  - "[[Category - Protocol droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cybot Galactica model protocol droids
+[[Protocol droid|Protocol droids]] of an unspecified [[Cybot Galactica]] model.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (49)
+## Pages in this category (55)
 
 - [[A-Cee]]
 - [[B7-N5]]
@@ -19,6 +27,12 @@ tags:
 - [[C-9PO (Brakiss)]]
 - [[C1-D1]]
 - [[C4-ZX]]
+- [[Category - 2PO-series protocol droids|Category:2PO-series protocol droids]]
+- [[Category - 3PO-series protocol droids|Category:3PO-series protocol droids]]
+- [[Category - 3PX-series protocol droids|Category:3PX-series protocol droids]]
+- [[Category - 5YQ-series protocol droids|Category:5YQ-series protocol droids]]
+- [[Category - 9PO-series protocol droids|Category:9PO-series protocol droids]]
+- [[Category - TC-series protocol droids|Category:TC-series protocol droids]]
 - [[Ch'Unkk's protocol droid]]
 - [[CV-4T]]
 - [[Cybot]]

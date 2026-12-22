@@ -1,8 +1,8 @@
 ---
 title: "Assassination attempt on K'Armyn Viraxo"
 source: "https://starwars.fandom.com/wiki/Assassination_attempt_on_K'Armyn_Viraxo"
-revision: 15794547
-archived: 2026-12-02
+revision: 15901596
+archived: 2026-12-21
 categories:
   - "[[Category - Assassination attempts]]"
   - "[[Category - Battles in 3 ABY]]"
@@ -57,25 +57,6 @@ The Azzameens scrambled to save as many assets as they could, but had to work ag
 Ace and Aeron Azzameen rendezvoused with their brother Emon at their home, [[Azzameen Station - Legends|Azzameen Station]], only to find it under attack by an Imperial task force led by [[Admiral - Legends|Admiral]] [[Garreth Holtz - Legends|Garreth Holtz]], who was joined by even more Viraxo forces. The three young Azzameen family members had no choice but to flee to [[Hyperspace - Legends|hyperspace]], using coordinates they were given by [[Olin Garn]], a Rebel friend of Aeron's. There they were given shelter by Rebel Admiral [[Nammo]] of the [[Defiance Task Force|*Defiance* Task Force]].[^xwab0m7-9]From this temporary base, Aeron and Emon set out to consolidate the remaining Azzameen assets and locate a temporary base of operations, while Ace Azzameen remained behind to join the Rebellion. Soon after, Emon Azzameen ordered MK-09 to fetch Ace from the *Defiance*[^Star-Wars-X-Wing-Alliance-Prima-s-Official-Strategy-Guide-6] to execute a [[Rescue of Antan Azzameen|rescue of Antan Azzameen]] from the [[Viraxo Industries]] [[XQ5 Platform|platform]]. After they successfully liberated their uncle, Antan Azzameen told the boys that he would contact them soon with plans to strike again.[^xwab1m2-10]
 
 Shortly after the *Defiance* Task Force carried off an [[Battle of Bettel|operation]] that seriously embarrassed the family's Imperial persecutor, Admiral Holtz,[^xwab1m6-11] Antan Azzameen was true to his word. He contacted his niece and nephews and summoned them to the temporary Azzameen base of operations to discuss a plan for revenge against the Viraxo.[^Star-Wars-X-Wing-Alliance-Prima-s-Official-Strategy-Guide-6]
-
-### Ambush in the Destreg system
-
-> "*Hmm. My sensors detect no lifeforms aboard the target ship.*"\
-> "*What?!? Emkay, you sure about that?*"\
-> "*Sir, I do not make such mistakes.*"\
-> "*It's a setup!!!!!*"
->
-> ―MK-09 reports his discovery of the Viraxo ruse to Emon Azzameen
->
-
-### Aftermath
-
-> "*Our ability to elude K'Armyn's trap and destroy his personal craft should serve as a warning to him... and a reminder that Azzameen vengeance is swift and deadly.*"
->
-> ―Antan Azzameen's post-mission debriefing
->
-
-Assumption ends here.
 
 ## Behind the scenes
 

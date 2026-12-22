@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Yag'Dhul"
+aliases:
+  - "Category:Battles of Yag'Dhul"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Yag'Dhul"
+revision: 10366512
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Inner Rim]]"
+  - "[[Category - Givin culture]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Yag'Dhul
+Battles, missions, conflicts, etc. on or around [[Yag'Dhul - Legends|Yag'Dhul]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

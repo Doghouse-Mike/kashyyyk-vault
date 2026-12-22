@@ -3,8 +3,8 @@ title: "John Jackson Miller"
 aliases:
   - "JJM"
 source: "https://starwars.fandom.com/wiki/John_Jackson_Miller"
-revision: 15878058
-archived: 2026-12-02
+revision: 15893778
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Novel authors]]"
@@ -192,7 +192,7 @@ In [[2015]], Miller released his first *Star Trek* novel, *Star Trek: The Next G
 
 | [^Comics-Industry-Birthdays-1]: [John Jackson Miller: F.A.O.](https://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by John Miller on [cbgxtra.com](https://cbgxtra.com) ([backup link](https://web.archive.org/web/20110218031356/https://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays))
 [^Miller-themes-2]: **John Jackson Miller** ([@jjmfaraway](https://twitter.com/jjmfaraway)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jjmfaraway/status/1699833698122887384)): "My first Star Wars novel since A NEW DAWN, THE LIVING FORCE elaborates on themes about Jedi responsibility I explored in that work, as well as KNIGHTS OF THE OLD REPUBLIC, KNIGHT ERRANT, LOST TRIBE OF THE SITH, and KENOBI. Plus plenty of action!" (**[backup link](https://web.archive.org/web/20231024181426/https://twitter.com/jjmfaraway/status/1699833698122887384)**)
-[^Jones-3]: [If adventure has a name...](https://www.farawaypress.com/Home/tabid/58/EntryID/106/Default.aspx) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20080113004138/https://www.farawaypress.com/Home/tabid/58/EntryID/106/Default.aspx))
+[^Jones-3]: [If adventure has a name...](https://www.farawaypress.com/Home/tabid/58/EntryID/106/Default.aspx) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20080113004138/https://www.farawaypress.com/Home/tabid/58/EntryID/106/Default.aspx))
 [^takedown-4]: [Star Trek: The Next Generation: Takedown](https://www.amazon.com/Star-Trek-Next-Generation-Takedown/dp/1476782717) on [Amazon.com](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20160826153625/https://www.amazon.com/Star-Trek-Next-Generation-Takedown/dp/1476782717))
 [^Empire-35-5]: [[Empire 35|*Empire* 35]]
 [^kotor-0-6]: [[Knights of the Old Republic 0|*Knights of the Old Republic* 0]]
@@ -307,7 +307,7 @@ In [[2015]], Miller released his first *Star Trek* novel, *Star Trek: The Next G
 
 ## External links
 
-- [Home Page](https://www.farawaypress.com) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) (**[backup link](https://web.archive.org/web/20040324234942/https://www.farawaypress.com)**)
+- [Official website](https://farawaypress.com) ([backup link](https://web.archive.org/web/20040324234942/https://farawaypress.com))
 - [John Jackson Miller](https://www.starwars.com/news/contributor/jmiller) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200220163255/https://www.starwars.com/news/contributor/jmiller))
 - [John Jackson Miller](https://en.wikipedia.org/wiki/John_Jackson_Miller) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [John Jackson Miller on Writing ALL TWELVE Jedi Council Members for The Living Force – No Spoilers](https://www.youtube.com/watch?v=czIEQqQI4FE) on the [Star Wars Explained](https://www.youtube.com/@StarWarsExplained) [YouTube channel](https://www.youtube.com/@StarWarsExplained) ([backup link](https://web.archive.org/web/20240408215050/https://www.youtube.com/watch?v=czIEQqQI4FE))

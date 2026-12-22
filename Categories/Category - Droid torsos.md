@@ -1,11 +1,15 @@
 ---
 title: "Category:Droid torsos"
+aliases:
+  - "Category:Droid torsos"
+source: "https://starwars.fandom.com/wiki/Category:Droid_torsos"
+revision: 5840380
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid limbs and body parts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Droid torsos
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,15 +1,15 @@
 ---
 title: "Sona Plondu"
 source: "https://starwars.fandom.com/wiki/Sona_Plondu"
-revision: 15488923
-archived: 2026-12-03
+revision: 15893288
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Contract brokers]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Tatooinians]]"
+  - "[[Category - Ualaq]]"
 homeworld:
   - "[[Tatooine]]"
 skin_color:

@@ -1,8 +1,8 @@
 ---
 title: "Flash-training"
 source: "https://starwars.fandom.com/wiki/Flash-training"
-revision: 14324073
-archived: 2026-12-02
+revision: 15893198
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Education]]"

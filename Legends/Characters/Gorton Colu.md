@@ -3,8 +3,8 @@ title: "Gorton Colu"
 aliases:
   - "Gordon Colu"
 source: "https://starwars.fandom.com/wiki/Gorton_Colu"
-revision: 15768763
-archived: 2026-12-02
+revision: 15896696
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -52,7 +52,7 @@ tags:
 
 Gorton Colu was an elderly[^CSWE-2] [[Human - Legends|Human]][^KotOR-1] who lived in the [[Upper City]][^CSWE-2] of the [[Outer Rim Territories - Legends|Outer Rim]][^EAOC-3] [[Planet - Legends|planet]] [[Taris - Legends|Taris]] after the [[Mandalorian Wars]]. He was the founder of the [[Anti-Alien League]], an organization dedicated to the eradication of all [[Alien - Legends|non-Human]] [[Sentience - Legends|sentients]] on Taris. Having obtained all proper permits to spread his message from the [[Darth Revan's Sith Empire|Sith]] who were governing the planet at the time, Colu spent some of his time in the north of the Upper City, publicly voicing his opinions and advertising his league to all who would stop to listen. He made particular mention of [[Species - Legends|species]] such as [[Wookiee - Legends|Wookiees]], [[Ithorian - Legends|Ithorians]], [[Rodian - Legends|Rodians]], and [[Bith - Legends|Bith]], all of whom he described as hideous. However, he was dismissed as a madman by most of the civilian population.[^KotOR-1]
 
-In [[3956 BBY]],[^CG-4] surrounded by two Taris citizens, Colu was approached in the Upper [[City - Legends|City]] by the [[Galactic Republic - Legends|Galactic Republic]] [[Soldier - Legends|soldier]] [[Carth Onasi]] and the former [[Sith Lord - Legends|Sith Lord]] [[Revan - Legends|Revan]]. Colu told the duo about his beliefs, asking them to join the League and spread the word of an impending "day of reckoning" to others. Revan later returned with two of his companions—[[Zaalbar]], a Wookiee, and [[Mission Vao]], a [[Twi'lek - Legends|Twi'lek]]. Both non-Humans taunted Colu, enraging him with their very presence.[^KotOR-1]
+In [[3956 BBY]],[^CG-4] surrounded by two Taris citizens, Colu was approached in the Upper [[City - Legends|City]] by the [[Galactic Republic - Legends|Galactic Republic]] [[Soldier - Legends|soldier]] [[Carth Onasi]] and the former [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Revan - Legends|Revan]]. Colu told the duo about his beliefs, asking them to join the League and spread the word of an impending "day of reckoning" to others. Revan later returned with two of his companions—[[Zaalbar]], a Wookiee, and [[Mission Vao]], a [[Twi'lek - Legends|Twi'lek]]. Both non-Humans taunted Colu, enraging him with their very presence.[^KotOR-1]
 
 Assumption ends here.
 

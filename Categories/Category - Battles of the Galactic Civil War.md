@@ -1,15 +1,40 @@
 ---
 title: "Category:Battles of the Galactic Civil War"
+aliases:
+  - "Category:Battles of the Galactic Civil War"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Galactic_Civil_War"
+revision: 15906599
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by conflict]]"
+  - "[[Category - Battles during the Imperial Period]]"
+  - "[[Category - Battles during the post-Imperial era]]"
+  - "[[Category - Battles of the Imperial Era]]"
+  - "[[Category - Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for battles of the [[Galactic Civil War]].
 
-# Battles of the Galactic Civil War
+> For campaigns, see [[Category - Galactic Civil War campaigns|Category:Galactic Civil War campaigns]].
+>
+> For missions, see [[Category - Missions of the Galactic Civil War|Category:Missions of the Galactic Civil War]].
+>
+> For events that were related to the conflict, but not specifically military operations, see [[Category - Events of the Galactic Civil War|Category:Events of the Galactic Civil War]].
+>
+> For events that took place during the same time frame, but were not related to the overall conflict, see [[Category - Events during the Galactic Civil War|Category:Events during the Galactic Civil War]].
+>
+
+In other languages
+
+- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%9A%CE%B1%CF%84%CE%B7%CE%B3%CE%BF%CF%81%CE%AF%CE%B1:%CE%9C%CE%AC%CF%87%CE%B5%CF%82_%CF%84%CE%BF%CF%85_%CE%93%CE%B1%CE%BB%CE%B1%CE%BE%CE%B9%CE%B1%CE%BA%CE%BF%CF%8D_%CE%95%CE%BC%CF%86%CF%85%CE%BB%CE%AF%CE%BF%CF%85_%CE%A0%CE%BF%CE%BB%CE%AD%CE%BC%CE%BF%CF%85)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A5%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%9D_%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Galaktik_%C4%B0%C3%A7_Sava%C5%9F_sava%C5%9Flar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (659)
+## Pages in this category (723)
 
 - [['Inhibitor incident'|"Inhibitor incident"]]
 - [[Ambush against PLT Depot 5]]
@@ -392,6 +417,70 @@ tags:
 - [[Capture of the Edict]]
 - [[Capture of the Emperor's Will]]
 - [[Capture of the Trumpet's Call]]
+- [[Category - Battles of Imperial Task Force Vengeance|Category:Battles of Imperial Task Force Vengeance]]
+- [[Category - Battles of Operation Domino|Category:Battles of Operation Domino]]
+- [[Category - Battles of Operation Earplug|Category:Battles of Operation Earplug]]
+- [[Category - Battles of Operation Fracture|Category:Battles of Operation Fracture]]
+- [[Category - Battles of Operation Joystick|Category:Battles of Operation Joystick]]
+- [[Category - Battles of Operation Mad Rush|Category:Battles of Operation Mad Rush]]
+- [[Category - Battles of Operation Ringbreaker|Category:Battles of Operation Ringbreaker]]
+- [[Category - Battles of Operation Shadow Hand|Category:Battles of Operation Shadow Hand]]
+- [[Category - Battles of Operation Skyhook|Category:Battles of Operation Skyhook]]
+- [[Category - Battles of Operation Starlight|Category:Battles of Operation Starlight]]
+- [[Category - Battles of Operation Strike Fear|Category:Battles of Operation Strike Fear]]
+- [[Category - Battles of Operation - Cinder|Category:Battles of Operation: Cinder]]
+- [[Category - Battles of Operation - Clean Sweep|Category:Battles of Operation: Clean Sweep]]
+- [[Category - Battles of Operation - Insignificant|Category:Battles of Operation: Insignificant]]
+- [[Category - Battles of Operation - Quick Strike|Category:Battles of Operation: Quick Strike]]
+- [[Category - Battles of Spreading the Rebellion|Category:Battles of Spreading the Rebellion]]
+- [[Category - Battles of the Aftermath of Hoth|Category:Battles of the Aftermath of Hoth]]
+- [[Category - Battles of the Arms Race|Category:Battles of the Arms Race]]
+- [[Category - Battles of the Bacta War|Category:Battles of the Bacta War]]
+- [[Category - Battles of the Bakura Incident|Category:Battles of the Bakura Incident]]
+- [[Category - Battles of the Battle for Honor|Category:Battles of the Battle for Honor]]
+- [[Category - Battles of the Battle on the Frontier|Category:Battles of the Battle on the Frontier]]
+- [[Category - Battles of the Borderland Regions campaign|Category:Battles of the Borderland Regions campaign]]
+- [[Category - Battles of the Caamas Document Crisis|Category:Battles of the Caamas Document Crisis]]
+- [[Category - Battles of the Cerberon system campaign|Category:Battles of the Cerberon system campaign]]
+- [[Category - Battles of the Core Campaign|Category:Battles of the Core Campaign]]
+- [[Category - Battles of the Coruscant civil war|Category:Battles of the Coruscant civil war]]
+- [[Category - Battles of the Daala campaign|Category:Battles of the Daala campaign]]
+- [[Category - Battles of the Dark Trooper Project|Category:Battles of the Dark Trooper Project]]
+- [[Category - Battles of the DarkStryder Campaign|Category:Battles of the DarkStryder Campaign]]
+- [[Category - Battles of the Delvardus campaign|Category:Battles of the Delvardus campaign]]
+- [[Category - Battles of the Disciples of Ragnos crisis|Category:Battles of the Disciples of Ragnos crisis]]
+- [[Category - Battles of the Empire Reborn campaign|Category:Battles of the Empire Reborn campaign]]
+- [[Category - Battles of the Fresian campaign|Category:Battles of the Fresian campaign]]
+- [[Category - Battles of the Hegemony theater|Category:Battles of the Hegemony theater]]
+- [[Category - Battles of the Hevvrol Sector Campaign|Category:Battles of the Hevvrol Sector Campaign]]
+- [[Category - Battles of the Hook Nebula campaign|Category:Battles of the Hook Nebula campaign]]
+- [[Category - Battles of the Hunt for Han Solo|Category:Battles of the Hunt for Han Solo]]
+- [[Category - Battles of the Hunt for Shadow Wing|Category:Battles of the Hunt for Shadow Wing]]
+- [[Category - Battles of the Hunt for Zsinj|Category:Battles of the Hunt for Zsinj]]
+- [[Category - Battles of the Imperial Skirmishes|Category:Battles of the Imperial Skirmishes]]
+- [[Category - Battles of the Invid crisis|Category:Battles of the Invid crisis]]
+- [[Category - Battles of the Iron Blockade|Category:Battles of the Iron Blockade]]
+- [[Category - Battles of the Krantian Civil War|Category:Battles of the Krantian Civil War]]
+- [[Category - Battles of the Lothal campaign|Category:Battles of the Lothal campaign]]
+- [[Category - Battles of the Mid Rim Retreat|Category:Battles of the Mid Rim Retreat]]
+- [[Category - Battles of the Nagai-Tof War|Category:Battles of the Nagai-Tof War]]
+- [[Category - Battles of the Nishr Campaign|Category:Battles of the Nishr Campaign]]
+- [[Category - Battles of the operations on Tatooine|Category:Battles of the operations on Tatooine]]
+- [[Category - Battles of the Orinda campaign|Category:Battles of the Orinda campaign]]
+- [[Category - Battles of the plot to assassinate Emperor Palpatine|Category:Battles of the plot to assassinate Emperor Palpatine]]
+- [[Category - Battles of the post-Zsinj campaigns|Category:Battles of the post-Zsinj campaigns]]
+- [[Category - Battles of the pre-Shadow Hand campaign|Category:Battles of the pre-Shadow Hand campaign]]
+- [[Category - Battles of the Quest to build the Arrowhead|Category:Battles of the Quest to build the Arrowhead]]
+- [[Category - Battles of the Restored Empire crisis|Category:Battles of the Restored Empire crisis]]
+- [[Category - Battles of the Search for the Valley of the Jedi|Category:Battles of the Search for the Valley of the Jedi]]
+- [[Category - Battles of the Sedri civil war|Category:Battles of the Sedri civil war]]
+- [[Category - Battles of the Seerdon Campaign|Category:Battles of the Seerdon Campaign]]
+- [[Category - Battles of the Siege of Lothal|Category:Battles of the Siege of Lothal]]
+- [[Category - Battles of the Subjugation of the Iskalon system|Category:Battles of the Subjugation of the Iskalon system]]
+- [[Category - Battles of the Thrawn campaign|Category:Battles of the Thrawn campaign]]
+- [[Category - Battles of the Trioculus affair|Category:Battles of the Trioculus affair]]
+- [[Category - Battles of the Yavin blockade|Category:Battles of the Yavin blockade]]
+- [[Category - Battles of the Zaarin insurrection|Category:Battles of the Zaarin insurrection]]
 - [[Corellian Treaty]]
 - [[Coruscant uprising]]
 - [[Counter-intelligence at Klaymor 4-2]]

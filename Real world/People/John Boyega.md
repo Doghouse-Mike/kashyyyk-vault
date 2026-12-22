@@ -1,8 +1,8 @@
 ---
 title: "John Boyega"
 source: "https://starwars.fandom.com/wiki/John_Boyega"
-revision: 15883870
-archived: 2026-12-02
+revision: 15899452
+archived: 2026-12-21
 categories:
   - "[[Category - Actors who have portrayed Finn]]"
   - "[[Category - Disney Infinity 3.0 voice actors]]"
@@ -29,7 +29,7 @@ tags:
 
 ## Biography
 
-John Boyega involvement in the [[Sequel trilogy|sequel trilogy]] was first announced on [[April 29]], [[2014]].[^Cast-2] He has also been involved in *[[Star Wars Forces of Destiny]]* as well as several *Star Wars* video games; After making a [Twitter](https://en.wikipedia.org/wiki/Twitter) post criticizing *[[Star Wars Battlefront]]*'s lack of a story campaign,[^Forbes-3] Boyega hosted a trailer for *[[Star Wars Battlefront II]]*.[^Battlefront-4]
+John Boyega's involvement in the [[Sequel trilogy|sequel trilogy]] was first announced on [[April 29]], [[2014]].[^Cast-2] He has also been involved in *[[Star Wars Forces of Destiny]]* as well as several *Star Wars* video games; After making a [Twitter](https://en.wikipedia.org/wiki/Twitter) post criticizing *[[Star Wars Battlefront]]*'s lack of a story campaign,[^Forbes-3] Boyega hosted a trailer for *[[Star Wars Battlefront II]]*.[^Battlefront-4]
 
 In 2019, after moving apartments, Boyega accidentally left a script for [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]] under his bed, which was found a few weeks later by a cleaner, who not realizing what they had, posted the script on eBay for $84. The script was purchased by a quick-thinking [[The Walt Disney Company|Disney]] staffer, preventing a massive leak, but Boyega nevertheless found the experience "scary."[^Script-5]
 
@@ -37,7 +37,7 @@ In response to the [death](https://en.wikipedia.org/wiki/Death_of_George_Floyd) 
 
 Boyega has been openly critical of his involvement in the sequel trilogy. In a 2020 interview with [*GQ*](https://en.wikipedia.org/wiki/GQ), he said "You get yourself involved in projects and you're not necessarily going to like everything. \[But\] what I would say to Disney is do not bring out a black character, market them to be much more important in the franchise than they are and then have them pushed to the side. It's not good. I'll say it straight up."[^9][^10][^11]
 
-In [[2025]], Boyega said he did not want to speculate on Finn's future, citing that one could be disappointed if they "over projected" on a character whose journey ended up going in a different way. All the same, he did express interest in Finn being a "scoundrel Jedi" who wielded a [[Lightsaber|lightsaber]]-[[Blaster|blaster]] hybrid. He believed that Finn could go anywhere as a character but stated he had found peace in enjoying *Star Wars* as a fan, in particular expressing joy at [[Untitled Star Wars film (Sharmeen Obaid-Chinoy)|Daisy Ridley's upcoming Rey film]].[^BoyegaInterview-12] In [[2026]], Boyega revealed that he had spoken to the new President of Lucasfilm, [[Dave Filoni]], which fueled speculation as to whether he would return to *Star Wars*.[^Screenrant-2026-03-21-13]
+In [[2025]], Boyega said he did not want to speculate on Finn's future, citing that one could be disappointed if they "over projected" on a character whose journey ended up going in a different way. All the same, he did express interest in Finn being a "scoundrel Jedi" who wielded a [[Lightsaber|lightsaber]]-[[Blaster|blaster]] hybrid. He believed that Finn could go anywhere as a character but stated he had found peace in enjoying *Star Wars* as a fan, in particular expressing joy at [[Untitled Star Wars film (Sharmeen Obaid-Chinoy)|Daisy Ridley's upcoming Rey film]].[^BoyegaInterview-12] Later, he expressed an interest in returning if he could work alongside [[Oscar Isaac]] and [[Joonas Suotamo]] in a film, so long as that film had a "great script."[^2025Open-to-Return-13] In [[2026]], Boyega revealed that he had spoken to the new President of Lucasfilm, [[Dave Filoni]], which fueled speculation as to whether he would return to *Star Wars*.[^Screenrant-2026-03-21-14]
 
 ## Works
 
@@ -110,7 +110,8 @@ In [[2025]], Boyega said he did not want to speculate on Finn's future, citing t
 [^10]: [John Boyega to Disney: Nonwhite 'Star Wars' characters were 'pushed to the side'](https://www.latimes.com/entertainment-arts/movies/story/2020-09-02/star-wars-john-boyega-gq-article-disney) on the [*Los Angeles Times*](https://en.wikipedia.org/wiki/Los_Angeles_Times) ([[September 2]], [[2020]]) ([backup link](https://web.archive.org/web/20201009051302/https://www.latimes.com/entertainment-arts/movies/story/2020-09-02/star-wars-john-boyega-gq-article-disney))
 [^11]: [John Boyega Is Finally Ready To Talk Star Wars & He's Not Holding Back](https://www.refinery29.com/en-us/2020/09/10003050/john-boyega-star-wars-criticism-gq-interview) on [www.refinery29.com](https://www.refinery29.com) ([[September 3]], [[2020]]) ([backup link](https://web.archive.org/web/20201026002752/https://www.refinery29.com/en-us/2020/09/10003050/john-boyega-star-wars-criticism-gq-interview))
 [^BoyegaInterview-12]: [John Boyega talks STAR WARS audition, Reylo, Marvel, ATTACK THE BLOCK sequel](https://www.youtube.com/watch?v=SRXOHhZ7jgs) on the [Josh Horowitz](https://www.youtube.com/JoshHorowitz) [YouTube channel](https://www.youtube.com/JoshHorowitz) ([[May 12]], [[2025]]) ([backup link](https://web.archive.org/web/20250512162503/https://www.youtube.com/watch?v=SRXOHhZ7jgs))
-[^Screenrant-2026-03-21-13]: [John Boyega Has Talked Finn's Star Wars Return With Dave Filoni](https://screenrant.com/john-boyega-finn-star-wars-return-dave-filoni/) by Jennifer Chu on [*Screen Rant*](https://en.wikipedia.org/wiki/Screen_Rant) ([[March 21]], [[2026]]) ([backup link](https://web.archive.org/web/20260324053850/https://screenrant.com/john-boyega-finn-star-wars-return-dave-filoni/))
+[^2025Open-to-Return-13]: [Star Wars Duo Outlines Conditions for Return Amidst 'The Hunt for Ben Solo' Uproar](https://collider.com/star-wars-return-potential-john-boyega-oscar-isaac-finnpoe-bromance-only-in-movie-form/) by McPherson, Chris on [*Collider*](https://en.wikipedia.org/wiki/Valnet#Collider) ([[November 17]], [[2026]]) ([backup link](https://web.archive.org/web/20260122093247/https://collider.com/star-wars-return-potential-john-boyega-oscar-isaac-finnpoe-bromance-only-in-movie-form/))
+[^Screenrant-2026-03-21-14]: [John Boyega Has Talked Finn's Star Wars Return With Dave Filoni](https://screenrant.com/john-boyega-finn-star-wars-return-dave-filoni/) by Jennifer Chu on [*Screen Rant*](https://en.wikipedia.org/wiki/Screen_Rant) ([[March 21]], [[2026]]) ([backup link](https://web.archive.org/web/20260324053850/https://screenrant.com/john-boyega-finn-star-wars-return-dave-filoni/))
 
 ## External links
 

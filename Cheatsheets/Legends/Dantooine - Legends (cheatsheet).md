@@ -138,7 +138,7 @@ tags:
 > **Imports:** Technology and luxury items (historic)  
 > **Exports:** Foodstuffs (historic)  
 > **Major cities:** [[Garang]], [[Capital - Legends]], [[Khoonda]], [[Eol Sha Colony]]  
-> **Points of interest:** [[Jedi Enclave]], [[Khoonda plains]], [[The Warren (Dantooine)]], [[Rakatan ruins (Dantooine)]], [[Imperial Outpost (Dantooine)]], [[Mining Outpost (Dantooine)]], [[Agro Outpost]], [[Matale estate]], [[Sandral estate]], [[Crystal Cave (Dantooine)]] and 7 more  
+> **Points of interest:** [[Jedi Enclave]], [[Khoonda plains]], [[The Warren (Dantooine)]], [[Rakatan ruins (Dantooine)]], [[Imperial Outpost (Dantooine)]], [[Mining Outpost (Dantooine)]], [[Agro Outpost]], [[Khoonda plains settlement]], [[Sandral estate]], [[Crystal Cave (Dantooine)]] and 7 more  
 
 ## Through the eras
 

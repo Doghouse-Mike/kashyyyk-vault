@@ -1,8 +1,8 @@
 ---
 title: "Phylo Daan"
 source: "https://starwars.fandom.com/wiki/Phylo_Daan"
-revision: 14671656
-archived: 2026-12-02
+revision: 15904663
+archived: 2026-12-21
 categories:
   - "[[Category - Black Sun members]]"
   - "[[Category - Legends articles]]"

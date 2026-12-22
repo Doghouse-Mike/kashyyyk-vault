@@ -1,11 +1,18 @@
 ---
 title: "Category:Plants of Dalna"
+aliases:
+  - "Category:Plants of Dalna"
+source: "https://starwars.fandom.com/wiki/Category:Plants_of_Dalna"
+revision: 14955003
+archived: 2026-12-22
+categories:
+  - "[[Category - Plants by planet]]"
+  - "[[Category - Plants of the Outer Rim Territories]]"
+kind: "Flora"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Plants of Dalna
+This category is for [[Plant|plants]] of [[Dalna]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

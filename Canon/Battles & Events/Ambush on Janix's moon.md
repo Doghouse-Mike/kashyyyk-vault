@@ -1,8 +1,8 @@
 ---
 title: "Ambush on Janix's moon"
 source: "https://starwars.fandom.com/wiki/Ambush_on_Janix's_moon"
-revision: 15684991
-archived: 2026-12-02
+revision: 15889372
+archived: 2026-12-21
 categories:
   - "[[Category - Battles of the campaign to rebuild the Shadow Collective]]"
   - "[[Category - Canon articles]]"
@@ -25,7 +25,7 @@ tags:
 > | Place | [[Janix moon 1]][^MSL2-2] |
 > | Outcome | • [[Shadow Collective]] seized all the Pykes' credits[^MSL2-2]<br>• The [[Unidentified Pyke captain\|Pyke captain]] and his forces are all [[Death\|killed]][^MSL2-2] |
 
-The **ambush on Janix's moon** was a raid that was launched by the [[Crime lord|crime lord]] and former [[Sith Lord]] [[Maul]] and his [[Lieutenant (criminal)|lieutenant]], the [[Mandalorian]] [[Rook Kast]], on the [[Pyke Syndicate]]'s shipment sent to the [[Janix's star system]]. After Kast questioned the [[Aleena]] crime [[Lord|lord]] [[Looti Vario]] on the location of the [[Pyke]]'s shipment, [[Spybot]] smuggled himself into the Pyke cruiser, sabotaging the [[Hyperdrive|hyperdrive]] and forcing it to land on [[Janix]]'s [[Janix moon 1|nearby moon]]. Upon landing on the [[Moon|moon]], Maul infiltrated the [[Starship|starship]], entering through the cargo lift. He [[Death|killed]] the [[Unidentified Pyke captain|Pyke captain]] and all of[^MSL2-2] his[^CH2-MSL-AD-5] forces, while Kast and her [[Mandalorian super commando]] [[Mercenary|mercenaries]] stole all the credits.[^MSL2-2]
+The **ambush on Janix's moon** was a raid that was launched by the [[Crime lord|crime lord]] and former [[Sith Lord]] [[Maul]] and his [[Lieutenant (criminal)|lieutenant]], the [[Mandalorian]] [[Rook Kast]], on the [[Pyke Syndicate]]'s shipment sent to the [[Janix star system]]. After Kast questioned the [[Aleena]] crime [[Lord|lord]] [[Looti Vario]] on the location of the [[Pyke]]'s shipment, [[Spybot]] smuggled himself into the Pyke cruiser, sabotaging the [[Hyperdrive|hyperdrive]] and forcing it to land on [[Janix]]'s [[Janix moon 1|nearby moon]]. Upon landing on the [[Moon|moon]], Maul infiltrated the [[Starship|starship]], entering through the cargo lift. He [[Death|killed]] the [[Unidentified Pyke captain|Pyke captain]] and all of[^MSL2-2] his[^CH2-MSL-AD-5] forces, while Kast and her [[Mandalorian super commando]] [[Mercenary|mercenaries]] stole all the credits.[^MSL2-2]
 
 ## Appearances
 

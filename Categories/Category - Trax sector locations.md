@@ -1,15 +1,26 @@
 ---
 title: "Category:Trax sector locations"
+aliases:
+  - "Category:Trax sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Trax_sector_locations"
+revision: 15561339
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Trax sector - Legends|Trax sector]].
 
-# Trax sector locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A2%E1%83%A0%E1%83%94%E1%83%A5%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (61)
+## Pages in this category (68)
 
 - [[Algunnis]]
 - [[Algunnis asteroid belt]]
@@ -22,6 +33,13 @@ tags:
 - [[Bundim]]
 - [[Bundim system]]
 - [[Bundim system - Legends|Bundim system/Legends]]
+- [[Category - Bissillirus system locations|Category:Bissillirus system locations]]
+- [[Category - Bundim locations|Category:Bundim locations]]
+- [[Category - Deysum III locations|Category:Deysum III locations]]
+- [[Category - Draenell's Point locations|Category:Draenell's Point locations]]
+- [[Category - Entrus locations|Category:Entrus locations]]
+- [[Category - Essowyn locations|Category:Essowyn locations]]
+- [[Category - Saurton system locations|Category:Saurton system locations]]
 - [[Deysum III]]
 - [[Deysum system]]
 - [[Deysum system - Legends|Deysum system/Legends]]

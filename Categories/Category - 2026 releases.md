@@ -1,15 +1,26 @@
 ---
 title: "Category:2026 releases"
+aliases:
+  - "Category:2026 releases"
+source: "https://starwars.fandom.com/wiki/Category:2026_releases"
+revision: 15472241
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For media scheduled to release in [[2026]].
 
-# 2026 releases
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:2026_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:2026_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (290)
+## Pages in this category (294)
 
 - [[2026 Topps Star Wars Chrome]]
 - [[74-Z Speeder Bikes Unit Expansion (new edition)]]
@@ -20,6 +31,7 @@ tags:
 - [[A Special Look]]
 - [[AAT Battle Tank Unit Expansion]]
 - [[Agents of the Empire Unit Expansion]]
+- [[Ahsoka Season 2 - A Special Look|Ahsoka Season 2: A Special Look]]
 - [[ARC Troopers Unit Expansion (new edition)]]
 - [[Art of Coloring - Star Wars - The Mandalorian and Grogu|Art of Coloring: Star Wars: The Mandalorian and Grogu]]
 - [[Ashes of the Empire]]
@@ -30,6 +42,8 @@ tags:
 - [[BX-series Droid Commandos Unit Expansion (new edition)]]
 - [[Captain Solo & Commander Skywalker on Tauntauns Expansion]]
 - [[Cassian Andor, Jyn Erso & K-2SO Expansion]]
+- [[Category - 2026 articles and stories|Category:2026 articles and stories]]
+- [[Category - 2026 miscellaneous releases|Category:2026 miscellaneous releases]]
 - [[Chapter 10 - The Dark Lord|Chapter 10: The Dark Lord]]
 - [[Chapter 1 - The Dark Revenge|Chapter 1: The Dark Revenge]]
 - [[Chapter 2 - Sinister Schemes|Chapter 2: Sinister Schemes]]
@@ -156,6 +170,7 @@ tags:
 - [[Star Wars - Das offizielle Magazin 121]]
 - [[Star Wars - Das offizielle Magazin 122]]
 - [[Star Wars - Das offizielle Magazin 123]]
+- [[Star Wars - Das offizielle Magazin 124]]
 - [[Star Wars - theory11 Online Challenge]]
 - [[Star Wars 5-Minute Stories Audio Collection - Volume 1|Star Wars 5-Minute Stories Audio Collection: Volume 1]]
 - [[Star Wars 5-Minute Stories Audio Collection - Volume 2|Star Wars 5-Minute Stories Audio Collection: Volume 2]]

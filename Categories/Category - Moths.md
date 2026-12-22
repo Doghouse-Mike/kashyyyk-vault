@@ -1,11 +1,22 @@
 ---
 title: "Category:Moths"
+aliases:
+  - "Category:Moths"
+source: "https://starwars.fandom.com/wiki/Category:Moths"
+revision: 13547372
+archived: 2026-12-22
+categories:
+  - "[[Category - Flying insects]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Moth|Moths]]. As with all creature categories, please only add **species**, not individual creatures.
 
-# Moths
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Polillas)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A4%E1%83%90%E1%83%A0%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

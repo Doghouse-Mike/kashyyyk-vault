@@ -1,15 +1,51 @@
 ---
 title: "Category:Sectors of the Mid Rim"
+aliases:
+  - "Category:Sectors of the Mid Rim"
+source: "https://starwars.fandom.com/wiki/Category:Sectors_of_the_Mid_Rim"
+revision: 15538526
+archived: 2026-12-22
+categories:
+  - "[[Category - Mid Rim locations]]"
+  - "[[Category - Sectors by region]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Sector|sectors]] located in the [[Mid Rim Territories|Mid Rim]].
 
-# Sectors of the Mid Rim
+\
+Sectors without secondary region = 16
+
+- [[Aldino sector - Legends|Aldino sector/Legends]]
+- [[Almak sector - Legends|Almak sector/Legends]]
+- [[Corbett sector - Legends|Corbett sector/Legends]]
+- [[Dononter sector - Legends|Dononter sector/Legends]]
+- [[Elbaran sector - Legends|Elbaran sector/Legends]]
+- [[Graador sector - Legends|Graador sector/Legends]]
+- [[Halm sector - Legends|Halm sector/Legends]]
+- [[Iska sector - Legends|Iska sector/Legends]]
+- [[Jidlor Marches - Legends|Jidlor Marches/Legends]]
+- [[Marzoon sector - Legends|Marzoon sector/Legends]]
+- [[Masla sector - Legends|Masla sector/Legends]]
+- [[Narrant sector - Legends|Narrant sector/Legends]]
+- [[Oriolan sector - Legends|Oriolan sector/Legends]]
+- [[Outer Jalor sector - Legends|Outer Jalor sector/Legends]]
+- [[Semagi sector - Legends|Semagi sector/Legends]]
+- [[Tashtor sector - Legends|Tashtor sector/Legends]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Sektoren_des_Mittleren_Randes)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Sectores_del_Borde_Medio)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%A3%E1%83%90_%E1%83%A0%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [magyar](https://starwars.fandom.com/hu/wiki/Kateg%C3%B3ria:A_K%C3%B6z%C3%A9ps%C5%91_Perem_szektorai)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Setores_da_Orla_M%C3%A9dia)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Orta_Halka_sekt%C3%B6rleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (298)
+## Pages in this category (299)
 
 - [[Abaar sector]]
 - [[Abaar sector - Legends|Abaar sector/Legends]]
@@ -43,6 +79,7 @@ tags:
 - [[Bruanii sector - Legends|Bruanii sector/Legends]]
 - [[Bryx sector]]
 - [[Bryx sector - Legends|Bryx sector/Legends]]
+- [[Category - Subsectors of the Mid Rim|Category:Subsectors of the Mid Rim]]
 - [[Chaama sector]]
 - [[Chaama sector - Legends|Chaama sector/Legends]]
 - [[Chommell sector]]

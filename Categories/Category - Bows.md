@@ -1,17 +1,28 @@
 ---
 title: "Category:Bows"
+aliases:
+  - "Category:Bows"
+source: "https://starwars.fandom.com/wiki/Category:Bows"
+revision: 15629426
+archived: 2026-12-21
+categories:
+  - "[[Category - Personal weaponry]]"
+  - "[[Category - Projectile weaponry by type]]"
+  - "[[Category - Tensile weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Bows
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Yaylar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (30)
+## Pages in this category (32)
 
 - [[Bolt-thrower]]
+- [[Category - Bowcasters|Category:Bowcasters]]
+- [[Category - Nox's bows|Category:Nox's bows]]
 - [[Composite bow]]
 - [[Compound bow]]
 - [[Corellian compound bow]]

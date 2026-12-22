@@ -1,8 +1,8 @@
 ---
 title: "Barlidan"
 source: "https://starwars.fandom.com/wiki/Barlidan"
-revision: 15701792
-archived: 2026-12-02
+revision: 15891263
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Kubaz]]"
@@ -31,7 +31,7 @@ tags:
 
 **Barlidan** was a [[Color|gray]]-skinned [[Gender|male]] [[Kubaz]] who worked as a [[Ferryman|ferryman]] on the [[Water|ice]][^Mando1-1] [[Planet|planet]][^Databank-2] [[Pagodon]][^Mando1-1] in [[9 ABY]],[^Date-3] the [[Mandalorian]] [[Bounty hunter|bounty hunter]] [[Din Djarin]] approached the ferryman with a [[The Fledgling Mythrol|bounty]] he had captured in a nearby [[Boatman's Reach|cantina]], seeking [[Transport|transport]] to his [[ST-70 M-111 Razor Crest series|gunship]], the *[[Razor Crest]]*.[^Mando1-1]
 
-Barlidan summoned one of his newest [[Landspeeder|landspeeders]] by playing the [[Flute|flute]], but the Mandalorian rejected it as a [[R2-series astromech droid|droid]] [[Pilot|piloted]] it. After Djarin gave the ferryman extra [[Currency|payment]], Barlidan played the flute once more, summoning an older [[M-335|speeder]] driven by [[Pyan Bosen]], which the Mandalorian accepted. The Kubaz wore a pair of [[Goggles|goggles]], a brown and gray [[Jacket|jacket]] with a [[Hair|fur]]-lined hood, brown [[Clothing|pants]], red gloves, and black [[Boot|boots]].[^Mando1-1]
+Barlidan summoned one of his newest [[Landspeeder|landspeeders]] by playing the [[Flute|flute]], but the Mandalorian rejected it as a [[R2-series astromech droid|droid]] [[Pilot|piloted]] it. After Djarin gave the ferryman extra [[Currency|payment]], Barlidan played the flute once more, summoning an older [[M-335 landspeeder|speeder]] driven by [[Pyan Bosen]], which the Mandalorian accepted. The Kubaz wore a pair of [[Goggles|goggles]], a brown and gray [[Jacket|jacket]] with a [[Hair|fur]]-lined hood, brown [[Clothing|pants]], red gloves, and black [[Boot|boots]].[^Mando1-1]
 
 ## Behind the scenes
 
@@ -65,7 +65,7 @@ The Kubaz ferryman appeared in the [[Chapter 1 - The Mandalorian|first episode]]
 [^Databank-2]: [ravinak](https://www.starwars.com/databank/ravinak) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201028105154/https://www.starwars.com/databank/ravinak))
 [^Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 1 - The Mandalorian|Chapter 1: The Mandalorian]]" to [[9 ABY]].
 [^DTCI-4]: [The Mandalorian Media Kit](https://lumiere-a.akamaihd.net/v1/documents/the_mandalorian_project_one-sheet_10_ec1e005f.pdf) on [Disney Direct-to-Consumer & International](https://dtcimedia.disney.com) ([backup link](https://web.archive.org/web/20230315011507/https://lumiere-a.akamaihd.net/v1/documents/the_mandalorian_project_one-sheet_10_ec1e005f.pdf))
-[^Twitter-5]: [[Tom Spina]] ([@TomSpinaDesigns](https://twitter.com/TomSpinaDesigns)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/TomSpinaDesigns/status/1194971072703148032)): "Proud to see the mask we made for #TheMandalorian getting some love :)" (screenshot)
+[^Twitter-5]: [[Tom Spina]] ([@TomSpinaDesigns](https://twitter.com/TomSpinaDesigns)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/TomSpinaDesigns/status/1194971072703148032)): "Proud to see the mask we made for #TheMandalorian getting some love :)" ([backup link](https://web.archive.org/web/20191114134405/https://twitter.com/TomSpinaDesigns/status/1194971072703148032)) (screenshot)
 [^Art-6]: [[The Art of Star Wars - The Mandalorian (Season One)|*The Art of Star Wars: The Mandalorian* Season One]]
 
 In other languages

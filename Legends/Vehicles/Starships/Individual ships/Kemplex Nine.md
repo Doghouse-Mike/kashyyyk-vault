@@ -3,9 +3,10 @@ title: "Kemplex Nine"
 aliases:
   - "Kemplex 9"
   - "Kemplex IX"
+  - "Kemplex Station"
 source: "https://starwars.fandom.com/wiki/Kemplex_Nine"
-revision: 15802459
-archived: 2026-12-02
+revision: 15888427
+archived: 2026-12-21
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Legends articles]]"
@@ -42,7 +43,7 @@ tags:
 > | Sector | [[Auril sector - Legends\|Auril sector]][^EAOC-2] |
 > | System | [[Cron system]][^TSW2-1] |
 > | Grid square | R-6[^EAOC-2] |
-> | Orbit(s) | Unidentified dead moon[^THM-4] |
+> | Orbit(s) | [[Unidentified dead moon (Cron system)\|Unidentified dead moon]][^THM-4] |
 > | **Usage** | |
 > | Affiliation | [[Galactic Republic - Legends\|Galactic Republic]][^TSW2-1] |
 > | Destroyed | [[3996 BBY]][^TSW4-5] |
@@ -56,7 +57,9 @@ Later that year, Qel-Droma did decide to [[Battle of Kemplex Nine|attack]] Kempl
 ## Appearances
 
 - [[Tales of the Jedi – The Sith War 2|*Tales of the Jedi – The Sith War* 2]] (First mentioned)
+- [[Tales of the Jedi – The Sith War 3|*Tales of the Jedi – The Sith War* 3]] (Mentioned only)
 - [[Tales of the Jedi – The Sith War 4|*Tales of the Jedi – The Sith War* 4]] (First appearance)
+- [[Tales of the Jedi – The Sith War 5|*Tales of the Jedi – The Sith War* 5]] (Mentioned only; in the opening crawl)
 
 ### Non-canon appearances
 

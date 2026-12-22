@@ -1,8 +1,12 @@
 ---
 title: "Sheena Ringo"
+aliases:
+  - "Yumiko Shiina"
 source: "https://starwars.fandom.com/wiki/Sheena_Ringo"
-revision: 15882226
-archived: 2026-12-03
+revision: 15900340
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars - Visions production staff]]"
 kind: "People"
 tags:
   - fandom/starwars
@@ -25,7 +29,7 @@ tags:
 > ―Junichi Yamamoto, translated from Japanese
 >
 
-**Yumiko Shiina**, ([Japanese](https://en.wikipedia.org/wiki/Japanese_language): 椎名裕美子; born [[November 25]], [[1978]], in [Japan](https://en.wikipedia.org/wiki/Japan)) known by their stage name **Sheena Ringo**, (Japanese: 椎名林檎) is a [Japanese](https://en.wikipedia.org/wiki/Japanese_people) [singer-songwriter](https://en.wikipedia.org/wiki/Singer-songwriter) affiliated with Kronekodow. They debuted in [[1998]] with the single "[Kōfukuron](https://en.wikipedia.org/wiki/K%C5%8Dfukuron)." Sheena performed "Beyond Countless Worlds of Truth," the theme song for "[[The Bounty Hunters]]," a [[2025]] short film that is part of the [[Star Wars - Visions Volume 3|third volume]] of the *[[Star Wars - Visions|Star Wars: Visions]]* series.
+**Yumiko Shiina** ([Japanese](https://en.wikipedia.org/wiki/Japanese_language): 椎名裕美子; born [[November 25]], [[1978]], in [Japan](https://en.wikipedia.org/wiki/Japan)), known by their stage name **Sheena Ringo** (Japanese: 椎名林檎), is a [Japanese](https://en.wikipedia.org/wiki/Japanese_people) [singer-songwriter](https://en.wikipedia.org/wiki/Singer-songwriter) affiliated with Kronekodow. They debuted in [[1998]] with the single "[Kōfukuron](https://en.wikipedia.org/wiki/K%C5%8Dfukuron)." Sheena performed "Beyond Countless Worlds of Truth," the theme song for "[[The Bounty Hunters]]," a [[2025]] short film that is part of the [[Star Wars - Visions Volume 3|third volume]] of the *[[Star Wars - Visions|Star Wars: Visions]]* series.
 
 ## Biography
 
@@ -75,5 +79,8 @@ Yumiko Shiina ([Japanese](https://en.wikipedia.org/wiki/Japanese_language): 椎�
 - [Official website](https://www.kronekodow.com) ([backup link](https://web.archive.org/web/20250927033502/https://www.kronekodow.com))
 - 椎名林檎 ([@kronekodow.sheenaringo](https://www.facebook.com/kronekodow.sheenaringo)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([backup link](https://web.archive.org/web/20251115105559/https://www.facebook.com/kronekodow.sheenaringo))
 - SR猫柳本線　椎名林檎・東京事変オフィシャル ([@Nekoyanagi\_Line](https://twitter.com/Nekoyanagi_Line)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://megalodon.jp/2026-0923-2348-44/https://x.com:443/Nekoyanagi_Line))
-- [椎名林檎](https://www.youtube.com/@ringosheenaofficial) on [YouTube](https://www.youtube.com) ([backup link](https://web.archive.org/web/20250629194836/https://www.youtube.com/@ringosheenaofficial))
+- [椎名林檎](https://www.youtube.com/channel/UCRQX-dpFt_osBpH71ItuuvA) on [YouTube](https://www.youtube.com/) ([backup link](https://web.archive.org/web/20261117084408/https://www.youtube.com/channel/UCRQX-dpFt_osBpH71ItuuvA))
+- [‎Sheena Ringo](https://music.apple.com/us/artist/sheena-ringo/74576999) on [Apple](https://en.wikipedia.org/wiki/Apple_Inc.)'s [official website](https://www.apple.com/) ([backup link](https://web.archive.org/web/20261117023034/https://music.apple.com/us/artist/sheena-ringo/74576999))
+- [‎Sheena Ringo](https://open.spotify.com/intl-us/artist/2XjqKvB2Xz9IdyjWPIHaXi) on [Spotify](https://en.wikipedia.org/wiki/Spotify) ([backup link](https://megalodon.jp/2026-1204-1906-10/https://open.spotify.com:443/intl-us/artist/2XjqKvB2Xz9IdyjWPIHaXi))
 - [Ringo Sheena](https://en.wikipedia.org/wiki/Ringo_Sheena) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
+- [Sheena Ringo](https://www.imdb.com/name/nm13406566) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)

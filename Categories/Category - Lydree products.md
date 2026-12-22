@@ -1,11 +1,16 @@
 ---
 title: "Category:Lydree products"
+aliases:
+  - "Category:Lydree products"
+source: "https://starwars.fandom.com/wiki/Category:Lydree_products"
+revision: 14839210
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lydree products
+This category contains [[Lydree]] products.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

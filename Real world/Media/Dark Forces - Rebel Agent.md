@@ -6,8 +6,8 @@ aliases:
   - "Rebel Agent"
   - "Star Wars: Dark Forces: Rebel Agent"
 source: "https://starwars.fandom.com/wiki/Dark_Forces:_Rebel_Agent"
-revision: 15698038
-archived: 2026-12-02
+revision: 15890189
+archived: 2026-12-21
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Dark Forces novellas]]"
@@ -105,7 +105,7 @@ Organisms
 
 Droid models
 
-| - [[Agrirobot - Legends\|Agro droid]] - [[Cleaning droid - Legends\|Cleaning droid]] - [[Hazmat droid]] - [[Maintenance droid - Legends\|Maintenance droid]] - [[Medical droid - Legends\|Medical droid]] - [[Remote - Legends\|Remote]] - [[Probe droid - Legends\|Probe droid]] (Mentioned only) - Rescue droid - [[Spy droid - Legends\|Spy droid]] (head only)   - [[Espionage droid]] (head only)     - [[JMM assassin droid]] (head only) - [[Tracker droid]] - [[Battle droid - Legends\|War droid]] |
+| - [[Agrirobot - Legends\|Agro droid]] - [[Cleaning droid - Legends\|Cleaning droid]] - [[Hazmat droid]] - [[Maintenance droid - Legends\|Maintenance droid]] - [[Medical droid - Legends\|Medical droid]] - [[Remote - Legends\|Remote]] - [[Probe droid - Legends\|Probe droid]] (Mentioned only) - Rescue droid - [[Spy droid - Legends\|Spy droid]] (head only)   - [[Espionage droid - Legends\|Espionage droid]] (head only)     - [[JMM assassin droid]] (head only) - [[Tracker droid]] - [[Battle droid - Legends\|War droid]] |
 | --- |
 
 Events

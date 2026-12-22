@@ -1,15 +1,24 @@
 ---
 title: "Category:Ghtroc Industries products"
+aliases:
+  - "Category:Ghtroc Industries products"
+source: "https://starwars.fandom.com/wiki/Category:Ghtroc_Industries_products"
+revision: 11963947
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for products from [[Ghtroc Industries - Legends|Ghtroc Industries]].
 
-# Ghtroc Industries products
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie%3DRaumschiffe_von_Ghtroc_Industries)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (21)
+## Pages in this category (28)
 
 - [[440 freighter]]
 - [[580 freighter]]
@@ -21,6 +30,13 @@ tags:
 - [[Blood Freeze]]
 - [[Cargo Empress super freighter]]
 - [[Cargo Empress-class super freighter]]
+- [[Category - 440 freighters|Category:440 freighters]]
+- [[Category - 580 freighters|Category:580 freighters]]
+- [[Category - 630 freighters|Category:630 freighters]]
+- [[Category - 690 light freighters|Category:690 light freighters]]
+- [[Category - 720 light freighters|Category:720 light freighters]]
+- [[Category - Cargo Empress-class super freighters|Category:Cargo Empress-class super freighters]]
+- [[Category - Luxurious-class space yachts|Category:Luxurious-class space yachts]]
 - [[Corellian Thunder (freighter)]]
 - [[Deephopper]]
 - [[Doomsayer]]

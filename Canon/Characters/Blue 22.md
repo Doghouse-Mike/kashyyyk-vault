@@ -1,13 +1,14 @@
 ---
 title: "Blue 22"
 source: "https://starwars.fandom.com/wiki/Blue_22"
-revision: 15727291
-archived: 2026-12-02
+revision: 15900640
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone troopers]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
+  - "[[Category - Members of Spider's company]]"
 homeworld:
   - "[[Kamino]]"
 continuity: "Canon"

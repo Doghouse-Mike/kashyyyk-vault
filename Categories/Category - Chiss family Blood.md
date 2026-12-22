@@ -1,11 +1,17 @@
 ---
 title: "Category:Chiss family Blood"
+aliases:
+  - "Category:Chiss family Blood"
+source: "https://starwars.fandom.com/wiki/Category:Chiss_family_Blood"
+revision: 12512020
+archived: 2026-12-21
+categories:
+  - "[[Category - Chiss Ascendancy individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chiss family Blood
+Individuals known to have been [[Blood (rank)|Blood-ranked]] family members of the [[Chiss Ascendancy]]; the highest non-political rank within [[Chiss family|Chiss families]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -3,8 +3,8 @@ title: "Bedlam/Legends"
 aliases:
   - "Bedlam/Legends"
 source: "https://starwars.fandom.com/wiki/Bedlam/Legends"
-revision: 15795604
-archived: 2026-12-02
+revision: 15900023
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square O-7]]"
@@ -47,11 +47,7 @@ tags:
 
 **Bedlam** was a rocky [[Mid Rim - Legends|Mid Rim]] [[Planet - Legends|planet]] located near the [[Bedlam Pulsar - Legends|Bedlam Pulsar]]. The [[Bedlam Institution for the Criminally Demented]] was located on the planet. As of 67 BBY, its only direct transport connections were to [[Felucia]], [[Caluula system|Caluula]], and [[Abraxin]].[^Darth-P-3]
 
-The Force-sensitive Nautolan [[Naat Lare]] resided on Bedlam as a patient of the institution from approximately 62-67 BBY before escaping two months prior to [[Darth Plagueis - Legends|Darth Plagueis]] arriving to investigate him.[^Darth-P-3] During the [[Galactic Civil War - Legends|Galactic Civil War]], [[Leia Organa Solo - Legends|Leia Organa]] was forced to land on the planet while [[Mission to Bedlam|pursued]] by [[Galactic Empire - Legends|Imperial]] forces. While there, she and [[Three stormtroopers|three]] Imperial [[Stormtrooper - Legends|stormtroopers]] encountered the powerful beings known as the [[Bedlam Spirits]].[^TTS-2]
-
-## Behind the scenes
-
-Bedlam is English slang for an insane asylum, or wild chaotic behavior in general. It allegedly originates from a Cockney pronunciation of [Bethlem Royal Hospital](https://en.wikipedia.org/wiki/Bethlem_Royal_Hospital) in London.
+The Force-sensitive Nautolan [[Naat Lare]] resided on Bedlam as a patient of the institution from approximately 72-67 BBY before escaping two months prior to [[Darth Plagueis - Legends|Darth Plagueis]] arriving to investigate him.[^Darth-P-3] During the [[Galactic Civil War - Legends|Galactic Civil War]], [[Leia Organa Solo - Legends|Leia Organa]] was forced to land on the planet while [[Mission to Bedlam|pursued]] by [[Galactic Empire - Legends|Imperial]] forces. While there, she and [[Three stormtroopers|three]] Imperial [[Stormtrooper - Legends|stormtroopers]] encountered the powerful beings known as the [[Bedlam Spirits]].[^TTS-2]
 
 ## Appearances
 

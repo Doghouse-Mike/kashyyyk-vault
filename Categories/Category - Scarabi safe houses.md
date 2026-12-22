@@ -1,11 +1,16 @@
 ---
 title: "Category:Scarabi safe houses"
+aliases:
+  - "Category:Scarabi safe houses"
+source: "https://starwars.fandom.com/wiki/Category:Scarabi_safe_houses"
+revision: 13591005
+archived: 2026-12-22
+categories:
+  - "[[Category - Mercenary units]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Scarabi safe houses
+This category is for [[Scarabi]] safe houses.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Nova Strider"
 source: "https://starwars.fandom.com/wiki/Nova_Strider"
-revision: 15015592
-archived: 2026-12-02
+revision: 15888592
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Walkers]]"
@@ -34,7 +34,7 @@ tags:
 > | Role(s) | Ground assault walker[^SWTOR-1] |
 > | Affiliation | [[Galactic Republic - Legends\|Galactic Republic]][^SWTOR-1] |
 
-**Nova Strider** was the name of a [[Walker - Legends|walker]] manufactured by the [[Galactic Republic - Legends|Galactic Republic]]. In [[3630 BBY]] it was part of the forces brought by the Republic [[Supreme Commander (Republic)|Supreme Commander]] [[Jace Malcom]] to [[Iokath]].[^SWTOR-1]
+**Nova Strider** was the name of a [[Walker - Legends|walker]] manufactured by the [[Galactic Republic - Legends|Galactic Republic]]. In [[3630 BBY]] it was part of the forces brought by the Republic [[Supreme Commander (Galactic Republic)|Supreme Commander]] [[Jace Malcom]] to [[Iokath]].[^SWTOR-1]
 
 ## Behind the scenes
 

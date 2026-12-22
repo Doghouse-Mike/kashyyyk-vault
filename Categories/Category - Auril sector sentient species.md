@@ -1,11 +1,17 @@
 ---
 title: "Category:Auril sector sentient species"
+aliases:
+  - "Category:Auril sector sentient species"
+source: "https://starwars.fandom.com/wiki/Category:Auril_sector_sentient_species"
+revision: 14795238
+archived: 2026-12-21
+categories:
+  - "[[Category - Outer Rim Territories sentient species]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Auril sector sentient species
+This category is for [[Sentience|sentient]] [[Species|species]] originating in the [[Auril sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

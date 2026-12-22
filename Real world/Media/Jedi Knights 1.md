@@ -1,8 +1,8 @@
 ---
 title: "Jedi Knights 1"
 source: "https://starwars.fandom.com/wiki/Jedi_Knights_1"
-revision: 15810209
-archived: 2026-12-02
+revision: 15893248
+archived: 2026-12-21
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -207,7 +207,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[Helmet]]   - [[Mandalorian armor]] (Vision to Obi-Wan Kenobi)     - [[Boba Fett's armor\|Jango Fett's armor]] (Vision to Obi-Wan Kenobi)     - [[Macrobinocular viewplate]] (Vision to Obi-Wan Kenobi) - [[Binoculars]] - [[Blaster]]   - [[Blaster pistol]]   - [[Blaster rifle]] - [[Breath mask]] (Appears in hologram)   - [[Antiox breath mask]] (Appears in hologram) - [[S-thread transmitter beacon bracelet\|Cloaked binary beacon]] (Mentioned only) - [[Grenade]]   - [[Smoke grenade]]   - [[Thermal detonator (2)\|Thermal detonator]] - [[Hologram]] - [[Jetpack]] (Vision to Obi-Wan Kenobi)   - [[JT-12 jetpack]] (Vision to Obi-Wan Kenobi) - [[Lightsaber]]   - [[Aayla Secura's lightsaber]] (Cover only)   - [[Adi Gallia's second lightsaber]]   - [[Ahsoka Tano's lightsabers]] (Variant cover only)   - [[Depa Billaba's lightsaber]] (Cover only)   - [[Curved-hilt lightsaber]] (Vision to Obi-Wan Kenobi)     - [[Dooku's lightsaber]] (Vision to Obi-Wan Kenobi)   - [[Ki-Adi-Mundi's lightsaber]]   - [[Kit Fisto's lightsaber]] (Cover only)   - [[Luminara's lightsaber]] (Cover only)   - [[Mace Windu's lightsaber]]   - [[Obi-Wan Kenobi's first lightsaber]]   - [[Plo Koon's lightsaber]] (Cover only)   - [[Qui-Gon Jinn's lightsaber]]   - [[Shaak Ti's lightsaber]]   - [[Vetna Mooncrest's lightsaber]] (First appearance)   - [[Shoto lightsaber]]     - [[Yaddle's lightsaber]] (Cover only)     - [[Yoda's lightsaber]]   - [[Sith lightsaber]] (Vision to Obi-Wan Kenobi) - [[Melee weapon]]   - [[Staff]] (Vision to Obi-Wan Kenobi)   - [[Sword]] - [[Rangefinder]] (Vision to Obi-Wan Kenobi) - [[Repulsorlift]] - [[Transmitter]]   - Microdust transmitter (First appearance) |
+| - [[Armor]]   - [[Helmet]]   - [[Mandalorian armor]] (Vision to Obi-Wan Kenobi)     - [[Boba Fett's armor\|Jango Fett's armor]] (Vision to Obi-Wan Kenobi)     - [[Macrobinocular viewplate]] (Vision to Obi-Wan Kenobi) - [[Binoculars]] - [[Blaster]]   - [[Blaster pistol]]   - [[Blaster rifle]] - [[Breath mask]] (Appears in hologram)   - [[Antiox breath mask]] (Appears in hologram) - [[S-thread transmitter beacon bracelet\|Cloaked binary beacon]] (Mentioned only) - [[Grenade]]   - [[Smoke grenade]]   - [[Thermal detonator (2)\|Thermal detonator]] - [[Hologram]] - [[Jetpack]] (Vision to Obi-Wan Kenobi)   - [[JT-12 jetpack]] (Vision to Obi-Wan Kenobi) - [[Lightsaber]]   - [[Aayla Secura's lightsaber]] (Cover only)   - [[Adi Gallia's second lightsaber]]   - [[Ahsoka Tano's lightsabers]] (Variant cover only)   - [[Depa Billaba's lightsaber]] (Cover only)   - [[Curved-hilt lightsaber]] (Vision to Obi-Wan Kenobi)     - [[Dooku's lightsaber]] (Vision to Obi-Wan Kenobi)   - [[Ki-Adi-Mundi's lightsaber]]   - [[Kit Fisto's lightsaber]] (Cover only)   - [[Luminara's lightsaber]] (Cover only)   - [[Mace Windu's lightsaber]]   - [[Obi-Wan Kenobi's first lightsaber]]   - [[Plo Koon's lightsaber]] (Cover only)   - [[Qui-Gon Jinn's lightsaber]]   - [[Shaak Ti's lightsaber]]   - [[Vetna Mooncrest's lightsaber]] (First appearance)   - [[Shoto lightsaber]]     - [[Yaddle's lightsaber]] (Cover only)     - [[Yoda's lightsaber]]   - [[Sith lightsaber]] (Vision to Obi-Wan Kenobi) - [[Melee weapon]]   - [[Staff]] (Vision to Obi-Wan Kenobi)     - [[Atha Prime's staff]] (First appearance) (Vision to Obi-Wan Kenobi)   - [[Sword]] - [[Rangefinder]] (Vision to Obi-Wan Kenobi) - [[Repulsorlift]] - [[Transmitter]]   - Microdust transmitter (First appearance) |
 | --- |
 
 Miscellanea

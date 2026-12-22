@@ -4,8 +4,8 @@ aliases:
   - "Tales of the Jedi - The Sith War 5"
   - "Tales of the Jedi: The Sith War 5: Brother Against Brother"
 source: "https://starwars.fandom.com/wiki/Tales_of_the_Jedi_–_The_Sith_War_5"
-revision: 14806443
-archived: 2026-12-03
+revision: 15888720
+archived: 2026-12-21
 categories:
   - "[[Category - 1995 releases]]"
   - "[[Category - Legends media]]"
@@ -158,7 +158,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Death - Legends\|Death]] - [[Lightsaber combat - Legends\|Lightsaber combat]]   - [[Cho sun - Legends\|Cho sun]]   - [[Dun Möch - Legends\|Dun Möch]]   - [[Jar'Kai - Legends\|Jar'Kai]]   - [[Lightsaber duel - Legends\|Lightsaber duel]] - [[Qel-Droma robe]] (First appearance) - [[Planet - Legends\|Planet]] | - [[Sith talisman - Legends\|Sith amulet]] - [[Sith poison]] (Mentioned only) - [[Mark of Dark Lord of the Sith]] - [[Mark of Shadow Hand]] - [[Supernova - Legends\|Supernova]] - [[Tchuukthese]] - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Light side of the Force - Legends\|Light side of the Force]]   - [[Force power - Legends\|Force power]]     - [[Sever Force - Legends\|Sever Force]]     - [[Electric Judgment]] |
+| - [[Death - Legends\|Death]] - [[Lightsaber combat - Legends\|Lightsaber combat]]   - [[Cho sun - Legends\|Cho sun]]   - [[Dun Möch - Legends\|Dun Möch]]   - [[Jar'Kai - Legends\|Jar'Kai]]   - [[Lightsaber duel - Legends\|Lightsaber duel]] - [[Qel-Droma robe]] (First appearance) - [[Planet - Legends\|Planet]] | - [[Sith talisman - Legends\|Sith amulet]] - [[Sith poison]] (Mentioned only) - [[Mark of Dark Lord of the Sith]] - [[Mark of Shadow Hand]] - [[Supernova - Legends\|Supernova]] - [[Tchuukthese]] - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Light side of the Force - Legends\|Light side of the Force]]   - [[Force power - Legends\|Force power]]     - [[Sever Force - Legends\|Sever Force]] |
 | --- | --- |
 
 ## Notes and references

@@ -5,8 +5,8 @@ aliases:
   - "Darth plagueis"
   - "Plagueis"
 source: "https://starwars.fandom.com/wiki/Darth_Plagueis"
-revision: 15811502
-archived: 2026-12-02
+revision: 15896383
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dark Lords of the Sith]]"
@@ -27,7 +27,7 @@ tags:
 **Other version:** [[Darth Plagueis - Legends|Legends]]
 
 > [!infobox|character] Darth Plagueis
-> ![Plagueis-TheAcolyte|250](https://static.wikia.nocookie.net/starwars/images/6/6c/Plagueis-TheAcolyte.png/revision/latest/scale-to-width-down/800)
+> ![DarthPlagueis-LoS|250](https://static.wikia.nocookie.net/starwars/images/d/d8/DarthPlagueis-LoS.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -48,7 +48,7 @@ tags:
 > ―Sheev Palpatine to Anakin Skywalker
 >
 
-**Darth Plagueis** (pronounced /['pleɪɡ.əs](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [[Muun]] [[Dark Lord of the Sith]] who secretly trained "[[The Stranger|the Stranger]]" and [[Darth Sidious]] in the ways of the [[Sith]] as his [[Sith apprentice|apprentices]]. Plagueis lusted for [[Immortality|immortality]], believing the secret lay in [[Science|science]]. To that end, he researched [[Bioengineering|bioengineering]] with Sidious, who possessed a strong connection to [[The Force|the Force]], and experimented with his ability to influence the [[Midi-chlorian|midi-chlorians]] to create life. In doing so, Plagueis acquired considerable knowledge of the Force, but was ultimately betrayed and [[Death|murdered]] by his own apprentice in accordance with the [[Rule of Two]], which limited the [[Sith Lord|Sith Lords]]' ranks to one [[Sith Master|master]] and one apprentice. Sidious later recounted the "[[Tragedy of Darth Plagueis the Wise|legend]]" of his master's demise to lure the [[Jedi Knight]] [[Anakin Skywalker]] to the [[Dark side of the Force|dark side of the Force]], calling the fallen Sith Lord **Darth Plagueis the Wise**. After his own [[Battle of Endor|demise]], Sidious used his master's teachings to [[Transference|cheat death]], but he was [[Battle of Exegol|permanently destroyed]] by his granddaughter, [[Rey Skywalker|Rey]].
+**Darth Plagueis** was a [[Muun]] [[Dark Lord of the Sith]] who secretly trained "[[The Stranger|the Stranger]]" and [[Darth Sidious]] in the ways of the [[Sith]] as his [[Sith apprentice|apprentices]]. Plagueis lusted for [[Immortality|immortality]], believing the secret lay in [[Science|science]]. To that end, he researched [[Bioengineering|bioengineering]] with Sidious, who possessed a strong connection to [[The Force|the Force]], and experimented with his ability to influence the [[Midi-chlorian|midi-chlorians]] to create life. In doing so, Plagueis acquired considerable knowledge of the Force, but was ultimately betrayed and [[Death|murdered]] by his own apprentice in accordance with the [[Rule of Two]], which limited the [[Sith Lord|Sith Lords]]' ranks to one [[Sith Master|master]] and one apprentice. Sidious later recounted the "[[Tragedy of Darth Plagueis the Wise|legend]]" of his master's demise to lure the [[Jedi Knight]] [[Anakin Skywalker]] to the [[Dark side of the Force|dark side of the Force]], calling the fallen Sith Lord **Darth Plagueis the Wise**. After his own [[Battle of Endor|demise]], Sidious used his master's teachings to [[Transference|cheat death]], but he was [[Battle of Exegol|permanently destroyed]] by his granddaughter, [[Rey Skywalker|Rey]].
 
 ## Biography
 
@@ -312,7 +312,7 @@ In the [[2025]] limited [[Disney+]] series *[[LEGO Star Wars - Rebuild the Galax
 [^Fry-15]: Email from [[Jason Fry]] on [[October 24]], [[2025]] — Used with permission
 [^229POV-16]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 229|*Star Wars Insider* 229]]
 [^Star-Wars-Book-17]: *[[The Star Wars Book]]*
-[^SWEsid-18]:  [Darth Sidious](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darthsidious) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthsidious) is defunct)
+[^SWEsid-18]: [Darth Sidious](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darthsidious) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthsidious) is defunct)
 [^USW-19]: *[[Ultimate Star Wars]]*
 [^Secrets-of-the-Sith-20]: *[[Star Wars - The Secrets of the Sith|Star Wars: The Secrets of the Sith]]*
 [^Palpatine-21]: "[[Emperor Palpatine (reference book)|Emperor Palpatine]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*

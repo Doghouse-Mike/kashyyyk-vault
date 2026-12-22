@@ -3,8 +3,8 @@ title: "Sith trooper armor/Legends"
 aliases:
   - "Sith trooper armor/Legends"
 source: "https://starwars.fandom.com/wiki/Sith_trooper_armor/Legends"
-revision: 15786837
-archived: 2026-12-03
+revision: 15894080
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Light armor]]"
@@ -86,6 +86,7 @@ The suit of Sith armor acquired by the player in the Taris segment of the story 
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*
 - *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
 

@@ -1,11 +1,23 @@
 ---
 title: "Category:Desevro locations"
+aliases:
+  - "Category:Desevro locations"
+source: "https://starwars.fandom.com/wiki/Category:Desevro_locations"
+revision: 15135910
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Tion Cluster locations]]"
+  - "[[Category - Tion Hegemony locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the [[Planet - Legends|planet]] [[Desevro - Legends|Desevro]].
 
-# Desevro locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Desevro)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

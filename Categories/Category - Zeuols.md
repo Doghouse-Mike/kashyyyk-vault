@@ -1,11 +1,17 @@
 ---
 title: "Category:Zeuols"
+aliases:
+  - "Category:Zeuols"
+source: "https://starwars.fandom.com/wiki/Category:Zeuols"
+revision: 12005600
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Zeuols
+This category is for [[Zeuol]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

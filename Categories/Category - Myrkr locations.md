@@ -1,11 +1,18 @@
 ---
 title: "Category:Myrkr locations"
+aliases:
+  - "Category:Myrkr locations"
+source: "https://starwars.fandom.com/wiki/Category:Myrkr_locations"
+revision: 15148771
+archived: 2026-12-22
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Myrkr locations
+This category is for locations on [[Myrkr]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

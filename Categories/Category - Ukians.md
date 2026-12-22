@@ -1,11 +1,21 @@
 ---
 title: "Category:Ukians"
+aliases:
+  - "Category:Ukians"
+source: "https://starwars.fandom.com/wiki/Category:Ukians"
+revision: 11969028
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+\
 
-# Ukians
+In other languages
+
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Categorie:Ukians)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

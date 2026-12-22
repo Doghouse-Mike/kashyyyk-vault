@@ -1,18 +1,26 @@
 ---
 title: "Category:Inner Rim structures"
+aliases:
+  - "Category:Inner Rim structures"
+source: "https://starwars.fandom.com/wiki/Category:Inner_Rim_structures"
+revision: 14924870
+archived: 2026-12-22
+categories:
+  - "[[Category - Inner Rim locations]]"
+  - "[[Category - Structures by region]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Inner Rim structures
+This category is for structures located in the [[Inner Rim Territories|Inner Rim]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (45)
 
 - [[Ambria Sith obelisk]]
 - [[Baklek Base]]
+- [[Category - Space stations in the Inner Rim|Category:Space stations in the Inner Rim]]
 - [[Celestial Chalice]]
 - [[Clowse Glowstack]]
 - [[Crispus Commons]]

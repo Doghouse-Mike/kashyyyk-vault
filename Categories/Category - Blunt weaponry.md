@@ -1,19 +1,33 @@
 ---
 title: "Category:Blunt weaponry"
+aliases:
+  - "Category:Blunt weaponry"
+source: "https://starwars.fandom.com/wiki/Category:Blunt_weaponry"
+revision: 11977443
+archived: 2026-12-21
+categories:
+  - "[[Category - Melee weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for any melee weapon that utilizes bludgeoning.
 
-# Blunt weaponry
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%91%E1%83%9A%E1%83%90%E1%83%92%E1%83%95%E1%83%98_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (38)
 
 - [[Baton]]
 - [[Baton - Legends|Baton/Legends]]
 - [[Blackjack]]
+- [[Category - Batons and clubs|Category:Batons and clubs]]
+- [[Category - Gaderffii|Category:Gaderffii]]
+- [[Category - Glove and knuckle weaponry|Category:Glove and knuckle weaponry]]
+- [[Category - Maces|Category:Maces]]
+- [[Category - Staffs|Category:Staffs]]
 - [[Club]]
 - [[Club - Legends|Club/Legends]]
 - [[Combat stick]]

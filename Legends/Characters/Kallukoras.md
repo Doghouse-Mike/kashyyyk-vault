@@ -1,8 +1,8 @@
 ---
 title: "Kallukoras"
 source: "https://starwars.fandom.com/wiki/Kallukoras"
-revision: 15003076
-archived: 2026-12-02
+revision: 15901325
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
@@ -27,7 +27,6 @@ Translated into [[Galactic Basic Standard - Legends|Basic]], the name "Kallukora
 
 ## Appearances
 
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Race for the Tessent]]" — [[Star Wars Gamer 9|*Star Wars Gamer* 9]] (First mentioned)

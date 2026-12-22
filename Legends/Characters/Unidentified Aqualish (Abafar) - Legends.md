@@ -3,8 +3,8 @@ title: "Unidentified Aqualish (Abafar)/Legends"
 aliases:
   - "Unidentified Aqualish (Abafar)/Legends"
 source: "https://starwars.fandom.com/wiki/Unidentified_Aqualish_(Abafar)/Legends"
-revision: 15807809
-archived: 2026-12-03
+revision: 15906468
+archived: 2026-12-21
 categories:
   - "[[Category - Aqualish]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -29,7 +29,7 @@ tags:
 > | Eye color | [[Color - Legends\|Light green]][^MIA-1] |
 > | Skin color | Green[^MIA-1] |
 
-This **[[Aqualish - Legends|Aqualish]]** lived on the remote [[Planet - Legends|planet]] of [[Abafar - Legends|Abafar]] around [[20 BBY - Legends|20 BBY]], in the city of [[Pons Ora - Legends|Pons Ora]]. As the [[D-Squad - Legends|D-Squad]] was strolling around in the city, this Aqualish was seen spitting into a bucket.[^MIA-1]
+This **Aqualish** lived on the remote [[Planet - Legends|planet]] of [[Abafar - Legends|Abafar]] around [[20 BBY - Legends|20 BBY]], in the [[City - Legends|city]] of [[Pons Ora - Legends|Pons Ora]]. As the [[D-Squad - Legends|D-Squad]] was strolling around in the city, this [[Aqualish - Legends|Aqualish]] was seen spitting into a bucket.[^MIA-1]
 
 ## Behind the scenes
 

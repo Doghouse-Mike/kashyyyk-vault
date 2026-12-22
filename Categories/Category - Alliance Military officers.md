@@ -1,15 +1,28 @@
 ---
 title: "Category:Alliance Military officers"
+aliases:
+  - "Category:Alliance Military officers"
+source: "https://starwars.fandom.com/wiki/Category:Alliance_Military_officers"
+revision: 15304930
+archived: 2026-12-21
+categories:
+  - "[[Category - Alliance Military members]]"
+  - "[[Category - Military officers by affiliation]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who held commissions as **[[Officer|officers]]** in the [[Alliance Military]].
 
-# Alliance Military officers
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Officiers_de_l%27Alliance_Rebelle)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%98%E1%83%90%E1%83%A0%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%AB%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A4%E1%83%98%E1%83%AA%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Birlik_Askeriyesi_subaylar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (252)
+## Pages in this category (256)
 
 - [[Adar Tallon]]
 - [[Adromie]]
@@ -50,6 +63,11 @@ tags:
 - [[Caleb Hctaqsas]]
 - [[Caleb Shoma]]
 - [[Capin Harinar]]
+- [[Category - Alliance admirals and generals|Category:Alliance admirals and generals]]
+- [[Category - Alliance Army officers|Category:Alliance Army officers]]
+- [[Category - Alliance Fleet officers|Category:Alliance Fleet officers]]
+- [[Category - Alliance sector commanders|Category:Alliance sector commanders]]
+- [[Category - Alliance Starfighter Corps officers|Category:Alliance Starfighter Corps officers]]
 - [[Chouch]]
 - [[Crimmins]]
 - [[Crowley (Twi'lek)]]
@@ -130,7 +148,6 @@ tags:
 - [[Kent Stars]]
 - [[Kerrithrarr - Legends|Kerrithrarr/Legends]]
 - [[Kip Famas]]
-- [[Kira Lar]]
 - [[Ko-Tun Feralo]]
 - [[Kondra]]
 - [[Kray'geen T'ihar]]

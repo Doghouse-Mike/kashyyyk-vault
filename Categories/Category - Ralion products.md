@@ -1,11 +1,16 @@
 ---
 title: "Category:Ralion products"
+aliases:
+  - "Category:Ralion products"
+source: "https://starwars.fandom.com/wiki/Category:Ralion_products"
+revision: 10237015
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ralion products
+This category is for products from [[Ralion]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

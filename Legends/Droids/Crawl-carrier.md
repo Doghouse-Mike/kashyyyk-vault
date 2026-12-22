@@ -1,8 +1,8 @@
 ---
 title: "Crawl-carrier"
 source: "https://starwars.fandom.com/wiki/Crawl-carrier"
-revision: 15637155
-archived: 2026-12-02
+revision: 15890205
+archived: 2026-12-21
 categories:
   - "[[Category - Droid models of the Confederacy of Independent Systems]]"
   - "[[Category - Legends articles]]"
@@ -26,7 +26,7 @@ tags:
 > | **Production information** | |
 > | Homeworld | [[Dagro]] |
 > | Manufacturer | [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] |
-> | Class | [[Espionage droid]] |
+> | Class | [[Espionage droid - Legends\|Espionage droid]] |
 
 The **crawl-carrier** was an espionage and infiltration [[Droid - Legends|droid]] that was used during the [[Clone Wars - Legends|Clone Wars]] and developed by the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]. They were squat and rectangular in shape, with eight legs. They could be fitted with a variety of equipment, including acid, personal explosives, electrical disruptors and even smaller droids. Their small size allowed them to access locations that organic beings and larger droids could not reach. Upon locating a targeted enemy position, they would use their weapons to cause havoc.
 

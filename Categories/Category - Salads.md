@@ -1,11 +1,21 @@
 ---
 title: "Category:Salads"
+aliases:
+  - "Category:Salads"
+source: "https://starwars.fandom.com/wiki/Category:Salads"
+revision: 12507928
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by type]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Salad|Salads]].
 
-# Salads
+In other languages
+
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A1%D0%B0%D0%BB%D0%B0%D1%82%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

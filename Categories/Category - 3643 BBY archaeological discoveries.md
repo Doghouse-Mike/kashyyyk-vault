@@ -1,11 +1,16 @@
 ---
 title: "Category:3643 BBY archaeological discoveries"
+aliases:
+  - "Category:3643 BBY archaeological discoveries"
+source: "https://starwars.fandom.com/wiki/Category:3643_BBY_archaeological_discoveries"
+revision: 13606004
+archived: 2026-12-21
+categories:
+  - "[[Category - 3640s BBY archaeological discoveries]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# 3643 BBY archaeological discoveries
+This category is for **[[Archaeology - Legends|archaeological]] discoveries** in the [[Standard year - Legends|year]] [[3643 BBY|3643]] [[Galactic Standard Calendar|BBY]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Rakatan writing system"
 source: "https://starwars.fandom.com/wiki/Rakatan_writing_system"
-revision: 15789182
-archived: 2026-12-02
+revision: 15893060
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Logographic scripts]]"
@@ -44,6 +44,7 @@ The Rakatan writing system, then unnamed, first appeared in the [[2003]] [[Star 
 ## Appearances
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+- *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]* (and [[Darth Bane - Path of Destruction (audiobook)|audiobook]]) (Possible appearance)
 
 ## Sources
 

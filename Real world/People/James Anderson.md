@@ -3,11 +3,10 @@ title: "James Anderson"
 aliases:
   - "Jim Anderson"
 source: "https://starwars.fandom.com/wiki/James_Anderson"
-revision: 15832832
-archived: 2026-12-02
+revision: 15903809
+archived: 2026-12-21
 categories:
   - "[[Category - Comic authors]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
 kind: "People"
 tags:
   - fandom/starwars

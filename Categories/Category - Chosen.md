@@ -1,11 +1,16 @@
 ---
 title: "Category:Chosen"
+aliases:
+  - "Category:Chosen"
+source: "https://starwars.fandom.com/wiki/Category:Chosen"
+revision: 11823211
+archived: 2026-12-21
+categories:
+  - "[[Category - Personnel of Nuso Esva's realm]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chosen
+This category is for [[Chosen (Nuso Esva)|Chosen]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

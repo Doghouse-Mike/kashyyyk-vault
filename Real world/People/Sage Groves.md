@@ -1,8 +1,8 @@
 ---
 title: "Sage Groves"
 source: "https://starwars.fandom.com/wiki/Sage_Groves"
-revision: 15865087
-archived: 2026-12-03
+revision: 15895150
+archived: 2026-12-21
 categories:
   - "[[Category - Editors]]"
 kind: "People"

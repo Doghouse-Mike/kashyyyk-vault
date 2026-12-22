@@ -1,11 +1,17 @@
 ---
 title: "Category:Cybloc system locations"
+aliases:
+  - "Category:Cybloc system locations"
+source: "https://starwars.fandom.com/wiki/Category:Cybloc_system_locations"
+revision: 15119496
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Meridian sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Cybloc system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

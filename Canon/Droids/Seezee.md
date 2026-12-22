@@ -1,8 +1,8 @@
 ---
 title: "Seezee"
 source: "https://starwars.fandom.com/wiki/Seezee"
-revision: 15190743
-archived: 2026-12-03
+revision: 15888390
+archived: 2026-12-21
 categories:
   - "[[Category - CZ-series secretary droids]]"
   - "[[Category - Canon articles]]"
@@ -22,7 +22,7 @@ tags:
 > | **Production information** | |
 > | Class | [[CZ-series secretary - business communications droid\|CZ-series secretary/business communications droid]][^FACPOV-1] |
 > | **Chronological and political information** | |
-> | Affiliation | • [[Alliance to Restore the Republic]][^FACPOV-1] |
+> | Affiliation | [[Alliance to Restore the Republic]][^FACPOV-1] |
 
 **Seezee** was a [[CZ-series secretary - business communications droid|CZ-series secretary/business communications droid]] and the secretary droid of chronical [[Dora Mar]] in [[4 ABY]].[^FACPOV-1]
 

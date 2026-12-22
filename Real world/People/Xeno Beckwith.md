@@ -1,8 +1,8 @@
 ---
 title: "Xeno Beckwith"
 source: "https://starwars.fandom.com/wiki/Xeno_Beckwith"
-revision: 15835918
-archived: 2026-12-03
+revision: 15898724
+archived: 2026-12-21
 categories:
   - "[[Category - Roleplaying game artists]]"
 kind: "People"
@@ -28,3 +28,7 @@ tags:
 ## Sources
 
 - *[[Heir to the Empire Sourcebook]]*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Xeno_Beckwith)

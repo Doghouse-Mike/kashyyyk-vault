@@ -1,15 +1,23 @@
 ---
 title: "Category:LEGO content"
+aliases:
+  - "Category:LEGO content"
+source: "https://starwars.fandom.com/wiki/Category:LEGO_content"
+revision: 15555981
+archived: 2026-12-22
+categories:
+  - "[[Category - Non-canon articles]]"
+continuity: "Non-canon"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# LEGO content
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:LEGO-%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%A1%E1%83%90%E1%83%9A%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,003)
+## Pages in this category (1,020)
 
 - [['Chip' Magnet|"Chip" Magnet]]
 - [[10 Ways the Corruption Will RUIN Your Life!]]
@@ -22,6 +30,7 @@ tags:
 - [[3V-NT]]
 - [[764]]
 - [[765]]
+- [[84-F5]]
 - [[8R-UH]]
 - [[A 'Jar Jar' of Drinks|A "Jar Jar" of Drinks]]
 - [[Abrion system]]
@@ -78,6 +87,7 @@ tags:
 - [[Barluu flower]]
 - [[Barton Tep]]
 - [[Battery Recharger]]
+- [[Battle Droid Skimmer]]
 - [[Battle of Nal Kapok - LEGO|Battle of Nal Kapok/LEGO]]
 - [[Battle of Ord Tellarom]]
 - [[Battle on Mohan]]
@@ -93,11 +103,13 @@ tags:
 - [[Bedlann]]
 - [[Bedo (Imperial captain)]]
 - [[Beebleberry ice cream]]
+- [[Best Employee of the Month in History]]
 - [[Bibble UP]]
 - [[Biff Hics]]
 - [[Bike horn]]
 - [[Billow]]
 - [[Binks-Brand]]
+- [[Bird droid (2)|Bird droid]]
 - [[Bitz bug]]
 - [[Biz]]
 - [[BL-OX - LEGO|BL-OX/LEGO]]
@@ -108,6 +120,7 @@ tags:
 - [[BNZ-83]]
 - [[Bob (Jedi) - Legends|Bob (Jedi)/Legends]]
 - [[Boba Feta Cheese]]
+- [[Boba Fett's Podracer]]
 - [[Bobarian Afol]]
 - [[Bobarian Afol's lightsaber]]
 - [[Bog slug]]
@@ -148,6 +161,8 @@ tags:
 - [[Carnivorous plant (Felucia)]]
 - [[Carnivorous plant (Twon Ketee)]]
 - [[Castaways (The Island)]]
+- [[Category - Articles with - LEGO|Category:Articles with /LEGO]]
+- [[Category - LEGO set content|Category:LEGO set content]]
 - [[Cayco]]
 - [[CC-1137]]
 - [[CC-1139]]
@@ -159,6 +174,7 @@ tags:
 - [[Chopper's virus]]
 - [[Clan Colbra]]
 - [[Clan Colbra's Hideout]]
+- [[Clash on Coruscant - LEGO|Clash on Coruscant/LEGO]]
 - [[Class Master]]
 - [[Clawdite royal family]]
 - [[Clone Army Manual]]
@@ -254,6 +270,7 @@ tags:
 - [[Emperor Palpatine Museum]]
 - [[Empire Today]]
 - [[Empire's annual costume ball]]
+- [[Employee of the Month]]
 - [[Endangered Ewok]]
 - [[Energetic Ewok]]
 - [[Energetic GNK]]
@@ -274,6 +291,7 @@ tags:
 - [[Fae Doktut]]
 - [[Fatfish]]
 - [[Faul Odantil]]
+- [[Fennom]]
 - [[Fil (2720)]]
 - [[Firecracker curry]]
 - [[First Order Family Fun Day]]
@@ -390,6 +408,7 @@ tags:
 - [[Hyerang]]
 - [[Hyper (clone trooper)]]
 - [[Hysan]]
+- [[IG-88's Podracer]]
 - [[Ignacio Wortan]]
 - [[Im Ny]]
 - [[Immich]]
@@ -448,6 +467,7 @@ tags:
 - [[Kethmandi Prison]]
 - [[Kevin (cactus)]]
 - [[Key]]
+- [[Khro Bassic]]
 - [[Kiddi]]
 - [[Kijimi Crooks]]
 - [[Kind of a Brownish-Purple Leader]]
@@ -455,6 +475,9 @@ tags:
 - [[Kiq Zu]]
 - [[Kirpaul Ventoro]]
 - [[Kivo Doktut]]
+- [[Klose Dall]]
+- [[Klose Dall's arena]]
+- [[Klose Dall's lightsaber]]
 - [[Knights of Gonk]]
 - [[Kordi Freemaker - LEGO|Kordi Freemaker/LEGO]]
 - [[Kordoku]]
@@ -472,6 +495,7 @@ tags:
 - [[Lanur Jad]]
 - [[Laurasta Vertoa]]
 - [[Lax Torios]]
+- [[Leary (rebel captain)]]
 - [[Legend of the Sith Witch]]
 - [[LEGO City]]
 - [[LEGO Maniac]]
@@ -733,7 +757,6 @@ tags:
 - [[Sith Witch of Mustafar]]
 - [[Sithmas Battle]]
 - [[Skarce]]
-- [[Skirmish on Coruscant (Kyber Saber)]]
 - [[Skirmish on Kashyyyk (Freemakers)]]
 - [[Skirmish on Kashyyyk (Kyber Saber)]]
 - [[Skirmish on Shantipole]]
@@ -940,7 +963,9 @@ tags:
 - [[Vaash Ti]]
 - [[Vakharon]]
 - [[Vargo (captain)]]
+- [[Varin]]
 - [[Varond Jelik]]
+- [[Vawa]]
 - [[Veers' Imperial remnant]]
 - [[Vehicle HoloSimulator]]
 - [[Vektol]]
@@ -994,22 +1019,5 @@ tags:
 - [[Yaun]]
 - [[Yeppau]]
 - [[Yesi Scala]]
-- [[Yeti]]
-- [[Ymojin]]
-- [[Yoda and the BoogieWookiees]]
-- [[Yoda Soda]]
-- [[Yoda Yogurt]]
-- [[Yoda's Guide to the Galaxy]]
-- [[Yoda's top 10 Force powers (number 5 will shock you)]]
-- [[Yoshido]]
-- [[Zander Freemaker]]
-- [[Zar (planet)]]
-- [[Zarra Fingau]]
-- [[Zillo Beast Zappers]]
-- [[Zin Evalon]]
-- [[Ziso Barl]]
-- [[Ziso's Race Shack]]
-- [[Zodac]]
-- [[Zoh - LEGO|Zoh/LEGO]]
 
-*…and 3 more — see this note's backlinks.*
+*…and 20 more — see this note's backlinks.*

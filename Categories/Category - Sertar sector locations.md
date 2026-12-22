@@ -1,15 +1,26 @@
 ---
 title: "Category:Sertar sector locations"
+aliases:
+  - "Category:Sertar sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Sertar_sector_locations"
+revision: 15087586
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations in the [[Sertar sector]].
 
-# Sertar sector locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%94%E1%83%A0%E1%83%A2%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (62)
+## Pages in this category (70)
 
 - [[Arorua]]
 - [[Arorua system]]
@@ -19,6 +30,14 @@ tags:
 - [[Brachi]]
 - [[Brachi system]]
 - [[Brachi system - Legends|Brachi system/Legends]]
+- [[Category - Elom locations|Category:Elom locations]]
+- [[Category - Florrum locations|Category:Florrum locations]]
+- [[Category - Mahrusha sector locations|Category:Mahrusha sector locations]]
+- [[Category - Qalydon locations|Category:Qalydon locations]]
+- [[Category - Sondarr locations|Category:Sondarr locations]]
+- [[Category - Syngia system locations|Category:Syngia system locations]]
+- [[Category - Uziel system locations|Category:Uziel system locations]]
+- [[Category - Vanqor locations|Category:Vanqor locations]]
 - [[Curreck]]
 - [[Curreck system]]
 - [[Curreck system - Legends|Curreck system/Legends]]

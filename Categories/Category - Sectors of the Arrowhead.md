@@ -1,11 +1,18 @@
 ---
 title: "Category:Sectors of the Arrowhead"
+aliases:
+  - "Category:Sectors of the Arrowhead"
+source: "https://starwars.fandom.com/wiki/Category:Sectors_of_the_Arrowhead"
+revision: 14930215
+archived: 2026-12-22
+categories:
+  - "[[Category - Arrowhead locations]]"
+  - "[[Category - Sectors of the Slice]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sectors of the Arrowhead
+This category is for [[Sector|sectors]] located in the [[Arrowhead Region]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

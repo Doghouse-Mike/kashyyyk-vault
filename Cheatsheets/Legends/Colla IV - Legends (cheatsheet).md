@@ -49,7 +49,7 @@ tags:
 
 > [!note] World
 > **Terrain:** Tropics  
-> **Fauna:** [[Hueche - Legends]], [[Pisto]], [[Toothspike raptor - Legends]]  
+> **Fauna:** [[Hueche - Legends]], [[Pisto - Legends]], [[Toothspike raptor - Legends]]  
 
 > [!info] People & power
 > **Population:** 100 million to 500 million (c. 25 ABY)  

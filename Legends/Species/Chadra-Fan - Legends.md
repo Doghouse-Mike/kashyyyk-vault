@@ -6,8 +6,8 @@ aliases:
   - "Chadra-fan"
   - "Chandra-Fan"
 source: "https://starwars.fandom.com/wiki/Chadra-Fan/Legends"
-revision: 15796966
-archived: 2026-12-02
+revision: 15894395
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Outer Rim Territories sentient species]]"
@@ -50,7 +50,7 @@ tags:
 > ―Anonymous Chadra-Fan engineer
 >
 
-**Chadra-Fan** (pronounced /[Chăd'-rä-Făn](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) were short, [[Rodent - Legends|rodent]]-like [[Humanoid - Legends|humanoids]], usually no more than one [[Meter - Legends|meter]] tall, with [[Bat - Legends|bat]]-like faces. They hailed from the [[Water - Legends|watery]] [[Planet - Legends|planet]] [[Chad - Legends|Chad]].
+**Chadra-Fan** were short, [[Rodent - Legends|rodent]]-like [[Humanoid - Legends|humanoids]], usually no more than one [[Meter - Legends|meter]] tall, with [[Bat - Legends|bat]]-like faces. They hailed from the [[Water - Legends|watery]] [[Planet - Legends|planet]] [[Chad - Legends|Chad]].
 
 ## Biology and appearance
 
@@ -148,4 +148,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Chadra-Fan)
 
 - Related categories:
-- Chadra-Fan
+- [[Category - Chadra-Fan|Chadra-Fan]]

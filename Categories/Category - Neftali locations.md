@@ -1,11 +1,18 @@
 ---
 title: "Category:Neftali locations"
+aliases:
+  - "Category:Neftali locations"
+source: "https://starwars.fandom.com/wiki/Category:Neftali_locations"
+revision: 15116590
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Socorro system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Neftali locations
+Locations on the planet [[Neftali - Legends|Neftali]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

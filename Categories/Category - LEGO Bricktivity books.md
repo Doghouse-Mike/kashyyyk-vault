@@ -1,11 +1,21 @@
 ---
 title: "Category:LEGO Bricktivity books"
+aliases:
+  - "Category:LEGO Bricktivity books"
+source: "https://starwars.fandom.com/wiki/Category:LEGO_Bricktivity_books"
+revision: 15417050
+archived: 2026-12-22
+categories:
+  - "[[Category - LEGO activity books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+"Bricktivity" books - LEGO activity books with minifigures; early books did not necessarily have the label
 
-# LEGO Bricktivity books
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:LEGO_Bricktivity-%E1%83%A1_%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

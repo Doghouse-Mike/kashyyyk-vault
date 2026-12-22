@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of the Batonn insurgency"
+aliases:
+  - "Category:Battles of the Batonn insurgency"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_Batonn_insurgency"
+revision: 15514868
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of Batonn]]"
+  - "[[Category - Battles of the Batonn sector insurgency]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the Batonn insurgency
+This category is for battles of the [[Batonn insurgency]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

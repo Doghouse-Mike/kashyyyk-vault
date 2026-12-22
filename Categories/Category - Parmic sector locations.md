@@ -1,11 +1,18 @@
 ---
 title: "Category:Parmic sector locations"
+aliases:
+  - "Category:Parmic sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Parmic_sector_locations"
+revision: 15144041
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Parmic sector locations
+Locations in the [[Parmic sector - Legends|Parmic sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

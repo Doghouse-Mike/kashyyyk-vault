@@ -1,11 +1,18 @@
 ---
 title: "Category:Vesla system locations"
+aliases:
+  - "Category:Vesla system locations"
+source: "https://starwars.fandom.com/wiki/Category:Vesla_system_locations"
+revision: 15023867
+archived: 2026-12-22
+categories:
+  - "[[Category - Corosi sector locations]]"
+  - "[[Category - Locations by star system]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Vesla system locations
+This category is for locations in the [[Vesla system - Legends|Vesla system]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

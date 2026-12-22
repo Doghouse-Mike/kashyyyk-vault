@@ -1,8 +1,8 @@
 ---
 title: "Ztenortha pilgrim"
 source: "https://starwars.fandom.com/wiki/Ztenortha_pilgrim"
-revision: 14737333
-archived: 2026-12-03
+revision: 15887408
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Organizations]]"

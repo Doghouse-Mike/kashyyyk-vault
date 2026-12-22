@@ -1,11 +1,22 @@
 ---
 title: "Category:Big Golden Books"
+aliases:
+  - "Category:Big Golden Books"
+source: "https://starwars.fandom.com/wiki/Category:Big_Golden_Books"
+revision: 15397835
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon Young Readers]]"
+  - "[[Category - Golden Books]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Golden Books|Big Golden Books]]
 
-# Big Golden Books
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Big_Golden_Books)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

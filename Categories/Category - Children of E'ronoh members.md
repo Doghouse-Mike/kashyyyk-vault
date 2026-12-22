@@ -1,11 +1,17 @@
 ---
 title: "Category:Children of E'ronoh members"
+aliases:
+  - "Category:Children of E'ronoh members"
+source: "https://starwars.fandom.com/wiki/Category:Children_of_E'ronoh_members"
+revision: 15266818
+archived: 2026-12-21
+categories:
+  - "[[Category - E'roni]]"
+  - "[[Category - Terrorists]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Children of E'ronoh members
+This category is for members of the [[Children of E'ronoh]] [[Terrorist|terrorist]] group.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

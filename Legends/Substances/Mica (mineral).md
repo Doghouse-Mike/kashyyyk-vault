@@ -1,8 +1,8 @@
 ---
 title: "Mica (mineral)"
 source: "https://starwars.fandom.com/wiki/Mica_(mineral)"
-revision: 12687479
-archived: 2026-12-02
+revision: 15901659
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Minerals]]"
@@ -11,7 +11,7 @@ kind: "Substances"
 tags:
   - fandom/starwars
 ---
-**Mica** was a smooth and shiny mineral that was found in great abundance in the [[Im'g'twe Hills - Legends|Im'g'twe Hills]] on the planet of [[Geonosis - Legends|Geonosis]]. Glittering chips of Mica were found to be as strong and as sharp as a razor blade. The young clone known as [[Boba Fett - Legends|Boba Fett]] once used a shard of Mica to defend himself against two attacking [[Massiff - Legends|Massiffs]] shortly before the [[First Battle of Geonosis - Legends|First Battle of Geonosis]].
+**Mica** was a smooth and shiny mineral that was found in great abundance in the [[Im'g'twe Hills - Legends|Im'g'twe Hills]] on the [[Planet - Legends|planet]] [[Geonosis - Legends|Geonosis]]. Glittering chips of Mica were found to be as strong and as sharp as a razor blade. The young clone known as [[Boba Fett - Legends|Boba Fett]] once used a shard of Mica to defend himself against two attacking [[Massiff - Legends|Massiffs]] shortly before the [[First Battle of Geonosis - Legends|First Battle of Geonosis]].[^tfts-1]
 
 [[Gla]] roofs were made from mica.
 
@@ -25,6 +25,10 @@ tags:
 - "[[A Boy and His Monster - The Rancor Keeper's Tale|A Boy and His Monster: The Rancor Keeper's Tale]]" — *[[Tales from Jabba's Palace]]* (First mentioned)
 - *[[The New Jedi Order - The Final Prophecy|The New Jedi Order: The Final Prophecy]]*
 - *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]*
+
+## Notes and references
+
+[^tfts-1]: *[[Boba Fett - The Fight to Survive|Boba Fett: The Fight to Survive]]*
 
 In other languages
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Teevans"
+aliases:
+  - "Category:Teevans"
+source: "https://starwars.fandom.com/wiki/Category:Teevans"
+revision: 15307182
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Teevans
+This category is for [[Teevan]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

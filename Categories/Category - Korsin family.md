@@ -1,11 +1,17 @@
 ---
 title: "Category:Korsin family"
+aliases:
+  - "Category:Korsin family"
+source: "https://starwars.fandom.com/wiki/Category:Korsin_family"
+revision: 9075565
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by family]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Korsin family
+This category is for members of the [[Korsin family]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

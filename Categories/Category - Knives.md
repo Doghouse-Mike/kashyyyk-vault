@@ -1,21 +1,32 @@
 ---
 title: "Category:Knives"
+aliases:
+  - "Category:Knives"
+source: "https://starwars.fandom.com/wiki/Category:Knives"
+revision: 15629311
+archived: 2026-12-22
+categories:
+  - "[[Category - Edged weaponry]]"
+  - "[[Category - Pointed weaponry]]"
+  - "[[Category - Thrown weaponry]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Knives
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (59)
+## Pages in this category (61)
 
 - [[Alwari blade]]
 - [[Blackbane Nail]]
 - [[Blade of Ochi of Bestoon]]
 - [[Borokii knife]]
 - [[Bush-blade]]
+- [[Category - Daggers|Category:Daggers]]
+- [[Category - Vibroknives|Category:Vibroknives]]
 - [[Dagger]]
 - [[Dagger - Legends|Dagger/Legends]]
 - [[Donkuwah knife]]

@@ -3,8 +3,8 @@ title: "\"Dumb\" Energy Quarrel"
 aliases:
   - "\"Dumb\" Energy Quarrel"
 source: "https://starwars.fandom.com/wiki/\"Dumb\"_Energy_Quarrel"
-revision: 15884973
-archived: 2026-12-02
+revision: 15900560
+archived: 2026-12-21
 categories:
   - "[[Category - Kelvarek Consolidated Arms products]]"
   - "[[Category - Legends articles]]"
@@ -30,7 +30,7 @@ tags:
 > | **Physical and technical specifications** | |
 > | Range | 60 [[Meter - Legends\|meters]][^AEGrange-2] |
 
-A **"Dumb" Energy Quarrel** was a type of explosive ammunition that was designed to cause energy damage upon impact. The [[Quarrel - Legends|quarrels]] were produced by [[Kelvarek Consolidated Arms - Legends|Kelvarek Consolidated Arms]] as a type of ammunition that could be used in the [[MM9 mini concussion rocket launcher - Legends|MM9 rocket system]], a model of [[Wrist rocket launcher|wrist rocket launcher]] that was also produced by Kelvarek.[^AEG-1] The quarrels lacked a targeting system though other types of rockets compatible with MM9 system could have [[Homing missile - Legends|homing systems]].[^Guide-to-Weapons-3] The quarrels were widely available in [[The galaxy - Legends|the galaxy]] for the price of fifty [[Galactic Credit Standard - Legends|credits]] each, although the sale and ownership of the ammunition was restricted to individuals with the appropriate license and government approval.[^AEG-1]
+A **"Dumb" Energy Quarrel** was a type of explosive ammunition that was designed to cause energy damage upon impact. They were produced by [[Kelvarek Consolidated Arms - Legends|Kelvarek Consolidated Arms]] as a type of ammunition that could be used in the [[MM9 mini concussion rocket launcher - Legends|MM9 rocket system]], a model of [[Wrist rocket launcher|wrist rocket launcher]] that was also produced by Kelvarek.[^AEG-1] The [[Quarrel - Legends|quarrels]] lacked a targeting system though other types of rockets compatible with MM9 system could have [[Homing missile - Legends|homing systems]].[^Guide-to-Weapons-3] They were widely available in [[The galaxy - Legends|the galaxy]] for the price of fifty [[Galactic Credit Standard - Legends|credits]] each, although the sale and ownership of the ammunition was restricted to individuals with the appropriate license and government approval.[^AEG-1]
 
 ## Behind the scenes
 
@@ -43,5 +43,5 @@ A **"Dumb" Energy Quarrel** was a type of explosive ammunition that was designed
 ## Notes and references
 
 [^AEG-1]: *[[Arms & Equipment Guide]]*
-[^AEGrange-2]: In the *[[Arms & Equipment Guide]]*, the "Dumb" Energy Quarrel has a range increment of six [[Meter - Legends|meters]]. The maximum range of a weapon from the *Arms & Equipment Guide* is ten times the range increment listed, unless the entry says otherwise.
-[^Guide-to-Weapons-3]: *[[The Essential Guide to Weapons and Technology]]* — Based on the corresponding info for "dumb" [[Missile - Legends|missiles]]
+[^AEGrange-2]: In *[[Arms & Equipment Guide]]*, the "Dumb" Energy Quarrel has a range increment of six [[Meter - Legends|meters]]. The maximum range of a weapon from the *Arms & Equipment Guide* is ten times the range increment listed, unless the entry says otherwise.
+[^Guide-to-Weapons-3]: *[[The Essential Guide to Weapons and Technology]]* — Based on the corresponding data for "dumb" [[Missile - Legends|missiles]]

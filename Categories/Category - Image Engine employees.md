@@ -1,11 +1,13 @@
 ---
 title: "Category:Image Engine employees"
+aliases:
+  - "Category:Image Engine employees"
+source: "https://starwars.fandom.com/wiki/Category:Image_Engine_employees"
+revision: 15874978
+archived: 2026-12-21
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Image Engine employees
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

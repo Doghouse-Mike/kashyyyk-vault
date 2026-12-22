@@ -1,11 +1,17 @@
 ---
 title: "Category:Anselmi"
+aliases:
+  - "Category:Anselmi"
+source: "https://starwars.fandom.com/wiki/Category:Anselmi"
+revision: 12001350
+archived: 2026-12-21
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Anselmi
+This category is for members of the **[[Anselmi]]** species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

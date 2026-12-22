@@ -1,8 +1,8 @@
 ---
 title: "Pix (Jedi)"
 source: "https://starwars.fandom.com/wiki/Pix_(Jedi)"
-revision: 14979526
-archived: 2026-12-02
+revision: 15892124
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -121,6 +121,7 @@ Pix first appeared in *[[Jedi - Yoda|Jedi: Yoda]]*, a [[Dark Horse Comics|Dark H
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 

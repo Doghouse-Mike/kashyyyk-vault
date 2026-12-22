@@ -10,11 +10,11 @@ aliases:
   - "Star Wars Attack of the Clones: Incredible Cross-Sections"
   - "Star Wars, Attack of the Clones - Incredible Cross Sections"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Attack_of_the_Clones_Incredible_Cross-Sections"
-revision: 15789956
-archived: 2026-12-03
+revision: 15894712
+archived: 2026-12-21
 categories:
   - "[[Category - 2002 releases]]"
-  - "[[Category - DK cutaway reference books]]"
+  - "[[Category - Incredible Cross Sections]]"
   - "[[Category - Legends media]]"
   - "[[Category - Legends reference books]]"
 weight: "1.5 pounds"
@@ -112,7 +112,7 @@ Organisms
 
 Droid models
 
-| - [[ASN courier droid - Legends\|ASN courier droid]] - [[Astromech droid - Legends\|Astromech droid]]   - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[R4 astromech droid - Legends\|R4 astromech droid]] - [[Battle droid - Legends\|Battle droid]]   - [[B1-series battle droid - Legends\|B1-series battle droid]] - [[FA-4 pilot droid - Legends\|FA-4 pilot droid]] (First identified as FA-4 Pilot Droid) - [[IM-6 Battlefield Medical Droid - Legends\|IM-6 Battlefield Medical Droid]] (First mentioned) - [[Security droid - Legends\|Security droid]] |
+| - [[ASN courier droid - Legends\|ASN courier droid]] - [[Astromech droid - Legends\|Astromech droid]]   - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[R4-series astromech droid - Legends\|R4 astromech droid]] - [[Battle droid - Legends\|Battle droid]]   - [[B1-series battle droid - Legends\|B1-series battle droid]] - [[FA-4 pilot droid - Legends\|FA-4 pilot droid]] (First identified as FA-4 Pilot Droid) - [[IM-6 Battlefield Medical Droid - Legends\|IM-6 Battlefield Medical Droid]] (First mentioned) - [[Security droid - Legends\|Security droid]] |
 | --- |
 
 Events

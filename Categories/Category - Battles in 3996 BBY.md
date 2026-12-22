@@ -1,11 +1,22 @@
 ---
 title: "Category:Battles in 3996 BBY"
+aliases:
+  - "Category:Battles in 3996 BBY"
+source: "https://starwars.fandom.com/wiki/Category:Battles_in_3996_BBY"
+revision: 15583647
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by year]]"
+  - "[[Category - Events in 3996 BBY]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Battles in 3996 BBY‏‎
 
-# Battles in 3996 BBY
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:3996_%E1%83%98%E1%83%91-%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

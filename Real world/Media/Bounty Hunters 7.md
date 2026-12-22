@@ -1,8 +1,8 @@
 ---
 title: "Bounty Hunters 7"
 source: "https://starwars.fandom.com/wiki/Bounty_Hunters_7"
-revision: 15761936
-archived: 2026-12-02
+revision: 15895893
+archived: 2026-12-21
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - Canon media]]"
@@ -115,7 +115,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Starship]]   - [[Freighter]]     - [[Light freighter]]       - [[YV-series]]         - [[YV-580 light freighter]]           - *[[Broken Wing]]*   - [[Starfighter]]     - [[G-1A starfighter]]       - *[[Mist Hunter]]* |
+| - [[Starship]]   - [[Freighter]]     - [[Light freighter]]       - [[YV-series]]         - [[YV-580 light freighter]]           - *[[Broken Wing]]*   - [[Starfighter]]     - [[G-1A heavy starfighter]]       - *[[Mist Hunter]]* |
 | --- |
 
 Weapons and technology

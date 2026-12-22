@@ -3,8 +3,8 @@ title: "Willrow Hood/Legends"
 aliases:
   - "Willrow Hood/Legends"
 source: "https://starwars.fandom.com/wiki/Willrow_Hood/Legends"
-revision: 15809240
-archived: 2026-12-03
+revision: 15899237
+archived: 2026-12-21
 categories:
   - "[[Category - Bespinites]]"
   - "[[Category - Humans]]"
@@ -109,7 +109,7 @@ An action figure depicting Willrow Hood was to be released by [[Hasbro]] as part
    "[[50 Factoids About the Original Star Wars Trilogy|50 Factoids About the Original *Star Wars* Trilogy]]" — [[Star Wars Insider 78|*Star Wars Insider* 78]]
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/Yossarian/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/2) is defunct)
+   [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/yossarian/2) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/2) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
@@ -130,7 +130,7 @@ An action figure depicting Willrow Hood was to be released by [[Hasbro]] as part
 [^Note-3]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Hood, Willrow](https://web.archive.org/web/20100504143250/http://starwars.com/databank/character/willrowhood/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/willrowhood/index.html) is defunct) indicates he moved to Bespin for work, yet also lists Bespin as his homeworld.
 [^SWCCG-4]: ° [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]]
 [^TianDatabank-5]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Chyler, Tian](https://web.archive.org/web/20100330034055/http://starwars.com/databank/character/chyler/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/chyler/index.html) is defunct)
-[^SWBlog-6]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/Yossarian/2) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/Yossarian/2) is defunct)
+[^SWBlog-6]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [The Story of Willrow Hood, Or: Now You Know What That Big White Thing Is.](https://web.archive.org/web/20080321112051/https://blogs.starwars.com/yossarian/2) — [[Captain Yossarian]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/yossarian/2) is defunct)
 [^The-Complete-Star-Wars-Encyclopedia-7]: *[[The Complete Star Wars Encyclopedia]]*, Entry on Willrow Hood
 [^Insider49-8]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[The Ultimate Empire Strikes Back Insider's Guide|The Ultimate *Empire Strikes Back* Insider's Guide]]" — [[Star Wars Insider 49|*Star Wars Insider* 49]]
 [^TWI107-9]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Toy Wars]]" — [[Star Wars Insider 107|*Star Wars Insider* 107]]

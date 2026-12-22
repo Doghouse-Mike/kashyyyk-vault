@@ -1,11 +1,16 @@
 ---
 title: "Category:Puzzles"
+aliases:
+  - "Category:Puzzles"
+source: "https://starwars.fandom.com/wiki/Category:Puzzles"
+revision: 6381092
+archived: 2026-12-22
+categories:
+  - "[[Category - Games]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Puzzles
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

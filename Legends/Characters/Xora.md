@@ -1,8 +1,8 @@
 ---
 title: "Xora"
 source: "https://starwars.fandom.com/wiki/Xora"
-revision: 13932391
-archived: 2026-12-03
+revision: 15893963
+archived: 2026-12-21
 categories:
   - "[[Category - Clerical workers and assistants]]"
   - "[[Category - Falleen]]"
@@ -60,6 +60,8 @@ Xora held a deep hatred against Vader and the [[Galactic Empire - Legends|Galact
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

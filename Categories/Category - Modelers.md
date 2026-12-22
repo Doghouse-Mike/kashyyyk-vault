@@ -1,11 +1,21 @@
 ---
 title: "Category:Modelers"
+aliases:
+  - "Category:Modelers"
+source: "https://starwars.fandom.com/wiki/Category:Modelers"
+revision: 12270799
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars production staff]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For individuals who worked as modelers on various *[[Star Wars]]* products.
 
-# Modelers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Modelciler)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

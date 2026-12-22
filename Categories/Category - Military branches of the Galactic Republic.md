@@ -1,11 +1,17 @@
 ---
 title: "Category:Military branches of the Galactic Republic"
+aliases:
+  - "Category:Military branches of the Galactic Republic"
+source: "https://starwars.fandom.com/wiki/Category:Military_branches_of_the_Galactic_Republic"
+revision: 15671601
+archived: 2026-12-22
+categories:
+  - "[[Category - Galactic Republic military units]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Military branches of the Galactic Republic
+This category is for **branches** of the [[Galactic Republic - Legends|Galactic Republic]] [[Republic Military - Legends|Military]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

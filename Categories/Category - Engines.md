@@ -1,15 +1,25 @@
 ---
 title: "Category:Engines"
+aliases:
+  - "Category:Engines"
+source: "https://starwars.fandom.com/wiki/Category:Engines"
+revision: 15629433
+archived: 2026-12-21
+categories:
+  - "[[Category - Components]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Engines
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Motores)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%AB%E1%83%A0%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Motorlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (26)
+## Pages in this category (30)
 
 - [[ADGT-1500 engine]]
 - [[AE318 swoop engine]]
@@ -17,6 +27,10 @@ tags:
 - [[Autothruster - Legends|Autothruster/Legends]]
 - [[Baffled drive]]
 - [[BlasterDrive]]
+- [[Category - Engine components|Category:Engine components]]
+- [[Category - Engine types|Category:Engine types]]
+- [[Category - Engines by engine type|Category:Engines by engine type]]
+- [[Category - Engines by scale|Category:Engines by scale]]
 - [[D'Lanseaux engine]]
 - [[Drabor Configuration]]
 - [[Electrofield motivator]]

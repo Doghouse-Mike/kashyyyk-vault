@@ -1,8 +1,8 @@
 ---
 title: "Attack on Barro's Imperial remnant"
 source: "https://starwars.fandom.com/wiki/Attack_on_Barro's_Imperial_remnant"
-revision: 15870936
-archived: 2026-12-02
+revision: 15906559
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 14 ABY]]"
   - "[[Category - Battles in the Outer Rim]]"

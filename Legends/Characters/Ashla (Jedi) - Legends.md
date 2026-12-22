@@ -3,8 +3,8 @@ title: "Ashla (Jedi)/Legends"
 aliases:
   - "Ashla (Jedi)/Legends"
 source: "https://starwars.fandom.com/wiki/Ashla_(Jedi)/Legends"
-revision: 15879182
-archived: 2026-12-02
+revision: 15889975
+archived: 2026-12-21
 categories:
   - "[[Category - Bear Clan]]"
   - "[[Category - Females]]"
@@ -79,6 +79,7 @@ One common misconception is that Ashla is one and the same individual as [[Ahsok
 - [Jedi Order Avatars](https://web.archive.org/web/20060708050029/https://www.starwars.com/hyperspace/about/news/news20041008.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/hyperspace/about/news/news20041008.html) is defunct)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[The New Essential Guide to Alien Species]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 4|*Star Wars: The Official Starships & Vehicles Collection* 4]] [[Star Wars A–Z|Star Wars A–Z: Barc speeder–Bespin]] (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
 - *[[Star Wars - Frames|Star Wars: Frames]]* (Picture only)

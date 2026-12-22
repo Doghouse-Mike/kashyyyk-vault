@@ -1,11 +1,18 @@
 ---
 title: "Category:Star Wars Magazine (Panini) issues"
+aliases:
+  - "Category:Star Wars Magazine (Panini) issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Magazine_(Panini)_issues"
+revision: 14497700
+archived: 2026-12-22
+categories:
+  - "[[Category - Comic reprint magazine issues]]"
+  - "[[Category - Non-English fan magazine issues]]"
+  - "[[Category - Panini products]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Magazine (Panini) issues
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

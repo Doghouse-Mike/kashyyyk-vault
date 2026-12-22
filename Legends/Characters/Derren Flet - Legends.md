@@ -5,8 +5,8 @@ aliases:
   - "Derren"
   - "Flet"
 source: "https://starwars.fandom.com/wiki/Derren_Flet/Legends"
-revision: 15764723
-archived: 2026-12-02
+revision: 15890034
+archived: 2026-12-21
 categories:
   - "[[Category - Architects]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -55,7 +55,7 @@ Derren Flet's possible appearance.
 - *[[Inside the Worlds of Star Wars Trilogy]]*
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[Obsessed With Star Wars]]* (Questions 2306, 2316)
-- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]]
+- [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Tatooine – Jabba the Hutt's Palace]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

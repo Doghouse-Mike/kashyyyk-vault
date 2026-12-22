@@ -1,11 +1,18 @@
 ---
 title: "Category:Storinal locations"
+aliases:
+  - "Category:Storinal locations"
+source: "https://starwars.fandom.com/wiki/Category:Storinal_locations"
+revision: 14928299
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Noonian sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Storinal locations
+This category is for locations on the planet [[Storinal]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

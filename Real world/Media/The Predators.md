@@ -1,8 +1,8 @@
 ---
 title: "The Predators"
 source: "https://starwars.fandom.com/wiki/The_Predators"
-revision: 15882424
-archived: 2026-12-03
+revision: 15905160
+archived: 2026-12-21
 categories:
   - "[[Category - 2001 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -81,12 +81,12 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor - Legends\|Armor]] - [[Blaster - Legends\|Blaster]]   - [[Blaster pistol - Legends\|Blaster pistol]]   - [[Blaster rifle - Legends\|Blaster rifle]] - [[Bowcaster - Legends\|Bowcaster]] - [[Computer - Legends\|Computer]] - [[Electronic lock]] - [[Glowrod - Legends\|Glowrod]] (as glowlamp) - [[Hologame table - Legends\|Hologame table]] - [[Lightsaber - Legends\|Lightsaber]] - [[Medpac - Legends\|Medpac]] - [[Power generator - Legends\|Power generation]] - [[Security lock]] - Trap (device) - [[Vibro-ax - Legends\|Vibro-ax]] |
+| - [[Armor - Legends\|Armor]]   - [[Battle armor]] - [[Blaster - Legends\|Blaster]]   - [[Blaster pistol - Legends\|Blaster pistol]]   - [[Blaster rifle - Legends\|Blaster rifle]] - [[Bowcaster - Legends\|Bowcaster]] - [[Computer - Legends\|Computer]] - [[Electronic lock]] - [[Glowrod - Legends\|Glowrod]] (as glowlamp) - [[Holochess - Legends\|Holochess]] - [[Hologame table - Legends\|Hologame table]] - [[Lightsaber - Legends\|Lightsaber]] - [[Lock - Legends\|Lock]]   - [[Electronic lock]]   - [[Security lock]] - [[Medpac - Legends\|Medpac]] - [[Power generator - Legends\|Power generation]] - Trap (device) - [[Vibro-ax - Legends\|Vibro-ax]] |
 | --- |
 
 Miscellanea
 
-| - [[City - Legends\|City]] - [[Clothing - Legends\|Clothing]]   - [[Jumpsuit - Legends\|Jumpsuit]] - [[Cockpit - Legends\|Cockpit]] - [[Dejarik - Legends\|Dejarik]] - [[Foodstuff - Legends\|Foodstuff]] - [[Foot - Legends\|Foot]] - [[Galactic Credit Standard - Legends\|Galactic Credit Standard]] (as dataries and Republic credit) - [[Jungle - Legends\|Jungle]] - [[Metal - Legends\|Metal]] - [[Meter - Legends\|Meter]] - [[Planet - Legends\|Planet]] - [[Standard century - Legends\|Standard century]] (Mentioned only) - [[Standard day - Legends\|Standard day]] - [[Standard hour - Legends\|Standard hour]] - [[Standard minute - Legends\|Standard minute]] - [[Star system - Legends\|Star system]] - [[Stone - Legends\|Stone]] - [[The Force - Legends\|The Force]]   - [[Force power - Legends\|Force power]]     - [[Battlemind]] (Mentioned only)     - [[Force healing - Legends\|Force healing]] (as Heal Self) (Mentioned only)     - [[Sense Force]] (as See Force) (Mentioned only) |
+| - [[Archaeology - Legends\|Archaeology]] - [[Capital - Legends\|Capital]] - [[City - Legends\|City]] - [[Clothing - Legends\|Clothing]]   - [[Jumpsuit - Legends\|Jumpsuit]] - [[Cockpit - Legends\|Cockpit]] - [[Dejarik - Legends\|Dejarik]] - [[Foodstuff - Legends\|Foodstuff]] - [[Foot - Legends\|Foot]] - [[Galactic Credit Standard - Legends\|Galactic Credit Standard]] (as dataries and Republic credit) - [[Jungle - Legends\|Jungle]] - [[Metal - Legends\|Metal]] - [[Meter - Legends\|Meter]] - [[Planet - Legends\|Planet]] - [[Standard century - Legends\|Standard century]] (Mentioned only) - [[Standard day - Legends\|Standard day]] - [[Standard hour - Legends\|Standard hour]] - [[Standard minute - Legends\|Standard minute]] - [[Star system - Legends\|Star system]] - [[Stone - Legends\|Stone]] - [[The Force - Legends\|The Force]]   - [[Force power - Legends\|Force power]]     - [[Battlemind]] (Mentioned only)     - [[Force healing - Legends\|Force healing]] (as Heal Self) (Mentioned only)     - [[Sense Force]] (as See Force) (Mentioned only) |
 | --- |
 
 ## Notes and references

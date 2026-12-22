@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Tours flights"
+aliases:
+  - "Category:Star Tours flights"
+source: "https://starwars.fandom.com/wiki/Category:Star_Tours_flights"
+revision: 14840225
+archived: 2026-12-22
+categories:
+  - "[[Category - Flight services]]"
+  - "[[Category - Star Tours]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Tours flights
+Category for [[Star Tours - Legends|Star Tours]] flights.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

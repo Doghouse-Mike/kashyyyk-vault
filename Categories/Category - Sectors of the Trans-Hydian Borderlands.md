@@ -1,20 +1,28 @@
 ---
 title: "Category:Sectors of the Trans-Hydian Borderlands"
+aliases:
+  - "Category:Sectors of the Trans-Hydian Borderlands"
+source: "https://starwars.fandom.com/wiki/Category:Sectors_of_the_Trans-Hydian_Borderlands"
+revision: 14925471
+archived: 2026-12-22
+categories:
+  - "[[Category - Sectors by region]]"
+  - "[[Category - Trans-Hydian Borderlands locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sectors of the Trans-Hydian Borderlands
+This category is for [[Sector|sectors]] located in the [[Trans-Hydian Borderlands]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (55)
+## Pages in this category (56)
 
 - [[Antemeridian sector - Legends|Antemeridian sector/Legends]]
 - [[Aparo sector - Legends|Aparo sector/Legends]]
 - [[Belderone sector - Legends|Belderone sector/Legends]]
 - [[Belsmuth sector - Legends|Belsmuth sector/Legends]]
+- [[Category - Subsectors of the Trans-Hydian Borderlands|Category:Subsectors of the Trans-Hydian Borderlands]]
 - [[Chorlian sector - Legends|Chorlian sector/Legends]]
 - [[Colundra sector - Legends|Colundra sector/Legends]]
 - [[Demetras sector - Legends|Demetras sector/Legends]]

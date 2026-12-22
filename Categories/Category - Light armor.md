@@ -1,11 +1,17 @@
 ---
 title: "Category:Light armor"
+aliases:
+  - "Category:Light armor"
+source: "https://starwars.fandom.com/wiki/Category:Light_armor"
+revision: 12002269
+archived: 2026-12-22
+categories:
+  - "[[Category - Armor]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Light armor
+This category is for types of [[Armor - Legends|armor]] that are of light strength.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

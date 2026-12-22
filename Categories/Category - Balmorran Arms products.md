@@ -1,15 +1,20 @@
 ---
 title: "Category:Balmorran Arms products"
+aliases:
+  - "Category:Balmorran Arms products"
+source: "https://starwars.fandom.com/wiki/Category:Balmorran_Arms_products"
+revision: 12002019
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Balmorran Arms products
+This category is for products from [[Balmorran Arms - Legends|Balmorran Arms]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (27)
+## Pages in this category (28)
 
 - [[All Terrain Scout Transport - Assault - Legends|All Terrain Scout Transport/Assault/Legends]]
 - [[All Terrain Scout Transport - Legends|All Terrain Scout Transport/Legends]]
@@ -24,6 +29,7 @@ tags:
 - [[BAF-888 Defense Droid]]
 - [[BAF-999 Prototype Siege Droid]]
 - [[BAF-X Series Invasion Droid]]
+- [[Category - SD-series battle droid models|Category:SD-series battle droid models]]
 - [[HR-0C Slingshot slug railgun]]
 - [[HR-IO4 ion railgun]]
 - [[L04 Silent Thunder concussion missile]]

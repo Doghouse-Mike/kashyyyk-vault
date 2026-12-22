@@ -1,11 +1,23 @@
 ---
 title: "Category:Solo: A Star Wars Story actors"
+aliases:
+  - "Category:Solo: A Star Wars Story actors"
+source: "https://starwars.fandom.com/wiki/Category:Solo:_A_Star_Wars_Story_actors"
+revision: 12348330
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars film actors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for actors in *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*.
 
-# Solo: A Star Wars Story actors
+In other languages
+
+- [한국어](https://starwars.fandom.com/ko/wiki/%EB%B6%84%EB%A5%98:%ED%95%9C_%EC%86%94%EB%A1%9C_%EB%B0%B0%EC%9A%B0)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%9D%E1%83%9A%E1%83%9D:_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%90%E1%83%9B%E1%83%91%E1%83%90%E1%83%95%E1%83%98_(%E1%83%9B%E1%83%A1%E1%83%90%E1%83%AE%E1%83%98%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%29)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Han_Solo:_Bir_Star_Wars_Hikayesi_oyuncular%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,21 +1,29 @@
 ---
 title: "Category:Var Hagen sector locations"
+aliases:
+  - "Category:Var Hagen sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Var_Hagen_sector_locations"
+revision: 14910007
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Var Hagen sector locations
+Locations in the [[Var Hagen sector - Legends|Var Hagen sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (29)
 
 - [[Alakatha]]
 - [[Alakatha system]]
 - [[Alakatha - Legends|Alakatha/Legends]]
 - [[Astrali]]
 - [[Astrali system]]
+- [[Category - Opiteihr system locations|Category:Opiteihr system locations]]
 - [[Ch'manss system]]
 - [[Ch'manss system - Legends|Ch'manss system/Legends]]
 - [[K'vath 5]]

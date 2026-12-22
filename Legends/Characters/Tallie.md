@@ -3,8 +3,8 @@ title: "Tallie"
 aliases:
   - "Tallie Sowrs"
 source: "https://starwars.fandom.com/wiki/Tallie"
-revision: 14997983
-archived: 2026-12-03
+revision: 15893584
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -48,8 +48,8 @@ When writing the [[Star Wars - Knights of the Old Republic - Knights of Sufferin
 
 ## Notes and references
 
-[^Faraway-KOTOR-Countdown-5-Just-Asked-Questions-Part-Three-1]: [KOTOR Countdown #5: Just-Asked Questions, Part Three](https://www.farawaypress.com/blog/2010/02/15/kotor-countdown-5-just-asked-questions) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200829085240/https://www.farawaypress.com/blog/2010/02/15/kotor-countdown-5-just-asked-questions))
-[^Faraway-KOTOR-Countdown-10-The-Naming-of-Knights-2]: [KOTOR Countdown #10: The Naming of Knights](https://www.farawaypress.com/blog/2010/02/12/kotor-countdown-10-naming-of-knights) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200823143514/https://www.farawaypress.com/blog/2010/02/12/kotor-countdown-10-naming-of-knights))
+[^Faraway-KOTOR-Countdown-5-Just-Asked-Questions-Part-Three-1]: [KOTOR Countdown #5: Just-Asked Questions, Part Three](https://www.farawaypress.com/blog/2010/02/15/kotor-countdown-5-just-asked-questions) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200829085240/https://www.farawaypress.com/blog/2010/02/15/kotor-countdown-5-just-asked-questions))
+[^Faraway-KOTOR-Countdown-10-The-Naming-of-Knights-2]: [KOTOR Countdown #10: The Naming of Knights](https://www.farawaypress.com/blog/2010/02/12/kotor-countdown-10-naming-of-knights) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200823143514/https://www.farawaypress.com/blog/2010/02/12/kotor-countdown-10-naming-of-knights))
 
 In other languages
 

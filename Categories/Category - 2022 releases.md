@@ -1,15 +1,26 @@
 ---
 title: "Category:2022 releases"
+aliases:
+  - "Category:2022 releases"
+source: "https://starwars.fandom.com/wiki/Category:2022_releases"
+revision: 15809187
+archived: 2026-12-21
+categories:
+  - "[[Category - Releases by year]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for *[[Star Wars]]* media released in the year [[2022]].
 
-# 2022 releases
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:2022_%E1%83%AC%E1%83%94%E1%83%9A%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:2022_yay%C4%B1nlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (358)
+## Pages in this category (360)
 
 - [[2021 Topps Star Wars Bounty Hunters]]
 - [[2021 Topps Star Wars Masterwork]]
@@ -51,6 +62,8 @@ tags:
 - [[Breathe to the Light Side]]
 - [[Brotherhood (audiobook)]]
 - [[Brotherhood (novel)]]
+- [[Category - 2022 articles and stories|Category:2022 articles and stories]]
+- [[Category - 2022 miscellaneous releases|Category:2022 miscellaneous releases]]
 - [[Chapter 2 - The Tribes of Tatooine|Chapter 2: The Tribes of Tatooine]]
 - [[Chapter 3 - The Streets of Mos Espa|Chapter 3: The Streets of Mos Espa]]
 - [[Chapter 4 - The Gathering Storm|Chapter 4: The Gathering Storm]]

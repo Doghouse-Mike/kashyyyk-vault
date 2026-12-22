@@ -1,8 +1,8 @@
 ---
 title: "Cal Kestis' second lightsaber"
 source: "https://starwars.fandom.com/wiki/Cal_Kestis'_second_lightsaber"
-revision: 15810048
-archived: 2026-12-02
+revision: 15889381
+archived: 2026-12-21
 categories:
   - "[[Category - Blue lightsabers]]"
   - "[[Category - Canon articles]]"
@@ -156,7 +156,7 @@ In a meeting with Lar on [[Hosnian Prime]], the crew would learn of a [[Cloaking
 
 During the [[Mission to Murkhana (Stinger Mantis)|Mission to Murkhana]], Kestis would use his lightsaber in combat against many stormtroopers and Purge Troopers, until eventually duelling the Inquisitor [[Fifth Brother]] until he was overwhelmed and saved by Junda and eventually Dritus when the Inquisitor took [[Cere Junda's second lightsaber|Junda's lightsaber]] and attempted to strike at the defenseless Kestis.[^JFO-5]
 
-Upon the Mantis Crew's return to Hosnian Prime, they would discover that Lar had betrayed them to the Empire. Kestis once again duelled the Fifth Brother alongside Merrin inside Lar's office. Both Kestis and Merrin were nearly defeated, until the Shroud's creator, [[Irei]], created an explosive that threw the Inquisitor from the tower.
+Upon the Mantis Crew's return to Hosnian Prime, they would discover that Lar had betrayed them to the Empire. Kestis once again duelled the Fifth Brother alongside Merrin inside Lar's office. Both Kestis and Merrin were nearly defeated, until the Shroud's creator, [[Irei]], created an explosive that threw the Inquisitor from the tower.[^JFO-5]
 
 ### Crusade against the Empire
 

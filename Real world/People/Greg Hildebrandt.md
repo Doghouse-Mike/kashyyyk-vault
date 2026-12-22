@@ -1,11 +1,10 @@
 ---
 title: "Greg Hildebrandt"
 source: "https://starwars.fandom.com/wiki/Greg_Hildebrandt"
-revision: 15503317
-archived: 2026-12-02
+revision: 15903274
+archived: 2026-12-21
 categories:
   - "[[Category - Card game artists]]"
-  - "[[Category - MediaCat uses with mismatched category and article names]]"
   - "[[Category - Poster artists]]"
 kind: "People"
 tags:

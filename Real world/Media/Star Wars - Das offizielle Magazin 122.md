@@ -1,8 +1,8 @@
 ---
 title: "Star Wars - Das offizielle Magazin 122"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_122"
-revision: 15681713
-archived: 2026-12-03
+revision: 15890707
+archived: 2026-12-21
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -51,3 +51,4 @@ tags:
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Star_Wars_-_The_Official_Magazine_122)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_-_Das_offizielle_Magazin_122)

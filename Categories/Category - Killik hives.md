@@ -1,11 +1,21 @@
 ---
 title: "Category:Killik hives"
+aliases:
+  - "Category:Killik hives"
+source: "https://starwars.fandom.com/wiki/Category:Killik_hives"
+revision: 11977267
+archived: 2026-12-22
+categories:
+  - "[[Category - Hives]]"
+  - "[[Category - Killik culture]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+The hives of the [[Killik - Legends|Killiks]].
 
-# Killik hives
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Killik-Nester)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

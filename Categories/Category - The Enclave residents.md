@@ -1,11 +1,16 @@
 ---
 title: "Category:The Enclave residents"
+aliases:
+  - "Category:The Enclave residents"
+source: "https://starwars.fandom.com/wiki/Category:The_Enclave_residents"
+revision: 6076880
+archived: 2026-12-22
+categories:
+  - "[[Category - Ryloth residents]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# The Enclave residents
+This category is for individuals living in [[The Enclave]] on [[Ryloth - Legends|Ryloth]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

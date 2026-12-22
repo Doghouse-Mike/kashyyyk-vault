@@ -5,8 +5,8 @@ aliases:
   - "Chapter 4 (Clone Wars)"
   - "Clone Wars Chapter 4"
 source: "https://starwars.fandom.com/wiki/Chapter_4_(Star_Wars:_Clone_Wars)"
-revision: 15738495
-archived: 2026-12-02
+revision: 15905918
+archived: 2026-12-21
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Clone Wars episodes]]"
@@ -80,7 +80,7 @@ Characters
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R4 astromech droid - Legends\|R4 astromech droid]]       - [[R4-P astromech droid\|R4-P]] - [[Battle droid - Legends\|Battle droid]]   - [[B-series battle droid - Legends\|B-series battle droid]]     - [[B1-series battle droid - Legends\|B1-series battle droid]]   - [[DSD1 dwarf spider droid - Legends\|DSD1 dwarf spider droid]]   - [[IG-series - Legends\|IG-series]]     - [[IG lancer droid - Legends\|IG lancer droid]] (First appearance)   - [[OG-9 homing spider droid - Legends\|OG-9 homing spider droid]] |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R4-series astromech droid - Legends\|R4 astromech droid]]       - [[R4-P astromech droid\|R4-P]] - [[Battle droid - Legends\|Battle droid]]   - [[B-series battle droid - Legends\|B-series battle droid]]     - [[B1-series battle droid - Legends\|B1-series battle droid]]   - [[DSD1 dwarf spider droid - Legends\|DSD1 dwarf spider droid]]   - [[IG-series - Legends\|IG-series]]     - [[IG lancer droid - Legends\|IG lancer droid]] (First appearance)   - [[OG-9 homing spider droid - Legends\|OG-9 homing spider droid]] |
 | --- |
 
 Events
@@ -110,7 +110,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor - Legends\|Armor]]   - [[Phase I clone trooper armor - Legends\|Phase I clone trooper armor]] - [[Blaster - Legends\|Blaster]]   - [[Blaster rifle - Legends\|Blaster rifle]]     - [[DC-15A blaster rifle - Legends\|DC-15A blaster rifle]]     - [[E-5 blaster rifle - Legends\|E-5 blaster rifle]] - [[Harnaidan defensive cannon]] - [[Headset comlink - Legends\|Headset comlink]] - [[Missile launcher - Legends\|Missile launcher]]   - [[PLX-1 - Legends\|PLX-1]] - [[Power lance]] - [[Rangefinder - Legends\|Rangefinder]] |
+| - [[Armor - Legends\|Armor]]   - [[Phase I clone trooper armor - Legends\|Phase I clone trooper armor]] - [[Blaster - Legends\|Blaster]]   - [[Blaster rifle - Legends\|Blaster rifle]]     - [[DC-15A blaster rifle - Legends\|DC-15A blaster rifle]]     - [[E-5 blaster rifle - Legends\|E-5 blaster rifle]] - [[Harnaidan defensive cannon]] - [[Headset comlink - Legends\|Headset comlink]] - [[Missile launcher - Legends\|Missile launcher]]   - [[PLX-1 - Legends\|PLX-1]] - [[Power lance - Legends\|Power lance]] - [[Rangefinder - Legends\|Rangefinder]] |
 | --- |
 
 Miscellanea

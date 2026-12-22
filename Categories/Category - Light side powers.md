@@ -1,11 +1,23 @@
 ---
 title: "Category:Light side powers"
+aliases:
+  - "Category:Light side powers"
+source: "https://starwars.fandom.com/wiki/Category:Light_side_powers"
+revision: 14109567
+archived: 2026-12-22
+categories:
+  - "[[Category - Force powers by alignment]]"
+  - "[[Category - Light side]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Force power - Legends|Force powers]] that are primarily attuned to the [[Light side of the Force - Legends|light side of the Force]].
 
-# Light side powers
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Pouvoirs_du_c%C3%B4t%C3%A9_lumineux_de_la_Force)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9C%E1%83%90%E1%83%97%E1%83%94%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%AE%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%97%E1%83%95%E1%83%98%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

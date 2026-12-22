@@ -1,11 +1,16 @@
 ---
 title: "Category:Justice Systems products"
+aliases:
+  - "Category:Justice Systems products"
+source: "https://starwars.fandom.com/wiki/Category:Justice_Systems_products"
+revision: 10236991
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Justice Systems products
+This category is for products from [[Justice Systems]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

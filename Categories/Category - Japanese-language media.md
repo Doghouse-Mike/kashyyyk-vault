@@ -1,18 +1,31 @@
 ---
 title: "Category:Japanese-language media"
+aliases:
+  - "Category:Japanese-language media"
+source: "https://starwars.fandom.com/wiki/Category:Japanese-language_media"
+revision: 15111374
+archived: 2026-12-22
+categories:
+  - "[[Category - Non-English media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for *[[Star Wars]]* media that have been released in [Japanese](https://en.wikipedia.org/wiki/Japanese_language).
 
-# Japanese-language media
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%90%E1%83%9E%E1%83%9D%E1%83%9C%E1%83%A3%E1%83%A0%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98_%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%90)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (21)
+## Pages in this category (24)
 
 - [[A Hidden Weapon]]
 - [[A New Threat]]
+- [[Category - Audiobooks with Japanese editions|Category:Audiobooks with Japanese editions]]
+- [[Category - Japanese junior film novelizations|Category:Japanese junior film novelizations]]
+- [[Category - Japanese reference books|Category:Japanese reference books]]
 - [[Leia Organa - Ordeal of the Princess|Leia Organa: Ordeal of the Princess]]
 - [[Light of the Force]]
 - [[Lost Stars (webcomic)]]

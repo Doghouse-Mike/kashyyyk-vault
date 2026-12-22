@@ -1,8 +1,8 @@
 ---
 title: "Lantern"
 source: "https://starwars.fandom.com/wiki/Lantern"
-revision: 15712840
-archived: 2026-12-02
+revision: 15892772
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Illumination devices]]"
@@ -15,7 +15,7 @@ tags:
 ---
 **Other version:** [[Lantern - Legends|Legends]]
 
-A **lantern** was a device that was used to create light. While on [[Wevo]], [[Jedi Knight]] [[Vernestra Rwoh]] felt that she should have brought a lantern with her so that she could see in the dark.[^AToC-1]
+A **lantern** was a device that was used to create light. While on [[Wevo]], [[Jedi Knight]] [[Vernestra Rwoh]] felt that she should have brought a lantern with her so that she could see in the dark.[^AToC-1] Lanterns were used by [[Spider's company]] during their [[Mission to Thule|mission to Thule]].[^IRRB-2]
 
 ## Appearances
 
@@ -54,6 +54,7 @@ A **lantern** was a device that was used to create light. While on [[Wevo]], [[J
 ## Notes and references
 
 [^AToC-1]: *[[The High Republic - A Test of Courage|The High Republic: A Test of Courage]]*
+[^IRRB-2]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
 
 In other languages
 

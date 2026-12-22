@@ -3,8 +3,8 @@ title: "January 27"
 aliases:
   - "Jan 27"
 source: "https://starwars.fandom.com/wiki/January_27"
-revision: 15735109
-archived: 2026-12-02
+revision: 15892110
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -13,6 +13,7 @@ tags:
 ---
 **January 27** is the 27th day of the year. There are 338 days remaining (339 in leap years).
 
+- [[1950s#1957|1957]] – [[Frank Miller]] is born.[^Frank-Miller-1]
 - [[1994]] – *[[The Bounty Hunter]]* published.
 - [[1999]] – [[Boba Fett - Enemy of the Empire 1|*Boba Fett: Enemy of the Empire* 1]] published.
 - 1999 – [[Star Wars (1998) 2|*Star Wars* (1998) 2]] published.
@@ -33,6 +34,10 @@ tags:
 - [[2022]] – [[Ken Wannberg]] dies.
 - [[2024]] – [[Les Conrad]] dies.
 - [[2026]] – *[[Star Wars - Darth Maul – Black, White & Red (trade paperback)|Star Wars: Darth Maul – Black, White & Red (trade paperback)]]* reprinted.
+
+## Notes and references
+
+[^Frank-Miller-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
 
 ## External links
 

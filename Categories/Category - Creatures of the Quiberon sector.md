@@ -1,11 +1,18 @@
 ---
 title: "Category:Creatures of the Quiberon sector"
+aliases:
+  - "Category:Creatures of the Quiberon sector"
+source: "https://starwars.fandom.com/wiki/Category:Creatures_of_the_Quiberon_sector"
+revision: 14964127
+archived: 2026-12-21
+categories:
+  - "[[Category - Creatures by sector]]"
+  - "[[Category - Creatures of the Outer Rim Territories]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Creatures of the Quiberon sector
+Creatures of the [[Quiberon sector - Legends|Quiberon sector]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

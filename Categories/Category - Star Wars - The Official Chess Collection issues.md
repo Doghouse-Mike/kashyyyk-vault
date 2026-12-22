@@ -1,11 +1,17 @@
 ---
 title: "Category:Star Wars: The Official Chess Collection issues"
+aliases:
+  - "Category:Star Wars: The Official Chess Collection issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars:_The_Official_Chess_Collection_issues"
+revision: 14229294
+archived: 2026-12-22
+categories:
+  - "[[Category - De Agostini products]]"
+  - "[[Category - Legends reference magazine issues]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars: The Official Chess Collection issues
+Issues of *[[Star Wars - The Official Chess Collection|Star Wars: The Official Chess Collection]]*
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

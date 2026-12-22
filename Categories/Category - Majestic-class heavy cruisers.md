@@ -1,11 +1,19 @@
 ---
 title: "Category:Majestic-class heavy cruisers"
+aliases:
+  - "Category:Majestic-class heavy cruisers"
+source: "https://starwars.fandom.com/wiki/Category:Majestic-class_heavy_cruisers"
+revision: 5420220
+archived: 2026-12-22
+categories:
+  - "[[Category - Heavy cruisers]]"
+  - "[[Category - Republic Engineering Corporation products]]"
+kind: "Starships"
+ship_class: "Capital ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Majestic-class heavy cruisers
+This category is for [[Majestic-class heavy cruiser|*Majestic*-class heavy cruisers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

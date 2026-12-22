@@ -4,15 +4,15 @@ aliases:
   - "Po Nudo/Legends"
   - "Senator Nudo"
 source: "https://starwars.fandom.com/wiki/Po_Nudo/Legends"
-revision: 15810875
-archived: 2026-12-02
+revision: 15898193
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Separatist Council members]]"
+  - "[[Category - Ualaq]]"
 counterpart: "[[Po Nudo]]"
 homeworld:
   - "[[Ando - Legends]]"
@@ -120,6 +120,7 @@ Using an Aqualish mask with four eyes instead of the two eyes seen on members of
 
 ## Sources
 
+- [Organizing Art: Fay David](https://web.archive.org/web/20060618031216/https://www.starwars.com/episode-ii/bts/profile/f20010611/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/bts/profile/f20010611/index.html) is defunct)
 - *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
 - [Splitting the Galaxy](https://web.archive.org/web/20030402030551/https://www.starwars.com/databank/news/2002/05/news20020524.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/news/2002/05/news20020524.html) is defunct)
 - *[[Ultimate Alien Anthology]]*
@@ -127,6 +128,12 @@ Using an Aqualish mask with four eyes instead of the two eyes seen on members of
 - [[Star Wars Adventures Magazine 9|*Star Wars Adventures Magazine* 9]]
 - [[Episode III Set Diary]] - [Separatist Gathering](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030908.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 - [[Homing Beacon (newsletter)|Homing Beacon]] [#95 - Being Po Nudo](http://www.starwars.com/episode-iii/bts/production/beacon95.html) on [[StarWars.com]] (content now obsolete; [backup link](https://web.archive.org/web/20051203183433/http://www.starwars.com/episode-iii/bts/production/beacon95.html))
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 76|*Star Wars Insider* 76]] (Picture only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Prequel Update]]" — [[Star Wars Insider 78|*Star Wars Insider* 78]]
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 - *[[Star Wars - Revenge of the Sith - Official Episode III Souvenir Movie Guide|Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide]]* (Picture only)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
@@ -159,6 +166,6 @@ In other languages
 - [magyar](https://starwars.fandom.com/hu/wiki/Po_Nudo)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Po_Nudo)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9D%E3%83%BB%E3%83%8C%E3%83%BC%E3%83%89%E3%83%BC)
-- [polski](https://www.ossus.pl/biblioteka/Po_Nudo)
+- [polski](https://www.ossus.pl/biblioteka/Po_Nudo/Legendy)
 - [português](https://starwars.fandom.com/pt/wiki/Po_Nudo)
 - [suomi](https://www.jedipedia.fi/wiki/Po_Nudo)

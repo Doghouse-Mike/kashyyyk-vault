@@ -6,17 +6,20 @@ aliases:
   - "Trihexalophince1138"
   - "Trihexalphine1138"
 source: "https://starwars.fandom.com/wiki/Trihexalophine1138"
-revision: 15807249
-archived: 2026-12-03
+revision: 15898592
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Separatist projects and operations]]"
   - "[[Category - Weaponized chemicals]]"
+counterpart: "[[Trihexalophin-1138]]"
 continuity: "Legends"
 kind: "Substances"
 tags:
   - fandom/starwars
 ---
+**Other version:** [[Trihexalophin-1138|Canon]]
+
 ![Trihexalophine1138 poisons soil.|250](https://static.wikia.nocookie.net/starwars/images/6/60/Trihexalophine1138.jpg/revision/latest/scale-to-width-down/800)
 
 Trihexalophine1138 poisons [[Honoghr - Legends|Honoghr]] soil.

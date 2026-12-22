@@ -1,11 +1,18 @@
 ---
 title: "Category:Star Fortresses"
+aliases:
+  - "Category:Star Fortresses"
+source: "https://starwars.fandom.com/wiki/Category:Star_Fortresses"
+revision: 15198792
+archived: 2026-12-22
+categories:
+  - "[[Category - Orbital stations]]"
+  - "[[Category - Space stations by class]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Fortresses
+This category is for [[Star Fortress|Star Fortresses]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

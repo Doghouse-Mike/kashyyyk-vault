@@ -1,8 +1,8 @@
 ---
 title: "Vader's Triumph"
 source: "https://starwars.fandom.com/wiki/Vader's_Triumph"
-revision: 14748640
-archived: 2026-12-03
+revision: 15895564
+archived: 2026-12-21
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Comics that need plot summary]]"
@@ -31,6 +31,7 @@ tags:
 ### Collected in
 
 - [[LEGO Star Wars 103|*LEGO Star Wars* 103]]
+- *[[LEGO Star Wars Comic 33 - Eiskalte Action!|LEGO Star Wars Comic 33: Eiskalte Action!]]*
 
 ## Appearances
 

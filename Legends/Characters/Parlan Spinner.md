@@ -1,8 +1,8 @@
 ---
 title: "Parlan Spinner"
 source: "https://starwars.fandom.com/wiki/Parlan_Spinner"
-revision: 15786345
-archived: 2026-12-02
+revision: 15893720
+archived: 2026-12-21
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Humans]]"
@@ -382,6 +382,6 @@ Parlan Spinner was first developed by [[John Jackson Miller]] as one of the two 
 [^4]: Email from [[John Jackson Miller]] on [[October 19]], [[2013]] — Used with permission
 [^Spiral-4-5]: [[Lost Tribe of the Sith — Spiral 4|*Lost Tribe of the Sith — Spiral* 4]]
 [^Spiral-5-6]: [[Lost Tribe of the Sith — Spiral 5|*Lost Tribe of the Sith — Spiral* 5]]
-[^Faraway-Star-Wars-Lost-Tribe-of-the-Sith-Spiral-1-7]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
-[^Faraway-8]: [Star Wars: Lost Tribe of the Sith — Spiral #3](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral3.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20121013191601/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral3.html))
-[^Faraway-2-9]: [Star Wars: Lost Tribe of the Sith — Spiral #5](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral5.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20121014112124/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral5.html))
+[^Faraway-Star-Wars-Lost-Tribe-of-the-Sith-Spiral-1-7]: [*Star Wars: Lost Tribe of the Sith – Spiral* #1](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120602040203/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral1.html))
+[^Faraway-8]: [Star Wars: Lost Tribe of the Sith — Spiral #3](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral3.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20121013191601/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral3.html))
+[^Faraway-2-9]: [Star Wars: Lost Tribe of the Sith — Spiral #5](https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral5.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20121014112124/https://www.farawaypress.com/comics/swlosttribeofthesithspiral/swlosttribeofthesithspiral5.html))

@@ -3,8 +3,8 @@ title: "David López"
 aliases:
   - "David Lopez"
 source: "https://starwars.fandom.com/wiki/David_López"
-revision: 15171613
-archived: 2026-12-02
+revision: 15893111
+archived: 2026-12-21
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -50,4 +50,5 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/David_L%C3%B3pez)
+- [français](https://starwars.fandom.com/fr/wiki/David_L%C3%B3pez)
 - [polski](https://www.ossus.pl/biblioteka/David_Lopez)

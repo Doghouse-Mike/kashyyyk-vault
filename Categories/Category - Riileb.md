@@ -1,11 +1,18 @@
 ---
 title: "Category:Riileb"
+aliases:
+  - "Category:Riileb"
+source: "https://starwars.fandom.com/wiki/Category:Riileb"
+revision: 5388637
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Riileb culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Riileb
+This category is for **[[Riileb (species)|Riileb]]**.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

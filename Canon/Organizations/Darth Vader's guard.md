@@ -1,8 +1,8 @@
 ---
 title: "Darth Vader's guard"
 source: "https://starwars.fandom.com/wiki/Darth_Vader's_guard"
-revision: 15820900
-archived: 2026-12-02
+revision: 15896605
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Death trooper units]]"

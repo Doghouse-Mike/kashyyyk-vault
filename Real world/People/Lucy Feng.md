@@ -1,15 +1,15 @@
 ---
 title: "Lucy Feng"
 source: "https://starwars.fandom.com/wiki/Lucy_Feng"
-revision: 15608734
-archived: 2026-12-02
+revision: 15886713
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars sequel trilogy actors]]"
 kind: "People"
 tags:
   - fandom/starwars
 ---
-**Lucy Fong** was an actor for the [[2019]] film *[[Star Wars - Episode IX The Rise of Skywalker|Star Wars: Episode IX The Rise of Skywalker]]*.[^TROS-1] Feng also appeared in *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* as an extra in the [[Brendok coven]].[^Acolyte-2]
+**Lucy Feng** was an actor for the [[2019]] film *[[Star Wars - Episode IX The Rise of Skywalker|Star Wars: Episode IX The Rise of Skywalker]]*.[^TROS-1] Feng also appeared in *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* as an extra in the [[Brendok coven]].[^Acolyte-2]
 
 ## Works
 

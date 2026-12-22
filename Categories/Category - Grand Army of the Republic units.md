@@ -1,15 +1,28 @@
 ---
 title: "Category:Grand Army of the Republic units"
+aliases:
+  - "Category:Grand Army of the Republic units"
+source: "https://starwars.fandom.com/wiki/Category:Grand_Army_of_the_Republic_units"
+revision: 14733369
+archived: 2026-12-21
+categories:
+  - "[[Category - Grand Army of the Republic]]"
+  - "[[Category - Military units and formations of the Galactic Republic by branch]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for **units** in the [[Grand Army of the Republic]].
 
-# Grand Army of the Republic units
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Unidades_del_Gran_Ej%C3%A9rcito_de_la_Rep%C3%BAblica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%93%E1%83%98%E1%83%90%E1%83%93%E1%83%98_%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A5%E1%83%95%E1%83%94%E1%83%93%E1%83%90%E1%83%9C%E1%83%90%E1%83%A7%E1%83%9D%E1%83%A4%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:B%C3%BCy%C3%BCk_Cumhuriyet_Ordusu_birimleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (53)
+## Pages in this category (72)
 
 - [[224th]]
 - [[22nd Air Combat Wing]]
@@ -23,6 +36,25 @@ tags:
 - [[Army Weapons Research Department]]
 - [[Blue Watch]]
 - [[Calm Tree - Legends|Calm Tree/Legends]]
+- [[Category - 212th Attack Battalion units|Category:212th Attack Battalion units]]
+- [[Category - 327th Star Corps units|Category:327th Star Corps units]]
+- [[Category - 501st Legion units (Galactic Republic)|Category:501st Legion units (Galactic Republic)]]
+- [[Category - Coruscant Guard|Category:Coruscant Guard]]
+- [[Category - Galactic Republic Special Forces units|Category:Galactic Republic Special Forces units]]
+- [[Category - Grand Army of the Republic battalions|Category:Grand Army of the Republic battalions]]
+- [[Category - Grand Army of the Republic brigades|Category:Grand Army of the Republic brigades]]
+- [[Category - Grand Army of the Republic companies|Category:Grand Army of the Republic companies]]
+- [[Category - Grand Army of the Republic corps|Category:Grand Army of the Republic corps]]
+- [[Category - Grand Army of the Republic divisions|Category:Grand Army of the Republic divisions]]
+- [[Category - Grand Army of the Republic garrisons|Category:Grand Army of the Republic garrisons]]
+- [[Category - Grand Army of the Republic legions|Category:Grand Army of the Republic legions]]
+- [[Category - Grand Army of the Republic platoons|Category:Grand Army of the Republic platoons]]
+- [[Category - Grand Army of the Republic regiments|Category:Grand Army of the Republic regiments]]
+- [[Category - Grand Army of the Republic squadrons|Category:Grand Army of the Republic squadrons]]
+- [[Category - Grand Army of the Republic squads|Category:Grand Army of the Republic squads]]
+- [[Category - Grand Army of the Republic Systems Armies|Category:Grand Army of the Republic Systems Armies]]
+- [[Category - Republic Mobile Surgical Units|Category:Republic Mobile Surgical Units]]
+- [[Category - Sector Armies|Category:Sector Armies]]
 - [[Chiata's unit]]
 - [[Citadel strike team]]
 - [[Clone Intelligence]]

@@ -1,11 +1,18 @@
 ---
 title: "Category:Lazerian IV locations"
+aliases:
+  - "Category:Lazerian IV locations"
+source: "https://starwars.fandom.com/wiki/Category:Lazerian_IV_locations"
+revision: 14928011
+archived: 2026-12-22
+categories:
+  - "[[Category - Lazerian system locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lazerian IV locations
+Locations on the planet of [[Lazerian IV]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

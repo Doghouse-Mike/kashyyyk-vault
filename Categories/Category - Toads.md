@@ -1,11 +1,15 @@
 ---
 title: "Category:Toads"
+aliases:
+  - "Category:Toads"
+source: "https://starwars.fandom.com/wiki/Category:Toads"
+revision: 9714365
+archived: 2026-12-22
+categories:
+  - "[[Category - Amphibians]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Toads
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

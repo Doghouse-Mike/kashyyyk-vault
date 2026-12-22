@@ -1,8 +1,8 @@
 ---
 title: "Scorched"
 source: "https://starwars.fandom.com/wiki/Scorched"
-revision: 15551381
-archived: 2026-12-03
+revision: 15895381
+archived: 2026-12-21
 categories:
   - "[[Category - 2016 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -66,7 +66,7 @@ Characters
 
 Organisms
 
-| - [[Lion]] (Mentioned only) (First identified as lion)   - [[Pamarthen lion]] (First mentioned) - [[Lizard]] |
+| - [[Crow]] (Mentioned only) - [[Lion]] (Mentioned only) (First identified as lion)   - [[Pamarthen lion]] (First mentioned) - [[Lizard]] |
 | --- |
 
 Events

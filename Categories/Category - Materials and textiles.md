@@ -1,15 +1,27 @@
 ---
 title: "Category:Materials and textiles"
+aliases:
+  - "Category:Materials and textiles"
+source: "https://starwars.fandom.com/wiki/Category:Materials_and_textiles"
+revision: 13534992
+archived: 2026-12-22
+categories:
+  - "[[Category - Products]]"
+  - "[[Category - Substances by use]]"
+kind: "Substances"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for materials and textiles.
 
-# Materials and textiles
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%A1%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%A5%E1%83%A1%E1%83%9D%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Materyal_ve_tekstiller)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (300)
+## Pages in this category (312)
 
 - [[Adesote fabric]]
 - [[Adobe]]
@@ -38,6 +50,17 @@ tags:
 - [[Cargo netting]]
 - [[Carpet]]
 - [[Carpet - Legends|Carpet/Legends]]
+- [[Category - Adhesives|Category:Adhesives]]
+- [[Category - Blankets|Category:Blankets]]
+- [[Category - Knots|Category:Knots]]
+- [[Category - Leather and hides|Category:Leather and hides]]
+- [[Category - Lightsaber-resistant materials|Category:Lightsaber-resistant materials]]
+- [[Category - Linens|Category:Linens]]
+- [[Category - Naboo textiles|Category:Naboo textiles]]
+- [[Category - Rugs and carpets|Category:Rugs and carpets]]
+- [[Category - Silks|Category:Silks]]
+- [[Category - Tree barks and woods|Category:Tree barks and woods]]
+- [[Category - Wools|Category:Wools]]
 - [[Cello-plast]]
 - [[Ceramic]]
 - [[Ceramite]]
@@ -207,6 +230,7 @@ tags:
 - [[Polyskin]]
 - [[Polythin]]
 - [[Polyweave]]
+- [[Porceplast]]
 - [[Potolli-weave fabric]]
 - [[Putty]]
 - [[Qashmel]]

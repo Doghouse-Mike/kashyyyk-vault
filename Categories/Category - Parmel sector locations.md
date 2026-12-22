@@ -1,19 +1,29 @@
 ---
 title: "Category:Parmel sector locations"
+aliases:
+  - "Category:Parmel sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Parmel_sector_locations"
+revision: 14866609
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Parmel sector locations
+Locations in the [[Parmel sector - Legends|Parmel sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (34)
+## Pages in this category (37)
 
 - [[Aris Minor system]]
 - [[Aris Minor system - Legends|Aris Minor system/Legends]]
 - [[Aris V]]
+- [[Category - Hintis system locations|Category:Hintis system locations]]
+- [[Category - Kallistas locations|Category:Kallistas locations]]
+- [[Category - Turak IV locations|Category:Turak IV locations]]
 - [[Fobaris]]
 - [[Fobaris system]]
 - [[Fobaris system asteroid field]]

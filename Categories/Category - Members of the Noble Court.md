@@ -1,11 +1,18 @@
 ---
 title: "Category:Members of the Noble Court"
+aliases:
+  - "Category:Members of the Noble Court"
+source: "https://starwars.fandom.com/wiki/Category:Members_of_the_Noble_Court"
+revision: 7853330
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - Uprising individuals]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Members of the Noble Court
+Individuals who were members of the [[Noble Court]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

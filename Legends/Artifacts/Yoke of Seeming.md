@@ -1,8 +1,8 @@
 ---
 title: "Yoke of Seeming"
 source: "https://starwars.fandom.com/wiki/Yoke_of_Seeming"
-revision: 15781170
-archived: 2026-12-03
+revision: 15893607
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith artifacts]]"
@@ -48,7 +48,7 @@ Much later, [[Haazen]] acquired it and installed it as one of his cybernetic par
 
 ## External links
 
-- [*Star Wars: Knights of the Old Republic #33*](https://www.farawaypress.com/comics/swknights/swkotor33.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211141737/https://www.farawaypress.com/comics/swknights/swkotor33.html))
+- [*Star Wars: Knights of the Old Republic #33*](https://www.farawaypress.com/comics/swknights/swkotor33.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211141737/https://www.farawaypress.com/comics/swknights/swkotor33.html))
 
 In other languages
 

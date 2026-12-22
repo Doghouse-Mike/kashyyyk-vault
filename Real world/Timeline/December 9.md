@@ -3,8 +3,8 @@ title: "December 9"
 aliases:
   - "Dec 9"
 source: "https://starwars.fandom.com/wiki/December_9"
-revision: 15694053
-archived: 2026-12-02
+revision: 15891833
+archived: 2026-12-21
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -31,7 +31,7 @@ tags:
 - [[2022]] – "[[Snare (short story)|Snare]]" published
 - [[2025]] – *[[Star Wars - Young Jedi Adventures—The Training Sessions|Star Wars: Young Jedi Adventures—The Training Sessions]]* published.
 - 2025 – [[Star Wars Insider 235|*Star Wars Insider* 235]] published.
-- [[2026]] – [[The Book of Boba Fett 7|*The Book of Boba Fett* 7]] to be published.
+- [[2026]] – [[The Book of Boba Fett 7|*The Book of Boba Fett* 7]] published.
 
 ## Notes and references
 

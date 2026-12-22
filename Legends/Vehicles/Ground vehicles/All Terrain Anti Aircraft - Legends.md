@@ -9,8 +9,8 @@ aliases:
   - "All terrain anti-aircraft"
   - "Heavy All Terrain Anti-Aircraft"
 source: "https://starwars.fandom.com/wiki/All_Terrain_Anti_Aircraft/Legends"
-revision: 15872385
-archived: 2026-12-02
+revision: 15902437
+archived: 2026-12-21
 categories:
   - "[[Category - AT-series models]]"
   - "[[Category - Legends articles]]"

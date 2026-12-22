@@ -1,15 +1,36 @@
 ---
 title: "Category:Star systems"
+aliases:
+  - "Category:Star systems"
+source: "https://starwars.fandom.com/wiki/Category:Star_systems"
+revision: 15682611
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects by type]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Star system|star systems]].
 
-# Star systems
+- # — [[Category - LEGO content|Category:LEGO content]]
+- \* — canceled/cut content
+- Ć — [[Category - Cut content from Star Wars drafts|Category:Cut content from Star Wars drafts]]
+- Ĺ — [[Category - Legends locations with canon-only grid coordinates|Category:Legends locations with canon-only grid coordinates]]
+- Ú — [[Category - Locations unlisted in the Appendix|Category:Locations unlisted in the Appendix]]
+- Ý — [[Category - Articles from unlicensed sources|Category:Articles from unlicensed sources]]
+- Ź — *[[Star Wars - Visions|Star Wars: Visions]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Systeme)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Sistemas_estelares)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Y%C4%B1ld%C4%B1z_sistemleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (143)
+## Pages in this category (149)
 
 - [[244Core system]]
 - [[Abrion system]]
@@ -35,6 +56,12 @@ tags:
 - [[Butler system]]
 - [[Calzag system]]
 - [[Carpurnal system]]
+- [[Category - Multiple star systems|Category:Multiple star systems]]
+- [[Category - Star system groups|Category:Star system groups]]
+- [[Category - Star system types|Category:Star system types]]
+- [[Category - Star systems by affiliation|Category:Star systems by affiliation]]
+- [[Category - Star systems by designation|Category:Star systems by designation]]
+- [[Category - Star systems by region|Category:Star systems by region]]
 - [[Chommell system]]
 - [[Cina system]]
 - [[Criterun system]]

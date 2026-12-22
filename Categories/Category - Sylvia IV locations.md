@@ -1,11 +1,17 @@
 ---
 title: "Category:Sylvia IV locations"
+aliases:
+  - "Category:Sylvia IV locations"
+source: "https://starwars.fandom.com/wiki/Category:Sylvia_IV_locations"
+revision: 15678741
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sylvia IV locations
+This category is for locations on [[Sylvia IV]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

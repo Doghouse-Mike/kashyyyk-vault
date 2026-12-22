@@ -1,8 +1,8 @@
 ---
 title: "Byss throne room"
 source: "https://starwars.fandom.com/wiki/Byss_throne_room"
-revision: 15885339
-archived: 2026-12-02
+revision: 15887221
+archived: 2026-12-21
 categories:
   - "[[Category - Byss locations]]"
   - "[[Category - Canon articles]]"
@@ -42,7 +42,7 @@ A **throne room** associated with [[Darth Sidious|Sheev Palaptine]]—the [[Gala
 
 The Byss throne room as seen in *Star Wars: Dark Empire*
 
-The throne room appeared in the current *[[Star Wars]]* [[Canon|canon]] in [[The Fall of Kylo Ren 5|*The Fall of Kylo Ren* 5]], the fifth issue of [[Star Wars comic books|comic book]] miniseries *[[Star Wars - The Fall of Kylo Ren|Star Wars: The Fall of Kylo Ren]]*, which was written by [[Charles Soule]], pencilled and inked by [[Will Sliney]], lettered by [[Joe Caramagna]], colored by [[Guru-eFX]], edited by [[Mark Paniccia]], and published by [[Marvel Comics]] on [[December 2]], [[2026]].[^Marvel-5] In the [[Imperial throne room (Byss Citadel)|throne room]] was originally introduced in the [[Star Wars Legends|*Star Wars* Legends]] continuity in *[[Dark Empire 2]]*, the second issue of the comic book series *[[Star Wars - Dark Empire|Star Wars: Dark Empire]]*,[^Dark-Empire-2-6] which was written by [[Tom Veitch]], pencilled by [[Cam Kennedy]],[^Marvel2-7] lettered by [[Todd Klein]], edited by [[Barbara Kesel]], and published by [[Dark Horse Comics]][^Dark-Empire-2-6] on [[February 18]], [[1992]][^Marvel2-7]
+The throne room appeared in the current *[[Star Wars]]* [[Canon|canon]] in [[The Fall of Kylo Ren 5|*The Fall of Kylo Ren* 5]], the fifth issue of [[Star Wars comic books|comic book]] miniseries *[[Star Wars - The Fall of Kylo Ren|Star Wars: The Fall of Kylo Ren]]*, which was written by [[Charles Soule]], pencilled and inked by [[Will Sliney]], lettered by [[Joe Caramagna]], colored by [[Guru-eFX]], edited by [[Mark Paniccia]], and published by [[Marvel Comics]] on [[December 2]], [[2026]].[^Marvel-5] The [[Imperial throne room (Byss Citadel)|throne room]] was originally introduced in the [[Star Wars Legends|*Star Wars* Legends]] continuity in *[[Dark Empire 2]]*, the second issue of the comic book series *[[Star Wars - Dark Empire|Star Wars: Dark Empire]]*,[^Dark-Empire-2-6] which was written by [[Tom Veitch]], pencilled by [[Cam Kennedy]],[^Marvel2-7] lettered by [[Todd Klein]], edited by [[Barbara Kesel]], and published by [[Dark Horse Comics]][^Dark-Empire-2-6] on [[February 18]], [[1992]][^Marvel2-7]
 
 ## Appearances
 

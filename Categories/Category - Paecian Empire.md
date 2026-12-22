@@ -1,11 +1,13 @@
 ---
 title: "Category:Paecian Empire"
+aliases:
+  - "Category:Paecian Empire"
+source: "https://starwars.fandom.com/wiki/Category:Paecian_Empire"
+revision: 12043670
+archived: 2026-12-22
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Paecian Empire
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

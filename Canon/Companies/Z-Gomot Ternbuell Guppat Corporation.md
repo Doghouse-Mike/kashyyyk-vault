@@ -1,8 +1,8 @@
 ---
 title: "Z-Gomot Ternbuell Guppat Corporation"
 source: "https://starwars.fandom.com/wiki/Z-Gomot_Ternbuell_Guppat_Corporation"
-revision: 15057979
-archived: 2026-12-03
+revision: 15905271
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Vehicle manufacturing companies]]"
@@ -40,9 +40,10 @@ Z-Gomot Ternbuell Guppat Corporation were first mentioned in the *[[Star Wars Le
 
 In other languages
 
+- [español](https://starwars.fandom.com/es/wiki/Corporaci%C3%B3n_Z-Gomot_Ternbuell_Guppat)
 - [français](https://starwars.fandom.com/fr/wiki/Corporation_Z-Gomot_Ternbuell_Guppat)
 - [日本語](https://starwars.fandom.com/ja/wiki/Z%E3%82%B4%E3%83%BC%E3%83%A2%E3%83%83%E3%83%88%E3%83%BB%E3%82%BF%E3%83%BC%E3%83%B3%E3%83%96%E3%82%A8%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%91%E3%83%83%E3%83%88%E7%A4%BE)
 - [polski](https://www.ossus.pl/biblioteka/Z-Gomot_Ternbuell_Guppat_Corporation)
 
 - Related categories:
-- Z-Gomot Ternbuell Guppat Corporation products
+- [[Category - Z-Gomot Ternbuell Guppat Corporation products|Z-Gomot Ternbuell Guppat Corporation products]]

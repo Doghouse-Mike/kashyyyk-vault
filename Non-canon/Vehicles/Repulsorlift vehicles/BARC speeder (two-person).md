@@ -1,24 +1,29 @@
 ---
 title: "BARC speeder (two-person)"
 source: "https://starwars.fandom.com/wiki/BARC_speeder_(two-person)"
-revision: 15686630
-archived: 2026-12-02
+revision: 15900526
+archived: 2026-12-21
 categories:
   - "[[Category - LEGO set content]]"
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Speeder bike models]]"
   - "[[Category - Vehicle classes of the Galactic Republic]]"
+counterpart: "[[Republic speeder bike]]"
 affiliation:
+  - "[[Galactic Republic - Legends]]"
   - "[[Grand Army of the Republic - Legends]]"
 type: "Repulsorcraft"
 armament:
-  - "Two pairs of blaster cannons"
+  - "Blaster cannons (4)"
+  - "Ion cannons (2)"
 crew: "Pilot (1); Gunner (1)"
 continuity: "Non-canon"
 kind: "Repulsorlift vehicles"
 tags:
   - fandom/starwars
 ---
+**Other version:** [[Republic speeder bike|Canon]]
+
 > [!infobox|repulsorlift-vehicle] BARC speeder
 > ![CloneSpeeder-LEGO|250](https://static.wikia.nocookie.net/starwars/images/8/83/CloneSpeeder-LEGO.jpg/revision/latest/scale-to-width-down/800)
 >
@@ -27,32 +32,31 @@ tags:
 > | **Production information** | |
 > | Type | [[Repulsorcraft - Legends\|Repulsorcraft]][^LEGO-1] |
 > | **Technical specifications** | |
-> | Engine unit(s) | Turbine [[Engine - Legends\|engine]][^Visual-Dictionary-2] |
-> | Armament | Two pairs of [[Blaster cannon - Legends\|blaster cannons]][^LEGO-1] |
+> | Engine unit(s) | [[Turbine - Legends\|Turbine]] [[Engine - Legends\|engine]][^Visual-Dictionary-2] |
+> | Armament | • [[Blaster cannon - Legends\|Blaster cannons]] (4)[^Visual-Dictionary-2]<br>• [[Ion cannon - Legends\|Ion cannons]] (2)[^Visual-Dictionary-2] |
 > | Crew | • [[Pilot - Legends\|Pilot]] (1)[^LEGO-1]<br>• [[Gunner - Legends\|Gunner]] (1)[^LEGO-1] |
 > | **Usage** | |
-> | Affiliation | [[Grand Army of the Republic - Legends\|Grand Army of the Republic]][^LEGO-1] |
+> | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]][^Visual-Dictionary-2]<br>• [[Grand Army of the Republic - Legends\|Grand Army of the Republic]][^Visual-Dictionary-2] |
 
-A two-[[Pilot - Legends|pilot]] **BARC speeder** was utilized by [[Galactic Republic - Legends|Galactic Republic]] [[Clone trooper - Legends|clone troopers]] during the [[Clone Wars - Legends|Clone Wars]].[^LEGO-1] Like the regular [[BARC speeder - Legends|BARC speeder]] which was used by the [[Grand Army of the Republic - Legends|Grand Army of the Republic]], it had a turbine [[Engine - Legends|engine]].[^Visual-Dictionary-2]
-
-The two-person speeder had two main differences from the BARC [[Speeder bike - Legends|speeder]]: instead of seating just one driver, it was capable of seating an additional tail [[Gunner - Legends|gunner]] in the space behind the pilot's seat who carried a personal [[Blaster - Legends|blaster]]. The two pairs of [[Blaster cannon - Legends|blaster cannons]] of the speeder were in front of the driver on the bottom of the speeder, while the original BARC speeder's cannons were behind the driver.[^LEGO-1]
+A two-person **BARC speeder** was utilized by the [[Grand Army of the Republic - Legends|Grand Army of the Republic]] during the [[Clone Wars - Legends|Clone Wars]],[^Visual-Dictionary-2] a [[Galaxy - Legends|galactic]] conflict fought between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] from [[22 BBY - Legends|22 BBY]] to [[19 BBY - Legends|19 BBY]].[^New-Essential-Chronology-3] Unlike the standard [[BARC speeder - Legends|BARC speeder]], which only carried its [[Pilot - Legends|pilot]],[^BARC-speeder-DB-4] the two-person model allowed a rear facing [[Gunner - Legends|gunner]] in the space behind the pilot's seat. The [[Repulsorcraft - Legends|repulsorcraft]] was propelled by an [[Turbine - Legends|turbine]] [[Engine - Legends|engine]]. Armed with four [[Blaster cannon - Legends|blaster cannons]]—two pairs on each side—and two [[Ion cannon - Legends|ion cannons]], the [[Speeder bike - Legends|speeder bike]] was often used to escort [[Gunship - Legends|gunships]] that were carrying important passengers.[^Visual-Dictionary-2] At one point during the war, a pair of [[Clone trooper - Legends|clone troopers]] rode once such [[Speeder - Legends|speeder]] through a [[Jungle - Legends|jungle]] environment.[^LEGO-1]
 
 ## Behind the scenes
 
-The BARC speeder comes from the [[Lucas Licensing|licenced]] [[LEGO Star Wars|LEGO *Star Wars*]] *Clone Troopers Battle Pack* toyset, released in [[2007]] as part of their [[Star Wars - Episode III Revenge of the Sith|*Revenge of the Sith*]] toy line. The speeder model differs from the one that was used during the Clone Wars, with the two main differences mentioned above.[^LEGO-1] The set is also included in [[2014]]'s *[[LEGO Star Wars - The Visual Dictionary - Updated and Expanded|LEGO Star Wars: The Visual Dictionary: Updated and Expanded]]*, written by [[Simon Beecroft]] with additional text by [[Jason Fry]].[^Visual-Dictionary-2] The [[2017]] source book release *[[Ultimate LEGO Star Wars]]* calls set "Republic Speeder Bike" and contains basic description of the vehicle.[^ultimate-3]
+The two-person BARC speeder was introduced as simply a "speeder" in the [[2007]] [[LEGO Star Wars|LEGO *Star Wars*]] set [7655 Clone Troopers Battle Pack](https://brickipedia.fandom.com/wiki/7655_Clone_Troopers_Battle_Pack).[^LEGO-1] The speeder was later identified as a "BARC speeder" in *[[Ultimate Sticker Collection - LEGO Star Wars|Ultimate Sticker Collection: LEGO Star Wars]]*, [[2011]] activity book written by [[Shari Last]].[^Ultimate-Sticker-5]
 
 ## Sources
 
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [7655 Clone Troopers Battle Pack](https://brickipedia.fandom.com/wiki/7655_Clone_Troopers_Battle_Pack)) (First pictured)
-- *[[Ultimate Sticker Collection - LEGO Star Wars|Ultimate Sticker Collection: LEGO Star Wars]]*
+- *[[Ultimate Sticker Collection - LEGO Star Wars|Ultimate Sticker Collection: LEGO Star Wars]]* (First identified as BARC speeder)
 - *[[LEGO Star Wars - The Visual Dictionary - Updated and Expanded|LEGO Star Wars: The Visual Dictionary: Updated and Expanded]]*
-- [[Ultimate LEGO Star Wars|*Ultimate* LEGO *Star Wars*]]
 
 ## Notes and references
 
 [^LEGO-1]: [Star Wars Clone Troopers Battle Pack](https://web.archive.org/web/20080607120642/https://starwars.lego.com/en-us/products/classic/7655.aspx) on [[The LEGO Group|LEGO]]'s [official website](https://www.lego.com)  ([original link](https://starwars.lego.com/en-us/products/classic/7655.aspx) is obsolete)
 [^Visual-Dictionary-2]: *[[LEGO Star Wars - The Visual Dictionary - Updated and Expanded|LEGO Star Wars: The Visual Dictionary: Updated and Expanded]]*
-[^ultimate-3]: [[Ultimate LEGO Star Wars|*Ultimate* LEGO *Star Wars*]]
+[^New-Essential-Chronology-3]: *[[The New Essential Chronology]]*
+[^BARC-speeder-DB-4]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [BARC speeder](https://web.archive.org/web/20100308113826/http://starwars.com/databank/vehicle/barcspeeder/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/vehicle/barcspeeder/index.html) is defunct)
+[^Ultimate-Sticker-5]: *[[Ultimate Sticker Collection - LEGO Star Wars|Ultimate Sticker Collection: LEGO Star Wars]]*
 
 ## External links
 

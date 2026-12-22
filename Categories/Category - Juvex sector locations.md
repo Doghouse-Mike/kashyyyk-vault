@@ -1,11 +1,18 @@
 ---
 title: "Category:Juvex sector locations"
+aliases:
+  - "Category:Juvex sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Juvex_sector_locations"
+revision: 14881703
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Mid Rim locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Juvex sector locations
+Locations in the [[Juvex sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

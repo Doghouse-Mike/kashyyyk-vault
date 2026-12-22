@@ -1,15 +1,30 @@
 ---
 title: "Category:Mining companies"
+aliases:
+  - "Category:Mining companies"
+source: "https://starwars.fandom.com/wiki/Category:Mining_companies"
+revision: 12829733
+archived: 2026-12-22
+categories:
+  - "[[Category - Companies by industry]]"
+  - "[[Category - Mining]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category for mining companies.
 
-# Mining companies
+See also [[Category - Mining areas|Category:Mining areas]].
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Compa%C3%B1%C3%ADas_mineras)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%9B%E1%83%97%E1%83%9D_%E1%83%99%E1%83%9D%E1%83%9B%E1%83%9E%E1%83%90%E1%83%9C%E1%83%98%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Madencilik_%C5%9Firketleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (172)
+## Pages in this category (175)
 
 - [[A'roFilter]]
 - [[Abafar Extraction Conglomerate]]
@@ -30,8 +45,11 @@ tags:
 - [[Calrissian-Nunb Mines]]
 - [[Canyon Mining Facility]]
 - [[Carbonite Guild]]
+- [[Category - Atrakenite Guild of Miners|Category:Atrakenite Guild of Miners]]
+- [[Category - Tagge Corporation|Category:Tagge Corporation]]
 - [[Central Ridge Mining Company]]
 - [[Champalan Imperial Mineral Extraction Initiative]]
+- [[Charity Cadmium Corporation]]
 - [[Cloud City Miner's Guild]]
 - [[Con Star Mining Corporation]]
 - [[Copora-Tech]]

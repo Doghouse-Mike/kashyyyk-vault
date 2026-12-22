@@ -1,8 +1,8 @@
 ---
 title: "Battle of Eriadu"
 source: "https://starwars.fandom.com/wiki/Battle_of_Eriadu"
-revision: 15873311
-archived: 2026-12-02
+revision: 15888829
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 228 BBY]]"
   - "[[Category - Battles of the Invasion of Eriadu]]"
@@ -13,6 +13,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|battle300] Battle of Eriadu
+> ![EriaduDefensesStreetFight-2023THRA14|250](https://static.wikia.nocookie.net/starwars/images/b/bb/EriaduDefensesStreetFight-2023THRA14.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | Previous | [[Mrala-Talisola Wedding]][^The-Wedding-Spectacular-1] |

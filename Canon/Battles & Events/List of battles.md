@@ -4,8 +4,8 @@ aliases:
   - "Battle"
   - "War"
 source: "https://starwars.fandom.com/wiki/List_of_battles"
-revision: 15884555
-archived: 2026-12-02
+revision: 15900973
+archived: 2026-12-21
 categories:
   - "[[Category - Battles]]"
   - "[[Category - Canon articles]]"
@@ -289,7 +289,7 @@ This is a **list of known battles, wars, disputes, and other deadly conflicts**,
   - [[Plan to kidnap Chancellor Palpatine]]
 - [[20 BBY]] – [[Battle of Dathomir]]
 - [[20 BBY]] – [[Battle of Hypori]]
-- [[20 BBY]] – [[Safe cargo objective]]
+- [[20 BBY]] – [[Job on Quarzite]]
 - [[20 BBY]] – [[Mission to Lotho Minor]]
 - [[20 BBY]] – [[Massacre on Raydonia]]
   - [[Skirmish above Raydonia]]
@@ -306,7 +306,7 @@ This is a **list of known battles, wars, disputes, and other deadly conflicts**,
 - [[20 BBY]] – [[Invasion of Florrum]]
 - [[20 BBY]] – [[Battle over an unidentified astronomical object]]
 - [[20 BBY]] – [[Mission to steal a Separatist encryption module]]
-- [[20 BBY]] – [[Escape from Abafar]]
+- [[20 BBY]] – [[Mission on Abafar|Escape from Abafar]]
 - [[20 BBY]] – [[Carida incident (2)|Carida incident]]
 - [[20 BBY]] – [[Duel at unidentified Outer Rim spaceport]]
 - [[20 BBY]] – [[Battle of Alamass]]
@@ -528,7 +528,7 @@ This is a **list of known battles, wars, disputes, and other deadly conflicts**,
 
 ### Early rebellion against the Empire
 
-- [[19 BBY]] or [[18 BBY]] – [[Occupation of Umbara|Rebellion on Umbara]]
+- [[19 BBY]] or [[18 BBY]] – [[Occupation of Umbara]]
 - [[18 BBY]] – [[Invasion of Mon Cala]]\*
   - [[Battle of Dac City]]\*
   - [[Attack on Bergon's sky-base]]
@@ -1083,6 +1083,7 @@ This is a **list of known battles, wars, disputes, and other deadly conflicts**,
 - [[34 ABY]] - [[Mission to Minfar|Battle of Minfar]]
 - [[34 ABY]] - [[Mission to Garel (Resistance)|Mission to Garel]]
 - [[35 ABY]] - [[Search for Exegol]]
+  - [[35 ABY]] – [[Mission to Jakku (Kylo Ren)|Mission to Jakku]]
   - [[35 ABY]] – [[Mission to Mustafar (First Order)|Mission to Mustafar]]
 - [[35 ABY]] – [[Mission to Sinta Glacier Colony]]
 - [[35 ABY]] – [[Mission to Pasaana (Resistance)|Mission to Pasaana]]

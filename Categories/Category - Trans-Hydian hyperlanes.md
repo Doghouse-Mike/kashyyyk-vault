@@ -1,21 +1,29 @@
 ---
 title: "Category:Trans-Hydian hyperlanes"
+aliases:
+  - "Category:Trans-Hydian hyperlanes"
+source: "https://starwars.fandom.com/wiki/Category:Trans-Hydian_hyperlanes"
+revision: 14925474
+archived: 2026-12-22
+categories:
+  - "[[Category - Hyperlanes by region]]"
+  - "[[Category - Trans-Hydian Borderlands locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trans-Hydian hyperlanes
+This category is for [[Hyperspace route|hyperlanes]] located in the [[Trans-Hydian Borderlands]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (41)
+## Pages in this category (42)
 
 - [[Ardan Cross]]
 - [[Authority Arc]]
 - [[Authority Guardian Corridor]]
 - [[Braxant Run - Legends|Braxant Run/Legends]]
 - [[Bronsoon–Maridun hyperspace route]]
+- [[Category - Gordian Reach hyperlanes|Category:Gordian Reach hyperlanes]]
 - [[Celanon Spur - Legends|Celanon Spur/Legends]]
 - [[Daragon Trail]]
 - [[Demigue Terror]]

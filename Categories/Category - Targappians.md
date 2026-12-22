@@ -1,11 +1,17 @@
 ---
 title: "Category:Targappians"
+aliases:
+  - "Category:Targappians"
+source: "https://starwars.fandom.com/wiki/Category:Targappians"
+revision: 8110548
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Targappians
+[[Targappian]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

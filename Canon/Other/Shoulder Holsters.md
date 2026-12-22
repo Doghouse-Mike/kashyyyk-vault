@@ -1,8 +1,8 @@
 ---
 title: "Shoulder Holsters"
 source: "https://starwars.fandom.com/wiki/Shoulder_Holsters"
-revision: 15637520
-archived: 2026-12-03
+revision: 15889245
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Holsters and scabbards]]"
@@ -24,3 +24,7 @@ tags:
 
 [^LastCall-1]: *[[Star Wars - Tales from the Galaxy's Edge – Last Call|Star Wars: Tales from the Galaxy's Edge – Last Call]]*
 [^date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]] to [[34 ABY]].
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B7%E3%83%A7%E3%83%AB%E3%83%80%E3%83%BC%E3%83%BB%E3%83%9B%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC)

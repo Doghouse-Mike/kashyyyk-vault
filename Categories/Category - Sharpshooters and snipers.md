@@ -1,17 +1,31 @@
 ---
 title: "Category:Sharpshooters and snipers"
+aliases:
+  - "Category:Sharpshooters and snipers"
+source: "https://starwars.fandom.com/wiki/Category:Sharpshooters_and_snipers"
+revision: 13544836
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by occupation]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals who were skilled sharpshooters or were assigned a role as [[Sniper|sniper]] in a military unit/certain group.
 
-# Sharpshooters and snipers
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Francotiradores)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%95%E1%83%94_%E1%83%9B%E1%83%A1%E1%83%A0%E1%83%9D%E1%83%9A%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98_%E1%83%93%E1%83%90_%E1%83%A1%E1%83%9C%E1%83%90%E1%83%98%E1%83%9E%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Keskin_ni%C5%9Fanc%C4%B1lar)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A1%D1%82%D1%80%D1%96%D0%BB%D1%8C%D1%86%D1%96_%D1%82%D0%B0_%D1%81%D0%BD%D0%B0%D0%B9%D0%BF%D0%B5%D1%80%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (129)
+## Pages in this category (134)
 
 - [[AF-27]]
+- [[Alema Rar]]
 - [[Altuur zok Adon]]
 - [[And-Yees]]
 - [[Antilles (sniper)]]
@@ -28,6 +42,8 @@ tags:
 - [[Borvo (Human)]]
 - [[Carasynthia Dune]]
 - [[Cassian Jeron Andor]]
+- [[Category - Deadeyes|Category:Deadeyes]]
+- [[Category - Imperial sharpshooters|Category:Imperial sharpshooters]]
 - [[Chewbacca]]
 - [[Clone X]]
 - [[Cooker]]
@@ -60,6 +76,7 @@ tags:
 - [[Iella Wessiri Antilles]]
 - [[Imara Vex]]
 - [[Imperial Saboteur]]
+- [[Jaina Solo Fel]]
 - [[Jaing Skirata]]
 - [[Janse]]
 - [[Jas Emari]]
@@ -112,6 +129,7 @@ tags:
 - [[Shadow Fist Marksman]]
 - [[Shenda Mol]]
 - [[Shonn Volta]]
+- [[Sixtat]]
 - [[Smug]]
 - [[Smug - Legends|Smug/Legends]]
 - [[Sniper One]]

@@ -1,11 +1,16 @@
 ---
 title: "Category:Escape pods"
+aliases:
+  - "Category:Escape pods"
+source: "https://starwars.fandom.com/wiki/Category:Escape_pods"
+revision: 15652048
+archived: 2026-12-21
+categories:
+  - "[[Category - Space pods]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Escape pods
+This category is for [[Escape pod|escape pods]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

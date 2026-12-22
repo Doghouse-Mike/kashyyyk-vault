@@ -1,11 +1,22 @@
 ---
 title: "Category:Bears"
+aliases:
+  - "Category:Bears"
+source: "https://starwars.fandom.com/wiki/Category:Bears"
+revision: 13082289
+archived: 2026-12-21
+categories:
+  - "[[Category - Mammals]]"
+  - "[[Category - Predatory creatures]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Bear|bears]].
 
-# Bears
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Osos)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

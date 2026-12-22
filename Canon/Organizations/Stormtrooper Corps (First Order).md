@@ -3,8 +3,8 @@ title: "Stormtrooper Corps (First Order)"
 aliases:
   - "First Order Stormtrooper Corps"
 source: "https://starwars.fandom.com/wiki/Stormtrooper_Corps_(First_Order)"
-revision: 15880946
-archived: 2026-12-03
+revision: 15886526
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - First Order Army organizations]]"
@@ -305,7 +305,7 @@ The Cold War ultimately gave way to the outbreak of the [[First Order-Resistance
 
 Having escaped destruction in the [[Battle of Crait]], the Resistance regrouped on [[Ajan Kloss]] where they gradually rebuilt their forces. Accordingly, its members fought the Stormtrooper Corps on a number of worlds, including [[Mission to Bracca|Bracca]], [[Mission to Corellia|Corellia]],[^Resistance-Reborn-49] [[Battle of Batuu|Batuu]],[^ROTR-50] and [[Horizon Base]]'s [[Unidentified planet (Horizon Base)|planet]].[^Battle-for-Horizon-Base-51]
 
-![First Order stormtroopers conquered much of the galaxy after Kylo Ren assumed the mantle of Supreme Leader.|250](https://static.wikia.nocookie.net/starwars/images/5/56/Kylo-orders-attack.png/revision/latest/scale-to-width-down/800)
+![First Order stormtroopers conquered much of the galaxy after Kylo Ren assumed the mantle of Supreme Leader.|250](https://static.wikia.nocookie.net/starwars/images/c/cf/KyloOrdersAttack-FollowAndLead.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > First Order stormtroopers conquered much of the galaxy after Kylo Ren assumed the mantle of Supreme Leader.

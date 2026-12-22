@@ -1,13 +1,20 @@
 ---
 title: "Jedi training (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Jedi_training_(disambiguation)"
-revision: 14196709
-archived: 2026-12-02
+revision: 15891974
+archived: 2026-12-21
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
   - fandom/starwars
 ---
+![Luke Skywalker undergoes Jedi training in 3 ABY at the behest of Yoda.|300](https://static.wikia.nocookie.net/starwars/images/a/a8/Acme-YouWillKnow.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Luke Skywalker undergoes Jedi training in 3 ABY at the behest of Yoda.
+
+Luke Skywalker undergoes Jedi training in 3 ABY at the behest of Yoda.
+
 **Jedi training** may refer to one of the following:
 
 ## Canon

@@ -1,11 +1,18 @@
 ---
 title: "Category:Ugorian food"
+aliases:
+  - "Category:Ugorian food"
+source: "https://starwars.fandom.com/wiki/Category:Ugorian_food"
+revision: 4623432
+archived: 2026-12-22
+categories:
+  - "[[Category - Food by culture]]"
+  - "[[Category - Ugor culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ugorian food
+[[Ugor - Legends|Ugorian]] food and beverages.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

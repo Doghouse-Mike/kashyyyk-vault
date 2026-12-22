@@ -1,15 +1,28 @@
 ---
 title: "Category:Lightsaber variations"
+aliases:
+  - "Category:Lightsaber variations"
+source: "https://starwars.fandom.com/wiki/Category:Lightsaber_variations"
+revision: 12378739
+archived: 2026-12-22
+categories:
+  - "[[Category - Lightsabers]]"
+kind: "Weapons"
+weapon_class: "Lightsabers"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+The different types of variations on a standard [[Lightsaber|lightsaber]].
 
-# Lightsaber variations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Variaciones_del_sable_de_luz)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%98%E1%83%9C%E1%83%90%E1%83%97%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%AE%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9C%E1%83%A2%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:I%C5%9F%C4%B1n_k%C4%B1l%C4%B1c%C4%B1_varyantlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (57)
+## Pages in this category (58)
 
 - [[Battle saber]]
 - [[Broadsaber]]
@@ -67,4 +80,5 @@ tags:
 - [[Training lightsaber]]
 - [[Training lightsaber - Legends|Training lightsaber/Legends]]
 - [[Transdimensional lightsaber]]
+- [[Two-piece lightsaber]]
 - [[Unidentified imitation lightsaber]]

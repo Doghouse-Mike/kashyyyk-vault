@@ -1,11 +1,23 @@
 ---
 title: "Category:Czerka employees"
+aliases:
+  - "Category:Czerka employees"
+source: "https://starwars.fandom.com/wiki/Category:Czerka_employees"
+revision: 12273639
+archived: 2026-12-21
+categories:
+  - "[[Category - Businesspeople]]"
+  - "[[Category - Czerka]]"
+  - "[[Category - Individuals by company]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Employees of [[Czerka Arms - Legends|Czerka Corporation]].
 
-# Czerka employees
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Czerka_%C3%A7al%C4%B1%C5%9Fanlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

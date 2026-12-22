@@ -11,8 +11,8 @@ aliases:
   - "Senator Haydel Gorravus"
   - "Senator of Taris"
 source: "https://starwars.fandom.com/wiki/Haydel_Goravvus"
-revision: 15643285
-archived: 2026-12-02
+revision: 15893499
+archived: 2026-12-21
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Legends articles]]"
@@ -148,11 +148,11 @@ In the comics, Goravvus was drawn by [[Brian Ching]] and [[Dustin Weaver]] for t
 [^kotor25-10]: [[Knights of the Old Republic 25|*Knights of the Old Republic* 25]]
 [^kotor46-11]: [[Knights of the Old Republic 46|*Knights of the Old Republic* 46]]
 [^kotor48-12]: [[Knights of the Old Republic 48|*Knights of the Old Republic* 48]]
-[^jjm-23-13]: [*Star Wars: Knights of the Old Republic #23*](https://www.farawaypress.com/comics/swknights/swkotor23.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20160314120433/https://www.farawaypress.com/comics/swknights/swkotor23.html))
-[^jjm-15-14]: [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
+[^jjm-23-13]: [*Star Wars: Knights of the Old Republic #23*](https://www.farawaypress.com/comics/swknights/swkotor23.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20160314120433/https://www.farawaypress.com/comics/swknights/swkotor23.html))
+[^jjm-15-14]: [*Star Wars: Knights of the Old Republic #15*](https://www.farawaypress.com/comics/swknights/swkotor15.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20140221102125/https://www.farawaypress.com/comics/swknights/swkotor15.html))
 [^invasion-15]: "[[The Taris Holofeed - Invasion Edition|The Taris Holofeed: Invasion Edition]]" — [[Knights of the Old Republic 18|*Knights of the Old Republic* 18]]
 [^cswe-16]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Gor-ravvus")
-[^jjm-cg-17]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
+[^jjm-cg-17]: [Star Wars Roleplaying Game: Knights of the Old Republic Campaign Guide](https://www.farawaypress.com/games/swkotorguide.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20200304120414/https://www.farawaypress.com/games/swkotorguide.html))
 
 In other languages
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Taris organizations"
+aliases:
+  - "Category:Taris organizations"
+source: "https://starwars.fandom.com/wiki/Category:Taris_organizations"
+revision: 14943623
+archived: 2026-12-22
+categories:
+  - "[[Category - Organizations by planet]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+  - "[[Category - Tarisian culture]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Taris organizations
+This category is for organizations of [[Taris]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

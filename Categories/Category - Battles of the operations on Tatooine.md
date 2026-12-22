@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of the operations on Tatooine"
+aliases:
+  - "Category:Battles of the operations on Tatooine"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_the_operations_on_Tatooine"
+revision: 15438330
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles of Tatooine]]"
+  - "[[Category - Battles of the Galactic Civil War]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of the operations on Tatooine
+This category is for battles of the [[Operations on Tatooine|operations on Tatooine]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

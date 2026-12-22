@@ -1,18 +1,27 @@
 ---
 title: "Category:Jubilar sector locations"
+aliases:
+  - "Category:Jubilar sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Jubilar_sector_locations"
+revision: 14905537
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Jubilar sector locations
+Locations in the [[Jubilar sector - Legends|Jubilar sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (29)
 
 - [[Ash Moon 1]]
 - [[Ash Moon 1 system]]
+- [[Category - Ash Moon 1 locations|Category:Ash Moon 1 locations]]
 - [[Encrust II]]
 - [[Encrust system]]
 - [[Executioner's Row]]

@@ -1,11 +1,17 @@
 ---
 title: "Category:Neelabi"
+aliases:
+  - "Category:Neelabi"
+source: "https://starwars.fandom.com/wiki/Category:Neelabi"
+revision: 5388632
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Neelabi
+This category is for [[Neelabi (species)|Neelabi]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

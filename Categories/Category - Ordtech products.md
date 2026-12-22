@@ -1,11 +1,16 @@
 ---
 title: "Category:Ordtech products"
+aliases:
+  - "Category:Ordtech products"
+source: "https://starwars.fandom.com/wiki/Category:Ordtech_products"
+revision: 15644331
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ordtech products
+Category for [[Ordtech]]-developed products.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

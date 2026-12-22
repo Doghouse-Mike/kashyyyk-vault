@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Orvax IV quadruped"
 source: "https://starwars.fandom.com/wiki/Unidentified_Orvax_IV_quadruped"
-revision: 15776834
-archived: 2026-12-03
+revision: 15893011
+archived: 2026-12-21
 categories:
   - "[[Category - Creatures of the Outer Rim Territories]]"
   - "[[Category - Creatures of unspecified biology]]"
@@ -44,6 +44,7 @@ A [[Species - Legends|species]] of large, [[Color - Legends|yellow]] **quadruped
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (Picture only)
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]* (Picture only)
 
 ## Notes and references

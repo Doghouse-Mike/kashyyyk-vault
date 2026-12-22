@@ -1,11 +1,22 @@
 ---
 title: "Category:Information brokers"
+aliases:
+  - "Category:Information brokers"
+source: "https://starwars.fandom.com/wiki/Category:Information_brokers"
+revision: 15182714
+archived: 2026-12-22
+categories:
+  - "[[Category - Intelligence members by function]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Information brokers
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Informationsh%C3%A4ndler)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Corredores_de_informaci%C3%B3n)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A1%E1%83%90%E1%83%98%E1%83%9C%E1%83%A4%E1%83%9D%E1%83%A0%E1%83%9B%E1%83%90%E1%83%AA%E1%83%98%E1%83%9D_%E1%83%A8%E1%83%A3%E1%83%90%E1%83%9B%E1%83%90%E1%83%95%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA:%E6%83%85%E5%A0%B1%E3%83%96%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%BC)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Bilgi_simsarlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

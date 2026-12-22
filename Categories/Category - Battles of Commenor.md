@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Commenor"
+aliases:
+  - "Category:Battles of Commenor"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Commenor"
+revision: 15834935
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Commenor system]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Commenor
+Battles, missions, conflicts, etc. on or around [[Commenor]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

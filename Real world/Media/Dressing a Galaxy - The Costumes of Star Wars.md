@@ -4,8 +4,8 @@ aliases:
   - "Dressing a Galaxy: The Costumes of Star Wars"
   - "Dressing a Galaxy"
 source: "https://starwars.fandom.com/wiki/Dressing_a_Galaxy:_The_Costumes_of_Star_Wars"
-revision: 15644184
-archived: 2026-12-02
+revision: 15904834
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Legends media]]"
@@ -101,7 +101,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Clothing - Legends\|Clothing]]   - [[Battle dress - Legends\|Battle dress]]   - [[Cannom collar - Legends\|Cannom collar]] (Picture only)   - [[Flame-colored robes - Legends\|Flame-colored robes]]   - [[Hat - Legends\|Hat/Headdress]]     - [[Shiraya fan headdress - Legends\|Shiraya fan headdress]]   - [[Jedi apparel - Legends\|Jedi apparel]]   - [[Organa's Ceremonial Necklace]]   - [[Parade gown]]   - [[Throne Room Gown - Legends\|Throne Room Gown]] - [[Naboo royal crest - Legends\|Naboo royal crest]] - [[Padmé Amidala's wardrobe - Legends\|Padmé Amidala's wardrobe]] - [[Port master's walking stick]] - [[Sein jewel - Legends\|Sein jewel]] - [[Solloops hairstyles - Legends\|Solloops hairstyles]] (Picture only) - [[Suspensa - Legends\|Suspensa]] - [[Velvet - Legends\|Velvet]] |
+| - [[Clothing - Legends\|Clothing]]   - [[Battle dress - Legends\|Battle dress]]   - [[Cannom collar - Legends\|Cannom collar]] (Picture only)   - [[Flame-colored robes - Legends\|Flame-colored robes]]   - [[Hat - Legends\|Hat/Headdress]]     - [[Kuati turban]]     - [[Shiraya fan headdress - Legends\|Shiraya fan headdress]]   - [[Jedi apparel - Legends\|Jedi apparel]]   - [[Organa's Ceremonial Necklace]] (Picture only)   - [[Parade gown]]   - [[Throne Room Gown - Legends\|Throne Room Gown]] - [[Naboo royal crest - Legends\|Naboo royal crest]] - [[Padmé Amidala's wardrobe - Legends\|Padmé Amidala's wardrobe]] - [[Port master's walking stick]] - [[Sein jewel - Legends\|Sein jewel]] - [[Solloops hairstyles - Legends\|Solloops hairstyles]] (Picture only) - [[Suspensa - Legends\|Suspensa]] - [[Velvet - Legends\|Velvet]] |
 | --- |
 
 ## Sources

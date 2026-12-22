@@ -1,11 +1,19 @@
 ---
 title: "Category:Conservation groups"
+aliases:
+  - "Category:Conservation groups"
+source: "https://starwars.fandom.com/wiki/Category:Conservation_groups"
+revision: 11010301
+archived: 2026-12-21
+categories:
+  - "[[Category - Organizations by type]]"
+  - "[[Category - Scientific projects and programs]]"
+  - "[[Category - Social institutions]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Conservation groups
+This category is for groups that focus on conservation efforts.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

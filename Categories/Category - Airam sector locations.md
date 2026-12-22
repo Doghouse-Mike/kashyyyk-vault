@@ -1,15 +1,22 @@
 ---
 title: "Category:Airam sector locations"
+aliases:
+  - "Category:Airam sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Airam_sector_locations"
+revision: 14894847
+archived: 2026-12-21
+categories:
+  - "[[Category - Locations by sector]]"
+  - "[[Category - Outer Rim Territories locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Airam sector locations
+Locations in the [[Airam sector - Legends|Airam sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (77)
+## Pages in this category (80)
 
 - [[Aiqin 4]]
 - [[Aiqin system]]
@@ -21,6 +28,9 @@ tags:
 - [[Blair Cluster - Legends|Blair Cluster/Legends]]
 - [[Calenz]]
 - [[Calenz - Legends|Calenz/Legends]]
+- [[Category - Mobetta system locations|Category:Mobetta system locations]]
+- [[Category - Squab system locations|Category:Squab system locations]]
+- [[Category - Thelj locations|Category:Thelj locations]]
 - [[Elbra]]
 - [[Elbra system]]
 - [[Elliirad]]

@@ -1,11 +1,19 @@
 ---
 title: "Category:Star Wars Galaxies articles"
+aliases:
+  - "Category:Star Wars Galaxies articles"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Galaxies_articles"
+revision: 15406104
+archived: 2026-12-22
+categories:
+  - "[[Category - Ignored categories for Source Engine traversal]]"
+  - "[[Category - Star Wars Galaxies]]"
+  - "[[Category - Web articles]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Star Wars Galaxies articles
+This category is for web articles related to the [[2003]] [[Star Wars video games|MMORPG]] [[Star Wars Galaxies|*Star Wars Galaxies*]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

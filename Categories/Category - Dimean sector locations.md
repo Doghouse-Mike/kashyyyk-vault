@@ -1,11 +1,19 @@
 ---
 title: "Category:Dimean sector locations"
+aliases:
+  - "Category:Dimean sector locations"
+source: "https://starwars.fandom.com/wiki/Category:Dimean_sector_locations"
+revision: 14902719
+archived: 2026-12-21
+categories:
+  - "[[Category - Expansion Region locations]]"
+  - "[[Category - Locations by sector]]"
+  - "[[Category - The Slice locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Dimean sector locations
+Locations in the [[Dimean sector - Legends|Dimean sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

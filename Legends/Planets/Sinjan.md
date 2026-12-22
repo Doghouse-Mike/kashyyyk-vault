@@ -1,8 +1,8 @@
 ---
 title: "Sinjan"
 source: "https://starwars.fandom.com/wiki/Sinjan"
-revision: 15098117
-archived: 2026-12-02
+revision: 15890241
+archived: 2026-12-21
 categories:
   - "[[Category - Albarrio sector locations]]"
   - "[[Category - Legends articles]]"
@@ -38,7 +38,7 @@ tags:
 
 ## History
 
-The planet was the site of a [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Sinjan Outpost|base]] compromised by an [[Galactic Empire - Legends|Imperial]] [[Espionage droid|espionage droid]].[^SA-2]
+The planet was the site of a [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Sinjan Outpost|base]] compromised by an [[Galactic Empire - Legends|Imperial]] [[Espionage droid - Legends|espionage droid]].[^SA-2]
 
 ## Sources
 

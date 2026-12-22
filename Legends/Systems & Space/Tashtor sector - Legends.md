@@ -3,8 +3,8 @@ title: "Tashtor sector/Legends"
 aliases:
   - "Tashtor sector/Legends"
 source: "https://starwars.fandom.com/wiki/Tashtor_sector/Legends"
-revision: 15189936
-archived: 2026-12-03
+revision: 15891501
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square I-16]]"
@@ -39,10 +39,13 @@ The **Tashtor sector** was a [[Sector - Legends|sector]] located in the southwes
 ## Appearances
 
 - [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]] (Non-[[Canon|canonical]] appearance)
+- [[Star Wars - TIE Fighter Collector's CD-ROM|*Star Wars: TIE Fighter* Collector's CD-ROM]]
+- *[[The Crystal Star]]* (First appearance)
 
 ## Sources
 
-- *[[The Essential Atlas]]* (First mentioned)
+- *[[TIE Fighter Collector's CD-ROM - The Official Strategy Guide|TIE Fighter Collector's CD-ROM: The Official Strategy Guide]]* (Picture only)
+- *[[The Essential Atlas]]* (First identified as Tashtor sector)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 
 ## Notes and references
@@ -55,4 +58,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Sector_Tashtor/Leyendas)
 
 - Related categories:
-- Tashtor sector locations
+- [[Category - Tashtor sector locations|Tashtor sector locations]]

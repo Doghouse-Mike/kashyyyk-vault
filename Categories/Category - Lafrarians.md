@@ -1,11 +1,17 @@
 ---
 title: "Category:Lafrarians"
+aliases:
+  - "Category:Lafrarians"
+source: "https://starwars.fandom.com/wiki/Category:Lafrarians"
+revision: 4436208
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lafrarians
+This category is for members of the [[Lafrarian]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

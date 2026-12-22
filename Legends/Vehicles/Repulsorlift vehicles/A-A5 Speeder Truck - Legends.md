@@ -4,8 +4,8 @@ aliases:
   - "A-A5 Speeder Truck/Legends"
   - "A-A5 heavy speeder truck"
 source: "https://starwars.fandom.com/wiki/A-A5_Speeder_Truck/Legends"
-revision: 14956771
-archived: 2026-12-02
+revision: 15902027
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Speeder truck models]]"

@@ -1,17 +1,28 @@
 ---
 title: "Category:Force rituals"
+aliases:
+  - "Category:Force rituals"
+source: "https://starwars.fandom.com/wiki/Category:Force_rituals"
+revision: 13527699
+archived: 2026-12-21
+categories:
+  - "[[Category - Force powers]]"
+kind: "Religion & Force"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for rituals related to [[The Force - Legends|the Force]].
 
-# Force rituals
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Rituales_de_la_Fuerza)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (21)
+## Pages in this category (22)
 
 - [[Alchaka]]
+- [[Category - Mysteries|Category:Mysteries]]
 - [[Dark illusion]]
 - [[Dream-walking]]
 - [[Dwomutsiqsa]]

@@ -1,8 +1,8 @@
 ---
 title: "Alashan"
 source: "https://starwars.fandom.com/wiki/Alashan"
-revision: 15084249
-archived: 2026-12-02
+revision: 15888989
+archived: 2026-12-21
 categories:
   - "[[Category - Darth Krayt's Galactic Empire planets]]"
   - "[[Category - Legends articles]]"
@@ -41,7 +41,7 @@ tags:
 > | Region | [[Wild Space - Legends\|Wild Space]][^TEA-1] |
 > | System | [[Alashan system - Legends\|Alashan system]][^TEA-1] |
 > | Grid square | J-5[^TEA-1] |
-> | Moons | 3 |
+> | Moons | 3[^World-of-Fire--2] |
 > | **Physical information** | |
 > | Class | Terrestrial |
 > | Points of interest | Ancient ruins |

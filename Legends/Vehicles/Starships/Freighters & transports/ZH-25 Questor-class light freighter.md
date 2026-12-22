@@ -6,8 +6,8 @@ aliases:
   - "ZH-25 Questor"
   - "ZH-25 Questor-class/Legends"
 source: "https://starwars.fandom.com/wiki/ZH-25_Questor-class_light_freighter"
-revision: 15014483
-archived: 2026-12-03
+revision: 15905036
+archived: 2026-12-21
 categories:
   - "[[Category - Freighter classes]]"
   - "[[Category - Legends articles]]"
@@ -16,15 +16,17 @@ counterpart: "[[ZH-25 Questor-class]]"
 type: "Light freighter"
 manufacturer:
   - "[[Starfeld Industries - Legends]]"
-cost: "136,000 credits (new); 89,000 credits (used)"
+cost: "136,000 credits (new); 115,000; 89,000 credits (used)"
 length: "22.4 meters"
 atmo_speed: "850 kmh"
-hyperdrive: "Class 1.0 (primary); Class 12.0 (backup)"
+hyperdrive: "Class 1.0 or 2.0 (primary); Class 12.0 or 15.0 (backup)"
 shielding:
   - "Sirplex P-12 shield generator"
 armament:
   - "(2) Taim & Bak pulse laser cannons"
-crew: "1"
+  - "or"
+  - "(1) Medium laser cannon"
+crew: "1 or 2"
 passengers: "6"
 cargo: "85 metric tons"
 consumables: "3 months"
@@ -46,16 +48,17 @@ tags:
 > | **Production information** | |
 > | Manufacturer | [[Starfeld Industries - Legends\|Starfeld Industries]][^PP-1] |
 > | Type | [[Light freighter - Legends\|Light freighter]][^PP-1] |
-> | Cost | • 136,000 [[Galactic Credit Standard - Legends\|credits]] (new)[^PP-1]<br>• 89,000 credits (used)[^PP-1] |
+> | Cost | • 136,000 [[Galactic Credit Standard - Legends\|credits]] (new)[^PP-1]<br>• 115,000[^FDCR-2]<br>• 89,000 credits (used)[^PP-1] |
 > | **Technical specifications** | |
 > | Length | 22.4 [[Meter - Legends\|meters]][^PP-1] |
-> | Maximum atmospheric speed | 850 [[Kilometer per hour - Legends\|kmh]][^BG-2] |
-> | Engine unit(s) | [[Novaldex - Legends\|Novaldex]] [[JV-74 ion engine]][^SS-3] |
-> | Hyperdrive rating | • Class 1.0 (primary)[^PP-1]<br>• Class 12.0 (backup)[^PP-1] |
-> | Shielding | [[Sirplex - Legends\|Sirplex]] [[P-12 shield generator]][^SS-3] |
-> | Sensor systems | [[SoroSuub Corporation - Legends\|SoroSuub]] sensors[^SS-3] |
-> | Armament | (2) [[Taim & Bak - Legends\|Taim & Bak]] [[Pulse laser cannon\|pulse laser cannons]][^SS-3] |
-> | Crew | 1[^PP-1] |
+> | Maximum atmospheric speed | 850 [[Kilometer per hour - Legends\|kmh]][^BG-3] |
+> | Engine unit(s) | [[Novaldex - Legends\|Novaldex]] [[JV-74 ion engine]][^SS-4] |
+> | Hyperdrive rating | • Class 1.0[^PP-1] or 2.0[^FDCR-2] (primary)<br>• Class 12.0[^PP-1] or 15.0[^FDCR-2] (backup) |
+> | Shielding | [[Sirplex - Legends\|Sirplex]] [[P-12 shield generator]][^SS-4] |
+> | Sensor systems | [[SoroSuub Corporation - Legends\|SoroSuub]] sensors[^SS-4] |
+> | Navigation system | Equipped[^FDCR-2] |
+> | Armament | • (2) [[Taim & Bak - Legends\|Taim & Bak]] [[Pulse laser cannon\|pulse laser cannons]][^SS-4]<br>or<br>• (1) Medium [[Laser cannon - Legends\|laser cannon]][^FDCR-2] |
+> | Crew | 1[^PP-1] or 2[^FDCR-2] |
 > | Passengers | 6[^PP-1] |
 > | Cargo capacity | 85 metric tons[^PP-1] |
 > | Consumables | 3 months[^PP-1] |
@@ -67,7 +70,7 @@ tags:
 > ―[[Starfeld Industries - Legends|Starfeld Industries]] advertisement for the ZH-25
 >
 
-The [[Starfeld Industries - Legends|Starfeld]] **ZH-25 *Questor*-class light freighter** was a light freighter with [[Starfighter - Legends|starfighter]] range.
+The [[Starfeld Industries - Legends|Starfeld]] **ZH-25 *Questor*-class light freighter** was a [[Light freighter - Legends|light freighter]] with [[Starfighter - Legends|starfighter]] range.
 
 ## Characteristics
 
@@ -78,13 +81,17 @@ The [[Starfeld Industries - Legends|Starfeld]] **ZH-25 *Questor*-class light fre
 
 Exterior view of the popular Questor model.
 
-The ZH-25 was inspired by the massive success that the earlier [[Z-10 Seeker-class scout ship|Z-10 Seeker]] model had spawned, and was in many ways an improvement of that model as it provided more cargo space, better life support (involving no less than fifty-five different bio-technologies) and better armaments.
+The ZH-25 was inspired by the massive success that the earlier [[Z-10 Seeker-class scout ship|Z-10 Seeker]] model had spawned, and was in many ways an improvement of that model as it provided more cargo space, better life support (involving no less than fifty-five different bio-technologies) and better armaments. It was Starfeld's debut in the light [[Freighter - Legends|freighter]] field, intended to rival the [[YT-series - Legends|YT-]] and [[YV-series - Legends|YV-series]] ships of [[Corellian Engineering Corporation - Legends|Corellian Engineering Corporation]].[^FDCR-2]
 
-The Questor model was fitted with seventy-five [[Galactic Empire - Legends|Imperial]] [[Mark IV fuel cell|Mark IV fuel cells]], giving it an average endurance of almost three standard months.[^BG-2] Instead of the [[Novaldex - Legends|Novaldex]] [[JV-71 ion engine]] of the Z-10, the ZH-25 was fitted with the more powerful [[JV-74 ion engine]] which had three additional collision tube pairs, but given its relatively larger size and weight, the ZH-25 was slightly slower in sub-light than the Z-10.[^SS-3]
+Seen from above, the ZH-25's [[Hull - Legends|hull]] resembled a pair of [[Binoculars - Legends|binoculars]]. A narrow, hourglass-like central section held a CEC-style [[Cockpit - Legends|cockpit]] at the front and the [[Engine - Legends|engines]] at the rear, while the flanking hull sections housed crew and passenger accommodations, shared spaces and [[Escape pod - Legends|escape pods]]. These quarters were plain but comfortable, meant to ease long [[Hyperspace - Legends|hyperspace]] journeys. Most of the ship's rear length was a large open hold with standard loading gear, supplemented by two cargo pods slung under the hull.[^FDCR-2]
 
-The ZH-25 was armed with twin fire-linked pulse lasers of [[Taim & Bak - Legends|Taim & Bak's]] design, which were located on either side of the main fuselage of the ship near the cargo pods. They only fired to the front of the freighter, but the ship was maneuverable enough to allow the pilot to get into position for a shot.[^BG-2] The ship was also equipped with a [[Sirplex - Legends|Sirplex]] [[P-12 shield generator]].[^SS-3] In addition to the standard armaments, weapons modifications were quite common, one of the most popular ones being forward [[Concussion missile - Legends|concussion missile]] launchers and rear [[Laser cannon - Legends|laser turrets]].[^BG-2]
+The Questor model was fitted with seventy-five [[Galactic Empire - Legends|Imperial]] [[Mark IV fuel cell|Mark IV fuel cells]], giving it an average endurance of almost three [[Standard month - Legends|months]].[^BG-3] Instead of the [[Novaldex - Legends|Novaldex]] [[JV-71 ion engine]] of the Z-10, the ZH-25 was fitted with the more powerful [[JV-74 ion engine]] which had three additional collision tube pairs, but given its relatively larger size and weight, the ZH-25 was slightly slower in sub-light than the Z-10.[^SS-4]
 
-All the improvements came at the cost of the sensor system, as the Questor model was equipped with the slightly weak [[SoroSuub Corporation - Legends|SoroSuub Corporation]] sensor package.[^SS-3]
+In one version, the ZH-25 was armed with twin fire-linked [[Pulse laser cannon|pulse lasers]] of [[Taim & Bak - Legends|Taim & Bak's]] design, which were located on either side of the main fuselage of the ship near the cargo pods. They only fired to the front of the freighter, but the ship was maneuverable enough to allow the [[Pilot - Legends|pilot]] to get into position for a shot.[^BG-3] In another version, the vessel instead carried a single medium [[Laser cannon - Legends|laser cannon]] in a ventral-mounted [[Turret - Legends|turret]].[^FDCR-2] The ship was also equipped with a [[Sirplex - Legends|Sirplex]] [[P-12 shield generator]].[^SS-4] The hull was protected by [[Carbon-Durasteel Armor|carbon-durasteel armor]] plating.[^FDCR-2] In addition to the standard armaments, weapons modifications were quite common, one of the most popular ones being forward [[Concussion missile - Legends|concussion missile]] launchers and rear laser turrets.[^BG-3]
+
+All the improvements came at the cost of the [[Sensor - Legends|sensor]] system, as the Questor model was equipped with the slightly weak [[SoroSuub Corporation - Legends|SoroSuub Corporation]] sensor package.[^SS-4]
+
+Like most light freighters from CEC, SoroSuub and [[Ghtroc Industries - Legends|Ghtroc]], the ZH-25 was built for customization, using modular power systems and plentiful backup components so owners could adapt it and fit aftermarket parts. Although a fairly recent entrant to the market, it won a following among independent owner-operators, private shipping firms and [[Smuggler - Legends|smugglers]] for its dependability.[^FDCR-2]
 
 ![Deckplan of the Questor model.|180](https://static.wikia.nocookie.net/starwars/images/4/4e/Starfeld_ZH-25_Questor_deckplan.jpg/revision/latest/scale-to-width-down/800)
 
@@ -111,12 +118,13 @@ Deckplan of the Questor model.
 ## Notes and references
 
 [^PP-1]: *[[Pirates & Privateers]]*
-[^BG-2]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[A Buyer's Guide to Alternative Starships]]" — [[Star Wars Adventure Journal 5|*Star Wars Adventure Journal* 5]]
-[^SS-3]: *[[Stock Ships]]*
+[^FDCR-2]: [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
+[^BG-3]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[A Buyer's Guide to Alternative Starships]]" — [[Star Wars Adventure Journal 5|*Star Wars Adventure Journal* 5]]
+[^SS-4]: *[[Stock Ships]]*
 
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/ZH-25_Questor)
 
 - Related categories:
-- ZH-25 Questor
+- [[Category - ZH-25 Questor|ZH-25 Questor]]

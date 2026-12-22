@@ -3,8 +3,8 @@ title: "Lubang Minor"
 aliases:
   - "Nameless jungle planet"
 source: "https://starwars.fandom.com/wiki/Lubang_Minor"
-revision: 15803273
-archived: 2026-12-02
+revision: 15892149
+archived: 2026-12-21
 categories:
   - "[[Category - Illisurevimurasi sector locations]]"
   - "[[Category - Jungle planets]]"
@@ -74,6 +74,7 @@ tags:
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
 - [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 9: Battlefields of the Clone Wars](https://www.starwars.com/news/the-essential-guide-to-warfare-authors-cut-part-9-battlfields-of-the-clone-wars) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170508022230/https://www.starwars.com/news/the-essential-guide-to-warfare-authors-cut-part-9-battlfields-of-the-clone-wars)) (First identified as Lubang Minor)
 
 ## Notes and references

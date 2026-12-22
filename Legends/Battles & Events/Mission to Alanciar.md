@@ -1,8 +1,8 @@
 ---
 title: "Mission to Alanciar"
 source: "https://starwars.fandom.com/wiki/Mission_to_Alanciar"
-revision: 15779784
-archived: 2026-12-02
+revision: 15893740
+archived: 2026-12-21
 categories:
   - "[[Category - Battles in 2975 BBY]]"
   - "[[Category - Battles of Kesh]]"
@@ -121,4 +121,4 @@ The Mission to Alanciar served as the exposition of [[John Jackson Miller]]'s sh
 
 [^Pandemonium-1]: [[Lost Tribe of the Sith - Pandemonium|*Lost Tribe of the Sith: Pandemonium*]] — *[[Star Wars - Lost Tribe of the Sith - The Collected Stories|Star Wars: Lost Tribe of the Sith: The Collected Stories]]*
 [^Miller-email-conversation-2]: Email from [[John Jackson Miller]] on [[January 26]], [[2013]] — Used with permission
-[^Farawaypress-3]: [JJM notes on Lost Tribe of the Sith: The Collected Stories](https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20120704032111/https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html))
+[^Farawaypress-3]: [JJM notes on Lost Tribe of the Sith: The Collected Stories](https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20120704032111/https://www.farawaypress.com/fiction/books/swlosttribeofthesith.html))

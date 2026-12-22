@@ -1,8 +1,8 @@
 ---
 title: "Culu Memorial Center"
 source: "https://starwars.fandom.com/wiki/Culu_Memorial_Center"
-revision: 15763298
-archived: 2026-12-02
+revision: 15893774
+archived: 2026-12-21
 categories:
   - "[[Category - Jedi academies]]"
   - "[[Category - Legends articles]]"
@@ -46,7 +46,7 @@ According to [[Palpatine - Legends|Darth Sidious's]] notes in his stolen copy of
 [^TJP-1]: *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
 [^KOTORCG-2]: *[[Knights of the Old Republic Campaign Guide]]*
 [^TEA-3]: *[[The Essential Atlas]]*
-[^JJM-4]: [Star Wars: Knights of the Old Republic Handbook #1](https://www.farawaypress.com/ComicsbyJJM/StarWarsKOTORHandbook/StarWarsKOTORHandbook/tabid/152/Default.aspx) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20080330030908/https://www.farawaypress.com/ComicsbyJJM/StarWarsKOTORHandbook/StarWarsKOTORHandbook/tabid/152/Default.aspx))
+[^JJM-4]: [Star Wars: Knights of the Old Republic Handbook #1](https://www.farawaypress.com/ComicsbyJJM/StarWarsKOTORHandbook/StarWarsKOTORHandbook/tabid/152/Default.aspx) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20080330030908/https://www.farawaypress.com/ComicsbyJJM/StarWarsKOTORHandbook/StarWarsKOTORHandbook/tabid/152/Default.aspx))
 [^KOTORHB-5]: *[[Star Wars - Knights of the Old Republic Handbook|Star Wars: Knights of the Old Republic Handbook]]*
 
 In other languages

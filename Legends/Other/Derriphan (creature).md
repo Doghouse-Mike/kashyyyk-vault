@@ -1,8 +1,8 @@
 ---
 title: "Derriphan (creature)"
 source: "https://starwars.fandom.com/wiki/Derriphan_(creature)"
-revision: 12854016
-archived: 2026-12-02
+revision: 15904324
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sithspawn]]"

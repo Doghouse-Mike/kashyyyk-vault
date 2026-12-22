@@ -1,8 +1,8 @@
 ---
 title: "Space Wars"
 source: "https://starwars.fandom.com/wiki/Space_Wars"
-revision: 15719850
-archived: 2026-12-03
+revision: 15895832
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Holodramas]]"
@@ -12,8 +12,6 @@ kind: "Media"
 tags:
   - fandom/starwars
 ---
-}}
-
 > [!infobox|iu-media] Space Wars
 > ![Space Wars|250](https://static.wikia.nocookie.net/starwars/images/4/4a/Space_Wars.jpg/revision/latest/scale-to-width-down/800)
 >
@@ -66,7 +64,7 @@ The full text on the original poster reads: "A LONG [[Time|TIME]] AGO IN A [[Gal
 [^Steps-Into-Shadow-4]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Steps Into Shadow]]"
 [^Flight-5]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Fighter Flight]]"
 [^NicholsBlogSpot-6]: [VEHICLES](https://willnicholsportfolio.blogspot.com/2018/04/vehicles.html) — [WILL NICHOLS PORTFOLIO](https://willnicholsportfolio.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([[April 2]], [[2018]]) ([backup link](https://web.archive.org/web/20251219110853/https://willnicholsportfolio.blogspot.com/2018/04/vehicles.html))
-[^NicholsArtStation-7]: [[Will Nichols|William Nichols]] ([@songjong](https://www.artstation.com/songjong)) on [ArtStation](https://www.artstation.com): [Star Wars Clone Wars Revenge 4x22 ship](https://songjong.artstation.com/projects/w9OyZ) ([[October 3]], [[2016]]): "This was a ship (space truck) I designed for Clone Wars. It was stolen and piloted by Savage and Maul. Ventress and Kenobi would team up to fight them in the ship. There were a lot of little details in the ship (posters, twi'lek hula girl) that I designed that didnt make it into the ship but would be used later in other episodes." ([backup link](https://web.archive.org/web/20201228223904/https://songjong.artstation.com/projects/w9OyZ))
+[^NicholsArtStation-7]: [[Will Nichols|William Nichols]] ([@songjong](https://www.artstation.com/songjong)) on [ArtStation](https://www.artstation.com): [Star Wars Clone Wars Revenge 4x22 ship](https://web.archive.org/web/20201228223904/https://songjong.artstation.com/projects/w9OyZ) ([[October 3]], [[2016]]): "This was a ship (space truck) I designed for Clone Wars. It was stolen and piloted by Savage and Maul. Ventress and Kenobi would team up to fight them in the ship. There were a lot of little details in the ship (posters, twi'lek hula girl) that I designed that didnt make it into the ship but would be used later in other episodes."  ([original link](https://songjong.artstation.com/projects/w9OyZ) is obsolete)
 [^Explore-Brothers-8]: ["Brothers" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120306003606/https://www.starwars.com/explore/the-clone-wars/ep421) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep421) is obsolete)
 [^Brothers-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Brothers (episode)|Brothers]]"
 [^Legacy-of-Lasan-10]: [Star Wars Rebels: Legends of the Lasat](https://web.archive.org/web/20160407125801/http://affiliate.zap2it.com/tv/star-wars-rebels/EP018796240043?aid=dxd) on Disney XD Official Schedule ([original page](http://affiliate.zap2it.com/tv/star-wars-rebels/EP018796240043?aid=dxd) now obsolete)

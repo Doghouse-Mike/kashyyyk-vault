@@ -1,11 +1,21 @@
 ---
 title: "Category:Star Wars Blog"
+aliases:
+  - "Category:Star Wars Blog"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Blog"
+revision: 14249073
+archived: 2026-12-22
+categories:
+  - "[[Category - StarWars.com]]"
+  - "[[Category - Web articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for features of the [*Star Wars* Blog](http://starwarsblog.starwars.com/).
 
-# Star Wars Blog
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Blog)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

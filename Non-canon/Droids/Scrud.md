@@ -1,8 +1,8 @@
 ---
 title: "Scrud"
 source: "https://starwars.fandom.com/wiki/Scrud"
-revision: 15785453
-archived: 2026-12-03
+revision: 15890249
+archived: 2026-12-21
 categories:
   - "[[Category - Cut content from Star Wars Adventure Journal 16]]"
   - "[[Category - Non-canon Legends articles]]"
@@ -37,7 +37,7 @@ tags:
 > | Height | 1.0 [[Meter - Legends\|meters]][^AJ16-1] |
 > | Equipment | • Espionage hardwired module[^AJ16-1]<br>• Information recording/coded broadcast system[^AJ16-1]<br>• [[Repulsorlift - Legends\|Repulsorlift]] engine[^AJ16-1]<br>• [[Ultraviolet - Legends\|Ultraviolet]], [[Infrared - Legends\|Infrared]] and analysis [[Sensor - Legends\|sensors]][^AJ16-1]<br>• Visual/Audio sensor package (Human Range)[^AJ16-1]<br>• [[Vocabulator - Legends\|Vocabulator]] speech/sound package[^AJ16-1] |
 
-**Scrud** was an [[Espionage droid]] that worked for GalactiCore.
+**Scrud** was an [[Espionage droid - Legends|Espionage droid]] that worked for GalactiCore.
 
 ## Appearances
 

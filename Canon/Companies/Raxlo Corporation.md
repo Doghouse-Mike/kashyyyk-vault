@@ -1,8 +1,8 @@
 ---
 title: "Raxlo Corporation"
 source: "https://starwars.fandom.com/wiki/Raxlo_Corporation"
-revision: 15051291
-archived: 2026-12-02
+revision: 15897315
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Companies]]"
@@ -17,7 +17,7 @@ tags:
 > | **Organizational information** | |
 > | Founder(s) | [[Raxlo]][^Forest-Defenders-1] |
 
-The **Raxlo Corporation** was a company led by the [[Gozzo]] [[Raxlo]].[^Forest-Defenders-1]
+The **Raxlo Corporation** was a company led by the [[Gozzo]] [[Raxlo]] during the [[High Republic Era]].[^Forest-Defenders-1]
 
 ## Appearances
 

@@ -1,8 +1,8 @@
 ---
 title: "Valley of Royalty"
 source: "https://starwars.fandom.com/wiki/Valley_of_Royalty"
-revision: 15778197
-archived: 2026-12-03
+revision: 15886643
+archived: 2026-12-21
 categories:
   - "[[Category - Duro locations]]"
   - "[[Category - Legends articles]]"
@@ -24,7 +24,7 @@ The **Valley of Royalty** was an ancient valley on [[Duro - Legends|Duro]] where
 
 The valley was listed as one of the [[Twenty Wonders of the Galaxy]] by the historian [[Vicendi]] in [[10,000 BBY]].[^TEA-1]
 
-The Valley was flooded with toxic waste when the [[Tiercam Dam]] broke, almost killing several Duros archaeologists.
+The Valley was flooded with toxic waste when the [[Tiercan Dam]] broke, almost killing several Duros archaeologists.
 
 It was abandoned by [[4000 BBY - Legends|4000 BBY]] due to acidic pollution.[^TEA-1]
 

@@ -1,11 +1,19 @@
 ---
 title: "Category:Nebulae in Hutt Space"
+aliases:
+  - "Category:Nebulae in Hutt Space"
+source: "https://starwars.fandom.com/wiki/Category:Nebulae_in_Hutt_Space"
+revision: 15106714
+archived: 2026-12-22
+categories:
+  - "[[Category - Astronomical objects in Hutt Space]]"
+  - "[[Category - Nebulae by region]]"
+  - "[[Category - Nebulae in the Slice]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nebulae in Hutt Space
+This category is for [[Nebula|nebulae]] located in [[Hutt Space]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

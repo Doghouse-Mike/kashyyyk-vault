@@ -1,11 +1,17 @@
 ---
 title: "Category:Rishi residents"
+aliases:
+  - "Category:Rishi residents"
+source: "https://starwars.fandom.com/wiki/Category:Rishi_residents"
+revision: 14614458
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rishi residents
+This category is for non-[[Rishii - Legends|native]] residents of the planet [[Rishi - Legends|Rishi]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

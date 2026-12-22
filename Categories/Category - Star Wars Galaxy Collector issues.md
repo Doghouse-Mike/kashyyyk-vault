@@ -1,11 +1,21 @@
 ---
 title: "Category:Star Wars Galaxy Collector issues"
+aliases:
+  - "Category:Star Wars Galaxy Collector issues"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Galaxy_Collector_issues"
+revision: 14227043
+archived: 2026-12-22
+categories:
+  - "[[Category - Fan magazine issues]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+*[[Star Wars Galaxy Collector]]*
 
-# Star Wars Galaxy Collector issues
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Star_Wars_Galaxy_Collector)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Galaxy_Collector)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

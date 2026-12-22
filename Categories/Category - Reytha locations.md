@@ -1,11 +1,22 @@
 ---
 title: "Category:Reytha locations"
+aliases:
+  - "Category:Reytha locations"
+source: "https://starwars.fandom.com/wiki/Category:Reytha_locations"
+revision: 14928208
+archived: 2026-12-22
+categories:
+  - "[[Category - Harron sector locations]]"
+  - "[[Category - Locations by astronomical object]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Locations on the planet [[Reytha]].
 
-# Reytha locations
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Reytha)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

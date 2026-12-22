@@ -1,11 +1,17 @@
 ---
 title: "Category:Audio description narrators"
+aliases:
+  - "Category:Audio description narrators"
+source: "https://starwars.fandom.com/wiki/Category:Audio_description_narrators"
+revision: 14257618
+archived: 2026-12-21
+categories:
+  - "[[Category - Star Wars voice actors]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Audio description narrators
+This category contains [audio description](https://en.wikipedia.org/wiki/Audio_description) narrators.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

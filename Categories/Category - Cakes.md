@@ -1,15 +1,23 @@
 ---
 title: "Category:Cakes"
+aliases:
+  - "Category:Cakes"
+source: "https://starwars.fandom.com/wiki/Category:Cakes"
+revision: 14419559
+archived: 2026-12-21
+categories:
+  - "[[Category - Baked goods]]"
+  - "[[Category - Desserts]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Cakes
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Kuchen)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (87)
+## Pages in this category (88)
 
 - [[Agron cake]]
 - [[Aki-Cake]]
@@ -20,6 +28,7 @@ tags:
 - [[Bespin cloud meringue cake]]
 - [[Birthday cake]]
 - [[Birthday cake - Legends|Birthday cake/Legends]]
+- [[Category - Sweetcakes|Category:Sweetcakes]]
 - [[Chandrilan Air Cake]]
 - [[Cheffa cake]]
 - [[Chocolate Mustafar cake]]

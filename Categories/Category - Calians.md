@@ -1,11 +1,18 @@
 ---
 title: "Category:Calians"
+aliases:
+  - "Category:Calians"
+source: "https://starwars.fandom.com/wiki/Category:Calians"
+revision: 4618435
+archived: 2026-12-21
+categories:
+  - "[[Category - Calian culture]]"
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Calians
+This category is for members of the [[Calian]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

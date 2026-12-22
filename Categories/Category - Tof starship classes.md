@@ -1,11 +1,18 @@
 ---
 title: "Category:Tof starship classes"
+aliases:
+  - "Category:Tof starship classes"
+source: "https://starwars.fandom.com/wiki/Category:Tof_starship_classes"
+revision: 5436424
+archived: 2026-12-22
+categories:
+  - "[[Category - Starship classes by affiliation]]"
+  - "[[Category - Tof culture]]"
+kind: "Starships"
+ship_class: "Individual ships"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Tof starship classes
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

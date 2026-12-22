@@ -1,8 +1,8 @@
 ---
 title: "Twin"
 source: "https://starwars.fandom.com/wiki/Twin"
-revision: 15821176
-archived: 2026-12-03
+revision: 15904633
+archived: 2026-12-21
 categories:
   - "[[Category - Biological phenomena]]"
   - "[[Category - Canon articles]]"
@@ -58,7 +58,7 @@ There were rare [[Kyber crystal|kyber crystals]] that were connected through [[T
 
 The Hutt Twins, cousins of Jabba
 
-- [[Phel Starros|Phel]] and [[Sana Starros]] [^Sana-Starros-1-28]
+- [[Phel Starros|Phel]] and [[Sana Starros]][^Sana-Starros-1-28]
 - [[Jado Starstrider|Jado]] and [[Zenia Starstrider]][^Zenia-29]
 - [[T'ongor]] and [[T'onga]][^Bounty-Hunters-1-30]
 - [[Talia (Nightsister)|Talia]] and [[Talia's twin sister|her sister]][^Dark-Disciple-31]

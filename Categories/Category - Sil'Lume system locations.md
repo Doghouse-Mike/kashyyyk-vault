@@ -1,11 +1,17 @@
 ---
 title: "Category:Sil'Lume system locations"
+aliases:
+  - "Category:Sil'Lume system locations"
+source: "https://starwars.fandom.com/wiki/Category:Sil'Lume_system_locations"
+revision: 15119523
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Seitia sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Sil'Lume system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

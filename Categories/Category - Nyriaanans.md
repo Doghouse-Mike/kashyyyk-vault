@@ -1,11 +1,17 @@
 ---
 title: "Category:Nyriaanans"
+aliases:
+  - "Category:Nyriaanans"
+source: "https://starwars.fandom.com/wiki/Category:Nyriaanans"
+revision: 7698314
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Nyriaanans
+This category is for [[Nyriaanan]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

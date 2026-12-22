@@ -1,11 +1,17 @@
 ---
 title: "Category:Lianns"
+aliases:
+  - "Category:Lianns"
+source: "https://starwars.fandom.com/wiki/Category:Lianns"
+revision: 6889240
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lianns
+People living on or native to [[Lianna - Legends|Lianna]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

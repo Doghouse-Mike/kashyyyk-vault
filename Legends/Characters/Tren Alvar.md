@@ -1,8 +1,8 @@
 ---
 title: "Tren Alvar"
 source: "https://starwars.fandom.com/wiki/Tren_Alvar"
-revision: 14674541
-archived: 2026-12-03
+revision: 15899858
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -16,7 +16,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Tren Alvar
-> ![TrenAlvar-Kinect|250](https://static.wikia.nocookie.net/starwars/images/8/8e/TrenAlvar-Kinect.png/revision/latest/scale-to-width-down/800)
+> ![TrenAlvar-KinectStarWars|250](https://static.wikia.nocookie.net/starwars/images/b/b1/TrenAlvar-KinectStarWars.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

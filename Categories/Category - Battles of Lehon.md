@@ -1,11 +1,19 @@
 ---
 title: "Category:Battles of Lehon"
+aliases:
+  - "Category:Battles of Lehon"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Lehon"
+revision: 14198087
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Unknown Regions]]"
+  - "[[Category - Rakata culture]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Lehon
+Battles, missions, conflicts, etc. on or around [[Lehon - Legends|Lehon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

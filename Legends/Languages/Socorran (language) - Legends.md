@@ -7,8 +7,8 @@ aliases:
   - "Soccoran"
   - "Socorran language"
 source: "https://starwars.fandom.com/wiki/Socorran_(language)/Legends"
-revision: 14993411
-archived: 2026-12-03
+revision: 15901326
+archived: 2026-12-21
 categories:
   - "[[Category - Languages]]"
   - "[[Category - Legends articles]]"
@@ -24,7 +24,6 @@ tags:
 
 ## Appearances
 
-- [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Out of the Cradle]]" — [[Star Wars Adventure Journal 2|*Star Wars Adventure Journal* 2]] (reprinted in [[Hyperspace - The Official Star Wars Fan Club|Hyperspace: The Official *Star Wars* Fan Club]]) (First appearance)

@@ -1,14 +1,14 @@
 ---
 title: "Eno Arba"
 source: "https://starwars.fandom.com/wiki/Eno_Arba"
-revision: 15766106
-archived: 2026-12-02
+revision: 15893289
+archived: 2026-12-21
 categories:
-  - "[[Category - Aqualish]]"
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Thieves]]"
+  - "[[Category - Ualaq]]"
 homeworld:
   - "[[Ando - Legends]]"
 skin_color:

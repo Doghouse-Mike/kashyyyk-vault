@@ -5,8 +5,8 @@ aliases:
   - "Elizabeth Anne Convery"
   - "Áine Convery"
 source: "https://starwars.fandom.com/wiki/E._Anne_Convery"
-revision: 15870986
-archived: 2026-12-02
+revision: 15904126
+archived: 2026-12-21
 categories:
   - "[[Category - Short story authors]]"
 kind: "People"
@@ -26,7 +26,7 @@ tags:
 > | Occupation | Author |
 > | Official website | [about.me/anne.convery](https://about.me/anne.convery) |
 
-‡ **Elizabeth Anne Convery (abbr: E. Anne Convery)** or **Anne Convery**, **Áine Convery** is an [American](https://en.wikipedia.org/wiki/Americans) author and the wife of [[Dave Filoni]]. Convery wrote the short story "[[Bug (short story)|Bug]]," the eleventh and final story in the [[2020]] anthology book *[[The Clone Wars - Stories of Light and Dark|The Clone Wars: Stories of Light and Dark]]*. She is also the namesake of the [[Convor|convor]].
+**Elizabeth Anne Convery**, credited as **E. Anne Convery**, **Anne Convery**, or **Áine Convery** is an [American](https://en.wikipedia.org/wiki/Americans) author and the wife of [[Dave Filoni]]. Convery wrote the short story "[[Bug (short story)|Bug]]," the eleventh and final story in the [[2020]] anthology book *[[The Clone Wars - Stories of Light and Dark|The Clone Wars: Stories of Light and Dark]]*. She is also the namesake of the [[Convor|convor]].
 
 ## Biography
 

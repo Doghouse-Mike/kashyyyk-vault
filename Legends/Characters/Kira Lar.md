@@ -1,11 +1,11 @@
 ---
 title: "Kira Lar"
 source: "https://starwars.fandom.com/wiki/Kira_Lar"
-revision: 15383887
-archived: 2026-12-02
+revision: 15891841
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaanians]]"
-  - "[[Category - Alliance Military officers]]"
+  - "[[Category - Alliance Military enlisted personnel]]"
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
   - "[[Category - Imperial defectors]]"
@@ -40,7 +40,7 @@ tags:
 ## Sources
 
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
-- [Kira Lar, Human Rebel Soldier](https://web.archive.org/web/20010429051722/http://www.wizards.com/starwars/article.asp?x=npc_kira) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=npc_kira) is defunct)
+- [[Kira Lar, Human Rebel Soldier]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010429051722/http://www.wizards.com/starwars/article.asp?x=npc_kira)) ([original site](http://www.wizards.com/starwars/article.asp?x=npc_kira) is defunct)
 - [[The Official Star Wars Fact File 24|*The Official Star Wars Fact File* 24]] DEA 3-6: The Destruction of Alderaan
 - *[[The Complete Star Wars Encyclopedia]]*
 

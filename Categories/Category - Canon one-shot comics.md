@@ -1,19 +1,35 @@
 ---
 title: "Category:Canon one-shot comics"
+aliases:
+  - "Category:Canon one-shot comics"
+source: "https://starwars.fandom.com/wiki/Category:Canon_one-shot_comics"
+revision: 14223655
+archived: 2026-12-21
+categories:
+  - "[[Category - Canon comic media]]"
+  - "[[Category - One-shot comics]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Canon|canon]] one-shot [[Star Wars comic books|comic books]].
 
-# Canon one-shot comics
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%90%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%AA%E1%83%90%E1%83%9A%E1%83%99%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A5%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Canon_tek_say%C4%B1l%C4%B1k_%C3%A7izgi_romanlar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (34)
+## Pages in this category (38)
 
 - [[A New Legacy 1]]
 - [[Beckett 1]]
 - [[Beyond Victory 1]]
+- [[Category - Canon comic annuals|Category:Canon comic annuals]]
+- [[Category - Star Wars - Return of the Jedi one-shots|Category:Star Wars: Return of the Jedi one-shots]]
+- [[Category - Star Wars - Rogue One one-shots|Category:Star Wars: Rogue One one-shots]]
+- [[Category - Star Wars - The High Republic one-shot comics|Category:Star Wars: The High Republic one-shot comics]]
 - [[Droids Unplugged 1]]
 - [[Empire Ascendant 1]]
 - [[Jar Jar 1]]

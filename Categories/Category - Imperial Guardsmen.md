@@ -1,11 +1,16 @@
 ---
 title: "Category:Imperial Guardsmen"
+aliases:
+  - "Category:Imperial Guardsmen"
+source: "https://starwars.fandom.com/wiki/Category:Imperial_Guardsmen"
+revision: 12023519
+archived: 2026-12-22
+categories:
+  - "[[Category - Members of the Emperor's power base]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Imperial Guardsmen
+This category is for members of the [[Imperial Guard]] of the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

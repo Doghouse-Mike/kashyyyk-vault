@@ -4,8 +4,8 @@ aliases:
   - "Duke Teta"
   - "Teta (Duke)"
 source: "https://starwars.fandom.com/wiki/Teta_(duke)"
-revision: 15880575
-archived: 2026-12-03
+revision: 15892589
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dukes]]"

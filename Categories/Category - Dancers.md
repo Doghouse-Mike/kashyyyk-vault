@@ -1,11 +1,22 @@
 ---
 title: "Category:Dancers"
+aliases:
+  - "Category:Dancers"
+source: "https://starwars.fandom.com/wiki/Category:Dancers"
+revision: 12272166
+archived: 2026-12-21
+categories:
+  - "[[Category - Performing artists]]"
+kind: "People"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for dancers.
 
-# Dancers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%94%E1%83%99%E1%83%95%E1%83%90%E1%83%95%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Dans%C3%A7%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

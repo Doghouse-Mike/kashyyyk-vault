@@ -3,8 +3,8 @@ title: "IG-88C/Legends"
 aliases:
   - "IG-88C/Legends"
 source: "https://starwars.fandom.com/wiki/IG-88C/Legends"
-revision: 15770760
-archived: 2026-12-02
+revision: 15905226
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - IG-88 assassin droids]]"
@@ -72,9 +72,9 @@ IG-88C was created on [[Halowan]] by the [[Holowan Mechanicals - Legends|Holowan
 
 ### Droid revolution
 
-![IG-88C with Chihdo frozen in .|160](https://static.wikia.nocookie.net/starwars/images/3/35/Chihdo_in_carbonite.jpg/revision/latest/scale-to-width-down/800)
+![IG-88C with frozen in .|160](https://static.wikia.nocookie.net/starwars/images/3/35/Chihdo_in_carbonite.jpg/revision/latest/scale-to-width-down/800)
 
-IG-88C with Chihdo frozen in [[Carbonite - Legends|carbonite]].
+IG-88C with [[Chihdo - Legends|Chihdo]] frozen in [[Carbonite - Legends|carbonite]].
 
 The IG-88s managed to get all of the droids to kill the 73 organic [[Sentience - Legends|sentients]] on the planet by slicing into the planet-wide defense grid. They then began reprogramming all the droids on Mechis III, so that they would have sentience programming, and obey their orders. Then they began to manufacture droids with embedded sentience programming so that when [[IG-88A - Legends|IG-88]] transmitted the signal, all the droids they manufactured would turn against their biological masters, thus taking over [[The galaxy - Legends|the galaxy]]. Thus was the beginning of the IG-88s' [[Droid Revolution]].[^TIA-1]
 

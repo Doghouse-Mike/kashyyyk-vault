@@ -1,11 +1,16 @@
 ---
 title: "Category:Topps products"
+aliases:
+  - "Category:Topps products"
+source: "https://starwars.fandom.com/wiki/Category:Topps_products"
+revision: 14260542
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Topps products
+This category is for Topps products.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

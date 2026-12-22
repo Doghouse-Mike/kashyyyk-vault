@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: The Empire Strikes Back (1982 video game)"
   - "Star Wars: The Empire Strikes Back (video game)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Empire_Strikes_Back_(1982_video_game)"
-revision: 15846735
-archived: 2026-12-03
+revision: 15901057
+archived: 2026-12-21
 categories:
   - "[[Category - 1982 releases]]"
   - "[[Category - 1983 releases]]"
@@ -134,7 +134,7 @@ Miscellanea
 
 ## External links
 
-- [Star Wars: The Empire Strikes Back](https://www.mobygames.com/game/5155/star-wars-the-empire-strikes-back) on [MobyGames](https://en.wikipedia.org/wiki/MobyGames)
+- [Star Wars: The Empire Strikes Back](https://www.mobygames.com/game/9202/star-wars-the-empire-strikes-back) on [MobyGames](https://en.wikipedia.org/wiki/MobyGames)
 - [*Star Wars: The Empire Strikes Back* instruction manual](https://archive.org/details/Star_Wars_The_Empire_Strikes_Back_1982_Parker_Bros/mode/2up) on the [Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)
 - [Star Wars: The Empire Strikes Back - Standard label - Atari 2600](https://atariage.com/software_page.php?SoftwareLabelID=501) on AtariAge.com ([backup link](https://web.archive.org/web/20200928120730/https://atariage.com/software_page.php?SoftwareLabelID=501))
 - [Parker Brothers - Star Wars: The Empire Strikes Back Video Game (Commercial)](https://www.youtube.com/watch?v=6VuHLd5ahzk) on the [The Museum of Classic Chicago Television](https://www.youtube.com/@FuzzyMemoriesTV) [YouTube channel](https://www.youtube.com/@FuzzyMemoriesTV) ([backup link](https://web.archive.org/web/20200923115354/https://www.youtube.com/watch?v=6VuHLd5ahzk))

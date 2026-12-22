@@ -4,8 +4,8 @@ aliases:
   - "Ochi of Bestoon"
   - "Ochie"
 source: "https://starwars.fandom.com/wiki/Ochi"
-revision: 15817173
-archived: 2026-12-02
+revision: 15894273
+archived: 2026-12-21
 categories:
   - "[[Category - Assassin's Guild members]]"
   - "[[Category - Blind individuals]]"
@@ -415,7 +415,7 @@ Lando Calrissian foiled Ochi's efforts to capture Rey's family.
 
 D-O subsequently informed Ochi that he had received an encrypted channel code from [[Zargo Anaximander]], the Regent-captain and administrator of [[Nightside]] space station in the [[Therezar system]]. At the advice of New Republic [[Flight Lieutenant]] [[Dina Dipurl]], Rey's parents Dathan and Miramir had sought refuge from Anaximander. Seeking to collect Ochi's bounty on the family, Anaximander betrayed Rey's family to Ochi. After Ochi confirmed the fugitives' identities via bioscan readings, he told Anaximander to expect a visit from his associates and to prepare the "captives" for transfer. Anaximander agreed to Ochi's arrangement, believing this an opportunity to negotiate their "sale" to the Sith assassin.[^Shadow-of-the-Sith-7]
 
-Ochi dispatched his droid bounty hunter allies, the Crush Pirates, to pick up Rey and her parents on Nightside. However, the Crush Pirates disobeyed Ochi's orders and staged an attack on Nightside. The droid pirates were wiped out by Nightside's droid security forces. In addition, Calrissian arrived on the station with Skywalker to aid Rey's family. With Calrissian's help, Rey's family escaped Nightside station on Anaximander's stolen yacht *Goldstone*.[^Shadow-of-the-Sith-7]
+Ochi dispatched his droid bounty hunter allies, the Crush Pirates, to pick up Rey and her parents on Nightside. However, the Crush Pirates disobeyed Ochi's orders and staged an attack on Nightside. The droid pirates were wiped out by Nightside's droid security forces. In addition, Calrissian arrived on the station with Skywalker to aid Rey's family. With Calrissian's help, Rey's family escaped Nightside station on Anaximander's stolen yacht *[[Goldstone]]*.[^Shadow-of-the-Sith-7]
 
 When Ochi arrived at Nightside station, he discovered that the Crush Pirates had disobeyed his orders, antagonized Anaximander, and failed to prevent Rey's family from escaping. Anaximander was furious at Ochi, believing that he had allowed his droid forces to attack the space station. In response, Ochi castigated Anaximander for allowing the family to escape. When Anaximander demanded payment, Ochi threatened to kill the regent-captain. In an attempt to save his own life, Anaximander revealed that he had installed a [[Homing beacon|tracking device]] aboard the *Goldstone*. Under the dark side's influence, Ochi killed Anaximander with his Sith dagger, which drained the regent-captain's blood.[^Shadow-of-the-Sith-7]
 

@@ -1,8 +1,8 @@
 ---
 title: "Tookie's owner"
 source: "https://starwars.fandom.com/wiki/Tookie's_owner"
-revision: 15820928
-archived: 2026-12-03
+revision: 15887735
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"

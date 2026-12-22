@@ -1,8 +1,8 @@
 ---
 title: "Abda's clan"
 source: "https://starwars.fandom.com/wiki/Abda's_clan"
-revision: 15028757
-archived: 2026-12-02
+revision: 15899069
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clans]]"
@@ -22,12 +22,12 @@ The [[Kage]] [[Gender|female]] [[Abda]] was a member of a **clan** on her [[Home
 
 ## Family tree
 
-| A [[Abda's parents\|parent]] | | | | | |  | | A [[Parent\|parent]][^Convergence-1] | | | | | |  | |
+| A [[Abda's parents\|parent]][^Convergence-1] | | | | | |  | | A [[Parent\|parent]][^Convergence-1] | | | | | |  | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |
 |  | |  |  |  | |  |  |  |  |  | |
 |  |  |  | |  | |  |
-| [[Abda's brother]] ♂ | | | | | |  | | [[Abda]][^Convergence-1] ♀ | | | | | |  | |
+| [[Abda's brother]][^Convergence-1] ♂ | | | | | |  | | [[Abda]][^Convergence-1] ♀ | | | | | |  | |
 |
 
 ## Appearances

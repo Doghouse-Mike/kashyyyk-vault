@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Verpine mechanic"
 source: "https://starwars.fandom.com/wiki/Unidentified_Verpine_mechanic"
-revision: 15549100
-archived: 2026-12-03
+revision: 15888396
+archived: 2026-12-21
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Canon articles]]"
@@ -21,7 +21,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Alliance to Restore the Republic]][^FACPOV-1] |
 
-A **Verpine** was a [[Technician|technician]] who was a member of the [[Alliance to Restore the Republic|Rebel Alliance]] and stationed on its [[Flagship|flagship]] *[[Home One]]* ín [[4 ABY]].[^FACPOV-1]
+A **Verpine** was a [[Technician|technician]] who was a member of the [[Alliance to Restore the Republic|Rebel Alliance]] and stationed on its [[Flagship|flagship]] *[[Home One]]* in [[4 ABY]].[^FACPOV-1]
 
 ## Appearances
 

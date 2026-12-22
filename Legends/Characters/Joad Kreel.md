@@ -1,8 +1,8 @@
 ---
 title: "Joad Kreel"
 source: "https://starwars.fandom.com/wiki/Joad_Kreel"
-revision: 15773153
-archived: 2026-12-02
+revision: 15893687
+archived: 2026-12-21
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -147,4 +147,4 @@ Joad Kreel was introduced as a key supporting character in the [[Star Wars - Kni
 [^SWKE7-4]: [[Knight Errant - Deluge 2|*Knight Errant: Deluge* 2]]
 [^SWKE9-5]: [[Knight Errant - Deluge 4|*Knight Errant: Deluge* 4]]
 [^SWKE10-6]: [[Knight Errant - Deluge 5|*Knight Errant: Deluge* 5]]
-[^Faraway-7]: [Star Wars: Knight Errant - Deluge #1](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170922094854/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge1.html))
+[^Faraway-7]: [Star Wars: Knight Errant - Deluge #1](https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170922094854/https://www.farawaypress.com/comics/swknighterrantdeluge/swknighterrantdeluge1.html))

@@ -1,11 +1,16 @@
 ---
 title: "Category:Elmainin Armaments products"
+aliases:
+  - "Category:Elmainin Armaments products"
+source: "https://starwars.fandom.com/wiki/Category:Elmainin_Armaments_products"
+revision: 10236905
+archived: 2026-12-21
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Elmainin Armaments products
+This category is for products from [[Elmainin Armaments]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

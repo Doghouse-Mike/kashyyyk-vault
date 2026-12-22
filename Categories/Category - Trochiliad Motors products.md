@@ -1,11 +1,15 @@
 ---
 title: "Category:Trochiliad Motors products"
+aliases:
+  - "Category:Trochiliad Motors products"
+source: "https://starwars.fandom.com/wiki/Category:Trochiliad_Motors_products"
+revision: 14119556
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Trochiliad Motors products
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -1,8 +1,8 @@
 ---
 title: "Sample B-2332-54"
 source: "https://starwars.fandom.com/wiki/Sample_B-2332-54"
-revision: 14988157
-archived: 2026-12-03
+revision: 15905840
+archived: 2026-12-21
 categories:
   - "[[Category - Cloning technology]]"
   - "[[Category - Legends articles]]"
@@ -20,7 +20,7 @@ tags:
 
 The [[Ugnaught - Legends|Ugnaught]] [[Engineer - Legends|engineer]] [[Groggin]] first discovered the hand in the bowels of Cloud City, along with [[Anakin Skywalker's second lightsaber - Legends|Skywalker's lightsaber]]. Vader recovered the hand and the [[Lightsaber - Legends|lightsaber]] from Groggin and immediately delivered them to [[Mount Tantiss - Legends|Mount Tantiss]], [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine's]] private storehouse on the [[Planet - Legends|planet]] [[Wayland - Legends|Wayland]]. The hand became one of the [[Emperor - Legends|Emperor's]] prized trophies.
 
-In [[9 ABY - Legends|9 ABY]], the [[Clone madness|mad]] [[Jedi Master - Legends|Jedi Master]] [[Joruus C'baoth]] utilized sample B-2332-54 to create a Skywalker [[Cloning - Legends|clone]], named [[Luuke Skywalker]], in a failed attempt at [[The galaxy - Legends|galactic]] dominion.
+In [[9 ABY - Legends|9 ABY]], the [[Clone madness - Legends|mad]] [[Jedi Master - Legends|Jedi Master]] [[Joruus C'baoth]] utilized sample B-2332-54 to create a Skywalker [[Cloning - Legends|clone]], named [[Luuke Skywalker]], in a failed attempt at [[The galaxy - Legends|galactic]] dominion.
 
 ## Appearances
 

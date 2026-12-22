@@ -1,19 +1,27 @@
 ---
 title: "Category:Yuuzhan Vong warriors"
+aliases:
+  - "Category:Yuuzhan Vong warriors"
+source: "https://starwars.fandom.com/wiki/Category:Yuuzhan_Vong_warriors"
+revision: 12000540
+archived: 2026-12-22
+categories:
+  - "[[Category - Military personnel]]"
+  - "[[Category - Yuuzhan Vong]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Yuuzhan Vong warriors
+Members of the [[Warrior caste]] of the [[Yuuzhan Vong]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (49)
+## Pages in this category (50)
 
 - [[Bastori Rak]]
 - [[Bhasu Ruuq]]
 - [[Bjork Umi]]
+- [[Category - Yuuzhan Vong officers|Category:Yuuzhan Vong officers]]
 - [[Charat Kraal]]
 - [[Choka Skell]]
 - [[Choka's subordinate commander]]

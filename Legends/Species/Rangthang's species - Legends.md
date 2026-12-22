@@ -4,8 +4,8 @@ aliases:
   - "Rangthang's species/Legends"
   - "Rang Thang's species"
 source: "https://starwars.fandom.com/wiki/Rangthang's_species/Legends"
-revision: 15879788
-archived: 2026-12-02
+revision: 15887701
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sentient species]]"

@@ -1,11 +1,17 @@
 ---
 title: "Category:Rattataki"
+aliases:
+  - "Category:Rattataki"
+source: "https://starwars.fandom.com/wiki/Category:Rattataki"
+revision: 12003703
+archived: 2026-12-22
+categories:
+  - "[[Category - Near-Humans]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Rattataki
+This category is for member of the [[Rattataki - Legends|Rattataki]] species.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

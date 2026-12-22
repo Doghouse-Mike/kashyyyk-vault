@@ -1,8 +1,8 @@
 ---
 title: "Raal Panteer"
 source: "https://starwars.fandom.com/wiki/Raal_Panteer"
-revision: 14202070
-archived: 2026-12-02
+revision: 15891921
+archived: 2026-12-21
 categories:
   - "[[Category - Alderaanians]]"
   - "[[Category - House Panteer]]"
@@ -48,6 +48,7 @@ When Raal took Leia on a tour through the wild preserve, they failed to return. 
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

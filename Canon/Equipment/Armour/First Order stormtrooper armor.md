@@ -1,8 +1,8 @@
 ---
 title: "First Order stormtrooper armor"
 source: "https://starwars.fandom.com/wiki/First_Order_stormtrooper_armor"
-revision: 15881007
-archived: 2026-12-02
+revision: 15886534
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - First Order Department of Military Research products]]"
@@ -94,7 +94,7 @@ As a result, the First Order appropriated the tradition of the white-armored sol
 
 Around [[29 ABY]], the same year in which[^29-ABY-Note-18] the First Order was publicly formed via the [[First Order secession|secession]] of [[Centrists|Centrist]] planets, the First Order stormtrooper was officially revealed to the galaxy at large after a secret twenty year long development process. While in truth the First Order ranks were trained to conquer the galaxy, at that time the Stormtrooper Corps was presented merely as a local defense force for the "newly-established" First Order. With the [[Hosnian Cataclysm]][^TROS-VD-6] of [[34 ABY]],[^29-ABY-Note-18] the First Order finally began its conquest of galactic space. In the [[First Order-Resistance War]], stormtroopers wore their armor in battle against enemies of the First Order, chiefly the [[Resistance]], and to enforce its conquest of [[The galaxy|the galaxy]].[^Episode-IX-19]
 
-![The faceless ranks of the Stormtrooper Corps marched into the galaxy with the mission of reclaiming Imperial rule.|300](https://static.wikia.nocookie.net/starwars/images/a/a9/Kylo-Stormtroopers.png/revision/latest/scale-to-width-down/800)
+![The faceless ranks of the Stormtrooper Corps marched into the galaxy with the mission of reclaiming Imperial rule.|300](https://static.wikia.nocookie.net/starwars/images/2/23/KyloAndStormtroopers-FollowAndLead.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > The faceless ranks of the Stormtrooper Corps marched into the galaxy with the mission of reclaiming Imperial rule.

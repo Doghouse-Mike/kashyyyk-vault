@@ -1,11 +1,11 @@
 ---
 title: "Tchagra"
 source: "https://starwars.fandom.com/wiki/Tchagra"
-revision: 14925301
-archived: 2026-12-03
+revision: 15906250
+archived: 2026-12-21
 categories:
   - "[[Category - Consular-class light cruisers]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Starships of the Jedi Order]]"
 continuity: "Non-canon"
 kind: "Starships"
@@ -13,7 +13,7 @@ ship_class: "Individual ships"
 tags:
   - fandom/starwars
 ---
-The ***Tchagra*** was a [[Consular-Class Coupe 215|*Consular*-Class Coupe 215]] used by the [[Jedi Order]].[^AtLastJedi-1]
+The ***Tchagra*** was a [[Consular-Class Coupe 215|*Consular*-Class Coupe 215]] used by the [[Jedi Order - Legends|Jedi Order]].[^AtLastJedi-1]
 
 ## Appearances
 

@@ -1,11 +1,18 @@
 ---
 title: "Category:Chiss food"
+aliases:
+  - "Category:Chiss food"
+source: "https://starwars.fandom.com/wiki/Category:Chiss_food"
+revision: 11380230
+archived: 2026-12-21
+categories:
+  - "[[Category - Chiss culture]]"
+  - "[[Category - Food by culture]]"
+kind: "Food & Drink"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Chiss food
+This category is for food and beverages eaten by the [[Chiss]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

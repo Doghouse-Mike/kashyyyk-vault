@@ -1,11 +1,18 @@
 ---
 title: "Category:Kallistas locations"
+aliases:
+  - "Category:Kallistas locations"
+source: "https://starwars.fandom.com/wiki/Category:Kallistas_locations"
+revision: 14927950
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Parmel sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Kallistas locations
+For all locations on the [[Planet - Legends|planet]] [[Kallistas]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -6,8 +6,8 @@ aliases:
   - "Mystery alien"
   - "Y'Bith"
 source: "https://starwars.fandom.com/wiki/Y'bith/Legends"
-revision: 15872361
-archived: 2026-12-03
+revision: 15899218
+archived: 2026-12-21
 categories:
   - "[[Category - Bith subspecies]]"
   - "[[Category - Legends articles]]"
@@ -94,7 +94,7 @@ In order to further differentiate the Y'bith from the Bith, Burger wrote them as
 - [What's the Story, Round 7](https://web.archive.org/web/20080608205917/https://www.starwars.com/databank/updates/news20060928.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20060928.html) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
-   [Y'bith: Behind the Scenes](https://web.archive.org/web/20070121131749/https://blogs.starwars.com/SWB01/1) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/SWB01/1) is defunct)
+   [Y'bith: Behind the Scenes](https://web.archive.org/web/20070121131749/https://blogs.starwars.com/swb01/1) — [[ShadowCultist]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/swb01/1) is defunct)
 - *[[The New Essential Guide to Alien Species]]* ([[Retroactive continuity|Retcon]])
 - [What's the Story: The Fans Set the Facts](https://web.archive.org/web/20080629074906/https://www.starwars.com/databank/updates/news20080321.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20080321.html) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
@@ -111,7 +111,7 @@ In order to further differentiate the Y'bith from the Bith, Burger wrote them as
 [^hs-4]: *[[The Star Wars Holiday Special]]*
 [^SWB-5]: [[The Star Wars Holiday Special Cantina - Who's Who|*The Star Wars Holiday Special* Cantina: Who's Who]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170707044749/https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend)) ([original link](https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend) is obsolete)
 [^ys-6]: *[[Star Wars - Yoda Stories|Star Wars: Yoda Stories]]*
-[^blog-7]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Y'bith: Behind the Scenes](https://web.archive.org/web/20070121131749/https://blogs.starwars.com/SWB01/1) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/SWB01/1) is defunct)
+[^blog-7]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Y'bith: Behind the Scenes](https://web.archive.org/web/20070121131749/https://blogs.starwars.com/swb01/1) — [[ShadowCultist]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/swb01/1) is defunct)
 [^gg4-8]: *[[Galaxy Guide 4 - Alien Races|Galaxy Guide 4: Alien Races]]*
 [^anh-9]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 [^ccg-10]: [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[A New Hope Limited]]* Card: [Ghhhk](https://res.starwarsccg.org/cardlists/images/starwars/ANewHope-Dark/large/ghhhk.gif) ([backup link](https://web.archive.org/web/20220327012459/https://res.starwarsccg.org/cardlists/images/starwars/ANewHope-Dark/large/ghhhk.gif))

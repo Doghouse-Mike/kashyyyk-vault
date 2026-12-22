@@ -1,8 +1,8 @@
 ---
 title: "Rendezvous Buoy"
 source: "https://starwars.fandom.com/wiki/Rendezvous_Buoy"
-revision: 15548278
-archived: 2026-12-02
+revision: 15896565
+archived: 2026-12-21
 categories:
   - "[[Category - Holographic technology]]"
   - "[[Category - Hyperspace navigation buoys]]"
@@ -27,3 +27,7 @@ The **Rendezvous Buoy** was a [[Hologram - Legends|holographic]] projection gene
 ## Appearances
 
 - *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]* (First appearance)
+
+## Sources
+
+- [[Star Wars - X-Wing Alliance - Prima's Official Strategy Guide|*Star Wars: X-Wing Alliance*: Prima's Official Strategy Guide]]

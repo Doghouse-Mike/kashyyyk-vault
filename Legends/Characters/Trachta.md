@@ -4,8 +4,8 @@ aliases:
   - "Grand Moff Trachta"
   - "Moff Trachta"
 source: "https://starwars.fandom.com/wiki/Trachta"
-revision: 15774141
-archived: 2026-12-03
+revision: 15891958
+archived: 2026-12-21
 categories:
   - "[[Category - Blind individuals]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -174,6 +174,7 @@ Although some details about his characteristic life support system and cyberneti
 - [[The Official Star Wars Fact File 122|*The Official Star Wars Fact File* 122]] BET 1-2: Imperial Betrayal
 - [[The Official Star Wars Fact File 124|*The Official Star Wars Fact File* 124]] BET 3-4: Imperial Betrayal
 - [[The Official Star Wars Fact File 135|*The Official Star Wars Fact File* 135]] BET 5-6: Imperial Betrayal
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[The New Essential Chronology]]*
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
 - *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*

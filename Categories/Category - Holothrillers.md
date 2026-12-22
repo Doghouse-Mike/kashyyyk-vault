@@ -1,11 +1,16 @@
 ---
 title: "Category:Holothrillers"
+aliases:
+  - "Category:Holothrillers"
+source: "https://starwars.fandom.com/wiki/Category:Holothrillers"
+revision: 13635778
+archived: 2026-12-21
+categories:
+  - "[[Category - Holoshows]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Holothrillers
+This category is for [[Holothriller|holothrillers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

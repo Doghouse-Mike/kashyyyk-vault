@@ -4,8 +4,8 @@ aliases:
   - "Civic Spaceport"
   - "Civic Starport"
 source: "https://starwars.fandom.com/wiki/Naboo_Civic_Spaceport"
-revision: 15351100
-archived: 2026-12-02
+revision: 15894987
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Spaceports]]"
@@ -36,6 +36,7 @@ Built in the [[City - Legends|city]] of [[Theed - Legends|Theed]] on [[Naboo - L
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Peril in the Ionosphere]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]] (First appearance)
+- [[Save the Mantaris!|Save the *Mantaris!*]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20010620103059/http://www.wizards.com/starwars/article2.asp?x=sw20010215a)) ([original site](http://www.wizards.com/starwars/article2.asp?x=sw20010215a) is defunct)
 
 ## Sources
 

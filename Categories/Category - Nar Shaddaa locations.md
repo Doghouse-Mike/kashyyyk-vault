@@ -1,15 +1,31 @@
 ---
 title: "Category:Nar Shaddaa locations"
+aliases:
+  - "Category:Nar Shaddaa locations"
+source: "https://starwars.fandom.com/wiki/Category:Nar_Shaddaa_locations"
+revision: 15374850
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Y'Toub system locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for locations on the moon of [[Nar Shaddaa - Legends|Nar Shaddaa]].
 
-# Nar Shaddaa locations
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kategorie:Orte_auf_Nar_Shaddaa)
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Nar_Shaddaa)
+- [français](https://starwars.fandom.com/fr/wiki/Cat%C3%A9gorie:Lieux_de_Nar_Shaddaa)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98_%E1%83%9C%E1%83%90%E1%83%A0-%E1%83%A8%E1%83%90%E1%83%93%E1%83%90%E1%83%90%E1%83%96%E1%83%94)
+- [português](https://starwars.fandom.com/pt/wiki/Categoria:Lugares_em_Nar_Shaddaa)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Nar_Shaddaa_konumlar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (116)
+## Pages in this category (129)
 
 - [[Anjiliac Tower]]
 - [[Arena of Death (Nar Shaddaa)]]
@@ -22,6 +38,19 @@ tags:
 - [[Benevolence Tower]]
 - [[Bespin's Cloud]]
 - [[Budhila Plaza]]
+- [[Category - Corellian Sector locations|Category:Corellian Sector locations]]
+- [[Category - Duros Sector locations|Category:Duros Sector locations]]
+- [[Category - High Security Lockdown locations|Category:High Security Lockdown locations]]
+- [[Category - Lower Industrial Sector locations|Category:Lower Industrial Sector locations]]
+- [[Category - Nar Shaddaa districts|Category:Nar Shaddaa districts]]
+- [[Category - Network Access locations|Category:Network Access locations]]
+- [[Category - Network Security District locations|Category:Network Security District locations]]
+- [[Category - Nikto Sector locations|Category:Nikto Sector locations]]
+- [[Category - Promenade locations|Category:Promenade locations]]
+- [[Category - Red Light Sector locations|Category:Red Light Sector locations]]
+- [[Category - Shadow Town locations|Category:Shadow Town locations]]
+- [[Category - Ternion Building locations|Category:Ternion Building locations]]
+- [[Category - Upper Industrial Sector locations|Category:Upper Industrial Sector locations]]
 - [[Chance Castle]]
 - [[Club Vertica Casino]]
 - [[Cluster]]

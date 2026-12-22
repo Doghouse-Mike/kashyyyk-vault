@@ -1,11 +1,16 @@
 ---
 title: "Category:Self-repair systems"
+aliases:
+  - "Category:Self-repair systems"
+source: "https://starwars.fandom.com/wiki/Category:Self-repair_systems"
+revision: 15627976
+archived: 2026-12-22
+categories:
+  - "[[Category - Armor enhancements]]"
+kind: "Clothing"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Self-repair systems
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

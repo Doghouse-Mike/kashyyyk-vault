@@ -1,11 +1,17 @@
 ---
 title: "Category:Science droids"
+aliases:
+  - "Category:Science droids"
+source: "https://starwars.fandom.com/wiki/Category:Science_droids"
+revision: 14121821
+archived: 2026-12-22
+categories:
+  - "[[Category - Class one droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Science droids
+This category is for [[Science droid|science droids]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

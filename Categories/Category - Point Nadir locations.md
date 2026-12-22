@@ -1,11 +1,20 @@
 ---
 title: "Category:Point Nadir locations"
+aliases:
+  - "Category:Point Nadir locations"
+source: "https://starwars.fandom.com/wiki/Category:Point_Nadir_locations"
+revision: 14928171
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Nuiri sector locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Point Nadir locations
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Lugares_de_Punto_Nadir)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

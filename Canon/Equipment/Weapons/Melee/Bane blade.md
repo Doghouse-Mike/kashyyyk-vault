@@ -1,8 +1,8 @@
 ---
 title: "Bane blade"
 source: "https://starwars.fandom.com/wiki/Bane_blade"
-revision: 13813599
-archived: 2026-12-02
+revision: 15896188
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Ceremonial weapons]]"
@@ -27,7 +27,7 @@ tags:
 > | **Usage and history** | |
 > | Purpose | Ceremonial[^Convergence-1] |
 
-**Bane blades** were ceremonial weapons given to every [[E'roni]] [[Soldier|soldier]] during the [[Eiram and E'ronoh War]]. True to their ceremonial purpose, they were not used in combat.[^Convergence-1]
+**Bane blades** were ceremonial weapons given to every [[E'roni]] [[Soldier|soldier]] during the [[Eiram and E'ronoh War]]. True to their ceremonial purpose, they were not used in combat. Bane blades were used by the first inhabitants of E'ronoh to service the [[Desert|desert]] during their coming-of-age rites. They were used as both a cutting and hunting tool. Throwing one on the ground was a signal to issue a challenge of life and [[Death|death]]. Over time the blades became more ornate and ceremonial and less practical. By the [[Time|time]] of the war between Eiram and E'ronoh, it was common to decorate them with gemstones and marble.[^Convergence-1]
 
 ## Appearances
 

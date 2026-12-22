@@ -1,11 +1,18 @@
 ---
 title: "Category:Mon Calamari military units"
+aliases:
+  - "Category:Mon Calamari military units"
+source: "https://starwars.fandom.com/wiki/Category:Mon_Calamari_military_units"
+revision: 14371785
+archived: 2026-12-22
+categories:
+  - "[[Category - Military units by affiliation]]"
+  - "[[Category - Organizations of Dac]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Mon Calamari military units
+This category is for military units of the [[Mon Calamari]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

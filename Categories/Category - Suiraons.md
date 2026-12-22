@@ -1,11 +1,17 @@
 ---
 title: "Category:Suiraons"
+aliases:
+  - "Category:Suiraons"
+source: "https://starwars.fandom.com/wiki/Category:Suiraons"
+revision: 7695734
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Suiraons
+This category is for [[Suiraon]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

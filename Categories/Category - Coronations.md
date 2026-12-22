@@ -1,11 +1,17 @@
 ---
 title: "Category:Coronations"
+aliases:
+  - "Category:Coronations"
+source: "https://starwars.fandom.com/wiki/Category:Coronations"
+revision: 11527691
+archived: 2026-12-21
+categories:
+  - "[[Category - Ceremonies]]"
+kind: "Culture"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Coronations
+This category is for coronations.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

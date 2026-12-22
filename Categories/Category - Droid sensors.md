@@ -1,11 +1,22 @@
 ---
 title: "Category:Droid sensors"
+aliases:
+  - "Category:Droid sensors"
+source: "https://starwars.fandom.com/wiki/Category:Droid_sensors"
+revision: 11265911
+archived: 2026-12-21
+categories:
+  - "[[Category - Droid parts]]"
+  - "[[Category - Personal sensors]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for different types of [[Sensor - Legends|sensors]] that were installed in [[Droid - Legends|droids]].
 
-# Droid sensors
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%94%E1%83%9C%E1%83%A1%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

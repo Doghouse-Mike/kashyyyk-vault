@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Episode III Revenge of the Sith (junior novelization)"
   - "Star Wars Episode III: Revenge of the Sith (junior novelization)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith_(junior_novelization)"
-revision: 15868598
-archived: 2026-12-03
+revision: 15898698
+archived: 2026-12-21
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Junior film novelizations]]"
@@ -120,7 +120,7 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Episode_III_%E2%80%93_Die_Rache_der_Sith_(Jugendroman%29)
 - [español](https://starwars.fandom.com/es/wiki/Star_Wars_Episodio_III:_La_Venganza_de_los_Sith_(novela_juvenil%29)
 - [français](https://starwars.fandom.com/fr/wiki/Star_Wars_%C3%A9pisode_III_:_La_Revanche_des_Sith_(roman_jeunesse%29)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_III:_%E1%83%A1%E1%83%98%E1%83%97%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%A3%E1%83%A0%E1%83%98%E1%83%A1%E1%83%AB%E1%83%98%E1%83%94%E1%83%91%E1%83%90_(%E1%83%A1%E1%83%90%E1%83%A7%E1%83%9B%E1%83%90%E1%83%AC%E1%83%95%E1%83%98%E1%83%9A%E1%83%9D_%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9C%E1%83%98%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_III_%E2%80%94_%E1%83%A1%E1%83%98%E1%83%97%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%A3%E1%83%A0%E1%83%98%E1%83%A1%E1%83%AB%E1%83%98%E1%83%94%E1%83%91%E1%83%90_(%E1%83%A1%E1%83%90%E1%83%A7%E1%83%9B%E1%83%90%E1%83%AC%E1%83%95%E1%83%98%E1%83%9A%E1%83%9D_%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9C%E1%83%98%29)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA_%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%893_%E3%82%B7%E3%82%B9%E3%81%AE%E5%BE%A9%E8%AE%90%EF%BC%88%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A2%E3%83%8E%E3%83%99%E3%83%AB%EF%BC%89)
 - [polski](https://www.ossus.pl/biblioteka/Revenge_of_the_Sith_(powie%C5%9B%C4%87_m%C5%82odzie%C5%BCowa%29)
 - [português](https://starwars.fandom.com/pt/wiki/Star_Wars_Epis%C3%B3dio_III:_A_Vingan%C3%A7a_dos_Sith_(noveliza%C3%A7%C3%A3o_j%C3%BAnior%29)

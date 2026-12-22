@@ -1,11 +1,17 @@
 ---
 title: "Category:Thanta Zilbra system locations"
+aliases:
+  - "Category:Thanta Zilbra system locations"
+source: "https://starwars.fandom.com/wiki/Category:Thanta_Zilbra_system_locations"
+revision: 15119506
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Xappyh sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Thanta Zilbra system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

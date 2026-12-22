@@ -3,8 +3,8 @@ title: "Digital life support system readout"
 aliases:
   - "Digital Life Support System Readout"
 source: "https://starwars.fandom.com/wiki/Digital_life_support_system_readout"
-revision: 15467715
-archived: 2026-12-02
+revision: 15892230
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Medical technology]]"

@@ -1,11 +1,18 @@
 ---
 title: "Category:BT-16 perimeter droids"
+aliases:
+  - "Category:BT-16 perimeter droids"
+source: "https://starwars.fandom.com/wiki/Category:BT-16_perimeter_droids"
+revision: 15592746
+archived: 2026-12-21
+categories:
+  - "[[Category - Arakyd Industries products]]"
+  - "[[Category - Droids by model]]"
+  - "[[Category - Security droids]]"
+kind: "Droids"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# BT-16 perimeter droids
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

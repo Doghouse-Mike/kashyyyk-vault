@@ -3,8 +3,8 @@ title: "Sith Civil War"
 aliases:
   - "First Sith Civil War"
 source: "https://starwars.fandom.com/wiki/Sith_Civil_War"
-revision: 15786753
-archived: 2026-12-03
+revision: 15899782
+archived: 2026-12-21
 categories:
   - "[[Category - Civil wars]]"
   - "[[Category - Conflicts of the Dark Wars]]"
@@ -20,20 +20,20 @@ tags:
 >
 > | | |
 > |---|---|
-> | Previous | [[Jedi Civil War]][^The-New-Essential-Chronology-1][^Knights-of-the-Old-Republic-Campaign-Guide-2] |
-> | Concurrent | • [[Dark Wars]][^Knights-of-the-Old-Republic-Campaign-Guide-2]<br>• [[First Jedi Purge]][^TSL-3]<br>• Kanz Disorders (early years)[^The-New-Essential-Chronology-1] |
-> | Next | [[Kanz Disorders - Legends\|Kanz Disorders]][^The-New-Essential-Chronology-1] |
-> | Beginning | [[3956 BBY]][^TSL-3] |
+> | Previous | [[Jedi Civil War]][^TSL-1] |
+> | Concurrent | • [[Dark Wars]][^Knights-of-the-Old-Republic-Campaign-Guide-2]<br>• [[First Jedi Purge]][^TSL-1]<br>• Kanz Disorders (early years)[^The-Essential-Atlas-3] |
+> | Next | [[Kanz Disorders - Legends\|Kanz Disorders]][^The-Essential-Atlas-3] |
+> | Beginning | [[3955 BBY]][^Knights-of-the-Old-Republic-Campaign-Guide-2] |
 > | End | [[3950 BBY]][^Knights-of-the-Old-Republic-Campaign-Guide-2] |
-> | Place | [[Korriban - Legends\|Korriban]],[^TSL-3] throughout the [[Darth Revan's Sith Empire\|Sith Empire]][^Knights-of-the-Old-Republic-Campaign-Guide-2] |
-> | Outcome | • Disintegration of the Sith Empire and absorption of its remnants into the [[Galactic Republic - Legends\|Galactic Republic]][^Knights-of-the-Old-Republic-Campaign-Guide-2]<br>• Destruction of the [[Sith Triumvirate]][^TSL-3] |
+> | Place | [[Korriban - Legends\|Korriban]],[^TSL-1] throughout [[Darth Revan's Sith Empire]][^Knights-of-the-Old-Republic-Campaign-Guide-2] |
+> | Outcome | • Disintegration of the Sith Empire and absorption of its remnants into the [[Galactic Republic - Legends\|Galactic Republic]][^Knights-of-the-Old-Republic-Campaign-Guide-2]<br>• Destruction of the [[Sith Triumvirate]][^TSL-1] |
 
 > "*There are many factions within the Sith, each attempting to take what little remains from the Jedi Civil War.*"
 >
 > ―[[Visas Marr]]
 >
 
-The **Sith Civil War** was a conflict that wracked the remains of the [[Darth Revan's Sith Empire|Sith Empire]] in the wake of the [[Jedi Civil War]]. Following the death of [[Darth Malak]] during the [[Battle of Rakata Prime]], several of the [[Sith Lord - Legends|Sith Lords]] who had followed [[Revan - Legends|Darth Revan]] and Malak during the war attempted to take what scraps they could from the ruins of the [[Sith - Legends|Sith]] Empire. Declaring themselves sovereign warlords, they fractured the Empire into a number of small, hotly-contested kingdoms.
+The **Sith Civil War** was a conflict that wracked the remains of [[Darth Revan's Sith Empire]] in the wake of the [[Jedi Civil War]]. Following the death of [[Darth Malak]] during the [[Battle of Rakata Prime]], several of the [[Sith Lord - Legends|Sith Lords]] who had followed [[Revan - Legends|Darth Revan]] and Malak during the war attempted to take what scraps they could from the ruins of the [[Sith - Legends|Sith]] Empire. Declaring themselves sovereign warlords, they fractured the Empire into a number of small, hotly-contested kingdoms.
 
 During the height of the Sith Civil War, many of the Sith warlords united under the [[Sith Triumvirate]] of [[Kreia|Darth Traya]], [[Darth Sion]], and [[Darth Nihilus]], but upon their deaths, the Civil War escalated once more. By [[3950 BBY]], the remnants of the Sith Empire disintegrated entirely due to the constant infighting. As a result, the Galactic Republic was able to conquer Sith space, and reclaim worlds that had been under Sith control since the [[Great Sith War - Legends|Great Sith War]].
 
@@ -44,15 +44,13 @@ During the height of the Sith Civil War, many of the Sith warlords united under 
 > ―[[Darth Sion]]
 >
 
-Following Revan's [[Skirmish on Korriban|attack]] on the [[Korriban - Legends|Korriban]] [[Sith Academy (Korriban)|Sith Academy]] during his search for the [[Star Forge]], and the death of Darth Malak during the conclusion of the Jedi Civil War, the remaining Sith Lords battled amongst themselves as each sought to rule the remnants of the Sith Empire. The bloody [[Civil war (disambiguation)|civil war]] began on [[Korriban - Legends|Korriban]], centered around the Sith Academy there. As a result of the chaos, the [[Dreshdae]] settlement on Korriban was abandoned by [[Czerka Arms - Legends|Czerka Corporation]].[^TSL-3]
+Following Revan's [[Skirmish on Korriban|attack]] on the [[Korriban - Legends|Korriban]] [[Sith Academy (Korriban)|Sith Academy]] during his search for the [[Star Forge]], and the death of Darth Malak during the conclusion of the Jedi Civil War, the remaining Sith Lords battled amongst themselves as each sought to rule the remnants of [[Darth Revan's Sith Empire]]. The bloody [[Civil war (disambiguation)|civil war]] began on [[Korriban - Legends|Korriban]], centered around the Sith Academy there. As a result of the chaos, the [[Dreshdae]] settlement on Korriban was abandoned by [[Czerka Arms - Legends|Czerka Corporation]].[^TSL-1]
 
-At the height of the civil war on Korriban, Revan led a host of Jedi in an invasion of the Sith homeworld, and his forces successfully drove the Sith Lords from the planet.[^Darth-Bane-Path-of-Destruction-4] When Republic forces [[Expedition to Korriban|arrived]] on Korriban approximately a year after the Jedi Civil War's conclusion, they found the [[Planet - Legends|planet]] to be barren and lifeless.[^TSL-3]
+At the height of the civil war on Korriban, Revan led a host of Jedi in an invasion of the Sith homeworld, and his forces successfully drove the Sith Lords from the planet.[^Darth-Bane-Path-of-Destruction-4] When Republic forces [[Expedition to Korriban|arrived]] on Korriban approximately a year after the Jedi Civil War's conclusion, they found the [[Planet - Legends|planet]] to be barren and lifeless.[^TSL-1]
 
-After fleeing Korriban, the Sith survivors scattered across the breadth of the Sith space and the Sith Empire began to fracture in earnest. In the year [[3955 BBY]], the surviving Sith Lords tore the empire apart as they battled for supremacy, and the empire was eventually divided up between the most powerful of the feuding warlords.[^TSL-3]
+After fleeing Korriban,[^TSL-1] the Sith survivors scattered across the breadth of the Sith space and the Sith Empire began to fracture in earnest. In the year [[3955 BBY]], the surviving Sith Lords tore the empire apart as they battled for supremacy, and the empire was eventually divided up between the most powerful of the feuding warlords.[^Knights-of-the-Old-Republic-Campaign-Guide-2]
 
-In the year [[3954 BBY]], the [[Sith Triumvirate]], which consisted of [[Kreia|Darth Traya]], [[Darth Nihilus]], and [[Darth Sion]] emerged as the heirs apparent of the Sith Empire. In time, they united most of the remaining Sith Lords beneath their banner. Following the deaths of the Sith Triumvirate on [[Malachor V]], the destruction of the [[Trayus Academy]], and the foiling of their plot to exterminate the Jedi and destabilize the [[Galactic Republic - Legends|Galactic Republic]], the leaderless Sith descended into anarchy once again. They turned upon each other and eventually destroyed what little remained of their Empire.[^TSL-3][^Knights-of-the-Old-Republic-Campaign-Guide-2]
-
-However, records indicate that at least one Sith Lord bearing the title of "[[Darth - Legends|Darth]]" survived, if for nothing else but to train a [[Sith apprentice - Legends|Sith apprentice]].[^The-New-Essential-Chronology-1]
+In the year [[3954 BBY]], the [[Sith Triumvirate]], which consisted of[^Knights-of-the-Old-Republic-Campaign-Guide-2] [[Kreia|Darth Traya]], [[Darth Nihilus]], and [[Darth Sion]] emerged as the heirs apparent of the Sith Empire. In time, they united most of the remaining Sith Lords beneath their banner. Following the deaths of the Sith Triumvirate on [[Malachor V]], the destruction of the [[Trayus Academy]], and the foiling of their plot to exterminate the Jedi and destabilize the [[Galactic Republic - Legends|Galactic Republic]],[^TSL-1] the leaderless Sith descended into anarchy once again. They turned upon each other and eventually destroyed what little remained of their Empire.[^Knights-of-the-Old-Republic-Campaign-Guide-2]
 
 ## Legacy
 
@@ -65,7 +63,7 @@ Because the Sith Civil War served as the *final* destruction of Revan's Sith Emp
 > ―Bastila Shan, if the male dark side–aligned Revan is chosen
 >
 
-The Sith Civil War first appeared in the [[2004]] [[Obsidian Entertainment]] [[Star Wars video games|video game]], *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*. The title of the conflict would only be stated by [[Bastila Shan]] if the player chooses Revan to be dark side–aligned in that game.[^TSL-3]
+The Sith Civil War first appeared in the [[2004]] [[Obsidian Entertainment]] [[Star Wars video games|video game]], *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*. The title of the conflict would only be stated by [[Bastila Shan]] if the player chooses Revan to be dark side–aligned in that game.[^TSL-1]
 
 ## Appearances
 
@@ -88,9 +86,9 @@ The Sith Civil War first appeared in the [[2004]] [[Obsidian Entertainment]] [[S
 
 ## Notes and references
 
-[^The-New-Essential-Chronology-1]: *[[The New Essential Chronology]]*
+[^TSL-1]: *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 [^Knights-of-the-Old-Republic-Campaign-Guide-2]: *[[Knights of the Old Republic Campaign Guide]]*
-[^TSL-3]: *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
+[^The-Essential-Atlas-3]: *[[The Essential Atlas]]*
 [^Darth-Bane-Path-of-Destruction-4]: *[[Darth Bane - Path of Destruction|Darth Bane: Path of Destruction]]*
 
 In other languages

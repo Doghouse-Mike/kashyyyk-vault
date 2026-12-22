@@ -1,11 +1,18 @@
 ---
 title: "Category:Space stations in the Colonies"
+aliases:
+  - "Category:Space stations in the Colonies"
+source: "https://starwars.fandom.com/wiki/Category:Space_stations_in_the_Colonies"
+revision: 14924856
+archived: 2026-12-22
+categories:
+  - "[[Category - Colonies structures]]"
+  - "[[Category - Space stations by region]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Space stations in the Colonies
+This category is for [[Space station|space stations]] located in the [[Colonies]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

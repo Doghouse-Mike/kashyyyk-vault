@@ -1,20 +1,27 @@
 ---
 title: "Category:Ungulates"
+aliases:
+  - "Category:Ungulates"
+source: "https://starwars.fandom.com/wiki/Category:Ungulates"
+revision: 5465528
+archived: 2026-12-22
+categories:
+  - "[[Category - Mammals]]"
+kind: "Species"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ungulates
+Creatures that are members of the [[Ungulate]] group.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (32)
+## Pages in this category (33)
 
 - [[Ankkox]]
 - [[Arqet]]
 - [[Bovine]]
 - [[Caraboose]]
+- [[Category - Ungulate sentient species|Category:Ungulate sentient species]]
 - [[Cattle - Legends|Cattle/Legends]]
 - [[Dathomiri boar]]
 - [[Drakka boar]]

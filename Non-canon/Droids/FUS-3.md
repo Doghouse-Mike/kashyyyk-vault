@@ -1,8 +1,8 @@
 ---
 title: "FUS-3"
 source: "https://starwars.fandom.com/wiki/FUS-3"
-revision: 15686227
-archived: 2026-12-02
+revision: 15901661
+archived: 2026-12-21
 categories:
   - "[[Category - General labor droid models]]"
   - "[[Category - Junk droids]]"
@@ -15,6 +15,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] FUS-3
+> ![FUS-3-DroidTycoon|250](https://static.wikia.nocookie.net/starwars/images/e/e7/FUS-3-DroidTycoon.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |

@@ -1,8 +1,8 @@
 ---
 title: "Morgana Onasi"
 source: "https://starwars.fandom.com/wiki/Morgana_Onasi"
-revision: 14019638
-archived: 2026-12-02
+revision: 15898306
+archived: 2026-12-21
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -71,7 +71,7 @@ In *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Repu
 - *[[Star Wars - Knights of the Old Republic Handbook|Star Wars: Knights of the Old Republic Handbook]]* (First identified as Morgana Onasi)
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
 
-   [[Timeline 9 - The Mandalorian Wars|Timeline 9: The Mandalorian Wars]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history)) (First mentioned) (Appears in hologram)
+   [[Timeline 9 - The Mandalorian Wars|Timeline 9: The Mandalorian Wars]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history)) (First pictured) (Appears in hologram)
 
 ## Notes and references
 

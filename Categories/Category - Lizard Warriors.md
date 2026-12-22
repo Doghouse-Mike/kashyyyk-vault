@@ -1,11 +1,17 @@
 ---
 title: "Category:Lizard Warriors"
+aliases:
+  - "Category:Lizard Warriors"
+source: "https://starwars.fandom.com/wiki/Category:Lizard_Warriors"
+revision: 7683879
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Lizard Warriors
+This category is for [[Lizard Warrior]] individuals.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

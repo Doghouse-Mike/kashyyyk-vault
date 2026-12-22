@@ -1,11 +1,19 @@
 ---
 title: "Category:Corellian Councilors"
+aliases:
+  - "Category:Corellian Councilors"
+source: "https://starwars.fandom.com/wiki/Category:Corellian_Councilors"
+revision: 12286289
+archived: 2026-12-21
+categories:
+  - "[[Category - Corellians]]"
+  - "[[Category - Legislators and councilors]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Corellian Councilors
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Corellia_Konseyi_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -38,8 +38,8 @@ aliases:
   - "The Sith Lords Restoration Project"
   - "The Sith Lords Restored Content Mod"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic_II:_The_Sith_Lords"
-revision: 15816087
-archived: 2026-12-03
+revision: 15889293
+archived: 2026-12-21
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - 2005 releases]]"
@@ -179,7 +179,7 @@ Surik and Kavar's meeting at the cantina is cut short when Colonel Tobin and his
 
 [[Dantooine - Legends|Dantooine]] [[Jedi Enclave|Enclave]] Sublevel.
 
-Surik leaves Dxun on the repaired *Ebon Hawk* and travels to the grassland planet of [[Dantooine - Legends|Dantooine]], which is still recovering from the [[Attack on Dantooine (Jedi Civil War)|Sith attack]] during the [[Jedi Civil War]]. The surviving populace have established [[Khoonda]], a makeshift government based in the former [[Matale family|Matale]] [[Matale estate|residence]], under the leadership of their [[Administrator - Legends|Administrator]], [[Terena Adare]]. Due to the damage caused by the Jedi Civil War, many people on Dantooine are suspicious and distrustful of the Jedi, or simply any lightsaber-wielding person.
+Surik leaves Dxun on the repaired *Ebon Hawk* and travels to the grassland planet of [[Dantooine - Legends|Dantooine]], which is still recovering from the [[Attack on Dantooine (Jedi Civil War)|Sith attack]] during the [[Jedi Civil War]]. The surviving populace have established [[Khoonda]], a makeshift government based in the former [[Matale family|Matale]] [[Khoonda plains settlement|residence]], under the leadership of their [[Administrator - Legends|Administrator]], [[Terena Adare]]. Due to the damage caused by the Jedi Civil War, many people on Dantooine are suspicious and distrustful of the Jedi, or simply any lightsaber-wielding person.
 
 Concealing her Jedi identity, Surik interacts with the local settlers and hears rumors that Adare had met a Jedi. Adare later reveals to Surik that she is in contact with Jedi Master [[Vrook Lamar]] because she needs his help to protect the settlers; the [[Khoonda Militia]] is too small and weak to resist aggression from a [[Azkul's mercenaries|group of mercenaries]]. Adare also grants Surik permission to search the ruins of the Jedi Enclave.
 
@@ -686,7 +686,7 @@ Miscellanea
 [^SWK-ITW-9]: [StarWarsKnights Interview w/ Chris Avellone](https://web.archive.org/web/20120118102130/http://www.starwarsknights.com/fullstory.php?id=386) on [StarWarsKnights.com](https://web.archive.org/web/20070401114131/http://www.starwarsknights.com) ([[September 4]], [[2007]]) ([original page](http://www.starwarsknights.com/fullstory.php?id=386) now obsolete)
 [^GameSpot-Video-Interview-10]: [Star Wars: Knights of the Old Republic II: The Sith Lords Developer Interview](https://www.gamespot.com/xbox/rpg/kotor2/video/6095390/star-wars-knights-of-the-old-republic-ii-the-sith-lords-developer-interview) on [GameSpot.com](https://en.wikipedia.org/wiki/GameSpot) ([backup link](https://web.archive.org/web/20081208165353/https://www.gamespot.com/xbox/rpg/kotor2/video/6095390/star-wars-knights-of-the-old-republic-ii-the-sith-lords-developer-interview))
 [^Diary-11]: [Star Wars Knights of the Old Republic II: The Sith Lords Designer Diary #2](https://www.gamespot.com/xbox/rpg/kotor2/news.html?sid=6109428&mode=previews) on [GameSpot.com](https://en.wikipedia.org/wiki/GameSpot) ([backup link](https://web.archive.org/web/20121107210948/https://www.gamespot.com/xbox/rpg/kotor2/news.html?sid=6109428&mode=previews))
-[^donato-bsky-12]: [[Donato Giancola]] ([@donatoarts.bsky.social](https://bsky.app/profile/donatoarts.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/donatoarts.bsky.social/post/3mg7c4la7ck2x) on [[March 4]], [[2026]]) ([backup link](https://web.archive.org/web/20260312010739/https://bsky.app/profile/donatoarts.bsky.social/post/3mg7c4la7ck2x))
+[^donato-bsky-12]: [[Donato Giancola]] ([@donatoarts.bsky.social](https://bsky.app/profile/donatoarts.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/donatoarts.bsky.social/post/3mg7c4la7ck2x) on [[March 4]], [[2026]]) ([backup link](https://web.archive.org/web/20260312010739/https://bsky.app/profile/donatoarts.bsky.social/post/3mg7c4la7ck2x))
 [^Kotaku-Interview-13]: [Question Time: Your Interview With Chris Avellone](http://www.kotaku.com.au/2009/06/question-time-your-interview-with-chris-avellone) on [*Kotaku*](https://en.wikipedia.org/wiki/Kotaku) ([[June 3]], [[2009]]) ([backup link](https://web.archive.org/web/20090607083434/http://www.kotaku.com.au/2009/06/question-time-your-interview-with-chris-avellone))
 [^M004-14]: *Star Wars: Knights of the Old Republic II: The Sith Lords* dialogue files, Module 004
 [^WriTSLRCM-15]: [What's restored in TSLRCM](https://deadlystream.com/topic/139-whats-restored-in-tslrcm) by Stoney on [Deadly Stream](https://deadlystream.com) ([backup link](https://web.archive.org/web/20241113012208/https://deadlystream.com/topic/139-whats-restored-in-tslrcm))

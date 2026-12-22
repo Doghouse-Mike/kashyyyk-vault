@@ -3,12 +3,12 @@ title: "Great Scourge of Malachor"
 aliases:
   - "Scourge of Malachor"
 source: "https://starwars.fandom.com/wiki/Great_Scourge_of_Malachor"
-revision: 15872462
-archived: 2026-12-02
+revision: 15899050
+archived: 2026-12-21
 categories:
   - "[[Category - Artificial disasters]]"
   - "[[Category - Battles of Malachor]]"
-  - "[[Category - Battles of the Old Republic-era]]"
+  - "[[Category - Battles of the Sith Wars]]"
   - "[[Category - Canon articles]]"
 continuity: "Canon"
 kind: "Battles & Events"

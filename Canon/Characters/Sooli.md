@@ -3,8 +3,8 @@ title: "Sooli"
 aliases:
   - "Zooli"
 source: "https://starwars.fandom.com/wiki/Sooli"
-revision: 15198466
-archived: 2026-12-03
+revision: 15895008
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -42,3 +42,4 @@ Sooli was first mentioned in the live-action [[Disney+]] series [[Star Wars - An
 In other languages
 
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%A3%E1%83%9A%E1%83%98_(%E1%83%A5%E1%83%A3%E1%83%A0%E1%83%93%E1%83%98%29)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Zooli)

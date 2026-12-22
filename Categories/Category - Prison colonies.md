@@ -1,11 +1,16 @@
 ---
 title: "Category:Prison colonies"
+aliases:
+  - "Category:Prison colonies"
+source: "https://starwars.fandom.com/wiki/Category:Prison_colonies"
+revision: 15184950
+archived: 2026-12-22
+categories:
+  - "[[Category - Prisons]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Prison colonies
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

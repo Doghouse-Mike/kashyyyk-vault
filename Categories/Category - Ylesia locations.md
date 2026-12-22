@@ -1,11 +1,17 @@
 ---
 title: "Category:Ylesia locations"
+aliases:
+  - "Category:Ylesia locations"
+source: "https://starwars.fandom.com/wiki/Category:Ylesia_locations"
+revision: 14888887
+archived: 2026-12-22
+categories:
+  - "[[Category - Hutt Space locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ylesia locations
+Locations on the planet [[Ylesia - Legends|Ylesia]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

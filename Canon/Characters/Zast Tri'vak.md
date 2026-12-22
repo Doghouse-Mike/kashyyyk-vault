@@ -1,8 +1,8 @@
 ---
 title: "Zast Tri'vak"
 source: "https://starwars.fandom.com/wiki/Zast_Tri'vak"
-revision: 15725502
-archived: 2026-12-03
+revision: 15897812
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic senators]]"
@@ -27,7 +27,7 @@ tags:
 > | Species | [[Lannik (species)\|Lannik]][^Halcyon-Legacy-3-2] |
 > | Gender | [[Gender\|Male]][^Halcyon-Legacy-3-2] |
 > | Pronouns | He/him[^Halcyon-Legacy-3-2] |
-> | Hair color | Gray[^Halcyon-Legacy-3-2] |
+> | Hair color | [[Color\|Gray]][^Halcyon-Legacy-3-2] |
 > | Eye color | Brown[^Halcyon-Legacy-3-2] |
 > | Skin color | Light[^Halcyon-Legacy-3-2] |
 > | **Chronological & political information** | |

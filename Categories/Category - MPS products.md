@@ -1,11 +1,16 @@
 ---
 title: "Category:MPS products"
+aliases:
+  - "Category:MPS products"
+source: "https://starwars.fandom.com/wiki/Category:MPS_products"
+revision: 8829294
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# MPS products
+This category is for products from [[MPS - Legends|MPS]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

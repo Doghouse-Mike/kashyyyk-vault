@@ -1,11 +1,15 @@
 ---
 title: "Category:Planetary shield generators"
+aliases:
+  - "Category:Planetary shield generators"
+source: "https://starwars.fandom.com/wiki/Category:Planetary_shield_generators"
+revision: 15632964
+archived: 2026-12-22
+categories:
+  - "[[Category - Shield generators]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Planetary shield generators
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

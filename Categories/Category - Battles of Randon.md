@@ -1,11 +1,18 @@
 ---
 title: "Category:Battles of Randon"
+aliases:
+  - "Category:Battles of Randon"
+source: "https://starwars.fandom.com/wiki/Category:Battles_of_Randon"
+revision: 15450116
+archived: 2026-12-21
+categories:
+  - "[[Category - Battles by planet]]"
+  - "[[Category - Battles in the Mytaranor sector]]"
+kind: "Battles & Events"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Battles of Randon
+Battles, missions, conflicts, etc. on or around [[Randon - Legends|Randon]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

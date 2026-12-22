@@ -1,15 +1,25 @@
 ---
 title: "Category:Interviews"
+aliases:
+  - "Category:Interviews"
+source: "https://starwars.fandom.com/wiki/Category:Interviews"
+revision: 11050033
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars media]]"
+kind: "Media"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category subsumes published or broadcast named interviews with the makers of [[Star Wars]].
 
-# Interviews
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%95%E1%83%98%E1%83%A3%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (200)
+## Pages in this category (202)
 
 - [['You're Hired' to be Darth Vader's Secret Apprentice!|"You're Hired" to be Darth Vader's Secret Apprentice!]]
 - [[A Flash of Inspiration]]
@@ -44,6 +54,8 @@ tags:
 - [[Bucket List]]
 - [[Building a Better Jedi - Justin Chin on Dark Forces II|Building a Better Jedi: Justin Chin on Dark Forces II]]
 - [[Building a Brick Empire]]
+- [[Category - Author interviews|Category:Author interviews]]
+- [[Category - Cast interviews|Category:Cast interviews]]
 - [[Celebrating 10 Years of Kamino's Finest]]
 - [[Celebrating the Star Wars Celebration]]
 - [[Character Building]]

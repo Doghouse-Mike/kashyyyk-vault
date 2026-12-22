@@ -1,11 +1,17 @@
 ---
 title: "Category:Taloraan residents"
+aliases:
+  - "Category:Taloraan residents"
+source: "https://starwars.fandom.com/wiki/Category:Taloraan_residents"
+revision: 12165282
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by planet]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Taloraan residents
+This category is for residents of the [[Planet - Legends|planet]] [[Taloraan - Legends|Taloraan]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

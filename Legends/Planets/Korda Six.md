@@ -3,8 +3,8 @@ title: "Korda Six"
 aliases:
   - "Korda 6"
 source: "https://starwars.fandom.com/wiki/Korda_Six"
-revision: 15117668
-archived: 2026-12-02
+revision: 15892104
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square O-8]]"
@@ -46,7 +46,9 @@ tags:
 
 ## Sources
 
+- *[[Star Wars - Panel to Panel|Star Wars: Panel to Panel]]* (Picture only)
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
+- *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 
 ## Notes and references

@@ -1,8 +1,8 @@
 ---
 title: "Asa Kalama"
 source: "https://starwars.fandom.com/wiki/Asa_Kalama"
-revision: 15791125
-archived: 2026-12-02
+revision: 15894383
+archived: 2026-12-21
 categories:
   - "[[Category - Walt Disney Imagineers]]"
 kind: "People"
@@ -18,7 +18,7 @@ tags:
 > | Occupation | Vice president and executive for creative & interactive experiences[^Darth-Vader-1] |
 > | Companies | [[Walt Disney Imagineering]][^Darth-Vader-1] |
 
-**Asa Kalama** is the Vice President and Executive for Creative and Interactive Experiences at [[Walt Disney Imagineering]].[^Darth-Vader-1] In his previous role as executive creative director, he led development of [[Millennium Falcon - Smugglers Run (2)|*Millennium Falcon*: Smuggler's Run]][^Smugglers-2] and [[Star Wars - Datapad|*Star Wars*: Datapad]] at [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]].[^Datapad-3] Kalama also worked on [[Star Wars - Rise of the Resistance|*Star Wars*: Rise of the Resistance]].[^Wish-4] In [[2026]], Kalama oversaw the extensive updates to [[Disneyland]]'s version of *Star Wars*: Galaxy's Edge,[^Darth-Vader-1] including a new mission for Smuggler's Run.[^MandoGroguSmugglers-5]
+**Asa Kalama** is the Vice President and Executive for Creative and Interactive Experiences at [[Walt Disney Imagineering]].[^Darth-Vader-1] In his previous role as executive creative director, he led development of [[Millennium Falcon - Smugglers Run (2)|*Millennium Falcon*: Smugglers Run]][^Smugglers-2] and [[Star Wars - Datapad|*Star Wars*: Datapad]] at [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]].[^Datapad-3] Kalama also worked on [[Star Wars - Rise of the Resistance|*Star Wars*: Rise of the Resistance]].[^Wish-4] In [[2026]], Kalama oversaw the extensive updates to [[Disneyland]]'s version of *Star Wars*: Galaxy's Edge,[^Darth-Vader-1] including a new mission for Smuggler's Run.[^MandoGroguSmugglers-5]
 
 ## Sources
 

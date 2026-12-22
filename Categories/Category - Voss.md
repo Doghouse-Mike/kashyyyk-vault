@@ -1,15 +1,21 @@
 ---
 title: "Category:Voss"
+aliases:
+  - "Category:Voss"
+source: "https://starwars.fandom.com/wiki/Category:Voss"
+revision: 12004707
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by species]]"
+  - "[[Category - Voss culture]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Voss
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (59)
+## Pages in this category (61)
 
 - [[Alben-Bal]]
 - [[Amin-Le]]
@@ -18,6 +24,8 @@ tags:
 - [[Azula-Hej]]
 - [[Bas-Ton]]
 - [[Bera-De]]
+- [[Category - Voss commandos|Category:Voss commandos]]
+- [[Category - Voss Mystics|Category:Voss Mystics]]
 - [[Cavrus-Til]]
 - [[Dajan-Ko]]
 - [[Denan-Mal]]

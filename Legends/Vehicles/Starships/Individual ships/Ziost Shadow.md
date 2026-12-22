@@ -1,8 +1,8 @@
 ---
 title: "Ziost Shadow"
 source: "https://starwars.fandom.com/wiki/Ziost_Shadow"
-revision: 15666644
-archived: 2026-12-03
+revision: 15892899
+archived: 2026-12-21
 categories:
   - "[[Category - Harrower-class dreadnoughts]]"
   - "[[Category - Legends articles]]"
@@ -63,7 +63,7 @@ The ship also had a museum with pavilions dedicated to the History of [[Korriban
 
 During the [[Cold War (Galactic Republic–Sith Empire)|Cold War]], Ziost Shadow orbited [[Vaiken Spacedock]]. It served a staging ground for many Imperial military activities, such as the suppression of [[Directive 7]]. Among the Imperial command stationed on Ziost Shadow was [[Moff - Legends|Moff]] [[Altiss]],[^TOR-1] as well as Moff [[Kresk]], when he was coordinating [[Seizure of CZ-198|seizure of CZ-198]] during the reorganization of [[Czerka Arms - Legends|Czerka Corporation]],[^titans-4] and [[General - Legends|General]] [[Threnoldt]], who assembled strike teams on board of the ship before sending them to the [[Eternity Vault]].[^Eternity-7]
 
-In [[3639 BBY]][^Date-1-1-8], during the [[Tion Hegemony rakghoul outbreak|rakghoul crisis]] in [[Tion Hegemony - Legends|Tion Hegemony]], Ziost Shadow functioned as [[Darth Nurin]]'s personal flagship, from which she conducted operations to [[Kaon]] and [[Ord Mantell - Legends|Ord Mantel]], to avert the potential galactic disaster and seize any available scientific data concerning the [[Rakghoul plague - Legends|plague]] for the Empire.[^tion-hegemony-2]
+In [[3639 BBY]][^Date-1-1-8], during the [[Tion Hegemony rakghoul outbreak|rakghoul crisis]] in [[Tion Hegemony - Legends|Tion Hegemony]], Ziost Shadow functioned as [[Darth Nurin]]'s personal flagship, from which she conducted operations to [[Kaon]] and [[Ord Mantell - Legends|Ord Mantell]], to avert the potential galactic disaster and seize any available scientific data concerning the [[Rakghoul plague - Legends|plague]] for the Empire.[^tion-hegemony-2]
 
 A [[3638 BBY|year later]],[^Date-2-4-9] Ziost Shadow came under the command of [[Moff - Legends|Moff]] [[Varnus Orlec]], who organized a [[Battle of Darvannis|mission]] to [[Darvannis|Darvanis]] from the ship.[^Scum-3]
 

@@ -1,11 +1,17 @@
 ---
 title: "Category:Prosecutor locations"
+aliases:
+  - "Category:Prosecutor locations"
+source: "https://starwars.fandom.com/wiki/Category:Prosecutor_locations"
+revision: 12077843
+archived: 2026-12-22
+categories:
+  - "[[Category - Spacecraft locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Prosecutor locations
+Locations of the *[[Prosecutor]]*.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

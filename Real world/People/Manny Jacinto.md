@@ -1,8 +1,8 @@
 ---
 title: "Manny Jacinto"
 source: "https://starwars.fandom.com/wiki/Manny_Jacinto"
-revision: 15762797
-archived: 2026-12-02
+revision: 15899742
+archived: 2026-12-21
 categories:
   - "[[Category - Star Wars - The Acolyte actors]]"
 kind: "People"
@@ -15,11 +15,12 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Nationality | Canadian[^EPN-interview-1] |
+> | Born | [[August 19]], [[1987]], [Quezon City](https://en.wikipedia.org/wiki/Quezon_City), [Philippines](https://en.wikipedia.org/wiki/Philippines)[^Canadian-Encylopedia-1] |
+> | Nationality | Canadian[^EPN-interview-2] |
 > | **Career** | |
-> | Occupation | Actor[^Announcement-2] |
+> | Occupation | Actor[^Announcement-3] |
 
-**Manuel Luis Jacinto** is a Canadian[^EPN-interview-1] actor who portrayed "[[The Stranger|the Stranger]]" in *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]*.[^Announcement-2] He is best known for starring as [Jason Mendoza](https://thegoodplace.fandom.com/wiki/Jason_Mendoza) in the sitcom series *[The Good Place](https://en.wikipedia.org/wiki/The_Good_Place)*[^Deadline-3] (acting opposite *[[Star Wars Rebels]]* voice actor [[Tiya Sircar]]), and for playing Code in the [[Netflix]] series *[Brand New Cherry Flavor](https://en.wikipedia.org/wiki/Brand_New_Cherry_Flavor)*,[^Deadline-Brand-New-Cherry-Flavor-4] and Yao in the miniseries *[Nine Perfect Strangers](https://en.wikipedia.org/wiki/Nine_Perfect_Strangers_(TV_series%29)*.[^Collider-5]
+**Manuel Luis Jacinto** (born [[August 19]], [[1987]], in [Quezon City](https://en.wikipedia.org/wiki/Quezon_City), [Philippines](https://en.wikipedia.org/wiki/Philippines))[^Canadian-Encylopedia-1] is a Canadian[^EPN-interview-2] actor who portrayed "[[The Stranger|the Stranger]]" in *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]*.[^Announcement-3] He is best known for starring as [Jason Mendoza](https://thegoodplace.fandom.com/wiki/Jason_Mendoza) in the sitcom series *[The Good Place](https://en.wikipedia.org/wiki/The_Good_Place)*[^Deadline-4] (acting opposite *[[Star Wars Rebels]]* voice actor [[Tiya Sircar]]), and for playing Code in the [[Netflix]] series *[Brand New Cherry Flavor](https://en.wikipedia.org/wiki/Brand_New_Cherry_Flavor)*,[^Deadline-Brand-New-Cherry-Flavor-5] and Yao in the miniseries *[Nine Perfect Strangers](https://en.wikipedia.org/wiki/Nine_Perfect_Strangers_(TV_series%29)*.[^Collider-6]
 
 ## Works
 
@@ -27,12 +28,12 @@ tags:
 
 | Year | Title | Series | Contribution(s) |
 | --- | --- | --- | --- |
-| [[2024]] | "[[Lost - Found\|Lost / Found]]" | *[[Star Wars - The Acolyte\|Star Wars: The Acolyte]]* | [[The Stranger]][^Lost-Found-6] |
-| 2024 | "[[Revenge - Justice\|Revenge / Justice]]" | *The Acolyte* | The Stranger[^Revenge-Justice-7] |
-| 2024 | "[[Day (episode)\|Day]]" | *The Acolyte* | The Stranger[^Day-8] |
-| 2024 | "[[Night]]" | *The Acolyte* | The Stranger[^Night-9] |
-| 2024 | "[[Teach - Corrupt\|Teach / Corrupt]]" | *The Acolyte* | The Stranger[^Teach-Corrupt-10] |
-| 2024 | "[[The Acolyte (episode)\|The Acolyte]]" | *The Acolyte* | The Stranger[^The-Acolyte-11] |
+| [[2024]] | "[[Lost - Found\|Lost / Found]]" | *[[Star Wars - The Acolyte\|Star Wars: The Acolyte]]* | [[The Stranger]][^Lost-Found-7] |
+| 2024 | "[[Revenge - Justice\|Revenge / Justice]]" | *The Acolyte* | The Stranger[^Revenge-Justice-8] |
+| 2024 | "[[Day (episode)\|Day]]" | *The Acolyte* | The Stranger[^Day-9] |
+| 2024 | "[[Night]]" | *The Acolyte* | The Stranger[^Night-10] |
+| 2024 | "[[Teach - Corrupt\|Teach / Corrupt]]" | *The Acolyte* | The Stranger[^Teach-Corrupt-11] |
+| 2024 | "[[The Acolyte (episode)\|The Acolyte]]" | *The Acolyte* | The Stranger[^The-Acolyte-12] |
 
 ## Sources
 
@@ -41,17 +42,18 @@ tags:
 
 ## Notes and references
 
-[^EPN-interview-1]: [THE ACOLYTE - Amandla Stenberg & Manny Jacinto - Star Wars' Newest Stars! - Electric Playground](https://www.youtube.com/watch?v=EZMLTybn6Vo) on the [Electric Playground Network](https://www.youtube.com/EPN) [YouTube channel](https://www.youtube.com/EPN) ([[May 28]], [[2024]]) ([backup link](https://web.archive.org/web/20240528192954/https://www.youtube.com/watch?v=EZMLTybn6Vo))
-[^Announcement-2]: [*The Acolyte* Original Series Cast Revealed](https://www.starwars.com/news/the-acolyte-original-series-cast-revealed) on [[StarWars.com]] ([[November 7]], [[2022]]) ([backup link](https://web.archive.org/web/20221107142728/https://www.starwars.com/news/the-acolyte-original-series-cast-revealed))
-[^Deadline-3]: [*Good Place* NBC comedy series casts Manny Jacinto; Julie Goldman joins ABC's Weeks/Mackay Project](https://deadline.com/2016/03/good-place-nbc-comedy-series-casts-manny-jacinto-julie-goldman-weeks-mackay-1201714198) by Denie Petski on [*Deadline*](https://en.wikipedia.org/wiki/Deadline_Hollywood) ([[March 3]], [[2016]]) ([backup link](https://web.archive.org/web/20170201025207/https://deadline.com/2016/03/good-place-nbc-comedy-series-casts-manny-jacinto-julie-goldman-weeks-mackay-1201714198))
-[^Deadline-Brand-New-Cherry-Flavor-4]: [N'Brand New Cherry Flavor' Series Headlined By Rosa Salazar A Go At Netflix; Catherine Keener, Eric Lange, Jeff Ward & Manny Jacinto Co-Star In Horror Adaptation](https://deadline.com/2019/11/brand-new-cherry-flavor-series-netflix-rosa-salazar-star-catherine-keener-eric-lange-jeff-ward-manny-jacinto-co-star-horror-adaptation-todd-grimson-1202787381) by Nellie Andreeva on [*Deadline*](https://en.wikipedia.org/wiki/Deadline_Hollywood) ([[November 15]], [[2019]]) ([backup link](https://web.archive.org/web/20220921234310/https://deadline.com/2019/11/brand-new-cherry-flavor-series-netflix-rosa-salazar-star-catherine-keener-eric-lange-jeff-ward-manny-jacinto-co-star-horror-adaptation-todd-grimson-1202787381))
-[^Collider-5]: [Manny Jacinto on His Favorite 'Nine Perfect Strangers' Moments and Why He May Never Say Goodbye to His 'Good Place' Character](https://collider.com/manny-jacinto-nine-perfect-strangers-the-good-place-interview) by Christina Radish on [*Collider*](https://en.wikipedia.org/wiki/Valnet#Collider) ([[August 30]], [[2021]]) ([backup link](https://web.archive.org/web/20220802040619/https://collider.com/manny-jacinto-nine-perfect-strangers-the-good-place-interview))
-[^Lost-Found-6]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Lost - Found|Lost / Found]]"
-[^Revenge-Justice-7]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Revenge - Justice|Revenge / Justice]]"
-[^Day-8]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Day (episode)|Day]]"
-[^Night-9]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Night]]"
-[^Teach-Corrupt-10]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Teach - Corrupt|Teach / Corrupt]]"
-[^The-Acolyte-11]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[The Acolyte (episode)|The Acolyte]]"
+[^Canadian-Encylopedia-1]: [Manny Jacinto](https://thecanadianencyclopedia.ca/en/article/manny-jacinto) by Ysh Cabana on *[The Canadian Encyclopedia](https://en.wikipedia.org/wiki/The_Canadian_Encyclopedia)* ([[August 12]], [[2024]]) ([backup link](https://web.archive.org/web/20251213144114/https://thecanadianencyclopedia.ca/en/article/manny-jacinto))
+[^EPN-interview-2]: [THE ACOLYTE - Amandla Stenberg & Manny Jacinto - Star Wars' Newest Stars! - Electric Playground](https://www.youtube.com/watch?v=EZMLTybn6Vo) on the [Electric Playground Network](https://www.youtube.com/EPN) [YouTube channel](https://www.youtube.com/EPN) ([[May 28]], [[2024]]) ([backup link](https://web.archive.org/web/20240528192954/https://www.youtube.com/watch?v=EZMLTybn6Vo))
+[^Announcement-3]: [*The Acolyte* Original Series Cast Revealed](https://www.starwars.com/news/the-acolyte-original-series-cast-revealed) on [[StarWars.com]] ([[November 7]], [[2022]]) ([backup link](https://web.archive.org/web/20221107142728/https://www.starwars.com/news/the-acolyte-original-series-cast-revealed))
+[^Deadline-4]: [*Good Place* NBC comedy series casts Manny Jacinto; Julie Goldman joins ABC's Weeks/Mackay Project](https://deadline.com/2016/03/good-place-nbc-comedy-series-casts-manny-jacinto-julie-goldman-weeks-mackay-1201714198) by Denie Petski on [*Deadline*](https://en.wikipedia.org/wiki/Deadline_Hollywood) ([[March 3]], [[2016]]) ([backup link](https://web.archive.org/web/20170201025207/https://deadline.com/2016/03/good-place-nbc-comedy-series-casts-manny-jacinto-julie-goldman-weeks-mackay-1201714198))
+[^Deadline-Brand-New-Cherry-Flavor-5]: [N'Brand New Cherry Flavor' Series Headlined By Rosa Salazar A Go At Netflix; Catherine Keener, Eric Lange, Jeff Ward & Manny Jacinto Co-Star In Horror Adaptation](https://deadline.com/2019/11/brand-new-cherry-flavor-series-netflix-rosa-salazar-star-catherine-keener-eric-lange-jeff-ward-manny-jacinto-co-star-horror-adaptation-todd-grimson-1202787381) by Nellie Andreeva on [*Deadline*](https://en.wikipedia.org/wiki/Deadline_Hollywood) ([[November 15]], [[2019]]) ([backup link](https://web.archive.org/web/20220921234310/https://deadline.com/2019/11/brand-new-cherry-flavor-series-netflix-rosa-salazar-star-catherine-keener-eric-lange-jeff-ward-manny-jacinto-co-star-horror-adaptation-todd-grimson-1202787381))
+[^Collider-6]: [Manny Jacinto on His Favorite 'Nine Perfect Strangers' Moments and Why He May Never Say Goodbye to His 'Good Place' Character](https://collider.com/manny-jacinto-nine-perfect-strangers-the-good-place-interview) by Christina Radish on [*Collider*](https://en.wikipedia.org/wiki/Valnet#Collider) ([[August 30]], [[2021]]) ([backup link](https://web.archive.org/web/20220802040619/https://collider.com/manny-jacinto-nine-perfect-strangers-the-good-place-interview))
+[^Lost-Found-7]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Lost - Found|Lost / Found]]"
+[^Revenge-Justice-8]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Revenge - Justice|Revenge / Justice]]"
+[^Day-9]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Day (episode)|Day]]"
+[^Night-10]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Night]]"
+[^Teach-Corrupt-11]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Teach - Corrupt|Teach / Corrupt]]"
+[^The-Acolyte-12]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[The Acolyte (episode)|The Acolyte]]"
 
 ## External links
 

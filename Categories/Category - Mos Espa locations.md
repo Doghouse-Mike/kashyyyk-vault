@@ -1,15 +1,25 @@
 ---
 title: "Category:Mos Espa locations"
+aliases:
+  - "Category:Mos Espa locations"
+source: "https://starwars.fandom.com/wiki/Category:Mos_Espa_locations"
+revision: 15454465
+archived: 2026-12-22
+categories:
+  - "[[Category - Tatooine locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+For buildings and locations located in [[Mos Espa - Legends|Mos Espa]].
 
-# Mos Espa locations
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%9B%E1%83%9D%E1%83%A1_%E1%83%94%E1%83%A1%E1%83%9E%E1%83%90%E1%83%A1_%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (68)
+## Pages in this category (69)
 
 - [[7-Gee Lounge]]
 - [[Akim's Munch]]
@@ -21,6 +31,7 @@ tags:
 - [[Blue Brubb]]
 - [[Bo Charmian Racing School]]
 - [[Captain Neg's house]]
+- [[Category - Jabba's Palace locations|Category:Jabba's Palace locations]]
 - [[Commentary box]]
 - [[Concessions concourses]]
 - [[Dust Bowl saloon]]

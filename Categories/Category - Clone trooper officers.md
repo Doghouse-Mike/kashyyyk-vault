@@ -1,22 +1,41 @@
 ---
 title: "Category:Clone trooper officers"
+aliases:
+  - "Category:Clone trooper officers"
+source: "https://starwars.fandom.com/wiki/Category:Clone_trooper_officers"
+revision: 15619395
+archived: 2026-12-21
+categories:
+  - "[[Category - Clone troopers]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for [[Clone trooper officer|clone trooper officers]].
 
-# Clone trooper officers
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%98_%E1%83%9D%E1%83%A4%E1%83%98%E1%83%AA%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Klon_subay_askerler)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9A%D0%BB%D0%BE%D0%BD%D0%B8-%D0%BE%D1%84%D1%96%D1%86%D0%B5%D1%80%D0%B8)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (63)
+## Pages in this category (69)
 
 - [[Ace (clone trooper)]]
 - [[Aven (clone trooper)]]
 - [[Barr]]
 - [[Bow (clone stormtrooper)]]
 - [[Buzz]]
+- [[Category - Clone Marshal Commanders|Category:Clone Marshal Commanders]]
+- [[Category - Clone naval officers|Category:Clone naval officers]]
+- [[Category - Clone trooper captains|Category:Clone trooper captains]]
+- [[Category - Clone trooper commanders|Category:Clone trooper commanders]]
+- [[Category - Clone trooper sergeants|Category:Clone trooper sergeants]]
 - [[CL-33 - 890|CL-33/890]]
+- [[CT-3423 (2)|CT-3423]]
+- [[CT-3423 - Legends|CT-3423/Legends]]
 - [[Four-One]]
 - [[Galle]]
 - [[Galle - Legends|Galle/Legends]]
@@ -58,7 +77,6 @@ tags:
 - [[Unidentified clone 3 (cremation center)]]
 - [[Unidentified clone chief medic]]
 - [[Unidentified clone communications officer]]
-- [[Unidentified clone lieutenant]]
 - [[Unidentified clone medical officer (Ord Cestus)]]
 - [[Unidentified clone medical officer (Ryndellia system)]]
 - [[Unidentified clone medical officer (Ryndellia system) - Legends|Unidentified clone medical officer (Ryndellia system)/Legends]]

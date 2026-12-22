@@ -4,8 +4,8 @@ aliases:
   - "Sarlaac stabilizer"
   - "Sarlacc stabilizer"
 source: "https://starwars.fandom.com/wiki/Ancient_Abyss"
-revision: 15794051
-archived: 2026-12-02
+revision: 15888073
+archived: 2026-12-21
 categories:
   - "[[Category - Ceremonial locations]]"
   - "[[Category - Felucia locations]]"
@@ -61,6 +61,7 @@ When Starkiller [[Battle of Felucia (Great Jedi Purge)|arrived once again]] to s
 
 ## Sources
 
+- *[[The Art and Making of Star Wars - The Force Unleashed|The Art and Making of Star Wars: The Force Unleashed]]*
 - *[[The Force Unleashed Campaign Guide]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

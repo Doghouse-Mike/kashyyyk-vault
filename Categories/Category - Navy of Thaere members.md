@@ -1,20 +1,30 @@
 ---
 title: "Category:Navy of Thaere members"
+aliases:
+  - "Category:Navy of Thaere members"
+source: "https://starwars.fandom.com/wiki/Category:Navy_of_Thaere_members"
+revision: 12293055
+archived: 2026-12-22
+categories:
+  - "[[Category - Individuals by faction]]"
+  - "[[Category - Military personnel]]"
+kind: "Characters"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+In other languages
 
-# Navy of Thaere members
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Thaere_Donanmas%C4%B1_%C3%BCyeleri)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (41)
+## Pages in this category (42)
 
 - [[Baltor Yfridian]]
 - [[Bender Sonship]]
 - [[Bennings]]
 - [[Brik]]
+- [[Category - Thaereian Intelligence members|Category:Thaereian Intelligence members]]
 - [[Dalin]]
 - [[Deidre Jocund]]
 - [[Delas Fotrin]]

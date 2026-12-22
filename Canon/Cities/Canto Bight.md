@@ -1,8 +1,8 @@
 ---
 title: "Canto Bight"
 source: "https://starwars.fandom.com/wiki/Canto_Bight"
-revision: 15871263
-archived: 2026-12-02
+revision: 15888101
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cantonica locations]]"
@@ -18,6 +18,7 @@ points_of_interest:
   - "[[Kessen's Alley]]"
   - "[[Klang's Place]]"
   - "[[Old Town (Canto Bight)]]"
+  - "[[Radiant]]"
   - "[[South Stretch Worker's District]]"
   - "[[Ubialla Gheal's nightclub]]"
   - "[[Zord's Spa and Bathhouse]]"
@@ -33,7 +34,7 @@ tags:
 > |---|---|
 > | **Location information** | |
 > | Celestial body | [[Cantonica]][^Databank-1] |
-> | Points of interest | • [[Blue Wall]][^Rules-of-the-Game-2]<br>• [[Café Raduli]][^Rules-of-the-Game-2]<br>• [[Canto Bight Piazza]][^Rules-of-the-Game-2]<br>• [[Canto Bight police headquarters]][^Canto-Bight-Police-3]<br>• [[Canto Bight spaceport]][^Rules-of-the-Game-2]<br>• [[Canto Casino and Racetrack]][^Rules-of-the-Game-2]<br>• [[Coruscant Hotel and Casino]][^Most-Wanted-4]<br>• [[Kessen's Alley]][^CLNE-5]<br>• [[Klang's Place]][^Rules-of-the-Game-2]<br>• [[Old Town (Canto Bight)\|Old City]][^Rules-of-the-Game-2]<br>• [[South Stretch Worker's District]][^Aphra-7-6]<br>• [[Ubialla Gheal's nightclub]][^Rules-of-the-Game-2]<br>• V-333's Silken Parlor[^Rules-of-the-Game-2]<br>• Vesustrian[^Most-Wanted-4]<br>• [[Zord's Spa and Bathhouse]][^Rules-of-the-Game-2] |
+> | Points of interest | • [[Blue Wall]][^Rules-of-the-Game-2]<br>• [[Café Raduli]][^Rules-of-the-Game-2]<br>• [[Canto Bight Piazza]][^Rules-of-the-Game-2]<br>• [[Canto Bight police headquarters]][^Canto-Bight-Police-3]<br>• [[Canto Bight spaceport]][^Rules-of-the-Game-2]<br>• [[Canto Casino and Racetrack]][^Rules-of-the-Game-2]<br>• [[Coruscant Hotel and Casino]][^Most-Wanted-4]<br>• [[Kessen's Alley]][^CLNE-5]<br>• [[Klang's Place]][^Rules-of-the-Game-2]<br>• [[Old Town (Canto Bight)\|Old City]][^Rules-of-the-Game-2]<br>• [[Radiant]][^Edge-of-the-Abyss-6]<br>• [[South Stretch Worker's District]][^Aphra-7-7]<br>• [[Ubialla Gheal's nightclub]][^Rules-of-the-Game-2]<br>• V-333's Silken Parlor[^Rules-of-the-Game-2]<br>• Vesustrian[^Most-Wanted-4]<br>• [[Zord's Spa and Bathhouse]][^Rules-of-the-Game-2] |
 
 > "*I wish I could put my fist through this whole lousy, beautiful town.*"
 >
@@ -56,7 +57,7 @@ tags:
 
 The Canto Casino was a main attraction of Canto Bight.
 
-Canto Bight was the [[Capital|capital]][^TLJ-Junior-novel-8] [[City|city]] of [[Cantonica]], situated on the shores of the [[Sea of Cantonica]], the largest artificial [[Ocean|ocean]] in [[The galaxy|the galaxy]].[^Rules-of-the-Game-2] Canto Bight was a destination for wealthy tourists, [[Gambling|gamblers]], and war profiteers who visited its lavish casinos and racetracks; child workers [[Fathier racing|rode]] quadruped creatures called [[Fathier|fathiers]] at the races. The [[Canto Bight Police Department]] were the primary [[Law enforcement agency|law enforcement]] of the city.[^TLJVD-9] The city's [[South Stretch Worker's District]], home to the [[Sixth Kin]],[^Aphra-7-6] was a vibrant district where residents and opportunists made a living off tourism. Canto Bight constantly evolved, with new distractions constructed onto the city's core every cycle.[^Outlaws-10]
+Canto Bight was the [[Capital|capital]][^TLJ-Junior-novel-9] [[City|city]] of [[Cantonica]], situated on the shores of the [[Sea of Cantonica]], the largest artificial [[Ocean|ocean]] in [[The galaxy|the galaxy]].[^Rules-of-the-Game-2] Canto Bight was a destination for wealthy tourists, [[Gambling|gamblers]], and war profiteers who visited its lavish casinos and racetracks; child workers [[Fathier racing|rode]] quadruped creatures called [[Fathier|fathiers]] at the races. The [[Canto Bight Police Department]] were the primary [[Law enforcement agency|law enforcement]] of the city.[^TLJVD-10] The city's [[South Stretch Worker's District]], home to the [[Sixth Kin]],[^Aphra-7-7] was a vibrant district where residents and opportunists made a living off tourism. Canto Bight constantly evolved, with new distractions constructed onto the city's core every cycle.[^Outlaws-11]
 
 ## History
 
@@ -65,9 +66,9 @@ Canto Bight was the [[Capital|capital]][^TLJ-Junior-novel-8] [[City|city]] of [[
 > ―Rose Tico
 >
 
-Canto Bight was a hedonistic tourism and gambling destination on the [[Outer Rim Territories|Outer Rim]] world of Cantonica, which was part of a corporate fiefdom known as the [[Corporate Sector]].[^TLJVD-9] The city was built for the sole purpose of offering the greatest, most exclusive, and expensive entertainment in [[The galaxy|the galaxy]].[^Outlaws-10] A young [[Binnot Ullo]] and [[Axel Greylark]] once swam in the oceans offshore of Canto Bight, after which they stole pies to eat under the sunshine. During the [[Night of Sorrow|Battle of Dalna]], Ullo recalled the memory as a way to try and trick Greylark into letting him escape, promising his former friend that they could do it again and become [[Prince|princes]] of [[The galaxy|the galaxy]]. While he seemed initially open to rekindling their old brotherhood, Greylark was unable to forgive Ullo for destroying his beloved [[Droid|droid]] [[QN-1]].[^Cataclysm-11]
+Canto Bight was a hedonistic tourism and gambling destination on the [[Outer Rim Territories|Outer Rim]] world of Cantonica, which was part of a corporate fiefdom known as the [[Corporate Sector]].[^TLJVD-10] The city was built for the sole purpose of offering the greatest, most exclusive, and expensive entertainment in [[The galaxy|the galaxy]].[^Outlaws-11] A young [[Binnot Ullo]] and [[Axel Greylark]] once swam in the oceans offshore of Canto Bight, after which they stole pies to eat under the sunshine. During the [[Night of Sorrow|Battle of Dalna]], Ullo recalled the memory as a way to try and trick Greylark into letting him escape, promising his former friend that they could do it again and become [[Prince|princes]] of [[The galaxy|the galaxy]]. While he seemed initially open to rekindling their old brotherhood, Greylark was unable to forgive Ullo for destroying his beloved [[Droid|droid]] [[QN-1]].[^Cataclysm-12]
 
-At some point, the smuggler [[Landonis Balthazar Calrissian|Lando Calrissian]] played a card game in the city with a gambler named [[Brushaun]], the latter losing two thousand credits when Lando won the game.[^Double-or-Nothing-1-12] The [[Tonnika sisters]] pulled a job in the casino on one occasion.[^You-Owe-Me-a-Ride-13]. The scoundrel [[Kay Vess]] was also born and raised there until she left at twenty two years old to run from both the [[Sixth Kin]] and [[Zerek Besh]] of whom she fell foul of because of two botched heists.[^Outlaws-10]
+At some point, the smuggler [[Landonis Balthazar Calrissian|Lando Calrissian]] played a card game in the city with a gambler named [[Brushaun]], the latter losing two thousand credits when Lando won the game.[^Double-or-Nothing-1-13] The [[Tonnika sisters]] pulled a job in the casino on one occasion.[^You-Owe-Me-a-Ride-14]. The scoundrel [[Kay Vess]] was also born and raised there until she left at twenty two years old to run from both the [[Sixth Kin]] and [[Zerek Besh]] of whom she fell foul of because of two botched heists.[^Outlaws-11]
 
 ![Canto Bight during the Galactic Civil War|250](https://static.wikia.nocookie.net/starwars/images/9/9f/CantoBightProfilePromo-Outlaws.jpg/revision/latest/scale-to-width-down/800)
 
@@ -76,21 +77,21 @@ At some point, the smuggler [[Landonis Balthazar Calrissian|Lando Calrissian]] p
 
 Canto Bight during the Galactic Civil War
 
-At the time of the [[Galactic Civil War]], Canto Bight was already being referred to as the home of the most luxurious casino around by certain individuals.[^TEOL-14] [[Ronen Tagge]] had a [[Ronen Tagge's Private Penthouse|penthouse]] in the city where he would hold parties.[^Aphra3-15]
+At the time of the [[Galactic Civil War]], Canto Bight was already being referred to as the home of the most luxurious casino around by certain individuals.[^TEOL-15] [[Ronen Tagge]] had a [[Ronen Tagge's Private Penthouse|penthouse]] in the city where he would hold parties.[^Aphra3-16]
 
-During the [[First Order-Resistance War]], the [[Resistance]] operatives Finn, Rose Tico and [[BB-8]] traveled to Canto Bight as part of a [[Mission to Canto Bight|mission]] to recruit the [[Master Codebreaker]] in order to disable the [[First Order]]'s [[Hyperspace tracker|hyperspace tracker]]; Finn and Rose[^Episode-VIII-7] crashed[^Captured-16] their [[Resistance transport pod|ship]] on a public beach, leading the [[Abednedo]] businessman [[Slowen Lo]] to alert the Canto Bight Police Department.[^Episode-VIII-7]
+During the [[First Order-Resistance War]], the [[Resistance]] operatives Finn, Rose Tico and [[BB-8]] traveled to Canto Bight as part of a [[Mission to Canto Bight|mission]] to recruit the [[Master Codebreaker]] in order to disable the [[First Order]]'s [[Hyperspace tracker|hyperspace tracker]]; Finn and Rose[^Episode-VIII-8] crashed[^Captured-17] their [[Resistance transport pod|ship]] on a public beach, leading the [[Abednedo]] businessman [[Slowen Lo]] to alert the Canto Bight Police Department.[^Episode-VIII-8]
 
-They tried to make contact with the Master Codebreaker, but were instead arrested by Canto Bight police for a traffic violation. While being detained at the [[Canto Bight police headquarters]], the two met the [[Slicer|slicer]] [[DJ]], who offered to help them disable the hyperspace tracker in return for their freedom. BB-8 also tied-up the guards, allowing Finn, Rose and DJ to escape the jail. While fleeing through the racetrack, Rose convinced a child worker named [[Temiri Blagg]] to help them escape, in return for giving him her Resistance ring. Blagg released a herd of fathiers, which stampeded through the streets of Canto Bight, causing the town's businesses significant damages.[^Episode-VIII-7]
+They tried to make contact with the Master Codebreaker, but were instead arrested by Canto Bight police for a traffic violation. While being detained at the [[Canto Bight police headquarters]], the two met the [[Slicer|slicer]] [[DJ]], who offered to help them disable the hyperspace tracker in return for their freedom. BB-8 also tied-up the guards, allowing Finn, Rose and DJ to escape the jail. While fleeing through the racetrack, Rose convinced a child worker named [[Temiri Blagg]] to help them escape, in return for giving him her Resistance ring. Blagg released a herd of fathiers, which stampeded through the streets of Canto Bight, causing the town's businesses significant damages.[^Episode-VIII-8]
 
-Finn and Rose escaped on the back of a fathier to Canto Bight's outskirts, where they were picked up by DJ and BB-8, who had stolen the luxury yacht *[[Libertine]]*. The group then traveled to the First Order [[Mega-class Star Dreadnought|*Mega*-class Star Dreadnought]] *[[Supremacy]]* in an attempt to disable the hyperspace tracker.[^Episode-VIII-7]
+Finn and Rose escaped on the back of a fathier to Canto Bight's outskirts, where they were picked up by DJ and BB-8, who had stolen the luxury yacht *[[Libertine]]*. The group then traveled to the First Order [[Mega-class Star Dreadnought|*Mega*-class Star Dreadnought]] *[[Supremacy]]* in an attempt to disable the hyperspace tracker.[^Episode-VIII-8]
 
 ## Behind the scenes
 
-Canto Bight was created for [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]], and it was described by director [[Rian Johnson]] as "a *[[Star Wars]]* [Monte Carlo](https://en.wikipedia.org/wiki/Monte_Carlo)–type environment, a little [James Bond](https://en.wikipedia.org/wiki/James_Bond)–ish, a little [*To Catch a Thief*](https://en.wikipedia.org/wiki/To_Catch_a_Thief)." Canto Bight is also themed after the American city of [Las Vegas](https://en.wikipedia.org/wiki/Las_Vegas), due to its debauchery and number of casinos.[^Vanity-Fair-The-Last-Jedi-Preview-17]
+Canto Bight was created for [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]], and it was described by director [[Rian Johnson]] as "a *[[Star Wars]]* [Monte Carlo](https://en.wikipedia.org/wiki/Monte_Carlo)–type environment, a little [James Bond](https://en.wikipedia.org/wiki/James_Bond)–ish, a little [*To Catch a Thief*](https://en.wikipedia.org/wiki/To_Catch_a_Thief)." Canto Bight is also themed after the American city of [Las Vegas](https://en.wikipedia.org/wiki/Las_Vegas), due to its debauchery and number of casinos.[^Vanity-Fair-The-Last-Jedi-Preview-18]
 
-The city and its casino design and look were heavily inspired by the city of [Dubrovnik](https://en.wikipedia.org/wiki/Dubrovnik) in [Croatia](https://en.wikipedia.org/wiki/Croatia). Parts of *Star Wars: The Last Jedi* (Canto Bight scenes) were filmed in Dubrovnik in March 2016. Canto Bight chase scenes with Finn and Rose are filmed on the city main street [Stradun](https://en.wikipedia.org/wiki/Stradun_(street%29).[^18][^19]
+The city and its casino design and look were heavily inspired by the city of [Dubrovnik](https://en.wikipedia.org/wiki/Dubrovnik) in [Croatia](https://en.wikipedia.org/wiki/Croatia). Parts of *Star Wars: The Last Jedi* (Canto Bight scenes) were filmed in Dubrovnik in March 2016. Canto Bight chase scenes with Finn and Rose are filmed on the city main street [Stradun](https://en.wikipedia.org/wiki/Stradun_(street%29).[^19][^20]
 
-During the late design process of *The Last Jedi*, [[Lucasfilm]] president [[Kathleen Kennedy]] said that Canto Bight's design didn't feel enough "*Star Wars*" to her, reason for which the creative team scrapped many of their original ideas for Canto Bight and ultimately drew inspiration from early drawings by [[Ralph McQuarrie]] for [[Jabba Desilijic Tiure|Jabba the Hutt's]] [[Boba Fett's Palace|palace]] during the development of [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]] in the [[1980|1980s]].[^Art-TLJ-20]
+During the late design process of *The Last Jedi*, [[Lucasfilm]] president [[Kathleen Kennedy]] said that Canto Bight's design didn't feel enough "*Star Wars*" to her, reason for which the creative team scrapped many of their original ideas for Canto Bight and ultimately drew inspiration from early drawings by [[Ralph McQuarrie]] for [[Jabba Desilijic Tiure|Jabba the Hutt's]] [[Boba Fett's Palace|palace]] during the development of [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]] in the [[1980|1980s]].[^Art-TLJ-21]
 
 ## Appearances
 
@@ -144,21 +145,22 @@ During the late design process of *The Last Jedi*, [[Lucasfilm]] president [[Kat
 [^Canto-Bight-Police-3]: [Canto Bight Police](https://www.starwars.com/databank/canto-bight-police) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200922195431/https://www.starwars.com/databank/canto-bight-police))
 [^Most-Wanted-4]: [[The Last Jedi – DJ – Most Wanted 1|*The Last Jedi – DJ – Most Wanted* 1]]
 [^CLNE-5]: *[[Star Wars - Complete Locations, New Edition|Star Wars: Complete Locations, New Edition]]*
-[^Aphra-7-6]: [[Doctor Aphra (2020) 7|*Doctor Aphra* (2020) 7]]
-[^Episode-VIII-7]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
-[^TLJ-Junior-novel-8]: *[[Star Wars - The Last Jedi - A Junior Novel|Star Wars: The Last Jedi: A Junior Novel]]*
-[^TLJVD-9]: *[[Star Wars - The Last Jedi - The Visual Dictionary|Star Wars: The Last Jedi: The Visual Dictionary]]*
-[^Outlaws-10]: *[[Star Wars Outlaws]]*
-[^Cataclysm-11]: *[[The High Republic - Cataclysm|The High Republic: Cataclysm]]*
-[^Double-or-Nothing-1-12]: [[Lando - Double or Nothing 1|*Lando - Double or Nothing* 1]]
-[^You-Owe-Me-a-Ride-13]: "[[You Owe Me a Ride]]" — *[[From a Certain Point of View]]*
-[^TEOL-14]: ![IDWStarWarsAdventuresLogoSmaller|84](https://static.wikia.nocookie.net/starwars/images/d/db/IDWStarWarsAdventuresLogoSmaller.png/revision/latest/scale-to-width-down/800) "[[The Lost Eggs of Livorno]]" — [[Star Wars Adventures Annual 2018|*Star Wars Adventures Annual* 2018]]
-[^Aphra3-15]: [[Doctor Aphra (2020) 3|*Doctor Aphra* (2020) 3]]
-[^Captured-16]: "[[Captured in Canto Bight]]" — *[[5-Minute Star Wars Stories Strike Back]]*
-[^Vanity-Fair-The-Last-Jedi-Preview-17]: [Cover Story: Star Wars: The Last Jedi, the Definitive Preview](https://www.vanityfair.com/hollywood/2017/05/star-wars-the-last-jedi-cover-portfolio) by Kamp, David on [*Vanity Fair*](https://en.wikipedia.org/wiki/Vanity_Fair_(magazine%29) ([[May 24]], [[2017]]) ([backup link](https://web.archive.org/web/20200221133741/https://www.vanityfair.com/hollywood/2017/05/star-wars-the-last-jedi-cover-portfolio))
-[^18]: [Star Wars Episode VIII Starts Shooting in Dubrovnik this Week](https://www.croatiaweek.com/video-star-wars-episode-viii-starts-shooting-in-dubrovnik-this-week) on Croatia Week ([[March 8]], [[2016]]) ([backup link](https://web.archive.org/web/20200221133913/https://www.croatiaweek.com/video-star-wars-episode-viii-starts-shooting-in-dubrovnik-this-week))
-[^19]: [Star Wars Adds Shine to Croatian 'Pearl' Dubrovnik](https://balkaninsight.com/2016/02/15/star-wars-bringing-global-prestige-for-dubrovnik-02-12-2016) by Milekic, Sven on [balkaninsight.com](https://balkaninsight.com) ([[February 15]], [[2016]]) ([backup link](https://web.archive.org/web/20200221133839/https://balkaninsight.com/2016/02/15/star-wars-bringing-global-prestige-for-dubrovnik-02-12-2016))
-[^Art-TLJ-20]: *[[The Art of Star Wars - The Last Jedi|The Art of Star Wars: The Last Jedi]]*
+[^Edge-of-the-Abyss-6]: [[Reign of the Empire - Edge of the Abyss|Reign of the Empire: Edge of the Abyss]]
+[^Aphra-7-7]: [[Doctor Aphra (2020) 7|*Doctor Aphra* (2020) 7]]
+[^Episode-VIII-8]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
+[^TLJ-Junior-novel-9]: *[[Star Wars - The Last Jedi - A Junior Novel|Star Wars: The Last Jedi: A Junior Novel]]*
+[^TLJVD-10]: *[[Star Wars - The Last Jedi - The Visual Dictionary|Star Wars: The Last Jedi: The Visual Dictionary]]*
+[^Outlaws-11]: *[[Star Wars Outlaws]]*
+[^Cataclysm-12]: *[[The High Republic - Cataclysm|The High Republic: Cataclysm]]*
+[^Double-or-Nothing-1-13]: [[Lando - Double or Nothing 1|*Lando - Double or Nothing* 1]]
+[^You-Owe-Me-a-Ride-14]: "[[You Owe Me a Ride]]" — *[[From a Certain Point of View]]*
+[^TEOL-15]: ![IDWStarWarsAdventuresLogoSmaller|84](https://static.wikia.nocookie.net/starwars/images/d/db/IDWStarWarsAdventuresLogoSmaller.png/revision/latest/scale-to-width-down/800) "[[The Lost Eggs of Livorno]]" — [[Star Wars Adventures Annual 2018|*Star Wars Adventures Annual* 2018]]
+[^Aphra3-16]: [[Doctor Aphra (2020) 3|*Doctor Aphra* (2020) 3]]
+[^Captured-17]: "[[Captured in Canto Bight]]" — *[[5-Minute Star Wars Stories Strike Back]]*
+[^Vanity-Fair-The-Last-Jedi-Preview-18]: [Cover Story: Star Wars: The Last Jedi, the Definitive Preview](https://www.vanityfair.com/hollywood/2017/05/star-wars-the-last-jedi-cover-portfolio) by Kamp, David on [*Vanity Fair*](https://en.wikipedia.org/wiki/Vanity_Fair_(magazine%29) ([[May 24]], [[2017]]) ([backup link](https://web.archive.org/web/20200221133741/https://www.vanityfair.com/hollywood/2017/05/star-wars-the-last-jedi-cover-portfolio))
+[^19]: [Star Wars Episode VIII Starts Shooting in Dubrovnik this Week](https://www.croatiaweek.com/video-star-wars-episode-viii-starts-shooting-in-dubrovnik-this-week) on Croatia Week ([[March 8]], [[2016]]) ([backup link](https://web.archive.org/web/20200221133913/https://www.croatiaweek.com/video-star-wars-episode-viii-starts-shooting-in-dubrovnik-this-week))
+[^20]: [Star Wars Adds Shine to Croatian 'Pearl' Dubrovnik](https://balkaninsight.com/2016/02/15/star-wars-bringing-global-prestige-for-dubrovnik-02-12-2016) by Milekic, Sven on [balkaninsight.com](https://balkaninsight.com) ([[February 15]], [[2016]]) ([backup link](https://web.archive.org/web/20200221133839/https://balkaninsight.com/2016/02/15/star-wars-bringing-global-prestige-for-dubrovnik-02-12-2016))
+[^Art-TLJ-21]: *[[The Art of Star Wars - The Last Jedi|The Art of Star Wars: The Last Jedi]]*
 
 ## External links
 

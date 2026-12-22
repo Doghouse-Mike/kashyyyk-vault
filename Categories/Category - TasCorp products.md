@@ -1,11 +1,16 @@
 ---
 title: "Category:TasCorp products"
+aliases:
+  - "Category:TasCorp products"
+source: "https://starwars.fandom.com/wiki/Category:TasCorp_products"
+revision: 10703187
+archived: 2026-12-22
+categories:
+  - "[[Category - Products by company]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# TasCorp products
+For all products manufactured by [[TasCorp]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Episode I The Phantom Menace (junior novelization)"
   - "Star Wars Episode I: The Phantom Menace (junior novelization)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace_(junior_novelization)"
-revision: 15867635
-archived: 2026-12-03
+revision: 15898577
+archived: 2026-12-21
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Junior film novelizations]]"
@@ -140,7 +140,7 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Episode_I_%E2%80%93_Die_dunkle_Bedrohung_(Jugendroman%29)
 - [español](https://starwars.fandom.com/es/wiki/Star_Wars_Episodio_I:_La_Amenaza_Fantasma_(novela_juvenil%29)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98,_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I:_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90_(%E1%83%A1%E1%83%90%E1%83%A7%E1%83%9B%E1%83%90%E1%83%AC%E1%83%95%E1%83%98%E1%83%9A%E1%83%9D_%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9C%E1%83%98%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_I_%E2%80%94_%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%A3%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90_(%E1%83%A1%E1%83%90%E1%83%A7%E1%83%9B%E1%83%90%E1%83%AC%E1%83%95%E1%83%98%E1%83%9A%E1%83%9D_%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%90%E1%83%9C%E1%83%98%29)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA_%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%891_%E3%83%95%E3%82%A1%E3%83%B3%E3%83%88%E3%83%A0%E3%83%BB%E3%83%A1%E3%83%8A%E3%82%B9%EF%BC%88%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A2%E3%83%8E%E3%83%99%E3%83%AB%EF%BC%89)
 - [polski](https://www.ossus.pl/biblioteka/The_Phantom_Menace_(powie%C5%9B%C4%87_m%C5%82odzie%C5%BCowa%29)
 - [српски / srpski](https://starwars.fandom.com/sr/wiki/Star_Wars_Episode_I:_The_Phantom_Menace_(junior_novelization%29)

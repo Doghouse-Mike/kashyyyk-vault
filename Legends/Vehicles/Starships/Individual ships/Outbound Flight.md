@@ -3,8 +3,8 @@ title: "Outbound Flight"
 aliases:
   - "The Outbound Flight"
 source: "https://starwars.fandom.com/wiki/Outbound_Flight"
-revision: 15785579
-archived: 2026-12-02
+revision: 15905846
+archived: 2026-12-21
 categories:
   - "[[Category - Colony ships]]"
   - "[[Category - Legends articles]]"
@@ -106,7 +106,7 @@ After Thrawn returned to his own ship, the [[Vagaari - Legends|Vagaari]] arrived
 
 Only Lorana Jinzler and the fifty-seven colonists imprisoned in the core managed to survive the [[Bomb - Legends|bombs]]. The Chiss began to take control of the ship, but were recalled by [[Aristocra - Legends|Aristocra]] [[Chaf'orm'bintrano]], who wished to take the ship for his own family. Only [[Syndic - Legends|Syndic]] [[Mitth'ras'safis - Legends|Mitth'ras'safis]] (Thrass), of equal rank to Chaf'orm'bintrano, stayed on the ship. Jinzler met with Thrass and they formed a plan to hide *Outbound Flight* in [[The Redoubt - Legends|The Redoubt]] where the colonists would be safe until Thrass could argue their case to the [[Council of Families]] of the [[Chiss Ascendancy - Legends|Chiss Ascendancy]]. However the ship's [[Hyperdrive - Legends|hyperdrive]] soon failed, and they had to crash-land the craft on a small [[Unidentified planetoid (The Redoubt)|planetoid]]. A [[Stone (disambiguation)|stone]]-filled [[Unidentified valley - Legends|valley]] was chosen to absorb the impact of landing. A few moments before impact, Jinzler and Thrass realized the fifty-seven survivors had moved from the central storage core to [[Dreadnaught-Four|D-4]], the Dreadnaught on the opposite side of D-1, their location. Jinzler and Thrass knew they would have to land on D-1 to save D-4 and gave their lives so that the remaining colonists would have a chance for survival.[^OBF-1]
 
-Before leaving the Republic, genetic samples were taken from all passengers and crew, with the stated intention of preventing a [[Hive virus]].[^OBF-1] C'baoth's sample was used by Emperor Palpatine to create a clone of him, called [[Joruus C'baoth]]. This clone was discovered in [[9 ABY - Legends|9 ABY]],[^The-New-Essential-Chronology-5] by Thrawn. The clone turned out even more [[Clone madness|unstable]] than the original donor, and eventually attempted to take control of the [[Galactic Empire - Legends|Empire]] from Thrawn.[^Dark-Force-Rising-6] The clone was ultimately killed in a [[Assault on Mount Tantiss|confrontation]] with Jedi Master [[Luke Skywalker - Legends|Luke Skywalker]] and the former [[Emperor's Hand - Legends|Emperor's Hand]] [[Mara Jade Skywalker|Mara Jade]].[^The-Last-Command-7]
+Before leaving the Republic, genetic samples were taken from all passengers and crew, with the stated intention of preventing a [[Hive virus]].[^OBF-1] C'baoth's sample was used by Emperor Palpatine to create a clone of him, called [[Joruus C'baoth]]. This clone was discovered in [[9 ABY - Legends|9 ABY]],[^The-New-Essential-Chronology-5] by Thrawn. The clone turned out even more [[Clone madness - Legends|unstable]] than the original donor, and eventually attempted to take control of the [[Galactic Empire - Legends|Empire]] from Thrawn.[^Dark-Force-Rising-6] The clone was ultimately killed in a [[Assault on Mount Tantiss|confrontation]] with Jedi Master [[Luke Skywalker - Legends|Luke Skywalker]] and the former [[Emperor's Hand - Legends|Emperor's Hand]] [[Mara Jade Skywalker|Mara Jade]].[^The-Last-Command-7]
 
 In [[22 ABY - Legends|22 ABY]], a Chiss [[Unidentified Chiss patrol|patrol]] discovered the remains of *Outbound Flight* and its support ships fifty years after its destruction. The survivors of the project had founded a meager, self-sufficient colony on the planet that Jinzler and Thrass landed them on. However, the Vagaari (disguised as peaceful [[Geroon (species)|Geroon]]) attempted to destroy the surviving colonists and the Chiss along with their [[Jedi - Legends|Jedi]], [[New Republic - Legends|New Republic]], and [[Empire of the Hand]] allies during the [[Battle of the Redoubt]]. They succeeded in detaching a Dreadnaught from the wreckage, although they were foiled by a [[Delta-12 Skysprite-class|Delta-12 *Skysprite*]] and the Chiss fleet.[^SQ-8]
 
@@ -192,4 +192,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Outbound_Flight_(alus%29)
 
 - Related categories:
-- Outbound Flight locations
+- [[Category - Outbound Flight locations|Outbound Flight locations]]

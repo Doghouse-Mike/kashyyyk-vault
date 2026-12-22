@@ -1,10 +1,11 @@
 ---
 title: "Solanus's sentient ocean"
 source: "https://starwars.fandom.com/wiki/Solanus's_sentient_ocean"
-revision: 12918699
-archived: 2026-12-03
+revision: 15891270
+archived: 2026-12-21
 categories:
   - "[[Category - Individuals]]"
+  - "[[Category - Individuals with it - its pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Seas and oceans]]"
 continuity: "Legends"

@@ -3,8 +3,8 @@ title: "Duchess of Mandalore"
 aliases:
   - "The Duchess of Mandalore"
 source: "https://starwars.fandom.com/wiki/Duchess_of_Mandalore"
-revision: 15652024
-archived: 2026-12-02
+revision: 15904605
+archived: 2026-12-21
 categories:
   - "[[Category - 2010 releases]]"
   - "[[Category - Canon media]]"
@@ -222,7 +222,7 @@ Canon miscellanea
 
 Legends miscellanea
 
-| - [[Aurebesh - Legends\|Aurebesh]] - [[Death - Legends\|Death]] - [[The Force - Legends\|The Force]]   - [[Telekinesis - Legends\|Telekinesis]] - [[Ithorese - Legends\|Ithorese]] - [[Politics - Legends\|Politics]] - [[Painting - Legends\|Poster]]   - [[Cabaret poster - Legends\|Cabaret poster]] (First appearance)   - [[Soda (advertisement) - Legends\|*Soda*]]   - *[[Stargazer (poster) - Legends\|Stargazer]]*   - [[Star Tours (advertisement) - Legends\|*Star Tours*]]   - *[[Sulcasky! An Exhibition - Legends\|Sulcasky! An Exhibition]]*   - [[Video Store - Legends\|*Video Store*]] (First identified as *Video Store*) - [[Soda - Legends\|Soda]] (Mentioned in advertisement only) - [[Speaker's staff - Legends\|Speaker's staff]] - [[Stargazer - Legends\|Stargazer]] (Billboard only) - [[Star Tours - Legends\|Star Tours]] (Mentioned in advertisement only) - [[Sulcasky! - Legends\|Sulcasky!]] (Billboard only) - [[Video store - Legends (2)\|Video store]] (Mentioned on billboard only) (First identified as video store) - [[Zeyd-cloth - Legends\|Zeyd-cloth]] (Appears in hologram) |
+| - [[Aurebesh - Legends\|Aurebesh]] - [[Clothing - Legends\|Clothing]]   - [[Hat - Legends\|Hat]]     - [[Kuati turban]] - [[Death - Legends\|Death]] - [[The Force - Legends\|The Force]]   - [[Telekinesis - Legends\|Telekinesis]] - [[Ithorese - Legends\|Ithorese]] - [[Politics - Legends\|Politics]] - [[Painting - Legends\|Poster]]   - [[Cabaret poster - Legends\|Cabaret poster]] (First appearance)   - [[Soda (advertisement) - Legends\|*Soda*]]   - *[[Stargazer (poster) - Legends\|Stargazer]]*   - [[Star Tours (advertisement) - Legends\|*Star Tours*]]   - *[[Sulcasky! An Exhibition - Legends\|Sulcasky! An Exhibition]]*   - [[Video Store - Legends\|*Video Store*]] (First identified as *Video Store*) - [[Soda - Legends\|Soda]] (Mentioned in advertisement only) - [[Speaker's staff - Legends\|Speaker's staff]] - [[Stargazer - Legends\|Stargazer]] (Billboard only) - [[Star Tours - Legends\|Star Tours]] (Mentioned in advertisement only) - [[Sulcasky! - Legends\|Sulcasky!]] (Billboard only) - [[Video store - Legends (2)\|Video store]] (Mentioned on billboard only) (First identified as video store) - [[Zeyd-cloth - Legends\|Zeyd-cloth]] (Appears in hologram) |
 | --- |
 
 ## Sources

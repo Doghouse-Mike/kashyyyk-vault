@@ -1,11 +1,17 @@
 ---
 title: "Category:Fountains"
+aliases:
+  - "Category:Fountains"
+source: "https://starwars.fandom.com/wiki/Category:Fountains"
+revision: 15127274
+archived: 2026-12-21
+categories:
+  - "[[Category - Structures]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Fountains
+This category is for fountains.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

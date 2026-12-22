@@ -3,8 +3,8 @@ title: "House Sizhran"
 aliases:
   - "Xizor's family"
 source: "https://starwars.fandom.com/wiki/House_Sizhran"
-revision: 15885112
-archived: 2026-12-02
+revision: 15899808
+archived: 2026-12-21
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Noble houses]]"
@@ -79,6 +79,7 @@ Xizor became the [[Underlord]] of the [[Black Sun - Legends|Black Sun]] crime sy
    "[[Underworld - A Galaxy of Scum and Villainy|Underworld: A Galaxy of Scum and Villainy]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 8|*Star Wars: The Official Starships & Vehicles Collection* 8]]
+- [[Star Wars - The Official Starships & Vehicles Collection 59|*Star Wars: The Official Starships & Vehicles Collection* 59]] [[Star Wars A–Z|Star Wars A-Z: TBD]] (Indirect mention only)
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Between the Shadows]]* Card: [Prince Xizor](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/between-the-shadows/prince-xizor-r1188)  ([backup link](https://web.archive.org/web/20210824204544/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/between-the-shadows/prince-xizor-r1188)) (Indirect mention only)
 
 ## Notes and references
@@ -91,4 +92,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Sizhran_Hanesi)
 
 - Related categories:
-- House Sizhran
+- [[Category - House Sizhran|House Sizhran]]

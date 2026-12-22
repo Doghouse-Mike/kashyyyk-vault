@@ -1,11 +1,21 @@
 ---
 title: "Category:Meatlumps"
+aliases:
+  - "Category:Meatlumps"
+source: "https://starwars.fandom.com/wiki/Category:Meatlumps"
+revision: 12275765
+archived: 2026-12-22
+categories:
+  - "[[Category - Corellians]]"
+  - "[[Category - Criminals by faction]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for members of the [[Meatlumps]].
 
-# Meatlumps
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Ettopaklar%C4%B1)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

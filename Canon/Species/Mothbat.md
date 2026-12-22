@@ -1,8 +1,8 @@
 ---
 title: "Mothbat"
 source: "https://starwars.fandom.com/wiki/Mothbat"
-revision: 15797123
-archived: 2026-12-02
+revision: 15905212
+archived: 2026-12-21
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Ord Ryla]]"
@@ -33,7 +33,7 @@ tags:
 **[Link](https://static.wikia.nocookie.net/starwars/images/7/78/MothbatsSound-SmugglersGambit.wav/revision/latest?cb=20260826052005)▶️ to a preview of scattering mothbats\
 (info)**
 
-**Mothbats** were a small flying [[Species|species]] found in the [[Wilds]] on the [[Planet|planet]] [[Ord Ryla]]. They cluster on vines in the Ancient Grove area, their bodies glowing in unison.[^SG-1]
+**Mothbats** were a small flying [[Species|species]] found within the [[Wilds]] [[Jungle|jungle]] on the [[Planet|planet]] [[Ord Ryla]].[^SG-1]
 
 ## Behind the scenes
 

@@ -1,11 +1,20 @@
 ---
 title: "Category:Star Wars Galaxy Magazine 13"
+aliases:
+  - "Category:Star Wars Galaxy Magazine 13"
+source: "https://starwars.fandom.com/wiki/Category:Star_Wars_Galaxy_Magazine_13"
+revision: 14227088
+archived: 2026-12-22
+categories:
+  - "[[Category - Star Wars Galaxy Magazine articles]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+[[Star Wars Galaxy Magazine 13|*Star Wars Galaxy Magazine* 13]]
 
-# Star Wars Galaxy Magazine 13
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:Star_Wars_Galaxy_Magazine_articles_13)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

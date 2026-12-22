@@ -1,15 +1,28 @@
 ---
 title: "Category:Black Sun members"
+aliases:
+  - "Category:Black Sun members"
+source: "https://starwars.fandom.com/wiki/Category:Black_Sun_members"
+revision: 15353889
+archived: 2026-12-21
+categories:
+  - "[[Category - Black Sun]]"
+  - "[[Category - Criminals by faction]]"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+This category is for individuals associated with the [[Black Sun - Legends|Black Sun]] crime organization or its splinter groups, such as [[Black Nebula (organization)|Black Nebula]].
 
-# Black Sun members
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Categor%C3%ADa:Miembros_del_Sol_Negro)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Category:%E1%83%A8%E1%83%90%E1%83%95%E1%83%98_%E1%83%9B%E1%83%96%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%94%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Kara_G%C3%BCne%C5%9F_%C3%BCyeleri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A7%D0%BB%D0%B5%D0%BD%D0%B8_%D0%A7%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%BD%D1%86%D1%8F)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (243)
+## Pages in this category (247)
 
 - [[4 - NG|4/NG]]
 - [[A'kiian 'Maleficus' Bloodlight|A'kiian "Maleficus" Bloodlight]]
@@ -38,6 +51,10 @@ tags:
 - [[Brank]]
 - [[Breck]]
 - [[Cash Garrulan]]
+- [[Category - Besadii servants|Category:Besadii servants]]
+- [[Category - Brommstaad Mercenaries|Category:Brommstaad Mercenaries]]
+- [[Category - Underbosses|Category:Underbosses]]
+- [[Category - Vigos|Category:Vigos]]
 - [[Chackra]]
 - [[Chaen]]
 - [[Chop'aa Notimo]]

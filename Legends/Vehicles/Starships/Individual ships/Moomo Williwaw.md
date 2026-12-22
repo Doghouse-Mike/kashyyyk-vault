@@ -3,8 +3,8 @@ title: "Moomo Williwaw"
 aliases:
   - "Williwaw"
 source: "https://starwars.fandom.com/wiki/Moomo_Williwaw"
-revision: 15662797
-archived: 2026-12-02
+revision: 15893548
+archived: 2026-12-21
 categories:
   - "[[Category - Bounty hunter starships]]"
   - "[[Category - Legends articles]]"
@@ -137,8 +137,8 @@ In the [[Knights of the Old Republic 12|Reunion]] arc, [[Zayne Carrick]] sneaks 
 
 [^Star-Wars-Knights-of-the-Old-Republic-Handbook-1]: *[[Star Wars - Knights of the Old Republic Handbook|Star Wars: Knights of the Old Republic Handbook]]*
 [^Demagol-journal-2]: [[The Secret Journal of Doctor Demagol (article)|"The Secret Journal of Doctor Demagol"]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110629023531/http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1)) ([original site](http://www.starwars.com/hyperspace/fiction/demagol/index.html?page=1) is defunct)
-[^JJM-3]: [*Star Wars: Knights of the Old Republic #12*](https://www.farawaypress.com/comics/swknights/swkotor12.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20151103160243/https://www.farawaypress.com/comics/swknights/swkotor12.html))
-[^Handbook-4]: [*Star Wars: Knights of the Old Republic Handbook #1*](https://www.farawaypress.com/comics/swkotorhb1.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20151101151917/https://www.farawaypress.com/comics/swkotorhb1.html))
+[^JJM-3]: [*Star Wars: Knights of the Old Republic #12*](https://www.farawaypress.com/comics/swknights/swkotor12.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20151103160243/https://www.farawaypress.com/comics/swknights/swkotor12.html))
+[^Handbook-4]: [*Star Wars: Knights of the Old Republic Handbook #1*](https://www.farawaypress.com/comics/swkotorhb1.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20151101151917/https://www.farawaypress.com/comics/swkotorhb1.html))
 [^K12-5]: [[Knights of the Old Republic 12|*Knights of the Old Republic* 12]]
 
 In other languages

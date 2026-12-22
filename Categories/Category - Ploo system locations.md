@@ -1,11 +1,18 @@
 ---
 title: "Category:Ploo system locations"
+aliases:
+  - "Category:Ploo system locations"
+source: "https://starwars.fandom.com/wiki/Category:Ploo_system_locations"
+revision: 15144080
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations along the Mandalorian Road]]"
+  - "[[Category - Locations by star system]]"
+  - "[[Category - Ploo sector locations]]"
+kind: "Locations"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Ploo system locations
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

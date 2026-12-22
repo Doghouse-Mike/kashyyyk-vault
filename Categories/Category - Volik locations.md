@@ -1,11 +1,18 @@
 ---
 title: "Category:Volik locations"
+aliases:
+  - "Category:Volik locations"
+source: "https://starwars.fandom.com/wiki/Category:Volik_locations"
+revision: 15148252
+archived: 2026-12-22
+categories:
+  - "[[Category - Locations by astronomical object]]"
+  - "[[Category - Unknown Regions locations]]"
+kind: "Systems & Space"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Volik locations
+This category is for locations on the [[Planet - Legends|planet]] [[Volik]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

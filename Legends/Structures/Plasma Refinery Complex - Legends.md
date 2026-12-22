@@ -6,8 +6,8 @@ aliases:
   - "Theed Power Generator"
   - "Theed Power Plant"
 source: "https://starwars.fandom.com/wiki/Plasma_Refinery_Complex/Legends"
-revision: 15824846
-archived: 2026-12-02
+revision: 15888283
+archived: 2026-12-21
 categories:
   - "[[Category - Industrial facilities]]"
   - "[[Category - Legends articles]]"
@@ -103,6 +103,9 @@ The Plasma Refinery Complex first appeared with the release of [[Star Wars - Epi
 
    "[[Duel of the Fates (article)|Duel of the Fates]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - *[[Secrets of Naboo]]*
+- ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - [[Star Wars - Obi-Wan - Prima's Official Strategy Guide|*Star Wars: Obi-Wan*: Prima's Official Strategy Guide]]
 - [[The Official Star Wars Fact File 12|*The Official Star Wars Fact File* 12]] NAB 9-14: Naboo – Theed Royal Palace (Indirect mention only)
 - [[The Official Star Wars Fact File 43|*The Official Star Wars Fact File* 43]] NAB 19-20: Naboo – Power Generator Area

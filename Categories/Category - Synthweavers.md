@@ -1,11 +1,22 @@
 ---
 title: "Category:Synthweavers"
+aliases:
+  - "Category:Synthweavers"
+source: "https://starwars.fandom.com/wiki/Category:Synthweavers"
+revision: 12273540
+archived: 2026-12-22
+categories:
+  - "[[Category - Engineering and manufacturing occupations]]"
+  - "[[Category - Merchants]]"
+kind: "Titles & Ranks"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
+Category for [[Synthweaver|synthweavers]].
 
-# Synthweavers
+In other languages
+
+- [Türkçe](https://starwarsturkiye.com/wiki/Kategori:Sentezdokumac%C4%B1lar)
 
 %% fandom2obsidian: category members below, regenerated each run %%
 

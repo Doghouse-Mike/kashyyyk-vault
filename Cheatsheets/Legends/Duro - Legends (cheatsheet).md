@@ -133,7 +133,7 @@ tags:
 > **Imports:** Foodstuffs, Labor, Ore  
 > **Exports:** High technology, Starships, Starship parts  
 > **Major cities:** [[Bburru Station]], [[Capital - Legends]], [[Jivv Space City]], [[Jyvus Space City]], [[New Tayana]], [[Orr-Om]], [[Ranadaast]], [[Rrudobar]], [[Tayana]], [[Urrdorf City]]  
-> **Points of interest:** [[Rrudobar]], [[Tayana district]], [[Gateway]], [[Settlement 32]], [[Pri-Andylan shipyards]], [[Duro Starshipwright Shipyards]], [[Rangeland]], [[Tiercam Dam]], [[Valley of Royalty]], [[Imperial Reprogramming Institute]]  
+> **Points of interest:** [[Rrudobar]], [[Tayana district]], [[Gateway]], [[Settlement 32]], [[Pri-Andylan Shipyard]], [[Duro Starshipwright Shipyards]], [[Rangeland]], [[Tiercan Dam]], [[Valley of Royalty]], [[Imperial Reprogramming Institute]]  
 
 ## Through the eras
 

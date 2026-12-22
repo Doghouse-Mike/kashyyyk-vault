@@ -1,20 +1,28 @@
 ---
 title: "Category:Drills"
+aliases:
+  - "Category:Drills"
+source: "https://starwars.fandom.com/wiki/Category:Drills"
+revision: 8393986
+archived: 2026-12-21
+categories:
+  - "[[Category - Tools]]"
+kind: "Technology"
 tags:
   - fandom/starwars
-  - fandom/starwars/category
 ---
-
-# Drills
+This category is for various [[Drill - Legends|drills]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (26)
 
 - [[Artusian mining drill]]
 - [[Beamdrill]]
 - [[Beamdrill - Legends|Beamdrill/Legends]]
 - [[Bore-Driller]]
+- [[Category - Beamdrills|Category:Beamdrills]]
+- [[Category - Plasma drills|Category:Plasma drills]]
 - [[Combat drill]]
 - [[Continent-class crawler]]
 - [[Drill citadel]]
